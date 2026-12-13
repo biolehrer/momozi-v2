@@ -5,7 +5,7 @@
   },
   "closeMeanings": [
     ["辶", "走", "⻊", "彳"],
-    ["木", "艹"],
+    ["木", "艹", "⺮"],
     ["亻", "女"],
     ["口", "讠"],
     ["冫", "氵"],
@@ -72,7 +72,7 @@
     {
       "part": "目",
       "note": "In 看 „schauen“ liegt eine Hand über dem Auge: oben die Hand, unten das Auge.",
-      "alsoIn": ["晴", "姐", "馆", "咱"]
+      "alsoIn": ["晴", "姐", "馆", "咱", "箱"]
     },
     {
       "part": "疒",
@@ -109,7 +109,7 @@
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱"],
       "noMeaning": ["四"]
     },
     {
@@ -120,12 +120,13 @@
     },
     {
       "part": "木",
+      "alsoIn": ["箱"],
       "noMeaning": ["来"]
     },
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -134,7 +135,7 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须"],
       "noMeaning": ["花"]
     },
     {
@@ -157,7 +158,7 @@
       "part": "口",
       "place": "links",
       "note": "Als Baustein meist klein und links. Zeichen damit haben oft mit Mund und Sprechen zu tun: 叫 „rufen“, 吗 am Ende einer Frage, 咱们 „wir“.",
-      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间"]
+      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱"]
     },
     {
       "part": "扌",
@@ -191,6 +192,28 @@
       "fullPinyin": "yi1",
       "place": "links",
       "note": "So sieht 衣 (yī) „Kleidung“ links im Zeichen aus. 被 hieß zuerst „Decke“, wie noch in 被子 (bèizi) „Bettdecke“; 皮 (pí) gibt den Klang an."
+    },
+    {
+      "part": "⺮",
+      "full": "竹",
+      "fullPinyin": "zhu2",
+      "place": "oben",
+      "note": "So sieht 竹 (zhú) „Bambus“ oben im Zeichen aus. 箱 (xiāng) war zuerst ein Kasten aus Bambus; in 答 und 笑 hat er mit der Bedeutung nichts zu tun.",
+      "noMeaning": ["答", "笑"]
+    },
+    {
+      "part": "刂",
+      "full": "刀",
+      "fullPinyin": "dao1",
+      "place": "rechts",
+      "note": "So sieht 刀 (dāo) „Messer“ rechts im Zeichen aus. 刻 hieß zuerst „schnitzen, einritzen“; in 刚 trägt das Messer nichts zur Bedeutung bei.",
+      "noMeaning": ["刚"]
+    },
+    {
+      "part": "页",
+      "place": "rechts",
+      "note": "Als Wort heißt 页 „Seite“, gezeichnet war ein Kopf. 须 (xū) zeigte ein Gesicht mit Bart; „müssen“ hat sich nur den Klang geliehen.",
+      "noMeaning": ["须"]
     }
   ]
 }

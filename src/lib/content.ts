@@ -521,8 +521,8 @@ export interface BausteinFile {
   reviewed?: Reviewed
 }
 
-/** Stelle eines Bausteins, der im Zeichen immer an derselben Stelle steht (氵 links, 艹 oben, 辶 von links unten) */
-export const BAUSTEIN_PLACES = ['links', 'oben', 'unten', 'links unten', 'links oben', 'außen'] as const
+/** Stelle eines Bausteins, der im Zeichen immer an derselben Stelle steht (氵 links, 刂 rechts, 艹 oben, 辶 von links unten) */
+export const BAUSTEIN_PLACES = ['links', 'rechts', 'oben', 'unten', 'links unten', 'links oben', 'außen'] as const
 export type BausteinPlace = (typeof BAUSTEIN_PLACES)[number]
 
 /**

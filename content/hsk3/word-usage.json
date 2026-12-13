@@ -166,6 +166,20 @@
           ],
           "text": "Etwas erledigen, vor allem bei Bank und Amt: 办银行卡 „eine Bankkarte beantragen“.",
           "cue": "erledigen, beantragen (Bank, Amt)"
+        },
+        {
+          "words": [
+            "干|gan4"
+          ],
+          "text": "„Machen, tun“, locker gesprochen: 你在干什么？",
+          "cue": "machen, tun (locker gesprochen)"
+        },
+        {
+          "words": [
+            "完成|wan2 cheng2"
+          ],
+          "text": "„Fertigstellen, abschließen“, vor allem Arbeit und Aufgaben: 工作完成了。",
+          "cue": "fertigstellen, abschließen"
         }
       ],
       "quiz": [
@@ -179,6 +193,20 @@
         {
           "text": "Du fragst einen Freund: „Was machst du gerade?“",
           "answer": "做|zuo4",
+          "wrong": [
+            "办|ban4"
+          ]
+        },
+        {
+          "text": "Ein Kollege fragt locker: „Was treibst du da?“",
+          "answer": "干|gan4",
+          "wrong": [
+            "办|ban4"
+          ]
+        },
+        {
+          "text": "Der Bericht ist fertig: „Die Arbeit ist abgeschlossen.“",
+          "answer": "完成|wan2 cheng2",
           "wrong": [
             "办|ban4"
           ]
@@ -226,6 +254,135 @@
           "answer": "刚才|gang1 cai2",
           "wrong": [
             "刚|gang1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alt",
+      "de": "alt",
+      "lines": [
+        {
+          "words": [
+            "老|lao3"
+          ],
+          "text": "„Alt, seit Langem“ bei Menschen und Vertrautem: 老朋友, 老地方. Vor dem Familiennamen vertraut: 老李.",
+          "cue": "alt bei Menschen; seit Langem"
+        },
+        {
+          "words": [
+            "旧|jiu4"
+          ],
+          "text": "„Alt, gebraucht“ bei Dingen, das Gegenteil von 新: 旧电脑, 旧衣服.",
+          "cue": "alt bei Dingen (gebraucht)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du nennst den älteren Kollegen Li vertraut beim Namen.",
+          "answer": "老|lao3",
+          "wrong": [
+            "旧|jiu4"
+          ]
+        },
+        {
+          "text": "Die Jacke ist abgetragen und nicht mehr neu.",
+          "answer": "旧|jiu4",
+          "wrong": [
+            "老|lao3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schicken",
+      "de": "schicken, senden",
+      "lines": [
+        {
+          "words": [
+            "发|fa1"
+          ],
+          "text": "„Schicken“ über Handy oder Computer: 发邮件 „eine E-Mail schicken“.",
+          "cue": "schicken (Nachricht, E-Mail)"
+        },
+        {
+          "words": [
+            "送|song4"
+          ],
+          "text": "„Bringen, schenken“, auch „begleiten“: 我送你回家。",
+          "cue": "bringen, schenken, begleiten"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du schickst dem Chef eine E-Mail.",
+          "answer": "发|fa1",
+          "wrong": [
+            "送|song4"
+          ]
+        },
+        {
+          "text": "Du bringst eine Freundin nach Hause.",
+          "answer": "送|song4",
+          "wrong": [
+            "发|fa1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muessen-sollen",
+      "de": "müssen, sollen",
+      "lines": [
+        {
+          "words": [
+            "必须|bi4 xu1"
+          ],
+          "text": "„Müssen“ als Pflicht oder Regel, ohne Ausnahme: 你必须去医院。 „Nicht müssen“ heißt 不用.",
+          "cue": "müssen (Pflicht, ohne Ausnahme)"
+        },
+        {
+          "words": [
+            "该|gai1"
+          ],
+          "text": "„Sollen, dran sein“, oft „es ist Zeit“: 我该走了。",
+          "cue": "sollen; es ist Zeit; dran sein"
+        },
+        {
+          "words": [
+            "要|yao4"
+          ],
+          "text": "„Müssen, sollen“ im Alltag, oft als Rat: 你要多喝水。",
+          "cue": "müssen (Alltag, Rat); auch wollen"
+        },
+        {
+          "words": [
+            "只能|zhi3 neng2"
+          ],
+          "text": "„Nur … können“, wenn es keine andere Wahl gibt: 我们只能走楼梯。",
+          "cue": "nur können, keine andere Wahl"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Es ist acht Uhr: Zeit, zur Arbeit zu gehen.",
+          "answer": "该|gai1",
+          "wrong": [
+            "必须|bi4 xu1"
+          ]
+        },
+        {
+          "text": "Im Kühlschrank ist nur noch Brot: Heute kann ich nur Brot essen.",
+          "answer": "只能|zhi3 neng2",
+          "wrong": [
+            "必须|bi4 xu1"
+          ]
+        },
+        {
+          "text": "Der Arzt sagt: Du musst unbedingt ins Krankenhaus.",
+          "answer": "必须|bi4 xu1",
+          "wrong": [
+            "只能|zhi3 neng2"
           ]
         }
       ]
@@ -297,13 +454,6 @@
         "帮忙|bang1 mang2"
       ],
       "why": "帮助 klingt förmlicher und ist auch das Nomen „Hilfe“ (谢谢你的帮助); 帮 und 帮忙 zeigt die HSK-2-Gruppe „helfen“."
-    },
-    {
-      "words": [
-        "只能|zhi3 neng2",
-        "要|yao4"
-      ],
-      "why": "Deutsches „müssen“: 只能 heißt „nur können, keine Wahl haben“ (我们只能走楼梯), 要 „wollen, müssen“. Die Gruppe „müssen, sollen“ kommt mit 必须 und 应该."
     },
     {
       "words": [
@@ -433,6 +583,133 @@
         "太|tai4"
       ],
       "why": "Deutsches „zu“: 向 heißt „zu jemandem hin“ (向他走过去), 对 „richtig“ und beim Sprechen „zu jemandem“, 太 „zu (sehr)“ (太贵了)."
+    },
+    {
+      "words": [
+        "地点|di4 dian3",
+        "地方|di4 fang5",
+        "地|di4"
+      ],
+      "why": "地 ist die Erde, der Boden (地上); 地方 ist jeder Ort, jede Stelle (这个地方); 地点 der festgelegte Ort eines Termins, etwas förmlich (会议地点)."
+    },
+    {
+      "words": [
+        "地点|di4 dian3",
+        "广场|guang3 chang3",
+        "名|ming2",
+        "位|wei4"
+      ],
+      "why": "Deutsches „Platz“: 地点 ist der Ort eines Termins, 广场 ein öffentlicher Platz, 名 ein Rang (第一名), 位 ein Sitzplatz oder das Zählwort für Personen."
+    },
+    {
+      "words": [
+        "室|shi4",
+        "屋子|wu1 zi5",
+        "房间|fang2 jian1"
+      ],
+      "why": "室 steht meist in Wörtern für Räume mit Zweck (办公室, 会议室, 教室); ein Zimmer zum Wohnen heißt 房间 oder 屋子."
+    },
+    {
+      "words": [
+        "关机|guan1 ji1",
+        "关|guan1"
+      ],
+      "why": "关机 heißt „ein Gerät ausschalten“ und steht ohne Ding danach (手机关机了); 关 schließt oder schaltet etwas aus: 关门, 关空调."
+    },
+    {
+      "words": [
+        "开机|kai1 ji1",
+        "打开|da3 kai1",
+        "开|kai1"
+      ],
+      "why": "开机 heißt „ein Gerät einschalten, hochfahren“ und steht ohne Ding danach (电脑开机); 开 und 打开 öffnen oder schalten etwas ein: 开门, 打开电脑."
+    },
+    {
+      "words": [
+        "一直|yi4 zhi2",
+        "老|lao3"
+      ],
+      "why": "一直 heißt „die ganze Zeit, ohne Pause“ (一直下雨); 老 als „immer“ heißt „immer wieder“ und klingt nach Ärger (他老迟到)."
+    },
+    {
+      "words": [
+        "会议|hui4 yi4",
+        "会|hui4"
+      ],
+      "why": "会 heißt meist „können“ oder „werden“, „Sitzung“ vor allem in 开会; das Nomen „Sitzung, Konferenz“ ist 会议 (今天的会议)."
+    },
+    {
+      "words": [
+        "发|fa1",
+        "收到|shou1 dao4"
+      ],
+      "why": "收到 heißt „erhalten, empfangen“ (收到邮件); 发 heißt „schicken“, „bekommen“ nur in 发烧 „Fieber bekommen“."
+    },
+    {
+      "words": [
+        "马上|ma3 shang4",
+        "就|jiu4",
+        "快要|kuai4 yao4"
+      ],
+      "why": "马上 heißt „sofort, gleich“ (我马上来); 就 steht hinter einer Zeitangabe oder mit 马上 (马上就到); 快要 … 了 heißt „bald, gleich“ (快要下雨了)."
+    },
+    {
+      "words": [
+        "回答|hui2 da2",
+        "回|hui2"
+      ],
+      "why": "回答 heißt „antworten, beantworten“ (回答问题); 回 heißt vor allem „zurückkehren“, „antworten“ nur bei Nachrichten (回邮件)."
+    },
+    {
+      "words": [
+        "难题|nan2 ti2",
+        "问题|wen4 ti2"
+      ],
+      "why": "难题 ist eine schwierige Frage, eine harte Nuss (遇到难题); 问题 ist jede Frage und jedes Problem."
+    },
+    {
+      "words": [
+        "办法|ban4 fa3",
+        "路|lu4"
+      ],
+      "why": "办法 ist ein Weg im Sinn von „Lösung, Ausweg“ (想办法); 路 ist der Weg zum Gehen, die Straße."
+    },
+    {
+      "words": [
+        "认为|ren4 wei2",
+        "觉得|jue2 de5",
+        "看|kan4"
+      ],
+      "why": "认为 heißt „meinen, halten für“ nach Überlegung, eher förmlich; 觉得 ist das alltägliche „finden“; 看 heißt „meinen“ nur in 我看 … „ich denke“."
+    },
+    {
+      "words": [
+        "为|wei4",
+        "给|gei3",
+        "对|dui4"
+      ],
+      "why": "为 heißt „für, zugunsten“ (为大家买咖啡); 给 nennt, wer etwas bekommt (给他打电话); 对 heißt „für“ bei Wirkungen (对身体好)."
+    },
+    {
+      "words": [
+        "为|wei4",
+        "因为|yin1 wei4"
+      ],
+      "why": "为 heißt „wegen“ nur in festen Wendungen wie 为什么; „weil, wegen“ sagt man mit 因为."
+    },
+    {
+      "words": [
+        "如果|ru2 guo3",
+        "时|shi2"
+      ],
+      "why": "如果 leitet eine Bedingung ein: „falls, wenn“ (如果下雨); 时 heißt „Zeit, Stunde“ und hinter einem Satzteil „als, wenn“ (上课时)."
+    },
+    {
+      "words": [
+        "而且|er2 qie3",
+        "还|hai2"
+      ],
+      "why": "而且 verbindet zwei Aussagen: „und außerdem, sondern auch“ (不但 … 而且); 还 steht vor dem Verb: „noch, außerdem“ (我还想去)."
     }
   ],
   "examples": {
@@ -447,6 +724,13 @@
     "你别急！": "Nur keine Eile!",
     "你做什么？": "Was machst du?",
     "我刚到。": "Ich bin gerade erst angekommen.",
-    "刚才车还在这儿。": "Eben stand das Rad noch hier."
+    "刚才车还在这儿。": "Eben stand das Rad noch hier.",
+    "我送你回家。": "Ich bringe dich nach Hause.",
+    "你必须去医院。": "Du musst ins Krankenhaus.",
+    "我该走了。": "Ich muss jetzt los.",
+    "你要多喝水。": "Du solltest mehr Wasser trinken.",
+    "我们只能走楼梯。": "Wir können nur die Treppe nehmen.",
+    "你在干什么？": "Was treibst du da?",
+    "工作完成了。": "Die Arbeit ist fertig."
   }
 }

@@ -880,6 +880,421 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g24",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 149",
+      "title": "老李 und 小王: Namen mit 老 und 小",
+      "summary": "老 (lǎo) oder 小 (xiǎo) vor dem Familiennamen ist eine vertraute Anrede unter Kollegen und Freunden: 老李 für Ältere, 小刘 für Jüngere.",
+      "explain": [
+        "Im Büro nennt man Kollegen oft so: 大家都叫他老李。 Alle nennen ihn Lao Li. Der ältere Kollege sagt zu Haoran 小刘, nach seinem Familiennamen 刘.",
+        "老 klingt hier nicht nach „alt“, sondern freundlich und vertraut. Wem man unterstellt ist, den nennt man mit dem Amt: 王经理 „Herr Wang, der Chef“, 李老师 „Frau Li, die Lehrerin“.",
+        "Vor einem Nomen heißt 老 „alt, seit Langem“: 老朋友 alter Freund, 老同学 früherer Mitschüler, 老地方 der übliche Ort. Gebrauchte Dinge nennt man dagegen 旧: 旧自行车."
+      ],
+      "patterns": [
+        {
+          "form": "老 + Familienname",
+          "de": "vertraut, für Ältere: 老李"
+        },
+        {
+          "form": "小 + Familienname",
+          "de": "vertraut, für Jüngere: 小刘"
+        },
+        {
+          "form": "Familienname + 经理 / 老师",
+          "de": "mit dem Amt: 王经理, 李老师"
+        }
+      ],
+      "examples": [
+        "h3-l10-s02",
+        "h3-l10-s03",
+        "h3-l10-s04"
+      ],
+      "pitfalls": [
+        "老 und 小 stehen nur vor dem Familiennamen: 老李, nicht 老浩然.",
+        "Den eigenen Chef nennt man nicht 老王, sondern 王经理 oder einfach 经理."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g25",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 160",
+      "title": "Viertelstunden: 九点一刻",
+      "summary": "刻 (kè) ist eine Viertelstunde: 九点一刻 „Viertel nach neun“ (9:15), 九点三刻 „Viertel vor zehn“ (9:45).",
+      "explain": [
+        "刻 steht wie 分 hinter 点: 八点一刻 (8:15). Gezählt wird ab der vollen Stunde, darum ist 九点三刻 9:45, regional auch „dreiviertel zehn“.",
+        "Für halb sagt man 半, nicht 两刻: 九点半. Statt 一刻 und 三刻 hört man oft auch die Minuten: 九点十五, 九点四十五.",
+        "Als Dauer heißt es 一刻钟 (yí kè zhōng) „eine Viertelstunde“, genauso gut 十五分钟: 浩然迟到了十五分钟。 Haoran kam fünfzehn Minuten zu spät."
+      ],
+      "patterns": [
+        {
+          "form": "… 点一刻",
+          "de": "Viertel nach …"
+        },
+        {
+          "form": "… 点三刻",
+          "de": "Viertel vor … (der nächsten Stunde)"
+        },
+        {
+          "form": "一刻钟 (yí kè zhōng)",
+          "de": "eine Viertelstunde"
+        }
+      ],
+      "examples": [
+        "h3-l10-s16",
+        "h3-l10-s17"
+      ],
+      "pitfalls": [
+        "Die Zahl vor 刻 zählt Viertelstunden: 九点三刻 ist 9:45, nicht 9:03 wie 九点三分."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g26",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Mittagsschlaf im Büro",
+      "summary": "In China ist es seit Langem üblich, nach dem Mittagessen im Büro kurz zu schlafen: 午睡 (wǔshuì).",
+      "explain": [
+        "Viele schlafen mit dem Kopf auf dem Schreibtisch, 趴在桌子上 (pā zài zhuōzi shang). Manche Firmen stellen Liegen oder Klappbetten auf, und es gibt eigene Kissen für den Schreibtisch.",
+        "Ein Spruch dazu: 中午不睡，下午崩溃 (zhōngwǔ bú shuì xiàwǔ bēngkuì), „wer mittags nicht schläft, bricht nachmittags zusammen“. Als Ausrüstung gelten Ohrstöpsel, Augenmaske, Kissen und Decke.",
+        "Ärzte raten zu 20 bis 30 Minuten und nicht nach 15 Uhr. Mit dem Kopf auf dem Tisch drückt man auf Nerven. Wer nachts genug schläft und tagsüber fit ist, muss mittags nicht schlafen."
+      ],
+      "patterns": [
+        {
+          "form": "午睡 (wǔshuì)",
+          "de": "Mittagsschlaf; mittags schlafen"
+        },
+        {
+          "form": "午休 (wǔxiū)",
+          "de": "Mittagspause"
+        },
+        {
+          "form": "睡一会儿",
+          "de": "ein bisschen schlafen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g27",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 170",
+      "title": "Früh oder spät: 八点就来了, 九点半才到",
+      "summary": "就 (jiù) vor dem Verb heißt „schon“: früher oder schneller als gedacht. 才 (cái) heißt „erst“: später oder langsamer als gedacht.",
+      "explain": [
+        "Die Zeit steht vor 就 oder 才: 老李八点就来了。 Lao Li war schon um acht da. 浩然九点半才到。 Haoran kam erst um halb zehn.",
+        "Nach 就 steht meist 了 am Satzende, nach 才 nicht: 他十点才下班, ohne 了. Vorwurfsvoll fragt man: 你怎么现在才来？ Warum kommst du erst jetzt?",
+        "Das geht auch mit Dauer und Mühe: 十分钟就到了 „war schon nach zehn Minuten da“, 我等了半天，他才来 „ich habe ewig gewartet, bis er endlich kam“. 才 kennst du auch als „gerade erst“ (我们才搬来)."
+      ],
+      "patterns": [
+        {
+          "form": "Zeit + 就 + Verb + 了",
+          "de": "schon (früher als gedacht)"
+        },
+        {
+          "form": "Zeit + 才 + Verb",
+          "de": "erst (später als gedacht)"
+        },
+        {
+          "form": "怎么现在才 + Verb？",
+          "de": "warum erst jetzt?"
+        }
+      ],
+      "examples": [
+        "h3-l10-s30",
+        "h3-l10-s31",
+        "h3-l10-s32",
+        "h3-l10-s33"
+      ],
+      "pitfalls": [
+        "Nach 才 kein 了: 他九点半才到, nicht 他九点半才到了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g28",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 209, 154, 181",
+      "title": "Geht das? 打得开 (dǎ de kāi), 打不开",
+      "summary": "Steht 不 zwischen Verb und Ergebnis, geht es nicht: 打不开 „geht nicht auf, geht nicht an“. 打得开 (dǎ de kāi) heißt „lässt sich öffnen“.",
+      "explain": [
+        "打开 heißt „öffnen, einschalten“. Mit 不 in der Mitte sagt man, dass es nicht geht: 电脑打不开。 Der Computer geht nicht an.",
+        "Mit dem leichten de wie in 跑得快 (pǎo de kuài) sagt man, dass es geht. Das hört man seltener als die Form mit 不, oft in Fragen: 今天的工作你做得完吗？ Schaffst du die Arbeit von heute?",
+        "So auch mit anderen Ergebnissen und Richtungen: 看不见 „kann nicht sehen“, 邮件发不出去 „die E-Mail geht nicht raus“. Auch 完成 nimmt 不 in die Mitte: 完不成 „wird nicht fertig“.",
+        "Verneint wird mit 不, nicht mit 没: 我看不见 „ich kann es nicht sehen“, aber 我没看见 „ich habe es nicht gesehen“."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 不 + Ergebnis",
+          "de": "es geht nicht: 打不开, 做不完"
+        },
+        {
+          "form": "打得开 (dǎ de kāi), 做得完 (zuò de wán)",
+          "de": "es geht, man schafft es"
+        },
+        {
+          "form": "Verb + 不 + 出去 / 进来 …",
+          "de": "kommt nicht hinaus, herein …"
+        }
+      ],
+      "examples": [
+        "h3-l11-s15",
+        "h3-l11-s16",
+        "h3-l11-s17",
+        "h3-l11-s18"
+      ],
+      "pitfalls": [
+        "„Ich verstehe es nicht“ heißt 我听不懂 oder 我看不懂, nicht 我不能懂.",
+        "Ein Ding steht hinten oder vorn, nie in der Mitte: 我打不开门 oder 门我打不开."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g29",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 214",
+      "title": "Doch, oder? 不是 … 吗？",
+      "summary": "不是 … 吗？ fragt nach etwas, das man schon für sicher hält: 你不是收到邮件了吗？ Du hast die E-Mail doch bekommen, oder?",
+      "explain": [
+        "不是 steht vor dem, was man für wahr hält, 吗 am Ende. Gemeint ist das Gegenteil der Verneinung: 会议不是九点一刻吗？ Ist die Sitzung nicht um Viertel nach neun?",
+        "Oft klingt Erstaunen oder ein leiser Vorwurf mit: 经理不是说今天必须发吗？ Hat der Chef nicht gesagt, dass sie heute raus muss?",
+        "Auf Deutsch passen „doch“, „…, oder?“ und „nicht“ in der Frage. Wer zustimmt, sagt einfach 是啊 „ja, eben“."
+      ],
+      "patterns": [
+        {
+          "form": "不是 + Aussage + 吗？",
+          "de": "… doch …, oder?"
+        },
+        {
+          "form": "Subjekt + 不是 + Verb … 吗？",
+          "de": "hat … nicht …?"
+        }
+      ],
+      "examples": [
+        "h3-l11-s29",
+        "h3-l11-s30",
+        "h3-l11-s33"
+      ],
+      "pitfalls": [
+        "你不是认识他吗？ heißt „du kennst ihn doch“, nicht „kennst du ihn nicht?“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g30",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 206",
+      "title": "Ausdenken, erinnern, aufschreiben: 想出, 想起, 写下",
+      "summary": "出, 起 und 下 nach dem Verb sagen, was dabei herauskommt oder bleibt: 想出 „sich ausdenken“, 想起 (xiǎngqǐ) „sich erinnern“, 写下 „aufschreiben“.",
+      "explain": [
+        "出 (chū) heißt „heraus“: Beim Nachdenken kommt etwas Neues heraus. 浩然想出了一个好办法。 Haoran hat sich eine gute Lösung ausgedacht.",
+        "起 (qǐ) holt etwas zurück ins Gedächtnis, meist als 想起来: 我想起来了！ Jetzt fällt es mir wieder ein. Mit einem Ding danach sagt man 想起 (xiǎngqǐ): 想起他的名字.",
+        "下 (xià) heißt hier „nieder, fest“: 写下 „aufschreiben, festhalten“, oft auch 写下来. 请写下你的办法。 Bitte schreib deine Lösung auf."
+      ],
+      "patterns": [
+        {
+          "form": "想出 + Lösung",
+          "de": "sich ausdenken"
+        },
+        {
+          "form": "想起来 / 想起 (xiǎngqǐ) + Ding",
+          "de": "sich wieder erinnern"
+        },
+        {
+          "form": "写下 / 写下来",
+          "de": "aufschreiben"
+        }
+      ],
+      "examples": [
+        "h3-l12-s08",
+        "h3-l12-s10",
+        "h3-l12-s11"
+      ],
+      "pitfalls": [
+        "想出 bringt Neues hervor, 想起来 holt Bekanntes zurück: 想出办法 „eine Lösung finden“, 想起名字 „sich an den Namen erinnern“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g31",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 172",
+      "title": "Für, an, über: 为, 向, 关于",
+      "summary": "为 (wèi) „für“ nennt, wem etwas zugutekommt, 向 „an, gegenüber“ die Person, an die man sich wendet, 关于 (guānyú) „über“ das Thema.",
+      "explain": [
+        "为 steht vor dem Verb: 经理为大家买了咖啡。 Der Chef hat für alle Kaffee gekauft. Mit 的 beschreibt es ein Ding: 这是我为你买的。 Das habe ich für dich gekauft.",
+        "向 kennst du als „in Richtung“. Vor einer Person heißt es auch „an, gegenüber“: 浩然向经理介绍了他的办法。 Haoran hat dem Chef seine Lösung vorgestellt. 向老李学习 heißt „von Lao Li lernen“.",
+        "关于 steht vor dem Thema, oft am Satzanfang: 关于这个难题，… Zu diesem schwierigen Problem … Mit 的 steht es vor einem Nomen: 一个关于中国的电影 ein Film über China."
+      ],
+      "patterns": [
+        {
+          "form": "为 + Person / Sache + Verb",
+          "de": "für … tun"
+        },
+        {
+          "form": "向 + Person + Verb",
+          "de": "an jemanden, von jemandem"
+        },
+        {
+          "form": "关于 + Thema",
+          "de": "über, zu …"
+        }
+      ],
+      "examples": [
+        "h3-l12-s22",
+        "h3-l12-s23",
+        "h3-l12-s24",
+        "h3-l12-s25"
+      ],
+      "pitfalls": [
+        "为 steht vor dem Verb, nicht am Ende: 我为你买了咖啡, nicht 我买了咖啡为你.",
+        "关于 heißt nur „über ein Thema“, nicht „über, mehr als“ bei Zahlen."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g32",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 200, 152",
+      "title": "Zeit für …: 该 … 了",
+      "summary": "该 (gāi) + Verb + 了 heißt „es ist Zeit, zu …“: 八点了，该上班了。 Es ist acht, Zeit für die Arbeit.",
+      "explain": [
+        "该 steht vor dem Verb, 了 am Satzende. Davor sagt man oft, warum es Zeit ist: 十二点了，该吃午饭了。 Mit Subjekt: 我该走了。 Ich muss jetzt los.",
+        "该 allein heißt „sollen“, etwa in einer Frage: 我们该怎么办？ Was sollen wir tun? Steht eine Person dahinter, heißt es „an der Reihe sein“: 该你了！ Du bist dran!",
+        "应该 (yīnggāi) heißt ebenfalls „sollen“ und kommt später. Für „jetzt ist es Zeit“ nimmt man 该 … 了."
+      ],
+      "patterns": [
+        {
+          "form": "该 + Verb + 了",
+          "de": "es ist Zeit, zu …"
+        },
+        {
+          "form": "该 + Verb",
+          "de": "sollen"
+        },
+        {
+          "form": "该 + Person + 了",
+          "de": "… ist dran"
+        }
+      ],
+      "examples": [
+        "h3-l13-s02",
+        "h3-l13-s03",
+        "h3-l13-s04"
+      ],
+      "pitfalls": [
+        "该 steht vor dem Verb: 我该走了, nicht 我走该了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g33",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 237, 178",
+      "title": "Wenn …, dann: 如果 … 就 …",
+      "summary": "如果 (rúguǒ) leitet die Bedingung ein, 就 (jiù) steht im zweiten Teil vor dem Verb: 如果经理同意，我们就去旅游。",
+      "explain": [
+        "如果 steht am Anfang des ersten Teils, 就 im zweiten Teil nach dem Subjekt: 如果明天下雨，我们就不去了。 Wenn es morgen regnet, gehen wir nicht. Die Zeit kann auch vor 如果 stehen: 明天如果下雨，…",
+        "Hat der zweite Teil kein Subjekt, steht 就 vorn: 如果你有时间，就跟我们一起去吧。 Eine Frage braucht kein 就: 如果经理不同意，怎么办？",
+        "就 kennst du als „gleich“ (就在前面) und „schon“ (八点就来了). Hier heißt es „dann“. Im Deutschen fehlt „dann“ oft, im Chinesischen steht 就 meist."
+      ],
+      "patterns": [
+        {
+          "form": "如果 + Bedingung，Subjekt + 就 + Verb",
+          "de": "wenn …, dann …"
+        },
+        {
+          "form": "如果 …，就 + Verb …",
+          "de": "wenn …, dann … (ohne Subjekt)"
+        },
+        {
+          "form": "如果 …，怎么办？",
+          "de": "und wenn …?"
+        }
+      ],
+      "examples": [
+        "h3-l13-s15",
+        "h3-l13-s16",
+        "h3-l13-s17",
+        "h3-l13-s18"
+      ],
+      "pitfalls": [
+        "就 steht nach dem Subjekt: 如果下雨，我们就不去, nicht 如果下雨，就我们不去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g34",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 235, 178",
+      "title": "Nicht nur …, sondern auch: 不但 … 而且 …",
+      "summary": "不但 (búdàn) im ersten Teil und 而且 (érqiě) im zweiten heißen „nicht nur …, sondern auch“: 这家饭馆不但便宜，而且很好吃。",
+      "explain": [
+        "Haben beide Teile dasselbe Subjekt, steht es vor 不但: 浩然不但想休息，而且想去旅游。 Haoran will sich nicht nur ausruhen, sondern auch verreisen.",
+        "Sind die Subjekte verschieden, steht 不但 vor dem ersten, und im zweiten Teil kommt oft 也 dazu: 不但浩然想去，而且丽娜和欣怡也想去。",
+        "而且 allein heißt „und außerdem“: 这儿很安静，而且离公司很近。 Hier ist es ruhig und außerdem nah an der Firma."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 不但 A，而且 B",
+          "de": "nicht nur A, sondern auch B"
+        },
+        {
+          "form": "不但 + Subjekt 1 …，而且 + Subjekt 2 + 也 …",
+          "de": "nicht nur der eine, auch der andere"
+        },
+        {
+          "form": "…，而且 …",
+          "de": "und außerdem …"
+        }
+      ],
+      "examples": [
+        "h3-l13-s28",
+        "h3-l13-s29",
+        "h3-l13-s30",
+        "h3-l13-s31"
+      ],
+      "pitfalls": [
+        "Die Stellung ändert den Sinn: 他不但会说中文 „er kann nicht nur Chinesisch“, 不但他会说中文 „nicht nur er kann Chinesisch“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

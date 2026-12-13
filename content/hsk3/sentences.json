@@ -6335,6 +6335,2874 @@
       "spoken": "chao1 shi4/zai4/yin2 hang2/he2/xiao3 qu1/zhong1 jian1 .",
       "de": "Der Supermarkt liegt zwischen Bank und Wohnanlage.",
       "of": "h3-l09-s12"
+    },
+    {
+      "id": "h3-l10-s01",
+      "zh": "浩然和同事们一起吃午饭。",
+      "words": [
+        "浩然|hao4 ran2",
+        "和|he2",
+        "同事|tong2 shi4",
+        "们|men5",
+        "一起|yi4 qi3",
+        "吃|chi1",
+        "午饭|wu3 fan4"
+      ],
+      "spoken": "hao4 ran2/he2/tong2 shi4/men5/yi4 qi3/chi1/wu3 fan4 .",
+      "de": "Haoran isst mit den Kollegen zu Mittag."
+    },
+    {
+      "id": "h3-l10-s02",
+      "zh": "大家都叫他老李。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "叫|jiao4",
+        "他|ta1",
+        "老|lao3",
+        "李|li3"
+      ],
+      "spoken": "da4 jia1/dou1/jiao4/ta1/lao2/li3 .",
+      "de": "Alle nennen ihn Lao Li."
+    },
+    {
+      "id": "h3-l10-s03",
+      "zh": "老李叫浩然小刘。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "叫|jiao4",
+        "浩然|hao4 ran2",
+        "小|xiao3",
+        "刘|liu2"
+      ],
+      "spoken": "lao2/li3/jiao4/hao4 ran2/xiao3/liu2 .",
+      "de": "Lao Li nennt Haoran Xiao Liu."
+    },
+    {
+      "id": "h3-l10-s04",
+      "zh": "老李是经理的老朋友。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "是|shi4",
+        "经理|jing1 li3",
+        "的|de5",
+        "老|lao3",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "lao2/li3/shi4/jing1 li3/de5/lao3/peng2 you5 .",
+      "de": "Lao Li ist ein alter Freund des Chefs."
+    },
+    {
+      "id": "h3-l10-s05",
+      "zh": "我们的经理很忙。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "经理|jing1 li3",
+        "很|hen3",
+        "忙|mang2"
+      ],
+      "spoken": "wo3 men5/de5/jing1 li2/hen3/mang2 .",
+      "de": "Unser Chef hat viel zu tun."
+    },
+    {
+      "id": "h3-l10-s06",
+      "zh": "小刘，你来一下！",
+      "words": [
+        "小|xiao3",
+        "刘|liu2",
+        "你|ni3",
+        "来|lai2",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "xiao3/liu2 , ni3/lai2/yi2 xia4 !",
+      "de": "Xiao Liu, komm mal kurz!"
+    },
+    {
+      "id": "h3-l10-s07",
+      "zh": "我们是老同学。",
+      "words": [
+        "我们|wo3 men5",
+        "是|shi4",
+        "老|lao3",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "wo3 men5/shi4/lao3/tong2 xue2 .",
+      "de": "Wir waren zusammen in der Schule.",
+      "lit": "Wir sind alte Mitschüler."
+    },
+    {
+      "id": "h3-l10-v01",
+      "zh": "大家都叫她小王。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "叫|jiao4",
+        "她|ta1",
+        "小|xiao3",
+        "王|wang2"
+      ],
+      "spoken": "da4 jia1/dou1/jiao4/ta1/xiao3/wang2 .",
+      "de": "Alle nennen sie Xiao Wang.",
+      "of": "h3-l10-s02"
+    },
+    {
+      "id": "h3-l10-s08",
+      "zh": "浩然的办公室在八层。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "办公室|ban4 gong1 shi4",
+        "在|zai4",
+        "八|ba1",
+        "层|ceng2"
+      ],
+      "spoken": "hao4 ran2/de5/ban4 gong1 shi4/zai4/ba1/ceng2 .",
+      "de": "Haorans Büro ist im siebten Stock.",
+      "lit": "Haorans Büro ist im 8. Geschoss."
+    },
+    {
+      "id": "h3-l10-s09",
+      "zh": "经理在办公室吗？",
+      "words": [
+        "经理|jing1 li3",
+        "在|zai4",
+        "办公室|ban4 gong1 shi4",
+        "吗|ma5"
+      ],
+      "spoken": "jing1 li3/zai4/ban4 gong1 shi4/ma5 ?",
+      "de": "Ist der Chef im Büro?"
+    },
+    {
+      "id": "h3-l10-s10",
+      "zh": "我们今天上午开会。",
+      "words": [
+        "我们|wo3 men5",
+        "今天|jin1 tian1",
+        "上午|shang4 wu3",
+        "开会|kai1 hui4"
+      ],
+      "spoken": "wo3 men5/jin1 tian1/shang4 wu3/kai1 hui4 .",
+      "de": "Wir haben heute Vormittag eine Sitzung.",
+      "alt": [
+        "今天上午我们开会。",
+        "今天我们上午开会。"
+      ]
+    },
+    {
+      "id": "h3-l10-s11",
+      "zh": "经理在会议室等我们。",
+      "words": [
+        "经理|jing1 li3",
+        "在|zai4",
+        "会议|hui4 yi4",
+        "室|shi4",
+        "等|deng3",
+        "我们|wo3 men5"
+      ],
+      "spoken": "jing1 li3/zai4/hui4 yi4/shi4/deng2/wo3 men5 .",
+      "de": "Der Chef wartet im Sitzungsraum auf uns."
+    },
+    {
+      "id": "h3-l10-s12",
+      "zh": "星期一的会议很长。",
+      "words": [
+        "星期|xing1 qi1",
+        "一|yi1",
+        "的|de5",
+        "会议|hui4 yi4",
+        "很|hen3",
+        "长|chang2"
+      ],
+      "spoken": "xing1 qi1/yi1/de5/hui4 yi4/hen3/chang2 .",
+      "de": "Die Sitzung am Montag ist sehr lang."
+    },
+    {
+      "id": "h3-l10-s13",
+      "zh": "经理让浩然去他的办公室。",
+      "words": [
+        "经理|jing1 li3",
+        "让|rang4",
+        "浩然|hao4 ran2",
+        "去|qu4",
+        "他|ta1",
+        "的|de5",
+        "办公室|ban4 gong1 shi4"
+      ],
+      "spoken": "jing1 li3/rang4/hao4 ran2/qu4/ta1/de5/ban4 gong1 shi4 .",
+      "de": "Der Chef bittet Haoran in sein Büro."
+    },
+    {
+      "id": "h3-l10-s14",
+      "zh": "开会的时候不能玩手机。",
+      "words": [
+        "开会|kai1 hui4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "不|bu4",
+        "能|neng2",
+        "玩|wan2",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "kai1 hui4/de5/shi2 hou5/bu4/neng2/wan2/shou3 ji1 .",
+      "de": "Während der Sitzung darf man nicht am Handy spielen."
+    },
+    {
+      "id": "h3-l10-s15",
+      "zh": "办公室里有空调吗？",
+      "words": [
+        "办公室|ban4 gong1 shi4",
+        "里|li3",
+        "有|you3",
+        "空调|kong1 tiao2",
+        "吗|ma5"
+      ],
+      "spoken": "ban4 gong1 shi4/li5/you3/kong1 tiao2/ma5 ?",
+      "de": "Gibt es im Büro eine Klimaanlage?"
+    },
+    {
+      "id": "h3-l10-s16",
+      "zh": "会议九点一刻开始。",
+      "words": [
+        "会议|hui4 yi4",
+        "九|jiu3",
+        "点|dian3",
+        "一|yi1",
+        "刻|ke4",
+        "开始|kai1 shi3"
+      ],
+      "spoken": "hui4 yi4/jiu2/dian3/yi2/ke4/kai1 shi3 .",
+      "de": "Die Sitzung beginnt um Viertel nach neun.",
+      "alt": [
+        "九点一刻会议开始。"
+      ]
+    },
+    {
+      "id": "h3-l10-s17",
+      "zh": "现在九点三刻了。",
+      "words": [
+        "现在|xian4 zai4",
+        "九|jiu3",
+        "点|dian3",
+        "三|san1",
+        "刻|ke4",
+        "了|le5"
+      ],
+      "spoken": "xian4 zai4/jiu2/dian3/san1/ke4/le5 .",
+      "de": "Jetzt ist es schon Viertel vor zehn."
+    },
+    {
+      "id": "h3-l10-s18",
+      "zh": "浩然迟到了十五分钟。",
+      "words": [
+        "浩然|hao4 ran2",
+        "迟到|chi2 dao4",
+        "了|le5",
+        "十|shi2",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "hao4 ran2/chi2 dao4/le5/shi2/wu3/fen1 zhong1 .",
+      "de": "Haoran kam fünfzehn Minuten zu spät."
+    },
+    {
+      "id": "h3-l10-s19",
+      "zh": "对不起，我迟到了！",
+      "words": [
+        "对不起|dui4 bu5 qi3",
+        "我|wo3",
+        "迟到|chi2 dao4",
+        "了|le5"
+      ],
+      "spoken": "dui4 bu5 qi3 , wo3/chi2 dao4/le5 !",
+      "de": "Entschuldigung, ich bin zu spät!"
+    },
+    {
+      "id": "h3-l10-s20",
+      "zh": "明天别迟到！",
+      "words": [
+        "明天|ming2 tian1",
+        "别|bie2",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "ming2 tian1/bie2/chi2 dao4 !",
+      "de": "Komm morgen nicht zu spät!"
+    },
+    {
+      "id": "h3-l10-s21",
+      "zh": "我们八点一刻见吧。",
+      "words": [
+        "我们|wo3 men5",
+        "八|ba1",
+        "点|dian3",
+        "一|yi1",
+        "刻|ke4",
+        "见|jian4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/ba1/dian3/yi2/ke4/jian4/ba5 .",
+      "de": "Treffen wir uns um Viertel nach acht.",
+      "alt": [
+        "八点一刻我们见吧。"
+      ]
+    },
+    {
+      "id": "h3-l10-s22",
+      "zh": "浩然每天都迟到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "hao4 ran2/mei3/tian1/dou1/chi2 dao4 .",
+      "de": "Haoran kommt jeden Tag zu spät.",
+      "alt": [
+        "每天浩然都迟到。"
+      ]
+    },
+    {
+      "id": "h3-l10-v02",
+      "zh": "会议十点一刻开始。",
+      "words": [
+        "会议|hui4 yi4",
+        "十|shi2",
+        "点|dian3",
+        "一|yi1",
+        "刻|ke4",
+        "开始|kai1 shi3"
+      ],
+      "spoken": "hui4 yi4/shi2/dian3/yi2/ke4/kai1 shi3 .",
+      "de": "Die Sitzung beginnt um Viertel nach zehn.",
+      "alt": [
+        "十点一刻会议开始。"
+      ],
+      "of": "h3-l10-s16"
+    },
+    {
+      "id": "h3-l10-v03",
+      "zh": "对不起，我们迟到了！",
+      "words": [
+        "对不起|dui4 bu5 qi3",
+        "我们|wo3 men5",
+        "迟到|chi2 dao4",
+        "了|le5"
+      ],
+      "spoken": "dui4 bu5 qi3 , wo3 men5/chi2 dao4/le5 !",
+      "de": "Entschuldigung, wir sind zu spät!",
+      "of": "h3-l10-s19"
+    },
+    {
+      "id": "h3-l10-s23",
+      "zh": "会议地点在哪儿？",
+      "words": [
+        "会议|hui4 yi4",
+        "地点|di4 dian3",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "hui4 yi4/di4 dian3/zai4/na3 r5 ?",
+      "de": "Wo findet die Sitzung statt?"
+    },
+    {
+      "id": "h3-l10-s24",
+      "zh": "会议地点是三层的会议室。",
+      "words": [
+        "会议|hui4 yi4",
+        "地点|di4 dian3",
+        "是|shi4",
+        "三|san1",
+        "层|ceng2",
+        "的|de5",
+        "会议|hui4 yi4",
+        "室|shi4"
+      ],
+      "spoken": "hui4 yi4/di4 dian3/shi4/san1/ceng2/de5/hui4 yi4/shi4 .",
+      "de": "Die Sitzung ist im Sitzungsraum im zweiten Stock.",
+      "lit": "Der Ort der Sitzung ist der Sitzungsraum im 3. Geschoss."
+    },
+    {
+      "id": "h3-l10-s25",
+      "zh": "浩然平时八点半到办公室。",
+      "words": [
+        "浩然|hao4 ran2",
+        "平时|ping2 shi2",
+        "八|ba1",
+        "点|dian3",
+        "半|ban4",
+        "到|dao4",
+        "办公室|ban4 gong1 shi4"
+      ],
+      "spoken": "hao4 ran2/ping2 shi2/ba1/dian3/ban4/dao4/ban4 gong1 shi4 .",
+      "de": "Normalerweise ist Haoran um halb neun im Büro.",
+      "alt": [
+        "平时浩然八点半到办公室。",
+        "平时八点半浩然到办公室。"
+      ]
+    },
+    {
+      "id": "h3-l10-s26",
+      "zh": "平时我坐地铁上班。",
+      "words": [
+        "平时|ping2 shi2",
+        "我|wo3",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "ping2 shi2/wo3/zuo4/di4 tie3/shang4 ban1 .",
+      "de": "Normalerweise fahre ich mit der U-Bahn zur Arbeit.",
+      "alt": [
+        "我平时坐地铁上班。"
+      ]
+    },
+    {
+      "id": "h3-l10-s27",
+      "zh": "你平时几点吃午饭？",
+      "words": [
+        "你|ni3",
+        "平时|ping2 shi2",
+        "几|ji3",
+        "点|dian3",
+        "吃|chi1",
+        "午饭|wu3 fan4"
+      ],
+      "spoken": "ni3/ping2 shi2/ji2/dian3/chi1/wu3 fan4 ?",
+      "de": "Wann isst du normalerweise zu Mittag?",
+      "alt": [
+        "平时你几点吃午饭？"
+      ]
+    },
+    {
+      "id": "h3-l10-s28",
+      "zh": "你知道会议地点吗？",
+      "words": [
+        "你|ni3",
+        "知道|zhi1 dao4",
+        "会议|hui4 yi4",
+        "地点|di4 dian3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/zhi1 dao4/hui4 yi4/di4 dian3/ma5 ?",
+      "de": "Weißt du, wo die Sitzung ist?"
+    },
+    {
+      "id": "h3-l10-s29",
+      "zh": "我们在老地方见吧。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "老|lao3",
+        "地方|di4 fang5",
+        "见|jian4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zai4/lao3/di4 fang5/jian4/ba5 .",
+      "de": "Treffen wir uns am üblichen Ort.",
+      "lit": "Treffen wir uns am alten Ort."
+    },
+    {
+      "id": "h3-l10-v04",
+      "zh": "老李平时七点半到办公室。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "平时|ping2 shi2",
+        "七|qi1",
+        "点|dian3",
+        "半|ban4",
+        "到|dao4",
+        "办公室|ban4 gong1 shi4"
+      ],
+      "spoken": "lao2/li3/ping2 shi2/qi1/dian3/ban4/dao4/ban4 gong1 shi4 .",
+      "de": "Normalerweise ist Lao Li um halb acht im Büro.",
+      "alt": [
+        "平时老李七点半到办公室。",
+        "平时七点半老李到办公室。"
+      ],
+      "of": "h3-l10-s25"
+    },
+    {
+      "id": "h3-l10-v05",
+      "zh": "经理在办公室等我们。",
+      "words": [
+        "经理|jing1 li3",
+        "在|zai4",
+        "办公室|ban4 gong1 shi4",
+        "等|deng3",
+        "我们|wo3 men5"
+      ],
+      "spoken": "jing1 li3/zai4/ban4 gong1 shi4/deng2/wo3 men5 .",
+      "de": "Der Chef wartet im Büro auf uns.",
+      "of": "h3-l10-s11"
+    },
+    {
+      "id": "h3-l10-s30",
+      "zh": "老李八点就来了。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "八|ba1",
+        "点|dian3",
+        "就|jiu4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "lao2/li3/ba1/dian3/jiu4/lai2/le5 .",
+      "de": "Lao Li war schon um acht da.",
+      "alt": [
+        "八点老李就来了。"
+      ]
+    },
+    {
+      "id": "h3-l10-s31",
+      "zh": "浩然九点半才到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "九|jiu3",
+        "点|dian3",
+        "半|ban4",
+        "才|cai2",
+        "到|dao4"
+      ],
+      "spoken": "hao4 ran2/jiu2/dian3/ban4/cai2/dao4 .",
+      "de": "Haoran kam erst um halb zehn.",
+      "alt": [
+        "九点半浩然才到。"
+      ]
+    },
+    {
+      "id": "h3-l10-s32",
+      "zh": "你怎么现在才来？",
+      "words": [
+        "你|ni3",
+        "怎么|zen3 me5",
+        "现在|xian4 zai4",
+        "才|cai2",
+        "来|lai2"
+      ],
+      "spoken": "ni2/zen3 me5/xian4 zai4/cai2/lai2 ?",
+      "de": "Warum kommst du erst jetzt?"
+    },
+    {
+      "id": "h3-l10-s33",
+      "zh": "坐地铁，十分钟就到了。",
+      "words": [
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "就|jiu4",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "zuo4/di4 tie3 , shi2/fen1 zhong1/jiu4/dao4/le5 .",
+      "de": "Mit der U-Bahn ist man schon in zehn Minuten da."
+    },
+    {
+      "id": "h3-l10-s34",
+      "zh": "经理七点半就到办公室了。",
+      "words": [
+        "经理|jing1 li3",
+        "七|qi1",
+        "点|dian3",
+        "半|ban4",
+        "就|jiu4",
+        "到|dao4",
+        "办公室|ban4 gong1 shi4",
+        "了|le5"
+      ],
+      "spoken": "jing1 li3/qi1/dian3/ban4/jiu4/dao4/ban4 gong1 shi4/le5 .",
+      "de": "Der Chef war schon um halb acht im Büro.",
+      "alt": [
+        "七点半经理就到办公室了。"
+      ]
+    },
+    {
+      "id": "h3-l10-s35",
+      "zh": "昨天浩然十点才下班。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "浩然|hao4 ran2",
+        "十|shi2",
+        "点|dian3",
+        "才|cai2",
+        "下班|xia4 ban1"
+      ],
+      "spoken": "zuo2 tian1/hao4 ran2/shi2/dian3/cai2/xia4 ban1 .",
+      "de": "Gestern hatte Haoran erst um zehn Feierabend.",
+      "alt": [
+        "浩然昨天十点才下班。"
+      ]
+    },
+    {
+      "id": "h3-l10-s36",
+      "zh": "我等了半天，他才来。",
+      "words": [
+        "我|wo3",
+        "等|deng3",
+        "了|le5",
+        "半天|ban4 tian1",
+        "他|ta1",
+        "才|cai2",
+        "来|lai2"
+      ],
+      "spoken": "wo2/deng3/le5/ban4 tian1 , ta1/cai2/lai2 .",
+      "de": "Ich habe ewig gewartet, bis er endlich kam."
+    },
+    {
+      "id": "h3-l10-v06",
+      "zh": "老李七点半就来了。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "七|qi1",
+        "点|dian3",
+        "半|ban4",
+        "就|jiu4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "lao2/li3/qi1/dian3/ban4/jiu4/lai2/le5 .",
+      "de": "Lao Li war schon um halb acht da.",
+      "alt": [
+        "七点半老李就来了。"
+      ],
+      "of": "h3-l10-s30"
+    },
+    {
+      "id": "h3-l10-v07",
+      "zh": "浩然十点才到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "十|shi2",
+        "点|dian3",
+        "才|cai2",
+        "到|dao4"
+      ],
+      "spoken": "hao4 ran2/shi2/dian3/cai2/dao4 .",
+      "de": "Haoran kam erst um zehn.",
+      "alt": [
+        "十点浩然才到。"
+      ],
+      "of": "h3-l10-s31"
+    },
+    {
+      "id": "h3-l10-s37",
+      "zh": "最近大家都很忙。",
+      "words": [
+        "最近|zui4 jin4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "很|hen3",
+        "忙|mang2"
+      ],
+      "spoken": "zui4 jin4/da4 jia1/dou1/hen3/mang2 .",
+      "de": "In letzter Zeit haben alle viel zu tun.",
+      "alt": [
+        "大家最近都很忙。"
+      ]
+    },
+    {
+      "id": "h3-l10-s38",
+      "zh": "平时中午浩然在办公室睡一会儿。",
+      "words": [
+        "平时|ping2 shi2",
+        "中午|zhong1 wu3",
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "办公室|ban4 gong1 shi4",
+        "睡|shui4",
+        "一会儿|yi2 hui4 r5"
+      ],
+      "spoken": "ping2 shi2/zhong1 wu3/hao4 ran2/zai4/ban4 gong1 shi4/shui4/yi2 hui4 r5 .",
+      "de": "Normalerweise schläft Haoran mittags ein bisschen im Büro.",
+      "alt": [
+        "浩然平时中午在办公室睡一会儿。",
+        "平时浩然中午在办公室睡一会儿。"
+      ]
+    },
+    {
+      "id": "h3-l10-s39",
+      "zh": "中午不睡，下午很累。",
+      "words": [
+        "中午|zhong1 wu3",
+        "不|bu4",
+        "睡|shui4",
+        "下午|xia4 wu3",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "zhong1 wu3/bu2/shui4 , xia4 wu2/hen3/lei4 .",
+      "de": "Wer mittags nicht schläft, ist nachmittags sehr müde."
+    },
+    {
+      "id": "h3-l10-s40",
+      "zh": "老李平时在椅子上睡。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "平时|ping2 shi2",
+        "在|zai4",
+        "椅子|yi3 zi5",
+        "上|shang4",
+        "睡|shui4"
+      ],
+      "spoken": "lao2/li3/ping2 shi2/zai4/yi3 zi5/shang5/shui4 .",
+      "de": "Lao Li schläft normalerweise auf seinem Stuhl.",
+      "alt": [
+        "平时老李在椅子上睡。"
+      ]
+    },
+    {
+      "id": "h3-l10-s41",
+      "zh": "浩然最近很累。",
+      "words": [
+        "浩然|hao4 ran2",
+        "最近|zui4 jin4",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "hao4 ran2/zui4 jin4/hen3/lei4 .",
+      "de": "Haoran ist in letzter Zeit sehr müde.",
+      "alt": [
+        "最近浩然很累。"
+      ]
+    },
+    {
+      "id": "h3-l10-v08",
+      "zh": "最近大家都很累。",
+      "words": [
+        "最近|zui4 jin4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "zui4 jin4/da4 jia1/dou1/hen3/lei4 .",
+      "de": "In letzter Zeit sind alle sehr müde.",
+      "alt": [
+        "大家最近都很累。"
+      ],
+      "of": "h3-l10-s37"
+    },
+    {
+      "id": "h3-l10-v09",
+      "zh": "平时中午老李在办公室睡一会儿。",
+      "words": [
+        "平时|ping2 shi2",
+        "中午|zhong1 wu3",
+        "老|lao3",
+        "李|li3",
+        "在|zai4",
+        "办公室|ban4 gong1 shi4",
+        "睡|shui4",
+        "一会儿|yi2 hui4 r5"
+      ],
+      "spoken": "ping2 shi2/zhong1 wu2/lao2/li3/zai4/ban4 gong1 shi4/shui4/yi2 hui4 r5 .",
+      "de": "Normalerweise schläft Lao Li mittags ein bisschen im Büro.",
+      "alt": [
+        "老李平时中午在办公室睡一会儿。",
+        "平时老李中午在办公室睡一会儿。"
+      ],
+      "of": "h3-l10-s38"
+    },
+    {
+      "id": "h3-l11-s01",
+      "zh": "我的电脑不开机了！",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "电脑|dian4 nao3",
+        "不|bu4",
+        "开机|kai1 ji1",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/dian4 nao3/bu4/kai1 ji1/le5 !",
+      "de": "Mein Computer startet nicht mehr!"
+    },
+    {
+      "id": "h3-l11-s02",
+      "zh": "下班的时候，你要关机。",
+      "words": [
+        "下班|xia4 ban1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "你|ni3",
+        "要|yao4",
+        "关机|guan1 ji1"
+      ],
+      "spoken": "xia4 ban1/de5/shi2 hou5 , ni3/yao4/guan1 ji1 .",
+      "de": "Wenn du Feierabend machst, musst du den Computer ausschalten."
+    },
+    {
+      "id": "h3-l11-s03",
+      "zh": "手机关机了。",
+      "words": [
+        "手机|shou3 ji1",
+        "关机|guan1 ji1",
+        "了|le5"
+      ],
+      "spoken": "shou3 ji1/guan1 ji1/le5 .",
+      "de": "Das Handy ist aus."
+    },
+    {
+      "id": "h3-l11-s04",
+      "zh": "我的电脑不行了，太旧了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "电脑|dian4 nao3",
+        "不行|bu4 xing2",
+        "了|le5",
+        "太|tai4",
+        "旧|jiu4",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/dian4 nao3/bu4 xing2/le5 , tai4/jiu4/le5 .",
+      "de": "Mein Computer taugt nichts mehr, er ist zu alt."
+    },
+    {
+      "id": "h3-l11-s05",
+      "zh": "电脑开机要多长时间？",
+      "words": [
+        "电脑|dian4 nao3",
+        "开机|kai1 ji1",
+        "要|yao4",
+        "多|duo1",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "dian4 nao3/kai1 ji1/yao4/duo1/chang2/shi2 jian1 ?",
+      "de": "Wie lange braucht der Computer zum Hochfahren?"
+    },
+    {
+      "id": "h3-l11-s06",
+      "zh": "不行，今天我没有时间。",
+      "words": [
+        "不行|bu4 xing2",
+        "今天|jin1 tian1",
+        "我|wo3",
+        "没有|mei2 you3",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "bu4 xing2 , jin1 tian1/wo3/mei2 you3/shi2 jian1 .",
+      "de": "Geht nicht, heute habe ich keine Zeit.",
+      "alt": [
+        "不行，我今天没有时间。"
+      ]
+    },
+    {
+      "id": "h3-l11-s07",
+      "zh": "开会的时候请关机。",
+      "words": [
+        "开会|kai1 hui4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "请|qing3",
+        "关机|guan1 ji1"
+      ],
+      "spoken": "kai1 hui4/de5/shi2 hou5/qing3/guan1 ji1 .",
+      "de": "Bitte schaltet in der Sitzung die Handys aus."
+    },
+    {
+      "id": "h3-l11-v01",
+      "zh": "电脑关机了。",
+      "words": [
+        "电脑|dian4 nao3",
+        "关机|guan1 ji1",
+        "了|le5"
+      ],
+      "spoken": "dian4 nao3/guan1 ji1/le5 .",
+      "de": "Der Computer ist aus.",
+      "of": "h3-l11-s03"
+    },
+    {
+      "id": "h3-l11-v02",
+      "zh": "浩然的电脑不开机了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "电脑|dian4 nao3",
+        "不|bu4",
+        "开机|kai1 ji1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/dian4 nao3/bu4/kai1 ji1/le5 .",
+      "de": "Haorans Computer startet nicht mehr.",
+      "of": "h3-l11-s01"
+    },
+    {
+      "id": "h3-l11-s08",
+      "zh": "我要给经理发邮件。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "给|gei3",
+        "经理|jing1 li3",
+        "发|fa1",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "wo3/yao4/gei3/jing1 li3/fa1/you2 jian4 .",
+      "de": "Ich muss dem Chef eine E-Mail schicken."
+    },
+    {
+      "id": "h3-l11-s09",
+      "zh": "你的邮箱是什么？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "邮箱|you2 xiang1",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/de5/you2 xiang1/shi4/shen2 me5 ?",
+      "de": "Wie lautet deine E-Mail-Adresse?"
+    },
+    {
+      "id": "h3-l11-s10",
+      "zh": "邮件发了吗？",
+      "words": [
+        "邮件|you2 jian4",
+        "发|fa1",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "you2 jian4/fa1/le5/ma5 ?",
+      "de": "Ist die E-Mail raus?"
+    },
+    {
+      "id": "h3-l11-s11",
+      "zh": "我用手机发邮件。",
+      "words": [
+        "我|wo3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "发|fa1",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "wo3/yong4/shou3 ji1/fa1/you2 jian4 .",
+      "de": "Ich schicke die E-Mail mit dem Handy."
+    },
+    {
+      "id": "h3-l11-s12",
+      "zh": "我的邮箱里有很多邮件。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "邮箱|you2 xiang1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "wo3/de5/you2 xiang1/li5/you2/hen3/duo1/you2 jian4 .",
+      "de": "In meinem Postfach sind viele E-Mails."
+    },
+    {
+      "id": "h3-l11-s13",
+      "zh": "请把邮件发给我。",
+      "words": [
+        "请|qing3",
+        "把|ba3",
+        "邮件|you2 jian4",
+        "发|fa1",
+        "给|gei3",
+        "我|wo3"
+      ],
+      "spoken": "qing2/ba3/you2 jian4/fa1/gei2/wo3 .",
+      "de": "Bitte schick mir die E-Mail."
+    },
+    {
+      "id": "h3-l11-s14",
+      "zh": "你发的邮件我看了。",
+      "words": [
+        "你|ni3",
+        "发|fa1",
+        "的|de5",
+        "邮件|you2 jian4",
+        "我|wo3",
+        "看|kan4",
+        "了|le5"
+      ],
+      "spoken": "ni3/fa1/de5/you2 jian4/wo3/kan4/le5 .",
+      "de": "Deine E-Mail habe ich gelesen."
+    },
+    {
+      "id": "h3-l11-v03",
+      "zh": "我要给老李发邮件。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "给|gei3",
+        "老|lao3",
+        "李|li3",
+        "发|fa1",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "wo3/yao4/gei2/lao2/li3/fa1/you2 jian4 .",
+      "de": "Ich muss Lao Li eine E-Mail schicken.",
+      "of": "h3-l11-s08"
+    },
+    {
+      "id": "h3-l11-s15",
+      "zh": "电脑打不开，怎么办？",
+      "words": [
+        "电脑|dian4 nao3",
+        "打|da3",
+        "不|bu4",
+        "开|kai1",
+        "怎么办|zen3 me5 ban4"
+      ],
+      "spoken": "dian4 nao2/da3/bu5/kai1 , zen3 me5 ban4 ?",
+      "de": "Der Computer geht nicht an, was mache ich jetzt?"
+    },
+    {
+      "id": "h3-l11-s16",
+      "zh": "邮件发不出去。",
+      "words": [
+        "邮件|you2 jian4",
+        "发|fa1",
+        "不|bu4",
+        "出去|chu1 qu4"
+      ],
+      "spoken": "you2 jian4/fa1/bu5/chu1 qu5 .",
+      "de": "Die E-Mail geht nicht raus."
+    },
+    {
+      "id": "h3-l11-s17",
+      "zh": "今天的工作你做得完吗？",
+      "words": [
+        "今天|jin1 tian1",
+        "的|de5",
+        "工作|gong1 zuo4",
+        "你|ni3",
+        "做|zuo4",
+        "得|de5",
+        "完|wan2",
+        "吗|ma5"
+      ],
+      "spoken": "jin1 tian1/de5/gong1 zuo4/ni3/zuo4/de5/wan2/ma5 ?",
+      "de": "Schaffst du die Arbeit von heute?"
+    },
+    {
+      "id": "h3-l11-s18",
+      "zh": "这么多工作，今天完不成。",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "工作|gong1 zuo4",
+        "今天|jin1 tian1",
+        "完|wan2|完成",
+        "不|bu4",
+        "成|cheng2|完成"
+      ],
+      "spoken": "zhe4 me5/duo1/gong1 zuo4 , jin1 tian1/wan2/bu5/cheng2 .",
+      "de": "So viel Arbeit wird heute nicht fertig."
+    },
+    {
+      "id": "h3-l11-s19",
+      "zh": "工作完成了吗？",
+      "words": [
+        "工作|gong1 zuo4",
+        "完成|wan2 cheng2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "gong1 zuo4/wan2 cheng2/le5/ma5 ?",
+      "de": "Ist die Arbeit erledigt?"
+    },
+    {
+      "id": "h3-l11-s20",
+      "zh": "我看不见，字太小了。",
+      "words": [
+        "我|wo3",
+        "看|kan4",
+        "不|bu4",
+        "见|jian4",
+        "字|zi4",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5"
+      ],
+      "spoken": "wo3/kan4/bu5/jian4 , zi4/tai4/xiao3/le5 .",
+      "de": "Ich kann es nicht sehen, die Schrift ist zu klein."
+    },
+    {
+      "id": "h3-l11-s21",
+      "zh": "门关不上。",
+      "words": [
+        "门|men2",
+        "关|guan1",
+        "不|bu4",
+        "上|shang4"
+      ],
+      "spoken": "men2/guan1/bu5/shang4 .",
+      "de": "Die Tür geht nicht zu."
+    },
+    {
+      "id": "h3-l11-v04",
+      "zh": "邮件发得出去吗？",
+      "words": [
+        "邮件|you2 jian4",
+        "发|fa1",
+        "得|de5",
+        "出去|chu1 qu4",
+        "吗|ma5"
+      ],
+      "spoken": "you2 jian4/fa1/de5/chu1 qu5/ma5 ?",
+      "de": "Geht die E-Mail raus?",
+      "of": "h3-l11-s16"
+    },
+    {
+      "id": "h3-l11-v05",
+      "zh": "这么多饺子，你吃得完吗？",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "饺子|jiao3 zi5",
+        "你|ni3",
+        "吃|chi1",
+        "得|de5",
+        "完|wan2",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 me5/duo1/jiao3 zi5 , ni3/chi1/de5/wan2/ma5 ?",
+      "de": "Schaffst du so viele Jiaozi?",
+      "of": "h3-l11-s17"
+    },
+    {
+      "id": "h3-l11-s22",
+      "zh": "给经理的邮件今天必须发。",
+      "words": [
+        "给|gei3",
+        "经理|jing1 li3",
+        "的|de5",
+        "邮件|you2 jian4",
+        "今天|jin1 tian1",
+        "必须|bi4 xu1",
+        "发|fa1"
+      ],
+      "spoken": "gei3/jing1 li3/de5/you2 jian4/jin1 tian1/bi4 xu1/fa1 .",
+      "de": "Die E-Mail an den Chef muss heute raus."
+    },
+    {
+      "id": "h3-l11-s23",
+      "zh": "我马上来！",
+      "words": [
+        "我|wo3",
+        "马上|ma3 shang4",
+        "来|lai2"
+      ],
+      "spoken": "wo2/ma3 shang4/lai2 !",
+      "de": "Ich komme sofort!"
+    },
+    {
+      "id": "h3-l11-s24",
+      "zh": "你必须马上去医院。",
+      "words": [
+        "你|ni3",
+        "必须|bi4 xu1",
+        "马上|ma3 shang4",
+        "去|qu4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "ni3/bi4 xu1/ma3 shang4/qu4/yi1 yuan4 .",
+      "de": "Du musst sofort ins Krankenhaus."
+    },
+    {
+      "id": "h3-l11-s25",
+      "zh": "经理马上就到。",
+      "words": [
+        "经理|jing1 li3",
+        "马上|ma3 shang4",
+        "就|jiu4",
+        "到|dao4"
+      ],
+      "spoken": "jing1 li2/ma3 shang4/jiu4/dao4 .",
+      "de": "Der Chef ist gleich da."
+    },
+    {
+      "id": "h3-l11-s26",
+      "zh": "你马上给他打电话。",
+      "words": [
+        "你|ni3",
+        "马上|ma3 shang4",
+        "给|gei3",
+        "他|ta1",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "ni2/ma3 shang4/gei3/ta1/da3/dian4 hua4 .",
+      "de": "Ruf ihn sofort an."
+    },
+    {
+      "id": "h3-l11-s27",
+      "zh": "我必须先发邮件，然后去开会。",
+      "words": [
+        "我|wo3",
+        "必须|bi4 xu1",
+        "先|xian1",
+        "发|fa1",
+        "邮件|you2 jian4",
+        "然后|ran2 hou4",
+        "去|qu4",
+        "开会|kai1 hui4"
+      ],
+      "spoken": "wo3/bi4 xu1/xian1/fa1/you2 jian4 , ran2 hou4/qu4/kai1 hui4 .",
+      "de": "Ich muss zuerst die E-Mail schicken, dann gehe ich zur Sitzung."
+    },
+    {
+      "id": "h3-l11-s28",
+      "zh": "别着急，我马上帮你看看。",
+      "words": [
+        "别|bie2",
+        "着急|zhao2 ji2",
+        "我|wo3",
+        "马上|ma3 shang4",
+        "帮|bang1",
+        "你|ni3",
+        "看看|kan4 kan5"
+      ],
+      "spoken": "bie2/zhao2 ji2 , wo2/ma3 shang4/bang1/ni3/kan4 kan5 .",
+      "de": "Keine Aufregung, ich schaue es mir gleich für dich an."
+    },
+    {
+      "id": "h3-l11-v06",
+      "zh": "我马上去！",
+      "words": [
+        "我|wo3",
+        "马上|ma3 shang4",
+        "去|qu4"
+      ],
+      "spoken": "wo2/ma3 shang4/qu4 !",
+      "de": "Ich gehe sofort hin!",
+      "of": "h3-l11-s23"
+    },
+    {
+      "id": "h3-l11-v07",
+      "zh": "老李马上就到。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "马上|ma3 shang4",
+        "就|jiu4",
+        "到|dao4"
+      ],
+      "spoken": "lao2/li2/ma3 shang4/jiu4/dao4 .",
+      "de": "Lao Li ist gleich da.",
+      "of": "h3-l11-s25"
+    },
+    {
+      "id": "h3-l11-s29",
+      "zh": "你不是收到邮件了吗？",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "是|shi4",
+        "收到|shou1 dao4",
+        "邮件|you2 jian4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/bu2/shi4/shou1 dao4/you2 jian4/le5/ma5 ?",
+      "de": "Du hast die E-Mail doch bekommen, oder?"
+    },
+    {
+      "id": "h3-l11-s30",
+      "zh": "经理不是说今天必须发吗？",
+      "words": [
+        "经理|jing1 li3",
+        "不|bu4",
+        "是|shi4",
+        "说|shuo1",
+        "今天|jin1 tian1",
+        "必须|bi4 xu1",
+        "发|fa1",
+        "吗|ma5"
+      ],
+      "spoken": "jing1 li3/bu2/shi4/shuo1/jin1 tian1/bi4 xu1/fa1/ma5 ?",
+      "de": "Hat der Chef nicht gesagt, dass sie heute raus muss?"
+    },
+    {
+      "id": "h3-l11-s31",
+      "zh": "我没收到你的邮件。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "收到|shou1 dao4",
+        "你|ni3",
+        "的|de5",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "wo3/mei2/shou1 dao4/ni3/de5/you2 jian4 .",
+      "de": "Ich habe deine E-Mail nicht bekommen."
+    },
+    {
+      "id": "h3-l11-s32",
+      "zh": "他还没回答我的问题。",
+      "words": [
+        "他|ta1",
+        "还|hai2",
+        "没|mei2",
+        "回答|hui2 da2",
+        "我|wo3",
+        "的|de5",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "ta1/hai2/mei2/hui2 da2/wo3/de5/wen4 ti2 .",
+      "de": "Er hat meine Frage noch nicht beantwortet."
+    },
+    {
+      "id": "h3-l11-s33",
+      "zh": "会议不是九点一刻吗？",
+      "words": [
+        "会议|hui4 yi4",
+        "不|bu4",
+        "是|shi4",
+        "九|jiu3",
+        "点|dian3",
+        "一|yi1",
+        "刻|ke4",
+        "吗|ma5"
+      ],
+      "spoken": "hui4 yi4/bu2/shi4/jiu2/dian3/yi2/ke4/ma5 ?",
+      "de": "Ist die Sitzung nicht um Viertel nach neun?"
+    },
+    {
+      "id": "h3-l11-s34",
+      "zh": "请回答我的问题。",
+      "words": [
+        "请|qing3",
+        "回答|hui2 da2",
+        "我|wo3",
+        "的|de5",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "qing3/hui2 da2/wo3/de5/wen4 ti2 .",
+      "de": "Bitte beantworte meine Frage."
+    },
+    {
+      "id": "h3-l11-s35",
+      "zh": "收到了，谢谢！",
+      "words": [
+        "收到|shou1 dao4",
+        "了|le5",
+        "谢谢|xie4 xie5"
+      ],
+      "spoken": "shou1 dao4/le5 , xie4 xie5 !",
+      "de": "Ist angekommen, danke!"
+    },
+    {
+      "id": "h3-l11-s36",
+      "zh": "你不是认识老李吗？",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "是|shi4",
+        "认识|ren4 shi5",
+        "老|lao3",
+        "李|li3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/bu2/shi4/ren4 shi5/lao2/li3/ma5 ?",
+      "de": "Du kennst Lao Li doch, oder?"
+    },
+    {
+      "id": "h3-l11-s37",
+      "zh": "你在干什么？",
+      "words": [
+        "你|ni3",
+        "在|zai4",
+        "干|gan4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/zai4/gan4/shen2 me5 ?",
+      "de": "Was treibst du da?"
+    },
+    {
+      "id": "h3-l11-s38",
+      "zh": "电脑打不开，浩然用手机发了邮件。",
+      "words": [
+        "电脑|dian4 nao3",
+        "打|da3",
+        "不|bu4",
+        "开|kai1",
+        "浩然|hao4 ran2",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "发|fa1",
+        "了|le5",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "dian4 nao2/da3/bu5/kai1 , hao4 ran2/yong4/shou3 ji1/fa1/le5/you2 jian4 .",
+      "de": "Der Computer ging nicht an, also schickte Haoran die E-Mail mit dem Handy."
+    },
+    {
+      "id": "h3-l11-s39",
+      "zh": "经理没收到，浩然发错了邮箱！",
+      "words": [
+        "经理|jing1 li3",
+        "没|mei2",
+        "收到|shou1 dao4",
+        "浩然|hao4 ran2",
+        "发|fa1",
+        "错|cuo4",
+        "了|le5",
+        "邮箱|you2 xiang1"
+      ],
+      "spoken": "jing1 li3/mei2/shou1 dao4 , hao4 ran2/fa1/cuo4/le5/you2 xiang1 !",
+      "de": "Der Chef hat nichts bekommen: Haoran hat sie an die falsche Adresse geschickt!"
+    },
+    {
+      "id": "h3-l11-s40",
+      "zh": "我们一起干吧！",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "干|gan4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/gan4/ba5 !",
+      "de": "Packen wir es zusammen an!"
+    },
+    {
+      "id": "h3-l11-s41",
+      "zh": "今天的工作都干完了。",
+      "words": [
+        "今天|jin1 tian1",
+        "的|de5",
+        "工作|gong1 zuo4",
+        "都|dou1",
+        "干|gan4",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "jin1 tian1/de5/gong1 zuo4/dou1/gan4/wan2/le5 .",
+      "de": "Die ganze Arbeit von heute ist erledigt."
+    },
+    {
+      "id": "h3-l11-s42",
+      "zh": "你不是说电脑坏了吗？",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "是|shi4",
+        "说|shuo1",
+        "电脑|dian4 nao3",
+        "坏|huai4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/bu2/shi4/shuo1/dian4 nao3/huai4/le5/ma5 ?",
+      "de": "Hast du nicht gesagt, der Computer ist kaputt?"
+    },
+    {
+      "id": "h3-l11-v08",
+      "zh": "会议不是十点吗？",
+      "words": [
+        "会议|hui4 yi4",
+        "不|bu4",
+        "是|shi4",
+        "十|shi2",
+        "点|dian3",
+        "吗|ma5"
+      ],
+      "spoken": "hui4 yi4/bu2/shi4/shi2/dian3/ma5 ?",
+      "de": "Ist die Sitzung nicht um zehn?",
+      "of": "h3-l11-s33"
+    },
+    {
+      "id": "h3-l11-v09",
+      "zh": "我没收到经理的邮件。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "收到|shou1 dao4",
+        "经理|jing1 li3",
+        "的|de5",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "wo3/mei2/shou1 dao4/jing1 li3/de5/you2 jian4 .",
+      "de": "Ich habe die E-Mail vom Chef nicht bekommen.",
+      "of": "h3-l11-s31"
+    },
+    {
+      "id": "h3-l11-v10",
+      "zh": "他们在干什么？",
+      "words": [
+        "他们|ta1 men5",
+        "在|zai4",
+        "干|gan4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ta1 men5/zai4/gan4/shen2 me5 ?",
+      "de": "Was treiben die da?",
+      "of": "h3-l11-s37"
+    },
+    {
+      "id": "h3-l12-s01",
+      "zh": "我们遇到了一个难题。",
+      "words": [
+        "我们|wo3 men5",
+        "遇到|yu4 dao4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "难题|nan2 ti2"
+      ],
+      "spoken": "wo3 men5/yu4 dao4/le5/yi2/ge5/nan2 ti2 .",
+      "de": "Wir stehen vor einem schwierigen Problem.",
+      "lit": "Wir sind auf ein schwieriges Problem gestoßen."
+    },
+    {
+      "id": "h3-l12-s02",
+      "zh": "会议太长，工作都做不完。",
+      "words": [
+        "会议|hui4 yi4",
+        "太|tai4",
+        "长|chang2",
+        "工作|gong1 zuo4",
+        "都|dou1",
+        "做|zuo4",
+        "不|bu4",
+        "完|wan2"
+      ],
+      "spoken": "hui4 yi4/tai4/chang2 , gong1 zuo4/dou1/zuo4/bu5/wan2 .",
+      "de": "Die Sitzungen sind zu lang, wir werden mit der Arbeit nicht fertig."
+    },
+    {
+      "id": "h3-l12-s03",
+      "zh": "这件事很重要。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "很|hen3",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "zhe4/jian4/shi4/hen3/zhong4 yao4 .",
+      "de": "Diese Sache ist sehr wichtig."
+    },
+    {
+      "id": "h3-l12-s04",
+      "zh": "我在路上遇到了老李。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "路上|lu4 shang5",
+        "遇到|yu4 dao4",
+        "了|le5",
+        "老|lao3",
+        "李|li3"
+      ],
+      "spoken": "wo3/zai4/lu4 shang5/yu4 dao4/le5/lao2/li3 .",
+      "de": "Unterwegs bin ich Lao Li begegnet."
+    },
+    {
+      "id": "h3-l12-s05",
+      "zh": "这是一个难题。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "难题|nan2 ti2"
+      ],
+      "spoken": "zhe4/shi4/yi2/ge5/nan2 ti2 .",
+      "de": "Das ist eine harte Nuss."
+    },
+    {
+      "id": "h3-l12-s06",
+      "zh": "什么最重要？",
+      "words": [
+        "什么|shen2 me5",
+        "最|zui4",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "shen2 me5/zui4/zhong4 yao4 ?",
+      "de": "Was ist am wichtigsten?"
+    },
+    {
+      "id": "h3-l12-s07",
+      "zh": "工作的时候遇到问题，可以问老李。",
+      "words": [
+        "工作|gong1 zuo4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "遇到|yu4 dao4",
+        "问题|wen4 ti2",
+        "可以|ke3 yi3",
+        "问|wen4",
+        "老|lao3",
+        "李|li3"
+      ],
+      "spoken": "gong1 zuo4/de5/shi2 hou5/yu4 dao4/wen4 ti2 , ke2 yi3/wen4/lao2/li3 .",
+      "de": "Wenn du bei der Arbeit auf ein Problem stößt, kannst du Lao Li fragen."
+    },
+    {
+      "id": "h3-l12-v01",
+      "zh": "我们遇到了一个问题。",
+      "words": [
+        "我们|wo3 men5",
+        "遇到|yu4 dao4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "wo3 men5/yu4 dao4/le5/yi2/ge5/wen4 ti2 .",
+      "de": "Wir sind auf ein Problem gestoßen.",
+      "of": "h3-l12-s01"
+    },
+    {
+      "id": "h3-l12-v02",
+      "zh": "这个会议很重要。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "会议|hui4 yi4",
+        "很|hen3",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "zhe4/ge5/hui4 yi4/hen3/zhong4 yao4 .",
+      "de": "Diese Sitzung ist sehr wichtig.",
+      "of": "h3-l12-s03"
+    },
+    {
+      "id": "h3-l12-s08",
+      "zh": "浩然想出了一个好办法。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "出|chu1",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "好|hao3",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "hao4 ran2/xiang3/chu1/le5/yi2/ge5/hao3/ban4 fa3 .",
+      "de": "Haoran hat sich eine gute Lösung ausgedacht."
+    },
+    {
+      "id": "h3-l12-s09",
+      "zh": "这个问题怎么解决？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "问题|wen4 ti2",
+        "怎么|zen3 me5",
+        "解决|jie3 jue2"
+      ],
+      "spoken": "zhe4/ge5/wen4 ti2/zen3 me5/jie3 jue2 ?",
+      "de": "Wie lösen wir dieses Problem?"
+    },
+    {
+      "id": "h3-l12-s10",
+      "zh": "我想起来了！",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "wo2/xiang2/qi3 lai5/le5 !",
+      "de": "Jetzt fällt es mir wieder ein!"
+    },
+    {
+      "id": "h3-l12-s11",
+      "zh": "请写下你的办法。",
+      "words": [
+        "请|qing3",
+        "写|xie3",
+        "下|xia4",
+        "你|ni3",
+        "的|de5",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "qing2/xie3/xia4/ni3/de5/ban4 fa3 .",
+      "de": "Bitte schreib deine Lösung auf."
+    },
+    {
+      "id": "h3-l12-s12",
+      "zh": "老李把大家的办法都写下来了。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "把|ba3",
+        "大家|da4 jia1",
+        "的|de5",
+        "办法|ban4 fa3",
+        "都|dou1",
+        "写|xie3",
+        "下来|xia4 lai2",
+        "了|le5"
+      ],
+      "spoken": "lao2/li2/ba3/da4 jia1/de5/ban4 fa3/dou1/xie3/xia4 lai5/le5 .",
+      "de": "Lao Li hat die Vorschläge von allen aufgeschrieben."
+    },
+    {
+      "id": "h3-l12-s13",
+      "zh": "问题解决了！",
+      "words": [
+        "问题|wen4 ti2",
+        "解决|jie3 jue2",
+        "了|le5"
+      ],
+      "spoken": "wen4 ti2/jie3 jue2/le5 !",
+      "de": "Das Problem ist gelöst!"
+    },
+    {
+      "id": "h3-l12-s14",
+      "zh": "你有没有好办法？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "没有|mei2 you3",
+        "好|hao3",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "ni2/you3/mei2 you2/hao3/ban4 fa3 ?",
+      "de": "Weißt du eine gute Lösung?"
+    },
+    {
+      "id": "h3-l12-v03",
+      "zh": "老李想出了一个好办法。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "想|xiang3",
+        "出|chu1",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "好|hao3",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "lao2/li2/xiang3/chu1/le5/yi2/ge5/hao3/ban4 fa3 .",
+      "de": "Lao Li hat sich eine gute Lösung ausgedacht.",
+      "of": "h3-l12-s08"
+    },
+    {
+      "id": "h3-l12-v04",
+      "zh": "这个难题怎么解决？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "难题|nan2 ti2",
+        "怎么|zen3 me5",
+        "解决|jie3 jue2"
+      ],
+      "spoken": "zhe4/ge5/nan2 ti2/zen3 me5/jie3 jue2 ?",
+      "de": "Wie lösen wir dieses schwierige Problem?",
+      "of": "h3-l12-s09"
+    },
+    {
+      "id": "h3-l12-s15",
+      "zh": "我认为会议太长了。",
+      "words": [
+        "我|wo3",
+        "认为|ren4 wei2",
+        "会议|hui4 yi4",
+        "太|tai4",
+        "长|chang2",
+        "了|le5"
+      ],
+      "spoken": "wo3/ren4 wei2/hui4 yi4/tai4/chang2/le5 .",
+      "de": "Ich finde, die Sitzungen dauern zu lange."
+    },
+    {
+      "id": "h3-l12-s16",
+      "zh": "你同意吗？",
+      "words": [
+        "你|ni3",
+        "同意|tong2 yi4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/tong2 yi4/ma5 ?",
+      "de": "Bist du einverstanden?"
+    },
+    {
+      "id": "h3-l12-s17",
+      "zh": "老李不同意。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "不|bu4",
+        "同意|tong2 yi4"
+      ],
+      "spoken": "lao2/li3/bu4/tong2 yi4 .",
+      "de": "Lao Li ist nicht einverstanden."
+    },
+    {
+      "id": "h3-l12-s18",
+      "zh": "大家都认为这个办法不错。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "认为|ren4 wei2",
+        "这|zhe4",
+        "个|ge4",
+        "办法|ban4 fa3",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "da4 jia1/dou1/ren4 wei2/zhe4/ge5/ban4 fa3/bu2 cuo4 .",
+      "de": "Alle halten die Lösung für gut."
+    },
+    {
+      "id": "h3-l12-s19",
+      "zh": "经理同意了吗？",
+      "words": [
+        "经理|jing1 li3",
+        "同意|tong2 yi4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "jing1 li3/tong2 yi4/le5/ma5 ?",
+      "de": "Hat der Chef zugestimmt?"
+    },
+    {
+      "id": "h3-l12-s20",
+      "zh": "浩然认为开会的时候可以站着。",
+      "words": [
+        "浩然|hao4 ran2",
+        "认为|ren4 wei2",
+        "开会|kai1 hui4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "可以|ke3 yi3",
+        "站|zhan4",
+        "着|zhe5"
+      ],
+      "spoken": "hao4 ran2/ren4 wei2/kai1 hui4/de5/shi2 hou5/ke2 yi3/zhan4/zhe5 .",
+      "de": "Haoran meint, bei Sitzungen kann man auch stehen."
+    },
+    {
+      "id": "h3-l12-s21",
+      "zh": "你认为怎么样？",
+      "words": [
+        "你|ni3",
+        "认为|ren4 wei2",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/ren4 wei2/zen3 me5 yang4 ?",
+      "de": "Was meinst du dazu?"
+    },
+    {
+      "id": "h3-l12-v05",
+      "zh": "经理不同意。",
+      "words": [
+        "经理|jing1 li3",
+        "不|bu4",
+        "同意|tong2 yi4"
+      ],
+      "spoken": "jing1 li3/bu4/tong2 yi4 .",
+      "de": "Der Chef ist nicht einverstanden.",
+      "of": "h3-l12-s17"
+    },
+    {
+      "id": "h3-l12-v06",
+      "zh": "我认为会议太多了。",
+      "words": [
+        "我|wo3",
+        "认为|ren4 wei2",
+        "会议|hui4 yi4",
+        "太|tai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "wo3/ren4 wei2/hui4 yi4/tai4/duo1/le5 .",
+      "de": "Ich finde, es gibt zu viele Sitzungen.",
+      "of": "h3-l12-s15"
+    },
+    {
+      "id": "h3-l12-s22",
+      "zh": "关于这个难题，大家有什么办法？",
+      "words": [
+        "关于|guan1 yu2",
+        "这|zhe4",
+        "个|ge4",
+        "难题|nan2 ti2",
+        "大家|da4 jia1",
+        "有|you3",
+        "什么|shen2 me5",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "guan1 yu2/zhe4/ge5/nan2 ti2 , da4 jia1/you3/shen2 me5/ban4 fa3 ?",
+      "de": "Was habt ihr für Ideen zu diesem schwierigen Problem?"
+    },
+    {
+      "id": "h3-l12-s23",
+      "zh": "浩然向经理介绍了他的办法。",
+      "words": [
+        "浩然|hao4 ran2",
+        "向|xiang4",
+        "经理|jing1 li3",
+        "介绍|jie4 shao4",
+        "了|le5",
+        "他|ta1",
+        "的|de5",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "hao4 ran2/xiang4/jing1 li3/jie4 shao4/le5/ta1/de5/ban4 fa3 .",
+      "de": "Haoran hat dem Chef seine Lösung vorgestellt."
+    },
+    {
+      "id": "h3-l12-s24",
+      "zh": "经理为大家买了咖啡。",
+      "words": [
+        "经理|jing1 li3",
+        "为|wei4",
+        "大家|da4 jia1",
+        "买|mai3",
+        "了|le5",
+        "咖啡|ka1 fei1"
+      ],
+      "spoken": "jing1 li3/wei4/da4 jia1/mai3/le5/ka1 fei1 .",
+      "de": "Der Chef hat für alle Kaffee gekauft."
+    },
+    {
+      "id": "h3-l12-s25",
+      "zh": "这是一个关于中国的电影。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "关于|guan1 yu2",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "电影|dian4 ying3"
+      ],
+      "spoken": "zhe4/shi4/yi2/ge5/guan1 yu2/zhong1 guo2/de5/dian4 ying3 .",
+      "de": "Das ist ein Film über China."
+    },
+    {
+      "id": "h3-l12-s26",
+      "zh": "我们都向老李学习。",
+      "words": [
+        "我们|wo3 men5",
+        "都|dou1",
+        "向|xiang4",
+        "老|lao3",
+        "李|li3",
+        "学习|xue2 xi2"
+      ],
+      "spoken": "wo3 men5/dou1/xiang4/lao2/li3/xue2 xi2 .",
+      "de": "Wir lernen alle von Lao Li."
+    },
+    {
+      "id": "h3-l12-s27",
+      "zh": "关于会议的时间，你问一下经理。",
+      "words": [
+        "关于|guan1 yu2",
+        "会议|hui4 yi4",
+        "的|de5",
+        "时间|shi2 jian1",
+        "你|ni3",
+        "问|wen4",
+        "一下|yi2 xia4",
+        "经理|jing1 li3"
+      ],
+      "spoken": "guan1 yu2/hui4 yi4/de5/shi2 jian1 , ni3/wen4/yi2 xia4/jing1 li3 .",
+      "de": "Wegen der Uhrzeit der Sitzung frag bitte den Chef."
+    },
+    {
+      "id": "h3-l12-s28",
+      "zh": "这是我为你买的。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "为|wei4",
+        "你|ni3",
+        "买|mai3",
+        "的|de5"
+      ],
+      "spoken": "zhe4/shi4/wo3/wei4/ni2/mai3/de5 .",
+      "de": "Das habe ich für dich gekauft."
+    },
+    {
+      "id": "h3-l12-v07",
+      "zh": "浩然为大家买了包子。",
+      "words": [
+        "浩然|hao4 ran2",
+        "为|wei4",
+        "大家|da4 jia1",
+        "买|mai3",
+        "了|le5",
+        "包子|bao1 zi5"
+      ],
+      "spoken": "hao4 ran2/wei4/da4 jia1/mai3/le5/bao1 zi5 .",
+      "de": "Haoran hat für alle Baozi gekauft.",
+      "of": "h3-l12-s24"
+    },
+    {
+      "id": "h3-l12-v08",
+      "zh": "这是一本关于中国的书。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "本|ben3",
+        "关于|guan1 yu2",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "书|shu1"
+      ],
+      "spoken": "zhe4/shi4/yi4/ben3/guan1 yu2/zhong1 guo2/de5/shu1 .",
+      "de": "Das ist ein Buch über China.",
+      "of": "h3-l12-s25"
+    },
+    {
+      "id": "h3-l12-s29",
+      "zh": "浩然的办法是：把会议室的椅子都拿走！",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "办法|ban4 fa3",
+        "是|shi4",
+        "把|ba3",
+        "会议|hui4 yi4",
+        "室|shi4",
+        "的|de5",
+        "椅子|yi3 zi5",
+        "都|dou1",
+        "拿|na2",
+        "走|zou3"
+      ],
+      "spoken": "hao4 ran2/de5/ban4 fa3/shi4 : ba3/hui4 yi4/shi4/de5/yi3 zi5/dou1/na2/zou3 !",
+      "de": "Haorans Idee: alle Stühle aus dem Sitzungsraum holen!"
+    },
+    {
+      "id": "h3-l12-s30",
+      "zh": "经理决定，下个星期一开会不坐椅子。",
+      "words": [
+        "经理|jing1 li3",
+        "决定|jue2 ding4",
+        "下|xia4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "一|yi1",
+        "开会|kai1 hui4",
+        "不|bu4",
+        "坐|zuo4",
+        "椅子|yi3 zi5"
+      ],
+      "spoken": "jing1 li3/jue2 ding4 , xia4/ge5/xing1 qi1/yi1/kai1 hui4/bu2/zuo4/yi3 zi5 .",
+      "de": "Der Chef hat beschlossen: Bei der Sitzung nächsten Montag sitzt keiner."
+    },
+    {
+      "id": "h3-l12-s31",
+      "zh": "没有椅子，会议二十分钟就开完了。",
+      "words": [
+        "没有|mei2 you3",
+        "椅子|yi3 zi5",
+        "会议|hui4 yi4",
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "就|jiu4",
+        "开|kai1",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "mei2 you2/yi3 zi5 , hui4 yi4/er4/shi2/fen1 zhong1/jiu4/kai1/wan2/le5 .",
+      "de": "Ohne Stühle war die Sitzung schon nach zwanzig Minuten vorbei."
+    },
+    {
+      "id": "h3-l12-s32",
+      "zh": "你决定了吗？",
+      "words": [
+        "你|ni3",
+        "决定|jue2 ding4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jue2 ding4/le5/ma5 ?",
+      "de": "Hast du dich entschieden?"
+    },
+    {
+      "id": "h3-l12-s33",
+      "zh": "这件事你决定吧。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "你|ni3",
+        "决定|jue2 ding4",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4/jian4/shi4/ni3/jue2 ding4/ba5 .",
+      "de": "Entscheide du das."
+    },
+    {
+      "id": "h3-l13-s01",
+      "zh": "七月浩然想休假。",
+      "words": [
+        "七|qi1",
+        "月|yue4",
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "休假|xiu1 jia4"
+      ],
+      "spoken": "qi1/yue4/hao4 ran2/xiang3/xiu1 jia4 .",
+      "de": "Im Juli möchte Haoran Urlaub machen.",
+      "alt": [
+        "浩然七月想休假。"
+      ]
+    },
+    {
+      "id": "h3-l13-s02",
+      "zh": "八点了，该上班了。",
+      "words": [
+        "八|ba1",
+        "点|dian3",
+        "了|le5",
+        "该|gai1",
+        "上班|shang4 ban1",
+        "了|le5"
+      ],
+      "spoken": "ba1/dian3/le5 , gai1/shang4 ban1/le5 .",
+      "de": "Es ist acht, Zeit für die Arbeit."
+    },
+    {
+      "id": "h3-l13-s03",
+      "zh": "浩然工作了一年，该休假了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "工作|gong1 zuo4",
+        "了|le5",
+        "一|yi1",
+        "年|nian2",
+        "该|gai1",
+        "休假|xiu1 jia4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/gong1 zuo4/le5/yi4/nian2 , gai1/xiu1 jia4/le5 .",
+      "de": "Haoran hat ein Jahr gearbeitet, jetzt ist Urlaub dran."
+    },
+    {
+      "id": "h3-l13-s04",
+      "zh": "该你了！",
+      "words": [
+        "该|gai1",
+        "你|ni3",
+        "了|le5"
+      ],
+      "spoken": "gai1/ni3/le5 !",
+      "de": "Du bist dran!"
+    },
+    {
+      "id": "h3-l13-s05",
+      "zh": "十二点了，该吃午饭了。",
+      "words": [
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "了|le5",
+        "该|gai1",
+        "吃|chi1",
+        "午饭|wu3 fan4",
+        "了|le5"
+      ],
+      "spoken": "shi2/er4/dian3/le5 , gai1/chi1/wu3 fan4/le5 .",
+      "de": "Es ist zwölf, Zeit fürs Mittagessen."
+    },
+    {
+      "id": "h3-l13-s06",
+      "zh": "我们该怎么办？",
+      "words": [
+        "我们|wo3 men5",
+        "该|gai1",
+        "怎么办|zen3 me5 ban4"
+      ],
+      "spoken": "wo3 men5/gai1/zen3 me5 ban4 ?",
+      "de": "Was sollen wir tun?"
+    },
+    {
+      "id": "h3-l13-s07",
+      "zh": "我该走了。",
+      "words": [
+        "我|wo3",
+        "该|gai1",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wo3/gai1/zou3/le5 .",
+      "de": "Ich muss jetzt los."
+    },
+    {
+      "id": "h3-l13-v01",
+      "zh": "九点了，该开会了。",
+      "words": [
+        "九|jiu3",
+        "点|dian3",
+        "了|le5",
+        "该|gai1",
+        "开会|kai1 hui4",
+        "了|le5"
+      ],
+      "spoken": "jiu2/dian3/le5 , gai1/kai1 hui4/le5 .",
+      "de": "Es ist neun, Zeit für die Sitzung.",
+      "of": "h3-l13-s02"
+    },
+    {
+      "id": "h3-l13-v02",
+      "zh": "该我了！",
+      "words": [
+        "该|gai1",
+        "我|wo3",
+        "了|le5"
+      ],
+      "spoken": "gai1/wo3/le5 !",
+      "de": "Ich bin dran!",
+      "of": "h3-l13-s04"
+    },
+    {
+      "id": "h3-l13-s08",
+      "zh": "我想请三天假。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "请|qing3|请假",
+        "三|san1",
+        "天|tian1",
+        "假|jia4|请假"
+      ],
+      "spoken": "wo2/xiang2/qing3/san1/tian1/jia4 .",
+      "de": "Ich möchte drei Tage freinehmen."
+    },
+    {
+      "id": "h3-l13-s09",
+      "zh": "假期你想去哪儿？",
+      "words": [
+        "假期|jia4 qi1",
+        "你|ni3",
+        "想|xiang3",
+        "去|qu4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "jia4 qi1/ni2/xiang3/qu4/na3 r5 ?",
+      "de": "Wohin möchtest du in den Ferien?",
+      "alt": [
+        "你假期想去哪儿？"
+      ]
+    },
+    {
+      "id": "h3-l13-s10",
+      "zh": "欣怡七月也有假期。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "七|qi1",
+        "月|yue4",
+        "也|ye3",
+        "有|you3",
+        "假期|jia4 qi1"
+      ],
+      "spoken": "xin1 yi2/qi1/yue4/ye2/you3/jia4 qi1 .",
+      "de": "Xinyi hat im Juli auch Ferien.",
+      "alt": [
+        "七月欣怡也有假期。"
+      ]
+    },
+    {
+      "id": "h3-l13-s11",
+      "zh": "一个星期有五个工作日。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "有|you3",
+        "五|wu3",
+        "个|ge4",
+        "工作日|gong1 zuo4 ri4"
+      ],
+      "spoken": "yi2/ge5/xing1 qi1/you2/wu3/ge5/gong1 zuo4 ri4 .",
+      "de": "Eine Woche hat fünf Arbeitstage."
+    },
+    {
+      "id": "h3-l13-s12",
+      "zh": "你请假了吗？",
+      "words": [
+        "你|ni3",
+        "请假|qing3 jia4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/qing3 jia4/le5/ma5 ?",
+      "de": "Hast du Urlaub beantragt?"
+    },
+    {
+      "id": "h3-l13-s13",
+      "zh": "生病的时候要请假。",
+      "words": [
+        "生病|sheng1 bing4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "请假|qing3 jia4"
+      ],
+      "spoken": "sheng1 bing4/de5/shi2 hou5/yao4/qing3 jia4 .",
+      "de": "Wenn man krank ist, muss man sich krankmelden."
+    },
+    {
+      "id": "h3-l13-s14",
+      "zh": "我要请五个工作日的假。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "请|qing3|请假",
+        "五|wu3",
+        "个|ge4",
+        "工作日|gong1 zuo4 ri4",
+        "的|de5",
+        "假|jia4|请假"
+      ],
+      "spoken": "wo3/yao4/qing2/wu3/ge5/gong1 zuo4 ri4/de5/jia4 .",
+      "de": "Ich will fünf Arbeitstage freinehmen."
+    },
+    {
+      "id": "h3-l13-v03",
+      "zh": "我想请两天假。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "请|qing3|请假",
+        "两|liang3",
+        "天|tian1",
+        "假|jia4|请假"
+      ],
+      "spoken": "wo2/xiang2/qing2/liang3/tian1/jia4 .",
+      "de": "Ich möchte zwei Tage freinehmen.",
+      "of": "h3-l13-s08"
+    },
+    {
+      "id": "h3-l13-v04",
+      "zh": "假期你想做什么？",
+      "words": [
+        "假期|jia4 qi1",
+        "你|ni3",
+        "想|xiang3",
+        "做|zuo4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "jia4 qi1/ni2/xiang3/zuo4/shen2 me5 ?",
+      "de": "Was möchtest du in den Ferien machen?",
+      "alt": [
+        "你假期想做什么？"
+      ],
+      "of": "h3-l13-s09"
+    },
+    {
+      "id": "h3-l13-s15",
+      "zh": "如果经理同意，我们就去旅游。",
+      "words": [
+        "如果|ru2 guo3",
+        "经理|jing1 li3",
+        "同意|tong2 yi4",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "去|qu4",
+        "旅游|lv3 you2"
+      ],
+      "spoken": "ru2 guo3/jing1 li3/tong2 yi4 , wo3 men5/jiu4/qu4/lv3 you2 .",
+      "de": "Wenn der Chef einverstanden ist, verreisen wir."
+    },
+    {
+      "id": "h3-l13-s16",
+      "zh": "如果你有时间，就跟我们一起去吧。",
+      "words": [
+        "如果|ru2 guo3",
+        "你|ni3",
+        "有|you3",
+        "时间|shi2 jian1",
+        "就|jiu4",
+        "跟|gen1",
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "ru2 guo2/ni2/you3/shi2 jian1 , jiu4/gen1/wo3 men5/yi4 qi3/qu4/ba5 .",
+      "de": "Wenn du Zeit hast, komm doch mit."
+    },
+    {
+      "id": "h3-l13-s17",
+      "zh": "如果明天下雨，我们就不去了。",
+      "words": [
+        "如果|ru2 guo3",
+        "明天|ming2 tian1",
+        "下雨|xia4 yu3",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "不|bu4",
+        "去|qu4",
+        "了|le5"
+      ],
+      "spoken": "ru2 guo3/ming2 tian1/xia4 yu3 , wo3 men5/jiu4/bu2/qu4/le5 .",
+      "de": "Wenn es morgen regnet, gehen wir nicht.",
+      "alt": [
+        "明天如果下雨，我们就不去了。"
+      ]
+    },
+    {
+      "id": "h3-l13-s18",
+      "zh": "如果经理不同意，怎么办？",
+      "words": [
+        "如果|ru2 guo3",
+        "经理|jing1 li3",
+        "不|bu4",
+        "同意|tong2 yi4",
+        "怎么办|zen3 me5 ban4"
+      ],
+      "spoken": "ru2 guo3/jing1 li3/bu4/tong2 yi4 , zen3 me5 ban4 ?",
+      "de": "Und wenn der Chef nicht einverstanden ist?"
+    },
+    {
+      "id": "h3-l13-s19",
+      "zh": "如果你想休假，就早一点儿请假。",
+      "words": [
+        "如果|ru2 guo3",
+        "你|ni3",
+        "想|xiang3",
+        "休假|xiu1 jia4",
+        "就|jiu4",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "请假|qing3 jia4"
+      ],
+      "spoken": "ru2 guo2/ni2/xiang3/xiu1 jia4 , jiu4/zao3/yi4 dian2 r5/qing3 jia4 .",
+      "de": "Wenn du Urlaub machen willst, beantrag ihn etwas früher."
+    },
+    {
+      "id": "h3-l13-s20",
+      "zh": "如果电脑打不开，就用我的吧。",
+      "words": [
+        "如果|ru2 guo3",
+        "电脑|dian4 nao3",
+        "打|da3",
+        "不|bu4",
+        "开|kai1",
+        "就|jiu4",
+        "用|yong4",
+        "我|wo3",
+        "的|de5",
+        "吧|ba5"
+      ],
+      "spoken": "ru2 guo3/dian4 nao2/da3/bu5/kai1 , jiu4/yong4/wo3/de5/ba5 .",
+      "de": "Wenn dein Computer nicht angeht, nimm doch meinen."
+    },
+    {
+      "id": "h3-l13-s21",
+      "zh": "如果你不想去，就别去了。",
+      "words": [
+        "如果|ru2 guo3",
+        "你|ni3",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4",
+        "就|jiu4",
+        "别|bie2",
+        "去|qu4",
+        "了|le5"
+      ],
+      "spoken": "ru2 guo2/ni3/bu4/xiang3/qu4 , jiu4/bie2/qu4/le5 .",
+      "de": "Wenn du keine Lust hast, dann geh eben nicht."
+    },
+    {
+      "id": "h3-l13-v05",
+      "zh": "如果明天不下雨，我们就去公园。",
+      "words": [
+        "如果|ru2 guo3",
+        "明天|ming2 tian1",
+        "不|bu4",
+        "下雨|xia4 yu3",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "去|qu4",
+        "公园|gong1 yuan2"
+      ],
+      "spoken": "ru2 guo3/ming2 tian1/bu2/xia4 yu3 , wo3 men5/jiu4/qu4/gong1 yuan2 .",
+      "de": "Wenn es morgen nicht regnet, gehen wir in den Park.",
+      "alt": [
+        "明天如果不下雨，我们就去公园。"
+      ],
+      "of": "h3-l13-s17"
+    },
+    {
+      "id": "h3-l13-s22",
+      "zh": "后天我们开会。",
+      "words": [
+        "后天|hou4 tian1",
+        "我们|wo3 men5",
+        "开会|kai1 hui4"
+      ],
+      "spoken": "hou4 tian1/wo3 men5/kai1 hui4 .",
+      "de": "Übermorgen haben wir eine Sitzung.",
+      "alt": [
+        "我们后天开会。"
+      ]
+    },
+    {
+      "id": "h3-l13-s23",
+      "zh": "前天我给经理发了邮件。",
+      "words": [
+        "前天|qian2 tian1",
+        "我|wo3",
+        "给|gei3",
+        "经理|jing1 li3",
+        "发|fa1",
+        "了|le5",
+        "邮件|you2 jian4"
+      ],
+      "spoken": "qian2 tian1/wo2/gei3/jing1 li3/fa1/le5/you2 jian4 .",
+      "de": "Vorgestern habe ich dem Chef eine E-Mail geschickt.",
+      "alt": [
+        "我前天给经理发了邮件。"
+      ]
+    },
+    {
+      "id": "h3-l13-s24",
+      "zh": "后天是星期六，不是工作日。",
+      "words": [
+        "后天|hou4 tian1",
+        "是|shi4",
+        "星期|xing1 qi1",
+        "六|liu4",
+        "不|bu4",
+        "是|shi4",
+        "工作日|gong1 zuo4 ri4"
+      ],
+      "spoken": "hou4 tian1/shi4/xing1 qi1/liu4 , bu2/shi4/gong1 zuo4 ri4 .",
+      "de": "Übermorgen ist Samstag, kein Arbeitstag."
+    },
+    {
+      "id": "h3-l13-s25",
+      "zh": "前天是几号？",
+      "words": [
+        "前天|qian2 tian1",
+        "是|shi4",
+        "几|ji3",
+        "号|hao4"
+      ],
+      "spoken": "qian2 tian1/shi4/ji3/hao4 ?",
+      "de": "Der Wievielte war vorgestern?"
+    },
+    {
+      "id": "h3-l13-s26",
+      "zh": "后天你有时间吗？",
+      "words": [
+        "后天|hou4 tian1",
+        "你|ni3",
+        "有|you3",
+        "时间|shi2 jian1",
+        "吗|ma5"
+      ],
+      "spoken": "hou4 tian1/ni2/you3/shi2 jian1/ma5 ?",
+      "de": "Hast du übermorgen Zeit?",
+      "alt": [
+        "你后天有时间吗？"
+      ]
+    },
+    {
+      "id": "h3-l13-s27",
+      "zh": "如果经理同意，我们就七月去。",
+      "words": [
+        "如果|ru2 guo3",
+        "经理|jing1 li3",
+        "同意|tong2 yi4",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "七|qi1",
+        "月|yue4",
+        "去|qu4"
+      ],
+      "spoken": "ru2 guo3/jing1 li3/tong2 yi4 , wo3 men5/jiu4/qi1/yue4/qu4 .",
+      "de": "Wenn der Chef einverstanden ist, fahren wir im Juli.",
+      "alt": [
+        "如果经理同意，七月我们就去。"
+      ]
+    },
+    {
+      "id": "h3-l13-v06",
+      "zh": "前天我们开会了。",
+      "words": [
+        "前天|qian2 tian1",
+        "我们|wo3 men5",
+        "开会|kai1 hui4",
+        "了|le5"
+      ],
+      "spoken": "qian2 tian1/wo3 men5/kai1 hui4/le5 .",
+      "de": "Vorgestern hatten wir eine Sitzung.",
+      "alt": [
+        "我们前天开会了。"
+      ],
+      "of": "h3-l13-s22"
+    },
+    {
+      "id": "h3-l13-v07",
+      "zh": "后天是星期天，不是工作日。",
+      "words": [
+        "后天|hou4 tian1",
+        "是|shi4",
+        "星期天|xing1 qi1 tian1",
+        "不|bu4",
+        "是|shi4",
+        "工作日|gong1 zuo4 ri4"
+      ],
+      "spoken": "hou4 tian1/shi4/xing1 qi1 tian1 , bu2/shi4/gong1 zuo4 ri4 .",
+      "de": "Übermorgen ist Sonntag, kein Arbeitstag.",
+      "of": "h3-l13-s24"
+    },
+    {
+      "id": "h3-l13-s28",
+      "zh": "浩然不但想休息，而且想去旅游。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不但|bu2 dan4",
+        "想|xiang3",
+        "休息|xiu1 xi5",
+        "而且|er2 qie3",
+        "想|xiang3",
+        "去|qu4",
+        "旅游|lv3 you2"
+      ],
+      "spoken": "hao4 ran2/bu2 dan4/xiang3/xiu1 xi5 , er2 qie2/xiang3/qu4/lv3 you2 .",
+      "de": "Haoran will sich nicht nur ausruhen, sondern auch verreisen."
+    },
+    {
+      "id": "h3-l13-s29",
+      "zh": "不但浩然想去，而且丽娜和欣怡也想去。",
+      "words": [
+        "不但|bu2 dan4",
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "去|qu4",
+        "而且|er2 qie3",
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "也|ye3",
+        "想|xiang3",
+        "去|qu4"
+      ],
+      "spoken": "bu2 dan4/hao4 ran2/xiang3/qu4 , er2 qie3/li4 na4/he2/xin1 yi2/ye2/xiang3/qu4 .",
+      "de": "Nicht nur Haoran will hin, sondern auch Lena und Xinyi."
+    },
+    {
+      "id": "h3-l13-s30",
+      "zh": "这家饭馆不但便宜，而且很好吃。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "不但|bu2 dan4",
+        "便宜|pian2 yi5",
+        "而且|er2 qie3",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/bu2 dan4/pian2 yi5 , er2 qie2/hen2/hao3 chi1 .",
+      "de": "Dieses Restaurant ist nicht nur billig, sondern auch sehr lecker."
+    },
+    {
+      "id": "h3-l13-s31",
+      "zh": "老李不但会打篮球，而且打得很好。",
+      "words": [
+        "老|lao3",
+        "李|li3",
+        "不但|bu2 dan4",
+        "会|hui4",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "而且|er2 qie3",
+        "打|da3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "lao2/li3/bu2 dan4/hui4/da3/lan2 qiu2 , er2 qie2/da3/de5/hen2/hao3 .",
+      "de": "Lao Li kann nicht nur Basketball spielen, er spielt auch sehr gut."
+    },
+    {
+      "id": "h3-l13-s32",
+      "zh": "这个办法不但好，而且很方便。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "办法|ban4 fa3",
+        "不但|bu2 dan4",
+        "好|hao3",
+        "而且|er2 qie3",
+        "很|hen3",
+        "方便|fang1 bian4"
+      ],
+      "spoken": "zhe4/ge5/ban4 fa3/bu2 dan4/hao3 , er2 qie2/hen3/fang1 bian4 .",
+      "de": "Diese Lösung ist nicht nur gut, sondern auch sehr praktisch."
+    },
+    {
+      "id": "h3-l13-v08",
+      "zh": "这家饭馆不但便宜，而且很干净。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "不但|bu2 dan4",
+        "便宜|pian2 yi5",
+        "而且|er2 qie3",
+        "很|hen3",
+        "干净|gan1 jing4"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/bu2 dan4/pian2 yi5 , er2 qie2/hen3/gan1 jing4 .",
+      "de": "Dieses Restaurant ist nicht nur billig, sondern auch sehr sauber.",
+      "of": "h3-l13-s30"
+    },
+    {
+      "id": "h3-l13-v09",
+      "zh": "欣怡不但想休息，而且想去旅游。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "不但|bu2 dan4",
+        "想|xiang3",
+        "休息|xiu1 xi5",
+        "而且|er2 qie3",
+        "想|xiang3",
+        "去|qu4",
+        "旅游|lv3 you2"
+      ],
+      "spoken": "xin1 yi2/bu2 dan4/xiang3/xiu1 xi5 , er2 qie2/xiang3/qu4/lv3 you2 .",
+      "de": "Xinyi will sich nicht nur ausruhen, sondern auch verreisen.",
+      "of": "h3-l13-s28"
+    },
+    {
+      "id": "h3-l13-s33",
+      "zh": "当然可以！",
+      "words": [
+        "当然|dang1 ran2",
+        "可以|ke3 yi3"
+      ],
+      "spoken": "dang1 ran2/ke2 yi3 !",
+      "de": "Klar geht das!"
+    },
+    {
+      "id": "h3-l13-s34",
+      "zh": "丽娜和欣怡当然也想去。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "当然|dang1 ran2",
+        "也|ye3",
+        "想|xiang3",
+        "去|qu4"
+      ],
+      "spoken": "li4 na4/he2/xin1 yi2/dang1 ran2/ye2/xiang3/qu4 .",
+      "de": "Natürlich wollen Lena und Xinyi auch mit."
+    },
+    {
+      "id": "h3-l13-s35",
+      "zh": "我当然记得你！",
+      "words": [
+        "我|wo3",
+        "当然|dang1 ran2",
+        "记得|ji4 de5",
+        "你|ni3"
+      ],
+      "spoken": "wo3/dang1 ran2/ji4 de5/ni3 !",
+      "de": "Natürlich erinnere ich mich an dich!"
+    },
+    {
+      "id": "h3-l13-s36",
+      "zh": "浩然当然不想迟到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "当然|dang1 ran2",
+        "不|bu4",
+        "想|xiang3",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "hao4 ran2/dang1 ran2/bu4/xiang3/chi2 dao4 .",
+      "de": "Natürlich will Haoran nicht zu spät kommen."
+    },
+    {
+      "id": "h3-l13-s37",
+      "zh": "这件事当然很重要。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "当然|dang1 ran2",
+        "很|hen3",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "zhe4/jian4/shi4/dang1 ran2/hen3/zhong4 yao4 .",
+      "de": "Diese Sache ist natürlich sehr wichtig."
+    },
+    {
+      "id": "h3-l13-s38",
+      "zh": "他是我的老朋友，我当然帮他。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "老|lao3",
+        "朋友|peng2 you5",
+        "我|wo3",
+        "当然|dang1 ran2",
+        "帮|bang1",
+        "他|ta1"
+      ],
+      "spoken": "ta1/shi4/wo3/de5/lao3/peng2 you5 , wo3/dang1 ran2/bang1/ta1 .",
+      "de": "Er ist ein alter Freund, natürlich helfe ich ihm."
+    },
+    {
+      "id": "h3-l13-s39",
+      "zh": "我该给经理发邮件了。",
+      "words": [
+        "我|wo3",
+        "该|gai1",
+        "给|gei3",
+        "经理|jing1 li3",
+        "发|fa1",
+        "邮件|you2 jian4",
+        "了|le5"
+      ],
+      "spoken": "wo3/gai1/gei3/jing1 li3/fa1/you2 jian4/le5 .",
+      "de": "Ich sollte dem Chef jetzt die E-Mail schicken."
+    },
+    {
+      "id": "h3-l13-v10",
+      "zh": "我当然记得他！",
+      "words": [
+        "我|wo3",
+        "当然|dang1 ran2",
+        "记得|ji4 de5",
+        "他|ta1"
+      ],
+      "spoken": "wo3/dang1 ran2/ji4 de5/ta1 !",
+      "de": "Natürlich erinnere ich mich an ihn!",
+      "of": "h3-l13-s35"
+    },
+    {
+      "id": "h3-l13-v11",
+      "zh": "欣怡当然也想去。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "当然|dang1 ran2",
+        "也|ye3",
+        "想|xiang3",
+        "去|qu4"
+      ],
+      "spoken": "xin1 yi2/dang1 ran2/ye2/xiang3/qu4 .",
+      "de": "Natürlich will Xinyi auch mit.",
+      "of": "h3-l13-s34"
     }
   ]
 }
