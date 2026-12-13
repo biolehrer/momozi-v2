@@ -839,6 +839,13 @@
       "hide": [0, 1, 2, 3]
     },
     {
+      "char": "校",
+      "part": "交",
+      "place": "right",
+      "hide": [4, 5, 6, 7, 8, 9],
+      "noMeaning": true
+    },
+    {
       "char": "根",
       "part": "木",
       "place": "left",
@@ -1048,6 +1055,13 @@
       "part": "田",
       "place": "bottom",
       "hide": [5, 6, 7, 8, 9]
+    },
+    {
+      "char": "的",
+      "part": "勺",
+      "place": "right",
+      "hide": [5, 6, 7],
+      "noMeaning": true
     },
     {
       "char": "相",
@@ -1399,6 +1413,13 @@
       }
     },
     {
+      "char": "较",
+      "part": "交",
+      "place": "right",
+      "hide": [4, 5, 6, 7, 8, 9],
+      "noMeaning": true
+    },
+    {
       "char": "辆",
       "part": "车",
       "place": "left",
@@ -1558,6 +1579,13 @@
         "氵": "泡",
         "扌": "抱"
       }
+    },
+    {
+      "char": "饺",
+      "part": "交",
+      "place": "right",
+      "hide": [3, 4, 5, 6, 7, 8],
+      "noMeaning": true
     },
     {
       "char": "饿",

@@ -9,9 +9,9 @@
     ["亻", "女"],
     ["口", "讠"],
     ["冫", "氵"],
+    ["扌", "攵", "殳"],
     ["衤", "巾"],
-    ["心", "忄"],
-    ["扌", "攵", "殳"]
+    ["心", "忄"]
   ],
   "bausteine": [
     {
@@ -29,7 +29,8 @@
       "part": "饣",
       "full": "食",
       "fullPinyin": "shi2",
-      "place": "links"
+      "place": "links",
+      "alsoIn": ["饺"]
     },
     {
       "part": "纟",
@@ -112,13 +113,13 @@
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香", "的"],
       "noMeaning": ["四"]
     },
     {
       "part": "夕",
       "note": "Alte Erklärung zu 名 „Name“: Am Abend sieht man sich nicht und nennt deshalb mit dem Mund seinen Namen.",
-      "alsoIn": ["然", "路", "疼", "药", "胖"],
+      "alsoIn": ["然", "路", "疼", "药", "胖", "勺", "的"],
       "noMeaning": ["岁", "舞"]
     },
     {
@@ -129,7 +130,7 @@
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香", "的"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -161,7 +162,7 @@
       "part": "口",
       "place": "links",
       "note": "Als Baustein meist klein und links. Zeichen damit haben oft mit Mund und Sprechen zu tun: 叫 „rufen“, 吗 am Ende einer Frage, 咱们 „wir“.",
-      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香"]
+      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香", "的"]
     },
     {
       "part": "扌",
@@ -275,6 +276,19 @@
       "place": "rechts",
       "note": "Eine alte Waffe, ein Stock in der Hand: Hier wird geschlagen oder bearbeitet. 段 (duàn) hieß zuerst „hämmern“. In 没 (méi) sieht die rechte Seite nur so aus.",
       "noMeaning": ["没"]
+    },
+    {
+      "part": "勺",
+      "place": "rechts",
+      "note": "Als Zeichen heißt 勺 (sháo) „Löffel, Kelle“, wie in 勺子. Gezeichnet ist ein Schöpflöffel; der Strich in der Mitte ist, was darin liegt.",
+      "alsoIn": ["药"],
+      "noMeaning": ["的"]
+    },
+    {
+      "part": "交",
+      "place": "rechts",
+      "note": "Als Zeichen heißt 交 (jiāo) „kreuzen, mischen“. In 饺 (jiǎo) aus 饺子 gibt es nur den Klang; die Bedeutung „Essen“ trägt der Baustein links.",
+      "noMeaning": ["饺"]
     }
   ]
 }

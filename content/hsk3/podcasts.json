@@ -4935,6 +4935,620 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc09",
+      "title": "Süß oder salzig?",
+      "scene": "Bald ist Mittherbstfest. Xinyi und Haoran reden über Mondkuchen.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc09-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi.",
+          "lit": "Hallo alle! Ich bin Xinyi."
+        },
+        {
+          "id": "h3-pc09-02",
+          "who": "haoran",
+          "zh": "我是浩然。中秋节快到了！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "中秋节|zhong1 qiu1 jie2",
+            "快|kuai4",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zhong1 qiu1 jie2/kuai4/dao4/le5 !",
+          "de": "Ich bin Haoran. Bald ist Mittherbstfest!"
+        },
+        {
+          "id": "h3-pc09-03",
+          "who": "xinyi",
+          "zh": "中秋节要吃月饼。浩然，你喜欢吃哪种月饼？",
+          "words": [
+            "中秋节|zhong1 qiu1 jie2",
+            "要|yao4",
+            "吃|chi1",
+            "月饼|yue4 bing5",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "哪|na3",
+            "种|zhong3",
+            "月饼|yue4 bing5"
+          ],
+          "spoken": "zhong1 qiu1 jie2/yao4/chi1/yue4 bing5 . hao4 ran2 , ni2/xi3 huan5/chi1/na2/zhong3/yue4 bing5 ?",
+          "de": "Zum Mittherbstfest isst man Mondkuchen. Haoran, welche Sorte magst du?",
+          "lit": "Zum Mittherbstfest muss man Mondkuchen essen. Haoran, welche Sorte Mondkuchen isst du gern?"
+        },
+        {
+          "id": "h3-pc09-04",
+          "who": "haoran",
+          "zh": "我喜欢有肉的。",
+          "words": [
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "有|you3",
+            "肉|rou4",
+            "的|de5"
+          ],
+          "spoken": "wo2/xi3 huan5/you3/rou4/de5 .",
+          "de": "Ich mag die mit Fleisch."
+        },
+        {
+          "id": "h3-pc09-05",
+          "who": "xinyi",
+          "zh": "有肉的？我只吃甜的。月饼就应该是甜的！",
+          "words": [
+            "有|you3",
+            "肉|rou4",
+            "的|de5",
+            "我|wo3",
+            "只|zhi1",
+            "吃|chi1",
+            "甜|tian2",
+            "的|de5",
+            "月饼|yue4 bing5",
+            "就|jiu4",
+            "应该|ying1 gai1",
+            "是|shi4",
+            "甜|tian2",
+            "的|de5"
+          ],
+          "spoken": "you3/rou4/de5 ? wo3/zhi1/chi1/tian2/de5 . yue4 bing5/jiu4/ying1 gai1/shi4/tian2/de5 !",
+          "de": "Mit Fleisch? Ich esse nur süße. Mondkuchen müssen süß sein!",
+          "lit": "Die mit Fleisch? Ich esse nur süße. Mondkuchen sollten eben süß sein!"
+        },
+        {
+          "id": "h3-pc09-06",
+          "who": "haoran",
+          "zh": "甜的我也尝过，太甜了，里面都是糖。",
+          "words": [
+            "甜|tian2",
+            "的|de5",
+            "我|wo3",
+            "也|ye3",
+            "尝|chang2",
+            "过|guo5",
+            "太|tai4",
+            "甜|tian2",
+            "了|le5",
+            "里面|li3 mian4",
+            "都|dou1",
+            "是|shi4",
+            "糖|tang2"
+          ],
+          "spoken": "tian2/de5/wo2/ye3/chang2/guo5 , tai4/tian2/le5 , li3 mian5/dou1/shi4/tang2 .",
+          "de": "Süße habe ich auch schon probiert. Viel zu süß, da ist nur Zucker drin.",
+          "lit": "Süße habe ich auch probiert, zu süß, drinnen ist alles Zucker."
+        },
+        {
+          "id": "h3-pc09-07",
+          "who": "xinyi",
+          "zh": "你家每年买很多月饼吗？",
+          "words": [
+            "你|ni3",
+            "家|jia1",
+            "每|mei3",
+            "年|nian2",
+            "买|mai3",
+            "很|hen3",
+            "多|duo1",
+            "月饼|yue4 bing5",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/jia1/mei3/nian2/mai2/hen3/duo1/yue4 bing5/ma5 ?",
+          "de": "Kauft ihr bei dir zu Hause jedes Jahr viele Mondkuchen?",
+          "lit": "Kauft deine Familie jedes Jahr viele Mondkuchen?"
+        },
+        {
+          "id": "h3-pc09-08",
+          "who": "haoran",
+          "zh": "我家的月饼很多，可是不是买的，都是别人送的。",
+          "words": [
+            "我|wo3",
+            "家|jia1",
+            "的|de5",
+            "月饼|yue4 bing5",
+            "很|hen3",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "不|bu4",
+            "是|shi4",
+            "买|mai3",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "别人|bie2 ren2",
+            "送|song4",
+            "的|de5"
+          ],
+          "spoken": "wo3/jia1/de5/yue4 bing5/hen3/duo1 , ke3 shi4/bu2/shi4/mai3/de5 , dou1/shi4/bie2 ren2/song4/de5 .",
+          "de": "Wir haben viele Mondkuchen, aber nicht gekauft. Die sind alle geschenkt.",
+          "lit": "Die Mondkuchen meiner Familie sind viele, aber nicht gekauft, alle von anderen geschenkt."
+        },
+        {
+          "id": "h3-pc09-09",
+          "who": "xinyi",
+          "zh": "那你们一定吃了很多。",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "一定|yi2 ding4",
+            "吃|chi1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "na4/ni3 men5/yi2 ding4/chi1/le5/hen3/duo1 .",
+          "de": "Dann habt ihr bestimmt viele gegessen."
+        },
+        {
+          "id": "h3-pc09-10",
+          "who": "haoran",
+          "zh": "没有。我们一个也不吃，都送给别人。",
+          "words": [
+            "没有|mei2 you3",
+            "我们|wo3 men5",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "不|bu4",
+            "吃|chi1",
+            "都|dou1",
+            "送|song4",
+            "给|gei3",
+            "别人|bie2 ren2"
+          ],
+          "spoken": "mei2 you3 . wo3 men5/yi2/ge5/ye3/bu4/chi1 , dou1/song4/gei3/bie2 ren2 .",
+          "de": "Nein. Wir essen keinen einzigen, wir verschenken alle weiter.",
+          "lit": "Nein. Wir essen nicht einen, geben alle anderen."
+        },
+        {
+          "id": "h3-pc09-11",
+          "who": "xinyi",
+          "zh": "为什么？",
+          "words": [
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "wei4 shen2 me5 ?",
+          "de": "Warum?"
+        },
+        {
+          "id": "h3-pc09-12",
+          "who": "haoran",
+          "zh": "我妈妈说，月饼是礼物。别人送给我们，我们再送给别的人。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "月饼|yue4 bing5",
+            "是|shi4",
+            "礼物|li3 wu4",
+            "别人|bie2 ren2",
+            "送|song4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "我们|wo3 men5",
+            "再|zai4",
+            "送|song4",
+            "给|gei3",
+            "别的|bie2 de5",
+            "人|ren2"
+          ],
+          "spoken": "wo3/ma1 ma5/shuo1 , yue4 bing5/shi4/li3 wu4 . bie2 ren2/song4/gei2/wo3 men5 , wo3 men5/zai4/song4/gei3/bie2 de5/ren2 .",
+          "de": "Meine Mutter sagt, Mondkuchen sind ein Geschenk. Andere schenken sie uns, und wir schenken sie wieder anderen.",
+          "lit": "Meine Mama sagt, Mondkuchen sind Geschenke. Andere schenken sie uns, wir schenken sie wieder anderen Leuten."
+        },
+        {
+          "id": "h3-pc09-13",
+          "who": "xinyi",
+          "zh": "那谁吃呢？",
+          "words": [
+            "那|na4",
+            "谁|shei2",
+            "吃|chi1",
+            "呢|ne5"
+          ],
+          "spoken": "na4/shei2/chi1/ne5 ?",
+          "de": "Und wer isst sie dann?"
+        },
+        {
+          "id": "h3-pc09-14",
+          "who": "haoran",
+          "zh": "不知道。我家的月饼去过很多人的家，可是没有人吃过。",
+          "words": [
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "我|wo3",
+            "家|jia1",
+            "的|de5",
+            "月饼|yue4 bing5",
+            "去|qu4",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "的|de5",
+            "家|jia1",
+            "可是|ke3 shi4",
+            "没有|mei2 you3",
+            "人|ren2",
+            "吃|chi1",
+            "过|guo5"
+          ],
+          "spoken": "bu4/zhi1 dao4 . wo3/jia1/de5/yue4 bing5/qu4/guo5/hen3/duo1/ren2/de5/jia1 , ke3 shi4/mei2 you3/ren2/chi1/guo5 .",
+          "de": "Keine Ahnung. Unsere Mondkuchen waren schon bei vielen Leuten zu Hause, aber gegessen hat sie keiner.",
+          "lit": "Weiß nicht. Die Mondkuchen meiner Familie sind in vielen Leuten ihrem Zuhause gewesen, aber niemand hat sie gegessen."
+        },
+        {
+          "id": "h3-pc09-15",
+          "who": "xinyi",
+          "zh": "那中秋节你来我家吧。我家的月饼是给大家吃的。",
+          "words": [
+            "那|na4",
+            "中秋节|zhong1 qiu1 jie2",
+            "你|ni3",
+            "来|lai2",
+            "我|wo3",
+            "家|jia1",
+            "吧|ba5",
+            "我|wo3",
+            "家|jia1",
+            "的|de5",
+            "月饼|yue4 bing5",
+            "是|shi4",
+            "给|gei3",
+            "大家|da4 jia1",
+            "吃|chi1",
+            "的|de5"
+          ],
+          "spoken": "na4/zhong1 qiu1 jie2/ni3/lai2/wo3/jia1/ba5 . wo3/jia1/de5/yue4 bing5/shi4/gei3/da4 jia1/chi1/de5 .",
+          "de": "Dann komm zum Mittherbstfest zu uns. Bei uns sind die Mondkuchen zum Essen da, für alle.",
+          "lit": "Dann komm zum Mittherbstfest zu mir nach Hause. Die Mondkuchen meiner Familie sind für alle zum Essen."
+        },
+        {
+          "id": "h3-pc09-16",
+          "who": "haoran",
+          "zh": "好啊！有肉的吗？",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "有|you3",
+            "肉|rou4",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "hao3/a5 ! you3/rou4/de5/ma5 ?",
+          "de": "Gern! Gibt es welche mit Fleisch?"
+        },
+        {
+          "id": "h3-pc09-17",
+          "who": "xinyi",
+          "zh": "没有，都是甜的。",
+          "words": [
+            "没有|mei2 you3",
+            "都|dou1",
+            "是|shi4",
+            "甜|tian2",
+            "的|de5"
+          ],
+          "spoken": "mei2 you3 , dou1/shi4/tian2/de5 .",
+          "de": "Nein, alle sind süß."
+        },
+        {
+          "id": "h3-pc09-18",
+          "who": "haoran",
+          "zh": "那我带一个我家的去，我们一起尝尝。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "带|dai4",
+            "一|yi1",
+            "个|ge4",
+            "我|wo3",
+            "家|jia1",
+            "的|de5",
+            "去|qu4",
+            "我们|wo3 men5",
+            "一起|yi4 qi3",
+            "尝|chang2",
+            "尝|chang2"
+          ],
+          "spoken": "na4/wo3/dai4/yi2/ge5/wo3/jia1/de5/qu4 , wo3 men5/yi4 qi3/chang2/chang2 .",
+          "de": "Dann bringe ich einen von uns mit, und wir probieren ihn zusammen.",
+          "lit": "Dann bringe ich einen von meiner Familie hin, wir probieren zusammen."
+        },
+        {
+          "id": "h3-pc09-19",
+          "who": "xinyi",
+          "zh": "好！你家的月饼终于有人吃了。",
+          "words": [
+            "好|hao3",
+            "你|ni3",
+            "家|jia1",
+            "的|de5",
+            "月饼|yue4 bing5",
+            "终于|zhong1 yu2",
+            "有|you3",
+            "人|ren2",
+            "吃|chi1",
+            "了|le5"
+          ],
+          "spoken": "hao3 ! ni3/jia1/de5/yue4 bing5/zhong1 yu2/you3/ren2/chi1/le5 .",
+          "de": "Gut! Dann isst endlich mal jemand einen Mondkuchen von euch.",
+          "lit": "Gut! Die Mondkuchen deiner Familie haben endlich jemanden, der sie isst."
+        },
+        {
+          "id": "h3-pc09-20",
+          "who": "haoran",
+          "zh": "对！好，大家再见！",
+          "words": [
+            "对|dui4",
+            "好|hao3",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "dui4 ! hao3 , da4 jia1/zai4 jian4 !",
+          "de": "Genau! Gut, tschüss, alle zusammen!",
+          "lit": "Richtig! Gut, alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welche Mondkuchen mag Haoran?",
+          "options": [
+            "die mit Fleisch",
+            "süße",
+            "gar keine"
+          ],
+          "answer": 0,
+          "at": "h3-pc09-04"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc09-03",
+            "h3-pc09-06",
+            "h3-pc09-10",
+            "h3-pc09-17"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc09-17",
+          "gap": 3,
+          "wrong": [
+            "尝|chang2",
+            "已经|yi3 jing1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc09-07",
+          "at": "h3-pc09-10",
+          "q": {
+            "id": "h3-pc09-q1",
+            "zh": "浩然家的月饼是从哪儿来的？他们吃吗？",
+            "words": [
+              "浩然|hao4 ran2",
+              "家|jia1",
+              "的|de5",
+              "月饼|yue4 bing5",
+              "是|shi4",
+              "从|cong2",
+              "哪儿|na3 r5",
+              "来|lai2",
+              "的|de5",
+              "他们|ta1 men5",
+              "吃|chi1",
+              "吗|ma5"
+            ],
+            "spoken": "hao4 ran2/jia1/de5/yue4 bing5/shi4/cong2/na3 r5/lai2/de5 ? ta1 men5/chi1/ma5 ?",
+            "de": "Woher hat Haorans Familie ihre Mondkuchen? Essen sie sie?"
+          },
+          "options": [
+            {
+              "id": "h3-pc09-q1a",
+              "zh": "都是别人送的，他们一个也不吃。",
+              "words": [
+                "都|dou1",
+                "是|shi4",
+                "别人|bie2 ren2",
+                "送|song4",
+                "的|de5",
+                "他们|ta1 men5",
+                "一|yi1",
+                "个|ge4",
+                "也|ye3",
+                "不|bu4",
+                "吃|chi1"
+              ],
+              "spoken": "dou1/shi4/bie2 ren2/song4/de5 , ta1 men5/yi2/ge5/ye3/bu4/chi1 .",
+              "de": "Sie sind alle geschenkt, und sie essen keinen einzigen."
+            },
+            {
+              "id": "h3-pc09-q1b",
+              "zh": "都是他们买的，他们吃了很多。",
+              "words": [
+                "都|dou1",
+                "是|shi4",
+                "他们|ta1 men5",
+                "买|mai3",
+                "的|de5",
+                "他们|ta1 men5",
+                "吃|chi1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1"
+              ],
+              "spoken": "dou1/shi4/ta1 men5/mai3/de5 , ta1 men5/chi1/le5/hen3/duo1 .",
+              "de": "Sie haben sie alle gekauft und viele gegessen."
+            },
+            {
+              "id": "h3-pc09-q1c",
+              "zh": "都是他妈妈做的，他们只吃甜的。",
+              "words": [
+                "都|dou1",
+                "是|shi4",
+                "他|ta1",
+                "妈妈|ma1 ma5",
+                "做|zuo4",
+                "的|de5",
+                "他们|ta1 men5",
+                "只|zhi1",
+                "吃|chi1",
+                "甜|tian2",
+                "的|de5"
+              ],
+              "spoken": "dou1/shi4/ta1/ma1 ma5/zuo4/de5 , ta1 men5/zhi1/chi1/tian2/de5 .",
+              "de": "Seine Mutter hat sie gemacht, und sie essen nur süße."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Haorans Mutter über Mondkuchen?",
+          "options": [
+            "Sie sind ein Geschenk.",
+            "Sie sind zu süß.",
+            "Sie sind teuer."
+          ],
+          "answer": 0,
+          "at": "h3-pc09-12"
+        },
+        {
+          "q": "Wohin lädt Xinyi Haoran ein?",
+          "options": [
+            "zu ihrer Familie, zum Fest",
+            "in einen Laden für Mondkuchen",
+            "zu Lena"
+          ],
+          "answer": 0,
+          "at": "h3-pc09-15"
+        },
+        {
+          "type": "who",
+          "line": "h3-pc09-06"
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc09-18",
+          "q": {
+            "id": "h3-pc09-q2",
+            "zh": "浩然最后要带什么去欣怡家？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最后|zui4 hou4",
+              "要|yao4",
+              "带|dai4",
+              "什么|shen2 me5",
+              "去|qu4",
+              "欣怡|xin1 yi2",
+              "家|jia1"
+            ],
+            "spoken": "hao4 ran2/zui4 hou4/yao4/dai4/shen2 me5/qu4/xin1 yi2/jia1 ?",
+            "de": "Was will Haoran am Ende zu Xinyis Familie mitbringen?"
+          },
+          "options": [
+            {
+              "id": "h3-pc09-q2a",
+              "zh": "一个他家的月饼。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "他|ta1",
+                "家|jia1",
+                "的|de5",
+                "月饼|yue4 bing5"
+              ],
+              "spoken": "yi2/ge5/ta1/jia1/de5/yue4 bing5 .",
+              "de": "Einen Mondkuchen von seiner Familie."
+            },
+            {
+              "id": "h3-pc09-q2b",
+              "zh": "很多甜的月饼。",
+              "words": [
+                "很|hen3",
+                "多|duo1",
+                "甜|tian2",
+                "的|de5",
+                "月饼|yue4 bing5"
+              ],
+              "spoken": "hen3/duo1/tian2/de5/yue4 bing5 .",
+              "de": "Viele süße Mondkuchen."
+            },
+            {
+              "id": "h3-pc09-q2c",
+              "zh": "一些肉。",
+              "words": [
+                "一些|yi4 xie1",
+                "肉|rou4"
+              ],
+              "spoken": "yi4 xie1/rou4 .",
+              "de": "Etwas Fleisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "月饼|yue4 bing5",
+            "礼物|li3 wu4",
+            "糖|tang2",
+            "尝|chang2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

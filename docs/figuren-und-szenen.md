@@ -285,6 +285,8 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Lena leiht in der Uni-Bibliothek Wörterbücher aus; Xinyi macht sich im Unterricht schöne Notizen.
 - Pauls Sohn geht in die zweite Klasse der Mittelschule (初中二年级), ist klug und besonders gut in Mathe, spielt aber gern Computerspiele. Er hat sieben Stunden am Tag und um halb fünf Schulschluss.
 - Lena hilft den neuen Auslandsstudierenden mit Tipps. Xinyi möchte in Deutschland studieren.
+- Rolle 9 (September): Vor dem Mittherbstfest kaufen Lena und Xinyi Mondkuchen. Am Festabend sind Lena und Haoran bei Xinyis Eltern zu Gast; Opa, Oma und Xinyis kleiner Bruder sind auch da. Xinyis Vater kommt aus dem Norden und isst gern Nudeln, Xinyis Mutter aus dem Süden und isst lieber Reis.
+- Nach dem Essen schauen alle in den Mond, und Oma erzählt die alte Geschichte von der Frau, die auf den Mond flog und dort mit einem Hasen lebt. Der kleine Bruder glaubt alles, was Oma erzählt.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -312,6 +314,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | Neues Semester | Podcast „Ein Jahr Lena“ | Lena ist seit einem Jahr in Peking. Haoran meint, sie hätten sich zuerst im Restaurant getroffen; Xinyi weiß, dass er nach dem Unterricht vor dem Haus wartete. Haoran erinnert sich nur an das erste gemeinsame Frühstück: acht Baozi, zwei für Lena, sechs für ihn, und was Xinyi aß, weiß er nicht. Xinyi erlaubt ihm ab heute nur noch einmal die Woche Baozi; er bittet um „ab morgen“, heute hat er schon acht gegessen. |
 | In der Bibliothek | Gespräch „Zu spät zurück“ | Lena bringt zwei Wörterbücher drei Monate zu spät zurück: Im Juli waren sie mit in Qingdao, im August half sie einer guten Freundin mit ihrem Auftritt. Der Bibliothekar sperrt sie einen Monat. Lena braucht die Bücher angeblich dringend, doch während des ganzen Gesprächs hat sie kein einziges Zeichen nachgeschlagen; da ist ein Monat ohne auch in Ordnung. |
 | Pauls Sohn | Geschichte „Die letzte Reihe“ | Pauls Sohn macht in Mathe plötzlich viele Fehler und sagt, er sehe die Tafel nicht deutlich. Paul untersucht abends seine Augen: kein Befund. Der Mathelehrer verrät, dass er hinten neben seinem besten Freund sitzt und beide die ganze Stunde reden. Jetzt sitzt er ganz vorn, die Noten stimmen wieder, und nun sieht der Freund die Tafel nicht mehr. |
+| Mondkuchen | Podcast „Süß oder salzig?“ | Xinyi isst nur süße Mondkuchen, Haoran mag sie mit Fleisch. Bei Haoran zu Hause werden geschenkte Mondkuchen nur weiterverschenkt, gegessen hat sie noch keiner. Xinyi lädt ihn zum Fest ein, bei ihr gibt es Mondkuchen zum Essen, aber nur süße. Er bringt einen von zu Hause mit. |
+| Zu Gast | Gespräch „Noch einen?“ | Am Festabend legt Xinyis Vater Lena immer wieder nach. Haoran hat fünf Schalen gegessen, Lena ist nach drei satt. Ist ihre Schale leer, füllt er nach; lässt sie etwas darin, weiß er, dass sie satt ist. |
+| Unter dem Mond | Geschichte „Der Hase im Mond“ | Oma erzählt vom Hasen im Mond. Der kleine Bruder legt dem Hasen einen Mondkuchen hinaus, am Morgen ist er weg. Der Vater sagt, er habe ihn gegessen, doch der Bruder glaubt ihm nicht: Papa mag nichts Süßes. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -337,3 +342,5 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Haoran hat Lena zum ersten Mal nach dem Unterricht vor dem Haus getroffen, nicht im Restaurant; vom ersten gemeinsamen Frühstück weiß er nur noch die acht Baozi. Seit Rolle 8 darf er nach Xinyis Willen nur einmal in der Woche Baozi essen.
 - Lena brachte zwei Wörterbücher drei Monate zu spät in die Bibliothek zurück und durfte einen Monat lang nichts ausleihen.
 - Pauls Sohn sitzt seit Rolle 8 ganz vorn, sein bester Freund weiter hinten. Paul hat als Arzt selbst die Augen seines Sohnes untersucht.
+- Xinyi isst nur süße Mondkuchen, Haoran mag sie mit Fleisch. Haorans Familie verschenkt die Mondkuchen, die sie bekommt, weiter und isst keine.
+- Xinyis Vater mag nichts Süßes. Als Gast isst Haoran viel (am Festabend fünf Schalen); Lena lernt, eine Schale nicht ganz leer zu essen, wenn sie satt ist.
