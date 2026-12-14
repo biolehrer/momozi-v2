@@ -14,11 +14,11 @@
   // gleich getippten Abwandlungen). Gewertet wird wie beim Satzbau (checkBuild): Andere richtige Wortstellungen zählen als
   // „Auch richtig“. Satzzeichen tippt man nicht; das am Ende steht blass hinter der Antwort.
   // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
-  // gleicher Höhe hält den Inhalt darüber frei. Die Tastatur selbst ist components/LetterKeys.svelte.
+  // gleicher Höhe hält den Inhalt darüber frei. Leiste und Tastatur selbst sind components/ImeKeys.svelte.
   import UsageCue from '../UsageCue.svelte'
   import { taughtApart } from '../../lib/word-usage'
   import { onMount } from 'svelte'
-  import LetterKeys from '../LetterKeys.svelte'
+  import ImeKeys from '../ImeKeys.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey } from '../../lib/audio/audio.svelte'
   import { mayListen } from '../../lib/audio/listen-limit.svelte'
@@ -185,7 +185,7 @@
   }
 
   /** die Tastatur (hält das Weiterlöschen an, sobald die Antwort steht) */
-  let keys = $state<LetterKeys>()
+  let keys = $state<ImeKeys>()
 
   function onkeydown(e: KeyboardEvent) {
     if (result || e.ctrlKey || e.metaKey || e.altKey) return
@@ -203,8 +203,6 @@
     e.preventDefault()
   }
 
-  /** Tasten nehmen beim Antippen mit der Maus keinen Fokus (sonst löste Enter die zuletzt geklickte Taste aus) */
-  const noFocus = (e: MouseEvent) => e.preventDefault()
 </script>
 
 <svelte:window {onkeydown} />
@@ -238,24 +236,21 @@
 
 <div class="ime" bind:clientHeight={kbHeight} {@attach holdPage}>
   <div class="ime-inner">
-    <div class="cands" class:nudge role="toolbar" aria-label="Zeichen zur Wahl" onanimationend={() => (nudge = false)}>
-      {#each cands as c, i (`${c.text}:${c.end}`)}
-        <button class="cand" lang="zh-Hans" disabled={!!result} onmousedown={noFocus} onclick={() => pick(c)}>
-          {#if i < 9}<sup aria-hidden="true">{i + 1}</sup>{/if}{c.text}
-        </button>
-      {:else}
-        <span class="hint">{hint}</span>
-      {/each}
-    </div>
-    <LetterKeys bind:this={keys} disabled={!!result} onkey={press} onerase={erase} canErase={() => !!buf || !!committed}>
-      {#snippet bottom()}
-        <button class="k fn" aria-label="Silben trennen" disabled={!!result} onmousedown={noFocus} onclick={() => press("'")}>'</button>
-        <button class="k space" aria-label="Leertaste: ersten Vorschlag nehmen" disabled={!!result} onmousedown={noFocus} onclick={space}
-          >Leertaste</button
-        >
-        <button class="k go" aria-disabled={!canCheck} disabled={!!result} onmousedown={noFocus} onclick={check}>Prüfen</button>
-      {/snippet}
-    </LetterKeys>
+    <ImeKeys
+      bind:this={keys}
+      bind:nudge
+      {cands}
+      {hint}
+      disabled={!!result}
+      goLabel="Prüfen"
+      canGo={canCheck}
+      onpick={pick}
+      onkey={press}
+      onerase={erase}
+      canErase={() => !!buf || !!committed}
+      onspace={space}
+      ongo={check}
+    />
   </div>
 </div>
 
@@ -355,84 +350,8 @@
     max-width: 560px;
     margin: 0 auto;
   }
-  .cands {
-    height: 50px;
-    display: flex;
-    align-items: stretch;
-    overflow-x: auto;
-    overscroll-behavior: contain;
-    scrollbar-width: none;
-    padding: 0 6px;
-    border-bottom: 1px solid var(--line);
-  }
-  .cands::-webkit-scrollbar {
-    display: none;
-  }
-  .cands.nudge {
-    animation: nudge 0.45s ease-out;
-  }
-  @keyframes nudge {
-    0%,
-    100% {
-      box-shadow: inset 0 0 0 0 transparent;
-    }
-    30% {
-      box-shadow: inset 0 0 0 2px var(--accent);
-    }
-  }
-  .cand {
-    flex: none;
-    position: relative;
-    min-width: 44px;
-    padding: 0 12px;
-    border: none;
-    background: none;
-    color: var(--ink);
-    font-family: var(--font-zh);
-    font-size: 1.55rem;
-    cursor: pointer;
-    touch-action: manipulation;
-  }
-  .cand + .cand::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 14px;
-    bottom: 14px;
-    width: 1px;
-    background: var(--line);
-  }
-  .cand:active:not(:disabled) {
-    background: var(--surface);
-  }
-  .cand:disabled {
-    color: var(--ink);
-  }
-  .cand sup {
-    position: absolute;
-    top: 5px;
-    left: 5px;
-    font-family: var(--font);
-    font-size: 10px;
-    color: var(--muted);
-  }
-  /* Ziffern nur am Rechner (1–9 wählt) */
-  @media (pointer: coarse) {
-    .cand sup {
-      display: none;
-    }
-  }
-  .hint {
-    align-self: center;
-    padding: 0 10px;
-    font-size: 0.9rem;
-    color: var(--muted);
-  }
-  /* niedrige Bildschirme (kleines iPhone im Browser): flachere Tasten */
+  /* niedrige Bildschirme (kleines iPhone im Browser): flachere Antwortzeile */
   @media (max-height: 640px) {
-    .cands {
-      height: 44px;
-    }
     .typed {
       min-height: 56px;
     }
@@ -441,7 +360,6 @@
     .caret {
       animation: none;
     }
-    .cands.nudge,
     .typed.bad {
       animation: none;
     }

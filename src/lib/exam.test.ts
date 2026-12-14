@@ -13,6 +13,7 @@ import {
   charToWrite,
   writtenRight,
   WRITE_RIGHT,
+  WRITE_WRONG,
   type ExamTask,
   examReady,
   examResult,
@@ -26,12 +27,10 @@ import {
   solutionOf,
   startsPart,
   type ExamSets,
-  decodeOrder,
-  encodeOrder,
   isRight,
-  orderRight,
-  orderSolution,
   partSize,
+  sentenceForms,
+  typedRight,
   textOf,
 } from './exam'
 import { makeRng } from './rng'
@@ -460,12 +459,11 @@ describe('Abschlusstest HSK 3', () => {
     example: make(0),
     items: n(size).map((i) => make(i + 1)),
   })
-  // Satz bauen: Wörter 0–3, Kacheln [2,3] [0] [1]; richtig ist C A B, dazu B A C als weitere Folge
-  const order = (id: string) => ({
-    line: { id, zh: '我们明天见面。', words: ['我们|wo3 men5', '明天|ming2 tian1', '见|jian4', '面|mian4'], spoken: '', de: '' },
+  // Satz schreiben: 我们明天见面。, dazu die Fassung 明天我们见面
+  const typing = (id: string) => ({
+    line: { id, zh: '我们明天见面。', words: ['我们|wo3 men5', '明天|ming2 tian1', '见|jian4', '面|mian4'], spoken: '', de: 'Wir sehen uns morgen.' },
     word: 1,
-    tiles: [[2, 3], [0], [1]],
-    alt: [[2, 1, 0]],
+    alt: [['明天|ming2 tian1', '我们|wo3 men5', '见|jian4', '面|mian4']],
   })
   const file: ExamFile = {
     level: 3,
@@ -487,7 +485,7 @@ describe('Abschlusstest HSK 3', () => {
       set('h3-pt-rt2', (i) => ({ ...(i % 2 ? { text: [line(`rt2-${i}t`)] } : {}), ask: line(`rt2-${i}q`), options: three(`rt2-${i}`), answer: 0 }), 4, 2),
     ],
     writeChar: [set('h3-pt-wc1', (i) => ({ line: { ...line(`wc1-${i}`), words: ['好|hao3'] }, gap: 0 }))],
-    writeOrder: [set('h3-pt-wo1', (i) => order(`h3-pt-wo1-${i}`))],
+    writeSentence: [set('h3-pt-ws1', (i) => typing(`h3-pt-ws1-${i}`))],
   }
   const tasks = examTasks(L3)
   const sets = pickSets(file, L3, undefined, makeRng(5))!
@@ -501,7 +499,7 @@ describe('Abschlusstest HSK 3', () => {
       'readGap 10',
       'readText 10',
       'writeChar 5',
-      'writeOrder 5',
+      'writeSentence 5',
     ])
     expect(tasks).toHaveLength(70)
     expect(sectionRange(L3, 'hoeren')).toEqual({ start: 0, end: 30 })
@@ -540,25 +538,32 @@ describe('Abschlusstest HSK 3', () => {
     expect(textOf([], 0)).toEqual([])
   })
 
-  it('Satz bauen: Folge als Zahl, richtig ist der Satz oder eine weitere Folge', () => {
-    for (const seq of [[], [0], [2, 0, 1], [1, 2]]) expect(decodeOrder(encodeOrder(seq, 3), 3)).toEqual(seq)
-    const it = order('x')
-    expect(orderSolution(it)).toEqual([1, 2, 0])
-    expect(orderRight(it, [1, 2, 0])).toBe(true)
-    expect(orderRight(it, [2, 1, 0])).toBe(true)
-    expect(orderRight(it, [0, 1, 2])).toBe(false)
-    expect(orderRight(it, [1, 2])).toBe(false)
-    const t = task('writeOrder', 0)
-    expect(isRight(file, sets, t, encodeOrder([2, 1, 0], 3))).toBe(true)
+  it('Satz schreiben: richtig ist der Satz oder eine weitere Fassung, Satzzeichen zählen nicht', () => {
+    const it = typing('x')
+    expect(sentenceForms(it)).toHaveLength(2)
+    expect(typedRight(it, '我们明天见面')).toBe(true)
+    expect(typedRight(it, '我们明天见面。')).toBe(true)
+    expect(typedRight(it, '明天我们见面')).toBe(true)
+    expect(typedRight(it, '我们见面明天')).toBe(false)
+    expect(typedRight(it, '我们明天见')).toBe(false)
+    expect(typedRight(it, '')).toBe(false)
+    const t = task('writeSentence', 0)
+    expect(isRight(file, sets, t, WRITE_RIGHT)).toBe(true)
+    expect(isRight(file, sets, t, WRITE_WRONG)).toBe(false)
     expect(isRight(file, sets, t, null)).toBe(false)
-    expect(answerCount(file, sets, t)).toBe(64)
+    expect(answerCount(file, sets, t)).toBe(2)
   })
 
-  it('Auswertung zählt eine weitere richtige Folge mit; Weitermachen prüft die Blöcke', () => {
-    const right = tasks.map((t) => (t.form === 'writeOrder' ? encodeOrder([2, 1, 0], 3) : solutionOf(file, sets, t)))
+  it('Auswertung; Weitermachen prüft die Blöcke und die getippten Sätze', () => {
+    const right = tasks.map((t) => solutionOf(file, sets, t))
     expect(examResult(file, L3, { sets, answers: right })).toMatchObject({ correct: 70, passed: true })
     const state = { ...newExamState(L3, 'h3-l51', sets, false, 1), reached: 61, readLeft: 60_000, begun: true }
     expect(resumeExam(state, 'h3-l51', file, L3)).toEqual(state)
     expect(resumeExam({ ...state, sets: { ...sets, readText2: 'h3-pt-rt1' } }, 'h3-l51', file, L3)).toBeNull()
+    const typed = { ...state, answers: state.answers.map((a, i) => (i === 66 ? WRITE_RIGHT : a)), typed: { 66: '我们明天见面' } }
+    expect(resumeExam(JSON.parse(JSON.stringify(typed)), 'h3-l51', file, L3)).toEqual({ ...typed, typed: { '66': '我们明天见面' } })
+    // getippter Text nur bei Aufgaben „Satz schreiben“ (60–64 sind Zeichen schreiben)
+    expect(resumeExam({ ...typed, typed: { 60: '好' } }, 'h3-l51', file, L3)).toBeNull()
+    expect(resumeExam({ ...typed, typed: { 66: 5 } }, 'h3-l51', file, L3)).toBeNull()
   })
 })

@@ -58,6 +58,7 @@ import {
 } from '../../src/lib/content.ts'
 import { isIconName } from '../../src/lib/icons.ts'
 import { INTERCHANGEABLE, sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
+import { buildImeIndex, typeableWith, type ImeIndex } from '../../src/lib/lesson/ime.ts'
 import { splitNumeric } from '../../src/lib/pinyin/pinyin.ts'
 import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
@@ -1426,6 +1427,9 @@ export function checkCourse(input: CourseInput): CourseReport {
     }
     return parts.size >= EXAM_SET_CHOICES ? parts : undefined
   }
+  /** Leiste der Pinyin-Tastatur wie in der App (lesson/typing.ts typingIndex): alle Wörter der HSK-Listen */
+  let ime: ImeIndex | undefined
+  const imeIndex = () => (ime ??= buildImeIndex([...hsk].map(([, { word, level }]) => ({ s: word.s, n: word.n, a: word.a, level }))))
   const checkExam = (level: number, knownNow: (key: string) => boolean, written: (char: string) => boolean) => {
     const lv = levels.find((x) => x.level === level)
     if (!lv?.exam) return
@@ -1437,6 +1441,10 @@ export function checkCourse(input: CourseInput): CourseReport {
       written,
       split: input.zerlegung ? (ch) => input.zerlegung!.split(ch) : undefined,
       bausteine: bausteineUpTo(level),
+      typeable: (k) => {
+        const w = words.get(k)
+        return !!w && typeableWith(imeIndex(), w)
+      },
       takenBy: (id) => (sentences.has(id) ? sentences.get(id)!.file : lineFile.get(id)),
       today,
     })

@@ -12,9 +12,11 @@ import {
   imeCandidates,
   imeTarget,
   judgeTyped,
+  pickTarget,
   segmentPinyin,
   takeCandidate,
   typedPinyin,
+  typeableWith,
 } from './ime'
 
 // kleiner Ausschnitt aus den HSK-Listen (Lesungen wie dort)
@@ -256,5 +258,39 @@ describe('Bewertung', () => {
     expect(judgeTyped('认识', '知道', ['认识'])).toBe('alt')
     expect(judgeTyped('直到', '知道', ['认识'])).toBe('wrong')
     expect(judgeTyped('', '知道', [''])).toBe('wrong')
+  })
+})
+
+describe('Mehrere richtige Sätze', () => {
+  const a = imeTarget([{ s: '他', n: 'ta1' }, { s: '是', n: 'shi4' }, { s: '中国', n: 'Zhong1 guo2' }, { s: '人', n: 'ren2' }])
+  const b = imeTarget([{ s: '中国', n: 'Zhong1 guo2' }, { s: '人', n: 'ren2' }, { s: '是', n: 'shi4' }, { s: '他', n: 'ta1' }])
+
+  it('das Ziel, dessen nächste Silben getippt sind; sonst das erste, zu dem das Gewählte passt', () => {
+    expect(pickTarget([a, b], '', '')).toBe(a)
+    expect(pickTarget([a, b], '', 'zhongguo')).toBe(b)
+    expect(pickTarget([a, b], '中国', '')).toBe(b)
+    expect(pickTarget([a, b], '他', 'shi')).toBe(a)
+    // passt zu keinem: das erste, damit die Leiste weiter etwas zeigt
+    expect(pickTarget([a, b], '她', 'shi')).toBe(a)
+  })
+
+  it('die Leiste zeigt das nächste Stück des gewählten Ziels', () => {
+    const t = pickTarget([a, b], '中国人', 'shi')
+    expect(imeCandidates('shi', index, { target: t, committed: '中国人' }).map((c) => c.text)).toContain('是')
+  })
+})
+
+describe('Was sich tippen lässt', () => {
+  it('Wörter und Zeichen, die mit dieser Silbe in einem Wort des Index stehen', () => {
+    expect(typeableWith(index, { s: '知道', n: 'zhi1 dao4' })).toBe(true)
+    // kein eigenes Wort im Index, aber beide Zeichen mit ihrer Silbe
+    expect(typeableWith(index, { s: '中人', n: 'zhong1 ren2' })).toBe(true)
+    expect(typeableWith(index, { s: '那儿', n: 'na4 r5' })).toBe(true)
+    // Zeichen fehlt oder hat im Index eine andere Silbe
+    expect(typeableWith(index, { s: '北京', n: 'Bei3 jing1' })).toBe(false)
+    expect(typeableWith(index, { s: '中', n: 'zhong4' })).toBe(true)
+    expect(typeableWith(index, { s: '人', n: 'ren4' })).toBe(true)
+    expect(typeableWith(index, { s: '他', n: 'shi4' })).toBe(false)
+    expect(typeableWith(index, { s: '嗯', n: 'ng4' })).toBe(false)
   })
 })
