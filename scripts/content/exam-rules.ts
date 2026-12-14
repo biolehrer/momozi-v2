@@ -196,11 +196,15 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   /** Gespräch aus zwei (oder `n`) Zeilen, die Stimmen wechseln sich ab (Hören 3; HSK 2 Hören 2 und 3; HSK 3 Hören 1 und 2) */
   function dialog(it: Obj, where: string, n = EXAM_DIALOG_LINES) {
     const lines = Array.isArray(it.lines) ? it.lines : []
-    if (lines.length !== n) problems.push(`${where}: ein Gespräch hat hier ${n} Zeilen (lines), nicht ${lines.length}`)
+    if (lines.length !== n) problems.push(`${where}: ein Gespräch hat ${n} Zeilen (lines), nicht ${lines.length}`)
     const heard = lines.map((l, j) => line(l, `${where} lines[${j}]`, true))
     const voices = heard.map((l) => l?.voice)
     if (voices.some((v, j) => j > 0 && v && v === voices[j - 1]))
-      problems.push(`${where}: Im Gespräch wechseln sich die zwei Stimmen ab (zwei Zeilen hintereinander in derselben Stimme)`)
+      problems.push(
+        n === 2
+          ? `${where}: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen`
+          : `${where}: Im Gespräch wechseln sich zwei verschiedene Stimmen ab (zwei Zeilen hintereinander in derselben Stimme)`,
+      )
   }
 
   /** Frage zum Hören, wie in der Prüfung mit „问：“ */
