@@ -10588,6 +10588,866 @@
           "after": "h3-st10"
         }
       ]
+    },
+    {
+      "id": "h3-u11",
+      "title": "Herbst",
+      "icon": "maple",
+      "goal": "Du lernst, über Tiere und Natur zu sprechen, Jahreszeiten zu vergleichen, Veränderungen zu beschreiben und einen Brief zu schreiben.",
+      "lessons": [
+        {
+          "id": "h3-l43",
+          "title": "Im Zoo",
+          "goal": "Du kannst über Tiere sprechen, nach Eintrittskarten fragen und sagen, dass etwas weg ist.",
+          "scene": "Am Wochenende geht Lena mit Pauls Kindern in den Zoo. Alle wollen die Pandas sehen.",
+          "kind": "neu",
+          "words": [
+            "动物园|dong4 wu4 yuan2",
+            "动物|dong4 wu4",
+            "大熊猫|da4 xiong2 mao1",
+            "园|yuan2",
+            "大人|da4 ren5",
+            "身高|shen1 gao1",
+            "以上|yi3 shang4",
+            "以下|yi3 xia4",
+            "常见|chang2 jian4",
+            "喜爱|xi3 ai4",
+            "草|cao3",
+            "草地|cao3 di4"
+          ],
+          "extra": [
+            "竹子|zhu2 zi5"
+          ],
+          "grammar": [
+            "h3-g102",
+            "h3-g103"
+          ],
+          "sentences": [
+            "h3-l43-s01",
+            "h3-l43-s02",
+            "h3-l43-s03",
+            "h3-l43-s04",
+            "h3-l43-s08",
+            "h3-l43-s09",
+            "h3-l43-s10",
+            "h3-l43-s11",
+            "h3-l43-s15",
+            "h3-l43-s16",
+            "h3-l43-s17",
+            "h3-l43-s18",
+            "h3-l43-s21",
+            "h3-l43-s22",
+            "h3-l43-s23",
+            "h3-l43-s24",
+            "h3-l43-s28",
+            "h3-l43-s29"
+          ],
+          "practice": [
+            "h3-l43-s05",
+            "h3-l43-s06",
+            "h3-l43-s07",
+            "h3-l43-s12",
+            "h3-l43-s13",
+            "h3-l43-s14",
+            "h3-l43-s19",
+            "h3-l43-s20",
+            "h3-l43-s25",
+            "h3-l43-s26",
+            "h3-l43-s27",
+            "h3-l43-s30",
+            "h3-l43-s31"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l43-v01",
+            "h3-l43-v02",
+            "h3-l43-v03",
+            "h3-l43-v04",
+            "h3-l43-v05"
+          ],
+          "write": [
+            "草|cao3"
+          ],
+          "drills": [
+            {
+              "s": "h3-l43-s15",
+              "gap": 4,
+              "wrong": [
+                "常见|chang2 jian4",
+                "以下|yi3 xia4"
+              ]
+            },
+            {
+              "s": "h3-l43-s21",
+              "gap": 0,
+              "wrong": [
+                "常见|chang2 jian4",
+                "喜爱|xi3 ai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "动物园|dong4 wu4 yuan2",
+                "动物|dong4 wu4",
+                "大熊猫|da4 xiong2 mao1",
+                "园|yuan2"
+              ],
+              "sentences": [
+                "h3-l43-s01",
+                "h3-l43-s02",
+                "h3-l43-s03",
+                "h3-l43-s04"
+              ],
+              "practice": [
+                "h3-l43-s05",
+                "h3-l43-s06",
+                "h3-l43-s07"
+              ],
+              "variants": [
+                "h3-l43-v01"
+              ]
+            },
+            {
+              "words": [
+                "大人|da4 ren5",
+                "身高|shen1 gao1",
+                "以上|yi3 shang4",
+                "以下|yi3 xia4"
+              ],
+              "sentences": [
+                "h3-l43-s08",
+                "h3-l43-s09",
+                "h3-l43-s10",
+                "h3-l43-s11"
+              ],
+              "practice": [
+                "h3-l43-s12",
+                "h3-l43-s13",
+                "h3-l43-s14"
+              ],
+              "variants": [
+                "h3-l43-v02"
+              ]
+            },
+            {
+              "words": [
+                "常见|chang2 jian4",
+                "喜爱|xi3 ai4"
+              ],
+              "extra": [
+                "竹子|zhu2 zi5"
+              ],
+              "grammar": [
+                "h3-g102"
+              ],
+              "sentences": [
+                "h3-l43-s15",
+                "h3-l43-s16",
+                "h3-l43-s17",
+                "h3-l43-s18"
+              ],
+              "practice": [
+                "h3-l43-s19",
+                "h3-l43-s20"
+              ],
+              "variants": [
+                "h3-l43-v03"
+              ]
+            },
+            {
+              "words": [
+                "草|cao3",
+                "草地|cao3 di4"
+              ],
+              "grammar": [
+                "h3-g103"
+              ],
+              "sentences": [
+                "h3-l43-s21",
+                "h3-l43-s22",
+                "h3-l43-s23",
+                "h3-l43-s24"
+              ],
+              "practice": [
+                "h3-l43-s25",
+                "h3-l43-s26",
+                "h3-l43-s27"
+              ],
+              "variants": [
+                "h3-l43-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l43-s28",
+                "h3-l43-s29"
+              ],
+              "practice": [
+                "h3-l43-s30",
+                "h3-l43-s31"
+              ],
+              "variants": [
+                "h3-l43-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-st11",
+          "title": "Die Pandas schlafen",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l44",
+          "title": "Herbst auf dem Land",
+          "goal": "Du kannst über Jahreszeiten und Natur sprechen und sagen, dass etwas immer mehr so wird.",
+          "scene": "Haoran, Xinyi und Lena fahren aufs Land. Auf den Bergen ist das Laub bunt.",
+          "kind": "neu",
+          "words": [
+            "秋天|qiu1 tian1",
+            "季节|ji4 jie2",
+            "季|ji4",
+            "四季|si4 ji4",
+            "变|bian4",
+            "山|shan1",
+            "爬|pa2",
+            "河|he2",
+            "树|shu4",
+            "牛|niu2",
+            "羊|yang2",
+            "马|ma3"
+          ],
+          "grammar": [
+            "h3-g104",
+            "h3-g105"
+          ],
+          "sentences": [
+            "h3-l44-s01",
+            "h3-l44-s02",
+            "h3-l44-s03",
+            "h3-l44-s04",
+            "h3-l44-s05",
+            "h3-l44-s08",
+            "h3-l44-s09",
+            "h3-l44-s10",
+            "h3-l44-s11",
+            "h3-l44-s15",
+            "h3-l44-s16",
+            "h3-l44-s17",
+            "h3-l44-s18",
+            "h3-l44-s22",
+            "h3-l44-s23",
+            "h3-l44-s24",
+            "h3-l44-s25",
+            "h3-l44-s29",
+            "h3-l44-s30"
+          ],
+          "practice": [
+            "h3-l44-s06",
+            "h3-l44-s07",
+            "h3-l44-s12",
+            "h3-l44-s13",
+            "h3-l44-s14",
+            "h3-l44-s19",
+            "h3-l44-s20",
+            "h3-l44-s21",
+            "h3-l44-s26",
+            "h3-l44-s27",
+            "h3-l44-s28",
+            "h3-l44-s31",
+            "h3-l44-s32"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l44-v01",
+            "h3-l44-v02",
+            "h3-l44-v03",
+            "h3-l44-v04",
+            "h3-l44-v05"
+          ],
+          "write": [
+            "秋天|qiu1 tian1",
+            "山|shan1",
+            "河|he2",
+            "树|shu4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l44-s15",
+              "gap": 2,
+              "wrong": [
+                "树|shu4",
+                "河|he2"
+              ]
+            },
+            {
+              "s": "h3-l44-s16",
+              "gap": 5,
+              "wrong": [
+                "山|shan1",
+                "河|he2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "秋天|qiu1 tian1",
+                "季节|ji4 jie2",
+                "季|ji4",
+                "四季|si4 ji4"
+              ],
+              "sentences": [
+                "h3-l44-s01",
+                "h3-l44-s02",
+                "h3-l44-s03",
+                "h3-l44-s04",
+                "h3-l44-s05"
+              ],
+              "practice": [
+                "h3-l44-s06",
+                "h3-l44-s07"
+              ],
+              "variants": [
+                "h3-l44-v01"
+              ]
+            },
+            {
+              "words": [
+                "变|bian4"
+              ],
+              "grammar": [
+                "h3-g104"
+              ],
+              "sentences": [
+                "h3-l44-s08",
+                "h3-l44-s09",
+                "h3-l44-s10",
+                "h3-l44-s11"
+              ],
+              "practice": [
+                "h3-l44-s12",
+                "h3-l44-s13",
+                "h3-l44-s14"
+              ],
+              "variants": [
+                "h3-l44-v02"
+              ]
+            },
+            {
+              "words": [
+                "山|shan1",
+                "爬|pa2",
+                "河|he2",
+                "树|shu4"
+              ],
+              "sentences": [
+                "h3-l44-s15",
+                "h3-l44-s16",
+                "h3-l44-s17",
+                "h3-l44-s18"
+              ],
+              "practice": [
+                "h3-l44-s19",
+                "h3-l44-s20",
+                "h3-l44-s21"
+              ],
+              "variants": [
+                "h3-l44-v03"
+              ]
+            },
+            {
+              "words": [
+                "牛|niu2",
+                "羊|yang2",
+                "马|ma3"
+              ],
+              "grammar": [
+                "h3-g105"
+              ],
+              "sentences": [
+                "h3-l44-s22",
+                "h3-l44-s23",
+                "h3-l44-s24",
+                "h3-l44-s25"
+              ],
+              "practice": [
+                "h3-l44-s26",
+                "h3-l44-s27",
+                "h3-l44-s28"
+              ],
+              "variants": [
+                "h3-l44-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l44-s29",
+                "h3-l44-s30"
+              ],
+              "practice": [
+                "h3-l44-s31",
+                "h3-l44-s32"
+              ],
+              "variants": [
+                "h3-l44-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-pc11",
+          "title": "Die beste Jahreszeit",
+          "goal": "Du hörst, wie Xinyi und Haoran über ihre liebste Jahreszeit reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l45",
+          "title": "Die Stadt verändert sich",
+          "goal": "Du kannst über eine Stadt und ihre Veränderungen sprechen und sagen, was im Allgemeinen so ist.",
+          "scene": "Haorans Vater fährt Lena im Taxi durch Peking und erzählt, wie die Stadt früher war.",
+          "kind": "neu",
+          "words": [
+            "城市|cheng2 shi4",
+            "市|shi4",
+            "街|jie1",
+            "发展|fa1 zhan3",
+            "变化|bian4 hua4",
+            "环境|huan2 jing4",
+            "世界|shi4 jie4",
+            "新闻|xin1 wen2",
+            "报纸|bao4 zhi3",
+            "影响|ying3 xiang3",
+            "主要|zhu3 yao4",
+            "一般|yi4 ban1"
+          ],
+          "grammar": [
+            "h3-g106"
+          ],
+          "sentences": [
+            "h3-l45-s01",
+            "h3-l45-s02",
+            "h3-l45-s03",
+            "h3-l45-s04",
+            "h3-l45-s05",
+            "h3-l45-s09",
+            "h3-l45-s10",
+            "h3-l45-s11",
+            "h3-l45-s12",
+            "h3-l45-s16",
+            "h3-l45-s17",
+            "h3-l45-s18",
+            "h3-l45-s19",
+            "h3-l45-s20",
+            "h3-l45-s23",
+            "h3-l45-s24",
+            "h3-l45-s25",
+            "h3-l45-s28",
+            "h3-l45-s29"
+          ],
+          "practice": [
+            "h3-l45-s06",
+            "h3-l45-s07",
+            "h3-l45-s13",
+            "h3-l45-s14",
+            "h3-l45-s15",
+            "h3-l45-s21",
+            "h3-l45-s22",
+            "h3-l45-s26",
+            "h3-l45-s27",
+            "h3-l45-s30",
+            "h3-l45-s31"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l45-v01",
+            "h3-l45-v02",
+            "h3-l45-v03",
+            "h3-l45-v04"
+          ],
+          "write": [
+            "城市|cheng2 shi4",
+            "新闻|xin1 wen2",
+            "报纸|bao4 zhi3",
+            "影响|ying3 xiang3"
+          ],
+          "drills": [
+            {
+              "s": "h3-l45-s18",
+              "gap": 1,
+              "wrong": [
+                "报纸|bao4 zhi3",
+                "世界|shi4 jie4"
+              ]
+            },
+            {
+              "s": "h3-l45-s20",
+              "gap": 1,
+              "wrong": [
+                "城市|cheng2 shi4",
+                "新闻|xin1 wen2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "城市|cheng2 shi4",
+                "市|shi4",
+                "街|jie1",
+                "发展|fa1 zhan3"
+              ],
+              "sentences": [
+                "h3-l45-s01",
+                "h3-l45-s02",
+                "h3-l45-s03",
+                "h3-l45-s04",
+                "h3-l45-s05"
+              ],
+              "practice": [
+                "h3-l45-s06",
+                "h3-l45-s07"
+              ],
+              "variants": [
+                "h3-l45-v01"
+              ]
+            },
+            {
+              "words": [
+                "变化|bian4 hua4",
+                "环境|huan2 jing4",
+                "世界|shi4 jie4",
+                "新闻|xin1 wen2"
+              ],
+              "sentences": [
+                "h3-l45-s09",
+                "h3-l45-s10",
+                "h3-l45-s11",
+                "h3-l45-s12"
+              ],
+              "practice": [
+                "h3-l45-s13",
+                "h3-l45-s14",
+                "h3-l45-s15"
+              ],
+              "variants": [
+                "h3-l45-v02"
+              ]
+            },
+            {
+              "words": [
+                "报纸|bao4 zhi3",
+                "影响|ying3 xiang3",
+                "主要|zhu3 yao4"
+              ],
+              "sentences": [
+                "h3-l45-s16",
+                "h3-l45-s17",
+                "h3-l45-s18",
+                "h3-l45-s19",
+                "h3-l45-s20"
+              ],
+              "practice": [
+                "h3-l45-s21",
+                "h3-l45-s22"
+              ],
+              "variants": [
+                "h3-l45-v03"
+              ]
+            },
+            {
+              "words": [
+                "一般|yi4 ban1"
+              ],
+              "grammar": [
+                "h3-g106"
+              ],
+              "sentences": [
+                "h3-l45-s23",
+                "h3-l45-s24",
+                "h3-l45-s25"
+              ],
+              "practice": [
+                "h3-l45-s26",
+                "h3-l45-s27"
+              ],
+              "variants": [
+                "h3-l45-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l45-s28",
+                "h3-l45-s29"
+              ],
+              "practice": [
+                "h3-l45-s30",
+                "h3-l45-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-cv11",
+          "title": "Im Taxi",
+          "goal": "Du spielst Lena und sprichst mit Haorans Vater über Peking früher und heute.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l46",
+          "title": "Ein Brief nach Hamburg",
+          "goal": "Du kannst einen Brief schreiben und Briefe, Seiten, Abschnitte und Stunden zählen.",
+          "scene": "Lena schreibt ihrer kleinen Schwester einen Brief und legt Herbstfotos hinein.",
+          "kind": "neu",
+          "words": [
+            "信|xin4",
+            "纸|zhi3",
+            "封|feng1"
+          ],
+          "extra": [
+            "寄|ji4"
+          ],
+          "grammar": [
+            "h3-g107"
+          ],
+          "sentences": [
+            "h3-l46-s01",
+            "h3-l46-s02",
+            "h3-l46-s03",
+            "h3-l46-s04",
+            "h3-l46-s08",
+            "h3-l46-s09",
+            "h3-l46-s10",
+            "h3-l46-s11",
+            "h3-l46-s12",
+            "h3-l46-s15",
+            "h3-l46-s16"
+          ],
+          "practice": [
+            "h3-l46-s05",
+            "h3-l46-s06",
+            "h3-l46-s07",
+            "h3-l46-s13",
+            "h3-l46-s14",
+            "h3-l46-s17",
+            "h3-l46-s18"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l46-v01",
+            "h3-l46-v02",
+            "h3-l46-v03"
+          ],
+          "drills": [
+            {
+              "s": "h3-l46-s01",
+              "gap": 4,
+              "wrong": [
+                "纸|zhi3",
+                "信|xin4"
+              ]
+            },
+            {
+              "s": "h3-l46-s09",
+              "gap": 5,
+              "wrong": [
+                "信|xin4",
+                "纸|zhi3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "信|xin4",
+                "纸|zhi3"
+              ],
+              "sentences": [
+                "h3-l46-s01",
+                "h3-l46-s02",
+                "h3-l46-s03",
+                "h3-l46-s04"
+              ],
+              "practice": [
+                "h3-l46-s05",
+                "h3-l46-s06",
+                "h3-l46-s07"
+              ],
+              "variants": [
+                "h3-l46-v01"
+              ]
+            },
+            {
+              "words": [
+                "封|feng1"
+              ],
+              "extra": [
+                "寄|ji4"
+              ],
+              "grammar": [
+                "h3-g107"
+              ],
+              "sentences": [
+                "h3-l46-s08",
+                "h3-l46-s09",
+                "h3-l46-s10",
+                "h3-l46-s11",
+                "h3-l46-s12"
+              ],
+              "practice": [
+                "h3-l46-s13",
+                "h3-l46-s14"
+              ],
+              "variants": [
+                "h3-l46-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l46-s15",
+                "h3-l46-s16"
+              ],
+              "practice": [
+                "h3-l46-s17",
+                "h3-l46-s18"
+              ],
+              "variants": [
+                "h3-l46-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-t11",
+          "title": "Test: Herbst",
+          "goal": "Du zeigst, dass du über Tiere und Natur sprichst, Jahreszeiten vergleichst, Veränderungen beschreibst und einen Brief schreibst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l43-s01",
+            "h3-l43-s04",
+            "h3-l43-s09",
+            "h3-l43-s15",
+            "h3-l43-s21",
+            "h3-l43-s28",
+            "h3-l44-s02",
+            "h3-l44-s08",
+            "h3-l44-s11",
+            "h3-l44-s15",
+            "h3-l44-s16",
+            "h3-l44-s22",
+            "h3-l45-s02",
+            "h3-l45-s09",
+            "h3-l45-s12",
+            "h3-l45-s18",
+            "h3-l45-s23",
+            "h3-l45-s28",
+            "h3-l46-s01",
+            "h3-l46-s04",
+            "h3-l46-s08",
+            "h3-l46-s09",
+            "h3-l46-s10",
+            "h3-l46-s15"
+          ],
+          "write": [
+            "草|cao3",
+            "秋天|qiu1 tian1",
+            "山|shan1",
+            "河|he2",
+            "树|shu4",
+            "城市|cheng2 shi4",
+            "新闻|xin1 wen2",
+            "报纸|bao4 zhi3",
+            "影响|ying3 xiang3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l43-s01",
+                "h3-l43-s04",
+                "h3-l43-s09",
+                "h3-l43-s15",
+                "h3-l43-s21",
+                "h3-l43-s28",
+                "h3-l44-s02",
+                "h3-l44-s08"
+              ]
+            },
+            {
+              "review": [
+                "h3-l44-s11",
+                "h3-l44-s15",
+                "h3-l44-s16",
+                "h3-l44-s22",
+                "h3-l45-s02",
+                "h3-l45-s09",
+                "h3-l45-s12",
+                "h3-l45-s18"
+              ]
+            },
+            {
+              "review": [
+                "h3-l45-s23",
+                "h3-l45-s28",
+                "h3-l46-s01",
+                "h3-l46-s04",
+                "h3-l46-s08",
+                "h3-l46-s09",
+                "h3-l46-s10",
+                "h3-l46-s15"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr11-zeichen",
+          "after": "h3-pc11"
+        },
+        {
+          "id": "h3-u11-zeichen",
+          "after": "h3-l46"
+        }
+      ]
     }
   ]
 }

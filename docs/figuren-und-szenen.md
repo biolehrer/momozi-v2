@@ -288,6 +288,7 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Rolle 9 (September): Vor dem Mittherbstfest kaufen Lena und Xinyi Mondkuchen. Am Festabend sind Lena und Haoran bei Xinyis Eltern zu Gast; Opa, Oma und Xinyis kleiner Bruder sind auch da. Xinyis Vater kommt aus dem Norden und isst gern Nudeln, Xinyis Mutter aus dem Süden und isst lieber Reis.
 - Nach dem Essen schauen alle in den Mond, und Oma erzählt die alte Geschichte von der Frau, die auf den Mond flog und dort mit einem Hasen lebt. Der kleine Bruder glaubt alles, was Oma erzählt.
 - Rolle 10 (Oktober): Die Uni hat ein Sportfest. Xinyi läuft die 800 Meter und wird Erste, Lena spielt Badminton und wird es nicht; vorher trainiert sie jeden Abend, Haoran hilft ihr. Pauls Sohn treibt jeden Vormittag eine halbe Stunde Sport in der Schule (Pausengymnastik).
+- Rolle 11 (November): Lena geht am Wochenende mit Pauls beiden Kindern in den Zoo; Pauls Tochter ist 1,25 m groß, sein Sohn 1,60 m. Auf dem Land steigen Lena, Xinyi und Haoran auf einen Berg, Haoran langsam. Haorans Vater fährt seit über zwanzig Jahren in Peking Taxi. Lena schreibt ihrer Schwester in Hamburg einen Brief mit fünf Herbstfotos; den letzten Absatz schreibt sie auf Chinesisch.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -321,6 +322,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | Anmeldung | Gespräch „Schwimmen oder Badminton?“ | Der Sportlehrer aus dem Schwimmbad will Lena fürs Schwimmen, auf der Liste stehen erst drei Leute. Lena spielt lieber Badminton, mit Haoran zweimal die Woche. Schwimmen „nächstes Jahr“: Er schreibt sie auf die Liste fürs nächste Jahr, die es bis eben nicht gab. |
 | Training | Podcast „Um sechs vor der Tür“ | Xinyi läuft für die 800 Meter jeden Morgen um sechs, diesmal wartet Haoran vor ihrer Tür. Nach zehn Minuten bleibt er im Baozi-Laden und isst; Baozi nach dem Training seien Frühstück. Morgen laufen sie in der Sporthalle, und Xinyi holt ihn wieder ab. |
 | Wer hat gewonnen? | Geschichte „Zehn Punkte“ | Lena verliert im Badminton 10 zu 21 gegen eine Studentin, die seit zehn Jahren spielt und im Vorjahr Erste war. Niemand sonst holt gegen sie so viele Punkte. Seitdem trainieren die beiden samstags zusammen in der Sporthalle. |
+| Im Zoo | Geschichte „Die Pandas schlafen“ | Pauls Kinder warten eine Stunde vor den Pandas, die nur schlafen. Kaum sind sie weg, steht einer auf und frisst Bambus. Lena sieht es als Letzte und sagt den Kindern nichts. |
+| Herbst auf dem Land | Podcast „Die beste Jahreszeit“ | Xinyi mochte bisher den Sommer am liebsten, nach dem heißen Sommer jetzt den Herbst. Haoran bleibt beim Sommer, wegen der Wassermelonen. Beim Bergsteigen brauchte er zwei Stunden, Xinyi und Lena eine: Oben verkaufte jemand Wassermelonen, und er aß eine halbe. |
+| Die Stadt verändert sich | Gespräch „Im Taxi“ | Haorans Vater fährt Lena durch Peking: Früher fuhren auf der Straße nur Fahrräder, heute werden die Häuser höher, die U-Bahn wächst, der Himmel ist blauer. Am Ende fragt er, ob Haoran eine Freundin hat. Lena: „Er sagt, nächstes Jahr.“ Das sagt er jedes Jahr. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -351,3 +355,6 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Lena und Haoran spielen Badminton, vor dem Sportfest zweimal die Woche. Lena schwimmt nach eigener Meinung zu langsam; der Sportlehrer der Uni hat sie für das Schwimmen im nächsten Jahr vorgemerkt.
 - Beim Training für das Sportfest lief Haoran eine Woche lang mit Xinyi, aber nur zehn Minuten bis zu einem Baozi-Laden; Baozi nach dem Training zählen für ihn als Frühstück, nicht als die eine Baozi-Mahlzeit der Woche.
 - Lena hat beim Sportfest im Badminton gegen die Vorjahressiegerin zehn Punkte geholt, mehr als alle anderen gegen sie; seitdem trainiert sie samstags mit ihr in der Sporthalle.
+- Xinyi mochte bis zu diesem Sommer den Sommer am liebsten; seit dem heißen Sommer ist es der Herbst. Haoran mag den Sommer am liebsten, wegen der Wassermelonen; beim Bergsteigen im November aß er oben eine halbe.
+- Pauls Kinder wissen nicht, dass einer der Pandas aufstand, als sie gegangen waren; Lena hat es ihnen nicht erzählt.
+- Haorans Vater weiß, dass Haoran seiner Mutter jedes Jahr „nächstes Jahr“ sagt; Lena hat es ihm im Taxi bestätigt.
