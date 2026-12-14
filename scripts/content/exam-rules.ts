@@ -23,9 +23,17 @@
 //     im Zeichen (⻊, nicht 足), damit der Test nichts abfragt, was der Kurs anders oder gar nicht zeigt
 //   - Schreiben 2 (writeChar): die Lücke zeigt auf ein Zeichen eines Worts im Satz; das Zeichen hat man bis zum Test
 //     im Lernpfad geschrieben (`written`)
+//   - Teile mit eigenen Sätzen je Block (HSK 3, ExamPart.byBlock): Jeder Satz nennt seinen Block (`block`, ab 1), jeder
+//     Block hat einen Satz mit so vielen Aufgaben, wie der Block hat (Lesen 3: sechs und vier). Im zweiten Block
+//     von Hören 2 ist ein Gespräch vier Zeilen lang (die Stimmen wechseln sich ab), in Lesen 2 steht vor dem Satz mit
+//     Lücke die Zeile, auf die er antwortet (`before`), in Lesen 3 kommen zu jedem Text zwei Fragen (die zweite ohne
+//     eigenen `text`)
+//   - Satz bauen (writeOrder, HSK 3 Schreiben 2): die Kacheln sind Folgen aufeinanderfolgender Wörter des Satzes, alle
+//     zusammen jedes Wort genau einmal, drei bis EXAM_ORDER_TILES; gezeigt nicht schon in der richtigen Folge; `word`
+//     zeigt auf ein Wort des Satzes; weitere richtige Folgen (`alt`) nennen jede Kachel genau einmal
 import type { Word } from '../../src/lib/types.ts'
 import { VARIANTS } from './zerlegung.ts'
-import { EXAM_FORMS, EXAM_ITEMS, examLayout, type ExamForm } from '../../src/lib/exam.ts'
+import { blockSize, EXAM_FORMS, EXAM_ITEMS, examLayout, orderSolution, type ExamForm } from '../../src/lib/exam.ts'
 import { checkReviewed, type Problems } from './rules.ts'
 
 type Obj = Record<string, unknown>
@@ -66,8 +74,11 @@ export interface ExamReport {
 
 /** Wahlen je Satz in Hören 3 und Lesen 1 bis 3 (A–F) */
 export const EXAM_SET_CHOICES = 6
-/** Zeilen eines Gesprächs in Hören 3 */
+/** Zeilen eines Gesprächs in Hören 3 (HSK 3 Hören 2, zweiter Block: EXAM_LONG_DIALOG_LINES) */
 export const EXAM_DIALOG_LINES = 2
+export const EXAM_LONG_DIALOG_LINES = 4
+/** höchstens so viele Kacheln beim Satz bauen */
+export const EXAM_ORDER_TILES = 8
 
 const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['id', 'example', 'items', 'reviewed'],
@@ -81,6 +92,7 @@ const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   readText: ['id', 'example', 'items', 'reviewed'],
   writePart: ['id', 'options', 'example', 'items', 'reviewed'],
   writeChar: ['id', 'example', 'items', 'reviewed'],
+  writeOrder: ['id', 'example', 'items', 'reviewed'],
 }
 const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['ask', 'options', 'answer'],
@@ -90,10 +102,11 @@ const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearTalk: ['lines', 'ask', 'options', 'answer'],
   readMatch: ['line', 'answer'],
   readReply: ['line', 'answer'],
-  readGap: ['line', 'gap'],
+  readGap: ['before', 'line', 'gap'],
   readText: ['text', 'ask', 'options', 'answer'],
   writePart: ['word', 'char', 'shown', 'place', 'answer'],
   writeChar: ['line', 'gap', 'char'],
+  writeOrder: ['line', 'word', 'tiles', 'alt'],
 }
 
 const PLACES = ['left', 'right', 'top', 'bottom']
@@ -180,13 +193,18 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       problems.push(`${where}: Jede der ${n} Wahlen (A–F) passt zu genau einer Aufgabe (eine davon das Beispiel)`)
   }
 
-  /** Gespräch aus zwei Zeilen in zwei Stimmen (Hören 3; HSK 2 Hören 2 und 3) */
-  function dialog(it: Obj, where: string) {
+  /** Gespräch aus zwei (oder `n`) Zeilen, die Stimmen wechseln sich ab (Hören 3; HSK 2 Hören 2 und 3; HSK 3 Hören 1 und 2) */
+  function dialog(it: Obj, where: string, n = EXAM_DIALOG_LINES) {
     const lines = Array.isArray(it.lines) ? it.lines : []
-    if (lines.length !== EXAM_DIALOG_LINES) problems.push(`${where}: ein Gespräch hat ${EXAM_DIALOG_LINES} Zeilen (lines), nicht ${lines.length}`)
+    if (lines.length !== n) problems.push(`${where}: ein Gespräch hat ${n} Zeilen (lines), nicht ${lines.length}`)
     const heard = lines.map((l, j) => line(l, `${where} lines[${j}]`, true))
     const voices = heard.map((l) => l?.voice)
-    if (voices.length === 2 && voices[0] && voices[0] === voices[1]) problems.push(`${where}: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen`)
+    if (voices.some((v, j) => j > 0 && v && v === voices[j - 1]))
+      problems.push(
+        n === 2
+          ? `${where}: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen`
+          : `${where}: Im Gespräch wechseln sich zwei verschiedene Stimmen ab (zwei Zeilen hintereinander in derselben Stimme)`,
+      )
   }
 
   /** Frage zum Hören, wie in der Prüfung mit „问：“ */
@@ -208,7 +226,7 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     return true
   }
 
-  function item(form: ExamForm, it: unknown, where: string): number | undefined {
+  function item(form: ExamForm, it: unknown, where: string, block: number, prev?: unknown): number | undefined {
     if (!isObj(it)) {
       problems.push(`${where}: keine Aufgabe`)
       return undefined
@@ -231,7 +249,7 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         return undefined
       }
       case 'hearTalk':
-        dialog(it, where)
+        dialog(it, where, level >= 3 && block === 2 ? EXAM_LONG_DIALOG_LINES : EXAM_DIALOG_LINES)
         question(it.ask, where)
         threeOptions(it, where)
         return undefined
@@ -265,11 +283,35 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         else if (!ctx.written(ch)) problems.push(`${where}: „${ch}“ wird bis zum Abschlusstest nirgends geschrieben (write der Lektionen)`)
         return undefined
       }
+      case 'writeOrder': {
+        const l = line(it.line, `${where} line`, false)
+        const n = l && Array.isArray(l.words) ? l.words.length : 0
+        if (!Number.isInteger(it.word) || (it.word as number) < 0 || (it.word as number) >= n) problems.push(`${where}: word muss eine Stelle in words sein (ab 0)`)
+        const tiles = Array.isArray(it.tiles) ? it.tiles : []
+        const ok = tiles.every((t) => Array.isArray(t) && t.length > 0 && t.every((k, j) => Number.isInteger(k) && (j === 0 || k === t[j - 1] + 1)))
+        if (!ok) return void problems.push(`${where}: tiles ist eine Liste von Kacheln, jede eine Folge aufeinanderfolgender Stellen in words`)
+        const all = (tiles as number[][]).flat().sort((a, b) => a - b)
+        if (all.length !== n || all.some((k, j) => k !== j)) problems.push(`${where}: Die Kacheln enthalten zusammen jedes Wort des Satzes genau einmal`)
+        if (tiles.length < 3 || tiles.length > EXAM_ORDER_TILES) problems.push(`${where}: 3 bis ${EXAM_ORDER_TILES} Kacheln, nicht ${tiles.length}`)
+        const sol = orderSolution({ tiles: tiles as number[][] })
+        if (sol.every((k, j) => k === j)) problems.push(`${where}: Die Kacheln stehen schon in der richtigen Folge`)
+        const alts = it.alt === undefined ? [] : Array.isArray(it.alt) ? it.alt : [null]
+        for (const a of alts) {
+          const perm = Array.isArray(a) && a.length === tiles.length && [...a].sort((x, y) => x - y).every((k, j) => k === j)
+          if (!perm) problems.push(`${where}: alt nennt je weitere Folge jede Kachel genau einmal (Stellen in tiles)`)
+          else if (a.every((k: number, j: number) => k === sol[j])) problems.push(`${where}: alt wiederholt die Folge des Satzes`)
+        }
+        return undefined
+      }
       case 'readMatch':
       case 'readReply':
         line(it.line, `${where} line`, false)
         return Number.isInteger(it.answer) ? (it.answer as number) : -1
       case 'readGap': {
+        if (level >= 3 && block === 2) {
+          if (it.before === undefined) problems.push(`${where}: Im zweiten Block steht vor dem Satz die Zeile, auf die er antwortet (before)`)
+          else line(it.before, `${where} before`, false)
+        } else if (it.before !== undefined) problems.push(`${where}: before (Zeile davor) nur im zweiten Block von HSK 3 Lesen 2`)
         const l = line(it.line, `${where} line`, false)
         const words = l && Array.isArray(l.words) ? (l.words as unknown[]) : []
         if (!Number.isInteger(it.gap) || (it.gap as number) < 0 || (it.gap as number) >= words.length) {
@@ -281,9 +323,15 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         return undefined
       }
       case 'readText': {
-        const text = Array.isArray(it.text) ? it.text : []
-        if (text.length < 1 || text.length > EXAM_TEXT_LINES) problems.push(`${where}: text hat 1 bis ${EXAM_TEXT_LINES} Zeilen, nicht ${text.length}`)
-        text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
+        // zweite Frage zum selben Text: nur direkt nach einer Aufgabe mit eigenem Text, und nur in HSK 3 im zweiten Block
+        if (it.text === undefined) {
+          if (!(level >= 3 && block === 2)) problems.push(`${where}: text fehlt`)
+          else if (!isObj(prev) || prev.text === undefined) problems.push(`${where}: Ohne text gilt der Text der Aufgabe davor; die muss einen haben (zwei Fragen je Text)`)
+        } else {
+          const text = Array.isArray(it.text) ? it.text : []
+          if (text.length < 1 || text.length > EXAM_TEXT_LINES) problems.push(`${where}: text hat 1 bis ${EXAM_TEXT_LINES} Zeilen, nicht ${text.length}`)
+          text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
+        }
         line(it.ask, `${where} ask`, false)
         threeOptions(it, where)
         return undefined
@@ -302,21 +350,28 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       )
       if (!Array.isArray(list)) continue
     }
+    if (part.byBlock)
+      for (let b = 1; b <= part.blocks; b++)
+        if (!list.some((s: unknown) => isObj(s) && (s.block ?? 1) === b)) problems.push(`${form}: Block ${b} hat keinen Satz (Feld block)`)
     const ids = new Set<string>()
     list.forEach((s: unknown, i: number) => {
       const where = `${form} ${isObj(s) && typeof s.id === 'string' ? s.id : `#${i + 1}`}`
       if (!isObj(s)) return problems.push(`${where}: kein Satz`)
       sets++
-      problems.push(...unknownFields(s, SET_FIELDS[form]).map((x) => `${where}: ${x}`))
+      problems.push(...unknownFields(s, part.byBlock ? [...SET_FIELDS[form], 'block'] : SET_FIELDS[form]).map((x) => `${where}: ${x}`))
+      const block = part.byBlock ? (s.block ?? 1) : 1
+      if (!Number.isInteger(block) || (block as number) < 1 || (block as number) > part.blocks) problems.push(`${where}: block ist 1 bis ${part.blocks}`)
+      const size = blockSize(part, (block as number) - 1)
       if (typeof s.id !== 'string' || !s.id.startsWith(prefix)) problems.push(`${where}: id fehlt oder beginnt nicht mit „${prefix}“`)
       else if (ids.has(s.id)) problems.push(`${where}: id doppelt`)
       else ids.add(s.id)
       if (s.reviewed === undefined) notes.push(`${where}: ohne Prüfvermerk, erscheint nicht in der App`)
       else problems.push(...checkReviewed(s.reviewed, ctx.today).map((x) => `${where}: ${x}`))
       const items = Array.isArray(s.items) ? s.items : []
-      if (items.length !== EXAM_ITEMS) problems.push(`${where}: genau ${EXAM_ITEMS} Aufgaben (items), nicht ${items.length}`)
+      if (items.length !== size) problems.push(`${where}: genau ${size} Aufgaben (items), nicht ${items.length}`)
       const all = [s.example, ...items]
-      const picks = all.map((it, j) => item(form, it, `${where} ${j ? `items[${j - 1}]` : 'example'}`))
+      // das Beispiel steht für sich: Eine Aufgabe ohne eigenen Text (zweite Frage) folgt nur auf eine Aufgabe
+      const picks = all.map((it, j) => item(form, it, `${where} ${j ? `items[${j - 1}]` : 'example'}`, block as number, j > 1 ? all[j - 1] : undefined))
 
       if (form === 'hearMatch' || form === 'readMatch') {
         sixOptions(s, where, 'Wörter')

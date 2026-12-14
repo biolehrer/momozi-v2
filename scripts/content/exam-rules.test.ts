@@ -283,7 +283,7 @@ describe('Abschlusstest HSK 2: Prüfregeln', () => {
     expect(changed2((d) => Object.assign(d, { hearReply: [] }))).toContain('Form „hearReply“ gehört nicht zum Abschlusstest von HSK 2')
     expect(changed2((d) => d.hearTalk.pop()).some((p) => p.startsWith('hearTalk: mindestens 2 Sätze'))).toBe(true)
     expect(checkExamFile({ ...valid(), writeChar: [] }, 1, ctx).problems).toContain('Form „writeChar“ gehört nicht zum Abschlusstest von HSK 1')
-    expect(checkExamFile(valid2(), 3, ctx).problems[0]).toContain('HSK 3 hat noch keinen Aufbau')
+    expect(checkExamFile(valid2(), 4, ctx).problems[0]).toContain('HSK 4 hat noch keinen Aufbau')
   })
 
   it('Gespräch und Frage: zwei Stimmen, Frage mit „问：“, drei Antworten', () => {

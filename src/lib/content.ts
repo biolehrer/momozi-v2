@@ -433,15 +433,22 @@ export interface ExamReadReply {
   answer: number
 }
 
-/** Lesen Teil 3: Satz mit Lücke, richtig ist `line.words[gap]`, eines der sechs Wörter des Satzes (A–F) */
+/**
+ * Lesen Teil 3 (HSK 3: Teil 2): Satz mit Lücke, richtig ist `line.words[gap]`, eines der sechs Wörter des Satzes (A–F).
+ * `before`: Zeile davor, auf die der Satz antwortet (HSK 3, zweiter Block: Lücke in einem kurzen Wechsel A/B)
+ */
 export interface ExamReadGap {
+  before?: TextLine
   line: TextLine
   gap: number
 }
 
-/** Lesen Teil 4: ein kurzer Text aus einer oder zwei Zeilen, eine Frage dazu (★), die Antwort aus drei wählen */
+/**
+ * Lesen Teil 4 (HSK 3: Teil 3): ein kurzer Text aus einer oder zwei Zeilen, eine Frage dazu (★), die Antwort aus drei
+ * wählen. Ohne `text`: zweite Frage zum Text der Aufgabe davor (HSK 3, zweiter Block)
+ */
 export interface ExamReadText {
-  text: TextLine[]
+  text?: TextLine[]
   ask: TextLine
   options: TextLine[]
   answer: number
@@ -469,9 +476,23 @@ export interface ExamWriteChar {
   char?: number
 }
 
+/**
+ * HSK 3 Schreiben 2 (vorerst): aus Kacheln einen Satz bauen. `tiles`: die Kacheln in der gezeigten Reihenfolge, jede
+ * eine Folge aufeinanderfolgender Stellen in `line.words`; zusammen alle Wörter genau einmal. Richtig ist die Folge, die
+ * den Satz ergibt, oder eine aus `alt` (Stellen in `tiles`). `word`: Stelle des vorgegebenen Worts in `line.words`
+ */
+export interface ExamWriteOrder {
+  line: TextLine
+  word: number
+  tiles: number[][]
+  alt?: number[][]
+}
+
 /** ein Satz einer Aufgabenform: ein Beispiel (vorgelöst wie auf dem Prüfungsbogen) und fünf Aufgaben */
 export interface ExamSet<I> {
   id: string
+  /** Block (ab 1), zu dem der Satz gehört, in Teilen mit eigenen Sätzen je Block (ExamPart.byBlock, ohne: 1) */
+  block?: number
   example: I
   items: I[]
   reviewed?: Reviewed
@@ -497,6 +518,8 @@ export interface ExamFile {
   writePart?: (ExamSet<ExamWritePart> & { options: string[] })[]
   /** ab HSK 2: Zeichen schreiben */
   writeChar?: ExamSet<ExamWriteChar>[]
+  /** ab HSK 3: Satz aus Kacheln bauen */
+  writeOrder?: ExamSet<ExamWriteOrder>[]
 }
 
 /**

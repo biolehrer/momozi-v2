@@ -9,7 +9,12 @@
 //     Hören 2, Hören 3 und Lesen 3 haben zehn Aufgaben, hier zwei Blöcke zu fünf, jeder ein eigener Satz mit
 //     Beispiel. Schreiben 1 lässt zu einem halb gezeigten Zeichen den fehlenden Baustein wählen (A–F), Schreiben 2
 //     ein Zeichen in eine Lücke schreiben.
-// Pinyin steht in beiden Stufen über allen Zeichen. Wo die Prüfung Fotos zeigt, wählt man hier Wörter in Zeichen.
+//   - HSK 3: 70 Aufgaben, Hören (30, etwa 23 Minuten), Lesen (30 in 30 Minuten) und Schreiben (10 in 20 Minuten). Hier
+//     unterscheiden sich die zwei Blöcke eines Teils: Im zweiten sind die Gespräche länger (Hören 2), die Lücke steht in
+//     einem kurzen Wechsel (Lesen 2) und zu einem längeren Text gibt es zwei Fragen (Lesen 3, vier statt sechs Aufgaben).
+//     Solche Sätze tragen die Nummer ihres Blocks (`block`). Schreiben 2 (in der Prüfung ein eigener Satz zu einem Bild
+//     mit einem vorgegebenen Wort) baut hier vorerst einen Satz aus Kacheln, in dem das Wort vorkommt (writeOrder).
+// Pinyin steht in HSK 1 und 2 über allen Zeichen, ab HSK 3 nur über der Lücke in Schreiben 1. Wo die Prüfung Fotos zeigt, wählt man hier Wörter in Zeichen.
 //
 // Ablauf wie in der Prüfung: Im Hören läuft jede Aufgabe von selbst (zweimal vorgespielt, dann kurz Zeit zum Antworten,
 // danach die nächste), zurück geht es nicht. Danach läuft eine Uhr für alle übrigen Aufgaben zusammen (Lesen und, ab
@@ -25,7 +30,7 @@
 // keine Hinweise und gibt einen Strich erst nach drei Fehlversuchen vor; ist das nötig, ist die Aufgabe falsch
 // (writtenRight). Hanzi Writer verlangt die richtige Strichfolge, die Prüfung auf Papier nicht.
 // Reine Rechenlogik ohne Svelte-Zustand.
-import type { ExamFile, ExamSet, TextLine } from './content.ts'
+import type { ExamFile, ExamReadText, ExamSet, TextLine } from './content.ts'
 import type { Rng } from './rng.ts'
 
 export type ExamForm =
@@ -40,6 +45,7 @@ export type ExamForm =
   | 'readText'
   | 'writePart'
   | 'writeChar'
+  | 'writeOrder'
 export type ExamSection = 'hoeren' | 'lesen' | 'schreiben'
 
 /** alle Formen, in der Reihenfolge der Felder von exam.json */
@@ -55,6 +61,7 @@ export const EXAM_FORMS: readonly ExamForm[] = [
   'readText',
   'writePart',
   'writeChar',
+  'writeOrder',
 ]
 
 export interface ExamPart {
@@ -67,8 +74,14 @@ export interface ExamPart {
   info: string
   /** Zahl der Wahlmöglichkeiten: drei (A–C), sechs gemeinsame für einen Block (A–F) oder keine (Zeichen schreiben) */
   choices: 3 | 6 | 0
-  /** Blöcke zu EXAM_ITEMS Aufgaben, jeder ein eigener Satz der Form (zehn Aufgaben in der Prüfung: zwei) */
+  /** Blöcke, jeder ein eigener Satz der Form (zehn Aufgaben in der Prüfung: zwei) */
   blocks: 1 | 2
+  /** Aufgaben je Block, wenn nicht EXAM_ITEMS (HSK 3 Lesen 3: sechs und vier) */
+  sizes?: readonly number[]
+  /** die Blöcke haben eigene Sätze: Ein Satz gehört zu dem Block, den sein Feld `block` nennt (ohne: Block 1) */
+  byBlock?: boolean
+  /** Text für das Fenster vor einem weiteren Block (Stelle = Block); mit Text kommt das Fenster auch ohne neue A–F */
+  blockInfo?: readonly (string | undefined)[]
 }
 
 export interface ExamLayout {
@@ -77,6 +90,8 @@ export interface ExamLayout {
   parts: readonly ExamPart[]
   /** ungefähre Dauer in Minuten (Hören läuft von selbst, der Rest hat seine Uhr), für Pfad und Lehrplan */
   minutes: number
+  /** Minuten auf der Uhr nach dem Hören, wenn nicht eine je Aufgabe (HSK 3: Schreiben zwei je Aufgabe) */
+  timedMinutes?: number
 }
 
 const PARTS = {
@@ -200,6 +215,76 @@ export const EXAM_LAYOUTS: Readonly<Record<number, ExamLayout>> = {
       },
     ],
   },
+  3: {
+    level: 3,
+    minutes: 75,
+    timedMinutes: 50,
+    parts: [
+      {
+        ...PARTS.hearMatch,
+        number: 1,
+        blocks: 2,
+        info: 'Du hörst ein kurzes Gespräch. Welches Wort von A bis F passt dazu? Jedes Wort passt nur einmal, eines gehört zum Beispiel.',
+      },
+      {
+        form: 'hearTalk',
+        section: 'hoeren',
+        number: 2,
+        name: 'Gespräch und Frage',
+        info: 'Du hörst ein kurzes Gespräch und danach eine Frage dazu. Wähle die richtige Antwort.',
+        choices: 3,
+        blocks: 2,
+        byBlock: true,
+        blockInfo: [undefined, 'Jetzt werden die Gespräche länger: zwei Personen sprechen je zweimal. Danach kommt wieder eine Frage.'],
+      },
+      {
+        ...PARTS.hearQuestion,
+        number: 3,
+        name: 'Kurzer Bericht und Frage',
+        info: 'Eine Person sagt zwei oder drei Sätze, danach hörst du eine Frage dazu. Wähle die richtige Antwort.',
+        blocks: 2,
+      },
+      {
+        ...PARTS.readReply,
+        number: 1,
+        blocks: 2,
+      },
+      {
+        ...PARTS.readGap,
+        number: 2,
+        blocks: 2,
+        byBlock: true,
+        blockInfo: [undefined, 'Jetzt steht die Lücke in einem kurzen Wechsel aus zwei Zeilen. Wieder passt jedes Wort von A bis F nur einmal.'],
+      },
+      {
+        ...PARTS.readText,
+        number: 3,
+        info: 'Du liest einen kurzen Text und beantwortest die Frage mit ★ dazu.',
+        blocks: 2,
+        sizes: [6, 4],
+        byBlock: true,
+        blockInfo: [undefined, 'Jetzt kommen zwei längere Texte, zu jedem gibt es zwei Fragen.'],
+      },
+      {
+        form: 'writeChar',
+        section: 'schreiben',
+        number: 1,
+        name: 'Zeichen schreiben',
+        info: 'In dem Satz fehlt ein Zeichen, sein Pinyin steht über der Lücke. Schreib es aus dem Kopf.',
+        choices: 0,
+        blocks: 1,
+      },
+      {
+        form: 'writeOrder',
+        section: 'schreiben',
+        number: 2,
+        name: 'Satz bauen',
+        info: 'Bau aus den Kacheln einen Satz, in dem das hervorgehobene Wort vorkommt. In der Prüfung schreibst du hier einen eigenen Satz zu einem Bild.',
+        choices: 0,
+        blocks: 1,
+      },
+    ],
+  },
 }
 
 /** Aufbau des Abschlusstests einer Stufe; undefined, wenn es für sie noch keinen gibt */
@@ -249,11 +334,27 @@ export function setsOf(file: ExamFile, form: ExamForm): readonly ExamSet<unknown
   return file[form] ?? []
 }
 
-const usableSets = (file: ExamFile, form: ExamForm) => setsOf(file, form).filter((s) => s.items.length === EXAM_ITEMS)
+/** Aufgaben im Block `block` (ab 0) eines Teils */
+export const blockSize = (p: ExamPart, block: number): number => p.sizes?.[block] ?? EXAM_ITEMS
 
-/** gibt es zu jedem Teil genug Sätze (einen je Block)? Erst dann lässt sich der Abschlusstest starten */
+/** Aufgaben eines Teils (alle Blöcke) */
+export const partSize = (p: ExamPart): number => Array.from({ length: p.blocks }, (_, b) => blockSize(p, b)).reduce((a, n) => a + n, 0)
+
+/** Block (ab 0), zu dem ein Satz gehört; ohne eigene Sätze je Block passt jeder Satz in jeden Block (undefined) */
+const ownBlock = (p: ExamPart, s: ExamSet<unknown>): number | undefined => (p.byBlock ? (s.block ?? 1) - 1 : undefined)
+
+/** Sätze, die in Block `block` eines Teils passen: richtige Zahl von Aufgaben, bei eigenen Sätzen je Block der richtige */
+function usableSets(file: ExamFile, p: ExamPart, block: number) {
+  return setsOf(file, p.form).filter((s) => s.items.length === blockSize(p, block) && (ownBlock(p, s) ?? block) === block)
+}
+
+/** gibt es zu jedem Block jedes Teils einen eigenen Satz? Erst dann lässt sich der Abschlusstest starten */
 export function examReady(file: ExamFile | undefined, layout: ExamLayout | undefined): file is ExamFile {
-  return !!file && !!layout && layout.parts.every((p) => usableSets(file, p.form).length >= p.blocks)
+  if (!file || !layout) return false
+  return layout.parts.every((p) => {
+    if (p.byBlock) return Array.from({ length: p.blocks }, (_, b) => usableSets(file, p, b).length > 0).every(Boolean)
+    return Array.from({ length: p.blocks }, (_, b) => usableSets(file, p, b).length >= p.blocks).every(Boolean)
+  })
 }
 
 /**
@@ -272,15 +373,16 @@ export type ExamSets = Record<string, string>
 export function pickSets(file: ExamFile, layout: ExamLayout, last: Partial<ExamSets> | undefined, rng: Rng): ExamSets | undefined {
   const out: ExamSets = {}
   for (const p of layout.parts) {
-    let usable = usableSets(file, p.form)
-    if (usable.length < p.blocks) return undefined
+    const taken = new Set<string>()
     const before = new Set(Array.from({ length: p.blocks }, (_, b) => last?.[slotOf(p.form, b)]))
     for (let b = 0; b < p.blocks; b++) {
+      const usable = usableSets(file, p, b).filter((s) => !taken.has(s.id))
+      if (!usable.length) return undefined
       const fresh = usable.filter((s) => !before.has(s.id))
       const from = fresh.length ? fresh : usable
       const pick = from[Math.floor(rng() * from.length)]
       out[slotOf(p.form, b)] = pick.id
-      usable = usable.filter((s) => s !== pick)
+      taken.add(pick.id)
     }
   }
   return out
@@ -294,11 +396,11 @@ export interface ExamTask {
   item: number
 }
 
-/** alle Aufgaben in Prüfungsreihenfolge: je Teil und Block die fünf Aufgaben seines Satzes */
+/** alle Aufgaben in Prüfungsreihenfolge: je Teil und Block die Aufgaben seines Satzes (meist fünf) */
 export function examTasks(layout: ExamLayout): ExamTask[] {
   return layout.parts.flatMap((p) =>
     Array.from({ length: p.blocks }, (_, block) =>
-      Array.from({ length: EXAM_ITEMS }, (_, item) => ({ form: p.form, block, slot: slotOf(p.form, block), item })),
+      Array.from({ length: blockSize(p, block) }, (_, item) => ({ form: p.form, block, slot: slotOf(p.form, block), item })),
     ).flat(),
   )
 }
@@ -324,6 +426,7 @@ export function timedRange(layout: ExamLayout): { start: number; end: number } {
 
 /** Zeit für alles nach dem Hören (ms) */
 export function readTime(layout: ExamLayout): number {
+  if (layout.timedMinutes) return layout.timedMinutes * 60_000
   const r = timedRange(layout)
   return (r.end - r.start) * EXAM_READ_PER_TASK
 }
@@ -345,10 +448,10 @@ export function setById<F extends ExamForm>(file: ExamFile, form: F, id: string 
   return ((file[form] ?? []) as NonNullable<ExamFile[F]>[number][]).find((s) => s.id === id)
 }
 
-/** Wahlmöglichkeit: eine Zeile, ein Wortschlüssel (Lesen Teil 3) oder ein Baustein (Schreiben 1) */
+/** Wahlmöglichkeit: eine Zeile, ein Wortschlüssel (Lücken) oder ein Baustein (HSK 2 Schreiben 1) */
 export type ExamChoice = TextLine | string | { part: string }
 
-/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …; Schreiben 2 hat keine */
+/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …; Zeichen schreiben und Satz bauen haben keine */
 export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoice[] {
   const id = sets[t.slot]
   switch (t.form) {
@@ -373,14 +476,51 @@ export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoi
     case 'writePart':
       return (setById(file, 'writePart', id)?.options ?? []).map((part) => ({ part }))
     case 'writeChar':
+    case 'writeOrder':
       return []
   }
 }
 
-/** Zahl der möglichen Antworten einer Aufgabe (Schreiben 2: richtig oder falsch geschrieben) */
+/** Zahl der möglichen Antworten einer Aufgabe (Zeichen schreiben: richtig oder falsch; Satz bauen: jede Folge der Kacheln) */
 export function answerCount(file: ExamFile, sets: ExamSets, t: ExamTask): number {
   if (t.form === 'writeChar') return setById(file, 'writeChar', sets[t.slot])?.items[t.item] ? 2 : 0
+  if (t.form === 'writeOrder') {
+    const n = setById(file, 'writeOrder', sets[t.slot])?.items[t.item]?.tiles.length ?? 0
+    return n ? (n + 1) ** n : 0
+  }
   return choicesOf(file, sets, t).length
+}
+
+/**
+ * Satz bauen: Die gelegten Kacheln (Stellen in `tiles`, in der gelegten Reihenfolge, auch nur ein Teil) als eine Zahl,
+ * damit sie wie eine Wahl gespeichert werden: Ziffern zur Basis n + 1, jede Stelle um eins erhöht (0 heißt „hier
+ * endet die Folge“). Nichts gelegt ist 0.
+ */
+export function encodeOrder(seq: readonly number[], n: number): number {
+  return seq.reduceRight((v, k) => v * (n + 1) + (k + 1), 0)
+}
+
+/** gelegte Kacheln aus der gespeicherten Zahl (encodeOrder) */
+export function decodeOrder(v: number, n: number): number[] {
+  const out: number[] = []
+  while (v > 0 && out.length < n) {
+    out.push((v % (n + 1)) - 1)
+    v = Math.floor(v / (n + 1))
+  }
+  return out
+}
+
+/** Satz bauen: Ist die gelegte Folge der Satz (alle Kacheln, Wörter in Satzreihenfolge) oder eine der weiteren Folgen? */
+export function orderRight(it: { tiles: readonly (readonly number[])[]; alt?: readonly (readonly number[])[] }, seq: readonly number[]): boolean {
+  if (seq.length !== it.tiles.length) return false
+  const words = seq.flatMap((k) => it.tiles[k] ?? [-1])
+  if (words.every((w, i) => w === i)) return true
+  return (it.alt ?? []).some((a) => a.length === seq.length && a.every((k, i) => k === seq[i]))
+}
+
+/** Satz bauen: die Folge der Kacheln, die den Satz ergibt */
+export function orderSolution(it: { tiles: readonly (readonly number[])[] }): number[] {
+  return it.tiles.map((t, k) => [t[0], k] as const).sort((a, b) => a[0] - b[0]).map(([, k]) => k)
 }
 
 /** Zeichen, das in Schreiben 2 zu schreiben ist: das `char`-te Zeichen (ab 0) des Lückenworts */
@@ -418,7 +558,27 @@ export function solutionOf(file: ExamFile, sets: ExamSets, t: ExamTask): number 
       return setById(file, 'writePart', id)?.items[t.item]?.answer ?? -1
     case 'writeChar':
       return setById(file, 'writeChar', id)?.items[t.item] ? WRITE_RIGHT : -1
+    case 'writeOrder': {
+      const it = setById(file, 'writeOrder', id)?.items[t.item]
+      return it ? encodeOrder(orderSolution(it), it.tiles.length) : -1
+    }
   }
+}
+
+/** Text einer Aufgabe in Lesen 4 (HSK 3: Lesen 3); eine zweite Frage ohne eigenen Text nimmt den der Aufgabe davor */
+export function textOf(items: readonly ExamReadText[], i: number): TextLine[] {
+  for (let k = i; k >= 0; k--) if (items[k]?.text) return items[k].text!
+  return []
+}
+
+/** Ist `answer` bei Aufgabe `t` richtig? Beim Satz bauen zählt auch eine weitere richtige Folge (alt) */
+export function isRight(file: ExamFile, sets: ExamSets, t: ExamTask, answer: number | null | undefined): boolean {
+  if (answer == null) return false
+  if (t.form === 'writeOrder') {
+    const it = setById(file, 'writeOrder', sets[t.slot])?.items[t.item]
+    return !!it && orderRight(it, decodeOrder(answer, it.tiles.length))
+  }
+  return answer === solutionOf(file, sets, t)
 }
 
 /** Wahl beim Beispiel eines Blocks (für die Anzeige „Beispiel: F“ und um die Wahl dort zu kennzeichnen); -1 ohne Wahl */
@@ -430,6 +590,7 @@ export function exampleSolution(file: ExamFile, sets: ExamSets, form: ExamForm, 
       return set ? set.options.indexOf(set.example.line.words[set.example.gap]) : -1
     }
     case 'writeChar':
+    case 'writeOrder':
       return -1
     default: {
       const set = setById(file, form, id) as { example: { answer: number } } | undefined
@@ -492,7 +653,8 @@ export function startsPart(layout: ExamLayout, i: number): boolean {
   const tasks = examTasks(layout)
   if (i === 0) return true
   if (i >= tasks.length || tasks[i].slot === tasks[i - 1].slot) return false
-  return tasks[i].block === 0 || partOf(layout, tasks[i].form).choices === 6
+  const p = partOf(layout, tasks[i].form)
+  return tasks[i].block === 0 || p.choices === 6 || !!p.blockInfo?.[tasks[i].block]
 }
 
 export interface ExamPartResult {
@@ -523,7 +685,7 @@ export function examNeeded(total: number): number {
 /** Auswertung: ein Punkt je richtiger Aufgabe; offene Aufgaben zählen als falsch */
 export function examResult(file: ExamFile, layout: ExamLayout, state: Pick<ExamState, 'sets' | 'answers'>): ExamResult {
   const tasks = examTasks(layout)
-  const ok = tasks.map((t, i) => state.answers[i] != null && state.answers[i] === solutionOf(file, state.sets, t))
+  const ok = tasks.map((t, i) => isRight(file, state.sets, t, state.answers[i]))
   const count = (pred: (t: ExamTask) => boolean) => {
     const own = tasks.flatMap((t, i) => (pred(t) ? [i] : []))
     return { correct: own.filter((i) => ok[i]).length, total: own.length }
@@ -560,7 +722,8 @@ export function resumeExam(raw: unknown, lesson: string, file: ExamFile, layout:
   for (const p of layout.parts)
     for (let b = 0; b < p.blocks; b++) {
       const id = sets[slotOf(p.form, b)]
-      if (typeof id !== 'string' || setById(file, p.form, id)?.items.length !== EXAM_ITEMS) return null
+      const set = typeof id === 'string' ? setById(file, p.form, id) : undefined
+      if (!set || set.items.length !== blockSize(p, b) || (ownBlock(p, set) ?? b) !== b) return null
     }
   const answers = s.answers
   if (!Array.isArray(answers) || answers.length !== tasks.length) return null
