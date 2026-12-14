@@ -1948,6 +1948,88 @@
       }
     },
     {
+      "id": "h1-g90",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 11, 32, 68, 70",
+      "title": "Gegenüberstellung: 二 oder 两?",
+      "summary": "二 ist die Ziffer zum Zählen und in Zahlen. Vor einem Zählwort heißt „zwei“ 两, auch bei der Uhrzeit.",
+      "explain": [
+        "二 steht beim Zählen, in Zahlen wie 十二 und 二十, im Datum und bei 第二. Das gilt auch, wenn ein Zählwort folgt: 十二个月.",
+        "Zwei Stück von etwas sind 两 + Zählwort: 两个, 两杯. Zwei Uhr heißt 两点, zwölf Uhr 十二点. Vor 千 sagt man meist 两千, mitten in einer Zahl meist 二: 一千二百."
+      ],
+      "patterns": [
+        {
+          "form": "二, 十二, 二十, 第二",
+          "de": "Ziffer, Zahl, Reihenfolge"
+        },
+        {
+          "form": "两 + Zählwort",
+          "de": "zwei Stück"
+        },
+        {
+          "form": "两点",
+          "de": "zwei Uhr"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "二",
+            "text": "In Zahlen wie 十二 steht 二, auch vor dem Zählwort.",
+            "sentence": "h1-l26-s09"
+          },
+          {
+            "label": "两",
+            "text": "Zwei Stück: Vor dem Zählwort heißt es 两.",
+            "sentence": "h1-l26-v11"
+          },
+          {
+            "label": "两点",
+            "text": "Zwei Uhr heißt 两点, zwölf Uhr aber 十二点.",
+            "sentence": "h1-l25-s04"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Du schaust auf die Uhr. Es ist zehn nach zwei am Nachmittag.",
+            "answer": "h1-l25-s04",
+            "wrong": [
+              "h1-l25-s11"
+            ],
+            "why": "Zwei Uhr ist 两点. 十二点 wäre zwölf Uhr."
+          },
+          {
+            "situation": "Eine Kollegin erzählt von ihrer Familie: ein Sohn und eine Tochter.",
+            "answer": "h1-l11-s13",
+            "wrong": [
+              "h1-l27-v11"
+            ],
+            "why": "Zwei Kinder: 两 vor dem Zählwort 个. In 十二 (zwölf) steht 二."
+          },
+          {
+            "situation": "Du rechnest nach, wie viele Monate ein Jahr hat.",
+            "answer": "h1-l26-s09",
+            "wrong": [
+              "h1-l26-v11"
+            ],
+            "why": "Zwölf Monate: In der Zahl 十二 bleibt es bei 二, auch vor dem Zählwort."
+          }
+        ],
+        "reshape": [
+          {
+            "from": "h1-l25-s11",
+            "to": "h1-l25-s04",
+            "task": "Sag: Es ist zehn nach zwei."
+          }
+        ]
+      },
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
       "id": "h1-g49",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 40",
       "title": "很早, 很晚: Adjektive vor dem Verb",
@@ -1980,6 +2062,76 @@
       "reviewed": {
         "by": "Claude",
         "date": "2026-12-05"
+      }
+    },
+    {
+      "id": "h1-g89",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8, 14",
+      "title": "Gegenüberstellung: 几 oder 多少?",
+      "summary": "Mit 几 fragt man nach einer kleinen Zahl, meist mit Zählwort. 多少 passt für jede Zahl, vor allem für große.",
+      "explain": [
+        "几 erwartet eine kleine, überschaubare Zahl und steht vor einem Zählwort: 几个月, 几杯茶. Auch nach Datum und Uhrzeit fragt man mit 几: 几号, 几点, 星期几.",
+        "多少 fragt nach einer großen oder ganz unbekannten Zahl. Das Zählwort darf dann fehlen: 这个小学有多少学生？"
+      ],
+      "patterns": [
+        {
+          "form": "几 + Zählwort + Nomen",
+          "de": "eine kleine Zahl ist zu erwarten"
+        },
+        {
+          "form": "多少 (+ Zählwort) + Nomen",
+          "de": "eine große oder unbekannte Zahl"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "几",
+            "text": "Eine kleine Zahl ist zu erwarten, und das Zählwort 个 steht dabei.",
+            "sentence": "h1-l26-v19"
+          },
+          {
+            "label": "多少",
+            "text": "Über dreihundert Tage: eine große Zahl, darum 多少.",
+            "sentence": "h1-l26-s21"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Du fragst eine Mitstudentin nach ihren älteren Brüdern. Mehr als einen oder zwei erwartest du nicht.",
+            "answer": "h1-l10-s11",
+            "wrong": [
+              "h1-l12-s01"
+            ],
+            "why": "Eine kleine Zahl ist zu erwarten: 几 mit dem Zählwort 个."
+          },
+          {
+            "situation": "Beim Rundgang über den Campus willst du wissen, wie viele Kinder die Grundschule besuchen.",
+            "answer": "h1-l12-s01",
+            "wrong": [
+              "h1-l10-s11"
+            ],
+            "why": "Eine Schule hat viele Schüler, die Zahl ist groß und unbekannt: 多少."
+          }
+        ],
+        "reshape": [
+          {
+            "from": "h1-l26-v19",
+            "to": "h1-l26-s21",
+            "task": "Frag nach den Tagen im Jahr."
+          },
+          {
+            "from": "h1-l26-v10",
+            "to": "h1-l26-v19",
+            "task": "Frag nach den Monaten im Jahr."
+          }
+        ]
+      },
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
       }
     },
     {
@@ -2938,6 +3090,81 @@
       "reviewed": {
         "by": "Claude",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g91",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 20, 53, 62",
+      "title": "Gegenüberstellung: 不 oder 没?",
+      "summary": "不 verneint, was man gewöhnlich tut, tun will oder tun wird. 没 sagt, dass etwas nicht geschehen ist.",
+      "explain": [
+        "Frag dich: Geht es um eine Gewohnheit, einen Willen oder um später? Dann 不. Ist etwas nicht geschehen? Dann 没, und hinter dem Verb steht kein 了.",
+        "Bei 有 heißt die Verneinung immer 没有, nie 不: 我今天没有时间。 是 und Adjektive verneint man dagegen mit 不: 不是, 不贵."
+      ],
+      "patterns": [
+        {
+          "form": "不 + Verb",
+          "de": "tut es nicht, will es nicht"
+        },
+        {
+          "form": "没 + Verb",
+          "de": "hat es nicht getan"
+        },
+        {
+          "form": "没有 + Nomen",
+          "de": "hat nicht, es gibt nicht"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "不",
+            "text": "Gewohnheit oder Wille: Du trinkst keinen Tee.",
+            "sentence": "h1-l20-v03"
+          },
+          {
+            "label": "没",
+            "text": "Es ist nicht geschehen: Du hast keinen Tee getrunken.",
+            "sentence": "h1-l39-v17"
+          },
+          {
+            "label": "没有",
+            "text": "Bei 有 steht immer 没: Du hast keine Zeit.",
+            "sentence": "h1-l27-s04"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Jemand bietet dir Tee an. Du trinkst nie Tee.",
+            "answer": "h1-l20-v03",
+            "wrong": [
+              "h1-l39-v17"
+            ],
+            "why": "Es geht darum, was du gewöhnlich tust: 不. Mit 没 hieße es nur, dass du keinen Tee getrunken hast."
+          },
+          {
+            "situation": "Es ist Montagmorgen, und du bist krank. Du sagst deiner Lehrerin, dass du heute nicht kommst.",
+            "answer": "h1-l40-v36",
+            "wrong": [
+              "h1-l40-s23"
+            ],
+            "why": "Heute, also noch vor dir: 不去. 没去 erzählt, dass du nicht hingegangen bist."
+          },
+          {
+            "situation": "Du warst gestern krank. Heute erklärst du deiner Lehrerin, warum du gefehlt hast.",
+            "answer": "h1-l40-s23",
+            "wrong": [
+              "h1-l40-v36"
+            ],
+            "why": "Gestern ist der Unterricht ohne dich gelaufen, es ist nicht geschehen: 没去."
+          }
+        ]
+      },
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
       }
     },
     {

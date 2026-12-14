@@ -367,7 +367,7 @@ Die meisten sind Karten zum Lesen (`isReadingCard` in `src/lib/content.ts`), ohn
 | `h1-g87` Auf Lob antworten | 32 Kleidung (5) | 哪里哪里 und 你过奖了, heute oft einfach 谢谢 |
 | `h1-g88` Einladen und höflich absagen | 43 Lass uns … (8) | Einladung zum Bleiben als Abschiedsformel, Absage mit Grund, 不好意思 |
 
-**Gegenüberstellungen** (ab HSK 3, etwa 把 oder 被, 看懂了/看得懂/看不懂, 才 und 就) stellen ähnliche Sätze zu schwerer Grammatik nebeneinander. Sie stehen in `grammar.json` mit einem Titel, der mit „Gegenüberstellung:“ beginnt, und dem Feld `contrast` (Typen in `src/lib/content.ts`, Übungen in `src/lib/lesson/contrast.ts`):
+**Gegenüberstellungen** (etwa 不 oder 没 in HSK 1, 了 oder 过 in HSK 2, 把 oder 被 in HSK 3) stellen ähnliche Sätze zu Grammatik nebeneinander, die Lernende leicht verwechseln. Sie stehen in `grammar.json` mit einem Titel, der mit „Gegenüberstellung:“ beginnt, und dem Feld `contrast` (Typen in `src/lib/content.ts`, Übungen in `src/lib/lesson/contrast.ts`):
 
 ```json
 "contrast": {
