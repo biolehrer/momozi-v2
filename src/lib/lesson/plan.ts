@@ -130,6 +130,8 @@ export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
   write: 30,
   // kommt erst nach der Planung dazu (lib/zeichen/complete.ts) und zählt nicht zur Richtzeit
   complete: 12,
+  // kommt erst nach der Planung dazu (write-gap.ts) und zählt nicht zur Richtzeit
+  'write-gap': 30,
   // Gegenüberstellungen (lib/lesson/contrast.ts): Lage lesen, zwei, drei Sätze vergleichen; einen Satz umbauen
   fits: 15,
   reshape: 25,

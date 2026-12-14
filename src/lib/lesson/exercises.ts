@@ -51,6 +51,12 @@ export type Exercise =
    */
   | { kind: 'write'; key: string }
   /**
+   * Zeichen in die Lücke schreiben (lib/lesson/write-gap.ts, ab HSK 3): im Satz `id` fehlt im Wort an Stelle `gap` das
+   * Zeichen an Stelle `char` (ab 0), darüber steht sein Pinyin. Nur Zeichen, die man schon geschrieben hat. Zählt als
+   * Antwort, aber weder für die Lernkartei noch für „Zeichen üben“
+   */
+  | { kind: 'write-gap'; id: string; gap: number; char: number }
+  /**
    * Zeichen ergänzen (lib/zeichen/complete.ts): im Wort `key` fehlt dem Zeichen an Stelle `at` der Baustein `part`
    * (seine Striche: `hide`), zu wählen aus `options`. Zählt als Antwort, nicht für die Lernkartei der Wörter
    */
