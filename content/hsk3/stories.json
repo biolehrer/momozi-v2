@@ -3988,7 +3988,7 @@
       "lines": [
         {
           "id": "h3-st10-01",
-          "zh": "运动会那天，丽娜参加了羽毛球比赛。",
+          "zh": "运动会那天，丽娜参加了羽毛球比赛，欣怡和浩然也来看她比赛。",
           "words": [
             "运动会|yun4 dong4 hui4",
             "那|na4",
@@ -3997,15 +3997,23 @@
             "参加|can1 jia1",
             "了|le5",
             "羽毛球|yu3 mao2 qiu2",
+            "比赛|bi3 sai4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "也|ye3",
+            "来|lai2",
+            "看|kan4",
+            "她|ta1",
             "比赛|bi3 sai4"
           ],
-          "spoken": "yun4 dong4 hui4/na4/tian1 , li4 na4/can1 jia1/le5/yu3 mao2 qiu2/bi3 sai4 .",
-          "de": "Am Tag des Sportfests spielt Lena im Badminton mit.",
-          "lit": "An dem Tag des Sportfests hat Lena am Badmintonwettkampf teilgenommen."
+          "spoken": "yun4 dong4 hui4/na4/tian1 , li4 na4/can1 jia1/le5/yu3 mao2 qiu2/bi3 sai4 , xin1 yi2/he2/hao4 ran2/ye3/lai2/kan4/ta1/bi3 sai4 .",
+          "de": "Am Tag des Sportfests spielt Lena im Badminton mit, und Xinyi und Haoran kommen zum Zuschauen.",
+          "lit": "An dem Tag des Sportfests hat Lena am Badmintonwettkampf teilgenommen, Xinyi und Haoran kommen auch, um ihr beim Wettkampf zuzusehen."
         },
         {
           "id": "h3-st10-02",
-          "zh": "和她打的是一个三年级的女生。",
+          "zh": "和她打的是一个三年级的女生，学校里的人都认识她。",
           "words": [
             "和|he2",
             "她|ta1",
@@ -4017,11 +4025,18 @@
             "三|san1",
             "年级|nian2 ji2",
             "的|de5",
-            "女生|nv3 sheng1"
+            "女生|nv3 sheng1",
+            "学校|xue2 xiao4",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "认识|ren4 shi5",
+            "她|ta1"
           ],
-          "spoken": "he2/ta1/da3/de5/shi4/yi2/ge5/san1/nian2 ji2/de5/nv3 sheng1 .",
-          "de": "Ihre Gegnerin ist eine Studentin im dritten Jahr.",
-          "lit": "Die mit ihr spielt, ist eine Studentin der dritten Klassenstufe."
+          "spoken": "he2/ta1/da3/de5/shi4/yi2/ge5/san1/nian2 ji2/de5/nv3 sheng1 , xue2 xiao4/li5/de5/ren2/dou1/ren4 shi5/ta1 .",
+          "de": "Ihre Gegnerin ist eine Studentin im dritten Jahr, die an der Uni jeder kennt.",
+          "lit": "Die mit ihr spielt, ist eine Studentin der dritten Klassenstufe, die Leute in der Schule kennen sie alle."
         },
         {
           "id": "h3-st10-03",
@@ -4076,7 +4091,7 @@
         },
         {
           "id": "h3-st10-05",
-          "zh": "丽娜有点儿着急，可是她一直坚持。",
+          "zh": "丽娜有点儿着急，可是她一直坚持，越打越认真。",
           "words": [
             "丽娜|li4 na4",
             "有点儿|you3 dian3 r5",
@@ -4084,11 +4099,15 @@
             "可是|ke3 shi4",
             "她|ta1",
             "一直|yi4 zhi2",
-            "坚持|jian1 chi2"
+            "坚持|jian1 chi2",
+            "越|yue4",
+            "打|da3",
+            "越|yue4",
+            "认真|ren4 zhen1"
           ],
-          "spoken": "li4 na4/you2 dian3 r5/zhao2 ji2 , ke3 shi4/ta1/yi4 zhi2/jian1 chi2 .",
-          "de": "Lena wird etwas unruhig, aber sie hält durch.",
-          "lit": "Lena ist ein bisschen ungeduldig, aber sie hält die ganze Zeit durch."
+          "spoken": "li4 na4/you2 dian3 r5/zhao2 ji2 , ke3 shi4/ta1/yi4 zhi2/jian1 chi2 , yue4/da3/yue4/ren4 zhen1 .",
+          "de": "Lena wird etwas unruhig, aber sie hält durch und spielt immer konzentrierter.",
+          "lit": "Lena ist ein bisschen ungeduldig, aber sie hält die ganze Zeit durch, je länger sie spielt, desto ernsthafter wird sie."
         },
         {
           "id": "h3-st10-06",
@@ -4149,7 +4168,7 @@
         },
         {
           "id": "h3-st10-08",
-          "zh": "比赛以后，那个女生来找丽娜，想和她一起练球。",
+          "zh": "比赛以后，那个女生来找丽娜，说她打得不错，想和她一起练球。",
           "words": [
             "比赛|bi3 sai4",
             "以后|yi3 hou4",
@@ -4158,6 +4177,11 @@
             "来|lai2",
             "找|zhao3",
             "丽娜|li4 na4",
+            "说|shuo1",
+            "她|ta1",
+            "打|da3",
+            "得|de5",
+            "不错|bu2 cuo4",
             "想|xiang3",
             "和|he2",
             "她|ta1",
@@ -4165,9 +4189,9 @@
             "练|lian4",
             "球|qiu2"
           ],
-          "spoken": "bi3 sai4/yi3 hou4 , na4 ge5/nv3 sheng1/lai2/zhao3/li4 na4 , xiang3/he2/ta1/yi4 qi3/lian4/qiu2 .",
-          "de": "Nach dem Spiel kommt die Studentin zu Lena: Sie möchte mit ihr trainieren.",
-          "lit": "Nach dem Wettkampf ist das Mädchen zu Lena gekommen, sie möchte mit ihr zusammen Ball üben."
+          "spoken": "bi3 sai4/yi3 hou4 , na4 ge5/nv3 sheng1/lai2/zhao3/li4 na4 , shuo1/ta1/da3/de5/bu2 cuo4 , xiang3/he2/ta1/yi4 qi3/lian4/qiu2 .",
+          "de": "Nach dem Spiel kommt die Studentin zu Lena, sagt, dass sie gut gespielt hat, und möchte mit ihr trainieren.",
+          "lit": "Nach dem Wettkampf ist das Mädchen zu Lena gekommen, hat gesagt, dass sie nicht schlecht spielt, und möchte mit ihr zusammen Ball üben."
         },
         {
           "id": "h3-st10-09",
@@ -4215,6 +4239,29 @@
           "spoken": "xian4 zai4/ta1 men5/mei3/ge5/xing1 qi1/liu4/dou1/zai4/ti3 yu4 guan3/yi4 qi3/lian4/qiu2 .",
           "de": "Jetzt trainieren die beiden jeden Samstag zusammen in der Sporthalle.",
           "lit": "Jetzt üben sie jeden Samstag in der Sporthalle zusammen Ball."
+        },
+        {
+          "id": "h3-st10-11",
+          "zh": "浩然知道以后也想一起练，可是他说，他明年再开始。",
+          "words": [
+            "浩然|hao4 ran2",
+            "知道|zhi1 dao4",
+            "以后|yi3 hou4",
+            "也|ye3",
+            "想|xiang3",
+            "一起|yi4 qi3",
+            "练|lian4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "说|shuo1",
+            "他|ta1",
+            "明年|ming2 nian2",
+            "再|zai4",
+            "开始|kai1 shi3"
+          ],
+          "spoken": "hao4 ran2/zhi1 dao4/yi3 hou4/ye2/xiang3/yi4 qi3/lian4 , ke3 shi4/ta1/shuo1 , ta1/ming2 nian2/zai4/kai1 shi3 .",
+          "de": "Haoran will dann auch mittrainieren. Aber er sagt, er fängt nächstes Jahr an.",
+          "lit": "Nachdem Haoran es erfahren hat, will er auch mit üben, aber er sagt, er fängt nächstes Jahr erst an."
         }
       ],
       "questions": [
@@ -4404,9 +4451,12 @@
       "lines": [
         {
           "id": "h3-st11-01",
-          "zh": "周末，丽娜带保罗的两个孩子去动物园。",
+          "zh": "周末天气很好，丽娜带保罗的两个孩子去动物园。",
           "words": [
             "周末|zhou1 mo4",
+            "天气|tian1 qi4",
+            "很|hen3",
+            "好|hao3",
             "丽娜|li4 na4",
             "带|dai4",
             "保罗|bao3 luo2",
@@ -4417,13 +4467,13 @@
             "去|qu4",
             "动物园|dong4 wu4 yuan2"
           ],
-          "spoken": "zhou1 mo4 , li4 na4/dai4/bao3 luo2/de5/liang3/ge5/hai2 zi5/qu4/dong4 wu4 yuan2 .",
-          "de": "Am Wochenende geht Lena mit Pauls beiden Kindern in den Zoo.",
-          "lit": "Am Wochenende nimmt Lena Pauls zwei Kinder in den Zoo mit."
+          "spoken": "zhou1 mo4/tian1 qi4/hen2/hao3 , li4 na4/dai4/bao3 luo2/de5/liang3/ge5/hai2 zi5/qu4/dong4 wu4 yuan2 .",
+          "de": "Am Wochenende ist schönes Wetter, und Lena geht mit Pauls beiden Kindern in den Zoo.",
+          "lit": "Am Wochenende ist das Wetter sehr gut, Lena nimmt Pauls zwei Kinder in den Zoo mit."
         },
         {
           "id": "h3-st11-02",
-          "zh": "孩子们最想看的动物是大熊猫。",
+          "zh": "孩子们最想看的动物是大熊猫，别的动物他们都不太感兴趣。",
           "words": [
             "孩子|hai2 zi5",
             "们|men5",
@@ -4433,27 +4483,38 @@
             "的|de5",
             "动物|dong4 wu4",
             "是|shi4",
-            "大熊猫|da4 xiong2 mao1"
+            "大熊猫|da4 xiong2 mao1",
+            "别的|bie2 de5",
+            "动物|dong4 wu4",
+            "他们|ta1 men5",
+            "都|dou1",
+            "不|bu4",
+            "太|tai4",
+            "感兴趣|gan3 xing4 qu4"
           ],
-          "spoken": "hai2 zi5/men5/zui4/xiang3/kan4/de5/dong4 wu4/shi4/da4 xiong2 mao1 .",
-          "de": "Am liebsten wollen die Kinder die Großen Pandas sehen.",
-          "lit": "Das Tier, das die Kinder am meisten sehen wollen, ist der Große Panda."
+          "spoken": "hai2 zi5/men5/zui4/xiang3/kan4/de5/dong4 wu4/shi4/da4 xiong2 mao1 , bie2 de5/dong4 wu4/ta1 men5/dou1/bu2/tai4/gan3 xing4 qu4 .",
+          "de": "Am liebsten wollen die Kinder die Großen Pandas sehen, die anderen Tiere interessieren sie kaum.",
+          "lit": "Das Tier, das die Kinder am meisten sehen wollen, ist der Große Panda, für andere Tiere interessieren sie sich alle nicht sehr."
         },
         {
           "id": "h3-st11-03",
-          "zh": "所以他们先去了大熊猫那儿。",
+          "zh": "所以一进动物园，他们就先去了大熊猫那儿。",
           "words": [
             "所以|suo3 yi3",
+            "一|yi1",
+            "进|jin4",
+            "动物园|dong4 wu4 yuan2",
             "他们|ta1 men5",
+            "就|jiu4",
             "先|xian1",
             "去|qu4",
             "了|le5",
             "大熊猫|da4 xiong2 mao1",
             "那儿|na4 r5"
           ],
-          "spoken": "suo2 yi3/ta1 men5/xian1/qu4/le5/da4 xiong2 mao1/na4 r5 .",
-          "de": "Darum gehen sie zuerst zu den Pandas.",
-          "lit": "Darum sind sie zuerst zu den Großen Pandas gegangen."
+          "spoken": "suo2 yi3/yi2/jin4/dong4 wu4 yuan2 , ta1 men5/jiu4/xian1/qu4/le5/da4 xiong2 mao1/na4 r5 .",
+          "de": "Darum gehen sie gleich nach dem Eingang zuerst zu den Pandas.",
+          "lit": "Darum sind sie, sobald sie in den Zoo kamen, zuerst zu den Großen Pandas gegangen."
         },
         {
           "id": "h3-st11-04",
@@ -4479,7 +4540,7 @@
         },
         {
           "id": "h3-st11-05",
-          "zh": "孩子们等了半个小时，又等了半个小时。",
+          "zh": "孩子们等了半个小时，又等了半个小时，可是大熊猫还在睡。",
           "words": [
             "孩子|hai2 zi5",
             "们|men5",
@@ -4493,11 +4554,16 @@
             "了|le5",
             "半|ban4",
             "个|ge4",
-            "小时|xiao3 shi2"
+            "小时|xiao3 shi2",
+            "可是|ke3 shi4",
+            "大熊猫|da4 xiong2 mao1",
+            "还|hai2",
+            "在|zai4",
+            "睡|shui4"
           ],
-          "spoken": "hai2 zi5/men5/deng3/le5/ban4/ge5/xiao3 shi2 , you4/deng3/le5/ban4/ge5/xiao3 shi2 .",
-          "de": "Die Kinder warten eine halbe Stunde und dann noch eine halbe Stunde.",
-          "lit": "Die Kinder haben eine halbe Stunde gewartet und wieder eine halbe Stunde gewartet."
+          "spoken": "hai2 zi5/men5/deng3/le5/ban4/ge5/xiao3 shi2 , you4/deng3/le5/ban4/ge5/xiao3 shi2 , ke3 shi4/da4 xiong2 mao1/hai2/zai4/shui4 .",
+          "de": "Die Kinder warten eine halbe Stunde und dann noch eine halbe Stunde, aber die Pandas schlafen immer noch.",
+          "lit": "Die Kinder haben eine halbe Stunde gewartet und wieder eine halbe Stunde gewartet, aber die Großen Pandas schlafen noch."
         },
         {
           "id": "h3-st11-06",
@@ -4521,19 +4587,30 @@
         },
         {
           "id": "h3-st11-07",
-          "zh": "丽娜告诉她，大熊猫很喜欢睡觉。",
+          "zh": "丽娜告诉她，大熊猫没有病，大熊猫很喜欢睡觉，每天都要睡很长时间。",
           "words": [
             "丽娜|li4 na4",
             "告诉|gao4 su5",
             "她|ta1",
             "大熊猫|da4 xiong2 mao1",
+            "没有|mei2 you3",
+            "病|bing4",
+            "大熊猫|da4 xiong2 mao1",
             "很|hen3",
             "喜欢|xi3 huan5",
-            "睡觉|shui4 jiao4"
+            "睡觉|shui4 jiao4",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "要|yao4",
+            "睡|shui4",
+            "很|hen3",
+            "长|chang2",
+            "时间|shi2 jian1"
           ],
-          "spoken": "li4 na4/gao4 su5/ta1 , da4 xiong2 mao1/hen2/xi3 huan5/shui4 jiao4 .",
-          "de": "Lena erklärt ihr, dass Pandas eben sehr gern schlafen.",
-          "lit": "Lena sagt ihr, dass Große Pandas sehr gern schlafen."
+          "spoken": "li4 na4/gao4 su5/ta1 , da4 xiong2 mao1/mei2 you3/bing4 , da4 xiong2 mao1/hen2/xi3 huan5/shui4 jiao4 , mei3/tian1/dou1/yao4/shui4/hen3/chang2/shi2 jian1 .",
+          "de": "Lena erklärt ihr, dass die Pandas nicht krank sind. Pandas schlafen eben sehr gern, jeden Tag ganz lange.",
+          "lit": "Lena sagt ihr, die Großen Pandas sind nicht krank, Große Pandas schlafen sehr gern, jeden Tag müssen sie sehr lange schlafen."
         },
         {
           "id": "h3-st11-08",
@@ -4561,17 +4638,24 @@
         },
         {
           "id": "h3-st11-09",
-          "zh": "丽娜走在最后面。",
+          "zh": "丽娜走在最后面，还在看那两只大熊猫。",
           "words": [
             "丽娜|li4 na4",
             "走|zou3",
             "在|zai4",
             "最后|zui4 hou4",
-            "面|mian4"
+            "面|mian4",
+            "还|hai2",
+            "在|zai4",
+            "看|kan4",
+            "那|na4",
+            "两|liang3",
+            "只|zhi1",
+            "大熊猫|da4 xiong2 mao1"
           ],
-          "spoken": "li4 na4/zou3/zai4/zui4 hou4/mian4 .",
-          "de": "Lena geht ganz hinten.",
-          "lit": "Lena geht am hintersten."
+          "spoken": "li4 na4/zou3/zai4/zui4 hou4/mian4 , hai2/zai4/kan4/na4/liang3/zhi1/da4 xiong2 mao1 .",
+          "de": "Lena geht ganz hinten und schaut immer noch zu den beiden Pandas.",
+          "lit": "Lena geht am hintersten und schaut noch die zwei Großen Pandas an."
         },
         {
           "id": "h3-st11-10",
@@ -4612,6 +4696,26 @@
           "spoken": "li4 na4/kan4 jian4/le5 , ke3 shi4/ta1/mei2 you3/gao4 su5/hai2 zi5/men5 .",
           "de": "Lena sieht es, aber sie erzählt den Kindern nichts davon.",
           "lit": "Lena hat es gesehen, aber sie hat es den Kindern nicht gesagt."
+        },
+        {
+          "id": "h3-st11-12",
+          "zh": "因为她知道，孩子们知道了一定会很难过。",
+          "words": [
+            "因为|yin1 wei4",
+            "她|ta1",
+            "知道|zhi1 dao4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "很|hen3",
+            "难过|nan2 guo4"
+          ],
+          "spoken": "yin1 wei4/ta1/zhi1 dao4 , hai2 zi5/men5/zhi1 dao4/le5/yi2 ding4/hui4/hen3/nan2 guo4 .",
+          "de": "Denn sie weiß, dass die Kinder sonst sehr traurig wären.",
+          "lit": "Denn sie weiß, wenn die Kinder es wüssten, wären sie bestimmt sehr traurig."
         }
       ],
       "questions": [
@@ -4821,7 +4925,7 @@
       "lines": [
         {
           "id": "h3-st12-01",
-          "zh": "新年晚会上，欣怡先唱，她唱得非常好听。",
+          "zh": "新年晚会上，欣怡先唱，她唱得非常好听，大家都很喜欢。",
           "words": [
             "新年|xin1 nian2",
             "晚会|wan3 hui4",
@@ -4833,21 +4937,29 @@
             "唱|chang4",
             "得|de5",
             "非常|fei1 chang2",
-            "好听|hao3 ting1"
+            "好听|hao3 ting1",
+            "大家|da4 jia1",
+            "都|dou1",
+            "很|hen3",
+            "喜欢|xi3 huan5"
           ],
-          "spoken": "xin1 nian2/wan3 hui4/shang4 , xin1 yi2/xian1/chang4 , ta1/chang4/de5/fei1 chang2/hao3 ting1 .",
-          "de": "Beim Neujahrsabend singt Xinyi zuerst, und sie singt wunderschön.",
-          "lit": "Auf dem Neujahrsabend singt Xinyi zuerst, sie singt außerordentlich schön."
+          "spoken": "xin1 nian2/wan3 hui4/shang5 , xin1 yi2/xian1/chang4 , ta1/chang4/de5/fei1 chang2/hao3 ting1 , da4 jia1/dou1/hen2/xi3 huan5 .",
+          "de": "Beim Neujahrsabend singt Xinyi zuerst. Sie singt wunderschön, und alle sind begeistert.",
+          "lit": "Auf dem Neujahrsabend singt Xinyi zuerst, sie singt außerordentlich schön, alle mögen es sehr."
         },
         {
           "id": "h3-st12-02",
-          "zh": "然后浩然也要唱，他选了大家都会唱的歌。",
+          "zh": "然后浩然也要唱。为了让大家高兴，他选了大家都会唱的歌。",
           "words": [
             "然后|ran2 hou4",
             "浩然|hao4 ran2",
             "也|ye3",
             "要|yao4",
             "唱|chang4",
+            "为了|wei4 le5",
+            "让|rang4",
+            "大家|da4 jia1",
+            "高兴|gao1 xing4",
             "他|ta1",
             "选|xuan3",
             "了|le5",
@@ -4858,13 +4970,13 @@
             "的|de5",
             "歌|ge1"
           ],
-          "spoken": "ran2 hou4/hao4 ran2/ye3/yao4/chang4 , ta1/xuan3/le5/da4 jia1/dou1/hui4/chang4/de5/ge1 .",
-          "de": "Dann will Haoran auch singen. Er hat sich ein Lied ausgesucht, das alle singen können.",
-          "lit": "Danach will Haoran auch singen, er hat ein Lied gewählt, das alle singen können."
+          "spoken": "ran2 hou4/hao4 ran2/ye3/yao4/chang4 . wei4 le5/rang4/da4 jia1/gao1 xing4 , ta1/xuan3/le5/da4 jia1/dou1/hui4/chang4/de5/ge1 .",
+          "de": "Dann will Haoran auch singen. Damit alle Spaß haben, hat er sich ein Lied ausgesucht, das alle singen können.",
+          "lit": "Danach will Haoran auch singen. Um alle froh zu machen, hat er ein Lied gewählt, das alle singen können."
         },
         {
           "id": "h3-st12-03",
-          "zh": "可是他唱得太难听了，很多人都笑了。",
+          "zh": "可是他唱得太难听了，很多人都笑了起来，坐在前面的老师也笑了。",
           "words": [
             "可是|ke3 shi4",
             "他|ta1",
@@ -4878,16 +4990,25 @@
             "人|ren2",
             "都|dou1",
             "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2",
+            "坐|zuo4",
+            "在|zai4",
+            "前面|qian2 mian4",
+            "的|de5",
+            "老师|lao3 shi1",
+            "也|ye3",
+            "笑|xiao4",
             "了|le5"
           ],
-          "spoken": "ke3 shi4/ta1/chang4/de5/tai4/nan2 ting1/le5 , hen3/duo1/ren2/dou1/xiao4/le5 .",
-          "de": "Aber er singt so furchtbar, dass viele lachen.",
-          "lit": "Aber er singt zu unschön, viele Leute haben gelacht."
+          "spoken": "ke3 shi4/ta1/chang4/de5/tai4/nan2 ting1/le5 , hen3/duo1/ren2/dou1/xiao4/le5/qi3 lai5 , zuo4/zai4/qian2 mian5/de5/lao3 shi1/ye3/xiao4/le5 .",
+          "de": "Aber er singt so furchtbar, dass viele loslachen. Sogar die Lehrer vorne lachen.",
+          "lit": "Aber er singt zu unschön, viele Leute fingen an zu lachen, die Lehrer, die vorne sitzen, haben auch gelacht."
         },
         {
           "id": "h3-st12-04",
           "para": true,
-          "zh": "浩然不知道大家为什么笑，他越唱越高兴。",
+          "zh": "浩然不知道大家为什么笑，还以为大家喜欢他唱歌，他越唱越高兴。",
           "words": [
             "浩然|hao4 ran2",
             "不|bu4",
@@ -4895,25 +5016,35 @@
             "大家|da4 jia1",
             "为什么|wei4 shen2 me5",
             "笑|xiao4",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "大家|da4 jia1",
+            "喜欢|xi3 huan5",
+            "他|ta1",
+            "唱|chang4",
+            "歌|ge1",
             "他|ta1",
             "越|yue4",
             "唱|chang4",
             "越|yue4",
             "高兴|gao1 xing4"
           ],
-          "spoken": "hao4 ran2/bu4/zhi1 dao4/da4 jia1/wei4 shen2 me5/xiao4 , ta1/yue4/chang4/yue4/gao1 xing4 .",
-          "de": "Haoran weiß nicht, warum alle lachen, und singt immer fröhlicher.",
-          "lit": "Haoran weiß nicht, warum alle lachen, je mehr er singt, desto froher wird er."
+          "spoken": "hao4 ran2/bu4/zhi1 dao4/da4 jia1/wei4 shen2 me5/xiao4 , hai2/yi3 wei2/da4 jia1/xi3 huan5/ta1/chang4/ge1 , ta1/yue4/chang4/yue4/gao1 xing4 .",
+          "de": "Haoran weiß nicht, warum alle lachen. Er denkt sogar, dass es ihnen gefällt, und singt immer fröhlicher.",
+          "lit": "Haoran weiß nicht, warum alle lachen, er meint sogar, alle mögen sein Singen, je mehr er singt, desto froher wird er."
         },
         {
           "id": "h3-st12-05",
-          "zh": "欣怡看了看丽娜，跟他一起唱了起来。",
+          "zh": "欣怡看了看丽娜，跑到前面，跟他一起唱了起来。",
           "words": [
             "欣怡|xin1 yi2",
             "看|kan4",
             "了|le5",
             "看|kan4",
             "丽娜|li4 na4",
+            "跑|pao3",
+            "到|dao4",
+            "前面|qian2 mian4",
             "跟|gen1",
             "他|ta1",
             "一起|yi4 qi3",
@@ -4921,13 +5052,13 @@
             "了|le5",
             "起来|qi3 lai2"
           ],
-          "spoken": "xin1 yi2/kan4/le5/kan4/li4 na4 , gen1/ta1/yi4 qi3/chang4/le5/qi3 lai5 .",
-          "de": "Xinyi wirft Lena einen Blick zu und fängt an mitzusingen.",
-          "lit": "Xinyi schaute Lena kurz an und fing an, mit ihm zusammen zu singen."
+          "spoken": "xin1 yi2/kan4/le5/kan4/li4 na4 , pao3/dao4/qian2 mian5 , gen1/ta1/yi4 qi3/chang4/le5/qi3 lai5 .",
+          "de": "Xinyi wirft Lena einen Blick zu, läuft nach vorn und fängt an mitzusingen.",
+          "lit": "Xinyi schaute Lena kurz an, lief nach vorne und fing an, mit ihm zusammen zu singen."
         },
         {
           "id": "h3-st12-06",
-          "zh": "丽娜也唱了起来，后来大家都唱了起来。",
+          "zh": "丽娜也唱了起来，后来同学们和老师们都唱了起来。",
           "words": [
             "丽娜|li4 na4",
             "也|ye3",
@@ -4935,34 +5066,41 @@
             "了|le5",
             "起来|qi3 lai2",
             "后来|hou4 lai2",
-            "大家|da4 jia1",
+            "同学|tong2 xue2",
+            "们|men5",
+            "和|he2",
+            "老师|lao3 shi1",
+            "们|men5",
             "都|dou1",
             "唱|chang4",
             "了|le5",
             "起来|qi3 lai2"
           ],
-          "spoken": "li4 na4/ye3/chang4/le5/qi3 lai5 , hou4 lai2/da4 jia1/dou1/chang4/le5/qi3 lai5 .",
-          "de": "Auch Lena stimmt ein, und bald singen alle mit.",
-          "lit": "Lena fing auch an zu singen, später fingen alle an zu singen."
+          "spoken": "li4 na4/ye3/chang4/le5/qi3 lai5 , hou4 lai2/tong2 xue2/men5/he2/lao3 shi1/men5/dou1/chang4/le5/qi3 lai5 .",
+          "de": "Auch Lena stimmt ein, und bald singen alle mit, Studenten wie Lehrer.",
+          "lit": "Lena fing auch an zu singen, später fingen die Mitstudenten und die Lehrer alle an zu singen."
         },
         {
           "id": "h3-st12-07",
-          "zh": "大家的声音很大，已经听不见浩然了。",
+          "zh": "大家的声音越来越大，最后已经听不见浩然了。",
           "words": [
             "大家|da4 jia1",
             "的|de5",
             "声音|sheng1 yin1",
-            "很|hen3",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
             "大|da4",
+            "最后|zui4 hou4",
             "已经|yi3 jing1",
             "听|ting1",
             "不见|bu2 jian4",
             "浩然|hao4 ran2",
             "了|le5"
           ],
-          "spoken": "da4 jia1/de5/sheng1 yin1/hen3/da4 , yi3 jing1/ting1/bu2 jian4/hao4 ran2/le5 .",
-          "de": "Alle singen so laut, dass man Haoran nicht mehr hört.",
-          "lit": "Die Stimmen aller sind sehr laut, man kann Haoran schon nicht mehr hören."
+          "spoken": "da4 jia1/de5/sheng1 yin1/yue4/lai2/yue4/da4 , zui4 hou4/yi3 jing1/ting1/bu2 jian4/hao4 ran2/le5 .",
+          "de": "Alle singen immer lauter, bis man Haoran gar nicht mehr hört.",
+          "lit": "Die Stimmen aller werden immer lauter, am Ende kann man Haoran schon nicht mehr hören."
         },
         {
           "id": "h3-st12-08",
@@ -4983,7 +5121,7 @@
         },
         {
           "id": "h3-st12-09",
-          "zh": "他觉得，大家都很喜欢他的歌。",
+          "zh": "他觉得，大家都很喜欢他的歌，所以都唱了起来。",
           "words": [
             "他|ta1",
             "觉得|jue2 de5",
@@ -4993,11 +5131,16 @@
             "喜欢|xi3 huan5",
             "他|ta1",
             "的|de5",
-            "歌|ge1"
+            "歌|ge1",
+            "所以|suo3 yi3",
+            "都|dou1",
+            "唱|chang4",
+            "了|le5",
+            "起来|qi3 lai2"
           ],
-          "spoken": "ta1/jue2 de5 , da4 jia1/dou1/hen2/xi3 huan5/ta1/de5/ge1 .",
-          "de": "Er glaubt, dass allen sein Lied sehr gefallen hat.",
-          "lit": "Er findet, alle mögen sein Lied sehr."
+          "spoken": "ta1/jue2 de5 , da4 jia1/dou1/hen2/xi3 huan5/ta1/de5/ge1 , suo2 yi3/dou1/chang4/le5/qi3 lai5 .",
+          "de": "Er glaubt, dass allen sein Lied so gut gefallen hat, dass sie deshalb mitgesungen haben.",
+          "lit": "Er findet, alle mögen sein Lied sehr, darum haben alle angefangen zu singen."
         },
         {
           "id": "h3-st12-10",
@@ -5039,6 +5182,24 @@
           "spoken": "xin1 yi2/shuo1/ke2 yi3 , ke3 shi4/da4 jia1/yao4/gen1/ta1/yi4 qi3/chang4 .",
           "de": "Xinyi sagt ja, aber alle sollen mit ihm zusammen singen.",
           "lit": "Xinyi sagt, das geht, aber alle sollen mit ihm zusammen singen."
+        },
+        {
+          "id": "h3-st12-12",
+          "zh": "浩然想了想，觉得这个办法也不错。",
+          "words": [
+            "浩然|hao4 ran2",
+            "想|xiang3",
+            "了|le5",
+            "想|xiang3",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "办法|ban4 fa3",
+            "也|ye3",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "hao4 ran2/xiang3/le5/xiang3 , jue2 de5/zhe4 ge5/ban4 fa2/ye3/bu2 cuo4 .",
+          "de": "Haoran überlegt kurz und findet die Idee auch gut.",
+          "lit": "Haoran dachte kurz nach und fand diese Methode auch nicht schlecht."
         }
       ],
       "questions": [

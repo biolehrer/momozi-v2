@@ -5681,17 +5681,23 @@
         {
           "id": "h3-pc10-06",
           "who": "haoran",
-          "zh": "我们一边跑，一边聊天儿。",
+          "zh": "我们一边跑，一边聊天儿，聊学习，也聊吃的。",
           "words": [
             "我们|wo3 men5",
             "一边|yi4 bian1",
             "跑|pao3",
             "一边|yi4 bian1",
-            "聊天儿|liao2 tian1 r5"
+            "聊天儿|liao2 tian1 r5",
+            "聊|liao2",
+            "学习|xue2 xi2",
+            "也|ye3",
+            "聊|liao2",
+            "吃|chi1",
+            "的|de5"
           ],
-          "spoken": "wo3 men5/yi4 bian1/pao3 , yi4 bian1/liao2 tian1 r5 .",
-          "de": "Wir unterhalten uns beim Laufen.",
-          "lit": "Wir laufen und plaudern dabei."
+          "spoken": "wo3 men5/yi4 bian1/pao3 , yi4 bian1/liao2 tian1 r5 , liao2/xue2 xi2 , ye3/liao2/chi1/de5 .",
+          "de": "Wir unterhalten uns beim Laufen, übers Studium und übers Essen.",
+          "lit": "Wir laufen und plaudern dabei, plaudern über das Lernen und auch über Essen."
         },
         {
           "id": "h3-pc10-07",
@@ -5737,7 +5743,7 @@
         {
           "id": "h3-pc10-09",
           "who": "xinyi",
-          "zh": "十分钟以后，我们就到一个包子店。他进去吃包子，我一个人跑。",
+          "zh": "十分钟以后，我们就到一个包子店，那儿的包子特别好吃。他进去吃包子，我一个人跑。",
           "words": [
             "十|shi2",
             "分钟|fen1 zhong1",
@@ -5749,6 +5755,11 @@
             "个|ge4",
             "包子|bao1 zi5",
             "店|dian4",
+            "那儿|na4 r5",
+            "的|de5",
+            "包子|bao1 zi5",
+            "特别|te4 bie2",
+            "好吃|hao3 chi1",
             "他|ta1",
             "进去|jin4 qu4",
             "吃|chi1",
@@ -5759,9 +5770,9 @@
             "人|ren2",
             "跑|pao3"
           ],
-          "spoken": "shi2/fen1 zhong1/yi3 hou4 , wo3 men5/jiu4/dao4/yi2/ge5/bao1 zi5/dian4 . ta1/jin4 qu5/chi1/bao1 zi5 , wo3/yi2/ge5/ren2/pao3 .",
-          "de": "Nach zehn Minuten kommen wir an einem Baozi-Laden vorbei. Er geht hinein und isst Baozi, ich laufe allein weiter.",
-          "lit": "Nach zehn Minuten kommen wir zu einem Baozi-Laden. Er geht hinein und isst Baozi, ich laufe allein."
+          "spoken": "shi2/fen1 zhong1/yi3 hou4 , wo3 men5/jiu4/dao4/yi2/ge5/bao1 zi5/dian4 , na4 r5/de5/bao1 zi5/te4 bie2/hao3 chi1 . ta1/jin4 qu5/chi1/bao1 zi5 , wo3/yi2/ge5/ren2/pao3 .",
+          "de": "Nach zehn Minuten kommen wir an einem Baozi-Laden vorbei, dort sind die Baozi besonders gut. Er geht hinein und isst Baozi, ich laufe allein weiter.",
+          "lit": "Nach zehn Minuten kommen wir zu einem Baozi-Laden, die Baozi dort sind besonders lecker. Er geht hinein und isst Baozi, ich laufe allein."
         },
         {
           "id": "h3-pc10-10",
@@ -5797,14 +5808,14 @@
             "一|yi1",
             "个|ge4",
             "星期|xing1 qi1",
-            "只|zhi3",
+            "只|zhi1",
             "吃|chi1",
             "一|yi1",
             "次|ci4",
             "包子|bao1 zi5",
             "吗|ma5"
           ],
-          "spoken": "hao4 ran2 , ni3/bu2/shi4/shuo1/guo5 , yi2/ge5/xing1 qi1/zhi3/chi1/yi2/ci4/bao1 zi5/ma5 ?",
+          "spoken": "hao4 ran2 , ni3/bu2/shi4/shuo1/guo5 , yi2/ge5/xing1 qi1/zhi1/chi1/yi2/ci4/bao1 zi5/ma5 ?",
           "de": "Haoran, hast du nicht gesagt, du isst nur einmal die Woche Baozi?",
           "lit": "Haoran, hast du nicht gesagt, eine Woche nur einmal Baozi essen?"
         },
@@ -5886,21 +5897,28 @@
         {
           "id": "h3-pc10-16",
           "who": "haoran",
-          "zh": "都喜欢，都喜欢。",
+          "zh": "都喜欢，都喜欢。锻炼完了吃包子，特别好吃！",
           "words": [
             "都|dou1",
             "喜欢|xi3 huan5",
             "都|dou1",
-            "喜欢|xi3 huan5"
+            "喜欢|xi3 huan5",
+            "锻炼|duan4 lian4",
+            "完|wan2",
+            "了|le5",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "特别|te4 bie2",
+            "好吃|hao3 chi1"
           ],
-          "spoken": "dou1/xi3 huan5 , dou1/xi3 huan5 .",
-          "de": "Beides, beides.",
-          "lit": "Mag ich alles, mag ich alles."
+          "spoken": "dou1/xi3 huan5 , dou1/xi3 huan5 . duan4 lian4/wan2/le5/chi1/bao1 zi5 , te4 bie2/hao3 chi1 !",
+          "de": "Beides, beides. Baozi nach dem Training schmecken besonders gut!",
+          "lit": "Mag ich alles, mag ich alles. Nach dem Training Baozi essen, das ist besonders lecker!"
         },
         {
           "id": "h3-pc10-17",
           "who": "xinyi",
-          "zh": "好，明天早上我们不去那个包子店了，我们去体育馆跑。",
+          "zh": "好，明天早上我们不去那个包子店了，我们去体育馆跑，那儿没有包子。",
           "words": [
             "好|hao3",
             "明天|ming2 tian1",
@@ -5915,11 +5933,14 @@
             "我们|wo3 men5",
             "去|qu4",
             "体育馆|ti3 yu4 guan3",
-            "跑|pao3"
+            "跑|pao3",
+            "那儿|na4 r5",
+            "没有|mei2 you3",
+            "包子|bao1 zi5"
           ],
-          "spoken": "hao3 , ming2 tian1/zao3 shang5/wo3 men5/bu2/qu4/na4 ge5/bao1 zi5/dian4/le5 , wo3 men5/qu4/ti3 yu4 guan2/pao3 .",
-          "de": "Gut, morgen früh laufen wir nicht zum Baozi-Laden. Wir laufen in der Sporthalle.",
-          "lit": "Gut, morgen früh gehen wir nicht mehr zu diesem Baozi-Laden, wir gehen in die Sporthalle laufen."
+          "spoken": "hao3 , ming2 tian1/zao3 shang5/wo3 men5/bu2/qu4/na4 ge5/bao1 zi5/dian4/le5 , wo3 men5/qu4/ti3 yu4 guan2/pao3 , na4 r5/mei2 you3/bao1 zi5 .",
+          "de": "Gut, morgen früh laufen wir nicht zum Baozi-Laden. Wir laufen in der Sporthalle, da gibt es keine Baozi.",
+          "lit": "Gut, morgen früh gehen wir nicht mehr zu diesem Baozi-Laden, wir gehen in die Sporthalle laufen, dort gibt es keine Baozi."
         },
         {
           "id": "h3-pc10-18",
@@ -6197,7 +6218,7 @@
         {
           "id": "h3-pc11-03",
           "who": "xinyi",
-          "zh": "以前我最喜欢夏天。可是今年夏天太热了，现在我最喜欢秋天。",
+          "zh": "以前我最喜欢夏天。可是今年夏天太热了，我每天都不想出门，现在我最喜欢秋天。",
           "words": [
             "以前|yi3 qian2",
             "我|wo3",
@@ -6210,15 +6231,22 @@
             "太|tai4",
             "热|re4",
             "了|le5",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "不|bu4",
+            "想|xiang3",
+            "出门|chu1 men2",
             "现在|xian4 zai4",
             "我|wo3",
             "最|zui4",
             "喜欢|xi3 huan5",
             "秋天|qiu1 tian1"
           ],
-          "spoken": "yi3 qian2/wo3/zui4/xi3 huan5/xia4 tian1 . ke3 shi4/jin1 nian2/xia4 tian1/tai4/re4/le5 , xian4 zai4/wo3/zui4/xi3 huan5/qiu1 tian1 .",
-          "de": "Früher mochte ich den Sommer am liebsten. Aber dieser Sommer war zu heiß, jetzt mag ich den Herbst am liebsten.",
-          "lit": "Früher mochte ich den Sommer am liebsten. Aber dieses Jahr war der Sommer zu heiß, jetzt mag ich den Herbst am liebsten."
+          "spoken": "yi3 qian2/wo3/zui4/xi3 huan5/xia4 tian1 . ke3 shi4/jin1 nian2/xia4 tian1/tai4/re4/le5 , wo2/mei3/tian1/dou1/bu4/xiang3/chu1 men2 , xian4 zai4/wo3/zui4/xi3 huan5/qiu1 tian1 .",
+          "de": "Früher mochte ich den Sommer am liebsten. Aber dieser Sommer war zu heiß, ich wollte jeden Tag nur drinnen bleiben. Jetzt mag ich den Herbst am liebsten.",
+          "lit": "Früher mochte ich den Sommer am liebsten. Aber dieses Jahr war der Sommer zu heiß, ich wollte jeden Tag nicht aus dem Haus gehen, jetzt mag ich den Herbst am liebsten."
         },
         {
           "id": "h3-pc11-04",
@@ -6277,7 +6305,7 @@
         {
           "id": "h3-pc11-07",
           "who": "xinyi",
-          "zh": "秋天的水果也很好吃。而且秋天可以爬山。",
+          "zh": "秋天的水果也很好吃。而且秋天不冷也不热，可以去爬山。",
           "words": [
             "秋天|qiu1 tian1",
             "的|de5",
@@ -6287,12 +6315,19 @@
             "好吃|hao3 chi1",
             "而且|er2 qie3",
             "秋天|qiu1 tian1",
+            "不|bu4",
+            "冷|leng3",
+            "也|ye3",
+            "不|bu4",
+            "热|re4",
             "可以|ke3 yi3",
+            "去|qu4",
             "爬|pa2",
             "山|shan1"
           ],
-          "spoken": "qiu1 tian1/de5/shui2 guo2/ye2/hen2/hao3 chi1 . er2 qie3/qiu1 tian1/ke2 yi3/pa2/shan1 .",
-          "de": "Das Obst im Herbst schmeckt auch sehr gut. Und im Herbst kann man auf die Berge steigen."
+          "spoken": "qiu1 tian1/de5/shui2 guo2/ye2/hen2/hao3 chi1 . er2 qie3/qiu1 tian1/bu4/leng2/ye3/bu2/re4 , ke2 yi3/qu4/pa2/shan1 .",
+          "de": "Das Obst im Herbst schmeckt auch sehr gut. Und im Herbst ist es weder kalt noch heiß, man kann wandern gehen.",
+          "lit": "Das Obst des Herbstes schmeckt auch sehr gut. Außerdem ist es im Herbst nicht kalt und auch nicht heiß, man kann auf Berge steigen gehen."
         },
         {
           "id": "h3-pc11-08",
@@ -6344,7 +6379,7 @@
         {
           "id": "h3-pc11-10",
           "who": "haoran",
-          "zh": "你们走得太快了，我一直在后面。",
+          "zh": "你们走得太快了，我一直在后面，后来就看不见你们了。",
           "words": [
             "你们|ni3 men5",
             "走|zou3",
@@ -6355,11 +6390,17 @@
             "我|wo3",
             "一直|yi4 zhi2",
             "在|zai4",
-            "后面|hou4 mian4"
+            "后面|hou4 mian4",
+            "后来|hou4 lai2",
+            "就|jiu4",
+            "看|kan4",
+            "不见|bu2 jian4",
+            "你们|ni3 men5",
+            "了|le5"
           ],
-          "spoken": "ni3 men5/zou3/de5/tai4/kuai4/le5 , wo3/yi4 zhi2/zai4/hou4 mian5 .",
-          "de": "Ihr wart zu schnell, ich war die ganze Zeit hinten.",
-          "lit": "Ihr seid zu schnell gegangen, ich war die ganze Zeit hinten."
+          "spoken": "ni3 men5/zou3/de5/tai4/kuai4/le5 , wo3/yi4 zhi2/zai4/hou4 mian5 , hou4 lai2/jiu4/kan4/bu2 jian4/ni3 men5/le5 .",
+          "de": "Ihr wart zu schnell, ich war die ganze Zeit hinten und hab euch irgendwann nicht mehr gesehen.",
+          "lit": "Ihr seid zu schnell gegangen, ich war die ganze Zeit hinten, später konnte ich euch nicht mehr sehen."
         },
         {
           "id": "h3-pc11-11",
@@ -6424,7 +6465,7 @@
         {
           "id": "h3-pc11-14",
           "who": "haoran",
-          "zh": "有！我一个人吃了半个。",
+          "zh": "有！我一个人吃了半个，吃了半个小时。",
           "words": [
             "有|you3",
             "我|wo3",
@@ -6434,11 +6475,16 @@
             "吃|chi1",
             "了|le5",
             "半|ban4",
-            "个|ge4"
+            "个|ge4",
+            "吃|chi1",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2"
           ],
-          "spoken": "you3 ! wo3/yi2/ge5/ren2/chi1/le5/ban4/ge5 .",
-          "de": "Ja! Ich habe allein eine halbe gegessen.",
-          "lit": "Gibt es! Ich allein habe eine halbe gegessen."
+          "spoken": "you3 ! wo3/yi2/ge5/ren2/chi1/le5/ban4/ge5 , chi1/le5/ban4/ge5/xiao3 shi2 .",
+          "de": "Ja! Ich habe allein eine halbe gegessen. Das hat eine halbe Stunde gedauert.",
+          "lit": "Gibt es! Ich allein habe eine halbe gegessen, ich habe eine halbe Stunde gegessen."
         },
         {
           "id": "h3-pc11-15",
@@ -6479,7 +6525,48 @@
         {
           "id": "h3-pc11-17",
           "who": "xinyi",
-          "zh": "好吧。大家，你们最喜欢哪个季节？",
+          "zh": "浩然，你每个季节想的都是吃！",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "每|mei3",
+            "个|ge4",
+            "季节|ji4 jie2",
+            "想|xiang3",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "吃|chi1"
+          ],
+          "spoken": "hao4 ran2 , ni2/mei3/ge5/ji4 jie2/xiang3/de5/dou1/shi4/chi1 !",
+          "de": "Haoran, du denkst in jeder Jahreszeit nur ans Essen!",
+          "lit": "Haoran, in jeder Jahreszeit ist das, woran du denkst, Essen!"
+        },
+        {
+          "id": "h3-pc11-18",
+          "who": "haoran",
+          "zh": "吃东西也是生活中很重要的事啊！",
+          "words": [
+            "吃|chi1",
+            "东西|dong1 xi5",
+            "也|ye3",
+            "是|shi4",
+            "生活|sheng1 huo2",
+            "中|zhong1",
+            "很|hen3",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "事|shi4",
+            "啊|a5"
+          ],
+          "spoken": "chi1/dong1 xi5/ye3/shi4/sheng1 huo2/zhong1/hen3/zhong4 yao4/de5/shi4/a5 !",
+          "de": "Essen ist eben auch etwas sehr Wichtiges im Leben!",
+          "lit": "Dinge essen ist auch eine sehr wichtige Sache im Leben!"
+        },
+        {
+          "id": "h3-pc11-19",
+          "who": "xinyi",
+          "zh": "好吧。大家，你们最喜欢哪个季节？为什么？",
           "words": [
             "好|hao3",
             "吧|ba5",
@@ -6488,21 +6575,25 @@
             "最|zui4",
             "喜欢|xi3 huan5",
             "哪个|na3 ge5",
-            "季节|ji4 jie2"
+            "季节|ji4 jie2",
+            "为什么|wei4 shen2 me5"
           ],
-          "spoken": "hao3/ba5 . da4 jia1 , ni3 men5/zui4/xi3 huan5/na3 ge5/ji4 jie2 ?",
-          "de": "Na gut. Und ihr alle, welche Jahreszeit mögt ihr am liebsten?"
+          "spoken": "hao3/ba5 . da4 jia1 , ni3 men5/zui4/xi3 huan5/na3 ge5/ji4 jie2 ? wei4 shen2 me5 ?",
+          "de": "Na gut. Und ihr alle, welche Jahreszeit mögt ihr am liebsten? Und warum?"
         },
         {
-          "id": "h3-pc11-18",
+          "id": "h3-pc11-20",
           "who": "haoran",
-          "zh": "再见！",
+          "zh": "欢迎告诉我们！再见！",
           "words": [
+            "欢迎|huan1 ying2",
+            "告诉|gao4 su5",
+            "我们|wo3 men5",
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!",
-          "lit": "Auf Wiedersehen!"
+          "spoken": "huan1 ying2/gao4 su5/wo3 men5 ! zai4 jian4 !",
+          "de": "Erzählt es uns! Tschüss!",
+          "lit": "Willkommen, es uns zu sagen! Auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -6752,7 +6843,7 @@
         {
           "id": "h3-pc12-02",
           "who": "haoran",
-          "zh": "我是浩然。我又感冒了。",
+          "zh": "我是浩然。我又感冒了，头疼，还一直想睡觉。",
           "words": [
             "我|wo3",
             "是|shi4",
@@ -6760,15 +6851,22 @@
             "我|wo3",
             "又|you4",
             "感冒|gan3 mao4",
-            "了|le5"
+            "了|le5",
+            "头|tou2",
+            "疼|teng2",
+            "还|hai2",
+            "一直|yi4 zhi2",
+            "想|xiang3",
+            "睡觉|shui4 jiao4"
           ],
-          "spoken": "wo3/shi4/hao4 ran2 . wo3/you4/gan3 mao4/le5 .",
-          "de": "Ich bin Haoran. Ich bin schon wieder erkältet."
+          "spoken": "wo3/shi4/hao4 ran2 . wo3/you4/gan3 mao4/le5 , tou2/teng2 , hai2/yi4 zhi2/xiang3/shui4 jiao4 .",
+          "de": "Ich bin Haoran. Ich bin schon wieder erkältet. Ich habe Kopfweh und bin die ganze Zeit müde.",
+          "lit": "Ich bin Haoran. Ich bin wieder erkältet, der Kopf tut weh, und ich will die ganze Zeit schlafen."
         },
         {
           "id": "h3-pc12-03",
           "who": "xinyi",
-          "zh": "又感冒了？你每年冬天都感冒。",
+          "zh": "又感冒了？你每年冬天都感冒，去年也是这样。",
           "words": [
             "又|you4",
             "感冒|gan3 mao4",
@@ -6778,11 +6876,15 @@
             "年|nian2",
             "冬天|dong1 tian1",
             "都|dou1",
-            "感冒|gan3 mao4"
+            "感冒|gan3 mao4",
+            "去年|qu4 nian2",
+            "也|ye3",
+            "是|shi4",
+            "这样|zhe4 yang4"
           ],
-          "spoken": "you4/gan3 mao4/le5 ? ni2/mei3/nian2/dong1 tian1/dou1/gan3 mao4 .",
-          "de": "Schon wieder? Du bist jeden Winter erkältet.",
-          "lit": "Schon wieder erkältet? Du bist jedes Jahr im Winter erkältet."
+          "spoken": "you4/gan3 mao4/le5 ? ni2/mei3/nian2/dong1 tian1/dou1/gan3 mao4 , qu4 nian2/ye3/shi4/zhe4 yang4 .",
+          "de": "Schon wieder? Du bist jeden Winter erkältet, letztes Jahr genauso.",
+          "lit": "Schon wieder erkältet? Du bist jedes Jahr im Winter erkältet, letztes Jahr war es auch so."
         },
         {
           "id": "h3-pc12-04",
@@ -6804,18 +6906,27 @@
         {
           "id": "h3-pc12-05",
           "who": "xinyi",
-          "zh": "因为你总不穿大衣。",
+          "zh": "因为你总不穿大衣。外面那么冷，你只穿一件衬衫。",
           "words": [
             "因为|yin1 wei4",
             "你|ni3",
             "总|zong3",
             "不|bu4",
             "穿|chuan1",
-            "大衣|da4 yi1"
+            "大衣|da4 yi1",
+            "外面|wai4 mian4",
+            "那么|na4 me5",
+            "冷|leng3",
+            "你|ni3",
+            "只|zhi3",
+            "穿|chuan1",
+            "一|yi1",
+            "件|jian4",
+            "衬衫|chen4 shan1"
           ],
-          "spoken": "yin1 wei4/ni2/zong3/bu4/chuan1/da4 yi1 .",
-          "de": "Weil du nie einen Mantel anziehst.",
-          "lit": "Weil du immer keinen Mantel anziehst."
+          "spoken": "yin1 wei4/ni2/zong3/bu4/chuan1/da4 yi1 . wai4 mian5/na4 me5/leng3 , ni2/zhi3/chuan1/yi2/jian4/chen4 shan1 .",
+          "de": "Weil du nie einen Mantel anziehst. Draußen ist es so kalt, und du trägst nur ein Hemd.",
+          "lit": "Weil du immer keinen Mantel anziehst. Draußen ist es so kalt, du ziehst nur ein Hemd an."
         },
         {
           "id": "h3-pc12-06",
@@ -6866,7 +6977,7 @@
         {
           "id": "h3-pc12-08",
           "who": "haoran",
-          "zh": "是啊，今年很奇怪，一个人也没说。",
+          "zh": "是啊，今年很奇怪，一个人也没说。我还以为大家都忘了。",
           "words": [
             "是|shi4",
             "啊|a5",
@@ -6878,16 +6989,23 @@
             "人|ren2",
             "也|ye3",
             "没|mei2",
-            "说|shuo1"
+            "说|shuo1",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "忘|wang4",
+            "了|le5"
           ],
-          "spoken": "shi4/a5 , jin1 nian2/hen3/qi2 guai4 , yi2/ge5/ren2/ye3/mei2/shuo1 .",
-          "de": "Ja, dieses Jahr ist es komisch: Kein einziger hat es gesagt.",
-          "lit": "Ja, dieses Jahr ist seltsam, nicht ein Mensch hat es gesagt."
+          "spoken": "shi4/a5 , jin1 nian2/hen3/qi2 guai4 , yi2/ge5/ren2/ye3/mei2/shuo1 . wo3/hai2/yi3 wei2/da4 jia1/dou1/wang4/le5 .",
+          "de": "Ja, dieses Jahr ist es komisch: Kein einziger hat es gesagt. Ich dachte schon, alle hätten es vergessen.",
+          "lit": "Ja, dieses Jahr ist seltsam, nicht ein Mensch hat es gesagt. Ich dachte sogar, alle haben es vergessen."
         },
         {
           "id": "h3-pc12-09",
           "who": "xinyi",
-          "zh": "因为我告诉了大家：热水没有用。",
+          "zh": "因为我告诉了大家：热水没有用，感冒了要多休息。",
           "words": [
             "因为|yin1 wei4",
             "我|wo3",
@@ -6897,11 +7015,16 @@
             "热|re4",
             "水|shui3",
             "没有|mei2 you3",
-            "用|yong4"
+            "用|yong4",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "要|yao4",
+            "多|duo1",
+            "休息|xiu1 xi5"
           ],
-          "spoken": "yin1 wei4/wo3/gao4 su5/le5/da4 jia1 : re4/shui3/mei2 you3/yong4 .",
-          "de": "Weil ich allen gesagt habe: Heißes Wasser hilft nicht.",
-          "lit": "Weil ich allen gesagt habe: Heißes Wasser hat keinen Nutzen."
+          "spoken": "yin1 wei4/wo3/gao4 su5/le5/da4 jia1 : re4/shui3/mei2 you3/yong4 , gan3 mao4/le5/yao4/duo1/xiu1 xi5 .",
+          "de": "Weil ich allen gesagt habe: Heißes Wasser hilft nicht, bei einer Erkältung soll man sich viel ausruhen.",
+          "lit": "Weil ich allen gesagt habe: Heißes Wasser hat keinen Nutzen, wenn man erkältet ist, soll man sich mehr ausruhen."
         },
         {
           "id": "h3-pc12-10",
@@ -6920,9 +7043,13 @@
         {
           "id": "h3-pc12-11",
           "who": "xinyi",
-          "zh": "对。你今天喝了几杯水？",
+          "zh": "对，是我说的。你今天喝了几杯水？",
           "words": [
             "对|dui4",
+            "是|shi4",
+            "我|wo3",
+            "说|shuo1",
+            "的|de5",
             "你|ni3",
             "今天|jin1 tian1",
             "喝|he1",
@@ -6931,8 +7058,9 @@
             "杯|bei1",
             "水|shui3"
           ],
-          "spoken": "dui4 . ni3/jin1 tian1/he1/le5/ji3/bei1/shui3 ?",
-          "de": "Ja. Wie viele Gläser Wasser hast du heute getrunken?"
+          "spoken": "dui4 , shi4/wo3/shuo1/de5 . ni3/jin1 tian1/he1/le5/ji3/bei1/shui3 ?",
+          "de": "Ja, das war ich. Wie viele Gläser Wasser hast du heute getrunken?",
+          "lit": "Richtig, ich habe es gesagt. Wie viele Gläser Wasser hast du heute getrunken?"
         },
         {
           "id": "h3-pc12-12",
@@ -6974,7 +7102,7 @@
         {
           "id": "h3-pc12-14",
           "who": "haoran",
-          "zh": "我等了一天，大家都没说。我只能自己跟自己说了。",
+          "zh": "我等了一天，大家都没说。没有办法，我只能自己跟自己说了。",
           "words": [
             "我|wo3",
             "等|deng3",
@@ -6985,6 +7113,8 @@
             "都|dou1",
             "没|mei2",
             "说|shuo1",
+            "没有|mei2 you3",
+            "办法|ban4 fa3",
             "我|wo3",
             "只能|zhi3 neng2",
             "自己|zi4 ji3",
@@ -6993,9 +7123,9 @@
             "说|shuo1",
             "了|le5"
           ],
-          "spoken": "wo2/deng3/le5/yi4/tian1 , da4 jia1/dou1/mei2/shuo1 . wo2/zhi3 neng2/zi4 ji3/gen1/zi4 ji3/shuo1/le5 .",
-          "de": "Ich habe einen Tag gewartet, und keiner hat es gesagt. Da musste ich es mir eben selbst sagen.",
-          "lit": "Ich habe einen Tag gewartet, alle haben es nicht gesagt. Ich konnte es nur mir selbst sagen."
+          "spoken": "wo2/deng3/le5/yi4/tian1 , da4 jia1/dou1/mei2/shuo1 . mei2 you3/ban4 fa3 , wo2/zhi3 neng2/zi4 ji3/gen1/zi4 ji3/shuo1/le5 .",
+          "de": "Ich habe einen Tag gewartet, und keiner hat es gesagt. Was blieb mir übrig? Ich musste es mir selbst sagen.",
+          "lit": "Ich habe einen Tag gewartet, alle haben es nicht gesagt. Es gab keinen Ausweg, ich konnte es nur mir selbst sagen."
         },
         {
           "id": "h3-pc12-15",
@@ -7013,23 +7143,28 @@
         {
           "id": "h3-pc12-16",
           "who": "haoran",
-          "zh": "没有用。头还是很疼。",
+          "zh": "没有用。头还是很疼，晚上也没睡好。",
           "words": [
             "没有|mei2 you3",
             "用|yong4",
             "头|tou2",
             "还是|hai2 shi5",
             "很|hen3",
-            "疼|teng2"
+            "疼|teng2",
+            "晚上|wan3 shang5",
+            "也|ye3",
+            "没|mei2",
+            "睡|shui4",
+            "好|hao3"
           ],
-          "spoken": "mei2 you3/yong4 . tou2/hai2 shi5/hen3/teng2 .",
-          "de": "Nein. Der Kopf tut immer noch weh.",
-          "lit": "Keinen Nutzen. Der Kopf tut immer noch sehr weh."
+          "spoken": "mei2 you3/yong4 . tou2/hai2 shi5/hen3/teng2 , wan3 shang5/ye3/mei2/shui4/hao3 .",
+          "de": "Nein. Der Kopf tut immer noch weh, und nachts habe ich schlecht geschlafen.",
+          "lit": "Keinen Nutzen. Der Kopf tut immer noch sehr weh, in der Nacht habe ich auch nicht gut geschlafen."
         },
         {
           "id": "h3-pc12-17",
           "who": "xinyi",
-          "zh": "你看，热水没有用吧！",
+          "zh": "你看，热水没有用吧！我说得对不对？",
           "words": [
             "你|ni3",
             "看|kan4",
@@ -7037,15 +7172,22 @@
             "水|shui3",
             "没有|mei2 you3",
             "用|yong4",
-            "吧|ba5"
+            "吧|ba5",
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "不|bu4",
+            "对|dui4"
           ],
-          "spoken": "ni3/kan4 , re4/shui3/mei2 you3/yong4/ba5 !",
-          "de": "Siehst du, heißes Wasser hilft nicht!"
+          "spoken": "ni3/kan4 , re4/shui3/mei2 you3/yong4/ba5 ! wo3/shuo1/de5/dui4/bu5/dui4 ?",
+          "de": "Siehst du, heißes Wasser hilft nicht! Hab ich recht oder nicht?",
+          "lit": "Schau, heißes Wasser hat keinen Nutzen, oder? Habe ich richtig gesprochen oder nicht?"
         },
         {
           "id": "h3-pc12-18",
           "who": "haoran",
-          "zh": "不对。是我自己说的，所以没有用。",
+          "zh": "不对。是我自己说的，所以没有用。要别人说，才有用。",
           "words": [
             "不|bu4",
             "对|dui4",
@@ -7056,11 +7198,16 @@
             "的|de5",
             "所以|suo3 yi3",
             "没有|mei2 you3",
-            "用|yong4"
+            "用|yong4",
+            "要|yao4",
+            "别人|bie2 ren2",
+            "说|shuo1",
+            "才|cai2",
+            "有用|you3 yong4"
           ],
-          "spoken": "bu2/dui4 . shi4/wo3/zi4 ji3/shuo1/de5 , suo2 yi3/mei2 you3/yong4 .",
-          "de": "Falsch. Es hat nicht geholfen, weil ich es mir selbst gesagt habe.",
-          "lit": "Nicht richtig. Ich habe es selbst gesagt, darum hatte es keinen Nutzen."
+          "spoken": "bu2/dui4 . shi4/wo3/zi4 ji3/shuo1/de5 , suo2 yi3/mei2 you3/yong4 . yao4/bie2 ren2/shuo1 , cai2/you3 yong4 .",
+          "de": "Falsch. Es hat nicht geholfen, weil ich es mir selbst gesagt habe. Es hilft nur, wenn es jemand anderes sagt.",
+          "lit": "Nicht richtig. Ich habe es selbst gesagt, darum hatte es keinen Nutzen. Erst wenn andere es sagen, nützt es."
         },
         {
           "id": "h3-pc12-19",
@@ -7267,13 +7414,13 @@
               "words": [
                 "因为|yin1 wei4",
                 "他|ta1",
-                "只|zhi3",
+                "只|zhi1",
                 "喝|he1",
                 "了|le5",
                 "十|shi2",
                 "杯|bei1"
               ],
-              "spoken": "yin1 wei4/ta1/zhi3/he1/le5/shi2/bei1 .",
+              "spoken": "yin1 wei4/ta1/zhi1/he1/le5/shi2/bei1 .",
               "de": "Weil er nur zehn Gläser getrunken hat."
             },
             {
