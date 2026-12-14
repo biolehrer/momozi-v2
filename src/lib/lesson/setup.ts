@@ -15,6 +15,7 @@ import {
   variantIndex,
   variantsReached,
   type GrammarPoint,
+  type InferEntry,
   type PathLesson,
   type Sentence,
   type VariantRef,
@@ -29,6 +30,7 @@ import { compareGroups, type UsageIndex } from '../word-usage.ts'
 import { sentenceIndex, type CourseSentences } from './distractors.ts'
 import { itemsOf, type Exercise } from './exercises.ts'
 import { addContrasts, contrastExercises, pickContrasts } from './contrast.ts'
+import { inferTask } from './infer.ts'
 import {
   canBuild,
   LESSON_SECONDS,
@@ -60,6 +62,8 @@ export interface CourseIndex {
   usage?: UsageIndex
   /** Reihenfolge, in der der Pfad die Wörter vorstellt (introOrder), für die Einschübe */
   wordOrder?: ReadonlyMap<string, number>
+  /** Aufgaben „Wörter erschließen“ je Wort (content/hskN/erschliessen.json, nur geprüfte; lib/lesson/infer.ts) */
+  infer?: ReadonlyMap<string, InferEntry>
 }
 
 /** Welche Aufnahmen es gibt (lib/audio/audio.svelte.ts) */
@@ -347,6 +351,16 @@ export function planForLesson(
     LESSON_GRAMMAR_SENTENCES,
     rng,
   )
+  // Wörter erschließen vor neuen Wörtern aus bekannten Zeichen; nicht, wenn man das Wort schon gelernt hat (Teil noch
+  // einmal, nach einem Sprung)
+  const infer = c.infer
+  if (infer?.size) {
+    const learned = new Set(items.filter((i) => isWord(i.id)).map((i) => i.id.slice(2)))
+    ctx.infer = (k) => {
+      const entry = infer.get(k)
+      return entry && !learned.has(k) ? inferTask(k, entry, rng) : undefined
+    }
+  }
   const plan = planLesson(
     part,
     ctx,

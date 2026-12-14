@@ -811,6 +811,24 @@ export interface WordPartsFile {
 }
 
 /**
+ * Übung „Wörter erschließen“ (content/hskN/erschliessen.json, lib/lesson/infer.ts): ein neues Wort aus Zeichen, die man
+ * schon kennt, und was zur Wahl steht, bevor seine Karte „Neues Wort“ kommt
+ */
+export interface InferEntry {
+  /** Bedeutung als Antwort, wenn die erste der Wortliste nicht die ist, die sich aus den Zeichen ergibt (可爱: „liebenswert; süß“) */
+  de?: string
+  /** drei Wörter, deren Bedeutungen als falsche Antworten dastehen */
+  wrong: string[]
+}
+
+export interface InferFile {
+  level: number
+  reviewed?: Reviewed
+  /** Wortschlüssel → Aufgabe */
+  words: Record<string, InferEntry>
+}
+
+/**
  * Gültiger Prüfvermerk? Form und Datum; Einzelheiten meldet die Inhaltsprüfung (checkReviewed). Ohne `today` wird
  * nicht geprüft, ob das Datum in der Zukunft liegt – die App soll Inhalte nicht verstecken, nur weil die Uhr eines
  * Geräts falsch geht (die Inhaltsprüfung prüft das beim Einchecken).

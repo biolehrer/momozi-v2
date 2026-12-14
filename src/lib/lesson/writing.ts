@@ -21,6 +21,7 @@ export const WRITE_PER_PART = 1
 function keysOf(e: Exercise): string[] {
   switch (e.kind) {
     case 'word-intro':
+    case 'infer':
     case 'word-choice':
     case 'type':
     case 'speak':

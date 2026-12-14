@@ -4,7 +4,8 @@
 // Eine Lektion besteht aus Teilen (content.ts, partsOf), kurzen Einheiten, die man einzeln durchläuft. Jeder Teil ist
 // auf eine Richtzeit ausgelegt (PART_SECONDS, etwa 6 Minuten bei gemütlichem Tempo, geschätzt je Übungsart).
 // Ein Teil einer neuen Lektion („neu“):
-//   1. neue Wörter in Dreiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel)
+//   1. neue Wörter in Dreiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel); ein Wort
+//      aus bekannten Zeichen errät man vor seiner Karte (Wörter erschließen, infer.ts)
 //   2. Paare finden mit den neuen Wörtern
 //   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze aus Bausteinen bauen, erst
 //      danach der nächste Punkt. Welche Lernsätze zu welchem Punkt gehören, bestimmt sentencesByGrammar
@@ -47,6 +48,11 @@ export interface PlanContext {
    * (lib/word-usage.ts, compareGroups). Fehlt es, gibt es keine Einschübe.
    */
   compare?: (key: string) => string[]
+  /**
+   * Aufgabe „Wörter erschließen“ (lib/lesson/infer.ts) vor der Vorstellung des Worts, falls es eine gibt und das Wort
+   * neu ist. Fehlt es, gibt es keine.
+   */
+  infer?: (key: string) => Exercise | undefined
   /** gibt es eine Aufnahme für das Wort? */
   wordAudio: (key: string) => boolean
   /** Personenname? Namen werden nicht als Wort abgefragt */
@@ -112,6 +118,9 @@ export interface PartOptions {
 /** Geschätzte Sekunden je Übungsart bei gemütlichem Tempo: lesen, hören, antworten, Rückmeldung lesen */
 export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
   'word-intro': 8,
+  // Wörter erschließen (infer.ts): zählt nicht zur Richtzeit, wie der Einschub „Unterschied“; ein Teil mit solchen Wörtern
+  // dauert so je Wort etwa zehn Sekunden länger, statt Übungen zu verlieren
+  infer: 0,
   'word-choice': 7,
   pairs: 25,
   grammar: 45,
@@ -768,7 +777,12 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     const group = words.slice(g, g + GROUP)
     const seen = new Set(words.slice(0, g + GROUP))
     const ahead = new Set(words.slice(g + GROUP))
-    for (const k of group) intro.push({ kind: 'word-intro', key: k })
+    for (const k of group) {
+      // aus bekannten Zeichen: erst raten, was es heißt, dann die Karte
+      const guess = ctx.infer?.(k)
+      if (guess) intro.push(guess)
+      intro.push({ kind: 'word-intro', key: k })
+    }
     shuffle(
       group.filter((k) => !ctx.isName(k)),
       ctx.rng,

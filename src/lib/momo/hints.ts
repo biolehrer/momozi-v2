@@ -27,6 +27,8 @@
 //   ergaenzen     erstes „Zeichen ergänzen“ (ab HSK 2): fehlender Baustein, Bedeutung des Worts als Hilfe
 //   luecke        erstes „Zeichen in die Lücke schreiben“ (ab HSK 3): Pinyin über der Lücke, nur schon geschriebene
 //                 Zeichen, so beginnt der Schreibteil der HSK-3-Prüfung
+//   erschliessen  erstes „Wörter erschließen“ (ab HSK 3, lib/lesson/infer.ts): neues Wort aus bekannten Zeichen raten,
+//                 Raten zählt nicht, „Tipp“ zeigt die Zeichen
 //   gegenueber    erste Gegenüberstellung (ab HSK 3, Karte oder „Welcher Satz passt?“, was zuerst kommt): ähnliche Sätze
 //                 nebeneinander; in der Übung sind alle Sätze richtig, nur einer passt zur Lage
 //   umformen      erstes „Umformen“ (ab HSK 3): einen Satz in die andere Form bringen, Falle unter den Bausteinen
@@ -86,6 +88,7 @@ export const MOMO_HINTS = [
   'tippensatz',
   'ergaenzen',
   'luecke',
+  'erschliessen',
   'gegenueber',
   'umformen',
   'ueben',
@@ -168,6 +171,7 @@ export function shownWords(ex: Exercise, sentenceWords: (id: string) => readonly
     // Antworten zeigen Pinyin, wenn das gefragte Wort es zeigt (WordChoice)
     case 'word-choice':
     case 'speak':
+    case 'infer':
       return [ex.key]
     case 'pairs':
       return [...ex.keys]
@@ -205,8 +209,8 @@ export interface ExerciseContext {
 
 /**
  * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte; bei einer
- * Gegenüberstellung deren Hinweis), Lenas Vorstellung, die Sprechübung, Zeichen tippen, Gegenüberstellungen, fehlendes
- * Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
+ * Gegenüberstellung deren Hinweis), Lenas Vorstellung, die Sprechübung, Zeichen tippen, Zeichen ergänzen, Wörter
+ * erschließen, Gegenüberstellungen, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
  * fällige.
  */
 export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId[] {
@@ -218,6 +222,7 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
   if (ex.kind === 'type-sentence') out.push('tippensatz')
   if (ex.kind === 'complete') out.push('ergaenzen')
   if (ex.kind === 'write-gap') out.push('luecke')
+  if (ex.kind === 'infer') out.push('erschliessen')
   if (ex.kind === 'fits') out.push('gegenueber')
   if (ex.kind === 'reshape') out.push('umformen')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push(ctx.strict ? 'pinyinstreng' : 'pinyin')
