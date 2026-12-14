@@ -93,7 +93,8 @@
           ],
           "write": [
             "咱们|zan2 men5",
-            "挺|ting3"
+            "挺|ting3",
+            "小区|xiao3 qu1"
           ],
           "drills": [
             {
@@ -1247,7 +1248,8 @@
             "冰箱|bing1 xiang1",
             "空调|kong1 tiao2",
             "张|zhang1",
-            "养|yang3"
+            "养|yang3",
+            "小区|xiao3 qu1"
           ],
           "parts": [
             {
@@ -1299,6 +1301,10 @@
         }
       ],
       "zeichen": [
+        {
+          "id": "h3-cv01-zeichen",
+          "after": "h3-cv01"
+        },
         {
           "id": "h3-tr01-zeichen",
           "after": "h3-l03"
@@ -2959,7 +2965,9 @@
             "h3-l12-v08"
           ],
           "write": [
-            "重要|zhong4 yao4"
+            "重要|zhong4 yao4",
+            "办法|ban4 fa3",
+            "关于|guan1 yu2"
           ],
           "drills": [
             {
@@ -3185,7 +3193,8 @@
           "write": [
             "而且|er2 qie3",
             "该|gai1",
-            "当然|dang1 ran2"
+            "当然|dang1 ran2",
+            "请假|qing3 jia4"
           ],
           "drills": [
             {
@@ -3396,7 +3405,10 @@
             "重要|zhong4 yao4",
             "而且|er2 qie3",
             "该|gai1",
-            "当然|dang1 ran2"
+            "当然|dang1 ran2",
+            "办法|ban4 fa3",
+            "关于|guan1 yu2",
+            "请假|qing3 jia4"
           ],
           "parts": [
             {
@@ -3446,6 +3458,10 @@
         {
           "id": "h3-tr03-zeichen",
           "after": "h3-l11"
+        },
+        {
+          "id": "h3-cv03-zeichen",
+          "after": "h3-cv03"
         },
         {
           "id": "h3-u03-zeichen",
@@ -4777,7 +4793,10 @@
           ],
           "write": [
             "夏天|xia4 tian1",
-            "更|geng4"
+            "更|geng4",
+            "太阳|tai4 yang2",
+            "饮料|yin3 liao4",
+            "瓶子|ping2 zi5"
           ],
           "drills": [
             {
@@ -5422,7 +5441,10 @@
             "换|huan4",
             "斤|jin1",
             "种|zhong3",
-            "一共|yi2 gong4"
+            "一共|yi2 gong4",
+            "太阳|tai4 yang2",
+            "饮料|yin3 liao4",
+            "瓶子|ping2 zi5"
           ],
           "parts": [
             {
@@ -5472,6 +5494,10 @@
         {
           "id": "h3-tr05-zeichen",
           "after": "h3-st05"
+        },
+        {
+          "id": "h3-l20-zeichen",
+          "after": "h3-l20"
         },
         {
           "id": "h3-u05-zeichen",
@@ -5563,7 +5589,8 @@
             "或者|huo4 zhe3",
             "伞|san3",
             "如果|ru2 guo3",
-            "一定|yi2 ding4"
+            "一定|yi2 ding4",
+            "服务|fu2 wu4"
           ],
           "drills": [
             {
@@ -5790,7 +5817,8 @@
           ],
           "write": [
             "带|dai4",
-            "牙|ya2"
+            "牙|ya2",
+            "行李|xing2 li5"
           ],
           "drills": [
             {
@@ -6043,7 +6071,9 @@
           ],
           "write": [
             "海|hai3",
-            "照片|zhao4 pian4"
+            "照片|zhao4 pian4",
+            "到处|dao4 chu4",
+            "凉快|liang2 kuai5"
           ],
           "drills": [
             {
@@ -6450,7 +6480,11 @@
             "牙|ya2",
             "海|hai3",
             "照片|zhao4 pian4",
-            "除了|chu2 le5"
+            "除了|chu2 le5",
+            "服务|fu2 wu4",
+            "行李|xing2 li5",
+            "到处|dao4 chu4",
+            "凉快|liang2 kuai5"
           ],
           "parts": [
             {
@@ -6500,6 +6534,10 @@
         {
           "id": "h3-tr06-zeichen",
           "after": "h3-pc06"
+        },
+        {
+          "id": "h3-st06-zeichen",
+          "after": "h3-st06"
         },
         {
           "id": "h3-u06-zeichen",
@@ -7795,7 +7833,8 @@
           ],
           "write": [
             "借|jie4",
-            "查|cha2"
+            "查|cha2",
+            "词典|ci2 dian3"
           ],
           "drills": [
             {
@@ -8241,7 +8280,8 @@
           ],
           "write": [
             "作业|zuo4 ye4",
-            "黑板|hei1 ban3"
+            "黑板|hei1 ban3",
+            "年级|nian2 ji2"
           ],
           "drills": [
             {
@@ -8657,7 +8697,9 @@
             "作业|zuo4 ye4",
             "黑板|hei1 ban3",
             "语言|yu3 yan2",
-            "选择|xuan3 ze2"
+            "选择|xuan3 ze2",
+            "词典|ci2 dian3",
+            "年级|nian2 ji2"
           ],
           "parts": [
             {
@@ -8712,6 +8754,10 @@
         {
           "id": "h3-tr08-zeichen",
           "after": "h3-l32"
+        },
+        {
+          "id": "h3-st08-zeichen",
+          "after": "h3-st08"
         },
         {
           "id": "h3-u08-zeichen",
@@ -9376,7 +9422,8 @@
           "write": [
             "故事|gu4 shi5",
             "讲|jiang3",
-            "变成|bian4 cheng2"
+            "变成|bian4 cheng2",
+            "相信|xiang1 xin4"
           ],
           "drills": [
             {
@@ -9552,7 +9599,8 @@
             "文化|wen2 hua4",
             "故事|gu4 shi5",
             "讲|jiang3",
-            "变成|bian4 cheng2"
+            "变成|bian4 cheng2",
+            "相信|xiang1 xin4"
           ],
           "parts": [
             {
@@ -9602,6 +9650,10 @@
         {
           "id": "h3-tr09-zeichen",
           "after": "h3-cv09"
+        },
+        {
+          "id": "h3-l37-zeichen",
+          "after": "h3-l37"
         },
         {
           "id": "h3-u09-zeichen",
