@@ -557,6 +557,71 @@
       }
     },
     {
+      "id": "h2-g70",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 131, 133",
+      "title": "Gegenüberstellung: 比 oder 没有?",
+      "summary": "Beide vergleichen. Mit 比 hat A mehr von etwas als B, mit 没有 reicht A nicht an B heran.",
+      "explain": [
+        "网上比商场便宜 und 网上没有商场贵 sagen dasselbe: Im Netz zahlt man weniger. Bei 没有 nennt das Adjektiv, wovon B mehr hat.",
+        "Einen Satz mit 比 verneint man nicht mit 不 vor dem Adjektiv. Wer sagen will, dass A nicht so … ist wie B, nimmt 没有."
+      ],
+      "patterns": [
+        {
+          "form": "A 比 B + Adjektiv",
+          "de": "A ist …er als B"
+        },
+        {
+          "form": "A 没有 B + Adjektiv",
+          "de": "A ist nicht so … wie B"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "比",
+            "text": "A hat mehr davon: Im Netz ist es billiger.",
+            "sentence": "h2-l06-s07"
+          },
+          {
+            "label": "没有",
+            "text": "A reicht nicht an B heran: Teurer ist das Kaufhaus.",
+            "sentence": "h2-l07-s24"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Im Laden kostet die eine Uhr 300 Yuan, die daneben 500 Yuan. Lena zeigt auf die für 300 Yuan.",
+            "answer": "h2-l07-s23",
+            "wrong": [
+              "h2-l07-s14"
+            ],
+            "why": "Diese Uhr reicht an den Preis der anderen nicht heran: 没有 … 贵. Mit 比 … 贵两百块 wäre sie 200 Yuan teurer."
+          },
+          {
+            "situation": "Ein Handy kostet im Netz 1500 Yuan und im Kaufhaus 2000 Yuan.",
+            "answer": "h2-l07-s24",
+            "wrong": [
+              "h2-l07-v14"
+            ],
+            "why": "Teurer ist das Kaufhaus, darum steht es hinter 没有: Das Netz reicht nicht an seinen Preis heran."
+          }
+        ],
+        "reshape": [
+          {
+            "from": "h2-l06-s27",
+            "to": "h2-l07-s24",
+            "task": "Sag es mit 没有. Fang mit 网上 an."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
       "id": "h2-g17",
       "level": 2,
       "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 137",
@@ -1885,6 +1950,72 @@
       }
     },
     {
+      "id": "h2-g71",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 102, 130, 142",
+      "title": "Gegenüberstellung: 在画 oder 画着?",
+      "summary": "在 + Verb: Jemand tut gerade etwas. Verb + 着: Etwas ist so und bleibt so.",
+      "explain": [
+        "在画 erzählt von einer Handlung, die gerade läuft: Der kleine Bruder malt. 画着 beschreibt einen Zustand: Das Bild ist schon da, niemand malt gerade.",
+        "Darum steht bei 着 oft ein Ort oder ein Ding vorn (门上, 电视), bei 在 meist die Person, die etwas tut."
+      ],
+      "patterns": [
+        {
+          "form": "Person + 在 + Verb",
+          "de": "tut gerade etwas"
+        },
+        {
+          "form": "Ort / Ding + Verb + 着",
+          "de": "ist so, bleibt so"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "在",
+            "text": "Die Handlung läuft: Der kleine Bruder malt gerade.",
+            "sentence": "h2-l23-s19"
+          },
+          {
+            "label": "着",
+            "text": "Ein Zustand: Der Fisch ist schon auf der Tür, niemand malt.",
+            "sentence": "h2-l23-s21"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Der kleine Bruder sitzt mit dem Pinsel am Tisch und ist mitten beim Malen.",
+            "answer": "h2-l23-s19",
+            "wrong": [
+              "h2-l23-s21"
+            ],
+            "why": "Eine Handlung, die gerade läuft: 在画."
+          },
+          {
+            "situation": "Du kommst bei Freunden an. Auf ihrer Tür siehst du das Bild eines Fisches.",
+            "answer": "h2-l23-s21",
+            "wrong": [
+              "h2-l23-s19"
+            ],
+            "why": "Das Bild ist da, niemand malt gerade: 画着."
+          },
+          {
+            "situation": "Du kommst ins Wohnzimmer. Der Fernseher läuft, aber niemand sitzt davor.",
+            "answer": "h2-l23-s08",
+            "wrong": [
+              "h1-l40-v04"
+            ],
+            "why": "Ein Zustand: Der Fernseher ist an. 在看电视 hieße, dass gerade jemand fernsieht."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
       "id": "h2-g55",
       "level": 2,
       "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 143, 102",
@@ -1946,6 +2077,73 @@
       "reviewed": {
         "by": "Claude",
         "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g72",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 100, 122",
+      "title": "Gegenüberstellung: 的, 得 und 地",
+      "summary": "Alle drei klingen gleich: de. 的 steht vor einem Nomen, 地 vor einem Verb, 得 direkt hinter dem Verb.",
+      "explain": [
+        "Schau, was danach kommt: ein Nomen (衣服), dann 的; ein Verb (说), dann 地. 得 steht hinter dem Verb, danach folgt, wie gut oder wie schnell jemand etwas tut.",
+        "地 sagt, wie man etwas tut: 慢慢地说 „sprich langsam“. 得 bewertet: 你说得太快了 „du sprichst zu schnell“."
+      ],
+      "patterns": [
+        {
+          "form": "Beschreibung + 的 + Nomen",
+          "de": "was für ein …"
+        },
+        {
+          "form": "Verb + 得 + Bewertung",
+          "de": "wie gut, wie schnell"
+        },
+        {
+          "form": "Art + 地 + Verb",
+          "de": "wie man es tut"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "的",
+            "text": "Vor einem Nomen: Was für ein Kleidungsstück?",
+            "sentence": "h1-l31-s09"
+          },
+          {
+            "label": "得",
+            "text": "Hinter dem Verb: Wie sprichst du? Zu schnell.",
+            "sentence": "h2-l11-s18"
+          },
+          {
+            "label": "地",
+            "text": "Vor dem Verb: Wie sollst du sprechen? Langsam.",
+            "sentence": "h2-l24-s19"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Haoran erzählt aufgeregt. Lena versteht kaum etwas und sagt ihm, dass er zu schnell spricht.",
+            "answer": "h2-l11-s18",
+            "wrong": [
+              "h2-l24-s19"
+            ],
+            "why": "Lena bewertet, wie Haoran spricht: 说得太快了."
+          },
+          {
+            "situation": "Opa will etwas erzählen, aber er ist müde. Lena sagt, er soll sich Zeit lassen, sie hört zu.",
+            "answer": "h2-l24-s19",
+            "wrong": [
+              "h2-l11-s18"
+            ],
+            "why": "Lena sagt, wie Opa erzählen soll: 慢慢地说."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
       }
     },
     {
@@ -2157,6 +2355,76 @@
       "reviewed": {
         "by": "Claude",
         "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g73",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 101, 144",
+      "title": "Gegenüberstellung: 去了 oder 去过 (qùguo)?",
+      "summary": "去了 erzählt, was zu einer bestimmten Zeit geschah. 去过 (qùguo) sagt, dass man irgendwann schon einmal dort war.",
+      "explain": [
+        "我们昨天去了长城 erzählt von gestern. 你去过长城吗？ fragt, ob jemand schon einmal dort war, egal wann.",
+        "Verneint heißt 没去过 (méi qùguo) „noch nie dort gewesen“. 没去 ohne 了 heißt „diesmal nicht hingegangen“."
+      ],
+      "patterns": [
+        {
+          "form": "去了, 吃了",
+          "de": "ist zu einer bestimmten Zeit geschehen"
+        },
+        {
+          "form": "去过 (qùguo), 吃过 (chīguo)",
+          "de": "schon einmal erlebt"
+        },
+        {
+          "form": "没去过 (méi qùguo)",
+          "de": "noch nie dort gewesen"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "去了",
+            "text": "Ein bestimmtes Mal: gestern.",
+            "sentence": "h2-l27a-s07"
+          },
+          {
+            "label": "去过 (qùguo)",
+            "text": "Irgendwann schon einmal: eine Erfahrung.",
+            "sentence": "h2-l27-s08"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Mittags trifft Haoran Lena an der Uni. Er will wissen, ob sie schon zu Mittag gegessen hat.",
+            "answer": "h1-l39-s01",
+            "wrong": [
+              "h2-l27-s12"
+            ],
+            "why": "Es geht um das Essen heute Mittag: 了. Mit 过 fragt man, ob jemand etwas überhaupt schon einmal gegessen hat."
+          },
+          {
+            "situation": "Lenas Bruder ist zum ersten Mal in China. Xinyi will wissen, ob er Baozi überhaupt kennt.",
+            "answer": "h2-l27-s12",
+            "wrong": [
+              "h1-l39-s01"
+            ],
+            "why": "Ob er es je probiert hat, ist eine Erfahrung: 吃过."
+          },
+          {
+            "situation": "Lena erzählt Xinyi, was ihre Familie gestern gemacht hat.",
+            "answer": "h2-l27a-s07",
+            "wrong": [
+              "h2-l27-s10"
+            ],
+            "why": "Gestern, ein bestimmtes Mal: 去了. 哥哥没去过长城 sagt, dass ihr Bruder noch nie dort war."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
       }
     },
     {

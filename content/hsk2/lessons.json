@@ -1352,7 +1352,8 @@
           "grammar": [
             "h2-g14",
             "h2-g15",
-            "h2-g16"
+            "h2-g16",
+            "h2-g70"
           ],
           "sentences": [
             "h2-l07-s01",
@@ -1408,7 +1409,8 @@
             "h2-l07-v10",
             "h2-l07-v11",
             "h2-l07-v12",
-            "h2-l07-v13"
+            "h2-l07-v13",
+            "h2-l07-v14"
           ],
           "write": [
             "长|chang2",
@@ -1536,6 +1538,9 @@
               ]
             },
             {
+              "grammar": [
+                "h2-g70"
+              ],
               "sentences": [
                 "h2-l07-s29",
                 "h2-l07-s30"
@@ -1550,7 +1555,8 @@
                 "h2-l05-s26"
               ],
               "variants": [
-                "h2-l07-v13"
+                "h2-l07-v13",
+                "h2-l07-v14"
               ]
             }
           ],
@@ -5068,7 +5074,8 @@
           ],
           "grammar": [
             "h2-g53",
-            "h2-g54"
+            "h2-g54",
+            "h2-g71"
           ],
           "sentences": [
             "h2-l23-s01",
@@ -5228,6 +5235,9 @@
               ]
             },
             {
+              "grammar": [
+                "h2-g71"
+              ],
               "sentences": [
                 "h2-l23-s27",
                 "h2-l23-s28"
@@ -5271,7 +5281,8 @@
           ],
           "grammar": [
             "h2-g55",
-            "h2-g56"
+            "h2-g56",
+            "h2-g72"
           ],
           "sentences": [
             "h2-l24-s01",
@@ -5414,6 +5425,9 @@
               ]
             },
             {
+              "grammar": [
+                "h2-g72"
+              ],
               "sentences": [
                 "h2-l24-s22",
                 "h2-l24-s23"
@@ -6210,7 +6224,9 @@
           "scene": "Am letzten Abend essen Lenas Familie und ihre Freunde zusammen und erzählen von den zwei Wochen.",
           "kind": "neu",
           "words": [],
-          "grammar": [],
+          "grammar": [
+            "h2-g73"
+          ],
           "sentences": [
             "h2-l27a-s01",
             "h2-l27a-s02",
@@ -6302,6 +6318,9 @@
           ],
           "parts": [
             {
+              "grammar": [
+                "h2-g73"
+              ],
               "sentences": [
                 "h2-l27a-s01",
                 "h2-l27a-s02",
