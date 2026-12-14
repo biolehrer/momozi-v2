@@ -17,6 +17,7 @@ import { checkLevelIds, LEVEL_ID_FILES } from './content/level-id-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
+import { checkInfer } from './content/infer-rules.ts'
 import { checkUsageAcrossLevels, checkWordUsage } from './content/usage-rules.ts'
 import { checkWordMeanings } from './content/meaning-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
@@ -280,6 +281,27 @@ function courseWords(): Map<string, Word> {
 // scripts/content/parts-rules.ts)
 for (const f of files.filter((f) => /^content\/hsk\d+\/word-parts\.json$/.test(f)))
   section(`Zerlegung ${f.split('/')[1].toUpperCase()}`, () => checkWordParts(f, readJson(f), { words: courseWords(), today }))
+
+// Wörter erschließen: Wörter aus bekannten Zeichen, deren Bedeutung man vor der Karte „Neues Wort“ rät (Typen: InferFile
+// in src/lib/content.ts, Regeln: scripts/content/infer-rules.ts), gegen den Lernpfad, wie die App ihn lädt
+for (const f of files.filter((f) => /^content\/hsk\d+\/erschliessen\.json$/.test(f)))
+  section(`Wörter erschließen ${f.split('/')[1].toUpperCase()}`, () => {
+    const lessons = files.filter((x) => /^content\/hsk\d+\/lessons\.json$/.test(x)).map((x) => readJson<LessonFile>(x))
+    const extra = files.includes(EXTRA) ? (readJson<{ words?: (Word & { k?: string })[] }>(EXTRA).words ?? []) : []
+    const parts = new Set(
+      files
+        .filter((x) => /^content\/hsk\d+\/word-parts\.json$/.test(x))
+        .flatMap((x) => Object.keys(readJson<{ words?: Record<string, unknown> }>(x).words ?? {})),
+    )
+    return checkInfer(f, readJson(f), {
+      words: courseWords(),
+      names: new Set(extra.filter((w) => w.k === 'name').map((w) => wordKey(w))),
+      levelOf: (k) => hsk.get(k)?.level,
+      path: buildPath(lessons),
+      parts,
+      today,
+    })
+  })
 
 // Gebrauch von Wörtern und Wortgruppen mit gleicher deutscher Bedeutung für die Karte „Neues Wort“ (Typen und Anzeige:
 // src/lib/word-usage.ts, Regeln: scripts/content/usage-rules.ts), gegen den Lernpfad, wie die App ihn lädt

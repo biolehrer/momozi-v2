@@ -62,6 +62,16 @@ const NOW = new Date('2026-11-28T10:00:00').getTime()
 const item = (id: string, due: number, box = 1): MemoryItem => ({ id, box, due, seen: 1, wrong: 0, last: due - 1 })
 
 describe('Übungsrunde zusammenstellen', () => {
+  it('Wörter erschließen: fragt vor der Karte eines neuen Worts, nicht bei einem schon gelernten', () => {
+    const c: CourseIndex = { ...course, infer: new Map([['老师|lao3 shi1', { wrong: ['我|wo3', '是|shi4', '学生|xue2 sheng1'] }]]) }
+    const plan = planForLesson(c, 1, [], NOW, audio, 2)
+    const at = plan.findIndex((e) => e.kind === 'infer')
+    expect(plan[at]).toMatchObject({ kind: 'infer', key: '老师|lao3 shi1' })
+    expect(plan[at + 1]).toEqual({ kind: 'word-intro', key: '老师|lao3 shi1' })
+    const learned = planForLesson(c, 1, [item('w:老师|lao3 shi1', NOW + 1e9)], NOW, audio, 2)
+    expect(learned.some((e) => e.kind === 'infer')).toBe(false)
+  })
+
   it('erste Lektion: nur ihre Wörter und Sätze', () => {
     const plan = planForLesson(course, 0, [], NOW, audio, 1)
     const ids = new Set(plan.flatMap(itemsOf))

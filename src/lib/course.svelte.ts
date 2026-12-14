@@ -28,6 +28,8 @@ import {
   type GrammarFile,
   type GrammarPoint,
   type GrammarPracticeFile,
+  type InferEntry,
+  type InferFile,
   type LessonFile,
   type PathNodeEntry,
   type PathStep,
@@ -50,6 +52,7 @@ import { sentenceAudioUrl } from './audio/audio.svelte'
 import { loadWordList } from './data'
 import { bausteinCards, bausteinIndex, type BausteinCard, type BausteinIndex } from './zeichen/bausteine'
 import { completeIndex, type CompleteIndex } from './zeichen/complete'
+import { inferIndex } from './lesson/infer'
 import { recapsOf, unitCounts, type UnitCount } from './recap'
 // Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
 import { app } from './state.svelte'
@@ -107,6 +110,8 @@ export interface Course extends CourseIndex {
   bausteinCards: readonly BausteinCard[]
   /** Aufgaben „Zeichen ergänzen“ je Zeichen (content/hskN/ergaenzen.json, nur geprüfte) */
   complete: CompleteIndex
+  /** Aufgaben „Wörter erschließen“ je Wort (content/hskN/erschliessen.json, nur geprüfte) */
+  infer: ReadonlyMap<string, InferEntry>
 }
 
 let data = $state.raw<Course | null>(null)
@@ -183,9 +188,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const usageFiles: WordUsageFile[] = []
   const bausteinFiles: (BausteinFile | undefined)[] = []
   const completeFiles: (CompleteFile | undefined)[] = []
+  const inferFiles: (InferFile | undefined)[] = []
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp, gp, rc, wu, bs, ce] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp, rc, wu, bs, ce, ie] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -199,8 +205,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<WordUsageFile>(`/content/hsk${level}/word-usage.json`),
         content<BausteinFile>(`/content/hsk${level}/bausteine.json`),
         content<CompleteFile>(`/content/hsk${level}/ergaenzen.json`),
+        content<InferFile>(`/content/hsk${level}/erschliessen.json`),
       ])
       bausteinFiles.push(bs)
+      inferFiles.push(ie)
       completeFiles.push(ce)
       recapFiles.push(rc)
       if (wu && isReviewed(wu.reviewed)) usageFiles.push(wu)
@@ -278,6 +286,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     bausteine: bausteinIndex(bausteinFiles),
     bausteinCards: bausteinCards(bausteinFiles, await content<BausteinInfoFile>('/content/bausteine.json')),
     complete: completeIndex(completeFiles, (f) => isReviewed(f.reviewed)),
+    infer: inferIndex(inferFiles),
     words,
     sentences,
     grammar,

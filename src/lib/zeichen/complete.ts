@@ -162,6 +162,7 @@ export const COMPLETE_PER_TEST_PART = 3
 function keysOf(e: Exercise): string[] {
   switch (e.kind) {
     case 'word-intro':
+    case 'infer':
     case 'word-choice':
     case 'type':
     case 'speak':

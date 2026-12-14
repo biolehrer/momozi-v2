@@ -436,6 +436,16 @@ describe('Ablenker beim Satzbau', () => {
 describe('planLesson', () => {
   const plan = planLesson(LESSON, ctx())
 
+  it('Wörter erschließen: die Frage steht direkt vor der Karte des Worts und kostet keine Richtzeit', () => {
+    const guess: Exercise = { kind: 'infer', key: '学生|xue2 sheng1', options: ['学生|xue2 sheng1'] }
+    const withInfer = planLesson(LESSON, { ...ctx(), infer: (k) => (k === '学生|xue2 sheng1' ? guess : undefined) })
+    const at = withInfer.findIndex((e) => e.kind === 'infer')
+    expect(withInfer[at + 1]).toEqual({ kind: 'word-intro', key: '学生|xue2 sheng1' })
+    expect(withInfer.filter((e) => e.kind === 'infer')).toHaveLength(1)
+    expect(secondsOf([guess])).toBe(0)
+    expect(isIntro(guess)).toBe(true)
+  })
+
   it('Einschub „Unterschied“ je Gruppe einmal, nach den neuen Wörtern und vor der Grammatik, ohne Richtzeit', () => {
     // 他 und 她 gleichen sich (nur zum Testen), 学生 und 老师 auch
     const groups: Record<string, string[]> = { '她|ta1': ['ta'], '学生|xue2 sheng1': ['ta', 'schule'] }

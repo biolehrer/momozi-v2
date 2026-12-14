@@ -20,6 +20,7 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/hsk<N>/recap.json` | Abschluss jeder Einheit: Zeichen der Einheit und „Das kannst du jetzt“ |
 | `content/hsk<N>/bausteine.json` | Bausteine der Zeichen, die eine Einheit schreiben lässt (ab HSK 2) |
 | `content/hsk<N>/ergaenzen.json` | Übung „Zeichen ergänzen“: welcher Baustein wo fehlt und welche Striche er hat (ab HSK 2) |
+| `content/hsk<N>/erschliessen.json` | Übung „Wörter erschließen“: neue Wörter aus bekannten Zeichen und die falschen Bedeutungen zur Wahl (ab HSK 3) |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter) |
 | `content/toene.json` | Bereich „Töne“ unter „Üben“ |
 | `content/pinyin.json` | Bereich „Pinyin“ unter „Üben“ |
@@ -428,6 +429,22 @@ Auf der Karte „Neues Wort“ schreibt sich jedes Zeichen beim Erscheinen selbs
 - Nur Wörter, bei denen die Zerlegung hilft und nicht in die Irre führt. Undurchsichtige Wörter (对不起, 什么, 知道) und Verdopplungen (哥哥, 妈妈) bleiben ohne Eintrag.
 - `npm run check:content` prüft Form und Prüfvermerk (`scripts/content/parts-rules.ts`). Ob eine Bedeutung stimmt, prüft der Mensch.
 
+## erschliessen.json
+
+Ab HSK 3 bestehen viele neue Wörter nur aus Zeichen, die man schon kennt (病 aus 生病 und 人 ergibt 病人). Bevor die Karte „Neues Wort“ so ein Wort vorstellt, fragt die Lektion „Was heißt wohl dieses Wort?“ mit vier Bedeutungen zur Wahl (`src/lib/lesson/infer.ts`, Anzeige `src/components/lesson/InferWord.svelte`). „Tipp“ zeigt, was die Zeichen im Wort bedeuten (`word-parts.json`), die Rückmeldung danach Wort, Bedeutung und Teile. Geraten wird vor dem Lernen: Die Frage zählt nicht als Antwort und nicht zur Richtzeit, ein Fehler kommt nicht wieder. Ist das Wort schon in der Lernkartei (Lektion wiederholt), entfällt sie.
+
+```json
+{ "level": 3, "reviewed": { "by": "Claude", "date": "2026-12-14" },
+  "words": {
+    "病人|bing4 ren2": { "wrong": ["家人|jia1 ren2", "工人|gong1 ren2", "看病|kan4 bing4"] },
+    "可爱|ke3 ai4": { "de": "liebenswert; süß", "wrong": ["可能|ke3 neng2", "爱好|ai4 hao4", "可惜|ke3 xi1"] } } }
+```
+
+- `words`: Wortschlüssel → Aufgabe. Nur neue Wörter der Stufe aus mehreren Zeichen, bei denen jedes Zeichen schon in einem früheren Wort mit seiner Bedeutung vorkam (nicht nur in Namen oder Lautschreibungen wie 沙发) und sich das Wort daraus wirklich erschließen lässt.
+- `wrong`: genau drei andere Wörter (HSK-Listen oder Zusatzwörter ohne Namen), deren erste Bedeutung als falsche Antwort dasteht. Mindestens eins teilt ein Zeichen mit dem Wort, damit man auf die Zeichen schauen muss (病人: 家人, 工人, 看病). Keins mit gleicher Bedeutung, keins, das dieselbe Lektion erst danach vorstellt, keine Bedeutung, die ebenso gut aus den Zeichen folgen könnte.
+- `de` (wahlweise): die Bedeutung als Antwort, wenn nicht die erste der Wortliste die ist, die sich aus den Zeichen ergibt (可爱 „liebenswert; süß“). Nur Bedeutungen aus der Wortliste.
+- `npm run check:content` prüft all das außer der letzten Bedingung von `wrong` (`scripts/content/infer-rules.ts`); ob sich ein Wort erschließen lässt, prüft der Mensch.
+
 ## word-meanings.json
 
 Die HSK-Listen kommen unverändert aus Momozì, und dort heißen manche Wörter einer Gruppe gleich: 对不起 und 不好意思 beide „Entschuldigung!“, 能 und 可以 beide „können; dürfen“. Die App zeigt in Antworten, Paaren und Abfragen die erste Bedeutung; die muss sie unterscheiden. Dafür ersetzt je Stufe eine Datei die Bedeutung dieser Wörter, beim Laden der Listen (`src/lib/data.ts`, `src/lib/word-meanings.ts`), also in der ganzen App gleich.
@@ -648,7 +665,7 @@ Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues genau da
 
 - `id`: einer der Hinweise der App (`MOMO_HINTS`), jeder genau einmal:
   - Lernpfad: `hallo` (allererstes Öffnen; Momo stellt sich vor und schickt Neulinge zum Knoten „Aussprache“), `rolle` (erstes Öffnen des Pfads: wischen, Station antippen, Siegel), `meistern` (sobald sich eine Rolle meistern lässt).
-  - Lektionen und Texte: `grammatik` (erste Grammatikkarte), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte), `pinyin` (erstes fehlendes Pinyin bei „Automatisch“), `pinyinstreng` (dasselbe ab HSK 3), `sprechen` (erste Sprechübung), `tippen` und `tippensatz` (erstes Wort bzw. erster Satz zum Tippen), `ergaenzen` (erstes Zeichen ergänzen, ab HSK 2), `luecke` (erstes Zeichen in die Lücke, ab HSK 3), `pruefung` (Startseite des Abschlusstests).
+  - Lektionen und Texte: `grammatik` (erste Grammatikkarte), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte), `pinyin` (erstes fehlendes Pinyin bei „Automatisch“), `pinyinstreng` (dasselbe ab HSK 3), `sprechen` (erste Sprechübung), `tippen` und `tippensatz` (erstes Wort bzw. erster Satz zum Tippen), `ergaenzen` (erstes Zeichen ergänzen, ab HSK 2), `luecke` (erstes Zeichen in die Lücke, ab HSK 3), `erschliessen` (erstes „Wörter erschließen“, ab HSK 3), `pruefung` (Startseite des Abschlusstests).
   - Üben: `ueben` (erstes Öffnen des Tabs, sobald es etwas zu wiederholen gibt), `schreiben` und `zeichen` (erste Zeichenfläche, erster Zeichen-Knoten), `baustein` (erstes Zeichen mit Baustein, ab HSK 2), `zeichenueben`, `bewerten` und `woerterbuch` (unter „Zeichen üben“), `pinyinpfad` und `toenepfad` (erstes Öffnen der beiden Bereiche).
 - `where`: wo und wann der Hinweis kommt, für die Durchsicht; erscheint nicht in der App.
 - `pose`: Haltung `sitzt`, `erklaert` oder `freut` (Zeichnung: `src/lib/momo/figure.ts`). `wave`: Momo winkt beim Landen. `word` (nur bei `lena`): das Wort, bei dessen Vorstellung Momo kommt.
@@ -677,6 +694,7 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Abschluss der Einheiten | `recap-rules.ts` | `recap.json` |
 | Lernpfad (Bausteine) | `baustein-rules.ts`, `zerlegung.ts` | `bausteine.json` |
 | Zeichen ergänzen | `ergaenzen-rules.ts`, `zerlegung.ts` | `ergaenzen.json` |
+| Wörter erschließen | `infer-rules.ts` | `erschliessen.json` |
 | Töne, Pinyin, Aussprache | `tone-rules.ts`, `pinyin-rules.ts`, `aussprache-rules.ts` | `toene.json`, `pinyin.json`, `aussprache.json` |
 | Momos Hinweise | `momo-rules.ts` | `momo.json` |
 | Lautvorlagen | `speech-rules.ts` | `public/data/speech/silben.json` für die Sprechübung |
@@ -717,7 +735,7 @@ Tests einer Einheit führen nichts Neues ein; ihre Teile haben je etwa 8 Wiederh
 
 Eine Lektion besteht aus Teilen (`parts`), die man einzeln durchläuft; im Pfad zeigt ein Ring um den Knoten, wie viele geschafft sind. Ein Teil ist auf etwa 6 Minuten bei gemütlichem Tempo ausgelegt, eine Lektion ohne `parts` auf etwa 10. Die App erzeugt die Übungen aus den Inhalten des Teils (`src/lib/lesson/plan.ts`, Auswahl in `src/lib/lesson/setup.ts`), schätzt die Dauer je Übungsart (`SECONDS`) und füllt den Übungsblock, bis die Richtzeit erreicht ist:
 
-1. Neue Wörter in Dreiergruppen: vorstellen (Zeichen mit Strichfolge, Pinyin, Aussprache, Bedeutung, Gebrauch), dann abfragen. Namen werden nur vorgestellt. Weitere Bedeutungen (`x`) sind eingeklappt, weil ihre Beispiele oft unbekannte Zeichen enthalten.
+1. Neue Wörter in Dreiergruppen: vorstellen (Zeichen mit Strichfolge, Pinyin, Aussprache, Bedeutung, Gebrauch), dann abfragen. Ab HSK 3 kommt vor der Karte eines Worts aus bekannten Zeichen die Frage „Was heißt wohl …?“ (Abschnitt „erschliessen.json“). Namen werden nur vorgestellt. Weitere Bedeutungen (`x`) sind eingeklappt, weil ihre Beispiele oft unbekannte Zeichen enthalten.
 2. Paare finden mit den neuen Wörtern, danach gegebenenfalls der Einschub „Unterschied“ (Abschnitt „word-usage.json“).
 3. Je Grammatikpunkt des Teils (auch Kultur-Einschübe) die Karte, dann gleich seine Lernsätze aus Bausteinen übersetzen, erst danach der nächste Punkt. Die Karte zeigt einen Lernsatz als Beispiel; die übrigen knobelt man aus der Übersetzung selbst zusammen, ohne sie vorher fertig zu sehen. Gleich gebaut werden höchstens zwei Sätze am Stück (`MAX_PRODUCE_RUN`), die übrigen im Übungsblock.
 4. Übrige Lernsätze: ebenso gleich bauen.
