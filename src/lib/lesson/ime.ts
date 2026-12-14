@@ -155,6 +155,33 @@ export function imeTarget(words: readonly { s: string; n: string }[]): ImeTarget
   return t
 }
 
+/**
+ * Lässt sich das Wort mit der Leiste aus `index` tippen? Als ganzes Wort oder Zeichen für Zeichen: Jede Silbe muss
+ * passen (canType) und jedes Zeichen in einem Wort des Index vorkommen, mit dieser Silbe (Töne egal, wie beim Tippen).
+ * So geht auch 没, das als eigenes Wort in keiner HSK-Liste steht, über 没有.
+ */
+export function typeableWith(index: ImeIndex, w: { s: string; n: string }): boolean {
+  if (!canType(w)) return false
+  const syl = plainSyllables(w.n)
+  return [...w.s].every((c, i) => syl[i] === ERHUA || !!index.chars.get(syl[i])?.has(c))
+}
+
+/**
+ * Welches von mehreren richtigen Zielen (andere Wortstellung, gleichwertiges Wort) gerade getippt wird: das erste, zu dem
+ * das Gewählte passt und dessen nächste Silben mit dem Getippten beginnen; sonst das erste, zu dem das Gewählte passt;
+ * sonst das erste. Danach richtet sich, welches Stück die Leiste sicher zeigt (imeCandidates, `target`).
+ */
+export function pickTarget(targets: readonly ImeTarget[], committed: string, buf: string): ImeTarget {
+  const done = [...committed]
+  const fits = targets.filter((t) => done.length <= t.chars.length && done.every((c, i) => c === t.chars[i]))
+  const typed = segmentPinyin(buf).map((s) => s.syl)
+  const next = fits.find((t) => {
+    const want = t.reads.slice(done.length, done.length + typed.length).map((r) => r.replace(/[1-5]$/, ''))
+    return want.length === typed.length && want.every((r, i) => r === typed[i])
+  })
+  return next ?? fits[0] ?? targets[0]
+}
+
 export interface CandidateOptions {
   /** Was getippt werden soll: Sein nächstes Stück steht immer in der Leiste, solange `committed` dazu passt */
   target?: ImeTarget

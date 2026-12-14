@@ -321,3 +321,37 @@ describe('Abschlusstest HSK 2: Prüfregeln', () => {
     expect(unwritten.some((p) => p.includes('„没“ wird bis zum Abschlusstest nirgends geschrieben'))).toBe(true)
   })
 })
+
+describe('Abschlusstest HSK 3: Satz schreiben', () => {
+  const sentence = (id: string, w = ['我|wo3', '在|zai4', '呢|ne5']) => ({ line: line(id, 'x', w), word: 1 })
+  const file = (edit: (s: { id: string; example: ReturnType<typeof sentence>; items: Record<string, unknown>[]; reviewed: typeof R }) => void = () => {}) => {
+    const s = { id: 'h3-pt-ws1', example: sentence('h3-pt-ws1-0'), items: five((i) => sentence(`h3-pt-ws1-${i}`) as Record<string, unknown>), reviewed: R }
+    edit(s)
+    return { level: 3, writeSentence: [s] }
+  }
+  /** nur die Befunde zu Satz schreiben (die übrigen Teile fehlen hier absichtlich) */
+  const problems = (d: unknown, typeable = (k: string) => k !== '王|wang2') =>
+    checkExamFile(d, 3, { ...ctx, typeable }).problems.filter((p) => p.startsWith('writeSentence'))
+
+  it('ein gültiger Satz besteht, auch mit weiteren Fassungen', () => {
+    expect(problems(file())).toEqual([])
+    expect(problems(file((s) => (s.items[0].alt = [['在|zai4', '我|wo3', '呢|ne5']])))).toEqual([])
+  })
+
+  it('drei bis zwölf Wörter, das Wort im Satz, alles tippbar', () => {
+    expect(problems(file((s) => (s.items[0] = sentence('h3-pt-ws1-1', ['我|wo3', '在|zai4']))))[0]).toContain('3 bis 12 Wörter, nicht 2')
+    expect(problems(file((s) => (s.items[1].word = 3)))[0]).toContain('word muss')
+    expect(problems(file((s) => (s.items[2] = sentence('h3-pt-ws1-3', ['我|wo3', '叫|jiao4', '王|wang2'])))))
+      .toEqual(['writeSentence h3-pt-ws1 items[2]: „王|wang2“ lässt sich mit der Pinyin-Tastatur nicht tippen (nur Zeichen aus den HSK-Listen)'])
+  })
+
+  it('weitere Fassungen: bekannte, gelernte, tippbare Wörter, keine Wiederholung', () => {
+    const alt = (a: unknown) => problems(file((s) => (s.items[0].alt = a)))
+    expect(alt([['我|wo3', '在|zai4', '呢|ne5']])[0]).toContain('wiederholt den Satz')
+    expect(alt([['在|zai4', '我|wo3'], ['在|zai4', '我|wo3']])[0]).toContain('wiederholt den Satz oder eine andere Fassung')
+    expect(alt([['在|zai4', '猫|mao1']])[0]).toContain('eine Liste von Wortschlüsseln')
+    expect(alt([['在|zai4', '没|mei2']])[0]).toContain('„没|mei2“ ist bis zum Abschlusstest nicht gelernt')
+    expect(alt([['在|zai4', '王|wang2']])[0]).toContain('lässt sich mit der Pinyin-Tastatur nicht tippen')
+    expect(alt('我在呢')[0]).toContain('eine Liste von Wortschlüsseln')
+  })
+})

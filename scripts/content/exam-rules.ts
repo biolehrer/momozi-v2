@@ -28,12 +28,13 @@
 //     von Hören 2 ist ein Gespräch vier Zeilen lang (die Stimmen wechseln sich ab), in Lesen 2 steht vor dem Satz mit
 //     Lücke die Zeile, auf die er antwortet (`before`), in Lesen 3 kommen zu jedem Text zwei Fragen (die zweite ohne
 //     eigenen `text`)
-//   - Satz bauen (writeOrder, HSK 3 Schreiben 2): die Kacheln sind Folgen aufeinanderfolgender Wörter des Satzes, alle
-//     zusammen jedes Wort genau einmal, drei bis EXAM_ORDER_TILES; gezeigt nicht schon in der richtigen Folge; `word`
-//     zeigt auf ein Wort des Satzes; weitere richtige Folgen (`alt`) nennen jede Kachel genau einmal
+//   - Satz schreiben (writeSentence, HSK 3 Schreiben 2): der Satz hat drei bis EXAM_SENTENCE_WORDS Wörter, `word` zeigt
+//     auf eines davon; jedes Wort lässt sich mit der Pinyin-Tastatur tippen (`typeable`: ihre Leiste kennt nur Zeichen
+//     aus den HSK-Listen, also keine Namen); weitere richtige Fassungen (`alt`) sind Listen erlaubter, tippbarer
+//     Wortschlüssel ohne Satzzeichen, verschieden vom Satz und voneinander
 import type { Word } from '../../src/lib/types.ts'
 import { VARIANTS } from './zerlegung.ts'
-import { blockSize, EXAM_FORMS, EXAM_ITEMS, examLayout, orderSolution, type ExamForm } from '../../src/lib/exam.ts'
+import { blockSize, EXAM_FORMS, EXAM_ITEMS, examLayout, type ExamForm } from '../../src/lib/exam.ts'
 import { checkReviewed, type Problems } from './rules.ts'
 
 type Obj = Record<string, unknown>
@@ -57,6 +58,8 @@ export interface ExamRulesContext {
   split?: (char: string) => { op: string; parts: string[] } | undefined
   /** Bausteine des Kurses bis zur Stufe (content/hskN/bausteine.json); ohne: Schreiben 1 ohne diesen Abgleich */
   bausteine?: ReadonlySet<string>
+  /** Wort lässt sich mit der Pinyin-Tastatur tippen (Satz schreiben); ohne: keine Prüfung darauf */
+  typeable?: (key: string) => boolean
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
   today: string
@@ -77,8 +80,8 @@ export const EXAM_SET_CHOICES = 6
 /** Zeilen eines Gesprächs in Hören 3 (HSK 3 Hören 2, zweiter Block: EXAM_LONG_DIALOG_LINES) */
 export const EXAM_DIALOG_LINES = 2
 export const EXAM_LONG_DIALOG_LINES = 4
-/** höchstens so viele Kacheln beim Satz bauen */
-export const EXAM_ORDER_TILES = 8
+/** Wörter eines Satzes zum Schreiben (Satz schreiben) */
+export const EXAM_SENTENCE_WORDS = { min: 3, max: 12 } as const
 
 const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['id', 'example', 'items', 'reviewed'],
@@ -92,7 +95,7 @@ const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   readText: ['id', 'example', 'items', 'reviewed'],
   writePart: ['id', 'options', 'example', 'items', 'reviewed'],
   writeChar: ['id', 'example', 'items', 'reviewed'],
-  writeOrder: ['id', 'example', 'items', 'reviewed'],
+  writeSentence: ['id', 'example', 'items', 'reviewed'],
 }
 const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['ask', 'options', 'answer'],
@@ -106,7 +109,7 @@ const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   readText: ['text', 'ask', 'options', 'answer'],
   writePart: ['word', 'char', 'shown', 'place', 'answer'],
   writeChar: ['line', 'gap', 'char'],
-  writeOrder: ['line', 'word', 'tiles', 'alt'],
+  writeSentence: ['line', 'word', 'alt'],
 }
 
 const PLACES = ['left', 'right', 'top', 'bottom']
@@ -283,24 +286,27 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         else if (!ctx.written(ch)) problems.push(`${where}: „${ch}“ wird bis zum Abschlusstest nirgends geschrieben (write der Lektionen)`)
         return undefined
       }
-      case 'writeOrder': {
+      case 'writeSentence': {
         const l = line(it.line, `${where} line`, false)
-        const n = l && Array.isArray(l.words) ? l.words.length : 0
+        const words = l && Array.isArray(l.words) ? (l.words as unknown[]).filter((k): k is string => typeof k === 'string') : []
+        const n = words.length
+        if (n < EXAM_SENTENCE_WORDS.min || n > EXAM_SENTENCE_WORDS.max)
+          problems.push(`${where}: ${EXAM_SENTENCE_WORDS.min} bis ${EXAM_SENTENCE_WORDS.max} Wörter, nicht ${n}`)
         if (!Number.isInteger(it.word) || (it.word as number) < 0 || (it.word as number) >= n) problems.push(`${where}: word muss eine Stelle in words sein (ab 0)`)
-        const tiles = Array.isArray(it.tiles) ? it.tiles : []
-        const ok = tiles.every((t) => Array.isArray(t) && t.length > 0 && t.every((k, j) => Number.isInteger(k) && (j === 0 || k === t[j - 1] + 1)))
-        if (!ok) return void problems.push(`${where}: tiles ist eine Liste von Kacheln, jede eine Folge aufeinanderfolgender Stellen in words`)
-        const all = (tiles as number[][]).flat().sort((a, b) => a - b)
-        if (all.length !== n || all.some((k, j) => k !== j)) problems.push(`${where}: Die Kacheln enthalten zusammen jedes Wort des Satzes genau einmal`)
-        if (tiles.length < 3 || tiles.length > EXAM_ORDER_TILES) problems.push(`${where}: 3 bis ${EXAM_ORDER_TILES} Kacheln, nicht ${tiles.length}`)
-        const sol = orderSolution({ tiles: tiles as number[][] })
-        if (sol.every((k, j) => k === j)) problems.push(`${where}: Die Kacheln stehen schon in der richtigen Folge`)
+        const untypeable = (ks: readonly string[]) => (ctx.typeable ? ks.filter((k) => !ctx.typeable!(k)) : [])
+        for (const k of untypeable(words)) problems.push(`${where}: „${k}“ lässt sich mit der Pinyin-Tastatur nicht tippen (nur Zeichen aus den HSK-Listen)`)
         const alts = it.alt === undefined ? [] : Array.isArray(it.alt) ? it.alt : [null]
-        for (const a of alts) {
-          const perm = Array.isArray(a) && a.length === tiles.length && [...a].sort((x, y) => x - y).every((k, j) => k === j)
-          if (!perm) problems.push(`${where}: alt nennt je weitere Folge jede Kachel genau einmal (Stellen in tiles)`)
-          else if (a.every((k: number, j: number) => k === sol[j])) problems.push(`${where}: alt wiederholt die Folge des Satzes`)
-        }
+        const seen = new Set([words.join(' ')])
+        alts.forEach((a, j) => {
+          const at = `${where} alt ${j + 1}`
+          if (!Array.isArray(a) || !a.length || !a.every((k) => typeof k === 'string' && ctx.words.has(k)))
+            return void problems.push(`${at}: eine Liste von Wortschlüsseln (ohne Satzzeichen)`)
+          const ks = a as string[]
+          for (const k of ks.filter((k) => !ctx.allowed(k))) problems.push(`${at}: „${k}“ ist bis zum Abschlusstest nicht gelernt`)
+          for (const k of untypeable(ks)) problems.push(`${at}: „${k}“ lässt sich mit der Pinyin-Tastatur nicht tippen`)
+          if (seen.has(ks.join(' '))) problems.push(`${at}: wiederholt den Satz oder eine andere Fassung`)
+          seen.add(ks.join(' '))
+        })
         return undefined
       }
       case 'readMatch':

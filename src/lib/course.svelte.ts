@@ -234,7 +234,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
           readText: reviewedSets(ex.readText),
           writePart: reviewedSets(ex.writePart),
           writeChar: reviewedSets(ex.writeChar),
-          writeOrder: reviewedSets(ex.writeOrder),
+          writeSentence: reviewedSets(ex.writeSentence),
         })
     }),
   )

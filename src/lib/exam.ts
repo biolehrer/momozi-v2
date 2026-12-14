@@ -12,8 +12,10 @@
 //   - HSK 3: 70 Aufgaben, Hören (30, etwa 23 Minuten), Lesen (30 in 30 Minuten) und Schreiben (10 in 20 Minuten). Hier
 //     unterscheiden sich die zwei Blöcke eines Teils: Im zweiten sind die Gespräche länger (Hören 2), die Lücke steht in
 //     einem kurzen Wechsel (Lesen 2) und zu einem längeren Text gibt es zwei Fragen (Lesen 3, vier statt sechs Aufgaben).
-//     Solche Sätze tragen die Nummer ihres Blocks (`block`). Schreiben 2 (in der Prüfung ein eigener Satz zu einem Bild
-//     mit einem vorgegebenen Wort) baut hier vorerst einen Satz aus Kacheln, in dem das Wort vorkommt (writeOrder).
+//     Solche Sätze tragen die Nummer ihres Blocks (`block`). Schreiben 2 ist in der Prüfung ein eigener Satz zu einem Bild
+//     mit einem vorgegebenen Wort. Hier tippt man mit der Pinyin-Tastatur aus „Zeichen tippen“ (lesson/ime.ts) einen
+//     Satz zu einer deutschen Vorgabe, in dem das Wort vorkommt (writeSentence): Ein Bild ließe zu viele richtige Sätze
+//     zu, um sie ohne Lehrkraft zu werten. Richtig ist der Satz oder eine der weiteren Fassungen, die der Satz nennt.
 // Pinyin steht in HSK 1 und 2 über allen Zeichen, ab HSK 3 nur über der Lücke in Schreiben 1. Wo die Prüfung Fotos zeigt, wählt man hier Wörter in Zeichen.
 //
 // Ablauf wie in der Prüfung: Im Hören läuft jede Aufgabe von selbst (zweimal vorgespielt, dann kurz Zeit zum Antworten,
@@ -30,7 +32,7 @@
 // keine Hinweise und gibt einen Strich erst nach drei Fehlversuchen vor; ist das nötig, ist die Aufgabe falsch
 // (writtenRight). Hanzi Writer verlangt die richtige Strichfolge, die Prüfung auf Papier nicht.
 // Reine Rechenlogik ohne Svelte-Zustand.
-import type { ExamFile, ExamReadText, ExamSet, TextLine } from './content.ts'
+import type { ExamFile, ExamReadText, ExamSet, ExamWriteSentence, TextLine } from './content.ts'
 import type { Rng } from './rng.ts'
 
 export type ExamForm =
@@ -45,7 +47,7 @@ export type ExamForm =
   | 'readText'
   | 'writePart'
   | 'writeChar'
-  | 'writeOrder'
+  | 'writeSentence'
 export type ExamSection = 'hoeren' | 'lesen' | 'schreiben'
 
 /** alle Formen, in der Reihenfolge der Felder von exam.json */
@@ -61,7 +63,7 @@ export const EXAM_FORMS: readonly ExamForm[] = [
   'readText',
   'writePart',
   'writeChar',
-  'writeOrder',
+  'writeSentence',
 ]
 
 export interface ExamPart {
@@ -275,11 +277,11 @@ export const EXAM_LAYOUTS: Readonly<Record<number, ExamLayout>> = {
         blocks: 1,
       },
       {
-        form: 'writeOrder',
+        form: 'writeSentence',
         section: 'schreiben',
         number: 2,
-        name: 'Satz bauen',
-        info: 'Bau aus den Kacheln einen Satz, in dem das hervorgehobene Wort vorkommt. In der Prüfung schreibst du hier einen eigenen Satz zu einem Bild.',
+        name: 'Satz schreiben',
+        info: 'Schreib den deutschen Satz auf Chinesisch, mit dem vorgegebenen Wort darin. Du tippst Pinyin ohne Töne und wählst die Zeichen aus der Leiste. In der Prüfung schreibst du hier einen eigenen Satz zu einem Bild.',
         choices: 0,
         blocks: 1,
       },
@@ -320,7 +322,7 @@ export const OFFICIAL_PINYIN_MAX_LEVEL = 2
 
 export const LETTERS = 'ABCDEF'
 
-/** Antworten in Schreiben 2: ohne Hilfe geschrieben oder nicht (statt einer Wahl) */
+/** Antworten beim Zeichen schreiben (ohne Hilfe geschrieben oder nicht) und Satz schreiben (richtig oder nicht) statt einer Wahl */
 export const WRITE_WRONG = 0
 export const WRITE_RIGHT = 1
 
@@ -451,7 +453,7 @@ export function setById<F extends ExamForm>(file: ExamFile, form: F, id: string 
 /** Wahlmöglichkeit: eine Zeile, ein Wortschlüssel (Lücken) oder ein Baustein (HSK 2 Schreiben 1) */
 export type ExamChoice = TextLine | string | { part: string }
 
-/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …; Zeichen schreiben und Satz bauen haben keine */
+/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …; Zeichen schreiben und Satz schreiben haben keine */
 export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoice[] {
   const id = sets[t.slot]
   switch (t.form) {
@@ -476,51 +478,29 @@ export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoi
     case 'writePart':
       return (setById(file, 'writePart', id)?.options ?? []).map((part) => ({ part }))
     case 'writeChar':
-    case 'writeOrder':
+    case 'writeSentence':
       return []
   }
 }
 
-/** Zahl der möglichen Antworten einer Aufgabe (Zeichen schreiben: richtig oder falsch; Satz bauen: jede Folge der Kacheln) */
+/** Zahl der möglichen Antworten einer Aufgabe (Zeichen und Satz schreiben: richtig oder falsch) */
 export function answerCount(file: ExamFile, sets: ExamSets, t: ExamTask): number {
-  if (t.form === 'writeChar') return setById(file, 'writeChar', sets[t.slot])?.items[t.item] ? 2 : 0
-  if (t.form === 'writeOrder') {
-    const n = setById(file, 'writeOrder', sets[t.slot])?.items[t.item]?.tiles.length ?? 0
-    return n ? (n + 1) ** n : 0
-  }
+  if (t.form === 'writeChar' || t.form === 'writeSentence') return setById(file, t.form, sets[t.slot])?.items[t.item] ? 2 : 0
   return choicesOf(file, sets, t).length
 }
 
-/**
- * Satz bauen: Die gelegten Kacheln (Stellen in `tiles`, in der gelegten Reihenfolge, auch nur ein Teil) als eine Zahl,
- * damit sie wie eine Wahl gespeichert werden: Ziffern zur Basis n + 1, jede Stelle um eins erhöht (0 heißt „hier
- * endet die Folge“). Nichts gelegt ist 0.
- */
-export function encodeOrder(seq: readonly number[], n: number): number {
-  return seq.reduceRight((v, k) => v * (n + 1) + (k + 1), 0)
+/** Satz schreiben: die richtigen Fassungen, je als Wortschlüssel (der Satz ohne Satzzeichen, dann die aus `alt`) */
+export function sentenceForms(it: ExamWriteSentence): string[][] {
+  return [it.line.words, ...(it.alt ?? [])]
 }
 
-/** gelegte Kacheln aus der gespeicherten Zahl (encodeOrder) */
-export function decodeOrder(v: number, n: number): number[] {
-  const out: number[] = []
-  while (v > 0 && out.length < n) {
-    out.push((v % (n + 1)) - 1)
-    v = Math.floor(v / (n + 1))
-  }
-  return out
-}
+/** nur die Zeichen (ohne Satzzeichen und Leerzeichen) */
+const hanziOf = (s: string) => s.replace(/[^\p{Script=Han}]/gu, '')
 
-/** Satz bauen: Ist die gelegte Folge der Satz (alle Kacheln, Wörter in Satzreihenfolge) oder eine der weiteren Folgen? */
-export function orderRight(it: { tiles: readonly (readonly number[])[]; alt?: readonly (readonly number[])[] }, seq: readonly number[]): boolean {
-  if (seq.length !== it.tiles.length) return false
-  const words = seq.flatMap((k) => it.tiles[k] ?? [-1])
-  if (words.every((w, i) => w === i)) return true
-  return (it.alt ?? []).some((a) => a.length === seq.length && a.every((k, i) => k === seq[i]))
-}
-
-/** Satz bauen: die Folge der Kacheln, die den Satz ergibt */
-export function orderSolution(it: { tiles: readonly (readonly number[])[] }): number[] {
-  return it.tiles.map((t, k) => [t[0], k] as const).sort((a, b) => a[0] - b[0]).map(([, k]) => k)
+/** Satz schreiben: Ist der getippte Text der Satz oder eine seiner weiteren Fassungen? Satzzeichen zählen nicht */
+export function typedRight(it: ExamWriteSentence, typed: string): boolean {
+  const t = hanziOf(typed)
+  return !!t && sentenceForms(it).some((ws) => hanziOf(ws.map((k) => k.split('|')[0]).join('')) === t)
 }
 
 /** Zeichen, das in Schreiben 2 zu schreiben ist: das `char`-te Zeichen (ab 0) des Lückenworts */
@@ -557,11 +537,8 @@ export function solutionOf(file: ExamFile, sets: ExamSets, t: ExamTask): number 
     case 'writePart':
       return setById(file, 'writePart', id)?.items[t.item]?.answer ?? -1
     case 'writeChar':
-      return setById(file, 'writeChar', id)?.items[t.item] ? WRITE_RIGHT : -1
-    case 'writeOrder': {
-      const it = setById(file, 'writeOrder', id)?.items[t.item]
-      return it ? encodeOrder(orderSolution(it), it.tiles.length) : -1
-    }
+    case 'writeSentence':
+      return setById(file, t.form, id)?.items[t.item] ? WRITE_RIGHT : -1
   }
 }
 
@@ -571,14 +548,9 @@ export function textOf(items: readonly ExamReadText[], i: number): TextLine[] {
   return []
 }
 
-/** Ist `answer` bei Aufgabe `t` richtig? Beim Satz bauen zählt auch eine weitere richtige Folge (alt) */
+/** Ist `answer` bei Aufgabe `t` richtig? */
 export function isRight(file: ExamFile, sets: ExamSets, t: ExamTask, answer: number | null | undefined): boolean {
-  if (answer == null) return false
-  if (t.form === 'writeOrder') {
-    const it = setById(file, 'writeOrder', sets[t.slot])?.items[t.item]
-    return !!it && orderRight(it, decodeOrder(answer, it.tiles.length))
-  }
-  return answer === solutionOf(file, sets, t)
+  return answer != null && answer === solutionOf(file, sets, t)
 }
 
 /** Wahl beim Beispiel eines Blocks (für die Anzeige „Beispiel: F“ und um die Wahl dort zu kennzeichnen); -1 ohne Wahl */
@@ -590,7 +562,7 @@ export function exampleSolution(file: ExamFile, sets: ExamSets, form: ExamForm, 
       return set ? set.options.indexOf(set.example.line.words[set.example.gap]) : -1
     }
     case 'writeChar':
-    case 'writeOrder':
+    case 'writeSentence':
       return -1
     default: {
       const set = setById(file, form, id) as { example: { answer: number } } | undefined
@@ -606,8 +578,10 @@ export interface ExamState {
   /** Beginn des Versuchs */
   started: number
   sets: ExamSets
-  /** gewählte Antwort je Aufgabe (Stelle in choicesOf, Schreiben 2: WRITE_RIGHT/WRITE_WRONG), null: offen; Stellen wie in examTasks() */
+  /** gewählte Antwort je Aufgabe (Stelle in choicesOf, Zeichen und Satz schreiben: WRITE_RIGHT/WRITE_WRONG), null: offen; Stellen wie in examTasks() */
   answers: (number | null)[]
+  /** Satz schreiben: der getippte Satz je Aufgabe (Stelle wie in answers), zum Weitertippen und für die Auswertung */
+  typed?: Record<number, string>
   /**
    * Aufgabe, bis zu der man gekommen ist. Im Hören ist es die laufende Aufgabe (sie beginnt beim Weitermachen von
    * vorn); ab der ersten Aufgabe danach läuft die Uhr.
@@ -732,6 +706,9 @@ export function resumeExam(raw: unknown, lesson: string, file: ExamFile, layout:
     return a === null || (Number.isInteger(a) && a >= 0 && a < answerCount(file, sets as ExamSets, t))
   })
   if (!valid) return null
+  const typed = s.typed
+  if (typed !== undefined && (!typed || typeof typed !== 'object' || Object.entries(typed).some(([k, v]) => tasks[Number(k)]?.form !== 'writeSentence' || typeof v !== 'string')))
+    return null
   return {
     lesson,
     started: s.started,
@@ -741,5 +718,6 @@ export function resumeExam(raw: unknown, lesson: string, file: ExamFile, layout:
     pinyin: s.pinyin,
     readLeft: s.readLeft,
     begun: (s.begun as boolean | undefined) ?? false,
+    ...(typed ? { typed: typed as Record<number, string> } : {}),
   }
 }

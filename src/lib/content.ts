@@ -477,15 +477,14 @@ export interface ExamWriteChar {
 }
 
 /**
- * HSK 3 Schreiben 2 (vorerst): aus Kacheln einen Satz bauen. `tiles`: die Kacheln in der gezeigten Reihenfolge, jede
- * eine Folge aufeinanderfolgender Stellen in `line.words`; zusammen alle Wörter genau einmal. Richtig ist die Folge, die
- * den Satz ergibt, oder eine aus `alt` (Stellen in `tiles`). `word`: Stelle des vorgegebenen Worts in `line.words`
+ * HSK 3 Schreiben 2: einen Satz zur deutschen Vorgabe (`line.de`) mit der Pinyin-Tastatur tippen, in dem das vorgegebene
+ * Wort vorkommt (`word`: seine Stelle in `line.words`). Richtig ist der Satz oder eine weitere Fassung aus `alt` (andere
+ * Wortstellung oder gleichwertige Wörter, je als Wortschlüssel ohne Satzzeichen)
  */
-export interface ExamWriteOrder {
+export interface ExamWriteSentence {
   line: TextLine
   word: number
-  tiles: number[][]
-  alt?: number[][]
+  alt?: string[][]
 }
 
 /** ein Satz einer Aufgabenform: ein Beispiel (vorgelöst wie auf dem Prüfungsbogen) und fünf Aufgaben */
@@ -518,8 +517,8 @@ export interface ExamFile {
   writePart?: (ExamSet<ExamWritePart> & { options: string[] })[]
   /** ab HSK 2: Zeichen schreiben */
   writeChar?: ExamSet<ExamWriteChar>[]
-  /** ab HSK 3: Satz aus Kacheln bauen */
-  writeOrder?: ExamSet<ExamWriteOrder>[]
+  /** ab HSK 3: Satz tippen */
+  writeSentence?: ExamSet<ExamWriteSentence>[]
 }
 
 /**
