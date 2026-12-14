@@ -4,8 +4,10 @@
   // nach Pinyin-Stufe; darunter die Übersetzung. Man schreibt das Zeichen auf der Zeichenfläche aus dem Gedächtnis (wie
   // die Abfrage „Schreiben“, components/zeichen/WriteQuiz.svelte): „Tipp“ zeigt den nächsten Strich, „Lösung zeigen“ führt
   // das Zeichen vor, dann wird es nachgezeichnet. Fertig geschrieben steht das Zeichen im Satz, und die Lektion zeigt die
-  // Rückmeldung: richtig mit höchstens einem Fehler oder Tipp und ohne Lösung (gapWrittenRight). Kürzel wie dort: T für
-  // Tipp, Enter oder Leertaste für die Lösung.
+  // Rückmeldung: richtig mit höchstens einem Fehler oder Tipp und ohne Lösung (gapWrittenRight). Kürzel: T für Tipp, L
+  // für die Lösung. Enter und Leertaste tun hier nichts: In den Lektionen heißen sie sonst „Weiter“ oder „Prüfen“, und
+  // wer sie aus Gewohnheit drückt, soll nicht die Aufgabe verlieren (unter „Zeichen üben“ zeigt Enter die Lösung, dort
+  // gibt es kein „Weiter“ mitten im Schreiben).
   import { onDestroy } from 'svelte'
   import Icon from '../Icon.svelte'
   import SentenceText from '../SentenceText.svelte'
@@ -63,7 +65,8 @@
     if (finished || noData) return
     const k = shortcut(e)
     if (!k) return
-    if (isPrimary(k) && !revealed) {
+    if (isPrimary(k)) consume(e)
+    else if (k === 'l' && !revealed) {
       consume(e)
       showSolution()
     } else if (k === 't' && !revealed) {
@@ -108,7 +111,7 @@
       <button class="btn tip" onclick={() => pad?.hint()} aria-label="Tipp: nächsten Strich zeigen" title="Nächsten Strich zeigen (T)">
         <Icon name="bulb" size={22} /> Tipp <kbd class="key">T</kbd>
       </button>
-      <button class="btn" onclick={showSolution}>Lösung zeigen <kbd class="key">↵</kbd></button>
+      <button class="btn" onclick={showSolution}>Lösung zeigen <kbd class="key">L</kbd></button>
     {/if}
   </div>
 </div>

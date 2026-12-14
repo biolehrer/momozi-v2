@@ -9,7 +9,7 @@
   // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tones/tone-colors.ts), das Pinyin bleibt grau; auch
   // eine bewertete Lücke behält sie und zeigt die Bewertung als Marker mit Unterstrich. Aufgedecktes Pinyin steht in der
   // Akzentfarbe. Hat kein Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild
-  // über dem Zeichen, damit der Satz nicht springt.
+  // über dem Zeichen, damit der Satz nicht springt (row hält die Zeile trotzdem frei).
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
   // hole: in diesem Wort fehlt ein Zeichen (das `char`-te, ab 0; Abschlusstest, Zeichen schreiben): leeres Kästchen,
   // sein Pinyin steht immer darüber, denn es ist der einzige Hinweis.
@@ -46,6 +46,7 @@
     revealed = [],
     hole,
     flow = false,
+    row = false,
     hi = false,
     ontap,
   }: {
@@ -62,6 +63,8 @@
     hole?: { word: number; char: number }
     /** im Fließtext eines Absatzes: ohne eigenen Kasten, die Wortgruppen fließen im Absatz weiter (views/Story.svelte) */
     flow?: boolean
+    /** Pinyin-Zeile auch ohne Pinyin in diesem Satz freihalten (Fließtext: alle Zeilen gleich hoch) */
+    row?: boolean
     /** der ganze Satz markiert (im Fließtext: „Wo steht das?“ oder beim Nachlesen aufgeklappt) */
     hi?: boolean
     ontap?: (index: number, key: string) => void
@@ -74,7 +77,7 @@
   /** Schlüssel des Wortes an Stelle `index` (die gefüllte Lücke zeigt das gewählte Wort) */
   const keyAt = (index: number, key: string) => (index === gap && fill ? fill : key)
   /** Pinyin-Zeile: sobald über einem Wort Pinyin steht (sonst entfällt sie) */
-  const rows = $derived(!!hole || reveal || parts.some((p) => p.kind === 'word' && showsPinyin(pinyin, keyAt(p.index, p.key))))
+  const rows = $derived(row || !!hole || reveal || parts.some((p) => p.kind === 'word' && showsPinyin(pinyin, keyAt(p.index, p.key))))
   const peek = new Peek()
   onDestroy(() => peek.clear())
 
@@ -294,12 +297,17 @@
     background: var(--bad-soft);
     border-color: var(--bad);
   }
+  /* Tastatur-Auswahl nur als dünner Rahmen, Mauszeiger nur als feine Linie: Eine Fläche steht allein für Markiertes
+     und das gesprochene Wort, damit ein Stil nur eine Bedeutung hat */
+  button.word:focus {
+    outline: none;
+  }
   button.word:focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 1.5px solid var(--accent);
   }
   @media (hover: hover) and (pointer: fine) {
     button.word:hover {
-      background: var(--surface-2);
+      box-shadow: inset 0 -2px 0 var(--line);
     }
   }
 </style>

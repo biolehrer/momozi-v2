@@ -3,7 +3,8 @@
   // steht das Wort groß da, mit der Frage, was es wohl heißt, und vier Bedeutungen zur Wahl. „Tipp“ (Taste T) zeigt unter
   // jedem Teil klein, was er hier bedeutet, wie später auf der Karte „Neues Wort“ (content/hskN/word-parts.json); nach
   // der Antwort steht das immer da. Antippen prüft sofort, Tasten 1–4 wählen. Pinyin wie bei „Was bedeutet das?“
-  // (WordChoice.svelte) nach der Pinyin-Stufe, nach der Antwort immer.
+  // (WordChoice.svelte) nach der Pinyin-Stufe, nach der Antwort immer. Eine falsche Wahl ist kein Fehler (geraten wird vor
+  // dem Lernen): Sie bleibt nur markiert, ohne Rot, Kreuz und Fehlerklang; die Rückmeldung ist ruhig (Lesson.svelte).
   import Hanzi from '../Hanzi.svelte'
   import Icon from '../Icon.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -41,7 +42,7 @@
   function choose(k: string) {
     if (chosen) return
     chosen = k
-    answerCue(k === ex.key)
+    if (k === ex.key) answerCue(true)
     onresult?.(k === ex.key, k)
   }
 
@@ -82,7 +83,7 @@
         <button
           class="option"
           class:good={solved && k === ex.key}
-          class:bad={solved && chosen === k && k !== ex.key}
+          class:guessed={solved && chosen === k && k !== ex.key}
           class:dim={solved && k !== ex.key && chosen !== k}
           class:picked={solved && chosen === k}
           disabled={solved}
@@ -90,7 +91,7 @@
         >
           <kbd class="key">{i + 1}</kbd>
           <span>{inferOption(k, ex, data.words.get(k), entry)}</span>
-          <OptionMark mark={!solved ? null : k === ex.key ? 'good' : chosen === k ? 'bad' : null} />
+          <OptionMark mark={solved && k === ex.key ? 'good' : null} />
         </button>
       {/each}
     </div>
@@ -129,6 +130,10 @@
   }
   .tip-btn {
     color: var(--muted);
+  }
+  /* falsch geraten: nur markiert, neutral (die Akzentfarbe der Einheit kann rot sein) */
+  .option.guessed {
+    border-color: var(--muted);
   }
   @keyframes fade-in {
     from {

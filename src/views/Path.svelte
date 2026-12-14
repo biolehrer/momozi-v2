@@ -85,6 +85,7 @@
   import { examFacts } from '../lib/exam'
   import { canMaster } from '../lib/path/mastery'
   import { isIconName, type IconName } from '../lib/icons'
+  import { storyKind } from '../lib/story'
   import { beginnerPhase, currentLevel, frontIndex, levelSummaries, momoIndex, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
   import { placementMinutes, skippedRange, skippedUnits, skippedWords, tasksPerUnit, unitLabel, unitStart } from '../lib/path/placement'
   import { unitOverview } from '../lib/syllabus'
@@ -755,6 +756,10 @@
   /** Wörter eines Zeichen-Knotens zum Anzeigen */
   const zeichenWords = (z: PathNodeEntry) => (z.write ?? []).flatMap((k) => data.words.get(k) ?? [])
 
+  /** Symbol einer Station; Alltagstexte haben ein eigenes (storyKind) */
+  const stepIcon = (s: PathStep): IconName =>
+    s.kind === 'geschichte' ? storyKind(data.texts.get(s.id)?.form).icon : KIND_ICONS[s.kind as keyof typeof KIND_ICONS]
+
   /** Beschriftung unter einer Station: kurz */
   function shortTitle(s: PathStep): string {
     if (s.kind === 'wiederholung') return 'Test'
@@ -779,6 +784,8 @@
         return 'Pinyin und Töne · freiwillig'
       case 'podcast':
         return s.unvoiced ? 'Podcast · zum Lesen' : 'Podcast'
+      case 'geschichte':
+        return storyKind(data.texts.get(s.id)?.form).name
       default:
         return KIND_NAMES[s.kind]
     }
@@ -1209,7 +1216,7 @@
                 {/if}
                 <span class="dot"
                   >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else if s.kind === 'aussprache'}<span class="glyph latin">ā</span
-                    >{:else}<Icon name={KIND_ICONS[s.kind]} size={big ? 26 : 22} />{/if}</span
+                    >{:else}<Icon name={stepIcon(s)} size={big ? 26 : 22} />{/if}</span
                 >
                 {#if st === 'done' && hasStamp(s.kind)}
                   {@const pose = stampPose(s.id)}
@@ -1294,7 +1301,7 @@
         <div class="c-main">
         <p class="kind" class:locked={st === 'locked'}>
           {#if s.kind === 'zeichen'}<span class="kind-glyph" lang="zh-Hans">字</span>{:else if s.kind !== 'aussprache'}<Icon
-              name={KIND_ICONS[s.kind]}
+              name={stepIcon(s)}
               size={16}
             />{/if}<span class="ellipsis">{kicker(s)}{st === 'done' ? ' · geschafft' : ''}</span>
         </p>

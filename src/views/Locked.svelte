@@ -18,6 +18,8 @@
     gespraech: ['Dieses Gespräch', 'es'],
     podcast: ['Dieser Podcast', 'er'],
     zeichen: ['Dieser Schritt', 'er'],
+    nachricht: ['Diese Nachricht', 'sie'],
+    aushang: ['Dieser Aushang', 'er'],
   }
   const step = $derived(target.kind === 'step' ? course.data?.steps.find((s) => s.id === target.id) : undefined)
   const name = $derived(
@@ -25,7 +27,7 @@
       ? ['Die Meisterprüfung dieser Rolle', 'sie']
       : target.kind === 'unit'
         ? ['Das Training dieser Einheit', 'es']
-        : (NAMES[step?.kind ?? 'neu'] ?? ['Dieser Schritt', 'er']),
+        : (NAMES[(step?.kind === 'geschichte' && course.data?.texts.get(step.id)?.form) || (step?.kind ?? 'neu')] ?? ['Dieser Schritt', 'er']),
   )
   const what = $derived(name[0])
   const when = $derived(

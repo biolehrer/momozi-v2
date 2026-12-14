@@ -288,10 +288,10 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/erschliessen\.json$/.test
   section(`Wörter erschließen ${f.split('/')[1].toUpperCase()}`, () => {
     const lessons = files.filter((x) => /^content\/hsk\d+\/lessons\.json$/.test(x)).map((x) => readJson<LessonFile>(x))
     const extra = files.includes(EXTRA) ? (readJson<{ words?: (Word & { k?: string })[] }>(EXTRA).words ?? []) : []
-    const parts = new Set(
+    const parts = new Map(
       files
         .filter((x) => /^content\/hsk\d+\/word-parts\.json$/.test(x))
-        .flatMap((x) => Object.keys(readJson<{ words?: Record<string, unknown> }>(x).words ?? {})),
+        .flatMap((x) => Object.entries(readJson<{ words?: Record<string, [string, string][]> }>(x).words ?? {})),
     )
     return checkInfer(f, readJson(f), {
       words: courseWords(),

@@ -85,9 +85,18 @@
     align-items: center;
     gap: 8px;
   }
+  /* Platz für Häkchen oder Kreuz von Anfang an frei: Nach der Antwort bricht der Satz nicht neu um */
   .fit-row .option {
     flex: 1;
     min-width: 0;
+    position: relative;
+    padding-right: 40px;
+  }
+  .fit-row .option :global(.opt-mark) {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    translate: 0 -50%;
   }
   .fit-zh {
     flex: 1;

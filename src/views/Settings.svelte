@@ -67,17 +67,19 @@
       ? ` Ab HSK ${STRICT_LEVEL} greift es strenger, wie in der Prüfung: kein Pinyin über Wörtern aus HSK 1 und 2, über neuen nur, bis du sie in einer späteren Runde einmal richtig hattest. Das gilt dort auch für Grammatik-Erklärungen.`
       : '',
   )
-  const pinyinModes: { id: PinyinMode; label: string; about: string }[] = $derived([
+  /** je Stufe ein kurzer Satz; die Regeln von „Automatisch“ stehen hinter „Mehr“, damit die Erklärung kurz bleibt */
+  const pinyinModes: { id: PinyinMode; label: string; about: string; more?: string }[] = $derived([
     { id: 'immer', label: 'Immer', about: 'Über jedem Wort in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
     {
       id: 'automatisch',
       label: 'Automatisch',
-      about:
-        'Über Wörtern, die du sicher kannst, steht in Übungen, Geschichten und Gesprächen kein Pinyin mehr. Sicher ist ein Wort, wenn es in mindestens drei Runden richtig war, zuletzt ohne Fehler. Nach einem Fehler ist das Pinyin sofort wieder da. In den ersten drei Lektionen und in Grammatik-Erklärungen steht es überall.' + strictAbout,
+      about: 'Pinyin verschwindet über Wörtern, die du sicher kannst.',
+      more:
+        'Sicher ist ein Wort, wenn es in mindestens drei Runden richtig war, zuletzt ohne Fehler. Nach einem Fehler ist das Pinyin sofort wieder da. In den ersten drei Lektionen und in Grammatik-Erklärungen steht es überall.' + strictAbout,
     },
     { id: 'aus', label: 'Aus', about: 'Kein Pinyin in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
   ])
-  const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
+  const pinyinShown = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin))
 
   /** Tastatur beim Zeichen tippen */
   const keyboards: { id: KeyboardLayout; label: string }[] = [
@@ -173,7 +175,13 @@
           <button aria-pressed={app.settings.pinyin === m.id} onclick={() => setPinyinMode(m.id)}>{m.label}</button>
         {/each}
       </div>
-      <span class="muted small">{pinyinAbout}</span>
+      <span class="muted small">{pinyinShown?.about}</span>
+      {#if pinyinShown?.more}
+        <details class="more-about muted small">
+          <summary>Mehr</summary>
+          {pinyinShown.more}
+        </details>
+      {/if}
       {#if app.settings.pinyin === 'automatisch'}<span class="small status">{currentAutoStatus()}</span>{/if}
     </div>
     <label class="list-item">
@@ -468,6 +476,11 @@
   }
   .list-item.stacked:active {
     background: transparent;
+  }
+  .more-about summary {
+    cursor: pointer;
+    font-weight: 650;
+    width: fit-content;
   }
   /* Stand von „Automatisch“: wie es gerade bei dir aussieht, abgesetzt von der Erklärung */
   .status {

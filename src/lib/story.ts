@@ -5,10 +5,21 @@
 // wenige Worthilfen je Text (wordHelps), jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
 // Nachlesen (Antippen einer Zeile). Im Rollenspiel wählen die Lernenden an Zeilen ihrer Rolle aus drei Antworten, was
 // sie sagen (choiceDeck, shownLine, otherFitting). Reine Rechenlogik für views/Story.svelte.
-import type { ReadingText, TextGap, TextLine, TextLook } from './content.ts'
+import type { ReadingText, TextForm, TextGap, TextLine, TextLook } from './content.ts'
+import type { IconName } from './icons.ts'
 import { wordItem, type ItemId } from './memory.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { wordHelps } from './text-shape.ts'
+
+/**
+ * Name und Symbol eines Texts im Pfad und beim Lesen: Alltagstexte (ab HSK 3) heißen nach ihrer Textsorte, damit die
+ * neue Art zu lesen schon vorher sichtbar ist; sonst Geschichte
+ */
+export function storyKind(form: TextForm | undefined): { name: string; icon: IconName } {
+  if (form === 'nachricht') return { name: 'Nachricht', icon: 'phone' }
+  if (form === 'aushang') return { name: 'Aushang', icon: 'notice' }
+  return { name: 'Geschichte', icon: 'book' }
+}
 
 /** Lücke: das richtige Wort (`words[gap]` der Zeile) und die drei Antworten gemischt */
 export function gapChoices(task: Pick<TextGap, 'gap' | 'wrong'>, line: Pick<TextLine, 'words'>, rng: Rng): { right: string; options: string[] } {

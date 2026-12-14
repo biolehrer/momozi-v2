@@ -5252,7 +5252,7 @@
     {
       "id": "h3-st13",
       "title": "Sitzung im Stehen",
-      "scene": "Haorans Chef schreibt in den Gruppenchat des Teams.",
+      "scene": "Haorans Chef schreibt in den Gruppenchat. Im Büro heißt Haoran Xiao Liu.",
       "speakers": {},
       "form": "nachricht",
       "sender": {
@@ -5450,7 +5450,7 @@
         {
           "q": "Wessen Idee ist es, im Stehen zu tagen?",
           "options": [
-            "Haorans (Xiao Lius).",
+            "Xiao Lius.",
             "Lao Lis.",
             "Die des Chefs."
           ],

@@ -90,6 +90,7 @@
     readsAsFlow,
     shownLine,
     spanOf,
+    storyKind,
     textBlocks,
     wordTap,
     type ChoiceOption,
@@ -116,9 +117,9 @@
   const podByEar = $derived(pod && !unvoiced && !hearing.paused)
   /** Gespräch und Podcast: Zeilen als Sprechblasen */
   const chat = node ? node.kind === 'gespraech' || pod : route.path === '/gespraech' || pod
-  const kindName = pod ? 'Podcast' : chat ? 'Gespräch' : 'Geschichte'
-  const kindIcon = pod ? 'headphones' : chat ? 'chat' : 'book'
   const text = node ? data.texts.get(node.id) : undefined
+  const kindName = pod ? 'Podcast' : chat ? 'Gespräch' : storyKind(text?.form).name
+  const kindIcon = pod ? 'headphones' : chat ? 'chat' : storyKind(text?.form).icon
   /** Seite der Sprechblasen je Sprecher */
   const sides = text && chat ? chatSides(text) : new Map<string, 'left' | 'right'>()
   /** Zeilen mit Namen darüber: nur wenn auf der Seite jemand anderes spricht */
@@ -368,6 +369,11 @@
     return queueMomo(['lesen'], { spot: () => document.querySelector('.head .helps') })
   })
   /** steht über einem Wort der Zeile kein Pinyin? */
+  /**
+   * Fließtext: Steht im Text irgendwo Pinyin (ab HSK 3 nur über neuen Wörtern), hält jeder Satz die Pinyin-Zeile frei,
+   * damit alle Zeilen gleich hoch sind und der Absatz nicht holpert
+   */
+  const flowRow = $derived(!!text && text.lines.some((l) => l.words.some((k) => showsPinyin(pinyin, k))))
   const pinyinMissing = (line: TextLine) => line.words.some((k) => !showsPinyin(pinyin, k))
   const anyMissing = $derived(!!text?.lines.some(pinyinMissing))
   const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
@@ -1372,6 +1378,7 @@
                 s={line}
                 {pinyin}
                 flow
+                row={flowRow}
                 hi={h === 'übersetzung' || pointed.includes(line.id)}
                 reveal={h !== 'keine'}
                 size="sm"
@@ -1382,6 +1389,7 @@
                 s={line}
                 {pinyin}
                 flow
+                row={flowRow}
                 hi={pointed.includes(line.id)}
                 size="sm"
                 revealed={placesOf(line, [...peeked, ...helped])}

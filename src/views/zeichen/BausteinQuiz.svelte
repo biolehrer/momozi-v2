@@ -377,6 +377,11 @@
     .choice-glyph {
       font-size: 5rem;
     }
+    /* das halbe Zeichen, um das es geht, bleibt das größte auf dem Bildschirm (größer als die Bausteine darunter) */
+    .ask-half {
+      width: 9rem;
+      height: 9rem;
+    }
   }
   .loading {
     padding-top: 30vh;
