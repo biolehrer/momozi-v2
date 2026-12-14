@@ -27103,6 +27103,2042 @@
       "alt": [
         "我明年还想参加！"
       ]
+    },
+    {
+      "id": "h3-l43-s01",
+      "zh": "周末丽娜带保罗的孩子去动物园。",
+      "words": [
+        "周末|zhou1 mo4",
+        "丽娜|li4 na4",
+        "带|dai4",
+        "保罗|bao3 luo2",
+        "的|de5",
+        "孩子|hai2 zi5",
+        "去|qu4",
+        "动物园|dong4 wu4 yuan2"
+      ],
+      "spoken": "zhou1 mo4/li4 na4/dai4/bao3 luo2/de5/hai2 zi5/qu4/dong4 wu4 yuan2 .",
+      "de": "Am Wochenende geht Lena mit Pauls Kindern in den Zoo.",
+      "lit": "Am Wochenende nimmt Lena Pauls Kinder in den Zoo mit.",
+      "alt": [
+        "丽娜周末带保罗的孩子去动物园。"
+      ]
+    },
+    {
+      "id": "h3-l43-s02",
+      "zh": "这个动物园里有很多动物。",
+      "words": [
+        "这个|zhe4 ge5",
+        "动物园|dong4 wu4 yuan2",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "动物|dong4 wu4"
+      ],
+      "spoken": "zhe4 ge5/dong4 wu4 yuan2/li2/you2/hen3/duo1/dong4 wu4 .",
+      "de": "In diesem Zoo gibt es viele Tiere."
+    },
+    {
+      "id": "h3-l43-s03",
+      "zh": "孩子们最想看大熊猫。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "最|zui4",
+        "想|xiang3",
+        "看|kan4",
+        "大熊猫|da4 xiong2 mao1"
+      ],
+      "spoken": "hai2 zi5/men5/zui4/xiang3/kan4/da4 xiong2 mao1 .",
+      "de": "Die Kinder wollen am liebsten die Pandas sehen.",
+      "lit": "Die Kinder wollen am meisten die Großen Pandas sehen."
+    },
+    {
+      "id": "h3-l43-s04",
+      "zh": "园里不能给动物吃东西。",
+      "words": [
+        "园|yuan2",
+        "里|li3",
+        "不|bu4",
+        "能|neng2",
+        "给|gei3",
+        "动物|dong4 wu4",
+        "吃|chi1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "yuan2/li3/bu4/neng2/gei3/dong4 wu4/chi1/dong1 xi5 .",
+      "de": "Im Zoo darf man die Tiere nicht füttern.",
+      "lit": "Im Park darf man den Tieren nichts zu essen geben."
+    },
+    {
+      "id": "h3-l43-s05",
+      "zh": "你最喜欢什么动物？",
+      "words": [
+        "你|ni3",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "什么|shen2 me5",
+        "动物|dong4 wu4"
+      ],
+      "spoken": "ni3/zui4/xi3 huan5/shen2 me5/dong4 wu4 ?",
+      "de": "Welches Tier magst du am liebsten?"
+    },
+    {
+      "id": "h3-l43-s06",
+      "zh": "我们在园里走了三个小时。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "园|yuan2",
+        "里|li3",
+        "走|zou3",
+        "了|le5",
+        "三|san1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "wo3 men5/zai4/yuan2/li2/zou3/le5/san1/ge5/xiao3 shi2 .",
+      "de": "Wir sind drei Stunden durch den Zoo gelaufen.",
+      "lit": "Wir sind im Park drei Stunden gegangen."
+    },
+    {
+      "id": "h3-l43-s07",
+      "zh": "大熊猫在哪儿？",
+      "words": [
+        "大熊猫|da4 xiong2 mao1",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "da4 xiong2 mao1/zai4/na3 r5 ?",
+      "de": "Wo sind die Pandas?",
+      "lit": "Wo sind die Großen Pandas?"
+    },
+    {
+      "id": "h3-l43-v01",
+      "zh": "我最想看大熊猫。",
+      "words": [
+        "我|wo3",
+        "最|zui4",
+        "想|xiang3",
+        "看|kan4",
+        "大熊猫|da4 xiong2 mao1"
+      ],
+      "spoken": "wo3/zui4/xiang3/kan4/da4 xiong2 mao1 .",
+      "de": "Ich möchte am liebsten die Pandas sehen.",
+      "lit": "Ich möchte am meisten die Großen Pandas sehen.",
+      "of": "h3-l43-s03"
+    },
+    {
+      "id": "h3-l43-s08",
+      "zh": "一张大人票多少钱？",
+      "words": [
+        "一|yi1",
+        "张|zhang1",
+        "大人|da4 ren5",
+        "票|piao4",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "yi4/zhang1/da4 ren5/piao4/duo1 shao5/qian2 ?",
+      "de": "Was kostet eine Karte für Erwachsene?"
+    },
+    {
+      "id": "h3-l43-s09",
+      "zh": "身高一米二以下的孩子不用买票。",
+      "words": [
+        "身高|shen1 gao1",
+        "一|yi1",
+        "米|mi3",
+        "二|er4",
+        "以下|yi3 xia4",
+        "的|de5",
+        "孩子|hai2 zi5",
+        "不用|bu2 yong4",
+        "买|mai3",
+        "票|piao4"
+      ],
+      "spoken": "shen1 gao1/yi4/mi3/er4/yi3 xia4/de5/hai2 zi5/bu2 yong4/mai3/piao4 .",
+      "de": "Kinder bis 1,20 m brauchen keine Karte.",
+      "lit": "Kinder mit einer Körpergröße von 1,2 Metern und darunter müssen keine Karte kaufen."
+    },
+    {
+      "id": "h3-l43-s10",
+      "zh": "一米二以上的孩子要买票。",
+      "words": [
+        "一|yi1",
+        "米|mi3",
+        "二|er4",
+        "以上|yi3 shang4",
+        "的|de5",
+        "孩子|hai2 zi5",
+        "要|yao4",
+        "买|mai3",
+        "票|piao4"
+      ],
+      "spoken": "yi4/mi3/er4/yi3 shang4/de5/hai2 zi5/yao4/mai3/piao4 .",
+      "de": "Kinder über 1,20 m brauchen eine Karte.",
+      "lit": "Kinder von 1,2 Metern und darüber müssen eine Karte kaufen."
+    },
+    {
+      "id": "h3-l43-s11",
+      "zh": "保罗的女儿身高一米二五。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "女儿|nv3 er2",
+        "身高|shen1 gao1",
+        "一|yi1",
+        "米|mi3",
+        "二|er4",
+        "五|wu3"
+      ],
+      "spoken": "bao3 luo2/de5/nv3 er2/shen1 gao1/yi4/mi3/er4/wu3 .",
+      "de": "Pauls Tochter ist 1,25 m groß.",
+      "lit": "Pauls Tochter hat eine Körpergröße von 1,25 Metern."
+    },
+    {
+      "id": "h3-l43-s12",
+      "zh": "你身高多少？",
+      "words": [
+        "你|ni3",
+        "身高|shen1 gao1",
+        "多少|duo1 shao5"
+      ],
+      "spoken": "ni3/shen1 gao1/duo1 shao5 ?",
+      "de": "Wie groß bist du?",
+      "lit": "Wie viel ist deine Körpergröße?"
+    },
+    {
+      "id": "h3-l43-s13",
+      "zh": "大人也很喜欢大熊猫。",
+      "words": [
+        "大人|da4 ren5",
+        "也|ye3",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "大熊猫|da4 xiong2 mao1"
+      ],
+      "spoken": "da4 ren5/ye2/hen2/xi3 huan5/da4 xiong2 mao1 .",
+      "de": "Auch Erwachsene mögen die Pandas sehr."
+    },
+    {
+      "id": "h3-l43-s14",
+      "zh": "十八岁以上的人是大人。",
+      "words": [
+        "十|shi2",
+        "八|ba1",
+        "岁|sui4",
+        "以上|yi3 shang4",
+        "的|de5",
+        "人|ren2",
+        "是|shi4",
+        "大人|da4 ren5"
+      ],
+      "spoken": "shi2/ba1/sui4/yi3 shang4/de5/ren2/shi4/da4 ren5 .",
+      "de": "Ab achtzehn ist man erwachsen.",
+      "lit": "Menschen von achtzehn Jahren und darüber sind Erwachsene."
+    },
+    {
+      "id": "h3-l43-v02",
+      "zh": "保罗的儿子身高一米六。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "儿子|er2 zi5",
+        "身高|shen1 gao1",
+        "一|yi1",
+        "米|mi3",
+        "六|liu4"
+      ],
+      "spoken": "bao3 luo2/de5/er2 zi5/shen1 gao1/yi4/mi3/liu4 .",
+      "de": "Pauls Sohn ist 1,60 m groß.",
+      "lit": "Pauls Sohn hat eine Körpergröße von 1,6 Metern.",
+      "of": "h3-l43-s11"
+    },
+    {
+      "id": "h3-l43-s15",
+      "zh": "大熊猫受到大家的喜爱。",
+      "words": [
+        "大熊猫|da4 xiong2 mao1",
+        "受到|shou4 dao4",
+        "大家|da4 jia1",
+        "的|de5",
+        "喜爱|xi3 ai4"
+      ],
+      "spoken": "da4 xiong2 mao1/shou4 dao4/da4 jia1/de5/xi3 ai4 .",
+      "de": "Alle lieben den Großen Panda.",
+      "lit": "Der Große Panda erhält die Liebe aller."
+    },
+    {
+      "id": "h3-l43-s16",
+      "zh": "大熊猫很喜欢吃竹子。",
+      "words": [
+        "大熊猫|da4 xiong2 mao1",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "竹子|zhu2 zi5"
+      ],
+      "spoken": "da4 xiong2 mao1/hen2/xi3 huan5/chi1/zhu2 zi5 .",
+      "de": "Pandas fressen sehr gern Bambus.",
+      "lit": "Große Pandas essen sehr gern Bambus."
+    },
+    {
+      "id": "h3-l43-s17",
+      "zh": "狗和猫是很常见的动物。",
+      "words": [
+        "狗|gou3",
+        "和|he2",
+        "猫|mao1",
+        "是|shi4",
+        "很|hen3",
+        "常见|chang2 jian4",
+        "的|de5",
+        "动物|dong4 wu4"
+      ],
+      "spoken": "gou3/he2/mao1/shi4/hen3/chang2 jian4/de5/dong4 wu4 .",
+      "de": "Hunde und Katzen sind ganz gewöhnliche Tiere.",
+      "lit": "Hunde und Katzen sind sehr häufige Tiere."
+    },
+    {
+      "id": "h3-l43-s18",
+      "zh": "大熊猫不是常见的动物。",
+      "words": [
+        "大熊猫|da4 xiong2 mao1",
+        "不|bu4",
+        "是|shi4",
+        "常见|chang2 jian4",
+        "的|de5",
+        "动物|dong4 wu4"
+      ],
+      "spoken": "da4 xiong2 mao1/bu2/shi4/chang2 jian4/de5/dong4 wu4 .",
+      "de": "Den Großen Panda sieht man nicht oft.",
+      "lit": "Der Große Panda ist kein häufiges Tier."
+    },
+    {
+      "id": "h3-l43-s19",
+      "zh": "这是孩子们最喜爱的动物。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "最|zui4",
+        "喜爱|xi3 ai4",
+        "的|de5",
+        "动物|dong4 wu4"
+      ],
+      "spoken": "zhe4/shi4/hai2 zi5/men5/zui4/xi3 ai4/de5/dong4 wu4 .",
+      "de": "Das ist das Lieblingstier der Kinder.",
+      "lit": "Das ist das Tier, das die Kinder am meisten lieben."
+    },
+    {
+      "id": "h3-l43-s20",
+      "zh": "在北京，这种鸟很常见。",
+      "words": [
+        "在|zai4",
+        "北京|bei3 jing1",
+        "这|zhe4",
+        "种|zhong3",
+        "鸟|niao3",
+        "很|hen3",
+        "常见|chang2 jian4"
+      ],
+      "spoken": "zai4/bei3 jing1 , zhe4/zhong2/niao2/hen3/chang2 jian4 .",
+      "de": "In Peking sieht man diesen Vogel oft.",
+      "lit": "In Peking ist diese Art Vogel sehr häufig."
+    },
+    {
+      "id": "h3-l43-v03",
+      "zh": "这只大熊猫很喜欢吃竹子。",
+      "words": [
+        "这|zhe4",
+        "只|zhi1",
+        "大熊猫|da4 xiong2 mao1",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "竹子|zhu2 zi5"
+      ],
+      "spoken": "zhe4/zhi1/da4 xiong2 mao1/hen2/xi3 huan5/chi1/zhu2 zi5 .",
+      "de": "Dieser Panda frisst sehr gern Bambus.",
+      "lit": "Dieser Große Panda isst sehr gern Bambus.",
+      "of": "h3-l43-s16"
+    },
+    {
+      "id": "h3-l43-s21",
+      "zh": "草地上飞走了两只鸟。",
+      "words": [
+        "草地|cao3 di4",
+        "上|shang4",
+        "飞|fei1",
+        "走|zou3",
+        "了|le5",
+        "两|liang3",
+        "只|zhi1",
+        "鸟|niao3"
+      ],
+      "spoken": "cao3 di4/shang4/fei1/zou3/le5/liang3/zhi1/niao3 .",
+      "de": "Von der Wiese sind zwei Vögel weggeflogen.",
+      "lit": "Auf der Wiese sind zwei Vögel weggeflogen."
+    },
+    {
+      "id": "h3-l43-s22",
+      "zh": "我们班里走了两个同学。",
+      "words": [
+        "我们|wo3 men5",
+        "班|ban1",
+        "里|li3",
+        "走|zou3",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "wo3 men5/ban1/li5/zou3/le5/liang3/ge5/tong2 xue2 .",
+      "de": "Aus unserer Klasse sind zwei Mitschüler weggegangen.",
+      "lit": "In unserer Klasse sind zwei Mitschüler weggegangen."
+    },
+    {
+      "id": "h3-l43-s23",
+      "zh": "邻居家跑丢了一只猫。",
+      "words": [
+        "邻居|lin2 ju1",
+        "家|jia1",
+        "跑|pao3",
+        "丢|diu1",
+        "了|le5",
+        "一|yi1",
+        "只|zhi1",
+        "猫|mao1"
+      ],
+      "spoken": "lin2 ju1/jia1/pao3/diu1/le5/yi4/zhi1/mao1 .",
+      "de": "Bei den Nachbarn ist eine Katze entlaufen.",
+      "lit": "Aus dem Haus der Nachbarn ist eine Katze weggelaufen und verloren gegangen."
+    },
+    {
+      "id": "h3-l43-s24",
+      "zh": "兔子吃草。",
+      "words": [
+        "兔子|tu4 zi5",
+        "吃|chi1",
+        "草|cao3"
+      ],
+      "spoken": "tu4 zi5/chi1/cao3 .",
+      "de": "Hasen fressen Gras.",
+      "lit": "Hasen essen Gras."
+    },
+    {
+      "id": "h3-l43-s25",
+      "zh": "别在草地上跑！",
+      "words": [
+        "别|bie2",
+        "在|zai4",
+        "草地|cao3 di4",
+        "上|shang4",
+        "跑|pao3"
+      ],
+      "spoken": "bie2/zai4/cao3 di4/shang4/pao3 !",
+      "de": "Lauft nicht auf dem Rasen herum!",
+      "lit": "Lauf nicht auf der Wiese!"
+    },
+    {
+      "id": "h3-l43-s26",
+      "zh": "园里飞走了一只鸟。",
+      "words": [
+        "园|yuan2",
+        "里|li3",
+        "飞|fei1",
+        "走|zou3",
+        "了|le5",
+        "一|yi1",
+        "只|zhi1",
+        "鸟|niao3"
+      ],
+      "spoken": "yuan2/li3/fei1/zou3/le5/yi4/zhi1/niao3 .",
+      "de": "Aus dem Zoo ist ein Vogel weggeflogen.",
+      "lit": "Im Park ist ein Vogel weggeflogen."
+    },
+    {
+      "id": "h3-l43-s27",
+      "zh": "孩子们坐在草地上吃东西。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "坐|zuo4",
+        "在|zai4",
+        "草地|cao3 di4",
+        "上|shang4",
+        "吃|chi1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "hai2 zi5/men5/zuo4/zai4/cao3 di4/shang4/chi1/dong1 xi5 .",
+      "de": "Die Kinder sitzen auf der Wiese und essen etwas."
+    },
+    {
+      "id": "h3-l43-v04",
+      "zh": "草地上飞走了三只鸟。",
+      "words": [
+        "草地|cao3 di4",
+        "上|shang4",
+        "飞|fei1",
+        "走|zou3",
+        "了|le5",
+        "三|san1",
+        "只|zhi1",
+        "鸟|niao3"
+      ],
+      "spoken": "cao3 di4/shang4/fei1/zou3/le5/san1/zhi1/niao3 .",
+      "de": "Von der Wiese sind drei Vögel weggeflogen.",
+      "lit": "Auf der Wiese sind drei Vögel weggeflogen.",
+      "of": "h3-l43-s21"
+    },
+    {
+      "id": "h3-l43-s28",
+      "zh": "我们等了一个小时，大熊猫一直在睡觉。",
+      "words": [
+        "我们|wo3 men5",
+        "等|deng3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "大熊猫|da4 xiong2 mao1",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "wo3 men5/deng3/le5/yi2/ge5/xiao3 shi2 , da4 xiong2 mao1/yi4 zhi2/zai4/shui4 jiao4 .",
+      "de": "Wir haben eine Stunde gewartet, und der Panda hat die ganze Zeit geschlafen."
+    },
+    {
+      "id": "h3-l43-s29",
+      "zh": "大熊猫太可爱了！",
+      "words": [
+        "大熊猫|da4 xiong2 mao1",
+        "太|tai4",
+        "可爱|ke3 ai4",
+        "了|le5"
+      ],
+      "spoken": "da4 xiong2 mao1/tai4/ke3 ai4/le5 !",
+      "de": "Die Pandas sind so süß!",
+      "lit": "Die Großen Pandas sind zu niedlich!"
+    },
+    {
+      "id": "h3-l43-s30",
+      "zh": "大人买票，孩子不用买。",
+      "words": [
+        "大人|da4 ren5",
+        "买|mai3",
+        "票|piao4",
+        "孩子|hai2 zi5",
+        "不用|bu2 yong4",
+        "买|mai3"
+      ],
+      "spoken": "da4 ren5/mai3/piao4 , hai2 zi5/bu2 yong4/mai3 .",
+      "de": "Erwachsene kaufen eine Karte, Kinder nicht.",
+      "lit": "Erwachsene kaufen Karten, Kinder müssen keine kaufen."
+    },
+    {
+      "id": "h3-l43-s31",
+      "zh": "动物园里的动物你都看了吗？",
+      "words": [
+        "动物园|dong4 wu4 yuan2",
+        "里|li3",
+        "的|de5",
+        "动物|dong4 wu4",
+        "你|ni3",
+        "都|dou1",
+        "看|kan4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "dong4 wu4 yuan2/li3/de5/dong4 wu4/ni3/dou1/kan4/le5/ma5 ?",
+      "de": "Hast du alle Tiere im Zoo gesehen?",
+      "lit": "Die Tiere im Zoo, hast du sie alle angeschaut?"
+    },
+    {
+      "id": "h3-l43-v05",
+      "zh": "这只大熊猫太可爱了！",
+      "words": [
+        "这|zhe4",
+        "只|zhi1",
+        "大熊猫|da4 xiong2 mao1",
+        "太|tai4",
+        "可爱|ke3 ai4",
+        "了|le5"
+      ],
+      "spoken": "zhe4/zhi1/da4 xiong2 mao1/tai4/ke3 ai4/le5 !",
+      "de": "Dieser Panda ist so süß!",
+      "lit": "Dieser Große Panda ist zu niedlich!",
+      "of": "h3-l43-s29"
+    },
+    {
+      "id": "h3-l44-s01",
+      "zh": "秋天到了。",
+      "words": [
+        "秋天|qiu1 tian1",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "qiu1 tian1/dao4/le5 .",
+      "de": "Der Herbst ist da.",
+      "lit": "Der Herbst ist gekommen."
+    },
+    {
+      "id": "h3-l44-s02",
+      "zh": "你最喜欢哪个季节？",
+      "words": [
+        "你|ni3",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "哪个|na3 ge5",
+        "季节|ji4 jie2"
+      ],
+      "spoken": "ni3/zui4/xi3 huan5/na3 ge5/ji4 jie2 ?",
+      "de": "Welche Jahreszeit magst du am liebsten?"
+    },
+    {
+      "id": "h3-l44-s03",
+      "zh": "北京的秋天不冷也不热。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "秋天|qiu1 tian1",
+        "不|bu4",
+        "冷|leng3",
+        "也|ye3",
+        "不|bu4",
+        "热|re4"
+      ],
+      "spoken": "bei3 jing1/de5/qiu1 tian1/bu4/leng2/ye3/bu2/re4 .",
+      "de": "Der Herbst in Peking ist weder kalt noch heiß."
+    },
+    {
+      "id": "h3-l44-s04",
+      "zh": "一年有四季，我最喜欢秋天。",
+      "words": [
+        "一|yi1",
+        "年|nian2",
+        "有|you3",
+        "四|si4",
+        "季|ji4",
+        "我|wo3",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "秋天|qiu1 tian1"
+      ],
+      "spoken": "yi4/nian2/you3/si4/ji4 , wo3/zui4/xi3 huan5/qiu1 tian1 .",
+      "de": "Das Jahr hat vier Jahreszeiten, und ich mag den Herbst am liebsten."
+    },
+    {
+      "id": "h3-l44-s05",
+      "zh": "这儿四季都有不同的花。",
+      "words": [
+        "这儿|zhe4 r5",
+        "四季|si4 ji4",
+        "都|dou1",
+        "有|you3",
+        "不同|bu4 tong2",
+        "的|de5",
+        "花|hua1"
+      ],
+      "spoken": "zhe4 r5/si4 ji4/dou1/you3/bu4 tong2/de5/hua1 .",
+      "de": "Hier blühen zu jeder Jahreszeit andere Blumen.",
+      "lit": "Hier gibt es in allen vier Jahreszeiten verschiedene Blumen."
+    },
+    {
+      "id": "h3-l44-s06",
+      "zh": "秋天的天气很舒服。",
+      "words": [
+        "秋天|qiu1 tian1",
+        "的|de5",
+        "天气|tian1 qi4",
+        "很|hen3",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "qiu1 tian1/de5/tian1 qi4/hen3/shu1 fu5 .",
+      "de": "Im Herbst ist das Wetter sehr angenehm.",
+      "lit": "Das Wetter im Herbst ist sehr angenehm."
+    },
+    {
+      "id": "h3-l44-s07",
+      "zh": "这个季节的水果很好吃。",
+      "words": [
+        "这个|zhe4 ge5",
+        "季节|ji4 jie2",
+        "的|de5",
+        "水果|shui3 guo3",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "zhe4 ge5/ji4 jie2/de5/shui2 guo2/hen2/hao3 chi1 .",
+      "de": "Das Obst dieser Jahreszeit schmeckt sehr gut."
+    },
+    {
+      "id": "h3-l44-v01",
+      "zh": "你最不喜欢哪个季节？",
+      "words": [
+        "你|ni3",
+        "最|zui4",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "哪个|na3 ge5",
+        "季节|ji4 jie2"
+      ],
+      "spoken": "ni3/zui4/bu4/xi3 huan5/na3 ge5/ji4 jie2 ?",
+      "de": "Welche Jahreszeit magst du am wenigsten?",
+      "of": "h3-l44-s02"
+    },
+    {
+      "id": "h3-l44-s08",
+      "zh": "天气越来越冷了。",
+      "words": [
+        "天气|tian1 qi4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "冷|leng3",
+        "了|le5"
+      ],
+      "spoken": "tian1 qi4/yue4/lai2/yue4/leng3/le5 .",
+      "de": "Es wird immer kälter.",
+      "lit": "Das Wetter wird immer kälter."
+    },
+    {
+      "id": "h3-l44-s09",
+      "zh": "学汉语的人越来越多。",
+      "words": [
+        "学|xue2",
+        "汉语|han4 yu3",
+        "的|de5",
+        "人|ren2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1"
+      ],
+      "spoken": "xue2/han4 yu3/de5/ren2/yue4/lai2/yue4/duo1 .",
+      "de": "Immer mehr Leute lernen Chinesisch.",
+      "lit": "Die Menschen, die Chinesisch lernen, werden immer mehr."
+    },
+    {
+      "id": "h3-l44-s10",
+      "zh": "丽娜越来越喜欢北京了。",
+      "words": [
+        "丽娜|li4 na4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "喜欢|xi3 huan5",
+        "北京|bei3 jing1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/yue4/lai2/yue4/xi3 huan5/bei3 jing1/le5 .",
+      "de": "Lena mag Peking immer mehr."
+    },
+    {
+      "id": "h3-l44-s11",
+      "zh": "天气变冷了。",
+      "words": [
+        "天气|tian1 qi4",
+        "变|bian4",
+        "冷|leng3",
+        "了|le5"
+      ],
+      "spoken": "tian1 qi4/bian4/leng3/le5 .",
+      "de": "Das Wetter ist kalt geworden."
+    },
+    {
+      "id": "h3-l44-s12",
+      "zh": "你一点儿也没变！",
+      "words": [
+        "你|ni3",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "没|mei2",
+        "变|bian4"
+      ],
+      "spoken": "ni3/yi4 dian2 r5/ye3/mei2/bian4 !",
+      "de": "Du hast dich kein bisschen verändert!"
+    },
+    {
+      "id": "h3-l44-s13",
+      "zh": "天越来越短了。",
+      "words": [
+        "天|tian1",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "短|duan3",
+        "了|le5"
+      ],
+      "spoken": "tian1/yue4/lai2/yue4/duan3/le5 .",
+      "de": "Die Tage werden immer kürzer.",
+      "lit": "Der Tag wird immer kürzer."
+    },
+    {
+      "id": "h3-l44-s14",
+      "zh": "她的汉语越来越好。",
+      "words": [
+        "她|ta1",
+        "的|de5",
+        "汉语|han4 yu3",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "ta1/de5/han4 yu3/yue4/lai2/yue4/hao3 .",
+      "de": "Ihr Chinesisch wird immer besser."
+    },
+    {
+      "id": "h3-l44-v02",
+      "zh": "天气越来越热了。",
+      "words": [
+        "天气|tian1 qi4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "热|re4",
+        "了|le5"
+      ],
+      "spoken": "tian1 qi4/yue4/lai2/yue4/re4/le5 .",
+      "de": "Es wird immer heißer.",
+      "lit": "Das Wetter wird immer heißer.",
+      "of": "h3-l44-s08"
+    },
+    {
+      "id": "h3-l44-s15",
+      "zh": "我们去爬山吧！",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "爬|pa2",
+        "山|shan1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/pa2/shan1/ba5 !",
+      "de": "Lass uns auf den Berg steigen!",
+      "lit": "Lass uns auf einen Berg klettern!"
+    },
+    {
+      "id": "h3-l44-s16",
+      "zh": "山上的树都变了颜色。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "的|de5",
+        "树|shu4",
+        "都|dou1",
+        "变|bian4",
+        "了|le5",
+        "颜色|yan2 se4"
+      ],
+      "spoken": "shan1/shang4/de5/shu4/dou1/bian4/le5/yan2 se4 .",
+      "de": "Die Bäume auf dem Berg haben sich verfärbt.",
+      "lit": "Die Bäume auf dem Berg haben alle ihre Farbe verändert."
+    },
+    {
+      "id": "h3-l44-s17",
+      "zh": "山下有一条河。",
+      "words": [
+        "山|shan1",
+        "下|xia4",
+        "有|you3",
+        "一|yi1",
+        "条|tiao2",
+        "河|he2"
+      ],
+      "spoken": "shan1/xia4/you3/yi4/tiao2/he2 .",
+      "de": "Unten am Berg fließt ein Fluss.",
+      "lit": "Unter dem Berg gibt es einen Fluss."
+    },
+    {
+      "id": "h3-l44-s18",
+      "zh": "浩然爬得很慢。",
+      "words": [
+        "浩然|hao4 ran2",
+        "爬|pa2",
+        "得|de5",
+        "很|hen3",
+        "慢|man4"
+      ],
+      "spoken": "hao4 ran2/pa2/de5/hen3/man4 .",
+      "de": "Haoran steigt sehr langsam.",
+      "lit": "Haoran klettert sehr langsam."
+    },
+    {
+      "id": "h3-l44-s19",
+      "zh": "河里有鱼吗？",
+      "words": [
+        "河|he2",
+        "里|li3",
+        "有|you3",
+        "鱼|yu2",
+        "吗|ma5"
+      ],
+      "spoken": "he2/li2/you3/yu2/ma5 ?",
+      "de": "Gibt es Fische im Fluss?"
+    },
+    {
+      "id": "h3-l44-s20",
+      "zh": "河边有很多树。",
+      "words": [
+        "河|he2",
+        "边|bian1",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "树|shu4"
+      ],
+      "spoken": "he2/bian1/you2/hen3/duo1/shu4 .",
+      "de": "Am Fluss stehen viele Bäume.",
+      "lit": "Am Flussufer gibt es viele Bäume."
+    },
+    {
+      "id": "h3-l44-s21",
+      "zh": "我们爬了两个小时。",
+      "words": [
+        "我们|wo3 men5",
+        "爬|pa2",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "wo3 men5/pa2/le5/liang3/ge5/xiao3 shi2 .",
+      "de": "Wir sind zwei Stunden bergauf gestiegen.",
+      "lit": "Wir sind zwei Stunden geklettert."
+    },
+    {
+      "id": "h3-l44-v03",
+      "zh": "周末我们去爬山吧！",
+      "words": [
+        "周末|zhou1 mo4",
+        "我们|wo3 men5",
+        "去|qu4",
+        "爬|pa2",
+        "山|shan1",
+        "吧|ba5"
+      ],
+      "spoken": "zhou1 mo4/wo3 men5/qu4/pa2/shan1/ba5 !",
+      "de": "Lass uns am Wochenende auf den Berg steigen!",
+      "lit": "Am Wochenende lass uns auf einen Berg klettern!",
+      "alt": [
+        "我们周末去爬山吧！"
+      ],
+      "of": "h3-l44-s15"
+    },
+    {
+      "id": "h3-l44-s22",
+      "zh": "草地上有一头牛。",
+      "words": [
+        "草地|cao3 di4",
+        "上|shang4",
+        "有|you3",
+        "一|yi1",
+        "头|tou2",
+        "牛|niu2"
+      ],
+      "spoken": "cao3 di4/shang4/you3/yi4/tou2/niu2 .",
+      "de": "Auf der Wiese steht eine Kuh.",
+      "lit": "Auf der Wiese gibt es eine Kuh."
+    },
+    {
+      "id": "h3-l44-s23",
+      "zh": "河边有十几只羊。",
+      "words": [
+        "河|he2",
+        "边|bian1",
+        "有|you3",
+        "十|shi2",
+        "几|ji3",
+        "只|zhi1",
+        "羊|yang2"
+      ],
+      "spoken": "he2/bian1/you3/shi2/ji3/zhi1/yang2 .",
+      "de": "Am Fluss sind etwas über zehn Schafe.",
+      "lit": "Am Flussufer gibt es zehn und einige Schafe."
+    },
+    {
+      "id": "h3-l44-s24",
+      "zh": "那头牛在吃草。",
+      "words": [
+        "那|na4",
+        "头|tou2",
+        "牛|niu2",
+        "在|zai4",
+        "吃|chi1",
+        "草|cao3"
+      ],
+      "spoken": "na4/tou2/niu2/zai4/chi1/cao3 .",
+      "de": "Die Kuh dort frisst Gras.",
+      "lit": "Die Kuh dort isst gerade Gras."
+    },
+    {
+      "id": "h3-l44-s25",
+      "zh": "你骑过马吗？",
+      "words": [
+        "你|ni3",
+        "骑|qi2",
+        "过|guo5",
+        "马|ma3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/qi2/guo5/ma3/ma5 ?",
+      "de": "Bist du schon einmal geritten?",
+      "lit": "Bist du schon einmal auf einem Pferd geritten?"
+    },
+    {
+      "id": "h3-l44-s26",
+      "zh": "羊和马都吃草。",
+      "words": [
+        "羊|yang2",
+        "和|he2",
+        "马|ma3",
+        "都|dou1",
+        "吃|chi1",
+        "草|cao3"
+      ],
+      "spoken": "yang2/he2/ma3/dou1/chi1/cao3 .",
+      "de": "Schafe und Pferde fressen Gras.",
+      "lit": "Schafe und Pferde essen beide Gras."
+    },
+    {
+      "id": "h3-l44-s27",
+      "zh": "我想骑马。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "骑|qi2",
+        "马|ma3"
+      ],
+      "spoken": "wo2/xiang3/qi2/ma3 .",
+      "de": "Ich möchte reiten.",
+      "lit": "Ich möchte auf einem Pferd reiten."
+    },
+    {
+      "id": "h3-l44-s28",
+      "zh": "山上有很多羊。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "羊|yang2"
+      ],
+      "spoken": "shan1/shang4/you2/hen3/duo1/yang2 .",
+      "de": "Auf dem Berg sind viele Schafe.",
+      "lit": "Auf dem Berg gibt es viele Schafe."
+    },
+    {
+      "id": "h3-l44-v04",
+      "zh": "河边有二十几只羊。",
+      "words": [
+        "河|he2",
+        "边|bian1",
+        "有|you3",
+        "二|er4",
+        "十|shi2",
+        "几|ji3",
+        "只|zhi1",
+        "羊|yang2"
+      ],
+      "spoken": "he2/bian1/you3/er4/shi2/ji3/zhi1/yang2 .",
+      "de": "Am Fluss sind etwas über zwanzig Schafe.",
+      "lit": "Am Flussufer gibt es zwanzig und einige Schafe.",
+      "of": "h3-l44-s23"
+    },
+    {
+      "id": "h3-l44-s29",
+      "zh": "秋天是北京最好的季节。",
+      "words": [
+        "秋天|qiu1 tian1",
+        "是|shi4",
+        "北京|bei3 jing1",
+        "最|zui4",
+        "好|hao3",
+        "的|de5",
+        "季节|ji4 jie2"
+      ],
+      "spoken": "qiu1 tian1/shi4/bei3 jing1/zui4/hao3/de5/ji4 jie2 .",
+      "de": "Der Herbst ist die schönste Jahreszeit in Peking.",
+      "lit": "Der Herbst ist Pekings beste Jahreszeit."
+    },
+    {
+      "id": "h3-l44-s30",
+      "zh": "山上越来越冷，我们下山吧。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "冷|leng3",
+        "我们|wo3 men5",
+        "下|xia4",
+        "山|shan1",
+        "吧|ba5"
+      ],
+      "spoken": "shan1/shang4/yue4/lai2/yue4/leng3 , wo3 men5/xia4/shan1/ba5 .",
+      "de": "Oben auf dem Berg wird es immer kälter, lass uns hinuntergehen.",
+      "lit": "Auf dem Berg wird es immer kälter, lass uns den Berg hinuntergehen."
+    },
+    {
+      "id": "h3-l44-s31",
+      "zh": "路上我们看见了牛、羊和马。",
+      "words": [
+        "路|lu4",
+        "上|shang4",
+        "我们|wo3 men5",
+        "看见|kan4 jian4",
+        "了|le5",
+        "牛|niu2",
+        "羊|yang2",
+        "和|he2",
+        "马|ma3"
+      ],
+      "spoken": "lu4/shang5/wo3 men5/kan4 jian4/le5/niu2 , yang2/he2/ma3 .",
+      "de": "Unterwegs haben wir Kühe, Schafe und Pferde gesehen.",
+      "alt": [
+        "我们路上看见了牛、羊和马。"
+      ]
+    },
+    {
+      "id": "h3-l44-s32",
+      "zh": "浩然说他爬不动了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "爬|pa2",
+        "不|bu4",
+        "动|dong4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/shuo1/ta1/pa2/bu2/dong4/le5 .",
+      "de": "Haoran sagt, er kann nicht mehr weiter.",
+      "lit": "Haoran sagt, er kann nicht mehr klettern."
+    },
+    {
+      "id": "h3-l44-v05",
+      "zh": "夏天是青岛最好的季节。",
+      "words": [
+        "夏天|xia4 tian1",
+        "是|shi4",
+        "青岛|qing1 dao3",
+        "最|zui4",
+        "好|hao3",
+        "的|de5",
+        "季节|ji4 jie2"
+      ],
+      "spoken": "xia4 tian1/shi4/qing1 dao3/zui4/hao3/de5/ji4 jie2 .",
+      "de": "Der Sommer ist die schönste Jahreszeit in Qingdao.",
+      "lit": "Der Sommer ist Qingdaos beste Jahreszeit.",
+      "of": "h3-l44-s29"
+    },
+    {
+      "id": "h3-l45-s01",
+      "zh": "北京是一个很大的城市。",
+      "words": [
+        "北京|bei3 jing1",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "城市|cheng2 shi4"
+      ],
+      "spoken": "bei3 jing1/shi4/yi2/ge5/hen3/da4/de5/cheng2 shi4 .",
+      "de": "Peking ist eine sehr große Stadt."
+    },
+    {
+      "id": "h3-l45-s02",
+      "zh": "浩然的爸爸在北京开了二十多年出租车了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "开|kai1",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "年|nian2",
+        "出租车|chu1 zu1 che1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/ba4 ba5/zai4/bei3 jing1/kai1/le5/er4/shi2/duo1/nian2/chu1 zu1 che1/le5 .",
+      "de": "Haorans Vater fährt seit über zwanzig Jahren in Peking Taxi.",
+      "lit": "Haorans Vater ist in Peking schon über zwanzig Jahre Taxi gefahren."
+    },
+    {
+      "id": "h3-l45-s03",
+      "zh": "他是北京市的出租车司机。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "北京|bei3 jing1",
+        "市|shi4",
+        "的|de5",
+        "出租车|chu1 zu1 che1",
+        "司机|si1 ji1"
+      ],
+      "spoken": "ta1/shi4/bei3 jing1/shi4/de5/chu1 zu1 che1/si1 ji1 .",
+      "de": "Er ist Taxifahrer in der Stadt Peking.",
+      "lit": "Er ist ein Taxifahrer der Stadt Peking."
+    },
+    {
+      "id": "h3-l45-s04",
+      "zh": "这条街以前没有这么多车。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "街|jie1",
+        "以前|yi3 qian2",
+        "没有|mei2 you3",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "车|che1"
+      ],
+      "spoken": "zhe4/tiao2/jie1/yi3 qian2/mei2 you3/zhe4 me5/duo1/che1 .",
+      "de": "Früher waren auf dieser Straße nicht so viele Autos.",
+      "lit": "Diese Straße hatte früher nicht so viele Autos."
+    },
+    {
+      "id": "h3-l45-s05",
+      "zh": "中国的城市发展得很快。",
+      "words": [
+        "中国|zhong1 guo2",
+        "的|de5",
+        "城市|cheng2 shi4",
+        "发展|fa1 zhan3",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "zhong1 guo2/de5/cheng2 shi4/fa1 zhan3/de5/hen3/kuai4 .",
+      "de": "Chinas Städte entwickeln sich sehr schnell."
+    },
+    {
+      "id": "h3-l45-s06",
+      "zh": "我喜欢在街上走走。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "在|zai4",
+        "街|jie1",
+        "上|shang4",
+        "走走|zou3 zou5"
+      ],
+      "spoken": "wo2/xi3 huan5/zai4/jie1/shang4/zou3 zou5 .",
+      "de": "Ich bummle gern durch die Straßen.",
+      "lit": "Ich gehe gern ein bisschen auf der Straße."
+    },
+    {
+      "id": "h3-l45-s07",
+      "zh": "城市里的人越来越多。",
+      "words": [
+        "城市|cheng2 shi4",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1"
+      ],
+      "spoken": "cheng2 shi4/li3/de5/ren2/yue4/lai2/yue4/duo1 .",
+      "de": "In den Städten leben immer mehr Menschen.",
+      "lit": "Die Menschen in den Städten werden immer mehr."
+    },
+    {
+      "id": "h3-l45-v01",
+      "zh": "汉堡也是一个很大的城市。",
+      "words": [
+        "汉堡|han4 bao3",
+        "也|ye3",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "城市|cheng2 shi4"
+      ],
+      "spoken": "han4 bao2/ye3/shi4/yi2/ge5/hen3/da4/de5/cheng2 shi4 .",
+      "de": "Auch Hamburg ist eine sehr große Stadt.",
+      "of": "h3-l45-s01"
+    },
+    {
+      "id": "h3-l45-s09",
+      "zh": "北京的变化真大！",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "变化|bian4 hua4",
+        "真|zhen1",
+        "大|da4"
+      ],
+      "spoken": "bei3 jing1/de5/bian4 hua4/zhen1/da4 !",
+      "de": "Peking hat sich wirklich sehr verändert!",
+      "lit": "Die Veränderungen Pekings sind wirklich groß!"
+    },
+    {
+      "id": "h3-l45-s10",
+      "zh": "现在这儿的环境好多了。",
+      "words": [
+        "现在|xian4 zai4",
+        "这儿|zhe4 r5",
+        "的|de5",
+        "环境|huan2 jing4",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "xian4 zai4/zhe4 r5/de5/huan2 jing4/hao3/duo1/le5 .",
+      "de": "Hier ist die Umwelt jetzt viel besser.",
+      "lit": "Die Umgebung hier ist jetzt viel besser geworden."
+    },
+    {
+      "id": "h3-l45-s11",
+      "zh": "世界上有很多大城市。",
+      "words": [
+        "世界|shi4 jie4",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "大|da4",
+        "城市|cheng2 shi4"
+      ],
+      "spoken": "shi4 jie4/shang4/you2/hen3/duo1/da4/cheng2 shi4 .",
+      "de": "Auf der Welt gibt es viele Großstädte."
+    },
+    {
+      "id": "h3-l45-s12",
+      "zh": "我每天在手机上看新闻。",
+      "words": [
+        "我|wo3",
+        "每|mei3",
+        "天|tian1",
+        "在|zai4",
+        "手机|shou3 ji1",
+        "上|shang4",
+        "看|kan4",
+        "新闻|xin1 wen2"
+      ],
+      "spoken": "wo2/mei3/tian1/zai4/shou3 ji1/shang5/kan4/xin1 wen2 .",
+      "de": "Ich lese jeden Tag auf dem Handy Nachrichten.",
+      "alt": [
+        "每天我在手机上看新闻。"
+      ]
+    },
+    {
+      "id": "h3-l45-s13",
+      "zh": "你看今天的新闻了吗？",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "今天|jin1 tian1",
+        "的|de5",
+        "新闻|xin1 wen2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/kan4/jin1 tian1/de5/xin1 wen2/le5/ma5 ?",
+      "de": "Hast du heute schon die Nachrichten gesehen?",
+      "lit": "Hast du die heutigen Nachrichten gesehen?"
+    },
+    {
+      "id": "h3-l45-s14",
+      "zh": "这几年，我家附近变化很大。",
+      "words": [
+        "这|zhe4",
+        "几|ji3",
+        "年|nian2",
+        "我|wo3",
+        "家|jia1",
+        "附近|fu4 jin4",
+        "变化|bian4 hua4",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4/ji3/nian2 , wo3/jia1/fu4 jin4/bian4 hua4/hen3/da4 .",
+      "de": "In den letzten Jahren hat sich bei mir in der Gegend viel verändert.",
+      "lit": "In diesen paar Jahren ist die Veränderung um mein Zuhause groß."
+    },
+    {
+      "id": "h3-l45-s15",
+      "zh": "汉堡是德国的第二大城市。",
+      "words": [
+        "汉堡|han4 bao3",
+        "是|shi4",
+        "德国|de2 guo2",
+        "的|de5",
+        "第|di4",
+        "二|er4",
+        "大|da4",
+        "城市|cheng2 shi4"
+      ],
+      "spoken": "han4 bao3/shi4/de2 guo2/de5/di4/er4/da4/cheng2 shi4 .",
+      "de": "Hamburg ist die zweitgrößte Stadt Deutschlands."
+    },
+    {
+      "id": "h3-l45-v02",
+      "zh": "这个城市的变化真大！",
+      "words": [
+        "这个|zhe4 ge5",
+        "城市|cheng2 shi4",
+        "的|de5",
+        "变化|bian4 hua4",
+        "真|zhen1",
+        "大|da4"
+      ],
+      "spoken": "zhe4 ge5/cheng2 shi4/de5/bian4 hua4/zhen1/da4 !",
+      "de": "Diese Stadt hat sich wirklich sehr verändert!",
+      "lit": "Die Veränderungen dieser Stadt sind wirklich groß!",
+      "of": "h3-l45-s09"
+    },
+    {
+      "id": "h3-l45-s16",
+      "zh": "以前很多人看报纸。",
+      "words": [
+        "以前|yi3 qian2",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "看|kan4",
+        "报纸|bao4 zhi3"
+      ],
+      "spoken": "yi3 qian2/hen3/duo1/ren2/kan4/bao4 zhi3 .",
+      "de": "Früher haben viele Leute Zeitung gelesen.",
+      "alt": [
+        "很多人以前看报纸。"
+      ]
+    },
+    {
+      "id": "h3-l45-s17",
+      "zh": "现在看报纸的人少了。",
+      "words": [
+        "现在|xian4 zai4",
+        "看|kan4",
+        "报纸|bao4 zhi3",
+        "的|de5",
+        "人|ren2",
+        "少|shao3",
+        "了|le5"
+      ],
+      "spoken": "xian4 zai4/kan4/bao4 zhi3/de5/ren2/shao3/le5 .",
+      "de": "Heute lesen weniger Leute Zeitung.",
+      "lit": "Die Leute, die Zeitung lesen, sind jetzt weniger geworden."
+    },
+    {
+      "id": "h3-l45-s18",
+      "zh": "手机影响了我们的生活。",
+      "words": [
+        "手机|shou3 ji1",
+        "影响|ying3 xiang3",
+        "了|le5",
+        "我们|wo3 men5",
+        "的|de5",
+        "生活|sheng1 huo2"
+      ],
+      "spoken": "shou3 ji1/ying2 xiang3/le5/wo3 men5/de5/sheng1 huo2 .",
+      "de": "Das Handy hat unser Leben beeinflusst."
+    },
+    {
+      "id": "h3-l45-s19",
+      "zh": "他的爸爸对他的影响很大。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "对|dui4",
+        "他|ta1",
+        "的|de5",
+        "影响|ying3 xiang3",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "ta1/de5/ba4 ba5/dui4/ta1/de5/ying2 xiang2/hen3/da4 .",
+      "de": "Sein Vater hat ihn stark geprägt.",
+      "lit": "Der Einfluss seines Vaters auf ihn ist groß."
+    },
+    {
+      "id": "h3-l45-s20",
+      "zh": "他主要在晚上开车。",
+      "words": [
+        "他|ta1",
+        "主要|zhu3 yao4",
+        "在|zai4",
+        "晚上|wan3 shang5",
+        "开车|kai1 che1"
+      ],
+      "spoken": "ta1/zhu3 yao4/zai4/wan3 shang5/kai1 che1 .",
+      "de": "Er fährt hauptsächlich abends.",
+      "lit": "Er fährt hauptsächlich am Abend Auto."
+    },
+    {
+      "id": "h3-l45-s21",
+      "zh": "我主要在网上看新闻。",
+      "words": [
+        "我|wo3",
+        "主要|zhu3 yao4",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "看|kan4",
+        "新闻|xin1 wen2"
+      ],
+      "spoken": "wo2/zhu3 yao4/zai4/wang3 shang5/kan4/xin1 wen2 .",
+      "de": "Nachrichten lese ich hauptsächlich im Internet.",
+      "lit": "Ich lese hauptsächlich im Internet Nachrichten."
+    },
+    {
+      "id": "h3-l45-s22",
+      "zh": "爷爷每天早上都看报纸。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "都|dou1",
+        "看|kan4",
+        "报纸|bao4 zhi3"
+      ],
+      "spoken": "ye2 ye5/mei3/tian1/zao3 shang5/dou1/kan4/bao4 zhi3 .",
+      "de": "Opa liest jeden Morgen Zeitung.",
+      "alt": [
+        "每天早上爷爷都看报纸。",
+        "每天爷爷早上都看报纸。"
+      ]
+    },
+    {
+      "id": "h3-l45-v03",
+      "zh": "以前很多人骑自行车。",
+      "words": [
+        "以前|yi3 qian2",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "骑|qi2",
+        "自行车|zi4 xing2 che1"
+      ],
+      "spoken": "yi3 qian2/hen3/duo1/ren2/qi2/zi4 xing2 che1 .",
+      "de": "Früher sind viele Leute Rad gefahren.",
+      "alt": [
+        "很多人以前骑自行车。"
+      ],
+      "of": "h3-l45-s16"
+    },
+    {
+      "id": "h3-l45-s23",
+      "zh": "一般来说，大城市的东西比较贵。",
+      "words": [
+        "一般|yi4 ban1",
+        "来|lai2",
+        "说|shuo1",
+        "大|da4",
+        "城市|cheng2 shi4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "比较|bi3 jiao4",
+        "贵|gui4"
+      ],
+      "spoken": "yi4 ban1/lai2/shuo1 , da4/cheng2 shi4/de5/dong1 xi5/bi3 jiao4/gui4 .",
+      "de": "Im Allgemeinen ist in Großstädten alles ziemlich teuer.",
+      "lit": "Im Allgemeinen sind die Dinge in großen Städten ziemlich teuer."
+    },
+    {
+      "id": "h3-l45-s24",
+      "zh": "一般来说，学汉语要多听多说。",
+      "words": [
+        "一般|yi4 ban1",
+        "来|lai2",
+        "说|shuo1",
+        "学|xue2",
+        "汉语|han4 yu3",
+        "要|yao4",
+        "多|duo1",
+        "听|ting1",
+        "多|duo1",
+        "说|shuo1"
+      ],
+      "spoken": "yi4 ban1/lai2/shuo1 , xue2/han4 yu3/yao4/duo1/ting1/duo1/shuo1 .",
+      "de": "Im Allgemeinen muss man beim Chinesischlernen viel hören und sprechen.",
+      "lit": "Im Allgemeinen muss man, um Chinesisch zu lernen, viel hören und viel sprechen."
+    },
+    {
+      "id": "h3-l45-s25",
+      "zh": "我一般在家吃早饭。",
+      "words": [
+        "我|wo3",
+        "一般|yi4 ban1",
+        "在|zai4",
+        "家|jia1",
+        "吃|chi1",
+        "早饭|zao3 fan4"
+      ],
+      "spoken": "wo3/yi4 ban1/zai4/jia1/chi1/zao3 fan4 .",
+      "de": "Normalerweise frühstücke ich zu Hause.",
+      "lit": "Ich esse normalerweise zu Hause Frühstück."
+    },
+    {
+      "id": "h3-l45-s26",
+      "zh": "一般来说，北京的秋天很少下雨。",
+      "words": [
+        "一般|yi4 ban1",
+        "来|lai2",
+        "说|shuo1",
+        "北京|bei3 jing1",
+        "的|de5",
+        "秋天|qiu1 tian1",
+        "很|hen3",
+        "少|shao3",
+        "下|xia4",
+        "雨|yu3"
+      ],
+      "spoken": "yi4 ban1/lai2/shuo1 , bei3 jing1/de5/qiu1 tian1/hen2/shao3/xia4/yu3 .",
+      "de": "Im Allgemeinen regnet es in Peking im Herbst selten.",
+      "lit": "Im Allgemeinen regnet es im Pekinger Herbst sehr wenig."
+    },
+    {
+      "id": "h3-l45-s27",
+      "zh": "你一般几点睡觉？",
+      "words": [
+        "你|ni3",
+        "一般|yi4 ban1",
+        "几|ji3",
+        "点|dian3",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "ni3/yi4 ban1/ji2/dian3/shui4 jiao4 ?",
+      "de": "Wann gehst du normalerweise schlafen?",
+      "lit": "Um wie viel Uhr schläfst du normalerweise?"
+    },
+    {
+      "id": "h3-l45-v04",
+      "zh": "我一般在家吃午饭。",
+      "words": [
+        "我|wo3",
+        "一般|yi4 ban1",
+        "在|zai4",
+        "家|jia1",
+        "吃|chi1",
+        "午饭|wu3 fan4"
+      ],
+      "spoken": "wo3/yi4 ban1/zai4/jia1/chi1/wu3 fan4 .",
+      "de": "Normalerweise esse ich zu Hause zu Mittag.",
+      "lit": "Ich esse normalerweise zu Hause Mittagessen.",
+      "of": "h3-l45-s25"
+    },
+    {
+      "id": "h3-l45-s28",
+      "zh": "以前这条街上都是自行车，现在都是汽车。",
+      "words": [
+        "以前|yi3 qian2",
+        "这|zhe4",
+        "条|tiao2",
+        "街|jie1",
+        "上|shang4",
+        "都|dou1",
+        "是|shi4",
+        "自行车|zi4 xing2 che1",
+        "现在|xian4 zai4",
+        "都|dou1",
+        "是|shi4",
+        "汽车|qi4 che1"
+      ],
+      "spoken": "yi3 qian2/zhe4/tiao2/jie1/shang4/dou1/shi4/zi4 xing2 che1 , xian4 zai4/dou1/shi4/qi4 che1 .",
+      "de": "Früher waren auf dieser Straße nur Fahrräder, heute nur Autos.",
+      "lit": "Früher waren auf dieser Straße alles Fahrräder, jetzt alles Autos."
+    },
+    {
+      "id": "h3-l45-s29",
+      "zh": "浩然的爸爸什么都知道。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "什么|shen2 me5",
+        "都|dou1",
+        "知道|zhi1 dao4"
+      ],
+      "spoken": "hao4 ran2/de5/ba4 ba5/shen2 me5/dou1/zhi1 dao4 .",
+      "de": "Haorans Vater weiß einfach alles.",
+      "lit": "Haorans Vater weiß alles."
+    },
+    {
+      "id": "h3-l45-s30",
+      "zh": "以前这儿没有地铁。",
+      "words": [
+        "以前|yi3 qian2",
+        "这儿|zhe4 r5",
+        "没有|mei2 you3",
+        "地铁|di4 tie3"
+      ],
+      "spoken": "yi3 qian2/zhe4 r5/mei2 you3/di4 tie3 .",
+      "de": "Früher gab es hier keine U-Bahn."
+    },
+    {
+      "id": "h3-l45-s31",
+      "zh": "你觉得北京的环境怎么样？",
+      "words": [
+        "你|ni3",
+        "觉得|jue2 de5",
+        "北京|bei3 jing1",
+        "的|de5",
+        "环境|huan2 jing4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/jue2 de5/bei3 jing1/de5/huan2 jing4/zen3 me5 yang4 ?",
+      "de": "Wie findest du die Umwelt in Peking?"
+    },
+    {
+      "id": "h3-l46-s01",
+      "zh": "丽娜在给妹妹写信。",
+      "words": [
+        "丽娜|li4 na4",
+        "在|zai4",
+        "给|gei3",
+        "妹妹|mei4 mei5",
+        "写|xie3",
+        "信|xin4"
+      ],
+      "spoken": "li4 na4/zai4/gei3/mei4 mei5/xie3/xin4 .",
+      "de": "Lena schreibt gerade ihrer kleinen Schwester einen Brief."
+    },
+    {
+      "id": "h3-l46-s02",
+      "zh": "现在很少有人写信了。",
+      "words": [
+        "现在|xian4 zai4",
+        "很|hen3",
+        "少|shao3",
+        "有|you3",
+        "人|ren2",
+        "写|xie3",
+        "信|xin4",
+        "了|le5"
+      ],
+      "spoken": "xian4 zai4/hen2/shao2/you3/ren2/xie3/xin4/le5 .",
+      "de": "Heute schreibt kaum noch jemand Briefe.",
+      "lit": "Jetzt gibt es sehr wenige Leute, die Briefe schreiben."
+    },
+    {
+      "id": "h3-l46-s03",
+      "zh": "我要一张纸。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "一|yi1",
+        "张|zhang1",
+        "纸|zhi3"
+      ],
+      "spoken": "wo3/yao4/yi4/zhang1/zhi3 .",
+      "de": "Ich brauche ein Blatt Papier.",
+      "lit": "Ich möchte ein Blatt Papier."
+    },
+    {
+      "id": "h3-l46-s04",
+      "zh": "她在信里放了几张照片。",
+      "words": [
+        "她|ta1",
+        "在|zai4",
+        "信|xin4",
+        "里|li3",
+        "放|fang4",
+        "了|le5",
+        "几|ji3",
+        "张|zhang1",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "ta1/zai4/xin4/li3/fang4/le5/ji3/zhang1/zhao4 pian4 .",
+      "de": "Sie hat ein paar Fotos in den Brief gelegt."
+    },
+    {
+      "id": "h3-l46-s05",
+      "zh": "丽娜的妹妹很喜欢收到信。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妹妹|mei4 mei5",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "收到|shou1 dao4",
+        "信|xin4"
+      ],
+      "spoken": "li4 na4/de5/mei4 mei5/hen2/xi3 huan5/shou1 dao4/xin4 .",
+      "de": "Lenas Schwester bekommt sehr gern Briefe."
+    },
+    {
+      "id": "h3-l46-s06",
+      "zh": "这张纸太小了。",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "纸|zhi3",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5"
+      ],
+      "spoken": "zhe4/zhang1/zhi3/tai4/xiao3/le5 .",
+      "de": "Dieses Blatt Papier ist zu klein."
+    },
+    {
+      "id": "h3-l46-s07",
+      "zh": "你有纸和笔吗？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "纸|zhi3",
+        "和|he2",
+        "笔|bi3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/you2/zhi3/he2/bi3/ma5 ?",
+      "de": "Hast du Papier und einen Stift?"
+    },
+    {
+      "id": "h3-l46-v01",
+      "zh": "丽娜在给爸爸妈妈写信。",
+      "words": [
+        "丽娜|li4 na4",
+        "在|zai4",
+        "给|gei3",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "写|xie3",
+        "信|xin4"
+      ],
+      "spoken": "li4 na4/zai4/gei3/ba4 ba5/ma1 ma5/xie3/xin4 .",
+      "de": "Lena schreibt gerade ihren Eltern einen Brief.",
+      "lit": "Lena schreibt gerade Papa und Mama einen Brief.",
+      "of": "h3-l46-s01"
+    },
+    {
+      "id": "h3-l46-s08",
+      "zh": "我给妹妹写了一封信。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "妹妹|mei4 mei5",
+        "写|xie3",
+        "了|le5",
+        "一|yi1",
+        "封|feng1",
+        "信|xin4"
+      ],
+      "spoken": "wo2/gei3/mei4 mei5/xie3/le5/yi4/feng1/xin4 .",
+      "de": "Ich habe meiner kleinen Schwester einen Brief geschrieben."
+    },
+    {
+      "id": "h3-l46-s09",
+      "zh": "这封信有三页。",
+      "words": [
+        "这|zhe4",
+        "封|feng1",
+        "信|xin4",
+        "有|you3",
+        "三|san1",
+        "页|ye4"
+      ],
+      "spoken": "zhe4/feng1/xin4/you3/san1/ye4 .",
+      "de": "Dieser Brief hat drei Seiten."
+    },
+    {
+      "id": "h3-l46-s10",
+      "zh": "最后一段是用汉语写的。",
+      "words": [
+        "最后|zui4 hou4",
+        "一|yi1",
+        "段|duan4",
+        "是|shi4",
+        "用|yong4",
+        "汉语|han4 yu3",
+        "写|xie3",
+        "的|de5"
+      ],
+      "spoken": "zui4 hou4/yi2/duan4/shi4/yong4/han4 yu2/xie3/de5 .",
+      "de": "Der letzte Absatz ist auf Chinesisch geschrieben.",
+      "lit": "Der letzte Abschnitt ist mit Chinesisch geschrieben."
+    },
+    {
+      "id": "h3-l46-s11",
+      "zh": "写完信，丽娜还有一节课。",
+      "words": [
+        "写|xie3",
+        "完|wan2",
+        "信|xin4",
+        "丽娜|li4 na4",
+        "还|hai2",
+        "有|you3",
+        "一|yi1",
+        "节|jie2",
+        "课|ke4"
+      ],
+      "spoken": "xie3/wan2/xin4 , li4 na4/hai2/you3/yi4/jie2/ke4 .",
+      "de": "Nach dem Brief hat Lena noch eine Unterrichtsstunde.",
+      "lit": "Nachdem sie den Brief fertig geschrieben hat, hat Lena noch eine Stunde Unterricht."
+    },
+    {
+      "id": "h3-l46-s12",
+      "zh": "我要把这封信寄到汉堡。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "把|ba3",
+        "这|zhe4",
+        "封|feng1",
+        "信|xin4",
+        "寄|ji4",
+        "到|dao4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "wo3/yao4/ba3/zhe4/feng1/xin4/ji4/dao4/han4 bao3 .",
+      "de": "Ich will diesen Brief nach Hamburg schicken."
+    },
+    {
+      "id": "h3-l46-s13",
+      "zh": "一封信寄到德国要多长时间？",
+      "words": [
+        "一|yi1",
+        "封|feng1",
+        "信|xin4",
+        "寄|ji4",
+        "到|dao4",
+        "德国|de2 guo2",
+        "要|yao4",
+        "多|duo1",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "yi4/feng1/xin4/ji4/dao4/de2 guo2/yao4/duo1/chang2/shi2 jian1 ?",
+      "de": "Wie lange braucht ein Brief nach Deutschland?",
+      "lit": "Wie viel Zeit braucht ein Brief, um nach Deutschland geschickt zu werden?"
+    },
+    {
+      "id": "h3-l46-s14",
+      "zh": "这一页我看不懂。",
+      "words": [
+        "这|zhe4",
+        "一|yi1",
+        "页|ye4",
+        "我|wo3",
+        "看|kan4",
+        "不|bu4",
+        "懂|dong3"
+      ],
+      "spoken": "zhe4/yi2/ye4/wo3/kan4/bu4/dong3 .",
+      "de": "Diese Seite verstehe ich nicht.",
+      "lit": "Diese Seite lese ich und verstehe sie nicht."
+    },
+    {
+      "id": "h3-l46-v02",
+      "zh": "我给妈妈写了一封信。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "写|xie3",
+        "了|le5",
+        "一|yi1",
+        "封|feng1",
+        "信|xin4"
+      ],
+      "spoken": "wo2/gei3/ma1 ma5/xie3/le5/yi4/feng1/xin4 .",
+      "de": "Ich habe meiner Mutter einen Brief geschrieben.",
+      "of": "h3-l46-s08"
+    },
+    {
+      "id": "h3-l46-s15",
+      "zh": "信里有五张秋天的照片。",
+      "words": [
+        "信|xin4",
+        "里|li3",
+        "有|you3",
+        "五|wu3",
+        "张|zhang1",
+        "秋天|qiu1 tian1",
+        "的|de5",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "xin4/li2/you2/wu3/zhang1/qiu1 tian1/de5/zhao4 pian4 .",
+      "de": "Im Brief sind fünf Herbstfotos.",
+      "lit": "Im Brief sind fünf Fotos vom Herbst."
+    },
+    {
+      "id": "h3-l46-s16",
+      "zh": "妹妹会很高兴的。",
+      "words": [
+        "妹妹|mei4 mei5",
+        "会|hui4",
+        "很|hen3",
+        "高兴|gao1 xing4",
+        "的|de5"
+      ],
+      "spoken": "mei4 mei5/hui4/hen3/gao1 xing4/de5 .",
+      "de": "Ihre Schwester wird sich sehr freuen.",
+      "lit": "Die kleine Schwester wird sehr froh sein."
+    },
+    {
+      "id": "h3-l46-s17",
+      "zh": "妹妹说，她也要给我写一封信。",
+      "words": [
+        "妹妹|mei4 mei5",
+        "说|shuo1",
+        "她|ta1",
+        "也|ye3",
+        "要|yao4",
+        "给|gei3",
+        "我|wo3",
+        "写|xie3",
+        "一|yi1",
+        "封|feng1",
+        "信|xin4"
+      ],
+      "spoken": "mei4 mei5/shuo1 , ta1/ye3/yao4/gei2/wo2/xie3/yi4/feng1/xin4 .",
+      "de": "Meine Schwester sagt, sie will mir auch einen Brief schreiben.",
+      "lit": "Die kleine Schwester sagt, sie will mir auch einen Brief schreiben."
+    },
+    {
+      "id": "h3-l46-s18",
+      "zh": "你收到我的信了吗？",
+      "words": [
+        "你|ni3",
+        "收到|shou1 dao4",
+        "我|wo3",
+        "的|de5",
+        "信|xin4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shou1 dao4/wo3/de5/xin4/le5/ma5 ?",
+      "de": "Hast du meinen Brief bekommen?"
+    },
+    {
+      "id": "h3-l46-v03",
+      "zh": "信里有三张秋天的照片。",
+      "words": [
+        "信|xin4",
+        "里|li3",
+        "有|you3",
+        "三|san1",
+        "张|zhang1",
+        "秋天|qiu1 tian1",
+        "的|de5",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "xin4/li2/you3/san1/zhang1/qiu1 tian1/de5/zhao4 pian4 .",
+      "de": "Im Brief sind drei Herbstfotos.",
+      "lit": "Im Brief sind drei Fotos vom Herbst.",
+      "of": "h3-l46-s15"
     }
   ]
 }

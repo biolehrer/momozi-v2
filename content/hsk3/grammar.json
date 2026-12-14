@@ -3937,6 +3937,216 @@
         "by": "Claude",
         "date": "2026-12-14"
       }
+    },
+    {
+      "id": "h3-g102",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Der Große Panda",
+      "summary": "Der Große Panda, 大熊猫, lebt in freier Natur nur in China, in den Bergen im Südwesten: in Sichuan, Shaanxi und Gansu.",
+      "explain": [
+        "Er ist schwarz-weiß und frisst Bambus, 竹子: die Blätter und die jungen Sprossen. In China nennt man ihn auch 国宝 (guóbǎo), „Schatz des Landes“.",
+        "In den 1980er-Jahren lebten etwa 1100 Pandas in freier Natur, heute sind es fast 1900. Darum gilt er in China seit 2021 nicht mehr als stark gefährdet, sondern als gefährdet.",
+        "Ende 2025 lebten in China 808 Pandas in Zoos und Zuchtstationen. Momo aus dieser App ist übrigens kein Großer Panda, sondern ein Kleiner Panda, 小熊猫 (xiǎo xióngmāo)."
+      ],
+      "patterns": [
+        {
+          "form": "大熊猫",
+          "de": "Großer Panda"
+        },
+        {
+          "form": "竹子",
+          "de": "Bambus"
+        },
+        {
+          "form": "国宝 (guóbǎo)",
+          "de": "Schatz des Landes"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g103",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 227",
+      "title": "Jemand geht weg: 走了两个同学",
+      "summary": "Wenn irgendwo jemand oder etwas verschwindet, steht der Ort vorn. Dann kommen das Verb mit 走 oder 丢, oft 了 und zuletzt mit Zahl, wer oder was weg ist.",
+      "explain": [
+        "Wie bei 六层搬来了一家人, nur umgekehrt: Dort kommt jemand dazu, hier geht jemand weg. 草地上飞走了两只鸟 (cǎodì shàng fēizǒu le liǎng zhī niǎo): Von der Wiese sind zwei Vögel weggeflogen.",
+        "走 heißt „weg“ (飞走, 跑走), 丢 „verloren, nicht mehr da“ (跑丢 „weglaufen und verloren gehen“). Wer oder was weg ist, steht hinten und hat eine Menge: 一只 (yì zhī), 两个.",
+        "Kennt man die Person oder das Tier schon, beginnt der Satz damit: 我的猫跑丢了。 Meine Katze ist weggelaufen."
+      ],
+      "patterns": [
+        {
+          "form": "Ort + Verb + 走 / 丢 + 了 + Menge + wer oder was",
+          "de": "irgendwo verschwindet jemand oder etwas"
+        },
+        {
+          "form": "Ort + Verb + 来 + 了 + Menge + wer oder was",
+          "de": "zum Vergleich: jemand kommt dazu"
+        }
+      ],
+      "examples": [
+        "h3-l43-s21",
+        "h3-l43-s22",
+        "h3-l43-s23"
+      ],
+      "pitfalls": [
+        "Der Satz beginnt direkt mit dem Ort, meist ohne 在: 我们班里走了两个同学."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g104",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 187",
+      "title": "Immer mehr: 越来越冷",
+      "summary": "越来越 (yuè lái yuè) vor einem Adjektiv heißt „immer …er“: 天气越来越冷了。 Es wird immer kälter.",
+      "explain": [
+        "越 (yuè) kennst du aus 越 … 越 „je … desto“. 越来越 heißt wörtlich „je mehr es kommt, desto …“: Etwas wird mit der Zeit immer mehr so.",
+        "Hinter 越来越 steht ein Adjektiv oder ein Verb wie 喜欢: 学汉语的人越来越多。 Immer mehr Leute lernen Chinesisch. Am Ende steht oft 了, weil sich etwas verändert hat.",
+        "Wie bei 比 steht vor dem Adjektiv kein 很: 越来越好, nicht 越来越很好."
+      ],
+      "patterns": [
+        {
+          "form": "越来越 + Adjektiv (+ 了)",
+          "de": "immer …er"
+        },
+        {
+          "form": "越来越 + 喜欢 / 想 …",
+          "de": "immer mehr mögen, immer mehr wollen"
+        }
+      ],
+      "examples": [
+        "h3-l44-s08",
+        "h3-l44-s09",
+        "h3-l44-s10"
+      ],
+      "pitfalls": [
+        "Kein 很 dazwischen: 越来越冷, nicht 越来越很冷."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g105",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 160",
+      "title": "Zählwörter für Tiere: 一头牛, 一只 (yì zhī) 羊",
+      "summary": "头 (tóu) zählt großes Vieh wie Kühe, 只 (zhī) kleinere Tiere und Vögel: 一头牛 „eine Kuh“, 一只羊 (yì zhī yáng) „ein Schaf“.",
+      "explain": [
+        "头 kennst du als „Kopf“. Als Zählwort steht es bei Kühen und Rindern: 两头牛 „zwei Kühe“.",
+        "只 (zhī) steht bei den meisten Tieren: 一只猫 (yì zhī māo), 一只大熊猫 (yì zhī dàxióngmāo). Für Hunde und Fische hört man oft auch 条: 一条鱼 „ein Fisch“.",
+        "Für Pferde gibt es ein eigenes Zählwort, 匹 (pǐ): 一匹马 (yì pǐ mǎ) „ein Pferd“. Wer es nicht weiß, kann auch 只 (zhī) sagen, das versteht jeder."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 头 + 牛",
+          "de": "Kühe, Rinder"
+        },
+        {
+          "form": "Zahl + 只 (zhī) + Tier",
+          "de": "Schafe, Katzen, Vögel und die meisten Tiere"
+        },
+        {
+          "form": "一匹马 (yì pǐ mǎ)",
+          "de": "ein Pferd"
+        }
+      ],
+      "examples": [
+        "h3-l44-s22",
+        "h3-l44-s23",
+        "h3-l44-s24"
+      ],
+      "pitfalls": [
+        "Als Zählwort spricht man 只 (zhī), als „nur“ dagegen 只 (zhǐ): 一只羊 (yì zhī yáng), 只有 (zhǐyǒu)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g106",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 190",
+      "title": "Im Allgemeinen: 一般来说",
+      "summary": "一般来说 (yìbān lái shuō) am Satzanfang heißt „im Allgemeinen, in der Regel“: 一般来说，大城市的东西比较贵。",
+      "explain": [
+        "Mit 一般来说 sagst du, was meistens so ist, auch wenn es Ausnahmen gibt. Danach folgt ein Komma und die Aussage: 一般来说，学汉语要多听多说。",
+        "一般 allein steht wie 平时 vor dem Verb und heißt „normalerweise“: 我一般在家吃早饭。 Normalerweise frühstücke ich zu Hause.",
+        "一般来说 sagt etwas über viele Menschen oder Dinge, 一般 vor dem Verb meist über die eigenen Gewohnheiten."
+      ],
+      "patterns": [
+        {
+          "form": "一般来说，+ Aussage",
+          "de": "im Allgemeinen …"
+        },
+        {
+          "form": "Person + 一般 + Verb",
+          "de": "normalerweise …"
+        }
+      ],
+      "examples": [
+        "h3-l45-s23",
+        "h3-l45-s24",
+        "h3-l45-s25"
+      ],
+      "pitfalls": [
+        "Vor einem Nomen heißt 一般 „gewöhnlich, durchschnittlich“ (一般的人). Im Kurs übst du es als „normalerweise“ und in 一般来说."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g107",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 160",
+      "title": "Zählwörter beim Lesen und Lernen: 一封信, 一页, 一段, 一节课",
+      "summary": "封 (fēng) zählt Briefe: 一封信. Beim Lesen und Lernen zählt man mit 页 (Seiten), 句 (Sätze), 段 (Abschnitte) und 节 (Unterrichtsstunden).",
+      "explain": [
+        "Wie 张 bei Papier und Fotos steht 封 vor dem Brief: 我给妹妹写了一封信。 Ich habe meiner kleinen Schwester einen Brief geschrieben.",
+        "页, 句 und 段 kennst du schon: 第三页 „Seite drei“, 一句一句地读 (yí jù yí jù de dú) „Satz für Satz lesen“, 这段课文 „dieser Abschnitt des Texts“. Sie zählen, wie viel man liest oder schreibt: 这封信有三页。",
+        "节 zählt Unterrichtsstunden: 一节课 „eine Unterrichtsstunde“, 两节课 (liǎng jié kè) „zwei Stunden“."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl / 这 / 那 + 封 + 信",
+          "de": "Briefe"
+        },
+        {
+          "form": "Zahl + 页 / 句 / 段",
+          "de": "Seiten, Sätze, Abschnitte"
+        },
+        {
+          "form": "Zahl + 节 + 课",
+          "de": "Unterrichtsstunden"
+        }
+      ],
+      "examples": [
+        "h3-l46-s08",
+        "h3-l46-s09",
+        "h3-l46-s10",
+        "h3-l46-s11"
+      ],
+      "pitfalls": [
+        "Den Brief selbst zählt man mit 封, das Blatt Papier mit 张: 一封信, 一张纸."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

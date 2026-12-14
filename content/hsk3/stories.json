@@ -4395,6 +4395,423 @@
         "by": "Claude",
         "date": "2026-12-14"
       }
+    },
+    {
+      "id": "h3-st11",
+      "title": "Die Pandas schlafen",
+      "scene": "Ein Samstag im Zoo. Lena ist mit Pauls Kindern bei den Großen Pandas.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st11-01",
+          "zh": "周末，丽娜带保罗的两个孩子去动物园。",
+          "words": [
+            "周末|zhou1 mo4",
+            "丽娜|li4 na4",
+            "带|dai4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "两|liang3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "去|qu4",
+            "动物园|dong4 wu4 yuan2"
+          ],
+          "spoken": "zhou1 mo4 , li4 na4/dai4/bao3 luo2/de5/liang3/ge5/hai2 zi5/qu4/dong4 wu4 yuan2 .",
+          "de": "Am Wochenende geht Lena mit Pauls beiden Kindern in den Zoo.",
+          "lit": "Am Wochenende nimmt Lena Pauls zwei Kinder in den Zoo mit."
+        },
+        {
+          "id": "h3-st11-02",
+          "zh": "孩子们最想看的动物是大熊猫。",
+          "words": [
+            "孩子|hai2 zi5",
+            "们|men5",
+            "最|zui4",
+            "想|xiang3",
+            "看|kan4",
+            "的|de5",
+            "动物|dong4 wu4",
+            "是|shi4",
+            "大熊猫|da4 xiong2 mao1"
+          ],
+          "spoken": "hai2 zi5/men5/zui4/xiang3/kan4/de5/dong4 wu4/shi4/da4 xiong2 mao1 .",
+          "de": "Am liebsten wollen die Kinder die Großen Pandas sehen.",
+          "lit": "Das Tier, das die Kinder am meisten sehen wollen, ist der Große Panda."
+        },
+        {
+          "id": "h3-st11-03",
+          "zh": "所以他们先去了大熊猫那儿。",
+          "words": [
+            "所以|suo3 yi3",
+            "他们|ta1 men5",
+            "先|xian1",
+            "去|qu4",
+            "了|le5",
+            "大熊猫|da4 xiong2 mao1",
+            "那儿|na4 r5"
+          ],
+          "spoken": "suo2 yi3/ta1 men5/xian1/qu4/le5/da4 xiong2 mao1/na4 r5 .",
+          "de": "Darum gehen sie zuerst zu den Pandas.",
+          "lit": "Darum sind sie zuerst zu den Großen Pandas gegangen."
+        },
+        {
+          "id": "h3-st11-04",
+          "para": true,
+          "zh": "可是两只大熊猫都在睡觉，一动也不动。",
+          "words": [
+            "可是|ke3 shi4",
+            "两|liang3",
+            "只|zhi1",
+            "大熊猫|da4 xiong2 mao1",
+            "都|dou1",
+            "在|zai4",
+            "睡觉|shui4 jiao4",
+            "一|yi1",
+            "动|dong4",
+            "也|ye3",
+            "不|bu4",
+            "动|dong4"
+          ],
+          "spoken": "ke3 shi4/liang3/zhi1/da4 xiong2 mao1/dou1/zai4/shui4 jiao4 , yi2/dong4/ye3/bu2/dong4 .",
+          "de": "Doch beide Pandas schlafen und rühren sich nicht.",
+          "lit": "Aber die zwei Großen Pandas schlafen beide und bewegen sich kein bisschen."
+        },
+        {
+          "id": "h3-st11-05",
+          "zh": "孩子们等了半个小时，又等了半个小时。",
+          "words": [
+            "孩子|hai2 zi5",
+            "们|men5",
+            "等|deng3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "又|you4",
+            "等|deng3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "hai2 zi5/men5/deng3/le5/ban4/ge5/xiao3 shi2 , you4/deng3/le5/ban4/ge5/xiao3 shi2 .",
+          "de": "Die Kinder warten eine halbe Stunde und dann noch eine halbe Stunde.",
+          "lit": "Die Kinder haben eine halbe Stunde gewartet und wieder eine halbe Stunde gewartet."
+        },
+        {
+          "id": "h3-st11-06",
+          "zh": "保罗的女儿问丽娜，大熊猫是不是病了。",
+          "words": [
+            "保罗|bao3 luo2",
+            "的|de5",
+            "女儿|nv3 er2",
+            "问|wen4",
+            "丽娜|li4 na4",
+            "大熊猫|da4 xiong2 mao1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "病|bing4",
+            "了|le5"
+          ],
+          "spoken": "bao3 luo2/de5/nv3 er2/wen4/li4 na4 , da4 xiong2 mao1/shi4/bu5/shi4/bing4/le5 .",
+          "de": "Pauls Tochter fragt Lena, ob die Pandas krank sind.",
+          "lit": "Pauls Tochter fragt Lena, ob die Großen Pandas krank geworden sind."
+        },
+        {
+          "id": "h3-st11-07",
+          "zh": "丽娜告诉她，大熊猫很喜欢睡觉。",
+          "words": [
+            "丽娜|li4 na4",
+            "告诉|gao4 su5",
+            "她|ta1",
+            "大熊猫|da4 xiong2 mao1",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "li4 na4/gao4 su5/ta1 , da4 xiong2 mao1/hen2/xi3 huan5/shui4 jiao4 .",
+          "de": "Lena erklärt ihr, dass Pandas eben sehr gern schlafen.",
+          "lit": "Lena sagt ihr, dass Große Pandas sehr gern schlafen."
+        },
+        {
+          "id": "h3-st11-08",
+          "para": true,
+          "zh": "一个小时以后，大家都累了，就去看别的动物了。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "以后|yi3 hou4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "累|lei4",
+            "了|le5",
+            "就|jiu4",
+            "去|qu4",
+            "看|kan4",
+            "别的|bie2 de5",
+            "动物|dong4 wu4",
+            "了|le5"
+          ],
+          "spoken": "yi2/ge5/xiao3 shi2/yi3 hou4 , da4 jia1/dou1/lei4/le5 , jiu4/qu4/kan4/bie2 de5/dong4 wu4/le5 .",
+          "de": "Nach einer Stunde sind alle müde und gehen weiter zu den anderen Tieren.",
+          "lit": "Nach einer Stunde sind alle müde geworden und sind dann andere Tiere anschauen gegangen."
+        },
+        {
+          "id": "h3-st11-09",
+          "zh": "丽娜走在最后面。",
+          "words": [
+            "丽娜|li4 na4",
+            "走|zou3",
+            "在|zai4",
+            "最后|zui4 hou4",
+            "面|mian4"
+          ],
+          "spoken": "li4 na4/zou3/zai4/zui4 hou4/mian4 .",
+          "de": "Lena geht ganz hinten.",
+          "lit": "Lena geht am hintersten."
+        },
+        {
+          "id": "h3-st11-10",
+          "zh": "孩子们刚走，一只大熊猫就起来了，开始吃竹子。",
+          "words": [
+            "孩子|hai2 zi5",
+            "们|men5",
+            "刚|gang1",
+            "走|zou3",
+            "一|yi1",
+            "只|zhi1",
+            "大熊猫|da4 xiong2 mao1",
+            "就|jiu4",
+            "起来|qi3 lai2",
+            "了|le5",
+            "开始|kai1 shi3",
+            "吃|chi1",
+            "竹子|zhu2 zi5"
+          ],
+          "spoken": "hai2 zi5/men5/gang1/zou3 , yi4/zhi1/da4 xiong2 mao1/jiu4/qi3 lai5/le5 , kai1 shi3/chi1/zhu2 zi5 .",
+          "de": "Kaum sind die Kinder weg, steht einer der Pandas auf und fängt an, Bambus zu fressen.",
+          "lit": "Die Kinder sind gerade gegangen, da steht ein Großer Panda auf und beginnt, Bambus zu essen."
+        },
+        {
+          "id": "h3-st11-11",
+          "zh": "丽娜看见了，可是她没有告诉孩子们。",
+          "words": [
+            "丽娜|li4 na4",
+            "看见|kan4 jian4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "没有|mei2 you3",
+            "告诉|gao4 su5",
+            "孩子|hai2 zi5",
+            "们|men5"
+          ],
+          "spoken": "li4 na4/kan4 jian4/le5 , ke3 shi4/ta1/mei2 you3/gao4 su5/hai2 zi5/men5 .",
+          "de": "Lena sieht es, aber sie erzählt den Kindern nichts davon.",
+          "lit": "Lena hat es gesehen, aber sie hat es den Kindern nicht gesagt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welches Tier wollen die Kinder am liebsten sehen?",
+          "options": [
+            "den Großen Panda",
+            "die Pferde",
+            "die Vögel"
+          ],
+          "answer": 0,
+          "at": "h3-st11-02"
+        },
+        {
+          "q": "Was fragt Pauls Tochter?",
+          "options": [
+            "ob die Pandas krank sind",
+            "wo die Pandas wohnen",
+            "wann sie nach Hause gehen"
+          ],
+          "answer": 0,
+          "at": "h3-st11-06"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st11-04",
+          "at": "h3-st11-07",
+          "q": {
+            "id": "h3-st11-q1",
+            "zh": "孩子们等了多长时间？大熊猫呢？",
+            "words": [
+              "孩子|hai2 zi5",
+              "们|men5",
+              "等|deng3",
+              "了|le5",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1",
+              "大熊猫|da4 xiong2 mao1",
+              "呢|ne5"
+            ],
+            "spoken": "hai2 zi5/men5/deng3/le5/duo1/chang2/shi2 jian1 ? da4 xiong2 mao1/ne5 ?",
+            "de": "Wie lange warten die Kinder? Und die Pandas?"
+          },
+          "options": [
+            {
+              "id": "h3-st11-q1a",
+              "zh": "一个小时，大熊猫一直在睡觉。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "大熊猫|da4 xiong2 mao1",
+                "一直|yi4 zhi2",
+                "在|zai4",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "yi2/ge5/xiao3 shi2 , da4 xiong2 mao1/yi4 zhi2/zai4/shui4 jiao4 .",
+              "de": "Eine Stunde, und die Pandas schlafen die ganze Zeit."
+            },
+            {
+              "id": "h3-st11-q1b",
+              "zh": "半个小时，大熊猫在吃竹子。",
+              "words": [
+                "半|ban4",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "大熊猫|da4 xiong2 mao1",
+                "在|zai4",
+                "吃|chi1",
+                "竹子|zhu2 zi5"
+              ],
+              "spoken": "ban4/ge5/xiao3 shi2 , da4 xiong2 mao1/zai4/chi1/zhu2 zi5 .",
+              "de": "Eine halbe Stunde, und die Pandas fressen Bambus."
+            },
+            {
+              "id": "h3-st11-q1c",
+              "zh": "一个小时，大熊猫在草地上跑。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "大熊猫|da4 xiong2 mao1",
+                "在|zai4",
+                "草地|cao3 di4",
+                "上|shang4",
+                "跑|pao3"
+              ],
+              "spoken": "yi2/ge5/xiao3 shi2 , da4 xiong2 mao1/zai4/cao3 di4/shang4/pao3 .",
+              "de": "Eine Stunde, und die Pandas laufen auf der Wiese herum."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum gehen alle nach einer Stunde weiter?",
+          "options": [
+            "Sie sind müde.",
+            "Der Zoo macht zu.",
+            "Es regnet."
+          ],
+          "answer": 0,
+          "at": "h3-st11-08"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st11-08",
+            "h3-st11-09",
+            "h3-st11-10"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-st11-10",
+          "q": {
+            "id": "h3-st11-q2",
+            "zh": "孩子们走了以后，一只大熊猫做了什么？",
+            "words": [
+              "孩子|hai2 zi5",
+              "们|men5",
+              "走|zou3",
+              "了|le5",
+              "以后|yi3 hou4",
+              "一|yi1",
+              "只|zhi1",
+              "大熊猫|da4 xiong2 mao1",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hai2 zi5/men5/zou3/le5/yi3 hou4 , yi4/zhi1/da4 xiong2 mao1/zuo4/le5/shen2 me5 ?",
+            "de": "Was macht einer der Pandas, als die Kinder weg sind?"
+          },
+          "options": [
+            {
+              "id": "h3-st11-q2a",
+              "zh": "它起来吃竹子了。",
+              "words": [
+                "它|ta1",
+                "起来|qi3 lai2",
+                "吃|chi1",
+                "竹子|zhu2 zi5",
+                "了|le5"
+              ],
+              "spoken": "ta1/qi3 lai5/chi1/zhu2 zi5/le5 .",
+              "de": "Er steht auf und frisst Bambus."
+            },
+            {
+              "id": "h3-st11-q2b",
+              "zh": "它又睡觉了。",
+              "words": [
+                "它|ta1",
+                "又|you4",
+                "睡觉|shui4 jiao4",
+                "了|le5"
+              ],
+              "spoken": "ta1/you4/shui4 jiao4/le5 .",
+              "de": "Er schläft wieder."
+            },
+            {
+              "id": "h3-st11-q2c",
+              "zh": "它跑到草地上去了。",
+              "words": [
+                "它|ta1",
+                "跑|pao3",
+                "到|dao4",
+                "草地|cao3 di4",
+                "上去|shang4 qu4",
+                "了|le5"
+              ],
+              "spoken": "ta1/pao3/dao4/cao3 di4/shang4 qu5/le5 .",
+              "de": "Er läuft auf die Wiese."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st11-10",
+          "gap": 10,
+          "wrong": [
+            "身高|shen1 gao1",
+            "大人|da4 ren5"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "大熊猫|da4 xiong2 mao1",
+            "动物园|dong4 wu4 yuan2",
+            "竹子|zhu2 zi5",
+            "动物|dong4 wu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

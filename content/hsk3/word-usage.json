@@ -7,7 +7,6 @@
   "usage": {
     "方便|fang1 bian4": "Praktisch, gut gelegen: 小区离学校很近，很方便。 Bequem zum Sitzen oder Liegen heißt dagegen 舒服.",
     "骑|qi2": "Auf etwas sitzend selbst fahren, etwa Rad: 骑自行车. Als Fahrgast im Bus oder Taxi heißt es 坐, am Steuer eines Autos 开.",
-    "马路|ma3 lu4": "Die Straße mit Fahrbahn, auf der Autos fahren: 过马路 (guò mǎlù) „über die Straße gehen“. 路 heißt allgemeiner „Weg, Straße“.",
     "不见|bu2 jian4": "„Weg, verschwunden“, meist mit 了: 我的自行车不见了！ Nicht sehen heißt 没看见.",
     "急|ji2": "Eilig, dringend: 这件事很急。 Auch „ungeduldig, nervös“: 你别急！",
     "行|xing2": "„Geht, in Ordnung“: 这样行吗？—— 行！ „Geht nicht“ heißt 不行.",
@@ -1297,6 +1296,79 @@
           ]
         }
       ]
+    },
+    {
+      "id": "strasse",
+      "de": "Straße, Weg",
+      "lines": [
+        {
+          "words": [
+            "路|lu4"
+          ],
+          "text": "„Weg, Straße“ ganz allgemein: 路上 „unterwegs“. Auch die Buslinie: 十四路 „Linie 14“.",
+          "cue": "Weg, Straße allgemein; Buslinie"
+        },
+        {
+          "words": [
+            "马路|ma3 lu4"
+          ],
+          "text": "Die Fahrbahn, auf der Autos fahren: 过马路 (guò mǎlù) „über die Straße gehen“.",
+          "cue": "Fahrbahn"
+        },
+        {
+          "words": [
+            "街|jie1"
+          ],
+          "text": "Straße in der Stadt, oft mit Läden: 这条街上有很多商店。",
+          "cue": "Straße in der Stadt, mit Läden"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena nimmt den Bus, Linie 14.",
+          "answer": "路|lu4",
+          "wrong": [
+            "街|jie1",
+            "马路|ma3 lu4"
+          ]
+        },
+        {
+          "text": "Sonntags bummeln viele Leute durch die Einkaufsstraßen.",
+          "answer": "街|jie1",
+          "wrong": [
+            "马路|ma3 lu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normalerweise",
+      "de": "normalerweise",
+      "lines": [
+        {
+          "words": [
+            "平时|ping2 shi2"
+          ],
+          "text": "An gewöhnlichen Tagen, im Alltag: 我平时七点起床。",
+          "cue": "an gewöhnlichen Tagen"
+        },
+        {
+          "words": [
+            "一般|yi4 ban1"
+          ],
+          "text": "In der Regel, im Allgemeinen, oft als 一般来说: 我一般不喝咖啡。",
+          "cue": "in der Regel, im Allgemeinen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Im Allgemeinen gilt: In Großstädten ist vieles teurer.“ (… 来说)",
+          "answer": "一般|yi4 ban1",
+          "wrong": [
+            "平时|ping2 shi2"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -1439,13 +1511,6 @@
         "车|che1"
       ],
       "why": "汽车 ist das Wort „Auto“, im Alltag sagt man meist 车 (开车, 坐车); 车 heißt auch allgemein „Fahrzeug“, etwa ein Fahrrad."
-    },
-    {
-      "words": [
-        "马路|ma3 lu4",
-        "路|lu4"
-      ],
-      "why": "路 heißt allgemein „Weg, Straße“ (路上 „unterwegs“, 十四路 „Linie 14“); 马路 ist die Straße mit Fahrbahn (过马路). Die Gebrauchszeile von 马路 sagt es."
     },
     {
       "words": [
@@ -1684,13 +1749,6 @@
         "完|wan2"
       ],
       "why": "结束 steht allein: „zu Ende gehen, beenden“ (考试结束了); 完 steht hinter dem Verb: „fertig“ (吃完, 做完)."
-    },
-    {
-      "words": [
-        "简单|jian3 dan1",
-        "平时|ping2 shi2"
-      ],
-      "why": "Deutsches „gewöhnlich“: 简单 heißt im Kurs „einfach“ (第一题很简单); „gewöhnlich, normalerweise“ heißt 平时 (我平时七点起床)."
     },
     {
       "words": [
@@ -2189,6 +2247,125 @@
         "得到|de2 dao4"
       ],
       "why": "Deutsches „bekommen“: 发 heißt so nur in 发烧 „Fieber bekommen“, sonst „schicken“ (发邮件). Etwas bekommen heißt 收到 oder 得到."
+    },
+    {
+      "words": [
+        "变|bian4",
+        "要|yao4",
+        "会|hui4"
+      ],
+      "why": "Deutsches „werden“: 变 heißt „sich verändern, zu etwas werden“ (天变冷了); 要 und 会 bilden die Zukunft (明天会下雨)."
+    },
+    {
+      "words": [
+        "关于|guan1 yu2",
+        "以上|yi3 shang4"
+      ],
+      "why": "Deutsches „über“ mit zwei Bedeutungen: 关于 heißt „über ein Thema“ (关于中国的书), 以上 „über, mehr als“ (十八岁以上)."
+    },
+    {
+      "words": [
+        "以上|yi3 shang4",
+        "多|duo1"
+      ],
+      "why": "以上 steht hinter der Menge: 十个以上 „zehn und mehr“; 多 steht zwischen Zahl und Zählwort: 十多个 „etwas über zehn“."
+    },
+    {
+      "words": [
+        "简单|jian3 dan1",
+        "平时|ping2 shi2",
+        "一般|yi4 ban1"
+      ],
+      "why": "Deutsches „gewöhnlich“: 简单 heißt im Kurs „einfach“ (Gruppe „einfach, leicht“); „gewöhnlich, normalerweise“ heißen 平时 und 一般."
+    },
+    {
+      "words": [
+        "附近|fu4 jin4",
+        "环境|huan2 jing4"
+      ],
+      "why": "Deutsches „Umgebung“: 附近 ist die Gegend in der Nähe (附近有超市), 环境 die Umwelt oder Lebensumgebung (这儿环境很好)."
+    },
+    {
+      "words": [
+        "公园|gong1 yuan2",
+        "花园|hua1 yuan2",
+        "园|yuan2"
+      ],
+      "why": "公园 ist ein öffentlicher Park, 花园 ein Garten; 园 steht fast nur in Wörtern (动物园)."
+    },
+    {
+      "words": [
+        "信|xin4",
+        "相信|xiang1 xin4",
+        "以为|yi3 wei2"
+      ],
+      "why": "信 übt der Kurs als „Brief“ (写信); „glauben“ heißen 相信 und, wenn man sich irrt, 以为 (Gruppe „glauben“)."
+    },
+    {
+      "words": [
+        "以下|yi3 xia4",
+        "下|xia4",
+        "下面|xia4 mian4"
+      ],
+      "why": "下 und 下面 nennen einen Ort („unter, unten“: 桌子下); 以下 eine Grenze („unter 1,20 m“) oder „Folgendes“."
+    },
+    {
+      "words": [
+        "喜爱|xi3 ai4",
+        "喜欢|xi3 huan5",
+        "爱|ai4"
+      ],
+      "why": "喜爱 heißt wie 喜欢 „mögen“, klingt aber geschrieben (受到大家的喜爱); 喜欢 und 爱 zeigt die HSK-1-Gruppe „mögen, gern“."
+    },
+    {
+      "words": [
+        "长|zhang3",
+        "发展|fa1 zhan3"
+      ],
+      "why": "Deutsches „wachsen“: 长 (zhǎng) heißt „wachsen, größer werden“ (长高了), 发展 „sich entwickeln“ (城市发展)."
+    },
+    {
+      "words": [
+        "个子|ge4 zi5",
+        "身高|shen1 gao1"
+      ],
+      "why": "身高 ist die Größe in Zahlen (身高一米八); 个子 die Statur (个子很高)."
+    },
+    {
+      "words": [
+        "季|ji4",
+        "季节|ji4 jie2"
+      ],
+      "why": "季节 steht allein (我最喜欢的季节); 季 in Wörtern (四季)."
+    },
+    {
+      "words": [
+        "城市|cheng2 shi4",
+        "市|shi4"
+      ],
+      "why": "城市 ist das Wort „Stadt“ (大城市); 市 steht in Namen und Ämtern (北京市)."
+    },
+    {
+      "words": [
+        "寄|ji4",
+        "发|fa1",
+        "送|song4"
+      ],
+      "why": "Deutsches „schicken“: 寄 schickt per Post (寄信); 发 schickt E-Mails und Nachrichten (发邮件); 送 bringt oder schenkt (送礼物)."
+    },
+    {
+      "words": [
+        "常见|chang2 jian4",
+        "经常|jing1 chang2"
+      ],
+      "why": "常见 heißt „häufig zu sehen, verbreitet“ und beschreibt etwas (这种鸟很常见); 经常 „oft“ steht vor dem Verb (经常去)."
+    },
+    {
+      "words": [
+        "了|le5",
+        "变化|bian4 hua4"
+      ],
+      "why": "了 ist ein Hilfswort, das eine Veränderung anzeigt (天冷了); das Nomen „Veränderung“ heißt 变化."
     }
   ],
   "examples": {
@@ -2274,6 +2451,9 @@
     "只有每天练，才能打得好。": "Nur wenn man jeden Tag übt, spielt man gut.",
     "名单上只有三个人。": "Auf der Liste stehen nur drei Leute.",
     "她得到了一个好机会。": "Sie hat eine gute Gelegenheit bekommen.",
-    "这个运动会受到了大家的欢迎。": "Das Sportfest ist bei allen gut angekommen."
+    "这个运动会受到了大家的欢迎。": "Das Sportfest ist bei allen gut angekommen.",
+    "这条街上有很多商店。": "In dieser Straße gibt es viele Geschäfte.",
+    "我平时七点起床。": "An normalen Tagen stehe ich um sieben auf.",
+    "我一般不喝咖啡。": "Normalerweise trinke ich keinen Kaffee."
   }
 }

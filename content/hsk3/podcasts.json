@@ -6139,6 +6139,577 @@
         "by": "Claude",
         "date": "2026-12-14"
       }
+    },
+    {
+      "id": "h3-pc11",
+      "title": "Die beste Jahreszeit",
+      "scene": "Ende November. Xinyi und Haoran reden über ihre liebste Jahreszeit.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc11-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi.",
+          "lit": "Hallo alle! Ich bin Xinyi."
+        },
+        {
+          "id": "h3-pc11-02",
+          "who": "haoran",
+          "zh": "我是浩然。秋天到了，天气越来越冷了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "秋天|qiu1 tian1",
+            "到|dao4",
+            "了|le5",
+            "天气|tian1 qi4",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "冷|leng3",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . qiu1 tian1/dao4/le5 , tian1 qi4/yue4/lai2/yue4/leng3/le5 .",
+          "de": "Ich bin Haoran. Der Herbst ist da, es wird immer kälter.",
+          "lit": "Ich bin Haoran. Der Herbst ist gekommen, das Wetter wird immer kälter."
+        },
+        {
+          "id": "h3-pc11-03",
+          "who": "xinyi",
+          "zh": "以前我最喜欢夏天。可是今年夏天太热了，现在我最喜欢秋天。",
+          "words": [
+            "以前|yi3 qian2",
+            "我|wo3",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "夏天|xia4 tian1",
+            "可是|ke3 shi4",
+            "今年|jin1 nian2",
+            "夏天|xia4 tian1",
+            "太|tai4",
+            "热|re4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "我|wo3",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "秋天|qiu1 tian1"
+          ],
+          "spoken": "yi3 qian2/wo3/zui4/xi3 huan5/xia4 tian1 . ke3 shi4/jin1 nian2/xia4 tian1/tai4/re4/le5 , xian4 zai4/wo3/zui4/xi3 huan5/qiu1 tian1 .",
+          "de": "Früher mochte ich den Sommer am liebsten. Aber dieser Sommer war zu heiß, jetzt mag ich den Herbst am liebsten.",
+          "lit": "Früher mochte ich den Sommer am liebsten. Aber dieses Jahr war der Sommer zu heiß, jetzt mag ich den Herbst am liebsten."
+        },
+        {
+          "id": "h3-pc11-04",
+          "who": "haoran",
+          "zh": "我还是最喜欢夏天，因为夏天有西瓜！",
+          "words": [
+            "我|wo3",
+            "还是|hai2 shi5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "夏天|xia4 tian1",
+            "因为|yin1 wei4",
+            "夏天|xia4 tian1",
+            "有|you3",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "wo3/hai2 shi5/zui4/xi3 huan5/xia4 tian1 , yin1 wei4/xia4 tian1/you3/xi1 gua1 !",
+          "de": "Ich mag immer noch den Sommer am liebsten, weil es im Sommer Wassermelonen gibt!"
+        },
+        {
+          "id": "h3-pc11-05",
+          "who": "xinyi",
+          "zh": "你喜欢夏天，就是因为西瓜？",
+          "words": [
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "夏天|xia4 tian1",
+            "就|jiu4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "ni2/xi3 huan5/xia4 tian1 , jiu4/shi4/yin1 wei4/xi1 gua1 ?",
+          "de": "Du magst den Sommer nur wegen der Wassermelonen?",
+          "lit": "Du magst den Sommer, eben wegen der Wassermelonen?"
+        },
+        {
+          "id": "h3-pc11-06",
+          "who": "haoran",
+          "zh": "对啊。夏天的西瓜又大又甜。",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "夏天|xia4 tian1",
+            "的|de5",
+            "西瓜|xi1 gua1",
+            "又|you4",
+            "大|da4",
+            "又|you4",
+            "甜|tian2"
+          ],
+          "spoken": "dui4/a5 . xia4 tian1/de5/xi1 gua1/you4/da4/you4/tian2 .",
+          "de": "Genau. Die Wassermelonen im Sommer sind groß und süß.",
+          "lit": "Richtig. Die Wassermelonen des Sommers sind groß und süß."
+        },
+        {
+          "id": "h3-pc11-07",
+          "who": "xinyi",
+          "zh": "秋天的水果也很好吃。而且秋天可以爬山。",
+          "words": [
+            "秋天|qiu1 tian1",
+            "的|de5",
+            "水果|shui3 guo3",
+            "也|ye3",
+            "很|hen3",
+            "好吃|hao3 chi1",
+            "而且|er2 qie3",
+            "秋天|qiu1 tian1",
+            "可以|ke3 yi3",
+            "爬|pa2",
+            "山|shan1"
+          ],
+          "spoken": "qiu1 tian1/de5/shui2 guo2/ye2/hen2/hao3 chi1 . er2 qie3/qiu1 tian1/ke2 yi3/pa2/shan1 .",
+          "de": "Das Obst im Herbst schmeckt auch sehr gut. Und im Herbst kann man auf die Berge steigen."
+        },
+        {
+          "id": "h3-pc11-08",
+          "who": "haoran",
+          "zh": "上个周末我们去爬山，我爬了两个小时。",
+          "words": [
+            "上|shang4",
+            "个|ge4",
+            "周末|zhou1 mo4",
+            "我们|wo3 men5",
+            "去|qu4",
+            "爬|pa2",
+            "山|shan1",
+            "我|wo3",
+            "爬|pa2",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "shang4/ge5/zhou1 mo4/wo3 men5/qu4/pa2/shan1 , wo3/pa2/le5/liang3/ge5/xiao3 shi2 .",
+          "de": "Letztes Wochenende waren wir auf dem Berg. Ich bin zwei Stunden gestiegen.",
+          "lit": "Letztes Wochenende sind wir auf einen Berg geklettert, ich bin zwei Stunden geklettert."
+        },
+        {
+          "id": "h3-pc11-09",
+          "who": "xinyi",
+          "zh": "两个小时？我和丽娜一个小时就到山上了。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我|wo3",
+            "和|he2",
+            "丽娜|li4 na4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "就|jiu4",
+            "到|dao4",
+            "山|shan1",
+            "上|shang4",
+            "了|le5"
+          ],
+          "spoken": "liang3/ge5/xiao3 shi2 ? wo3/he2/li4 na4/yi2/ge5/xiao3 shi2/jiu4/dao4/shan1/shang4/le5 .",
+          "de": "Zwei Stunden? Lena und ich waren nach einer Stunde oben.",
+          "lit": "Zwei Stunden? Lena und ich waren schon nach einer Stunde auf dem Berg."
+        },
+        {
+          "id": "h3-pc11-10",
+          "who": "haoran",
+          "zh": "你们走得太快了，我一直在后面。",
+          "words": [
+            "你们|ni3 men5",
+            "走|zou3",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5",
+            "我|wo3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "后面|hou4 mian4"
+          ],
+          "spoken": "ni3 men5/zou3/de5/tai4/kuai4/le5 , wo3/yi4 zhi2/zai4/hou4 mian5 .",
+          "de": "Ihr wart zu schnell, ich war die ganze Zeit hinten.",
+          "lit": "Ihr seid zu schnell gegangen, ich war die ganze Zeit hinten."
+        },
+        {
+          "id": "h3-pc11-11",
+          "who": "xinyi",
+          "zh": "可是山上的树都变了颜色，多好看啊！",
+          "words": [
+            "可是|ke3 shi4",
+            "山|shan1",
+            "上|shang4",
+            "的|de5",
+            "树|shu4",
+            "都|dou1",
+            "变|bian4",
+            "了|le5",
+            "颜色|yan2 se4",
+            "多|duo1",
+            "好看|hao3 kan4",
+            "啊|a5"
+          ],
+          "spoken": "ke3 shi4/shan1/shang4/de5/shu4/dou1/bian4/le5/yan2 se4 , duo1/hao3 kan4/a5 !",
+          "de": "Aber die Bäume auf dem Berg hatten sich verfärbt, wie schön das war!",
+          "lit": "Aber die Bäume auf dem Berg haben alle die Farbe verändert, wie schön!"
+        },
+        {
+          "id": "h3-pc11-12",
+          "who": "haoran",
+          "zh": "我没看树。我看见山上有一个人在卖西瓜。",
+          "words": [
+            "我|wo3",
+            "没|mei2",
+            "看|kan4",
+            "树|shu4",
+            "我|wo3",
+            "看见|kan4 jian4",
+            "山|shan1",
+            "上|shang4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "在|zai4",
+            "卖|mai4",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "wo3/mei2/kan4/shu4 . wo3/kan4 jian4/shan1/shang4/you3/yi2/ge5/ren2/zai4/mai4/xi1 gua1 .",
+          "de": "Ich habe nicht auf die Bäume geschaut. Ich habe gesehen, dass oben jemand Wassermelonen verkauft.",
+          "lit": "Ich habe die Bäume nicht angeschaut. Ich habe gesehen, dass auf dem Berg ein Mensch Wassermelonen verkauft."
+        },
+        {
+          "id": "h3-pc11-13",
+          "who": "xinyi",
+          "zh": "秋天还有西瓜？",
+          "words": [
+            "秋天|qiu1 tian1",
+            "还|hai2",
+            "有|you3",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "qiu1 tian1/hai2/you3/xi1 gua1 ?",
+          "de": "Im Herbst gibt es noch Wassermelonen?"
+        },
+        {
+          "id": "h3-pc11-14",
+          "who": "haoran",
+          "zh": "有！我一个人吃了半个。",
+          "words": [
+            "有|you3",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "吃|chi1",
+            "了|le5",
+            "半|ban4",
+            "个|ge4"
+          ],
+          "spoken": "you3 ! wo3/yi2/ge5/ren2/chi1/le5/ban4/ge5 .",
+          "de": "Ja! Ich habe allein eine halbe gegessen.",
+          "lit": "Gibt es! Ich allein habe eine halbe gegessen."
+        },
+        {
+          "id": "h3-pc11-15",
+          "who": "xinyi",
+          "zh": "所以你那么慢！",
+          "words": [
+            "所以|suo3 yi3",
+            "你|ni3",
+            "那么|na4 me5",
+            "慢|man4"
+          ],
+          "spoken": "suo2 yi2/ni3/na4 me5/man4 !",
+          "de": "Darum warst du so langsam!",
+          "lit": "Deshalb bist du so langsam!"
+        },
+        {
+          "id": "h3-pc11-16",
+          "who": "haoran",
+          "zh": "对。所以我觉得，秋天最好的东西，是夏天的西瓜。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "秋天|qiu1 tian1",
+            "最好|zui4 hao3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "是|shi4",
+            "夏天|xia4 tian1",
+            "的|de5",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "dui4 . suo2 yi2/wo3/jue2 de5 , qiu1 tian1/zui4 hao3/de5/dong1 xi5 , shi4/xia4 tian1/de5/xi1 gua1 .",
+          "de": "Genau. Darum finde ich: Das Beste am Herbst ist die Wassermelone aus dem Sommer.",
+          "lit": "Richtig. Darum finde ich, die beste Sache des Herbstes ist die Wassermelone des Sommers."
+        },
+        {
+          "id": "h3-pc11-17",
+          "who": "xinyi",
+          "zh": "好吧。大家，你们最喜欢哪个季节？",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "大家|da4 jia1",
+            "你们|ni3 men5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "哪个|na3 ge5",
+            "季节|ji4 jie2"
+          ],
+          "spoken": "hao3/ba5 . da4 jia1 , ni3 men5/zui4/xi3 huan5/na3 ge5/ji4 jie2 ?",
+          "de": "Na gut. Und ihr alle, welche Jahreszeit mögt ihr am liebsten?"
+        },
+        {
+          "id": "h3-pc11-18",
+          "who": "haoran",
+          "zh": "再见！",
+          "words": [
+            "再见|zai4 jian4"
+          ],
+          "spoken": "zai4 jian4 !",
+          "de": "Tschüss!",
+          "lit": "Auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welche Jahreszeit mag Xinyi jetzt am liebsten?",
+          "options": [
+            "den Herbst",
+            "den Sommer",
+            "den Frühling"
+          ],
+          "answer": 0,
+          "at": "h3-pc11-03"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc11-02",
+            "h3-pc11-06",
+            "h3-pc11-11",
+            "h3-pc11-16"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc11-11",
+          "gap": 6,
+          "wrong": [
+            "爬|pa2",
+            "季节|ji4 jie2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc11-08",
+          "at": "h3-pc11-10",
+          "q": {
+            "id": "h3-pc11-q1",
+            "zh": "上个周末爬山，欣怡和丽娜多长时间到了山上？浩然呢？",
+            "words": [
+              "上|shang4",
+              "个|ge4",
+              "周末|zhou1 mo4",
+              "爬|pa2",
+              "山|shan1",
+              "欣怡|xin1 yi2",
+              "和|he2",
+              "丽娜|li4 na4",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1",
+              "到|dao4",
+              "了|le5",
+              "山|shan1",
+              "上|shang4",
+              "浩然|hao4 ran2",
+              "呢|ne5"
+            ],
+            "spoken": "shang4/ge5/zhou1 mo4/pa2/shan1 , xin1 yi2/he2/li4 na4/duo1/chang2/shi2 jian1/dao4/le5/shan1/shang4 ? hao4 ran2/ne5 ?",
+            "de": "Wie lange brauchten Xinyi und Lena letztes Wochenende auf den Berg? Und Haoran?"
+          },
+          "options": [
+            {
+              "id": "h3-pc11-q1a",
+              "zh": "她们一个小时，浩然两个小时。",
+              "words": [
+                "她们|ta1 men5",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "浩然|hao4 ran2",
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "ta1 men5/yi2/ge5/xiao3 shi2 , hao4 ran2/liang3/ge5/xiao3 shi2 .",
+              "de": "Sie eine Stunde, Haoran zwei Stunden."
+            },
+            {
+              "id": "h3-pc11-q1b",
+              "zh": "她们两个小时，浩然一个小时。",
+              "words": [
+                "她们|ta1 men5",
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "浩然|hao4 ran2",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "ta1 men5/liang3/ge5/xiao3 shi2 , hao4 ran2/yi2/ge5/xiao3 shi2 .",
+              "de": "Sie zwei Stunden, Haoran eine Stunde."
+            },
+            {
+              "id": "h3-pc11-q1c",
+              "zh": "她们和浩然都是两个小时。",
+              "words": [
+                "她们|ta1 men5",
+                "和|he2",
+                "浩然|hao4 ran2",
+                "都|dou1",
+                "是|shi4",
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "ta1 men5/he2/hao4 ran2/dou1/shi4/liang3/ge5/xiao3 shi2 .",
+              "de": "Alle drei zwei Stunden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Haoran auf dem Berg gesehen?",
+          "options": [
+            "jemanden, der Wassermelonen verkauft",
+            "Bäume mit bunten Blättern",
+            "viele Schafe"
+          ],
+          "answer": 0,
+          "at": "h3-pc11-12"
+        },
+        {
+          "q": "Wie viel Wassermelone hat Haoran gegessen?",
+          "options": [
+            "eine halbe",
+            "eine ganze",
+            "gar keine"
+          ],
+          "answer": 0,
+          "at": "h3-pc11-14"
+        },
+        {
+          "type": "who",
+          "line": "h3-pc11-15"
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc11-16",
+          "q": {
+            "id": "h3-pc11-q2",
+            "zh": "浩然觉得秋天最好的东西是什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "觉得|jue2 de5",
+              "秋天|qiu1 tian1",
+              "最好|zui4 hao3",
+              "的|de5",
+              "东西|dong1 xi5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/jue2 de5/qiu1 tian1/zui4 hao3/de5/dong1 xi5/shi4/shen2 me5 ?",
+            "de": "Was ist für Haoran das Beste am Herbst?"
+          },
+          "options": [
+            {
+              "id": "h3-pc11-q2a",
+              "zh": "夏天的西瓜。",
+              "words": [
+                "夏天|xia4 tian1",
+                "的|de5",
+                "西瓜|xi1 gua1"
+              ],
+              "spoken": "xia4 tian1/de5/xi1 gua1 .",
+              "de": "Die Wassermelone aus dem Sommer."
+            },
+            {
+              "id": "h3-pc11-q2b",
+              "zh": "山上的树。",
+              "words": [
+                "山|shan1",
+                "上|shang4",
+                "的|de5",
+                "树|shu4"
+              ],
+              "spoken": "shan1/shang4/de5/shu4 .",
+              "de": "Die Bäume auf dem Berg."
+            },
+            {
+              "id": "h3-pc11-q2c",
+              "zh": "秋天的水果。",
+              "words": [
+                "秋天|qiu1 tian1",
+                "的|de5",
+                "水果|shui3 guo3"
+              ],
+              "spoken": "qiu1 tian1/de5/shui2 guo3 .",
+              "de": "Das Obst im Herbst."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "秋天|qiu1 tian1",
+            "季节|ji4 jie2",
+            "西瓜|xi1 gua1",
+            "爬|pa2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }
