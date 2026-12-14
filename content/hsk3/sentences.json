@@ -352,9 +352,10 @@
     },
     {
       "id": "h3-l01-s22",
-      "zh": "晚上很多人在小区里跳舞。",
+      "zh": "晚上有很多人在小区里跳舞。",
       "words": [
         "晚上|wan3 shang5",
+        "有|you3",
         "很|hen3",
         "多|duo1",
         "人|ren2",
@@ -363,11 +364,10 @@
         "里|li3",
         "跳舞|tiao4 wu3"
       ],
-      "spoken": "wan3 shang5/hen3/duo1/ren2/zai4/xiao3 qu1/li5/tiao4 wu3 .",
+      "spoken": "wan3 shang5/you2/hen3/duo1/ren2/zai4/xiao3 qu1/li5/tiao4 wu3 .",
       "de": "Abends tanzen viele Leute in der Wohnanlage.",
-      "alt": [
-        "很多人晚上在小区里跳舞。"
-      ]
+      "lit": "Abends gibt es viele Leute, die in der Wohnanlage tanzen.",
+      "note": "Bei unbestimmten Leuten steht gern 有 davor: 有很多人 …, wörtlich „es gibt viele Leute, die …“. Ohne 有 ist der Satz auch richtig, klingt aber weniger natürlich."
     },
     {
       "id": "h3-l01-s23",
@@ -428,9 +428,10 @@
     },
     {
       "id": "h3-l01-v09",
-      "zh": "早上很多人在小区里跑步。",
+      "zh": "早上有很多人在小区里跑步。",
       "words": [
         "早上|zao3 shang5",
+        "有|you3",
         "很|hen3",
         "多|duo1",
         "人|ren2",
@@ -439,11 +440,9 @@
         "里|li3",
         "跑步|pao3 bu4"
       ],
-      "spoken": "zao3 shang5/hen3/duo1/ren2/zai4/xiao3 qu1/li5/pao3 bu4 .",
+      "spoken": "zao3 shang5/you2/hen3/duo1/ren2/zai4/xiao3 qu1/li5/pao3 bu4 .",
       "de": "Morgens laufen viele Leute in der Wohnanlage.",
-      "alt": [
-        "很多人早上在小区里跑步。"
-      ],
+      "lit": "Morgens gibt es viele Leute, die in der Wohnanlage laufen.",
       "of": "h3-l01-s22"
     },
     {
@@ -3102,18 +3101,21 @@
     },
     {
       "id": "h3-l05-s24",
-      "zh": "我养的花开花了！",
+      "zh": "这些花每年五月开花。",
       "words": [
-        "我|wo3",
-        "养|yang3",
-        "的|de5",
+        "这些|zhe4 xie1",
         "花|hua1",
-        "开花|kai1 hua1",
-        "了|le5"
+        "每|mei3",
+        "年|nian2",
+        "五|wu3",
+        "月|yue4",
+        "开花|kai1 hua1"
       ],
-      "spoken": "wo2/yang3/de5/hua1/kai1 hua1/le5 !",
-      "de": "Meine Blume blüht!",
-      "lit": "Die Blume, die ich ziehe, blüht."
+      "spoken": "zhe4 xie1/hua1/mei3/nian2/wu3/yue4/kai1 hua1 .",
+      "de": "Diese Blumen blühen jedes Jahr im Mai.",
+      "alt": [
+        "每年五月这些花开花。"
+      ]
     },
     {
       "id": "h3-l05-s25",
@@ -7418,19 +7420,22 @@
     },
     {
       "id": "h3-l11-s20",
-      "zh": "我看不见，字太小了。",
+      "zh": "我看不见，前面的人太高了。",
       "words": [
         "我|wo3",
         "看|kan4",
         "不|bu4",
         "见|jian4",
-        "字|zi4",
+        "前面|qian2 mian4",
+        "的|de5",
+        "人|ren2",
         "太|tai4",
-        "小|xiao3",
+        "高|gao1",
         "了|le5"
       ],
-      "spoken": "wo3/kan4/bu5/jian4 , zi4/tai4/xiao3/le5 .",
-      "de": "Ich kann es nicht sehen, die Schrift ist zu klein."
+      "spoken": "wo3/kan4/bu5/jian4 , qian2 mian5/de5/ren2/tai4/gao1/le5 .",
+      "de": "Ich sehe nichts, die Leute vor mir sind zu groß.",
+      "lit": "Ich kann nicht sehen, die Leute vorne sind zu groß."
     },
     {
       "id": "h3-l11-s21",
@@ -19611,7 +19616,7 @@
         "女生|nv3 sheng1"
       ],
       "spoken": "wo3 men5/ban1/you3/ba1/ge5/nan2 sheng1 , shi2/ge5/nv3 sheng1 .",
-      "de": "In unserem Kurs sind acht Männer und zehn Frauen."
+      "de": "In unserem Kurs sind acht Studenten und zehn Studentinnen."
     },
     {
       "id": "h3-l30-s22",
@@ -19670,7 +19675,7 @@
         "的|de5"
       ],
       "spoken": "na4 ge5/nan2 sheng1/shi4/xin1/lai2/de5 .",
-      "de": "Der junge Mann dort ist neu."
+      "de": "Der Student dort ist neu."
     },
     {
       "id": "h3-l30-s26",
@@ -19683,7 +19688,7 @@
         "前面|qian2 mian4"
       ],
       "spoken": "nv3 sheng1/dou1/zuo4/zai4/qian2 mian5 .",
-      "de": "Die Frauen sitzen alle vorne."
+      "de": "Die Studentinnen sitzen alle vorne."
     },
     {
       "id": "h3-l30-s27",
@@ -19751,7 +19756,7 @@
         "吧|ba5"
       ],
       "spoken": "ni3 men5/nv3 sheng1/xian1/qu4/ba5 !",
-      "de": "Geht ihr Frauen schon mal vor!"
+      "de": "Geht ihr Mädels schon mal vor!"
     },
     {
       "id": "h3-l30-s31",
@@ -19779,7 +19784,7 @@
         "篮球|lan2 qiu2"
       ],
       "spoken": "ta1 men5/nan2 sheng1/dou1/xi3 huan5/da3/lan2 qiu2 .",
-      "de": "Die Männer dort spielen alle gern Basketball."
+      "de": "Die Jungs dort spielen alle gern Basketball."
     },
     {
       "id": "h3-l30-s33",
@@ -19833,20 +19838,21 @@
     },
     {
       "id": "h3-l30-s36",
-      "zh": "我们留学生来北京都一年多了。",
+      "zh": "我们留学生来中国的时间都不一样。",
       "words": [
         "我们|wo3 men5",
         "留学生|liu2 xue2 sheng1",
         "来|lai2",
-        "北京|bei3 jing1",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "时间|shi2 jian1",
         "都|dou1",
-        "一|yi1",
-        "年|nian2",
-        "多|duo1",
-        "了|le5"
+        "不|bu4",
+        "一样|yi2 yang4"
       ],
-      "spoken": "wo3 men5/liu2 xue2 sheng1/lai2/bei3 jing1/dou1/yi4/nian2/duo1/le5 .",
-      "de": "Wir Auslandsstudierenden sind alle schon über ein Jahr in Peking."
+      "spoken": "wo3 men5/liu2 xue2 sheng1/lai2/zhong1 guo2/de5/shi2 jian1/dou1/bu4/yi2 yang4 .",
+      "de": "Wir Auslandsstudierenden sind zu verschiedenen Zeiten nach China gekommen.",
+      "lit": "Die Zeit, zu der wir Auslandsstudierenden nach China gekommen sind, ist bei allen verschieden."
     },
     {
       "id": "h3-l30-s37",
@@ -19886,20 +19892,21 @@
     },
     {
       "id": "h3-l30-v05",
-      "zh": "我们留学生来北京都半年多了。",
+      "zh": "我们留学生学汉语的时间都不一样。",
       "words": [
         "我们|wo3 men5",
         "留学生|liu2 xue2 sheng1",
-        "来|lai2",
-        "北京|bei3 jing1",
+        "学|xue2",
+        "汉语|han4 yu3",
+        "的|de5",
+        "时间|shi2 jian1",
         "都|dou1",
-        "半|ban4",
-        "年|nian2",
-        "多|duo1",
-        "了|le5"
+        "不|bu4",
+        "一样|yi2 yang4"
       ],
-      "spoken": "wo3 men5/liu2 xue2 sheng1/lai2/bei3 jing1/dou1/ban4/nian2/duo1/le5 .",
-      "de": "Wir Auslandsstudierenden sind alle schon über ein halbes Jahr in Peking.",
+      "spoken": "wo3 men5/liu2 xue2 sheng1/xue2/han4 yu3/de5/shi2 jian1/dou1/bu4/yi2 yang4 .",
+      "de": "Wir Auslandsstudierenden lernen unterschiedlich lange Chinesisch.",
+      "lit": "Die Zeit, die wir Auslandsstudierenden Chinesisch lernen, ist bei allen verschieden.",
       "of": "h3-l30-s36"
     },
     {
@@ -22155,17 +22162,18 @@
     },
     {
       "id": "h3-l34-s28",
-      "zh": "根据你的兴趣选择课。",
+      "zh": "你可以根据自己的兴趣选择。",
       "words": [
-        "根据|gen1 ju4",
         "你|ni3",
+        "可以|ke3 yi3",
+        "根据|gen1 ju4",
+        "自己|zi4 ji3",
         "的|de5",
         "兴趣|xing4 qu4",
-        "选择|xuan3 ze2",
-        "课|ke4"
+        "选择|xuan3 ze2"
       ],
-      "spoken": "gen1 ju4/ni3/de5/xing4 qu4/xuan3 ze2/ke4 .",
-      "de": "Wähle die Kurse nach deinen Interessen."
+      "spoken": "ni2/ke2 yi3/gen1 ju4/zi4 ji3/de5/xing4 qu4/xuan3 ze2 .",
+      "de": "Du kannst nach deinen eigenen Interessen wählen."
     },
     {
       "id": "h3-l34-s29",
@@ -22280,21 +22288,22 @@
     },
     {
       "id": "h3-l34-s36",
-      "zh": "根据我的方法，每个句子读三遍。",
+      "zh": "根据老师的要求，每个句子要读三遍。",
       "words": [
         "根据|gen1 ju4",
-        "我|wo3",
+        "老师|lao3 shi1",
         "的|de5",
-        "方法|fang1 fa3",
+        "要求|yao1 qiu2",
         "每|mei3",
         "个|ge4",
         "句子|ju4 zi5",
+        "要|yao4",
         "读|du2",
         "三|san1",
         "遍|bian4"
       ],
-      "spoken": "gen1 ju4/wo3/de5/fang1 fa3 , mei3/ge5/ju4 zi5/du2/san1/bian4 .",
-      "de": "Nach meiner Methode liest man jeden Satz dreimal."
+      "spoken": "gen1 ju4/lao3 shi1/de5/yao1 qiu2 , mei3/ge5/ju4 zi5/yao4/du2/san1/bian4 .",
+      "de": "Laut den Vorgaben des Lehrers soll man jeden Satz dreimal lesen."
     },
     {
       "id": "h3-l34-s37",

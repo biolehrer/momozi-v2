@@ -392,6 +392,12 @@ describe('checkCourse', () => {
     c = course()
     c.grammar.grammar[0].summary = 'Siehe {lektion}.'
     expectProblem(c, 'summary: geschweifte Klammer ohne gültigen Platzhalter')
+    c = course()
+    c.grammar.grammar[0].explain = ['Du kennst 才 („erst“, {lektion:h1-g01}).']
+    expectProblem(c, 'explain[0]: vor {lektion:h1-g01} fehlt das Wort „Lektion“')
+    c = course()
+    c.grammar.grammar[0].explain = ['Siehe Lektionen {lektion:h1-g01} und {lektion:h1-g01}.']
+    expect(run(c).problems.join('\n')).not.toContain('fehlt das Wort')
   })
 
   it('jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt', () => {
