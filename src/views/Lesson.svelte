@@ -904,7 +904,8 @@
     <!-- Paare werden immer bis zum Ende gelöst: mit Fehlern unterwegs ist das kein „Nicht ganz.“ in Rot, sondern ein
          ruhiges „Geschafft“ (die Wörter mit Fehler kommen über die Lernkartei bald wieder) -->
     <FeedbackSheet
-      tone={feedback.correct ? 'good' : solvedPairs ? 'calm' : 'bad'}
+      tone={feedback.correct ? 'good' : solvedPairs || ex.kind === 'infer' ? 'calm' : 'bad'}
+      icon={ex.kind === 'infer' ? 'bulb' : undefined}
       title={feedback.correct
         ? ex.kind === 'infer'
           ? 'Gut erschlossen!'
@@ -913,7 +914,9 @@
             : 'Richtig!'
         : solvedPairs
           ? 'Geschafft!'
-          : feedback.typed === ''
+          : ex.kind === 'infer'
+            ? 'Gemeint ist:'
+            : feedback.typed === ''
             ? 'Kein Problem.'
             : 'Nicht ganz.'}
       onnext={next}
@@ -951,14 +954,14 @@
           {/if}
         {/if}
       {:else if ex.kind === 'infer'}
-        <!-- Wörter erschließen: das Wort mit seiner Bedeutung und seinen Teilen; bei einem Fehler, welches bekannte Wort die
-             gewählte Bedeutung hat, und dass Raten nicht zählt (das Wort kommt ja erst noch) -->
+        <!-- Wörter erschließen: das Wort mit seiner Bedeutung und seinen Teilen; bei einem Fehler ruhig, ohne Rot und Kreuz
+             („Gemeint ist:“), welches bekannte Wort die gewählte Bedeutung hat, und dass Raten nicht zählt (das Wort kommt ja
+             erst noch) -->
         {@const iw = data.words.get(ex.key)}
         {@const ip = data.parts.get(ex.key)}
         {@const picked = feedback.typed && feedback.typed !== ex.key && progress.items.has(wordItem(feedback.typed)) ? data.words.get(feedback.typed) : undefined}
         {#if iw}
           <div class="fb-word">
-            {#if !feedback.correct}<span class="small">Gemeint ist:</span>{/if}
             <span class="zh" lang="zh-Hans"><Hanzi s={iw.s} n={iw.n} /></span>
             <span class="muted"><Pinyin tip s={iw.s} n={iw.n} /></span>
             <span>{inferOption(ex.key, ex, iw, data.infer.get(ex.key))}</span>

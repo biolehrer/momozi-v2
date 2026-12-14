@@ -4,7 +4,8 @@
 // Antworten sind andere Wörter: keins mit gleicher Bedeutung, keins, das dieselbe Lektion erst danach vorstellt (sonst
 // stünde seine Bedeutung schon als falsch da, bevor man es lernt), und mindestens eins mit einem Zeichen des Worts, damit
 // man wirklich auf die Zeichen schauen muss. Ob sich ein Wort aus seinen Zeichen erschließen lässt und keine falsche
-// Antwort ebenso gut passt, entscheidet der Mensch: Prüfvermerk.
+// Antwort ebenso gut passt, entscheidet der Mensch: Prüfvermerk. Steht die Antwort schon wörtlich in der Bedeutung eines
+// Teils (房子 „Haus“, 房 „Haus“), löst „Tipp“ die Aufgabe, statt zu helfen: Dann taugt das Wort nicht.
 import { partsOf, type PathLesson } from '../../src/lib/content.ts'
 import { meaningTerms, sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
 import type { Word } from '../../src/lib/types.ts'
@@ -23,8 +24,8 @@ export interface InferContext {
   /** Stufe jedes HSK-Worts */
   levelOf: (key: string) => number | undefined
   path: readonly PathLesson[]
-  /** Wörter mit Zerlegung (word-parts.json aller Stufen) */
-  parts: ReadonlySet<string>
+  /** Zerlegung von Wörtern (word-parts.json aller Stufen): Teil und seine Bedeutung im Wort */
+  parts: ReadonlyMap<string, readonly (readonly [string, string])[]>
   today: string
 }
 
@@ -91,6 +92,9 @@ export function checkInfer(file: string, data: unknown, ctx: InferContext): { su
       }
     }
     const answer = typeof entry.de === 'string' ? entry.de : shortMeaning(w.m)
+    const answerTerms = meaningTerms(answer)
+    for (const [zh, de] of ctx.parts.get(key) ?? [])
+      if ([...meaningTerms(de)].some((t) => answerTerms.has(t))) p(`${label}: „Tipp“ verrät die Antwort „${answer}“ (${zh} „${de}“)`)
 
     const wrong = entry.wrong
     if (!Array.isArray(wrong) || wrong.length !== WRONG || !wrong.every((x) => typeof x === 'string')) {

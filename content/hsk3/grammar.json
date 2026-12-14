@@ -1405,20 +1405,20 @@
         ],
         "choose": [
           {
-            "situation": "Opa sucht seinen Apfel. Haoran hat ihn gegessen.",
+            "situation": "Opa sucht seinen Apfel. Was ist mit ihm passiert?",
             "answer": "h3-l14-s30",
             "wrong": [
-              "h3-l14-s31"
+              "h3-l14-s29"
             ],
-            "why": "Opas Apfel ist weg, und Haoran war es: Der Apfel steht vorn, Haoran nach 被."
+            "why": "Beide Sätze erzählen dasselbe. Hier geht es um den Apfel: Er steht vorn, und wer es war, steht nach 被."
           },
           {
-            "situation": "Xinyi fragt, was Opa gemacht hat. Er hat Haorans Apfel gegessen.",
-            "answer": "h3-l14-s31",
+            "situation": "Xinyi fragt, was Haoran gemacht hat.",
+            "answer": "h3-l14-s29",
             "wrong": [
               "h3-l14-s30"
             ],
-            "why": "Gefragt ist, was Opa getan hat: 爷爷 steht vorn, und 把 holt Haorans Apfel vor das Verb."
+            "why": "Beide Sätze erzählen dasselbe. Hier geht es um Haoran: Er steht vorn, und 把 holt den Apfel vor das Verb."
           }
         ],
         "reshape": [
@@ -2980,7 +2980,7 @@
       "level": 3,
       "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 209, 205, 181",
       "title": "Gegenüberstellung: 看懂了, 看得懂 (kàn de dǒng), 看不懂",
-      "summary": "Alle drei haben 看 „lesen, ansehen“ und das Ergebnis 懂 „verstehen“. 了 sagt, dass es geschehen ist; de und 不 in der Mitte sagen, ob es möglich ist.",
+      "summary": "Alle drei haben 看 „lesen, ansehen“ und das Ergebnis 懂 „verstehen“. 了 sagt, dass es geschehen ist; 得 (de) und 不 in der Mitte sagen, ob es möglich ist.",
       "explain": [
         "看懂了: Man hat gelesen und verstanden. Verneint heißt das 没看懂 „habe es nicht verstanden“.",
         "看得懂 (kàn de dǒng) heißt „kann es verstehen“, man hört es meist in Fragen. 看不懂 sagt, dass es nicht geht: Es ist zu schwer."

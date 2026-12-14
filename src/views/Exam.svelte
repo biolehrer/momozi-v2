@@ -952,7 +952,10 @@
         <h1>Abschlusstest HSK {level}</h1>
         <!-- das Wichtigste in drei Sätzen; wie die Teile im Einzelnen laufen, steht aufgeklappt darunter -->
         <ul class="facts core">
-          <li><strong>{tasks.length} Aufgaben</strong> wie in der offiziellen HSK-Prüfung, erst Hören, dann {writing ? 'Lesen und Schreiben' : 'Lesen'}.</li>
+          <li>
+            <strong>{tasks.length} Aufgaben</strong> wie in der offiziellen HSK-Prüfung{level > OFFICIAL_PINYIN_MAX_LEVEL ? ', dort ganz ohne Pinyin' : ''}, erst
+            Hören, dann {writing ? 'Lesen und Schreiben' : 'Lesen'}.
+          </li>
           <li>Das Hören läuft von selbst weiter, am besten mit Kopfhörern und am Stück.</li>
           <li>Bestanden hast du ab <strong>{examNeeded(tasks.length)} von {tasks.length} Punkten</strong>. Ob deine Antworten richtig sind, siehst du am Ende.</li>
         </ul>
@@ -975,7 +978,7 @@
             </li>
             {#if writing}
               <li>
-                Im Schreiben {layout.parts.some((p) => p.form === 'writePart') ? 'ergänzt du halbe Zeichen und ' : ''}schreibst Zeichen aus dem
+                Im Schreiben {layout.parts.some((p) => p.form === 'writePart') ? 'ergänzt du halbe Zeichen und schreibst' : 'schreibst du'} Zeichen aus dem
                 Kopf, ohne Hinweise{layout.parts.some((p) => p.form === 'writeOrder') ? ', und baust Sätze aus Kacheln' : ''}. Gelingt ein Strich nach
                 {NUMBERS[EXAM_STROKE_TRIES - 1]} Versuchen nicht, wird er vorgegeben, und das Zeichen zählt als falsch.
               </li>

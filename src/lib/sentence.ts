@@ -81,18 +81,24 @@ const NUMERAL = /^第?[0-9一二三四五六七八九十百千万两零几]+$/u
 const AFTER_NUMERAL = new Set([...'个号本块口岁件张只条位杯次点分斤元毛双辆碗层'])
 
 const hanziOf = (p: SentencePart) => (p.kind === 'word' ? p.key.split('|')[0] : '')
+/** 小 und 老 vor einem Familiennamen (小刘, 老李): Die Anrede bleibt beim Namen */
+const TITLE = new Set(['小', '老'])
 
 /**
  * Teile eines Satzes zu Gruppen, die beim Umbrechen zusammenbleiben (wie im Chinesischen üblich): Satzzeichen beginnen
  * keine Zeile, sie hängen am Wort davor; öffnende Anführungszeichen und Klammern enden keine, sie hängen am Wort danach.
- * Eine Zahl bleibt bei ihrem Wort (三楼, 五号楼, 三个人), und ein einzelnes Zeichen am Satzende steht nie allein in
- * der letzten Zeile (做饭。 statt 饭。 allein): Es bleibt beim Wort davor.
+ * Eine Zahl bleibt bei ihrem Wort (三楼, 五号楼, 三个人), 小 und 老 bei einem Wort aus einem Zeichen danach (小刘, 老李:
+ * die Anrede mit dem Namen), und ein einzelnes Zeichen am Satzende steht nie allein in der letzten Zeile (做饭。 statt
+ * 饭。 allein): Es bleibt beim Wort davor. Sonst darf jede Wortgrenze umbrechen, wie im chinesischen Satz zwischen
+ * beliebigen Zeichen.
  */
 export function wrapGroups(parts: readonly SentencePart[]): SentencePart[][] {
   const groups: SentencePart[][] = []
   let open: SentencePart[] = []
   /** das letzte Wort war eine Zahl (oder ein Zählwort nach ihr): das nächste Wort kommt in dieselbe Gruppe */
   let glue = false
+  /** das letzte Wort war 小 oder 老: ein Wort aus einem Zeichen kommt in dieselbe Gruppe */
+  let title = false
   for (const p of parts) {
     if (p.kind === 'punct' && OPENING_PUNCT.has(p.text)) {
       open.push(p)
@@ -100,14 +106,15 @@ export function wrapGroups(parts: readonly SentencePart[]): SentencePart[][] {
     } else if (p.kind === 'punct' && groups.length && !open.length) {
       groups[groups.length - 1].push(p)
       glue = false
-    } else if (glue && p.kind === 'word' && !open.length) {
+    } else if ((glue || (title && [...hanziOf(p)].length === 1)) && p.kind === 'word' && !open.length) {
       groups[groups.length - 1].push(p)
-      glue = AFTER_NUMERAL.has(hanziOf(p))
+      glue = glue && AFTER_NUMERAL.has(hanziOf(p))
     } else {
       groups.push([...open, p])
       open = []
       glue = p.kind === 'word' && NUMERAL.test(hanziOf(p))
     }
+    title = p.kind === 'word' && TITLE.has(hanziOf(p))
   }
   if (open.length) groups.push(open)
   // ein Zeichen allein am Ende (mit Satzzeichen) bleibt beim Wort davor

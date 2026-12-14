@@ -1,12 +1,14 @@
 <script lang="ts">
   // Rückmeldung nach einer Antwort als Fenster von unten, überall gleich: Lektion, Töne üben, Pinyin üben, Geschichte und
-  // Gespräch. tone: good (richtig), bad (falsch), calm (geschafft, aber mit Fehlern unterwegs, etwa bei den Paaren).
+  // Gespräch. tone: good (richtig), bad (falsch), calm (geschafft, aber mit Fehlern unterwegs, etwa bei den Paaren, oder
+  // geraten, wo Raten nicht zählt). icon ersetzt bei calm das Häkchen.
   // Das Häkchen zeichnet sich beim Erscheinen. Der Knopf ist bei richtig grün, sonst neutral: Nach einem Fehler soll
   // „Weiter“ nicht wie eine Aufforderung in Signalfarbe aussehen. Inhalt unter der Überschrift (children) und eigene
   // Knöpfe (actions) bringt die Seite mit; ihre Stile bleiben dort. Wischen auf dem Fenster bewegt nicht die Übung
   // dahinter (holdPage); nur eine lange Rückmeldung, die selbst scrollt, scrollt in sich.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
+  import type { IconName } from '../lib/icons'
   import { holdPage } from '../lib/hold-page'
 
   let {
@@ -17,6 +19,7 @@
     onnext,
     label = 'Weiter',
     busy = false,
+    icon,
   }: {
     tone: 'good' | 'bad' | 'calm'
     title: string
@@ -26,13 +29,18 @@
     onnext?: () => void
     label?: string
     busy?: boolean
+    /** Symbol statt Häkchen (nur calm) */
+    icon?: IconName
   } = $props()
+  const shown: IconName = $derived(tone === 'bad' ? 'close' : tone === 'calm' && icon ? icon : 'check')
+  /** eigenes Symbol (geraten, wo Raten nicht zählt): ganz neutral, auch nicht in der Farbe der Einheit, die rot sein kann */
+  const own = $derived(shown !== 'check' && shown !== 'close')
 </script>
 
 <div class="feedback {tone}" role="status" {@attach holdPage}>
   <div class="fb-inner">
-    <div class="fb-head">
-      <span class="fb-icon"><Icon name={tone === 'bad' ? 'close' : 'check'} size={20} stroke={3} /></span>
+    <div class="fb-head" class:neutral={own}>
+      <span class="fb-icon" class:own><Icon name={shown} size={20} stroke={shown === 'check' || shown === 'close' ? 3 : 2} /></span>
       <strong>{title}</strong>
     </div>
     {@render children?.()}
@@ -134,6 +142,12 @@
   .feedback.calm .fb-head {
     color: var(--accent);
   }
+  .feedback.calm .fb-head.neutral {
+    color: var(--muted);
+  }
+  .fb-head.neutral strong {
+    color: var(--ink);
+  }
   .fb-icon {
     width: 32px;
     height: 32px;
@@ -149,7 +163,7 @@
   }
   /* das Häkchen zeichnet sich (Länge des Pfads in lib/icons.ts etwa 20); ohne Animation steht es einfach da */
   .feedback.good .fb-icon :global(path),
-  .feedback.calm .fb-icon :global(path) {
+  .feedback.calm .fb-icon:not(.own) :global(path) {
     stroke-dasharray: 21;
     animation: draw 0.28s 0.12s ease-out backwards;
   }

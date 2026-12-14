@@ -85,10 +85,10 @@ describe('XP und Stufen', () => {
     expect(lessonXp('test', true)).toBe(50)
   })
   const done = (id: string): [string, LessonProgress] => [id, { lessonId: id, level: 1, xp: 10, doneAt: 1, lastAt: 1, count: 1 }]
-  it('Stand je Stufe aus den abgeschlossenen Lektionen', () => {
+  it('Stand je Stufe aus den abgeschlossenen Lektionen (Tests zählen nur bei den XP)', () => {
     const s = levelSummaries(path, new Map([done('h1-l01'), done('h1-l03')]), [1, 2, 3])
     expect(s).toEqual([
-      { level: 1, lessons: 3, done: 2, xp: 20, maxXp: 30 },
+      { level: 1, lessons: 2, done: 1, xp: 20, maxXp: 30 },
       { level: 2, lessons: 1, done: 0, xp: 0, maxXp: 10 },
       { level: 3, lessons: 0, done: 0, xp: 0, maxXp: 0 },
     ])
@@ -98,8 +98,8 @@ describe('XP und Stufen', () => {
     ;(files[1].units[0].lessons[0] as Lesson).parts = [{ words: ['a|a1'] }, { sentences: ['s1'] }, {}]
     const p = buildPath(files)
     const half: [string, LessonProgress] = ['h1-l01', { lessonId: 'h1-l01', level: 1, xp: 20, parts: 2, lastAt: 1, count: 2 }]
-    expect(levelSummaries(p, new Map([half]), [1])[0]).toEqual({ level: 1, lessons: 3, done: 0, xp: 20, maxXp: 50 })
-    expect(levelSummaries(p, new Map([done('h1-l01')]), [1])[0]).toEqual({ level: 1, lessons: 3, done: 1, xp: 30, maxXp: 50 })
+    expect(levelSummaries(p, new Map([half]), [1])[0]).toEqual({ level: 1, lessons: 2, done: 0, xp: 20, maxXp: 50 })
+    expect(levelSummaries(p, new Map([done('h1-l01')]), [1])[0]).toEqual({ level: 1, lessons: 2, done: 1, xp: 30, maxXp: 50 })
   })
   it('aktuelle Stufe', () => {
     expect(currentLevel(path, new Set())).toBe(1)

@@ -163,9 +163,9 @@ export function momoIndex(
 
 export interface LevelSummary {
   level: number
-  /** Lektionen der Stufe im Pfad (nur geprüfte) */
+  /** neue Lektionen der Stufe im Pfad (nur geprüfte; Tests zählen nicht, wie bei den Lektionsnummern im Pfad) */
   lessons: number
-  /** abgeschlossene Lektionen (alle Teile) */
+  /** davon abgeschlossen (alle Teile) */
   done: number
   /** XP aus erstmals geschafften Teilen, Trainings, Geschichten und Gesprächen in dieser Stufe */
   xp: number
@@ -188,10 +188,11 @@ export function levelSummaries(
     const done = (l: PathLesson) => partsDone(records.get(l.id), partCount(l))
     const nodesIn = nodes.filter((n) => n.level === level && !n.optional)
     const nodeDone = (n: PathNodeEntry) => records.get(n.id)?.doneAt !== undefined
+    const neu = inLevel.filter((l) => l.kind === 'neu')
     return {
       level,
-      lessons: inLevel.length,
-      done: inLevel.filter((l) => done(l) >= partCount(l)).length,
+      lessons: neu.length,
+      done: neu.filter((l) => done(l) >= partCount(l)).length,
       xp: inLevel.reduce((n, l) => n + done(l) * LESSON_XP[l.kind], 0) + nodesIn.reduce((n, x) => n + (nodeDone(x) ? LESSON_XP[x.kind] : 0), 0),
       maxXp: inLevel.reduce((n, l) => n + partCount(l) * LESSON_XP[l.kind], 0) + nodesIn.reduce((n, x) => n + LESSON_XP[x.kind], 0),
     }

@@ -26,7 +26,10 @@ const ctx = (over: Partial<InferContext> = {}): InferContext => ({
     lesson('h1-l01', ['生病|sheng1 bing4', '人|ren2', '家人|jia1 ren2', '工人|gong1 ren2', '看病|kan4 bing4', '李|li3', '子|zi3']),
     lesson('h3-l01', ['病人|bing4 ren2', '大夫|dai4 fu5', '李子|li3 zi5']),
   ],
-  parts: new Set(['病人|bing4 ren2', '李子|li3 zi5']),
+  parts: new Map([
+    ['病人|bing4 ren2', [['病', 'krank'], ['人', 'Mensch']]],
+    ['李子|li3 zi5', [['李', 'Pflaume'], ['子', '(Nachsilbe)']]],
+  ]),
   today: '2026-12-14',
   ...over,
 })
@@ -60,9 +63,15 @@ describe('checkInfer', () => {
   it('zählt Zeichen aus Namen nicht als bekannt und verlangt die Zerlegung', () => {
     const problems = run({ '李子|li3 zi5': { wrong: ['家人|jia1 ren2', '工人|gong1 ren2', '子|zi3'] } }).join()
     expect(problems).toMatch(/李 kam vorher in keinem Wort vor/)
-    expect(run({ '病人|bing4 ren2': { wrong: ['家人|jia1 ren2', '工人|gong1 ren2', '看病|kan4 bing4'] } }, ctx({ parts: new Set() })).join()).toMatch(
+    expect(run({ '病人|bing4 ren2': { wrong: ['家人|jia1 ren2', '工人|gong1 ren2', '看病|kan4 bing4'] } }, ctx({ parts: new Map() })).join()).toMatch(
       /Zerlegung/,
     )
+  })
+
+  it('lehnt ein Wort ab, dessen Antwort schon in der Bedeutung eines Teils steht', () => {
+    const wrong = ['家人|jia1 ren2', '工人|gong1 ren2', '看病|kan4 bing4']
+    const c = ctx({ parts: new Map([['病人|bing4 ren2', [['病', 'krank, Kranker'], ['人', 'Mensch']]]]) })
+    expect(run({ '病人|bing4 ren2': { wrong } }, c).join()).toMatch(/verrät die Antwort/)
   })
 
   it('nimmt als de nur Bedeutungen aus der Wortliste', () => {

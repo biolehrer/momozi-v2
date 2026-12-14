@@ -133,6 +133,13 @@ describe('wrapGroups', () => {
     expect(shape(wrapGroups([w('一起'), w('去'), w('吧')]))).toEqual(['一起', '去吧'])
   })
 
+  it('小 und 老 bleiben beim Namen', () => {
+    expect(shape(wrapGroups([w('小'), w('刘'), p('，'), w('这次'), w('别'), w('迟到'), w('了'), p('。')]))).toEqual(['小刘，', '这次', '别', '迟到了。'])
+    expect(shape(wrapGroups([w('我'), w('请'), w('老'), w('李'), w('喝'), w('咖啡')]))).toEqual(['我', '请', '老李', '喝', '咖啡'])
+    // vor einem längeren Wort nicht
+    expect(shape(wrapGroups([w('小'), w('朋友'), w('来'), w('了'), w('吗')]))).toEqual(['小', '朋友', '来', '了吗'])
+  })
+
   it('ein einzelnes Zeichen am Satzende steht nicht allein', () => {
     expect(shape(wrapGroups([w('保罗'), w('在'), w('做'), w('饭'), p('。')]))).toEqual(['保罗', '在', '做饭。'])
     expect(shape(wrapGroups([w('欣怡'), w('呢'), p('？')]))).toEqual(['欣怡呢？'])

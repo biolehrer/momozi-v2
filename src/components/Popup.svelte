@@ -6,7 +6,8 @@
   // wegwischen (lib/sheet-swipe.ts): am Griff, an der Kopfzeile und überall sonst, solange der Inhalt ganz oben steht.
   // Mit dem Finger über Touch-Ereignisse (nicht passiv, damit das Ziehen das Scrollen anhalten kann; iOS), mit der Maus
   // an der Kopfzeile über Pointer-Ereignisse. Ein Fuß (`footer`, etwa ein Knopf) bleibt unter dem Inhalt stehen, während
-  // der Inhalt scrollt. `wide`: im Querformat (iPad quer, PC) breiter, für ein Raster aus Kacheln (etwa „Alle Rollen“).
+  // der Inhalt scrollt. `wide`: im Querformat (iPad quer, PC) breiter, für ein Raster aus Kacheln (etwa „Alle Rollen“)
+  // oder Sätze nebeneinander (Gegenüberstellung).
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { backdropFade, dragStarts, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
@@ -204,6 +205,9 @@
   @media (min-width: 900px) and (min-height: 500px) and (orientation: landscape) {
     .popup.sheet.wide {
       width: min(880px, calc(100vw - var(--nav-w) - 48px));
+    }
+    .popup.wide:not(.sheet) {
+      width: min(760px, calc(100vw - var(--nav-w) - 48px));
     }
   }
   /* ruhige Kopfzeile, oft zweizeilig (etwa „Lektion 8 · Wiederholung: Begrüßen und vorstellen“) */
