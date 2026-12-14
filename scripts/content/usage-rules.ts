@@ -16,6 +16,9 @@
 // - Vollständigkeit: Zwei Wörter des Pfads dieser Stufe, die sich eine deutsche Bedeutung teilen (sameMeaning, wie
 //   bei den Ablenkern), stehen in derselben Gruppe oder zusammen unter `distinct` mit Begründung. So rutscht beim Bau
 //   einer neuen Stufe kein Paar wie 对不起/不好意思 ohne Hinweis durch.
+// - Über alle Stufen (checkUsageAcrossLevels): Die App legt die Dateien aller Stufen zusammen (usageIndex); eine
+//   Gruppen-ID, eine Gebrauchszeile oder ein Beispielsatz mit anderer Übersetzung in zwei Stufen würde dort still den
+//   Eintrag der früheren Stufe ersetzen.
 import { sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { compareGroups, compareView, exampleSentences, introOrder, usageIndex, usageView, type UsageQuiz, type WordUsageFile } from '../../src/lib/word-usage.ts'
@@ -303,4 +306,38 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
     summary: `${Object.keys(usage).length} Gebrauchszeilen, ${groups.length} Wortgruppen mit ${lines} Zeilen und ${quizzes} Fragen, ${pairs} Paare mit gleicher Bedeutung geprüft`,
     problems,
   }
+}
+
+/**
+ * Prüft die word-usage.json aller Stufen gemeinsam: jede Gruppen-ID und jede Gebrauchszeile (`usage`) nur in einer
+ * Stufe, ein Beispielsatz in mehreren Stufen nur mit derselben Übersetzung. usageIndex legt die Dateien zusammen, und
+ * der spätere Eintrag würde den früheren sonst ohne Meldung ersetzen.
+ */
+export function checkUsageAcrossLevels(files: readonly { file: string; data: unknown }[]): { summary: string; problems: Problems } {
+  const problems: Problems = []
+  const groups = new Map<string, string>()
+  const usage = new Map<string, string>()
+  const examples = new Map<string, { file: string; de: string }>()
+  for (const { file, data } of files) {
+    if (!isObject(data)) continue
+    for (const g of Array.isArray(data.groups) ? data.groups : []) {
+      if (!isObject(g) || typeof g.id !== 'string') continue
+      const first = groups.get(g.id)
+      if (first && first !== file) problems.push(`${file}: Gruppe ${g.id} steht schon in ${first}`)
+      else groups.set(g.id, file)
+    }
+    for (const k of isObject(data.usage) ? Object.keys(data.usage) : []) {
+      const first = usage.get(k)
+      if (first && first !== file) problems.push(`${file}: Gebrauchszeile für ${k} steht schon in ${first}`)
+      else usage.set(k, file)
+    }
+    for (const [zh, de] of isObject(data.examples) ? Object.entries(data.examples) : []) {
+      if (typeof de !== 'string') continue
+      const first = examples.get(zh)
+      if (first && first.file !== file && first.de !== de)
+        problems.push(`${file}: Beispielsatz ${zh} ist in ${first.file} anders übersetzt („${first.de}“)`)
+      else if (!first) examples.set(zh, { file, de })
+    }
+  }
+  return { summary: `${files.length} Stufen, ${groups.size} Gruppen, ${usage.size} Gebrauchszeilen, ${examples.size} Beispielsätze`, problems }
 }
