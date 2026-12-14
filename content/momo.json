@@ -1,7 +1,7 @@
 {
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-12"
+    "date": "2026-12-14"
   },
   "hints": [
     {
@@ -165,6 +165,17 @@
         {
           "title": "Zeichen ergänzen",
           "text": "Hier fehlt einem Zeichen ein Baustein. Wähle den, der hineingehört. Oft hilft die Bedeutung des Worts: Bei einem Wort rund ums Essen fehlt vielleicht der Baustein „Essen“. Genau so fragt auch die HSK-Prüfung ab Stufe 2."
+        }
+      ]
+    },
+    {
+      "id": "luecke",
+      "where": "Erstes „Zeichen in die Lücke schreiben“ (ab HSK 3, in Lektionsrunden, Trainings und Tests). Eine Seite: Pinyin über der Lücke, nur schon geschriebene Zeichen, so beginnt der Schreibteil der HSK-3-Prüfung.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Zeichen in die Lücke",
+          "text": "In diesem Satz fehlt ein Zeichen. Über der Lücke steht sein Pinyin, darunter die Übersetzung. Schreib das Zeichen aus dem Gedächtnis auf die Fläche. Keine Sorge: Gefragt werden nur Zeichen, die du schon geschrieben hast. Genau so beginnt der Schreibteil der HSK-3-Prüfung."
         }
       ]
     },

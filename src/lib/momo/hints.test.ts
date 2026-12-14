@@ -124,6 +124,13 @@ describe('hintsForExercise', () => {
     expect(hintsForExercise(ex, ctx())).toEqual(['ergaenzen'])
   })
 
+  it('erklärt das erste Zeichen in die Lücke, danach das fehlende Pinyin über den anderen Wörtern', () => {
+    const ex: Exercise = { kind: 'write-gap', id: 's1', gap: 0, char: 0 }
+    expect(hintsForExercise(ex, ctx())).toEqual(['luecke'])
+    const strict = ctx({ pinyinMissing: (keys) => keys.length > 0, strict: true, sentenceWords: () => ['房子|fang2 zi5'] })
+    expect(hintsForExercise(ex, strict)).toEqual(['luecke', 'pinyinstreng'])
+  })
+
   it('erklärt die erste Gegenüberstellung an ihrer Karte, sonst bei „Welcher Satz passt?“, und das erste Umformen', () => {
     const c = ctx({ contrast: (id) => id === 'g-c' })
     expect(hintsForExercise({ kind: 'grammar', id: 'g-c' }, c)).toEqual(['gegenueber'])

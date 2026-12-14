@@ -19,7 +19,9 @@
   // nur Wörter, die schon sitzen, ab Einheit 3 dazu höchstens ein kurzer Satz statt des Satzbaus. Danach kommen bis zu
   // zwei Schreibübungen dazu (lib/lesson/writing.ts, in einem Lektionsteil eine): Wörter der Runde, die man schon einmal
   // geschrieben hat, solange „Zeichen schreiben im Lernpfad“ an ist. Sie zeigen die Abfrage „Schreiben“ aus „Zeichen
-  // üben“ (Nochmal oder Gewusst) ohne eigene Rückmeldung; das Ergebnis geht in den Lernstand von „Zeichen üben“.
+  // üben“ (Nochmal oder Gewusst) ohne eigene Rückmeldung; das Ergebnis geht in den Lernstand von „Zeichen üben“. Ab HSK 3
+  // kommen ebenso bis zu zwei Lücken dazu (lib/lesson/write-gap.ts, in einem Lektionsteil eine): In einem Satz der Runde
+  // fehlt ein Zeichen, das man schon geschrieben hat, und man schreibt es hinein.
   // „Gerade nicht hören“ im Zahnrad (lib/audio/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
   // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
   import { onDestroy, onMount } from 'svelte'
@@ -70,6 +72,8 @@
   import { reachedBausteine } from '../lib/zeichen/reached.svelte'
   import type { BausteinCard } from '../lib/zeichen/bausteine'
   import { addWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules, type WriteCardState } from '../lib/lesson/writing'
+  import { addGapWriting, GAP_WRITE_MIN_LEVEL, GAP_WRITE_PER_PART, GAP_WRITE_PER_ROUND, gapChar, writtenChars } from '../lib/lesson/write-gap'
+  import WriteGap from '../components/lesson/WriteGap.svelte'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
   import { missedWords, showsPinyin, writePromptPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
@@ -272,13 +276,34 @@
           (k) => writeNeed(writeCards.get(k), Date.now()),
         )
       : withTyping
+    // Lektion, nach deren HSK-Stufe sich richtet, welche Zeichenübungen dazukommen
+    const here = at >= 0 ? data.path[Math.min(at, data.path.length - 1)] : undefined
+    // Zeichen in die Lücke schreiben: ab HSK 3, nur Zeichen aus Wörtern, die man schon geschrieben hat (dieselben Karten
+    // wie beim Schreiben), Fälliges und Zeichen der eigenen Stufe zuerst; nicht im Einstufungstest, nicht beim Üben einer
+    // Grammatikregel, nicht in der Meisterprüfung
+    const handChars = writtenChars(
+      [...writeCards]
+        .filter(([k, c]) => writeable(c, !!data.names?.has(k)) && data.words.has(k))
+        .map(([k, c]) => [k, writeNeed(c, Date.now()), data.wordLevel.get(k) === here?.level] as [string, number, boolean]),
+    )
+    const withGapWriting =
+      here && here.level >= GAP_WRITE_MIN_LEVEL && handChars.size && !isPlacement && !isGrammar && !isMastery
+        ? addGapWriting(
+            withWriting,
+            (id) => data.sentences.get(id),
+            (c) => handChars.has(c),
+            (k) => data.words.has(k) && !data.names?.has(k),
+            makeRng(seed + 6),
+            lesson ? GAP_WRITE_PER_PART : GAP_WRITE_PER_ROUND,
+            (c) => handChars.get(c) ?? 0,
+          )
+        : withWriting
     // Zeichen ergänzen: ab HSK 2, mit den Bausteinen, bis zu denen man gekommen ist; nicht im Einstufungstest, nicht beim
     // Üben einer Grammatikregel und nicht in der Meisterprüfung (die fragt nur, was die Rolle selbst lehrt)
-    const completeAt = at >= 0 ? data.path[Math.min(at, data.path.length - 1)] : undefined
     const withCompleting =
-      completeAt && completeAt.level > 1 && !isPlacement && !isGrammar && !isMastery
-        ? addCompleting(withWriting, completeTaskFor(reachedBausteine(), makeRng(seed + 4)), makeRng(seed + 5), lesson?.kind === 'wiederholung' ? COMPLETE_PER_TEST_PART : lesson ? COMPLETE_PER_PART : COMPLETE_PER_ROUND)
-        : withWriting
+      here && here.level > 1 && !isPlacement && !isGrammar && !isMastery
+        ? addCompleting(withGapWriting, completeTaskFor(reachedBausteine(), makeRng(seed + 4)), makeRng(seed + 5), lesson?.kind === 'wiederholung' ? COMPLETE_PER_TEST_PART : lesson ? COMPLETE_PER_PART : COMPLETE_PER_ROUND)
+        : withGapWriting
     // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
     // beim gezielten Üben einer Grammatikregel; Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst
     const speakNeed = (k: string) => progress.items.get(wordItem(k))?.weak?.[SPEAK_FORM] ?? 0
@@ -335,6 +360,11 @@
         if (w) preloadStrokes(w.s)
         void import('hanzi-writer').catch(() => {})
         if (ex.kind === 'write') void loadWriteQuiz().catch(() => {})
+      }
+      if (ex.kind === 'write-gap') {
+        const s = data.sentences.get(ex.id)
+        if (s) preloadStrokes(gapChar(s, ex.gap, ex.char))
+        void import('hanzi-writer').catch(() => {})
       }
       if (ex.kind === 'pairs') preloadKeys(ex.keys)
       if (ex.kind === 'build' || ex.kind === 'reshape') preloadKeys(ex.tiles)
@@ -424,7 +454,7 @@
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
     if (!autoplayOn()) return
-    if (ex.kind === 'build' || ex.kind === 'gap' || ex.kind === 'type-sentence' || ex.kind === 'reshape' || ex.kind === 'fits') {
+    if (ex.kind === 'build' || ex.kind === 'gap' || ex.kind === 'type-sentence' || ex.kind === 'reshape' || ex.kind === 'fits' || ex.kind === 'write-gap') {
       const s = data.sentences.get(ex.id)
       if (s) playSentence(s)
     } else if ((ex.kind === 'word-choice' && ex.mode === 'de-zh') || (ex.kind === 'type' && (ex.prompt === 'de' || !correct))) playKey(ex.key)
@@ -654,7 +684,13 @@
     return undefined
   }
   const asSentence = (ex: Exercise) =>
-    ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' || ex.kind === 'type-sentence' || ex.kind === 'reshape' || ex.kind === 'fits'
+    ex.kind === 'build' ||
+    ex.kind === 'translate' ||
+    ex.kind === 'gap' ||
+    ex.kind === 'type-sentence' ||
+    ex.kind === 'reshape' ||
+    ex.kind === 'fits' ||
+    ex.kind === 'write-gap'
       ? data.sentences.get(ex.id)
       : undefined
 </script>
@@ -836,6 +872,8 @@
             <TypeWord {ex} onresult={(c, d) => result(c, { typed: d.typed, note: d.note, marks: d.marks })} />
           {:else if ex.kind === 'complete'}
             <CompleteChar {ex} onresult={(c, chosen) => result(c, { typed: chosen })} />
+          {:else if ex.kind === 'write-gap'}
+            <WriteGap {ex} {pinyin} onresult={(c) => result(c)} onskip={seen} />
           {:else if ex.kind === 'write'}
             {@const w = data.words.get(ex.key)}
             {#if w}
@@ -998,7 +1036,8 @@
           <p class="fb-text small">Richtig ist:</p>
         {/if}
         <div class="fb-sentence">
-          <SentenceText {s} size="sm" pinyin />
+          <!-- Zeichen in die Lücke: das Wort mit dem gesuchten Zeichen markiert -->
+          <SentenceText {s} size="sm" pinyin marks={ex.kind === 'write-gap' ? [ex.gap] : []} />
           <p class="fb-text">{s.de}</p>
           {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
           {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
