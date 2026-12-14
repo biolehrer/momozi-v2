@@ -1043,8 +1043,14 @@ export function checkLessonRefs(texts: readonly [string, unknown][], introduced:
   const problems: Problems = []
   for (const [label, text] of texts) {
     if (typeof text !== 'string') continue
-    for (const m of text.matchAll(LESSON_REF))
+    for (const m of text.matchAll(LESSON_REF)) {
       if (!introduced(m[1])) problems.push(`${label}: ${m[0]} nennt keinen Grammatikpunkt, den eine Lektion einführt`)
+      // Der Platzhalter wird zur nackten Zahl: Davor steht „Lektion“ oder ein weiterer Platzhalter einer Aufzählung
+      // („Lektion {lektion:a} und {lektion:b}“), sonst liest man „(6)“ statt „(Lektion 6)“.
+      const before = text.slice(0, m.index)
+      if (!/Lektion(?:en)?\s*$/.test(before) && !/\}\s*(?:,|und|oder|bis)\s*$/.test(before))
+        problems.push(`${label}: vor ${m[0]} fehlt das Wort „Lektion“`)
+    }
     const rest = text.replace(LESSON_REF, '')
     if (/[{}]/.test(rest)) problems.push(`${label}: geschweifte Klammer ohne gültigen Platzhalter (erlaubt: {lektion:<Grammatik-ID>})`)
     const fixed = rest.match(/Lektion(?:en)?\s+\d+/)
