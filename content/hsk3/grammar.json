@@ -4147,6 +4147,183 @@
         "by": "Claude",
         "date": "2026-12-14"
       }
+    },
+    {
+      "id": "h3-g108",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 167",
+      "title": "Gegenüberstellung: 又 und 再",
+      "summary": "Beide heißen „wieder, noch einmal“. 又 (yòu) steht bei dem, was schon wieder geschehen ist, 再 (zài) bei dem, was erst noch geschehen soll.",
+      "explain": [
+        "又 kennst du von 爷爷又发烧了: Es ist schon passiert, oft mit 了 am Ende und mit etwas Ärger. 再 kennst du von 我想再喝一杯茶: Es kommt erst, als Wunsch, Bitte oder Plan.",
+        "Auch mit 不 gilt das: 他又没来 „er ist schon wieder nicht gekommen“, aber 我不想再感冒了 „ich will nicht noch einmal krank werden“. Ist etwas Regelmäßiges wieder da, steht ebenfalls 又: 又是冬天了 „schon wieder ist Winter“."
+      ],
+      "patterns": [
+        {
+          "form": "又 + Verb + 了",
+          "de": "schon wieder (geschehen)"
+        },
+        {
+          "form": "再 + Verb",
+          "de": "noch einmal (kommt erst)"
+        },
+        {
+          "form": "不想再 + Verb + 了",
+          "de": "nicht noch einmal"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "又",
+            "text": "Schon geschehen: Haoran ist wieder erkältet.",
+            "sentence": "h3-l47-s22"
+          },
+          {
+            "label": "再",
+            "text": "Kommt erst: Es soll noch einmal geschehen, oder eben nicht.",
+            "sentence": "h3-l47-s23"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Letzte Woche war Haoran erkältet, und jetzt ist er es wieder.",
+            "answer": "h3-l47-s22",
+            "wrong": [
+              "h3-l47-s23"
+            ],
+            "why": "Es ist schon geschehen: 又 … 了."
+          },
+          {
+            "situation": "Haoran will nicht, dass das noch einmal passiert.",
+            "answer": "h3-l47-s23",
+            "wrong": [
+              "h3-l47-s22"
+            ],
+            "why": "Es geht um das, was noch kommen könnte: 不想再 … 了."
+          },
+          {
+            "situation": "Haoran hatte schon ein Glas Wasser. Jetzt hat er noch eins getrunken.",
+            "answer": "h3-l47-s24",
+            "wrong": [
+              "h3-l47-s25"
+            ],
+            "why": "Es ist geschehen: 又喝了."
+          },
+          {
+            "situation": "Xinyi möchte, dass Haoran noch ein Glas trinkt.",
+            "answer": "h3-l47-s25",
+            "wrong": [
+              "h3-l47-s24"
+            ],
+            "why": "Es soll erst geschehen, eine Bitte: 再喝."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g109",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 228",
+      "title": "Meinung mit Nachdruck: 是很重要的",
+      "summary": "是 … 的 um eine Wertung gibt einer Meinung Nachdruck: 这个问题其实是很简单的。 Diese Frage ist eigentlich ganz einfach.",
+      "explain": [
+        "是 steht vor der Wertung, 的 am Satzende. Dazwischen steht meist ein Adjektiv mit 很 oder 非常, oder 会, 能, 一定 mit einem Verb: 他是会来的。 Er kommt bestimmt.",
+        "Ohne 是 … 的 bleibt der Satz richtig: 这个问题很简单。 Mit 是 … 的 klingt er bestimmter, etwa wie „wirklich, ganz sicher“.",
+        "Du kennst 是 … 的 schon bei Geschehenem: 我是去年九月来的。 Dort hebt es hervor, wann, wo oder wie etwas geschah. Hier geht es um keine Zeit, sondern um eine Meinung."
+      ],
+      "patterns": [
+        {
+          "form": "是 + 很 + Adjektiv + 的",
+          "de": "ist wirklich …"
+        },
+        {
+          "form": "是 + 会 / 一定 + Verb + 的",
+          "de": "ganz sicher …"
+        },
+        {
+          "form": "是 + 不可能 + 的",
+          "de": "ist unmöglich"
+        }
+      ],
+      "examples": [
+        "h3-l48-s19",
+        "h3-l48-s20",
+        "h3-l48-s21"
+      ],
+      "pitfalls": [
+        "Das 的 am Ende gehört dazu: 这个问题是很简单的, nicht 这个问题是很简单."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g110",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Zweimal Neujahr",
+      "summary": "In China feiert man zweimal Neujahr: am 1. Januar, 元旦 (yuándàn), und am ersten Tag des Mondjahrs, dem Frühlingsfest 春节.",
+      "explain": [
+        "Der 1. Januar ist ein Feiertag mit einem freien Tag. 2027 fällt er auf einen Freitag, und man hat vom 1. bis 3. Januar frei.",
+        "Das große Neujahr ist das Frühlingsfest. Laut Gesetz hat es vier Feiertage: den Abend davor, 除夕 (chúxī), und die ersten drei Tage des neuen Mondjahrs. 2027 ist das Frühlingsfest am 6. Februar; frei ist vom 5. bis 13. Februar, dafür wird an zwei Sonntagen gearbeitet.",
+        "Beides heißt 新年. „Neujahr feiern“ heißt 过年, und damit ist vor allem das Frühlingsfest gemeint."
+      ],
+      "patterns": [
+        {
+          "form": "元旦 (yuándàn)",
+          "de": "Neujahr am 1. Januar"
+        },
+        {
+          "form": "春节",
+          "de": "Frühlingsfest: Neujahr im Mondkalender"
+        },
+        {
+          "form": "除夕 (chúxī)",
+          "de": "Abend vor dem Frühlingsfest"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g111",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 186",
+      "title": "Aus meiner Sicht: 在我看来",
+      "summary": "在 … 看来 (zài … kànlái) heißt „aus Sicht von …, nach Meinung von …“: 在我看来，汉字不难。 Aus meiner Sicht sind die Zeichen nicht schwer.",
+      "explain": [
+        "Zwischen 在 und 看来 steht eine Person oder Gruppe. Danach folgt mit Komma, wie sie darüber urteilt: 在欣怡看来，浩然唱得不好。 Xinyi findet, dass Haoran nicht gut singt.",
+        "看来 allein kennst du als „wie es aussieht“: 看来他已经睡觉了。 Mit 在 … davor sagt es, wessen Meinung es ist.",
+        "对我来说 sagt, wie es für mich selbst ist: 对我来说，汉字不难 „für mich sind die Zeichen nicht schwer“. 在我看来 gibt mein Urteil über eine Sache: 在我看来，汉字不难 „ich finde, die Zeichen sind nicht schwer“."
+      ],
+      "patterns": [
+        {
+          "form": "在 + Person + 看来，…",
+          "de": "aus Sicht von …, nach Meinung von …"
+        }
+      ],
+      "examples": [
+        "h3-l50-s27",
+        "h3-l50-s28",
+        "h3-l50-s29"
+      ],
+      "pitfalls": [
+        "Die Person steht zwischen 在 und 看来: 在我看来, nicht 在看来我."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

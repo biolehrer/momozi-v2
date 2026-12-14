@@ -201,6 +201,9 @@ Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 ### HSK 2
 
 Gleiche Regeln wie bei HSK 1, nur hat jede Rolle ihren eigenen Rhythmus (`docs/lerninhalte.md`, „Wo die Knoten stehen“): Die Texte stehen hinter der Lektion, mit der ihre Wörter und ihre Grammatik vollständig sind, oder später, wenn die Handlung es verlangt. Die Reihenfolge folgt der Zeitlinie der Rolle.
+- Rolle 12 (Dezember): Es ist Winter. Haoran ist jeden Winter erkältet, weil er nie einen Mantel anzieht; er sagt, Kälte mache ihm nichts. Lena hat sich einen neuen Mantel gekauft.
+- Die Uni feiert Ende Dezember einen Neujahrsabend (新年晚会); Xinyi singt dort, Haoran auch. Der Abend geht bis Mitternacht.
+- Zum Jahresende blickt Lena zurück: Ihr Chinesisch ist viel besser geworden, am Anfang verstand sie fast nichts, jetzt spricht sie fast jeden Tag Chinesisch. Sie möchte Peking nicht verlassen. Xinyi will im übernächsten Jahr zum Studium nach Deutschland.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -228,6 +231,9 @@ Gleiche Regeln wie bei HSK 1, nur hat jede Rolle ihren eigenen Rhythmus (`docs/l
 | Kommt herein! | Gespräch „Alles Gute!“ | Lena kommt zu Paul, alle sind schon da und singen ihr das Geburtstagslied. Xinyi hat den Geburtstag verraten; den Kuchen hat Haoran im Netz gekauft, und Lena bedankt sich. |
 | Frühling im Park | Geschichte „Lange Nudeln“ | Zu Lenas Geburtstag kocht Xinyi ihr eine sehr lange Nudel. Lena isst sie langsam, zehn Minuten lang, alle schauen zu und lachen, als sie es schafft; eine so lange Nudel hat Paul noch nie gesehen. |
 | Frühling im Park | Podcast „Nach dem Fest“ | Lena ist 23 geworden, gefeiert wurde bei Paul. Haoran hat ihr vorgesungen, nicht gut, aber Lena hat sich gefreut. Am Tag danach waren Xinyi, Haoran und Lena im Park: etwas kalt, schöne Blumen, viele Vögel. Lena hofft, auch nächstes Jahr in Peking Geburtstag zu feiern. |
+| Schon wieder Winter | Podcast „Schon wieder erkältet“ | Haoran ist wieder erkältet. Xinyi hat allen gesagt, dass heißes Wasser nicht hilft, und diesmal sagt niemand „viel heißes Wasser trinken“, auch seine Mutter nicht. Nach einem Tag Warten sagt Haoran es sich selbst und trinkt zehn Gläser. Geholfen hat es nicht, weil er es sich selbst gesagt hat, meint er. Xinyi gibt auf und sagt es ihm. |
+| Wer macht mit? | Gespräch „Wer singt?“ | Ein Mitstudent organisiert den Neujahrsabend und sucht Programmpunkte. Lena singt nicht gut und schlägt Haoran vor. Der war schon da und wurde abgewiesen, weil er nicht von der Uni ist; als Freund von Lena und Xinyi darf er doch. Lena nennt seinen Gesang „interessant“, nicht „schön“. Haoran sagt sofort zu: zwei Stunden. Lena setzt sich dann ganz nach hinten. |
+| Der Neujahrsabend | Geschichte „Haoran singt“ | Nach Xinyi singt Haoran ein Lied, das alle kennen, so schlecht, dass viele lachen; er singt immer fröhlicher. Xinyi singt mit, dann Lena, dann der ganze Saal, und Haoran ist nicht mehr zu hören. Er glaubt, allen habe sein Lied gefallen, und will nächstes Jahr wieder singen. Xinyi sagt ja, aber alle singen mit. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
@@ -358,3 +364,5 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Xinyi mochte bis zu diesem Sommer den Sommer am liebsten; seit dem heißen Sommer ist es der Herbst. Haoran mag den Sommer am liebsten, wegen der Wassermelonen; beim Bergsteigen im November aß er oben eine halbe.
 - Pauls Kinder wissen nicht, dass einer der Pandas aufstand, als sie gegangen waren; Lena hat es ihnen nicht erzählt.
 - Haorans Vater weiß, dass Haoran seiner Mutter jedes Jahr „nächstes Jahr“ sagt; Lena hat es ihm im Taxi bestätigt.
+- Haoran sagt Kranken weiter „viel heißes Wasser“, auch sich selbst; in Rolle 12 hat Xinyi allen gesagt, dass es nicht hilft, und niemand sagt es ihm. Am Ende sagt sie es doch.
+- Haoran durfte beim Neujahrsabend der Uni als Freund von Lena und Xinyi singen. Er singt schlecht und hält das Mitsingen aller für Begeisterung; nächstes Jahr singt er wieder, aber alle singen mit.

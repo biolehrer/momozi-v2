@@ -4812,6 +4812,442 @@
         "by": "Claude",
         "date": "2026-12-14"
       }
+    },
+    {
+      "id": "h3-st12",
+      "title": "Haoran singt",
+      "scene": "Neujahrsabend an der Uni. Xinyi hat schon gesungen, jetzt kommt Haoran.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st12-01",
+          "zh": "新年晚会上，欣怡先唱，她唱得非常好听。",
+          "words": [
+            "新年|xin1 nian2",
+            "晚会|wan3 hui4",
+            "上|shang4",
+            "欣怡|xin1 yi2",
+            "先|xian1",
+            "唱|chang4",
+            "她|ta1",
+            "唱|chang4",
+            "得|de5",
+            "非常|fei1 chang2",
+            "好听|hao3 ting1"
+          ],
+          "spoken": "xin1 nian2/wan3 hui4/shang4 , xin1 yi2/xian1/chang4 , ta1/chang4/de5/fei1 chang2/hao3 ting1 .",
+          "de": "Beim Neujahrsabend singt Xinyi zuerst, und sie singt wunderschön.",
+          "lit": "Auf dem Neujahrsabend singt Xinyi zuerst, sie singt außerordentlich schön."
+        },
+        {
+          "id": "h3-st12-02",
+          "zh": "然后浩然也要唱，他选了大家都会唱的歌。",
+          "words": [
+            "然后|ran2 hou4",
+            "浩然|hao4 ran2",
+            "也|ye3",
+            "要|yao4",
+            "唱|chang4",
+            "他|ta1",
+            "选|xuan3",
+            "了|le5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "会|hui4",
+            "唱|chang4",
+            "的|de5",
+            "歌|ge1"
+          ],
+          "spoken": "ran2 hou4/hao4 ran2/ye3/yao4/chang4 , ta1/xuan3/le5/da4 jia1/dou1/hui4/chang4/de5/ge1 .",
+          "de": "Dann will Haoran auch singen. Er hat sich ein Lied ausgesucht, das alle singen können.",
+          "lit": "Danach will Haoran auch singen, er hat ein Lied gewählt, das alle singen können."
+        },
+        {
+          "id": "h3-st12-03",
+          "zh": "可是他唱得太难听了，很多人都笑了。",
+          "words": [
+            "可是|ke3 shi4",
+            "他|ta1",
+            "唱|chang4",
+            "得|de5",
+            "太|tai4",
+            "难听|nan2 ting1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/ta1/chang4/de5/tai4/nan2 ting1/le5 , hen3/duo1/ren2/dou1/xiao4/le5 .",
+          "de": "Aber er singt so furchtbar, dass viele lachen.",
+          "lit": "Aber er singt zu unschön, viele Leute haben gelacht."
+        },
+        {
+          "id": "h3-st12-04",
+          "para": true,
+          "zh": "浩然不知道大家为什么笑，他越唱越高兴。",
+          "words": [
+            "浩然|hao4 ran2",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "大家|da4 jia1",
+            "为什么|wei4 shen2 me5",
+            "笑|xiao4",
+            "他|ta1",
+            "越|yue4",
+            "唱|chang4",
+            "越|yue4",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "hao4 ran2/bu4/zhi1 dao4/da4 jia1/wei4 shen2 me5/xiao4 , ta1/yue4/chang4/yue4/gao1 xing4 .",
+          "de": "Haoran weiß nicht, warum alle lachen, und singt immer fröhlicher.",
+          "lit": "Haoran weiß nicht, warum alle lachen, je mehr er singt, desto froher wird er."
+        },
+        {
+          "id": "h3-st12-05",
+          "zh": "欣怡看了看丽娜，跟他一起唱了起来。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "丽娜|li4 na4",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "唱|chang4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "xin1 yi2/kan4/le5/kan4/li4 na4 , gen1/ta1/yi4 qi3/chang4/le5/qi3 lai5 .",
+          "de": "Xinyi wirft Lena einen Blick zu und fängt an mitzusingen.",
+          "lit": "Xinyi schaute Lena kurz an und fing an, mit ihm zusammen zu singen."
+        },
+        {
+          "id": "h3-st12-06",
+          "zh": "丽娜也唱了起来，后来大家都唱了起来。",
+          "words": [
+            "丽娜|li4 na4",
+            "也|ye3",
+            "唱|chang4",
+            "了|le5",
+            "起来|qi3 lai2",
+            "后来|hou4 lai2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "唱|chang4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "li4 na4/ye3/chang4/le5/qi3 lai5 , hou4 lai2/da4 jia1/dou1/chang4/le5/qi3 lai5 .",
+          "de": "Auch Lena stimmt ein, und bald singen alle mit.",
+          "lit": "Lena fing auch an zu singen, später fingen alle an zu singen."
+        },
+        {
+          "id": "h3-st12-07",
+          "zh": "大家的声音很大，已经听不见浩然了。",
+          "words": [
+            "大家|da4 jia1",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "很|hen3",
+            "大|da4",
+            "已经|yi3 jing1",
+            "听|ting1",
+            "不见|bu2 jian4",
+            "浩然|hao4 ran2",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/de5/sheng1 yin1/hen3/da4 , yi3 jing1/ting1/bu2 jian4/hao4 ran2/le5 .",
+          "de": "Alle singen so laut, dass man Haoran nicht mehr hört.",
+          "lit": "Die Stimmen aller sind sehr laut, man kann Haoran schon nicht mehr hören."
+        },
+        {
+          "id": "h3-st12-08",
+          "para": true,
+          "zh": "直到晚会结束，浩然一直很高兴。",
+          "words": [
+            "直到|zhi2 dao4",
+            "晚会|wan3 hui4",
+            "结束|jie2 shu4",
+            "浩然|hao4 ran2",
+            "一直|yi4 zhi2",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "zhi2 dao4/wan3 hui4/jie2 shu4 , hao4 ran2/yi4 zhi2/hen3/gao1 xing4 .",
+          "de": "Bis zum Ende des Abends ist Haoran glücklich.",
+          "lit": "Bis der Abend zu Ende ist, ist Haoran die ganze Zeit froh."
+        },
+        {
+          "id": "h3-st12-09",
+          "zh": "他觉得，大家都很喜欢他的歌。",
+          "words": [
+            "他|ta1",
+            "觉得|jue2 de5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "他|ta1",
+            "的|de5",
+            "歌|ge1"
+          ],
+          "spoken": "ta1/jue2 de5 , da4 jia1/dou1/hen2/xi3 huan5/ta1/de5/ge1 .",
+          "de": "Er glaubt, dass allen sein Lied sehr gefallen hat.",
+          "lit": "Er findet, alle mögen sein Lied sehr."
+        },
+        {
+          "id": "h3-st12-10",
+          "zh": "第二天，他问欣怡，明年他能不能再唱。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "他|ta1",
+            "问|wen4",
+            "欣怡|xin1 yi2",
+            "明年|ming2 nian2",
+            "他|ta1",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "再|zai4",
+            "唱|chang4"
+          ],
+          "spoken": "di4/er4/tian1 , ta1/wen4/xin1 yi2 , ming2 nian2/ta1/neng2/bu5/neng2/zai4/chang4 .",
+          "de": "Am nächsten Tag fragt er Xinyi, ob er nächstes Jahr wieder singen darf.",
+          "lit": "Am zweiten Tag fragt er Xinyi, ob er nächstes Jahr noch einmal singen kann."
+        },
+        {
+          "id": "h3-st12-11",
+          "zh": "欣怡说可以，可是大家要跟他一起唱。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "可以|ke3 yi3",
+            "可是|ke3 shi4",
+            "大家|da4 jia1",
+            "要|yao4",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "唱|chang4"
+          ],
+          "spoken": "xin1 yi2/shuo1/ke2 yi3 , ke3 shi4/da4 jia1/yao4/gen1/ta1/yi4 qi3/chang4 .",
+          "de": "Xinyi sagt ja, aber alle sollen mit ihm zusammen singen.",
+          "lit": "Xinyi sagt, das geht, aber alle sollen mit ihm zusammen singen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer singt zuerst?",
+          "options": [
+            "Xinyi",
+            "Haoran",
+            "Lena"
+          ],
+          "answer": 0,
+          "at": "h3-st12-01"
+        },
+        {
+          "q": "Warum lachen viele Leute?",
+          "options": [
+            "Haoran singt sehr schlecht.",
+            "Haoran erzählt einen Witz.",
+            "Xinyi singt falsch."
+          ],
+          "answer": 0,
+          "at": "h3-st12-03"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st12-04",
+          "at": "h3-st12-07",
+          "q": {
+            "id": "h3-st12-q1",
+            "zh": "这一段里，都有谁唱了？",
+            "words": [
+              "这|zhe4",
+              "一|yi1",
+              "段|duan4",
+              "里|li3",
+              "都|dou1",
+              "有|you3",
+              "谁|shei2",
+              "唱|chang4",
+              "了|le5"
+            ],
+            "spoken": "zhe4/yi2/duan4/li3 , dou1/you3/shei2/chang4/le5 ?",
+            "de": "Wer singt in diesem Abschnitt alles?"
+          },
+          "options": [
+            {
+              "id": "h3-st12-q1a",
+              "zh": "浩然、欣怡、丽娜，后来是大家。",
+              "words": [
+                "浩然|hao4 ran2",
+                "欣怡|xin1 yi2",
+                "丽娜|li4 na4",
+                "后来|hou4 lai2",
+                "是|shi4",
+                "大家|da4 jia1"
+              ],
+              "spoken": "hao4 ran2 , xin1 yi2 , li4 na4 , hou4 lai2/shi4/da4 jia1 .",
+              "de": "Haoran, Xinyi, Lena, dann alle."
+            },
+            {
+              "id": "h3-st12-q1b",
+              "zh": "只有浩然和欣怡。",
+              "words": [
+                "只有|zhi3 you3",
+                "浩然|hao4 ran2",
+                "和|he2",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "zhi2 you3/hao4 ran2/he2/xin1 yi2 .",
+              "de": "Nur Haoran und Xinyi."
+            },
+            {
+              "id": "h3-st12-q1c",
+              "zh": "只有浩然。",
+              "words": [
+                "只有|zhi3 you3",
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "zhi2 you3/hao4 ran2 .",
+              "de": "Nur Haoran."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st12-05",
+            "h3-st12-06",
+            "h3-st12-07"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-st12-08",
+          "gap": 0,
+          "wrong": [
+            "难听|nan2 ting1",
+            "嘴|zui3"
+          ]
+        },
+        {
+          "q": "Was glaubt Haoran nach dem Abend?",
+          "options": [
+            "Allen hat sein Lied gefallen.",
+            "Alle haben über ihn gelacht.",
+            "Xinyi hat schöner gesungen."
+          ],
+          "answer": 0,
+          "at": "h3-st12-09"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st12-10",
+          "at": "h3-st12-11",
+          "q": {
+            "id": "h3-st12-q2",
+            "zh": "第二天浩然问了欣怡什么？欣怡怎么说？",
+            "words": [
+              "第|di4",
+              "二|er4",
+              "天|tian1",
+              "浩然|hao4 ran2",
+              "问|wen4",
+              "了|le5",
+              "欣怡|xin1 yi2",
+              "什么|shen2 me5",
+              "欣怡|xin1 yi2",
+              "怎么|zen3 me5",
+              "说|shuo1"
+            ],
+            "spoken": "di4/er4/tian1/hao4 ran2/wen4/le5/xin1 yi2/shen2 me5 ? xin1 yi2/zen3 me5/shuo1 ?",
+            "de": "Was fragt Haoran Xinyi am nächsten Tag? Was sagt sie?"
+          },
+          "options": [
+            {
+              "id": "h3-st12-q2a",
+              "zh": "他能不能明年再唱。她说可以，可是大家一起唱。",
+              "words": [
+                "他|ta1",
+                "能|neng2",
+                "不|bu4",
+                "能|neng2",
+                "明年|ming2 nian2",
+                "再|zai4",
+                "唱|chang4",
+                "她|ta1",
+                "说|shuo1",
+                "可以|ke3 yi3",
+                "可是|ke3 shi4",
+                "大家|da4 jia1",
+                "一起|yi4 qi3",
+                "唱|chang4"
+              ],
+              "spoken": "ta1/neng2/bu5/neng2/ming2 nian2/zai4/chang4 . ta1/shuo1/ke2 yi3 , ke3 shi4/da4 jia1/yi4 qi3/chang4 .",
+              "de": "Ob er nächstes Jahr wieder singen darf. Sie sagt ja, aber alle singen mit."
+            },
+            {
+              "id": "h3-st12-q2b",
+              "zh": "他能不能明年再唱。她说不可以。",
+              "words": [
+                "他|ta1",
+                "能|neng2",
+                "不|bu4",
+                "能|neng2",
+                "明年|ming2 nian2",
+                "再|zai4",
+                "唱|chang4",
+                "她|ta1",
+                "说|shuo1",
+                "不|bu4",
+                "可以|ke3 yi3"
+              ],
+              "spoken": "ta1/neng2/bu5/neng2/ming2 nian2/zai4/chang4 . ta1/shuo1/bu4/ke2 yi3 .",
+              "de": "Ob er nächstes Jahr wieder singen darf. Sie sagt nein."
+            },
+            {
+              "id": "h3-st12-q2c",
+              "zh": "大家为什么笑。她说她不知道。",
+              "words": [
+                "大家|da4 jia1",
+                "为什么|wei4 shen2 me5",
+                "笑|xiao4",
+                "她|ta1",
+                "说|shuo1",
+                "她|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4"
+              ],
+              "spoken": "da4 jia1/wei4 shen2 me5/xiao4 . ta1/shuo1/ta1/bu4/zhi1 dao4 .",
+              "de": "Warum alle gelacht haben. Sie sagt, sie weiß es nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "唱|chang4",
+            "难听|nan2 ting1",
+            "声音|sheng1 yin1",
+            "高兴|gao1 xing4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

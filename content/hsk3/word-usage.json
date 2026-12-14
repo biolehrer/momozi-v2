@@ -151,6 +151,50 @@
       ]
     },
     {
+      "id": "oft",
+      "de": "oft, häufig",
+      "lines": [
+        {
+          "words": [
+            "常常|chang2 chang2",
+            "常|chang2"
+          ],
+          "text": "„Oft“ vor dem Verb: 冬天浩然常常感冒。 常 ist kürzer: 我冬天常喝热茶。",
+          "cue": "oft (vor dem Verb)"
+        },
+        {
+          "words": [
+            "经常|jing1 chang2"
+          ],
+          "text": "„Oft, regelmäßig“, etwas förmlicher: 他经常给妈妈打电话。",
+          "cue": "oft, regelmäßig"
+        },
+        {
+          "words": [
+            "常见|chang2 jian4"
+          ],
+          "text": "Eine Eigenschaft: „häufig vorkommend, üblich“: 这个问题很常见。",
+          "cue": "häufig vorkommend, üblich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Diese Krankheit gibt es im Winter sehr häufig, sie ist ganz üblich.",
+          "answer": "常见|chang2 jian4",
+          "wrong": [
+            "常常|chang2 chang2"
+          ]
+        },
+        {
+          "text": "Haoran ist im Winter oft erkältet.",
+          "answer": "常常|chang2 chang2",
+          "wrong": [
+            "常见|chang2 jian4"
+          ]
+        }
+      ]
+    },
+    {
       "id": "machen-erledigen",
       "de": "machen, tun, erledigen",
       "lines": [
@@ -414,10 +458,12 @@
       "lines": [
         {
           "words": [
-            "总是|zong3 shi4"
+            "总是|zong3 shi4",
+            "总|zong3"
           ],
           "text": "„Immer, jedes Mal“: Es kommt immer wieder so: 爷爷总是说他没事。",
-          "cue": "jedes Mal, immer wieder"
+          "cue": "jedes Mal, immer wieder",
+          "later": "总 ist kürzer, oft vor 不: 他总不穿大衣。"
         },
         {
           "words": [
@@ -631,10 +677,12 @@
         },
         {
           "words": [
-            "受到|shou4 dao4"
+            "受到|shou4 dao4",
+            "受|shou4"
           ],
           "text": "Lob, Hilfe oder Kritik erfahren: 这个运动会受到了大家的欢迎。",
-          "cue": "erfahren (Lob, Kritik)"
+          "cue": "erfahren (Lob, Kritik)",
+          "later": "受 allein: 这个节目很受欢迎。"
         },
         {
           "words": [
@@ -803,6 +851,13 @@
         },
         {
           "words": [
+            "只是|zhi3 shi4"
+          ],
+          "text": "„Bloß, nichts weiter“, macht etwas kleiner: 我没生气，只是有点儿累。",
+          "cue": "bloß, nichts weiter"
+        },
+        {
+          "words": [
             "只有|zhi3 you3"
           ],
           "text": "„Nur wenn“, mit 才 im zweiten Teil: 只有每天练，才能打得好。 Auch „es gibt nur“: 名单上只有三个人。",
@@ -836,6 +891,13 @@
           "answer": "只有|zhi3 you3",
           "wrong": [
             "只|zhi3"
+          ]
+        },
+        {
+          "text": "Du bist nicht böse, du bist bloß ein bisschen müde.",
+          "answer": "只是|zhi3 shi4",
+          "wrong": [
+            "才|cai2"
           ]
         }
       ]
@@ -982,6 +1044,13 @@
         },
         {
           "words": [
+            "几乎|ji1 hu1"
+          ],
+          "text": "„Beinahe, so gut wie“, oft mit 每 oder 都: 我几乎每天说汉语。",
+          "cue": "beinahe, so gut wie"
+        },
+        {
+          "words": [
             "大概|da4 gai4"
           ],
           "text": "„Ungefähr“ vor Zahlen und „wahrscheinlich“: 他大概还在路上。",
@@ -999,6 +1068,13 @@
         {
           "text": "Die beiden Fotos sind fast gleich.",
           "answer": "差不多|cha4 bu5 duo1",
+          "wrong": [
+            "大概|da4 gai4"
+          ]
+        },
+        {
+          "text": "Am Anfang hat Lena so gut wie nichts verstanden.",
+          "answer": "几乎|ji1 hu1",
           "wrong": [
             "大概|da4 gai4"
           ]
@@ -1366,6 +1442,63 @@
           "answer": "一般|yi4 ban1",
           "wrong": [
             "平时|ping2 shi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verstehen",
+      "de": "verstehen",
+      "lines": [
+        {
+          "words": [
+            "懂|dong3"
+          ],
+          "text": "Sprache und Inhalt verstehen, oft hinter dem Verb: 你听懂了吗？",
+          "cue": "Sprache, Inhalt verstehen"
+        },
+        {
+          "words": [
+            "明白|ming2 bai5"
+          ],
+          "text": "Begreifen, kapiert haben: 我明白了！",
+          "cue": "begreifen, kapiert haben"
+        },
+        {
+          "words": [
+            "了解|liao3 jie3"
+          ],
+          "text": "Genau kennen, sich auskennen: 他很了解中国。",
+          "cue": "genau kennen, sich auskennen"
+        },
+        {
+          "words": [
+            "懂得|dong3 de5"
+          ],
+          "text": "Wissen, wie man etwas tut, aus Erfahrung: 我现在懂得怎么照顾自己了。",
+          "cue": "wissen, wie man etwas tut"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Lehrer spricht schnell. Hast du gehört und verstanden, was er gesagt hat?",
+          "answer": "懂|dong3",
+          "wrong": [
+            "了解|liao3 jie3"
+          ]
+        },
+        {
+          "text": "Xinyi kennt sich in Peking sehr gut aus.",
+          "answer": "了解|liao3 jie3",
+          "wrong": [
+            "懂得|dong3 de5"
+          ]
+        },
+        {
+          "text": "Nach der dritten Erklärung ruft Lena: „Ah, jetzt hab ich’s!“",
+          "answer": "明白|ming2 bai5",
+          "wrong": [
+            "了解|liao3 jie3"
           ]
         }
       ]
@@ -2074,14 +2207,6 @@
     },
     {
       "words": [
-        "懂|dong3",
-        "明白|ming2 bai5",
-        "了解|liao3 jie3"
-      ],
-      "why": "懂 heißt „verstehen“ bei Sprache und Inhalt (听懂); 明白 „begreifen, kapiert haben“ (我明白了); 了解 „genau kennen, sich auskennen“ (了解中国)."
-    },
-    {
-      "words": [
         "晴|qing2",
         "明白|ming2 bai5",
         "清楚|qing1 chu5"
@@ -2355,17 +2480,59 @@
     },
     {
       "words": [
-        "常见|chang2 jian4",
-        "经常|jing1 chang2"
-      ],
-      "why": "常见 heißt „häufig zu sehen, verbreitet“ und beschreibt etwas (这种鸟很常见); 经常 „oft“ steht vor dem Verb (经常去)."
-    },
-    {
-      "words": [
         "了|le5",
         "变化|bian4 hua4"
       ],
       "why": "了 ist ein Hilfswort, das eine Veränderung anzeigt (天冷了); das Nomen „Veränderung“ heißt 变化."
+    },
+    {
+      "words": [
+        "直到|zhi2 dao4",
+        "到|dao4"
+      ],
+      "why": "Beide heißen „bis“: 直到 betont, dass es erst dann so weit ist (直到十二点才结束); 到 ist das allgemeine „bis“ (从八点到十点)."
+    },
+    {
+      "words": [
+        "懂得|dong3 de5",
+        "知道|zhi1 dao4"
+      ],
+      "why": "Deutsches „wissen“: 知道 heißt „wissen, Bescheid wissen“ (我知道); 懂得 „wissen, wie man etwas tut“ (懂得照顾自己)."
+    },
+    {
+      "words": [
+        "一共|yi2 gong4",
+        "总|zong3"
+      ],
+      "why": "总 übt der Kurs als „immer“ (他总不穿大衣); „insgesamt“ heißt 一共 (一共多少钱)."
+    },
+    {
+      "words": [
+        "主要|zhu3 yao4",
+        "总|zong3"
+      ],
+      "why": "总 übt der Kurs als „immer“; „hauptsächlich, Haupt-“ heißt 主要."
+    },
+    {
+      "words": [
+        "关注|guan1 zhu4",
+        "注意|zhu4 yi4"
+      ],
+      "why": "注意 heißt „aufpassen“ (注意安全); 关注 „Aufmerksamkeit schenken, verfolgen“ (关注新闻)."
+    },
+    {
+      "words": [
+        "口|kou3",
+        "嘴|zui3"
+      ],
+      "why": "口 übt der Kurs als Zählwort (三口人); den Mund im Gesicht nennt man 嘴 (他的嘴很大)."
+    },
+    {
+      "words": [
+        "离|li2",
+        "离开|li2 kai1"
+      ],
+      "why": "离 übt der Kurs als „entfernt von“ (离学校很近); „verlassen, weggehen“ heißt 离开 (离开北京)."
     }
   ],
   "examples": {
@@ -2435,7 +2602,7 @@
     "我有办法了！": "Ich weiß, wie es geht!",
     "这个学习方法很好。": "Diese Lernmethode ist sehr gut.",
     "老师说得很清楚。": "Die Lehrerin erklärt es sehr deutlich.",
-    "我明白了！": "Jetzt verstehe ich!",
+    "我明白了！": "Ich hab’s verstanden!",
     "我相信你。": "Ich glaube dir.",
     "你相信吗？": "Glaubst du das?",
     "我以为他是老师，可是他不是老师。": "Ich dachte, er sei Lehrer, aber er ist keiner.",
@@ -2454,6 +2621,17 @@
     "这个运动会受到了大家的欢迎。": "Das Sportfest ist bei allen gut angekommen.",
     "这条街上有很多商店。": "In dieser Straße gibt es viele Geschäfte.",
     "我平时七点起床。": "An normalen Tagen stehe ich um sieben auf.",
-    "我一般不喝咖啡。": "Normalerweise trinke ich keinen Kaffee."
+    "我一般不喝咖啡。": "Normalerweise trinke ich keinen Kaffee.",
+    "冬天浩然常常感冒。": "Im Winter ist Haoran oft erkältet.",
+    "我冬天常喝热茶。": "Im Winter trinke ich oft heißen Tee.",
+    "他经常给妈妈打电话。": "Er ruft regelmäßig seine Mutter an.",
+    "这个问题很常见。": "Dieses Problem kommt häufig vor.",
+    "你听懂了吗？": "Hast du es verstanden?",
+    "他很了解中国。": "Er kennt sich in China gut aus.",
+    "我现在懂得怎么照顾自己了。": "Jetzt weiß ich, wie ich für mich selbst sorge.",
+    "他总不穿大衣。": "Er zieht nie einen Mantel an.",
+    "这个节目很受欢迎。": "Dieser Programmpunkt ist sehr beliebt.",
+    "我没生气，只是有点儿累。": "Ich bin nicht böse, nur ein bisschen müde.",
+    "我几乎每天说汉语。": "Ich spreche fast jeden Tag Chinesisch."
   }
 }
