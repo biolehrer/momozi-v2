@@ -251,6 +251,21 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 | Schreiben 1 | `writePart` | ein Wort mit Pinyin, von einem Zeichen steht nur ein Baustein da; den fehlenden aus sechs Bausteinen A–F wählen |
 | Schreiben 2 | `writeChar` | ein Satz mit Pinyin, in dem ein Zeichen fehlt; es auf die Schreibfläche schreiben |
 
+**HSK 3:** 70 Aufgaben ohne Pinyin, Hören (30, etwa 23 Minuten), Lesen (30) und Schreiben (10) zusammen in 50 Minuten (`timedMinutes`). Jeder Teil hat zwei Blöcke; wo sich der zweite Block in der Form unterscheidet (`byBlock`), trägt sein Satz `"block": 2` und hat ein eigenes Fenster mit Hinweis (`blockInfo`).
+
+| Teil | Form | Aufgabe |
+| --- | --- | --- |
+| Hören 1 | `hearMatch` ×2 | ein kurzes Gespräch hören, das passende Wort aus A–F |
+| Hören 2 | `hearTalk` | Block 1 zwei Zeilen, Block 2 vier Zeilen, danach „问：…“ (A–C) |
+| Hören 3 | `hearQuestion` ×2 | einen kurzen Bericht hören, danach „问：…“ (A–C) |
+| Lesen 1 | `readReply` ×2 | zu jedem Satz die passende Antwort aus A–F |
+| Lesen 2 | `readGap` | Block 1 Lücke in einem Satz, Block 2 Lücke in der Antwort B auf eine Zeile A (`before`) |
+| Lesen 3 | `readText` | Block 1 sechs kurze Texte mit je einer Frage, Block 2 zwei längere mit je zwei Fragen (die zweite Frage ohne `text`, sie gilt dem Text davor) |
+| Schreiben 1 | `writeChar` | ein Satz, in dem ein Zeichen fehlt; es schreiben |
+| Schreiben 2 | `writeOrder` | einen Satz aus Kacheln bauen; das gegebene Wort ist markiert |
+
+- `writeOrder` (ab HSK 3): Aufgabe `{ "line": Zeile (der Satz), "word": Stelle des gegebenen Worts in words, "tiles": [Kacheln, je eine Liste aufeinanderfolgender Wortstellen, 3 bis 8], "alt": [weitere richtige Reihenfolgen der Kacheln] }`. Die Kacheln werden gemischt gezeigt; richtig ist der Satz in der Reihenfolge von `line` oder einer aus `alt`. Die Prüfung verlangt hier das Schreiben des ganzen Satzes; die Kacheln sind vorläufig.
+
 - Pinyin: Vor dem Start wählt man mit oder ohne Pinyin („Ohne Pinyin“ ist vorgewählt). Für HSK 1 und 2 sagt die App dazu, dass die offizielle Prüfung Pinyin über die Zeichen setzt (`OFFICIAL_PINYIN_MAX_LEVEL`, belegt mit den offiziellen Probeprüfungen und dem Musterheft; für höhere Stufen ist nichts belegt).
 - Hören läuft von selbst: Jede Aufgabe kommt zweimal (`EXAM_HEAR_PLAYS`; das Musterheft nennt keine Zahl, die bisherige HSK 1 spielte zweimal), danach 12 Sekunden Antwortzeit (`EXAM_ANSWER_TIME`). Zurück geht es nicht. Die Zeilen spielen in der Stimme ihrer Rolle (`voice`); ohne eigene Aufnahme setzt die App sie aus Wort-Aufnahmen zusammen.
 - Nach dem Hören läuft eine Uhr für alle übrigen Aufgaben zusammen, eine Minute je Aufgabe wie in der Prüfung (`EXAM_READ_PER_TASK`): in HSK 1 für das Lesen (20 Minuten), in HSK 2 für Lesen und Schreiben (35 Minuten). Die Prüfung misst Lesen und Schreiben getrennt; die gemeinsame Uhr hat dieselbe Summe und lässt einem die Wahl, wo man die Zeit braucht. Man springt frei zwischen den Aufgaben; ist die Zeit um, wird abgegeben.

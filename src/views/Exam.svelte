@@ -8,7 +8,8 @@
   // Hören läuft von selbst: Jede Aufgabe kommt zweimal (Zeilen in der Stimme ihrer Rolle), danach läuft die Antwortzeit
   // als Balken ab und es geht weiter; zurück geht es nicht. Danach läuft oben eine Uhr für Lesen und Schreiben
   // zusammen; man springt über die Leiste unten frei zwischen den Aufgaben. Im Schreiben wählt man zu einem halben
-  // Zeichen den fehlenden Baustein oder schreibt ein Zeichen auf die Schreibfläche (ohne Hinweise). Ist die Zeit um,
+  // Zeichen den fehlenden Baustein, schreibt ein Zeichen auf die Schreibfläche (ohne Hinweise) oder legt ab HSK 3 aus
+  // Kacheln einen Satz (Antippen legt eine Kachel ans Ende, Antippen im Satz nimmt sie zurück). Ist die Zeit um,
   // wird abgegeben. Rückmeldung erst am Ende: bestanden oder nicht, Punkte, die Abschnitte, die Teile und jede Aufgabe
   // mit Text, Übersetzung und Lösung (Höraufgaben zum Nachhören).
   // Jede Antwort ist sofort gespeichert (progress.svelte.ts saveExam). Unterbricht man (Schließen, App im Hintergrund),
@@ -47,13 +48,18 @@
     charToWrite,
     choicesOf,
     clock,
+    decodeOrder,
+    encodeOrder,
     exampleSolution,
     examReady,
     examNeeded,
     examLayout,
     examResult,
     examTasks,
+    isRight,
     newExamState,
+    orderSolution,
+    partSize,
     partOf as partOfLayout,
     pickSets,
     readTime,
@@ -63,6 +69,7 @@
     setById,
     solutionOf,
     startsPart,
+    textOf,
     timedRange,
     writtenRight,
     type ExamChoice,
@@ -423,6 +430,15 @@
     void persist({ ...attempt, answers })
   }
 
+  /** Satz bauen: gelegte Kacheln speichern (nichts gelegt: offen) */
+  function placeTiles(seq: number[], n: number) {
+    if (!attempt || panel || task?.form !== 'writeOrder') return
+    haptic('tap')
+    const answers = [...attempt.answers]
+    answers[at] = seq.length ? encodeOrder(seq, n) : null
+    void persist({ ...attempt, answers })
+  }
+
   /** nach dem Hören zu Aufgabe `i`; kommt man dabei zum ersten Mal in einen Teil oder Block, erst sein Fenster */
   function visit(i: number) {
     if (!attempt || saving || i === at || !canVisit(layout, attempt.reached, i)) return
@@ -582,12 +598,19 @@
     const syl = wordSyllables(hz, py)
     return [...hz].map((ch, j) => ({ ch, syl: syl[j]?.syl ?? '' }))
   }
-  /** Blöcke mit Uhr, je eine Gruppe in der Leiste unten (fünf Aufgaben) */
+  /** Satz bauen: Wortschlüssel einer Kachel */
+  const tileWords = (line: TextLine, tile: number[]) => tile.map((k) => line.words[k])
+  /** Satz bauen: Zeichen einer gelegten Folge (für die Auswertung) */
+  const orderText = (it: { line: TextLine; tiles: number[][] }, seq: number[]) =>
+    seq.map((k) => tileWords(it.line, it.tiles[k] ?? []).map((w) => w.split('|')[0]).join('')).join(' ')
+  /** Blöcke mit Uhr, je eine Gruppe in der Leiste unten (meist fünf Aufgaben) */
   const timedSlots = [...new Set(tasks.slice(timed.start).map((t) => t.slot))]
   const hearCount = hoeren.end - hoeren.start
   const timedCount = timed.end - timed.start
   /** Aufgaben eines Abschnitts */
   const countOf = (id: string) => tasks.filter((t) => partOf(t.form).section === id).length
+  /** verschiedene Größen der Teile, aufsteigend (Startseite: „zu je fünf oder zehn Aufgaben“) */
+  const partSizes = [...new Set(layout.parts.map(partSize))].sort((a, b) => a - b)
 </script>
 
 <svelte:window {onkeydown} />
@@ -618,6 +641,17 @@
     <span class="opt-py" style:--p={parts.map((p) => (p.n ? displayPinyin(p.n) : '')).join(' ').length}>{#each parts as p, j (j)}{j ? ' ' : ''}<Pinyin s={p.s} n={p.n} />{/each}</span>
   {/if}
   <span class="opt-hz" lang="zh-Hans" style:--n={[...c.zh].length}>{#each parts as p, j (j)}<Hanzi s={p.s} n={p.n} />{/each}</span>
+{/snippet}
+
+<!-- Satz bauen: eine Kachel aus einem oder mehreren Wörtern, Pinyin nach der Wahl vor dem Start; das vorgegebene Wort hervorgehoben -->
+{#snippet tileView(line: TextLine, tile: number[], given: number)}
+  {#each tile as k (k)}
+    {@const [hz, py = ''] = line.words[k].split('|')}
+    <span class="tile-word" class:given={k === given}>
+      {#if pinyin}<span class="opt-py"><Pinyin s={hz} n={py} /></span>{/if}
+      <span class="opt-hz" lang="zh-Hans"><Hanzi s={hz} n={py} /></span>
+    </span>
+  {/each}
 {/snippet}
 
 <!-- Schreiben 1: das Wort mit Pinyin, das gesuchte Zeichen in seinem Kästchen nur halb: der gezeigte Baustein und ein
@@ -703,7 +737,11 @@
     {:else if form === 'readGap'}
       {@const s = setById(file, 'readGap', id)}
       {#if s}
-        <div class="sentence-left">
+        {#if s.example.before}
+          <div class="sentence-left said"><span class="who" aria-hidden="true">A</span><SentenceText s={s.example.before} {pinyin} size="sm" tappable={false} /></div>
+        {/if}
+        <div class="sentence-left" class:said={!!s.example.before}>
+          {#if s.example.before}<span class="who" aria-hidden="true">B</span>{/if}
           <SentenceText s={s.example.line} {pinyin} size="sm" tappable={false} gap={s.example.gap} fill={s.options[sol]} fillState="good" />
         </div>
         <p class="ex-answer"><span class="letter good" aria-hidden="true">{LETTERS[sol]}</span>{@render choiceView(s.options[sol])}</p>
@@ -722,10 +760,20 @@
         </div>
         <p class="ex-answer"><span class="written good" lang="zh-Hans">{charToWrite(s.example)}</span>geschrieben auf der Schreibfläche</p>
       {/if}
+    {:else if form === 'writeOrder'}
+      {@const s = setById(file, 'writeOrder', id)}
+      {#if s}
+        <div class="tiles bank">
+          {#each s.example.tiles as tile, k (k)}<span class="tile">{@render tileView(s.example.line, tile, s.example.word)}</span>{/each}
+        </div>
+        <div class="tiles built good">
+          {#each orderSolution(s.example) as k (k)}<span class="tile">{@render tileView(s.example.line, s.example.tiles[k], s.example.word)}</span>{/each}
+        </div>
+      {/if}
     {:else}
       {@const s = setById(file, 'readText', id)}
       {#if s}
-        {#each s.example.text as l (l.id)}
+        {#each s.example.text ?? [] as l (l.id)}
           <div class="sentence-left"><SentenceText s={l} {pinyin} size="sm" tappable={false} /></div>
         {/each}
         <div class="sentence-left star"><span aria-hidden="true">★</span><SentenceText s={s.example.ask} {pinyin} size="sm" tappable={false} /></div>
@@ -744,7 +792,7 @@
   {@const given = attempt!.answers[i]}
   {@const p = partOf(t.form)}
   {@const id = sets[t.slot]}
-  <li class="miss" class:ok={given === sol}>
+  <li class="miss" class:ok={isRight(file, sets, t, given)}>
     <span class="miss-kind">Aufgabe {i + 1} · {SECTION_NAMES[p.section]} {p.number}</span>
     {#if isHearForm(t.form)}
       {@const lines = heardLines(t.form, id, t.item)}
@@ -782,13 +830,34 @@
     {:else if t.form === 'readGap'}
       {@const s = setById(file, 'readGap', id)?.items[t.item]}
       {#if s}
+        {#if s.before}
+          <div class="sentence-left"><SentenceText s={s.before} size="sm" pinyin /></div>
+          <p class="de">{s.before.de}</p>
+        {/if}
         <div class="sentence-left"><SentenceText s={s.line} size="sm" pinyin gap={s.gap} fill={s.line.words[s.gap]} fillState="good" /></div>
         <p class="de">{s.line.de}</p>
       {/if}
-    {:else}
-      {@const s = setById(file, 'readText', id)?.items[t.item]}
+    {:else if t.form === 'writeOrder'}
+      {@const s = setById(file, 'writeOrder', id)?.items[t.item]}
       {#if s}
-        {#each s.text as l (l.id)}
+        <div class="sentence-left"><SentenceText s={s.line} size="sm" pinyin /></div>
+        <p class="de">{s.line.de}</p>
+        {#if !isRight(file, sets, t, given)}
+          <p class="yours">
+            <Icon name="close" size={16} stroke={2.75} />
+            {#if given == null}
+              Keinen Satz gebaut
+            {:else}
+              <span class="yours-text">Dein Satz: <span lang="zh-Hans" class="zh-given">{orderText(s, decodeOrder(given, s.tiles.length))}</span></span>
+            {/if}
+          </p>
+        {/if}
+      {/if}
+    {:else}
+      {@const its = setById(file, 'readText', id)?.items}
+      {@const s = its?.[t.item]}
+      {#if its && s}
+        {#each textOf(its, t.item) as l (l.id)}
           <div class="sentence-left"><SentenceText s={l} size="sm" pinyin /></div>
           <p class="de">{l.de}</p>
         {/each}
@@ -807,7 +876,7 @@
           {given == null ? 'Nicht geschrieben' : 'Nicht ohne Hilfe geschrieben'}
         </p>
       {/if}
-    {:else if sol >= 0}
+    {:else if t.form !== 'writeOrder' && sol >= 0}
       {@const right = list[sol]}
       {@const rt = choiceText(right)}
       <p class="right">
@@ -815,7 +884,7 @@
         <span>{#if rt.zh}<span lang="zh-Hans" class="zh-given">{rt.zh}</span>{' '}{/if}<span class="ans-de">{rt.de}</span></span>
       </p>
     {/if}
-    {#if given !== sol && t.form !== 'writeChar'}
+    {#if given !== sol && t.form !== 'writeChar' && t.form !== 'writeOrder'}
       <p class="yours">
         <Icon name="close" size={16} stroke={2.75} />
         {#if given == null}
@@ -849,7 +918,7 @@
         aria-valuenow={attempt.answers.filter((a) => a != null).length}
       >
         {#each layout.parts as p (p.form)}
-          <span class="seg" style:flex-grow={p.blocks}><span style:width="{(100 * filledOf(p.form)) / (p.blocks * EXAM_ITEMS)}%"></span></span>
+          <span class="seg" style:flex-grow={partSize(p)}><span style:width="{(100 * filledOf(p.form)) / partSize(p)}%"></span></span>
         {/each}
       </div>
       {#if reading}
@@ -892,9 +961,9 @@
           <ul class="facts">
             <li>
               Das ist keine normale Lektion, sondern eine Prüfung über alles aus HSK {level}: Aufgabenformen, Reihenfolge und Zeit
-              wie im Original, mit {NUMBERS[layout.parts.length]} Teilen zu je {layout.parts.some((p) => p.blocks > 1)
-                ? `${NUMBERS[EXAM_ITEMS]} oder ${NUMBERS[2 * EXAM_ITEMS]}`
-                : NUMBERS[EXAM_ITEMS]} Aufgaben. Wo die Prüfung Fotos zeigt, wählst du hier Wörter in Zeichen.
+              wie im Original, mit {NUMBERS[layout.parts.length]} Teilen zu je {partSizes.length > 1
+                ? `${NUMBERS[partSizes[0]]} oder ${NUMBERS[partSizes[1]]}`
+                : NUMBERS[partSizes[0]]} Aufgaben. Wo die Prüfung Fotos zeigt, wählst du hier Wörter in Zeichen.
             </li>
             <li>
               <strong>Hören, {hearCount} Aufgaben:</strong> Jede hörst du {EXAM_HEAR_PLAYS === 2 ? 'zweimal' : `${EXAM_HEAR_PLAYS}-mal`}, danach
@@ -906,7 +975,8 @@
             </li>
             {#if writing}
               <li>
-                Im Schreiben ergänzt du halbe Zeichen und schreibst Zeichen aus dem Kopf, ohne Hinweise. Gelingt ein Strich nach
+                Im Schreiben {layout.parts.some((p) => p.form === 'writePart') ? 'ergänzt du halbe Zeichen und ' : ''}schreibst Zeichen aus dem
+                Kopf, ohne Hinweise{layout.parts.some((p) => p.form === 'writeOrder') ? ', und baust Sätze aus Kacheln' : ''}. Gelingt ein Strich nach
                 {NUMBERS[EXAM_STROKE_TRIES - 1]} Versuchen nicht, wird er vorgegeben, und das Zeichen zählt als falsch.
               </li>
             {/if}
@@ -1037,7 +1107,11 @@
           </p>
           <h1 id="window-head">{p.name}</h1>
           <p>{p.info}</p>
-          {#if pt.block}<p>Jetzt kommen neue Wahlmöglichkeiten von A bis F, mit einem eigenen Beispiel.</p>{/if}
+          {#if pt.block && p.blockInfo?.[pt.block]}
+            <p>{p.blockInfo[pt.block]}</p>
+          {:else if pt.block}
+            <p>Jetzt kommen neue Wahlmöglichkeiten von A bis F, mit einem eigenen Beispiel.</p>
+          {/if}
           {@render example(pt)}
         {/if}
       </section>
@@ -1093,7 +1167,11 @@
             {@const s = setById(file, 'readGap', attempt.sets[task.slot])}
             {#if s}
               {@const it = s.items[task.item]}
-              <div class="prompt">
+              {#if it.before}
+                <div class="prompt said"><span class="who" aria-hidden="true">A</span><SentenceText s={it.before} {pinyin} tappable={false} /></div>
+              {/if}
+              <div class="prompt" class:said={!!it.before}>
+                {#if it.before}<span class="who" aria-hidden="true">B</span>{/if}
                 <SentenceText
                   s={it.line}
                   {pinyin}
@@ -1136,11 +1214,38 @@
                 </div>
               {/if}
             {/if}
-          {:else}
-            {@const it = setById(file, 'readText', attempt.sets[task.slot])?.items[task.item]}
+          {:else if task.form === 'writeOrder'}
+            {@const it = setById(file, 'writeOrder', attempt.sets[task.slot])?.items[task.item]}
             {#if it}
+              {@const seq = answerAt != null ? decodeOrder(answerAt, it.tiles.length) : []}
+              {@const [gw, gp = ''] = it.line.words[it.word].split('|')}
+              <p class="order-word">
+                Wort: <span class="tile-word given">{#if pinyin}<span class="opt-py"><Pinyin s={gw} n={gp} /></span>{/if}<span class="opt-hz" lang="zh-Hans"><Hanzi s={gw} n={gp} /></span></span>
+              </p>
+              <div class="tiles built" aria-label="Dein Satz">
+                {#each seq as k, j (k)}
+                  <button class="tile" aria-label="Kachel zurücknehmen" onclick={() => placeTiles(seq.filter((_, x) => x !== j), it.tiles.length)}>
+                    {@render tileView(it.line, it.tiles[k], it.word)}
+                  </button>
+                {:else}
+                  <span class="muted small">Tippe die Kacheln in der richtigen Reihenfolge an.</span>
+                {/each}
+              </div>
+              <div class="tiles bank" aria-label="Kacheln">
+                {#each it.tiles as tile, k (k)}
+                  {#if !seq.includes(k)}
+                    <button class="tile" onclick={() => placeTiles([...seq, k], it.tiles.length)}>{@render tileView(it.line, tile, it.word)}</button>
+                  {/if}
+                {/each}
+              </div>
+              {#if seq.length}<button class="btn small" onclick={() => placeTiles([], it.tiles.length)}>Alle zurücknehmen</button>{/if}
+            {/if}
+          {:else}
+            {@const its = setById(file, 'readText', attempt.sets[task.slot])?.items}
+            {@const it = its?.[task.item]}
+            {#if its && it}
               <div class="text-block">
-                {#each it.text as l (l.id)}
+                {#each textOf(its, task.item) as l (l.id)}
                   <div class="sentence-left"><SentenceText s={l} {pinyin} size="sm" tappable={false} /></div>
                 {/each}
                 <div class="sentence-left star"><span aria-hidden="true">★</span><SentenceText s={it.ask} {pinyin} size="sm" tappable={false} /></div>
@@ -1224,7 +1329,8 @@
 {#if askPinyin}
   <Popup title="Mit oder ohne Pinyin?" onclose={() => (askPinyin = false)}>
     <p class="ask">
-      {#if level <= OFFICIAL_PINYIN_MAX_LEVEL}In der offiziellen Prüfung für HSK 1 und 2 steht Pinyin über den Zeichen.{/if}
+      {#if level <= OFFICIAL_PINYIN_MAX_LEVEL}In der offiziellen Prüfung für HSK 1 und 2 steht Pinyin über den Zeichen.{:else}In der offiziellen Prüfung
+        für HSK {level} steht kein Pinyin, nur über der Lücke beim Zeichen schreiben.{/if}
       Traust du dich ohne?
     </p>
     <div class="choices">
@@ -2140,6 +2246,72 @@
   }
   /* Schreiben 2 */
   .write-pad,
+  /* Lücke in einem kurzen Wechsel (HSK 3 Lesen 2): A und B vor den Zeilen */
+  .said {
+    gap: 8px;
+    align-items: flex-end;
+  }
+  .who {
+    flex: none;
+    font-weight: 700;
+    color: var(--muted);
+    padding-bottom: 4px;
+  }
+  /* Satz bauen (HSK 3 Schreiben 2): oben der gelegte Satz, darunter die übrigen Kacheln */
+  .order-word {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 8px;
+    margin: 2vh 0 0;
+  }
+  .tiles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 8px;
+    min-height: 64px;
+    padding: 10px;
+    margin: 10px 0;
+  }
+  .tiles.built {
+    border-bottom: 2px solid var(--line);
+  }
+  .tiles.built.good {
+    border-bottom-color: var(--good, var(--line));
+  }
+  .tile {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 2px;
+    padding: 6px 10px;
+    border-radius: var(--radius);
+    border: 2px solid var(--line);
+    border-bottom-width: 4px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+  }
+  button.tile {
+    cursor: pointer;
+  }
+  .tile-word {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .tile-word .opt-hz {
+    font-size: 1.35rem;
+  }
+  .tile-word .opt-py {
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+  .tile-word.given .opt-hz {
+    color: var(--accent);
+    font-weight: 700;
+  }
   .write-done {
     display: flex;
     flex-direction: column;

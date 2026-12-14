@@ -26,6 +26,13 @@ import {
   solutionOf,
   startsPart,
   type ExamSets,
+  decodeOrder,
+  encodeOrder,
+  isRight,
+  orderRight,
+  orderSolution,
+  partSize,
+  textOf,
 } from './exam'
 import { makeRng } from './rng'
 
@@ -434,5 +441,124 @@ describe('Abschlusstest HSK 2', () => {
     expect(resumeExam({ ...state, answers: written }, 'h2-l40', file, L2)).not.toBeNull()
     expect(resumeExam({ ...state, answers: state.answers.map((a, i) => (i === 57 ? 2 : a)) }, 'h2-l40', file, L2)).toBeNull()
     expect(resumeExam(state, 'h2-l40', file, L1)).toBeNull()
+  })
+})
+
+describe('Abschlusstest HSK 3', () => {
+  const L3 = EXAM_LAYOUTS[3]
+  const n = (k: number) => Array.from({ length: k }, (_, i) => i)
+  const six = (id: string) => 'abcdef'.split('').map((c) => line(`${id}-${c}`))
+  const talk = (id: string, lines: number) => ({
+    lines: n(lines).map((j) => heard(`${id}l${j}`, j % 2 ? 'm' : 'f')),
+    ask: heard(`${id}q`),
+    options: three(id),
+    answer: 1,
+  })
+  const set = <T>(id: string, make: (i: number) => T, size = EXAM_ITEMS, block?: number) => ({
+    id,
+    ...(block ? { block } : {}),
+    example: make(0),
+    items: n(size).map((i) => make(i + 1)),
+  })
+  // Satz bauen: Wörter 0–3, Kacheln [2,3] [0] [1]; richtig ist C A B, dazu B A C als weitere Folge
+  const order = (id: string) => ({
+    line: { id, zh: '我们明天见面。', words: ['我们|wo3 men5', '明天|ming2 tian1', '见|jian4', '面|mian4'], spoken: '', de: '' },
+    word: 1,
+    tiles: [[2, 3], [0], [1]],
+    alt: [[2, 1, 0]],
+  })
+  const file: ExamFile = {
+    level: 3,
+    hearWord: [],
+    hearReply: [],
+    readMatch: [],
+    hearMatch: ['h3-pt-hm1', 'h3-pt-hm2'].map((id) => ({ ...set(id, (i) => ({ lines: [heard(`${id}-${i}a`), heard(`${id}-${i}b`, 'm')], answer: i })), options: six(id) })),
+    hearTalk: [set('h3-pt-ht1', (i) => talk(`h3-pt-ht1-${i}`, 2)), set('h3-pt-ht2', (i) => talk(`h3-pt-ht2-${i}`, 4), EXAM_ITEMS, 2)],
+    hearQuestion: ['h3-pt-hq1', 'h3-pt-hq2'].map((id) =>
+      set(id, (i) => ({ say: heard(`${id}-${i}s`), ask: heard(`${id}-${i}q`, 'm'), options: three(`${id}-${i}`), answer: 2 })),
+    ),
+    readReply: ['h3-pt-rr1', 'h3-pt-rr2'].map((id) => ({ ...set(id, (i) => ({ line: line(`${id}-${i}`), answer: i })), options: six(id) })),
+    readGap: [
+      { ...set('h3-pt-rg1', (i) => ({ line: { ...line(`rg1-${i}`), words: [`${i}|x`] }, gap: 0 })), options: n(6).map((i) => `${i}|x`) },
+      { ...set('h3-pt-rg2', (i) => ({ before: line(`rg2-${i}b`), line: { ...line(`rg2-${i}`), words: [`${i}|x`] }, gap: 0 }), EXAM_ITEMS, 2), options: n(6).map((i) => `${i}|x`) },
+    ],
+    readText: [
+      set('h3-pt-rt1', (i) => ({ text: [line(`rt1-${i}t`)], ask: line(`rt1-${i}q`), options: three(`rt1-${i}`), answer: 0 }), 6),
+      set('h3-pt-rt2', (i) => ({ ...(i % 2 ? { text: [line(`rt2-${i}t`)] } : {}), ask: line(`rt2-${i}q`), options: three(`rt2-${i}`), answer: 0 }), 4, 2),
+    ],
+    writeChar: [set('h3-pt-wc1', (i) => ({ line: { ...line(`wc1-${i}`), words: ['好|hao3'] }, gap: 0 }))],
+    writeOrder: [set('h3-pt-wo1', (i) => order(`h3-pt-wo1-${i}`))],
+  }
+  const tasks = examTasks(L3)
+  const sets = pickSets(file, L3, undefined, makeRng(5))!
+
+  it('acht Teile, alle außer Schreiben in zwei Blöcken: 70 Aufgaben, Lesen 3 mit sechs und vier', () => {
+    expect(L3.parts.map((p) => `${p.form} ${partSize(p)}`)).toEqual([
+      'hearMatch 10',
+      'hearTalk 10',
+      'hearQuestion 10',
+      'readReply 10',
+      'readGap 10',
+      'readText 10',
+      'writeChar 5',
+      'writeOrder 5',
+    ])
+    expect(tasks).toHaveLength(70)
+    expect(sectionRange(L3, 'hoeren')).toEqual({ start: 0, end: 30 })
+    expect(sectionRange(L3, 'lesen')).toEqual({ start: 30, end: 60 })
+    expect(sectionRange(L3, 'schreiben')).toEqual({ start: 60, end: 70 })
+    expect(tasks[56]).toEqual(task('readText', 0, 1))
+    expect(examNeeded(70)).toBe(56)
+  })
+
+  it('Lesen und Schreiben zusammen 50 Minuten (Schreiben zwei je Aufgabe)', () => {
+    expect(readTime(L3)).toBe(50 * 60_000)
+  })
+
+  it('Fenster auch vor zweiten Blöcken, die anders sind (längere Gespräche, Wechsel, zwei Fragen je Text)', () => {
+    const starts = tasks.flatMap((_, i) => (startsPart(L3, i) ? [i] : []))
+    expect(starts).toEqual([0, 5, 10, 15, 20, 30, 35, 40, 45, 50, 56, 60, 65])
+  })
+
+  it('jeder Block nimmt seinen eigenen Satz; fehlt einer, geht es nicht', () => {
+    expect(examReady(file, L3)).toBe(true)
+    expect(sets.hearTalk).toBe('h3-pt-ht1')
+    expect(sets.hearTalk2).toBe('h3-pt-ht2')
+    expect(sets.readGap2).toBe('h3-pt-rg2')
+    expect(sets.readText2).toBe('h3-pt-rt2')
+    expect(new Set([sets.hearMatch, sets.hearMatch2]).size).toBe(2)
+    expect(examReady({ ...file, hearTalk: file.hearTalk!.slice(0, 1) }, L3)).toBe(false)
+    expect(examReady({ ...file, readText: [file.readText[0], file.readText[0]] }, L3)).toBe(false)
+    expect(pickSets({ ...file, readGap: file.readGap.slice(1) }, L3, undefined, makeRng(1))).toBeUndefined()
+  })
+
+  it('zweite Frage ohne eigenen Text nimmt den Text davor', () => {
+    const items = file.readText[1].items
+    expect(textOf(items, 0)[0].id).toBe('rt2-1t')
+    expect(textOf(items, 1)[0].id).toBe('rt2-1t')
+    expect(textOf(items, 2)[0].id).toBe('rt2-3t')
+    expect(textOf([], 0)).toEqual([])
+  })
+
+  it('Satz bauen: Folge als Zahl, richtig ist der Satz oder eine weitere Folge', () => {
+    for (const seq of [[], [0], [2, 0, 1], [1, 2]]) expect(decodeOrder(encodeOrder(seq, 3), 3)).toEqual(seq)
+    const it = order('x')
+    expect(orderSolution(it)).toEqual([1, 2, 0])
+    expect(orderRight(it, [1, 2, 0])).toBe(true)
+    expect(orderRight(it, [2, 1, 0])).toBe(true)
+    expect(orderRight(it, [0, 1, 2])).toBe(false)
+    expect(orderRight(it, [1, 2])).toBe(false)
+    const t = task('writeOrder', 0)
+    expect(isRight(file, sets, t, encodeOrder([2, 1, 0], 3))).toBe(true)
+    expect(isRight(file, sets, t, null)).toBe(false)
+    expect(answerCount(file, sets, t)).toBe(64)
+  })
+
+  it('Auswertung zählt eine weitere richtige Folge mit; Weitermachen prüft die Blöcke', () => {
+    const right = tasks.map((t) => (t.form === 'writeOrder' ? encodeOrder([2, 1, 0], 3) : solutionOf(file, sets, t)))
+    expect(examResult(file, L3, { sets, answers: right })).toMatchObject({ correct: 70, passed: true })
+    const state = { ...newExamState(L3, 'h3-l51', sets, false, 1), reached: 61, readLeft: 60_000, begun: true }
+    expect(resumeExam(state, 'h3-l51', file, L3)).toEqual(state)
+    expect(resumeExam({ ...state, sets: { ...sets, readText2: 'h3-pt-rt1' } }, 'h3-l51', file, L3)).toBeNull()
   })
 })
