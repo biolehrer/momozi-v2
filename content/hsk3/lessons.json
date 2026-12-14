@@ -6457,6 +6457,194 @@
           }
         },
         {
+          "id": "h3-l25a",
+          "title": "Zurück nach Peking",
+          "goal": "Du erzählst von einer Reise und verbindest Sätze mit 不但, 虽然, 如果, 因为 und 的话.",
+          "scene": "Im Zug zurück nach Peking reden die drei über Qingdao. Haoran sucht sein Handy.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h3-l25a-s01",
+            "h3-l25a-s02",
+            "h3-l25a-s03",
+            "h3-l25a-s04",
+            "h3-l25a-s08",
+            "h3-l25a-s09",
+            "h3-l25a-s10",
+            "h3-l25a-s11",
+            "h3-l25a-s14",
+            "h3-l25a-s15",
+            "h3-l25a-s16",
+            "h3-l25a-s17",
+            "h3-l25a-s20",
+            "h3-l25a-s21",
+            "h3-l25a-s22",
+            "h3-l25a-s23",
+            "h3-l25a-s26",
+            "h3-l25a-s27",
+            "h3-l25a-s28",
+            "h3-l25a-s29",
+            "h3-l25a-s32",
+            "h3-l25a-s33",
+            "h3-l25a-s34"
+          ],
+          "practice": [
+            "h3-l25a-s05",
+            "h3-l25a-s06",
+            "h3-l25a-s07",
+            "h3-l25a-s12",
+            "h3-l25a-s13",
+            "h3-l25a-s18",
+            "h3-l25a-s19",
+            "h3-l25a-s24",
+            "h3-l25a-s25",
+            "h3-l25a-s30",
+            "h3-l25a-s31",
+            "h3-l25a-s35",
+            "h3-l25a-s36"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l25a-v01",
+            "h3-l25a-v02",
+            "h3-l25a-v03",
+            "h3-l25a-v04",
+            "h3-l25a-v05",
+            "h3-l25a-v06"
+          ],
+          "drills": [
+            {
+              "s": "h3-l25a-s02",
+              "gap": 3,
+              "wrong": [
+                "把|ba3",
+                "对|dui4"
+              ]
+            },
+            {
+              "s": "h3-l25a-s08",
+              "gap": 3,
+              "wrong": [
+                "可是|ke3 shi4",
+                "所以|suo3 yi3"
+              ]
+            },
+            {
+              "s": "h3-l25a-s14",
+              "gap": 0,
+              "wrong": [
+                "虽然|sui1 ran2",
+                "不但|bu2 dan4"
+              ]
+            },
+            {
+              "s": "h3-l25a-s20",
+              "gap": 0,
+              "wrong": [
+                "如果|ru2 guo3",
+                "不但|bu2 dan4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h3-l25a-s01",
+                "h3-l25a-s02",
+                "h3-l25a-s03",
+                "h3-l25a-s04"
+              ],
+              "practice": [
+                "h3-l25a-s05",
+                "h3-l25a-s06",
+                "h3-l25a-s07"
+              ],
+              "variants": [
+                "h3-l25a-v01"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l25a-s08",
+                "h3-l25a-s09",
+                "h3-l25a-s10",
+                "h3-l25a-s11"
+              ],
+              "practice": [
+                "h3-l25a-s12",
+                "h3-l25a-s13"
+              ],
+              "variants": [
+                "h3-l25a-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l25a-s14",
+                "h3-l25a-s15",
+                "h3-l25a-s16",
+                "h3-l25a-s17"
+              ],
+              "practice": [
+                "h3-l25a-s18",
+                "h3-l25a-s19"
+              ],
+              "variants": [
+                "h3-l25a-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l25a-s20",
+                "h3-l25a-s21",
+                "h3-l25a-s22",
+                "h3-l25a-s23"
+              ],
+              "practice": [
+                "h3-l25a-s24",
+                "h3-l25a-s25"
+              ],
+              "variants": [
+                "h3-l25a-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l25a-s26",
+                "h3-l25a-s27",
+                "h3-l25a-s28",
+                "h3-l25a-s29"
+              ],
+              "practice": [
+                "h3-l25a-s30",
+                "h3-l25a-s31"
+              ],
+              "variants": [
+                "h3-l25a-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l25a-s32",
+                "h3-l25a-s33",
+                "h3-l25a-s34"
+              ],
+              "practice": [
+                "h3-l25a-s35",
+                "h3-l25a-s36"
+              ],
+              "variants": [
+                "h3-l25a-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
           "id": "h3-t06",
           "title": "Test: Mit dem Zug nach Qingdao",
           "goal": "Du zeigst, dass du eine Reise planst, am Bahnhof zurechtkommst, am Meer vergleichst und im Restaurant bestellst.",
@@ -12300,6 +12488,170 @@
           "title": "Training",
           "goal": "Du übst gemischt, was du in „Schon wieder Winter“, „Wer macht mit?“, „Der Neujahrsabend“ und „Rückblick“ gelernt hast.",
           "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l50a",
+          "title": "Pläne fürs neue Jahr",
+          "goal": "Du sagst, was du vorhast und warum, und verbindest Sätze mit 为了, 只要, 以为 und 虽然.",
+          "scene": "Am Neujahrstag sitzen Lena, Xinyi und Haoran zusammen und reden über das neue Jahr.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h3-l50a-s01",
+            "h3-l50a-s02",
+            "h3-l50a-s03",
+            "h3-l50a-s04",
+            "h3-l50a-s07",
+            "h3-l50a-s08",
+            "h3-l50a-s09",
+            "h3-l50a-s10",
+            "h3-l50a-s13",
+            "h3-l50a-s14",
+            "h3-l50a-s15",
+            "h3-l50a-s16",
+            "h3-l50a-s19",
+            "h3-l50a-s20",
+            "h3-l50a-s21",
+            "h3-l50a-s22",
+            "h3-l50a-s25",
+            "h3-l50a-s26",
+            "h3-l50a-s27",
+            "h3-l50a-s28"
+          ],
+          "practice": [
+            "h3-l50a-s05",
+            "h3-l50a-s06",
+            "h3-l50a-s11",
+            "h3-l50a-s12",
+            "h3-l50a-s17",
+            "h3-l50a-s18",
+            "h3-l50a-s23",
+            "h3-l50a-s24",
+            "h3-l50a-s29"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l50a-v01",
+            "h3-l50a-v02",
+            "h3-l50a-v03",
+            "h3-l50a-v04",
+            "h3-l50a-v05"
+          ],
+          "drills": [
+            {
+              "s": "h3-l50a-s13",
+              "gap": 1,
+              "wrong": [
+                "因为|yin1 wei4",
+                "为了|wei4 le5"
+              ]
+            },
+            {
+              "s": "h3-l50a-s07",
+              "gap": 0,
+              "wrong": [
+                "只有|zhi3 you3",
+                "虽然|sui1 ran2"
+              ]
+            },
+            {
+              "s": "h3-l50a-s14",
+              "gap": 4,
+              "wrong": [
+                "跟|gen1",
+                "和|he2"
+              ]
+            },
+            {
+              "s": "h3-l50a-s20",
+              "gap": 10,
+              "wrong": [
+                "可是|ke3 shi4",
+                "所以|suo3 yi3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h3-l50a-s01",
+                "h3-l50a-s02",
+                "h3-l50a-s03",
+                "h3-l50a-s04"
+              ],
+              "practice": [
+                "h3-l50a-s05",
+                "h3-l50a-s06"
+              ],
+              "variants": [
+                "h3-l50a-v01"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l50a-s07",
+                "h3-l50a-s08",
+                "h3-l50a-s09",
+                "h3-l50a-s10"
+              ],
+              "practice": [
+                "h3-l50a-s11",
+                "h3-l50a-s12"
+              ],
+              "variants": [
+                "h3-l50a-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l50a-s13",
+                "h3-l50a-s14",
+                "h3-l50a-s15",
+                "h3-l50a-s16"
+              ],
+              "practice": [
+                "h3-l50a-s17",
+                "h3-l50a-s18"
+              ],
+              "variants": [
+                "h3-l50a-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l50a-s19",
+                "h3-l50a-s20",
+                "h3-l50a-s21",
+                "h3-l50a-s22"
+              ],
+              "practice": [
+                "h3-l50a-s23",
+                "h3-l50a-s24"
+              ],
+              "variants": [
+                "h3-l50a-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l50a-s25",
+                "h3-l50a-s26",
+                "h3-l50a-s27",
+                "h3-l50a-s28"
+              ],
+              "practice": [
+                "h3-l50a-s29"
+              ],
+              "variants": [
+                "h3-l50a-v05"
+              ]
+            }
+          ],
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-14"
