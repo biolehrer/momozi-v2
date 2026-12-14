@@ -180,6 +180,17 @@
       ]
     },
     {
+      "id": "erschliessen",
+      "where": "Erstes „Wörter erschließen“ (ab HSK 3, vor der Karte „Neues Wort“ eines Worts aus bekannten Zeichen). Eine Seite: raten, was das Wort heißt, Raten zählt nicht, „Tipp“ hilft.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Wörter erschließen",
+          "text": "Hier kennst du jedes Zeichen schon, nur das Wort ist neu. Rate, was es heißt, so wie bei 电脑 diànnǎo: Strom und Gehirn, also ein Computer. So erschließt du später viele Wörter selbst. Raten zählt nicht als Fehler, und „Tipp“ zeigt dir, was die Zeichen hier bedeuten."
+        }
+      ]
+    },
+    {
       "id": "gegenueber",
       "where": "Erste Gegenüberstellung (ab HSK 3): die Karte im Lernpfad oder, falls vorher eine kommt, die erste Übung „Welcher Satz passt?“. Eine Seite: ähnliche Sätze nebeneinander, in der Übung sind alle richtig, nur einer passt zur Lage.",
       "pose": "erklaert",

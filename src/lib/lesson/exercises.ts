@@ -13,6 +13,11 @@ export type DueMark = 'shaky' | 'older'
 export type Exercise =
   /** neues Wort vorstellen (keine Abfrage) */
   | { kind: 'word-intro'; key: string }
+  /**
+   * Wörter erschließen (lib/lesson/infer.ts): vor der Vorstellung eines Worts aus bekannten Zeichen raten, was es heißt;
+   * `options` sind Wortschlüssel, das Wort selbst und drei andere. Zählt nicht als Antwort
+   */
+  | { kind: 'infer'; key: string; options: string[] }
   /** Wort abfragen: Bedeutung zum Zeichen, Zeichen zur Bedeutung oder Zeichen zum Gehörten */
   | { kind: 'word-choice'; key: string; mode: 'zh-de' | 'de-zh' | 'audio-zh'; options: string[]; silent?: Exercise; due?: DueMark }
   /** Paare finden: Zeichen und Bedeutung zuordnen */
@@ -104,9 +109,12 @@ export function dueOf(e: Exercise): DueMark | undefined {
   return 'due' in e ? e.due : undefined
 }
 
-/** Übungen ohne Abfrage: nur Vorstellen und Erklären (auch der Einschub „Unterschied“: seine Fragen zählen nicht) */
+/**
+ * Übungen ohne Abfrage: nur Vorstellen und Erklären (auch der Einschub „Unterschied“: seine Fragen zählen nicht, und
+ * „Wörter erschließen“: geraten wird vor dem Lernen)
+ */
 export function isIntro(e: Exercise): boolean {
-  return e.kind === 'word-intro' || e.kind === 'grammar' || e.kind === 'usage'
+  return e.kind === 'word-intro' || e.kind === 'grammar' || e.kind === 'usage' || e.kind === 'infer'
 }
 
 /** Übungen, die als Antwort zählen (Trefferquote, Wiederholen nach Fehlern): alles außer Vorstellen, Erklären, Sprechen */

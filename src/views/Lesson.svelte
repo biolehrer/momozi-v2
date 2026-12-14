@@ -48,6 +48,8 @@
   import WordChoice from '../components/lesson/WordChoice.svelte'
   import UsageCompare from '../components/lesson/UsageCompare.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
+  import InferWord from '../components/lesson/InferWord.svelte'
+  import { inferOption } from '../lib/lesson/infer'
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio/audio.svelte'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
@@ -831,6 +833,8 @@
           {/if}
           {#if ex.kind === 'word-intro'}
             <WordIntro key={ex.key} lessonLevel={lesson?.level} onnext={seen} />
+          {:else if ex.kind === 'infer'}
+            <InferWord {ex} {pinyin} onresult={(c, chosen) => result(c, { typed: chosen })} />
           {:else if ex.kind === 'word-choice'}
             <WordChoice {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'pairs'}
@@ -902,9 +906,11 @@
     <FeedbackSheet
       tone={feedback.correct ? 'good' : solvedPairs ? 'calm' : 'bad'}
       title={feedback.correct
-        ? feedback.note
-          ? 'Auch richtig!'
-          : 'Richtig!'
+        ? ex.kind === 'infer'
+          ? 'Gut erschlossen!'
+          : feedback.note
+            ? 'Auch richtig!'
+            : 'Richtig!'
         : solvedPairs
           ? 'Geschafft!'
           : feedback.typed === ''
@@ -944,6 +950,31 @@
             </div>
           {/if}
         {/if}
+      {:else if ex.kind === 'infer'}
+        <!-- Wörter erschließen: das Wort mit seiner Bedeutung und seinen Teilen; bei einem Fehler, welches bekannte Wort die
+             gewählte Bedeutung hat, und dass Raten nicht zählt (das Wort kommt ja erst noch) -->
+        {@const iw = data.words.get(ex.key)}
+        {@const ip = data.parts.get(ex.key)}
+        {@const picked = feedback.typed && feedback.typed !== ex.key && progress.items.has(wordItem(feedback.typed)) ? data.words.get(feedback.typed) : undefined}
+        {#if iw}
+          <div class="fb-word">
+            {#if !feedback.correct}<span class="small">Gemeint ist:</span>{/if}
+            <span class="zh" lang="zh-Hans"><Hanzi s={iw.s} n={iw.n} /></span>
+            <span class="muted"><Pinyin tip s={iw.s} n={iw.n} /></span>
+            <span>{inferOption(ex.key, ex, iw, data.infer.get(ex.key))}</span>
+          </div>
+        {/if}
+        {#if ip}
+          <p class="fb-text small">
+            {#each ip as [zh, de], i (i)}{#if i > 0}{' '}<span class="muted">+</span>{' '}{/if}<span class="fb-zh" lang="zh-Hans">{zh}</span>{' '}<span
+                class:fb-fn={de.startsWith('(')}>{de}</span
+              >{/each}
+          </p>
+        {/if}
+        {#if picked}
+          <p class="fb-text small">„{shortMeaning(picked.m)}“ heißt <span class="fb-zh" lang="zh-Hans">{picked.s}</span>.</p>
+        {/if}
+        {#if !feedback.correct}<p class="fb-text small muted">Raten zählt nicht als Fehler.</p>{/if}
       {:else if ex.kind === 'complete'}
         <!-- Zeichen ergänzen: der gesuchte Baustein mit Bedeutung; bei einem Fehler, was der gewählte ergeben hätte -->
         {@const cw = data.words.get(ex.key)}
@@ -1216,6 +1247,11 @@
   }
   .fb-text {
     margin: 0;
+  }
+  /* Wörter erschließen: die Teile des Worts mit ihrer Bedeutung */
+  .fb-fn {
+    font-style: italic;
+    color: var(--muted);
   }
   /* Zeichen ergänzen: Baustein gezeichnet, in der Höhe der Schrift */
   .fb-part {
