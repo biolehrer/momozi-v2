@@ -6410,6 +6410,659 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv10",
+      "title": "Schwimmen oder Badminton?",
+      "scene": "An der Uni liegen die Listen fürs Sportfest aus. Der Sportlehrer aus dem Schwimmbad erkennt Lena.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "laoshi": {
+          "name": "老师",
+          "de": "Sportlehrer",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv10-01",
+          "who": "laoshi",
+          "zh": "丽娜，你好！下个月学校有运动会，你参加吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "你好|ni3 hao3",
+            "下|xia4",
+            "个|ge4",
+            "月|yue4",
+            "学校|xue2 xiao4",
+            "有|you3",
+            "运动会|yun4 dong4 hui4",
+            "你|ni3",
+            "参加|can1 jia1",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , ni2 hao3 ! xia4/ge5/yue4/xue2 xiao4/you3/yun4 dong4 hui4 , ni3/can1 jia1/ma5 ?",
+          "de": "Hallo, Lena! Nächsten Monat ist Sportfest an der Uni. Machst du mit?",
+          "lit": "Lena, hallo! Nächsten Monat hat die Schule ein Sportfest, nimmst du teil?"
+        },
+        {
+          "id": "h3-cv10-02",
+          "who": "lena",
+          "zh": "老师好！我想参加。",
+          "words": [
+            "老师|lao3 shi1",
+            "好|hao3",
+            "我|wo3",
+            "想|xiang3",
+            "参加|can1 jia1"
+          ],
+          "spoken": "lao3 shi1/hao3 ! wo2/xiang3/can1 jia1 .",
+          "de": "Guten Tag! Ich möchte gern mitmachen.",
+          "lit": "Lehrer, guten Tag! Ich möchte teilnehmen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "老师好！运动会已经开始了吗？",
+                "words": [
+                  "老师|lao3 shi1",
+                  "好|hao3",
+                  "运动会|yun4 dong4 hui4",
+                  "已经|yi3 jing1",
+                  "开始|kai1 shi3",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "lao3 shi1/hao3 ! yun4 dong4 hui4/yi3 jing1/kai1 shi3/le5/ma5 ?",
+                "de": "Guten Tag! Hat das Sportfest schon angefangen?",
+                "why": "Das Sportfest ist erst nächsten Monat."
+              },
+              {
+                "zh": "老师好！我是运动员。",
+                "words": [
+                  "老师|lao3 shi1",
+                  "好|hao3",
+                  "我|wo3",
+                  "是|shi4",
+                  "运动员|yun4 dong4 yuan2"
+                ],
+                "spoken": "lao3 shi1/hao3 ! wo3/shi4/yun4 dong4 yuan2 .",
+                "de": "Guten Tag! Ich bin Sportlerin.",
+                "why": "Du bist keine Sportlerin, du lernst in Peking Chinesisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv10-03",
+          "who": "laoshi",
+          "zh": "太好了！我知道你游泳游得很好。你参加游泳比赛吧！",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "游泳|you2 yong3",
+            "游|you2",
+            "得|de5",
+            "很|hen3",
+            "好|hao3",
+            "你|ni3",
+            "参加|can1 jia1",
+            "游泳|you2 yong3",
+            "比赛|bi3 sai4",
+            "吧|ba5"
+          ],
+          "spoken": "tai4/hao3/le5 ! wo3/zhi1 dao4/ni3/you2 yong3/you2/de5/hen2/hao3 . ni3/can1 jia1/you2 yong2/bi3 sai4/ba5 !",
+          "de": "Super! Ich weiß, dass du gut schwimmst. Mach doch beim Schwimmen mit!",
+          "lit": "Sehr gut! Ich weiß, du schwimmst sehr gut. Nimm doch am Schwimmwettkampf teil!"
+        },
+        {
+          "id": "h3-cv10-04",
+          "who": "lena",
+          "zh": "游泳？我游得很慢，欣怡比我快多了。",
+          "words": [
+            "游泳|you2 yong3",
+            "我|wo3",
+            "游|you2",
+            "得|de5",
+            "很|hen3",
+            "慢|man4",
+            "欣怡|xin1 yi2",
+            "比|bi3",
+            "我|wo3",
+            "快|kuai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "you2 yong3 ? wo3/you2/de5/hen3/man4 , xin1 yi2/bi2/wo3/kuai4/duo1/le5 .",
+          "de": "Schwimmen? Ich schwimme sehr langsam, Xinyi ist viel schneller als ich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "游泳？我不会游泳。",
+                "words": [
+                  "游泳|you2 yong3",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "游泳|you2 yong3"
+                ],
+                "spoken": "you2 yong3 ? wo3/bu2/hui4/you2 yong3 .",
+                "de": "Schwimmen? Ich kann nicht schwimmen.",
+                "why": "Du kannst schwimmen. Der Lehrer hat dich ja im Schwimmbad gesehen."
+              },
+              {
+                "zh": "游泳？我游得最快。",
+                "words": [
+                  "游泳|you2 yong3",
+                  "我|wo3",
+                  "游|you2",
+                  "得|de5",
+                  "最|zui4",
+                  "快|kuai4"
+                ],
+                "spoken": "you2 yong3 ? wo3/you2/de5/zui4/kuai4 .",
+                "de": "Schwimmen? Ich schwimme am schnellsten.",
+                "why": "Du findest dich zu langsam. Xinyi schwimmt viel schneller als du."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv10-05",
+          "who": "laoshi",
+          "zh": "欣怡已经选了八百米。游泳的名单上才有三个人。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "已经|yi3 jing1",
+            "选|xuan3",
+            "了|le5",
+            "八|ba1",
+            "百|bai3",
+            "米|mi3",
+            "游泳|you2 yong3",
+            "的|de5",
+            "名单|ming2 dan1",
+            "上|shang4",
+            "才|cai2",
+            "有|you3",
+            "三|san1",
+            "个|ge4",
+            "人|ren2"
+          ],
+          "spoken": "xin1 yi2/yi3 jing1/xuan3/le5/ba1/bai2/mi3 . you2 yong3/de5/ming2 dan1/shang4/cai2/you3/san1/ge5/ren2 .",
+          "de": "Xinyi hat schon die 800 Meter gewählt. Auf der Schwimmliste stehen erst drei Leute.",
+          "lit": "Xinyi hat schon 800 Meter gewählt. Auf der Liste fürs Schwimmen gibt es nur drei Leute."
+        },
+        {
+          "id": "h3-cv10-06",
+          "who": "lena",
+          "zh": "可是我更喜欢打羽毛球。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "更|geng4",
+            "喜欢|xi3 huan5",
+            "打|da3",
+            "羽毛球|yu3 mao2 qiu2"
+          ],
+          "spoken": "ke3 shi4/wo3/geng4/xi3 huan5/da2/yu3 mao2 qiu2 .",
+          "de": "Aber ich spiele lieber Badminton.",
+          "lit": "Aber ich mag Badmintonspielen mehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "可是我更喜欢游泳。",
+                "words": [
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "更|geng4",
+                  "喜欢|xi3 huan5",
+                  "游泳|you2 yong3"
+                ],
+                "spoken": "ke3 shi4/wo3/geng4/xi3 huan5/you2 yong3 .",
+                "de": "Aber ich schwimme lieber.",
+                "why": "Dann würdest du ja gleich beim Schwimmen mitmachen. Du möchtest etwas anderes."
+              },
+              {
+                "zh": "可是我不喜欢运动。",
+                "words": [
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "运动|yun4 dong4"
+                ],
+                "spoken": "ke3 shi4/wo3/bu4/xi3 huan5/yun4 dong4 .",
+                "de": "Aber ich mag keinen Sport.",
+                "why": "Du willst beim Sportfest mitmachen, das hast du gerade gesagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv10-07",
+          "who": "laoshi",
+          "zh": "羽毛球？你打得怎么样？",
+          "words": [
+            "羽毛球|yu3 mao2 qiu2",
+            "你|ni3",
+            "打|da3",
+            "得|de5",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "yu3 mao2 qiu2 ? ni2/da3/de5/zen3 me5 yang4 ?",
+          "de": "Badminton? Wie gut spielst du?",
+          "lit": "Badminton? Wie spielst du?"
+        },
+        {
+          "id": "h3-cv10-08",
+          "who": "lena",
+          "zh": "还可以。我和浩然每个星期打两次。",
+          "words": [
+            "还|hai2",
+            "可以|ke3 yi3",
+            "我|wo3",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "打|da3",
+            "两|liang3",
+            "次|ci4"
+          ],
+          "spoken": "hai2/ke2 yi3 . wo3/he2/hao4 ran2/mei3/ge5/xing1 qi1/da2/liang3/ci4 .",
+          "de": "Ganz gut. Haoran und ich spielen zweimal die Woche.",
+          "lit": "Geht so. Ich und Haoran spielen jede Woche zweimal.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "还可以。我每天打八百米。",
+                "words": [
+                  "还|hai2",
+                  "可以|ke3 yi3",
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "打|da3",
+                  "八|ba1",
+                  "百|bai3",
+                  "米|mi3"
+                ],
+                "spoken": "hai2/ke2 yi3 . wo2/mei3/tian1/da3/ba1/bai2/mi3 .",
+                "de": "Ganz gut. Ich spiele jeden Tag 800 Meter.",
+                "why": "Meter passen zum Laufen. Badminton misst man nicht in Metern."
+              },
+              {
+                "zh": "还可以。我没打过羽毛球。",
+                "words": [
+                  "还|hai2",
+                  "可以|ke3 yi3",
+                  "我|wo3",
+                  "没|mei2",
+                  "打|da3",
+                  "过|guo5",
+                  "羽毛球|yu3 mao2 qiu2"
+                ],
+                "spoken": "hai2/ke2 yi3 . wo3/mei2/da3/guo5/yu3 mao2 qiu2 .",
+                "de": "Ganz gut. Ich habe noch nie Badminton gespielt.",
+                "why": "Wer noch nie gespielt hat, weiß nicht, wie gut er spielt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv10-09",
+          "who": "laoshi",
+          "zh": "好，我把你的名字写在羽毛球的名单上。那游泳呢？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "把|ba3",
+            "你|ni3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "写|xie3",
+            "在|zai4",
+            "羽毛球|yu3 mao2 qiu2",
+            "的|de5",
+            "名单|ming2 dan1",
+            "上|shang4",
+            "那|na4",
+            "游泳|you2 yong3",
+            "呢|ne5"
+          ],
+          "spoken": "hao3 , wo2/ba2/ni3/de5/ming2 zi5/xie3/zai4/yu3 mao2 qiu2/de5/ming2 dan1/shang4 . na4/you2 yong3/ne5 ?",
+          "de": "Gut, ich schreibe deinen Namen auf die Badmintonliste. Und Schwimmen?",
+          "lit": "Gut, ich schreibe deinen Namen auf die Liste fürs Badminton. Und das Schwimmen?"
+        },
+        {
+          "id": "h3-cv10-10",
+          "who": "lena",
+          "zh": "游泳……明年吧！",
+          "words": [
+            "游泳|you2 yong3",
+            "明年|ming2 nian2",
+            "吧|ba5"
+          ],
+          "spoken": "you2 yong3/ming2 nian2/ba5 !",
+          "de": "Schwimmen … nächstes Jahr!",
+          "lit": "Schwimmen … nächstes Jahr, ja?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "游泳……去年吧！",
+                "words": [
+                  "游泳|you2 yong3",
+                  "去年|qu4 nian2",
+                  "吧|ba5"
+                ],
+                "spoken": "you2 yong3/qu4 nian2/ba5 !",
+                "de": "Schwimmen … letztes Jahr!",
+                "why": "Was vorbei ist, kannst du nicht mehr versprechen."
+              },
+              {
+                "zh": "游泳……我已经参加了。",
+                "words": [
+                  "游泳|you2 yong3",
+                  "我|wo3",
+                  "已经|yi3 jing1",
+                  "参加|can1 jia1",
+                  "了|le5"
+                ],
+                "spoken": "you2 yong2/wo2/yi3 jing1/can1 jia1/le5 .",
+                "de": "Schwimmen … da bin ich schon dabei.",
+                "why": "Auf der Liste stehst du nur fürs Badminton."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv10-11",
+          "who": "laoshi",
+          "zh": "好！那我把你写在明年的名单上。",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我|wo3",
+            "把|ba3",
+            "你|ni3",
+            "写|xie3",
+            "在|zai4",
+            "明年|ming2 nian2",
+            "的|de5",
+            "名单|ming2 dan1",
+            "上|shang4"
+          ],
+          "spoken": "hao3 ! na4/wo2/ba2/ni2/xie3/zai4/ming2 nian2/de5/ming2 dan1/shang4 .",
+          "de": "Gut! Dann schreibe ich dich auf die Liste fürs nächste Jahr.",
+          "lit": "Gut! Dann schreibe ich dich auf die Liste des nächsten Jahres."
+        },
+        {
+          "id": "h3-cv10-12",
+          "who": "lena",
+          "zh": "老师，你已经有明年的名单了？",
+          "words": [
+            "老师|lao3 shi1",
+            "你|ni3",
+            "已经|yi3 jing1",
+            "有|you3",
+            "明年|ming2 nian2",
+            "的|de5",
+            "名单|ming2 dan1",
+            "了|le5"
+          ],
+          "spoken": "lao3 shi1 , ni2/yi3 jing1/you3/ming2 nian2/de5/ming2 dan1/le5 ?",
+          "de": "Sie haben schon eine Liste fürs nächste Jahr?",
+          "lit": "Lehrer, Sie haben schon die Liste des nächsten Jahres?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "老师，那我今天去游泳比赛。",
+                "words": [
+                  "老师|lao3 shi1",
+                  "那|na4",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "去|qu4",
+                  "游泳|you2 yong3",
+                  "比赛|bi3 sai4"
+                ],
+                "spoken": "lao3 shi1 , na4/wo3/jin1 tian1/qu4/you2 yong2/bi3 sai4 .",
+                "de": "Dann gehe ich heute zum Schwimmwettkampf.",
+                "why": "Das Schwimmen ist erst nächstes Jahr dran."
+              },
+              {
+                "zh": "老师，我不会打羽毛球。",
+                "words": [
+                  "老师|lao3 shi1",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "打|da3",
+                  "羽毛球|yu3 mao2 qiu2"
+                ],
+                "spoken": "lao3 shi1 , wo3/bu2/hui4/da2/yu3 mao2 qiu2 .",
+                "de": "Ich kann kein Badminton spielen.",
+                "why": "Du hast dich gerade fürs Badminton gemeldet."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv10-13",
+          "who": "laoshi",
+          "zh": "现在有了！",
+          "words": [
+            "现在|xian4 zai4",
+            "有|you3",
+            "了|le5"
+          ],
+          "spoken": "xian4 zai4/you3/le5 !",
+          "de": "Jetzt schon!",
+          "lit": "Jetzt gibt es sie!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann ist das Sportfest?",
+          "options": [
+            "nächsten Monat",
+            "heute",
+            "nächstes Jahr"
+          ],
+          "answer": 0,
+          "at": "h3-cv10-01"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv10-02",
+            "h3-cv10-06",
+            "h3-cv10-08",
+            "h3-cv10-10"
+          ]
+        },
+        {
+          "q": "Warum möchte der Lehrer, dass Lena schwimmt?",
+          "options": [
+            "Auf der Schwimmliste stehen nur drei Leute.",
+            "Lena schwimmt am schnellsten.",
+            "Xinyi schwimmt auch."
+          ],
+          "answer": 0,
+          "at": "h3-cv10-05"
+        },
+        {
+          "type": "who",
+          "line": "h3-cv10-08"
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv10-08",
+          "q": {
+            "id": "h3-cv10-q1",
+            "zh": "丽娜和浩然多久打一次羽毛球？",
+            "words": [
+              "丽娜|li4 na4",
+              "和|he2",
+              "浩然|hao4 ran2",
+              "多|duo1",
+              "久|jiu3",
+              "打|da3",
+              "一|yi1",
+              "次|ci4",
+              "羽毛球|yu3 mao2 qiu2"
+            ],
+            "spoken": "li4 na4/he2/hao4 ran2/duo1/jiu2/da3/yi2/ci4/yu3 mao2 qiu2 ?",
+            "de": "Wie oft spielen Lena und Haoran Badminton?"
+          },
+          "options": [
+            {
+              "id": "h3-cv10-q1a",
+              "zh": "每个星期两次。",
+              "words": [
+                "每|mei3",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "两|liang3",
+                "次|ci4"
+              ],
+              "spoken": "mei3/ge5/xing1 qi1/liang3/ci4 .",
+              "de": "Zweimal die Woche."
+            },
+            {
+              "id": "h3-cv10-q1b",
+              "zh": "每天一次。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "mei3/tian1/yi2/ci4 .",
+              "de": "Einmal am Tag."
+            },
+            {
+              "id": "h3-cv10-q1c",
+              "zh": "一个月一次。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "月|yue4",
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "yi2/ge5/yue4/yi2/ci4 .",
+              "de": "Einmal im Monat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv10-09",
+          "gap": 10,
+          "wrong": [
+            "运动员|yun4 dong4 yuan2",
+            "体育|ti3 yu4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv10-04",
+          "at": "h3-cv10-09",
+          "q": {
+            "id": "h3-cv10-q2",
+            "zh": "欣怡参加什么比赛？丽娜呢？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "参加|can1 jia1",
+              "什么|shen2 me5",
+              "比赛|bi3 sai4",
+              "丽娜|li4 na4",
+              "呢|ne5"
+            ],
+            "spoken": "xin1 yi2/can1 jia1/shen2 me5/bi3 sai4 ? li4 na4/ne5 ?",
+            "de": "Wobei macht Xinyi mit? Und Lena?"
+          },
+          "options": [
+            {
+              "id": "h3-cv10-q2a",
+              "zh": "欣怡跑八百米，丽娜打羽毛球。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "跑|pao3",
+                "八|ba1",
+                "百|bai3",
+                "米|mi3",
+                "丽娜|li4 na4",
+                "打|da3",
+                "羽毛球|yu3 mao2 qiu2"
+              ],
+              "spoken": "xin1 yi2/pao3/ba1/bai2/mi3 , li4 na4/da2/yu3 mao2 qiu2 .",
+              "de": "Xinyi läuft 800 Meter, Lena spielt Badminton."
+            },
+            {
+              "id": "h3-cv10-q2b",
+              "zh": "欣怡游泳，丽娜跑八百米。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "游泳|you2 yong3",
+                "丽娜|li4 na4",
+                "跑|pao3",
+                "八|ba1",
+                "百|bai3",
+                "米|mi3"
+              ],
+              "spoken": "xin1 yi2/you2 yong3 , li4 na4/pao3/ba1/bai2/mi3 .",
+              "de": "Xinyi schwimmt, Lena läuft 800 Meter."
+            },
+            {
+              "id": "h3-cv10-q2c",
+              "zh": "她们都打羽毛球。",
+              "words": [
+                "她们|ta1 men5",
+                "都|dou1",
+                "打|da3",
+                "羽毛球|yu3 mao2 qiu2"
+              ],
+              "spoken": "ta1 men5/dou1/da2/yu3 mao2 qiu2 .",
+              "de": "Beide spielen Badminton."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv10-10",
+            "h3-cv10-11",
+            "h3-cv10-12"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "名单|ming2 dan1",
+            "比赛|bi3 sai4",
+            "羽毛球|yu3 mao2 qiu2",
+            "游泳|you2 yong3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

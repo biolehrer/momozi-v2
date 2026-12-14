@@ -2,7 +2,7 @@
   "level": 3,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "units": [
     {
@@ -227,6 +227,31 @@
         {
           "text": "dich für jemanden freuen",
           "sentence": "h3-l38-s23"
+        }
+      ]
+    },
+    {
+      "unit": "h3-u10",
+      "hanzi": "赛",
+      "pinyin": "sai4",
+      "meaning": "Wettkampf",
+      "from": "比赛|bi3 sai4",
+      "can": [
+        {
+          "text": "sagen, wo du mitmachst",
+          "sentence": "h3-l39-s36"
+        },
+        {
+          "text": "erzählen, wie du trainierst",
+          "sentence": "h3-l40-s33"
+        },
+        {
+          "text": "sagen, wie lange etwas gedauert hat",
+          "sentence": "h3-l41-s01"
+        },
+        {
+          "text": "eine Bedingung nennen",
+          "sentence": "h3-l42-s14"
         }
       ]
     }

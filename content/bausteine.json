@@ -139,7 +139,7 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快", "除", "灯"],
       "noMeaning": ["花"]
     },
     {
@@ -156,7 +156,8 @@
       "full": "火",
       "fullPinyin": "huo3",
       "place": "unten",
-      "note": "Vier Punkte unten: eine Form von 火 „Feuer“. 然 (rán) bedeutete zuerst „brennen“."
+      "note": "Vier Punkte unten: eine Form von 火 „Feuer“. 然 (rán) bedeutete zuerst „brennen“.",
+      "alsoIn": ["灯"]
     },
     {
       "part": "口",
@@ -289,6 +290,11 @@
       "place": "rechts",
       "note": "Als Zeichen heißt 交 (jiāo) „kreuzen, mischen“. In 饺 (jiǎo) aus 饺子 gibt es nur den Klang; die Bedeutung „Essen“ trägt der Baustein links.",
       "noMeaning": ["饺"]
+    },
+    {
+      "part": "火",
+      "place": "links",
+      "note": "Als Zeichen heißt 火 (huǒ) „Feuer“, wie in 火车. Links im Zeichen wird es schmaler: 灯 (dēng) „Lampe“ war früher ein Licht mit offener Flamme."
     }
   ]
 }

@@ -3493,6 +3493,450 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g90",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 150",
+      "title": "Wörter mit 员, 家, 子",
+      "summary": "Hinten an einem Wort machen 员 (yuán), 家 (jiā) und 子 (zi) Nomen daraus: 运动员 „Sportler“, 画家 „Maler“, 桌子 „Tisch“.",
+      "explain": [
+        "员 steht für Leute mit einer Aufgabe oder in einer Gruppe: 运动员 „Sportler(in)“, 服务员 (fúwùyuán) „Kellner(in)“ aus 服务 „Service“. Allein heißt 员 „Mitarbeiter, Mitglied“.",
+        "家 steht für Leute, die etwas meisterhaft können: 画家 „Maler(in)“, der 画 „malt“. Du kennst 家 sonst als „Familie, Zuhause“.",
+        "子 macht vor allem Dinge zu Nomen und wird leicht gesprochen: 桌子, 椅子, 筷子, 盘子. Auch 孩子 und 个子 „Statur“ haben es."
+      ],
+      "patterns": [
+        {
+          "form": "… + 员",
+          "de": "Person mit Aufgabe: 运动员"
+        },
+        {
+          "form": "… + 家",
+          "de": "Meister(in) eines Fachs: 画家"
+        },
+        {
+          "form": "… + 子 (zi)",
+          "de": "Ding, Nomen: 桌子, 筷子"
+        }
+      ],
+      "examples": [
+        "h3-l39-s08",
+        "h3-l39-s09",
+        "h3-l39-s10"
+      ],
+      "pitfalls": [
+        "子 als Nachsilbe hat den leichten Ton: 桌子 zhuōzi, nicht zhuōzǐ."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g91",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 160",
+      "title": "Meter: 跑八百米, 一米八",
+      "summary": "米 (mǐ) heißt auch „Meter“ und ist dann ein Zählwort: 八百米 „800 Meter“, 一百米 „100 Meter“.",
+      "explain": [
+        "Wie bei 两斤 steht die Zahl davor: 你每天跑多少米？ Wie viele Meter läufst du jeden Tag?",
+        "Die Körpergröße nennt man mit 米 und den Zentimetern dahinter: 一米八 „1,80 m“, 一米七五 „1,75 m“. 他一米九。 Er ist 1,90 m groß.",
+        "Du kennst 米 schon aus 米饭 „gekochter Reis“. Allein heißt 米 auch „Reis“ (ungekocht)."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 米",
+          "de": "… Meter: 八百米"
+        },
+        {
+          "form": "Person + 一米 + Zahl",
+          "de": "ist … groß: 一米八 = 1,80 m"
+        }
+      ],
+      "examples": [
+        "h3-l39-s22",
+        "h3-l39-s24",
+        "h3-l39-s25"
+      ],
+      "pitfalls": [
+        "Bei der Größe fehlt das Wort für Zentimeter: 一米八 heißt 1,80 m, nicht 1,08 m."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g92",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 208",
+      "title": "Weitermachen: 坚持下去",
+      "summary": "下去 hinter einem Verb heißt „weiter …, dabeibleiben“: 坚持下去 „durchhalten“, 说下去 „weitersprechen“.",
+      "explain": [
+        "Du kennst 下去 als Richtung „hinunter“: 我下去等你. Hinter Verben wie 坚持, 学, 说 und 跑 heißt es: Man hört nicht auf. 学汉语不容易，可是我会坚持下去。 Chinesisch lernen ist nicht leicht, aber ich bleibe dran.",
+        "Mit 不 dazwischen geht es nicht mehr weiter: 我跑不下去了。 Ich kann nicht mehr weiterlaufen. Wie bei 打不开 wird 不 hier leicht gesprochen.",
+        "Blickt man zurück, sagt man 下来: 她每天早上跑步，一年都坚持下来了。 Sie läuft jeden Morgen und hat ein ganzes Jahr durchgehalten."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 下去",
+          "de": "weiter …, dabeibleiben"
+        },
+        {
+          "form": "Verb + 不下去 (bu xiàqu)",
+          "de": "kann nicht mehr weiter …"
+        },
+        {
+          "form": "坚持下来了",
+          "de": "hat (bis jetzt) durchgehalten"
+        }
+      ],
+      "examples": [
+        "h3-l40-s01",
+        "h3-l40-s02",
+        "h3-l40-s03"
+      ],
+      "pitfalls": [
+        "Ein Objekt steht nicht hinter 下去: 我要把汉语学下去, nicht 学下去汉语."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g93",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 234, 168",
+      "title": "Gleichzeitig: 一边 … 一边 …",
+      "summary": "Zwei Dinge zugleich tun: 一边 + Verb, 一边 + Verb. 欣怡一边跑步，一边听音乐。 Xinyi hört beim Laufen Musik.",
+      "explain": [
+        "一边 steht vor beiden Verben, das Subjekt nur einmal davor: 浩然一边吃包子，一边看手机。",
+        "Du kennst 听着音乐跳舞 ({lektion:h3-g68}): Dort begleitet das erste Verb das zweite. Bei 一边 … 一边 … sind beide Tätigkeiten gleich wichtig."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 一边 + Verb …，一边 + Verb …",
+          "de": "… und dabei …, … während …"
+        }
+      ],
+      "examples": [
+        "h3-l40-s15",
+        "h3-l40-s16",
+        "h3-l40-s17"
+      ],
+      "pitfalls": [
+        "Hinter jedem 一边 steht ein Verb: 一边跑步，一边听音乐, nicht 一边跑步，一边音乐."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g94",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 197, 164",
+      "title": "Je mehr, desto: 越跑越快",
+      "summary": "越 … 越 … heißt „je …, desto …“: 欣怡越跑越快。 Xinyi läuft immer schneller, wörtlich: Je mehr sie läuft, desto schneller.",
+      "explain": [
+        "Meist folgt auf das erste 越 ein Verb, auf das zweite ein Adjektiv oder ein Gefühl: 雨越下越大。 Der Regen wird immer stärker. 我越学越喜欢汉语。",
+        "Ohne Verb sagt man, was man sich wünscht: 越多越好 „je mehr, desto besser“, 越早越好 „je früher, desto besser“."
+      ],
+      "patterns": [
+        {
+          "form": "越 + Verb + 越 + Adjektiv",
+          "de": "immer …, je mehr …, desto …"
+        },
+        {
+          "form": "越 + Adjektiv + 越好",
+          "de": "je …, desto besser"
+        }
+      ],
+      "examples": [
+        "h3-l40-s26",
+        "h3-l40-s27",
+        "h3-l40-s28"
+      ],
+      "pitfalls": [
+        "Hinter 越 steht kein 很: 越跑越快, nicht 越跑越很快."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g95",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 229",
+      "title": "Wie lange gespielt: 打球打了一个下午",
+      "summary": "Verb + Objekt, dann noch einmal das Verb mit einer Dauer: 我们打球打了一个下午。 Wir haben den ganzen Nachmittag Ball gespielt.",
+      "explain": [
+        "Hinter dem Objekt kann keine Dauer stehen. Darum nennt man das Verb ein zweites Mal und hängt die Dauer daran: 欣怡跑步跑了一个小时。 跑步 ist 跑 + 步, also auch Verb + Objekt.",
+        "Genauso sagt man, wie gut jemand etwas tut: 她打球打得 (tā dǎ qiú dǎ de) 非常好。 Aus HSK 2 kennst du die kürzere Form 她球打得 (tā qiú dǎ de) 很好.",
+        "Mit 了 am Ende dauert es bis jetzt an: 她打羽毛球打了十年了。 Sie spielt seit zehn Jahren Badminton."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + Objekt + Verb + 了 + Dauer",
+          "de": "wie lange man etwas getan hat"
+        },
+        {
+          "form": "Verb + Objekt + Verb + Ergänzung: 打球打得好 (dǎ qiú dǎ de hǎo)",
+          "de": "wie gut man etwas tut"
+        }
+      ],
+      "examples": [
+        "h3-l41-s01",
+        "h3-l41-s02",
+        "h3-l41-s03"
+      ],
+      "pitfalls": [
+        "Das Verb kommt zweimal: 打球打了一个下午, nicht 打球了一个下午."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g96",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 225",
+      "title": "Wie viel früher: 比他早到十分钟",
+      "summary": "A 比 B + 早, 晚, 多 oder 少 + Verb + Menge sagt, um wie viel: 我比她早到了十分钟。 Ich war zehn Minuten früher da als sie.",
+      "explain": [
+        "早, 晚, 多 und 少 stehen vor dem Verb, die Zeit oder Menge dahinter: 她比丽娜多练了五年。 Sie hat fünf Jahre länger trainiert als Lena.",
+        "Mit 多 und 少 zählt man auch Dinge: 浩然比我多吃了三个包子。 Haoran hat drei Baozi mehr gegessen als ich."
+      ],
+      "patterns": [
+        {
+          "form": "A 比 B + 早 / 晚 + Verb + Zeit",
+          "de": "A … um … früher / später als B"
+        },
+        {
+          "form": "A 比 B + 多 / 少 + Verb + Menge",
+          "de": "A … um … mehr / weniger als B"
+        }
+      ],
+      "examples": [
+        "h3-l41-s15",
+        "h3-l41-s16",
+        "h3-l41-s17"
+      ],
+      "pitfalls": [
+        "早 und 多 stehen vor dem Verb: 比她早到十分钟, nicht 比她到早十分钟."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g97",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 239, 178",
+      "title": "Nur wenn: 只有 … 才 …",
+      "summary": "只有 A，才 B heißt „nur wenn A, dann B“: Ohne A geht es nicht. 只有每天练，才能打好。 Nur wer jeden Tag übt, spielt gut.",
+      "explain": [
+        "才 steht im zweiten Teil direkt vor dem Verb, oft als 才能. Ein Subjekt steht vor 才: 只有你来，我才去。",
+        "Du kennst 才 als „erst“ (九点半才到, {lektion:h3-g27}). Hier heißt es „erst dann, sonst nicht“.",
+        "只有 allein heißt auch „es gibt nur, nur“: 名单上只有三个人。 Auf der Liste stehen nur drei Leute."
+      ],
+      "patterns": [
+        {
+          "form": "只有 + Bedingung，(Subjekt +) 才 + Verb",
+          "de": "nur wenn …, (dann) …"
+        },
+        {
+          "form": "只有 + Menge",
+          "de": "es gibt nur …"
+        }
+      ],
+      "examples": [
+        "h3-l41-s26",
+        "h3-l41-s27",
+        "h3-l41-s29"
+      ],
+      "pitfalls": [
+        "Zu 只有 gehört im zweiten Teil 才, nicht 就."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g98",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 240, 178",
+      "title": "Solange: 只要 … 就 …",
+      "summary": "只要 A，就 B heißt „wenn nur A, dann B; solange A, B“: A reicht schon. 只要你来，我就很高兴。 Hauptsache, du kommst, dann freue ich mich.",
+      "explain": [
+        "就 steht im zweiten Teil direkt vor dem Verb oder Adjektiv, ein Subjekt davor: 只要坚持下去，你就能打好。",
+        "只要 kann auch hinter dem Subjekt stehen: 你只要每天练，就能得分。"
+      ],
+      "patterns": [
+        {
+          "form": "只要 + Bedingung，(Subjekt +) 就 + Verb / Adjektiv",
+          "de": "wenn nur …, dann …; solange …"
+        }
+      ],
+      "examples": [
+        "h3-l42-s08",
+        "h3-l42-s09",
+        "h3-l42-s10"
+      ],
+      "pitfalls": [
+        "Zu 只要 gehört im zweiten Teil 就, nicht 才."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g99",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 239, 240",
+      "title": "Gegenüberstellung: 只有 … 才 oder 只要 … 就",
+      "summary": "Beide nennen eine Bedingung. 只有 … 才 sagt „nur so, sonst nicht“, 只要 … 就 „das reicht schon“.",
+      "explain": [
+        "Gibt es keinen anderen Weg, nimmt man 只有 … 才. Reicht die Bedingung schon aus, nimmt man 只要 … 就.",
+        "Darum passen die Paare nicht gemischt: 只有 … 才 und 只要 … 就."
+      ],
+      "patterns": [
+        {
+          "form": "只有 A，才 B",
+          "de": "nur wenn A, dann B (ohne A nicht)"
+        },
+        {
+          "form": "只要 A，就 B",
+          "de": "wenn nur A, dann B (A genügt)"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "只有 … 才",
+            "text": "Nur so, sonst nicht: Ohne diese Bedingung geht es nicht.",
+            "sentence": "h3-l41-s26"
+          },
+          {
+            "label": "只要 … 就",
+            "text": "Das reicht schon: Mehr braucht es nicht.",
+            "sentence": "h3-l42-s14"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Lena fragt die beste Spielerin, wie man gut spielt. Die sagt: Es gibt keinen anderen Weg als tägliches Üben.",
+            "answer": "h3-l41-s26",
+            "wrong": [
+              "h3-l42-s14"
+            ],
+            "why": "Kein anderer Weg: 只有 … 才."
+          },
+          {
+            "situation": "Lena fürchtet, sie sei zu schlecht. Der Sportlehrer beruhigt sie: Tägliches Üben genügt schon.",
+            "answer": "h3-l42-s14",
+            "wrong": [
+              "h3-l41-s26"
+            ],
+            "why": "Das genügt schon: 只要 … 就."
+          },
+          {
+            "situation": "Haoran geht auf keinen Fall allein zum Sportfest. Ohne dich bleibt er zu Hause.",
+            "answer": "h3-l42-s15",
+            "wrong": [
+              "h3-l42-s16"
+            ],
+            "why": "Ohne dich nicht: 只有 … 才."
+          },
+          {
+            "situation": "Haoran braucht keinen großen Grund. Kommst du mit, ist er schon dabei.",
+            "answer": "h3-l42-s16",
+            "wrong": [
+              "h3-l42-s15"
+            ],
+            "why": "Das genügt ihm schon: 只要 … 就."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g100",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 201",
+      "title": "Dabei und darin: 在比赛中, 在学习上",
+      "summary": "在 … 中 (zhōng) heißt „bei, während, in“: 在比赛中 „im Wettkampf“. 在 … 上 nennt einen Bereich: 在学习上 „beim Lernen, was das Lernen angeht“.",
+      "explain": [
+        "在 … 中 steht vorn im Satz und sagt, wobei etwas geschieht: 在这次比赛中，丽娜认识了很多新朋友。",
+        "在 … 上 sagt, worum es geht: 在学习上，欣怡帮了我很多。 Beim Lernen hat Xinyi mir viel geholfen.",
+        "Mit 下 nennt man, mit wessen Hilfe: 在浩然的帮助下 „mit Haorans Hilfe“."
+      ],
+      "patterns": [
+        {
+          "form": "在 + Ereignis + 中",
+          "de": "bei, während, in"
+        },
+        {
+          "form": "在 + Bereich + 上",
+          "de": "beim …, was … angeht"
+        },
+        {
+          "form": "在 + Person + 的帮助下",
+          "de": "mit … Hilfe"
+        }
+      ],
+      "examples": [
+        "h3-l42-s19",
+        "h3-l42-s20",
+        "h3-l42-s21"
+      ],
+      "pitfalls": [
+        "Hier heißt 上 nicht „auf“: 在学习上 ist kein Ort."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "id": "h3-g101",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Sportfest und Pausengymnastik",
+      "summary": "Chinesische Schulen haben ein eigenes Sportfest, 运动会. Grund- und Mittelschulen sollen zwei im Jahr abhalten, eines im Frühjahrs- und eines im Herbstsemester.",
+      "explain": [
+        "So steht es in einem Plan des Bildungsministeriums vom November 2025. Er ermuntert die Schulen auch, vormittags und nachmittags je eine große Pause mit Sport zu machen, 大课间 (dà kèjiān), mindestens 30 Minuten lang.",
+        "Bekannt ist die Rundfunkgymnastik, 广播体操 (guǎngbō tǐcāo), Übungen zur Musik aus dem Lautsprecher. Die erste Fassung kam am 24. November 1951 heraus, die neunte und bisher letzte 2011."
+      ],
+      "patterns": [
+        {
+          "form": "运动会",
+          "de": "Sportfest"
+        },
+        {
+          "form": "大课间 (dà kèjiān)",
+          "de": "große Pause mit Sport"
+        },
+        {
+          "form": "广播体操 (guǎngbō tǐcāo)",
+          "de": "Rundfunkgymnastik"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }
