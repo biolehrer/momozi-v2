@@ -250,6 +250,17 @@
       "hide": [0, 1, 2]
     },
     {
+      "char": "吗",
+      "part": "马",
+      "place": "right",
+      "hide": [3, 4, 5],
+      "noMeaning": true,
+      "forms": {
+        "土": "吐",
+        "交": "咬"
+      }
+    },
+    {
       "char": "吧",
       "part": "口",
       "place": "left",
@@ -420,6 +431,16 @@
       "part": "口",
       "place": "right",
       "hide": [3, 4, 5]
+    },
+    {
+      "char": "妈",
+      "part": "马",
+      "place": "right",
+      "hide": [3, 4, 5],
+      "noMeaning": true,
+      "forms": {
+        "口": "如"
+      }
     },
     {
       "char": "姨",
@@ -1119,6 +1140,12 @@
       "hide": [5, 6, 7]
     },
     {
+      "char": "码",
+      "part": "马",
+      "place": "right",
+      "hide": [5, 6, 7]
+    },
+    {
       "char": "礼",
       "part": "礻",
       "place": "left",
@@ -1663,6 +1690,12 @@
       "place": "bottom",
       "hide": [5, 6, 7, 8],
       "noMeaning": true
+    },
+    {
+      "char": "骑",
+      "part": "马",
+      "place": "left",
+      "hide": [0, 1, 2]
     }
   ]
 }

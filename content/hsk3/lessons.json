@@ -11448,6 +11448,898 @@
           "after": "h3-l46"
         }
       ]
+    },
+    {
+      "id": "h3-u12",
+      "title": "Ende des Jahres",
+      "icon": "calendar",
+      "goal": "Du lernst, über den Winter und Gewohnheiten zu sprechen, eine Meinung zu betonen und auf ein Jahr zurückzublicken.",
+      "lessons": [
+        {
+          "id": "h3-l47",
+          "title": "Schon wieder Winter",
+          "goal": "Du kannst über Kälte und Winterkleidung sprechen, sagen, wie oft etwas geschieht, und 又 und 再 unterscheiden.",
+          "scene": "Es ist kalt geworden. Haoran ist erkältet, wie jedes Jahr im Winter.",
+          "kind": "neu",
+          "words": [
+            "冬天|dong1 tian1",
+            "大衣|da4 yi1",
+            "怕|pa4",
+            "耳朵|er3 duo5",
+            "常|chang2",
+            "常常|chang2 chang2",
+            "总|zong3"
+          ],
+          "grammar": [
+            "h3-g108"
+          ],
+          "sentences": [
+            "h3-l47-s01",
+            "h3-l47-s02",
+            "h3-l47-s03",
+            "h3-l47-s04",
+            "h3-l47-s08",
+            "h3-l47-s09",
+            "h3-l47-s10",
+            "h3-l47-s11",
+            "h3-l47-s15",
+            "h3-l47-s16",
+            "h3-l47-s17",
+            "h3-l47-s18",
+            "h3-l47-s22",
+            "h3-l47-s23",
+            "h3-l47-s24",
+            "h3-l47-s25",
+            "h3-l47-s29",
+            "h3-l47-s30"
+          ],
+          "practice": [
+            "h3-l47-s05",
+            "h3-l47-s06",
+            "h3-l47-s07",
+            "h3-l47-s12",
+            "h3-l47-s13",
+            "h3-l47-s14",
+            "h3-l47-s19",
+            "h3-l47-s20",
+            "h3-l47-s21",
+            "h3-l47-s26",
+            "h3-l47-s27",
+            "h3-l47-s28",
+            "h3-l47-s31",
+            "h3-l47-s32"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l47-v01",
+            "h3-l47-v02",
+            "h3-l47-v03",
+            "h3-l47-v04"
+          ],
+          "write": [
+            "冬天|dong1 tian1",
+            "角|jiao3",
+            "毛|mao2",
+            "风|feng1",
+            "羊|yang2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l47-s08",
+              "gap": 2,
+              "wrong": [
+                "大衣|da4 yi1",
+                "耳朵|er3 duo5"
+              ]
+            },
+            {
+              "s": "h3-l47-s22",
+              "gap": 1,
+              "wrong": [
+                "再|zai4",
+                "大衣|da4 yi1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "冬天|dong1 tian1",
+                "大衣|da4 yi1"
+              ],
+              "sentences": [
+                "h3-l47-s01",
+                "h3-l47-s02",
+                "h3-l47-s03",
+                "h3-l47-s04"
+              ],
+              "practice": [
+                "h3-l47-s05",
+                "h3-l47-s06",
+                "h3-l47-s07"
+              ],
+              "variants": [
+                "h3-l47-v01"
+              ]
+            },
+            {
+              "words": [
+                "怕|pa4",
+                "耳朵|er3 duo5"
+              ],
+              "sentences": [
+                "h3-l47-s08",
+                "h3-l47-s09",
+                "h3-l47-s10",
+                "h3-l47-s11"
+              ],
+              "practice": [
+                "h3-l47-s12",
+                "h3-l47-s13",
+                "h3-l47-s14"
+              ],
+              "variants": [
+                "h3-l47-v02"
+              ]
+            },
+            {
+              "words": [
+                "常|chang2",
+                "常常|chang2 chang2",
+                "总|zong3"
+              ],
+              "sentences": [
+                "h3-l47-s15",
+                "h3-l47-s16",
+                "h3-l47-s17",
+                "h3-l47-s18"
+              ],
+              "practice": [
+                "h3-l47-s19",
+                "h3-l47-s20",
+                "h3-l47-s21"
+              ],
+              "variants": [
+                "h3-l47-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g108"
+              ],
+              "sentences": [
+                "h3-l47-s22",
+                "h3-l47-s23",
+                "h3-l47-s24",
+                "h3-l47-s25"
+              ],
+              "practice": [
+                "h3-l47-s26",
+                "h3-l47-s27",
+                "h3-l47-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l47-s29",
+                "h3-l47-s30"
+              ],
+              "practice": [
+                "h3-l47-s31",
+                "h3-l47-s32"
+              ],
+              "variants": [
+                "h3-l47-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-pc12",
+          "title": "Schon wieder erkältet",
+          "goal": "Du hörst, wie Xinyi und Haoran über seine Erkältung reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l48",
+          "title": "Wer macht mit?",
+          "goal": "Du kannst über ein Fest an der Uni sprechen, sagen, womit etwas zu tun hat, und deine Meinung betonen.",
+          "scene": "Die Uni plant einen Neujahrsabend. Xinyi soll singen, Haoran will auch.",
+          "kind": "neu",
+          "words": [
+            "新年|xin1 nian2",
+            "晚会|wan3 hui4",
+            "名人|ming2 ren2",
+            "关注|guan1 zhu4",
+            "有关|you3 guan1"
+          ],
+          "grammar": [
+            "h3-g109"
+          ],
+          "sentences": [
+            "h3-l48-s01",
+            "h3-l48-s02",
+            "h3-l48-s03",
+            "h3-l48-s04",
+            "h3-l48-s08",
+            "h3-l48-s09",
+            "h3-l48-s10",
+            "h3-l48-s11",
+            "h3-l48-s14",
+            "h3-l48-s15",
+            "h3-l48-s16",
+            "h3-l48-s19",
+            "h3-l48-s20",
+            "h3-l48-s21",
+            "h3-l48-s22",
+            "h3-l48-s26",
+            "h3-l48-s27"
+          ],
+          "practice": [
+            "h3-l48-s05",
+            "h3-l48-s06",
+            "h3-l48-s07",
+            "h3-l48-s12",
+            "h3-l48-s13",
+            "h3-l48-s17",
+            "h3-l48-s18",
+            "h3-l48-s23",
+            "h3-l48-s24",
+            "h3-l48-s25",
+            "h3-l48-s28",
+            "h3-l48-s29"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l48-v01",
+            "h3-l48-v02",
+            "h3-l48-v03",
+            "h3-l48-v04"
+          ],
+          "write": [
+            "马|ma3",
+            "页|ye4",
+            "层|ceng2",
+            "春天|chun1 tian1",
+            "一般|yi4 ban1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l48-s14",
+              "gap": 5,
+              "wrong": [
+                "关注|guan1 zhu4",
+                "名人|ming2 ren2"
+              ]
+            },
+            {
+              "s": "h3-l48-s10",
+              "gap": 3,
+              "wrong": [
+                "名人|ming2 ren2",
+                "新年|xin1 nian2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "新年|xin1 nian2",
+                "晚会|wan3 hui4"
+              ],
+              "sentences": [
+                "h3-l48-s01",
+                "h3-l48-s02",
+                "h3-l48-s03",
+                "h3-l48-s04"
+              ],
+              "practice": [
+                "h3-l48-s05",
+                "h3-l48-s06",
+                "h3-l48-s07"
+              ],
+              "variants": [
+                "h3-l48-v01"
+              ]
+            },
+            {
+              "words": [
+                "名人|ming2 ren2",
+                "关注|guan1 zhu4"
+              ],
+              "sentences": [
+                "h3-l48-s08",
+                "h3-l48-s09",
+                "h3-l48-s10",
+                "h3-l48-s11"
+              ],
+              "practice": [
+                "h3-l48-s12",
+                "h3-l48-s13"
+              ],
+              "variants": [
+                "h3-l48-v02"
+              ]
+            },
+            {
+              "words": [
+                "有关|you3 guan1"
+              ],
+              "sentences": [
+                "h3-l48-s14",
+                "h3-l48-s15",
+                "h3-l48-s16"
+              ],
+              "practice": [
+                "h3-l48-s17",
+                "h3-l48-s18"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g109"
+              ],
+              "sentences": [
+                "h3-l48-s19",
+                "h3-l48-s20",
+                "h3-l48-s21",
+                "h3-l48-s22"
+              ],
+              "practice": [
+                "h3-l48-s23",
+                "h3-l48-s24",
+                "h3-l48-s25"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l48-s26",
+                "h3-l48-s27"
+              ],
+              "practice": [
+                "h3-l48-s28",
+                "h3-l48-s29"
+              ],
+              "variants": [
+                "h3-l48-v03",
+                "h3-l48-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-cv12",
+          "title": "Wer singt?",
+          "goal": "Du spielst Lena und sagst, wer beim Neujahrsabend auftreten könnte.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l49",
+          "title": "Der Neujahrsabend",
+          "goal": "Du kannst erzählen, wie ein Abend verläuft, sagen, wie etwas klingt, und sagen, bis wann etwas dauert.",
+          "scene": "Am Neujahrsabend singt Xinyi. Dann will Haoran unbedingt auch singen.",
+          "kind": "neu",
+          "words": [
+            "难听|nan2 ting1",
+            "直到|zhi2 dao4",
+            "嘴|zui3"
+          ],
+          "extra": [
+            "春节|chun1 jie2"
+          ],
+          "grammar": [
+            "h3-g110"
+          ],
+          "sentences": [
+            "h3-l49-s01",
+            "h3-l49-s02",
+            "h3-l49-s03",
+            "h3-l49-s04",
+            "h3-l49-s07",
+            "h3-l49-s08",
+            "h3-l49-s09",
+            "h3-l49-s12",
+            "h3-l49-s13",
+            "h3-l49-s14",
+            "h3-l49-s17",
+            "h3-l49-s18",
+            "h3-l49-s19",
+            "h3-l49-s20",
+            "h3-l49-s23",
+            "h3-l49-s24"
+          ],
+          "practice": [
+            "h3-l49-s05",
+            "h3-l49-s06",
+            "h3-l49-s10",
+            "h3-l49-s11",
+            "h3-l49-s15",
+            "h3-l49-s16",
+            "h3-l49-s21",
+            "h3-l49-s22",
+            "h3-l49-s25",
+            "h3-l49-s26"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l49-v01",
+            "h3-l49-v02",
+            "h3-l49-v03",
+            "h3-l49-v04"
+          ],
+          "write": [
+            "直到|zhi2 dao4",
+            "主要|zhu3 yao4",
+            "地图|di4 tu2",
+            "小心|xiao3 xin1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l49-s07",
+              "gap": 1,
+              "wrong": [
+                "难听|nan2 ting1",
+                "新年|xin1 nian2"
+              ]
+            },
+            {
+              "s": "h3-l49-s02",
+              "gap": 4,
+              "wrong": [
+                "晚会|wan3 hui4",
+                "新年|xin1 nian2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "难听|nan2 ting1"
+              ],
+              "sentences": [
+                "h3-l49-s01",
+                "h3-l49-s02",
+                "h3-l49-s03",
+                "h3-l49-s04"
+              ],
+              "practice": [
+                "h3-l49-s05",
+                "h3-l49-s06"
+              ],
+              "variants": [
+                "h3-l49-v01"
+              ]
+            },
+            {
+              "words": [
+                "直到|zhi2 dao4"
+              ],
+              "sentences": [
+                "h3-l49-s07",
+                "h3-l49-s08",
+                "h3-l49-s09"
+              ],
+              "practice": [
+                "h3-l49-s10",
+                "h3-l49-s11"
+              ],
+              "variants": [
+                "h3-l49-v02"
+              ]
+            },
+            {
+              "words": [
+                "嘴|zui3"
+              ],
+              "sentences": [
+                "h3-l49-s12",
+                "h3-l49-s13",
+                "h3-l49-s14"
+              ],
+              "practice": [
+                "h3-l49-s15",
+                "h3-l49-s16"
+              ],
+              "variants": [
+                "h3-l49-v03"
+              ]
+            },
+            {
+              "extra": [
+                "春节|chun1 jie2"
+              ],
+              "grammar": [
+                "h3-g110"
+              ],
+              "sentences": [
+                "h3-l49-s17",
+                "h3-l49-s18",
+                "h3-l49-s19",
+                "h3-l49-s20"
+              ],
+              "practice": [
+                "h3-l49-s21",
+                "h3-l49-s22"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l49-s23",
+                "h3-l49-s24"
+              ],
+              "practice": [
+                "h3-l49-s25",
+                "h3-l49-s26"
+              ],
+              "variants": [
+                "h3-l49-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-st12",
+          "title": "Haoran singt",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l50",
+          "title": "Rückblick",
+          "goal": "Du kannst auf ein Jahr zurückblicken, sagen, was sich verändert hat, und sagen, wie du darüber denkst.",
+          "scene": "Am letzten Tag des Jahres erzählt Lena, was sich in ihrem Leben verändert hat.",
+          "kind": "neu",
+          "words": [
+            "水平|shui3 ping2",
+            "提高|ti2 gao1",
+            "前年|qian2 nian2",
+            "后年|hou4 nian2",
+            "出生|chu1 sheng1",
+            "离开|li2 kai1",
+            "受|shou4",
+            "懂得|dong3 de5",
+            "几乎|ji1 hu1",
+            "只是|zhi3 shi4"
+          ],
+          "grammar": [
+            "h3-g111"
+          ],
+          "sentences": [
+            "h3-l50-s01",
+            "h3-l50-s02",
+            "h3-l50-s03",
+            "h3-l50-s04",
+            "h3-l50-s07",
+            "h3-l50-s08",
+            "h3-l50-s09",
+            "h3-l50-s10",
+            "h3-l50-s13",
+            "h3-l50-s14",
+            "h3-l50-s15",
+            "h3-l50-s16",
+            "h3-l50-s19",
+            "h3-l50-s20",
+            "h3-l50-s21",
+            "h3-l50-s22",
+            "h3-l50-s23",
+            "h3-l50-s27",
+            "h3-l50-s28",
+            "h3-l50-s29",
+            "h3-l50-s30",
+            "h3-l50-s34",
+            "h3-l50-s35"
+          ],
+          "practice": [
+            "h3-l50-s05",
+            "h3-l50-s06",
+            "h3-l50-s11",
+            "h3-l50-s12",
+            "h3-l50-s17",
+            "h3-l50-s18",
+            "h3-l50-s24",
+            "h3-l50-s25",
+            "h3-l50-s26",
+            "h3-l50-s31",
+            "h3-l50-s32",
+            "h3-l50-s33",
+            "h3-l50-s36",
+            "h3-l50-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l50-v01",
+            "h3-l50-v02",
+            "h3-l50-v03",
+            "h3-l50-v04"
+          ],
+          "write": [
+            "护照|hu4 zhao4",
+            "生活|sheng1 huo2",
+            "帮助|bang1 zhu4",
+            "汽车|qi4 che1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l50-s21",
+              "gap": 1,
+              "wrong": [
+                "离开|li2 kai1",
+                "出生|chu1 sheng1"
+              ]
+            },
+            {
+              "s": "h3-l50-s14",
+              "gap": 3,
+              "wrong": [
+                "出生|chu1 sheng1",
+                "提高|ti2 gao1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "水平|shui3 ping2",
+                "提高|ti2 gao1"
+              ],
+              "sentences": [
+                "h3-l50-s01",
+                "h3-l50-s02",
+                "h3-l50-s03",
+                "h3-l50-s04"
+              ],
+              "practice": [
+                "h3-l50-s05",
+                "h3-l50-s06"
+              ],
+              "variants": [
+                "h3-l50-v01"
+              ]
+            },
+            {
+              "words": [
+                "前年|qian2 nian2",
+                "后年|hou4 nian2",
+                "出生|chu1 sheng1"
+              ],
+              "sentences": [
+                "h3-l50-s07",
+                "h3-l50-s08",
+                "h3-l50-s09",
+                "h3-l50-s10"
+              ],
+              "practice": [
+                "h3-l50-s11",
+                "h3-l50-s12"
+              ],
+              "variants": [
+                "h3-l50-v02"
+              ]
+            },
+            {
+              "words": [
+                "离开|li2 kai1",
+                "受|shou4"
+              ],
+              "sentences": [
+                "h3-l50-s13",
+                "h3-l50-s14",
+                "h3-l50-s15",
+                "h3-l50-s16"
+              ],
+              "practice": [
+                "h3-l50-s17",
+                "h3-l50-s18"
+              ],
+              "variants": [
+                "h3-l50-v03"
+              ]
+            },
+            {
+              "words": [
+                "懂得|dong3 de5",
+                "几乎|ji1 hu1",
+                "只是|zhi3 shi4"
+              ],
+              "sentences": [
+                "h3-l50-s19",
+                "h3-l50-s20",
+                "h3-l50-s21",
+                "h3-l50-s22",
+                "h3-l50-s23"
+              ],
+              "practice": [
+                "h3-l50-s24",
+                "h3-l50-s25",
+                "h3-l50-s26"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g111"
+              ],
+              "sentences": [
+                "h3-l50-s27",
+                "h3-l50-s28",
+                "h3-l50-s29",
+                "h3-l50-s30"
+              ],
+              "practice": [
+                "h3-l50-s31",
+                "h3-l50-s32",
+                "h3-l50-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l50-s34",
+                "h3-l50-s35"
+              ],
+              "practice": [
+                "h3-l50-s36",
+                "h3-l50-s37"
+              ],
+              "variants": [
+                "h3-l50-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-tr12",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Schon wieder Winter“, „Wer macht mit?“, „Der Neujahrsabend“ und „Rückblick“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-t12",
+          "title": "Test: Ende des Jahres",
+          "goal": "Du zeigst, dass du über den Winter sprichst, Meinungen betonst, einen Abend beschreibst und auf ein Jahr zurückblickst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l47-s03",
+            "h3-l47-s08",
+            "h3-l47-s15",
+            "h3-l47-s16",
+            "h3-l47-s22",
+            "h3-l47-s25",
+            "h3-l48-s02",
+            "h3-l48-s10",
+            "h3-l48-s14",
+            "h3-l48-s19",
+            "h3-l48-s21",
+            "h3-l48-s27",
+            "h3-l49-s02",
+            "h3-l49-s07",
+            "h3-l49-s13",
+            "h3-l49-s14",
+            "h3-l49-s19",
+            "h3-l49-s24",
+            "h3-l50-s01",
+            "h3-l50-s08",
+            "h3-l50-s15",
+            "h3-l50-s21",
+            "h3-l50-s27",
+            "h3-l50-s34"
+          ],
+          "write": [
+            "冬天|dong1 tian1",
+            "角|jiao3",
+            "毛|mao2",
+            "风|feng1",
+            "羊|yang2",
+            "马|ma3",
+            "页|ye4",
+            "层|ceng2",
+            "春天|chun1 tian1",
+            "一般|yi4 ban1",
+            "直到|zhi2 dao4",
+            "主要|zhu3 yao4",
+            "地图|di4 tu2",
+            "小心|xiao3 xin1",
+            "护照|hu4 zhao4",
+            "生活|sheng1 huo2",
+            "帮助|bang1 zhu4",
+            "汽车|qi4 che1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l47-s03",
+                "h3-l47-s08",
+                "h3-l47-s15",
+                "h3-l47-s16",
+                "h3-l47-s22",
+                "h3-l47-s25",
+                "h3-l48-s02",
+                "h3-l48-s10"
+              ]
+            },
+            {
+              "review": [
+                "h3-l48-s14",
+                "h3-l48-s19",
+                "h3-l48-s21",
+                "h3-l48-s27",
+                "h3-l49-s02",
+                "h3-l49-s07",
+                "h3-l49-s13",
+                "h3-l49-s14"
+              ]
+            },
+            {
+              "review": [
+                "h3-l49-s19",
+                "h3-l49-s24",
+                "h3-l50-s01",
+                "h3-l50-s08",
+                "h3-l50-s15",
+                "h3-l50-s21",
+                "h3-l50-s27",
+                "h3-l50-s34"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-pc12-zeichen",
+          "after": "h3-pc12"
+        },
+        {
+          "id": "h3-cv12-zeichen",
+          "after": "h3-cv12"
+        },
+        {
+          "id": "h3-st12-zeichen",
+          "after": "h3-st12"
+        },
+        {
+          "id": "h3-u12-zeichen",
+          "after": "h3-tr12"
+        }
+      ]
     }
   ]
 }

@@ -300,6 +300,12 @@
     {
       "part": "耳",
       "note": "Als Zeichen heißt 耳 (ěr) „Ohr“. In 闻 „hören“ (新闻) sitzt das Ohr im Tor 门, das nur den Klang gibt."
+    },
+    {
+      "part": "马",
+      "place": "rechts",
+      "note": "Als Zeichen heißt 马 (mǎ) „Pferd“; gezeichnet war ein Pferd mit Mähne und Beinen. In 妈 (mā) und 吗 (ma) gibt 马 nur den Klang.",
+      "noMeaning": ["吗", "妈"]
     }
   ]
 }

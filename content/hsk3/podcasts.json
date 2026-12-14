@@ -6710,6 +6710,602 @@
         "by": "Claude",
         "date": "2026-12-14"
       }
+    },
+    {
+      "id": "h3-pc12",
+      "title": "Schon wieder erkältet",
+      "scene": "Es ist Winter. Haoran ist erkältet, und Xinyi hört es an seiner Stimme.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc12-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。今天浩然的声音有点儿奇怪。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "有点儿|you3 dian3 r5",
+            "奇怪|qi2 guai4"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . jin1 tian1/hao4 ran2/de5/sheng1 yin1/you2 dian3 r5/qi2 guai4 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Haorans Stimme klingt heute etwas komisch.",
+          "lit": "Hallo alle! Ich bin Xinyi. Heute ist Haorans Stimme ein bisschen seltsam."
+        },
+        {
+          "id": "h3-pc12-02",
+          "who": "haoran",
+          "zh": "我是浩然。我又感冒了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "又|you4",
+            "感冒|gan3 mao4",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . wo3/you4/gan3 mao4/le5 .",
+          "de": "Ich bin Haoran. Ich bin schon wieder erkältet."
+        },
+        {
+          "id": "h3-pc12-03",
+          "who": "xinyi",
+          "zh": "又感冒了？你每年冬天都感冒。",
+          "words": [
+            "又|you4",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "你|ni3",
+            "每|mei3",
+            "年|nian2",
+            "冬天|dong1 tian1",
+            "都|dou1",
+            "感冒|gan3 mao4"
+          ],
+          "spoken": "you4/gan3 mao4/le5 ? ni2/mei3/nian2/dong1 tian1/dou1/gan3 mao4 .",
+          "de": "Schon wieder? Du bist jeden Winter erkältet.",
+          "lit": "Schon wieder erkältet? Du bist jedes Jahr im Winter erkältet."
+        },
+        {
+          "id": "h3-pc12-04",
+          "who": "haoran",
+          "zh": "对，一到冬天，我就感冒。",
+          "words": [
+            "对|dui4",
+            "一|yi1",
+            "到|dao4",
+            "冬天|dong1 tian1",
+            "我|wo3",
+            "就|jiu4",
+            "感冒|gan3 mao4"
+          ],
+          "spoken": "dui4 , yi2/dao4/dong1 tian1 , wo3/jiu4/gan3 mao4 .",
+          "de": "Stimmt, kaum ist Winter, bin ich erkältet.",
+          "lit": "Richtig, sobald es Winter wird, bin ich erkältet."
+        },
+        {
+          "id": "h3-pc12-05",
+          "who": "xinyi",
+          "zh": "因为你总不穿大衣。",
+          "words": [
+            "因为|yin1 wei4",
+            "你|ni3",
+            "总|zong3",
+            "不|bu4",
+            "穿|chuan1",
+            "大衣|da4 yi1"
+          ],
+          "spoken": "yin1 wei4/ni2/zong3/bu4/chuan1/da4 yi1 .",
+          "de": "Weil du nie einen Mantel anziehst.",
+          "lit": "Weil du immer keinen Mantel anziehst."
+        },
+        {
+          "id": "h3-pc12-06",
+          "who": "haoran",
+          "zh": "我不怕冷。而且我有好办法：多喝热水！",
+          "words": [
+            "我|wo3",
+            "不|bu4",
+            "怕|pa4",
+            "冷|leng3",
+            "而且|er2 qie3",
+            "我|wo3",
+            "有|you3",
+            "好|hao3",
+            "办法|ban4 fa3",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "wo3/bu2/pa4/leng3 . er2 qie2/wo2/you2/hao3/ban4 fa3 : duo1/he1/re4/shui3 !",
+          "de": "Kälte macht mir nichts. Und ich habe ein gutes Mittel: viel heißes Wasser trinken!",
+          "lit": "Ich fürchte die Kälte nicht. Außerdem habe ich eine gute Methode: viel heißes Wasser trinken!"
+        },
+        {
+          "id": "h3-pc12-07",
+          "who": "xinyi",
+          "zh": "这次我没说“多喝热水”，你妈妈也没说。",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "没|mei2",
+            "说|shuo1",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1"
+          ],
+          "spoken": "zhe4/ci4/wo3/mei2/shuo1/duo1/he1/re4/shui3 , ni3/ma1 ma5/ye3/mei2/shuo1 .",
+          "de": "Diesmal habe ich nicht „viel heißes Wasser“ gesagt, und deine Mutter auch nicht."
+        },
+        {
+          "id": "h3-pc12-08",
+          "who": "haoran",
+          "zh": "是啊，今年很奇怪，一个人也没说。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "今年|jin1 nian2",
+            "很|hen3",
+            "奇怪|qi2 guai4",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1"
+          ],
+          "spoken": "shi4/a5 , jin1 nian2/hen3/qi2 guai4 , yi2/ge5/ren2/ye3/mei2/shuo1 .",
+          "de": "Ja, dieses Jahr ist es komisch: Kein einziger hat es gesagt.",
+          "lit": "Ja, dieses Jahr ist seltsam, nicht ein Mensch hat es gesagt."
+        },
+        {
+          "id": "h3-pc12-09",
+          "who": "xinyi",
+          "zh": "因为我告诉了大家：热水没有用。",
+          "words": [
+            "因为|yin1 wei4",
+            "我|wo3",
+            "告诉|gao4 su5",
+            "了|le5",
+            "大家|da4 jia1",
+            "热|re4",
+            "水|shui3",
+            "没有|mei2 you3",
+            "用|yong4"
+          ],
+          "spoken": "yin1 wei4/wo3/gao4 su5/le5/da4 jia1 : re4/shui3/mei2 you3/yong4 .",
+          "de": "Weil ich allen gesagt habe: Heißes Wasser hilft nicht.",
+          "lit": "Weil ich allen gesagt habe: Heißes Wasser hat keinen Nutzen."
+        },
+        {
+          "id": "h3-pc12-10",
+          "who": "haoran",
+          "zh": "是你说的？",
+          "words": [
+            "是|shi4",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5"
+          ],
+          "spoken": "shi4/ni3/shuo1/de5 ?",
+          "de": "Das warst du?",
+          "lit": "Hast du das gesagt?"
+        },
+        {
+          "id": "h3-pc12-11",
+          "who": "xinyi",
+          "zh": "对。你今天喝了几杯水？",
+          "words": [
+            "对|dui4",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "喝|he1",
+            "了|le5",
+            "几|ji3",
+            "杯|bei1",
+            "水|shui3"
+          ],
+          "spoken": "dui4 . ni3/jin1 tian1/he1/le5/ji3/bei1/shui3 ?",
+          "de": "Ja. Wie viele Gläser Wasser hast du heute getrunken?"
+        },
+        {
+          "id": "h3-pc12-12",
+          "who": "haoran",
+          "zh": "十杯，都是热的。",
+          "words": [
+            "十|shi2",
+            "杯|bei1",
+            "都|dou1",
+            "是|shi4",
+            "热|re4",
+            "的|de5"
+          ],
+          "spoken": "shi2/bei1 , dou1/shi4/re4/de5 .",
+          "de": "Zehn, alle heiß.",
+          "lit": "Zehn Gläser, alle sind heiß."
+        },
+        {
+          "id": "h3-pc12-13",
+          "who": "xinyi",
+          "zh": "大家都没说，你怎么还喝了十杯？",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "没|mei2",
+            "说|shuo1",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "还|hai2",
+            "喝|he1",
+            "了|le5",
+            "十|shi2",
+            "杯|bei1"
+          ],
+          "spoken": "da4 jia1/dou1/mei2/shuo1 , ni2/zen3 me5/hai2/he1/le5/shi2/bei1 ?",
+          "de": "Keiner hat es gesagt. Warum hast du trotzdem zehn Gläser getrunken?",
+          "lit": "Alle haben es nicht gesagt, wieso hast du noch zehn Gläser getrunken?"
+        },
+        {
+          "id": "h3-pc12-14",
+          "who": "haoran",
+          "zh": "我等了一天，大家都没说。我只能自己跟自己说了。",
+          "words": [
+            "我|wo3",
+            "等|deng3",
+            "了|le5",
+            "一|yi1",
+            "天|tian1",
+            "大家|da4 jia1",
+            "都|dou1",
+            "没|mei2",
+            "说|shuo1",
+            "我|wo3",
+            "只能|zhi3 neng2",
+            "自己|zi4 ji3",
+            "跟|gen1",
+            "自己|zi4 ji3",
+            "说|shuo1",
+            "了|le5"
+          ],
+          "spoken": "wo2/deng3/le5/yi4/tian1 , da4 jia1/dou1/mei2/shuo1 . wo2/zhi3 neng2/zi4 ji3/gen1/zi4 ji3/shuo1/le5 .",
+          "de": "Ich habe einen Tag gewartet, und keiner hat es gesagt. Da musste ich es mir eben selbst sagen.",
+          "lit": "Ich habe einen Tag gewartet, alle haben es nicht gesagt. Ich konnte es nur mir selbst sagen."
+        },
+        {
+          "id": "h3-pc12-15",
+          "who": "xinyi",
+          "zh": "那有用吗？",
+          "words": [
+            "那|na4",
+            "有用|you3 yong4",
+            "吗|ma5"
+          ],
+          "spoken": "na4/you3 yong4/ma5 ?",
+          "de": "Und, hat es geholfen?",
+          "lit": "Hatte es denn einen Nutzen?"
+        },
+        {
+          "id": "h3-pc12-16",
+          "who": "haoran",
+          "zh": "没有用。头还是很疼。",
+          "words": [
+            "没有|mei2 you3",
+            "用|yong4",
+            "头|tou2",
+            "还是|hai2 shi5",
+            "很|hen3",
+            "疼|teng2"
+          ],
+          "spoken": "mei2 you3/yong4 . tou2/hai2 shi5/hen3/teng2 .",
+          "de": "Nein. Der Kopf tut immer noch weh.",
+          "lit": "Keinen Nutzen. Der Kopf tut immer noch sehr weh."
+        },
+        {
+          "id": "h3-pc12-17",
+          "who": "xinyi",
+          "zh": "你看，热水没有用吧！",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "热|re4",
+            "水|shui3",
+            "没有|mei2 you3",
+            "用|yong4",
+            "吧|ba5"
+          ],
+          "spoken": "ni3/kan4 , re4/shui3/mei2 you3/yong4/ba5 !",
+          "de": "Siehst du, heißes Wasser hilft nicht!"
+        },
+        {
+          "id": "h3-pc12-18",
+          "who": "haoran",
+          "zh": "不对。是我自己说的，所以没有用。",
+          "words": [
+            "不|bu4",
+            "对|dui4",
+            "是|shi4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "说|shuo1",
+            "的|de5",
+            "所以|suo3 yi3",
+            "没有|mei2 you3",
+            "用|yong4"
+          ],
+          "spoken": "bu2/dui4 . shi4/wo3/zi4 ji3/shuo1/de5 , suo2 yi3/mei2 you3/yong4 .",
+          "de": "Falsch. Es hat nicht geholfen, weil ich es mir selbst gesagt habe.",
+          "lit": "Nicht richtig. Ich habe es selbst gesagt, darum hatte es keinen Nutzen."
+        },
+        {
+          "id": "h3-pc12-19",
+          "who": "xinyi",
+          "zh": "好吧，好吧。浩然，多喝热水！大家再见！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "好|hao3",
+            "吧|ba5",
+            "浩然|hao4 ran2",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3/ba5 , hao3/ba5 . hao4 ran2 , duo1/he1/re4/shui3 ! da4 jia1/zai4 jian4 !",
+          "de": "Na gut, na gut. Haoran, trink viel heißes Wasser! Tschüss, alle zusammen!",
+          "lit": "Gut, gut. Haoran, trink viel heißes Wasser! Alle, auf Wiedersehen!"
+        },
+        {
+          "id": "h3-pc12-20",
+          "who": "haoran",
+          "zh": "谢谢！我现在就去喝。再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "去|qu4",
+            "喝|he1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "xie4 xie5 ! wo3/xian4 zai4/jiu4/qu4/he1 . zai4 jian4 !",
+          "de": "Danke! Ich gehe gleich trinken. Tschüss!",
+          "lit": "Danke! Ich gehe jetzt sofort trinken. Auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist mit Haoran?",
+          "options": [
+            "Er ist schon wieder erkältet.",
+            "Er hat sich das Bein verletzt.",
+            "Er hat keine Zeit."
+          ],
+          "answer": 0,
+          "at": "h3-pc12-02"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc12-03",
+            "h3-pc12-05",
+            "h3-pc12-12",
+            "h3-pc12-16"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc12-05",
+          "gap": 5,
+          "wrong": [
+            "耳朵|er3 duo5",
+            "冬天|dong1 tian1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc12-07",
+          "at": "h3-pc12-09",
+          "q": {
+            "id": "h3-pc12-q1",
+            "zh": "今年大家为什么都没说“多喝热水”？",
+            "words": [
+              "今年|jin1 nian2",
+              "大家|da4 jia1",
+              "为什么|wei4 shen2 me5",
+              "都|dou1",
+              "没|mei2",
+              "说|shuo1",
+              "多|duo1",
+              "喝|he1",
+              "热|re4",
+              "水|shui3"
+            ],
+            "spoken": "jin1 nian2/da4 jia1/wei4 shen2 me5/dou1/mei2/shuo1/duo1/he1/re4/shui3 ?",
+            "de": "Warum hat dieses Jahr keiner „viel heißes Wasser“ gesagt?"
+          },
+          "options": [
+            {
+              "id": "h3-pc12-q1a",
+              "zh": "因为欣怡告诉大家，热水没有用。",
+              "words": [
+                "因为|yin1 wei4",
+                "欣怡|xin1 yi2",
+                "告诉|gao4 su5",
+                "大家|da4 jia1",
+                "热|re4",
+                "水|shui3",
+                "没有|mei2 you3",
+                "用|yong4"
+              ],
+              "spoken": "yin1 wei4/xin1 yi2/gao4 su5/da4 jia1 , re4/shui3/mei2 you3/yong4 .",
+              "de": "Weil Xinyi allen gesagt hat, dass heißes Wasser nicht hilft."
+            },
+            {
+              "id": "h3-pc12-q1b",
+              "zh": "因为浩然不喝热水了。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "不|bu4",
+                "喝|he1",
+                "热|re4",
+                "水|shui3",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/bu4/he1/re4/shui3/le5 .",
+              "de": "Weil Haoran kein heißes Wasser mehr trinkt."
+            },
+            {
+              "id": "h3-pc12-q1c",
+              "zh": "因为浩然的妈妈不知道他感冒了。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "妈妈|ma1 ma5",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "他|ta1",
+                "感冒|gan3 mao4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/de5/ma1 ma5/bu4/zhi1 dao4/ta1/gan3 mao4/le5 .",
+              "de": "Weil Haorans Mutter nicht weiß, dass er erkältet ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel Wasser hat Haoran heute getrunken?",
+          "options": [
+            "zehn Gläser, alle heiß",
+            "zehn Gläser, alle kalt",
+            "gar keins"
+          ],
+          "answer": 0,
+          "at": "h3-pc12-12"
+        },
+        {
+          "q": "Warum hat Haoran trotzdem heißes Wasser getrunken?",
+          "options": [
+            "Er hat es sich selbst gesagt.",
+            "Seine Mutter hat angerufen.",
+            "Xinyi hat es ihm gesagt."
+          ],
+          "answer": 0,
+          "at": "h3-pc12-14"
+        },
+        {
+          "type": "who",
+          "line": "h3-pc12-17"
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc12-18",
+          "q": {
+            "id": "h3-pc12-q2",
+            "zh": "浩然觉得，热水为什么没有用？",
+            "words": [
+              "浩然|hao4 ran2",
+              "觉得|jue2 de5",
+              "热|re4",
+              "水|shui3",
+              "为什么|wei4 shen2 me5",
+              "没有|mei2 you3",
+              "用|yong4"
+            ],
+            "spoken": "hao4 ran2/jue2 de5 , re4/shui3/wei4 shen2 me5/mei2 you3/yong4 ?",
+            "de": "Warum hat das heiße Wasser nach Haorans Meinung nicht geholfen?"
+          },
+          "options": [
+            {
+              "id": "h3-pc12-q2a",
+              "zh": "因为是他自己说的。",
+              "words": [
+                "因为|yin1 wei4",
+                "是|shi4",
+                "他|ta1",
+                "自己|zi4 ji3",
+                "说|shuo1",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/shi4/ta1/zi4 ji3/shuo1/de5 .",
+              "de": "Weil er es sich selbst gesagt hat."
+            },
+            {
+              "id": "h3-pc12-q2b",
+              "zh": "因为他只喝了十杯。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "只|zhi1",
+                "喝|he1",
+                "了|le5",
+                "十|shi2",
+                "杯|bei1"
+              ],
+              "spoken": "yin1 wei4/ta1/zhi1/he1/le5/shi2/bei1 .",
+              "de": "Weil er nur zehn Gläser getrunken hat."
+            },
+            {
+              "id": "h3-pc12-q2c",
+              "zh": "因为他没穿大衣。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "没|mei2",
+                "穿|chuan1",
+                "大衣|da4 yi1"
+              ],
+              "spoken": "yin1 wei4/ta1/mei2/chuan1/da4 yi1 .",
+              "de": "Weil er keinen Mantel anhatte."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "感冒|gan3 mao4",
+            "大衣|da4 yi1",
+            "冬天|dong1 tian1",
+            "声音|sheng1 yin1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

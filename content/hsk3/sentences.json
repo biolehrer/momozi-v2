@@ -29139,6 +29139,2136 @@
       "de": "Im Brief sind drei Herbstfotos.",
       "lit": "Im Brief sind drei Fotos vom Herbst.",
       "of": "h3-l46-s15"
+    },
+    {
+      "id": "h3-l47-s01",
+      "zh": "冬天到了。",
+      "words": [
+        "冬天|dong1 tian1",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "dong1 tian1/dao4/le5 .",
+      "de": "Der Winter ist da.",
+      "lit": "Der Winter ist gekommen."
+    },
+    {
+      "id": "h3-l47-s02",
+      "zh": "北京的冬天很冷。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "冬天|dong1 tian1",
+        "很|hen3",
+        "冷|leng3"
+      ],
+      "spoken": "bei3 jing1/de5/dong1 tian1/hen2/leng3 .",
+      "de": "Der Winter in Peking ist kalt."
+    },
+    {
+      "id": "h3-l47-s03",
+      "zh": "天冷了，你穿大衣吧。",
+      "words": [
+        "天|tian1",
+        "冷|leng3",
+        "了|le5",
+        "你|ni3",
+        "穿|chuan1",
+        "大衣|da4 yi1",
+        "吧|ba5"
+      ],
+      "spoken": "tian1/leng3/le5 , ni3/chuan1/da4 yi1/ba5 .",
+      "de": "Es ist kalt geworden, zieh einen Mantel an."
+    },
+    {
+      "id": "h3-l47-s04",
+      "zh": "丽娜买了一件新大衣。",
+      "words": [
+        "丽娜|li4 na4",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "件|jian4",
+        "新|xin1",
+        "大衣|da4 yi1"
+      ],
+      "spoken": "li4 na4/mai3/le5/yi2/jian4/xin1/da4 yi1 .",
+      "de": "Lena hat einen neuen Mantel gekauft."
+    },
+    {
+      "id": "h3-l47-s05",
+      "zh": "你喜欢冬天吗？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "冬天|dong1 tian1",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xi3 huan5/dong1 tian1/ma5 ?",
+      "de": "Magst du den Winter?"
+    },
+    {
+      "id": "h3-l47-s06",
+      "zh": "这件大衣是谁的？",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "大衣|da4 yi1",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/jian4/da4 yi1/shi4/shei2/de5 ?",
+      "de": "Wem gehört dieser Mantel?"
+    },
+    {
+      "id": "h3-l47-s07",
+      "zh": "北京的冬天比汉堡冷。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "冬天|dong1 tian1",
+        "比|bi3",
+        "汉堡|han4 bao3",
+        "冷|leng3"
+      ],
+      "spoken": "bei3 jing1/de5/dong1 tian1/bi3/han4 bao2/leng3 .",
+      "de": "Der Winter in Peking ist kälter als in Hamburg."
+    },
+    {
+      "id": "h3-l47-v01",
+      "zh": "欣怡买了一件新大衣。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "件|jian4",
+        "新|xin1",
+        "大衣|da4 yi1"
+      ],
+      "spoken": "xin1 yi2/mai3/le5/yi2/jian4/xin1/da4 yi1 .",
+      "de": "Xinyi hat einen neuen Mantel gekauft.",
+      "of": "h3-l47-s04"
+    },
+    {
+      "id": "h3-l47-s08",
+      "zh": "我很怕冷。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "怕|pa4",
+        "冷|leng3"
+      ],
+      "spoken": "wo2/hen3/pa4/leng3 .",
+      "de": "Ich friere leicht.",
+      "lit": "Ich fürchte die Kälte sehr."
+    },
+    {
+      "id": "h3-l47-s09",
+      "zh": "浩然最怕冬天。",
+      "words": [
+        "浩然|hao4 ran2",
+        "最|zui4",
+        "怕|pa4",
+        "冬天|dong1 tian1"
+      ],
+      "spoken": "hao4 ran2/zui4/pa4/dong1 tian1 .",
+      "de": "Am meisten fürchtet Haoran den Winter."
+    },
+    {
+      "id": "h3-l47-s10",
+      "zh": "外面太冷了，我的耳朵很疼。",
+      "words": [
+        "外面|wai4 mian4",
+        "太|tai4",
+        "冷|leng3",
+        "了|le5",
+        "我|wo3",
+        "的|de5",
+        "耳朵|er3 duo5",
+        "很|hen3",
+        "疼|teng2"
+      ],
+      "spoken": "wai4 mian5/tai4/leng3/le5 , wo3/de5/er3 duo5/hen3/teng2 .",
+      "de": "Draußen ist es zu kalt, meine Ohren tun weh."
+    },
+    {
+      "id": "h3-l47-s11",
+      "zh": "你的耳朵冷不冷？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "耳朵|er3 duo5",
+        "冷|leng3",
+        "不|bu4",
+        "冷|leng3"
+      ],
+      "spoken": "ni3/de5/er3 duo5/leng3/bu5/leng3 ?",
+      "de": "Sind deine Ohren kalt?",
+      "lit": "Sind deine Ohren kalt oder nicht kalt?"
+    },
+    {
+      "id": "h3-l47-s12",
+      "zh": "别怕，我是医生。",
+      "words": [
+        "别|bie2",
+        "怕|pa4",
+        "我|wo3",
+        "是|shi4",
+        "医生|yi1 sheng1"
+      ],
+      "spoken": "bie2/pa4 , wo3/shi4/yi1 sheng1 .",
+      "de": "Keine Angst, ich bin Arzt."
+    },
+    {
+      "id": "h3-l47-s13",
+      "zh": "欣怡不怕冷，冬天也去跑步。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "怕|pa4",
+        "冷|leng3",
+        "冬天|dong1 tian1",
+        "也|ye3",
+        "去|qu4",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "xin1 yi2/bu2/pa4/leng3 , dong1 tian1/ye3/qu4/pao3 bu4 .",
+      "de": "Xinyi friert nicht leicht, sie geht auch im Winter laufen.",
+      "lit": "Xinyi fürchtet die Kälte nicht, im Winter geht sie auch laufen."
+    },
+    {
+      "id": "h3-l47-s14",
+      "zh": "我的耳朵很冷。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "耳朵|er3 duo5",
+        "很|hen3",
+        "冷|leng3"
+      ],
+      "spoken": "wo3/de5/er3 duo5/hen2/leng3 .",
+      "de": "Meine Ohren sind kalt."
+    },
+    {
+      "id": "h3-l47-v02",
+      "zh": "浩然很怕冷。",
+      "words": [
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "怕|pa4",
+        "冷|leng3"
+      ],
+      "spoken": "hao4 ran2/hen3/pa4/leng3 .",
+      "de": "Haoran friert leicht.",
+      "lit": "Haoran fürchtet die Kälte sehr.",
+      "of": "h3-l47-s08"
+    },
+    {
+      "id": "h3-l47-s15",
+      "zh": "冬天浩然常常感冒。",
+      "words": [
+        "冬天|dong1 tian1",
+        "浩然|hao4 ran2",
+        "常常|chang2 chang2",
+        "感冒|gan3 mao4"
+      ],
+      "spoken": "dong1 tian1/hao4 ran2/chang2 chang2/gan3 mao4 .",
+      "de": "Im Winter ist Haoran oft erkältet.",
+      "alt": [
+        "浩然冬天常常感冒。"
+      ]
+    },
+    {
+      "id": "h3-l47-s16",
+      "zh": "他总不穿大衣。",
+      "words": [
+        "他|ta1",
+        "总|zong3",
+        "不|bu4",
+        "穿|chuan1",
+        "大衣|da4 yi1"
+      ],
+      "spoken": "ta1/zong3/bu4/chuan1/da4 yi1 .",
+      "de": "Er zieht nie einen Mantel an.",
+      "lit": "Er zieht immer keinen Mantel an.",
+      "note": "总不 heißt „nie“, wörtlich „immer nicht“."
+    },
+    {
+      "id": "h3-l47-s17",
+      "zh": "冬天我常喝热茶。",
+      "words": [
+        "冬天|dong1 tian1",
+        "我|wo3",
+        "常|chang2",
+        "喝|he1",
+        "热|re4",
+        "茶|cha2"
+      ],
+      "spoken": "dong1 tian1/wo3/chang2/he1/re4/cha2 .",
+      "de": "Im Winter trinke ich oft heißen Tee.",
+      "alt": [
+        "我冬天常喝热茶。"
+      ]
+    },
+    {
+      "id": "h3-l47-s18",
+      "zh": "他总说自己没事。",
+      "words": [
+        "他|ta1",
+        "总|zong3",
+        "说|shuo1",
+        "自己|zi4 ji3",
+        "没|mei2",
+        "事|shi4"
+      ],
+      "spoken": "ta1/zong3/shuo1/zi4 ji3/mei2/shi4 .",
+      "de": "Er sagt immer, ihm fehle nichts.",
+      "lit": "Er sagt immer, er selbst habe keine Sache."
+    },
+    {
+      "id": "h3-l47-s19",
+      "zh": "你常常感冒吗？",
+      "words": [
+        "你|ni3",
+        "常常|chang2 chang2",
+        "感冒|gan3 mao4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/chang2 chang2/gan3 mao4/ma5 ?",
+      "de": "Bist du oft erkältet?"
+    },
+    {
+      "id": "h3-l47-s20",
+      "zh": "浩然总忘带东西。",
+      "words": [
+        "浩然|hao4 ran2",
+        "总|zong3",
+        "忘|wang4",
+        "带|dai4",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "hao4 ran2/zong3/wang4/dai4/dong1 xi5 .",
+      "de": "Haoran vergisst immer etwas.",
+      "lit": "Haoran vergisst immer, Sachen mitzunehmen."
+    },
+    {
+      "id": "h3-l47-s21",
+      "zh": "冬天我常常在家看书。",
+      "words": [
+        "冬天|dong1 tian1",
+        "我|wo3",
+        "常常|chang2 chang2",
+        "在|zai4",
+        "家|jia1",
+        "看|kan4",
+        "书|shu1"
+      ],
+      "spoken": "dong1 tian1/wo3/chang2 chang2/zai4/jia1/kan4/shu1 .",
+      "de": "Im Winter lese ich oft zu Hause.",
+      "alt": [
+        "我冬天常常在家看书。"
+      ]
+    },
+    {
+      "id": "h3-l47-v03",
+      "zh": "冬天我常常感冒。",
+      "words": [
+        "冬天|dong1 tian1",
+        "我|wo3",
+        "常常|chang2 chang2",
+        "感冒|gan3 mao4"
+      ],
+      "spoken": "dong1 tian1/wo3/chang2 chang2/gan3 mao4 .",
+      "de": "Im Winter bin ich oft erkältet.",
+      "alt": [
+        "我冬天常常感冒。"
+      ],
+      "of": "h3-l47-s15"
+    },
+    {
+      "id": "h3-l47-s22",
+      "zh": "浩然又感冒了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "又|you4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/you4/gan3 mao4/le5 .",
+      "de": "Haoran ist schon wieder erkältet."
+    },
+    {
+      "id": "h3-l47-s23",
+      "zh": "我不想再感冒了。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "再|zai4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "wo3/bu4/xiang3/zai4/gan3 mao4/le5 .",
+      "de": "Ich will nicht noch einmal krank werden.",
+      "lit": "Ich will mich nicht noch einmal erkälten."
+    },
+    {
+      "id": "h3-l47-s24",
+      "zh": "他又喝了一杯水。",
+      "words": [
+        "他|ta1",
+        "又|you4",
+        "喝|he1",
+        "了|le5",
+        "一|yi1",
+        "杯|bei1",
+        "水|shui3"
+      ],
+      "spoken": "ta1/you4/he1/le5/yi4/bei1/shui3 .",
+      "de": "Er hat schon wieder ein Glas Wasser getrunken."
+    },
+    {
+      "id": "h3-l47-s25",
+      "zh": "你再喝一杯吧！",
+      "words": [
+        "你|ni3",
+        "再|zai4",
+        "喝|he1",
+        "一|yi1",
+        "杯|bei1",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/zai4/he1/yi4/bei1/ba5 !",
+      "de": "Trink noch ein Glas!"
+    },
+    {
+      "id": "h3-l47-s26",
+      "zh": "你明天再给我打电话吧。",
+      "words": [
+        "你|ni3",
+        "明天|ming2 tian1",
+        "再|zai4",
+        "给|gei3",
+        "我|wo3",
+        "打|da3",
+        "电话|dian4 hua4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/ming2 tian1/zai4/gei2/wo2/da3/dian4 hua4/ba5 .",
+      "de": "Ruf mich morgen noch einmal an.",
+      "alt": [
+        "明天你再给我打电话吧。"
+      ]
+    },
+    {
+      "id": "h3-l47-s27",
+      "zh": "他昨天又没去上班。",
+      "words": [
+        "他|ta1",
+        "昨天|zuo2 tian1",
+        "又|you4",
+        "没|mei2",
+        "去|qu4",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "ta1/zuo2 tian1/you4/mei2/qu4/shang4 ban1 .",
+      "de": "Gestern ist er schon wieder nicht zur Arbeit gegangen.",
+      "alt": [
+        "昨天他又没去上班。"
+      ]
+    },
+    {
+      "id": "h3-l47-s28",
+      "zh": "又是冬天了。",
+      "words": [
+        "又|you4",
+        "是|shi4",
+        "冬天|dong1 tian1",
+        "了|le5"
+      ],
+      "spoken": "you4/shi4/dong1 tian1/le5 .",
+      "de": "Schon wieder ist Winter."
+    },
+    {
+      "id": "h3-l47-s29",
+      "zh": "冬天到了，浩然又感冒了。",
+      "words": [
+        "冬天|dong1 tian1",
+        "到|dao4",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "又|you4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "dong1 tian1/dao4/le5 , hao4 ran2/you4/gan3 mao4/le5 .",
+      "de": "Der Winter ist da, und Haoran ist schon wieder erkältet."
+    },
+    {
+      "id": "h3-l47-s30",
+      "zh": "他总不穿大衣，所以常常感冒。",
+      "words": [
+        "他|ta1",
+        "总|zong3",
+        "不|bu4",
+        "穿|chuan1",
+        "大衣|da4 yi1",
+        "所以|suo3 yi3",
+        "常常|chang2 chang2",
+        "感冒|gan3 mao4"
+      ],
+      "spoken": "ta1/zong3/bu4/chuan1/da4 yi1 , suo2 yi3/chang2 chang2/gan3 mao4 .",
+      "de": "Er zieht nie einen Mantel an, darum ist er oft erkältet."
+    },
+    {
+      "id": "h3-l47-s31",
+      "zh": "冬天要穿大衣。",
+      "words": [
+        "冬天|dong1 tian1",
+        "要|yao4",
+        "穿|chuan1",
+        "大衣|da4 yi1"
+      ],
+      "spoken": "dong1 tian1/yao4/chuan1/da4 yi1 .",
+      "de": "Im Winter muss man einen Mantel anziehen."
+    },
+    {
+      "id": "h3-l47-s32",
+      "zh": "你的大衣在这儿，别忘了。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "大衣|da4 yi1",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "别|bie2",
+        "忘|wang4",
+        "了|le5"
+      ],
+      "spoken": "ni3/de5/da4 yi1/zai4/zhe4 r5 , bie2/wang4/le5 .",
+      "de": "Dein Mantel ist hier, vergiss ihn nicht."
+    },
+    {
+      "id": "h3-l47-v04",
+      "zh": "冬天到了，我又感冒了。",
+      "words": [
+        "冬天|dong1 tian1",
+        "到|dao4",
+        "了|le5",
+        "我|wo3",
+        "又|you4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "dong1 tian1/dao4/le5 , wo3/you4/gan3 mao4/le5 .",
+      "de": "Der Winter ist da, und ich bin schon wieder erkältet.",
+      "of": "h3-l47-s29"
+    },
+    {
+      "id": "h3-l48-s01",
+      "zh": "新年快到了。",
+      "words": [
+        "新年|xin1 nian2",
+        "快|kuai4",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "xin1 nian2/kuai4/dao4/le5 .",
+      "de": "Bald ist Neujahr."
+    },
+    {
+      "id": "h3-l48-s02",
+      "zh": "学校要开一个新年晚会。",
+      "words": [
+        "学校|xue2 xiao4",
+        "要|yao4",
+        "开|kai1",
+        "一|yi1",
+        "个|ge4",
+        "新年|xin1 nian2",
+        "晚会|wan3 hui4"
+      ],
+      "spoken": "xue2 xiao4/yao4/kai1/yi2/ge5/xin1 nian2/wan3 hui4 .",
+      "de": "Die Uni veranstaltet einen Neujahrsabend.",
+      "lit": "Die Schule wird einen Neujahrsabend abhalten."
+    },
+    {
+      "id": "h3-l48-s03",
+      "zh": "十二月三十一号晚上有新年晚会。",
+      "words": [
+        "十|shi2",
+        "二|er4",
+        "月|yue4",
+        "三|san1",
+        "十|shi2",
+        "一|yi1",
+        "号|hao4",
+        "晚上|wan3 shang5",
+        "有|you3",
+        "新年|xin1 nian2",
+        "晚会|wan3 hui4"
+      ],
+      "spoken": "shi2/er4/yue4/san1/shi2/yi1/hao4/wan3 shang5/you3/xin1 nian2/wan3 hui4 .",
+      "de": "Am Abend des 31. Dezember ist der Neujahrsabend.",
+      "lit": "Am 31. Dezember abends gibt es einen Neujahrsabend."
+    },
+    {
+      "id": "h3-l48-s04",
+      "zh": "欣怡要在晚会上唱歌。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "要|yao4",
+        "在|zai4",
+        "晚会|wan3 hui4",
+        "上|shang4",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "xin1 yi2/yao4/zai4/wan3 hui4/shang5/chang4/ge1 .",
+      "de": "Xinyi soll beim Neujahrsabend singen.",
+      "lit": "Xinyi wird auf dem Abend Lieder singen."
+    },
+    {
+      "id": "h3-l48-s05",
+      "zh": "新年快乐！",
+      "words": [
+        "新年|xin1 nian2",
+        "快乐|kuai4 le4"
+      ],
+      "spoken": "xin1 nian2/kuai4 le4 !",
+      "de": "Frohes neues Jahr!"
+    },
+    {
+      "id": "h3-l48-s06",
+      "zh": "你去新年晚会吗？",
+      "words": [
+        "你|ni3",
+        "去|qu4",
+        "新年|xin1 nian2",
+        "晚会|wan3 hui4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/qu4/xin1 nian2/wan3 hui4/ma5 ?",
+      "de": "Gehst du zum Neujahrsabend?"
+    },
+    {
+      "id": "h3-l48-s07",
+      "zh": "晚会上有很多节目。",
+      "words": [
+        "晚会|wan3 hui4",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "节目|jie2 mu4"
+      ],
+      "spoken": "wan3 hui4/shang5/you2/hen3/duo1/jie2 mu4 .",
+      "de": "Beim Abend gibt es viele Programmpunkte."
+    },
+    {
+      "id": "h3-l48-v01",
+      "zh": "你参加新年晚会吗？",
+      "words": [
+        "你|ni3",
+        "参加|can1 jia1",
+        "新年|xin1 nian2",
+        "晚会|wan3 hui4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/can1 jia1/xin1 nian2/wan3 hui4/ma5 ?",
+      "de": "Machst du beim Neujahrsabend mit?",
+      "lit": "Nimmst du am Neujahrsabend teil?",
+      "of": "h3-l48-s06"
+    },
+    {
+      "id": "h3-l48-s08",
+      "zh": "晚会上会有名人吗？",
+      "words": [
+        "晚会|wan3 hui4",
+        "上|shang4",
+        "会|hui4",
+        "有|you3",
+        "名人|ming2 ren2",
+        "吗|ma5"
+      ],
+      "spoken": "wan3 hui4/shang5/hui4/you3/ming2 ren2/ma5 ?",
+      "de": "Kommen auch Berühmtheiten zu dem Abend?",
+      "lit": "Wird es auf dem Abend berühmte Leute geben?"
+    },
+    {
+      "id": "h3-l48-s09",
+      "zh": "他不是名人，是我们的同学。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "是|shi4",
+        "名人|ming2 ren2",
+        "是|shi4",
+        "我们|wo3 men5",
+        "的|de5",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "ta1/bu2/shi4/ming2 ren2 , shi4/wo3 men5/de5/tong2 xue2 .",
+      "de": "Er ist keine Berühmtheit, er ist ein Kommilitone von uns."
+    },
+    {
+      "id": "h3-l48-s10",
+      "zh": "很多人关注这个晚会。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "关注|guan1 zhu4",
+        "这|zhe4",
+        "个|ge4",
+        "晚会|wan3 hui4"
+      ],
+      "spoken": "hen3/duo1/ren2/guan1 zhu4/zhe4/ge5/wan3 hui4 .",
+      "de": "Viele Leute interessieren sich für diesen Abend.",
+      "lit": "Viele Leute schenken diesem Abend Aufmerksamkeit."
+    },
+    {
+      "id": "h3-l48-s11",
+      "zh": "我在网上关注了这个名人。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "关注|guan1 zhu4",
+        "了|le5",
+        "这|zhe4",
+        "个|ge4",
+        "名人|ming2 ren2"
+      ],
+      "spoken": "wo3/zai4/wang3 shang5/guan1 zhu4/le5/zhe4/ge5/ming2 ren2 .",
+      "de": "Ich folge jetzt dieser Berühmtheit im Internet.",
+      "lit": "Ich habe diese Berühmtheit im Internet abonniert."
+    },
+    {
+      "id": "h3-l48-s12",
+      "zh": "你关注新闻吗？",
+      "words": [
+        "你|ni3",
+        "关注|guan1 zhu4",
+        "新闻|xin1 wen2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/guan1 zhu4/xin1 wen2/ma5 ?",
+      "de": "Verfolgst du die Nachrichten?"
+    },
+    {
+      "id": "h3-l48-s13",
+      "zh": "你认识这个名人吗？",
+      "words": [
+        "你|ni3",
+        "认识|ren4 shi5",
+        "这|zhe4",
+        "个|ge4",
+        "名人|ming2 ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ren4 shi5/zhe4/ge5/ming2 ren2/ma5 ?",
+      "de": "Kennst du diese Berühmtheit?"
+    },
+    {
+      "id": "h3-l48-v02",
+      "zh": "很多同学关注这个晚会。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "同学|tong2 xue2",
+        "关注|guan1 zhu4",
+        "这|zhe4",
+        "个|ge4",
+        "晚会|wan3 hui4"
+      ],
+      "spoken": "hen3/duo1/tong2 xue2/guan1 zhu4/zhe4/ge5/wan3 hui4 .",
+      "de": "Viele Kommilitonen interessieren sich für diesen Abend.",
+      "of": "h3-l48-s10"
+    },
+    {
+      "id": "h3-l48-s14",
+      "zh": "这个节目跟新年有关。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "节目|jie2 mu4",
+        "跟|gen1",
+        "新年|xin1 nian2",
+        "有关|you3 guan1"
+      ],
+      "spoken": "zhe4/ge5/jie2 mu4/gen1/xin1 nian2/you3 guan1 .",
+      "de": "Dieser Programmpunkt hat mit Neujahr zu tun.",
+      "note": "跟 … 有关 heißt „mit … zu tun haben“. Verneint sagt man meist 跟 … 没有关系."
+    },
+    {
+      "id": "h3-l48-s15",
+      "zh": "晚会的节目都跟冬天有关。",
+      "words": [
+        "晚会|wan3 hui4",
+        "的|de5",
+        "节目|jie2 mu4",
+        "都|dou1",
+        "跟|gen1",
+        "冬天|dong1 tian1",
+        "有关|you3 guan1"
+      ],
+      "spoken": "wan3 hui4/de5/jie2 mu4/dou1/gen1/dong1 tian1/you3 guan1 .",
+      "de": "Alle Programmpunkte des Abends haben mit dem Winter zu tun."
+    },
+    {
+      "id": "h3-l48-s16",
+      "zh": "你的问题跟晚会有关吗？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "问题|wen4 ti2",
+        "跟|gen1",
+        "晚会|wan3 hui4",
+        "有关|you3 guan1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/de5/wen4 ti2/gen1/wan3 hui4/you3 guan1/ma5 ?",
+      "de": "Hat deine Frage mit dem Abend zu tun?"
+    },
+    {
+      "id": "h3-l48-s17",
+      "zh": "欣怡要唱跟新年有关的歌。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "要|yao4",
+        "唱|chang4",
+        "跟|gen1",
+        "新年|xin1 nian2",
+        "有关|you3 guan1",
+        "的|de5",
+        "歌|ge1"
+      ],
+      "spoken": "xin1 yi2/yao4/chang4/gen1/xin1 nian2/you3 guan1/de5/ge1 .",
+      "de": "Xinyi singt Lieder, die mit Neujahr zu tun haben."
+    },
+    {
+      "id": "h3-l48-s18",
+      "zh": "这跟我有关吗？",
+      "words": [
+        "这|zhe4",
+        "跟|gen1",
+        "我|wo3",
+        "有关|you3 guan1",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4/gen1/wo2/you3 guan1/ma5 ?",
+      "de": "Hat das mit mir zu tun?"
+    },
+    {
+      "id": "h3-l48-s19",
+      "zh": "新年晚会是很重要的。",
+      "words": [
+        "新年|xin1 nian2",
+        "晚会|wan3 hui4",
+        "是|shi4",
+        "很|hen3",
+        "重要|zhong4 yao4",
+        "的|de5"
+      ],
+      "spoken": "xin1 nian2/wan3 hui4/shi4/hen3/zhong4 yao4/de5 .",
+      "de": "Der Neujahrsabend ist wirklich wichtig.",
+      "lit": "Der Neujahrsabend ist sehr wichtig."
+    },
+    {
+      "id": "h3-l48-s20",
+      "zh": "这个问题其实是很简单的。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "问题|wen4 ti2",
+        "其实|qi2 shi2",
+        "是|shi4",
+        "很|hen3",
+        "简单|jian3 dan1",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ge5/wen4 ti2/qi2 shi2/shi4/hen2/jian3 dan1/de5 .",
+      "de": "Diese Frage ist eigentlich ganz einfach."
+    },
+    {
+      "id": "h3-l48-s21",
+      "zh": "他是会来的。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "会|hui4",
+        "来|lai2",
+        "的|de5"
+      ],
+      "spoken": "ta1/shi4/hui4/lai2/de5 .",
+      "de": "Er kommt bestimmt.",
+      "lit": "Er wird schon kommen."
+    },
+    {
+      "id": "h3-l48-s22",
+      "zh": "这是不可能的！",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "不|bu4",
+        "可能|ke3 neng2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/shi4/bu4/ke3 neng2/de5 !",
+      "de": "Das ist unmöglich!"
+    },
+    {
+      "id": "h3-l48-s23",
+      "zh": "欣怡的歌是很好听的。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "歌|ge1",
+        "是|shi4",
+        "很|hen3",
+        "好听|hao3 ting1",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/de5/ge1/shi4/hen2/hao3 ting1/de5 .",
+      "de": "Xinyis Lieder klingen wirklich schön."
+    },
+    {
+      "id": "h3-l48-s24",
+      "zh": "学汉语是很有意思的。",
+      "words": [
+        "学|xue2",
+        "汉语|han4 yu3",
+        "是|shi4",
+        "很|hen3",
+        "有意思|you3 yi4 si5",
+        "的|de5"
+      ],
+      "spoken": "xue2/han4 yu3/shi4/hen2/you3 yi4 si5/de5 .",
+      "de": "Chinesisch lernen macht wirklich Spaß.",
+      "lit": "Chinesisch lernen ist sehr interessant."
+    },
+    {
+      "id": "h3-l48-s25",
+      "zh": "这个晚会是一定要去的。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "晚会|wan3 hui4",
+        "是|shi4",
+        "一定|yi2 ding4",
+        "要|yao4",
+        "去|qu4",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ge5/wan3 hui4/shi4/yi2 ding4/yao4/qu4/de5 .",
+      "de": "Zu diesem Abend muss man unbedingt gehen."
+    },
+    {
+      "id": "h3-l48-s26",
+      "zh": "浩然也想参加晚会。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "想|xiang3",
+        "参加|can1 jia1",
+        "晚会|wan3 hui4"
+      ],
+      "spoken": "hao4 ran2/ye2/xiang3/can1 jia1/wan3 hui4 .",
+      "de": "Haoran möchte auch beim Abend mitmachen."
+    },
+    {
+      "id": "h3-l48-s27",
+      "zh": "他想在晚会上唱歌。",
+      "words": [
+        "他|ta1",
+        "想|xiang3",
+        "在|zai4",
+        "晚会|wan3 hui4",
+        "上|shang4",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "ta1/xiang3/zai4/wan3 hui4/shang5/chang4/ge1 .",
+      "de": "Er möchte beim Abend singen."
+    },
+    {
+      "id": "h3-l48-s28",
+      "zh": "我们的晚会欢迎大家来！",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "晚会|wan3 hui4",
+        "欢迎|huan1 ying2",
+        "大家|da4 jia1",
+        "来|lai2"
+      ],
+      "spoken": "wo3 men5/de5/wan3 hui4/huan1 ying2/da4 jia1/lai2 !",
+      "de": "Bei unserem Abend sind alle willkommen!",
+      "lit": "Unser Abend heißt alle willkommen!"
+    },
+    {
+      "id": "h3-l48-s29",
+      "zh": "这个晚会是很有意思的。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "晚会|wan3 hui4",
+        "是|shi4",
+        "很|hen3",
+        "有意思|you3 yi4 si5",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ge5/wan3 hui4/shi4/hen2/you3 yi4 si5/de5 .",
+      "de": "Dieser Abend ist wirklich interessant."
+    },
+    {
+      "id": "h3-l48-v03",
+      "zh": "欣怡想在晚会上唱歌。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "在|zai4",
+        "晚会|wan3 hui4",
+        "上|shang4",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "xin1 yi2/xiang3/zai4/wan3 hui4/shang5/chang4/ge1 .",
+      "de": "Xinyi möchte beim Abend singen.",
+      "of": "h3-l48-s27"
+    },
+    {
+      "id": "h3-l48-v04",
+      "zh": "新年晚会是很有意思的。",
+      "words": [
+        "新年|xin1 nian2",
+        "晚会|wan3 hui4",
+        "是|shi4",
+        "很|hen3",
+        "有意思|you3 yi4 si5",
+        "的|de5"
+      ],
+      "spoken": "xin1 nian2/wan3 hui4/shi4/hen2/you3 yi4 si5/de5 .",
+      "de": "Der Neujahrsabend ist wirklich interessant.",
+      "of": "h3-l48-s19"
+    },
+    {
+      "id": "h3-l49-s01",
+      "zh": "欣怡唱得非常好听。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "唱|chang4",
+        "得|de5",
+        "非常|fei1 chang2",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "xin1 yi2/chang4/de5/fei1 chang2/hao3 ting1 .",
+      "de": "Xinyi singt wunderschön.",
+      "lit": "Xinyi singt außerordentlich schön."
+    },
+    {
+      "id": "h3-l49-s02",
+      "zh": "浩然唱得很难听。",
+      "words": [
+        "浩然|hao4 ran2",
+        "唱|chang4",
+        "得|de5",
+        "很|hen3",
+        "难听|nan2 ting1"
+      ],
+      "spoken": "hao4 ran2/chang4/de5/hen3/nan2 ting1 .",
+      "de": "Haoran singt ganz furchtbar.",
+      "lit": "Haoran singt sehr unschön."
+    },
+    {
+      "id": "h3-l49-s03",
+      "zh": "他的歌真难听！",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "歌|ge1",
+        "真|zhen1",
+        "难听|nan2 ting1"
+      ],
+      "spoken": "ta1/de5/ge1/zhen1/nan2 ting1 !",
+      "de": "Sein Gesang ist wirklich furchtbar!",
+      "lit": "Seine Lieder klingen wirklich unschön!"
+    },
+    {
+      "id": "h3-l49-s04",
+      "zh": "他唱得难听，可是很高兴。",
+      "words": [
+        "他|ta1",
+        "唱|chang4",
+        "得|de5",
+        "难听|nan2 ting1",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ta1/chang4/de5/nan2 ting1 , ke3 shi4/hen3/gao1 xing4 .",
+      "de": "Er singt schlecht, ist aber sehr fröhlich.",
+      "lit": "Er singt unschön, aber er ist sehr froh."
+    },
+    {
+      "id": "h3-l49-s05",
+      "zh": "我唱得也不好听。",
+      "words": [
+        "我|wo3",
+        "唱|chang4",
+        "得|de5",
+        "也|ye3",
+        "不|bu4",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "wo3/chang4/de5/ye3/bu4/hao3 ting1 .",
+      "de": "Ich singe auch nicht schön."
+    },
+    {
+      "id": "h3-l49-s06",
+      "zh": "谁唱得最好听？",
+      "words": [
+        "谁|shei2",
+        "唱|chang4",
+        "得|de5",
+        "最|zui4",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "shei2/chang4/de5/zui4/hao3 ting1 ?",
+      "de": "Wer singt am schönsten?"
+    },
+    {
+      "id": "h3-l49-v01",
+      "zh": "这个女生唱得很好听。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "女生|nv3 sheng1",
+        "唱|chang4",
+        "得|de5",
+        "很|hen3",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "zhe4/ge5/nv3 sheng1/chang4/de5/hen2/hao3 ting1 .",
+      "de": "Diese Studentin singt sehr schön.",
+      "of": "h3-l49-s01"
+    },
+    {
+      "id": "h3-l49-s07",
+      "zh": "晚会直到十二点才结束。",
+      "words": [
+        "晚会|wan3 hui4",
+        "直到|zhi2 dao4",
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "才|cai2",
+        "结束|jie2 shu4"
+      ],
+      "spoken": "wan3 hui4/zhi2 dao4/shi2/er4/dian3/cai2/jie2 shu4 .",
+      "de": "Der Abend ging erst um zwölf zu Ende.",
+      "lit": "Der Abend endete erst, als es zwölf Uhr war.",
+      "note": "直到 … 才 heißt „erst (dann)“: Es dauert bis zu diesem Zeitpunkt."
+    },
+    {
+      "id": "h3-l49-s08",
+      "zh": "直到晚会开始，浩然才来。",
+      "words": [
+        "直到|zhi2 dao4",
+        "晚会|wan3 hui4",
+        "开始|kai1 shi3",
+        "浩然|hao4 ran2",
+        "才|cai2",
+        "来|lai2"
+      ],
+      "spoken": "zhi2 dao4/wan3 hui4/kai1 shi3 , hao4 ran2/cai2/lai2 .",
+      "de": "Haoran kam erst, als der Abend schon anfing.",
+      "lit": "Erst als der Abend begann, kam Haoran."
+    },
+    {
+      "id": "h3-l49-s09",
+      "zh": "他直到现在还在唱。",
+      "words": [
+        "他|ta1",
+        "直到|zhi2 dao4",
+        "现在|xian4 zai4",
+        "还|hai2",
+        "在|zai4",
+        "唱|chang4"
+      ],
+      "spoken": "ta1/zhi2 dao4/xian4 zai4/hai2/zai4/chang4 .",
+      "de": "Er singt immer noch.",
+      "lit": "Er singt bis jetzt noch."
+    },
+    {
+      "id": "h3-l49-s10",
+      "zh": "直到十一点，欣怡才唱。",
+      "words": [
+        "直到|zhi2 dao4",
+        "十|shi2",
+        "一|yi1",
+        "点|dian3",
+        "欣怡|xin1 yi2",
+        "才|cai2",
+        "唱|chang4"
+      ],
+      "spoken": "zhi2 dao4/shi2/yi1/dian3 , xin1 yi2/cai2/chang4 .",
+      "de": "Xinyi kam erst um elf dran.",
+      "lit": "Erst um elf Uhr sang Xinyi."
+    },
+    {
+      "id": "h3-l49-s11",
+      "zh": "我直到今天才知道。",
+      "words": [
+        "我|wo3",
+        "直到|zhi2 dao4",
+        "今天|jin1 tian1",
+        "才|cai2",
+        "知道|zhi1 dao4"
+      ],
+      "spoken": "wo3/zhi2 dao4/jin1 tian1/cai2/zhi1 dao4 .",
+      "de": "Das weiß ich erst seit heute.",
+      "lit": "Erst heute habe ich es erfahren."
+    },
+    {
+      "id": "h3-l49-v02",
+      "zh": "晚会直到十一点才结束。",
+      "words": [
+        "晚会|wan3 hui4",
+        "直到|zhi2 dao4",
+        "十|shi2",
+        "一|yi1",
+        "点|dian3",
+        "才|cai2",
+        "结束|jie2 shu4"
+      ],
+      "spoken": "wan3 hui4/zhi2 dao4/shi2/yi1/dian3/cai2/jie2 shu4 .",
+      "de": "Der Abend ging erst um elf zu Ende.",
+      "lit": "Der Abend endete erst, als es elf Uhr war.",
+      "of": "h3-l49-s07"
+    },
+    {
+      "id": "h3-l49-s12",
+      "zh": "他的嘴很大。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "嘴|zui3",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "ta1/de5/zui2/hen3/da4 .",
+      "de": "Er hat einen großen Mund.",
+      "lit": "Sein Mund ist sehr groß."
+    },
+    {
+      "id": "h3-l49-s13",
+      "zh": "浩然嘴里都是蛋糕。",
+      "words": [
+        "浩然|hao4 ran2",
+        "嘴|zui3",
+        "里|li3",
+        "都|dou1",
+        "是|shi4",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "hao4 ran2/zui3/li5/dou1/shi4/dan4 gao1 .",
+      "de": "Haoran hat den Mund voller Kuchen.",
+      "lit": "In Haorans Mund ist überall Kuchen."
+    },
+    {
+      "id": "h3-l49-s14",
+      "zh": "你的嘴真甜！",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "嘴|zui3",
+        "真|zhen1",
+        "甜|tian2"
+      ],
+      "spoken": "ni3/de5/zui3/zhen1/tian2 !",
+      "de": "Du kannst aber schmeicheln!",
+      "lit": "Dein Mund ist wirklich süß!",
+      "note": "嘴甜 „süßer Mund“ sagt man von jemandem, der nette Dinge sagt."
+    },
+    {
+      "id": "h3-l49-s15",
+      "zh": "他嘴里有东西，说不清楚。",
+      "words": [
+        "他|ta1",
+        "嘴|zui3",
+        "里|li3",
+        "有|you3",
+        "东西|dong1 xi5",
+        "说|shuo1",
+        "不|bu4",
+        "清楚|qing1 chu5"
+      ],
+      "spoken": "ta1/zui3/li5/you3/dong1 xi5 , shuo1/bu5/qing1 chu5 .",
+      "de": "Er hat etwas im Mund und spricht undeutlich.",
+      "lit": "In seinem Mund ist etwas, er kann nicht deutlich sprechen."
+    },
+    {
+      "id": "h3-l49-s16",
+      "zh": "孩子的嘴很小。",
+      "words": [
+        "孩子|hai2 zi5",
+        "的|de5",
+        "嘴|zui3",
+        "很|hen3",
+        "小|xiao3"
+      ],
+      "spoken": "hai2 zi5/de5/zui2/hen2/xiao3 .",
+      "de": "Der Mund des Kindes ist klein."
+    },
+    {
+      "id": "h3-l49-v03",
+      "zh": "弟弟嘴里都是蛋糕。",
+      "words": [
+        "弟弟|di4 di5",
+        "嘴|zui3",
+        "里|li3",
+        "都|dou1",
+        "是|shi4",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "di4 di5/zui3/li5/dou1/shi4/dan4 gao1 .",
+      "de": "Der kleine Bruder hat den Mund voller Kuchen.",
+      "lit": "Im Mund des kleinen Bruders ist überall Kuchen.",
+      "of": "h3-l49-s13"
+    },
+    {
+      "id": "h3-l49-s17",
+      "zh": "中国人一年过两次新年。",
+      "words": [
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "一|yi1",
+        "年|nian2",
+        "过|guo4",
+        "两|liang3",
+        "次|ci4",
+        "新年|xin1 nian2"
+      ],
+      "spoken": "zhong1 guo2/ren2/yi4/nian2/guo4/liang3/ci4/xin1 nian2 .",
+      "de": "Chinesen feiern zweimal im Jahr Neujahr.",
+      "lit": "Chinesen feiern in einem Jahr zweimal Neujahr."
+    },
+    {
+      "id": "h3-l49-s18",
+      "zh": "一月一号是新年。",
+      "words": [
+        "一|yi1",
+        "月|yue4",
+        "一|yi1",
+        "号|hao4",
+        "是|shi4",
+        "新年|xin1 nian2"
+      ],
+      "spoken": "yi1/yue4/yi1/hao4/shi4/xin1 nian2 .",
+      "de": "Der 1. Januar ist Neujahr."
+    },
+    {
+      "id": "h3-l49-s19",
+      "zh": "春节是中国最重要的节日。",
+      "words": [
+        "春节|chun1 jie2",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "最|zui4",
+        "重要|zhong4 yao4",
+        "的|de5",
+        "节日|jie2 ri4"
+      ],
+      "spoken": "chun1 jie2/shi4/zhong1 guo2/zui4/zhong4 yao4/de5/jie2 ri4 .",
+      "de": "Das Frühlingsfest ist das wichtigste Fest in China."
+    },
+    {
+      "id": "h3-l49-s20",
+      "zh": "春节的时候，大家都回家过年。",
+      "words": [
+        "春节|chun1 jie2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "回|hui2",
+        "家|jia1",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "chun1 jie2/de5/shi2 hou5 , da4 jia1/dou1/hui2/jia1/guo4 nian2 .",
+      "de": "Zum Frühlingsfest fahren alle nach Hause und feiern Neujahr."
+    },
+    {
+      "id": "h3-l49-s21",
+      "zh": "明年的春节是二月六号。",
+      "words": [
+        "明年|ming2 nian2",
+        "的|de5",
+        "春节|chun1 jie2",
+        "是|shi4",
+        "二|er4",
+        "月|yue4",
+        "六|liu4",
+        "号|hao4"
+      ],
+      "spoken": "ming2 nian2/de5/chun1 jie2/shi4/er4/yue4/liu4/hao4 .",
+      "de": "Nächstes Jahr ist das Frühlingsfest am 6. Februar."
+    },
+    {
+      "id": "h3-l49-s22",
+      "zh": "你喜欢新年还是春节？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "新年|xin1 nian2",
+        "还是|hai2 shi5",
+        "春节|chun1 jie2"
+      ],
+      "spoken": "ni2/xi3 huan5/xin1 nian2/hai2 shi5/chun1 jie2 ?",
+      "de": "Was magst du lieber, Neujahr oder das Frühlingsfest?",
+      "lit": "Magst du Neujahr oder das Frühlingsfest?"
+    },
+    {
+      "id": "h3-l49-s23",
+      "zh": "晚会上，欣怡先唱。",
+      "words": [
+        "晚会|wan3 hui4",
+        "上|shang4",
+        "欣怡|xin1 yi2",
+        "先|xian1",
+        "唱|chang4"
+      ],
+      "spoken": "wan3 hui4/shang5 , xin1 yi2/xian1/chang4 .",
+      "de": "Beim Abend singt Xinyi zuerst."
+    },
+    {
+      "id": "h3-l49-s24",
+      "zh": "大家都说她唱得很好听。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "说|shuo1",
+        "她|ta1",
+        "唱|chang4",
+        "得|de5",
+        "很|hen3",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "da4 jia1/dou1/shuo1/ta1/chang4/de5/hen2/hao3 ting1 .",
+      "de": "Alle sagen, sie singt sehr schön."
+    },
+    {
+      "id": "h3-l49-s25",
+      "zh": "浩然也想唱，大家都很担心。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "想|xiang3",
+        "唱|chang4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "很|hen3",
+        "担心|dan1 xin1"
+      ],
+      "spoken": "hao4 ran2/ye2/xiang3/chang4 , da4 jia1/dou1/hen3/dan1 xin1 .",
+      "de": "Haoran will auch singen, und alle machen sich Sorgen."
+    },
+    {
+      "id": "h3-l49-s26",
+      "zh": "新年晚会真有意思！",
+      "words": [
+        "新年|xin1 nian2",
+        "晚会|wan3 hui4",
+        "真|zhen1",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "xin1 nian2/wan3 hui4/zhen1/you3 yi4 si5 !",
+      "de": "Der Neujahrsabend macht wirklich Spaß!",
+      "lit": "Der Neujahrsabend ist wirklich interessant!"
+    },
+    {
+      "id": "h3-l49-v04",
+      "zh": "大家都说他唱得很难听。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "说|shuo1",
+        "他|ta1",
+        "唱|chang4",
+        "得|de5",
+        "很|hen3",
+        "难听|nan2 ting1"
+      ],
+      "spoken": "da4 jia1/dou1/shuo1/ta1/chang4/de5/hen3/nan2 ting1 .",
+      "de": "Alle sagen, er singt ganz furchtbar.",
+      "lit": "Alle sagen, er singt sehr unschön.",
+      "of": "h3-l49-s24"
+    },
+    {
+      "id": "h3-l50-s01",
+      "zh": "我的汉语水平提高了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "汉语|han4 yu3",
+        "水平|shui3 ping2",
+        "提高|ti2 gao1",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/han4 yu2/shui3 ping2/ti2 gao1/le5 .",
+      "de": "Mein Chinesisch ist besser geworden.",
+      "lit": "Mein Chinesischniveau hat sich verbessert."
+    },
+    {
+      "id": "h3-l50-s02",
+      "zh": "丽娜的汉语水平很高。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "汉语|han4 yu3",
+        "水平|shui3 ping2",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "li4 na4/de5/han4 yu2/shui3 ping2/hen3/gao1 .",
+      "de": "Lenas Chinesisch ist sehr gut.",
+      "lit": "Lenas Chinesischniveau ist sehr hoch."
+    },
+    {
+      "id": "h3-l50-s03",
+      "zh": "怎么提高汉语水平？",
+      "words": [
+        "怎么|zen3 me5",
+        "提高|ti2 gao1",
+        "汉语|han4 yu3",
+        "水平|shui3 ping2"
+      ],
+      "spoken": "zen3 me5/ti2 gao1/han4 yu2/shui3 ping2 ?",
+      "de": "Wie verbessert man sein Chinesisch?",
+      "lit": "Wie hebt man das Chinesischniveau?"
+    },
+    {
+      "id": "h3-l50-s04",
+      "zh": "这一年，她的汉语提高了很多。",
+      "words": [
+        "这|zhe4",
+        "一|yi1",
+        "年|nian2",
+        "她|ta1",
+        "的|de5",
+        "汉语|han4 yu3",
+        "提高|ti2 gao1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zhe4/yi4/nian2 , ta1/de5/han4 yu3/ti2 gao1/le5/hen3/duo1 .",
+      "de": "In diesem Jahr ist ihr Chinesisch viel besser geworden."
+    },
+    {
+      "id": "h3-l50-s05",
+      "zh": "你的汉语水平怎么样？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "汉语|han4 yu3",
+        "水平|shui3 ping2",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/de5/han4 yu2/shui3 ping2/zen3 me5 yang4 ?",
+      "de": "Wie gut ist dein Chinesisch?",
+      "lit": "Wie ist dein Chinesischniveau?"
+    },
+    {
+      "id": "h3-l50-s06",
+      "zh": "我想提高我的中文水平。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "提高|ti2 gao1",
+        "我|wo3",
+        "的|de5",
+        "中文|zhong1 wen2",
+        "水平|shui3 ping2"
+      ],
+      "spoken": "wo2/xiang3/ti2 gao1/wo3/de5/zhong1 wen2/shui3 ping2 .",
+      "de": "Ich möchte mein Chinesisch verbessern."
+    },
+    {
+      "id": "h3-l50-v01",
+      "zh": "我的英语水平提高了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "英语|ying1 yu3",
+        "水平|shui3 ping2",
+        "提高|ti2 gao1",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/ying1 yu2/shui3 ping2/ti2 gao1/le5 .",
+      "de": "Mein Englisch ist besser geworden.",
+      "lit": "Mein Englischniveau hat sich verbessert.",
+      "of": "h3-l50-s01"
+    },
+    {
+      "id": "h3-l50-s07",
+      "zh": "前年我还在汉堡。",
+      "words": [
+        "前年|qian2 nian2",
+        "我|wo3",
+        "还|hai2",
+        "在|zai4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "qian2 nian2/wo3/hai2/zai4/han4 bao3 .",
+      "de": "Vorletztes Jahr war ich noch in Hamburg.",
+      "alt": [
+        "我前年还在汉堡。"
+      ]
+    },
+    {
+      "id": "h3-l50-s08",
+      "zh": "我是在汉堡出生的。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "在|zai4",
+        "汉堡|han4 bao3",
+        "出生|chu1 sheng1",
+        "的|de5"
+      ],
+      "spoken": "wo3/shi4/zai4/han4 bao3/chu1 sheng1/de5 .",
+      "de": "Ich bin in Hamburg geboren."
+    },
+    {
+      "id": "h3-l50-s09",
+      "zh": "欣怡的弟弟是哪年出生的？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "弟弟|di4 di5",
+        "是|shi4",
+        "哪|na3",
+        "年|nian2",
+        "出生|chu1 sheng1",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/de5/di4 di5/shi4/na3/nian2/chu1 sheng1/de5 ?",
+      "de": "In welchem Jahr ist Xinyis kleiner Bruder geboren?"
+    },
+    {
+      "id": "h3-l50-s10",
+      "zh": "明年我还在北京，后年还不知道。",
+      "words": [
+        "明年|ming2 nian2",
+        "我|wo3",
+        "还|hai2",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "后年|hou4 nian2",
+        "还|hai2",
+        "不|bu4",
+        "知道|zhi1 dao4"
+      ],
+      "spoken": "ming2 nian2/wo3/hai2/zai4/bei3 jing1 , hou4 nian2/hai2/bu4/zhi1 dao4 .",
+      "de": "Nächstes Jahr bin ich noch in Peking, übernächstes weiß ich noch nicht.",
+      "alt": [
+        "我明年还在北京，后年还不知道。"
+      ]
+    },
+    {
+      "id": "h3-l50-s11",
+      "zh": "你是哪年出生的？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "哪|na3",
+        "年|nian2",
+        "出生|chu1 sheng1",
+        "的|de5"
+      ],
+      "spoken": "ni3/shi4/na3/nian2/chu1 sheng1/de5 ?",
+      "de": "In welchem Jahr bist du geboren?"
+    },
+    {
+      "id": "h3-l50-s12",
+      "zh": "欣怡后年想去德国留学。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "后年|hou4 nian2",
+        "想|xiang3",
+        "去|qu4",
+        "德国|de2 guo2",
+        "留学|liu2 xue2"
+      ],
+      "spoken": "xin1 yi2/hou4 nian2/xiang3/qu4/de2 guo2/liu2 xue2 .",
+      "de": "Xinyi möchte übernächstes Jahr in Deutschland studieren.",
+      "alt": [
+        "后年欣怡想去德国留学。"
+      ]
+    },
+    {
+      "id": "h3-l50-v02",
+      "zh": "欣怡是在北京出生的。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "是|shi4",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "出生|chu1 sheng1",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/shi4/zai4/bei3 jing1/chu1 sheng1/de5 .",
+      "de": "Xinyi ist in Peking geboren.",
+      "of": "h3-l50-s08"
+    },
+    {
+      "id": "h3-l50-s13",
+      "zh": "去年九月，我离开了汉堡。",
+      "words": [
+        "去年|qu4 nian2",
+        "九|jiu3",
+        "月|yue4",
+        "我|wo3",
+        "离开|li2 kai1",
+        "了|le5",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "qu4 nian2/jiu3/yue4 , wo3/li2 kai1/le5/han4 bao3 .",
+      "de": "Im September letzten Jahres habe ich Hamburg verlassen.",
+      "alt": [
+        "我去年九月离开了汉堡。"
+      ]
+    },
+    {
+      "id": "h3-l50-s14",
+      "zh": "我不想离开北京。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "离开|li2 kai1",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "wo3/bu4/xiang3/li2 kai1/bei3 jing1 .",
+      "de": "Ich möchte Peking nicht verlassen."
+    },
+    {
+      "id": "h3-l50-s15",
+      "zh": "这个节目很受欢迎。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "节目|jie2 mu4",
+        "很|hen3",
+        "受|shou4",
+        "欢迎|huan1 ying2"
+      ],
+      "spoken": "zhe4/ge5/jie2 mu4/hen3/shou4/huan1 ying2 .",
+      "de": "Dieser Programmpunkt ist sehr beliebt.",
+      "lit": "Dieser Programmpunkt erfährt viel Willkommen.",
+      "note": "受欢迎 heißt „beliebt“, wörtlich „Willkommen erfahren“."
+    },
+    {
+      "id": "h3-l50-s16",
+      "zh": "我受欣怡的影响很大。",
+      "words": [
+        "我|wo3",
+        "受|shou4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "影响|ying3 xiang3",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "wo3/shou4/xin1 yi2/de5/ying2 xiang2/hen3/da4 .",
+      "de": "Xinyi hat mich stark beeinflusst.",
+      "lit": "Ich habe von Xinyi großen Einfluss erfahren."
+    },
+    {
+      "id": "h3-l50-s17",
+      "zh": "浩然是什么时候离开的？",
+      "words": [
+        "浩然|hao4 ran2",
+        "是|shi4",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "离开|li2 kai1",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/shi4/shen2 me5/shi2 hou5/li2 kai1/de5 ?",
+      "de": "Wann ist Haoran gegangen?"
+    },
+    {
+      "id": "h3-l50-s18",
+      "zh": "欣怡的歌很受欢迎。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "歌|ge1",
+        "很|hen3",
+        "受|shou4",
+        "欢迎|huan1 ying2"
+      ],
+      "spoken": "xin1 yi2/de5/ge1/hen3/shou4/huan1 ying2 .",
+      "de": "Xinyis Lieder sind sehr beliebt."
+    },
+    {
+      "id": "h3-l50-v03",
+      "zh": "我不想离开你们。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "离开|li2 kai1",
+        "你们|ni3 men5"
+      ],
+      "spoken": "wo3/bu4/xiang3/li2 kai1/ni3 men5 .",
+      "de": "Ich möchte euch nicht verlassen.",
+      "of": "h3-l50-s14"
+    },
+    {
+      "id": "h3-l50-s19",
+      "zh": "这一年，我懂得了很多。",
+      "words": [
+        "这|zhe4",
+        "一|yi1",
+        "年|nian2",
+        "我|wo3",
+        "懂得|dong3 de5",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zhe4/yi4/nian2 , wo2/dong3 de5/le5/hen3/duo1 .",
+      "de": "In diesem Jahr habe ich vieles begriffen.",
+      "lit": "In diesem Jahr habe ich viel verstanden."
+    },
+    {
+      "id": "h3-l50-s20",
+      "zh": "我现在懂得怎么照顾自己了。",
+      "words": [
+        "我|wo3",
+        "现在|xian4 zai4",
+        "懂得|dong3 de5",
+        "怎么|zen3 me5",
+        "照顾|zhao4 gu4",
+        "自己|zi4 ji3",
+        "了|le5"
+      ],
+      "spoken": "wo3/xian4 zai4/dong3 de5/zen3 me5/zhao4 gu4/zi4 ji3/le5 .",
+      "de": "Jetzt weiß ich, wie ich für mich selbst sorge.",
+      "alt": [
+        "现在我懂得怎么照顾自己了。"
+      ]
+    },
+    {
+      "id": "h3-l50-s21",
+      "zh": "我几乎每天说汉语。",
+      "words": [
+        "我|wo3",
+        "几乎|ji1 hu1",
+        "每|mei3",
+        "天|tian1",
+        "说|shuo1",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "wo3/ji1 hu1/mei3/tian1/shuo1/han4 yu3 .",
+      "de": "Ich spreche fast jeden Tag Chinesisch."
+    },
+    {
+      "id": "h3-l50-s22",
+      "zh": "刚来的时候，我几乎听不懂。",
+      "words": [
+        "刚|gang1",
+        "来|lai2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "我|wo3",
+        "几乎|ji1 hu1",
+        "听|ting1",
+        "不|bu4",
+        "懂|dong3"
+      ],
+      "spoken": "gang1/lai2/de5/shi2 hou5 , wo3/ji1 hu1/ting1/bu5/dong3 .",
+      "de": "Als ich gerade angekommen war, habe ich fast nichts verstanden."
+    },
+    {
+      "id": "h3-l50-s23",
+      "zh": "我只是想说谢谢。",
+      "words": [
+        "我|wo3",
+        "只是|zhi3 shi4",
+        "想|xiang3",
+        "说|shuo1",
+        "谢谢|xie4 xie5"
+      ],
+      "spoken": "wo2/zhi3 shi4/xiang3/shuo1/xie4 xie5 .",
+      "de": "Ich möchte einfach nur danke sagen."
+    },
+    {
+      "id": "h3-l50-s24",
+      "zh": "欣怡几乎每天早上都去跑步。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "几乎|ji1 hu1",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "都|dou1",
+        "去|qu4",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "xin1 yi2/ji1 hu1/mei3/tian1/zao3 shang5/dou1/qu4/pao3 bu4 .",
+      "de": "Xinyi geht fast jeden Morgen laufen."
+    },
+    {
+      "id": "h3-l50-s25",
+      "zh": "这只是一个开始。",
+      "words": [
+        "这|zhe4",
+        "只是|zhi3 shi4",
+        "一|yi1",
+        "个|ge4",
+        "开始|kai1 shi3"
+      ],
+      "spoken": "zhe4/zhi3 shi4/yi2/ge5/kai1 shi3 .",
+      "de": "Das ist nur ein Anfang."
+    },
+    {
+      "id": "h3-l50-s26",
+      "zh": "我没生气，只是有点儿累。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "生气|sheng1 qi4",
+        "只是|zhi3 shi4",
+        "有点儿|you3 dian3 r5",
+        "累|lei4"
+      ],
+      "spoken": "wo3/mei2/sheng1 qi4 , zhi3 shi4/you2 dian3 r5/lei4 .",
+      "de": "Ich bin nicht böse, nur ein bisschen müde."
+    },
+    {
+      "id": "h3-l50-s27",
+      "zh": "在我看来，汉字不难。",
+      "words": [
+        "在|zai4",
+        "我|wo3",
+        "看来|kan4 lai2",
+        "汉字|han4 zi4",
+        "不|bu4",
+        "难|nan2"
+      ],
+      "spoken": "zai4/wo3/kan4 lai2 , han4 zi4/bu4/nan2 .",
+      "de": "Aus meiner Sicht sind die Zeichen nicht schwer."
+    },
+    {
+      "id": "h3-l50-s28",
+      "zh": "在欣怡看来，浩然唱得不好。",
+      "words": [
+        "在|zai4",
+        "欣怡|xin1 yi2",
+        "看来|kan4 lai2",
+        "浩然|hao4 ran2",
+        "唱|chang4",
+        "得|de5",
+        "不|bu4",
+        "好|hao3"
+      ],
+      "spoken": "zai4/xin1 yi2/kan4 lai2 , hao4 ran2/chang4/de5/bu4/hao3 .",
+      "de": "Xinyi findet, dass Haoran nicht gut singt.",
+      "lit": "Aus Xinyis Sicht singt Haoran nicht gut."
+    },
+    {
+      "id": "h3-l50-s29",
+      "zh": "在中国人看来，春节是最重要的节日。",
+      "words": [
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "看来|kan4 lai2",
+        "春节|chun1 jie2",
+        "是|shi4",
+        "最|zui4",
+        "重要|zhong4 yao4",
+        "的|de5",
+        "节日|jie2 ri4"
+      ],
+      "spoken": "zai4/zhong1 guo2/ren2/kan4 lai2 , chun1 jie2/shi4/zui4/zhong4 yao4/de5/jie2 ri4 .",
+      "de": "Für Chinesen ist das Frühlingsfest das wichtigste Fest.",
+      "lit": "Aus Sicht der Chinesen ist das Frühlingsfest das wichtigste Fest."
+    },
+    {
+      "id": "h3-l50-s30",
+      "zh": "在我看来，这一年过得很快。",
+      "words": [
+        "在|zai4",
+        "我|wo3",
+        "看来|kan4 lai2",
+        "这|zhe4",
+        "一|yi1",
+        "年|nian2",
+        "过|guo4",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "zai4/wo3/kan4 lai2 , zhe4/yi4/nian2/guo4/de5/hen3/kuai4 .",
+      "de": "Für mich ist dieses Jahr sehr schnell vergangen.",
+      "lit": "Aus meiner Sicht ist dieses Jahr sehr schnell vergangen."
+    },
+    {
+      "id": "h3-l50-s31",
+      "zh": "在你看来，北京的变化大吗？",
+      "words": [
+        "在|zai4",
+        "你|ni3",
+        "看来|kan4 lai2",
+        "北京|bei3 jing1",
+        "的|de5",
+        "变化|bian4 hua4",
+        "大|da4",
+        "吗|ma5"
+      ],
+      "spoken": "zai4/ni3/kan4 lai2 , bei3 jing1/de5/bian4 hua4/da4/ma5 ?",
+      "de": "Hat Peking sich aus deiner Sicht stark verändert?",
+      "lit": "Sind aus deiner Sicht die Veränderungen Pekings groß?"
+    },
+    {
+      "id": "h3-l50-s32",
+      "zh": "在老师看来，丽娜的汉语水平提高了很多。",
+      "words": [
+        "在|zai4",
+        "老师|lao3 shi1",
+        "看来|kan4 lai2",
+        "丽娜|li4 na4",
+        "的|de5",
+        "汉语|han4 yu3",
+        "水平|shui3 ping2",
+        "提高|ti2 gao1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zai4/lao3 shi1/kan4 lai2 , li4 na4/de5/han4 yu2/shui3 ping2/ti2 gao1/le5/hen3/duo1 .",
+      "de": "Der Lehrer findet, dass Lenas Chinesisch viel besser geworden ist.",
+      "lit": "Aus Sicht des Lehrers hat sich Lenas Chinesischniveau sehr verbessert."
+    },
+    {
+      "id": "h3-l50-s33",
+      "zh": "在很多人看来，北京的冬天太冷了。",
+      "words": [
+        "在|zai4",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "看来|kan4 lai2",
+        "北京|bei3 jing1",
+        "的|de5",
+        "冬天|dong1 tian1",
+        "太|tai4",
+        "冷|leng3",
+        "了|le5"
+      ],
+      "spoken": "zai4/hen3/duo1/ren2/kan4 lai2 , bei3 jing1/de5/dong1 tian1/tai4/leng3/le5 .",
+      "de": "Viele finden den Winter in Peking zu kalt.",
+      "lit": "Aus Sicht vieler Leute ist der Winter in Peking zu kalt."
+    },
+    {
+      "id": "h3-l50-s34",
+      "zh": "这一年，我的生活变化很大。",
+      "words": [
+        "这|zhe4",
+        "一|yi1",
+        "年|nian2",
+        "我|wo3",
+        "的|de5",
+        "生活|sheng1 huo2",
+        "变化|bian4 hua4",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4/yi4/nian2 , wo3/de5/sheng1 huo2/bian4 hua4/hen3/da4 .",
+      "de": "In diesem Jahr hat sich mein Leben stark verändert.",
+      "lit": "In diesem Jahr war die Veränderung meines Lebens sehr groß."
+    },
+    {
+      "id": "h3-l50-s35",
+      "zh": "我搬家了，现在跟欣怡一起住。",
+      "words": [
+        "我|wo3",
+        "搬家|ban1 jia1",
+        "了|le5",
+        "现在|xian4 zai4",
+        "跟|gen1",
+        "欣怡|xin1 yi2",
+        "一起|yi4 qi3",
+        "住|zhu4"
+      ],
+      "spoken": "wo3/ban1 jia1/le5 , xian4 zai4/gen1/xin1 yi2/yi4 qi3/zhu4 .",
+      "de": "Ich bin umgezogen und wohne jetzt mit Xinyi zusammen."
+    },
+    {
+      "id": "h3-l50-s36",
+      "zh": "明年我的汉语会越来越好。",
+      "words": [
+        "明年|ming2 nian2",
+        "我|wo3",
+        "的|de5",
+        "汉语|han4 yu3",
+        "会|hui4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "ming2 nian2/wo3/de5/han4 yu3/hui4/yue4/lai2/yue4/hao3 .",
+      "de": "Nächstes Jahr wird mein Chinesisch immer besser.",
+      "alt": [
+        "我的汉语明年会越来越好。"
+      ]
+    },
+    {
+      "id": "h3-l50-s37",
+      "zh": "谢谢你们，这一年我过得很开心。",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你们|ni3 men5",
+        "这|zhe4",
+        "一|yi1",
+        "年|nian2",
+        "我|wo3",
+        "过|guo4",
+        "得|de5",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "xie4 xie5/ni3 men5 , zhe4/yi4/nian2/wo3/guo4/de5/hen3/kai1 xin1 .",
+      "de": "Danke euch, ich hatte ein sehr schönes Jahr.",
+      "lit": "Danke euch, dieses Jahr habe ich sehr fröhlich verbracht."
+    },
+    {
+      "id": "h3-l50-v04",
+      "zh": "这一年，北京的变化很大。",
+      "words": [
+        "这|zhe4",
+        "一|yi1",
+        "年|nian2",
+        "北京|bei3 jing1",
+        "的|de5",
+        "变化|bian4 hua4",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4/yi4/nian2 , bei3 jing1/de5/bian4 hua4/hen3/da4 .",
+      "de": "In diesem Jahr hat sich Peking stark verändert.",
+      "lit": "In diesem Jahr war die Veränderung Pekings sehr groß.",
+      "of": "h3-l50-s34"
     }
   ]
 }
