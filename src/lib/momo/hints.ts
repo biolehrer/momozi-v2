@@ -25,6 +25,8 @@
 //                 eigene Tastatur hat (fair: Sie bestimmt, was in der Leiste steht)
 //   tippensatz    erster Satz zum Tippen (ab Einheit 3): Wort für Wort oder am Stück, Wortgruppen in der Leiste
 //   ergaenzen     erstes „Zeichen ergänzen“ (ab HSK 2): fehlender Baustein, Bedeutung des Worts als Hilfe
+//   luecke        erstes „Zeichen in die Lücke schreiben“ (ab HSK 3): Pinyin über der Lücke, nur schon geschriebene
+//                 Zeichen, so beginnt der Schreibteil der HSK-3-Prüfung
 //   gegenueber    erste Gegenüberstellung (ab HSK 3, Karte oder „Welcher Satz passt?“, was zuerst kommt): ähnliche Sätze
 //                 nebeneinander; in der Übung sind alle Sätze richtig, nur einer passt zur Lage
 //   umformen      erstes „Umformen“ (ab HSK 3): einen Satz in die andere Form bringen, Falle unter den Bausteinen
@@ -83,6 +85,7 @@ export const MOMO_HINTS = [
   'tippen',
   'tippensatz',
   'ergaenzen',
+  'luecke',
   'gegenueber',
   'umformen',
   'ueben',
@@ -174,6 +177,8 @@ export function shownWords(ex: Exercise, sentenceWords: (id: string) => readonly
       return ex.prompt === 'zh' ? [...(sentenceWords(ex.id) ?? [])] : []
     case 'gap':
       return [...(sentenceWords(ex.id) ?? []), ...ex.options]
+    case 'write-gap':
+      return [...(sentenceWords(ex.id) ?? [])]
     case 'fits':
       return ex.options.flatMap((id) => sentenceWords(id) ?? [])
     case 'reshape':
@@ -212,6 +217,7 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
   if (ex.kind === 'type') out.push('tippen')
   if (ex.kind === 'type-sentence') out.push('tippensatz')
   if (ex.kind === 'complete') out.push('ergaenzen')
+  if (ex.kind === 'write-gap') out.push('luecke')
   if (ex.kind === 'fits') out.push('gegenueber')
   if (ex.kind === 'reshape') out.push('umformen')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push(ctx.strict ? 'pinyinstreng' : 'pinyin')

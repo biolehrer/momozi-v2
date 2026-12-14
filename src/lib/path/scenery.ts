@@ -1669,42 +1669,46 @@ function fruitStand(x: number, y: number, s: number): { frame: string; basket: s
   return { frame, basket, bananas, apples, shade }
 }
 
-/** Haus mit rotem Ziegeldach am Hang, wie in Qingdaos Altstadt; manchmal mit Giebel oder Türmchen */
-function redRoofHouse(x: number, y: number, w: number, h: number, kind: number): { wall: string; roof: string } {
-  const wall = rect(x, y - h, w, h)
-  let roof = ''
-  if (kind < 0.4) roof = `M${f(x - w * 0.06)} ${f(y - h)} L${f(x + w * 0.2)} ${f(y - h - h * 0.55)} H${f(x + w * 0.8)} L${f(x + w * 1.06)} ${f(y - h)} Z`
-  else if (kind < 0.8) roof = `M${f(x - w * 0.06)} ${f(y - h)} L${f(x + w * 0.5)} ${f(y - h - h * 0.7)} L${f(x + w * 1.06)} ${f(y - h)} Z`
-  else {
-    roof = `M${f(x - w * 0.06)} ${f(y - h)} L${f(x + w * 0.2)} ${f(y - h - h * 0.45)} H${f(x + w * 0.8)} L${f(x + w * 1.06)} ${f(y - h)} Z`
-    // Türmchen mit spitzem Dach
-    return { wall: wall + rect(x + w * 0.66, y - h - h * 0.75, w * 0.22, h * 0.75), roof: roof + `M${f(x + w * 0.63)} ${f(y - h - h * 0.75)} L${f(x + w * 0.77)} ${f(y - h - h * 1.25)} L${f(x + w * 0.91)} ${f(y - h - h * 0.75)} Z` }
+/** Fischerhaus am Hang, wie in den Dörfern an der Küste von Shandong: helle Mauer, graues Dach mit geschwungenen Traufen, manchmal zwei Stockwerke */
+function fishingHouse(x: number, y: number, w: number, h: number, kind: number): { wall: string; tiles: string; win: string } {
+  let wall = rect(x, y - h, w, h)
+  let tiles = ''
+  if (kind > 0.72) {
+    wall += rect(x + w * 0.16, y - h * 1.75, w * 0.68, h * 0.8)
+    tiles += roof(x + w / 2, y - h + h * 0.04, w * 1.28, h * 0.34) + roof(x + w / 2, y - h * 1.75 + h * 0.04, w * 0.96, h * 0.42)
+  } else tiles += roof(x + w / 2, y - h + h * 0.04, w * 1.3, h * 0.46)
+  const win = rect(x + w * 0.18, y - h * 0.66, w * 0.2, h * 0.26) + rect(x + w * 0.6, y - h * 0.66, w * 0.2, h * 0.26)
+  return { wall, tiles, win }
+}
+
+/** Kleiner Tempel am Fuß der Felsen: rote Halle mit grauem Dach, davor eine rote Mauer mit Ziegelkappe */
+function shoreTemple(cx: number, y: number, w: number): { red: string; tiles: string } {
+  const h = w * 0.5
+  const red = rect(cx - w / 2, y - h, w, h) + rect(cx - w * 1.5, y - h * 0.34, w * 3, h * 0.34)
+  const tiles =
+    roof(cx, y - h + h * 0.05, w * 1.4, h * 0.62) +
+    `M${f(cx - w * 1.56)} ${f(y - h * 0.34)} H${f(cx + w * 1.56)} L${f(cx + w * 1.5)} ${f(y - h * 0.44)} H${f(cx - w * 1.5)} Z`
+  return { red, tiles }
+}
+
+/** Trockengestell am Strand: zwei Pfosten mit Leine, daran hängen Tintenfische und Fische zum Trocknen */
+function dryingRack(x: number, y: number, w: number, h: number): { posts: string; hang: string } {
+  const top = y - h
+  let posts = `M${f(x)} ${f(y)} V${f(top - h * 0.08)} M${f(x + w)} ${f(y)} V${f(top - h * 0.08)} M${f(x - h * 0.03)} ${f(top)} H${f(x + w + h * 0.03)}`
+  let hang = ''
+  const n = Math.max(4, Math.round(w / (h * 0.17)))
+  for (let i = 1; i < n; i++) {
+    const cx = x + (w * i) / n
+    if (i % 2) {
+      // Tintenfisch: Mantel an der Leine, Arme nach unten
+      hang += `M${f(cx - h * 0.04)} ${f(top)} Q${f(cx)} ${f(top + h * 0.34)} ${f(cx + h * 0.04)} ${f(top)} Z`
+      for (const dx of [-0.025, 0, 0.025]) posts += `M${f(cx + dx * h)} ${f(top + h * 0.26)} q${f(dx * h * 0.6)} ${f(h * 0.08)} 0 ${f(h * 0.16)}`
+    } else {
+      // Fisch am Schwanz aufgehängt, Kopf unten
+      hang += `M${f(cx)} ${f(top)} l${f(-h * 0.035)} ${f(h * 0.05)} Q${f(cx - h * 0.055)} ${f(top + h * 0.2)} ${f(cx)} ${f(top + h * 0.28)} Q${f(cx + h * 0.055)} ${f(top + h * 0.2)} ${f(cx + h * 0.035)} ${f(top + h * 0.05)} Z`
+    }
   }
-  return { wall, roof }
-}
-
-/** Kirche mit zwei Türmen (wie St. Michael in Qingdao): Schiff, zwei Türme mit spitzen roten Helmen, Rosette */
-function twinSpires(cx: number, y: number, w: number): { wall: string; roof: string; win: string } {
-  const h = w * 0.55
-  const tw = w * 0.2
-  const th = w * 1.15
-  const wall = rect(cx - w * 0.3, y - h, w * 0.6, h) + rect(cx - w * 0.5, y - th, tw, th) + rect(cx + w * 0.3, y - th, tw, th)
-  const roof =
-    `M${f(cx - w * 0.33)} ${f(y - h)} L${f(cx)} ${f(y - h - w * 0.3)} L${f(cx + w * 0.33)} ${f(y - h)} Z` +
-    `M${f(cx - w * 0.52)} ${f(y - th)} L${f(cx - w * 0.4)} ${f(y - th - w * 0.45)} L${f(cx - w * 0.28)} ${f(y - th)} Z` +
-    `M${f(cx + w * 0.28)} ${f(y - th)} L${f(cx + w * 0.4)} ${f(y - th - w * 0.45)} L${f(cx + w * 0.52)} ${f(y - th)} Z`
-  const win = circle(cx, y - h * 0.65, w * 0.08) + rect(cx - w * 0.44, y - th * 0.7, tw * 0.4, w * 0.1) + rect(cx + w * 0.36, y - th * 0.7, tw * 0.4, w * 0.1)
-  return { wall, roof, win }
-}
-
-/** Leuchtturm auf einer kleinen Insel: weißer Turm, rote Kappe, Licht */
-function lighthouse(cx: number, y: number, h: number): { island: string; tower: string; cap: string; light: string } {
-  const island = `M${f(cx - h * 1.3)} ${f(y)} Q${f(cx - h * 0.6)} ${f(y - h * 0.32)} ${f(cx)} ${f(y - h * 0.34)} Q${f(cx + h * 0.7)} ${f(y - h * 0.3)} ${f(cx + h * 1.4)} ${f(y)} Z`
-  const by = y - h * 0.32
-  const tower = `M${f(cx - h * 0.1)} ${f(by)} L${f(cx - h * 0.07)} ${f(by - h * 0.62)} H${f(cx + h * 0.07)} L${f(cx + h * 0.1)} ${f(by)} Z`
-  const cap = `M${f(cx - h * 0.1)} ${f(by - h * 0.62)} H${f(cx + h * 0.1)} L${f(cx)} ${f(by - h * 0.8)} Z` + rect(cx - h * 0.07, by - h * 0.3, h * 0.14, h * 0.07)
-  const light = circle(cx, by - h * 0.62 - h * 0.05, h * 0.035)
-  return { island, tower, cap, light }
+  return { posts, hang }
 }
 
 /** Langer Steg aufs Meer mit achteckigem Pavillon in zwei Stockwerken an der Spitze (Qingdaos Zhanqiao mit Huilan-Pavillon) */
@@ -1719,15 +1723,27 @@ function longPier(x0: number, x1: number, y: number, H: number): { deck: string;
   return { deck, posts, hall, roofs }
 }
 
-/** Segelboot: Rumpf, Mast, dreieckiges Segel (und Vorsegel) */
-function sailboat(x: number, y: number, s: number, dir = 1): { hull: string; sail: string; mast: string } {
-  const d = dir
-  const hull = `M${f(x - s * 0.5)} ${f(y - s * 0.12)} H${f(x + s * 0.5)} Q${f(x + d * s * 0.42)} ${f(y)} ${f(x + d * s * 0.3)} ${f(y)} H${f(x - d * s * 0.36)} Z`
-  const mast = `M${f(x)} ${f(y - s * 0.12)} V${f(y - s * 1.2)}`
+/** Dschunke der Fischer: Rumpf mit hohem Heck, Hauptsegel und Vorsegel mit Latten */
+function junk(x: number, y: number, s: number, dir = 1): { hull: string; sail: string; battens: string; mast: string } {
+  const P = (dx: number, dy: number) => `${f(x + dir * dx * s)} ${f(y + dy * s)}`
+  const hull =
+    `M${P(-0.6, -0.32)} L${P(-0.44, -0.14)} L${P(0.5, -0.14)} L${P(0.64, -0.26)}` +
+    ` Q${P(0.52, 0)} ${P(0.3, 0)} L${P(-0.36, 0)} Q${P(-0.5, -0.06)} ${P(-0.6, -0.32)} Z`
+  const mast = `M${P(0, -0.14)} L${P(0, -1.12)} M${P(0.4, -0.14)} L${P(0.4, -0.74)}`
   const sail =
-    `M${f(x - d * s * 0.03)} ${f(y - s * 1.15)} L${f(x - d * s * 0.03)} ${f(y - s * 0.2)} L${f(x - d * s * 0.45)} ${f(y - s * 0.22)} Z` +
-    `M${f(x + d * s * 0.03)} ${f(y - s * 1.05)} L${f(x + d * s * 0.4)} ${f(y - s * 0.22)} L${f(x + d * s * 0.03)} ${f(y - s * 0.22)} Z`
-  return { hull, sail, mast }
+    `M${P(0.08, -1.06)} L${P(-0.4, -0.94)} Q${P(-0.54, -0.58)} ${P(-0.44, -0.22)} L${P(0.1, -0.22)} Z` +
+    `M${P(0.5, -0.7)} L${P(0.22, -0.64)} Q${P(0.15, -0.42)} ${P(0.22, -0.2)} L${P(0.52, -0.2)} Z`
+  let battens = ''
+  for (let k = 1; k < 6; k++) {
+    const t = k / 6
+    const back = -0.4 - 0.08 * Math.sin(Math.PI * t) - 0.04 * t
+    battens += `M${P(0.09, -1.06 + t * 0.84)} L${P(back, -0.94 + t * 0.72)}`
+  }
+  for (let k = 1; k < 4; k++) {
+    const t = k / 4
+    battens += `M${P(0.51, -0.7 + t * 0.5)} L${P(0.22 - 0.05 * Math.sin(Math.PI * t), -0.64 + t * 0.44)}`
+  }
+  return { hull, sail, battens, mast }
 }
 
 /** Ausflugsboot: Rumpf, Deck mit Kajüte und Fenstern, Fähnchen */
@@ -4038,66 +4054,78 @@ function krankenhausgarten(c: Ctx) {
   add(out, 'accent', p.flowers)
 }
 
-/** HSK 3, Ans Meer: Qingdao im Juli, rote Dächer am grünen Hang, Kirche, langer Steg mit Pavillon, Leuchtturm, Strand */
+/**
+ * HSK 3, Mit dem Zug nach Qingdao: Qingdao im Juli, Fischerdörfer mit grauen Dächern am grünen Hang, die Felsgipfel des Laoshan mit
+ * Tempel, langer Steg mit Huilan-Pavillon, Dschunken mit Lattensegeln, Algenfelder in der Bucht, Strand mit Trockengestellen
+ */
 function kueste(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, W * 0.6 + r() * 100, 0.1)
   const y0 = H * 0.47
-  // Hügel der Stadt links, Landzunge rechts; dazwischen offenes Meer
+  // Hügel mit Dörfern links, die Felsgipfel des Laoshan rechts; dazwischen offenes Meer
   const hillsL: Peak[] = []
   for (let x = -H * 0.2; x < W * 0.4; x += H * (0.5 + r() * 0.3)) hillsL.push({ x, y: H * (0.2 + r() * 0.06), w: H * (0.6 + r() * 0.3) })
   hillsL.push({ x: W * 0.4, y: H * 0.32, w: H * 0.5 })
-  const hillsR: Peak[] = [
-    { x: W * 0.86, y: H * 0.3, w: H * 0.7 },
-    { x: W + H * 0.2, y: H * 0.24, w: H * 0.8 },
-  ]
-  const peaks = [...hillsL, ...hillsR]
+  const lao: Peak[] = []
+  for (let x = W * 0.78; x < W + H * 0.4; x += H * (0.16 + r() * 0.14))
+    lao.push({ x, y: H * (0.1 + r() * 0.16 + (x < W * 0.82 ? 0.1 : 0)), w: H * (0.22 + r() * 0.16) })
   add(out, 'water', `M-20 ${f(y0 - H * 0.04)} H${f(W + 20)} V${f(H + 2)} H-20 Z`)
-  add(out, 'far', skyline(peaks, y0, H, 'sanft'))
-  // Viertel mit roten Dächern am Hang, dazwischen Baumgruppen; die Kirche auf einem Hügel im linken Teil
-  let walls = ''
-  let roofsR = ''
-  let trees = ''
-  const church = hillsL.reduce((a, b) => (Math.abs(b.x - W * 0.12) < Math.abs(a.x - W * 0.12) && b.x > 90 ? b : a), hillsL[0])
-  const onSlope = (x: number) => {
-    const crest = crestAt(peaks, y0, x, 'sanft')
+  add(out, 'far', skyline(hillsL, y0, H, 'sanft') + skyline(lao, y0, H, 'steil'))
+  // Granit: Risse von den Gipfeln abwärts und runde Blöcke an den Hängen
+  let cracks = ''
+  for (const p of lao) {
+    const rise = y0 - p.y
+    cracks += `M${f(p.x - p.w * 0.04)} ${f(p.y + rise * 0.08)} q${f(-p.w * 0.06)} ${f(rise * 0.2)} ${f(-p.w * 0.16)} ${f(rise * 0.34)}`
+    cracks += `M${f(p.x + p.w * 0.05)} ${f(p.y + rise * 0.14)} q${f(p.w * 0.02)} ${f(rise * 0.16)} ${f(p.w * 0.12)} ${f(rise * 0.26)}`
+  }
+  add(out, 'farline', cracks)
+  // Dörfer am Hang: Häuser von hinten nach vorn, dazwischen Baumgruppen
+  const onSlope = (peaks: Peak[], style: PeakStyle, x: number) => {
+    const crest = crestAt(peaks, y0, x, style)
     return crest < y0 - H * 0.04 ? crest + (y0 - crest) * (0.15 + r() * 0.65) : null
   }
-  for (const pk of peaks) {
-    // je Hügel ein, zwei Viertel
+  const houses: { x: number; y: number; w: number; k: number }[] = []
+  for (const pk of hillsL) {
     const n = 1 + Math.floor(r() * 2)
     for (let q = 0; q < n; q++) {
       const cx = pk.x + (r() - 0.5) * pk.w * 0.9
-      if (Math.abs(cx - church.x) < H * 0.12) continue
-      const m = 5 + Math.floor(r() * 5)
+      const m = 3 + Math.floor(r() * 4)
       for (let i = 0; i < m; i++) {
         const x = cx + (r() - 0.5) * H * 0.4
         if (x < -10 || x > W + 10) continue
-        const y = onSlope(x)
+        const y = onSlope(hillsL, 'sanft', x)
         if (y === null) continue
-        const w = H * (0.03 + r() * 0.02)
-        const h2 = redRoofHouse(x, y, w, w * 0.7, r())
-        walls += h2.wall
-        roofsR += h2.roof
+        houses.push({ x, y, w: H * (0.03 + r() * 0.02), k: r() })
       }
     }
   }
-  for (let x = -10 + r() * 30; x < W + 10; x += H * (0.06 + r() * 0.1)) {
-    const y = onSlope(x)
+  let trees = ''
+  for (let x = -10 + r() * 30; x < W * 0.5; x += H * (0.06 + r() * 0.1)) {
+    const y = onSlope(hillsL, 'sanft', x)
     if (y === null) continue
     for (let k = 0; k < 3; k++) trees += circle(x + (k - 1) * H * 0.012, y - H * (0.01 + (k % 2) * 0.008), H * (0.009 + r() * 0.006))
   }
-  const ch = twinSpires(church.x, crestAt(peaks, y0, church.x, 'sanft') + H * 0.03, H * 0.08)
   add(out, 'arch', trees)
-  add(out, 'wall', walls + ch.wall)
-  add(out, 'accent', roofsR + ch.roof)
-  add(out, 'farline', ch.win)
-  // Leuchtturm auf einer Insel draußen
-  const lh = lighthouse(between(c, W * 0.66), y0, H * 0.14)
-  add(out, 'far', lh.island)
-  add(out, 'wall', lh.tower)
-  add(out, 'accent', lh.cap)
-  add(out, 'glow', lh.light)
+  let blocks = ''
+  for (let x = W * 0.76; x < W + 10; x += H * (0.04 + r() * 0.07)) {
+    const y = onSlope(lao, 'steil', x)
+    if (y === null) continue
+    const b = H * (0.01 + r() * 0.012)
+    blocks += `M${f(x - b)} ${f(y)} Q${f(x - b)} ${f(y - b * 1.1)} ${f(x)} ${f(y - b * 1.1)} Q${f(x + b * 1.2)} ${f(y - b)} ${f(x + b)} ${f(y)} Z`
+  }
+  add(out, 'arch-far', blocks)
+  houses.sort((a, b) => a.y - b.y)
+  for (const h of houses) {
+    const fh = fishingHouse(h.x, h.y, h.w, h.w * 0.62, h.k)
+    add(out, 'wall', fh.wall)
+    add(out, 'roof', fh.tiles)
+    add(out, 'arch-far', fh.win)
+  }
+  // Tempel am Fuß der Felsen, nahe am Wasser
+  const tx = between(c, W * 0.8)
+  const tp = shoreTemple(tx, y0 - H * 0.025, H * 0.075)
+  add(out, 'accent', tp.red)
+  add(out, 'roof', tp.tiles)
   // Steg vom Fuß der Stadt hinaus mit Pavillon
   // der Pavillon an der Spitze steht zwischen zwei Stationen, nie hinter einer
   const px0 = W * 0.36
@@ -4106,19 +4134,40 @@ function kueste(c: Ctx) {
   add(out, 'arch', pier.deck + pier.hall)
   add(out, 'ink', pier.posts)
   add(out, 'glow', pier.roofs)
-  // Segelboote nahe am Horizont, ein Ausflugsboot beim Steg
+  // Algenfelder: Reihen von Schwimmern an Leinen, nur wo keine Station davor steht
+  let lines = ''
+  let floats = ''
+  for (let x = W * 0.5 + r() * 60; x < W * 0.76; x += 240 + r() * 180) {
+    const len = H * (0.3 + r() * 0.15)
+    for (let row = 0; row < 3; row++) {
+      const yy = y0 + H * (0.006 + row * 0.012)
+      const x0 = x + row * H * 0.05
+      lines += `M${f(x0)} ${f(yy)} H${f(x0 + len)}`
+      for (let fx = x0; fx <= x0 + len; fx += H * 0.03) floats += circle(fx, yy, 1.3)
+    }
+  }
+  add(out, 'farline', lines)
+  add(out, 'arch', floats)
+  // Dschunken mit roten Lattensegeln am Horizont, eine größere nah vor dem Dorf; dazu das Ausflugsboot beim Steg
   let hulls = ''
   let sails = ''
+  let battens = ''
   let masts = ''
-  for (let x = W * 0.5 + r() * 60; x < W * 0.82; x += 90 + r() * 120) {
-    const s = sailboat(x, y0 - H * 0.005 + r() * H * 0.02, H * (0.05 + r() * 0.03), r() < 0.5 ? 1 : -1)
-    hulls += s.hull
-    sails += s.sail
-    masts += s.mast
+  const ships = [] as { x: number; y: number; s: number; d: number }[]
+  for (let x = W * 0.5 + r() * 60; x < W * 0.74; x += 110 + r() * 140)
+    ships.push({ x, y: y0 - H * 0.004 + r() * H * 0.02, s: H * (0.045 + r() * 0.03), d: r() < 0.5 ? 1 : -1 })
+  ships.push({ x: between(c, W * 0.2), y: y0 + H * 0.07, s: H * 0.12, d: 1 })
+  for (const sh of ships) {
+    const j = junk(sh.x, sh.y, sh.s, sh.d)
+    hulls += j.hull
+    sails += j.sail
+    battens += j.battens
+    masts += j.mast
   }
   add(out, 'arch', hulls)
   add(out, 'ink', masts)
-  add(out, 'wall', sails)
+  add(out, 'accent', sails)
+  add(out, 'farline', battens)
   const tb = tourBoat(px1 + H * 0.25, y0 + H * 0.05, H * 0.16)
   add(out, 'arch', tb.hull)
   add(out, 'wall', tb.cabin)
@@ -4132,20 +4181,24 @@ function kueste(c: Ctx) {
   let waves = ''
   for (let x = r() * 40; x < W; x += 60 + r() * 70) waves += `M${f(x)} ${f(H * 0.86)} q${f(8)} -3 ${f(16)} 0 t${f(16)} 0`
   add(out, 'ripple', waves)
-  // Strand: Sand, Schirme, Leute, Kinder mit Schwimmring
+  // Strand: Sand, Schirme, Leute, Trockengestelle mit Fisch und Tintenfisch
   add(out, 'ground', `M-20 ${f(H * 0.905)} Q${f(W * 0.25)} ${f(H * 0.89)} ${f(W * 0.5)} ${f(H * 0.905)} T${f(W + 20)} ${f(H * 0.9)} V${f(H + 2)} H-20 Z`)
   lowSpots(c, 180 + r() * 60, 180, 34).forEach((x, i) => {
-    const k = i % 4
-    if (k === 0 || k === 2) {
+    const k = i % 5
+    if (k === 0 || k === 3) {
       const u = beachUmbrella(x - H * 0.02, H * 0.98, H * 0.16, i % 2 ? 1 : -1)
       add(out, 'ink', u.pole)
       add(out, 'accent', u.red)
       add(out, 'wall', u.white)
-      if (k === 2) person(c, x + H * 0.06, H * 0.09, -1, 'sitz', H * 0.975)
+      if (k === 3) person(c, x + H * 0.06, H * 0.09, -1, 'sitz', H * 0.975)
     } else if (k === 1) {
       // Haoran fotografiert
       const hand = person(c, x, H * 0.11, 1, 'schau')
       add(out, 'inkfill', rect(hand.x - H * 0.01, hand.y - H * 0.008, H * 0.03, H * 0.022))
+    } else if (k === 2) {
+      const d = dryingRack(x - H * 0.08, H * 0.975, H * 0.16, H * 0.12)
+      add(out, 'ink', d.posts)
+      add(out, 'inkfill', d.hang)
     } else {
       person(c, x - H * 0.03, H * 0.08, 1, 'steh')
       add(out, 'accent', `M${f(x - H * 0.06)} ${f(H * 0.975 - H * 0.04)} a${f(H * 0.032)} ${f(H * 0.012)} 0 1 0 ${f(H * 0.064)} 0 a${f(H * 0.032)} ${f(H * 0.012)} 0 1 0 ${f(-H * 0.064)} 0 Z`)
@@ -4244,7 +4297,7 @@ function hochzeit(c: Ctx) {
   add(out, 'wall', m1.belly)
 }
 
-/** HSK 3, Mittherbstfest: Vollmond mit Jadehase über dem See, Spiegelung, Duftblüten und Taihu-Steine, Familie am Tisch */
+/** HSK 3, Zu Gast am Mittherbstfest: Vollmond mit Jadehase über dem See, Spiegelung, Duftblüten und Taihu-Steine, Familie am Tisch */
 function mondfest(c: Ctx) {
   const { W, H, r, out } = c
   const mx = between(c, W * 0.3)
@@ -4333,7 +4386,7 @@ function mondfest(c: Ctx) {
   add(out, 'glow', t2.flowers)
 }
 
-/** HSK 3, Neue Wege: Hauptstraße im Mai, Bank mit Säulen, Wegweiser über der Straße, junge Bäume, Kreuzung mit Ampel, Radfahrer */
+/** HSK 3, Mit dem Rad durch die Stadt: Hauptstraße im Mai, Bank mit Säulen, Wegweiser über der Straße, junge Bäume, Kreuzung mit Ampel, Radfahrer */
 function neueWege(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, W * 0.25 + r() * 120, 0.1)
@@ -4430,7 +4483,7 @@ function neueWege(c: Ctx) {
   }
 }
 
-/** HSK 3, Sommer: Hitze im Juli, Haufenwolken, Sonnenschirmbäume, Markthalle, Melonenwagen, Xiangqi im Schatten, Wasserspiel */
+/** HSK 3, Einkaufen bei 35 Grad: Hitze im Juli, Haufenwolken, Sonnenschirmbäume, Markthalle, Melonenwagen, Xiangqi im Schatten, Wasserspiel */
 function sommer(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, W * 0.7 + r() * 100, 0.1)
@@ -4514,7 +4567,7 @@ function sommer(c: Ctx) {
   add(out, 'inkfill', t.crown)
 }
 
-/** HSK 3, Ein Jahr in Peking: Semesterbeginn im September, Hauptgebäude mit Turm, Zedern, Begrüßungszelte, Inschriftstein, Militärtraining */
+/** HSK 3, Das neue Semester: Semesterbeginn im September, Hauptgebäude mit Turm, Zedern, Begrüßungszelte, Inschriftstein, Militärtraining */
 function schuljahr(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, W * 0.55 + r() * 120, 0.1)
@@ -4710,7 +4763,7 @@ function sportfest(c: Ctx) {
   }
 }
 
-/** HSK 3, Herbst: November auf dem Land, rote und gelbe Blätter an den Bergen, Fluss mit Steinbrücke, Weiden mit Kühen, Schafen, Pferd */
+/** HSK 3, Herbstfotos für Hamburg: November auf dem Land, rote und gelbe Blätter an den Bergen, Fluss mit Steinbrücke, Weiden mit Kühen, Schafen, Pferd */
 function herbstberge(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, W * 0.35 + r() * 120, 0.08)
@@ -4799,7 +4852,7 @@ function herbstberge(c: Ctx) {
   add(out, 'glow', g2.crown)
 }
 
-/** HSK 3, Ende des Jahres: Dezemberabend, Aula mit Neujahrsabend auf der Bühne, kahle Bäume mit Elsternnestern, Süßkartoffelofen, Tanghulu */
+/** HSK 3, Der Neujahrsabend: Dezemberabend, Aula mit Neujahrsabend auf der Bühne, kahle Bäume mit Elsternnestern, Süßkartoffelofen, Tanghulu */
 function jahresende(c: Ctx) {
   const { W, H, r, out } = c
   // Der Himmel wird über die Rolle hin zum Abend, das Licht in den Fenstern ist warm
@@ -5146,14 +5199,18 @@ export function miniLandscape(unit: number, W: number, H: number, level = 1): In
     }
     case 'kueste': {
       add(out, 'far', `M-2 ${f(H * 0.66)} Q14 ${f(H * 0.3)} 34 ${f(H * 0.5)} Q40 ${f(H * 0.58)} 46 ${f(H * 0.66)} Z`)
+      add(out, 'far', `M86 ${f(H * 0.66)} L92 ${f(H * 0.38)} L96 ${f(H * 0.46)} L102 ${f(H * 0.18)} L107 ${f(H * 0.4)} L114 ${f(H * 0.3)} V${f(H * 0.66)} Z`)
       ground(0.66, true)
-      add(out, 'wall', rect(6, H * 0.5, 5, 4) + rect(16, H * 0.44, 5, 4) + rect(26, H * 0.52, 5, 4))
-      add(out, 'accent', `M5 ${f(H * 0.5)} L8.5 ${f(H * 0.42)} L12 ${f(H * 0.5)} Z M15 ${f(H * 0.44)} L18.5 ${f(H * 0.36)} L22 ${f(H * 0.44)} Z M25 ${f(H * 0.52)} L28.5 ${f(H * 0.44)} L32 ${f(H * 0.52)} Z`)
-      add(out, 'arch', rect(40, H * 0.64, 30, 1.8))
-      add(out, 'glow', roof(70, H * 0.62, 12, 4) + roof(70, H * 0.52, 8, 4))
-      add(out, 'roof', rect(66, H * 0.56, 8, 2.6))
-      add(out, 'wall', `M86 ${f(H * 0.66)} V${f(H * 0.36)} L94 ${f(H * 0.62)} Z`)
-      add(out, 'ink', `M86 ${f(H * 0.66)} V${f(H * 0.34)}`)
+      add(out, 'wall', rect(6, H * 0.5, 5, 3.4) + rect(16, H * 0.44, 5, 3.4) + rect(26, H * 0.52, 5, 3.4))
+      add(out, 'roof', roof(8.5, H * 0.5 + 0.3, 7, 2.6) + roof(18.5, H * 0.44 + 0.3, 7, 2.6) + roof(28.5, H * 0.52 + 0.3, 7, 2.6))
+      add(out, 'arch', rect(40, H * 0.64, 24, 1.8))
+      add(out, 'glow', roof(64, H * 0.62, 12, 4) + roof(64, H * 0.52, 8, 4))
+      add(out, 'roof', rect(60, H * 0.56, 8, 2.6))
+      const j = junk(78, H * 0.68, 13, -1)
+      add(out, 'arch', j.hull)
+      add(out, 'ink', j.mast)
+      add(out, 'accent', j.sail)
+      add(out, 'farline', j.battens)
       break
     }
     case 'hochzeit': {
