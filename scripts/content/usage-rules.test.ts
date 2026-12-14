@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Word } from '../../src/lib/types'
 import { zhReader } from '../../src/lib/zh-text'
-import { checkWordUsage } from './usage-rules'
+import { checkUsageAcrossLevels, checkWordUsage } from './usage-rules'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -159,5 +159,43 @@ describe('checkWordUsage', () => {
     const q = { text: 'Lage', answer: '对不起|dui4 bu5 qi3', wrong: ['不好意思|bu4 hao3 yi4 si5'] }
     ;(d.groups as Record<string, unknown>[])[0].quiz = [q, q, q, { ...q, text: 'Vierte Lage' }]
     expect(checkWordUsage(FILE, d, ctx).problems).toEqual([`${FILE}: Gruppe entschuldigung Frage 4: kommt in keinem Einschub dran (je Einschub höchstens drei, die mit dem neuen Wort zuerst)`])
+  })
+})
+
+describe('checkUsageAcrossLevels', () => {
+  const H1 = 'content/hsk1/word-usage.json'
+  const H2 = 'content/hsk2/word-usage.json'
+  const group = (id: string) => ({ id, de: 'x', lines: [] })
+
+  it('lässt verschiedene IDs, Zeilen und gleiche Übersetzungen durch', () => {
+    const { problems } = checkUsageAcrossLevels([
+      { file: H1, data: { groups: [group('entschuldigung')], usage: { '谢谢|xie4 xie5': 'a' }, examples: { '谢谢你。': 'Danke dir.' } } },
+      { file: H2, data: { groups: [group('helfen')], usage: { '帮助|bang1 zhu4': 'b' }, examples: { '谢谢你。': 'Danke dir.' } } },
+    ])
+    expect(problems).toEqual([])
+  })
+
+  it('meldet eine Gruppen-ID in zwei Stufen', () => {
+    const { problems } = checkUsageAcrossLevels([
+      { file: H1, data: { groups: [group('oft')] } },
+      { file: H2, data: { groups: [group('oft')] } },
+    ])
+    expect(problems).toEqual([`${H2}: Gruppe oft steht schon in ${H1}`])
+  })
+
+  it('meldet eine Gebrauchszeile in zwei Stufen', () => {
+    const { problems } = checkUsageAcrossLevels([
+      { file: H1, data: { usage: { '好|hao3': 'a' } } },
+      { file: H2, data: { usage: { '好|hao3': 'b' } } },
+    ])
+    expect(problems).toEqual([`${H2}: Gebrauchszeile für 好|hao3 steht schon in ${H1}`])
+  })
+
+  it('meldet einen Beispielsatz mit anderer Übersetzung', () => {
+    const { problems } = checkUsageAcrossLevels([
+      { file: H1, data: { examples: { '我很好。': 'Mir geht es gut.' } } },
+      { file: H2, data: { examples: { '我很好。': 'Ich bin gut.' } } },
+    ])
+    expect(problems).toEqual([`${H2}: Beispielsatz 我很好。 ist in ${H1} anders übersetzt („Mir geht es gut.“)`])
   })
 })
