@@ -3092,6 +3092,16 @@
           }
         },
         {
+          "id": "h3-st13",
+          "title": "Sitzung im Stehen",
+          "goal": "Du liest eine Nachricht des Chefs im Gruppenchat und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
           "id": "h3-cv03",
           "title": "Besuch im Büro",
           "goal": "Du spielst Lena und bringst Haoran sein Handy ins Büro.",
@@ -5154,6 +5164,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-st14",
+          "title": "Samstag ohne Strom",
+          "goal": "Du liest einen Zettel der Wohnanlage und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
           }
         },
         {
@@ -11814,6 +11834,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-st15",
+          "title": "Höchstens fünf Minuten",
+          "goal": "Du liest einen Zettel zum Neujahrsabend und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-14"
