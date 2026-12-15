@@ -103,4 +103,9 @@ export interface Session {
   charIndex: number
   /** missed: Abfragen, die beim ersten Versuch danebengingen (für die Runde eines Zeichen-Knotens im Lernpfad) */
   stats: { good: number; again: number; learned: number; missed?: number }
+  /**
+   * als Portion geplant (PORTION in order.ts). Fehlt bei Runden von vor dem 15.12.2026, die alles Fällige auf einmal
+   * brachten: Die setzt resumableSession nicht fort, die nächste Runde plant neu (bewertet ist alles schon).
+   */
+  portion?: true
 }

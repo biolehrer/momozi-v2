@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, lessonDeckKeys, practiceDeckIds, readSettings, sessionMatches } from './settings.ts'
+import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, lessonDeckKeys, practiceDeckIds, readSettings, sameRound, sessionMatches } from './settings.ts'
 
 describe('readSettings', () => {
   it('nimmt ohne Gespeichertes die Vorgaben: nur die Lektionen, kein Deck eingeschaltet', () => {
@@ -104,5 +104,19 @@ describe('lessonDeckKeys', () => {
     ])
     expect(lessonDeckKeys(path, new Set(['l1', 'l2', 'test1']), names)).toHaveLength(7)
     expect(lessonDeckKeys(path, new Set(), names)).toEqual([])
+  })
+})
+
+describe('sameRound', () => {
+  it('setzt die Runde desselben Decks fort, nicht die eines anderen', () => {
+    expect(sameRound({ deckId: 'hsk1' }, 'hsk1', 'lessons')).toBe(true)
+    expect(sameRound({ deckId: 'hsk1' }, 'hsk2', 'lessons')).toBe(false)
+    expect(sameRound({ source: 'lessons' }, 'hsk1', 'lessons')).toBe(false)
+  })
+
+  it('ohne Deck: die Runde der gewählten Quelle', () => {
+    expect(sameRound({ source: 'lessons' }, undefined, 'lessons')).toBe(true)
+    expect(sameRound({ source: 'own' }, undefined, 'lessons')).toBe(false)
+    expect(sameRound({ deckId: 'hsk1' }, undefined, 'lessons')).toBe(false)
   })
 })

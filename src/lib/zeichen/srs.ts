@@ -10,6 +10,7 @@ import { wordKey, type Word } from '../types'
 import { flaggedWords, isHidden } from './marks.svelte'
 import { cardId, dayString, overviewOf, planPathRound, planSession, typesFor, type Overview } from './plan'
 import { rated } from './comeback'
+import { PORTION } from './order'
 import { scheduler, type Grade4 } from './scheduler'
 import { writeWeight, type SketchGroup } from './sketch'
 import { current, FLAGGED, hskSets, lessonWords, LESSONS, practiceDecks, wordsOfDecks, zeichen } from './state.svelte'
@@ -58,17 +59,21 @@ export async function overview(deckId?: string): Promise<Overview> {
   })
 }
 
-/** Neue Übungsrunde: fällige Karten und neue Wörter, angeordnet von orderSession (order.ts) */
+/**
+ * Neue Übungsrunde: fällige Karten und neue Wörter, angeordnet von orderSession (order.ts), höchstens eine Portion
+ * (PORTION). Nach der Portion plant die Runde mit dieser Funktion die nächste aus dem, was dann noch dran ist.
+ */
 export async function buildSession(deckId?: string): Promise<Session> {
   const [words, cards, intro] = await Promise.all([practiceWords(deckId), cardMap(), introducedToday()])
   const items = planSession(words, cards, {
     enabled: zeichen.settings.types,
     newLimit: deckId ? Infinity : zeichen.settings.newPerDay - intro,
     everything: deckId === FLAGGED,
+    size: PORTION,
     now: Date.now(),
   })
   const source = deckId ? undefined : zeichen.settings.source
-  return { date: dayString(), deckId, source, items, index: 0, charIndex: 0, stats: { good: 0, again: 0, learned: 0 } }
+  return { date: dayString(), deckId, source, items, index: 0, charIndex: 0, stats: { good: 0, again: 0, learned: 0 }, portion: true }
 }
 
 /**
@@ -88,10 +93,10 @@ export async function clearSession() {
   await (await db()).delete('meta', SESSION_META)
 }
 
-/** Offene Runde von heute mit verbleibenden Aufgaben? */
+/** Offene Runde von heute mit verbleibenden Aufgaben? Lange Runden aus der Zeit vor den Portionen nicht (Session.portion) */
 export async function resumableSession(): Promise<Session | undefined> {
   const s = await getMeta<Session>(SESSION_META)
-  if (s && s.date === dayString() && s.index < s.items.length) return s
+  if (s && s.date === dayString() && s.index < s.items.length && (s.portion || s.items.length - s.index <= PORTION)) return s
   return undefined
 }
 

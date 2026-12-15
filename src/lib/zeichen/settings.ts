@@ -55,6 +55,15 @@ export function sessionMatches(session: { deckId?: string; source?: PracticeSour
   return !!session.deckId || !session.source || session.source === source
 }
 
+/**
+ * Setzt „Üben“ eine offene Runde fort, statt neu zu planen? Ja, wenn sie dasselbe übt: dasselbe Deck, oder ohne Deck
+ * die gewählte Quelle. So geht nach dem Neuladen der Seite (etwa wenn das Handy die App im Hintergrund beendet hat)
+ * nichts von der Runde verloren.
+ */
+export function sameRound(session: { deckId?: string; source?: PracticeSource }, deckId: string | undefined, source: PracticeSource): boolean {
+  return deckId ? session.deckId === deckId : !session.deckId && sessionMatches(session, source)
+}
+
 /** was lessonDeckKeys von einer Lektion des Pfads braucht (Listen wie in content/hskN/lessons.json) */
 export interface DeckLesson {
   id: string
