@@ -244,17 +244,56 @@ export interface DueCard {
   at: number
 }
 
+/** Wörter für eine Portion von höchstens `size` Karten, in der Reihenfolge, in der orderSession sie mischt */
+function portionOf(
+  groups: DueCard[][],
+  fresh: { word: Word; types: QuizType[] }[],
+  size: number,
+): [DueCard[][], { word: Word; types: QuizType[] }[]] {
+  type Block = { due: DueCard[] } | { fresh: { word: Word; types: QuizType[] } }
+  const blocks: Block[] = []
+  let r = 0
+  fresh.forEach((f, n) => {
+    const upto = Math.round(((n + 1) * groups.length) / (fresh.length + 1))
+    while (r < upto) blocks.push({ due: groups[r++] })
+    blocks.push({ fresh: f })
+  })
+  while (r < groups.length) blocks.push({ due: groups[r++] })
+  const takeDue: DueCard[][] = []
+  const takeFresh: { word: Word; types: QuizType[] }[] = []
+  let count = 0
+  for (const b of blocks) {
+    const n = 'due' in b ? b.due.length : 1 + b.fresh.types.length
+    if (count > 0 && count + n > size) break
+    count += n
+    if ('due' in b) takeDue.push(b.due)
+    else takeFresh.push(b.fresh)
+  }
+  return [takeDue, takeFresh]
+}
+
+/**
+ * So viele Karten hat eine Runde unter „Zeichen üben“ höchstens (ohne die Kopien nach „Nochmal“): Wer viel fällig
+ * hat, übt in Portionen und kann nach jeder aufhören. Die nächste Portion plant die Runde neu aus dem, was dann noch
+ * fällig ist; jede Bewertung ist da schon gespeichert.
+ */
+export const PORTION = 20
+
 /**
  * Sitzung anordnen:
  * - Wiederholungen: Wörter nach ihrer am längsten fälligen Karte, die Karten reihum (erst von jedem Wort eine,
  *   dann die nächste); von einem Wort Schreiben zuerst, dann Bedeutung, Töne, Pinyin (QUIZ_PRIORITY)
  * - neue Wörter (Kennenlern-Karte, dann die Abfragen in zufälliger Folge) gleichmäßig dazwischen
  * - zuletzt mit interleave() auf Abstand gebracht
+ * `size`: höchstens so viele Karten (PORTION). Ein Wort kommt dann ganz oder gar nicht in die Runde, mit allen seinen
+ * fälligen Karten oder als neues Wort samt Abfrage; dran sind die am längsten fälligen Wörter, neue gleichmäßig
+ * dazwischen wie in der ganzen Runde. Ein einzelnes Wort mit mehr Karten kommt trotzdem, sonst bliebe die Runde leer.
  */
 export function orderSession(
   due: DueCard[],
   fresh: { word: Word; types: QuizType[] }[],
   rand: () => number = Math.random,
+  size = Infinity,
 ): SessionItem[] {
   const byWord = new Map<string, DueCard[]>()
   for (const d of due) {
@@ -264,7 +303,10 @@ export function orderSession(
   // je Wort Schreiben zuerst (QUIZ_PRIORITY): Was danach kommt, zeigt das Zeichen schon, das Schreiben bliebe nicht ehrlich
   const rank = (d: DueCard) => (d.item.kind === 'quiz' ? QUIZ_PRIORITY.indexOf(d.item.type) : -1)
   const first = (g: DueCard[]) => Math.min(...g.map((d) => d.at))
-  const groups = [...byWord.values()].map((g) => g.sort((a, b) => rank(a) - rank(b) || a.at - b.at)).sort((a, b) => first(a) - first(b))
+  let groups = [...byWord.values()].map((g) => g.sort((a, b) => rank(a) - rank(b) || a.at - b.at)).sort((a, b) => first(a) - first(b))
+  if (size < groups.reduce((n, g) => n + g.length, 0) + fresh.reduce((n, f) => n + 1 + f.types.length, 0)) {
+    ;[groups, fresh] = portionOf(groups, fresh, size)
+  }
   const reviews: SessionItem[] = []
   for (let round = 0; groups.some((g) => g.length > round); round++) {
     for (const g of groups) if (round < g.length) reviews.push(g[round].item)

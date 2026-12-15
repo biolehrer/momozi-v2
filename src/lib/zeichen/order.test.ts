@@ -9,6 +9,7 @@ import {
   orderPathRound,
   orderSession,
   pathGroups,
+  PORTION,
   requeue,
   requeueNear,
   schedules,
@@ -97,6 +98,38 @@ describe('orderSession', () => {
     expect(pos('五')).toBeLessThan(pos('一'))
     const learn = out.findIndex((x) => x.kind === 'learn')
     for (const [i, x] of out.entries()) if (x.word.s === '新' && x.kind === 'quiz') expect(i).toBeGreaterThan(learn)
+  })
+
+  // 60 Wörter mit je zwei fälligen Karten (Schreiben, Bedeutung), das älteste zuerst, dazu 6 neue
+  const many = Array.from({ length: 60 }, (_, i) => w(String.fromCodePoint(0x4e00 + i)))
+  const manyDue: DueCard[] = many.flatMap((x, i) => [
+    { item: quiz(x, 'write'), at: i },
+    { item: quiz(x, 'meaning'), at: i },
+  ])
+  const manyFresh = Array.from({ length: 6 }, (_, i) => ({ word: w(String.fromCodePoint(0x5000 + i)), types: ['write'] as QuizType[] }))
+
+  it('bringt mit size eine Portion: die am längsten fälligen Wörter ganz, neue dazwischen', () => {
+    const out = orderSession(manyDue, manyFresh, makeRng(2), PORTION)
+    expect(out.length).toBeLessThanOrEqual(PORTION)
+    expect(out.length).toBeGreaterThanOrEqual(PORTION - 2)
+    const words = new Set(out.map((x) => x.word.s))
+    // jedes Wort mit allen seinen Karten
+    for (const s of words) {
+      const n = out.filter((x) => x.word.s === s).length
+      expect(n).toBe(2)
+    }
+    const old = many.filter((x) => words.has(x.s)).map((x) => many.indexOf(x))
+    expect(Math.max(...old)).toBeLessThan(old.length)
+    // anteilig ein neues Wort, mit Kennenlernen und Abfrage
+    expect(out.filter((x) => x.kind === 'learn')).toHaveLength(1)
+    expect(minGap(out)).toBeGreaterThanOrEqual(MIN_GAP)
+  })
+
+  it('nimmt mit size alles, wenn es hineinpasst, und ein zu großes einzelnes Wort trotzdem', () => {
+    const small = manyDue.slice(0, 6)
+    expect(orderSession(small, [], makeRng(1), PORTION)).toHaveLength(6)
+    const big: DueCard[] = TYPES.map((t) => ({ item: quiz(many[0], t), at: 0 }))
+    expect(orderSession(big, [], makeRng(1), 3)).toHaveLength(4)
   })
 })
 

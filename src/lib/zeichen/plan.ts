@@ -94,6 +94,11 @@ export interface PlanOptions {
   newLimit: number
   /** alle Karten üben, auch nicht fällige (Deck „Markiert“) */
   everything?: boolean
+  /**
+   * höchstens so viele Karten in der Runde (PORTION in order.ts); nicht mit `everything`, das plant jedes Mal dieselben
+   * Wörter und käme mit Portionen nie zum Ende
+   */
+  size?: number
   now: number
 }
 
@@ -292,7 +297,7 @@ export function overviewOf(words: readonly Word[], cards: ReadonlyMap<string, Ca
  * Karten einer Übungsrunde: fällige zuerst nach Fälligkeit, neue Wörter gemischt dazwischen (orderSession). Ein neues
  * Wort kommt mit seiner Kennenlern-Karte und danach einer Abfrage, der ersten eingeschalteten nach Vorrang (Schreiben,
  * sonst Bedeutung, Töne, Pinyin); die übrigen Abfragearten kommen ab dem nächsten Tag, je Tag eine (pickForWord). Das
- * Deck „Markiert“ (everything) übt alles auf einmal.
+ * Deck „Markiert“ (everything) übt alles auf einmal. Mit `size` nur die erste Portion (orderSession).
  */
 export function planSession(
   words: readonly Word[],
@@ -310,6 +315,7 @@ export function planSession(
       return { word, types: o.everything || !first ? types : [first] }
     }),
     rand,
+    o.everything ? Infinity : (o.size ?? Infinity),
   )
 }
 

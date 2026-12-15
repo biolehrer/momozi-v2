@@ -2,7 +2,10 @@
   // Übungsrunde unter „Zeichen üben“ (#/zeichen/ueben, Vollbild), aus Momozì: neue Wörter kennenlernen und fällige
   // Karten abfragen (Schreiben, Pinyin, Töne, Bedeutung), bewertet mit Nochmal, Schwer, Gut oder Leicht (FSRS ohne
   // Lernschritte in Minuten, lib/zeichen/scheduler.ts; was heute dran ist: lib/zeichen/plan.ts). ?deck=… übt ein
-  // einzelnes Deck, ?fortsetzen=1 setzt die offene Runde von heute fort. „Nochmal“ hängt die Karte mit Abstand wieder
+  // einzelnes Deck, ?fortsetzen=1 setzt die offene Runde von heute fort. Eine Runde hat höchstens eine Portion von 20
+  // Karten (PORTION in lib/zeichen/order.ts); danach plant „Nächste Runde“ neu aus dem, was noch fällig ist. Jede
+  // Bewertung ist sofort gespeichert und die offene Runde nach jedem Schritt auch: Wer aufhört oder die Seite neu lädt,
+  // macht bei derselben Karte weiter, auch ohne ?fortsetzen, solange es dasselbe Deck ist. „Nochmal“ hängt die Karte mit Abstand wieder
   // an, „Rückgängig“ nimmt den letzten Schritt ganz zurück. Unter den Bewertungstasten steht, wann die Karte danach
   // wiederkommt (lib/zeichen/comeback.ts). Zählt für die Tagesserie, gibt aber keine XP: die gehören zum Lernpfad.
   // Dieselbe Seite spielt auch einen Zeichen-Knoten im Lernpfad (#/zeichen/pfad?id=…, lib/content.ts zeichenNodes): ein
@@ -63,6 +66,7 @@
     wordProgress,
     type RatingUndo,
   } from '../../lib/zeichen/srs'
+  import { sameRound } from '../../lib/zeichen/settings'
   import { deckName, FLAGGED, isReviewedWord, zeichen } from '../../lib/zeichen/state.svelte'
   import { preloadStrokes } from '../../lib/zeichen/strokes'
   import type { Session, SessionItem } from '../../lib/zeichen/types'
@@ -104,10 +108,10 @@
   let canUndo = $state(false)
 
   /** heute schon geübt, bevor die Runde begann? Sonst flammt die Serie am Ende auf */
-  const todayBefore = streak.today
+  let todayBefore = $state(streak.today)
 
   /** Abschluss: ehrlich unterscheiden, ob für heute alles erledigt ist oder noch etwas ansteht */
-  type Finale = { title: string; sub: string }
+  type Finale = { title: string; sub: string; more?: boolean }
   let finale = $state<Finale | null>(null)
   let finishing = false
 
@@ -124,8 +128,10 @@
       if (nodeWords.length) session = await buildPathSession(nodeWords)
       return
     }
-    let s = route.query.get('fortsetzen') ? await resumableSession() : undefined
-    s ??= await buildSession(route.query.get('deck') ?? undefined)
+    const deckId = route.query.get('deck') ?? undefined
+    const open = await resumableSession()
+    let s = open && (route.query.get('fortsetzen') || sameRound(open, deckId, zeichen.settings.source)) ? open : undefined
+    s ??= await buildSession(deckId)
     session = s
     if (s.items.length) await persist()
   })
@@ -207,7 +213,24 @@
         : { title: 'Alles für heute erledigt!', sub: '明天见, bis morgen!' }
     else {
       const rest = [ov!.due ? `${ov!.due} fällig` : '', ov!.newToday ? `${ov!.newToday} neu` : ''].filter(Boolean).join(' · ')
-      finale = { title: 'Runde geschafft!', sub: `${deckId ? `In „${name}“ heute noch` : 'Für heute noch'}: ${rest}` }
+      finale = { title: 'Runde geschafft!', sub: `${deckId ? `In „${name}“ heute noch` : 'Für heute noch'}: ${rest}`, more: true }
+    }
+  }
+
+  /** Nächste Portion: neu geplant aus dem, was jetzt noch dran ist; Rückgängig gilt nur innerhalb einer Runde */
+  async function nextRound() {
+    if (busy || !session) return
+    busy = true
+    try {
+      const s = await buildSession(session.deckId)
+      steps.length = 0
+      canUndo = false
+      todayBefore = streak.today
+      finale = null
+      session = s
+      if (s.items.length) await persist()
+    } finally {
+      busy = false
     }
   }
 
@@ -386,7 +409,8 @@
     } else if (session && !item && !pathMode && isPrimary(k)) {
       // im Lernpfad übernimmt der Abschluss (Done) die Eingabetaste
       consume(e)
-      leave()
+      if (finale?.more) void nextRound()
+      else leave()
     }
   }
 
@@ -503,7 +527,12 @@
       </div>
       <div class="dock bottom solo">
         <div class="dock-inner">
-          <button class="btn primary" onclick={leave}>Fertig <kbd class="key">↵</kbd></button>
+          {#if finale?.more}
+            <button class="btn" onclick={leave}>Fertig</button>
+            <button class="btn primary" onclick={nextRound}>Nächste Runde <kbd class="key">↵</kbd></button>
+          {:else}
+            <button class="btn primary" onclick={leave}>Fertig <kbd class="key">↵</kbd></button>
+          {/if}
         </div>
       </div>
     {:else}
