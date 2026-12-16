@@ -39,7 +39,8 @@
   // Die Seite steht fest wie eine Lektion (oben Schließen, Balken, Zahnrad), nur der Inhalt darunter scrollt.
   // Rollenspiel: Hat eine Zeile der eigenen Rolle Antworten zur Wahl (`choice`), hält das Gespräch dort an, und unten
   // stehen drei Antworten („Was sagst du?“, choiceDeck). Eine, die passt, gleitet als eigene Nachricht ins Gespräch und
-  // spielt, wenn es für sie eine Aufnahme gibt; passte noch eine, steht sie klein darunter („Auch richtig“). Eine, die
+  // spielt, wenn es für sie eine Aufnahme gibt; passte noch eine, steht sie klein darunter („Auch richtig“). Ist sie
+  // ausgesprochen (ohne Ton nach einem Moment), geht das Gespräch von selbst weiter, ohne „Weiter“ (carryOn). Eine, die
   // nicht passt, erklärt das Fenster von unten (Übersetzung und warum), dann wählt man noch einmal. Jede Zeile mit Wahl
   // zählt wie eine Aufgabe (erster Versuch). „Alles zeigen“ gibt es dann nicht.
   import { onDestroy, onMount, tick } from 'svelte'
@@ -181,11 +182,14 @@
   let revealed = $state(0)
   let typing = $state(false)
   let typingTimer: ReturnType<typeof setTimeout> | undefined
+  /** die Seite ist geschlossen: Was noch wartet (carryOn), bleibt stehen */
+  let gone = false
   // „Gerade nicht hören“ gilt nur für dieses Gespräch
   onMount(() => {
     hearing.paused = false
   })
   onDestroy(() => {
+    gone = true
     clearTimeout(typingTimer)
     stopAudio()
     hearing.paused = false
@@ -305,6 +309,7 @@
       stopAudio()
     }
   }
+  const sleep = (ms: number) => new Promise<void>((done) => setTimeout(done, ms))
   const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
   /** Startkarte, Text oder Aufgabe */
   let view = $state<'intro' | 'text' | 'question'>('intro')
@@ -482,20 +487,39 @@
     typingTimer = setTimeout(showNext, Math.min(1000, 450 + 60 * line.words.length))
   }
 
-  async function showNext() {
+  /** gibt zurück, wann die neue Nachricht zu spielen begonnen hat (falls sie spielt) */
+  async function showNext(): Promise<{ sound?: Promise<void> }> {
     typing = false
-    if (!text || revealed >= text.lines.length) return
+    if (!text || revealed >= text.lines.length) return {}
     const line = text.lines[revealed]
     const said = shown(line)
     revealed++
     // die neue Nachricht spielt von selbst (wenn sie darf), die übernächste lädt schon
-    if (autoplayOn() && voiced(said)) void playSentence(said)
+    const sound = autoplayOn() && voiced(said) ? playSentence(said) : undefined
     const after = text.lines[revealed]
     if (after) preloadLine(after)
     await tick()
     // steht unten gleich die Wahl der Antwort, rückt das Gespräch darüber (siehe $effect unten)
-    if (choosing) return
-    document.getElementById(`line-${line.id}`)?.scrollIntoView({ block: 'nearest', behavior: still() ? 'auto' : 'smooth' })
+    if (!choosing) document.getElementById(`line-${line.id}`)?.scrollIntoView({ block: 'nearest', behavior: still() ? 'auto' : 'smooth' })
+    // in ein Objekt verpackt, damit `await showNext()` nicht auf den Ton wartet
+    return { sound }
+  }
+
+  /**
+   * Rollenspiel: Nach einer passenden Antwort geht das Gespräch von selbst weiter, ohne „Weiter“: wenn ihre Aufnahme zu
+   * Ende ist, sonst nach einem Moment, in dem man die eigene Nachricht sieht. Hat man inzwischen selbst weitergetippt
+   * oder das Gespräch verlassen, bleibt es dabei.
+   */
+  async function carryOn(said: TextLine, sound?: Promise<void>) {
+    const at = revealed
+    if (sound) {
+      await sound
+      const key = `s:${said.id}`
+      while (audio.playing === key && !gone) await sleep(100)
+    }
+    await sleep(sound ? 350 : 900)
+    if (gone || typing || revealed !== at || view !== 'text' || !playing) return
+    revealNext()
   }
 
   /**
@@ -515,10 +539,11 @@
     }
     landing = o.key
     setTimeout(
-      () => {
+      async () => {
         turn.chosen = o.key
         landing = ''
-        void showNext()
+        const { sound } = await showNext()
+        void carryOn(shown(line), sound)
       },
       still() ? 0 : 450,
     )
