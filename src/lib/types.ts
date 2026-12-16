@@ -4,6 +4,7 @@ import type { PinyinMode } from './pinyin/pinyin-mode.ts'
 import type { TextSize } from './text-size.ts'
 import type { WordVoice } from './audio/audio-voice.ts'
 import type { KeyboardLayout } from './lesson/ime.ts'
+import type { PodcastRate } from './audio/time-stretch.ts'
 
 /**
  * Ein Wort – gleiche Form wie in Momozi, damit sich „Zeichen üben“ (Tab „Üben“) später ohne Umbau übernehmen lässt.
@@ -82,6 +83,8 @@ export interface Settings {
   zeichenInPath: boolean
   /** Tastatur beim Zeichen tippen (components/lesson/TypeWord.svelte): QWERTZ oder QWERTY */
   keyboard: KeyboardLayout
+  /** Tempo im Podcast, Tonhöhe bleibt (lib/audio/time-stretch.ts): normal, 0,9 oder 0,75; gewählt im Abspieler */
+  podcastRate: PodcastRate
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
   /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */

@@ -28,8 +28,8 @@
   // Texts steht ein Abspieler: ein Studio mit den Sprechern (um den Kopf, wer spricht, atmet ein Lichthof in seiner Farbe
   // mit dem Pegel seiner Aufnahme, speechLevel und lib/audio/voice-level.ts), darunter eine Zeitleiste mit einem Abschnitt je
   // Satz in der Farbe des Sprechers (der laufende füllt sich, schon gehörte bleiben gefüllt; Antippen spielt ab diesem
-  // Satz), Satz zurück, Anhören und Anhalten (Leertaste), Satz vor, und die Wahl „Am Stück“ oder „Satz für Satz“ (hält
-  // nach jedem Satz an). Die Zeilen laufen am Stück mit Pausen wie im Gespräch (playLines); nach dem Anhalten beginnt der Satz, der
+  // Satz), Satz zurück, Anhören und Anhalten (Leertaste), Satz vor, die Wahl „Am Stück“ oder „Satz für Satz“ (hält
+  // nach jedem Satz an) und daneben das Tempo (1×, 0,9×, 0,75×; die Tonhöhe bleibt, lib/audio/time-stretch.ts). Die Zeilen laufen am Stück mit Pausen wie im Gespräch (playLines); nach dem Anhalten beginnt der Satz, der
   // lief, von vorn. „Anhören“ auf der Startkarte spielt gleich los. Den Text gibt es erst nach den Aufgaben (Nachlesen mit
   // Übersetzung); eine falsche Antwort führt zu „Noch einmal hören“ (von vorn). Mit „Gerade nicht hören“ (nur für diesen
   // Podcast) liest man ihn stattdessen wie ein Gespräch.
@@ -58,7 +58,19 @@
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
   import Person from '../components/momo/Person.svelte'
-  import { audio, playKey, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio/audio.svelte'
+  import {
+    audio,
+    playKey,
+    playLines,
+    playSentence,
+    prepareLines,
+    preloadSentence,
+    sentenceAudioUrl,
+    speechLevel,
+    stopAudio,
+  } from '../lib/audio/audio.svelte'
+  import { nextPodcastRate, rateLabel } from '../lib/audio/time-stretch'
+  import { app, saveSettings } from '../lib/state.svelte'
   import { follow } from '../lib/audio/voice-level'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
@@ -194,6 +206,13 @@
     stopAudio()
     hearing.paused = false
   })
+  /**
+   * Tempo im Podcast (lib/audio/time-stretch.ts, Knopf neben „Am Stück“/„Satz für Satz“): gilt für den Abspieler und für
+   * die Zeilen, die Aufgaben vorspielen, damit nichts plötzlich schneller klingt. Gespräche spielen normal: Dort steht der
+   * Text da, und jede Zeile lässt sich einzeln wiederholen.
+   */
+  const rate = $derived(pod ? app.settings.podcastRate : 1)
+  const say = (s: Parameters<typeof playSentence>[0]) => playSentence(s, rate)
   /** Gespräch: Zeile mit eigener Aufnahme (Stimme ihres Sprechers); Geschichten bleiben ohne Vorlesen */
   const voiced = (line: TextLine) => chat && !!sentenceAudioUrl(line)
   /** Ton einer Zeile vorab laden, im Rollenspiel auch den der zweiten passenden Antwort */
@@ -274,7 +293,7 @@
     pausedByHand = false
     lastAt = -1
     queue = lines.map((l) => l.id)
-    void playLines(id, lines)
+    void playLines(id, lines, rate)
   }
   /** Pause: Beim Weiterhören beginnt die Zeile, die gerade lief, von vorn */
   function pauseListening() {
@@ -293,6 +312,16 @@
   function setOneByOne(on: boolean) {
     oneByOne = on
   }
+  /** Tempo reihum wechseln und merken; läuft es gerade, beginnt der Satz im neuen Tempo von vorn */
+  function nextRate() {
+    app.settings.podcastRate = nextPodcastRate(app.settings.podcastRate)
+    void saveSettings()
+    if (podPlaying) listen(Math.max(nowAt, 0))
+  }
+  /** langsamer gewählt: die Zeilen schon vor dem Anhören dehnen, damit es gleich losgeht */
+  $effect(() => {
+    if (pod && text && audio.ready && rate !== 1) void prepareLines(text.lines, rate)
+  })
   /** „Noch einmal hören“ (aus einer Frage): zum Hören, von vorn */
   async function listenAgain() {
     resumeAt = 0
@@ -456,8 +485,8 @@
     questionHead?.focus()
     const line = taskLine(i)
     const t = tasks[i]
-    if (line && autoplayOn()) void playSentence(line)
-    else if (zhVoiced(t) && autoplayOn()) void playSentence(t.q)
+    if (line && autoplayOn()) void say(line)
+    else if (zhVoiced(t) && autoplayOn()) void say(t.q)
   }
 
   /** zum Text, zum ersten Lesen oder Nachschlagen; ein Gespräch beginnt beim ersten Mal mit seiner ersten Nachricht */
@@ -495,7 +524,7 @@
     const said = shown(line)
     revealed++
     // die neue Nachricht spielt von selbst (wenn sie darf), die übernächste lädt schon
-    const sound = autoplayOn() && voiced(said) ? playSentence(said) : undefined
+    const sound = autoplayOn() && voiced(said) ? say(said) : undefined
     const after = text.lines[revealed]
     if (after) preloadLine(after)
     await tick()
@@ -882,7 +911,7 @@
               <SentenceText s={t.q} {pinyin} size="md" tappable={false} />
               {#if zhVoiced(t)}
                 {@const q = t.q}
-                <SpeakButton size="md" label="Frage anhören" active={audio.playing === `s:${q.id}`} disabled={!audio.ready} onclick={() => playSentence(q)} />
+                <SpeakButton size="md" label="Frage anhören" active={audio.playing === `s:${q.id}`} disabled={!audio.ready} onclick={() => say(q)} />
               {/if}
             </h2>
             {#if a.solved}<p class="muted zh-de">{t.q.de}</p>{/if}
@@ -923,7 +952,7 @@
               <div class="gap-line" class:with-speak={byEar}>
                 <SentenceText s={line} {pinyin} size="lg" gap={t.gap} fill={a.solved ? g.right : null} fillState={a.solved ? 'good' : null} />
                 {#if byEar}
-                  <SpeakButton size="md" label="Satz noch einmal anhören" active={audio.playing === `s:${line.id}`} disabled={!audio.ready} onclick={() => playSentence(line)} />
+                  <SpeakButton size="md" label="Satz noch einmal anhören" active={audio.playing === `s:${line.id}`} disabled={!audio.ready} onclick={() => say(line)} />
                 {/if}
               </div>
               <div class="options zh">
@@ -988,7 +1017,7 @@
             {#if h && line}
               <div class="hear-prompt">
                 {#if byEar}
-                  <SpeakButton size="lg" label="Noch einmal anhören" active={audio.playing === `s:${line.id}`} disabled={!audio.ready} onclick={() => playSentence(line)} />
+                  <SpeakButton size="lg" label="Noch einmal anhören" active={audio.playing === `s:${line.id}`} disabled={!audio.ready} onclick={() => say(line)} />
                 {:else}
                   <SentenceText s={line} {pinyin} size="lg" />
                 {/if}
@@ -1145,9 +1174,19 @@
             <Icon name="next" size={26} />
           </button>
         </div>
-        <div class="segmented modes" role="group" aria-label="Wie du hörst">
-          <button aria-pressed={!oneByOne} onclick={() => setOneByOne(false)}>Am Stück</button>
-          <button aria-pressed={oneByOne} onclick={() => setOneByOne(true)}>Satz für Satz</button>
+        <div class="mode-row">
+          <div class="segmented modes" role="group" aria-label="Wie du hörst">
+            <button aria-pressed={!oneByOne} onclick={() => setOneByOne(false)}>Am Stück</button>
+            <button aria-pressed={oneByOne} onclick={() => setOneByOne(true)}>Satz für Satz</button>
+          </div>
+          <button
+            class="rate"
+            class:slow={rate !== 1}
+            aria-label="Tempo {rate === 1 ? 'normal' : rateLabel(rate)}, antippen zum Wechseln"
+            onclick={nextRate}
+          >
+            {rateLabel(rate)}
+          </button>
         </div>
       </section>
     {:else}
@@ -1331,7 +1370,7 @@
             label="Zeile anhören"
             active={audio.playing === `s:${line.id}`}
             disabled={!audio.ready}
-            onclick={() => playSentence(line)}
+            onclick={() => say(line)}
           />
         {/if}
         </div>
@@ -2429,12 +2468,41 @@
   .play-big:not(.on) :global(svg) {
     margin-left: 4px;
   }
+  .mode-row {
+    display: flex;
+    gap: 8px;
+    width: min(100%, 384px);
+  }
   .modes {
-    width: min(100%, 320px);
+    flex: 1;
   }
   .modes button {
     min-height: 38px;
     font-size: 0.92rem;
+  }
+  /* Tempo: ein Knopf, der reihum wechselt (1×, 0,9×, 0,75×); langsamer gewählt, leuchtet er wie eine gewählte Möglichkeit */
+  .rate {
+    min-width: 64px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--surface-2);
+    color: inherit;
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .rate.slow {
+    background: var(--accent-soft);
+    color: var(--accent);
+    box-shadow: inset 0 0 0 4px var(--surface-2);
+  }
+  .rate:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
   }
   /* niedrige Bildschirme: Studio und Knöpfe kleiner, damit alles ohne Scrollen passt */
   @media (max-height: 640px) {

@@ -10,6 +10,7 @@ import { refreshStreak, startStreakClock } from './streak.svelte'
 import { DEFAULT_TEXT_SIZE, isLargeText, rootFontSize, textSizeOf } from './text-size'
 import type { Settings, WordListInfo } from './types'
 import { keyboardLayoutOf } from './lesson/ime'
+import { podcastRateOf } from './audio/time-stretch'
 import { SYNCED_SETTINGS } from './sync/lernstand'
 import { changedKeys, SETTINGS_AT_META, stampChanges } from './sync/stamps'
 
@@ -25,6 +26,7 @@ const DEFAULT_SETTINGS: Settings = {
   strokeIntro: true,
   zeichenInPath: true,
   keyboard: 'qwertz',
+  podcastRate: 1,
   unlockAll: false,
 }
 
@@ -52,6 +54,7 @@ async function readSettings() {
     textSize: textSizeOf(rest.textSize),
     voice: wordVoiceOf(rest.voice),
     keyboard: keyboardLayoutOf(rest.keyboard),
+    podcastRate: podcastRateOf(rest.podcastRate),
   }
   lastSaved = $state.snapshot(app.settings)
 }
