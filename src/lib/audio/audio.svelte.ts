@@ -517,8 +517,14 @@ export function syllableQuality(key: string): SyllableQuality | undefined {
   return hasSyllableAudio(key) ? 'wort' : undefined
 }
 
-/** die eine Aufnahme, die die Silbentabelle für eine Silbe ohne Ton spielt („ma“ → meist „ma1“) */
-export const plainSyllable = (syllable: string) => plainSyllableKey(syllable, syllableQuality)
+/** ob die Aufnahme einer Silbe mit Ton in der Hauptstimme des geladenen Index steht (ohne `v`) */
+function syllableInMainVoice(key: string): boolean {
+  const e = syllableEntry(key)
+  return e ? !e.v : hasSyllableAudio(key)
+}
+
+/** die eine Aufnahme, die die Silbentabelle für eine Silbe ohne Ton spielt („ma“ → meist „ma1“, Hauptstimme zuerst) */
+export const plainSyllable = (syllable: string) => plainSyllableKey(syllable, syllableQuality, syllableInMainVoice)
 
 /**
  * Satz oder Zeile eines Texts, wie die Abfragen hier sie brauchen. `who`: Zeile mit Sprecher (Gespräch, Podcast); sie
