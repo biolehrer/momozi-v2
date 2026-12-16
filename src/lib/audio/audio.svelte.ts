@@ -19,6 +19,7 @@
 // lib/audio/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
 // Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
 import { envelope, LEVEL_RATE, levelAt, type LevelTrack } from './voice-level'
+import { stretch } from './time-stretch'
 import { lineGap, loudness, speechSpan } from './dialogue-audio'
 import { renderSfx, type Playing, type Sfx } from './sfx'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
@@ -179,6 +180,11 @@ const spans = new WeakMap<AudioBuffer, [number, number]>()
 const lineGains = new Map<string, number>()
 /** Pegel je Aufnahme für die Anzeige, wer spricht (lib/audio/voice-level.ts); einmal berechnet, solange die Aufnahme lebt */
 const levels = new WeakMap<AudioBuffer, Float32Array>()
+/**
+ * Satzaufnahmen im Tempo des Podcasts (lib/audio/time-stretch.ts): je Aufnahme und Tempo einmal gedehnt, vom Anfang
+ * der Datei bis zum Ende des Gesprochenen, solange die Aufnahme lebt
+ */
+const slowed = new WeakMap<AudioBuffer, Map<number, AudioBuffer>>()
 /** beim Hörtext: die geplanten Zeilen mit ihrem Pegel, für speechLevel */
 let track: { c: AudioContext; lines: LevelTrack[] } | null = null
 const trims = new Map<string, [number, number]>()
@@ -237,6 +243,25 @@ function lineGainFor(url: string, buffer: AudioBuffer): number {
     lineGains.set(url, g)
   }
   return g
+}
+
+/**
+ * Satzaufnahme im Tempo `rate` bei gleicher Tonhöhe (lib/audio/time-stretch.ts), vom Anfang der Datei bis zum Ende des
+ * Gesprochenen; alle Zeiten darin sind die der Vorlage geteilt durch `rate`. Bei 1 die Aufnahme selbst.
+ */
+function atRate(c: BaseAudioContext, buffer: AudioBuffer, rate: number): AudioBuffer {
+  if (rate === 1) return buffer
+  let byRate = slowed.get(buffer)
+  if (!byRate) slowed.set(buffer, (byRate = new Map()))
+  let out = byRate.get(rate)
+  if (!out) {
+    const end = Math.ceil(spanOf(buffer)[1] * buffer.sampleRate)
+    const data = stretch(buffer.getChannelData(0).subarray(0, end), buffer.sampleRate, rate)
+    out = c.createBuffer(1, data.length, buffer.sampleRate)
+    out.copyToChannel(data, 0)
+    byRate.set(rate, out)
+  }
+  return out
 }
 
 /**
@@ -816,8 +841,9 @@ export function playVoiceSample() {
  * Satz abspielen: eigene Aufnahme, wenn sie zum Satz passt – sonst vorläufig aus den Wort-Aufnahmen zusammengesetzt
  * (lückenlos auf der Uhr des AudioContext geplant, mit kurzer, gleichmäßiger Pause), ganz in einer Stimme, damit ein
  * Satz nicht zwei Stimmen mischt (composeMain). `audio.activeWord` zeigt das Wort, das gerade zu hören ist.
+ * `rate`: Tempo des Podcasts (lib/audio/time-stretch.ts), nur für eigene Aufnahmen; Zusammengesetztes spielt normal.
  */
-export async function playSentence(s: SentenceWithWords) {
+export async function playSentence(s: SentenceWithWords, rate = 1) {
   if (!canPlaySentence(s) || !countListen(`s:${s.id}`)) return
   const c = prepare()
   if (!c) return
@@ -828,15 +854,16 @@ export async function playSentence(s: SentenceWithWords) {
       // Wortzeiten aus dem Eintrag, der zur geladenen Datei gehört (der Index kann inzwischen neu sein)
       const times = sentenceAudioUrl(s) === url ? sentenceFile(s)?.t : undefined
       if (!(await running(c))) return
+      const played = atRate(c, buffer, rate)
       stopAudio()
-      const src = source(c, url, buffer, lineGainFor(url, buffer))
+      const src = source(c, url, played, lineGainFor(url, buffer))
       const t = startTime(c, 0.02)
       // ab dem Anfang der Datei (die Wortzeiten zählen von dort), aber ohne die Stille am Ende
-      const end = spanOf(buffer)[1]
+      const end = spanOf(buffer)[1] / rate
       sources = [src]
       audio.playing = playing
       src.start(t, 0, end)
-      watch(c, src, t, t + end, times?.map(([start]) => t + start / 1000))
+      watch(c, src, t, t + end, times?.map(([start]) => t + start / 1000 / rate))
       return
     }
     const main = composeMain(s)
@@ -886,8 +913,9 @@ export function speechLevel(): number {
  * Gespräch (lineGap: beim Sprecherwechsel etwas länger), alle Stimmen gleich laut (lineGainFor). Zeilen ohne eigene Aufnahme fallen weg
  * (zusammengesetzt wird hier nichts, damit die Stimmen zu den Sprechern passen). Solange es läuft, steht `pod:<name>` in
  * `audio.playing` und `audio.activeWord` zeigt, die wievielte der gespielten Zeilen gerade zu hören ist.
+ * `rate`: Tempo (lib/audio/time-stretch.ts); langsamer werden auch die Pausen etwas länger.
  */
-export async function playLines(name: string, lines: readonly SentenceRef[]) {
+export async function playLines(name: string, lines: readonly SentenceRef[], rate = 1) {
   const voiced = lines.filter((l) => sentenceFile(l))
   if (!voiced.length) return
   const c = prepare()
@@ -895,6 +923,8 @@ export async function playLines(name: string, lines: readonly SentenceRef[]) {
   try {
     const loaded = await Promise.all(voiced.map((l) => latest(() => sentenceAudioUrl(l))))
     if (!(await running(c))) return
+    // was prepareLines noch nicht gedehnt hat, jetzt (vor dem Anhalten, damit das Bisherige so lange weiterläuft)
+    const played = loaded.map(({ data }) => atRate(c, data, rate))
     stopAudio()
     const t0 = startTime(c, 0.05)
     let t = t0
@@ -902,14 +932,14 @@ export async function playLines(name: string, lines: readonly SentenceRef[]) {
     const durations: number[] = []
     const lines: LevelTrack[] = []
     loaded.forEach(({ url, data: buffer }, i) => {
-      if (i) t += lineGap(voiced[i - 1].who, voiced[i].who)
-      const [from, to] = spanOf(buffer)
-      const src = source(c, url, buffer, lineGainFor(url, buffer))
+      if (i) t += lineGap(voiced[i - 1].who, voiced[i].who) / rate
+      const [from, to] = spanOf(buffer).map((x) => x / rate)
+      const src = source(c, url, played[i], lineGainFor(url, buffer))
       src.start(t, from, to - from)
       starts.push(t)
       durations.push(to - from)
       sources.push(src)
-      const env = levelOf(buffer)
+      const env = levelOf(played[i])
       lines.push({ start: t, env: env.subarray(Math.floor(from * LEVEL_RATE), Math.ceil(to * LEVEL_RATE)) })
       t += to - from
     })
@@ -919,5 +949,24 @@ export async function playLines(name: string, lines: readonly SentenceRef[]) {
     watch(c, sources[sources.length - 1], t0, t, starts)
   } catch {
     audio.playing = null
+  }
+}
+
+/**
+ * Zeilen eines Hörtexts schon vor dem Anhören laden und auf das Tempo `rate` bringen, eine nach der anderen mit Pausen
+ * dazwischen, damit die Seite nicht stockt. So beginnt playLines gleich. Bei Tempo 1 nur laden.
+ */
+export async function prepareLines(lines: readonly SentenceRef[], rate = 1) {
+  for (const l of lines) {
+    if (!sentenceFile(l)) continue
+    try {
+      const { url, data } = await latest(() => sentenceAudioUrl(l))
+      lineGainFor(url, data)
+      const c = context()
+      if (c && rate !== 1) atRate(c, data, rate)
+    } catch {
+      /* fehlt die Aufnahme, holt playLines es nach oder lässt die Zeile weg */
+    }
+    await sleep(0)
   }
 }
