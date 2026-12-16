@@ -85,4 +85,17 @@ describe('Silbentabelle', () => {
     expect(plainSyllableKey('er', q({ er2: 'tonmass' }))).toBe('er2')
     expect(plainSyllableKey('nv', q({}))).toBeUndefined()
   })
+
+  it('zieht in der Tabelle die Hauptstimme vor, auch in einem anderen Ton', () => {
+    const q = (m: Record<string, SyllableQuality>) => (k: string) => m[k]
+    const main = (...keys: string[]) => (k: string) => keys.includes(k)
+    // 1. Ton nur in der alten Stimme, 4. Ton in der Hauptstimme
+    expect(plainSyllableKey('li', q({ li1: 'ton', li4: 'wort' }), main('li4'))).toBe('li4')
+    // in der Hauptstimme auch eine unsicherere Aufnahme vor der alten Stimme
+    expect(plainSyllableKey('li', q({ li1: 'ton', li3: 'tonmass' }), main('li3'))).toBe('li3')
+    // 1. Ton in der Hauptstimme bleibt erste Wahl
+    expect(plainSyllableKey('ma', q({ ma1: 'silbe', ma4: 'ton' }), main('ma1', 'ma4'))).toBe('ma1')
+    // keine Aufnahme in der Hauptstimme: Auswahl wie bisher
+    expect(plainSyllableKey('nou', q({ nou1: 'silbe', nou4: 'ton' }), main())).toBe('nou1')
+  })
 })

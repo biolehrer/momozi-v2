@@ -136,8 +136,20 @@ const FALLBACK_TONES = [4, 2, 3]
  * Töne übt der Bereich „Töne“). Ohne Ton lässt sich eine Silbe nicht sprechen, darum der gleichbleibende 1. Ton,
  * solange wenigstens die Silbe sicher erkannt ist. Sonst ein anderer Ton mit sicherer Aufnahme (der beste, bei
  * Gleichstand 4., 2., 3. Ton), sonst doch der 1. Ton. undefined: keine Aufnahme.
+ *
+ * `inMainVoice`: Aufnahmen in der Hauptstimme des Index gehen vor. Einzelne Silben stehen dort noch in einer älteren
+ * Stimme; die Tabelle soll trotzdem einheitlich klingen, darum lieber ein anderer Ton in der Hauptstimme als der
+ * 1. Ton in der alten. Erst wenn die Silbe in keinem Ton in der Hauptstimme vorliegt, zählen alle Aufnahmen.
  */
-export function plainSyllableKey(syllable: string, quality: (key: string) => SyllableQuality | undefined): string | undefined {
+export function plainSyllableKey(
+  syllable: string,
+  quality: (key: string) => SyllableQuality | undefined,
+  inMainVoice?: (key: string) => boolean,
+): string | undefined {
+  if (inMainVoice) {
+    const main = plainSyllableKey(syllable, (k) => (inMainVoice(k) ? quality(k) : undefined))
+    if (main) return main
+  }
   const rank = (tone: number) => {
     const q = quality(syllableKey(syllable, tone))
     return q ? RANK[q] : 0
