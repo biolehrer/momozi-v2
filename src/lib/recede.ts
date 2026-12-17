@@ -40,8 +40,8 @@ function behind(popup: HTMLElement): HTMLElement[] {
 
 export function recede(popup: HTMLElement) {
   if (still() || typeof popup.animate !== 'function') return
-  const r = popup.getBoundingClientRect()
-  if (!isLarge(r.width, r.height, innerWidth, innerHeight)) return
+  // Maße ohne Transform: das Fenster kann gerade erst klein aus seinem Knopf wachsen
+  if (!isLarge(popup.offsetWidth, popup.offsetHeight, innerWidth, innerHeight)) return
   const els = behind(popup)
   const anims = els.map((el) => {
     const b = el.getBoundingClientRect()

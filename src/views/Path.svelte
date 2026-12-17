@@ -104,7 +104,7 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
-  import { CALM } from '../lib/motion'
+  import { CALM, SNAPPY, enter, leave } from '../lib/motion'
   import { ROD_W, centerOn, rollPull, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
   import { haptic } from '../lib/haptics'
@@ -1344,7 +1344,7 @@
       </div>
       <!-- Momos Station aus dem Bild gewischt: ein Chip am Rand (mit Momo) holt sie zurück -->
       {#if momoStep && momoAway && !busy}
-        <button class="back-chip {momoAway}" transition:fade={{ duration: 150 }} onclick={backToMomo} aria-label="Zurück zu Momo: {shortTitle(momoStep)}"
+        <button class="back-chip {momoAway}" in:enter={{ x: momoAway === 'left' ? -16 : 16, scale: 0.8, spring: SNAPPY }} out:leave={{ scale: 0.85 }} onclick={backToMomo} aria-label="Zurück zu Momo: {shortTitle(momoStep)}"
           >{#if momoAway === 'left'}<span class="flip"><Icon name="chevron" size={16} stroke={2.5} /></span>{/if}<span class="chip-momo"
             ><Momo size={22} /></span
           ><span class="ellipsis">{shortTitle(momoStep)}</span
@@ -1353,7 +1353,7 @@
       {/if}
       <!-- gesperrte Rolle: nur ein Schild oben auf dem Bild, kein Fenster; Wischen geht hindurch -->
       {#if viewLocked}
-        <span class="locktag" transition:fade={{ duration: 180 }}><Icon name="lock" size={18} />{view.level > level
+        <span class="locktag" in:enter={{ scale: 0.85, spring: SNAPPY }} out:leave={{ scale: 0.9 }}><Icon name="lock" size={18} />{view.level > level
             ? `Beginnt nach HSK ${view.level - 1}`
             : 'Noch gesperrt'}</span>
       {/if}

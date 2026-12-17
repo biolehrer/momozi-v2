@@ -1,3 +1,17 @@
+<script module lang="ts">
+  /** zuletzt gedrückt (Maus, Finger, Stift): daraus wächst ein Fenster, das dadurch aufging */
+  let press: { el: Element; t: number } | null = null
+  if (typeof window !== 'undefined')
+    window.addEventListener('pointerdown', (e) => (press = { el: e.target as Element, t: performance.now() }), true)
+
+  /** der Knopf, der das Fenster eben geöffnet hat (nicht älter als einen Augenblick, nicht in einem anderen Fenster) */
+  function opener(): HTMLElement | null {
+    if (!press || performance.now() - press.t > 800 || !press.el.isConnected) return null
+    if (press.el.closest('[role="dialog"], [data-backdrop]')) return null
+    return press.el.closest<HTMLElement>('button, a, [role="button"]') ?? (press.el as HTMLElement)
+  }
+</script>
+
 <script lang="ts">
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
@@ -11,7 +25,7 @@
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { backdropFade, dragStarts, endVelocity, sheetCloses, sheetOffset, type Sample } from '../lib/sheet-swipe'
-  import { enter, leave, veil } from '../lib/motion'
+  import { enter, leave, still, veil } from '../lib/motion'
   import { recede } from '../lib/recede'
 
   let {
@@ -40,8 +54,25 @@
    * Kommen und Gehen (lib/motion.ts): Das Fenster unten am Handy fährt von unten herein und wieder hinaus (auch aus
    * der gezogenen Lage heraus), das Fenster in der Mitte wächst leicht und sinkt beim Schließen zurück.
    */
-  function come(node: Element) {
-    return swipeable() ? enter(node, { y: 'calc(100% + 120px)', opacity: 1 }) : enter(node, { y: 16, scale: 0.92 })
+  /**
+   * Mittiges Fenster, per Klick oder Tipp geöffnet: Es wächst aus seinem Knopf heraus (der Knopf ist der Fixpunkt der
+   * Vergrößerung), der Inhalt blendet kurz danach ein; beim Schließen schrumpft es dorthin zurück. Ohne Knopf (Tastatur)
+   * kommt es von etwas unterhalb.
+   */
+  let origin: HTMLElement | null = null
+  function aim(node: HTMLElement, from: HTMLElement) {
+    const r = node.getBoundingClientRect()
+    const b = from.getBoundingClientRect()
+    node.style.transformOrigin = `${Math.round(b.left + b.width / 2 - r.left)}px ${Math.round(b.top + b.height / 2 - r.top)}px`
+  }
+  function come(node: HTMLElement) {
+    if (swipeable()) return enter(node, { y: 'calc(100% + 120px)', opacity: 1 })
+    origin = opener()
+    if (!origin || still()) return enter(node, { y: 16, scale: 0.92 })
+    aim(node, origin)
+    for (const part of node.children)
+      (part as HTMLElement).animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: 220, delay: 90, easing: 'ease-out', fill: 'backwards' })
+    return enter(node, { scale: 0.18 })
   }
   /** die Seite dahinter tritt zurück (lib/recede.ts) und kommt wieder nach vorn, sobald das Fenster zu gehen beginnt */
   let restore: (() => void) | undefined
@@ -53,9 +84,14 @@
     restore?.()
     restore = undefined
   }
-  function go(node: Element) {
+  function go(node: HTMLElement) {
     back()
-    return swipeable() ? leave(node, { y: 'calc(100% + 120px)', opacity: 1 }) : leave(node, { y: 8, scale: 0.95 })
+    if (swipeable()) return leave(node, { y: 'calc(100% + 120px)', opacity: 1 })
+    if (origin?.isConnected && !still()) {
+      aim(node, origin)
+      return leave(node, { scale: 0.3 })
+    }
+    return leave(node, { y: 8, scale: 0.95 })
   }
 
   /** Zug loslassen: weit genug oder zuletzt schnell nach unten schließt, sonst gleitet das Fenster zurück */
