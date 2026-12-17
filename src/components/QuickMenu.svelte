@@ -257,7 +257,7 @@
   /* bis die gleitende Markierung (lib/glide.ts) steht, markiert sich der Knopf selbst */
   .seg:not(:global(.glides)) button[aria-checked='true'] {
     background: var(--accent-soft);
-    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+    box-shadow: var(--shadow-card);
   }
   .seg button:focus-visible {
     outline: 2px solid var(--accent);

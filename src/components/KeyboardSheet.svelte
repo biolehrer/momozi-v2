@@ -90,7 +90,7 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     border-radius: 22px;
-    box-shadow: 0 12px 40px rgb(0 0 0 / 0.3);
+    box-shadow: var(--shadow-sheet);
   }
   /* Bildschirmtastatur offen: direkt darüber, und nie höher als der sichtbare Ausschnitt */
   .kb-sheet.over-keyboard {

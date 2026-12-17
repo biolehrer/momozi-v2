@@ -46,7 +46,7 @@
     border-radius: 12px;
     background: var(--surface);
     border: 1px solid var(--line);
-    box-shadow: 0 8px 22px rgb(60 42 20 / 0.18);
+    box-shadow: var(--shadow-float);
     font-size: 0.85rem;
     line-height: 1.3;
     pointer-events: none;

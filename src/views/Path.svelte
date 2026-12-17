@@ -102,8 +102,9 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
-  import { ROD_W, centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
+  import { ROD_W, centerOn, rollPull, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
+  import { haptic } from '../lib/haptics'
   import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
   const data = course.data!
@@ -621,6 +622,13 @@
   // ---------- Ziehen mit der Maus, Mausrad ----------
 
   let drag: { x: number; s: number; moved: boolean } | null = null
+  /**
+   * Am Ende der Rolle weiterziehen (am Anfang zurück): ein Zeichen am Rand wächst mit dem Weg, und ist er weit genug,
+   * geht es beim Loslassen zur nächsten (vorigen) Rolle wie mit dem Pfeil oben (lib/path/roll.ts, rollPull)
+   */
+  let pullFrom: { x: number; atStart: boolean; atEnd: boolean } | null = null
+  let pull = $state<{ dir: -1 | 0 | 1; share: number }>({ dir: 0, share: 0 })
+  const pullUnit = (dir: number) => (dir === 1 ? nextUnit : dir === -1 ? prevUnit : undefined)
   let dragged = false
   function rollInput(el: HTMLElement) {
     const down = (e: PointerEvent) => {
@@ -651,12 +659,39 @@
       placeNotch()
     })
     resize.observe(el)
+    const touchStart = (e: TouchEvent) => {
+      pullFrom = null
+      if (e.touches.length !== 1 || busy) return
+      const max = el.scrollWidth - el.clientWidth
+      pullFrom = { x: e.touches[0].clientX, atStart: el.scrollLeft <= 1, atEnd: el.scrollLeft >= max - 1 }
+    }
+    const touchMove = (e: TouchEvent) => {
+      if (!pullFrom) return
+      const r = rollPull(e.touches[0].clientX - pullFrom.x, pullFrom.atStart, pullFrom.atEnd)
+      const next = pullUnit(r.dir) ? r : { dir: 0 as const, share: 0 }
+      if (next.share >= 1 && pull.share < 1) haptic('tap')
+      pull = next
+    }
+    const touchEnd = () => {
+      const r = pull
+      pullFrom = null
+      pull = { dir: 0, share: 0 }
+      if (r.share >= 1) openRoll(pullUnit(r.dir))
+    }
+    el.addEventListener('touchstart', touchStart, { passive: true })
+    el.addEventListener('touchmove', touchMove, { passive: true })
+    el.addEventListener('touchend', touchEnd)
+    el.addEventListener('touchcancel', touchEnd)
     el.addEventListener('pointerdown', down)
     el.addEventListener('wheel', wheel, { passive: false })
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerup', up)
     return () => {
       resize.disconnect()
+      el.removeEventListener('touchstart', touchStart)
+      el.removeEventListener('touchmove', touchMove)
+      el.removeEventListener('touchend', touchEnd)
+      el.removeEventListener('touchcancel', touchEnd)
       el.removeEventListener('pointerdown', down)
       el.removeEventListener('wheel', wheel)
       window.removeEventListener('pointermove', move)
@@ -1097,6 +1132,11 @@
 
     <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
     <div class="wrap tint {unitHue(view.number)}" class:mastered={isMastered && !(painting && view.id === paintUnit)}>
+      {#if pull.dir}
+        <span class="pull-hint" class:prev={pull.dir === -1} class:ready={pull.share >= 1} style:--share={pull.share} aria-hidden="true"
+          ><Icon name={pull.dir === 1 ? 'chevron' : 'back'} size={22} /></span
+        >
+      {/if}
       <div class="strip" class:busy bind:this={strip} {@attach rollInput} onscroll={placeNotch}>
         <i class="pad"></i>
         {#if layout && scenery}
@@ -1906,7 +1946,7 @@
     background: color-mix(in srgb, var(--surface) 80%, transparent);
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
-    box-shadow: 0 4px 14px rgb(0 0 0 / 0.1);
+    box-shadow: var(--shadow-float);
     color: var(--ink);
     font-size: min(1rem, 17px);
     font-weight: 800;
@@ -1915,6 +1955,35 @@
   }
   .locktag :global(svg) {
     color: var(--muted);
+  }
+  /* am Rand der Rolle weiterziehen: rundes Zeichen am Rand, wächst mit dem Weg, in der Farbe der Einheit, sobald es reicht */
+  .pull-hint {
+    position: absolute;
+    z-index: 6;
+    top: 50%;
+    right: 12px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--surface);
+    color: var(--u);
+    box-shadow: var(--shadow-float);
+    pointer-events: none;
+    opacity: var(--share);
+    transform: translateY(-50%) scale(calc(0.55 + 0.45 * var(--share)));
+    transition:
+      background-color 0.15s,
+      color 0.15s;
+  }
+  .pull-hint.prev {
+    right: auto;
+    left: 12px;
+  }
+  .pull-hint.ready {
+    background: var(--u);
+    color: var(--unit-ink);
   }
   .strip {
     position: absolute;
@@ -2945,7 +3014,7 @@
     background: color-mix(in srgb, var(--surface) 88%, transparent);
     -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
-    box-shadow: 0 3px 10px rgb(0 0 0 / 0.1);
+    box-shadow: var(--shadow-float);
     color: var(--u);
     font: inherit;
     font-size: min(0.85rem, 15px);

@@ -115,7 +115,7 @@
   <div class="hub">
     <!-- großer Knopf: Wiederholung der Lernkartei; ohne Fälliges ruhiger, ohne Einträge gesperrt -->
     <button class="review tint hue-5" class:quiet={!due} disabled={!hasItems} onclick={() => go('/wiederholen')}>
-      <span class="review-icon" aria-hidden="true"><Icon name="replay" size={30} /></span>
+      <span class="review-icon" aria-hidden="true"><Icon name={hasItems ? 'replay' : 'lock'} size={hasItems ? 30 : 24} /></span>
       <span class="review-text">
         <span class="review-title">Wiederholen</span>
         <span class="review-sub">{dueLine}</span>
@@ -210,9 +210,15 @@
     color: var(--ink);
     box-shadow: inset 0 0 0 1px var(--u-line);
   }
+  /* noch nichts gelernt: sieht gesperrt aus wie gesperrte Stationen im Pfad (grau, Schloss), nicht wie der wichtigste
+     Knopf; die Zeile darunter sagt, wann er aufgeht */
   .review:disabled {
     cursor: default;
+    background: var(--surface-2);
+    color: var(--muted);
+    box-shadow: none;
   }
+
   .review:focus-visible,
   .tile:focus-visible {
     outline: 3px solid var(--u);
@@ -268,6 +274,10 @@
     line-height: 1.35;
   }
   .review.quiet .review-sub {
+    color: var(--muted);
+  }
+  .review:disabled .review-icon {
+    background: var(--surface);
     color: var(--muted);
   }
   .review-count {

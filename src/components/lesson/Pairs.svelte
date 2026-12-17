@@ -152,7 +152,7 @@
     border-color: var(--accent);
     background: var(--accent-soft);
     transform: translateY(-3px);
-    box-shadow: 0 6px 14px rgb(0 0 0 / 0.12);
+    box-shadow: var(--shadow-float);
   }
   .pair.good {
     opacity: 0.55;

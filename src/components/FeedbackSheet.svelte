@@ -101,7 +101,7 @@
       padding: 16px;
       border: 1px solid var(--line);
       border-radius: 20px;
-      box-shadow: 0 8px 28px rgb(0 0 0 / 0.14);
+      box-shadow: var(--shadow-float);
     }
     /* Geschichte und Gespräch mit dem Text links: unter der Aufgabe rechts (das Fenster steht dort neben .story, nicht darin) */
     :global(.ex-page.beside) ~ .feedback {
@@ -121,7 +121,7 @@
       padding: 16px;
       border: 1px solid var(--line);
       border-radius: 20px;
-      box-shadow: 0 8px 28px rgb(0 0 0 / 0.14);
+      box-shadow: var(--shadow-float);
     }
   }
   .fb-inner {

@@ -201,10 +201,7 @@
     <label class="list-item">
       <span class="grow">
         <span class="label">Strichfolge bei neuen Wörtern</span>
-        <span class="muted small block"
-          >Ein neues Wort schreibt sich einmal selbst, Strich für Strich in der offiziellen, richtigen Reihenfolge. Das hilft
-          beim Einprägen. Auch ausgeschaltet zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.</span
-        >
+        <span class="muted small block">Ein neues Wort schreibt sich einmal selbst, Strich für Strich.</span>
       </span>
       <input type="checkbox" switch class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
     </label>
@@ -212,13 +209,7 @@
     <label class="list-item">
       <span class="grow">
         <span class="label">Zeichen schreiben im Lernpfad</span>
-        <span class="muted small block"
-          >Ab und zu kommt im Lernpfad ein Schritt, in dem du Zeichen Strich für Strich schreibst. Wörter, die du dort schon
-          geschrieben hast, schreibst du auch in Lektionen und Trainings hin und wieder, ab HSK 3 auch einzelne Zeichen in
-          die Lücke eines Satzes. Am besten lässt du das an: Wer
-          Zeichen selbst schreibt, erkennt und behält sie leichter. Ausschalten ist für alle gedacht, die vor allem sprechen
-          und hören lernen wollen. „Zeichen üben“ bleibt in jedem Fall da.</span
-        >
+        <span class="muted small block">Ab und zu schreibst du Zeichen selbst, Strich für Strich. Am besten an lassen.</span>
       </span>
       <input type="checkbox" switch class="switch" checked={app.settings.zeichenInPath} onchange={(e) => toggle('zeichenInPath', e)} />
     </label>
@@ -236,10 +227,23 @@
       >
     </div>
   </div>
-  <p class="foot muted small">
-    Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer, und ein Tipp auf ein Wort zeigt es kurz an. In
-    Lektionen, Geschichten und Gesprächen lassen sich Pinyin und „Töne farbig“ auch über das Zahnrad oben rechts umstellen.
-  </p>
+  <!-- längere Erklärungen als Fußnoten unter der Gruppe, damit die Zeilen kurz bleiben -->
+  <div class="foot muted small">
+    <p>
+      Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer, und ein Tipp auf ein Wort zeigt es kurz an. In
+      Lektionen, Geschichten und Gesprächen lassen sich Pinyin und „Töne farbig“ auch über das Zahnrad oben rechts umstellen.
+    </p>
+    <p>
+      <strong>Strichfolge:</strong> in der offiziellen, richtigen Reihenfolge; das hilft beim Einprägen. Auch ausgeschaltet
+      zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.
+    </p>
+    <p>
+      <strong>Zeichen schreiben:</strong> Ein eigener Schritt im Lernpfad. Wörter, die du dort schon geschrieben hast,
+      schreibst du auch in Lektionen und Trainings hin und wieder, ab HSK 3 auch einzelne Zeichen in die Lücke eines Satzes.
+      Wer Zeichen selbst schreibt, erkennt und behält sie leichter. Ausschalten ist für alle gedacht, die vor allem sprechen
+      und hören lernen wollen. „Zeichen üben“ bleibt in jedem Fall da.
+    </p>
+  </div>
 
   <p class="section-title" id="opt-2">Aussprache</p>
   <div class="list">
@@ -504,6 +508,16 @@
   .foot {
     margin: 8px 16px 0;
     line-height: 1.4;
+  }
+  .foot p {
+    margin: 0;
+  }
+  .foot p + p {
+    margin-top: 6px;
+  }
+  .foot strong {
+    font-weight: 650;
+    color: var(--ink);
   }
   .used {
     white-space: nowrap;

@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import {
+  PULL_NEED,
   ROD_W,
+  rollPull,
   ROLL_GAP,
   ROLL_START,
   ROLL_TAIL,
@@ -186,5 +188,19 @@ describe('stationDots', () => {
     const dots = stationDots([104, 228, 352, 476], ['done', 'current', 'open', 'locked'], 150, 400)
     expect(dots.map((d) => d.inView)).toEqual([false, true, true, false])
     expect(dots.map((d) => d.state)).toEqual(['done', 'current', 'open', 'locked'])
+  })
+})
+
+describe('rollPull', () => {
+  it('am Ende nach links weiterziehen führt zur nächsten Rolle', () => {
+    expect(rollPull(-45, false, true)).toEqual({ dir: 1, share: 0.5 })
+    expect(rollPull(-PULL_NEED * 2, false, true)).toEqual({ dir: 1, share: 1 })
+  })
+  it('am Anfang nach rechts zur vorigen', () => {
+    expect(rollPull(PULL_NEED, true, false)).toEqual({ dir: -1, share: 1 })
+  })
+  it('mitten in der Rolle oder in die andere Richtung nichts', () => {
+    expect(rollPull(-200, false, false)).toEqual({ dir: 0, share: 0 })
+    expect(rollPull(80, false, true)).toEqual({ dir: 0, share: 0 })
   })
 })

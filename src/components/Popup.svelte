@@ -193,7 +193,7 @@
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 22px;
-    box-shadow: 0 18px 60px rgb(0 0 0 / 0.25);
+    box-shadow: var(--shadow-sheet);
     /* steht das Fenster in einer zentrierten Übung, erbt es sonst deren Ausrichtung */
     text-align: left;
   }

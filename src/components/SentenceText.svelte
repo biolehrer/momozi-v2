@@ -241,7 +241,7 @@
     padding: 1px 5px;
     border-radius: 6px;
     background: var(--surface);
-    box-shadow: 0 1px 4px rgb(0 0 0 / 0.18);
+    box-shadow: var(--shadow-card);
     z-index: 1;
   }
   .hz {

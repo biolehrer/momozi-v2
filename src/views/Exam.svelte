@@ -1750,7 +1750,7 @@
     border-radius: 22px;
     border: 1px solid var(--line);
     background: var(--surface);
-    box-shadow: 0 10px 34px rgb(0 0 0 / 0.08);
+    box-shadow: var(--shadow-float);
   }
   .part-window h1 {
     margin: 0;

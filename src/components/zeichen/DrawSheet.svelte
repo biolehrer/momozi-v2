@@ -225,7 +225,7 @@
     flex-direction: column;
     align-items: center;
     gap: 10px;
-    box-shadow: 0 16px 48px rgb(0 0 0 / 0.35);
+    box-shadow: var(--shadow-sheet);
     animation: sheet-pop 0.18s ease;
   }
   /* eigene Animation: .fade-in verschiebt per transform und würde die Zentrierung stören */
