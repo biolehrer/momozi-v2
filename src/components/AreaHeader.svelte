@@ -7,6 +7,7 @@
   // die Tab-Leiste reichen.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
+  import { glideTabs } from '../lib/glide'
   import { back, route } from '../lib/router.svelte'
 
   let {
@@ -38,7 +39,7 @@
       {#if actions}<div class="actions">{@render actions()}</div>{/if}
     </div>
     {#if tabs.length}
-      <nav class="tabs" aria-label={title}>
+      <nav class="tabs" aria-label={title} {@attach glideTabs}>
         {#each tabs as t (t.path)}
           <button
             class="tab"
@@ -107,10 +108,18 @@
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
+  /* gewählt nur in der Farbe, gleich fett, damit die Reiter beim Wechsel nicht springen; die Pille dahinter gleitet
+     (lib/glide.ts) und folgt beim Wischen dem Finger, bis sie steht, markiert sich der Reiter selbst */
   .tab.current {
     color: var(--accent);
     background: var(--accent-soft);
-    font-weight: 750;
+    transition: color var(--dur-snappy) ease;
+  }
+  .tabs:global(.glides) .tab.current {
+    background: transparent;
+  }
+  .tabs > :global(.seg-glide) {
+    box-shadow: none;
   }
   .tab:focus-visible {
     outline: 2px solid var(--accent);

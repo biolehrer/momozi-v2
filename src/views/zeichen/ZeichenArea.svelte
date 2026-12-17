@@ -22,12 +22,13 @@
   //   #/zeichen/baustein?p=…   ein Baustein
   //   #/zeichen/bausteine-ueben  Bausteine üben (Vollbild)
   // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen den Reitern wechselt man
-  // auch mit einem Wisch (lib/zeichen/swipe.ts); der Wechsel läuft wie ein Folienwechsel (lib/zeichen/slide.ts).
+  // auch mit einem Wisch, am Rechner mit Trackpad oder Pfeiltasten (lib/zeichen/tab-drag.ts); der Wechsel läuft wie ein Folienwechsel (lib/zeichen/slide.ts).
   import { onDestroy } from 'svelte'
   import { route } from '../../lib/router.svelte'
   import { initZeichen, zeichen } from '../../lib/zeichen/state.svelte'
-  import { sliding, switchTab } from '../../lib/zeichen/slide'
-  import { EDGE, swipeTarget, tabIndex } from '../../lib/zeichen/swipe'
+  import { sliding } from '../../lib/zeichen/slide'
+  import { tabIndex } from '../../lib/zeichen/swipe'
+  import { tabDrag } from '../../lib/zeichen/tab-drag'
   import BausteinPage from './BausteinPage.svelte'
   import BausteinQuiz from './BausteinQuiz.svelte'
   import Bausteine from './Bausteine.svelte'
@@ -58,38 +59,11 @@
     if (next !== '/zeichen' && !next.startsWith('/zeichen/')) lastTab = -1
   })
 
-  let area = $state<HTMLElement | null>(null)
-  let start: { x: number; y: number; t: number } | null = null
-
-  /** Nur Wische auf dem Bereich selbst; die in Feldern, Menüs und Fenstern (samt abgedunkeltem Grund) gehören dorthin */
-  function ownGesture(t: EventTarget | null): boolean {
-    if (!(t instanceof Element) || !area?.contains(t)) return true
-    return !!t.closest('input, textarea, select, [role="menu"], [role="dialog"], [data-backdrop]')
-  }
-
-  function onTouchStart(e: TouchEvent) {
-    const p = e.touches[0]
-    const inside = p.clientX > EDGE && p.clientX < innerWidth - EDGE
-    start =
-      e.touches.length === 1 && tabIndex(route.path) >= 0 && inside && !ownGesture(e.target)
-        ? { x: p.clientX, y: p.clientY, t: e.timeStamp }
-        : null
-  }
-
-  function onTouchEnd(e: TouchEvent) {
-    if (!start) return
-    const p = e.changedTouches[0]
-    const to = swipeTarget(route.path, p.clientX - start.x, p.clientY - start.y, e.timeStamp - start.t)
-    start = null
-    if (to) switchTab(to, route.path)
-  }
 </script>
 
 <svelte:head><title>Zeichen üben – Momozì 2</title></svelte:head>
 
-<svelte:window ontouchstart={onTouchStart} ontouchend={onTouchEnd} ontouchcancel={() => (start = null)} />
-
-<div class="area zeichen-area" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} bind:this={area}>
+<div class="area zeichen-area" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} {@attach tabDrag()}>
   {#if error}
     <div class="page stack">
       <p>„Zeichen üben“ konnte nicht laden: {error}</p>
@@ -124,40 +98,24 @@
 
 <style>
   /* ohne Folienwechsel: der neue Reiter gleitet herein, nach rechts gewechselt (Wisch nach links) von rechts, sonst von
-     links, und federt leicht nach */
+     links */
   .area {
     overflow-x: clip;
   }
   .slide-left :global(.page) {
-    animation: from-right 0.45s both;
+    animation: from-right var(--dur-calm) var(--spring-calm) both;
   }
   .slide-right :global(.page) {
-    animation: from-left 0.45s both;
+    animation: from-left var(--dur-calm) var(--spring-calm) both;
   }
   @keyframes from-right {
-    0% {
+    from {
       transform: translateX(100vw);
-      animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
-    }
-    70% {
-      transform: translateX(-8px);
-      animation-timing-function: ease-in-out;
-    }
-    100% {
-      transform: none;
     }
   }
   @keyframes from-left {
-    0% {
+    from {
       transform: translateX(-100vw);
-      animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
-    }
-    70% {
-      transform: translateX(8px);
-      animation-timing-function: ease-in-out;
-    }
-    100% {
-      transform: none;
     }
   }
   @media (prefers-reduced-motion: reduce) {

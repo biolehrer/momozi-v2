@@ -15,8 +15,9 @@
   import { course } from '../../lib/course.svelte'
   import { loadPinyinProgress } from '../../lib/pinyin/pinyin-progress.svelte'
   import { route } from '../../lib/router.svelte'
-  import { sliding, switchTab } from '../../lib/zeichen/slide'
-  import { EDGE, swipeTarget, tabIndex } from '../../lib/zeichen/swipe'
+  import { sliding } from '../../lib/zeichen/slide'
+  import { tabIndex } from '../../lib/zeichen/swipe'
+  import { tabDrag } from '../../lib/zeichen/tab-drag'
   import PinyinPath from './PinyinPath.svelte'
   import PinyinTable from './PinyinTable.svelte'
 
@@ -32,38 +33,11 @@
     if (next !== '/pinyin' && next !== '/pinyin/tabelle') lastTab = -1
   })
 
-  let area = $state<HTMLElement | null>(null)
-  let start: { x: number; y: number; t: number } | null = null
-
-  /** Nur Wische auf dem Bereich selbst; in der Tabelle (scrollt seitwärts) und in Fenstern nicht */
-  function ownGesture(t: EventTarget | null): boolean {
-    if (!(t instanceof Element) || !area?.contains(t)) return true
-    return !!t.closest('input, textarea, select, [role="menu"], [role="dialog"], [data-backdrop], .table-scroll')
-  }
-
-  function onTouchStart(e: TouchEvent) {
-    const p = e.touches[0]
-    const inside = p.clientX > EDGE && p.clientX < innerWidth - EDGE
-    start =
-      e.touches.length === 1 && tabIndex(route.path) >= 0 && inside && !ownGesture(e.target)
-        ? { x: p.clientX, y: p.clientY, t: e.timeStamp }
-        : null
-  }
-
-  function onTouchEnd(e: TouchEvent) {
-    if (!start) return
-    const p = e.changedTouches[0]
-    const to = swipeTarget(route.path, p.clientX - start.x, p.clientY - start.y, e.timeStamp - start.t)
-    start = null
-    if (to) switchTab(to, route.path)
-  }
 </script>
 
 <svelte:head><title>Pinyin – Momozì 2</title></svelte:head>
 
-<svelte:window ontouchstart={onTouchStart} ontouchend={onTouchEnd} ontouchcancel={() => (start = null)} />
-
-<div class="area pinyin-area" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} bind:this={area}>
+<div class="area pinyin-area" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} {@attach tabDrag()}>
   <PinyinNav />
   {#if !file}
     <div class="page">
@@ -81,35 +55,19 @@
     overflow-x: clip;
   }
   .slide-left :global(.page) {
-    animation: from-right 0.45s both;
+    animation: from-right var(--dur-calm) var(--spring-calm) both;
   }
   .slide-right :global(.page) {
-    animation: from-left 0.45s both;
+    animation: from-left var(--dur-calm) var(--spring-calm) both;
   }
   @keyframes from-right {
-    0% {
+    from {
       transform: translateX(100vw);
-      animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
-    }
-    70% {
-      transform: translateX(-8px);
-      animation-timing-function: ease-in-out;
-    }
-    100% {
-      transform: none;
     }
   }
   @keyframes from-left {
-    0% {
+    from {
       transform: translateX(-100vw);
-      animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
-    }
-    70% {
-      transform: translateX(8px);
-      animation-timing-function: ease-in-out;
-    }
-    100% {
-      transform: none;
     }
   }
   @media (prefers-reduced-motion: reduce) {

@@ -1589,21 +1589,17 @@ kbd.key {
   }
 }
 
-/* Folienwechsel zwischen den Reitern Schreiben und Decks unter „Zeichen üben“ und Etappen und Tabelle unter „Pinyin
-   üben“ (lib/zeichen/slide.ts; es ist immer nur einer der beiden Bereiche zu sehen): Seite und
-   Knopfleiste schieben sich gemeinsam zur Seite, die neue federt am Ende leicht nach. Kopfzeile und Tab-Leiste bekommen
-   nur eigene Namen, damit sie über der wandernden Seite liegen und stehen bleiben. Alles nur, solange data-slide gesetzt
-   ist; der Rest der Seite wechselt sofort. */
-:root[data-slide] .zeichen-area > .page,
-:root[data-slide] .pinyin-area > .page {
+/* Folienwechsel zwischen den Reitern unter „Zeichen üben“, „Pinyin üben“ und „Töne“ (lib/zeichen/slide.ts; es ist
+   immer nur einer der Bereiche zu sehen): Seite und Knopfleiste schieben sich gemeinsam zur Seite. Kopfzeile und
+   Tab-Leiste bekommen nur eigene Namen, damit sie über der wandernden Seite liegen und stehen bleiben. Alles nur,
+   solange data-slide gesetzt ist; der Rest der Seite wechselt sofort. */
+:root[data-slide] :is(.zeichen-area, .pinyin-area, .tone-area) > .page {
   view-transition-name: zeichen-page;
 }
-:root[data-slide] .zeichen-area > .dock,
-:root[data-slide] .pinyin-area > .dock {
+:root[data-slide] :is(.zeichen-area, .pinyin-area, .tone-area) > .dock {
   view-transition-name: zeichen-dock;
 }
-:root[data-slide] .zeichen-head,
-:root[data-slide] .pinyin-head {
+:root[data-slide] .area-head {
   view-transition-name: zeichen-head;
 }
 :root[data-slide] .tabbar {
@@ -1708,80 +1704,61 @@ kbd.key {
 :root[data-slide]::view-transition-old(root),
 :root[data-slide]::view-transition-new(root),
 :root[data-slide]::view-transition-group(zeichen-page),
-:root[data-slide]::view-transition-group(zeichen-dock) {
+:root[data-slide]::view-transition-group(zeichen-dock),
+:root[data-slide]::view-transition-group(zeichen-head),
+:root[data-slide]::view-transition-new(zeichen-head) {
   animation: none;
+}
+/* die Kopfzeile wird mit der Seite neu gebaut: gleich die neue zeigen, deren Reiter-Markierung lebt und weitergleitet
+   (lib/glide.ts, Übergabe) */
+:root[data-slide]::view-transition-old(zeichen-head) {
+  display: none;
 }
 /* Knopfleisten verschieden hoch: beide am unteren Rand */
 :root[data-slide]::view-transition-old(zeichen-dock),
 :root[data-slide]::view-transition-new(zeichen-dock) {
   inset-block: auto 0;
 }
+/* beide Seiten im Gleichschritt um eine Bildschirmbreite, ab da, wo der Finger losließ (--drag-x, sonst 0) */
 :root[data-slide='next']::view-transition-old(zeichen-page),
 :root[data-slide='next']::view-transition-old(zeichen-dock) {
-  animation: slide-out-left 0.5s both;
+  animation: slide-out-left var(--dur-calm) var(--spring-calm) both;
 }
 :root[data-slide='next']::view-transition-new(zeichen-page),
 :root[data-slide='next']::view-transition-new(zeichen-dock) {
-  animation: slide-in-right 0.5s both;
+  animation: slide-in-right var(--dur-calm) var(--spring-calm) both;
 }
 :root[data-slide='prev']::view-transition-old(zeichen-page),
 :root[data-slide='prev']::view-transition-old(zeichen-dock) {
-  animation: slide-out-right 0.5s both;
+  animation: slide-out-right var(--dur-calm) var(--spring-calm) both;
 }
 :root[data-slide='prev']::view-transition-new(zeichen-page),
 :root[data-slide='prev']::view-transition-new(zeichen-dock) {
-  animation: slide-in-left 0.5s both;
+  animation: slide-in-left var(--dur-calm) var(--spring-calm) both;
 }
-/* beide Seiten im Gleichschritt um eine ganze Bildschirmbreite: erst zügig, dann ein Stück zu weit und zurück */
 @keyframes slide-in-right {
-  0% {
-    transform: translateX(100vw);
-    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
-  }
-  70% {
-    transform: translateX(-8px);
-    animation-timing-function: ease-in-out;
-  }
-  100% {
-    transform: none;
+  from {
+    transform: translateX(calc(100vw + var(--drag-x, 0px)));
   }
 }
 @keyframes slide-out-left {
-  0% {
-    transform: none;
-    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  from {
+    transform: translateX(var(--drag-x, 0px));
   }
-  70% {
-    transform: translateX(calc(-100vw - 8px));
-    animation-timing-function: ease-in-out;
-  }
-  100% {
+  to {
     transform: translateX(-100vw);
   }
 }
 @keyframes slide-in-left {
-  0% {
-    transform: translateX(-100vw);
-    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
-  }
-  70% {
-    transform: translateX(8px);
-    animation-timing-function: ease-in-out;
-  }
-  100% {
-    transform: none;
+  from {
+    transform: translateX(calc(-100vw + var(--drag-x, 0px)));
   }
 }
 @keyframes slide-out-right {
-  0% {
-    transform: none;
-    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  from {
+    transform: translateX(var(--drag-x, 0px));
   }
-  70% {
-    transform: translateX(calc(100vw + 8px));
-    animation-timing-function: ease-in-out;
-  }
-  100% {
+  to {
     transform: translateX(100vw);
   }
 }
