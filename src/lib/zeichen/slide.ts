@@ -1,6 +1,7 @@
-// Wechsel zwischen den Reitern Schreiben und Decks unter „Zeichen üben“ (ebenso Etappen und Tabelle unter „Pinyin
-// üben“) wie ein Folienwechsel: Der alte Reiter schiebt sich zur Seite hinaus, der neue kommt von der anderen Seite
-// herein und federt am Ende leicht nach. Kopfzeile und Tab-Leiste bleiben stehen. Läuft über die View Transitions des Browsers (Animation in app.css, „Folienwechsel“): Für
+// Wechsel zwischen den Reitern Schreiben und Decks unter „Zeichen üben“ (ebenso unter „Pinyin üben“ und „Töne“) wie ein
+// Folienwechsel: Der alte Reiter schiebt sich zur Seite hinaus, der neue kommt von der anderen Seite herein, beide mit
+// der ruhigen Feder. Nach einem Wisch geht es dort weiter, wo der Finger losließ (--drag-x). Kopfzeile und Tab-Leiste
+// bleiben stehen. Läuft über die View Transitions des Browsers (Animation in app.css, „Folienwechsel“): Für
 // die Dauer des Wechsels steht die Richtung in data-slide an <html>, nur dann tragen Seite, Knopfleiste, Kopfzeile und
 // Tab-Leiste ihre Namen. Ohne View Transitions (ältere Browser) oder bei „Bewegung reduzieren“ wechselt der Reiter
 // sofort; ZeichenArea.svelte lässt die neue Seite dann nur hereingleiten.
@@ -13,8 +14,11 @@ export function sliding(): boolean {
   return typeof document !== 'undefined' && !!document.documentElement.dataset.slide
 }
 
-/** Zum Reiter `to` wechseln (vom Reiter `from`); ist eins davon kein Reiter, ein gewöhnlicher Seitenwechsel */
-export function switchTab(to: string, from: string) {
+/**
+ * Zum Reiter `to` wechseln (vom Reiter `from`); ist eins davon kein Reiter, ein gewöhnlicher Seitenwechsel. `dragX`:
+ * so weit (px) hatte der Finger die Seite schon geschoben.
+ */
+export function switchTab(to: string, from: string, dragX = 0) {
   if (to === from) return
   const a = tabIndex(from)
   const b = tabIndex(to)
@@ -26,11 +30,14 @@ export function switchTab(to: string, from: string) {
   }
   const dir = b > a ? 'next' : 'prev'
   root.dataset.slide = dir
+  root.style.setProperty('--drag-x', `${Math.round(dragX)}px`)
   const t = document.startViewTransition(async () => {
     go(to, { replace: true })
     await tick()
   })
   void t.finished.finally(() => {
-    if (root.dataset.slide === dir) delete root.dataset.slide
+    if (root.dataset.slide !== dir) return
+    delete root.dataset.slide
+    root.style.removeProperty('--drag-x')
   })
 }
