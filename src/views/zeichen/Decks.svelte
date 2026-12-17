@@ -117,6 +117,7 @@
         </button>
         <input
           type="checkbox"
+          switch
           class="switch"
           aria-label="{d.name} unter Meine Decks üben"
           checked={isActive(d.id)}
@@ -137,6 +138,7 @@
         </button>
         <input
           type="checkbox"
+          switch
           class="switch"
           aria-label="{s.name} unter Meine Decks üben"
           checked={isActive(s.id)}

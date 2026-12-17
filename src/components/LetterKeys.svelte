@@ -107,7 +107,7 @@
     cursor: pointer;
     touch-action: manipulation;
   }
-  .kb :global(.k:active:not(:disabled)) {
+  .kb :global(.k:global(.pressed):not(:disabled)) {
     background: var(--line);
   }
   .kb :global(.k:disabled) {

@@ -15,6 +15,8 @@
   // wie bei Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
   import { tick } from 'svelte'
   import Icon from './Icon.svelte'
+  import { glide } from '../lib/glide'
+  import { SNAPPY, enter, leave } from '../lib/motion'
   import { audio, offersVoice } from '../lib/audio/audio.svelte'
   import type { WordVoice } from '../lib/audio/audio-voice'
   import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin/pinyin-mode'
@@ -125,12 +127,12 @@
       >{/if}</button
   >
   {#if open}
-    <div class="panel" role="dialog" aria-label="Einstellungen" tabindex="-1" bind:this={panel} {onkeydown}>
+    <div class="panel" role="dialog" aria-label="Einstellungen" tabindex="-1" bind:this={panel} {onkeydown} in:enter={{ y: -6, scale: 0.9, spring: SNAPPY }} out:leave={{ y: -4, scale: 0.95 }}>
       <p class="title" id="quick-pinyin">Pinyin</p>
       {#if fixedPinyin !== undefined}
         <p class="fixed">{fixedPinyin ? 'Mit Pinyin' : 'Ohne Pinyin'}, für diesen Test gewählt</p>
       {:else}
-        <div class="seg" role="radiogroup" aria-labelledby="quick-pinyin">
+        <div class="seg" role="radiogroup" {@attach glide} aria-labelledby="quick-pinyin">
           {#each PINYIN_MODES as m (m)}
             {@const on = app.settings.pinyin === m}
             <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => choose(m)}>{LABEL[m]}</button>
@@ -146,12 +148,12 @@
             <span class="tone5">吗</span></span
           >
         </span>
-        <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
+        <input type="checkbox" switch class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
       </label>
       {#if voiceChoice}
         <div class="row stacked">
           <span class="label" id="quick-voice">Stimme</span>
-          <div class="seg" role="radiogroup" aria-labelledby="quick-voice">
+          <div class="seg" role="radiogroup" {@attach glide} aria-labelledby="quick-voice">
             {#each VOICES as v (v.id)}
               {@const on = app.settings.voice === v.id}
               <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => setVoice(v.id)}>{v.label}</button>
@@ -165,7 +167,7 @@
             <span class="label">Gerade nicht hören</span>
             <span class="note">{hearingNote}</span>
           </span>
-          <input type="checkbox" class="switch" checked={hearingPaused} onchange={(e) => onhearing(e.currentTarget.checked)} />
+          <input type="checkbox" switch class="switch" checked={hearingPaused} onchange={(e) => onhearing(e.currentTarget.checked)} />
         </label>
       {/if}
     </div>
@@ -211,7 +213,8 @@
     border: 1px solid var(--line);
     background: var(--surface);
     box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
-    animation: panel-in 0.14s ease-out;
+    /* wächst aus dem Zahnrad heraus und schrumpft dorthin zurück */
+    transform-origin: calc(100% - 24px) -6px;
   }
   .panel:focus {
     outline: none;
@@ -245,11 +248,15 @@
     font-weight: 600;
     cursor: pointer;
     touch-action: manipulation;
+    transition: color var(--dur-snappy) ease-out;
   }
   /* gewählte Stufe leicht in der Akzentfarbe hervorgehoben (wie in den Optionen) */
   .seg button[aria-checked='true'] {
-    background: var(--accent-soft);
     color: var(--accent);
+  }
+  /* bis die gleitende Markierung (lib/glide.ts) steht, markiert sich der Knopf selbst */
+  .seg:not(:global(.glides)) button[aria-checked='true'] {
+    background: var(--accent-soft);
     box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
   }
   .seg button:focus-visible {
@@ -309,11 +316,5 @@
   .switch:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
-  }
-  @keyframes panel-in {
-    from {
-      opacity: 0;
-      transform: translateY(-4px);
-    }
   }
 </style>

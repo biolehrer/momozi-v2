@@ -61,12 +61,12 @@
     cursor: zoom-in;
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
-    transition: transform 0.08s;
+    transition: transform var(--dur-release) var(--spring-snappy);
   }
   .thumb.panel {
     flex: 0 0 calc((100% - 16px) / 3);
   }
-  .thumb:active {
+  .thumb:global(.pressed) {
     transform: scale(0.97);
   }
   .thumb:focus-visible {

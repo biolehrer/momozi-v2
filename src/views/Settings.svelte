@@ -26,6 +26,8 @@
   import { sync } from '../lib/sync/auto.svelte'
   import { sinceText } from '../lib/sync/since'
   import type { Settings, Theme } from '../lib/types'
+  import { glide } from '../lib/glide'
+  import { disclose } from '../lib/disclose'
 
   /** Stand der App in Ortszeit, etwa „29.11.2026, 11:47“ */
   const built = new Date(__BUILD_TIME__).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })
@@ -170,14 +172,14 @@
   <div class="list">
     <div class="list-item stacked">
       <span class="label" id="pinyin-title">Pinyin über den Zeichen</span>
-      <div class="segmented" role="group" aria-labelledby="pinyin-title">
+      <div class="segmented" role="group" {@attach glide} aria-labelledby="pinyin-title">
         {#each pinyinModes as m (m.id)}
           <button aria-pressed={app.settings.pinyin === m.id} onclick={() => setPinyinMode(m.id)}>{m.label}</button>
         {/each}
       </div>
       <span class="muted small">{pinyinShown?.about}</span>
       {#if pinyinShown?.more}
-        <details class="more-about muted small">
+        <details class="more-about muted small" {@attach disclose}>
           <summary>Mehr</summary>
           {pinyinShown.more}
         </details>
@@ -194,7 +196,7 @@
         >
         <span class="muted small block">Jedes Zeichen in der Farbe seines Tons, das Pinyin bleibt grau.</span>
       </span>
-      <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => toggle('toneColors', e)} />
+      <input type="checkbox" switch class="switch" checked={app.settings.toneColors} onchange={(e) => toggle('toneColors', e)} />
     </label>
     <label class="list-item">
       <span class="grow">
@@ -204,7 +206,7 @@
           beim Einprägen. Auch ausgeschaltet zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.</span
         >
       </span>
-      <input type="checkbox" class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
+      <input type="checkbox" switch class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
     </label>
     <!-- Zeichen-Knoten im Lernpfad (course.svelte.ts) und Schreibübungen in den Runden (lib/lesson/writing.ts): bewusst mit Empfehlung, ihn an zu lassen -->
     <label class="list-item">
@@ -218,12 +220,12 @@
           und hören lernen wollen. „Zeichen üben“ bleibt in jedem Fall da.</span
         >
       </span>
-      <input type="checkbox" class="switch" checked={app.settings.zeichenInPath} onchange={(e) => toggle('zeichenInPath', e)} />
+      <input type="checkbox" switch class="switch" checked={app.settings.zeichenInPath} onchange={(e) => toggle('zeichenInPath', e)} />
     </label>
     <!-- Tastatur der Übung „Zeichen tippen“ (components/lesson/TypeWord.svelte) -->
     <div class="list-item stacked">
       <span class="label" id="keyboard-title">Tastatur beim Zeichen tippen</span>
-      <div class="segmented" role="group" aria-labelledby="keyboard-title">
+      <div class="segmented" role="group" {@attach glide} aria-labelledby="keyboard-title">
         {#each keyboards as k (k.id)}
           <button aria-pressed={app.settings.keyboard === k.id} onclick={() => chooseKeyboard(k.id)}>{k.label}</button>
         {/each}
@@ -244,7 +246,7 @@
     {#if voiceChoice}
       <div class="list-item stacked">
         <span class="label" id="voice-title">Stimme</span>
-        <div class="segmented" role="group" aria-labelledby="voice-title">
+        <div class="segmented" role="group" {@attach glide} aria-labelledby="voice-title">
           {#each voices as v (v.id)}
             <button aria-pressed={app.settings.voice === v.id} onclick={() => chooseVoice(v.id)}>{v.label}</button>
           {/each}
@@ -261,7 +263,7 @@
         <span class="label">Aussprache automatisch abspielen</span>
         <span class="muted small block">Für Bus und Bahn ausschalten – die Lautsprecher-Taste funktioniert weiter.</span>
       </span>
-      <input type="checkbox" class="switch" checked={app.settings.autoplay} onchange={(e) => toggle('autoplay', e)} />
+      <input type="checkbox" switch class="switch" checked={app.settings.autoplay} onchange={(e) => toggle('autoplay', e)} />
     </label>
   </div>
 
@@ -278,7 +280,8 @@
       </span>
       <input
         type="checkbox"
-        class="switch"
+        switch
+          class="switch"
         disabled={!app.settings.autoplay}
         checked={app.settings.autoplay && app.settings.cueSounds}
         onchange={(e) => toggle('cueSounds', e)}
@@ -295,7 +298,8 @@
       </span>
       <input
         type="checkbox"
-        class="switch"
+        switch
+          class="switch"
         disabled={!vibrates}
         checked={vibrates && app.settings.haptics}
         onchange={(e) => toggle('haptics', e)}
@@ -307,7 +311,7 @@
   <div class="list">
     <div class="list-item stacked">
       <span class="label" id="theme-title">Farbschema</span>
-      <div class="segmented" role="group" aria-labelledby="theme-title">
+      <div class="segmented" role="group" {@attach glide} aria-labelledby="theme-title">
         {#each themes as th (th.id)}
           <button aria-pressed={app.settings.theme === th.id} onclick={() => setTheme(th.id)}>{th.label}</button>
         {/each}
@@ -379,7 +383,7 @@
           bereit. Was du so schaffst, zählt: Danach bleibt alles davor offen.</span
         >
       </span>
-      <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
+      <input type="checkbox" switch class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
     </label>
     <button class="list-item" onclick={() => go('/sprechen')}>
       <span class="grow">
@@ -474,7 +478,7 @@
     padding-block: 14px;
     cursor: default;
   }
-  .list-item.stacked:active {
+  .list-item.stacked:global(.pressed) {
     background: transparent;
   }
   .more-about summary {

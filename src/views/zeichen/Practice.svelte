@@ -656,7 +656,7 @@
   }
   /* nacheinander von unten einblenden; die Verzögerung steht je Element in --d */
   .rise {
-    animation: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation: rise var(--dur-calm) var(--spring-calm) both;
     animation-delay: var(--d, 0s);
   }
   @keyframes rise {

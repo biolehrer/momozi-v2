@@ -99,7 +99,7 @@
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
-  .example:active {
+  .example:global(.pressed) {
     transform: translateY(2px);
     box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.16);
   }

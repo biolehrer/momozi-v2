@@ -247,8 +247,8 @@
   summary::-webkit-details-marker {
     display: none;
   }
-  summary:active {
-    background: var(--surface-2);
+  summary:global(.pressed) {
+    background: var(--press-tint);
   }
   summary:focus-visible {
     outline: 2px solid var(--accent);

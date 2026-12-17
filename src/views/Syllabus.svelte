@@ -290,8 +290,8 @@
   summary::-webkit-details-marker {
     display: none;
   }
-  summary:active {
-    background: var(--surface-2);
+  summary:global(.pressed) {
+    background: var(--press-tint);
   }
   summary:focus-visible {
     outline: 2px solid var(--accent);
@@ -469,8 +469,8 @@
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
-  .g-item:active {
-    background: var(--surface-2);
+  .g-item:global(.pressed) {
+    background: var(--press-tint);
   }
   .g-item:focus-visible {
     outline: 2px solid var(--accent);

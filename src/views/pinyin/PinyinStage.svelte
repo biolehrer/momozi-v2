@@ -614,7 +614,7 @@
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
-  .st:active {
+  .st:global(.pressed) {
     background: var(--accent-soft);
     color: var(--accent);
   }

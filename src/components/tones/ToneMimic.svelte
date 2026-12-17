@@ -217,9 +217,9 @@
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    transition: transform 0.08s;
+    transition: transform var(--dur-release) var(--spring-snappy);
   }
-  .mic:active {
+  .mic:global(.pressed) {
     transform: scale(0.94);
   }
   /* Pegel als Ring um die Aufnahmetaste */

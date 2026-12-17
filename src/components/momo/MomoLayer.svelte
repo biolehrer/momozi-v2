@@ -166,7 +166,7 @@
     color: var(--ink);
     transform-origin: 70px 100%;
     pointer-events: auto;
-    animation: b-in 0.26s cubic-bezier(0.2, 0.9, 0.3, 1.15) 0.32s both;
+    animation: b-in var(--dur-bouncy) var(--spring-bouncy) 0.32s both;
   }
   /* Spitze der Sprechblase zu Momos Kopf */
   .bubble::after {

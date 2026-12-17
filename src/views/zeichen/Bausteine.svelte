@@ -151,8 +151,8 @@
     color: inherit;
     cursor: pointer;
   }
-  .tile:active {
-    background: var(--surface-2);
+  .tile:global(.pressed) {
+    transform: scale(0.97);
   }
   .glyph {
     font-size: 2.6rem;

@@ -23,6 +23,7 @@
   import { shareLernstand } from '../lib/sync/share'
   import { sinceText } from '../lib/sync/since'
   import { importLernstand, lernstandText } from '../lib/sync/store'
+  import { glide } from '../lib/glide'
 
   /** jede halbe Minute neu, damit „vor 2 Min.“ stimmt */
   let now = $state(Date.now())
@@ -209,7 +210,7 @@
             Dein Lernstand gleicht sich dann von selbst zwischen deinen Geräten ab, etwa Handy und iPad: beim Öffnen der App
             und nach jeder Runde. Ohne Netz lernst du normal weiter.
           </span>
-          <div class="segmented" role="group" aria-label="Neue Sync-Kette oder Gerät hinzufügen">
+          <div class="segmented" role="group" {@attach glide} aria-label="Neue Sync-Kette oder Gerät hinzufügen">
             <button aria-pressed={role === 'first'} onclick={() => (role = 'first')}>Neue Sync-Kette</button>
             <button aria-pressed={role === 'second'} onclick={() => (role = 'second')}>Gerät hinzufügen</button>
           </div>

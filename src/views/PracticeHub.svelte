@@ -200,7 +200,7 @@
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
-  .review:active:not(:disabled) {
+  .review:global(.pressed):not(:disabled) {
     transform: translateY(2px);
     box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.16);
   }
@@ -310,8 +310,8 @@
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
-  button.tile:active {
-    background: var(--surface-2);
+  button.tile:global(.pressed) {
+    transform: scale(0.97);
   }
   .tile-icon {
     width: 50px;

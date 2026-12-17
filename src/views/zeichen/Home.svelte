@@ -417,8 +417,8 @@
     font-weight: 600;
     cursor: pointer;
   }
-  .sketch:active {
-    background: var(--surface-2);
+  .sketch:global(.pressed) {
+    background: var(--press-tint);
   }
   @media (hover: hover) and (pointer: fine) {
     .sketch:hover {

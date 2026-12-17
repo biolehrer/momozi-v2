@@ -397,10 +397,10 @@
     justify-content: center;
     cursor: pointer;
     transition:
-      transform 0.08s,
+      transform var(--dur-release) var(--spring-snappy),
       opacity 0.15s;
   }
-  .mic:active {
+  .mic:global(.pressed) {
     transform: scale(0.94);
   }
   .mic:disabled {

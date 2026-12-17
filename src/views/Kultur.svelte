@@ -126,8 +126,8 @@
   .level-head::-webkit-details-marker {
     display: none;
   }
-  .level-head:active {
-    background: var(--surface-2);
+  .level-head:global(.pressed) {
+    background: var(--press-tint);
   }
   .level-head:focus-visible {
     outline: 2px solid var(--accent);

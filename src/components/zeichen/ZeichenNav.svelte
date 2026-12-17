@@ -91,7 +91,7 @@
             <span class="block">{QUIZ_LABEL[t]}</span>
             <span class="muted small block">{QUIZ_HINT[t]}</span>
           </span>
-          <input type="checkbox" class="switch" checked={zeichen.settings.types[t]} onchange={(e) => toggleType(t, e.currentTarget)} />
+          <input type="checkbox" switch class="switch" checked={zeichen.settings.types[t]} onchange={(e) => toggleType(t, e.currentTarget)} />
         </label>
       {/each}
     </div>

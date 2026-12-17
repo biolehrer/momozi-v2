@@ -44,9 +44,9 @@
     transition:
       background 0.15s,
       border-color 0.15s,
-      transform 0.08s;
+      transform var(--dur-release) var(--spring-snappy);
   }
-  .syl:active:not(:disabled) {
+  .syl:global(.pressed):not(:disabled) {
     transform: scale(0.97);
   }
   .syl.active {

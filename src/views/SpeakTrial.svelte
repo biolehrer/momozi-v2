@@ -35,6 +35,7 @@
   import { app } from '../lib/state.svelte'
   import { coloredChars, toneClass } from '../lib/tones/tone-colors'
   import { spokenNumeric } from '../lib/pinyin/tone-shift'
+  import { glide } from '../lib/glide'
 
   const data = course.data!
 
@@ -369,7 +370,7 @@
     diesem Gerät und verschwinden, wenn du die Seite verlässt; „Aufnahme sichern“ speichert eine als Datei.
   </p>
 
-  <div class="segmented" role="group" aria-label="Übungsart">
+  <div class="segmented" role="group" {@attach glide} aria-label="Übungsart">
     {#each KINDS as k (k.id)}
       <button aria-pressed={kind === k.id} disabled={listening} onclick={() => setKind(k.id)}>{k.label}</button>
     {/each}
@@ -627,9 +628,9 @@
     transition:
       background 0.15s,
       color 0.15s,
-      transform 0.08s;
+      transform var(--dur-release) var(--spring-snappy);
   }
-  .round:active {
+  .round:global(.pressed) {
     transform: scale(0.94);
   }
   .round:disabled {
