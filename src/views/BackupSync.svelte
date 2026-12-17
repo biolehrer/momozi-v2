@@ -130,21 +130,19 @@
     }
   }
 
-  // Beenden: erst nachfragen (zweiter Tipp)
+  // Beenden: erst in einem Fenster nachfragen
   let confirm = $state<'' | 'stop' | 'wipe'>('')
   let stopError = $state('')
+  let stopping = $state(false)
   async function stop(wipe: boolean) {
-    const want = wipe ? 'wipe' : 'stop'
-    if (confirm !== want) {
-      confirm = want
-      return
-    }
     stopError = ''
+    stopping = true
     try {
       await stopSync(wipe)
     } catch (e) {
       stopError = message(e)
     }
+    stopping = false
     confirm = ''
   }
 
@@ -317,21 +315,18 @@
   {#if sync.configured}
     <p class="section-title">Synchronisieren beenden</p>
     <div class="list">
-      <button class="list-item danger" class:confirm={confirm === 'stop'} onclick={() => stop(false)}>
+      <button class="list-item danger" onclick={() => (confirm = 'stop')}>
         <span class="grow">
-          <span class="label block">{confirm === 'stop' ? 'Wirklich beenden? Noch einmal tippen' : 'Auf diesem Gerät beenden'}</span>
+          <span class="label block">Auf diesem Gerät beenden</span>
           <span class="muted small block">Der Lernstand hier bleibt. Deine anderen Geräte synchronisieren weiter.</span>
         </span>
       </button>
-      <button class="list-item danger" class:confirm={confirm === 'wipe'} onclick={() => stop(true)}>
+      <button class="list-item danger" onclick={() => (confirm = 'wipe')}>
         <span class="grow">
-          <span class="label block">{confirm === 'wipe' ? 'Wirklich löschen? Noch einmal tippen' : 'Beenden und Stand beim Dienst löschen'}</span>
+          <span class="label block">Beenden und Stand beim Dienst löschen</span>
           <span class="muted small block">Die Lernstände auf den Geräten bleiben. Beende vorher auf deinen anderen Geräten, sonst legen sie den Stand wieder an.</span>
         </span>
       </button>
-      {#if confirm}
-        <button class="list-item" onclick={() => (confirm = '')}><span class="grow">Abbrechen</span></button>
-      {/if}
     </div>
     {#if stopError}<p class="bad small" role="alert">{stopError}</p>{/if}
   {/if}
@@ -352,6 +347,23 @@
     fallback="Klappt nicht? Code abtippen"
     onfallback={() => ((scanning = false), (typing = true))}
   />
+{/if}
+
+{#if confirm}
+  {@const wipe = confirm === 'wipe'}
+  <Popup title={wipe ? 'Stand beim Dienst löschen?' : 'Synchronisieren beenden?'} sheet={!wipe} onclose={() => !stopping && (confirm = '')}>
+    <div class="ask">
+      <p>
+        {wipe
+          ? 'Synchronisieren endet, und der verschlüsselte Stand beim Sync-Dienst wird gelöscht. Die Lernstände auf den Geräten bleiben. Beende vorher auf deinen anderen Geräten, sonst legen sie den Stand wieder an.'
+          : 'Dieses Gerät synchronisiert nicht mehr. Der Lernstand hier bleibt, deine anderen Geräte synchronisieren weiter.'}
+      </p>
+      <div class="ask-row">
+        <button class="btn" onclick={() => (confirm = '')}>Abbrechen</button>
+        <button class="btn bad" class:sure={wipe} disabled={stopping} onclick={() => stop(wipe)}>{wipe ? 'Löschen' : 'Beenden'}</button>
+      </div>
+    </div>
+  </Popup>
 {/if}
 
 {#if ask}
@@ -458,8 +470,16 @@
   .danger .muted {
     color: var(--muted);
   }
-  .danger.confirm {
-    background: var(--bad-soft);
+  .ask-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  .btn.bad.sure {
+    background: var(--bad);
+    border-color: var(--bad);
+    color: var(--bg);
   }
   .foot {
     margin: 16px 2px 0;

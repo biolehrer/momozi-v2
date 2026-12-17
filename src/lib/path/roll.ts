@@ -169,8 +169,12 @@ export function stationDots(
   return xs.map((x, i) => ({ state: states[i] ?? 'locked', inView: x >= from && x <= to }))
 }
 
-/** so weit (px) über das Ende der Rolle hinaus ziehen, um zur nächsten zu kommen (am Anfang: zur vorigen) */
-export const PULL_NEED = 90
+/**
+ * so weit (px) über das Ende der Rolle hinaus ziehen, um zur nächsten zu kommen (am Anfang: zur vorigen); die ersten
+ * PULL_SLOP px zählen nicht, ein Wisch, der nur ans Ende wollte, bleibt so folgenlos
+ */
+export const PULL_NEED = 150
+export const PULL_SLOP = 40
 
 /**
  * Am Rand der Rolle weiterziehen: `dx` Weg des Fingers seit dem Aufsetzen (nach links negativ), `atStart`/`atEnd`: stand
@@ -178,7 +182,8 @@ export const PULL_NEED = 90
  * (1: genug, beim Loslassen geht es weiter).
  */
 export function rollPull(dx: number, atStart: boolean, atEnd: boolean): { dir: -1 | 0 | 1; share: number } {
-  if (atEnd && dx < 0) return { dir: 1, share: Math.min(1, -dx / PULL_NEED) }
-  if (atStart && dx > 0) return { dir: -1, share: Math.min(1, dx / PULL_NEED) }
+  const share = (d: number) => Math.min(1, Math.max(0, d - PULL_SLOP) / PULL_NEED)
+  if (atEnd && dx < 0) return { dir: 1, share: share(-dx) }
+  if (atStart && dx > 0) return { dir: -1, share: share(dx) }
   return { dir: 0, share: 0 }
 }
