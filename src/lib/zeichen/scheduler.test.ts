@@ -1,7 +1,7 @@
 import { createEmptyCard, fsrs, Rating, State, type Card } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
-import { calendarDays, GRADES, intervalAt, MAX_INTERVAL_DAYS, nextCard, recall, recallAt, RETENTION, scheduler, type Grade4 } from './scheduler'
+import { calendarDays, GRADES, GROWTH, intervalAt, MAX_INTERVAL_DAYS, nextCard, recall, recallAt, RETENTION, scheduler, type Grade4 } from './scheduler'
 
 const NOW = new Date('2026-12-05T10:00:00+01:00').getTime()
 const MIN = 60 * 1000
@@ -68,11 +68,11 @@ describe('Bewertung ohne Lernschritte in Minuten', () => {
 
   it('„Schwer“ holt eine gekonnte Karte nach vorne: halber Abstand statt längerem', () => {
     let card = nextCard(undefined, new Date(NOW), 3)
-    for (let i = 0; i < 3; i++) card = nextCard(card, new Date(card.due), 3)
+    for (let i = 0; i < 4; i++) card = nextCard(card, new Date(card.due), 3)
     const at = new Date(card.due).getTime()
     const last = new Date(card.last_review!).getTime()
     const elapsed = calendarDays(last, at)
-    expect(elapsed).toBeGreaterThan(120)
+    expect(elapsed).toBeGreaterThan(60)
     const hard = nextCard(card, new Date(at), 2)
     const plain = scheduler.next(card, new Date(at), 2).card
     // FSRS allein würde verlängern
@@ -103,6 +103,36 @@ describe('Bewertung ohne Lernschritte in Minuten', () => {
         at = new Date(card.due).getTime() + Math.floor(rng() * 3) * DAY
       }
     }
+  })
+
+  it('„Gut“ und „Leicht“ strecken den Abstand höchstens um GROWTH, Schwer < Gut < Leicht', () => {
+    expect(GROWTH).toEqual({ 3: 2.5, 4: 4 })
+    let card = nextCard(undefined, new Date(NOW), 3)
+    // vorher: 2, 10, 45, 150 Tage
+    const steps = [days(card, NOW)]
+    for (let i = 0; i < 4; i++) {
+      const at = new Date(card.due).getTime()
+      card = nextCard(card, new Date(at), 3)
+      steps.push(days(card, at))
+    }
+    expect(steps).toEqual([2, 5, 13, 33, 83])
+    // zuletzt vor 13 Tagen: Schwer 7, Gut 33 (FSRS allein 58), Leicht 52 (FSRS allein 95)
+    let c = nextCard(undefined, new Date(NOW), 3)
+    for (let i = 0; i < 2; i++) c = nextCard(c, new Date(c.due), 3)
+    const at = new Date(c.due).getTime()
+    expect(calendarDays(new Date(c.last_review!).getTime(), at)).toBe(13)
+    const [hard, good, easy] = ([2, 3, 4] as Grade4[]).map((g) => nextCard(c, new Date(at), g))
+    expect([hard, good, easy].map((x) => days(x, at))).toEqual([7, 33, 52])
+    for (const [g, x] of [[3, good], [4, easy]] as const) {
+      const plain = scheduler.next(c, new Date(at), g).card
+      expect(days(plain, at)).toBeGreaterThan(days(x, at))
+      // Gedächtniszustand wie bei FSRS, nur der Termin ist früher
+      expect(x.stability).toBe(plain.stability)
+      expect(x.difficulty).toBe(plain.difficulty)
+      expect(x.scheduled_days).toBe(days(x, at))
+    }
+    // neue Karten plant FSRS allein: Gut 2 Tage, Leicht rund 8
+    expect(days(nextCard(undefined, new Date(NOW), 4), NOW)).toBeGreaterThan(6)
   })
 
   it('höchstens ein Jahr Pause, auch nach vielen „Leicht“', () => {

@@ -13,6 +13,13 @@
 // trotzdem (nach 163 Tagen Pause auf ein Jahr); ein gekonntes Wort soll nach „Schwer“ aber früher wiederkommen.
 // Stabilität und Schwierigkeit rechnet FSRS wie gewohnt, die Karte kommt nur früher; dass die nächste Wiederholung dann
 // früh kommt, rechnet FSRS bei ihr ein (kleinerer Zuwachs).
+//
+// „Gut“ und „Leicht“ strecken den Abstand höchstens um einen festen Faktor (GROWTH), wie Anki mit seinem
+// Standard-Leichtigkeitsfaktor von 250 %: Aus 14 Tagen werden mit Gut höchstens 35, mit Leicht höchstens 56. FSRS allein
+// springt mit seinen Standardgewichten viel weiter (aus 10 Tagen werden mit Gut 45, aus 45 Tagen 150), weil es ein
+// Wort nach dem ersten „Gut“ als sehr leicht einstuft. Zwischen Schwer (halber Abstand) und Gut klaffte so eine Lücke
+// von 6 Tagen gegen 1,5 Monate. Auch hier rechnet FSRS Stabilität und Schwierigkeit wie gewohnt, die Karte kommt nur
+// früher, wenn FSRS weiter springen würde.
 import { createEmptyCard, default_w, fsrs, type Card, type Grade } from 'ts-fsrs'
 
 /** 1 Nochmal (nicht gewusst), 2 Schwer (gewusst, mit Mühe), 3 Gut, 4 Leicht (sofort und mühelos) */
@@ -36,15 +43,22 @@ export const scheduler = fsrs({
   relearning_steps: [],
 })
 
+/** „Gut“ und „Leicht“: höchstens so viel mal der Abstand seit der letzten Bewertung (siehe oben) */
+export const GROWTH = { 3: 2.5, 4: 4 } as const
+
 const DAY = 24 * 60 * 60 * 1000
 
-/** Karte nach einer Bewertung (neue Karte, wenn es noch keine gibt); „Schwer“ nach dem halben Abstand (siehe oben) */
+/**
+ * Karte nach einer Bewertung (neue Karte, wenn es noch keine gibt); „Schwer“ nach dem halben Abstand, „Gut“ und „Leicht“
+ * höchstens GROWTH-mal so weit (siehe oben). Beim ersten Mal und am selben Tag wie die letzte Bewertung plant FSRS allein.
+ */
 export function nextCard(card: Card | undefined, now: Date, grade: Grade4): Card {
   const prev = card ?? createEmptyCard(now)
   const next = scheduler.next(prev, now, grade as Grade).card
-  if (grade !== 2) return next
+  if (grade === 1) return next
   const elapsed = prev.last_review ? calendarDays(new Date(prev.last_review).getTime(), now.getTime()) : 0
-  const days = Math.max(1, Math.round(elapsed / 2))
+  if (grade !== 2 && elapsed < 1) return next
+  const days = grade === 2 ? Math.max(1, Math.round(elapsed / 2)) : Math.round(GROWTH[grade] * elapsed)
   const due = new Date(now.getTime() + days * DAY)
   return due.getTime() < new Date(next.due).getTime() ? { ...next, due, scheduled_days: days } : next
 }

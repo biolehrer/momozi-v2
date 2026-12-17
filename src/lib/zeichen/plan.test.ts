@@ -4,6 +4,7 @@ import { makeRng } from '../rng'
 import { wordKey, type Word } from '../types'
 import {
   cardId,
+  CREDIT_GROWTH,
   CREDIT_RETENTION,
   dayString,
   dueOf,
@@ -366,29 +367,33 @@ describe('fehlerfreies Zeichnen schiebt Töne und Pinyin nach hinten (CREDIT_RET
   /** Karte mit Stabilität s Tagen, zuletzt vor `ago` Tagen mit `grade` bewertet, laut FSRS fällig in `due` Tagen */
   const card = (type: QuizType, s: number, ago: number, due: number, grade?: Grade4): CardRecord => {
     const c = record(nihao, type, NOW + due * DAY, State.Review)
-    return { ...c, grade, fsrs: { ...c.fsrs, stability: s, difficulty: 5, reps: 3, last_review: new Date(NOW - ago * DAY) } }
+    return { ...c, grade, fsrs: { ...c.fsrs, stability: s, difficulty: 5, reps: 3, scheduled_days: ago + due, last_review: new Date(NOW - ago * DAY) } }
   }
   const write = (clean: boolean): CardRecord => ({ ...card('write', 46, 5, 41, 3), clean })
   const later = (type: QuizType) => card(type, 20, 5, 15, 3)
   const pick = (existing: (CardRecord | undefined)[], types = TYPES) => pickForWord(types, existing, NOW).map((p) => p.type)
 
-  it('streckt den Abstand gut aufs Dreifache: man weiß sie dann noch zu 80 % statt 90 %', () => {
+  it('streckt den Abstand bis 80 % statt 90 %, höchstens um die Hälfte (CREDIT_GROWTH)', () => {
     const tone = card('tone', 11, 0, 11, 3)
     expect(targetOf(tone, write(true))).toBe(CREDIT_RETENTION)
     expect(targetOf(tone, write(false))).toBe(RETENTION)
     expect(dueOf(tone, write(false))).toBe(NOW + 11 * DAY)
-    expect(dueOf(tone, write(true))).toBe(NOW + 36 * DAY)
+    // bei 80 % wären es 36 Tage, die Grenze lässt 17 zu
     expect(recall(36, 11)).toBeCloseTo(CREDIT_RETENTION, 2)
+    expect(CREDIT_GROWTH).toBe(1.5)
+    expect(dueOf(tone, write(true))).toBe(NOW + 17 * DAY)
+    // früh geplant (Grenze für Gut in scheduler.ts): 80 % erst nach 36 Tagen, die Grenze lässt 6 statt 4 zu
+    expect(dueOf(card('tone', 11, 0, 4, 3), write(true))).toBe(NOW + 6 * DAY)
     // nie früher, als FSRS sie geplant hat
     const late = card('pinyin', 1.18, 0, 6, 3)
     expect(dueOf(late, write(true))).toBe(NOW + 6 * DAY)
   })
 
-  it('heute laut FSRS fällige Töne kommen nach fehlerfreiem Zeichnen noch nicht, nach 36 Tagen schon', () => {
+  it('heute laut FSRS fällige Töne kommen nach fehlerfreiem Zeichnen noch nicht, nach 17 Tagen schon', () => {
     const tone = card('tone', 11, 11, 0, 3)
     expect(pick([write(false), later('pinyin'), tone, later('meaning')])).toEqual(['tone'])
     expect(pick([write(true), later('pinyin'), tone, later('meaning')])).toEqual([])
-    expect(pick([write(true), later('pinyin'), card('tone', 11, 36, -25, 3), later('meaning')])).toEqual(['tone'])
+    expect(pick([write(true), later('pinyin'), card('tone', 11, 17, -6, 3), later('meaning')])).toEqual(['tone'])
     expect(pick([write(true), card('pinyin', 11, 11, 0, 4), later('tone'), later('meaning')])).toEqual([])
   })
 

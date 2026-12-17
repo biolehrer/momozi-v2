@@ -2,7 +2,7 @@ import { createEmptyCard, State } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import { comeback, comebackLong, comebacks, comebackShort, rated, type Comeback, type ComebackInput } from './comeback'
-import { CREDIT_RETENTION, dayDiff, dueOf, isDue, startOfDay } from './plan'
+import { CREDIT_GROWTH, CREDIT_RETENTION, dayDiff, dueOf, isDue, startOfDay } from './plan'
 import { GRADES, intervalAt, type Grade4 } from './scheduler'
 import type { CardRecord, QuizType } from './types'
 
@@ -152,8 +152,10 @@ describe('comeback: wann die Karte nach der Bewertung wiederkommt', () => {
       const plain = comeback(input(card, type), 3) as number
       const credited = comeback(input(card, type, { write }), 3) as number
       const saved = rate(card, type, 3, NOW)
-      expect(credited).toBe(Math.max(plain, intervalAt(saved.fsrs.stability, CREDIT_RETENTION)))
-      expect(credited / plain).toBeGreaterThan(2.5)
+      const stretched = Math.min(intervalAt(saved.fsrs.stability, CREDIT_RETENTION), Math.round(saved.fsrs.scheduled_days * CREDIT_GROWTH))
+      expect(credited).toBe(Math.max(plain, stretched))
+      expect(credited / plain).toBeGreaterThan(1.2)
+      expect(credited / plain).toBeLessThanOrEqual(CREDIT_GROWTH + 0.05)
     }
     const meaning = grown('meaning', [3, 3, 3])
     expect(comeback(input(meaning, 'meaning', { write }), 3)).toBe(comeback(input(meaning, 'meaning'), 3))
