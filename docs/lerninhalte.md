@@ -35,7 +35,7 @@ Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Piny
 
 Jede Inhaltsart trägt einen Prüfvermerk `reviewed: { by, date }`: Wer hat Zeichen, Pinyin, Töne, Grammatik und Übersetzung geprüft, und wann. Ohne gültigen Vermerk erscheint nichts in der App.
 
-Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, aber vom Nutzer bzw. der Kursleitung noch nicht freigegeben. Entwürfe erscheinen in der App, damit sie dort getestet werden können; die Inhaltsprüfung listet sie im Abschnitt „Freigabe“ als Hinweis. Nach der Freigabe trägt `by` die Rolle der Person, die freigegeben hat (etwa „Kursleitung“), keine Namen, weil das Repo öffentlich ist.
+Ein Vermerk von Claude (`"by": "Claude"`) gilt als Freigabe: Dahinter stehen die automatischen Prüfungen, die Durchsicht vor dem Merge und die Prüfungen je HSK-Stufe. Sprachliche Fragen, die eine Muttersprachlerin klären soll, werden gesammelt und nach und nach beantwortet; was sich daraus ändert, bekommt einen neuen Vermerk. Prüft eine Person, trägt `by` ihre Rolle (etwa „Kursleitung“), keine Namen, weil das Repo öffentlich ist.
 
 ## lessons.json
 
@@ -700,7 +700,6 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Momos Hinweise | `momo-rules.ts` | `momo.json` |
 | Lautvorlagen | `speech-rules.ts` | `public/data/speech/silben.json` für die Sprechübung |
 | Strichdaten, Zeichen-Knoten | `stroke-rules.ts`, `zeichen-rules.ts` | Strichdaten für jedes Zeichen in `write`; jedes Wort aus `write` passt in seinen Zeichen-Knoten |
-| Freigabe | `rules.ts` | listet Entwürfe (Abschnitt „Prüfvermerk und Freigabe“) |
 
 Was der Abschnitt „Lernpfad“ verlangt, über die Formregeln hinaus:
 

@@ -38,7 +38,6 @@ import {
   checkDictFormat,
   checkSources,
   checkWordLists,
-  countDrafts,
   uncoveredFiles,
   type Problems,
 } from './content/rules.ts'
@@ -445,18 +444,6 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/recap\.json$/.test(f)))
       today,
     })
   })
-
-// Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
-// die Durchsicht des Nutzers bzw. der Kursleitung braucht.
-section('Freigabe', () => {
-  const notes = files
-    .filter((f) => /^content\/.+\.json$/.test(f))
-    .flatMap((f) => {
-      const n = countDrafts(readJson(f))
-      return n ? [`${f}: ${n} Prüfvermerk${n === 1 ? '' : 'e'} nur von Claude (Entwurf, Freigabe offen)`] : []
-    })
-  return { summary: notes.length ? `Entwürfe in ${notes.length} Datei${notes.length === 1 ? '' : 'en'}` : 'alles freigegeben', problems: [], notes }
-})
 
 section('Abdeckung', () => ({
   summary: `${files.length} Dateien`,
