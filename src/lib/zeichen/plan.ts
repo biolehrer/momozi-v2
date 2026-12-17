@@ -136,14 +136,18 @@ export const WAIT_MARGIN = 0.05
 /**
  * Fehlerfreies Zeichnen zählt für Töne und Pinyin desselben Wortes mit (Zeichnen hat Vorrang). Wurde das Wort zuletzt
  * fehlerfrei und mit Gut oder Leicht geschrieben, kommen seine Töne und sein Pinyin erst, wenn man sie laut FSRS nur
- * noch mit dieser Wahrscheinlichkeit weiß statt mit 90 % (RETENTION). Das streckt ihre Abstände gut aufs Dreifache: aus
- * 11 Tagen werden 36, aus 46 Tagen 153.
+ * noch mit dieser Wahrscheinlichkeit weiß statt mit 90 % (RETENTION), höchstens aber CREDIT_GROWTH-mal so spät wie
+ * geplant: aus 35 Tagen werden 52. Ohne diese Grenze käme Pinyin nach „Gut“ erst in 5 Monaten, nach „Schwer“ (keine
+ * Gutschrift) in einer Woche.
  * Beim Schreiben sieht man das Pinyin und hört das Wort, eine Abfrage der Töne ist es aber nicht. Darum bleiben
  * Stabilität und Schwierigkeit dieser Karten, wie FSRS sie aus ihren eigenen Antworten rechnet; nur ihr Termin rückt
  * nach hinten, wie bei einer niedrigeren Zielerinnerung. Nach „Nochmal“ oder „Schwer“ bei Tönen oder Pinyin gilt das
  * nicht: Dann kommen sie wie geplant, bis man sie wieder mit Gut oder Leicht wusste. Die Bedeutung bleibt eigenständig.
  */
 export const CREDIT_RETENTION = 0.8
+
+/** Gutschrift für Töne und Pinyin: höchstens so viel mal der geplante Abstand (CREDIT_RETENTION) */
+export const CREDIT_GROWTH = 1.5
 
 /**
  * Neue Abfragearten eines Wortes (nach dem Kennenlernen noch nie abgefragt) kommen ab dem Tag nach dem Kennenlernen auf
@@ -164,11 +168,12 @@ export function targetOf(c: CardRecord, write?: CardRecord): number {
   return credited(c, write) ? CREDIT_RETENTION : RETENTION
 }
 
-/** Termin einer Karte in ms: wie FSRS ihn geplant hat, Töne und Pinyin nach fehlerfreiem Schreiben später (CREDIT_RETENTION) */
+/** Termin einer Karte in ms: wie FSRS ihn geplant hat, Töne und Pinyin nach fehlerfreiem Schreiben später (CREDIT_RETENTION, CREDIT_GROWTH) */
 export function dueOf(c: CardRecord, write?: CardRecord): number {
   const due = new Date(c.fsrs.due).getTime()
   if (!credited(c, write) || !c.fsrs.last_review) return due
-  return Math.max(due, new Date(c.fsrs.last_review).getTime() + intervalAt(c.fsrs.stability, CREDIT_RETENTION) * DAY)
+  const days = Math.min(intervalAt(c.fsrs.stability, CREDIT_RETENTION), Math.round(c.fsrs.scheduled_days * CREDIT_GROWTH))
+  return Math.max(due, new Date(c.fsrs.last_review).getTime() + days * DAY)
 }
 
 /** Beginn des Tages (Gerätezeit) in ms */

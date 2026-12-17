@@ -241,9 +241,9 @@ describe('Simulation: 60 Tage tägliches Üben', () => {
       expect(days.get(introDay.get(k)!)).toBe(1)
       expect(Math.max(...days.values())).toBeLessThanOrEqual(2)
       // bisher kam ein neues Wort am ersten Tag allein bis zu 15-mal. Jetzt je Abfrageart in 60 Tagen mit „Leicht“
-      // ein- bis zweimal (8 und 66 Tage Abstand), mit „Gut“ zwei- bis viermal (2, 11, 46 Tage; Töne und Pinyin nach
-      // fehlerfreiem Zeichnen 8 und 36 Tage)
-      expect(answers.filter((a) => a.key === k).length).toBeLessThanOrEqual(kind === 'leicht' ? 8 : 14)
+      // zwei- bis dreimal (8 und 32 Tage Abstand, GROWTH in scheduler.ts), mit „Gut“ vier- bis fünfmal (2, 5, 13, 33
+      // Tage; Töne und Pinyin nach fehlerfreiem Zeichnen bis zu anderthalbmal so lange)
+      expect(answers.filter((a) => a.key === k).length).toBeLessThanOrEqual(kind === 'leicht' ? 10 : 18)
     }
   })
 
