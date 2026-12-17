@@ -601,6 +601,14 @@ h2 {
   hyphens: auto;
 }
 
+/* Fortschritt eines Fensters, das aus seinem Knopf morpht (components/Popup.svelte); angemeldet, damit es weich
+   zwischen den Schritten der Animation läuft und an den Inhalt vererbt wird */
+@property --morph {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 1;
+}
+
 /* ---------- Tasten ---------- */
 
 .btn {

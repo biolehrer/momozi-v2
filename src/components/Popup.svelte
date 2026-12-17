@@ -25,7 +25,9 @@
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { backdropFade, dragStarts, endVelocity, sheetCloses, sheetOffset, type Sample } from '../lib/sheet-swipe'
-  import { enter, leave, still, veil } from '../lib/motion'
+  import type { TransitionConfig } from 'svelte/transition'
+  import { CALM, EXIT_MORPH, enter, leave, still, veil } from '../lib/motion'
+  import { clearShadow, cornerRadius, morphAt, morphStart } from '../lib/morph'
 
   let {
     title,
@@ -51,33 +53,65 @@
 
   /**
    * Kommen und Gehen (lib/motion.ts): Das Fenster unten am Handy fährt von unten herein und wieder hinaus (auch aus
-   * der gezogenen Lage heraus), das Fenster in der Mitte wächst leicht und sinkt beim Schließen zurück.
-   */
-  /**
-   * Mittiges Fenster, per Klick oder Tipp geöffnet: Es wächst aus seinem Knopf heraus (der Knopf ist der Fixpunkt der
-   * Vergrößerung), der Inhalt blendet kurz danach ein; beim Schließen schrumpft es dorthin zurück. Ohne Knopf (Tastatur)
-   * kommt es von etwas unterhalb.
+   * der gezogenen Lage heraus). Das Fenster in der Mitte morpht aus dem Knopf, der es geöffnet hat (lib/morph.ts): Es
+   * beginnt in dessen Form, Farbe und Ecken, wächst zum Fenster, und der Inhalt blendet beim Wachsen ein; der Knopf ist
+   * so lange weg, als wäre er zum Fenster geworden. Beim Schließen läuft es zurück in den Knopf. Ohne Knopf (Tastatur)
+   * kommt es leicht wachsend von etwas unterhalb.
    */
   let origin: HTMLElement | null = null
-  function aim(node: HTMLElement, from: HTMLElement) {
-    const r = node.getBoundingClientRect()
+  function morph(node: HTMLElement, from: HTMLElement, out: boolean): TransitionConfig {
+    const base = getComputedStyle(node).transform
+    const to = node.getBoundingClientRect()
     const b = from.getBoundingClientRect()
-    node.style.transformOrigin = `${Math.round(b.left + b.width / 2 - r.left)}px ${Math.round(b.top + b.height / 2 - r.top)}px`
+    const look = getComputedStyle(from)
+    const start = morphStart(b, to, cornerRadius(look.borderTopLeftRadius, b.width, b.height))
+    const own = getComputedStyle(node)
+    const radius = parseFloat(own.borderTopLeftRadius) || 0
+    const shadow = own.boxShadow
+    // Haut in der Farbe des Knopfs: deckt am Anfang das Fenster, verblasst, während es wächst
+    const skin = document.createElement('span')
+    skin.className = 'morph-skin'
+    if (!/rgba\(.*,\s*0\)|transparent/.test(look.backgroundColor)) skin.style.background = look.backgroundColor
+    node.append(skin)
+    from.style.opacity = '0'
+    const ms = out ? EXIT_MORPH.ms : CALM.ms
+    setTimeout(() => {
+      skin.remove()
+      if (out) from.style.opacity = ''
+    }, ms)
+    // der Beschnitt verdeckt den Schatten; er wartet durchsichtig und blendet am Ende weich dazu
+    if (!out && shadow !== 'none')
+      node.animate([{ boxShadow: clearShadow(shadow) }, { boxShadow: shadow }], { duration: 260, delay: ms - 60, easing: 'ease-out', fill: 'backwards' })
+    return {
+      duration: ms,
+      easing: out ? EXIT_MORPH.ease : CALM.ease,
+      css: (p) => {
+        const f = morphAt(p, start, radius)
+        return (
+          `transform: ${base === 'none' ? '' : base} translate(${f.x}px, ${f.y}px) scale(${f.scale}); ` +
+          `clip-path: inset(${f.insetY}px ${f.insetX}px round ${f.radius}px); --morph: ${Math.round(p * 1000) / 1000}`
+        )
+      },
+    }
+  }
+  /** der Knopf kommt zurück, falls das Fenster ohne Schließen-Bewegung verschwindet (etwa mit seiner Seite) */
+  function restore() {
+    return () => {
+      if (origin) origin.style.opacity = ''
+    }
   }
   function come(node: HTMLElement) {
     if (swipeable()) return enter(node, { y: 'calc(100% + 120px)', opacity: 1 })
     origin = opener()
     if (!origin || still()) return enter(node, { y: 16, scale: 0.92 })
-    aim(node, origin)
-    for (const part of node.children)
-      (part as HTMLElement).animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: 220, delay: 90, easing: 'ease-out', fill: 'backwards' })
-    return enter(node, { scale: 0.18 })
+    return morph(node, origin, false)
   }
   function go(node: HTMLElement) {
     if (swipeable()) return leave(node, { y: 'calc(100% + 120px)', opacity: 1 })
     if (origin?.isConnected && !still()) {
-      aim(node, origin)
-      return leave(node, { scale: 0.3 })
+      const r = origin.getBoundingClientRect()
+      if (r.width && r.bottom > 0 && r.top < innerHeight) return morph(node, origin, true)
+      origin.style.opacity = ''
     }
     return leave(node, { y: 8, scale: 0.95 })
   }
@@ -198,6 +232,7 @@
   out:go
   {@attach fingerSwipe}
   {@attach holdPage}
+  {@attach restore}
 >
   <!-- Griff und Kopfzeile: mit der Maus zum Wegwischen (nur am Handy-Format, siehe down); der Finger zieht überall -->
   <div class="head" role="presentation" onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>
@@ -232,6 +267,19 @@
     box-shadow: var(--shadow-sheet);
     /* steht das Fenster in einer zentrierten Übung, erbt es sonst deren Ausrichtung */
     text-align: left;
+  }
+  /* beim Morphen aus dem Knopf (--morph 0 → 1): Inhalt blendet in der zweiten Hälfte ein, die Haut in der Farbe
+     des Knopfs verblasst in der ersten */
+  .popup > :not(:global(.morph-skin)) {
+    opacity: clamp(0, calc((var(--morph, 1) - 0.35) * 2.2), 1);
+  }
+  .popup > :global(.morph-skin) {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: clamp(0, calc(1 - var(--morph, 1) * 2.4), 1);
   }
   .head {
     display: flex;

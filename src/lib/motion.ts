@@ -49,6 +49,9 @@ export const SNAPPY = spring(0.3, 0.25)
 /** kleine Bestätigungen (--spring-bouncy, --dur-bouncy) */
 export const BOUNCY = spring(0.38, 0.35)
 
+/** Fenster läuft zurück in seinen Knopf (Popup.svelte, lib/morph.ts): schneller als herein, ohne Überschwingen */
+export const EXIT_MORPH = spring(0.3, 0)
+
 /** Gehen: zügig, wird schneller (--ease-exit, --dur-exit) */
 export const EXIT_MS = 180
 export const exitEase: EasingFunction = (p) => 0.4 * p + 0.6 * p * p
