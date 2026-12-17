@@ -20,6 +20,7 @@
   import { app, initApp } from './lib/state.svelte'
   import { dbState } from './lib/db-state.svelte'
   import { initSync } from './lib/sync/auto.svelte'
+  import { ScrollMemory, restoreScroll } from './lib/scroll-memory'
   import Aussprache from './views/Aussprache.svelte'
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
@@ -79,7 +80,12 @@
     // Seiten, deren Inhalt auf den Bildschirm passt (Üben, Zeichen …), lassen sich nicht verschieben wie eine Webseite
     // (html.fits in app.css); wird der Inhalt länger (große Schrift, aufgeklappte Liste), scrollt sie wieder
     window.addEventListener('resize', checkFit)
+    // Lage der Seite fürs Zurückkommen (scroll-memory.ts); gemessen beim Scrollen, weil beim Seitenwechsel die alte
+    // Seite schon fort ist
+    const onScroll = () => (lastY = window.scrollY)
+    window.addEventListener('scroll', onScroll, { passive: true })
     return () => {
+      window.removeEventListener('scroll', onScroll)
       window.removeEventListener('keydown', onKey, true)
       window.removeEventListener('pointerdown', onPointer, true)
       window.removeEventListener('resize', checkFit)
@@ -150,14 +156,26 @@
     else if (route.path === '/woerter') go('/zeichen/woerter', { replace: true })
   })
 
+  /** Scrollposition je Seite: zurück und beim Reiterwechsel wieder dort, wo man war; neu geöffnet oben */
+  const scrolls = new ScrollMemory()
+  let shownKey = ''
+  let lastY = 0
+
   $effect(() => {
-    void viewKey
-    window.scrollTo(0, 0)
-    // neue Seite: erst wieder scrollen lassen, dann nachmessen, sobald sie steht
-    document.documentElement.classList.remove('fits')
-    requestAnimationFrame(() => requestAnimationFrame(checkFit))
-    // Momos Hinweis gehört zur Seite, auf der er kam
-    dismissMomo()
+    const key = viewKey
+    untrack(() => {
+      if (shownKey) scrolls.leave(shownKey, lastY)
+      shownKey = key
+      const y = scrolls.arrive(key, route.nav)
+      window.scrollTo(0, 0)
+      lastY = 0
+      // neue Seite: erst wieder scrollen lassen, dann nachmessen, sobald sie steht
+      document.documentElement.classList.remove('fits')
+      if (y > 0) restoreScroll(y)
+      else requestAnimationFrame(() => requestAnimationFrame(checkFit))
+      // Momos Hinweis gehört zur Seite, auf der er kam
+      dismissMomo()
+    })
   })
 
   // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion,
