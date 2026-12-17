@@ -1,0 +1,94 @@
+// Prüft die Regeln zum Wiederholen und Steigern innerhalb einer Stufe (reuse-rules.ts) an kleinen gebauten Stufen.
+import { describe, expect, it } from 'vitest'
+import { checkReuse, type ReuseLevel } from './reuse-rules.ts'
+
+const W = (s: string) => `${s}|x1`
+const S = (lesson: string, n: number, ...words: string[]) => ({ id: `${lesson}-s${n}`, words: words.map(W) })
+const text = (id: string, chars: number) => ({ id, lines: [{ zh: '好'.repeat(chars) }] })
+
+/** Stufe mit Lektionen in 2 Einheiten; l1 führt 把 mit Karte g1 ein, l2b und l4 bringen keine neuen Wörter */
+function level(n: number, opts: { later?: number; test?: boolean; podcasts?: number[] } = {}): ReuseLevel {
+  const p = `h${n}`
+  const later = opts.later ?? 3
+  const sentences = [
+    S(`${p}-l1`, 1, '把', '书'),
+    S(`${p}-l1`, 2, '把', '书'),
+    S(`${p}-l1`, 3, '把', '书'),
+    ...[`${p}-l2`, `${p}-l3`, `${p}-l4`].map((l, i) => (i < later ? S(l, 1, '把', '旧') : S(l, 1, '旧'))),
+    S(`${p}-l2`, 2, '新'),
+    S(`${p}-l3`, 2, '新'),
+    S(`${p}-l4`, 2, '新'),
+  ]
+  const pod = opts.podcasts ?? [10, 10, 10, 20, 20, 20]
+  return {
+    level: n,
+    units: [
+      {
+        id: `${p}-u1`,
+        lessons: [
+          { id: `${p}-l1`, kind: 'neu', words: [W('把'), W('书')], parts: [{ words: [W('把'), W('书')], grammar: `${p}-g1` }] },
+          { id: `${p}-l2`, kind: 'neu', words: [W('新')] },
+          { id: `${p}-l2b`, kind: 'neu', words: [] },
+          ...pod.slice(0, 3).map((_, i) => ({ id: `${p}-pc${i + 1}`, kind: 'podcast' })),
+        ],
+      },
+      {
+        id: `${p}-u2`,
+        lessons: [
+          { id: `${p}-l3`, kind: 'neu', words: [W('旧')] },
+          { id: `${p}-l4`, kind: 'neu', words: [] },
+          ...pod.slice(3).map((_, i) => ({ id: `${p}-pc${i + 4}`, kind: 'podcast' })),
+          ...(opts.test === false ? [] : [{ id: `${p}-l5`, kind: 'test' }]),
+        ],
+      },
+    ],
+    sentences,
+    grammar: [{ id: `${p}-g1`, title: 'Der 把-Satz', patterns: [{ form: 'A + 把 + Ding + Verb' }] }],
+    podcasts: pod.map((c, i) => text(`${p}-pc${i + 1}`, c)),
+  }
+}
+
+describe('checkReuse', () => {
+  it('lässt eine Stufe durch, die Neues wiederholt und längere Texte hat', () => {
+    const r = checkReuse([level(4)])
+    expect(r.problems).toEqual([])
+    expect(r.notes).toEqual([])
+  })
+
+  it('meldet ab HSK 4 eine Regelkarte, die zu selten wiederkommt, und Wörter in zu wenigen Sätzen', () => {
+    const r = checkReuse([level(4, { later: 2 })])
+    expect(r.problems).toContain('HSK 4, Regelkarte in weniger als 3 späteren Lektionen: h4-g1 Der 把-Satz (把: 2)')
+    expect(r.problems.some((p) => p.includes('neues Wort in weniger als 3 Lernsätzen') && p.includes('旧'))).toBe(false)
+  })
+
+  it('gibt bei älteren Stufen nur Hinweise', () => {
+    const r = checkReuse([level(3, { later: 0 })])
+    expect(r.problems).toEqual([])
+    expect(r.notes.some((n) => n.startsWith('HSK 3 (vor diesen Regeln gebaut), Regelkarte'))).toBe(true)
+  })
+
+  it('misst eine Stufe erst, wenn der Abschlusstest im Pfad steht', () => {
+    expect(checkReuse([level(4, { later: 0, test: false })]).problems).toEqual([])
+  })
+
+  it('verlangt eine Wiederholungslektion in jeder Hälfte', () => {
+    const lv = level(4)
+    lv.units[1].lessons.find((l) => l.id === 'h4-l4')!.words = [W('甲')]
+    lv.sentences.push(S('h4-l4', 3, '甲'), S('h4-l4', 4, '甲'), S('h4-l4', 5, '甲'))
+    expect(checkReuse([lv]).problems).toEqual(['HSK 4, Hälfte ohne Wiederholungslektion (Lektion ohne neue Wörter): zweite Hälfte (h4-u2 bis h4-u2)'])
+  })
+
+  it('meldet Texte, die zum Ende nicht länger werden', () => {
+    const r = checkReuse([level(4, { podcasts: [20, 20, 20, 10, 10, 10] })])
+    expect(r.problems).toEqual(['HSK 4, Texte werden nicht länger: Podcasts: im letzten Drittel 10 Schriftzeichen, im ersten 20'])
+  })
+
+  it('verlangt, dass die Wörter der Stufe davor im Gebrauch bleiben', () => {
+    const prev = level(3)
+    prev.units[0].lessons[1].words = ['新', '甲', '乙', '丙', '丁'].map(W)
+    const r = checkReuse([prev, level(4)])
+    expect(r.problems.filter((p) => p.includes('Wörter von HSK 3'))).toEqual([
+      'HSK 4, nur 50 % der Wörter von HSK 3 in Lernsätzen (mindestens 80 %), fehlen etwa: 甲, 乙, 丙, 丁',
+    ])
+  })
+})
