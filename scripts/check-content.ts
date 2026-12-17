@@ -25,6 +25,7 @@ import { checkParenPinyinIn } from './content/paren-pinyin-rules.ts'
 import { checkPlansParallel, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
 import { checkRecap, type RecapLessons } from './content/recap-rules.ts'
+import { checkReuse, type ReuseLevel } from './content/reuse-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
@@ -444,6 +445,28 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/recap\.json$/.test(f)))
       today,
     })
   })
+
+// Wiederholen und Steigern innerhalb einer fertigen Stufe (Regeln: scripts/content/reuse-rules.ts): neue Wörter und
+// Regeln kommen wieder, die Stufe davor bleibt im Gebrauch, Texte werden länger; Pflicht ab HSK 4, davor Hinweise
+section('Wiederholen und Steigern je Stufe', () => {
+  const levels: ReuseLevel[] = []
+  for (const f of files) {
+    const m = f.match(/^content\/hsk(\d+)\/lessons\.json$/)
+    if (!m) continue
+    const dir = `content/hsk${m[1]}`
+    const list = <T,>(name: string, key: string): T[] =>
+      files.includes(`${dir}/${name}.json`) ? (readJson<Record<string, T[]>>(`${dir}/${name}.json`)[key] ?? []) : []
+    levels.push({
+      level: Number(m[1]),
+      units: readJson<{ units: ReuseLevel['units'] }>(f).units,
+      sentences: list('sentences', 'sentences'),
+      grammar: list('grammar', 'grammar'),
+      stories: list('stories', 'stories'),
+      podcasts: list('podcasts', 'podcasts'),
+    })
+  }
+  return checkReuse(levels)
+})
 
 section('Abdeckung', () => ({
   summary: `${files.length} Dateien`,

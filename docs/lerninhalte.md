@@ -700,6 +700,7 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Momos Hinweise | `momo-rules.ts` | `momo.json` |
 | Lautvorlagen | `speech-rules.ts` | `public/data/speech/silben.json` für die Sprechübung |
 | Strichdaten, Zeichen-Knoten | `stroke-rules.ts`, `zeichen-rules.ts` | Strichdaten für jedes Zeichen in `write`; jedes Wort aus `write` passt in seinen Zeichen-Knoten |
+| Wiederholen und Steigern je Stufe | `reuse-rules.ts` | Abschnitt „Was eine Stufe wiederholt“ |
 
 Was der Abschnitt „Lernpfad“ verlangt, über die Formregeln hinaus:
 
@@ -714,6 +715,16 @@ Was der Abschnitt „Lernpfad“ verlangt, über die Formregeln hinaus:
 - Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`; ein geprüfter Knoten braucht einen geprüften Text. Lektionen, Knoten und Texte ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze, Grammatikpunkte und Texte sind Fehler.
 
 Satzbau in den Runden: Die Prüfung plant jeden Teil jeder Lektion, die gemischte Runde jeder Lektion und jedes Training so, wie die App es tut, mit und ohne Aufnahmen und mit sechs Startwerten. Jede Runde mit Sätzen aus mindestens zwei Wörtern enthält Satzbau, den ersten spätestens zur Hälfte ihrer geschätzten Dauer, sonst hätte, wer eine Runde nur halb schafft, nichts gebaut. Bilden kommt nie öfter als zweimal am Stück (`MAX_PRODUCE_RUN`). Jede Abwandlung kommt in ihrem Teil dran; reicht die Richtzeit dafür nicht, gehört sie in einen späteren Teil.
+
+### Was eine Stufe wiederholt
+
+Neues soll nach seiner Einführung wiederkommen, und eine Stufe soll sich steigern. Die Regeln stammen aus der Durchsicht von HSK 3; `reuse-rules.ts` misst sie an einer fertigen Stufe (der Abschlusstest steht im Pfad), denn beim Bau fehlen die späteren Lektionen noch. Ab HSK 4 sind sie Pflicht, für HSK 1 bis 3 erscheinen sie als Hinweise.
+
+- Jedes neue Wort steht in mindestens drei Lernsätzen der Stufe.
+- Jede Regelkarte kommt in mindestens drei späteren Lektionen wieder, erkannt an ihren Schlüsselwörtern (neue Wörter ihrer Lektion, die in ihren Mustern stehen, etwa 把 oder 虽然). Reine Satzbauregeln, Kultur-Karten und Gegenüberstellungen misst die Prüfung nicht; für sie bleibt es Handarbeit.
+- Mindestens 80 % der neuen Wörter der Stufe davor stehen in Lernsätzen dieser Stufe.
+- Jede Hälfte der Stufe hat eine Wiederholungslektion ohne neue Wörter (wie h3-l25a und h3-l50a).
+- Geschichten (ohne Alltagstexte) und Podcasts sind im letzten Drittel des Pfads im Mittel länger als im ersten.
 
 ## Übungsteile: wie viel Neues ein Teil bringt
 
