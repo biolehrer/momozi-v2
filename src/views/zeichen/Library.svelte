@@ -350,7 +350,7 @@
           <span class="block">Auch im Wörterbuch suchen</span>
           <span class="muted small block">rund 160.000 weitere Wörter, nicht von Hand geprüft und ohne Aussprache</span>
         </span>
-        <input type="checkbox" class="switch" checked={withDict} onchange={(e) => setWithDict(e.currentTarget.checked)} />
+        <input type="checkbox" switch class="switch" checked={withDict} onchange={(e) => setWithDict(e.currentTarget.checked)} />
       </label>
     {/if}
   </div>

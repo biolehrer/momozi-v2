@@ -112,7 +112,7 @@
     width: 1px;
     background: var(--line);
   }
-  .cand:active:not(:disabled) {
+  .cand:global(.pressed):not(:disabled) {
     background: var(--surface);
   }
   .cand:disabled {

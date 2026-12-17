@@ -113,6 +113,43 @@
   --head-pad: 0px;
 }
 
+/* ---------- Bewegung ----------
+   Eine Bewegungssprache für die ganze App (Gegenstück für Svelte und Web Animations: lib/motion.ts, dort auch die
+   Herleitung). Drei Federn: ruhig für Seiten, Fenster und die Rückmeldung (ohne Überschwingen), straff für Schalter und
+   Auswahl, verspielt nur für kleine Bestätigungen. Kommen dauert länger als Gehen: herein mit Feder, hinaus zügig
+   (--ease-exit). Drücken geht schnell (--dur-press), Loslassen klingt weich aus (--dur-release mit straffer Feder). */
+:root {
+  --spring-calm: linear(0, 0.051, 0.164, 0.295, 0.424, 0.539, 0.637, 0.719, 0.784, 0.835, 0.876, 0.907, 0.93, 0.948, 0.961,
+      0.972, 0.979, 0.985, 0.989, 0.992, 1);
+  --spring-snappy: linear(0, 0.025, 0.088, 0.176, 0.276, 0.38, 0.483, 0.579, 0.666, 0.743, 0.809, 0.864, 0.909, 0.945, 0.973,
+      0.993, 1.008, 1.018, 1.024, 1.027, 1.028, 1.028, 1.026, 1.023, 1.021, 1.018, 1.015, 1.012, 1.01, 1.007, 1);
+  --spring-bouncy: linear(0, 0.023, 0.083, 0.169, 0.269, 0.376, 0.483, 0.586, 0.681, 0.765, 0.839, 0.901, 0.951, 0.991, 1.021,
+      1.043, 1.057, 1.065, 1.068, 1.067, 1.064, 1.058, 1.052, 1.045, 1.037, 1.03, 1.024, 1.018, 1.012, 1.008, 1);
+  --dur-calm: 0.46s;
+  --dur-snappy: 0.34s;
+  --dur-bouncy: 0.41s;
+  --ease-exit: cubic-bezier(0.4, 0, 0.9, 0.5);
+  --dur-exit: 0.18s;
+  --ease-press: cubic-bezier(0.2, 0, 0, 1);
+  --dur-press: 0.08s;
+  --dur-release: var(--dur-snappy);
+  /* Druck auf Zeilen: leicht getönt in der Schriftfarbe, im dunklen Schema also hell, aber nie weiß aufblitzend */
+  --press-tint: var(--surface-2);
+}
+/* ältere Browser ohne linear(): ähnliche Kurven ohne Nachfedern */
+@supports not (transition-timing-function: linear(0, 1)) {
+  :root {
+    --spring-calm: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --spring-snappy: cubic-bezier(0.2, 0.9, 0.3, 1.05);
+    --spring-bouncy: cubic-bezier(0.2, 0.9, 0.3, 1.15);
+  }
+}
+@supports (color: color-mix(in srgb, red, blue)) {
+  :root {
+    --press-tint: color-mix(in srgb, var(--ink) 8%, transparent);
+  }
+}
+
 @media (min-width: 700px), (orientation: landscape) and (min-width: 560px) and (max-height: 500px) {
   :root {
     --tabbar-h: 0px;
@@ -571,11 +608,11 @@ h2 {
   text-decoration: none;
   user-select: none;
   -webkit-user-select: none;
-  transition: transform 0.08s ease;
-}
-
-.btn:active {
-  transform: scale(0.97);
+  transition:
+    transform var(--dur-release) var(--spring-snappy),
+    filter var(--dur-release) ease-out,
+    background-color 0.2s ease-out,
+    border-color 0.2s ease-out;
 }
 
 .btn:disabled {
@@ -629,10 +666,9 @@ h2 {
   cursor: pointer;
   color: var(--ink);
   touch-action: manipulation;
-}
-
-.icon-btn:active {
-  background: var(--surface-2);
+  position: relative;
+  isolation: isolate;
+  transition: background-color 0.2s ease-out;
 }
 
 /* ---------- Listen ---------- */
@@ -658,15 +694,13 @@ h2 {
   cursor: pointer;
   color: inherit;
   text-decoration: none;
+  transition: background-color var(--dur-release) ease-out;
 }
 
 .list-item:first-child {
   border-top: none;
 }
 
-.list-item:active {
-  background: var(--surface-2);
-}
 
 .list-item .grow {
   flex: 1;
@@ -718,7 +752,7 @@ h2 {
   position: relative;
   cursor: pointer;
   flex-shrink: 0;
-  transition: background 0.15s;
+  transition: background-color var(--dur-snappy) ease-out;
   margin: 0;
 }
 
@@ -732,7 +766,9 @@ h2 {
   border-radius: 50%;
   background: #fff;
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.25);
-  transition: transform 0.15s;
+  transition:
+    transform var(--dur-snappy) var(--spring-snappy),
+    width var(--dur-snappy) var(--spring-snappy);
 }
 
 .switch:checked {
@@ -741,6 +777,14 @@ h2 {
 
 .switch:checked::after {
   transform: translateX(20px);
+}
+
+/* gedrückt (auch über die ganze Zeile, lib/press.ts): der Knopf wird breiter, zur Seite hin, wohin er gleich springt */
+.switch.pressed::after {
+  width: 32px;
+}
+.switch.pressed:checked::after {
+  transform: translateX(14px);
 }
 
 /* nicht verfügbar (etwa Vibration am iPhone): blass, nicht antippbar */
@@ -770,6 +814,7 @@ h2 {
   background: transparent;
   font-weight: 600;
   cursor: pointer;
+  transition: color var(--dur-snappy) ease-out;
 }
 
 /* gewählte Möglichkeit leicht in der Akzentfarbe hervorgehoben (wie im Zahnrad-Fenster) */
@@ -777,6 +822,31 @@ h2 {
   background: var(--accent-soft);
   color: var(--accent);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+}
+
+/* gleitende Markierung (lib/glide.ts): ein eigenes Element unter den Knöpfen wandert zur gewählten Möglichkeit */
+.glides {
+  position: relative;
+}
+.glides > :not(.seg-glide) {
+  position: relative;
+  z-index: 1;
+}
+.glides > .seg-glide {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: var(--accent-soft);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+  pointer-events: none;
+  transition:
+    transform var(--dur-snappy) var(--spring-snappy),
+    width var(--dur-snappy) var(--spring-snappy),
+    opacity 0.15s;
+}
+.segmented.glides button[aria-pressed='true'] {
+  background: transparent;
+  box-shadow: none;
 }
 
 .badge {
@@ -889,8 +959,8 @@ kbd.key {
     display: inline;
   }
   .btn:not(:disabled, [aria-disabled='true']):not(.primary):not(.good):not(.bad):hover,
-  .icon-btn:hover,
-  .list-item:is(button, label, a):hover,
+  .list-item:is(button, a):hover,
+  label.list-item:not(:has(> .switch)):hover,
   .chip:not([aria-selected='true']):hover {
     background: var(--surface-2);
   }
@@ -899,13 +969,64 @@ kbd.key {
   .btn.bad:not(:disabled):hover {
     filter: brightness(1.06);
   }
+  .icon-btn:hover::before {
+    opacity: 1;
+    transform: none;
+  }
 }
 
+/* „Bewegung reduzieren“: nichts bewegt sich, Farben und Deckkraft blenden kurz über. Fenster, Seiten und Menüs
+   (Svelte-Übergänge, lib/motion.ts) blenden dann ebenfalls nur über. */
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
-    transition: none !important;
+    transition-property: opacity, color, background-color, border-color, box-shadow, filter !important;
+    transition-duration: 0.15s !important;
+    transition-timing-function: ease-out !important;
   }
+}
+
+/* ---------- Druckzustand ----------
+   lib/press.ts setzt `pressed` an das gedrückte Element (statt :active, das auf iPhone und iPad unzuverlässig ist und
+   beim Scrollen aufblitzt). Fünf Arten, überall gleich: Zeilen tönen sich (.list-item und die Zeilen der Seiten),
+   Karten und Kacheln drücken sich ein, Knöpfe drücken sich ein und dunkeln ab, hinter Symbolen wächst ein Kreis, Knöpfe
+   mit Unterkante sinken ein (.option, .tile und in den Seiten). Drücken geht schnell, Loslassen federt zurück: Die
+   kurze Dauer gilt nur, solange gedrückt ist. */
+.pressed {
+  transition-duration: var(--dur-press) !important;
+  transition-timing-function: var(--ease-press) !important;
+}
+/* nach dem Loslassen weich zurück, wo die Seite keinen eigenen Übergang hat (ohne Gewicht, eigene Regeln gehen vor) */
+:where(.released) {
+  transition:
+    background-color var(--dur-release) ease-out,
+    transform var(--dur-release) var(--spring-snappy),
+    filter var(--dur-release) ease-out;
+}
+.btn.pressed:not(:disabled) {
+  transform: scale(0.97);
+  filter: brightness(0.93);
+}
+.list-item.pressed {
+  background: var(--press-tint);
+}
+.icon-btn::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 2px;
+  border-radius: 50%;
+  background: var(--press-tint);
+  opacity: 0;
+  transform: scale(0.55);
+  transition:
+    transform var(--dur-release) var(--spring-snappy),
+    opacity var(--dur-release) ease-out;
+}
+.icon-btn.pressed::before {
+  opacity: 1;
+  transform: none;
+  transition-duration: var(--dur-press);
 }
 
 /* ---------- Übungsansicht (Üben und Zeichnen) ----------
@@ -1200,9 +1321,9 @@ kbd.key {
   touch-action: manipulation;
   transition:
     border-color 0.15s,
-    background 0.15s,
+    background-color 0.15s,
     opacity 0.15s,
-    transform 0.08s;
+    transform var(--dur-release) var(--spring-snappy);
 }
 /* vier Übersetzungen untereinander: auf sehr niedrigen Bildschirmen (iPhone SE der ersten Generation) etwas flacher,
    damit alle ohne Scrollen zu sehen sind */
@@ -1238,8 +1359,15 @@ kbd.key {
   font-size: 0.85rem;
   color: var(--muted);
 }
-.option:active:not(:disabled) {
-  transform: scale(0.98);
+/* Knöpfe mit Unterkante sinken beim Drücken ein: Der Knopf rückt 2 px tiefer, die unteren 2 px werden abgeschnitten,
+   so bleibt die Unterkante an ihrem Platz und wird schmaler. Nur Darstellung, nichts im Layout verrutscht. */
+.option.pressed:not(:disabled) {
+  transform: translateY(2px);
+  clip-path: inset(0 0 2px 0 round var(--radius));
+}
+.tile.pressed:not(:disabled) {
+  transform: translateY(2px);
+  clip-path: inset(0 0 2px 0 round 14px);
 }
 .option.selected {
   border-color: var(--accent);
@@ -1388,10 +1516,10 @@ kbd.key {
   justify-content: center;
   cursor: pointer;
   touch-action: manipulation;
-  transition: transform 0.08s;
-}
-.tile:active:not(:disabled) {
-  transform: scale(0.95);
+  transition:
+    transform var(--dur-release) var(--spring-snappy),
+    background-color 0.15s,
+    border-color 0.15s;
 }
 .tile:disabled {
   cursor: default;

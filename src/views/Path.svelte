@@ -1608,8 +1608,8 @@
   :global(:root[data-large-text]) .pill {
     padding: 0 9px;
   }
-  .pill:active {
-    background: var(--surface-2);
+  .pill:global(.pressed) {
+    background: var(--press-tint);
   }
   .pill:focus-visible,
   .level-row:focus-visible {
@@ -1746,8 +1746,8 @@
   .roll-nav.locked {
     color: var(--outline);
   }
-  .roll-nav:not(:disabled):active {
-    background: var(--surface-2);
+  .roll-nav:not(:disabled):global(.pressed) {
+    background: var(--press-tint);
   }
   .rtitle {
     flex: 1;
@@ -1764,8 +1764,8 @@
     text-align: left;
     cursor: pointer;
   }
-  .rtitle:active {
-    background: var(--surface-2);
+  .rtitle:global(.pressed) {
+    background: var(--press-tint);
   }
   .useal {
     flex: none;
@@ -2306,9 +2306,9 @@
     background: var(--u);
     color: var(--unit-ink);
     box-shadow: 0 3px 0 rgb(0 0 0 / 0.2);
-    transition: transform 0.1s ease;
+    transition: transform var(--dur-release) var(--spring-snappy);
   }
-  .nd:active .dot {
+  .nd:global(.pressed) .dot {
     transform: scale(0.94);
   }
   .nd.current,
@@ -3175,8 +3175,8 @@
   .row.here {
     background: var(--surface-2);
   }
-  .row:active {
-    background: var(--surface-2);
+  .row:global(.pressed) {
+    background: var(--press-tint);
   }
   .row:focus-visible {
     outline: 2px solid var(--accent);
@@ -3390,8 +3390,8 @@
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
   }
-  .master-chip:active {
-    background: var(--surface-2);
+  .master-chip:global(.pressed) {
+    background: var(--press-tint);
   }
   .master-chip:focus-visible {
     outline: 2px solid var(--accent);

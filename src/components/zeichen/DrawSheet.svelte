@@ -184,7 +184,8 @@
       <span class="small">Umriss</span>
       <input
         type="checkbox"
-        class="switch"
+        switch
+          class="switch"
         aria-label="Umriss zum Nachzeichnen"
         checked={outline}
         onchange={(e) => {

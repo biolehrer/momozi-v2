@@ -34,9 +34,9 @@
     transition:
       background 0.15s,
       color 0.15s,
-      transform 0.08s;
+      transform var(--dur-release) var(--spring-snappy);
   }
-  .speak:active {
+  .speak:global(.pressed) {
     transform: scale(0.94);
   }
   .speak.sm {

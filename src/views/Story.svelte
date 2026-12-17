@@ -111,6 +111,7 @@
   } from '../lib/story'
   import { wordHelps } from '../lib/text-shape'
   import type { TextLine, TextTask, TextZh } from '../lib/content'
+  import { glide } from '../lib/glide'
 
   const data = course.data!
   const id = route.query.get('id') ?? ''
@@ -1175,7 +1176,7 @@
           </button>
         </div>
         <div class="mode-row">
-          <div class="segmented modes" role="group" aria-label="Wie du hörst">
+          <div class="segmented modes" role="group" {@attach glide} aria-label="Wie du hörst">
             <button aria-pressed={!oneByOne} onclick={() => setOneByOne(false)}>Am Stück</button>
             <button aria-pressed={oneByOne} onclick={() => setOneByOne(true)}>Satz für Satz</button>
           </div>
@@ -2451,9 +2452,9 @@
     cursor: pointer;
     box-shadow: 0 6px 18px rgb(0 0 0 / 0.14);
     touch-action: manipulation;
-    transition: transform 0.1s ease;
+    transition: transform var(--dur-release) var(--spring-snappy);
   }
-  .play-big:active {
+  .play-big:global(.pressed) {
     transform: scale(0.95);
   }
   .play-big:disabled {

@@ -11,6 +11,7 @@
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { backdropFade, dragStarts, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
+  import { enter, leave, veil } from '../lib/motion'
 
   let {
     title,
@@ -27,6 +28,17 @@
 
   /** am Handy: Fenster unten, das sich wegwischen lässt */
   const swipeable = () => sheet && matchMedia('(max-width: 699px) and (orientation: portrait), (max-width: 559px), (max-width: 699px) and (min-height: 501px)').matches
+
+  /**
+   * Kommen und Gehen (lib/motion.ts): Das Fenster unten am Handy fährt von unten herein und wieder hinaus (auch aus
+   * der gezogenen Lage heraus), das Fenster in der Mitte wächst leicht und sinkt beim Schließen zurück.
+   */
+  function come(node: Element) {
+    return swipeable() ? enter(node, { y: 'calc(100% + 120px)', opacity: 1 }) : enter(node, { y: 10, scale: 0.96 })
+  }
+  function go(node: Element) {
+    return swipeable() ? leave(node, { y: 'calc(100% + 120px)', opacity: 1 }) : leave(node, { y: 6, scale: 0.97 })
+  }
 
   /** Zug loslassen: weit oder schnell genug nach unten schließt, sonst gleitet das Fenster zurück */
   function release(t: number, cancelled: boolean) {
@@ -124,7 +136,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose} style:opacity={dy ? backdropFade(dy) : undefined} {@attach holdPage}></div>
+<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose} in:veil out:veil={{ out: true }} style:opacity={dy ? backdropFade(dy) : undefined} {@attach holdPage}></div>
 <div
   class="popup"
   class:sheet
@@ -134,6 +146,8 @@
   aria-modal="true"
   aria-label={title}
   style:--drag={dy ? `${dy}px` : undefined}
+  in:come
+  out:go
   {@attach fingerSwipe}
   {@attach holdPage}
 >
@@ -153,7 +167,6 @@
     inset: 0;
     z-index: 40;
     background: rgb(20 16 12 / 0.38);
-    animation: fade-bg 0.18s ease-out;
   }
   .popup {
     position: fixed;
@@ -171,7 +184,6 @@
     box-shadow: 0 18px 60px rgb(0 0 0 / 0.25);
     /* steht das Fenster in einer zentrierten Übung, erbt es sonst deren Ausrichtung */
     text-align: left;
-    animation: pop-in 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.1);
   }
   .head {
     display: flex;
@@ -222,11 +234,10 @@
       top: auto;
       bottom: calc(var(--tabbar-space) + 8px);
       transform: translate(-50%, var(--drag, 0px));
-      transition: transform 0.2s ease-out;
+      transition: transform var(--dur-calm) var(--spring-calm);
       /* so breit wie die Tab-Leiste darunter */
       width: calc(100vw - 24px - var(--safe-left) - var(--safe-right));
       max-height: calc(100dvh - var(--tabbar-space) - var(--safe-top) - 24px);
-      animation: sheet-in 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
     }
     /* beim Ziehen folgt das Fenster dem Finger ohne Verzögerung; losgelassen gleitet es zurück */
     .popup.sheet.dragging {
@@ -248,23 +259,6 @@
       margin-left: -18px;
       border-radius: 3px;
       background: var(--line);
-    }
-  }
-  @keyframes sheet-in {
-    from {
-      opacity: 0;
-      transform: translate(-50%, 24px);
-    }
-  }
-  @keyframes fade-bg {
-    from {
-      opacity: 0;
-    }
-  }
-  @keyframes pop-in {
-    from {
-      opacity: 0;
-      transform: translate(-50%, -48%) scale(0.97);
     }
   }
 </style>

@@ -162,6 +162,7 @@
         <span class="small">Umriss</span>
         <input
           type="checkbox"
+          switch
           class="switch"
           aria-label="Umriss zum Nachzeichnen"
           checked={outline}

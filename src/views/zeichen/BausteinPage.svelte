@@ -192,8 +192,8 @@
   .char:disabled {
     cursor: default;
   }
-  .char:active:not(:disabled) {
-    background: var(--surface-2);
+  .char:global(.pressed):not(:disabled) {
+    background: var(--press-tint);
   }
   .zh {
     font-family: var(--font-zh);
