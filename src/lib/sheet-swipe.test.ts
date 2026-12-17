@@ -1,14 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { CLOSE_DISTANCE, FLICK_MIN, STRETCH_MAX, backdropFade, dragStarts, endVelocity, sheetCloses, sheetOffset } from './sheet-swipe'
-
-describe('sheetOffset', () => {
-  it('folgt dem Finger nach unten, nach oben gedämpft wie ein Gummiband', () => {
-    expect(sheetOffset(300, 350)).toBe(50)
-    expect(sheetOffset(300, 290)).toBeLessThan(0)
-    expect(sheetOffset(300, 290)).toBeGreaterThan(-10)
-    expect(sheetOffset(300, -2000)).toBeGreaterThan(-STRETCH_MAX)
-  })
-})
+import { backdropFade, dragCloses, dragScale, dragStarts, endVelocity, SHRINK_MAX } from './sheet-swipe'
 
 describe('endVelocity', () => {
   it('zählt nur das Ende des Zugs', () => {
@@ -35,46 +26,68 @@ describe('endVelocity', () => {
   })
 })
 
-describe('sheetCloses', () => {
-  it('weit gezogen schließt auch langsam', () => {
-    expect(sheetCloses(CLOSE_DISTANCE, 0)).toBe(true)
+describe('dragCloses', () => {
+  it('weit gezogen schließt auch langsam, in jede Richtung', () => {
+    expect(dragCloses(0, 100, 0, 0)).toBe(true)
+    expect(dragCloses(-100, 0, 0, 0)).toBe(true)
+    expect(dragCloses(70, -70, 0, 0)).toBe(true)
   })
-  it('kurz, aber zuletzt schnell nach unten schließt', () => {
-    expect(sheetCloses(40, 0.8)).toBe(true)
+  it('kurz, aber zuletzt schnell weg schließt', () => {
+    expect(dragCloses(40, 0, 0.8, 0)).toBe(true)
+    expect(dragCloses(0, -40, 0, -0.8)).toBe(true)
   })
   it('kurz und langsam gleitet zurück', () => {
-    expect(sheetCloses(40, 0.1)).toBe(false)
+    expect(dragCloses(40, 0, 0.1, 0)).toBe(false)
   })
-  it('zuletzt wieder nach oben geschoben schließt nicht, auch weit gezogen', () => {
-    expect(sheetCloses(CLOSE_DISTANCE + 20, -0.6)).toBe(false)
+  it('zuletzt zurückgeschoben schließt nicht, auch weit gezogen', () => {
+    expect(dragCloses(0, 150, 0, -0.5)).toBe(false)
+    expect(dragCloses(-150, 0, 0.5, 0)).toBe(false)
   })
   it('ein Antippen mit kleinem Zucken schließt nicht', () => {
-    expect(sheetCloses(FLICK_MIN - 1, 2)).toBe(false)
-    expect(sheetCloses(0, 0)).toBe(false)
+    expect(dragCloses(5, 5, 2, 2)).toBe(false)
+    expect(dragCloses(0, 0, 0, 0)).toBe(false)
+  })
+})
+
+describe('dragScale', () => {
+  it('wird mit dem Weg etwas kleiner, aber nicht beliebig', () => {
+    expect(dragScale(0)).toBe(1)
+    expect(dragScale(150)).toBeCloseTo(0.9)
+    expect(dragScale(5000)).toBe(1 - SHRINK_MAX)
   })
 })
 
 describe('backdropFade', () => {
   it('wird mit dem Weg heller und bleibt zwischen 0 und 1', () => {
     expect(backdropFade(0)).toBe(1)
-    expect(backdropFade(-20)).toBe(1)
-    expect(backdropFade(CLOSE_DISTANCE)).toBeCloseTo(2 / 3)
-    expect(backdropFade(10_000)).toBe(0)
+    expect(backdropFade(135)).toBeCloseTo(0.5)
+    expect(backdropFade(1000)).toBe(0)
   })
 })
 
 describe('dragStarts', () => {
-  it('zieht an der Kopfzeile in beide Richtungen, auch wenn der Inhalt gescrollt ist', () => {
-    expect(dragStarts(0, 3, true, false)).toBe(true)
-    expect(dragStarts(0, -3, true, false)).toBe(true)
+  const at = (o: Partial<{ head: boolean; top: boolean; bottom: boolean; scrollsSideways: boolean }>) => ({
+    head: false,
+    top: false,
+    bottom: false,
+    scrollsSideways: false,
+    ...o,
   })
-  it('zieht im Inhalt nur nach unten und nur, wenn er ganz oben steht', () => {
-    expect(dragStarts(1, 4, false, true)).toBe(true)
-    expect(dragStarts(1, 4, false, false)).toBe(false)
-    expect(dragStarts(0, -4, false, true)).toBe(false)
+  it('an der Kopfzeile in jede Richtung', () => {
+    expect(dragStarts(0, -5, at({ head: true }))).toBe(true)
+    expect(dragStarts(5, 1, at({ head: true }))).toBe(true)
   })
-  it('ohne Bewegung oder eher seitlich wischt man, statt zu ziehen', () => {
-    expect(dragStarts(0, 0, true, true)).toBe(false)
-    expect(dragStarts(6, 3, true, true)).toBe(false)
+  it('im Inhalt seitlich immer, außer wo er selbst seitlich scrollt', () => {
+    expect(dragStarts(6, 2, at({}))).toBe(true)
+    expect(dragStarts(6, 2, at({ scrollsSideways: true }))).toBe(false)
+  })
+  it('im Inhalt nach unten nur ganz oben, nach oben nur ganz unten', () => {
+    expect(dragStarts(0, 5, at({ top: true }))).toBe(true)
+    expect(dragStarts(0, 5, at({ bottom: true }))).toBe(false)
+    expect(dragStarts(0, -5, at({ bottom: true }))).toBe(true)
+    expect(dragStarts(0, -5, at({ top: true }))).toBe(false)
+  })
+  it('ohne Bewegung zieht nichts', () => {
+    expect(dragStarts(0, 0, at({ head: true }))).toBe(false)
   })
 })

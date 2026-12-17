@@ -25,7 +25,7 @@ Momozì 2 ist eine Chinesisch-Lernapp für deutsche Muttersprachler (Überblick 
 
 Neue Oberflächen nutzen die vorhandenen Bausteine, damit sich alles gleich bewegt. Eigene Animationen nur, wo keiner passt, und dann mit den Federn aus `src/lib/motion.ts`.
 
-- Fenster, Nachfragen und Auswahllisten immer über `components/Popup.svelte`: Es morpht aus dem Knopf, der es öffnet (Form, Ecken, Farbe; `lib/morph.ts`, nur transform und opacity), läuft beim Schließen in ihn zurück und lässt sich mit dem Finger nach unten wegziehen; am Handy sitzt jedes Fenster unten. Nachfragen, bevor Lernstand oder Einstellungen verloren gehen, sind ein solches Fenster (deutlich bei Unwiderruflichem, ruhig bei Harmlosem), keine zweite Zeile und kein zweiter Tipp.
+- Fenster, Nachfragen und Auswahllisten immer über `components/Popup.svelte`: Es morpht aus dem Knopf, der es öffnet (Form, Ecken, Farbe; `lib/morph.ts`, nur transform und opacity), läuft beim Schließen in ihn zurück und lässt sich mit dem Finger in jede Richtung wegziehen; am Handy sitzt jedes Fenster unten. Nachfragen, bevor Lernstand oder Einstellungen verloren gehen, sind ein solches Fenster (deutlich bei Unwiderruflichem, ruhig bei Harmlosem), keine zweite Zeile und kein zweiter Tipp.
 - Kommen und Gehen in Svelte mit `enter`/`leave` (Federn `CALM`, `SNAPPY`, `BOUNCY`), in CSS mit `--spring-*`, in Web Animations mit `cssEase`. Bei „Bewegung reduzieren“ greift `still()`.
 - Tipp-Feedback gilt für alle Knöpfe von selbst (`lib/press.ts`). Gleitende Markierung in Reitern und Umschaltern: `glide.ts`. Seitenwechsel: `page-motion.ts` mit dem Router. Federn am Seitenrand: `edge-bounce.ts` (feste Leisten mit `data-edge-hold`). Feste Flächen über Übungen: `hold-page.ts`.
 

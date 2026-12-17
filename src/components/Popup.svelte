@@ -16,8 +16,8 @@
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
   // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt (sie liegt dann über
-  // dem abgedunkelten Grund, siehe TabBar.svelte). Dort tragen sie oben einen Griff und lassen sich nach unten
-  // wegwischen (lib/sheet-swipe.ts): am Griff, an der Kopfzeile und überall sonst, solange der Inhalt ganz oben steht.
+  // dem abgedunkelten Grund, siehe TabBar.svelte). Dort tragen sie oben einen Griff. Jedes Fenster lässt sich in jede
+  // Richtung wegwischen (lib/sheet-swipe.ts): an der Kopfzeile immer, im Inhalt, solange er dabei nicht scrollen müsste.
   // Mit dem Finger über Touch-Ereignisse (nicht passiv, damit das Ziehen das Scrollen anhalten kann; iOS), mit der Maus
   // an der Kopfzeile über Pointer-Ereignisse. Ein Fuß (`footer`, etwa ein Knopf) bleibt unter dem Inhalt stehen, während
   // der Inhalt scrollt. `wide`: im Querformat (iPad quer, PC) breiter, für ein Raster aus Kacheln (etwa „Alle Rollen“)
@@ -25,7 +25,7 @@
   import type { Snippet } from 'svelte'
   import { MediaQuery } from 'svelte/reactivity'
   import Icon from './Icon.svelte'
-  import { backdropFade, dragStarts, endVelocity, sheetCloses, sheetOffset, type Sample } from '../lib/sheet-swipe'
+  import { backdropFade, dragCloses, dragScale, dragStarts, endVelocity } from '../lib/sheet-swipe'
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, still, veil } from '../lib/motion'
   import { cornerRadius, morphAt, morphStart } from '../lib/morph'
@@ -40,12 +40,17 @@
   }: { title: string; onclose: () => void; children: Snippet; footer?: Snippet; sheet?: boolean; wide?: boolean } = $props()
 
   /** gezogen (px) und laufender Zug */
+  let dx = $state(0)
   let dy = $state(0)
-  let drag: { id: number; y: number; t: number } | null = $state(null)
+  const dist = $derived(Math.hypot(dx, dy))
+  let drag: { id: number; x: number; y: number } | null = $state(null)
   /** letzte Punkte des Zugs, für die Geschwindigkeit beim Loslassen */
-  let samples: Sample[] = []
-  function sample(y: number, t: number) {
-    samples.push({ y, t })
+  let samples: { x: number; y: number; t: number }[] = []
+  function follow(x: number, y: number, t: number) {
+    if (!drag) return
+    dx = x - drag.x
+    dy = y - drag.y
+    samples.push({ x, y, t })
     if (samples.length > 12) samples.shift()
   }
 
@@ -80,6 +85,8 @@
     const inner = node.querySelector<HTMLElement>(':scope > .inner')
     const own = getComputedStyle(node)
     const base = own.transform === 'none' ? '' : own.transform
+    // ein gezogenes Fenster ist etwas kleiner (dragScale); Verschiebungen nach base wirken mit dieser Größe
+    const k = base ? new DOMMatrixReadOnly(base).a || 1 : 1
     const b = from.getBoundingClientRect()
     const look = getComputedStyle(from)
     const start = morphStart(b, node.getBoundingClientRect(), cornerRadius(look.borderTopLeftRadius, b.width, b.height), parseFloat(own.borderTopLeftRadius) || 0)
@@ -89,7 +96,8 @@
     if (!/rgba\(.*,\s*0\)|transparent/.test(look.backgroundColor)) skin.style.background = look.backgroundColor
     node.append(skin)
     node.classList.add('morphing')
-    from.style.opacity = '0'
+    // Knopf und Fenster blenden ineinander über; danach bleibt der Knopf ausgeblendet, bis das Fenster zurückkommt
+    from.style.opacity = out ? '' : '0'
 
     const spring = out ? EXIT_MORPH : CALM
     const steps = Math.max(12, Math.round(spring.ms / 16))
@@ -100,7 +108,7 @@
     const timing: KeyframeAnimationOptions = { duration: spring.ms, easing: 'linear', fill: out ? 'forwards' : 'backwards' }
     running = [
       node.animate(
-        frames.map((f) => ({ transform: `${base} translate(${f.x}px, ${f.y}px) scale(${f.sx}, ${f.sy})` })),
+        frames.map((f) => ({ transform: `${base} translate(${f.x / k}px, ${f.y / k}px) scale(${f.sx}, ${f.sy})`, opacity: f.shell })),
         timing,
       ),
       node.animate(
@@ -112,6 +120,11 @@
         timing,
       ),
     ]
+    const fade = from.animate(
+      frames.map((f) => ({ opacity: f.button })),
+      { ...timing, fill: 'both' },
+    )
+    running.push(fade)
     if (inner)
       running.push(
         inner.animate(
@@ -122,7 +135,7 @@
     settled = setTimeout(() => {
       skin.remove()
       node.classList.remove('morphing')
-      if (out) from.style.opacity = ''
+      fade.cancel()
     }, spring.ms)
     return { duration: spring.ms }
   }
@@ -148,77 +161,88 @@
     return leave(node, { y: 8, scale: 0.95 })
   }
 
-  /** Zug loslassen: weit genug oder zuletzt schnell nach unten schließt, sonst gleitet das Fenster zurück */
+  /** Zug loslassen: weit genug oder zuletzt schnell weg schließt, sonst gleitet das Fenster zurück */
   function release(cancelled: boolean) {
     if (!drag) return
-    const closes = !cancelled && sheetCloses(dy, endVelocity(samples))
+    const vx = endVelocity(samples.map((p) => ({ y: p.x, t: p.t })))
+    const vy = endVelocity(samples)
+    const closes = !cancelled && dragCloses(dx, dy, vx, vy)
     drag = null
     samples = []
     if (closes) onclose()
-    else dy = 0
+    else dx = dy = 0
   }
 
-  // Maus (und Stift): an der Kopfzeile ziehen
+  // Maus (und Stift): am Handy an der Kopfzeile ziehen
   function down(e: PointerEvent) {
     if (e.pointerType === 'touch' || !swipeable()) return
     if (e.button !== 0 || (e.target as HTMLElement).closest('button')) return
-    drag = { id: e.pointerId, y: e.clientY, t: e.timeStamp }
-    samples = [{ y: e.clientY, t: e.timeStamp }]
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY }
+    samples = [{ x: e.clientX, y: e.clientY, t: e.timeStamp }]
     ;(e.currentTarget as HTMLElement).setPointerCapture(e.pointerId)
   }
   function move(e: PointerEvent) {
-    if (drag?.id !== e.pointerId) return
-    dy = sheetOffset(drag.y, e.clientY)
-    sample(e.clientY, e.timeStamp)
+    if (drag?.id === e.pointerId) follow(e.clientX, e.clientY, e.timeStamp)
   }
   function up(e: PointerEvent) {
     if (drag?.id === e.pointerId) release(e.type !== 'pointerup')
   }
 
-  /** Finger: überall im Fenster ziehen, im Inhalt nur, wenn er ganz oben steht (lib/sheet-swipe.ts: dragStarts) */
+  /** liegt der Finger in einem Bereich, der selbst seitlich scrollt (etwa eine breite Tabelle)? */
+  function scrollsSideways(target: HTMLElement, popup: HTMLElement) {
+    for (let el: HTMLElement | null = target; el && el !== popup; el = el.parentElement)
+      if (el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true
+    return false
+  }
+
+  /** Finger: in jede Richtung ziehen, im Inhalt nur, wo er dabei nicht selbst scrollen müsste (lib/sheet-swipe.ts) */
   function fingerSwipe(popup: HTMLElement) {
-    let start: { x: number; y: number; t: number; inHead: boolean; atTop: boolean } | null = null
+    let start: { x: number; y: number; t: number; at: Parameters<typeof dragStarts>[2] } | null = null
     let decided = false
     const begin = (e: TouchEvent) => {
       if (e.touches.length !== 1) return (start = null)
       const target = e.target as HTMLElement
       const content = popup.querySelector('.content')
+      const inContent = !!content?.contains(target)
       const t = e.touches[0]
       start = {
         x: t.clientX,
         y: t.clientY,
         t: e.timeStamp,
-        inHead: !!target.closest('.head'),
-        atTop: !content?.contains(target) || content.scrollTop <= 0,
+        at: {
+          head: !!target.closest('.head'),
+          top: !inContent || content!.scrollTop <= 0,
+          bottom: !inContent || content!.scrollTop >= content!.scrollHeight - content!.clientHeight - 1,
+          scrollsSideways: scrollsSideways(target, popup),
+        },
       }
       decided = false
     }
-    const follow = (e: TouchEvent) => {
+    const moved = (e: TouchEvent) => {
       if (!start || e.touches.length !== 1) return
       const t = e.touches[0]
       if (!decided) {
         decided = true
-        if (!dragStarts(t.clientX - start.x, t.clientY - start.y, start.inHead, start.atTop)) return (start = null)
-        drag = { id: -1, y: start.y, t: start.t }
-        samples = [{ y: start.y, t: start.t }]
+        if (!dragStarts(t.clientX - start.x, t.clientY - start.y, start.at)) return (start = null)
+        drag = { id: -1, x: start.x, y: start.y }
+        samples = [{ x: start.x, y: start.y, t: start.t }]
       }
       if (!drag) return
       // das Fenster zieht, nichts scrollt mit
       if (e.cancelable) e.preventDefault()
-      dy = sheetOffset(drag.y, t.clientY)
-      sample(t.clientY, e.timeStamp)
+      follow(t.clientX, t.clientY, e.timeStamp)
     }
     const end = (e: TouchEvent) => {
       if (start && drag) release(e.type === 'touchcancel')
       start = null
     }
     popup.addEventListener('touchstart', begin, { passive: true })
-    popup.addEventListener('touchmove', follow, { passive: false })
+    popup.addEventListener('touchmove', moved, { passive: false })
     popup.addEventListener('touchend', end)
     popup.addEventListener('touchcancel', end)
     return () => {
       popup.removeEventListener('touchstart', begin)
-      popup.removeEventListener('touchmove', follow)
+      popup.removeEventListener('touchmove', moved)
       popup.removeEventListener('touchend', end)
       popup.removeEventListener('touchcancel', end)
     }
@@ -250,7 +274,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet={low} data-backdrop role="presentation" onclick={onclose} in:veil out:veil={{ out: true }} style:opacity={dy ? backdropFade(dy) : undefined} {@attach holdPage}></div>
+<div class="backdrop" class:sheet={low} data-backdrop role="presentation" onclick={onclose} in:veil out:veil={{ out: true }} style:opacity={dist ? backdropFade(dist) : undefined} {@attach holdPage}></div>
 <div
   class="popup"
   class:sheet={low}
@@ -259,7 +283,9 @@
   role="dialog"
   aria-modal="true"
   aria-label={title}
-  style:--drag={dy ? `${dy}px` : undefined}
+  style:--drag-x={dist ? `${dx}px` : undefined}
+  style:--drag-y={dist ? `${dy}px` : undefined}
+  style:--drag-s={dist ? dragScale(dist) : undefined}
   in:come
   out:go
   {@attach fingerSwipe}
@@ -290,7 +316,7 @@
     z-index: 41;
     left: 50%;
     top: 50%;
-    transform: translate(-50%, calc(-50% + var(--drag, 0px)));
+    transform: translate(calc(-50% + var(--drag-x, 0px)), calc(-50% + var(--drag-y, 0px))) scale(var(--drag-s, 1));
     transition: transform var(--dur-calm) var(--spring-calm);
     width: min(520px, calc(100vw - 32px));
     max-height: calc(100dvh - 32px - var(--safe-top) - var(--safe-bottom));
@@ -351,7 +377,7 @@
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));
   }
-  /* mit dem Finger nach unten gezogen (--drag) folgt das Fenster ohne Verzögerung; losgelassen gleitet es zurück */
+  /* mit dem Finger gezogen (--drag-x, --drag-y, --drag-s) folgt das Fenster ohne Verzögerung; losgelassen gleitet es zurück */
   .popup.dragging {
     transition: none;
   }
@@ -374,7 +400,7 @@
     .popup.sheet {
       top: auto;
       bottom: calc(var(--tabbar-space) + 8px);
-      transform: translate(-50%, var(--drag, 0px));
+      transform: translate(calc(-50% + var(--drag-x, 0px)), var(--drag-y, 0px)) scale(var(--drag-s, 1));
       transition: transform var(--dur-calm) var(--spring-calm);
       /* so breit wie die Tab-Leiste darunter */
       width: calc(100vw - 24px - var(--safe-left) - var(--safe-right));

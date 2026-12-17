@@ -57,6 +57,8 @@ const round = (x: number) => Math.round(x * 1e4) / 1e4 + 0
  *   größeren der beiden Seiten und wird von der Form beschnitten
  * - `content`: Deckkraft des Inhalts (blendet in der zweiten Hälfte ein), `skin`: Deckkraft der Haut in der Farbe des
  *   Knopfs (verblasst in der ersten)
+ * - `shell`, `button`: Deckkraft des ganzen Fensters und des Knopfs: Ganz am Anfang blenden beide ineinander über, damit
+ *   der Knopf nicht aufflackert oder eine leere Stelle hinterlässt, wenn das Fenster in ihn zurückläuft
  */
 export function morphAt(p: number, s: MorphStart) {
   const q = 1 - p
@@ -75,5 +77,7 @@ export function morphAt(p: number, s: MorphStart) {
     cy: round(uniform / sy),
     content: round(ramp(p, 0.3, 0.75)),
     skin: round(1 - ramp(p, 0, 0.45)),
+    shell: round(ramp(p, 0, 0.18)),
+    button: round(1 - ramp(p, 0, 0.3)),
   }
 }

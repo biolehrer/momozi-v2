@@ -1,29 +1,22 @@
-// Fenster von unten per Wischen schließen (components/Popup.svelte, am Handy): Man zieht das Fenster nach unten, es
-// folgt dem Finger. Lässt man los, schließt es, wenn es weit genug oder zuletzt schnell genug nach unten ging; sonst
-// gleitet es zurück. Es zählt die Geschwindigkeit am Ende des Zugs (wie schnell der Finger beim Loslassen war), nicht
-// der Durchschnitt: Wer langsam zieht und dann schnipst, schließt; wer schnell anzieht und dann stehen bleibt, nicht.
-// Nach oben gibt das Fenster ein Stück nach wie ein Gummiband statt hart anzuschlagen. Ziehen geht am Griff, an der
-// Kopfzeile und überall im Fenster, solange sein Inhalt ganz oben steht (sonst scrollt der Finger erst den Inhalt
-// zurück, wie bei Fenstern in iOS). Am iPhone war zuerst nur der schmale Streifen oben ziehbar, das fand man nicht.
+// Fenster per Wischen schließen (components/Popup.svelte): Man zieht das Fenster in irgendeine Richtung, es folgt dem
+// Finger und wird dabei etwas kleiner (wie Karten in iOS). Lässt man los, schließt es, wenn es weit genug oder zuletzt
+// schnell genug weg ging; sonst gleitet es zurück. Es zählt die Geschwindigkeit am Ende des Zugs (wie schnell der
+// Finger beim Loslassen war), nicht der Durchschnitt: Wer langsam zieht und dann schnipst, schließt; wer schnell anzieht
+// und dann stehen bleibt oder zurückschiebt, nicht. Ziehen geht an der Kopfzeile in jede Richtung, im Inhalt seitlich
+// immer, nach unten nur, wenn er ganz oben steht, und nach oben nur, wenn er ganz unten steht (sonst scrollt der Finger
+// den Inhalt, wie bei Fenstern in iOS). Nur nach unten zu ziehen fand man zu wenig naheliegend.
 // Reine Rechenlogik.
 
-/** so weit (px) nach unten gezogen, schließt das Fenster auch langsam */
+/** so weit (px) gezogen, schließt das Fenster auch langsam */
 export const CLOSE_DISTANCE = 90
-/** so schnell (px/ms) beim Loslassen nach unten, genügt schon ein kurzer Weg … */
+/** so schnell (px/ms) beim Loslassen weg vom Ausgangspunkt, genügt schon ein kurzer Weg … */
 export const CLOSE_SPEED = 0.5
 /** … von mindestens so viel (px), damit ein Antippen mit kleinem Zucken nicht schließt */
 export const FLICK_MIN = 24
-/** Gummiband nach oben: höchstens so weit (px) */
-export const STRETCH_MAX = 36
+/** so viel kleiner wird das Fenster höchstens, während es gezogen wird */
+export const SHRINK_MAX = 0.12
 /** Geschwindigkeit beim Loslassen: aus den Bewegungen der letzten so vielen ms */
 export const VELOCITY_WINDOW = 90
-
-/** wie weit das Fenster dem Finger folgt: nach unten ganz, nach oben gedämpft und begrenzt */
-export function sheetOffset(startY: number, y: number): number {
-  const d = y - startY
-  if (d >= 0) return d
-  return (STRETCH_MAX * d) / (-d + STRETCH_MAX * 1.6)
-}
 
 export interface Sample {
   y: number
@@ -40,26 +33,42 @@ export function endVelocity(samples: readonly Sample[]): number {
   return dt > 0 ? (last.y - first.y) / dt : 0
 }
 
-/** schließt das Fenster beim Loslassen? `dy`: gezogen (px), `v`: Geschwindigkeit beim Loslassen (px/ms) */
-export function sheetCloses(dy: number, v: number): boolean {
-  if (v < -0.2) return false
-  if (dy >= CLOSE_DISTANCE) return true
-  return dy >= FLICK_MIN && v >= CLOSE_SPEED
-}
-
-/** Abdunkelung des Hintergrunds beim Ziehen: wird mit dem Weg heller, ganz weg bei dreifacher Schließdistanz */
-export function backdropFade(dy: number): number {
-  return Math.min(1, Math.max(0, 1 - dy / (3 * CLOSE_DISTANCE)))
+/** Größe des gezogenen Fensters: wird mit dem Weg (px) etwas kleiner */
+export function dragScale(distance: number): number {
+  return 1 - Math.min(SHRINK_MAX, distance / 1500)
 }
 
 /**
- * Wird aus der ersten Bewegung eines Fingers ein Ziehen des Fensters? Nur mehr senkrecht als waagrecht; an der
- * Kopfzeile in beide Richtungen (nach oben dann als Gummiband), im Inhalt nur nach unten und nur, wenn er ganz oben
- * steht. Entschieden wird gleich bei der ersten Bewegung, weil der Browser danach schon scrollt und sich nicht mehr
- * aufhalten lässt.
+ * schließt das Fenster beim Loslassen? `dx`, `dy`: gezogen (px), `vx`, `vy`: Geschwindigkeit beim Loslassen (px/ms).
+ * Es zählt die Geschwindigkeit in Zugrichtung: weg vom Ausgangspunkt schließt, zurück nicht.
  */
-export function dragStarts(dx: number, dy: number, inHead: boolean, contentAtTop: boolean): boolean {
-  if (dy === 0 || Math.abs(dx) > Math.abs(dy)) return false
-  if (inHead) return true
-  return dy > 0 && contentAtTop
+export function dragCloses(dx: number, dy: number, vx: number, vy: number): boolean {
+  const d = Math.hypot(dx, dy)
+  if (d === 0) return false
+  const away = (vx * dx + vy * dy) / d
+  if (away < -0.2) return false
+  if (d >= CLOSE_DISTANCE) return true
+  return d >= FLICK_MIN && away >= CLOSE_SPEED
+}
+
+/** Abdunkelung des Hintergrunds beim Ziehen: wird mit dem Weg heller, ganz weg bei dreifacher Schließdistanz */
+export function backdropFade(distance: number): number {
+  return Math.min(1, Math.max(0, 1 - distance / (3 * CLOSE_DISTANCE)))
+}
+
+/**
+ * Wird aus der ersten Bewegung eines Fingers ein Ziehen des Fensters? An der Kopfzeile in jede Richtung; im Inhalt
+ * seitlich immer (außer in einem Bereich, der selbst seitlich scrollt), nach unten nur, wenn er ganz oben steht, nach
+ * oben nur, wenn er ganz unten steht. Entschieden wird gleich bei der ersten Bewegung, weil der Browser danach schon
+ * scrollt und sich nicht mehr aufhalten lässt.
+ */
+export function dragStarts(
+  dx: number,
+  dy: number,
+  at: { head: boolean; top: boolean; bottom: boolean; scrollsSideways: boolean },
+): boolean {
+  if (dx === 0 && dy === 0) return false
+  if (at.head) return true
+  if (Math.abs(dx) > Math.abs(dy)) return !at.scrollsSideways
+  return dy > 0 ? at.top : at.bottom
 }
