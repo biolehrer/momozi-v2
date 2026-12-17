@@ -54,16 +54,28 @@ function commit(nav: Nav): Promise<void> {
   return tick()
 }
 
+/**
+ * Adresse, deren Seite nach einem popstate gleich kommt. Das hashchange zum selben Schritt folgt sofort, noch bevor der
+ * Browser das alte Bild für den Seitenwechsel festgehalten hat; wechselte es die Seite, glitte die neue Seite über sich
+ * selbst (die Bewegung sähe doppelt aus).
+ */
+let popping: string | null = null
+
 function onPop(e: PopStateEvent) {
   if (pending) return finish()
   // Vor im Browser bewegt sich wie neu geöffnet; hat das System die Zurück-Geste schon selbst bewegt, keine zweite
   const kind = depth() > shownDepth ? 'push' : 'pop'
   const shown = (e as PopStateEvent & { hasUAVisualTransition?: boolean }).hasUAVisualTransition
-  movePage(shown ? null : pageMotion(route.path, pathOf(current()), kind), () => commit('pop'))
+  const target = (popping = current())
+  movePage(shown ? null : pageMotion(route.path, pathOf(target), kind), () => {
+    if (popping === target) popping = null
+    return commit('pop')
+  })
 }
 
 /** Adresse von Hand geändert (popstate kam schon, wenn es ein Schritt im Verlauf war) */
 function onHash() {
+  if (popping !== null && current() === popping) return
   const q = route.query.toString()
   if (current() !== route.path + (q ? '?' + q : '')) parse('pop')
 }

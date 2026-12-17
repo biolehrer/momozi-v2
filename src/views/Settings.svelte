@@ -162,7 +162,7 @@
 
 <div class="page no-dock opts-page">
   <!-- Inhaltsverzeichnis: nur auf breiten Bildschirmen (Tablet quer, PC) links neben den Abschnitten, haftet beim Scrollen -->
-  <nav class="toc" aria-label="Abschnitte">
+  <nav class="toc" aria-label="Abschnitte" data-edge-hold>
     {#each SECTIONS as name, i (name)}
       <a href="#opt-{i + 1}" onclick={(e) => jump(e, i + 1)}>{name}</a>
     {/each}
@@ -436,14 +436,16 @@
       column-gap: 40px;
       align-items: start;
     }
+    /* steht von Anfang an genau dort, wo es beim Scrollen hängen bleibt (oberer Seitenrand, .page), und bewegt sich
+       darum gar nicht; der Abstand zur Schrift bündig mit dem Titel „Optionen“ ist Innenabstand, kein Außenabstand */
     .toc {
       position: sticky;
       top: calc(var(--safe-top) + var(--header-h) + 12px);
       display: flex;
       flex-direction: column;
       gap: 2px;
-      /* Schrift bündig mit dem Titel „Optionen“ */
-      margin: 18px 0 0 -12px;
+      margin-left: -12px;
+      padding-top: 18px;
     }
     .toc a {
       padding: 8px 12px;
