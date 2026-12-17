@@ -62,6 +62,14 @@ const NUMBERS = new Set(
 )
 
 export function meaningClass(m: string): MeaningClass {
+  // gemerkt: Jede Wortabfrage bewertet den ganzen Vorrat an Wörtern
+  let c = classCache.get(m)
+  if (c === undefined) classCache.set(m, (c = classify(m)))
+  return c
+}
+const classCache = new Map<string, MeaningClass>()
+
+function classify(m: string): MeaningClass {
   const first = shortMeaning(m)
     .replace(/\([^)]*\)/g, ' ')
     .trim()
@@ -283,7 +291,13 @@ const normDe = (t: string) =>
     .trim()
 
 /** Deutsche Übersetzung ohne Hinweise in Klammern, Satzzeichen und Großschreibung: „Guten Tag! (höflich)“ → „guten tag“ */
-const coreDe = (t: string) => normDe(t.replace(/\([^)]*\)/g, ' '))
+const coreDe = (t: string) => {
+  // gemerkt: Jede Übung vergleicht den Satz mit dem ganzen Vorrat, die Texte wiederholen sich
+  let core = coreCache.get(t)
+  if (core === undefined) coreCache.set(t, (core = normDe(t.replace(/\([^)]*\)/g, ' '))))
+  return core
+}
+const coreCache = new Map<string, string>()
 
 /** Lassen sich die Zeichen `text` aus den Bausteinen legen, jeder höchstens einmal? */
 export function canAssemble(text: string, tiles: readonly string[]): boolean {
@@ -433,7 +447,8 @@ export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, w
     const w = word(k)
     return !!w && related(w)
   })
-  const far = candidates.filter((k) => !near.includes(k))
+  const nearSet = new Set(near)
+  const far = candidates.filter((k) => !nearSet.has(k))
   const order = [near, far].flatMap((list) => [...shuffle(list.slice(0, RECENT), rng), ...shuffle(list.slice(RECENT), rng)])
   const distractors: string[] = []
   const chosen: Word[] = []
@@ -451,8 +466,24 @@ export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, w
   return shuffle([...pieces, ...distractors], rng)
 }
 
-/** Zeichen der Wörter eines Satzes, in Satzfolge */
-const hanziOfWords = (s: Pick<Sentence, 'words'>) => s.words.map((k) => k.split('|')[0])
+/**
+ * Zeichen der Wörter eines Satzes, in Satzfolge. Gemerkt je Wortliste: Jede Übersetzungsübung vergleicht ihren Satz mit
+ * dem ganzen Vorrat (bis zu einigen tausend Sätzen), das Zerlegen der Schlüssel kostete sonst den Großteil der Planung.
+ */
+function hanziOfWords(s: Pick<Sentence, 'words'>): readonly string[] {
+  let hanzi = hanziCache.get(s.words)
+  if (!hanzi) hanziCache.set(s.words, (hanzi = s.words.map((k) => k.split('|')[0])))
+  return hanzi
+}
+const hanziCache = new WeakMap<readonly string[], readonly string[]>()
+
+/** Inhaltswörter (Zeichen) eines Satzes für sharedWords, ebenso gemerkt */
+function contentHanzi(s: Pick<Sentence, 'words'>): readonly string[] {
+  let content = contentCache.get(s.words)
+  if (!content) contentCache.set(s.words, (content = hanziOfWords(s).filter((w) => !NO_DISTRACTOR.has(w) && !PRONOUNS.has(w))))
+  return content
+}
+const contentCache = new WeakMap<readonly string[], readonly string[]>()
 
 /** Wörter (Zeichen), die in `a` öfter vorkommen als in `b` */
 function without(a: readonly string[], b: readonly string[]): string[] {
@@ -491,9 +522,11 @@ export function mightMeanSame(a: Pick<Sentence, 'words'>, b: Pick<Sentence, 'wor
  * 我早上喝茶 und 我晚上喝茶 teilen 喝 und 茶.
  */
 export function sharedWords(a: Pick<Sentence, 'words'>, b: Pick<Sentence, 'words'>): number {
-  const content = (s: Pick<Sentence, 'words'>) => hanziOfWords(s).filter((w) => !NO_DISTRACTOR.has(w) && !PRONOUNS.has(w))
-  const x = content(a)
-  return x.length - without(x, content(b)).length
+  const x = contentHanzi(a)
+  const y = contentHanzi(b)
+  // meist teilen zwei Sätze gar nichts: dann ohne Zählen
+  if (!x.some((w) => y.includes(w))) return 0
+  return x.length - without(x, y).length
 }
 
 /**

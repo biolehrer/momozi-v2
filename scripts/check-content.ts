@@ -22,7 +22,7 @@ import { checkUsageAcrossLevels, checkWordUsage } from './content/usage-rules.ts
 import { checkWordMeanings } from './content/meaning-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkParenPinyinIn } from './content/paren-pinyin-rules.ts'
-import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
+import { checkPlansParallel, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
 import { checkRecap, type RecapLessons } from './content/recap-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
@@ -72,6 +72,14 @@ const sections: Section[] = []
 function section(name: string, run: () => { summary: string; problems: Problems; notes?: string[] }) {
   try {
     sections.push({ name, ...run() })
+  } catch (e) {
+    sections.push({ name, summary: '', problems: [`konnte nicht geprüft werden: ${(e as Error).message}`] })
+  }
+}
+
+async function sectionAsync(name: string, run: () => Promise<{ summary: string; problems: Problems; notes?: string[] }>) {
+  try {
+    sections.push({ name, ...(await run()) })
   } catch (e) {
     sections.push({ name, summary: '', problems: [`konnte nicht geprüft werden: ${(e as Error).message}`] })
   }
@@ -236,7 +244,8 @@ section('Satzbau: Zeitangabe vor oder nach dem Subjekt', () => {
 })
 
 // Satzbau in jeder Runde (Regeln: scripts/content/plan-rules.ts): die Planung der App mit den echten Lerninhalten
-section('Satzbau in den Runden', () => {
+// (auf mehrere Worker verteilt, sonst der weitaus längste Teil der Prüfung)
+await sectionAsync('Satzbau in den Runden', async () => {
   const levels: CourseFiles['levels'][number][] = []
   for (const f of files) {
     const m = f.match(/^content\/hsk(\d+)\/lessons\.json$/)
@@ -246,7 +255,7 @@ section('Satzbau in den Runden', () => {
     levels.push({ lessons: readJson(f), sentences: opt('sentences'), grammar: opt('grammar'), practice: opt('grammar-practice'), usage: opt('word-usage') })
   }
   if (!levels.length) return { summary: 'noch keine Lektionen', problems: [] }
-  return checkPlans({ hsk, extra: files.includes(EXTRA) ? readJson(EXTRA) : undefined, levels })
+  return checkPlansParallel({ hsk, extra: files.includes(EXTRA) ? readJson(EXTRA) : undefined, levels })
 })
 
 // Weitere Übungssätze je Grammatikregel für „Üben“ → Grammatik (Typen: GrammarPracticeFile in src/lib/content.ts,
