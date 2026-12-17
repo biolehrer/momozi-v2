@@ -11,6 +11,8 @@
 // man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist; hat die Regel weitere Übungssätze
 // (grammar-practice.json), auch mit dem meisten: der ganze Pfad geschafft.
 // Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
+import os from 'node:os'
+import { Worker } from 'node:worker_threads'
 import {
   buildNodes,
   buildPath,
@@ -122,25 +124,18 @@ export function variantProblem(plan: readonly Exercise[], variants: readonly str
   return `${missing.length === 1 ? `Abwandlung ${list} kommt` : `Abwandlungen ${list} kommen`} nicht dran, die Richtzeit des Teils reicht nicht: weniger Abwandlungen oder in einen späteren Teil`
 }
 
-/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück */
-export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
-  const c = courseIndex(files)
-  const problems: Problems = []
-  const sentence = (id: string) => c.sentences.get(id)
-  let rounds = 0
-  const check = (where: string, plan: (audio: AudioCheck, seed: number) => Exercise[], variants: readonly string[] = []) => {
-    rounds++
-    for (const [label, audio] of Object.entries(AUDIO)) {
-      for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
-        const planned = plan(audio, seed)
-        const problem = buildProblem(planned, sentence) ?? runProblem(planned) ?? variantProblem(planned, variants)
-        if (problem) {
-          problems.push(`${where}: ${problem} (Startwert ${seed}, ${label})`)
-          return
-        }
-      }
-    }
-  }
+/** Eine zu prüfende Runde: wo, wie die App sie plant, welche Abwandlungen drankommen müssen */
+interface RoundCheck {
+  where: string
+  plan: (audio: AudioCheck, seed: number) => Exercise[]
+  variants?: readonly string[]
+  /** Problem, wenn eine der Planungen leer bleibt */
+  empty?: string
+}
+
+/** Alle Runden des Pfads, alle Trainings und alle Runden unter „Üben“ → Grammatik, in fester Reihenfolge */
+function roundChecks(c: ReturnType<typeof courseIndex>): { checks: RoundCheck[]; rules: number } {
+  const checks: RoundCheck[] = []
   const all = learnedContent(c.path, () => Infinity)
   c.path.forEach((lesson, index) => {
     // der Abschlusstest hat eigene Aufgaben (content/hskN/exam.json, scripts/content/exam-rules.ts)
@@ -149,19 +144,22 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     const list: LessonRound[] = parts.map((_, i) => i)
     if (parts.length > 1) list.push('mix')
     for (const r of list)
-      check(
-        `${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`,
-        (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r),
-        r === 'mix' || lesson.kind !== 'neu' ? [] : parts[r].variants,
-      )
+      checks.push({
+        where: `${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`,
+        plan: (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r),
+        variants: r === 'mix' || lesson.kind !== 'neu' ? [] : parts[r].variants,
+      })
     // gemischte Runde einer neuen Lektion, wenn man alles hatte: mit Sätzen zu ihren Regeln aus anderen Lektionen
     if (parts.length > 1 && lesson.kind === 'neu')
-      check(`${lesson.id} gemischte Runde (ganzer Pfad geschafft)`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, 'mix', all))
+      checks.push({
+        where: `${lesson.id} gemischte Runde (ganzer Pfad geschafft)`,
+        plan: (audio, seed) => planForLesson(c, index, [], 0, audio, seed, 'mix', all),
+      })
   })
   const nodes = buildNodes(c.lessonFiles, c.path)
   const steps = pathSteps(c.path, nodes)
   for (const node of nodes.filter((n) => n.kind === 'training'))
-    check(node.id, (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed))
+    checks.push({ where: node.id, plan: (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed) })
   // Grammatik üben: gleich nach dem Teil mit der Regel (alles davor geschafft, von ihrer Lektion bis zu diesem Teil)
   let rules = 0
   for (const [id, src] of ruleSources(c.path)) {
@@ -170,18 +168,97 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     if (!point || isReadingCard(point)) continue
     rules++
     const learned = learnedContent(c.path, (l) => (l.index < src.lesson.index ? Infinity : l === src.lesson ? src.part + 1 : 0))
-    let empty = false
-    check(`Grammatik üben ${id}`, (audio, seed) => {
-      const plan = planForGrammar(c, id, learned, audio, seed)
-      empty ||= !plan.length
-      return plan
+    checks.push({
+      where: `Grammatik üben ${id}`,
+      plan: (audio, seed) => planForGrammar(c, id, learned, audio, seed),
+      empty: `Grammatik üben ${id}: keine Sätze zum Üben, sobald man die Regel hatte`,
     })
-    if (empty) problems.push(`Grammatik üben ${id}: keine Sätze zum Üben, sobald man die Regel hatte`)
     // mit weiteren Übungssätzen (grammar-practice.json) auch mit dem meisten: der ganze Pfad geschafft
     if (!c.practice?.get(id)?.length) continue
     rules++
-    check(`Grammatik üben ${id} (ganzer Pfad geschafft)`, (audio, seed) => planForGrammar(c, id, all, audio, seed))
+    checks.push({ where: `Grammatik üben ${id} (ganzer Pfad geschafft)`, plan: (audio, seed) => planForGrammar(c, id, all, audio, seed) })
   }
+  return { checks, rules }
+}
+
+/** Probleme einer Runde: das erste gefundene (über Aufnahmen und Startwerte), dazu ob eine Planung leer blieb */
+function runRoundCheck(r: RoundCheck, sentence: (id: string) => Sentence | undefined): string[] {
+  const problems: string[] = []
+  let empty = false
+  search: for (const [label, audio] of Object.entries(AUDIO)) {
+    for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
+      const planned = r.plan(audio, seed)
+      empty ||= !planned.length
+      const problem = buildProblem(planned, sentence) ?? runProblem(planned) ?? variantProblem(planned, r.variants ?? [])
+      if (problem) {
+        problems.push(`${r.where}: ${problem} (Startwert ${seed}, ${label})`)
+        break search
+      }
+    }
+  }
+  if (r.empty && empty) problems.push(r.empty)
+  return problems
+}
+
+/** Anteil eines Workers: die Runden mit Nummer i, für die i % of === index (abwechselnd, weil spätere Runden länger dauern) */
+export interface PlanShare {
+  index: number
+  of: number
+}
+
+export interface PlanResults {
+  rounds: number
+  rules: number
+  /** je geprüfter Runde ihre Nummer und ihre Probleme (nur Runden mit Problemen) */
+  results: [number, string[]][]
+}
+
+/** Prüft die Runden des Anteils `share` */
+export function planResults(files: CourseFiles, share: PlanShare = { index: 0, of: 1 }): PlanResults {
+  const c = courseIndex(files)
+  const sentence = (id: string) => c.sentences.get(id)
+  const { checks, rules } = roundChecks(c)
+  const results: [number, string[]][] = []
+  checks.forEach((r, i) => {
+    if (i % share.of !== share.index) return
+    const problems = runRoundCheck(r, sentence)
+    if (problems.length) results.push([i, problems])
+  })
+  return { rounds: checks.length, rules, results }
+}
+
+function summarize(parts: readonly PlanResults[]): { summary: string; problems: Problems } {
+  const problems = parts
+    .flatMap((p) => p.results)
+    .sort((a, b) => a[0] - b[0])
+    .flatMap(([, list]) => list)
+  const { rounds, rules } = parts[0]
   const grammar = rules ? ` (davon ${rules} zu Grammatikregeln unter „Üben“)` : ''
   return { summary: `${rounds} Runden${grammar} mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen`, problems }
+}
+
+/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück */
+export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
+  return summarize([planResults(files)])
+}
+
+/**
+ * Wie checkPlans, aber auf mehrere Worker verteilt (scripts/content/plan-worker.ts): Die Planung ist der weitaus
+ * längste Teil der Inhaltsprüfung, und jede Runde lässt sich für sich prüfen. Gleiches Ergebnis in gleicher Reihenfolge.
+ */
+export async function checkPlansParallel(files: CourseFiles, workers = Math.min(4, os.availableParallelism())): Promise<{ summary: string; problems: Problems }> {
+  if (workers <= 1) return checkPlans(files)
+  const parts = await Promise.all(
+    Array.from(
+      { length: workers },
+      (_, index) =>
+        new Promise<PlanResults>((resolve, reject) => {
+          const worker = new Worker(new URL('./plan-worker.ts', import.meta.url), { workerData: { files, share: { index, of: workers } } })
+          worker.once('message', resolve)
+          worker.once('error', reject)
+          worker.once('exit', (code) => reject(new Error(`Worker ${index + 1} endete mit Code ${code}`)))
+        }),
+    ),
+  )
+  return summarize(parts)
 }

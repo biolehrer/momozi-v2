@@ -12,9 +12,11 @@ permissions:
   pages: write
   id-token: write
 
+# Eine laufende Veröffentlichung wird zu Ende gebracht, statt sie für einen neueren Merge abzubrechen; wartet schon
+# einer, ersetzt ihn der neueste (GitHub hält je Gruppe nur einen wartenden Lauf). So staut sich nichts.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
