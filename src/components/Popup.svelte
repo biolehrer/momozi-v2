@@ -10,7 +10,7 @@
   // oder Sätze nebeneinander (Gegenüberstellung).
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
-  import { backdropFade, dragStarts, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
+  import { backdropFade, dragStarts, endVelocity, sheetCloses, sheetOffset, type Sample } from '../lib/sheet-swipe'
   import { enter, leave, veil } from '../lib/motion'
 
   let {
@@ -25,6 +25,12 @@
   /** gezogen (px) und laufender Zug */
   let dy = $state(0)
   let drag: { id: number; y: number; t: number } | null = $state(null)
+  /** letzte Punkte des Zugs, für die Geschwindigkeit beim Loslassen */
+  let samples: Sample[] = []
+  function sample(y: number, t: number) {
+    samples.push({ y, t })
+    if (samples.length > 12) samples.shift()
+  }
 
   /** am Handy: Fenster unten, das sich wegwischen lässt */
   const swipeable = () => sheet && matchMedia('(max-width: 699px) and (orientation: portrait), (max-width: 559px), (max-width: 699px) and (min-height: 501px)').matches
@@ -40,11 +46,12 @@
     return swipeable() ? leave(node, { y: 'calc(100% + 120px)', opacity: 1 }) : leave(node, { y: 6, scale: 0.97 })
   }
 
-  /** Zug loslassen: weit oder schnell genug nach unten schließt, sonst gleitet das Fenster zurück */
-  function release(t: number, cancelled: boolean) {
+  /** Zug loslassen: weit genug oder zuletzt schnell nach unten schließt, sonst gleitet das Fenster zurück */
+  function release(cancelled: boolean) {
     if (!drag) return
-    const closes = !cancelled && sheetCloses(dy, t - drag.t)
+    const closes = !cancelled && sheetCloses(dy, endVelocity(samples))
     drag = null
+    samples = []
     if (closes) onclose()
     else dy = 0
   }
@@ -54,13 +61,16 @@
     if (e.pointerType === 'touch' || !swipeable()) return
     if (e.button !== 0 || (e.target as HTMLElement).closest('button')) return
     drag = { id: e.pointerId, y: e.clientY, t: e.timeStamp }
+    samples = [{ y: e.clientY, t: e.timeStamp }]
     ;(e.currentTarget as HTMLElement).setPointerCapture(e.pointerId)
   }
   function move(e: PointerEvent) {
-    if (drag?.id === e.pointerId) dy = sheetOffset(drag.y, e.clientY)
+    if (drag?.id !== e.pointerId) return
+    dy = sheetOffset(drag.y, e.clientY)
+    sample(e.clientY, e.timeStamp)
   }
   function up(e: PointerEvent) {
-    if (drag?.id === e.pointerId) release(e.timeStamp, e.type !== 'pointerup')
+    if (drag?.id === e.pointerId) release(e.type !== 'pointerup')
   }
 
   /** Finger: überall im Fenster ziehen, im Inhalt nur, wenn er ganz oben steht (lib/sheet-swipe.ts: dragStarts) */
@@ -88,14 +98,16 @@
         decided = true
         if (!dragStarts(t.clientX - start.x, t.clientY - start.y, start.inHead, start.atTop)) return (start = null)
         drag = { id: -1, y: start.y, t: start.t }
+        samples = [{ y: start.y, t: start.t }]
       }
       if (!drag) return
       // das Fenster zieht, nichts scrollt mit
       if (e.cancelable) e.preventDefault()
       dy = sheetOffset(drag.y, t.clientY)
+      sample(t.clientY, e.timeStamp)
     }
     const end = (e: TouchEvent) => {
-      if (start && drag) release(e.timeStamp, e.type === 'touchcancel')
+      if (start && drag) release(e.type === 'touchcancel')
       start = null
     }
     popup.addEventListener('touchstart', begin, { passive: true })

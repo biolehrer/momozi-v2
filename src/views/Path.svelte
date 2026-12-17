@@ -103,6 +103,7 @@
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
   import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
+  import { pageMoving } from '../lib/page-motion'
   import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
   const data = course.data!
@@ -868,7 +869,8 @@
       const timer = setInterval(check, 100)
       function check() {
         if (destroyed) return finish()
-        if (document.visibilityState !== 'visible' || momo.open) return
+        // auch erst, wenn die Lektion ganz weggefahren ist (lib/page-motion.ts)
+        if (document.visibilityState !== 'visible' || momo.open || pageMoving()) return
         finish()
       }
       function finish() {

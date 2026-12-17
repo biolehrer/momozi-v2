@@ -5,6 +5,7 @@
   // Seite mit. Beim Öffnen bekommt das erste Eingabefeld den Fokus (am Handy kommt damit die Tastatur), beim Schließen
   // geht er zurück an den Knopf, der das Fenster geöffnet hat.
   import { onMount, type Snippet } from 'svelte'
+  import { enter, leave, veil } from '../lib/motion'
 
   let { label, onclose, children }: { label: string; onclose: () => void; children: Snippet } = $props()
 
@@ -38,6 +39,11 @@
     }
   })
 
+  /** Kommen und Gehen (lib/motion.ts): am Rechner in der Mitte, sonst unten über der Tab-Leiste */
+  const fine = () => matchMedia('(pointer: fine)').matches
+  const come = (node: Element) => (fine() ? enter(node, { y: 10, scale: 0.96 }) : enter(node, { y: 40 }))
+  const go = (node: Element) => (fine() ? leave(node, { y: 6, scale: 0.97 }) : leave(node, { y: 40 }))
+
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') {
       e.stopPropagation()
@@ -48,8 +54,10 @@
 
 <svelte:window {onkeydown} />
 
-<div class="kb-backdrop" data-backdrop role="presentation" onclick={onclose}></div>
+<div class="kb-backdrop" data-backdrop role="presentation" onclick={onclose} in:veil out:veil={{ out: true }}></div>
 <div
+  in:come
+  out:go
   bind:this={sheet}
   class="kb-sheet card"
   class:over-keyboard={keyboard > 0}
@@ -68,7 +76,6 @@
     inset: 0;
     z-index: 40;
     background: rgb(20 16 12 / 0.38);
-    animation: kb-fade 0.18s ease-out;
   }
   /* Touch: unten, so breit wie die Spalte daneben (höchstens 560 px), über der Tab-Leiste */
   .kb-sheet {
@@ -84,7 +91,6 @@
     overscroll-behavior: contain;
     border-radius: 22px;
     box-shadow: 0 12px 40px rgb(0 0 0 / 0.3);
-    animation: kb-rise 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
   }
   /* Bildschirmtastatur offen: direkt darüber, und nie höher als der sichtbare Ausschnitt */
   .kb-sheet.over-keyboard {
@@ -102,24 +108,6 @@
       width: min(460px, calc(100vw - 32px));
       max-height: calc(100dvh - 32px - var(--safe-top) - var(--safe-bottom));
       transform: translate(-50%, -50%);
-      animation: kb-pop 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.1);
-    }
-  }
-  @keyframes kb-fade {
-    from {
-      opacity: 0;
-    }
-  }
-  @keyframes kb-rise {
-    from {
-      opacity: 0;
-      transform: translateY(24px);
-    }
-  }
-  @keyframes kb-pop {
-    from {
-      opacity: 0;
-      transform: translate(-50%, -48%) scale(0.97);
     }
   }
 </style>

@@ -1625,6 +1625,86 @@ kbd.key {
 :root[data-vt='tab']::view-transition-new(tabbar) {
   animation: none;
 }
+
+/* ---------- Seitenwechsel (lib/page-motion.ts) ----------
+   Unterseite (forward): die neue kommt mit ruhiger Feder von rechts, die alte weicht ein Stück nach links zurück und
+   dunkelt leicht ab; zurück (back) umgekehrt, die obere fährt nach rechts hinaus. Vollbild (up): kommt von unten über
+   die stehende Seite; beim Schließen (down) fährt es zügig nach unten weg. Die Tab-Leiste bleibt bei forward/back
+   stehen. */
+:root[data-vt='forward'] .tabbar,
+:root[data-vt='back'] .tabbar {
+  view-transition-name: tabbar;
+}
+:root[data-vt='forward']::view-transition-old(tabbar),
+:root[data-vt='back']::view-transition-old(tabbar) {
+  display: none;
+}
+:root[data-vt='forward']::view-transition-new(tabbar),
+:root[data-vt='back']::view-transition-new(tabbar) {
+  animation: none;
+}
+:root[data-vt]::view-transition-image-pair(root) {
+  isolation: auto;
+}
+:root[data-vt='forward']::view-transition-old(root) {
+  animation: vt-recede var(--dur-calm) var(--spring-calm) both;
+}
+:root[data-vt='forward']::view-transition-new(root) {
+  animation: vt-from-right var(--dur-calm) var(--spring-calm) both;
+  box-shadow: -8px 0 24px rgb(0 0 0 / 0.08);
+}
+:root[data-vt='back']::view-transition-old(root) {
+  z-index: 1;
+  animation: vt-to-right var(--dur-calm) var(--spring-calm) both;
+  box-shadow: -8px 0 24px rgb(0 0 0 / 0.08);
+}
+:root[data-vt='back']::view-transition-new(root) {
+  animation: vt-recede var(--dur-calm) var(--spring-calm) reverse both;
+}
+:root[data-vt='up']::view-transition-old(root) {
+  animation: vt-dim var(--dur-calm) ease-out both;
+}
+:root[data-vt='up']::view-transition-new(root) {
+  animation: vt-from-below var(--dur-calm) var(--spring-calm) both;
+}
+:root[data-vt='down']::view-transition-old(root) {
+  z-index: 1;
+  animation: vt-to-below 0.28s var(--ease-exit) both;
+}
+:root[data-vt='down']::view-transition-new(root) {
+  animation: vt-dim 0.28s ease-out reverse both;
+}
+@keyframes vt-from-right {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes vt-to-right {
+  to {
+    transform: translateX(100%);
+  }
+}
+@keyframes vt-recede {
+  to {
+    transform: translateX(-25%);
+    filter: brightness(0.92);
+  }
+}
+@keyframes vt-from-below {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes vt-to-below {
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes vt-dim {
+  to {
+    filter: brightness(0.92);
+  }
+}
 :root[data-slide]::view-transition-old(root),
 :root[data-slide]::view-transition-new(root),
 :root[data-slide]::view-transition-group(zeichen-page),

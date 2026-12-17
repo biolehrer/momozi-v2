@@ -3,6 +3,7 @@
   // (lib/zeichen/settings.ts). Zu jeder Möglichkeit eine kurze Angabe darunter (wie viele Wörter, welche Decks).
   // Schließt bei einem Tipp daneben und mit Esc.
   import Icon from '../Icon.svelte'
+  import { SNAPPY, enter, leave } from '../../lib/motion'
   import type { PracticeSource } from '../../lib/zeichen/types'
 
   let {
@@ -52,7 +53,7 @@
     <span class="chev" class:up={open} aria-hidden="true"><Icon name="chevron" size={18} stroke={2.4} /></span>
   </button>
   {#if open}
-    <div class="menu fade-in" role="menu" aria-label="Was du übst">
+    <div class="menu" role="menu" aria-label="Was du übst" in:enter={{ y: -6, scale: 0.9, spring: SNAPPY }} out:leave={{ y: -4, scale: 0.95 }}>
       {#each OPTIONS as o (o.id)}
         <button class="option" role="menuitemradio" aria-checked={o.id === value} onclick={() => choose(o.id)}>
           <span class="grow">
@@ -95,7 +96,7 @@
   .chev {
     display: inline-flex;
     transform: rotate(90deg);
-    transition: transform 0.18s ease;
+    transition: transform var(--dur-snappy) var(--spring-snappy);
     color: var(--muted);
   }
   .chev.up {
@@ -117,6 +118,8 @@
     border-radius: 14px;
     background: var(--surface);
     box-shadow: 0 10px 28px rgb(0 0 0 / 0.16);
+    /* wächst aus dem Knopf heraus und schrumpft dorthin zurück */
+    transform-origin: 40px -6px;
   }
   .option {
     display: flex;
