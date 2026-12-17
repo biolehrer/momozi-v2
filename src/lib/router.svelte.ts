@@ -3,7 +3,20 @@
 
 import { tabMove, type Tab } from './tabs'
 
-export const route = $state({ path: '/', query: new URLSearchParams() })
+/**
+ * Wie die aktuelle Seite erreicht wurde: neu geöffnet (push), ersetzt (replace), per Zurück/Vor des Browsers oder der
+ * Wischgeste (pop) oder per Tipp auf einen Reiter (tab). Bei pop und tab steht die Seite wieder an ihrer alten
+ * Scrollposition (App.svelte).
+ */
+export type Nav = 'push' | 'replace' | 'pop' | 'tab'
+
+export const route = $state({ path: '/', query: new URLSearchParams(), nav: 'push' as Nav })
+
+/** warten auf den nächsten Seitenwechsel (etwa für den Übergang beim Reiterwechsel, components/TabBar.svelte) */
+let waiting: (() => void)[] = []
+export function nextRoute(): Promise<void> {
+  return new Promise((res) => waiting.push(res))
+}
 
 /**
  * Jeder Eintrag im Verlauf kennt seine Tiefe und die Adressen der Einträge darunter (`trail`). So weiß ein Tipp auf
@@ -18,22 +31,28 @@ interface Entry {
 let pending: { base: boolean; push: string[] } | null = null
 let pendingTimer: ReturnType<typeof setTimeout> | undefined
 
-function parse() {
+function parse(nav: Nav) {
   const hash = location.hash.replace(/^#/, '') || '/'
   const [p, q = ''] = hash.split('?')
+  route.nav = nav
   route.path = p || '/'
   route.query = new URLSearchParams(q)
+  const w = waiting
+  waiting = []
+  w.forEach((res) => res())
 }
 
 function onPop() {
   if (pending) finish()
-  else parse()
+  else parse('pop')
 }
 
 if (typeof window !== 'undefined') {
+  // die Scrollposition stellt die App selbst wieder her (App.svelte), sobald die Seite steht
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
   window.addEventListener('popstate', onPop)
   window.addEventListener('hashchange', onPop)
-  parse()
+  parse('push')
 }
 
 function entry(): Entry {
@@ -61,7 +80,7 @@ function push(path: string) {
 export function go(path: string, opts: { replace?: boolean } = {}) {
   if (opts.replace) history.replaceState({ depth: depth(), trail: trail() } satisfies Entry, '', '#' + path)
   else push(path)
-  parse()
+  parse(opts.replace ? 'replace' : 'push')
 }
 
 /** Eine Ansicht zurück – oder zur Rückfall-Adresse, wenn die App direkt hier geöffnet wurde */
@@ -73,10 +92,10 @@ export function back(fallback = '/') {
 /** zuletzt offene Seiten von „Üben“ und den Optionen, solange ein anderer Reiter offen ist */
 const memory = new Map<Tab, string[]>()
 
-/** Tipp auf einen Reiter der Hauptnavigation (lib/tabs.ts) */
-export function goTab(tab: Tab) {
+/** Tipp auf einen Reiter der Hauptnavigation (lib/tabs.ts); `false`, wenn seine Startseite schon offen ist */
+export function goTab(tab: Tab): boolean {
   const move = tabMove([...trail(), current()], tab, memory)
-  if (!move) return
+  if (!move) return false
   if (move.keep) memory.set(move.keep.tab, move.keep.pages)
   memory.delete(tab)
   pending = { base: move.base, push: move.push }
@@ -86,6 +105,7 @@ export function goTab(tab: Tab) {
     clearTimeout(pendingTimer)
     pendingTimer = setTimeout(() => pending && finish(), 800)
   } else finish()
+  return true
 }
 
 function finish() {
@@ -95,5 +115,5 @@ function finish() {
   // ganz unten liegt der Lernpfad (mit der gewählten Stufe, falls eine gewählt war)
   if (base && current().split('?')[0] !== '/') history.replaceState({ depth: 0, trail: [] } satisfies Entry, '', '#/')
   for (const p of pages) push(p)
-  parse()
+  parse('tab')
 }

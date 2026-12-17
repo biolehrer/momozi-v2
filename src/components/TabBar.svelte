@@ -5,9 +5,12 @@
   //  Tablet quer / PC (≥ 1100 px): Seitenleiste links mit Namen
   import Icon from './Icon.svelte'
   import Logo from './Logo.svelte'
-  import { goTab, route } from '../lib/router.svelte'
-  import { tabOf } from '../lib/tabs'
+  import { onMount, tick } from 'svelte'
+  import { goTab, nextRoute, route } from '../lib/router.svelte'
+  import { tabOf, type Tab } from '../lib/tabs'
   import { streak } from '../lib/streak.svelte'
+  import { glideWith } from '../lib/glide'
+  import { still } from '../lib/motion'
 
   const tabs = [
     { path: '/', label: 'Lernen', icon: 'flag' },
@@ -18,6 +21,41 @@
   function isCurrent(path: string) {
     return tabOf(route.path) === path
   }
+
+  /** Rail und Seitenleiste (gleiche Bedingung wie unten und in app.css): Markierung hinter dem ganzen Reiter */
+  const RAIL = '(min-width: 700px), (orientation: landscape) and (min-width: 560px) and (max-height: 500px)'
+  /** Markierung gleitet zum gewählten Reiter: am Handy die Pille hinter dem Symbol, sonst der ganze Reiter */
+  const mark = glideWith('[aria-current="page"]', (el) => (matchMedia(RAIL).matches ? el : el.querySelector<HTMLElement>('.icon-wrap')))
+
+  /** erst nach dem Start federt das Symbol eines neu gewählten Reiters, nicht schon beim Öffnen der App */
+  let ready = $state(false)
+  onMount(() => {
+    const t = setTimeout(() => (ready = true), 400)
+    return () => clearTimeout(t)
+  })
+
+  /**
+   * Tipp auf einen Reiter: Die Seiten blenden kurz über (View Transitions, wo der Browser sie kennt; ein neuer Tipp
+   * beendet einen laufenden Übergang). Ist die Startseite des Reiters schon offen, scrollt sie nach oben.
+   */
+  function open(tab: Tab) {
+    if (!isCurrent(tab) && typeof document.startViewTransition === 'function' && !still()) {
+      const root = document.documentElement
+      root.dataset.vt = 'tab'
+      const vt = document.startViewTransition(async () => {
+        const changed = nextRoute()
+        if (!goTab(tab)) return
+        // höchstens kurz auf die neue Seite warten (der Verlauf springt erst zurück, dann vor)
+        await Promise.race([changed, new Promise((r) => setTimeout(r, 400))])
+        await tick()
+      })
+      void vt.finished.finally(() => {
+        if (root.dataset.vt === 'tab') delete root.dataset.vt
+      })
+      return
+    }
+    if (!goTab(tab)) window.scrollTo({ top: 0, behavior: still() ? 'auto' : 'smooth' })
+  }
 </script>
 
 <nav class="tabbar" aria-label="Hauptnavigation">
@@ -25,14 +63,14 @@
     <Logo size={44} />
     <span class="name">Momozì 2</span>
   </div>
-  <div class="inner">
+  <div class="inner" class:ready {@attach mark}>
     {#each tabs as t (t.path)}
       <button
         class="tab"
         class:current={isCurrent(t.path)}
         data-tab={t.path}
         aria-current={isCurrent(t.path) ? 'page' : undefined}
-        onclick={() => goTab(t.path)}
+        onclick={() => open(t.path)}
       >
         <span class="icon-wrap">
           <Icon name={t.icon} size={24} />
@@ -66,8 +104,18 @@
     padding: 3px 16px;
     border-radius: 999px;
   }
-  .tab.current .icon-wrap {
+  /* bis die gleitende Markierung steht (lib/glide.ts), markiert sich der Reiter selbst */
+  .inner:not(:global(.glides)) .tab.current .icon-wrap {
     background: var(--accent-soft);
+  }
+  /* neu gewählt: das Symbol federt einmal */
+  .ready .tab.current .icon-wrap :global(svg) {
+    animation: tab-pop var(--dur-bouncy) var(--spring-bouncy);
+  }
+  @keyframes tab-pop {
+    from {
+      transform: scale(0.8);
+    }
   }
   .icon-wrap .dot {
     position: absolute;
@@ -93,10 +141,11 @@
     color: var(--muted);
     cursor: pointer;
     touch-action: manipulation;
+    transition: color var(--dur-snappy) ease-out;
   }
+  /* gewählt nur an Farbe und Markierung, gleiche Schriftstärke: So zuckt beim Wechsel nichts */
   .tab.current {
     color: var(--accent);
-    font-weight: 750;
   }
   .tab:focus-visible {
     outline: 2px solid var(--accent);
@@ -163,13 +212,13 @@
       border-radius: 14px;
       gap: 4px;
     }
-    .tab.current {
+    .inner:not(:global(.glides)) .tab.current {
       background: var(--accent-soft);
     }
     .icon-wrap {
       padding: 0;
     }
-    .tab.current .icon-wrap {
+    .inner:not(:global(.glides)) .tab.current .icon-wrap {
       background: none;
     }
     .icon-wrap .dot {

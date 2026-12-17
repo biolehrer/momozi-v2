@@ -1609,6 +1609,22 @@ kbd.key {
 :root[data-slide] .tabbar {
   view-transition-name: tabbar;
 }
+
+/* Reiterwechsel (components/TabBar.svelte): die Seiten blenden kurz über; die Tab-Leiste bleibt stehen und zeigt nur ihre
+   gleitende Markierung (kein zweites, verblassendes Bild von ihr) */
+:root[data-vt='tab']::view-transition-old(root),
+:root[data-vt='tab']::view-transition-new(root) {
+  animation-duration: 0.18s;
+}
+:root[data-vt='tab'] .tabbar {
+  view-transition-name: tabbar;
+}
+:root[data-vt='tab']::view-transition-old(tabbar) {
+  display: none;
+}
+:root[data-vt='tab']::view-transition-new(tabbar) {
+  animation: none;
+}
 :root[data-slide]::view-transition-old(root),
 :root[data-slide]::view-transition-new(root),
 :root[data-slide]::view-transition-group(zeichen-page),
