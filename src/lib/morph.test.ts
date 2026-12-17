@@ -35,6 +35,9 @@ describe('morphAt', () => {
     expect(f.ry * f.sy).toBeCloseTo(20, 1)
     expect(f.content).toBe(0)
     expect(f.skin).toBe(1)
+    // Knopf zu sehen, Fenster noch nicht: beide blenden ineinander über
+    expect(f.button).toBe(1)
+    expect(f.shell).toBe(0)
   })
 
   it('der Inhalt bleibt unverzerrt', () => {
@@ -45,6 +48,6 @@ describe('morphAt', () => {
   })
 
   it('endet als Fenster ohne Verzerrung', () => {
-    expect(morphAt(1, s)).toEqual({ x: 0, y: 0, sx: 1, sy: 1, rx: 22, ry: 22, cx: 1, cy: 1, content: 1, skin: 0 })
+    expect(morphAt(1, s)).toEqual({ x: 0, y: 0, sx: 1, sy: 1, rx: 22, ry: 22, cx: 1, cy: 1, content: 1, skin: 0, shell: 1, button: 0 })
   })
 })
