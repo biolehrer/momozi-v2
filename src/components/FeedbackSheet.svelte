@@ -10,7 +10,9 @@
   import Icon from './Icon.svelte'
   import type { IconName } from '../lib/icons'
   import { holdPage } from '../lib/hold-page'
-  import { enter, leave } from '../lib/motion'
+  import type { TransitionConfig } from 'svelte/transition'
+  import { EXIT_MS, enter, leave, still } from '../lib/motion'
+  import { OUT_EASE, slideDistance } from '../lib/lesson/task-slide'
 
   let {
     tone,
@@ -38,12 +40,23 @@
   const own = $derived(shown !== 'check' && shown !== 'close')
 
   /**
-   * Kommen und Gehen (lib/motion.ts): Das Band unten (Hochformat) fährt mit ruhiger Feder ganz von unten herein und
-   * beim „Weiter“ zügig hinaus, gleichzeitig mit dem Aufgabenwechsel. Die Karte im Querformat steigt ein Stück auf.
+   * Kommen und Gehen (lib/motion.ts): Das Band unten (Hochformat) fährt mit ruhiger Feder ganz von unten herein, die
+   * Karte im Querformat steigt ein Stück auf. Beim „Weiter“ gleitet beides mit der alten Aufgabe nach links hinaus
+   * (gleicher Weg, gleiche Kurve wie lib/lesson/task-slide.ts), damit alles den Bildschirm in dieselbe Richtung verlässt.
    */
   const band = (node: Element) => (node as HTMLElement).offsetWidth >= window.innerWidth - 2
   const come = (node: Element) => (band(node) ? enter(node, { y: '100%', opacity: 1 }) : enter(node, { y: 16 }))
-  const go = (node: Element) => (band(node) ? leave(node, { y: '100%', opacity: 1 }) : leave(node, { y: 12 }))
+  function go(node: Element): TransitionConfig {
+    if (still()) return leave(node)
+    const el = node as HTMLElement
+    // `translate` statt `transform`: so bleibt eine Lage aus dem Stil (etwa die Mitte) unberührt
+    el.animate([{ translate: '0 0', opacity: 1 }, { translate: `${-slideDistance(el.offsetWidth)}px 0`, opacity: 0 }], {
+      duration: EXIT_MS,
+      easing: OUT_EASE,
+      fill: 'forwards',
+    })
+    return { duration: EXIT_MS }
+  }
 </script>
 
 <div class="feedback {tone}" role="status" in:come out:go {@attach holdPage}>

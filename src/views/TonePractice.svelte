@@ -15,6 +15,7 @@
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import FeedbackSheet from '../components/FeedbackSheet.svelte'
+  import { taskIn, taskOut } from '../lib/lesson/task-slide'
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Icon from '../components/Icon.svelte'
   import RollNumber from '../components/RollNumber.svelte'
@@ -409,7 +410,7 @@
       </div>
     {:else if placing && spots}
       {#key step}
-        <div class="card-in">
+        <div class="card-in" in:taskIn out:taskOut>
         <div class="ex thumb">
           <div class="ex-side">
             <p class="ex-label">Wo steht das Tonzeichen?</p>
@@ -431,7 +432,7 @@
       {/key}
     {:else if listChoice}
       {#key step}
-        <div class="card-in">
+        <div class="card-in" in:taskIn out:taskOut>
         <div class="ex thumb sheet-room">
           <div class="ex-side">
             <p class="ex-label">Welches Wort hörst du?</p>
@@ -472,7 +473,7 @@
       {/key}
     {:else if pairs && answer}
       {#key step}
-        <div class="card-in">
+        <div class="card-in" in:taskIn out:taskOut>
         <div class="ex thumb sheet-room">
           <div class="ex-side">
           <p class="ex-label">Welche Töne hörst du?</p>
@@ -517,7 +518,7 @@
       {/key}
     {:else if tone}
       {#key step}
-        <div class="card-in">
+        <div class="card-in" in:taskIn out:taskOut>
         <div class="ex thumb sheet-room">
           <div class="ex-side">
           <p class="ex-label">{confusion ? `${confusion[0]}. oder ${confusion[1]}. Ton?` : 'Welchen Ton hörst du?'}</p>

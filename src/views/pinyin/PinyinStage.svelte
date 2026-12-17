@@ -14,6 +14,7 @@
   // Häkchen statt Siegel oder Stempel (hier wirkt das eher ablenkend).
   import { onDestroy, onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
+  import { taskIn, taskOut } from '../../lib/lesson/task-slide'
   import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
@@ -359,7 +360,7 @@
       </div>
     {:else if item}
       {#key step}
-        <div class="card-in">
+        <div class="card-in" in:taskIn out:taskOut>
           <div class="ex thumb">
             <div class="ex-side">
               <p class="ex-label">
