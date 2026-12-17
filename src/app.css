@@ -375,7 +375,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  /* kein Pull-to-Refresh, kein Gummiband-Scrollen */
+  /* kein Pull-to-Refresh, kein Gummiband des Browsers (es schöbe die Leisten mit); den federnden Rand macht die App
+     selbst (lib/edge-bounce.ts) */
   overscroll-behavior: none;
 }
 

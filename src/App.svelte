@@ -8,6 +8,7 @@
   import { audio, audioUrls } from './lib/audio/audio.svelte'
   import { introducedSentencesOf, newWordsOf } from './lib/content'
   import { course } from './lib/course.svelte'
+  import { edgeBounce } from './lib/edge-bounce'
   import { scheduleWarmUp } from './lib/offline.svelte'
   import { routeTarget, targetLocked } from './lib/path/access'
   import { canMaster } from './lib/path/mastery'
@@ -223,7 +224,7 @@
     {/if}
   </div>
 {:else}
-  <div class="shell" class:nav={!focus} class:narrow {@attach observeFit}>
+  <div class="shell" class:nav={!focus} class:narrow {@attach observeFit} {@attach edgeBounce}>
     {#key viewKey}
       {#if locked}
         <Locked target={locked} />
