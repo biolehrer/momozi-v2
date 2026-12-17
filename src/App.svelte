@@ -21,6 +21,7 @@
   import { dbState } from './lib/db-state.svelte'
   import { initSync } from './lib/sync/auto.svelte'
   import { ScrollMemory, restoreScroll } from './lib/scroll-memory'
+  import { isFocus } from './lib/page-motion'
   import Aussprache from './views/Aussprache.svelte'
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
@@ -98,30 +99,9 @@
    * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Meisterprüfung, Abschlusstest, Geschichte,
    * Gespräch, Hörübung Töne, eine Etappe unter „Töne“ oder „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
    * Zeichen-Knotens im Pfad) und freies Zeichnen, ein Clip mit echten Sprechern, die Erklärkarte des Knotens
-   * „Aussprache“: Vollbild ohne Tab-Leiste
+   * „Aussprache“: Vollbild ohne Tab-Leiste (Liste in lib/page-motion.ts, dort kommen sie auch von unten herein)
    */
-  const focus = $derived(
-    [
-      '/lektion',
-      '/wiederholen',
-      '/grammatik/ueben',
-      '/einstufung',
-      '/meistern',
-      '/pruefung',
-      '/toene-ueben',
-      '/toene/etappe',
-      '/pinyin/etappe',
-      '/geschichte',
-      '/gespraech',
-      '/podcast',
-      '/zeichen/ueben',
-      '/zeichen/pfad',
-      '/zeichen/frei',
-      '/zeichen/bausteine-ueben',
-      '/clips/beispiel',
-      '/aussprache',
-    ].includes(route.path),
-  )
+  const focus = $derived(isFocus(route.path))
   /**
    * Gesperrter Schritt des Lernpfads, über seine Adresse geöffnet (lib/path/access.ts): Hinweis statt der Seite. Zählt
    * beim Öffnen; was währenddessen frei wird (die Lektion geschafft), ändert an der offenen Seite nichts.

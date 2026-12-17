@@ -1,7 +1,9 @@
 // Einfacher Hash-Router: jede Ansicht hat eine eigene Adresse (#/decks, #/deck?id=…).
 // Dadurch schließt die Zurück-Geste (Android) bzw. der Zurück-Button nur die aktuelle Ansicht.
 
-import { tabMove, type Tab } from './tabs'
+import { tick } from 'svelte'
+import { movePage, pageMotion } from './page-motion'
+import { pathOf, tabMove, type Tab } from './tabs'
 
 /**
  * Wie die aktuelle Seite erreicht wurde: neu geöffnet (push), ersetzt (replace), per Zurück/Vor des Browsers oder der
@@ -31,9 +33,13 @@ interface Entry {
 let pending: { base: boolean; push: string[] } | null = null
 let pendingTimer: ReturnType<typeof setTimeout> | undefined
 
+/** Tiefe des Eintrags, den die App gerade zeigt (für die Richtung von Zurück und Vor) */
+let shownDepth = 0
+
 function parse(nav: Nav) {
   const hash = location.hash.replace(/^#/, '') || '/'
   const [p, q = ''] = hash.split('?')
+  shownDepth = depth()
   route.nav = nav
   route.path = p || '/'
   route.query = new URLSearchParams(q)
@@ -42,16 +48,31 @@ function parse(nav: Nav) {
   w.forEach((res) => res())
 }
 
-function onPop() {
-  if (pending) finish()
-  else parse('pop')
+/** Seite wechseln und warten, bis sie steht (für die Bewegung beim Seitenwechsel, lib/page-motion.ts) */
+function commit(nav: Nav): Promise<void> {
+  parse(nav)
+  return tick()
+}
+
+function onPop(e: PopStateEvent) {
+  if (pending) return finish()
+  // Vor im Browser bewegt sich wie neu geöffnet; hat das System die Zurück-Geste schon selbst bewegt, keine zweite
+  const kind = depth() > shownDepth ? 'push' : 'pop'
+  const shown = (e as PopStateEvent & { hasUAVisualTransition?: boolean }).hasUAVisualTransition
+  movePage(shown ? null : pageMotion(route.path, pathOf(current()), kind), () => commit('pop'))
+}
+
+/** Adresse von Hand geändert (popstate kam schon, wenn es ein Schritt im Verlauf war) */
+function onHash() {
+  const q = route.query.toString()
+  if (current() !== route.path + (q ? '?' + q : '')) parse('pop')
 }
 
 if (typeof window !== 'undefined') {
   // die Scrollposition stellt die App selbst wieder her (App.svelte), sobald die Seite steht
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
   window.addEventListener('popstate', onPop)
-  window.addEventListener('hashchange', onPop)
+  window.addEventListener('hashchange', onHash)
   parse('push')
 }
 
@@ -78,9 +99,13 @@ function push(path: string) {
 }
 
 export function go(path: string, opts: { replace?: boolean } = {}) {
+  const kind = opts.replace ? 'replace' : 'push'
+  const motion = pageMotion(route.path, pathOf(path), kind)
   if (opts.replace) history.replaceState({ depth: depth(), trail: trail() } satisfies Entry, '', '#' + path)
   else push(path)
-  parse(opts.replace ? 'replace' : 'push')
+  // mit Bewegung wechselt die Seite erst, wenn der Browser das alte Bild festgehalten hat (einen Augenblick später)
+  if (motion) movePage(motion, () => commit(kind))
+  else parse(kind)
 }
 
 /** Eine Ansicht zurück – oder zur Rückfall-Adresse, wenn die App direkt hier geöffnet wurde */

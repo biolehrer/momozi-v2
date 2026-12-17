@@ -30,6 +30,8 @@ export class ScrollMemory {
  */
 export function restoreScroll(y: number, ms = 700) {
   const until = performance.now() + ms
+  // steht die Seite schon, sofort (auch damit ein Seitenwechsel die Seite gleich an der richtigen Stelle zeigt)
+  if (document.documentElement.scrollHeight - window.innerHeight >= y - 1) return window.scrollTo(0, y)
   const step = () => {
     const room = document.documentElement.scrollHeight - window.innerHeight
     if (room >= y - 1 || performance.now() > until) return window.scrollTo(0, Math.min(y, Math.max(0, room)))
