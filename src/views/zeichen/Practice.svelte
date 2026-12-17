@@ -440,7 +440,7 @@
       aria-valuetext="{percent} Prozent, {done} von {goal} Karten erledigt"
       title="{done} von {goal} Karten erledigt"
     >
-      <div class="fill" style:width="{goal ? (done / goal) * 100 : 0}%"></div>
+      <div class="fill fill-x" style:--p={goal ? (done / goal) * 100 : 0}></div>
     </div>
     <button
       class="icon-btn small-icon"
@@ -580,7 +580,6 @@
     height: 100%;
     background: var(--accent);
     border-radius: 6px;
-    transition: width 0.25s ease;
   }
   .deck-label {
     display: flex;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { dropIndex, moved, type Box } from './reorder'
+import { dropIndex, moved, type Box, glideMs } from './reorder'
 
 // zwei Zeilen: drei Bausteine oben (y 0–50), einer darunter (y 60–110)
 const box = (left: number, top: number): Box => ({ left, top, width: 50, height: 50 })
@@ -39,5 +39,13 @@ describe('moved', () => {
   it('Stellen außerhalb: nichts geht verloren', () => {
     expect(moved(['a', 'b'], 5, 0)).toEqual(['a', 'b'])
     expect(moved(['a', 'b'], 0, 9)).toEqual(['b', 'a'])
+  })
+})
+
+describe('Gleitdauer der Bausteine', () => {
+  it('richtet sich nach dem Weg, zwischen 180 und 420 ms', () => {
+    expect(glideMs(10)).toBe(180)
+    expect(glideMs(200)).toBe(270)
+    expect(glideMs(2000)).toBe(420)
   })
 })

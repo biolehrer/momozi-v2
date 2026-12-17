@@ -130,3 +130,10 @@ export function leave(node: Element, p: MoveParams = {}): TransitionConfig {
 export function veil(_node: Element, { out = false }: { out?: boolean } = {}): TransitionConfig {
   return { duration: out ? EXIT_MS : 220, easing: out ? outEase(exitEase) : (p) => 1 - (1 - p) * (1 - p), css: (t) => `opacity: ${t}` }
 }
+
+/** Die Feder als CSS-Kurve für Web Animations: linear() mit Stützpunkten, wo der Browser es kennt, sonst eine Annäherung */
+export function cssEase(s: Spring, points = 24): string {
+  const lin = typeof CSS !== 'undefined' && typeof CSS.supports === 'function' && CSS.supports('transition-timing-function', 'linear(0, 1)')
+  if (!lin) return s === CALM ? 'cubic-bezier(0.2, 0.8, 0.2, 1)' : 'cubic-bezier(0.2, 0.9, 0.3, 1.1)'
+  return `linear(${Array.from({ length: points + 1 }, (_, i) => +s.ease(i / points).toFixed(3)).join(', ')})`
+}

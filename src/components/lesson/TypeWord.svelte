@@ -285,7 +285,7 @@
   }
   .typed.bad {
     border-color: var(--bad);
-    animation: answer-shake 0.3s ease-in-out;
+    animation: answer-shake 0.4s linear;
   }
   .t-hz {
     font-family: var(--font-zh);

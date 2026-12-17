@@ -54,7 +54,7 @@
   <div class="top">
     <button class="icon-btn" aria-label="Schließen" onclick={leave}><Icon name="close" /></button>
     <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * share)}>
-      <span style="width: {100 * share}%"></span>
+      <span class="fill-x" style="--p: {100 * share}"></span>
     </div>
   </div>
 
@@ -162,7 +162,6 @@
     height: 100%;
     background: var(--accent);
     border-radius: 6px;
-    transition: width 0.35s ease;
   }
   .body {
     max-width: 680px;

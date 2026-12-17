@@ -986,6 +986,16 @@ kbd.key {
   }
 }
 
+/* Füllung eines Fortschrittsbalkens: verschiebt sich, statt ihre Breite zu ändern (nur Transform, kein Layout), und
+   wächst mit straffer Feder. Der Balken drumherum schneidet ab (overflow: hidden). --p: Anteil in Prozent. */
+.fill-x {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: translateX(calc(var(--p, 0) * 1% - 100%));
+  transition: transform var(--dur-snappy) var(--spring-snappy);
+}
+
 /* ---------- Druckzustand ----------
    lib/press.ts setzt `pressed` an das gedrückte Element (statt :active, das auf iPhone und iPad unzuverlässig ist und
    beim Scrollen aufblitzt). Fünf Arten, überall gleich: Zeilen tönen sich (.list-item und die Zeilen der Seiten),
@@ -1388,10 +1398,10 @@ kbd.key {
    waagerecht wie bei den Paaren. Die richtige Antwort neben einer falschen Wahl bleibt still. „Bewegung reduzieren“
    schaltet beides ab (Regel oben). */
 .option.good.picked {
-  animation: answer-pop 0.18s ease-out;
+  animation: answer-pop 0.42s;
 }
 .option.bad {
-  animation: answer-shake 0.3s ease-in-out;
+  animation: answer-shake 0.4s linear;
 }
 /* richtig und falsch nicht nur an der Farbe: Häkchen oder Kreuz in der Ecke (components/lesson/OptionMark.svelte) */
 .opt-mark {
@@ -1404,7 +1414,7 @@ kbd.key {
   align-items: center;
   justify-content: center;
   color: var(--surface);
-  animation: fade 0.15s ease-out;
+  animation: mark-in var(--dur-bouncy) var(--spring-bouncy) both;
 }
 .opt-mark.good {
   background: var(--good);
@@ -1419,19 +1429,38 @@ kbd.key {
   top: 8px;
   right: 8px;
 }
+/* richtig: ploppt auf und federt zurück; falsch: gedämpftes Wackeln, das ausklingt */
 @keyframes answer-pop {
-  50% {
-    transform: scale(1.04);
+  0% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1);
+  }
+  35% {
+    transform: scale(1.05);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.3, 1.4);
+  }
+  100% {
+    transform: none;
   }
 }
 @keyframes answer-shake {
-  20%,
-  60% {
-    transform: translateX(-5px);
+  15% {
+    transform: translateX(-6px);
   }
-  40%,
-  80% {
+  35% {
     transform: translateX(5px);
+  }
+  55% {
+    transform: translateX(-3px);
+  }
+  75% {
+    transform: translateX(1.5px);
+  }
+}
+/* Haken und Kreuz an der Antwort wachsen ein */
+@keyframes mark-in {
+  from {
+    transform: scale(0);
   }
 }
 .option:disabled {
@@ -1467,11 +1496,11 @@ kbd.key {
 }
 .answer-line.bad {
   border-color: var(--bad);
-  animation: answer-shake 0.3s ease-in-out;
+  animation: answer-shake 0.4s linear;
 }
 /* richtig gebaut: die Bausteine ploppen kurz auf */
 .answer-line.good .tile {
-  animation: answer-pop 0.18s ease-out;
+  animation: answer-pop 0.42s;
 }
 .answer-line .placeholder {
   color: var(--muted);

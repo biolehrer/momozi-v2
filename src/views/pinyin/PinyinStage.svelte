@@ -252,7 +252,7 @@
     <button class="icon-btn" aria-label={phase === 'drill' ? 'Übung schließen' : 'Schließen'} onclick={leave}><Icon name="close" /></button>
     {#if phase === 'drill' && run}
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * runProgress(run))}>
-        <span style="width: {100 * runProgress(run)}%"></span>
+        <span class="fill-x" style="--p: {100 * runProgress(run)}"></span>
       </div>
     {/if}
   </div>
@@ -457,7 +457,6 @@
     height: 100%;
     background: var(--accent);
     border-radius: 6px;
-    transition: width 0.35s ease;
   }
   /* position: relative hält auch absolut gesetzte Teile (etwa .sr-only) in der Fläche, sonst verlängern sie die Seite */
   .body {
