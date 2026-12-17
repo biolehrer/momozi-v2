@@ -140,6 +140,23 @@ describe('wrapGroups', () => {
     expect(shape(wrapGroups([w('小'), w('朋友'), w('来'), w('了'), w('吗')]))).toEqual(['小', '朋友', '来', '了吗'])
   })
 
+  it('Familien- und Vorname bleiben beisammen', () => {
+    const name = (key: string, n: string): SentencePart => ({ kind: 'word', key, index: 0, word: { s: key, n, m: '' }, chars: [] })
+    expect(shape(wrapGroups([w('他'), w('姓'), name('刘', 'Liu2'), p('，'), w('叫'), name('刘', 'Liu2'), name('浩然', 'Hao4 ran2'), p('。')]))).toEqual([
+      '他',
+      '姓',
+      '刘，',
+      '叫',
+      '刘浩然。',
+    ])
+    // ein Wort mit kleinem Pinyin danach darf umbrechen
+    expect(shape(wrapGroups([name('浩然', 'Hao4 ran2'), { kind: 'word', key: '是', index: 0, word: { s: '是', n: 'shi4', m: '' }, chars: [] }, w('老师')]))).toEqual([
+      '浩然',
+      '是',
+      '老师',
+    ])
+  })
+
   it('ein einzelnes Zeichen am Satzende steht nicht allein', () => {
     expect(shape(wrapGroups([w('保罗'), w('在'), w('做'), w('饭'), p('。')]))).toEqual(['保罗', '在', '做饭。'])
     expect(shape(wrapGroups([w('欣怡'), w('呢'), p('？')]))).toEqual(['欣怡呢？'])

@@ -137,15 +137,36 @@ export function usageIndex(files: readonly WordUsageFile[]): UsageIndex {
  * Wörter oder Wendungen ohne Satzzeichen (谢谢你) zählen nicht.
  */
 export function exampleSentences(text: string): string[] {
-  return text.match(/[\p{Script=Han}，、]+[。？！]/gu) ?? []
+  return text.match(SENTENCE) ?? []
 }
 
-/** Deutsche Übersetzungen der Beispielsätze eines Textes, in ihrer Reihenfolge; Sätze ohne Übersetzung fehlen. */
-export function exampleTranslations(text: string, index: UsageIndex): string[] {
-  return exampleSentences(text).flatMap((zh) => {
-    const de = index.examples.get(zh)
-    return de ? [de] : []
-  })
+const SENTENCE = /[\p{Script=Han}，、]+[。？！]/gu
+
+export interface UsagePart {
+  text: string
+  /** Übersetzung, wenn `text` ein übersetzter Beispielsatz ist: Er steht dann in eigener Zeile, sie direkt darunter */
+  de?: string
+}
+
+/**
+ * Gebrauchszeile in Stücke geteilt, damit die Übersetzung unter ihrem Satz steht und nicht am Ende der Zeile, wo man sie
+ * auf ein späteres Beispiel bezöge („Zählt Stockwerke: 这个楼有二十层。 Mit Zahl davor auch: 五层.“). Text um die
+ * Sätze bleibt, wie er ist; Leerzeichen an den Schnittstellen fallen weg.
+ */
+export function usageParts(text: string, index: UsageIndex): UsagePart[] {
+  const parts: UsagePart[] = []
+  let at = 0
+  for (const m of text.matchAll(SENTENCE)) {
+    const de = index.examples.get(m[0])
+    if (!de) continue
+    const before = text.slice(at, m.index).trim()
+    if (before) parts.push({ text: before })
+    parts.push({ text: m[0], de })
+    at = m.index + m[0].length
+  }
+  const rest = text.slice(at).trim()
+  if (rest) parts.push({ text: rest })
+  return parts
 }
 
 /**

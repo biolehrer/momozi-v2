@@ -19,6 +19,7 @@
     onerase,
     canErase,
     onspace,
+    spaceHint = 'ersten Vorschlag nehmen',
     ongo,
   }: {
     /** Leiste zum Getippten */
@@ -35,6 +36,8 @@
     onerase: () => void
     canErase: () => boolean
     onspace: () => void
+    /** was die Leertaste tut (für Vorlesehilfen) */
+    spaceHint?: string
     ongo: () => void
   } = $props()
 
@@ -59,7 +62,7 @@
 <LetterKeys bind:this={keys} {disabled} {onkey} {onerase} {canErase}>
   {#snippet bottom()}
     <button class="k fn" aria-label="Silben trennen" {disabled} onmousedown={noFocus} onclick={() => onkey("'")}>'</button>
-    <button class="k space" aria-label="Leertaste: ersten Vorschlag nehmen" {disabled} onmousedown={noFocus} onclick={onspace}>Leertaste</button>
+    <button class="k space" aria-label="Leertaste: {spaceHint}" {disabled} onmousedown={noFocus} onclick={onspace}>Leertaste</button>
     <button class="k go" aria-disabled={!canGo} {disabled} onmousedown={noFocus} onclick={ongo}>{goLabel}</button>
   {/snippet}
 </LetterKeys>

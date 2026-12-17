@@ -7,7 +7,9 @@
   // dann über der Leiste mit den Aufgaben; „Fertig“ schließt sie. Jedes gewählte Zeichen ist sofort gespeichert
   // (`onchange`), nur angefangenes Pinyin nicht. Rückmeldung gibt es erst am Ende, wie bei allen Aufgaben im Test.
   // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (Fertig;
-  // bei geschlossener Tastatur weiter zur nächsten Aufgabe), Escape (Tastatur zu).
+  // bei geschlossener Tastatur weiter zur nächsten Aufgabe), Escape (Tastatur zu). Anders als in der Übung nimmt die
+  // Leertaste hier nur eindeutige Vorschläge (takeAllSure): Die Leiste ist gemischt, und im Test fiele ein Zufallsgriff
+  // erst bei der Auswertung auf.
   import Hanzi from '../Hanzi.svelte'
   import ImeKeys from '../ImeKeys.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -15,7 +17,7 @@
   import { course } from '../../lib/course.svelte'
   import { sentenceForms } from '../../lib/exam'
   import { holdPage } from '../../lib/hold-page'
-  import { backspace, IME_SYLLABLES, imeCandidates, imeTarget, pickTarget, segmentPinyin, takeAllFirst, takeCandidate } from '../../lib/lesson/ime'
+  import { backspace, IME_SYLLABLES, imeCandidates, imeTarget, pickTarget, segmentPinyin, takeAllSure, takeCandidate } from '../../lib/lesson/ime'
   import { typingIndex } from '../../lib/lesson/typing'
 
   let {
@@ -91,13 +93,22 @@
     buf += k
   }
   const erase = () => set(backspace({ committed, buf }))
-  const space = () => buf && set(takeAllFirst({ committed, buf }, barFor))
+  // Leertaste nimmt nur eindeutige Vorschläge (takeAllSure); bleibt Pinyin übrig, zuckt die Leiste: dort wählen
+  function space() {
+    if (!buf) return
+    const next = takeAllSure({ committed, buf }, barFor)
+    set(next)
+    if (next.buf) pointAtBar()
+  }
+  function pointAtBar() {
+    nudge = false
+    requestAnimationFrame(() => (nudge = true))
+  }
 
   /** Fertig: erst ein Zeichen für das angefangene Pinyin wählen, dann schließt die Tastatur */
   function done() {
     if (buf) {
-      nudge = false
-      requestAnimationFrame(() => (nudge = true))
+      pointAtBar()
       return
     }
     keys?.stopRepeat()
@@ -171,6 +182,7 @@
         onerase={erase}
         canErase={() => !!buf || !!committed}
         onspace={space}
+        spaceHint="eindeutigen Vorschlag nehmen"
         ongo={done}
       />
     </div>

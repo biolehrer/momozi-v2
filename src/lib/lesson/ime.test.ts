@@ -8,6 +8,7 @@ import {
   PHRASE_MAX,
   keyboardLayoutOf,
   takeAllFirst,
+  takeAllSure,
   canType,
   imeCandidates,
   imeTarget,
@@ -235,6 +236,20 @@ describe('Übernehmen und Löschen', () => {
     expect(rest.buf).toBe('zh')
     expect([...rest.committed]).toHaveLength(2)
     expect(takeAllFirst({ committed: '知', buf: '' }, bar)).toEqual({ committed: '知', buf: '' })
+  })
+
+  it('Leertaste im Test: nur eindeutige Stücke, sonst bleibt das Pinyin zur Wahl stehen', () => {
+    const bars: Record<string, { text: string; end: number }[]> = {
+      wode: [
+        { text: '我得', end: 4 },
+        { text: '我的', end: 4 },
+      ],
+      ta: [{ text: '他', end: 2 }],
+      '': [],
+    }
+    const bar = (s: { buf: string }) => bars[s.buf] ?? []
+    expect(takeAllSure({ committed: '', buf: 'wode' }, bar)).toEqual({ committed: '', buf: 'wode' })
+    expect(takeAllSure({ committed: '我的', buf: 'ta' }, bar)).toEqual({ committed: '我的他', buf: '' })
   })
 
   it('Tastatur: QWERTZ oder QWERTY, jede mit allen 26 Buchstaben', () => {

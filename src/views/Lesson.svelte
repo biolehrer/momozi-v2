@@ -841,7 +841,7 @@
             </p>
           {/if}
           {#if ex.kind === 'word-intro'}
-            <WordIntro key={ex.key} lessonLevel={lesson?.level} onnext={seen} />
+            <WordIntro key={ex.key} lessonLevel={lesson?.level} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'infer'}
             <InferWord {ex} {pinyin} onresult={(c, chosen) => result(c, { typed: chosen })} />
           {:else if ex.kind === 'word-choice'}
@@ -849,7 +849,7 @@
           {:else if ex.kind === 'pairs'}
             <Pairs {ex} {pinyin} onresult={(c, wrongItems) => result(c, { wrongItems })} />
           {:else if ex.kind === 'usage'}
-            <UsageCompare group={ex.group} wordKey={ex.key} level={lesson?.level} pinyin={showsPinyin(explainPinyin, ex.key)} onnext={seen} />
+            <UsageCompare group={ex.group} wordKey={ex.key} level={lesson?.level} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'grammar'}
             <GrammarCard id={ex.id} example={ex.example} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'build'}

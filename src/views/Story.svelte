@@ -44,7 +44,7 @@
   // nicht passt, erklärt das Fenster von unten (Übersetzung und warum), dann wählt man noch einmal. Jede Zeile mit Wahl
   // zählt wie eine Aufgabe (erster Versuch). „Alles zeigen“ gibt es dann nicht.
   import { onDestroy, onMount, tick } from 'svelte'
-  import { SNAPPY, enter } from '../lib/motion'
+  import { SNAPPY, enter, leave as leaveMove } from '../lib/motion'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
@@ -175,6 +175,9 @@
   let landing = $state('')
   /** Höhe des Bereichs unten (mit den Antworten zur Wahl), damit das Gespräch darüber Platz hat */
   let dockHeight = $state(0)
+  /** gerade nachgeschlagenes Wort, kurz über dem Knopf gezeigt (die Liste darunter steht außer Sicht) */
+  let peek = $state('')
+  let peekTimer: ReturnType<typeof setTimeout> | undefined
   /** so steht die Zeile im Gespräch: nach der Wahl die gewählte Antwort */
   const shown = (line: TextLine) => shownLine(line, turns[line.id]?.chosen)
 
@@ -204,6 +207,7 @@
   onDestroy(() => {
     gone = true
     clearTimeout(typingTimer)
+    clearTimeout(peekTimer)
     stopAudio()
     hearing.paused = false
   })
@@ -457,8 +461,19 @@
     clearTimeout(flashTimer)
     flashTimer = setTimeout(() => (flash = ''), 1400)
     await tick()
-    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
-    document.getElementById(`gloss-${helped.indexOf(key)}`)?.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
+    // die Leseposition bleibt: steht die Liste nicht im Bild (bei langen Texten weit unten), zeigt sich die Bedeutung
+    // kurz über dem Knopf, statt dass die Seite ans Textende springt
+    const gloss = document.getElementById(`gloss-${helped.indexOf(key)}`)
+    if (gloss && inSight(gloss)) return
+    peek = key
+    clearTimeout(peekTimer)
+    peekTimer = setTimeout(() => (peek = ''), 2800)
+  }
+
+  /** ganz zu sehen, nicht hinter dem Knopf unten */
+  function inSight(el: Element): boolean {
+    const r = el.getBoundingClientRect()
+    return r.top >= 0 && r.bottom <= window.innerHeight - dockHeight
   }
 
   /**
@@ -1229,6 +1244,17 @@
 <!-- sonst: Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
 {:else if text && node && !waiting && (!finished || reviewing) && !error}
   <div class="dock bottom" class:choice-dock={!!choosing} bind:clientHeight={dockHeight}>
+    {#if peek && view === 'text' && !choosing}
+      {@const w = data.words.get(peek)}
+      {#key peek}
+        {#if w}
+          <!-- für Vorlesehilfen steht die Bedeutung schon in der Liste „Nachgeschlagen“ (aria-live) -->
+          <div class="peek" aria-hidden="true" in:enter={{ y: 10, scale: 0.96, spring: SNAPPY }} out:leaveMove={{ y: 6 }}>
+            <span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py"><Pinyin s={w.s} n={w.n} /></span> <span class="g-de">{w.m}</span>
+          </div>
+        {/if}
+      {/key}
+    {/if}
     <div class="dock-inner">
       {#if choosing}
         {@const deck = choiceDecks.get(choosing.id) ?? []}
@@ -1249,7 +1275,8 @@
               disabled={bad || !!landing}
               onclick={() => pick(o)}
             >
-              {#if !landing}<kbd class="key">{k + 1}</kbd>{/if}
+              <!-- nach der Wahl nur unsichtbar, nicht weg: sonst bricht die Antwort neu um und springt -->
+              <kbd class="key" class:gone={!!landing}>{k + 1}</kbd>
               <SentenceText s={{ id: o.key, ...o }} {pinyin} size="sm" tappable={false} />
               <OptionMark mark={landing === o.key ? 'good' : bad ? 'bad' : null} />
             </button>
@@ -1865,6 +1892,25 @@
   }
   .gloss.spent {
     color: var(--muted);
+  }
+  /* Bedeutung kurz über dem Knopf, wenn die Liste „Nachgeschlagen“ außer Sicht ist */
+  .peek {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% - 4px);
+    translate: -50% 0;
+    max-width: min(520px, calc(100% - 32px));
+    width: max-content;
+    padding: 8px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: var(--shadow-float);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    pointer-events: none;
+  }
+  .key.gone {
+    visibility: hidden;
   }
   /* Zähler der Worthilfen über dem Text */
   .helps {

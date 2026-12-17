@@ -60,6 +60,7 @@
   import { fade } from 'svelte/transition'
   import { onDestroy, onMount, tick, untrack } from 'svelte'
   import Header from '../components/Header.svelte'
+  import Facts from '../components/Facts.svelte'
   import Icon from '../components/Icon.svelte'
   import RollNumber from '../components/RollNumber.svelte'
   import RollSeal from '../components/RollSeal.svelte'
@@ -737,7 +738,18 @@
   let overview = $state.raw<PathUnitSteps | null>(null)
   /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
   const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, front, jumpUnit.id) : [])
-  const skippedLessons = $derived(skipped.reduce((n, u) => n + u.lessons.length, 0))
+  /** „69 Lektionen und 18 Tests“: Lektionen wie auf der Stufenwahl nur mit neuem Stoff, Tests und Wiederholungen eigens */
+  const skippedCount = $derived.by(() => {
+    const all = skipped.flatMap((u) => u.lessons)
+    const n = (kind: string) => all.filter((l) => l.kind === kind).length
+    const named = (k: number, one: string, many: string) => (k === 0 ? [] : [k === 1 ? one : `${k} ${many}`])
+    const parts = [
+      ...named(n('neu'), 'eine Lektion', 'Lektionen'),
+      ...named(n('wiederholung'), 'eine Wiederholung', 'Wiederholungen'),
+      ...named(n('test'), 'einen Test', 'Tests'),
+    ]
+    return parts.length > 1 ? `${parts.slice(0, -1).join(', ')} und ${parts[parts.length - 1]}` : (parts[0] ?? '')
+  })
   /**
    * „Einheit 1 bis 4“; liegt das Ziel in einer anderen Stufe als der übersprungene Stoff, mit Stufe: „HSK 1, Einheit 1
    * bis 8“ (placement.ts). Sonst läse man beim Sprung zu HSK 2 „Einheit 1 bis 8“ als Einheiten von HSK 2.
@@ -801,7 +813,10 @@
     await jumpTo(u.id, {}, words)
     await tick()
     await switchTo(u)
+    // in eine neue Stufe gesprungen: Momo begrüßt sie gleich hier, nicht erst beim nächsten Öffnen des Pfads
+    if (u.level > 1) stufeHint = queueMomo(['stufe'], { spot: () => document.querySelector('.level-pill') })
   }
+  let stufeHint = () => {}
 
   function start(s: PathStep) {
     skipRoll()
@@ -1091,6 +1106,7 @@
       cancelAnimationFrame(frame)
       cancelAnimationFrame(notchFrame)
       hint()
+      stufeHint()
     }
   })
 </script>
@@ -1418,7 +1434,7 @@
                 ></span>{/each}
             </span>
           {/if}
-          <span class="small muted facts">{@render dotted(partFacts(total, n, words.flat().length))}</span>
+          <span class="small muted facts"><Facts list={partFacts(total, n, words.flat().length)} /></span>
         </div>
         </div>
         </div>
@@ -1547,7 +1563,7 @@
         <button class="level-row" class:on={x.level === shown} aria-pressed={x.level === shown} onclick={() => pick(x.level)}>
           <span class="lv">HSK {x.level}</span>
           <span class="grow">
-            <span class="small muted">{x.done} von {x.lessons} Lektionen · {x.xp} von {x.maxXp} XP</span>
+            <span class="small muted"><Facts list={[`${x.done} von ${x.lessons} Lektionen`, `${x.xp} von ${x.maxXp} XP`]} /></span>
             <span class="bar" aria-hidden="true"><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span>
           </span>
           {#if x.level === shown}<Icon name="check" size={20} stroke={2.5} />{/if}
@@ -1619,10 +1635,6 @@
 {/if}
 
 <!-- Aufzählung mit Mittelpunkten; umbrochen wird nur zwischen den Einträgen -->
-{#snippet dotted(list: readonly string[])}
-  <!-- der Punkt gehört zum folgenden Eintrag: bricht die Zeile um oder fällt eine Zeile weg, bleibt keiner allein stehen -->
-  {#each list as item, i (i)}{#if i}{' '}{/if}<span class="nowrap">{i ? '· ' : ''}{item}</span>{/each}
-{/snippet}
 
 {#if overview}
   {@const u = overview}
@@ -1630,9 +1642,9 @@
   <Popup title="Einheit {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
     <!-- kurz: Umfang, was man lernt, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
     <div class="tint {unitHue(u.number)}">
-      <p class="ov-facts">{@render dotted(o.facts)}</p>
+      <div class="ov-facts"><Facts list={o.facts} /></div>
       {#if u.goal}<p class="ov-row"><span class="ov-label">Was du lernst</span><span>{u.goal}</span></p>{/if}
-      {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><span>{@render dotted(o.extras)}</span></p>{/if}
+      {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><Facts list={o.extras} /></p>{/if}
       <div class="ov-state">
         <span class="bar" aria-hidden="true"><span style="width: {o.complete ? 100 : o.lessons ? (100 * o.done) / o.lessons : 0}%"></span></span>
         <span class="small muted">{o.complete ? 'Alles geschafft' : o.done ? `${o.done} von ${o.lessons} Lektionen geschafft` : 'Noch keine Lektion geschafft'}</span>
@@ -1652,7 +1664,7 @@
       </p>
       {#if skipped.length}
         <p class="jump-skip">
-          Du überspringst {skippedLessons === 1 ? 'eine Lektion' : `${skippedLessons} Lektionen`} aus {skippedText}. Sie bleiben offen,
+          Du überspringst {skippedCount} aus {skippedText}. Sie bleiben offen,
           du kannst sie jederzeit nachholen.
         </p>
         <button class="choice main" onclick={() => placement(u)}>

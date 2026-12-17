@@ -11,7 +11,7 @@ export const AUDIO_BYTES_PER_MS = 8
 export const WORD_FILE_EXTRA = 5822
 /** fester Anteil je Satz-Aufnahme */
 export const SENTENCE_FILE_EXTRA = 400
-/** ohne Dauer im Index (etwa die vorläufige Aussprache aus Momozì): Durchschnitt der Wort-Aufnahmen */
+/** ohne Dauer im Index: Durchschnitt der Wort-Aufnahmen */
 export const WORD_FILE_AVG = 14_400
 /** ohne Dauer im Index: ein Satz aus HSK 1 dauert etwa drei Sekunden */
 export const SENTENCE_FILE_AVG = 24_000

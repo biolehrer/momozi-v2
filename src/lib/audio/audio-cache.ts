@@ -8,11 +8,12 @@
 // Reine Rechenlogik ohne Svelte-Zustand; angewandt in audio.svelte.ts.
 
 /**
- * Gespeicherte Adressen aus der Datenbank (`base`, absolut), die der aktuelle Index nicht mehr nennt. `current`: alle
- * Adressen im Index (absolut, wie Request.url). Andere Adressen im Speicher (etwa die vorläufige Aussprache) bleiben.
+ * Gespeicherte Aufnahmen, die der aktuelle Index nicht mehr nennt. `current`: alle Adressen im Index (absolut, wie
+ * Request.url). Die App spielt nur noch Aufnahmen der Datenbank; was sonst im Speicher liegt (etwa Wörter der früheren
+ * vorläufigen Aussprache aus Momozì), geht mit.
  */
-export function staleAudioUrls(cached: readonly string[], base: string, current: ReadonlySet<string>): string[] {
-  return cached.filter((u) => u.startsWith(base) && !current.has(u))
+export function staleAudioUrls(cached: readonly string[], current: ReadonlySet<string>): string[] {
+  return cached.filter((u) => !current.has(u))
 }
 
 /** Datei der Datenbank fehlt auf dem Server (404): Der Index im Speicher ist älter als die Datenbank */

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { compareGroups, compareView, exampleSentences, exampleTranslations, introOrder, referenceView, taughtApart, usageCue, usageIndex, usageView, type WordUsageFile } from './word-usage'
+import { compareGroups, compareView, exampleSentences, introOrder, referenceView, taughtApart, usageCue, usageIndex, usageParts, usageView, type WordUsageFile } from './word-usage'
 
 const lesson = (words: string[], extra: string[] = [], parts?: { words?: string[]; extra?: string[] }[]) => ({
   words,
@@ -203,14 +203,26 @@ describe('taughtApart', () => {
   })
 })
 
-describe('exampleTranslations', () => {
+describe('Beispielsätze und Übersetzungen', () => {
   it('findet ganze Sätze, nicht Wendungen ohne Satzzeichen', () => {
     expect(exampleSentences('„Danke“: 谢谢你, 谢谢老师.')).toEqual([])
     expect(exampleSentences('Fragt zurück: 我叫丽娜，你呢？ Ohne Satz davor: 他呢？')).toEqual(['我叫丽娜，你呢？', '他呢？'])
   })
 
-  it('liefert die Übersetzungen in der Reihenfolge der Sätze, ohne fehlende', () => {
-    const idx = usageIndex([{ level: 1, examples: { '我在家。': 'Ich bin zu Hause.', '别走！': 'Geh nicht!' } }])
-    expect(exampleTranslations('Ort: 我在家。 Bitte: 别走！ Neu: 你好！', idx)).toEqual(['Ich bin zu Hause.', 'Geh nicht!'])
+  it('Übersetzung direkt unter ihrem Satz, nicht am Ende der Zeile; Sätze ohne Übersetzung bleiben im Text', () => {
+    const idx = usageIndex([{ level: 1, examples: { '我在家。': 'Ich bin zu Hause.', '别走！': 'Geh nicht!', '这个楼有二十层。': 'Dieses Haus hat zwanzig Stockwerke.' } }])
+    expect(usageParts('Ort: 我在家。 Bitte: 别走！ Neu: 你好！', idx)).toEqual([
+      { text: 'Ort:' },
+      { text: '我在家。', de: 'Ich bin zu Hause.' },
+      { text: 'Bitte:' },
+      { text: '别走！', de: 'Geh nicht!' },
+      { text: 'Neu: 你好！' },
+    ])
+    expect(usageParts('Zählt Stockwerke: 这个楼有二十层。 Mit Zahl davor auch das Geschoss: 五层.', idx)).toEqual([
+      { text: 'Zählt Stockwerke:' },
+      { text: '这个楼有二十层。', de: 'Dieses Haus hat zwanzig Stockwerke.' },
+      { text: 'Mit Zahl davor auch das Geschoss: 五层.' },
+    ])
+    expect(usageParts('Ohne Beispiel: 谢谢你.', idx)).toEqual([{ text: 'Ohne Beispiel: 谢谢你.' }])
   })
 })

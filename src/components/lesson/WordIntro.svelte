@@ -16,16 +16,17 @@
   import SpeakButton from '../SpeakButton.svelte'
   import IntroHanzi from './IntroHanzi.svelte'
   import RichText from '../RichText.svelte'
-  import { audio, hasWordAudio, isProvisionalWord, playKey } from '../../lib/audio/audio.svelte'
+  import { audio, hasWordAudio, playKey } from '../../lib/audio/audio.svelte'
   import { autoplayOn } from '../../lib/audio/hearing.svelte'
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { app } from '../../lib/state.svelte'
-  import { exampleTranslations, usageView } from '../../lib/word-usage'
+  import { usageParts, usageView } from '../../lib/word-usage'
   import { readingHint } from '../../lib/pinyin/new-reading'
   import { newReadingsOf } from '../../lib/pinyin/pinyin-mode.svelte'
+  import type { PinyinShow } from '../../lib/pinyin/pinyin-mode'
   import { levelBadge } from '../../lib/words'
 
-  let { key, lessonLevel, onnext }: { key: string; lessonLevel?: number; onnext: () => void } = $props()
+  let { key, lessonLevel, pinyin: pinyinRule, onnext }: { key: string; lessonLevel?: number; pinyin?: PinyinShow; onnext: () => void } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(key)!)
@@ -35,8 +36,9 @@
   const view = $derived(usageView(key, data.usage, data.wordOrder))
   const readings = $derived(newReadingsOf(key).map(readingHint))
   const reader = $derived(zhReaderFor(level ?? lessonLevel ?? 1))
-  // Pinyin über chinesischen Stellen wie auf den Grammatikkarten
-  const pinyin = $derived(app.settings.pinyin !== 'aus')
+  // Pinyin über chinesischen Stellen wie auf den Grammatikkarten: bis HSK 2 außer bei „Aus“ überall, ab HSK 3 nach der
+  // Regel der Lektion (Lesson.svelte, explainPinyin)
+  const pinyin = $derived<PinyinShow>(pinyinRule ?? app.settings.pinyin !== 'aus')
   let writer = $state<ReturnType<typeof IntroHanzi>>()
   let playable = $state(false)
   let writing = $state(false)
@@ -78,12 +80,14 @@
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
     {/if}
     {#each readings as text, i (i)}<p class="reading"><RichText {text} /></p>{/each}
-    {#each view.own as text, i (i)}{@const de = exampleTranslations(text, data.usage)}<p class="usage">
-        <RichText {text} {reader} {pinyin} />{#if de.length}<span class="usage-de">{de.join(' ')}</span>{/if}
+    <!-- ein übersetzter Beispielsatz steht in eigener Zeile, seine Übersetzung direkt darunter (lib/word-usage.ts, usageParts) -->
+    {#each view.own as text, i (i)}<p class="usage">
+        {#each usageParts(text, data.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
+              ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
+            >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
       </p>{/each}
     <div class="tags">
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
-      {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}
     </div>
   </div>
   </div>
@@ -137,7 +141,12 @@
     max-width: 30em;
     text-wrap: pretty;
   }
-  /* Übersetzung der Beispielsätze: leise unter der Zeile, damit sie nicht wie eine zweite Gebrauchsregel wirkt */
+  /* übersetzter Beispielsatz in eigener Zeile, damit er nicht nach drei Zeichen umbricht */
+  .usage-ex {
+    display: block;
+    margin: 2px 0;
+  }
+  /* Übersetzung der Beispielsätze: leise unter dem Satz, damit sie nicht wie eine zweite Gebrauchsregel wirkt */
   .usage-de {
     display: block;
     margin-top: 2px;

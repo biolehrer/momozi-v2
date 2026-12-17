@@ -135,6 +135,27 @@ describe('Bewertung ohne Lernschritte in Minuten', () => {
     expect(days(nextCard(undefined, new Date(NOW), 4), NOW)).toBeGreaterThan(6)
   })
 
+  it('vorzeitig „Gut“ oder „Leicht“ verkürzt den geplanten Abstand nie (Zeichen-Knoten im Lernpfad fragt vor dem Termin)', () => {
+    let card = nextCard(undefined, new Date(NOW), 3)
+    for (let i = 0; i < 3; i++) card = nextCard(card, new Date(card.due), 3)
+    const planned = card.scheduled_days
+    expect(planned).toBeGreaterThan(20)
+    const last = new Date(card.last_review!).getTime()
+    for (const early of [0, 1, 2, 5, planned - 1]) {
+      const at = last + early * DAY + 3 * 60 * MIN
+      for (const g of [3, 4] as Grade4[]) {
+        const next = nextCard(card, new Date(at), g)
+        expect(days(next, at)).toBeGreaterThanOrEqual(planned)
+        expect(next.scheduled_days).toBe(Math.round(days(next, at)))
+      }
+      // „Schwer“ holt weiter nach vorne
+      expect(days(nextCard(card, new Date(at), 2), at)).toBeLessThan(planned)
+    }
+    // pünktlich oder später wächst der Abstand wie gewohnt
+    const onTime = new Date(card.due).getTime()
+    expect(days(nextCard(card, new Date(onTime), 3), onTime)).toBeGreaterThan(planned)
+  })
+
   it('höchstens ein Jahr Pause, auch nach vielen „Leicht“', () => {
     let card = nextCard(undefined, new Date(NOW), 4)
     for (let i = 0; i < 8; i++) card = nextCard(card, new Date(card.due), 4)
