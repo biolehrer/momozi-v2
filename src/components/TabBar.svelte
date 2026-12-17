@@ -9,7 +9,7 @@
   import { goTab, nextRoute, route } from '../lib/router.svelte'
   import { tabOf, type Tab } from '../lib/tabs'
   import { streak } from '../lib/streak.svelte'
-  import { glideWith } from '../lib/glide'
+  import { glideWith, hoverGlide } from '../lib/glide'
   import { still } from '../lib/motion'
 
   const tabs = [
@@ -63,7 +63,7 @@
     <Logo size={44} />
     <span class="name">Momozì 2</span>
   </div>
-  <div class="inner" class:ready {@attach mark}>
+  <div class="inner" class:ready {@attach mark} {@attach hoverGlide('.tab')}>
     {#each tabs as t (t.path)}
       <button
         class="tab"
@@ -266,8 +266,10 @@
     }
   }
 
+  /* mit Maus gleitet ein heller Grund von Reiter zu Reiter (lib/glide.ts, hoverGlide); bis er steht, leuchtet der Reiter
+     selbst auf */
   @media (hover: hover) and (pointer: fine) {
-    .tab:not(.current):hover {
+    .inner:not(:global(.hover-glides)) .tab:not(.current):hover {
       background: var(--surface-2);
     }
   }

@@ -77,6 +77,11 @@ export function movePage(motion: PageMotion | null, change: () => Promise<void> 
     return
   }
   root.dataset.vt = motion
+  // neben der Seitenleiste (Tablet quer, PC) gleiten die Seiten nur in ihrer Fläche: Die Bilder werden links um die
+  // Leiste beschnitten (app.css), sonst zöge ihr leerer Streifen mit über den Bildschirm
+  const nav = parseFloat(getComputedStyle(document.querySelector('.shell') ?? root).paddingLeft) || 0
+  root.style.setProperty('--vt-nav', `${nav}px`)
+  root.toggleAttribute('data-vt-nav', nav > 0)
   const t = document.startViewTransition(change)
   running = t
   void t.finished.finally(() => {

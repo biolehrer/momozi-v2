@@ -57,10 +57,14 @@ describe('dragOffset', () => {
 describe('dragCommits', () => {
   const W = 390
   it('ein langsamer, weiter Zug wechselt', () => {
-    expect(dragCommits(-150, -0.05, W, true)).toBe(true)
+    expect(dragCommits(-180, -0.05, W, true)).toBe(true)
   })
-  it('ein kurzer, schneller Wisch wechselt', () => {
-    expect(dragCommits(-40, -0.8, W, true)).toBe(true)
+  it('ein deutlicher, schneller Wisch wechselt', () => {
+    expect(dragCommits(-80, -0.9, W, true)).toBe(true)
+  })
+  it('ein beiläufiger Wisch zur Seite wechselt nicht', () => {
+    expect(dragCommits(-50, -0.9, W, true)).toBe(false)
+    expect(dragCommits(-90, -0.5, W, true)).toBe(false)
   })
   it('ein kurzer, langsamer Zug gleitet zurück', () => {
     expect(dragCommits(-60, -0.1, W, true)).toBe(false)

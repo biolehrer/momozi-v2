@@ -3,6 +3,8 @@
   let headerDays: number | undefined
   /** Rolle und Station, von der aus zuletzt etwas gestartet wurde: Zurück im Pfad steht man wieder dort */
   let returnTo: { unit: string; step: string } | undefined
+  /** Momo hat beim Öffnen der App schon einmal gehüpft (danach steht er beim Wiederkommen einfach da) */
+  let greeted = false
 </script>
 
 <script lang="ts">
@@ -102,7 +104,8 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
-  import { ROD_W, centerOn, rollPull, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
+  import { CALM } from '../lib/motion'
+  import { ROD_W, centerOn, rollPull, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
   import { haptic } from '../lib/haptics'
   import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
@@ -408,6 +411,8 @@
   const MOMO_JUMP_MS = 560
   /** Momo springt gerade in einem Bogen zur nächsten Station */
   let momoJump = $state(false)
+  /** Momo geht gerade hinüber zum Siegel (finale) */
+  let momoWalk = $state(false)
   /** von der Station, auf der er sitzt (momoFrom), zur nächsten springen: in die Knie, Bogen, landen und nachfedern */
   function jumpMomo() {
     momoJump = true
@@ -434,7 +439,7 @@
   function skipRoll() {
     if (busy) skipping = true
   }
-  function play(ms: number, step: (t: number) => void): Promise<void> {
+  function play(ms: number, step: (t: number) => void, ease: (t: number) => number = easeInOut): Promise<void> {
     skipping = false
     // Klang der Rolle (lib/audio/sounds.ts, Seide); übersprungen: rasch ausblenden
     const sound = cuesOn() ? playSfx(rollSfx(ms / 1000)) : null
@@ -442,7 +447,7 @@
       const t0 = performance.now()
       const f = (now: number) => {
         const t = skipping ? 1 : Math.min(1, (now - t0) / ms)
-        step(easeInOut(t))
+        step(ease(t))
         if (t < 1) frame = requestAnimationFrame(f)
         else {
           if (skipping) sound?.stop()
@@ -454,22 +459,30 @@
   }
   const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-  /** neue Rolle von links aufrollen: Der Stab am Ende fährt nach rechts, das Bild läuft mit */
+  /**
+   * neue Rolle von links aufrollen: Der Stab am Ende fährt mit Schwung nach rechts und läuft weich aus (Feder wie bei
+   * Seiten und Fenstern, lib/motion.ts); das Bild läuft mit, bis die gewählte Station in der Mitte steht, und bleibt
+   * dort stehen, während der Stab allein weiterrollt
+   */
   async function unroll(ms: number) {
     const s = strip
     const p = paper
     if (!s || !p || !layout) return
     const w = layout.width
+    const target = centerOn(focusX(sel), s.clientWidth, OFF)
     momoHidden = true
-    await play(ms, (t) => {
-      const f = rollFrame(t, w, s.clientWidth, OFF)
-      p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
-      p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
-      s.scrollLeft = f.scroll
-    })
+    await play(
+      ms,
+      (t) => {
+        const f = rollFrame(t, w, s.clientWidth, OFF)
+        p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
+        p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
+        s.scrollLeft = unrollScroll(f.scroll, target)
+      },
+      CALM.ease,
+    )
     p.style.clipPath = ''
     p.style.removeProperty('--rod-dx')
-    s.scrollTo({ left: centerOn(focusX(sel), s.clientWidth, OFF), behavior: 'smooth' })
     momoHidden = false
     hopMomo()
   }
@@ -521,8 +534,10 @@
     if (l && !reduce()) {
       momoFrom = l.pts[l.pts.length - 1] ?? null
       await wait(450)
+      momoWalk = true
       momoFrom = { x: l.seal.x - 62, y: l.seal.y + 49 }
       await wait(700)
+      momoWalk = false
       hopMomo()
       await wait(900)
     } else await wait(1600)
@@ -946,6 +961,8 @@
     // Einheit ist geschafft, dann folgt ihr Abschluss)
     const start = startIndex()
     momoPlaced = true
+    const first = !greeted
+    greeted = true
     const at = closing ? layout.pts[start] : undefined
     if (at) {
       momoFrom = at
@@ -991,7 +1008,11 @@
         },
         (timeline.trail + WALK_S * 0.5) * 1000,
       )
-    } else strip.scrollLeft = centerOn(focusX(sel), strip.clientWidth, OFF)
+    } else {
+      strip.scrollLeft = centerOn(focusX(sel), strip.clientWidth, OFF)
+      // gerade geöffnet: einmal Hallo hüpfen
+      if (first && !reduce()) setTimeout(hopMomo, 300)
+    }
   }
 
   /**
@@ -1313,7 +1334,7 @@
               >
             {/if}
             {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
-              <span class="momo-on" class:hop={momoHop} class:jump={momoJump} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:transform="translate({momoAt.x}px, {momoAt.y - (momoOff ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px)"
+              <span class="momo-on" class:hop={momoHop} class:jump={momoJump} class:walk={momoWalk} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:transform="translate({momoAt.x}px, {momoAt.y - (momoOff ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px)"
                 ><span class="momo-arc"><LiveMomo size={momoSize} /></span></span
               >
             {/if}
@@ -2679,6 +2700,10 @@
     height: 50px;
     translate: -50% -100%;
     pointer-events: none;
+  }
+  /* nur wenn er bewusst hinübergeht (zum Siegel, finale); sonst steht er fest auf seinem Platz, auch wenn sich die Rolle
+     beim Öffnen noch zurechtrückt */
+  .momo-on.walk {
     transition: transform 0.7s cubic-bezier(0.4, 1.3, 0.5, 1);
   }
   .momo-on.hop .momo-arc {
