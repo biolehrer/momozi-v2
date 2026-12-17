@@ -1,28 +1,17 @@
 // Ein Fenster morpht aus dem Knopf, der es öffnet: Am Anfang hat es genau Lage, Größe und Ecken des Knopfs, dann wächst
 // die Form fließend zum Fenster, und der Inhalt blendet beim Wachsen ein (wie Kacheln im Kontrollzentrum von iOS).
-// Technisch: Das Fenster wird gleichmäßig verkleinert (scale), auf den Knopf geschoben (translate) und per clip-path auf
-// das Seitenverhältnis und die Ecken des Knopfs beschnitten. Alle drei laufen mit demselben Fortschritt p zurück.
-// Hier nur die Rechnung, ohne DOM; Popup.svelte setzt sie um.
+//
+// Damit es auch auf schwächeren Geräten ohne Ruckeln läuft, bewegt sich fast nur, was die Grafikkarte allein kann
+// (transform, opacity): Das Fenster selbst ist die Form und wird ungleichmäßig skaliert (vom Knopf zum Fenster), sein
+// Inhalt steckt in einer inneren Ebene, die die Verzerrung wieder aufhebt und gleichmäßig wächst. Nur die Ecken
+// (border-radius, elliptisch gegen die Verzerrung) zeichnet der Browser je Bild neu, und das ist bloß die leere Fläche
+// des Fensters. Hier nur die Rechnung, ohne DOM; Popup.svelte erzeugt daraus Keyframes.
 
 export interface Box {
   left: number
   top: number
   width: number
   height: number
-}
-
-/** Ausgangslage: wie das fertige Fenster verkleinert, verschoben und beschnitten sein muss, damit es der Knopf ist */
-export interface MorphStart {
-  /** Verkleinerung des Fensters */
-  scale: number
-  /** Versatz der Mitte (px, auf dem Bildschirm) */
-  dx: number
-  dy: number
-  /** Beschnitt links/rechts und oben/unten in px des Fensters (vor dem Verkleinern) */
-  insetX: number
-  insetY: number
-  /** Eckenradius des Beschnitts in px des Fensters */
-  radius: number
 }
 
 /** Eckenradius aus CSS (`12px`, `50%`, `999px`) für ein Kästchen der Größe w × h */
@@ -32,40 +21,59 @@ export function cornerRadius(css: string, w: number, h: number): number {
   return Math.max(0, Math.min(r, Math.min(w, h) / 2))
 }
 
-/**
- * Ausgangslage für das Fenster `to` aus dem Knopf `from` (Eckenradius `fromRadius`). Das Fenster wird so verkleinert,
- * dass es den Knopf in beiden Richtungen eben bedeckt; den Überstand schneidet der Beschnitt weg.
- */
-export function morphStart(from: Box, to: Box, fromRadius: number): MorphStart {
-  const scale = Math.max(from.width / to.width, from.height / to.height, 0.02)
+/** Ausgangslage: der Knopf, gemessen am fertigen Fenster */
+export interface MorphStart {
+  /** Breite und Höhe des Knopfs im Verhältnis zum Fenster */
+  sx: number
+  sy: number
+  /** Versatz der Mitte (px, auf dem Bildschirm) */
+  dx: number
+  dy: number
+  /** Eckenradius des Knopfs und des Fensters (px) */
+  fromRadius: number
+  toRadius: number
+}
+
+export function morphStart(from: Box, to: Box, fromRadius: number, toRadius: number): MorphStart {
+  const min = 0.02
   return {
-    scale,
+    sx: Math.max(min, from.width / to.width),
+    sy: Math.max(min, from.height / to.height),
     dx: from.left + from.width / 2 - (to.left + to.width / 2),
     dy: from.top + from.height / 2 - (to.top + to.height / 2),
-    insetX: Math.max(0, (to.width - from.width / scale) / 2),
-    insetY: Math.max(0, (to.height - from.height / scale) / 2),
-    radius: fromRadius / scale,
+    fromRadius,
+    toRadius,
   }
 }
 
-/** Lage bei Fortschritt `p` (0 Knopf, 1 Fenster); die Ecken gehen vom Knopf zu `toRadius` über */
-export function morphAt(p: number, s: MorphStart, toRadius: number) {
-  const q = 1 - p
-  const r = (x: number) => Math.round(x * 100) / 100 + 0
-  return {
-    scale: r(s.scale + (1 - s.scale) * p),
-    x: r(s.dx * q),
-    y: r(s.dy * q),
-    insetX: r(Math.max(0, s.insetX * q)),
-    insetY: r(Math.max(0, s.insetY * q)),
-    radius: r(Math.max(0, s.radius * q + toRadius * p)),
-  }
-}
+const ramp = (x: number, from: number, to: number) => Math.min(1, Math.max(0, (x - from) / (to - from)))
+const round = (x: number) => Math.round(x * 1e4) / 1e4 + 0
 
 /**
- * Schatten des Fensters ohne Deckkraft (gleiche Liste, alle Farben durchsichtig): Der Beschnitt beim Morphen schneidet
- * den Schatten ab, darum blendet er danach von hier aus ein
+ * Bild bei Fortschritt `p` (0 Knopf, 1 Fenster, darf bei einer Feder kurz über 1 hinaus):
+ * - `x`, `y`, `sx`, `sy`: Verschiebung und Skalierung des Fensters (die Form)
+ * - `rx`, `ry`: Eckenradius des Fensters in seinen eigenen px, so gewählt, dass er nach der Skalierung rund aussieht
+ * - `cx`, `cy`: Skalierung der inneren Ebene, die die Verzerrung aufhebt: Der Inhalt wächst gleichmäßig mit der
+ *   größeren der beiden Seiten und wird von der Form beschnitten
+ * - `content`: Deckkraft des Inhalts (blendet in der zweiten Hälfte ein), `skin`: Deckkraft der Haut in der Farbe des
+ *   Knopfs (verblasst in der ersten)
  */
-export function clearShadow(css: string): string {
-  return css.replace(/rgba?\(([^,()]+),([^,()]+),([^,()]+)(?:,[^()]*)?\)/g, 'rgba($1,$2,$3, 0)')
+export function morphAt(p: number, s: MorphStart) {
+  const q = 1 - p
+  const sx = s.sx + (1 - s.sx) * p
+  const sy = s.sy + (1 - s.sy) * p
+  const uniform = Math.max(sx, sy)
+  const r = Math.max(0, s.fromRadius * q + s.toRadius * p)
+  return {
+    x: round(s.dx * q),
+    y: round(s.dy * q),
+    sx: round(sx),
+    sy: round(sy),
+    rx: round(r / sx),
+    ry: round(r / sy),
+    cx: round(uniform / sx),
+    cy: round(uniform / sy),
+    content: round(ramp(p, 0.3, 0.75)),
+    skin: round(1 - ramp(p, 0, 0.45)),
+  }
 }
