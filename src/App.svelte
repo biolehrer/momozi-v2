@@ -326,7 +326,7 @@
     border-radius: var(--radius);
     background: var(--surface);
     border: 1px solid var(--line);
-    box-shadow: 0 6px 24px rgb(0 0 0 / 0.15);
+    box-shadow: var(--shadow-float);
     font-weight: 600;
   }
   .swipeable {

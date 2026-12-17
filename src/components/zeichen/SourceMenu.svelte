@@ -117,7 +117,7 @@
     border: 1px solid var(--line);
     border-radius: 14px;
     background: var(--surface);
-    box-shadow: 0 10px 28px rgb(0 0 0 / 0.16);
+    box-shadow: var(--shadow-float);
     /* wächst aus dem Knopf heraus und schrumpft dorthin zurück */
     transform-origin: 40px -6px;
   }

@@ -158,3 +158,17 @@ export function stationDots(
 ): StationDot[] {
   return xs.map((x, i) => ({ state: states[i] ?? 'locked', inView: x >= from && x <= to }))
 }
+
+/** so weit (px) über das Ende der Rolle hinaus ziehen, um zur nächsten zu kommen (am Anfang: zur vorigen) */
+export const PULL_NEED = 90
+
+/**
+ * Am Rand der Rolle weiterziehen: `dx` Weg des Fingers seit dem Aufsetzen (nach links negativ), `atStart`/`atEnd`: stand
+ * die Rolle dabei schon ganz am Anfang oder Ende. `dir` 1 zur nächsten Rolle, -1 zur vorigen, 0 nichts; `share` wie weit
+ * (1: genug, beim Loslassen geht es weiter).
+ */
+export function rollPull(dx: number, atStart: boolean, atEnd: boolean): { dir: -1 | 0 | 1; share: number } {
+  if (atEnd && dx < 0) return { dir: 1, share: Math.min(1, -dx / PULL_NEED) }
+  if (atStart && dx > 0) return { dir: -1, share: Math.min(1, dx / PULL_NEED) }
+  return { dir: 0, share: 0 }
+}

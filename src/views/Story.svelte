@@ -1759,9 +1759,7 @@
     padding: 26px 14px 18px;
     background: var(--surface);
     border-radius: 4px;
-    box-shadow:
-      0 1px 2px rgb(0 0 0 / 0.08),
-      0 6px 18px rgb(0 0 0 / 0.08);
+    box-shadow: var(--shadow-card);
   }
   .flow.sheet::before {
     content: '';
@@ -1816,7 +1814,7 @@
     padding: 8px 6px;
     background: var(--surface);
     border-radius: 4px 18px 18px 18px;
-    box-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
+    box-shadow: var(--shadow-card);
   }
   /* aufgedeckte Bedeutungen unter dem Text */
   .lookup {
@@ -2461,7 +2459,7 @@
     background: var(--accent);
     color: var(--accent-ink);
     cursor: pointer;
-    box-shadow: 0 6px 18px rgb(0 0 0 / 0.14);
+    box-shadow: var(--shadow-float);
     touch-action: manipulation;
     transition: transform var(--dur-release) var(--spring-snappy);
   }

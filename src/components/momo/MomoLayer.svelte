@@ -127,7 +127,7 @@
     border-radius: 16px;
     box-shadow:
       0 0 0 3px var(--momo-ring),
-      0 10px 30px rgb(0 0 0 / 0.18);
+      var(--shadow-float);
     pointer-events: none;
     animation: veil-in 0.25s ease-out 0.1s both;
   }

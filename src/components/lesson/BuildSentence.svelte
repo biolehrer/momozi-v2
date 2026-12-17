@@ -296,7 +296,7 @@
     z-index: 2;
     cursor: grabbing;
     /* angehoben: größer, mit Schatten; der Platz in der Reihe bleibt frei, bis er losgelassen wird */
-    box-shadow: 0 10px 24px rgb(0 0 0 / 0.2);
+    box-shadow: var(--shadow-float);
     transition: none;
   }
 </style>
