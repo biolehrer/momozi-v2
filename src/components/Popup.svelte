@@ -12,6 +12,7 @@
   import Icon from './Icon.svelte'
   import { backdropFade, dragStarts, endVelocity, sheetCloses, sheetOffset, type Sample } from '../lib/sheet-swipe'
   import { enter, leave, veil } from '../lib/motion'
+  import { recede } from '../lib/recede'
 
   let {
     title,
@@ -40,10 +41,21 @@
    * der gezogenen Lage heraus), das Fenster in der Mitte wächst leicht und sinkt beim Schließen zurück.
    */
   function come(node: Element) {
-    return swipeable() ? enter(node, { y: 'calc(100% + 120px)', opacity: 1 }) : enter(node, { y: 10, scale: 0.96 })
+    return swipeable() ? enter(node, { y: 'calc(100% + 120px)', opacity: 1 }) : enter(node, { y: 16, scale: 0.92 })
+  }
+  /** die Seite dahinter tritt zurück (lib/recede.ts) und kommt wieder nach vorn, sobald das Fenster zu gehen beginnt */
+  let restore: (() => void) | undefined
+  function receding(node: HTMLElement) {
+    restore = recede(node)
+    return () => back()
+  }
+  function back() {
+    restore?.()
+    restore = undefined
   }
   function go(node: Element) {
-    return swipeable() ? leave(node, { y: 'calc(100% + 120px)', opacity: 1 }) : leave(node, { y: 6, scale: 0.97 })
+    back()
+    return swipeable() ? leave(node, { y: 'calc(100% + 120px)', opacity: 1 }) : leave(node, { y: 8, scale: 0.95 })
   }
 
   /** Zug loslassen: weit genug oder zuletzt schnell nach unten schließt, sonst gleitet das Fenster zurück */
@@ -162,6 +174,7 @@
   out:go
   {@attach fingerSwipe}
   {@attach holdPage}
+  {@attach receding}
 >
   <!-- Griff und Kopfzeile: mit der Maus zum Wegwischen (nur am Handy-Format, siehe down); der Finger zieht überall -->
   <div class="head" role="presentation" onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>

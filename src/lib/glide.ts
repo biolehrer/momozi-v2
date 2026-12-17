@@ -167,3 +167,54 @@ function glideMark(box: HTMLElement, chosen: string, pick: (el: HTMLElement) => 
     box.classList.remove('glides')
   }
 }
+
+/**
+ * Am Rechner mit Maus: Ein heller Grund folgt dem Zeiger von Eintrag zu Eintrag (`item`) und gleitet hinüber, statt dass
+ * jeder Eintrag für sich aufleuchtet; er wächst beim Hineinfahren aus dem Eintrag und vergeht beim Verlassen. Über dem
+ * gewählten Eintrag (`chosen`) blendet er aus, der hat seine eigene Markierung. `{@attach hoverGlide('.tab')}`
+ */
+export function hoverGlide(item: string, chosen = '[aria-current="page"]') {
+  return (box: HTMLElement) => {
+    if (typeof matchMedia !== 'function' || !matchMedia('(hover: hover) and (pointer: fine)').matches) return
+    const pill = document.createElement('span')
+    pill.className = 'seg-hover'
+    pill.setAttribute('aria-hidden', 'true')
+    box.prepend(pill)
+    box.classList.add('hover-glides')
+    let on: HTMLElement | null = null
+
+    const place = (el: HTMLElement, jump: boolean) => {
+      const { x, y } = offsetIn(el, box)
+      if (jump) pill.style.transition = 'none'
+      pill.style.width = `${el.offsetWidth}px`
+      pill.style.height = `${el.offsetHeight}px`
+      pill.style.borderRadius = getComputedStyle(el).borderRadius
+      pill.style.transform = `translate(${x}px, ${y}px)`
+      if (jump) {
+        void pill.offsetWidth
+        pill.style.transition = ''
+      }
+    }
+    const over = (e: PointerEvent) => {
+      if (e.pointerType !== 'mouse') return
+      const el = (e.target as Element).closest<HTMLElement>(item)
+      if (!el || !box.contains(el) || el === on) return
+      const fresh = !on
+      on = el
+      place(el, fresh)
+      pill.classList.toggle('shown', !el.matches(chosen))
+    }
+    const leaveBox = () => {
+      on = null
+      pill.classList.remove('shown')
+    }
+    box.addEventListener('pointerover', over)
+    box.addEventListener('pointerleave', leaveBox)
+    return () => {
+      box.removeEventListener('pointerover', over)
+      box.removeEventListener('pointerleave', leaveBox)
+      pill.remove()
+      box.classList.remove('hover-glides')
+    }
+  }
+}

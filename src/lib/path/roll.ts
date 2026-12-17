@@ -125,6 +125,16 @@ export function rollFrame(p: number, width: number, view: number, offset: number
   }
 }
 
+/**
+ * Scrollstand beim Aufrollen, wenn am Ende `target` stehen soll: Das Bild folgt dem Stab (`follow`, rollFrame), bis es
+ * `target` erreicht, und kommt dort weich zum Stehen (weiches Minimum über `k` px); der Stab läuft dann allein weiter.
+ * So ist Aufrollen eine einzige Bewegung, ohne nachträgliches Zurückscrollen.
+ */
+export function unrollScroll(follow: number, target: number, k = 48): number {
+  const m = Math.min(follow, target)
+  return Math.max(0, Math.round(m - k * Math.log(Math.exp((m - follow) / k) + Math.exp((m - target) / k))))
+}
+
 /** Scrollstand, der den Punkt `x` des Papiers in die Mitte der sichtbaren Breite holt */
 export function centerOn(x: number, view: number, offset: number): number {
   return Math.max(0, Math.round(offset + x - view / 2))

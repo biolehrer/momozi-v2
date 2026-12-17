@@ -2,8 +2,9 @@
 // gibt der Inhalt gedämpft nach und federt beim Loslassen zurück; schwungvoll an den Rand gescrollt, schwingt er kurz
 // über. Kopfzeile, Tab-Leiste und Knopfleiste bleiben stehen, ebenso was `data-edge-hold` trägt (Verzeichnis der
 // Optionen). Das Gummiband des Browsers bleibt aus (overscroll-behavior: none in app.css), weil es die ganze Seite
-// samt Leisten verschiebt und Neuladen per Ziehen auslösen kann. Nur auf Seiten, die überhaupt scrollen: feste
-// Übungsseiten (html.fits) bewegen sich nicht. Innere Scrollbereiche federn wie gehabt selbst.
+// samt Leisten verschiebt und Neuladen per Ziehen auslösen kann. Auf allen Seiten mit Tab-Leiste, auch wenn sie ganz auf
+// den Bildschirm passen (wie Listen in iOS); Vollbild-Seiten (Lektion, Übungsrunden) stehen fest. Innere Scrollbereiche
+// federn wie gehabt selbst.
 import { still } from './motion'
 
 /** Gummiband nach Apples Formel: je weiter gezogen, desto weniger gibt der Inhalt nach; nie mehr als `dim` */
@@ -58,7 +59,9 @@ export function edgeBounce(shell: HTMLElement) {
   let offset = 0
   let anim = 0
   function pages(): HTMLElement[] {
-    return [...shell.querySelectorAll<HTMLElement>('.page')].filter((p) => !p.parentElement?.closest('.page, [role="dialog"]'))
+    return [...shell.querySelectorAll<HTMLElement>('.page')].filter(
+      (p) => !p.parentElement?.closest('.page, [role="dialog"]'),
+    )
   }
   /** zuletzt gesetzter Versatz in ganzen Pixeln (die halten Schrift scharf) */
   let applied = 0
@@ -94,7 +97,8 @@ export function edgeBounce(shell: HTMLElement) {
     anim = requestAnimationFrame(frame)
   }
   function calm(): boolean {
-    return !still() && !root.classList.contains('fits') && !root.dataset.vt && !root.dataset.slide
+    // Vollbild (Lektion, Übungsrunde) steht fest; Übersichten federn auch, wenn sie ganz auf den Bildschirm passen
+    return !still() && shell.classList.contains('nav') && !root.dataset.vt && !root.dataset.slide
   }
   function maxTop() {
     return se().scrollHeight - window.innerHeight

@@ -14,6 +14,7 @@ import {
   inkPath,
   pathMode,
   rollFrame,
+  unrollScroll,
   rollLayout,
   MAX_SPREAD,
   rollRng,
@@ -202,5 +203,27 @@ describe('rollPull', () => {
   it('mitten in der Rolle oder in die andere Richtung nichts', () => {
     expect(rollPull(-200, false, false)).toEqual({ dir: 0, share: 0 })
     expect(rollPull(80, false, true)).toEqual({ dir: 0, share: 0 })
+  })
+})
+
+describe('unrollScroll', () => {
+  it('folgt dem Stab, solange das Ziel weit weg ist', () => {
+    expect(unrollScroll(100, 800)).toBe(100)
+  })
+  it('bleibt am Ziel stehen, wenn der Stab weiterläuft', () => {
+    expect(unrollScroll(2000, 800)).toBe(800)
+  })
+  it('kommt weich an: nahe dem Ziel etwas davor, nie darüber, nie negativ', () => {
+    const near = unrollScroll(800, 800)
+    expect(near).toBeLessThan(800)
+    expect(near).toBeGreaterThan(740)
+    expect(unrollScroll(-50, 0)).toBe(0)
+    let last = -1
+    for (let f = 0; f < 1600; f += 20) {
+      const s = unrollScroll(f, 800)
+      expect(s).toBeGreaterThanOrEqual(last)
+      expect(s).toBeLessThanOrEqual(800)
+      last = s
+    }
   })
 })

@@ -848,9 +848,33 @@ h2 {
 .glides {
   position: relative;
 }
-.glides > :not(.seg-glide) {
+.glides > :not(.seg-glide, .seg-hover),
+.hover-glides > :not(.seg-glide, .seg-hover) {
   position: relative;
   z-index: 1;
+}
+.hover-glides {
+  position: relative;
+}
+/* heller Grund unter dem Mauszeiger (lib/glide.ts, hoverGlide): wächst aus dem Eintrag, gleitet zum nächsten, vergeht */
+.hover-glides > .seg-hover {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: var(--surface-2);
+  pointer-events: none;
+  opacity: 0;
+  scale: 0.92;
+  transition:
+    transform var(--dur-snappy) var(--spring-snappy),
+    width var(--dur-snappy) var(--spring-snappy),
+    height var(--dur-snappy) var(--spring-snappy),
+    opacity 0.18s ease-out,
+    scale var(--dur-snappy) var(--spring-snappy);
+}
+.hover-glides > .seg-hover.shown {
+  opacity: 1;
+  scale: 1;
 }
 .glides > .seg-glide {
   position: absolute;
@@ -1626,23 +1650,6 @@ kbd.key {
   }
 }
 
-/* Folienwechsel zwischen den Reitern unter „Zeichen üben“, „Pinyin üben“ und „Töne“ (lib/zeichen/slide.ts; es ist
-   immer nur einer der Bereiche zu sehen): Seite und Knopfleiste schieben sich gemeinsam zur Seite. Kopfzeile und
-   Tab-Leiste bekommen nur eigene Namen, damit sie über der wandernden Seite liegen und stehen bleiben. Alles nur,
-   solange data-slide gesetzt ist; der Rest der Seite wechselt sofort. */
-:root[data-slide] :is(.zeichen-area, .pinyin-area, .tone-area) > .page {
-  view-transition-name: zeichen-page;
-}
-:root[data-slide] :is(.zeichen-area, .pinyin-area, .tone-area) > .dock {
-  view-transition-name: zeichen-dock;
-}
-:root[data-slide] .area-head {
-  view-transition-name: zeichen-head;
-}
-:root[data-slide] .tabbar {
-  view-transition-name: tabbar;
-}
-
 /* Reiterwechsel (components/TabBar.svelte): die Seiten blenden kurz über; die Tab-Leiste bleibt stehen und zeigt nur ihre
    gleitende Markierung (kein zweites, verblassendes Bild von ihr) */
 :root[data-vt='tab']::view-transition-old(root),
@@ -1700,7 +1707,13 @@ kbd.key {
   box-shadow: -8px 0 24px rgb(0 0 0 / 0.08);
 }
 :root[data-vt='back']::view-transition-new(root) {
-  animation: vt-recede var(--dur-calm) var(--spring-calm) reverse both;
+  animation: vt-from-recede var(--dur-calm) var(--spring-calm) both;
+}
+/* neben der Seitenleiste: links nur die Fläche der Seite zeigen (die Leiste selbst steht als eigenes Bild darüber); der
+   Schatten der oberen Seite fiele dort ohnehin unter die Leiste */
+:root[data-vt-nav]:is([data-vt='forward'], [data-vt='back'])::view-transition-old(root),
+:root[data-vt-nav]:is([data-vt='forward'], [data-vt='back'])::view-transition-new(root) {
+  clip-path: inset(-40px -40px -40px var(--vt-nav));
 }
 :root[data-vt='up']::view-transition-old(root) {
   animation: vt-dim var(--dur-calm) ease-out both;
@@ -1713,7 +1726,7 @@ kbd.key {
   animation: vt-to-below 0.28s var(--ease-exit) both;
 }
 :root[data-vt='down']::view-transition-new(root) {
-  animation: vt-dim 0.28s ease-out reverse both;
+  animation: vt-from-dim 0.28s ease-out both;
 }
 @keyframes vt-from-right {
   from {
@@ -1725,10 +1738,19 @@ kbd.key {
     transform: translateX(100%);
   }
 }
+/* neben der Seitenleiste zählt nur die Fläche rechts davon (--vt-nav, lib/page-motion.ts). Der Rückweg hat eigene
+   Bilder statt `reverse`: rückwärts liefe auch die Feder rückwärts (erst zäh, dann schnell), und die zurückkehrende
+   Seite hinkte der wegfahrenden hinterher. */
 @keyframes vt-recede {
   to {
-    transform: translateX(-25%);
-    filter: brightness(0.92);
+    transform: translateX(calc((100% - var(--vt-nav, 0px)) * -0.25));
+    filter: brightness(0.94);
+  }
+}
+@keyframes vt-from-recede {
+  from {
+    transform: translateX(calc((100% - var(--vt-nav, 0px)) * -0.25));
+    filter: brightness(0.94);
   }
 }
 @keyframes vt-from-below {
@@ -1746,65 +1768,9 @@ kbd.key {
     filter: brightness(0.92);
   }
 }
-:root[data-slide]::view-transition-old(root),
-:root[data-slide]::view-transition-new(root),
-:root[data-slide]::view-transition-group(zeichen-page),
-:root[data-slide]::view-transition-group(zeichen-dock),
-:root[data-slide]::view-transition-group(zeichen-head),
-:root[data-slide]::view-transition-new(zeichen-head) {
-  animation: none;
-}
-/* die Kopfzeile wird mit der Seite neu gebaut: gleich die neue zeigen, deren Reiter-Markierung lebt und weitergleitet
-   (lib/glide.ts, Übergabe) */
-:root[data-slide]::view-transition-old(zeichen-head) {
-  display: none;
-}
-/* Knopfleisten verschieden hoch: beide am unteren Rand */
-:root[data-slide]::view-transition-old(zeichen-dock),
-:root[data-slide]::view-transition-new(zeichen-dock) {
-  inset-block: auto 0;
-}
-/* beide Seiten im Gleichschritt um eine Bildschirmbreite, ab da, wo der Finger losließ (--drag-x, sonst 0) */
-:root[data-slide='next']::view-transition-old(zeichen-page),
-:root[data-slide='next']::view-transition-old(zeichen-dock) {
-  animation: slide-out-left var(--dur-calm) var(--spring-calm) both;
-}
-:root[data-slide='next']::view-transition-new(zeichen-page),
-:root[data-slide='next']::view-transition-new(zeichen-dock) {
-  animation: slide-in-right var(--dur-calm) var(--spring-calm) both;
-}
-:root[data-slide='prev']::view-transition-old(zeichen-page),
-:root[data-slide='prev']::view-transition-old(zeichen-dock) {
-  animation: slide-out-right var(--dur-calm) var(--spring-calm) both;
-}
-:root[data-slide='prev']::view-transition-new(zeichen-page),
-:root[data-slide='prev']::view-transition-new(zeichen-dock) {
-  animation: slide-in-left var(--dur-calm) var(--spring-calm) both;
-}
-@keyframes slide-in-right {
+@keyframes vt-from-dim {
   from {
-    transform: translateX(calc(100vw + var(--drag-x, 0px)));
-  }
-}
-@keyframes slide-out-left {
-  from {
-    transform: translateX(var(--drag-x, 0px));
-  }
-  to {
-    transform: translateX(-100vw);
-  }
-}
-@keyframes slide-in-left {
-  from {
-    transform: translateX(calc(-100vw + var(--drag-x, 0px)));
-  }
-}
-@keyframes slide-out-right {
-  from {
-    transform: translateX(var(--drag-x, 0px));
-  }
-  to {
-    transform: translateX(100vw);
+    filter: brightness(0.92);
   }
 }
 

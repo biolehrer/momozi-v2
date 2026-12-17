@@ -23,15 +23,15 @@ export function tabGroup(path: string): readonly string[] | undefined {
 /** am Rand beginnende Wische gehören dem System (Zurück-Geste in Safari) */
 export const EDGE = 24
 /** so weit (px) muss der Finger wandern, bevor feststeht, ob er waagerecht zieht oder scrollt */
-export const AXIS_SLOP = 10
+export const AXIS_SLOP = 12
 /** waagerecht mindestens so viel mal weiter als senkrecht, sonst ist es Scrollen */
-const STEEPNESS = 1.2
-/** so weit (Anteil der Breite) gezogen, wechselt auch ein langsamer Zug */
-export const COMMIT_SHARE = 0.3
+const STEEPNESS = 1.6
+/** so weit (Anteil der Breite) gezogen, wechselt auch ein langsamer Zug; ein beiläufiger Wisch soll nicht wechseln */
+export const COMMIT_SHARE = 0.45
 /** so schnell (px/ms) beim Loslassen in Zugrichtung, genügt ein kurzer Weg … */
-export const FLICK_SPEED = 0.35
+export const FLICK_SPEED = 0.7
 /** … von mindestens so viel (px) */
-export const FLICK_MIN = 16
+export const FLICK_MIN = 60
 /** Trackpad am Rechner: so weit (px) seitlich gewischt, wechselt der Reiter */
 export const WHEEL_STEP = 50
 /** ohne Nachbarn gibt die Seite höchstens so weit (px) nach */
