@@ -53,6 +53,15 @@ export function pageMoving(): boolean {
   return running !== null
 }
 
+/**
+ * `f` jetzt ausführen oder, wenn gerade ein Seitenwechsel läuft, gleich danach: Vorladen (etwa Audio) holt und
+ * entpackt nichts, während die Seiten gleiten.
+ */
+export function whenSettled(f: () => void) {
+  if (running) void running.finished.finally(f)
+  else f()
+}
+
 function still(): boolean {
   return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 }

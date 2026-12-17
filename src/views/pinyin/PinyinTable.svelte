@@ -105,7 +105,7 @@
     height: 38px;
     min-width: 54px;
     background: var(--surface-2);
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
     font-weight: 750;
     font-size: 0.95rem;
   }

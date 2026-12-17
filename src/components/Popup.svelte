@@ -221,7 +221,7 @@
   }
   .foot {
     padding: 12px 20px 16px;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));

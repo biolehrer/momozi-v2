@@ -69,6 +69,8 @@ export async function reloadSettings() {
 
 export async function initApp() {
   await readSettings()
+  // Farbschema und Schriftgröße gleich, nicht erst nach dem Laden des Kurses
+  applyTheme()
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten. Die Stimme steht vorher fest,
   // damit der Index der Männerstimme gleich mitkommt
   void setWordVoice(app.settings.voice)
@@ -109,8 +111,31 @@ export function applyTheme() {
   root.style.fontSize = rootFontSize(app.settings.textSize)
   root.toggleAttribute('data-large-text', isLargeText(app.settings.textSize))
   const t = app.settings.theme
-  if (t === 'auto') delete root.dataset.theme
-  else root.dataset.theme = t
+  // für den nächsten Start: index.html setzt das Schema, bevor die App lädt
+  try {
+    localStorage.setItem('momozi2-theme', t)
+  } catch {
+    // ohne Speicher (privates Fenster) startet sie im Schema des Systems
+  }
+  if ((root.dataset.theme ?? 'auto') === t) return setThemeColor(t)
+  const change = () => {
+    if (t === 'auto') delete root.dataset.theme
+    else root.dataset.theme = t
+    setThemeColor(t)
+  }
+  // anderes Farbschema gewählt: die Seite blendet über, statt umzuspringen (nicht beim Start)
+  const still = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (!app.ready || still || typeof document.startViewTransition !== 'function' || root.dataset.vt || root.dataset.slide) return change()
+  root.dataset.vt = 'theme'
+  const vt = document.startViewTransition(change)
+  void vt.finished.finally(() => {
+    if (root.dataset.vt === 'theme') delete root.dataset.vt
+  })
+}
+
+/** Farbe der Statusleiste: im Schema des Systems die aus index.html, sonst der Grund des gewählten Schemas */
+function setThemeColor(t: Settings['theme']) {
+  const root = document.documentElement
   const bg = getComputedStyle(root).getPropertyValue('--bg').trim()
   document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach((m) => {
     m.dataset.orig ??= m.content

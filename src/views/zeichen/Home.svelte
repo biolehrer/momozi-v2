@@ -322,7 +322,7 @@
 
   .rows {
     margin-top: 16px;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .line {
     display: flex;

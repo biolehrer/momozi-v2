@@ -354,10 +354,10 @@
   }
   /* Lektionen der Einheit: Zeilen mit Trennlinie, Nummer im Kreis */
   .lessons {
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .lesson + .lesson {
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .lesson summary {
     min-height: 56px;

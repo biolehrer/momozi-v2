@@ -178,7 +178,7 @@
     gap: 4px;
     margin-top: 4px;
     padding-bottom: 12px;
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
   }
   .kicker {
     margin: 0;

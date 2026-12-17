@@ -117,9 +117,9 @@
   .veil {
     position: absolute;
     inset: 0;
+    /* nur abgedunkelt, ohne Unschärfe: eine Unschärfe über den ganzen Bildschirm, während Momo hereinspringt, ruckelt
+       auf einfachen Android-Handys (Unschärfe nur auf stehenden Leisten) */
     background: var(--momo-veil);
-    -webkit-backdrop-filter: blur(6px) saturate(0.85);
-    backdrop-filter: blur(6px) saturate(0.85);
     animation: veil-in 0.22s ease-out both;
   }
   .ring {
@@ -178,7 +178,7 @@
     height: 16px;
     background: var(--surface);
     border-right: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
     transform: rotate(45deg);
     border-bottom-right-radius: 4px;
   }

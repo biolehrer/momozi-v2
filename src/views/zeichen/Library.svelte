@@ -581,7 +581,7 @@
     margin: 0;
   }
   .choose {
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     padding-top: 10px;
   }
   .tok {

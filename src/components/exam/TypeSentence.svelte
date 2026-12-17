@@ -276,7 +276,7 @@
     bottom: 0;
     z-index: 6;
     background: var(--surface-2);
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     user-select: none;
     -webkit-user-select: none;
     -webkit-touch-callout: none;

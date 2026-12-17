@@ -73,7 +73,7 @@
     overscroll-behavior: contain;
     scrollbar-width: none;
     padding: 0 6px;
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
   }
   .cands::-webkit-scrollbar {
     display: none;

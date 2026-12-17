@@ -18,6 +18,7 @@
 // sobald die Variante sie abdeckt, Lernsätze und die Silbentabelle in der gewählten Stimme (Einstellung `voice`,
 // lib/audio/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
 // Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
+import { whenSettled } from '../page-motion'
 import { envelope, LEVEL_RATE, levelAt, type LevelTrack } from './voice-level'
 import { stretch } from './time-stretch'
 import { lineGap, loudness, speechSpan } from './dialogue-audio'
@@ -681,20 +682,29 @@ function load(url: string): Promise<AudioBuffer> {
  * Aufnahmen vorab laden und dekodieren (nächste Übungen), damit sie beim Erscheinen sofort abspielen; `main`: in der
  * Hauptstimme (Wörter eines zusammengesetzten Satzes)
  */
+// Vorladen wartet, bis ein laufender Seitenwechsel durch ist (lib/page-motion.ts), damit die Seiten flüssig gleiten
 export function preloadKeys(keys: Iterable<string>, main = false) {
+  const list = [...keys]
+  whenSettled(() => loadKeys(list, main))
+}
+
+function loadKeys(keys: readonly string[], main: boolean) {
   for (const k of keys) {
     if (wordAudioUrl(k, main)) latest(() => wordAudioUrl(k, main)).then(({ url, data }) => gainFor(url, data), () => {})
   }
 }
 
 export function preloadSyllables(keys: Iterable<string>) {
-  for (const k of keys) {
-    if (syllableAudioUrl(k)) latest(() => syllableAudioUrl(k)).then(({ url, data }) => gainFor(url, data), () => {})
-  }
+  const list = [...keys]
+  whenSettled(() => {
+    for (const k of list) {
+      if (syllableAudioUrl(k)) latest(() => syllableAudioUrl(k)).then(({ url, data }) => gainFor(url, data), () => {})
+    }
+  })
 }
 
 export function preloadSentence(s: SentenceWithWords) {
-  if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).then(({ url, data }) => lineGainFor(url, data), () => {})
+  if (sentenceFile(s)) whenSettled(() => void latest(() => sentenceAudioUrl(s)).then(({ url, data }) => lineGainFor(url, data), () => {}))
   else preloadKeys(s.words, composeMain(s))
 }
 

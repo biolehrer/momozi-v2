@@ -87,8 +87,8 @@ export default defineConfig({
       workbox: {
         // fest gespeichert: App und HSK-Wortlisten (klein)
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'data/words/*.json', 'data/sources.json'],
-        // große Symbole braucht nur das System beim Installieren; Wörterbuch, Audio und Strichdaten kommen bei Bedarf
-        globIgnores: ['audio/**', 'strokes/**', 'data/dict.json', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
+        // große Symbole und Startbilder braucht nur das System beim Installieren; Wörterbuch, Audio und Strichdaten kommen bei Bedarf
+        globIgnores: ['splash/**', 'audio/**', 'strokes/**', 'data/dict.json', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
         navigateFallback: 'index.html',
         clientsClaim: true,
         cleanupOutdatedCaches: true,

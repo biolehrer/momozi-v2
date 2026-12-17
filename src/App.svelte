@@ -19,9 +19,12 @@
   import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
   import { dbState } from './lib/db-state.svelte'
+  import { SNAPPY, enter, leave } from './lib/motion'
+  import { swipeAway } from './lib/swipe-away'
+  import { initZeichen } from './lib/zeichen/state.svelte'
   import { initSync } from './lib/sync/auto.svelte'
   import { ScrollMemory, restoreScroll } from './lib/scroll-memory'
-  import { isFocus } from './lib/page-motion'
+  import { isFocus, pageMoving } from './lib/page-motion'
   import Aussprache from './views/Aussprache.svelte'
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
@@ -60,6 +63,28 @@
     root.classList.toggle('fits', root.scrollHeight - window.innerHeight <= 1)
   }
 
+  // Startbild aus index.html (#boot): blendet aus, sobald die App steht, und gleich, wenn es etwas zu lesen gibt
+  // (Fehler, Datenbank wartet auf ein anderes Fenster)
+  $effect(() => {
+    if (!app.ready && !error && dbState.wait !== 'blocked') return
+    const boot = document.getElementById('boot')
+    if (!boot) return
+    boot.classList.add('gone')
+    setTimeout(() => boot.remove(), 300)
+  })
+
+  // „Zeichen üben“ im Hintergrund vorladen, sobald die App ruht (nicht während eines Übergangs), damit der Bereich
+  // ohne „Lädt …“ aufgeht
+  $effect(() => {
+    if (!app.ready) return
+    const idle = (f: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(f, { timeout: 4000 }) : setTimeout(f, 1500))
+    const t = setTimeout(function later() {
+      if (pageMoving()) return void setTimeout(later, 500)
+      idle(() => void initZeichen().catch(() => {}))
+    }, 1500)
+    return () => clearTimeout(t)
+  })
+
   onMount(() => {
     initApp()
       // automatischer Abgleich mit dem zweiten Gerät (lib/sync/auto.svelte.ts), erst wenn der Lernstand geladen ist
@@ -83,7 +108,11 @@
     window.addEventListener('resize', checkFit)
     // Lage der Seite fürs Zurückkommen (scroll-memory.ts); gemessen beim Scrollen, weil beim Seitenwechsel die alte
     // Seite schon fort ist
-    const onScroll = () => (lastY = window.scrollY)
+    // gescrollt: Kopfzeilen werden durchscheinend mit feiner Linie (app.css, „Kopfzeilen“)
+    const onScroll = () => {
+      lastY = window.scrollY
+      root.toggleAttribute('data-scrolled', lastY > 2)
+    }
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => {
       window.removeEventListener('scroll', onScroll)
@@ -260,12 +289,19 @@
     <ToneTip />
     {#if dbState.wait === 'outdated'}
       <!-- ein anderes Fenster hat eine neuere App geöffnet; dieses hat seine Datenbank dafür geschlossen (lib/db.ts) -->
-      <div class="update fade-in" role="alert">
+      <div class="update" role="alert" in:enter={{ y: -80, spring: SNAPPY }} out:leave={{ y: -60 }}>
         <span class="grow">In einem anderen Fenster läuft eine neuere Version. Lade neu, damit dein Lernstand gespeichert wird.</span>
         <button class="btn small primary" onclick={() => location.reload()}>Neu laden</button>
       </div>
     {:else if pwa.needRefresh}
-      <div class="update fade-in" role="status">
+      <!-- fährt federnd ein; wegwischen (nach oben oder zur Seite) heißt „Später“ -->
+      <div
+        class="update swipeable"
+        role="status"
+        in:enter={{ y: -80, spring: SNAPPY }}
+        out:leave={{ y: -60 }}
+        {@attach swipeAway(() => (pwa.needRefresh = false))}
+      >
         <span class="grow">Neue Version verfügbar</span>
         <button class="btn small primary" onclick={applyUpdate}>Aktualisieren</button>
         <button class="icon-btn" aria-label="Später" onclick={() => (pwa.needRefresh = false)}><Icon name="close" size={18} /></button>
@@ -292,6 +328,10 @@
     border: 1px solid var(--line);
     box-shadow: 0 6px 24px rgb(0 0 0 / 0.15);
     font-weight: 600;
+  }
+  .swipeable {
+    touch-action: none;
+    cursor: grab;
   }
   .grow {
     flex: 1;

@@ -562,7 +562,7 @@
     gap: 4px;
     margin-top: 4px;
     padding-bottom: 14px;
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
   }
   .kicker {
     margin: 0;
@@ -663,7 +663,7 @@
     padding: 10px 14px 12px;
   }
   .sound + .sound {
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .sound-head {
     display: flex;

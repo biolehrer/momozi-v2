@@ -170,7 +170,7 @@
     overflow: hidden;
   }
   .stage-row + .stage-row {
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .stage {
     border-top: none;

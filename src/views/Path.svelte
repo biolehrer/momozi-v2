@@ -102,7 +102,7 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
-  import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
+  import { ROD_W, centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
   import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
@@ -272,6 +272,20 @@
   }
   const sel = $derived(view ? (view.steps.find((s) => s.id === selId && counts(s)) ?? defaultSel(view)) : null)
   const selState = $derived<LessonState>(sel ? stateIn(sel) : 'locked')
+  // andere Station gewählt: der Inhalt des Fensters blendet kurz über, statt hart zu wechseln (nur Deckkraft und ein
+  // Hauch Bewegung, das Fenster selbst bleibt stehen)
+  let shownSel: string | null = null
+  $effect(() => {
+    const id = sel?.id ?? null
+    const box = card
+    untrack(() => {
+      const was = shownSel
+      shownSel = id
+      if (!box || !was || was === id || reduce()) return
+      for (const el of box.querySelectorAll<HTMLElement>(':scope > :not(.notch)'))
+        el.animate([{ opacity: 0.2, transform: 'translateY(3px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' })
+    })
+  })
   /** Fälliges in der Lernkartei: Bei sehr viel rät eine neue Lektion zum Wiederholen */
   const due = $derived(sel?.kind === 'neu' ? dueSummary(progress.items.values(), Date.now()) : null)
 
@@ -449,11 +463,11 @@
     await play(ms, (t) => {
       const f = rollFrame(t, w, s.clientWidth, OFF)
       p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
-      p.style.setProperty('--rod-x', `${f.rod}px`)
+      p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
       s.scrollLeft = f.scroll
     })
     p.style.clipPath = ''
-    p.style.removeProperty('--rod-x')
+    p.style.removeProperty('--rod-dx')
     s.scrollTo({ left: centerOn(focusX(sel), s.clientWidth, OFF), behavior: 'smooth' })
     momoHidden = false
     hopMomo()
@@ -468,7 +482,7 @@
     await play(ms, (t) => {
       const f = rollFrame(1 - t, w, s.clientWidth, OFF, 0.75)
       p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
-      p.style.setProperty('--rod-x', `${f.rod}px`)
+      p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
       s.scrollLeft = f.scroll
     })
   }
@@ -1259,7 +1273,7 @@
               >
             {/if}
             {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
-              <span class="momo-on" class:hop={momoHop} class:jump={momoJump} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoOff ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
+              <span class="momo-on" class:hop={momoHop} class:jump={momoJump} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:transform="translate({momoAt.x}px, {momoAt.y - (momoOff ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px)"
                 ><span class="momo-arc"><LiveMomo size={momoSize} /></span></span
               >
             {/if}
@@ -2253,8 +2267,10 @@
     z-index: 2;
     pointer-events: none;
   }
+  /* beim Auf- und Einrollen verschoben (--rod-dx), per translate statt left */
   .rod.end {
-    left: var(--rod-x, calc(100% - 16px));
+    left: calc(100% - 16px);
+    translate: var(--rod-dx, 0px) 0;
   }
   .rod::before,
   .rod::after {
@@ -2310,8 +2326,10 @@
     box-shadow: 0 3px 0 rgb(0 0 0 / 0.2);
     transition: transform var(--dur-release) var(--spring-snappy);
   }
-  .nd:global(.pressed) .dot {
-    transform: scale(0.94);
+  /* gedrückt sinkt der Knoten ein (auch beim Tipp auf seinen Namen darunter) */
+  .nd:global(.pressed) .dot,
+  .nd:has(+ .lb:global(.pressed)) .dot {
+    transform: translateY(2px) scale(0.96);
   }
   .nd.current,
   .nd.open {
@@ -2575,28 +2593,33 @@
     margin: 4px auto 0;
     border-radius: 2px;
     background: var(--u);
+    animation: underline-in var(--dur-snappy) var(--spring-snappy) both;
   }
+  @keyframes underline-in {
+    from {
+      transform: scaleX(0);
+    }
+  }
+  /* Lage per transform statt left/top: läuft auf dem Grafikchip, ohne das Papier neu zu setzen */
   .momo-on {
     position: absolute;
+    left: 0;
+    top: 0;
     z-index: 3;
     width: 50px;
     height: 50px;
     translate: -50% -100%;
     pointer-events: none;
-    transition:
-      left 0.7s cubic-bezier(0.4, 1.3, 0.5, 1),
-      top 0.7s cubic-bezier(0.4, 1.3, 0.5, 1);
+    transition: transform 0.7s cubic-bezier(0.4, 1.3, 0.5, 1);
   }
-  .momo-on.hop {
+  .momo-on.hop .momo-arc {
     animation: hop 0.5s 2;
   }
   /* Sprung zur nächsten Station: Er geht kurz in die Knie, fliegt in einem Bogen (waagrecht gleichmäßig, senkrecht
      erst steigend, dann fallend), federt beim Landen nach und macht drüben noch einen kleinen Hüpfer; der Flug dauert
      0,56 s (MOMO_JUMP_MS), alles 1,18 s */
   .momo-on.jump {
-    transition:
-      left 0.56s cubic-bezier(0.45, 0, 0.55, 1) 0.08s,
-      top 0.56s cubic-bezier(0.45, 0, 0.55, 1) 0.08s;
+    transition: transform 0.56s cubic-bezier(0.45, 0, 0.55, 1) 0.08s;
   }
   .momo-arc {
     display: block;
@@ -2702,7 +2725,7 @@
     height: 14px;
     background: var(--surface);
     border-left: 1px solid var(--line);
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     transform: translateX(-50%) rotate(45deg);
     transition: opacity 0.15s;
   }
@@ -3556,7 +3579,7 @@
   .seals {
     margin-top: 18px;
     padding-top: 14px;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .seals-head {
     display: flex;
