@@ -158,7 +158,7 @@
     <button class="icon-btn" aria-label="Übung schließen" onclick={leave}><Icon name="close" /></button>
     {#if !finished}
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * progress)}>
-        <span style="width: {100 * progress}%"></span>
+        <span class="fill-x" style="--p: {100 * progress}"></span>
       </div>
     {/if}
   </div>
@@ -322,7 +322,6 @@
     height: 100%;
     background: var(--accent);
     border-radius: 6px;
-    transition: width 0.35s ease;
   }
   .body {
     flex: 1;

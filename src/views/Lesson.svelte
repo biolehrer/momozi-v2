@@ -29,6 +29,8 @@
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
+  import { taskIn, taskOut } from '../lib/lesson/task-slide'
+  import { EXIT_MS } from '../lib/motion'
   import QuickMenu from '../components/QuickMenu.svelte'
   import RichText from '../components/RichText.svelte'
   import SentenceText from '../components/SentenceText.svelte'
@@ -570,6 +572,13 @@
     back('/')
   }
 
+  /** „Verlassen“ in der Rückfrage: erst geht die Rückfrage, dann die Lektion */
+  function leaveAsked() {
+    confirmExit = false
+    stopAudio()
+    setTimeout(leave, EXIT_MS)
+  }
+
   function onkeydown(e: KeyboardEvent) {
     if (confirmExit || menuOpen || (isMastery && (!masteryStarted || masteryEnd))) return
     if (e.key === 'Escape') close()
@@ -730,7 +739,7 @@
         aria-valuemax={100}
         aria-valuenow={Math.round(100 * (session ? progressOf(session) : 0))}
       >
-        <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
+        <span class="fill-x" style="--p: {100 * (session ? progressOf(session) : 0)}"></span>
       </div>
       {#if isMastery && session}
         <!-- erlaubte Fehler: ein Punkt je Fehler, der vierte beendet die Prüfung -->
@@ -822,7 +831,7 @@
       {#key `${step}:${swap}`}
         {@const ex = current}
         {@const due = dueOf(ex)}
-        <div class="card-in">
+        <div class="card-in" in:taskIn out:taskOut>
           <!-- Fälliges aus der Lernkartei (planLesson): als Wiederholung gekennzeichnet, mit dem Grund -->
           {#if due}
             <p class="due-tag">
@@ -1102,7 +1111,7 @@
           : 'Dein Fortschritt in dieser Runde geht verloren. Was du vorher geschafft hast, bleibt erhalten.'}
     </p>
     <div class="actions">
-      <button class="btn" onclick={leave}>Verlassen</button>
+      <button class="btn" onclick={leaveAsked}>Verlassen</button>
       <button class="btn primary" onclick={() => (confirmExit = false)}>{isPlacement ? 'Test fortsetzen' : 'Weiterlernen'}</button>
     </div>
   </Popup>
@@ -1164,7 +1173,6 @@
     height: 100%;
     background: var(--accent);
     border-radius: 6px;
-    transition: width 0.35s ease;
   }
   /* Inhalt in einer Spalte von höchstens 680 px (mit Rand); die Fläche selbst reicht über die ganze Breite, damit sich
      auch neben der Spalte scrollen lässt. Unten Platz für die Knöpfe (.dock), ohne Knöpfe nur für den Geräterand. */
@@ -1174,6 +1182,8 @@
     min-height: 0;
     position: relative;
     overflow-y: auto;
+    /* beim Aufgabenwechsel gleiten Aufgaben seitlich hinaus und herein, ohne dass die Fläche quer scrollt */
+    overflow-x: hidden;
     overscroll-behavior: contain;
     width: 100%;
     padding: 4px max(20px, calc((100% - 640px) / 2)) calc(130px + var(--safe-bottom));
@@ -1204,7 +1214,6 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    animation: card-in 0.2s ease-out;
   }
   /* kleines Schild über einer Übung mit Fälligem, in der Farbe der Einheit */
   .due-tag {

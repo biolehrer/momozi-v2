@@ -331,7 +331,7 @@
         aria-valuemax={100}
         aria-valuenow={Math.round(100 * (drill ? drillProgress(drill) : 0))}
       >
-        <span style="width: {100 * (drill ? drillProgress(drill) : 0)}%"></span>
+        <span class="fill-x" style="--p: {100 * (drill ? drillProgress(drill) : 0)}"></span>
       </div>
     {/if}
   </div>
@@ -618,7 +618,6 @@
     height: 100%;
     background: var(--accent);
     border-radius: 6px;
-    transition: width 0.35s ease;
   }
   /* position: relative hält auch absolut gesetzte Teile (etwa .sr-only) in der Fläche, sonst verlängern sie die Seite */
   .body {

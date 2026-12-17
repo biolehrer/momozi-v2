@@ -21,6 +21,7 @@
   import { isIconName } from '../../lib/icons'
   import type { UnitDone } from '../../lib/progress'
   import { streak, streakStep } from '../../lib/streak.svelte'
+  import { taskIn } from '../../lib/lesson/task-slide'
 
   let {
     title,
@@ -96,11 +97,12 @@
 <svelte:window {onkeydown} />
 
 {#if unit && recap && showRecap}
-  <div class="done-screen">
+  <div class="done-screen" in:taskIn>
     <UnitRecap {unit} {recap} />
   </div>
 {:else}
-  <div class="done done-screen" class:with-brush={!!(unit && recap)}>
+  <!-- kommt wie eine neue Aufgabe von rechts (lib/lesson/task-slide.ts), auch direkt nach der letzten Aufgabe -->
+  <div class="done done-screen" class:with-brush={!!(unit && recap)} in:taskIn|global>
     {#if unit && recap}
       <div class="brush-box">
         <UnitBrush hanzi={recap.hanzi} pinyin={recap.pinyin} meaning={recap.meaning} number={unit.number} icon={unit.icon} />
@@ -150,7 +152,7 @@
           <span>HSK {level.level}</span>
           <span class="muted">{level.xp} von {level.maxXp} XP</span>
         </div>
-        <div class="bar"><span style="width: {(100 * level.xp) / level.maxXp}%"></span></div>
+        <div class="bar"><span class="fill-x" style="--p: {(100 * level.xp) / level.maxXp}"></span></div>
         <span class="muted small">{level.done} von {level.lessons} Lektionen</span>
       </div>
     {/if}
@@ -375,7 +377,13 @@
     height: 100%;
     background: var(--accent);
     border-radius: 5px;
-    transition: width 0.8s 0.8s ease-out;
+    /* füllt sich, sobald der Abschluss steht */
+    animation: fill-in var(--dur-calm) 0.8s var(--spring-calm) backwards;
+  }
+  @keyframes fill-in {
+    from {
+      transform: translateX(-100%);
+    }
   }
   .rise {
     animation: rise 0.4s var(--d, 0s) ease-out both;

@@ -10,6 +10,7 @@
   import Icon from './Icon.svelte'
   import type { IconName } from '../lib/icons'
   import { holdPage } from '../lib/hold-page'
+  import { enter, leave } from '../lib/motion'
 
   let {
     tone,
@@ -35,9 +36,17 @@
   const shown: IconName = $derived(tone === 'bad' ? 'close' : tone === 'calm' && icon ? icon : 'check')
   /** eigenes Symbol (geraten, wo Raten nicht zählt): ganz neutral, auch nicht in der Farbe der Einheit, die rot sein kann */
   const own = $derived(shown !== 'check' && shown !== 'close')
+
+  /**
+   * Kommen und Gehen (lib/motion.ts): Das Band unten (Hochformat) fährt mit ruhiger Feder ganz von unten herein und
+   * beim „Weiter“ zügig hinaus, gleichzeitig mit dem Aufgabenwechsel. Die Karte im Querformat steigt ein Stück auf.
+   */
+  const band = (node: Element) => (node as HTMLElement).offsetWidth >= window.innerWidth - 2
+  const come = (node: Element) => (band(node) ? enter(node, { y: '100%', opacity: 1 }) : enter(node, { y: 16 }))
+  const go = (node: Element) => (band(node) ? leave(node, { y: '100%', opacity: 1 }) : leave(node, { y: 12 }))
 </script>
 
-<div class="feedback {tone}" role="status" {@attach holdPage}>
+<div class="feedback {tone}" role="status" in:come out:go {@attach holdPage}>
   <div class="fb-inner">
     <div class="fb-head" class:neutral={own}>
       <span class="fb-icon" class:own><Icon name={shown} size={20} stroke={shown === 'check' || shown === 'close' ? 3 : 2} /></span>
@@ -59,10 +68,13 @@
     right: 0;
     bottom: 0;
     z-index: 30;
-    padding: 16px 20px calc(16px + var(--safe-bottom));
-    border-top: 1px solid var(--line);
+    padding: 18px 20px calc(16px + var(--safe-bottom));
+    /* oben abgerundet und leicht abgehoben, wie ein Blatt, das über der Übung liegt */
+    border: 1px solid var(--line);
+    border-bottom: 0;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -6px 24px rgb(0 0 0 / 0.08);
     overscroll-behavior: contain;
-    animation: slide-up 0.2s ease-out;
   }
   .feedback.good {
     background: var(--good-soft);
@@ -90,7 +102,6 @@
       border: 1px solid var(--line);
       border-radius: 20px;
       box-shadow: 0 8px 28px rgb(0 0 0 / 0.14);
-      animation-name: card-rise;
     }
     /* Geschichte und Gespräch mit dem Text links: unter der Aufgabe rechts (das Fenster steht dort neben .story, nicht darin) */
     :global(.ex-page.beside) ~ .feedback {
@@ -111,13 +122,6 @@
       border: 1px solid var(--line);
       border-radius: 20px;
       box-shadow: 0 8px 28px rgb(0 0 0 / 0.14);
-      animation-name: card-rise;
-    }
-  }
-  @keyframes card-rise {
-    from {
-      opacity: 0;
-      transform: translateY(16px);
     }
   }
   .fb-inner {
@@ -167,29 +171,13 @@
     stroke-dasharray: 21;
     animation: draw 0.28s 0.12s ease-out backwards;
   }
-  /* falsch: das Kreuz zuckt einmal kurz */
-  .feedback.bad .fb-icon {
-    animation: nudge 0.3s 0.1s ease-in-out;
-  }
-  @keyframes slide-up {
-    from {
-      transform: translateY(100%);
-    }
-  }
+  /* falsch: nur die gewählte Antwort wackelt (app.css), das Kreuz steht still, damit es eine Bewegung bleibt */
   @keyframes draw {
     from {
       stroke-dashoffset: 21;
     }
     to {
       stroke-dashoffset: 0;
-    }
-  }
-  @keyframes nudge {
-    30% {
-      transform: rotate(-12deg);
-    }
-    70% {
-      transform: rotate(8deg);
     }
   }
 </style>

@@ -29,3 +29,8 @@ export function moved<T>(items: readonly T[], from: number, to: number): T[] {
   const at = Math.max(0, Math.min(to, rest.length))
   return [...rest.slice(0, at), items[from], ...rest.slice(at)]
 }
+
+/** Dauer (ms), in der ein Baustein an seinen Platz gleitet: kurze Wege kurz, lange etwas länger, nie träge */
+export function glideMs(distance: number): number {
+  return Math.round(Math.min(420, Math.max(180, 150 + distance * 0.6)))
+}
