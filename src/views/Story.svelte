@@ -44,7 +44,7 @@
   // nicht passt, erklärt das Fenster von unten (Übersetzung und warum), dann wählt man noch einmal. Jede Zeile mit Wahl
   // zählt wie eine Aufgabe (erster Versuch). „Alles zeigen“ gibt es dann nicht.
   import { onDestroy, onMount, tick } from 'svelte'
-  import { fly } from 'svelte/transition'
+  import { SNAPPY, enter } from '../lib/motion'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
@@ -515,6 +515,8 @@
     if (typing || own || still()) return showNext()
     typing = true
     typingTimer = setTimeout(showNext, Math.min(1000, 450 + 60 * line.words.length))
+    // erst Platz schaffen, dann erscheint die Nachricht dort, wo jetzt die Tipp-Anzeige steht
+    if (!choosing) void tick().then(() => document.querySelector('.typing-line')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }))
   }
 
   /** gibt zurück, wann die neue Nachricht zu spielen begonnen hat (falls sie spielt) */
@@ -1331,7 +1333,7 @@
         class:right={!!line.who && sides.get(line.who) === 'right'}
         class:turn={i > 0 && text.lines[i - 1].who !== line.who}
         class:pointed={pointed.includes(row.id)}
-        in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
+        in:enter={{ scale: chat ? 0.6 : 1, y: chat ? 4 : 8, opacity: 0, spring: SNAPPY }}
       >
         {#if line.who && named.has(row.id)}{@render who(line.who)}{/if}
         <div class="msg">
@@ -1390,7 +1392,12 @@
     {#if upcoming}
       <!-- Tipp-Anzeige: das Gegenüber schreibt gleich -->
       {@const right = !!upcoming.who && sides.get(upcoming.who) === 'right'}
-      <li class="line typing-line" class:right class:turn={revealed > 0 && text.lines[revealed - 1].who !== upcoming.who}>
+      <li
+        class="line typing-line"
+        class:right
+        class:turn={revealed > 0 && text.lines[revealed - 1].who !== upcoming.who}
+        in:enter={{ scale: 0.4, opacity: 0, spring: SNAPPY }}
+      >
         {#if upcoming.who && named.has(upcoming.id)}{@render who(upcoming.who)}{/if}
         <div class="bubble dots" role="img" aria-label="{upcoming.who ? speaker(upcoming.who) : ''} schreibt …">
           <span></span><span></span><span></span>
@@ -1638,7 +1645,7 @@
     list-style: none;
     margin: 14px 0 0;
     padding: 14px 0 0;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -1784,7 +1791,7 @@
     align-items: center;
     gap: 10px;
     padding: 0 4px 8px;
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
     margin-bottom: 4px;
   }
   .avatar {
@@ -1815,7 +1822,7 @@
   .lookup {
     margin-top: 22px;
     padding-top: 12px;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     display: flex;
     flex-direction: column;
     gap: 2px;
@@ -1959,6 +1966,11 @@
   /* neue Nachricht nicht hinter dem Knopf unten */
   .chat .line {
     scroll-margin-bottom: calc(130px + var(--safe-bottom));
+    /* Blasen wachsen aus ihrer Ecke: links unten, eigene rechts unten */
+    transform-origin: 0 100%;
+  }
+  .chat .line.right {
+    transform-origin: 100% 100%;
   }
   /* Tipp-Anzeige: drei Punkte, die nacheinander aufleuchten */
   .chat .dots {
@@ -2149,7 +2161,7 @@
   /* Rollenspiel: die Antworten zur Wahl unten, auf festem Grund, damit das Gespräch darüber nicht durchscheint */
   .choice-dock {
     background: var(--bg);
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     padding-top: 10px;
   }
   .choice {

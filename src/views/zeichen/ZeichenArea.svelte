@@ -70,7 +70,13 @@
       <button class="btn" onclick={() => location.reload()}>Neu laden</button>
     </div>
   {:else if !zeichen.ready}
-    <p class="muted loading" role="status">Lädt …</p>
+    <!-- meist schon im Hintergrund geladen (App.svelte); sonst ein Gerüst der Seite statt „Lädt …“ -->
+    <div class="page skeleton" role="status" aria-label="Lädt">
+      <span class="sk head"></span>
+      <span class="sk card"></span>
+      <span class="sk row"></span>
+      <span class="sk row"></span>
+    </div>
   {:else if route.path === '/zeichen/ueben' || route.path === '/zeichen/pfad'}
     <Practice />
   {:else if route.path === '/zeichen/frei'}
@@ -124,8 +130,31 @@
       animation: none;
     }
   }
-  .loading {
-    text-align: center;
-    padding-top: 30vh;
+  .skeleton {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: calc(var(--safe-top) + 16px);
+  }
+  .sk {
+    display: block;
+    border-radius: var(--radius);
+    background: var(--surface-2);
+    animation: sk-in 0.3s 0.15s ease both;
+  }
+  .sk.head {
+    height: 40px;
+    width: 55%;
+  }
+  .sk.card {
+    height: 150px;
+  }
+  .sk.row {
+    height: 56px;
+  }
+  @keyframes sk-in {
+    from {
+      opacity: 0;
+    }
   }
 </style>

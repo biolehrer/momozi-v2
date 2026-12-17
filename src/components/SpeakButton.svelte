@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Lautsprecher-Taste: leuchtet, solange ihre Aufnahme läuft. Mit `icon` dieselbe runde Taste für anderes, das läuft
+  // Lautsprecher-Taste: leuchtet, solange ihre Aufnahme läuft, und ein sanfter Ring läuft von ihr weg. Mit `icon` dieselbe runde Taste für anderes, das läuft
   // (Pinsel: Strichfolge abspielen auf der Karte „Neues Wort“)
   import Icon from './Icon.svelte'
   import type { IconName } from '../lib/icons'
@@ -20,6 +20,7 @@
 
 <style>
   .speak {
+    position: relative;
     width: 48px;
     height: 48px;
     border-radius: 50%;
@@ -52,6 +53,26 @@
     background: var(--accent);
     border-color: var(--accent);
     color: var(--accent-ink);
+  }
+  /* spielt: ein Ring löst sich und verblasst, immer wieder (nur Größe und Deckkraft) */
+  .speak.active::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    pointer-events: none;
+    animation: speak-ring 1.5s ease-out infinite;
+  }
+  @keyframes speak-ring {
+    from {
+      transform: scale(1);
+      opacity: 0.55;
+    }
+    to {
+      transform: scale(1.4);
+      opacity: 0;
+    }
   }
   .speak:disabled {
     opacity: 0.35;

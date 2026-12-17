@@ -149,7 +149,7 @@
     transform: rotate(90deg);
   }
   .level[open] > .entries {
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .entry {
     align-items: center;

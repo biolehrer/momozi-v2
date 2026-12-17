@@ -92,6 +92,8 @@
   --header-h: 60px;
   /* Kopfzeile der Bereiche unter „Üben“ mit Reitern darunter (AreaHeader.svelte) */
   --area-head-h: calc(var(--header-h) + 40px);
+  /* Trennlinien zwischen Zeilen: auf hochauflösenden Bildschirmen halb so dick (ein feiner Strich statt eines groben) */
+  --hair: 1px;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-left: env(safe-area-inset-left, 0px);
@@ -329,7 +331,7 @@
   --m2-ink: #231814;
   --m2-neck: rgb(110 36 18 / 0.2);
   --m2-rim: transparent;
-  --momo-veil: rgb(245 239 227 / 0.38);
+  --momo-veil: rgb(245 239 227 / 0.5);
   --momo-ring: rgb(255 252 245 / 0.95);
   --momo-shadow: 0 18px 50px rgb(60 42 20 / 0.2), 0 3px 10px rgb(60 42 20 / 0.08);
 }
@@ -338,7 +340,7 @@
   :root:not([data-theme='light']) {
     --m2-line: #3a1f17;
     --m2-rim: #f3ebde;
-    --momo-veil: rgb(20 18 15 / 0.42);
+    --momo-veil: rgb(20 18 15 / 0.52);
     --momo-ring: rgb(240 232 218 / 0.9);
     --momo-shadow: 0 18px 50px rgb(0 0 0 / 0.55), 0 3px 10px rgb(0 0 0 / 0.3);
   }
@@ -347,7 +349,7 @@
 :root[data-theme='dark'] {
   --m2-line: #3a1f17;
   --m2-rim: #f3ebde;
-  --momo-veil: rgb(20 18 15 / 0.42);
+  --momo-veil: rgb(20 18 15 / 0.52);
   --momo-ring: rgb(240 232 218 / 0.9);
   --momo-shadow: 0 18px 50px rgb(0 0 0 / 0.55), 0 3px 10px rgb(0 0 0 / 0.3);
 }
@@ -688,7 +690,7 @@ h2 {
   min-height: 60px;
   padding: 10px 14px;
   border: none;
-  border-top: 1px solid var(--line);
+  border-top: var(--hair) solid var(--line);
   background: transparent;
   text-align: left;
   cursor: pointer;
@@ -912,7 +914,7 @@ h2 {
     width: auto;
     border-top: none;
     border-right: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
     margin: 0 -1px -1px 0;
   }
   .list.cols > .list-item:only-child {
@@ -1642,6 +1644,14 @@ kbd.key {
 :root[data-vt]::view-transition-image-pair(root) {
   isolation: auto;
 }
+/* anderes Farbschema (lib/state.svelte.ts, applyTheme): die ganze Seite blendet gewöhnlich über */
+:root[data-vt='theme']::view-transition-image-pair(root) {
+  isolation: isolate;
+}
+:root[data-vt='theme']::view-transition-old(root),
+:root[data-vt='theme']::view-transition-new(root) {
+  animation-duration: 0.3s;
+}
 :root[data-vt='forward']::view-transition-old(root) {
   animation: vt-recede var(--dur-calm) var(--spring-calm) both;
 }
@@ -1902,4 +1912,28 @@ kbd.key {
   .ex-page .card-in:has(.ex-side) .dock.bottom .dock-inner {
     max-width: none;
   }
+}
+
+@media (min-resolution: 2dppx) {
+  :root {
+    --hair: 0.5px;
+  }
+}
+
+/* Kopfzeilen (Header.svelte, AreaHeader.svelte): oben auf der Seite flächig wie der Grund; sobald die Seite scrollt
+   (data-scrolled an <html>, App.svelte), durchscheinend mit Unschärfe und feiner Linie darunter, wie die Tab-Leiste */
+.header {
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) and (background: color-mix(in srgb, red 50%, transparent)) {
+  :root[data-scrolled] .header {
+    background: color-mix(in srgb, var(--bg) 80%, transparent);
+    -webkit-backdrop-filter: blur(18px) saturate(1.5);
+    backdrop-filter: blur(18px) saturate(1.5);
+  }
+}
+:root[data-scrolled] .header {
+  box-shadow: 0 var(--hair) 0 var(--line);
 }

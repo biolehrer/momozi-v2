@@ -294,7 +294,7 @@
               <div class="pack-text">
                 <span class="pack-title">{p.title}</span>
                 <span class="muted small">{p.about}</span>
-                <span class="bar" aria-hidden="true"><span class:complete style:width="{measured ? 100 * live : 0}%"></span></span>
+                <span class="bar" aria-hidden="true"><span class="fill-x" class:complete style:--p={measured ? 100 * live : 0}></span></span>
                 <span class="small" class:muted={!complete}>
                   {#if !measured}
                     …
@@ -436,7 +436,7 @@
     align-items: center;
     gap: 12px;
     padding: 12px 0;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .pack-text {
     flex: 1;
@@ -461,7 +461,6 @@
     height: 100%;
     border-radius: 3px;
     background: var(--link);
-    transition: width 0.3s ease;
   }
   .bar span.complete {
     background: var(--good);
@@ -488,7 +487,7 @@
     margin: -4px 0 -6px;
     padding: 8px 0 0;
     border: none;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     background: transparent;
     color: var(--link);
     font: inherit;

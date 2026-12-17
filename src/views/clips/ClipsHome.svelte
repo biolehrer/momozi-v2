@@ -195,7 +195,7 @@
   .sources {
     margin-top: 28px;
     padding-top: 14px;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .sources h2 {
     font-size: 1rem;

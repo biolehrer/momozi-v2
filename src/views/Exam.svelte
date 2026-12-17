@@ -906,7 +906,7 @@
         aria-valuenow={attempt.answers.filter((a) => a != null).length}
       >
         {#each layout.parts as p (p.form)}
-          <span class="seg" style:flex-grow={partSize(p)}><span style:width="{(100 * filledOf(p.form)) / partSize(p)}%"></span></span>
+          <span class="seg" style:flex-grow={partSize(p)}><span class="fill-x" style:--p={(100 * filledOf(p.form)) / partSize(p)}></span></span>
         {/each}
       </div>
       {#if reading}
@@ -1386,7 +1386,6 @@
     height: 100%;
     background: var(--accent);
     border-radius: 6px;
-    transition: width 0.35s ease;
   }
   /* Uhr im Lesen, im Hören nur ein ruhiges Schild */
   .clock {
@@ -1777,7 +1776,7 @@
   .section-info {
     margin-bottom: 16px;
     padding-bottom: 14px;
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
   }
   .kicker {
     font-size: 0.78rem;

@@ -304,7 +304,7 @@
   }
   /* Regeln der Einheit: Zeilen mit Trennlinie unter ihrem Kopf */
   .rules {
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
   }
   .rule {
     align-items: center;

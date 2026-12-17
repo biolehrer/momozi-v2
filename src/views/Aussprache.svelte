@@ -170,7 +170,7 @@
     gap: 4px;
     padding-bottom: 16px;
     margin-bottom: 4px;
-    border-bottom: 1px solid var(--line);
+    border-bottom: var(--hair) solid var(--line);
   }
   .head h1 {
     margin: 0;

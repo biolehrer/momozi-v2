@@ -284,7 +284,7 @@
     gap: 12px;
     margin-top: 12px;
     padding-top: 12px;
-    border-top: 1px solid var(--line);
+    border-top: var(--hair) solid var(--line);
     cursor: pointer;
   }
   /* Stimme: Bezeichnung über dem Umschalter, wie die Pinyin-Stufe oben */
