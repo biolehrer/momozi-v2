@@ -460,6 +460,17 @@
   const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
   /**
+   * Beschnitt des Papiers beim Auf- und Einrollen: Das Papier endet am Stab (`edge` px von links), der Rest ist noch
+   * eingerollt. Oben und unten ragen Stäbe samt Knäufen und der Schatten über das Papier hinaus; dort bleibt Luft, damit
+   * der Sockel der Rolle die ganze Zeit zu sehen ist und nicht erst nach dem Ausrollen erscheint.
+   */
+  function rollClip(edge: number) {
+    const cap = edge + 4
+    const air = 'calc(100% + 40px)'
+    return `polygon(-40px -40px, ${cap}px -40px, ${cap}px 0, ${edge}px 0, ${edge}px 100%, ${cap}px 100%, ${cap}px ${air}, -40px ${air})`
+  }
+
+  /**
    * neue Rolle von links aufrollen: Der Stab am Ende fährt mit Schwung nach rechts und läuft weich aus (Feder wie bei
    * Seiten und Fenstern, lib/motion.ts); das Bild läuft mit, bis die gewählte Station in der Mitte steht, und bleibt
    * dort stehen, während der Stab allein weiterrollt
@@ -475,7 +486,7 @@
       ms,
       (t) => {
         const f = rollFrame(t, w, s.clientWidth, OFF)
-        p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
+        p.style.clipPath = rollClip(w - f.hidden)
         p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
         s.scrollLeft = unrollScroll(f.scroll, target)
       },
@@ -495,7 +506,7 @@
     const w = layout.width
     await play(ms, (t) => {
       const f = rollFrame(1 - t, w, s.clientWidth, OFF, 0.75)
-      p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
+      p.style.clipPath = rollClip(w - f.hidden)
       p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
       s.scrollLeft = f.scroll
     })
@@ -641,7 +652,7 @@
    * Am Ende der Rolle weiterziehen (am Anfang zurück): ein Zeichen am Rand wächst mit dem Weg, und ist er weit genug,
    * geht es beim Loslassen zur nächsten (vorigen) Rolle wie mit dem Pfeil oben (lib/path/roll.ts, rollPull)
    */
-  let pullFrom: { x: number; atStart: boolean; atEnd: boolean } | null = null
+  let pullFrom: { x: number; y: number; atStart: boolean; atEnd: boolean } | null = null
   let pull = $state<{ dir: -1 | 0 | 1; share: number }>({ dir: 0, share: 0 })
   const pullUnit = (dir: number) => (dir === 1 ? nextUnit : dir === -1 ? prevUnit : undefined)
   let dragged = false
@@ -678,12 +689,15 @@
       pullFrom = null
       if (e.touches.length !== 1 || busy) return
       const max = el.scrollWidth - el.clientWidth
-      pullFrom = { x: e.touches[0].clientX, atStart: el.scrollLeft <= 1, atEnd: el.scrollLeft >= max - 1 }
+      pullFrom = { x: e.touches[0].clientX, y: e.touches[0].clientY, atStart: el.scrollLeft <= 1, atEnd: el.scrollLeft >= max - 1 }
     }
     const touchMove = (e: TouchEvent) => {
       if (!pullFrom) return
-      const r = rollPull(e.touches[0].clientX - pullFrom.x, pullFrom.atStart, pullFrom.atEnd)
-      const next = pullUnit(r.dir) ? r : { dir: 0 as const, share: 0 }
+      const dx = e.touches[0].clientX - pullFrom.x
+      const r = rollPull(dx, pullFrom.atStart, pullFrom.atEnd)
+      // nur ein deutlich waagerechter Zug zählt
+      const flat = Math.abs(dx) > 1.5 * Math.abs(e.touches[0].clientY - pullFrom.y)
+      const next = pullUnit(r.dir) && flat ? r : { dir: 0 as const, share: 0 }
       if (next.share >= 1 && pull.share < 1) haptic('tap')
       pull = next
     }
@@ -1153,9 +1167,11 @@
 
     <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
     <div class="wrap tint {unitHue(view.number)}" class:mastered={isMastered && !(painting && view.id === paintUnit)}>
-      {#if pull.dir}
+      {#if pull.dir && pull.share > 0}
         <span class="pull-hint" class:prev={pull.dir === -1} class:ready={pull.share >= 1} style:--share={pull.share} aria-hidden="true"
-          ><Icon name={pull.dir === 1 ? 'chevron' : 'back'} size={22} /></span
+          ><Icon name={pull.dir === 1 ? 'chevron' : 'back'} size={20} /><span class="pull-label"
+            >{pull.share >= 1 ? 'Loslassen' : pull.dir === 1 ? 'Nächste Rolle' : 'Vorige Rolle'}</span
+          ></span
         >
       {/if}
       <div class="strip" class:busy bind:this={strip} {@attach rollInput} onscroll={placeNotch}>
@@ -1977,23 +1993,30 @@
   .locktag :global(svg) {
     color: var(--muted);
   }
-  /* am Rand der Rolle weiterziehen: rundes Zeichen am Rand, wächst mit dem Weg, in der Farbe der Einheit, sobald es reicht */
+  /* am Rand der Rolle weiterziehen: Pille mit Pfeil und Text am Rand, wächst mit dem Weg und füllt sich in der Farbe der
+     Einheit, sobald es reicht (Pfeil zeigt nach außen, zur Rolle, die kommt) */
   .pull-hint {
     position: absolute;
     z-index: 6;
     top: 50%;
     right: 12px;
-    width: 44px;
     height: 44px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
+    padding: 0 10px 0 16px;
+    border-radius: 999px;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 6px;
     background: var(--surface);
     color: var(--u);
+    font-weight: 650;
+    font-size: 0.95rem;
+    white-space: nowrap;
     box-shadow: var(--shadow-float);
     pointer-events: none;
-    opacity: var(--share);
-    transform: translateY(-50%) scale(calc(0.55 + 0.45 * var(--share)));
+    opacity: min(1, calc(var(--share) * 2.5));
+    transform-origin: 100% 50%;
+    transform: translateY(-50%) scale(calc(0.7 + 0.3 * var(--share)));
     transition:
       background-color 0.15s,
       color 0.15s;
@@ -2001,7 +2024,11 @@
   .pull-hint.prev {
     right: auto;
     left: 12px;
+    flex-direction: row;
+    padding: 0 16px 0 10px;
+    transform-origin: 0 50%;
   }
+
   .pull-hint.ready {
     background: var(--u);
     color: var(--unit-ink);

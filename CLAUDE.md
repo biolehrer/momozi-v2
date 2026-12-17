@@ -21,6 +21,14 @@ Momozì 2 ist eine Chinesisch-Lernapp für deutsche Muttersprachler (Überblick 
 - Eine neue Inhaltsart (Lektionen, Grammatik, Sätze) bekommt im selben Pull Request ihre Prüfung in `scripts/check-content.ts`. Die Regeln dafür liegen in `scripts/content/rules.ts` bereit: Pinyin passt zu den Zeichen, Wortzerlegung, nur bereits gelernte Wörter, Audio vorhanden, Prüfvermerk. Dateien ohne Prüfung lässt die Inhaltsprüfung nicht durch.
 - Das Datenmodell für Lerninhalte (Lektionen, Sätze, Grammatik, Zusatzwörter, Audio-Index) steht in `docs/lerninhalte.md`, die Typen in `src/lib/content.ts`, die Prüfregeln in `scripts/content/course-rules.ts`.
 
+## Oberfläche und Bewegung
+
+Neue Oberflächen nutzen die vorhandenen Bausteine, damit sich alles gleich bewegt. Eigene Animationen nur, wo keiner passt, und dann mit den Federn aus `src/lib/motion.ts`.
+
+- Fenster, Nachfragen und Auswahllisten immer über `components/Popup.svelte`: Es wächst aus dem Knopf, der es öffnet, schrumpft dorthin zurück und lässt sich am Handy (`sheet`) wegwischen. Nachfragen, bevor Lernstand oder Einstellungen verloren gehen, sind ein solches Fenster (deutlich bei Unwiderruflichem, ruhig bei Harmlosem), keine zweite Zeile und kein zweiter Tipp.
+- Kommen und Gehen in Svelte mit `enter`/`leave` (Federn `CALM`, `SNAPPY`, `BOUNCY`), in CSS mit `--spring-*`, in Web Animations mit `cssEase`. Bei „Bewegung reduzieren“ greift `still()`.
+- Tipp-Feedback gilt für alle Knöpfe von selbst (`lib/press.ts`). Gleitende Markierung in Reitern und Umschaltern: `glide.ts`. Seitenwechsel: `page-motion.ts` mit dem Router. Federn am Seitenrand: `edge-bounce.ts` (feste Leisten mit `data-edge-hold`). Feste Flächen über Übungen: `hold-page.ts`.
+
 ## Erfahrungswissen aus Momozì
 
 Die Übergabe aus dem Vorgängerprojekt liegt in den privaten Projektdateien: `/mnt/project-files/wissen/uebergabe-momozi.md` (nur in den Threads des Claude-Projekts erreichbar, nicht im Repo, weil sie Persönliches enthält). Sie ist zum Nachschlagen da: Tricks, Stolperfallen, verworfene Ansätze und Gründe früherer Entscheidungen. Sie ist kein Regelwerk. Wo sie diesen Hinweisen oder neueren Entscheidungen widerspricht, gelten diese, und nichts wird umgebaut, nur weil es in Momozì so war. Lies den Kopf der Datei und den passenden Abschnitt, wenn du

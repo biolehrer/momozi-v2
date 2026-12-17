@@ -26,7 +26,6 @@
   import Icon from './Icon.svelte'
   import { backdropFade, dragStarts, endVelocity, sheetCloses, sheetOffset, type Sample } from '../lib/sheet-swipe'
   import { enter, leave, still, veil } from '../lib/motion'
-  import { recede } from '../lib/recede'
 
   let {
     title,
@@ -74,18 +73,7 @@
       (part as HTMLElement).animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: 220, delay: 90, easing: 'ease-out', fill: 'backwards' })
     return enter(node, { scale: 0.18 })
   }
-  /** die Seite dahinter tritt zurück (lib/recede.ts) und kommt wieder nach vorn, sobald das Fenster zu gehen beginnt */
-  let restore: (() => void) | undefined
-  function receding(node: HTMLElement) {
-    restore = recede(node)
-    return () => back()
-  }
-  function back() {
-    restore?.()
-    restore = undefined
-  }
   function go(node: HTMLElement) {
-    back()
     if (swipeable()) return leave(node, { y: 'calc(100% + 120px)', opacity: 1 })
     if (origin?.isConnected && !still()) {
       aim(node, origin)
@@ -210,7 +198,6 @@
   out:go
   {@attach fingerSwipe}
   {@attach holdPage}
-  {@attach receding}
 >
   <!-- Griff und Kopfzeile: mit der Maus zum Wegwischen (nur am Handy-Format, siehe down); der Finger zieht überall -->
   <div class="head" role="presentation" onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>

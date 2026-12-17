@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   PULL_NEED,
+  PULL_SLOP,
   ROD_W,
   rollPull,
   ROLL_GAP,
@@ -194,11 +195,15 @@ describe('stationDots', () => {
 
 describe('rollPull', () => {
   it('am Ende nach links weiterziehen führt zur nächsten Rolle', () => {
-    expect(rollPull(-45, false, true)).toEqual({ dir: 1, share: 0.5 })
+    expect(rollPull(-(PULL_SLOP + PULL_NEED / 2), false, true)).toEqual({ dir: 1, share: 0.5 })
     expect(rollPull(-PULL_NEED * 2, false, true)).toEqual({ dir: 1, share: 1 })
   })
+  it('ein kurzer Wisch ans Ende zählt noch nicht', () => {
+    expect(rollPull(-PULL_SLOP, false, true)).toEqual({ dir: 1, share: 0 })
+    expect(rollPull(-120, false, true).share).toBeLessThan(1)
+  })
   it('am Anfang nach rechts zur vorigen', () => {
-    expect(rollPull(PULL_NEED, true, false)).toEqual({ dir: -1, share: 1 })
+    expect(rollPull(PULL_SLOP + PULL_NEED, true, false)).toEqual({ dir: -1, share: 1 })
   })
   it('mitten in der Rolle oder in die andere Richtung nichts', () => {
     expect(rollPull(-200, false, false)).toEqual({ dir: 0, share: 0 })

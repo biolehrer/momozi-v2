@@ -8,6 +8,7 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Momo from '../components/momo/Momo.svelte'
+  import Popup from '../components/Popup.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
   import { audio, offersVoice, playVoiceSample } from '../lib/audio/audio.svelte'
@@ -28,6 +29,7 @@
   import type { Settings, Theme } from '../lib/types'
   import { glide } from '../lib/glide'
   import { disclose } from '../lib/disclose'
+  import { BOUNCY, enter } from '../lib/motion'
 
   /** Stand der App in Ortszeit, etwa „29.11.2026, 11:47“ */
   const built = new Date(__BUILD_TIME__).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })
@@ -100,10 +102,12 @@
     await saveSettings()
   }
 
-  /** zum Testen: Momos Hinweise wieder zeigen (alle, an ihren Stellen) */
+  /** Momos Hinweise wieder zeigen (alle, an ihren Stellen); vorher kurz nachfragen, damit ein Versehen nichts auslöst */
+  let askMomo = $state(false)
   let momoReset = $state(false)
   async function showMomoAgain() {
     await resetMomo()
+    askMomo = false
     momoReset = true
   }
 
@@ -126,14 +130,10 @@
     return 'Synchronisieren ist an'
   })
 
-  /** Lernstand löschen: erst nachfragen (zweiter Tipp), dann löschen */
+  /** Lernstand löschen: erst in einem Fenster nachfragen, was verloren geht, dann löschen */
   let confirmReset = $state(false)
   let resetDone = $state(false)
   async function reset() {
-    if (!confirmReset) {
-      confirmReset = true
-      return
-    }
     await resetProgress()
     confirmReset = false
     resetDone = true
@@ -344,17 +344,14 @@
     {#if resetDone}
       <div class="list-item"><span class="small">Lernstand gelöscht.</span></div>
     {:else}
-      <button class="list-item danger" class:confirm={confirmReset} onclick={reset}>
-        <span class="grow label">{confirmReset ? 'Wirklich alles löschen? Noch einmal tippen' : 'Lernstand zurücksetzen'}</span>
+      <button class="list-item danger" onclick={() => (confirmReset = true)}>
+        <span class="grow label">Lernstand zurücksetzen</span>
       </button>
-      {#if confirmReset}
-        <button class="list-item" onclick={() => (confirmReset = false)}><span class="grow">Abbrechen</span></button>
-      {/if}
     {/if}
     <!-- Momo (lib/momo) lässt sich nicht ausschalten: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. Hier
          lassen sich alle seine Hinweise einmal von vorn zeigen. -->
     {#if momo.seen.length}
-      <button class="list-item momo-row" onclick={showMomoAgain}>
+      <button class="list-item momo-row" onclick={() => (askMomo = true)}>
         <span class="momo-face" aria-hidden="true"><Momo size={32} /></span>
         <span class="grow">
           <span class="label block">Momos Hinweise zurücksetzen</span>
@@ -419,6 +416,37 @@
   </p>
   </div>
 </div>
+
+{#if confirmReset}
+  <Popup title="Lernstand zurücksetzen?" onclose={() => (confirmReset = false)}>
+    <div class="ask">
+      <span class="ask-icon bad-icon" aria-hidden="true" in:enter={{ scale: 0.4, delay: 120, spring: BOUNCY }}><Icon name="trash" size={26} /></span>
+      <p>
+        Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ werden gelöscht{sync.configured
+          ? ', auch auf deinen verbundenen Geräten'
+          : ''}. Deine eigenen Decks bleiben.
+      </p>
+      <p class="strong">Das lässt sich nicht rückgängig machen.</p>
+    </div>
+    <div class="ask-row">
+      <button class="btn" onclick={() => (confirmReset = false)}>Abbrechen</button>
+      <button class="btn bad sure" onclick={reset}>Alles löschen</button>
+    </div>
+  </Popup>
+{/if}
+
+{#if askMomo}
+  <Popup title="Momos Hinweise zurücksetzen?" sheet onclose={() => (askMomo = false)}>
+    <div class="ask">
+      <span class="ask-momo" aria-hidden="true" in:enter={{ y: 14, scale: 0.6, delay: 100, spring: BOUNCY }}><Momo pose="erklaert" size={64} /></span>
+      <p>Momo erklärt dann alles noch einmal, sobald es wieder drankommt. Dein Lernstand bleibt, wie er ist.</p>
+    </div>
+    <div class="ask-row">
+      <button class="btn" onclick={() => (askMomo = false)}>Abbrechen</button>
+      <button class="btn primary" onclick={showMomoAgain}>Zurücksetzen</button>
+    </div>
+  </Popup>
+{/if}
 
 <style>
   /* Inhaltsverzeichnis (nur breit, siehe unten) */
@@ -559,8 +587,47 @@
   .danger {
     color: var(--bad);
   }
-  .danger.confirm {
+  /* Nachfrage-Fenster: Lernstand (deutlich, rot) und Momos Hinweise (ruhig) */
+  .ask {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .ask p {
+    margin: 0;
+    max-width: 34ch;
+  }
+  .ask .strong {
+    font-weight: 650;
+    color: var(--bad);
+  }
+  .ask-icon {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+  }
+  .bad-icon {
     background: var(--bad-soft);
+    color: var(--bad);
+  }
+  .ask-momo {
+    display: block;
+    line-height: 0;
+  }
+  .btn.bad.sure {
+    background: var(--bad);
+    border-color: var(--bad);
+    color: var(--bg);
+  }
+  .ask-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
   }
   .momo-row {
     gap: 12px;
