@@ -1034,6 +1034,16 @@ kbd.key {
     opacity: 1;
     transform: none;
   }
+  /* Zeiger drüber, Zeiger weg: Farben gleiten über statt umzuspringen (ohne Gewicht: eigene Übergänge gehen vor) */
+  :where(.btn, .list-item, .chip, .tile, .option, .icon-btn, .pill, .segmented button, .tabs button) {
+    transition:
+      background-color 0.2s ease-out,
+      border-color 0.2s ease-out,
+      color 0.2s ease-out,
+      box-shadow 0.25s ease-out,
+      filter 0.2s ease-out,
+      transform var(--dur-release) var(--spring-snappy);
+  }
 }
 
 /* „Bewegung reduzieren“: nichts bewegt sich, Farben und Deckkraft blenden kurz über. Fenster, Seiten und Menüs

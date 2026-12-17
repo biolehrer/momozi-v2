@@ -54,15 +54,23 @@
   .tip.below {
     transform: translate(-50%, 0);
   }
-  /* nur einblenden: .fade-in bewegt per transform und verschöbe das Fenster */
+  /* wächst aus der Silbe heraus (über `scale`, das die Lage per transform nicht stört) */
   @media (prefers-reduced-motion: no-preference) {
     .tip {
-      animation: tip-in 0.15s ease-out;
+      transform-origin: 50% 100%;
+      animation: tip-in var(--dur-snappy) var(--spring-snappy) both;
+    }
+    .tip.below {
+      transform-origin: 50% 0;
     }
   }
   @keyframes tip-in {
     from {
       opacity: 0;
+      scale: 0.6;
+    }
+    40% {
+      opacity: 1;
     }
   }
   .line {
