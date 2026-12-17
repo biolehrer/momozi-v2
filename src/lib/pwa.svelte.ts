@@ -4,14 +4,17 @@ import { registerSW } from 'virtual:pwa-register'
 export const pwa = $state({
   /** neue Version liegt bereit */
   needRefresh: false,
-  /** App ist vollständig offline nutzbar */
+  /** App ist vollständig offline nutzbar (erster Service Worker fertig installiert) */
   offlineReady: false,
+  /** ein Service Worker steuert die Seite (beim Öffnen oder später per controllerchange) */
+  controlled: typeof navigator !== 'undefined' && !!navigator.serviceWorker?.controller,
 })
 
 let update: ((reload?: boolean) => Promise<void>) | null = null
 
 export function initPwa() {
   if (!('serviceWorker' in navigator) || import.meta.env.DEV) return
+  navigator.serviceWorker.addEventListener('controllerchange', () => (pwa.controlled = !!navigator.serviceWorker.controller))
   update = registerSW({
     immediate: true,
     onNeedRefresh() {
@@ -43,6 +46,10 @@ export async function applyUpdate() {
   await update?.(true)
 }
 
+/**
+ * Offline nutzbar: Ein Service Worker steuert die Seite, oder der erste hat sich gerade fertig installiert. Liest den
+ * Zustand reaktiv, damit die Anzeige in den Optionen ohne Neuladen umspringt.
+ */
 export function serviceWorkerActive(): boolean {
-  return !!navigator.serviceWorker?.controller
+  return pwa.controlled || pwa.offlineReady
 }

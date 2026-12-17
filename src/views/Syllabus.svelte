@@ -10,6 +10,7 @@
   // Der Abschlusstest ist keine Lektion: Statt Wörtern und Grammatik stehen dort sein Aufbau (Hören und Lesen mit ihren
   // Teilen wie in der HSK-Prüfung) und der Ablauf (Zeit, Wertung), mit denselben Zahlen wie der Test selbst (lib/exam.ts).
   import { onMount } from 'svelte'
+  import Facts from '../components/Facts.svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
   import Header from '../components/Header.svelte'
   import Hanzi from '../components/Hanzi.svelte'
@@ -82,8 +83,6 @@
   })
 </script>
 
-<!-- Angaben wie „5 Lektionen · 41 neue Wörter“: Umbruch nur zwischen zwei Angaben, nie mitten in einer -->
-{#snippet facts(list: readonly string[])}{#each list as f, i (i)}{#if i}{' '}{/if}<span class="fact">{i ? '· ' : ''}{f}</span>{/each}{/snippet}
 
 <svelte:head><title>Lehrplan – Momozì 2</title></svelte:head>
 
@@ -110,14 +109,14 @@
       {/if}
     </div>
     <p class="muted small level-facts">
-      {@render facts([
+      <Facts list={[
         count(lv.units.length, 'Einheit', 'Einheiten'),
         count(lv.lessons, 'Lektion', 'Lektionen'),
         count(lv.words, 'neues Wort', 'neue Wörter'),
         count(lv.grammar, 'Grammatikpunkt', 'Grammatikpunkte'),
         ...(lv.culture ? [count(lv.culture, 'Kultur-Einschub', 'Kultur-Einschübe')] : []),
         ...(lv.contrast ? [count(lv.contrast, 'Gegenüberstellung', 'Gegenüberstellungen')] : []),
-      ])}
+      ]} />
     </p>
     <div class="units">
       {#each lv.units as u (u.id)}
@@ -129,7 +128,7 @@
             <span class="grow">
               <span class="kicker">Einheit {u.number}</span>
               <span class="unit-title">{u.title}</span>
-              <span class="muted small block">{@render facts(u.facts)}</span>
+              <span class="muted small block"><Facts list={u.facts} /></span>
             </span>
             <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
           </summary>
@@ -148,11 +147,7 @@
                   <span class="grow">
                     <span class="title">{#if l.kind === 'neu'}<span class="sr-only">Lektion {l.number}: </span>{/if}{l.title}</span>
                     <span class="muted small block"
-                      >{@render facts(
-                        l.kind === 'test'
-                          ? ['Prüfung', ...examFacts(lv.level)]
-                          : entry.facts,
-                      )}</span
+                      ><Facts list={l.kind === 'test' ? ['Prüfung', ...examFacts(lv.level)] : entry.facts} /></span
                     >
                   </span>
                   <span class="chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
@@ -335,9 +330,6 @@
     padding: 0 16px 14px 70px;
     font-size: 0.9375rem;
     line-height: 1.45;
-  }
-  .fact {
-    white-space: nowrap;
   }
   .grow {
     flex: 1;

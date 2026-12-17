@@ -9,10 +9,8 @@
 // den Index beim Start und nach längerer Pause neu und räumt je neuem Stand, was der Index nicht mehr nennt
 // (audio-cache.ts).
 //
-// VORLÄUFIG, bis die neue Audiodatenbank steht: Wörter ohne eigene Aufnahme nimmt die App aus Momozì
-// (PROVISIONAL_BASE: data/audio.json und audio/<Datei>, gemischte Quellen), Sätze ohne eigene Aufnahme setzt sie aus
-// den Wort-Aufnahmen zusammen. Beides ist in der Oberfläche als vorläufig gekennzeichnet und fällt weg, sobald die
-// Datenbank die Wörter und Sätze enthält.
+// Sätze ohne eigene Aufnahme setzt die App aus den Wort-Aufnahmen zusammen. Die Datenbank enthält alle Wörter der
+// HSK-Listen; die frühere vorläufige Aussprache aus Momozì (gemischte Quellen) ist darum weggefallen.
 //
 // Stimme: Bietet die Datenbank eine Variante an (`variants`, bisher die Männerstimme „m“), spielt die App Wörter und,
 // sobald die Variante sie abdeckt, Lernsätze und die Silbentabelle in der gewählten Stimme (Einstellung `voice`,
@@ -47,8 +45,6 @@ import { CACHE } from '../offline.svelte'
 import { countListen } from './listen-limit.svelte'
 
 export const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi-audio/'
-/** leer setzen (VITE_PROVISIONAL_AUDIO_BASE=), um die vorläufige Aussprache abzuschalten */
-export const PROVISIONAL_BASE: string = import.meta.env.VITE_PROVISIONAL_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi/'
 
 export interface AudioEntry {
   /** Dateiname relativ zu AUDIO_BASE */
@@ -106,12 +102,6 @@ export interface SyllableAudio extends AudioEntry {
   q?: 'ton' | 'silbe' | 'nur_tonmass'
 }
 
-/** Format von Momozì (data/audio.json) – nur für die vorläufige Aussprache */
-export interface ProvisionalIndex {
-  sources: Record<string, { name: string; license?: string; licenseUrl?: string; url?: string }>
-  words: Record<string, { f: string; s: string; a?: string; l?: string }>
-}
-
 export const audio = $state({
   /** Indizes geladen (oder endgültig nicht erreichbar) */
   ready: false,
@@ -135,7 +125,6 @@ export const audio = $state({
 
 // große, unveränderliche Daten bewusst außerhalb von $state (keine tiefen Proxys)
 let index: AudioIndex | null = null
-let provisional: ProvisionalIndex | null = null
 /** gewählte Stimme (Einstellung `voice`) und der dazu geladene Index der Variante mit dem `scope`, der zu ihm gehört */
 let wordVoice: WordVoice = 'f'
 let variant: { file: string; version: string; scope?: string; idx: VariantIndex } | null = null
@@ -161,10 +150,6 @@ export function offersVoice(voice: WordVoice): boolean {
   void audio.stamp
   if (!index) return false
   return voice === 'f' || !!wordVariant(index.variants, voice)
-}
-export function provisionalIndex(): ProvisionalIndex | null {
-  void audio.stamp
-  return provisional
 }
 
 let ctx: AudioContext | null = null
@@ -310,11 +295,7 @@ let loadedAt = 0
 const REFRESH_AFTER = 10 * 60 * 1000
 
 export async function loadAudioIndex() {
-  const [, prov] = await Promise.all([
-    refreshIndex(),
-    PROVISIONAL_BASE ? fetchJson<ProvisionalIndex>(`${PROVISIONAL_BASE}data/audio.json`) : Promise.resolve(null),
-  ])
-  if (prov) provisional = prov
+  await refreshIndex()
   audio.ready = true
   audio.stamp++
   retryMissingIndex()
@@ -436,7 +417,7 @@ async function pruneAudioCache(idx: AudioIndex) {
     const current = new Set(files.map((e) => new URL(e.f, base).href))
     const cache = await caches.open(CACHE.audio)
     const cached = (await cache.keys()).map((r) => r.url)
-    await Promise.all(staleAudioUrls(cached, base, current).map((u) => cache.delete(u)))
+    await Promise.all(staleAudioUrls(cached, current).map((u) => cache.delete(u)))
     localStorage.setItem(PRUNED_KEY, stamp)
   } catch {
     /* Aufräumen ist nur Ordnung: beim nächsten Start noch einmal */
@@ -449,34 +430,24 @@ function wordEntry(key: string, main = false): AudioEntry | undefined {
 }
 
 /**
- * Adresse der Aufnahme eines Wortes in der gewählten Stimme: eigene Datenbank zuerst, sonst vorläufig aus Momozì.
- * `main`: in der Hauptstimme, etwa für Sätze, die die App aus Wörtern zusammensetzt.
+ * Adresse der Aufnahme eines Wortes in der gewählten Stimme. `main`: in der Hauptstimme, etwa für Sätze, die die App
+ * aus Wörtern zusammensetzt.
  */
 export function wordAudioUrl(key: string, main = false): string | undefined {
   void audio.stamp
   const e = wordEntry(key, main)
-  if (e) return `${AUDIO_BASE}${e.f}`
-  const p = provisional?.words[key]
-  if (p) return `${PROVISIONAL_BASE}audio/${p.f}`
-  return undefined
+  return e ? `${AUDIO_BASE}${e.f}` : undefined
 }
 
 export const hasWordAudio = (key: string) => !!wordAudioUrl(key)
 
 /**
  * Datei eines Wortes in der Audiodatenbank (relativ zu AUDIO_BASE), wie wordAudioUrl in der gewählten Stimme oder mit
- * `main` in der Hauptstimme; ohne die vorläufige Aussprache. Für Übungen, die nur geprüfte Aufnahmen spielen
- * (Tonpaare, lib/tones/tone-pairs.ts).
+ * `main` in der Hauptstimme. Für Übungen, die nur die Datei brauchen (Tonpaare, lib/tones/tone-pairs.ts).
  */
 export function wordAudioFile(key: string, main = false): string | undefined {
   void audio.stamp
   return wordEntry(key, main)?.f
-}
-
-/** Stammt die Aufnahme aus der vorläufigen Quelle? */
-export function isProvisionalWord(key: string): boolean {
-  void audio.stamp
-  return !index?.words[key] && !!provisional?.words[key]
 }
 
 /** Einsilber je Silbe mit Ton, je Stand des Index einmal gebaut (Ersatz für fehlende Einträge in `syllables`) */
@@ -854,7 +825,7 @@ export function playVoiceSample() {
 }
 
 /**
- * Satz abspielen: eigene Aufnahme, wenn sie zum Satz passt – sonst vorläufig aus den Wort-Aufnahmen zusammengesetzt
+ * Satz abspielen: eigene Aufnahme, wenn sie zum Satz passt – sonst aus den Wort-Aufnahmen zusammengesetzt
  * (lückenlos auf der Uhr des AudioContext geplant, mit kurzer, gleichmäßiger Pause), ganz in einer Stimme, damit ein
  * Satz nicht zwei Stimmen mischt (composeMain). `audio.activeWord` zeigt das Wort, das gerade zu hören ist.
  * `rate`: Tempo des Podcasts (lib/audio/time-stretch.ts), nur für eigene Aufnahmen; Zusammengesetztes spielt normal.

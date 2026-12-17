@@ -830,7 +830,7 @@ Die Aussprache liegt im eigenen Repository [momozi-audio](https://github.com/bio
 - MP3 mono. Die App gleicht die Lautheit nach dem Gehör an (LUFS nach ITU-R BS.1770, Ziel -20 LUFS), sonst wirkt die Männerstimme leiser.
 - Dateinamen tragen eine Prüfsumme des Inhalts (`name.<8 Zeichen SHA-1>.mp3`), damit neu Gesprochenes einen neuen Namen bekommt: Die App speichert jede Datei dauerhaft unter ihrem Namen und fragt nicht nach, ob sie sich geändert hat. `version` ändert sich bei jeder Veröffentlichung. Einmal je `version` entfernt die App gespeicherte Dateien, die der Index nicht mehr nennt (`src/lib/audio/audio-cache.ts`).
 
-Vorläufige Aussprache: Wörter ohne eigene Aufnahme nimmt die App aus Momozì (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab), Sätze ohne eigene oder mit veralteter Aufnahme setzt sie aus Wort-Aufnahmen zusammen. Beides ist in der App als vorläufig gekennzeichnet. Gespräche und Podcasts setzen nie zusammen, damit die Stimmen zu den Sprechern passen.
+Sätze ohne eigene oder mit veralteter Aufnahme setzt die App aus Wort-Aufnahmen zusammen. Gespräche und Podcasts setzen nie zusammen, damit die Stimmen zu den Sprechern passen. Eine Aussprache außerhalb der Datenbank gibt es nicht (die frühere vorläufige aus Momozì ist weggefallen, seit die Datenbank alle Wörter der HSK-Listen enthält).
 
 ## Zeichen schreiben
 

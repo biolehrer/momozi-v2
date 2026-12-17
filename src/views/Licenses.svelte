@@ -1,12 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
-  import { audio, audioIndex, PROVISIONAL_BASE, provisionalIndex, variantIndex, type Voice } from '../lib/audio/audio.svelte'
+  import { audio, audioIndex, variantIndex, type Voice } from '../lib/audio/audio.svelte'
 
   let sources = $state<{ momoziCommit?: string; handedictDate?: string; imported?: string } | null>(null)
 
   const index = $derived(audio.ready ? audioIndex() : null)
-  const prov = $derived(audio.ready ? provisionalIndex() : null)
   /** weitere Stimmen: Rollen in Gesprächen, Ausweichstimmen einzelner Wörter und die gewählte Männerstimme */
   const otherVoices = $derived.by(() => {
     if (!index) return []
@@ -15,12 +14,6 @@
     const out = new Map<string, Voice>()
     for (const x of all) if (x?.name && x.name !== index.voice.name && !out.has(x.name)) out.set(x.name, x)
     return [...out.values()].sort((a, b) => a.name.localeCompare(b.name))
-  })
-  /** Sprecherinnen und Sprecher von Lingua Libre in der vorläufigen Aussprache */
-  const llSpeakers = $derived.by(() => {
-    const out = new Map<string, number>()
-    for (const e of Object.values(prov?.words ?? {})) if (e.s === 'll' && e.a) out.set(`${e.a} (${e.l ?? '?'})`, (out.get(`${e.a} (${e.l ?? '?'})`) ?? 0) + 1)
-    return [...out].sort((a, b) => b[1] - a[1])
   })
 
   onMount(async () => {
@@ -76,29 +69,6 @@
             .join(', ')}.
         </p>
       {/if}
-    </div>
-  {/if}
-  {#if prov}
-    <div class="card">
-      <h2>Vorläufige Aussprache</h2>
-      <p>
-        Bis die neue Audiodatenbank fertig ist, nutzt der Prototyp die Wort-Aufnahmen von
-        <a href={PROVISIONAL_BASE} target="_blank" rel="noopener">Momozì</a> und setzt Sätze daraus zusammen. Quellen:
-      </p>
-      <ul>
-        {#each Object.values(prov.sources) as src (src.name)}
-          <li>
-            {#if src.url}<a href={src.url} target="_blank" rel="noopener">{src.name}</a>{:else}{src.name}{/if}{#if src.license}, Lizenz
-              {#if src.licenseUrl}<a href={src.licenseUrl} target="_blank" rel="noopener">{src.license}</a>{:else}{src.license}{/if}{/if}
-          </li>
-        {/each}
-      </ul>
-      {#if llSpeakers.length}
-        <p class="muted small">Lingua Libre: {llSpeakers.map(([name, n]) => `${name}, ${n} ${n === 1 ? 'Wort' : 'Wörter'}`).join(' · ')}</p>
-      {/if}
-      <p class="muted small">
-        Die Zuordnung jeder Datei steht in <a href="{PROVISIONAL_BASE}audio/CREDITS.txt" target="_blank" rel="noopener">Momozìs CREDITS.txt</a>.
-      </p>
     </div>
   {/if}
   <div class="card">

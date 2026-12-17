@@ -109,8 +109,9 @@ export function secureWordCount(items: Iterable<MemoryItem>): number {
   return n
 }
 
-/** Kurzer Stand von „Automatisch“ für die Optionen */
-export function autoStatus(lessonsDone: number, secureWords: number): string {
+/** Kurzer Stand von „Automatisch“ für die Optionen; `strict`: man lernt gerade ab HSK 3 (strengere Regel) */
+export function autoStatus(lessonsDone: number, secureWords: number, strict = false): string {
+  if (strict) return 'Ab HSK 3 strenger: Pinyin steht nur noch über neuen Wörtern, bis du sie einmal richtig wiederholt hast.'
   if (lessonsDone < AUTO_AFTER_LESSONS) {
     const left = AUTO_AFTER_LESSONS - lessonsDone
     return `Noch steht überall Pinyin. Nach ${left === 1 ? 'einer weiteren Lektion' : `${left} weiteren Lektionen`} fällt es bei sicheren Wörtern weg.`

@@ -71,7 +71,7 @@
     const boot = document.getElementById('boot')
     if (!boot) return
     boot.classList.add('gone')
-    setTimeout(() => boot.remove(), 300)
+    setTimeout(() => boot.remove(), 360)
   })
 
   // „Zeichen üben“ im Hintergrund vorladen, sobald die App ruht (nicht während eines Übergangs), damit der Bereich

@@ -138,6 +138,9 @@ describe('secureWordCount und autoStatus', () => {
     expect(autoStatus(AUTO_AFTER_LESSONS, 0)).toContain('kein Wort sicher')
     expect(autoStatus(AUTO_AFTER_LESSONS, 1)).toBe('Gerade steht 1 Wort ohne Pinyin.')
     expect(autoStatus(AUTO_AFTER_LESSONS + 4, 12)).toBe('Gerade stehen 12 Wörter ohne Pinyin.')
+    // nach einem Sprung zu HSK 3 gilt gleich die strengere Regel, auch ohne geschaffte Lektion
+    expect(autoStatus(0, 0, true)).toContain('Ab HSK 3')
+    expect(autoStatus(0, 0, true)).not.toContain('überall')
   })
 
   it('knapp fürs Zahnrad-Fenster', () => {

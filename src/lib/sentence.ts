@@ -83,12 +83,15 @@ const AFTER_NUMERAL = new Set([...'个号本块口岁件张只条位杯次点分
 const hanziOf = (p: SentencePart) => (p.kind === 'word' ? p.key.split('|')[0] : '')
 /** 小 und 老 vor einem Familiennamen (小刘, 老李): Die Anrede bleibt beim Namen */
 const TITLE = new Set(['小', '老'])
+/** Eigenname: Das Wörterbuch schreibt sein Pinyin groß (Liu2, Hao4 ran2) */
+const isName = (p: SentencePart) => p.kind === 'word' && /^\p{Lu}/u.test(p.word?.n ?? '')
 
 /**
  * Teile eines Satzes zu Gruppen, die beim Umbrechen zusammenbleiben (wie im Chinesischen üblich): Satzzeichen beginnen
  * keine Zeile, sie hängen am Wort davor; öffnende Anführungszeichen und Klammern enden keine, sie hängen am Wort danach.
  * Eine Zahl bleibt bei ihrem Wort (三楼, 五号楼, 三个人), 小 und 老 bei einem Wort aus einem Zeichen danach (小刘, 老李:
- * die Anrede mit dem Namen), und ein einzelnes Zeichen am Satzende steht nie allein in der letzten Zeile (做饭。 statt
+ * die Anrede mit dem Namen), Familien- und Vorname bleiben beisammen (刘浩然: zwei Namenswörter, im Wörterbuch groß
+ * geschrieben, folgen aufeinander), und ein einzelnes Zeichen am Satzende steht nie allein in der letzten Zeile (做饭。 statt
  * 饭。 allein): Es bleibt beim Wort davor. Sonst darf jede Wortgrenze umbrechen, wie im chinesischen Satz zwischen
  * beliebigen Zeichen.
  */
@@ -99,6 +102,8 @@ export function wrapGroups(parts: readonly SentencePart[]): SentencePart[][] {
   let glue = false
   /** das letzte Wort war 小 oder 老: ein Wort aus einem Zeichen kommt in dieselbe Gruppe */
   let title = false
+  /** das letzte Wort war ein Name: ein Name danach kommt in dieselbe Gruppe */
+  let name = false
   for (const p of parts) {
     if (p.kind === 'punct' && OPENING_PUNCT.has(p.text)) {
       open.push(p)
@@ -106,7 +111,7 @@ export function wrapGroups(parts: readonly SentencePart[]): SentencePart[][] {
     } else if (p.kind === 'punct' && groups.length && !open.length) {
       groups[groups.length - 1].push(p)
       glue = false
-    } else if ((glue || (title && [...hanziOf(p)].length === 1)) && p.kind === 'word' && !open.length) {
+    } else if ((glue || (title && [...hanziOf(p)].length === 1) || (name && isName(p))) && p.kind === 'word' && !open.length) {
       groups[groups.length - 1].push(p)
       glue = glue && AFTER_NUMERAL.has(hanziOf(p))
     } else {
@@ -115,6 +120,7 @@ export function wrapGroups(parts: readonly SentencePart[]): SentencePart[][] {
       glue = p.kind === 'word' && NUMERAL.test(hanziOf(p))
     }
     title = p.kind === 'word' && TITLE.has(hanziOf(p))
+    name = isName(p)
   }
   if (open.length) groups.push(open)
   // ein Zeichen allein am Ende (mit Satzzeichen) bleibt beim Wort davor

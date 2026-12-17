@@ -18,6 +18,8 @@ import {
   type StrictContext,
 } from './pinyin-mode'
 import { doneLessons, progress } from '../progress.svelte'
+import { currentLevel } from '../progress'
+import { unitStart } from '../path/placement'
 import { app, saveSettings } from '../state.svelte'
 
 /** geschaffte neue Lektionen im Pfad (alle Teile) */
@@ -100,10 +102,15 @@ export function currentPinyin(missed?: ReadonlySet<string>, level?: number): Pin
   })
 }
 
-/** Stand von „Automatisch“ als kurzer Satz (Optionen) */
+/**
+ * Stand von „Automatisch“ als kurzer Satz (Optionen). Lernt man gerade ab HSK 3 (nächste Lektion im Pfad, auch gleich
+ * nach einem Sprung dorthin), gilt die strengere Regel wie in den Lektionen.
+ */
 export function currentAutoStatus(): string {
   const done = newLessonsDone()
-  return autoStatus(done, done < AUTO_AFTER_LESSONS ? 0 : secureWordCount(progress.items.values()))
+  const path = course.data?.path ?? []
+  const level = currentLevel(path, doneLessons(), Math.max(0, unitStart(path, progress.jump)))
+  return autoStatus(done, done < AUTO_AFTER_LESSONS ? 0 : secureWordCount(progress.items.values()), isStrict(level))
 }
 
 /** Stand von „Automatisch“ in wenigen Worten (Zahnrad-Fenster); `level`: HSK-Stufe des Inhalts */

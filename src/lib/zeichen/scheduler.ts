@@ -20,6 +20,11 @@
 // Wort nach dem ersten „Gut“ als sehr leicht einstuft. Zwischen Schwer (halber Abstand) und Gut klaffte so eine Lücke
 // von 6 Tagen gegen 1,5 Monate. Auch hier rechnet FSRS Stabilität und Schwierigkeit wie gewohnt, die Karte kommt nur
 // früher, wenn FSRS weiter springen würde.
+//
+// Gemessen wird dabei am Abstand seit der letzten Bewertung. Kommt eine Karte vor ihrem Termin dran (der Zeichen-Knoten
+// im Lernpfad fragt Wörter ab, egal wann sie fällig sind), wäre dieser Abstand kurz, und ein richtiges „Gut“ würde den
+// Plan verkürzen: aus 20 geplanten Tagen würden nach zwei Tagen fünf. Darum planen „Gut“ und „Leicht“ nie kürzer als der
+// bisher geplante Abstand, wie Anki bei vorzeitigen Wiederholungen.
 import { createEmptyCard, default_w, fsrs, type Card, type Grade } from 'ts-fsrs'
 
 /** 1 Nochmal (nicht gewusst), 2 Schwer (gewusst, mit Mühe), 3 Gut, 4 Leicht (sofort und mühelos) */
@@ -50,17 +55,24 @@ const DAY = 24 * 60 * 60 * 1000
 
 /**
  * Karte nach einer Bewertung (neue Karte, wenn es noch keine gibt); „Schwer“ nach dem halben Abstand, „Gut“ und „Leicht“
- * höchstens GROWTH-mal so weit (siehe oben). Beim ersten Mal und am selben Tag wie die letzte Bewertung plant FSRS allein.
+ * höchstens GROWTH-mal so weit, aber nie kürzer als bisher geplant (siehe oben). Beim ersten Mal und am selben Tag wie die
+ * letzte Bewertung plant FSRS allein.
  */
 export function nextCard(card: Card | undefined, now: Date, grade: Grade4): Card {
   const prev = card ?? createEmptyCard(now)
   const next = scheduler.next(prev, now, grade as Grade).card
   if (grade === 1) return next
   const elapsed = prev.last_review ? calendarDays(new Date(prev.last_review).getTime(), now.getTime()) : 0
-  if (grade !== 2 && elapsed < 1) return next
-  const days = grade === 2 ? Math.max(1, Math.round(elapsed / 2)) : Math.round(GROWTH[grade] * elapsed)
-  const due = new Date(now.getTime() + days * DAY)
-  return due.getTime() < new Date(next.due).getTime() ? { ...next, due, scheduled_days: days } : next
+  let out = next
+  if (grade === 2 || elapsed >= 1) {
+    const days = grade === 2 ? Math.max(1, Math.round(elapsed / 2)) : Math.round(GROWTH[grade] * elapsed)
+    const due = new Date(now.getTime() + days * DAY)
+    if (due.getTime() < new Date(next.due).getTime()) out = { ...next, due, scheduled_days: days }
+  }
+  // vorzeitig richtig: nie kürzer als der bisher geplante Abstand
+  const floor = grade === 2 ? 0 : prev.scheduled_days
+  if (floor > out.scheduled_days) out = { ...out, due: new Date(now.getTime() + floor * DAY), scheduled_days: floor }
+  return out
 }
 /** FSRS-6-Vergessenskurve: R(t) = (1 + f·t/S)^(−d), so geformt, dass R(S) = 90 % */
 const DECAY = -default_w[20]

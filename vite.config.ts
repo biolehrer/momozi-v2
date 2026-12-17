@@ -95,19 +95,17 @@ export default defineConfig({
         // bei Bedarf gespeichert (Namen auch in src/lib/offline.svelte.ts)
         runtimeCaching: [
           {
-            // Audio liegt nicht im Code-Repo, sondern in der Audiodatenbank (src/lib/audio/audio.svelte.ts) – vorläufig auch
-            // in Momozì. Dateinamen ändern sich mit dem Inhalt, darum einmal laden und behalten.
+            // Audio liegt nicht im Code-Repo, sondern in der Audiodatenbank (src/lib/audio/audio.svelte.ts). Dateinamen
+            // ändern sich mit dem Inhalt, darum einmal laden und behalten.
             urlPattern: ({ url }) => /\.(mp3|m4a)$/.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'm2-audio', expiration: { maxEntries: 40000 }, cacheableResponse: { statuses: [0, 200] } },
           },
           {
-            // Indizes der Audiodatenbank (index.json, dazu je Stimmvariante etwa index-m.json für die Männerstimme) und
-            // der vorläufigen Aussprache (Momozì: data/audio.json): zuerst aus dem Netz, damit neu gesprochene Sätze schon
-            // beim nächsten Start gelten; offline oder bei langsamer Verbindung aus dem Speicher
-            urlPattern: ({ url }) =>
-              (url.pathname.includes('audio') && /\/index(-[a-z0-9_]+)?\.json$/.test(url.pathname)) ||
-              url.pathname.endsWith('/data/audio.json'),
+            // Indizes der Audiodatenbank (index.json, dazu je Stimmvariante etwa index-m.json für die Männerstimme):
+            // zuerst aus dem Netz, damit neu gesprochene Sätze schon beim nächsten Start gelten; offline oder bei
+            // langsamer Verbindung aus dem Speicher
+            urlPattern: ({ url }) => url.pathname.includes('audio') && /\/index(-[a-z0-9_]+)?\.json$/.test(url.pathname),
             handler: 'NetworkFirst',
             options: { cacheName: 'm2-audio-index', networkTimeoutSeconds: 4 },
           },

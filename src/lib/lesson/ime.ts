@@ -327,6 +327,22 @@ export function takeAllFirst(
   return s
 }
 
+/**
+ * Leertaste im Abschlusstest: nimmt wie takeAllFirst ein Stück nach dem anderen, aber nur, solange die Leiste genau
+ * einen Eintrag hat. Die Leiste ist gemischt (der erste Eintrag ist Zufall); in einer Übung zeigt die Rückmeldung gleich,
+ * wenn die Leertaste das Falsche nahm, im Test bliebe ein falsches Zeichen unbemerkt stehen. Bleibt Pinyin übrig, muss
+ * man in der Leiste wählen.
+ */
+export function takeAllSure(
+  state: { committed: string; buf: string },
+  bar: (s: { committed: string; buf: string }) => readonly Candidate[],
+): { committed: string; buf: string } {
+  return takeAllFirst(state, (s) => {
+    const c = bar(s)
+    return c.length === 1 ? c : []
+  })
+}
+
 /** Tastaturbelegung beim Zeichen tippen (Optionen): QWERTZ wie am deutschen Rechner, QWERTY wie auf chinesischen Handys */
 export type KeyboardLayout = 'qwertz' | 'qwerty'
 

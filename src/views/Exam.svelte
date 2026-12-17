@@ -28,6 +28,7 @@
   import type { HeardLine, ExamFile, TextLine } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
+  import { still } from '../lib/motion'
   import { displayPinyin } from '../lib/pinyin/pinyin'
   import { wordSyllables } from '../lib/pinyin/tone-shift'
   import WritingPad from '../components/zeichen/WritingPad.svelte'
@@ -603,6 +604,8 @@
   }
   /** Blöcke mit Uhr, je eine Gruppe in der Leiste unten (meist fünf Aufgaben) */
   const timedSlots = [...new Set(tasks.slice(timed.start).map((t) => t.slot))]
+  /** am Handy alle Blöcke der Aufgabenleiste zeigen statt nur den aktuellen */
+  let allChips = $state(false)
   const hearCount = hoeren.end - hoeren.start
   const timedCount = timed.end - timed.start
   /** Aufgaben eines Abschnitts */
@@ -1131,7 +1134,13 @@
               </span>
               {#if hear?.stage === 'answer'}
                 {#key hear.ends}
-                  <span class="answer-bar" aria-hidden="true"><span style:animation-duration="{EXAM_ANSWER_TIME}ms"></span></span>
+                  <!-- bei „Bewegung reduzieren“ (keine CSS-Animation) schrumpft der Balken in Sekundenschritten mit der Anzeige daneben -->
+                  <span class="answer-bar" aria-hidden="true"
+                    ><span
+                      style:animation-duration="{EXAM_ANSWER_TIME}ms"
+                      style:transform={still() ? `scaleX(${Math.max(0, Math.min(1, (hear.ends - now) / EXAM_ANSWER_TIME))})` : undefined}
+                    ></span></span
+                  >
                 {/key}
                 <span class="muted small">noch {Math.max(0, Math.ceil((hear.ends - now) / 1000))} s</span>
               {/if}
@@ -1262,9 +1271,10 @@
     <div class="dock bottom">
       {#if !inHoeren(at)}
         <!-- nach dem Hören: alle Aufgaben mit Uhr, in Gruppen zu fünf (je Block); man springt frei -->
-        <nav class="task-bar" aria-label="Aufgaben mit Uhr">
+        <!-- am Handy nur der Block der aktuellen Aufgabe, damit die Leiste die Antworten nicht verdeckt; „Alle“ klappt auf -->
+        <nav class="task-bar" class:open={allChips} aria-label="Aufgaben mit Uhr">
           {#each timedSlots as slot (slot)}
-            <span class="chip-group">
+            <span class="chip-group" class:here={tasks[at]?.slot === slot}>
               {#each tasks as t, i (i)}
                 {#if t.slot === slot}
                   <button
@@ -1280,6 +1290,9 @@
               {/each}
             </span>
           {/each}
+          <button class="chips-toggle" aria-expanded={allChips} onclick={() => (allChips = !allChips)}
+            >{allChips ? 'Weniger' : 'Alle'}<span class="caret" class:up={allChips} aria-hidden="true"><Icon name="chevron" size={14} /></span></button
+          >
         </nav>
       {/if}
       <div class="dock-inner">
@@ -1850,6 +1863,45 @@
     .task-bar {
       max-width: 720px;
       grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  .chips-toggle {
+    display: none;
+    align-items: center;
+    gap: 2px;
+    height: 28px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .caret {
+    display: inline-flex;
+    rotate: 90deg;
+    transition: rotate var(--dur-snappy, 0.3s) var(--spring-snappy, ease);
+  }
+  .caret.up {
+    rotate: -90deg;
+  }
+  @media (max-width: 759px) {
+    .chips-toggle {
+      display: inline-flex;
+      grid-column: 1 / -1;
+      justify-self: center;
+    }
+    .task-bar:not(.open) {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    .task-bar:not(.open) .chip-group:not(.here) {
+      display: none;
+    }
+    .task-bar:not(.open) .chips-toggle {
+      grid-column: auto;
     }
   }
   .chip-group {
