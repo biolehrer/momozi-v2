@@ -103,7 +103,7 @@
   /** Aufbau des Tests dieser Stufe; ohne einen gibt es den Test nicht */
   const layout: ExamLayout = examLayout(level) ?? { level, parts: [], minutes: 0 }
   const exists = !!lesson && examReady(file, examLayout(level))
-  const tint = lesson ? `tint ${unitHue(lesson.unitNumber)}` : undefined
+  const tint = lesson ? `tint ${unitHue(lesson.unitNumber, lesson.level)}` : undefined
   const tasks = examTasks(layout)
   const hoeren = sectionRange(layout, 'hoeren')
   /** Aufgaben mit Uhr: Lesen und (ab HSK 2) Schreiben */

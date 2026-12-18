@@ -46,7 +46,7 @@
 {/snippet}
 
 {#if point}
-  <div class="tint {unitHue(src?.lesson.unitNumber ?? 1)}" style:display="contents">
+  <div class="tint {unitHue(src?.lesson.unitNumber ?? 1, src?.lesson.level ?? 1)}" style:display="contents">
     <!-- Gegenüberstellung: quer breiter, damit jeder Satz der Seiten in einer Zeile steht -->
     <Popup title={kind.label} {onclose} footer={reading ? undefined : practice_footer} wide={!!point.contrast}>
       <GrammarText {id} {example} {pinyin} kicker={false} {from} />

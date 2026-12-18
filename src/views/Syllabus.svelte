@@ -120,7 +120,7 @@
     </p>
     <div class="units">
       {#each lv.units as u (u.id)}
-        <details class="unit {unitHue(u.number)}" id="syl-{u.id}" bind:open={unitOpen[u.id]}>
+        <details class="unit {unitHue(u.number, lv.level)}" id="syl-{u.id}" bind:open={unitOpen[u.id]}>
           <summary class="unit-head">
             <span class="unit-icon" aria-hidden="true"
               >{#if isIconName(u.icon)}<Icon name={u.icon} size={22} />{:else}{u.number}{/if}</span

@@ -67,7 +67,7 @@
   <ul class="units rise" style="--d: 0.3s" aria-label="Ergebnis je Einheit">
     {#each result.units as u (u.id)}
       {@const ok = enough(u.correct, u.total)}
-      <li class="tint {unitHue(u.number)}" class:weak={!ok}>
+      <li class="tint {unitHue(u.number, u.level)}" class:weak={!ok}>
         <span class="no" aria-hidden="true">{u.number}</span>
         <span class="name">
           <span class="title">{name(u)} · {u.title}</span>

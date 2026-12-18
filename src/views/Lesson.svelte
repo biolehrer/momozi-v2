@@ -106,7 +106,9 @@
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
   /** Training einer ganzen Einheit: ihre neuen Lektionen */
   const unitLessons = isReview || isPlacement || isGrammar || isMastery || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
-  const unitTraining = unitLessons.length ? { number: unitLessons[0].unitNumber, title: unitLessons[0].unitTitle } : undefined
+  const unitTraining = unitLessons.length
+    ? { number: unitLessons[0].unitNumber, level: unitLessons[0].level, title: unitLessons[0].unitTitle }
+    : undefined
   /** Lektion oder Training gibt es nicht (mehr), etwa nach einem alten Link */
   const missing = !lesson && !training && !unitTraining && !isReview && !isPlacement && !isGrammar && !isMastery
   /** Lektionen, die das Training übt */
@@ -117,7 +119,9 @@
   const skipped = goal ? placementUnits(goal.id) : []
   /** Meisterprüfung: die Einheit, deren Rolle gemeistert werden soll, und ihre Lektionen */
   const masteryStep = isMastery ? data.steps.find((s) => s.unitId === route.query.get('einheit')) : undefined
-  const masteryUnit = masteryStep ? { id: masteryStep.unitId, number: masteryStep.unitNumber, title: masteryStep.unitTitle } : undefined
+  const masteryUnit = masteryStep
+    ? { id: masteryStep.unitId, number: masteryStep.unitNumber, level: masteryStep.level, title: masteryStep.unitTitle }
+    : undefined
   /** Meisterprüfung: Regeln gelesen, es geht los */
   let masteryStarted = $state(false)
   /** Meisterprüfung zu Ende: bestanden oder nicht, Fehler, beantwortete Aufgaben, XP */
@@ -130,8 +134,12 @@
   const ruleSrc = rule ? ruleSources(data.path).get(ruleId) : undefined
   const ruleRound = Math.max(1, Number(route.query.get('runde')) || 1)
   /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
-  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number ?? ruleSrc?.lesson.unitNumber ?? masteryUnit?.number
-  const tint = unit ? `tint ${unitHue(unit)}` : undefined
+  const unit: { number: number; level: number } | undefined = lesson
+    ? { number: lesson.unitNumber, level: lesson.level }
+    : training
+      ? { number: training.unitNumber, level: training.level }
+      : (goal ?? unitTraining ?? (ruleSrc ? { number: ruleSrc.lesson.unitNumber, level: ruleSrc.lesson.level } : masteryUnit))
+  const tint = unit ? `tint ${unitHue(unit.number, unit.level)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
   const asked = Number(route.query.get('teil') ?? '') - 1

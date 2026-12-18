@@ -79,7 +79,7 @@
   const nodeWords = (node?.write ?? []).flatMap((k) => data?.words.get(k) ?? [])
   /** Lektionen, aus denen die Wörter des Knotens stammen: „Lektion 1 bis 3“ */
   const nodeRange = node && data ? lessonRange(data.path.filter((l) => node.covers?.includes(l.id))) : ''
-  const tint = node ? `tint ${unitHue(node.unitNumber)}` : ''
+  const tint = node ? `tint ${unitHue(node.unitNumber, node.level)}` : ''
 
   let session = $state<Session | null>(null)
   let busy = false

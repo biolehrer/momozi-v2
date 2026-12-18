@@ -1214,7 +1214,7 @@
     {@const nextLocked = !!nextUnit && canJump(nextUnit.id)}
     {@const prevLocked = !!prevUnit && canJump(prevUnit.id)}
     <!-- Kopf der Rolle: Pfeile zur vorigen und nächsten Rolle, dazwischen der Tipp auf „Alle Rollen“ -->
-    <div class="rhead tint {unitHue(view.number)}">
+    <div class="rhead tint {unitHue(view.number, view.level)}">
       <button
         class="roll-nav"
         class:locked={prevLocked}
@@ -1254,7 +1254,7 @@
     </div>
 
     <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
-    <div class="wrap tint {unitHue(view.number)}" class:mastered={isMastered && !(painting && view.id === paintUnit)}>
+    <div class="wrap tint {unitHue(view.number, view.level)}" class:mastered={isMastered && !(painting && view.id === paintUnit)}>
       {#if pull.dir && pull.share > 0}
         <span class="pull-hint" class:prev={pull.dir === -1} class:ready={pull.share >= 1} style:--share={pull.share} aria-hidden="true"
           ><Icon name={pull.dir === 1 ? 'chevron' : 'back'} size={20} /><span class="pull-label"
@@ -1473,7 +1473,7 @@
       {@const words = s.kind === 'neu' ? lessonParts(s).map((p) => newWordsOf(p).flatMap((k) => data.words.get(k)?.s ?? [])) : []}
       <!-- Test einer Einheit: je Teil, aus welchen Lektionen er fragt -->
       {@const covers = s.kind === 'wiederholung' && total > 1 ? lessonParts(s).map((p) => lessonsOfPart(p).flatMap((id) => titleOf.get(id) ?? [])) : []}
-      <section class="card tint {unitHue(view.number)}" style:--rows={maxParts} bind:this={card} aria-live="polite" aria-label="Gewählte Station">
+      <section class="card tint {unitHue(view.number, view.level)}" style:--rows={maxParts} bind:this={card} aria-live="polite" aria-label="Gewählte Station">
         <span
           class="notch"
           class:off={!notchOn}
@@ -1576,7 +1576,7 @@
              darunter klein „Meistern“ -->
         <div class="row-wrap" class:offer>
         <button
-          class="row {shape} tint {unitHue(u.number)}"
+          class="row {shape} tint {unitHue(u.number, u.level)}"
           class:mastered={won}
           class:here={u.id === viewId}
           aria-current={u.id === viewId ? 'true' : undefined}
@@ -1614,7 +1614,7 @@
           </span>
         </button>
         {#if offer}
-          <button class="master-chip tint {unitHue(u.number)}" aria-label="Rolle {u.number} meistern: Meisterprüfung starten" onclick={() => startMastery(u)}
+          <button class="master-chip tint {unitHue(u.number, u.level)}" aria-label="Rolle {u.number} meistern: Meisterprüfung starten" onclick={() => startMastery(u)}
             ><Icon name="brush" size={16} />Meistern</button
           >
         {/if}
@@ -1657,7 +1657,7 @@
           {#each shownUnits as u (u.id)}
             {@const on = sealed.has(u.id)}
             {@const hanzi = data.recaps.get(u.id)?.hanzi}
-            <li class={unitHue(u.number)} class:off={!on} aria-label="Einheit {u.number}, {u.title}: {on ? `geschafft${hanzi ? `, Zeichen ${hanzi}` : ''}` : 'noch offen'}">
+            <li class={unitHue(u.number, u.level)} class:off={!on} aria-label="Einheit {u.number}, {u.title}: {on ? `geschafft${hanzi ? `, Zeichen ${hanzi}` : ''}` : 'noch offen'}">
               <span class="sq" aria-hidden="true">
                 {#if on}<UnitSeal number={u.number} icon={u.icon} />{:else if isIconName(u.icon)}<Icon name={u.icon} size={22} />{/if}
               </span>
@@ -1714,7 +1714,7 @@
   {@const o = unitOverview(u.steps, done, data.words, data.grammar)}
   <Popup title="Einheit {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
     <!-- kurz: Umfang, was man lernt, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
-    <div class="tint {unitHue(u.number)}">
+    <div class="tint {unitHue(u.number, u.level)}">
       <div class="ov-facts"><Facts list={o.facts} /></div>
       {#if u.goal}<p class="ov-row"><span class="ov-label">Was du lernst</span><span>{u.goal}</span></p>{/if}
       {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><Facts list={o.extras} /></p>{/if}
@@ -1730,7 +1730,7 @@
 {#if jumpUnit}
   {@const u = jumpUnit}
   <Popup title="Zu {unitLabel(u, level)} springen?" sheet onclose={() => (jumpUnit = null)}>
-    <div class="tint {unitHue(u.number)}">
+    <div class="tint {unitHue(u.number, u.level)}">
       <p class="jump-target">
         <span class="jump-icon" aria-hidden="true"><Icon name="jump" size={26} /></span>
         <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level} · noch gesperrt</span></span>

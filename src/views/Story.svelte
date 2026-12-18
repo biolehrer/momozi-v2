@@ -117,7 +117,7 @@
   const id = route.query.get('id') ?? ''
   const node = data.nodes.find((n) => n.id === id && (n.kind === 'geschichte' || n.kind === 'gespraech' || n.kind === 'podcast'))
   /** in der Farbe ihrer Einheit */
-  const tint = node ? `tint ${unitHue(node.unitNumber)}` : undefined
+  const tint = node ? `tint ${unitHue(node.unitNumber, node.level)}` : undefined
   /** Podcast: erst nur hören, dann die Fragen; den Text gibt es erst danach (oder bei „Gerade nicht hören“) */
   const pod = node ? node.kind === 'podcast' : route.path === '/podcast'
   /**
