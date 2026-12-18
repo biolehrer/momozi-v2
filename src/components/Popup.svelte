@@ -454,6 +454,23 @@
    * weniger gedämpfte Kette, damit die Welle nachschwingt und zur anderen Seite hin abklingt.
    */
   const EDGE_PULL = { force: 24000, ms: 100 }
+  /**
+   * Zug beim Zurückfließen: folgt dem Tempo des Fensters (schnell am Anfang, ausklingend bis zur Landung) und gibt dem
+   * Nachbarn insgesamt so viel Schwung (px/s) wie der Zug beim Ablösen.
+   */
+  function drawAlong(ms: number) {
+    const sp = FOLD.outBottom
+    const n = 60
+    const end = Math.min(1, ms / sp.ms)
+    const curve = Array.from({ length: n + 1 }, (_, i) => {
+      const a = (i / n) * end
+      return Math.max(0, sp.ease(Math.min(1, a + 0.002)) - sp.ease(Math.max(0, a - 0.002)))
+    })
+    const top = Math.max(...curve) || 1
+    const shape = curve.map((v, i) => (i === n ? 0 : v / top))
+    const mean = shape.reduce((a, b) => a + b, 0) / shape.length
+    return { ms, curve: shape, force: 2000 / ((ms / 1000) * mean) }
+  }
   const EDGE_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
   /** Aufschwung beim Öffnen, bis das Fenster sich vom Knopf gelöst hat (Anteil seines Wegs) */
   const LIFT = 0.25
@@ -569,11 +586,12 @@
     const sibLayout = sibs.map(span)
     const landing = frameMs(back.landing)
     // das Fenster landet weich, die Nachbarn bekommen trotzdem einen sanften Stoß, damit die Reihe als Ganzes nachgibt.
-    // Am Rand gibt es keine Lücke, die sich öffnen könnte: Dort zieht das Fenster den Nachbarn gleich beim Zurückfließen
-    // genau so mit wie beim Ablösen
+    // Am Rand gibt es keine Lücke, die sich öffnen könnte: Dort nimmt das zurückfließende Fenster den Nachbarn mit,
+    // so kräftig wie beim Ablösen
     const gapless = sibs.every((e, j) => Math.abs(was.get(e)!.left - sibLayout[j].left) < 0.5)
     const edge = gapless && items.length > 1 && (at === 0 || at === items.length - 1)
-    const tug = { ...(at === 0 ? { edge: 0, force: -EDGE_PULL.force } : { edge: 2 * sibs.length - 1, force: EDGE_PULL.force }), ms: EDGE_PULL.ms }
+    const along = drawAlong(landing)
+    const tug = { ...along, edge: at === 0 ? 0 : 2 * sibs.length - 1, force: at === 0 ? -along.force : along.force }
     const one = simulate(
       sibLayout,
       sibLayout,

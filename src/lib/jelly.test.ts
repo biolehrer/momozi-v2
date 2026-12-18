@@ -93,6 +93,13 @@ describe('pullAt', () => {
     expect(pullAt(p, 0.11)).toBeLessThan(5)
     expect(pullAt(p, 0.35)).toBe(0)
   })
+
+  it('folgt einem vorgegebenen Verlauf', () => {
+    const p = { edge: 0, force: 100, ms: 100, curve: [0, 1, 0.5, 0] }
+    expect(pullAt(p, 1 / 3 / 10)).toBeCloseTo(100)
+    expect(pullAt(p, 0.05)).toBeCloseTo(75)
+    expect(pullAt(p, 0.1)).toBe(0)
+  })
 })
 
 describe('heightFor', () => {

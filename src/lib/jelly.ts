@@ -41,12 +41,18 @@ export interface Pull {
   force: number
   ms: number
   delay?: number
+  /** Verlauf der Kraft (Anteil von force) in gleichen Schritten über ms; ohne ihn sin² */
+  curve?: number[]
 }
 
 /** Kraft eines Zugs zur Zeit t (s) */
 export function pullAt(p: Pull, t: number) {
   const u = (t * 1000 - (p.delay ?? 0)) / p.ms
-  return u <= 0 || u >= 1 ? 0 : p.force * Math.sin(Math.PI * u) ** 2
+  if (u <= 0 || u >= 1) return 0
+  if (!p.curve) return p.force * Math.sin(Math.PI * u) ** 2
+  const x = u * (p.curve.length - 1)
+  const i = Math.floor(x)
+  return p.force * (p.curve[i] + (x - i) * ((p.curve[i + 1] ?? 0) - p.curve[i]))
 }
 
 /** Federhärte (Masse 1, je s²) und Dämpfung (auf die Geschwindigkeit gegeneinander): Knopf in sich, Abstand zum
