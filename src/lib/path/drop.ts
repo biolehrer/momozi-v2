@@ -19,14 +19,16 @@ export const DROP = {
   /** bis hier wölbt sich der Rand zur vollen Höhe */
   swell: 0.42,
   /** von hier bis `free` wandert der Tropfen vom Rand weg, der Hals wird dünner und reißt */
-  leave: 0.18,
-  free: 0.72,
+  leave: 0.26,
+  free: 0.74,
+  /** ab hier sinkt der Fuß in den Rand zurück */
+  sink: 0.4,
   /** von `stretch` bis `long` zieht sich der Tropfen zur Pille in die Länge */
   stretch: 0.4,
   long: 0.94,
   /** Fuß am Rand: so viel höher als der Körper und so weit reicht er hinein (Anteile des Körpers) */
-  foot: 1.5,
-  reach: 1,
+  foot: 2.6,
+  reach: 0.9,
   /** Hals zwischen Rand und Tropfen (Anteil des Körpers), wird dünner, bis er reißt */
   neck: 0.42,
 }
@@ -50,12 +52,13 @@ export function dropShape(p: number, size: DropSize): DropShape {
   const r = R * smooth(ramp(p, 0, DROP.swell))
   const go = smooth(ramp(p, DROP.leave, DROP.free))
   const hold = 1 - go
+  const base = 1 - smooth(ramp(p, DROP.sink, DROP.free))
   return {
     r,
     near: lerp(-r, size.gap, go),
     straight: Math.max(0, size.width - size.height) * smooth(ramp(p, DROP.stretch, DROP.long)),
     // Fuß und Hals schwinden, während der Tropfen sich löst
-    foot: r * DROP.foot * hold,
+    foot: r * DROP.foot * base,
     reach: r * DROP.reach,
     neck: r * DROP.neck * hold * hold,
     blend: r * 0.8 * hold,
@@ -80,8 +83,9 @@ export function dropHalf(s: DropShape, d: number): number {
     const off = d < a ? a - d : d > b ? d - b : 0
     body = off < s.r ? Math.sqrt(s.r * s.r - off * off) : 0
   }
-  // der Fuß fällt hohl ab wie ein Meniskus: breit am Rand, schnell schmal
-  const foot = s.reach > 0 && d < s.reach ? s.foot * (1 - d / s.reach) ** 2 : 0
+  // der Fuß ist eine flache, breite Wölbung des Rands, die oben und unten tangential in ihn übergeht (Tiefe längs
+  // des Rands wie (1 − y²)²): hoch am Rand, schnell schmal
+  const foot = s.reach > 0 && d < s.reach ? s.foot * Math.sqrt(Math.max(0, 1 - Math.sqrt(d / s.reach))) : 0
   const neck = d <= a ? s.neck : 0
   if (body <= 0 && foot <= 0 && neck <= 0) return 0
   // weich verbunden: Fuß, Hals und Körper gehen mit runden Kehlen ineinander über
@@ -122,7 +126,7 @@ export function dropPath(s: DropShape, edge: number, side: 1 | -1, cy: number): 
 }
 
 /** ein Schritt einer Feder (Antwortzeit s, Nachschwingen 0 bis 1) zum Ziel; gibt Lage und Tempo zurück */
-export function springStep(x: number, v: number, target: number, dt: number, response = 0.32, bounce = 0.3) {
+export function springStep(x: number, v: number, target: number, dt: number, response = 0.38, bounce = 0.22) {
   const k = ((2 * Math.PI) / response) ** 2
   const c = (4 * Math.PI * (1 - bounce)) / response
   const steps = Math.max(1, Math.ceil(dt / 0.004))

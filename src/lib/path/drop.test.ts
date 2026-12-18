@@ -10,14 +10,15 @@ describe('dropShape', () => {
     expect(dropPath(s, 300, 1, 50)).toBe('')
   })
 
-  it('wölbt sich zuerst aus dem Rand: hängt dort breit an und reicht nicht weit hinein', () => {
-    const s = dropShape(0.3, size)
-    expect(dropHalf(s, 0)).toBeGreaterThan(s.r)
+  it('wölbt sich zuerst aus dem Rand: hängt dort gut doppelt so hoch an, wie der Knopf ist, und reicht nicht weit hinein', () => {
+    const s = dropShape(0.4, size)
+    expect(2 * dropHalf(s, 0)).toBeGreaterThan(2 * size.height)
+    expect(dropHalf(s, 0.01)).toBeGreaterThan(dropHalf(s, 2))
     expect(dropEnd(s)).toBeLessThan(size.height)
   })
 
   it('hängt beim Lösen nur noch an einem dünnen Hals', () => {
-    const s = dropShape(0.6, size)
+    const s = dropShape(0.66, size)
     const neck = Math.min(...Array.from({ length: 20 }, (_, i) => dropHalf(s, (s.near * i) / 20)))
     expect(neck).toBeGreaterThan(0)
     expect(neck).toBeLessThan(s.r / 2)
