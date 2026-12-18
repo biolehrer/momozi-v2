@@ -158,9 +158,13 @@
     const x = Math.min(Math.max(b.left + b.width / 2, 16 + w / 2), innerWidth - 16 - w / 2)
     anchor = { x: Math.round(x), y: Math.round(b.bottom + 10) }
     // sofort, damit der Morph schon die neue Lage misst (Svelte setzt Klasse und Lage gleich danach selbst)
+    // ohne Übergang: sonst gleitet transform erst von der mittigen Lage herüber, und der Morph misst die alte
+    node.style.transition = 'none'
     node.classList.add('anchored')
     node.style.setProperty('--ax', `${anchor.x}px`)
     node.style.setProperty('--ay', `${anchor.y}px`)
+    void getComputedStyle(node).transform
+    node.style.transition = ''
   }
   function come(node: HTMLElement) {
     origin = opener()
