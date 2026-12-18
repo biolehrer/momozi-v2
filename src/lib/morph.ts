@@ -173,7 +173,7 @@ export function fitIndex(shapes: FunnelShape[], btn: Box, tolerance = 1) {
 }
 
 /** halbe Breite und Mitte in der Höhe `t` (0 oben … 1 unten): oben parallel zum Knopf, weich zum Rumpf geweitet */
-function profile(f: FunnelShape, t: number) {
+export function funnelProfile(f: FunnelShape, t: number) {
   const k = smooth(t)
   return { half: lerp(f.topWidth, f.bottomWidth, k) / 2, x: lerp(f.topX, f.bottomX, k) }
 }
@@ -185,7 +185,7 @@ export function funnelPath(f: FunnelShape, samples = 48): string {
   const right: string[] = []
   for (let k = 0; k <= samples; k++) {
     const y = (h * k) / samples
-    const { half, x } = profile(f, k / samples)
+    const { half, x } = funnelProfile(f, k / samples)
     const upper = y < h / 2
     const r = Math.min(upper ? f.topRadius : f.bottomRadius, h / 2, half)
     const d = upper ? y : h - y
@@ -198,7 +198,7 @@ export function funnelPath(f: FunnelShape, samples = 48): string {
 
 /** wo der Inhalt sitzt: über die ganze Höhe, so breit wie die Form auf halber Höhe */
 export function funnelContent(f: FunnelShape): Box {
-  const mid = profile(f, 0.5)
+  const mid = funnelProfile(f, 0.5)
   return { left: mid.x - mid.half, top: f.top, width: mid.half * 2, height: Math.max(1, f.bottom - f.top) }
 }
 

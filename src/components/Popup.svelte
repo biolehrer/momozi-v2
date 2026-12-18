@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { edgesOf, heightFor, rowWave, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelContent, shapeClosed, funnelPath, funnelShape, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -82,6 +82,9 @@
 
   const ramp = (x: number, a: number, b: number) => Math.min(1, Math.max(0, (x - a) / (b - a)))
   const round = (x: number) => Math.round(x * 100) / 100
+  const round4 = (x: number) => Math.round(x * 10000) / 10000
+  /** in so viele waagerechte Bänder wird der Inhalt geschnitten, wenn er sich mit der Form verformt */
+  const BANDS = 32
   /**
    * Fenster aus der Reihe (`data-fold`): Es läuft wie durch einen Trichter aus dem Knopf und wieder hinein
    * (funnelShape in lib/morph.ts). Während der Bewegung liegt darüber eine Ebene mit der Form als glatter Fläche und
@@ -187,19 +190,33 @@
     const whole = shapes.map((f) => shapeClosed(f, win, btn))
     const paths = shapes.map((f) => funnelPath(f))
     const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
-    const content = copy.animate(
-      inner.map((c, i) => {
-        const box = funnelContent(funnelShape(c, win, btn, winRadius, btnRadius, Math.max(c, closedBottom[i])))
-        const sx = box.width / win.width
-        const sy = box.height / win.height
-        return {
-          transform: `translate(${box.left - win.left}px, ${box.top - win.top}px) scale(${sx}, ${sy})`,
-          // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
-          opacity: out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97),
-        }
-      }),
-      timing,
-    )
+    // Der Inhalt verformt sich mit der Form: in waagerechte Bänder geschnitten, jedes so breit wie die Form auf seiner
+    // Höhe (oben schmal wie der Hals, unten breit). Ein starres Rechteck ragte oben seitlich aus der Form heraus
+    const inside = inner.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, Math.max(c, closedBottom[i])))
+    const bands = Array.from({ length: BANDS }, (_, b) => {
+      const band = b ? (copy.cloneNode(true) as HTMLElement) : copy
+      const y0 = (win.height * b) / BANDS
+      const y1 = (win.height * (b + 1)) / BANDS
+      // die Bänder überlappen um einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint
+      band.style.clipPath = `inset(${Math.max(0, y0 - 0.5)}px 0 ${Math.max(0, win.height - y1 - 0.5)}px 0)`
+      if (b) label.before(band)
+      return band.animate(
+        inside.map((f, i) => {
+          const c = inner[i]
+          const top = f.top
+          const sy = Math.max(1, f.bottom - f.top) / win.height
+          const { x, half } = funnelProfile(f, (b + 0.5) / BANDS)
+          const sx = (2 * half) / win.width
+          return {
+            transform: `translate(${round(x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`,
+            // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
+            opacity: out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97),
+          }
+        }),
+        timing,
+      )
+    })
+    const content = bands[0]
     // die Form: ein Pfad je Bild, im Takt der Animation gezeichnet
     const draw = () => {
       const t = Number(content.currentTime ?? 0)
@@ -218,7 +235,7 @@
     paintAt(0)
     drawing = requestAnimationFrame(draw)
     const anims: Animation[] = [
-      content,
+      ...bands,
       label.animate(
         whole.map((c) => {
           const k = 0.6 + 0.4 * ramp(c, 0.6, 1)
