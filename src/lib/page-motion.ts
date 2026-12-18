@@ -53,12 +53,36 @@ export function pageMoving(): boolean {
   return running !== null
 }
 
+/** Eine Aufgabe gleitet gerade herein (lib/lesson/task-slide.ts): bis sie fast steht, gilt das wie ein Seitenwechsel */
+let entering: Promise<void> | null = null
+
+/** Bewegung melden, nach der erst gespielt, geschrieben und vorgeladen wird (`settled`, `whenSettled`) */
+export function holdFor(ms: number) {
+  const mine: Promise<void> = new Promise((done) => setTimeout(done, ms)).then(() => {
+    if (entering === mine) entering = null
+  })
+  entering = mine
+}
+
+/**
+ * Wartet, bis keine Seite und keine Aufgabe mehr hereingleitet: Ton und Strichfolge einer neuen Übung beginnen erst,
+ * wenn sie im Bild steht. Wartet einen Frame vorab, damit eine Bewegung, die im selben Durchgang wie die Seite startet
+ * (Übergang der neuen Aufgabe), schon gemeldet ist.
+ */
+export async function settled(): Promise<void> {
+  if (typeof requestAnimationFrame === 'function') await new Promise((r) => requestAnimationFrame(r))
+  while (running || entering) {
+    if (running) await running.finished.catch(() => {})
+    else await entering
+  }
+}
+
 /**
  * `f` jetzt ausführen oder, wenn gerade ein Seitenwechsel läuft, gleich danach: Vorladen (etwa Audio) holt und
  * entpackt nichts, während die Seiten gleiten.
  */
 export function whenSettled(f: () => void) {
-  if (running) void running.finished.finally(f)
+  if (running || entering) void settled().finally(f)
   else f()
 }
 

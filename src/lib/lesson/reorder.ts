@@ -30,7 +30,10 @@ export function moved<T>(items: readonly T[], from: number, to: number): T[] {
   return [...rest.slice(0, at), items[from], ...rest.slice(at)]
 }
 
-/** Dauer (ms), in der ein Baustein an seinen Platz gleitet: kurze Wege kurz, lange etwas länger, nie träge */
-export function glideMs(distance: number): number {
-  return Math.round(Math.min(420, Math.max(180, 150 + distance * 0.6)))
+/**
+ * Gefühlte Dauer (s, `response` der Feder in lib/motion.ts), in der ein Baustein an seinen Platz gleitet: kurze Wege
+ * kurz, lange etwas länger, nie träge. Eine echte Feder statt einer gestauchten Kurve: Sie läuft weich an und aus.
+ */
+export function glideResponse(distance: number): number {
+  return Math.round(Math.min(0.42, Math.max(0.3, 0.28 + distance * 0.0003)) * 1000) / 1000
 }

@@ -18,7 +18,7 @@
   import SpeakButton from '../SpeakButton.svelte'
   import PitchChart, { type ChartSyllable } from '../speech/PitchChart.svelte'
   import { audio, hasWordAudio, playKey, wordAudioUrl } from '../../lib/audio/audio.svelte'
-  import { autoplayOn } from '../../lib/audio/hearing.svelte'
+  import { autoplay } from '../../lib/audio/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { shortMeaning } from '../../lib/lesson/distractors'
   import { SPEAK_PAUSE_MINUTES, SPEAK_TRIES } from '../../lib/lesson/speak'
@@ -79,7 +79,7 @@
   })
 
   onMount(() => {
-    if (autoplayOn()) playKey(key)
+    autoplay(() => playKey(key))
     if (!oneSyllable) return
     void loadTemplates().catch(() => {})
     const url = wordAudioUrl(key)

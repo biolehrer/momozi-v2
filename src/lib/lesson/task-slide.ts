@@ -6,9 +6,12 @@
 // die neue gleich dort steht, wo sie hingehört. Svelte-Übergänge für {#key} in views/Lesson.svelte.
 import type { TransitionConfig } from 'svelte/transition'
 import { CALM, EXIT_MS, FADE_MS, cssEase, still } from '../motion'
+import { holdFor } from '../page-motion'
 
 /** die neue Aufgabe beginnt so viel (ms) nach der alten: wenn die alte gut zwei Drittel ihres Wegs hinter sich hat */
 export const IN_DELAY = 120
+/** so lange nach ihrem Start steht die neue Aufgabe fast (ruhige Feder bei rund 90 %): dann erst Ton und Strichfolge */
+export const SETTLE_MS = 220
 
 /** so weit (px) gleiten die Aufgaben: die halbe Breite, höchstens 240 px */
 export function slideDistance(width: number): number {
@@ -38,6 +41,8 @@ export function taskIn(node: HTMLElement): TransitionConfig {
     return { duration: FADE_MS }
   }
   const d = slideDistance(node.offsetWidth)
+  // Ton und Strichfolge der neuen Aufgabe warten, bis sie fast steht (lib/page-motion.ts, settled)
+  holdFor(IN_DELAY + SETTLE_MS)
   // Deckkraft ist schon nach gut einem Drittel des Wegs voll da, die Bewegung federt aus
   animateAll(els, [{ transform: `translateX(${d}px)`, opacity: 0 }, { opacity: 1, offset: 0.35 }, { transform: 'none', opacity: 1 }], {
     duration: CALM.ms,

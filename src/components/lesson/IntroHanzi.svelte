@@ -21,6 +21,7 @@
   import { coloredChars, toneClass } from '../../lib/tones/tone-colors'
   import { spokenNumeric } from '../../lib/pinyin/tone-shift'
   import { loadStrokes } from '../../lib/zeichen/strokes'
+  import { settled } from '../../lib/page-motion'
 
   let {
     s,
@@ -197,6 +198,9 @@
       clearTimeout(timer)
       if (destroyed || !animate || run > 0) return
       if (!ok) return void (inked = chars.map(() => false))
+      // erst schreiben, wenn das Wort im Bild steht (nicht, während die Seite oder Aufgabe noch hereingleitet)
+      await settled()
+      if (destroyed || run > 0) return
       const budget = charBudget(chars.length)
       await write(
         chars.map((_, i) => i),
