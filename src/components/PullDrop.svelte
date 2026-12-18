@@ -2,8 +2,9 @@
   // Hinweis am Rand der Rolle beim Weiterziehen: bildet sich wie ein Wassertropfen aus dem Rand und wird zur Pille
   // mit Pfeil und Text (lib/path/drop.ts). Er folgt dem Finger über eine Feder, darum fließt er auch beim Zurückziehen
   // und Loslassen weich in den Rand zurück. Er ist träge (schnell gezogen länger und dünner), schnellt beim Abreißen
-  // des Halses vor und wabbelt nach, und erst gelöst hebt er sich mit Schatten von der Fläche ab. Die Pille bleibt
-  // hell; ist weit genug gezogen, schwillt sie kurz an, und aus dem Pfeil wird ein Haken („Loslassen“).
+  // des Halses vor und wabbelt nach, und erst gelöst hebt er sich mit Schatten von der Fläche ab. Ist weit genug
+  // gezogen, läuft die Farbe der Einheit als Welle vom Pfeil aus durch die Pille, die Schrift wird an ihrer Kante hell,
+  // aus dem Pfeil wird ein Haken („Loslassen“), und die Pille schwillt kurz an.
   import Icon from './Icon.svelte'
   import { CALM, EXIT_MS, exitEase, outEase, still } from '../lib/motion'
   import type { TransitionConfig } from 'svelte/transition'
@@ -38,6 +39,9 @@
   let pop = $state(0)
   let vpop = 0
   let armed = false
+  /** Welle der Bestätigung: 0 → 1 gefedert, sobald weit genug gezogen */
+  let burst = $state(0)
+  let vburst = 0
   let frame = 0
   let last = 0
   function run(now: number) {
@@ -49,12 +53,14 @@
       p = target
       width = goal
       vp = 0
+      burst = ready ? 1 : 0
     } else {
       ;({ x: p, v: vp } = springStep(p, vp, target, dt))
       ;({ x: width, v: vw } = springStep(width || goal, vw, goal, dt, 0.3, 0.2))
       ;({ x: wob, v: vwob } = springStep(wob, vwob, 0, dt, WOB.response, WOB.bounce))
       const go = ready && dir !== 0
       if (go && !armed) vpop += POP.kick
+      ;({ x: burst, v: vburst } = springStep(burst, vburst, ready ? 1 : 0, dt, WAVE.response, 0))
       armed = go
       ;({ x: pop, v: vpop } = springStep(pop, vpop, 0, dt, POP.response, POP.bounce))
       // reißt der Hals, schnellt der Tropfen vor; fließt er wieder an, gibt es einen kleinen Ruck zurück
@@ -65,7 +71,8 @@
     }
     const resting =
       Math.abs(p - target) < 0.001 && Math.abs(vp) < 0.01 && Math.abs(width - goal) < 0.2 && Math.abs(wob) < 0.05 && Math.abs(vwob) < 1 &&
-      Math.abs(pop) < 0.001 && Math.abs(vpop) < 0.01
+      Math.abs(pop) < 0.001 && Math.abs(vpop) < 0.01 &&
+      Math.abs(burst - (ready ? 1 : 0)) < 0.002
     if (resting && target === 0) p = 0
     frame = resting ? 0 : requestAnimationFrame(run)
   }
@@ -87,8 +94,9 @@
   /** Nachwabbeln (Feder) und Stoß beim Abriss (px/s); Trägheit: so viel px länger je Anteil/s Tempo */
   const WOB = { response: 0.42, bounce: 0.55, snap: 220 }
   const LAG = 14
-  /** Anschwellen bei „Loslassen“: Stoß (Anteil/s) auf eine federnde Größe, gut 5 % */
+  /** Anschwellen bei „Loslassen“: Stoß (Anteil/s) auf eine federnde Größe, gut 5 %; Feder der Farbwelle */
   const POP = { response: 0.35, bounce: 0.5, kick: 1.1 }
+  const WAVE = { response: 0.42 }
   const base = $derived(dropShape(p, { width: width || 140, height: HEIGHT, gap: GAP }))
   const shape = $derived(dropStretch(base, Math.max(-8, Math.min(22, vp * LAG)) + 0.6 * wob, 0.5 * wob))
   /** gelöst hebt sich der Tropfen ab: Schatten nur unter der Pille, wachsend mit dem Lösen */
@@ -108,6 +116,13 @@
   const len = $derived(2 * shape.r + shape.straight)
   /** Mitte der Pille: von dort aus schwillt sie an */
   const origin = $derived(`${side === 1 ? box.w - shape.near - len / 2 : shape.near + len / 2}px ${box.h / 2}px`)
+
+  const centre = $derived(side === 1 ? box.w - at - faceW / 2 : at + faceW / 2)
+  /** Mitte des Pfeils (Haken) in der Schrift und auf der Fläche: von dort aus läuft die Welle */
+  const iconAt = $derived(side === 1 ? faceW - 20 : 20)
+  const iconX = $derived(centre + (iconAt - faceW / 2) * grow)
+  /** Radius der Welle: bei 1 deckt sie die ganze Pille, auch vom Pfeil aus bis zum fernen Ende */
+  const wave = $derived(burst * (len + 30))
 
   /** Wechsel der Beschriftung: die neue taucht weich und unscharf auf, die alte verschwimmt */
   function wordIn(_: Element): TransitionConfig {
@@ -130,6 +145,7 @@
   <div class="body" style:transform-origin={origin} style:scale={pop ? 1 + pop : undefined}>
     {#if p > 0.001}
       <svg width={box.w} height={box.h}
+        ><defs><clipPath id="pull-drop-clip"><path {d} /></clipPath></defs
         ><rect
           x={side === 1 ? box.w - shape.near - len : shape.near}
           y={box.h / 2 - shape.r}
@@ -137,23 +153,32 @@
           height={2 * shape.r}
           rx={shape.r}
           opacity={lift}
-        /><path {d} /></svg
+        /><path {d} />{#if burst > 0.001}<circle
+            clip-path="url(#pull-drop-clip)"
+            cx={iconX}
+            cy={box.h / 2}
+            r={wave}
+          />{/if}</svg
       >
     {/if}
-    <span
-      class="face"
-      bind:offsetWidth={faceW}
-      style:left={side === -1 ? `${at}px` : undefined}
-      style:right={side === 1 ? `${at}px` : undefined}
-      style:opacity={p > 0.001 ? fade : 0}
-      style:scale={grow}
-      style:filter={fade < 1 ? `blur(${Math.round((1 - fade) * 40) / 10}px)` : undefined}
-      ><span class="stack"
-        >{#key ready}<span in:wordIn out:wordOut
-            ><Icon name={ready ? 'check' : side === 1 ? 'chevron' : 'back'} size={20} /></span
-          >{/key}</span
-      ><span class="stack">{#key label}<span in:wordIn out:wordOut>{label}</span>{/key}</span></span
-    >
+    {#each [false, true] as on (on)}
+      <span
+        class="face"
+        class:on
+        bind:offsetWidth={faceW}
+        style:left={side === -1 ? `${at}px` : undefined}
+        style:right={side === 1 ? `${at}px` : undefined}
+        style:opacity={p > 0.001 ? fade : 0}
+        style:scale={grow}
+        style:filter={fade < 1 ? `blur(${Math.round((1 - fade) * 40) / 10}px)` : undefined}
+        style:clip-path={on ? `circle(${wave / (grow || 1)}px at ${iconAt}px 50%)` : undefined}
+        ><span class="stack"
+          >{#key ready}<span in:wordIn out:wordOut
+              ><Icon name={ready ? 'check' : side === 1 ? 'chevron' : 'back'} size={20} /></span
+            >{/key}</span
+        ><span class="stack">{#key label}<span in:wordIn out:wordOut>{label}</span>{/key}</span></span
+      >
+    {/each}
   </div>
 </div>
 
@@ -181,6 +206,9 @@
   path {
     fill: var(--surface);
   }
+  circle {
+    fill: var(--u);
+  }
   /* Pfeil und Text: so breit wie die fertige Pille, gestaucht auf die Größe des Tropfens */
   .face {
     position: absolute;
@@ -196,6 +224,10 @@
     font-size: 0.95rem;
     white-space: nowrap;
     color: var(--u);
+  }
+  /* zweite Schrift in der Welle: hell, nur so weit, wie die Welle schon reicht */
+  .face.on {
+    color: var(--unit-ink);
   }
   /* alte und neue Beschriftung liegen beim Wechsel übereinander */
   .stack {
