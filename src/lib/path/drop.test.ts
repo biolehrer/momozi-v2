@@ -21,8 +21,8 @@ describe('dropShape', () => {
       const s = dropShape(p, size)
       return Math.min(...Array.from({ length: 41 }, (_, i) => dropHalf(s, 0.3 + ((s.near + s.r - 0.3) * i) / 40)))
     }
-    expect(neck(0.63)).toBeGreaterThan(0)
-    expect(neck(0.63)).toBeLessThan(size.height / 3)
+    expect(neck(0.66)).toBeGreaterThan(0)
+    expect(neck(0.66)).toBeLessThan(size.height / 3)
     expect(neck(0.7)).toBe(0)
   })
 

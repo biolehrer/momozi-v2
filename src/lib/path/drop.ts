@@ -26,7 +26,7 @@ export const DROP = {
   stretch: 0.4,
   long: 0.94,
   /** so weit fließen Rand und Tropfen ineinander (Anteil der Höhe des Knopfs, als Radius): breite, flache Wölbung */
-  melt: 2.4,
+  melt: 3.4,
   /** von hier bis `dry` wird das Ineinanderfließen schwächer, der Hals dünner, bis er reißt */
   thin: 0.4,
   dry: 0.8,
