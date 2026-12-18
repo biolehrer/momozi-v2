@@ -74,6 +74,7 @@
   import LiveMomo from '../components/momo/LiveMomo.svelte'
   import UnitSeal from '../components/momo/UnitSeal.svelte'
   import { unitHue } from '../lib/colors'
+  import { sideBounce } from '../lib/edge-bounce'
   import {
     isNodeStep,
     lessonRange,
@@ -780,6 +781,8 @@
       pull = { dir: 0, share: 0 }
       if (r.share >= 1) openRoll(pullUnit(r.dir))
     }
+    // Rand federt am Handy wie unter iOS (dort tut es der Browser selbst)
+    const unBounce = sideBounce(el, () => paper, () => busy)
     el.addEventListener('touchstart', touchStart, { passive: true })
     el.addEventListener('touchmove', touchMove, { passive: true })
     el.addEventListener('touchend', touchEnd)
@@ -789,6 +792,7 @@
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerup', up)
     return () => {
+      unBounce()
       resize.disconnect()
       el.removeEventListener('touchstart', touchStart)
       el.removeEventListener('touchmove', touchMove)

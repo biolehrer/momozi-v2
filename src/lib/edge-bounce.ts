@@ -208,3 +208,147 @@ export function edgeBounce(shell: HTMLElement) {
     window.removeEventListener('scroll', onScroll)
   }
 }
+
+/** Federt der Browser innere Scrollbereiche selbst? (iOS ja; Android und Rechner nicht) */
+function nativeBounce(): boolean {
+  return typeof CSS !== 'undefined' && CSS.supports('-webkit-touch-callout', 'none')
+}
+
+/**
+ * Federnder Rand links und rechts für einen waagerechten Scrollbereich (die Rolle im Lernpfad), wo der Browser es nicht
+ * selbst tut: Zieht der Finger über den Anfang oder das Ende hinaus, gibt `moving()` gedämpft nach und federt beim
+ * Loslassen zurück; schwungvoll an den Rand gewischt, schwingt es kurz über. Solange `busy()` gilt (Auf- und Einrollen
+ * scrollen selbst), federt nichts.
+ */
+export function sideBounce(el: HTMLElement, moving: () => HTMLElement | null | undefined, busy: () => boolean) {
+  if (nativeBounce()) return () => {}
+  let offset = 0
+  let applied = 0
+  let anim = 0
+  function set(x: number) {
+    offset = x
+    const r = Math.round(x)
+    if (r === applied) return
+    applied = r
+    const m = moving()
+    if (m) m.style.translate = r ? `${r}px 0` : ''
+  }
+  function stop() {
+    cancelAnimationFrame(anim)
+    anim = 0
+  }
+  function spring(x0: number, v0: number) {
+    stop()
+    const t0 = performance.now()
+    const frame = (now: number) => {
+      const t = (now - t0) / 1000
+      const x = bounceAt(x0, v0, t)
+      if (t > 0.1 && Math.abs(x) < 0.5) {
+        set(0)
+        anim = 0
+        return
+      }
+      set(x)
+      anim = requestAnimationFrame(frame)
+    }
+    anim = requestAnimationFrame(frame)
+  }
+  const calm = () => !still() && !busy()
+  const maxLeft = () => el.scrollWidth - el.clientWidth
+
+  // --- Ziehen mit dem Finger ---
+  let tracking = false
+  let touching = false
+  let axis: 'x' | 'y' | null = null
+  let x0 = 0
+  let y0 = 0
+  let lastX = 0
+  let anchor: number | null = null
+  let dir: 1 | -1 = 1
+  let lastTouch = 0
+  function onStart(e: TouchEvent) {
+    touching = true
+    tracking = e.touches.length === 1 && !anim && calm()
+    axis = null
+    anchor = null
+    if (!tracking) return
+    x0 = lastX = e.touches[0].clientX
+    y0 = e.touches[0].clientY
+  }
+  function onMove(e: TouchEvent) {
+    if (!tracking || e.touches.length !== 1) return
+    const { clientX: x, clientY: y } = e.touches[0]
+    if (!axis) {
+      if (Math.abs(x - x0) < SLOP && Math.abs(y - y0) < SLOP) return
+      axis = Math.abs(x - x0) >= Math.abs(y - y0) ? 'x' : 'y'
+    }
+    if (axis === 'y' || !calm()) {
+      tracking = false
+      if (offset) spring(offset, 0)
+      return
+    }
+    const left = el.scrollLeft
+    if (anchor === null) {
+      if (left <= 0 && x > lastX) {
+        anchor = lastX
+        dir = 1
+      } else if (left >= maxLeft() - 1 && x < lastX) {
+        anchor = lastX
+        dir = -1
+      }
+    }
+    if (anchor !== null) {
+      const excess = (x - anchor) * dir
+      if (excess <= 0) {
+        anchor = null
+        set(0)
+      } else set(dir * rubberband(excess, el.clientWidth))
+    }
+    lastX = x
+  }
+  function onEnd(e: TouchEvent) {
+    if (e.touches.length) return
+    touching = false
+    lastTouch = performance.now()
+    if (tracking && offset) spring(offset, 0)
+    tracking = false
+    anchor = null
+  }
+
+  // --- Schwung: die Rolle läuft nach einem Wisch gegen den Rand ---
+  let prevLeft = el.scrollLeft
+  let prevTime = performance.now()
+  let speed = 0
+  function onScroll() {
+    const now = performance.now()
+    const left = el.scrollLeft
+    const dt = now - prevTime
+    const dx = left - prevLeft
+    const v = dt > 0 && dt < 100 && Math.abs(dx) < 400 ? dx / dt : 0
+    const max = maxLeft()
+    const hit = (left <= 0 && prevLeft > 0) || (left >= max - 1 && prevLeft < max - 1)
+    if (hit && !touching && !anim && now - lastTouch < 2500 && calm()) {
+      const s = impactSpeed(Math.abs(v) > Math.abs(speed) ? v : speed)
+      if (s && Math.sign(v || speed) === (left <= 0 ? -1 : 1)) spring(0, left <= 0 ? s : -s)
+    }
+    speed = v
+    prevLeft = left
+    prevTime = now
+  }
+
+  const passive = { passive: true }
+  el.addEventListener('touchstart', onStart, passive)
+  el.addEventListener('touchmove', onMove, passive)
+  el.addEventListener('touchend', onEnd, passive)
+  el.addEventListener('touchcancel', onEnd, passive)
+  el.addEventListener('scroll', onScroll, passive)
+  return () => {
+    stop()
+    set(0)
+    el.removeEventListener('touchstart', onStart)
+    el.removeEventListener('touchmove', onMove)
+    el.removeEventListener('touchend', onEnd)
+    el.removeEventListener('touchcancel', onEnd)
+    el.removeEventListener('scroll', onScroll)
+  }
+}
