@@ -32,6 +32,27 @@ export interface WaveOptions {
   maxMs?: number
   /** ein Knopf, der fest an seinem Platz steht (etwa der, in dem ein Fenster gerade gelandet ist) */
   pinned?: number
+  /** Zug von außen an einer Kante: schwillt weich an und wieder ab (sin²), Kraft in px/s² (+ nach rechts) */
+  pulls?: Pull[]
+}
+
+export interface Pull {
+  edge: number
+  force: number
+  ms: number
+  delay?: number
+  /** Verlauf der Kraft (Anteil von force) in gleichen Schritten über ms; ohne ihn sin² */
+  curve?: number[]
+}
+
+/** Kraft eines Zugs zur Zeit t (s) */
+export function pullAt(p: Pull, t: number) {
+  const u = (t * 1000 - (p.delay ?? 0)) / p.ms
+  if (u <= 0 || u >= 1) return 0
+  if (!p.curve) return p.force * Math.sin(Math.PI * u) ** 2
+  const x = u * (p.curve.length - 1)
+  const i = Math.floor(x)
+  return p.force * (p.curve[i] + (x - i) * ((p.curve[i + 1] ?? 0) - p.curve[i]))
 }
 
 /** Federhärte (Masse 1, je s²) und Dämpfung (auf die Geschwindigkeit gegeneinander): Knopf in sich, Abstand zum
@@ -83,9 +104,13 @@ export function simulate(rest: Span[], layout: Span[], state: ChainState, opts: 
   snap()
   const force = pos.map(() => 0)
   const total = Math.round(((opts.ms ?? maxMs) / 1000) * fps)
+  const pulls = opts.pulls ?? []
+  const pulling = (t: number) => pulls.some((p) => t * 1000 < (p.delay ?? 0) + p.ms)
   for (let frame = 1; frame <= total; frame++) {
     for (let k = 0; k < sub; k++) {
       force.fill(0)
+      const t = ((frame - 1) * sub + k) * dt
+      for (const p of pulls) force[p.edge] += pullAt(p, t)
       for (let i = 0; i < n; i++) {
         const l = 2 * i
         const r = l + 1
@@ -109,7 +134,12 @@ export function simulate(rest: Span[], layout: Span[], state: ChainState, opts: 
       }
     }
     snap()
-    if (opts.ms === undefined && pos.every((p, j) => Math.abs(p - home[j]) < 0.05 && Math.abs(vel[j]) < 2)) break
+    if (
+      opts.ms === undefined &&
+      !pulling(frame / fps) &&
+      pos.every((p, j) => Math.abs(p - home[j]) < 0.05 && Math.abs(vel[j]) < 2)
+    )
+      break
   }
   return { ms: ((frames.length - 1) * 1000) / fps, frames, end: { pos, vel } }
 }
