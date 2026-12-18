@@ -66,6 +66,7 @@
   import Header from '../components/Header.svelte'
   import Facts from '../components/Facts.svelte'
   import Icon from '../components/Icon.svelte'
+  import PullDrop from '../components/PullDrop.svelte'
   import RollNumber from '../components/RollNumber.svelte'
   import RollSeal from '../components/RollSeal.svelte'
   import PartRing from '../components/PartRing.svelte'
@@ -1263,13 +1264,7 @@
 
     <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
     <div class="wrap tint {unitHue(view.number, view.level)}" class:mastered={isMastered && !(painting && view.id === paintUnit)}>
-      {#if pull.dir && pull.share > 0}
-        <span class="pull-hint" class:prev={pull.dir === -1} class:ready={pull.share >= 1} style:--share={pull.share} aria-hidden="true"
-          ><Icon name={pull.dir === 1 ? 'chevron' : 'back'} size={20} /><span class="pull-label"
-            >{pull.share >= 1 ? 'Loslassen' : pull.dir === 1 ? 'Nächste Rolle' : 'Vorige Rolle'}</span
-          ></span
-        >
-      {/if}
+      <PullDrop dir={pull.dir} share={pull.share} />
       <div class="strip" class:busy bind:this={strip} {@attach rollInput} onscroll={placeNotch}>
         <i class="pad"></i>
         {#if layout && scenery}
@@ -2089,46 +2084,6 @@
   }
   .locktag :global(svg) {
     color: var(--muted);
-  }
-  /* am Rand der Rolle weiterziehen: Pille mit Pfeil und Text am Rand, wächst mit dem Weg und füllt sich in der Farbe der
-     Einheit, sobald es reicht (Pfeil zeigt nach außen, zur Rolle, die kommt) */
-  .pull-hint {
-    position: absolute;
-    z-index: 6;
-    top: 50%;
-    right: 12px;
-    height: 44px;
-    padding: 0 10px 0 16px;
-    border-radius: 999px;
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    gap: 6px;
-    background: var(--surface);
-    color: var(--u);
-    font-weight: 650;
-    font-size: 0.95rem;
-    white-space: nowrap;
-    box-shadow: var(--shadow-float);
-    pointer-events: none;
-    opacity: min(1, calc(var(--share) * 2.5));
-    transform-origin: 100% 50%;
-    transform: translateY(-50%) scale(calc(0.7 + 0.3 * var(--share)));
-    transition:
-      background-color 0.15s,
-      color 0.15s;
-  }
-  .pull-hint.prev {
-    right: auto;
-    left: 12px;
-    flex-direction: row;
-    padding: 0 16px 0 10px;
-    transform-origin: 0 50%;
-  }
-
-  .pull-hint.ready {
-    background: var(--u);
-    color: var(--unit-ink);
   }
   .strip {
     position: absolute;
