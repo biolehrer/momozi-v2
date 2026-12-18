@@ -109,7 +109,7 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
-  import { BOUNCY, CALM, SNAPPY, cssEase, enter, leave } from '../lib/motion'
+  import { BOUNCY, CALM, SNAPPY, cssEase, enter, leave, spring } from '../lib/motion'
   import { ROD_W, centerOn, rollPull, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
   import { haptic } from '../lib/haptics'
@@ -520,7 +520,7 @@
   }
 
   /** geschaffte Rolle einrollen: Der Stab fährt zurück nach links */
-  async function rollUp(ms: number) {
+  async function rollUp(ms: number, ease?: (t: number) => number) {
     const s = strip
     const p = paper
     if (!s || !p || !layout) return
@@ -530,7 +530,7 @@
       p.style.clipPath = rollClip(w - f.hidden)
       p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
       s.scrollLeft = f.scroll
-    })
+    }, ease)
   }
 
   /** Dauer des Aufrollens beim Wechsel von Hand (Pfeile, „Alle Rollen“, Bild auf/ab) */
@@ -565,12 +565,14 @@
     momoFrom = null
     // das Fenster läuft erst in die Stufe zurück, dann rollt die Rolle ein
     await wait(120)
-    await rollUp(650)
+    // Der Stab läuft ungebremst in den Anschlag, sein Schwung geht auf den Bereich über: der gleitet aus und kommt am
+    // äußersten Punkt zur Ruhe, sodass der Neuaufbau dort keinen Ruck macht.
+    await rollUp(620, easeInSine)
     await document
       .querySelector<HTMLElement>('.learn')
       ?.animate([{ translate: '0 0' }, { translate: `${LEVEL_KICK}px 0` }], {
-        duration: 140,
-        easing: 'cubic-bezier(0.2, 0.6, 0.4, 1)',
+        duration: 240,
+        easing: 'cubic-bezier(0.61, 1, 0.88, 1)',
         fill: 'forwards',
       })
       .finished.catch(() => {})
@@ -581,6 +583,10 @@
 
   /** so weit (px) stößt der Anschlag des Stabs beim Einrollen den Bereich nach rechts */
   const LEVEL_KICK = 36
+  /** Rückweg nach dem Stoß: weich, mit kaum sichtbarem Nachschwingen */
+  const LEVEL_BACK = spring(0.55, 0.15)
+  /** anfahren und ungebremst ankommen */
+  const easeInSine = (t: number) => 1 - Math.cos((t * Math.PI) / 2)
 
   /** neue Stufe nach changeLevel: von rechts zurückfedern, Stufe oben ploppt auf, dann ausrollen */
   async function enterLevel() {
@@ -590,7 +596,7 @@
     entering = false
     document
       .querySelector<HTMLElement>('.learn')
-      ?.animate([{ translate: `${LEVEL_KICK}px 0` }, { translate: '0 0' }], { duration: BOUNCY.ms, easing: cssEase(BOUNCY) })
+      ?.animate([{ translate: `${LEVEL_KICK}px 0` }, { translate: '0 0' }], { duration: LEVEL_BACK.ms, easing: cssEase(LEVEL_BACK) })
     document
       .querySelector<HTMLElement>('.level-pill')
       ?.animate([{ scale: 0.8 }, { scale: 1 }], { duration: BOUNCY.ms, easing: cssEase(BOUNCY) })
