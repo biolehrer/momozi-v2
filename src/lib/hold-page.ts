@@ -4,6 +4,7 @@
 // (Android-Browser mit ein- und ausfahrenden Leisten). Nur was in der Fläche selbst wirklich scrollt (lange Rückmeldung
 // im Querformat, die Zeichenleiste quer), darf es weiter; dort verhindert overscroll-behavior: contain, dass es am Ende
 // auf die Seite übergeht.
+import { stylusTap } from './stylus'
 
 /** Was über ein Element zählt, ob es entlang einer Richtung scrollen kann */
 export interface ScrollBox {
@@ -56,6 +57,8 @@ export function holdPage(node: HTMLElement): () => void {
     if (!e.cancelable || !t) return
     // mit zwei Fingern (Zoomen) nichts anhalten
     if (e.touches.length > 1) return
+    // Stift beim Antippen nicht anhalten, sonst kommt der Klick nicht an (lib/stylus.ts)
+    if (stylusTap(t, start)) return
     const axis = start ? axisOf(t.clientX - start.x, t.clientY - start.y) : 'y'
     if (!scrollerWithin(e.target, node, axis)) e.preventDefault()
   }
