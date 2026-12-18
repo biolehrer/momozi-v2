@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cornerRadius, fitIndex, follow, funnelContent, funnelPath, funnelShape, morphAt, morphStart, BUTTON_DIM } from './morph'
+import { cornerRadius, fitIndex, shapeClosed, follow, funnelContent, funnelPath, funnelShape, morphAt, morphStart, BUTTON_DIM } from './morph'
 
 const popup = { left: 200, top: 200, width: 400, height: 300 }
 
@@ -129,6 +129,15 @@ describe('fitIndex (Übergabe an den Knopf)', () => {
   it('findet das erste Bild, in dem die Form genau der Knopf ist', () => {
     const shapes = [0, 0.5, 0.9, 1, 1].map((c) => funnelShape(c, win, btn, 20, 18))
     expect(fitIndex(shapes, btn)).toBe(3)
+  })
+
+  it('misst, wie weit die ganze Form zu ist, an der Kante, die am weitesten weg ist', () => {
+    expect(shapeClosed(funnelShape(0, win, btn, 20, 18), win, btn)).toBe(0)
+    expect(shapeClosed(funnelShape(1, win, btn, 20, 18), win, btn)).toBe(1)
+    // die Oberkante ist schon am Knopf, die Unterkante noch nicht
+    const half = funnelShape(0.7, win, btn, 20, 18, 0.5)
+    expect(half.top).toBe(btn.top)
+    expect(shapeClosed(half, win, btn)).toBeLessThan(0.5)
   })
 
   it('nimmt sonst das Bild, das dem Knopf am nächsten kommt', () => {

@@ -141,6 +141,18 @@ export function funnelShape(
   }
 }
 
+/** wie weit die Form vom Fenster (0) zum Knopf (1) ist: die Kante oder Breite, die noch am weitesten weg ist */
+export function shapeClosed(f: FunnelShape, win: Box, btn: Box) {
+  const part = (now: number, from: number, to: number) => (Math.abs(to - from) < 0.5 ? 1 : (now - from) / (to - from))
+  const done = Math.min(
+    part(f.top, win.top, btn.top),
+    part(f.bottom, win.top + win.height, btn.top + btn.height),
+    part(f.topWidth, win.width, btn.width),
+    part(f.bottomWidth, win.width, btn.width),
+  )
+  return Math.min(1, Math.max(0, done))
+}
+
 /**
  * Wann die Form zum ersten Mal genau der Knopf ist (Index in `shapes`): Oben- und Unterkante und beide Breiten liegen
  * höchstens `tolerance` px daneben. Sonst das Bild, das ihm in der zweiten Hälfte am nächsten kommt.

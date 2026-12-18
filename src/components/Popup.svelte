@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { edgesOf, heightFor, rowWave, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelContent, funnelPath, funnelShape, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelContent, shapeClosed, funnelPath, funnelShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -181,7 +181,10 @@
       const gap = Math.max(0, out ? c - lag[i] : lag[i] - c) * (1 - smooth(ramp(i / landed, 0.5, 1)))
       return Math.min(1, c + gap)
     })
+    // wie weit die ganze Form zu ist, an ihrer Lage gemessen: die Kante, die noch am weitesten weg ist, zählt. Erst wenn auch die Unterkante am
+    // Knopf ist, färbt sich die Fläche ganz und die Beschriftung erscheint (sonst hinge ein fertiger Knopf über einem Sack)
     const shapes = closed.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, closedBottom[i]))
+    const whole = shapes.map((f) => shapeClosed(f, win, btn))
     const paths = shapes.map((f) => funnelPath(f))
     const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
     const content = copy.animate(
@@ -204,10 +207,10 @@
       if (t < total && content.playState !== 'finished') drawing = requestAnimationFrame(draw)
     }
     const paintAt = (k: number) => {
-      const t = ramp(closed[k], 0.5, 1)
+      const t = ramp(whole[k], 0.5, 1)
       path.setAttribute('d', paths[k])
       shade.setAttribute('d', paths[k])
-      shade.style.opacity = String(round(1 - ramp(closed[k], 0.4, 0.95)))
+      shade.style.opacity = String(round(1 - ramp(whole[k], 0.4, 0.95)))
       path.style.fill = mix(own.backgroundColor, paint.backgroundColor, t)
       path.style.stroke = mix(own.borderTopColor, paint.borderTopColor, t)
     }
@@ -216,33 +219,38 @@
     const anims: Animation[] = [
       content,
       label.animate(
-        closed.map((c) => {
+        whole.map((c) => {
           const k = 0.6 + 0.4 * ramp(c, 0.6, 1)
-          return { transform: `scale(${round(k)})`, opacity: ramp(c, 0.72, 0.95) }
+          return { transform: `scale(${round(k)})`, opacity: ramp(c, 0.8, 0.98) }
         }),
         timing,
       ),
-      node.animate([{ opacity: 0 }, { opacity: 0 }], { duration: total, fill: out ? 'forwards' : 'none' }),
     ]
     // Übergabe ohne Überblenden: Beim Schließen ist die Fläche in dem Moment, in dem sie zum ersten Mal ganz im Knopf
     // ist, genau der Knopf; dort verschwindet die Ebene, und der echte Knopf steht an ihrer Stelle
+    // Beim Öffnen übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide
+    // Animationen laufen auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
     from.style.opacity = ''
-    const handoff = out ? Math.min(0.999, fitIndex(shapes, btn) / steps) : 0
+    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : landed) / steps)
     const swap = (a: number, b: number) => [
       { opacity: a, offset: 0 },
       { opacity: a, offset: handoff },
       { opacity: b, offset: Math.min(1, handoff + 0.001) },
       { opacity: b, offset: 1 },
     ]
-    anims.push(layer.animate(out ? swap(1, 0) : [{ opacity: 1 }, { opacity: 1 }], timing))
+    anims.push(layer.animate(swap(1, 0), timing))
+    anims.push(node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1), { ...timing, fill: out ? 'forwards' : 'none' }))
     const fade = from.animate(out ? swap(0, 1) : [{ opacity: 0 }, { opacity: 0 }], timing)
     anims.push(fade)
     running = anims
-    settled = setTimeout(() => {
-      cancelAnimationFrame(drawing)
-      layer.remove()
-      fade.cancel()
-    }, total)
+    content.finished.then(
+      () => {
+        cancelAnimationFrame(drawing)
+        layer.remove()
+        fade.cancel()
+      },
+      () => {},
+    )
     return { duration: total }
   }
   let drawing = 0
@@ -273,6 +281,7 @@
   function morph(node: HTMLElement, from: HTMLElement, out: boolean, fold = false, target?: Box): TransitionConfig {
     if (fold) return funnel(node, from, out, target)
     for (const a of running) a.cancel()
+    node.parentElement?.querySelector(':scope > .genie')?.remove()
     clearTimeout(settled)
     node.querySelector(':scope > .morph-skin')?.remove()
     const inner = node.querySelector<HTMLElement>(':scope > .inner')
@@ -415,6 +424,8 @@
       border: `${bw} ${cs.borderTopStyle} ${cs.borderTopColor}`,
       boxShadow: cs.boxShadow,
     })
+    // ohne Übergang: Knöpfe blenden Farben sonst über (app.css), und Haut und Knopf wären kurz doppelt oder halb da
+    e.style.transition = 'none'
     if (cs.position === 'static') e.style.position = 'relative'
     e.style.isolation = 'isolate'
     e.style.background = 'transparent'
@@ -424,8 +435,11 @@
     return s
   }
   function unskin(e: HTMLElement) {
+    if (!e.querySelector(':scope > .fold-skin')) return
     e.querySelector(':scope > .fold-skin')?.remove()
     for (const k of ['position', 'isolation', 'background', 'borderColor', 'boxShadow'] as const) e.style[k] = ''
+    void getComputedStyle(e).backgroundColor
+    e.style.transition = ''
   }
   /** Bilder der Kette auf einen Knopf (Lage, ein wenig Schrift) und seine Haut (die eigentliche Verformung) legen */
   function play(e: HTMLElement, frames: WaveFrame[], i: number, delay: number) {
@@ -452,9 +466,9 @@
    * Welle läuft, am Ursprung stark, nach außen schwächer.
    * - Öffnen: `el` wird zum Fenster. Seine Lücke bleibt offen, bis das Fenster sich gelöst hat, dann zieht sie die
    *   Nachbarn hinein, den nächsten zuerst.
-   * - Schließen (`back`): Die Nachbarn weichen auseinander, bis die Lücke so breit ist wie der gequetschte Knopf. Genau
-   *   wenn das Fenster dort ankommt, ist er da, noch in Fahrt: Er wird weiter gestaucht, federt auf und schiebt die
-   *   Nachbarn zur Seite. Gibt die Lage zurück, in die das Fenster laufen soll.
+   * - Schließen (`back`): Die Nachbarn weichen auseinander, bis die Lücke so breit ist wie der Knopf. Genau wenn das
+   *   Fenster dort ankommt, ist er fertig da und steht still; sein Aufprall läuft als Welle zu den Nachbarn hinaus.
+   *   Gibt die Lage zurück, in die das Fenster laufen soll.
    */
   function slideRow(el: HTMLElement, change: () => void, back?: { landing: number; rate: number; width: number }) {
     const all = [...(el.parentElement?.children ?? [])].filter((c): c is HTMLElement => c instanceof HTMLElement)
