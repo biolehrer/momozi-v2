@@ -1,9 +1,9 @@
 // „Weiter“ in einem Takt (Lektion, Töne und Pinyin üben): Die alte Aufgabe gleitet nach links hinaus, zusammen mit der
 // Rückmeldung (components/FeedbackSheet.svelte, alles verlässt den Bildschirm in dieselbe Richtung); die neue kommt kurz
-// danach von rechts herein, wenn die alte schon fast weg ist, damit sich beide kaum überdecken. Die Knöpfe unten (.dock) bleiben dabei stehen:
-// Sie sind fest am Bildschirm, ein verschobener Vorfahr würde sie mitnehmen. Darum bewegen sich nur die Teile der
-// Aufgabe, in denen kein .dock steckt, und die alte Aufgabe verlässt sofort den Fluss (absolut an ihrem Platz), damit
-// die neue gleich dort steht, wo sie hingehört. Svelte-Übergänge für {#key} in views/Lesson.svelte.
+// danach von rechts herein, wenn die alte schon fast weg ist, damit sich beide kaum überdecken. Die Knöpfe unten (.dock)
+// sind fest am Bildschirm, ein verschobener Vorfahr würde sie mitnehmen. Darum bewegen sich die Teile der Aufgabe, in
+// denen kein .dock steckt, und der Inhalt der Leiste (.dock-inner) für sich. Die alte Aufgabe verlässt sofort den Fluss
+// (absolut an ihrem Platz), damit die neue gleich dort steht, wo sie hingehört. Svelte-Übergänge für {#key} in views/Lesson.svelte.
 import type { TransitionConfig } from 'svelte/transition'
 import { CALM, EXIT_MS, FADE_MS, cssEase, still } from '../motion'
 import { holdFor } from '../page-motion'
@@ -35,7 +35,9 @@ function animateAll(els: HTMLElement[], frames: Keyframe[], opts: KeyframeAnimat
 
 /** neue Aufgabe: von rechts herein (ruhige Feder) */
 export function taskIn(node: HTMLElement): TransitionConfig {
-  const els = movers(node)
+  // die Knöpfe unten kommen mit herein (nur ihr Inhalt: Die Leiste selbst ist fest am Bildschirm); stünden sie schon,
+  // sähe die gehende Rückmeldung aus wie das oberste Blatt eines Stapels
+  const els = [...movers(node), ...node.querySelectorAll<HTMLElement>('.dock-inner')]
   if (still()) {
     animateAll(els, [{ opacity: 0 }, { opacity: 1 }], { duration: FADE_MS })
     return { duration: FADE_MS }
