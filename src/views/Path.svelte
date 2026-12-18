@@ -5,6 +5,11 @@
   let returnTo: { unit: string; step: string } | undefined
   /** Momo hat beim Öffnen der App schon einmal gehüpft (danach steht er beim Wiederkommen einfach da) */
   let greeted = false
+  /**
+   * Stufe gewechselt (changeLevel): Die Seite baut sich mit der neuen Adresse neu auf, und die neue Rolle kommt von
+   * dieser Seite herein (1: von rechts, -1: von links) und rollt aus
+   */
+  let levelEntry = 0
 </script>
 
 <script lang="ts">
@@ -105,7 +110,7 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
-  import { CALM, SNAPPY, enter, leave } from '../lib/motion'
+  import { BOUNCY, CALM, EXIT_MS, SNAPPY, cssEase, enter, leave } from '../lib/motion'
   import { ROD_W, centerOn, rollPull, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
   import { haptic } from '../lib/haptics'
@@ -203,7 +208,7 @@
 
   function pick(lvl: number) {
     picker = false
-    if (lvl !== shown) go(lvl === level ? '/' : `/?hsk=${lvl}`, { replace: true })
+    if (lvl !== shown) void changeLevel(lvl)
   }
 
   /** zählt als Station der Rolle (der freiwillige Knoten „Aussprache“ nicht) */
@@ -235,10 +240,9 @@
   })
 
   /** Rolle beim Öffnen: die gerade geschaffte, sonst die, von der aus man gestartet ist, sonst die des nächsten Schritts */
-  function defaultView(): string | null {
-    const list = shownUnits
+  function defaultView(list = shownUnits): string | null {
     if (!list.length) return null
-    if (finaleUnit) return finaleUnit.id
+    if (finaleUnit && list.includes(finaleUnit)) return finaleUnit.id
     if (returnTo && list.some((u) => u.id === returnTo!.unit)) return returnTo.unit
     if (nextStep && list.some((u) => u.id === nextStep!.unitId)) return nextStep.unitId
     return (list.find((u) => !sealed.has(u.id) && !canJump(u.id)) ?? list.find((u) => !sealed.has(u.id)) ?? list[list.length - 1]).id
@@ -432,6 +436,10 @@
   }
   /** läuft gerade ein Auf- oder Einrollen: Antippen wartet */
   let busy = $state(false)
+  /** neue Stufe gewählt: Rolle und Kopf bleiben unsichtbar, bis sie hereinkommen (enterLevel) */
+  const entryDir = levelEntry
+  levelEntry = 0
+  let entering = $state(untrack(() => entryDir !== 0 && !!view))
   /** Siegel am Ende gerade aufgedrückt */
   let stampSeal = $state(false)
   let frame = 0
@@ -499,6 +507,19 @@
     hopMomo()
   }
 
+  /** Rolle ganz eingerollt hinstellen (Anfang von unroll), etwa bevor sie hereinkommt */
+  function showRolled() {
+    const s = strip
+    const p = paper
+    if (!s || !p || !layout) return
+    const w = layout.width
+    const f = rollFrame(0, w, s.clientWidth, OFF)
+    p.style.clipPath = rollClip(w - f.hidden)
+    p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
+    s.scrollLeft = f.scroll
+    momoHidden = true
+  }
+
   /** geschaffte Rolle einrollen: Der Stab fährt zurück nach links */
   async function rollUp(ms: number) {
     const s = strip
@@ -530,6 +551,53 @@
     busy = true
     // beim Wechsel von Hand kurz (beim Abschluss einer Einheit länger, finale)
     await unroll(ROLL_SWITCH_MS)
+    busy = false
+  }
+
+  /**
+   * Andere HSK-Stufe: Die Rolle rollt sich ein und rückt samt Kopf und Fenster zur Seite weg (höhere Stufe nach links, wie ein Blatt
+   * weiter), die Rolle der neuen Stufe kommt eingerollt von der anderen Seite, die Stufe oben ploppt auf, dann rollt die
+   * neue Rolle aus. Ohne Bewegung (oder ohne Rolle): gleich wechseln.
+   */
+  async function changeLevel(lvl: number) {
+    const to = lvl === level ? '/' : `/?hsk=${lvl}`
+    if (reduce() || busy || !view || !strip) return go(to, { replace: true })
+    const dir = lvl > shown ? 1 : -1
+    const parts = () => [...document.querySelectorAll<HTMLElement>('.learn > .rhead, .learn > .wrap, .learn > .card')]
+    busy = true
+    momoFrom = null
+    // das Fenster läuft erst in die Stufe zurück, dann rollt die Rolle ein
+    await wait(120)
+    await rollUp(650)
+    const away = parts().map((el) =>
+      el.animate([{ transform: 'none', opacity: 1 }, { transform: `translateX(${-dir * 48}px)`, opacity: 0 }], {
+        duration: EXIT_MS,
+        easing: 'cubic-bezier(0.4, 0, 0.9, 0.5)',
+        fill: 'forwards',
+      }),
+    )
+    await Promise.all(away.map((a) => a.finished.catch(() => {})))
+    // die Seite baut sich für die neue Stufe neu auf; dort kommt die Rolle herein (enterLevel)
+    levelEntry = dir
+    go(to, { replace: true })
+  }
+
+  /** neue Stufe nach changeLevel: eingerollt von der Seite herein, die Stufe oben ploppt auf, dann ausrollen */
+  async function enterLevel(dir: number) {
+    busy = true
+    momoPlaced = true
+    showRolled()
+    entering = false
+    for (const el of document.querySelectorAll<HTMLElement>('.learn > .rhead, .learn > .wrap, .learn > .card'))
+      el.animate([{ transform: `translateX(${dir * 48}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], {
+        duration: CALM.ms,
+        easing: cssEase(CALM),
+      })
+    document
+      .querySelector<HTMLElement>('.level-pill')
+      ?.animate([{ scale: 0.8 }, { scale: 1 }], { duration: BOUNCY.ms, easing: cssEase(BOUNCY) })
+    await wait(160)
+    await unroll(1000)
     busy = false
   }
 
@@ -936,6 +1004,10 @@
     placed = true
     untrack(() =>
       tick().then(async () => {
+        if (entering) {
+          startPaint()
+          return void enterLevel(entryDir)
+        }
         if (held) {
           // schon an die Stelle, an der es losgeht; bewegt wird erst, wenn man den Pfad sieht
           prePlace()
@@ -1136,7 +1208,7 @@
   {/snippet}
 </Header>
 
-<div class="learn {mode}" {@attach learnArea}>
+<div class="learn {mode}" class:entering {@attach learnArea}>
   {#if view}
     {@const t = tally(view)}
     {@const nextLocked = !!nextUnit && canJump(nextUnit.id)}
@@ -1383,8 +1455,9 @@
           >{#if momoAway === 'right'}<Icon name="chevron" size={16} stroke={2.5} />{/if}</button
         >
       {/if}
-      <!-- gesperrte Rolle: nur ein Schild oben auf dem Bild, kein Fenster; Wischen geht hindurch -->
-      {#if viewLocked}
+      <!-- gesperrte Rolle: nur ein Schild oben auf dem Bild, kein Fenster; Wischen geht hindurch. Erst, wenn die Rolle
+           steht (beim Auf- und Einrollen hinge es sonst über leerem Grund) -->
+      {#if viewLocked && !busy && !entering}
         <span class="locktag" in:enter={{ scale: 0.85, spring: SNAPPY }} out:leave={{ scale: 0.9 }}><Icon name="lock" size={18} />{view.level > level
             ? `Beginnt nach HSK ${view.level - 1}`
             : 'Noch gesperrt'}</span>
@@ -1750,6 +1823,10 @@
   /* ---------- Seite: fest wie eine App, nur die Rolle bewegt sich ---------- */
   :global(html:has(.learn)) {
     overflow: hidden;
+  }
+  /* neue Stufe: Kopf, Rolle und Fenster erscheinen erst mit ihrer Bewegung (enterLevel) */
+  .learn.entering > :is(.rhead, .wrap, .card) {
+    opacity: 0;
   }
   .learn {
     /* Farben der Rolle: Papier, Kante, Landschaft (im dunklen Schema unten) */
