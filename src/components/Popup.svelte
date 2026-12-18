@@ -27,8 +27,9 @@
   import Icon from './Icon.svelte'
   import { backdropFade, dragCloses, dragScale, dragStarts, endVelocity } from '../lib/sheet-swipe'
   import type { TransitionConfig } from 'svelte/transition'
-  import { CALM, EXIT_MORPH, enter, leave, still, veil } from '../lib/motion'
-  import { BUTTON_DIM, cornerRadius, morphAt, morphStart } from '../lib/morph'
+  import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
+  import { edgesOf, heightFor, rowWave, settle, simulate, type WaveFrame } from '../lib/jelly'
+  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -79,8 +80,236 @@
   let running: Animation[] = []
   let settled: ReturnType<typeof setTimeout> | undefined
 
-  function morph(node: HTMLElement, from: HTMLElement, out: boolean): TransitionConfig {
+  const ramp = (x: number, a: number, b: number) => Math.min(1, Math.max(0, (x - a) / (b - a)))
+  const round = (x: number) => Math.round(x * 100) / 100
+  const round4 = (x: number) => Math.round(x * 10000) / 10000
+  /** in so viele waagerechte Bänder wird der Inhalt geschnitten, wenn er sich mit der Form verformt */
+  const BANDS = 32
+  /**
+   * Fenster aus der Reihe (`data-fold`): Es läuft wie durch einen Trichter aus dem Knopf und wieder hinein
+   * (funnelShape in lib/morph.ts). Während der Bewegung liegt darüber eine Ebene mit der Form als glatter Fläche und
+   * einer Kopie des Inhalts, die ihr träge folgt; das Fenster selbst ist so lange unsichtbar.
+   */
+  function funnel(node: HTMLElement, from: HTMLElement, out: boolean, target?: Box): TransitionConfig {
     for (const a of running) a.cancel()
+    clearTimeout(settled)
+    cancelAnimationFrame(drawing)
+    node.querySelector(':scope > .morph-skin')?.remove()
+    node.parentElement?.querySelector(':scope > .genie')?.remove()
+    const spring = out ? FOLD.out : FOLD.in
+    const win = node.getBoundingClientRect()
+    const btn = target ?? from.getBoundingClientRect()
+    const own = getComputedStyle(node)
+    const look = getComputedStyle(from)
+    const winRadius = parseFloat(own.borderTopLeftRadius) || 0
+    const btnRadius = cornerRadius(look.borderTopLeftRadius, btn.width, btn.height)
+    const layer = document.createElement('div')
+    layer.className = 'genie'
+    layer.setAttribute('aria-hidden', 'true')
+    layer.inert = true
+    Object.assign(layer.style, { position: 'fixed', inset: '0', pointerEvents: 'none', zIndex: own.zIndex })
+    const svgNs = 'http://www.w3.org/2000/svg'
+    const svg = document.createElementNS(svgNs, 'svg')
+    Object.assign(svg.style, { position: 'absolute', inset: '0', width: '100%', height: '100%', overflow: 'visible' })
+    const path = document.createElementNS(svgNs, 'path')
+    // die Fläche geht in Farbe und Rand vom Fenster in den Knopf über; am Ende ist sie der Knopf
+    const paint = getComputedStyle(from.querySelector<HTMLElement>(':scope > .fold-skin') ?? from)
+    const mix = (a: string, b: string, t: number) => `color-mix(in srgb, ${a} ${round(100 - t * 100)}%, ${b})`
+    path.setAttribute('stroke-width', own.borderTopWidth)
+    // der Schatten des Fensters wandert mit der Form und vergeht, während sie zum Knopf wird
+    const shade = document.createElementNS(svgNs, 'path')
+    shade.setAttribute('fill', own.backgroundColor)
+    shade.style.filter = dropShadow(own.boxShadow)
+    svg.append(shade, path)
+    // der Inhalt: eine Kopie des Fensters ohne eigene Fläche
+    const copy = node.cloneNode(true) as HTMLElement
+    copy.removeAttribute('role')
+    copy.removeAttribute('aria-modal')
+    copy.classList.remove('morphing')
+    Object.assign(copy.style, {
+      position: 'absolute',
+      inset: 'auto',
+      left: `${win.left}px`,
+      top: `${win.top}px`,
+      width: `${win.width}px`,
+      height: `${win.height}px`,
+      maxHeight: 'none',
+      margin: '0',
+      transform: 'none',
+      transformOrigin: '0 0',
+      transition: 'none',
+      opacity: '1',
+      background: 'transparent',
+      border: 'none',
+      boxShadow: 'none',
+    })
+    // die Beschriftung des Knopfs entsteht in der Fläche, wenn sie zum Knopf wird (und vergeht beim Öffnen darin)
+    const label = from.cloneNode(true) as HTMLElement
+    label.querySelector(':scope > .fold-skin')?.remove()
+    label.removeAttribute('aria-haspopup')
+    Object.assign(label.style, {
+      position: 'absolute',
+      left: `${btn.left + btn.width / 2 - from.offsetWidth / 2}px`,
+      top: `${btn.top + btn.height / 2 - from.offsetHeight / 2}px`,
+      width: `${from.offsetWidth}px`,
+      height: `${from.offsetHeight}px`,
+      margin: '0',
+      background: 'transparent',
+      borderColor: 'transparent',
+      boxShadow: 'none',
+      translate: 'none',
+      scale: 'none',
+      opacity: '1',
+      display: '',
+    })
+    layer.append(svg, copy, label)
+    node.parentElement?.append(layer)
+
+    const bottomSpring = out ? FOLD.outBottom : FOLD.inBottom
+    const total = Math.max(spring.ms, bottomSpring.ms)
+    // fein vorausberechnet (alle 4 ms), damit auch Bildschirme mit 90 oder 120 Hz in jedem Bild einen eigenen Schritt
+    // zeigen statt zwei gleiche
+    const steps = Math.max(12, Math.round(total / 4))
+    const at = (sp: Spring, i: number) => {
+      const e = sp.ease(Math.min(1, (i * total) / steps / sp.ms))
+      return out ? e : 1 - e
+    }
+    const closed = Array.from({ length: steps + 1 }, (_, i) => at(spring, i))
+    // Beim Schließen laufen beide Kanten ohne Überschwingen weich in den Knopf (kein harter Anschlag); beim Öffnen
+    // schwingt das Fenster ein wenig über seine Größe hinaus und federt zurück (funnelShape)
+    const closedBottom = Array.from({ length: steps + 1 }, (_, i) => at(bottomSpring, i))
+    // Beim Schließen eilt der Inhalt der Form träge voraus (er ist also immer etwas weiter im Knopf und bleibt in
+    // ihr); das klingt aus, bis die Form angekommen ist, danach steht er still. Beim Öffnen wächst er genau mit der
+    // Form aus dem Knopf: Hinkte er nach, käme er erst spät und zoomte am Ende noch auf
+    const lag = trail(closed, total / steps)
+    const landed = Math.max(1, landIndex(closed, out), landIndex(closedBottom, out))
+    const inner = closed.map((c, i) => {
+      const gap = out ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
+      return Math.min(1, c + gap)
+    })
+    // wie weit die ganze Form zu ist, an ihrer Lage gemessen: die Kante, die noch am weitesten weg ist, zählt. Erst wenn auch die Unterkante am
+    // Knopf ist, färbt sich die Fläche ganz und die Beschriftung erscheint (sonst hinge ein fertiger Knopf über einem Sack)
+    const shapes = closed.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, closedBottom[i]))
+    const whole = shapes.map((f) => shapeClosed(f, win, btn))
+    const paths = shapes.map((f) => funnelPath(f))
+    const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
+    // Der Inhalt verformt sich mit der Form: in waagerechte Bänder geschnitten, jedes so breit wie die Form auf seiner
+    // Höhe (oben schmal wie der Hals, unten breit). Ein starres Rechteck ragte oben seitlich aus der Form heraus
+    // so weit bleibt der Inhalt seitlich vom Rand der Form weg (ihr Rand selbst)
+    const inset = parseFloat(own.borderTopWidth) || 0
+    const inside = inner.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, Math.max(c, closedBottom[i])))
+    // Alles in der Ebene (Form, Inhalt, Beschriftung) wird im selben Bild aus demselben Schritt gezeichnet. Liefe der
+    // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
+    // ragte über ihren Rand
+    const bands = Array.from({ length: BANDS }, (_, b) => {
+      const band = b ? (copy.cloneNode(true) as HTMLElement) : copy
+      const y0 = (win.height * b) / BANDS
+      const y1 = (win.height * (b + 1)) / BANDS
+      // die Bänder überlappen um einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint
+      band.style.clipPath = `inset(${Math.max(0, y0 - 0.5)}px 0 ${Math.max(0, win.height - y1 - 0.5)}px 0)`
+      band.style.willChange = 'transform, opacity'
+      if (b) label.before(band)
+      const frames = inside.map((fi, i) => {
+        // nie über die sichtbare Form hinaus: oben, unten und an jeder Seite gilt die engere der beiden Formen
+        const f = shapes[i]
+        const top = Math.max(fi.top, f.top)
+        const bottom = Math.max(top + 1, Math.min(fi.bottom, f.bottom))
+        const sy = (bottom - top) / win.height
+        const y = top + ((b + 0.5) / BANDS) * (bottom - top)
+        const seen = funnelProfile(f, (y - f.top) / Math.max(1, f.bottom - f.top))
+        const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
+        // der Abstand zum Rand wächst erst mit der Verformung: als fertiges Fenster liegt der Inhalt genau wie im echten
+        const half = Math.max(0, Math.min(seen.half, mine.half) - inset * smooth(ramp(whole[i], 0, 0.15)))
+        const sx = (2 * half) / win.width
+        return `translate(${round(seen.x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
+      })
+      return { band, frames }
+    })
+    // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
+    const fades = inner.map((c) => String(round(out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97))))
+    const labels = whole.map((c) => ({ transform: `scale(${round(0.6 + 0.4 * ramp(c, 0.6, 1))})`, opacity: String(round(ramp(c, 0.8, 0.98))) }))
+    label.style.willChange = 'transform, opacity'
+    const paintAt = (k: number) => {
+      const t = ramp(whole[k], 0.5, 1)
+      path.setAttribute('d', paths[k])
+      shade.setAttribute('d', paths[k])
+      shade.style.opacity = String(round(1 - ramp(whole[k], 0.4, 0.95)))
+      path.style.fill = mix(own.backgroundColor, paint.backgroundColor, t)
+      path.style.stroke = mix(own.borderTopColor, paint.borderTopColor, t)
+      for (const { band, frames } of bands) {
+        band.style.transform = frames[k]
+        band.style.opacity = fades[k]
+      }
+      label.style.transform = labels[k].transform
+      label.style.opacity = labels[k].opacity
+    }
+    paintAt(0)
+    // Übergabe ohne Überblenden: Beim Schließen ist die Fläche in dem Moment, in dem sie zum ersten Mal ganz im Knopf
+    // ist, genau der Knopf; dort verschwindet die Ebene, und der echte Knopf steht an ihrer Stelle. Beim Öffnen
+    // übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide Animationen laufen
+    // auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
+    from.style.opacity = ''
+    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed, closedBottom)) / steps)
+    const swap = (a: number, b: number) => [
+      { opacity: a, offset: 0 },
+      { opacity: a, offset: handoff },
+      { opacity: b, offset: Math.min(1, handoff + 0.001) },
+      { opacity: b, offset: 1 },
+    ]
+    // die Uhr der Ebene: nach ihr wird gezeichnet
+    const clock = layer.animate(swap(1, 0), timing)
+    const draw = () => {
+      const t = Number(clock.currentTime ?? 0)
+      paintAt(Math.min(steps, Math.max(0, Math.round((t / total) * steps))))
+      if (t < total && clock.playState !== 'finished') drawing = requestAnimationFrame(draw)
+    }
+    drawing = requestAnimationFrame(draw)
+    const fade = from.animate(out ? swap(0, 1) : [{ opacity: 0 }, { opacity: 0 }], timing)
+    running = [clock, node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1), { ...timing, fill: out ? 'forwards' : 'none' }), fade]
+    clock.finished.then(
+      () => {
+        cancelAnimationFrame(drawing)
+        layer.remove()
+        fade.cancel()
+      },
+      () => {},
+    )
+    return { duration: total }
+  }
+  let drawing = 0
+  /** ab welchem Bild beide Kanten ruhen (beim Öffnen, nach dem Überschwingen) */
+  function restIndex(top: number[], bottom: number[]) {
+    for (let i = top.length - 1; i >= 0; i--) if (Math.abs(top[i]) > 0.007 || Math.abs(bottom[i]) > 0.007) return Math.min(top.length - 1, i + 1)
+    return 0
+  }
+  /** das erste Bild, in dem eine Kante ganz angekommen ist (offen: 0, zu: 1) */
+  function landIndex(values: number[], out: boolean) {
+    const i = values.findIndex((c) => (out ? c >= 1 : c <= 0))
+    return i < 0 ? values.length - 1 : i
+  }
+  const smooth = (x: number) => x * x * (3 - 2 * x)
+  /** box-shadow (auch mehrere Lagen) als filter: drop-shadow, für Flächen ohne Kasten */
+  function dropShadow(box: string) {
+    if (!box || box === 'none') return ''
+    return box
+      .split(/,(?![^(]*\))/)
+      .map((layer) => {
+        const color = layer.match(/(rgba?|hsla?|color|oklch|lab)\([^)]*\)|#[0-9a-f]+/i)?.[0] ?? 'rgb(0 0 0 / 0.2)'
+        const [x = '0px', y = '0px', blur = '0px'] = layer.replace(color, '').trim().split(/\s+/)
+        return `drop-shadow(${x} ${y} ${blur} ${color})`
+      })
+      .join(' ')
+  }
+  /** wann das Fenster beim Schließen ganz im Knopf ist: wenn beide Kanten zum ersten Mal angekommen sind */
+  function foldArrival() {
+    const a = arrival(FOLD.out)
+    const b = arrival(FOLD.outBottom)
+    return a.ms >= b.ms ? a : b
+  }
+  function morph(node: HTMLElement, from: HTMLElement, out: boolean, fold = false, target?: Box): TransitionConfig {
+    if (fold) return funnel(node, from, out, target)
+    for (const a of running) a.cancel()
+    node.parentElement?.querySelector(':scope > .genie')?.remove()
     clearTimeout(settled)
     node.querySelector(':scope > .morph-skin')?.remove()
     const inner = node.querySelector<HTMLElement>(':scope > .inner')
@@ -88,13 +317,15 @@
     const base = own.transform === 'none' ? '' : own.transform
     // ein gezogenes Fenster ist etwas kleiner (dragScale); Verschiebungen nach base wirken mit dieser Größe
     const k = base ? new DOMMatrixReadOnly(base).a || 1 : 1
-    const b = from.getBoundingClientRect()
+    const b = target ?? from.getBoundingClientRect()
     const look = getComputedStyle(from)
+    // während die Reihe schwingt, trägt eine eigene Haut die Farbe des Knopfs (slideRow)
+    const paint = getComputedStyle(from.querySelector<HTMLElement>(':scope > .fold-skin') ?? from)
     const start = morphStart(b, node.getBoundingClientRect(), cornerRadius(look.borderTopLeftRadius, b.width, b.height), parseFloat(own.borderTopLeftRadius) || 0)
     // Haut in der Farbe des Knopfs: deckt am Anfang das Fenster, verblasst, während es wächst
     const skin = document.createElement('span')
     skin.className = 'morph-skin'
-    if (!/rgba\(.*,\s*0\)|transparent/.test(look.backgroundColor)) skin.style.background = look.backgroundColor
+    if (!/rgba\(.*,\s*0\)|transparent/.test(paint.backgroundColor)) skin.style.background = paint.backgroundColor
     node.append(skin)
     node.classList.add('morphing')
     // der Knopf bleibt stehen und tritt gedämpft zurück, bis das Fenster in ihn zurückläuft
@@ -104,7 +335,7 @@
     const steps = Math.max(12, Math.round(spring.ms / 16))
     const frames = Array.from({ length: steps + 1 }, (_, i) => {
       const e = spring.ease(i / steps)
-      return morphAt(out ? 1 - e : e, start)
+      return morphAt(out ? 1 - e : e, start, BUTTON_DIM)
     })
     const timing: KeyframeAnimationOptions = { duration: spring.ms, easing: 'linear', fill: out ? 'forwards' : 'backwards' }
     running = [
@@ -143,7 +374,7 @@
   /** der Knopf kommt zurück, falls das Fenster ohne Schließen-Bewegung verschwindet (etwa mit seiner Seite) */
   function restore() {
     return () => {
-      if (origin) origin.style.opacity = ''
+      if (origin) origin.style.opacity = origin.style.display = ''
     }
   }
   /**
@@ -152,7 +383,7 @@
    */
   let anchor = $state<{ x: number; y: number } | null>(null)
   function place(node: HTMLElement, from: HTMLElement) {
-    if (swipeable() || wide || !from.closest('.header')) return
+    if (wide || !from.closest('.header') || (swipeable() && !from.closest('[data-fold]'))) return
     const b = from.getBoundingClientRect()
     const w = node.offsetWidth
     const x = Math.min(Math.max(b.left + b.width / 2, 16 + w / 2), innerWidth - 16 - w / 2)
@@ -166,14 +397,190 @@
     void getComputedStyle(node).transform
     node.style.transition = ''
   }
+  /**
+   * Knöpfe in einer Reihe mit `data-fold` (Stufe, Serie, XP im Lernpfad): Der gedrückte Knopf wird ganz zum Fenster und
+   * verschwindet aus der Reihe, die anderen rutschen federnd in seine Lücke; beim Schließen öffnet sich die Lücke wieder
+   * und das Fenster läuft hinein. Das Fenster hängt dann auch am Handy oben unter der Reihe.
+   */
+  /**
+   * Feder ohne ihr langes Auslaufen: endet, sobald sie bis auf ein halbes Prozent am Ziel ist, und legt den Rest
+   * unmerklich drauf. So landet das Fenster weich im Knopf, ohne am Ende noch sichtbar nachzukriechen
+   */
+  function trimmed(sp: Spring): Spring {
+    const n = 400
+    let p = 1
+    for (let i = 1; i <= n; i++)
+      if (sp.ease(i / n) >= 0.995) {
+        p = i / n
+        break
+      }
+    const end = sp.ease(p)
+    return { ms: Math.round(sp.ms * p), ease: (x) => (x >= 1 ? 1 : Math.min(1, sp.ease(x * p) / end)) }
+  }
+  const FOLD = {
+    in: springOf(0.45, 0.25),
+    out: trimmed(springOf(0.3, 0)),
+    /** die Unterkante des Fensters läuft weicher und schwingt mehr nach als die Oberkante */
+    inBottom: springOf(0.52, 0.32),
+    outBottom: trimmed(springOf(0.34, 0)),
+    slide: springOf(0.42, 0.35),
+  }
+  let folding = false
+  /** so viel der Verformung macht die Schrift mit; den Rest trägt nur die Form */
+  const TEXT_GIVE = 0.3
+  const give = (v: number) => 1 + TEXT_GIVE * (v - 1)
+  const FPS = 60
+  const frameMs = (ms: number) => Math.round((ms * FPS) / 1000) * (1000 / FPS)
+  /** wann eine Feder zum ersten Mal am Ziel ist (ms) und wie schnell sie dort ist (Anteil des Wegs je s) */
+  function arrival(sp: Spring) {
+    const n = 400
+    for (let i = 1; i <= n; i++) {
+      const e = sp.ease(i / n)
+      if (e >= 0.995) return { ms: (sp.ms * i) / n, rate: ((e - sp.ease((i - 1) / n)) * n * 1000) / sp.ms }
+    }
+    return { ms: sp.ms, rate: 0 }
+  }
+  /** Aufschwung beim Öffnen, bis das Fenster sich vom Knopf gelöst hat (Anteil seines Wegs) */
+  const LIFT = 0.25
+  function liftMs(sp: Spring) {
+    const n = 200
+    for (let i = 1; i <= n; i++) if (sp.ease(i / n) >= LIFT) return (sp.ms * i) / n
+    return 0
+  }
+  /**
+   * Der Knopf bekommt eine eigene Haut (Hintergrund, Rand, Ecken), die sich verformen darf, während die Schrift
+   * darin nur ein wenig nachgibt. Gibt das Aufräumen zurück.
+   */
+  function skin(e: HTMLElement) {
+    e.querySelector(':scope > .fold-skin')?.remove()
+    const cs = getComputedStyle(e)
+    const s = document.createElement('span')
+    s.className = 'fold-skin'
+    const bw = cs.borderTopWidth
+    Object.assign(s.style, {
+      position: 'absolute',
+      inset: `-${bw}`,
+      zIndex: '-1',
+      pointerEvents: 'none',
+      borderRadius: cs.borderTopLeftRadius,
+      background: cs.backgroundColor,
+      border: `${bw} ${cs.borderTopStyle} ${cs.borderTopColor}`,
+      boxShadow: cs.boxShadow,
+    })
+    // ohne Übergang: Knöpfe blenden Farben sonst über (app.css), und Haut und Knopf wären kurz doppelt oder halb da
+    e.style.transition = 'none'
+    if (cs.position === 'static') e.style.position = 'relative'
+    e.style.isolation = 'isolate'
+    e.style.background = 'transparent'
+    e.style.borderColor = 'transparent'
+    e.style.boxShadow = 'none'
+    e.prepend(s)
+    return s
+  }
+  function unskin(e: HTMLElement) {
+    if (!e.querySelector(':scope > .fold-skin')) return
+    e.querySelector(':scope > .fold-skin')?.remove()
+    for (const k of ['position', 'isolation', 'background', 'borderColor', 'boxShadow'] as const) e.style[k] = ''
+    void getComputedStyle(e).backgroundColor
+    e.style.transition = ''
+  }
+  /** Bilder der Kette auf einen Knopf (Lage, ein wenig Schrift) und seine Haut (die eigentliche Verformung) legen */
+  function play(e: HTMLElement, frames: WaveFrame[], i: number, delay: number) {
+    for (const a of e.getAnimations()) if ((a as Animation & { fold?: boolean }).fold) a.cancel()
+    const s = skin(e)
+    const timing: KeyframeAnimationOptions = { duration: ((frames.length - 1) * 1000) / FPS, delay, easing: 'linear', fill: 'backwards' }
+    const body = e.animate(
+      frames.map((f) => ({ translate: `${f.x[i]}px 0`, scale: `${give(f.sx[i])} ${give(heightFor(f.sx[i]))}` })),
+      timing,
+    )
+    const hide = s.animate(
+      frames.map((f) => ({ scale: `${f.sx[i] / give(f.sx[i])} ${heightFor(f.sx[i]) / give(heightFor(f.sx[i]))}` })),
+      timing,
+    )
+    ;(body as Animation & { fold?: boolean }).fold = true
+    body.onfinish = () => unskin(e)
+    body.oncancel = () => {
+      hide.cancel()
+      unskin(e)
+    }
+  }
+  /**
+   * Die Reihe (Knöpfe mit `data-fold`) als eine weiche Kette (lib/jelly.ts), durch die der Stoß vom Knopf `el` als
+   * Welle läuft, am Ursprung stark, nach außen schwächer.
+   * - Öffnen: `el` wird zum Fenster. Seine Lücke bleibt offen, bis das Fenster sich gelöst hat, dann zieht sie die
+   *   Nachbarn hinein, den nächsten zuerst.
+   * - Schließen (`back`): Die Nachbarn weichen auseinander, bis die Lücke so breit ist wie der Knopf. Genau wenn das
+   *   Fenster dort ankommt, ist er fertig da und steht still; sein Aufprall läuft als Welle zu den Nachbarn hinaus.
+   *   Gibt die Lage zurück, in die das Fenster laufen soll.
+   */
+  function slideRow(el: HTMLElement, change: () => void, back?: { landing: number; rate: number; width: number }) {
+    const all = [...(el.parentElement?.children ?? [])].filter((c): c is HTMLElement => c instanceof HTMLElement)
+    const shown = () => all.filter((e) => e.getClientRects().length)
+    const span = (e: HTMLElement) => ({ left: e.offsetLeft, width: e.offsetWidth })
+    for (const e of all) for (const a of e.getAnimations()) if ((a as Animation & { fold?: boolean }).fold) a.cancel()
+    const was = new Map(shown().map((e) => [e, span(e)]))
+    const before = shown()
+    change()
+    const items = shown()
+    const layout = items.map(span)
+    const ends = (l: HTMLElement[]) => {
+      const r = l.map(span)
+      return [r[0]?.left ?? 0, (r.at(-1)?.left ?? 0) + (r.at(-1)?.width ?? 0)]
+    }
+    const [l0, r0] = ends(before)
+    const [l1, r1] = ends(items)
+    const walls = { wallLeft: Math.abs(l1 - l0) < 0.5, wallRight: Math.abs(r1 - r0) < 0.5 }
+    if (!back) {
+      const start = items.map((e) => was.get(e)!)
+      const { frames } = rowWave(layout, start, walls)
+      items.forEach((e, i) => play(e, frames, i, frameMs(liftMs(FOLD.in))))
+      return
+    }
+    // Die Nachbarn öffnen die Lücke, bis das Fenster ankommt; es landet als fertiger Knopf an seinem Platz. Der Knopf
+    // selbst bewegt sich danach nicht mehr, nur sein Aufprall läuft als Welle zu den Nachbarn hinaus.
+    const at = items.indexOf(el)
+    const w = layout[at].width
+    const sibs = items.filter((e) => e !== el)
+    const sibLayout = sibs.map(span)
+    const landing = frameMs(back.landing)
+    const one = simulate(sibLayout, sibLayout, { pos: edgesOf(sibs.map((e) => was.get(e)!)), vel: sibs.map(() => [0, 0]).flat() }, { ...walls, ms: landing })
+    // das Fenster landet weich, die Nachbarn bekommen trotzdem einen sanften Stoß, damit die Reihe als Ganzes nachgibt
+    const kick = Math.min(160, Math.max(80, (back.width - w) * back.rate * 0.08))
+    const pos = [...one.end.pos.slice(0, 2 * at), layout[at].left, layout[at].left + w, ...one.end.pos.slice(2 * at)]
+    const vel = [...one.end.vel.slice(0, 2 * at), 0, 0, ...one.end.vel.slice(2 * at)]
+    if (at > 0) vel[2 * at - 1] -= kick
+    if (at < items.length - 1) vel[2 * at + 2] += kick
+    const two = simulate(layout, layout, { pos, vel }, { ...walls, pinned: at })
+    settle(two.frames)
+    sibs.forEach((e) => {
+      const i = items.indexOf(e)
+      const j = sibs.indexOf(e)
+      play(e, [...one.frames.map((f) => ({ x: [f.x[j]], sx: [f.sx[j]] })), ...two.frames.slice(1).map((f) => ({ x: [f.x[i]], sx: [f.sx[i]] }))], 0, 0)
+    })
+    const r = el.getBoundingClientRect()
+    return { left: r.left, top: r.top, width: r.width, height: r.height }
+  }
   function come(node: HTMLElement) {
     origin = opener()
+    folding = !!origin?.closest('[data-fold]') && !still()
     if (origin) place(node, origin)
+    if (origin && folding) {
+      const t = morph(node, origin, false, true)
+      const o = origin
+      slideRow(o, () => (o.style.display = 'none'))
+      return t
+    }
     if (origin && !still()) return morph(node, origin, false)
     if (swipeable()) return enter(node, { y: 'calc(100% + 120px)', opacity: 1 })
     return enter(node, { y: 16, scale: 0.92 })
   }
   function go(node: HTMLElement) {
+    if (folding && origin?.isConnected) {
+      const o = origin
+      const land = foldArrival()
+      const box = slideRow(o, () => (o.style.display = ''), { landing: land.ms, rate: land.rate, width: node.offsetWidth })
+      if (box && box.width && box.top + box.height > 0 && box.top < innerHeight) return morph(node, o, true, true, box)
+    }
     if (origin?.isConnected && !still()) {
       const r = origin.getBoundingClientRect()
       if (r.width && r.bottom > 0 && r.top < innerHeight) return morph(node, origin, true)
@@ -452,6 +859,12 @@
     }
     .popup.sheet.dragging {
       transition: none;
+    }
+    /* aus einer Knopfreihe oben (data-fold): bleibt oben unter ihr */
+    .popup.sheet.anchored {
+      top: var(--ay);
+      bottom: auto;
+      max-height: calc(100dvh - var(--ay) - var(--tabbar-space) - 16px);
     }
     /* ohne Tab-Leiste (Lektion, Test, Lesen) sitzt das Fenster am unteren Rand */
     :global(html:not(:has(.shell.nav))) .popup.sheet {

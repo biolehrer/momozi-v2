@@ -64,7 +64,7 @@ const round = (x: number) => Math.round(x * 1e4) / 1e4 + 0
  * - `shell`, `button`: Deckkraft des ganzen Fensters und des Knopfs: Der Knopf bleibt stehen und wird nur gedämpft
  *   (BUTTON_DIM), während das Fenster aus ihm wächst; ganz am Anfang blendet das Fenster ein, damit nichts aufflackert
  */
-export function morphAt(p: number, s: MorphStart) {
+export function morphAt(p: number, s: MorphStart, dim = BUTTON_DIM) {
   const q = 1 - p
   const sx = s.sx + (1 - s.sx) * p
   const sy = s.sy + (1 - s.sy) * p
@@ -82,6 +82,148 @@ export function morphAt(p: number, s: MorphStart) {
     content: round(ramp(p, 0.3, 0.75)),
     skin: round(1 - ramp(p, 0, 0.45)),
     shell: round(ramp(p, 0, 0.18)),
-    button: round(1 - (1 - BUTTON_DIM) * ramp(p, 0, 0.3)),
+    button: round(1 - (1 - dim) * ramp(p, 0, 0.3)),
   }
+}
+
+/**
+ * Aus dem Knopf formen: Die Oberkante des Fensters hängt bündig am Knopf (beim Schließen ist sie zuerst dort, beim
+ * Öffnen löst sie sich zuletzt), der Rest ist frei verformbar: Die Unterkante wird schneller schmal als sie
+ * hochläuft, das Fenster wird also seitlich stark gequetscht und fließt wie aus einer Flasche aus dem Knopf. Die
+ * Seiten laufen oben parallel zum Knopf und weiten sich weich zum Rumpf. Am Anfang und Ende genau Fenster und Knopf.
+ * Die Form ist eine glatte Fläche (ein Pfad), der Inhalt bewegt sich als ein Stück darin.
+ *
+ * `closed`: 0 Fenster, 1 Knopf (darf bei einer Feder kurz darüber hinaus). Radien in px (Fenster, Knopf).
+ */
+/** over: wie stark das Fenster beim Überschwingen über seine Größe hinaus wächst */
+export const FLASK = { top: 1.7, drop: 1.3, squeeze: 0.6, over: 0.3 }
+const easeOut = (x: number) => 1 - (1 - x) * (1 - x)
+const smooth = (x: number) => x * x * (3 - 2 * x)
+const lerp = (a: number, b: number, t: number) => a + (b - a) * t
+const clamp01 = (x: number) => Math.min(1, Math.max(0, x))
+
+export interface FunnelShape {
+  top: number
+  topWidth: number
+  topX: number
+  topRadius: number
+  bottom: number
+  bottomWidth: number
+  bottomX: number
+  bottomRadius: number
+}
+
+export function funnelShape(
+  closed: number,
+  win: Box,
+  btn: Box,
+  winRadius: number,
+  btnRadius: number,
+  /** die Unterkante darf an einer eigenen, weicheren Feder laufen */
+  closedBottom = closed,
+): FunnelShape {
+  const c = Math.max(0, closed)
+  const cc = clamp01(c)
+  const atTop = easeOut(clamp01(cc * FLASK.top))
+  const b = Math.max(0, closedBottom)
+  const drop = clamp01(b) ** FLASK.drop + (b - clamp01(b))
+  const squeeze = cc ** FLASK.squeeze
+  const winX = win.left + win.width / 2
+  const btnX = btn.left + btn.width / 2
+  // schwingt die Feder über das Fenster hinaus (closed < 0), wird es kurz etwas breiter und länger, oben bleibt es hängen
+  const wide = Math.max(0, -closed) * FLASK.over * win.width
+  const long = Math.max(0, -closedBottom) * FLASK.over * win.height
+  return {
+    top: lerp(win.top, btn.top, atTop),
+    topWidth: lerp(win.width, btn.width, atTop) + wide,
+    topX: lerp(winX, btnX, atTop),
+    topRadius: lerp(winRadius, btnRadius, atTop),
+    bottom: lerp(win.top + win.height, btn.top + btn.height, drop) + long,
+    bottomWidth: lerp(win.width, btn.width, squeeze) + wide,
+    bottomX: lerp(winX, btnX, squeeze),
+    bottomRadius: lerp(winRadius, btnRadius, cc),
+  }
+}
+
+/** wie weit die Form vom Fenster (0) zum Knopf (1) ist: die Kante oder Breite, die noch am weitesten weg ist */
+export function shapeClosed(f: FunnelShape, win: Box, btn: Box) {
+  const part = (now: number, from: number, to: number) => (Math.abs(to - from) < 0.5 ? 1 : (now - from) / (to - from))
+  const done = Math.min(
+    part(f.top, win.top, btn.top),
+    part(f.bottom, win.top + win.height, btn.top + btn.height),
+    part(f.topWidth, win.width, btn.width),
+    part(f.bottomWidth, win.width, btn.width),
+  )
+  return Math.min(1, Math.max(0, done))
+}
+
+/**
+ * Wann die Form zum ersten Mal genau der Knopf ist (Index in `shapes`): Oben- und Unterkante und beide Breiten liegen
+ * höchstens `tolerance` px daneben. Sonst das Bild, das ihm in der zweiten Hälfte am nächsten kommt.
+ */
+export function fitIndex(shapes: FunnelShape[], btn: Box, tolerance = 1) {
+  const miss = (f: FunnelShape) =>
+    Math.max(
+      Math.abs(f.top - btn.top),
+      Math.abs(f.bottom - (btn.top + btn.height)),
+      Math.abs(f.topWidth - btn.width),
+      Math.abs(f.bottomWidth - btn.width),
+    )
+  const first = shapes.findIndex((f) => miss(f) <= tolerance)
+  if (first >= 0) return first
+  let best = shapes.length - 1
+  for (let k = Math.floor(shapes.length / 2); k < shapes.length; k++) if (miss(shapes[k]) < miss(shapes[best])) best = k
+  return best
+}
+
+/** halbe Breite und Mitte in der Höhe `t` (0 oben … 1 unten): oben parallel zum Knopf, weich zum Rumpf geweitet */
+export function funnelProfile(f: FunnelShape, t: number) {
+  const k = smooth(t)
+  return { half: lerp(f.topWidth, f.bottomWidth, k) / 2, x: lerp(f.topX, f.bottomX, k) }
+}
+
+/** Umriss als SVG-Pfad, oben und unten mit runden Ecken */
+export function funnelPath(f: FunnelShape, samples = 48): string {
+  const h = Math.max(0.5, f.bottom - f.top)
+  const left: string[] = []
+  const right: string[] = []
+  for (let k = 0; k <= samples; k++) {
+    const y = (h * k) / samples
+    const { half, x } = funnelProfile(f, k / samples)
+    const upper = y < h / 2
+    const r = Math.min(upper ? f.topRadius : f.bottomRadius, h / 2, half)
+    const d = upper ? y : h - y
+    const cut = d < r ? r - Math.sqrt(Math.max(0, r * r - (r - d) * (r - d))) : 0
+    left.push(`${round(x - half + cut)},${round(f.top + y)}`)
+    right.push(`${round(x + half - cut)},${round(f.top + y)}`)
+  }
+  return `M${left.join('L')}L${right.reverse().join('L')}Z`
+}
+
+/** wo der Inhalt sitzt: über die ganze Höhe, so breit wie die Form auf halber Höhe */
+export function funnelContent(f: FunnelShape): Box {
+  const mid = funnelProfile(f, 0.5)
+  return { left: mid.x - mid.half, top: f.top, width: mid.half * 2, height: Math.max(1, f.bottom - f.top) }
+}
+
+/**
+ * Nachlaufen: Ein Wert, der einem anderen mit Trägheit folgt (eine gedämpfte Feder), etwa der Inhalt eines Fensters,
+ * der seiner Form hinterherläuft und am Ziel nachschwingt. `values` Bild für Bild im Abstand `frameMs`; das letzte
+ * Bild ist genau der letzte Wert.
+ */
+export const FOLLOW = { period: 0.3, damping: 0.35 }
+export function follow(values: number[], frameMs: number, { period, damping } = FOLLOW): number[] {
+  const w = (2 * Math.PI) / period
+  const sub = 8
+  const dt = frameMs / 1000 / sub
+  let x = values[0] ?? 0
+  let v = 0
+  return values.map((goal, i) => {
+    if (i === values.length - 1) return goal
+    for (let k = 0; k < sub; k++) {
+      v += (w * w * (goal - x) - 2 * damping * w * v) * dt
+      x += v * dt
+    }
+    return round(x)
+  })
 }

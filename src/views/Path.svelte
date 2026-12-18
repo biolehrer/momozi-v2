@@ -1195,7 +1195,7 @@
 
 <Header title="Lernen">
   {#snippet actions()}
-    <div class="status">
+    <div class="status" data-fold>
       <button class="pill level-pill" aria-haspopup="dialog" aria-label="HSK {shown}, Stufe wählen" onclick={() => (picker = true)}>
         HSK {shown}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span>
       </button>
