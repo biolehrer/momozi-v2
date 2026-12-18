@@ -172,13 +172,13 @@
     const closed = Array.from({ length: steps + 1 }, (_, i) => at(spring, i))
     // beim Schließen schwingt die Unterkante nicht über den Knopf hinaus: sie landet und übergibt an ihn
     const closedBottom = Array.from({ length: steps + 1 }, (_, i) => (out ? Math.min(1, at(bottomSpring, i)) : at(bottomSpring, i)))
-    // der Inhalt folgt der Form träge: beim Öffnen hinkt er nach, beim Schließen eilt er voraus (er ist der Form
-    // also immer etwas weiter im Knopf und bleibt in ihr). Das Nachhinken klingt aus, bis die Form angekommen ist:
-    // danach steht der Inhalt still, statt noch einmal nachzuschwingen
+    // Beim Schließen eilt der Inhalt der Form träge voraus (er ist also immer etwas weiter im Knopf und bleibt in
+    // ihr); das klingt aus, bis die Form angekommen ist, danach steht er still. Beim Öffnen wächst er genau mit der
+    // Form aus dem Knopf: Hinkte er nach, käme er erst spät und zoomte am Ende noch auf
     const lag = trail(closed, total / steps)
     const landed = Math.max(1, landIndex(closed, out), landIndex(closedBottom, out))
     const inner = closed.map((c, i) => {
-      const gap = Math.max(0, out ? c - lag[i] : lag[i] - c) * (1 - smooth(ramp(i / landed, 0.5, 1)))
+      const gap = out ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
       return Math.min(1, c + gap)
     })
     // wie weit die ganze Form zu ist, an ihrer Lage gemessen: die Kante, die noch am weitesten weg ist, zählt. Erst wenn auch die Unterkante am
@@ -194,7 +194,8 @@
         const sy = box.height / win.height
         return {
           transform: `translate(${box.left - win.left}px, ${box.top - win.top}px) scale(${sx}, ${sy})`,
-          opacity: 1 - ramp(c, 0.4, 0.72),
+          // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
+          opacity: out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97),
         }
       }),
       timing,
