@@ -192,6 +192,8 @@
     const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
     // Der Inhalt verformt sich mit der Form: in waagerechte Bänder geschnitten, jedes so breit wie die Form auf seiner
     // Höhe (oben schmal wie der Hals, unten breit). Ein starres Rechteck ragte oben seitlich aus der Form heraus
+    // so weit bleibt der Inhalt seitlich vom Rand der Form weg (ihr Rand selbst)
+    const inset = parseFloat(own.borderTopWidth) || 0
     const inside = inner.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, Math.max(c, closedBottom[i])))
     const bands = Array.from({ length: BANDS }, (_, b) => {
       const band = b ? (copy.cloneNode(true) as HTMLElement) : copy
@@ -201,11 +203,18 @@
       band.style.clipPath = `inset(${Math.max(0, y0 - 0.5)}px 0 ${Math.max(0, win.height - y1 - 0.5)}px 0)`
       if (b) label.before(band)
       return band.animate(
-        inside.map((f, i) => {
+        inside.map((fi, i) => {
           const c = inner[i]
-          const top = f.top
-          const sy = Math.max(1, f.bottom - f.top) / win.height
-          const { x, half } = funnelProfile(f, (b + 0.5) / BANDS)
+          // nie über die sichtbare Form hinaus: oben, unten und an jeder Seite gilt die engere der beiden Formen
+          const f = shapes[i]
+          const top = Math.max(fi.top, f.top)
+          const bottom = Math.max(top + 1, Math.min(fi.bottom, f.bottom))
+          const sy = (bottom - top) / win.height
+          const y = top + ((b + 0.5) / BANDS) * (bottom - top)
+          const seen = funnelProfile(f, (y - f.top) / Math.max(1, f.bottom - f.top))
+          const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
+          const half = Math.max(0, Math.min(seen.half, mine.half) - inset)
+          const x = seen.x
           const sx = (2 * half) / win.width
           return {
             transform: `translate(${round(x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`,
