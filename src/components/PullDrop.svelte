@@ -4,7 +4,7 @@
   // und Loslassen weich in den Rand zurück.
   import Icon from './Icon.svelte'
   import { still } from '../lib/motion'
-  import { DROP, dropPath, dropShape, springStep } from '../lib/path/drop'
+  import { dropPath, dropShape, springStep } from '../lib/path/drop'
 
   /** Richtung des Zugs (1 nächste Rolle am rechten Rand, -1 vorige am linken, 0 kein Zug) und Anteil des Wegs */
   let { dir, share }: { dir: -1 | 0 | 1; share: number } = $props()
@@ -53,10 +53,16 @@
 
   const shape = $derived(dropShape(p, { width: width || 140, height: HEIGHT, gap: GAP }))
   const d = $derived(box.w ? dropPath(shape, side === 1 ? box.w : 0, side, box.h / 2) : '')
-  /** so viel der Pille ist schon da; der Rest des Inhalts ist abgeschnitten */
-  const shown = $derived(Math.max(0, 2 * shape.r + shape.straight))
-  /** Pfeil und Text erscheinen erst, wenn der Tropfen sich zu strecken beginnt */
-  const fade = $derived(Math.min(1, Math.max(0, (p - 0.5) / (DROP.free + 0.06 - 0.5))))
+  /**
+   * Pfeil und Text formen sich mit dem Tropfen: Sie sitzen in seiner Mitte, sind so breit wie er (gestaucht, solange er
+   * rund ist) und wachsen mit ihm zur Pille
+   */
+  const body = $derived(2 * shape.r + shape.straight)
+  const full = $derived(width || 140)
+  const sx = $derived(Math.min(1, body / full))
+  const sy = $derived((shape.r / (HEIGHT / 2)) * Math.sqrt(sx))
+  const at = $derived(shape.near + body / 2 - full / 2)
+  const fade = $derived(Math.min(1, Math.max(0, (p - 0.5) / 0.16)))
 </script>
 
 <div class="pull-drop" class:prev={side === -1} class:ready aria-hidden="true" bind:clientWidth={box.w} bind:clientHeight={box.h}>
@@ -66,12 +72,10 @@
   <span
     class="face"
     bind:this={face}
-    style:left={side === -1 ? `${shape.near}px` : undefined}
-    style:right={side === 1 ? `${shape.near}px` : undefined}
+    style:left={side === -1 ? `${at}px` : undefined}
+    style:right={side === 1 ? `${at}px` : undefined}
     style:opacity={p > 0.001 ? fade : 0}
-    style:clip-path={side === 1
-      ? `inset(0 0 0 max(0px, calc(100% - ${shown}px)) round ${HEIGHT / 2}px)`
-      : `inset(0 max(0px, calc(100% - ${shown}px)) 0 0 round ${HEIGHT / 2}px)`}
+    style:scale="{sx} {sy}"
     ><Icon name={side === 1 ? 'chevron' : 'back'} size={20} /><span>{label}</span></span
   >
 </div>
@@ -97,7 +101,7 @@
   .ready path {
     fill: var(--u);
   }
-  /* Pfeil und Text: so breit wie die fertige Pille, sichtbar nur, soweit die Pille schon gewachsen ist */
+  /* Pfeil und Text: so breit wie die fertige Pille, gestaucht auf die Größe des Tropfens */
   .face {
     position: absolute;
     top: 50%;

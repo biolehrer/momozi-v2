@@ -28,7 +28,7 @@ export const DROP = {
   long: 0.94,
   /** Fuß am Rand: so viel höher als der Körper und so weit reicht er hinein (Anteile des Körpers) */
   foot: 2.6,
-  reach: 0.9,
+  reach: 1.4,
   /** Hals zwischen Rand und Tropfen (Anteil des Körpers), wird dünner, bis er reißt */
   neck: 0.42,
 }
@@ -61,7 +61,7 @@ export function dropShape(p: number, size: DropSize): DropShape {
     foot: r * DROP.foot * base,
     reach: r * DROP.reach,
     neck: r * DROP.neck * hold * hold,
-    blend: r * 0.8 * hold,
+    blend: r * 2.2 * hold,
   }
 }
 
