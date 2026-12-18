@@ -449,13 +449,11 @@
     return { ms: sp.ms, rate: 0 }
   }
   /**
-   * Sitzt der Knopf am Rand der Reihe, hinterlässt er keine Lücke. Dann zieht er beim Ablösen am Nachbarn und schubst
-   * ihn beim Landen: ein kurzer weicher Zug (px/s², ms), so kräftig wie sonst eine Lücke, in eine etwas weniger
-   * gedämpfte Kette, damit die Welle nachschwingt und zur anderen Seite hin abklingt. Der Schub ist kräftiger, weil
-   * der gelandete Knopf ihn festhält.
+   * Sitzt der Knopf am Rand der Reihe, hinterlässt er keine Lücke. Dann zieht das Fenster den Nachbarn beim Ablösen
+   * und beim Zurückfließen mit: ein kurzer weicher Zug (px/s², ms), so kräftig wie sonst eine Lücke, in eine etwas
+   * weniger gedämpfte Kette, damit die Welle nachschwingt und zur anderen Seite hin abklingt.
    */
   const EDGE_PULL = { force: 24000, ms: 100 }
-  const EDGE_PUSH = { force: 34000, ms: 110 }
   const EDGE_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
   /** Aufschwung beim Öffnen, bis das Fenster sich vom Knopf gelöst hat (Anteil seines Wegs) */
   const LIFT = 0.25
@@ -570,18 +568,17 @@
     const sibs = items.filter((e) => e !== el)
     const sibLayout = sibs.map(span)
     const landing = frameMs(back.landing)
-    // das Fenster landet weich, die Nachbarn bekommen trotzdem einen sanften Stoß, damit die Reihe als Ganzes nachgibt;
-    // am Rand fängt nur ein Nachbar den Aufprall auf: dort ein Schub wie beim Ablösen, nur in die andere Richtung. Er
-    // beginnt kurz vor der Landung, damit er am stärksten ist, wenn das Fenster ankommt
+    // das Fenster landet weich, die Nachbarn bekommen trotzdem einen sanften Stoß, damit die Reihe als Ganzes nachgibt.
+    // Am Rand gibt es keine Lücke, die sich öffnen könnte: Dort zieht das Fenster den Nachbarn gleich beim Zurückfließen
+    // genau so mit wie beim Ablösen
     const gapless = sibs.every((e, j) => Math.abs(was.get(e)!.left - sibLayout[j].left) < 0.5)
     const edge = gapless && items.length > 1 && (at === 0 || at === items.length - 1)
-    const lead = EDGE_PUSH.ms / 2
-    const early = at === 0 ? { edge: 0, force: EDGE_PUSH.force } : { edge: 2 * sibs.length - 1, force: -EDGE_PUSH.force }
+    const tug = { ...(at === 0 ? { edge: 0, force: -EDGE_PULL.force } : { edge: 2 * sibs.length - 1, force: EDGE_PULL.force }), ms: EDGE_PULL.ms }
     const one = simulate(
       sibLayout,
       sibLayout,
       { pos: edgesOf(sibs.map((e) => was.get(e)!)), vel: sibs.map(() => [0, 0]).flat() },
-      { ...walls, ms: landing, pulls: edge ? [{ ...early, ms: EDGE_PUSH.ms, delay: landing - lead }] : [] },
+      { ...walls, ms: landing, pulls: edge ? [tug] : [] },
       edge ? EDGE_WAVE : WAVE,
     )
     const kick = edge ? 0 : Math.min(160, Math.max(80, (back.width - w) * back.rate * 0.08))
@@ -589,8 +586,9 @@
     const vel = [...one.end.vel.slice(0, 2 * at), 0, 0, ...one.end.vel.slice(2 * at)]
     if (at > 0) vel[2 * at - 1] -= kick
     if (at < items.length - 1) vel[2 * at + 2] += kick
-    const push = at === 0 ? { edge: 2, force: EDGE_PUSH.force } : { edge: 2 * at - 1, force: -EDGE_PUSH.force }
-    const pulls = edge ? [{ ...push, ms: EDGE_PUSH.ms, delay: -lead }] : []
+    // läuft der Zug bei der Landung noch, geht er in der Reihe mit dem gelandeten Knopf weiter
+    const rest = { ...tug, edge: at === 0 ? 2 : 2 * at - 1, delay: -landing }
+    const pulls = edge ? [rest] : []
     const two = simulate(layout, layout, { pos, vel }, { ...walls, pinned: at, pulls }, edge ? EDGE_WAVE : WAVE)
     settle(two.frames)
     sibs.forEach((e) => {
