@@ -55,6 +55,28 @@ export function dropShape(p: number, size: DropSize): DropShape {
   }
 }
 
+/**
+ * Die Pille in die Länge ziehen (`extra` px, negativ staucht) und verschieben (`shift` px vom Rand weg), ohne dass sie
+ * an Fläche gewinnt oder verliert: länger heißt dünner. Für Trägheit beim schnellen Ziehen und das Nachwabbeln.
+ */
+export function dropStretch(s: DropShape, extra: number, shift = 0): DropShape {
+  if (s.r <= 0 || (extra === 0 && shift === 0)) return s
+  const area = Math.PI * s.r * s.r + 2 * s.r * s.straight
+  // nie kürzer als ein Kreis
+  const straight = Math.max(0, s.straight + extra)
+  const r = (-2 * straight + Math.sqrt(4 * straight * straight + 4 * Math.PI * area)) / (2 * Math.PI)
+  const center = s.near + s.r + s.straight / 2
+  return { ...s, r, straight, near: center - r - straight / 2 + shift }
+}
+
+/** hängt die Pille noch über einen Hals am Rand? */
+export function dropAttached(s: DropShape): boolean {
+  if (s.r <= 0) return false
+  if (s.near <= START) return true
+  for (let i = 0; i <= 12; i++) if (dropField(s, START + ((s.near + s.r - START) * i) / 12, 0) > 0) return false
+  return true
+}
+
 /** polynomisches weiches Minimum zweier Abstandsfelder: vereinigt sie mit runden Kehlen */
 function smin(a: number, b: number, k: number) {
   if (k <= 0) return Math.min(a, b)

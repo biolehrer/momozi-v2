@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { DROP, dropEnd, dropHalf, dropPath, dropShape, springStep } from './drop'
+import { DROP, dropAttached, dropEnd, dropHalf, dropPath, dropShape, dropStretch, springStep } from './drop'
 
 const size = { width: 150, height: 44, gap: 12 }
 
@@ -47,6 +47,37 @@ describe('dropShape', () => {
     expect(Math.max(...xs(right))).toBeLessThanOrEqual(304)
     expect(Math.min(...xs(left))).toBeGreaterThanOrEqual(-4)
     expect(Math.max(...xs(left))).toBeCloseTo(size.gap + size.width, 0)
+  })
+})
+
+describe('dropStretch', () => {
+  const area = (s: { r: number; straight: number }) => Math.PI * s.r * s.r + 2 * s.r * s.straight
+
+  it('macht die Pille länger und dünner, ohne Fläche zu gewinnen, und lässt ihre Mitte, wo sie ist', () => {
+    const s = dropShape(0.8, size)
+    const t = dropStretch(s, 20)
+    expect(t.straight).toBeCloseTo(s.straight + 20)
+    expect(t.r).toBeLessThan(s.r)
+    expect(area(t)).toBeCloseTo(area(s), 6)
+    expect(t.near + t.r + t.straight / 2).toBeCloseTo(s.near + s.r + s.straight / 2)
+  })
+
+  it('staucht höchstens bis zum Kreis und verschiebt auf Wunsch', () => {
+    const s = dropShape(0.45, size)
+    const t = dropStretch(s, -500, 6)
+    expect(t.straight).toBe(0)
+    expect(area(t)).toBeCloseTo(area(s), 6)
+    expect(t.near + t.r).toBeCloseTo(s.near + s.r + s.straight / 2 + 6)
+  })
+})
+
+describe('dropAttached', () => {
+  it('hängt, bis der Hals reißt, danach nicht mehr', () => {
+    expect(dropAttached(dropShape(0, size))).toBe(false)
+    expect(dropAttached(dropShape(0.3, size))).toBe(true)
+    expect(dropAttached(dropShape(0.63, size))).toBe(true)
+    expect(dropAttached(dropShape(0.7, size))).toBe(false)
+    expect(dropAttached(dropShape(1, size))).toBe(false)
   })
 })
 
