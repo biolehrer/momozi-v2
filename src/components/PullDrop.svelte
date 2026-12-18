@@ -4,7 +4,8 @@
   // und Loslassen weich in den Rand zurück. Er ist träge (schnell gezogen länger und dünner), schnellt beim Abreißen
   // des Halses vor und wabbelt nach, und erst gelöst hebt er sich mit Schatten von der Fläche ab.
   import Icon from './Icon.svelte'
-  import { still } from '../lib/motion'
+  import { CALM, EXIT_MS, exitEase, outEase, still } from '../lib/motion'
+  import type { TransitionConfig } from 'svelte/transition'
   import { dropAttached, dropPath, dropShape, dropStretch, springStep } from '../lib/path/drop'
 
   /** Richtung des Zugs (1 nächste Rolle am rechten Rand, -1 vorige am linken, 0 kein Zug) und Anteil des Wegs */
@@ -27,6 +28,9 @@
   let wob = $state(0)
   let vwob = 0
   let held = false
+  /** Farbe: 0 hell mit farbiger Schrift, 1 in der Farbe der Einheit („Loslassen“), gefedert statt umgeschaltet */
+  let tint = $state(0)
+  let vtint = 0
   let frame = 0
   let last = 0
   function run(now: number) {
@@ -38,10 +42,12 @@
       p = target
       width = goal
       vp = 0
+      tint = ready && dir ? 1 : 0
     } else {
       ;({ x: p, v: vp } = springStep(p, vp, target, dt))
       ;({ x: width, v: vw } = springStep(width || goal, vw, goal, dt, 0.3, 0.2))
       ;({ x: wob, v: vwob } = springStep(wob, vwob, 0, dt, WOB.response, WOB.bounce))
+      ;({ x: tint, v: vtint } = springStep(tint, vtint, ready && dir ? 1 : 0, dt, 0.45, 0))
       // reißt der Hals, schnellt der Tropfen vor; fließt er wieder an, gibt es einen kleinen Ruck zurück
       const now = dropAttached(base)
       if (held && !now && vp > 0) vwob += WOB.snap
@@ -49,7 +55,8 @@
       held = now
     }
     const resting =
-      Math.abs(p - target) < 0.001 && Math.abs(vp) < 0.01 && Math.abs(width - goal) < 0.2 && Math.abs(wob) < 0.05 && Math.abs(vwob) < 1
+      Math.abs(p - target) < 0.001 && Math.abs(vp) < 0.01 && Math.abs(width - goal) < 0.2 && Math.abs(wob) < 0.05 && Math.abs(vwob) < 1 &&
+      Math.abs(tint - (ready && dir ? 1 : 0)) < 0.002
     if (resting && target === 0) p = 0
     frame = resting ? 0 : requestAnimationFrame(run)
   }
@@ -73,15 +80,26 @@
   const lift = $derived(dropAttached(shape) ? 0 : Math.min(1, Math.max(0, (p - 0.6) / 0.2)))
   const d = $derived(box.w ? dropPath(shape, side === 1 ? box.w : 0, side, box.h / 2) : '')
   /**
-   * Pfeil und Text formen sich mit dem Tropfen: Sie sitzen in seiner Mitte, sind so breit wie er (gestaucht, solange er
-   * rund ist) und wachsen mit ihm zur Pille
+   * Pfeil und Text tauchen im Tropfen auf, sobald er sich löst: klein, unscharf und blass in seiner Mitte, und wachsen
+   * mit ihm, nie größer, als er schon ist
    */
   const body = $derived(2 * shape.r + shape.straight)
   const full = $derived(width || 140)
-  const sx = $derived(Math.min(1, body / full))
-  const sy = $derived((shape.r / (HEIGHT / 2)) * Math.sqrt(sx))
+  const fade = $derived(Math.min(1, Math.max(0, (p - 0.58) / 0.22)))
+  const grow = $derived(Math.min(0.7 + 0.3 * fade, body / full, (2 * shape.r) / HEIGHT))
   const at = $derived(shape.near + body / 2 - full / 2)
-  const fade = $derived(Math.min(1, Math.max(0, (p - 0.5) / 0.16)))
+  const fill = $derived(`color-mix(in oklab, var(--surface) ${Math.round((1 - tint) * 1000) / 10}%, var(--u))`)
+  const ink = $derived(`color-mix(in oklab, var(--u) ${Math.round((1 - tint) * 1000) / 10}%, var(--unit-ink))`)
+
+  /** Wechsel der Beschriftung: die neue taucht weich und unscharf auf, die alte verschwimmt */
+  function wordIn(_: Element): TransitionConfig {
+    if (still()) return { duration: 0 }
+    return { duration: CALM.ms, easing: CALM.ease, css: (t, u) => `opacity: ${Math.min(1, t * 1.6)}; filter: blur(${3 * u}px); scale: ${1 - 0.12 * u}` }
+  }
+  function wordOut(_: Element): TransitionConfig {
+    if (still()) return { duration: 0 }
+    return { duration: EXIT_MS, easing: outEase(exitEase), css: (t, u) => `opacity: ${t}; filter: blur(${3 * u}px); scale: ${1 - 0.1 * u}` }
+  }
 </script>
 
 <div class="pull-drop" class:prev={side === -1} class:ready aria-hidden="true" bind:clientWidth={box.w} bind:clientHeight={box.h}>
@@ -96,7 +114,8 @@
         height={2 * shape.r}
         rx={shape.r}
         opacity={lift}
-      /><path {d} /></svg
+        style:fill
+      /><path {d} style:fill /></svg
     >
   {/if}
   <span
@@ -105,8 +124,12 @@
     style:left={side === -1 ? `${at}px` : undefined}
     style:right={side === 1 ? `${at}px` : undefined}
     style:opacity={p > 0.001 ? fade : 0}
-    style:scale="{sx} {sy}"
-    ><Icon name={side === 1 ? 'chevron' : 'back'} size={20} /><span>{label}</span></span
+    style:scale={grow}
+    style:filter={fade < 1 ? `blur(${Math.round((1 - fade) * 40) / 10}px)` : undefined}
+    style:color={ink}
+    ><Icon name={side === 1 ? 'chevron' : 'back'} size={20} /><span class="words"
+      >{#key label}<span in:wordIn out:wordOut>{label}</span>{/key}</span
+    ></span
   >
 </div>
 
@@ -123,17 +146,8 @@
     inset: 0;
     overflow: visible;
   }
-  path,
-  rect {
-    fill: var(--surface);
-    transition: fill 0.15s;
-  }
   rect {
     filter: var(--shadow-float-filter);
-  }
-  .ready path,
-  .ready rect {
-    fill: var(--u);
   }
   /* Pfeil und Text: so breit wie die fertige Pille, gestaucht auf die Größe des Tropfens */
   .face {
@@ -146,17 +160,20 @@
     flex-direction: row-reverse;
     align-items: center;
     gap: 6px;
-    color: var(--u);
     font-weight: 650;
     font-size: 0.95rem;
     white-space: nowrap;
-    transition: color 0.15s;
+  }
+  /* alte und neue Beschriftung liegen beim Wechsel übereinander */
+  .words {
+    display: grid;
+    justify-items: center;
+  }
+  .words > span {
+    grid-area: 1 / 1;
   }
   .prev .face {
     flex-direction: row;
     padding: 0 16px 0 10px;
-  }
-  .ready .face {
-    color: var(--unit-ink);
   }
 </style>
