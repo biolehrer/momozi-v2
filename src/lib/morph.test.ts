@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cornerRadius, morphAt, morphStart, BUTTON_DIM } from './morph'
+import { cornerRadius, fitIndex, follow, funnelContent, funnelPath, funnelShape, morphAt, morphStart, BUTTON_DIM } from './morph'
 
 const popup = { left: 200, top: 200, width: 400, height: 300 }
 
@@ -77,5 +77,72 @@ describe('morphAt', () => {
       shell: 1,
       button: BUTTON_DIM,
     })
+  })
+})
+
+describe('funnelShape (Fenster formt sich aus dem Knopf)', () => {
+  const win = { left: 20, top: 60, width: 350, height: 240 }
+  const btn = { left: 160, top: 8, width: 52, height: 36 }
+
+  it('ist am Anfang genau das Fenster und am Ende genau der Knopf', () => {
+    const a = funnelShape(0, win, btn, 20, 18)
+    expect([a.top, a.bottom, a.topWidth, a.bottomWidth, a.topRadius]).toEqual([60, 300, 350, 350, 20])
+    const b = funnelShape(1, win, btn, 20, 18)
+    expect([b.top, b.bottom, b.topWidth, b.bottomWidth, b.bottomRadius]).toEqual([8, 44, 52, 52, 18])
+    expect(b.topX).toBe(186)
+    expect(b.bottomX).toBe(186)
+  })
+
+  it('hängt oben zuerst am Knopf und wird unten schneller schmal, als es hochläuft', () => {
+    const f = funnelShape(0.6, win, btn, 20, 18)
+    expect(f.top).toBeCloseTo(8, 0)
+    expect(f.topWidth).toBeCloseTo(52, 0)
+    // schmaler als auf dem halben Weg, aber noch nicht halb so hoch gelaufen
+    expect(f.bottomWidth).toBeLessThan(350 - 0.6 * (350 - 52))
+    expect(f.bottom).toBeGreaterThan(300 - 0.6 * (300 - 44))
+  })
+
+  it('läuft mit der Unterkante an einer eigenen Feder', () => {
+    const slow = funnelShape(0.5, win, btn, 20, 18, 0.2)
+    const fast = funnelShape(0.5, win, btn, 20, 18, 0.8)
+    expect(slow.bottom).toBeGreaterThan(fast.bottom)
+    expect(slow.top).toBe(fast.top)
+  })
+
+  it('zeichnet einen geschlossenen Umriss und setzt den Inhalt hinein', () => {
+    const f = funnelShape(0.4, win, btn, 20, 18)
+    const d = funnelPath(f, 8)
+    expect(d.startsWith('M')).toBe(true)
+    expect(d.endsWith('Z')).toBe(true)
+    expect(d.split('L').length).toBe(18)
+    const c = funnelContent(f)
+    expect(c.top).toBe(f.top)
+    expect(c.top + c.height).toBeCloseTo(f.bottom)
+    expect(c.width).toBeLessThanOrEqual(Math.max(f.topWidth, f.bottomWidth))
+  })
+})
+
+describe('fitIndex (Übergabe an den Knopf)', () => {
+  const win = { left: 20, top: 60, width: 350, height: 240 }
+  const btn = { left: 160, top: 8, width: 52, height: 36 }
+
+  it('findet das erste Bild, in dem die Form genau der Knopf ist', () => {
+    const shapes = [0, 0.5, 0.9, 1, 1].map((c) => funnelShape(c, win, btn, 20, 18))
+    expect(fitIndex(shapes, btn)).toBe(3)
+  })
+
+  it('nimmt sonst das Bild, das dem Knopf am nächsten kommt', () => {
+    const shapes = [0, 0.5, 0.9, 0.95, 0.9].map((c) => funnelShape(c, win, btn, 20, 18))
+    expect(fitIndex(shapes, btn)).toBe(3)
+  })
+})
+
+describe('follow (Nachlaufen)', () => {
+  it('hinkt hinterher, schwingt über und endet genau am Ziel', () => {
+    const goal = Array.from({ length: 40 }, (_, i) => Math.min(1, i / 10))
+    const got = follow(goal, 16)
+    expect(got[5]).toBeLessThan(goal[5])
+    expect(Math.max(...got)).toBeGreaterThan(1)
+    expect(got.at(-1)).toBe(1)
   })
 })
