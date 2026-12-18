@@ -60,17 +60,19 @@
   /** Bereiche, die gerade am schwersten fallen (einer, bei fast gleichem Stand zwei) */
   const weak = $derived(weakestAreas(progress.items.values()))
   /**
-   * Flachere Kacheln nur, wenn die Seite sonst nicht ohne Scrollen über die Tab-Leiste passt. Gemessen statt an festen
-   * Bildschirmhöhen geschätzt: Wie hoch die Seite wird, hängt am Hinweis, was am schwersten fällt, an der Schriftgröße
-   * und an den Leisten des Browsers. Nicht im Querformat ab Tablet, dort stehen die Kacheln ohnehin in einer Reihe.
+   * Am Handy (schmal) sind Kacheln und großer Knopf flacher (compact, lean). Breiter nur, wenn die Seite sonst nicht ohne
+   * Scrollen über die Tab-Leiste passt: gemessen statt an festen Bildschirmhöhen geschätzt, denn wie hoch die Seite wird,
+   * hängt am Hinweis, was am schwersten fällt, an der Schriftgröße und an den Leisten des Browsers. Nicht im Querformat
+   * ab Tablet, dort stehen die Kacheln ohnehin in einer Reihe.
    */
   const wide = new MediaQuery('(orientation: landscape) and (min-width: 900px) and (min-height: 500px)')
   const tinyScreen = new MediaQuery('max-height: 620px')
+  const phone = new MediaQuery('max-width: 599px')
   let pageEl = $state<HTMLElement>()
   /** 0: alles in voller Größe, 1: flache Kacheln, 2: dazu ein flacherer großer Knopf */
   let squeeze = $state(0)
-  const compact = $derived(!wide.current && squeeze >= 1)
-  const lean = $derived(!wide.current && squeeze >= 2)
+  const compact = $derived(!wide.current && (phone.current || squeeze >= 1))
+  const lean = $derived(!wide.current && (phone.current || squeeze >= 2))
   /** ganz klein (iPhone SE im Browser): die Beschreibungen der Kacheln fallen weg */
   const tiny = $derived(compact && tinyScreen.current)
 
@@ -81,19 +83,22 @@
     const steps = ['compact', 'lean', 'tiny']
     const kept = steps.filter((c) => el.classList.contains(c))
     el.classList.remove(...steps)
+    // am Handy sind Kacheln und großer Knopf ohnehin flacher
+    if (phone.current && !wide.current) el.classList.add('compact', 'lean')
     const over = () => document.documentElement.scrollHeight > window.innerHeight + 1
     let n = 0
     if (over()) {
       el.classList.add('compact')
       n = over() ? 2 : 1
     }
+    // (Stufe 2 macht nur den Knopf flacher, das braucht keine eigene Messung)
     el.classList.remove(...steps)
     el.classList.add(...kept)
     squeeze = n
   }
   $effect(() => {
     // neu messen, wenn sich Inhalt oder Größe ändern
-    void [weak.length, dueLine, bausteine, pinyinLine?.text, toneLine?.text, wide.current, pageEl]
+    void [weak.length, dueLine, bausteine, pinyinLine?.text, toneLine?.text, wide.current, phone.current, pageEl]
     fit()
   })
   $effect(() => {
@@ -333,14 +338,15 @@
     gap: 12px;
     margin-top: 16px;
   }
+  /* Symbol neben dem Titel, die Beschreibung darunter über die ganze Breite: die Kacheln bleiben flacher als der große
+     Knopf darüber */
   .tile {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: 3px;
-    min-height: 150px;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    align-content: start;
+    gap: 8px 10px;
     padding: 16px;
     border-radius: 18px;
     border: 1px solid var(--line);
@@ -356,9 +362,8 @@
     transform: scale(0.97);
   }
   .tile-icon {
-    width: 50px;
-    height: 50px;
-    margin-bottom: 10px;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     display: inline-flex;
     align-items: center;
@@ -392,6 +397,8 @@
     line-height: 1.25;
   }
   .tile-sub {
+    grid-column: 1 / -1;
+    align-self: start;
     font-size: 0.86rem;
     line-height: 1.35;
     color: var(--muted);
@@ -443,7 +450,7 @@
     padding-top: 6px;
     padding-bottom: calc(var(--tabbar-space) + 6px);
   }
-  /* reicht auch das nicht, wird der große Knopf flacher (lean), bleibt aber höher als die Kacheln: er ist das
+  /* am Handy und wenn es eng wird, ist der große Knopf flacher (lean), bleibt aber höher als die Kacheln: er ist das
      Wichtigste der Seite */
   .lean .review {
     min-height: 116px;
@@ -473,23 +480,13 @@
     gap: 8px;
     margin-top: 8px;
   }
-  /* Symbol neben dem Titel statt darüber, die Beschreibung darunter über die ganze Breite */
   .compact .tile {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: center;
     gap: 6px 8px;
-    min-height: 0;
     padding: 12px;
   }
   .compact .tile-icon {
     width: 38px;
     height: 38px;
-    margin-bottom: 0;
-  }
-  .compact .tile-sub {
-    grid-column: 1 / -1;
-    align-self: start;
   }
   .compact .marks {
     padding: 0 6px;
@@ -567,9 +564,7 @@
       margin-top: 20px;
     }
     .tile {
-      justify-content: flex-start;
-      min-height: 180px;
-      padding: 20px;
+      padding: 18px;
     }
     /* drei Kacheln in einer Reihe */
     .tiles.three {
