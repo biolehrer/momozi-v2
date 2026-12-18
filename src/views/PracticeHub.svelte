@@ -60,17 +60,49 @@
   /** Bereiche, die gerade am schwersten fallen (einer, bei fast gleichem Stand zwei) */
   const weak = $derived(weakestAreas(progress.items.values()))
   /**
-   * Flachere Kacheln, damit die Seite ohne Scrollen über die Tab-Leiste passt: bis 780 hoch (iPhone im Browser 390 × 664)
-   * immer, bis 860 hoch, sobald der Hinweis steht, was am schwersten fällt; nicht im Querformat ab Tablet, dort stehen die
-   * Kacheln ohnehin in einer Reihe
+   * Flachere Kacheln nur, wenn die Seite sonst nicht ohne Scrollen über die Tab-Leiste passt. Gemessen statt an festen
+   * Bildschirmhöhen geschätzt: Wie hoch die Seite wird, hängt am Hinweis, was am schwersten fällt, an der Schriftgröße
+   * und an den Leisten des Browsers. Nicht im Querformat ab Tablet, dort stehen die Kacheln ohnehin in einer Reihe.
    */
   const wide = new MediaQuery('(orientation: landscape) and (min-width: 900px) and (min-height: 500px)')
-  const small = new MediaQuery('max-height: 780px')
-  const short = new MediaQuery('max-height: 860px')
   const tinyScreen = new MediaQuery('max-height: 620px')
-  const compact = $derived(!wide.current && (small.current || (short.current && weak.length > 0)))
+  let pageEl = $state<HTMLElement>()
+  /** 0: alles in voller Größe, 1: flache Kacheln, 2: dazu ein flacherer großer Knopf */
+  let squeeze = $state(0)
+  const compact = $derived(!wide.current && squeeze >= 1)
+  const lean = $derived(!wide.current && squeeze >= 2)
   /** ganz klein (iPhone SE im Browser): die Beschreibungen der Kacheln fallen weg */
   const tiny = $derived(compact && tinyScreen.current)
+
+  /** misst, wie viel die Seite nachgeben muss: Stufe für Stufe, die Klassen nur kurz gesetzt, ohne dass etwas gezeichnet wird */
+  function fit() {
+    const el = pageEl
+    if (!el) return
+    const steps = ['compact', 'lean', 'tiny']
+    const kept = steps.filter((c) => el.classList.contains(c))
+    el.classList.remove(...steps)
+    const over = () => document.documentElement.scrollHeight > window.innerHeight + 1
+    let n = 0
+    if (over()) {
+      el.classList.add('compact')
+      n = over() ? 2 : 1
+    }
+    el.classList.remove(...steps)
+    el.classList.add(...kept)
+    squeeze = n
+  }
+  $effect(() => {
+    // neu messen, wenn sich Inhalt oder Größe ändern
+    void [weak.length, dueLine, bausteine, pinyinLine?.text, toneLine?.text, wide.current, pageEl]
+    fit()
+  })
+  $effect(() => {
+    const on = () => fit()
+    // Schrift kommt nach: dann noch einmal messen
+    void document.fonts?.ready.then(on)
+    window.addEventListener('resize', on)
+    return () => window.removeEventListener('resize', on)
+  })
 
   /** „bei 7 Wörtern und 5 Sätzen“ */
   const weakItems = (w: number, s: number) =>
@@ -111,7 +143,7 @@
 
 <Header title="Üben" />
 
-<div class="page no-dock hub-page" class:compact class:tiny>
+<div class="page no-dock hub-page" class:compact class:lean class:tiny bind:this={pageEl}>
   <div class="hub">
     <!-- großer Knopf: Wiederholung der Lernkartei; ohne Fälliges ruhiger, ohne Einträge gesperrt -->
     <button class="review tint hue-5" class:quiet={!due} disabled={!hasItems} onclick={() => go('/wiederholen')}>
@@ -173,7 +205,7 @@
 
 <style>
   /* Die Seite passt ohne Scrollen auf den Bildschirm wie eine App: unten nur Platz für die Tab-Leiste und etwas Luft;
-     an kleinen Handys werden Knopf und Kacheln flacher (siehe unten) */
+     passt es nicht, werden erst die Kacheln flacher, dann der große Knopf (fit, siehe unten) */
   .hub-page {
     padding-bottom: calc(var(--tabbar-space) + 12px);
   }
@@ -187,8 +219,8 @@
     align-items: center;
     gap: 16px;
     width: 100%;
-    min-height: 116px;
-    padding: 18px 18px 18px 20px;
+    min-height: 164px;
+    padding: 20px 20px 20px 22px;
     border: 0;
     border-radius: 22px;
     background: var(--u);
@@ -244,8 +276,8 @@
     color: var(--xp);
   }
   .review-icon {
-    width: 58px;
-    height: 58px;
+    width: 64px;
+    height: 64px;
     flex-shrink: 0;
     border-radius: 50%;
     display: inline-flex;
@@ -265,7 +297,7 @@
     gap: 4px;
   }
   .review-title {
-    font-size: 1.35rem;
+    font-size: 1.5rem;
     font-weight: 800;
     line-height: 1.2;
   }
@@ -411,20 +443,22 @@
     padding-top: 6px;
     padding-bottom: calc(var(--tabbar-space) + 6px);
   }
-  .compact .review {
-    min-height: 0;
-    gap: 12px;
-    padding: 12px 14px 14px 14px;
+  /* reicht auch das nicht, wird der große Knopf flacher (lean), bleibt aber höher als die Kacheln: er ist das
+     Wichtigste der Seite */
+  .lean .review {
+    min-height: 116px;
+    gap: 14px;
+    padding: 14px 16px 16px 16px;
   }
-  .compact .review-icon {
-    width: 46px;
-    height: 46px;
+  .lean .review-icon {
+    width: 56px;
+    height: 56px;
   }
-  .compact .review-title {
-    font-size: 1.2rem;
+  .lean .review-title {
+    font-size: 1.35rem;
   }
-  .compact .review-sub {
-    font-size: 0.88rem;
+  .lean .review-sub {
+    font-size: 0.92rem;
   }
   .compact .weak-line {
     margin-top: 6px;
@@ -488,6 +522,14 @@
     height: 32px;
   }
   /* ganz klein: noch flacher, damit beide Zeilen auch mit dem Hinweis über der Tab-Leiste bleiben */
+  .tiny .review {
+    min-height: 84px;
+    padding: 12px 14px 14px 14px;
+  }
+  .tiny .review-icon {
+    width: 46px;
+    height: 46px;
+  }
   .tiny .lookup .list-item {
     padding-top: 5px;
     padding-bottom: 5px;
