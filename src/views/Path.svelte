@@ -6,8 +6,7 @@
   /** Momo hat beim Öffnen der App schon einmal gehüpft (danach steht er beim Wiederkommen einfach da) */
   let greeted = false
   /**
-   * Stufe gewechselt (changeLevel): Die Seite baut sich mit der neuen Adresse neu auf, und die neue Rolle kommt von
-   * dieser Seite herein (1: von rechts, -1: von links) und rollt aus
+   * Stufe gewechselt (changeLevel): Die Seite baut sich mit der neuen Adresse neu auf, federt zurück und rollt aus
    */
   let levelEntry = 0
 </script>
@@ -110,7 +109,7 @@
   import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
-  import { BOUNCY, CALM, EXIT_MS, SNAPPY, cssEase, enter, leave } from '../lib/motion'
+  import { BOUNCY, CALM, SNAPPY, cssEase, enter, leave } from '../lib/motion'
   import { ROD_W, centerOn, rollPull, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
   import { haptic } from '../lib/haptics'
@@ -555,48 +554,47 @@
   }
 
   /**
-   * Andere HSK-Stufe: Die Rolle rollt sich ein und rückt samt Kopf und Fenster zur Seite weg (höhere Stufe nach links, wie ein Blatt
-   * weiter), die Rolle der neuen Stufe kommt eingerollt von der anderen Seite, die Stufe oben ploppt auf, dann rollt die
-   * neue Rolle aus. Ohne Bewegung (oder ohne Rolle): gleich wechseln.
+   * Andere HSK-Stufe: Die Rolle rollt sich ein, und wenn der Stab links anschlägt, stößt der Rückstoß den ganzen Bereich
+   * (Kopf, Rolle, Fenster) ein Stück nach rechts. Beim Zurückfedern steht schon die neue Stufe da (eingerollt, in ihrer
+   * Farbe), die Stufe oben ploppt auf, dann rollt die neue Rolle aus. Ohne Bewegung (oder ohne Rolle): gleich wechseln.
    */
   async function changeLevel(lvl: number) {
     const to = lvl === level ? '/' : `/?hsk=${lvl}`
     if (reduce() || busy || !view || !strip) return go(to, { replace: true })
-    const dir = lvl > shown ? 1 : -1
-    const parts = () => [...document.querySelectorAll<HTMLElement>('.learn > .rhead, .learn > .wrap, .learn > .card')]
     busy = true
     momoFrom = null
     // das Fenster läuft erst in die Stufe zurück, dann rollt die Rolle ein
     await wait(120)
     await rollUp(650)
-    const away = parts().map((el) =>
-      el.animate([{ transform: 'none', opacity: 1 }, { transform: `translateX(${-dir * 48}px)`, opacity: 0 }], {
-        duration: EXIT_MS,
-        easing: 'cubic-bezier(0.4, 0, 0.9, 0.5)',
+    await document
+      .querySelector<HTMLElement>('.learn')
+      ?.animate([{ translate: '0 0' }, { translate: `${LEVEL_KICK}px 0` }], {
+        duration: 140,
+        easing: 'cubic-bezier(0.2, 0.6, 0.4, 1)',
         fill: 'forwards',
-      }),
-    )
-    await Promise.all(away.map((a) => a.finished.catch(() => {})))
-    // die Seite baut sich für die neue Stufe neu auf; dort kommt die Rolle herein (enterLevel)
-    levelEntry = dir
+      })
+      .finished.catch(() => {})
+    // die Seite baut sich für die neue Stufe neu auf; dort federt sie zurück (enterLevel)
+    levelEntry = 1
     go(to, { replace: true })
   }
 
-  /** neue Stufe nach changeLevel: eingerollt von der Seite herein, die Stufe oben ploppt auf, dann ausrollen */
-  async function enterLevel(dir: number) {
+  /** so weit (px) stößt der Anschlag des Stabs beim Einrollen den Bereich nach rechts */
+  const LEVEL_KICK = 36
+
+  /** neue Stufe nach changeLevel: von rechts zurückfedern, Stufe oben ploppt auf, dann ausrollen */
+  async function enterLevel() {
     busy = true
     momoPlaced = true
     showRolled()
     entering = false
-    for (const el of document.querySelectorAll<HTMLElement>('.learn > .rhead, .learn > .wrap, .learn > .card'))
-      el.animate([{ transform: `translateX(${dir * 48}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], {
-        duration: CALM.ms,
-        easing: cssEase(CALM),
-      })
+    document
+      .querySelector<HTMLElement>('.learn')
+      ?.animate([{ translate: `${LEVEL_KICK}px 0` }, { translate: '0 0' }], { duration: BOUNCY.ms, easing: cssEase(BOUNCY) })
     document
       .querySelector<HTMLElement>('.level-pill')
       ?.animate([{ scale: 0.8 }, { scale: 1 }], { duration: BOUNCY.ms, easing: cssEase(BOUNCY) })
-    await wait(160)
+    await wait(260)
     await unroll(1000)
     busy = false
   }
@@ -1006,7 +1004,7 @@
       tick().then(async () => {
         if (entering) {
           startPaint()
-          return void enterLevel(entryDir)
+          return void enterLevel()
         }
         if (held) {
           // schon an die Stelle, an der es losgeht; bewegt wird erst, wenn man den Pfad sieht
@@ -1824,9 +1822,9 @@
   :global(html:has(.learn)) {
     overflow: hidden;
   }
-  /* neue Stufe: Kopf, Rolle und Fenster erscheinen erst mit ihrer Bewegung (enterLevel) */
-  .learn.entering > :is(.rhead, .wrap, .card) {
-    opacity: 0;
+  /* neue Stufe: steht vom Anschlag des Einrollens nach rechts versetzt, bis sie zurückfedert (enterLevel) */
+  .learn.entering {
+    translate: 36px 0;
   }
   .learn {
     /* Farben der Rolle: Papier, Kante, Landschaft (im dunklen Schema unten) */
