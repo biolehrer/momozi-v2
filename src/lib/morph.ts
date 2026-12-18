@@ -46,6 +46,9 @@ export function morphStart(from: Box, to: Box, fromRadius: number, toRadius: num
   }
 }
 
+/** so deckend bleibt der Knopf, solange sein Fenster offen ist: er verschwindet nicht, er tritt zurück */
+export const BUTTON_DIM = 0.6
+
 const ramp = (x: number, from: number, to: number) => Math.min(1, Math.max(0, (x - from) / (to - from)))
 const round = (x: number) => Math.round(x * 1e4) / 1e4 + 0
 
@@ -54,17 +57,18 @@ const round = (x: number) => Math.round(x * 1e4) / 1e4 + 0
  * - `x`, `y`, `sx`, `sy`: Verschiebung und Skalierung des Fensters (die Form)
  * - `rx`, `ry`: Eckenradius des Fensters in seinen eigenen px, so gewählt, dass er nach der Skalierung rund aussieht
  * - `cx`, `cy`: Skalierung der inneren Ebene, die die Verzerrung aufhebt: Der Inhalt wächst gleichmäßig mit der
- *   größeren der beiden Seiten und wird von der Form beschnitten
+ *   kleineren der beiden Seiten, passt also immer in die Form und wächst aus dem Knopf heraus (mit der größeren käme
+ *   er bei einem breiten Knopf, etwa einer Listenzeile, übergroß herein und schrumpfte von außen ins Fenster)
  * - `content`: Deckkraft des Inhalts (blendet in der zweiten Hälfte ein), `skin`: Deckkraft der Haut in der Farbe des
  *   Knopfs (verblasst in der ersten)
- * - `shell`, `button`: Deckkraft des ganzen Fensters und des Knopfs: Ganz am Anfang blenden beide ineinander über, damit
- *   der Knopf nicht aufflackert oder eine leere Stelle hinterlässt, wenn das Fenster in ihn zurückläuft
+ * - `shell`, `button`: Deckkraft des ganzen Fensters und des Knopfs: Der Knopf bleibt stehen und wird nur gedämpft
+ *   (BUTTON_DIM), während das Fenster aus ihm wächst; ganz am Anfang blendet das Fenster ein, damit nichts aufflackert
  */
 export function morphAt(p: number, s: MorphStart) {
   const q = 1 - p
   const sx = s.sx + (1 - s.sx) * p
   const sy = s.sy + (1 - s.sy) * p
-  const uniform = Math.max(sx, sy)
+  const uniform = Math.min(sx, sy)
   const r = Math.max(0, s.fromRadius * q + s.toRadius * p)
   return {
     x: round(s.dx * q),
@@ -78,6 +82,6 @@ export function morphAt(p: number, s: MorphStart) {
     content: round(ramp(p, 0.3, 0.75)),
     skin: round(1 - ramp(p, 0, 0.45)),
     shell: round(ramp(p, 0, 0.18)),
-    button: round(1 - ramp(p, 0, 0.3)),
+    button: round(1 - (1 - BUTTON_DIM) * ramp(p, 0, 0.3)),
   }
 }
