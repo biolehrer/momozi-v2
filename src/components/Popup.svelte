@@ -195,44 +195,36 @@
     // so weit bleibt der Inhalt seitlich vom Rand der Form weg (ihr Rand selbst)
     const inset = parseFloat(own.borderTopWidth) || 0
     const inside = inner.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, Math.max(c, closedBottom[i])))
+    // Alles in der Ebene (Form, Inhalt, Beschriftung) wird im selben Bild aus demselben Schritt gezeichnet. Liefe der
+    // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
+    // ragte über ihren Rand
     const bands = Array.from({ length: BANDS }, (_, b) => {
       const band = b ? (copy.cloneNode(true) as HTMLElement) : copy
       const y0 = (win.height * b) / BANDS
       const y1 = (win.height * (b + 1)) / BANDS
       // die Bänder überlappen um einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint
       band.style.clipPath = `inset(${Math.max(0, y0 - 0.5)}px 0 ${Math.max(0, win.height - y1 - 0.5)}px 0)`
+      band.style.willChange = 'transform, opacity'
       if (b) label.before(band)
-      return band.animate(
-        inside.map((fi, i) => {
-          const c = inner[i]
-          // nie über die sichtbare Form hinaus: oben, unten und an jeder Seite gilt die engere der beiden Formen
-          const f = shapes[i]
-          const top = Math.max(fi.top, f.top)
-          const bottom = Math.max(top + 1, Math.min(fi.bottom, f.bottom))
-          const sy = (bottom - top) / win.height
-          const y = top + ((b + 0.5) / BANDS) * (bottom - top)
-          const seen = funnelProfile(f, (y - f.top) / Math.max(1, f.bottom - f.top))
-          const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
-          const half = Math.max(0, Math.min(seen.half, mine.half) - inset)
-          const x = seen.x
-          const sx = (2 * half) / win.width
-          return {
-            transform: `translate(${round(x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`,
-            // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
-            opacity: out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97),
-          }
-        }),
-        timing,
-      )
+      const frames = inside.map((fi, i) => {
+        // nie über die sichtbare Form hinaus: oben, unten und an jeder Seite gilt die engere der beiden Formen
+        const f = shapes[i]
+        const top = Math.max(fi.top, f.top)
+        const bottom = Math.max(top + 1, Math.min(fi.bottom, f.bottom))
+        const sy = (bottom - top) / win.height
+        const y = top + ((b + 0.5) / BANDS) * (bottom - top)
+        const seen = funnelProfile(f, (y - f.top) / Math.max(1, f.bottom - f.top))
+        const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
+        const half = Math.max(0, Math.min(seen.half, mine.half) - inset)
+        const sx = (2 * half) / win.width
+        return `translate(${round(seen.x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
+      })
+      return { band, frames }
     })
-    const content = bands[0]
-    // die Form: ein Pfad je Bild, im Takt der Animation gezeichnet
-    const draw = () => {
-      const t = Number(content.currentTime ?? 0)
-      const k = Math.min(steps, Math.max(0, Math.round((t / total) * steps)))
-      paintAt(k)
-      if (t < total && content.playState !== 'finished') drawing = requestAnimationFrame(draw)
-    }
+    // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
+    const fades = inner.map((c) => String(round(out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97))))
+    const labels = whole.map((c) => ({ transform: `scale(${round(0.6 + 0.4 * ramp(c, 0.6, 1))})`, opacity: String(round(ramp(c, 0.8, 0.98))) }))
+    label.style.willChange = 'transform, opacity'
     const paintAt = (k: number) => {
       const t = ramp(whole[k], 0.5, 1)
       path.setAttribute('d', paths[k])
@@ -240,23 +232,18 @@
       shade.style.opacity = String(round(1 - ramp(whole[k], 0.4, 0.95)))
       path.style.fill = mix(own.backgroundColor, paint.backgroundColor, t)
       path.style.stroke = mix(own.borderTopColor, paint.borderTopColor, t)
+      for (const { band, frames } of bands) {
+        band.style.transform = frames[k]
+        band.style.opacity = fades[k]
+      }
+      label.style.transform = labels[k].transform
+      label.style.opacity = labels[k].opacity
     }
     paintAt(0)
-    drawing = requestAnimationFrame(draw)
-    const anims: Animation[] = [
-      ...bands,
-      label.animate(
-        whole.map((c) => {
-          const k = 0.6 + 0.4 * ramp(c, 0.6, 1)
-          return { transform: `scale(${round(k)})`, opacity: ramp(c, 0.8, 0.98) }
-        }),
-        timing,
-      ),
-    ]
     // Übergabe ohne Überblenden: Beim Schließen ist die Fläche in dem Moment, in dem sie zum ersten Mal ganz im Knopf
-    // ist, genau der Knopf; dort verschwindet die Ebene, und der echte Knopf steht an ihrer Stelle
-    // Beim Öffnen übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide
-    // Animationen laufen auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
+    // ist, genau der Knopf; dort verschwindet die Ebene, und der echte Knopf steht an ihrer Stelle. Beim Öffnen
+    // übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide Animationen laufen
+    // auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
     from.style.opacity = ''
     const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : landed) / steps)
     const swap = (a: number, b: number) => [
@@ -265,12 +252,17 @@
       { opacity: b, offset: Math.min(1, handoff + 0.001) },
       { opacity: b, offset: 1 },
     ]
-    anims.push(layer.animate(swap(1, 0), timing))
-    anims.push(node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1), { ...timing, fill: out ? 'forwards' : 'none' }))
+    // die Uhr der Ebene: nach ihr wird gezeichnet
+    const clock = layer.animate(swap(1, 0), timing)
+    const draw = () => {
+      const t = Number(clock.currentTime ?? 0)
+      paintAt(Math.min(steps, Math.max(0, Math.round((t / total) * steps))))
+      if (t < total && clock.playState !== 'finished') drawing = requestAnimationFrame(draw)
+    }
+    drawing = requestAnimationFrame(draw)
     const fade = from.animate(out ? swap(0, 1) : [{ opacity: 0 }, { opacity: 0 }], timing)
-    anims.push(fade)
-    running = anims
-    content.finished.then(
+    running = [clock, node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1), { ...timing, fill: out ? 'forwards' : 'none' }), fade]
+    clock.finished.then(
       () => {
         cancelAnimationFrame(drawing)
         layer.remove()
