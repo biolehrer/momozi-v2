@@ -1,6 +1,7 @@
-// Der Hinweis „Nächste Rolle“ am Rand der Rolle: Er bildet sich wie ein Wassertropfen aus dem Rand. Erst wölbt sich
-// der Rand, dann wächst daraus ein Tropfen, der über einen dünner werdenden Hals am Rand hängt, sich löst und zur
-// Pille mit Text wird. Hier nur die Form (als Umriss längs der Mittellinie) und die Feder, die dem Finger folgt.
+// Der Hinweis „Nächste Rolle“ am Rand der Rolle: Er bildet sich wie ein Wassertropfen aus dem Rand. Rand und Pille
+// sind Abstandsfelder, die weich ineinanderfließen (wie Quecksilber): Erst wölbt sich der Rand breit und flach, daraus
+// wächst der Tropfen, zieht einen Hals, der reißt, und streckt sich zur Pille mit Text. Weil es eine einzige Form ist,
+// gibt es keine Nähte zwischen Wölbung, Hals und Tropfen. Hier nur die Form und die Feder, die dem Finger folgt.
 
 /** Lage der Pille, wenn sie ganz gelöst ist (px): Breite, Höhe, Abstand zum Rand */
 export interface DropSize {
@@ -16,86 +17,80 @@ const lerp = (a: number, b: number, t: number) => a + (b - a) * t
 
 /** Abschnitte des Wegs (Anteil 0 bis 1, 1 = weit genug zum Loslassen) */
 export const DROP = {
-  /** bis hier wölbt sich der Rand zur vollen Höhe */
-  swell: 0.42,
-  /** von hier bis `free` wandert der Tropfen vom Rand weg, der Hals wird dünner und reißt */
-  leave: 0.26,
+  /** bis hier wächst der Tropfen zur vollen Höhe */
+  swell: 0.4,
+  /** von hier bis `free` wandert er aus dem Rand an seinen Platz */
+  leave: 0.2,
   free: 0.74,
-  /** ab hier sinkt der Fuß in den Rand zurück */
-  sink: 0.4,
-  /** von `stretch` bis `long` zieht sich der Tropfen zur Pille in die Länge */
+  /** von `stretch` bis `long` zieht er sich zur Pille in die Länge */
   stretch: 0.4,
   long: 0.94,
-  /** Fuß am Rand: so viel höher als der Körper und so weit reicht er hinein (Anteile des Körpers) */
-  foot: 2.6,
-  reach: 1.4,
-  /** Hals zwischen Rand und Tropfen (Anteil des Körpers), wird dünner, bis er reißt */
-  neck: 0.42,
+  /** so weit fließen Rand und Tropfen ineinander (Anteil der Höhe des Knopfs, als Radius): breite, flache Wölbung */
+  melt: 2.4,
+  /** von hier bis `dry` wird das Ineinanderfließen schwächer, der Hals dünner, bis er reißt */
+  thin: 0.4,
+  dry: 0.8,
+  /** so tief sitzt der Tropfen am Anfang im Rand (Anteil seines Radius) */
+  sunk: 1.2,
 }
 
 export interface DropShape {
-  /** Halbe Höhe des Körpers, Lage seines randnahen Endes (Abstand zum Rand) und Länge seines geraden Teils */
+  /** halbe Höhe der Pille, Lage ihres randnahen Endes (Abstand zum Rand), Länge ihres geraden Teils */
   r: number
   near: number
   straight: number
-  /** halbe Höhe des Fußes am Rand und wie weit er hineinreicht */
-  foot: number
-  reach: number
-  /** halbe Dicke des Halses */
-  neck: number
-  /** Rundung der Übergänge zwischen Fuß, Hals und Körper (px) */
-  blend: number
+  /** wie weit Rand und Pille ineinanderfließen (px) */
+  melt: number
 }
 
 export function dropShape(p: number, size: DropSize): DropShape {
   const R = size.height / 2
-  const r = R * smooth(ramp(p, 0, DROP.swell))
-  const go = smooth(ramp(p, DROP.leave, DROP.free))
-  const hold = 1 - go
-  const base = 1 - smooth(ramp(p, DROP.sink, DROP.free))
+  const grown = smooth(ramp(p, 0, DROP.swell))
+  const r = R * grown
   return {
     r,
-    near: lerp(-r, size.gap, go),
+    near: lerp(-DROP.sunk * r, size.gap, smooth(ramp(p, DROP.leave, DROP.free))),
     straight: Math.max(0, size.width - size.height) * smooth(ramp(p, DROP.stretch, DROP.long)),
-    // Fuß und Hals schwinden, während der Tropfen sich löst
-    foot: r * DROP.foot * base,
-    reach: r * DROP.reach,
-    neck: r * DROP.neck * hold * hold,
-    blend: r * 2.2 * hold,
+    melt: R * DROP.melt * grown * (1 - smooth(ramp(p, DROP.thin, DROP.dry))),
   }
 }
 
-/** polynomisches weiches Maximum: verbindet zwei Formen mit einem runden Übergang (Hals) */
-function smax(a: number, b: number, k: number) {
-  // nur wo beide Teile da sind; sonst entstünde an freien Enden ein Saum
-  k = Math.min(k, 2 * Math.min(a, b))
-  if (k <= 0) return Math.max(a, b)
+/** polynomisches weiches Minimum zweier Abstandsfelder: vereinigt sie mit runden Kehlen */
+function smin(a: number, b: number, k: number) {
+  if (k <= 0) return Math.min(a, b)
   const h = Math.max(k - Math.abs(a - b), 0) / k
-  return Math.max(a, b) + (h * h * k) / 4
+  return Math.min(a, b) - (h * h * k) / 4
 }
 
-/** halbe Höhe der Form im Abstand `d` vom Rand */
-export function dropHalf(s: DropShape, d: number): number {
-  let body = 0
+/** Abstandsfeld der Form (negativ innen) im Abstand `d` vom Rand und `y` von der Mittellinie */
+export function dropField(s: DropShape, d: number, y: number) {
   const a = s.near + s.r
   const b = a + s.straight
-  if (s.r > 0) {
-    const off = d < a ? a - d : d > b ? d - b : 0
-    body = off < s.r ? Math.sqrt(s.r * s.r - off * off) : 0
-  }
-  // der Fuß ist eine flache, breite Wölbung des Rands, die oben und unten tangential in ihn übergeht (Tiefe längs
-  // des Rands wie (1 − y²)²): hoch am Rand, schnell schmal
-  const foot = s.reach > 0 && d < s.reach ? s.foot * Math.sqrt(Math.max(0, 1 - Math.sqrt(d / s.reach))) : 0
-  const neck = d <= a ? s.neck : 0
-  if (body <= 0 && foot <= 0 && neck <= 0) return 0
-  // weich verbunden: Fuß, Hals und Körper gehen mit runden Kehlen ineinander über
-  return smax(smax(body, neck, s.blend), foot, s.blend)
+  const c = Math.min(b, Math.max(a, d))
+  const pill = Math.hypot(d - c, y) - s.r
+  // der Rand ist eine Fläche: Abstand ist der Weg dorthin
+  return smin(d, pill, s.melt)
 }
 
-/** Ende der Form (Abstand vom Rand) */
-export const dropEnd = (s: DropShape) => Math.max(s.near + 2 * s.r + s.straight, s.foot > 0 ? s.reach : 0) + s.blend / 4
+/** halbe Höhe der Form im Abstand `d` vom Rand (das Feld wächst mit |y|, darum genügt Halbieren) */
+export function dropHalf(s: DropShape, d: number): number {
+  if (s.r <= 0 || dropField(s, d, 0) > 0) return 0
+  let lo = 0
+  let hi = 4 * (s.r + s.melt) + 1
+  for (let i = 0; i < 26; i++) {
+    const m = (lo + hi) / 2
+    if (dropField(s, d, m) <= 0) lo = m
+    else hi = m
+  }
+  return lo
+}
+
+/** Ende der Form (Abstand vom Rand); das Ineinanderfließen kann sie etwas über die Pille hinaus wölben */
+export const dropEnd = (s: DropShape) => s.near + 2 * s.r + s.straight + s.melt / 4
 
 const r2 = (x: number) => Math.round(x * 100) / 100 + 0
+/** so nah am Rand beginnt der Umriss; davor ist alles Rand */
+const START = 0.3
 
 /**
  * Umriss als SVG-Pfad. `edge` ist die x-Lage des Rands, `side` 1, wenn die Form nach links in die Fläche wächst
@@ -103,11 +98,11 @@ const r2 = (x: number) => Math.round(x * 100) / 100 + 0
  */
 export function dropPath(s: DropShape, edge: number, side: 1 | -1, cy: number): string {
   const end = dropEnd(s)
-  if (end <= 0 || (s.r <= 0 && s.foot <= 0)) return ''
-  // gleichmäßig über die Länge, dazu dicht an den runden Enden des Körpers, damit sie glatt bleiben
+  if (s.r <= 0 || end <= START) return ''
+  // dicht am Rand (dort läuft die Wölbung flach aus) und an den runden Enden der Pille
   const ds = new Set<number>()
-  const n = 72
-  for (let i = 0; i <= n; i++) ds.add((end * i) / n)
+  const n = 90
+  for (let i = 0; i <= n; i++) ds.add(START + (end - START) * (i / n) ** 1.6)
   const a = s.near + s.r
   const b = a + s.straight
   for (let i = 0; i <= 16; i++) {
@@ -115,14 +110,14 @@ export function dropPath(s: DropShape, edge: number, side: 1 | -1, cy: number): 
     ds.add(a - s.r * c)
     ds.add(b + s.r * c)
   }
-  const list = [...ds].filter((d) => d >= 0 && d <= end).sort((x, y) => x - y)
+  const list = [...ds].filter((d) => d >= START && d <= end).sort((x, y) => x - y)
+  const half = list.map((d) => dropHalf(s, d))
   const x = (d: number) => r2(edge - side * d)
-  const top = list.map((d) => `${x(d)},${r2(cy - dropHalf(s, d))}`)
-  const bottom = list.reverse().map((d) => `${x(d)},${r2(cy + dropHalf(s, d))}`)
-  // am Rand ein Stück über ihn hinaus, damit der Fuß nahtlos aus dem Rand kommt
+  const top = list.map((d, i) => `${x(d)},${r2(cy - half[i])}`)
+  const bottom = list.map((d, i) => `${x(d)},${r2(cy + half[i])}`).reverse()
+  // am Rand ein Stück über ihn hinaus, damit die Wölbung nahtlos aus dem Rand kommt
   const out = r2(edge + side * 4)
-  const h0 = dropHalf(s, 0)
-  return `M${out},${r2(cy - h0)}L${top.join('L')}L${bottom.join('L')}L${out},${r2(cy + h0)}Z`
+  return `M${out},${r2(cy - half[0])}L${top.join('L')}L${bottom.join('L')}L${out},${r2(cy + half[0])}Z`
 }
 
 /** ein Schritt einer Feder (Antwortzeit s, Nachschwingen 0 bis 1) zum Ziel; gibt Lage und Tempo zurück */

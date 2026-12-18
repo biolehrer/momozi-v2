@@ -10,26 +10,27 @@ describe('dropShape', () => {
     expect(dropPath(s, 300, 1, 50)).toBe('')
   })
 
-  it('wölbt sich zuerst aus dem Rand: hängt dort gut doppelt so hoch an, wie der Knopf ist, und reicht nicht weit hinein', () => {
+  it('wölbt sich zuerst breit aus dem Rand: dort gut doppelt so hoch wie der Knopf, nach innen schnell schmaler', () => {
     const s = dropShape(0.4, size)
-    expect(2 * dropHalf(s, 0)).toBeGreaterThan(2 * size.height)
-    expect(dropHalf(s, 0.01)).toBeGreaterThan(dropHalf(s, 2))
-    expect(dropEnd(s)).toBeLessThan(size.height)
+    expect(2 * dropHalf(s, 0.3)).toBeGreaterThan(2 * size.height)
+    expect(dropHalf(s, 0.3)).toBeGreaterThan(dropHalf(s, 5))
   })
 
-  it('hängt beim Lösen nur noch an einem dünnen Hals', () => {
-    const s = dropShape(0.66, size)
-    const neck = Math.min(...Array.from({ length: 20 }, (_, i) => dropHalf(s, (s.near * i) / 20)))
-    expect(neck).toBeGreaterThan(0)
-    expect(neck).toBeLessThan(s.r / 2)
+  it('hängt beim Lösen nur noch an einem dünnen Hals, der dann reißt', () => {
+    const neck = (p: number) => {
+      const s = dropShape(p, size)
+      return Math.min(...Array.from({ length: 41 }, (_, i) => dropHalf(s, 0.3 + ((s.near + s.r - 0.3) * i) / 40)))
+    }
+    expect(neck(0.63)).toBeGreaterThan(0)
+    expect(neck(0.63)).toBeLessThan(size.height / 3)
+    expect(neck(0.7)).toBe(0)
   })
 
   it('ist gelöst eine Pille in voller Größe mit Abstand zum Rand', () => {
     const s = dropShape(1, size)
-    expect(s.foot).toBe(0)
-    expect(s.neck).toBe(0)
+    expect(s.melt).toBe(0)
     expect(dropHalf(s, size.gap / 2)).toBe(0)
-    expect(dropHalf(s, size.gap + size.width / 2)).toBeCloseTo(size.height / 2)
+    expect(dropHalf(s, size.gap + size.width / 2)).toBeCloseTo(size.height / 2, 3)
     expect(dropEnd(s)).toBeCloseTo(size.gap + size.width)
   })
 
