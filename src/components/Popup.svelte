@@ -29,6 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, still, veil } from '../lib/motion'
   import { cornerRadius, morphAt, morphStart } from '../lib/morph'
+  import { stylusTap } from '../lib/stylus'
 
   let {
     title,
@@ -222,6 +223,8 @@
       if (!start || e.touches.length !== 1) return
       const t = e.touches[0]
       if (!decided) {
+        // der Stift wandert beim Antippen ein wenig: das ist noch kein Ziehen (lib/stylus.ts)
+        if (stylusTap(t, start)) return
         decided = true
         if (!dragStarts(t.clientX - start.x, t.clientY - start.y, start.at)) return (start = null)
         drag = { id: -1, x: start.x, y: start.y }
@@ -253,12 +256,22 @@
    * Fensters tun nichts; im Inhalt scrollt nur er (overscroll-behavior: contain, auch am Ende).
    */
   function holdPage(el: HTMLElement) {
+    let start: { x: number; y: number } | null = null
+    const begin = (e: TouchEvent) => {
+      const t = e.touches[0]
+      start = t ? { x: t.clientX, y: t.clientY } : null
+    }
     const stop = (e: Event) => {
+      // Stift beim Antippen (Schließen, Knöpfe unten) nicht anhalten, sonst kommt der Klick nicht an (lib/stylus.ts)
+      const t = 'touches' in e ? (e as TouchEvent).touches[0] : undefined
+      if (t && stylusTap(t, start)) return
       if (!(e.target as HTMLElement).closest?.('.content') && e.cancelable) e.preventDefault()
     }
+    el.addEventListener('touchstart', begin, { passive: true })
     el.addEventListener('wheel', stop, { passive: false })
     el.addEventListener('touchmove', stop, { passive: false })
     return () => {
+      el.removeEventListener('touchstart', begin)
       el.removeEventListener('wheel', stop)
       el.removeEventListener('touchmove', stop)
     }
