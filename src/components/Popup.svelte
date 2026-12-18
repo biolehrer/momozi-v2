@@ -28,7 +28,7 @@
   import { backdropFade, dragCloses, dragScale, dragStarts, endVelocity } from '../lib/sheet-swipe'
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
-  import { edgesOf, heightFor, rowWave, settle, simulate, type WaveFrame } from '../lib/jelly'
+  import { edgesOf, heightFor, settle, simulate, type WaveFrame } from '../lib/jelly'
   import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
@@ -448,6 +448,9 @@
     }
     return { ms: sp.ms, rate: 0 }
   }
+  /** Stoß (px/s) auf den Nachbarn, wenn der Knopf am Rand der Reihe sitzt: beim Ablösen ein Zug, beim Landen ein Schub */
+  const EDGE_TUG = 340
+  const EDGE_KICK = 400
   /** Aufschwung beim Öffnen, bis das Fenster sich vom Knopf gelöst hat (Anteil seines Wegs) */
   const LIFT = 0.25
   function liftMs(sp: Spring) {
@@ -539,8 +542,15 @@
     const [l1, r1] = ends(items)
     const walls = { wallLeft: Math.abs(l1 - l0) < 0.5, wallRight: Math.abs(r1 - r0) < 0.5 }
     if (!back) {
-      const start = items.map((e) => was.get(e)!)
-      const { frames } = rowWave(layout, start, walls)
+      const start = edgesOf(items.map((e) => was.get(e)!))
+      const vel = start.map(() => 0)
+      // Am Rand der Reihe hinterlässt der Knopf keine Lücke, die anderen bleiben stehen. Damit die Reihe trotzdem
+      // mitgeht, zieht er seinen Nachbarn beim Ablösen ein Stück mit: die Welle läuft von dort zur anderen Seite
+      const from = before.indexOf(el)
+      if (items.length && from === 0) vel[0] -= EDGE_TUG
+      if (items.length && from === before.length - 1) vel[vel.length - 1] += EDGE_TUG
+      const { frames } = simulate(layout, layout, { pos: start, vel }, walls)
+      settle(frames)
       items.forEach((e, i) => play(e, frames, i, frameMs(liftMs(FOLD.in))))
       return
     }
@@ -553,7 +563,9 @@
     const landing = frameMs(back.landing)
     const one = simulate(sibLayout, sibLayout, { pos: edgesOf(sibs.map((e) => was.get(e)!)), vel: sibs.map(() => [0, 0]).flat() }, { ...walls, ms: landing })
     // das Fenster landet weich, die Nachbarn bekommen trotzdem einen sanften Stoß, damit die Reihe als Ganzes nachgibt
-    const kick = Math.min(160, Math.max(80, (back.width - w) * back.rate * 0.08))
+    // Am Rand fängt nur ein Nachbar den Aufprall auf, dafür kräftiger (sonst bliebe die Reihe dort ganz still)
+    const edge = at === 0 || at === items.length - 1
+    const kick = edge ? EDGE_KICK : Math.min(160, Math.max(80, (back.width - w) * back.rate * 0.08))
     const pos = [...one.end.pos.slice(0, 2 * at), layout[at].left, layout[at].left + w, ...one.end.pos.slice(2 * at)]
     const vel = [...one.end.vel.slice(0, 2 * at), 0, 0, ...one.end.vel.slice(2 * at)]
     if (at > 0) vel[2 * at - 1] -= kick
