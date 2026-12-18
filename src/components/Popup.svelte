@@ -28,7 +28,7 @@
   import { backdropFade, dragCloses, dragScale, dragStarts, endVelocity } from '../lib/sheet-swipe'
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, still, veil } from '../lib/motion'
-  import { cornerRadius, morphAt, morphStart } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, morphAt, morphStart } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -67,8 +67,8 @@
 
   /**
    * Kommen und Gehen (lib/motion.ts): Jedes Fenster morpht aus dem Knopf, der es geöffnet hat (lib/morph.ts): Es
-   * beginnt in dessen Form, Farbe und Ecken, wächst zum Fenster, und der Inhalt blendet beim Wachsen ein; der Knopf ist
-   * so lange weg, als wäre er zum Fenster geworden. Beim Schließen läuft es zurück in den Knopf. Ohne Knopf (Tastatur,
+   * beginnt in dessen Form, Farbe und Ecken, wächst zum Fenster, und der Inhalt blendet beim Wachsen ein; der Knopf bleibt
+   * stehen und tritt gedämpft zurück. Beim Schließen läuft es zurück in den Knopf. Ohne Knopf (Tastatur,
    * von selbst geöffnet) fährt es am Handy von unten herein, sonst wächst es leicht von etwas unterhalb.
    *
    * Der Morph läuft als Web Animations mit vorberechneten Keyframes entlang der Feder, getrennt nach dem, was die
@@ -97,8 +97,8 @@
     if (!/rgba\(.*,\s*0\)|transparent/.test(look.backgroundColor)) skin.style.background = look.backgroundColor
     node.append(skin)
     node.classList.add('morphing')
-    // Knopf und Fenster blenden ineinander über; danach bleibt der Knopf ausgeblendet, bis das Fenster zurückkommt
-    from.style.opacity = out ? '' : '0'
+    // der Knopf bleibt stehen und tritt gedämpft zurück, bis das Fenster in ihn zurückläuft
+    from.style.opacity = out ? '' : String(BUTTON_DIM)
 
     const spring = out ? EXIT_MORPH : CALM
     const steps = Math.max(12, Math.round(spring.ms / 16))
@@ -146,8 +146,25 @@
       if (origin) origin.style.opacity = ''
     }
   }
+  /**
+   * Kleine Fenster aus einem Knopf der Kopfzeile (Stufe, Serie, XP) hängen auf Tablet und PC direkt unter ihm, wie ein
+   * Popover, statt in der Mitte zu stehen: dort wachsen sie aus ihm heraus. Am Handy sitzen sie wie alle unten.
+   */
+  let anchor = $state<{ x: number; y: number } | null>(null)
+  function place(node: HTMLElement, from: HTMLElement) {
+    if (swipeable() || wide || !from.closest('.header')) return
+    const b = from.getBoundingClientRect()
+    const w = node.offsetWidth
+    const x = Math.min(Math.max(b.left + b.width / 2, 16 + w / 2), innerWidth - 16 - w / 2)
+    anchor = { x: Math.round(x), y: Math.round(b.bottom + 10) }
+    // sofort, damit der Morph schon die neue Lage misst (Svelte setzt Klasse und Lage gleich danach selbst)
+    node.classList.add('anchored')
+    node.style.setProperty('--ax', `${anchor.x}px`)
+    node.style.setProperty('--ay', `${anchor.y}px`)
+  }
   function come(node: HTMLElement) {
     origin = opener()
+    if (origin) place(node, origin)
     if (origin && !still()) return morph(node, origin, false)
     if (swipeable()) return enter(node, { y: 'calc(100% + 120px)', opacity: 1 })
     return enter(node, { y: 16, scale: 0.92 })
@@ -287,11 +304,12 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet={low} data-backdrop role="presentation" onclick={onclose} in:veil out:veil={{ out: true }} style:opacity={dist ? backdropFade(dist) : undefined} {@attach holdPage}></div>
+<div class="backdrop" class:sheet={low} data-backdrop role="presentation" onclick={onclose} in:veil|global out:veil|global={{ out: true }} style:opacity={dist ? backdropFade(dist) : undefined} {@attach holdPage}></div>
 <div
   class="popup"
   class:sheet={low}
   class:wide
+  class:anchored={!!anchor}
   class:dragging={!!drag}
   role="dialog"
   aria-modal="true"
@@ -299,8 +317,10 @@
   style:--drag-x={dist ? `${dx}px` : undefined}
   style:--drag-y={dist ? `${dy}px` : undefined}
   style:--drag-s={dist ? dragScale(dist) : undefined}
-  in:come
-  out:go
+  style:--ax={anchor ? `${anchor.x}px` : undefined}
+  style:--ay={anchor ? `${anchor.y}px` : undefined}
+  in:come|global
+  out:go|global
   {@attach fingerSwipe}
   {@attach holdPage}
   {@attach restore}
@@ -389,6 +409,13 @@
   }
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));
+  }
+  /* unter seinem Knopf in der Kopfzeile (place): oben an --ay, mittig unter dem Knopf */
+  .popup.anchored {
+    left: var(--ax);
+    top: var(--ay);
+    transform: translate(calc(-50% + var(--drag-x, 0px)), var(--drag-y, 0px)) scale(var(--drag-s, 1));
+    max-height: calc(100dvh - var(--ay) - 16px - var(--safe-bottom));
   }
   /* mit dem Finger gezogen (--drag-x, --drag-y, --drag-s) folgt das Fenster ohne Verzögerung; losgelassen gleitet es zurück */
   .popup.dragging {

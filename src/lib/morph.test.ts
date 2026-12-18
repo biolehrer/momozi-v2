@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cornerRadius, morphAt, morphStart } from './morph'
+import { cornerRadius, morphAt, morphStart, BUTTON_DIM } from './morph'
 
 const popup = { left: 200, top: 200, width: 400, height: 300 }
 
@@ -47,7 +47,35 @@ describe('morphAt', () => {
     }
   })
 
+  it('der Inhalt wächst aus einem breiten Knopf, statt übergroß hereinzukommen', () => {
+    // Listenzeile breiter als das Fenster, aber flach
+    const wide = morphStart(
+      { left: 0, top: 300, width: 600, height: 56 },
+      { left: 40, top: 100, width: 520, height: 500 },
+      12,
+      22,
+    )
+    for (const p of [0, 0.3, 0.6]) {
+      const f = morphAt(p, wide)
+      expect(f.sx * f.cx).toBeLessThan(1)
+      expect(f.sy * f.cy).toBeLessThanOrEqual(f.sy + 1e-9)
+    }
+  })
+
   it('endet als Fenster ohne Verzerrung', () => {
-    expect(morphAt(1, s)).toEqual({ x: 0, y: 0, sx: 1, sy: 1, rx: 22, ry: 22, cx: 1, cy: 1, content: 1, skin: 0, shell: 1, button: 0 })
+    expect(morphAt(1, s)).toEqual({
+      x: 0,
+      y: 0,
+      sx: 1,
+      sy: 1,
+      rx: 22,
+      ry: 22,
+      cx: 1,
+      cy: 1,
+      content: 1,
+      skin: 0,
+      shell: 1,
+      button: BUTTON_DIM,
+    })
   })
 })
