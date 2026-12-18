@@ -450,12 +450,13 @@
   }
   /**
    * Sitzt der Knopf am Rand der Reihe, hinterlässt er keine Lücke. Dann zieht er beim Ablösen am Nachbarn und schubst
-   * ihn beim Landen: ein weicher Zug (px/s², ms) in eine etwas weniger gedämpfte Kette, damit die Welle nachschwingt
-   * und zur anderen Seite hin abklingt. Der Schub ist kräftiger, weil der gelandete Knopf ihn festhält.
+   * ihn beim Landen: ein kurzer weicher Zug (px/s², ms), so kräftig wie sonst eine Lücke, in eine etwas weniger
+   * gedämpfte Kette, damit die Welle nachschwingt und zur anderen Seite hin abklingt. Der Schub ist kräftiger, weil
+   * der gelandete Knopf ihn festhält.
    */
-  const EDGE_PULL = { force: 9000, ms: 140 }
-  const EDGE_PUSH = { force: 16000, ms: 160 }
-  const EDGE_WAVE = { ...WAVE, dHome: 10, dGap: 9, dBody: 6 }
+  const EDGE_PULL = { force: 24000, ms: 100 }
+  const EDGE_PUSH = { force: 34000, ms: 110 }
+  const EDGE_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
   /** Aufschwung beim Öffnen, bis das Fenster sich vom Knopf gelöst hat (Anteil seines Wegs) */
   const LIFT = 0.25
   function liftMs(sp: Spring) {
@@ -549,8 +550,8 @@
     if (!back) {
       const start = edgesOf(items.map((e) => was.get(e)!))
       const vel = start.map(() => 0)
-      // Hinterlässt der Knopf keine Lücke (am Rand, an dem die Reihe hängt), zieht er seinen Nachbarn gleich beim
-      // Ablösen mit; sonst rutschen die Nachbarn erst in die Lücke, wenn das Fenster sich gelöst hat
+      // Die Nachbarn rutschen in die Lücke, sobald das Fenster sich gelöst hat. Hinterlässt der Knopf keine (am Rand,
+      // an dem die Reihe hängt), zieht er seinen Nachbarn so kräftig in seinen Platz, wie es sonst die Lücke täte
       const from = before.indexOf(el)
       const stays = start.every((p, j) => Math.abs(p - edgesOf(layout)[j]) < 0.5)
       const edge = stays && items.length > 0 && (from === 0 || from === before.length - 1)
@@ -558,7 +559,7 @@
       const pulls = edge ? [{ ...tug, ms: EDGE_PULL.ms }] : []
       const { frames } = simulate(layout, layout, { pos: start, vel }, { ...walls, pulls }, edge ? EDGE_WAVE : WAVE)
       settle(frames)
-      items.forEach((e, i) => play(e, frames, i, edge ? 0 : frameMs(liftMs(FOLD.in))))
+      items.forEach((e, i) => play(e, frames, i, frameMs(liftMs(FOLD.in))))
       return
     }
     // Die Nachbarn öffnen die Lücke, bis das Fenster ankommt; es landet als fertiger Knopf an seinem Platz. Der Knopf
