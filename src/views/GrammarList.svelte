@@ -72,7 +72,7 @@
 {#snippet unitCards(list: readonly RuleUnit[])}
   <div class="units">
     {#each list as u (unitKey(u))}
-      <details class="unit {unitHue(u.number)}" bind:open={unitOpen[unitKey(u)]}>
+      <details class="unit {unitHue(u.number, u.level)}" bind:open={unitOpen[unitKey(u)]}>
         <summary class="unit-head">
           <span class="unit-icon" aria-hidden="true">{#if u.icon && isIconName(u.icon)}<Icon name={u.icon} size={22} />{:else}{u.number}{/if}</span>
           <span class="grow">
@@ -118,7 +118,7 @@
         <div class="rules c-list">
           {#each contrasts as r (r.id)}
             {@const g = data.grammar.get(r.id)!}
-            <button class="list-item rule {unitHue(r.src.lesson.unitNumber)}" onclick={() => (open = r.id)}>
+            <button class="list-item rule {unitHue(r.src.lesson.unitNumber, r.src.lesson.level)}" onclick={() => (open = r.id)}>
               <span class="grow">
                 <span class="r-title"><RichText text={insertKind(g.title).title} /></span>
                 <span class="r-sum"><RichText text={g.summary} /></span>
