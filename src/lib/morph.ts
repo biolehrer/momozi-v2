@@ -95,7 +95,8 @@ export function morphAt(p: number, s: MorphStart, dim = BUTTON_DIM) {
  *
  * `closed`: 0 Fenster, 1 Knopf (darf bei einer Feder kurz darüber hinaus). Radien in px (Fenster, Knopf).
  */
-export const FLASK = { top: 1.7, drop: 1.3, squeeze: 0.6 }
+/** over: wie stark das Fenster beim Überschwingen über seine Größe hinaus wächst */
+export const FLASK = { top: 1.7, drop: 1.3, squeeze: 0.6, over: 0.3 }
 const easeOut = (x: number) => 1 - (1 - x) * (1 - x)
 const smooth = (x: number) => x * x * (3 - 2 * x)
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t
@@ -129,13 +130,16 @@ export function funnelShape(
   const squeeze = cc ** FLASK.squeeze
   const winX = win.left + win.width / 2
   const btnX = btn.left + btn.width / 2
+  // schwingt die Feder über das Fenster hinaus (closed < 0), wird es kurz etwas breiter und länger, oben bleibt es hängen
+  const wide = Math.max(0, -closed) * FLASK.over * win.width
+  const long = Math.max(0, -closedBottom) * FLASK.over * win.height
   return {
     top: lerp(win.top, btn.top, atTop),
-    topWidth: lerp(win.width, btn.width, atTop),
+    topWidth: lerp(win.width, btn.width, atTop) + wide,
     topX: lerp(winX, btnX, atTop),
     topRadius: lerp(winRadius, btnRadius, atTop),
-    bottom: lerp(win.top + win.height, btn.top + btn.height, drop),
-    bottomWidth: lerp(win.width, btn.width, squeeze),
+    bottom: lerp(win.top + win.height, btn.top + btn.height, drop) + long,
+    bottomWidth: lerp(win.width, btn.width, squeeze) + wide,
     bottomX: lerp(winX, btnX, squeeze),
     bottomRadius: lerp(winRadius, btnRadius, cc),
   }

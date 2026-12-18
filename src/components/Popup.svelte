@@ -167,14 +167,17 @@
 
     const bottomSpring = out ? FOLD.outBottom : FOLD.inBottom
     const total = Math.max(spring.ms, bottomSpring.ms)
-    const steps = Math.max(12, Math.round(total / 16))
+    // fein vorausberechnet (alle 4 ms), damit auch Bildschirme mit 90 oder 120 Hz in jedem Bild einen eigenen Schritt
+    // zeigen statt zwei gleiche
+    const steps = Math.max(12, Math.round(total / 4))
     const at = (sp: Spring, i: number) => {
       const e = sp.ease(Math.min(1, (i * total) / steps / sp.ms))
       return out ? e : 1 - e
     }
     const closed = Array.from({ length: steps + 1 }, (_, i) => at(spring, i))
-    // beim Schließen schwingt die Unterkante nicht über den Knopf hinaus: sie landet und übergibt an ihn
-    const closedBottom = Array.from({ length: steps + 1 }, (_, i) => (out ? Math.min(1, at(bottomSpring, i)) : at(bottomSpring, i)))
+    // Beim Schließen laufen beide Kanten ohne Überschwingen weich in den Knopf (kein harter Anschlag); beim Öffnen
+    // schwingt das Fenster ein wenig über seine Größe hinaus und federt zurück (funnelShape)
+    const closedBottom = Array.from({ length: steps + 1 }, (_, i) => at(bottomSpring, i))
     // Beim Schließen eilt der Inhalt der Form träge voraus (er ist also immer etwas weiter im Knopf und bleibt in
     // ihr); das klingt aus, bis die Form angekommen ist, danach steht er still. Beim Öffnen wächst er genau mit der
     // Form aus dem Knopf: Hinkte er nach, käme er erst spät und zoomte am Ende noch auf
@@ -215,7 +218,8 @@
         const y = top + ((b + 0.5) / BANDS) * (bottom - top)
         const seen = funnelProfile(f, (y - f.top) / Math.max(1, f.bottom - f.top))
         const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
-        const half = Math.max(0, Math.min(seen.half, mine.half) - inset)
+        // der Abstand zum Rand wächst erst mit der Verformung: als fertiges Fenster liegt der Inhalt genau wie im echten
+        const half = Math.max(0, Math.min(seen.half, mine.half) - inset * smooth(ramp(whole[i], 0, 0.15)))
         const sx = (2 * half) / win.width
         return `translate(${round(seen.x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
       })
@@ -245,7 +249,7 @@
     // übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide Animationen laufen
     // auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
     from.style.opacity = ''
-    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : landed) / steps)
+    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed, closedBottom)) / steps)
     const swap = (a: number, b: number) => [
       { opacity: a, offset: 0 },
       { opacity: a, offset: handoff },
@@ -273,6 +277,11 @@
     return { duration: total }
   }
   let drawing = 0
+  /** ab welchem Bild beide Kanten ruhen (beim Öffnen, nach dem Überschwingen) */
+  function restIndex(top: number[], bottom: number[]) {
+    for (let i = top.length - 1; i >= 0; i--) if (Math.abs(top[i]) > 0.007 || Math.abs(bottom[i]) > 0.007) return Math.min(top.length - 1, i + 1)
+    return 0
+  }
   /** das erste Bild, in dem eine Kante ganz angekommen ist (offen: 0, zu: 1) */
   function landIndex(values: number[], out: boolean) {
     const i = values.findIndex((c) => (out ? c >= 1 : c <= 0))
@@ -393,12 +402,27 @@
    * verschwindet aus der Reihe, die anderen rutschen federnd in seine Lücke; beim Schließen öffnet sich die Lücke wieder
    * und das Fenster läuft hinein. Das Fenster hängt dann auch am Handy oben unter der Reihe.
    */
+  /**
+   * Feder ohne ihr langes Auslaufen: endet, sobald sie bis auf ein halbes Prozent am Ziel ist, und legt den Rest
+   * unmerklich drauf. So landet das Fenster weich im Knopf, ohne am Ende noch sichtbar nachzukriechen
+   */
+  function trimmed(sp: Spring): Spring {
+    const n = 400
+    let p = 1
+    for (let i = 1; i <= n; i++)
+      if (sp.ease(i / n) >= 0.995) {
+        p = i / n
+        break
+      }
+    const end = sp.ease(p)
+    return { ms: Math.round(sp.ms * p), ease: (x) => (x >= 1 ? 1 : Math.min(1, sp.ease(x * p) / end)) }
+  }
   const FOLD = {
     in: springOf(0.45, 0.25),
-    out: springOf(0.38, 0.15),
+    out: trimmed(springOf(0.3, 0)),
     /** die Unterkante des Fensters läuft weicher und schwingt mehr nach als die Oberkante */
     inBottom: springOf(0.52, 0.32),
-    outBottom: springOf(0.46, 0.28),
+    outBottom: trimmed(springOf(0.34, 0)),
     slide: springOf(0.42, 0.35),
   }
   let folding = false
@@ -412,7 +436,7 @@
     const n = 400
     for (let i = 1; i <= n; i++) {
       const e = sp.ease(i / n)
-      if (e >= 1) return { ms: (sp.ms * i) / n, rate: ((e - sp.ease((i - 1) / n)) * n * 1000) / sp.ms }
+      if (e >= 0.995) return { ms: (sp.ms * i) / n, rate: ((e - sp.ease((i - 1) / n)) * n * 1000) / sp.ms }
     }
     return { ms: sp.ms, rate: 0 }
   }
@@ -520,7 +544,8 @@
     const sibLayout = sibs.map(span)
     const landing = frameMs(back.landing)
     const one = simulate(sibLayout, sibLayout, { pos: edgesOf(sibs.map((e) => was.get(e)!)), vel: sibs.map(() => [0, 0]).flat() }, { ...walls, ms: landing })
-    const kick = Math.min(160, (back.width - w) * back.rate * 0.08)
+    // das Fenster landet weich, die Nachbarn bekommen trotzdem einen sanften Stoß, damit die Reihe als Ganzes nachgibt
+    const kick = Math.min(160, Math.max(80, (back.width - w) * back.rate * 0.08))
     const pos = [...one.end.pos.slice(0, 2 * at), layout[at].left, layout[at].left + w, ...one.end.pos.slice(2 * at)]
     const vel = [...one.end.vel.slice(0, 2 * at), 0, 0, ...one.end.vel.slice(2 * at)]
     if (at > 0) vel[2 * at - 1] -= kick

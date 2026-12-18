@@ -102,6 +102,14 @@ describe('funnelShape (Fenster formt sich aus dem Knopf)', () => {
     expect(f.bottom).toBeGreaterThan(300 - 0.6 * (300 - 44))
   })
 
+  it('wächst beim Überschwingen ein wenig über das Fenster hinaus und bleibt oben hängen', () => {
+    const f = funnelShape(-0.1, win, btn, 20, 18, -0.1)
+    expect(f.top).toBe(win.top)
+    expect(f.topWidth).toBeGreaterThan(win.width)
+    expect(f.bottom).toBeGreaterThan(win.top + win.height)
+    expect(f.topX).toBe(win.left + win.width / 2)
+  })
+
   it('läuft mit der Unterkante an einer eigenen Feder', () => {
     const slow = funnelShape(0.5, win, btn, 20, 18, 0.2)
     const fast = funnelShape(0.5, win, btn, 20, 18, 0.8)
