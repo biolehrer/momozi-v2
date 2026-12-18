@@ -229,11 +229,13 @@
     const fades = inner.map((c) => String(round(out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97))))
     const labels = whole.map((c) => ({ transform: `scale(${round(0.6 + 0.4 * ramp(c, 0.6, 1))})`, opacity: String(round(ramp(c, 0.8, 0.98))) }))
     label.style.willChange = 'transform, opacity'
+    let shadeOff = steps + 1
     const paintAt = (k: number) => {
       const t = ramp(whole[k], 0.5, 1)
       path.setAttribute('d', paths[k])
       shade.setAttribute('d', paths[k])
-      shade.style.opacity = String(round(1 - ramp(whole[k], 0.4, 0.95)))
+      // sobald das echte Fenster darunter liegt, wirft es den Schatten selbst (sonst läge er kurz doppelt)
+      shade.style.opacity = k >= shadeOff ? '0' : String(round(1 - ramp(whole[k], 0.4, 0.95)))
       path.style.fill = mix(own.backgroundColor, paint.backgroundColor, t)
       path.style.stroke = mix(own.borderTopColor, paint.borderTopColor, t)
       for (const { band, frames } of bands) {
@@ -250,12 +252,16 @@
     // auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
     from.style.opacity = ''
     const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed, closedBottom)) / steps)
-    const swap = (a: number, b: number) => [
+    const swap = (a: number, b: number, at = handoff) => [
       { opacity: a, offset: 0 },
-      { opacity: a, offset: handoff },
-      { opacity: b, offset: Math.min(1, handoff + 0.001) },
+      { opacity: a, offset: at },
+      { opacity: b, offset: Math.min(1, at + 0.001) },
       { opacity: b, offset: 1 },
     ]
+    // Das echte Fenster (beim Schließen der Knopf) wird schon etwas früher sichtbar, noch verdeckt von der Ebene. So
+    // ist es fertig gezeichnet, wenn die Ebene verschwindet: Am Handy fehlte es sonst ein Bild lang
+    const early = Math.max(0, handoff - 100 / total)
+    if (!out) shadeOff = Math.floor(early * steps) + 1
     // die Uhr der Ebene: nach ihr wird gezeichnet
     const clock = layer.animate(swap(1, 0), timing)
     const draw = () => {
@@ -264,13 +270,15 @@
       if (t < total && clock.playState !== 'finished') drawing = requestAnimationFrame(draw)
     }
     drawing = requestAnimationFrame(draw)
-    const fade = from.animate(out ? swap(0, 1) : [{ opacity: 0 }, { opacity: 0 }], timing)
-    running = [clock, node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1), { ...timing, fill: out ? 'forwards' : 'none' }), fade]
+    const fade = from.animate(out ? swap(0, 1, early) : [{ opacity: 0 }, { opacity: 0 }], timing)
+    running = [clock, node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1, early), { ...timing, fill: out ? 'forwards' : 'none' }), fade]
     clock.finished.then(
       () => {
         cancelAnimationFrame(drawing)
-        layer.remove()
         fade.cancel()
+        // die unsichtbare Ebene erst etwas später abbauen, nicht im selben Bild, in dem die Animationen enden
+        layer.style.display = 'none'
+        setTimeout(() => layer.remove(), 300)
       },
       () => {},
     )
