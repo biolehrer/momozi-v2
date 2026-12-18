@@ -36,7 +36,8 @@ export interface Spring {
   ease: EasingFunction
 }
 
-function spring(response: number, bounce: number): Spring {
+/** Feder als Dauer und Verlauf (für Bewegungen, deren Feder vom Weg abhängt, etwa beim Satzbau) */
+export function spring(response: number, bounce: number): Spring {
   const s = settle(response, bounce)
   const x = springAt(response, bounce)
   return { ms: Math.round(s * 1000), ease: (p) => (p >= 1 ? 1 : x(p * s)) }

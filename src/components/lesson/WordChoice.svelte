@@ -14,7 +14,7 @@
   import { audio, hasWordAudio, playKey } from '../../lib/audio/audio.svelte'
   import { mayListen } from '../../lib/audio/listen-limit.svelte'
   import { answerCue } from '../../lib/cues'
-  import { autoplayOn } from '../../lib/audio/hearing.svelte'
+  import { autoplay } from '../../lib/audio/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { shortMeaning } from '../../lib/lesson/distractors'
   import type { Exercise } from '../../lib/lesson/exercises'
@@ -44,7 +44,7 @@
   onDestroy(() => peek.clear())
 
   onMount(() => {
-    if (ex.mode !== 'de-zh' && autoplayOn()) playKey(ex.key)
+    if (ex.mode !== 'de-zh') return autoplay(() => playKey(ex.key))
   })
 
   function choose(k: string) {

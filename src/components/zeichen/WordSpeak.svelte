@@ -6,7 +6,7 @@
   import { onMount } from 'svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey } from '../../lib/audio/audio.svelte'
-  import { autoplayOn } from '../../lib/audio/hearing.svelte'
+  import { autoplay } from '../../lib/audio/hearing.svelte'
   import { wordKey, type Word } from '../../lib/types'
   import { hasOwnAudio } from '../../lib/zeichen/speech'
 
@@ -16,7 +16,7 @@
   const has = $derived(hasOwnAudio(key))
 
   onMount(() => {
-    if (auto && autoplayOn() && hasOwnAudio(wordKey(word))) void playKey(wordKey(word))
+    if (auto && hasOwnAudio(wordKey(word))) return autoplay(() => void playKey(wordKey(word)))
   })
 </script>
 

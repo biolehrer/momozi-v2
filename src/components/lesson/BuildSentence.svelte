@@ -10,25 +10,26 @@
   // Mit `head` (Gegenüberstellung, „Umformen“: lib/lesson/contrast.ts) steht oben statt der Übersetzung, was die Übung
   // vorgibt (Ausgangssatz und Auftrag), und `label` ersetzt die Überschrift.
   // Ein angetippter Baustein gleitet an seinen Platz im Antwortfeld und beim Zurücknehmen wieder in die Auswahl (FLIP,
-  // Dauer nach dem Weg: glideMs); die übrigen rücken weich nach. Im Antwortfeld lassen sich Bausteine ziehen: Der
+  // Feder nach dem Weg: glideResponse); die übrigen rücken weich nach, nur verschoben, nie gestreckt (`shift`), und
+  // Satzzeichen blenden erst ein, wenn der Baustein angekommen ist. Im Antwortfeld lassen sich Bausteine ziehen: Der
   // gezogene hebt sich an, und die anderen machen schon beim Ziehen Platz an der Stelle, wo er landet
   // (lib/lesson/reorder.ts). Aus dem Feld heraus gezogen, ist er wieder in der Auswahl. Ziehen gibt es nur im
   // Antwortfeld: In der Auswahl soll Wischen weiter die Seite bewegen.
   import { onDestroy, onMount, tick, type Snippet } from 'svelte'
-  import { flip } from 'svelte/animate'
+  import type { AnimationConfig } from 'svelte/animate'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey, playSentence } from '../../lib/audio/audio.svelte'
   import { mayListen } from '../../lib/audio/listen-limit.svelte'
-  import { autoplayOn, tapSounds } from '../../lib/audio/hearing.svelte'
+  import { autoplay, tapSounds } from '../../lib/audio/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import { addressCheck, answerLayout, checkBuild, differingParts, unsolvedOrder, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
-  import { dropIndex, glideMs, moved } from '../../lib/lesson/reorder'
-  import { CALM, SNAPPY, cssEase } from '../../lib/motion'
+  import { dropIndex, glideResponse, moved } from '../../lib/lesson/reorder'
+  import { CALM, cssEase, spring } from '../../lib/motion'
   import { isTimeOrder } from '../../lib/lesson/time-order'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin/pinyin-mode'
 
@@ -75,7 +76,7 @@
   const shownOrder = $derived(drag?.order ?? chosen)
 
   onMount(() => {
-    if (ex.prompt === 'audio' && autoplayOn()) playSentence(s)
+    if (ex.prompt === 'audio') return autoplay(() => playSentence(s))
   })
 
   let line = $state<HTMLElement | null>(null)
@@ -94,10 +95,19 @@
     const dx = from.left - to.left
     const dy = from.top - to.top
     if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return
-    el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], {
-      duration: glideMs(Math.hypot(dx, dy)),
-      easing: cssEase(CALM),
-    })
+    const s = spring(glideResponse(Math.hypot(dx, dy)), 0)
+    el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], { duration: s.ms, easing: cssEase(s) })
+  }
+
+  /**
+   * Nachrücken in der Reihe (animate:): nur verschieben. Svelte's flip streckt ein Element, dessen Breite sich ändert
+   * (etwa wenn sein Satzzeichen an den neuen letzten Baustein geht), und ließe es dann zurückfedern.
+   */
+  function shift(_node: Element, { from, to }: { from: DOMRect; to: DOMRect }, p: { off: boolean }): AnimationConfig {
+    const dx = from.left - to.left
+    const dy = from.top - to.top
+    if (p.off || (Math.abs(dx) < 1 && Math.abs(dy) < 1)) return { duration: 0 }
+    return { duration: CALM.ms, easing: CALM.ease, css: (_t, u) => `transform: translate(${u * dx}px, ${u * dy}px)` }
   }
 
   async function tap(id: number) {
@@ -106,12 +116,11 @@
     const inLine = chosen.includes(id)
     const from = tileEl(inLine ? 'line' : 'bank', id)?.getBoundingClientRect()
     if (inLine) chosen = chosen.filter((x) => x !== id)
-    else {
-      chosen = [...chosen, id]
-      if (tapSounds()) playKey(tiles[id].key)
-    }
+    else chosen = [...chosen, id]
     await tick()
     glide(tileEl(inLine ? 'bank' : 'line', id), from)
+    // der Ton erst, wenn die Bewegung läuft: Laden und Entpacken sollen ihren Anfang nicht verzögern
+    if (!inLine && tapSounds()) playKey(tiles[id].key)
   }
 
   /** Zeitpunkt des letzten Loslassens nach einem Ziehen: Der Klick, der danach noch kommt, ist kein Antippen */
@@ -240,12 +249,12 @@
       {@const id = shownOrder[part.tile]}
       <!-- Baustein und folgendes Satzzeichen bleiben beim Umbruch zusammen; rücken weich nach, wenn sich die Reihe ändert
            (der gezogene nicht: Er hängt am Finger) -->
-      <span class="answer-word" animate:flip={{ duration: still() || drag?.id === id ? 0 : SNAPPY.ms, easing: SNAPPY.ease }}>
+      <span class="answer-word" animate:shift={{ off: still() || drag?.id === id }}>
         <button
           class="tile"
           class:mark={marked.includes(part.tile)}
           class:dragging={drag?.id === id}
-          style:transform={drag?.id === id ? `translate(${drag.tx}px, ${drag.ty}px) scale(1.06)` : undefined}
+          style:translate={drag?.id === id ? `${drag.tx}px ${drag.ty}px` : undefined}
           data-tile={id}
           disabled={checked !== null}
           onpointerdown={(e) => down(e, id)}
@@ -291,12 +300,35 @@
   .answer-line .tile {
     touch-action: none;
   }
+  /* Anheben und Absetzen federn (scale), das Folgen am Finger (translate) nicht */
+  .answer-line .tile {
+    transition:
+      transform var(--dur-release) var(--spring-snappy),
+      scale var(--dur-snappy) var(--spring-snappy),
+      box-shadow var(--dur-snappy) ease-out,
+      background-color 0.15s,
+      border-color 0.15s;
+  }
   .tile.dragging {
     position: relative;
     z-index: 2;
     cursor: grabbing;
     /* angehoben: größer, mit Schatten; der Platz in der Reihe bleibt frei, bis er losgelassen wird */
+    scale: 1.06;
     box-shadow: var(--shadow-float);
-    transition: none;
+  }
+  /* Satzzeichen erscheinen, wenn der Baustein davor angekommen ist, statt vorauszuspringen */
+  .answer-line .punct {
+    animation: punct-in 0.22s ease-out 0.18s both;
+  }
+  @keyframes punct-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .answer-line .punct {
+      animation: none;
+    }
   }
 </style>

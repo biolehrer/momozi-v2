@@ -17,7 +17,7 @@
   import IntroHanzi from './IntroHanzi.svelte'
   import RichText from '../RichText.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio/audio.svelte'
-  import { autoplayOn } from '../../lib/audio/hearing.svelte'
+  import { autoplay } from '../../lib/audio/hearing.svelte'
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { app } from '../../lib/state.svelte'
   import { usageParts, usageView } from '../../lib/word-usage'
@@ -44,7 +44,7 @@
   let writing = $state(false)
 
   onMount(() => {
-    if (autoplayOn()) playKey(key)
+    return autoplay(() => playKey(key))
   })
 
   function onkeydown(e: KeyboardEvent) {

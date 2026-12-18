@@ -23,7 +23,7 @@
   import { audio, playKey } from '../../lib/audio/audio.svelte'
   import { mayListen } from '../../lib/audio/listen-limit.svelte'
   import { answerCue } from '../../lib/cues'
-  import { autoplayOn } from '../../lib/audio/hearing.svelte'
+  import { autoplay } from '../../lib/audio/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import type { Sentence } from '../../lib/content'
   import type { Exercise } from '../../lib/lesson/exercises'
@@ -122,7 +122,7 @@
   const canCheck = $derived(!!committed && !buf)
 
   onMount(() => {
-    if (ex.kind === 'type' && ex.prompt === 'audio' && autoplayOn()) playKey(ex.key)
+    if (ex.kind === 'type' && ex.prompt === 'audio') return autoplay(() => playKey(ex.key))
   })
 
   function press(k: string) {
