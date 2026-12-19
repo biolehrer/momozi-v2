@@ -89,8 +89,10 @@
     gap: 4px;
     width: fit-content;
     max-width: 100%;
-    margin: 0 auto;
-    padding: 0 0 4px;
+    /* Luft rundum, damit der Tropfen beim Anheben, Überlaufen und Wabbeln nicht an der Kante der Rollfläche
+       abgeschnitten wird (overflow-x schneidet auch oben und unten); die negativen Ränder heben sie im Satz wieder auf */
+    margin: -10px auto -6px;
+    padding: 10px 24px;
     overflow-x: auto;
     scrollbar-width: none;
   }
