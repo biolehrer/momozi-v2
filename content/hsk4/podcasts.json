@@ -7491,6 +7491,731 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc11",
+      "title": "Hundert Punkte",
+      "scene": "Im Podcast erzählt Haoran von Lenas Prüfungsmorgen.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc11-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天早上，我们的朋友丽娜去参加汉语考试了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "我们|wo3 men5",
+            "的|de5",
+            "朋友|peng2 you5",
+            "丽娜|li4 na4",
+            "去|qu4",
+            "参加|can1 jia1",
+            "汉语|han4 yu3",
+            "考试|kao3 shi4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/zao3 shang5 , wo3 men5/de5/peng2 you5/li4 na4/qu4/can1 jia1/han4 yu2/kao3 shi4/le5 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute Morgen hat unsere Freundin Lena ihre Chinesischprüfung gemacht.",
+          "lit": "Hallo alle, ich bin Xinyi. Heute Morgen ist unsere Freundin Lena zur Chinesischprüfung gegangen."
+        },
+        {
+          "id": "h4-pc11-02",
+          "who": "haoran",
+          "zh": "我是浩然。我七点就到了考试的地方，给她带了早饭：油条和两个鸡蛋。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "七|qi1",
+            "点|dian3",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5",
+            "考试|kao3 shi4",
+            "的|de5",
+            "地方|di4 fang5",
+            "给|gei3",
+            "她|ta1",
+            "带|dai4",
+            "了|le5",
+            "早饭|zao3 fan4",
+            "油条|you2 tiao2",
+            "和|he2",
+            "两|liang3",
+            "个|ge4",
+            "鸡蛋|ji1 dan4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . wo3/qi1/dian3/jiu4/dao4/le5/kao3 shi4/de5/di4 fang5 , gei3/ta1/dai4/le5/zao3 fan4 : you2 tiao2/he2/liang3/ge5/ji1 dan4 .",
+          "de": "Ich bin Haoran. Ich war schon um sieben am Prüfungsort und habe ihr Frühstück mitgebracht: eine Youtiao und zwei Eier.",
+          "lit": "Ich bin Haoran. Ich bin schon um sieben am Ort der Prüfung angekommen und habe ihr Frühstück gebracht: Youtiao und zwei Eier."
+        },
+        {
+          "id": "h4-pc11-03",
+          "who": "xinyi",
+          "zh": "为什么一定是油条和鸡蛋？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "油条|you2 tiao2",
+            "和|he2",
+            "鸡蛋|ji1 dan4"
+          ],
+          "spoken": "wei4 shen2 me5/yi2 ding4/shi4/you2 tiao2/he2/ji1 dan4 ?",
+          "de": "Warum unbedingt Youtiao und Eier?"
+        },
+        {
+          "id": "h4-pc11-04",
+          "who": "haoran",
+          "zh": "你看，油条像一，两个鸡蛋像两个零，就是一百分！",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "油条|you2 tiao2",
+            "像|xiang4",
+            "一|yi1",
+            "两|liang3",
+            "个|ge4",
+            "鸡蛋|ji1 dan4",
+            "像|xiang4",
+            "两|liang3",
+            "个|ge4",
+            "零|ling2",
+            "就|jiu4",
+            "是|shi4",
+            "一|yi1",
+            "百|bai3",
+            "分|fen1"
+          ],
+          "spoken": "ni3/kan4 , you2 tiao2/xiang4/yi1 , liang3/ge5/ji1 dan4/xiang4/liang3/ge5/ling2 , jiu4/shi4/yi4/bai3/fen1 !",
+          "de": "Schau: Die Youtiao sieht aus wie eine Eins, die zwei Eier wie zwei Nullen. Macht hundert Punkte!",
+          "lit": "Schau, die Youtiao ist wie eins, zwei Eier sind wie zwei Nullen, das ist genau hundert Punkte!"
+        },
+        {
+          "id": "h4-pc11-05",
+          "who": "xinyi",
+          "zh": "这个说法我也听过。很多中国学生考试那天早上都这么吃。",
+          "words": [
+            "这个|zhe4 ge5",
+            "说法|shuo1 fa3",
+            "我|wo3",
+            "也|ye3",
+            "听|ting1",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "中国|zhong1 guo2",
+            "学生|xue2 sheng1",
+            "考试|kao3 shi4",
+            "那|na4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "吃|chi1"
+          ],
+          "spoken": "zhe4 ge5/shuo1 fa2/wo2/ye3/ting1/guo5 . hen3/duo1/zhong1 guo2/xue2 sheng1/kao3 shi4/na4/tian1/zao3 shang5/dou1/zhe4 me5/chi1 .",
+          "de": "Das habe ich auch schon gehört. Viele chinesische Schüler essen das am Morgen einer Prüfung.",
+          "lit": "Diese Redensart habe ich auch schon gehört. Viele chinesische Schüler essen am Morgen des Prüfungstags so."
+        },
+        {
+          "id": "h4-pc11-06",
+          "who": "haoran",
+          "zh": "对，吃了就能考一百分。",
+          "words": [
+            "对|dui4",
+            "吃|chi1",
+            "了|le5",
+            "就|jiu4",
+            "能|neng2",
+            "考|kao3",
+            "一|yi1",
+            "百|bai3",
+            "分|fen1"
+          ],
+          "spoken": "dui4 , chi1/le5/jiu4/neng2/kao3/yi4/bai3/fen1 .",
+          "de": "Genau, wer das isst, schafft hundert Punkte.",
+          "lit": "Richtig, hat man es gegessen, kann man hundert Punkte erreichen."
+        },
+        {
+          "id": "h4-pc11-07",
+          "who": "xinyi",
+          "zh": "那丽娜都吃了吗？",
+          "words": [
+            "那|na4",
+            "丽娜|li4 na4",
+            "都|dou1",
+            "吃|chi1",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/li4 na4/dou1/chi1/le5/ma5 ?",
+          "de": "Und, hat Lena alles aufgegessen?",
+          "lit": "Hat Lena dann alles gegessen?"
+        },
+        {
+          "id": "h4-pc11-08",
+          "who": "haoran",
+          "zh": "没有。她吃了油条，可是只吃了一个鸡蛋。",
+          "words": [
+            "没有|mei2 you3",
+            "她|ta1",
+            "吃|chi1",
+            "了|le5",
+            "油条|you2 tiao2",
+            "可是|ke3 shi4",
+            "只|zhi3",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "鸡蛋|ji1 dan4"
+          ],
+          "spoken": "mei2 you3 . ta1/chi1/le5/you2 tiao2 , ke3 shi4/zhi3/chi1/le5/yi2/ge5/ji1 dan4 .",
+          "de": "Nein. Sie hat die Youtiao gegessen, aber nur ein Ei.",
+          "lit": "Nein. Sie hat die Youtiao gegessen, aber nur ein Ei gegessen."
+        },
+        {
+          "id": "h4-pc11-09",
+          "who": "xinyi",
+          "zh": "另一个鸡蛋呢？",
+          "words": [
+            "另|ling4",
+            "一|yi1",
+            "个|ge4",
+            "鸡蛋|ji1 dan4",
+            "呢|ne5"
+          ],
+          "spoken": "ling4/yi2/ge5/ji1 dan4/ne5 ?",
+          "de": "Und das andere Ei?"
+        },
+        {
+          "id": "h4-pc11-10",
+          "who": "haoran",
+          "zh": "排在她前面的男生十分紧张，她就把鸡蛋给了他。",
+          "words": [
+            "排|pai2",
+            "在|zai4",
+            "她|ta1",
+            "前面|qian2 mian4",
+            "的|de5",
+            "男生|nan2 sheng1",
+            "十分|shi2 fen1",
+            "紧张|jin3 zhang1",
+            "她|ta1",
+            "就|jiu4",
+            "把|ba3",
+            "鸡蛋|ji1 dan4",
+            "给|gei3",
+            "了|le5",
+            "他|ta1"
+          ],
+          "spoken": "pai2/zai4/ta1/qian2 mian5/de5/nan2 sheng1/shi2 fen1/jin3 zhang1 , ta1/jiu4/ba3/ji1 dan4/gei3/le5/ta1 .",
+          "de": "Der junge Mann vor ihr in der Reihe war schrecklich nervös, da hat sie ihm das Ei gegeben.",
+          "lit": "Der junge Mann, der vor ihr in der Reihe stand, war äußerst nervös, da hat sie ihm das Ei gegeben."
+        },
+        {
+          "id": "h4-pc11-11",
+          "who": "xinyi",
+          "zh": "丽娜真好！",
+          "words": [
+            "丽娜|li4 na4",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "li4 na4/zhen1/hao3 !",
+          "de": "Lena ist echt lieb!",
+          "lit": "Lena ist wirklich gut!"
+        },
+        {
+          "id": "h4-pc11-12",
+          "who": "haoran",
+          "zh": "好是好，可是一个油条加一个零，只是十分啊！",
+          "words": [
+            "好|hao3",
+            "是|shi4",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "一|yi1",
+            "个|ge4",
+            "油条|you2 tiao2",
+            "加|jia1",
+            "一|yi1",
+            "个|ge4",
+            "零|ling2",
+            "只是|zhi3 shi4",
+            "十分|shi2 fen1",
+            "啊|a5"
+          ],
+          "spoken": "hao3/shi4/hao3 , ke3 shi4/yi2/ge5/you2 tiao2/jia1/yi2/ge5/ling2 , zhi3 shi4/shi2 fen1/a5 !",
+          "de": "Lieb schon, aber eine Youtiao und eine Null, das sind nur zehn Punkte!",
+          "lit": "Gut ist sie schon, aber eine Youtiao plus eine Null ist nur zehn Punkte!"
+        },
+        {
+          "id": "h4-pc11-13",
+          "who": "xinyi",
+          "zh": "那个男生呢？他只有一个零。",
+          "words": [
+            "那个|na4 ge5",
+            "男生|nan2 sheng1",
+            "呢|ne5",
+            "他|ta1",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "个|ge4",
+            "零|ling2"
+          ],
+          "spoken": "na4 ge5/nan2 sheng1/ne5 ? ta1/zhi2 you3/yi2/ge5/ling2 .",
+          "de": "Und der junge Mann? Der hat nur eine Null."
+        },
+        {
+          "id": "h4-pc11-14",
+          "who": "haoran",
+          "zh": "对啊，所以现在我十分担心。",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "所以|suo3 yi3",
+            "现在|xian4 zai4",
+            "我|wo3",
+            "十分|shi2 fen1",
+            "担心|dan1 xin1"
+          ],
+          "spoken": "dui4/a5 , suo2 yi3/xian4 zai4/wo3/shi2 fen1/dan1 xin1 .",
+          "de": "Eben, deshalb mache ich mir jetzt große Sorgen.",
+          "lit": "Ja eben, darum bin ich jetzt äußerst besorgt."
+        },
+        {
+          "id": "h4-pc11-15",
+          "who": "xinyi",
+          "zh": "浩然，一百分不是吃出来的。丽娜准备了很久，肯定没问题。",
+          "words": [
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "百|bai3",
+            "分|fen1",
+            "不|bu4",
+            "是|shi4",
+            "吃|chi1",
+            "出来|chu1 lai2",
+            "的|de5",
+            "丽娜|li4 na4",
+            "准备|zhun3 bei4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "肯定|ken3 ding4",
+            "没|mei2",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "hao4 ran2 , yi4/bai3/fen1/bu2/shi4/chi1/chu1 lai5/de5 . li4 na4/zhun3 bei4/le5/hen2/jiu3 , ken3 ding4/mei2/wen4 ti2 .",
+          "de": "Haoran, hundert Punkte kann man sich nicht anessen. Lena hat sich lange vorbereitet, sie schafft das bestimmt.",
+          "lit": "Haoran, hundert Punkte kommen nicht durch Essen heraus. Lena hat sich sehr lange vorbereitet, sie hat bestimmt kein Problem."
+        },
+        {
+          "id": "h4-pc11-16",
+          "who": "haoran",
+          "zh": "说不定吧。可是早上她更加紧张，在门口找护照找了好几分钟。",
+          "words": [
+            "说不定|shuo1 bu5 ding4",
+            "吧|ba5",
+            "可是|ke3 shi4",
+            "早上|zao3 shang5",
+            "她|ta1",
+            "更加|geng4 jia1",
+            "紧张|jin3 zhang1",
+            "在|zai4",
+            "门口|men2 kou3",
+            "找|zhao3",
+            "护照|hu4 zhao4",
+            "找|zhao3",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "shuo1 bu5 ding4/ba5 . ke3 shi4/zao3 shang5/ta1/geng4 jia1/jin3 zhang1 , zai4/men2 kou2/zhao3/hu4 zhao4/zhao3/le5/hao2/ji3/fen1 zhong1 .",
+          "de": "Kann sein. Aber heute Morgen war sie noch nervöser und hat am Eingang minutenlang ihren Pass gesucht.",
+          "lit": "Vielleicht. Aber morgens war sie noch nervöser, am Eingang hat sie den Pass gesucht, mehrere Minuten lang."
+        },
+        {
+          "id": "h4-pc11-17",
+          "who": "xinyi",
+          "zh": "找到了吗？",
+          "words": [
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "zhao3/dao4/le5/ma5 ?",
+          "de": "Hat sie ihn gefunden?"
+        },
+        {
+          "id": "h4-pc11-18",
+          "who": "haoran",
+          "zh": "护照一直在她手里！我说了三次，她都没听见。",
+          "words": [
+            "护照|hu4 zhao4",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "她|ta1",
+            "手|shou3",
+            "里|li3",
+            "我|wo3",
+            "说|shuo1",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "她|ta1",
+            "都|dou1",
+            "没|mei2",
+            "听见|ting1 jian4"
+          ],
+          "spoken": "hu4 zhao4/yi4 zhi2/zai4/ta1/shou3/li5 ! wo3/shuo1/le5/san1/ci4 , ta1/dou1/mei2/ting1 jian4 .",
+          "de": "Der Pass war die ganze Zeit in ihrer Hand! Ich habe es dreimal gesagt, aber sie hat nichts gehört.",
+          "lit": "Der Pass war die ganze Zeit in ihrer Hand! Ich habe es dreimal gesagt, sie hat es kein Mal gehört."
+        },
+        {
+          "id": "h4-pc11-19",
+          "who": "xinyi",
+          "zh": "考试那天，很多人都是这样。",
+          "words": [
+            "考试|kao3 shi4",
+            "那|na4",
+            "天|tian1",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "都|dou1",
+            "是|shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "kao3 shi4/na4/tian1 , hen3/duo1/ren2/dou1/shi4/zhe4 yang4 .",
+          "de": "Am Tag einer Prüfung geht es vielen so.",
+          "lit": "Am Tag der Prüfung sind viele Leute so."
+        },
+        {
+          "id": "h4-pc11-20",
+          "who": "xinyi",
+          "zh": "明天要考试的听众，请早一点儿睡，带好护照，也别太紧张。",
+          "words": [
+            "明天|ming2 tian1",
+            "要|yao4",
+            "考试|kao3 shi4",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "请|qing3",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "睡|shui4",
+            "带|dai4",
+            "好|hao3",
+            "护照|hu4 zhao4",
+            "也|ye3",
+            "别|bie2",
+            "太|tai4",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "ming2 tian1/yao4/kao3 shi4/de5/ting1 zhong4 , qing2/zao3/yi4 dian3 r5/shui4 , dai4/hao3/hu4 zhao4 , ye3/bie2/tai4/jin3 zhang1 .",
+          "de": "Liebe Hörerinnen und Hörer, die morgen eine Prüfung haben: Geht früh schlafen, packt euren Pass ein und seid nicht zu nervös.",
+          "lit": "Hörer, die morgen eine Prüfung machen, schlaft bitte etwas früher, nehmt den Pass gut mit, und seid auch nicht zu nervös."
+        },
+        {
+          "id": "h4-pc11-21",
+          "who": "haoran",
+          "zh": "还有，带上油条和两个鸡蛋，一个也别给别人！",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "带|dai4",
+            "上|shang4",
+            "油条|you2 tiao2",
+            "和|he2",
+            "两|liang3",
+            "个|ge4",
+            "鸡蛋|ji1 dan4",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "别|bie2",
+            "给|gei3",
+            "别人|bie2 ren2"
+          ],
+          "spoken": "hai2/you3 , dai4/shang4/you2 tiao2/he2/liang3/ge5/ji1 dan4 , yi2/ge5/ye3/bie2/gei3/bie2 ren2 !",
+          "de": "Und nehmt eine Youtiao und zwei Eier mit, und gebt keins davon her!",
+          "lit": "Außerdem, bringt Youtiao und zwei Eier mit, gebt kein einziges anderen!"
+        },
+        {
+          "id": "h4-pc11-22",
+          "who": "xinyi",
+          "zh": "丽娜下午还有口语考试，我们一会儿去接她。今天就到这儿，下次见！",
+          "words": [
+            "丽娜|li4 na4",
+            "下午|xia4 wu3",
+            "还|hai2",
+            "有|you3",
+            "口语|kou3 yu3",
+            "考试|kao3 shi4",
+            "我们|wo3 men5",
+            "一会儿|yi2 hui4 r5",
+            "去|qu4",
+            "接|jie1",
+            "她|ta1",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "li4 na4/xia4 wu3/hai2/you2/kou2 yu2/kao3 shi4 , wo3 men5/yi2 hui4 r5/qu4/jie1/ta1 . jin1 tian1/jiu4/dao4/zhe4 r5 , xia4/ci4/jian4 !",
+          "de": "Lena hat nachmittags noch die mündliche Prüfung, wir holen sie gleich ab. Das war es für heute, bis zum nächsten Mal!",
+          "lit": "Lena hat nachmittags noch die mündliche Prüfung, wir gehen sie gleich abholen. Heute bis hierher, bis nächstes Mal!"
+        },
+        {
+          "id": "h4-pc11-23",
+          "who": "haoran",
+          "zh": "下次我带三个鸡蛋：两个给丽娜，一个给前面的人！",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "我|wo3",
+            "带|dai4",
+            "三|san1",
+            "个|ge4",
+            "鸡蛋|ji1 dan4",
+            "两|liang3",
+            "个|ge4",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "一|yi1",
+            "个|ge4",
+            "给|gei3",
+            "前面|qian2 mian4",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "xia4/ci4/wo3/dai4/san1/ge5/ji1 dan4 : liang3/ge5/gei3/li4 na4 , yi2/ge5/gei3/qian2 mian5/de5/ren2 !",
+          "de": "Nächstes Mal bringe ich drei Eier mit: zwei für Lena und eins für den, der vor ihr steht!",
+          "lit": "Nächstes Mal bringe ich drei Eier: zwei für Lena, eins für die Person davor!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Haoran Lena zum Frühstück gebracht?",
+          "options": [
+            "eine Youtiao und zwei Eier",
+            "Baozi und Tee",
+            "zwei Youtiao und ein Ei"
+          ],
+          "answer": 0,
+          "at": "h4-pc11-02"
+        },
+        {
+          "q": "Warum gerade Youtiao und zwei Eier?",
+          "options": [
+            "Sie sehen aus wie hundert Punkte.",
+            "Lena isst das am liebsten.",
+            "Das ist am billigsten."
+          ],
+          "answer": 0,
+          "at": "h4-pc11-04"
+        },
+        {
+          "type": "zh",
+          "at": "h4-pc11-08",
+          "q": {
+            "id": "h4-pc11-q1",
+            "zh": "丽娜吃了几个鸡蛋？",
+            "words": [
+              "丽娜|li4 na4",
+              "吃|chi1",
+              "了|le5",
+              "几|ji3",
+              "个|ge4",
+              "鸡蛋|ji1 dan4"
+            ],
+            "spoken": "li4 na4/chi1/le5/ji3/ge5/ji1 dan4 ?",
+            "de": "Wie viele Eier hat Lena gegessen?"
+          },
+          "options": [
+            {
+              "id": "h4-pc11-q1a",
+              "zh": "一个。",
+              "words": [
+                "一|yi1",
+                "个|ge4"
+              ],
+              "spoken": "yi2/ge5 .",
+              "de": "Eins."
+            },
+            {
+              "id": "h4-pc11-q1b",
+              "zh": "两个。",
+              "words": [
+                "两|liang3",
+                "个|ge4"
+              ],
+              "spoken": "liang3/ge5 .",
+              "de": "Zwei."
+            },
+            {
+              "id": "h4-pc11-q1c",
+              "zh": "一个也没吃。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "也|ye3",
+                "没|mei2",
+                "吃|chi1"
+              ],
+              "spoken": "yi2/ge5/ye3/mei2/chi1 .",
+              "de": "Keins."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h4-pc11-12"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc11-14",
+          "gap": 5,
+          "wrong": [
+            "耐心|nai4 xin1",
+            "进入|jin4 ru4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc11-05",
+            "h4-pc11-10",
+            "h4-pc11-15",
+            "h4-pc11-19"
+          ]
+        },
+        {
+          "q": "Wo war Lenas Pass, als sie ihn suchte?",
+          "options": [
+            "in ihrer Hand",
+            "in Haorans Tasche",
+            "zu Hause"
+          ],
+          "answer": 0,
+          "at": "h4-pc11-18",
+          "from": "h4-pc11-16"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc11-16",
+            "h4-pc11-17",
+            "h4-pc11-18"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc11-21",
+          "at": "h4-pc11-23",
+          "q": {
+            "id": "h4-pc11-q2",
+            "zh": "浩然下次想带几个鸡蛋？",
+            "words": [
+              "浩然|hao4 ran2",
+              "下|xia4",
+              "次|ci4",
+              "想|xiang3",
+              "带|dai4",
+              "几|ji3",
+              "个|ge4",
+              "鸡蛋|ji1 dan4"
+            ],
+            "spoken": "hao4 ran2/xia4/ci4/xiang3/dai4/ji3/ge5/ji1 dan4 ?",
+            "de": "Wie viele Eier will Haoran nächstes Mal mitbringen?"
+          },
+          "options": [
+            {
+              "id": "h4-pc11-q2a",
+              "zh": "三个，一个给前面的人。",
+              "words": [
+                "三|san1",
+                "个|ge4",
+                "一|yi1",
+                "个|ge4",
+                "给|gei3",
+                "前面|qian2 mian4",
+                "的|de5",
+                "人|ren2"
+              ],
+              "spoken": "san1/ge5 , yi2/ge5/gei3/qian2 mian5/de5/ren2 .",
+              "de": "Drei, eins davon für den Vordermann."
+            },
+            {
+              "id": "h4-pc11-q2b",
+              "zh": "两个，都给丽娜。",
+              "words": [
+                "两|liang3",
+                "个|ge4",
+                "都|dou1",
+                "给|gei3",
+                "丽娜|li4 na4"
+              ],
+              "spoken": "liang3/ge5 , dou1/gei3/li4 na4 .",
+              "de": "Zwei, beide für Lena."
+            },
+            {
+              "id": "h4-pc11-q2c",
+              "zh": "一个也不带。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "也|ye3",
+                "不|bu4",
+                "带|dai4"
+              ],
+              "spoken": "yi2/ge5/ye3/bu2/dai4 .",
+              "de": "Gar keins."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "排|pai2",
+            "十分|shi2 fen1",
+            "更加|geng4 jia1",
+            "肯定|ken3 ding4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

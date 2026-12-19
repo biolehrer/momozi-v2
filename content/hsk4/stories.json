@@ -5428,6 +5428,562 @@
       }
     },
     {
+      "id": "h4-st11",
+      "title": "Das Passwort",
+      "scene": "Am einundzwanzigsten Tag will Lena endlich ihr Ergebnis sehen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st11-01",
+          "zh": "考试以后的三个星期，丽娜每天都要上网看好几次。",
+          "words": [
+            "考试|kao3 shi4",
+            "以后|yi3 hou4",
+            "的|de5",
+            "三|san1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "要|yao4",
+            "上网|shang4 wang3",
+            "看|kan4",
+            "好|hao3",
+            "几|ji3",
+            "次|ci4"
+          ],
+          "spoken": "kao3 shi4/yi3 hou4/de5/san1/ge5/xing1 qi1 , li4 na4/mei3/tian1/dou1/yao4/shang4 wang3/kan4/hao2/ji3/ci4 .",
+          "de": "In den drei Wochen nach der Prüfung schaut Lena jeden Tag mehrmals im Netz nach.",
+          "lit": "In den drei Wochen nach der Prüfung will Lena jeden Tag ins Netz gehen und mehrmals schauen."
+        },
+        {
+          "id": "h4-st11-02",
+          "zh": "欣怡给她算了一下，三个星期里，她一共看了六十多次。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "给|gei3",
+            "她|ta1",
+            "算|suan4",
+            "了|le5",
+            "一下|yi2 xia4",
+            "三|san1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "里|li3",
+            "她|ta1",
+            "一共|yi2 gong4",
+            "看|kan4",
+            "了|le5",
+            "六|liu4",
+            "十|shi2",
+            "多|duo1",
+            "次|ci4"
+          ],
+          "spoken": "xin1 yi2/gei3/ta1/suan4/le5/yi2 xia4 , san1/ge5/xing1 qi1/li3 , ta1/yi2 gong4/kan4/le5/liu4/shi2/duo1/ci4 .",
+          "de": "Xinyi hat für sie mitgezählt: In drei Wochen hat sie insgesamt über sechzig Mal nachgesehen.",
+          "lit": "Xinyi hat es für sie kurz ausgerechnet, in den drei Wochen hat sie insgesamt über sechzig Mal geschaut."
+        },
+        {
+          "id": "h4-st11-03",
+          "zh": "网上早就写着，成绩三个星期以后才出来，可是丽娜还是要看。",
+          "words": [
+            "网上|wang3 shang5",
+            "早|zao3",
+            "就|jiu4",
+            "写|xie3",
+            "着|zhe5",
+            "成绩|cheng2 ji4",
+            "三|san1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以后|yi3 hou4",
+            "才|cai2",
+            "出来|chu1 lai2",
+            "可是|ke3 shi4",
+            "丽娜|li4 na4",
+            "还是|hai2 shi5",
+            "要|yao4",
+            "看|kan4"
+          ],
+          "spoken": "wang3 shang5/zao3/jiu4/xie3/zhe5 , cheng2 ji4/san1/ge5/xing1 qi1/yi3 hou4/cai2/chu1 lai5 , ke3 shi4/li4 na4/hai2 shi5/yao4/kan4 .",
+          "de": "Im Netz steht längst, dass die Ergebnisse erst nach drei Wochen kommen, aber Lena muss trotzdem nachsehen.",
+          "lit": "Im Netz steht schon lange geschrieben, die Noten kommen erst nach drei Wochen heraus, aber Lena will trotzdem schauen."
+        },
+        {
+          "id": "h4-st11-04",
+          "para": true,
+          "zh": "第二十一天是星期六，丽娜早上六点就起来了，坐在电脑前面。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "十|shi2",
+            "一|yi1",
+            "天|tian1",
+            "是|shi4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "丽娜|li4 na4",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "就|jiu4",
+            "起来|qi3 lai2",
+            "了|le5",
+            "坐|zuo4",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "di4/er4/shi2/yi1/tian1/shi4/xing1 qi1/liu4 , li4 na4/zao3 shang5/liu4/dian3/jiu4/qi3 lai5/le5 , zuo4/zai4/dian4 nao3/qian2 mian5 .",
+          "de": "Der einundzwanzigste Tag ist ein Samstag. Lena ist schon um sechs Uhr auf und sitzt vor dem Computer.",
+          "lit": "Der einundzwanzigste Tag ist Samstag, Lena ist morgens schon um sechs Uhr aufgestanden und sitzt vor dem Computer."
+        },
+        {
+          "id": "h4-st11-05",
+          "zh": "可是，她完全忘了自己的密码。",
+          "words": [
+            "可是|ke3 shi4",
+            "她|ta1",
+            "完全|wan2 quan2",
+            "忘|wang4",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "密码|mi4 ma3"
+          ],
+          "spoken": "ke3 shi4 , ta1/wan2 quan2/wang4/le5/zi4 ji3/de5/mi4 ma3 .",
+          "de": "Aber ihr Passwort hat sie völlig vergessen.",
+          "lit": "Aber sie hat ihr eigenes Passwort völlig vergessen."
+        },
+        {
+          "id": "h4-st11-06",
+          "zh": "她试了三次，都不对，网页上说，要等半个小时才能重新试。",
+          "words": [
+            "她|ta1",
+            "试|shi4",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "都|dou1",
+            "不|bu4",
+            "对|dui4",
+            "网页|wang3 ye4",
+            "上|shang4",
+            "说|shuo1",
+            "要|yao4",
+            "等|deng3",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "才|cai2",
+            "能|neng2",
+            "重新|chong2 xin1",
+            "试|shi4"
+          ],
+          "spoken": "ta1/shi4/le5/san1/ci4 , dou1/bu2/dui4 , wang3 ye4/shang5/shuo1 , yao4/deng3/ban4/ge5/xiao3 shi2/cai2/neng2/chong2 xin1/shi4 .",
+          "de": "Sie versucht es dreimal, jedes Mal falsch, und die Seite sagt, sie muss eine halbe Stunde warten, bevor sie es erneut versuchen kann.",
+          "lit": "Sie hat es dreimal versucht, alles nicht richtig, auf der Webseite steht, man muss eine halbe Stunde warten, erst dann kann man erneut versuchen."
+        },
+        {
+          "id": "h4-st11-07",
+          "para": true,
+          "zh": "丽娜记得，她把密码写在一张纸上，放在了学生证里。",
+          "words": [
+            "丽娜|li4 na4",
+            "记得|ji4 de5",
+            "她|ta1",
+            "把|ba3",
+            "密码|mi4 ma3",
+            "写|xie3",
+            "在|zai4",
+            "一|yi1",
+            "张|zhang1",
+            "纸|zhi3",
+            "上|shang4",
+            "放|fang4",
+            "在|zai4",
+            "了|le5",
+            "学生|xue2 sheng1",
+            "证|zheng4",
+            "里|li3"
+          ],
+          "spoken": "li4 na4/ji4 de5 , ta1/ba3/mi4 ma2/xie3/zai4/yi4/zhang1/zhi3/shang5 , fang4/zai4/le5/xue2 sheng1/zheng4/li3 .",
+          "de": "Lena weiß noch, dass sie das Passwort auf einen Zettel geschrieben und in ihren Studentenausweis gelegt hat.",
+          "lit": "Lena erinnert sich, sie hat das Passwort auf ein Blatt Papier geschrieben und in den Studentenausweis gelegt."
+        },
+        {
+          "id": "h4-st11-08",
+          "zh": "可是她的学生证又不见了，到底在哪儿呢？",
+          "words": [
+            "可是|ke3 shi4",
+            "她|ta1",
+            "的|de5",
+            "学生|xue2 sheng1",
+            "证|zheng4",
+            "又|you4",
+            "不见|bu2 jian4",
+            "了|le5",
+            "到底|dao4 di3",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "呢|ne5"
+          ],
+          "spoken": "ke3 shi4/ta1/de5/xue2 sheng1/zheng4/you4/bu2 jian4/le5 , dao4 di3/zai4/na3 r5/ne5 ?",
+          "de": "Aber ihr Studentenausweis ist schon wieder weg. Wo ist er denn nun?",
+          "lit": "Aber ihr Studentenausweis ist wieder nicht zu sehen, wo ist er denn nun?"
+        },
+        {
+          "id": "h4-st11-09",
+          "zh": "欣怡跟她一起找了一个小时，结果在洗衣机里找到了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "跟|gen1",
+            "她|ta1",
+            "一起|yi4 qi3",
+            "找|zhao3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "结果|jie2 guo3",
+            "在|zai4",
+            "洗衣机|xi3 yi1 ji1",
+            "里|li3",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/gen1/ta1/yi4 qi2/zhao3/le5/yi2/ge5/xiao3 shi2 , jie2 guo3/zai4/xi3 yi1 ji1/li5/zhao3/dao4/le5 .",
+          "de": "Xinyi sucht eine Stunde lang mit ihr und findet ihn schließlich in der Waschmaschine.",
+          "lit": "Xinyi hat mit ihr zusammen eine Stunde gesucht, im Ergebnis haben sie ihn in der Waschmaschine gefunden."
+        },
+        {
+          "id": "h4-st11-10",
+          "zh": "学生证还是好的，那张纸却已经洗坏了，只能看清楚三个字。",
+          "words": [
+            "学生|xue2 sheng1",
+            "证|zheng4",
+            "还是|hai2 shi5",
+            "好|hao3",
+            "的|de5",
+            "那|na4",
+            "张|zhang1",
+            "纸|zhi3",
+            "却|que4",
+            "已经|yi3 jing1",
+            "洗|xi3",
+            "坏|huai4",
+            "了|le5",
+            "只能|zhi3 neng2",
+            "看|kan4",
+            "清楚|qing1 chu5",
+            "三|san1",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "xue2 sheng1/zheng4/hai2 shi5/hao3/de5 , na4/zhang1/zhi3/que4/yi3 jing1/xi3/huai4/le5 , zhi3 neng2/kan4/qing1 chu5/san1/ge5/zi4 .",
+          "de": "Der Ausweis ist noch heil, der Zettel aber ist kaputtgewaschen; nur drei Zeichen kann man noch lesen.",
+          "lit": "Der Studentenausweis ist noch gut, jenes Papier dagegen ist schon kaputtgewaschen, man kann nur drei Zeichen klar sehen."
+        },
+        {
+          "id": "h4-st11-11",
+          "para": true,
+          "zh": "欣怡看了看那三个字，看出了自己的名字，忽然笑了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "看了看|kan4 le5 kan4",
+            "那|na4",
+            "三|san1",
+            "个|ge4",
+            "字|zi4",
+            "看|kan4",
+            "出|chu1",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "忽然|hu1 ran2",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/kan4 le5 kan4/na4/san1/ge5/zi4 , kan4/chu1/le5/zi4 ji3/de5/ming2 zi5 , hu1 ran2/xiao4/le5 .",
+          "de": "Xinyi sieht sich die drei Zeichen an, erkennt ihren eigenen Namen und muss plötzlich lachen.",
+          "lit": "Xinyi hat sich die drei Zeichen angesehen, ihren eigenen Namen erkannt und plötzlich gelacht."
+        },
+        {
+          "id": "h4-st11-12",
+          "zh": "她在电脑上写了自己的生日，网页一下就打开了。",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "写|xie3",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "生日|sheng1 ri4",
+            "网页|wang3 ye4",
+            "一下|yi2 xia4",
+            "就|jiu4",
+            "打开|da3 kai1",
+            "了|le5"
+          ],
+          "spoken": "ta1/zai4/dian4 nao3/shang5/xie3/le5/zi4 ji3/de5/sheng1 ri4 , wang3 ye4/yi2 xia4/jiu4/da3 kai1/le5 .",
+          "de": "Sie tippt am Computer ihren eigenen Geburtstag ein, und die Seite geht sofort auf.",
+          "lit": "Sie hat am Computer ihren eigenen Geburtstag geschrieben, die Webseite hat sich auf einmal geöffnet."
+        },
+        {
+          "id": "h4-st11-13",
+          "zh": "丽娜的密码，就是欣怡的生日。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "密码|mi4 ma3",
+            "就|jiu4",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "生日|sheng1 ri4"
+          ],
+          "spoken": "li4 na4/de5/mi4 ma3 , jiu4/shi4/xin1 yi2/de5/sheng1 ri4 .",
+          "de": "Lenas Passwort ist Xinyis Geburtstag.",
+          "lit": "Lenas Passwort ist genau Xinyis Geburtstag."
+        },
+        {
+          "id": "h4-st11-14",
+          "zh": "现在，丽娜不敢看了，她让欣怡先看。",
+          "words": [
+            "现在|xian4 zai4",
+            "丽娜|li4 na4",
+            "不|bu4",
+            "敢|gan3",
+            "看|kan4",
+            "了|le5",
+            "她|ta1",
+            "让|rang4",
+            "欣怡|xin1 yi2",
+            "先|xian1",
+            "看|kan4"
+          ],
+          "spoken": "xian4 zai4 , li4 na4/bu4/gan3/kan4/le5 , ta1/rang4/xin1 yi2/xian1/kan4 .",
+          "de": "Jetzt traut sich Lena nicht mehr hinzusehen und lässt Xinyi zuerst schauen.",
+          "lit": "Jetzt wagt Lena nicht mehr zu schauen, sie lässt Xinyi zuerst schauen."
+        },
+        {
+          "id": "h4-st11-15",
+          "zh": "欣怡看着电脑，过了好一会儿，才大声笑了起来。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "看|kan4",
+            "着|zhe5",
+            "电脑|dian4 nao3",
+            "过|guo4",
+            "了|le5",
+            "好|hao3",
+            "一会儿|yi2 hui4 r5",
+            "才|cai2",
+            "大|da4",
+            "声|sheng1",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "xin1 yi2/kan4/zhe5/dian4 nao3 , guo4/le5/hao3/yi2 hui4 r5 , cai2/da4/sheng1/xiao4/le5/qi3 lai5 .",
+          "de": "Xinyi schaut auf den Bildschirm, und nach einer ganzen Weile lacht sie laut los.",
+          "lit": "Xinyi schaut auf den Computer, nach einer guten Weile fängt sie erst laut an zu lachen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie oft hat Lena in den drei Wochen nachgesehen?",
+          "options": [
+            "über sechzig Mal",
+            "dreimal",
+            "einmal am Tag"
+          ],
+          "answer": 0,
+          "at": "h4-st11-02"
+        },
+        {
+          "q": "Warum kommt Lena am Samstag nicht auf die Seite?",
+          "options": [
+            "Sie hat ihr Passwort vergessen.",
+            "Ihr Computer ist kaputt.",
+            "Die Ergebnisse sind noch nicht da."
+          ],
+          "answer": 0,
+          "at": "h4-st11-05"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st11-05",
+          "gap": 2,
+          "wrong": [
+            "此次|ci3 ci4",
+            "分数|fen1 shu4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h4-st11-07",
+          "q": {
+            "id": "h4-st11-q1",
+            "zh": "丽娜把密码写在哪儿了？",
+            "words": [
+              "丽娜|li4 na4",
+              "把|ba3",
+              "密码|mi4 ma3",
+              "写|xie3",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "了|le5"
+            ],
+            "spoken": "li4 na4/ba3/mi4 ma2/xie3/zai4/na3 r5/le5 ?",
+            "de": "Wo hat Lena das Passwort aufgeschrieben?"
+          },
+          "options": [
+            {
+              "id": "h4-st11-q1a",
+              "zh": "写在一张纸上，放在学生证里。",
+              "words": [
+                "写|xie3",
+                "在|zai4",
+                "一|yi1",
+                "张|zhang1",
+                "纸|zhi3",
+                "上|shang4",
+                "放|fang4",
+                "在|zai4",
+                "学生|xue2 sheng1",
+                "证|zheng4",
+                "里|li3"
+              ],
+              "spoken": "xie3/zai4/yi4/zhang1/zhi3/shang5 , fang4/zai4/xue2 sheng1/zheng4/li3 .",
+              "de": "Auf einen Zettel, den sie in den Studentenausweis gelegt hat."
+            },
+            {
+              "id": "h4-st11-q1b",
+              "zh": "写在手机上。",
+              "words": [
+                "写|xie3",
+                "在|zai4",
+                "手机|shou3 ji1",
+                "上|shang4"
+              ],
+              "spoken": "xie3/zai4/shou3 ji1/shang5 .",
+              "de": "Ins Handy."
+            },
+            {
+              "id": "h4-st11-q1c",
+              "zh": "写在电脑上。",
+              "words": [
+                "写|xie3",
+                "在|zai4",
+                "电脑|dian4 nao3",
+                "上|shang4"
+              ],
+              "spoken": "xie3/zai4/dian4 nao3/shang5 .",
+              "de": "In den Computer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo finden die beiden den Studentenausweis?",
+          "options": [
+            "in der Waschmaschine",
+            "im Kühlschrank",
+            "in Lenas Tasche"
+          ],
+          "answer": 0,
+          "at": "h4-st11-09"
+        },
+        {
+          "q": "Was ist Lenas Passwort?",
+          "options": [
+            "Xinyis Geburtstag",
+            "Lenas Geburtstag",
+            "das Datum der Prüfung"
+          ],
+          "answer": 0,
+          "at": "h4-st11-13"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st11-11",
+            "h4-st11-12",
+            "h4-st11-13"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st11-11",
+          "at": "h4-st11-15",
+          "q": {
+            "id": "h4-st11-q2",
+            "zh": "最后，谁先看了成绩？",
+            "words": [
+              "最后|zui4 hou4",
+              "谁|shei2",
+              "先|xian1",
+              "看|kan4",
+              "了|le5",
+              "成绩|cheng2 ji4"
+            ],
+            "spoken": "zui4 hou4 , shei2/xian1/kan4/le5/cheng2 ji4 ?",
+            "de": "Wer sieht das Ergebnis am Ende zuerst?"
+          },
+          "options": [
+            {
+              "id": "h4-st11-q2a",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h4-st11-q2b",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h4-st11-q2c",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "完全|wan2 quan2",
+            "结果|jie2 guo3",
+            "重新|chong2 xin1",
+            "密码|mi4 ma3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
@@ -6751,6 +7307,456 @@
             "收费|shou1 fei4",
             "幽默|you1 mo4",
             "超过|chao1 guo4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-st24",
+      "title": "Bitte beachten",
+      "scene": "Abends liest Lena im Netz die Hinweise für Prüflinge.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h4-st24-01",
+          "look": "title",
+          "zh": "考生请注意",
+          "words": [
+            "考生|kao3 sheng1",
+            "请|qing3",
+            "注意|zhu4 yi4"
+          ],
+          "spoken": "kao3 sheng1/qing3/zhu4 yi4",
+          "de": "Hinweise für Prüflinge",
+          "lit": "Prüflinge, bitte beachten"
+        },
+        {
+          "id": "h4-st24-02",
+          "zh": "各位考生好！",
+          "words": [
+            "各位|ge4 wei4",
+            "考生|kao3 sheng1",
+            "好|hao3"
+          ],
+          "spoken": "ge4 wei4/kao3 sheng1/hao3 !",
+          "de": "Liebe Prüflinge,",
+          "lit": "Hallo, alle Prüflinge!"
+        },
+        {
+          "id": "h4-st24-03",
+          "zh": "考试的日期是六月六号，星期六。",
+          "words": [
+            "考试|kao3 shi4",
+            "的|de5",
+            "日期|ri4 qi1",
+            "是|shi4",
+            "六|liu4",
+            "月|yue4",
+            "六|liu4",
+            "号|hao4",
+            "星期|xing1 qi1",
+            "六|liu4"
+          ],
+          "spoken": "kao3 shi4/de5/ri4 qi1/shi4/liu4/yue4/liu4/hao4 , xing1 qi1/liu4 .",
+          "de": "die Prüfung findet am Samstag, dem 6. Juni, statt.",
+          "lit": "Das Datum der Prüfung ist der 6. Juni, Samstag."
+        },
+        {
+          "id": "h4-st24-04",
+          "zh": "考试的地址是学院路十五号，三号楼。",
+          "words": [
+            "考试|kao3 shi4",
+            "的|de5",
+            "地址|di4 zhi3",
+            "是|shi4",
+            "学院|xue2 yuan4",
+            "路|lu4",
+            "十|shi2",
+            "五|wu3",
+            "号|hao4",
+            "三|san1",
+            "号|hao4",
+            "楼|lou2"
+          ],
+          "spoken": "kao3 shi4/de5/di4 zhi3/shi4/xue2 yuan4/lu4/shi2/wu3/hao4 , san1/hao4/lou2 .",
+          "de": "Die Adresse ist Xueyuan-Straße 15, Gebäude 3.",
+          "lit": "Die Adresse der Prüfung ist Xueyuan-Straße Nummer 15, Gebäude Nummer drei."
+        },
+        {
+          "id": "h4-st24-05",
+          "para": true,
+          "zh": "笔试九点开始，请在八点以前到，八点半可以进教室。",
+          "words": [
+            "笔试|bi3 shi4",
+            "九|jiu3",
+            "点|dian3",
+            "开始|kai1 shi3",
+            "请|qing3",
+            "在|zai4",
+            "八|ba1",
+            "点|dian3",
+            "以前|yi3 qian2",
+            "到|dao4",
+            "八|ba1",
+            "点|dian3",
+            "半|ban4",
+            "可以|ke3 yi3",
+            "进|jin4",
+            "教室|jiao4 shi4"
+          ],
+          "spoken": "bi3 shi4/jiu2/dian3/kai1 shi3 , qing3/zai4/ba1/dian2/yi3 qian2/dao4 , ba1/dian3/ban4/ke2 yi3/jin4/jiao4 shi4 .",
+          "de": "Die schriftliche Prüfung beginnt um neun. Bitte seien Sie vor acht Uhr da; ab halb neun dürfen Sie in den Raum.",
+          "lit": "Die schriftliche Prüfung beginnt um neun Uhr, bitte kommen Sie vor acht Uhr an, um halb neun kann man in den Klassenraum gehen."
+        },
+        {
+          "id": "h4-st24-06",
+          "zh": "请带上护照或者身份证，还有铅笔。",
+          "words": [
+            "请|qing3",
+            "带|dai4",
+            "上|shang4",
+            "护照|hu4 zhao4",
+            "或者|huo4 zhe3",
+            "身份证|shen1 fen4 zheng4",
+            "还|hai2",
+            "有|you3",
+            "铅笔|qian1 bi3"
+          ],
+          "spoken": "qing3/dai4/shang4/hu4 zhao4/huo4 zhe3/shen1 fen4 zheng4 , hai2/you3/qian1 bi3 .",
+          "de": "Bringen Sie bitte Ihren Pass oder Personalausweis mit, dazu Bleistifte.",
+          "lit": "Bitte bringen Sie Pass oder Personalausweis mit, außerdem Bleistifte."
+        },
+        {
+          "id": "h4-st24-07",
+          "zh": "考试的时候不准用手机，手机要关机，放在包里。",
+          "words": [
+            "考试|kao3 shi4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "不|bu4",
+            "准|zhun3",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "手机|shou3 ji1",
+            "要|yao4",
+            "关机|guan1 ji1",
+            "放|fang4",
+            "在|zai4",
+            "包|bao1",
+            "里|li3"
+          ],
+          "spoken": "kao3 shi4/de5/shi2 hou5/bu4/zhun3/yong4/shou3 ji1 , shou3 ji1/yao4/guan1 ji1 , fang4/zai4/bao1/li5 .",
+          "de": "Während der Prüfung dürfen Sie das Handy nicht benutzen; schalten Sie es aus und lassen Sie es in der Tasche.",
+          "lit": "Während der Prüfung ist es nicht erlaubt, das Handy zu benutzen; das Handy muss ausgeschaltet und in die Tasche gelegt werden."
+        },
+        {
+          "id": "h4-st24-08",
+          "zh": "考试开始以后，来晚的考生不能再进教室。",
+          "words": [
+            "考试|kao3 shi4",
+            "开始|kai1 shi3",
+            "以后|yi3 hou4",
+            "来|lai2",
+            "晚|wan3",
+            "的|de5",
+            "考生|kao3 sheng1",
+            "不|bu4",
+            "能|neng2",
+            "再|zai4",
+            "进|jin4",
+            "教室|jiao4 shi4"
+          ],
+          "spoken": "kao3 shi4/kai1 shi2/yi3 hou4 , lai2/wan3/de5/kao3 sheng1/bu4/neng2/zai4/jin4/jiao4 shi4 .",
+          "de": "Wer nach Beginn der Prüfung kommt, darf nicht mehr in den Raum.",
+          "lit": "Nachdem die Prüfung begonnen hat, können spät kommende Prüflinge nicht mehr in den Klassenraum gehen."
+        },
+        {
+          "id": "h4-st24-09",
+          "para": true,
+          "zh": "下午两点是口语考试，请在教室外面安静地等。",
+          "words": [
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3",
+            "是|shi4",
+            "口语|kou3 yu3",
+            "考试|kao3 shi4",
+            "请|qing3",
+            "在|zai4",
+            "教室|jiao4 shi4",
+            "外面|wai4 mian4",
+            "安静|an1 jing4",
+            "地|de5",
+            "等|deng3"
+          ],
+          "spoken": "xia4 wu2/liang2/dian3/shi4/kou2 yu2/kao3 shi4 , qing3/zai4/jiao4 shi4/wai4 mian5/an1 jing4/de5/deng3 .",
+          "de": "Um zwei Uhr nachmittags ist die mündliche Prüfung; bitte warten Sie leise vor dem Raum.",
+          "lit": "Um zwei Uhr nachmittags ist die mündliche Prüfung, bitte warten Sie draußen vor dem Klassenraum ruhig."
+        },
+        {
+          "id": "h4-st24-10",
+          "zh": "三个星期以后，大家可以在网上查看成绩。",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以后|yi3 hou4",
+            "大家|da4 jia1",
+            "可以|ke3 yi3",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "查看|cha2 kan4",
+            "成绩|cheng2 ji4"
+          ],
+          "spoken": "san1/ge5/xing1 qi1/yi3 hou4 , da4 jia1/ke2 yi3/zai4/wang3 shang5/cha2 kan4/cheng2 ji4 .",
+          "de": "Nach drei Wochen können Sie Ihr Ergebnis im Netz abrufen.",
+          "lit": "Nach drei Wochen können alle im Netz die Noten nachsehen."
+        },
+        {
+          "id": "h4-st24-11",
+          "zh": "最后：考试前一天晚上，请早一点儿睡觉！",
+          "words": [
+            "最后|zui4 hou4",
+            "考试|kao3 shi4",
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "请|qing3",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "zui4 hou4 : kao3 shi4/qian2/yi4/tian1/wan3 shang5 , qing2/zao3/yi4 dian3 r5/shui4 jiao4 !",
+          "de": "Und zum Schluss: Gehen Sie am Abend vor der Prüfung bitte früh schlafen!",
+          "lit": "Zuletzt: Am Abend einen Tag vor der Prüfung schlafen Sie bitte etwas früher!"
+        },
+        {
+          "id": "h4-st24-12",
+          "look": "sign",
+          "zh": "考试办公室",
+          "words": [
+            "考试|kao3 shi4",
+            "办公室|ban4 gong1 shi4"
+          ],
+          "spoken": "kao3 shi4/ban4 gong1 shi4",
+          "de": "Prüfungsbüro"
+        },
+        {
+          "id": "h4-st24-13",
+          "look": "sign",
+          "zh": "五月二十八号",
+          "words": [
+            "五|wu3",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "号|hao4"
+          ],
+          "spoken": "wu3/yue4/er4/shi2/ba1/hao4",
+          "de": "28. Mai"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann ist die Prüfung?",
+          "options": [
+            "am Samstag, dem 6. Juni",
+            "am Sonntag, dem 7. Juni",
+            "am 28. Mai"
+          ],
+          "answer": 0,
+          "at": "h4-st24-03"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st24-04",
+          "q": {
+            "id": "h4-st24-q1",
+            "zh": "考试在哪儿？",
+            "words": [
+              "考试|kao3 shi4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "kao3 shi4/zai4/na3 r5 ?",
+            "de": "Wo ist die Prüfung?"
+          },
+          "options": [
+            {
+              "id": "h4-st24-q1a",
+              "zh": "学院路十五号，三号楼。",
+              "words": [
+                "学院|xue2 yuan4",
+                "路|lu4",
+                "十|shi2",
+                "五|wu3",
+                "号|hao4",
+                "三|san1",
+                "号|hao4",
+                "楼|lou2"
+              ],
+              "spoken": "xue2 yuan4/lu4/shi2/wu3/hao4 , san1/hao4/lou2 .",
+              "de": "Xueyuan-Straße 15, Gebäude 3."
+            },
+            {
+              "id": "h4-st24-q1b",
+              "zh": "学院路三号，十五号楼。",
+              "words": [
+                "学院|xue2 yuan4",
+                "路|lu4",
+                "三|san1",
+                "号|hao4",
+                "十|shi2",
+                "五|wu3",
+                "号|hao4",
+                "楼|lou2"
+              ],
+              "spoken": "xue2 yuan4/lu4/san1/hao4 , shi2/wu3/hao4/lou2 .",
+              "de": "Xueyuan-Straße 3, Gebäude 15."
+            },
+            {
+              "id": "h4-st24-q1c",
+              "zh": "考试办公室。",
+              "words": [
+                "考试|kao3 shi4",
+                "办公室|ban4 gong1 shi4"
+              ],
+              "spoken": "kao3 shi4/ban4 gong1 shi4 .",
+              "de": "Im Prüfungsbüro."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann soll man da sein?",
+          "options": [
+            "vor acht Uhr",
+            "um halb neun",
+            "um neun Uhr"
+          ],
+          "answer": 0,
+          "at": "h4-st24-05"
+        },
+        {
+          "q": "Was muss man mitbringen?",
+          "options": [
+            "Pass oder Personalausweis und Bleistifte",
+            "nur das Handy",
+            "ein Foto und den Studentenausweis"
+          ],
+          "answer": 0,
+          "at": "h4-st24-06"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st24-07",
+          "gap": 4,
+          "wrong": [
+            "估计|gu1 ji4",
+            "地址|di4 zhi3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st24-05",
+          "at": "h4-st24-08",
+          "q": {
+            "id": "h4-st24-q2",
+            "zh": "考试开始以后才来，可以吗？",
+            "words": [
+              "考试|kao3 shi4",
+              "开始|kai1 shi3",
+              "以后|yi3 hou4",
+              "才|cai2",
+              "来|lai2",
+              "可以|ke3 yi3",
+              "吗|ma5"
+            ],
+            "spoken": "kao3 shi4/kai1 shi2/yi3 hou4/cai2/lai2 , ke2 yi3/ma5 ?",
+            "de": "Darf man noch kommen, wenn die Prüfung schon begonnen hat?"
+          },
+          "options": [
+            {
+              "id": "h4-st24-q2a",
+              "zh": "不可以，不能再进教室。",
+              "words": [
+                "不|bu4",
+                "可以|ke3 yi3",
+                "不|bu4",
+                "能|neng2",
+                "再|zai4",
+                "进|jin4",
+                "教室|jiao4 shi4"
+              ],
+              "spoken": "bu4/ke2 yi3 , bu4/neng2/zai4/jin4/jiao4 shi4 .",
+              "de": "Nein, man darf nicht mehr in den Raum."
+            },
+            {
+              "id": "h4-st24-q2b",
+              "zh": "可以，九点半以前都可以。",
+              "words": [
+                "可以|ke3 yi3",
+                "九|jiu3",
+                "点|dian3",
+                "半|ban4",
+                "以前|yi3 qian2",
+                "都|dou1",
+                "可以|ke3 yi3"
+              ],
+              "spoken": "ke2 yi3 , jiu2/dian3/ban4/yi3 qian2/dou1/ke2 yi3 .",
+              "de": "Ja, bis halb zehn geht es."
+            },
+            {
+              "id": "h4-st24-q2c",
+              "zh": "可以，但是不准用手机。",
+              "words": [
+                "可以|ke3 yi3",
+                "但是|dan4 shi4",
+                "不|bu4",
+                "准|zhun3",
+                "用|yong4",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "ke2 yi3 , dan4 shi4/bu4/zhun3/yong4/shou3 ji1 .",
+              "de": "Ja, aber ohne Handy."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo wartet man auf die mündliche Prüfung?",
+          "options": [
+            "leise vor dem Raum",
+            "im Prüfungsbüro",
+            "zu Hause"
+          ],
+          "answer": 0,
+          "at": "h4-st24-09"
+        },
+        {
+          "q": "Was rät das Prüfungsbüro zum Schluss?",
+          "options": [
+            "am Abend vorher früh schlafen",
+            "viel Kaffee trinken",
+            "den Pass zu Hause lassen"
+          ],
+          "answer": 0,
+          "at": "h4-st24-11"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "地址|di4 zhi3",
+            "查看|cha2 kan4",
+            "准|zhun3",
+            "笔试|bi3 shi4"
           ]
         }
       ],

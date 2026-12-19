@@ -11433,6 +11433,1052 @@
           "after": "h4-l47a"
         }
       ]
+    },
+    {
+      "id": "h4-u11",
+      "title": "Prüfung und Stipendium",
+      "icon": "exam",
+      "goal": "Du lernst, über Prüfungen und Ergebnisse zu sprechen, Vermutungen zu äußern, Gefühle zu verstärken und zu gratulieren.",
+      "lessons": [
+        {
+          "id": "h4-l48",
+          "title": "Am Abend davor",
+          "goal": "Du kannst über Vorbereitungen sprechen, schätzen, wie lange etwas dauert, und mit 说不定 „vielleicht“ sagen.",
+          "scene": "Lena sucht den Weg zum Prüfungsort heraus und legt alles bereit.",
+          "kind": "neu",
+          "words": [
+            "查看|cha2 kan4",
+            "地址|di4 zhi3",
+            "准|zhun3",
+            "估计|gu1 ji4",
+            "肯定|ken3 ding4",
+            "冷静|leng3 jing4",
+            "稍微|shao1 wei1",
+            "稍|shao1",
+            "关键|guan1 jian4",
+            "面对|mian4 dui4"
+          ],
+          "extra": [
+            "说不定|shuo1 bu5 ding4"
+          ],
+          "grammar": [
+            "h4-g270"
+          ],
+          "sentences": [
+            "h4-l48-s01",
+            "h4-l48-s02",
+            "h4-l48-s03",
+            "h4-l48-s04",
+            "h4-l48-s08",
+            "h4-l48-s09",
+            "h4-l48-s10",
+            "h4-l48-s11",
+            "h4-l48-s15",
+            "h4-l48-s16",
+            "h4-l48-s17",
+            "h4-l48-s18",
+            "h4-l48-s21",
+            "h4-l48-s22",
+            "h4-l48-s23",
+            "h4-l48-s24",
+            "h4-l48-s28",
+            "h4-l48-s29",
+            "h4-l48-s30",
+            "h4-l48-s31",
+            "h4-l48-s35",
+            "h4-l48-s36",
+            "h4-l48-s37"
+          ],
+          "practice": [
+            "h4-l48-s05",
+            "h4-l48-s06",
+            "h4-l48-s07",
+            "h4-l48-s12",
+            "h4-l48-s13",
+            "h4-l48-s14",
+            "h4-l48-s19",
+            "h4-l48-s20",
+            "h4-l48-s42",
+            "h4-l48-s25",
+            "h4-l48-s26",
+            "h4-l48-s27",
+            "h4-l48-s32",
+            "h4-l48-s33",
+            "h4-l48-s34",
+            "h4-l48-s38",
+            "h4-l48-s39",
+            "h4-l48-s40",
+            "h4-l48-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l48-v01",
+            "h4-l48-v02",
+            "h4-l48-v03",
+            "h4-l48-v04",
+            "h4-l48-v05"
+          ],
+          "write": [
+            "经济|jing1 ji4",
+            "降低|jiang4 di1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l48-s08",
+              "gap": 1,
+              "wrong": [
+                "查看|cha2 kan4",
+                "地址|di4 zhi3"
+              ]
+            },
+            {
+              "s": "h4-l48-s30",
+              "gap": 0,
+              "wrong": [
+                "冷静|leng3 jing4",
+                "估计|gu1 ji4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "查看|cha2 kan4",
+                "地址|di4 zhi3",
+                "准|zhun3"
+              ],
+              "sentences": [
+                "h4-l48-s01",
+                "h4-l48-s02",
+                "h4-l48-s03",
+                "h4-l48-s04"
+              ],
+              "practice": [
+                "h4-l48-s05",
+                "h4-l48-s06",
+                "h4-l48-s07"
+              ],
+              "variants": [
+                "h4-l48-v01"
+              ]
+            },
+            {
+              "words": [
+                "估计|gu1 ji4",
+                "肯定|ken3 ding4"
+              ],
+              "sentences": [
+                "h4-l48-s08",
+                "h4-l48-s09",
+                "h4-l48-s10",
+                "h4-l48-s11"
+              ],
+              "practice": [
+                "h4-l48-s12",
+                "h4-l48-s13",
+                "h4-l48-s14"
+              ],
+              "variants": [
+                "h4-l48-v02"
+              ]
+            },
+            {
+              "extra": [
+                "说不定|shuo1 bu5 ding4"
+              ],
+              "grammar": [
+                "h4-g270"
+              ],
+              "sentences": [
+                "h4-l48-s15",
+                "h4-l48-s16",
+                "h4-l48-s17",
+                "h4-l48-s18"
+              ],
+              "practice": [
+                "h4-l48-s19",
+                "h4-l48-s20",
+                "h4-l48-s42"
+              ]
+            },
+            {
+              "words": [
+                "冷静|leng3 jing4",
+                "稍微|shao1 wei1",
+                "稍|shao1"
+              ],
+              "sentences": [
+                "h4-l48-s21",
+                "h4-l48-s22",
+                "h4-l48-s23",
+                "h4-l48-s24"
+              ],
+              "practice": [
+                "h4-l48-s25",
+                "h4-l48-s26",
+                "h4-l48-s27"
+              ],
+              "variants": [
+                "h4-l48-v03"
+              ]
+            },
+            {
+              "words": [
+                "关键|guan1 jian4",
+                "面对|mian4 dui4"
+              ],
+              "sentences": [
+                "h4-l48-s28",
+                "h4-l48-s29",
+                "h4-l48-s30",
+                "h4-l48-s31"
+              ],
+              "practice": [
+                "h4-l48-s32",
+                "h4-l48-s33",
+                "h4-l48-s34"
+              ],
+              "variants": [
+                "h4-l48-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l48-s35",
+                "h4-l48-s36",
+                "h4-l48-s37"
+              ],
+              "practice": [
+                "h4-l48-s38",
+                "h4-l48-s39",
+                "h4-l48-s40",
+                "h4-l48-s41"
+              ],
+              "variants": [
+                "h4-l48-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st24",
+          "title": "Bitte beachten",
+          "goal": "Du liest Hinweise für Prüflinge und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l49",
+          "title": "Der Prüfungstag",
+          "goal": "Du kannst über einen Prüfungstag sprechen und sagen, wie sehr, wie viel mehr und was vor allem.",
+          "scene": "Morgens um acht vor dem Prüfungsraum. Lena sucht ihren Ausweis.",
+          "kind": "neu",
+          "words": [
+            "排|pai2",
+            "停|ting2",
+            "迟|chi2",
+            "入|ru4",
+            "进入|jin4 ru4",
+            "十分|shi2 fen1",
+            "更加|geng4 jia1",
+            "耐心|nai4 xin1",
+            "尤其|you2 qi2",
+            "多么|duo1 me5"
+          ],
+          "extra": [
+            "油条|you2 tiao2"
+          ],
+          "grammar": [
+            "h4-g271"
+          ],
+          "sentences": [
+            "h4-l49-s01",
+            "h4-l49-s02",
+            "h4-l49-s03",
+            "h4-l49-s04",
+            "h4-l49-s08",
+            "h4-l49-s09",
+            "h4-l49-s10",
+            "h4-l49-s11",
+            "h4-l49-s15",
+            "h4-l49-s16",
+            "h4-l49-s17",
+            "h4-l49-s18",
+            "h4-l49-s22",
+            "h4-l49-s23",
+            "h4-l49-s24",
+            "h4-l49-s25",
+            "h4-l49-s28",
+            "h4-l49-s29",
+            "h4-l49-s30"
+          ],
+          "practice": [
+            "h4-l49-s05",
+            "h4-l49-s06",
+            "h4-l49-s07",
+            "h4-l49-s12",
+            "h4-l49-s13",
+            "h4-l49-s14",
+            "h4-l49-s41",
+            "h4-l49-s42",
+            "h4-l49-s19",
+            "h4-l49-s20",
+            "h4-l49-s21",
+            "h4-l49-s26",
+            "h4-l49-s27",
+            "h4-l49-s31",
+            "h4-l49-s32",
+            "h4-l49-s33",
+            "h4-l49-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l49-v01",
+            "h4-l49-v02",
+            "h4-l49-v03"
+          ],
+          "write": [
+            "谈|tan2",
+            "餐厅|can1 ting1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l49-s09",
+              "gap": 5,
+              "wrong": [
+                "排|pai2",
+                "停|ting2"
+              ]
+            },
+            {
+              "s": "h4-l49-s22",
+              "gap": 3,
+              "wrong": [
+                "耐心|nai4 xin1",
+                "进入|jin4 ru4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "排|pai2",
+                "停|ting2"
+              ],
+              "extra": [
+                "油条|you2 tiao2"
+              ],
+              "sentences": [
+                "h4-l49-s01",
+                "h4-l49-s02",
+                "h4-l49-s03",
+                "h4-l49-s04"
+              ],
+              "practice": [
+                "h4-l49-s05",
+                "h4-l49-s06",
+                "h4-l49-s07"
+              ],
+              "variants": [
+                "h4-l49-v01"
+              ]
+            },
+            {
+              "words": [
+                "迟|chi2",
+                "入|ru4",
+                "进入|jin4 ru4"
+              ],
+              "sentences": [
+                "h4-l49-s08",
+                "h4-l49-s09",
+                "h4-l49-s10",
+                "h4-l49-s11"
+              ],
+              "practice": [
+                "h4-l49-s12",
+                "h4-l49-s13",
+                "h4-l49-s14",
+                "h4-l49-s41",
+                "h4-l49-s42"
+              ]
+            },
+            {
+              "words": [
+                "十分|shi2 fen1",
+                "更加|geng4 jia1",
+                "耐心|nai4 xin1"
+              ],
+              "sentences": [
+                "h4-l49-s15",
+                "h4-l49-s16",
+                "h4-l49-s17",
+                "h4-l49-s18"
+              ],
+              "practice": [
+                "h4-l49-s19",
+                "h4-l49-s20",
+                "h4-l49-s21"
+              ],
+              "variants": [
+                "h4-l49-v02"
+              ]
+            },
+            {
+              "words": [
+                "尤其|you2 qi2",
+                "多么|duo1 me5"
+              ],
+              "grammar": [
+                "h4-g271"
+              ],
+              "sentences": [
+                "h4-l49-s22",
+                "h4-l49-s23",
+                "h4-l49-s24",
+                "h4-l49-s25"
+              ],
+              "practice": [
+                "h4-l49-s26",
+                "h4-l49-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l49-s28",
+                "h4-l49-s29",
+                "h4-l49-s30"
+              ],
+              "practice": [
+                "h4-l49-s31",
+                "h4-l49-s32",
+                "h4-l49-s33",
+                "h4-l49-s34"
+              ],
+              "variants": [
+                "h4-l49-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc11",
+          "title": "Hundert Punkte",
+          "goal": "Du hörst, was Haoran Lena zur Prüfung mitgebracht hat, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l50",
+          "title": "Warten aufs Ergebnis",
+          "goal": "Du kannst erzählen, wie eine Prüfung war, nachdrücklich fragen und über Ergebnisse und Punkte sprechen.",
+          "scene": "Lena erzählt, wie die Prüfung war, und wartet drei Wochen auf das Ergebnis.",
+          "kind": "neu",
+          "words": [
+            "究竟|jiu1 jing4",
+            "到底|dao4 di3",
+            "确实|que4 shi2",
+            "实在|shi2 zai4",
+            "完全|wan2 quan2",
+            "结果|jie2 guo3",
+            "正好|zheng4 hao3",
+            "分数|fen1 shu4",
+            "合格|he2 ge2",
+            "通过|tong1 guo4",
+            "等到|deng3 dao4",
+            "此次|ci3 ci4"
+          ],
+          "grammar": [
+            "h4-g272",
+            "h4-g273",
+            "h4-g274"
+          ],
+          "sentences": [
+            "h4-l50-s01",
+            "h4-l50-s02",
+            "h4-l50-s03",
+            "h4-l50-s04",
+            "h4-l50-s05",
+            "h4-l50-s08",
+            "h4-l50-s09",
+            "h4-l50-s10",
+            "h4-l50-s11",
+            "h4-l50-s15",
+            "h4-l50-s16",
+            "h4-l50-s17",
+            "h4-l50-s18",
+            "h4-l50-s21",
+            "h4-l50-s22",
+            "h4-l50-s23",
+            "h4-l50-s24",
+            "h4-l50-s29",
+            "h4-l50-s30",
+            "h4-l50-s31",
+            "h4-l50-s32",
+            "h4-l50-s33",
+            "h4-l50-s35",
+            "h4-l50-s36",
+            "h4-l50-s37"
+          ],
+          "practice": [
+            "h4-l50-s06",
+            "h4-l50-s07",
+            "h4-l50-s12",
+            "h4-l50-s13",
+            "h4-l50-s14",
+            "h4-l50-s19",
+            "h4-l50-s20",
+            "h4-l50-s25",
+            "h4-l50-s26",
+            "h4-l50-s27",
+            "h4-l50-s28",
+            "h4-l50-s34",
+            "h4-l50-s43",
+            "h4-l50-s38",
+            "h4-l50-s39",
+            "h4-l50-s40",
+            "h4-l50-s41",
+            "h4-l50-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l50-v01",
+            "h4-l50-v02"
+          ],
+          "write": [
+            "支持|zhi1 chi2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l50-s08",
+              "gap": 3,
+              "wrong": [
+                "完全|wan2 quan2",
+                "结果|jie2 guo3"
+              ]
+            },
+            {
+              "s": "h4-l50-s22",
+              "gap": 7,
+              "wrong": [
+                "分数|fen1 shu4",
+                "等到|deng3 dao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "究竟|jiu1 jing4",
+                "到底|dao4 di3",
+                "确实|que4 shi2"
+              ],
+              "grammar": [
+                "h4-g272"
+              ],
+              "sentences": [
+                "h4-l50-s01",
+                "h4-l50-s02",
+                "h4-l50-s03",
+                "h4-l50-s04",
+                "h4-l50-s05"
+              ],
+              "practice": [
+                "h4-l50-s06",
+                "h4-l50-s07"
+              ]
+            },
+            {
+              "words": [
+                "实在|shi2 zai4",
+                "完全|wan2 quan2",
+                "结果|jie2 guo3"
+              ],
+              "sentences": [
+                "h4-l50-s08",
+                "h4-l50-s09",
+                "h4-l50-s10",
+                "h4-l50-s11"
+              ],
+              "practice": [
+                "h4-l50-s12",
+                "h4-l50-s13",
+                "h4-l50-s14"
+              ],
+              "variants": [
+                "h4-l50-v01"
+              ]
+            },
+            {
+              "words": [
+                "正好|zheng4 hao3"
+              ],
+              "grammar": [
+                "h4-g273"
+              ],
+              "sentences": [
+                "h4-l50-s15",
+                "h4-l50-s16",
+                "h4-l50-s17",
+                "h4-l50-s18"
+              ],
+              "practice": [
+                "h4-l50-s19",
+                "h4-l50-s20"
+              ]
+            },
+            {
+              "words": [
+                "分数|fen1 shu4",
+                "合格|he2 ge2",
+                "通过|tong1 guo4",
+                "等到|deng3 dao4"
+              ],
+              "sentences": [
+                "h4-l50-s21",
+                "h4-l50-s22",
+                "h4-l50-s23",
+                "h4-l50-s24"
+              ],
+              "practice": [
+                "h4-l50-s25",
+                "h4-l50-s26",
+                "h4-l50-s27",
+                "h4-l50-s28"
+              ]
+            },
+            {
+              "words": [
+                "此次|ci3 ci4"
+              ],
+              "grammar": [
+                "h4-g274"
+              ],
+              "sentences": [
+                "h4-l50-s29",
+                "h4-l50-s30",
+                "h4-l50-s31",
+                "h4-l50-s32",
+                "h4-l50-s33"
+              ],
+              "practice": [
+                "h4-l50-s34",
+                "h4-l50-s43"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l50-s35",
+                "h4-l50-s36",
+                "h4-l50-s37"
+              ],
+              "practice": [
+                "h4-l50-s38",
+                "h4-l50-s39",
+                "h4-l50-s40",
+                "h4-l50-s41",
+                "h4-l50-s42"
+              ],
+              "variants": [
+                "h4-l50-v02"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st11",
+          "title": "Das Passwort",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr11",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Am Abend davor“, „Der Prüfungstag“ und „Warten aufs Ergebnis“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l51",
+          "title": "Gute Nachrichten",
+          "goal": "Du kannst gratulieren, Glück wünschen, über Erfolge und Gefühle sprechen und sagen, dass es keinen Grund zur Sorge gibt.",
+          "scene": "Lena hat bestanden, und das Stipendium für den Master bekommt sie auch.",
+          "kind": "neu",
+          "words": [
+            "达到|da2 dao4",
+            "棒|bang4",
+            "祝贺|zhu4 he4",
+            "祝|zhu4",
+            "感动|gan3 dong4",
+            "获得|huo4 de2",
+            "取得|qu3 de2",
+            "获取|huo4 qu3",
+            "赢得|ying2 de2",
+            "庆祝|qing4 zhu4",
+            "高考|gao1 kao3"
+          ],
+          "grammar": [
+            "h4-g275",
+            "h4-g276"
+          ],
+          "sentences": [
+            "h4-l51-s01",
+            "h4-l51-s02",
+            "h4-l51-s03",
+            "h4-l51-s04",
+            "h4-l51-s08",
+            "h4-l51-s09",
+            "h4-l51-s10",
+            "h4-l51-s11",
+            "h4-l51-s15",
+            "h4-l51-s16",
+            "h4-l51-s17",
+            "h4-l51-s18",
+            "h4-l51-s22",
+            "h4-l51-s23",
+            "h4-l51-s24",
+            "h4-l51-s25",
+            "h4-l51-s28",
+            "h4-l51-s29",
+            "h4-l51-s30",
+            "h4-l51-s31",
+            "h4-l51-s35",
+            "h4-l51-s36",
+            "h4-l51-s37"
+          ],
+          "practice": [
+            "h4-l51-s05",
+            "h4-l51-s06",
+            "h4-l51-s07",
+            "h4-l51-s12",
+            "h4-l51-s13",
+            "h4-l51-s14",
+            "h4-l51-s43",
+            "h4-l51-s19",
+            "h4-l51-s20",
+            "h4-l51-s21",
+            "h4-l51-s45",
+            "h4-l51-s26",
+            "h4-l51-s27",
+            "h4-l51-s41",
+            "h4-l51-s42",
+            "h4-l51-s44",
+            "h4-l51-s32",
+            "h4-l51-s33",
+            "h4-l51-s34",
+            "h4-l51-s46",
+            "h4-l51-s47",
+            "h4-l51-s38",
+            "h4-l51-s39",
+            "h4-l51-s40",
+            "h4-l51-s48"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l51-v01",
+            "h4-l51-v02",
+            "h4-l51-v03",
+            "h4-l51-v04"
+          ],
+          "write": [
+            "敢|gan3",
+            "讨厌|tao3 yan4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l51-s16",
+              "gap": 8,
+              "wrong": [
+                "祝贺|zhu4 he4",
+                "感动|gan3 dong4"
+              ]
+            },
+            {
+              "s": "h4-l51-s28",
+              "gap": 5,
+              "wrong": [
+                "获取|huo4 qu3",
+                "达到|da2 dao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "达到|da2 dao4",
+                "棒|bang4"
+              ],
+              "sentences": [
+                "h4-l51-s01",
+                "h4-l51-s02",
+                "h4-l51-s03",
+                "h4-l51-s04"
+              ],
+              "practice": [
+                "h4-l51-s05",
+                "h4-l51-s06",
+                "h4-l51-s07"
+              ],
+              "variants": [
+                "h4-l51-v01"
+              ]
+            },
+            {
+              "words": [
+                "祝贺|zhu4 he4",
+                "祝|zhu4",
+                "感动|gan3 dong4"
+              ],
+              "sentences": [
+                "h4-l51-s08",
+                "h4-l51-s09",
+                "h4-l51-s10",
+                "h4-l51-s11"
+              ],
+              "practice": [
+                "h4-l51-s12",
+                "h4-l51-s13",
+                "h4-l51-s14",
+                "h4-l51-s43"
+              ],
+              "variants": [
+                "h4-l51-v02"
+              ]
+            },
+            {
+              "words": [
+                "获得|huo4 de2",
+                "取得|qu3 de2",
+                "获取|huo4 qu3"
+              ],
+              "sentences": [
+                "h4-l51-s15",
+                "h4-l51-s16",
+                "h4-l51-s17",
+                "h4-l51-s18"
+              ],
+              "practice": [
+                "h4-l51-s19",
+                "h4-l51-s20",
+                "h4-l51-s21",
+                "h4-l51-s45"
+              ],
+              "variants": [
+                "h4-l51-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g275"
+              ],
+              "sentences": [
+                "h4-l51-s22",
+                "h4-l51-s23",
+                "h4-l51-s24",
+                "h4-l51-s25"
+              ],
+              "practice": [
+                "h4-l51-s26",
+                "h4-l51-s27",
+                "h4-l51-s41",
+                "h4-l51-s42",
+                "h4-l51-s44"
+              ]
+            },
+            {
+              "words": [
+                "赢得|ying2 de2",
+                "庆祝|qing4 zhu4",
+                "高考|gao1 kao3"
+              ],
+              "grammar": [
+                "h4-g276"
+              ],
+              "sentences": [
+                "h4-l51-s28",
+                "h4-l51-s29",
+                "h4-l51-s30",
+                "h4-l51-s31"
+              ],
+              "practice": [
+                "h4-l51-s32",
+                "h4-l51-s33",
+                "h4-l51-s34",
+                "h4-l51-s46",
+                "h4-l51-s47"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l51-s35",
+                "h4-l51-s36",
+                "h4-l51-s37"
+              ],
+              "practice": [
+                "h4-l51-s38",
+                "h4-l51-s39",
+                "h4-l51-s40",
+                "h4-l51-s48"
+              ],
+              "variants": [
+                "h4-l51-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv11",
+          "title": "Letztes Mal auch",
+          "goal": "Du spielst Lena und bedankst dich bei Herrn Wang für seine Hilfe.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t11",
+          "title": "Test: Prüfung und Stipendium",
+          "goal": "Du zeigst, dass du über Prüfung, Ergebnis und Erfolg sprechen und Sätze mit 说不定, 到底, 并不, 有的是 und 没有什么好…的 bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l48-s01",
+            "h4-l48-s08",
+            "h4-l48-s16",
+            "h4-l48-s17",
+            "h4-l48-s21",
+            "h4-l48-s30",
+            "h4-l48-s37",
+            "h4-l49-s03",
+            "h4-l49-s09",
+            "h4-l49-s15",
+            "h4-l49-s16",
+            "h4-l49-s22",
+            "h4-l49-s24",
+            "h4-l49-s29",
+            "h4-l50-s01",
+            "h4-l50-s04",
+            "h4-l50-s10",
+            "h4-l50-s15",
+            "h4-l50-s16",
+            "h4-l50-s23",
+            "h4-l50-s30",
+            "h4-l50-s36",
+            "h4-l51-s02",
+            "h4-l51-s08",
+            "h4-l51-s11",
+            "h4-l51-s16",
+            "h4-l51-s17",
+            "h4-l51-s23",
+            "h4-l51-s28",
+            "h4-l51-s37"
+          ],
+          "write": [
+            "经济|jing1 ji4",
+            "降低|jiang4 di1",
+            "谈|tan2",
+            "餐厅|can1 ting1",
+            "支持|zhi1 chi2",
+            "敢|gan3",
+            "讨厌|tao3 yan4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l48-s01",
+                "h4-l48-s08",
+                "h4-l48-s16",
+                "h4-l48-s17",
+                "h4-l48-s21",
+                "h4-l48-s30",
+                "h4-l48-s37",
+                "h4-l49-s03"
+              ]
+            },
+            {
+              "review": [
+                "h4-l49-s09",
+                "h4-l49-s15",
+                "h4-l49-s16",
+                "h4-l49-s22",
+                "h4-l49-s24",
+                "h4-l49-s29",
+                "h4-l50-s01",
+                "h4-l50-s04"
+              ]
+            },
+            {
+              "review": [
+                "h4-l50-s10",
+                "h4-l50-s15",
+                "h4-l50-s16",
+                "h4-l50-s23",
+                "h4-l50-s30",
+                "h4-l50-s36",
+                "h4-l51-s02",
+                "h4-l51-s08"
+              ]
+            },
+            {
+              "review": [
+                "h4-l51-s11",
+                "h4-l51-s16",
+                "h4-l51-s17",
+                "h4-l51-s23",
+                "h4-l51-s28",
+                "h4-l51-s37"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-pc11-zeichen",
+          "after": "h4-pc11"
+        },
+        {
+          "id": "h4-u11-zeichen",
+          "after": "h4-cv11"
+        }
+      ]
     }
   ]
 }
