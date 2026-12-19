@@ -283,7 +283,7 @@ describe('Abschlusstest HSK 2: Prüfregeln', () => {
     expect(changed2((d) => Object.assign(d, { hearReply: [] }))).toContain('Form „hearReply“ gehört nicht zum Abschlusstest von HSK 2')
     expect(changed2((d) => d.hearTalk.pop()).some((p) => p.startsWith('hearTalk: mindestens 2 Sätze'))).toBe(true)
     expect(checkExamFile({ ...valid(), writeChar: [] }, 1, ctx).problems).toContain('Form „writeChar“ gehört nicht zum Abschlusstest von HSK 1')
-    expect(checkExamFile(valid2(), 4, ctx).problems[0]).toContain('HSK 4 hat noch keinen Aufbau')
+    expect(checkExamFile(valid2(), 5, ctx).problems[0]).toContain('HSK 5 hat noch keinen Aufbau')
   })
 
   it('Gespräch und Frage: zwei Stimmen, Frage mit „问：“, drei Antworten', () => {
@@ -353,5 +353,117 @@ describe('Abschlusstest HSK 3: Satz schreiben', () => {
     expect(alt([['在|zai4', '没|mei2']])[0]).toContain('„没|mei2“ ist bis zum Abschlusstest nicht gelernt')
     expect(alt([['在|zai4', '王|wang2']])[0]).toContain('lässt sich mit der Pinyin-Tastatur nicht tippen')
     expect(alt('我在呢')[0]).toContain('eine Liste von Wortschlüsseln')
+  })
+})
+
+describe('Abschlusstest HSK 4: neue Formen', () => {
+  const four = (id: string) => ['a', 'b', 'c', 'd'].map((c) => line(`${id}${c}`))
+  /** nur die Befunde einer Form (die übrigen Teile fehlen hier absichtlich) */
+  const only = (form: string, d: unknown, extra: Partial<ExamRulesContext> = {}) =>
+    checkExamFile(d, 4, { ...ctx, ...extra }).problems.filter((p) => p.startsWith(form))
+
+  describe('Hören 2: zehn kurze Texte, dann vier längere mit je zwei Fragen', () => {
+    const q = (id: string, say: boolean, voice = 'f') => ({
+      ...(say ? { say: heard(`${id}s`, voice) } : {}),
+      ask: heard(`${id}q`, voice === 'f' ? 'm' : 'f', '问：好吗？'),
+      options: four(id),
+      answer: 3,
+    })
+    const sets = (edit: (b2: { items: Record<string, unknown>[] }) => void = () => {}) => {
+      const b1 = { id: 'h4-pt-hq1', example: q('h4-pt-hq1-0', true), items: Array.from({ length: 10 }, (_, i) => q(`h4-pt-hq1-${i + 1}`, true)), reviewed: R }
+      const b2 = {
+        id: 'h4-pt-hq2',
+        block: 2,
+        example: q('h4-pt-hq2-0', true),
+        items: Array.from({ length: 8 }, (_, i) => q(`h4-pt-hq2-${i + 1}`, i % 2 === 0)) as Record<string, unknown>[],
+        reviewed: R,
+      }
+      edit(b2)
+      return { level: 4, hearQuestion: [b1, b2] }
+    }
+
+    it('gültig: zweite Frage ohne eigenen Text, vier Antworten', () => {
+      expect(only('hearQuestion', sets())).toEqual([])
+    })
+
+    it('je Text genau zwei Fragen, nur im zweiten Block ohne Text', () => {
+      expect(only('hearQuestion', sets((b) => delete b.items[2].say))).toContain(
+        'hearQuestion h4-pt-hq2 items[2]: say fehlt (zu jedem Text genau zwei Fragen, die erste mit dem Text)',
+      )
+      expect(only('hearQuestion', sets((b) => (b.items[1].say = heard('h4-pt-hq2-2s'))))).toContain(
+        'hearQuestion h4-pt-hq2 items[1]: zweite Frage zum Text davor, ohne eigenen say',
+      )
+      const d = sets()
+      delete (d.hearQuestion[0].items[3] as Record<string, unknown>).say
+      expect(only('hearQuestion', d).some((p) => p.includes('h4-pt-hq1 items[3] say: keine Zeile'))).toBe(true)
+    })
+
+    it('vier Antworten statt drei', () => {
+      expect(only('hearQuestion', sets((b) => (b.items[0].options = three('x'))))).toContain('hearQuestion h4-pt-hq2 items[0]: genau 4 Antworten (options), nicht 3')
+    })
+  })
+
+  describe('Lesen 3: Satzteile in den Text', () => {
+    const fill = (edit: (s: Record<string, any>) => void = () => {}) => {
+      const s: Record<string, any> = {
+        id: 'h4-pt-lf1',
+        text: [line('h4-pt-lf1-t1'), line('h4-pt-lf1-t2'), line('h4-pt-lf1-t3')],
+        options: [line('h4-pt-lf1-oa'), line('h4-pt-lf1-ob'), line('h4-pt-lf1-oc')],
+        items: [
+          { at: 1, answer: 2 },
+          { at: 2, answer: 0 },
+          { at: 3, answer: 1 },
+        ],
+        reviewed: R,
+      }
+      edit(s)
+      return { level: 4, readFill: [s] }
+    }
+    const problems = (d: unknown) => only('readFill', d).filter((p) => !p.includes('Block 2'))
+
+    it('gültig: drei Lücken, drei Satzteile, kein Beispiel', () => {
+      expect(problems(fill())).toEqual([])
+    })
+
+    it('jeder Satzteil passt in genau eine Lücke, gemischt', () => {
+      expect(problems(fill((s) => (s.items[1].answer = 2)))).toContain('readFill h4-pt-lf1: Jede der 3 Wahlen (A–C) passt zu genau einer Aufgabe')
+      expect(problems(fill((s) => s.items.forEach((it: { answer: number }, j: number) => (it.answer = j))))).toContain(
+        'readFill h4-pt-lf1: Die Lösungen stehen der Reihe nach (A, B, C …); die Satzteile mischen',
+      )
+      expect(problems(fill((s) => s.options.pop()))).toContain('readFill h4-pt-lf1: genau 3 Satzteile (options), so viele wie Lücken, nicht 2')
+    })
+
+    it('Lücken an aufsteigenden Stellen im Text, nie zwei direkt hintereinander', () => {
+      expect(problems(fill((s) => (s.items[2].at = 2)))).toContain('readFill h4-pt-lf1 items[2]: Die Lücken stehen in Reihenfolge, mit Text dazwischen (at steigt)')
+      expect(problems(fill((s) => (s.items[2].at = 4)))[0]).toContain('at muss eine Stelle im Text sein (0 bis 3')
+      expect(problems(fill((s) => (s.example = s.items[0])))).toContain('readFill h4-pt-lf1: unbekanntes Feld „example“')
+    })
+  })
+
+  describe('Schreiben 2: kurzen Text tippen', () => {
+    // 好我在呢 hat 4 Zeichen; zwanzig Sätze à vier wären zu viele, darum längere Zeilen
+    const long = (id: string) => ({ line: line(id, '我在呢好我在呢好我在呢好我在呢好我在呢好', ['我|wo3', '在|zai4', '呢|ne5', '好|hao3']) })
+    const text = (edit: (it: Record<string, any>) => void = () => {}) => {
+      const it: Record<string, any> = { topic: 'Mein Wochenende', lines: [1, 2, 3, 4].map((k) => long(`h4-pt-wt1-${k}`)) }
+      edit(it)
+      return { level: 4, writeText: [{ id: 'h4-pt-wt1', items: [it], reviewed: R }] }
+    }
+    const problems = (d: unknown) => only('writeText', d, { typeable: (k) => k !== '王|wang2' })
+
+    it('gültig: Thema, vier Sätze, zusammen 80 Zeichen', () => {
+      expect(problems(text())).toEqual([])
+    })
+
+    it('vier oder fünf Sätze, mindestens 80 Zeichen, jeder tippbar', () => {
+      expect(problems(text((it) => it.lines.pop()))).toEqual([
+        'writeText h4-pt-wt1 items[0]: 4 bis 5 Sätze (lines), nicht 3',
+        'writeText h4-pt-wt1 items[0]: zusammen 60 Zeichen, mindestens 80 wie der Aufsatz der Prüfung',
+      ])
+      expect(problems(text((it) => (it.lines[0] = { line: line('h4-pt-wt1-1', '我在呢好', ['我|wo3', '王|wang2', '好|hao3']) }))).join('\n')).toContain(
+        '„王|wang2“ lässt sich mit der Pinyin-Tastatur nicht tippen',
+      )
+      expect(problems(text((it) => delete it.topic))).toContain('writeText h4-pt-wt1 items[0]: topic fehlt (das Thema, deutsch)')
+      expect(problems(text((it) => (it.lines[1].alt = [['我|wo3', '在|zai4', '呢|ne5', '好|hao3']])))[0]).toContain('wiederholt den Satz')
+    })
   })
 })

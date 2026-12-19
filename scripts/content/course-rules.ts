@@ -756,7 +756,8 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
   looks.forEach((look, i) => {
     if (look === undefined) return
     const w = `Zeile ${String([...lines.keys()][i])}`
-    if (o.form !== 'aushang') p.push(`${w}: look (Überschrift, Unterschrift) gibt es nur im Aushang (form: aushang)`)
+    if (o.form !== 'aushang' && o.form !== 'artikel')
+      p.push(`${w}: look (Überschrift, Unterschrift) gibt es nur im Aushang und im Zeitungsartikel (form: aushang, artikel)`)
     else if (!(TEXT_LOOKS as readonly unknown[]).includes(look)) p.push(`${w}: look muss ${TEXT_LOOKS.join(' oder ')} sein`)
     else if (look === 'title' && looks.slice(0, i).some((x) => x !== 'title')) p.push(`${w}: Überschrift (look: title) nur am Anfang`)
     else if (look === 'sign' && looks.slice(i).some((x) => x !== 'sign')) p.push(`${w}: Unterschrift (look: sign) nur am Ende`)
