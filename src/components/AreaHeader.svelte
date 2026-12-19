@@ -120,7 +120,7 @@
     background: transparent;
   }
   .tabs > :global(.seg-glide) {
-    box-shadow: none;
+    box-shadow: var(--mark-edge, none);
   }
   .tab:focus-visible {
     outline: 2px solid var(--accent);

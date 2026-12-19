@@ -16,6 +16,9 @@
   --accent: #b8432c;
   --accent-ink: #ffffff;
   --accent-soft: #f8e9e2;
+  /* gleitende Markierung (lib/glide.ts): so viel Akzentfarbe in ihrer Fläche und in ihrem feinen Rand */
+  --mark-tint: 15%;
+  --mark-ring: 16%;
   /* Stempel am Ende einer Lektion: immer Siegelrot wie das App-Symbol, in beiden Farbschemata */
   --seal: #b8432c;
   --seal-ink: #fff8ef;
@@ -202,6 +205,8 @@
     --accent: #e8705a;
     --accent-ink: #1b120e;
     --accent-soft: #341e18;
+    --mark-tint: 20%;
+    --mark-ring: 28%;
     --tabbar-bg: rgb(30 27 23 / 0.86);
     --tabbar-line: rgb(255 244 225 / 0.09);
     --shadow-card: 0 1px 3px rgb(0 0 0 / 0.4);
@@ -272,6 +277,8 @@
   --accent: #e8705a;
   --accent-ink: #1b120e;
   --accent-soft: #341e18;
+  --mark-tint: 20%;
+  --mark-ring: 28%;
   --tabbar-bg: rgb(30 27 23 / 0.86);
   --tabbar-line: rgb(255 244 225 / 0.09);
   --shadow-card: 0 1px 3px rgb(0 0 0 / 0.4);
@@ -893,7 +900,6 @@ h2 {
     box-shadow 0.25s ease-out,
     background-color 0.25s ease-out;
 }
-/* angehoben: dieselbe Farbe, nur ein weicher Schatten darunter, als läge er etwas höher */
 /* Stoßwelle im Tropfen (lib/shock.ts): Umriss in seiner Farbe, über seiner Fläche, darf oben und unten hinausragen */
 svg.shock {
   position: absolute;
@@ -902,10 +908,29 @@ svg.shock {
   overflow: visible;
   pointer-events: none;
 }
+/* angehoben: dieselbe Farbe, nur ein weicher Schatten darunter, als läge er etwas höher */
 .glides > .seg-glide.lifted {
   box-shadow:
     var(--shadow-card),
     0 6px 16px rgb(0 0 0 / 0.14);
+}
+/* kräftiger als --accent-soft und mit feinem Rand, damit die Markierung auch im Dunkeln klar hervortritt; gemischt aus
+   der Akzentfarbe, die gerade gilt (auch die Farbe einer Einheit) */
+@supports (color: color-mix(in srgb, red, blue)) {
+  .glides > .seg-glide,
+  .segmented button[aria-pressed='true'] {
+    --mark-edge: 0 0 0 1px color-mix(in srgb, var(--accent) var(--mark-ring), transparent);
+    background: color-mix(in srgb, var(--accent) var(--mark-tint), var(--surface));
+    box-shadow:
+      var(--mark-edge),
+      var(--shadow-card);
+  }
+  .glides > .seg-glide.lifted {
+    box-shadow:
+      var(--mark-edge),
+      var(--shadow-card),
+      0 6px 16px rgb(0 0 0 / 0.14);
+  }
 }
 /* unter dem Tropfen erscheinen die Knöpfe vergrößert (Lupe, lib/glide.ts setzt transform je Bild): dabei kein Übergang
    auf transform, sonst hinkt die Lupe hinterher */
