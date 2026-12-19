@@ -6783,6 +6783,1042 @@
           "after": "h4-l29"
         }
       ]
+    },
+    {
+      "id": "h4-u07",
+      "title": "Ärger mit der Wohnung",
+      "icon": "key",
+      "goal": "Du lernst, über Miete, Reparaturen und Hausarbeit zu sprechen, Nachteile hinzunehmen und zu sagen, was verloren oder vergessen ist.",
+      "lessons": [
+        {
+          "id": "h4-l30",
+          "title": "Die Miete steigt",
+          "goal": "Du kannst über Miete und Kosten sprechen, nachrechnen und mit 贵就贵一点儿吧 einen Nachteil hinnehmen.",
+          "scene": "Der Vermieter will mehr Miete. Lena und Xinyi rechnen nach.",
+          "kind": "neu",
+          "words": [
+            "房东|fang2 dong1",
+            "房租|fang2 zu1",
+            "租|zu1",
+            "出租|chu1 zu1",
+            "增加|zeng1 jia1",
+            "倍|bei4",
+            "算|suan4",
+            "不够|bu2 gou4",
+            "付|fu4",
+            "支付|zhi1 fu4",
+            "费|fei4",
+            "律师|lv4 shi1"
+          ],
+          "grammar": [
+            "h4-g150",
+            "h4-g151",
+            "h4-g152"
+          ],
+          "sentences": [
+            "h4-l30-s01",
+            "h4-l30-s02",
+            "h4-l30-s03",
+            "h4-l30-s04",
+            "h4-l30-s09",
+            "h4-l30-s10",
+            "h4-l30-s11",
+            "h4-l30-s12",
+            "h4-l30-s17",
+            "h4-l30-s18",
+            "h4-l30-s19",
+            "h4-l30-s20",
+            "h4-l30-s24",
+            "h4-l30-s25",
+            "h4-l30-s26",
+            "h4-l30-s27",
+            "h4-l30-s32",
+            "h4-l30-s33",
+            "h4-l30-s34",
+            "h4-l30-s35",
+            "h4-l30-s39",
+            "h4-l30-s40",
+            "h4-l30-s41"
+          ],
+          "practice": [
+            "h4-l30-s05",
+            "h4-l30-s06",
+            "h4-l30-s07",
+            "h4-l30-s08",
+            "h4-l30-s13",
+            "h4-l30-s14",
+            "h4-l30-s15",
+            "h4-l30-s16",
+            "h4-l30-s21",
+            "h4-l30-s22",
+            "h4-l30-s23",
+            "h4-l30-s28",
+            "h4-l30-s29",
+            "h4-l30-s30",
+            "h4-l30-s31",
+            "h4-l30-s36",
+            "h4-l30-s37",
+            "h4-l30-s38",
+            "h4-l30-s42",
+            "h4-l30-s43",
+            "h4-l30-s44",
+            "h4-l30-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l30-v01",
+            "h4-l30-v02",
+            "h4-l30-v03"
+          ],
+          "write": [
+            "刀|dao1",
+            "克|ke4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l30-s25",
+              "gap": 4,
+              "wrong": [
+                "出租|chu1 zu1",
+                "增加|zeng1 jia1"
+              ]
+            },
+            {
+              "s": "h4-l30-s34",
+              "gap": 6,
+              "wrong": [
+                "房东|fang2 dong1",
+                "房租|fang2 zu1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "房东|fang2 dong1",
+                "房租|fang2 zu1",
+                "租|zu1",
+                "出租|chu1 zu1"
+              ],
+              "sentences": [
+                "h4-l30-s01",
+                "h4-l30-s02",
+                "h4-l30-s03",
+                "h4-l30-s04"
+              ],
+              "practice": [
+                "h4-l30-s05",
+                "h4-l30-s06",
+                "h4-l30-s07",
+                "h4-l30-s08"
+              ]
+            },
+            {
+              "words": [
+                "增加|zeng1 jia1",
+                "倍|bei4",
+                "算|suan4"
+              ],
+              "sentences": [
+                "h4-l30-s09",
+                "h4-l30-s10",
+                "h4-l30-s11",
+                "h4-l30-s12"
+              ],
+              "practice": [
+                "h4-l30-s13",
+                "h4-l30-s14",
+                "h4-l30-s15",
+                "h4-l30-s16"
+              ]
+            },
+            {
+              "words": [
+                "不够|bu2 gou4"
+              ],
+              "grammar": [
+                "h4-g150"
+              ],
+              "sentences": [
+                "h4-l30-s17",
+                "h4-l30-s18",
+                "h4-l30-s19",
+                "h4-l30-s20"
+              ],
+              "practice": [
+                "h4-l30-s21",
+                "h4-l30-s22",
+                "h4-l30-s23"
+              ]
+            },
+            {
+              "words": [
+                "付|fu4",
+                "支付|zhi1 fu4",
+                "费|fei4"
+              ],
+              "grammar": [
+                "h4-g151"
+              ],
+              "sentences": [
+                "h4-l30-s24",
+                "h4-l30-s25",
+                "h4-l30-s26",
+                "h4-l30-s27"
+              ],
+              "practice": [
+                "h4-l30-s28",
+                "h4-l30-s29",
+                "h4-l30-s30",
+                "h4-l30-s31"
+              ]
+            },
+            {
+              "words": [
+                "律师|lv4 shi1"
+              ],
+              "grammar": [
+                "h4-g152"
+              ],
+              "sentences": [
+                "h4-l30-s32",
+                "h4-l30-s33",
+                "h4-l30-s34",
+                "h4-l30-s35"
+              ],
+              "practice": [
+                "h4-l30-s36",
+                "h4-l30-s37",
+                "h4-l30-s38"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l30-s39",
+                "h4-l30-s40",
+                "h4-l30-s41"
+              ],
+              "practice": [
+                "h4-l30-s42",
+                "h4-l30-s43",
+                "h4-l30-s44",
+                "h4-l30-s45"
+              ],
+              "variants": [
+                "h4-l30-v01",
+                "h4-l30-v02",
+                "h4-l30-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc07",
+          "title": "Hundert Baozi",
+          "goal": "Du hörst, wie Xinyi und Haoran über die Miete sprechen, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l31",
+          "title": "Der Kühlschrank ist kaputt",
+          "goal": "Du kannst über Reparaturen sprechen, sagen, wovon etwas ganz voll ist, und mit 就是了 beruhigen.",
+          "scene": "Erst geht der Kühlschrank kaputt, dann läuft in der Küche Wasser auf den Boden.",
+          "kind": "neu",
+          "words": [
+            "修理|xiu1 li3",
+            "修|xiu1",
+            "师傅|shi1 fu5",
+            "上门|shang4 men2",
+            "破|po4",
+            "厨房|chu2 fang2",
+            "流|liu2",
+            "油|you2",
+            "弄|nong4",
+            "底下|di3 xia5",
+            "正常|zheng4 chang2",
+            "原因|yuan2 yin1"
+          ],
+          "grammar": [
+            "h4-g153",
+            "h4-g154"
+          ],
+          "sentences": [
+            "h4-l31-s01",
+            "h4-l31-s02",
+            "h4-l31-s03",
+            "h4-l31-s04",
+            "h4-l31-s09",
+            "h4-l31-s10",
+            "h4-l31-s11",
+            "h4-l31-s12",
+            "h4-l31-s17",
+            "h4-l31-s18",
+            "h4-l31-s19",
+            "h4-l31-s20",
+            "h4-l31-s24",
+            "h4-l31-s25",
+            "h4-l31-s26",
+            "h4-l31-s27",
+            "h4-l31-s31",
+            "h4-l31-s32",
+            "h4-l31-s33",
+            "h4-l31-s34",
+            "h4-l31-s35",
+            "h4-l31-s39",
+            "h4-l31-s40",
+            "h4-l31-s41"
+          ],
+          "practice": [
+            "h4-l31-s05",
+            "h4-l31-s06",
+            "h4-l31-s07",
+            "h4-l31-s08",
+            "h4-l31-s13",
+            "h4-l31-s14",
+            "h4-l31-s15",
+            "h4-l31-s16",
+            "h4-l31-s21",
+            "h4-l31-s22",
+            "h4-l31-s23",
+            "h4-l31-s28",
+            "h4-l31-s29",
+            "h4-l31-s30",
+            "h4-l31-s36",
+            "h4-l31-s37",
+            "h4-l31-s38",
+            "h4-l31-s42",
+            "h4-l31-s43",
+            "h4-l31-s44",
+            "h4-l31-s45",
+            "h4-l31-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l31-v01",
+            "h4-l31-v02",
+            "h4-l31-v04",
+            "h4-l31-v03"
+          ],
+          "write": [
+            "参观|can1 guan1",
+            "美丽|mei3 li4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l31-s02",
+              "gap": 6,
+              "wrong": [
+                "律师|lv4 shi1",
+                "房东|fang2 dong1"
+              ]
+            },
+            {
+              "s": "h4-l31-s31",
+              "gap": 7,
+              "wrong": [
+                "厨房|chu2 fang2",
+                "油|you2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "修理|xiu1 li3",
+                "修|xiu1",
+                "师傅|shi1 fu5",
+                "上门|shang4 men2"
+              ],
+              "sentences": [
+                "h4-l31-s01",
+                "h4-l31-s02",
+                "h4-l31-s03",
+                "h4-l31-s04"
+              ],
+              "practice": [
+                "h4-l31-s05",
+                "h4-l31-s06",
+                "h4-l31-s07",
+                "h4-l31-s08"
+              ]
+            },
+            {
+              "words": [
+                "破|po4",
+                "厨房|chu2 fang2",
+                "流|liu2"
+              ],
+              "sentences": [
+                "h4-l31-s09",
+                "h4-l31-s10",
+                "h4-l31-s11",
+                "h4-l31-s12"
+              ],
+              "practice": [
+                "h4-l31-s13",
+                "h4-l31-s14",
+                "h4-l31-s15",
+                "h4-l31-s16"
+              ]
+            },
+            {
+              "words": [
+                "油|you2",
+                "弄|nong4"
+              ],
+              "grammar": [
+                "h4-g153"
+              ],
+              "sentences": [
+                "h4-l31-s17",
+                "h4-l31-s18",
+                "h4-l31-s19",
+                "h4-l31-s20"
+              ],
+              "practice": [
+                "h4-l31-s21",
+                "h4-l31-s22",
+                "h4-l31-s23"
+              ]
+            },
+            {
+              "words": [
+                "底下|di3 xia5",
+                "正常|zheng4 chang2"
+              ],
+              "sentences": [
+                "h4-l31-s24",
+                "h4-l31-s25",
+                "h4-l31-s26",
+                "h4-l31-s27"
+              ],
+              "practice": [
+                "h4-l31-s28",
+                "h4-l31-s29",
+                "h4-l31-s30"
+              ]
+            },
+            {
+              "words": [
+                "原因|yuan2 yin1"
+              ],
+              "grammar": [
+                "h4-g154"
+              ],
+              "sentences": [
+                "h4-l31-s31",
+                "h4-l31-s32",
+                "h4-l31-s33",
+                "h4-l31-s34",
+                "h4-l31-s35"
+              ],
+              "practice": [
+                "h4-l31-s36",
+                "h4-l31-s37",
+                "h4-l31-s38"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l31-s39",
+                "h4-l31-s40",
+                "h4-l31-s41"
+              ],
+              "practice": [
+                "h4-l31-s42",
+                "h4-l31-s43",
+                "h4-l31-s44",
+                "h4-l31-s45",
+                "h4-l31-s46"
+              ],
+              "variants": [
+                "h4-l31-v01",
+                "h4-l31-v02",
+                "h4-l31-v04",
+                "h4-l31-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l32",
+          "title": "Ausgesperrt",
+          "goal": "Du kannst sagen, was du verloren oder vergessen hast, über die Nacht sprechen und mit 够 … 的 staunen.",
+          "scene": "Lena kommt nachts nach Hause und findet ihren Schlüssel nicht.",
+          "kind": "neu",
+          "words": [
+            "钥匙|yao4 shi5",
+            "敲|qiao1",
+            "夜|ye4",
+            "夜晚|ye4 wan3",
+            "醒|xing3",
+            "着|zhao2",
+            "亮|liang4",
+            "窗户|chuang1 hu5",
+            "院子|yuan4 zi5",
+            "够|gou4",
+            "喊|han3",
+            "响|xiang3"
+          ],
+          "grammar": [
+            "h4-g155",
+            "h4-g156",
+            "h4-g157"
+          ],
+          "sentences": [
+            "h4-l32-s01",
+            "h4-l32-s02",
+            "h4-l32-s03",
+            "h4-l32-s04",
+            "h4-l32-s08",
+            "h4-l32-s09",
+            "h4-l32-s10",
+            "h4-l32-s11",
+            "h4-l32-s16",
+            "h4-l32-s17",
+            "h4-l32-s18",
+            "h4-l32-s19",
+            "h4-l32-s23",
+            "h4-l32-s24",
+            "h4-l32-s25",
+            "h4-l32-s26",
+            "h4-l32-s31",
+            "h4-l32-s32",
+            "h4-l32-s33",
+            "h4-l32-s34",
+            "h4-l32-s38",
+            "h4-l32-s39",
+            "h4-l32-s40",
+            "h4-l32-s41"
+          ],
+          "practice": [
+            "h4-l32-s05",
+            "h4-l32-s06",
+            "h4-l32-s07",
+            "h4-l32-s12",
+            "h4-l32-s13",
+            "h4-l32-s14",
+            "h4-l32-s15",
+            "h4-l32-s20",
+            "h4-l32-s21",
+            "h4-l32-s22",
+            "h4-l32-s27",
+            "h4-l32-s28",
+            "h4-l32-s29",
+            "h4-l32-s30",
+            "h4-l32-s35",
+            "h4-l32-s36",
+            "h4-l32-s37",
+            "h4-l32-s42",
+            "h4-l32-s43",
+            "h4-l32-s44",
+            "h4-l32-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l32-v01",
+            "h4-l32-v02",
+            "h4-l32-v03"
+          ],
+          "write": [
+            "相反|xiang1 fan3",
+            "熟悉|shu2 xi5"
+          ],
+          "drills": [
+            {
+              "s": "h4-l32-s09",
+              "gap": 1,
+              "wrong": [
+                "修|xiu1",
+                "付|fu4"
+              ]
+            },
+            {
+              "s": "h4-l32-s23",
+              "gap": 3,
+              "wrong": [
+                "厨房|chu2 fang2",
+                "窗户|chuang1 hu5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "钥匙|yao4 shi5"
+              ],
+              "grammar": [
+                "h4-g155"
+              ],
+              "sentences": [
+                "h4-l32-s01",
+                "h4-l32-s02",
+                "h4-l32-s03",
+                "h4-l32-s04"
+              ],
+              "practice": [
+                "h4-l32-s05",
+                "h4-l32-s06",
+                "h4-l32-s07"
+              ]
+            },
+            {
+              "words": [
+                "敲|qiao1",
+                "夜|ye4",
+                "夜晚|ye4 wan3",
+                "醒|xing3"
+              ],
+              "sentences": [
+                "h4-l32-s08",
+                "h4-l32-s09",
+                "h4-l32-s10",
+                "h4-l32-s11"
+              ],
+              "practice": [
+                "h4-l32-s12",
+                "h4-l32-s13",
+                "h4-l32-s14",
+                "h4-l32-s15"
+              ]
+            },
+            {
+              "words": [
+                "着|zhao2"
+              ],
+              "grammar": [
+                "h4-g156"
+              ],
+              "sentences": [
+                "h4-l32-s16",
+                "h4-l32-s17",
+                "h4-l32-s18",
+                "h4-l32-s19"
+              ],
+              "practice": [
+                "h4-l32-s20",
+                "h4-l32-s21",
+                "h4-l32-s22"
+              ]
+            },
+            {
+              "words": [
+                "亮|liang4",
+                "窗户|chuang1 hu5",
+                "院子|yuan4 zi5"
+              ],
+              "sentences": [
+                "h4-l32-s23",
+                "h4-l32-s24",
+                "h4-l32-s25",
+                "h4-l32-s26"
+              ],
+              "practice": [
+                "h4-l32-s27",
+                "h4-l32-s28",
+                "h4-l32-s29",
+                "h4-l32-s30"
+              ]
+            },
+            {
+              "words": [
+                "够|gou4"
+              ],
+              "grammar": [
+                "h4-g157"
+              ],
+              "sentences": [
+                "h4-l32-s31",
+                "h4-l32-s32",
+                "h4-l32-s33",
+                "h4-l32-s34"
+              ],
+              "practice": [
+                "h4-l32-s35",
+                "h4-l32-s36",
+                "h4-l32-s37"
+              ]
+            },
+            {
+              "words": [
+                "喊|han3",
+                "响|xiang3"
+              ],
+              "sentences": [
+                "h4-l32-s38",
+                "h4-l32-s39",
+                "h4-l32-s40",
+                "h4-l32-s41"
+              ],
+              "practice": [
+                "h4-l32-s42",
+                "h4-l32-s43",
+                "h4-l32-s44",
+                "h4-l32-s45"
+              ],
+              "variants": [
+                "h4-l32-v01",
+                "h4-l32-v02",
+                "h4-l32-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st07",
+          "title": "Licht im fünften Stock",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr07",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Die Miete steigt“, „Der Kühlschrank ist kaputt“ und „Ausgesperrt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l33",
+          "title": "Großputz",
+          "goal": "Du kannst über Putzen und Aufräumen sprechen, um eine kleine Hilfe bitten und sagen, dass etwas nur halb gelungen ist.",
+          "scene": "Am Wochenende putzen Lena und Xinyi die ganze Wohnung.",
+          "kind": "neu",
+          "words": [
+            "擦|ca1",
+            "镜子|jing4 zi5",
+            "整理|zheng3 li3",
+            "乱|luan4",
+            "家具|jia1 ju4",
+            "挂|gua4",
+            "卫生|wei4 sheng1",
+            "干|gan1",
+            "整个|zheng3 ge4",
+            "整|zheng3",
+            "懒|lan3",
+            "客厅|ke4 ting1"
+          ],
+          "grammar": [
+            "h4-g158",
+            "h4-g159"
+          ],
+          "sentences": [
+            "h4-l33-s01",
+            "h4-l33-s02",
+            "h4-l33-s03",
+            "h4-l33-s04",
+            "h4-l33-s08",
+            "h4-l33-s09",
+            "h4-l33-s10",
+            "h4-l33-s11",
+            "h4-l33-s16",
+            "h4-l33-s17",
+            "h4-l33-s18",
+            "h4-l33-s19",
+            "h4-l33-s23",
+            "h4-l33-s24",
+            "h4-l33-s25",
+            "h4-l33-s26",
+            "h4-l33-s31",
+            "h4-l33-s32",
+            "h4-l33-s33"
+          ],
+          "practice": [
+            "h4-l33-s05",
+            "h4-l33-s06",
+            "h4-l33-s07",
+            "h4-l33-s12",
+            "h4-l33-s13",
+            "h4-l33-s14",
+            "h4-l33-s15",
+            "h4-l33-s20",
+            "h4-l33-s21",
+            "h4-l33-s22",
+            "h4-l33-s27",
+            "h4-l33-s28",
+            "h4-l33-s29",
+            "h4-l33-s30",
+            "h4-l33-s34",
+            "h4-l33-s35",
+            "h4-l33-s36",
+            "h4-l33-s37",
+            "h4-l33-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l33-v01",
+            "h4-l33-v02",
+            "h4-l33-v03",
+            "h4-l33-v04",
+            "h4-l33-v05",
+            "h4-l33-v06"
+          ],
+          "write": [
+            "印象|yin4 xiang4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l33-s10",
+              "gap": 1,
+              "wrong": [
+                "镜子|jing4 zi5",
+                "厨房|chu2 fang2"
+              ]
+            },
+            {
+              "s": "h4-l33-s29",
+              "gap": 3,
+              "wrong": [
+                "乱|luan4",
+                "正常|zheng4 chang2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "擦|ca1",
+                "镜子|jing4 zi5"
+              ],
+              "grammar": [
+                "h4-g158"
+              ],
+              "sentences": [
+                "h4-l33-s01",
+                "h4-l33-s02",
+                "h4-l33-s03",
+                "h4-l33-s04"
+              ],
+              "practice": [
+                "h4-l33-s05",
+                "h4-l33-s06",
+                "h4-l33-s07"
+              ]
+            },
+            {
+              "words": [
+                "整理|zheng3 li3",
+                "乱|luan4",
+                "家具|jia1 ju4",
+                "挂|gua4"
+              ],
+              "sentences": [
+                "h4-l33-s08",
+                "h4-l33-s09",
+                "h4-l33-s10",
+                "h4-l33-s11"
+              ],
+              "practice": [
+                "h4-l33-s12",
+                "h4-l33-s13",
+                "h4-l33-s14",
+                "h4-l33-s15"
+              ]
+            },
+            {
+              "words": [
+                "卫生|wei4 sheng1",
+                "干|gan1"
+              ],
+              "grammar": [
+                "h4-g159"
+              ],
+              "sentences": [
+                "h4-l33-s16",
+                "h4-l33-s17",
+                "h4-l33-s18",
+                "h4-l33-s19"
+              ],
+              "practice": [
+                "h4-l33-s20",
+                "h4-l33-s21",
+                "h4-l33-s22"
+              ]
+            },
+            {
+              "words": [
+                "整个|zheng3 ge4",
+                "整|zheng3",
+                "懒|lan3",
+                "客厅|ke4 ting1"
+              ],
+              "sentences": [
+                "h4-l33-s23",
+                "h4-l33-s24",
+                "h4-l33-s25",
+                "h4-l33-s26"
+              ],
+              "practice": [
+                "h4-l33-s27",
+                "h4-l33-s28",
+                "h4-l33-s29",
+                "h4-l33-s30"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l33-s31",
+                "h4-l33-s32",
+                "h4-l33-s33"
+              ],
+              "practice": [
+                "h4-l33-s34",
+                "h4-l33-s35",
+                "h4-l33-s36",
+                "h4-l33-s37",
+                "h4-l33-s38"
+              ],
+              "variants": [
+                "h4-l33-v01",
+                "h4-l33-v02",
+                "h4-l33-v03",
+                "h4-l33-v04",
+                "h4-l33-v05",
+                "h4-l33-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv07",
+          "title": "Fenster putzen",
+          "goal": "Du spielst Lena, als der Vermieter die Wohnung ansieht.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t07",
+          "title": "Test: Ärger mit der Wohnung",
+          "goal": "Du zeigst, dass du über Miete, Reparaturen und Hausarbeit sprechen und Sätze mit 就 … 吧, 是 … 不过, 把 … 忘了 und 怎么也 bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l30-s03",
+            "h4-l30-s10",
+            "h4-l30-s17",
+            "h4-l30-s25",
+            "h4-l30-s32",
+            "h4-l30-s35",
+            "h4-l30-s40",
+            "h4-l31-s02",
+            "h4-l31-s09",
+            "h4-l31-s17",
+            "h4-l31-s24",
+            "h4-l31-s34",
+            "h4-l31-s40",
+            "h4-l32-s01",
+            "h4-l32-s09",
+            "h4-l32-s16",
+            "h4-l32-s23",
+            "h4-l32-s31",
+            "h4-l32-s39",
+            "h4-l33-s01",
+            "h4-l33-s09",
+            "h4-l33-s16",
+            "h4-l33-s19",
+            "h4-l33-s24",
+            "h4-l33-s32"
+          ],
+          "write": [
+            "刀|dao1",
+            "克|ke4",
+            "参观|can1 guan1",
+            "美丽|mei3 li4",
+            "相反|xiang1 fan3",
+            "熟悉|shu2 xi5",
+            "印象|yin4 xiang4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l30-s03",
+                "h4-l30-s10",
+                "h4-l30-s17",
+                "h4-l30-s25",
+                "h4-l30-s32",
+                "h4-l30-s35",
+                "h4-l30-s40"
+              ]
+            },
+            {
+              "review": [
+                "h4-l31-s02",
+                "h4-l31-s09",
+                "h4-l31-s17",
+                "h4-l31-s24",
+                "h4-l31-s34",
+                "h4-l31-s40",
+                "h4-l32-s01"
+              ]
+            },
+            {
+              "review": [
+                "h4-l32-s09",
+                "h4-l32-s16",
+                "h4-l32-s23",
+                "h4-l32-s31",
+                "h4-l32-s39",
+                "h4-l33-s01",
+                "h4-l33-s09"
+              ]
+            },
+            {
+              "review": [
+                "h4-l33-s16",
+                "h4-l33-s19",
+                "h4-l33-s24",
+                "h4-l33-s32"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-l31-zeichen",
+          "after": "h4-l31"
+        },
+        {
+          "id": "h4-u07-zeichen",
+          "after": "h4-cv07"
+        }
+      ]
     }
   ]
 }

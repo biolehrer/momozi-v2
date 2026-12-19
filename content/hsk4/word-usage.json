@@ -262,6 +262,13 @@
           ],
           "text": "Sauber machen, mit Besen oder Tuch: 我们一起打扫房间吧。",
           "cue": "putzen, sauber machen"
+        },
+        {
+          "words": [
+            "整理|zheng3 li3"
+          ],
+          "text": "Ordnen und sortieren, damit alles seinen Platz hat, auch Bücher und Unterlagen: 她在整理桌子上的书。",
+          "cue": "ordnen, sortieren"
         }
       ],
       "quiz": [
@@ -275,6 +282,13 @@
         {
           "text": "Xinyi legt ihre Kleidung ordentlich in den Koffer.",
           "answer": "收拾|shou1 shi5",
+          "wrong": [
+            "打扫|da3 sao3"
+          ]
+        },
+        {
+          "text": "Lena sortiert die Bücher auf ihrem Tisch.",
+          "answer": "整理|zheng3 li3",
           "wrong": [
             "打扫|da3 sao3"
           ]
@@ -2237,6 +2251,222 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bezahlen",
+      "de": "bezahlen",
+      "lines": [
+        {
+          "words": [
+            "付|fu4"
+          ],
+          "text": "Das Wort im Gespräch, oft mit 钱 oder 房租: 今天我来付钱。",
+          "cue": "bezahlen, im Gespräch"
+        },
+        {
+          "words": [
+            "支付|zhi1 fu4"
+          ],
+          "text": "Förmlicher, bei Verträgen, Rechnungen und mit dem Handy: 可以用手机支付。",
+          "cue": "bezahlen, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran sagt im Restaurant: Heute zahle ich!",
+          "answer": "付|fu4",
+          "wrong": [
+            "支付|zhi1 fu4"
+          ]
+        },
+        {
+          "text": "Auf einem Schild im Laden steht: Bezahlung per Handy möglich.",
+          "answer": "支付|zhi1 fu4",
+          "wrong": [
+            "付|fu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reparieren",
+      "de": "reparieren",
+      "lines": [
+        {
+          "words": [
+            "修|xiu1"
+          ],
+          "text": "Kurz und im Gespräch, auch „bauen“ (修路): 我会修自行车。",
+          "cue": "reparieren, kurz"
+        },
+        {
+          "words": [
+            "修理|xiu1 li3"
+          ],
+          "text": "Etwas vollständiger, gern bei Geräten und auf Schildern: 冰箱坏了，要找人修理。",
+          "cue": "reparieren, ausführlicher"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "An der Werkstatt hängt ein Schild: Reparatur von Kühlschränken.",
+          "answer": "修理|xiu1 li3",
+          "wrong": [
+            "修|xiu1"
+          ]
+        },
+        {
+          "text": "In der Stadt wird eine neue Straße gebaut.",
+          "answer": "修|xiu1",
+          "wrong": [
+            "修理|xiu1 li3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaputt",
+      "de": "kaputt",
+      "lines": [
+        {
+          "words": [
+            "破|po4"
+          ],
+          "text": "Zerbrochen, gerissen, mit Loch: 杯子破了。",
+          "cue": "zerbrochen, gerissen"
+        },
+        {
+          "words": [
+            "坏|huai4"
+          ],
+          "text": "Funktioniert nicht mehr, auch „schlecht“: 我的手机坏了。",
+          "cue": "funktioniert nicht mehr"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lenas Hose hat ein Loch.",
+          "answer": "破|po4",
+          "wrong": [
+            "坏|huai4"
+          ]
+        },
+        {
+          "text": "Der Kühlschrank kühlt nicht mehr.",
+          "answer": "坏|huai4",
+          "wrong": [
+            "破|po4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nacht",
+      "de": "Nacht",
+      "lines": [
+        {
+          "words": [
+            "夜|ye4"
+          ],
+          "text": "Kurz, meist in festen Verbindungen wie 夜里 und 半夜 oder mit Zählwort: 夜里很安静。",
+          "cue": "kurz, in festen Verbindungen"
+        },
+        {
+          "words": [
+            "夜晚|ye4 wan3"
+          ],
+          "text": "Die Nacht als Zeit, die man beschreibt, eher geschrieben: 北京的夜晚很漂亮。",
+          "cue": "die Nacht, beschreibend"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Kurz und fest verbunden: „nachts“ heißt … 里.",
+          "answer": "夜|ye4",
+          "wrong": [
+            "夜晚|ye4 wan3"
+          ]
+        },
+        {
+          "text": "In einem Reiseführer steht: Die Nächte am Meer sind still und schön.",
+          "answer": "夜晚|ye4 wan3",
+          "wrong": [
+            "夜|ye4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rufen",
+      "de": "rufen",
+      "lines": [
+        {
+          "words": [
+            "喊|han3"
+          ],
+          "text": "Laut rufen oder schreien, mit kräftiger Stimme: 她在院子里大声喊。",
+          "cue": "laut rufen, schreien"
+        },
+        {
+          "words": [
+            "叫|jiao4"
+          ],
+          "text": "Jemanden rufen oder holen, auch „heißen“: 他叫我。",
+          "cue": "rufen, holen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena steht nachts im Hof und ruft so laut sie kann.",
+          "answer": "喊|han3",
+          "wrong": [
+            "叫|jiao4"
+          ]
+        },
+        {
+          "text": "Wie heißt du?",
+          "answer": "叫|jiao4",
+          "wrong": [
+            "喊|han3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erhoehen",
+      "de": "erhöhen",
+      "lines": [
+        {
+          "words": [
+            "增加|zeng1 jia1"
+          ],
+          "text": "Eine Menge oder Zahl wird größer: 房租要增加五百块。",
+          "cue": "Menge, Zahl"
+        },
+        {
+          "words": [
+            "提高|ti2 gao1"
+          ],
+          "text": "Ein Niveau wird höher, etwas wird besser: 他的汉语提高了很多。",
+          "cue": "Niveau, Qualität"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Dieses Jahr kommen mehr Gäste als letztes Jahr.",
+          "answer": "增加|zeng1 jia1",
+          "wrong": [
+            "提高|ti2 gao1"
+          ]
+        },
+        {
+          "text": "Lena will ihr Chinesisch verbessern.",
+          "answer": "提高|ti2 gao1",
+          "wrong": [
+            "增加|zeng1 jia1"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -3081,6 +3311,102 @@
         "可|ke3"
       ],
       "why": "真 steht vor Adjektiven (真好); 真正 vor Nomen: „echt, wahr“ (真正的朋友); 可 heißt „aber“ und betont im Gespräch."
+    },
+    {
+      "words": [
+        "弄|nong4",
+        "做|zuo4",
+        "办|ban4",
+        "完成|wan2 cheng2",
+        "干|gan4",
+        "办理|ban4 li3"
+      ],
+      "why": "弄 ist umgangssprachlich und steht für fast jedes Tun, oft mit Ergebnis: 弄坏 „kaputt machen“, 弄好 „hinkriegen“. Für bestimmte Tätigkeiten nimmt man das genaue Verb (做饭, 办签证)."
+    },
+    {
+      "words": [
+        "拍|pai1",
+        "敲|qiao1"
+      ],
+      "why": "敲 heißt mit dem Finger oder einem Gegenstand klopfen (敲门); 拍 mit der flachen Hand schlagen oder klatschen, außerdem fotografieren (拍照)."
+    },
+    {
+      "words": [
+        "整|zheng3",
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4",
+        "刚|gang1"
+      ],
+      "why": "整 heißt „genau“ nur bei vollen Uhrzeiten und Beträgen (十点整, 一百块整), sonst „ganz“ (一整天). 准确 und 仔细 sagen, wie genau etwas ist oder gemacht wird; 刚 heißt „gerade eben“."
+    },
+    {
+      "words": [
+        "响|xiang3",
+        "按照|an4 zhao4",
+        "根据|gen1 ju4"
+      ],
+      "why": "响 heißt „laut“ im Sinn von tönend, klingelnd (电话响了); 按照 und 根据 heißen „laut“ im Sinn von „gemäß“ (根据天气预报)."
+    },
+    {
+      "words": [
+        "响|xiang3",
+        "声音|sheng1 yin1",
+        "声|sheng1"
+      ],
+      "why": "响 ist meist ein Verb: klingeln, tönen (手机响了); 声音 und 声 sind das Geräusch oder die Stimme selbst."
+    },
+    {
+      "words": [
+        "房租|fang2 zu1",
+        "租|zu1"
+      ],
+      "why": "租 ist meist das Verb „mieten“ (租房子); die Miete als Betrag heißt 房租 (房租是六千块)."
+    },
+    {
+      "words": [
+        "倍|bei4",
+        "次|ci4",
+        "回|hui2",
+        "遍|bian4"
+      ],
+      "why": "倍 heißt „-mal so viel“, ein Vielfaches (两倍 „doppelt so viel“); 次, 回 und 遍 zählen, wie oft etwas geschieht."
+    },
+    {
+      "words": [
+        "底下|di3 xia5",
+        "下|xia4",
+        "下面|xia4 mian4"
+      ],
+      "why": "Nach einem Nomen sind 底下 und 下面 oft austauschbar (沙发底下); 底下 klingt umgangssprachlicher und meint „direkt darunter“, 下面 heißt auch „folgend“. 下 ist die kurze Form (桌子下)."
+    },
+    {
+      "words": [
+        "擦|ca1",
+        "打扫|da3 sao3",
+        "刷|shua1"
+      ],
+      "why": "擦 heißt mit einem Tuch wischen (擦窗户, 擦桌子); 打扫 heißt einen Raum sauber machen, 刷 mit einer Bürste putzen (刷牙)."
+    },
+    {
+      "words": [
+        "整理|zheng3 li3",
+        "整|zheng3"
+      ],
+      "why": "整 als Verb „ordnen“ ist selten; meist heißt es „ganz“ (一整天) oder „genau“ bei Uhrzeiten (十点整). Aufräumen heißt 整理."
+    },
+    {
+      "words": [
+        "卫生|wei4 sheng1",
+        "干净|gan1 jing4"
+      ],
+      "why": "干净 ist das Adjektiv „sauber“ (房间很干净); 卫生 ist die Sauberkeit, die Hygiene (打扫卫生, 厨房的卫生)."
+    },
+    {
+      "words": [
+        "整个|zheng3 ge4",
+        "整|zheng3"
+      ],
+      "why": "整个 steht vor einem Nomen: der, die, das ganze … (整个房子, 整个下午); 整 steht vor Zählwort oder Zeit (一整天) und heißt bei Uhrzeiten „genau“ (十点整)."
     }
   ],
   "examples": {
@@ -3201,6 +3527,19 @@
     "生日快乐！": "Alles Gute zum Geburtstag!",
     "他们很幸福。": "Sie sind sehr glücklich.",
     "我感觉有点儿冷。": "Mir ist ein bisschen kalt.",
-    "他感到很高兴。": "Er freut sich sehr."
+    "他感到很高兴。": "Er freut sich sehr.",
+    "今天我来付钱。": "Heute zahle ich.",
+    "可以用手机支付。": "Man kann mit dem Handy bezahlen.",
+    "我会修自行车。": "Ich kann Fahrräder reparieren.",
+    "冰箱坏了，要找人修理。": "Der Kühlschrank ist kaputt, jemand muss ihn reparieren.",
+    "杯子破了。": "Die Tasse ist kaputt.",
+    "我的手机坏了。": "Mein Handy ist kaputt.",
+    "夜里很安静。": "Nachts ist es sehr ruhig.",
+    "北京的夜晚很漂亮。": "Peking ist nachts sehr schön.",
+    "她在院子里大声喊。": "Sie ruft im Hof laut.",
+    "他叫我。": "Er ruft mich.",
+    "房租要增加五百块。": "Die Miete soll um fünfhundert Yuan steigen.",
+    "他的汉语提高了很多。": "Sein Chinesisch ist viel besser geworden.",
+    "她在整理桌子上的书。": "Sie sortiert die Bücher auf dem Tisch."
   }
 }
