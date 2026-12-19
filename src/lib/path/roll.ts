@@ -187,3 +187,37 @@ export function rollPull(dx: number, atStart: boolean, atEnd: boolean): { dir: -
   if (atStart && dx > 0) return { dir: -1, share: share(dx) }
   return { dir: 0, share: 0 }
 }
+
+/**
+ * Gegen versehentliches Weiterblättern beim schnellen Wischen: Die Rolle muss vor dem Aufsetzen schon eine Weile am Ende
+ * gestanden haben (`rest`, ms), „Loslassen“ gilt erst, wenn der Finger so weit gezogen ist und dort `hold` ms ruhig
+ * bleibt (langsamer als `flick` px/ms), und wer beim Loslassen noch schneller als `flick` wischt, blättert nicht.
+ */
+export const PULL_GUARD = { rest: 300, hold: 150, flick: 0.5 }
+
+/** Stand die Rolle beim Aufsetzen schon lange genug am Rand? `lastScroll`: Zeit des letzten Scroll-Ereignisses */
+export function pullRested(lastScroll: number, now: number): boolean {
+  return now - lastScroll >= PULL_GUARD.rest
+}
+
+/**
+ * Seit wann der Zug ruhig weit genug ist (ms) oder null: setzt neu an, sobald der Anteil unter 1 fällt oder der Finger
+ * schneller als `flick` wird
+ */
+export function pullCalm(since: number | null, share: number, speed: number, now: number): number | null {
+  if (share < 1 || Math.abs(speed) >= PULL_GUARD.flick) return null
+  return since ?? now
+}
+
+/** „Loslassen“ gilt: ruhig weit genug seit mindestens `hold` ms */
+export function pullReady(since: number | null, now: number): boolean {
+  return since !== null && now - since >= PULL_GUARD.hold
+}
+
+/** Tempo des Fingers (px/ms) aus den Punkten der letzten `span` ms; `pts` mit Zeit `t` und Lage `x`, ältester zuerst */
+export function fingerSpeed(pts: { t: number; x: number }[], span = 80): number {
+  const last = pts[pts.length - 1]
+  if (!last) return 0
+  const first = pts.find((p) => last.t - p.t <= span) ?? last
+  return last.t > first.t ? (last.x - first.x) / (last.t - first.t) : 0
+}

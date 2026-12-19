@@ -10,8 +10,11 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { dropAttached, dropPath, dropShape, dropStretch, springStep } from '../lib/path/drop'
 
-  /** Richtung des Zugs (1 nächste Rolle am rechten Rand, -1 vorige am linken, 0 kein Zug) und Anteil des Wegs */
-  let { dir, share }: { dir: -1 | 0 | 1; share: number } = $props()
+  /**
+   * Richtung des Zugs (1 nächste Rolle am rechten Rand, -1 vorige am linken, 0 kein Zug), Anteil des Wegs und ob
+   * Loslassen jetzt weiterblättert (erst nach kurzem ruhigem Halten, lib/path/roll.ts PULL_GUARD)
+   */
+  let { dir, share, ready: go }: { dir: -1 | 0 | 1; share: number; ready: boolean } = $props()
 
   const HEIGHT = 44
   const GAP = 12
@@ -79,10 +82,11 @@
   $effect(() => {
     if (dir) {
       side = dir === 1 ? 1 : -1
-      ready = share >= 1
+      ready = go
       if (root?.parentElement) hue = getComputedStyle(root.parentElement).getPropertyValue('--u').trim() || undefined
     }
     void share
+    void go
     void label
     if (!frame) {
       last = 0

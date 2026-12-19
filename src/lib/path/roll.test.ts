@@ -4,6 +4,11 @@ import {
   PULL_SLOP,
   ROD_W,
   rollPull,
+  PULL_GUARD,
+  fingerSpeed,
+  pullCalm,
+  pullReady,
+  pullRested,
   ROLL_GAP,
   ROLL_START,
   ROLL_TAIL,
@@ -230,5 +235,36 @@ describe('unrollScroll', () => {
       expect(s).toBeLessThanOrEqual(800)
       last = s
     }
+  })
+})
+
+describe('Schutz vor versehentlichem Weiterblättern', () => {
+  it('zählt nur, wenn die Rolle schon eine Weile am Rand stand', () => {
+    expect(pullRested(1000, 1000 + PULL_GUARD.rest)).toBe(true)
+    expect(pullRested(1000, 1100)).toBe(false)
+  })
+  it('„Loslassen“ erst nach ruhigem Halten', () => {
+    let since = pullCalm(null, 1, 0.1, 1000)
+    expect(since).toBe(1000)
+    since = pullCalm(since, 1, 0.1, 1050)
+    expect(since).toBe(1000)
+    expect(pullReady(since, 1050)).toBe(false)
+    expect(pullReady(since, 1000 + PULL_GUARD.hold)).toBe(true)
+  })
+  it('ein schneller Wisch oder zu kurzer Zug setzt neu an', () => {
+    expect(pullCalm(1000, 1, -2, 1100)).toBe(null)
+    expect(pullCalm(1000, 0.9, 0, 1100)).toBe(null)
+    expect(pullReady(null, 5000)).toBe(false)
+  })
+  it('misst das Tempo über die letzten Punkte', () => {
+    const pts = [
+      { t: 0, x: 0 },
+      { t: 100, x: -10 },
+      { t: 150, x: -60 },
+      { t: 180, x: -90 },
+    ]
+    expect(fingerSpeed(pts)).toBeCloseTo(-80 / 80)
+    expect(fingerSpeed([])).toBe(0)
+    expect(fingerSpeed([{ t: 5, x: 3 }])).toBe(0)
   })
 })
