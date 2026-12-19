@@ -8484,6 +8484,855 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv11",
+      "title": "Letztes Mal auch",
+      "scene": "Lena besucht Herrn Wang in seinem Büro, um sich zu bedanken.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "wang": {
+          "name": "王老师",
+          "de": "Herr Wang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv11-01",
+          "who": "wang",
+          "zh": "丽娜，祝贺你！听说你考得很好，还获得了奖学金。",
+          "words": [
+            "丽娜|li4 na4",
+            "祝贺|zhu4 he4",
+            "你|ni3",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "考|kao3",
+            "得|de5",
+            "很|hen3",
+            "好|hao3",
+            "还|hai2",
+            "获得|huo4 de2",
+            "了|le5",
+            "奖学金|jiang3 xue2 jin1"
+          ],
+          "spoken": "li4 na4 , zhu4 he4/ni3 ! ting1 shuo1/ni2/kao3/de5/hen2/hao3 , hai2/huo4 de2/le5/jiang3 xue2 jin1 .",
+          "de": "Lena, herzlichen Glückwunsch! Ich habe gehört, du hast sehr gut abgeschnitten und das Stipendium bekommen.",
+          "lit": "Lena, ich gratuliere dir! Ich habe gehört, du hast sehr gut geprüft und außerdem das Stipendium erhalten."
+        },
+        {
+          "id": "h4-cv11-02",
+          "who": "lena",
+          "zh": "谢谢王老师！要是没有您，我不会有这么好的成绩。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "王|wang2",
+            "老师|lao3 shi1",
+            "要是|yao4 shi5",
+            "没有|mei2 you3",
+            "您|nin2",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "有|you3",
+            "这么|zhe4 me5",
+            "好|hao3",
+            "的|de5",
+            "成绩|cheng2 ji4"
+          ],
+          "spoken": "xie4 xie5/wang2/lao3 shi1 ! yao4 shi5/mei2 you3/nin2 , wo3/bu2/hui4/you3/zhe4 me5/hao3/de5/cheng2 ji4 .",
+          "de": "Danke, Herr Wang! Ohne Sie hätte ich nicht so gut abgeschnitten.",
+          "lit": "Danke, Lehrer Wang! Wenn es Sie nicht gäbe, hätte ich keine so guten Noten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢王老师！考试一点儿也不难，我没怎么准备。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "王|wang2",
+                  "老师|lao3 shi1",
+                  "考试|kao3 shi4",
+                  "一点儿|yi4 dian3 r5",
+                  "也|ye3",
+                  "不|bu4",
+                  "难|nan2",
+                  "我|wo3",
+                  "没|mei2",
+                  "怎么|zen3 me5",
+                  "准备|zhun3 bei4"
+                ],
+                "spoken": "xie4 xie5/wang2/lao3 shi1 ! kao3 shi4/yi4 dian2 r5/ye3/bu4/nan2 , wo3/mei2/zen3 me5/zhun3 bei4 .",
+                "de": "Danke, Herr Wang! Die Prüfung war überhaupt nicht schwer, ich habe mich kaum vorbereitet.",
+                "why": "Du hast lange gelernt, und du willst ihm danken."
+              },
+              {
+                "zh": "没有什么好说的，我走了。",
+                "words": [
+                  "没有|mei2 you3",
+                  "什么|shen2 me5",
+                  "好|hao3",
+                  "说|shuo1",
+                  "的|de5",
+                  "我|wo3",
+                  "走|zou3",
+                  "了|le5"
+                ],
+                "spoken": "mei2 you3/shen2 me5/hao3/shuo1/de5 , wo2/zou3/le5 .",
+                "de": "Da gibt es nichts zu sagen, ich gehe.",
+                "why": "Du bist gekommen, um dich zu bedanken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-03",
+          "who": "wang",
+          "zh": "这是你自己努力的结果。听力怎么样？",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "努力|nu3 li4",
+            "的|de5",
+            "结果|jie2 guo3",
+            "听力|ting1 li4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "zhe4/shi4/ni3/zi4 ji2/nu3 li4/de5/jie2 guo3 . ting1 li4/zen3 me5 yang4 ?",
+          "de": "Das ist das Ergebnis deiner eigenen Mühe. Wie lief das Hören?",
+          "lit": "Das ist das Ergebnis deiner eigenen Anstrengung. Wie war das Hörverstehen?"
+        },
+        {
+          "id": "h4-cv11-04",
+          "who": "lena",
+          "zh": "听力的分数没有阅读高。说话的人实在太快了。",
+          "words": [
+            "听力|ting1 li4",
+            "的|de5",
+            "分数|fen1 shu4",
+            "没有|mei2 you3",
+            "阅读|yue4 du2",
+            "高|gao1",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "人|ren2",
+            "实在|shi2 zai4",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5"
+          ],
+          "spoken": "ting1 li4/de5/fen1 shu4/mei2 you3/yue4 du2/gao1 . shuo1 hua4/de5/ren2/shi2 zai4/tai4/kuai4/le5 .",
+          "de": "Im Hören habe ich weniger Punkte als im Lesen. Die Sprecher waren wirklich viel zu schnell.",
+          "lit": "Die Punktzahl im Hören ist nicht so hoch wie im Lesen. Die Sprechenden waren wirklich zu schnell.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "听力最好，我一百分。",
+                "words": [
+                  "听力|ting1 li4",
+                  "最好|zui4 hao3",
+                  "我|wo3",
+                  "一|yi1",
+                  "百|bai3",
+                  "分|fen1"
+                ],
+                "spoken": "ting1 li4/zui4 hao3 , wo3/yi4/bai3/fen1 .",
+                "de": "Das Hören war am besten, ich hatte hundert Punkte.",
+                "why": "Im Hören warst du schwächer als im Lesen."
+              },
+              {
+                "zh": "听力？我没参加听力考试。",
+                "words": [
+                  "听力|ting1 li4",
+                  "我|wo3",
+                  "没|mei2",
+                  "参加|can1 jia1",
+                  "听力|ting1 li4",
+                  "考试|kao3 shi4"
+                ],
+                "spoken": "ting1 li4 ? wo3/mei2/can1 jia1/ting1 li4/kao3 shi4 .",
+                "de": "Das Hören? Daran habe ich nicht teilgenommen.",
+                "why": "Du hast alle Teile mitgemacht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-05",
+          "who": "wang",
+          "zh": "没有什么好难过的。你还记得吗？你第一个学期上我的课，就来迟了一次。",
+          "words": [
+            "没有|mei2 you3",
+            "什么|shen2 me5",
+            "好|hao3",
+            "难过|nan2 guo4",
+            "的|de5",
+            "你|ni3",
+            "还|hai2",
+            "记得|ji4 de5",
+            "吗|ma5",
+            "你|ni3",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "学期|xue2 qi1",
+            "上|shang4",
+            "我|wo3",
+            "的|de5",
+            "课|ke4",
+            "就|jiu4",
+            "来|lai2",
+            "迟|chi2",
+            "了|le5",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "mei2 you3/shen2 me5/hao3/nan2 guo4/de5 . ni3/hai2/ji4 de5/ma5 ? ni3/di4/yi1/ge5/xue2 qi1/shang4/wo3/de5/ke4 , jiu4/lai2/chi2/le5/yi2/ci4 .",
+          "de": "Kein Grund, traurig zu sein. Weißt du noch? In deinem ersten Semester bei mir bist du einmal zu spät gekommen.",
+          "lit": "Es gibt nichts, worüber man traurig sein müsste. Erinnerst du dich noch? Im ersten Semester in meinem Unterricht bist du einmal zu spät gekommen."
+        },
+        {
+          "id": "h4-cv11-06",
+          "who": "lena",
+          "zh": "记得！您点名的时候，我还在路上。",
+          "words": [
+            "记得|ji4 de5",
+            "您|nin2",
+            "点名|dian3 ming2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "还|hai2",
+            "在|zai4",
+            "路上|lu4 shang5"
+          ],
+          "spoken": "ji4 de5 ! nin2/dian3 ming2/de5/shi2 hou5 , wo3/hai2/zai4/lu4 shang5 .",
+          "de": "Ja, natürlich! Als Sie die Namen aufgerufen haben, war ich noch unterwegs.",
+          "lit": "Ich erinnere mich! Als Sie die Namen aufriefen, war ich noch auf dem Weg.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不记得，我从来没有来迟过。",
+                "words": [
+                  "不|bu4",
+                  "记得|ji4 de5",
+                  "我|wo3",
+                  "从|cong2",
+                  "来|lai2",
+                  "没有|mei2 you3",
+                  "来|lai2",
+                  "迟|chi2",
+                  "过|guo5"
+                ],
+                "spoken": "bu2/ji4 de5 , wo3/cong2/lai2/mei2 you3/lai2/chi2/guo5 .",
+                "de": "Nein, ich bin noch nie zu spät gekommen.",
+                "why": "Du warst wirklich einmal zu spät."
+              },
+              {
+                "zh": "记得，那天您来迟了。",
+                "words": [
+                  "记得|ji4 de5",
+                  "那|na4",
+                  "天|tian1",
+                  "您|nin2",
+                  "来|lai2",
+                  "迟|chi2",
+                  "了|le5"
+                ],
+                "spoken": "ji4 de5 , na4/tian1/nin2/lai2/chi2/le5 .",
+                "de": "Ja, an dem Tag sind Sie zu spät gekommen.",
+                "why": "Nicht er, sondern du warst zu spät."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-07",
+          "who": "wang",
+          "zh": "现在你的汉语这么棒，我真为你高兴。九月就要读研究生了吧？",
+          "words": [
+            "现在|xian4 zai4",
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "这么|zhe4 me5",
+            "棒|bang4",
+            "我|wo3",
+            "真|zhen1",
+            "为|wei4",
+            "你|ni3",
+            "高兴|gao1 xing4",
+            "九|jiu3",
+            "月|yue4",
+            "就|jiu4",
+            "要|yao4",
+            "读|du2",
+            "研究生|yan2 jiu1 sheng1",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "xian4 zai4/ni3/de5/han4 yu3/zhe4 me5/bang4 , wo3/zhen1/wei4/ni3/gao1 xing4 . jiu3/yue4/jiu4/yao4/du2/yan2 jiu1 sheng1/le5/ba5 ?",
+          "de": "Und jetzt ist dein Chinesisch so gut, ich freue mich wirklich für dich. Im September fängt dein Master an, oder?",
+          "lit": "Jetzt ist dein Chinesisch so toll, ich freue mich wirklich für dich. Im September wirst du als Masterstudentin studieren, oder?"
+        },
+        {
+          "id": "h4-cv11-08",
+          "who": "lena",
+          "zh": "对，可是学什么专业，我还没想好。",
+          "words": [
+            "对|dui4",
+            "可是|ke3 shi4",
+            "学|xue2",
+            "什么|shen2 me5",
+            "专业|zhuan1 ye4",
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "想|xiang3",
+            "好|hao3"
+          ],
+          "spoken": "dui4 , ke3 shi4/xue2/shen2 me5/zhuan1 ye4 , wo3/hai2/mei2/xiang2/hao3 .",
+          "de": "Ja, aber welches Fach ich studiere, weiß ich noch nicht.",
+          "lit": "Ja, aber welches Fach ich lerne, habe ich noch nicht fertig überlegt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不，我明年回德国。",
+                "words": [
+                  "不|bu4",
+                  "我|wo3",
+                  "明年|ming2 nian2",
+                  "回|hui2",
+                  "德国|de2 guo2"
+                ],
+                "spoken": "bu4 , wo3/ming2 nian2/hui2/de2 guo2 .",
+                "de": "Nein, nächstes Jahr gehe ich zurück nach Deutschland.",
+                "why": "Du hast das Stipendium und bleibst in Peking."
+              },
+              {
+                "zh": "对，我已经读了两年了。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "已经|yi3 jing1",
+                  "读|du2",
+                  "了|le5",
+                  "两|liang3",
+                  "年|nian2",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , wo2/yi3 jing1/du2/le5/liang3/nian2/le5 .",
+                "de": "Ja, ich studiere schon seit zwei Jahren.",
+                "why": "Der Master fängt erst im September an."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-09",
+          "who": "wang",
+          "zh": "你对什么最感兴趣？",
+          "words": [
+            "你|ni3",
+            "对|dui4",
+            "什么|shen2 me5",
+            "最|zui4",
+            "感兴趣|gan3 xing4 qu4"
+          ],
+          "spoken": "ni3/dui4/shen2 me5/zui4/gan3 xing4 qu4 ?",
+          "de": "Wofür interessierst du dich am meisten?"
+        },
+        {
+          "id": "h4-cv11-10",
+          "who": "lena",
+          "zh": "语言、历史、经济，我都感兴趣。",
+          "words": [
+            "语言|yu3 yan2",
+            "历史|li4 shi3",
+            "经济|jing1 ji4",
+            "我|wo3",
+            "都|dou1",
+            "感兴趣|gan3 xing4 qu4"
+          ],
+          "spoken": "yu3 yan2 , li4 shi3 , jing1 ji4 , wo3/dou1/gan3 xing4 qu4 .",
+          "de": "Sprachen, Geschichte, Wirtschaft, mich interessiert alles.",
+          "lit": "Sprache, Geschichte, Wirtschaft, für alles interessiere ich mich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我对什么都不感兴趣。",
+                "words": [
+                  "我|wo3",
+                  "对|dui4",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "不|bu4",
+                  "感兴趣|gan3 xing4 qu4"
+                ],
+                "spoken": "wo3/dui4/shen2 me5/dou1/bu4/gan3 xing4 qu4 .",
+                "de": "Mich interessiert gar nichts.",
+                "why": "Dich interessiert eher zu viel als zu wenig."
+              },
+              {
+                "zh": "我最感兴趣的是包子。",
+                "words": [
+                  "我|wo3",
+                  "最|zui4",
+                  "感兴趣|gan3 xing4 qu4",
+                  "的|de5",
+                  "是|shi4",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "wo3/zui4/gan3 xing4 qu4/de5/shi4/bao1 zi5 .",
+                "de": "Am meisten interessieren mich Baozi.",
+                "why": "Das würde eher Haoran sagen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-11",
+          "who": "wang",
+          "zh": "那你要好好想想了。下个星期五以前，要告诉学校。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "要|yao4",
+            "好好|hao3 hao3",
+            "想想|xiang3 xiang5",
+            "了|le5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "以前|yi3 qian2",
+            "要|yao4",
+            "告诉|gao4 su5",
+            "学校|xue2 xiao4"
+          ],
+          "spoken": "na4/ni3/yao4/hao2 hao2/xiang3 xiang5/le5 . xia4/ge5/xing1 qi1/wu2/yi3 qian2 , yao4/gao4 su5/xue2 xiao4 .",
+          "de": "Dann musst du gut nachdenken. Bis nächsten Freitag musst du es der Uni sagen.",
+          "lit": "Dann musst du gut nachdenken. Vor nächstem Freitag musst du es der Schule sagen."
+        },
+        {
+          "id": "h4-cv11-12",
+          "who": "lena",
+          "zh": "王老师，您说，我学什么好？",
+          "words": [
+            "王|wang2",
+            "老师|lao3 shi1",
+            "您|nin2",
+            "说|shuo1",
+            "我|wo3",
+            "学|xue2",
+            "什么|shen2 me5",
+            "好|hao3"
+          ],
+          "spoken": "wang2/lao3 shi1 , nin2/shuo1 , wo3/xue2/shen2 me5/hao3 ?",
+          "de": "Herr Wang, was meinen Sie, was soll ich studieren?",
+          "lit": "Lehrer Wang, sagen Sie, was ist gut für mich zu lernen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "王老师，下个星期五您有空吗？",
+                "words": [
+                  "王|wang2",
+                  "老师|lao3 shi1",
+                  "下|xia4",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "五|wu3",
+                  "您|nin2",
+                  "有|you3",
+                  "空|kong4",
+                  "吗|ma5"
+                ],
+                "spoken": "wang2/lao3 shi1 , xia4/ge5/xing1 qi1/wu3/nin2/you3/kong4/ma5 ?",
+                "de": "Herr Wang, haben Sie nächsten Freitag Zeit?",
+                "why": "Du möchtest seinen Rat zum Fach."
+              },
+              {
+                "zh": "王老师，我不想读研究生了。",
+                "words": [
+                  "王|wang2",
+                  "老师|lao3 shi1",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "读|du2",
+                  "研究生|yan2 jiu1 sheng1",
+                  "了|le5"
+                ],
+                "spoken": "wang2/lao3 shi1 , wo3/bu4/xiang3/du2/yan2 jiu1 sheng1/le5 .",
+                "de": "Herr Wang, ich will keinen Master mehr machen.",
+                "why": "Du freust dich auf den Master."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-13",
+          "who": "wang",
+          "zh": "说不定你可以做老师。你讲语法讲得很清楚，同学们都爱问你。",
+          "words": [
+            "说不定|shuo1 bu5 ding4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "做|zuo4",
+            "老师|lao3 shi1",
+            "你|ni3",
+            "讲|jiang3",
+            "语法|yu3 fa3",
+            "讲|jiang3",
+            "得|de5",
+            "很|hen3",
+            "清楚|qing1 chu5",
+            "同学|tong2 xue2",
+            "们|men5",
+            "都|dou1",
+            "爱|ai4",
+            "问|wen4",
+            "你|ni3"
+          ],
+          "spoken": "shuo1 bu5 ding4/ni2/ke2 yi3/zuo4/lao3 shi1 . ni2/jiang2/yu2 fa2/jiang3/de5/hen3/qing1 chu5 , tong2 xue2/men5/dou1/ai4/wen4/ni3 .",
+          "de": "Vielleicht könntest du Lehrerin werden. Du erklärst Grammatik sehr klar, deine Kommilitonen fragen dich gern.",
+          "lit": "Vielleicht kannst du Lehrerin sein. Du erklärst Grammatik sehr klar, die Mitstudierenden fragen dich alle gern."
+        },
+        {
+          "id": "h4-cv11-14",
+          "who": "lena",
+          "zh": "做老师？那我也要每天点名吗？",
+          "words": [
+            "做|zuo4",
+            "老师|lao3 shi1",
+            "那|na4",
+            "我|wo3",
+            "也|ye3",
+            "要|yao4",
+            "每|mei3",
+            "天|tian1",
+            "点名|dian3 ming2",
+            "吗|ma5"
+          ],
+          "spoken": "zuo4/lao3 shi1 ? na4/wo2/ye3/yao4/mei3/tian1/dian3 ming2/ma5 ?",
+          "de": "Lehrerin? Muss ich dann auch jeden Tag die Namen aufrufen?",
+          "lit": "Lehrerin sein? Muss ich dann auch jeden Tag die Namen aufrufen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "做老师？我不喜欢学生。",
+                "words": [
+                  "做|zuo4",
+                  "老师|lao3 shi1",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "学生|xue2 sheng1"
+                ],
+                "spoken": "zuo4/lao3 shi1 ? wo3/bu4/xi3 huan5/xue2 sheng1 .",
+                "de": "Lehrerin? Ich mag keine Schüler.",
+                "why": "Du hilfst anderen gern beim Lernen."
+              },
+              {
+                "zh": "做老师？那我明天就去上课。",
+                "words": [
+                  "做|zuo4",
+                  "老师|lao3 shi1",
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "去|qu4",
+                  "上课|shang4 ke4"
+                ],
+                "spoken": "zuo4/lao3 shi1 ? na4/wo3/ming2 tian1/jiu4/qu4/shang4 ke4 .",
+                "de": "Lehrerin? Dann unterrichte ich gleich morgen.",
+                "why": "So schnell geht das nicht, erst kommt der Master."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-15",
+          "who": "wang",
+          "zh": "当然。来迟的学生，我们最先叫他的名字。",
+          "words": [
+            "当然|dang1 ran2",
+            "来|lai2",
+            "迟|chi2",
+            "的|de5",
+            "学生|xue2 sheng1",
+            "我们|wo3 men5",
+            "最|zui4",
+            "先|xian1",
+            "叫|jiao4",
+            "他|ta1",
+            "的|de5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "dang1 ran2 . lai2/chi2/de5/xue2 sheng1 , wo3 men5/zui4/xian1/jiao4/ta1/de5/ming2 zi5 .",
+          "de": "Natürlich. Wer zu spät kommt, wird als Erster aufgerufen.",
+          "lit": "Natürlich. Die Schüler, die spät kommen, deren Namen rufen wir als Erstes auf."
+        },
+        {
+          "id": "h4-cv11-16",
+          "who": "lena",
+          "zh": "您放心，我以后上课一定不来迟！",
+          "words": [
+            "您|nin2",
+            "放心|fang4 xin1",
+            "我|wo3",
+            "以后|yi3 hou4",
+            "上课|shang4 ke4",
+            "一定|yi2 ding4",
+            "不|bu4",
+            "来|lai2",
+            "迟|chi2"
+          ],
+          "spoken": "nin2/fang4 xin1 , wo2/yi3 hou4/shang4 ke4/yi2 ding4/bu4/lai2/chi2 !",
+          "de": "Keine Sorge, ich komme künftig ganz bestimmt nicht mehr zu spät!",
+          "lit": "Seien Sie beruhigt, ich komme künftig zum Unterricht bestimmt nicht spät!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您放心，我以后每天都来迟。",
+                "words": [
+                  "您|nin2",
+                  "放心|fang4 xin1",
+                  "我|wo3",
+                  "以后|yi3 hou4",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "来|lai2",
+                  "迟|chi2"
+                ],
+                "spoken": "nin2/fang4 xin1 , wo2/yi3 hou4/mei3/tian1/dou1/lai2/chi2 .",
+                "de": "Keine Sorge, ich komme künftig jeden Tag zu spät.",
+                "why": "Du willst ihm versprechen, pünktlich zu sein."
+              },
+              {
+                "zh": "那我以后不上课了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "以后|yi3 hou4",
+                  "不|bu4",
+                  "上课|shang4 ke4",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo2/yi3 hou4/bu2/shang4 ke4/le5 .",
+                "de": "Dann gehe ich künftig gar nicht mehr zum Unterricht.",
+                "why": "Du willst ja weiterstudieren."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv11-17",
+          "who": "wang",
+          "zh": "你上次也是这么说的。",
+          "words": [
+            "你|ni3",
+            "上|shang4",
+            "次|ci4",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "的|de5"
+          ],
+          "spoken": "ni3/shang4/ci4/ye3/shi4/zhe4 me5/shuo1/de5 .",
+          "de": "Das hast du letztes Mal auch gesagt.",
+          "lit": "Letztes Mal hast du auch so gesprochen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Lena außer der Prüfung noch bekommen?",
+          "options": [
+            "ein Stipendium",
+            "einen Preis der Uni",
+            "eine neue Wohnung"
+          ],
+          "answer": 0,
+          "at": "h4-cv11-01"
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv11-04",
+          "q": {
+            "id": "h4-cv11-q1",
+            "zh": "丽娜的听力怎么样？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "听力|ting1 li4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "li4 na4/de5/ting1 li4/zen3 me5 yang4 ?",
+            "de": "Wie lief bei Lena das Hören?"
+          },
+          "options": [
+            {
+              "id": "h4-cv11-q1a",
+              "zh": "分数没有阅读高。",
+              "words": [
+                "分数|fen1 shu4",
+                "没有|mei2 you3",
+                "阅读|yue4 du2",
+                "高|gao1"
+              ],
+              "spoken": "fen1 shu4/mei2 you3/yue4 du2/gao1 .",
+              "de": "Weniger Punkte als im Lesen."
+            },
+            {
+              "id": "h4-cv11-q1b",
+              "zh": "她得了一百分。",
+              "words": [
+                "她|ta1",
+                "得|de2",
+                "了|le5",
+                "一|yi1",
+                "百|bai3",
+                "分|fen1"
+              ],
+              "spoken": "ta1/de2/le5/yi4/bai3/fen1 .",
+              "de": "Sie hatte hundert Punkte."
+            },
+            {
+              "id": "h4-cv11-q1c",
+              "zh": "她没参加听力考试。",
+              "words": [
+                "她|ta1",
+                "没|mei2",
+                "参加|can1 jia1",
+                "听力|ting1 li4",
+                "考试|kao3 shi4"
+              ],
+              "spoken": "ta1/mei2/can1 jia1/ting1 li4/kao3 shi4 .",
+              "de": "Sie hat am Hören nicht teilgenommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woran erinnert Herr Wang Lena?",
+          "options": [
+            "Sie kam einmal zu spät in seinen Unterricht.",
+            "Sie hat einmal ihren Pass vergessen.",
+            "Sie hat ihn einmal nicht gegrüßt."
+          ],
+          "answer": 0,
+          "at": "h4-cv11-05"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv11-04",
+            "h4-cv11-08",
+            "h4-cv11-10",
+            "h4-cv11-12"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv11-04",
+          "gap": 9,
+          "wrong": [
+            "获得|huo4 de2",
+            "祝贺|zhu4 he4"
+          ]
+        },
+        {
+          "q": "Bis wann muss Lena der Uni ihr Fach sagen?",
+          "options": [
+            "bis nächsten Freitag",
+            "bis September",
+            "bis morgen"
+          ],
+          "answer": 0,
+          "at": "h4-cv11-11"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv11-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv11-11",
+          "at": "h4-cv11-13",
+          "q": {
+            "id": "h4-cv11-q2",
+            "zh": "王老师觉得丽娜可以做什么？",
+            "words": [
+              "王|wang2",
+              "老师|lao3 shi1",
+              "觉得|jue2 de5",
+              "丽娜|li4 na4",
+              "可以|ke3 yi3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wang2/lao3 shi1/jue2 de5/li4 na4/ke2 yi3/zuo4/shen2 me5 ?",
+            "de": "Was könnte Lena laut Herrn Wang werden?"
+          },
+          "options": [
+            {
+              "id": "h4-cv11-q2a",
+              "zh": "做老师。",
+              "words": [
+                "做|zuo4",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "zuo4/lao3 shi1 .",
+              "de": "Lehrerin."
+            },
+            {
+              "id": "h4-cv11-q2b",
+              "zh": "做翻译。",
+              "words": [
+                "做|zuo4",
+                "翻译|fan1 yi4"
+              ],
+              "spoken": "zuo4/fan1 yi4 .",
+              "de": "Übersetzerin."
+            },
+            {
+              "id": "h4-cv11-q2c",
+              "zh": "开包子店。",
+              "words": [
+                "开|kai1",
+                "包子|bao1 zi5",
+                "店|dian4"
+              ],
+              "spoken": "kai1/bao1 zi5/dian4 .",
+              "de": "Einen Baozi-Laden aufmachen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "祝贺|zhu4 he4",
+            "获得|huo4 de2",
+            "实在|shi2 zai4",
+            "分数|fen1 shu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

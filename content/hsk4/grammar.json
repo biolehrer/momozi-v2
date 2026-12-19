@@ -2797,6 +2797,261 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g270",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 274",
+      "title": "Vielleicht: 说不定",
+      "summary": "说不定 (shuōbudìng) heißt „vielleicht, gut möglich“: 明天说不定会下雨。 Morgen regnet es vielleicht.",
+      "explain": [
+        "说不定 steht wie 也许 vor dem Verb oder am Satzanfang: 说不定他已经睡了。 Es klingt mündlicher als 也许, oft so, als rechne man fast damit.",
+        "Am Satzende heißt 还说不定 (hái shuōbudìng) „das ist noch nicht sicher, das weiß man noch nicht“: 明天地铁人多不多，还说不定。",
+        "Wörtlich heißt es „man kann es nicht sicher sagen“. Das 不 in der Mitte wird leicht gesprochen."
+      ],
+      "patterns": [
+        {
+          "form": "说不定 + Verb …",
+          "de": "vielleicht …"
+        },
+        {
+          "form": "说不定 + Subjekt + Verb …",
+          "de": "vielleicht …"
+        },
+        {
+          "form": "…，还说不定 (hái shuōbudìng)",
+          "de": "das ist noch nicht sicher"
+        }
+      ],
+      "examples": [
+        "h4-l48-s15",
+        "h4-l48-s16",
+        "h4-l48-s17",
+        "h4-l48-s18"
+      ],
+      "pitfalls": [
+        "„Er sagt es nicht“ heißt 他不说, nicht 他说不定: 说不定 heißt immer „vielleicht“ oder „nicht sicher“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g271",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 250",
+      "title": "Sehr und noch mehr: 十分, 更加, 稍微, 尤其, 多么",
+      "summary": "Diese Wörter stehen vor einem Adjektiv oder Verb und sagen, wie stark etwas ist: 十分 „äußerst“, 更加 „noch mehr“, 稍微 „ein bisschen“, 尤其 „vor allem“, 多么 „wie (sehr)!“.",
+      "explain": [
+        "十分 ist wie 非常 „sehr, äußerst“, nur etwas gehobener: 她十分着急。",
+        "更加 ist ein stärkeres 更 „noch (mehr)“ und steht gern vor zweisilbigen Wörtern: 她更加紧张了。",
+        "稍微, kurz auch 稍, heißt „ein bisschen“. Danach steht meist 一点儿 oder 一下: 稍微休息一下, 稍早一点儿.",
+        "尤其 hebt einen Teil hervor, oft als 尤其是: 听力的题尤其难。",
+        "多么 steht im Ausruf, oft mit einer Partikel am Ende: 多么好啊 (duōme hǎo a)!"
+      ],
+      "patterns": [
+        {
+          "form": "十分 / 更加 + Adjektiv",
+          "de": "äußerst / noch mehr …"
+        },
+        {
+          "form": "稍微 + Adjektiv / Verb + 一点儿 / 一下",
+          "de": "ein bisschen …"
+        },
+        {
+          "form": "…，尤其(是) + Teil",
+          "de": "vor allem …"
+        },
+        {
+          "form": "多么 + Adjektiv …!",
+          "de": "wie …!"
+        }
+      ],
+      "examples": [
+        "h4-l49-s22",
+        "h4-l49-s23",
+        "h4-l49-s24",
+        "h4-l49-s25"
+      ],
+      "pitfalls": [
+        "稍微 steht selten allein vor dem Adjektiv: 稍微大了一点儿, nicht nur 稍微大.",
+        "多么 gehört in den Ausruf; in einer normalen Aussage steht 很 oder 十分."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g272",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 257",
+      "title": "Was denn nun? 究竟, 到底, 确实",
+      "summary": "到底 und 究竟 machen eine Frage nachdrücklich, „denn nun, eigentlich“: 考试到底怎么样？ 确实 bestätigt, „wirklich, tatsächlich“: 听力确实很难。",
+      "explain": [
+        "到底 und 究竟 stehen vor dem Verb oder vor dem Subjekt, in einer Frage mit Fragewort oder mit „Verb 不 Verb“: 成绩到底什么时候出来？ 究竟 klingt etwas gehobener.",
+        "Mit 吗 am Ende gehen sie nicht: nicht 你到底去吗？, sondern 你到底去不去？",
+        "确实 heißt „wirklich, tatsächlich“ und bestätigt, was man selbst sagt oder was ein anderer gesagt hat: 你说的确实对。"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 到底 / 究竟 + Fragewort …？",
+          "de": "was / wie … denn nun?"
+        },
+        {
+          "form": "到底 / 究竟 + Verb 不 Verb？",
+          "de": "… denn nun oder nicht?"
+        },
+        {
+          "form": "确实 + Adjektiv / Verb",
+          "de": "wirklich, tatsächlich"
+        }
+      ],
+      "examples": [
+        "h4-l50-s01",
+        "h4-l50-s02",
+        "h4-l50-s03",
+        "h4-l50-s04",
+        "h4-l50-s05"
+      ],
+      "pitfalls": [
+        "Kein 吗 nach 到底 und 究竟: 你到底去不去？"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g273",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 257",
+      "title": "Gar nicht und genau richtig: 并不, 正好",
+      "summary": "并 vor 不 oder 没 verstärkt die Verneinung, „gar nicht, keineswegs“: 阅读并不难。 正好 heißt „genau richtig“ oder „zufällig gerade“: 时间也正好。",
+      "explain": [
+        "并不 und 并没有 widersprechen einer Erwartung: Man dachte, es sei schwer, aber 阅读并不难。",
+        "正好 hinter dem Ding heißt „passt genau“: 这双鞋我穿正好。 Vor dem Verb heißt es „zufällig gerade“: 浩然正好来了。",
+        "并 steht direkt vor 不 oder 没. Ohne Verneinung heißt 并 im geschriebenen Text „und“."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 并 + 不 / 没(有) + …",
+          "de": "gar nicht, keineswegs"
+        },
+        {
+          "form": "… + 正好",
+          "de": "passt genau"
+        },
+        {
+          "form": "Subjekt + 正好 + Verb",
+          "de": "zufällig gerade"
+        }
+      ],
+      "examples": [
+        "h4-l50-s15",
+        "h4-l50-s16",
+        "h4-l50-s17",
+        "h4-l50-s18"
+      ],
+      "pitfalls": [
+        "并 allein verneint nicht: „gar nicht schwer“ heißt 并不难."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g274",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 273",
+      "title": "Mehr als genug: 有的是",
+      "summary": "有的是 (yǒudeshì) heißt „reichlich vorhanden, jede Menge“: 别着急，时间有的是。 Keine Eile, wir haben jede Menge Zeit.",
+      "explain": [
+        "有的是 steht am Satzende hinter dem Ding (时间有的是) oder davor, hinter der Person, die es hat (我有的是时间).",
+        "Es ist mündlich und klingt gelassen: Davon gibt es genug, keine Sorge.",
+        "Nicht verwechseln mit 有的 „manche“: 有的人 heißt „manche Leute“, 人有的是 „Leute gibt es genug“."
+      ],
+      "patterns": [
+        {
+          "form": "Ding + 有的是",
+          "de": "davon gibt es reichlich"
+        },
+        {
+          "form": "Person + 有的是 + Ding",
+          "de": "jemand hat jede Menge …"
+        }
+      ],
+      "examples": [
+        "h4-l50-s30",
+        "h4-l50-s31",
+        "h4-l50-s33"
+      ],
+      "pitfalls": [
+        "有的是 sagt „genug davon“, nicht „es ist da“: „Das Buch ist da“ heißt 书在这儿."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g275",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 285",
+      "title": "Kein Grund zu: 没有什么好难过的",
+      "summary": "没有什么好 + Verb + 的 heißt „es gibt keinen Grund zu …“: 已经通过了，没有什么好难过的。 Du hast bestanden, da gibt es nichts, worüber man traurig sein müsste.",
+      "explain": [
+        "好 heißt hier „Grund, Anlass haben zu“. Danach stehen Wörter für Gefühle oder Handlungen: 难过, 担心, 怕, 着急, 说.",
+        "Kurz sagt man auch 没什么好 … 的: 没什么好说的。",
+        "Als Frage mit 有 klingt es wie ein Einwand: 这有什么好怕的？ „Wovor soll man da Angst haben?“"
+      ],
+      "patterns": [
+        {
+          "form": "没(有)什么好 + Verb + 的",
+          "de": "es gibt keinen Grund zu …"
+        },
+        {
+          "form": "有什么好 + Verb + 的？",
+          "de": "wozu denn …?"
+        }
+      ],
+      "examples": [
+        "h4-l51-s23",
+        "h4-l51-s24",
+        "h4-l51-s25"
+      ],
+      "pitfalls": [
+        "Das 的 am Ende gehört dazu: 没有什么好担心的, nicht 没有什么好担心."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g276",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die HSK-Prüfung",
+      "summary": "Die HSK, 汉语水平考试 (Hànyǔ Shuǐpíng Kǎoshì), ist die Prüfung für Chinesisch als Fremdsprache. Mit dem neuen Standard „HSK 3.0“ hat sie neun Stufen statt sechs.",
+      "explain": [
+        "Die Stufen 1 bis 3 gelten als Anfängerstufen, 4 bis 6 als Mittelstufe, 7 bis 9 als Fortgeschrittene. Stufe 4 gilt als sprachliche Grundvoraussetzung für ein Studium in China.",
+        "Der neue Standard erschien im November 2025; am 31. Januar 2026 wurde die neue Prüfung zum ersten Mal erprobt, an Prüfungszentren in 168 Ländern. Wer Stufe 3 bis 6 ablegt, meldet sich zugleich für die mündliche Prüfung an.",
+        "Man meldet sich im Netz an und schreibt je nach Prüfungszentrum auf Papier oder am Computer. Das Zeugnis gilt zwei Jahre. Im Jahr 2025 wurde die HSK über 800 000-mal abgelegt."
+      ],
+      "patterns": [
+        {
+          "form": "我通过了考试 (wǒ tōngguòle kǎoshì)",
+          "de": "Ich habe die Prüfung bestanden."
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }
