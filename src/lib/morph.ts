@@ -117,6 +117,8 @@ export interface FunnelShape {
   bottomWidth: number
   bottomX: number
   bottomRadius: number
+  /** wie weit sich die Seiten in der Mitte nach außen wölben (px, negativ: eingeschnürt), für das Wabbeln */
+  bulge?: number
 }
 
 export function funnelShape(
@@ -203,6 +205,30 @@ export function inertia(centers: number[], dt: number, o = INERTIA): number[] {
   })
 }
 
+/**
+ * Wabbeln wie Gelee: Die Form folgt ihrem eigenen Wachsen mit Verzug. Wächst sie schnell in die Breite, bleibt sie
+ * schmaler und höher und schnürt sich an den Seiten ein; hält das Wachsen an, schwingt sie mehrmals gedämpft über
+ * (breiter und flacher, Seiten gewölbt) und kommt zur Ruhe. `gain`: Ausschlag je px/ms Breitenzuwachs, `max`: höchster
+ * Ausschlag, `response`/`damping`: Feder (wenig Dämpfung, damit es sichtbar nachschwingt), `bow`: Wölbung der Seiten
+ * je Ausschlag, als Anteil der Breite.
+ */
+export const JELLY = { gain: 0.035, max: 0.12, response: 0.3, damping: 0.28, bow: 0.22 }
+
+/** Ausschlag je Schritt aus der Breite je Schritt (`dt` ms Abstand); positiv höher und schmaler */
+export function wobble(widths: number[], dt: number, o = JELLY): number[] {
+  const k = ((2 * Math.PI) / o.response) ** 2 / 1e6
+  const c = (4 * Math.PI * o.damping) / o.response / 1e3
+  let x = 0
+  let v = 0
+  return widths.map((w, i) => {
+    const rate = i ? (w - widths[i - 1]) / dt : 0
+    const target = Math.max(-o.max, Math.min(o.max, o.gain * Math.abs(rate)))
+    v += (-k * (x - target) - c * v) * dt
+    x += v * dt
+    return Math.max(-o.max, Math.min(o.max, x))
+  })
+}
+
 /** die Form um ihre Mitte gedehnt (`s` > 0 länger und schmaler, < 0 kürzer und breiter), Fläche etwa gleich */
 export function stretchShape(f: FunnelShape, s: number): FunnelShape {
   if (!s) return f
@@ -246,7 +272,8 @@ export function fitIndex(shapes: FunnelShape[], btn: Box, tolerance = 1) {
 /** halbe Breite und Mitte in der Höhe `t` (0 oben … 1 unten): oben parallel zum Knopf, weich zum Rumpf geweitet */
 export function funnelProfile(f: FunnelShape, t: number) {
   const k = smooth(t)
-  return { half: lerp(f.topWidth, f.bottomWidth, k) / 2, x: lerp(f.topX, f.bottomX, k) }
+  const bow = f.bulge ? f.bulge * Math.sin(Math.PI * Math.min(1, Math.max(0, t))) : 0
+  return { half: Math.max(0, lerp(f.topWidth, f.bottomWidth, k) / 2 + bow), x: lerp(f.topX, f.bottomX, k) }
 }
 
 /** Umriss als SVG-Pfad, oben und unten mit runden Ecken */
