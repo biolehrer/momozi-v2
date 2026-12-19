@@ -114,6 +114,11 @@
     const path = document.createElementNS(svgNs, 'path')
     // die Fläche geht in Farbe und Rand vom Fenster in den Knopf über; am Ende ist sie der Knopf
     const paint = getComputedStyle(from.querySelector<HTMLElement>(':scope > .fold-skin') ?? from)
+    // Zeilen einer Liste sind selbst durchsichtig: die Form nimmt dann die Fläche an, auf der sie liegen, ohne Rand,
+    // sonst schiene der Knopf schon durch, bevor die Form in ihm angekommen ist
+    const clear = isClear(paint.backgroundColor)
+    const fill = clear ? surfaceOf(from) : paint.backgroundColor
+    const edge = clear ? fill : paint.borderTopColor
     const mix = (a: string, b: string, t: number) => `color-mix(in srgb, ${a} ${round(100 - t * 100)}%, ${b})`
     path.setAttribute('stroke-width', own.borderTopWidth)
     // der Schatten des Fensters wandert mit der Form und vergeht, während sie zum Knopf wird
@@ -226,7 +231,11 @@
       return { band, frames }
     })
     // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
-    const fades = inner.map((c) => String(round(out ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(c, 0.82, 0.97))))
+    // Ein einzelner Knopf liegt oft weit vom Fenster (am Handy unten) und ist so breit wie es: Dort vergeht der Inhalt
+    // erst, wenn die ganze Form klein wird, sonst bliebe eine leere Fläche stehen
+    const fades = inner.map((c, i) =>
+      String(round(out ? (inRow ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(whole[i], 0.55, 0.85)) : 1 - ramp(c, 0.82, 0.97))),
+    )
     const labels = whole.map((c) => ({ transform: `scale(${round(0.6 + 0.4 * ramp(c, 0.6, 1))})`, opacity: String(round(ramp(c, 0.8, 0.98))) }))
     label.style.willChange = 'transform, opacity'
     let shadeOff = steps + 1
@@ -236,8 +245,8 @@
       shade.setAttribute('d', paths[k])
       // sobald das echte Fenster darunter liegt, wirft es den Schatten selbst (sonst läge er kurz doppelt)
       shade.style.opacity = k >= shadeOff ? '0' : String(round(1 - ramp(whole[k], 0.4, 0.95)))
-      path.style.fill = mix(own.backgroundColor, paint.backgroundColor, t)
-      path.style.stroke = mix(own.borderTopColor, paint.borderTopColor, t)
+      path.style.fill = mix(own.backgroundColor, fill, t)
+      path.style.stroke = mix(own.borderTopColor, edge, t)
       for (const { band, frames } of bands) {
         band.style.transform = frames[k]
         band.style.opacity = fades[k]
@@ -285,6 +294,15 @@
     return { duration: total }
   }
   let drawing = 0
+  const isClear = (color: string) => /rgba\(.*,\s*0\)|transparent/.test(color)
+  /** die erste deckende Hintergrundfarbe vom Element aufwärts */
+  function surfaceOf(el: HTMLElement) {
+    for (let e: HTMLElement | null = el; e; e = e.parentElement) {
+      const c = getComputedStyle(e).backgroundColor
+      if (!isClear(c)) return c
+    }
+    return getComputedStyle(document.body).backgroundColor
+  }
   /** ab welchem Bild beide Kanten ruhen (beim Öffnen, nach dem Überschwingen) */
   function restIndex(top: number[], bottom: number[]) {
     for (let i = top.length - 1; i >= 0; i--) if (Math.abs(top[i]) > 0.007 || Math.abs(bottom[i]) > 0.007) return Math.min(top.length - 1, i + 1)
@@ -333,7 +351,7 @@
     // Haut in der Farbe des Knopfs: deckt am Anfang das Fenster, verblasst, während es wächst
     const skin = document.createElement('span')
     skin.className = 'morph-skin'
-    if (!/rgba\(.*,\s*0\)|transparent/.test(paint.backgroundColor)) skin.style.background = paint.backgroundColor
+    if (!isClear(paint.backgroundColor)) skin.style.background = paint.backgroundColor
     node.append(skin)
     node.classList.add('morphing')
     // der Knopf bleibt stehen und tritt gedämpft zurück, bis das Fenster in ihn zurückläuft
@@ -383,6 +401,8 @@
   function restore() {
     return () => {
       if (origin) origin.style.opacity = origin.style.display = origin.style.visibility = ''
+      gapAnim?.cancel()
+      gapAnim = undefined
     }
   }
   /**
@@ -617,8 +637,50 @@
     const r = el.getBoundingClientRect()
     return { left: r.left, top: r.top, width: r.width, height: r.height }
   }
-  /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen in seine Lücke; sonst bleibt sein Platz frei */
+  /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen als Feder-Kette in seine Lücke (slideRow) */
   let inRow = false
+  /**
+   * Jeder andere Knopf: Seine Lücke schließt sich federnd (ein wenig darüber hinaus und zurück), sobald das Fenster
+   * sich gelöst hat; alles dahinter rückt mit, in Listen nach oben, in Reihen zur Seite. Das geht über einen negativen
+   * Außenabstand, so folgt auch der Rest der Seite ohne Sprung. Beim Schließen öffnet sie sich wieder, bis das
+   * Fenster ankommt.
+   */
+  const GAP = { close: springOf(0.42, 0.3), open: springOf(0.34, 0) }
+  let gapAnim: Animation | undefined
+  function gapAxis(el: HTMLElement) {
+    const p = el.parentElement ? getComputedStyle(el.parentElement) : null
+    const row = !!p && /flex/.test(p.display) && p.flexDirection.startsWith('row')
+    const gap = p ? parseFloat(row ? p.columnGap : p.rowGap) || 0 : 0
+    return row
+      ? { prop: 'marginRight' as const, size: el.offsetWidth + gap, row }
+      : { prop: 'marginBottom' as const, size: el.offsetHeight + gap, row }
+  }
+  function gapFrames(sp: Spring, from: number, to: number) {
+    const n = Math.max(12, Math.round(sp.ms / 16))
+    return Array.from({ length: n + 1 }, (_, i) => from + (to - from) * sp.ease(i / n))
+  }
+  function closeGap(el: HTMLElement) {
+    gapAnim?.cancel()
+    const { prop, size } = gapAxis(el)
+    const base = parseFloat(getComputedStyle(el)[prop]) || 0
+    gapAnim = el.animate(
+      gapFrames(GAP.close, base, base - size).map((v) => ({ [prop]: `${v}px` })),
+      { duration: GAP.close.ms, delay: liftMs(FOLD.in), easing: 'linear', fill: 'forwards' },
+    )
+  }
+  function openGap(el: HTMLElement, ms: number) {
+    if (!gapAnim) return
+    const { prop, size } = gapAxis(el)
+    // noch zu (die Animation hält den negativen Abstand): daraus die Ruhelage
+    const base = (parseFloat(getComputedStyle(el)[prop]) || 0) + size
+    gapAnim.cancel()
+    gapAnim = el.animate(
+      gapFrames(GAP.open, base - size, base).map((v) => ({ [prop]: `${v}px` })),
+      { duration: Math.max(120, ms), easing: 'linear', fill: 'forwards' },
+    )
+    const a = gapAnim
+    a.finished.then(() => a === gapAnim && (a.cancel(), (gapAnim = undefined)), () => {})
+  }
   let shown: ReturnType<typeof setTimeout> | undefined
   function come(node: HTMLElement) {
     origin = opener()
@@ -631,7 +693,10 @@
       const o = origin
       clearTimeout(shown)
       if (inRow) slideRow(o, () => (o.style.display = 'none'))
-      else o.style.visibility = 'hidden'
+      else {
+        o.style.visibility = 'hidden'
+        closeGap(o)
+      }
       return t
     }
     if (origin && !still()) return morph(node, origin, false)
@@ -648,12 +713,13 @@
     if (folding && origin?.isConnected) {
       const o = origin
       const r = o.getBoundingClientRect()
-      if (r.width && r.bottom > 0 && r.top < innerHeight) {
-        // der Knopf ist wieder da, sobald das Fenster ganz in ihm angekommen ist
-        shown = setTimeout(() => (o.style.visibility = ''), foldArrival().ms)
-        return morph(node, o, true, true)
-      }
+      // die Lücke öffnet sich wieder, bis das Fenster ankommt; der Knopf zeigt sich, wenn die Fläche zu ihm wird
+      // (funnel blendet ihn dort ein)
+      const land = foldArrival().ms
+      openGap(o, land)
+      const b = o.getBoundingClientRect()
       o.style.visibility = ''
+      if (b.width && b.bottom > 0 && b.top < innerHeight) return morph(node, o, true, true)
     }
     if (origin?.isConnected && !still()) {
       const r = origin.getBoundingClientRect()
