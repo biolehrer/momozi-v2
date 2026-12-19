@@ -189,11 +189,12 @@ export function rollPull(dx: number, atStart: boolean, atEnd: boolean): { dir: -
 }
 
 /**
- * Gegen versehentliches Weiterblättern beim schnellen Wischen: Die Rolle muss vor dem Aufsetzen schon eine Weile am Ende
- * gestanden haben (`rest`, ms), „Loslassen“ gilt erst, wenn der Finger so weit gezogen ist und dort `hold` ms ruhig
- * bleibt (langsamer als `flick` px/ms), und wer beim Loslassen noch schneller als `flick` wischt, blättert nicht.
+ * Gegen versehentliches Weiterblättern beim schnellen Wischen: Die Rolle muss vor dem Aufsetzen schon kurz am Ende
+ * gestanden haben (`rest`, ms; wer sie gerade erst dorthin gewischt hat, blättert nicht), „Loslassen“ gilt nur, solange
+ * der Finger langsamer als `flick` px/ms ist, nach `hold` ms, und wer im vollen Schwung loslässt, blättert nicht. Ein
+ * gewöhnlicher Zug (zügig ziehen und loslassen) muss gehen; nur ein echter Schnellwisch ist zu schnell.
  */
-export const PULL_GUARD = { rest: 300, hold: 150, flick: 0.5 }
+export const PULL_GUARD = { rest: 250, hold: 0, flick: 1.2 }
 
 /** Stand die Rolle beim Aufsetzen schon lange genug am Rand? `lastScroll`: Zeit des letzten Scroll-Ereignisses */
 export function pullRested(lastScroll: number, now: number): boolean {
@@ -214,10 +215,13 @@ export function pullReady(since: number | null, now: number): boolean {
   return since !== null && now - since >= PULL_GUARD.hold
 }
 
-/** Tempo des Fingers (px/ms) aus den Punkten der letzten `span` ms; `pts` mit Zeit `t` und Lage `x`, ältester zuerst */
-export function fingerSpeed(pts: { t: number; x: number }[], span = 80): number {
+/**
+ * Tempo des Fingers (px/ms) aus den Punkten der letzten `span` ms; `pts` mit Zeit `t` und Lage `x`, ältester zuerst.
+ * Liegt der letzte Punkt mehr als `span` ms vor `now`, steht der Finger: 0.
+ */
+export function fingerSpeed(pts: { t: number; x: number }[], now = Infinity, span = 80): number {
   const last = pts[pts.length - 1]
-  if (!last) return 0
+  if (!last || (now !== Infinity && now - last.t > span)) return 0
   const first = pts.find((p) => last.t - p.t <= span) ?? last
   return last.t > first.t ? (last.x - first.x) / (last.t - first.t) : 0
 }

@@ -770,28 +770,30 @@
       if (e.touches.length !== 1 || busy) return
       const max = el.scrollWidth - el.clientWidth
       // wer die Rolle gerade erst an den Rand gewischt hat (oder sie noch gleitet), blättert nicht gleich weiter
-      const rested = pullRested(lastScroll, e.timeStamp)
+      const now = performance.now()
+      const rested = pullRested(lastScroll, now)
       pullFrom = {
         x: e.touches[0].clientX,
         y: e.touches[0].clientY,
         atStart: rested && el.scrollLeft <= 1,
         atEnd: rested && el.scrollLeft >= max - 1,
       }
-      trail = [{ t: e.timeStamp, x: e.touches[0].clientX }]
+      trail = [{ t: now, x: e.touches[0].clientX }]
       calm = null
     }
-    const scroll = (e: Event) => {
-      if (!pullFrom) lastScroll = e.timeStamp
+    const scroll = () => {
+      if (!pullFrom) lastScroll = performance.now()
     }
     /** „Loslassen“ erst nach kurzem ruhigem Halten; hält der Finger still, kommen keine Ereignisse, darum ein Wecker */
     const settle = (share: number, speed: number, now: number) => {
       calm = pullCalm(calm, share, speed, now)
       const ready = pullReady(calm, now)
       clearTimeout(calmTimer)
-      if (calm !== null && !ready)
+      // noch nicht so weit (Halten) oder zu schnell: nachsehen, sobald der Finger ruht, auch ohne neue Ereignisse
+      if (share >= 1 && !ready)
         calmTimer = window.setTimeout(() => {
-          if (pullFrom && pull.dir) settle(pull.share, 0, performance.now())
-        }, calm + PULL_GUARD.hold - now + 5)
+          if (pullFrom && pull.dir) settle(pull.share, fingerSpeed(trail, performance.now()), performance.now())
+        }, calm === null ? 90 : calm + PULL_GUARD.hold - now + 5)
       if (ready && !pull.ready) haptic('tap')
       if (ready !== pull.ready) pull = { ...pull, ready }
     }
@@ -802,16 +804,16 @@
       // nur ein deutlich waagerechter Zug zählt
       const flat = Math.abs(dx) > 1.5 * Math.abs(e.touches[0].clientY - pullFrom.y)
       const next = pullUnit(r.dir) && flat ? r : { dir: 0 as const, share: 0 }
-      trail.push({ t: e.timeStamp, x: e.touches[0].clientX })
+      const now = performance.now()
+      trail.push({ t: now, x: e.touches[0].clientX })
       if (trail.length > 12) trail.shift()
       pull = { ...next, ready: pull.ready && next.share >= 1 }
-      settle(next.share, fingerSpeed(trail), e.timeStamp)
+      settle(next.share, fingerSpeed(trail, now), now)
     }
-    const touchEnd = (e: TouchEvent) => {
+    const touchEnd = () => {
       const r = pull
-      // noch im Schwung losgelassen: das war ein Wisch, kein Ziehen
-      const last = trail[trail.length - 1]
-      const flung = last && e.timeStamp - last.t < 60 && Math.abs(fingerSpeed(trail)) >= PULL_GUARD.flick
+      // im vollen Schwung losgelassen: das war ein Wisch, kein Ziehen
+      const flung = Math.abs(fingerSpeed(trail, performance.now())) >= PULL_GUARD.flick
       pullFrom = null
       clearTimeout(calmTimer)
       calm = null

@@ -243,16 +243,14 @@ describe('Schutz vor versehentlichem Weiterblättern', () => {
     expect(pullRested(1000, 1000 + PULL_GUARD.rest)).toBe(true)
     expect(pullRested(1000, 1100)).toBe(false)
   })
-  it('„Loslassen“ erst nach ruhigem Halten', () => {
-    let since = pullCalm(null, 1, 0.1, 1000)
+  it('ein gewöhnlicher zügiger Zug gilt', () => {
+    const since = pullCalm(null, 1, -0.8, 1000)
     expect(since).toBe(1000)
-    since = pullCalm(since, 1, 0.1, 1050)
-    expect(since).toBe(1000)
-    expect(pullReady(since, 1050)).toBe(false)
+    expect(pullCalm(since, 1, -0.5, 1050)).toBe(1000)
     expect(pullReady(since, 1000 + PULL_GUARD.hold)).toBe(true)
   })
   it('ein schneller Wisch oder zu kurzer Zug setzt neu an', () => {
-    expect(pullCalm(1000, 1, -2, 1100)).toBe(null)
+    expect(pullCalm(1000, 1, -PULL_GUARD.flick, 1100)).toBe(null)
     expect(pullCalm(1000, 0.9, 0, 1100)).toBe(null)
     expect(pullReady(null, 5000)).toBe(false)
   })
@@ -266,5 +264,8 @@ describe('Schutz vor versehentlichem Weiterblättern', () => {
     expect(fingerSpeed(pts)).toBeCloseTo(-80 / 80)
     expect(fingerSpeed([])).toBe(0)
     expect(fingerSpeed([{ t: 5, x: 3 }])).toBe(0)
+    // steht der Finger still, kommen keine Punkte mehr: Tempo 0
+    expect(fingerSpeed(pts, 180 + 81)).toBe(0)
+    expect(fingerSpeed(pts, 200)).toBeCloseTo(-1)
   })
 })
