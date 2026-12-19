@@ -30,6 +30,7 @@
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
   import { liquid, pickIndex, rubber, shapeOf } from '../lib/liquid'
   import { still } from '../lib/motion'
+  import { haptic } from '../lib/haptics'
 
   /** Stufe in der Vorschau: folgt dem Regler schon beim Ziehen */
   let shown = $state<TextSize>(app.settings.textSize)
@@ -104,7 +105,10 @@
       }
       const c = centers()
       drop.set({ x: rubber(inTrack(e.clientX) + grab.off, c[0], c[last], track.clientWidth * 0.3), held: true, lift: 1 })
-      shown = textSizeAt(nearest())
+      const next = textSizeAt(nearest())
+      // an jeder Stufe eine Rast (kurzes Vibrieren, wo das Gerät es kann)
+      if (next !== shown) haptic('tap')
+      shown = next
     }
     const up = (e: PointerEvent) => {
       if (!grab || e.pointerId !== grab.id) return

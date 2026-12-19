@@ -84,6 +84,7 @@
   }
   /* Reiter mittig unter der Kopfzeile; passen sie nicht, lassen sie sich wischen */
   .tabs {
+    --unpicked: var(--muted);
     display: flex;
     gap: 4px;
     width: fit-content;
