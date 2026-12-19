@@ -32,16 +32,26 @@
 //     auf eines davon; jedes Wort lässt sich mit der Pinyin-Tastatur tippen (`typeable`: ihre Leiste kennt nur Zeichen
 //     aus den HSK-Listen, also keine Namen); weitere richtige Fassungen (`alt`) sind Listen erlaubter, tippbarer
 //     Wortschlüssel ohne Satzzeichen, verschieden vom Satz und voneinander
+//   - HSK 4: vier Antworten (A–D) statt drei, wo der Teil es sagt (ExamPart.choices). Hören 1: Gespräche aus zwei bis
+//     vier Zeilen. Hören 2 und Lesen 2, zweiter Block: zu jedem Text genau zwei Fragen, die zweite ohne eigenen Text (say
+//     bzw. text fehlt). Lesen 2: Texte bis EXAM_TEXT_LINES_LONG Zeilen
+//   - Satzteile in den Text (readFill, HSK 4 Lesen 3, ohne Beispiel): der Text in Stücken (`text`), je Lücke eine Aufgabe
+//     mit ihrer Stelle (`at`, aufsteigend, zwei Lücken nie direkt hintereinander) und dem passenden Satzteil (`answer`);
+//     so viele Satzteile wie Lücken, jeder passt in genau eine, und die Lösungen stehen nicht der Reihe nach (A, B, C)
+//   - Text schreiben (writeText, HSK 4 Schreiben 2, ohne Beispiel): eine Aufgabe mit Thema und EXAM_TEXT_SENTENCES
+//     Sätzen, jeder geprüft wie beim Satz schreiben (bis EXAM_TEXT_SENTENCE_WORDS Wörter), zusammen mindestens
+//     EXAM_TEXT_HAN Zeichen wie der Aufsatz der Prüfung
 import type { Word } from '../../src/lib/types.ts'
 import { VARIANTS } from './zerlegung.ts'
-import { blockSize, EXAM_FORMS, EXAM_ITEMS, examLayout, type ExamForm } from '../../src/lib/exam.ts'
+import { blockSize, EXAM_FORMS, examLayout, hasExample, partSize, type ExamForm, type ExamPart } from '../../src/lib/exam.ts'
 import { checkReviewed, type Problems } from './rules.ts'
 
 type Obj = Record<string, unknown>
 const isObj = (v: unknown): v is Obj => !!v && typeof v === 'object' && !Array.isArray(v)
 
-/** Zeilen je Text in Lesen Teil 4 */
+/** Zeilen je Text in Lesen Teil 4 (HSK 4 Lesen 2: EXAM_TEXT_LINES_LONG) */
 export const EXAM_TEXT_LINES = 2
+export const EXAM_TEXT_LINES_LONG = 4
 /** Felder einer Zeile (wie TextLine, ohne Sprecher) und einer Zeile zum Hören */
 export const EXAM_LINE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
 export const EXAM_HEARD_FIELDS = [...EXAM_LINE_FIELDS, 'voice']
@@ -82,6 +92,12 @@ export const EXAM_DIALOG_LINES = 2
 export const EXAM_LONG_DIALOG_LINES = 4
 /** Wörter eines Satzes zum Schreiben (Satz schreiben) */
 export const EXAM_SENTENCE_WORDS = { min: 3, max: 12 } as const
+/** Text schreiben (HSK 4): Sätze, Wörter je Satz, Zeichen zusammen (die Prüfung verlangt mindestens 80) */
+export const EXAM_TEXT_SENTENCES = { min: 4, max: 5 } as const
+export const EXAM_TEXT_SENTENCE_WORDS = { min: 3, max: 16 } as const
+export const EXAM_TEXT_HAN = 80
+/** Gespräch in HSK 4 Hören 1: zwei bis vier Zeilen */
+export const EXAM_DIALOG_LINES_HSK4 = { min: 2, max: 4 } as const
 
 const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['id', 'example', 'items', 'reviewed'],
@@ -96,6 +112,8 @@ const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   writePart: ['id', 'options', 'example', 'items', 'reviewed'],
   writeChar: ['id', 'example', 'items', 'reviewed'],
   writeSentence: ['id', 'example', 'items', 'reviewed'],
+  readFill: ['id', 'text', 'options', 'items', 'reviewed'],
+  writeText: ['id', 'items', 'reviewed'],
 }
 const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['ask', 'options', 'answer'],
@@ -110,6 +128,8 @@ const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   writePart: ['word', 'char', 'shown', 'place', 'answer'],
   writeChar: ['line', 'gap', 'char'],
   writeSentence: ['line', 'word', 'alt'],
+  readFill: ['at', 'answer'],
+  writeText: ['topic', 'lines'],
 }
 
 const PLACES = ['left', 'right', 'top', 'bottom']
@@ -171,10 +191,10 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     return o
   }
 
-  /** drei Antworten A–C mit verschiedenen Zeichen und die Stelle der richtigen */
-  function threeOptions(it: Obj, where: string) {
+  /** drei Antworten A–C (HSK 4: vier, A–D) mit verschiedenen Zeichen und die Stelle der richtigen */
+  function ownOptions(it: Obj, where: string, n: number) {
     const opts = Array.isArray(it.options) ? it.options : []
-    if (opts.length !== 3) problems.push(`${where}: genau 3 Antworten (options), nicht ${opts.length}`)
+    if (opts.length !== n) problems.push(`${where}: genau ${n} Antworten (options), nicht ${opts.length}`)
     const zh = opts.map((o, j) => line(o, `${where} options[${j}]`, false)?.zh)
     if (new Set(zh).size !== zh.length) problems.push(`${where}: zwei Antworten lauten gleich`)
     if (!Number.isInteger(it.answer) || (it.answer as number) < 0 || (it.answer as number) >= opts.length)
@@ -193,13 +213,21 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   function eachOnce(picks: (number | undefined)[], n: number, where: string, what: string) {
     if (picks.some((a) => a === undefined || a < 0 || a >= n)) problems.push(`${where}: answer muss die Stelle ${what} sein (0 bis ${n - 1})`)
     else if (new Set(picks).size !== picks.length || picks.length !== n)
-      problems.push(`${where}: Jede der ${n} Wahlen (A–F) passt zu genau einer Aufgabe (eine davon das Beispiel)`)
+      problems.push(
+        n === EXAM_SET_CHOICES
+          ? `${where}: Jede der ${n} Wahlen (A–F) passt zu genau einer Aufgabe (eine davon das Beispiel)`
+          : `${where}: Jede der ${n} Wahlen (A–${'ABCDEF'[n - 1] ?? '?'}) passt zu genau einer Aufgabe`,
+      )
   }
 
-  /** Gespräch aus zwei (oder `n`) Zeilen, die Stimmen wechseln sich ab (Hören 3; HSK 2 Hören 2 und 3; HSK 3 Hören 1 und 2) */
-  function dialog(it: Obj, where: string, n = EXAM_DIALOG_LINES) {
+  /**
+   * Gespräch aus zwei (oder `n` bis `max`) Zeilen, die Stimmen wechseln sich ab (Hören 3; HSK 2 Hören 2 und 3; HSK 3
+   * Hören 1 und 2; HSK 4 Hören 1)
+   */
+  function dialog(it: Obj, where: string, n = EXAM_DIALOG_LINES, max = n) {
     const lines = Array.isArray(it.lines) ? it.lines : []
-    if (lines.length !== n) problems.push(`${where}: ein Gespräch hat ${n} Zeilen (lines), nicht ${lines.length}`)
+    if (lines.length < n || lines.length > max)
+      problems.push(`${where}: ein Gespräch hat ${n === max ? n : `${n} bis ${max}`} Zeilen (lines), nicht ${lines.length}`)
     const heard = lines.map((l, j) => line(l, `${where} lines[${j}]`, true))
     const voices = heard.map((l) => l?.voice)
     if (voices.some((v, j) => j > 0 && v && v === voices[j - 1]))
@@ -229,7 +257,45 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     return true
   }
 
-  function item(form: ExamForm, it: unknown, where: string, block: number, prev?: unknown): number | undefined {
+  /**
+   * Satz zum Tippen (Satz und Text schreiben): Wortzahl, jedes Wort tippbar, weitere richtige Fassungen (`alt`); gibt die
+   * Wortschlüssel des Satzes zurück
+   */
+  function typedLine(l: Obj | undefined, alt: unknown, where: string, size: { min: number; max: number }): string[] {
+    const words = l && Array.isArray(l.words) ? (l.words as unknown[]).filter((k): k is string => typeof k === 'string') : []
+    const n = words.length
+    if (n < size.min || n > size.max) problems.push(`${where}: ${size.min} bis ${size.max} Wörter, nicht ${n}`)
+    const untypeable = (ks: readonly string[]) => (ctx.typeable ? ks.filter((k) => !ctx.typeable!(k)) : [])
+    for (const k of untypeable(words)) problems.push(`${where}: „${k}“ lässt sich mit der Pinyin-Tastatur nicht tippen (nur Zeichen aus den HSK-Listen)`)
+    const alts = alt === undefined ? [] : Array.isArray(alt) ? alt : [null]
+    const seen = new Set([words.join(' ')])
+    alts.forEach((a, j) => {
+      const at = `${where} alt ${j + 1}`
+      if (!Array.isArray(a) || !a.length || !a.every((k) => typeof k === 'string' && ctx.words.has(k)))
+        return void problems.push(`${at}: eine Liste von Wortschlüsseln (ohne Satzzeichen)`)
+      const ks = a as string[]
+      for (const k of ks.filter((k) => !ctx.allowed(k))) problems.push(`${at}: „${k}“ ist bis zum Abschlusstest nicht gelernt`)
+      for (const k of untypeable(ks)) problems.push(`${at}: „${k}“ lässt sich mit der Pinyin-Tastatur nicht tippen`)
+      if (seen.has(ks.join(' '))) problems.push(`${at}: wiederholt den Satz oder eine andere Fassung`)
+      seen.add(ks.join(' '))
+    })
+    return words
+  }
+
+  /**
+   * HSK 4, zweiter Block von Hören 2 und Lesen 2: zu jedem Text genau zwei Fragen; die zweite hat keinen eigenen Text
+   * (Feld `own`: say oder text). Das Beispiel steht für sich und hat einen Text
+   */
+  function pairs(items: unknown[], own: string, where: string) {
+    items.forEach((it, j) => {
+      const has = isObj(it) && it[own] !== undefined
+      if (j % 2 === 0 && !has) problems.push(`${where} items[${j}]: ${own} fehlt (zu jedem Text genau zwei Fragen, die erste mit dem Text)`)
+      if (j % 2 === 1 && has) problems.push(`${where} items[${j}]: zweite Frage zum Text davor, ohne eigenen ${own}`)
+    })
+    if (items.length % 2) problems.push(`${where}: zu jedem Text genau zwei Fragen (gerade Zahl von Aufgaben)`)
+  }
+
+  function item(form: ExamForm, it: unknown, where: string, block: number, part: ExamPart, prev?: unknown): number | undefined {
     if (!isObj(it)) {
       problems.push(`${where}: keine Aufgabe`)
       return undefined
@@ -239,22 +305,25 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       case 'hearWord':
       case 'hearReply':
         line(it.ask, `${where} ask`, true)
-        threeOptions(it, where)
+        ownOptions(it, where, part.choices)
         return undefined
       case 'hearMatch':
         dialog(it, where)
         return Number.isInteger(it.answer) ? (it.answer as number) : -1
       case 'hearQuestion': {
-        const say = line(it.say, `${where} say`, true)
+        // zweite Frage zum selben Text: nur in HSK 4 im zweiten Block (die Abfolge prüft pairs)
+        const second = it.say === undefined && level >= 4 && block === 2 && isObj(prev)
+        const say = second ? (isObj(prev) && isObj(prev.say) ? prev.say : undefined) : line(it.say, `${where} say`, true)
         const ask = question(it.ask, where)
         if (say && ask && say.voice && say.voice === ask.voice) problems.push(`${where}: Aussage und Frage sprechen wie in der Prüfung verschiedene Stimmen`)
-        threeOptions(it, where)
+        ownOptions(it, where, part.choices)
         return undefined
       }
       case 'hearTalk':
-        dialog(it, where, level >= 3 && block === 2 ? EXAM_LONG_DIALOG_LINES : EXAM_DIALOG_LINES)
+        if (level >= 4) dialog(it, where, EXAM_DIALOG_LINES_HSK4.min, EXAM_DIALOG_LINES_HSK4.max)
+        else dialog(it, where, level >= 3 && block === 2 ? EXAM_LONG_DIALOG_LINES : EXAM_DIALOG_LINES)
         question(it.ask, where)
-        threeOptions(it, where)
+        ownOptions(it, where, part.choices)
         return undefined
       case 'writePart': {
         const ok = wordKey(it.word, `${where} word`)
@@ -287,28 +356,30 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         return undefined
       }
       case 'writeSentence': {
-        const l = line(it.line, `${where} line`, false)
-        const words = l && Array.isArray(l.words) ? (l.words as unknown[]).filter((k): k is string => typeof k === 'string') : []
-        const n = words.length
-        if (n < EXAM_SENTENCE_WORDS.min || n > EXAM_SENTENCE_WORDS.max)
-          problems.push(`${where}: ${EXAM_SENTENCE_WORDS.min} bis ${EXAM_SENTENCE_WORDS.max} Wörter, nicht ${n}`)
-        if (!Number.isInteger(it.word) || (it.word as number) < 0 || (it.word as number) >= n) problems.push(`${where}: word muss eine Stelle in words sein (ab 0)`)
-        const untypeable = (ks: readonly string[]) => (ctx.typeable ? ks.filter((k) => !ctx.typeable!(k)) : [])
-        for (const k of untypeable(words)) problems.push(`${where}: „${k}“ lässt sich mit der Pinyin-Tastatur nicht tippen (nur Zeichen aus den HSK-Listen)`)
-        const alts = it.alt === undefined ? [] : Array.isArray(it.alt) ? it.alt : [null]
-        const seen = new Set([words.join(' ')])
-        alts.forEach((a, j) => {
-          const at = `${where} alt ${j + 1}`
-          if (!Array.isArray(a) || !a.length || !a.every((k) => typeof k === 'string' && ctx.words.has(k)))
-            return void problems.push(`${at}: eine Liste von Wortschlüsseln (ohne Satzzeichen)`)
-          const ks = a as string[]
-          for (const k of ks.filter((k) => !ctx.allowed(k))) problems.push(`${at}: „${k}“ ist bis zum Abschlusstest nicht gelernt`)
-          for (const k of untypeable(ks)) problems.push(`${at}: „${k}“ lässt sich mit der Pinyin-Tastatur nicht tippen`)
-          if (seen.has(ks.join(' '))) problems.push(`${at}: wiederholt den Satz oder eine andere Fassung`)
-          seen.add(ks.join(' '))
-        })
+        const words = typedLine(line(it.line, `${where} line`, false), it.alt, where, EXAM_SENTENCE_WORDS)
+        if (!Number.isInteger(it.word) || (it.word as number) < 0 || (it.word as number) >= words.length)
+          problems.push(`${where}: word muss eine Stelle in words sein (ab 0)`)
         return undefined
       }
+      case 'writeText': {
+        if (typeof it.topic !== 'string' || !it.topic.trim()) problems.push(`${where}: topic fehlt (das Thema, deutsch)`)
+        const lines = Array.isArray(it.lines) ? it.lines : []
+        if (lines.length < EXAM_TEXT_SENTENCES.min || lines.length > EXAM_TEXT_SENTENCES.max)
+          problems.push(`${where}: ${EXAM_TEXT_SENTENCES.min} bis ${EXAM_TEXT_SENTENCES.max} Sätze (lines), nicht ${lines.length}`)
+        let han = 0
+        lines.forEach((x, j) => {
+          const w = `${where} lines[${j}]`
+          if (!isObj(x)) return void problems.push(`${w}: kein Satz ({ line, alt })`)
+          problems.push(...unknownFields(x, ['line', 'alt']).map((u) => `${w}: ${u}`))
+          const l = line(x.line, `${w} line`, false)
+          typedLine(l, x.alt, w, EXAM_TEXT_SENTENCE_WORDS)
+          if (l && typeof l.zh === 'string') han += [...l.zh].filter(isHan).length
+        })
+        if (han < EXAM_TEXT_HAN) problems.push(`${where}: zusammen ${han} Zeichen, mindestens ${EXAM_TEXT_HAN} wie der Aufsatz der Prüfung`)
+        return undefined
+      }
+      case 'readFill':
+        return Number.isInteger(it.answer) ? (it.answer as number) : -1
       case 'readMatch':
       case 'readReply':
         line(it.line, `${where} line`, false)
@@ -329,30 +400,57 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         return undefined
       }
       case 'readText': {
-        // zweite Frage zum selben Text: nur direkt nach einer Aufgabe mit eigenem Text, und nur in HSK 3 im zweiten Block
+        // zweite Frage zum selben Text: nur direkt nach einer Aufgabe mit eigenem Text, und nur ab HSK 3 im zweiten Block
         if (it.text === undefined) {
           if (!(level >= 3 && block === 2)) problems.push(`${where}: text fehlt`)
           else if (!isObj(prev) || prev.text === undefined) problems.push(`${where}: Ohne text gilt der Text der Aufgabe davor; die muss einen haben (zwei Fragen je Text)`)
         } else {
           const text = Array.isArray(it.text) ? it.text : []
-          if (text.length < 1 || text.length > EXAM_TEXT_LINES) problems.push(`${where}: text hat 1 bis ${EXAM_TEXT_LINES} Zeilen, nicht ${text.length}`)
+          const max = level >= 4 ? EXAM_TEXT_LINES_LONG : EXAM_TEXT_LINES
+          if (text.length < 1 || text.length > max) problems.push(`${where}: text hat 1 bis ${max} Zeilen, nicht ${text.length}`)
           text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
         }
         line(it.ask, `${where} ask`, false)
-        threeOptions(it, where)
+        ownOptions(it, where, part.choices)
         return undefined
       }
     }
   }
 
+  /** Lesen 3 in HSK 4: Text in Stücken, Lücken an aufsteigenden Stellen, je Lücke genau einer der Satzteile */
+  function checkFill(s: Obj, items: unknown[], picks: (number | undefined)[], size: number, where: string) {
+    const text = Array.isArray(s.text) ? s.text : []
+    if (!text.length) problems.push(`${where}: text fehlt (die Stücke des Texts ohne die Lücken)`)
+    text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
+    const opts = Array.isArray(s.options) ? s.options : []
+    if (opts.length !== size) problems.push(`${where}: genau ${size} Satzteile (options), so viele wie Lücken, nicht ${opts.length}`)
+    const zh = opts.map((o, j) => line(o, `${where} options[${j}]`, false)?.zh)
+    if (new Set(zh).size !== zh.length) problems.push(`${where}: zwei Satzteile lauten gleich`)
+    let last = -1
+    items.forEach((it, j) => {
+      if (!isObj(it)) return
+      const at = it.at
+      if (!Number.isInteger(at) || (at as number) < 0 || (at as number) > text.length)
+        return void problems.push(`${where} items[${j}]: at muss eine Stelle im Text sein (0 bis ${text.length}: nach so vielen Stücken)`)
+      if ((at as number) <= last) problems.push(`${where} items[${j}]: Die Lücken stehen in Reihenfolge, mit Text dazwischen (at steigt)`)
+      last = at as number
+    })
+    eachOnce(picks, opts.length, where, 'des passenden Satzteils in options')
+    if (picks.length > 1 && picks.every((a, j) => a === j)) problems.push(`${where}: Die Lösungen stehen der Reihe nach (A, B, C …); die Satzteile mischen`)
+  }
+
   for (const part of layout.parts) {
     const form = part.form
     const list = data[form]
-    if (!Array.isArray(list) || list.length < part.blocks) {
+    // Teile mit eigenen Sätzen je Block: Die Blöcke prüft die Schleife darunter
+    if (!Array.isArray(list) || (!part.byBlock && list.length < part.blocks)) {
+      const ex = hasExample(form) ? 'Beispiel und ' : ''
       problems.push(
-        part.blocks > 1
-          ? `${form}: mindestens ${part.blocks} Sätze (der Teil hat ${part.blocks * EXAM_ITEMS} Aufgaben, je Block ein Satz mit Beispiel und ${EXAM_ITEMS} Aufgaben)`
-          : `${form}: mindestens ein Satz (Beispiel und ${EXAM_ITEMS} Aufgaben)`,
+        part.byBlock
+          ? `${form}: je Block ein Satz (der Teil hat ${partSize(part)} Aufgaben)`
+          : part.blocks > 1
+            ? `${form}: mindestens ${part.blocks} Sätze (der Teil hat ${partSize(part)} Aufgaben, je Block ein Satz mit ${ex}${blockSize(part, 0)} Aufgaben)`
+            : `${form}: mindestens ein Satz (${ex}${blockSize(part, 0)} Aufgaben)`,
       )
       if (!Array.isArray(list)) continue
     }
@@ -375,9 +473,14 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       else problems.push(...checkReviewed(s.reviewed, ctx.today).map((x) => `${where}: ${x}`))
       const items = Array.isArray(s.items) ? s.items : []
       if (items.length !== size) problems.push(`${where}: genau ${size} Aufgaben (items), nicht ${items.length}`)
-      const all = [s.example, ...items]
+      // ohne Beispiel (HSK 4 Lesen 3 und Schreiben 2) nur die Aufgaben
+      const ex = hasExample(form) ? 1 : 0
+      const all = ex ? [s.example, ...items] : items
+      const label = (j: number) => (j < ex ? 'example' : `items[${j - ex}]`)
       // das Beispiel steht für sich: Eine Aufgabe ohne eigenen Text (zweite Frage) folgt nur auf eine Aufgabe
-      const picks = all.map((it, j) => item(form, it, `${where} ${j ? `items[${j - 1}]` : 'example'}`, block as number, j > 1 ? all[j - 1] : undefined))
+      const picks = all.map((it, j) => item(form, it, `${where} ${label(j)}`, block as number, part, j > ex ? all[j - 1] : undefined))
+      if (level >= 4 && block === 2 && (form === 'hearQuestion' || form === 'readText')) pairs(items, form === 'hearQuestion' ? 'say' : 'text', where)
+      if (form === 'readFill') checkFill(s, items, picks, size, where)
 
       if (form === 'hearMatch' || form === 'readMatch') {
         sixOptions(s, where, 'Wörter')

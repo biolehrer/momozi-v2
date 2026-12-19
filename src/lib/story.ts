@@ -18,6 +18,7 @@ import { wordHelps } from './text-shape.ts'
 export function storyKind(form: TextForm | undefined): { name: string; icon: IconName } {
   if (form === 'nachricht') return { name: 'Nachricht', icon: 'phone' }
   if (form === 'aushang') return { name: 'Aushang', icon: 'notice' }
+  if (form === 'artikel') return { name: 'Zeitungsartikel', icon: 'newspaper' }
   return { name: 'Geschichte', icon: 'book' }
 }
 

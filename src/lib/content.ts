@@ -332,10 +332,12 @@ export const TEXT_LOOKS: readonly TextLook[] = ['title', 'sign']
 
 /**
  * Alltagstext als Spielart der Geschichte (ab HSK 3): nachricht – eine Nachricht im Chat, jeder Absatz eine Sprechblase,
- * darüber der Name (`sender`); aushang – ein Zettel am Schwarzen Brett, mit Überschrift und Unterschrift (`look`)
+ * darüber der Name (`sender`); aushang – ein Zettel am Schwarzen Brett, mit Überschrift und Unterschrift (`look`), auch
+ * eine Anzeige (招聘启事) oder Hinweise; artikel – ein Zeitungsartikel (ab HSK 4) mit Schlagzeile (`look: title`), Absätzen
+ * und Autorzeile (`look: sign`)
  */
-export type TextForm = 'nachricht' | 'aushang'
-export const TEXT_FORMS: readonly TextForm[] = ['nachricht', 'aushang']
+export type TextForm = 'nachricht' | 'aushang' | 'artikel'
+export const TEXT_FORMS: readonly TextForm[] = ['nachricht', 'aushang', 'artikel']
 
 /** Geschichte, Gespräch oder Podcast */
 export interface ReadingText {
@@ -405,15 +407,21 @@ export interface ExamHearMatch {
   answer: number
 }
 
-/** Hören Teil 4: eine kurze Aussage hören, dann die Frage dazu („问：…“), die Antwort aus drei wählen */
+/**
+ * Hören Teil 4: eine kurze Aussage hören, dann die Frage dazu („问：…“), die Antwort aus drei wählen (HSK 4: vier). Ohne
+ * `say`: zweite Frage zum Text der Aufgabe davor (HSK 4 Hören 2, zweiter Block: ein längerer Text mit zwei Fragen)
+ */
 export interface ExamHearQuestion {
-  say: HeardLine
+  say?: HeardLine
   ask: HeardLine
   options: TextLine[]
   answer: number
 }
 
-/** Hören Teil 3 in HSK 2: ein kurzes Gespräch aus zwei Zeilen (zwei Stimmen), dann die Frage dazu („问：…“), die Antwort aus drei wählen */
+/**
+ * Hören Teil 3 in HSK 2: ein kurzes Gespräch aus zwei Zeilen (zwei Stimmen), dann die Frage dazu („问：…“), die Antwort
+ * aus drei wählen (HSK 4 Hören 1: aus vier, das Gespräch zwei bis vier Zeilen)
+ */
 export interface ExamHearTalk {
   lines: HeardLine[]
   ask: HeardLine
@@ -444,8 +452,9 @@ export interface ExamReadGap {
 }
 
 /**
- * Lesen Teil 4 (HSK 3: Teil 3): ein kurzer Text aus einer oder zwei Zeilen, eine Frage dazu (★), die Antwort aus drei
- * wählen. Ohne `text`: zweite Frage zum Text der Aufgabe davor (HSK 3, zweiter Block)
+ * Lesen Teil 4 (HSK 3: Teil 3, HSK 4: Teil 2): ein kurzer Text aus einer oder zwei Zeilen (HSK 4: bis vier), eine Frage
+ * dazu (★), die Antwort aus drei wählen (HSK 4: vier). Ohne `text`: zweite Frage zum Text der Aufgabe davor (ab HSK 3,
+ * zweiter Block)
  */
 export interface ExamReadText {
   text?: TextLine[]
@@ -487,6 +496,26 @@ export interface ExamWriteSentence {
   alt?: string[][]
 }
 
+/**
+ * HSK 4 Lesen 3, eine Lücke im Text: Sie steht nach den ersten `at` Stücken des Texts (0: ganz vorn), richtig ist der
+ * Satzteil `answer` aus den Wahlen des Satzes
+ */
+export interface ExamReadFill {
+  at: number
+  answer: number
+}
+
+/**
+ * HSK 4 Schreiben 2 (in der Prüfung ein kurzer Aufsatz, mindestens 80 Zeichen): eine deutsche Vorgabe aus vier oder fünf
+ * Sätzen zu einem Thema, man tippt sie Satz für Satz mit der Pinyin-Tastatur. Jeder Satz wird wie in Schreiben 1
+ * gewertet (er selbst oder eine Fassung aus `alt`)
+ */
+export interface ExamWriteText {
+  /** Thema wie in der Prüfung, deutsch („Meine schönste Reise“) */
+  topic: string
+  lines: { line: TextLine; alt?: string[][] }[]
+}
+
 /** ein Satz einer Aufgabenform: ein Beispiel (vorgelöst wie auf dem Prüfungsbogen) und fünf Aufgaben */
 export interface ExamSet<I> {
   id: string
@@ -519,6 +548,30 @@ export interface ExamFile {
   writeChar?: ExamSet<ExamWriteChar>[]
   /** ab HSK 3: Satz tippen */
   writeSentence?: ExamSet<ExamWriteSentence>[]
+  /**
+   * ab HSK 4: Satzteile in die Lücken eines Texts (Lesen 3). Ohne Beispiel wie in der Prüfung: `text` sind die Stücke des
+   * Texts ohne die Lücken, `options` die Satzteile (A–C, A–D), jeder passt in genau eine Lücke
+   */
+  readFill?: ExamFillSet[]
+  /** ab HSK 4: einen kurzen Text tippen (Schreiben 2); ein Satz hat genau eine Aufgabe und kein Beispiel */
+  writeText?: ExamTextSet[]
+}
+
+/** Satz von Lesen 3 in HSK 4 (Satzteile in einen Text): ohne Beispiel */
+export interface ExamFillSet {
+  id: string
+  block?: number
+  text: TextLine[]
+  options: TextLine[]
+  items: ExamReadFill[]
+  reviewed?: Reviewed
+}
+
+/** Satz von Schreiben 2 in HSK 4 (kurzen Text tippen): eine Aufgabe, ohne Beispiel */
+export interface ExamTextSet {
+  id: string
+  items: ExamWriteText[]
+  reviewed?: Reviewed
 }
 
 /**

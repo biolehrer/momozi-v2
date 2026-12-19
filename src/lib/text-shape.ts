@@ -4,7 +4,7 @@
 //
 // Ab HSK 3 werden die Texte länger: mehr Raum für die Begebenheit, ihre Wendung und die Reaktionen, nicht mehr Themen.
 // Geschichten gliedern sich in Absätze, und eine der Fragen auf Chinesisch fragt nach einem ganzen Abschnitt wie Lesen
-// Teil 3 der Prüfung.
+// Teil 3 der Prüfung. HSK 4 verlängert sie noch einmal um etwa die Hälfte.
 import type { NodeKind } from './content.ts'
 
 export type TextKind = Exclude<NodeKind, 'training'>
@@ -74,6 +74,18 @@ const BANDS: readonly Band[] = [
     },
     // Aushang oder Nachricht: kurz wie die echten, mit Überschrift und Unterschrift; Aufgaben wie die Geschichte
     alltag: { lines: [4, 10], han: [60, 200], paras: [1, 3], tasks: 6, zh: [2, 2], zhSpan: 1 },
+  },
+  {
+    // HSK 4: noch einmal etwa anderthalbmal so lang, eine Aufgabe mehr nach Geschichte und Podcast, eine Worthilfe mehr.
+    // Alltagstexte werden länger (Anzeige, Zeitungsartikel, Hinweise für Prüflinge)
+    from: 4,
+    helps: 6,
+    shapes: {
+      geschichte: { lines: [12, 16], han: [260, 400], paras: [3, 4], tasks: 7, zh: [2, 2], zhSpan: 1 },
+      gespraech: { lines: [12, 18], tasks: 7, zh: [2, 2], zhSpan: 1, roleLines: 5 },
+      podcast: { lines: [18, 26], han: [350, 500], tasks: 8, zh: [2, 2], zhSpan: 1 },
+    },
+    alltag: { lines: [6, 14], han: [120, 300], paras: [1, 4], tasks: 7, zh: [2, 2], zhSpan: 1 },
   },
 ]
 

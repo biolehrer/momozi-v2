@@ -32,6 +32,13 @@ import {
   sentenceForms,
   typedRight,
   textOf,
+  sayOf,
+  fillPieces,
+  textResult,
+  typedLines,
+  joinTyped,
+  hasExample,
+  EXAM_TEXT_WRONG_MAX,
 } from './exam'
 import { makeRng } from './rng'
 
@@ -565,5 +572,140 @@ describe('Abschlusstest HSK 3', () => {
     // getippter Text nur bei Aufgaben „Satz schreiben“ (60–64 sind Zeichen schreiben)
     expect(resumeExam({ ...typed, typed: { 60: '好' } }, 'h3-l51', file, L3)).toBeNull()
     expect(resumeExam({ ...typed, typed: { 66: 5 } }, 'h3-l51', file, L3)).toBeNull()
+  })
+})
+
+describe('Abschlusstest HSK 4', () => {
+  const L4 = EXAM_LAYOUTS[4]
+  const n = (k: number) => Array.from({ length: k }, (_, i) => i)
+  const four = (id: string) => 'abcd'.split('').map((c) => line(`${id}${c}`))
+  const set = <T>(id: string, make: (i: number) => T, size: number, block?: number) => ({
+    id,
+    ...(block ? { block } : {}),
+    example: make(0),
+    items: n(size).map((i) => make(i + 1)),
+  })
+  const typing = (id: string, zh: string, words: string[]) => ({ line: { id, zh, words, spoken: '', de: 'x' } })
+  // Text schreiben: vier Sätze, der zweite auch umgestellt richtig
+  const essay = {
+    topic: 'Mein Wochenende',
+    lines: [
+      typing('wt-1', '我们明天见面。', ['我们|wo3 men5', '明天|ming2 tian1', '见|jian4', '面|mian4']),
+      { ...typing('wt-2', '我很忙。', ['我|wo3', '很|hen3', '忙|mang2']), alt: [['我|wo3', '太|tai4', '忙|mang2']] },
+      typing('wt-3', '你好。', ['你|ni3', '好|hao3']),
+      typing('wt-4', '谢谢。', ['谢谢|xie4 xie5']),
+    ],
+  }
+  const file: ExamFile = {
+    level: 4,
+    hearWord: [],
+    hearReply: [],
+    hearMatch: [],
+    readMatch: [],
+    readReply: [],
+    hearTalk: ['h4-pt-ht1', 'h4-pt-ht2'].map((id) =>
+      set(id, (i) => ({ lines: [heard(`${id}-${i}a`), heard(`${id}-${i}b`, 'm')], ask: heard(`${id}-${i}q`), options: four(`${id}-${i}`), answer: 3 }), 7),
+    ),
+    hearQuestion: [
+      set('h4-pt-hq1', (i) => ({ say: heard(`hq1-${i}s`), ask: heard(`hq1-${i}q`, 'm'), options: four(`hq1-${i}`), answer: 0 }), 10),
+      set('h4-pt-hq2', (i) => ({ ...(i % 2 ? { say: heard(`hq2-${i}s`) } : {}), ask: heard(`hq2-${i}q`, 'm'), options: four(`hq2-${i}`), answer: 1 }), 8, 2),
+    ],
+    readGap: [
+      { ...set('h4-pt-rg1', (i) => ({ line: { ...line(`rg1-${i}`), words: [`${i}|x`] }, gap: 0 }), 5), options: n(6).map((i) => `${i}|x`) },
+      { ...set('h4-pt-rg2', (i) => ({ before: line(`rg2-${i}b`), line: { ...line(`rg2-${i}`), words: [`${i}|x`] }, gap: 0 }), 5, 2), options: n(6).map((i) => `${i}|x`) },
+    ],
+    readText: [
+      set('h4-pt-rt1', (i) => ({ text: [line(`rt1-${i}t`)], ask: line(`rt1-${i}q`), options: four(`rt1-${i}`), answer: 2 }), 9),
+      set('h4-pt-rt2', (i) => ({ ...(i % 2 ? { text: [line(`rt2-${i}t`)] } : {}), ask: line(`rt2-${i}q`), options: four(`rt2-${i}`), answer: 2 }), 6, 2),
+    ],
+    readFill: [
+      { id: 'h4-pt-rf1', text: n(3).map((i) => line(`rf1-t${i}`)), options: n(3).map((i) => line(`rf1-o${i}`)), items: [{ at: 0, answer: 1 }, { at: 1, answer: 2 }, { at: 3, answer: 0 }] },
+      {
+        id: 'h4-pt-rf2',
+        block: 2,
+        text: n(4).map((i) => line(`rf2-t${i}`)),
+        options: n(4).map((i) => line(`rf2-o${i}`)),
+        items: [1, 2, 3, 4].map((at, i) => ({ at, answer: (i + 2) % 4 })),
+      },
+    ],
+    writeSentence: [set('h4-pt-ws1', (i) => ({ ...typing(`ws-${i}`, '你好。', ['你|ni3', '好|hao3']), word: 1 }), 5)],
+    writeText: [{ id: 'h4-pt-wt1', items: [essay] }],
+  }
+  const tasks = examTasks(L4)
+  const sets = pickSets(file, L4, undefined, makeRng(5))!
+
+  it('sieben Teile wie im Musterheft: 70 Aufgaben, Hören 32, Lesen 32, Schreiben 6', () => {
+    expect(L4.parts.map((p) => `${p.form} ${partSize(p)}`)).toEqual([
+      'hearTalk 14',
+      'hearQuestion 18',
+      'readGap 10',
+      'readText 15',
+      'readFill 7',
+      'writeSentence 5',
+      'writeText 1',
+    ])
+    expect(tasks).toHaveLength(70)
+    expect(sectionRange(L4, 'hoeren')).toEqual({ start: 0, end: 32 })
+    expect(sectionRange(L4, 'lesen')).toEqual({ start: 32, end: 64 })
+    expect(sectionRange(L4, 'schreiben')).toEqual({ start: 64, end: 70 })
+    expect(readTime(L4)).toBe(55 * 60_000)
+    expect(examNeeded(70)).toBe(56)
+  })
+
+  it('Fenster vor jedem Teil und vor zweiten Blöcken, auch vor dem zweiten Text in Lesen 3', () => {
+    const starts = tasks.flatMap((_, i) => (startsPart(L4, i) ? [i] : []))
+    expect(starts).toEqual([0, 14, 24, 32, 37, 42, 51, 57, 60, 64, 69])
+    expect(hasExample('readFill')).toBe(false)
+    expect(hasExample('writeText')).toBe(false)
+    expect(hasExample('readText')).toBe(true)
+  })
+
+  it('jeder Block nimmt seinen Satz; Hören 1 braucht zwei Sätze zu sieben', () => {
+    expect(examReady(file, L4)).toBe(true)
+    expect(sets.hearQuestion2).toBe('h4-pt-hq2')
+    expect(sets.readFill).toBe('h4-pt-rf1')
+    expect(sets.readFill2).toBe('h4-pt-rf2')
+    expect(examReady({ ...file, hearTalk: file.hearTalk!.slice(0, 1) }, L4)).toBe(false)
+    expect(examReady({ ...file, writeText: [] }, L4)).toBe(false)
+  })
+
+  it('vier Antworten je Aufgabe; Hören 2 mit zweiter Frage zum Text davor', () => {
+    expect(choicesOf(file, sets, task('hearTalk', 3))).toHaveLength(4)
+    expect(solutionOf(file, sets, task('readText', 0))).toBe(2)
+    const items = file.hearQuestion[1].items
+    expect(sayOf(items, 0)?.id).toBe('hq2-1s')
+    expect(sayOf(items, 1)?.id).toBe('hq2-1s')
+    expect(sayOf(items, 2)?.id).toBe('hq2-3s')
+  })
+
+  it('Lesen 3: gemeinsame Satzteile, Lücken im Text an ihrer Stelle', () => {
+    const t = task('readFill', 1)
+    expect(choicesOf(file, sets, t).map((c) => (c as TextLine).id)).toEqual(['rf1-o0', 'rf1-o1', 'rf1-o2'])
+    expect(solutionOf(file, sets, t)).toBe(2)
+    expect(exampleSolution(file, sets, 'readFill')).toBe(-1)
+    const pieces = fillPieces(file.readFill![0]).map((p) => ('gap' in p ? `(${p.gap})` : p.line.id))
+    expect(pieces).toEqual(['(0)', 'rf1-t0', '(1)', 'rf1-t1', 'rf1-t2', '(2)'])
+  })
+
+  it('Text schreiben: jeder Satz wie Satz schreiben, höchstens ein Satz falsch', () => {
+    expect(EXAM_TEXT_WRONG_MAX).toBe(1)
+    expect(typedLines('a\nb', 4)).toEqual(['a', 'b', '', ''])
+    expect(joinTyped(['', '', ''])).toBe('')
+    expect(joinTyped(['我', '', '你好'])).toBe('我\n\n你好')
+    expect(textResult(essay, '我们明天见面\n我太忙\n你好\n谢谢')).toEqual({ right: [true, true, true, true], ok: true })
+    expect(textResult(essay, '我们明天见面\n我忙\n你好\n谢谢').ok).toBe(true)
+    expect(textResult(essay, '我们明天见面\n\n你\n谢谢')).toEqual({ right: [true, false, false, true], ok: false })
+    const t = task('writeText', 0)
+    expect(answerCount(file, sets, t)).toBe(2)
+    expect(isRight(file, sets, t, WRITE_RIGHT)).toBe(true)
+  })
+
+  it('Weitermachen behält den getippten Text', () => {
+    const state = { ...newExamState(L4, 'h4-l88', sets, false, 1), reached: 69, readLeft: 60_000, begun: true }
+    const typed = { ...state, answers: state.answers.map((a, i) => (i === 69 ? WRITE_WRONG : a)), typed: { 69: '我们明天见面\n\n你好' } }
+    expect(resumeExam(JSON.parse(JSON.stringify(typed)), 'h4-l88', file, L4)).toEqual({ ...typed, typed: { '69': '我们明天见面\n\n你好' } })
+    expect(resumeExam({ ...typed, typed: { 60: '好' } }, 'h4-l88', file, L4)).toBeNull()
+    const right = tasks.map((t) => solutionOf(file, sets, t))
+    expect(examResult(file, L4, { sets, answers: right })).toMatchObject({ correct: 70, passed: true })
   })
 })

@@ -10,6 +10,8 @@
   // bei geschlossener Tastatur weiter zur nächsten Aufgabe), Escape (Tastatur zu). Anders als in der Übung nimmt die
   // Leertaste hier nur eindeutige Vorschläge (takeAllSure): Die Leiste ist gemischt, und im Test fiele ein Zufallsgriff
   // erst bei der Auswertung auf.
+  // In HSK 4 tippt man so auch einen kurzen Text Satz für Satz (writeText): ohne vorgegebenes Wort (`word` -1), die
+  // deutschen Sätze stehen darüber in der Liste des Tests (`prompt` aus), „Fertig“ führt zum nächsten Satz (`ondone`).
   import Hanzi from '../Hanzi.svelte'
   import ImeKeys from '../ImeKeys.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -27,7 +29,9 @@
     pinyin,
     active,
     seed,
+    prompt = true,
     onchange,
+    ondone,
   }: {
     item: ExamWriteSentence
     /** Stufe des Tests: Wörter bis hierhin kommen in der Leiste zuerst */
@@ -40,7 +44,11 @@
     active: boolean
     /** Startwert fürs Mischen der Leiste */
     seed: number
+    /** den deutschen Satz und das vorgegebene Wort zeigen (beim Text stehen die Sätze schon darüber) */
+    prompt?: boolean
     onchange: (text: string) => void
+    /** nach „Fertig“ (Tastatur zu); beim Text: weiter zum nächsten Satz */
+    ondone?: () => void
   } = $props()
 
   const data = course.data!
@@ -62,6 +70,13 @@
   let nudge = $state(false)
   let kbHeight = $state(0)
   let keys = $state<ImeKeys>()
+  let field = $state<HTMLButtonElement>()
+
+  // Beim Text (ohne eigene Vorgabe darüber) steht die Antwortzeile unter der Liste der Sätze: Sie rückt beim Tippen über
+  // die Tastatur, wie am Handy
+  $effect(() => {
+    if (open && !prompt && field && kbHeight) field.scrollIntoView({ block: 'center' })
+  })
 
   const barFor = (st: { committed: string; buf: string }) =>
     imeCandidates(st.buf, index, {
@@ -105,14 +120,15 @@
     requestAnimationFrame(() => (nudge = true))
   }
 
-  /** Fertig: erst ein Zeichen für das angefangene Pinyin wählen, dann schließt die Tastatur */
-  function done() {
+  /** Fertig: erst ein Zeichen für das angefangene Pinyin wählen, dann schließt die Tastatur (`next`: dann weiter) */
+  function done(next = true) {
     if (buf) {
       pointAtBar()
       return
     }
     keys?.stopRepeat()
     open = false
+    if (next) ondone?.()
   }
 
   function clear() {
@@ -135,7 +151,7 @@
     else if (k === 'Enter' || k === 'Escape') {
       if (e.repeat) return
       if (k === 'Escape') buf = ''
-      done()
+      done(k === 'Enter')
     } else return
     e.preventDefault()
     e.stopPropagation()
@@ -144,15 +160,19 @@
 
 <svelte:window onkeydowncapture={onkeydown} />
 
-<div class="prompt">
-  <p class="de-big">{item.line.de}</p>
-  <p class="given">
-    Mit dem Wort
-    <span class="word">{#if pinyin}<span class="word-py"><Pinyin s={givenHz} n={givenPy} /></span>{/if}<span class="word-hz" lang="zh-Hans"><Hanzi s={givenHz} n={givenPy} /></span></span>
-  </p>
-</div>
+{#if prompt}
+  <div class="prompt">
+    <p class="de-big">{item.line.de}</p>
+    {#if givenHz}
+      <p class="given">
+        Mit dem Wort
+        <span class="word">{#if pinyin}<span class="word-py"><Pinyin s={givenHz} n={givenPy} /></span>{/if}<span class="word-hz" lang="zh-Hans"><Hanzi s={givenHz} n={givenPy} /></span></span>
+      </p>
+    {/if}
+  </div>
+{/if}
 
-<button class="typed" class:open aria-label="Dein Satz{committed ? `: ${committed}` : ''}. Tippen zum Schreiben" onclick={() => (open = true)}>
+<button bind:this={field} class="typed" class:open aria-label="Dein Satz{committed ? `: ${committed}` : ''}. Tippen zum Schreiben" onclick={() => (open = true)}>
   {#if committed}<span class="t-hz" lang="zh-Hans">{committed}</span>{/if}
   {#if buf}<span class="t-py">{buf}</span>{/if}
   {#if open}<span class="caret" aria-hidden="true"></span>{/if}
@@ -183,7 +203,7 @@
         canErase={() => !!buf || !!committed}
         onspace={space}
         spaceHint="eindeutigen Vorschlag nehmen"
-        ongo={done}
+        ongo={() => done()}
       />
     </div>
   </div>

@@ -1455,7 +1455,7 @@
      Zeilenansicht (beim Lesen die Wörter, beim Nachlesen der ganze Satz); seine Übersetzung steht unter dem Absatz. -->
 {#snippet flowText(list: ReturnType<typeof textBlocks<TextLine>>)}
   {@const form = text?.form}
-  <div class="flow" class:sheet={form === 'aushang'} class:phone={form === 'nachricht'}>
+  <div class="flow" class:sheet={form === 'aushang'} class:phone={form === 'nachricht'} class:paper={form === 'artikel'}>
     {#if form === 'nachricht' && text?.sender}
       <div class="phone-head">
         <span class="avatar" aria-hidden="true">{[...text.sender.name].slice(-1)[0]}</span>
@@ -1468,7 +1468,7 @@
         <!-- Absatz: ein Fließtext; Überschrift und Unterschrift: jede Zeile für sich -->
         {#each b.look === 'para' ? [b.lines] : b.lines.map((l) => [l]) as row (row[0].id)}
         <p class="para-text">
-          {#if b.look === 'para' && !form}<span class="indent" aria-hidden="true"></span>{/if}
+          {#if b.look === 'para' && (!form || form === 'artikel')}<span class="indent" aria-hidden="true"></span>{/if}
           {#each row as line (line.id)}
             {@const h = helpOf(line)}
             <span class="anchor" id="line-{line.id}"></span>
@@ -1803,6 +1803,26 @@
     display: flex;
     flex-direction: column;
     gap: 4px;
+  }
+  /* Zeitungsartikel: ein Blatt ohne Klebestreifen, die Schlagzeile groß über einer doppelten Linie, Absätze mit Einzug */
+  .flow.paper {
+    margin: 6px 2px 0;
+    padding: 18px 14px 16px;
+    background: var(--surface);
+    border-radius: 2px;
+    box-shadow: var(--shadow-card);
+    gap: 14px;
+  }
+  .paper .block.title {
+    padding-bottom: 10px;
+    border-bottom: 3px double var(--line);
+  }
+  .paper .block.title :global(.sentence) {
+    --hz: 1.75rem;
+  }
+  .paper .block.sign .para-text {
+    justify-content: flex-start;
+    color: var(--muted);
   }
   /* Nachricht: Kopf mit Absender, jeder Absatz eine Sprechblase von links */
   .flow.phone {

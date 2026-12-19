@@ -1198,13 +1198,19 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
       expect(problems).toContain('Zeile h1-st01-02: Überschrift (look: title) nur am Anfang')
       c = withNodes()
       story(c).form = 'zettel'
-      expectProblem(c, 'form muss nachricht oder aushang sein')
+      expectProblem(c, 'form muss nachricht oder aushang oder artikel sein')
+      // Zeitungsartikel: Schlagzeile und Autorzeile wie im Aushang
+      c = withNodes()
+      story(c).form = 'artikel'
+      story(c).lines[0].look = 'title'
+      story(c).lines[2].look = 'sign'
+      expect(run(c).problems).toEqual([])
       c = withNodes()
       podcast(c).form = 'aushang'
       expectProblem(c, 'form (Alltagstext) gibt es nur in der Geschichte')
       c = withNodes()
       story(c).lines[2].look = 'sign'
-      expectProblem(c, 'Zeile h1-st01-03: look (Überschrift, Unterschrift) gibt es nur im Aushang (form: aushang)')
+      expectProblem(c, 'Zeile h1-st01-03: look (Überschrift, Unterschrift) gibt es nur im Aushang und im Zeitungsartikel (form: aushang, artikel)')
       c = withNodes()
       story(c).form = 'nachricht'
       expectProblem(c, 'sender fehlt (wer die Nachricht schickt: { name, de })')

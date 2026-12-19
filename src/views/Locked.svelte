@@ -20,6 +20,7 @@
     zeichen: ['Dieser Schritt', 'er'],
     nachricht: ['Diese Nachricht', 'sie'],
     aushang: ['Dieser Aushang', 'er'],
+    artikel: ['Dieser Zeitungsartikel', 'er'],
   }
   const step = $derived(target.kind === 'step' ? course.data?.steps.find((s) => s.id === target.id) : undefined)
   const name = $derived(

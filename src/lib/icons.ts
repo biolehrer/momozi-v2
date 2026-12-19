@@ -58,9 +58,11 @@ export const ICONS = {
   pencil: 'M7.05 12.71L15.36 4.4A1.75 1.75 0 0 1 17.83 4.4L19.6 6.17A1.75 1.75 0 0 1 19.6 8.64L11.29 16.95L5.28 18.72ZM7.05 12.71L11.29 16.95M13.77 5.99L18.01 10.23',
   dumbbell:
     'M8.5 12 15.5 12M6.5 5.5L7 5.5A1.5 1.5 0 0 1 8.5 7L8.5 17A1.5 1.5 0 0 1 7 18.5L6.5 18.5A1.5 1.5 0 0 1 5 17L5 7A1.5 1.5 0 0 1 6.5 5.5ZM17 5.5L17.5 5.5A1.5 1.5 0 0 1 19 7L19 17A1.5 1.5 0 0 1 17.5 18.5L17 18.5A1.5 1.5 0 0 1 15.5 17L15.5 7A1.5 1.5 0 0 1 17 5.5ZM3.5 8.5L4 8.5A1 1 0 0 1 5 9.5L5 14.5A1 1 0 0 1 4 15.5L3.5 15.5A1 1 0 0 1 2.5 14.5L2.5 9.5A1 1 0 0 1 3.5 8.5ZM20 8.5L20.5 8.5A1 1 0 0 1 21.5 9.5L21.5 14.5A1 1 0 0 1 20.5 15.5L20 15.5A1 1 0 0 1 19 14.5L19 9.5A1 1 0 0 1 20 8.5Z',
-  // Alltagstexte (Geschichte mit form): Nachricht im Chat (Handy mit Zeilen), Aushang (Zettel mit Klebestreifen)
+  // Alltagstexte (Geschichte mit form): Nachricht im Chat (Handy mit Zeilen), Aushang (Zettel mit Klebestreifen),
+  // Zeitungsartikel (Blatt mit Schlagzeile und Spalten)
   phone: 'M8 2.5h8A1.5 1.5 0 0 1 17.5 4v16a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5ZM9.5 7.5h5M9.5 11h3M11 18.5h2',
   notice: 'M5 5.5h14V21H5ZM9.5 3.5h5v4h-5ZM8.5 11.5h7M8.5 14.5h7M8.5 17.5h4',
+  newspaper: 'M4 4.5h16v15H4ZM7 8h10M7 11.5h4.5M7 14.5h4.5M7 17h4.5M14 11.5h3v5.5h-3Z',
   book: 'M12 7c-1.7-1.6-4.2-2.5-8-2.5V18c3.8 0 6.3.9 8 2.5 1.7-1.6 4.2-2.5 8-2.5V4.5c-3.8 0-6.3.9-8 2.5ZM12 7v13.5',
   chat:
     'M3.5 5.5A1.5 1.5 0 0 1 5 4h9a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 14 13H8.5L5 16v-3a1.5 1.5 0 0 1-1.5-1.5v-6ZM18 8.5h1.5A1.5 1.5 0 0 1 21 10v6a1.5 1.5 0 0 1-1.5 1.5H19v3l-3.5-3H11a1.5 1.5 0 0 1-1.5-1.5V15',
