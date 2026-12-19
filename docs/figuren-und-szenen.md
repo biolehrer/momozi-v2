@@ -382,15 +382,25 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Lena hat ihren Bachelor in Deutschland gemacht (das Fach bleibt offen) und überlegt, in Peking einen Master zu machen: einerseits für ihr Chinesisch, andererseits, um bei ihren Freunden zu bleiben. Für ein Stipendium zählen Noten und Chinesischniveau. Xinyi will auch einen Master machen. Entschieden hat sich noch keine von beiden.
 - Xinyi will in den Winterferien mit Lena nach Hamburg, Hamburg ansehen und Lenas Familie kennenlernen. Für das Visum braucht sie Formular, Foto, eine Bescheinigung der Uni und der Bank; Lenas Eltern haben einen Brief geschrieben, dass Xinyi bei ihnen wohnen kann. Nach zwei Wochen ist das Visum fertig.
 - Lena verlegt immer wieder ihren Studentenausweis, und Xinyi schimpft deshalb mit ihr.
+- Rolle 2 (Winterferien): Xinyi packt viel zu viel ein, darunter zwei große Pakete Tee für Lenas Eltern und ein großes Paket Essen von ihrer Mutter; Lena nimmt nur einen Rucksack mit. Haoran muss arbeiten und kommt nicht mit zum Flughafen.
+- Der Flug in Peking hat über eine Stunde Verspätung (Kultur-Karte „Reisen zum Frühlingsfest“). In Frankfurt bleiben zum Umsteigen nur vierzig Minuten; dreißig Sekunden vor dem Schließen der Tür sind sie am Flugzeug.
+- In Hamburg warten Lenas Eltern und ihre Schwester (16) am Ausgang; Lenas Bruder ist nicht dabei. Die Schwester hält ein großes Blatt mit Xinyis Namen in Zeichen. Xinyi ist zum ersten Mal in Deutschland und spricht ein wenig Deutsch, Lenas Mutter lobt sie dafür; Lenas Eltern sprechen kein Chinesisch. Die Schwester mag Xinyi und will Chinesisch lernen.
+- Vom Flughafen fahren sie gut eine Stunde mit Zug und U-Bahn, etwa fünfzehn Kilometer. Lenas Familie wohnt im dritten Stock ohne Aufzug und hat einen kleinen Hund. Xinyi trägt ihren Koffer selbst hinauf und lässt sich nicht helfen, auch nicht von Lenas Vater.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
 | Gute Vorsätze | Podcast „Nur ein Zeichen“ | Haoran liest im Podcast seine drei Vorsätze vor: jeden Tag laufen, nur einmal in der Woche Baozi, eine Freundin finden. Es sind dieselben wie letztes Jahr, nur steht statt 明年 jetzt 今年 da. An Neujahr sagte seine Mutter: „现在是明年了。“ Sein Traum ist ein Baozi-Laden, auch wenn er dann selbst keine isst. Xinyi wettet, dass er nächstes Jahr wieder ein Zeichen ändert. |
 | Weiterstudieren? | Gespräch „Alles interessant“ | Lena fragt im Büro der Fakultät, was man für einen Master braucht: Bachelor, eine gute HSK-Prüfung (sie macht sie im Juni). Welches Fach? Sie findet alles interessant, aber drei Master dauerten sechs bis neun Jahre. Sie will es sich überlegen und morgen wiederkommen, doch morgen ist Samstag; also heute Nachmittag. |
 | Ein Visum für Xinyi | Geschichte „Achtzig Fotos“ | Für Xinyis Visum fehlt nur ein Foto. Haoran macht im Park über achtzig Fotos, auf allen ist ein großer Baum zu sehen und Xinyi winzig klein. Im Fotoladen dauert es fünf Minuten, das Visum kommt nach zwei Wochen. Lena schickt ihrer Mutter eins von Haorans Fotos, und die fragt, welche davon Xinyi ist. Haoran erfährt davon nichts. |
+| Koffer packen | Podcast „Nur kleine Sachen“ | Am Abend vor dem Flug wiegt Xinyis Koffer achtundzwanzig Kilo, obwohl nur „kleine Sachen“ drin sind: Pullover, zehn Paar Socken, zwei große Pakete Tee. Am schwersten ist das Essen, das ihre Mutter eingepackt hat, weil sie das Essen in Deutschland nicht mag, ohne je dort gewesen zu sein. Haoran will helfen, es aufzuessen, und hat selbst noch ein Päckchen Baozi mitgebracht. |
+| Umsteigen in Frankfurt | Gespräch „Jedes Jahr knapp“ | Ein älterer Herr aus Peking fragt Lena nach dem Flug nach Hamburg. Er besucht dort jedes Jahr zum Frühlingsfest seinen Sohn, kennt den Weg und bleibt ruhig, obwohl er langsam geht. Sie kommen dreißig Sekunden vor dem Schließen an; er steigt jedes Jahr als Letzter ein. |
+| Angekommen | Geschichte „Ein halbes Zeichen“ | Lenas Schwester hat Xinyis Namen einen Abend lang geübt und auf ein großes Blatt geschrieben, daneben eine Katze. Beim zweiten Zeichen fehlt die linke Seite, weil sie sie für ein eigenes Zeichen hielt. Xinyi sagt nichts, lobt die Schrift, umarmt sie und nimmt das Blatt mit nach Peking. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
 - Haorans Vorsätze sind jedes Jahr dieselben; er ändert nur das Jahr. Seine Mutter erinnert ihn an Neujahr daran.
 - Lena macht die HSK-4-Prüfung im Juni; ihr Masterfach ist noch offen, sie interessiert sich für vieles.
 - Lenas Mutter hat ein Foto von Xinyi gesehen, auf dem man sie kaum erkennt.
+- Xinyis Mutter findet das Essen in Deutschland nicht gut, ohne dort gewesen zu sein, und packt ihr ein großes Paket Essen ein.
+- Ein älterer Herr aus Peking, den Lena beim Umsteigen in Frankfurt trifft, besucht jedes Jahr seinen Sohn in Hamburg.
+- Das Blatt mit Xinyis halbem Namen und der Katze daneben hebt Xinyi auf.

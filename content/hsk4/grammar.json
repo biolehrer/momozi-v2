@@ -164,6 +164,305 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g06",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 268",
+      "title": "Zahl, Adjektiv, Zählwort: 一大包, 一小杯",
+      "summary": "Zwischen Zahl und Zählwort kann 大 oder 小 stehen. Es sagt, wie groß die Menge oder der Behälter ist: 两大包中国茶 „zwei große Pakete chinesischer Tee“, 一小杯水 „ein kleines Glas Wasser“.",
+      "explain": [
+        "Das Adjektiv steht hier nicht vor dem Nomen, sondern direkt vor dem Zählwort: 一大碗面条 „eine große Schüssel Nudeln“. Meist sind es 大 und 小.",
+        "Ist klar, wovon die Rede ist, fällt das Nomen weg: 丽娜家里有衣服，她只带了一小包。 Lena hat zu Hause Kleidung, sie nimmt nur ein kleines Päckchen mit."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 大 + Zählwort + Nomen",
+          "de": "ein großes … (Menge, Behälter)"
+        },
+        {
+          "form": "Zahl + 小 + Zählwort + Nomen",
+          "de": "ein kleines …"
+        }
+      ],
+      "examples": [
+        "h4-l05-s10",
+        "h4-l05-s11",
+        "h4-l05-s12"
+      ],
+      "pitfalls": [
+        "很 und 的 stehen nicht dazwischen: 一大包, nicht 一很大包 oder 一大的包."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g07",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 296",
+      "title": "Schaffen oder nicht: 拿得了 (nádeliǎo), 拿不了 (nábuliǎo)",
+      "summary": "得了 (deliǎo) oder 不了 (buliǎo) hinter einem Verb sagt, ob man etwas schafft: 这么多东西，你拿得了吗？ Kannst du so viele Sachen tragen?",
+      "explain": [
+        "Das 了 (liǎo) heißt hier „bewältigen“ und klingt anders als die Partikel 了 (le). 拿得了 (nádeliǎo) heißt „tragen können“, 拿不了 (nábuliǎo) „nicht tragen können“, so wie 打得开 (dǎdekāi) „aufbekommen“ und 打不开 (dǎbukāi) „nicht aufbekommen“.",
+        "Oft geht es um eine Menge oder ein Gewicht: 吃得了 (chīdeliǎo) „so viel essen können“, 拿不了 (nábuliǎo) „nicht tragen können“. 不了 (buliǎo) kann auch heißen, dass etwas gar nicht möglich ist: 浩然明天要上班，去不了机场。",
+        "Gefragt wird mit 吗: 这么多毛衣，你穿得了吗？ Das 不 in 拿不了 (nábuliǎo) spricht man leicht."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 得了 (deliǎo)",
+          "de": "es schaffen, können"
+        },
+        {
+          "form": "Verb + 不了 (buliǎo)",
+          "de": "es nicht schaffen, nicht können"
+        }
+      ],
+      "examples": [
+        "h4-l05-s30",
+        "h4-l05-s31",
+        "h4-l05-s32",
+        "h4-l05-s33"
+      ],
+      "pitfalls": [
+        "Das Ding steht vor oder hinter dem Ganzen, nie zwischen Verb und 不了 (buliǎo): 箱子我拿不了 (xiāngzi wǒ nábuliǎo) oder 我拿不了箱子 (wǒ nábuliǎo xiāngzi)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g09",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Reisen zum Frühlingsfest",
+      "summary": "Zum Frühlingsfest fahren in China sehr viele Menschen zu ihren Familien und danach wieder zurück. Diese Reisezeit heißt 春运 (chūnyùn).",
+      "explain": [
+        "Wer in einer anderen Stadt arbeitet oder studiert, fährt zum Fest nach Hause: 回家过年. In diesen Wochen sind Bahnhöfe, Busse und Flughäfen besonders voll.",
+        "Das Verkehrsministerium zählt die Reisezeit genau. 2026 dauerte sie 40 Tage, vom 2. Februar bis zum 13. März; das Frühlingsfest war am 17. Februar. Gerechnet wurde mit rund 9,4 Milliarden Fahrten zwischen Regionen, die meisten auf der Straße, dazu etwa 538 Millionen mit der Bahn und 94 Millionen mit dem Flugzeug.",
+        "Gezählt wird jede Fahrt einer Person: Wer hin und zurück fährt, zählt zweimal."
+      ],
+      "patterns": [
+        {
+          "form": "春运 (chūnyùn)",
+          "de": "Reisezeit zum Frühlingsfest"
+        },
+        {
+          "form": "回家过年",
+          "de": "zum Frühlingsfest nach Hause fahren"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g08",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 314",
+      "title": "Zuerst …, dann …: 首先 …, 然后 …",
+      "summary": "首先 (shǒuxiān) … 然后 … ordnet Schritte: zuerst …, dann … 首先我们去安检，然后去吃饭。 Zuerst gehen wir durch die Sicherheitskontrolle, dann essen wir etwas.",
+      "explain": [
+        "Du kennst 先 …, 然后 … (HSK 3). 首先 heißt auch „zuerst“, klingt aber etwas förmlicher, wie in Durchsagen, Anleitungen und Reden.",
+        "先 steht hinter dem Subjekt (我们先去安检). 首先 steht meist ganz vorn, vor dem Subjekt oder allein mit Komma: 首先，我们要谢谢大家。",
+        "首先 kann auch „als Erstes, vor allem“ heißen, wenn noch kein 然后 folgt: 到了汉堡，首先要给妈妈打电话。"
+      ],
+      "patterns": [
+        {
+          "form": "首先 …，然后 …",
+          "de": "zuerst …, dann …"
+        },
+        {
+          "form": "首先，…",
+          "de": "als Erstes, vor allem …"
+        }
+      ],
+      "examples": [
+        "h4-l06-s22",
+        "h4-l06-s23",
+        "h4-l06-s24"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g10",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 272",
+      "title": "Noch rechtzeitig: 来得及, 来不及",
+      "summary": "来得及 (láidejí) heißt „man schafft es noch rechtzeitig“, 来不及 (láibují) „es ist zu spät, die Zeit reicht nicht“: 别着急，还来得及。 Keine Panik, wir schaffen es noch.",
+      "explain": [
+        "Beide stehen allein am Ende (已经来不及了) oder vor einem Verb: 她们来不及吃饭了。 Sie haben keine Zeit mehr zum Essen.",
+        "Vor 来得及 steht oft 还 (hái) „noch“, vor 来不及 oft 已经 „schon“. Gefragt wird mit 吗 oder mit beiden Formen: 来得及来不及？",
+        "Oft folgt 来不及 auf 否则: 我们快一点儿，否则就来不及了。"
+      ],
+      "patterns": [
+        {
+          "form": "还来得及 (hái láidejí)",
+          "de": "man schafft es noch"
+        },
+        {
+          "form": "来不及 + Verb",
+          "de": "keine Zeit mehr, um …"
+        },
+        {
+          "form": "…，否则就来不及了",
+          "de": "…, sonst ist es zu spät"
+        }
+      ],
+      "examples": [
+        "h4-l07-s07",
+        "h4-l07-s08",
+        "h4-l07-s09",
+        "h4-l07-s10"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g11",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 252",
+      "title": "Schnell: 赶紧, 赶快",
+      "summary": "赶紧 (gǎnjǐn) und 赶快 (gǎnkuài) stehen vor dem Verb und heißen „schnell, sofort“: 我们赶快走吧！ Lass uns schnell gehen!",
+      "explain": [
+        "Beide sagen, dass man etwas sofort tut, weil es eilt. Sie stehen in Aufforderungen (你赶快去吧) und beim Erzählen (她们赶紧往前跑), fast ohne Unterschied. 赶紧 hört man im Gespräch etwas öfter.",
+        "快 vor dem Verb (快走！) heißt ähnlich. 赶紧 und 赶快 betonen stärker, dass keine Zeit zu verlieren ist."
+      ],
+      "patterns": [
+        {
+          "form": "赶紧 + Verb",
+          "de": "schnell, sofort …"
+        },
+        {
+          "form": "赶快 + Verb",
+          "de": "schnell, sofort …"
+        }
+      ],
+      "examples": [
+        "h4-l07-s20",
+        "h4-l07-s21",
+        "h4-l07-s22"
+      ],
+      "pitfalls": [
+        "赶紧 und 赶快 stehen vor dem Verb, nie dahinter: 赶快走, nicht 走赶快."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g12",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 257",
+      "title": "Beinahe: 差点儿",
+      "summary": "差点儿 (chàdiǎnr) vor dem Verb heißt „beinahe, fast“: 我们差点儿错过飞机。 Wir hätten fast den Flug verpasst.",
+      "explain": [
+        "差点儿 sagt, dass etwas fast geschehen wäre, aber nicht geschah. Meist ist es etwas Unangenehmes: 她差点儿把护照忘在飞机上。",
+        "Bei Unangenehmem heißen 差点儿 und 差点儿没 dasselbe: 差点儿迟到 und 差点儿没迟到 heißen beide „wäre fast zu spät gekommen“. Bei etwas, das man sich wünscht, ist es anders: 差点儿没赶上 heißt „hätte es fast nicht geschafft“, man hat es also knapp geschafft.",
+        "Man sagt auch 差一点儿 (chà yìdiǎnr)."
+      ],
+      "patterns": [
+        {
+          "form": "差点儿 + Verb",
+          "de": "beinahe … (geschah aber nicht)"
+        },
+        {
+          "form": "差点儿没 + Verb",
+          "de": "hätte fast nicht …, hat es aber knapp geschafft"
+        }
+      ],
+      "examples": [
+        "h4-l07-s30",
+        "h4-l07-s31",
+        "h4-l07-s32"
+      ],
+      "pitfalls": [
+        "差点儿 steht vor dem Verb: 差点儿错过, nicht 错过差点儿."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g13",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 338",
+      "title": "Etwa und um … herum: 大约, 左右, 前后",
+      "summary": "大约 steht vor der Zahl, 左右 und 前后 dahinter: 大约十五公里 und 十五公里左右 heißen beide „etwa fünfzehn Kilometer“; 春节前后 heißt „um das Frühlingsfest herum“.",
+      "explain": [
+        "大约 (dàyuē) steht vor einer Zahl, einer Uhrzeit oder einer Dauer: 大约要一个小时. Es heißt nur „etwa“, anders als 大概 (HSK 3), das auch „wahrscheinlich“ heißen kann.",
+        "左右 (zuǒyòu) steht hinter einer Zahl mit Zählwort oder Maß: 二十分钟左右, 三点左右.",
+        "前后 (qiánhòu) steht hinter einem Zeitpunkt, oft hinter Festen und Ereignissen: 春节前后. Hinter Mengen steht es nicht."
+      ],
+      "patterns": [
+        {
+          "form": "大约 + Zahl",
+          "de": "etwa …"
+        },
+        {
+          "form": "Zahl + 左右",
+          "de": "etwa …, um … herum"
+        },
+        {
+          "form": "Zeitpunkt + 前后",
+          "de": "um … herum (zeitlich)"
+        }
+      ],
+      "examples": [
+        "h4-l08-s19",
+        "h4-l08-s20",
+        "h4-l08-s21",
+        "h4-l08-s22"
+      ],
+      "pitfalls": [
+        "前后 nur bei Zeitpunkten: 春节前后, aber 十五公里左右, nicht 十五公里前后."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g14",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 316",
+      "title": "Sogar: 甚至",
+      "summary": "甚至 (shènzhì) heißt „sogar“. Erst kommt etwas, dann mit 甚至 etwas, das noch weiter geht: 她不让别人帮，甚至爸爸也不行。 Sie lässt sich von niemandem helfen, nicht einmal vom Vater.",
+      "explain": [
+        "Was nach 甚至 kommt, ist das Stärkste oder Überraschendste: 欣怡很兴奋，甚至一点儿也不累。",
+        "甚至 steht vor dem Verb oder vor dem Teil, der gesteigert wird. Steht eine Person dahinter, folgt oft 也 oder 都: 甚至爸爸也 …"
+      ],
+      "patterns": [
+        {
+          "form": "…，甚至 + Verb …",
+          "de": "…, sogar …"
+        },
+        {
+          "form": "…，甚至 + Person + 也/都 …",
+          "de": "…, sogar … / nicht einmal …"
+        }
+      ],
+      "examples": [
+        "h4-l09-s20",
+        "h4-l09-s21",
+        "h4-l09-s22",
+        "h4-l09-s23"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

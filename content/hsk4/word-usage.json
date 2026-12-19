@@ -244,6 +244,323 @@
           ]
         }
       ]
+    },
+    {
+      "id": "aufraeumen-packen",
+      "de": "aufräumen, packen",
+      "lines": [
+        {
+          "words": [
+            "收拾|shou1 shi5"
+          ],
+          "text": "Dinge ordnen und an ihren Platz bringen, auch Gepäck packen: 你的行李收拾好了吗？",
+          "cue": "ordnen, Sachen packen"
+        },
+        {
+          "words": [
+            "打扫|da3 sao3"
+          ],
+          "text": "Sauber machen, mit Besen oder Tuch: 我们一起打扫房间吧。",
+          "cue": "putzen, sauber machen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena wischt den Boden und putzt die Fenster.",
+          "answer": "打扫|da3 sao3",
+          "wrong": [
+            "收拾|shou1 shi5"
+          ]
+        },
+        {
+          "text": "Xinyi legt ihre Kleidung ordentlich in den Koffer.",
+          "answer": "收拾|shou1 shi5",
+          "wrong": [
+            "打扫|da3 sao3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fahrgast",
+      "de": "Fahrgast, Reisende",
+      "lines": [
+        {
+          "words": [
+            "乘客|cheng2 ke4"
+          ],
+          "text": "Wer gerade in einem Flugzeug, Zug oder Bus mitfährt: 请乘客们坐好。",
+          "cue": "Fahrgast in einem Verkehrsmittel"
+        },
+        {
+          "words": [
+            "旅客|lv3 ke4"
+          ],
+          "text": "Wer auf Reisen ist, auch am Bahnhof oder im Hotel: 车站里有很多旅客。",
+          "cue": "Reisende, unterwegs"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Durchsage im Flugzeug: Liebe Passagiere, bitte schnallen Sie sich an.",
+          "answer": "乘客|cheng2 ke4",
+          "wrong": [
+            "旅客|lv3 ke4"
+          ]
+        },
+        {
+          "text": "Zum Frühlingsfest sind auf den Bahnhöfen sehr viele Reisende.",
+          "answer": "旅客|lv3 ke4",
+          "wrong": [
+            "乘客|cheng2 ke4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umsteigen",
+      "de": "umsteigen",
+      "lines": [
+        {
+          "words": [
+            "转机|zhuan3 ji1"
+          ],
+          "text": "Das Flugzeug wechseln: 我们在法兰克福转机。",
+          "cue": "Flug wechseln"
+        },
+        {
+          "words": [
+            "换乘|huan4 cheng2"
+          ],
+          "text": "Bei Bahn, U-Bahn und Bus, oft auf Schildern und in Durchsagen: 在这儿可以换乘地铁。",
+          "cue": "Bahn oder Bus wechseln"
+        },
+        {
+          "words": [
+            "换|huan4"
+          ],
+          "text": "Allgemein „wechseln“, mit dem Fahrzeug dahinter: 在北京站换车。",
+          "cue": "wechseln, allgemein"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Flug nach Hamburg geht nicht direkt, man muss in Frankfurt das Flugzeug wechseln.",
+          "answer": "转机|zhuan3 ji1",
+          "wrong": [
+            "换乘|huan4 cheng2"
+          ]
+        },
+        {
+          "text": "Schild in der U-Bahn: Hier Umstieg zur Linie 2.",
+          "answer": "换乘|huan4 cheng2",
+          "wrong": [
+            "转机|zhuan3 ji1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schnell-sofort",
+      "de": "schnell, sofort",
+      "lines": [
+        {
+          "words": [
+            "赶紧|gan3 jin3",
+            "赶快|gan3 kuai4"
+          ],
+          "text": "Vor dem Verb: sofort, weil es eilt. 我们赶快走吧！",
+          "cue": "sofort, weil es eilt"
+        },
+        {
+          "words": [
+            "快|kuai4"
+          ],
+          "text": "Das Tempo: 火车很快。 Vor dem Verb auch „schnell!“ (快走！) oder „bald“ (快到了).",
+          "cue": "schnell (Tempo), bald"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Zug nach Hamburg fährt sehr schnell.",
+          "answer": "快|kuai4",
+          "wrong": [
+            "赶紧|gan3 jin3"
+          ]
+        },
+        {
+          "text": "Lena merkt, dass ihr Pass fehlt, und ruft sofort ihre Mutter an.",
+          "answer": "赶紧|gan3 jin3",
+          "wrong": [
+            "快|kuai4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beinahe",
+      "de": "beinahe, fast",
+      "lines": [
+        {
+          "words": [
+            "差点儿|cha4 dian3 r5"
+          ],
+          "text": "Etwas wäre fast passiert, ist aber nicht passiert: 我们差点儿错过飞机。",
+          "cue": "wäre fast passiert"
+        },
+        {
+          "words": [
+            "几乎|ji1 hu1"
+          ],
+          "text": "Fast alle, fast immer, fast ganz: 她几乎每天都跑步。",
+          "cue": "fast (Menge, Grad)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Fast alle Studenten sind zum Fest gekommen.",
+          "answer": "几乎|ji1 hu1",
+          "wrong": [
+            "差点儿|cha4 dian3 r5"
+          ]
+        },
+        {
+          "text": "Uff, das war knapp! Wir hätten den Zug fast verpasst.",
+          "answer": "差点儿|cha4 dian3 r5",
+          "wrong": [
+            "几乎|ji1 hu1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aufgeregt",
+      "de": "aufgeregt, bewegt",
+      "lines": [
+        {
+          "words": [
+            "激动|ji1 dong4"
+          ],
+          "text": "Von einem starken Gefühl ergriffen, oft gerührt: 看见自己的名字，欣怡激动极了。",
+          "cue": "bewegt, gerührt"
+        },
+        {
+          "words": [
+            "兴奋|xing1 fen4"
+          ],
+          "text": "Voller Freude und Spannung, oft vor etwas Neuem: 明天去汉堡，欣怡很兴奋。",
+          "cue": "freudig aufgeregt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Opa hört die Stimme seines Enkels nach vielen Jahren wieder und hat Tränen in den Augen.",
+          "answer": "激动|ji1 dong4",
+          "wrong": [
+            "兴奋|xing1 fen4"
+          ]
+        },
+        {
+          "text": "Die Kinder freuen sich so auf den Ausflug, dass sie herumspringen.",
+          "answer": "兴奋|xing1 fen4",
+          "wrong": [
+            "激动|ji1 dong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ungefaehr",
+      "de": "ungefähr, etwa",
+      "lines": [
+        {
+          "words": [
+            "大约|da4 yue1"
+          ],
+          "text": "Vor einer Zahl: 大约三十个人。",
+          "cue": "vor der Zahl"
+        },
+        {
+          "words": [
+            "左右|zuo3 you4"
+          ],
+          "text": "Hinter einer Zahl oder Uhrzeit: 三十个人左右，三点左右。",
+          "cue": "hinter der Zahl"
+        },
+        {
+          "words": [
+            "前后|qian2 hou4"
+          ],
+          "text": "Hinter einem Zeitpunkt, oft einem Fest: 春节前后。",
+          "cue": "um einen Zeitpunkt herum"
+        },
+        {
+          "words": [
+            "大概|da4 gai4"
+          ],
+          "text": "Vor der Zahl (大概三十个人), aber auch „wahrscheinlich“ vor dem Verb: 他大概不来了。",
+          "cue": "ungefähr; wahrscheinlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Um das Frühlingsfest herum sind alle Züge voll.",
+          "answer": "前后|qian2 hou4",
+          "wrong": [
+            "大约|da4 yue1"
+          ]
+        },
+        {
+          "text": "Haoran hat noch nicht geantwortet. Er kommt wahrscheinlich nicht mehr.",
+          "answer": "大概|da4 gai4",
+          "wrong": [
+            "左右|zuo3 you4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fahren-mit",
+      "de": "fahren mit",
+      "lines": [
+        {
+          "words": [
+            "乘坐|cheng2 zuo4"
+          ],
+          "text": "Förmlich, in Durchsagen und auf Schildern: 欢迎乘坐地铁。",
+          "cue": "förmlich, Durchsagen"
+        },
+        {
+          "words": [
+            "乘|cheng2"
+          ],
+          "text": "Kurz und förmlich, meist mit einem Zeichen dahinter: 乘车，乘飞机。 Auch „malnehmen“.",
+          "cue": "kurz, förmlich"
+        },
+        {
+          "words": [
+            "坐|zuo4"
+          ],
+          "text": "Im Alltag, mit dem Fahrzeug dahinter, für Bus, Bahn und Flugzeug.",
+          "cue": "im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena fragt Xinyi: Fahren wir mit dem Bus oder mit der U-Bahn?",
+          "answer": "坐|zuo4",
+          "wrong": [
+            "乘坐|cheng2 zuo4"
+          ]
+        },
+        {
+          "text": "Durchsage im Zug: Wir danken Ihnen, dass Sie mit uns gefahren sind.",
+          "answer": "乘坐|cheng2 zuo4",
+          "wrong": [
+            "坐|zuo4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -351,6 +668,160 @@
         "完成|wan2 cheng2"
       ],
       "why": "完成 heißt „fertigstellen“ (完成作业); 办理 „abwickeln“, etwa bei Ämtern (办理签证)."
+    },
+    {
+      "words": [
+        "装|zhuang1",
+        "包|bao1"
+      ],
+      "why": "包 heißt „einwickeln“ (包饺子) und ist die Tasche oder das Paket; 装 heißt „hineintun“, in einen Koffer, eine Tüte oder Schachtel."
+    },
+    {
+      "words": [
+        "盒子|he2 zi5",
+        "箱子|xiang1 zi5"
+      ],
+      "why": "箱子 ist groß, ein Koffer oder eine Kiste; 盒子 eine kleine Schachtel (一盒茶)."
+    },
+    {
+      "words": [
+        "外套|wai4 tao4",
+        "上衣|shang4 yi1"
+      ],
+      "why": "上衣 ist alles, was man oben trägt, auch ein Hemd; 外套 die Jacke oder der Mantel darüber."
+    },
+    {
+      "words": [
+        "外套|wai4 tao4",
+        "大衣|da4 yi1"
+      ],
+      "why": "大衣 ist ein langer, warmer Mantel; 外套 jede Jacke oder jeder Mantel, den man darüber trägt."
+    },
+    {
+      "words": [
+        "重|zhong4",
+        "重要|zhong4 yao4"
+      ],
+      "why": "重 ist vor allem „schwer“ (箱子很重); „wichtig“ heißt im Alltag 重要."
+    },
+    {
+      "words": [
+        "轻|qing1",
+        "容易|rong2 yi4"
+      ],
+      "why": "轻 ist „leicht“ vom Gewicht (很轻的背包); „leicht, nicht schwierig“ heißt 容易."
+    },
+    {
+      "words": [
+        "允许|yun3 xu3",
+        "让|rang4"
+      ],
+      "why": "让 heißt „lassen, jemanden etwas tun lassen“, im Alltag; 允许 heißt „erlauben“, förmlich, oft bei Regeln (不允许)."
+    },
+    {
+      "words": [
+        "广播|guang3 bo1",
+        "发|fa1"
+      ],
+      "why": "发 heißt „schicken“ (发短信); 广播 ist die Durchsage oder das Radio und „durchsagen, senden“ für alle."
+    },
+    {
+      "words": [
+        "首先|shou3 xian1",
+        "先|xian1"
+      ],
+      "why": "先 steht hinter dem Subjekt (我们先走); 首先 meist vorn und etwas förmlicher (首先，…)."
+    },
+    {
+      "words": [
+        "转机|zhuan3 ji1",
+        "换乘|huan4 cheng2"
+      ],
+      "why": "转机 ist das Umsteigen zwischen Flügen; 换乘 zwischen Bahnen und Bussen."
+    },
+    {
+      "words": [
+        "赶|gan3",
+        "赶上|gan3 shang4"
+      ],
+      "why": "赶 heißt „sich beeilen, um … zu erreichen“ (赶飞机); 赶上 sagt, dass man es erreicht hat (赶上了)."
+    },
+    {
+      "words": [
+        "赶紧|gan3 jin3",
+        "就|jiu4"
+      ],
+      "why": "就 heißt „dann, gleich“ und verbindet (我马上就来); 赶紧 heißt „schnell, sofort, weil es eilt“."
+    },
+    {
+      "words": [
+        "赶紧|gan3 jin3",
+        "马上|ma3 shang4"
+      ],
+      "why": "马上 heißt „gleich, sofort“, auch für später (我马上来); 赶紧 betont, dass es eilt und man sich beeilt."
+    },
+    {
+      "words": [
+        "差点儿|cha4 dian3 r5",
+        "差不多|cha4 bu5 duo1"
+      ],
+      "why": "差不多 heißt „ungefähr gleich, fast so“ (他们差不多高); 差点儿 „beinahe“ bei etwas, das fast passiert wäre."
+    },
+    {
+      "words": [
+        "大约|da4 yue1",
+        "几乎|ji1 hu1"
+      ],
+      "why": "几乎 heißt „fast“ (几乎每天); 大约 „ungefähr“ vor einer Zahl (大约十个)."
+    },
+    {
+      "words": [
+        "换乘|huan4 cheng2",
+        "换|huan4"
+      ],
+      "why": "换 heißt allgemein „wechseln“ (换钱, 换衣服); 换乘 nur „in eine andere Bahn oder einen anderen Bus umsteigen“."
+    },
+    {
+      "words": [
+        "入口|ru4 kou3",
+        "门|men2"
+      ],
+      "why": "门 ist die Tür; 入口 der Eingang, oft als Schild, Gegenteil 出口."
+    },
+    {
+      "words": [
+        "入口|ru4 kou3",
+        "门口|men2 kou3"
+      ],
+      "why": "门口 ist der Platz vor der Tür (在门口等); 入口 der Eingang, den man benutzt, oft als Schild."
+    },
+    {
+      "words": [
+        "前方|qian2 fang1",
+        "前|qian2"
+      ],
+      "why": "前 ist kurz „vor, vorn, früher“ (三天前); 前方 „vorne, voraus“ in Fahrtrichtung, oft in Durchsagen (前方到站)."
+    },
+    {
+      "words": [
+        "满|man3",
+        "满意|man3 yi4"
+      ],
+      "why": "满意 heißt „zufrieden“ (我很满意); 满 heißt „voll“ (车上满了)."
+    },
+    {
+      "words": [
+        "提|ti2",
+        "穿|chuan1"
+      ],
+      "why": "穿 heißt „Kleidung tragen, anziehen“; 提 „in der Hand tragen, am Griff hochheben“ (提箱子)."
+    },
+    {
+      "words": [
+        "提|ti2",
+        "搬|ban1"
+      ],
+      "why": "搬 heißt „etwas Schweres an einen anderen Ort bringen“, auch umziehen (搬家); 提 „am Griff in der Hand tragen“."
     }
   ],
   "examples": {
@@ -367,6 +838,26 @@
     "这件事我来办。": "Das erledige ich.",
     "她在使馆办理签证。": "Sie beantragt ihr Visum bei der Botschaft.",
     "我的证件不见了。": "Mein Ausweis ist weg.",
-    "这是银行的证明。": "Das ist die Bescheinigung der Bank."
+    "这是银行的证明。": "Das ist die Bescheinigung der Bank.",
+    "你的行李收拾好了吗？": "Hast du dein Gepäck fertig gepackt?",
+    "我们一起打扫房间吧。": "Lass uns zusammen das Zimmer putzen.",
+    "请乘客们坐好。": "Die Fahrgäste setzen sich bitte hin.",
+    "车站里有很多旅客。": "Im Bahnhof sind viele Reisende.",
+    "我们在法兰克福转机。": "Wir steigen in Frankfurt um.",
+    "在这儿可以换乘地铁。": "Hier kann man in die U-Bahn umsteigen.",
+    "在北京站换车。": "Am Pekinger Bahnhof umsteigen.",
+    "我们赶快走吧！": "Lass uns schnell gehen!",
+    "我们差点儿错过飞机。": "Wir hätten fast den Flug verpasst.",
+    "她几乎每天都跑步。": "Sie läuft fast jeden Tag.",
+    "看见自己的名字，欣怡激动极了。": "Als Xinyi ihren Namen sieht, ist sie ganz gerührt.",
+    "大约三十个人。": "Ungefähr dreißig Leute.",
+    "三十个人左右，三点左右。": "Etwa dreißig Leute, gegen drei Uhr.",
+    "春节前后。": "Um das Frühlingsfest herum.",
+    "他大概不来了。": "Er kommt wahrscheinlich nicht mehr.",
+    "欢迎乘坐地铁。": "Willkommen in der U-Bahn.",
+    "乘车，乘飞机。": "Mit dem Auto fahren, fliegen.",
+    "火车很快。": "Der Zug ist schnell.",
+    "快走！": "Schnell, geh!",
+    "明天去汉堡，欣怡很兴奋。": "Morgen geht es nach Hamburg, Xinyi ist ganz aufgeregt."
   }
 }

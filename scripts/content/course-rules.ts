@@ -1194,7 +1194,12 @@ export function checkCourse(input: CourseInput): CourseReport {
     let r = readers.get(level)
     if (!r) {
       // zum Kurs gehören die HSK-Listen bis zu dieser Stufe und die Zusatzwörter
-      r = zhReader(words, (k) => levelOf.get(k) === 'extra' || (levelOf.get(k) as number) <= level, [...sentences.values()].map((e) => e.s))
+      r = zhReader(
+        words,
+        (k) => levelOf.get(k) === 'extra' || (levelOf.get(k) as number) <= level,
+        [...sentences.values()].map((e) => e.s),
+        (k) => levelOf.get(k) === 'extra',
+      )
       readers.set(level, r)
     }
     return r

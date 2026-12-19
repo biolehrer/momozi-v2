@@ -536,6 +536,550 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-st02",
+      "title": "Ein halbes Zeichen",
+      "scene": "Lenas Schwester will Xinyi am Hamburger Flughafen mit ihrem Namen in chinesischen Zeichen begrüßen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st02-01",
+          "zh": "丽娜的妹妹今年十六岁，她不会说汉语，也不会写汉字。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "妹妹|mei4 mei5",
+            "今年|jin1 nian2",
+            "十|shi2",
+            "六|liu4",
+            "岁|sui4",
+            "她|ta1",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "汉语|han4 yu3",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "写|xie3",
+            "汉字|han4 zi4"
+          ],
+          "spoken": "li4 na4/de5/mei4 mei5/jin1 nian2/shi2/liu4/sui4 , ta1/bu2/hui4/shuo1/han4 yu3 , ye3/bu2/hui4/xie3/han4 zi4 .",
+          "de": "Lenas Schwester ist sechzehn. Sie spricht kein Chinesisch und kann keine chinesischen Zeichen schreiben.",
+          "lit": "Lenas jüngere Schwester ist dieses Jahr sechzehn, sie kann kein Chinesisch sprechen und auch keine chinesischen Zeichen schreiben."
+        },
+        {
+          "id": "h4-st02-02",
+          "zh": "听说欣怡要来汉堡，她想用汉字写欣怡的名字，在机场欢迎她。",
+          "words": [
+            "听说|ting1 shuo1",
+            "欣怡|xin1 yi2",
+            "要|yao4",
+            "来|lai2",
+            "汉堡|han4 bao3",
+            "她|ta1",
+            "想|xiang3",
+            "用|yong4",
+            "汉字|han4 zi4",
+            "写|xie3",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "名字|ming2 zi5",
+            "在|zai4",
+            "机场|ji1 chang3",
+            "欢迎|huan1 ying2",
+            "她|ta1"
+          ],
+          "spoken": "ting1 shuo1/xin1 yi2/yao4/lai2/han4 bao3 , ta1/xiang3/yong4/han4 zi4/xie3/xin1 yi2/de5/ming2 zi5 , zai4/ji1 chang3/huan1 ying2/ta1 .",
+          "de": "Als sie hört, dass Xinyi nach Hamburg kommt, will sie Xinyis Namen in chinesischen Zeichen schreiben und sie damit am Flughafen begrüßen.",
+          "lit": "Als sie hört, dass Xinyi nach Hamburg kommen will, möchte sie mit chinesischen Zeichen Xinyis Namen schreiben und sie am Flughafen willkommen heißen."
+        },
+        {
+          "id": "h4-st02-03",
+          "zh": "她在网上找到了这两个字，练习了一个晚上。",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "字|zi4",
+            "练习|lian4 xi2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5"
+          ],
+          "spoken": "ta1/zai4/wang3 shang5/zhao3/dao4/le5/zhe4/liang3/ge5/zi4 , lian4 xi2/le5/yi2/ge5/wan3 shang5 .",
+          "de": "Sie findet die zwei Zeichen im Internet und übt einen ganzen Abend lang.",
+          "lit": "Sie hat im Internet diese zwei Zeichen gefunden und einen Abend lang geübt."
+        },
+        {
+          "id": "h4-st02-04",
+          "zh": "最后，她把名字写在一大张纸上，旁边还画了一只猫。",
+          "words": [
+            "最后|zui4 hou4",
+            "她|ta1",
+            "把|ba3",
+            "名字|ming2 zi5",
+            "写|xie3",
+            "在|zai4",
+            "一|yi1",
+            "大|da4",
+            "张|zhang1",
+            "纸|zhi3",
+            "上|shang4",
+            "旁边|pang2 bian1",
+            "还|hai2",
+            "画|hua4",
+            "了|le5",
+            "一|yi1",
+            "只|zhi1",
+            "猫|mao1"
+          ],
+          "spoken": "zui4 hou4 , ta1/ba3/ming2 zi5/xie3/zai4/yi2/da4/zhang1/zhi3/shang5 , pang2 bian1/hai2/hua4/le5/yi4/zhi1/mao1 .",
+          "de": "Zum Schluss schreibt sie den Namen auf ein großes Blatt Papier und malt noch eine Katze daneben.",
+          "lit": "Zuletzt hat sie den Namen auf ein großes Blatt Papier geschrieben und daneben noch eine Katze gemalt."
+        },
+        {
+          "id": "h4-st02-05",
+          "para": true,
+          "zh": "飞机降落以后，丽娜和欣怡拿着行李往出口走。",
+          "words": [
+            "飞机|fei1 ji1",
+            "降落|jiang4 luo4",
+            "以后|yi3 hou4",
+            "丽娜|li4 na4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "拿|na2",
+            "着|zhe5",
+            "行李|xing2 li5",
+            "往|wang3",
+            "出口|chu1 kou3",
+            "走|zou3"
+          ],
+          "spoken": "fei1 ji1/jiang4 luo4/yi3 hou4 , li4 na4/he2/xin1 yi2/na2/zhe5/xing2 li5/wang3/chu1 kou2/zou3 .",
+          "de": "Nach der Landung gehen Lena und Xinyi mit ihrem Gepäck zum Ausgang.",
+          "lit": "Nachdem das Flugzeug gelandet ist, gehen Lena und Xinyi mit dem Gepäck in Richtung Ausgang."
+        },
+        {
+          "id": "h4-st02-06",
+          "zh": "丽娜的爸爸妈妈和妹妹都在出口等她们。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "和|he2",
+            "妹妹|mei4 mei5",
+            "都|dou1",
+            "在|zai4",
+            "出口|chu1 kou3",
+            "等|deng3",
+            "她们|ta1 men5"
+          ],
+          "spoken": "li4 na4/de5/ba4 ba5/ma1 ma5/he2/mei4 mei5/dou1/zai4/chu1 kou2/deng3/ta1 men5 .",
+          "de": "Lenas Eltern und ihre Schwester warten am Ausgang auf sie.",
+          "lit": "Lenas Vater, Mutter und jüngere Schwester warten alle am Ausgang auf sie."
+        },
+        {
+          "id": "h4-st02-07",
+          "zh": "妹妹拿着那张大纸，站在最前面。",
+          "words": [
+            "妹妹|mei4 mei5",
+            "拿|na2",
+            "着|zhe5",
+            "那|na4",
+            "张|zhang1",
+            "大|da4",
+            "纸|zhi3",
+            "站|zhan4",
+            "在|zai4",
+            "最|zui4",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "mei4 mei5/na2/zhe5/na4/zhang1/da4/zhi3 , zhan4/zai4/zui4/qian2 mian5 .",
+          "de": "Die Schwester steht mit dem großen Blatt ganz vorne.",
+          "lit": "Die Schwester hält das große Papier und steht ganz vorne."
+        },
+        {
+          "id": "h4-st02-08",
+          "zh": "欣怡第一次来德国，一下飞机就看见了自己的名字，激动极了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "德国|de2 guo2",
+            "一下|yi2 xia4",
+            "飞机|fei1 ji1",
+            "就|jiu4",
+            "看见|kan4 jian4",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "激动|ji1 dong4",
+            "极|ji2",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/di4/yi1/ci4/lai2/de2 guo2 , yi2 xia4/fei1 ji1/jiu4/kan4 jian4/le5/zi4 ji3/de5/ming2 zi5 , ji1 dong4/ji2/le5 .",
+          "de": "Xinyi ist zum ersten Mal in Deutschland und sieht gleich nach der Landung ihren eigenen Namen. Sie ist ganz gerührt.",
+          "lit": "Xinyi kommt zum ersten Mal nach Deutschland, kaum aus dem Flugzeug, sieht sie ihren eigenen Namen und ist äußerst bewegt."
+        },
+        {
+          "id": "h4-st02-09",
+          "para": true,
+          "zh": "可是她走近一看，发现“欣怡”的第二个字少了左边。",
+          "words": [
+            "可是|ke3 shi4",
+            "她|ta1",
+            "走|zou3",
+            "近|jin4",
+            "一|yi1",
+            "看|kan4",
+            "发现|fa1 xian4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "字|zi4",
+            "少|shao3",
+            "了|le5",
+            "左边|zuo3 bian5"
+          ],
+          "spoken": "ke3 shi4/ta1/zou3/jin4/yi2/kan4 , fa1 xian4/xin1 yi2/de5/di4/er4/ge5/zi4/shao3/le5/zuo3 bian5 .",
+          "de": "Doch als sie näher kommt, sieht sie, dass beim zweiten Zeichen von „Xinyi“ die linke Seite fehlt.",
+          "lit": "Aber als sie nah herangeht und schaut, entdeckt sie, dass dem zweiten Zeichen von „Xinyi“ die linke Seite fehlt."
+        },
+        {
+          "id": "h4-st02-10",
+          "zh": "妹妹以为它的左边是另一个字，所以没有写。",
+          "words": [
+            "妹妹|mei4 mei5",
+            "以为|yi3 wei2",
+            "它|ta1",
+            "的|de5",
+            "左边|zuo3 bian5",
+            "是|shi4",
+            "另|ling4",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "所以|suo3 yi3",
+            "没有|mei2 you3",
+            "写|xie3"
+          ],
+          "spoken": "mei4 mei5/yi3 wei2/ta1/de5/zuo3 bian5/shi4/ling4/yi2/ge5/zi4 , suo2 yi3/mei2 you2/xie3 .",
+          "de": "Die Schwester hatte die linke Seite für ein eigenes Zeichen gehalten und sie deshalb weggelassen.",
+          "lit": "Die Schwester dachte, seine linke Seite sei ein anderes Zeichen, darum hat sie sie nicht geschrieben."
+        },
+        {
+          "id": "h4-st02-11",
+          "zh": "丽娜在旁边笑了很久。",
+          "words": [
+            "丽娜|li4 na4",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "笑|xiao4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3"
+          ],
+          "spoken": "li4 na4/zai4/pang2 bian1/xiao4/le5/hen2/jiu3 .",
+          "de": "Lena lacht daneben eine ganze Weile.",
+          "lit": "Lena hat daneben sehr lange gelacht."
+        },
+        {
+          "id": "h4-st02-12",
+          "para": true,
+          "zh": "欣怡没有告诉妹妹，只说她写得很好看，还抱了抱她。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "没有|mei2 you3",
+            "告诉|gao4 su5",
+            "妹妹|mei4 mei5",
+            "只|zhi3",
+            "说|shuo1",
+            "她|ta1",
+            "写|xie3",
+            "得|de5",
+            "很|hen3",
+            "好看|hao3 kan4",
+            "还|hai2",
+            "抱了抱|bao4 le5 bao4",
+            "她|ta1"
+          ],
+          "spoken": "xin1 yi2/mei2 you3/gao4 su5/mei4 mei5 , zhi3/shuo1/ta1/xie3/de5/hen2/hao3 kan4 , hai2/bao4 le5 bao4/ta1 .",
+          "de": "Xinyi sagt der Schwester nichts davon. Sie sagt nur, dass sie sehr schön geschrieben hat, und umarmt sie.",
+          "lit": "Xinyi hat es der Schwester nicht gesagt, sie sagte nur, sie habe sehr schön geschrieben, und hat sie noch kurz umarmt."
+        },
+        {
+          "id": "h4-st02-13",
+          "zh": "回到丽娜家，她把那张纸放进了自己的箱子。",
+          "words": [
+            "回|hui2",
+            "到|dao4",
+            "丽娜|li4 na4",
+            "家|jia1",
+            "她|ta1",
+            "把|ba3",
+            "那|na4",
+            "张|zhang1",
+            "纸|zhi3",
+            "放|fang4",
+            "进|jin4",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "箱子|xiang1 zi5"
+          ],
+          "spoken": "hui2/dao4/li4 na4/jia1 , ta1/ba3/na4/zhang1/zhi3/fang4/jin4/le5/zi4 ji3/de5/xiang1 zi5 .",
+          "de": "Bei Lena zu Hause legt sie das Blatt in ihren Koffer.",
+          "lit": "Zurück in Lenas Zuhause hat sie dieses Papier in ihren eigenen Koffer gelegt."
+        },
+        {
+          "id": "h4-st02-14",
+          "zh": "箱子已经很重了，可是这张纸，她不带衣服也要带回北京。",
+          "words": [
+            "箱子|xiang1 zi5",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "重|zhong4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "张|zhang1",
+            "纸|zhi3",
+            "她|ta1",
+            "不|bu4",
+            "带|dai4",
+            "衣服|yi1 fu5",
+            "也|ye3",
+            "要|yao4",
+            "带|dai4",
+            "回|hui2",
+            "北京|bei3 jing1"
+          ],
+          "spoken": "xiang1 zi5/yi3 jing1/hen3/zhong4/le5 , ke3 shi4/zhe4/zhang1/zhi3 , ta1/bu2/dai4/yi1 fu5/ye3/yao4/dai4/hui2/bei3 jing1 .",
+          "de": "Der Koffer ist schon schwer genug. Aber dieses Blatt nimmt sie mit nach Peking, und wenn dafür Kleidung hierbleiben muss.",
+          "lit": "Der Koffer ist schon sehr schwer, aber dieses Papier will sie nach Peking zurückbringen, auch wenn sie keine Kleidung mitnimmt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kann Lenas Schwester nicht?",
+          "options": [
+            "Chinesisch sprechen und Zeichen schreiben",
+            "Katzen malen",
+            "zum Flughafen fahren"
+          ],
+          "answer": 0,
+          "at": "h4-st02-01"
+        },
+        {
+          "q": "Was malt die Schwester neben den Namen?",
+          "options": [
+            "eine Katze",
+            "einen Hund",
+            "ein Flugzeug"
+          ],
+          "answer": 0,
+          "at": "h4-st02-04"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st02-05",
+          "at": "h4-st02-08",
+          "q": {
+            "id": "h4-st02-q1",
+            "zh": "欣怡看见自己的名字，觉得怎么样？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "看见|kan4 jian4",
+              "自己|zi4 ji3",
+              "的|de5",
+              "名字|ming2 zi5",
+              "觉得|jue2 de5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "xin1 yi2/kan4 jian4/zi4 ji3/de5/ming2 zi5 , jue2 de5/zen3 me5 yang4 ?",
+            "de": "Wie fühlt sich Xinyi, als sie ihren Namen sieht?"
+          },
+          "options": [
+            {
+              "id": "h4-st02-q1a",
+              "zh": "她激动极了。",
+              "words": [
+                "她|ta1",
+                "激动|ji1 dong4",
+                "极|ji2",
+                "了|le5"
+              ],
+              "spoken": "ta1/ji1 dong4/ji2/le5 .",
+              "de": "Sie ist ganz gerührt."
+            },
+            {
+              "id": "h4-st02-q1b",
+              "zh": "她很不高兴。",
+              "words": [
+                "她|ta1",
+                "很|hen3",
+                "不|bu4",
+                "高兴|gao1 xing4"
+              ],
+              "spoken": "ta1/hen3/bu4/gao1 xing4 .",
+              "de": "Sie ist sehr missmutig."
+            },
+            {
+              "id": "h4-st02-q1c",
+              "zh": "她很累，想睡觉。",
+              "words": [
+                "她|ta1",
+                "很|hen3",
+                "累|lei4",
+                "想|xiang3",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "ta1/hen3/lei4 , xiang3/shui4 jiao4 .",
+              "de": "Sie ist müde und will schlafen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st02-05",
+            "h4-st02-06",
+            "h4-st02-07"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-st02-04",
+          "gap": 8,
+          "wrong": [
+            "件|jian4",
+            "双|shuang1"
+          ]
+        },
+        {
+          "q": "Was fehlt an Xinyis Namen?",
+          "options": [
+            "die linke Seite des zweiten Zeichens",
+            "das ganze erste Zeichen",
+            "die rechte Seite des ersten Zeichens"
+          ],
+          "answer": 0,
+          "at": "h4-st02-09"
+        },
+        {
+          "q": "Warum hat die Schwester es weggelassen?",
+          "options": [
+            "Sie hielt es für ein anderes Zeichen.",
+            "Sie hatte keine Zeit mehr.",
+            "Lena hat es ihr so gesagt."
+          ],
+          "answer": 0,
+          "at": "h4-st02-10"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st02-12",
+          "at": "h4-st02-14",
+          "q": {
+            "id": "h4-st02-q2",
+            "zh": "欣怡把那张纸怎么样了？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "把|ba3",
+              "那|na4",
+              "张|zhang1",
+              "纸|zhi3",
+              "怎么样|zen3 me5 yang4",
+              "了|le5"
+            ],
+            "spoken": "xin1 yi2/ba3/na4/zhang1/zhi2/zen3 me5 yang4/le5 ?",
+            "de": "Was macht Xinyi mit dem Blatt?"
+          },
+          "options": [
+            {
+              "id": "h4-st02-q2a",
+              "zh": "她把它放进了箱子，要带回北京。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "它|ta1",
+                "放|fang4",
+                "进|jin4",
+                "了|le5",
+                "箱子|xiang1 zi5",
+                "要|yao4",
+                "带|dai4",
+                "回|hui2",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "ta1/ba3/ta1/fang4/jin4/le5/xiang1 zi5 , yao4/dai4/hui2/bei3 jing1 .",
+              "de": "Sie legt es in den Koffer und nimmt es mit nach Peking."
+            },
+            {
+              "id": "h4-st02-q2b",
+              "zh": "她把它送给了丽娜的妈妈。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "它|ta1",
+                "送|song4",
+                "给|gei3",
+                "了|le5",
+                "丽娜|li4 na4",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "ta1/ba3/ta1/song4/gei3/le5/li4 na4/de5/ma1 ma5 .",
+              "de": "Sie schenkt es Lenas Mutter."
+            },
+            {
+              "id": "h4-st02-q2c",
+              "zh": "她把它放在了机场。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "它|ta1",
+                "放|fang4",
+                "在|zai4",
+                "了|le5",
+                "机场|ji1 chang3"
+              ],
+              "spoken": "ta1/ba3/ta1/fang4/zai4/le5/ji1 chang3 .",
+              "de": "Sie lässt es am Flughafen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "降落|jiang4 luo4",
+            "出口|chu1 kou3",
+            "激动|ji1 dong4",
+            "练习|lian4 xi2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

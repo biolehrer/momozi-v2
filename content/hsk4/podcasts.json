@@ -823,6 +823,777 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc02",
+      "title": "Nur kleine Sachen",
+      "scene": "Am Abend vor dem Flug nach Hamburg erzählt Xinyi im Podcast, was in ihrem Koffer ist.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc02-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。寒假开始了，明天我就要跟丽娜去汉堡了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "寒假|han2 jia4",
+            "开始|kai1 shi3",
+            "了|le5",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "就|jiu4",
+            "要|yao4",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . han2 jia4/kai1 shi3/le5 , ming2 tian1/wo3/jiu4/yao4/gen1/li4 na4/qu4/han4 bao3/le5 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Die Winterferien haben angefangen, und morgen fliege ich mit Lena nach Hamburg.",
+          "lit": "Hallo alle! Ich bin Xinyi. Die Winterferien haben begonnen, morgen gehe ich schon mit Lena nach Hamburg."
+        },
+        {
+          "id": "h4-pc02-02",
+          "who": "haoran",
+          "zh": "我是浩然。欣怡，你的行李都收拾好了吗？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "的|de5",
+            "行李|xing2 li5",
+            "都|dou1",
+            "收拾|shou1 shi5",
+            "好|hao3",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . xin1 yi2 , ni3/de5/xing2 li5/dou1/shou1 shi5/hao3/le5/ma5 ?",
+          "de": "Ich bin Haoran. Xinyi, hast du schon alles gepackt?",
+          "lit": "Ich bin Haoran. Xinyi, ist dein Gepäck schon ganz fertig gepackt?"
+        },
+        {
+          "id": "h4-pc02-03",
+          "who": "xinyi",
+          "zh": "收拾好了，可是箱子太重了，有二十八公斤。",
+          "words": [
+            "收拾|shou1 shi5",
+            "好|hao3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "箱子|xiang1 zi5",
+            "太|tai4",
+            "重|zhong4",
+            "了|le5",
+            "有|you3",
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "公斤|gong1 jin1"
+          ],
+          "spoken": "shou1 shi5/hao3/le5 , ke3 shi4/xiang1 zi5/tai4/zhong4/le5 , you3/er4/shi2/ba1/gong1 jin1 .",
+          "de": "Ja, aber der Koffer ist viel zu schwer: achtundzwanzig Kilo.",
+          "lit": "Fertig gepackt, aber der Koffer ist zu schwer, er hat achtundzwanzig Kilo."
+        },
+        {
+          "id": "h4-pc02-04",
+          "who": "haoran",
+          "zh": "二十八公斤？你装了什么？",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "公斤|gong1 jin1",
+            "你|ni3",
+            "装|zhuang1",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "er4/shi2/ba1/gong1 jin1 ? ni3/zhuang1/le5/shen2 me5 ?",
+          "de": "Achtundzwanzig Kilo? Was hast du denn eingepackt?",
+          "lit": "Achtundzwanzig Kilo? Was hast du eingepackt?"
+        },
+        {
+          "id": "h4-pc02-05",
+          "who": "xinyi",
+          "zh": "都是小东西：三件毛衣、一件外套、十双袜子，还有帽子。",
+          "words": [
+            "都|dou1",
+            "是|shi4",
+            "小|xiao3",
+            "东西|dong1 xi5",
+            "三|san1",
+            "件|jian4",
+            "毛衣|mao2 yi1",
+            "一|yi1",
+            "件|jian4",
+            "外套|wai4 tao4",
+            "十|shi2",
+            "双|shuang1",
+            "袜子|wa4 zi5",
+            "还|hai2",
+            "有|you3",
+            "帽子|mao4 zi5"
+          ],
+          "spoken": "dou1/shi4/xiao3/dong1 xi5 : san1/jian4/mao2 yi1 , yi2/jian4/wai4 tao4 , shi2/shuang1/wa4 zi5 , hai2/you3/mao4 zi5 .",
+          "de": "Lauter kleine Sachen: drei Pullover, eine Jacke, zehn Paar Socken und eine Mütze.",
+          "lit": "Alles kleine Dinge: drei Pullover, eine Jacke, zehn Paar Socken, dazu eine Mütze."
+        },
+        {
+          "id": "h4-pc02-06",
+          "who": "haoran",
+          "zh": "十双袜子？你要在汉堡住多久？",
+          "words": [
+            "十|shi2",
+            "双|shuang1",
+            "袜子|wa4 zi5",
+            "你|ni3",
+            "要|yao4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "住|zhu4",
+            "多|duo1",
+            "久|jiu3"
+          ],
+          "spoken": "shi2/shuang1/wa4 zi5 ? ni3/yao4/zai4/han4 bao3/zhu4/duo1/jiu3 ?",
+          "de": "Zehn Paar Socken? Wie lange willst du denn in Hamburg bleiben?",
+          "lit": "Zehn Paar Socken? Wie lange willst du in Hamburg wohnen?"
+        },
+        {
+          "id": "h4-pc02-07",
+          "who": "xinyi",
+          "zh": "我妈妈说，汉堡的冬天很冷，袜子要多带几双。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "冬天|dong1 tian1",
+            "很|hen3",
+            "冷|leng3",
+            "袜子|wa4 zi5",
+            "要|yao4",
+            "多|duo1",
+            "带|dai4",
+            "几|ji3",
+            "双|shuang1"
+          ],
+          "spoken": "wo3/ma1 ma5/shuo1 , han4 bao3/de5/dong1 tian1/hen2/leng3 , wa4 zi5/yao4/duo1/dai4/ji3/shuang1 .",
+          "de": "Meine Mutter sagt, der Winter in Hamburg ist kalt, da nimmt man lieber ein paar Socken mehr mit.",
+          "lit": "Meine Mama sagt, Hamburgs Winter ist sehr kalt, Socken muss man ein paar Paar mehr mitnehmen."
+        },
+        {
+          "id": "h4-pc02-08",
+          "who": "haoran",
+          "zh": "毛衣和袜子都很轻啊。还有什么？",
+          "words": [
+            "毛衣|mao2 yi1",
+            "和|he2",
+            "袜子|wa4 zi5",
+            "都|dou1",
+            "很|hen3",
+            "轻|qing1",
+            "啊|a5",
+            "还|hai2",
+            "有|you3",
+            "什么|shen2 me5"
+          ],
+          "spoken": "mao2 yi1/he2/wa4 zi5/dou1/hen3/qing1/a5 . hai2/you3/shen2 me5 ?",
+          "de": "Pullover und Socken sind doch leicht. Was noch?",
+          "lit": "Pullover und Socken sind beide sehr leicht. Was gibt es noch?"
+        },
+        {
+          "id": "h4-pc02-09",
+          "who": "xinyi",
+          "zh": "两大包中国茶，是给丽娜爸爸妈妈的礼物。",
+          "words": [
+            "两|liang3",
+            "大|da4",
+            "包|bao1",
+            "中国|zhong1 guo2",
+            "茶|cha2",
+            "是|shi4",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "的|de5",
+            "礼物|li3 wu4"
+          ],
+          "spoken": "liang3/da4/bao1/zhong1 guo2/cha2 , shi4/gei3/li4 na4/ba4 ba5/ma1 ma5/de5/li3 wu4 .",
+          "de": "Zwei große Pakete chinesischer Tee, ein Geschenk für Lenas Eltern.",
+          "lit": "Zwei große Pakete chinesischer Tee, das ist ein Geschenk für Lenas Vater und Mutter."
+        },
+        {
+          "id": "h4-pc02-10",
+          "who": "haoran",
+          "zh": "茶也不重。",
+          "words": [
+            "茶|cha2",
+            "也|ye3",
+            "不|bu4",
+            "重|zhong4"
+          ],
+          "spoken": "cha2/ye3/bu2/zhong4 .",
+          "de": "Tee ist auch nicht schwer."
+        },
+        {
+          "id": "h4-pc02-11",
+          "who": "xinyi",
+          "zh": "还有一大包吃的。我妈妈觉得德国的饭不好吃。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "大|da4",
+            "包|bao1",
+            "吃|chi1",
+            "的|de5",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "觉得|jue2 de5",
+            "德国|de2 guo2",
+            "的|de5",
+            "饭|fan4",
+            "不|bu4",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "hai2/you3/yi2/da4/bao1/chi1/de5 . wo3/ma1 ma5/jue2 de5/de2 guo2/de5/fan4/bu4/hao3 chi1 .",
+          "de": "Und ein großes Paket Essen. Meine Mutter findet, dass das Essen in Deutschland nicht schmeckt.",
+          "lit": "Dazu ein großes Paket Essbares. Meine Mama findet, Deutschlands Essen ist nicht lecker."
+        },
+        {
+          "id": "h4-pc02-12",
+          "who": "haoran",
+          "zh": "她去过德国吗？",
+          "words": [
+            "她|ta1",
+            "去|qu4",
+            "过|guo5",
+            "德国|de2 guo2",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/qu4/guo5/de2 guo2/ma5 ?",
+          "de": "War sie schon mal in Deutschland?"
+        },
+        {
+          "id": "h4-pc02-13",
+          "who": "xinyi",
+          "zh": "没去过。可是她觉得，谁做的饭都没有她做的好吃。",
+          "words": [
+            "没|mei2",
+            "去|qu4",
+            "过|guo5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "觉得|jue2 de5",
+            "谁|shei2",
+            "做|zuo4",
+            "的|de5",
+            "饭|fan4",
+            "都|dou1",
+            "没有|mei2 you3",
+            "她|ta1",
+            "做|zuo4",
+            "的|de5",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "mei2/qu4/guo5 . ke3 shi4/ta1/jue2 de5 , shei2/zuo4/de5/fan4/dou1/mei2 you3/ta1/zuo4/de5/hao3 chi1 .",
+          "de": "Nein. Aber sie findet, dass niemandes Essen so gut schmeckt wie ihres.",
+          "lit": "Nicht gewesen. Aber sie findet, egal wer das Essen macht, keins ist so lecker wie das, was sie macht."
+        },
+        {
+          "id": "h4-pc02-14",
+          "who": "haoran",
+          "zh": "那这一大包最重。你把它拿出来，箱子就轻了。",
+          "words": [
+            "那|na4",
+            "这|zhe4",
+            "一|yi1",
+            "大|da4",
+            "包|bao1",
+            "最|zui4",
+            "重|zhong4",
+            "你|ni3",
+            "把|ba3",
+            "它|ta1",
+            "拿|na2",
+            "出来|chu1 lai2",
+            "箱子|xiang1 zi5",
+            "就|jiu4",
+            "轻|qing1",
+            "了|le5"
+          ],
+          "spoken": "na4/zhe4/yi2/da4/bao1/zui4/zhong4 . ni2/ba3/ta1/na2/chu1 lai5 , xiang1 zi5/jiu4/qing1/le5 .",
+          "de": "Dann ist dieses große Paket das Schwerste. Nimm es raus, dann ist der Koffer leichter.",
+          "lit": "Dann ist dieses eine große Paket am schwersten. Wenn du es herausnimmst, ist der Koffer leicht."
+        },
+        {
+          "id": "h4-pc02-15",
+          "who": "xinyi",
+          "zh": "不行！我不带毛衣也要带它，否则我妈妈会不高兴的。",
+          "words": [
+            "不行|bu4 xing2",
+            "我|wo3",
+            "不|bu4",
+            "带|dai4",
+            "毛衣|mao2 yi1",
+            "也|ye3",
+            "要|yao4",
+            "带|dai4",
+            "它|ta1",
+            "否则|fou3 ze2",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "会|hui4",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "的|de5"
+          ],
+          "spoken": "bu4 xing2 ! wo3/bu2/dai4/mao2 yi1/ye3/yao4/dai4/ta1 , fou3 ze2/wo3/ma1 ma5/hui4/bu4/gao1 xing4/de5 .",
+          "de": "Auf keinen Fall! Eher lasse ich die Pullover hier, sonst ist meine Mutter gekränkt.",
+          "lit": "Geht nicht! Auch wenn ich keine Pullover mitnehme, nehme ich es mit, sonst wird meine Mama nicht froh sein."
+        },
+        {
+          "id": "h4-pc02-16",
+          "who": "haoran",
+          "zh": "我有一个好办法：你在机场把吃的都吃了，就不用装在箱子里了。",
+          "words": [
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "办法|ban4 fa3",
+            "你|ni3",
+            "在|zai4",
+            "机场|ji1 chang3",
+            "把|ba3",
+            "吃|chi1",
+            "的|de5",
+            "都|dou1",
+            "吃|chi1",
+            "了|le5",
+            "就|jiu4",
+            "不用|bu2 yong4",
+            "装|zhuang1",
+            "在|zai4",
+            "箱子|xiang1 zi5",
+            "里|li3",
+            "了|le5"
+          ],
+          "spoken": "wo2/you3/yi2/ge5/hao3/ban4 fa3 : ni3/zai4/ji1 chang2/ba3/chi1/de5/dou1/chi1/le5 , jiu4/bu2 yong4/zhuang1/zai4/xiang1 zi5/li5/le5 .",
+          "de": "Ich hab eine gute Idee: Du isst am Flughafen alles auf, dann musst du es nicht in den Koffer packen.",
+          "lit": "Ich habe eine gute Methode: Du isst am Flughafen das Essbare ganz auf, dann musst du es nicht in den Koffer packen."
+        },
+        {
+          "id": "h4-pc02-17",
+          "who": "xinyi",
+          "zh": "这么一大包，我一个人吃得了吗？",
+          "words": [
+            "这么|zhe4 me5",
+            "一|yi1",
+            "大|da4",
+            "包|bao1",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "吃|chi1",
+            "得|de5",
+            "了|liao3",
+            "吗|ma5"
+          ],
+          "spoken": "zhe4 me5/yi2/da4/bao1 , wo3/yi2/ge5/ren2/chi1/de5/liao3/ma5 ?",
+          "de": "So ein großes Paket – schaffe ich das allein?",
+          "lit": "So ein großes Paket, schaffe ich es allein, das zu essen?"
+        },
+        {
+          "id": "h4-pc02-18",
+          "who": "haoran",
+          "zh": "我可以帮你吃。明天我要上班，去不了机场，所以今天晚上就帮你吃吧。",
+          "words": [
+            "我|wo3",
+            "可以|ke3 yi3",
+            "帮|bang1",
+            "你|ni3",
+            "吃|chi1",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "要|yao4",
+            "上班|shang4 ban1",
+            "去|qu4",
+            "不|bu4",
+            "了|liao3",
+            "机场|ji1 chang3",
+            "所以|suo3 yi3",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "就|jiu4",
+            "帮|bang1",
+            "你|ni3",
+            "吃|chi1",
+            "吧|ba5"
+          ],
+          "spoken": "wo2/ke2 yi3/bang1/ni3/chi1 . ming2 tian1/wo3/yao4/shang4 ban1 , qu4/bu5/liao3/ji1 chang3 , suo2 yi3/jin1 tian1/wan3 shang5/jiu4/bang1/ni3/chi1/ba5 .",
+          "de": "Ich kann dir helfen. Morgen muss ich arbeiten und kann nicht mit zum Flughafen, also helfe ich dir lieber heute Abend.",
+          "lit": "Ich kann dir beim Essen helfen. Morgen muss ich arbeiten, kann nicht zum Flughafen gehen, darum helfe ich dir eben heute Abend beim Essen."
+        },
+        {
+          "id": "h4-pc02-19",
+          "who": "xinyi",
+          "zh": "你是想帮我，还是想吃我妈妈做的饭？",
+          "words": [
+            "你|ni3",
+            "是|shi4",
+            "想|xiang3",
+            "帮|bang1",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "想|xiang3",
+            "吃|chi1",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "做|zuo4",
+            "的|de5",
+            "饭|fan4"
+          ],
+          "spoken": "ni3/shi4/xiang3/bang1/wo3 , hai2 shi5/xiang3/chi1/wo3/ma1 ma5/zuo4/de5/fan4 ?",
+          "de": "Willst du mir helfen oder das Essen meiner Mutter essen?",
+          "lit": "Willst du mir helfen, oder willst du das Essen essen, das meine Mama gemacht hat?"
+        },
+        {
+          "id": "h4-pc02-20",
+          "who": "haoran",
+          "zh": "都想。对了，我也给你带了东西：一小包包子，路上吃。",
+          "words": [
+            "都|dou1",
+            "想|xiang3",
+            "对|dui4",
+            "了|le5",
+            "我|wo3",
+            "也|ye3",
+            "给|gei3",
+            "你|ni3",
+            "带|dai4",
+            "了|le5",
+            "东西|dong1 xi5",
+            "一|yi1",
+            "小|xiao3",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "路上|lu4 shang5",
+            "吃|chi1"
+          ],
+          "spoken": "dou1/xiang3 . dui4/le5 , wo2/ye2/gei2/ni3/dai4/le5/dong1 xi5 : yi4/xiao3/bao1/bao1 zi5 , lu4 shang5/chi1 .",
+          "de": "Beides. Ach ja, ich hab dir auch was mitgebracht: ein kleines Päckchen Baozi für unterwegs.",
+          "lit": "Beides will ich. Richtig, ich habe dir auch etwas mitgebracht: ein kleines Paket Baozi, für unterwegs zum Essen."
+        },
+        {
+          "id": "h4-pc02-21",
+          "who": "xinyi",
+          "zh": "浩然！箱子已经这么重，我真的拿不了！",
+          "words": [
+            "浩然|hao4 ran2",
+            "箱子|xiang1 zi5",
+            "已经|yi3 jing1",
+            "这么|zhe4 me5",
+            "重|zhong4",
+            "我|wo3",
+            "真|zhen1",
+            "的|de5",
+            "拿|na2",
+            "不|bu4",
+            "了|liao3"
+          ],
+          "spoken": "hao4 ran2 ! xiang1 zi5/yi3 jing1/zhe4 me5/zhong4 , wo3/zhen1/de5/na2/bu5/liao3 !",
+          "de": "Haoran! Der Koffer ist jetzt schon so schwer, ich kann ihn wirklich nicht mehr tragen!",
+          "lit": "Haoran! Der Koffer ist schon so schwer, ich schaffe es wirklich nicht, ihn zu tragen!"
+        },
+        {
+          "id": "h4-pc02-22",
+          "who": "haoran",
+          "zh": "别担心，包子不用装进箱子。我们现在就吃。",
+          "words": [
+            "别|bie2",
+            "担心|dan1 xin1",
+            "包子|bao1 zi5",
+            "不用|bu2 yong4",
+            "装|zhuang1",
+            "进|jin4",
+            "箱子|xiang1 zi5",
+            "我们|wo3 men5",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "吃|chi1"
+          ],
+          "spoken": "bie2/dan1 xin1 , bao1 zi5/bu2 yong4/zhuang1/jin4/xiang1 zi5 . wo3 men5/xian4 zai4/jiu4/chi1 .",
+          "de": "Keine Sorge, die Baozi müssen nicht in den Koffer. Wir essen sie gleich jetzt.",
+          "lit": "Mach dir keine Sorgen, Baozi muss man nicht in den Koffer packen. Wir essen sie jetzt gleich."
+        },
+        {
+          "id": "h4-pc02-23",
+          "who": "xinyi",
+          "zh": "好吧……今天就到这儿。我们去吃包子了，大家再见！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "我们|wo3 men5",
+            "去|qu4",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3/ba5/jin1 tian1/jiu4/dao4/zhe4 r5 . wo3 men5/qu4/chi1/bao1 zi5/le5 , da4 jia1/zai4 jian4 !",
+          "de": "Na gut … das war es für heute. Wir gehen jetzt Baozi essen, tschüss zusammen!",
+          "lit": "Na gut … heute bis hierher. Wir sind Baozi essen gegangen, alle, auf Wiedersehen!"
+        },
+        {
+          "id": "h4-pc02-24",
+          "who": "haoran",
+          "zh": "大家再见！",
+          "words": [
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "da4 jia1/zai4 jian4 !",
+          "de": "Tschüss zusammen!",
+          "lit": "Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie schwer ist Xinyis Koffer?",
+          "options": [
+            "achtundzwanzig Kilo",
+            "achtzehn Kilo",
+            "zwölf Kilo"
+          ],
+          "answer": 0,
+          "at": "h4-pc02-03"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc02-10"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc02-05",
+            "h4-pc02-09",
+            "h4-pc02-14",
+            "h4-pc02-21"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc02-09",
+          "gap": 2,
+          "wrong": [
+            "件|jian4",
+            "双|shuang1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc02-11",
+          "at": "h4-pc02-13",
+          "q": {
+            "id": "h4-pc02-q1",
+            "zh": "欣怡的妈妈为什么给她装了一大包吃的？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "为什么|wei4 shen2 me5",
+              "给|gei3",
+              "她|ta1",
+              "装|zhuang1",
+              "了|le5",
+              "一|yi1",
+              "大|da4",
+              "包|bao1",
+              "吃|chi1",
+              "的|de5"
+            ],
+            "spoken": "xin1 yi2/de5/ma1 ma5/wei4 shen2 me5/gei3/ta1/zhuang1/le5/yi2/da4/bao1/chi1/de5 ?",
+            "de": "Warum hat Xinyis Mutter ihr ein großes Paket Essen eingepackt?"
+          },
+          "options": [
+            {
+              "id": "h4-pc02-q1a",
+              "zh": "她觉得德国的饭不好吃。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "德国|de2 guo2",
+                "的|de5",
+                "饭|fan4",
+                "不|bu4",
+                "好吃|hao3 chi1"
+              ],
+              "spoken": "ta1/jue2 de5/de2 guo2/de5/fan4/bu4/hao3 chi1 .",
+              "de": "Sie findet das Essen in Deutschland nicht lecker."
+            },
+            {
+              "id": "h4-pc02-q1b",
+              "zh": "她觉得汉堡的冬天很冷。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "汉堡|han4 bao3",
+                "的|de5",
+                "冬天|dong1 tian1",
+                "很|hen3",
+                "冷|leng3"
+              ],
+              "spoken": "ta1/jue2 de5/han4 bao3/de5/dong1 tian1/hen2/leng3 .",
+              "de": "Sie findet den Winter in Hamburg kalt."
+            },
+            {
+              "id": "h4-pc02-q1c",
+              "zh": "丽娜的爸爸妈妈喜欢中国菜。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "爸爸|ba4 ba5",
+                "妈妈|ma1 ma5",
+                "喜欢|xi3 huan5",
+                "中国|zhong1 guo2",
+                "菜|cai4"
+              ],
+              "spoken": "li4 na4/de5/ba4 ba5/ma1 ma5/xi3 huan5/zhong1 guo2/cai4 .",
+              "de": "Lenas Eltern mögen chinesisches Essen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was schlägt Haoran vor?",
+          "options": [
+            "Xinyi soll das Essen am Flughafen aufessen.",
+            "Xinyi soll die Pullover zu Hause lassen.",
+            "Lena soll das Paket tragen."
+          ],
+          "answer": 0,
+          "at": "h4-pc02-16"
+        },
+        {
+          "type": "zh",
+          "at": "h4-pc02-18",
+          "q": {
+            "id": "h4-pc02-q2",
+            "zh": "浩然明天为什么不能去机场？",
+            "words": [
+              "浩然|hao4 ran2",
+              "明天|ming2 tian1",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "能|neng2",
+              "去|qu4",
+              "机场|ji1 chang3"
+            ],
+            "spoken": "hao4 ran2/ming2 tian1/wei4 shen2 me5/bu4/neng2/qu4/ji1 chang3 ?",
+            "de": "Warum kann Haoran morgen nicht zum Flughafen?"
+          },
+          "options": [
+            {
+              "id": "h4-pc02-q2a",
+              "zh": "他要上班。",
+              "words": [
+                "他|ta1",
+                "要|yao4",
+                "上班|shang4 ban1"
+              ],
+              "spoken": "ta1/yao4/shang4 ban1 .",
+              "de": "Er muss arbeiten."
+            },
+            {
+              "id": "h4-pc02-q2b",
+              "zh": "他要吃包子。",
+              "words": [
+                "他|ta1",
+                "要|yao4",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/yao4/chi1/bao1 zi5 .",
+              "de": "Er will Baozi essen."
+            },
+            {
+              "id": "h4-pc02-q2c",
+              "zh": "他的箱子太重了。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "箱子|xiang1 zi5",
+                "太|tai4",
+                "重|zhong4",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/xiang1 zi5/tai4/zhong4/le5 .",
+              "de": "Sein Koffer ist zu schwer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Haoran für Xinyi mitgebracht?",
+          "options": [
+            "ein kleines Päckchen Baozi",
+            "zwei große Pakete Tee",
+            "zehn Paar Socken"
+          ],
+          "answer": 0,
+          "at": "h4-pc02-20"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc02-20",
+            "h4-pc02-21",
+            "h4-pc02-22"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "寒假|han2 jia4",
+            "收拾|shou1 shi5",
+            "毛衣|mao2 yi1",
+            "袜子|wa4 zi5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

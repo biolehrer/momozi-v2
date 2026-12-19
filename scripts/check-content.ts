@@ -181,7 +181,8 @@ if (files.includes(BAUSTEIN_INFO))
       .flatMap((x) => readJson<{ sentences?: Sentence[] }>(x).sentences ?? [])
     const extra = files.includes(EXTRA) ? (readJson<{ words?: Word[] }>(EXTRA).words ?? []) : []
     const extraKeys = new Set(extra.map((w) => wordKey(w)))
-    const readerFor = (level: number) => zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences)
+    const readerFor = (level: number) =>
+      zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences, (k) => extraKeys.has(k))
     const hasStrokes = (c: string) => fs.existsSync(path.join(STROKE_DIR, `${DERIVED_STROKES[c] ?? c}.json`))
     const r = checkBausteinInfo(BAUSTEIN_INFO, readJson(BAUSTEIN_INFO), {
       parts,
@@ -325,7 +326,7 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f
     const extra = files.includes(EXTRA) ? (readJson<{ words?: (Word & { k?: string })[] }>(EXTRA).words ?? []) : []
     const extraKeys = new Set(extra.map((w) => wordKey(w)))
     const names = new Set(extra.filter((w) => w.k === 'name').map((w) => wordKey(w)))
-    const reader = zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences)
+    const reader = zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences, (k) => extraKeys.has(k))
     return checkWordUsage(f, readJson(f), { words, names, path: buildPath(lessons), reader, today })
   })
 

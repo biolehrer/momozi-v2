@@ -2587,6 +2587,3468 @@
       "de": "Lena hat alle Bewerbungsunterlagen vorbereitet.",
       "lit": "Lena hat die Bewerbungsunterlagen alle fertig vorbereitet.",
       "of": "h4-l04-s28"
+    },
+    {
+      "id": "h4-l05-s01",
+      "zh": "寒假开始了，丽娜和欣怡要去汉堡。",
+      "words": [
+        "寒假|han2 jia4",
+        "开始|kai1 shi3",
+        "了|le5",
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "要|yao4",
+        "去|qu4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "han2 jia4/kai1 shi3/le5 , li4 na4/he2/xin1 yi2/yao4/qu4/han4 bao3 .",
+      "de": "Die Winterferien haben angefangen, und Lena und Xinyi fahren nach Hamburg.",
+      "lit": "Die Winterferien haben begonnen, Lena und Xinyi wollen nach Hamburg."
+    },
+    {
+      "id": "h4-l05-s02",
+      "zh": "我们明天就要走了，今天得收拾行李。",
+      "words": [
+        "我们|wo3 men5",
+        "明天|ming2 tian1",
+        "就|jiu4",
+        "要|yao4",
+        "走|zou3",
+        "了|le5",
+        "今天|jin1 tian1",
+        "得|dei3",
+        "收拾|shou1 shi5",
+        "行李|xing2 li5"
+      ],
+      "spoken": "wo3 men5/ming2 tian1/jiu4/yao4/zou3/le5 , jin1 tian1/dei3/shou1 shi5/xing2 li5 .",
+      "de": "Morgen geht es schon los, heute müssen wir packen.",
+      "lit": "Wir gehen morgen schon, heute müssen wir das Gepäck packen.",
+      "alt": [
+        "明天我们就要走了，今天得收拾行李。"
+      ]
+    },
+    {
+      "id": "h4-l05-s03",
+      "zh": "欣怡把衣服一件一件地装进箱子里。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "衣服|yi1 fu5",
+        "一|yi1",
+        "件|jian4",
+        "一|yi1",
+        "件|jian4",
+        "地|de5",
+        "装|zhuang1",
+        "进|jin4",
+        "箱子|xiang1 zi5",
+        "里|li3"
+      ],
+      "spoken": "xin1 yi2/ba3/yi1 fu5/yi2/jian4/yi2/jian4/de5/zhuang1/jin4/xiang1 zi5/li5 .",
+      "de": "Xinyi packt ihre Kleidung Stück für Stück in den Koffer."
+    },
+    {
+      "id": "h4-l05-s04",
+      "zh": "丽娜只带一个背包。",
+      "words": [
+        "丽娜|li4 na4",
+        "只|zhi3",
+        "带|dai4",
+        "一|yi1",
+        "个|ge4",
+        "背包|bei1 bao1"
+      ],
+      "spoken": "li4 na4/zhi3/dai4/yi2/ge5/bei1 bao1 .",
+      "de": "Lena nimmt nur einen Rucksack mit."
+    },
+    {
+      "id": "h4-l05-s05",
+      "zh": "你的行李收拾好了吗？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "行李|xing2 li5",
+        "收拾|shou1 shi5",
+        "好|hao3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/de5/xing2 li5/shou1 shi5/hao3/le5/ma5 ?",
+      "de": "Bist du mit dem Packen fertig?",
+      "lit": "Ist dein Gepäck fertig gepackt?"
+    },
+    {
+      "id": "h4-l05-s06",
+      "zh": "寒假你有什么计划？",
+      "words": [
+        "寒假|han2 jia4",
+        "你|ni3",
+        "有|you3",
+        "什么|shen2 me5",
+        "计划|ji4 hua4"
+      ],
+      "spoken": "han2 jia4/ni2/you3/shen2 me5/ji4 hua4 ?",
+      "de": "Was hast du in den Winterferien vor?",
+      "lit": "Was für Pläne hast du in den Winterferien?"
+    },
+    {
+      "id": "h4-l05-s07",
+      "zh": "这些书也要装进去吗？",
+      "words": [
+        "这些|zhe4 xie1",
+        "书|shu1",
+        "也|ye3",
+        "要|yao4",
+        "装|zhuang1",
+        "进去|jin4 qu4",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 xie1/shu1/ye3/yao4/zhuang1/jin4 qu5/ma5 ?",
+      "de": "Sollen diese Bücher auch mit hinein?",
+      "lit": "Muss man diese Bücher auch hineinpacken?"
+    },
+    {
+      "id": "h4-l05-v01",
+      "zh": "浩然只带一个背包。",
+      "words": [
+        "浩然|hao4 ran2",
+        "只|zhi3",
+        "带|dai4",
+        "一|yi1",
+        "个|ge4",
+        "背包|bei1 bao1"
+      ],
+      "spoken": "hao4 ran2/zhi3/dai4/yi2/ge5/bei1 bao1 .",
+      "de": "Haoran nimmt nur einen Rucksack mit.",
+      "of": "h4-l05-s04"
+    },
+    {
+      "id": "h4-l05-s08",
+      "zh": "箱子里有两个盒子和一个袋子。",
+      "words": [
+        "箱子|xiang1 zi5",
+        "里|li3",
+        "有|you3",
+        "两|liang3",
+        "个|ge4",
+        "盒子|he2 zi5",
+        "和|he2",
+        "一|yi1",
+        "个|ge4",
+        "袋子|dai4 zi5"
+      ],
+      "spoken": "xiang1 zi5/li5/you2/liang3/ge5/he2 zi5/he2/yi2/ge5/dai4 zi5 .",
+      "de": "Im Koffer sind zwei Schachteln und ein Beutel."
+    },
+    {
+      "id": "h4-l05-s09",
+      "zh": "这个盒子里是什么？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "盒子|he2 zi5",
+        "里|li3",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "zhe4/ge5/he2 zi5/li5/shi4/shen2 me5 ?",
+      "de": "Was ist in dieser Schachtel?"
+    },
+    {
+      "id": "h4-l05-s10",
+      "zh": "欣怡给丽娜的爸爸妈妈买了两大包中国茶。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "买|mai3",
+        "了|le5",
+        "两|liang3",
+        "大|da4",
+        "包|bao1",
+        "中国|zhong1 guo2",
+        "茶|cha2"
+      ],
+      "spoken": "xin1 yi2/gei3/li4 na4/de5/ba4 ba5/ma1 ma5/mai3/le5/liang3/da4/bao1/zhong1 guo2/cha2 .",
+      "de": "Xinyi hat für Lenas Eltern zwei große Pakete chinesischen Tee gekauft.",
+      "lit": "Xinyi hat Lenas Vater und Mutter zwei große Pakete chinesischen Tee gekauft."
+    },
+    {
+      "id": "h4-l05-s11",
+      "zh": "欣怡的妈妈给她装了一大包吃的。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "给|gei3",
+        "她|ta1",
+        "装|zhuang1",
+        "了|le5",
+        "一|yi1",
+        "大|da4",
+        "包|bao1",
+        "吃|chi1",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/gei3/ta1/zhuang1/le5/yi2/da4/bao1/chi1/de5 .",
+      "de": "Xinyis Mutter hat ihr ein großes Paket mit Essen eingepackt.",
+      "lit": "Xinyis Mutter hat ihr ein großes Paket Essbares eingepackt."
+    },
+    {
+      "id": "h4-l05-s12",
+      "zh": "丽娜家里有衣服，她只带了一小包。",
+      "words": [
+        "丽娜|li4 na4",
+        "家|jia1",
+        "里|li3",
+        "有|you3",
+        "衣服|yi1 fu5",
+        "她|ta1",
+        "只|zhi3",
+        "带|dai4",
+        "了|le5",
+        "一|yi1",
+        "小|xiao3",
+        "包|bao1"
+      ],
+      "spoken": "li4 na4/jia1/li5/you3/yi1 fu5 , ta1/zhi3/dai4/le5/yi4/xiao3/bao1 .",
+      "de": "Lena hat zu Hause Kleidung, sie nimmt nur ein kleines Päckchen mit.",
+      "lit": "Bei Lena zu Hause gibt es Kleidung, sie hat nur ein kleines Paket mitgenommen."
+    },
+    {
+      "id": "h4-l05-s13",
+      "zh": "这个袋子太小了，装不进去。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "袋子|dai4 zi5",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5",
+        "装|zhuang1",
+        "不|bu4",
+        "进去|jin4 qu4"
+      ],
+      "spoken": "zhe4/ge5/dai4 zi5/tai4/xiao3/le5 , zhuang1/bu5/jin4 qu5 .",
+      "de": "Der Beutel ist zu klein, das passt nicht hinein.",
+      "lit": "Dieser Beutel ist zu klein, man kann es nicht hineinpacken."
+    },
+    {
+      "id": "h4-l05-s14",
+      "zh": "这两大包茶是送给谁的？",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "大|da4",
+        "包|bao1",
+        "茶|cha2",
+        "是|shi4",
+        "送|song4",
+        "给|gei3",
+        "谁|shei2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/liang3/da4/bao1/cha2/shi4/song4/gei3/shei2/de5 ?",
+      "de": "Für wen sind die zwei großen Pakete Tee?",
+      "lit": "Wem werden diese zwei großen Pakete Tee geschenkt?"
+    },
+    {
+      "id": "h4-l05-s15",
+      "zh": "那个盒子里是一个小礼物。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "盒子|he2 zi5",
+        "里|li3",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "小|xiao3",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "na4/ge5/he2 zi5/li5/shi4/yi2/ge5/xiao2/li3 wu4 .",
+      "de": "In der Schachtel dort ist ein kleines Geschenk."
+    },
+    {
+      "id": "h4-l05-s16",
+      "zh": "汉堡的冬天很冷，欣怡带了三件毛衣。",
+      "words": [
+        "汉堡|han4 bao3",
+        "的|de5",
+        "冬天|dong1 tian1",
+        "很|hen3",
+        "冷|leng3",
+        "欣怡|xin1 yi2",
+        "带|dai4",
+        "了|le5",
+        "三|san1",
+        "件|jian4",
+        "毛衣|mao2 yi1"
+      ],
+      "spoken": "han4 bao3/de5/dong1 tian1/hen2/leng3 , xin1 yi2/dai4/le5/san1/jian4/mao2 yi1 .",
+      "de": "Der Winter in Hamburg ist kalt, darum nimmt Xinyi drei Pullover mit.",
+      "lit": "Hamburgs Winter ist sehr kalt, Xinyi hat drei Pullover mitgenommen."
+    },
+    {
+      "id": "h4-l05-s17",
+      "zh": "这件外套是新买的。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "外套|wai4 tao4",
+        "是|shi4",
+        "新|xin1",
+        "买|mai3",
+        "的|de5"
+      ],
+      "spoken": "zhe4/jian4/wai4 tao4/shi4/xin1/mai3/de5 .",
+      "de": "Diese Jacke ist neu.",
+      "lit": "Diese Jacke ist neu gekauft."
+    },
+    {
+      "id": "h4-l05-s18",
+      "zh": "她装了十双袜子。",
+      "words": [
+        "她|ta1",
+        "装|zhuang1",
+        "了|le5",
+        "十|shi2",
+        "双|shuang1",
+        "袜子|wa4 zi5"
+      ],
+      "spoken": "ta1/zhuang1/le5/shi2/shuang1/wa4 zi5 .",
+      "de": "Sie hat zehn Paar Socken eingepackt."
+    },
+    {
+      "id": "h4-l05-s19",
+      "zh": "别忘了带帽子！",
+      "words": [
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "带|dai4",
+        "帽子|mao4 zi5"
+      ],
+      "spoken": "bie2/wang4/le5/dai4/mao4 zi5 !",
+      "de": "Vergiss die Mütze nicht!",
+      "lit": "Vergiss nicht, die Mütze mitzunehmen!"
+    },
+    {
+      "id": "h4-l05-s20",
+      "zh": "你带了几件外套？",
+      "words": [
+        "你|ni3",
+        "带|dai4",
+        "了|le5",
+        "几|ji3",
+        "件|jian4",
+        "外套|wai4 tao4"
+      ],
+      "spoken": "ni3/dai4/le5/ji3/jian4/wai4 tao4 ?",
+      "de": "Wie viele Jacken nimmst du mit?",
+      "lit": "Wie viele Jacken hast du mitgenommen?"
+    },
+    {
+      "id": "h4-l05-s21",
+      "zh": "这双袜子是谁的？",
+      "words": [
+        "这|zhe4",
+        "双|shuang1",
+        "袜子|wa4 zi5",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/shuang1/wa4 zi5/shi4/shei2/de5 ?",
+      "de": "Wem gehören diese Socken?",
+      "lit": "Wessen ist dieses Paar Socken?"
+    },
+    {
+      "id": "h4-l05-s22",
+      "zh": "这件毛衣是我妈妈送给我的。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "毛衣|mao2 yi1",
+        "是|shi4",
+        "我|wo3",
+        "妈妈|ma1 ma5",
+        "送|song4",
+        "给|gei3",
+        "我|wo3",
+        "的|de5"
+      ],
+      "spoken": "zhe4/jian4/mao2 yi1/shi4/wo3/ma1 ma5/song4/gei2/wo3/de5 .",
+      "de": "Diesen Pullover hat mir meine Mutter geschenkt."
+    },
+    {
+      "id": "h4-l05-v03",
+      "zh": "北京的冬天也很冷，丽娜买了两件毛衣。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "冬天|dong1 tian1",
+        "也|ye3",
+        "很|hen3",
+        "冷|leng3",
+        "丽娜|li4 na4",
+        "买|mai3",
+        "了|le5",
+        "两|liang3",
+        "件|jian4",
+        "毛衣|mao2 yi1"
+      ],
+      "spoken": "bei3 jing1/de5/dong1 tian1/ye2/hen2/leng3 , li4 na4/mai3/le5/liang3/jian4/mao2 yi1 .",
+      "de": "Der Winter in Peking ist auch kalt, Lena hat zwei Pullover gekauft.",
+      "lit": "Pekings Winter ist auch sehr kalt, Lena hat zwei Pullover gekauft.",
+      "of": "h4-l05-s16"
+    },
+    {
+      "id": "h4-l05-s23",
+      "zh": "欣怡的箱子太重了！",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "箱子|xiang1 zi5",
+        "太|tai4",
+        "重|zhong4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/de5/xiang1 zi5/tai4/zhong4/le5 !",
+      "de": "Xinyis Koffer ist viel zu schwer!",
+      "lit": "Xinyis Koffer ist zu schwer!"
+    },
+    {
+      "id": "h4-l05-s24",
+      "zh": "丽娜的背包很轻。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "背包|bei1 bao1",
+        "很|hen3",
+        "轻|qing1"
+      ],
+      "spoken": "li4 na4/de5/bei1 bao1/hen3/qing1 .",
+      "de": "Lenas Rucksack ist ganz leicht.",
+      "lit": "Lenas Rucksack ist sehr leicht."
+    },
+    {
+      "id": "h4-l05-s25",
+      "zh": "这个箱子有多重？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "箱子|xiang1 zi5",
+        "有|you3",
+        "多|duo1",
+        "重|zhong4"
+      ],
+      "spoken": "zhe4/ge5/xiang1 zi5/you3/duo1/zhong4 ?",
+      "de": "Wie schwer ist dieser Koffer?"
+    },
+    {
+      "id": "h4-l05-s26",
+      "zh": "毛衣很轻，书很重。",
+      "words": [
+        "毛衣|mao2 yi1",
+        "很|hen3",
+        "轻|qing1",
+        "书|shu1",
+        "很|hen3",
+        "重|zhong4"
+      ],
+      "spoken": "mao2 yi1/hen3/qing1 , shu1/hen3/zhong4 .",
+      "de": "Pullover sind leicht, Bücher sind schwer."
+    },
+    {
+      "id": "h4-l05-s27",
+      "zh": "已经二十五公斤了，太重了。",
+      "words": [
+        "已经|yi3 jing1",
+        "二|er4",
+        "十|shi2",
+        "五|wu3",
+        "公斤|gong1 jin1",
+        "了|le5",
+        "太|tai4",
+        "重|zhong4",
+        "了|le5"
+      ],
+      "spoken": "yi3 jing1/er4/shi2/wu3/gong1 jin1/le5 , tai4/zhong4/le5 .",
+      "de": "Das sind schon fünfundzwanzig Kilo, viel zu schwer.",
+      "lit": "Es sind schon fünfundzwanzig Kilo, zu schwer."
+    },
+    {
+      "id": "h4-l05-s28",
+      "zh": "你的背包怎么这么轻？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "背包|bei1 bao1",
+        "怎么|zen3 me5",
+        "这么|zhe4 me5",
+        "轻|qing1"
+      ],
+      "spoken": "ni3/de5/bei1 bao1/zen3 me5/zhe4 me5/qing1 ?",
+      "de": "Warum ist dein Rucksack so leicht?"
+    },
+    {
+      "id": "h4-l05-s29",
+      "zh": "轻的东西放在上面。",
+      "words": [
+        "轻|qing1",
+        "的|de5",
+        "东西|dong1 xi5",
+        "放|fang4",
+        "在|zai4",
+        "上面|shang4 mian4"
+      ],
+      "spoken": "qing1/de5/dong1 xi5/fang4/zai4/shang4 mian5 .",
+      "de": "Leichte Sachen kommen nach oben.",
+      "lit": "Leichte Dinge legt man oben hin."
+    },
+    {
+      "id": "h4-l05-v04",
+      "zh": "浩然的箱子太重了！",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "箱子|xiang1 zi5",
+        "太|tai4",
+        "重|zhong4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/xiang1 zi5/tai4/zhong4/le5 !",
+      "de": "Haorans Koffer ist viel zu schwer!",
+      "lit": "Haorans Koffer ist zu schwer!",
+      "of": "h4-l05-s23"
+    },
+    {
+      "id": "h4-l05-s30",
+      "zh": "这么多东西，你拿得了吗？",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "东西|dong1 xi5",
+        "你|ni3",
+        "拿|na2",
+        "得|de5",
+        "了|liao3",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 me5/duo1/dong1 xi5 , ni3/na2/de5/liao3/ma5 ?",
+      "de": "So viele Sachen – kannst du die tragen?",
+      "lit": "So viele Dinge, schaffst du es, sie zu nehmen?"
+    },
+    {
+      "id": "h4-l05-s31",
+      "zh": "箱子太重了，我一个人拿不了。",
+      "words": [
+        "箱子|xiang1 zi5",
+        "太|tai4",
+        "重|zhong4",
+        "了|le5",
+        "我|wo3",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "拿|na2",
+        "不|bu4",
+        "了|liao3"
+      ],
+      "spoken": "xiang1 zi5/tai4/zhong4/le5 , wo3/yi2/ge5/ren2/na2/bu5/liao3 .",
+      "de": "Der Koffer ist zu schwer, allein kann ich ihn nicht tragen.",
+      "lit": "Der Koffer ist zu schwer, ich allein schaffe es nicht, ihn zu nehmen."
+    },
+    {
+      "id": "h4-l05-s32",
+      "zh": "这么多毛衣，你穿得了吗？",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "毛衣|mao2 yi1",
+        "你|ni3",
+        "穿|chuan1",
+        "得|de5",
+        "了|liao3",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 me5/duo1/mao2 yi1 , ni3/chuan1/de5/liao3/ma5 ?",
+      "de": "So viele Pullover – kannst du die überhaupt alle anziehen?",
+      "lit": "So viele Pullover, schaffst du es, sie anzuziehen?"
+    },
+    {
+      "id": "h4-l05-s33",
+      "zh": "浩然明天要上班，去不了机场。",
+      "words": [
+        "浩然|hao4 ran2",
+        "明天|ming2 tian1",
+        "要|yao4",
+        "上班|shang4 ban1",
+        "去|qu4",
+        "不|bu4",
+        "了|liao3",
+        "机场|ji1 chang3"
+      ],
+      "spoken": "hao4 ran2/ming2 tian1/yao4/shang4 ban1 , qu4/bu5/liao3/ji1 chang3 .",
+      "de": "Haoran muss morgen arbeiten und kann nicht mit zum Flughafen.",
+      "lit": "Haoran muss morgen arbeiten, er kann nicht zum Flughafen gehen.",
+      "alt": [
+        "明天浩然要上班，去不了机场。"
+      ]
+    },
+    {
+      "id": "h4-l05-s34",
+      "zh": "这么多吃的，两个人吃得了吗？",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "吃|chi1",
+        "的|de5",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2",
+        "吃|chi1",
+        "得|de5",
+        "了|liao3",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 me5/duo1/chi1/de5 , liang3/ge5/ren2/chi1/de5/liao3/ma5 ?",
+      "de": "So viel Essen – schaffen zwei Leute das?",
+      "lit": "So viel Essbares, schaffen es zwei Leute, das zu essen?"
+    },
+    {
+      "id": "h4-l05-s35",
+      "zh": "背包很轻，我拿得了。",
+      "words": [
+        "背包|bei1 bao1",
+        "很|hen3",
+        "轻|qing1",
+        "我|wo3",
+        "拿|na2",
+        "得|de5",
+        "了|liao3"
+      ],
+      "spoken": "bei1 bao1/hen3/qing1 , wo3/na2/de5/liao3 .",
+      "de": "Der Rucksack ist leicht, den kann ich tragen.",
+      "lit": "Der Rucksack ist sehr leicht, ich schaffe es, ihn zu nehmen."
+    },
+    {
+      "id": "h4-l05-s36",
+      "zh": "欣怡把两件毛衣拿出来了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "两|liang3",
+        "件|jian4",
+        "毛衣|mao2 yi1",
+        "拿|na2",
+        "出来|chu1 lai2",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/ba2/liang3/jian4/mao2 yi1/na2/chu1 lai5/le5 .",
+      "de": "Xinyi nimmt zwei Pullover wieder heraus.",
+      "lit": "Xinyi hat zwei Pullover herausgenommen."
+    },
+    {
+      "id": "h4-l05-s37",
+      "zh": "可是箱子还是很重。",
+      "words": [
+        "可是|ke3 shi4",
+        "箱子|xiang1 zi5",
+        "还是|hai2 shi5",
+        "很|hen3",
+        "重|zhong4"
+      ],
+      "spoken": "ke3 shi4/xiang1 zi5/hai2 shi5/hen3/zhong4 .",
+      "de": "Aber der Koffer ist immer noch schwer.",
+      "lit": "Aber der Koffer ist trotzdem sehr schwer."
+    },
+    {
+      "id": "h4-l05-s38",
+      "zh": "这两大包茶，欣怡不带毛衣也要带。",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "大|da4",
+        "包|bao1",
+        "茶|cha2",
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "带|dai4",
+        "毛衣|mao2 yi1",
+        "也|ye3",
+        "要|yao4",
+        "带|dai4"
+      ],
+      "spoken": "zhe4/liang3/da4/bao1/cha2 , xin1 yi2/bu2/dai4/mao2 yi1/ye3/yao4/dai4 .",
+      "de": "Die zwei großen Pakete Tee nimmt Xinyi mit, auch wenn dafür ein Pullover zu Hause bleibt.",
+      "lit": "Diese zwei großen Pakete Tee will Xinyi mitnehmen, auch wenn sie keinen Pullover mitnimmt."
+    },
+    {
+      "id": "h4-l05-s39",
+      "zh": "寒假的时候，欣怡住在丽娜家。",
+      "words": [
+        "寒假|han2 jia4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "欣怡|xin1 yi2",
+        "住|zhu4",
+        "在|zai4",
+        "丽娜|li4 na4",
+        "家|jia1"
+      ],
+      "spoken": "han2 jia4/de5/shi2 hou5 , xin1 yi2/zhu4/zai4/li4 na4/jia1 .",
+      "de": "In den Winterferien wohnt Xinyi bei Lena.",
+      "lit": "In den Winterferien wohnt Xinyi in Lenas Zuhause."
+    },
+    {
+      "id": "h4-l05-s40",
+      "zh": "丽娜批评欣怡带的东西太多。",
+      "words": [
+        "丽娜|li4 na4",
+        "批评|pi1 ping2",
+        "欣怡|xin1 yi2",
+        "带|dai4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "太|tai4",
+        "多|duo1"
+      ],
+      "spoken": "li4 na4/pi1 ping2/xin1 yi2/dai4/de5/dong1 xi5/tai4/duo1 .",
+      "de": "Lena kritisiert Xinyi, weil sie zu viel mitnimmt.",
+      "lit": "Lena kritisiert Xinyi, die mitgenommenen Dinge sind zu viele."
+    },
+    {
+      "id": "h4-l05-s41",
+      "zh": "你得少带一点儿，否则箱子会太重。",
+      "words": [
+        "你|ni3",
+        "得|dei3",
+        "少|shao3",
+        "带|dai4",
+        "一点儿|yi4 dian3 r5",
+        "否则|fou3 ze2",
+        "箱子|xiang1 zi5",
+        "会|hui4",
+        "太|tai4",
+        "重|zhong4"
+      ],
+      "spoken": "ni2/dei2/shao3/dai4/yi4 dian3 r5 , fou3 ze2/xiang1 zi5/hui4/tai4/zhong4 .",
+      "de": "Du musst weniger mitnehmen, sonst wird der Koffer zu schwer.",
+      "lit": "Du musst ein bisschen weniger mitnehmen, sonst wird der Koffer zu schwer sein."
+    },
+    {
+      "id": "h4-l05-s42",
+      "zh": "外套和帽子也装进箱子了。",
+      "words": [
+        "外套|wai4 tao4",
+        "和|he2",
+        "帽子|mao4 zi5",
+        "也|ye3",
+        "装|zhuang1",
+        "进|jin4",
+        "箱子|xiang1 zi5",
+        "了|le5"
+      ],
+      "spoken": "wai4 tao4/he2/mao4 zi5/ye3/zhuang1/jin4/xiang1 zi5/le5 .",
+      "de": "Jacke und Mütze sind auch im Koffer.",
+      "lit": "Die Jacke und die Mütze sind auch in den Koffer gepackt worden."
+    },
+    {
+      "id": "h4-l05-s43",
+      "zh": "欣怡又收拾了一次，拿出来五双袜子。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "又|you4",
+        "收拾|shou1 shi5",
+        "了|le5",
+        "一|yi1",
+        "次|ci4",
+        "拿|na2",
+        "出来|chu1 lai2",
+        "五|wu3",
+        "双|shuang1",
+        "袜子|wa4 zi5"
+      ],
+      "spoken": "xin1 yi2/you4/shou1 shi5/le5/yi2/ci4 , na2/chu1 lai5/wu3/shuang1/wa4 zi5 .",
+      "de": "Xinyi packt noch einmal und nimmt fünf Paar Socken wieder heraus.",
+      "lit": "Xinyi hat noch einmal gepackt und fünf Paar Socken herausgenommen."
+    },
+    {
+      "id": "h4-l05-v05",
+      "zh": "可是背包还是很重。",
+      "words": [
+        "可是|ke3 shi4",
+        "背包|bei1 bao1",
+        "还是|hai2 shi5",
+        "很|hen3",
+        "重|zhong4"
+      ],
+      "spoken": "ke3 shi4/bei1 bao1/hai2 shi5/hen3/zhong4 .",
+      "de": "Aber der Rucksack ist immer noch schwer.",
+      "lit": "Aber der Rucksack ist trotzdem sehr schwer.",
+      "of": "h4-l05-s37"
+    },
+    {
+      "id": "h4-l06-s01",
+      "zh": "机场大厅里人很多。",
+      "words": [
+        "机场|ji1 chang3",
+        "大厅|da4 ting1",
+        "里|li3",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "ji1 chang3/da4 ting1/li5/ren2/hen3/duo1 .",
+      "de": "In der Flughafenhalle sind viele Leute."
+    },
+    {
+      "id": "h4-l06-s02",
+      "zh": "安检的时候，要把手机和电脑拿出来。",
+      "words": [
+        "安检|an1 jian3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "把|ba3",
+        "手机|shou3 ji1",
+        "和|he2",
+        "电脑|dian4 nao3",
+        "拿|na2",
+        "出来|chu1 lai2"
+      ],
+      "spoken": "an1 jian3/de5/shi2 hou5 , yao4/ba2/shou3 ji1/he2/dian4 nao3/na2/chu1 lai5 .",
+      "de": "Bei der Sicherheitskontrolle muss man Handy und Computer herausnehmen."
+    },
+    {
+      "id": "h4-l06-s03",
+      "zh": "飞机上禁止用手机打电话。",
+      "words": [
+        "飞机|fei1 ji1",
+        "上|shang4",
+        "禁止|jin4 zhi3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "fei1 ji1/shang5/jin4 zhi3/yong4/shou3 ji1/da3/dian4 hua4 .",
+      "de": "Im Flugzeug darf man nicht mit dem Handy telefonieren.",
+      "lit": "Im Flugzeug ist es verboten, mit dem Handy zu telefonieren."
+    },
+    {
+      "id": "h4-l06-s04",
+      "zh": "过安检的时候，不允许带水。",
+      "words": [
+        "过|guo4",
+        "安检|an1 jian3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "不|bu4",
+        "允许|yun3 xu3",
+        "带|dai4",
+        "水|shui3"
+      ],
+      "spoken": "guo4/an1 jian3/de5/shi2 hou5 , bu4/yun2 xu3/dai4/shui3 .",
+      "de": "Durch die Sicherheitskontrolle darf man kein Wasser mitnehmen.",
+      "lit": "Wenn man durch die Sicherheitskontrolle geht, ist es nicht erlaubt, Wasser mitzunehmen."
+    },
+    {
+      "id": "h4-l06-s05",
+      "zh": "我们先去安检吧。",
+      "words": [
+        "我们|wo3 men5",
+        "先|xian1",
+        "去|qu4",
+        "安检|an1 jian3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/xian1/qu4/an1 jian3/ba5 .",
+      "de": "Lass uns zuerst zur Sicherheitskontrolle gehen."
+    },
+    {
+      "id": "h4-l06-s06",
+      "zh": "大厅里有很多商店。",
+      "words": [
+        "大厅|da4 ting1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "商店|shang1 dian4"
+      ],
+      "spoken": "da4 ting1/li5/you2/hen3/duo1/shang1 dian4 .",
+      "de": "In der Halle gibt es viele Geschäfte."
+    },
+    {
+      "id": "h4-l06-s07",
+      "zh": "欣怡的妈妈允许她去汉堡了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "允许|yun3 xu3",
+        "她|ta1",
+        "去|qu4",
+        "汉堡|han4 bao3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/yun2 xu3/ta1/qu4/han4 bao3/le5 .",
+      "de": "Xinyis Mutter hat ihr erlaubt, nach Hamburg zu fahren."
+    },
+    {
+      "id": "h4-l06-v01",
+      "zh": "火车站大厅里人很多。",
+      "words": [
+        "火车|huo3 che1",
+        "站|zhan4",
+        "大厅|da4 ting1",
+        "里|li3",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "huo3 che1/zhan4/da4 ting1/li5/ren2/hen3/duo1 .",
+      "de": "In der Bahnhofshalle sind viele Leute.",
+      "of": "h4-l06-s01"
+    },
+    {
+      "id": "h4-l06-s08",
+      "zh": "我们的航班是上午十点的。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "航班|hang2 ban1",
+        "是|shi4",
+        "上午|shang4 wu3",
+        "十|shi2",
+        "点|dian3",
+        "的|de5"
+      ],
+      "spoken": "wo3 men5/de5/hang2 ban1/shi4/shang4 wu3/shi2/dian3/de5 .",
+      "de": "Unser Flug geht um zehn Uhr vormittags.",
+      "lit": "Unser Flug ist der um zehn Uhr vormittags."
+    },
+    {
+      "id": "h4-l06-s09",
+      "zh": "九点半开始登机。",
+      "words": [
+        "九|jiu3",
+        "点|dian3",
+        "半|ban4",
+        "开始|kai1 shi3",
+        "登机|deng1 ji1"
+      ],
+      "spoken": "jiu2/dian3/ban4/kai1 shi3/deng1 ji1 .",
+      "de": "Um halb zehn beginnt das Einsteigen."
+    },
+    {
+      "id": "h4-l06-s10",
+      "zh": "你听，广播说什么？",
+      "words": [
+        "你|ni3",
+        "听|ting1",
+        "广播|guang3 bo1",
+        "说|shuo1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/ting1 , guang3 bo1/shuo1/shen2 me5 ?",
+      "de": "Hör mal, was sagt die Durchsage?",
+      "lit": "Hör, was sagt der Lautsprecher?"
+    },
+    {
+      "id": "h4-l06-s11",
+      "zh": "机场给我们发了一个通知。",
+      "words": [
+        "机场|ji1 chang3",
+        "给|gei3",
+        "我们|wo3 men5",
+        "发|fa1",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "通知|tong1 zhi1"
+      ],
+      "spoken": "ji1 chang2/gei2/wo3 men5/fa1/le5/yi2/ge5/tong1 zhi1 .",
+      "de": "Der Flughafen hat uns eine Mitteilung geschickt."
+    },
+    {
+      "id": "h4-l06-s12",
+      "zh": "登机的时候，要拿好护照。",
+      "words": [
+        "登机|deng1 ji1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "拿|na2",
+        "好|hao3",
+        "护照|hu4 zhao4"
+      ],
+      "spoken": "deng1 ji1/de5/shi2 hou5 , yao4/na2/hao3/hu4 zhao4 .",
+      "de": "Halt beim Einsteigen deinen Pass bereit.",
+      "lit": "Beim Einsteigen muss man den Pass gut halten."
+    },
+    {
+      "id": "h4-l06-s13",
+      "zh": "你的航班几点起飞？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "航班|hang2 ban1",
+        "几|ji3",
+        "点|dian3",
+        "起飞|qi3 fei1"
+      ],
+      "spoken": "ni3/de5/hang2 ban1/ji2/dian2/qi3 fei1 ?",
+      "de": "Um wie viel Uhr startet dein Flug?"
+    },
+    {
+      "id": "h4-l06-s14",
+      "zh": "我没听懂广播。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "听|ting1",
+        "懂|dong3",
+        "广播|guang3 bo1"
+      ],
+      "spoken": "wo3/mei2/ting1/dong2/guang3 bo1 .",
+      "de": "Ich habe die Durchsage nicht verstanden."
+    },
+    {
+      "id": "h4-l06-v02",
+      "zh": "她们的航班是下午两点的。",
+      "words": [
+        "她们|ta1 men5",
+        "的|de5",
+        "航班|hang2 ban1",
+        "是|shi4",
+        "下午|xia4 wu3",
+        "两|liang3",
+        "点|dian3",
+        "的|de5"
+      ],
+      "spoken": "ta1 men5/de5/hang2 ban1/shi4/xia4 wu2/liang2/dian3/de5 .",
+      "de": "Ihr Flug geht um zwei Uhr nachmittags.",
+      "lit": "Ihr Flug ist der um zwei Uhr nachmittags.",
+      "of": "h4-l06-s08"
+    },
+    {
+      "id": "h4-l06-s15",
+      "zh": "我们的航班推迟了。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "航班|hang2 ban1",
+        "推迟|tui1 chi2",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/de5/hang2 ban1/tui1 chi2/le5 .",
+      "de": "Unser Flug hat Verspätung.",
+      "lit": "Unser Flug ist verschoben worden."
+    },
+    {
+      "id": "h4-l06-s16",
+      "zh": "广播通知：航班推迟一个多小时。",
+      "words": [
+        "广播|guang3 bo1",
+        "通知|tong1 zhi1",
+        "航班|hang2 ban1",
+        "推迟|tui1 chi2",
+        "一|yi1",
+        "个|ge4",
+        "多|duo1",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "guang3 bo1/tong1 zhi1 : hang2 ban1/tui1 chi2/yi2/ge5/duo1/xiao3 shi2 .",
+      "de": "Durchsage: Der Flug verschiebt sich um über eine Stunde.",
+      "lit": "Der Lautsprecher teilt mit: Der Flug wird um über eine Stunde verschoben."
+    },
+    {
+      "id": "h4-l06-s17",
+      "zh": "乘客们都在大厅里等。",
+      "words": [
+        "乘客|cheng2 ke4",
+        "们|men5",
+        "都|dou1",
+        "在|zai4",
+        "大厅|da4 ting1",
+        "里|li3",
+        "等|deng3"
+      ],
+      "spoken": "cheng2 ke4/men5/dou1/zai4/da4 ting1/li5/deng3 .",
+      "de": "Die Passagiere warten alle in der Halle."
+    },
+    {
+      "id": "h4-l06-s18",
+      "zh": "欣怡的座位在丽娜后面。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "座位|zuo4 wei4",
+        "在|zai4",
+        "丽娜|li4 na4",
+        "后面|hou4 mian4"
+      ],
+      "spoken": "xin1 yi2/de5/zuo4 wei4/zai4/li4 na4/hou4 mian5 .",
+      "de": "Xinyis Platz ist hinter Lena.",
+      "lit": "Xinyis Sitzplatz ist hinter Lena."
+    },
+    {
+      "id": "h4-l06-s19",
+      "zh": "请乘客们不要着急。",
+      "words": [
+        "请|qing3",
+        "乘客|cheng2 ke4",
+        "们|men5",
+        "不|bu4",
+        "要|yao4",
+        "着急|zhao2 ji2"
+      ],
+      "spoken": "qing3/cheng2 ke4/men5/bu2/yao4/zhao2 ji2 .",
+      "de": "Die Passagiere werden gebeten, ruhig zu bleiben.",
+      "lit": "Bitte, Passagiere, seid nicht ungeduldig."
+    },
+    {
+      "id": "h4-l06-s20",
+      "zh": "我想换一个座位。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "换|huan4",
+        "一|yi1",
+        "个|ge4",
+        "座位|zuo4 wei4"
+      ],
+      "spoken": "wo2/xiang3/huan4/yi2/ge5/zuo4 wei4 .",
+      "de": "Ich möchte einen anderen Platz.",
+      "lit": "Ich möchte einen Sitzplatz tauschen."
+    },
+    {
+      "id": "h4-l06-s21",
+      "zh": "这是我的座位，你的在那儿。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "座位|zuo4 wei4",
+        "你|ni3",
+        "的|de5",
+        "在|zai4",
+        "那儿|na4 r5"
+      ],
+      "spoken": "zhe4/shi4/wo3/de5/zuo4 wei4 , ni3/de5/zai4/na4 r5 .",
+      "de": "Das ist mein Platz, deiner ist dort."
+    },
+    {
+      "id": "h4-l06-v03",
+      "zh": "乘客们都在飞机上等。",
+      "words": [
+        "乘客|cheng2 ke4",
+        "们|men5",
+        "都|dou1",
+        "在|zai4",
+        "飞机|fei1 ji1",
+        "上|shang4",
+        "等|deng3"
+      ],
+      "spoken": "cheng2 ke4/men5/dou1/zai4/fei1 ji1/shang5/deng3 .",
+      "de": "Die Passagiere warten alle im Flugzeug.",
+      "of": "h4-l06-s17"
+    },
+    {
+      "id": "h4-l06-s22",
+      "zh": "首先我们去安检，然后去吃饭。",
+      "words": [
+        "首先|shou3 xian1",
+        "我们|wo3 men5",
+        "去|qu4",
+        "安检|an1 jian3",
+        "然后|ran2 hou4",
+        "去|qu4",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "shou3 xian1/wo3 men5/qu4/an1 jian3 , ran2 hou4/qu4/chi1/fan4 .",
+      "de": "Zuerst gehen wir durch die Sicherheitskontrolle, dann essen wir etwas.",
+      "lit": "Zuerst gehen wir zur Sicherheitskontrolle, dann gehen wir essen."
+    },
+    {
+      "id": "h4-l06-s23",
+      "zh": "首先请带孩子的乘客登机，然后是别的乘客。",
+      "words": [
+        "首先|shou3 xian1",
+        "请|qing3",
+        "带|dai4",
+        "孩子|hai2 zi5",
+        "的|de5",
+        "乘客|cheng2 ke4",
+        "登机|deng1 ji1",
+        "然后|ran2 hou4",
+        "是|shi4",
+        "别的|bie2 de5",
+        "乘客|cheng2 ke4"
+      ],
+      "spoken": "shou3 xian1/qing3/dai4/hai2 zi5/de5/cheng2 ke4/deng1 ji1 , ran2 hou4/shi4/bie2 de5/cheng2 ke4 .",
+      "de": "Zuerst steigen bitte die Passagiere mit Kindern ein, dann die übrigen.",
+      "lit": "Zuerst bitten wir die Passagiere mit Kindern einzusteigen, dann sind die anderen Passagiere dran."
+    },
+    {
+      "id": "h4-l06-s24",
+      "zh": "首先要找到座位，然后把背包放好。",
+      "words": [
+        "首先|shou3 xian1",
+        "要|yao4",
+        "找|zhao3",
+        "到|dao4",
+        "座位|zuo4 wei4",
+        "然后|ran2 hou4",
+        "把|ba3",
+        "背包|bei1 bao1",
+        "放|fang4",
+        "好|hao3"
+      ],
+      "spoken": "shou3 xian1/yao4/zhao3/dao4/zuo4 wei4 , ran2 hou4/ba3/bei1 bao1/fang4/hao3 .",
+      "de": "Zuerst sucht man seinen Platz, dann verstaut man den Rucksack.",
+      "lit": "Zuerst muss man den Sitzplatz finden, dann den Rucksack gut hinlegen."
+    },
+    {
+      "id": "h4-l06-s25",
+      "zh": "到了汉堡，首先要给妈妈打电话。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "汉堡|han4 bao3",
+        "首先|shou3 xian1",
+        "要|yao4",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "dao4/le5/han4 bao3 , shou3 xian1/yao4/gei3/ma1 ma5/da3/dian4 hua4 .",
+      "de": "In Hamburg muss ich als Erstes Mama anrufen.",
+      "lit": "In Hamburg angekommen, muss man zuerst Mama anrufen."
+    },
+    {
+      "id": "h4-l06-s26",
+      "zh": "首先看看航班推迟了没有，然后再出门。",
+      "words": [
+        "首先|shou3 xian1",
+        "看看|kan4 kan5",
+        "航班|hang2 ban1",
+        "推迟|tui1 chi2",
+        "了|le5",
+        "没有|mei2 you3",
+        "然后|ran2 hou4",
+        "再|zai4",
+        "出门|chu1 men2"
+      ],
+      "spoken": "shou3 xian1/kan4 kan5/hang2 ban1/tui1 chi2/le5/mei2 you3 , ran2 hou4/zai4/chu1 men2 .",
+      "de": "Erst schauen wir, ob der Flug Verspätung hat, dann gehen wir los.",
+      "lit": "Zuerst schauen, ob der Flug verschoben ist oder nicht, dann aus dem Haus gehen."
+    },
+    {
+      "id": "h4-l06-s27",
+      "zh": "因为航班推迟，乘客们只能在大厅里等。",
+      "words": [
+        "因为|yin1 wei4",
+        "航班|hang2 ban1",
+        "推迟|tui1 chi2",
+        "乘客|cheng2 ke4",
+        "们|men5",
+        "只|zhi3",
+        "能|neng2",
+        "在|zai4",
+        "大厅|da4 ting1",
+        "里|li3",
+        "等|deng3"
+      ],
+      "spoken": "yin1 wei4/hang2 ban1/tui1 chi2 , cheng2 ke4/men5/zhi3/neng2/zai4/da4 ting1/li5/deng3 .",
+      "de": "Weil der Flug Verspätung hat, können die Passagiere nur in der Halle warten."
+    },
+    {
+      "id": "h4-l06-s28",
+      "zh": "安检的时候，丽娜的背包被打开了。",
+      "words": [
+        "安检|an1 jian3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "丽娜|li4 na4",
+        "的|de5",
+        "背包|bei1 bao1",
+        "被|bei4",
+        "打开|da3 kai1",
+        "了|le5"
+      ],
+      "spoken": "an1 jian3/de5/shi2 hou5 , li4 na4/de5/bei1 bao1/bei4/da3 kai1/le5 .",
+      "de": "Bei der Sicherheitskontrolle wird Lenas Rucksack geöffnet.",
+      "lit": "Bei der Sicherheitskontrolle ist Lenas Rucksack geöffnet worden."
+    },
+    {
+      "id": "h4-l06-s29",
+      "zh": "背包里有一大瓶水。",
+      "words": [
+        "背包|bei1 bao1",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "大|da4",
+        "瓶|ping2",
+        "水|shui3"
+      ],
+      "spoken": "bei1 bao1/li5/you3/yi2/da4/ping2/shui3 .",
+      "de": "Darin ist eine große Flasche Wasser.",
+      "lit": "Im Rucksack ist eine große Flasche Wasser."
+    },
+    {
+      "id": "h4-l06-s30",
+      "zh": "丽娜一口一口地把水喝完了。",
+      "words": [
+        "丽娜|li4 na4",
+        "一|yi1",
+        "口|kou3",
+        "一|yi1",
+        "口|kou3",
+        "地|de5",
+        "把|ba3",
+        "水|shui3",
+        "喝|he1",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/yi4/kou3/yi4/kou3/de5/ba2/shui3/he1/wan2/le5 .",
+      "de": "Lena trinkt das Wasser Schluck für Schluck aus.",
+      "lit": "Lena hat das Wasser Schluck für Schluck ausgetrunken."
+    },
+    {
+      "id": "h4-l06-s31",
+      "zh": "你不想等也得等。",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "想|xiang3",
+        "等|deng3",
+        "也|ye3",
+        "得|dei3",
+        "等|deng3"
+      ],
+      "spoken": "ni3/bu4/xiang2/deng2/ye2/dei2/deng3 .",
+      "de": "Auch wenn du nicht warten willst, musst du warten."
+    },
+    {
+      "id": "h4-l06-s32",
+      "zh": "如果航班推迟，机场会通知乘客。",
+      "words": [
+        "如果|ru2 guo3",
+        "航班|hang2 ban1",
+        "推迟|tui1 chi2",
+        "机场|ji1 chang3",
+        "会|hui4",
+        "通知|tong1 zhi1",
+        "乘客|cheng2 ke4"
+      ],
+      "spoken": "ru2 guo3/hang2 ban1/tui1 chi2 , ji1 chang3/hui4/tong1 zhi1/cheng2 ke4 .",
+      "de": "Wenn ein Flug Verspätung hat, sagt der Flughafen den Passagieren Bescheid.",
+      "lit": "Wenn der Flug verschoben wird, wird der Flughafen die Passagiere benachrichtigen."
+    },
+    {
+      "id": "h4-l06-s33",
+      "zh": "安检的人表扬丽娜汉语说得好。",
+      "words": [
+        "安检|an1 jian3",
+        "的|de5",
+        "人|ren2",
+        "表扬|biao3 yang2",
+        "丽娜|li4 na4",
+        "汉语|han4 yu3",
+        "说|shuo1",
+        "得|de5",
+        "好|hao3"
+      ],
+      "spoken": "an1 jian3/de5/ren2/biao3 yang2/li4 na4/han4 yu3/shuo1/de5/hao3 .",
+      "de": "Bei der Kontrolle wird Lena für ihr gutes Chinesisch gelobt.",
+      "lit": "Der Mensch von der Sicherheitskontrolle lobt Lena, (sie) spricht gut Chinesisch."
+    },
+    {
+      "id": "h4-l06-s34",
+      "zh": "飞机上禁止用手机打电话，可是允许听音乐。",
+      "words": [
+        "飞机|fei1 ji1",
+        "上|shang4",
+        "禁止|jin4 zhi3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "打|da3",
+        "电话|dian4 hua4",
+        "可是|ke3 shi4",
+        "允许|yun3 xu3",
+        "听|ting1",
+        "音乐|yin1 yue4"
+      ],
+      "spoken": "fei1 ji1/shang5/jin4 zhi3/yong4/shou3 ji1/da3/dian4 hua4 , ke3 shi4/yun2 xu3/ting1/yin1 yue4 .",
+      "de": "Im Flugzeug darf man nicht mit dem Handy telefonieren, Musik hören ist aber erlaubt.",
+      "lit": "Im Flugzeug ist es verboten, mit dem Handy zu telefonieren, aber erlaubt, Musik zu hören."
+    },
+    {
+      "id": "h4-l06-v04",
+      "zh": "袋子里有一大瓶水。",
+      "words": [
+        "袋子|dai4 zi5",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "大|da4",
+        "瓶|ping2",
+        "水|shui3"
+      ],
+      "spoken": "dai4 zi5/li5/you3/yi2/da4/ping2/shui3 .",
+      "de": "Im Beutel ist eine große Flasche Wasser.",
+      "of": "h4-l06-s29"
+    },
+    {
+      "id": "h4-l07-s01",
+      "zh": "我们在法兰克福转机。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "转机|zhuan3 ji1"
+      ],
+      "spoken": "wo3 men5/zai4/fa3 lan2 ke4 fu2/zhuan3 ji1 .",
+      "de": "Wir steigen in Frankfurt um."
+    },
+    {
+      "id": "h4-l07-s03",
+      "zh": "我们不能错过下一班飞机。",
+      "words": [
+        "我们|wo3 men5",
+        "不|bu4",
+        "能|neng2",
+        "错过|cuo4 guo4",
+        "下|xia4",
+        "一|yi1",
+        "班|ban1",
+        "飞机|fei1 ji1"
+      ],
+      "spoken": "wo3 men5/bu4/neng2/cuo4 guo4/xia4/yi4/ban1/fei1 ji1 .",
+      "de": "Den nächsten Flug dürfen wir nicht verpassen.",
+      "lit": "Wir dürfen das nächste Flugzeug nicht verpassen."
+    },
+    {
+      "id": "h4-l07-s07",
+      "zh": "还有四十分钟，来得及吗？",
+      "words": [
+        "还|hai2",
+        "有|you3",
+        "四|si4",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "来得及|lai2 de5 ji2",
+        "吗|ma5"
+      ],
+      "spoken": "hai2/you3/si4/shi2/fen1 zhong1 , lai2 de5 ji2/ma5 ?",
+      "de": "Noch vierzig Minuten – schaffen wir das?",
+      "lit": "Es gibt noch vierzig Minuten, reicht es rechtzeitig?"
+    },
+    {
+      "id": "h4-l07-s08",
+      "zh": "别着急，还来得及。",
+      "words": [
+        "别|bie2",
+        "着急|zhao2 ji2",
+        "还|hai2",
+        "来得及|lai2 de5 ji2"
+      ],
+      "spoken": "bie2/zhao2 ji2 , hai2/lai2 de5 ji2 .",
+      "de": "Keine Panik, wir schaffen es noch.",
+      "lit": "Sei nicht ungeduldig, es reicht noch."
+    },
+    {
+      "id": "h4-l07-s09",
+      "zh": "我们快一点儿，否则就来不及了。",
+      "words": [
+        "我们|wo3 men5",
+        "快|kuai4",
+        "一点儿|yi4 dian3 r5",
+        "否则|fou3 ze2",
+        "就|jiu4",
+        "来不及|lai2 bu5 ji2",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/kuai4/yi4 dian3 r5 , fou3 ze2/jiu4/lai2 bu5 ji2/le5 .",
+      "de": "Wir müssen uns beeilen, sonst ist es zu spät.",
+      "lit": "Lass uns etwas schneller sein, sonst reicht es nicht mehr."
+    },
+    {
+      "id": "h4-l07-s10",
+      "zh": "她们来不及吃饭了。",
+      "words": [
+        "她们|ta1 men5",
+        "来不及|lai2 bu5 ji2",
+        "吃|chi1",
+        "饭|fan4",
+        "了|le5"
+      ],
+      "spoken": "ta1 men5/lai2 bu5 ji2/chi1/fan4/le5 .",
+      "de": "Sie haben keine Zeit mehr zum Essen.",
+      "lit": "Sie schaffen es nicht mehr zu essen."
+    },
+    {
+      "id": "h4-l07-s04",
+      "zh": "转机的时间只有四十分钟。",
+      "words": [
+        "转机|zhuan3 ji1",
+        "的|de5",
+        "时间|shi2 jian1",
+        "只|zhi3",
+        "有|you3",
+        "四|si4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "zhuan3 ji1/de5/shi2 jian1/zhi2/you3/si4/shi2/fen1 zhong1 .",
+      "de": "Zum Umsteigen haben wir nur vierzig Minuten.",
+      "lit": "Die Umsteigezeit ist nur vierzig Minuten."
+    },
+    {
+      "id": "h4-l07-s05",
+      "zh": "错过了怎么办？",
+      "words": [
+        "错过|cuo4 guo4",
+        "了|le5",
+        "怎么办|zen3 me5 ban4"
+      ],
+      "spoken": "cuo4 guo4/le5/zen3 me5 ban4 ?",
+      "de": "Und wenn wir ihn verpassen?",
+      "lit": "Wenn wir ihn verpasst haben, was dann?"
+    },
+    {
+      "id": "h4-l07-s11",
+      "zh": "现在去买东西，来得及来不及？",
+      "words": [
+        "现在|xian4 zai4",
+        "去|qu4",
+        "买|mai3",
+        "东西|dong1 xi5",
+        "来得及|lai2 de5 ji2",
+        "来不及|lai2 bu5 ji2"
+      ],
+      "spoken": "xian4 zai4/qu4/mai3/dong1 xi5 , lai2 de5 ji2/lai2 bu5 ji2 ?",
+      "de": "Reicht die Zeit noch zum Einkaufen?",
+      "lit": "Jetzt einkaufen gehen – reicht es oder nicht?"
+    },
+    {
+      "id": "h4-l07-s02",
+      "zh": "到了法兰克福，她们直接去找下一班飞机。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "她们|ta1 men5",
+        "直接|zhi2 jie1",
+        "去|qu4",
+        "找|zhao3",
+        "下|xia4",
+        "一|yi1",
+        "班|ban1",
+        "飞机|fei1 ji1"
+      ],
+      "spoken": "dao4/le5/fa3 lan2 ke4 fu2 , ta1 men5/zhi2 jie1/qu4/zhao3/xia4/yi4/ban1/fei1 ji1 .",
+      "de": "In Frankfurt suchen sie direkt den nächsten Flug.",
+      "lit": "In Frankfurt angekommen, gehen sie direkt das nächste Flugzeug suchen."
+    },
+    {
+      "id": "h4-l07-s13",
+      "zh": "我们要赶飞机，没时间了。",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "赶|gan3",
+        "飞机|fei1 ji1",
+        "没|mei2",
+        "时间|shi2 jian1",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/yao4/gan3/fei1 ji1 , mei2/shi2 jian1/le5 .",
+      "de": "Wir müssen den Flug erwischen, wir haben keine Zeit mehr.",
+      "lit": "Wir müssen zum Flugzeug eilen, es gibt keine Zeit mehr."
+    },
+    {
+      "id": "h4-l07-s14",
+      "zh": "她们赶上了去汉堡的飞机。",
+      "words": [
+        "她们|ta1 men5",
+        "赶上|gan3 shang4",
+        "了|le5",
+        "去|qu4",
+        "汉堡|han4 bao3",
+        "的|de5",
+        "飞机|fei1 ji1"
+      ],
+      "spoken": "ta1 men5/gan3 shang4/le5/qu4/han4 bao3/de5/fei1 ji1 .",
+      "de": "Sie haben den Flug nach Hamburg noch erwischt.",
+      "lit": "Sie haben das Flugzeug nach Hamburg erreicht."
+    },
+    {
+      "id": "h4-l07-s15",
+      "zh": "在大机场转机很麻烦。",
+      "words": [
+        "在|zai4",
+        "大|da4",
+        "机场|ji1 chang3",
+        "转机|zhuan3 ji1",
+        "很|hen3",
+        "麻烦|ma2 fan5"
+      ],
+      "spoken": "zai4/da4/ji1 chang2/zhuan3 ji1/hen3/ma2 fan5 .",
+      "de": "An einem großen Flughafen umzusteigen ist mühsam."
+    },
+    {
+      "id": "h4-l07-s16",
+      "zh": "麻烦你帮我拿一下背包。",
+      "words": [
+        "麻烦|ma2 fan5",
+        "你|ni3",
+        "帮|bang1",
+        "我|wo3",
+        "拿|na2",
+        "一下|yi2 xia4",
+        "背包|bei1 bao1"
+      ],
+      "spoken": "ma2 fan5/ni3/bang1/wo3/na2/yi2 xia4/bei1 bao1 .",
+      "de": "Halt mir bitte kurz den Rucksack.",
+      "lit": "Ich bemühe dich, hilf mir kurz den Rucksack halten."
+    },
+    {
+      "id": "h4-l07-s06",
+      "zh": "你们直接往前走。",
+      "words": [
+        "你们|ni3 men5",
+        "直接|zhi2 jie1",
+        "往|wang3",
+        "前|qian2",
+        "走|zou3"
+      ],
+      "spoken": "ni3 men5/zhi2 jie1/wang3/qian2/zou3 .",
+      "de": "Geht einfach geradeaus.",
+      "lit": "Geht direkt nach vorne."
+    },
+    {
+      "id": "h4-l07-s17",
+      "zh": "这么多行李，真麻烦！",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "行李|xing2 li5",
+        "真|zhen1",
+        "麻烦|ma2 fan5"
+      ],
+      "spoken": "zhe4 me5/duo1/xing2 li5 , zhen1/ma2 fan5 !",
+      "de": "So viel Gepäck, wie lästig!"
+    },
+    {
+      "id": "h4-l07-s18",
+      "zh": "快跑，可能还能赶上。",
+      "words": [
+        "快|kuai4",
+        "跑|pao3",
+        "可能|ke3 neng2",
+        "还|hai2",
+        "能|neng2",
+        "赶上|gan3 shang4"
+      ],
+      "spoken": "kuai4/pao3 , ke3 neng2/hai2/neng2/gan3 shang4 .",
+      "de": "Lauf schnell, vielleicht erwischen wir ihn noch.",
+      "lit": "Lauf schnell, vielleicht können wir ihn noch erreichen."
+    },
+    {
+      "id": "h4-l07-s19",
+      "zh": "我帮你拿吧，不麻烦。",
+      "words": [
+        "我|wo3",
+        "帮|bang1",
+        "你|ni3",
+        "拿|na2",
+        "吧|ba5",
+        "不|bu4",
+        "麻烦|ma2 fan5"
+      ],
+      "spoken": "wo3/bang1/ni3/na2/ba5 , bu4/ma2 fan5 .",
+      "de": "Ich trage das für dich, das macht keine Mühe.",
+      "lit": "Ich helfe dir tragen, das ist keine Mühe."
+    },
+    {
+      "id": "h4-l07-s20",
+      "zh": "我们赶快走吧！",
+      "words": [
+        "我们|wo3 men5",
+        "赶快|gan3 kuai4",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/gan3 kuai4/zou3/ba5 !",
+      "de": "Lass uns schnell gehen!"
+    },
+    {
+      "id": "h4-l07-s21",
+      "zh": "下了飞机，她们赶紧往前跑。",
+      "words": [
+        "下|xia4",
+        "了|le5",
+        "飞机|fei1 ji1",
+        "她们|ta1 men5",
+        "赶紧|gan3 jin3",
+        "往|wang3",
+        "前|qian2",
+        "跑|pao3"
+      ],
+      "spoken": "xia4/le5/fei1 ji1 , ta1 men5/gan2 jin2/wang3/qian2/pao3 .",
+      "de": "Aus dem Flugzeug laufen sie sofort los.",
+      "lit": "Aus dem Flugzeug gestiegen, laufen sie schnell nach vorn."
+    },
+    {
+      "id": "h4-l07-s22",
+      "zh": "丽娜赶紧给妈妈打电话。",
+      "words": [
+        "丽娜|li4 na4",
+        "赶紧|gan3 jin3",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "li4 na4/gan2 jin2/gei3/ma1 ma5/da3/dian4 hua4 .",
+      "de": "Lena ruft schnell ihre Mutter an."
+    },
+    {
+      "id": "h4-l07-s23",
+      "zh": "时间不多了，赶紧去登机吧！",
+      "words": [
+        "时间|shi2 jian1",
+        "不|bu4",
+        "多|duo1",
+        "了|le5",
+        "赶紧|gan3 jin3",
+        "去|qu4",
+        "登机|deng1 ji1",
+        "吧|ba5"
+      ],
+      "spoken": "shi2 jian1/bu4/duo1/le5 , gan2 jin3/qu4/deng1 ji1/ba5 !",
+      "de": "Die Zeit wird knapp, schnell zum Einsteigen!",
+      "lit": "Es ist nicht mehr viel Zeit, schnell einsteigen gehen!"
+    },
+    {
+      "id": "h4-l07-s24",
+      "zh": "飞机快要起飞了，你们赶快登机！",
+      "words": [
+        "飞机|fei1 ji1",
+        "快|kuai4",
+        "要|yao4",
+        "起飞|qi3 fei1",
+        "了|le5",
+        "你们|ni3 men5",
+        "赶快|gan3 kuai4",
+        "登机|deng1 ji1"
+      ],
+      "spoken": "fei1 ji1/kuai4/yao4/qi3 fei1/le5 , ni3 men5/gan3 kuai4/deng1 ji1 !",
+      "de": "Das Flugzeug startet gleich, steigen Sie schnell ein!",
+      "lit": "Das Flugzeug startet bald, steigt schnell ein!"
+    },
+    {
+      "id": "h4-l07-s25",
+      "zh": "她们跑到的时候，离关门只差三十秒。",
+      "words": [
+        "她们|ta1 men5",
+        "跑|pao3",
+        "到|dao4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "离|li2",
+        "关|guan1",
+        "门|men2",
+        "只|zhi3",
+        "差|cha4",
+        "三|san1",
+        "十|shi2",
+        "秒|miao3"
+      ],
+      "spoken": "ta1 men5/pao3/dao4/de5/shi2 hou5 , li2/guan1/men2/zhi3/cha4/san1/shi2/miao3 .",
+      "de": "Als sie ankommen, sind es nur noch dreißig Sekunden, bis die Tür zugeht.",
+      "lit": "Als sie hingelaufen waren, fehlten bis zum Schließen der Tür nur dreißig Sekunden."
+    },
+    {
+      "id": "h4-l07-s26",
+      "zh": "再等我十秒，我马上来！",
+      "words": [
+        "再|zai4",
+        "等|deng3",
+        "我|wo3",
+        "十|shi2",
+        "秒|miao3",
+        "我|wo3",
+        "马上|ma3 shang4",
+        "来|lai2"
+      ],
+      "spoken": "zai4/deng2/wo3/shi2/miao3 , wo2/ma3 shang4/lai2 !",
+      "de": "Wartet noch zehn Sekunden auf mich, ich komme sofort!",
+      "lit": "Warte noch zehn Sekunden auf mich, ich komme sofort!"
+    },
+    {
+      "id": "h4-l07-s35",
+      "zh": "一分钟有六十秒。",
+      "words": [
+        "一|yi1",
+        "分钟|fen1 zhong1",
+        "有|you3",
+        "六|liu4",
+        "十|shi2",
+        "秒|miao3"
+      ],
+      "spoken": "yi4/fen1 zhong1/you3/liu4/shi2/miao3 .",
+      "de": "Eine Minute hat sechzig Sekunden."
+    },
+    {
+      "id": "h4-l07-s36",
+      "zh": "还有十秒，门就要关了。",
+      "words": [
+        "还|hai2",
+        "有|you3",
+        "十|shi2",
+        "秒|miao3",
+        "门|men2",
+        "就|jiu4",
+        "要|yao4",
+        "关|guan1",
+        "了|le5"
+      ],
+      "spoken": "hai2/you3/shi2/miao3 , men2/jiu4/yao4/guan1/le5 .",
+      "de": "Noch zehn Sekunden, dann geht die Tür zu.",
+      "lit": "Es gibt noch zehn Sekunden, dann wird die Tür gleich geschlossen."
+    },
+    {
+      "id": "h4-l07-v03",
+      "zh": "再等我二十秒，我马上来！",
+      "words": [
+        "再|zai4",
+        "等|deng3",
+        "我|wo3",
+        "二|er4",
+        "十|shi2",
+        "秒|miao3",
+        "我|wo3",
+        "马上|ma3 shang4",
+        "来|lai2"
+      ],
+      "spoken": "zai4/deng2/wo3/er4/shi2/miao3 , wo2/ma3 shang4/lai2 !",
+      "de": "Wartet noch zwanzig Sekunden auf mich, ich komme sofort!",
+      "lit": "Warte noch zwanzig Sekunden auf mich, ich komme sofort!",
+      "of": "h4-l07-s26"
+    },
+    {
+      "id": "h4-l07-s30",
+      "zh": "我们差点儿错过飞机。",
+      "words": [
+        "我们|wo3 men5",
+        "差点儿|cha4 dian3 r5",
+        "错过|cuo4 guo4",
+        "飞机|fei1 ji1"
+      ],
+      "spoken": "wo3 men5/cha4 dian3 r5/cuo4 guo4/fei1 ji1 .",
+      "de": "Wir hätten fast den Flug verpasst.",
+      "lit": "Wir haben beinahe das Flugzeug verpasst."
+    },
+    {
+      "id": "h4-l07-s31",
+      "zh": "欣怡差点儿把护照忘在飞机上。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "差点儿|cha4 dian3 r5",
+        "把|ba3",
+        "护照|hu4 zhao4",
+        "忘|wang4",
+        "在|zai4",
+        "飞机|fei1 ji1",
+        "上|shang4"
+      ],
+      "spoken": "xin1 yi2/cha4 dian2 r5/ba3/hu4 zhao4/wang4/zai4/fei1 ji1/shang5 .",
+      "de": "Xinyi hätte beinahe ihren Pass im Flugzeug vergessen."
+    },
+    {
+      "id": "h4-l07-s32",
+      "zh": "她们差点儿没赶上。",
+      "words": [
+        "她们|ta1 men5",
+        "差点儿|cha4 dian3 r5",
+        "没|mei2",
+        "赶上|gan3 shang4"
+      ],
+      "spoken": "ta1 men5/cha4 dian3 r5/mei2/gan3 shang4 .",
+      "de": "Sie hätten es fast nicht geschafft.",
+      "lit": "Sie haben es beinahe nicht erreicht."
+    },
+    {
+      "id": "h4-l07-s33",
+      "zh": "我差点儿忘了给妈妈打电话。",
+      "words": [
+        "我|wo3",
+        "差点儿|cha4 dian3 r5",
+        "忘|wang4",
+        "了|le5",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "wo3/cha4 dian3 r5/wang4/le5/gei3/ma1 ma5/da3/dian4 hua4 .",
+      "de": "Ich hätte fast vergessen, Mama anzurufen."
+    },
+    {
+      "id": "h4-l07-s34",
+      "zh": "太好了，差点儿来不及！",
+      "words": [
+        "太|tai4",
+        "好|hao3",
+        "了|le5",
+        "差点儿|cha4 dian3 r5",
+        "来不及|lai2 bu5 ji2"
+      ],
+      "spoken": "tai4/hao3/le5 , cha4 dian3 r5/lai2 bu5 ji2 !",
+      "de": "Puh, das war knapp!",
+      "lit": "Sehr gut, beinahe hätte es nicht gereicht!"
+    },
+    {
+      "id": "h4-l07-s27",
+      "zh": "在法兰克福转机的时候，她们一直在跑。",
+      "words": [
+        "在|zai4",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "转机|zhuan3 ji1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "她们|ta1 men5",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "跑|pao3"
+      ],
+      "spoken": "zai4/fa3 lan2 ke4 fu2/zhuan3 ji1/de5/shi2 hou5 , ta1 men5/yi4 zhi2/zai4/pao3 .",
+      "de": "Beim Umsteigen in Frankfurt rennen sie die ganze Zeit."
+    },
+    {
+      "id": "h4-l07-s28",
+      "zh": "如果航班没有推迟，转机的时间就来得及。",
+      "words": [
+        "如果|ru2 guo3",
+        "航班|hang2 ban1",
+        "没有|mei2 you3",
+        "推迟|tui1 chi2",
+        "转机|zhuan3 ji1",
+        "的|de5",
+        "时间|shi2 jian1",
+        "就|jiu4",
+        "来得及|lai2 de5 ji2"
+      ],
+      "spoken": "ru2 guo3/hang2 ban1/mei2 you3/tui1 chi2 , zhuan3 ji1/de5/shi2 jian1/jiu4/lai2 de5 ji2 .",
+      "de": "Ohne die Verspätung hätte die Zeit zum Umsteigen gereicht.",
+      "lit": "Wenn der Flug nicht verschoben worden wäre, wäre die Umsteigezeit rechtzeitig gewesen."
+    },
+    {
+      "id": "h4-l07-s29",
+      "zh": "一方面时间很少，另一方面机场很大。",
+      "words": [
+        "一|yi1",
+        "方面|fang1 mian4",
+        "时间|shi2 jian1",
+        "很|hen3",
+        "少|shao3",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "机场|ji1 chang3",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "yi4/fang1 mian4/shi2 jian1/hen2/shao3 , ling4/yi4/fang1 mian4/ji1 chang2/hen3/da4 .",
+      "de": "Einerseits ist die Zeit sehr knapp, andererseits ist der Flughafen riesig.",
+      "lit": "Einerseits ist die Zeit sehr wenig, andererseits ist der Flughafen sehr groß."
+    },
+    {
+      "id": "h4-l07-s37",
+      "zh": "虽然很麻烦，但是她们赶上了。",
+      "words": [
+        "虽然|sui1 ran2",
+        "很|hen3",
+        "麻烦|ma2 fan5",
+        "但是|dan4 shi4",
+        "她们|ta1 men5",
+        "赶上|gan3 shang4",
+        "了|le5"
+      ],
+      "spoken": "sui1 ran2/hen3/ma2 fan5 , dan4 shi4/ta1 men5/gan3 shang4/le5 .",
+      "de": "Es war mühsam, aber sie haben es geschafft.",
+      "lit": "Obwohl es sehr mühsam war, haben sie es erreicht."
+    },
+    {
+      "id": "h4-l07-s38",
+      "zh": "下次我们直接飞汉堡吧。",
+      "words": [
+        "下|xia4",
+        "次|ci4",
+        "我们|wo3 men5",
+        "直接|zhi2 jie1",
+        "飞|fei1",
+        "汉堡|han4 bao3",
+        "吧|ba5"
+      ],
+      "spoken": "xia4/ci4/wo3 men5/zhi2 jie1/fei1/han4 bao3/ba5 .",
+      "de": "Nächstes Mal fliegen wir direkt nach Hamburg.",
+      "lit": "Nächstes Mal fliegen wir direkt Hamburg an."
+    },
+    {
+      "id": "h4-l07-s39",
+      "zh": "为了赶飞机，她们没吃饭。",
+      "words": [
+        "为了|wei4 le5",
+        "赶|gan3",
+        "飞机|fei1 ji1",
+        "她们|ta1 men5",
+        "没|mei2",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "wei4 le5/gan3/fei1 ji1 , ta1 men5/mei2/chi1/fan4 .",
+      "de": "Um den Flug zu erwischen, haben sie nichts gegessen.",
+      "lit": "Um zum Flugzeug zu eilen, haben sie nicht gegessen."
+    },
+    {
+      "id": "h4-l07-v01",
+      "zh": "我们在慕尼黑转机。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "慕尼黑|mu4 ni2 hei1",
+        "转机|zhuan3 ji1"
+      ],
+      "spoken": "wo3 men5/zai4/mu4 ni2 hei1/zhuan3 ji1 .",
+      "de": "Wir steigen in München um.",
+      "of": "h4-l07-s01"
+    },
+    {
+      "id": "h4-l07-v02",
+      "zh": "在大车站换车很麻烦。",
+      "words": [
+        "在|zai4",
+        "大|da4",
+        "车站|che1 zhan4",
+        "换|huan4",
+        "车|che1",
+        "很|hen3",
+        "麻烦|ma2 fan5"
+      ],
+      "spoken": "zai4/da4/che1 zhan4/huan4/che1/hen3/ma2 fan5 .",
+      "de": "An einem großen Bahnhof umzusteigen ist mühsam.",
+      "lit": "An einem großen Bahnhof das Fahrzeug zu wechseln ist mühsam.",
+      "of": "h4-l07-s15"
+    },
+    {
+      "id": "h4-l08-s01",
+      "zh": "飞机在汉堡降落了。",
+      "words": [
+        "飞机|fei1 ji1",
+        "在|zai4",
+        "汉堡|han4 bao3",
+        "降落|jiang4 luo4",
+        "了|le5"
+      ],
+      "spoken": "fei1 ji1/zai4/han4 bao3/jiang4 luo4/le5 .",
+      "de": "Das Flugzeug ist in Hamburg gelandet."
+    },
+    {
+      "id": "h4-l08-s02",
+      "zh": "我们已经到了目的地汉堡。",
+      "words": [
+        "我们|wo3 men5",
+        "已经|yi3 jing1",
+        "到|dao4",
+        "了|le5",
+        "目的地|mu4 di4 di4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "wo3 men5/yi3 jing1/dao4/le5/mu4 di4 di4/han4 bao3 .",
+      "de": "Wir haben unser Ziel Hamburg erreicht.",
+      "lit": "Wir sind schon am Zielort Hamburg angekommen."
+    },
+    {
+      "id": "h4-l08-s03",
+      "zh": "旅客们拿着行李往出口走。",
+      "words": [
+        "旅客|lv3 ke4",
+        "们|men5",
+        "拿|na2",
+        "着|zhe5",
+        "行李|xing2 li5",
+        "往|wang3",
+        "出口|chu1 kou3",
+        "走|zou3"
+      ],
+      "spoken": "lv3 ke4/men5/na2/zhe5/xing2 li5/wang3/chu1 kou2/zou3 .",
+      "de": "Die Reisenden gehen mit ihrem Gepäck zum Ausgang.",
+      "lit": "Die Reisenden halten das Gepäck und gehen in Richtung Ausgang."
+    },
+    {
+      "id": "h4-l08-s04",
+      "zh": "丽娜的家人在出口等她们。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "家人|jia1 ren2",
+        "在|zai4",
+        "出口|chu1 kou3",
+        "等|deng3",
+        "她们|ta1 men5"
+      ],
+      "spoken": "li4 na4/de5/jia1 ren2/zai4/chu1 kou2/deng3/ta1 men5 .",
+      "de": "Lenas Familie wartet am Ausgang auf sie."
+    },
+    {
+      "id": "h4-l08-s05",
+      "zh": "飞机几点降落？",
+      "words": [
+        "飞机|fei1 ji1",
+        "几|ji3",
+        "点|dian3",
+        "降落|jiang4 luo4"
+      ],
+      "spoken": "fei1 ji1/ji2/dian3/jiang4 luo4 ?",
+      "de": "Um wie viel Uhr landet das Flugzeug?"
+    },
+    {
+      "id": "h4-l08-s06",
+      "zh": "你这次的目的地是哪儿？",
+      "words": [
+        "你|ni3",
+        "这|zhe4",
+        "次|ci4",
+        "的|de5",
+        "目的地|mu4 di4 di4",
+        "是|shi4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ni3/zhe4/ci4/de5/mu4 di4 di4/shi4/na3 r5 ?",
+      "de": "Wohin geht es diesmal?",
+      "lit": "Wo ist dein Zielort diesmal?"
+    },
+    {
+      "id": "h4-l08-s07",
+      "zh": "出口在哪儿？",
+      "words": [
+        "出口|chu1 kou3",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "chu1 kou3/zai4/na3 r5 ?",
+      "de": "Wo ist der Ausgang?"
+    },
+    {
+      "id": "h4-l08-v01",
+      "zh": "飞机在法兰克福降落了。",
+      "words": [
+        "飞机|fei1 ji1",
+        "在|zai4",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "降落|jiang4 luo4",
+        "了|le5"
+      ],
+      "spoken": "fei1 ji1/zai4/fa3 lan2 ke4 fu2/jiang4 luo4/le5 .",
+      "de": "Das Flugzeug ist in Frankfurt gelandet.",
+      "of": "h4-l08-s01"
+    },
+    {
+      "id": "h4-l08-s08",
+      "zh": "机场距离城市不远。",
+      "words": [
+        "机场|ji1 chang3",
+        "距离|ju4 li2",
+        "城市|cheng2 shi4",
+        "不|bu4",
+        "远|yuan3"
+      ],
+      "spoken": "ji1 chang3/ju4 li2/cheng2 shi4/bu4/yuan3 .",
+      "de": "Der Flughafen ist nicht weit von der Stadt entfernt."
+    },
+    {
+      "id": "h4-l08-s09",
+      "zh": "北京距离汉堡七千多公里。",
+      "words": [
+        "北京|bei3 jing1",
+        "距离|ju4 li2",
+        "汉堡|han4 bao3",
+        "七|qi1",
+        "千|qian1",
+        "多|duo1",
+        "公里|gong1 li3"
+      ],
+      "spoken": "bei3 jing1/ju4 li2/han4 bao3/qi1/qian1/duo1/gong1 li3 .",
+      "de": "Von Peking nach Hamburg sind es über siebentausend Kilometer.",
+      "lit": "Peking ist über siebentausend Kilometer von Hamburg entfernt."
+    },
+    {
+      "id": "h4-l08-s10",
+      "zh": "从法兰克福到汉堡，大概只有四百公里。",
+      "words": [
+        "从|cong2",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "到|dao4",
+        "汉堡|han4 bao3",
+        "大概|da4 gai4",
+        "只|zhi3",
+        "有|you3",
+        "四|si4",
+        "百|bai3",
+        "公里|gong1 li3"
+      ],
+      "spoken": "cong2/fa3 lan2 ke4 fu2/dao4/han4 bao3 , da4 gai4/zhi2/you3/si4/bai3/gong1 li3 .",
+      "de": "Von Frankfurt nach Hamburg sind es nur etwa vierhundert Kilometer.",
+      "lit": "Von Frankfurt bis Hamburg sind es wahrscheinlich nur vierhundert Kilometer."
+    },
+    {
+      "id": "h4-l08-s11",
+      "zh": "你家距离学校远吗？",
+      "words": [
+        "你|ni3",
+        "家|jia1",
+        "距离|ju4 li2",
+        "学校|xue2 xiao4",
+        "远|yuan3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jia1/ju4 li2/xue2 xiao4/yuan3/ma5 ?",
+      "de": "Ist dein Zuhause weit von der Uni entfernt?",
+      "lit": "Ist dein Zuhause weit von der Schule entfernt?"
+    },
+    {
+      "id": "h4-l08-s12",
+      "zh": "欣怡每天早上跑五公里。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "跑|pao3",
+        "五|wu3",
+        "公里|gong1 li3"
+      ],
+      "spoken": "xin1 yi2/mei3/tian1/zao3 shang5/pao2/wu3/gong1 li3 .",
+      "de": "Xinyi läuft jeden Morgen fünf Kilometer.",
+      "alt": [
+        "每天欣怡早上跑五公里。",
+        "每天早上欣怡跑五公里。"
+      ]
+    },
+    {
+      "id": "h4-l08-v02",
+      "zh": "保罗每天早上跑十公里。",
+      "words": [
+        "保罗|bao3 luo2",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "跑|pao3",
+        "十|shi2",
+        "公里|gong1 li3"
+      ],
+      "spoken": "bao3 luo2/mei3/tian1/zao3 shang5/pao3/shi2/gong1 li3 .",
+      "de": "Paul läuft jeden Morgen zehn Kilometer.",
+      "alt": [
+        "每天保罗早上跑十公里。",
+        "每天早上保罗跑十公里。"
+      ],
+      "of": "h4-l08-s12"
+    },
+    {
+      "id": "h4-l08-s13",
+      "zh": "妈妈一看见丽娜，就抱住了她。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "一|yi1",
+        "看见|kan4 jian4",
+        "丽娜|li4 na4",
+        "就|jiu4",
+        "抱|bao4",
+        "住|zhu4",
+        "了|le5",
+        "她|ta1"
+      ],
+      "spoken": "ma1 ma5/yi2/kan4 jian4/li4 na4 , jiu4/bao4/zhu4/le5/ta1 .",
+      "de": "Sobald die Mutter Lena sieht, nimmt sie sie in die Arme.",
+      "lit": "Sobald Mama Lena sieht, umarmt sie sie fest."
+    },
+    {
+      "id": "h4-l08-s14",
+      "zh": "丽娜很激动，她很久没见到妈妈了。",
+      "words": [
+        "丽娜|li4 na4",
+        "很|hen3",
+        "激动|ji1 dong4",
+        "她|ta1",
+        "很|hen3",
+        "久|jiu3",
+        "没|mei2",
+        "见|jian4",
+        "到|dao4",
+        "妈妈|ma1 ma5",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/hen3/ji1 dong4 , ta1/hen2/jiu3/mei2/jian4/dao4/ma1 ma5/le5 .",
+      "de": "Lena ist ganz bewegt, sie hat ihre Mutter lange nicht gesehen."
+    },
+    {
+      "id": "h4-l08-s15",
+      "zh": "欣怡第一次来德国，非常兴奋。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "来|lai2",
+        "德国|de2 guo2",
+        "非常|fei1 chang2",
+        "兴奋|xing1 fen4"
+      ],
+      "spoken": "xin1 yi2/di4/yi1/ci4/lai2/de2 guo2 , fei1 chang2/xing1 fen4 .",
+      "de": "Xinyi ist zum ersten Mal in Deutschland und ganz aufgeregt.",
+      "lit": "Xinyi kommt zum ersten Mal nach Deutschland, sie ist äußerst aufgeregt."
+    },
+    {
+      "id": "h4-l08-s16",
+      "zh": "爸爸也抱了抱丽娜。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "也|ye3",
+        "抱了抱|bao4 le5 bao4",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "ba4 ba5/ye3/bao4 le5 bao4/li4 na4 .",
+      "de": "Auch der Vater drückt Lena.",
+      "lit": "Der Vater hat Lena auch kurz umarmt."
+    },
+    {
+      "id": "h4-l08-s17",
+      "zh": "见到家人，谁都会激动。",
+      "words": [
+        "见|jian4",
+        "到|dao4",
+        "家人|jia1 ren2",
+        "谁|shei2",
+        "都|dou1",
+        "会|hui4",
+        "激动|ji1 dong4"
+      ],
+      "spoken": "jian4/dao4/jia1 ren2 , shei2/dou1/hui4/ji1 dong4 .",
+      "de": "Wer seine Familie wiedersieht, ist bewegt.",
+      "lit": "Wenn man die Familie sieht, wird jeder bewegt sein."
+    },
+    {
+      "id": "h4-l08-s18",
+      "zh": "妹妹兴奋得一直在笑。",
+      "words": [
+        "妹妹|mei4 mei5",
+        "兴奋|xing1 fen4",
+        "得|de5",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "笑|xiao4"
+      ],
+      "spoken": "mei4 mei5/xing1 fen4/de5/yi4 zhi2/zai4/xiao4 .",
+      "de": "Die Schwester ist so aufgeregt, dass sie die ganze Zeit lacht."
+    },
+    {
+      "id": "h4-l08-v03",
+      "zh": "丽娜第一次来北京，非常兴奋。",
+      "words": [
+        "丽娜|li4 na4",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "来|lai2",
+        "北京|bei3 jing1",
+        "非常|fei1 chang2",
+        "兴奋|xing1 fen4"
+      ],
+      "spoken": "li4 na4/di4/yi1/ci4/lai2/bei3 jing1 , fei1 chang2/xing1 fen4 .",
+      "de": "Lena ist zum ersten Mal in Peking und ganz aufgeregt.",
+      "lit": "Lena kommt zum ersten Mal nach Peking, sie ist äußerst aufgeregt.",
+      "of": "h4-l08-s15"
+    },
+    {
+      "id": "h4-l08-s19",
+      "zh": "从机场到丽娜家大约要一个小时。",
+      "words": [
+        "从|cong2",
+        "机场|ji1 chang3",
+        "到|dao4",
+        "丽娜|li4 na4",
+        "家|jia1",
+        "大约|da4 yue1",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "cong2/ji1 chang3/dao4/li4 na4/jia1/da4 yue1/yao4/yi2/ge5/xiao3 shi2 .",
+      "de": "Vom Flughafen bis zu Lena nach Hause braucht man etwa eine Stunde."
+    },
+    {
+      "id": "h4-l08-s20",
+      "zh": "机场距离丽娜家十五公里左右。",
+      "words": [
+        "机场|ji1 chang3",
+        "距离|ju4 li2",
+        "丽娜|li4 na4",
+        "家|jia1",
+        "十|shi2",
+        "五|wu3",
+        "公里|gong1 li3",
+        "左右|zuo3 you4"
+      ],
+      "spoken": "ji1 chang3/ju4 li2/li4 na4/jia1/shi2/wu3/gong1 li2/zuo3 you4 .",
+      "de": "Vom Flughafen bis zu Lena sind es etwa fünfzehn Kilometer.",
+      "lit": "Der Flughafen ist etwa fünfzehn Kilometer von Lenas Zuhause entfernt."
+    },
+    {
+      "id": "h4-l08-s21",
+      "zh": "春节前后，机场里的人特别多。",
+      "words": [
+        "春节|chun1 jie2",
+        "前后|qian2 hou4",
+        "机场|ji1 chang3",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "特别|te4 bie2",
+        "多|duo1"
+      ],
+      "spoken": "chun1 jie2/qian2 hou4 , ji1 chang3/li5/de5/ren2/te4 bie2/duo1 .",
+      "de": "Um das Frühlingsfest herum ist es am Flughafen besonders voll.",
+      "lit": "Um das Frühlingsfest herum sind am Flughafen besonders viele Menschen."
+    },
+    {
+      "id": "h4-l08-s22",
+      "zh": "飞机上大约有三百个乘客。",
+      "words": [
+        "飞机|fei1 ji1",
+        "上|shang4",
+        "大约|da4 yue1",
+        "有|you3",
+        "三|san1",
+        "百|bai3",
+        "个|ge4",
+        "乘客|cheng2 ke4"
+      ],
+      "spoken": "fei1 ji1/shang5/da4 yue1/you3/san1/bai3/ge5/cheng2 ke4 .",
+      "de": "Im Flugzeug sind etwa dreihundert Passagiere."
+    },
+    {
+      "id": "h4-l08-s23",
+      "zh": "她们到家的时候是下午三点左右。",
+      "words": [
+        "她们|ta1 men5",
+        "到|dao4",
+        "家|jia1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "是|shi4",
+        "下午|xia4 wu3",
+        "三|san1",
+        "点|dian3",
+        "左右|zuo3 you4"
+      ],
+      "spoken": "ta1 men5/dao4/jia1/de5/shi2 hou5/shi4/xia4 wu3/san1/dian2/zuo3 you4 .",
+      "de": "Gegen drei Uhr nachmittags sind sie zu Hause.",
+      "lit": "Als sie nach Hause kommen, ist es um drei Uhr nachmittags herum."
+    },
+    {
+      "id": "h4-l08-s24",
+      "zh": "我等了二十分钟左右。",
+      "words": [
+        "我|wo3",
+        "等|deng3",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "左右|zuo3 you4"
+      ],
+      "spoken": "wo2/deng3/le5/er4/shi2/fen1 zhong1/zuo3 you4 .",
+      "de": "Ich habe ungefähr zwanzig Minuten gewartet."
+    },
+    {
+      "id": "h4-l08-v04",
+      "zh": "从机场到学校大约要一个小时。",
+      "words": [
+        "从|cong2",
+        "机场|ji1 chang3",
+        "到|dao4",
+        "学校|xue2 xiao4",
+        "大约|da4 yue1",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "cong2/ji1 chang3/dao4/xue2 xiao4/da4 yue1/yao4/yi2/ge5/xiao3 shi2 .",
+      "de": "Vom Flughafen bis zur Uni braucht man etwa eine Stunde.",
+      "lit": "Vom Flughafen bis zur Schule braucht man etwa eine Stunde.",
+      "of": "h4-l08-s19"
+    },
+    {
+      "id": "h4-l08-s25",
+      "zh": "丽娜的妹妹拿着一大张纸。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妹妹|mei4 mei5",
+        "拿|na2",
+        "着|zhe5",
+        "一|yi1",
+        "大|da4",
+        "张|zhang1",
+        "纸|zhi3"
+      ],
+      "spoken": "li4 na4/de5/mei4 mei5/na2/zhe5/yi2/da4/zhang1/zhi3 .",
+      "de": "Lenas Schwester hält ein großes Blatt Papier.",
+      "lit": "Lenas jüngere Schwester hält ein großes Blatt Papier."
+    },
+    {
+      "id": "h4-l08-s26",
+      "zh": "纸上用汉字写着欣怡的名字。",
+      "words": [
+        "纸|zhi3",
+        "上|shang4",
+        "用|yong4",
+        "汉字|han4 zi4",
+        "写|xie3",
+        "着|zhe5",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "名字|ming2 zi5"
+      ],
+      "spoken": "zhi3/shang5/yong4/han4 zi4/xie3/zhe5/xin1 yi2/de5/ming2 zi5 .",
+      "de": "Darauf steht Xinyis Name in chinesischen Zeichen.",
+      "lit": "Auf dem Papier ist mit chinesischen Zeichen Xinyis Name geschrieben."
+    },
+    {
+      "id": "h4-l08-s27",
+      "zh": "丽娜的爸爸妈妈不会说汉语，只能对欣怡笑。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "会|hui4",
+        "说|shuo1",
+        "汉语|han4 yu3",
+        "只|zhi3",
+        "能|neng2",
+        "对|dui4",
+        "欣怡|xin1 yi2",
+        "笑|xiao4"
+      ],
+      "spoken": "li4 na4/de5/ba4 ba5/ma1 ma5/bu2/hui4/shuo1/han4 yu3 , zhi3/neng2/dui4/xin1 yi2/xiao4 .",
+      "de": "Lenas Eltern sprechen kein Chinesisch und können Xinyi nur anlächeln.",
+      "lit": "Lenas Vater und Mutter können kein Chinesisch sprechen, sie können Xinyi nur anlächeln."
+    },
+    {
+      "id": "h4-l08-s28",
+      "zh": "首先，妈妈问她们饿不饿。",
+      "words": [
+        "首先|shou3 xian1",
+        "妈妈|ma1 ma5",
+        "问|wen4",
+        "她们|ta1 men5",
+        "饿|e4",
+        "不|bu4",
+        "饿|e4"
+      ],
+      "spoken": "shou3 xian1 , ma1 ma5/wen4/ta1 men5/e4/bu5/e4 .",
+      "de": "Als Erstes fragt die Mutter, ob sie Hunger haben.",
+      "lit": "Zuerst fragt Mama sie, ob sie hungrig sind oder nicht."
+    },
+    {
+      "id": "h4-l08-s29",
+      "zh": "虽然很累，可是欣怡一点儿也不想睡觉。",
+      "words": [
+        "虽然|sui1 ran2",
+        "很|hen3",
+        "累|lei4",
+        "可是|ke3 shi4",
+        "欣怡|xin1 yi2",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "想|xiang3",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "sui1 ran2/hen3/lei4 , ke3 shi4/xin1 yi2/yi4 dian2 r5/ye3/bu4/xiang3/shui4 jiao4 .",
+      "de": "Xinyi ist zwar müde, will aber überhaupt nicht schlafen.",
+      "lit": "Obwohl sie sehr müde ist, will Xinyi kein bisschen schlafen."
+    },
+    {
+      "id": "h4-l08-s30",
+      "zh": "春节前后，车站里的旅客特别多。",
+      "words": [
+        "春节|chun1 jie2",
+        "前后|qian2 hou4",
+        "车站|che1 zhan4",
+        "里|li3",
+        "的|de5",
+        "旅客|lv3 ke4",
+        "特别|te4 bie2",
+        "多|duo1"
+      ],
+      "spoken": "chun1 jie2/qian2 hou4 , che1 zhan4/li5/de5/lv3 ke4/te4 bie2/duo1 .",
+      "de": "Um das Frühlingsfest herum sind auf den Bahnhöfen besonders viele Reisende.",
+      "lit": "Um das Frühlingsfest herum sind die Reisenden im Bahnhof besonders viele."
+    },
+    {
+      "id": "h4-l08-s31",
+      "zh": "我们的目的地不是法兰克福，是汉堡。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "目的地|mu4 di4 di4",
+        "不|bu4",
+        "是|shi4",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "是|shi4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "wo3 men5/de5/mu4 di4 di4/bu2/shi4/fa3 lan2 ke4 fu2 , shi4/han4 bao3 .",
+      "de": "Unser Ziel ist nicht Frankfurt, sondern Hamburg."
+    },
+    {
+      "id": "h4-l08-s32",
+      "zh": "妹妹也抱了欣怡一下。",
+      "words": [
+        "妹妹|mei4 mei5",
+        "也|ye3",
+        "抱|bao4",
+        "了|le5",
+        "欣怡|xin1 yi2",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "mei4 mei5/ye3/bao4/le5/xin1 yi2/yi2 xia4 .",
+      "de": "Die Schwester umarmt Xinyi auch kurz.",
+      "lit": "Die jüngere Schwester hat Xinyi auch kurz umarmt."
+    },
+    {
+      "id": "h4-l08-v05",
+      "zh": "丽娜的爸爸拿着一大包东西。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "拿|na2",
+        "着|zhe5",
+        "一|yi1",
+        "大|da4",
+        "包|bao1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "li4 na4/de5/ba4 ba5/na2/zhe5/yi2/da4/bao1/dong1 xi5 .",
+      "de": "Lenas Vater hält ein großes Paket.",
+      "lit": "Lenas Vater hält ein großes Paket Sachen.",
+      "of": "h4-l08-s25"
+    },
+    {
+      "id": "h4-l09-s01",
+      "zh": "她们在机场乘坐火车。",
+      "words": [
+        "她们|ta1 men5",
+        "在|zai4",
+        "机场|ji1 chang3",
+        "乘坐|cheng2 zuo4",
+        "火车|huo3 che1"
+      ],
+      "spoken": "ta1 men5/zai4/ji1 chang3/cheng2 zuo4/huo3 che1 .",
+      "de": "Am Flughafen nehmen sie den Zug.",
+      "lit": "Am Flughafen fahren sie mit dem Zug."
+    },
+    {
+      "id": "h4-l09-s02",
+      "zh": "到了第三站，她们要换乘地铁。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "第|di4",
+        "三|san1",
+        "站|zhan4",
+        "她们|ta1 men5",
+        "要|yao4",
+        "换乘|huan4 cheng2",
+        "地铁|di4 tie3"
+      ],
+      "spoken": "dao4/le5/di4/san1/zhan4 , ta1 men5/yao4/huan4 cheng2/di4 tie3 .",
+      "de": "An der dritten Station steigen sie in die U-Bahn um.",
+      "lit": "An der dritten Station angekommen, müssen sie in die U-Bahn umsteigen."
+    },
+    {
+      "id": "h4-l09-s03",
+      "zh": "地铁站的入口在前面。",
+      "words": [
+        "地铁|di4 tie3",
+        "站|zhan4",
+        "的|de5",
+        "入口|ru4 kou3",
+        "在|zai4",
+        "前面|qian2 mian4"
+      ],
+      "spoken": "di4 tie3/zhan4/de5/ru4 kou3/zai4/qian2 mian5 .",
+      "de": "Der Eingang zur U-Bahn-Station ist da vorne."
+    },
+    {
+      "id": "h4-l09-s04",
+      "zh": "乘公交车也很方便。",
+      "words": [
+        "乘|cheng2",
+        "公交车|gong1 jiao1 che1",
+        "也|ye3",
+        "很|hen3",
+        "方便|fang1 bian4"
+      ],
+      "spoken": "cheng2/gong1 jiao1 che1/ye2/hen3/fang1 bian4 .",
+      "de": "Mit dem Bus geht es auch bequem.",
+      "lit": "Mit dem Bus zu fahren ist auch sehr bequem."
+    },
+    {
+      "id": "h4-l09-s05",
+      "zh": "我们在哪儿换乘？",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "换乘|huan4 cheng2"
+      ],
+      "spoken": "wo3 men5/zai4/na3 r5/huan4 cheng2 ?",
+      "de": "Wo steigen wir um?"
+    },
+    {
+      "id": "h4-l09-s06",
+      "zh": "我们乘坐的火车十分钟一班。",
+      "words": [
+        "我们|wo3 men5",
+        "乘坐|cheng2 zuo4",
+        "的|de5",
+        "火车|huo3 che1",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "一|yi1",
+        "班|ban1"
+      ],
+      "spoken": "wo3 men5/cheng2 zuo4/de5/huo3 che1/shi2/fen1 zhong1/yi4/ban1 .",
+      "de": "Unser Zug fährt alle zehn Minuten.",
+      "lit": "Der Zug, mit dem wir fahren, ist alle zehn Minuten einer."
+    },
+    {
+      "id": "h4-l09-s07",
+      "zh": "入口在哪儿？我找不到。",
+      "words": [
+        "入口|ru4 kou3",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "我|wo3",
+        "找|zhao3",
+        "不|bu4",
+        "到|dao4"
+      ],
+      "spoken": "ru4 kou3/zai4/na3 r5 ? wo3/zhao3/bu5/dao4 .",
+      "de": "Wo ist der Eingang? Ich finde ihn nicht."
+    },
+    {
+      "id": "h4-l09-s32",
+      "zh": "乘地铁去机场很方便。",
+      "words": [
+        "乘|cheng2",
+        "地铁|di4 tie3",
+        "去|qu4",
+        "机场|ji1 chang3",
+        "很|hen3",
+        "方便|fang1 bian4"
+      ],
+      "spoken": "cheng2/di4 tie3/qu4/ji1 chang2/hen3/fang1 bian4 .",
+      "de": "Mit der U-Bahn zum Flughafen zu fahren ist bequem."
+    },
+    {
+      "id": "h4-l09-s33",
+      "zh": "入口和出口不在一个地方。",
+      "words": [
+        "入口|ru4 kou3",
+        "和|he2",
+        "出口|chu1 kou3",
+        "不|bu4",
+        "在|zai4",
+        "一|yi1",
+        "个|ge4",
+        "地方|di4 fang5"
+      ],
+      "spoken": "ru4 kou3/he2/chu1 kou3/bu2/zai4/yi2/ge5/di4 fang5 .",
+      "de": "Eingang und Ausgang sind nicht an derselben Stelle.",
+      "lit": "Eingang und Ausgang sind nicht an einem Ort."
+    },
+    {
+      "id": "h4-l09-s08",
+      "zh": "前方就是公交车站。",
+      "words": [
+        "前方|qian2 fang1",
+        "就|jiu4",
+        "是|shi4",
+        "公交车|gong1 jiao1 che1",
+        "站|zhan4"
+      ],
+      "spoken": "qian2 fang1/jiu4/shi4/gong1 jiao1 che1/zhan4 .",
+      "de": "Gleich da vorne ist die Bushaltestelle.",
+      "lit": "Vorne ist genau die Bushaltestelle."
+    },
+    {
+      "id": "h4-l09-s09",
+      "zh": "公交车上坐满了人。",
+      "words": [
+        "公交车|gong1 jiao1 che1",
+        "上|shang4",
+        "坐|zuo4",
+        "满|man3",
+        "了|le5",
+        "人|ren2"
+      ],
+      "spoken": "gong1 jiao1 che1/shang5/zuo4/man3/le5/ren2 .",
+      "de": "Der Bus ist voll besetzt.",
+      "lit": "Im Bus sitzen lauter Leute."
+    },
+    {
+      "id": "h4-l09-s10",
+      "zh": "在汉堡换乘很顺利。",
+      "words": [
+        "在|zai4",
+        "汉堡|han4 bao3",
+        "换乘|huan4 cheng2",
+        "很|hen3",
+        "顺利|shun4 li4"
+      ],
+      "spoken": "zai4/han4 bao3/huan4 cheng2/hen3/shun4 li4 .",
+      "de": "Das Umsteigen in Hamburg klappt reibungslos.",
+      "lit": "In Hamburg umzusteigen ist sehr reibungslos."
+    },
+    {
+      "id": "h4-l09-s11",
+      "zh": "欣怡的箱子装得满满的。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "箱子|xiang1 zi5",
+        "装|zhuang1",
+        "得|de5",
+        "满满|man3 man3",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/de5/xiang1 zi5/zhuang1/de5/man2 man3/de5 .",
+      "de": "Xinyis Koffer ist randvoll.",
+      "lit": "Xinyis Koffer ist ganz voll gepackt."
+    },
+    {
+      "id": "h4-l09-s12",
+      "zh": "前方有一个车站。",
+      "words": [
+        "前方|qian2 fang1",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "车站|che1 zhan4"
+      ],
+      "spoken": "qian2 fang1/you3/yi2/ge5/che1 zhan4 .",
+      "de": "Vorne ist eine Haltestelle."
+    },
+    {
+      "id": "h4-l09-s13",
+      "zh": "这次转机不太顺利。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "转机|zhuan3 ji1",
+        "不|bu4",
+        "太|tai4",
+        "顺利|shun4 li4"
+      ],
+      "spoken": "zhe4/ci4/zhuan3 ji1/bu2/tai4/shun4 li4 .",
+      "de": "Das Umsteigen lief diesmal nicht so glatt.",
+      "lit": "Das Umsteigen diesmal war nicht sehr reibungslos."
+    },
+    {
+      "id": "h4-l09-s34",
+      "zh": "前方到站，请旅客们带好自己的行李。",
+      "words": [
+        "前方|qian2 fang1",
+        "到|dao4",
+        "站|zhan4",
+        "请|qing3",
+        "旅客|lv3 ke4",
+        "们|men5",
+        "带|dai4",
+        "好|hao3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "行李|xing2 li5"
+      ],
+      "spoken": "qian2 fang1/dao4/zhan4 , qing2/lv3 ke4/men5/dai4/hao3/zi4 ji3/de5/xing2 li5 .",
+      "de": "Nächster Halt. Reisende, bitte denken Sie an Ihr Gepäck.",
+      "lit": "Vorne kommt die Station an, bitte nehmen die Reisenden ihr eigenes Gepäck gut mit."
+    },
+    {
+      "id": "h4-l09-s35",
+      "zh": "每年春节前后，火车上都很满。",
+      "words": [
+        "每|mei3",
+        "年|nian2",
+        "春节|chun1 jie2",
+        "前后|qian2 hou4",
+        "火车|huo3 che1",
+        "上|shang4",
+        "都|dou1",
+        "很|hen3",
+        "满|man3"
+      ],
+      "spoken": "mei3/nian2/chun1 jie2/qian2 hou4 , huo3 che1/shang5/dou1/hen2/man3 .",
+      "de": "Jedes Jahr um das Frühlingsfest herum sind die Züge voll.",
+      "lit": "Jedes Jahr um das Frühlingsfest herum ist es in den Zügen sehr voll."
+    },
+    {
+      "id": "h4-l09-s36",
+      "zh": "小狗跑过来，妹妹把它抱起来了。",
+      "words": [
+        "小|xiao3",
+        "狗|gou3",
+        "跑|pao3",
+        "过来|guo4 lai2",
+        "妹妹|mei4 mei5",
+        "把|ba3",
+        "它|ta1",
+        "抱|bao4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "xiao2/gou2/pao3/guo4 lai5 , mei4 mei5/ba3/ta1/bao4/qi3 lai5/le5 .",
+      "de": "Der kleine Hund kommt angelaufen, und die Schwester nimmt ihn auf den Arm.",
+      "lit": "Der kleine Hund kommt herübergelaufen, die Schwester hat ihn hochgehoben."
+    },
+    {
+      "id": "h4-l09-s14",
+      "zh": "欣怡提着箱子上楼梯。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "提|ti2",
+        "着|zhe5",
+        "箱子|xiang1 zi5",
+        "上|shang4",
+        "楼梯|lou2 ti1"
+      ],
+      "spoken": "xin1 yi2/ti2/zhe5/xiang1 zi5/shang4/lou2 ti1 .",
+      "de": "Xinyi trägt den Koffer die Treppe hinauf.",
+      "lit": "Xinyi hält den Koffer in der Hand und geht die Treppe hinauf."
+    },
+    {
+      "id": "h4-l09-s15",
+      "zh": "丽娜背着背包走在前面。",
+      "words": [
+        "丽娜|li4 na4",
+        "背|bei1",
+        "着|zhe5",
+        "背包|bei1 bao1",
+        "走|zou3",
+        "在|zai4",
+        "前面|qian2 mian4"
+      ],
+      "spoken": "li4 na4/bei1/zhe5/bei1 bao1/zou3/zai4/qian2 mian5 .",
+      "de": "Lena geht mit dem Rucksack auf dem Rücken vorneweg.",
+      "lit": "Lena trägt den Rucksack auf dem Rücken und geht vorne."
+    },
+    {
+      "id": "h4-l09-s16",
+      "zh": "爸爸想帮她提，可是欣怡不让。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "想|xiang3",
+        "帮|bang1",
+        "她|ta1",
+        "提|ti2",
+        "可是|ke3 shi4",
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "让|rang4"
+      ],
+      "spoken": "ba4 ba5/xiang3/bang1/ta1/ti2 , ke3 shi4/xin1 yi2/bu2/rang4 .",
+      "de": "Der Vater will ihr beim Tragen helfen, aber Xinyi lässt ihn nicht.",
+      "lit": "Der Vater will ihr helfen zu tragen, aber Xinyi lässt es nicht zu."
+    },
+    {
+      "id": "h4-l09-s17",
+      "zh": "这么重的箱子，你提得了吗？",
+      "words": [
+        "这么|zhe4 me5",
+        "重|zhong4",
+        "的|de5",
+        "箱子|xiang1 zi5",
+        "你|ni3",
+        "提|ti2",
+        "得|de5",
+        "了|liao3",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 me5/zhong4/de5/xiang1 zi5 , ni3/ti2/de5/liao3/ma5 ?",
+      "de": "Kannst du so einen schweren Koffer überhaupt tragen?",
+      "lit": "So einen schweren Koffer, schaffst du es, ihn zu tragen?"
+    },
+    {
+      "id": "h4-l09-s18",
+      "zh": "我来背你的背包吧。",
+      "words": [
+        "我|wo3",
+        "来|lai2",
+        "背|bei1",
+        "你|ni3",
+        "的|de5",
+        "背包|bei1 bao1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/lai2/bei1/ni3/de5/bei1 bao1/ba5 .",
+      "de": "Lass mich deinen Rucksack tragen.",
+      "lit": "Ich trage deinen Rucksack auf dem Rücken."
+    },
+    {
+      "id": "h4-l09-s19",
+      "zh": "提着这么多东西，你累不累？",
+      "words": [
+        "提|ti2",
+        "着|zhe5",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "东西|dong1 xi5",
+        "你|ni3",
+        "累|lei4",
+        "不|bu4",
+        "累|lei4"
+      ],
+      "spoken": "ti2/zhe5/zhe4 me5/duo1/dong1 xi5 , ni3/lei4/bu5/lei4 ?",
+      "de": "Bist du nicht müde, wenn du so viel trägst?",
+      "lit": "So viele Dinge tragend, bist du müde oder nicht?"
+    },
+    {
+      "id": "h4-l09-s37",
+      "zh": "丽娜背着背包，欣怡提着箱子。",
+      "words": [
+        "丽娜|li4 na4",
+        "背|bei1",
+        "着|zhe5",
+        "背包|bei1 bao1",
+        "欣怡|xin1 yi2",
+        "提|ti2",
+        "着|zhe5",
+        "箱子|xiang1 zi5"
+      ],
+      "spoken": "li4 na4/bei1/zhe5/bei1 bao1 , xin1 yi2/ti2/zhe5/xiang1 zi5 .",
+      "de": "Lena hat den Rucksack auf dem Rücken, Xinyi trägt den Koffer."
+    },
+    {
+      "id": "h4-l09-s38",
+      "zh": "欣怡的背包里也装满了东西。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "背包|bei1 bao1",
+        "里|li3",
+        "也|ye3",
+        "装|zhuang1",
+        "满|man3",
+        "了|le5",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "xin1 yi2/de5/bei1 bao1/li5/ye3/zhuang1/man3/le5/dong1 xi5 .",
+      "de": "Auch Xinyis Rucksack ist randvoll.",
+      "lit": "In Xinyis Rucksack ist auch alles voll mit Sachen gepackt."
+    },
+    {
+      "id": "h4-l09-s39",
+      "zh": "快走，我们要赶地铁。",
+      "words": [
+        "快|kuai4",
+        "走|zou3",
+        "我们|wo3 men5",
+        "要|yao4",
+        "赶|gan3",
+        "地铁|di4 tie3"
+      ],
+      "spoken": "kuai4/zou3 , wo3 men5/yao4/gan3/di4 tie3 .",
+      "de": "Schnell, wir müssen die U-Bahn erwischen.",
+      "lit": "Geh schnell, wir müssen zur U-Bahn eilen."
+    },
+    {
+      "id": "h4-l09-s20",
+      "zh": "欣怡的箱子很重，甚至比丽娜家的狗还重。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "箱子|xiang1 zi5",
+        "很|hen3",
+        "重|zhong4",
+        "甚至|shen4 zhi4",
+        "比|bi3",
+        "丽娜|li4 na4",
+        "家|jia1",
+        "的|de5",
+        "狗|gou3",
+        "还|hai2",
+        "重|zhong4"
+      ],
+      "spoken": "xin1 yi2/de5/xiang1 zi5/hen3/zhong4 , shen4 zhi4/bi3/li4 na4/jia1/de5/gou3/hai2/zhong4 .",
+      "de": "Xinyis Koffer ist schwer, sogar schwerer als Lenas Hund.",
+      "lit": "Xinyis Koffer ist sehr schwer, sogar schwerer als der Hund von Lenas Familie."
+    },
+    {
+      "id": "h4-l09-s21",
+      "zh": "欣怡很兴奋，甚至一点儿也不累。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "兴奋|xing1 fen4",
+        "甚至|shen4 zhi4",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "累|lei4"
+      ],
+      "spoken": "xin1 yi2/hen3/xing1 fen4 , shen4 zhi4/yi4 dian2 r5/ye3/bu2/lei4 .",
+      "de": "Xinyi ist so aufgeregt, dass sie überhaupt nicht müde ist.",
+      "lit": "Xinyi ist sehr aufgeregt, sie ist sogar kein bisschen müde."
+    },
+    {
+      "id": "h4-l09-s22",
+      "zh": "她不让别人帮，甚至爸爸也不行。",
+      "words": [
+        "她|ta1",
+        "不|bu4",
+        "让|rang4",
+        "别人|bie2 ren2",
+        "帮|bang1",
+        "甚至|shen4 zhi4",
+        "爸爸|ba4 ba5",
+        "也|ye3",
+        "不|bu4",
+        "行|xing2"
+      ],
+      "spoken": "ta1/bu2/rang4/bie2 ren2/bang1 , shen4 zhi4/ba4 ba5/ye3/bu4/xing2 .",
+      "de": "Sie lässt sich von niemandem helfen, nicht einmal vom Vater.",
+      "lit": "Sie lässt andere nicht helfen, sogar der Vater darf nicht."
+    },
+    {
+      "id": "h4-l09-s23",
+      "zh": "欣怡把箱子提到了四层，中间甚至没休息一下。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "提|ti2",
+        "到|dao4",
+        "了|le5",
+        "四|si4",
+        "层|ceng2",
+        "中间|zhong1 jian1",
+        "甚至|shen4 zhi4",
+        "没|mei2",
+        "休息|xiu1 xi5",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "xin1 yi2/ba3/xiang1 zi5/ti2/dao4/le5/si4/ceng2 , zhong1 jian1/shen4 zhi4/mei2/xiu1 xi5/yi2 xia4 .",
+      "de": "Xinyi trägt den Koffer in den dritten Stock und macht unterwegs nicht einmal Pause.",
+      "lit": "Xinyi hat den Koffer ins 4. Geschoss getragen, dazwischen hat sie sich sogar nicht kurz ausgeruht."
+    },
+    {
+      "id": "h4-l09-s24",
+      "zh": "火车上人太多了，甚至没有座位。",
+      "words": [
+        "火车|huo3 che1",
+        "上|shang4",
+        "人|ren2",
+        "太|tai4",
+        "多|duo1",
+        "了|le5",
+        "甚至|shen4 zhi4",
+        "没有|mei2 you3",
+        "座位|zuo4 wei4"
+      ],
+      "spoken": "huo3 che1/shang5/ren2/tai4/duo1/le5 , shen4 zhi4/mei2 you3/zuo4 wei4 .",
+      "de": "Im Zug sind so viele Leute, dass es nicht einmal Sitzplätze gibt.",
+      "lit": "Im Zug sind zu viele Leute, es gibt sogar keine Sitzplätze."
+    },
+    {
+      "id": "h4-l09-s25",
+      "zh": "丽娜的妹妹很喜欢欣怡，甚至想学汉语。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妹妹|mei4 mei5",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "欣怡|xin1 yi2",
+        "甚至|shen4 zhi4",
+        "想|xiang3",
+        "学|xue2",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "li4 na4/de5/mei4 mei5/hen2/xi3 huan5/xin1 yi2 , shen4 zhi4/xiang3/xue2/han4 yu3 .",
+      "de": "Lenas Schwester mag Xinyi sehr und will sogar Chinesisch lernen."
+    },
+    {
+      "id": "h4-l09-s40",
+      "zh": "乘车的时候，请拿好自己的东西。",
+      "words": [
+        "乘|cheng2",
+        "车|che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "请|qing3",
+        "拿|na2",
+        "好|hao3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "cheng2/che1/de5/shi2 hou5 , qing3/na2/hao3/zi4 ji3/de5/dong1 xi5 .",
+      "de": "Achten Sie während der Fahrt bitte auf Ihre Sachen.",
+      "lit": "Beim Fahren nehmen Sie bitte Ihre eigenen Sachen gut."
+    },
+    {
+      "id": "h4-l09-s41",
+      "zh": "虽然飞机推迟了，可是后来都很顺利。",
+      "words": [
+        "虽然|sui1 ran2",
+        "飞机|fei1 ji1",
+        "推迟|tui1 chi2",
+        "了|le5",
+        "可是|ke3 shi4",
+        "后来|hou4 lai2",
+        "都|dou1",
+        "很|hen3",
+        "顺利|shun4 li4"
+      ],
+      "spoken": "sui1 ran2/fei1 ji1/tui1 chi2/le5 , ke3 shi4/hou4 lai2/dou1/hen3/shun4 li4 .",
+      "de": "Der Flug hatte zwar Verspätung, aber danach lief alles glatt.",
+      "lit": "Obwohl das Flugzeug sich verspätet hat, war es danach ganz reibungslos."
+    },
+    {
+      "id": "h4-l09-s26",
+      "zh": "回到家，丽娜首先给浩然发了一张照片。",
+      "words": [
+        "回|hui2",
+        "到|dao4",
+        "家|jia1",
+        "丽娜|li4 na4",
+        "首先|shou3 xian1",
+        "给|gei3",
+        "浩然|hao4 ran2",
+        "发|fa1",
+        "了|le5",
+        "一|yi1",
+        "张|zhang1",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "hui2/dao4/jia1 , li4 na4/shou3 xian1/gei3/hao4 ran2/fa1/le5/yi4/zhang1/zhao4 pian4 .",
+      "de": "Zu Hause schickt Lena als Erstes Haoran ein Foto.",
+      "lit": "Nach Hause zurückgekehrt, hat Lena zuerst Haoran ein Foto geschickt."
+    },
+    {
+      "id": "h4-l09-s27",
+      "zh": "欣怡来汉堡，一方面想看看这个城市，另一方面想练习德语。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "来|lai2",
+        "汉堡|han4 bao3",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "想|xiang3",
+        "看看|kan4 kan5",
+        "这|zhe4",
+        "个|ge4",
+        "城市|cheng2 shi4",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "想|xiang3",
+        "练习|lian4 xi2",
+        "德语|de2 yu3"
+      ],
+      "spoken": "xin1 yi2/lai2/han4 bao3 , yi4/fang1 mian4/xiang3/kan4 kan5/zhe4/ge5/cheng2 shi4 , ling4/yi4/fang1 mian4/xiang3/lian4 xi2/de2 yu3 .",
+      "de": "Xinyi ist nach Hamburg gekommen, einerseits um die Stadt zu sehen, andererseits um Deutsch zu üben.",
+      "lit": "Xinyi kommt nach Hamburg, einerseits will sie sich diese Stadt ansehen, andererseits will sie Deutsch üben."
+    },
+    {
+      "id": "h4-l09-s28",
+      "zh": "丽娜的妈妈表扬欣怡德语说得很好。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "表扬|biao3 yang2",
+        "欣怡|xin1 yi2",
+        "德语|de2 yu3",
+        "说|shuo1",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/de5/ma1 ma5/biao3 yang2/xin1 yi2/de2 yu3/shuo1/de5/hen2/hao3 .",
+      "de": "Lenas Mutter lobt Xinyi dafür, dass sie so gut Deutsch spricht.",
+      "lit": "Lenas Mutter lobt Xinyi, (sie) spricht sehr gut Deutsch."
+    },
+    {
+      "id": "h4-l09-s29",
+      "zh": "你不累也得早一点儿睡觉。",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "累|lei4",
+        "也|ye3",
+        "得|dei3",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "ni3/bu2/lei4/ye2/dei2/zao3/yi4 dian3 r5/shui4 jiao4 .",
+      "de": "Auch wenn du nicht müde bist, musst du früh schlafen gehen.",
+      "lit": "Auch wenn du nicht müde bist, musst du etwas früher schlafen."
+    },
+    {
+      "id": "h4-l09-s30",
+      "zh": "欣怡差点儿把帽子忘在公交车上。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "差点儿|cha4 dian3 r5",
+        "把|ba3",
+        "帽子|mao4 zi5",
+        "忘|wang4",
+        "在|zai4",
+        "公交车|gong1 jiao1 che1",
+        "上|shang4"
+      ],
+      "spoken": "xin1 yi2/cha4 dian2 r5/ba3/mao4 zi5/wang4/zai4/gong1 jiao1 che1/shang5 .",
+      "de": "Xinyi hätte beinahe ihre Mütze im Bus vergessen."
+    },
+    {
+      "id": "h4-l09-s31",
+      "zh": "我们赶快进去吧，外面太冷了。",
+      "words": [
+        "我们|wo3 men5",
+        "赶快|gan3 kuai4",
+        "进去|jin4 qu4",
+        "吧|ba5",
+        "外面|wai4 mian4",
+        "太|tai4",
+        "冷|leng3",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/gan3 kuai4/jin4 qu5/ba5 , wai4 mian5/tai4/leng3/le5 .",
+      "de": "Lass uns schnell reingehen, draußen ist es zu kalt."
+    },
+    {
+      "id": "h4-l09-s42",
+      "zh": "地铁里禁止吃东西吗？",
+      "words": [
+        "地铁|di4 tie3",
+        "里|li3",
+        "禁止|jin4 zhi3",
+        "吃|chi1",
+        "东西|dong1 xi5",
+        "吗|ma5"
+      ],
+      "spoken": "di4 tie3/li5/jin4 zhi3/chi1/dong1 xi5/ma5 ?",
+      "de": "Ist Essen in der U-Bahn verboten?"
+    },
+    {
+      "id": "h4-l09-s43",
+      "zh": "欣怡第一次乘坐德国的火车。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "乘坐|cheng2 zuo4",
+        "德国|de2 guo2",
+        "的|de5",
+        "火车|huo3 che1"
+      ],
+      "spoken": "xin1 yi2/di4/yi1/ci4/cheng2 zuo4/de2 guo2/de5/huo3 che1 .",
+      "de": "Xinyi fährt zum ersten Mal mit einem deutschen Zug."
+    },
+    {
+      "id": "h4-l09-s44",
+      "zh": "回到家，丽娜很激动。",
+      "words": [
+        "回|hui2",
+        "到|dao4",
+        "家|jia1",
+        "丽娜|li4 na4",
+        "很|hen3",
+        "激动|ji1 dong4"
+      ],
+      "spoken": "hui2/dao4/jia1 , li4 na4/hen3/ji1 dong4 .",
+      "de": "Wieder zu Hause ist Lena ganz bewegt.",
+      "lit": "Nach Hause zurückgekehrt, ist Lena sehr bewegt."
+    },
+    {
+      "id": "h4-l09-v02",
+      "zh": "回到家，欣怡首先给妈妈发了一张照片。",
+      "words": [
+        "回|hui2",
+        "到|dao4",
+        "家|jia1",
+        "欣怡|xin1 yi2",
+        "首先|shou3 xian1",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "发|fa1",
+        "了|le5",
+        "一|yi1",
+        "张|zhang1",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "hui2/dao4/jia1 , xin1 yi2/shou3 xian1/gei3/ma1 ma5/fa1/le5/yi4/zhang1/zhao4 pian4 .",
+      "de": "Zu Hause schickt Xinyi als Erstes ihrer Mutter ein Foto.",
+      "lit": "Nach Hause zurückgekehrt, hat Xinyi zuerst ihrer Mama ein Foto geschickt.",
+      "of": "h4-l09-s26"
+    },
+    {
+      "id": "h4-l09-v01",
+      "zh": "到了第二站，她们要换乘公交车。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "第|di4",
+        "二|er4",
+        "站|zhan4",
+        "她们|ta1 men5",
+        "要|yao4",
+        "换乘|huan4 cheng2",
+        "公交车|gong1 jiao1 che1"
+      ],
+      "spoken": "dao4/le5/di4/er4/zhan4 , ta1 men5/yao4/huan4 cheng2/gong1 jiao1 che1 .",
+      "de": "An der zweiten Station steigen sie in den Bus um.",
+      "lit": "An der zweiten Station angekommen, müssen sie in den Bus umsteigen.",
+      "of": "h4-l09-s02"
     }
   ]
 }
