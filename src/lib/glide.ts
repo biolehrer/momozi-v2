@@ -8,6 +8,7 @@
 // Markierungs-Element (.seg-glide in app.css); die gewählten Knöpfe selbst bleiben dann durchsichtig. Ohne JavaScript
 // oder vor dem ersten Messen markiert sich der gewählte Knopf wie bisher selbst.
 import { WAVE, edgesOf, heightFor, settle, simulate } from './jelly'
+import { shockWave } from './shock'
 import { frameStretch, leanShift, lensScale, liquid, overrun, pickIndex, shapeOf, wallShift, type Drop } from './liquid'
 import { haptic } from './haptics'
 import { still } from './motion'
@@ -221,11 +222,14 @@ function glideMark(
       if (!toWall) ripple(all, at, v)
     },
     (side, v) => {
-      // an die Wand gestoßen: Der Knopf ganz außen wird mit zur Wand gedrückt, die Welle läuft von dort zurück
+      // an die Wand gestoßen: Ein Wulst läuft durch den Tropfen, der Knopf ganz außen wird mit zur Wand gedrückt,
+      // und die Welle läuft von dort zurück durch die Leiste
+      shock.hit(side, v)
       const all = items()
       ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP)
     },
   )
+  const shock = shockWave(mark)
 
   /** Tropfen der alten Leiste mit denselben Reitern: die noch stehende oder die eben abgebaute */
   const previous = () => {
@@ -401,6 +405,7 @@ function glideMark(
 
   place()
   return () => {
+    shock.stop()
     if (follow && drop.body) handoff = { key, drop: { ...drop.body }, t: performance.now() }
     drop.stop()
     clearTimeout(swallowTimer)

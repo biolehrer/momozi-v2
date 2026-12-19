@@ -894,6 +894,14 @@ h2 {
     background-color 0.25s ease-out;
 }
 /* angehoben: dieselbe Farbe, nur ein weicher Schatten darunter, als läge er etwas höher */
+/* Stoßwelle im Tropfen (lib/shock.ts): Umriss in seiner Farbe, über seiner Fläche, darf oben und unten hinausragen */
+svg.shock {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  pointer-events: none;
+}
 .glides > .seg-glide.lifted {
   box-shadow:
     var(--shadow-card),

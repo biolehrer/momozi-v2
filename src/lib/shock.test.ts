@@ -1,0 +1,39 @@
+import { describe, expect, it } from 'vitest'
+import { SHOCK, shockAt, shockDuration, shockPath, shockStrength } from './shock'
+
+describe('Stoßwelle', () => {
+  it('beginnt an der Wand und läuft nach innen', () => {
+    const peak = (age: number) => {
+      let best = 0
+      for (let u = 0; u <= 1; u += 0.01) if (shockAt(u, age, 1) > shockAt(best, age, 1)) best = u
+      return best
+    }
+    expect(peak(0.02)).toBeLessThan(0.15)
+    expect(peak(SHOCK.travel / 2)).toBeCloseTo(0.5, 1)
+    expect(peak(SHOCK.travel * 0.9)).toBeGreaterThan(0.8)
+  })
+
+  it('ist an der Wand stärker als innen und verebbt', () => {
+    const atWall = shockAt(SHOCK.rise / SHOCK.travel, SHOCK.rise, 1)
+    const inside = shockAt(1, SHOCK.travel, 1)
+    expect(atWall).toBeGreaterThan(inside * 3)
+    expect(shockAt(0.5, shockDuration() + 0.01, 1)).toBe(0)
+    expect(shockAt(0.5, 0.1, 0)).toBe(0)
+  })
+
+  it('folgt der Stärke des Stoßes', () => {
+    expect(shockStrength(0)).toBe(0)
+    expect(shockStrength(-SHOCK.full * 2)).toBe(1)
+    expect(shockAt(0.2, 0.05, 0.5)).toBeCloseTo(shockAt(0.2, 0.05, 1) / 2)
+  })
+
+  it('zeichnet in Ruhe den gewöhnlichen Umriss, im Wulst ragt er hinaus', () => {
+    const ys = (d: string) => [...d.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => Number(m[2]))
+    const calm = ys(shockPath(80, 32, 16, 1, 1, 1))
+    expect(Math.min(...calm)).toBeCloseTo(0)
+    expect(Math.max(...calm)).toBeCloseTo(32)
+    const hit = ys(shockPath(80, 32, 16, 1, 0.05, 1))
+    expect(Math.min(...hit)).toBeLessThan(-3)
+    expect(Math.max(...hit)).toBeGreaterThan(35)
+  })
+})

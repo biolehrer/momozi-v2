@@ -30,6 +30,7 @@
   } from '../lib/text-size'
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
   import { leanShift, liquid, overrun, pickIndex, shapeOf, wallShift } from '../lib/liquid'
+  import { shockWave } from '../lib/shock'
   import { still } from '../lib/motion'
   import { haptic } from '../lib/haptics'
 
@@ -76,7 +77,9 @@
       knob.style.transform = `translate(${b.x + leanShift(b, THUMB * s.grow) + wallShift(b, drop.target, THUMB * s.grow, THUMB) - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
       knob.classList.toggle('lifted', b.lift > 0.35)
       fill.style.width = `${Math.max(0, b.x)}px`
-    })
+    }, undefined, (side, v) => shock.hit(side, v))
+    // an den Rand gestoßen: ein Wulst läuft durch den Knopf
+    const shock = shockWave(knob)
     const at = (k: number) => drop.set({ x: centers()[k], w: THUMB, held: false, lo: centers()[0], hi: centers()[last] }, !drop.body)
     knobReady = true
 
@@ -143,6 +146,7 @@
     })
     return () => {
       drop.stop()
+      shock.stop()
       ro.disconnect()
       track.removeEventListener('pointerdown', down)
       track.removeEventListener('pointermove', move)
