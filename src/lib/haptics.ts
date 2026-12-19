@@ -24,3 +24,13 @@ export function haptic(kind: Haptic) {
     // manche Browser werfen, solange die Seite nicht angetippt wurde; dann eben ohne
   }
 }
+
+/** Ein Stoß, so lang wie er stark ist (0 bis 1): Das Gerät kann nur die Dauer ändern, nicht die Kraft */
+export function hapticBump(strength: number) {
+  if (!app.settings.haptics || !canVibrate() || strength < 0.15) return
+  try {
+    navigator.vibrate(Math.round(6 + 22 * Math.min(1, strength)))
+  } catch {
+    // wie oben
+  }
+}

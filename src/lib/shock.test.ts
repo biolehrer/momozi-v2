@@ -37,3 +37,14 @@ describe('Stoßwelle', () => {
     expect(Math.max(...hit)).toBeGreaterThan(35)
   })
 })
+
+describe('Schatten am Wulst', () => {
+  it('übersetzt box-shadow in drop-shadow, ohne Ringe', async () => {
+    const { dropShadowOf } = await import('./shock')
+    expect(dropShadowOf('none')).toBe('')
+    expect(dropShadowOf('rgba(60, 42, 20, 0.14) 0px 1px 3px 0px')).toBe('drop-shadow(0px 1px 1.5px rgba(60, 42, 20, 0.14))')
+    expect(dropShadowOf('rgba(0, 0, 0, 0.3) 0px 1px 4px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px')).toBe(
+      'drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3))',
+    )
+  })
+})

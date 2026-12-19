@@ -3,6 +3,7 @@
 // Gezeichnet als SVG-Umriss im Tropfen selbst (gleiche Farbe), nur solange die Welle läuft; sonst zeigt der Tropfen
 // seine gewöhnliche Fläche.
 import { still } from './motion'
+import { hapticBump } from './haptics'
 
 export const SHOCK = {
   /** so lange (s) braucht der Wulst von der Wand bis zur Innenseite */
@@ -69,10 +70,33 @@ export function shockPath(w: number, h: number, r: number, side: number, age: nu
 }
 
 /**
- * Welle für ein Element (die Markierung einer Leiste, den Knopf des Schriftgrößen-Reglers): `hit(side, v)` startet sie.
- * Das SVG liegt im Element und wird mit ihm verschoben und verformt.
+ * Schatten eines Elements (berechnetes box-shadow) als filter: drop-shadow, damit er der Form des Wulsts folgt.
+ * Ringe ohne Unschärfe (nur Ausdehnung) fallen weg; drop-shadow kennt keine Ausdehnung.
  */
-export function shockWave(host: HTMLElement) {
+export function dropShadowOf(boxShadow: string): string {
+  if (!boxShadow || boxShadow === 'none') return ''
+  const parts = boxShadow.split(/,(?![^(]*\))/)
+  return parts
+    .map((p) => {
+      if (/inset/.test(p)) return ''
+      const color = p.match(/(rgba?|hsla?|oklch|oklab|lab|lch|color)\([^)]*\)|#[0-9a-f]+|transparent/i)?.[0] ?? ''
+      const nums = p.replace(color, '').trim().split(/\s+/).filter(Boolean)
+      const [x = '0', y = '0', blur = '0'] = nums
+      if (parseFloat(x) === 0 && parseFloat(y) === 0 && parseFloat(blur) === 0) return ''
+      // drop-shadow zeichnet dieselbe Unschärfe etwa doppelt so weich wie box-shadow
+      return `drop-shadow(${x} ${y} ${parseFloat(blur) / 2}px ${color})`
+    })
+    .filter(Boolean)
+    .join(' ')
+}
+
+/**
+ * Welle für ein Element (die Markierung einer Leiste, den Knopf des Schriftgrößen-Reglers): `hit(side, v)` startet sie.
+ * Das SVG liegt im Element und wird mit ihm verschoben und verformt. Solange die Welle läuft, trägt es auch den Schatten
+ * des Elements (der folgt so dem Wulst), und das Element selbst hat keinen. `boost` verstärkt den Wulst bei kleinen
+ * Elementen; `feel`: beim Anprall vibrieren.
+ */
+export function shockWave(host: HTMLElement, boost = 1, feel = true) {
   const NS = 'http://www.w3.org/2000/svg'
   const svg = document.createElementNS(NS, 'svg')
   svg.setAttribute('aria-hidden', 'true')
@@ -83,11 +107,20 @@ export function shockWave(host: HTMLElement) {
   let raf = 0
   let wave: { t0: number; side: number; strength: number; w: number; h: number; r: number } | null = null
 
+  /** Schatten zurück ans Element, ohne dass er neu eingeblendet wird */
+  const restoreShadow = () => {
+    if (!host.style.boxShadow) return
+    host.style.transition = 'none'
+    host.style.boxShadow = ''
+    void host.offsetWidth
+    host.style.transition = ''
+  }
   const end = () => {
     if (raf) cancelAnimationFrame(raf)
     raf = 0
     wave = null
     svg.style.display = 'none'
+    restoreShadow()
   }
   const frame = () => {
     raf = 0
@@ -101,12 +134,20 @@ export function shockWave(host: HTMLElement) {
 
   return {
     hit(side: number, v: number) {
-      const strength = shockStrength(v)
+      const strength = shockStrength(v) * boost
+      if (feel) hapticBump(shockStrength(v))
       const w = host.offsetWidth
       const h = host.offsetHeight
       if (still() || strength < 0.1 || !w || !h) return
+      restoreShadow()
       const style = getComputedStyle(host)
       const r = parseFloat(style.borderTopLeftRadius) || 0
+      // der Schatten wandert ans SVG und folgt dem Wulst
+      svg.style.filter = dropShadowOf(style.boxShadow)
+      if (svg.style.filter) {
+        host.style.transition = 'none'
+        host.style.boxShadow = 'none'
+      }
       wave = { t0: performance.now(), side, strength, w, h, r }
       svg.setAttribute('viewBox', `0 0 ${w} ${h}`)
       svg.setAttribute('width', `${w}`)

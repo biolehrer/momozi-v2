@@ -77,9 +77,13 @@
       knob.style.transform = `translate(${b.x + leanShift(b, THUMB * s.grow) + wallShift(b, drop.target, THUMB * s.grow, THUMB) - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
       knob.classList.toggle('lifted', b.lift > 0.35)
       fill.style.width = `${Math.max(0, b.x)}px`
-    }, undefined, (side, v) => shock.hit(side, v))
-    // an den Rand gestoßen: ein Wulst läuft durch den Knopf
-    const shock = shockWave(knob)
+    }, undefined, (side, v) => {
+      shock.hit(side, v)
+      line.hit(side, v)
+    })
+    // an den Rand gestoßen: ein Wulst läuft durch den Knopf (klein, daher kräftiger) und die rote Linie entlang
+    const shock = shockWave(knob, 1.8)
+    const line = shockWave(fill, 3.5, false)
     const at = (k: number) => drop.set({ x: centers()[k], w: THUMB, held: false, lo: centers()[0], hi: centers()[last] }, !drop.body)
     knobReady = true
 
@@ -147,6 +151,7 @@
     return () => {
       drop.stop()
       shock.stop()
+      line.stop()
       ro.disconnect()
       track.removeEventListener('pointerdown', down)
       track.removeEventListener('pointermove', move)
