@@ -295,11 +295,8 @@
       if (t < total && clock.playState !== 'finished') drawing = requestAnimationFrame(draw)
     }
     drawing = requestAnimationFrame(draw)
-    // Ein Knopf in einer Reihe macht dem Fenster Platz (slideRow); jeder andere bleibt gedämpft stehen, bis das Fenster
-    // in ihn zurückfließt, so rückt auf der Seite nichts nach
-    const fade = inRow
-      ? from.animate(out ? swap(0, 1, early) : [{ opacity: 0 }, { opacity: 0 }], timing)
-      : from.animate(out ? swap(BUTTON_DIM, 1) : [{ opacity: BUTTON_DIM }, { opacity: BUTTON_DIM }], timing)
+    // Der Knopf ist das Fenster: Er ist fort, solange es offen ist, und steht wieder da, wenn die Fläche zu ihm wird
+    const fade = from.animate(out ? swap(0, 1, early) : [{ opacity: 0 }, { opacity: 0 }], timing)
     running = [clock, node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1, early), { ...timing, fill: out ? 'forwards' : 'none' }), fade]
     clock.finished.then(
       () => {
@@ -683,7 +680,8 @@
       const o = origin
       clearTimeout(shown)
       if (inRow) slideRow(o, () => (o.style.display = 'none'))
-      else o.style.opacity = String(BUTTON_DIM)
+      // Eine Zeile bleibt als leerer Platz in der Liste stehen (nichts rückt nach), bis das Fenster zurückfließt
+      else o.style.opacity = '0'
       return t
     }
     if (origin && !still()) return morph(node, origin, false)
@@ -698,7 +696,7 @@
       if (box && box.width && box.top + box.height > 0 && box.top < innerHeight) return morph(node, o, true, true, box)
     }
     if (folding && origin?.isConnected) {
-      // der gedämpfte Knopf wird wieder hell, wenn die Fläche zu ihm geworden ist (funnel)
+      // die Zeile kommt zurück, wenn die Fläche zu ihr geworden ist (funnel)
       const b = origin.getBoundingClientRect()
       if (b.width && b.bottom > 0 && b.top < innerHeight) return morph(node, origin, true, true)
     }
