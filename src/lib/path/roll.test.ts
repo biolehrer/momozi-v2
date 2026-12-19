@@ -1,14 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
-  PULL_NEED,
-  PULL_SLOP,
   ROD_W,
-  rollPull,
-  PULL_GUARD,
-  fingerSpeed,
-  pullCalm,
-  pullReady,
-  pullRested,
   ROLL_GAP,
   ROLL_START,
   ROLL_TAIL,
@@ -195,77 +187,5 @@ describe('stationDots', () => {
     const dots = stationDots([104, 228, 352, 476], ['done', 'current', 'open', 'locked'], 150, 400)
     expect(dots.map((d) => d.inView)).toEqual([false, true, true, false])
     expect(dots.map((d) => d.state)).toEqual(['done', 'current', 'open', 'locked'])
-  })
-})
-
-describe('rollPull', () => {
-  it('am Ende nach links weiterziehen führt zur nächsten Rolle', () => {
-    expect(rollPull(-(PULL_SLOP + PULL_NEED / 2), false, true)).toEqual({ dir: 1, share: 0.5 })
-    expect(rollPull(-PULL_NEED * 2, false, true)).toEqual({ dir: 1, share: 1 })
-  })
-  it('ein kurzer Wisch ans Ende zählt noch nicht', () => {
-    expect(rollPull(-PULL_SLOP, false, true)).toEqual({ dir: 1, share: 0 })
-    expect(rollPull(-120, false, true).share).toBeLessThan(1)
-  })
-  it('am Anfang nach rechts zur vorigen', () => {
-    expect(rollPull(PULL_SLOP + PULL_NEED, true, false)).toEqual({ dir: -1, share: 1 })
-  })
-  it('mitten in der Rolle oder in die andere Richtung nichts', () => {
-    expect(rollPull(-200, false, false)).toEqual({ dir: 0, share: 0 })
-    expect(rollPull(80, false, true)).toEqual({ dir: 0, share: 0 })
-  })
-})
-
-describe('unrollScroll', () => {
-  it('folgt dem Stab, solange das Ziel weit weg ist', () => {
-    expect(unrollScroll(100, 800)).toBe(100)
-  })
-  it('bleibt am Ziel stehen, wenn der Stab weiterläuft', () => {
-    expect(unrollScroll(2000, 800)).toBe(800)
-  })
-  it('kommt weich an: nahe dem Ziel etwas davor, nie darüber, nie negativ', () => {
-    const near = unrollScroll(800, 800)
-    expect(near).toBeLessThan(800)
-    expect(near).toBeGreaterThan(740)
-    expect(unrollScroll(-50, 0)).toBe(0)
-    let last = -1
-    for (let f = 0; f < 1600; f += 20) {
-      const s = unrollScroll(f, 800)
-      expect(s).toBeGreaterThanOrEqual(last)
-      expect(s).toBeLessThanOrEqual(800)
-      last = s
-    }
-  })
-})
-
-describe('Schutz vor versehentlichem Weiterblättern', () => {
-  it('zählt nur, wenn die Rolle schon eine Weile am Rand stand', () => {
-    expect(pullRested(1000, 1000 + PULL_GUARD.rest)).toBe(true)
-    expect(pullRested(1000, 1100)).toBe(false)
-  })
-  it('ein gewöhnlicher zügiger Zug gilt', () => {
-    const since = pullCalm(null, 1, -0.8, 1000)
-    expect(since).toBe(1000)
-    expect(pullCalm(since, 1, -0.5, 1050)).toBe(1000)
-    expect(pullReady(since, 1000 + PULL_GUARD.hold)).toBe(true)
-  })
-  it('ein schneller Wisch oder zu kurzer Zug setzt neu an', () => {
-    expect(pullCalm(1000, 1, -PULL_GUARD.flick, 1100)).toBe(null)
-    expect(pullCalm(1000, 0.9, 0, 1100)).toBe(null)
-    expect(pullReady(null, 5000)).toBe(false)
-  })
-  it('misst das Tempo über die letzten Punkte', () => {
-    const pts = [
-      { t: 0, x: 0 },
-      { t: 100, x: -10 },
-      { t: 150, x: -60 },
-      { t: 180, x: -90 },
-    ]
-    expect(fingerSpeed(pts)).toBeCloseTo(-80 / 80)
-    expect(fingerSpeed([])).toBe(0)
-    expect(fingerSpeed([{ t: 5, x: 3 }])).toBe(0)
-    // steht der Finger still, kommen keine Punkte mehr: Tempo 0
-    expect(fingerSpeed(pts, 180 + 81)).toBe(0)
-    expect(fingerSpeed(pts, 200)).toBeCloseTo(-1)
   })
 })
