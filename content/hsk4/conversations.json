@@ -1,0 +1,838 @@
+{
+  "level": 4,
+  "conversations": [
+    {
+      "id": "h4-cv01",
+      "title": "Alles interessant",
+      "scene": "Lena fragt im Büro der Fakultät, was man für einen Master braucht.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "laoshi": {
+          "name": "老师",
+          "de": "Mitarbeiter",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv01-01",
+          "who": "laoshi",
+          "zh": "你好！你是来申请的吗？",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "是|shi4",
+            "来|lai2",
+            "申请|shen1 qing3",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "ni2 hao3 ! ni3/shi4/lai2/shen1 qing3/de5/ma5 ?",
+          "de": "Hallo! Bist du wegen einer Bewerbung hier?",
+          "lit": "Hallo! Bist du gekommen, um dich zu bewerben?"
+        },
+        {
+          "id": "h4-cv01-02",
+          "who": "lena",
+          "zh": "您好！我想问问，读硕士需要什么条件？",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "我|wo3",
+            "想|xiang3",
+            "问问|wen4 wen5",
+            "读|du2",
+            "硕士|shuo4 shi4",
+            "需要|xu1 yao4",
+            "什么|shen2 me5",
+            "条件|tiao2 jian4"
+          ],
+          "spoken": "nin2/hao3 ! wo2/xiang3/wen4 wen5 , du2/shuo4 shi4/xu1 yao4/shen2 me5/tiao2 jian4 ?",
+          "de": "Guten Tag! Ich wollte fragen, was man für einen Master braucht.",
+          "lit": "Guten Tag! Ich möchte mal fragen: Welche Voraussetzungen braucht man, um den Master zu studieren?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您好！我是来上课的。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "我|wo3",
+                  "是|shi4",
+                  "来|lai2",
+                  "上课|shang4 ke4",
+                  "的|de5"
+                ],
+                "spoken": "nin2/hao3 ! wo3/shi4/lai2/shang4 ke4/de5 .",
+                "de": "Guten Tag! Ich bin zum Unterricht hier.",
+                "why": "Du bist im Büro der Fakultät, um nach dem Master zu fragen, nicht zum Unterricht."
+              },
+              {
+                "zh": "您好！我想问问，今天的考试几点结束？",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "我|wo3",
+                  "想|xiang3",
+                  "问问|wen4 wen5",
+                  "今天|jin1 tian1",
+                  "的|de5",
+                  "考试|kao3 shi4",
+                  "几|ji3",
+                  "点|dian3",
+                  "结束|jie2 shu4"
+                ],
+                "spoken": "nin2/hao3 ! wo2/xiang3/wen4 wen5 , jin1 tian1/de5/kao3 shi4/ji2/dian3/jie2 shu4 ?",
+                "de": "Guten Tag! Ich wollte fragen, wann die Prüfung heute endet.",
+                "why": "Es geht dir um den Master. Eine Prüfung hast du heute nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-03",
+          "who": "laoshi",
+          "zh": "第一，要有本科。你的本科是在哪儿读的？",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "要|yao4",
+            "有|you3",
+            "本科|ben3 ke1",
+            "你|ni3",
+            "的|de5",
+            "本科|ben3 ke1",
+            "是|shi4",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "读|du2",
+            "的|de5"
+          ],
+          "spoken": "di4/yi1 , yao4/you2/ben3 ke1 . ni3/de5/ben3 ke1/shi4/zai4/na3 r5/du2/de5 ?",
+          "de": "Erstens brauchst du einen Bachelor. Wo hast du deinen Bachelor gemacht?",
+          "lit": "Erstens muss man einen Bachelor haben. Wo hast du deinen Bachelor studiert?"
+        },
+        {
+          "id": "h4-cv01-04",
+          "who": "lena",
+          "zh": "在德国读的，在汉堡。",
+          "words": [
+            "在|zai4",
+            "德国|de2 guo2",
+            "读|du2",
+            "的|de5",
+            "在|zai4",
+            "汉堡|han4 bao3"
+          ],
+          "spoken": "zai4/de2 guo2/du2/de5 , zai4/han4 bao3 .",
+          "de": "In Deutschland, in Hamburg.",
+          "lit": "In Deutschland studiert, in Hamburg.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "在北京读的，读了两个星期。",
+                "words": [
+                  "在|zai4",
+                  "北京|bei3 jing1",
+                  "读|du2",
+                  "的|de5",
+                  "读|du2",
+                  "了|le5",
+                  "两|liang3",
+                  "个|ge4",
+                  "星期|xing1 qi1"
+                ],
+                "spoken": "zai4/bei3 jing1/du2/de5 , du2/le5/liang3/ge5/xing1 qi1 .",
+                "de": "In Peking, zwei Wochen lang.",
+                "why": "Deinen Bachelor hast du in Deutschland gemacht, und in zwei Wochen schafft das niemand."
+              },
+              {
+                "zh": "我还没有开始读硕士。",
+                "words": [
+                  "我|wo3",
+                  "还|hai2",
+                  "没有|mei2 you3",
+                  "开始|kai1 shi3",
+                  "读|du2",
+                  "硕士|shuo4 shi4"
+                ],
+                "spoken": "wo3/hai2/mei2 you3/kai1 shi3/du2/shuo4 shi4 .",
+                "de": "Mit dem Master habe ich noch nicht angefangen.",
+                "why": "Er fragt, wo du deinen Bachelor gemacht hast, nicht nach dem Master."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-05",
+          "who": "laoshi",
+          "zh": "好。第二，你要参加汉语水平考试，成绩要好。",
+          "words": [
+            "好|hao3",
+            "第|di4",
+            "二|er4",
+            "你|ni3",
+            "要|yao4",
+            "参加|can1 jia1",
+            "汉语|han4 yu3",
+            "水平|shui3 ping2",
+            "考试|kao3 shi4",
+            "成绩|cheng2 ji4",
+            "要|yao4",
+            "好|hao3"
+          ],
+          "spoken": "hao3 . di4/er4 , ni3/yao4/can1 jia1/han4 yu2/shui3 ping2/kao3 shi4 , cheng2 ji4/yao4/hao3 .",
+          "de": "Gut. Zweitens musst du die HSK-Prüfung machen, und zwar mit einem guten Ergebnis.",
+          "lit": "Gut. Zweitens musst du an der Chinesisch-Niveauprüfung teilnehmen, das Ergebnis muss gut sein."
+        },
+        {
+          "id": "h4-cv01-06",
+          "who": "lena",
+          "zh": "六月我就去考。我一方面在上课，另一方面每天自己学习。",
+          "words": [
+            "六|liu4",
+            "月|yue4",
+            "我|wo3",
+            "就|jiu4",
+            "去|qu4",
+            "考|kao3",
+            "我|wo3",
+            "一|yi1",
+            "方面|fang1 mian4",
+            "在|zai4",
+            "上课|shang4 ke4",
+            "另|ling4",
+            "一|yi1",
+            "方面|fang1 mian4",
+            "每|mei3",
+            "天|tian1",
+            "自己|zi4 ji3",
+            "学习|xue2 xi2"
+          ],
+          "spoken": "liu4/yue4/wo3/jiu4/qu4/kao3 . wo3/yi4/fang1 mian4/zai4/shang4 ke4 , ling4/yi4/fang1 mian4/mei3/tian1/zi4 ji3/xue2 xi2 .",
+          "de": "Im Juni mache ich die Prüfung. Einerseits habe ich Unterricht, andererseits lerne ich jeden Tag selbst.",
+          "lit": "Im Juni gehe ich die Prüfung machen. Einerseits habe ich Unterricht, andererseits lerne ich jeden Tag selbst.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我不想考，考试太多了。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "考|kao3",
+                  "考试|kao3 shi4",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5"
+                ],
+                "spoken": "wo3/bu4/xiang2/kao3 , kao3 shi4/tai4/duo1/le5 .",
+                "de": "Ich will die Prüfung nicht machen, es gibt zu viele Prüfungen.",
+                "why": "Ohne die Prüfung gibt es keinen Master, und den willst du."
+              },
+              {
+                "zh": "六月我就考完了，现在不学了。",
+                "words": [
+                  "六|liu4",
+                  "月|yue4",
+                  "我|wo3",
+                  "就|jiu4",
+                  "考|kao3",
+                  "完|wan2",
+                  "了|le5",
+                  "现在|xian4 zai4",
+                  "不|bu4",
+                  "学|xue2",
+                  "了|le5"
+                ],
+                "spoken": "liu4/yue4/wo3/jiu4/kao3/wan2/le5 , xian4 zai4/bu4/xue2/le5 .",
+                "de": "Im Juni bin ich mit der Prüfung fertig, jetzt lerne ich nicht mehr.",
+                "why": "Die Prüfung liegt noch vor dir. Gerade jetzt lernst du für sie."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-07",
+          "who": "laoshi",
+          "zh": "很好。第三，你想读什么专业？",
+          "words": [
+            "很|hen3",
+            "好|hao3",
+            "第|di4",
+            "三|san1",
+            "你|ni3",
+            "想|xiang3",
+            "读|du2",
+            "什么|shen2 me5",
+            "专业|zhuan1 ye4"
+          ],
+          "spoken": "hen2/hao3 . di4/san1 , ni2/xiang3/du2/shen2 me5/zhuan1 ye4 ?",
+          "de": "Sehr gut. Drittens: Welches Fach möchtest du studieren?"
+        },
+        {
+          "id": "h4-cv01-08",
+          "who": "lena",
+          "zh": "这个……我还在考虑。你们学院有哪些专业？",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "还|hai2",
+            "在|zai4",
+            "考虑|kao3 lv4",
+            "你们|ni3 men5",
+            "学院|xue2 yuan4",
+            "有|you3",
+            "哪些|na3 xie1",
+            "专业|zhuan1 ye4"
+          ],
+          "spoken": "zhe4 ge5/wo3/hai2/zai4/kao3 lv4 . ni3 men5/xue2 yuan4/you2/na3 xie1/zhuan1 ye4 ?",
+          "de": "Tja … das überlege ich noch. Welche Fächer gibt es an Ihrer Fakultät?",
+          "lit": "Das … ich überlege noch. Welche Fächer hat eure Fakultät?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我想读本科。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "读|du2",
+                  "本科|ben3 ke1"
+                ],
+                "spoken": "wo2/xiang3/du2/ben3 ke1 .",
+                "de": "Ich möchte einen Bachelor machen.",
+                "why": "Den Bachelor hast du schon. Du fragst nach dem Master."
+              },
+              {
+                "zh": "我的专业是汉堡。",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "专业|zhuan1 ye4",
+                  "是|shi4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "wo3/de5/zhuan1 ye4/shi4/han4 bao3 .",
+                "de": "Mein Fach ist Hamburg.",
+                "why": "Hamburg ist eine Stadt, kein Studienfach."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-09",
+          "who": "laoshi",
+          "zh": "有汉语、历史、文化……很多。",
+          "words": [
+            "有|you3",
+            "汉语|han4 yu3",
+            "历史|li4 shi3",
+            "文化|wen2 hua4",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "you3/han4 yu3 , li4 shi3 , wen2 hua4/hen3/duo1 .",
+          "de": "Chinesisch, Geschichte, Kultur … viele.",
+          "lit": "Es gibt Chinesisch, Geschichte, Kultur … sehr viele."
+        },
+        {
+          "id": "h4-cv01-10",
+          "who": "lena",
+          "zh": "都很有意思！我都想读。",
+          "words": [
+            "都|dou1",
+            "很|hen3",
+            "有意思|you3 yi4 si5",
+            "我|wo3",
+            "都|dou1",
+            "想|xiang3",
+            "读|du2"
+          ],
+          "spoken": "dou1/hen2/you3 yi4 si5 ! wo3/dou1/xiang3/du2 .",
+          "de": "Das klingt alles spannend! Ich würde am liebsten alles studieren.",
+          "lit": "Alle sind sehr interessant! Ich möchte alle studieren.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "都没有意思，我不读了。",
+                "words": [
+                  "都|dou1",
+                  "没有|mei2 you3",
+                  "意思|yi4 si5",
+                  "我|wo3",
+                  "不|bu4",
+                  "读|du2",
+                  "了|le5"
+                ],
+                "spoken": "dou1/mei2 you3/yi4 si5 , wo3/bu4/du2/le5 .",
+                "de": "Das ist alles langweilig, dann studiere ich nicht.",
+                "why": "Du bist neugierig und willst gerade einen Master machen."
+              },
+              {
+                "zh": "都很有意思！我都读完了。",
+                "words": [
+                  "都|dou1",
+                  "很|hen3",
+                  "有意思|you3 yi4 si5",
+                  "我|wo3",
+                  "都|dou1",
+                  "读|du2",
+                  "完|wan2",
+                  "了|le5"
+                ],
+                "spoken": "dou1/hen2/you3 yi4 si5 ! wo3/dou1/du2/wan2/le5 .",
+                "de": "Das ist alles spannend! Ich habe schon alles studiert.",
+                "why": "Keins dieser Fächer hast du schon studiert."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-11",
+          "who": "laoshi",
+          "zh": "你只能选一个。读一个硕士要两到三年，三个就要六到九年。",
+          "words": [
+            "你|ni3",
+            "只能|zhi3 neng2",
+            "选|xuan3",
+            "一|yi1",
+            "个|ge4",
+            "读|du2",
+            "一|yi1",
+            "个|ge4",
+            "硕士|shuo4 shi4",
+            "要|yao4",
+            "两|liang3",
+            "到|dao4",
+            "三|san1",
+            "年|nian2",
+            "三|san1",
+            "个|ge4",
+            "就|jiu4",
+            "要|yao4",
+            "六|liu4",
+            "到|dao4",
+            "九|jiu3",
+            "年|nian2"
+          ],
+          "spoken": "ni2/zhi3 neng2/xuan3/yi2/ge5 . du2/yi2/ge5/shuo4 shi4/yao4/liang3/dao4/san1/nian2 , san1/ge5/jiu4/yao4/liu4/dao4/jiu3/nian2 .",
+          "de": "Du kannst nur eins wählen. Ein Master dauert zwei bis drei Jahre, drei wären sechs bis neun Jahre.",
+          "lit": "Du kannst nur eins wählen. Einen Master zu studieren braucht zwei bis drei Jahre, drei brauchen dann sechs bis neun Jahre."
+        },
+        {
+          "id": "h4-cv01-12",
+          "who": "lena",
+          "zh": "九年？那我还是先选一个吧。",
+          "words": [
+            "九|jiu3",
+            "年|nian2",
+            "那|na4",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "先|xian1",
+            "选|xuan3",
+            "一|yi1",
+            "个|ge4",
+            "吧|ba5"
+          ],
+          "spoken": "jiu3/nian2 ? na4/wo3/hai2 shi5/xian1/xuan3/yi2/ge5/ba5 .",
+          "de": "Neun Jahre? Dann suche ich mir lieber erst mal eins aus.",
+          "lit": "Neun Jahre? Dann wähle ich doch lieber zuerst eins.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "九年？太好了，我都读！",
+                "words": [
+                  "九|jiu3",
+                  "年|nian2",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我|wo3",
+                  "都|dou1",
+                  "读|du2"
+                ],
+                "spoken": "jiu3/nian2 ? tai4/hao3/le5 , wo3/dou1/du2 !",
+                "de": "Neun Jahre? Super, dann studiere ich alles!",
+                "why": "Neun Jahre sind viel zu lang. Das willst du nicht."
+              },
+              {
+                "zh": "九年？那我不读硕士了。",
+                "words": [
+                  "九|jiu3",
+                  "年|nian2",
+                  "那|na4",
+                  "我|wo3",
+                  "不|bu4",
+                  "读|du2",
+                  "硕士|shuo4 shi4",
+                  "了|le5"
+                ],
+                "spoken": "jiu3/nian2 ? na4/wo3/bu4/du2/shuo4 shi4/le5 .",
+                "de": "Neun Jahre? Dann mache ich keinen Master.",
+                "why": "Du willst einen Master machen, nur eben nicht drei."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-13",
+          "who": "laoshi",
+          "zh": "好。那你认真考虑一下，什么时候告诉我？",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "你|ni3",
+            "认真|ren4 zhen1",
+            "考虑|kao3 lv4",
+            "一下|yi2 xia4",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "告诉|gao4 su5",
+            "我|wo3"
+          ],
+          "spoken": "hao3 . na4/ni3/ren4 zhen1/kao3 lv4/yi2 xia4 , shen2 me5/shi2 hou5/gao4 su5/wo3 ?",
+          "de": "Gut. Dann überleg es dir gründlich. Wann sagst du mir Bescheid?",
+          "lit": "Gut. Dann überleg mal ernsthaft, wann sagst du es mir?"
+        },
+        {
+          "id": "h4-cv01-14",
+          "who": "lena",
+          "zh": "我明天来告诉您。",
+          "words": [
+            "我|wo3",
+            "明天|ming2 tian1",
+            "来|lai2",
+            "告诉|gao4 su5",
+            "您|nin2"
+          ],
+          "spoken": "wo3/ming2 tian1/lai2/gao4 su5/nin2 .",
+          "de": "Ich komme morgen und sage es Ihnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我明年来告诉您。",
+                "words": [
+                  "我|wo3",
+                  "明年|ming2 nian2",
+                  "来|lai2",
+                  "告诉|gao4 su5",
+                  "您|nin2"
+                ],
+                "spoken": "wo3/ming2 nian2/lai2/gao4 su5/nin2 .",
+                "de": "Ich sage es Ihnen nächstes Jahr.",
+                "why": "Nächstes Jahr ist die Bewerbung längst vorbei. So redet nur Haoran."
+              },
+              {
+                "zh": "我昨天告诉您了。",
+                "words": [
+                  "我|wo3",
+                  "昨天|zuo2 tian1",
+                  "告诉|gao4 su5",
+                  "您|nin2",
+                  "了|le5"
+                ],
+                "spoken": "wo3/zuo2 tian1/gao4 su5/nin2/le5 .",
+                "de": "Das habe ich Ihnen gestern gesagt.",
+                "why": "Du hast dich noch gar nicht entschieden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-15",
+          "who": "laoshi",
+          "zh": "明天是星期六，我们不上班。",
+          "words": [
+            "明天|ming2 tian1",
+            "是|shi4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我们|wo3 men5",
+            "不|bu4",
+            "上班|shang4 ban1"
+          ],
+          "spoken": "ming2 tian1/shi4/xing1 qi1/liu4 , wo3 men5/bu2/shang4 ban1 .",
+          "de": "Morgen ist Samstag, da arbeiten wir nicht."
+        },
+        {
+          "id": "h4-cv01-16",
+          "who": "lena",
+          "zh": "那……我今天下午再来！",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "再|zai4",
+            "来|lai2"
+          ],
+          "spoken": "na4/wo3/jin1 tian1/xia4 wu3/zai4/lai2 !",
+          "de": "Dann … komme ich heute Nachmittag wieder!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我星期六来找您。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "来|lai2",
+                  "找|zhao3",
+                  "您|nin2"
+                ],
+                "spoken": "na4/wo3/xing1 qi1/liu4/lai2/zhao3/nin2 .",
+                "de": "Dann komme ich am Samstag zu Ihnen.",
+                "why": "Samstag ist morgen, und da arbeitet er nicht."
+              },
+              {
+                "zh": "那您明天来我家吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "来|lai2",
+                  "我|wo3",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/ming2 tian1/lai2/wo3/jia1/ba5 .",
+                "de": "Dann kommen Sie doch morgen zu mir nach Hause.",
+                "why": "Er arbeitet morgen nicht und kommt nicht zu dir. Du sollst zu ihm kommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv01-17",
+          "who": "laoshi",
+          "zh": "今天下午？你考虑得真快！",
+          "words": [
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "你|ni3",
+            "考虑|kao3 lv4",
+            "得|de5",
+            "真|zhen1",
+            "快|kuai4"
+          ],
+          "spoken": "jin1 tian1/xia4 wu3 ? ni2/kao3 lv4/de5/zhen1/kuai4 !",
+          "de": "Heute Nachmittag? Du überlegst aber schnell!",
+          "lit": "Heute Nachmittag? Du überlegst wirklich schnell!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Lena im Büro der Fakultät?",
+          "options": [
+            "Sie fragt nach einem Master.",
+            "Sie hat dort Unterricht.",
+            "Sie sucht Herrn Wang."
+          ],
+          "answer": 0,
+          "at": "h4-cv01-02"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv01-03",
+            "h4-cv01-05",
+            "h4-cv01-09",
+            "h4-cv01-15"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv01-07",
+          "gap": 8,
+          "wrong": [
+            "条件|tiao2 jian4",
+            "学费|xue2 fei4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv01-06",
+          "q": {
+            "id": "h4-cv01-q1",
+            "zh": "丽娜现在怎么学汉语？",
+            "words": [
+              "丽娜|li4 na4",
+              "现在|xian4 zai4",
+              "怎么|zen3 me5",
+              "学|xue2",
+              "汉语|han4 yu3"
+            ],
+            "spoken": "li4 na4/xian4 zai4/zen3 me5/xue2/han4 yu3 ?",
+            "de": "Wie lernt Lena jetzt Chinesisch?"
+          },
+          "options": [
+            {
+              "id": "h4-cv01-q1a",
+              "zh": "她一方面上课，另一方面每天自己学习。",
+              "words": [
+                "她|ta1",
+                "一|yi1",
+                "方面|fang1 mian4",
+                "上课|shang4 ke4",
+                "另|ling4",
+                "一|yi1",
+                "方面|fang1 mian4",
+                "每|mei3",
+                "天|tian1",
+                "自己|zi4 ji3",
+                "学习|xue2 xi2"
+              ],
+              "spoken": "ta1/yi4/fang1 mian4/shang4 ke4 , ling4/yi4/fang1 mian4/mei3/tian1/zi4 ji3/xue2 xi2 .",
+              "de": "Sie hat Unterricht und lernt außerdem jeden Tag selbst."
+            },
+            {
+              "id": "h4-cv01-q1b",
+              "zh": "她不上课，每天在家看电视。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "上课|shang4 ke4",
+                "每|mei3",
+                "天|tian1",
+                "在|zai4",
+                "家|jia1",
+                "看|kan4",
+                "电视|dian4 shi4"
+              ],
+              "spoken": "ta1/bu2/shang4 ke4 , mei3/tian1/zai4/jia1/kan4/dian4 shi4 .",
+              "de": "Sie hat keinen Unterricht und sieht jeden Tag zu Hause fern."
+            },
+            {
+              "id": "h4-cv01-q1c",
+              "zh": "她六月才开始学。",
+              "words": [
+                "她|ta1",
+                "六|liu4",
+                "月|yue4",
+                "才|cai2",
+                "开始|kai1 shi3",
+                "学|xue2"
+              ],
+              "spoken": "ta1/liu4/yue4/cai2/kai1 shi3/xue2 .",
+              "de": "Sie fängt erst im Juni an."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum soll Lena nur ein Fach wählen?",
+          "options": [
+            "Drei Master würden sechs bis neun Jahre dauern.",
+            "Die Fakultät hat nur ein Fach.",
+            "Die Studiengebühren sind zu hoch."
+          ],
+          "answer": 0,
+          "at": "h4-cv01-11"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv01-15"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv01-14",
+          "at": "h4-cv01-16",
+          "q": {
+            "id": "h4-cv01-q2",
+            "zh": "丽娜什么时候来告诉他？为什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "来|lai2",
+              "告诉|gao4 su5",
+              "他|ta1",
+              "为什么|wei4 shen2 me5"
+            ],
+            "spoken": "li4 na4/shen2 me5/shi2 hou5/lai2/gao4 su5/ta1 ? wei4 shen2 me5 ?",
+            "de": "Wann kommt Lena, um es ihm zu sagen? Warum?"
+          },
+          "options": [
+            {
+              "id": "h4-cv01-q2a",
+              "zh": "今天下午，因为明天是星期六，他不上班。",
+              "words": [
+                "今天|jin1 tian1",
+                "下午|xia4 wu3",
+                "因为|yin1 wei4",
+                "明天|ming2 tian1",
+                "是|shi4",
+                "星期|xing1 qi1",
+                "六|liu4",
+                "他|ta1",
+                "不|bu4",
+                "上班|shang4 ban1"
+              ],
+              "spoken": "jin1 tian1/xia4 wu3 , yin1 wei4/ming2 tian1/shi4/xing1 qi1/liu4 , ta1/bu2/shang4 ban1 .",
+              "de": "Heute Nachmittag, weil morgen Samstag ist und er nicht arbeitet."
+            },
+            {
+              "id": "h4-cv01-q2b",
+              "zh": "明天，因为她今天下午有课。",
+              "words": [
+                "明天|ming2 tian1",
+                "因为|yin1 wei4",
+                "她|ta1",
+                "今天|jin1 tian1",
+                "下午|xia4 wu3",
+                "有|you3",
+                "课|ke4"
+              ],
+              "spoken": "ming2 tian1 , yin1 wei4/ta1/jin1 tian1/xia4 wu2/you3/ke4 .",
+              "de": "Morgen, weil sie heute Nachmittag Unterricht hat."
+            },
+            {
+              "id": "h4-cv01-q2c",
+              "zh": "明年，因为她要考虑很久。",
+              "words": [
+                "明年|ming2 nian2",
+                "因为|yin1 wei4",
+                "她|ta1",
+                "要|yao4",
+                "考虑|kao3 lv4",
+                "很|hen3",
+                "久|jiu3"
+              ],
+              "spoken": "ming2 nian2 , yin1 wei4/ta1/yao4/kao3 lv4/hen2/jiu3 .",
+              "de": "Nächstes Jahr, weil sie lange überlegen muss."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-cv01-13",
+            "h4-cv01-14",
+            "h4-cv01-15"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "硕士|shuo4 shi4",
+            "本科|ben3 ke1",
+            "专业|zhuan1 ye4",
+            "考虑|kao3 lv4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    }
+  ]
+}

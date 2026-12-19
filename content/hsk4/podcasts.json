@@ -1,0 +1,828 @@
+{
+  "level": 4,
+  "podcasts": [
+    {
+      "id": "h4-pc01",
+      "title": "Nur ein Zeichen",
+      "scene": "Im neuen Jahr hat Haoran seine Vorsätze in ein Heft geschrieben und bringt es zum Podcast mit.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc01-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。新的一年开始了，浩然今天带来了他的新年计划。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "新|xin1",
+            "的|de5",
+            "一|yi1",
+            "年|nian2",
+            "开始|kai1 shi3",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "带|dai4",
+            "来|lai2",
+            "了|le5",
+            "他|ta1",
+            "的|de5",
+            "新年|xin1 nian2",
+            "计划|ji4 hua4"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . xin1/de5/yi4/nian2/kai1 shi3/le5 , hao4 ran2/jin1 tian1/dai4/lai2/le5/ta1/de5/xin1 nian2/ji4 hua4 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Das neue Jahr hat angefangen, und Haoran hat heute seine Pläne fürs neue Jahr mitgebracht.",
+          "lit": "Hallo alle! Ich bin Xinyi. Das neue Jahr hat begonnen, Haoran hat heute seinen Neujahrsplan mitgebracht."
+        },
+        {
+          "id": "h4-pc01-02",
+          "who": "haoran",
+          "zh": "我是浩然。我的计划都写在这个本子上了，一共有三个目标。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "的|de5",
+            "计划|ji4 hua4",
+            "都|dou1",
+            "写|xie3",
+            "在|zai4",
+            "这个|zhe4 ge5",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "了|le5",
+            "一共|yi2 gong4",
+            "有|you3",
+            "三|san1",
+            "个|ge4",
+            "目标|mu4 biao1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . wo3/de5/ji4 hua4/dou1/xie3/zai4/zhe4 ge5/ben3 zi5/shang5/le5 , yi2 gong4/you3/san1/ge5/mu4 biao1 .",
+          "de": "Ich bin Haoran. Meine Pläne stehen alle in diesem Heft, es sind drei Ziele.",
+          "lit": "Ich bin Haoran. Meine Pläne sind alle in dieses Heft geschrieben, insgesamt gibt es drei Ziele."
+        },
+        {
+          "id": "h4-pc01-03",
+          "who": "xinyi",
+          "zh": "第一个是什么？",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "di4/yi1/ge5/shi4/shen2 me5 ?",
+          "de": "Was ist das erste?"
+        },
+        {
+          "id": "h4-pc01-04",
+          "who": "haoran",
+          "zh": "第一，每天早上跑步，养成好习惯。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "跑步|pao3 bu4",
+            "养成|yang3 cheng2",
+            "好|hao3",
+            "习惯|xi2 guan4"
+          ],
+          "spoken": "di4/yi1 , mei3/tian1/zao3 shang5/pao3 bu4 , yang3 cheng2/hao3/xi2 guan4 .",
+          "de": "Erstens: jeden Morgen laufen und mir das angewöhnen.",
+          "lit": "Erstens: jeden Tag am Morgen laufen, eine gute Gewohnheit entwickeln."
+        },
+        {
+          "id": "h4-pc01-05",
+          "who": "xinyi",
+          "zh": "很好！我每天六点去跑步，你可以跟我一起跑。",
+          "words": [
+            "很|hen3",
+            "好|hao3",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "六|liu4",
+            "点|dian3",
+            "去|qu4",
+            "跑步|pao3 bu4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "跟|gen1",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "跑|pao3"
+          ],
+          "spoken": "hen2/hao3 ! wo2/mei3/tian1/liu4/dian3/qu4/pao3 bu4 , ni2/ke2 yi3/gen1/wo3/yi4 qi2/pao3 .",
+          "de": "Sehr gut! Ich laufe jeden Tag um sechs, du kannst mitkommen.",
+          "lit": "Sehr gut! Ich gehe jeden Tag um sechs laufen, du kannst mit mir zusammen laufen."
+        },
+        {
+          "id": "h4-pc01-06",
+          "who": "haoran",
+          "zh": "六点？……我们先说第二个吧。第二，少吃包子，一个星期只吃一次。",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "我们|wo3 men5",
+            "先|xian1",
+            "说|shuo1",
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "吧|ba5",
+            "第|di4",
+            "二|er4",
+            "少|shao3",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "只|zhi3",
+            "吃|chi1",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "liu4/dian3 ? wo3 men5/xian1/shuo1/di4/er4/ge5/ba5 . di4/er4 , shao3/chi1/bao1 zi5 , yi2/ge5/xing1 qi1/zhi3/chi1/yi2/ci4 .",
+          "de": "Um sechs? … Reden wir erst über das zweite. Zweitens: weniger Baozi, nur einmal die Woche.",
+          "lit": "Sechs Uhr? … Lass uns zuerst das zweite besprechen. Zweitens: weniger Baozi essen, in einer Woche nur einmal."
+        },
+        {
+          "id": "h4-pc01-07",
+          "who": "xinyi",
+          "zh": "这不是你的计划，这是我去年让你做的。",
+          "words": [
+            "这|zhe4",
+            "不|bu4",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "计划|ji4 hua4",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "去年|qu4 nian2",
+            "让|rang4",
+            "你|ni3",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "zhe4/bu2/shi4/ni3/de5/ji4 hua4 , zhe4/shi4/wo3/qu4 nian2/rang4/ni3/zuo4/de5 .",
+          "de": "Das ist nicht dein Plan. Das habe ich dir letztes Jahr verordnet.",
+          "lit": "Das ist nicht dein Plan, das ist, was ich dich letztes Jahr tun ließ."
+        },
+        {
+          "id": "h4-pc01-08",
+          "who": "haoran",
+          "zh": "对，所以今年我把它写进了计划。第三，找女朋友。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "今年|jin1 nian2",
+            "我|wo3",
+            "把|ba3",
+            "它|ta1",
+            "写|xie3",
+            "进|jin4",
+            "了|le5",
+            "计划|ji4 hua4",
+            "第|di4",
+            "三|san1",
+            "找|zhao3",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "dui4 , suo2 yi3/jin1 nian2/wo2/ba3/ta1/xie3/jin4/le5/ji4 hua4 . di4/san1 , zhao2/nv3 peng2 you5 .",
+          "de": "Genau, darum steht es dieses Jahr in meinem Plan. Drittens: eine Freundin finden.",
+          "lit": "Richtig, darum habe ich es dieses Jahr in den Plan geschrieben. Drittens: eine Freundin suchen."
+        },
+        {
+          "id": "h4-pc01-09",
+          "who": "xinyi",
+          "zh": "等一下，这个本子我见过。去年你也写了这三个目标！",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "这个|zhe4 ge5",
+            "本子|ben3 zi5",
+            "我|wo3",
+            "见|jian4",
+            "过|guo5",
+            "去年|qu4 nian2",
+            "你|ni3",
+            "也|ye3",
+            "写|xie3",
+            "了|le5",
+            "这|zhe4",
+            "三|san1",
+            "个|ge4",
+            "目标|mu4 biao1"
+          ],
+          "spoken": "deng3/yi2 xia4 , zhe4 ge5/ben3 zi5/wo3/jian4/guo5 . qu4 nian2/ni2/ye2/xie3/le5/zhe4/san1/ge5/mu4 biao1 !",
+          "de": "Moment mal, dieses Heft kenne ich. Letztes Jahr hast du dieselben drei Ziele aufgeschrieben!",
+          "lit": "Warte kurz, dieses Heft habe ich schon gesehen. Letztes Jahr hast du auch diese drei Ziele geschrieben!"
+        },
+        {
+          "id": "h4-pc01-10",
+          "who": "haoran",
+          "zh": "不一样！去年写的是“明年”，今年写的是“今年”。",
+          "words": [
+            "不|bu4",
+            "一样|yi2 yang4",
+            "去年|qu4 nian2",
+            "写|xie3",
+            "的|de5",
+            "是|shi4",
+            "明年|ming2 nian2",
+            "今年|jin1 nian2",
+            "写|xie3",
+            "的|de5",
+            "是|shi4",
+            "今年|jin1 nian2"
+          ],
+          "spoken": "bu4/yi2 yang4 ! qu4 nian2/xie3/de5/shi4/ming2 nian2 , jin1 nian2/xie3/de5/shi4/jin1 nian2 .",
+          "de": "Das ist nicht dasselbe! Letztes Jahr stand da „nächstes Jahr“, dieses Jahr steht da „dieses Jahr“.",
+          "lit": "Nicht gleich! Letztes Jahr war geschrieben „nächstes Jahr“, dieses Jahr ist geschrieben „dieses Jahr“."
+        },
+        {
+          "id": "h4-pc01-11",
+          "who": "xinyi",
+          "zh": "那你只改变了一个字。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "只|zhi3",
+            "改变|gai3 bian4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "na4/ni2/zhi2/gai3 bian4/le5/yi2/ge5/zi4 .",
+          "de": "Dann hast du nur ein Zeichen geändert."
+        },
+        {
+          "id": "h4-pc01-12",
+          "who": "haoran",
+          "zh": "一个字也很重要！“明年”的事情不用着急，“今年”的事情就得马上做。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "很|hen3",
+            "重要|zhong4 yao4",
+            "明年|ming2 nian2",
+            "的|de5",
+            "事情|shi4 qing5",
+            "不用|bu2 yong4",
+            "着急|zhao2 ji2",
+            "今年|jin1 nian2",
+            "的|de5",
+            "事情|shi4 qing5",
+            "就|jiu4",
+            "得|dei3",
+            "马上|ma3 shang4",
+            "做|zuo4"
+          ],
+          "spoken": "yi2/ge5/zi4/ye2/hen3/zhong4 yao4 ! ming2 nian2/de5/shi4 qing5/bu2 yong4/zhao2 ji2 , jin1 nian2/de5/shi4 qing5/jiu4/dei2/ma3 shang4/zuo4 .",
+          "de": "Auch ein Zeichen ist wichtig! Was „nächstes Jahr“ ist, hat keine Eile. Was „dieses Jahr“ ist, muss man sofort tun.",
+          "lit": "Ein Zeichen ist auch sehr wichtig! Bei den Dingen „nächstes Jahr“ muss man sich nicht beeilen, die Dinge „dieses Jahr“ muss man sofort tun."
+        },
+        {
+          "id": "h4-pc01-13",
+          "who": "xinyi",
+          "zh": "你妈妈知道吗？去年你跟她说，明年一定有女朋友。",
+          "words": [
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "知道|zhi1 dao4",
+            "吗|ma5",
+            "去年|qu4 nian2",
+            "你|ni3",
+            "跟|gen1",
+            "她|ta1",
+            "说|shuo1",
+            "明年|ming2 nian2",
+            "一定|yi2 ding4",
+            "有|you3",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "ni3/ma1 ma5/zhi1 dao4/ma5 ? qu4 nian2/ni3/gen1/ta1/shuo1 , ming2 nian2/yi2 ding4/you2/nv3 peng2 you5 .",
+          "de": "Weiß deine Mutter davon? Letztes Jahr hast du ihr gesagt, nächstes Jahr hast du bestimmt eine Freundin.",
+          "lit": "Weiß deine Mama das? Letztes Jahr hast du ihr gesagt, nächstes Jahr gibt es bestimmt eine Freundin."
+        },
+        {
+          "id": "h4-pc01-14",
+          "who": "haoran",
+          "zh": "她知道。新年那天她给我打电话，第一句就说：“现在是明年了。”",
+          "words": [
+            "她|ta1",
+            "知道|zhi1 dao4",
+            "新年|xin1 nian2",
+            "那|na4",
+            "天|tian1",
+            "她|ta1",
+            "给|gei3",
+            "我|wo3",
+            "打电话|da3 dian4 hua4",
+            "第|di4",
+            "一|yi1",
+            "句|ju4",
+            "就|jiu4",
+            "说|shuo1",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "明年|ming2 nian2",
+            "了|le5"
+          ],
+          "spoken": "ta1/zhi1 dao4 . xin1 nian2/na4/tian1/ta1/gei2/wo2/da3 dian4 hua4 , di4/yi1/ju4/jiu4/shuo1 : xian4 zai4/shi4/ming2 nian2/le5 .",
+          "de": "Sie weiß es. An Neujahr hat sie mich angerufen, und ihr erster Satz war: „Jetzt ist nächstes Jahr.“",
+          "lit": "Sie weiß es. Am Neujahrstag hat sie mich angerufen, und der erste Satz war: „Jetzt ist es nächstes Jahr.“"
+        },
+        {
+          "id": "h4-pc01-15",
+          "who": "xinyi",
+          "zh": "那你怎么回答的？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "回答|hui2 da2",
+            "的|de5"
+          ],
+          "spoken": "na4/ni2/zen3 me5/hui2 da2/de5 ?",
+          "de": "Und was hast du geantwortet?",
+          "lit": "Und wie hast du geantwortet?"
+        },
+        {
+          "id": "h4-pc01-16",
+          "who": "haoran",
+          "zh": "我说：“妈妈，已经写在我的计划里了。”",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "妈妈|ma1 ma5",
+            "已经|yi3 jing1",
+            "写|xie3",
+            "在|zai4",
+            "我|wo3",
+            "的|de5",
+            "计划|ji4 hua4",
+            "里|li3",
+            "了|le5"
+          ],
+          "spoken": "wo3/shuo1 : ma1 ma5 , yi3 jing1/xie3/zai4/wo3/de5/ji4 hua4/li3/le5 .",
+          "de": "Ich hab gesagt: „Mama, das steht schon in meinem Plan.“",
+          "lit": "Ich sagte: „Mama, es ist schon in meinen Plan geschrieben.“"
+        },
+        {
+          "id": "h4-pc01-17",
+          "who": "xinyi",
+          "zh": "写在本子里，女朋友也不会来。你得多出门，多认识人。",
+          "words": [
+            "写|xie3",
+            "在|zai4",
+            "本子|ben3 zi5",
+            "里|li3",
+            "女朋友|nv3 peng2 you5",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "来|lai2",
+            "你|ni3",
+            "得|de5",
+            "多|duo1",
+            "出门|chu1 men2",
+            "多|duo1",
+            "认识|ren4 shi5",
+            "人|ren2"
+          ],
+          "spoken": "xie3/zai4/ben3 zi5/li5 , nv3 peng2 you5/ye3/bu2/hui4/lai2 . ni3/de5/duo1/chu1 men2 , duo1/ren4 shi5/ren2 .",
+          "de": "Davon, dass es im Heft steht, kommt noch keine Freundin. Du musst öfter rausgehen und mehr Leute kennenlernen.",
+          "lit": "Wenn es im Heft steht, wird trotzdem keine Freundin kommen. Du musst mehr aus dem Haus gehen, mehr Leute kennenlernen."
+        },
+        {
+          "id": "h4-pc01-18",
+          "who": "haoran",
+          "zh": "我知道。所以我还有一个梦想：将来开一个包子店。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "梦想|meng4 xiang3",
+            "将来|jiang1 lai2",
+            "开|kai1",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "店|dian4"
+          ],
+          "spoken": "wo3/zhi1 dao4 . suo2 yi2/wo3/hai2/you3/yi2/ge5/meng4 xiang3 : jiang1 lai2/kai1/yi2/ge5/bao1 zi5/dian4 .",
+          "de": "Ich weiß. Darum habe ich noch einen Traum: Irgendwann mache ich einen Baozi-Laden auf.",
+          "lit": "Ich weiß. Darum habe ich noch einen Traum: in Zukunft einen Baozi-Laden eröffnen."
+        },
+        {
+          "id": "h4-pc01-19",
+          "who": "xinyi",
+          "zh": "包子店？那第二个目标怎么办？你一个星期只能吃一次包子。",
+          "words": [
+            "包子|bao1 zi5",
+            "店|dian4",
+            "那|na4",
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "目标|mu4 biao1",
+            "怎么办|zen3 me5 ban4",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "只能|zhi3 neng2",
+            "吃|chi1",
+            "一|yi1",
+            "次|ci4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "bao1 zi5/dian4 ? na4/di4/er4/ge5/mu4 biao1/zen3 me5 ban4 ? ni3/yi2/ge5/xing1 qi1/zhi3 neng2/chi1/yi2/ci4/bao1 zi5 .",
+          "de": "Einen Baozi-Laden? Und was wird aus Ziel Nummer zwei? Du darfst nur einmal die Woche Baozi essen.",
+          "lit": "Einen Baozi-Laden? Was macht man dann mit dem zweiten Ziel? Du kannst in einer Woche nur einmal Baozi essen."
+        },
+        {
+          "id": "h4-pc01-20",
+          "who": "haoran",
+          "zh": "我不吃也要开！来买包子的人很多，我就能认识很多人。",
+          "words": [
+            "我|wo3",
+            "不|bu4",
+            "吃|chi1",
+            "也|ye3",
+            "要|yao4",
+            "开|kai1",
+            "来|lai2",
+            "买|mai3",
+            "包子|bao1 zi5",
+            "的|de5",
+            "人|ren2",
+            "很|hen3",
+            "多|duo1",
+            "我|wo3",
+            "就|jiu4",
+            "能|neng2",
+            "认识|ren4 shi5",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2"
+          ],
+          "spoken": "wo3/bu4/chi1/ye3/yao4/kai1 ! lai2/mai3/bao1 zi5/de5/ren2/hen3/duo1 , wo3/jiu4/neng2/ren4 shi5/hen3/duo1/ren2 .",
+          "de": "Ich mache ihn auf, auch wenn ich keine esse! Zum Baozi-Kaufen kommen viele Leute, so lerne ich viele kennen.",
+          "lit": "Auch wenn ich nicht esse, mache ich ihn auf! Leute, die Baozi kaufen kommen, sind viele, dann kann ich viele Leute kennenlernen."
+        },
+        {
+          "id": "h4-pc01-21",
+          "who": "xinyi",
+          "zh": "你是想卖包子，还是想找女朋友？",
+          "words": [
+            "你|ni3",
+            "是|shi4",
+            "想|xiang3",
+            "卖|mai4",
+            "包子|bao1 zi5",
+            "还是|hai2 shi5",
+            "想|xiang3",
+            "找|zhao3",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "ni3/shi4/xiang3/mai4/bao1 zi5 , hai2 shi5/xiang2/zhao2/nv3 peng2 you5 ?",
+          "de": "Willst du Baozi verkaufen oder eine Freundin finden?"
+        },
+        {
+          "id": "h4-pc01-22",
+          "who": "haoran",
+          "zh": "都想。她来买包子，我就请她吃。",
+          "words": [
+            "都|dou1",
+            "想|xiang3",
+            "她|ta1",
+            "来|lai2",
+            "买|mai3",
+            "包子|bao1 zi5",
+            "我|wo3",
+            "就|jiu4",
+            "请|qing3",
+            "她|ta1",
+            "吃|chi1"
+          ],
+          "spoken": "dou1/xiang3 . ta1/lai2/mai3/bao1 zi5 , wo3/jiu4/qing3/ta1/chi1 .",
+          "de": "Beides. Wenn sie Baozi kaufen kommt, lade ich sie ein.",
+          "lit": "Beides. Wenn sie kommt, um Baozi zu kaufen, lade ich sie zum Essen ein."
+        },
+        {
+          "id": "h4-pc01-23",
+          "who": "xinyi",
+          "zh": "好吧。我看明年这个时候，你又要改变一个字了。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "看|kan4",
+            "明年|ming2 nian2",
+            "这个|zhe4 ge5",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "又|you4",
+            "要|yao4",
+            "改变|gai3 bian4",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "了|le5"
+          ],
+          "spoken": "hao3/ba5 . wo3/kan4/ming2 nian2/zhe4 ge5/shi2 hou5 , ni3/you4/yao4/gai3 bian4/yi2/ge5/zi4/le5 .",
+          "de": "Na gut. Ich wette, nächstes Jahr um diese Zeit änderst du wieder ein Zeichen.",
+          "lit": "Na gut. Ich denke, nächstes Jahr um diese Zeit wirst du wieder ein Zeichen ändern."
+        },
+        {
+          "id": "h4-pc01-24",
+          "who": "haoran",
+          "zh": "一个字，不难！好了，今天就到这儿。大家再见！",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "不|bu4",
+            "难|nan2",
+            "好|hao3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "yi2/ge5/zi4 , bu4/nan2 ! hao3/le5 , jin1 tian1/jiu4/dao4/zhe4 r5 . da4 jia1/zai4 jian4 !",
+          "de": "Ein Zeichen, das ist nicht schwer! So, das war es für heute. Tschüss zusammen!",
+          "lit": "Ein Zeichen, nicht schwer! Gut, heute bis hierher. Alle, auf Wiedersehen!"
+        },
+        {
+          "id": "h4-pc01-25",
+          "who": "xinyi",
+          "zh": "大家再见！",
+          "words": [
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "da4 jia1/zai4 jian4 !",
+          "de": "Tschüss zusammen!",
+          "lit": "Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Haoran zum Podcast mitgebracht?",
+          "options": [
+            "seine Pläne fürs neue Jahr",
+            "Baozi für Xinyi",
+            "ein Foto seiner Freundin"
+          ],
+          "answer": 0,
+          "at": "h4-pc01-02"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc01-05"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc01-04",
+            "h4-pc01-06",
+            "h4-pc01-11",
+            "h4-pc01-20"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc01-09",
+          "gap": 15,
+          "wrong": [
+            "积极|ji1 ji2",
+            "做梦|zuo4 meng4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h4-pc01-07",
+          "q": {
+            "id": "h4-pc01-q1",
+            "zh": "浩然的第二个目标是谁让他做的？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "第|di4",
+              "二|er4",
+              "个|ge4",
+              "目标|mu4 biao1",
+              "是|shi4",
+              "谁|shei2",
+              "让|rang4",
+              "他|ta1",
+              "做|zuo4",
+              "的|de5"
+            ],
+            "spoken": "hao4 ran2/de5/di4/er4/ge5/mu4 biao1/shi4/shei2/rang4/ta1/zuo4/de5 ?",
+            "de": "Wer hat Haoran das zweite Ziel aufgetragen?"
+          },
+          "options": [
+            {
+              "id": "h4-pc01-q1a",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h4-pc01-q1b",
+              "zh": "他的妈妈。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "ta1/de5/ma1 ma5 .",
+              "de": "Seine Mutter."
+            },
+            {
+              "id": "h4-pc01-q1c",
+              "zh": "他自己。",
+              "words": [
+                "他|ta1",
+                "自己|zi4 ji3"
+              ],
+              "spoken": "ta1/zi4 ji3 .",
+              "de": "Er selbst."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist an Haorans Plan anders als letztes Jahr?",
+          "options": [
+            "nur ein Zeichen",
+            "alle drei Ziele",
+            "nichts, es ist dasselbe Heft ohne Änderung"
+          ],
+          "answer": 0,
+          "at": "h4-pc01-11"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc01-13",
+          "at": "h4-pc01-16",
+          "q": {
+            "id": "h4-pc01-q2",
+            "zh": "浩然的妈妈在新年那天说了什么？浩然怎么回答？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "在|zai4",
+              "新年|xin1 nian2",
+              "那|na4",
+              "天|tian1",
+              "说|shuo1",
+              "了|le5",
+              "什么|shen2 me5",
+              "浩然|hao4 ran2",
+              "怎么|zen3 me5",
+              "回答|hui2 da2"
+            ],
+            "spoken": "hao4 ran2/de5/ma1 ma5/zai4/xin1 nian2/na4/tian1/shuo1/le5/shen2 me5 ? hao4 ran2/zen3 me5/hui2 da2 ?",
+            "de": "Was hat Haorans Mutter an Neujahr gesagt? Was hat Haoran geantwortet?"
+          },
+          "options": [
+            {
+              "id": "h4-pc01-q2a",
+              "zh": "她说现在是明年了，他说已经写在计划里了。",
+              "words": [
+                "她|ta1",
+                "说|shuo1",
+                "现在|xian4 zai4",
+                "是|shi4",
+                "明年|ming2 nian2",
+                "了|le5",
+                "他|ta1",
+                "说|shuo1",
+                "已经|yi3 jing1",
+                "写|xie3",
+                "在|zai4",
+                "计划|ji4 hua4",
+                "里|li3",
+                "了|le5"
+              ],
+              "spoken": "ta1/shuo1/xian4 zai4/shi4/ming2 nian2/le5 , ta1/shuo1/yi3 jing1/xie3/zai4/ji4 hua4/li3/le5 .",
+              "de": "Sie sagte, jetzt sei nächstes Jahr. Er sagte, es stehe schon in seinem Plan."
+            },
+            {
+              "id": "h4-pc01-q2b",
+              "zh": "她说他得少吃包子，他说他不吃了。",
+              "words": [
+                "她|ta1",
+                "说|shuo1",
+                "他|ta1",
+                "得|dei3",
+                "少|shao3",
+                "吃|chi1",
+                "包子|bao1 zi5",
+                "他|ta1",
+                "说|shuo1",
+                "他|ta1",
+                "不|bu4",
+                "吃|chi1",
+                "了|le5"
+              ],
+              "spoken": "ta1/shuo1/ta1/dei2/shao3/chi1/bao1 zi5 , ta1/shuo1/ta1/bu4/chi1/le5 .",
+              "de": "Sie sagte, er solle weniger Baozi essen. Er sagte, er esse keine mehr."
+            },
+            {
+              "id": "h4-pc01-q2c",
+              "zh": "她说新年快乐，他说他有女朋友了。",
+              "words": [
+                "她|ta1",
+                "说|shuo1",
+                "新年|xin1 nian2",
+                "快乐|kuai4 le4",
+                "他|ta1",
+                "说|shuo1",
+                "他|ta1",
+                "有|you3",
+                "女朋友|nv3 peng2 you5",
+                "了|le5"
+              ],
+              "spoken": "ta1/shuo1/xin1 nian2/kuai4 le4 , ta1/shuo1/ta1/you2/nv3 peng2 you5/le5 .",
+              "de": "Sie sagte frohes neues Jahr. Er sagte, er habe eine Freundin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum will Haoran einen Baozi-Laden aufmachen?",
+          "options": [
+            "Dort lernt er viele Leute kennen.",
+            "Er will jeden Tag Baozi essen.",
+            "Xinyi hat es ihm geraten."
+          ],
+          "answer": 0,
+          "at": "h4-pc01-20"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc01-18",
+            "h4-pc01-19",
+            "h4-pc01-20"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "计划|ji4 hua4",
+            "目标|mu4 biao1",
+            "梦想|meng4 xiang3",
+            "改变|gai3 bian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    }
+  ]
+}

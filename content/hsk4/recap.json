@@ -1,0 +1,34 @@
+{
+  "level": 4,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-19"
+  },
+  "units": [
+    {
+      "unit": "h4-u01",
+      "hanzi": "梦",
+      "pinyin": "meng4",
+      "meaning": "Traum",
+      "from": "梦|meng4",
+      "can": [
+        {
+          "text": "sagen, wofür jemand gelobt oder kritisiert wird",
+          "sentence": "h4-l01-s22"
+        },
+        {
+          "text": "Vorsätze nennen und sagen, was du trotzdem tust",
+          "sentence": "h4-l02-s22"
+        },
+        {
+          "text": "zwei Seiten einer Sache abwägen",
+          "sentence": "h4-l03-s23"
+        },
+        {
+          "text": "sagen, was sonst passiert",
+          "sentence": "h4-l04-s23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2592 @@
+{
+  "level": 4,
+  "sentences": [
+    {
+      "id": "h4-l01-s01",
+      "zh": "期末考试终于结束了。",
+      "words": [
+        "期末|qi1 mo4",
+        "考试|kao3 shi4",
+        "终于|zhong1 yu2",
+        "结束|jie2 shu4",
+        "了|le5"
+      ],
+      "spoken": "qi1 mo4/kao3 shi4/zhong1 yu2/jie2 shu4/le5 .",
+      "de": "Die Prüfungen am Semesterende sind endlich vorbei.",
+      "lit": "Die Semesterendprüfung ist endlich zu Ende."
+    },
+    {
+      "id": "h4-l01-s02",
+      "zh": "期中考试我考得不太好。",
+      "words": [
+        "期中|qi1 zhong1",
+        "考试|kao3 shi4",
+        "我|wo3",
+        "考|kao3",
+        "得|de5",
+        "不|bu4",
+        "太|tai4",
+        "好|hao3"
+      ],
+      "spoken": "qi1 zhong1/kao3 shi4/wo2/kao3/de5/bu2/tai4/hao3 .",
+      "de": "Die Zwischenprüfung ist bei mir nicht so gut gelaufen.",
+      "lit": "Die Zwischenprüfung habe ich nicht sehr gut abgelegt."
+    },
+    {
+      "id": "h4-l01-s03",
+      "zh": "这个学期的课程很有意思。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "的|de5",
+        "课程|ke4 cheng2",
+        "很|hen3",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "zhe4/ge5/xue2 qi1/de5/ke4 cheng2/hen2/you3 yi4 si5 .",
+      "de": "Die Kurse in diesem Semester waren sehr interessant."
+    },
+    {
+      "id": "h4-l01-s04",
+      "zh": "课堂上，老师让我们多说汉语。",
+      "words": [
+        "课堂|ke4 tang2",
+        "上|shang4",
+        "老师|lao3 shi1",
+        "让|rang4",
+        "我们|wo3 men5",
+        "多|duo1",
+        "说|shuo1",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "ke4 tang2/shang5 , lao3 shi1/rang4/wo3 men5/duo1/shuo1/han4 yu3 .",
+      "de": "Im Unterricht lässt uns der Lehrer viel Chinesisch sprechen."
+    },
+    {
+      "id": "h4-l01-s05",
+      "zh": "你的期末考试怎么样？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "期末|qi1 mo4",
+        "考试|kao3 shi4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/de5/qi1 mo4/kao3 shi4/zen3 me5 yang4 ?",
+      "de": "Wie war deine Prüfung am Semesterende?"
+    },
+    {
+      "id": "h4-l01-s06",
+      "zh": "下个学期的课程你选好了吗？",
+      "words": [
+        "下|xia4",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "的|de5",
+        "课程|ke4 cheng2",
+        "你|ni3",
+        "选|xuan3",
+        "好|hao3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "xia4/ge5/xue2 qi1/de5/ke4 cheng2/ni2/xuan2/hao3/le5/ma5 ?",
+      "de": "Hast du deine Kurse fürs nächste Semester schon gewählt?"
+    },
+    {
+      "id": "h4-l01-s07",
+      "zh": "课堂上不能玩手机。",
+      "words": [
+        "课堂|ke4 tang2",
+        "上|shang4",
+        "不|bu4",
+        "能|neng2",
+        "玩|wan2",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "ke4 tang2/shang5/bu4/neng2/wan2/shou3 ji1 .",
+      "de": "Im Unterricht darf man nicht am Handy spielen."
+    },
+    {
+      "id": "h4-l01-s08",
+      "zh": "王老师很严格，每天都让我们写汉字。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "很|hen3",
+        "严格|yan2 ge2",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "让|rang4",
+        "我们|wo3 men5",
+        "写|xie3",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "wang2/lao3 shi1/hen3/yan2 ge2 , mei3/tian1/dou1/rang4/wo3 men5/xie3/han4 zi4 .",
+      "de": "Herr Wang ist sehr streng, er lässt uns jeden Tag Zeichen schreiben."
+    },
+    {
+      "id": "h4-l01-s09",
+      "zh": "他每节课都点名。",
+      "words": [
+        "他|ta1",
+        "每|mei3",
+        "节|jie2",
+        "课|ke4",
+        "都|dou1",
+        "点名|dian3 ming2"
+      ],
+      "spoken": "ta1/mei3/jie2/ke4/dou1/dian3 ming2 .",
+      "de": "Er ruft in jeder Stunde die Namen auf.",
+      "lit": "Er prüft in jeder Unterrichtsstunde die Anwesenheit."
+    },
+    {
+      "id": "h4-l01-s10",
+      "zh": "欣怡的功课一直很好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "功课|gong1 ke4",
+        "一直|yi4 zhi2",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/de5/gong1 ke4/yi4 zhi2/hen2/hao3 .",
+      "de": "Xinyi war im Studium immer gut.",
+      "lit": "Xinyis Schularbeiten waren immer sehr gut."
+    },
+    {
+      "id": "h4-l01-s11",
+      "zh": "丽娜这个学期表现得很好。",
+      "words": [
+        "丽娜|li4 na4",
+        "这|zhe4",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "表现|biao3 xian4",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/zhe4/ge5/xue2 qi1/biao3 xian4/de5/hen2/hao3 .",
+      "de": "Lena hat sich in diesem Semester sehr gut geschlagen.",
+      "lit": "Lena hat in diesem Semester eine sehr gute Leistung gezeigt.",
+      "alt": [
+        "这个学期丽娜表现得很好。"
+      ]
+    },
+    {
+      "id": "h4-l01-s12",
+      "zh": "点名的时候，丽娜还没到。",
+      "words": [
+        "点名|dian3 ming2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "丽娜|li4 na4",
+        "还|hai2",
+        "没|mei2",
+        "到|dao4"
+      ],
+      "spoken": "dian3 ming2/de5/shi2 hou5 , li4 na4/hai2/mei2/dao4 .",
+      "de": "Als die Namen aufgerufen wurden, war Lena noch nicht da."
+    },
+    {
+      "id": "h4-l01-s13",
+      "zh": "你的功课做完了吗？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "功课|gong1 ke4",
+        "做|zuo4",
+        "完|wan2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/de5/gong1 ke4/zuo4/wan2/le5/ma5 ?",
+      "de": "Bist du mit deinen Hausaufgaben fertig?"
+    },
+    {
+      "id": "h4-l01-s14",
+      "zh": "他在课堂上的表现很好。",
+      "words": [
+        "他|ta1",
+        "在|zai4",
+        "课堂|ke4 tang2",
+        "上|shang4",
+        "的|de5",
+        "表现|biao3 xian4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "ta1/zai4/ke4 tang2/shang5/de5/biao3 xian4/hen2/hao3 .",
+      "de": "Im Unterricht macht er gut mit.",
+      "lit": "Sein Verhalten im Unterricht ist sehr gut."
+    },
+    {
+      "id": "h4-l01-v01",
+      "zh": "这个学期的课程很难。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "的|de5",
+        "课程|ke4 cheng2",
+        "很|hen3",
+        "难|nan2"
+      ],
+      "spoken": "zhe4/ge5/xue2 qi1/de5/ke4 cheng2/hen3/nan2 .",
+      "de": "Die Kurse in diesem Semester waren sehr schwer.",
+      "of": "h4-l01-s03"
+    },
+    {
+      "id": "h4-l01-v02",
+      "zh": "我们的老师很严格，每天都让我们读课文。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "老师|lao3 shi1",
+        "很|hen3",
+        "严格|yan2 ge2",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "让|rang4",
+        "我们|wo3 men5",
+        "读|du2",
+        "课文|ke4 wen2"
+      ],
+      "spoken": "wo3 men5/de5/lao3 shi1/hen3/yan2 ge2 , mei3/tian1/dou1/rang4/wo3 men5/du2/ke4 wen2 .",
+      "de": "Unser Lehrer ist sehr streng, er lässt uns jeden Tag den Lektionstext lesen.",
+      "of": "h4-l01-s08"
+    },
+    {
+      "id": "h4-l01-s15",
+      "zh": "欣怡的成绩非常优秀。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "非常|fei1 chang2",
+        "优秀|you1 xiu4"
+      ],
+      "spoken": "xin1 yi2/de5/cheng2 ji4/fei1 chang2/you1 xiu4 .",
+      "de": "Xinyis Noten sind hervorragend."
+    },
+    {
+      "id": "h4-l01-s16",
+      "zh": "老师常常表扬她。",
+      "words": [
+        "老师|lao3 shi1",
+        "常常|chang2 chang2",
+        "表扬|biao3 yang2",
+        "她|ta1"
+      ],
+      "spoken": "lao3 shi1/chang2 chang2/biao3 yang2/ta1 .",
+      "de": "Der Lehrer lobt sie oft."
+    },
+    {
+      "id": "h4-l01-s17",
+      "zh": "王老师很少批评学生。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "很|hen3",
+        "少|shao3",
+        "批评|pi1 ping2",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "wang2/lao3 shi1/hen2/shao3/pi1 ping2/xue2 sheng1 .",
+      "de": "Herr Wang kritisiert die Studenten selten.",
+      "lit": "Herr Wang kritisiert die Studenten sehr wenig."
+    },
+    {
+      "id": "h4-l01-s18",
+      "zh": "期末的时候，我们要写一个学期总结。",
+      "words": [
+        "期末|qi1 mo4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "我们|wo3 men5",
+        "要|yao4",
+        "写|xie3",
+        "一|yi1",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "总结|zong3 jie2"
+      ],
+      "spoken": "qi1 mo4/de5/shi2 hou5 , wo3 men5/yao4/xie3/yi2/ge5/xue2 qi1/zong3 jie2 .",
+      "de": "Am Semesterende müssen wir einen Rückblick auf das Semester schreiben.",
+      "lit": "Am Semesterende müssen wir eine Semesterzusammenfassung schreiben."
+    },
+    {
+      "id": "h4-l01-s19",
+      "zh": "我把这个学期学的东西总结了一下。",
+      "words": [
+        "我|wo3",
+        "把|ba3",
+        "这|zhe4",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "学|xue2",
+        "的|de5",
+        "东西|dong1 xi5",
+        "总结|zong3 jie2",
+        "了|le5",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "wo2/ba3/zhe4/ge5/xue2 qi1/xue2/de5/dong1 xi5/zong3 jie2/le5/yi2 xia4 .",
+      "de": "Ich habe kurz zusammengefasst, was ich in diesem Semester gelernt habe."
+    },
+    {
+      "id": "h4-l01-s20",
+      "zh": "他被老师批评了，很不高兴。",
+      "words": [
+        "他|ta1",
+        "被|bei4",
+        "老师|lao3 shi1",
+        "批评|pi1 ping2",
+        "了|le5",
+        "很|hen3",
+        "不|bu4",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ta1/bei4/lao3 shi1/pi1 ping2/le5 , hen3/bu4/gao1 xing4 .",
+      "de": "Er ist vom Lehrer kritisiert worden und ganz schlecht gelaunt."
+    },
+    {
+      "id": "h4-l01-s21",
+      "zh": "这是一个很优秀的学生。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "优秀|you1 xiu4",
+        "的|de5",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "zhe4/shi4/yi2/ge5/hen3/you1 xiu4/de5/xue2 sheng1 .",
+      "de": "Das ist ein hervorragender Student.",
+      "lit": "Das ist ein sehr hervorragender Student."
+    },
+    {
+      "id": "h4-l01-v03",
+      "zh": "老师常常表扬丽娜。",
+      "words": [
+        "老师|lao3 shi1",
+        "常常|chang2 chang2",
+        "表扬|biao3 yang2",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "lao3 shi1/chang2 chang2/biao3 yang2/li4 na4 .",
+      "de": "Der Lehrer lobt Lena oft.",
+      "of": "h4-l01-s16"
+    },
+    {
+      "id": "h4-l01-s22",
+      "zh": "王老师表扬丽娜考得很好。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "表扬|biao3 yang2",
+        "丽娜|li4 na4",
+        "考|kao3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "wang2/lao3 shi1/biao3 yang2/li4 na4/kao3/de5/hen2/hao3 .",
+      "de": "Herr Wang lobt Lena dafür, dass sie die Prüfung sehr gut gemacht hat.",
+      "lit": "Herr Wang lobt Lena, (sie) hat sehr gut geprüft."
+    },
+    {
+      "id": "h4-l01-s23",
+      "zh": "老师批评他上课玩手机。",
+      "words": [
+        "老师|lao3 shi1",
+        "批评|pi1 ping2",
+        "他|ta1",
+        "上课|shang4 ke4",
+        "玩|wan2",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "lao3 shi1/pi1 ping2/ta1/shang4 ke4/wan2/shou3 ji1 .",
+      "de": "Der Lehrer kritisiert ihn, weil er im Unterricht am Handy spielt."
+    },
+    {
+      "id": "h4-l01-s24",
+      "zh": "欣怡的妈妈总是批评弟弟不写作业。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "总是|zong3 shi4",
+        "批评|pi1 ping2",
+        "弟弟|di4 di5",
+        "不|bu4",
+        "写|xie3",
+        "作业|zuo4 ye4"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/zong3 shi4/pi1 ping2/di4 di5/bu4/xie3/zuo4 ye4 .",
+      "de": "Xinyis Mutter schimpft immer mit dem kleinen Bruder, weil er seine Hausaufgaben nicht macht.",
+      "lit": "Xinyis Mutter kritisiert immer den kleinen Bruder, (er) schreibt die Hausaufgaben nicht."
+    },
+    {
+      "id": "h4-l01-s25",
+      "zh": "老师表扬欣怡帮助了别的同学。",
+      "words": [
+        "老师|lao3 shi1",
+        "表扬|biao3 yang2",
+        "欣怡|xin1 yi2",
+        "帮助|bang1 zhu4",
+        "了|le5",
+        "别的|bie2 de5",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "lao3 shi1/biao3 yang2/xin1 yi2/bang1 zhu4/le5/bie2 de5/tong2 xue2 .",
+      "de": "Der Lehrer lobt Xinyi dafür, dass sie anderen Kommilitonen geholfen hat."
+    },
+    {
+      "id": "h4-l01-s26",
+      "zh": "王老师批评我总是迟到。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "批评|pi1 ping2",
+        "我|wo3",
+        "总是|zong3 shi4",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "wang2/lao3 shi1/pi1 ping2/wo2/zong3 shi4/chi2 dao4 .",
+      "de": "Herr Wang kritisiert mich, weil ich immer zu spät komme."
+    },
+    {
+      "id": "h4-l01-s27",
+      "zh": "老师表扬我们在课堂上很认真。",
+      "words": [
+        "老师|lao3 shi1",
+        "表扬|biao3 yang2",
+        "我们|wo3 men5",
+        "在|zai4",
+        "课堂|ke4 tang2",
+        "上|shang4",
+        "很|hen3",
+        "认真|ren4 zhen1"
+      ],
+      "spoken": "lao3 shi1/biao3 yang2/wo3 men5/zai4/ke4 tang2/shang5/hen3/ren4 zhen1 .",
+      "de": "Der Lehrer lobt uns dafür, dass wir im Unterricht so gewissenhaft sind."
+    },
+    {
+      "id": "h4-l01-s28",
+      "zh": "这个学期，丽娜和欣怡都表现得很优秀。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "表现|biao3 xian4",
+        "得|de5",
+        "很|hen3",
+        "优秀|you1 xiu4"
+      ],
+      "spoken": "zhe4/ge5/xue2 qi1 , li4 na4/he2/xin1 yi2/dou1/biao3 xian4/de5/hen3/you1 xiu4 .",
+      "de": "In diesem Semester haben Lena und Xinyi beide hervorragende Leistungen gezeigt."
+    },
+    {
+      "id": "h4-l01-s29",
+      "zh": "虽然王老师很严格，可是大家都喜欢他的课。",
+      "words": [
+        "虽然|sui1 ran2",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "很|hen3",
+        "严格|yan2 ge2",
+        "可是|ke3 shi4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "喜欢|xi3 huan5",
+        "他|ta1",
+        "的|de5",
+        "课|ke4"
+      ],
+      "spoken": "sui1 ran2/wang2/lao3 shi1/hen3/yan2 ge2 , ke3 shi4/da4 jia1/dou1/xi3 huan5/ta1/de5/ke4 .",
+      "de": "Herr Wang ist zwar streng, aber alle mögen seinen Unterricht.",
+      "lit": "Obwohl Herr Wang sehr streng ist, mögen alle seinen Unterricht."
+    },
+    {
+      "id": "h4-l01-s30",
+      "zh": "期末总结的时候，王老师表扬了大家。",
+      "words": [
+        "期末|qi1 mo4",
+        "总结|zong3 jie2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "表扬|biao3 yang2",
+        "了|le5",
+        "大家|da4 jia1"
+      ],
+      "spoken": "qi1 mo4/zong3 jie2/de5/shi2 hou5 , wang2/lao3 shi1/biao3 yang2/le5/da4 jia1 .",
+      "de": "Beim Rückblick am Semesterende hat Herr Wang alle gelobt."
+    },
+    {
+      "id": "h4-l01-s31",
+      "zh": "下个学期我想多选几门课程。",
+      "words": [
+        "下|xia4",
+        "个|ge4",
+        "学期|xue2 qi1",
+        "我|wo3",
+        "想|xiang3",
+        "多|duo1",
+        "选|xuan3",
+        "几|ji3",
+        "门|men2",
+        "课程|ke4 cheng2"
+      ],
+      "spoken": "xia4/ge5/xue2 qi1/wo2/xiang3/duo1/xuan2/ji3/men2/ke4 cheng2 .",
+      "de": "Nächstes Semester will ich ein paar Kurse mehr belegen.",
+      "lit": "Nächstes Semester will ich mehr einige Kurse wählen."
+    },
+    {
+      "id": "h4-l01-s32",
+      "zh": "期中考试以后，她的成绩越来越好。",
+      "words": [
+        "期中|qi1 zhong1",
+        "考试|kao3 shi4",
+        "以后|yi3 hou4",
+        "她|ta1",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "qi1 zhong1/kao3 shi4/yi3 hou4 , ta1/de5/cheng2 ji4/yue4/lai2/yue4/hao3 .",
+      "de": "Seit der Zwischenprüfung werden ihre Noten immer besser.",
+      "lit": "Nach der Zwischenprüfung werden ihre Noten immer besser."
+    },
+    {
+      "id": "h4-l01-v04",
+      "zh": "虽然考试很难，可是大家都考得很好。",
+      "words": [
+        "虽然|sui1 ran2",
+        "考试|kao3 shi4",
+        "很|hen3",
+        "难|nan2",
+        "可是|ke3 shi4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "考|kao3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "sui1 ran2/kao3 shi4/hen3/nan2 , ke3 shi4/da4 jia1/dou1/kao3/de5/hen2/hao3 .",
+      "de": "Die Prüfung war zwar schwer, aber alle haben gut abgeschnitten.",
+      "lit": "Obwohl die Prüfung sehr schwer war, haben alle sehr gut geprüft.",
+      "of": "h4-l01-s29"
+    },
+    {
+      "id": "h4-l02-s01",
+      "zh": "新的一年，你有什么计划？",
+      "words": [
+        "新|xin1",
+        "的|de5",
+        "一|yi1",
+        "年|nian2",
+        "你|ni3",
+        "有|you3",
+        "什么|shen2 me5",
+        "计划|ji4 hua4"
+      ],
+      "spoken": "xin1/de5/yi4/nian2 , ni2/you3/shen2 me5/ji4 hua4 ?",
+      "de": "Was hast du dir fürs neue Jahr vorgenommen?",
+      "lit": "Im neuen Jahr, was für Pläne hast du?"
+    },
+    {
+      "id": "h4-l02-s02",
+      "zh": "我今年的目标是学好汉语。",
+      "words": [
+        "我|wo3",
+        "今年|jin1 nian2",
+        "的|de5",
+        "目标|mu4 biao1",
+        "是|shi4",
+        "学|xue2",
+        "好|hao3",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "wo3/jin1 nian2/de5/mu4 biao1/shi4/xue2/hao3/han4 yu3 .",
+      "de": "Mein Ziel für dieses Jahr ist, richtig gut Chinesisch zu lernen.",
+      "lit": "Mein diesjähriges Ziel ist, Chinesisch gut zu lernen."
+    },
+    {
+      "id": "h4-l02-s03",
+      "zh": "欣怡每天晚上都写日记。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "都|dou1",
+        "写|xie3",
+        "日记|ri4 ji4"
+      ],
+      "spoken": "xin1 yi2/mei3/tian1/wan3 shang5/dou1/xie3/ri4 ji4 .",
+      "de": "Xinyi schreibt jeden Abend Tagebuch.",
+      "alt": [
+        "每天欣怡晚上都写日记。",
+        "每天晚上欣怡都写日记。"
+      ]
+    },
+    {
+      "id": "h4-l02-s04",
+      "zh": "丽娜学习很积极。",
+      "words": [
+        "丽娜|li4 na4",
+        "学习|xue2 xi2",
+        "很|hen3",
+        "积极|ji1 ji2"
+      ],
+      "spoken": "li4 na4/xue2 xi2/hen3/ji1 ji2 .",
+      "de": "Lena lernt mit viel Eifer.",
+      "lit": "Lena ist beim Lernen sehr aktiv."
+    },
+    {
+      "id": "h4-l02-s05",
+      "zh": "我们一起做个计划吧。",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "做|zuo4",
+        "个|ge4",
+        "计划|ji4 hua4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/zuo4/ge4/ji4 hua4/ba5 .",
+      "de": "Lass uns zusammen einen Plan machen."
+    },
+    {
+      "id": "h4-l02-s06",
+      "zh": "你的目标是什么？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "目标|mu4 biao1",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/de5/mu4 biao1/shi4/shen2 me5 ?",
+      "de": "Was ist dein Ziel?"
+    },
+    {
+      "id": "h4-l02-s07",
+      "zh": "我想用汉语写日记。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "用|yong4",
+        "汉语|han4 yu3",
+        "写|xie3",
+        "日记|ri4 ji4"
+      ],
+      "spoken": "wo2/xiang3/yong4/han4 yu2/xie3/ri4 ji4 .",
+      "de": "Ich möchte auf Chinesisch Tagebuch schreiben."
+    },
+    {
+      "id": "h4-l02-v01",
+      "zh": "我每天晚上都写日记。",
+      "words": [
+        "我|wo3",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "都|dou1",
+        "写|xie3",
+        "日记|ri4 ji4"
+      ],
+      "spoken": "wo2/mei3/tian1/wan3 shang5/dou1/xie3/ri4 ji4 .",
+      "de": "Ich schreibe jeden Abend Tagebuch.",
+      "alt": [
+        "每天我晚上都写日记。",
+        "每天晚上我都写日记。"
+      ],
+      "of": "h4-l02-s03"
+    },
+    {
+      "id": "h4-l02-s08",
+      "zh": "我的理想是做一个好老师。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "理想|li3 xiang3",
+        "是|shi4",
+        "做|zuo4",
+        "一|yi1",
+        "个|ge4",
+        "好|hao3",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "wo3/de5/li2 xiang3/shi4/zuo4/yi2/ge5/hao2/lao3 shi1 .",
+      "de": "Mein Lebensziel ist es, eine gute Lehrerin zu werden.",
+      "lit": "Mein Ideal ist, eine gute Lehrerin zu sein."
+    },
+    {
+      "id": "h4-l02-s09",
+      "zh": "浩然的梦想是开一个包子店。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "梦想|meng4 xiang3",
+        "是|shi4",
+        "开|kai1",
+        "一|yi1",
+        "个|ge4",
+        "包子|bao1 zi5",
+        "店|dian4"
+      ],
+      "spoken": "hao4 ran2/de5/meng4 xiang3/shi4/kai1/yi2/ge5/bao1 zi5/dian4 .",
+      "de": "Haorans Traum ist ein eigener Baozi-Laden.",
+      "lit": "Haorans Traum ist, einen Baozi-Laden aufzumachen."
+    },
+    {
+      "id": "h4-l02-s10",
+      "zh": "昨天晚上我做了一个梦。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "晚上|wan3 shang5",
+        "我|wo3",
+        "做|zuo4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "梦|meng4"
+      ],
+      "spoken": "zuo2 tian1/wan3 shang5/wo3/zuo4/le5/yi2/ge5/meng4 .",
+      "de": "Letzte Nacht hatte ich einen Traum.",
+      "lit": "Gestern Abend habe ich einen Traum gemacht.",
+      "alt": [
+        "我昨天晚上做了一个梦。",
+        "昨天我晚上做了一个梦。"
+      ]
+    },
+    {
+      "id": "h4-l02-s11",
+      "zh": "你别做梦了，快起床！",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "做梦|zuo4 meng4",
+        "了|le5",
+        "快|kuai4",
+        "起床|qi3 chuang2"
+      ],
+      "spoken": "ni3/bie2/zuo4 meng4/le5 , kuai4/qi3 chuang2 !",
+      "de": "Hör auf zu träumen und steh endlich auf!",
+      "lit": "Träum nicht mehr, steh schnell auf!"
+    },
+    {
+      "id": "h4-l02-s12",
+      "zh": "你小时候的理想是什么？",
+      "words": [
+        "你|ni3",
+        "小时候|xiao3 shi2 hou5",
+        "的|de5",
+        "理想|li3 xiang3",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni2/xiao3 shi2 hou5/de5/li2 xiang3/shi4/shen2 me5 ?",
+      "de": "Was wolltest du als Kind werden?",
+      "lit": "Was war dein Ideal als Kind?"
+    },
+    {
+      "id": "h4-l02-s13",
+      "zh": "每个人都有自己的梦想。",
+      "words": [
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "有|you3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "梦想|meng4 xiang3"
+      ],
+      "spoken": "mei3/ge5/ren2/dou1/you3/zi4 ji3/de5/meng4 xiang3 .",
+      "de": "Jeder hat seinen eigenen Traum.",
+      "lit": "Jeder Mensch hat seinen eigenen Traum."
+    },
+    {
+      "id": "h4-l02-s14",
+      "zh": "我梦见自己在汉堡。",
+      "words": [
+        "我|wo3",
+        "梦|meng4",
+        "见|jian4",
+        "自己|zi4 ji3",
+        "在|zai4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "wo3/meng4/jian4/zi4 ji3/zai4/han4 bao3 .",
+      "de": "Ich habe geträumt, ich wäre in Hamburg.",
+      "lit": "Ich habe mich im Traum in Hamburg gesehen."
+    },
+    {
+      "id": "h4-l02-v02",
+      "zh": "欣怡的梦想是去德国留学。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "梦想|meng4 xiang3",
+        "是|shi4",
+        "去|qu4",
+        "德国|de2 guo2",
+        "留学|liu2 xue2"
+      ],
+      "spoken": "xin1 yi2/de5/meng4 xiang3/shi4/qu4/de2 guo2/liu2 xue2 .",
+      "de": "Xinyis Traum ist ein Studium in Deutschland.",
+      "lit": "Xinyis Traum ist, in Deutschland zu studieren.",
+      "of": "h4-l02-s09"
+    },
+    {
+      "id": "h4-l02-s15",
+      "zh": "将来我想在中国工作。",
+      "words": [
+        "将来|jiang1 lai2",
+        "我|wo3",
+        "想|xiang3",
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "jiang1 lai2/wo2/xiang3/zai4/zhong1 guo2/gong1 zuo4 .",
+      "de": "Später möchte ich in China arbeiten.",
+      "lit": "In Zukunft möchte ich in China arbeiten.",
+      "alt": [
+        "我将来想在中国工作。"
+      ]
+    },
+    {
+      "id": "h4-l02-s16",
+      "zh": "今后我要早睡早起。",
+      "words": [
+        "今后|jin1 hou4",
+        "我|wo3",
+        "要|yao4",
+        "早|zao3",
+        "睡|shui4",
+        "早|zao3",
+        "起|qi3"
+      ],
+      "spoken": "jin1 hou4/wo3/yao4/zao3/shui4/zao2/qi3 .",
+      "de": "Von jetzt an will ich früh schlafen gehen und früh aufstehen.",
+      "alt": [
+        "我今后要早睡早起。"
+      ]
+    },
+    {
+      "id": "h4-l02-s17",
+      "zh": "我想养成每天看书的习惯。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "养成|yang3 cheng2",
+        "每|mei3",
+        "天|tian1",
+        "看|kan4",
+        "书|shu1",
+        "的|de5",
+        "习惯|xi2 guan4"
+      ],
+      "spoken": "wo2/xiang2/yang3 cheng2/mei3/tian1/kan4/shu1/de5/xi2 guan4 .",
+      "de": "Ich möchte mir angewöhnen, jeden Tag zu lesen.",
+      "lit": "Ich möchte die Gewohnheit entwickeln, jeden Tag Bücher zu lesen."
+    },
+    {
+      "id": "h4-l02-s18",
+      "zh": "新的一年，我要改变自己。",
+      "words": [
+        "新|xin1",
+        "的|de5",
+        "一|yi1",
+        "年|nian2",
+        "我|wo3",
+        "要|yao4",
+        "改变|gai3 bian4",
+        "自己|zi4 ji3"
+      ],
+      "spoken": "xin1/de5/yi4/nian2 , wo3/yao4/gai3 bian4/zi4 ji3 .",
+      "de": "Im neuen Jahr will ich mich ändern.",
+      "lit": "Im neuen Jahr will ich mich selbst ändern."
+    },
+    {
+      "id": "h4-l02-s19",
+      "zh": "这个习惯很难改变。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "习惯|xi2 guan4",
+        "很|hen3",
+        "难|nan2",
+        "改变|gai3 bian4"
+      ],
+      "spoken": "zhe4/ge5/xi2 guan4/hen3/nan2/gai3 bian4 .",
+      "de": "Diese Gewohnheit lässt sich schwer ändern.",
+      "lit": "Diese Gewohnheit ist sehr schwer zu ändern."
+    },
+    {
+      "id": "h4-l02-s20",
+      "zh": "将来的事情，谁也不知道。",
+      "words": [
+        "将来|jiang1 lai2",
+        "的|de5",
+        "事情|shi4 qing5",
+        "谁|shei2",
+        "也|ye3",
+        "不|bu4",
+        "知道|zhi1 dao4"
+      ],
+      "spoken": "jiang1 lai2/de5/shi4 qing5 , shei2/ye3/bu4/zhi1 dao4 .",
+      "de": "Was die Zukunft bringt, weiß keiner.",
+      "lit": "Die Dinge der Zukunft weiß niemand."
+    },
+    {
+      "id": "h4-l02-s21",
+      "zh": "今后我们要多说汉语。",
+      "words": [
+        "今后|jin1 hou4",
+        "我们|wo3 men5",
+        "要|yao4",
+        "多|duo1",
+        "说|shuo1",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "jin1 hou4/wo3 men5/yao4/duo1/shuo1/han4 yu3 .",
+      "de": "Von nun an wollen wir mehr Chinesisch sprechen.",
+      "alt": [
+        "我们今后要多说汉语。"
+      ]
+    },
+    {
+      "id": "h4-l02-v03",
+      "zh": "我想养成每天跑步的习惯。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "养成|yang3 cheng2",
+        "每|mei3",
+        "天|tian1",
+        "跑步|pao3 bu4",
+        "的|de5",
+        "习惯|xi2 guan4"
+      ],
+      "spoken": "wo2/xiang2/yang3 cheng2/mei3/tian1/pao3 bu4/de5/xi2 guan4 .",
+      "de": "Ich möchte mir angewöhnen, jeden Tag zu laufen.",
+      "lit": "Ich möchte die Gewohnheit entwickeln, jeden Tag zu laufen.",
+      "of": "h4-l02-s17"
+    },
+    {
+      "id": "h4-l02-s22",
+      "zh": "今天我不睡觉也要写完计划。",
+      "words": [
+        "今天|jin1 tian1",
+        "我|wo3",
+        "不|bu4",
+        "睡觉|shui4 jiao4",
+        "也|ye3",
+        "要|yao4",
+        "写|xie3",
+        "完|wan2",
+        "计划|ji4 hua4"
+      ],
+      "spoken": "jin1 tian1/wo3/bu2/shui4 jiao4/ye3/yao4/xie3/wan2/ji4 hua4 .",
+      "de": "Heute schreibe ich meinen Plan fertig, auch wenn ich dafür nicht schlafe.",
+      "alt": [
+        "我今天不睡觉也要写完计划。"
+      ]
+    },
+    {
+      "id": "h4-l02-s23",
+      "zh": "你不喜欢跑步也得跑。",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "跑步|pao3 bu4",
+        "也|ye3",
+        "得|dei3",
+        "跑|pao3"
+      ],
+      "spoken": "ni3/bu4/xi3 huan5/pao3 bu4/ye2/dei2/pao3 .",
+      "de": "Auch wenn du Laufen nicht magst, musst du laufen."
+    },
+    {
+      "id": "h4-l02-s24",
+      "zh": "我不休息也要学完这一课。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "休息|xiu1 xi5",
+        "也|ye3",
+        "要|yao4",
+        "学|xue2",
+        "完|wan2",
+        "这|zhe4",
+        "一|yi1",
+        "课|ke4"
+      ],
+      "spoken": "wo3/bu4/xiu1 xi5/ye3/yao4/xue2/wan2/zhe4/yi2/ke4 .",
+      "de": "Ich lerne diese Lektion zu Ende, auch ohne Pause.",
+      "lit": "Auch ohne mich auszuruhen, lerne ich diese Lektion zu Ende."
+    },
+    {
+      "id": "h4-l02-s25",
+      "zh": "你不想去也得去。",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4",
+        "也|ye3",
+        "得|dei3",
+        "去|qu4"
+      ],
+      "spoken": "ni3/bu4/xiang3/qu4/ye2/dei3/qu4 .",
+      "de": "Auch wenn du nicht willst, musst du hingehen."
+    },
+    {
+      "id": "h4-l02-s26",
+      "zh": "我不吃晚饭也要写完日记。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "吃|chi1",
+        "晚饭|wan3 fan4",
+        "也|ye3",
+        "要|yao4",
+        "写|xie3",
+        "完|wan2",
+        "日记|ri4 ji4"
+      ],
+      "spoken": "wo3/bu4/chi1/wan3 fan4/ye3/yao4/xie3/wan2/ri4 ji4 .",
+      "de": "Ich schreibe mein Tagebuch fertig, auch wenn ich nicht zu Abend esse."
+    },
+    {
+      "id": "h4-l02-s27",
+      "zh": "这个习惯，你不喜欢也要养成。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "习惯|xi2 guan4",
+        "你|ni3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "也|ye3",
+        "要|yao4",
+        "养成|yang3 cheng2"
+      ],
+      "spoken": "zhe4/ge5/xi2 guan4 , ni3/bu4/xi3 huan5/ye3/yao4/yang3 cheng2 .",
+      "de": "Diese Gewohnheit musst du dir angewöhnen, auch wenn sie dir nicht gefällt.",
+      "lit": "Diese Gewohnheit musst du entwickeln, auch wenn du sie nicht magst."
+    },
+    {
+      "id": "h4-l02-s28",
+      "zh": "欣怡把今年的计划写在日记里。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "今年|jin1 nian2",
+        "的|de5",
+        "计划|ji4 hua4",
+        "写|xie3",
+        "在|zai4",
+        "日记|ri4 ji4",
+        "里|li3"
+      ],
+      "spoken": "xin1 yi2/ba3/jin1 nian2/de5/ji4 hua4/xie3/zai4/ri4 ji4/li5 .",
+      "de": "Xinyi schreibt ihre Pläne für dieses Jahr ins Tagebuch."
+    },
+    {
+      "id": "h4-l02-s29",
+      "zh": "浩然的计划跟去年一样。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "计划|ji4 hua4",
+        "跟|gen1",
+        "去年|qu4 nian2",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "hao4 ran2/de5/ji4 hua4/gen1/qu4 nian2/yi2 yang4 .",
+      "de": "Haorans Pläne sind dieselben wie letztes Jahr.",
+      "lit": "Haorans Plan ist wie letztes Jahr."
+    },
+    {
+      "id": "h4-l02-s30",
+      "zh": "只要坚持，就能养成好习惯。",
+      "words": [
+        "只要|zhi3 yao4",
+        "坚持|jian1 chi2",
+        "就|jiu4",
+        "能|neng2",
+        "养成|yang3 cheng2",
+        "好|hao3",
+        "习惯|xi2 guan4"
+      ],
+      "spoken": "zhi3 yao4/jian1 chi2 , jiu4/neng2/yang3 cheng2/hao3/xi2 guan4 .",
+      "de": "Wer dranbleibt, gewöhnt sich Gutes an.",
+      "lit": "Solange man durchhält, kann man gute Gewohnheiten entwickeln."
+    },
+    {
+      "id": "h4-l02-s34",
+      "zh": "今后王老师点名的时候，我一定不迟到。",
+      "words": [
+        "今后|jin1 hou4",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "点名|dian3 ming2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "我|wo3",
+        "一定|yi2 ding4",
+        "不|bu4",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "jin1 hou4/wang2/lao3 shi1/dian3 ming2/de5/shi2 hou5 , wo3/yi2 ding4/bu4/chi2 dao4 .",
+      "de": "Von jetzt an bin ich pünktlich, wenn Herr Wang die Namen aufruft.",
+      "lit": "Von jetzt an komme ich bestimmt nicht zu spät, wenn Herr Wang die Namen aufruft."
+    },
+    {
+      "id": "h4-l02-s35",
+      "zh": "今年我要先做功课，再玩手机。",
+      "words": [
+        "今年|jin1 nian2",
+        "我|wo3",
+        "要|yao4",
+        "先|xian1",
+        "做|zuo4",
+        "功课|gong1 ke4",
+        "再|zai4",
+        "玩|wan2",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "jin1 nian2/wo3/yao4/xian1/zuo4/gong1 ke4 , zai4/wan2/shou3 ji1 .",
+      "de": "Dieses Jahr mache ich erst die Hausaufgaben und spiele dann am Handy.",
+      "alt": [
+        "我今年要先做功课，再玩手机。"
+      ]
+    },
+    {
+      "id": "h4-l02-s36",
+      "zh": "浩然做梦都想开一个包子店。",
+      "words": [
+        "浩然|hao4 ran2",
+        "做梦|zuo4 meng4",
+        "都|dou1",
+        "想|xiang3",
+        "开|kai1",
+        "一|yi1",
+        "个|ge4",
+        "包子|bao1 zi5",
+        "店|dian4"
+      ],
+      "spoken": "hao4 ran2/zuo4 meng4/dou1/xiang3/kai1/yi2/ge5/bao1 zi5/dian4 .",
+      "de": "Haoran wünscht sich nichts mehr als einen eigenen Baozi-Laden.",
+      "lit": "Haoran will sogar im Traum einen Baozi-Laden aufmachen."
+    },
+    {
+      "id": "h4-l02-s31",
+      "zh": "你的目标太多了，先选一个吧。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "目标|mu4 biao1",
+        "太|tai4",
+        "多|duo1",
+        "了|le5",
+        "先|xian1",
+        "选|xuan3",
+        "一|yi1",
+        "个|ge4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/de5/mu4 biao1/tai4/duo1/le5 , xian1/xuan3/yi2/ge5/ba5 .",
+      "de": "Du hast zu viele Ziele, such dir erst mal eins aus.",
+      "lit": "Deine Ziele sind zu viele, wähl zuerst eins."
+    },
+    {
+      "id": "h4-l02-s32",
+      "zh": "王老师表扬丽娜每天写日记。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "表扬|biao3 yang2",
+        "丽娜|li4 na4",
+        "每|mei3",
+        "天|tian1",
+        "写|xie3",
+        "日记|ri4 ji4"
+      ],
+      "spoken": "wang2/lao3 shi1/biao3 yang2/li4 na4/mei3/tian1/xie3/ri4 ji4 .",
+      "de": "Herr Wang lobt Lena dafür, dass sie jeden Tag Tagebuch schreibt."
+    },
+    {
+      "id": "h4-l02-s33",
+      "zh": "今后我要积极一点儿。",
+      "words": [
+        "今后|jin1 hou4",
+        "我|wo3",
+        "要|yao4",
+        "积极|ji1 ji2",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "jin1 hou4/wo3/yao4/ji1 ji2/yi4 dian3 r5 .",
+      "de": "Von jetzt an will ich etwas aktiver sein.",
+      "alt": [
+        "我今后要积极一点儿。"
+      ]
+    },
+    {
+      "id": "h4-l02-v04",
+      "zh": "欣怡的计划跟去年不一样。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "计划|ji4 hua4",
+        "跟|gen1",
+        "去年|qu4 nian2",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "xin1 yi2/de5/ji4 hua4/gen1/qu4 nian2/bu4/yi2 yang4 .",
+      "de": "Xinyis Pläne sind anders als letztes Jahr.",
+      "lit": "Xinyis Plan ist nicht wie letztes Jahr.",
+      "of": "h4-l02-s29"
+    },
+    {
+      "id": "h4-l03-s01",
+      "zh": "丽娜想在北京读硕士。",
+      "words": [
+        "丽娜|li4 na4",
+        "想|xiang3",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "读|du2",
+        "硕士|shuo4 shi4"
+      ],
+      "spoken": "li4 na4/xiang3/zai4/bei3 jing1/du2/shuo4 shi4 .",
+      "de": "Lena möchte in Peking einen Master machen.",
+      "lit": "Lena möchte in Peking den Master studieren."
+    },
+    {
+      "id": "h4-l03-s02",
+      "zh": "她的本科是在德国读的。",
+      "words": [
+        "她|ta1",
+        "的|de5",
+        "本科|ben3 ke1",
+        "是|shi4",
+        "在|zai4",
+        "德国|de2 guo2",
+        "读|du2",
+        "的|de5"
+      ],
+      "spoken": "ta1/de5/ben3 ke1/shi4/zai4/de2 guo2/du2/de5 .",
+      "de": "Ihren Bachelor hat sie in Deutschland gemacht.",
+      "lit": "Ihr Bachelor ist in Deutschland studiert worden."
+    },
+    {
+      "id": "h4-l03-s03",
+      "zh": "在中国，研究生一般读两到三年。",
+      "words": [
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "研究生|yan2 jiu1 sheng1",
+        "一般|yi4 ban1",
+        "读|du2",
+        "两|liang3",
+        "到|dao4",
+        "三|san1",
+        "年|nian2"
+      ],
+      "spoken": "zai4/zhong1 guo2 , yan2 jiu1 sheng1/yi4 ban1/du2/liang3/dao4/san1/nian2 .",
+      "de": "In China dauert ein Masterstudium meist zwei bis drei Jahre.",
+      "lit": "In China studiert man als Masterstudent meist zwei bis drei Jahre."
+    },
+    {
+      "id": "h4-l03-s04",
+      "zh": "你想读什么专业？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "读|du2",
+        "什么|shen2 me5",
+        "专业|zhuan1 ye4"
+      ],
+      "spoken": "ni2/xiang3/du2/shen2 me5/zhuan1 ye4 ?",
+      "de": "Welches Fach möchtest du studieren?"
+    },
+    {
+      "id": "h4-l03-s05",
+      "zh": "欣怡也想读研究生。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "也|ye3",
+        "想|xiang3",
+        "读|du2",
+        "研究生|yan2 jiu1 sheng1"
+      ],
+      "spoken": "xin1 yi2/ye2/xiang3/du2/yan2 jiu1 sheng1 .",
+      "de": "Xinyi will auch einen Master machen.",
+      "lit": "Xinyi möchte auch als Masterstudentin studieren."
+    },
+    {
+      "id": "h4-l03-s06",
+      "zh": "你本科读的是什么专业？",
+      "words": [
+        "你|ni3",
+        "本科|ben3 ke1",
+        "读|du2",
+        "的|de5",
+        "是|shi4",
+        "什么|shen2 me5",
+        "专业|zhuan1 ye4"
+      ],
+      "spoken": "ni2/ben3 ke1/du2/de5/shi4/shen2 me5/zhuan1 ye4 ?",
+      "de": "Was hast du im Bachelor studiert?",
+      "lit": "Was du im Bachelor studiert hast, ist welches Fach?"
+    },
+    {
+      "id": "h4-l03-s07",
+      "zh": "读硕士要很多时间。",
+      "words": [
+        "读|du2",
+        "硕士|shuo4 shi4",
+        "要|yao4",
+        "很|hen3",
+        "多|duo1",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "du2/shuo4 shi4/yao4/hen3/duo1/shi2 jian1 .",
+      "de": "Ein Master kostet viel Zeit.",
+      "lit": "Den Master zu studieren braucht viel Zeit."
+    },
+    {
+      "id": "h4-l03-v01",
+      "zh": "欣怡想读什么专业？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "读|du2",
+        "什么|shen2 me5",
+        "专业|zhuan1 ye4"
+      ],
+      "spoken": "xin1 yi2/xiang3/du2/shen2 me5/zhuan1 ye4 ?",
+      "de": "Welches Fach möchte Xinyi studieren?",
+      "of": "h4-l03-s04"
+    },
+    {
+      "id": "h4-l03-s08",
+      "zh": "这个学院有很多留学生。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "学院|xue2 yuan4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "留学生|liu2 xue2 sheng1"
+      ],
+      "spoken": "zhe4/ge5/xue2 yuan4/you2/hen3/duo1/liu2 xue2 sheng1 .",
+      "de": "An dieser Fakultät gibt es viele Auslandsstudierende."
+    },
+    {
+      "id": "h4-l03-s09",
+      "zh": "读研究生的学费贵不贵？",
+      "words": [
+        "读|du2",
+        "研究生|yan2 jiu1 sheng1",
+        "的|de5",
+        "学费|xue2 fei4",
+        "贵|gui4",
+        "不|bu4",
+        "贵|gui4"
+      ],
+      "spoken": "du2/yan2 jiu1 sheng1/de5/xue2 fei4/gui4/bu5/gui4 ?",
+      "de": "Sind die Studiengebühren für den Master teuer?",
+      "lit": "Ist die Studiengebühr für das Masterstudium teuer oder nicht?"
+    },
+    {
+      "id": "h4-l03-s10",
+      "zh": "如果有奖学金，学费就不是问题了。",
+      "words": [
+        "如果|ru2 guo3",
+        "有|you3",
+        "奖学金|jiang3 xue2 jin1",
+        "学费|xue2 fei4",
+        "就|jiu4",
+        "不|bu4",
+        "是|shi4",
+        "问题|wen4 ti2",
+        "了|le5"
+      ],
+      "spoken": "ru2 guo2/you2/jiang3 xue2 jin1 , xue2 fei4/jiu4/bu2/shi4/wen4 ti2/le5 .",
+      "de": "Mit einem Stipendium sind die Studiengebühren kein Problem mehr.",
+      "lit": "Wenn es ein Stipendium gibt, sind die Studiengebühren kein Problem mehr."
+    },
+    {
+      "id": "h4-l03-s11",
+      "zh": "丽娜想申请奖学金。",
+      "words": [
+        "丽娜|li4 na4",
+        "想|xiang3",
+        "申请|shen1 qing3",
+        "奖学金|jiang3 xue2 jin1"
+      ],
+      "spoken": "li4 na4/xiang3/shen1 qing2/jiang3 xue2 jin1 .",
+      "de": "Lena möchte sich um ein Stipendium bewerben."
+    },
+    {
+      "id": "h4-l03-s12",
+      "zh": "申请的时候要写很多东西。",
+      "words": [
+        "申请|shen1 qing3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "写|xie3",
+        "很|hen3",
+        "多|duo1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "shen1 qing3/de5/shi2 hou5/yao4/xie2/hen3/duo1/dong1 xi5 .",
+      "de": "Bei der Bewerbung muss man viel schreiben."
+    },
+    {
+      "id": "h4-l03-s13",
+      "zh": "她在网上看了这个学院的介绍。",
+      "words": [
+        "她|ta1",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "看|kan4",
+        "了|le5",
+        "这|zhe4",
+        "个|ge4",
+        "学院|xue2 yuan4",
+        "的|de5",
+        "介绍|jie4 shao4"
+      ],
+      "spoken": "ta1/zai4/wang3 shang5/kan4/le5/zhe4/ge5/xue2 yuan4/de5/jie4 shao4 .",
+      "de": "Sie hat im Internet die Infos zu dieser Fakultät gelesen.",
+      "lit": "Sie hat im Internet die Vorstellung dieser Fakultät gelesen."
+    },
+    {
+      "id": "h4-l03-s14",
+      "zh": "这里的学费太贵了！",
+      "words": [
+        "这|zhe4",
+        "里|li3",
+        "的|de5",
+        "学费|xue2 fei4",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "zhe4/li3/de5/xue2 fei4/tai4/gui4/le5 !",
+      "de": "Die Studiengebühren hier sind zu hoch!",
+      "lit": "Die Studiengebühren hier sind zu teuer!"
+    },
+    {
+      "id": "h4-l03-v02",
+      "zh": "欣怡也想申请奖学金。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "也|ye3",
+        "想|xiang3",
+        "申请|shen1 qing3",
+        "奖学金|jiang3 xue2 jin1"
+      ],
+      "spoken": "xin1 yi2/ye2/xiang3/shen1 qing2/jiang3 xue2 jin1 .",
+      "de": "Xinyi möchte sich auch um ein Stipendium bewerben.",
+      "of": "h4-l03-s11"
+    },
+    {
+      "id": "h4-l03-s15",
+      "zh": "申请的条件是什么？",
+      "words": [
+        "申请|shen1 qing3",
+        "的|de5",
+        "条件|tiao2 jian4",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "shen1 qing3/de5/tiao2 jian4/shi4/shen2 me5 ?",
+      "de": "Was sind die Voraussetzungen für die Bewerbung?",
+      "lit": "Was ist die Bedingung für die Bewerbung?"
+    },
+    {
+      "id": "h4-l03-s16",
+      "zh": "我要认真考虑一下。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "认真|ren4 zhen1",
+        "考虑|kao3 lv4",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "wo3/yao4/ren4 zhen1/kao3 lv4/yi2 xia4 .",
+      "de": "Ich muss es mir gründlich überlegen.",
+      "lit": "Ich muss es ernsthaft kurz überlegen."
+    },
+    {
+      "id": "h4-l03-s17",
+      "zh": "这个学院不行，我再看看另一个。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "学院|xue2 yuan4",
+        "不|bu4",
+        "行|xing2",
+        "我|wo3",
+        "再|zai4",
+        "看看|kan4 kan5",
+        "另|ling4",
+        "一|yi1",
+        "个|ge4"
+      ],
+      "spoken": "zhe4/ge5/xue2 yuan4/bu4/xing2 , wo3/zai4/kan4 kan5/ling4/yi2/ge5 .",
+      "de": "Diese Fakultät passt nicht, ich schaue mir noch eine andere an.",
+      "lit": "Diese Fakultät geht nicht, ich schaue mir noch eine andere an."
+    },
+    {
+      "id": "h4-l03-s18",
+      "zh": "这方面的书我看了很多。",
+      "words": [
+        "这|zhe4",
+        "方面|fang1 mian4",
+        "的|de5",
+        "书|shu1",
+        "我|wo3",
+        "看|kan4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zhe4/fang1 mian4/de5/shu1/wo3/kan4/le5/hen3/duo1 .",
+      "de": "Zu diesem Thema habe ich viele Bücher gelesen.",
+      "lit": "Bücher in dieser Hinsicht habe ich viele gelesen."
+    },
+    {
+      "id": "h4-l03-s19",
+      "zh": "你考虑好了吗？",
+      "words": [
+        "你|ni3",
+        "考虑|kao3 lv4",
+        "好|hao3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/kao3 lv4/hao3/le5/ma5 ?",
+      "de": "Hast du es dir gut überlegt?"
+    },
+    {
+      "id": "h4-l03-s20",
+      "zh": "学习方面，她一点儿也不担心。",
+      "words": [
+        "学习|xue2 xi2",
+        "方面|fang1 mian4",
+        "她|ta1",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "担心|dan1 xin1"
+      ],
+      "spoken": "xue2 xi2/fang1 mian4 , ta1/yi4 dian2 r5/ye3/bu4/dan1 xin1 .",
+      "de": "Ums Lernen macht sie sich überhaupt keine Sorgen.",
+      "lit": "Was das Lernen betrifft, macht sie sich kein bisschen Sorgen."
+    },
+    {
+      "id": "h4-l03-s21",
+      "zh": "我们另找时间再说吧。",
+      "words": [
+        "我们|wo3 men5",
+        "另|ling4",
+        "找|zhao3",
+        "时间|shi2 jian1",
+        "再|zai4",
+        "说|shuo1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/ling4/zhao3/shi2 jian1/zai4/shuo1/ba5 .",
+      "de": "Lass uns ein andermal darüber reden.",
+      "lit": "Lass uns eine andere Zeit suchen und dann reden."
+    },
+    {
+      "id": "h4-l03-v03",
+      "zh": "申请奖学金的条件是什么？",
+      "words": [
+        "申请|shen1 qing3",
+        "奖学金|jiang3 xue2 jin1",
+        "的|de5",
+        "条件|tiao2 jian4",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "shen1 qing2/jiang3 xue2 jin1/de5/tiao2 jian4/shi4/shen2 me5 ?",
+      "de": "Was sind die Voraussetzungen für ein Stipendium?",
+      "lit": "Was ist die Bedingung, um ein Stipendium zu beantragen?",
+      "of": "h4-l03-s15"
+    },
+    {
+      "id": "h4-l03-s22",
+      "zh": "读硕士，一方面可以学好汉语，另一方面可以跟朋友们在一起。",
+      "words": [
+        "读|du2",
+        "硕士|shuo4 shi4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "可以|ke3 yi3",
+        "学|xue2",
+        "好|hao3",
+        "汉语|han4 yu3",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "可以|ke3 yi3",
+        "跟|gen1",
+        "朋友|peng2 you5",
+        "们|men5",
+        "在|zai4",
+        "一起|yi4 qi3"
+      ],
+      "spoken": "du2/shuo4 shi4 , yi4/fang1 mian4/ke2 yi3/xue2/hao3/han4 yu3 , ling4/yi4/fang1 mian4/ke2 yi3/gen1/peng2 you5/men5/zai4/yi4 qi3 .",
+      "de": "Mit einem Master kann ich einerseits richtig gut Chinesisch lernen und andererseits bei meinen Freunden bleiben.",
+      "lit": "Den Master studieren: Einerseits kann ich Chinesisch gut lernen, andererseits kann ich mit den Freunden zusammen sein."
+    },
+    {
+      "id": "h4-l03-s23",
+      "zh": "她一方面想读硕士，另一方面又担心学费太贵。",
+      "words": [
+        "她|ta1",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "想|xiang3",
+        "读|du2",
+        "硕士|shuo4 shi4",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "又|you4",
+        "担心|dan1 xin1",
+        "学费|xue2 fei4",
+        "太|tai4",
+        "贵|gui4"
+      ],
+      "spoken": "ta1/yi4/fang1 mian4/xiang3/du2/shuo4 shi4 , ling4/yi4/fang1 mian4/you4/dan1 xin1/xue2 fei4/tai4/gui4 .",
+      "de": "Einerseits möchte sie einen Master machen, andererseits fürchtet sie, dass die Studiengebühren zu hoch sind.",
+      "lit": "Sie möchte einerseits den Master studieren, andererseits macht sie sich Sorgen, dass die Studiengebühren zu teuer sind."
+    },
+    {
+      "id": "h4-l03-s24",
+      "zh": "一方面要学习，另一方面也要休息。",
+      "words": [
+        "一|yi1",
+        "方面|fang1 mian4",
+        "要|yao4",
+        "学习|xue2 xi2",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "也|ye3",
+        "要|yao4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "yi4/fang1 mian4/yao4/xue2 xi2 , ling4/yi4/fang1 mian4/ye3/yao4/xiu1 xi5 .",
+      "de": "Man muss einerseits lernen, andererseits sich aber auch ausruhen."
+    },
+    {
+      "id": "h4-l03-s25",
+      "zh": "申请奖学金，一方面要看成绩，另一方面要看汉语水平。",
+      "words": [
+        "申请|shen1 qing3",
+        "奖学金|jiang3 xue2 jin1",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "要|yao4",
+        "看|kan4",
+        "成绩|cheng2 ji4",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "要|yao4",
+        "看|kan4",
+        "汉语|han4 yu3",
+        "水平|shui3 ping2"
+      ],
+      "spoken": "shen1 qing2/jiang3 xue2 jin1 , yi4/fang1 mian4/yao4/kan4/cheng2 ji4 , ling4/yi4/fang1 mian4/yao4/kan4/han4 yu2/shui3 ping2 .",
+      "de": "Bei einem Stipendium zählen einerseits die Noten, andererseits das Chinesischniveau.",
+      "lit": "Bei der Bewerbung um ein Stipendium schaut man einerseits auf die Noten, andererseits auf das Chinesischniveau."
+    },
+    {
+      "id": "h4-l03-s26",
+      "zh": "一方面她喜欢北京，另一方面她也想家。",
+      "words": [
+        "一|yi1",
+        "方面|fang1 mian4",
+        "她|ta1",
+        "喜欢|xi3 huan5",
+        "北京|bei3 jing1",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "她|ta1",
+        "也|ye3",
+        "想|xiang3",
+        "家|jia1"
+      ],
+      "spoken": "yi4/fang1 mian4/ta1/xi3 huan5/bei3 jing1 , ling4/yi4/fang1 mian4/ta1/ye2/xiang3/jia1 .",
+      "de": "Einerseits mag sie Peking, andererseits hat sie auch Heimweh.",
+      "lit": "Einerseits mag sie Peking, andererseits denkt sie auch an zu Hause."
+    },
+    {
+      "id": "h4-l03-s27",
+      "zh": "丽娜考虑了很久，还没决定。",
+      "words": [
+        "丽娜|li4 na4",
+        "考虑|kao3 lv4",
+        "了|le5",
+        "很|hen3",
+        "久|jiu3",
+        "还|hai2",
+        "没|mei2",
+        "决定|jue2 ding4"
+      ],
+      "spoken": "li4 na4/kao3 lv4/le5/hen2/jiu3 , hai2/mei2/jue2 ding4 .",
+      "de": "Lena hat lange überlegt und sich noch nicht entschieden."
+    },
+    {
+      "id": "h4-l03-s28",
+      "zh": "她想先去学院问问申请的条件。",
+      "words": [
+        "她|ta1",
+        "想|xiang3",
+        "先|xian1",
+        "去|qu4",
+        "学院|xue2 yuan4",
+        "问问|wen4 wen5",
+        "申请|shen1 qing3",
+        "的|de5",
+        "条件|tiao2 jian4"
+      ],
+      "spoken": "ta1/xiang3/xian1/qu4/xue2 yuan4/wen4 wen5/shen1 qing3/de5/tiao2 jian4 .",
+      "de": "Sie will erst einmal an der Fakultät nach den Voraussetzungen fragen.",
+      "lit": "Sie will zuerst zur Fakultät gehen und nach den Bedingungen für die Bewerbung fragen."
+    },
+    {
+      "id": "h4-l03-s29",
+      "zh": "如果你读硕士，我们就还能在一起。",
+      "words": [
+        "如果|ru2 guo3",
+        "你|ni3",
+        "读|du2",
+        "硕士|shuo4 shi4",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "还|hai2",
+        "能|neng2",
+        "在|zai4",
+        "一起|yi4 qi3"
+      ],
+      "spoken": "ru2 guo2/ni3/du2/shuo4 shi4 , wo3 men5/jiu4/hai2/neng2/zai4/yi4 qi3 .",
+      "de": "Wenn du einen Master machst, können wir noch zusammenbleiben.",
+      "lit": "Wenn du den Master studierst, können wir noch zusammen sein."
+    },
+    {
+      "id": "h4-l03-s32",
+      "zh": "丽娜的本科成绩很好。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "本科|ben3 ke1",
+        "成绩|cheng2 ji4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/de5/ben3 ke1/cheng2 ji4/hen2/hao3 .",
+      "de": "Lena hatte im Bachelor sehr gute Noten.",
+      "lit": "Lenas Bachelornoten sind sehr gut."
+    },
+    {
+      "id": "h4-l03-s34",
+      "zh": "期中考试以后，我再决定读不读硕士。",
+      "words": [
+        "期中|qi1 zhong1",
+        "考试|kao3 shi4",
+        "以后|yi3 hou4",
+        "我|wo3",
+        "再|zai4",
+        "决定|jue2 ding4",
+        "读|du2",
+        "不|bu4",
+        "读|du2",
+        "硕士|shuo4 shi4"
+      ],
+      "spoken": "qi1 zhong1/kao3 shi4/yi3 hou4 , wo3/zai4/jue2 ding4/du2/bu5/du2/shuo4 shi4 .",
+      "de": "Nach der Zwischenprüfung entscheide ich, ob ich einen Master mache.",
+      "alt": [
+        "我期中考试以后再决定读不读硕士。"
+      ]
+    },
+    {
+      "id": "h4-l03-s30",
+      "zh": "奖学金不好申请。",
+      "words": [
+        "奖学金|jiang3 xue2 jin1",
+        "不|bu4",
+        "好|hao3",
+        "申请|shen1 qing3"
+      ],
+      "spoken": "jiang3 xue2 jin1/bu4/hao3/shen1 qing3 .",
+      "de": "Ein Stipendium bekommt man nicht leicht.",
+      "lit": "Ein Stipendium ist nicht leicht zu beantragen."
+    },
+    {
+      "id": "h4-l03-s31",
+      "zh": "王老师表扬丽娜学习很积极。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "表扬|biao3 yang2",
+        "丽娜|li4 na4",
+        "学习|xue2 xi2",
+        "很|hen3",
+        "积极|ji1 ji2"
+      ],
+      "spoken": "wang2/lao3 shi1/biao3 yang2/li4 na4/xue2 xi2/hen3/ji1 ji2 .",
+      "de": "Herr Wang lobt Lena dafür, dass sie so eifrig lernt.",
+      "lit": "Herr Wang lobt Lena, (sie) ist beim Lernen sehr aktiv."
+    },
+    {
+      "id": "h4-l03-s33",
+      "zh": "你将来的理想是什么？",
+      "words": [
+        "你|ni3",
+        "将来|jiang1 lai2",
+        "的|de5",
+        "理想|li3 xiang3",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/jiang1 lai2/de5/li2 xiang3/shi4/shen2 me5 ?",
+      "de": "Was möchtest du später einmal werden?",
+      "lit": "Was ist dein Ideal für die Zukunft?"
+    },
+    {
+      "id": "h4-l03-v04",
+      "zh": "欣怡考虑了很久，还没决定。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "考虑|kao3 lv4",
+        "了|le5",
+        "很|hen3",
+        "久|jiu3",
+        "还|hai2",
+        "没|mei2",
+        "决定|jue2 ding4"
+      ],
+      "spoken": "xin1 yi2/kao3 lv4/le5/hen2/jiu3 , hai2/mei2/jue2 ding4 .",
+      "de": "Xinyi hat lange überlegt und sich noch nicht entschieden.",
+      "of": "h4-l03-s27"
+    },
+    {
+      "id": "h4-l04-s01",
+      "zh": "欣怡想去汉堡，要办理签证。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "去|qu4",
+        "汉堡|han4 bao3",
+        "要|yao4",
+        "办理|ban4 li3",
+        "签证|qian1 zheng4"
+      ],
+      "spoken": "xin1 yi2/xiang3/qu4/han4 bao3 , yao4/ban4 li3/qian1 zheng4 .",
+      "de": "Xinyi möchte nach Hamburg und muss ein Visum beantragen.",
+      "lit": "Xinyi möchte nach Hamburg gehen, sie muss ein Visum erledigen lassen."
+    },
+    {
+      "id": "h4-l04-s02",
+      "zh": "德国的签证是德国使馆办理的。",
+      "words": [
+        "德国|de2 guo2",
+        "的|de5",
+        "签证|qian1 zheng4",
+        "是|shi4",
+        "德国|de2 guo2",
+        "使馆|shi3 guan3",
+        "办理|ban4 li3",
+        "的|de5"
+      ],
+      "spoken": "de2 guo2/de5/qian1 zheng4/shi4/de2 guo2/shi2 guan3/ban4 li3/de5 .",
+      "de": "Deutsche Visa bearbeitet die deutsche Botschaft.",
+      "lit": "Das deutsche Visum wird von der deutschen Botschaft bearbeitet."
+    },
+    {
+      "id": "h4-l04-s03",
+      "zh": "办签证要准备很多材料。",
+      "words": [
+        "办|ban4",
+        "签证|qian1 zheng4",
+        "要|yao4",
+        "准备|zhun3 bei4",
+        "很|hen3",
+        "多|duo1",
+        "材料|cai2 liao4"
+      ],
+      "spoken": "ban4/qian1 zheng4/yao4/zhun3 bei4/hen3/duo1/cai2 liao4 .",
+      "de": "Für ein Visum muss man viele Unterlagen vorbereiten."
+    },
+    {
+      "id": "h4-l04-s04",
+      "zh": "使馆离这儿远不远？",
+      "words": [
+        "使馆|shi3 guan3",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "远|yuan3",
+        "不|bu4",
+        "远|yuan3"
+      ],
+      "spoken": "shi2 guan3/li2/zhe4 r5/yuan3/bu5/yuan3 ?",
+      "de": "Ist die Botschaft weit von hier?",
+      "lit": "Ist die Botschaft von hier weit oder nicht weit?"
+    },
+    {
+      "id": "h4-l04-s05",
+      "zh": "你的材料准备好了吗？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "材料|cai2 liao4",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/de5/cai2 liao4/zhun3 bei4/hao3/le5/ma5 ?",
+      "de": "Hast du deine Unterlagen fertig?",
+      "lit": "Sind deine Unterlagen fertig vorbereitet?"
+    },
+    {
+      "id": "h4-l04-s06",
+      "zh": "我第一次办理签证。",
+      "words": [
+        "我|wo3",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "办理|ban4 li3",
+        "签证|qian1 zheng4"
+      ],
+      "spoken": "wo3/di4/yi1/ci4/ban4 li3/qian1 zheng4 .",
+      "de": "Ich beantrage zum ersten Mal ein Visum."
+    },
+    {
+      "id": "h4-l04-s07",
+      "zh": "你去过德国使馆吗？",
+      "words": [
+        "你|ni3",
+        "去|qu4",
+        "过|guo5",
+        "德国|de2 guo2",
+        "使馆|shi3 guan3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/qu4/guo5/de2 guo2/shi2 guan3/ma5 ?",
+      "de": "Warst du schon mal bei der deutschen Botschaft?"
+    },
+    {
+      "id": "h4-l04-v01",
+      "zh": "去留学要准备很多材料。",
+      "words": [
+        "去|qu4",
+        "留学|liu2 xue2",
+        "要|yao4",
+        "准备|zhun3 bei4",
+        "很|hen3",
+        "多|duo1",
+        "材料|cai2 liao4"
+      ],
+      "spoken": "qu4/liu2 xue2/yao4/zhun3 bei4/hen3/duo1/cai2 liao4 .",
+      "de": "Für ein Auslandsstudium muss man viele Unterlagen vorbereiten.",
+      "of": "h4-l04-s03"
+    },
+    {
+      "id": "h4-l04-s08",
+      "zh": "她在网上填写了申请表格。",
+      "words": [
+        "她|ta1",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "填写|tian2 xie3",
+        "了|le5",
+        "申请|shen1 qing3",
+        "表格|biao3 ge2"
+      ],
+      "spoken": "ta1/zai4/wang3 shang5/tian2 xie3/le5/shen1 qing2/biao3 ge2 .",
+      "de": "Sie hat online das Antragsformular ausgefüllt.",
+      "lit": "Sie hat im Internet das Antragsformular ausgefüllt."
+    },
+    {
+      "id": "h4-l04-s09",
+      "zh": "表格上要写国籍和生日。",
+      "words": [
+        "表格|biao3 ge2",
+        "上|shang4",
+        "要|yao4",
+        "写|xie3",
+        "国籍|guo2 ji2",
+        "和|he2",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "biao3 ge2/shang5/yao4/xie3/guo2 ji2/he2/sheng1 ri4 .",
+      "de": "Auf dem Formular muss man Staatsangehörigkeit und Geburtstag angeben.",
+      "lit": "Auf dem Formular muss man Staatsangehörigkeit und Geburtstag schreiben."
+    },
+    {
+      "id": "h4-l04-s10",
+      "zh": "在中国，很多事情都要用身份证。",
+      "words": [
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "很|hen3",
+        "多|duo1",
+        "事情|shi4 qing5",
+        "都|dou1",
+        "要|yao4",
+        "用|yong4",
+        "身份证|shen1 fen4 zheng4"
+      ],
+      "spoken": "zai4/zhong1 guo2 , hen3/duo1/shi4 qing5/dou1/yao4/yong4/shen1 fen4 zheng4 .",
+      "de": "In China braucht man für vieles den Personalausweis.",
+      "lit": "In China muss man bei vielen Dingen den Personalausweis benutzen."
+    },
+    {
+      "id": "h4-l04-s11",
+      "zh": "丽娜是外国人，没有中国的身份证。",
+      "words": [
+        "丽娜|li4 na4",
+        "是|shi4",
+        "外国|wai4 guo2",
+        "人|ren2",
+        "没有|mei2 you3",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "身份证|shen1 fen4 zheng4"
+      ],
+      "spoken": "li4 na4/shi4/wai4 guo2/ren2 , mei2 you3/zhong1 guo2/de5/shen1 fen4 zheng4 .",
+      "de": "Lena ist Ausländerin und hat keinen chinesischen Personalausweis."
+    },
+    {
+      "id": "h4-l04-s12",
+      "zh": "你的国籍是什么？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "国籍|guo2 ji2",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/de5/guo2 ji2/shi4/shen2 me5 ?",
+      "de": "Welche Staatsangehörigkeit hast du?",
+      "lit": "Was ist deine Staatsangehörigkeit?"
+    },
+    {
+      "id": "h4-l04-s13",
+      "zh": "这个表格怎么填写？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "表格|biao3 ge2",
+        "怎么|zen3 me5",
+        "填写|tian2 xie3"
+      ],
+      "spoken": "zhe4/ge5/biao3 ge2/zen3 me5/tian2 xie3 ?",
+      "de": "Wie füllt man dieses Formular aus?"
+    },
+    {
+      "id": "h4-l04-s14",
+      "zh": "我的身份证在哪儿？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "身份证|shen1 fen4 zheng4",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "wo3/de5/shen1 fen4 zheng4/zai4/na3 r5 ?",
+      "de": "Wo ist mein Personalausweis?"
+    },
+    {
+      "id": "h4-l04-v02",
+      "zh": "他在网上填写了申请表格。",
+      "words": [
+        "他|ta1",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "填写|tian2 xie3",
+        "了|le5",
+        "申请|shen1 qing3",
+        "表格|biao3 ge2"
+      ],
+      "spoken": "ta1/zai4/wang3 shang5/tian2 xie3/le5/shen1 qing2/biao3 ge2 .",
+      "de": "Er hat online das Antragsformular ausgefüllt.",
+      "lit": "Er hat im Internet das Antragsformular ausgefüllt.",
+      "of": "h4-l04-s08"
+    },
+    {
+      "id": "h4-l04-s15",
+      "zh": "使馆还要一个学校的证明。",
+      "words": [
+        "使馆|shi3 guan3",
+        "还|hai2",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "学校|xue2 xiao4",
+        "的|de5",
+        "证明|zheng4 ming2"
+      ],
+      "spoken": "shi2 guan3/hai2/yao4/yi2/ge5/xue2 xiao4/de5/zheng4 ming2 .",
+      "de": "Die Botschaft will außerdem eine Bescheinigung der Uni.",
+      "lit": "Die Botschaft will noch einen Nachweis der Schule."
+    },
+    {
+      "id": "h4-l04-s16",
+      "zh": "丽娜的爸爸妈妈写了一封信，证明欣怡可以住在他们家。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "写|xie3",
+        "了|le5",
+        "一|yi1",
+        "封|feng1",
+        "信|xin4",
+        "证明|zheng4 ming2",
+        "欣怡|xin1 yi2",
+        "可以|ke3 yi3",
+        "住|zhu4",
+        "在|zai4",
+        "他们|ta1 men5",
+        "家|jia1"
+      ],
+      "spoken": "li4 na4/de5/ba4 ba5/ma1 ma5/xie3/le5/yi4/feng1/xin4 , zheng4 ming2/xin1 yi2/ke2 yi3/zhu4/zai4/ta1 men5/jia1 .",
+      "de": "Lenas Eltern haben einen Brief geschrieben, der bestätigt, dass Xinyi bei ihnen wohnen kann.",
+      "lit": "Lenas Vater und Mutter haben einen Brief geschrieben, (er) beweist, dass Xinyi in ihrem Haus wohnen kann."
+    },
+    {
+      "id": "h4-l04-s17",
+      "zh": "出门别忘了带证件。",
+      "words": [
+        "出门|chu1 men2",
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "带|dai4",
+        "证件|zheng4 jian4"
+      ],
+      "spoken": "chu1 men2/bie2/wang4/le5/dai4/zheng4 jian4 .",
+      "de": "Vergiss beim Rausgehen deine Ausweise nicht.",
+      "lit": "Wenn du aus dem Haus gehst, vergiss nicht, die Ausweise mitzunehmen."
+    },
+    {
+      "id": "h4-l04-s18",
+      "zh": "丽娜的学生证又找不到了。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "学生|xue2 sheng1",
+        "证|zheng4",
+        "又|you4",
+        "找|zhao3",
+        "不|bu4",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/de5/xue2 sheng1/zheng4/you4/zhao3/bu2/dao4/le5 .",
+      "de": "Lena findet ihren Studentenausweis schon wieder nicht."
+    },
+    {
+      "id": "h4-l04-s19",
+      "zh": "你的证件都带了吗？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "证件|zheng4 jian4",
+        "都|dou1",
+        "带|dai4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/de5/zheng4 jian4/dou1/dai4/le5/ma5 ?",
+      "de": "Hast du alle deine Ausweise dabei?",
+      "lit": "Hast du deine Ausweise alle mitgenommen?"
+    },
+    {
+      "id": "h4-l04-s20",
+      "zh": "银行的证明我已经拿到了。",
+      "words": [
+        "银行|yin2 hang2",
+        "的|de5",
+        "证明|zheng4 ming2",
+        "我|wo3",
+        "已经|yi3 jing1",
+        "拿|na2",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "yin2 hang2/de5/zheng4 ming2/wo2/yi3 jing1/na2/dao4/le5 .",
+      "de": "Die Bescheinigung der Bank habe ich schon.",
+      "lit": "Den Nachweis der Bank habe ich schon bekommen."
+    },
+    {
+      "id": "h4-l04-s21",
+      "zh": "这是我的学生证。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "学生|xue2 sheng1",
+        "证|zheng4"
+      ],
+      "spoken": "zhe4/shi4/wo3/de5/xue2 sheng1/zheng4 .",
+      "de": "Das ist mein Studentenausweis."
+    },
+    {
+      "id": "h4-l04-v03",
+      "zh": "浩然的证件又找不到了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "证件|zheng4 jian4",
+        "又|you4",
+        "找|zhao3",
+        "不|bu4",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/zheng4 jian4/you4/zhao3/bu2/dao4/le5 .",
+      "de": "Haoran findet seine Ausweise schon wieder nicht.",
+      "of": "h4-l04-s18"
+    },
+    {
+      "id": "h4-l04-s22",
+      "zh": "快去办，否则就晚了。",
+      "words": [
+        "快|kuai4",
+        "去|qu4",
+        "办|ban4",
+        "否则|fou3 ze2",
+        "就|jiu4",
+        "晚|wan3",
+        "了|le5"
+      ],
+      "spoken": "kuai4/qu4/ban4 , fou3 ze2/jiu4/wan3/le5 .",
+      "de": "Geh schnell hin und erledige es, sonst ist es zu spät.",
+      "lit": "Geh schnell erledigen, sonst ist es spät."
+    },
+    {
+      "id": "h4-l04-s23",
+      "zh": "材料要准备好，否则使馆不会办理。",
+      "words": [
+        "材料|cai2 liao4",
+        "要|yao4",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "否则|fou3 ze2",
+        "使馆|shi3 guan3",
+        "不|bu4",
+        "会|hui4",
+        "办理|ban4 li3"
+      ],
+      "spoken": "cai2 liao4/yao4/zhun3 bei4/hao3 , fou3 ze2/shi2 guan3/bu2/hui4/ban4 li3 .",
+      "de": "Die Unterlagen müssen vollständig sein, sonst bearbeitet die Botschaft den Antrag nicht.",
+      "lit": "Die Unterlagen müssen gut vorbereitet sein, sonst wird die Botschaft es nicht bearbeiten."
+    },
+    {
+      "id": "h4-l04-s24",
+      "zh": "到了汉堡给妈妈打个电话，否则她会担心的。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "汉堡|han4 bao3",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "打|da3",
+        "个|ge4",
+        "电话|dian4 hua4",
+        "否则|fou3 ze2",
+        "她|ta1",
+        "会|hui4",
+        "担心|dan1 xin1",
+        "的|de5"
+      ],
+      "spoken": "dao4/le5/han4 bao2/gei3/ma1 ma5/da3/ge4/dian4 hua4 , fou3 ze2/ta1/hui4/dan1 xin1/de5 .",
+      "de": "Ruf deine Mama an, wenn du in Hamburg bist, sonst macht sie sich Sorgen.",
+      "lit": "Wenn du in Hamburg angekommen bist, ruf Mama an, sonst wird sie sich Sorgen machen."
+    },
+    {
+      "id": "h4-l04-s25",
+      "zh": "你得多穿一点儿，否则会感冒。",
+      "words": [
+        "你|ni3",
+        "得|dei3",
+        "多|duo1",
+        "穿|chuan1",
+        "一点儿|yi4 dian3 r5",
+        "否则|fou3 ze2",
+        "会|hui4",
+        "感冒|gan3 mao4"
+      ],
+      "spoken": "ni2/dei3/duo1/chuan1/yi4 dian3 r5 , fou3 ze2/hui4/gan3 mao4 .",
+      "de": "Du musst dich wärmer anziehen, sonst erkältest du dich.",
+      "lit": "Du musst ein bisschen mehr anziehen, sonst wirst du dich erkälten."
+    },
+    {
+      "id": "h4-l04-s26",
+      "zh": "我们早一点儿去吧，否则人会很多。",
+      "words": [
+        "我们|wo3 men5",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "去|qu4",
+        "吧|ba5",
+        "否则|fou3 ze2",
+        "人|ren2",
+        "会|hui4",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "wo3 men5/zao3/yi4 dian3 r5/qu4/ba5 , fou3 ze2/ren2/hui4/hen3/duo1 .",
+      "de": "Lass uns etwas früher hingehen, sonst ist es zu voll.",
+      "lit": "Lass uns etwas früher gehen, sonst werden es viele Leute sein."
+    },
+    {
+      "id": "h4-l04-s27",
+      "zh": "照片要新的，否则不行。",
+      "words": [
+        "照片|zhao4 pian4",
+        "要|yao4",
+        "新|xin1",
+        "的|de5",
+        "否则|fou3 ze2",
+        "不|bu4",
+        "行|xing2"
+      ],
+      "spoken": "zhao4 pian4/yao4/xin1/de5 , fou3 ze2/bu4/xing2 .",
+      "de": "Das Foto muss neu sein, sonst geht es nicht.",
+      "lit": "Das Foto muss ein neues sein, sonst geht es nicht."
+    },
+    {
+      "id": "h4-l04-s28",
+      "zh": "欣怡把签证材料都准备好了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "签证|qian1 zheng4",
+        "材料|cai2 liao4",
+        "都|dou1",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/ba3/qian1 zheng4/cai2 liao4/dou1/zhun3 bei4/hao3/le5 .",
+      "de": "Xinyi hat alle Visumsunterlagen vorbereitet.",
+      "lit": "Xinyi hat die Visumsunterlagen alle fertig vorbereitet."
+    },
+    {
+      "id": "h4-l04-s29",
+      "zh": "一方面她想去汉堡看看，另一方面也想认识丽娜的家人。",
+      "words": [
+        "一|yi1",
+        "方面|fang1 mian4",
+        "她|ta1",
+        "想|xiang3",
+        "去|qu4",
+        "汉堡|han4 bao3",
+        "看看|kan4 kan5",
+        "另|ling4",
+        "一|yi1",
+        "方面|fang1 mian4",
+        "也|ye3",
+        "想|xiang3",
+        "认识|ren4 shi5",
+        "丽娜|li4 na4",
+        "的|de5",
+        "家人|jia1 ren2"
+      ],
+      "spoken": "yi4/fang1 mian4/ta1/xiang3/qu4/han4 bao3/kan4 kan5 , ling4/yi4/fang1 mian4/ye2/xiang3/ren4 shi5/li4 na4/de5/jia1 ren2 .",
+      "de": "Einerseits will sie Hamburg sehen, andererseits möchte sie auch Lenas Familie kennenlernen.",
+      "lit": "Einerseits möchte sie nach Hamburg gehen und es sich ansehen, andererseits möchte sie auch Lenas Familie kennenlernen."
+    },
+    {
+      "id": "h4-l04-s30",
+      "zh": "如果签证办好了，她就跟丽娜一起去汉堡。",
+      "words": [
+        "如果|ru2 guo3",
+        "签证|qian1 zheng4",
+        "办|ban4",
+        "好|hao3",
+        "了|le5",
+        "她|ta1",
+        "就|jiu4",
+        "跟|gen1",
+        "丽娜|li4 na4",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "ru2 guo3/qian1 zheng4/ban4/hao3/le5 , ta1/jiu4/gen1/li4 na4/yi4 qi3/qu4/han4 bao3 .",
+      "de": "Wenn das Visum fertig ist, reist sie mit Lena nach Hamburg.",
+      "lit": "Wenn das Visum erledigt ist, geht sie mit Lena zusammen nach Hamburg."
+    },
+    {
+      "id": "h4-l04-s34",
+      "zh": "欣怡的学生证也在材料里。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "学生|xue2 sheng1",
+        "证|zheng4",
+        "也|ye3",
+        "在|zai4",
+        "材料|cai2 liao4",
+        "里|li3"
+      ],
+      "spoken": "xin1 yi2/de5/xue2 sheng1/zheng4/ye3/zai4/cai2 liao4/li3 .",
+      "de": "Xinyis Studentenausweis liegt auch bei den Unterlagen."
+    },
+    {
+      "id": "h4-l04-s35",
+      "zh": "欣怡不想改变她的计划。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "想|xiang3",
+        "改变|gai3 bian4",
+        "她|ta1",
+        "的|de5",
+        "计划|ji4 hua4"
+      ],
+      "spoken": "xin1 yi2/bu4/xiang2/gai3 bian4/ta1/de5/ji4 hua4 .",
+      "de": "Xinyi will ihre Pläne nicht ändern."
+    },
+    {
+      "id": "h4-l04-s36",
+      "zh": "昨天晚上我做梦了，梦见签证办好了。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "晚上|wan3 shang5",
+        "我|wo3",
+        "做梦|zuo4 meng4",
+        "了|le5",
+        "梦|meng4",
+        "见|jian4",
+        "签证|qian1 zheng4",
+        "办|ban4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "zuo2 tian1/wan3 shang5/wo3/zuo4 meng4/le5 , meng4/jian4/qian1 zheng4/ban4/hao3/le5 .",
+      "de": "Letzte Nacht habe ich geträumt, dass das Visum fertig ist.",
+      "alt": [
+        "我昨天晚上做梦了，梦见签证办好了。",
+        "昨天我晚上做梦了，梦见签证办好了。"
+      ]
+    },
+    {
+      "id": "h4-l04-s31",
+      "zh": "欣怡批评丽娜总是忘带证件。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "批评|pi1 ping2",
+        "丽娜|li4 na4",
+        "总是|zong3 shi4",
+        "忘|wang4",
+        "带|dai4",
+        "证件|zheng4 jian4"
+      ],
+      "spoken": "xin1 yi2/pi1 ping2/li4 na4/zong3 shi4/wang4/dai4/zheng4 jian4 .",
+      "de": "Xinyi schimpft mit Lena, weil sie immer ihre Ausweise vergisst.",
+      "lit": "Xinyi kritisiert Lena, (sie) vergisst immer, die Ausweise mitzunehmen."
+    },
+    {
+      "id": "h4-l04-s32",
+      "zh": "我等了两个星期，签证终于办好了。",
+      "words": [
+        "我|wo3",
+        "等|deng3",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "签证|qian1 zheng4",
+        "终于|zhong1 yu2",
+        "办|ban4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "wo2/deng3/le5/liang3/ge5/xing1 qi1 , qian1 zheng4/zhong1 yu2/ban4/hao3/le5 .",
+      "de": "Ich habe zwei Wochen gewartet, jetzt ist das Visum endlich fertig.",
+      "lit": "Ich habe zwei Wochen gewartet, das Visum ist endlich erledigt."
+    },
+    {
+      "id": "h4-l04-s33",
+      "zh": "表格上的国籍你写错了。",
+      "words": [
+        "表格|biao3 ge2",
+        "上|shang4",
+        "的|de5",
+        "国籍|guo2 ji2",
+        "你|ni3",
+        "写|xie3",
+        "错|cuo4",
+        "了|le5"
+      ],
+      "spoken": "biao3 ge2/shang5/de5/guo2 ji2/ni2/xie3/cuo4/le5 .",
+      "de": "Auf dem Formular hast du die Staatsangehörigkeit falsch eingetragen."
+    },
+    {
+      "id": "h4-l04-v04",
+      "zh": "丽娜把申请材料都准备好了。",
+      "words": [
+        "丽娜|li4 na4",
+        "把|ba3",
+        "申请|shen1 qing3",
+        "材料|cai2 liao4",
+        "都|dou1",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/ba3/shen1 qing3/cai2 liao4/dou1/zhun3 bei4/hao3/le5 .",
+      "de": "Lena hat alle Bewerbungsunterlagen vorbereitet.",
+      "lit": "Lena hat die Bewerbungsunterlagen alle fertig vorbereitet.",
+      "of": "h4-l04-s28"
+    }
+  ]
+}

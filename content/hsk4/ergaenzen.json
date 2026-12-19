@@ -1,0 +1,1848 @@
+{
+  "level": 4,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-19"
+  },
+  "items": [
+    {
+      "char": "仅",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "木": "权",
+        "耳": "取"
+      }
+    },
+    {
+      "char": "仍",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "扌": "扔"
+      }
+    },
+    {
+      "char": "仔",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "女": "好"
+      }
+    },
+    {
+      "char": "付",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "木": "村",
+        "日": "时"
+      }
+    },
+    {
+      "char": "价",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "任",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "份",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "优",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "伙",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "伙",
+      "part": "火",
+      "place": "right",
+      "hide": [2, 3, 4, 5],
+      "forms": {
+        "门": "们"
+      }
+    },
+    {
+      "char": "伤",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "估",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "低",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "何",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "氵": "河"
+      }
+    },
+    {
+      "char": "使",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "例",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "供",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "保",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "俩",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "车": "辆"
+      }
+    },
+    {
+      "char": "倍",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "阝": "陪"
+      }
+    },
+    {
+      "char": "倒",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "值",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "停",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "偶",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "傅",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "傲",
+      "part": "亻",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "兄",
+      "part": "口",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "况",
+      "part": "冫",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "礻": "祝"
+      }
+    },
+    {
+      "char": "减",
+      "part": "冫",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "口": "喊"
+      }
+    },
+    {
+      "char": "划",
+      "part": "刂",
+      "place": "right",
+      "hide": [4, 5]
+    },
+    {
+      "char": "列",
+      "part": "刂",
+      "place": "right",
+      "hide": [4, 5]
+    },
+    {
+      "char": "则",
+      "part": "刂",
+      "place": "right",
+      "hide": [4, 5],
+      "forms": {
+        "攵": "败"
+      }
+    },
+    {
+      "char": "判",
+      "part": "刂",
+      "place": "right",
+      "hide": [5, 6]
+    },
+    {
+      "char": "利",
+      "part": "禾",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "利",
+      "part": "刂",
+      "place": "right",
+      "hide": [5, 6],
+      "forms": {
+        "口": "和"
+      }
+    },
+    {
+      "char": "剧",
+      "part": "刂",
+      "place": "right",
+      "hide": [8, 9]
+    },
+    {
+      "char": "剩",
+      "part": "刂",
+      "place": "right",
+      "hide": [10, 11]
+    },
+    {
+      "char": "功",
+      "part": "力",
+      "place": "right",
+      "hide": [3, 4],
+      "forms": {
+        "页": "项"
+      }
+    },
+    {
+      "char": "励",
+      "part": "力",
+      "place": "right",
+      "hide": [5, 6]
+    },
+    {
+      "char": "勇",
+      "part": "力",
+      "place": "bottom",
+      "hide": [7, 8]
+    },
+    {
+      "char": "取",
+      "part": "耳",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4, 5],
+      "forms": {
+        "木": "权",
+        "亻": "仅"
+      }
+    },
+    {
+      "char": "另",
+      "part": "口",
+      "place": "top",
+      "hide": [0, 1, 2],
+      "noMeaning": true,
+      "forms": {
+        "田": "男"
+      }
+    },
+    {
+      "char": "另",
+      "part": "力",
+      "place": "bottom",
+      "hide": [3, 4],
+      "noMeaning": true,
+      "forms": {
+        "木": "呆",
+        "巾": "吊"
+      }
+    },
+    {
+      "char": "台",
+      "part": "口",
+      "place": "bottom",
+      "hide": [2, 3, 4]
+    },
+    {
+      "char": "叶",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "钅": "针"
+      }
+    },
+    {
+      "char": "各",
+      "part": "口",
+      "place": "bottom",
+      "hide": [3, 4, 5],
+      "forms": {
+        "木": "条"
+      }
+    },
+    {
+      "char": "否",
+      "part": "口",
+      "place": "bottom",
+      "hide": [4, 5, 6]
+    },
+    {
+      "char": "吸",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "纟": "级",
+        "木": "极"
+      }
+    },
+    {
+      "char": "吹",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "冫": "次",
+        "车": "软"
+      }
+    },
+    {
+      "char": "味",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "呼",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "咳",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "讠": "该"
+      }
+    },
+    {
+      "char": "品",
+      "part": "口",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "售",
+      "part": "口",
+      "place": "bottom",
+      "hide": [8, 9, 10],
+      "forms": {
+        "木": "集"
+      }
+    },
+    {
+      "char": "喊",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "冫": "减"
+      }
+    },
+    {
+      "char": "嗯",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "嗽",
+      "part": "口",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "圾",
+      "part": "土",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "纟": "级",
+        "木": "极",
+        "口": "吸"
+      }
+    },
+    {
+      "char": "址",
+      "part": "土",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "垃",
+      "part": "土",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "亻": "位",
+        "扌": "拉"
+      }
+    },
+    {
+      "char": "基",
+      "part": "土",
+      "place": "bottom",
+      "hide": [8, 9, 10]
+    },
+    {
+      "char": "堂",
+      "part": "土",
+      "place": "bottom",
+      "hide": [8, 9, 10],
+      "forms": {
+        "巾": "常"
+      }
+    },
+    {
+      "char": "堵",
+      "part": "土",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "塑",
+      "part": "土",
+      "place": "bottom",
+      "hide": [10, 11, 12]
+    },
+    {
+      "char": "填",
+      "part": "土",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "钅": "镇"
+      }
+    },
+    {
+      "char": "增",
+      "part": "土",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "奋",
+      "part": "田",
+      "place": "bottom",
+      "hide": [3, 4, 5, 6, 7]
+    },
+    {
+      "char": "姑",
+      "part": "女",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "娘",
+      "part": "女",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "寄",
+      "part": "宀",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "富",
+      "part": "宀",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "察",
+      "part": "宀",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "帅",
+      "part": "巾",
+      "place": "right",
+      "hide": [2, 3, 4]
+    },
+    {
+      "char": "帽",
+      "part": "巾",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "幅",
+      "part": "巾",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "礻": "福"
+      }
+    },
+    {
+      "char": "幸",
+      "part": "土",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "待",
+      "part": "彳",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "讠": "诗"
+      }
+    },
+    {
+      "char": "律",
+      "part": "彳",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "忆",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "亻": "亿"
+      }
+    },
+    {
+      "char": "志",
+      "part": "心",
+      "place": "bottom",
+      "hide": [3, 4, 5, 6]
+    },
+    {
+      "char": "忽",
+      "part": "心",
+      "place": "bottom",
+      "hide": [4, 5, 6, 7]
+    },
+    {
+      "char": "怀",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "土": "坏",
+        "王": "环"
+      }
+    },
+    {
+      "char": "态",
+      "part": "心",
+      "place": "bottom",
+      "hide": [4, 5, 6, 7]
+    },
+    {
+      "char": "性",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "女": "姓",
+        "⺼": "胜"
+      }
+    },
+    {
+      "char": "恐",
+      "part": "心",
+      "place": "bottom",
+      "hide": [6, 7, 8, 9]
+    },
+    {
+      "char": "恼",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "悉",
+      "part": "心",
+      "place": "bottom",
+      "hide": [7, 8, 9, 10]
+    },
+    {
+      "char": "悔",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "氵": "海"
+      }
+    },
+    {
+      "char": "惊",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "日": "晾",
+        "冫": "凉"
+      }
+    },
+    {
+      "char": "惜",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "钅": "错",
+        "亻": "借"
+      }
+    },
+    {
+      "char": "愉",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "亻": "偷",
+        "车": "输"
+      }
+    },
+    {
+      "char": "懒",
+      "part": "忄",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "扔",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "亻": "仍"
+      }
+    },
+    {
+      "char": "扬",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "氵": "汤",
+        "⺼": "肠"
+      }
+    },
+    {
+      "char": "扰",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "批",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "技",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "木": "枝"
+      }
+    },
+    {
+      "char": "折",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "口": "听"
+      }
+    },
+    {
+      "char": "抬",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "氵": "治"
+      }
+    },
+    {
+      "char": "抱",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "饣": "饱",
+        "⻊": "跑",
+        "氵": "泡"
+      }
+    },
+    {
+      "char": "拉",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "亻": "位"
+      }
+    },
+    {
+      "char": "拒",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "⻊": "距"
+      }
+    },
+    {
+      "char": "招",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "拾",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "纟": "给",
+        "口": "哈"
+      }
+    },
+    {
+      "char": "挂",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "口": "哇"
+      }
+    },
+    {
+      "char": "指",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "按",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "授",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "掉",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "排",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "推",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "土": "堆",
+        "讠": "谁",
+        "冫": "准"
+      }
+    },
+    {
+      "char": "摄",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "播",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "操",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "擦",
+      "part": "扌",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "改",
+      "part": "攵",
+      "place": "right",
+      "hide": [3, 4, 5, 6]
+    },
+    {
+      "char": "效",
+      "part": "交",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "效",
+      "part": "攵",
+      "place": "right",
+      "hide": [6, 7, 8, 9]
+    },
+    {
+      "char": "敢",
+      "part": "攵",
+      "place": "right",
+      "hide": [7, 8, 9, 10]
+    },
+    {
+      "char": "散",
+      "part": "攵",
+      "place": "right",
+      "hide": [8, 9, 10, 11]
+    },
+    {
+      "char": "晨",
+      "part": "日",
+      "place": "top",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "普",
+      "part": "日",
+      "place": "bottom",
+      "hide": [8, 9, 10, 11]
+    },
+    {
+      "char": "景",
+      "part": "日",
+      "place": "top",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "暂",
+      "part": "日",
+      "place": "bottom",
+      "hide": [8, 9, 10, 11]
+    },
+    {
+      "char": "暑",
+      "part": "日",
+      "place": "top",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "暖",
+      "part": "日",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "材",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "村",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "日": "时",
+        "亻": "付"
+      }
+    },
+    {
+      "char": "松",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "染",
+      "part": "木",
+      "place": "bottom",
+      "hide": [5, 6, 7, 8]
+    },
+    {
+      "char": "柿",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "标",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "格",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "⻊": "路"
+      }
+    },
+    {
+      "char": "案",
+      "part": "木",
+      "place": "bottom",
+      "hide": [6, 7, 8, 9]
+    },
+    {
+      "char": "桥",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "桶",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "梦",
+      "part": "夕",
+      "place": "bottom",
+      "hide": [8, 9, 10]
+    },
+    {
+      "char": "棒",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "扌": "捧"
+      }
+    },
+    {
+      "char": "森",
+      "part": "木",
+      "place": "top",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "棵",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "讠": "课"
+      }
+    },
+    {
+      "char": "植",
+      "part": "木",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "亻": "值"
+      }
+    },
+    {
+      "char": "汁",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "钅": "针"
+      }
+    },
+    {
+      "char": "汗",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "⺼": "肝"
+      }
+    },
+    {
+      "char": "江",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "纟": "红"
+      }
+    },
+    {
+      "char": "污",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "汤",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "⺼": "肠"
+      }
+    },
+    {
+      "char": "油",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "扌": "抽"
+      }
+    },
+    {
+      "char": "泼",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "洋",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "木": "样"
+      }
+    },
+    {
+      "char": "洲",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "流",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "济",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "扌": "挤"
+      }
+    },
+    {
+      "char": "浪",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "消",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "禾": "稍"
+      }
+    },
+    {
+      "char": "深",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "温",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "漫",
+      "part": "氵",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "忄": "慢"
+      }
+    },
+    {
+      "char": "烟",
+      "part": "火",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "烤",
+      "part": "火",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "烦",
+      "part": "火",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "烦",
+      "part": "页",
+      "place": "right",
+      "hide": [4, 5, 6, 7, 8, 9]
+    },
+    {
+      "char": "熟",
+      "part": "灬",
+      "place": "bottom",
+      "hide": [11, 12, 13, 14]
+    },
+    {
+      "char": "省",
+      "part": "目",
+      "place": "bottom",
+      "hide": [4, 5, 6, 7, 8]
+    },
+    {
+      "char": "硕",
+      "part": "页",
+      "place": "right",
+      "hide": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "char": "社",
+      "part": "礻",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "口": "吐"
+      }
+    },
+    {
+      "char": "社",
+      "part": "土",
+      "place": "right",
+      "hide": [4, 5, 6]
+    },
+    {
+      "char": "祝",
+      "part": "礻",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "福",
+      "part": "礻",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "巾": "幅"
+      }
+    },
+    {
+      "char": "秀",
+      "part": "禾",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "科",
+      "part": "禾",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "秒",
+      "part": "禾",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4],
+      "forms": {
+        "女": "妙",
+        "口": "吵",
+        "扌": "抄",
+        "火": "炒"
+      }
+    },
+    {
+      "char": "积",
+      "part": "禾",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4],
+      "forms": {
+        "讠": "识"
+      }
+    },
+    {
+      "char": "程",
+      "part": "禾",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "稍",
+      "part": "禾",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "符",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "笨",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "签",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "管",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "篇",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "籍",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "约",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "约",
+      "part": "勺",
+      "place": "right",
+      "hide": [3, 4, 5],
+      "forms": {
+        "田": "细"
+      }
+    },
+    {
+      "char": "纪",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "讠": "记"
+      }
+    },
+    {
+      "char": "线",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "钅": "钱",
+        "氵": "浅"
+      }
+    },
+    {
+      "char": "组",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "禾": "租"
+      }
+    },
+    {
+      "char": "细",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "细",
+      "part": "田",
+      "place": "right",
+      "hide": [3, 4, 5, 6, 7],
+      "forms": {
+        "勺": "约"
+      }
+    },
+    {
+      "char": "绝",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "继",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "续",
+      "part": "纟",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "讠": "读"
+      }
+    },
+    {
+      "char": "职",
+      "part": "耳",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4, 5],
+      "forms": {
+        "讠": "识"
+      }
+    },
+    {
+      "char": "联",
+      "part": "耳",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "聘",
+      "part": "耳",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "肚",
+      "part": "⺼",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "口": "吐",
+        "礻": "社"
+      }
+    },
+    {
+      "char": "肚",
+      "part": "土",
+      "place": "right",
+      "hide": [4, 5, 6]
+    },
+    {
+      "char": "肤",
+      "part": "⺼",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "扌": "扶"
+      }
+    },
+    {
+      "char": "肯",
+      "part": "⺼",
+      "place": "bottom",
+      "hide": [4, 5, 6, 7]
+    },
+    {
+      "char": "背",
+      "part": "⺼",
+      "place": "bottom",
+      "hide": [5, 6, 7, 8]
+    },
+    {
+      "char": "胳",
+      "part": "⺼",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "⻊": "路"
+      }
+    },
+    {
+      "char": "脱",
+      "part": "⺼",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "讠": "说",
+        "禾": "税"
+      }
+    },
+    {
+      "char": "脾",
+      "part": "⺼",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "膊",
+      "part": "⺼",
+      "place": "left",
+      "hide": [0, 1, 2, 3]
+    },
+    {
+      "char": "膏",
+      "part": "⺼",
+      "place": "bottom",
+      "hide": [10, 11, 12, 13]
+    },
+    {
+      "char": "至",
+      "part": "土",
+      "place": "bottom",
+      "hide": [3, 4, 5]
+    },
+    {
+      "char": "艺",
+      "part": "艹",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "苦",
+      "part": "艹",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "获",
+      "part": "艹",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "萄",
+      "part": "艹",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "落",
+      "part": "艹",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "著",
+      "part": "艹",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "葡",
+      "part": "艹",
+      "place": "top",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "袜",
+      "part": "衤",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "计",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "钅": "针"
+      }
+    },
+    {
+      "char": "订",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "扌": "打",
+        "火": "灯"
+      }
+    },
+    {
+      "char": "讨",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "木": "村",
+        "日": "时",
+        "亻": "付"
+      }
+    },
+    {
+      "char": "许",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "论",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "车": "轮"
+      }
+    },
+    {
+      "char": "证",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "评",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "译",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "诚",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "土": "城"
+      }
+    },
+    {
+      "char": "详",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "木": "样"
+      }
+    },
+    {
+      "char": "误",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "谅",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "日": "晾",
+        "冫": "凉"
+      }
+    },
+    {
+      "char": "谈",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "氵": "淡"
+      }
+    },
+    {
+      "char": "谊",
+      "part": "讠",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "败",
+      "part": "攵",
+      "place": "right",
+      "hide": [4, 5, 6, 7],
+      "forms": {
+        "刂": "则"
+      }
+    },
+    {
+      "char": "距",
+      "part": "⻊",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4, 5, 6]
+    },
+    {
+      "char": "转",
+      "part": "车",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "亻": "传"
+      }
+    },
+    {
+      "char": "输",
+      "part": "车",
+      "place": "left",
+      "hide": [0, 1, 2, 3],
+      "forms": {
+        "亻": "偷"
+      }
+    },
+    {
+      "char": "郊",
+      "part": "交",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "郊",
+      "part": "阝",
+      "place": "right",
+      "hide": [6, 7]
+    },
+    {
+      "char": "部",
+      "part": "阝",
+      "place": "right",
+      "hide": [8, 9]
+    },
+    {
+      "char": "针",
+      "part": "钅",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "钢",
+      "part": "钅",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "钥",
+      "part": "钅",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4],
+      "forms": {
+        "阝": "阴"
+      }
+    },
+    {
+      "char": "键",
+      "part": "钅",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "镜",
+      "part": "钅",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "队",
+      "part": "阝",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "讠": "认"
+      }
+    },
+    {
+      "char": "际",
+      "part": "阝",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "降",
+      "part": "阝",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "险",
+      "part": "阝",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "扌": "捡",
+        "⺼": "脸"
+      }
+    },
+    {
+      "char": "陪",
+      "part": "阝",
+      "place": "left",
+      "hide": [0, 1],
+      "forms": {
+        "亻": "倍"
+      }
+    },
+    {
+      "char": "随",
+      "part": "阝",
+      "place": "left",
+      "hide": [0, 1]
+    },
+    {
+      "char": "项",
+      "part": "页",
+      "place": "right",
+      "hide": [3, 4, 5, 6, 7, 8]
+    },
+    {
+      "char": "顺",
+      "part": "页",
+      "place": "right",
+      "hide": [3, 4, 5, 6, 7, 8]
+    },
+    {
+      "char": "顿",
+      "part": "页",
+      "place": "right",
+      "hide": [4, 5, 6, 7, 8, 9]
+    },
+    {
+      "char": "预",
+      "part": "页",
+      "place": "right",
+      "hide": [4, 5, 6, 7, 8, 9]
+    },
+    {
+      "char": "频",
+      "part": "页",
+      "place": "right",
+      "hide": [7, 8, 9, 10, 11, 12]
+    },
+    {
+      "char": "饼",
+      "part": "饣",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "扌": "拼"
+      }
+    },
+    {
+      "char": "馒",
+      "part": "饣",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "忄": "慢"
+      }
+    },
+    {
+      "char": "骄",
+      "part": "马",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "木": "桥"
+      }
+    },
+    {
+      "char": "验",
+      "part": "马",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "forms": {
+        "扌": "捡",
+        "阝": "险",
+        "⺼": "脸"
+      }
+    }
+  ]
+}

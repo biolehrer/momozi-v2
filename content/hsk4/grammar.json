@@ -1,0 +1,169 @@
+{
+  "level": 4,
+  "grammar": [
+    {
+      "id": "h4-g01",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Das Studienjahr in China",
+      "summary": "Ein Studienjahr an einer chinesischen Uni hat zwei Semester. Dazwischen liegen die Winterferien um das Frühlingsfest und die langen Sommerferien.",
+      "explain": [
+        "Das erste Semester beginnt im September und endet im Januar. An der Peking-Universität etwa begann der Unterricht 2025 am 8. September; vom 29. Dezember bis 11. Januar wurde nur noch wiederholt und geprüft.",
+        "Danach kommen die Winterferien, 寒假 (hánjià), in die meist das Frühlingsfest fällt: an der Peking-Universität 2026 vom 12. Januar bis 1. März. Das zweite Semester geht von März bis Juli; nach den Prüfungen im Juni beginnen die Sommerferien, 暑假 (shǔjià).",
+        "In vielen Kursen gibt es eine Prüfung in der Mitte des Semesters, 期中考试, und eine am Ende, 期末考试. Viele Lehrkräfte schauen außerdem, wer da ist, und rufen dafür die Namen auf: 点名."
+      ],
+      "patterns": [
+        {
+          "form": "期中考试",
+          "de": "Prüfung in der Semestermitte"
+        },
+        {
+          "form": "期末考试",
+          "de": "Prüfung am Semesterende"
+        },
+        {
+          "form": "寒假 (hánjià)",
+          "de": "Winterferien"
+        },
+        {
+          "form": "暑假 (shǔjià)",
+          "de": "Sommerferien"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g02",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 304",
+      "title": "Loben und kritisieren: 老师表扬她很认真",
+      "summary": "Nach 表扬 „loben“ und 批评 „kritisieren“ steht die Person, dahinter, wofür: 老师表扬丽娜很认真。 Der Lehrer lobt Lena dafür, dass sie sehr gewissenhaft ist.",
+      "explain": [
+        "Die Person ist zugleich Objekt von 表扬 oder 批评 und Subjekt dessen, was folgt: Lena wird gelobt, und Lena ist gewissenhaft. Ein Wort für „weil“ oder „dafür, dass“ braucht es nicht.",
+        "Der Grund kann ein Adjektiv sein (很认真), ein Verb mit Objekt (帮助了别的同学), eine Verneinung (不写作业) oder ein Verb mit Ergänzung wie 考得很好 (kǎo de hěn hǎo). Oft steht 总是 davor, wenn jemand immer wieder dasselbe tut: 王老师批评我总是迟到。"
+      ],
+      "patterns": [
+        {
+          "form": "表扬 + Person + Grund",
+          "de": "jemanden loben, weil …"
+        },
+        {
+          "form": "批评 + Person + Grund",
+          "de": "jemanden kritisieren, weil …"
+        }
+      ],
+      "examples": [
+        "h4-l01-s22",
+        "h4-l01-s23",
+        "h4-l01-s24",
+        "h4-l01-s25"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g03",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 336",
+      "title": "Auch ohne: 不休息也要学完",
+      "summary": "不 … 也 … verbindet zwei Teile ohne Komma: Auch wenn das Erste nicht geschieht, gilt das Zweite. 我不休息也要学完这一课。 Ich lerne diese Lektion zu Ende, auch ohne Pause.",
+      "explain": [
+        "Im ersten Teil steht 不 mit einem Verb: Darauf verzichtet man, oder das tut man nicht gern. Im zweiten Teil steht 也 vor dem Verb, oft mit 要 oder 得 (děi): Das geschieht trotzdem.",
+        "So drückt man Entschlossenheit aus (我不睡觉也要写完) oder sagt jemandem, dass er etwas tun muss, ob er will oder nicht: 你不喜欢也得做 (nǐ bù xǐhuan yě děi zuò)."
+      ],
+      "patterns": [
+        {
+          "form": "不 + Verb + 也要 + Verb",
+          "de": "auch ohne …, (trotzdem) …"
+        },
+        {
+          "form": "不 + Verb + 也得 (yě děi) + Verb",
+          "de": "auch wenn nicht …, muss man …"
+        }
+      ],
+      "examples": [
+        "h4-l02-s22",
+        "h4-l02-s23",
+        "h4-l02-s24",
+        "h4-l02-s25"
+      ],
+      "pitfalls": [
+        "也 steht vor dem Verb des zweiten Teils, nicht am Satzanfang: 你不想去也要去, nicht 你不想去，也你要去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g04",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 312",
+      "title": "Einerseits, andererseits: 一方面 …, 另一方面 …",
+      "summary": "一方面 (yì fāngmiàn) …，另一方面 (lìng yì fāngmiàn) … nennt zwei Seiten einer Sache: einerseits …, andererseits …",
+      "explain": [
+        "Beide Teile gehören zum selben Thema. Oft sind es zwei Gründe oder zwei Aufgaben, die zusammen gelten: 一方面要学习，另一方面也要休息。",
+        "Die beiden Seiten können sich auch widersprechen. Dann steht im zweiten Teil gern 又 oder 也: 她一方面想读硕士，另一方面又担心学费太贵。",
+        "一方面 steht vor oder nach dem Subjekt, jeweils vor dem, was die Seite ausmacht. Den zweiten Teil leitet 另一方面 ein, mit 另 „anderer“."
+      ],
+      "patterns": [
+        {
+          "form": "一方面 …，另一方面 …",
+          "de": "einerseits …, andererseits …"
+        },
+        {
+          "form": "另一方面 + 也 / 又 …",
+          "de": "andererseits (auch, aber) …"
+        }
+      ],
+      "examples": [
+        "h4-l03-s22",
+        "h4-l03-s23",
+        "h4-l03-s24"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g05",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 325",
+      "title": "Sonst: 快去办，否则就晚了",
+      "summary": "否则 heißt „sonst, andernfalls“. Erst steht, was man tun soll, dann nach 否则, was passiert, wenn man es nicht tut: 快去办，否则就晚了。 Geh schnell hin und erledige es, sonst ist es zu spät.",
+      "explain": [
+        "Der erste Teil ist meist eine Bitte, ein Rat oder eine Pflicht (快去, 要准备好, 得多穿一点儿 (děi duō chuān yìdiǎnr)). Der zweite Teil beginnt mit 否则 und nennt die Folge, oft mit 就 oder 会.",
+        "否则 klingt etwas förmlicher als das deutsche „sonst“. Man hört es aber auch im Alltag, etwa wenn Eltern ihren Kindern etwas raten."
+      ],
+      "patterns": [
+        {
+          "form": "…，否则 + 就 …",
+          "de": "…, sonst …"
+        },
+        {
+          "form": "…，否则 + 会 …",
+          "de": "…, sonst wird …"
+        }
+      ],
+      "examples": [
+        "h4-l04-s22",
+        "h4-l04-s23",
+        "h4-l04-s24"
+      ],
+      "pitfalls": [
+        "否则 steht am Anfang des zweiten Teils, nach dem Komma, nicht im ersten."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    }
+  ]
+}
