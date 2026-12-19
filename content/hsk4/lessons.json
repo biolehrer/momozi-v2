@@ -7819,6 +7819,1184 @@
           "after": "h4-cv07"
         }
       ]
+    },
+    {
+      "id": "h4-u08",
+      "title": "Weniger Müll",
+      "icon": "sprout",
+      "goal": "Du lernst, über Müll, Einkaufen, Natur, Luft und Umweltschutz zu sprechen und Gründe und Folgen zu nennen.",
+      "lessons": [
+        {
+          "id": "h4-l34",
+          "title": "Müll trennen",
+          "goal": "Du kannst über Müll und Vorschriften sprechen, sagen, wohin etwas gehört, und wer zuständig ist.",
+          "scene": "Die Wohnanlage macht neue Regeln für den Müll. Nicht alle machen mit.",
+          "kind": "neu",
+          "words": [
+            "垃圾|la1 ji1",
+            "扔|reng1",
+            "桶|tong3",
+            "塑料|su4 liao4",
+            "分为|fen1 wei2",
+            "例如|li4 ru2",
+            "正确|zheng4 que4",
+            "规定|gui1 ding4",
+            "管|guan3",
+            "区|qu1",
+            "将|jiang1",
+            "由|you2"
+          ],
+          "grammar": [
+            "h4-g180",
+            "h4-g181"
+          ],
+          "sentences": [
+            "h4-l34-s01",
+            "h4-l34-s02",
+            "h4-l34-s03",
+            "h4-l34-s04",
+            "h4-l34-s08",
+            "h4-l34-s09",
+            "h4-l34-s10",
+            "h4-l34-s11",
+            "h4-l34-s15",
+            "h4-l34-s16",
+            "h4-l34-s17",
+            "h4-l34-s18",
+            "h4-l34-s22",
+            "h4-l34-s23",
+            "h4-l34-s24",
+            "h4-l34-s25",
+            "h4-l34-s29",
+            "h4-l34-s30",
+            "h4-l34-s31",
+            "h4-l34-s32",
+            "h4-l34-s33",
+            "h4-l34-s34",
+            "h4-l34-s36",
+            "h4-l34-s37",
+            "h4-l34-s38"
+          ],
+          "practice": [
+            "h4-l34-s05",
+            "h4-l34-s06",
+            "h4-l34-s07",
+            "h4-l34-s12",
+            "h4-l34-s13",
+            "h4-l34-s14",
+            "h4-l34-s19",
+            "h4-l34-s20",
+            "h4-l34-s21",
+            "h4-l34-s26",
+            "h4-l34-s27",
+            "h4-l34-s28",
+            "h4-l34-s35",
+            "h4-l34-s39",
+            "h4-l34-s40",
+            "h4-l34-s41",
+            "h4-l34-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l34-v01",
+            "h4-l34-v02",
+            "h4-l34-v03"
+          ],
+          "write": [
+            "印象|yin4 xiang4",
+            "普遍|pu3 bian4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l34-s24",
+              "gap": 1,
+              "wrong": [
+                "分为|fen1 wei2",
+                "例如|li4 ru2"
+              ]
+            },
+            {
+              "s": "h4-l34-s31",
+              "gap": 1,
+              "wrong": [
+                "由|you2",
+                "往|wang3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "垃圾|la1 ji1",
+                "扔|reng1",
+                "桶|tong3"
+              ],
+              "sentences": [
+                "h4-l34-s01",
+                "h4-l34-s02",
+                "h4-l34-s03",
+                "h4-l34-s04"
+              ],
+              "practice": [
+                "h4-l34-s05",
+                "h4-l34-s06",
+                "h4-l34-s07"
+              ],
+              "variants": [
+                "h4-l34-v01"
+              ]
+            },
+            {
+              "words": [
+                "塑料|su4 liao4",
+                "分为|fen1 wei2",
+                "例如|li4 ru2"
+              ],
+              "sentences": [
+                "h4-l34-s08",
+                "h4-l34-s09",
+                "h4-l34-s10",
+                "h4-l34-s11"
+              ],
+              "practice": [
+                "h4-l34-s12",
+                "h4-l34-s13",
+                "h4-l34-s14"
+              ]
+            },
+            {
+              "words": [
+                "正确|zheng4 que4"
+              ],
+              "grammar": [
+                "h4-g180"
+              ],
+              "sentences": [
+                "h4-l34-s15",
+                "h4-l34-s16",
+                "h4-l34-s17",
+                "h4-l34-s18"
+              ],
+              "practice": [
+                "h4-l34-s19",
+                "h4-l34-s20",
+                "h4-l34-s21"
+              ]
+            },
+            {
+              "words": [
+                "规定|gui1 ding4",
+                "管|guan3",
+                "区|qu1"
+              ],
+              "sentences": [
+                "h4-l34-s22",
+                "h4-l34-s23",
+                "h4-l34-s24",
+                "h4-l34-s25"
+              ],
+              "practice": [
+                "h4-l34-s26",
+                "h4-l34-s27",
+                "h4-l34-s28"
+              ],
+              "variants": [
+                "h4-l34-v02"
+              ]
+            },
+            {
+              "words": [
+                "将|jiang1",
+                "由|you2"
+              ],
+              "grammar": [
+                "h4-g181"
+              ],
+              "sentences": [
+                "h4-l34-s29",
+                "h4-l34-s30",
+                "h4-l34-s31",
+                "h4-l34-s32",
+                "h4-l34-s33",
+                "h4-l34-s34"
+              ],
+              "practice": [
+                "h4-l34-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l34-s36",
+                "h4-l34-s37",
+                "h4-l34-s38"
+              ],
+              "practice": [
+                "h4-l34-s39",
+                "h4-l34-s40",
+                "h4-l34-s41",
+                "h4-l34-s42"
+              ],
+              "variants": [
+                "h4-l34-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st22",
+          "title": "Neue Regeln für den Müll",
+          "goal": "Du liest einen Aushang und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l35",
+          "title": "Ohne Plastiktüte",
+          "goal": "Du kannst über Einkaufen, Sparen und Verschwendung sprechen und mit 不管 „egal, …“ sagen.",
+          "scene": "Xinyi kauft nur noch mit eigener Tasche ein. Haoran nimmt weiter überall Tüten.",
+          "kind": "neu",
+          "words": [
+            "购物|gou4 wu4",
+            "节约|jie2 yue1",
+            "浪费|lang4 fei4",
+            "不管|bu4 guan3",
+            "减少|jian3 shao3",
+            "减|jian3",
+            "好处|hao3 chu4",
+            "坏处|huai4 chu4",
+            "剩|sheng4",
+            "顺便|shun4 bian4",
+            "缺|que1"
+          ],
+          "grammar": [
+            "h4-g182",
+            "h4-g183"
+          ],
+          "sentences": [
+            "h4-l35-s01",
+            "h4-l35-s02",
+            "h4-l35-s03",
+            "h4-l35-s04",
+            "h4-l35-s08",
+            "h4-l35-s09",
+            "h4-l35-s10",
+            "h4-l35-s11",
+            "h4-l35-s14",
+            "h4-l35-s15",
+            "h4-l35-s16",
+            "h4-l35-s17",
+            "h4-l35-s21",
+            "h4-l35-s22",
+            "h4-l35-s23",
+            "h4-l35-s24",
+            "h4-l35-s28",
+            "h4-l35-s29",
+            "h4-l35-s30"
+          ],
+          "practice": [
+            "h4-l35-s05",
+            "h4-l35-s06",
+            "h4-l35-s07",
+            "h4-l35-s12",
+            "h4-l35-s13",
+            "h4-l35-s18",
+            "h4-l35-s19",
+            "h4-l35-s20",
+            "h4-l35-s25",
+            "h4-l35-s26",
+            "h4-l35-s27",
+            "h4-l35-s31",
+            "h4-l35-s32",
+            "h4-l35-s33",
+            "h4-l35-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l35-v01",
+            "h4-l35-v02",
+            "h4-l35-v03"
+          ],
+          "write": [
+            "资料|zi1 liao4",
+            "经验|jing1 yan4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l35-s09",
+              "gap": 0,
+              "wrong": [
+                "尽管|jin3 guan3",
+                "例如|li4 ru2"
+              ]
+            },
+            {
+              "s": "h4-l35-s22",
+              "gap": 3,
+              "wrong": [
+                "例如|li4 ru2",
+                "正确|zheng4 que4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "购物|gou4 wu4",
+                "节约|jie2 yue1",
+                "浪费|lang4 fei4"
+              ],
+              "sentences": [
+                "h4-l35-s01",
+                "h4-l35-s02",
+                "h4-l35-s03",
+                "h4-l35-s04"
+              ],
+              "practice": [
+                "h4-l35-s05",
+                "h4-l35-s06",
+                "h4-l35-s07"
+              ],
+              "variants": [
+                "h4-l35-v01"
+              ]
+            },
+            {
+              "words": [
+                "不管|bu4 guan3"
+              ],
+              "grammar": [
+                "h4-g182"
+              ],
+              "sentences": [
+                "h4-l35-s08",
+                "h4-l35-s09",
+                "h4-l35-s10",
+                "h4-l35-s11"
+              ],
+              "practice": [
+                "h4-l35-s12",
+                "h4-l35-s13"
+              ]
+            },
+            {
+              "words": [
+                "减少|jian3 shao3",
+                "减|jian3",
+                "好处|hao3 chu4",
+                "坏处|huai4 chu4"
+              ],
+              "sentences": [
+                "h4-l35-s14",
+                "h4-l35-s15",
+                "h4-l35-s16",
+                "h4-l35-s17"
+              ],
+              "practice": [
+                "h4-l35-s18",
+                "h4-l35-s19",
+                "h4-l35-s20"
+              ],
+              "variants": [
+                "h4-l35-v02"
+              ]
+            },
+            {
+              "words": [
+                "剩|sheng4",
+                "顺便|shun4 bian4",
+                "缺|que1"
+              ],
+              "grammar": [
+                "h4-g183"
+              ],
+              "sentences": [
+                "h4-l35-s21",
+                "h4-l35-s22",
+                "h4-l35-s23",
+                "h4-l35-s24"
+              ],
+              "practice": [
+                "h4-l35-s25",
+                "h4-l35-s26",
+                "h4-l35-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l35-s28",
+                "h4-l35-s29",
+                "h4-l35-s30"
+              ],
+              "practice": [
+                "h4-l35-s31",
+                "h4-l35-s32",
+                "h4-l35-s33",
+                "h4-l35-s34"
+              ],
+              "variants": [
+                "h4-l35-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc08",
+          "title": "Hundertdreißig Tüten",
+          "goal": "Du hörst, wie Haoran seine Plastiktüten zählt, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l36",
+          "title": "Bäume pflanzen",
+          "goal": "Du kannst über Natur, Pflanzen und eine Aktion sprechen und Bäume und Säcke zählen.",
+          "scene": "Am Wochenende pflanzen Freiwillige Bäume am Stadtrand.",
+          "kind": "neu",
+          "words": [
+            "种|zhong4",
+            "活动|huo2 dong4",
+            "加入|jia1 ru4",
+            "郊区|jiao1 qu1",
+            "植物|zhi2 wu4",
+            "自然|zi4 ran2",
+            "棵|ke1",
+            "土|tu3",
+            "树林|shu4 lin2",
+            "森林|sen1 lin2",
+            "叶子|ye4 zi5",
+            "用来|yong4 lai2"
+          ],
+          "grammar": [
+            "h4-g184"
+          ],
+          "sentences": [
+            "h4-l36-s01",
+            "h4-l36-s02",
+            "h4-l36-s03",
+            "h4-l36-s04",
+            "h4-l36-s08",
+            "h4-l36-s09",
+            "h4-l36-s10",
+            "h4-l36-s11",
+            "h4-l36-s15",
+            "h4-l36-s16",
+            "h4-l36-s17",
+            "h4-l36-s18",
+            "h4-l36-s22",
+            "h4-l36-s23",
+            "h4-l36-s24",
+            "h4-l36-s25",
+            "h4-l36-s29",
+            "h4-l36-s30",
+            "h4-l36-s31"
+          ],
+          "practice": [
+            "h4-l36-s05",
+            "h4-l36-s06",
+            "h4-l36-s07",
+            "h4-l36-s12",
+            "h4-l36-s13",
+            "h4-l36-s14",
+            "h4-l36-s19",
+            "h4-l36-s20",
+            "h4-l36-s21",
+            "h4-l36-s26",
+            "h4-l36-s27",
+            "h4-l36-s28",
+            "h4-l36-s32",
+            "h4-l36-s33",
+            "h4-l36-s34",
+            "h4-l36-s35"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l36-v01",
+            "h4-l36-v02"
+          ],
+          "write": [
+            "性格|xing4 ge2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l36-s15",
+              "gap": 6,
+              "wrong": [
+                "辆|liang4",
+                "本|ben3"
+              ]
+            },
+            {
+              "s": "h4-l36-s25",
+              "gap": 3,
+              "wrong": [
+                "加入|jia1 ru4",
+                "例如|li4 ru2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "种|zhong4",
+                "活动|huo2 dong4",
+                "加入|jia1 ru4",
+                "郊区|jiao1 qu1"
+              ],
+              "sentences": [
+                "h4-l36-s01",
+                "h4-l36-s02",
+                "h4-l36-s03",
+                "h4-l36-s04"
+              ],
+              "practice": [
+                "h4-l36-s05",
+                "h4-l36-s06",
+                "h4-l36-s07"
+              ],
+              "variants": [
+                "h4-l36-v01"
+              ]
+            },
+            {
+              "words": [
+                "植物|zhi2 wu4",
+                "自然|zi4 ran2"
+              ],
+              "sentences": [
+                "h4-l36-s08",
+                "h4-l36-s09",
+                "h4-l36-s10",
+                "h4-l36-s11"
+              ],
+              "practice": [
+                "h4-l36-s12",
+                "h4-l36-s13",
+                "h4-l36-s14"
+              ]
+            },
+            {
+              "words": [
+                "棵|ke1",
+                "土|tu3"
+              ],
+              "grammar": [
+                "h4-g184"
+              ],
+              "sentences": [
+                "h4-l36-s15",
+                "h4-l36-s16",
+                "h4-l36-s17",
+                "h4-l36-s18"
+              ],
+              "practice": [
+                "h4-l36-s19",
+                "h4-l36-s20",
+                "h4-l36-s21"
+              ]
+            },
+            {
+              "words": [
+                "树林|shu4 lin2",
+                "森林|sen1 lin2",
+                "叶子|ye4 zi5",
+                "用来|yong4 lai2"
+              ],
+              "sentences": [
+                "h4-l36-s22",
+                "h4-l36-s23",
+                "h4-l36-s24",
+                "h4-l36-s25"
+              ],
+              "practice": [
+                "h4-l36-s26",
+                "h4-l36-s27",
+                "h4-l36-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l36-s29",
+                "h4-l36-s30",
+                "h4-l36-s31"
+              ],
+              "practice": [
+                "h4-l36-s32",
+                "h4-l36-s33",
+                "h4-l36-s34",
+                "h4-l36-s35"
+              ],
+              "variants": [
+                "h4-l36-v02"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st08",
+          "title": "Nächstes Jahr",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr08",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Müll trennen“, „Ohne Plastiktüte“ und „Bäume pflanzen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l37",
+          "title": "Schlechte Luft",
+          "goal": "Du kannst über Luft, Verschmutzung und Gefahren sprechen und mit 由于 Gründe nennen.",
+          "scene": "Ein Tag mit sehr schlechter Luft. Haoran will trotzdem draußen laufen.",
+          "kind": "neu",
+          "words": [
+            "空气|kong1 qi4",
+            "污染|wu1 ran3",
+            "严重|yan2 zhong4",
+            "危险|wei1 xian3",
+            "吸|xi1",
+            "烟|yan1",
+            "由于|you2 yu2",
+            "引起|yin3 qi3",
+            "产生|chan3 sheng1",
+            "大量|da4 liang4",
+            "少量|shao3 liang4",
+            "远离|yuan3 li2"
+          ],
+          "grammar": [
+            "h4-g185"
+          ],
+          "sentences": [
+            "h4-l37-s01",
+            "h4-l37-s02",
+            "h4-l37-s03",
+            "h4-l37-s04",
+            "h4-l37-s08",
+            "h4-l37-s09",
+            "h4-l37-s10",
+            "h4-l37-s11",
+            "h4-l37-s15",
+            "h4-l37-s16",
+            "h4-l37-s17",
+            "h4-l37-s18",
+            "h4-l37-s19",
+            "h4-l37-s22",
+            "h4-l37-s23",
+            "h4-l37-s24",
+            "h4-l37-s25",
+            "h4-l37-s29",
+            "h4-l37-s30",
+            "h4-l37-s31"
+          ],
+          "practice": [
+            "h4-l37-s05",
+            "h4-l37-s06",
+            "h4-l37-s07",
+            "h4-l37-s12",
+            "h4-l37-s13",
+            "h4-l37-s14",
+            "h4-l37-s20",
+            "h4-l37-s21",
+            "h4-l37-s26",
+            "h4-l37-s27",
+            "h4-l37-s28",
+            "h4-l37-s32",
+            "h4-l37-s33",
+            "h4-l37-s34",
+            "h4-l37-s35"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l37-v01",
+            "h4-l37-v02",
+            "h4-l37-v03"
+          ],
+          "write": [
+            "流利|liu2 li4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l37-s16",
+              "gap": 0,
+              "wrong": [
+                "由|you2",
+                "例如|li4 ru2"
+              ]
+            },
+            {
+              "s": "h4-l37-s24",
+              "gap": 4,
+              "wrong": [
+                "产生|chan3 sheng1",
+                "引起|yin3 qi3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "空气|kong1 qi4",
+                "污染|wu1 ran3",
+                "严重|yan2 zhong4"
+              ],
+              "sentences": [
+                "h4-l37-s01",
+                "h4-l37-s02",
+                "h4-l37-s03",
+                "h4-l37-s04"
+              ],
+              "practice": [
+                "h4-l37-s05",
+                "h4-l37-s06",
+                "h4-l37-s07"
+              ],
+              "variants": [
+                "h4-l37-v01"
+              ]
+            },
+            {
+              "words": [
+                "危险|wei1 xian3",
+                "吸|xi1",
+                "烟|yan1"
+              ],
+              "sentences": [
+                "h4-l37-s08",
+                "h4-l37-s09",
+                "h4-l37-s10",
+                "h4-l37-s11"
+              ],
+              "practice": [
+                "h4-l37-s12",
+                "h4-l37-s13",
+                "h4-l37-s14"
+              ],
+              "variants": [
+                "h4-l37-v02"
+              ]
+            },
+            {
+              "words": [
+                "由于|you2 yu2",
+                "引起|yin3 qi3"
+              ],
+              "grammar": [
+                "h4-g185"
+              ],
+              "sentences": [
+                "h4-l37-s15",
+                "h4-l37-s16",
+                "h4-l37-s17",
+                "h4-l37-s18",
+                "h4-l37-s19"
+              ],
+              "practice": [
+                "h4-l37-s20",
+                "h4-l37-s21"
+              ]
+            },
+            {
+              "words": [
+                "产生|chan3 sheng1",
+                "大量|da4 liang4",
+                "少量|shao3 liang4",
+                "远离|yuan3 li2"
+              ],
+              "sentences": [
+                "h4-l37-s22",
+                "h4-l37-s23",
+                "h4-l37-s24",
+                "h4-l37-s25"
+              ],
+              "practice": [
+                "h4-l37-s26",
+                "h4-l37-s27",
+                "h4-l37-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l37-s29",
+                "h4-l37-s30",
+                "h4-l37-s31"
+              ],
+              "practice": [
+                "h4-l37-s32",
+                "h4-l37-s33",
+                "h4-l37-s34",
+                "h4-l37-s35"
+              ],
+              "variants": [
+                "h4-l37-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv08",
+          "title": "Zwanzig Stockwerke",
+          "goal": "Du spielst Lena und überlegst mit Haoran, wo er trotz schlechter Luft laufen kann.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l38",
+          "title": "Für die Erde",
+          "goal": "Du kannst über Umweltschutz, Klima und Wirkungen sprechen und mit 由于 … 因此 Folgen nennen.",
+          "scene": "An der Uni gibt es eine Woche für den Umweltschutz.",
+          "kind": "neu",
+          "words": [
+            "环保|huan2 bao3",
+            "保护|bao3 hu4",
+            "地球|di4 qiu2",
+            "全球|quan2 qiu2",
+            "气候|qi4 hou4",
+            "海洋|hai3 yang2",
+            "因此|yin1 ci3",
+            "起到|qi3 dao4",
+            "作用|zuo4 yong4",
+            "降低|jiang4 di1",
+            "下降|xia4 jiang4",
+            "公共|gong1 gong4"
+          ],
+          "grammar": [
+            "h4-g186"
+          ],
+          "sentences": [
+            "h4-l38-s01",
+            "h4-l38-s02",
+            "h4-l38-s03",
+            "h4-l38-s04",
+            "h4-l38-s08",
+            "h4-l38-s09",
+            "h4-l38-s10",
+            "h4-l38-s11",
+            "h4-l38-s15",
+            "h4-l38-s16",
+            "h4-l38-s17",
+            "h4-l38-s18",
+            "h4-l38-s21",
+            "h4-l38-s22",
+            "h4-l38-s23",
+            "h4-l38-s24",
+            "h4-l38-s28",
+            "h4-l38-s29",
+            "h4-l38-s30",
+            "h4-l38-s33",
+            "h4-l38-s34",
+            "h4-l38-s35"
+          ],
+          "practice": [
+            "h4-l38-s05",
+            "h4-l38-s06",
+            "h4-l38-s07",
+            "h4-l38-s12",
+            "h4-l38-s13",
+            "h4-l38-s14",
+            "h4-l38-s19",
+            "h4-l38-s20",
+            "h4-l38-s25",
+            "h4-l38-s26",
+            "h4-l38-s27",
+            "h4-l38-s31",
+            "h4-l38-s32",
+            "h4-l38-s36",
+            "h4-l38-s37",
+            "h4-l38-s38",
+            "h4-l38-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l38-v01",
+            "h4-l38-v02",
+            "h4-l38-v03"
+          ],
+          "write": [
+            "以内|yi3 nei4",
+            "正确|zheng4 que4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l38-s15",
+              "gap": 5,
+              "wrong": [
+                "由于|you2 yu2",
+                "例如|li4 ru2"
+              ]
+            },
+            {
+              "s": "h4-l38-s22",
+              "gap": 7,
+              "wrong": [
+                "活动|huo2 dong4",
+                "规定|gui1 ding4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "环保|huan2 bao3",
+                "保护|bao3 hu4",
+                "地球|di4 qiu2"
+              ],
+              "sentences": [
+                "h4-l38-s01",
+                "h4-l38-s02",
+                "h4-l38-s03",
+                "h4-l38-s04"
+              ],
+              "practice": [
+                "h4-l38-s05",
+                "h4-l38-s06",
+                "h4-l38-s07"
+              ],
+              "variants": [
+                "h4-l38-v01"
+              ]
+            },
+            {
+              "words": [
+                "全球|quan2 qiu2",
+                "气候|qi4 hou4",
+                "海洋|hai3 yang2"
+              ],
+              "sentences": [
+                "h4-l38-s08",
+                "h4-l38-s09",
+                "h4-l38-s10",
+                "h4-l38-s11"
+              ],
+              "practice": [
+                "h4-l38-s12",
+                "h4-l38-s13",
+                "h4-l38-s14"
+              ]
+            },
+            {
+              "words": [
+                "因此|yin1 ci3"
+              ],
+              "grammar": [
+                "h4-g186"
+              ],
+              "sentences": [
+                "h4-l38-s15",
+                "h4-l38-s16",
+                "h4-l38-s17",
+                "h4-l38-s18"
+              ],
+              "practice": [
+                "h4-l38-s19",
+                "h4-l38-s20"
+              ]
+            },
+            {
+              "words": [
+                "起到|qi3 dao4",
+                "作用|zuo4 yong4",
+                "降低|jiang4 di1",
+                "下降|xia4 jiang4"
+              ],
+              "sentences": [
+                "h4-l38-s21",
+                "h4-l38-s22",
+                "h4-l38-s23",
+                "h4-l38-s24"
+              ],
+              "practice": [
+                "h4-l38-s25",
+                "h4-l38-s26",
+                "h4-l38-s27"
+              ],
+              "variants": [
+                "h4-l38-v02"
+              ]
+            },
+            {
+              "words": [
+                "公共|gong1 gong4"
+              ],
+              "sentences": [
+                "h4-l38-s28",
+                "h4-l38-s29",
+                "h4-l38-s30"
+              ],
+              "practice": [
+                "h4-l38-s31",
+                "h4-l38-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l38-s33",
+                "h4-l38-s34",
+                "h4-l38-s35"
+              ],
+              "practice": [
+                "h4-l38-s36",
+                "h4-l38-s37",
+                "h4-l38-s38",
+                "h4-l38-s39"
+              ],
+              "variants": [
+                "h4-l38-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t08",
+          "title": "Test: Weniger Müll",
+          "goal": "Du zeigst, dass du über Müll, Einkaufen, Natur, Luft und Umwelt sprechen und Sätze mit 不管, 由于 und 因此 bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l34-s02",
+            "h4-l34-s09",
+            "h4-l34-s16",
+            "h4-l34-s22",
+            "h4-l34-s30",
+            "h4-l34-s38",
+            "h4-l35-s03",
+            "h4-l35-s08",
+            "h4-l35-s10",
+            "h4-l35-s16",
+            "h4-l35-s22",
+            "h4-l35-s30",
+            "h4-l36-s02",
+            "h4-l36-s10",
+            "h4-l36-s15",
+            "h4-l36-s16",
+            "h4-l36-s25",
+            "h4-l36-s31",
+            "h4-l37-s02",
+            "h4-l37-s09",
+            "h4-l37-s15",
+            "h4-l37-s17",
+            "h4-l37-s24",
+            "h4-l37-s30",
+            "h4-l38-s03",
+            "h4-l38-s09",
+            "h4-l38-s16",
+            "h4-l38-s18",
+            "h4-l38-s22",
+            "h4-l38-s29"
+          ],
+          "write": [
+            "印象|yin4 xiang4",
+            "普遍|pu3 bian4",
+            "资料|zi1 liao4",
+            "经验|jing1 yan4",
+            "性格|xing4 ge2",
+            "流利|liu2 li4",
+            "以内|yi3 nei4",
+            "正确|zheng4 que4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l34-s02",
+                "h4-l34-s09",
+                "h4-l34-s16",
+                "h4-l34-s22",
+                "h4-l34-s30",
+                "h4-l34-s38",
+                "h4-l35-s03",
+                "h4-l35-s08"
+              ]
+            },
+            {
+              "review": [
+                "h4-l35-s10",
+                "h4-l35-s16",
+                "h4-l35-s22",
+                "h4-l35-s30",
+                "h4-l36-s02",
+                "h4-l36-s10",
+                "h4-l36-s15",
+                "h4-l36-s16"
+              ]
+            },
+            {
+              "review": [
+                "h4-l36-s25",
+                "h4-l36-s31",
+                "h4-l37-s02",
+                "h4-l37-s09",
+                "h4-l37-s15",
+                "h4-l37-s17",
+                "h4-l37-s24",
+                "h4-l37-s30"
+              ]
+            },
+            {
+              "review": [
+                "h4-l38-s03",
+                "h4-l38-s09",
+                "h4-l38-s16",
+                "h4-l38-s18",
+                "h4-l38-s22",
+                "h4-l38-s29"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-pc08-zeichen",
+          "after": "h4-pc08"
+        },
+        {
+          "id": "h4-u08-zeichen",
+          "after": "h4-l38"
+        }
+      ]
     }
   ]
 }

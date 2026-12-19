@@ -3781,6 +3781,558 @@
       }
     },
     {
+      "id": "h4-st08",
+      "title": "Nächstes Jahr",
+      "scene": "Beim Bäumepflanzen am Stadtrand hängt jeder einen Zettel an seinen Baum.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st08-01",
+          "zh": "星期六早上，丽娜、欣怡、浩然和晓雨坐了一个多小时的车，到了郊区。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "早上|zao3 shang5",
+            "丽娜|li4 na4",
+            "欣怡|xin1 yi2",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "坐|zuo4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "的|de5",
+            "车|che1",
+            "到|dao4",
+            "了|le5",
+            "郊区|jiao1 qu1"
+          ],
+          "spoken": "xing1 qi1/liu4/zao3 shang5 , li4 na4 , xin1 yi2 , hao4 ran2/he2/xiao2 yu3/zuo4/le5/yi2/ge5/duo1/xiao3 shi2/de5/che1 , dao4/le5/jiao1 qu1 .",
+          "de": "Am Samstagmorgen fahren Lena, Xinyi, Haoran und Xiaoyu über eine Stunde lang an den Stadtrand.",
+          "lit": "Samstagmorgen sind Lena, Xinyi, Haoran und Xiaoyu über eine Stunde mit dem Auto gefahren und am Stadtrand angekommen."
+        },
+        {
+          "id": "h4-st08-02",
+          "zh": "学校的种树活动有一百多个人加入，大家要在一座小山上种树。",
+          "words": [
+            "学校|xue2 xiao4",
+            "的|de5",
+            "种|zhong4",
+            "树|shu4",
+            "活动|huo2 dong4",
+            "有|you3",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "个|ge4",
+            "人|ren2",
+            "加入|jia1 ru4",
+            "大家|da4 jia1",
+            "要|yao4",
+            "在|zai4",
+            "一|yi1",
+            "座|zuo4",
+            "小|xiao3",
+            "山|shan1",
+            "上|shang4",
+            "种|zhong4",
+            "树|shu4"
+          ],
+          "spoken": "xue2 xiao4/de5/zhong4/shu4/huo2 dong4/you3/yi4/bai3/duo1/ge5/ren2/jia1 ru4 , da4 jia1/yao4/zai4/yi2/zuo4/xiao3/shan1/shang4/zhong4/shu4 .",
+          "de": "Bei der Pflanzaktion der Uni machen über hundert Leute mit; sie pflanzen Bäume auf einem kleinen Hügel.",
+          "lit": "Der Baumpflanzaktion der Schule haben sich über hundert Leute angeschlossen, alle sollen auf einem kleinen Berg Bäume pflanzen."
+        },
+        {
+          "id": "h4-st08-03",
+          "zh": "每个人种三棵树，种完以后，可以在树上挂一张小纸，写上自己的名字和一个希望。",
+          "words": [
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "种|zhong4",
+            "三|san1",
+            "棵|ke1",
+            "树|shu4",
+            "种|zhong4",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "可以|ke3 yi3",
+            "在|zai4",
+            "树|shu4",
+            "上|shang4",
+            "挂|gua4",
+            "一|yi1",
+            "张|zhang1",
+            "小|xiao3",
+            "纸|zhi3",
+            "写|xie3",
+            "上|shang4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "和|he2",
+            "一|yi1",
+            "个|ge4",
+            "希望|xi1 wang4"
+          ],
+          "spoken": "mei3/ge5/ren2/zhong4/san1/ke1/shu4 , zhong4/wan2/yi3 hou4 , ke2 yi3/zai4/shu4/shang5/gua4/yi4/zhang1/xiao2/zhi3 , xie3/shang4/zi4 ji3/de5/ming2 zi5/he2/yi2/ge5/xi1 wang4 .",
+          "de": "Jeder pflanzt drei Bäume und darf danach einen kleinen Zettel an den Baum hängen, mit seinem Namen und einem Wunsch.",
+          "lit": "Jeder Mensch pflanzt drei Bäume; nachdem man fertig gepflanzt hat, kann man an den Baum einen kleinen Zettel hängen und den eigenen Namen und einen Wunsch daraufschreiben."
+        },
+        {
+          "id": "h4-st08-04",
+          "para": true,
+          "zh": "浩然一个人提了很多土，走得很快，想让晓雨看看他有多厉害。",
+          "words": [
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "提|ti2",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "土|tu3",
+            "走|zou3",
+            "得|de5",
+            "很|hen3",
+            "快|kuai4",
+            "想|xiang3",
+            "让|rang4",
+            "晓雨|xiao3 yu3",
+            "看看|kan4 kan5",
+            "他|ta1",
+            "有|you3",
+            "多|duo1",
+            "厉害|li4 hai5"
+          ],
+          "spoken": "hao4 ran2/yi2/ge5/ren2/ti2/le5/hen3/duo1/tu3 , zou3/de5/hen3/kuai4 , xiang3/rang4/xiao2 yu3/kan4 kan5/ta1/you3/duo1/li4 hai5 .",
+          "de": "Haoran trägt allein jede Menge Erde und geht sehr schnell; Xiaoyu soll sehen, wie stark er ist.",
+          "lit": "Haoran allein hat viel Erde getragen und ist sehr schnell gegangen, er will Xiaoyu sehen lassen, wie toll er ist."
+        },
+        {
+          "id": "h4-st08-05",
+          "zh": "可是到了山上，他已经累得不想说话了。",
+          "words": [
+            "可是|ke3 shi4",
+            "到|dao4",
+            "了|le5",
+            "山|shan1",
+            "上|shang4",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "累|lei4",
+            "得|de5",
+            "不|bu4",
+            "想|xiang3",
+            "说话|shuo1 hua4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/dao4/le5/shan1/shang4 , ta1/yi3 jing1/lei4/de5/bu4/xiang3/shuo1 hua4/le5 .",
+          "de": "Aber oben auf dem Hügel ist er schon so müde, dass er nicht mehr reden mag.",
+          "lit": "Aber auf dem Berg angekommen, ist er schon so müde, dass er nicht reden will."
+        },
+        {
+          "id": "h4-st08-06",
+          "zh": "晓雨种得又快又好，一个上午种了五棵。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "种|zhong4",
+            "得|de5",
+            "又|you4",
+            "快|kuai4",
+            "又|you4",
+            "好|hao3",
+            "一|yi1",
+            "个|ge4",
+            "上午|shang4 wu3",
+            "种|zhong4",
+            "了|le5",
+            "五|wu3",
+            "棵|ke1"
+          ],
+          "spoken": "xiao2 yu3/zhong4/de5/you4/kuai4/you4/hao3 , yi2/ge5/shang4 wu3/zhong4/le5/wu3/ke1 .",
+          "de": "Xiaoyu pflanzt schnell und gut und schafft an einem Vormittag fünf Bäume.",
+          "lit": "Xiaoyu pflanzt schnell und gut, an einem Vormittag hat sie fünf gepflanzt."
+        },
+        {
+          "id": "h4-st08-07",
+          "zh": "浩然只种了两棵，最后一棵是晓雨帮他种的。",
+          "words": [
+            "浩然|hao4 ran2",
+            "只|zhi3",
+            "种|zhong4",
+            "了|le5",
+            "两|liang3",
+            "棵|ke1",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "棵|ke1",
+            "是|shi4",
+            "晓雨|xiao3 yu3",
+            "帮|bang1",
+            "他|ta1",
+            "种|zhong4",
+            "的|de5"
+          ],
+          "spoken": "hao4 ran2/zhi3/zhong4/le5/liang3/ke1 , zui4 hou4/yi4/ke1/shi4/xiao2 yu3/bang1/ta1/zhong4/de5 .",
+          "de": "Haoran pflanzt nur zwei, den letzten pflanzt Xiaoyu für ihn.",
+          "lit": "Haoran hat nur zwei gepflanzt, der letzte ist einer, den Xiaoyu ihm gepflanzt hat."
+        },
+        {
+          "id": "h4-st08-08",
+          "para": true,
+          "zh": "下午，大家开始在树上挂纸。",
+          "words": [
+            "下午|xia4 wu3",
+            "大家|da4 jia1",
+            "开始|kai1 shi3",
+            "在|zai4",
+            "树|shu4",
+            "上|shang4",
+            "挂|gua4",
+            "纸|zhi3"
+          ],
+          "spoken": "xia4 wu3 , da4 jia1/kai1 shi3/zai4/shu4/shang5/gua4/zhi3 .",
+          "de": "Am Nachmittag fangen alle an, ihre Zettel an die Bäume zu hängen.",
+          "lit": "Nachmittags beginnen alle, an den Bäumen Zettel aufzuhängen."
+        },
+        {
+          "id": "h4-st08-09",
+          "zh": "浩然在自己的树上写，明年他一定来看它。",
+          "words": [
+            "浩然|hao4 ran2",
+            "在|zai4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "树|shu4",
+            "上|shang4",
+            "写|xie3",
+            "明年|ming2 nian2",
+            "他|ta1",
+            "一定|yi2 ding4",
+            "来|lai2",
+            "看|kan4",
+            "它|ta1"
+          ],
+          "spoken": "hao4 ran2/zai4/zi4 ji3/de5/shu4/shang5/xie3 , ming2 nian2/ta1/yi2 ding4/lai2/kan4/ta1 .",
+          "de": "Haoran schreibt an seinen Baum, dass er ihn nächstes Jahr ganz bestimmt besuchen kommt.",
+          "lit": "Haoran schreibt an seinem eigenen Baum, nächstes Jahr kommt er ihn bestimmt ansehen."
+        },
+        {
+          "id": "h4-st08-10",
+          "zh": "丽娜和欣怡看了，都笑了。",
+          "words": [
+            "丽娜|li4 na4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "看|kan4",
+            "了|le5",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/he2/xin1 yi2/kan4/le5 , dou1/xiao4/le5 .",
+          "de": "Lena und Xinyi lesen es und müssen lachen.",
+          "lit": "Lena und Xinyi haben es gesehen und beide gelacht."
+        },
+        {
+          "id": "h4-st08-11",
+          "zh": "她们都知道，浩然说明年要做的事，很少真的做。",
+          "words": [
+            "她们|ta1 men5",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "明年|ming2 nian2",
+            "要|yao4",
+            "做|zuo4",
+            "的|de5",
+            "事|shi4",
+            "很|hen3",
+            "少|shao3",
+            "真|zhen1",
+            "的|de5",
+            "做|zuo4"
+          ],
+          "spoken": "ta1 men5/dou1/zhi1 dao4 , hao4 ran2/shuo1/ming2 nian2/yao4/zuo4/de5/shi4 , hen2/shao3/zhen1/de5/zuo4 .",
+          "de": "Sie wissen beide: Was Haoran für nächstes Jahr ankündigt, macht er selten wirklich.",
+          "lit": "Sie wissen beide, die Dinge, die Haoran nächstes Jahr tun will, tut er sehr selten wirklich."
+        },
+        {
+          "id": "h4-st08-12",
+          "para": true,
+          "zh": "晓雨拿了笔，在下面又写了几个字：她会陪他来。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "拿|na2",
+            "了|le5",
+            "笔|bi3",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "又|you4",
+            "写|xie3",
+            "了|le5",
+            "几|ji3",
+            "个|ge4",
+            "字|zi4",
+            "她|ta1",
+            "会|hui4",
+            "陪|pei2",
+            "他|ta1",
+            "来|lai2"
+          ],
+          "spoken": "xiao2 yu3/na2/le5/bi3 , zai4/xia4 mian5/you4/xie3/le5/ji3/ge5/zi4 : ta1/hui4/pei2/ta1/lai2 .",
+          "de": "Xiaoyu nimmt den Stift und schreibt noch ein paar Zeichen darunter: Sie kommt mit ihm.",
+          "lit": "Xiaoyu hat einen Stift genommen und darunter noch ein paar Zeichen geschrieben: Sie wird ihn begleiten."
+        },
+        {
+          "id": "h4-st08-13",
+          "zh": "这一次，丽娜觉得，浩然的明年可能是真的。",
+          "words": [
+            "这|zhe4",
+            "一|yi1",
+            "次|ci4",
+            "丽娜|li4 na4",
+            "觉得|jue2 de5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "明年|ming2 nian2",
+            "可能|ke3 neng2",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5"
+          ],
+          "spoken": "zhe4/yi2/ci4 , li4 na4/jue2 de5 , hao4 ran2/de5/ming2 nian2/ke3 neng2/shi4/zhen1/de5 .",
+          "de": "Diesmal, findet Lena, könnte Haorans „nächstes Jahr“ wirklich stimmen.",
+          "lit": "Dieses Mal findet Lena, Haorans nächstes Jahr ist vielleicht echt."
+        },
+        {
+          "id": "h4-st08-14",
+          "zh": "回去的路上，浩然一直在笑，一点儿也不累了。",
+          "words": [
+            "回去|hui2 qu4",
+            "的|de5",
+            "路上|lu4 shang5",
+            "浩然|hao4 ran2",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "笑|xiao4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "累|lei4",
+            "了|le5"
+          ],
+          "spoken": "hui2 qu5/de5/lu4 shang5 , hao4 ran2/yi4 zhi2/zai4/xiao4 , yi4 dian2 r5/ye3/bu2/lei4/le5 .",
+          "de": "Auf dem Rückweg lächelt Haoran die ganze Zeit und ist überhaupt nicht mehr müde.",
+          "lit": "Auf dem Weg zurück lacht Haoran die ganze Zeit, er ist kein bisschen mehr müde."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Leute machen bei der Aktion mit?",
+          "options": [
+            "über hundert",
+            "zehn",
+            "nur die vier"
+          ],
+          "answer": 0,
+          "at": "h4-st08-02"
+        },
+        {
+          "q": "Was darf man an den Baum hängen?",
+          "options": [
+            "einen Zettel mit Namen und Wunsch",
+            "eine Tüte",
+            "ein Foto"
+          ],
+          "answer": 0,
+          "at": "h4-st08-03"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st08-04",
+          "q": {
+            "id": "h4-st08-q1",
+            "zh": "浩然为什么走得很快？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "走|zou3",
+              "得|de5",
+              "很|hen3",
+              "快|kuai4"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/zou3/de5/hen3/kuai4 ?",
+            "de": "Warum geht Haoran so schnell?"
+          },
+          "options": [
+            {
+              "id": "h4-st08-q1a",
+              "zh": "他想让晓雨看看他有多厉害。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "让|rang4",
+                "晓雨|xiao3 yu3",
+                "看看|kan4 kan5",
+                "他|ta1",
+                "有|you3",
+                "多|duo1",
+                "厉害|li4 hai5"
+              ],
+              "spoken": "ta1/xiang3/rang4/xiao2 yu3/kan4 kan5/ta1/you3/duo1/li4 hai5 .",
+              "de": "Er will Xiaoyu zeigen, wie stark er ist."
+            },
+            {
+              "id": "h4-st08-q1b",
+              "zh": "他想早一点儿回家。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "早|zao3",
+                "一点儿|yi4 dian3 r5",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "ta1/xiang2/zao3/yi4 dian3 r5/hui2/jia1 .",
+              "de": "Er will früher nach Hause."
+            },
+            {
+              "id": "h4-st08-q1c",
+              "zh": "他不喜欢种树。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "种|zhong4",
+                "树|shu4"
+              ],
+              "spoken": "ta1/bu4/xi3 huan5/zhong4/shu4 .",
+              "de": "Er pflanzt nicht gern Bäume."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-st08-06",
+          "gap": 13,
+          "wrong": [
+            "辆|liang4",
+            "本|ben3"
+          ]
+        },
+        {
+          "q": "Wer hat Haorans dritten Baum gepflanzt?",
+          "options": [
+            "Xiaoyu",
+            "Haoran selbst",
+            "Lena"
+          ],
+          "answer": 0,
+          "at": "h4-st08-07"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st08-09",
+            "h4-st08-10",
+            "h4-st08-11"
+          ]
+        },
+        {
+          "q": "Warum lachen Lena und Xinyi?",
+          "options": [
+            "Was Haoran für nächstes Jahr ankündigt, macht er selten.",
+            "Haorans Zettel ist zu klein.",
+            "Haoran hat seinen Namen falsch geschrieben."
+          ],
+          "answer": 0,
+          "at": "h4-st08-11"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st08-12",
+          "at": "h4-st08-14",
+          "q": {
+            "id": "h4-st08-q2",
+            "zh": "晓雨在下面写了什么？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "在|zai4",
+              "下面|xia4 mian4",
+              "写|xie3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao2 yu3/zai4/xia4 mian5/xie3/le5/shen2 me5 ?",
+            "de": "Was schreibt Xiaoyu darunter?"
+          },
+          "options": [
+            {
+              "id": "h4-st08-q2a",
+              "zh": "她会陪他来。",
+              "words": [
+                "她|ta1",
+                "会|hui4",
+                "陪|pei2",
+                "他|ta1",
+                "来|lai2"
+              ],
+              "spoken": "ta1/hui4/pei2/ta1/lai2 .",
+              "de": "Dass sie mit ihm kommt."
+            },
+            {
+              "id": "h4-st08-q2b",
+              "zh": "她明年不来。",
+              "words": [
+                "她|ta1",
+                "明年|ming2 nian2",
+                "不|bu4",
+                "来|lai2"
+              ],
+              "spoken": "ta1/ming2 nian2/bu4/lai2 .",
+              "de": "Dass sie nächstes Jahr nicht kommt."
+            },
+            {
+              "id": "h4-st08-q2c",
+              "zh": "这棵树是她的。",
+              "words": [
+                "这|zhe4",
+                "棵|ke1",
+                "树|shu4",
+                "是|shi4",
+                "她|ta1",
+                "的|de5"
+              ],
+              "spoken": "zhe4/ke1/shu4/shi4/ta1/de5 .",
+              "de": "Dass der Baum ihr gehört."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "种|zhong4",
+            "棵|ke1",
+            "郊区|jiao1 qu1",
+            "活动|huo2 dong4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
@@ -4204,6 +4756,443 @@
             "应聘|ying4 pin4",
             "工资|gong1 zi1",
             "至少|zhi4 shao3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-st22",
+      "title": "Neue Regeln für den Müll",
+      "scene": "Im Aufzug hängt ein Zettel vom Büro der Wohnanlage.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h4-st22-01",
+          "look": "title",
+          "zh": "关于垃圾的新规定",
+          "words": [
+            "关于|guan1 yu2",
+            "垃圾|la1 ji1",
+            "的|de5",
+            "新|xin1",
+            "规定|gui1 ding4"
+          ],
+          "spoken": "guan1 yu2/la1 ji1/de5/xin1/gui1 ding4",
+          "de": "Neue Regeln für den Müll",
+          "lit": "Neue Vorschriften über den Müll"
+        },
+        {
+          "id": "h4-st22-02",
+          "zh": "大家好！",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3"
+          ],
+          "spoken": "da4 jia1/hao3 !",
+          "de": "Liebe Nachbarinnen und Nachbarn,",
+          "lit": "Hallo alle!"
+        },
+        {
+          "id": "h4-st22-03",
+          "zh": "从六月一号开始，楼门口的垃圾桶将拿走。",
+          "words": [
+            "从|cong2",
+            "六|liu4",
+            "月|yue4",
+            "一|yi1",
+            "号|hao4",
+            "开始|kai1 shi3",
+            "楼|lou2",
+            "门口|men2 kou3",
+            "的|de5",
+            "垃圾|la1 ji1",
+            "桶|tong3",
+            "将|jiang1",
+            "拿|na2",
+            "走|zou3"
+          ],
+          "spoken": "cong2/liu4/yue4/yi1/hao4/kai1 shi3 , lou2/men2 kou3/de5/la1 ji1/tong3/jiang1/na2/zou3 .",
+          "de": "ab dem 1. Juni werden die Mülltonnen vor den Hauseingängen abgebaut.",
+          "lit": "Vom 1. Juni an werden die Mülltonnen an den Hauseingängen weggenommen."
+        },
+        {
+          "id": "h4-st22-04",
+          "zh": "小区只在两个地方放垃圾桶：大门口和三号楼后面。",
+          "words": [
+            "小区|xiao3 qu1",
+            "只|zhi1",
+            "在|zai4",
+            "两|liang3",
+            "个|ge4",
+            "地方|di4 fang5",
+            "放|fang4",
+            "垃圾|la1 ji1",
+            "桶|tong3",
+            "大|da4",
+            "门口|men2 kou3",
+            "和|he2",
+            "三|san1",
+            "号|hao4",
+            "楼|lou2",
+            "后面|hou4 mian4"
+          ],
+          "spoken": "xiao3 qu1/zhi1/zai4/liang3/ge5/di4 fang5/fang4/la1 ji1/tong3 : da4/men2 kou3/he2/san1/hao4/lou2/hou4 mian5 .",
+          "de": "Tonnen gibt es dann nur noch an zwei Stellen: am Haupttor und hinter Haus 3.",
+          "lit": "Die Wohnanlage stellt nur an zwei Orten Mülltonnen hin: am großen Tor und hinter Haus Nummer drei."
+        },
+        {
+          "id": "h4-st22-05",
+          "para": true,
+          "zh": "扔垃圾的时间是每天晚上七点到九点。",
+          "words": [
+            "扔|reng1",
+            "垃圾|la1 ji1",
+            "的|de5",
+            "时间|shi2 jian1",
+            "是|shi4",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "到|dao4",
+            "九|jiu3",
+            "点|dian3"
+          ],
+          "spoken": "reng1/la1 ji1/de5/shi2 jian1/shi4/mei3/tian1/wan3 shang5/qi1/dian3/dao4/jiu2/dian3 .",
+          "de": "Müll können Sie jeden Abend von sieben bis neun Uhr wegbringen.",
+          "lit": "Die Zeit zum Müllwegwerfen ist jeden Abend von sieben bis neun Uhr."
+        },
+        {
+          "id": "h4-st22-06",
+          "zh": "垃圾分为四种，请按照桶上写的分好，再扔进正确的桶里。",
+          "words": [
+            "垃圾|la1 ji1",
+            "分为|fen1 wei2",
+            "四|si4",
+            "种|zhong3",
+            "请|qing3",
+            "按照|an4 zhao4",
+            "桶|tong3",
+            "上|shang4",
+            "写|xie3",
+            "的|de5",
+            "分|fen1",
+            "好|hao3",
+            "再|zai4",
+            "扔|reng1",
+            "进|jin4",
+            "正确|zheng4 que4",
+            "的|de5",
+            "桶|tong3",
+            "里|li3"
+          ],
+          "spoken": "la1 ji1/fen1 wei2/si4/zhong3 , qing3/an4 zhao4/tong3/shang5/xie3/de5/fen1/hao3 , zai4/reng1/jin4/zheng4 que4/de5/tong3/li5 .",
+          "de": "Der Müll wird in vier Sorten getrennt. Bitte trennen Sie ihn so, wie es auf den Tonnen steht, und werfen Sie ihn in die richtige Tonne.",
+          "lit": "Der Müll wird in vier Arten aufgeteilt, bitte teilen Sie ihn gemäß dem, was auf den Tonnen steht, gut auf und werfen Sie ihn dann in die korrekte Tonne."
+        },
+        {
+          "id": "h4-st22-07",
+          "zh": "请不要把垃圾放在楼门口，也不要把垃圾往楼下扔。",
+          "words": [
+            "请|qing3",
+            "不要|bu2 yao4",
+            "把|ba3",
+            "垃圾|la1 ji1",
+            "放|fang4",
+            "在|zai4",
+            "楼|lou2",
+            "门口|men2 kou3",
+            "也|ye3",
+            "不要|bu2 yao4",
+            "把|ba3",
+            "垃圾|la1 ji1",
+            "往|wang3",
+            "楼|lou2",
+            "下|xia4",
+            "扔|reng1"
+          ],
+          "spoken": "qing3/bu2 yao4/ba3/la1 ji1/fang4/zai4/lou2/men2 kou3 , ye3/bu2 yao4/ba3/la1 ji1/wang3/lou2/xia4/reng1 .",
+          "de": "Bitte stellen Sie keinen Müll vor die Haustür und werfen Sie nichts aus dem Fenster.",
+          "lit": "Bitte stellen Sie den Müll nicht an den Hauseingang und werfen Sie den Müll auch nicht nach unten."
+        },
+        {
+          "id": "h4-st22-08",
+          "para": true,
+          "zh": "每天晚上，由三号楼四层的阿姨在桶旁边帮大家分。",
+          "words": [
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "由|you2",
+            "三|san1",
+            "号|hao4",
+            "楼|lou2",
+            "四|si4",
+            "层|ceng2",
+            "的|de5",
+            "阿姨|a1 yi2",
+            "在|zai4",
+            "桶|tong3",
+            "旁边|pang2 bian1",
+            "帮|bang1",
+            "大家|da4 jia1",
+            "分|fen1"
+          ],
+          "spoken": "mei3/tian1/wan3 shang5 , you2/san1/hao4/lou2/si4/ceng2/de5/a1 yi2/zai4/tong3/pang2 bian1/bang1/da4 jia1/fen1 .",
+          "de": "Jeden Abend hilft Ihnen eine Nachbarin aus Haus 3, dritter Stock, an den Tonnen beim Trennen.",
+          "lit": "Jeden Abend hilft die Tante aus Haus drei, vierte Etage, neben den Tonnen allen beim Aufteilen."
+        },
+        {
+          "id": "h4-st22-09",
+          "zh": "有问题，请给小区办公室打电话。",
+          "words": [
+            "有|you3",
+            "问题|wen4 ti2",
+            "请|qing3",
+            "给|gei3",
+            "小区|xiao3 qu1",
+            "办公室|ban4 gong1 shi4",
+            "打电话|da3 dian4 hua4"
+          ],
+          "spoken": "you3/wen4 ti2 , qing2/gei2/xiao3 qu1/ban4 gong1 shi4/da3 dian4 hua4 .",
+          "de": "Bei Fragen rufen Sie bitte das Büro der Wohnanlage an.",
+          "lit": "Bei Fragen rufen Sie bitte das Büro der Wohnanlage an."
+        },
+        {
+          "id": "h4-st22-10",
+          "zh": "谢谢大家！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "xie4 xie5/da4 jia1 !",
+          "de": "Vielen Dank!",
+          "lit": "Danke allen!"
+        },
+        {
+          "id": "h4-st22-11",
+          "look": "sign",
+          "zh": "小区办公室",
+          "words": [
+            "小区|xiao3 qu1",
+            "办公室|ban4 gong1 shi4"
+          ],
+          "spoken": "xiao3 qu1/ban4 gong1 shi4",
+          "de": "Büro der Wohnanlage"
+        },
+        {
+          "id": "h4-st22-12",
+          "look": "sign",
+          "zh": "五月二十号",
+          "words": [
+            "五|wu3",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "号|hao4"
+          ],
+          "spoken": "wu3/yue4/er4/shi2/hao4",
+          "de": "20. Mai"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Ab wann gelten die neuen Regeln?",
+          "options": [
+            "ab dem 1. Juni",
+            "ab dem 20. Mai",
+            "ab dem nächsten Jahr"
+          ],
+          "answer": 0,
+          "at": "h4-st22-03"
+        },
+        {
+          "q": "Wo stehen die Tonnen künftig?",
+          "options": [
+            "am Haupttor und hinter Haus 3",
+            "vor jedem Hauseingang",
+            "neben dem Büro der Wohnanlage"
+          ],
+          "answer": 0,
+          "at": "h4-st22-04"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st22-05",
+          "at": "h4-st22-07",
+          "q": {
+            "id": "h4-st22-q1",
+            "zh": "什么时候可以扔垃圾？",
+            "words": [
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "可以|ke3 yi3",
+              "扔|reng1",
+              "垃圾|la1 ji1"
+            ],
+            "spoken": "shen2 me5/shi2 hou5/ke2 yi3/reng1/la1 ji1 ?",
+            "de": "Wann darf man den Müll wegbringen?"
+          },
+          "options": [
+            {
+              "id": "h4-st22-q1a",
+              "zh": "晚上七点到九点。",
+              "words": [
+                "晚上|wan3 shang5",
+                "七|qi1",
+                "点|dian3",
+                "到|dao4",
+                "九|jiu3",
+                "点|dian3"
+              ],
+              "spoken": "wan3 shang5/qi1/dian3/dao4/jiu2/dian3 .",
+              "de": "Abends von sieben bis neun."
+            },
+            {
+              "id": "h4-st22-q1b",
+              "zh": "什么时候都可以。",
+              "words": [
+                "什么|shen2 me5",
+                "时候|shi2 hou5",
+                "都|dou1",
+                "可以|ke3 yi3"
+              ],
+              "spoken": "shen2 me5/shi2 hou5/dou1/ke2 yi3 .",
+              "de": "Jederzeit."
+            },
+            {
+              "id": "h4-st22-q1c",
+              "zh": "早上七点到九点。",
+              "words": [
+                "早上|zao3 shang5",
+                "七|qi1",
+                "点|dian3",
+                "到|dao4",
+                "九|jiu3",
+                "点|dian3"
+              ],
+              "spoken": "zao3 shang5/qi1/dian3/dao4/jiu2/dian3 .",
+              "de": "Morgens von sieben bis neun."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-st22-06",
+          "gap": 15,
+          "wrong": [
+            "例如|li4 ru2",
+            "塑料|su4 liao4"
+          ]
+        },
+        {
+          "q": "Was soll man nicht tun?",
+          "options": [
+            "Müll vor die Haustür stellen",
+            "Müll in vier Sorten trennen",
+            "das Büro anrufen"
+          ],
+          "answer": 0,
+          "at": "h4-st22-07"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st22-08",
+          "q": {
+            "id": "h4-st22-q2",
+            "zh": "每天晚上，谁在桶旁边帮大家？",
+            "words": [
+              "每|mei3",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "谁|shei2",
+              "在|zai4",
+              "桶|tong3",
+              "旁边|pang2 bian1",
+              "帮|bang1",
+              "大家|da4 jia1"
+            ],
+            "spoken": "mei3/tian1/wan3 shang5 , shei2/zai4/tong3/pang2 bian1/bang1/da4 jia1 ?",
+            "de": "Wer hilft jeden Abend an den Tonnen?"
+          },
+          "options": [
+            {
+              "id": "h4-st22-q2a",
+              "zh": "三号楼四层的阿姨。",
+              "words": [
+                "三|san1",
+                "号|hao4",
+                "楼|lou2",
+                "四|si4",
+                "层|ceng2",
+                "的|de5",
+                "阿姨|a1 yi2"
+              ],
+              "spoken": "san1/hao4/lou2/si4/ceng2/de5/a1 yi2 .",
+              "de": "Eine Nachbarin aus Haus 3, dritter Stock."
+            },
+            {
+              "id": "h4-st22-q2b",
+              "zh": "小区办公室的人。",
+              "words": [
+                "小区|xiao3 qu1",
+                "办公室|ban4 gong1 shi4",
+                "的|de5",
+                "人|ren2"
+              ],
+              "spoken": "xiao3 qu1/ban4 gong1 shi4/de5/ren2 .",
+              "de": "Jemand vom Büro der Wohnanlage."
+            },
+            {
+              "id": "h4-st22-q2c",
+              "zh": "五号楼的叔叔。",
+              "words": [
+                "五|wu3",
+                "号|hao4",
+                "楼|lou2",
+                "的|de5",
+                "叔叔|shu1 shu5"
+              ],
+              "spoken": "wu3/hao4/lou2/de5/shu1 shu5 .",
+              "de": "Ein Herr aus Haus 5."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tut man, wenn man Fragen hat?",
+          "options": [
+            "das Büro der Wohnanlage anrufen",
+            "die Nachbarin fragen",
+            "einen Zettel schreiben"
+          ],
+          "answer": 0,
+          "at": "h4-st22-09"
+        },
+        {
+          "q": "Wer hat den Aushang geschrieben?",
+          "options": [
+            "das Büro der Wohnanlage",
+            "die Nachbarin",
+            "Lena und Xinyi"
+          ],
+          "answer": 0,
+          "at": "h4-st22-11"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "垃圾|la1 ji1",
+            "规定|gui1 ding4",
+            "正确|zheng4 que4",
+            "分为|fen1 wei2"
           ]
         }
       ],

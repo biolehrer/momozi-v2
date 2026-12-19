@@ -1703,6 +1703,237 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g180",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 302",
+      "title": "Wohin damit: 把垃圾往桶里扔",
+      "summary": "把 + Ding + 往 + Richtung oder Ort + Verb sagt, wohin man etwas tut: 请不要把垃圾往地上扔。 Bitte werft keinen Müll auf den Boden.",
+      "explain": [
+        "Du kennst 把 aus HSK 3. Hier steht zwischen dem Ding und dem Verb eine Angabe mit 往 (wǎng) „nach, in Richtung“: 往桶里, 往楼下, 往前.",
+        "Das Verb steht am Ende und ist oft kurz: 扔, 放, 开. Die Richtung steht davor, nicht dahinter.",
+        "Mit 别 oder 不要 davor wird daraus eine Bitte oder ein Verbot: 别把垃圾往楼下扔。"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 把 + Ding + 往 + Ort/Richtung + Verb",
+          "de": "etwas irgendwohin tun"
+        },
+        {
+          "form": "别 / 不要 + 把 + Ding + 往 + Ort + Verb",
+          "de": "etwas nicht irgendwohin tun"
+        }
+      ],
+      "examples": [
+        "h4-l34-s16",
+        "h4-l34-s17",
+        "h4-l34-s18"
+      ],
+      "pitfalls": [
+        "Die Richtung mit 往 steht vor dem Verb: 把垃圾往桶里扔, nicht 把垃圾扔往桶里."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g181",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 259",
+      "title": "Wer es tut, wohin damit: 将, 由",
+      "summary": "将 (jiāng) heißt in geschriebenen Texten dasselbe wie 把: 请将垃圾扔进桶里。 由 (yóu) sagt, wer etwas tut oder wofür zuständig ist: 垃圾的事由楼下的阿姨负责。",
+      "explain": [
+        "将 klingt förmlich und steht auf Schildern, in Hinweisen und Zeitungen; im Gespräch sagt man 把. Der Satzbau ist derselbe: 请将门关好。",
+        "将 heißt in Texten auch „werden“ (Zukunft): 小区将有新的规定。 Steht danach ein Ding und dann ein Verb, ist es „wie 把“; steht danach gleich ein Verb oder 有, ist es „werden“.",
+        "由 + Person + Verb heißt „von jemandem getan, Sache von jemandem“: 这次会议由浩然安排。 Oft folgen 负责 oder 决定: 怎么分，由你们自己决定。"
+      ],
+      "patterns": [
+        {
+          "form": "请将 + Ding + Verb",
+          "de": "bitte (etwas) … (geschrieben)"
+        },
+        {
+          "form": "Sache + 由 + Person + Verb",
+          "de": "jemand macht es, ist zuständig"
+        },
+        {
+          "form": "将 + Verb",
+          "de": "werden (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h4-l34-s31",
+        "h4-l34-s32",
+        "h4-l34-s33",
+        "h4-l34-s34"
+      ],
+      "pitfalls": [
+        "由 heißt hier nicht „von … her“ beim Ort: „aus Deutschland kommen“ heißt 从德国来."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g182",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 328",
+      "title": "Egal: 不管 …, 都 …",
+      "summary": "不管 (bùguǎn) + Fragewort … ，都 / 也 … heißt „egal, wer/was/wie …“: 不管去哪儿，欣怡都带着这个袋子。 Egal, wohin sie geht, Xinyi hat diese Tasche dabei.",
+      "explain": [
+        "Hinter 不管 steht ein Fragewort (什么, 哪儿, 谁, 怎么, 多) oder eine Wahl mit 还是 (háishi). Ein einfacher Satz ohne Frage passt nicht.",
+        "Im zweiten Teil steht 都 oder 也 hinter dem Subjekt: 不管别人怎么说，他也不改变。",
+        "Du kennst 无论 noch nicht; 不管 heißt dasselbe und ist im Alltag häufiger."
+      ],
+      "patterns": [
+        {
+          "form": "不管 + Fragewort …，Subjekt + 都 / 也 + Verb",
+          "de": "egal, wer/was/wie …"
+        },
+        {
+          "form": "不管 + A 还是 B，都 …",
+          "de": "egal ob A oder B"
+        }
+      ],
+      "examples": [
+        "h4-l35-s08",
+        "h4-l35-s09",
+        "h4-l35-s10",
+        "h4-l35-s11"
+      ],
+      "pitfalls": [
+        "Ohne Fragewort geht es nicht: „egal, dass es regnet“ gibt es nicht. Richtig: 不管天气怎么样 „egal, wie das Wetter ist“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g183",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Müll trennen in China",
+      "summary": "Seit dem 1. Mai 2020 trennt man in Peking den Müll in vier Sorten. Plastiktüten kosten in Supermärkten schon seit 2008 Geld.",
+      "explain": [
+        "Die vier Sorten in Peking sind Küchenabfälle, 厨余垃圾 (chúyú lājī), Wertstoffe wie Papier, Plastik, Glas und Metall, 可回收物 (kěhuíshōuwù), Schadstoffe wie Batterien und alte Medikamente, 有害垃圾 (yǒuhài lājī), und alles Übrige, 其他垃圾 (qítā lājī).",
+        "Die Pekinger Vorschrift von 2020 sieht für Einzelne zuerst eine schriftliche Verwarnung vor; wer danach wieder falsch trennt, zahlt 50 bis 200 Yuan. In vielen Wohnanlagen stehen die Tonnen an festen Stellen, und Helfer achten darauf, dass richtig getrennt wird.",
+        "Seit dem 1. Juni 2008 dürfen Supermärkte, Kaufhäuser und Märkte in ganz China keine Plastiktüten mehr kostenlos abgeben; sehr dünne Tüten unter 0,025 Millimetern sind verboten. Darum haben viele beim Einkaufen eine eigene Tasche dabei."
+      ],
+      "patterns": [
+        {
+          "form": "垃圾分为四种 (lājī fēnwéi sì zhǒng)",
+          "de": "Der Müll wird in vier Sorten getrennt."
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g184",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 247",
+      "title": "Zählwörter: 一棵树, 一袋 (yí dài) 土",
+      "summary": "棵 (kē) zählt Bäume und Pflanzen: 一棵树. 袋 (dài) zählt, was in einer Tüte oder einem Sack steckt: 两袋 (liǎng dài) 土 „zwei Säcke Erde“.",
+      "explain": [
+        "棵 steht vor 树 und vor anderen Pflanzen: 三棵树, 这棵树.",
+        "袋 (dài) kommt von 袋子: Man zählt den Inhalt, nicht die Tüte selbst. 一袋 (yí dài) 苹果 ist eine Tüte voll Äpfel, 一个袋子 eine (leere) Tüte.",
+        "Zahl und Zählwort stehen wie immer vor dem Nomen, 这 oder 那 auch: 这棵树, 那两棵树."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 棵 + 树 / Pflanze",
+          "de": "ein Baum, zwei Bäume …"
+        },
+        {
+          "form": "Zahl + 袋 (dài) + Inhalt",
+          "de": "eine Tüte, ein Sack voll …"
+        }
+      ],
+      "examples": [
+        "h4-l36-s15",
+        "h4-l36-s16",
+        "h4-l36-s17",
+        "h4-l36-s18"
+      ],
+      "pitfalls": [
+        "Die leere Tüte zählt man mit 个: 一个袋子. Mit 袋 (dài) zählt man, was drinsteckt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g185",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 260",
+      "title": "Wegen: 由于",
+      "summary": "由于 (yóuyú) + Grund heißt „wegen, aufgrund“: 由于空气污染，今天的体育课不上了。 Wegen der Luftverschmutzung fällt heute der Sportunterricht aus.",
+      "explain": [
+        "由于 klingt etwas förmlicher als 因为 und steht im ersten Teil des Satzes. Dahinter kann ein Nomen oder ein ganzer Satz stehen: 由于天气不好, 由于工作太忙.",
+        "Im Gespräch sagt man meist 因为. Nachgestellt („…, weil …“) steht 因为, nicht 由于: 他没来，因为他病了。",
+        "Gern steht danach im zweiten Teil 所以 oder 因此 (nächste Lektion)."
+      ],
+      "patterns": [
+        {
+          "form": "由于 + Grund，Folge",
+          "de": "wegen …, aufgrund von …"
+        }
+      ],
+      "examples": [
+        "h4-l37-s15",
+        "h4-l37-s16",
+        "h4-l37-s18"
+      ],
+      "pitfalls": [
+        "由于 steht vorn: 由于下雨，航班推迟了, nicht 航班推迟了，由于下雨."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g186",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 331, 265",
+      "title": "Deshalb: 由于 …, 因此 …",
+      "summary": "(由于) … ，因此 (yīncǐ) … heißt „weil …, deshalb …“: 由于大家都很努力，因此这次活动很成功。 Weil sich alle angestrengt haben, war die Aktion ein Erfolg.",
+      "explain": [
+        "因此 steht am Anfang des zweiten Teils und nennt die Folge. Es klingt förmlicher als 所以 und passt gut zu 由于.",
+        "由于 kann auch fehlen: 这里的冬天很冷，因此要多穿衣服。",
+        "Im Gespräch sagt man meist 因为 … 所以 …; in Texten, Berichten und Reden hörst du 由于 … 因此 …."
+      ],
+      "patterns": [
+        {
+          "form": "由于 + Grund，因此 + Folge",
+          "de": "weil …, deshalb …"
+        },
+        {
+          "form": "Grund，因此 + Folge",
+          "de": "…, deshalb …"
+        }
+      ],
+      "examples": [
+        "h4-l38-s15",
+        "h4-l38-s16",
+        "h4-l38-s17",
+        "h4-l38-s18"
+      ],
+      "pitfalls": [
+        "因此 steht vor der Folge, nicht vor dem Grund: 天气很冷，因此要多穿衣服, nicht 因此天气很冷."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

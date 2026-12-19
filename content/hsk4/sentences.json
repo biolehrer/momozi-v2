@@ -23292,6 +23292,3537 @@
       "de": "Das Küchenfenster ist schmutzig, überall klebt Fett.",
       "lit": "Das Fenster der Küche ist schmutzig, darauf ist überall Fett.",
       "of": "h4-l33-s04"
+    },
+    {
+      "id": "h4-l34-s01",
+      "zh": "小区门口放了四个新的垃圾桶。",
+      "words": [
+        "小区|xiao3 qu1",
+        "门口|men2 kou3",
+        "放|fang4",
+        "了|le5",
+        "四|si4",
+        "个|ge4",
+        "新|xin1",
+        "的|de5",
+        "垃圾|la1 ji1",
+        "桶|tong3"
+      ],
+      "spoken": "xiao3 qu1/men2 kou3/fang4/le5/si4/ge5/xin1/de5/la1 ji1/tong3 .",
+      "de": "Am Eingang der Wohnanlage stehen vier neue Mülltonnen.",
+      "lit": "Am Eingang der Wohnanlage hat man vier neue Mülltonnen hingestellt."
+    },
+    {
+      "id": "h4-l34-s02",
+      "zh": "以前，很多人把垃圾都扔进一个桶里。",
+      "words": [
+        "以前|yi3 qian2",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "把|ba3",
+        "垃圾|la1 ji1",
+        "都|dou1",
+        "扔|reng1",
+        "进|jin4",
+        "一|yi1",
+        "个|ge4",
+        "桶|tong3",
+        "里|li3"
+      ],
+      "spoken": "yi3 qian2 , hen3/duo1/ren2/ba3/la1 ji1/dou1/reng1/jin4/yi2/ge5/tong3/li5 .",
+      "de": "Früher haben viele ihren ganzen Müll in eine einzige Tonne geworfen.",
+      "lit": "Früher haben viele Leute den Müll ganz in eine Tonne hineingeworfen."
+    },
+    {
+      "id": "h4-l34-s03",
+      "zh": "这个盒子别扔，还能用。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "盒子|he2 zi5",
+        "别|bie2",
+        "扔|reng1",
+        "还|hai2",
+        "能|neng2",
+        "用|yong4"
+      ],
+      "spoken": "zhe4/ge5/he2 zi5/bie2/reng1 , hai2/neng2/yong4 .",
+      "de": "Wirf die Schachtel nicht weg, die kann man noch gebrauchen.",
+      "lit": "Diese Schachtel wirf nicht weg, sie kann noch benutzt werden."
+    },
+    {
+      "id": "h4-l34-s04",
+      "zh": "每天早上七点，有人来拿垃圾。",
+      "words": [
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "七|qi1",
+        "点|dian3",
+        "有|you3",
+        "人|ren2",
+        "来|lai2",
+        "拿|na2",
+        "垃圾|la1 ji1"
+      ],
+      "spoken": "mei3/tian1/zao3 shang5/qi1/dian3 , you3/ren2/lai2/na2/la1 ji1 .",
+      "de": "Jeden Morgen um sieben kommt jemand und holt den Müll ab.",
+      "lit": "Jeden Tag morgens um sieben Uhr kommt jemand den Müll nehmen."
+    },
+    {
+      "id": "h4-l34-s05",
+      "zh": "桶里的垃圾已经满了。",
+      "words": [
+        "桶|tong3",
+        "里|li3",
+        "的|de5",
+        "垃圾|la1 ji1",
+        "已经|yi3 jing1",
+        "满|man3",
+        "了|le5"
+      ],
+      "spoken": "tong3/li5/de5/la1 ji1/yi3 jing1/man3/le5 .",
+      "de": "Die Tonne ist schon voll.",
+      "lit": "Der Müll in der Tonne ist schon voll."
+    },
+    {
+      "id": "h4-l34-s06",
+      "zh": "浩然吃完包子，把袋子扔了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "吃|chi1",
+        "完|wan2",
+        "包子|bao1 zi5",
+        "把|ba3",
+        "袋子|dai4 zi5",
+        "扔|reng1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/chi1/wan2/bao1 zi5 , ba3/dai4 zi5/reng1/le5 .",
+      "de": "Haoran isst seine Baozi auf und wirft die Tüte weg.",
+      "lit": "Haoran hat die Baozi fertig gegessen und die Tüte weggeworfen."
+    },
+    {
+      "id": "h4-l34-s07",
+      "zh": "楼下的垃圾桶很大。",
+      "words": [
+        "楼|lou2",
+        "下|xia4",
+        "的|de5",
+        "垃圾|la1 ji1",
+        "桶|tong3",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "lou2/xia4/de5/la1 ji1/tong2/hen3/da4 .",
+      "de": "Die Mülltonne unten am Haus ist sehr groß.",
+      "lit": "Die Mülltonne unten am Gebäude ist sehr groß."
+    },
+    {
+      "id": "h4-l34-v01",
+      "zh": "公司门口放了两个新的垃圾桶。",
+      "words": [
+        "公司|gong1 si1",
+        "门口|men2 kou3",
+        "放|fang4",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "新|xin1",
+        "的|de5",
+        "垃圾|la1 ji1",
+        "桶|tong3"
+      ],
+      "spoken": "gong1 si1/men2 kou3/fang4/le5/liang3/ge5/xin1/de5/la1 ji1/tong3 .",
+      "de": "Am Eingang der Firma stehen zwei neue Mülltonnen.",
+      "lit": "Am Eingang der Firma hat man zwei neue Mülltonnen hingestellt.",
+      "of": "h4-l34-s01"
+    },
+    {
+      "id": "h4-l34-s08",
+      "zh": "现在，垃圾要分为四种。",
+      "words": [
+        "现在|xian4 zai4",
+        "垃圾|la1 ji1",
+        "要|yao4",
+        "分为|fen1 wei2",
+        "四|si4",
+        "种|zhong3"
+      ],
+      "spoken": "xian4 zai4 , la1 ji1/yao4/fen1 wei2/si4/zhong3 .",
+      "de": "Jetzt wird der Müll in vier Sorten getrennt.",
+      "lit": "Jetzt muss der Müll in vier Arten aufgeteilt werden."
+    },
+    {
+      "id": "h4-l34-s09",
+      "zh": "例如，塑料和纸不能放在一起。",
+      "words": [
+        "例如|li4 ru2",
+        "塑料|su4 liao4",
+        "和|he2",
+        "纸|zhi3",
+        "不|bu4",
+        "能|neng2",
+        "放|fang4",
+        "在|zai4",
+        "一起|yi4 qi3"
+      ],
+      "spoken": "li4 ru2 , su4 liao4/he2/zhi3/bu4/neng2/fang4/zai4/yi4 qi3 .",
+      "de": "Plastik und Papier zum Beispiel dürfen nicht zusammen.",
+      "lit": "Zum Beispiel kann man Plastik und Papier nicht zusammen hinlegen."
+    },
+    {
+      "id": "h4-l34-s10",
+      "zh": "欣怡的冰箱里有很多塑料盒子。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "冰箱|bing1 xiang1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "塑料|su4 liao4",
+        "盒子|he2 zi5"
+      ],
+      "spoken": "xin1 yi2/de5/bing1 xiang1/li5/you2/hen3/duo1/su4 liao4/he2 zi5 .",
+      "de": "In Xinyis Kühlschrank stehen viele Plastikdosen.",
+      "lit": "In Xinyis Kühlschrank gibt es viele Plastikschachteln."
+    },
+    {
+      "id": "h4-l34-s11",
+      "zh": "这本书分为十二课。",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "分为|fen1 wei2",
+        "十|shi2",
+        "二|er4",
+        "课|ke4"
+      ],
+      "spoken": "zhe4/ben3/shu1/fen1 wei2/shi2/er4/ke4 .",
+      "de": "Das Buch ist in zwölf Lektionen aufgeteilt."
+    },
+    {
+      "id": "h4-l34-s12",
+      "zh": "很多东西都是塑料做的，例如杯子和袋子。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "东西|dong1 xi5",
+        "都|dou1",
+        "是|shi4",
+        "塑料|su4 liao4",
+        "做|zuo4",
+        "的|de5",
+        "例如|li4 ru2",
+        "杯子|bei1 zi5",
+        "和|he2",
+        "袋子|dai4 zi5"
+      ],
+      "spoken": "hen3/duo1/dong1 xi5/dou1/shi4/su4 liao4/zuo4/de5 , li4 ru2/bei1 zi5/he2/dai4 zi5 .",
+      "de": "Viele Dinge sind aus Plastik, zum Beispiel Becher und Tüten.",
+      "lit": "Viele Dinge sind aus Plastik gemacht, zum Beispiel Becher und Tüten."
+    },
+    {
+      "id": "h4-l34-s13",
+      "zh": "丽娜喜欢很多中国菜，例如饺子和包子。",
+      "words": [
+        "丽娜|li4 na4",
+        "喜欢|xi3 huan5",
+        "很|hen3",
+        "多|duo1",
+        "中国|zhong1 guo2",
+        "菜|cai4",
+        "例如|li4 ru2",
+        "饺子|jiao3 zi5",
+        "和|he2",
+        "包子|bao1 zi5"
+      ],
+      "spoken": "li4 na4/xi3 huan5/hen3/duo1/zhong1 guo2/cai4 , li4 ru2/jiao3 zi5/he2/bao1 zi5 .",
+      "de": "Lena mag viele chinesische Gerichte, zum Beispiel Jiaozi und Baozi."
+    },
+    {
+      "id": "h4-l34-s14",
+      "zh": "一年分为四个季节。",
+      "words": [
+        "一|yi1",
+        "年|nian2",
+        "分为|fen1 wei2",
+        "四|si4",
+        "个|ge4",
+        "季节|ji4 jie2"
+      ],
+      "spoken": "yi4/nian2/fen1 wei2/si4/ge5/ji4 jie2 .",
+      "de": "Das Jahr hat vier Jahreszeiten.",
+      "lit": "Ein Jahr wird in vier Jahreszeiten aufgeteilt."
+    },
+    {
+      "id": "h4-l34-s15",
+      "zh": "这样分垃圾是正确的。",
+      "words": [
+        "这样|zhe4 yang4",
+        "分|fen1",
+        "垃圾|la1 ji1",
+        "是|shi4",
+        "正确|zheng4 que4",
+        "的|de5"
+      ],
+      "spoken": "zhe4 yang4/fen1/la1 ji1/shi4/zheng4 que4/de5 .",
+      "de": "So trennt man den Müll richtig.",
+      "lit": "So den Müll aufzuteilen ist korrekt."
+    },
+    {
+      "id": "h4-l34-s16",
+      "zh": "请不要把垃圾往地上扔。",
+      "words": [
+        "请|qing3",
+        "不|bu4",
+        "要|yao4",
+        "把|ba3",
+        "垃圾|la1 ji1",
+        "往|wang3",
+        "地|di4",
+        "上|shang4",
+        "扔|reng1"
+      ],
+      "spoken": "qing3/bu2/yao4/ba3/la1 ji1/wang3/di4/shang5/reng1 .",
+      "de": "Bitte werft keinen Müll auf den Boden.",
+      "lit": "Bitte werft den Müll nicht auf den Boden."
+    },
+    {
+      "id": "h4-l34-s17",
+      "zh": "有人把塑料袋往楼下扔。",
+      "words": [
+        "有|you3",
+        "人|ren2",
+        "把|ba3",
+        "塑料|su4 liao4",
+        "袋|dai4|袋子",
+        "往|wang3",
+        "楼|lou2",
+        "下|xia4",
+        "扔|reng1"
+      ],
+      "spoken": "you3/ren2/ba3/su4 liao4/dai4/wang3/lou2/xia4/reng1 .",
+      "de": "Jemand wirft von oben Plastiktüten herunter.",
+      "lit": "Jemand wirft Plastiktüten nach unten vom Gebäude."
+    },
+    {
+      "id": "h4-l34-s18",
+      "zh": "丽娜把纸往另一个桶里放。",
+      "words": [
+        "丽娜|li4 na4",
+        "把|ba3",
+        "纸|zhi3",
+        "往|wang3",
+        "另|ling4",
+        "一|yi1",
+        "个|ge4",
+        "桶|tong3",
+        "里|li3",
+        "放|fang4"
+      ],
+      "spoken": "li4 na4/ba2/zhi2/wang3/ling4/yi2/ge5/tong3/li5/fang4 .",
+      "de": "Lena tut das Papier in die andere Tonne.",
+      "lit": "Lena legt das Papier in eine andere Tonne."
+    },
+    {
+      "id": "h4-l34-s19",
+      "zh": "你的回答很正确。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "回答|hui2 da2",
+        "很|hen3",
+        "正确|zheng4 que4"
+      ],
+      "spoken": "ni3/de5/hui2 da2/hen3/zheng4 que4 .",
+      "de": "Deine Antwort ist ganz richtig.",
+      "lit": "Deine Antwort ist sehr korrekt."
+    },
+    {
+      "id": "h4-l34-s20",
+      "zh": "浩然把包子往嘴里放。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "包子|bao1 zi5",
+        "往|wang3",
+        "嘴|zui3",
+        "里|li3",
+        "放|fang4"
+      ],
+      "spoken": "hao4 ran2/ba3/bao1 zi5/wang2/zui3/li5/fang4 .",
+      "de": "Haoran schiebt sich den Baozi in den Mund.",
+      "lit": "Haoran legt den Baozi in den Mund."
+    },
+    {
+      "id": "h4-l34-s21",
+      "zh": "请把车往前开一点儿。",
+      "words": [
+        "请|qing3",
+        "把|ba3",
+        "车|che1",
+        "往|wang3",
+        "前|qian2",
+        "开|kai1",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "qing2/ba3/che1/wang3/qian2/kai1/yi4 dian3 r5 .",
+      "de": "Fahr das Auto bitte ein Stück nach vorn.",
+      "lit": "Bitte fahr das Auto ein bisschen nach vorn."
+    },
+    {
+      "id": "h4-l34-s22",
+      "zh": "小区规定，晚上七点到九点扔垃圾。",
+      "words": [
+        "小区|xiao3 qu1",
+        "规定|gui1 ding4",
+        "晚上|wan3 shang5",
+        "七|qi1",
+        "点|dian3",
+        "到|dao4",
+        "九|jiu3",
+        "点|dian3",
+        "扔|reng1",
+        "垃圾|la1 ji1"
+      ],
+      "spoken": "xiao3 qu1/gui1 ding4 , wan3 shang5/qi1/dian3/dao4/jiu2/dian3/reng1/la1 ji1 .",
+      "de": "Die Wohnanlage schreibt vor: Müll bringt man abends zwischen sieben und neun raus.",
+      "lit": "Die Wohnanlage legt fest, abends von sieben bis neun Uhr wirft man den Müll weg."
+    },
+    {
+      "id": "h4-l34-s23",
+      "zh": "这个区的小区都有这个规定。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "区|qu1",
+        "的|de5",
+        "小区|xiao3 qu1",
+        "都|dou1",
+        "有|you3",
+        "这|zhe4",
+        "个|ge4",
+        "规定|gui1 ding4"
+      ],
+      "spoken": "zhe4/ge5/qu1/de5/xiao3 qu1/dou1/you3/zhe4/ge5/gui1 ding4 .",
+      "de": "Alle Wohnanlagen in diesem Bezirk haben diese Vorschrift.",
+      "lit": "Die Wohnanlagen dieses Bezirks haben alle diese Vorschrift."
+    },
+    {
+      "id": "h4-l34-s24",
+      "zh": "按照规定，垃圾不能放在门口。",
+      "words": [
+        "按照|an4 zhao4",
+        "规定|gui1 ding4",
+        "垃圾|la1 ji1",
+        "不|bu4",
+        "能|neng2",
+        "放|fang4",
+        "在|zai4",
+        "门口|men2 kou3"
+      ],
+      "spoken": "an4 zhao4/gui1 ding4 , la1 ji1/bu4/neng2/fang4/zai4/men2 kou3 .",
+      "de": "Laut Vorschrift darf der Müll nicht vor der Tür stehen.",
+      "lit": "Gemäß der Vorschrift kann der Müll nicht am Eingang abgestellt werden."
+    },
+    {
+      "id": "h4-l34-s25",
+      "zh": "垃圾的事，谁也不想管。",
+      "words": [
+        "垃圾|la1 ji1",
+        "的|de5",
+        "事|shi4",
+        "谁|shei2",
+        "也|ye3",
+        "不|bu4",
+        "想|xiang3",
+        "管|guan3"
+      ],
+      "spoken": "la1 ji1/de5/shi4 , shei2/ye3/bu4/xiang2/guan3 .",
+      "de": "Um den Müll will sich keiner kümmern.",
+      "lit": "Um die Sache mit dem Müll will sich niemand kümmern."
+    },
+    {
+      "id": "h4-l34-s26",
+      "zh": "你别管我，我自己来。",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "管|guan3",
+        "我|wo3",
+        "我|wo3",
+        "自己|zi4 ji3",
+        "来|lai2"
+      ],
+      "spoken": "ni3/bie2/guan2/wo3 , wo3/zi4 ji3/lai2 .",
+      "de": "Lass nur, ich mach das selbst.",
+      "lit": "Kümmere dich nicht um mich, ich mache es selbst."
+    },
+    {
+      "id": "h4-l34-s27",
+      "zh": "丽娜的大学和小区在一个区。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "大学|da4 xue2",
+        "和|he2",
+        "小区|xiao3 qu1",
+        "在|zai4",
+        "一|yi1",
+        "个|ge4",
+        "区|qu1"
+      ],
+      "spoken": "li4 na4/de5/da4 xue2/he2/xiao3 qu1/zai4/yi2/ge5/qu1 .",
+      "de": "Lenas Uni und ihre Wohnanlage liegen im selben Bezirk.",
+      "lit": "Lenas Universität und Wohnanlage sind in einem Bezirk."
+    },
+    {
+      "id": "h4-l34-s28",
+      "zh": "楼下的阿姨什么都要管。",
+      "words": [
+        "楼|lou2",
+        "下|xia4",
+        "的|de5",
+        "阿姨|a1 yi2",
+        "什么|shen2 me5",
+        "都|dou1",
+        "要|yao4",
+        "管|guan3"
+      ],
+      "spoken": "lou2/xia4/de5/a1 yi2/shen2 me5/dou1/yao4/guan3 .",
+      "de": "Die ältere Dame von unten mischt sich in alles ein.",
+      "lit": "Die Tante von unten will sich um alles kümmern."
+    },
+    {
+      "id": "h4-l34-v02",
+      "zh": "公司规定，早上九点到下午六点上班。",
+      "words": [
+        "公司|gong1 si1",
+        "规定|gui1 ding4",
+        "早上|zao3 shang5",
+        "九|jiu3",
+        "点|dian3",
+        "到|dao4",
+        "下午|xia4 wu3",
+        "六|liu4",
+        "点|dian3",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "gong1 si1/gui1 ding4 , zao3 shang5/jiu2/dian3/dao4/xia4 wu3/liu4/dian3/shang4 ban1 .",
+      "de": "Die Firma schreibt vor: Arbeitszeit ist von neun Uhr morgens bis sechs Uhr abends.",
+      "lit": "Die Firma legt fest, von morgens neun Uhr bis nachmittags sechs Uhr arbeitet man.",
+      "of": "h4-l34-s22"
+    },
+    {
+      "id": "h4-l34-s29",
+      "zh": "请将垃圾扔进桶里。",
+      "words": [
+        "请|qing3",
+        "将|jiang1",
+        "垃圾|la1 ji1",
+        "扔|reng1",
+        "进|jin4",
+        "桶|tong3",
+        "里|li3"
+      ],
+      "spoken": "qing3/jiang1/la1 ji1/reng1/jin4/tong3/li5 .",
+      "de": "Bitte werfen Sie den Müll in die Tonne.",
+      "lit": "Bitte werfen Sie den Müll in die Tonne hinein."
+    },
+    {
+      "id": "h4-l34-s30",
+      "zh": "垃圾的事由楼下的阿姨负责。",
+      "words": [
+        "垃圾|la1 ji1",
+        "的|de5",
+        "事|shi4",
+        "由|you2",
+        "楼|lou2",
+        "下|xia4",
+        "的|de5",
+        "阿姨|a1 yi2",
+        "负责|fu4 ze2"
+      ],
+      "spoken": "la1 ji1/de5/shi4/you2/lou2/xia4/de5/a1 yi2/fu4 ze2 .",
+      "de": "Für den Müll ist die ältere Dame von unten zuständig.",
+      "lit": "Die Sache mit dem Müll wird von der Tante von unten verantwortet."
+    },
+    {
+      "id": "h4-l34-s31",
+      "zh": "请将门关好。",
+      "words": [
+        "请|qing3",
+        "将|jiang1",
+        "门|men2",
+        "关|guan1",
+        "好|hao3"
+      ],
+      "spoken": "qing3/jiang1/men2/guan1/hao3 .",
+      "de": "Bitte schließen Sie die Tür.",
+      "lit": "Bitte schließen Sie die Tür gut."
+    },
+    {
+      "id": "h4-l34-s32",
+      "zh": "从下个月开始，小区将有新的规定。",
+      "words": [
+        "从|cong2",
+        "下|xia4",
+        "个|ge4",
+        "月|yue4",
+        "开始|kai1 shi3",
+        "小区|xiao3 qu1",
+        "将|jiang1",
+        "有|you3",
+        "新|xin1",
+        "的|de5",
+        "规定|gui1 ding4"
+      ],
+      "spoken": "cong2/xia4/ge5/yue4/kai1 shi3 , xiao3 qu1/jiang1/you3/xin1/de5/gui1 ding4 .",
+      "de": "Ab nächsten Monat gelten in der Wohnanlage neue Vorschriften.",
+      "lit": "Vom nächsten Monat an wird die Wohnanlage neue Vorschriften haben."
+    },
+    {
+      "id": "h4-l34-s33",
+      "zh": "怎么分，由你们自己决定。",
+      "words": [
+        "怎么|zen3 me5",
+        "分|fen1",
+        "由|you2",
+        "你们|ni3 men5",
+        "自己|zi4 ji3",
+        "决定|jue2 ding4"
+      ],
+      "spoken": "zen3 me5/fen1 , you2/ni3 men5/zi4 ji3/jue2 ding4 .",
+      "de": "Wie ihr aufteilt, entscheidet ihr selbst.",
+      "lit": "Wie man aufteilt, wird von euch selbst entschieden."
+    },
+    {
+      "id": "h4-l34-s34",
+      "zh": "这次会议由浩然安排。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "会议|hui4 yi4",
+        "由|you2",
+        "浩然|hao4 ran2",
+        "安排|an1 pai2"
+      ],
+      "spoken": "zhe4/ci4/hui4 yi4/you2/hao4 ran2/an1 pai2 .",
+      "de": "Diese Sitzung organisiert Haoran.",
+      "lit": "Diese Sitzung wird von Haoran geplant."
+    },
+    {
+      "id": "h4-l34-s35",
+      "zh": "明天将有大雨。",
+      "words": [
+        "明天|ming2 tian1",
+        "将|jiang1",
+        "有|you3",
+        "大|da4",
+        "雨|yu3"
+      ],
+      "spoken": "ming2 tian1/jiang1/you3/da4/yu3 .",
+      "de": "Morgen soll es stark regnen.",
+      "lit": "Morgen wird es großen Regen geben."
+    },
+    {
+      "id": "h4-l34-s36",
+      "zh": "第一天，很多人还是把垃圾都扔进一个桶里。",
+      "words": [
+        "第|di4",
+        "一|yi1",
+        "天|tian1",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "还是|hai2 shi5",
+        "把|ba3",
+        "垃圾|la1 ji1",
+        "都|dou1",
+        "扔|reng1",
+        "进|jin4",
+        "一|yi1",
+        "个|ge4",
+        "桶|tong3",
+        "里|li3"
+      ],
+      "spoken": "di4/yi1/tian1 , hen3/duo1/ren2/hai2 shi5/ba3/la1 ji1/dou1/reng1/jin4/yi2/ge5/tong3/li5 .",
+      "de": "Am ersten Tag werfen viele trotzdem noch alles in eine Tonne.",
+      "lit": "Am ersten Tag werfen viele Leute den Müll immer noch ganz in eine Tonne hinein."
+    },
+    {
+      "id": "h4-l34-s37",
+      "zh": "楼下的阿姨很严格，每个袋子都要打开看看。",
+      "words": [
+        "楼|lou2",
+        "下|xia4",
+        "的|de5",
+        "阿姨|a1 yi2",
+        "很|hen3",
+        "严格|yan2 ge2",
+        "每|mei3",
+        "个|ge4",
+        "袋子|dai4 zi5",
+        "都|dou1",
+        "要|yao4",
+        "打开|da3 kai1",
+        "看看|kan4 kan5"
+      ],
+      "spoken": "lou2/xia4/de5/a1 yi2/hen3/yan2 ge2 , mei3/ge5/dai4 zi5/dou1/yao4/da3 kai1/kan4 kan5 .",
+      "de": "Die ältere Dame von unten ist sehr streng und schaut in jede Tüte.",
+      "lit": "Die Tante von unten ist sehr streng, jede Tüte will sie öffnen und anschauen."
+    },
+    {
+      "id": "h4-l34-s38",
+      "zh": "丽娜分得很正确，阿姨表扬了她。",
+      "words": [
+        "丽娜|li4 na4",
+        "分|fen1",
+        "得|de5",
+        "很|hen3",
+        "正确|zheng4 que4",
+        "阿姨|a1 yi2",
+        "表扬|biao3 yang2",
+        "了|le5",
+        "她|ta1"
+      ],
+      "spoken": "li4 na4/fen1/de5/hen3/zheng4 que4 , a1 yi2/biao3 yang2/le5/ta1 .",
+      "de": "Lena trennt alles richtig, und die Dame lobt sie.",
+      "lit": "Lena teilt sehr korrekt auf, die Tante hat sie gelobt."
+    },
+    {
+      "id": "h4-l34-s39",
+      "zh": "浩然说，他住的小区还没有这个规定。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "住|zhu4",
+        "的|de5",
+        "小区|xiao3 qu1",
+        "还|hai2",
+        "没有|mei2 you3",
+        "这|zhe4",
+        "个|ge4",
+        "规定|gui1 ding4"
+      ],
+      "spoken": "hao4 ran2/shuo1 , ta1/zhu4/de5/xiao3 qu1/hai2/mei2 you3/zhe4/ge5/gui1 ding4 .",
+      "de": "Haoran sagt, in seiner Wohnanlage gibt es diese Vorschrift noch nicht.",
+      "lit": "Haoran sagt, die Wohnanlage, in der er wohnt, hat diese Vorschrift noch nicht."
+    },
+    {
+      "id": "h4-l34-s40",
+      "zh": "欣怡在厨房里也放了两个桶。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "厨房|chu2 fang2",
+        "里|li3",
+        "也|ye3",
+        "放|fang4",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "桶|tong3"
+      ],
+      "spoken": "xin1 yi2/zai4/chu2 fang2/li5/ye3/fang4/le5/liang3/ge5/tong3 .",
+      "de": "Xinyi hat in der Küche auch zwei Eimer aufgestellt."
+    },
+    {
+      "id": "h4-l34-s41",
+      "zh": "按时扔垃圾，不是很难的事。",
+      "words": [
+        "按时|an4 shi2",
+        "扔|reng1",
+        "垃圾|la1 ji1",
+        "不|bu4",
+        "是|shi4",
+        "很|hen3",
+        "难|nan2",
+        "的|de5",
+        "事|shi4"
+      ],
+      "spoken": "an4 shi2/reng1/la1 ji1 , bu2/shi4/hen3/nan2/de5/shi4 .",
+      "de": "Den Müll zur richtigen Zeit rauszubringen ist nicht schwer.",
+      "lit": "Pünktlich den Müll wegzuwerfen ist keine sehr schwere Sache."
+    },
+    {
+      "id": "h4-l34-s42",
+      "zh": "分得不正确的垃圾，阿姨会再分一次。",
+      "words": [
+        "分|fen1",
+        "得|de5",
+        "不|bu4",
+        "正确|zheng4 que4",
+        "的|de5",
+        "垃圾|la1 ji1",
+        "阿姨|a1 yi2",
+        "会|hui4",
+        "再|zai4",
+        "分|fen1",
+        "一|yi1",
+        "次|ci4"
+      ],
+      "spoken": "fen1/de5/bu2/zheng4 que4/de5/la1 ji1 , a1 yi2/hui4/zai4/fen1/yi2/ci4 .",
+      "de": "Falsch getrennten Müll sortiert die Dame noch einmal.",
+      "lit": "Den nicht korrekt aufgeteilten Müll teilt die Tante noch einmal auf."
+    },
+    {
+      "id": "h4-l34-v03",
+      "zh": "欣怡分得很正确，阿姨表扬了她。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "分|fen1",
+        "得|de5",
+        "很|hen3",
+        "正确|zheng4 que4",
+        "阿姨|a1 yi2",
+        "表扬|biao3 yang2",
+        "了|le5",
+        "她|ta1"
+      ],
+      "spoken": "xin1 yi2/fen1/de5/hen3/zheng4 que4 , a1 yi2/biao3 yang2/le5/ta1 .",
+      "de": "Xinyi trennt alles richtig, und die Dame lobt sie.",
+      "lit": "Xinyi teilt sehr korrekt auf, die Tante hat sie gelobt.",
+      "of": "h4-l34-s38"
+    },
+    {
+      "id": "h4-l35-s01",
+      "zh": "欣怡去购物的时候，总是带着自己的袋子。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "去|qu4",
+        "购物|gou4 wu4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "总是|zong3 shi4",
+        "带|dai4",
+        "着|zhe5",
+        "自己|zi4 ji3",
+        "的|de5",
+        "袋子|dai4 zi5"
+      ],
+      "spoken": "xin1 yi2/qu4/gou4 wu4/de5/shi2 hou5 , zong3 shi4/dai4/zhe5/zi4 ji3/de5/dai4 zi5 .",
+      "de": "Wenn Xinyi einkaufen geht, hat sie immer ihre eigene Tasche dabei.",
+      "lit": "Wenn Xinyi einkaufen geht, trägt sie immer ihre eigene Tasche bei sich."
+    },
+    {
+      "id": "h4-l35-s02",
+      "zh": "她说，这样可以节约很多塑料袋。",
+      "words": [
+        "她|ta1",
+        "说|shuo1",
+        "这样|zhe4 yang4",
+        "可以|ke3 yi3",
+        "节约|jie2 yue1",
+        "很|hen3",
+        "多|duo1",
+        "塑料|su4 liao4",
+        "袋|dai4|袋子"
+      ],
+      "spoken": "ta1/shuo1 , zhe4 yang4/ke2 yi3/jie2 yue1/hen3/duo1/su4 liao4/dai4 .",
+      "de": "Sie sagt, so kann man viele Plastiktüten sparen."
+    },
+    {
+      "id": "h4-l35-s03",
+      "zh": "浩然买一瓶水也要一个袋子，真浪费！",
+      "words": [
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "一|yi1",
+        "瓶|ping2",
+        "水|shui3",
+        "也|ye3",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "袋子|dai4 zi5",
+        "真|zhen1",
+        "浪费|lang4 fei4"
+      ],
+      "spoken": "hao4 ran2/mai3/yi4/ping2/shui2/ye3/yao4/yi2/ge5/dai4 zi5 , zhen1/lang4 fei4 !",
+      "de": "Haoran nimmt sogar für eine Flasche Wasser eine Tüte, was für eine Verschwendung!",
+      "lit": "Haoran kauft eine Flasche Wasser und will auch eine Tüte, wirklich verschwenderisch!"
+    },
+    {
+      "id": "h4-l35-s04",
+      "zh": "网上购物很方便，可是袋子和盒子特别多。",
+      "words": [
+        "网上|wang3 shang5",
+        "购物|gou4 wu4",
+        "很|hen3",
+        "方便|fang1 bian4",
+        "可是|ke3 shi4",
+        "袋子|dai4 zi5",
+        "和|he2",
+        "盒子|he2 zi5",
+        "特别|te4 bie2",
+        "多|duo1"
+      ],
+      "spoken": "wang3 shang5/gou4 wu4/hen3/fang1 bian4 , ke3 shi4/dai4 zi5/he2/he2 zi5/te4 bie2/duo1 .",
+      "de": "Online einkaufen ist bequem, aber man hat besonders viele Tüten und Schachteln.",
+      "lit": "Im Internet einkaufen ist sehr bequem, aber Tüten und Schachteln sind besonders viele."
+    },
+    {
+      "id": "h4-l35-s05",
+      "zh": "别浪费水。",
+      "words": [
+        "别|bie2",
+        "浪费|lang4 fei4",
+        "水|shui3"
+      ],
+      "spoken": "bie2/lang4 fei4/shui3 .",
+      "de": "Verschwende kein Wasser."
+    },
+    {
+      "id": "h4-l35-s06",
+      "zh": "丽娜很节约，很少买新衣服。",
+      "words": [
+        "丽娜|li4 na4",
+        "很|hen3",
+        "节约|jie2 yue1",
+        "很|hen3",
+        "少|shao3",
+        "买|mai3",
+        "新|xin1",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "li4 na4/hen3/jie2 yue1 , hen2/shao2/mai3/xin1/yi1 fu5 .",
+      "de": "Lena ist sparsam und kauft selten neue Kleidung.",
+      "lit": "Lena ist sehr sparsam, sie kauft sehr selten neue Kleidung."
+    },
+    {
+      "id": "h4-l35-s07",
+      "zh": "周末，她们常常一起去商场购物。",
+      "words": [
+        "周末|zhou1 mo4",
+        "她们|ta1 men5",
+        "常常|chang2 chang2",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "商场|shang1 chang3",
+        "购物|gou4 wu4"
+      ],
+      "spoken": "zhou1 mo4 , ta1 men5/chang2 chang2/yi4 qi3/qu4/shang1 chang3/gou4 wu4 .",
+      "de": "Am Wochenende gehen die beiden oft zusammen ins Einkaufszentrum.",
+      "lit": "Am Wochenende gehen sie oft zusammen ins Einkaufszentrum einkaufen."
+    },
+    {
+      "id": "h4-l35-v01",
+      "zh": "欣怡很节约，很少买新衣服。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "节约|jie2 yue1",
+        "很|hen3",
+        "少|shao3",
+        "买|mai3",
+        "新|xin1",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "xin1 yi2/hen3/jie2 yue1 , hen2/shao2/mai3/xin1/yi1 fu5 .",
+      "de": "Xinyi ist sparsam und kauft selten neue Kleidung.",
+      "lit": "Xinyi ist sehr sparsam, sie kauft sehr selten neue Kleidung.",
+      "of": "h4-l35-s06"
+    },
+    {
+      "id": "h4-l35-s08",
+      "zh": "不管去哪儿，欣怡都带着这个袋子。",
+      "words": [
+        "不管|bu4 guan3",
+        "去|qu4",
+        "哪儿|na3 r5",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "带|dai4",
+        "着|zhe5",
+        "这|zhe4",
+        "个|ge4",
+        "袋子|dai4 zi5"
+      ],
+      "spoken": "bu4 guan3/qu4/na3 r5 , xin1 yi2/dou1/dai4/zhe5/zhe4/ge5/dai4 zi5 .",
+      "de": "Egal, wohin sie geht, Xinyi hat diese Tasche immer dabei.",
+      "lit": "Egal, wohin sie geht, Xinyi trägt diese Tasche immer bei sich."
+    },
+    {
+      "id": "h4-l35-s09",
+      "zh": "不管买什么，浩然都要一个塑料袋。",
+      "words": [
+        "不管|bu4 guan3",
+        "买|mai3",
+        "什么|shen2 me5",
+        "浩然|hao4 ran2",
+        "都|dou1",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "塑料|su4 liao4",
+        "袋|dai4|袋子"
+      ],
+      "spoken": "bu4 guan2/mai3/shen2 me5 , hao4 ran2/dou1/yao4/yi2/ge5/su4 liao4/dai4 .",
+      "de": "Egal, was er kauft, Haoran will immer eine Plastiktüte.",
+      "lit": "Egal, was er kauft, Haoran will immer eine Plastiktüte."
+    },
+    {
+      "id": "h4-l35-s10",
+      "zh": "不管别人怎么说，他也不改变。",
+      "words": [
+        "不管|bu4 guan3",
+        "别人|bie2 ren2",
+        "怎么|zen3 me5",
+        "说|shuo1",
+        "他|ta1",
+        "也|ye3",
+        "不|bu4",
+        "改变|gai3 bian4"
+      ],
+      "spoken": "bu4 guan3/bie2 ren2/zen3 me5/shuo1 , ta1/ye3/bu4/gai3 bian4 .",
+      "de": "Egal, was andere sagen, er ändert sich nicht.",
+      "lit": "Egal, wie andere reden, er ändert sich auch nicht."
+    },
+    {
+      "id": "h4-l35-s11",
+      "zh": "不管天气怎么样，她每天都骑车去学校。",
+      "words": [
+        "不管|bu4 guan3",
+        "天气|tian1 qi4",
+        "怎么样|zen3 me5 yang4",
+        "她|ta1",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "骑|qi2",
+        "车|che1",
+        "去|qu4",
+        "学校|xue2 xiao4"
+      ],
+      "spoken": "bu4 guan3/tian1 qi4/zen3 me5 yang4 , ta1/mei3/tian1/dou1/qi2/che1/qu4/xue2 xiao4 .",
+      "de": "Egal, wie das Wetter ist, sie fährt jeden Tag mit dem Rad zur Uni.",
+      "lit": "Egal, wie das Wetter ist, sie fährt jeden Tag mit dem Rad zur Schule.",
+      "alt": [
+        "不管天气怎么样，每天她都骑车去学校。"
+      ]
+    },
+    {
+      "id": "h4-l35-s12",
+      "zh": "不管多忙，丽娜都自己做饭。",
+      "words": [
+        "不管|bu4 guan3",
+        "多|duo1",
+        "忙|mang2",
+        "丽娜|li4 na4",
+        "都|dou1",
+        "自己|zi4 ji3",
+        "做|zuo4",
+        "饭|fan4"
+      ],
+      "spoken": "bu4 guan3/duo1/mang2 , li4 na4/dou1/zi4 ji3/zuo4/fan4 .",
+      "de": "Egal, wie viel sie zu tun hat, Lena kocht selbst.",
+      "lit": "Egal, wie beschäftigt, Lena macht das Essen selbst."
+    },
+    {
+      "id": "h4-l35-s13",
+      "zh": "不管是谁，都要按照规定扔垃圾。",
+      "words": [
+        "不管|bu4 guan3",
+        "是|shi4",
+        "谁|shei2",
+        "都|dou1",
+        "要|yao4",
+        "按照|an4 zhao4",
+        "规定|gui1 ding4",
+        "扔|reng1",
+        "垃圾|la1 ji1"
+      ],
+      "spoken": "bu4 guan3/shi4/shei2 , dou1/yao4/an4 zhao4/gui1 ding4/reng1/la1 ji1 .",
+      "de": "Egal, wer es ist, jeder muss den Müll nach Vorschrift wegwerfen.",
+      "lit": "Egal, wer es ist, alle müssen gemäß der Vorschrift den Müll wegwerfen."
+    },
+    {
+      "id": "h4-l35-s14",
+      "zh": "用自己的袋子，可以减少垃圾。",
+      "words": [
+        "用|yong4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "袋子|dai4 zi5",
+        "可以|ke3 yi3",
+        "减少|jian3 shao3",
+        "垃圾|la1 ji1"
+      ],
+      "spoken": "yong4/zi4 ji3/de5/dai4 zi5 , ke2 yi2/jian2 shao3/la1 ji1 .",
+      "de": "Wer eine eigene Tasche benutzt, macht weniger Müll.",
+      "lit": "Benutzt man die eigene Tasche, kann man den Müll verringern."
+    },
+    {
+      "id": "h4-l35-s15",
+      "zh": "塑料袋有很多坏处。",
+      "words": [
+        "塑料|su4 liao4",
+        "袋|dai4|袋子",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "坏处|huai4 chu4"
+      ],
+      "spoken": "su4 liao4/dai4/you2/hen3/duo1/huai4 chu4 .",
+      "de": "Plastiktüten haben viele Nachteile."
+    },
+    {
+      "id": "h4-l35-s16",
+      "zh": "少用塑料，对大家都有好处。",
+      "words": [
+        "少|shao3",
+        "用|yong4",
+        "塑料|su4 liao4",
+        "对|dui4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "有|you3",
+        "好处|hao3 chu4"
+      ],
+      "spoken": "shao3/yong4/su4 liao4 , dui4/da4 jia1/dou1/you2/hao3 chu4 .",
+      "de": "Weniger Plastik ist gut für alle.",
+      "lit": "Wenig Plastik benutzen hat für alle Vorteile."
+    },
+    {
+      "id": "h4-l35-s17",
+      "zh": "浩然想减五公斤。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "减|jian3",
+        "五|wu3",
+        "公斤|gong1 jin1"
+      ],
+      "spoken": "hao4 ran2/xiang2/jian2/wu3/gong1 jin1 .",
+      "de": "Haoran will fünf Kilo abnehmen.",
+      "lit": "Haoran will fünf Kilo verringern."
+    },
+    {
+      "id": "h4-l35-s18",
+      "zh": "十减三是七。",
+      "words": [
+        "十|shi2",
+        "减|jian3",
+        "三|san1",
+        "是|shi4",
+        "七|qi1"
+      ],
+      "spoken": "shi2/jian3/san1/shi4/qi1 .",
+      "de": "Zehn minus drei ist sieben."
+    },
+    {
+      "id": "h4-l35-s19",
+      "zh": "网上购物有好处，也有坏处。",
+      "words": [
+        "网上|wang3 shang5",
+        "购物|gou4 wu4",
+        "有|you3",
+        "好处|hao3 chu4",
+        "也|ye3",
+        "有|you3",
+        "坏处|huai4 chu4"
+      ],
+      "spoken": "wang3 shang5/gou4 wu4/you2/hao3 chu4 , ye2/you3/huai4 chu4 .",
+      "de": "Online einkaufen hat Vor- und Nachteile.",
+      "lit": "Im Internet einkaufen hat Vorteile und auch Nachteile."
+    },
+    {
+      "id": "h4-l35-s20",
+      "zh": "最近，小区的垃圾减少了很多。",
+      "words": [
+        "最近|zui4 jin4",
+        "小区|xiao3 qu1",
+        "的|de5",
+        "垃圾|la1 ji1",
+        "减少|jian3 shao3",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zui4 jin4 , xiao3 qu1/de5/la1 ji1/jian2 shao3/le5/hen3/duo1 .",
+      "de": "In letzter Zeit gibt es in der Wohnanlage viel weniger Müll.",
+      "lit": "In letzter Zeit hat der Müll der Wohnanlage sehr abgenommen."
+    },
+    {
+      "id": "h4-l35-v02",
+      "zh": "少开车，对大家都有好处。",
+      "words": [
+        "少|shao3",
+        "开|kai1",
+        "车|che1",
+        "对|dui4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "有|you3",
+        "好处|hao3 chu4"
+      ],
+      "spoken": "shao3/kai1/che1 , dui4/da4 jia1/dou1/you2/hao3 chu4 .",
+      "de": "Weniger Auto fahren ist gut für alle.",
+      "lit": "Wenig Auto fahren hat für alle Vorteile.",
+      "of": "h4-l35-s16"
+    },
+    {
+      "id": "h4-l35-s21",
+      "zh": "晚饭剩了很多菜，欣怡都放进了冰箱。",
+      "words": [
+        "晚饭|wan3 fan4",
+        "剩|sheng4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "菜|cai4",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "放|fang4",
+        "进|jin4",
+        "了|le5",
+        "冰箱|bing1 xiang1"
+      ],
+      "spoken": "wan3 fan4/sheng4/le5/hen3/duo1/cai4 , xin1 yi2/dou1/fang4/jin4/le5/bing1 xiang1 .",
+      "de": "Vom Abendessen ist viel übrig, Xinyi stellt alles in den Kühlschrank.",
+      "lit": "Vom Abendessen sind viele Gerichte übrig geblieben, Xinyi hat alles in den Kühlschrank gestellt."
+    },
+    {
+      "id": "h4-l35-s22",
+      "zh": "丽娜去超市，顺便把垃圾扔了。",
+      "words": [
+        "丽娜|li4 na4",
+        "去|qu4",
+        "超市|chao1 shi4",
+        "顺便|shun4 bian4",
+        "把|ba3",
+        "垃圾|la1 ji1",
+        "扔|reng1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/qu4/chao1 shi4 , shun4 bian4/ba3/la1 ji1/reng1/le5 .",
+      "de": "Lena geht zum Supermarkt und bringt dabei gleich den Müll raus.",
+      "lit": "Lena geht zum Supermarkt und wirft bei der Gelegenheit den Müll weg."
+    },
+    {
+      "id": "h4-l35-s23",
+      "zh": "家里缺什么，你顺便买回来吧。",
+      "words": [
+        "家|jia1",
+        "里|li3",
+        "缺|que1",
+        "什么|shen2 me5",
+        "你|ni3",
+        "顺便|shun4 bian4",
+        "买|mai3",
+        "回来|hui2 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "jia1/li5/que1/shen2 me5 , ni3/shun4 bian4/mai3/hui2 lai5/ba5 .",
+      "de": "Bring doch gleich mit, was zu Hause fehlt.",
+      "lit": "Was zu Hause fehlt, kauf es bei der Gelegenheit und bring es mit."
+    },
+    {
+      "id": "h4-l35-s24",
+      "zh": "在中国，超市的塑料袋要花钱买。",
+      "words": [
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "超市|chao1 shi4",
+        "的|de5",
+        "塑料|su4 liao4",
+        "袋|dai4|袋子",
+        "要|yao4",
+        "花|hua1",
+        "钱|qian2",
+        "买|mai3"
+      ],
+      "spoken": "zai4/zhong1 guo2 , chao1 shi4/de5/su4 liao4/dai4/yao4/hua1/qian2/mai3 .",
+      "de": "In China muss man Plastiktüten im Supermarkt bezahlen.",
+      "lit": "In China muss man die Plastiktüten des Supermarkts mit Geld kaufen."
+    },
+    {
+      "id": "h4-l35-s25",
+      "zh": "冰箱里只剩两个鸡蛋了。",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "里|li3",
+        "只|zhi3",
+        "剩|sheng4",
+        "两|liang3",
+        "个|ge4",
+        "鸡蛋|ji1 dan4",
+        "了|le5"
+      ],
+      "spoken": "bing1 xiang1/li5/zhi3/sheng4/liang3/ge5/ji1 dan4/le5 .",
+      "de": "Im Kühlschrank sind nur noch zwei Eier.",
+      "lit": "Im Kühlschrank sind nur noch zwei Eier übrig."
+    },
+    {
+      "id": "h4-l35-s26",
+      "zh": "我们不缺袋子，家里有很多。",
+      "words": [
+        "我们|wo3 men5",
+        "不|bu4",
+        "缺|que1",
+        "袋子|dai4 zi5",
+        "家|jia1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "wo3 men5/bu4/que1/dai4 zi5 , jia1/li5/you2/hen3/duo1 .",
+      "de": "Tüten haben wir genug, zu Hause gibt es viele.",
+      "lit": "Uns fehlen keine Tüten, zu Hause gibt es viele."
+    },
+    {
+      "id": "h4-l35-s27",
+      "zh": "浩然来丽娜家，顺便带了一些水果。",
+      "words": [
+        "浩然|hao4 ran2",
+        "来|lai2",
+        "丽娜|li4 na4",
+        "家|jia1",
+        "顺便|shun4 bian4",
+        "带|dai4",
+        "了|le5",
+        "一些|yi4 xie1",
+        "水果|shui3 guo3"
+      ],
+      "spoken": "hao4 ran2/lai2/li4 na4/jia1 , shun4 bian4/dai4/le5/yi4 xie1/shui2 guo3 .",
+      "de": "Haoran kommt zu Lena und bringt bei der Gelegenheit etwas Obst mit.",
+      "lit": "Haoran kommt zu Lena nach Hause und hat bei der Gelegenheit etwas Obst mitgebracht."
+    },
+    {
+      "id": "h4-l35-s28",
+      "zh": "浩然家里的塑料袋已经有一百多个了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "家|jia1",
+        "里|li3",
+        "的|de5",
+        "塑料|su4 liao4",
+        "袋|dai4|袋子",
+        "已经|yi3 jing1",
+        "有|you3",
+        "一|yi1",
+        "百|bai3",
+        "多|duo1",
+        "个|ge4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/jia1/li5/de5/su4 liao4/dai4/yi3 jing1/you3/yi4/bai3/duo1/ge5/le5 .",
+      "de": "Bei Haoran zu Hause sind schon über hundert Plastiktüten.",
+      "lit": "Die Plastiktüten bei Haoran zu Hause sind schon über hundert Stück."
+    },
+    {
+      "id": "h4-l35-s29",
+      "zh": "他说，这些袋子他都会再用。",
+      "words": [
+        "他|ta1",
+        "说|shuo1",
+        "这些|zhe4 xie1",
+        "袋子|dai4 zi5",
+        "他|ta1",
+        "都|dou1",
+        "会|hui4",
+        "再|zai4",
+        "用|yong4"
+      ],
+      "spoken": "ta1/shuo1 , zhe4 xie1/dai4 zi5/ta1/dou1/hui4/zai4/yong4 .",
+      "de": "Er sagt, er benutzt alle diese Tüten wieder.",
+      "lit": "Er sagt, diese Tüten wird er alle wieder benutzen."
+    },
+    {
+      "id": "h4-l35-s30",
+      "zh": "晓雨送给他一个大袋子，让他购物的时候用。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "送|song4",
+        "给|gei3",
+        "他|ta1",
+        "一|yi1",
+        "个|ge4",
+        "大|da4",
+        "袋子|dai4 zi5",
+        "让|rang4",
+        "他|ta1",
+        "购物|gou4 wu4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "用|yong4"
+      ],
+      "spoken": "xiao2 yu3/song4/gei3/ta1/yi2/ge5/da4/dai4 zi5 , rang4/ta1/gou4 wu4/de5/shi2 hou5/yong4 .",
+      "de": "Xiaoyu schenkt ihm eine große Tasche für den Einkauf.",
+      "lit": "Xiaoyu schenkt ihm eine große Tasche, damit er sie beim Einkaufen benutzt."
+    },
+    {
+      "id": "h4-l35-s31",
+      "zh": "欣怡说了很多次都没用，晓雨一说他就听了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "次|ci4",
+        "都|dou1",
+        "没|mei2",
+        "用|yong4",
+        "晓雨|xiao3 yu3",
+        "一|yi1",
+        "说|shuo1",
+        "他|ta1",
+        "就|jiu4",
+        "听|ting1",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/shuo1/le5/hen3/duo1/ci4/dou1/mei2/yong4 , xiao2 yu3/yi4/shuo1/ta1/jiu4/ting1/le5 .",
+      "de": "Xinyi hat es ihm oft gesagt, ohne Erfolg; Xiaoyu sagt es einmal, und er hört.",
+      "lit": "Xinyi hat es viele Male gesagt, es nützte nichts; kaum sagt es Xiaoyu, hört er."
+    },
+    {
+      "id": "h4-l35-s32",
+      "zh": "这件事使欣怡有点儿生气。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "使|shi3",
+        "欣怡|xin1 yi2",
+        "有点儿|you3 dian3 r5",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "zhe4/jian4/shi4/shi3/xin1 yi2/you2 dian3 r5/sheng1 qi4 .",
+      "de": "Das ärgert Xinyi ein bisschen.",
+      "lit": "Diese Sache macht Xinyi etwas wütend."
+    },
+    {
+      "id": "h4-l35-s33",
+      "zh": "不管晓雨说什么，浩然都觉得对。",
+      "words": [
+        "不管|bu4 guan3",
+        "晓雨|xiao3 yu3",
+        "说|shuo1",
+        "什么|shen2 me5",
+        "浩然|hao4 ran2",
+        "都|dou1",
+        "觉得|jue2 de5",
+        "对|dui4"
+      ],
+      "spoken": "bu4 guan2/xiao2 yu3/shuo1/shen2 me5 , hao4 ran2/dou1/jue2 de5/dui4 .",
+      "de": "Egal, was Xiaoyu sagt, Haoran findet es richtig."
+    },
+    {
+      "id": "h4-l35-s34",
+      "zh": "欣怡说，浩然的袋子够用十年了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "袋子|dai4 zi5",
+        "够|gou4",
+        "用|yong4",
+        "十|shi2",
+        "年|nian2",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/shuo1 , hao4 ran2/de5/dai4 zi5/gou4/yong4/shi2/nian2/le5 .",
+      "de": "Xinyi sagt, Haorans Tüten reichen für zehn Jahre.",
+      "lit": "Xinyi sagt, Haorans Tüten reichen zehn Jahre zum Benutzen."
+    },
+    {
+      "id": "h4-l35-v03",
+      "zh": "丽娜送给妈妈一个大袋子，让她购物的时候用。",
+      "words": [
+        "丽娜|li4 na4",
+        "送|song4",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "一|yi1",
+        "个|ge4",
+        "大|da4",
+        "袋子|dai4 zi5",
+        "让|rang4",
+        "她|ta1",
+        "购物|gou4 wu4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "用|yong4"
+      ],
+      "spoken": "li4 na4/song4/gei3/ma1 ma5/yi2/ge5/da4/dai4 zi5 , rang4/ta1/gou4 wu4/de5/shi2 hou5/yong4 .",
+      "de": "Lena schenkt ihrer Mutter eine große Tasche für den Einkauf.",
+      "lit": "Lena schenkt der Mutter eine große Tasche, damit sie sie beim Einkaufen benutzt.",
+      "of": "h4-l35-s30"
+    },
+    {
+      "id": "h4-l36-s01",
+      "zh": "这个周末，学校有一个种树的活动。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "周末|zhou1 mo4",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "种|zhong4",
+        "树|shu4",
+        "的|de5",
+        "活动|huo2 dong4"
+      ],
+      "spoken": "zhe4/ge5/zhou1 mo4 , xue2 xiao4/you3/yi2/ge5/zhong4/shu4/de5/huo2 dong4 .",
+      "de": "Dieses Wochenende gibt es an der Uni eine Aktion zum Bäumepflanzen.",
+      "lit": "Dieses Wochenende hat die Schule eine Aktion, Bäume zu pflanzen."
+    },
+    {
+      "id": "h4-l36-s02",
+      "zh": "丽娜和欣怡都加入了这个活动。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "加入|jia1 ru4",
+        "了|le5",
+        "这|zhe4",
+        "个|ge4",
+        "活动|huo2 dong4"
+      ],
+      "spoken": "li4 na4/he2/xin1 yi2/dou1/jia1 ru4/le5/zhe4/ge5/huo2 dong4 .",
+      "de": "Lena und Xinyi machen beide bei der Aktion mit.",
+      "lit": "Lena und Xinyi sind beide dieser Aktion beigetreten."
+    },
+    {
+      "id": "h4-l36-s03",
+      "zh": "浩然和晓雨也要加入她们。",
+      "words": [
+        "浩然|hao4 ran2",
+        "和|he2",
+        "晓雨|xiao3 yu3",
+        "也|ye3",
+        "要|yao4",
+        "加入|jia1 ru4",
+        "她们|ta1 men5"
+      ],
+      "spoken": "hao4 ran2/he2/xiao2 yu2/ye3/yao4/jia1 ru4/ta1 men5 .",
+      "de": "Haoran und Xiaoyu wollen auch mitmachen.",
+      "lit": "Haoran und Xiaoyu wollen sich ihnen auch anschließen."
+    },
+    {
+      "id": "h4-l36-s04",
+      "zh": "种树的地方在郊区，离学校有三十公里。",
+      "words": [
+        "种|zhong4",
+        "树|shu4",
+        "的|de5",
+        "地方|di4 fang5",
+        "在|zai4",
+        "郊区|jiao1 qu1",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "三|san1",
+        "十|shi2",
+        "公里|gong1 li3"
+      ],
+      "spoken": "zhong4/shu4/de5/di4 fang5/zai4/jiao1 qu1 , li2/xue2 xiao4/you3/san1/shi2/gong1 li3 .",
+      "de": "Gepflanzt wird am Stadtrand, dreißig Kilometer von der Uni entfernt.",
+      "lit": "Der Ort, an dem man Bäume pflanzt, ist am Stadtrand, von der Schule dreißig Kilometer entfernt."
+    },
+    {
+      "id": "h4-l36-s05",
+      "zh": "星期六早上，大家坐车去郊区。",
+      "words": [
+        "星期|xing1 qi1",
+        "六|liu4",
+        "早上|zao3 shang5",
+        "大家|da4 jia1",
+        "坐|zuo4",
+        "车|che1",
+        "去|qu4",
+        "郊区|jiao1 qu1"
+      ],
+      "spoken": "xing1 qi1/liu4/zao3 shang5 , da4 jia1/zuo4/che1/qu4/jiao1 qu1 .",
+      "de": "Am Samstagmorgen fahren alle an den Stadtrand.",
+      "lit": "Samstagmorgen fahren alle mit dem Auto an den Stadtrand."
+    },
+    {
+      "id": "h4-l36-s06",
+      "zh": "丽娜的妈妈在家里种了很多花。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "在|zai4",
+        "家|jia1",
+        "里|li3",
+        "种|zhong4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "花|hua1"
+      ],
+      "spoken": "li4 na4/de5/ma1 ma5/zai4/jia1/li5/zhong4/le5/hen3/duo1/hua1 .",
+      "de": "Lenas Mutter hat zu Hause viele Blumen gepflanzt."
+    },
+    {
+      "id": "h4-l36-s07",
+      "zh": "这个活动很有意思，你也来吧。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "活动|huo2 dong4",
+        "很|hen3",
+        "有|you3",
+        "意思|yi4 si5",
+        "你|ni3",
+        "也|ye3",
+        "来|lai2",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4/ge5/huo2 dong4/hen2/you3/yi4 si5 , ni2/ye3/lai2/ba5 .",
+      "de": "Die Aktion macht Spaß, komm doch auch.",
+      "lit": "Diese Aktion ist sehr interessant, komm du auch."
+    },
+    {
+      "id": "h4-l36-v01",
+      "zh": "种树的地方在郊区，离公司有四十公里。",
+      "words": [
+        "种|zhong4",
+        "树|shu4",
+        "的|de5",
+        "地方|di4 fang5",
+        "在|zai4",
+        "郊区|jiao1 qu1",
+        "离|li2",
+        "公司|gong1 si1",
+        "有|you3",
+        "四|si4",
+        "十|shi2",
+        "公里|gong1 li3"
+      ],
+      "spoken": "zhong4/shu4/de5/di4 fang5/zai4/jiao1 qu1 , li2/gong1 si1/you3/si4/shi2/gong1 li3 .",
+      "de": "Gepflanzt wird am Stadtrand, vierzig Kilometer von der Firma entfernt.",
+      "lit": "Der Ort, an dem man Bäume pflanzt, ist am Stadtrand, von der Firma vierzig Kilometer entfernt.",
+      "of": "h4-l36-s04"
+    },
+    {
+      "id": "h4-l36-s08",
+      "zh": "郊区的自然环境很好。",
+      "words": [
+        "郊区|jiao1 qu1",
+        "的|de5",
+        "自然|zi4 ran2",
+        "环境|huan2 jing4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "jiao1 qu1/de5/zi4 ran2/huan2 jing4/hen2/hao3 .",
+      "de": "Am Stadtrand ist die Natur noch schön.",
+      "lit": "Die natürliche Umgebung am Stadtrand ist sehr gut."
+    },
+    {
+      "id": "h4-l36-s09",
+      "zh": "晓雨很喜欢植物，认识很多花和树。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "植物|zhi2 wu4",
+        "认识|ren4 shi5",
+        "很|hen3",
+        "多|duo1",
+        "花|hua1",
+        "和|he2",
+        "树|shu4"
+      ],
+      "spoken": "xiao2 yu2/hen2/xi3 huan5/zhi2 wu4 , ren4 shi5/hen3/duo1/hua1/he2/shu4 .",
+      "de": "Xiaoyu mag Pflanzen und kennt viele Blumen und Bäume."
+    },
+    {
+      "id": "h4-l36-s10",
+      "zh": "在城市里，很难看到这么多植物。",
+      "words": [
+        "在|zai4",
+        "城市|cheng2 shi4",
+        "里|li3",
+        "很|hen3",
+        "难|nan2",
+        "看|kan4",
+        "到|dao4",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "植物|zhi2 wu4"
+      ],
+      "spoken": "zai4/cheng2 shi4/li5 , hen3/nan2/kan4/dao4/zhe4 me5/duo1/zhi2 wu4 .",
+      "de": "In der Stadt sieht man selten so viele Pflanzen.",
+      "lit": "In der Stadt ist es schwer, so viele Pflanzen zu sehen."
+    },
+    {
+      "id": "h4-l36-s11",
+      "zh": "晓雨说话很自然，一点儿也不紧张。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "说话|shuo1 hua4",
+        "很|hen3",
+        "自然|zi4 ran2",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "紧张|jin3 zhang1"
+      ],
+      "spoken": "xiao2 yu3/shuo1 hua4/hen3/zi4 ran2 , yi4 dian2 r5/ye3/bu4/jin3 zhang1 .",
+      "de": "Xiaoyu redet ganz natürlich, überhaupt nicht nervös."
+    },
+    {
+      "id": "h4-l36-s12",
+      "zh": "植物需要水。",
+      "words": [
+        "植物|zhi2 wu4",
+        "需要|xu1 yao4",
+        "水|shui3"
+      ],
+      "spoken": "zhi2 wu4/xu1 yao4/shui3 .",
+      "de": "Pflanzen brauchen Wasser."
+    },
+    {
+      "id": "h4-l36-s13",
+      "zh": "欣怡在桌子上放了一些植物。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "放|fang4",
+        "了|le5",
+        "一些|yi4 xie1",
+        "植物|zhi2 wu4"
+      ],
+      "spoken": "xin1 yi2/zai4/zhuo1 zi5/shang5/fang4/le5/yi4 xie1/zhi2 wu4 .",
+      "de": "Xinyi hat ein paar Pflanzen auf den Tisch gestellt."
+    },
+    {
+      "id": "h4-l36-s14",
+      "zh": "学了三年汉语，丽娜说得越来越自然。",
+      "words": [
+        "学|xue2",
+        "了|le5",
+        "三|san1",
+        "年|nian2",
+        "汉语|han4 yu3",
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "得|de5",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "自然|zi4 ran2"
+      ],
+      "spoken": "xue2/le5/san1/nian2/han4 yu3 , li4 na4/shuo1/de5/yue4/lai2/yue4/zi4 ran2 .",
+      "de": "Nach drei Jahren Chinesisch spricht Lena immer natürlicher.",
+      "lit": "Drei Jahre Chinesisch gelernt, spricht Lena immer natürlicher."
+    },
+    {
+      "id": "h4-l36-s15",
+      "zh": "每个人要种三棵树。",
+      "words": [
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "要|yao4",
+        "种|zhong4",
+        "三|san1",
+        "棵|ke1",
+        "树|shu4"
+      ],
+      "spoken": "mei3/ge5/ren2/yao4/zhong4/san1/ke1/shu4 .",
+      "de": "Jeder soll drei Bäume pflanzen.",
+      "lit": "Jeder Mensch soll drei Bäume pflanzen."
+    },
+    {
+      "id": "h4-l36-s16",
+      "zh": "浩然一个人提了两袋土。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "提|ti2",
+        "了|le5",
+        "两|liang3",
+        "袋|dai4|袋子",
+        "土|tu3"
+      ],
+      "spoken": "hao4 ran2/yi2/ge5/ren2/ti2/le5/liang3/dai4/tu3 .",
+      "de": "Haoran trägt allein zwei Säcke Erde.",
+      "lit": "Haoran allein hat zwei Säcke Erde getragen."
+    },
+    {
+      "id": "h4-l36-s17",
+      "zh": "这棵树是晓雨种的。",
+      "words": [
+        "这|zhe4",
+        "棵|ke1",
+        "树|shu4",
+        "是|shi4",
+        "晓雨|xiao3 yu3",
+        "种|zhong4",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ke1/shu4/shi4/xiao2 yu3/zhong4/de5 .",
+      "de": "Diesen Baum hat Xiaoyu gepflanzt.",
+      "lit": "Dieser Baum ist der, den Xiaoyu gepflanzt hat."
+    },
+    {
+      "id": "h4-l36-s18",
+      "zh": "欣怡买了一袋苹果，大家一起吃。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "袋|dai4|袋子",
+        "苹果|ping2 guo3",
+        "大家|da4 jia1",
+        "一起|yi4 qi3",
+        "吃|chi1"
+      ],
+      "spoken": "xin1 yi2/mai3/le5/yi2/dai4/ping2 guo3 , da4 jia1/yi4 qi3/chi1 .",
+      "de": "Xinyi hat eine Tüte Äpfel gekauft, und alle essen zusammen."
+    },
+    {
+      "id": "h4-l36-s19",
+      "zh": "这里的土很好，树能长得很快。",
+      "words": [
+        "这里|zhe4 li3",
+        "的|de5",
+        "土|tu3",
+        "很|hen3",
+        "好|hao3",
+        "树|shu4",
+        "能|neng2",
+        "长|zhang3",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "zhe4 li5/de5/tu2/hen2/hao3 , shu4/neng2/zhang3/de5/hen3/kuai4 .",
+      "de": "Die Erde hier ist gut, die Bäume wachsen schnell.",
+      "lit": "Die Erde hier ist sehr gut, die Bäume können sehr schnell wachsen."
+    },
+    {
+      "id": "h4-l36-s20",
+      "zh": "学校门口有两棵大树。",
+      "words": [
+        "学校|xue2 xiao4",
+        "门口|men2 kou3",
+        "有|you3",
+        "两|liang3",
+        "棵|ke1",
+        "大|da4",
+        "树|shu4"
+      ],
+      "spoken": "xue2 xiao4/men2 kou2/you2/liang3/ke1/da4/shu4 .",
+      "de": "Vor der Uni stehen zwei große Bäume.",
+      "lit": "Am Eingang der Schule gibt es zwei große Bäume."
+    },
+    {
+      "id": "h4-l36-s21",
+      "zh": "手上都是土，快去洗一下。",
+      "words": [
+        "手|shou3",
+        "上|shang4",
+        "都|dou1",
+        "是|shi4",
+        "土|tu3",
+        "快|kuai4",
+        "去|qu4",
+        "洗|xi3",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "shou3/shang5/dou1/shi4/tu3 , kuai4/qu4/xi3/yi2 xia4 .",
+      "de": "Deine Hände sind voller Erde, geh sie schnell waschen.",
+      "lit": "An den Händen ist überall Erde, geh schnell kurz waschen."
+    },
+    {
+      "id": "h4-l36-s22",
+      "zh": "几年以后，这里会有一个小树林。",
+      "words": [
+        "几|ji3",
+        "年|nian2",
+        "以后|yi3 hou4",
+        "这里|zhe4 li3",
+        "会|hui4",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "小|xiao3",
+        "树林|shu4 lin2"
+      ],
+      "spoken": "ji3/nian2/yi3 hou4 , zhe4 li5/hui4/you3/yi2/ge5/xiao3/shu4 lin2 .",
+      "de": "In ein paar Jahren steht hier ein kleines Wäldchen.",
+      "lit": "Nach ein paar Jahren wird es hier ein kleines Wäldchen geben."
+    },
+    {
+      "id": "h4-l36-s23",
+      "zh": "丽娜说，德国有很多森林。",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "德国|de2 guo2",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "森林|sen1 lin2"
+      ],
+      "spoken": "li4 na4/shuo1 , de2 guo2/you2/hen3/duo1/sen1 lin2 .",
+      "de": "Lena sagt, in Deutschland gibt es viel Wald.",
+      "lit": "Lena sagt, Deutschland hat viele Wälder."
+    },
+    {
+      "id": "h4-l36-s24",
+      "zh": "秋天，树上的叶子会变成红色。",
+      "words": [
+        "秋天|qiu1 tian1",
+        "树|shu4",
+        "上|shang4",
+        "的|de5",
+        "叶子|ye4 zi5",
+        "会|hui4",
+        "变成|bian4 cheng2",
+        "红色|hong2 se4"
+      ],
+      "spoken": "qiu1 tian1 , shu4/shang5/de5/ye4 zi5/hui4/bian4 cheng2/hong2 se4 .",
+      "de": "Im Herbst werden die Blätter an den Bäumen rot.",
+      "lit": "Im Herbst werden die Blätter auf den Bäumen zu Rot."
+    },
+    {
+      "id": "h4-l36-s25",
+      "zh": "这些土是用来种树的。",
+      "words": [
+        "这些|zhe4 xie1",
+        "土|tu3",
+        "是|shi4",
+        "用来|yong4 lai2",
+        "种|zhong4",
+        "树|shu4",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/tu3/shi4/yong4 lai2/zhong4/shu4/de5 .",
+      "de": "Diese Erde ist zum Bäumepflanzen.",
+      "lit": "Diese Erde ist eine, die zum Bäumepflanzen verwendet wird."
+    },
+    {
+      "id": "h4-l36-s26",
+      "zh": "这个袋子是用来装垃圾的。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "袋子|dai4 zi5",
+        "是|shi4",
+        "用来|yong4 lai2",
+        "装|zhuang1",
+        "垃圾|la1 ji1",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ge5/dai4 zi5/shi4/yong4 lai2/zhuang1/la1 ji1/de5 .",
+      "de": "Diese Tüte ist für den Müll.",
+      "lit": "Diese Tüte ist eine, die zum Müll-Einpacken verwendet wird."
+    },
+    {
+      "id": "h4-l36-s27",
+      "zh": "树林里很安静。",
+      "words": [
+        "树林|shu4 lin2",
+        "里|li3",
+        "很|hen3",
+        "安静|an1 jing4"
+      ],
+      "spoken": "shu4 lin2/li5/hen3/an1 jing4 .",
+      "de": "Im Wäldchen ist es sehr still."
+    },
+    {
+      "id": "h4-l36-s28",
+      "zh": "这些叶子是晓雨从树林里拿回来的。",
+      "words": [
+        "这些|zhe4 xie1",
+        "叶子|ye4 zi5",
+        "是|shi4",
+        "晓雨|xiao3 yu3",
+        "从|cong2",
+        "树林|shu4 lin2",
+        "里|li3",
+        "拿|na2",
+        "回来|hui2 lai2",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/ye4 zi5/shi4/xiao2 yu3/cong2/shu4 lin2/li5/na2/hui2 lai5/de5 .",
+      "de": "Diese Blätter hat Xiaoyu aus dem Wäldchen mitgebracht.",
+      "lit": "Diese Blätter sind die, die Xiaoyu aus dem Wäldchen zurückgebracht hat."
+    },
+    {
+      "id": "h4-l36-s29",
+      "zh": "大家种了一上午，种了一百多棵树。",
+      "words": [
+        "大家|da4 jia1",
+        "种|zhong4",
+        "了|le5",
+        "一|yi1",
+        "上午|shang4 wu3",
+        "种|zhong4",
+        "了|le5",
+        "一|yi1",
+        "百|bai3",
+        "多|duo1",
+        "棵|ke1",
+        "树|shu4"
+      ],
+      "spoken": "da4 jia1/zhong4/le5/yi2/shang4 wu3 , zhong4/le5/yi4/bai3/duo1/ke1/shu4 .",
+      "de": "Alle pflanzen den ganzen Vormittag, über hundert Bäume.",
+      "lit": "Alle haben einen Vormittag lang gepflanzt und über hundert Bäume gepflanzt."
+    },
+    {
+      "id": "h4-l36-s30",
+      "zh": "浩然把自己的树种在晓雨的树旁边。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "树|shu4",
+        "种|zhong4",
+        "在|zai4",
+        "晓雨|xiao3 yu3",
+        "的|de5",
+        "树|shu4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "hao4 ran2/ba3/zi4 ji3/de5/shu4/zhong4/zai4/xiao2 yu3/de5/shu4/pang2 bian1 .",
+      "de": "Haoran pflanzt seinen Baum neben Xiaoyus.",
+      "lit": "Haoran pflanzt seinen eigenen Baum neben Xiaoyus Baum."
+    },
+    {
+      "id": "h4-l36-s31",
+      "zh": "晓雨说，这两棵树既是邻居，又是朋友。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "说|shuo1",
+        "这|zhe4",
+        "两|liang3",
+        "棵|ke1",
+        "树|shu4",
+        "既|ji4",
+        "是|shi4",
+        "邻居|lin2 ju1",
+        "又|you4",
+        "是|shi4",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "xiao2 yu3/shuo1 , zhe4/liang3/ke1/shu4/ji4/shi4/lin2 ju1 , you4/shi4/peng2 you5 .",
+      "de": "Xiaoyu sagt, die beiden Bäume sind Nachbarn und Freunde zugleich.",
+      "lit": "Xiaoyu sagt, diese zwei Bäume sind sowohl Nachbarn als auch Freunde."
+    },
+    {
+      "id": "h4-l36-s32",
+      "zh": "回去的路上，大家都够累的，可是很高兴。",
+      "words": [
+        "回去|hui2 qu4",
+        "的|de5",
+        "路|lu4",
+        "上|shang4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "够|gou4",
+        "累|lei4",
+        "的|de5",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "hui2 qu5/de5/lu4/shang5 , da4 jia1/dou1/gou4/lei4/de5 , ke3 shi4/hen3/gao1 xing4 .",
+      "de": "Auf dem Rückweg sind alle ganz schön müde, aber glücklich.",
+      "lit": "Auf dem Weg zurück sind alle ziemlich müde, aber sehr froh."
+    },
+    {
+      "id": "h4-l36-s33",
+      "zh": "欣怡说，明年春天要再来一趟。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "明年|ming2 nian2",
+        "春天|chun1 tian1",
+        "要|yao4",
+        "再|zai4",
+        "来|lai2",
+        "一|yi1",
+        "趟|tang4"
+      ],
+      "spoken": "xin1 yi2/shuo1 , ming2 nian2/chun1 tian1/yao4/zai4/lai2/yi2/tang4 .",
+      "de": "Xinyi sagt, nächsten Frühling will sie noch einmal herkommen.",
+      "lit": "Xinyi sagt, nächsten Frühling will sie noch einmal herkommen."
+    },
+    {
+      "id": "h4-l36-s34",
+      "zh": "丽娜已把照片发给了妈妈。",
+      "words": [
+        "丽娜|li4 na4",
+        "已|yi3",
+        "把|ba3",
+        "照片|zhao4 pian4",
+        "发|fa1",
+        "给|gei3",
+        "了|le5",
+        "妈妈|ma1 ma5"
+      ],
+      "spoken": "li4 na4/yi2/ba3/zhao4 pian4/fa1/gei3/le5/ma1 ma5 .",
+      "de": "Lena hat die Fotos schon ihrer Mutter geschickt.",
+      "lit": "Lena hat die Fotos bereits an die Mutter geschickt."
+    },
+    {
+      "id": "h4-l36-s35",
+      "zh": "不管多累，浩然都说自己不累。",
+      "words": [
+        "不管|bu4 guan3",
+        "多|duo1",
+        "累|lei4",
+        "浩然|hao4 ran2",
+        "都|dou1",
+        "说|shuo1",
+        "自己|zi4 ji3",
+        "不|bu4",
+        "累|lei4"
+      ],
+      "spoken": "bu4 guan3/duo1/lei4 , hao4 ran2/dou1/shuo1/zi4 ji3/bu2/lei4 .",
+      "de": "Egal, wie müde er ist, Haoran sagt, er sei nicht müde.",
+      "lit": "Egal, wie müde, Haoran sagt immer, er selbst sei nicht müde."
+    },
+    {
+      "id": "h4-l36-v02",
+      "zh": "大家种了一下午，种了五十多棵树。",
+      "words": [
+        "大家|da4 jia1",
+        "种|zhong4",
+        "了|le5",
+        "一|yi1",
+        "下午|xia4 wu3",
+        "种|zhong4",
+        "了|le5",
+        "五|wu3",
+        "十|shi2",
+        "多|duo1",
+        "棵|ke1",
+        "树|shu4"
+      ],
+      "spoken": "da4 jia1/zhong4/le5/yi2/xia4 wu3 , zhong4/le5/wu3/shi2/duo1/ke1/shu4 .",
+      "de": "Alle pflanzen den ganzen Nachmittag, über fünfzig Bäume.",
+      "lit": "Alle haben einen Nachmittag lang gepflanzt und über fünfzig Bäume gepflanzt.",
+      "of": "h4-l36-s29"
+    },
+    {
+      "id": "h4-l37-s01",
+      "zh": "今天北京的空气很不好。",
+      "words": [
+        "今天|jin1 tian1",
+        "北京|bei3 jing1",
+        "的|de5",
+        "空气|kong1 qi4",
+        "很|hen3",
+        "不|bu4",
+        "好|hao3"
+      ],
+      "spoken": "jin1 tian1/bei3 jing1/de5/kong1 qi4/hen3/bu4/hao3 .",
+      "de": "Heute ist die Luft in Peking sehr schlecht.",
+      "lit": "Heute ist Pekings Luft sehr nicht gut."
+    },
+    {
+      "id": "h4-l37-s02",
+      "zh": "空气污染很严重，大家都不想出门。",
+      "words": [
+        "空气|kong1 qi4",
+        "污染|wu1 ran3",
+        "很|hen3",
+        "严重|yan2 zhong4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "不|bu4",
+        "想|xiang3",
+        "出门|chu1 men2"
+      ],
+      "spoken": "kong1 qi4/wu1 ran2/hen3/yan2 zhong4 , da4 jia1/dou1/bu4/xiang3/chu1 men2 .",
+      "de": "Die Luft ist stark verschmutzt, und keiner will vor die Tür.",
+      "lit": "Die Luftverschmutzung ist sehr ernst, alle wollen nicht aus dem Haus."
+    },
+    {
+      "id": "h4-l37-s03",
+      "zh": "这条河被污染了。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "河|he2",
+        "被|bei4",
+        "污染|wu1 ran3",
+        "了|le5"
+      ],
+      "spoken": "zhe4/tiao2/he2/bei4/wu1 ran3/le5 .",
+      "de": "Dieser Fluss ist verschmutzt.",
+      "lit": "Dieser Fluss ist verschmutzt worden."
+    },
+    {
+      "id": "h4-l37-s04",
+      "zh": "问题很严重，你别笑。",
+      "words": [
+        "问题|wen4 ti2",
+        "很|hen3",
+        "严重|yan2 zhong4",
+        "你|ni3",
+        "别|bie2",
+        "笑|xiao4"
+      ],
+      "spoken": "wen4 ti2/hen3/yan2 zhong4 , ni3/bie2/xiao4 .",
+      "de": "Das Problem ist ernst, lach nicht.",
+      "lit": "Das Problem ist sehr ernst, lach nicht."
+    },
+    {
+      "id": "h4-l37-s05",
+      "zh": "下了雨以后，空气好多了。",
+      "words": [
+        "下|xia4",
+        "了|le5",
+        "雨|yu3",
+        "以后|yi3 hou4",
+        "空气|kong1 qi4",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "xia4/le5/yu2/yi3 hou4 , kong1 qi4/hao3/duo1/le5 .",
+      "de": "Nach dem Regen ist die Luft viel besser.",
+      "lit": "Nachdem es geregnet hat, ist die Luft viel besser."
+    },
+    {
+      "id": "h4-l37-s06",
+      "zh": "汽车太多，也会污染空气。",
+      "words": [
+        "汽车|qi4 che1",
+        "太|tai4",
+        "多|duo1",
+        "也|ye3",
+        "会|hui4",
+        "污染|wu1 ran3",
+        "空气|kong1 qi4"
+      ],
+      "spoken": "qi4 che1/tai4/duo1 , ye3/hui4/wu1 ran3/kong1 qi4 .",
+      "de": "Zu viele Autos verschmutzen auch die Luft.",
+      "lit": "Zu viele Autos können auch die Luft verschmutzen."
+    },
+    {
+      "id": "h4-l37-s07",
+      "zh": "他的病不严重，过几天就好了。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "病|bing4",
+        "不|bu4",
+        "严重|yan2 zhong4",
+        "过|guo4",
+        "几|ji3",
+        "天|tian1",
+        "就|jiu4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "ta1/de5/bing4/bu4/yan2 zhong4 , guo4/ji3/tian1/jiu4/hao3/le5 .",
+      "de": "Seine Krankheit ist nicht schlimm, in ein paar Tagen ist er wieder gesund.",
+      "lit": "Seine Krankheit ist nicht ernst, nach ein paar Tagen ist sie gut."
+    },
+    {
+      "id": "h4-l37-v01",
+      "zh": "今天上海的空气很不好。",
+      "words": [
+        "今天|jin1 tian1",
+        "上海|shang4 hai3",
+        "的|de5",
+        "空气|kong1 qi4",
+        "很|hen3",
+        "不|bu4",
+        "好|hao3"
+      ],
+      "spoken": "jin1 tian1/shang4 hai3/de5/kong1 qi4/hen3/bu4/hao3 .",
+      "de": "Heute ist die Luft in Shanghai sehr schlecht.",
+      "lit": "Heute ist Shanghais Luft sehr nicht gut.",
+      "of": "h4-l37-s01"
+    },
+    {
+      "id": "h4-l37-s08",
+      "zh": "空气这么差，在外面跑步很危险。",
+      "words": [
+        "空气|kong1 qi4",
+        "这么|zhe4 me5",
+        "差|cha4",
+        "在|zai4",
+        "外面|wai4 mian4",
+        "跑步|pao3 bu4",
+        "很|hen3",
+        "危险|wei1 xian3"
+      ],
+      "spoken": "kong1 qi4/zhe4 me5/cha4 , zai4/wai4 mian5/pao3 bu4/hen3/wei1 xian3 .",
+      "de": "Bei so schlechter Luft ist Laufen im Freien gefährlich.",
+      "lit": "Die Luft ist so schlecht, draußen zu laufen ist sehr gefährlich."
+    },
+    {
+      "id": "h4-l37-s09",
+      "zh": "吸烟对身体不好。",
+      "words": [
+        "吸|xi1",
+        "烟|yan1",
+        "对|dui4",
+        "身体|shen1 ti3",
+        "不|bu4",
+        "好|hao3"
+      ],
+      "spoken": "xi1/yan1/dui4/shen1 ti3/bu4/hao3 .",
+      "de": "Rauchen schadet der Gesundheit.",
+      "lit": "Rauch einatmen ist für den Körper nicht gut."
+    },
+    {
+      "id": "h4-l37-s10",
+      "zh": "这里不能吸烟。",
+      "words": [
+        "这里|zhe4 li3",
+        "不|bu4",
+        "能|neng2",
+        "吸|xi1",
+        "烟|yan1"
+      ],
+      "spoken": "zhe4 li5/bu4/neng2/xi1/yan1 .",
+      "de": "Hier darf man nicht rauchen.",
+      "lit": "Hier kann man nicht rauchen."
+    },
+    {
+      "id": "h4-l37-s11",
+      "zh": "外面有人在吸烟，烟都进了房间。",
+      "words": [
+        "外面|wai4 mian4",
+        "有|you3",
+        "人|ren2",
+        "在|zai4",
+        "吸|xi1",
+        "烟|yan1",
+        "烟|yan1",
+        "都|dou1",
+        "进|jin4",
+        "了|le5",
+        "房间|fang2 jian1"
+      ],
+      "spoken": "wai4 mian5/you3/ren2/zai4/xi1/yan1 , yan1/dou1/jin4/le5/fang2 jian1 .",
+      "de": "Draußen raucht jemand, und der Rauch zieht ins Zimmer.",
+      "lit": "Draußen raucht gerade jemand, der Rauch ist ganz ins Zimmer gekommen."
+    },
+    {
+      "id": "h4-l37-s12",
+      "zh": "开车的时候看手机很危险。",
+      "words": [
+        "开|kai1",
+        "车|che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "看|kan4",
+        "手机|shou3 ji1",
+        "很|hen3",
+        "危险|wei1 xian3"
+      ],
+      "spoken": "kai1/che1/de5/shi2 hou5/kan4/shou3 ji1/hen3/wei1 xian3 .",
+      "de": "Beim Autofahren aufs Handy zu schauen ist gefährlich.",
+      "lit": "Beim Autofahren aufs Handy schauen ist sehr gefährlich."
+    },
+    {
+      "id": "h4-l37-s13",
+      "zh": "经理以前吸烟，现在不吸了。",
+      "words": [
+        "经理|jing1 li3",
+        "以前|yi3 qian2",
+        "吸|xi1",
+        "烟|yan1",
+        "现在|xian4 zai4",
+        "不|bu4",
+        "吸|xi1",
+        "了|le5"
+      ],
+      "spoken": "jing1 li2/yi3 qian2/xi1/yan1 , xian4 zai4/bu4/xi1/le5 .",
+      "de": "Der Chef hat früher geraucht, jetzt nicht mehr.",
+      "lit": "Der Chef hat früher geraucht, jetzt raucht er nicht mehr.",
+      "alt": [
+        "以前经理吸烟，现在不吸了。"
+      ]
+    },
+    {
+      "id": "h4-l37-s14",
+      "zh": "晚上一个人走这条路，够危险的。",
+      "words": [
+        "晚上|wan3 shang5",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "走|zou3",
+        "这|zhe4",
+        "条|tiao2",
+        "路|lu4",
+        "够|gou4",
+        "危险|wei1 xian3",
+        "的|de5"
+      ],
+      "spoken": "wan3 shang5/yi2/ge5/ren2/zou3/zhe4/tiao2/lu4 , gou4/wei1 xian3/de5 .",
+      "de": "Abends allein diesen Weg zu gehen ist ganz schön gefährlich.",
+      "lit": "Abends allein diesen Weg gehen ist ziemlich gefährlich."
+    },
+    {
+      "id": "h4-l37-v02",
+      "zh": "办公室里不能吸烟。",
+      "words": [
+        "办公室|ban4 gong1 shi4",
+        "里|li3",
+        "不|bu4",
+        "能|neng2",
+        "吸|xi1",
+        "烟|yan1"
+      ],
+      "spoken": "ban4 gong1 shi4/li5/bu4/neng2/xi1/yan1 .",
+      "de": "Im Büro darf man nicht rauchen.",
+      "lit": "Im Büro kann man nicht rauchen.",
+      "of": "h4-l37-s10"
+    },
+    {
+      "id": "h4-l37-s15",
+      "zh": "由于空气污染，今天的体育课不上了。",
+      "words": [
+        "由于|you2 yu2",
+        "空气|kong1 qi4",
+        "污染|wu1 ran3",
+        "今天|jin1 tian1",
+        "的|de5",
+        "体育|ti3 yu4",
+        "课|ke4",
+        "不|bu4",
+        "上|shang4",
+        "了|le5"
+      ],
+      "spoken": "you2 yu2/kong1 qi4/wu1 ran3 , jin1 tian1/de5/ti3 yu4/ke4/bu2/shang4/le5 .",
+      "de": "Wegen der Luftverschmutzung fällt heute der Sportunterricht aus.",
+      "lit": "Wegen der Luftverschmutzung wird der heutige Sportunterricht nicht abgehalten."
+    },
+    {
+      "id": "h4-l37-s16",
+      "zh": "由于下大雨，航班推迟了。",
+      "words": [
+        "由于|you2 yu2",
+        "下|xia4",
+        "大|da4",
+        "雨|yu3",
+        "航班|hang2 ban1",
+        "推迟|tui1 chi2",
+        "了|le5"
+      ],
+      "spoken": "you2 yu2/xia4/da4/yu3 , hang2 ban1/tui1 chi2/le5 .",
+      "de": "Wegen starken Regens ist der Flug verschoben.",
+      "lit": "Wegen des starken Regens ist der Flug verschoben worden."
+    },
+    {
+      "id": "h4-l37-s17",
+      "zh": "空气污染会引起很多病。",
+      "words": [
+        "空气|kong1 qi4",
+        "污染|wu1 ran3",
+        "会|hui4",
+        "引起|yin3 qi3",
+        "很|hen3",
+        "多|duo1",
+        "病|bing4"
+      ],
+      "spoken": "kong1 qi4/wu1 ran3/hui4/yin2 qi2/hen3/duo1/bing4 .",
+      "de": "Luftverschmutzung kann viele Krankheiten verursachen."
+    },
+    {
+      "id": "h4-l37-s18",
+      "zh": "由于工作太忙，浩然很少运动。",
+      "words": [
+        "由于|you2 yu2",
+        "工作|gong1 zuo4",
+        "太|tai4",
+        "忙|mang2",
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "少|shao3",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "you2 yu2/gong1 zuo4/tai4/mang2 , hao4 ran2/hen2/shao3/yun4 dong4 .",
+      "de": "Weil er so viel arbeitet, treibt Haoran kaum Sport.",
+      "lit": "Weil die Arbeit zu beschäftigt ist, treibt Haoran sehr selten Sport."
+    },
+    {
+      "id": "h4-l37-s19",
+      "zh": "这件事引起了大家的注意。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "引起|yin3 qi3",
+        "了|le5",
+        "大家|da4 jia1",
+        "的|de5",
+        "注意|zhu4 yi4"
+      ],
+      "spoken": "zhe4/jian4/shi4/yin2 qi3/le5/da4 jia1/de5/zhu4 yi4 .",
+      "de": "Die Sache erregt die Aufmerksamkeit aller.",
+      "lit": "Diese Sache hat die Aufmerksamkeit von allen hervorgerufen."
+    },
+    {
+      "id": "h4-l37-s20",
+      "zh": "由于天气不好，比赛推迟了。",
+      "words": [
+        "由于|you2 yu2",
+        "天气|tian1 qi4",
+        "不|bu4",
+        "好|hao3",
+        "比赛|bi3 sai4",
+        "推迟|tui1 chi2",
+        "了|le5"
+      ],
+      "spoken": "you2 yu2/tian1 qi4/bu4/hao3 , bi3 sai4/tui1 chi2/le5 .",
+      "de": "Wegen des schlechten Wetters wurde das Spiel verschoben.",
+      "lit": "Wegen des schlechten Wetters ist der Wettkampf verschoben worden."
+    },
+    {
+      "id": "h4-l37-s21",
+      "zh": "感冒常常是由天气引起的。",
+      "words": [
+        "感冒|gan3 mao4",
+        "常常|chang2 chang2",
+        "是|shi4",
+        "由|you2",
+        "天气|tian1 qi4",
+        "引起|yin3 qi3",
+        "的|de5"
+      ],
+      "spoken": "gan3 mao4/chang2 chang2/shi4/you2/tian1 qi4/yin2 qi3/de5 .",
+      "de": "Erkältungen kommen oft vom Wetter.",
+      "lit": "Erkältungen werden oft durch das Wetter hervorgerufen."
+    },
+    {
+      "id": "h4-l37-s22",
+      "zh": "汽车和工厂会产生大量的烟。",
+      "words": [
+        "汽车|qi4 che1",
+        "和|he2",
+        "工厂|gong1 chang3",
+        "会|hui4",
+        "产生|chan3 sheng1",
+        "大量|da4 liang4",
+        "的|de5",
+        "烟|yan1"
+      ],
+      "spoken": "qi4 che1/he2/gong1 chang3/hui4/chan3 sheng1/da4 liang4/de5/yan1 .",
+      "de": "Autos und Fabriken stoßen viel Rauch aus.",
+      "lit": "Autos und Fabriken erzeugen große Mengen Rauch."
+    },
+    {
+      "id": "h4-l37-s23",
+      "zh": "少量的运动对身体也有好处。",
+      "words": [
+        "少量|shao3 liang4",
+        "的|de5",
+        "运动|yun4 dong4",
+        "对|dui4",
+        "身体|shen1 ti3",
+        "也|ye3",
+        "有|you3",
+        "好处|hao3 chu4"
+      ],
+      "spoken": "shao3 liang4/de5/yun4 dong4/dui4/shen1 ti2/ye2/you2/hao3 chu4 .",
+      "de": "Auch ein bisschen Bewegung tut dem Körper gut.",
+      "lit": "Eine kleine Menge Sport hat auch Vorteile für den Körper."
+    },
+    {
+      "id": "h4-l37-s24",
+      "zh": "医生说，你要远离烟和酒。",
+      "words": [
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "你|ni3",
+        "要|yao4",
+        "远离|yuan3 li2",
+        "烟|yan1",
+        "和|he2",
+        "酒|jiu3"
+      ],
+      "spoken": "yi1 sheng1/shuo1 , ni3/yao4/yuan3 li2/yan1/he2/jiu3 .",
+      "de": "Der Arzt sagt, du sollst die Finger von Zigaretten und Alkohol lassen.",
+      "lit": "Der Arzt sagt, du musst dich von Zigaretten und Alkohol fernhalten."
+    },
+    {
+      "id": "h4-l37-s25",
+      "zh": "这样做会产生很多问题。",
+      "words": [
+        "这样|zhe4 yang4",
+        "做|zuo4",
+        "会|hui4",
+        "产生|chan3 sheng1",
+        "很|hen3",
+        "多|duo1",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "zhe4 yang4/zuo4/hui4/chan3 sheng1/hen3/duo1/wen4 ti2 .",
+      "de": "Das würde viele Probleme verursachen.",
+      "lit": "So zu handeln wird viele Probleme erzeugen."
+    },
+    {
+      "id": "h4-l37-s26",
+      "zh": "网上有大量的信息。",
+      "words": [
+        "网上|wang3 shang5",
+        "有|you3",
+        "大量|da4 liang4",
+        "的|de5",
+        "信息|xin4 xi1"
+      ],
+      "spoken": "wang3 shang5/you3/da4 liang4/de5/xin4 xi1 .",
+      "de": "Im Internet gibt es massenhaft Informationen.",
+      "lit": "Im Internet gibt es große Mengen an Informationen."
+    },
+    {
+      "id": "h4-l37-s27",
+      "zh": "菜里只放少量的盐。",
+      "words": [
+        "菜|cai4",
+        "里|li3",
+        "只|zhi3",
+        "放|fang4",
+        "少量|shao3 liang4",
+        "的|de5",
+        "盐|yan2"
+      ],
+      "spoken": "cai4/li5/zhi3/fang4/shao3 liang4/de5/yan2 .",
+      "de": "Ins Essen kommt nur wenig Salz.",
+      "lit": "In das Gericht tut man nur eine kleine Menge Salz."
+    },
+    {
+      "id": "h4-l37-s28",
+      "zh": "远离城市，空气就好多了。",
+      "words": [
+        "远离|yuan3 li2",
+        "城市|cheng2 shi4",
+        "空气|kong1 qi4",
+        "就|jiu4",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "yuan3 li2/cheng2 shi4 , kong1 qi4/jiu4/hao3/duo1/le5 .",
+      "de": "Weit weg von der Stadt ist die Luft gleich viel besser.",
+      "lit": "Fern von der Stadt ist die Luft gleich viel besser."
+    },
+    {
+      "id": "h4-l37-s29",
+      "zh": "浩然说，他今年的计划是每天跑步。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "今年|jin1 nian2",
+        "的|de5",
+        "计划|ji4 hua4",
+        "是|shi4",
+        "每|mei3",
+        "天|tian1",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "hao4 ran2/shuo1 , ta1/jin1 nian2/de5/ji4 hua4/shi4/mei3/tian1/pao3 bu4 .",
+      "de": "Haoran sagt, sein Plan für dieses Jahr ist, jeden Tag zu laufen."
+    },
+    {
+      "id": "h4-l37-s30",
+      "zh": "尽管空气污染得很厉害，他还是想出去跑。",
+      "words": [
+        "尽管|jin3 guan3",
+        "空气|kong1 qi4",
+        "污染|wu1 ran3",
+        "得|de5",
+        "很|hen3",
+        "厉害|li4 hai5",
+        "他|ta1",
+        "还是|hai2 shi5",
+        "想|xiang3",
+        "出去|chu1 qu4",
+        "跑|pao3"
+      ],
+      "spoken": "jin2 guan3/kong1 qi4/wu1 ran3/de5/hen3/li4 hai5 , ta1/hai2 shi5/xiang3/chu1 qu5/pao3 .",
+      "de": "Obwohl die Luft stark verschmutzt ist, will er trotzdem raus zum Laufen.",
+      "lit": "Obwohl die Luft sehr schlimm verschmutzt ist, will er trotzdem hinaus laufen."
+    },
+    {
+      "id": "h4-l37-s31",
+      "zh": "晓雨不让他去，说太危险了。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "不|bu4",
+        "让|rang4",
+        "他|ta1",
+        "去|qu4",
+        "说|shuo1",
+        "太|tai4",
+        "危险|wei1 xian3",
+        "了|le5"
+      ],
+      "spoken": "xiao2 yu3/bu2/rang4/ta1/qu4 , shuo1/tai4/wei1 xian3/le5 .",
+      "de": "Xiaoyu lässt ihn nicht gehen und sagt, es sei zu gefährlich.",
+      "lit": "Xiaoyu lässt ihn nicht gehen, sie sagt, es ist zu gefährlich."
+    },
+    {
+      "id": "h4-l37-s32",
+      "zh": "要是你一定要跑，就等明天吧。",
+      "words": [
+        "要是|yao4 shi5",
+        "你|ni3",
+        "一定|yi2 ding4",
+        "要|yao4",
+        "跑|pao3",
+        "就|jiu4",
+        "等|deng3",
+        "明天|ming2 tian1",
+        "吧|ba5"
+      ],
+      "spoken": "yao4 shi5/ni3/yi2 ding4/yao4/pao3 , jiu4/deng3/ming2 tian1/ba5 .",
+      "de": "Wenn du unbedingt laufen willst, dann warte bis morgen.",
+      "lit": "Wenn du unbedingt laufen musst, dann warte doch auf morgen."
+    },
+    {
+      "id": "h4-l37-s33",
+      "zh": "外面的空气很差，浩然却一点儿也不担心。",
+      "words": [
+        "外面|wai4 mian4",
+        "的|de5",
+        "空气|kong1 qi4",
+        "很|hen3",
+        "差|cha4",
+        "浩然|hao4 ran2",
+        "却|que4",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "担心|dan1 xin1"
+      ],
+      "spoken": "wai4 mian5/de5/kong1 qi4/hen3/cha4 , hao4 ran2/que4/yi4 dian2 r5/ye3/bu4/dan1 xin1 .",
+      "de": "Draußen ist die Luft schlecht, Haoran aber macht sich überhaupt keine Sorgen.",
+      "lit": "Die Luft draußen ist sehr schlecht, Haoran jedoch sorgt sich kein bisschen."
+    },
+    {
+      "id": "h4-l37-s34",
+      "zh": "这件事使晓雨有点儿生气。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "使|shi3",
+        "晓雨|xiao3 yu3",
+        "有点儿|you3 dian3 r5",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "zhe4/jian4/shi4/shi2/xiao2 yu2/you2 dian3 r5/sheng1 qi4 .",
+      "de": "Das ärgert Xiaoyu ein bisschen.",
+      "lit": "Diese Sache macht Xiaoyu etwas wütend."
+    },
+    {
+      "id": "h4-l37-s35",
+      "zh": "最后，浩然没出去，在家里看了一天电视。",
+      "words": [
+        "最后|zui4 hou4",
+        "浩然|hao4 ran2",
+        "没|mei2",
+        "出去|chu1 qu4",
+        "在|zai4",
+        "家|jia1",
+        "里|li3",
+        "看|kan4",
+        "了|le5",
+        "一|yi1",
+        "天|tian1",
+        "电视|dian4 shi4"
+      ],
+      "spoken": "zui4 hou4 , hao4 ran2/mei2/chu1 qu5 , zai4/jia1/li5/kan4/le5/yi4/tian1/dian4 shi4 .",
+      "de": "Am Ende geht Haoran nicht raus und sieht den ganzen Tag fern.",
+      "lit": "Am Ende ist Haoran nicht hinausgegangen und hat zu Hause einen Tag lang ferngesehen."
+    },
+    {
+      "id": "h4-l37-v03",
+      "zh": "丽娜不让他去，说太危险了。",
+      "words": [
+        "丽娜|li4 na4",
+        "不|bu4",
+        "让|rang4",
+        "他|ta1",
+        "去|qu4",
+        "说|shuo1",
+        "太|tai4",
+        "危险|wei1 xian3",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/bu2/rang4/ta1/qu4 , shuo1/tai4/wei1 xian3/le5 .",
+      "de": "Lena lässt ihn nicht gehen und sagt, es sei zu gefährlich.",
+      "lit": "Lena lässt ihn nicht gehen, sie sagt, es ist zu gefährlich.",
+      "of": "h4-l37-s31"
+    },
+    {
+      "id": "h4-l38-s01",
+      "zh": "这个星期，学校有很多环保活动。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "环保|huan2 bao3",
+        "活动|huo2 dong4"
+      ],
+      "spoken": "zhe4/ge5/xing1 qi1 , xue2 xiao4/you2/hen3/duo1/huan2 bao3/huo2 dong4 .",
+      "de": "Diese Woche gibt es an der Uni viele Aktionen zum Umweltschutz.",
+      "lit": "Diese Woche hat die Schule viele Umweltschutz-Aktionen."
+    },
+    {
+      "id": "h4-l38-s02",
+      "zh": "大家都应该保护环境。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "应该|ying1 gai1",
+        "保护|bao3 hu4",
+        "环境|huan2 jing4"
+      ],
+      "spoken": "da4 jia1/dou1/ying1 gai1/bao3 hu4/huan2 jing4 .",
+      "de": "Wir alle sollten die Umwelt schützen.",
+      "lit": "Alle sollten die Umwelt schützen."
+    },
+    {
+      "id": "h4-l38-s03",
+      "zh": "地球只有一个。",
+      "words": [
+        "地球|di4 qiu2",
+        "只|zhi3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4"
+      ],
+      "spoken": "di4 qiu2/zhi2/you3/yi2/ge5 .",
+      "de": "Wir haben nur eine Erde.",
+      "lit": "Die Erde gibt es nur einmal."
+    },
+    {
+      "id": "h4-l38-s04",
+      "zh": "欣怡是学校环保活动的负责人。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "是|shi4",
+        "学校|xue2 xiao4",
+        "环保|huan2 bao3",
+        "活动|huo2 dong4",
+        "的|de5",
+        "负责人|fu4 ze2 ren2"
+      ],
+      "spoken": "xin1 yi2/shi4/xue2 xiao4/huan2 bao3/huo2 dong4/de5/fu4 ze2 ren2 .",
+      "de": "Xinyi ist für die Umweltaktionen der Uni verantwortlich.",
+      "lit": "Xinyi ist die Verantwortliche der Umweltschutz-Aktionen der Schule."
+    },
+    {
+      "id": "h4-l38-s05",
+      "zh": "我们要保护好自己的眼睛。",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "保护|bao3 hu4",
+        "好|hao3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "眼睛|yan3 jing5"
+      ],
+      "spoken": "wo3 men5/yao4/bao3 hu4/hao3/zi4 ji3/de5/yan3 jing5 .",
+      "de": "Wir müssen gut auf unsere Augen aufpassen.",
+      "lit": "Wir müssen unsere eigenen Augen gut schützen."
+    },
+    {
+      "id": "h4-l38-s06",
+      "zh": "用自己的袋子购物，也是环保。",
+      "words": [
+        "用|yong4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "袋子|dai4 zi5",
+        "购物|gou4 wu4",
+        "也|ye3",
+        "是|shi4",
+        "环保|huan2 bao3"
+      ],
+      "spoken": "yong4/zi4 ji3/de5/dai4 zi5/gou4 wu4 , ye3/shi4/huan2 bao3 .",
+      "de": "Mit der eigenen Tasche einkaufen ist auch Umweltschutz."
+    },
+    {
+      "id": "h4-l38-s07",
+      "zh": "地球上的人越来越多。",
+      "words": [
+        "地球|di4 qiu2",
+        "上|shang4",
+        "的|de5",
+        "人|ren2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1"
+      ],
+      "spoken": "di4 qiu2/shang5/de5/ren2/yue4/lai2/yue4/duo1 .",
+      "de": "Auf der Erde leben immer mehr Menschen.",
+      "lit": "Die Menschen auf der Erde werden immer mehr."
+    },
+    {
+      "id": "h4-l38-v01",
+      "zh": "大家都应该保护地球。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "应该|ying1 gai1",
+        "保护|bao3 hu4",
+        "地球|di4 qiu2"
+      ],
+      "spoken": "da4 jia1/dou1/ying1 gai1/bao3 hu4/di4 qiu2 .",
+      "de": "Wir alle sollten die Erde schützen.",
+      "lit": "Alle sollten die Erde schützen.",
+      "of": "h4-l38-s02"
+    },
+    {
+      "id": "h4-l38-s08",
+      "zh": "全球的气候越来越热。",
+      "words": [
+        "全球|quan2 qiu2",
+        "的|de5",
+        "气候|qi4 hou4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "热|re4"
+      ],
+      "spoken": "quan2 qiu2/de5/qi4 hou4/yue4/lai2/yue4/re4 .",
+      "de": "Weltweit wird das Klima immer wärmer.",
+      "lit": "Das globale Klima wird immer heißer."
+    },
+    {
+      "id": "h4-l38-s09",
+      "zh": "海洋里有大量的塑料垃圾。",
+      "words": [
+        "海洋|hai3 yang2",
+        "里|li3",
+        "有|you3",
+        "大量|da4 liang4",
+        "的|de5",
+        "塑料|su4 liao4",
+        "垃圾|la1 ji1"
+      ],
+      "spoken": "hai3 yang2/li5/you3/da4 liang4/de5/su4 liao4/la1 ji1 .",
+      "de": "In den Meeren schwimmt massenhaft Plastikmüll.",
+      "lit": "Im Ozean gibt es große Mengen Plastikmüll."
+    },
+    {
+      "id": "h4-l38-s10",
+      "zh": "北京的气候跟汉堡很不一样。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "气候|qi4 hou4",
+        "跟|gen1",
+        "汉堡|han4 bao3",
+        "很|hen3",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "bei3 jing1/de5/qi4 hou4/gen1/han4 bao2/hen3/bu4/yi2 yang4 .",
+      "de": "Das Klima in Peking ist ganz anders als in Hamburg.",
+      "lit": "Pekings Klima ist mit Hamburg sehr nicht gleich."
+    },
+    {
+      "id": "h4-l38-s11",
+      "zh": "这是一个全球的问题。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "全球|quan2 qiu2",
+        "的|de5",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "zhe4/shi4/yi2/ge5/quan2 qiu2/de5/wen4 ti2 .",
+      "de": "Das ist ein weltweites Problem.",
+      "lit": "Das ist ein globales Problem."
+    },
+    {
+      "id": "h4-l38-s12",
+      "zh": "很多鱼生活在海洋里。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "鱼|yu2",
+        "生活|sheng1 huo2",
+        "在|zai4",
+        "海洋|hai3 yang2",
+        "里|li3"
+      ],
+      "spoken": "hen3/duo1/yu2/sheng1 huo2/zai4/hai3 yang2/li5 .",
+      "de": "Viele Fische leben im Meer.",
+      "lit": "Viele Fische leben im Ozean."
+    },
+    {
+      "id": "h4-l38-s13",
+      "zh": "气候变了，冬天不像以前那么冷了。",
+      "words": [
+        "气候|qi4 hou4",
+        "变|bian4",
+        "了|le5",
+        "冬天|dong1 tian1",
+        "不|bu4",
+        "像|xiang4",
+        "以前|yi3 qian2",
+        "那么|na4 me5",
+        "冷|leng3",
+        "了|le5"
+      ],
+      "spoken": "qi4 hou4/bian4/le5 , dong1 tian1/bu2/xiang4/yi3 qian2/na4 me5/leng3/le5 .",
+      "de": "Das Klima hat sich verändert, die Winter sind nicht mehr so kalt wie früher.",
+      "lit": "Das Klima hat sich verändert, der Winter ist nicht mehr so kalt wie früher."
+    },
+    {
+      "id": "h4-l38-s14",
+      "zh": "全球有多少人学汉语？",
+      "words": [
+        "全球|quan2 qiu2",
+        "有|you3",
+        "多少|duo1 shao5",
+        "人|ren2",
+        "学|xue2",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "quan2 qiu2/you3/duo1 shao5/ren2/xue2/han4 yu3 ?",
+      "de": "Wie viele Menschen lernen weltweit Chinesisch?",
+      "lit": "Wie viele Menschen auf der Welt lernen Chinesisch?"
+    },
+    {
+      "id": "h4-l38-s15",
+      "zh": "由于塑料袋污染环境，因此很多人用自己的袋子。",
+      "words": [
+        "由于|you2 yu2",
+        "塑料|su4 liao4",
+        "袋|dai4|袋子",
+        "污染|wu1 ran3",
+        "环境|huan2 jing4",
+        "因此|yin1 ci3",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "用|yong4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "袋子|dai4 zi5"
+      ],
+      "spoken": "you2 yu2/su4 liao4/dai4/wu1 ran3/huan2 jing4 , yin1 ci2/hen3/duo1/ren2/yong4/zi4 ji3/de5/dai4 zi5 .",
+      "de": "Weil Plastiktüten die Umwelt verschmutzen, benutzen viele ihre eigene Tasche.",
+      "lit": "Weil Plastiktüten die Umwelt verschmutzen, deshalb benutzen viele Leute ihre eigene Tasche."
+    },
+    {
+      "id": "h4-l38-s16",
+      "zh": "由于大家都很努力，因此这次活动很成功。",
+      "words": [
+        "由于|you2 yu2",
+        "大家|da4 jia1",
+        "都|dou1",
+        "很|hen3",
+        "努力|nu3 li4",
+        "因此|yin1 ci3",
+        "这|zhe4",
+        "次|ci4",
+        "活动|huo2 dong4",
+        "很|hen3",
+        "成功|cheng2 gong1"
+      ],
+      "spoken": "you2 yu2/da4 jia1/dou1/hen2/nu3 li4 , yin1 ci3/zhe4/ci4/huo2 dong4/hen3/cheng2 gong1 .",
+      "de": "Weil sich alle angestrengt haben, war die Aktion ein großer Erfolg.",
+      "lit": "Weil alle sehr fleißig sind, deshalb ist diese Aktion sehr erfolgreich."
+    },
+    {
+      "id": "h4-l38-s17",
+      "zh": "丽娜对环保很有兴趣，因此也加入了。",
+      "words": [
+        "丽娜|li4 na4",
+        "对|dui4",
+        "环保|huan2 bao3",
+        "很|hen3",
+        "有|you3",
+        "兴趣|xing4 qu4",
+        "因此|yin1 ci3",
+        "也|ye3",
+        "加入|jia1 ru4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/dui4/huan2 bao2/hen2/you3/xing4 qu4 , yin1 ci2/ye3/jia1 ru4/le5 .",
+      "de": "Lena interessiert sich sehr für Umweltschutz und macht deshalb auch mit.",
+      "lit": "Lena hat großes Interesse am Umweltschutz, deshalb ist sie auch beigetreten."
+    },
+    {
+      "id": "h4-l38-s18",
+      "zh": "这里的冬天够冷的，因此要多穿衣服。",
+      "words": [
+        "这里|zhe4 li3",
+        "的|de5",
+        "冬天|dong1 tian1",
+        "够|gou4",
+        "冷|leng3",
+        "的|de5",
+        "因此|yin1 ci3",
+        "要|yao4",
+        "多|duo1",
+        "穿|chuan1",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "zhe4 li5/de5/dong1 tian1/gou4/leng3/de5 , yin1 ci3/yao4/duo1/chuan1/yi1 fu5 .",
+      "de": "Hier sind die Winter ganz schön kalt, deshalb muss man sich warm anziehen.",
+      "lit": "Der Winter hier ist ziemlich kalt, deshalb muss man mehr Kleidung anziehen."
+    },
+    {
+      "id": "h4-l38-s19",
+      "zh": "由于下雨，因此活动推迟了一天。",
+      "words": [
+        "由于|you2 yu2",
+        "下|xia4",
+        "雨|yu3",
+        "因此|yin1 ci3",
+        "活动|huo2 dong4",
+        "推迟|tui1 chi2",
+        "了|le5",
+        "一|yi1",
+        "天|tian1"
+      ],
+      "spoken": "you2 yu2/xia4/yu3 , yin1 ci3/huo2 dong4/tui1 chi2/le5/yi4/tian1 .",
+      "de": "Wegen des Regens wurde die Aktion um einen Tag verschoben.",
+      "lit": "Weil es regnet, deshalb ist die Aktion um einen Tag verschoben worden."
+    },
+    {
+      "id": "h4-l38-s20",
+      "zh": "浩然每天吃包子，因此很熟悉北京的包子店。",
+      "words": [
+        "浩然|hao4 ran2",
+        "每|mei3",
+        "天|tian1",
+        "吃|chi1",
+        "包子|bao1 zi5",
+        "因此|yin1 ci3",
+        "很|hen3",
+        "熟悉|shu2 xi5",
+        "北京|bei3 jing1",
+        "的|de5",
+        "包子|bao1 zi5",
+        "店|dian4"
+      ],
+      "spoken": "hao4 ran2/mei3/tian1/chi1/bao1 zi5 , yin1 ci2/hen3/shu2 xi5/bei3 jing1/de5/bao1 zi5/dian4 .",
+      "de": "Haoran isst jeden Tag Baozi und kennt sich deshalb mit Pekings Baozi-Läden bestens aus.",
+      "lit": "Haoran isst jeden Tag Baozi, deshalb ist er mit Pekings Baozi-Läden sehr vertraut.",
+      "alt": [
+        "每天浩然吃包子，因此很熟悉北京的包子店。"
+      ]
+    },
+    {
+      "id": "h4-l38-s21",
+      "zh": "树多了，能降低空气污染。",
+      "words": [
+        "树|shu4",
+        "多|duo1",
+        "了|le5",
+        "能|neng2",
+        "降低|jiang4 di1",
+        "空气|kong1 qi4",
+        "污染|wu1 ran3"
+      ],
+      "spoken": "shu4/duo1/le5 , neng2/jiang4 di1/kong1 qi4/wu1 ran3 .",
+      "de": "Mehr Bäume können die Luftverschmutzung verringern.",
+      "lit": "Wenn Bäume mehr werden, kann man die Luftverschmutzung senken."
+    },
+    {
+      "id": "h4-l38-s22",
+      "zh": "这些活动起到了很大的作用。",
+      "words": [
+        "这些|zhe4 xie1",
+        "活动|huo2 dong4",
+        "起到|qi3 dao4",
+        "了|le5",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "作用|zuo4 yong4"
+      ],
+      "spoken": "zhe4 xie1/huo2 dong4/qi3 dao4/le5/hen3/da4/de5/zuo4 yong4 .",
+      "de": "Diese Aktionen haben viel bewirkt.",
+      "lit": "Diese Aktionen haben eine sehr große Wirkung gehabt."
+    },
+    {
+      "id": "h4-l38-s23",
+      "zh": "最近几年，北京的空气污染下降了不少。",
+      "words": [
+        "最近|zui4 jin4",
+        "几|ji3",
+        "年|nian2",
+        "北京|bei3 jing1",
+        "的|de5",
+        "空气|kong1 qi4",
+        "污染|wu1 ran3",
+        "下降|xia4 jiang4",
+        "了|le5",
+        "不|bu4",
+        "少|shao3"
+      ],
+      "spoken": "zui4 jin4/ji3/nian2 , bei3 jing1/de5/kong1 qi4/wu1 ran3/xia4 jiang4/le5/bu4/shao3 .",
+      "de": "In den letzten Jahren ist die Luftverschmutzung in Peking deutlich zurückgegangen.",
+      "lit": "In den letzten paar Jahren ist Pekings Luftverschmutzung nicht wenig gesunken."
+    },
+    {
+      "id": "h4-l38-s24",
+      "zh": "这个药有什么作用？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "药|yao4",
+        "有|you3",
+        "什么|shen2 me5",
+        "作用|zuo4 yong4"
+      ],
+      "spoken": "zhe4/ge5/yao4/you3/shen2 me5/zuo4 yong4 ?",
+      "de": "Wofür ist dieses Medikament?",
+      "lit": "Was für eine Wirkung hat dieses Medikament?"
+    },
+    {
+      "id": "h4-l38-s25",
+      "zh": "价格下降了，买的人就多了。",
+      "words": [
+        "价格|jia4 ge2",
+        "下降|xia4 jiang4",
+        "了|le5",
+        "买|mai3",
+        "的|de5",
+        "人|ren2",
+        "就|jiu4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "jia4 ge2/xia4 jiang4/le5 , mai3/de5/ren2/jiu4/duo1/le5 .",
+      "de": "Wenn der Preis sinkt, kaufen mehr Leute.",
+      "lit": "Der Preis ist gesunken, die Käufer sind gleich mehr geworden."
+    },
+    {
+      "id": "h4-l38-s26",
+      "zh": "用自己的袋子，能起到减少垃圾的作用。",
+      "words": [
+        "用|yong4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "袋子|dai4 zi5",
+        "能|neng2",
+        "起到|qi3 dao4",
+        "减少|jian3 shao3",
+        "垃圾|la1 ji1",
+        "的|de5",
+        "作用|zuo4 yong4"
+      ],
+      "spoken": "yong4/zi4 ji3/de5/dai4 zi5 , neng2/qi3 dao4/jian2 shao3/la1 ji1/de5/zuo4 yong4 .",
+      "de": "Eine eigene Tasche hilft, weniger Müll zu machen.",
+      "lit": "Die eigene Tasche zu benutzen kann die Wirkung haben, Müll zu verringern."
+    },
+    {
+      "id": "h4-l38-s27",
+      "zh": "晚上，气温下降了很多。",
+      "words": [
+        "晚上|wan3 shang5",
+        "气温|qi4 wen1",
+        "下降|xia4 jiang4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "wan3 shang5 , qi4 wen1/xia4 jiang4/le5/hen3/duo1 .",
+      "de": "Abends ist die Temperatur stark gefallen.",
+      "lit": "Abends ist die Temperatur sehr gesunken."
+    },
+    {
+      "id": "h4-l38-v02",
+      "zh": "这些规定起到了很大的作用。",
+      "words": [
+        "这些|zhe4 xie1",
+        "规定|gui1 ding4",
+        "起到|qi3 dao4",
+        "了|le5",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "作用|zuo4 yong4"
+      ],
+      "spoken": "zhe4 xie1/gui1 ding4/qi3 dao4/le5/hen3/da4/de5/zuo4 yong4 .",
+      "de": "Diese Vorschriften haben viel bewirkt.",
+      "lit": "Diese Vorschriften haben eine sehr große Wirkung gehabt.",
+      "of": "h4-l38-s22"
+    },
+    {
+      "id": "h4-l38-s28",
+      "zh": "在公共的地方不能吸烟。",
+      "words": [
+        "在|zai4",
+        "公共|gong1 gong4",
+        "的|de5",
+        "地方|di4 fang5",
+        "不|bu4",
+        "能|neng2",
+        "吸|xi1",
+        "烟|yan1"
+      ],
+      "spoken": "zai4/gong1 gong4/de5/di4 fang5/bu4/neng2/xi1/yan1 .",
+      "de": "An öffentlichen Orten darf man nicht rauchen."
+    },
+    {
+      "id": "h4-l38-s29",
+      "zh": "这是公共的自行车，谁都可以骑。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "公共|gong1 gong4",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "谁|shei2",
+        "都|dou1",
+        "可以|ke3 yi3",
+        "骑|qi2"
+      ],
+      "spoken": "zhe4/shi4/gong1 gong4/de5/zi4 xing2 che1 , shei2/dou1/ke2 yi3/qi2 .",
+      "de": "Das ist ein öffentliches Leihrad, jeder darf damit fahren.",
+      "lit": "Das ist ein öffentliches Fahrrad, jeder kann es fahren."
+    },
+    {
+      "id": "h4-l38-s30",
+      "zh": "图书馆是公共的地方，别大声说话。",
+      "words": [
+        "图书馆|tu2 shu1 guan3",
+        "是|shi4",
+        "公共|gong1 gong4",
+        "的|de5",
+        "地方|di4 fang5",
+        "别|bie2",
+        "大|da4",
+        "声|sheng1",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "tu2 shu1 guan3/shi4/gong1 gong4/de5/di4 fang5 , bie2/da4/sheng1/shuo1 hua4 .",
+      "de": "Die Bibliothek ist ein öffentlicher Ort, sprich nicht so laut.",
+      "lit": "Die Bibliothek ist ein öffentlicher Ort, sprich nicht mit lauter Stimme."
+    },
+    {
+      "id": "h4-l38-s31",
+      "zh": "公共的东西，大家都要保护。",
+      "words": [
+        "公共|gong1 gong4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "要|yao4",
+        "保护|bao3 hu4"
+      ],
+      "spoken": "gong1 gong4/de5/dong1 xi5 , da4 jia1/dou1/yao4/bao3 hu4 .",
+      "de": "Was allen gehört, müssen alle schützen.",
+      "lit": "Öffentliche Dinge müssen alle schützen."
+    },
+    {
+      "id": "h4-l38-s32",
+      "zh": "城市里的公共自行车越来越多。",
+      "words": [
+        "城市|cheng2 shi4",
+        "里|li3",
+        "的|de5",
+        "公共|gong1 gong4",
+        "自行车|zi4 xing2 che1",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1"
+      ],
+      "spoken": "cheng2 shi4/li5/de5/gong1 gong4/zi4 xing2 che1/yue4/lai2/yue4/duo1 .",
+      "de": "In der Stadt gibt es immer mehr Leihräder.",
+      "lit": "Die öffentlichen Fahrräder in der Stadt werden immer mehr."
+    },
+    {
+      "id": "h4-l38-s33",
+      "zh": "星期五晚上，学校有一场环保晚会。",
+      "words": [
+        "星期|xing1 qi1",
+        "五|wu3",
+        "晚上|wan3 shang5",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "一|yi1",
+        "场|chang3",
+        "环保|huan2 bao3",
+        "晚会|wan3 hui4"
+      ],
+      "spoken": "xing1 qi1/wu2/wan3 shang5 , xue2 xiao4/you3/yi4/chang3/huan2 bao2/wan3 hui4 .",
+      "de": "Am Freitagabend gibt es an der Uni einen Abend zum Umweltschutz.",
+      "lit": "Freitagabend hat die Schule eine Umweltschutz-Abendveranstaltung."
+    },
+    {
+      "id": "h4-l38-s34",
+      "zh": "欣怡作为负责人，给大家讲了塑料的坏处。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "作为|zuo4 wei2",
+        "负责人|fu4 ze2 ren2",
+        "给|gei3",
+        "大家|da4 jia1",
+        "讲|jiang3",
+        "了|le5",
+        "塑料|su4 liao4",
+        "的|de5",
+        "坏处|huai4 chu4"
+      ],
+      "spoken": "xin1 yi2/zuo4 wei2/fu4 ze2 ren2 , gei3/da4 jia1/jiang3/le5/su4 liao4/de5/huai4 chu4 .",
+      "de": "Als Verantwortliche erklärt Xinyi allen, was an Plastik schlecht ist.",
+      "lit": "Xinyi hat als Verantwortliche allen von den Nachteilen von Plastik erzählt."
+    },
+    {
+      "id": "h4-l38-s35",
+      "zh": "浩然也来了，手里提着晓雨送的袋子。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "来|lai2",
+        "了|le5",
+        "手|shou3",
+        "里|li3",
+        "提|ti2",
+        "着|zhe5",
+        "晓雨|xiao3 yu3",
+        "送|song4",
+        "的|de5",
+        "袋子|dai4 zi5"
+      ],
+      "spoken": "hao4 ran2/ye3/lai2/le5 , shou3/li5/ti2/zhe5/xiao2 yu3/song4/de5/dai4 zi5 .",
+      "de": "Haoran kommt auch, mit der Tasche von Xiaoyu in der Hand.",
+      "lit": "Haoran ist auch gekommen, in der Hand trägt er die Tasche, die Xiaoyu geschenkt hat."
+    },
+    {
+      "id": "h4-l38-s36",
+      "zh": "由于来的人很多，因此晚会推迟了半个小时。",
+      "words": [
+        "由于|you2 yu2",
+        "来|lai2",
+        "的|de5",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1",
+        "因此|yin1 ci3",
+        "晚会|wan3 hui4",
+        "推迟|tui1 chi2",
+        "了|le5",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "you2 yu2/lai2/de5/ren2/hen3/duo1 , yin1 ci2/wan3 hui4/tui1 chi2/le5/ban4/ge5/xiao3 shi2 .",
+      "de": "Weil so viele Leute kommen, beginnt der Abend eine halbe Stunde später.",
+      "lit": "Weil die Kommenden sehr viele sind, deshalb ist die Abendveranstaltung um eine halbe Stunde verschoben worden."
+    },
+    {
+      "id": "h4-l38-s37",
+      "zh": "最后，学校给欣怡发了一个奖。",
+      "words": [
+        "最后|zui4 hou4",
+        "学校|xue2 xiao4",
+        "给|gei3",
+        "欣怡|xin1 yi2",
+        "发|fa1",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "奖|jiang3"
+      ],
+      "spoken": "zui4 hou4 , xue2 xiao4/gei3/xin1 yi2/fa1/le5/yi2/ge5/jiang3 .",
+      "de": "Am Ende bekommt Xinyi von der Uni einen Preis.",
+      "lit": "Am Ende hat die Schule Xinyi einen Preis verliehen."
+    },
+    {
+      "id": "h4-l38-s38",
+      "zh": "欣怡说，保护地球不是一个星期的事，是每天的事。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "保护|bao3 hu4",
+        "地球|di4 qiu2",
+        "不|bu4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "的|de5",
+        "事|shi4",
+        "是|shi4",
+        "每|mei3",
+        "天|tian1",
+        "的|de5",
+        "事|shi4"
+      ],
+      "spoken": "xin1 yi2/shuo1 , bao3 hu4/di4 qiu2/bu2/shi4/yi2/ge5/xing1 qi1/de5/shi4 , shi4/mei3/tian1/de5/shi4 .",
+      "de": "Xinyi sagt, die Erde zu schützen ist nicht Sache einer Woche, sondern jedes Tages.",
+      "lit": "Xinyi sagt, die Erde zu schützen ist keine Sache einer Woche, es ist eine Sache jedes Tages."
+    },
+    {
+      "id": "h4-l38-s39",
+      "zh": "这场晚会使很多同学开始关心环保。",
+      "words": [
+        "这|zhe4",
+        "场|chang3",
+        "晚会|wan3 hui4",
+        "使|shi3",
+        "很|hen3",
+        "多|duo1",
+        "同学|tong2 xue2",
+        "开始|kai1 shi3",
+        "关心|guan1 xin1",
+        "环保|huan2 bao3"
+      ],
+      "spoken": "zhe4/chang2/wan3 hui4/shi2/hen3/duo1/tong2 xue2/kai1 shi3/guan1 xin1/huan2 bao3 .",
+      "de": "Durch den Abend fangen viele Studierende an, sich für Umweltschutz zu interessieren.",
+      "lit": "Diese Abendveranstaltung bewirkt, dass viele Kommilitonen beginnen, sich um Umweltschutz zu kümmern."
+    },
+    {
+      "id": "h4-l38-v03",
+      "zh": "最后，学校给丽娜发了一个奖。",
+      "words": [
+        "最后|zui4 hou4",
+        "学校|xue2 xiao4",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "发|fa1",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "奖|jiang3"
+      ],
+      "spoken": "zui4 hou4 , xue2 xiao4/gei3/li4 na4/fa1/le5/yi2/ge5/jiang3 .",
+      "de": "Am Ende bekommt Lena von der Uni einen Preis.",
+      "lit": "Am Ende hat die Schule Lena einen Preis verliehen.",
+      "of": "h4-l38-s37"
     }
   ]
 }
