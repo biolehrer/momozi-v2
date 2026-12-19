@@ -153,3 +153,41 @@ describe('HSK 3', () => {
     expect(rollLandscape(3, l, 3)).not.toEqual(rollLandscape(3, l, 2))
   })
 })
+
+describe('HSK 4', () => {
+  const units = Array.from({ length: 20 }, (_, i) => i + 1)
+
+  it('hat zwanzig eigene Themen, keins aus HSK 1 bis 3', () => {
+    const four = units.map((u) => sceneOf(u, 4))
+    expect(new Set(four).size).toBe(20)
+    const earlier = Array.from({ length: 12 }, (_, i) => i + 1).flatMap((u) => [
+      sceneOf(u, 1),
+      sceneOf(u, 2),
+      sceneOf(u, 3),
+    ])
+    for (const s of four) expect(earlier).not.toContain(s)
+    expect(sceneOf(1, 4)).toBe('kaiserstadt')
+    expect(sceneOf(20, 4)).toBe('heimatdorf')
+  })
+
+  for (const unit of units) {
+    it(`zeichnet Einheit ${unit} ohne kaputte Zahlen, auf Handy- und Tablethöhe`, () => {
+      for (const h of [260, 330, 520]) {
+        const shapes = rollLandscape(unit, rollLayout(16, h, unit), 4)
+        expect(shapes.length).toBeGreaterThan(8)
+        for (const s of shapes) {
+          expect(s.d).toMatch(/^M/)
+          expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
+        }
+      }
+      const mini = miniLandscape(unit, 112, 44, 4)
+      expect(mini.length).toBeGreaterThan(3)
+      for (const s of mini) expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
+    })
+  }
+
+  it('gibt jeder Rolle ein anderes Bild', () => {
+    const pics = units.map((u) => JSON.stringify(rollLandscape(u, rollLayout(16, 330, u), 4)))
+    expect(new Set(pics).size).toBe(units.length)
+  })
+})
