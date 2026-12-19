@@ -8,7 +8,8 @@
 // Markierungs-Element (.seg-glide in app.css); die gewählten Knöpfe selbst bleiben dann durchsichtig. Ohne JavaScript
 // oder vor dem ersten Messen markiert sich der gewählte Knopf wie bisher selbst.
 import { WAVE, edgesOf, heightFor, settle, simulate } from './jelly'
-import { liquid, pickIndex, rubber, shapeOf, type Drop } from './liquid'
+import { frameStretch, lensScale, liquid, pickIndex, rubber, shapeOf, type Drop } from './liquid'
+import { haptic } from './haptics'
 import { still } from './motion'
 
 const CHOSEN = '[aria-pressed="true"], [aria-checked="true"]'
@@ -21,14 +22,16 @@ export function glide(box: HTMLElement) {
 /**
  * Gleitende Markierung für beliebige Gruppen: `chosen` findet das gewählte Element, `pick` das, worunter die
  * Markierung liegt (etwa die Pille hinter dem Symbol eines Reiters statt des ganzen Reiters), `lens` das, was der
- * angehobene Tropfen bedeckt (der ganze Reiter: Er wächst beim Anheben aus der kleinen Pille heraus).
+ * angehobene Tropfen bedeckt (der ganze Reiter: Er wächst beim Anheben aus der kleinen Pille heraus), `frame` die sichtbare
+ * Leiste, die beim Greifen nachgibt (Standard: die Hülle selbst).
  */
 export function glideWith(
   chosen: string,
   pick: (el: HTMLElement) => HTMLElement | null = (el) => el,
   lens?: (el: HTMLElement) => HTMLElement | null,
+  frame?: (box: HTMLElement) => HTMLElement | null,
 ) {
-  return (box: HTMLElement) => glideMark(box, chosen, pick, false, lens)
+  return (box: HTMLElement) => glideMark(box, chosen, pick, false, lens, frame)
 }
 
 /**
@@ -107,6 +110,7 @@ function glideMark(
   pick: (el: HTMLElement) => HTMLElement | null = (el) => el,
   follow = false,
   lens?: (el: HTMLElement) => HTMLElement | null,
+  frame: (box: HTMLElement) => HTMLElement | null = (b) => b,
 ) {
   const mark = document.createElement('span')
   mark.className = 'seg-glide'
@@ -135,6 +139,19 @@ function glideMark(
     return { x: at.x + on.offsetWidth / 2, y: at.y, w: on.offsetWidth, h: on.offsetHeight, el: on, cover: c }
   }
 
+  /** Mitten der Plätze und die Knöpfe dazu, gemessen beim Setzen des Ziels und beim Greifen (nicht in jedem Bild) */
+  let laid: { items: HTMLElement[]; x: number[]; w: number[]; width: number } = { items: [], x: [], w: [], width: 0 }
+  const measure = () => {
+    const all = items()
+    const spots = all.map(spot)
+    const ok = all.filter((_, i) => spots[i])
+    laid = { items: ok, x: spots.filter((p) => !!p).map((p) => p.x), w: ok.map((e) => e.offsetWidth), width: box.offsetWidth }
+  }
+  /** Knopf, über dem der Tropfen beim Ziehen gerade steht (färbt sich schon, Rast mit kurzem Vibrieren) */
+  let under = -1
+  /** Lupe und Leiste stehen gerade nicht in Ruhe */
+  let bent = false
+
   const draw = (b: Drop) => {
     const s = shapeOf(b, 1)
     // angehoben wächst die Markierung aus ihrer Ruheform zu dem, was sie bedeckt (lens), und noch etwas darüber hinaus
@@ -144,6 +161,41 @@ function glideMark(
     const cy = mix(rest.y + rest.h / 2, cover?.cy ?? 0, t)
     mark.style.transform = `translate(${b.x - rest.w / 2}px, ${cy - rest.h / 2}px) scale(${rest.w ? w / rest.w : 1}, ${rest.h ? h / rest.h : 1})`
     mark.classList.toggle('lifted', b.lift > 0.35)
+    bend(b, w)
+  }
+  /**
+   * Was der Tropfen mitbewegt: Unter ihm erscheinen die Knöpfe vergrößert wie unter Glas, beim Ziehen färbt sich der
+   * Knopf darunter schon, und die Leiste selbst wird gegriffen etwas größer und dehnt sich über ihre Enden hinaus.
+   */
+  const bend = (b: Drop, w: number) => {
+    const lift = Math.max(0, b.lift)
+    const active = lift > 0.01 || !!grab?.moved
+    if (!active && !bent) return
+    bent = active
+    const { items: all, x } = laid
+    all.forEach((e, i) => {
+      const m = active ? lensScale(x[i] - b.x, w / 2 + laid.w[i] / 4, lift) : 1
+      e.style.transform = m > 1.001 ? `scale(${m})` : ''
+    })
+    const f = frame(box)
+    if (f && x.length) {
+      const over = b.x - Math.max(x[0], Math.min(x[x.length - 1], b.x))
+      const st = frameStretch(over, laid.width, grab ? lift : 0)
+      f.style.transformOrigin = st.anchor
+      f.style.transform = active && (st.sx !== 1 || st.sy !== 1) ? `scale(${st.sx}, ${st.sy})` : ''
+    }
+    box.classList.toggle('bending', active)
+    // beim Ziehen: der Knopf darunter färbt sich, an jedem neuen gibt es eine Rast
+    const now = grab?.moved && x.length ? pickIndex(x, b.x, 0) : -1
+    if (now !== under) {
+      if (under >= 0) all[under]?.classList.remove('under')
+      if (now >= 0) {
+        all[now]?.classList.add('under')
+        if (under >= 0) haptic('tap')
+      }
+      under = now
+      box.classList.toggle('dragging', now >= 0)
+    }
   }
   const drop = liquid(draw, (v) => {
     const all = items()
@@ -167,6 +219,7 @@ function glideMark(
   const size = (p: { y: number; w: number; h: number; el: HTMLElement; cover: typeof cover }) => {
     rest = { y: p.y, w: p.w, h: p.h }
     cover = p.cover
+    measure()
     mark.style.width = `${p.w}px`
     mark.style.height = `${p.h}px`
     mark.style.borderRadius = getComputedStyle(p.el).borderRadius
@@ -255,6 +308,7 @@ function glideMark(
     const hit = items().find((i) => i.contains(e.target as Node))
     if (!hit || (hit as HTMLButtonElement).disabled) return
     const onMark = hit === chosenItem()
+    measure()
     grab = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: false, onMark, off: onMark ? drop.body.x - inBox(e.clientX) : 0 }
     // den Tropfen gegriffen: er hebt sich schon beim Berühren und bleibt unter dem Finger
     if (onMark) drop.set({ x: drop.body.x, lift: 1, held: true })
@@ -339,7 +393,13 @@ function glideMark(
     ro.disconnect()
     window.removeEventListener('resize', jump)
     mark.remove()
-    box.classList.remove('glides')
+    for (const e of laid.items) {
+      e.style.transform = ''
+      e.classList.remove('under')
+    }
+    const f = frame(box)
+    if (f) f.style.transform = ''
+    box.classList.remove('glides', 'bending', 'dragging')
     delete box.dataset.liquid
   }
 }

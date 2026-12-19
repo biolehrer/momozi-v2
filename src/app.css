@@ -893,12 +893,30 @@ h2 {
     box-shadow 0.25s ease-out,
     background-color 0.25s ease-out;
 }
+/* angehoben wie ein Glas: durchscheinend, oben ein Lichtrand, unten ein dunklerer Rand, darunter ein weicher Schatten */
 .glides > .seg-glide.lifted {
-  background: color-mix(in srgb, var(--accent-soft) 70%, var(--surface));
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 0.38), rgb(255 255 255 / 0.04) 55%, rgb(0 0 0 / 0.03)),
+    color-mix(in srgb, var(--accent-soft) 62%, transparent);
   box-shadow:
-    var(--shadow-card),
-    0 6px 18px rgb(0 0 0 / 0.16),
-    inset 0 0 0 1px rgb(255 255 255 / 0.45);
+    0 8px 22px rgb(0 0 0 / 0.16),
+    0 1px 3px rgb(0 0 0 / 0.1),
+    inset 0 1px 0 rgb(255 255 255 / 0.75),
+    inset 0 0 0 1px rgb(255 255 255 / 0.35),
+    inset 0 -1px 2px rgb(0 0 0 / 0.06);
+}
+/* unter dem Tropfen erscheinen die Knöpfe vergrößert (Lupe, lib/glide.ts setzt transform je Bild): dabei kein Übergang
+   auf transform, sonst hinkt die Lupe hinterher */
+.glides.bending > :not(.seg-glide, .seg-hover) {
+  transition-property: color, background-color !important;
+}
+/* beim Ziehen färbt sich schon der Knopf unter dem Tropfen, der bisher gewählte nicht mehr (--unpicked: seine Farbe,
+   wenn er nicht gewählt ist) */
+.glides.dragging > :is([aria-current='page'], [aria-pressed='true'], [aria-checked='true']):not(.under) {
+  color: var(--unpicked, var(--ink)) !important;
+}
+.glides.dragging > .under {
+  color: var(--accent) !important;
 }
 /* den Tropfen greift man seitlich: die Leiste lässt nur senkrechtes Scrollen ans Dokument */
 [data-liquid] {

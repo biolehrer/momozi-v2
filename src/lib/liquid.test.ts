@@ -69,3 +69,27 @@ describe('liquid', () => {
     expect(pickIndex(centers, 400, 0)).toBe(2)
   })
 })
+
+describe('Lupe und Leiste', () => {
+  it('vergrößert mitten unter dem Tropfen am stärksten, am Rand nicht mehr', async () => {
+    const { lensScale, LENS } = await import('./liquid')
+    expect(lensScale(0, 40, 1)).toBeCloseTo(1 + LENS)
+    expect(lensScale(20, 40, 1)).toBeGreaterThan(1)
+    expect(lensScale(20, 40, 1)).toBeLessThan(1 + LENS)
+    expect(lensScale(40, 40, 1)).toBe(1)
+    expect(lensScale(0, 40, 0)).toBe(1)
+  })
+
+  it('gedrückt etwas größer, über das Ende gezogen in diese Richtung gedehnt', async () => {
+    const { frameStretch } = await import('./liquid')
+    const rest = frameStretch(0, 300, 0)
+    expect(rest).toEqual({ sx: 1, sy: 1, anchor: 'center' })
+    expect(frameStretch(0, 300, 1).sx).toBeCloseTo(1.03)
+    const right = frameStretch(30, 300, 1)
+    expect(right.anchor).toBe('left')
+    expect(right.sx).toBeGreaterThan(1.03)
+    expect(right.sy).toBeLessThan(right.sx)
+    expect(frameStretch(-1000, 300, 1).sx).toBeCloseTo(1.15)
+    expect(frameStretch(-30, 300, 1).anchor).toBe('right')
+  })
+})

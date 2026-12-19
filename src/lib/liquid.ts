@@ -201,3 +201,27 @@ export function liquid(draw: (b: Drop) => void, landed?: (v: number) => void): L
     },
   }
 }
+
+/** Lupe: so viel größer (Anteil) erscheint, was mitten unter dem angehobenen Tropfen liegt */
+export const LENS = 0.16
+
+/**
+ * Vergrößerung eines Knopfs unter dem Tropfen: voll in der Mitte, weich auslaufend bis zum Rand des Tropfens (`reach`,
+ * halbe Breite), mal wie weit er angehoben ist.
+ */
+export function lensScale(dist: number, reach: number, lift: number): number {
+  if (reach <= 0 || lift <= 0) return 1
+  const u = Math.max(0, 1 - Math.abs(dist) / reach)
+  return 1 + LENS * Math.min(1, lift) * u * u * (3 - 2 * u)
+}
+
+/**
+ * Die Leiste selbst gibt nach: Gedrückt wird sie etwas größer, über ihr Ende hinausgezogen dehnt sie sich in diese
+ * Richtung (`over` px über der Mitte des äußersten Platzes, Leiste `width` breit) und wird dabei etwas flacher.
+ * Gibt die Faktoren und die Seite zurück, an der sie festhält.
+ */
+export function frameStretch(over: number, width: number, lift: number) {
+  const swell = 0.03 * Math.max(0, Math.min(1, lift))
+  const pull = width > 0 ? Math.min(0.12, (Math.abs(over) / width) * 0.6) : 0
+  return { sx: 1 + swell + pull, sy: 1 + swell - pull * 0.45, anchor: over > 0 ? 'left' : over < 0 ? 'right' : 'center' }
+}
