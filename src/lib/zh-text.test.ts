@@ -107,6 +107,24 @@ describe('chinesische Stellen in deutschen Texten', () => {
     expect(pinyin('行')).toMatch(/^\?\? „行“ ist mehrdeutig: (xing2 oder hang2|hang2 oder xing2)$/)
   })
 
+  it('Zusatzwörter mit denselben Zeichen wie ein Listenwort zählen nur, wenn das Listenwort fehlt', () => {
+    const list = [W('了', 'le5'), W('拿', 'na2'), W('不', 'bu4')]
+    const liao = W('了', 'liao3')
+    const all = [...list, liao].map((w) => [wordKey(w), w] as const)
+    const extra = (k: string) => k === wordKey(liao)
+    const read = (r: ReturnType<typeof zhReader>, text: string) => {
+      const zh = zhTextParts(text, r).find((p) => p.kind === 'zh')
+      return zh?.kind === 'zh' && zh.words ? zh.words.flat().map((c) => c.syl).join(' ') : `?? ${zh?.kind === 'zh' ? zh.problem : ''}`
+    }
+    const withList = zhReader(all, () => true, [], extra)
+    expect(read(withList, '拿了')).toBe('na2 le5')
+    expect(read(withList, '拿不了 (ná bu liǎo)')).toBe('na2 bu5 liao3')
+    // ohne die Unterscheidung wären beide Lesungen gleich gut
+    expect(read(zhReader(all, () => true, []), '拿了')).toMatch(/mehrdeutig/)
+    // gehört das Listenwort nicht zum Kurs, gilt das Zusatzwort
+    expect(read(zhReader(all, (k) => k !== wordKey(list[0]), [], extra), '拿了')).toBe('na2 liao3')
+  })
+
   it('Sätze des Kurses: Pinyin wie beim Satz, auch ohne oder mit anderen Satzzeichen', () => {
     expect(pinyin('我不是老师')).toBe('wo3 bu2 shi4 lao3 shi1')
     expect(pinyin('你是老师，对不对？')).toBe('ni3 shi4 lao3 shi1 · dui4 bu5 dui4 ·')

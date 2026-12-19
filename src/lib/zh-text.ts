@@ -59,17 +59,25 @@ export interface ZhReader {
 
 /**
  * Nachschlagen aufbauen. `words`: alle Wörter (Schlüssel → Wort), `inCourse`: gehört das Wort zum Kurs bis zur Stufe
- * des Texts (HSK-Liste bis zu dieser Stufe oder Zusatzwort)?
+ * des Texts (HSK-Liste bis zu dieser Stufe oder Zusatzwort)? `secondary`: Wörter, deren Lesung nur zählt, wenn kein
+ * Wort der Listen im Kurs dieselben Zeichen hat. So bleibt 了 die Partikel le, auch wenn 了 (liǎo) „bewältigen“ als
+ * Zusatzwort im Kurs steht; wo liǎo gemeint ist, steht das Pinyin in Klammern dahinter.
  */
-export function zhReader(words: Iterable<readonly [string, Word]>, inCourse: (key: string) => boolean, sentences: Iterable<SentenceLike>): ZhReader {
+export function zhReader(
+  words: Iterable<readonly [string, Word]>,
+  inCourse: (key: string) => boolean,
+  sentences: Iterable<SentenceLike>,
+  secondary: (key: string) => boolean = () => false,
+): ZhReader {
   const own = new Map<string, Map<string, Word>>()
+  const ownSecondary = new Map<string, Map<string, Word>>()
   const other = new Map<string, Map<string, Word>>()
   const byKey = new Map<string, Word>()
   let maxLen = 1
   for (const [key, w] of words) {
     byKey.set(key, w)
     if (!w.s || !w.n) continue
-    const target = inCourse(key) ? own : other
+    const target = inCourse(key) ? (secondary(key) ? ownSecondary : own) : other
     let m = target.get(w.s)
     if (!m) target.set(w.s, (m = new Map()))
     const r = normalizeNumeric(w.n)
@@ -84,7 +92,7 @@ export function zhReader(words: Iterable<readonly [string, Word]>, inCourse: (ke
   const none = { words: [], own: false }
   return {
     readingsOf: (hanzi) => {
-      const mine = own.get(hanzi)
+      const mine = own.get(hanzi) ?? ownSecondary.get(hanzi)
       if (mine) return { words: [...mine.values()], own: true }
       const rest = other.get(hanzi)
       return rest ? { words: [...rest.values()], own: false } : none

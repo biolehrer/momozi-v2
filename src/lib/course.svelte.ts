@@ -131,8 +131,9 @@ export function zhReaderFor(level: number): ZhReader | undefined {
   if (!byLevel) readers.set(d, (byLevel = new Map()))
   let reader = byLevel.get(level)
   if (!reader) {
-    // zum Kurs gehören die HSK-Listen bis zu dieser Stufe und die Zusatzwörter (ohne Stufe)
-    reader = zhReader(d.words, (k) => (d.wordLevel.get(k) ?? 0) <= level, d.sentences.values())
+    // zum Kurs gehören die HSK-Listen bis zu dieser Stufe und die Zusatzwörter (ohne Stufe); bei gleichen Zeichen gilt
+    // die Lesung aus den Listen (了 le, nicht das Zusatzwort 了 liǎo)
+    reader = zhReader(d.words, (k) => (d.wordLevel.get(k) ?? 0) <= level, d.sentences.values(), (k) => !d.wordLevel.has(k))
     byLevel.set(level, reader)
   }
   return reader
