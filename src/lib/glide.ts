@@ -8,7 +8,8 @@
 // Markierungs-Element (.seg-glide in app.css); die gewählten Knöpfe selbst bleiben dann durchsichtig. Ohne JavaScript
 // oder vor dem ersten Messen markiert sich der gewählte Knopf wie bisher selbst.
 import { WAVE, edgesOf, heightFor, settle, simulate } from './jelly'
-import { frameStretch, lensScale, liquid, pickIndex, pressFor, shapeOf, wallShift, type Drop } from './liquid'
+import { shockWave } from './shock'
+import { frameStretch, leanShift, lensScale, liquid, overrun, pickIndex, shapeOf, wallShift, type Drop } from './liquid'
 import { haptic } from './haptics'
 import { still } from './motion'
 
@@ -76,6 +77,10 @@ const DRAG_SLOP = 8
 const KICK = 0.5
 const KICK_MAX = 500
 const KICK_MS = 90
+/** so viel vom Tempo, mit dem der Tropfen an die Wand stößt, geht in die Welle durch die Knöpfe */
+const BUMP = 0.8
+/** so viel (mal wie weit er über das Ende läuft) gibt die Leiste dort nach */
+const FRAME_GIVE = 0.8
 /** etwas weniger gedämpft als die Kette der Kopfzeile: Die Welle schwingt sichtbar nach und läuft zu den Enden aus */
 const BAR_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
 
@@ -158,10 +163,11 @@ function glideMark(
     const s = shapeOf(b, 1)
     // angehoben wächst die Markierung aus ihrer Ruheform zu dem, was sie bedeckt (lens), und noch etwas darüber hinaus
     const t = cover ? Math.max(0, Math.min(1.15, b.lift)) : 0
-    const w = mix(b.w, cover ? cover.w * (b.w / rest.w || 1) : b.w, t) * s.sx
+    const base = mix(b.w, cover ? cover.w * (b.w / rest.w || 1) : b.w, t)
+    const w = base * s.sx
     const h = mix(rest.h, cover?.h ?? rest.h, t) * s.sy
     const cy = mix(rest.y + rest.h / 2, cover?.cy ?? 0, t)
-    const x = b.x + wallShift(b, drop.target, w, w / s.sx)
+    const x = b.x + leanShift(b, base * s.grow) + wallShift(b, drop.target, base * s.grow, base)
     mark.style.transform = `translate(${x - rest.w / 2}px, ${cy - rest.h / 2}px) scale(${rest.w ? w / rest.w : 1}, ${rest.h ? h / rest.h : 1})`
     mark.classList.toggle('lifted', b.lift > 0.35)
     bend(b, w)
@@ -172,7 +178,8 @@ function glideMark(
    */
   const bend = (b: Drop, w: number) => {
     const lift = Math.max(0, b.lift)
-    const active = lift > 0.01 || !!grab?.moved
+    const into = b.into ?? 0
+    const active = lift > 0.01 || !!grab?.moved || Math.abs(into) > 0.05
     if (!active && !bent) return
     bent = active
     const { items: all, x } = laid
@@ -182,8 +189,8 @@ function glideMark(
     })
     const f = frame(box)
     if (f && x.length) {
-      // gegen die Wand gedrückt, gibt die Leiste in diese Richtung ein wenig nach
-      const st = frameStretch((drop.target.press ?? 0) * rest.w * 0.25, laid.width, grab ? lift : 0)
+      // läuft der Tropfen über das Ende hinaus, gibt die Leiste dort ein wenig mit nach
+      const st = frameStretch(into * FRAME_GIVE, laid.width, grab ? lift : 0)
       f.style.transformOrigin = st.anchor
       f.style.transform = active && (st.sx !== 1 || st.sy !== 1) ? `scale(${st.sx}, ${st.sy})` : ''
     }
@@ -200,16 +207,29 @@ function glideMark(
       box.classList.toggle('dragging', now >= 0)
     }
   }
-  const drop = liquid(draw, (v) => {
-    const all = items()
-    const b = drop.body
-    if (!b) return
-    const at = all.findIndex((e) => {
-      const p = spot(e)
-      return p && Math.abs(p.x - drop.target.x) < 1
-    })
-    ripple(all, at, v)
-  })
+  const drop = liquid(
+    draw,
+    (v) => {
+      const all = items()
+      const b = drop.body
+      if (!b) return
+      const at = all.findIndex((e) => {
+        const p = spot(e)
+        return p && Math.abs(p.x - drop.target.x) < 1
+      })
+      // fährt er auf den Platz ganz außen zu, stößt er gleich an die Wand: Dann läuft die Welle erst von dort
+      const toWall = (at === all.length - 1 && v > 0) || (at === 0 && v < 0)
+      if (!toWall) ripple(all, at, v)
+    },
+    (side, v) => {
+      // an die Wand gestoßen: Ein Wulst läuft durch den Tropfen, der Knopf ganz außen wird mit zur Wand gedrückt,
+      // und die Welle läuft von dort zurück durch die Leiste
+      shock.hit(side, v)
+      const all = items()
+      ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP)
+    },
+  )
+  const shock = shockWave(mark)
 
   /** Tropfen der alten Leiste mit denselben Reitern: die noch stehende oder die eben abgebaute */
   const previous = () => {
@@ -324,7 +344,7 @@ function glideMark(
     // über das Ende hinaus: Der Tropfen bleibt an der Wand und staucht sich, statt hinauszurutschen
     const raw = inBox(clientX) + grab!.off
     const x = Math.max(lo, Math.min(hi, raw))
-    drop.set({ x, lo, hi, press: pressFor(raw - x, rest.w), held: true, lift: 1 })
+    drop.set({ x: x + overrun(raw - x, rest.w), lo, hi, held: true, lift: 1 })
   }
   const move = (e: PointerEvent) => {
     if (!grab || e.pointerId !== grab.id) return
@@ -364,7 +384,7 @@ function glideMark(
     if (!p) return place()
     size(p)
     // losgelassen: gleitet angehoben zum Platz und setzt sich dort (oder gleich, wenn er schon da ist)
-    drop.set({ x: p.x, w: p.w, held: false, press: 0 })
+    drop.set({ x: p.x, w: p.w, held: false })
     if (at !== chosenAt) {
       swallow = false
       all[at].click()
@@ -385,6 +405,7 @@ function glideMark(
 
   place()
   return () => {
+    shock.stop()
     if (follow && drop.body) handoff = { key, drop: { ...drop.body }, t: performance.now() }
     drop.stop()
     clearTimeout(swallowTimer)

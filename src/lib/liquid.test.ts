@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { LIQUID, advance, pickIndex, pressFor, restAt, resting, shapeOf, stretchFor, wallShift, type Drop, type DropTarget } from './liquid'
+import { LIQUID, advance, edgesOf, overrun, pickIndex, restAt, resting, shapeOf, stretchFor, wallShift, type Drop, type DropTarget } from './liquid'
 
 /** den Tropfen in 60-Hz-Schritten laufen lassen, bis er ruht (höchstens `ms`) */
 function run(b: Drop, t: DropTarget, ms = 3000) {
@@ -53,27 +53,47 @@ describe('liquid', () => {
     expect(stretchFor(1e6)).toBe(1 + LIQUID.stretchMax)
   })
 
-  it('prallt an der Wand ab und staucht sich dabei', () => {
+  it('läuft weich in die Wand: vorn staucht es zuerst, hinten läuft es nach', () => {
+    // letzter Platz bei 200, die Wand eine halbe Breite dahinter
     const t = { x: 200, w: 60, lift: 0, held: false, lo: 0, hi: 200 }
-    const frames = run({ ...restAt({ x: 0, w: 60 }), v: 2500 }, t)
-    expect(Math.max(...frames.map((b) => b.x))).toBeLessThanOrEqual(200)
-    expect(Math.min(...frames.map((b) => b.d))).toBeLessThan(0.88)
+    const frames = run({ ...restAt({ x: 0, w: 60 }), v: 1500 }, t)
+    const right = frames.map((b) => edgesOf(b)[1])
+    const left = frames.map((b) => edgesOf(b)[0])
+    const maxRight = Math.max(...right)
+    // ein Stück über das Ende hinaus, aber nicht weit
+    expect(maxRight).toBeGreaterThan(234)
+    expect(maxRight).toBeLessThan(230 + 0.3 * 60)
+    // die hintere Kante kommt erst später zum Stehen als die vordere
+    expect(left.indexOf(Math.max(...left))).toBeGreaterThan(right.indexOf(maxRight))
+    expect(Math.min(...frames.filter((b) => b.into).map((b) => b.d))).toBeLessThan(0.95)
+    expect(Math.min(...frames.slice(right.indexOf(maxRight)).map((b) => b.d))).toBeLessThan(0.8)
+    // und federt danach ein Stück von der Wand zurück
+    expect(Math.min(...right.slice(right.indexOf(maxRight)))).toBeLessThan(229)
     expect(resting(frames.at(-1)!, t)).toBe(true)
   })
 
-  it('gegen die Wand gedrückt: gestaucht, die Kante bleibt an der Wand', () => {
-    expect(pressFor(0, 60)).toBe(0)
-    expect(pressFor(30, 60)).toBeGreaterThan(0)
-    expect(pressFor(-30, 60)).toBeLessThan(0)
-    expect(pressFor(1e6, 60)).toBeLessThanOrEqual(LIQUID.squashMax)
-    const t = { x: 200, w: 60, lift: 1, held: true, hi: 200, press: pressFor(60, 60) }
+  it('die Verformung sitzt hinten: vorn bleibt die Kante, wo sie wäre', () => {
+    const b = { ...restAt({ x: 100, w: 60 }), d: 1.4, lean: 1 }
+    expect(edgesOf(b)[1]).toBeCloseTo(130)
+    expect(edgesOf(b)[0]).toBeCloseTo(130 - 60 * 1.4)
+    expect(edgesOf({ ...b, lean: -1 })[0]).toBeCloseTo(70)
+    expect(edgesOf({ ...b, lean: 0 })).toEqual([100 - 42, 100 + 42])
+  })
+
+  it('am Finger über das Ende: folgt zäh ein Stück und drückt sich in die Wand', () => {
+    expect(overrun(0, 60)).toBe(0)
+    expect(overrun(30, 60)).toBeGreaterThan(0)
+    expect(overrun(-30, 60)).toBeLessThan(0)
+    expect(overrun(1e6, 60)).toBeLessThanOrEqual(LIQUID.overrun * 60)
+    const t = { x: 200 + overrun(80, 60), w: 60, lift: 1, held: true, lo: 0, hi: 200 }
     let b = restAt({ x: 200, w: 60 })
     for (let i = 0; i < 90; i++) b = advance(b, t, 1 / 60)
+    expect(b.x).toBeGreaterThan(200)
+    expect(b.into).toBeGreaterThan(0)
     expect(b.d).toBeLessThan(0.9)
-    expect(b.x).toBe(200)
-    // gestaucht (schmaler gezeichnet) rückt er zur Wand, angehoben (breiter) nach innen
-    expect(wallShift(b, t, 60 * b.d, 60)).toBeGreaterThan(0)
-    expect(wallShift(b, t, 75, 60)).toBeCloseTo(-7.5)
+    expect(b.d).toBeGreaterThan(0.6)
+    // angehoben (breiter) wächst er an der Wand nach innen
+    expect(wallShift(restAt({ x: 200, w: 60 }), t, 75, 60)).toBeCloseTo(-7.5)
     expect(wallShift(restAt({ x: 100, w: 60 }), t, 75, 60)).toBe(0)
   })
 
