@@ -485,13 +485,13 @@
     outBottom: trimmed(springOf(0.34, 0)),
     slide: springOf(0.42, 0.35),
   }  /**
-   * Fenster aus Listenzeilen laufen weicher: kaum Überschwingen, etwas längere Federn, damit Form, Inhalt und das
+   * Fenster aus Listenzeilen laufen weicher: wenig Überschwingen, etwas längere Federn, damit Form, Inhalt und das
    * Nachrücken der Liste als eine ruhige Bewegung wirken
    */
   const SOFT = {
-    in: springOf(0.52, 0.12),
+    in: springOf(0.5, 0.18),
     out: trimmed(springOf(0.36, 0)),
-    inBottom: springOf(0.58, 0.16),
+    inBottom: springOf(0.56, 0.22),
     outBottom: trimmed(springOf(0.4, 0)),
   }
 
@@ -684,9 +684,9 @@
   /**
    * Eine Zeile, die zum Fenster wird, gibt ihren Platz frei: Ihr Außenabstand wird weich negativ, so rückt alles danach
    * in einem Stück nach, auch der Rest der Seite. Das beginnt mit dem Lösen der Form und läuft etwas länger als sie,
-   * ohne Nachschwingen. Beim Schließen öffnet sich der Platz wieder, bis das Fenster ankommt.
+   * mit einem Hauch Nachschwingen. Beim Schließen öffnet sich der Platz wieder, bis das Fenster ankommt.
    */
-  const GAP = { close: springOf(0.62, 0), open: springOf(0.4, 0) }
+  const GAP = { close: springOf(0.56, 0.1), open: springOf(0.4, 0) }
   let gap: { el: HTMLElement; size: number; anim: Animation } | null = null
   function marginFrames(sp: Spring, from: number, to: number) {
     const n = Math.max(12, Math.round(sp.ms / 16))
@@ -923,14 +923,15 @@
     z-index: 40;
     background: rgb(20 16 12 / 0.38);
   }
+  /* mittig über dem Inhalt, nicht über dem ganzen Bildschirm: neben der Seitenleiste rückte es sonst zu ihr hin */
   .popup {
     position: fixed;
     z-index: 41;
-    left: 50%;
+    left: calc(50% + var(--nav-w) / 2);
     top: 50%;
     transform: translate(calc(-50% + var(--drag-x, 0px)), calc(-50% + var(--drag-y, 0px))) scale(var(--drag-s, 1));
     transition: transform var(--dur-calm) var(--spring-calm);
-    width: min(520px, calc(100vw - 32px));
+    width: min(520px, calc(100vw - var(--nav-w) - 32px));
     max-height: calc(100dvh - 32px - var(--safe-top) - var(--safe-bottom));
     display: flex;
     flex-direction: column;
@@ -987,7 +988,7 @@
     border-top: var(--hair) solid var(--line);
   }
   .popup.sheet {
-    width: min(420px, calc(100vw - 32px));
+    width: min(420px, calc(100vw - var(--nav-w) - 32px));
   }
   /* unter seinem Knopf in der Kopfzeile (place): oben an --ay, mittig unter dem Knopf */
   .popup.anchored {
