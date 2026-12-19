@@ -8997,6 +8997,1282 @@
           "after": "h4-l38"
         }
       ]
+    },
+    {
+      "id": "h4-u09",
+      "title": "Unser Podcast",
+      "icon": "podcast",
+      "goal": "Du lernst, über Videos, Nachrichten und Werbung zu sprechen, Zeitungstexte zu lesen und ein Treffen anzukündigen.",
+      "lessons": [
+        {
+          "id": "h4-l39",
+          "title": "Ein Video geht herum",
+          "goal": "Du kannst über Videos im Netz sprechen, mit 竟然 staunen und Passivsätze mit 叫 und 让 bilden.",
+          "scene": "Eine Minute aus dem Podcast von Xinyi und Haoran wird im Netz oft geteilt.",
+          "kind": "neu",
+          "words": [
+            "视频|shi4 pin2",
+            "忽然|hu1 ran2",
+            "竟然|jing4 ran2",
+            "互联网|hu4 lian2 wang3",
+            "播放|bo1 fang4",
+            "网友|wang3 you3",
+            "转发|zhuan3 fa1",
+            "火|huo3",
+            "流行|liu2 xing2",
+            "人数|ren2 shu4",
+            "超过|chao1 guo4",
+            "于是|yu2 shi4"
+          ],
+          "extra": [
+            "播客|bo1 ke4"
+          ],
+          "grammar": [
+            "h4-g210",
+            "h4-g211",
+            "h4-g212"
+          ],
+          "sentences": [
+            "h4-l39-s01",
+            "h4-l39-s02",
+            "h4-l39-s03",
+            "h4-l39-s04",
+            "h4-l39-s08",
+            "h4-l39-s09",
+            "h4-l39-s10",
+            "h4-l39-s11",
+            "h4-l39-s15",
+            "h4-l39-s16",
+            "h4-l39-s17",
+            "h4-l39-s18",
+            "h4-l39-s22",
+            "h4-l39-s23",
+            "h4-l39-s24",
+            "h4-l39-s25",
+            "h4-l39-s30",
+            "h4-l39-s31",
+            "h4-l39-s32",
+            "h4-l39-s33",
+            "h4-l39-s36",
+            "h4-l39-s37",
+            "h4-l39-s38",
+            "h4-l39-s39"
+          ],
+          "practice": [
+            "h4-l39-s05",
+            "h4-l39-s06",
+            "h4-l39-s07",
+            "h4-l39-s12",
+            "h4-l39-s13",
+            "h4-l39-s14",
+            "h4-l39-s19",
+            "h4-l39-s20",
+            "h4-l39-s21",
+            "h4-l39-s26",
+            "h4-l39-s27",
+            "h4-l39-s28",
+            "h4-l39-s29",
+            "h4-l39-s34",
+            "h4-l39-s35",
+            "h4-l39-s43",
+            "h4-l39-s40",
+            "h4-l39-s41",
+            "h4-l39-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l39-v01",
+            "h4-l39-v02",
+            "h4-l39-v03"
+          ],
+          "write": [
+            "误会|wu4 hui4",
+            "任务|ren4 wu5"
+          ],
+          "drills": [
+            {
+              "s": "h4-l39-s24",
+              "gap": 4,
+              "wrong": [
+                "播放|bo1 fang4",
+                "转发|zhuan3 fa1"
+              ]
+            },
+            {
+              "s": "h4-l39-s10",
+              "gap": 6,
+              "wrong": [
+                "视频|shi4 pin2",
+                "网友|wang3 you3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "视频|shi4 pin2",
+                "忽然|hu1 ran2",
+                "竟然|jing4 ran2"
+              ],
+              "grammar": [
+                "h4-g210"
+              ],
+              "sentences": [
+                "h4-l39-s01",
+                "h4-l39-s02",
+                "h4-l39-s03",
+                "h4-l39-s04"
+              ],
+              "practice": [
+                "h4-l39-s05",
+                "h4-l39-s06",
+                "h4-l39-s07"
+              ]
+            },
+            {
+              "words": [
+                "互联网|hu4 lian2 wang3",
+                "播放|bo1 fang4",
+                "网友|wang3 you3"
+              ],
+              "extra": [
+                "播客|bo1 ke4"
+              ],
+              "sentences": [
+                "h4-l39-s08",
+                "h4-l39-s09",
+                "h4-l39-s10",
+                "h4-l39-s11"
+              ],
+              "practice": [
+                "h4-l39-s12",
+                "h4-l39-s13",
+                "h4-l39-s14"
+              ]
+            },
+            {
+              "words": [
+                "转发|zhuan3 fa1"
+              ],
+              "grammar": [
+                "h4-g211"
+              ],
+              "sentences": [
+                "h4-l39-s15",
+                "h4-l39-s16",
+                "h4-l39-s17",
+                "h4-l39-s18"
+              ],
+              "practice": [
+                "h4-l39-s19",
+                "h4-l39-s20",
+                "h4-l39-s21"
+              ]
+            },
+            {
+              "words": [
+                "火|huo3",
+                "流行|liu2 xing2",
+                "人数|ren2 shu4",
+                "超过|chao1 guo4"
+              ],
+              "sentences": [
+                "h4-l39-s22",
+                "h4-l39-s23",
+                "h4-l39-s24",
+                "h4-l39-s25"
+              ],
+              "practice": [
+                "h4-l39-s26",
+                "h4-l39-s27",
+                "h4-l39-s28",
+                "h4-l39-s29"
+              ]
+            },
+            {
+              "words": [
+                "于是|yu2 shi4"
+              ],
+              "grammar": [
+                "h4-g212"
+              ],
+              "sentences": [
+                "h4-l39-s30",
+                "h4-l39-s31",
+                "h4-l39-s32",
+                "h4-l39-s33"
+              ],
+              "practice": [
+                "h4-l39-s34",
+                "h4-l39-s35",
+                "h4-l39-s43"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l39-s36",
+                "h4-l39-s37",
+                "h4-l39-s38",
+                "h4-l39-s39"
+              ],
+              "practice": [
+                "h4-l39-s40",
+                "h4-l39-s41",
+                "h4-l39-s42"
+              ],
+              "variants": [
+                "h4-l39-v01",
+                "h4-l39-v02",
+                "h4-l39-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st09",
+          "title": "Die neue Hörerin",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l40",
+          "title": "Post von den Hörern",
+          "goal": "Du kannst über Nachrichten und Hörerpost sprechen, Meinungen wiedergeben und 把, 被, 叫 und 让 unterscheiden.",
+          "scene": "Viele Hörer schreiben. Xinyi und Haoran lesen die Nachrichten vor.",
+          "kind": "neu",
+          "words": [
+            "听众|ting1 zhong4",
+            "收听|shou1 ting1",
+            "消息|xiao1 xi5",
+            "短信|duan3 xin4",
+            "回复|hui2 fu4",
+            "回信|hui2 xin4",
+            "发送|fa1 song4",
+            "发出|fa1 chu1",
+            "提到|ti2 dao4",
+            "意见|yi4 jian4",
+            "看法|kan4 fa3",
+            "出现|chu1 xian4"
+          ],
+          "grammar": [
+            "h4-g213",
+            "h4-g214"
+          ],
+          "sentences": [
+            "h4-l40-s01",
+            "h4-l40-s02",
+            "h4-l40-s03",
+            "h4-l40-s04",
+            "h4-l40-s09",
+            "h4-l40-s10",
+            "h4-l40-s11",
+            "h4-l40-s12",
+            "h4-l40-s17",
+            "h4-l40-s18",
+            "h4-l40-s19",
+            "h4-l40-s20",
+            "h4-l40-s25",
+            "h4-l40-s26",
+            "h4-l40-s27",
+            "h4-l40-s28",
+            "h4-l40-s31",
+            "h4-l40-s32",
+            "h4-l40-s33",
+            "h4-l40-s34"
+          ],
+          "practice": [
+            "h4-l40-s05",
+            "h4-l40-s06",
+            "h4-l40-s07",
+            "h4-l40-s08",
+            "h4-l40-s13",
+            "h4-l40-s14",
+            "h4-l40-s15",
+            "h4-l40-s16",
+            "h4-l40-s21",
+            "h4-l40-s22",
+            "h4-l40-s23",
+            "h4-l40-s24",
+            "h4-l40-s29",
+            "h4-l40-s30",
+            "h4-l40-s38",
+            "h4-l40-s35",
+            "h4-l40-s36",
+            "h4-l40-s37",
+            "h4-l40-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l40-v01",
+            "h4-l40-v02",
+            "h4-l40-v03"
+          ],
+          "write": [
+            "部门|bu4 men2",
+            "困难|kun4 nan5"
+          ],
+          "drills": [
+            {
+              "s": "h4-l40-s19",
+              "gap": 7,
+              "wrong": [
+                "短信|duan3 xin4",
+                "听众|ting1 zhong4"
+              ]
+            },
+            {
+              "s": "h4-l40-s12",
+              "gap": 6,
+              "wrong": [
+                "收听|shou1 ting1",
+                "回信|hui2 xin4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "听众|ting1 zhong4",
+                "收听|shou1 ting1",
+                "消息|xiao1 xi5",
+                "短信|duan3 xin4"
+              ],
+              "grammar": [
+                "h4-g213"
+              ],
+              "sentences": [
+                "h4-l40-s01",
+                "h4-l40-s02",
+                "h4-l40-s03",
+                "h4-l40-s04"
+              ],
+              "practice": [
+                "h4-l40-s05",
+                "h4-l40-s06",
+                "h4-l40-s07",
+                "h4-l40-s08"
+              ]
+            },
+            {
+              "words": [
+                "回复|hui2 fu4",
+                "回信|hui2 xin4",
+                "发送|fa1 song4",
+                "发出|fa1 chu1"
+              ],
+              "sentences": [
+                "h4-l40-s09",
+                "h4-l40-s10",
+                "h4-l40-s11",
+                "h4-l40-s12"
+              ],
+              "practice": [
+                "h4-l40-s13",
+                "h4-l40-s14",
+                "h4-l40-s15",
+                "h4-l40-s16"
+              ]
+            },
+            {
+              "words": [
+                "提到|ti2 dao4",
+                "意见|yi4 jian4",
+                "看法|kan4 fa3",
+                "出现|chu1 xian4"
+              ],
+              "sentences": [
+                "h4-l40-s17",
+                "h4-l40-s18",
+                "h4-l40-s19",
+                "h4-l40-s20"
+              ],
+              "practice": [
+                "h4-l40-s21",
+                "h4-l40-s22",
+                "h4-l40-s23",
+                "h4-l40-s24"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g214"
+              ],
+              "sentences": [
+                "h4-l40-s25",
+                "h4-l40-s26",
+                "h4-l40-s27",
+                "h4-l40-s28"
+              ],
+              "practice": [
+                "h4-l40-s29",
+                "h4-l40-s30",
+                "h4-l40-s38"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l40-s31",
+                "h4-l40-s32",
+                "h4-l40-s33",
+                "h4-l40-s34"
+              ],
+              "practice": [
+                "h4-l40-s35",
+                "h4-l40-s36",
+                "h4-l40-s37",
+                "h4-l40-s39"
+              ],
+              "variants": [
+                "h4-l40-v01",
+                "h4-l40-v02",
+                "h4-l40-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc09",
+          "title": "Zu schnell",
+          "goal": "Du hörst, wie Xinyi und Haoran Hörerpost vorlesen, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l41",
+          "title": "Ein Angebot",
+          "goal": "Du kannst über ein Angebot verhandeln, mit 另外, 加上 und 此外 Punkte ergänzen und mit 既然 Schlüsse ziehen.",
+          "scene": "Eine Firma will im Podcast Werbung machen. Xinyi ist dagegen.",
+          "kind": "neu",
+          "words": [
+            "广告|guang3 gao4",
+            "既然|ji4 ran2",
+            "推出|tui1 chu1",
+            "提供|ti2 gong1",
+            "免费|mian3 fei4",
+            "收费|shou1 fei4",
+            "另外|ling4 wai4",
+            "加上|jia1 shang4",
+            "接受|jie1 shou4",
+            "商量|shang1 liang5",
+            "反对|fan3 dui4",
+            "此外|ci3 wai4"
+          ],
+          "grammar": [
+            "h4-g215",
+            "h4-g216",
+            "h4-g217"
+          ],
+          "sentences": [
+            "h4-l41-s01",
+            "h4-l41-s02",
+            "h4-l41-s03",
+            "h4-l41-s04",
+            "h4-l41-s08",
+            "h4-l41-s09",
+            "h4-l41-s10",
+            "h4-l41-s11",
+            "h4-l41-s16",
+            "h4-l41-s17",
+            "h4-l41-s18",
+            "h4-l41-s19",
+            "h4-l41-s22",
+            "h4-l41-s23",
+            "h4-l41-s24",
+            "h4-l41-s25",
+            "h4-l41-s30",
+            "h4-l41-s31",
+            "h4-l41-s32",
+            "h4-l41-s33",
+            "h4-l41-s35",
+            "h4-l41-s36",
+            "h4-l41-s37",
+            "h4-l41-s38"
+          ],
+          "practice": [
+            "h4-l41-s05",
+            "h4-l41-s06",
+            "h4-l41-s07",
+            "h4-l41-s41",
+            "h4-l41-s12",
+            "h4-l41-s13",
+            "h4-l41-s14",
+            "h4-l41-s15",
+            "h4-l41-s20",
+            "h4-l41-s21",
+            "h4-l41-s45",
+            "h4-l41-s46",
+            "h4-l41-s26",
+            "h4-l41-s27",
+            "h4-l41-s28",
+            "h4-l41-s29",
+            "h4-l41-s34",
+            "h4-l41-s42",
+            "h4-l41-s39",
+            "h4-l41-s40",
+            "h4-l41-s43",
+            "h4-l41-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l41-v01",
+            "h4-l41-v02"
+          ],
+          "write": [
+            "压力|ya1 li4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l41-s14",
+              "gap": 3,
+              "wrong": [
+                "提供|ti2 gong1",
+                "推出|tui1 chu1"
+              ]
+            },
+            {
+              "s": "h4-l41-s22",
+              "gap": 1,
+              "wrong": [
+                "推出|tui1 chu1",
+                "收费|shou1 fei4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "广告|guang3 gao4",
+                "既然|ji4 ran2"
+              ],
+              "grammar": [
+                "h4-g215"
+              ],
+              "sentences": [
+                "h4-l41-s01",
+                "h4-l41-s02",
+                "h4-l41-s03",
+                "h4-l41-s04"
+              ],
+              "practice": [
+                "h4-l41-s05",
+                "h4-l41-s06",
+                "h4-l41-s07",
+                "h4-l41-s41"
+              ]
+            },
+            {
+              "words": [
+                "推出|tui1 chu1",
+                "提供|ti2 gong1",
+                "免费|mian3 fei4",
+                "收费|shou1 fei4"
+              ],
+              "sentences": [
+                "h4-l41-s08",
+                "h4-l41-s09",
+                "h4-l41-s10",
+                "h4-l41-s11"
+              ],
+              "practice": [
+                "h4-l41-s12",
+                "h4-l41-s13",
+                "h4-l41-s14",
+                "h4-l41-s15"
+              ]
+            },
+            {
+              "words": [
+                "另外|ling4 wai4",
+                "加上|jia1 shang4"
+              ],
+              "grammar": [
+                "h4-g216"
+              ],
+              "sentences": [
+                "h4-l41-s16",
+                "h4-l41-s17",
+                "h4-l41-s18",
+                "h4-l41-s19"
+              ],
+              "practice": [
+                "h4-l41-s20",
+                "h4-l41-s21",
+                "h4-l41-s45",
+                "h4-l41-s46"
+              ]
+            },
+            {
+              "words": [
+                "接受|jie1 shou4",
+                "商量|shang1 liang5",
+                "反对|fan3 dui4"
+              ],
+              "sentences": [
+                "h4-l41-s22",
+                "h4-l41-s23",
+                "h4-l41-s24",
+                "h4-l41-s25"
+              ],
+              "practice": [
+                "h4-l41-s26",
+                "h4-l41-s27",
+                "h4-l41-s28",
+                "h4-l41-s29"
+              ]
+            },
+            {
+              "words": [
+                "此外|ci3 wai4"
+              ],
+              "grammar": [
+                "h4-g217"
+              ],
+              "sentences": [
+                "h4-l41-s30",
+                "h4-l41-s31",
+                "h4-l41-s32",
+                "h4-l41-s33"
+              ],
+              "practice": [
+                "h4-l41-s34",
+                "h4-l41-s42"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l41-s35",
+                "h4-l41-s36",
+                "h4-l41-s37",
+                "h4-l41-s38"
+              ],
+              "practice": [
+                "h4-l41-s39",
+                "h4-l41-s40",
+                "h4-l41-s43",
+                "h4-l41-s44"
+              ],
+              "variants": [
+                "h4-l41-v01",
+                "h4-l41-v02"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr09",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein Video geht herum“, „Post von den Hörern“ und „Ein Angebot“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l42",
+          "title": "Eine Reporterin kommt",
+          "goal": "Du kannst über Artikel und Gespräche mit der Presse sprechen und Wörter der Schriftsprache wie 并, 而, 与 und 然而 verstehen.",
+          "scene": "Eine Journalistin schreibt einen Artikel über den Podcast.",
+          "kind": "neu",
+          "words": [
+            "记者|ji4 zhe3",
+            "者|zhe3",
+            "之|zhi1",
+            "文章|wen2 zhang1",
+            "篇|pian1",
+            "内容|nei4 rong2",
+            "详细|xiang2 xi4",
+            "并|bing4",
+            "而|er2",
+            "与|yu3",
+            "吸引|xi1 yin3",
+            "然而|ran2 er2"
+          ],
+          "grammar": [
+            "h4-g218",
+            "h4-g219",
+            "h4-g220",
+            "h4-g221"
+          ],
+          "sentences": [
+            "h4-l42-s01",
+            "h4-l42-s02",
+            "h4-l42-s03",
+            "h4-l42-s04",
+            "h4-l42-s09",
+            "h4-l42-s10",
+            "h4-l42-s11",
+            "h4-l42-s12",
+            "h4-l42-s17",
+            "h4-l42-s18",
+            "h4-l42-s19",
+            "h4-l42-s20",
+            "h4-l42-s24",
+            "h4-l42-s25",
+            "h4-l42-s26",
+            "h4-l42-s27",
+            "h4-l42-s31",
+            "h4-l42-s32",
+            "h4-l42-s33",
+            "h4-l42-s34",
+            "h4-l42-s36",
+            "h4-l42-s37",
+            "h4-l42-s38",
+            "h4-l42-s39"
+          ],
+          "practice": [
+            "h4-l42-s05",
+            "h4-l42-s06",
+            "h4-l42-s07",
+            "h4-l42-s08",
+            "h4-l42-s13",
+            "h4-l42-s14",
+            "h4-l42-s15",
+            "h4-l42-s16",
+            "h4-l42-s21",
+            "h4-l42-s22",
+            "h4-l42-s23",
+            "h4-l42-s44",
+            "h4-l42-s28",
+            "h4-l42-s29",
+            "h4-l42-s30",
+            "h4-l42-s45",
+            "h4-l42-s35",
+            "h4-l42-s46",
+            "h4-l42-s47",
+            "h4-l42-s48",
+            "h4-l42-s41",
+            "h4-l42-s42",
+            "h4-l42-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l42-v01"
+          ],
+          "write": [
+            "判断|pan4 duan4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l42-s11",
+              "gap": 4,
+              "wrong": [
+                "文章|wen2 zhang1",
+                "内容|nei4 rong2"
+              ]
+            },
+            {
+              "s": "h4-l42-s24",
+              "gap": 3,
+              "wrong": [
+                "发送|fa1 song4",
+                "推出|tui1 chu1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "记者|ji4 zhe3",
+                "者|zhe3",
+                "之|zhi1"
+              ],
+              "grammar": [
+                "h4-g218"
+              ],
+              "sentences": [
+                "h4-l42-s01",
+                "h4-l42-s02",
+                "h4-l42-s03",
+                "h4-l42-s04"
+              ],
+              "practice": [
+                "h4-l42-s05",
+                "h4-l42-s06",
+                "h4-l42-s07",
+                "h4-l42-s08"
+              ]
+            },
+            {
+              "words": [
+                "文章|wen2 zhang1",
+                "篇|pian1",
+                "内容|nei4 rong2",
+                "详细|xiang2 xi4"
+              ],
+              "sentences": [
+                "h4-l42-s09",
+                "h4-l42-s10",
+                "h4-l42-s11",
+                "h4-l42-s12"
+              ],
+              "practice": [
+                "h4-l42-s13",
+                "h4-l42-s14",
+                "h4-l42-s15",
+                "h4-l42-s16"
+              ]
+            },
+            {
+              "words": [
+                "并|bing4",
+                "而|er2",
+                "与|yu3"
+              ],
+              "grammar": [
+                "h4-g219"
+              ],
+              "sentences": [
+                "h4-l42-s17",
+                "h4-l42-s18",
+                "h4-l42-s19",
+                "h4-l42-s20"
+              ],
+              "practice": [
+                "h4-l42-s21",
+                "h4-l42-s22",
+                "h4-l42-s23",
+                "h4-l42-s44"
+              ]
+            },
+            {
+              "words": [
+                "吸引|xi1 yin3"
+              ],
+              "sentences": [
+                "h4-l42-s24",
+                "h4-l42-s25",
+                "h4-l42-s26",
+                "h4-l42-s27"
+              ],
+              "practice": [
+                "h4-l42-s28",
+                "h4-l42-s29",
+                "h4-l42-s30",
+                "h4-l42-s45"
+              ]
+            },
+            {
+              "words": [
+                "然而|ran2 er2"
+              ],
+              "grammar": [
+                "h4-g220"
+              ],
+              "sentences": [
+                "h4-l42-s31",
+                "h4-l42-s32",
+                "h4-l42-s33",
+                "h4-l42-s34"
+              ],
+              "practice": [
+                "h4-l42-s35",
+                "h4-l42-s46",
+                "h4-l42-s47",
+                "h4-l42-s48"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g221"
+              ],
+              "sentences": [
+                "h4-l42-s36",
+                "h4-l42-s37",
+                "h4-l42-s38",
+                "h4-l42-s39"
+              ],
+              "practice": [
+                "h4-l42-s41",
+                "h4-l42-s42",
+                "h4-l42-s43"
+              ],
+              "variants": [
+                "h4-l42-v01"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv09",
+          "title": "Kein Wort",
+          "goal": "Du spielst Lena und gibst einer Journalistin Auskunft, ohne zu viel zu verraten.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st23",
+          "title": "Zwei junge Leute und ein Podcast",
+          "goal": "Du liest einen Zeitungsartikel und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l43",
+          "title": "Online und offline",
+          "goal": "Du kannst ein Treffen ankündigen, alle höflich begrüßen und mit 无论 sagen, dass etwas auf jeden Fall gilt.",
+          "scene": "Der Podcast lädt seine Hörer zu einem Treffen in ein Café ein.",
+          "kind": "neu",
+          "words": [
+            "线上|xian4 shang4",
+            "线下|xian4 xia4",
+            "聚会|ju4 hui4",
+            "扫码|sao3 ma3",
+            "各|ge4",
+            "各位|ge4 wei4",
+            "各种|ge4 zhong3",
+            "任何|ren4 he2",
+            "举办|ju3 ban4",
+            "此|ci3",
+            "无论|wu2 lun4",
+            "不论|bu2 lun4"
+          ],
+          "grammar": [
+            "h4-g222",
+            "h4-g223",
+            "h4-g224"
+          ],
+          "sentences": [
+            "h4-l43-s01",
+            "h4-l43-s02",
+            "h4-l43-s03",
+            "h4-l43-s04",
+            "h4-l43-s09",
+            "h4-l43-s10",
+            "h4-l43-s11",
+            "h4-l43-s12",
+            "h4-l43-s17",
+            "h4-l43-s18",
+            "h4-l43-s19",
+            "h4-l43-s20",
+            "h4-l43-s24",
+            "h4-l43-s25",
+            "h4-l43-s26",
+            "h4-l43-s27",
+            "h4-l43-s30",
+            "h4-l43-s31",
+            "h4-l43-s32",
+            "h4-l43-s34",
+            "h4-l43-s35",
+            "h4-l43-s36",
+            "h4-l43-s37"
+          ],
+          "practice": [
+            "h4-l43-s05",
+            "h4-l43-s06",
+            "h4-l43-s07",
+            "h4-l43-s08",
+            "h4-l43-s13",
+            "h4-l43-s14",
+            "h4-l43-s15",
+            "h4-l43-s16",
+            "h4-l43-s21",
+            "h4-l43-s22",
+            "h4-l43-s23",
+            "h4-l43-s42",
+            "h4-l43-s28",
+            "h4-l43-s29",
+            "h4-l43-s43",
+            "h4-l43-s44",
+            "h4-l43-s33",
+            "h4-l43-s45",
+            "h4-l43-s46",
+            "h4-l43-s47",
+            "h4-l43-s48",
+            "h4-l43-s38",
+            "h4-l43-s39",
+            "h4-l43-s40",
+            "h4-l43-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l43-v01"
+          ],
+          "write": [
+            "联系|lian2 xi4",
+            "够|gou4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l43-s04",
+              "gap": 4,
+              "wrong": [
+                "聚会|ju4 hui4",
+                "线下|xian4 xia4"
+              ]
+            },
+            {
+              "s": "h4-l43-s17",
+              "gap": 6,
+              "wrong": [
+                "扫码|sao3 ma3",
+                "出现|chu1 xian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "线上|xian4 shang4",
+                "线下|xian4 xia4",
+                "聚会|ju4 hui4",
+                "扫码|sao3 ma3"
+              ],
+              "sentences": [
+                "h4-l43-s01",
+                "h4-l43-s02",
+                "h4-l43-s03",
+                "h4-l43-s04"
+              ],
+              "practice": [
+                "h4-l43-s05",
+                "h4-l43-s06",
+                "h4-l43-s07",
+                "h4-l43-s08"
+              ]
+            },
+            {
+              "words": [
+                "各|ge4",
+                "各位|ge4 wei4",
+                "各种|ge4 zhong3",
+                "任何|ren4 he2"
+              ],
+              "grammar": [
+                "h4-g222"
+              ],
+              "sentences": [
+                "h4-l43-s09",
+                "h4-l43-s10",
+                "h4-l43-s11",
+                "h4-l43-s12"
+              ],
+              "practice": [
+                "h4-l43-s13",
+                "h4-l43-s14",
+                "h4-l43-s15",
+                "h4-l43-s16"
+              ]
+            },
+            {
+              "words": [
+                "举办|ju3 ban4",
+                "此|ci3"
+              ],
+              "sentences": [
+                "h4-l43-s17",
+                "h4-l43-s18",
+                "h4-l43-s19",
+                "h4-l43-s20"
+              ],
+              "practice": [
+                "h4-l43-s21",
+                "h4-l43-s22",
+                "h4-l43-s23",
+                "h4-l43-s42"
+              ]
+            },
+            {
+              "words": [
+                "无论|wu2 lun4",
+                "不论|bu2 lun4"
+              ],
+              "grammar": [
+                "h4-g223"
+              ],
+              "sentences": [
+                "h4-l43-s24",
+                "h4-l43-s25",
+                "h4-l43-s26",
+                "h4-l43-s27"
+              ],
+              "practice": [
+                "h4-l43-s28",
+                "h4-l43-s29",
+                "h4-l43-s43",
+                "h4-l43-s44"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g224"
+              ],
+              "sentences": [
+                "h4-l43-s30",
+                "h4-l43-s31",
+                "h4-l43-s32"
+              ],
+              "practice": [
+                "h4-l43-s33",
+                "h4-l43-s45",
+                "h4-l43-s46",
+                "h4-l43-s47",
+                "h4-l43-s48"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l43-s34",
+                "h4-l43-s35",
+                "h4-l43-s36",
+                "h4-l43-s37"
+              ],
+              "practice": [
+                "h4-l43-s38",
+                "h4-l43-s39",
+                "h4-l43-s40",
+                "h4-l43-s41"
+              ],
+              "variants": [
+                "h4-l43-v01"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t09",
+          "title": "Test: Unser Podcast",
+          "goal": "Du zeigst, dass du über Videos, Nachrichten und Werbung sprechen und Sätze mit 竟然, 叫/让, 既然, 另外, 然而 und 无论 bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l39-s03",
+            "h4-l39-s11",
+            "h4-l39-s15",
+            "h4-l39-s24",
+            "h4-l39-s31",
+            "h4-l39-s37",
+            "h4-l40-s02",
+            "h4-l40-s11",
+            "h4-l40-s18",
+            "h4-l40-s26",
+            "h4-l40-s34",
+            "h4-l41-s02",
+            "h4-l41-s09",
+            "h4-l41-s17",
+            "h4-l41-s22",
+            "h4-l41-s30",
+            "h4-l41-s36",
+            "h4-l42-s03",
+            "h4-l42-s10",
+            "h4-l42-s19",
+            "h4-l42-s26",
+            "h4-l42-s32",
+            "h4-l42-s38",
+            "h4-l43-s02",
+            "h4-l43-s11",
+            "h4-l43-s19",
+            "h4-l43-s24",
+            "h4-l43-s35"
+          ],
+          "write": [
+            "误会|wu4 hui4",
+            "任务|ren4 wu5",
+            "部门|bu4 men2",
+            "困难|kun4 nan5",
+            "压力|ya1 li4",
+            "判断|pan4 duan4",
+            "联系|lian2 xi4",
+            "够|gou4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l39-s03",
+                "h4-l39-s11",
+                "h4-l39-s15",
+                "h4-l39-s24",
+                "h4-l39-s31",
+                "h4-l39-s37",
+                "h4-l40-s02"
+              ]
+            },
+            {
+              "review": [
+                "h4-l40-s11",
+                "h4-l40-s18",
+                "h4-l40-s26",
+                "h4-l40-s34",
+                "h4-l41-s02",
+                "h4-l41-s09",
+                "h4-l41-s17"
+              ]
+            },
+            {
+              "review": [
+                "h4-l41-s22",
+                "h4-l41-s30",
+                "h4-l41-s36",
+                "h4-l42-s03",
+                "h4-l42-s10",
+                "h4-l42-s19",
+                "h4-l42-s26"
+              ]
+            },
+            {
+              "review": [
+                "h4-l42-s32",
+                "h4-l42-s38",
+                "h4-l43-s02",
+                "h4-l43-s11",
+                "h4-l43-s19",
+                "h4-l43-s24",
+                "h4-l43-s35"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-pc09-zeichen",
+          "after": "h4-pc09"
+        },
+        {
+          "id": "h4-u09-zeichen",
+          "after": "h4-l43"
+        }
+      ]
     }
   ]
 }

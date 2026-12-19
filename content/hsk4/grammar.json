@@ -1934,6 +1934,669 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g210",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 257, 252",
+      "title": "Wer hätte das gedacht: 竟然, 忽然",
+      "summary": "忽然 (hūrán) heißt „plötzlich, auf einmal“: 浩然的手机忽然响了。 竟然 (jìngrán) zeigt, dass etwas ganz anders kommt als erwartet: 视频里的人竟然是他自己！ Der Mann im Video ist doch tatsächlich er selbst!",
+      "explain": [
+        "忽然 steht vor dem Verb oder am Satzanfang und erzählt nur, dass etwas schnell und unerwartet geschieht. Es heißt dasselbe wie 突然.",
+        "竟然 steht meist hinter dem Subjekt, direkt vor dem Verb oder vor 是. Wer es sagt, wundert sich; im Deutschen passt „doch tatsächlich“ oder „ausgerechnet“.",
+        "突然 ist auch ein Adjektiv: 这件事很突然. 忽然 und 竟然 stehen nur vor dem Verb."
+      ],
+      "patterns": [
+        {
+          "form": "忽然 + Verb",
+          "de": "plötzlich …"
+        },
+        {
+          "form": "Subjekt + 竟然 + Verb / 是 …",
+          "de": "doch tatsächlich … (wider Erwarten)"
+        }
+      ],
+      "examples": [
+        "h4-l39-s01",
+        "h4-l39-s02",
+        "h4-l39-s03",
+        "h4-l39-s04"
+      ],
+      "pitfalls": [
+        "忽然 ist kein Adjektiv: 这件事很突然, nicht 这件事很忽然."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g211",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 303, 259",
+      "title": "Passiv mit 叫 und 让: 视频让人转发了",
+      "summary": "Im Gespräch steht statt 被 oft 叫 (jiào) oder 让 (ràng): 这个视频叫网友转发了很多次。 Das Video ist von Internetnutzern oft geteilt worden. Anders als bei 被 muss dahinter stehen, wer es getan hat.",
+      "explain": [
+        "Der Aufbau ist wie bei 被 (Lektion {lektion:h3-g21}): Ding + 叫 / 让 + Täter + Verb + mehr. Hinter dem Verb steht etwas: 了, eine Ergänzung oder eine Zahl.",
+        "被 darf ohne Täter stehen (Lektion {lektion:h3-g35}): 视频被转发了. Bei 叫 und 让 geht das nicht. Weiß man nicht, wer es war, steht dort 人: 视频让人转发了一万次.",
+        "Oft geht es um etwas Ärgerliches: 我的包子叫欣怡吃了。 Meine Baozi hat Xinyi gegessen.",
+        "让 heißt auch „jemanden etwas tun lassen“ (Lektion {lektion:h2-g47}). Passiv ist es, wenn vorn das Ding steht, mit dem etwas geschieht."
+      ],
+      "patterns": [
+        {
+          "form": "Ding + 叫 / 让 + Täter + Verb + 了 …",
+          "de": "wird / wurde von … …"
+        },
+        {
+          "form": "Ding + 让人 + Verb …",
+          "de": "wird / wurde von Leuten …"
+        }
+      ],
+      "examples": [
+        "h4-l39-s15",
+        "h4-l39-s16",
+        "h4-l39-s17"
+      ],
+      "pitfalls": [
+        "Ohne Täter geht nur 被: 视频被转发了, nicht 视频让转发了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g212",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 315",
+      "title": "Daraufhin: 于是",
+      "summary": "于是 (yúshì) heißt „daraufhin, und so“: 视频火了，于是更多的人开始听他们的播客。 Das Video wurde ein Hit, und daraufhin hörten noch mehr Leute ihren Podcast.",
+      "explain": [
+        "Zuerst geschieht etwas, und weil es geschehen ist, folgt das Nächste. 于是 steht am Anfang des zweiten Teils, vor oder hinter dem Subjekt.",
+        "Anders als 所以 (Lektion {lektion:h2-g32}) erzählt 于是 eine Folge von Ereignissen, keine Begründung. Man hört es vor allem, wenn jemand erzählt."
+      ],
+      "patterns": [
+        {
+          "form": "Ereignis，于是 + was darauf folgt",
+          "de": "daraufhin …"
+        }
+      ],
+      "examples": [
+        "h4-l39-s30",
+        "h4-l39-s31",
+        "h4-l39-s32",
+        "h4-l39-s33"
+      ],
+      "pitfalls": [
+        "Nach 因为 steht 所以, nicht 于是: 因为下雨，所以 …"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g213",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Podcasts und Videos in China",
+      "summary": "Kurze Videos, 短视频 (duǎn shìpín), schaut in China fast jeder, der ins Internet geht. Podcasts heißen 播客 (bōkè); Xinyi und Haoran machen einen für alle, die Chinesisch lernen.",
+      "explain": [
+        "Ende 2025 schauten in China 1,074 Milliarden Menschen kurze Videos, das sind 95,4 % aller Internetnutzer (CNNIC, 57. Bericht, 2026).",
+        "Auf manchen Videoseiten, etwa Bilibili, laufen die Kommentare der Zuschauer als 弹幕 (dànmù) direkt über das Bild. So schaut man ein Video wie zusammen mit vielen Fremden (China Youth Daily, 2026).",
+        "火 heißt „Feuer“. Wird ein Video oder ein Mensch im Netz plötzlich bekannt, sagt man: 火了 „ist ein Hit geworden“."
+      ],
+      "patterns": [
+        {
+          "form": "短视频 (duǎn shìpín)",
+          "de": "kurzes Video"
+        },
+        {
+          "form": "播客 (bōkè)",
+          "de": "Podcast"
+        },
+        {
+          "form": "弹幕 (dànmù)",
+          "de": "Kommentare, die über das Video laufen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g214",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 303, 299, 300, 301, 302",
+      "title": "Gegenüberstellung: 把, 被, 叫, 让",
+      "summary": "Dasselbe Ereignis lässt sich von zwei Seiten erzählen: mit 把 von dem aus, der handelt, mit 被, 叫 oder 让 von dem aus, mit dem etwas geschieht.",
+      "explain": [
+        "把 (Lektion {lektion:h3-g10}) erzählt von dem aus, der handelt. 被 (Lektion {lektion:h3-g21}), 叫 und 让 (Lektion {lektion:h4-g211}) erzählen vom Ding aus; bei 叫 und 让 steht immer dabei, wer es getan hat.",
+        "Steht hinter 让 eine Person, die etwas tun soll, heißt es „lassen“ (Lektion {lektion:h2-g47}): 浩然让网友别再转发了."
+      ],
+      "patterns": [
+        {
+          "form": "Täter + 把 + Ding + Verb …",
+          "de": "Was hat jemand getan?"
+        },
+        {
+          "form": "Ding + 被 (+ Täter) + Verb …",
+          "de": "Was ist damit geschehen?"
+        },
+        {
+          "form": "Ding + 叫 / 让 + Täter + Verb …",
+          "de": "Was ist damit geschehen? (Gespräch)"
+        },
+        {
+          "form": "Person + 让 + Person + Verb",
+          "de": "jemanden etwas tun lassen"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "把",
+            "text": "Vorn steht, wer handelt: Was haben die Leute im Netz getan?",
+            "sentence": "h4-l40-s25"
+          },
+          {
+            "label": "被",
+            "text": "Vorn steht das Video: Was ist damit geschehen? Wer es war, darf fehlen.",
+            "sentence": "h4-l40-s26"
+          },
+          {
+            "label": "叫 / 让",
+            "text": "Wie 被, nur mehr im Gespräch, und wer es war, steht immer dabei.",
+            "sentence": "h4-l40-s27"
+          },
+          {
+            "label": "让 „lassen“",
+            "text": "Hinter 让 steht jemand, der etwas tun soll. Das ist kein Passiv.",
+            "sentence": "h4-l40-s28"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Xinyi fragt, was die Leute im Netz mit Haorans Video gemacht haben.",
+            "answer": "h4-l40-s25",
+            "wrong": [
+              "h4-l40-s26"
+            ],
+            "why": "Es geht um die, die handeln: Sie stehen vorn, und 把 holt das Video vor das Verb."
+          },
+          {
+            "situation": "Niemand weiß, wer das Video geteilt hat. Man weiß nur, wie oft.",
+            "answer": "h4-l40-s26",
+            "wrong": [
+              "h4-l40-s27"
+            ],
+            "why": "Ohne Täter geht nur 被. Bei 叫 und 让 muss dabeistehen, wer es war."
+          },
+          {
+            "situation": "Haoran möchte, dass die Leute aufhören, sein Video zu teilen.",
+            "answer": "h4-l40-s28",
+            "wrong": [
+              "h4-l40-s27"
+            ],
+            "why": "Haoran will, dass andere etwas tun: 让 heißt hier „lassen“, vorn steht Haoran, kein Video."
+          }
+        ],
+        "reshape": [
+          {
+            "from": "h4-l40-s25",
+            "to": "h4-l40-s27",
+            "task": "Sag es mit 叫, so dass das Video vorn steht."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g215",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 330, 264",
+      "title": "Da nun einmal: 既然 …, 就 …",
+      "summary": "既然 (jìrán) heißt „da nun einmal, wenn schon“: 既然你这么喜欢包子，就帮他们做广告吧。 Wenn du Baozi schon so magst, mach doch Werbung für sie.",
+      "explain": [
+        "既然 nennt etwas, das schon feststeht. Im zweiten Teil folgt, was man daraus macht: ein Rat, eine Bitte oder ein Schluss. Davor steht oft 就, 也 oder 还 (hái): 既然来了，就多坐一会儿吧。",
+        "Anders als 如果 (Lektion {lektion:h3-g33}) und 要是 (Lektion {lektion:h4-g123}) ist 既然 keine Bedingung: Es ist schon so.",
+        "既然 steht vor oder hinter dem Subjekt des ersten Teils: 既然你不想做 oder 你既然不想做."
+      ],
+      "patterns": [
+        {
+          "form": "既然 A，(Subjekt +) 就 B",
+          "de": "da A nun einmal so ist, B"
+        }
+      ],
+      "examples": [
+        "h4-l41-s01",
+        "h4-l41-s02",
+        "h4-l41-s03",
+        "h4-l41-s04"
+      ],
+      "pitfalls": [
+        "Nach 既然 steht, was schon feststeht. Ist es noch offen, nimmt man 要是 oder 如果: 要是明天下雨, nicht 既然明天下雨."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g216",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 265",
+      "title": "Außerdem und dazu: 另外, 加上",
+      "summary": "另外 (lìngwài) heißt „außerdem, darüber hinaus“ und bringt einen neuen Punkt: 另外，他们还想送听众一百个包子。 加上 (jiāshang) heißt „dazu kommt“: 包子好吃，加上不要钱，浩然当然高兴。",
+      "explain": [
+        "另外 steht am Satzanfang, oft mit Komma, und danach meist 还 (hái) oder 也. Vor einem Nomen heißt 另外 „anderer“: 另外一家公司 „eine andere Firma“.",
+        "加上 zählt noch einen Grund dazu. Danach folgt, was daraus wird, oft mit 所以 oder 就.",
+        "Bei Zahlen heißt 加上 „plus, dazugerechnet“: 三个人加上我，一共四个人。"
+      ],
+      "patterns": [
+        {
+          "form": "…。另外，Subjekt + 还 (hái) / 也 …",
+          "de": "außerdem …"
+        },
+        {
+          "form": "A，加上 B，(所以) …",
+          "de": "A, dazu kommt B, (darum) …"
+        },
+        {
+          "form": "另外 + 一 + Zählwort + Nomen",
+          "de": "ein anderer …"
+        }
+      ],
+      "examples": [
+        "h4-l41-s16",
+        "h4-l41-s17",
+        "h4-l41-s18",
+        "h4-l41-s19"
+      ],
+      "pitfalls": [
+        "另外 als „außerdem“ steht vor dem Subjekt: 另外，他们 …, nicht 他们另外 …."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g217",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 264",
+      "title": "Außerdem: 此外",
+      "summary": "此外 (cǐwài) heißt „außerdem, darüber hinaus“ wie 另外, klingt aber geschrieben: 此外，广告只能放在节目最后。 Außerdem darf die Werbung nur ganz am Ende der Sendung kommen.",
+      "explain": [
+        "此外 steht am Anfang eines Satzes oder nach einem Komma und bringt einen weiteren Punkt. Man liest es in Briefen, E-Mails und Berichten.",
+        "另外 (Lektion {lektion:h4-g216}) sagt dasselbe und passt auch ins Gespräch. Vor einem Nomen steht nur 另外: 另外一家公司."
+      ],
+      "patterns": [
+        {
+          "form": "…。此外，…",
+          "de": "außerdem … (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h4-l41-s30",
+        "h4-l41-s31",
+        "h4-l41-s32",
+        "h4-l41-s33"
+      ],
+      "pitfalls": [
+        "此外 steht nicht vor einem Nomen: 另外一家公司, nicht 此外一家公司."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g218",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 266",
+      "title": "Und so weiter: 等, 者, 之",
+      "summary": "In geschriebenen Texten stehen kurze Wörter aus der alten Schriftsprache. 者 (zhě) macht aus einem Wort eine Person: 学习者 „Lernende“. 之 (zhī) steht wie 的: 三分之一 „ein Drittel“, 之一 „einer von …“.",
+      "explain": [
+        "者 hängt hinten an ein Wort: 记者 „Journalist“, 学习者 „Lernende“. Allein steht es nicht.",
+        "之 ist das 的 der Schriftsprache. Im Alltag hört man es vor allem in festen Formen: 三分之一 „ein Drittel“ (wörtlich „von drei Teilen einer“) und 最有名的 … 之一 „einer der bekanntesten …“.",
+        "等 (děng) steht am Ende einer Aufzählung und heißt „und so weiter“ wie 什么的 (Lektion {lektion:h2-g21}), klingt aber geschriebener: 德国、日本、美国等."
+      ],
+      "patterns": [
+        {
+          "form": "Wort + 者",
+          "de": "jemand, der …"
+        },
+        {
+          "form": "Zahl + 分之 + Zahl",
+          "de": "Bruch: 三分之一 = ein Drittel"
+        },
+        {
+          "form": "… 之一",
+          "de": "einer von …"
+        },
+        {
+          "form": "A、B、C 等",
+          "de": "A, B, C und so weiter"
+        }
+      ],
+      "examples": [
+        "h4-l42-s02",
+        "h4-l42-s03",
+        "h4-l42-s04"
+      ],
+      "pitfalls": [
+        "Beim Bruch steht der Nenner vorn: 三分之一 ist ein Drittel, 三分之二 zwei Drittel."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g219",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 263",
+      "title": "Und, aber im Text: 并, 而, 与",
+      "summary": "In geschriebenen Texten verbinden 与 (yǔ), 并 (bìng) und 而 (ér) Wörter und Sätze. 与 heißt „und, mit“ wie 和, 并 „und (dann)“ bei zwei Handlungen, 而 „und“ oder „aber, während“.",
+      "explain": [
+        "与 steht zwischen Nomen wie 和 oder 跟: 欣怡与浩然 „Xinyi und Haoran“, 与听众见面 „sich mit den Hörern treffen“.",
+        "并 verbindet zwei Handlungen derselben Person: 记者听了他们的节目，并写了很多问题。 Vor einer Verneinung heißt 并 „gar nicht, keineswegs“: 做播客并不难。",
+        "而 verbindet Adjektive (短而有意思 „kurz und interessant“) oder zwei Sätze, die sich gegenüberstehen: 欣怡说得慢，而浩然说得很快。"
+      ],
+      "patterns": [
+        {
+          "form": "A 与 B",
+          "de": "A und B (geschrieben)"
+        },
+        {
+          "form": "Handlung，并 + Handlung",
+          "de": "und (dann) …"
+        },
+        {
+          "form": "并 + 不 / 没 …",
+          "de": "gar nicht, keineswegs"
+        },
+        {
+          "form": "A，而 B",
+          "de": "A, B dagegen …"
+        }
+      ],
+      "examples": [
+        "h4-l42-s17",
+        "h4-l42-s18",
+        "h4-l42-s19",
+        "h4-l42-s20"
+      ],
+      "pitfalls": [
+        "与 verbindet Nomen, 并 verbindet Handlungen: 欣怡与浩然, aber 他听了，并写了 …."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g220",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 322, 264",
+      "title": "Jedoch: 然而",
+      "summary": "然而 (rán'ér) heißt „jedoch, doch“ und leitet einen Gegensatz ein: 节目越来越火，然而他们还是每个星期只做一次。 Die Sendung wird immer beliebter, doch sie machen weiterhin nur eine pro Woche.",
+      "explain": [
+        "然而 steht am Anfang des zweiten Teils, nach einem Komma oder Punkt, und kündigt an: Jetzt kommt etwas anderes, als man denkt.",
+        "Es klingt geschrieben, man liest es in Artikeln und Berichten. Im Gespräch sagt man 但是, 可是 oder 不过 (Lektion {lektion:h4-g60}).",
+        "然而 steht vor dem Subjekt, 却 (Lektion {lektion:h4-g34}) dahinter. Beide können zusammen stehen: 然而她却 …."
+      ],
+      "patterns": [
+        {
+          "form": "A，然而 B",
+          "de": "A, jedoch B (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h4-l42-s31",
+        "h4-l42-s32",
+        "h4-l42-s33",
+        "h4-l42-s34"
+      ],
+      "pitfalls": [
+        "然而 steht vor dem Subjekt: 然而浩然什么都没说, nicht 浩然然而什么都没说."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g221",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 255, 322, 323",
+      "title": "Gegenüberstellung: 但是, 不过, 却, 然而",
+      "summary": "Vier Wörter für „aber“: 但是 passt fast immer, 不过 klingt weicher, 却 steht hinter dem Subjekt, 然而 ist geschrieben.",
+      "explain": [
+        "但是 (Lektion {lektion:h2-g33}) ist das übliche „aber“. 不过 (Lektion {lektion:h4-g60}) ist weicher, oft wie „nur, allerdings“, und vor allem im Gespräch zu hören.",
+        "却 (Lektion {lektion:h4-g34}) steht hinter dem Subjekt direkt vor dem Verb: Es kommt anders als erwartet. 然而 (Lektion {lektion:h4-g220}) steht vor dem Subjekt und klingt nach Zeitung oder Bericht."
+      ],
+      "patterns": [
+        {
+          "form": "A，但是 B",
+          "de": "A, aber B"
+        },
+        {
+          "form": "A，不过 B",
+          "de": "A, nur / allerdings B"
+        },
+        {
+          "form": "A，Subjekt + 却 + Verb",
+          "de": "A, Subjekt aber …"
+        },
+        {
+          "form": "A，然而 B",
+          "de": "A, jedoch B (geschrieben)"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "但是",
+            "text": "Das übliche „aber“, im Gespräch wie im Text.",
+            "sentence": "h4-l42-s36"
+          },
+          {
+            "label": "不过",
+            "text": "Weicher, oft wie „nur“, vor allem im Gespräch.",
+            "sentence": "h4-l42-s37"
+          },
+          {
+            "label": "却",
+            "text": "Hinter dem Subjekt: Es kommt anders, als man denkt.",
+            "sentence": "h4-l42-s38"
+          },
+          {
+            "label": "然而",
+            "text": "Ein geschriebenes „jedoch“, etwa in einem Zeitungsartikel.",
+            "sentence": "h4-l42-s39"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "In ihrem Artikel schreibt die Journalistin, dass die beiden trotz des Erfolgs kein Geld von den Hörern wollen.",
+            "answer": "h4-l42-s39",
+            "wrong": [
+              "h4-l42-s36"
+            ],
+            "why": "Ein Zeitungsartikel klingt geschrieben: 然而. Außerdem geht es ums Wollen, nicht ums Verdienen."
+          },
+          {
+            "situation": "Lena erzählt Paul beim Kaffee, dass Haoran trotz der vielen Hörer noch ein bisschen schüchtern ist.",
+            "answer": "h4-l42-s37",
+            "wrong": [
+              "h4-l42-s39"
+            ],
+            "why": "Im Gespräch klingt 不过 locker und weich; 然而 wäre hier zu förmlich."
+          },
+          {
+            "situation": "Alle denken, Haoran sei jetzt eingebildet. Er ist es aber gar nicht.",
+            "answer": "h4-l42-s38",
+            "wrong": [
+              "h4-l42-s37"
+            ],
+            "why": "Es kommt anders als erwartet, und Haoran steht vorn: 浩然却 …."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g222",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 246",
+      "title": "Jeder und alle: 各, 各位, 各种, 任何, 此",
+      "summary": "各 (gè) heißt „jeder einzelne, jeweils“: 各国的听众 „Hörer aus allen Ländern“. 各位 (gèwèi) ist eine höfliche Anrede: 各位听众 „liebe Hörerinnen und Hörer“. 各种 heißt „alle möglichen“, 任何 (rènhé) „jeder beliebige“.",
+      "explain": [
+        "各 steht direkt vor einem Nomen oder Zählwort, ohne 个: 各国, 各位. Danach steht oft 都.",
+        "各种 steht vor einem Nomen: 各种人, 各种包子 „alle möglichen Baozi“.",
+        "任何 heißt „jeder beliebige, irgendein“. Danach steht meist 都 oder 也, oft mit Verneinung: 任何人都可以来。 Jeder kann kommen. 没有任何问题。 Es gibt überhaupt kein Problem.",
+        "此 ist das 这 der Schriftsprache. Du kennst es aus 因此 und 此外 (Lektion {lektion:h4-g217}); allein steht es in festen Wendungen wie 在此 „an dieser Stelle“ oder 此时 „in diesem Moment“."
+      ],
+      "patterns": [
+        {
+          "form": "各 + Nomen / Zählwort",
+          "de": "jeder einzelne …"
+        },
+        {
+          "form": "各位 + Nomen",
+          "de": "liebe … (Anrede)"
+        },
+        {
+          "form": "各种 + Nomen",
+          "de": "alle möglichen …"
+        },
+        {
+          "form": "任何 + Nomen + 都 / 也 …",
+          "de": "jeder beliebige …, verneint: kein einziger …"
+        },
+        {
+          "form": "在此 / 此时",
+          "de": "an dieser Stelle / in diesem Moment (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h4-l43-s09",
+        "h4-l43-s10",
+        "h4-l43-s11",
+        "h4-l43-s12"
+      ],
+      "pitfalls": [
+        "Zwischen 各 und dem Nomen steht kein 个: 各国, nicht 各个国."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g223",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 329",
+      "title": "Egal wie: 无论 …, 都 …",
+      "summary": "无论 (wúlùn) heißt „egal, ob / wie / wer …“: 无论下不下雨，聚会都会举办。 Ob es regnet oder nicht, das Treffen findet statt.",
+      "explain": [
+        "Nach 无论 steht etwas Offenes: ein Fragewort (谁, 什么, 怎么, 多 …), A 还是 B oder eine Frage wie 下不下雨. Im zweiten Teil steht 都 oder 也.",
+        "Es heißt dasselbe wie 不管 (Lektion {lektion:h4-g182}), klingt aber geschriebener. 不论 (búlùn) ist ein drittes Wort mit derselben Bedeutung."
+      ],
+      "patterns": [
+        {
+          "form": "无论 / 不论 + offene Frage，都 / 也 …",
+          "de": "egal …, …"
+        }
+      ],
+      "examples": [
+        "h4-l43-s24",
+        "h4-l43-s25",
+        "h4-l43-s26",
+        "h4-l43-s27"
+      ],
+      "pitfalls": [
+        "Nach 无论 steht keine feste Aussage: 无论下不下雨, nicht 无论下雨."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g224",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 328, 329",
+      "title": "Gegenüberstellung: 不管, 无论, 不论",
+      "summary": "Alle drei heißen „egal, ob / wie / wer …“, und danach steht 都 oder 也. Sie unterscheiden sich darin, wo man sie hört: 不管 vor allem im Gespräch, 无论 und 不论 eher in Einladungen, Aushängen und Reden.",
+      "explain": [
+        "不管 (Lektion {lektion:h4-g182}) ist im Gespräch am häufigsten: 不管下不下雨，我都去。 无论 (Lektion {lektion:h4-g223}) klingt geschriebener, passt aber auch in ein ernstes Gespräch.",
+        "不论 heißt dasselbe wie 无论 und ist etwas seltener."
+      ],
+      "patterns": [
+        {
+          "form": "不管 …，都 …",
+          "de": "egal … (Gespräch)"
+        },
+        {
+          "form": "无论 / 不论 …，都 …",
+          "de": "egal … (eher geschrieben)"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "不管",
+            "text": "Im Gespräch am häufigsten.",
+            "sentence": "h4-l43-s30"
+          },
+          {
+            "label": "无论",
+            "text": "Geschriebener, etwa in einer Einladung oder einer Rede.",
+            "sentence": "h4-l43-s24"
+          },
+          {
+            "label": "不论",
+            "text": "Wie 无论, etwas seltener.",
+            "sentence": "h4-l43-s26"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Haoran sagt Xinyi am Telefon, dass er auf jeden Fall kommt, auch bei Regen.",
+            "answer": "h4-l43-s30",
+            "wrong": [
+              "h4-l43-s24"
+            ],
+            "why": "Im Gespräch sagt man meist 不管; 无论 klingt nach Einladung oder Aushang. Außerdem spricht Haoran von sich: 我都去."
+          },
+          {
+            "situation": "In der Einladung zum Treffen steht, dass es auch bei Regen stattfindet.",
+            "answer": "h4-l43-s24",
+            "wrong": [
+              "h4-l43-s30"
+            ],
+            "why": "Eine Einladung klingt geschrieben: 无论. Und es geht um das Treffen, nicht um Haoran."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

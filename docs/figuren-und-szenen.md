@@ -413,6 +413,11 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Am Wochenende pflanzen alle vier bei einer Aktion der Uni Bäume am Stadtrand, dreißig Kilometer von der Uni. Xiaoyu kennt viele Pflanzen; Haoran trägt allein zwei Säcke Erde und setzt seinen Baum neben Xiaoyus. Lenas Mutter hat zu Hause viele Blumen.
 - An einem Tag mit sehr schlechter Luft will Haoran trotzdem draußen laufen, sein Vorsatz für dieses Jahr; Xiaoyu lässt ihn nicht, er sieht den ganzen Tag fern. Haorans Chef hat früher geraucht.
 - In der Umweltwoche der Uni ist Xinyi verantwortlich; beim Abend zum Umweltschutz erklärt sie, was an Plastik schlecht ist, Haoran kommt mit Xiaoyus Tasche, und am Ende bekommt Xinyi einen Preis der Uni.
+- Rolle 9 (Mai): Ein Hörer macht aus einer Minute der April-Sendung, in der Haoran „für einen Freund“ fragt, wie man sich entschuldigt, ein Video. Es wird oft geteilt und über eine Million Mal abgespielt; danach hat der Podcast über zehntausend Hörer, ein Drittel aus dem Ausland, viele lernen Chinesisch. Auch Haorans Mutter sieht das Video (Kultur-Karte „Podcasts und Videos in China“).
+- Jeden Tag schreiben viele Hörer, auch aus Deutschland. Xinyi liest jeden Abend die Nachrichten, Haoran verspricht, allen zu antworten. Nach dem Freund gefragt, lacht Haoran verlegen, und Xinyi antwortet für ihn: Er sei jetzt sehr glücklich.
+- Eine Baozi-Firma will im Podcast werben; Xinyi ist dagegen, Haoran dafür. Sie nehmen nur eine Werbung ganz am Ende an, der Podcast bleibt kostenlos, und die Firma stellt Baozi für die Hörer.
+- Eine Journalistin (ohne Namen) schreibt einen Artikel über den Podcast und fragt auch Lena. Haoran wollte früher selbst Journalist werden.
+- Am Samstag treffen sich die Hörer in einem Café neben der Uni, wer nicht kommen kann, ist online dabei. Xiaoyu kommt auch und sagt, der „Freund“ sei heute pünktlich gewesen.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -442,6 +447,10 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | Plastiktüten | Podcast „Hundertdreißig Tüten“ | Haoran hat zu Hause hundertdreißig Plastiktüten gezählt und will sie alle für den Müll wiederverwenden. Xinyi hat ihm in drei Jahren drei Taschen geschenkt, ohne Erfolg; seit Xiaoyu ihm eine geschenkt hat, hat er sie immer dabei. Um die Tüten schneller aufzubrauchen, will er mehr Baozi essen, aber dafür braucht er wieder eine Tüte: hunderteinunddreißig. |
 | Bäume pflanzen | Geschichte „Nächstes Jahr“ | Haoran trägt viel Erde, um Xiaoyu zu beeindrucken, und ist oben zu müde zum Reden; er pflanzt zwei Bäume, Xiaoyu fünf und seinen dritten. An seinen Baum schreibt er, dass er ihn nächstes Jahr besucht, und Lena und Xinyi lachen. Xiaoyu schreibt darunter: Sie kommt mit. Diesmal glaubt Lena an Haorans „nächstes Jahr“. |
 | Schlechte Luft | Gespräch „Zwanzig Stockwerke“ | Haoran war wegen der Luft drei Tage nicht laufen. Lena schlägt das Treppenhaus vor, sein Haus hat zwanzig Stockwerke. Er will gleich alle zwanzig laufen, sie rät zu fünf. Dann fragt er, ob er hinauf den Aufzug nehmen und nur hinunterlaufen darf. |
+| Ein Video geht herum | Geschichte „Die neue Hörerin“ | Eine alte Kollegin leitet Haorans Mutter das Video weiter. Sie weiß nicht, was ein Podcast ist, erkennt aber ihren Sohn, schickt es allen Verwandten und fragt abends, ob der Freund er selbst ist. Sie freut sich über Xiaoyu, ist aber traurig, dass so viele Leute es vor ihr wussten. Seitdem hört sie jede Woche zu, und Haoran will in der Sendung vorsichtiger reden. |
+| Post von den Hörern | Podcast „Zu schnell“ | Die erste SMS kommt von Lenas Schwester aus Hamburg: Sie lernt Chinesisch, hört jede Woche zu und findet, Haoran spricht zu schnell. Hörer fragen nach dem Freund („sehr glücklich“) und nach seiner Uhr (keine Antwort); einer meint, der Freund sei Haoran selbst. Haorans Mutter schreibt, er solle weniger Baozi essen und früh schlafen, und nach der Sendung noch einmal: Er spreche zu schnell. |
+| Eine Reporterin kommt | Gespräch „Kein Wort“ | Die Journalistin fragt Lena aus: Am meisten reizen sie Xinyis Fragen, Xinyi spricht langsam, Haoran schnell. Wer der Freund ist, verrät Lena nicht; Haoran sagt, er sei es nicht, also glaubt sie ihm. Den Artikel will sie ihrer Schwester übersetzen, nur die Stelle über den Freund nicht. |
+| Eine Reporterin kommt | Zeitungsartikel „Zwei junge Leute und ein Podcast“ | Der Artikel vom 20. Mai: kostenloser Podcast über den Alltag, über zwanzigtausend Hörer, ein Drittel aus dem Ausland, Xinyis Fragen und Haorans Humor, das Video aus dem April. Die beiden wollen kein Geld, lesen jeden Tag die Nachrichten der Hörer, und zum Freund sagt Haoran bis heute nichts. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -467,3 +476,5 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Haoran wohnt in einem Haus mit zwanzig Stockwerken.
 - Xinyi hat Haoran in drei Jahren drei Einkaufstaschen geschenkt, die er nie benutzt hat; Xiaoyus Tasche hat er immer dabei.
 - Am Baum, den Haoran gepflanzt hat, hängt sein Zettel „明年一定来看“, darunter Xiaoyus Zusatz, dass sie mitkommt.
+- Lenas Schwester lernt Chinesisch und hört seit Mai jede Woche den Podcast; Haoran spricht ihr zu schnell. Haorans Mutter hört seit dem Video auch jede Woche zu und schreibt in die Sendung.
+- Lena verrät nicht, dass der „Freund“ aus dem Podcast Haoran ist, auch der Journalistin und ihrer Schwester nicht.
