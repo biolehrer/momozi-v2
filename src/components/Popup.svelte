@@ -98,11 +98,10 @@
     node.parentElement?.querySelector(':scope > .genie')?.remove()
     const spring = out ? FOLD.out : FOLD.in
     const win = node.getBoundingClientRect()
-    const btn = target ?? from.getBoundingClientRect()
     const own = getComputedStyle(node)
     const look = getComputedStyle(from)
     const winRadius = parseFloat(own.borderTopLeftRadius) || 0
-    const btnRadius = cornerRadius(look.borderTopLeftRadius, btn.width, btn.height)
+    const { box: btn, radius: btnRadius } = lift(target ?? from.getBoundingClientRect(), look)
     const layer = document.createElement('div')
     layer.className = 'genie'
     layer.setAttribute('aria-hidden', 'true')
@@ -279,7 +278,11 @@
       if (t < total && clock.playState !== 'finished') drawing = requestAnimationFrame(draw)
     }
     drawing = requestAnimationFrame(draw)
-    const fade = from.animate(out ? swap(0, 1, early) : [{ opacity: 0 }, { opacity: 0 }], timing)
+    // Ein Knopf in einer Reihe macht dem Fenster Platz (slideRow); jeder andere bleibt gedämpft stehen, bis das Fenster
+    // in ihn zurückfließt, so rückt auf der Seite nichts nach
+    const fade = inRow
+      ? from.animate(out ? swap(0, 1, early) : [{ opacity: 0 }, { opacity: 0 }], timing)
+      : from.animate(out ? swap(BUTTON_DIM, 1) : [{ opacity: BUTTON_DIM }, { opacity: BUTTON_DIM }], timing)
     running = [clock, node.animate(out ? [{ opacity: 0 }, { opacity: 0 }] : swap(0, 1, early), { ...timing, fill: out ? 'forwards' : 'none' }), fade]
     clock.finished.then(
       () => {
@@ -294,6 +297,18 @@
     return { duration: total }
   }
   let drawing = 0
+  /**
+   * Eckige Zeilen einer Liste: Die Form löst sich als abgerundetes Stück etwas innerhalb der Zeile (wie eine
+   * markierte Zeile), statt als hartes Rechteck von Rand zu Rand; beim Schließen fließt sie dorthin zurück
+   */
+  function lift(b: DOMRect | Box, look: CSSStyleDeclaration) {
+    const radius = cornerRadius(look.borderTopLeftRadius, b.width, b.height)
+    if (inRow || radius >= 8) return { box: b, radius }
+    const dx = Math.min(8, b.width * 0.03)
+    const dy = Math.min(4, b.height * 0.08)
+    const box = { left: b.left + dx, top: b.top + dy, width: b.width - 2 * dx, height: b.height - 2 * dy }
+    return { box, radius: Math.min(box.height / 2, 16) }
+  }
   const isClear = (color: string) => /rgba\(.*,\s*0\)|transparent/.test(color)
   /** die erste deckende Hintergrundfarbe vom Element aufwärts */
   function surfaceOf(el: HTMLElement) {
@@ -400,9 +415,7 @@
   /** der Knopf kommt zurück, falls das Fenster ohne Schließen-Bewegung verschwindet (etwa mit seiner Seite) */
   function restore() {
     return () => {
-      if (origin) origin.style.opacity = origin.style.display = origin.style.visibility = ''
-      gapAnim?.cancel()
-      gapAnim = undefined
+      if (origin) origin.style.opacity = origin.style.display = ''
     }
   }
   /**
@@ -639,48 +652,6 @@
   }
   /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen als Feder-Kette in seine Lücke (slideRow) */
   let inRow = false
-  /**
-   * Jeder andere Knopf: Seine Lücke schließt sich ruhig und schwingt kaum nach, sobald das Fenster
-   * sich gelöst hat; alles dahinter rückt mit, in Listen nach oben, in Reihen zur Seite. Das geht über einen negativen
-   * Außenabstand, so folgt auch der Rest der Seite ohne Sprung. Beim Schließen öffnet sie sich wieder, bis das
-   * Fenster ankommt.
-   */
-  const GAP = { close: springOf(0.5, 0.12), open: springOf(0.36, 0) }
-  let gapAnim: Animation | undefined
-  function gapAxis(el: HTMLElement) {
-    const p = el.parentElement ? getComputedStyle(el.parentElement) : null
-    const row = !!p && /flex/.test(p.display) && p.flexDirection.startsWith('row')
-    const gap = p ? parseFloat(row ? p.columnGap : p.rowGap) || 0 : 0
-    return row
-      ? { prop: 'marginRight' as const, size: el.offsetWidth + gap, row }
-      : { prop: 'marginBottom' as const, size: el.offsetHeight + gap, row }
-  }
-  function gapFrames(sp: Spring, from: number, to: number) {
-    const n = Math.max(12, Math.round(sp.ms / 16))
-    return Array.from({ length: n + 1 }, (_, i) => from + (to - from) * sp.ease(i / n))
-  }
-  function closeGap(el: HTMLElement) {
-    gapAnim?.cancel()
-    const { prop, size } = gapAxis(el)
-    const base = parseFloat(getComputedStyle(el)[prop]) || 0
-    gapAnim = el.animate(
-      gapFrames(GAP.close, base, base - size).map((v) => ({ [prop]: `${v}px` })),
-      { duration: GAP.close.ms, delay: liftMs(FOLD.in), easing: 'linear', fill: 'forwards' },
-    )
-  }
-  function openGap(el: HTMLElement, ms: number) {
-    if (!gapAnim) return
-    const { prop, size } = gapAxis(el)
-    // noch zu (die Animation hält den negativen Abstand): daraus die Ruhelage
-    const base = (parseFloat(getComputedStyle(el)[prop]) || 0) + size
-    gapAnim.cancel()
-    gapAnim = el.animate(
-      gapFrames(GAP.open, base - size, base).map((v) => ({ [prop]: `${v}px` })),
-      { duration: Math.max(120, ms), easing: 'linear', fill: 'forwards' },
-    )
-    const a = gapAnim
-    a.finished.then(() => a === gapAnim && (a.cancel(), (gapAnim = undefined)), () => {})
-  }
   let shown: ReturnType<typeof setTimeout> | undefined
   function come(node: HTMLElement) {
     origin = opener()
@@ -693,10 +664,7 @@
       const o = origin
       clearTimeout(shown)
       if (inRow) slideRow(o, () => (o.style.display = 'none'))
-      else {
-        o.style.visibility = 'hidden'
-        closeGap(o)
-      }
+      else o.style.opacity = String(BUTTON_DIM)
       return t
     }
     if (origin && !still()) return morph(node, origin, false)
@@ -711,15 +679,9 @@
       if (box && box.width && box.top + box.height > 0 && box.top < innerHeight) return morph(node, o, true, true, box)
     }
     if (folding && origin?.isConnected) {
-      const o = origin
-      const r = o.getBoundingClientRect()
-      // die Lücke öffnet sich wieder, bis das Fenster ankommt; der Knopf zeigt sich, wenn die Fläche zu ihm wird
-      // (funnel blendet ihn dort ein)
-      const land = foldArrival().ms
-      openGap(o, land)
-      const b = o.getBoundingClientRect()
-      o.style.visibility = ''
-      if (b.width && b.bottom > 0 && b.top < innerHeight) return morph(node, o, true, true)
+      // der gedämpfte Knopf wird wieder hell, wenn die Fläche zu ihm geworden ist (funnel)
+      const b = origin.getBoundingClientRect()
+      if (b.width && b.bottom > 0 && b.top < innerHeight) return morph(node, origin, true, true)
     }
     if (origin?.isConnected && !still()) {
       const r = origin.getBoundingClientRect()
