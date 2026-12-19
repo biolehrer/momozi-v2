@@ -640,12 +640,12 @@
   /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen als Feder-Kette in seine Lücke (slideRow) */
   let inRow = false
   /**
-   * Jeder andere Knopf: Seine Lücke schließt sich federnd (ein wenig darüber hinaus und zurück), sobald das Fenster
+   * Jeder andere Knopf: Seine Lücke schließt sich ruhig und schwingt kaum nach, sobald das Fenster
    * sich gelöst hat; alles dahinter rückt mit, in Listen nach oben, in Reihen zur Seite. Das geht über einen negativen
    * Außenabstand, so folgt auch der Rest der Seite ohne Sprung. Beim Schließen öffnet sie sich wieder, bis das
    * Fenster ankommt.
    */
-  const GAP = { close: springOf(0.42, 0.3), open: springOf(0.34, 0) }
+  const GAP = { close: springOf(0.5, 0.12), open: springOf(0.36, 0) }
   let gapAnim: Animation | undefined
   function gapAxis(el: HTMLElement) {
     const p = el.parentElement ? getComputedStyle(el.parentElement) : null
