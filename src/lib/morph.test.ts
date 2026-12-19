@@ -10,8 +10,6 @@ import {
   funnelShapeFrom,
   GLASS,
   inertia,
-  wobble,
-  funnelProfile,
   stretchShape,
   morphAt,
   morphStart,
@@ -234,32 +232,5 @@ describe('inertia und stretchShape (Tropfen)', () => {
     expect(g.bottom - g.top).toBeCloseTo(120)
     expect(g.topWidth).toBeLessThan(200)
     expect(stretchShape(f, 0)).toBe(f)
-  })
-})
-
-describe('wobble (Gelee)', () => {
-  it('weicht beim Wachsen aus, schwingt danach über die Ruhe hinaus und klingt ab', () => {
-    // 40 Schritte zu 4 ms wachsen mit 3 px/ms, dann still
-    const widths = Array.from({ length: 300 }, (_, i) => 300 + Math.min(i, 40) * 12)
-    const j = wobble(widths, 4)
-    expect(Math.max(...j.slice(0, 60))).toBeGreaterThan(0.05)
-    expect(Math.min(...j.slice(40))).toBeLessThan(-0.02)
-    expect(Math.abs(j.at(-1)!)).toBeLessThan(0.005)
-  })
-
-  it('wölbt die Seiten in der Mitte, nicht an den Kanten', () => {
-    const f = {
-      top: 0,
-      topWidth: 100,
-      topX: 50,
-      topRadius: 10,
-      bottom: 100,
-      bottomWidth: 100,
-      bottomX: 50,
-      bottomRadius: 10,
-      bulge: 8,
-    }
-    expect(funnelProfile(f, 0).half).toBeCloseTo(50)
-    expect(funnelProfile(f, 0.5).half).toBeCloseTo(58)
   })
 })

@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { WAVE, edgesOf, heightFor, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, GLASS, FLASK, JELLY, inertia, stretchShape, wobble, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, GLASS, FLASK, inertia, stretchShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -210,40 +210,21 @@
           plain.map((f) => (f.top + f.bottom) / 2),
           total / steps,
         ).map((d, i) => d * (1 - ramp(whole[i], 0.8, 1)))
-    // dazu wabbelt sie wie Gelee (wobble): schwingt nach dem Wachsen gedämpft nach, die Seiten wölben sich mit. Zum
-    // Knopf hin und zum Ende hin läuft das aus, damit Übergabe und Landung sitzen
-    const jelly = inRow
-      ? drip
-      : wobble(
-          plain.map((f) => (f.topWidth + f.bottomWidth) / 2),
-          total / steps,
-        ).map((j, i) => j * (1 - ramp(whole[i], 0.75, 1)) * (1 - ramp(i / steps, 0.88, 1)))
-    const shapes = plain.map((f, i) => {
-      if (inRow) return f
-      const g = stretchShape(f, drip[i] + jelly[i])
-      return { ...g, bulge: -jelly[i] * JELLY.bow * ((g.topWidth + g.bottomWidth) / 2) }
-    })
+    const shapes = plain.map((f, i) => stretchShape(f, drip[i]))
     const paths = shapes.map((f) => funnelPath(f))
     const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
     // Der Inhalt verformt sich mit der Form: in waagerechte Bänder geschnitten, jedes so breit wie die Form auf seiner
     // Höhe (oben schmal wie der Hals, unten breit). Ein starres Rechteck ragte oben seitlich aus der Form heraus
     // so weit bleibt der Inhalt seitlich vom Rand der Form weg (ihr Rand selbst)
     const inset = parseFloat(own.borderTopWidth) || 0
-    const inside = inner.map((c, i) => {
-      if (inRow) return shapeAt(c, Math.max(c, closedBottom[i]))
-      const g = stretchShape(shapeAt(c, Math.max(c, closedBottom[i])), drip[i] + jelly[i])
-      return { ...g, bulge: shapes[i].bulge }
-    })
+    const inside = inner.map((c, i) => stretchShape(shapeAt(c, Math.max(c, closedBottom[i])), drip[i]))
     // Alles in der Ebene (Form, Inhalt, Beschriftung) wird im selben Bild aus demselben Schritt gezeichnet. Liefe der
     // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
     // ragte über ihren Rand
-    // jedes Band ist eine ganze Kopie des Fensters: Große Fenster außerhalb einer Reihe bekommen weniger, damit es flüssig
-    // bleibt (die Form ist dort fast gerade, mehr Bänder sieht man nicht)
-    const count = inRow ? BANDS : Math.max(10, Math.min(BANDS, Math.round(win.height / 36)))
-    const bands = Array.from({ length: count }, (_, b) => {
+    const bands = Array.from({ length: BANDS }, (_, b) => {
       const band = b ? (copy.cloneNode(true) as HTMLElement) : copy
-      const y0 = (win.height * b) / count
-      const y1 = (win.height * (b + 1)) / count
+      const y0 = (win.height * b) / BANDS
+      const y1 = (win.height * (b + 1)) / BANDS
       // die Bänder überlappen um einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint
       band.style.clipPath = `inset(${Math.max(0, y0 - 0.5)}px 0 ${Math.max(0, win.height - y1 - 0.5)}px 0)`
       band.style.willChange = 'transform, opacity'
@@ -254,7 +235,7 @@
         const top = Math.max(fi.top, f.top)
         const bottom = Math.max(top + 1, Math.min(fi.bottom, f.bottom))
         const sy = (bottom - top) / win.height
-        const y = top + ((b + 0.5) / count) * (bottom - top)
+        const y = top + ((b + 0.5) / BANDS) * (bottom - top)
         const seen = funnelProfile(f, (y - f.top) / Math.max(1, f.bottom - f.top))
         const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
         // der Abstand zum Rand wächst erst mit der Verformung: als fertiges Fenster liegt der Inhalt genau wie im echten
@@ -302,7 +283,7 @@
     // übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide Animationen laufen
     // auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
     from.style.opacity = ''
-    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed.map((c, i) => Math.max(Math.abs(c), Math.abs(drip[i] + jelly[i]))), closedBottom)) / steps)
+    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed.map((c, i) => Math.max(Math.abs(c), Math.abs(drip[i]))), closedBottom)) / steps)
     const swap = (a: number, b: number, at = handoff) => [
       { opacity: a, offset: 0 },
       { opacity: a, offset: at },
