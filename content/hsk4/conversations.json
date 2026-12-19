@@ -4373,6 +4373,870 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv06",
+      "title": "Einfach anrufen",
+      "scene": "Kaffeepause in der Firma. Haoran will Lena etwas fragen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv06-01",
+          "who": "haoran",
+          "zh": "丽娜，你现在有空吗？我想问你一件事。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "有|you3",
+            "空|kong4",
+            "吗|ma5",
+            "我|wo3",
+            "想|xiang3",
+            "问|wen4",
+            "你|ni3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "li4 na4 , ni3/xian4 zai4/you3/kong4/ma5 ? wo2/xiang3/wen4/ni3/yi2/jian4/shi4 .",
+          "de": "Lena, hast du gerade Zeit? Ich möchte dich etwas fragen.",
+          "lit": "Lena, hast du jetzt freie Zeit? Ich möchte dich eine Sache fragen."
+        },
+        {
+          "id": "h4-cv06-02",
+          "who": "lena",
+          "zh": "有空，你说吧。怎么了？",
+          "words": [
+            "有|you3",
+            "空|kong4",
+            "你|ni3",
+            "说|shuo1",
+            "吧|ba5",
+            "怎么|zen3 me5",
+            "了|le5"
+          ],
+          "spoken": "you3/kong4 , ni3/shuo1/ba5 . zen3 me5/le5 ?",
+          "de": "Ja, sag schon. Was ist los?",
+          "lit": "Ich habe Zeit, sprich. Was ist passiert?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没空，我下个月再来。",
+                "words": [
+                  "没|mei2",
+                  "空|kong4",
+                  "我|wo3",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "再|zai4",
+                  "来|lai2"
+                ],
+                "spoken": "mei2/kong4 , wo3/xia4/ge5/yue4/zai4/lai2 .",
+                "de": "Keine Zeit, ich komme nächsten Monat wieder.",
+                "why": "Es ist Kaffeepause, und du hast gerade Zeit für ihn."
+              },
+              {
+                "zh": "我不知道，你问欣怡吧。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "你|ni3",
+                  "问|wen4",
+                  "欣怡|xin1 yi2",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , ni3/wen4/xin1 yi2/ba5 .",
+                "de": "Keine Ahnung, frag Xinyi.",
+                "why": "Er hat dir seine Frage noch gar nicht gestellt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-03",
+          "who": "haoran",
+          "zh": "你的羽毛球朋友晓雨，她星期六有空吗？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "羽毛球|yu3 mao2 qiu2",
+            "朋友|peng2 you5",
+            "晓雨|xiao3 yu3",
+            "她|ta1",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "有|you3",
+            "空|kong4",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/de5/yu3 mao2 qiu2/peng2 you5/xiao2 yu3 , ta1/xing1 qi1/liu4/you3/kong4/ma5 ?",
+          "de": "Deine Badmintonfreundin Xiaoyu – hat sie am Samstag Zeit?",
+          "lit": "Deine Badmintonfreundin Xiaoyu, hat sie am Samstag freie Zeit?"
+        },
+        {
+          "id": "h4-cv06-04",
+          "who": "lena",
+          "zh": "你想约她？那你自己问她吧！",
+          "words": [
+            "你|ni3",
+            "想|xiang3",
+            "约|yue1",
+            "她|ta1",
+            "那|na4",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "问|wen4",
+            "她|ta1",
+            "吧|ba5"
+          ],
+          "spoken": "ni2/xiang3/yue1/ta1 ? na4/ni3/zi4 ji3/wen4/ta1/ba5 !",
+          "de": "Du willst sie einladen? Dann frag sie doch selbst!",
+          "lit": "Du willst dich mit ihr verabreden? Dann frag sie doch selbst!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你想约我吗？",
+                "words": [
+                  "你|ni3",
+                  "想|xiang3",
+                  "约|yue1",
+                  "我|wo3",
+                  "吗|ma5"
+                ],
+                "spoken": "ni2/xiang3/yue1/wo3/ma5 ?",
+                "de": "Willst du mich einladen?",
+                "why": "Er fragt nach Xiaoyu, nicht nach dir."
+              },
+              {
+                "zh": "她星期六要打羽毛球，你也来吧。",
+                "words": [
+                  "她|ta1",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "要|yao4",
+                  "打|da3",
+                  "羽毛球|yu3 mao2 qiu2",
+                  "你|ni3",
+                  "也|ye3",
+                  "来|lai2",
+                  "吧|ba5"
+                ],
+                "spoken": "ta1/xing1 qi1/liu4/yao4/da2/yu3 mao2 qiu2 , ni2/ye3/lai2/ba5 .",
+                "de": "Am Samstag spielt sie Badminton, komm doch auch.",
+                "why": "Er möchte Xiaoyu allein treffen, nicht zum Badminton kommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-05",
+          "who": "haoran",
+          "zh": "我不敢。要是她不答应，怎么办？",
+          "words": [
+            "我|wo3",
+            "不|bu4",
+            "敢|gan3",
+            "要是|yao4 shi5",
+            "她|ta1",
+            "不|bu4",
+            "答应|da1 ying5",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "wo3/bu4/gan3 . yao4 shi5/ta1/bu4/da1 ying5 , zen3 me5 ban4 ?",
+          "de": "Ich trau mich nicht. Was mache ich, wenn sie nein sagt?",
+          "lit": "Ich traue mich nicht. Wenn sie nicht zusagt, was dann?"
+        },
+        {
+          "id": "h4-cv06-06",
+          "who": "lena",
+          "zh": "勇敢一点儿！她的脾气很好，不会生气的。",
+          "words": [
+            "勇敢|yong3 gan3",
+            "一点儿|yi4 dian3 r5",
+            "她|ta1",
+            "的|de5",
+            "脾气|pi2 qi5",
+            "很|hen3",
+            "好|hao3",
+            "不|bu4",
+            "会|hui4",
+            "生气|sheng1 qi4",
+            "的|de5"
+          ],
+          "spoken": "yong2 gan3/yi4 dian3 r5 ! ta1/de5/pi2 qi5/hen2/hao3 , bu2/hui4/sheng1 qi4/de5 .",
+          "de": "Sei ein bisschen mutiger! Sie ist sehr gutmütig, sie wird sich nicht ärgern.",
+          "lit": "Sei etwas mutig! Ihr Temperament ist sehr gut, sie wird sich nicht ärgern.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，你别问了，她一定不答应。",
+                "words": [
+                  "对|dui4",
+                  "你|ni3",
+                  "别|bie2",
+                  "问|wen4",
+                  "了|le5",
+                  "她|ta1",
+                  "一定|yi2 ding4",
+                  "不|bu4",
+                  "答应|da1 ying5"
+                ],
+                "spoken": "dui4 , ni3/bie2/wen4/le5 , ta1/yi2 ding4/bu4/da1 ying5 .",
+                "de": "Stimmt, frag lieber nicht, sie sagt bestimmt nein.",
+                "why": "Du willst ihm Mut machen, nicht Angst."
+              },
+              {
+                "zh": "那我帮你约欣怡吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "帮|bang1",
+                  "你|ni3",
+                  "约|yue1",
+                  "欣怡|xin1 yi2",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3/bang1/ni3/yue1/xin1 yi2/ba5 .",
+                "de": "Dann lade ich für dich Xinyi ein.",
+                "why": "Er möchte Xiaoyu treffen, nicht Xinyi."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-07",
+          "who": "haoran",
+          "zh": "那我约她做什么呢？看电影？吃饭？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "约|yue1",
+            "她|ta1",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "呢|ne5",
+            "看|kan4",
+            "电影|dian4 ying3",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "na4/wo3/yue1/ta1/zuo4/shen2 me5/ne5 ? kan4/dian4 ying3 ? chi1/fan4 ?",
+          "de": "Und was soll ich mit ihr unternehmen? Kino? Essen?",
+          "lit": "Und wozu verabrede ich mich dann mit ihr? Einen Film sehen? Essen?"
+        },
+        {
+          "id": "h4-cv06-08",
+          "who": "lena",
+          "zh": "她很喜欢吃，你就请她吃饭吧。",
+          "words": [
+            "她|ta1",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "你|ni3",
+            "就|jiu4",
+            "请|qing3",
+            "她|ta1",
+            "吃|chi1",
+            "饭|fan4",
+            "吧|ba5"
+          ],
+          "spoken": "ta1/hen2/xi3 huan5/chi1 , ni3/jiu4/qing3/ta1/chi1/fan4/ba5 .",
+          "de": "Sie isst sehr gern, lad sie doch zum Essen ein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她不喜欢出去，你别约她了。",
+                "words": [
+                  "她|ta1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "出去|chu1 qu4",
+                  "你|ni3",
+                  "别|bie2",
+                  "约|yue1",
+                  "她|ta1",
+                  "了|le5"
+                ],
+                "spoken": "ta1/bu4/xi3 huan5/chu1 qu5 , ni3/bie2/yue1/ta1/le5 .",
+                "de": "Sie geht nicht gern aus, lad sie lieber nicht ein.",
+                "why": "Xiaoyu ist lebhaft, und du willst, dass er sie einlädt."
+              },
+              {
+                "zh": "你请她去你家打扫房间吧。",
+                "words": [
+                  "你|ni3",
+                  "请|qing3",
+                  "她|ta1",
+                  "去|qu4",
+                  "你|ni3",
+                  "家|jia1",
+                  "打扫|da3 sao3",
+                  "房间|fang2 jian1",
+                  "吧|ba5"
+                ],
+                "spoken": "ni2/qing3/ta1/qu4/ni3/jia1/da2 sao3/fang2 jian1/ba5 .",
+                "de": "Lad sie doch ein, bei dir zu Hause aufzuräumen.",
+                "why": "Das ist keine Einladung für ein erstes Treffen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-09",
+          "who": "haoran",
+          "zh": "好主意！我知道一家饭馆，菜既好吃又便宜。",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "一|yi1",
+            "家|jia1",
+            "饭馆|fan4 guan3",
+            "菜|cai4",
+            "既|ji4",
+            "好吃|hao3 chi1",
+            "又|you4",
+            "便宜|pian2 yi5"
+          ],
+          "spoken": "hao2/zhu3 yi5 ! wo3/zhi1 dao4/yi4/jia1/fan4 guan3 , cai4/ji4/hao3 chi1/you4/pian2 yi5 .",
+          "de": "Gute Idee! Ich kenne ein Restaurant, das Essen dort ist lecker und dazu günstig.",
+          "lit": "Gute Idee! Ich kenne ein Restaurant, die Gerichte sind sowohl lecker als auch billig."
+        },
+        {
+          "id": "h4-cv06-10",
+          "who": "lena",
+          "zh": "很好。你还想送她什么吗？",
+          "words": [
+            "很|hen3",
+            "好|hao3",
+            "你|ni3",
+            "还|hai2",
+            "想|xiang3",
+            "送|song4",
+            "她|ta1",
+            "什么|shen2 me5",
+            "吗|ma5"
+          ],
+          "spoken": "hen2/hao3 . ni3/hai2/xiang3/song4/ta1/shen2 me5/ma5 ?",
+          "de": "Sehr gut. Willst du ihr noch etwas schenken?",
+          "lit": "Sehr gut. Willst du ihr noch irgendetwas schenken?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，便宜的饭馆不好。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "便宜|pian2 yi5",
+                  "的|de5",
+                  "饭馆|fan4 guan3",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "bu4 xing2 , pian2 yi5/de5/fan4 guan3/bu4/hao3 .",
+                "de": "Nein, ein günstiges Restaurant geht nicht.",
+                "why": "Du findest seine Idee gut."
+              },
+              {
+                "zh": "那你一个人去吃吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "一|yi1",
+                  "个|ge4",
+                  "人|ren2",
+                  "去|qu4",
+                  "吃|chi1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/yi2/ge5/ren2/qu4/chi1/ba5 .",
+                "de": "Dann geh doch allein essen.",
+                "why": "Er will ja mit Xiaoyu hingehen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-11",
+          "who": "haoran",
+          "zh": "送鲜花怎么样？还是第一次约会就送花，太浪漫了？",
+          "words": [
+            "送|song4",
+            "鲜花|xian1 hua1",
+            "怎么样|zen3 me5 yang4",
+            "还是|hai2 shi5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "约会|yue1 hui4",
+            "就|jiu4",
+            "送|song4",
+            "花|hua1",
+            "太|tai4",
+            "浪漫|lang4 man4",
+            "了|le5"
+          ],
+          "spoken": "song4/xian1 hua1/zen3 me5 yang4 ? hai2 shi5/di4/yi1/ci4/yue1 hui4/jiu4/song4/hua1 , tai4/lang4 man4/le5 ?",
+          "de": "Wie wäre es mit Blumen? Oder ist das beim ersten Date zu romantisch?",
+          "lit": "Frische Blumen schenken, wie ist das? Oder ist es zu romantisch, schon beim ersten Date Blumen zu schenken?"
+        },
+        {
+          "id": "h4-cv06-12",
+          "who": "lena",
+          "zh": "有一点儿。别送了，你别迟到就行。",
+          "words": [
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "别|bie2",
+            "送|song4",
+            "了|le5",
+            "你|ni3",
+            "别|bie2",
+            "迟到|chi2 dao4",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "you3/yi4 dian3 r5 . bie2/song4/le5 , ni3/bie2/chi2 dao4/jiu4/xing2 .",
+          "de": "Ein bisschen. Lass es lieber, Hauptsache, du kommst nicht zu spät.",
+          "lit": "Ein bisschen. Schenk keine, es reicht, wenn du nicht zu spät kommst.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不浪漫，你再送她一个大蛋糕吧。",
+                "words": [
+                  "不|bu4",
+                  "浪漫|lang4 man4",
+                  "你|ni3",
+                  "再|zai4",
+                  "送|song4",
+                  "她|ta1",
+                  "一|yi1",
+                  "个|ge4",
+                  "大|da4",
+                  "蛋糕|dan4 gao1",
+                  "吧|ba5"
+                ],
+                "spoken": "bu2/lang4 man4 , ni3/zai4/song4/ta1/yi2/ge5/da4/dan4 gao1/ba5 .",
+                "de": "Nicht romantisch genug, schenk ihr noch einen großen Kuchen dazu.",
+                "why": "Dir sind schon Blumen beim ersten Treffen fast zu viel."
+              },
+              {
+                "zh": "对，你还是别去了。",
+                "words": [
+                  "对|dui4",
+                  "你|ni3",
+                  "还是|hai2 shi5",
+                  "别|bie2",
+                  "去|qu4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , ni3/hai2 shi5/bie2/qu4/le5 .",
+                "de": "Stimmt, geh lieber gar nicht hin.",
+                "why": "Du willst ja, dass er hingeht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-13",
+          "who": "haoran",
+          "zh": "我不会迟到的。我的手表快十五分钟。",
+          "words": [
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "迟到|chi2 dao4",
+            "的|de5",
+            "我|wo3",
+            "的|de5",
+            "手表|shou3 biao3",
+            "快|kuai4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "wo3/bu2/hui4/chi2 dao4/de5 . wo3/de5/shou2 biao3/kuai4/shi2/wu3/fen1 zhong1 .",
+          "de": "Ich komme bestimmt nicht zu spät. Meine Uhr geht fünfzehn Minuten vor.",
+          "lit": "Ich werde nicht zu spät kommen. Meine Armbanduhr ist fünfzehn Minuten schnell."
+        },
+        {
+          "id": "h4-cv06-14",
+          "who": "lena",
+          "zh": "可是你知道它快，所以你还是老迟到。",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "知道|zhi1 dao4",
+            "它|ta1",
+            "快|kuai4",
+            "所以|suo3 yi3",
+            "你|ni3",
+            "还是|hai2 shi5",
+            "老|lao3",
+            "迟到|chi2 dao4"
+          ],
+          "spoken": "ke3 shi4/ni3/zhi1 dao4/ta1/kuai4 , suo2 yi2/ni3/hai2 shi5/lao3/chi2 dao4 .",
+          "de": "Aber du weißt ja, dass sie vorgeht, und darum kommst du trotzdem immer zu spät.",
+          "lit": "Aber du weißt, dass sie schnell ist, darum kommst du trotzdem immer zu spät.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那太好了，你会早到十五分钟。",
+                "words": [
+                  "那|na4",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "你|ni3",
+                  "会|hui4",
+                  "早|zao3",
+                  "到|dao4",
+                  "十|shi2",
+                  "五|wu3",
+                  "分钟|fen1 zhong1"
+                ],
+                "spoken": "na4/tai4/hao3/le5 , ni3/hui4/zao3/dao4/shi2/wu3/fen1 zhong1 .",
+                "de": "Prima, dann bist du fünfzehn Minuten zu früh da.",
+                "why": "Er rechnet die fünfzehn Minuten immer zurück und kommt trotzdem zu spät."
+              },
+              {
+                "zh": "你的手表坏了吗？",
+                "words": [
+                  "你|ni3",
+                  "的|de5",
+                  "手表|shou3 biao3",
+                  "坏|huai4",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/de5/shou2 biao3/huai4/le5/ma5 ?",
+                "de": "Ist deine Uhr kaputt?",
+                "why": "Sie ist nicht kaputt. Er hat sie selbst so gestellt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-15",
+          "who": "haoran",
+          "zh": "那我现在就给她打电话？我还没想好说什么。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "给|gei3",
+            "她|ta1",
+            "打电话|da3 dian4 hua4",
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "想|xiang3",
+            "好|hao3",
+            "说|shuo1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/wo3/xian4 zai4/jiu4/gei3/ta1/da3 dian4 hua4 ? wo3/hai2/mei2/xiang2/hao3/shuo1/shen2 me5 .",
+          "de": "Soll ich sie jetzt gleich anrufen? Ich weiß noch nicht, was ich sagen soll.",
+          "lit": "Dann rufe ich sie jetzt gleich an? Ich habe mir noch nicht überlegt, was ich sage."
+        },
+        {
+          "id": "h4-cv06-16",
+          "who": "lena",
+          "zh": "不用想了。告诉你吧，昨天晓雨问我，你有没有女朋友。",
+          "words": [
+            "不用|bu2 yong4",
+            "想|xiang3",
+            "了|le5",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "吧|ba5",
+            "昨天|zuo2 tian1",
+            "晓雨|xiao3 yu3",
+            "问|wen4",
+            "我|wo3",
+            "你|ni3",
+            "有|you3",
+            "没有|mei2 you3",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "bu2 yong4/xiang3/le5 . gao4 su5/ni3/ba5 , zuo2 tian1/xiao2 yu3/wen4/wo3 , ni2/you3/mei2 you2/nv3 peng2 you5 .",
+          "de": "Da musst du nicht lange überlegen. Ich verrate dir was: Gestern hat Xiaoyu mich gefragt, ob du eine Freundin hast.",
+          "lit": "Du musst nicht nachdenken. Ich sage es dir: Gestern hat Xiaoyu mich gefragt, ob du eine feste Freundin hast oder nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你明年再打吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "明年|ming2 nian2",
+                  "再|zai4",
+                  "打|da3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/ming2 nian2/zai4/da3/ba5 .",
+                "de": "Dann ruf sie doch nächstes Jahr an.",
+                "why": "Genau das sagt er sonst immer. Du willst, dass er es jetzt tut."
+              },
+              {
+                "zh": "我也不知道她有没有空。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "她|ta1",
+                  "有|you3",
+                  "没有|mei2 you3",
+                  "空|kong4"
+                ],
+                "spoken": "wo2/ye3/bu4/zhi1 dao4/ta1/you3/mei2 you3/kong4 .",
+                "de": "Ich weiß auch nicht, ob sie Zeit hat.",
+                "why": "Du weißt etwas, das ihm Mut macht, und sagst es ihm."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv06-17",
+          "who": "haoran",
+          "zh": "真的吗？啊，我现在就打！",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "啊|a1",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "打|da3"
+          ],
+          "spoken": "zhen1/de5/ma5 ? a1 , wo3/xian4 zai4/jiu4/da3 !",
+          "de": "Wirklich? Oh, dann rufe ich sofort an!",
+          "lit": "Wirklich? Oh, ich rufe jetzt gleich an!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was möchte Haoran von Lena wissen?",
+          "options": [
+            "ob Xiaoyu am Samstag Zeit hat",
+            "ob Lena am Samstag Badminton spielt",
+            "wo das Kino ist"
+          ],
+          "answer": 0,
+          "at": "h4-cv06-03"
+        },
+        {
+          "q": "Warum fragt Haoran Xiaoyu nicht selbst?",
+          "options": [
+            "Er traut sich nicht.",
+            "Er hat ihre Nummer nicht.",
+            "Er muss am Samstag arbeiten."
+          ],
+          "answer": 0,
+          "at": "h4-cv06-05"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv06-07",
+          "at": "h4-cv06-09",
+          "q": {
+            "id": "h4-cv06-q1",
+            "zh": "丽娜让浩然请晓雨做什么？为什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "请|qing3",
+              "晓雨|xiao3 yu3",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "为什么|wei4 shen2 me5"
+            ],
+            "spoken": "li4 na4/rang4/hao4 ran2/qing2/xiao2 yu3/zuo4/shen2 me5 ? wei4 shen2 me5 ?",
+            "de": "Wozu soll Haoran Xiaoyu nach Lenas Rat einladen? Warum?"
+          },
+          "options": [
+            {
+              "id": "h4-cv06-q1a",
+              "zh": "请她吃饭，因为她很喜欢吃。",
+              "words": [
+                "请|qing3",
+                "她|ta1",
+                "吃|chi1",
+                "饭|fan4",
+                "因为|yin1 wei4",
+                "她|ta1",
+                "很|hen3",
+                "喜欢|xi3 huan5",
+                "吃|chi1"
+              ],
+              "spoken": "qing3/ta1/chi1/fan4 , yin1 wei4/ta1/hen2/xi3 huan5/chi1 .",
+              "de": "Zum Essen, weil sie sehr gern isst."
+            },
+            {
+              "id": "h4-cv06-q1b",
+              "zh": "请她看电影，因为她喜欢电影。",
+              "words": [
+                "请|qing3",
+                "她|ta1",
+                "看|kan4",
+                "电影|dian4 ying3",
+                "因为|yin1 wei4",
+                "她|ta1",
+                "喜欢|xi3 huan5",
+                "电影|dian4 ying3"
+              ],
+              "spoken": "qing3/ta1/kan4/dian4 ying3 , yin1 wei4/ta1/xi3 huan5/dian4 ying3 .",
+              "de": "Ins Kino, weil sie Filme mag."
+            },
+            {
+              "id": "h4-cv06-q1c",
+              "zh": "请她打羽毛球，因为她打得很好。",
+              "words": [
+                "请|qing3",
+                "她|ta1",
+                "打|da3",
+                "羽毛球|yu3 mao2 qiu2",
+                "因为|yin1 wei4",
+                "她|ta1",
+                "打|da3",
+                "得|de5",
+                "很|hen3",
+                "好|hao3"
+              ],
+              "spoken": "qing3/ta1/da2/yu3 mao2 qiu2 , yin1 wei4/ta1/da3/de5/hen2/hao3 .",
+              "de": "Zum Badminton, weil sie sehr gut spielt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv06-09",
+          "gap": 1,
+          "wrong": [
+            "邀请|yao1 qing3",
+            "约会|yue1 hui4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv06-05",
+            "h4-cv06-09",
+            "h4-cv06-13",
+            "h4-cv06-17"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-cv06-11"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-cv06-13",
+            "h4-cv06-14",
+            "h4-cv06-15"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv06-14",
+          "at": "h4-cv06-16",
+          "q": {
+            "id": "h4-cv06-q2",
+            "zh": "最后丽娜告诉了浩然什么？",
+            "words": [
+              "最后|zui4 hou4",
+              "丽娜|li4 na4",
+              "告诉|gao4 su5",
+              "了|le5",
+              "浩然|hao4 ran2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zui4 hou4/li4 na4/gao4 su5/le5/hao4 ran2/shen2 me5 ?",
+            "de": "Was verrät Lena Haoran am Ende?"
+          },
+          "options": [
+            {
+              "id": "h4-cv06-q2a",
+              "zh": "晓雨问过丽娜，浩然有没有女朋友。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "问|wen4",
+                "过|guo5",
+                "丽娜|li4 na4",
+                "浩然|hao4 ran2",
+                "有|you3",
+                "没有|mei2 you3",
+                "女朋友|nv3 peng2 you5"
+              ],
+              "spoken": "xiao2 yu3/wen4/guo5/li4 na4 , hao4 ran2/you3/mei2 you2/nv3 peng2 you5 .",
+              "de": "Xiaoyu hat Lena gefragt, ob Haoran eine Freundin hat."
+            },
+            {
+              "id": "h4-cv06-q2b",
+              "zh": "晓雨星期六没有空。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "星期|xing1 qi1",
+                "六|liu4",
+                "没有|mei2 you3",
+                "空|kong4"
+              ],
+              "spoken": "xiao2 yu3/xing1 qi1/liu4/mei2 you3/kong4 .",
+              "de": "Xiaoyu hat am Samstag keine Zeit."
+            },
+            {
+              "id": "h4-cv06-q2c",
+              "zh": "晓雨已经有男朋友了。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "已经|yi3 jing1",
+                "有|you3",
+                "男朋友|nan2 peng2 you5",
+                "了|le5"
+              ],
+              "spoken": "xiao2 yu2/yi3 jing1/you3/nan2 peng2 you5/le5 .",
+              "de": "Xiaoyu hat schon einen Freund."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "约会|yue1 hui4",
+            "鲜花|xian1 hua1",
+            "主意|zhu3 yi5",
+            "勇敢|yong3 gan3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

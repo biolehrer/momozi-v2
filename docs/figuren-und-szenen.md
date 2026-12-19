@@ -399,6 +399,10 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Die Fabrik liegt am Stadtrand, vierzig Kilometer vom Büro, und hat über dreihundert Arbeiter. Die Gäste wollen etwa dreihundert Räder kaufen; am ersten Tag wird man beim Preis nicht einig, der Chef verhandelt am nächsten Tag weiter, am Nachmittag sehen sie die Große Mauer.
 - Beim Abendessen (Kultur-Karte „Essen mit Gästen“) lädt der Chef ein und bietet Baijiu an. Der Herr trinkt viel und verträgt viel, Haoran ist nach zwei Gläsern fertig, Lena trinkt als Übersetzerin nur Tee.
 - Am Ende ist das Geschäft gemacht. Der Chef dankt Lena, sie bekommt eine Prämie, obwohl sie nur aushilft, Haoran auch; er will davon als Erstes Baozi essen. Haoran fährt nächsten Monat auf Dienstreise nach Deutschland, der Chef will Lena beim nächsten Mal mitnehmen. Haoran ist hinterher etwas eingebildet.
+- Rolle 6 (April): Lena spielt oft Badminton mit Song Xiaoyu (宋晓雨), etwa so alt wie Haoran, lebhaft, witzig und gutmütig; sie spielt seit zehn Jahren Badminton und kann auch schwimmen. Als Lena sie mitbringt, wird Haoran still und schüchtern; Xiaoyu findet ihn nett.
+- Haoran traut sich lange nicht, Xiaoyu einzuladen. Beim ersten Date (Samstag, sechs Uhr, Restaurant) kommt er fünfzehn Minuten zu spät und sagt beim Essen, sie könne ganz schön viel essen; gemeint war, dass er Frauen mag, die gern essen. Xiaoyu geht früher und nimmt einen Tag lang seine Anrufe nicht an.
+- Haoran entschuldigt sich mit Blumen, Xinyi rät ihm zu gutem Essen. Xiaoyu verzeiht ihm, aber nur, wenn er nie wieder zu spät kommt; sie findet ihn den schüchternsten Mann, den sie kennt (Kultur-Karte „Kennenlernen in China“).
+- Als seine Mutter wieder nach einer Freundin fragt, sagt Haoran zum ersten Mal: noch dieses Jahr bringt er sie mit nach Hause. Einer seiner Vorsätze ist damit erfüllt, sagt Xinyi.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -418,6 +422,9 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | In der Fabrik | Geschichte „Nicht zu verkaufen“ | Vor der Fabrik steht ihr erstes Fahrrad. Ein alter Arbeiter, seit dreißig Jahren im Werk, fährt jeden Tag damit zur Arbeit. Die Dame fährt Probe und will es zu jedem Preis kaufen, um in Deutschland die Qualität zu zeigen. Der Arbeiter lacht: nicht zu verkaufen, die neuen Räder seien noch besser. Dann kauft sie eben neue. Haoran meint, der beste Verkäufer der Firma sei der alte Arbeiter. |
 | Über den Preis reden | Gespräch „Heute bin ich die Kundin“ | Am Abend üben Lena und Haoran für die Verhandlung am nächsten Tag; Lena spielt die Dame. Haoran geht sofort fünfzig, dann hundert Yuan mit dem Preis herunter, „weil du es bist“. Lena kann als Übersetzerin nicht für ihn verhandeln, nur seine Worte schön klingen lassen. Beim zweiten Versuch bietet er gleich hundert Yuan Nachlass an. |
 | Abendessen mit Baijiu | Podcast „Noch zwei Portionen“ | Haoran erzählt Xinyi vom Abendessen: zwei Gläser Baijiu, Lena nur Tee, ein Fisch, den der Koch extra gemacht hat. Haoran bestellt eine Portion Baozi, alle lachen; dann probiert die Dame, findet sie das beste chinesische Essen und bestellt zwei Portionen nach. Der Fisch bleibt halb liegen. Das nächste Firmenessen soll Haoran planen; Xinyi fürchtet, dann gibt es nur Baozi. |
+| Die erste Verabredung | Gespräch „Einfach anrufen“ | In einer Kaffeepause in der Firma fragt Haoran Lena, ob Xiaoyu am Samstag Zeit hat. Er traut sich nicht, Lena rät zum Essen statt Blumen und dazu, nicht zu spät zu kommen. Seine Uhr geht fünfzehn Minuten vor, aber weil er das weiß, kommt er trotzdem zu spät. Zum Schluss verrät Lena: Xiaoyu hat sie gestern gefragt, ob Haoran eine Freundin hat. |
+| Ein Missverständnis | Geschichte „Die richtige Zeit“ | Am Abend vor dem ersten Date stellt Xinyi Haorans Uhr heimlich richtig und vergisst, es ihm zu sagen. Haoran rechnet wie immer fünfzehn Minuten zurück und kommt genau fünfzehn Minuten zu spät; Xiaoyu glaubt, er habe es mit Absicht getan. Am Ende gesteht Xinyi; Haoran schaut seitdem nur noch aufs Handy. |
+| Sich entschuldigen | Podcast „Ein Freund von mir“ | Haoran ist zum ersten Mal pünktlich im Podcast und fragt die Hörer, wie man sich entschuldigt, angeblich für einen Freund. Xinyi durchschaut ihn: erst entschuldigen, sagen, was falsch war, zu gutem Essen einladen und die Geschichte mit der Uhr weglassen, weil sie keiner glaubt. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -435,3 +442,5 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Vor Haorans Fabrik steht ihr erstes Fahrrad; ein alter Arbeiter fährt seit dreißig Jahren damit zur Arbeit und verkauft es nicht.
 - Haoran gibt beim Verhandeln schnell nach, besonders bei Lena. Lena übersetzt, verhandelt aber nicht selbst.
 - Die deutsche Chefin mag Baozi; Haoran soll das nächste Firmenessen planen.
+- Xiaoyu hat Lena vor dem ersten Date gefragt, ob Haoran eine Freundin hat.
+- Haorans Uhr ging fünfzehn Minuten vor; Xinyi hat sie heimlich richtig gestellt. Seitdem richtet sich Haoran nach der Uhrzeit auf dem Handy.

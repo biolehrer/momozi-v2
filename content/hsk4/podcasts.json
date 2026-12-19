@@ -3759,6 +3759,720 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc06",
+      "title": "Ein Freund von mir",
+      "scene": "Haoran ist zum ersten Mal pünktlich im Podcast. Er hat eine Frage an die Hörer.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc06-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。现在是晚上七点，浩然已经坐在这儿了。这是第一次！",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "晚上|wan3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "浩然|hao4 ran2",
+            "已经|yi3 jing1",
+            "坐|zuo4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "了|le5",
+            "这|zhe4",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . xian4 zai4/shi4/wan3 shang5/qi1/dian3 , hao4 ran2/yi3 jing1/zuo4/zai4/zhe4 r5/le5 . zhe4/shi4/di4/yi1/ci4 !",
+          "de": "Hallo zusammen, ich bin Xinyi. Es ist sieben Uhr abends, und Haoran sitzt schon hier. Das ist das erste Mal!",
+          "lit": "Hallo alle, ich bin Xinyi. Jetzt ist es abends sieben Uhr, Haoran sitzt schon hier. Das ist das erste Mal!"
+        },
+        {
+          "id": "h4-pc06-02",
+          "who": "haoran",
+          "zh": "大家好，我是浩然。我保证，以后再也不迟到了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "保证|bao3 zheng4",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "也|ye3",
+            "不|bu4",
+            "迟到|chi2 dao4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/hao4 ran2 . wo2/bao3 zheng4 , yi3 hou4/zai4/ye3/bu4/chi2 dao4/le5 .",
+          "de": "Hallo zusammen, ich bin Haoran. Ich verspreche, nie wieder zu spät zu kommen.",
+          "lit": "Hallo alle, ich bin Haoran. Ich garantiere, künftig nie wieder zu spät zu kommen."
+        },
+        {
+          "id": "h4-pc06-03",
+          "who": "xinyi",
+          "zh": "为什么？因为你的手表不快了吗？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "因为|yin1 wei4",
+            "你|ni3",
+            "的|de5",
+            "手表|shou3 biao3",
+            "不|bu4",
+            "快|kuai4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "wei4 shen2 me5 ? yin1 wei4/ni3/de5/shou2 biao3/bu2/kuai4/le5/ma5 ?",
+          "de": "Wieso? Weil deine Uhr nicht mehr vorgeht?",
+          "lit": "Warum? Weil deine Armbanduhr nicht mehr schnell ist?"
+        },
+        {
+          "id": "h4-pc06-04",
+          "who": "haoran",
+          "zh": "别说手表了。今天我想问大家一个问题：怎么道歉？",
+          "words": [
+            "别|bie2",
+            "说|shuo1",
+            "手表|shou3 biao3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "想|xiang3",
+            "问|wen4",
+            "大家|da4 jia1",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "怎么|zen3 me5",
+            "道歉|dao4 qian4"
+          ],
+          "spoken": "bie2/shuo1/shou2 biao3/le5 . jin1 tian1/wo2/xiang3/wen4/da4 jia1/yi2/ge5/wen4 ti2 : zen3 me5/dao4 qian4 ?",
+          "de": "Lass die Uhr aus dem Spiel. Heute möchte ich alle etwas fragen: Wie entschuldigt man sich?",
+          "lit": "Sprich nicht mehr von der Uhr. Heute möchte ich allen eine Frage stellen: Wie entschuldigt man sich?"
+        },
+        {
+          "id": "h4-pc06-05",
+          "who": "xinyi",
+          "zh": "道歉？你要跟谁道歉？",
+          "words": [
+            "道歉|dao4 qian4",
+            "你|ni3",
+            "要|yao4",
+            "跟|gen1",
+            "谁|shei2",
+            "道歉|dao4 qian4"
+          ],
+          "spoken": "dao4 qian4 ? ni3/yao4/gen1/shei2/dao4 qian4 ?",
+          "de": "Entschuldigen? Bei wem willst du dich entschuldigen?"
+        },
+        {
+          "id": "h4-pc06-06",
+          "who": "haoran",
+          "zh": "不是我，是我的一个朋友。他第一次约会就迟到了，吃饭的时候还说那个姑娘很能吃。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "朋友|peng2 you5",
+            "他|ta1",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "约会|yue1 hui4",
+            "就|jiu4",
+            "迟到|chi2 dao4",
+            "了|le5",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "还|hai2",
+            "说|shuo1",
+            "那个|na4 ge5",
+            "姑娘|gu1 niang5",
+            "很|hen3",
+            "能|neng2",
+            "吃|chi1"
+          ],
+          "spoken": "bu2/shi4/wo3 , shi4/wo3/de5/yi2/ge5/peng2 you5 . ta1/di4/yi1/ci4/yue1 hui4/jiu4/chi2 dao4/le5 , chi1/fan4/de5/shi2 hou5/hai2/shuo1/na4 ge5/gu1 niang5/hen3/neng2/chi1 .",
+          "de": "Nicht ich, ein Freund von mir. Er kam schon beim ersten Date zu spät, und beim Essen hat er auch noch gesagt, die junge Frau könne ganz schön viel essen.",
+          "lit": "Nicht ich, sondern ein Freund von mir. Er ist bei der ersten Verabredung zu spät gekommen, beim Essen hat er noch gesagt, das Mädchen kann sehr viel essen."
+        },
+        {
+          "id": "h4-pc06-07",
+          "who": "xinyi",
+          "zh": "你的朋友真笨。谁喜欢听别人说自己很能吃？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "真|zhen1",
+            "笨|ben4",
+            "谁|shei2",
+            "喜欢|xi3 huan5",
+            "听|ting1",
+            "别人|bie2 ren2",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "很|hen3",
+            "能|neng2",
+            "吃|chi1"
+          ],
+          "spoken": "ni3/de5/peng2 you5/zhen1/ben4 . shei2/xi3 huan5/ting1/bie2 ren2/shuo1/zi4 ji2/hen3/neng2/chi1 ?",
+          "de": "Dein Freund ist wirklich ungeschickt. Wer hört schon gern, dass er viel isst?",
+          "lit": "Dein Freund ist wirklich dumm. Wer hört gern, wie andere sagen, man könne viel essen?"
+        },
+        {
+          "id": "h4-pc06-08",
+          "who": "haoran",
+          "zh": "他不是那个意思！他就是喜欢能吃的姑娘。",
+          "words": [
+            "他|ta1",
+            "不|bu4",
+            "是|shi4",
+            "那个|na4 ge5",
+            "意思|yi4 si5",
+            "他|ta1",
+            "就|jiu4",
+            "是|shi4",
+            "喜欢|xi3 huan5",
+            "能|neng2",
+            "吃|chi1",
+            "的|de5",
+            "姑娘|gu1 niang5"
+          ],
+          "spoken": "ta1/bu2/shi4/na4 ge5/yi4 si5 ! ta1/jiu4/shi4/xi3 huan5/neng2/chi1/de5/gu1 niang5 .",
+          "de": "So hat er das nicht gemeint! Er mag eben junge Frauen, die gern essen.",
+          "lit": "Er meinte nicht das! Er mag eben Mädchen, die viel essen können."
+        },
+        {
+          "id": "h4-pc06-09",
+          "who": "xinyi",
+          "zh": "好，我明白了。你的这个朋友，是不是也很喜欢吃包子？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "明白|ming2 bai5",
+            "了|le5",
+            "你|ni3",
+            "的|de5",
+            "这个|zhe4 ge5",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "也|ye3",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "hao3 , wo3/ming2 bai5/le5 . ni3/de5/zhe4 ge5/peng2 you5 , shi4/bu5/shi4/ye2/hen2/xi3 huan5/chi1/bao1 zi5 ?",
+          "de": "Gut, verstanden. Dieser Freund von dir – isst der zufällig auch gern Baozi?",
+          "lit": "Gut, ich habe verstanden. Dieser Freund von dir, isst der nicht auch sehr gern Baozi?"
+        },
+        {
+          "id": "h4-pc06-10",
+          "who": "haoran",
+          "zh": "这跟包子没有关系。",
+          "words": [
+            "这|zhe4",
+            "跟|gen1",
+            "包子|bao1 zi5",
+            "没有|mei2 you3",
+            "关系|guan1 xi4"
+          ],
+          "spoken": "zhe4/gen1/bao1 zi5/mei2 you3/guan1 xi4 .",
+          "de": "Das hat nichts mit Baozi zu tun."
+        },
+        {
+          "id": "h4-pc06-11",
+          "who": "xinyi",
+          "zh": "好吧。我的建议是，先道歉，再说清楚自己哪儿错了。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "的|de5",
+            "建议|jian4 yi4",
+            "是|shi4",
+            "先|xian1",
+            "道歉|dao4 qian4",
+            "再说|zai4 shuo1",
+            "清楚|qing1 chu5",
+            "自己|zi4 ji3",
+            "哪儿|na3 r5",
+            "错|cuo4",
+            "了|le5"
+          ],
+          "spoken": "hao3/ba5 . wo3/de5/jian4 yi4/shi4 , xian1/dao4 qian4 , zai4 shuo1/qing1 chu5/zi4 ji2/na3 r5/cuo4/le5 .",
+          "de": "Na gut. Mein Vorschlag: erst entschuldigen, dann klar sagen, was man falsch gemacht hat.",
+          "lit": "Na gut. Mein Vorschlag ist, zuerst entschuldigen, dann klar sagen, wo man falsch lag."
+        },
+        {
+          "id": "h4-pc06-12",
+          "who": "haoran",
+          "zh": "然后呢？送鲜花吗？",
+          "words": [
+            "然后|ran2 hou4",
+            "呢|ne5",
+            "送|song4",
+            "鲜花|xian1 hua1",
+            "吗|ma5"
+          ],
+          "spoken": "ran2 hou4/ne5 ? song4/xian1 hua1/ma5 ?",
+          "de": "Und dann? Blumen schenken?",
+          "lit": "Und danach? Frische Blumen schenken?"
+        },
+        {
+          "id": "h4-pc06-13",
+          "who": "xinyi",
+          "zh": "鲜花也可以。要是她喜欢吃，就请她吃美食，再陪她逛逛。",
+          "words": [
+            "鲜花|xian1 hua1",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "要是|yao4 shi5",
+            "她|ta1",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "就|jiu4",
+            "请|qing3",
+            "她|ta1",
+            "吃|chi1",
+            "美食|mei3 shi2",
+            "再|zai4",
+            "陪|pei2",
+            "她|ta1",
+            "逛逛|guang4 guang5"
+          ],
+          "spoken": "xian1 hua1/ye2/ke2 yi3 . yao4 shi5/ta1/xi3 huan5/chi1 , jiu4/qing3/ta1/chi1/mei3 shi2 , zai4/pei2/ta1/guang4 guang5 .",
+          "de": "Blumen gehen auch. Wenn sie gern isst, lad sie zu gutem Essen ein und bummel danach noch ein bisschen mit ihr.",
+          "lit": "Frische Blumen gehen auch. Wenn sie gern isst, dann lad sie zu Leckereien ein und begleite sie noch ein bisschen bummeln."
+        },
+        {
+          "id": "h4-pc06-14",
+          "who": "haoran",
+          "zh": "我知道一条街，那儿有很多北京美食！",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "一|yi1",
+            "条|tiao2",
+            "街|jie1",
+            "那儿|na4 r5",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "北京|bei3 jing1",
+            "美食|mei3 shi2"
+          ],
+          "spoken": "wo3/zhi1 dao4/yi4/tiao2/jie1 , na4 r5/you2/hen3/duo1/bei3 jing1/mei3 shi2 !",
+          "de": "Ich kenne eine Straße, da gibt es viele Pekinger Leckereien!"
+        },
+        {
+          "id": "h4-pc06-15",
+          "who": "xinyi",
+          "zh": "你知道？还是你的朋友知道？",
+          "words": [
+            "你|ni3",
+            "知道|zhi1 dao4",
+            "还是|hai2 shi5",
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "ni3/zhi1 dao4 ? hai2 shi5/ni3/de5/peng2 you5/zhi1 dao4 ?",
+          "de": "Du kennst sie? Oder kennt sie dein Freund?",
+          "lit": "Du weißt es? Oder weiß es dein Freund?"
+        },
+        {
+          "id": "h4-pc06-16",
+          "who": "haoran",
+          "zh": "对，对，我的朋友知道。",
+          "words": [
+            "对|dui4",
+            "对|dui4",
+            "我|wo3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "dui4 , dui4 , wo3/de5/peng2 you5/zhi1 dao4 .",
+          "de": "Ja, ja, mein Freund kennt sie.",
+          "lit": "Richtig, richtig, mein Freund weiß es."
+        },
+        {
+          "id": "h4-pc06-17",
+          "who": "xinyi",
+          "zh": "还有一个建议：别解释手表的事。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "建议|jian4 yi4",
+            "别|bie2",
+            "解释|jie3 shi4",
+            "手表|shou3 biao3",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/jian4 yi4 : bie2/jie3 shi4/shou2 biao3/de5/shi4 .",
+          "de": "Noch ein Vorschlag: Er soll nicht mit der Sache mit der Uhr anfangen.",
+          "lit": "Es gibt noch einen Vorschlag: Erkläre die Sache mit der Uhr nicht."
+        },
+        {
+          "id": "h4-pc06-18",
+          "who": "haoran",
+          "zh": "为什么？那是真的！",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "那|na4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5"
+          ],
+          "spoken": "wei4 shen2 me5 ? na4/shi4/zhen1/de5 !",
+          "de": "Warum nicht? Das stimmt doch!",
+          "lit": "Warum? Das ist wahr!"
+        },
+        {
+          "id": "h4-pc06-19",
+          "who": "xinyi",
+          "zh": "因为没有人会相信。手表快十五分钟，还会迟到，谁会相信？",
+          "words": [
+            "因为|yin1 wei4",
+            "没有|mei2 you3",
+            "人|ren2",
+            "会|hui4",
+            "相信|xiang1 xin4",
+            "手表|shou3 biao3",
+            "快|kuai4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "还|hai2",
+            "会|hui4",
+            "迟到|chi2 dao4",
+            "谁|shei2",
+            "会|hui4",
+            "相信|xiang1 xin4"
+          ],
+          "spoken": "yin1 wei4/mei2 you3/ren2/hui4/xiang1 xin4 . shou2 biao3/kuai4/shi2/wu3/fen1 zhong1 , hai2/hui4/chi2 dao4 , shei2/hui4/xiang1 xin4 ?",
+          "de": "Weil es ihm keiner glaubt. Eine Uhr, die fünfzehn Minuten vorgeht, und trotzdem zu spät – wer glaubt das schon?",
+          "lit": "Weil niemand es glauben wird. Die Uhr ist fünfzehn Minuten schnell, und man kommt noch zu spät, wer würde das glauben?"
+        },
+        {
+          "id": "h4-pc06-20",
+          "who": "haoran",
+          "zh": "嗯，你说得对。",
+          "words": [
+            "嗯|ng4",
+            "你|ni3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4"
+          ],
+          "spoken": "ng4 , ni3/shuo1/de5/dui4 .",
+          "de": "Hm, da hast du recht.",
+          "lit": "Hm, du sagst es richtig."
+        },
+        {
+          "id": "h4-pc06-21",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。大家要是有好主意，就告诉浩然吧。他的朋友很需要。",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "大家|da4 jia1",
+            "要是|yao4 shi5",
+            "有|you3",
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "浩然|hao4 ran2",
+            "吧|ba5",
+            "他|ta1",
+            "的|de5",
+            "朋友|peng2 you5",
+            "很|hen3",
+            "需要|xu1 yao4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . da4 jia1/yao4 shi5/you2/hao2/zhu3 yi5 , jiu4/gao4 su5/hao4 ran2/ba5 . ta1/de5/peng2 you5/hen3/xu1 yao4 .",
+          "de": "Gut, das war es für heute. Wenn ihr gute Ideen habt, sagt sie Haoran. Sein Freund kann sie gut gebrauchen.",
+          "lit": "Gut, heute bis hierher. Wenn alle gute Ideen haben, dann sagt sie Haoran. Sein Freund braucht sie sehr."
+        },
+        {
+          "id": "h4-pc06-22",
+          "who": "haoran",
+          "zh": "谢谢大家！我的朋友也谢谢大家。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "我|wo3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "也|ye3",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "xie4 xie5/da4 jia1 ! wo3/de5/peng2 you5/ye3/xie4 xie5/da4 jia1 .",
+          "de": "Danke euch allen! Mein Freund dankt euch auch.",
+          "lit": "Danke allen! Mein Freund dankt auch allen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist heute anders als sonst?",
+          "options": [
+            "Haoran ist pünktlich.",
+            "Xinyi kommt zu spät.",
+            "Der Podcast beginnt später."
+          ],
+          "answer": 0,
+          "at": "h4-pc06-01"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc06-06",
+          "at": "h4-pc06-08",
+          "q": {
+            "id": "h4-pc06-q1",
+            "zh": "浩然的朋友第一次约会怎么了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "朋友|peng2 you5",
+              "第|di4",
+              "一|yi1",
+              "次|ci4",
+              "约会|yue1 hui4",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/de5/peng2 you5/di4/yi1/ci4/yue1 hui4/zen3 me5/le5 ?",
+            "de": "Was ist beim ersten Date von Haorans Freund passiert?"
+          },
+          "options": [
+            {
+              "id": "h4-pc06-q1a",
+              "zh": "他迟到了，还说那个姑娘很能吃。",
+              "words": [
+                "他|ta1",
+                "迟到|chi2 dao4",
+                "了|le5",
+                "还|hai2",
+                "说|shuo1",
+                "那个|na4 ge5",
+                "姑娘|gu1 niang5",
+                "很|hen3",
+                "能|neng2",
+                "吃|chi1"
+              ],
+              "spoken": "ta1/chi2 dao4/le5 , hai2/shuo1/na4 ge5/gu1 niang5/hen3/neng2/chi1 .",
+              "de": "Er kam zu spät und sagte, die junge Frau könne viel essen."
+            },
+            {
+              "id": "h4-pc06-q1b",
+              "zh": "他忘了带钱。",
+              "words": [
+                "他|ta1",
+                "忘|wang4",
+                "了|le5",
+                "带|dai4",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/wang4/le5/dai4/qian2 .",
+              "de": "Er hat vergessen, Geld mitzunehmen."
+            },
+            {
+              "id": "h4-pc06-q1c",
+              "zh": "他买错了鲜花。",
+              "words": [
+                "他|ta1",
+                "买|mai3",
+                "错|cuo4",
+                "了|le5",
+                "鲜花|xian1 hua1"
+              ],
+              "spoken": "ta1/mai3/cuo4/le5/xian1 hua1 .",
+              "de": "Er hat die falschen Blumen gekauft."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h4-pc06-09"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc06-08",
+          "at": "h4-pc06-10",
+          "q": {
+            "id": "h4-pc06-q2",
+            "zh": "欣怡为什么问浩然的朋友是不是喜欢吃包子？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "问|wen4",
+              "浩然|hao4 ran2",
+              "的|de5",
+              "朋友|peng2 you5",
+              "是|shi4",
+              "不|bu4",
+              "是|shi4",
+              "喜欢|xi3 huan5",
+              "吃|chi1",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/wen4/hao4 ran2/de5/peng2 you5/shi4/bu5/shi4/xi3 huan5/chi1/bao1 zi5 ?",
+            "de": "Warum fragt Xinyi, ob Haorans Freund gern Baozi isst?"
+          },
+          "options": [
+            {
+              "id": "h4-pc06-q2a",
+              "zh": "她知道这个朋友就是浩然。",
+              "words": [
+                "她|ta1",
+                "知道|zhi1 dao4",
+                "这个|zhe4 ge5",
+                "朋友|peng2 you5",
+                "就|jiu4",
+                "是|shi4",
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "ta1/zhi1 dao4/zhe4 ge5/peng2 you5/jiu4/shi4/hao4 ran2 .",
+              "de": "Sie weiß, dass dieser Freund Haoran selbst ist."
+            },
+            {
+              "id": "h4-pc06-q2b",
+              "zh": "她想请他吃包子。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "请|qing3",
+                "他|ta1",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/xiang2/qing3/ta1/chi1/bao1 zi5 .",
+              "de": "Sie will ihn zu Baozi einladen."
+            },
+            {
+              "id": "h4-pc06-q2c",
+              "zh": "她觉得送包子是好的道歉。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "送|song4",
+                "包子|bao1 zi5",
+                "是|shi4",
+                "好|hao3",
+                "的|de5",
+                "道歉|dao4 qian4"
+              ],
+              "spoken": "ta1/jue2 de5/song4/bao1 zi5/shi4/hao3/de5/dao4 qian4 .",
+              "de": "Sie findet Baozi eine gute Entschuldigung."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was rät Xinyi, wenn die junge Frau gern isst?",
+          "options": [
+            "sie zu gutem Essen einladen und danach mit ihr bummeln",
+            "ihr Schokolade schicken",
+            "ihr einen Brief schreiben"
+          ],
+          "answer": 0,
+          "at": "h4-pc06-13"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc06-13",
+          "gap": 13,
+          "wrong": [
+            "道歉|dao4 qian4",
+            "保证|bao3 zheng4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc06-02",
+            "h4-pc06-07",
+            "h4-pc06-14",
+            "h4-pc06-20"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc06-17",
+            "h4-pc06-18",
+            "h4-pc06-19"
+          ]
+        },
+        {
+          "q": "Warum soll der Freund nichts von der Uhr erzählen?",
+          "options": [
+            "Weil es ihm niemand glaubt.",
+            "Weil die Uhr kaputt ist.",
+            "Weil die junge Frau Uhren nicht mag."
+          ],
+          "answer": 0,
+          "at": "h4-pc06-19"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "道歉|dao4 qian4",
+            "建议|jian4 yi4",
+            "美食|mei3 shi2",
+            "鲜花|xian1 hua1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }
