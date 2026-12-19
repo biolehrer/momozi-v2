@@ -5611,6 +5611,1178 @@
           "after": "h4-l24"
         }
       ]
+    },
+    {
+      "id": "h4-u06",
+      "title": "Haoran ist verliebt",
+      "icon": "heart",
+      "goal": "Du lernst, Menschen zu beschreiben, jemanden einzuladen, Missverständnisse zu klären, dich zu entschuldigen und über Gefühle zu sprechen.",
+      "lessons": [
+        {
+          "id": "h4-l25",
+          "title": "Lenas Badmintonpartnerin",
+          "goal": "Du kannst Menschen und ihr Wesen beschreiben, im Gespräch mit 啊 und 嗯 reagieren und sagen: sowohl … als auch.",
+          "scene": "Lena bringt ihre Badmintonpartnerin mit. Haoran ist auf einmal sehr still.",
+          "kind": "neu",
+          "words": [
+            "姑娘|gu1 niang5",
+            "活泼|huo2 po1",
+            "幽默|you1 mo4",
+            "帅|shuai4",
+            "害羞|hai4 xiu1",
+            "啊|a1",
+            "嗯|ng4",
+            "脾气|pi2 qi5",
+            "年龄|nian2 ling2",
+            "小伙子|xiao3 huo3 zi5",
+            "男士|nan2 shi4",
+            "既|ji4"
+          ],
+          "extra": [
+            "宋|song4",
+            "晓雨|xiao3 yu3"
+          ],
+          "grammar": [
+            "h4-g120",
+            "h4-g121"
+          ],
+          "sentences": [
+            "h4-l25-s01",
+            "h4-l25-s02",
+            "h4-l25-s03",
+            "h4-l25-s04",
+            "h4-l25-s08",
+            "h4-l25-s09",
+            "h4-l25-s10",
+            "h4-l25-s11",
+            "h4-l25-s15",
+            "h4-l25-s16",
+            "h4-l25-s17",
+            "h4-l25-s18",
+            "h4-l25-s21",
+            "h4-l25-s22",
+            "h4-l25-s23",
+            "h4-l25-s24",
+            "h4-l25-s29",
+            "h4-l25-s30",
+            "h4-l25-s31",
+            "h4-l25-s32",
+            "h4-l25-s35",
+            "h4-l25-s36",
+            "h4-l25-s37"
+          ],
+          "practice": [
+            "h4-l25-s05",
+            "h4-l25-s06",
+            "h4-l25-s07",
+            "h4-l25-s12",
+            "h4-l25-s13",
+            "h4-l25-s14",
+            "h4-l25-s19",
+            "h4-l25-s20",
+            "h4-l25-s25",
+            "h4-l25-s26",
+            "h4-l25-s27",
+            "h4-l25-s28",
+            "h4-l25-s33",
+            "h4-l25-s34",
+            "h4-l25-s38",
+            "h4-l25-s39",
+            "h4-l25-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l25-v01",
+            "h4-l25-v02",
+            "h4-l25-v03"
+          ],
+          "write": [
+            "兄弟|xiong1 di4",
+            "家庭|jia1 ting2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l25-s21",
+              "gap": 2,
+              "wrong": [
+                "年龄|nian2 ling2",
+                "姑娘|gu1 niang5"
+              ]
+            },
+            {
+              "s": "h4-l25-s24",
+              "gap": 2,
+              "wrong": [
+                "年龄|nian2 ling2",
+                "脾气|pi2 qi5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "姑娘|gu1 niang5",
+                "活泼|huo2 po1"
+              ],
+              "extra": [
+                "宋|song4",
+                "晓雨|xiao3 yu3"
+              ],
+              "sentences": [
+                "h4-l25-s01",
+                "h4-l25-s02",
+                "h4-l25-s03",
+                "h4-l25-s04"
+              ],
+              "practice": [
+                "h4-l25-s05",
+                "h4-l25-s06",
+                "h4-l25-s07"
+              ]
+            },
+            {
+              "words": [
+                "幽默|you1 mo4",
+                "帅|shuai4",
+                "害羞|hai4 xiu1"
+              ],
+              "sentences": [
+                "h4-l25-s08",
+                "h4-l25-s09",
+                "h4-l25-s10",
+                "h4-l25-s11"
+              ],
+              "practice": [
+                "h4-l25-s12",
+                "h4-l25-s13",
+                "h4-l25-s14"
+              ]
+            },
+            {
+              "words": [
+                "啊|a1",
+                "嗯|ng4"
+              ],
+              "grammar": [
+                "h4-g120"
+              ],
+              "sentences": [
+                "h4-l25-s15",
+                "h4-l25-s16",
+                "h4-l25-s17",
+                "h4-l25-s18"
+              ],
+              "practice": [
+                "h4-l25-s19",
+                "h4-l25-s20"
+              ]
+            },
+            {
+              "words": [
+                "脾气|pi2 qi5",
+                "年龄|nian2 ling2",
+                "小伙子|xiao3 huo3 zi5",
+                "男士|nan2 shi4"
+              ],
+              "sentences": [
+                "h4-l25-s21",
+                "h4-l25-s22",
+                "h4-l25-s23",
+                "h4-l25-s24"
+              ],
+              "practice": [
+                "h4-l25-s25",
+                "h4-l25-s26",
+                "h4-l25-s27",
+                "h4-l25-s28"
+              ]
+            },
+            {
+              "words": [
+                "既|ji4"
+              ],
+              "grammar": [
+                "h4-g121"
+              ],
+              "sentences": [
+                "h4-l25-s29",
+                "h4-l25-s30",
+                "h4-l25-s31",
+                "h4-l25-s32"
+              ],
+              "practice": [
+                "h4-l25-s33",
+                "h4-l25-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l25-s35",
+                "h4-l25-s36",
+                "h4-l25-s37"
+              ],
+              "practice": [
+                "h4-l25-s38",
+                "h4-l25-s39",
+                "h4-l25-s40"
+              ],
+              "variants": [
+                "h4-l25-v01",
+                "h4-l25-v02",
+                "h4-l25-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l26",
+          "title": "Die erste Verabredung",
+          "goal": "Du kannst jemanden einladen, sagen, ob du dich etwas traust, und mit 要是 sagen, was dann passiert.",
+          "scene": "Haoran hat eine Verabredung und fragt Lena und Xinyi um Rat.",
+          "kind": "neu",
+          "words": [
+            "约会|yue1 hui4",
+            "约|yue1",
+            "邀请|yao1 qing3",
+            "空|kong4",
+            "敢|gan3",
+            "勇敢|yong3 gan3",
+            "浪漫|lang4 man4",
+            "鲜花|xian1 hua1",
+            "巧克力|qiao3 ke4 li4",
+            "主意|zhu3 yi5",
+            "要是|yao4 shi5",
+            "答应|da1 ying5"
+          ],
+          "grammar": [
+            "h4-g122",
+            "h4-g123"
+          ],
+          "sentences": [
+            "h4-l26-s01",
+            "h4-l26-s02",
+            "h4-l26-s03",
+            "h4-l26-s04",
+            "h4-l26-s09",
+            "h4-l26-s10",
+            "h4-l26-s11",
+            "h4-l26-s12",
+            "h4-l26-s17",
+            "h4-l26-s18",
+            "h4-l26-s19",
+            "h4-l26-s20",
+            "h4-l26-s25",
+            "h4-l26-s26",
+            "h4-l26-s27",
+            "h4-l26-s28",
+            "h4-l26-s33",
+            "h4-l26-s34",
+            "h4-l26-s35",
+            "h4-l26-s36"
+          ],
+          "practice": [
+            "h4-l26-s05",
+            "h4-l26-s06",
+            "h4-l26-s07",
+            "h4-l26-s08",
+            "h4-l26-s13",
+            "h4-l26-s14",
+            "h4-l26-s15",
+            "h4-l26-s16",
+            "h4-l26-s21",
+            "h4-l26-s22",
+            "h4-l26-s23",
+            "h4-l26-s24",
+            "h4-l26-s29",
+            "h4-l26-s30",
+            "h4-l26-s31",
+            "h4-l26-s32",
+            "h4-l26-s37",
+            "h4-l26-s38",
+            "h4-l26-s39",
+            "h4-l26-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l26-v01",
+            "h4-l26-v02",
+            "h4-l26-v03"
+          ],
+          "write": [
+            "气温|qi4 wen1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l26-s09",
+              "gap": 2,
+              "wrong": [
+                "空|kong4",
+                "约|yue1"
+              ]
+            },
+            {
+              "s": "h4-l26-s17",
+              "gap": 7,
+              "wrong": [
+                "鲜花|xian1 hua1",
+                "巧克力|qiao3 ke4 li4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "约会|yue1 hui4",
+                "约|yue1",
+                "邀请|yao1 qing3",
+                "空|kong4"
+              ],
+              "sentences": [
+                "h4-l26-s01",
+                "h4-l26-s02",
+                "h4-l26-s03",
+                "h4-l26-s04"
+              ],
+              "practice": [
+                "h4-l26-s05",
+                "h4-l26-s06",
+                "h4-l26-s07",
+                "h4-l26-s08"
+              ]
+            },
+            {
+              "words": [
+                "敢|gan3",
+                "勇敢|yong3 gan3"
+              ],
+              "grammar": [
+                "h4-g122"
+              ],
+              "sentences": [
+                "h4-l26-s09",
+                "h4-l26-s10",
+                "h4-l26-s11",
+                "h4-l26-s12"
+              ],
+              "practice": [
+                "h4-l26-s13",
+                "h4-l26-s14",
+                "h4-l26-s15",
+                "h4-l26-s16"
+              ]
+            },
+            {
+              "words": [
+                "浪漫|lang4 man4",
+                "鲜花|xian1 hua1",
+                "巧克力|qiao3 ke4 li4",
+                "主意|zhu3 yi5"
+              ],
+              "sentences": [
+                "h4-l26-s17",
+                "h4-l26-s18",
+                "h4-l26-s19",
+                "h4-l26-s20"
+              ],
+              "practice": [
+                "h4-l26-s21",
+                "h4-l26-s22",
+                "h4-l26-s23",
+                "h4-l26-s24"
+              ]
+            },
+            {
+              "words": [
+                "要是|yao4 shi5"
+              ],
+              "grammar": [
+                "h4-g123"
+              ],
+              "sentences": [
+                "h4-l26-s25",
+                "h4-l26-s26",
+                "h4-l26-s27",
+                "h4-l26-s28"
+              ],
+              "practice": [
+                "h4-l26-s29",
+                "h4-l26-s30",
+                "h4-l26-s31",
+                "h4-l26-s32"
+              ]
+            },
+            {
+              "words": [
+                "答应|da1 ying5"
+              ],
+              "sentences": [
+                "h4-l26-s33",
+                "h4-l26-s34",
+                "h4-l26-s35",
+                "h4-l26-s36"
+              ],
+              "practice": [
+                "h4-l26-s37",
+                "h4-l26-s38",
+                "h4-l26-s39",
+                "h4-l26-s40"
+              ],
+              "variants": [
+                "h4-l26-v01",
+                "h4-l26-v02",
+                "h4-l26-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv06",
+          "title": "Einfach anrufen",
+          "goal": "Du spielst Lena und machst Haoran Mut, Xiaoyu einzuladen.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l27",
+          "title": "Ein Missverständnis",
+          "goal": "Du kannst ein Missverständnis erklären, über Ärger und Enttäuschung sprechen und mit Fragen etwas Festes sagen.",
+          "scene": "Haoran kommt zu spät und sagt etwas Falsches. Sie ist verärgert.",
+          "kind": "neu",
+          "words": [
+            "误会|wu4 hui4",
+            "解释|jie3 shi4",
+            "故意|gu4 yi4",
+            "老是|lao3 shi4",
+            "伤心|shang1 xin1",
+            "失望|shi1 wang4",
+            "后悔|hou4 hui3",
+            "笨|ben4",
+            "气|qi4",
+            "烦|fan2",
+            "讨厌|tao3 yan4"
+          ],
+          "grammar": [
+            "h4-g124"
+          ],
+          "sentences": [
+            "h4-l27-s01",
+            "h4-l27-s02",
+            "h4-l27-s03",
+            "h4-l27-s04",
+            "h4-l27-s05",
+            "h4-l27-s09",
+            "h4-l27-s10",
+            "h4-l27-s11",
+            "h4-l27-s12",
+            "h4-l27-s17",
+            "h4-l27-s18",
+            "h4-l27-s19",
+            "h4-l27-s20",
+            "h4-l27-s25",
+            "h4-l27-s26",
+            "h4-l27-s27",
+            "h4-l27-s28",
+            "h4-l27-s33",
+            "h4-l27-s34",
+            "h4-l27-s35",
+            "h4-l27-s36"
+          ],
+          "practice": [
+            "h4-l27-s06",
+            "h4-l27-s07",
+            "h4-l27-s08",
+            "h4-l27-s13",
+            "h4-l27-s14",
+            "h4-l27-s15",
+            "h4-l27-s16",
+            "h4-l27-s21",
+            "h4-l27-s22",
+            "h4-l27-s23",
+            "h4-l27-s24",
+            "h4-l27-s29",
+            "h4-l27-s30",
+            "h4-l27-s31",
+            "h4-l27-s32",
+            "h4-l27-s37",
+            "h4-l27-s38",
+            "h4-l27-s39",
+            "h4-l27-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l27-v01",
+            "h4-l27-v02"
+          ],
+          "write": [
+            "吹|chui1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l27-s26",
+              "gap": 2,
+              "wrong": [
+                "后悔|hou4 hui3",
+                "解释|jie3 shi4"
+              ]
+            },
+            {
+              "s": "h4-l27-s03",
+              "gap": 2,
+              "wrong": [
+                "故意|gu4 yi4",
+                "老是|lao3 shi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "误会|wu4 hui4",
+                "解释|jie3 shi4",
+                "故意|gu4 yi4",
+                "老是|lao3 shi4"
+              ],
+              "sentences": [
+                "h4-l27-s01",
+                "h4-l27-s02",
+                "h4-l27-s03",
+                "h4-l27-s04",
+                "h4-l27-s05"
+              ],
+              "practice": [
+                "h4-l27-s06",
+                "h4-l27-s07",
+                "h4-l27-s08"
+              ]
+            },
+            {
+              "words": [
+                "伤心|shang1 xin1",
+                "失望|shi1 wang4",
+                "后悔|hou4 hui3"
+              ],
+              "sentences": [
+                "h4-l27-s09",
+                "h4-l27-s10",
+                "h4-l27-s11",
+                "h4-l27-s12"
+              ],
+              "practice": [
+                "h4-l27-s13",
+                "h4-l27-s14",
+                "h4-l27-s15",
+                "h4-l27-s16"
+              ]
+            },
+            {
+              "words": [
+                "笨|ben4"
+              ],
+              "grammar": [
+                "h4-g124"
+              ],
+              "sentences": [
+                "h4-l27-s17",
+                "h4-l27-s18",
+                "h4-l27-s19",
+                "h4-l27-s20"
+              ],
+              "practice": [
+                "h4-l27-s21",
+                "h4-l27-s22",
+                "h4-l27-s23",
+                "h4-l27-s24"
+              ]
+            },
+            {
+              "words": [
+                "气|qi4",
+                "烦|fan2",
+                "讨厌|tao3 yan4"
+              ],
+              "sentences": [
+                "h4-l27-s25",
+                "h4-l27-s26",
+                "h4-l27-s27",
+                "h4-l27-s28"
+              ],
+              "practice": [
+                "h4-l27-s29",
+                "h4-l27-s30",
+                "h4-l27-s31",
+                "h4-l27-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l27-s33",
+                "h4-l27-s34",
+                "h4-l27-s35",
+                "h4-l27-s36"
+              ],
+              "practice": [
+                "h4-l27-s37",
+                "h4-l27-s38",
+                "h4-l27-s39",
+                "h4-l27-s40"
+              ],
+              "variants": [
+                "h4-l27-v01",
+                "h4-l27-v02"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st06",
+          "title": "Die richtige Zeit",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr06",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Lenas Badmintonpartnerin“, „Die erste Verabredung“ und „Ein Missverständnis“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l28",
+          "title": "Sich entschuldigen",
+          "goal": "Du kannst dich entschuldigen, etwas versprechen, Vorschläge machen und über Sorgen sprechen.",
+          "scene": "Haoran will sich entschuldigen. Xinyi hat eine Idee.",
+          "kind": "neu",
+          "words": [
+            "道歉|dao4 qian4",
+            "抱歉|bao4 qian4",
+            "原谅|yuan2 liang4",
+            "保证|bao3 zheng4",
+            "建议|jian4 yi4",
+            "再说|zai4 shuo1",
+            "陪|pei2",
+            "美食|mei3 shi2",
+            "内心|nei4 xin1",
+            "烦恼|fan2 nao3"
+          ],
+          "grammar": [
+            "h4-g125"
+          ],
+          "sentences": [
+            "h4-l28-s01",
+            "h4-l28-s02",
+            "h4-l28-s03",
+            "h4-l28-s04",
+            "h4-l28-s09",
+            "h4-l28-s10",
+            "h4-l28-s11",
+            "h4-l28-s17",
+            "h4-l28-s18",
+            "h4-l28-s19",
+            "h4-l28-s20",
+            "h4-l28-s25",
+            "h4-l28-s26",
+            "h4-l28-s27",
+            "h4-l28-s28",
+            "h4-l28-s33",
+            "h4-l28-s34",
+            "h4-l28-s35"
+          ],
+          "practice": [
+            "h4-l28-s05",
+            "h4-l28-s06",
+            "h4-l28-s07",
+            "h4-l28-s08",
+            "h4-l28-s12",
+            "h4-l28-s13",
+            "h4-l28-s14",
+            "h4-l28-s15",
+            "h4-l28-s16",
+            "h4-l28-s21",
+            "h4-l28-s22",
+            "h4-l28-s23",
+            "h4-l28-s24",
+            "h4-l28-s29",
+            "h4-l28-s30",
+            "h4-l28-s31",
+            "h4-l28-s32",
+            "h4-l28-s36",
+            "h4-l28-s37",
+            "h4-l28-s38",
+            "h4-l28-s39",
+            "h4-l28-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l28-v01",
+            "h4-l28-v02"
+          ],
+          "write": [
+            "汤|tang1",
+            "味道|wei4 dao4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l28-s03",
+              "gap": 4,
+              "wrong": [
+                "道歉|dao4 qian4",
+                "抱歉|bao4 qian4"
+              ]
+            },
+            {
+              "s": "h4-l28-s01",
+              "gap": 4,
+              "wrong": [
+                "原谅|yuan2 liang4",
+                "抱歉|bao4 qian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "道歉|dao4 qian4",
+                "抱歉|bao4 qian4",
+                "原谅|yuan2 liang4"
+              ],
+              "sentences": [
+                "h4-l28-s01",
+                "h4-l28-s02",
+                "h4-l28-s03",
+                "h4-l28-s04"
+              ],
+              "practice": [
+                "h4-l28-s05",
+                "h4-l28-s06",
+                "h4-l28-s07",
+                "h4-l28-s08"
+              ]
+            },
+            {
+              "words": [
+                "保证|bao3 zheng4"
+              ],
+              "grammar": [
+                "h4-g125"
+              ],
+              "sentences": [
+                "h4-l28-s09",
+                "h4-l28-s10",
+                "h4-l28-s11"
+              ],
+              "practice": [
+                "h4-l28-s12",
+                "h4-l28-s13",
+                "h4-l28-s14",
+                "h4-l28-s15",
+                "h4-l28-s16"
+              ]
+            },
+            {
+              "words": [
+                "建议|jian4 yi4",
+                "再说|zai4 shuo1",
+                "陪|pei2",
+                "美食|mei3 shi2"
+              ],
+              "sentences": [
+                "h4-l28-s17",
+                "h4-l28-s18",
+                "h4-l28-s19",
+                "h4-l28-s20"
+              ],
+              "practice": [
+                "h4-l28-s21",
+                "h4-l28-s22",
+                "h4-l28-s23",
+                "h4-l28-s24"
+              ]
+            },
+            {
+              "words": [
+                "内心|nei4 xin1",
+                "烦恼|fan2 nao3"
+              ],
+              "sentences": [
+                "h4-l28-s25",
+                "h4-l28-s26",
+                "h4-l28-s27",
+                "h4-l28-s28"
+              ],
+              "practice": [
+                "h4-l28-s29",
+                "h4-l28-s30",
+                "h4-l28-s31",
+                "h4-l28-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l28-s33",
+                "h4-l28-s34",
+                "h4-l28-s35"
+              ],
+              "practice": [
+                "h4-l28-s36",
+                "h4-l28-s37",
+                "h4-l28-s38",
+                "h4-l28-s39",
+                "h4-l28-s40"
+              ],
+              "variants": [
+                "h4-l28-v01",
+                "h4-l28-v02"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc06",
+          "title": "Ein Freund von mir",
+          "goal": "Du hörst, wie Haoran für einen Freund um Rat fragt, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l29",
+          "title": "Nicht mehr „nächstes Jahr“",
+          "goal": "Du kannst über Gefühle, Liebe und Glück sprechen und sagen, was dich froh macht.",
+          "scene": "Haorans Mutter ruft an. Diesmal hat Haoran eine andere Antwort.",
+          "kind": "neu",
+          "words": [
+            "心情|xin1 qing2",
+            "愉快|yu2 kuai4",
+            "感觉|gan3 jue2",
+            "心|xin1",
+            "使|shi3",
+            "爱情|ai4 qing2",
+            "感情|gan3 qing2",
+            "幸福|xing4 fu2",
+            "羡慕|xian4 mu4",
+            "永远|yong3 yuan3",
+            "一生|yi4 sheng1",
+            "真正|zhen1 zheng4"
+          ],
+          "grammar": [
+            "h4-g126",
+            "h4-g127"
+          ],
+          "sentences": [
+            "h4-l29-s01",
+            "h4-l29-s02",
+            "h4-l29-s03",
+            "h4-l29-s04",
+            "h4-l29-s09",
+            "h4-l29-s10",
+            "h4-l29-s11",
+            "h4-l29-s12",
+            "h4-l29-s17",
+            "h4-l29-s18",
+            "h4-l29-s19",
+            "h4-l29-s25",
+            "h4-l29-s26",
+            "h4-l29-s27",
+            "h4-l29-s28",
+            "h4-l29-s33",
+            "h4-l29-s34",
+            "h4-l29-s35",
+            "h4-l29-s36"
+          ],
+          "practice": [
+            "h4-l29-s05",
+            "h4-l29-s06",
+            "h4-l29-s07",
+            "h4-l29-s08",
+            "h4-l29-s13",
+            "h4-l29-s14",
+            "h4-l29-s15",
+            "h4-l29-s16",
+            "h4-l29-s20",
+            "h4-l29-s21",
+            "h4-l29-s22",
+            "h4-l29-s23",
+            "h4-l29-s24",
+            "h4-l29-s29",
+            "h4-l29-s30",
+            "h4-l29-s31",
+            "h4-l29-s32",
+            "h4-l29-s37",
+            "h4-l29-s38",
+            "h4-l29-s39",
+            "h4-l29-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l29-v01",
+            "h4-l29-v02",
+            "h4-l29-v03"
+          ],
+          "write": [
+            "摄氏度|she4 shi4 du4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l29-s25",
+              "gap": 2,
+              "wrong": [
+                "幸福|xing4 fu2",
+                "愉快|yu2 kuai4"
+              ]
+            },
+            {
+              "s": "h4-l29-s18",
+              "gap": 2,
+              "wrong": [
+                "心情|xin1 qing2",
+                "爱情|ai4 qing2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "心情|xin1 qing2",
+                "愉快|yu2 kuai4",
+                "感觉|gan3 jue2",
+                "心|xin1"
+              ],
+              "sentences": [
+                "h4-l29-s01",
+                "h4-l29-s02",
+                "h4-l29-s03",
+                "h4-l29-s04"
+              ],
+              "practice": [
+                "h4-l29-s05",
+                "h4-l29-s06",
+                "h4-l29-s07",
+                "h4-l29-s08"
+              ]
+            },
+            {
+              "words": [
+                "使|shi3"
+              ],
+              "grammar": [
+                "h4-g126"
+              ],
+              "sentences": [
+                "h4-l29-s09",
+                "h4-l29-s10",
+                "h4-l29-s11",
+                "h4-l29-s12"
+              ],
+              "practice": [
+                "h4-l29-s13",
+                "h4-l29-s14",
+                "h4-l29-s15",
+                "h4-l29-s16"
+              ]
+            },
+            {
+              "words": [
+                "爱情|ai4 qing2",
+                "感情|gan3 qing2",
+                "幸福|xing4 fu2"
+              ],
+              "grammar": [
+                "h4-g127"
+              ],
+              "sentences": [
+                "h4-l29-s17",
+                "h4-l29-s18",
+                "h4-l29-s19"
+              ],
+              "practice": [
+                "h4-l29-s20",
+                "h4-l29-s21",
+                "h4-l29-s22",
+                "h4-l29-s23",
+                "h4-l29-s24"
+              ]
+            },
+            {
+              "words": [
+                "羡慕|xian4 mu4",
+                "永远|yong3 yuan3",
+                "一生|yi4 sheng1",
+                "真正|zhen1 zheng4"
+              ],
+              "sentences": [
+                "h4-l29-s25",
+                "h4-l29-s26",
+                "h4-l29-s27",
+                "h4-l29-s28"
+              ],
+              "practice": [
+                "h4-l29-s29",
+                "h4-l29-s30",
+                "h4-l29-s31",
+                "h4-l29-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l29-s33",
+                "h4-l29-s34",
+                "h4-l29-s35",
+                "h4-l29-s36"
+              ],
+              "practice": [
+                "h4-l29-s37",
+                "h4-l29-s38",
+                "h4-l29-s39",
+                "h4-l29-s40"
+              ],
+              "variants": [
+                "h4-l29-v01",
+                "h4-l29-v02",
+                "h4-l29-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t06",
+          "title": "Test: Haoran ist verliebt",
+          "goal": "Du zeigst, dass du Menschen beschreiben, dich entschuldigen und Sätze mit 既 … 又 …, 敢, 要是 und 再也不 bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l25-s03",
+            "h4-l25-s10",
+            "h4-l25-s17",
+            "h4-l25-s22",
+            "h4-l25-s29",
+            "h4-l25-s31",
+            "h4-l26-s04",
+            "h4-l26-s09",
+            "h4-l26-s12",
+            "h4-l26-s20",
+            "h4-l26-s26",
+            "h4-l26-s34",
+            "h4-l27-s03",
+            "h4-l27-s11",
+            "h4-l27-s17",
+            "h4-l27-s19",
+            "h4-l27-s26",
+            "h4-l27-s33",
+            "h4-l28-s02",
+            "h4-l28-s09",
+            "h4-l28-s17",
+            "h4-l28-s26",
+            "h4-l29-s01",
+            "h4-l29-s09",
+            "h4-l29-s18",
+            "h4-l29-s27",
+            "h4-l29-s35"
+          ],
+          "write": [
+            "兄弟|xiong1 di4",
+            "家庭|jia1 ting2",
+            "气温|qi4 wen1",
+            "吹|chui1",
+            "汤|tang1",
+            "味道|wei4 dao4",
+            "摄氏度|she4 shi4 du4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l25-s03",
+                "h4-l25-s10",
+                "h4-l25-s17",
+                "h4-l25-s22",
+                "h4-l25-s29",
+                "h4-l25-s31",
+                "h4-l26-s04"
+              ]
+            },
+            {
+              "review": [
+                "h4-l26-s09",
+                "h4-l26-s12",
+                "h4-l26-s20",
+                "h4-l26-s26",
+                "h4-l26-s34",
+                "h4-l27-s03",
+                "h4-l27-s11"
+              ]
+            },
+            {
+              "review": [
+                "h4-l27-s17",
+                "h4-l27-s19",
+                "h4-l27-s26",
+                "h4-l27-s33",
+                "h4-l28-s02",
+                "h4-l28-s09",
+                "h4-l28-s17"
+              ]
+            },
+            {
+              "review": [
+                "h4-l28-s26",
+                "h4-l29-s01",
+                "h4-l29-s09",
+                "h4-l29-s18",
+                "h4-l29-s27",
+                "h4-l29-s35"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-cv06-zeichen",
+          "after": "h4-cv06"
+        },
+        {
+          "id": "h4-u06-zeichen",
+          "after": "h4-l29"
+        }
+      ]
     }
   ]
 }

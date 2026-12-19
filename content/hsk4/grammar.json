@@ -1102,6 +1102,288 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g120",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 267",
+      "title": "Ah und hm: 啊 (ā), 嗯",
+      "summary": "啊 (ā) vorn im Satz ist ein Ausruf der Überraschung: 啊，这么多人在打羽毛球！ Oh, so viele Leute spielen Badminton! 嗯 (ǹg) heißt im Gespräch „mhm, ja“: 嗯，晓雨说得对。",
+      "explain": [
+        "Als Ausruf steht 啊 (ā) allein am Satzanfang, danach ein Komma. Der Ton folgt dem Gefühl; bei Überraschung klingt es hoch und gerade, so steht es auch im Wörterbuch: ā.",
+        "Am Satzende kennst du das leichte a aus Lektion {lektion:h2-g22}. Es macht den Satz weicher: 你的球打得不错啊 (nǐ de qiú dǎ de búcuò a)!",
+        "嗯 (ǹg) zeigt, dass man zuhört oder zustimmt, wie „mhm“ oder „ja“. Man spricht es mit geschlossenem Mund, fast wie ein kurzes „mm“."
+      ],
+      "patterns": [
+        {
+          "form": "啊 (ā)，…",
+          "de": "oh!, ach! (Überraschung)"
+        },
+        {
+          "form": "嗯 (ǹg)，…",
+          "de": "mhm, ja (Zustimmung)"
+        }
+      ],
+      "examples": [
+        "h4-l25-s15",
+        "h4-l25-s16",
+        "h4-l25-s17",
+        "h4-l25-s18"
+      ],
+      "pitfalls": [
+        "Solche Ausrufe gehören ins Gespräch. In einem Brief oder Bericht stehen sie nur, wenn jemand wörtlich zitiert wird."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g121",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 311",
+      "title": "Sowohl … als auch: 既 … 又 …",
+      "summary": "既 … 又 … (jì … yòu …) heißt „sowohl … als auch …“, „… und zugleich …“: 晓雨既活泼又幽默。 Xiaoyu ist lebhaft und witzig zugleich.",
+      "explain": [
+        "Beide Teile gelten für dasselbe Subjekt. Das Subjekt steht vorn, 既 und 又 stehen direkt vor den Adjektiven oder Verben: 这家饭馆的菜既好吃又便宜。",
+        "Statt 又 steht oft 也, besonders bei längeren Verbteilen mit Komma dazwischen: 打羽毛球既能锻炼身体，也能认识朋友。",
+        "Aus Lektion {lektion:h3-g49} kennst du 又 … 又 … mit derselben Bedeutung. 既 … 又 … klingt etwas gehobener und betont, dass beides zugleich gilt."
+      ],
+      "patterns": [
+        {
+          "form": "既 + A + 又 + B",
+          "de": "sowohl A als auch B"
+        },
+        {
+          "form": "既 + Verbteil，也 + Verbteil",
+          "de": "… und auch …"
+        }
+      ],
+      "examples": [
+        "h4-l25-s29",
+        "h4-l25-s30",
+        "h4-l25-s31",
+        "h4-l25-s32"
+      ],
+      "pitfalls": [
+        "既 steht hinter dem Subjekt: 晓雨既活泼又幽默, nicht 既晓雨活泼又幽默."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g122",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 245",
+      "title": "Sich trauen: 敢",
+      "summary": "敢 (gǎn) heißt „sich trauen, wagen“ und steht wie 会 oder 能 vor dem Verb: 浩然不敢给晓雨打电话。 Haoran traut sich nicht, Xiaoyu anzurufen.",
+      "explain": [
+        "Verneint wird mit 不: 不敢. Gefragt wird mit 敢不敢: 你敢不敢自己问她？ Traust du dich, sie selbst zu fragen?",
+        "Das Adjektiv dazu ist 勇敢 „mutig“: 勇敢一点儿！ 勇敢 beschreibt einen Menschen, 敢 sagt, was er sich traut."
+      ],
+      "patterns": [
+        {
+          "form": "敢 + Verb",
+          "de": "sich trauen, etwas zu tun"
+        },
+        {
+          "form": "不敢 + Verb",
+          "de": "sich nicht trauen, etwas zu tun"
+        },
+        {
+          "form": "敢不敢 + Verb？",
+          "de": "traust du dich …?"
+        }
+      ],
+      "examples": [
+        "h4-l26-s09",
+        "h4-l26-s10",
+        "h4-l26-s12"
+      ],
+      "pitfalls": [
+        "勇敢 steht nicht vor einem Verb wie 敢: 他不敢说, nicht 他不勇敢说."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g123",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 326, 265",
+      "title": "Wenn: 要是 … 就 …",
+      "summary": "要是 (yàoshi) heißt „wenn, falls“, wie 如果: 要是她没空，我就下个周末再约她。 Wenn sie keine Zeit hat, frage ich sie nächstes Wochenende wieder.",
+      "explain": [
+        "要是 steht vor oder hinter dem Subjekt des ersten Teils. Im zweiten Teil steht 就 hinter dem Subjekt, direkt vor dem Verb: 要是你不敢，我就帮你问。",
+        "要是 klingt etwas mehr nach Gespräch als 如果 aus Lektion {lektion:h3-g33}. Beide werden gleich gebraucht.",
+        "Mit 呢 am Ende fragt man „und wenn …?“: 要是她不喜欢鲜花呢？"
+      ],
+      "patterns": [
+        {
+          "form": "要是 …，(Subjekt +) 就 …",
+          "de": "wenn …, dann …"
+        },
+        {
+          "form": "要是 … 呢？",
+          "de": "und wenn …?"
+        }
+      ],
+      "examples": [
+        "h4-l26-s25",
+        "h4-l26-s26",
+        "h4-l26-s27",
+        "h4-l26-s28"
+      ],
+      "pitfalls": [
+        "就 steht hinter dem Subjekt: 我就帮你问, nicht 就我帮你问."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g124",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 298",
+      "title": "Wer denn sonst? 谁不知道？",
+      "summary": "Eine Frage mit 谁, 哪儿 oder 怎么 kann eine Aussage sein, die keine Antwort erwartet: 谁不知道浩然老是迟到？ Jeder weiß doch, dass Haoran ständig zu spät kommt!",
+      "explain": [
+        "谁不 … ？ heißt „jeder …“, 谁 … ？ ohne 不 dagegen „niemand …“: 谁喜欢别人这么说？ So etwas hört niemand gern.",
+        "我哪儿知道 … ？ heißt „woher soll ich wissen …“, also „ich wusste es nicht“. Am Ende steht oft 呢.",
+        "怎么会 … 呢？ weist etwas zurück: 我怎么会故意迟到呢？ Ich würde doch nie absichtlich zu spät kommen!",
+        "Auch 不是 … 吗？ aus Lektion {lektion:h3-g29} ist so eine Frage, auf die niemand antworten soll."
+      ],
+      "patterns": [
+        {
+          "form": "谁不 + Verb …？",
+          "de": "jeder … (doch)"
+        },
+        {
+          "form": "谁 + Verb …？",
+          "de": "niemand …"
+        },
+        {
+          "form": "我哪儿 + Verb …？",
+          "de": "ich … doch nicht"
+        },
+        {
+          "form": "怎么会 … 呢？",
+          "de": "… doch nie"
+        }
+      ],
+      "examples": [
+        "h4-l27-s17",
+        "h4-l27-s18",
+        "h4-l27-s19",
+        "h4-l27-s20"
+      ],
+      "pitfalls": [
+        "Die Frage klingt nicht fragend, sondern entschieden oder vorwurfsvoll. Wer darauf mit einer Antwort reagiert, hat sie falsch verstanden."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g125",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 281",
+      "title": "Nie wieder: 再也不, 再也没",
+      "summary": "再也不 (zài yě bù) heißt „nie wieder“ und blickt nach vorn: 我保证再也不迟到了。 Ich verspreche, nie wieder zu spät zu kommen. 再也没 (zài yě méi) heißt „seitdem nie mehr“ und blickt zurück.",
+      "explain": [
+        "再也不 steht vor dem Verb, am Ende steht oft 了: 以后再也不这么说了.",
+        "再也没 sagt, dass etwas seit einem Zeitpunkt nicht mehr geschehen ist. Hinter dem Verb steht oft guo: 我们再也没去过 (wǒmen zài yě méi qùguo).",
+        "再 allein heißt „noch einmal“ (Lektion {lektion:h1-g75}). Mit 也 und der Verneinung wird daraus „nie wieder“."
+      ],
+      "patterns": [
+        {
+          "form": "再也不 + Verb (+ 了)",
+          "de": "nie wieder …"
+        },
+        {
+          "form": "再也没 + Verb (+ guo)",
+          "de": "seitdem nie mehr …"
+        }
+      ],
+      "examples": [
+        "h4-l28-s09",
+        "h4-l28-s10",
+        "h4-l28-s11"
+      ],
+      "pitfalls": [
+        "Für Vergangenes steht 没, nicht 不: 再也没去过 (zài yě méi qùguo), nicht 再也不去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g126",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 306",
+      "title": "Etwas macht mich froh: 使, 让",
+      "summary": "使 (shǐ) heißt wie 让 „bewirken, dass …“: 这个电话使妈妈非常高兴。 Dieser Anruf macht die Mutter überglücklich.",
+      "explain": [
+        "Vorn steht, was etwas bewirkt, etwa ein Ereignis oder ein Gespräch. Dann folgen 使 oder 让, die Person und was mit ihr geschieht: 那次误会使他明白了很多。",
+        "Dahinter steht oft ein Gefühl oder eine Veränderung: 高兴, 愉快, 明白, 改变.",
+        "使 klingt eher geschrieben und steht meist bei Dingen und Ereignissen. 让 geht immer und heißt außerdem „jemanden etwas tun lassen“ (Lektion {lektion:h2-g47})."
+      ],
+      "patterns": [
+        {
+          "form": "Ursache + 使 / 让 + Person + Verb / Adjektiv",
+          "de": "bewirkt, dass jemand …"
+        }
+      ],
+      "examples": [
+        "h4-l29-s09",
+        "h4-l29-s10",
+        "h4-l29-s11",
+        "h4-l29-s12"
+      ],
+      "pitfalls": [
+        "使 heißt nicht „erlauben, lassen“: 妈妈让我去, nicht 妈妈使我去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g127",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Kennenlernen in China",
+      "summary": "Viele lernen sich im Studium, bei der Arbeit oder über Freunde kennen. Daneben lebt in China eine ältere Form fort: das 相亲 (xiāngqīn), ein Treffen, das Familie oder Bekannte vermitteln.",
+      "explain": [
+        "Beim 相亲 (xiāngqīn) treffen sich zwei, die sich noch nicht kennen, oft in einem Café oder Restaurant. Eltern, Verwandte oder Kollegen haben vorher Alter, Beruf und Wohnort ausgetauscht. Viele Eltern fragen ihre erwachsenen Kinder bei jedem Anruf, ob sie schon jemanden haben.",
+        "In manchen Parks treffen sich Eltern unverheirateter Kinder und tauschen Angaben über ihre Söhne und Töchter aus, ohne die Kinder. Im Volkspark 人民公园 (Rénmín Gōngyuán) in Shanghai gibt es so eine Ecke, das 相亲角 (xiāngqīnjiǎo), seit 2005 (The Paper, 2016).",
+        "Viele Paare feiern den 20. Mai als „520“ (wǔ èr líng), weil die Zahlen ähnlich klingen wie 我爱你 „ich liebe dich“. An diesem Tag heiraten besonders viele (Xinhua, 2026)."
+      ],
+      "patterns": [
+        {
+          "form": "相亲 (xiāngqīn)",
+          "de": "vermitteltes Treffen zum Kennenlernen"
+        },
+        {
+          "form": "相亲角 (xiāngqīnjiǎo)",
+          "de": "Ecke im Park, in der Eltern einen Partner für ihr Kind suchen"
+        },
+        {
+          "form": "520 (wǔ èr líng)",
+          "de": "20. Mai, klingt wie 我爱你"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

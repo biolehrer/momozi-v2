@@ -16551,6 +16551,3495 @@
       "de": "Haoran ruft seine Mutter an und erzählt, dass er eine Prämie bekommen hat.",
       "lit": "Haoran ruft seine Mutter an, sagt, er selbst habe eine Prämie bekommen.",
       "of": "h4-l24-s37"
+    },
+    {
+      "id": "h4-l25-s01",
+      "zh": "丽娜常常跟一个姑娘打羽毛球。",
+      "words": [
+        "丽娜|li4 na4",
+        "常常|chang2 chang2",
+        "跟|gen1",
+        "一|yi1",
+        "个|ge4",
+        "姑娘|gu1 niang5",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2"
+      ],
+      "spoken": "li4 na4/chang2 chang2/gen1/yi2/ge5/gu1 niang5/da2/yu3 mao2 qiu2 .",
+      "de": "Lena spielt oft mit einer jungen Frau Badminton.",
+      "lit": "Lena spielt oft mit einem Mädchen Badminton."
+    },
+    {
+      "id": "h4-l25-s02",
+      "zh": "这个姑娘叫宋晓雨。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "姑娘|gu1 niang5",
+        "叫|jiao4",
+        "宋|song4",
+        "晓雨|xiao3 yu3"
+      ],
+      "spoken": "zhe4/ge5/gu1 niang5/jiao4/song4/xiao2 yu3 .",
+      "de": "Die junge Frau heißt Song Xiaoyu.",
+      "lit": "Dieses Mädchen heißt Song Xiaoyu."
+    },
+    {
+      "id": "h4-l25-s03",
+      "zh": "晓雨很活泼，也很爱说话。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "很|hen3",
+        "活泼|huo2 po1",
+        "也|ye3",
+        "很|hen3",
+        "爱|ai4",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "xiao2 yu2/hen3/huo2 po1 , ye2/hen3/ai4/shuo1 hua4 .",
+      "de": "Xiaoyu ist sehr lebhaft und redet auch gern.",
+      "lit": "Xiaoyu ist sehr lebhaft und liebt es auch zu reden."
+    },
+    {
+      "id": "h4-l25-s04",
+      "zh": "浩然平时也很活泼，今天却一直不说话。",
+      "words": [
+        "浩然|hao4 ran2",
+        "平时|ping2 shi2",
+        "也|ye3",
+        "很|hen3",
+        "活泼|huo2 po1",
+        "今天|jin1 tian1",
+        "却|que4",
+        "一直|yi4 zhi2",
+        "不|bu4",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "hao4 ran2/ping2 shi2/ye2/hen3/huo2 po1 , jin1 tian1/que4/yi4 zhi2/bu4/shuo1 hua4 .",
+      "de": "Haoran ist sonst auch sehr lebhaft, heute aber sagt er die ganze Zeit nichts.",
+      "alt": [
+        "平时浩然也很活泼，今天却一直不说话。"
+      ]
+    },
+    {
+      "id": "h4-l25-s05",
+      "zh": "晓雨是一个很活泼的姑娘。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "活泼|huo2 po1",
+        "的|de5",
+        "姑娘|gu1 niang5"
+      ],
+      "spoken": "xiao2 yu3/shi4/yi2/ge5/hen3/huo2 po1/de5/gu1 niang5 .",
+      "de": "Xiaoyu ist eine sehr lebhafte junge Frau.",
+      "lit": "Xiaoyu ist ein sehr lebhaftes Mädchen."
+    },
+    {
+      "id": "h4-l25-s06",
+      "zh": "那个姑娘打羽毛球打得真好！",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "姑娘|gu1 niang5",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "打|da3",
+        "得|de5",
+        "真|zhen1",
+        "好|hao3"
+      ],
+      "spoken": "na4/ge5/gu1 niang5/da2/yu3 mao2 qiu2/da3/de5/zhen1/hao3 !",
+      "de": "Die junge Frau da spielt wirklich gut Badminton!",
+      "lit": "Jenes Mädchen spielt wirklich gut Badminton!"
+    },
+    {
+      "id": "h4-l25-s07",
+      "zh": "晓雨已经打了十年羽毛球了。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "已经|yi3 jing1",
+        "打|da3",
+        "了|le5",
+        "十|shi2",
+        "年|nian2",
+        "羽毛球|yu3 mao2 qiu2",
+        "了|le5"
+      ],
+      "spoken": "xiao2 yu2/yi3 jing1/da3/le5/shi2/nian2/yu3 mao2 qiu2/le5 .",
+      "de": "Xiaoyu spielt schon seit zehn Jahren Badminton.",
+      "lit": "Xiaoyu hat schon zehn Jahre Badminton gespielt."
+    },
+    {
+      "id": "h4-l25-s08",
+      "zh": "晓雨很幽默，一说话大家就笑。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "很|hen3",
+        "幽默|you1 mo4",
+        "一|yi1",
+        "说话|shuo1 hua4",
+        "大家|da4 jia1",
+        "就|jiu4",
+        "笑|xiao4"
+      ],
+      "spoken": "xiao2 yu2/hen3/you1 mo4 , yi4/shuo1 hua4/da4 jia1/jiu4/xiao4 .",
+      "de": "Xiaoyu ist sehr witzig: Sobald sie etwas sagt, lachen alle.",
+      "lit": "Xiaoyu ist sehr humorvoll, sobald sie spricht, lachen alle."
+    },
+    {
+      "id": "h4-l25-s09",
+      "zh": "晓雨说，浩然打球的时候很帅。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "说|shuo1",
+        "浩然|hao4 ran2",
+        "打|da3",
+        "球|qiu2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "很|hen3",
+        "帅|shuai4"
+      ],
+      "spoken": "xiao2 yu3/shuo1 , hao4 ran2/da3/qiu2/de5/shi2 hou5/hen3/shuai4 .",
+      "de": "Xiaoyu sagt, Haoran sehe beim Spielen sehr gut aus.",
+      "lit": "Xiaoyu sagt, wenn Haoran Ball spielt, ist er sehr gutaussehend."
+    },
+    {
+      "id": "h4-l25-s10",
+      "zh": "浩然有点儿害羞，一直看着自己的鞋。",
+      "words": [
+        "浩然|hao4 ran2",
+        "有点儿|you3 dian3 r5",
+        "害羞|hai4 xiu1",
+        "一直|yi4 zhi2",
+        "看|kan4",
+        "着|zhe5",
+        "自己|zi4 ji3",
+        "的|de5",
+        "鞋|xie2"
+      ],
+      "spoken": "hao4 ran2/you2 dian3 r5/hai4 xiu1 , yi4 zhi2/kan4/zhe5/zi4 ji3/de5/xie2 .",
+      "de": "Haoran ist ein bisschen schüchtern und schaut die ganze Zeit auf seine Schuhe."
+    },
+    {
+      "id": "h4-l25-s11",
+      "zh": "你今天怎么这么害羞？",
+      "words": [
+        "你|ni3",
+        "今天|jin1 tian1",
+        "怎么|zen3 me5",
+        "这么|zhe4 me5",
+        "害羞|hai4 xiu1"
+      ],
+      "spoken": "ni3/jin1 tian1/zen3 me5/zhe4 me5/hai4 xiu1 ?",
+      "de": "Warum bist du heute so schüchtern?",
+      "alt": [
+        "今天你怎么这么害羞？"
+      ]
+    },
+    {
+      "id": "h4-l25-s12",
+      "zh": "我觉得浩然今天特别帅。",
+      "words": [
+        "我|wo3",
+        "觉得|jue2 de5",
+        "浩然|hao4 ran2",
+        "今天|jin1 tian1",
+        "特别|te4 bie2",
+        "帅|shuai4"
+      ],
+      "spoken": "wo3/jue2 de5/hao4 ran2/jin1 tian1/te4 bie2/shuai4 .",
+      "de": "Ich finde, Haoran sieht heute besonders gut aus.",
+      "lit": "Ich finde, Haoran ist heute besonders gutaussehend."
+    },
+    {
+      "id": "h4-l25-s13",
+      "zh": "欣怡觉得晓雨说话很幽默。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "觉得|jue2 de5",
+        "晓雨|xiao3 yu3",
+        "说话|shuo1 hua4",
+        "很|hen3",
+        "幽默|you1 mo4"
+      ],
+      "spoken": "xin1 yi2/jue2 de5/xiao2 yu3/shuo1 hua4/hen3/you1 mo4 .",
+      "de": "Xinyi findet, dass Xiaoyu witzig redet.",
+      "lit": "Xinyi findet, Xiaoyu spricht sehr humorvoll."
+    },
+    {
+      "id": "h4-l25-s14",
+      "zh": "浩然平常一点儿也不害羞。",
+      "words": [
+        "浩然|hao4 ran2",
+        "平常|ping2 chang2",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "害羞|hai4 xiu1"
+      ],
+      "spoken": "hao4 ran2/ping2 chang2/yi4 dian2 r5/ye3/bu2/hai4 xiu1 .",
+      "de": "Normalerweise ist Haoran überhaupt nicht schüchtern."
+    },
+    {
+      "id": "h4-l25-s15",
+      "zh": "啊，你就是浩然！",
+      "words": [
+        "啊|a1",
+        "你|ni3",
+        "就|jiu4",
+        "是|shi4",
+        "浩然|hao4 ran2"
+      ],
+      "spoken": "a1 , ni3/jiu4/shi4/hao4 ran2 !",
+      "de": "Ach, du bist also Haoran!",
+      "lit": "Oh, du bist eben Haoran!"
+    },
+    {
+      "id": "h4-l25-s16",
+      "zh": "啊，这么多人在打羽毛球！",
+      "words": [
+        "啊|a1",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "人|ren2",
+        "在|zai4",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2"
+      ],
+      "spoken": "a1 , zhe4 me5/duo1/ren2/zai4/da2/yu3 mao2 qiu2 !",
+      "de": "Oh, so viele Leute spielen Badminton!"
+    },
+    {
+      "id": "h4-l25-s17",
+      "zh": "嗯，丽娜常常说起你。",
+      "words": [
+        "嗯|ng4",
+        "丽娜|li4 na4",
+        "常常|chang2 chang2",
+        "说|shuo1",
+        "起|qi3",
+        "你|ni3"
+      ],
+      "spoken": "ng4 , li4 na4/chang2 chang2/shuo1/qi2/ni3 .",
+      "de": "Mhm, Lena erzählt oft von dir.",
+      "lit": "Hm, Lena spricht oft von dir."
+    },
+    {
+      "id": "h4-l25-s18",
+      "zh": "嗯，晓雨说得对。",
+      "words": [
+        "嗯|ng4",
+        "晓雨|xiao3 yu3",
+        "说|shuo1",
+        "得|de5",
+        "对|dui4"
+      ],
+      "spoken": "ng4 , xiao2 yu3/shuo1/de5/dui4 .",
+      "de": "Ja, Xiaoyu hat recht.",
+      "lit": "Hm, Xiaoyu sagt es richtig."
+    },
+    {
+      "id": "h4-l25-s19",
+      "zh": "嗯，下个星期六我们再一起打球。",
+      "words": [
+        "嗯|ng4",
+        "下|xia4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "六|liu4",
+        "我们|wo3 men5",
+        "再|zai4",
+        "一起|yi4 qi3",
+        "打|da3",
+        "球|qiu2"
+      ],
+      "spoken": "ng4 , xia4/ge5/xing1 qi1/liu4/wo3 men5/zai4/yi4 qi2/da3/qiu2 .",
+      "de": "Ja, nächsten Samstag spielen wir wieder zusammen.",
+      "lit": "Hm, nächsten Samstag spielen wir wieder zusammen Ball."
+    },
+    {
+      "id": "h4-l25-s20",
+      "zh": "啊，已经九点了！",
+      "words": [
+        "啊|a1",
+        "已经|yi3 jing1",
+        "九|jiu3",
+        "点|dian3",
+        "了|le5"
+      ],
+      "spoken": "a1 , yi3 jing1/jiu2/dian3/le5 !",
+      "de": "Oh, es ist schon neun Uhr!"
+    },
+    {
+      "id": "h4-l25-s21",
+      "zh": "晓雨的脾气很好，打球的时候总是笑。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "的|de5",
+        "脾气|pi2 qi5",
+        "很|hen3",
+        "好|hao3",
+        "打|da3",
+        "球|qiu2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "总是|zong3 shi4",
+        "笑|xiao4"
+      ],
+      "spoken": "xiao2 yu3/de5/pi2 qi5/hen2/hao3 , da3/qiu2/de5/shi2 hou5/zong3 shi4/xiao4 .",
+      "de": "Xiaoyu ist sehr gutmütig und lacht beim Spielen ständig.",
+      "lit": "Xiaoyus Temperament ist sehr gut, beim Ballspielen lacht sie immer."
+    },
+    {
+      "id": "h4-l25-s22",
+      "zh": "晓雨的年龄跟浩然差不多。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "的|de5",
+        "年龄|nian2 ling2",
+        "跟|gen1",
+        "浩然|hao4 ran2",
+        "差不多|cha4 bu5 duo1"
+      ],
+      "spoken": "xiao2 yu3/de5/nian2 ling2/gen1/hao4 ran2/cha4 bu5 duo1 .",
+      "de": "Xiaoyu ist ungefähr so alt wie Haoran.",
+      "lit": "Xiaoyus Alter ist ungefähr wie Haorans."
+    },
+    {
+      "id": "h4-l25-s23",
+      "zh": "小伙子，你的球打得不错啊！",
+      "words": [
+        "小伙子|xiao3 huo3 zi5",
+        "你|ni3",
+        "的|de5",
+        "球|qiu2",
+        "打|da3",
+        "得|de5",
+        "不错|bu2 cuo4",
+        "啊|a5"
+      ],
+      "spoken": "xiao2 huo3 zi5 , ni3/de5/qiu2/da3/de5/bu2 cuo4/a5 !",
+      "de": "Junger Mann, du spielst ja gar nicht schlecht!",
+      "lit": "Junger Mann, dein Ball wird nicht schlecht gespielt!"
+    },
+    {
+      "id": "h4-l25-s24",
+      "zh": "这位男士是谁？是你的男朋友吗？",
+      "words": [
+        "这|zhe4",
+        "位|wei4",
+        "男士|nan2 shi4",
+        "是|shi4",
+        "谁|shei2",
+        "是|shi4",
+        "你|ni3",
+        "的|de5",
+        "男朋友|nan2 peng2 you5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4/wei4/nan2 shi4/shi4/shei2 ? shi4/ni3/de5/nan2 peng2 you5/ma5 ?",
+      "de": "Wer ist denn dieser Herr? Dein Freund?",
+      "lit": "Wer ist dieser Herr? Ist er dein fester Freund?"
+    },
+    {
+      "id": "h4-l25-s25",
+      "zh": "问女士的年龄不太礼貌。",
+      "words": [
+        "问|wen4",
+        "女士|nv3 shi4",
+        "的|de5",
+        "年龄|nian2 ling2",
+        "不|bu4",
+        "太|tai4",
+        "礼貌|li3 mao4"
+      ],
+      "spoken": "wen4/nv3 shi4/de5/nian2 ling2/bu2/tai4/li3 mao4 .",
+      "de": "Eine Dame nach ihrem Alter zu fragen, ist nicht sehr höflich.",
+      "lit": "Das Alter einer Dame zu fragen, ist nicht sehr höflich."
+    },
+    {
+      "id": "h4-l25-s26",
+      "zh": "男士在左边换衣服。",
+      "words": [
+        "男士|nan2 shi4",
+        "在|zai4",
+        "左边|zuo3 bian5",
+        "换|huan4",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "nan2 shi4/zai4/zuo3 bian5/huan4/yi1 fu5 .",
+      "de": "Die Herren ziehen sich links um.",
+      "lit": "Die Herren wechseln links die Kleidung."
+    },
+    {
+      "id": "h4-l25-s27",
+      "zh": "浩然的脾气也很好，很少生气。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "脾气|pi2 qi5",
+        "也|ye3",
+        "很|hen3",
+        "好|hao3",
+        "很|hen3",
+        "少|shao3",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "hao4 ran2/de5/pi2 qi5/ye2/hen2/hao3 , hen2/shao3/sheng1 qi4 .",
+      "de": "Auch Haoran ist sehr umgänglich und ärgert sich selten.",
+      "lit": "Haorans Temperament ist auch sehr gut, er ärgert sich sehr selten."
+    },
+    {
+      "id": "h4-l25-s28",
+      "zh": "那个小伙子是丽娜的朋友。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "小伙子|xiao3 huo3 zi5",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "的|de5",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "na4/ge5/xiao2 huo3 zi5/shi4/li4 na4/de5/peng2 you5 .",
+      "de": "Der junge Mann da ist ein Freund von Lena.",
+      "lit": "Jener junge Mann ist Lenas Freund."
+    },
+    {
+      "id": "h4-l25-s29",
+      "zh": "晓雨既活泼又幽默。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "既|ji4",
+        "活泼|huo2 po1",
+        "又|you4",
+        "幽默|you1 mo4"
+      ],
+      "spoken": "xiao2 yu3/ji4/huo2 po1/you4/you1 mo4 .",
+      "de": "Xiaoyu ist lebhaft und witzig zugleich.",
+      "lit": "Xiaoyu ist sowohl lebhaft als auch humorvoll."
+    },
+    {
+      "id": "h4-l25-s30",
+      "zh": "浩然既想跟她说话，又有点儿害羞。",
+      "words": [
+        "浩然|hao4 ran2",
+        "既|ji4",
+        "想|xiang3",
+        "跟|gen1",
+        "她|ta1",
+        "说话|shuo1 hua4",
+        "又|you4",
+        "有点儿|you3 dian3 r5",
+        "害羞|hai4 xiu1"
+      ],
+      "spoken": "hao4 ran2/ji4/xiang3/gen1/ta1/shuo1 hua4 , you4/you2 dian3 r5/hai4 xiu1 .",
+      "de": "Haoran möchte gern mit ihr reden, ist aber zugleich ein bisschen schüchtern.",
+      "lit": "Haoran will sowohl mit ihr reden, als auch ist er etwas schüchtern."
+    },
+    {
+      "id": "h4-l25-s31",
+      "zh": "打羽毛球既能锻炼身体，也能认识朋友。",
+      "words": [
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "既|ji4",
+        "能|neng2",
+        "锻炼|duan4 lian4",
+        "身体|shen1 ti3",
+        "也|ye3",
+        "能|neng2",
+        "认识|ren4 shi5",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "da2/yu3 mao2 qiu2/ji4/neng2/duan4 lian4/shen1 ti3 , ye3/neng2/ren4 shi5/peng2 you5 .",
+      "de": "Beim Badminton hält man sich fit und lernt auch Leute kennen.",
+      "lit": "Badminton spielen kann sowohl den Körper trainieren als auch Freunde kennenlernen lassen."
+    },
+    {
+      "id": "h4-l25-s32",
+      "zh": "这家饭馆的菜既好吃又便宜。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "的|de5",
+        "菜|cai4",
+        "既|ji4",
+        "好吃|hao3 chi1",
+        "又|you4",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/de5/cai4/ji4/hao3 chi1/you4/pian2 yi5 .",
+      "de": "Das Essen in diesem Restaurant ist lecker und dazu günstig.",
+      "lit": "Die Gerichte dieses Restaurants sind sowohl lecker als auch billig."
+    },
+    {
+      "id": "h4-l25-s33",
+      "zh": "晓雨既会打羽毛球，也会游泳。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "既|ji4",
+        "会|hui4",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "也|ye3",
+        "会|hui4",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "xiao2 yu3/ji4/hui4/da2/yu3 mao2 qiu2 , ye3/hui4/you2 yong3 .",
+      "de": "Xiaoyu kann Badminton spielen und auch schwimmen."
+    },
+    {
+      "id": "h4-l25-s34",
+      "zh": "这个小伙子既帅又有礼貌。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "小伙子|xiao3 huo3 zi5",
+        "既|ji4",
+        "帅|shuai4",
+        "又|you4",
+        "有|you3",
+        "礼貌|li3 mao4"
+      ],
+      "spoken": "zhe4/ge5/xiao2 huo3 zi5/ji4/shuai4/you4/you2/li3 mao4 .",
+      "de": "Dieser junge Mann sieht gut aus und ist obendrein höflich.",
+      "lit": "Dieser junge Mann ist sowohl gutaussehend als auch höflich."
+    },
+    {
+      "id": "h4-l25-s35",
+      "zh": "打完球，他们四个人一起去吃了一顿饭。",
+      "words": [
+        "打|da3",
+        "完|wan2",
+        "球|qiu2",
+        "他们|ta1 men5",
+        "四|si4",
+        "个|ge4",
+        "人|ren2",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "吃|chi1",
+        "了|le5",
+        "一|yi1",
+        "顿|dun4",
+        "饭|fan4"
+      ],
+      "spoken": "da3/wan2/qiu2 , ta1 men5/si4/ge5/ren2/yi4 qi3/qu4/chi1/le5/yi2/dun4/fan4 .",
+      "de": "Nach dem Spiel gehen die vier zusammen essen.",
+      "lit": "Nachdem sie fertig Ball gespielt haben, sind sie vier zusammen eine Mahlzeit essen gegangen."
+    },
+    {
+      "id": "h4-l25-s36",
+      "zh": "吃饭的时候，浩然差点儿忘了吃。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "浩然|hao4 ran2",
+        "差点儿|cha4 dian3 r5",
+        "忘|wang4",
+        "了|le5",
+        "吃|chi1"
+      ],
+      "spoken": "chi1/fan4/de5/shi2 hou5 , hao4 ran2/cha4 dian3 r5/wang4/le5/chi1 .",
+      "de": "Beim Essen vergisst Haoran beinahe zu essen.",
+      "lit": "Beim Essen hat Haoran beinahe vergessen zu essen."
+    },
+    {
+      "id": "h4-l25-s37",
+      "zh": "欣怡觉得浩然今天很奇怪。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "觉得|jue2 de5",
+        "浩然|hao4 ran2",
+        "今天|jin1 tian1",
+        "很|hen3",
+        "奇怪|qi2 guai4"
+      ],
+      "spoken": "xin1 yi2/jue2 de5/hao4 ran2/jin1 tian1/hen3/qi2 guai4 .",
+      "de": "Xinyi findet Haoran heute sehr merkwürdig."
+    },
+    {
+      "id": "h4-l25-s38",
+      "zh": "晓雨走了以后，浩然才开始说话。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "走|zou3",
+        "了|le5",
+        "以后|yi3 hou4",
+        "浩然|hao4 ran2",
+        "才|cai2",
+        "开始|kai1 shi3",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "xiao2 yu2/zou3/le5/yi3 hou4 , hao4 ran2/cai2/kai1 shi3/shuo1 hua4 .",
+      "de": "Erst als Xiaoyu weg ist, fängt Haoran an zu reden.",
+      "lit": "Nachdem Xiaoyu gegangen ist, fängt Haoran erst an zu reden."
+    },
+    {
+      "id": "h4-l25-s39",
+      "zh": "丽娜说，晓雨觉得浩然很有意思。",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "晓雨|xiao3 yu3",
+        "觉得|jue2 de5",
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "li4 na4/shuo1 , xiao2 yu3/jue2 de5/hao4 ran2/hen2/you3 yi4 si5 .",
+      "de": "Lena sagt, Xiaoyu finde Haoran sehr nett.",
+      "lit": "Lena sagt, Xiaoyu findet Haoran sehr interessant."
+    },
+    {
+      "id": "h4-l25-s40",
+      "zh": "你怎么一直不说话？",
+      "words": [
+        "你|ni3",
+        "怎么|zen3 me5",
+        "一直|yi4 zhi2",
+        "不|bu4",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "ni2/zen3 me5/yi4 zhi2/bu4/shuo1 hua4 ?",
+      "de": "Warum sagst du die ganze Zeit kein Wort?",
+      "lit": "Wieso redest du die ganze Zeit nicht?"
+    },
+    {
+      "id": "h4-l25-v01",
+      "zh": "丽娜的妹妹很活泼，也很爱说话。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妹妹|mei4 mei5",
+        "很|hen3",
+        "活泼|huo2 po1",
+        "也|ye3",
+        "很|hen3",
+        "爱|ai4",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "li4 na4/de5/mei4 mei5/hen3/huo2 po1 , ye2/hen3/ai4/shuo1 hua4 .",
+      "de": "Lenas Schwester ist sehr lebhaft und redet auch gern.",
+      "lit": "Lenas jüngere Schwester ist sehr lebhaft und liebt es auch zu reden.",
+      "of": "h4-l25-s03"
+    },
+    {
+      "id": "h4-l25-v02",
+      "zh": "欣怡既聪明又幽默。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "既|ji4",
+        "聪明|cong1 ming2",
+        "又|you4",
+        "幽默|you1 mo4"
+      ],
+      "spoken": "xin1 yi2/ji4/cong1 ming2/you4/you1 mo4 .",
+      "de": "Xinyi ist klug und witzig zugleich.",
+      "lit": "Xinyi ist sowohl klug als auch humorvoll.",
+      "of": "h4-l25-s29"
+    },
+    {
+      "id": "h4-l25-v03",
+      "zh": "打完球，她们两个人一起去喝茶。",
+      "words": [
+        "打|da3",
+        "完|wan2",
+        "球|qiu2",
+        "她们|ta1 men5",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "da3/wan2/qiu2 , ta1 men5/liang3/ge5/ren2/yi4 qi3/qu4/he1/cha2 .",
+      "de": "Nach dem Spiel gehen die beiden zusammen Tee trinken.",
+      "lit": "Nachdem sie fertig Ball gespielt haben, gehen sie zwei zusammen Tee trinken.",
+      "of": "h4-l25-s35"
+    },
+    {
+      "id": "h4-l26-s01",
+      "zh": "浩然想约晓雨出去。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "约|yue1",
+        "晓雨|xiao3 yu3",
+        "出去|chu1 qu4"
+      ],
+      "spoken": "hao4 ran2/xiang3/yue1/xiao2 yu3/chu1 qu5 .",
+      "de": "Haoran möchte Xiaoyu um ein Treffen bitten.",
+      "lit": "Haoran will Xiaoyu verabreden, auszugehen."
+    },
+    {
+      "id": "h4-l26-s02",
+      "zh": "星期六是他们第一次约会。",
+      "words": [
+        "星期|xing1 qi1",
+        "六|liu4",
+        "是|shi4",
+        "他们|ta1 men5",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "约会|yue1 hui4"
+      ],
+      "spoken": "xing1 qi1/liu4/shi4/ta1 men5/di4/yi1/ci4/yue1 hui4 .",
+      "de": "Am Samstag haben sie ihr erstes Date.",
+      "lit": "Samstag ist ihre erste Verabredung."
+    },
+    {
+      "id": "h4-l26-s03",
+      "zh": "你星期六有空吗？",
+      "words": [
+        "你|ni3",
+        "星期|xing1 qi1",
+        "六|liu4",
+        "有|you3",
+        "空|kong4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/xing1 qi1/liu4/you3/kong4/ma5 ?",
+      "de": "Hast du am Samstag Zeit?",
+      "lit": "Hast du am Samstag freie Zeit?",
+      "alt": [
+        "星期六你有空吗？"
+      ]
+    },
+    {
+      "id": "h4-l26-s04",
+      "zh": "浩然想邀请晓雨去看电影。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "邀请|yao1 qing3",
+        "晓雨|xiao3 yu3",
+        "去|qu4",
+        "看|kan4",
+        "电影|dian4 ying3"
+      ],
+      "spoken": "hao4 ran2/xiang3/yao1 qing2/xiao2 yu3/qu4/kan4/dian4 ying3 .",
+      "de": "Haoran möchte Xiaoyu ins Kino einladen.",
+      "lit": "Haoran möchte Xiaoyu einladen, einen Film anzusehen."
+    },
+    {
+      "id": "h4-l26-s05",
+      "zh": "你们约在几点？",
+      "words": [
+        "你们|ni3 men5",
+        "约|yue1",
+        "在|zai4",
+        "几|ji3",
+        "点|dian3"
+      ],
+      "spoken": "ni3 men5/yue1/zai4/ji2/dian3 ?",
+      "de": "Um wie viel Uhr seid ihr verabredet?",
+      "lit": "Auf wie viel Uhr habt ihr euch verabredet?"
+    },
+    {
+      "id": "h4-l26-s06",
+      "zh": "我这个周末没空。",
+      "words": [
+        "我|wo3",
+        "这|zhe4",
+        "个|ge4",
+        "周末|zhou1 mo4",
+        "没|mei2",
+        "空|kong4"
+      ],
+      "spoken": "wo3/zhe4/ge5/zhou1 mo4/mei2/kong4 .",
+      "de": "Ich habe dieses Wochenende keine Zeit."
+    },
+    {
+      "id": "h4-l26-s07",
+      "zh": "约会的时候，别一直看手机。",
+      "words": [
+        "约会|yue1 hui4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "别|bie2",
+        "一直|yi4 zhi2",
+        "看|kan4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "yue1 hui4/de5/shi2 hou5 , bie2/yi4 zhi2/kan4/shou3 ji1 .",
+      "de": "Schau beim Date nicht die ganze Zeit aufs Handy."
+    },
+    {
+      "id": "h4-l26-s08",
+      "zh": "谢谢你的邀请！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你|ni3",
+        "的|de5",
+        "邀请|yao1 qing3"
+      ],
+      "spoken": "xie4 xie5/ni3/de5/yao1 qing3 !",
+      "de": "Danke für deine Einladung!"
+    },
+    {
+      "id": "h4-l26-s09",
+      "zh": "浩然不敢给晓雨打电话。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "敢|gan3",
+        "给|gei3",
+        "晓雨|xiao3 yu3",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "hao4 ran2/bu4/gan2/gei2/xiao2 yu2/da3/dian4 hua4 .",
+      "de": "Haoran traut sich nicht, Xiaoyu anzurufen."
+    },
+    {
+      "id": "h4-l26-s10",
+      "zh": "你敢不敢自己问她？",
+      "words": [
+        "你|ni3",
+        "敢|gan3",
+        "不|bu4",
+        "敢|gan3",
+        "自己|zi4 ji3",
+        "问|wen4",
+        "她|ta1"
+      ],
+      "spoken": "ni2/gan3/bu5/gan3/zi4 ji3/wen4/ta1 ?",
+      "de": "Traust du dich, sie selbst zu fragen?"
+    },
+    {
+      "id": "h4-l26-s11",
+      "zh": "勇敢一点儿，她不会生气的。",
+      "words": [
+        "勇敢|yong3 gan3",
+        "一点儿|yi4 dian3 r5",
+        "她|ta1",
+        "不|bu4",
+        "会|hui4",
+        "生气|sheng1 qi4",
+        "的|de5"
+      ],
+      "spoken": "yong2 gan3/yi4 dian3 r5 , ta1/bu2/hui4/sheng1 qi4/de5 .",
+      "de": "Sei ein bisschen mutiger, sie wird sich nicht ärgern.",
+      "lit": "Sei etwas mutig, sie wird sich nicht ärgern."
+    },
+    {
+      "id": "h4-l26-s12",
+      "zh": "浩然敢一个人去爬山，却不敢约一个姑娘。",
+      "words": [
+        "浩然|hao4 ran2",
+        "敢|gan3",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "去|qu4",
+        "爬|pa2",
+        "山|shan1",
+        "却|que4",
+        "不|bu4",
+        "敢|gan3",
+        "约|yue1",
+        "一|yi1",
+        "个|ge4",
+        "姑娘|gu1 niang5"
+      ],
+      "spoken": "hao4 ran2/gan3/yi2/ge5/ren2/qu4/pa2/shan1 , que4/bu4/gan3/yue1/yi2/ge5/gu1 niang5 .",
+      "de": "Haoran traut sich, allein auf einen Berg zu steigen, aber nicht, eine junge Frau einzuladen.",
+      "lit": "Haoran traut sich, allein einen Berg zu besteigen, aber er traut sich nicht, ein Mädchen zu verabreden."
+    },
+    {
+      "id": "h4-l26-s13",
+      "zh": "欣怡觉得浩然一点儿也不勇敢。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "觉得|jue2 de5",
+        "浩然|hao4 ran2",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "勇敢|yong3 gan3"
+      ],
+      "spoken": "xin1 yi2/jue2 de5/hao4 ran2/yi4 dian2 r5/ye3/bu4/yong2 gan3 .",
+      "de": "Xinyi findet Haoran überhaupt nicht mutig."
+    },
+    {
+      "id": "h4-l26-s14",
+      "zh": "你怎么不敢看我？",
+      "words": [
+        "你|ni3",
+        "怎么|zen3 me5",
+        "不|bu4",
+        "敢|gan3",
+        "看|kan4",
+        "我|wo3"
+      ],
+      "spoken": "ni2/zen3 me5/bu4/gan3/kan4/wo3 ?",
+      "de": "Warum traust du dich nicht, mich anzusehen?"
+    },
+    {
+      "id": "h4-l26-s15",
+      "zh": "丽娜第一次来中国的时候很勇敢。",
+      "words": [
+        "丽娜|li4 na4",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "来|lai2",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "很|hen3",
+        "勇敢|yong3 gan3"
+      ],
+      "spoken": "li4 na4/di4/yi1/ci4/lai2/zhong1 guo2/de5/shi2 hou5/hen2/yong2 gan3 .",
+      "de": "Lena war sehr mutig, als sie zum ersten Mal nach China kam."
+    },
+    {
+      "id": "h4-l26-s16",
+      "zh": "我不敢，你帮我问吧。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "敢|gan3",
+        "你|ni3",
+        "帮|bang1",
+        "我|wo3",
+        "问|wen4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/bu4/gan3 , ni3/bang1/wo3/wen4/ba5 .",
+      "de": "Ich trau mich nicht, frag du sie für mich.",
+      "lit": "Ich traue mich nicht, hilf mir fragen."
+    },
+    {
+      "id": "h4-l26-s17",
+      "zh": "欣怡觉得第一次约会要浪漫一点儿。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "觉得|jue2 de5",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "约会|yue1 hui4",
+        "要|yao4",
+        "浪漫|lang4 man4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "xin1 yi2/jue2 de5/di4/yi1/ci4/yue1 hui4/yao4/lang4 man4/yi4 dian3 r5 .",
+      "de": "Xinyi findet, ein erstes Date sollte etwas romantisch sein."
+    },
+    {
+      "id": "h4-l26-s18",
+      "zh": "浩然想给晓雨买鲜花。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "给|gei3",
+        "晓雨|xiao3 yu3",
+        "买|mai3",
+        "鲜花|xian1 hua1"
+      ],
+      "spoken": "hao4 ran2/xiang2/gei2/xiao2 yu2/mai3/xian1 hua1 .",
+      "de": "Haoran möchte Xiaoyu Blumen kaufen.",
+      "lit": "Haoran will Xiaoyu frische Blumen kaufen."
+    },
+    {
+      "id": "h4-l26-s19",
+      "zh": "送巧克力怎么样？",
+      "words": [
+        "送|song4",
+        "巧克力|qiao3 ke4 li4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "song4/qiao3 ke4 li4/zen3 me5 yang4 ?",
+      "de": "Wie wäre es, Schokolade zu schenken?",
+      "lit": "Schokolade schenken, wie ist das?"
+    },
+    {
+      "id": "h4-l26-s20",
+      "zh": "这是个好主意！",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "个|ge4",
+        "好|hao3",
+        "主意|zhu3 yi5"
+      ],
+      "spoken": "zhe4/shi4/ge4/hao2/zhu3 yi5 !",
+      "de": "Das ist eine gute Idee!"
+    },
+    {
+      "id": "h4-l26-s21",
+      "zh": "丽娜说，第一次约会就送鲜花，有点儿太浪漫了。",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "约会|yue1 hui4",
+        "就|jiu4",
+        "送|song4",
+        "鲜花|xian1 hua1",
+        "有点儿|you3 dian3 r5",
+        "太|tai4",
+        "浪漫|lang4 man4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/shuo1 , di4/yi1/ci4/yue1 hui4/jiu4/song4/xian1 hua1 , you2 dian3 r5/tai4/lang4 man4/le5 .",
+      "de": "Lena sagt, schon beim ersten Date Blumen zu schenken sei ein bisschen zu romantisch."
+    },
+    {
+      "id": "h4-l26-s22",
+      "zh": "你怎么知道她喜欢巧克力？",
+      "words": [
+        "你|ni3",
+        "怎么|zen3 me5",
+        "知道|zhi1 dao4",
+        "她|ta1",
+        "喜欢|xi3 huan5",
+        "巧克力|qiao3 ke4 li4"
+      ],
+      "spoken": "ni2/zen3 me5/zhi1 dao4/ta1/xi3 huan5/qiao3 ke4 li4 ?",
+      "de": "Woher weißt du, dass sie Schokolade mag?"
+    },
+    {
+      "id": "h4-l26-s23",
+      "zh": "你们有什么好主意吗？",
+      "words": [
+        "你们|ni3 men5",
+        "有|you3",
+        "什么|shen2 me5",
+        "好|hao3",
+        "主意|zhu3 yi5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/you3/shen2 me5/hao2/zhu3 yi5/ma5 ?",
+      "de": "Habt ihr eine gute Idee?",
+      "lit": "Habt ihr irgendeine gute Idee?"
+    },
+    {
+      "id": "h4-l26-s24",
+      "zh": "浩然的主意一点儿也不浪漫。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "主意|zhu3 yi5",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "浪漫|lang4 man4"
+      ],
+      "spoken": "hao4 ran2/de5/zhu3 yi5/yi4 dian2 r5/ye3/bu2/lang4 man4 .",
+      "de": "Haorans Idee ist überhaupt nicht romantisch."
+    },
+    {
+      "id": "h4-l26-s25",
+      "zh": "要是她没空，我就下个周末再约她。",
+      "words": [
+        "要是|yao4 shi5",
+        "她|ta1",
+        "没|mei2",
+        "空|kong4",
+        "我|wo3",
+        "就|jiu4",
+        "下|xia4",
+        "个|ge4",
+        "周末|zhou1 mo4",
+        "再|zai4",
+        "约|yue1",
+        "她|ta1"
+      ],
+      "spoken": "yao4 shi5/ta1/mei2/kong4 , wo3/jiu4/xia4/ge5/zhou1 mo4/zai4/yue1/ta1 .",
+      "de": "Wenn sie keine Zeit hat, frage ich sie nächstes Wochenende noch einmal.",
+      "lit": "Wenn sie keine freie Zeit hat, verabrede ich mich nächstes Wochenende noch einmal mit ihr."
+    },
+    {
+      "id": "h4-l26-s26",
+      "zh": "要是你不敢，我就帮你问。",
+      "words": [
+        "要是|yao4 shi5",
+        "你|ni3",
+        "不|bu4",
+        "敢|gan3",
+        "我|wo3",
+        "就|jiu4",
+        "帮|bang1",
+        "你|ni3",
+        "问|wen4"
+      ],
+      "spoken": "yao4 shi5/ni3/bu4/gan3 , wo3/jiu4/bang1/ni3/wen4 .",
+      "de": "Wenn du dich nicht traust, frage ich für dich.",
+      "lit": "Wenn du dich nicht traust, helfe ich dir fragen."
+    },
+    {
+      "id": "h4-l26-s27",
+      "zh": "你要是想让她高兴，就别迟到。",
+      "words": [
+        "你|ni3",
+        "要是|yao4 shi5",
+        "想|xiang3",
+        "让|rang4",
+        "她|ta1",
+        "高兴|gao1 xing4",
+        "就|jiu4",
+        "别|bie2",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "ni3/yao4 shi5/xiang3/rang4/ta1/gao1 xing4 , jiu4/bie2/chi2 dao4 .",
+      "de": "Wenn du willst, dass sie sich freut, dann komm nicht zu spät."
+    },
+    {
+      "id": "h4-l26-s28",
+      "zh": "要是下雨，你们就去看一场电影吧。",
+      "words": [
+        "要是|yao4 shi5",
+        "下雨|xia4 yu3",
+        "你们|ni3 men5",
+        "就|jiu4",
+        "去|qu4",
+        "看|kan4",
+        "一|yi1",
+        "场|chang3",
+        "电影|dian4 ying3",
+        "吧|ba5"
+      ],
+      "spoken": "yao4 shi5/xia4 yu3 , ni3 men5/jiu4/qu4/kan4/yi4/chang3/dian4 ying3/ba5 .",
+      "de": "Wenn es regnet, geht doch ins Kino.",
+      "lit": "Wenn es regnet, dann geht doch einen Film ansehen."
+    },
+    {
+      "id": "h4-l26-s29",
+      "zh": "要是她不喜欢鲜花呢？",
+      "words": [
+        "要是|yao4 shi5",
+        "她|ta1",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "鲜花|xian1 hua1",
+        "呢|ne5"
+      ],
+      "spoken": "yao4 shi5/ta1/bu4/xi3 huan5/xian1 hua1/ne5 ?",
+      "de": "Und wenn sie keine Blumen mag?"
+    },
+    {
+      "id": "h4-l26-s30",
+      "zh": "要是我是你，我今天就给她打电话。",
+      "words": [
+        "要是|yao4 shi5",
+        "我|wo3",
+        "是|shi4",
+        "你|ni3",
+        "我|wo3",
+        "今天|jin1 tian1",
+        "就|jiu4",
+        "给|gei3",
+        "她|ta1",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "yao4 shi5/wo3/shi4/ni3 , wo3/jin1 tian1/jiu4/gei3/ta1/da3/dian4 hua4 .",
+      "de": "Wenn ich du wäre, würde ich sie heute noch anrufen.",
+      "lit": "Wenn ich du wäre, würde ich sie heute anrufen.",
+      "alt": [
+        "要是我是你，今天我就给她打电话。"
+      ]
+    },
+    {
+      "id": "h4-l26-s31",
+      "zh": "啊，你真的要约她？",
+      "words": [
+        "啊|a1",
+        "你|ni3",
+        "真|zhen1",
+        "的|de5",
+        "要|yao4",
+        "约|yue1",
+        "她|ta1"
+      ],
+      "spoken": "a1 , ni3/zhen1/de5/yao4/yue1/ta1 ?",
+      "de": "Oh, du willst sie wirklich einladen?",
+      "lit": "Oh, du willst dich wirklich mit ihr verabreden?"
+    },
+    {
+      "id": "h4-l26-s32",
+      "zh": "嗯，要是我是晓雨，我就想要巧克力。",
+      "words": [
+        "嗯|ng4",
+        "要是|yao4 shi5",
+        "我|wo3",
+        "是|shi4",
+        "晓雨|xiao3 yu3",
+        "我|wo3",
+        "就|jiu4",
+        "想|xiang3",
+        "要|yao4",
+        "巧克力|qiao3 ke4 li4"
+      ],
+      "spoken": "ng4 , yao4 shi5/wo3/shi4/xiao2 yu3 , wo3/jiu4/xiang3/yao4/qiao3 ke4 li4 .",
+      "de": "Mhm, wenn ich Xiaoyu wäre, hätte ich gern Schokolade.",
+      "lit": "Hm, wenn ich Xiaoyu wäre, würde ich Schokolade wollen."
+    },
+    {
+      "id": "h4-l26-s33",
+      "zh": "晓雨马上就答应了。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "马上|ma3 shang4",
+        "就|jiu4",
+        "答应|da1 ying5",
+        "了|le5"
+      ],
+      "spoken": "xiao2 yu2/ma3 shang4/jiu4/da1 ying5/le5 .",
+      "de": "Xiaoyu hat sofort zugesagt."
+    },
+    {
+      "id": "h4-l26-s34",
+      "zh": "浩然没想到她会答应。",
+      "words": [
+        "浩然|hao4 ran2",
+        "没|mei2",
+        "想|xiang3",
+        "到|dao4",
+        "她|ta1",
+        "会|hui4",
+        "答应|da1 ying5"
+      ],
+      "spoken": "hao4 ran2/mei2/xiang3/dao4/ta1/hui4/da1 ying5 .",
+      "de": "Haoran hätte nicht gedacht, dass sie zusagt.",
+      "lit": "Haoran hat nicht gedacht, dass sie zusagen würde."
+    },
+    {
+      "id": "h4-l26-s35",
+      "zh": "你答应过我，这次不迟到。",
+      "words": [
+        "你|ni3",
+        "答应|da1 ying5",
+        "过|guo5",
+        "我|wo3",
+        "这|zhe4",
+        "次|ci4",
+        "不|bu4",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "ni3/da1 ying5/guo5/wo3 , zhe4/ci4/bu4/chi2 dao4 .",
+      "de": "Du hast mir versprochen, diesmal nicht zu spät zu kommen."
+    },
+    {
+      "id": "h4-l26-s36",
+      "zh": "浩然高兴死了，马上给欣怡打电话。",
+      "words": [
+        "浩然|hao4 ran2",
+        "高兴|gao1 xing4",
+        "死|si3",
+        "了|le5",
+        "马上|ma3 shang4",
+        "给|gei3",
+        "欣怡|xin1 yi2",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "hao4 ran2/gao1 xing4/si3/le5 , ma3 shang4/gei3/xin1 yi2/da3/dian4 hua4 .",
+      "de": "Haoran ist überglücklich und ruft sofort Xinyi an.",
+      "lit": "Haoran ist froh zum Sterben und ruft sofort Xinyi an."
+    },
+    {
+      "id": "h4-l26-s37",
+      "zh": "丽娜答应帮浩然找一个好饭馆。",
+      "words": [
+        "丽娜|li4 na4",
+        "答应|da1 ying5",
+        "帮|bang1",
+        "浩然|hao4 ran2",
+        "找|zhao3",
+        "一|yi1",
+        "个|ge4",
+        "好|hao3",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "li4 na4/da1 ying5/bang1/hao4 ran2/zhao3/yi2/ge5/hao3/fan4 guan3 .",
+      "de": "Lena sagt zu, für Haoran ein gutes Restaurant zu suchen.",
+      "lit": "Lena sagt zu, Haoran zu helfen, ein gutes Restaurant zu finden."
+    },
+    {
+      "id": "h4-l26-s38",
+      "zh": "要是你迟到，我就不帮你了。",
+      "words": [
+        "要是|yao4 shi5",
+        "你|ni3",
+        "迟到|chi2 dao4",
+        "我|wo3",
+        "就|jiu4",
+        "不|bu4",
+        "帮|bang1",
+        "你|ni3",
+        "了|le5"
+      ],
+      "spoken": "yao4 shi5/ni3/chi2 dao4 , wo3/jiu4/bu4/bang1/ni3/le5 .",
+      "de": "Wenn du zu spät kommst, helfe ich dir nicht mehr."
+    },
+    {
+      "id": "h4-l26-s39",
+      "zh": "晓雨答应了他的邀请。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "答应|da1 ying5",
+        "了|le5",
+        "他|ta1",
+        "的|de5",
+        "邀请|yao1 qing3"
+      ],
+      "spoken": "xiao2 yu3/da1 ying5/le5/ta1/de5/yao1 qing3 .",
+      "de": "Xiaoyu hat seine Einladung angenommen.",
+      "lit": "Xiaoyu hat seiner Einladung zugesagt."
+    },
+    {
+      "id": "h4-l26-s40",
+      "zh": "浩然既高兴又紧张。",
+      "words": [
+        "浩然|hao4 ran2",
+        "既|ji4",
+        "高兴|gao1 xing4",
+        "又|you4",
+        "紧张|jin3 zhang1"
+      ],
+      "spoken": "hao4 ran2/ji4/gao1 xing4/you4/jin3 zhang1 .",
+      "de": "Haoran ist froh und nervös zugleich.",
+      "lit": "Haoran ist sowohl froh als auch nervös."
+    },
+    {
+      "id": "h4-l26-v01",
+      "zh": "你明天晚上有空吗？",
+      "words": [
+        "你|ni3",
+        "明天|ming2 tian1",
+        "晚上|wan3 shang5",
+        "有|you3",
+        "空|kong4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ming2 tian1/wan3 shang5/you3/kong4/ma5 ?",
+      "de": "Hast du morgen Abend Zeit?",
+      "lit": "Hast du morgen Abend freie Zeit?",
+      "alt": [
+        "明天晚上你有空吗？",
+        "明天你晚上有空吗？"
+      ],
+      "of": "h4-l26-s03"
+    },
+    {
+      "id": "h4-l26-v02",
+      "zh": "这个主意不错！",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "主意|zhu3 yi5",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "zhe4/ge5/zhu3 yi5/bu2 cuo4 !",
+      "de": "Die Idee ist nicht schlecht!",
+      "lit": "Diese Idee ist nicht schlecht!",
+      "of": "h4-l26-s20"
+    },
+    {
+      "id": "h4-l26-v03",
+      "zh": "丽娜马上就答应了。",
+      "words": [
+        "丽娜|li4 na4",
+        "马上|ma3 shang4",
+        "就|jiu4",
+        "答应|da1 ying5",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/ma3 shang4/jiu4/da1 ying5/le5 .",
+      "de": "Lena hat sofort zugesagt.",
+      "of": "h4-l26-s33"
+    },
+    {
+      "id": "h4-l27-s01",
+      "zh": "浩然又迟到了十五分钟。",
+      "words": [
+        "浩然|hao4 ran2",
+        "又|you4",
+        "迟到|chi2 dao4",
+        "了|le5",
+        "十|shi2",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "hao4 ran2/you4/chi2 dao4/le5/shi2/wu3/fen1 zhong1 .",
+      "de": "Haoran ist wieder fünfzehn Minuten zu spät gekommen."
+    },
+    {
+      "id": "h4-l27-s02",
+      "zh": "浩然不是故意迟到的。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "是|shi4",
+        "故意|gu4 yi4",
+        "迟到|chi2 dao4",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/bu2/shi4/gu4 yi4/chi2 dao4/de5 .",
+      "de": "Haoran ist nicht absichtlich zu spät gekommen."
+    },
+    {
+      "id": "h4-l27-s03",
+      "zh": "他想解释，可是晓雨不想听。",
+      "words": [
+        "他|ta1",
+        "想|xiang3",
+        "解释|jie3 shi4",
+        "可是|ke3 shi4",
+        "晓雨|xiao3 yu3",
+        "不|bu4",
+        "想|xiang3",
+        "听|ting1"
+      ],
+      "spoken": "ta1/xiang2/jie3 shi4 , ke3 shi4/xiao2 yu3/bu4/xiang3/ting1 .",
+      "de": "Er will es erklären, aber Xiaoyu will nichts hören.",
+      "lit": "Er will erklären, aber Xiaoyu will nicht zuhören."
+    },
+    {
+      "id": "h4-l27-s04",
+      "zh": "你老是迟到！",
+      "words": [
+        "你|ni3",
+        "老是|lao3 shi4",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "ni2/lao3 shi4/chi2 dao4 !",
+      "de": "Du kommst ständig zu spät!",
+      "lit": "Du kommst immer wieder zu spät!"
+    },
+    {
+      "id": "h4-l27-s05",
+      "zh": "这是一个误会。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "误会|wu4 hui4"
+      ],
+      "spoken": "zhe4/shi4/yi2/ge5/wu4 hui4 .",
+      "de": "Das ist ein Missverständnis."
+    },
+    {
+      "id": "h4-l27-s06",
+      "zh": "晓雨误会了浩然的意思。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "误会|wu4 hui4",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "意思|yi4 si5"
+      ],
+      "spoken": "xiao2 yu3/wu4 hui4/le5/hao4 ran2/de5/yi4 si5 .",
+      "de": "Xiaoyu hat Haoran falsch verstanden.",
+      "lit": "Xiaoyu hat Haorans Bedeutung missverstanden."
+    },
+    {
+      "id": "h4-l27-s07",
+      "zh": "尽管浩然的手表快十五分钟，他还是老是迟到。",
+      "words": [
+        "尽管|jin3 guan3",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "手表|shou3 biao3",
+        "快|kuai4",
+        "十|shi2",
+        "五|wu3",
+        "分钟|fen1 zhong1",
+        "他|ta1",
+        "还是|hai2 shi5",
+        "老是|lao3 shi4",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "jin2 guan3/hao4 ran2/de5/shou2 biao3/kuai4/shi2/wu3/fen1 zhong1 , ta1/hai2 shi5/lao3 shi4/chi2 dao4 .",
+      "de": "Haorans Uhr geht fünfzehn Minuten vor, und trotzdem kommt er ständig zu spät.",
+      "lit": "Haorans Uhr ist fünfzehn Minuten schnell, aber er kommt trotzdem immer wieder zu spät."
+    },
+    {
+      "id": "h4-l27-s08",
+      "zh": "你听我解释！",
+      "words": [
+        "你|ni3",
+        "听|ting1",
+        "我|wo3",
+        "解释|jie3 shi4"
+      ],
+      "spoken": "ni3/ting1/wo2/jie3 shi4 !",
+      "de": "Lass mich erklären!",
+      "lit": "Hör meine Erklärung!"
+    },
+    {
+      "id": "h4-l27-s09",
+      "zh": "晓雨等了他十五分钟，有点儿失望。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "等|deng3",
+        "了|le5",
+        "他|ta1",
+        "十|shi2",
+        "五|wu3",
+        "分钟|fen1 zhong1",
+        "有点儿|you3 dian3 r5",
+        "失望|shi1 wang4"
+      ],
+      "spoken": "xiao2 yu2/deng3/le5/ta1/shi2/wu3/fen1 zhong1 , you2 dian3 r5/shi1 wang4 .",
+      "de": "Xiaoyu hat fünfzehn Minuten auf ihn gewartet und ist ein bisschen enttäuscht."
+    },
+    {
+      "id": "h4-l27-s10",
+      "zh": "晓雨很伤心，饭还没吃完就走了。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "很|hen3",
+        "伤心|shang1 xin1",
+        "饭|fan4",
+        "还|hai2",
+        "没|mei2",
+        "吃|chi1",
+        "完|wan2",
+        "就|jiu4",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "xiao2 yu2/hen3/shang1 xin1 , fan4/hai2/mei2/chi1/wan2/jiu4/zou3/le5 .",
+      "de": "Xiaoyu ist sehr traurig und geht, bevor das Essen zu Ende ist.",
+      "lit": "Xiaoyu ist sehr traurig, das Essen ist noch nicht aufgegessen, da ist sie schon gegangen."
+    },
+    {
+      "id": "h4-l27-s11",
+      "zh": "浩然很后悔那么说。",
+      "words": [
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "后悔|hou4 hui3",
+        "那么|na4 me5",
+        "说|shuo1"
+      ],
+      "spoken": "hao4 ran2/hen3/hou4 hui3/na4 me5/shuo1 .",
+      "de": "Haoran bereut sehr, das gesagt zu haben.",
+      "lit": "Haoran bereut sehr, so gesprochen zu haben."
+    },
+    {
+      "id": "h4-l27-s12",
+      "zh": "别伤心了，明天再跟她说吧。",
+      "words": [
+        "别|bie2",
+        "伤心|shang1 xin1",
+        "了|le5",
+        "明天|ming2 tian1",
+        "再|zai4",
+        "跟|gen1",
+        "她|ta1",
+        "说|shuo1",
+        "吧|ba5"
+      ],
+      "spoken": "bie2/shang1 xin1/le5 , ming2 tian1/zai4/gen1/ta1/shuo1/ba5 .",
+      "de": "Sei nicht traurig, sprich morgen noch einmal mit ihr.",
+      "lit": "Sei nicht mehr traurig, sprich morgen noch einmal mit ihr."
+    },
+    {
+      "id": "h4-l27-s13",
+      "zh": "你让我很失望。",
+      "words": [
+        "你|ni3",
+        "让|rang4",
+        "我|wo3",
+        "很|hen3",
+        "失望|shi1 wang4"
+      ],
+      "spoken": "ni3/rang4/wo2/hen3/shi1 wang4 .",
+      "de": "Du hast mich sehr enttäuscht.",
+      "lit": "Du lässt mich sehr enttäuscht sein."
+    },
+    {
+      "id": "h4-l27-s14",
+      "zh": "现在后悔也来不及了。",
+      "words": [
+        "现在|xian4 zai4",
+        "后悔|hou4 hui3",
+        "也|ye3",
+        "来不及|lai2 bu5 ji2",
+        "了|le5"
+      ],
+      "spoken": "xian4 zai4/hou4 hui2/ye3/lai2 bu5 ji2/le5 .",
+      "de": "Jetzt ist es zu spät für Reue.",
+      "lit": "Jetzt ist es auch zu spät zu bereuen."
+    },
+    {
+      "id": "h4-l27-s15",
+      "zh": "浩然回到家，一晚上都很后悔。",
+      "words": [
+        "浩然|hao4 ran2",
+        "回|hui2",
+        "到|dao4",
+        "家|jia1",
+        "一|yi1",
+        "晚上|wan3 shang5",
+        "都|dou1",
+        "很|hen3",
+        "后悔|hou4 hui3"
+      ],
+      "spoken": "hao4 ran2/hui2/dao4/jia1 , yi4/wan3 shang5/dou1/hen3/hou4 hui3 .",
+      "de": "Zu Hause bereut Haoran es den ganzen Abend.",
+      "lit": "Haoran ist nach Hause zurückgekommen und bereut es den ganzen Abend."
+    },
+    {
+      "id": "h4-l27-s16",
+      "zh": "要是你是晓雨，你也会伤心的。",
+      "words": [
+        "要是|yao4 shi5",
+        "你|ni3",
+        "是|shi4",
+        "晓雨|xiao3 yu3",
+        "你|ni3",
+        "也|ye3",
+        "会|hui4",
+        "伤心|shang1 xin1",
+        "的|de5"
+      ],
+      "spoken": "yao4 shi5/ni3/shi4/xiao2 yu3 , ni2/ye3/hui4/shang1 xin1/de5 .",
+      "de": "Wenn du Xiaoyu wärst, wärst du auch traurig."
+    },
+    {
+      "id": "h4-l27-s17",
+      "zh": "谁不知道浩然老是迟到？",
+      "words": [
+        "谁|shei2",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "浩然|hao4 ran2",
+        "老是|lao3 shi4",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "shei2/bu4/zhi1 dao4/hao4 ran2/lao3 shi4/chi2 dao4 ?",
+      "de": "Jeder weiß doch, dass Haoran ständig zu spät kommt!",
+      "lit": "Wer weiß nicht, dass Haoran immer wieder zu spät kommt?"
+    },
+    {
+      "id": "h4-l27-s18",
+      "zh": "我哪儿知道她会生气啊？",
+      "words": [
+        "我|wo3",
+        "哪儿|na3 r5",
+        "知道|zhi1 dao4",
+        "她|ta1",
+        "会|hui4",
+        "生气|sheng1 qi4",
+        "啊|a5"
+      ],
+      "spoken": "wo2/na3 r5/zhi1 dao4/ta1/hui4/sheng1 qi4/a5 ?",
+      "de": "Woher soll ich denn wissen, dass sie sich ärgert?",
+      "lit": "Wo weiß ich, dass sie sich ärgern würde?"
+    },
+    {
+      "id": "h4-l27-s19",
+      "zh": "我怎么会故意迟到呢？",
+      "words": [
+        "我|wo3",
+        "怎么|zen3 me5",
+        "会|hui4",
+        "故意|gu4 yi4",
+        "迟到|chi2 dao4",
+        "呢|ne5"
+      ],
+      "spoken": "wo2/zen3 me5/hui4/gu4 yi4/chi2 dao4/ne5 ?",
+      "de": "Ich würde doch nie absichtlich zu spät kommen!",
+      "lit": "Wie könnte ich absichtlich zu spät kommen?"
+    },
+    {
+      "id": "h4-l27-s20",
+      "zh": "你真笨，谁喜欢别人这么说？",
+      "words": [
+        "你|ni3",
+        "真|zhen1",
+        "笨|ben4",
+        "谁|shei2",
+        "喜欢|xi3 huan5",
+        "别人|bie2 ren2",
+        "这么|zhe4 me5",
+        "说|shuo1"
+      ],
+      "spoken": "ni3/zhen1/ben4 , shei2/xi3 huan5/bie2 ren2/zhe4 me5/shuo1 ?",
+      "de": "Du bist wirklich ungeschickt. So etwas hört doch niemand gern!",
+      "lit": "Du bist wirklich dumm, wer mag es, wenn andere so reden?"
+    },
+    {
+      "id": "h4-l27-s21",
+      "zh": "我真笨！",
+      "words": [
+        "我|wo3",
+        "真|zhen1",
+        "笨|ben4"
+      ],
+      "spoken": "wo3/zhen1/ben4 !",
+      "de": "Wie dumm von mir!",
+      "lit": "Ich bin wirklich dumm!"
+    },
+    {
+      "id": "h4-l27-s22",
+      "zh": "这么好吃的菜，谁不喜欢？",
+      "words": [
+        "这么|zhe4 me5",
+        "好吃|hao3 chi1",
+        "的|de5",
+        "菜|cai4",
+        "谁|shei2",
+        "不|bu4",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "zhe4 me5/hao3 chi1/de5/cai4 , shei2/bu4/xi3 huan5 ?",
+      "de": "So ein leckeres Essen mag doch jeder!",
+      "lit": "So leckere Gerichte, wer mag sie nicht?"
+    },
+    {
+      "id": "h4-l27-s23",
+      "zh": "浩然不笨，就是太紧张了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "笨|ben4",
+        "就|jiu4",
+        "是|shi4",
+        "太|tai4",
+        "紧张|jin3 zhang1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/bu2/ben4 , jiu4/shi4/tai4/jin3 zhang1/le5 .",
+      "de": "Haoran ist nicht dumm, er ist nur zu nervös."
+    },
+    {
+      "id": "h4-l27-s24",
+      "zh": "谁敢问一个姑娘的年龄？",
+      "words": [
+        "谁|shei2",
+        "敢|gan3",
+        "问|wen4",
+        "一|yi1",
+        "个|ge4",
+        "姑娘|gu1 niang5",
+        "的|de5",
+        "年龄|nian2 ling2"
+      ],
+      "spoken": "shei2/gan3/wen4/yi2/ge5/gu1 niang5/de5/nian2 ling2 ?",
+      "de": "Wer traut sich schon, eine junge Frau nach ihrem Alter zu fragen?",
+      "lit": "Wer traut sich, das Alter eines Mädchens zu fragen?"
+    },
+    {
+      "id": "h4-l27-s25",
+      "zh": "浩然说晓雨很能吃，晓雨听了很气。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "晓雨|xiao3 yu3",
+        "很|hen3",
+        "能|neng2",
+        "吃|chi1",
+        "晓雨|xiao3 yu3",
+        "听|ting1",
+        "了|le5",
+        "很|hen3",
+        "气|qi4"
+      ],
+      "spoken": "hao4 ran2/shuo1/xiao2 yu2/hen3/neng2/chi1 , xiao2 yu3/ting1/le5/hen3/qi4 .",
+      "de": "Haoran sagt, Xiaoyu könne ganz schön viel essen. Das ärgert sie sehr.",
+      "lit": "Haoran sagt, Xiaoyu kann sehr viel essen; Xiaoyu hört es und ist sehr verärgert."
+    },
+    {
+      "id": "h4-l27-s26",
+      "zh": "晓雨最讨厌别人迟到。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "最|zui4",
+        "讨厌|tao3 yan4",
+        "别人|bie2 ren2",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "xiao2 yu3/zui4/tao3 yan4/bie2 ren2/chi2 dao4 .",
+      "de": "Xiaoyu kann es nicht ausstehen, wenn andere zu spät kommen.",
+      "lit": "Xiaoyu mag es am wenigsten, wenn andere zu spät kommen."
+    },
+    {
+      "id": "h4-l27-s27",
+      "zh": "你别烦我，让我想想。",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "烦|fan2",
+        "我|wo3",
+        "让|rang4",
+        "我|wo3",
+        "想想|xiang3 xiang5"
+      ],
+      "spoken": "ni3/bie2/fan2/wo3 , rang4/wo2/xiang3 xiang5 .",
+      "de": "Lass mich in Ruhe, ich muss nachdenken.",
+      "lit": "Nerv mich nicht, lass mich ein bisschen nachdenken."
+    },
+    {
+      "id": "h4-l27-s28",
+      "zh": "别气了，浩然不是那个意思。",
+      "words": [
+        "别|bie2",
+        "气|qi4",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "是|shi4",
+        "那|na4",
+        "个|ge4",
+        "意思|yi4 si5"
+      ],
+      "spoken": "bie2/qi4/le5 , hao4 ran2/bu2/shi4/na4/ge5/yi4 si5 .",
+      "de": "Ärger dich nicht mehr, Haoran hat das nicht so gemeint.",
+      "lit": "Sei nicht mehr böse, Haoran meint nicht das."
+    },
+    {
+      "id": "h4-l27-s29",
+      "zh": "这几天浩然很烦，什么都不想做。",
+      "words": [
+        "这|zhe4",
+        "几|ji3",
+        "天|tian1",
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "烦|fan2",
+        "什么|shen2 me5",
+        "都|dou1",
+        "不|bu4",
+        "想|xiang3",
+        "做|zuo4"
+      ],
+      "spoken": "zhe4/ji3/tian1/hao4 ran2/hen3/fan2 , shen2 me5/dou1/bu4/xiang3/zuo4 .",
+      "de": "In diesen Tagen ist Haoran genervt und hat zu nichts Lust.",
+      "lit": "Diese paar Tage ist Haoran sehr genervt, er will nichts tun."
+    },
+    {
+      "id": "h4-l27-s30",
+      "zh": "我讨厌等人。",
+      "words": [
+        "我|wo3",
+        "讨厌|tao3 yan4",
+        "等|deng3",
+        "人|ren2"
+      ],
+      "spoken": "wo2/tao3 yan4/deng3/ren2 .",
+      "de": "Ich hasse es zu warten.",
+      "lit": "Ich mag es nicht, auf Leute zu warten."
+    },
+    {
+      "id": "h4-l27-s31",
+      "zh": "你怎么老是让我生气？",
+      "words": [
+        "你|ni3",
+        "怎么|zen3 me5",
+        "老是|lao3 shi4",
+        "让|rang4",
+        "我|wo3",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "ni2/zen3 me5/lao3 shi4/rang4/wo3/sheng1 qi4 ?",
+      "de": "Warum ärgerst du mich ständig?",
+      "lit": "Warum lässt du mich immer wieder böse werden?"
+    },
+    {
+      "id": "h4-l27-s32",
+      "zh": "啊，晓雨真的生气了！",
+      "words": [
+        "啊|a1",
+        "晓雨|xiao3 yu3",
+        "真|zhen1",
+        "的|de5",
+        "生气|sheng1 qi4",
+        "了|le5"
+      ],
+      "spoken": "a1 , xiao2 yu3/zhen1/de5/sheng1 qi4/le5 !",
+      "de": "Oh, Xiaoyu ist wirklich böse!",
+      "lit": "Oh, Xiaoyu hat sich wirklich geärgert!"
+    },
+    {
+      "id": "h4-l27-s33",
+      "zh": "浩然其实是想说，他喜欢能吃的姑娘。",
+      "words": [
+        "浩然|hao4 ran2",
+        "其实|qi2 shi2",
+        "是|shi4",
+        "想|xiang3",
+        "说|shuo1",
+        "他|ta1",
+        "喜欢|xi3 huan5",
+        "能|neng2",
+        "吃|chi1",
+        "的|de5",
+        "姑娘|gu1 niang5"
+      ],
+      "spoken": "hao4 ran2/qi2 shi2/shi4/xiang3/shuo1 , ta1/xi3 huan5/neng2/chi1/de5/gu1 niang5 .",
+      "de": "Eigentlich wollte Haoran sagen, dass er junge Frauen mag, die gern essen.",
+      "lit": "Haoran wollte eigentlich sagen, dass er Mädchen mag, die viel essen können."
+    },
+    {
+      "id": "h4-l27-s34",
+      "zh": "欣怡听了，笑了半天。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "听|ting1",
+        "了|le5",
+        "笑|xiao4",
+        "了|le5",
+        "半天|ban4 tian1"
+      ],
+      "spoken": "xin1 yi2/ting1/le5 , xiao4/le5/ban4 tian1 .",
+      "de": "Als Xinyi das hört, lacht sie eine ganze Weile.",
+      "lit": "Xinyi hat es gehört und hat eine ganze Weile gelacht."
+    },
+    {
+      "id": "h4-l27-s35",
+      "zh": "你应该马上跟她解释清楚。",
+      "words": [
+        "你|ni3",
+        "应该|ying1 gai1",
+        "马上|ma3 shang4",
+        "跟|gen1",
+        "她|ta1",
+        "解释|jie3 shi4",
+        "清楚|qing1 chu5"
+      ],
+      "spoken": "ni3/ying1 gai1/ma3 shang4/gen1/ta1/jie3 shi4/qing1 chu5 .",
+      "de": "Du solltest es ihr sofort richtig erklären.",
+      "lit": "Du solltest ihr sofort klar erklären."
+    },
+    {
+      "id": "h4-l27-s36",
+      "zh": "晓雨一天都没接浩然的电话。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "一|yi1",
+        "天|tian1",
+        "都|dou1",
+        "没|mei2",
+        "接|jie1",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "xiao2 yu3/yi4/tian1/dou1/mei2/jie1/hao4 ran2/de5/dian4 hua4 .",
+      "de": "Xiaoyu nimmt den ganzen Tag Haorans Anrufe nicht an.",
+      "lit": "Xiaoyu hat einen ganzen Tag lang Haorans Anrufe nicht angenommen."
+    },
+    {
+      "id": "h4-l27-s37",
+      "zh": "浩然后悔得厉害。",
+      "words": [
+        "浩然|hao4 ran2",
+        "后悔|hou4 hui3",
+        "得|de5",
+        "厉害|li4 hai5"
+      ],
+      "spoken": "hao4 ran2/hou4 hui3/de5/li4 hai5 .",
+      "de": "Haoran bereut es bitterlich.",
+      "lit": "Haoran bereut heftig."
+    },
+    {
+      "id": "h4-l27-s38",
+      "zh": "这只是一个小误会。",
+      "words": [
+        "这|zhe4",
+        "只|zhi3",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "小|xiao3",
+        "误会|wu4 hui4"
+      ],
+      "spoken": "zhe4/zhi3/shi4/yi2/ge5/xiao3/wu4 hui4 .",
+      "de": "Das ist nur ein kleines Missverständnis."
+    },
+    {
+      "id": "h4-l27-s39",
+      "zh": "浩然越想越烦。",
+      "words": [
+        "浩然|hao4 ran2",
+        "越|yue4",
+        "想|xiang3",
+        "越|yue4",
+        "烦|fan2"
+      ],
+      "spoken": "hao4 ran2/yue4/xiang3/yue4/fan2 .",
+      "de": "Je länger Haoran nachdenkt, desto genervter ist er.",
+      "lit": "Haoran, je mehr er denkt, desto genervter ist er."
+    },
+    {
+      "id": "h4-l27-s40",
+      "zh": "你不是故意的，对吧？",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "是|shi4",
+        "故意|gu4 yi4",
+        "的|de5",
+        "对|dui4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/bu2/shi4/gu4 yi4/de5 , dui4/ba5 ?",
+      "de": "Du hast das nicht absichtlich gemacht, oder?",
+      "lit": "Du warst nicht absichtlich, richtig?"
+    },
+    {
+      "id": "h4-l27-v01",
+      "zh": "王老师最讨厌学生迟到。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "最|zui4",
+        "讨厌|tao3 yan4",
+        "学生|xue2 sheng1",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "wang2/lao3 shi1/zui4/tao3 yan4/xue2 sheng1/chi2 dao4 .",
+      "de": "Herr Wang kann es nicht ausstehen, wenn Studenten zu spät kommen.",
+      "lit": "Lehrer Wang mag es am wenigsten, wenn Schüler zu spät kommen.",
+      "of": "h4-l27-s26"
+    },
+    {
+      "id": "h4-l27-v02",
+      "zh": "你真笨！",
+      "words": [
+        "你|ni3",
+        "真|zhen1",
+        "笨|ben4"
+      ],
+      "spoken": "ni3/zhen1/ben4 !",
+      "de": "Du bist wirklich dumm!",
+      "of": "h4-l27-s21"
+    },
+    {
+      "id": "h4-l28-s01",
+      "zh": "浩然想跟晓雨道歉。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "跟|gen1",
+        "晓雨|xiao3 yu3",
+        "道歉|dao4 qian4"
+      ],
+      "spoken": "hao4 ran2/xiang3/gen1/xiao2 yu3/dao4 qian4 .",
+      "de": "Haoran will sich bei Xiaoyu entschuldigen."
+    },
+    {
+      "id": "h4-l28-s02",
+      "zh": "很抱歉，昨天是我不对。",
+      "words": [
+        "很|hen3",
+        "抱歉|bao4 qian4",
+        "昨天|zuo2 tian1",
+        "是|shi4",
+        "我|wo3",
+        "不|bu4",
+        "对|dui4"
+      ],
+      "spoken": "hen3/bao4 qian4 , zuo2 tian1/shi4/wo3/bu2/dui4 .",
+      "de": "Es tut mir sehr leid, gestern war ich im Unrecht.",
+      "lit": "Es tut mir sehr leid, gestern war ich es, der nicht richtig war."
+    },
+    {
+      "id": "h4-l28-s03",
+      "zh": "你觉得她会原谅我吗？",
+      "words": [
+        "你|ni3",
+        "觉得|jue2 de5",
+        "她|ta1",
+        "会|hui4",
+        "原谅|yuan2 liang4",
+        "我|wo3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jue2 de5/ta1/hui4/yuan2 liang4/wo3/ma5 ?",
+      "de": "Glaubst du, sie verzeiht mir?",
+      "lit": "Findest du, sie wird mir verzeihen?"
+    },
+    {
+      "id": "h4-l28-s04",
+      "zh": "道歉的时候，要说清楚自己哪儿错了。",
+      "words": [
+        "道歉|dao4 qian4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "说|shuo1",
+        "清楚|qing1 chu5",
+        "自己|zi4 ji3",
+        "哪儿|na3 r5",
+        "错|cuo4",
+        "了|le5"
+      ],
+      "spoken": "dao4 qian4/de5/shi2 hou5 , yao4/shuo1/qing1 chu5/zi4 ji2/na3 r5/cuo4/le5 .",
+      "de": "Wenn man sich entschuldigt, muss man klar sagen, was man falsch gemacht hat.",
+      "lit": "Beim Entschuldigen muss man klar sagen, wo man selbst falsch lag."
+    },
+    {
+      "id": "h4-l28-s05",
+      "zh": "抱歉，让你等了这么久。",
+      "words": [
+        "抱歉|bao4 qian4",
+        "让|rang4",
+        "你|ni3",
+        "等|deng3",
+        "了|le5",
+        "这么|zhe4 me5",
+        "久|jiu3"
+      ],
+      "spoken": "bao4 qian4 , rang4/ni2/deng3/le5/zhe4 me5/jiu3 .",
+      "de": "Entschuldige, dass du so lange warten musstest.",
+      "lit": "Es tut mir leid, dass ich dich so lange warten ließ."
+    },
+    {
+      "id": "h4-l28-s06",
+      "zh": "你不用跟我道歉。",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "用|yong4",
+        "跟|gen1",
+        "我|wo3",
+        "道歉|dao4 qian4"
+      ],
+      "spoken": "ni3/bu2/yong4/gen1/wo3/dao4 qian4 .",
+      "de": "Du musst dich nicht bei mir entschuldigen."
+    },
+    {
+      "id": "h4-l28-s07",
+      "zh": "请原谅我。",
+      "words": [
+        "请|qing3",
+        "原谅|yuan2 liang4",
+        "我|wo3"
+      ],
+      "spoken": "qing3/yuan2 liang4/wo3 .",
+      "de": "Bitte verzeih mir."
+    },
+    {
+      "id": "h4-l28-s08",
+      "zh": "真抱歉，我来晚了。",
+      "words": [
+        "真|zhen1",
+        "抱歉|bao4 qian4",
+        "我|wo3",
+        "来|lai2",
+        "晚|wan3",
+        "了|le5"
+      ],
+      "spoken": "zhen1/bao4 qian4 , wo3/lai2/wan3/le5 .",
+      "de": "Tut mir wirklich leid, ich bin zu spät.",
+      "lit": "Wirklich Entschuldigung, ich bin spät gekommen."
+    },
+    {
+      "id": "h4-l28-s09",
+      "zh": "我保证再也不迟到了。",
+      "words": [
+        "我|wo3",
+        "保证|bao3 zheng4",
+        "再|zai4",
+        "也|ye3",
+        "不|bu4",
+        "迟到|chi2 dao4",
+        "了|le5"
+      ],
+      "spoken": "wo2/bao3 zheng4/zai4/ye3/bu4/chi2 dao4/le5 .",
+      "de": "Ich verspreche, nie wieder zu spät zu kommen.",
+      "lit": "Ich garantiere, nie wieder zu spät zu kommen."
+    },
+    {
+      "id": "h4-l28-s10",
+      "zh": "那家饭馆太贵了，我们再也没去过。",
+      "words": [
+        "那|na4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5",
+        "我们|wo3 men5",
+        "再|zai4",
+        "也|ye3",
+        "没|mei2",
+        "去|qu4",
+        "过|guo5"
+      ],
+      "spoken": "na4/jia1/fan4 guan3/tai4/gui4/le5 , wo3 men5/zai4/ye3/mei2/qu4/guo5 .",
+      "de": "Das Restaurant war zu teuer, wir sind nie wieder hingegangen.",
+      "lit": "Jenes Restaurant war zu teuer, wir sind nie mehr hingegangen."
+    },
+    {
+      "id": "h4-l28-s11",
+      "zh": "我保证，以后再也不这么说了。",
+      "words": [
+        "我|wo3",
+        "保证|bao3 zheng4",
+        "以后|yi3 hou4",
+        "再|zai4",
+        "也|ye3",
+        "不|bu4",
+        "这么|zhe4 me5",
+        "说|shuo1",
+        "了|le5"
+      ],
+      "spoken": "wo2/bao3 zheng4 , yi3 hou4/zai4/ye3/bu2/zhe4 me5/shuo1/le5 .",
+      "de": "Ich verspreche, so etwas sage ich nie wieder.",
+      "lit": "Ich garantiere, später rede ich nie wieder so."
+    },
+    {
+      "id": "h4-l28-s12",
+      "zh": "你能保证吗？",
+      "words": [
+        "你|ni3",
+        "能|neng2",
+        "保证|bao3 zheng4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/neng2/bao3 zheng4/ma5 ?",
+      "de": "Kannst du das versprechen?",
+      "lit": "Kannst du es garantieren?"
+    },
+    {
+      "id": "h4-l28-s13",
+      "zh": "浩然保证，下次一定早到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "保证|bao3 zheng4",
+        "下|xia4",
+        "次|ci4",
+        "一定|yi2 ding4",
+        "早|zao3",
+        "到|dao4"
+      ],
+      "spoken": "hao4 ran2/bao3 zheng4 , xia4/ci4/yi2 ding4/zao3/dao4 .",
+      "de": "Haoran verspricht, nächstes Mal bestimmt früh da zu sein.",
+      "lit": "Haoran garantiert, nächstes Mal bestimmt früh anzukommen."
+    },
+    {
+      "id": "h4-l28-s14",
+      "zh": "我不能保证她会来。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "能|neng2",
+        "保证|bao3 zheng4",
+        "她|ta1",
+        "会|hui4",
+        "来|lai2"
+      ],
+      "spoken": "wo3/bu4/neng2/bao3 zheng4/ta1/hui4/lai2 .",
+      "de": "Ich kann nicht garantieren, dass sie kommt."
+    },
+    {
+      "id": "h4-l28-s15",
+      "zh": "嗯，我保证。",
+      "words": [
+        "嗯|ng4",
+        "我|wo3",
+        "保证|bao3 zheng4"
+      ],
+      "spoken": "ng4 , wo2/bao3 zheng4 .",
+      "de": "Ja, versprochen.",
+      "lit": "Hm, ich garantiere es."
+    },
+    {
+      "id": "h4-l28-s16",
+      "zh": "浩然不敢再迟到了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "敢|gan3",
+        "再|zai4",
+        "迟到|chi2 dao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/bu4/gan3/zai4/chi2 dao4/le5 .",
+      "de": "Haoran traut sich nicht, noch einmal zu spät zu kommen."
+    },
+    {
+      "id": "h4-l28-s17",
+      "zh": "欣怡建议他请晓雨吃一顿北京菜。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "建议|jian4 yi4",
+        "他|ta1",
+        "请|qing3",
+        "晓雨|xiao3 yu3",
+        "吃|chi1",
+        "一|yi1",
+        "顿|dun4",
+        "北京|bei3 jing1",
+        "菜|cai4"
+      ],
+      "spoken": "xin1 yi2/jian4 yi4/ta1/qing2/xiao2 yu3/chi1/yi2/dun4/bei3 jing1/cai4 .",
+      "de": "Xinyi schlägt vor, dass er Xiaoyu zu Pekinger Küche einlädt.",
+      "lit": "Xinyi schlägt vor, dass er Xiaoyu zu einer Mahlzeit mit Pekinger Gerichten einlädt."
+    },
+    {
+      "id": "h4-l28-s18",
+      "zh": "晓雨喜欢美食，再说，浩然也知道很多好饭馆。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "喜欢|xi3 huan5",
+        "美食|mei3 shi2",
+        "再说|zai4 shuo1",
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "知道|zhi1 dao4",
+        "很|hen3",
+        "多|duo1",
+        "好|hao3",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "xiao2 yu2/xi3 huan5/mei3 shi2 , zai4 shuo1 , hao4 ran2/ye3/zhi1 dao4/hen3/duo1/hao3/fan4 guan3 .",
+      "de": "Xiaoyu liebt gutes Essen, und außerdem kennt Haoran viele gute Restaurants.",
+      "lit": "Xiaoyu mag Leckereien, außerdem kennt Haoran auch viele gute Restaurants."
+    },
+    {
+      "id": "h4-l28-s19",
+      "zh": "浩然想陪晓雨去打羽毛球。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "陪|pei2",
+        "晓雨|xiao3 yu3",
+        "去|qu4",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2"
+      ],
+      "spoken": "hao4 ran2/xiang3/pei2/xiao2 yu3/qu4/da2/yu3 mao2 qiu2 .",
+      "de": "Haoran möchte mit Xiaoyu Badminton spielen gehen.",
+      "lit": "Haoran will Xiaoyu begleiten, Badminton spielen zu gehen."
+    },
+    {
+      "id": "h4-l28-s20",
+      "zh": "这条街上有很多美食。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "街|jie1",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "美食|mei3 shi2"
+      ],
+      "spoken": "zhe4/tiao2/jie1/shang4/you2/hen3/duo1/mei3 shi2 .",
+      "de": "In dieser Straße gibt es viele Leckereien.",
+      "lit": "Auf dieser Straße gibt es viel leckeres Essen."
+    },
+    {
+      "id": "h4-l28-s21",
+      "zh": "你有什么建议？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "什么|shen2 me5",
+        "建议|jian4 yi4"
+      ],
+      "spoken": "ni2/you3/shen2 me5/jian4 yi4 ?",
+      "de": "Was schlägst du vor?",
+      "lit": "Was für einen Vorschlag hast du?"
+    },
+    {
+      "id": "h4-l28-s22",
+      "zh": "今天太晚了，明天再说吧。",
+      "words": [
+        "今天|jin1 tian1",
+        "太|tai4",
+        "晚|wan3",
+        "了|le5",
+        "明天|ming2 tian1",
+        "再说|zai4 shuo1",
+        "吧|ba5"
+      ],
+      "spoken": "jin1 tian1/tai4/wan3/le5 , ming2 tian1/zai4 shuo1/ba5 .",
+      "de": "Es ist schon zu spät heute, reden wir morgen weiter.",
+      "lit": "Heute ist es zu spät, besprechen wir es morgen."
+    },
+    {
+      "id": "h4-l28-s23",
+      "zh": "周末我陪你去买礼物。",
+      "words": [
+        "周末|zhou1 mo4",
+        "我|wo3",
+        "陪|pei2",
+        "你|ni3",
+        "去|qu4",
+        "买|mai3",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "zhou1 mo4/wo3/pei2/ni3/qu4/mai2/li3 wu4 .",
+      "de": "Am Wochenende gehe ich mit dir ein Geschenk kaufen.",
+      "lit": "Am Wochenende begleite ich dich, ein Geschenk kaufen zu gehen.",
+      "alt": [
+        "我周末陪你去买礼物。"
+      ]
+    },
+    {
+      "id": "h4-l28-s24",
+      "zh": "丽娜建议他先给晓雨写一封信。",
+      "words": [
+        "丽娜|li4 na4",
+        "建议|jian4 yi4",
+        "他|ta1",
+        "先|xian1",
+        "给|gei3",
+        "晓雨|xiao3 yu3",
+        "写|xie3",
+        "一|yi1",
+        "封|feng1",
+        "信|xin4"
+      ],
+      "spoken": "li4 na4/jian4 yi4/ta1/xian1/gei2/xiao2 yu2/xie3/yi4/feng1/xin4 .",
+      "de": "Lena schlägt vor, dass er Xiaoyu zuerst einen Brief schreibt."
+    },
+    {
+      "id": "h4-l28-s25",
+      "zh": "浩然的烦恼，欣怡都知道。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "烦恼|fan2 nao3",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "知道|zhi1 dao4"
+      ],
+      "spoken": "hao4 ran2/de5/fan2 nao3 , xin1 yi2/dou1/zhi1 dao4 .",
+      "de": "Xinyi kennt alle Sorgen von Haoran.",
+      "lit": "Haorans Sorgen, Xinyi kennt sie alle."
+    },
+    {
+      "id": "h4-l28-s26",
+      "zh": "浩然笑着，内心却很着急。",
+      "words": [
+        "浩然|hao4 ran2",
+        "笑|xiao4",
+        "着|zhe5",
+        "内心|nei4 xin1",
+        "却|que4",
+        "很|hen3",
+        "着急|zhao2 ji2"
+      ],
+      "spoken": "hao4 ran2/xiao4/zhe5 , nei4 xin1/que4/hen3/zhao2 ji2 .",
+      "de": "Haoran lächelt, aber innerlich ist er sehr unruhig.",
+      "lit": "Haoran lächelt, im Innersten ist er aber sehr unruhig."
+    },
+    {
+      "id": "h4-l28-s27",
+      "zh": "有烦恼的时候，可以跟朋友说说。",
+      "words": [
+        "有|you3",
+        "烦恼|fan2 nao3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "可以|ke3 yi3",
+        "跟|gen1",
+        "朋友|peng2 you5",
+        "说说|shuo1 shuo5"
+      ],
+      "spoken": "you3/fan2 nao3/de5/shi2 hou5 , ke2 yi3/gen1/peng2 you5/shuo1 shuo5 .",
+      "de": "Wenn man Sorgen hat, kann man mit Freunden darüber reden.",
+      "lit": "Wenn man Sorgen hat, kann man mit Freunden ein bisschen darüber sprechen."
+    },
+    {
+      "id": "h4-l28-s28",
+      "zh": "浩然内心很喜欢晓雨，可是说不出来。",
+      "words": [
+        "浩然|hao4 ran2",
+        "内心|nei4 xin1",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "晓雨|xiao3 yu3",
+        "可是|ke3 shi4",
+        "说|shuo1",
+        "不|bu4",
+        "出来|chu1 lai2"
+      ],
+      "spoken": "hao4 ran2/nei4 xin1/hen2/xi3 huan5/xiao2 yu3 , ke3 shi4/shuo1/bu5/chu1 lai5 .",
+      "de": "Im Innersten mag Haoran Xiaoyu sehr, aber er bringt es nicht über die Lippen.",
+      "lit": "Haoran mag Xiaoyu im Innersten sehr, aber er kann es nicht aussprechen."
+    },
+    {
+      "id": "h4-l28-s29",
+      "zh": "每个人都有自己的烦恼。",
+      "words": [
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "有|you3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "烦恼|fan2 nao3"
+      ],
+      "spoken": "mei3/ge5/ren2/dou1/you3/zi4 ji3/de5/fan2 nao3 .",
+      "de": "Jeder hat seine eigenen Sorgen."
+    },
+    {
+      "id": "h4-l28-s30",
+      "zh": "浩然不想让别人知道他的烦恼。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "想|xiang3",
+        "让|rang4",
+        "别人|bie2 ren2",
+        "知道|zhi1 dao4",
+        "他|ta1",
+        "的|de5",
+        "烦恼|fan2 nao3"
+      ],
+      "spoken": "hao4 ran2/bu4/xiang3/rang4/bie2 ren2/zhi1 dao4/ta1/de5/fan2 nao3 .",
+      "de": "Haoran will nicht, dass andere von seinen Sorgen wissen."
+    },
+    {
+      "id": "h4-l28-s31",
+      "zh": "她生气，是因为她内心很失望。",
+      "words": [
+        "她|ta1",
+        "生气|sheng1 qi4",
+        "是|shi4",
+        "因为|yin1 wei4",
+        "她|ta1",
+        "内心|nei4 xin1",
+        "很|hen3",
+        "失望|shi1 wang4"
+      ],
+      "spoken": "ta1/sheng1 qi4 , shi4/yin1 wei4/ta1/nei4 xin1/hen3/shi1 wang4 .",
+      "de": "Sie ist verärgert, weil sie im Innersten sehr enttäuscht ist.",
+      "lit": "Dass sie sich ärgert, ist, weil sie im Innersten sehr enttäuscht ist."
+    },
+    {
+      "id": "h4-l28-s32",
+      "zh": "晓雨脾气好，不会一直生气的。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "脾气|pi2 qi5",
+        "好|hao3",
+        "不|bu4",
+        "会|hui4",
+        "一直|yi4 zhi2",
+        "生气|sheng1 qi4",
+        "的|de5"
+      ],
+      "spoken": "xiao2 yu3/pi2 qi5/hao3 , bu2/hui4/yi4 zhi2/sheng1 qi4/de5 .",
+      "de": "Xiaoyu ist gutmütig, sie wird nicht ewig böse sein.",
+      "lit": "Xiaoyus Temperament ist gut, sie wird sich nicht die ganze Zeit ärgern."
+    },
+    {
+      "id": "h4-l28-s33",
+      "zh": "浩然带着鲜花去找晓雨道歉。",
+      "words": [
+        "浩然|hao4 ran2",
+        "带|dai4",
+        "着|zhe5",
+        "鲜花|xian1 hua1",
+        "去|qu4",
+        "找|zhao3",
+        "晓雨|xiao3 yu3",
+        "道歉|dao4 qian4"
+      ],
+      "spoken": "hao4 ran2/dai4/zhe5/xian1 hua1/qu4/zhao2/xiao2 yu3/dao4 qian4 .",
+      "de": "Haoran geht mit Blumen zu Xiaoyu, um sich zu entschuldigen.",
+      "lit": "Haoran nimmt frische Blumen mit und geht zu Xiaoyu, um sich zu entschuldigen."
+    },
+    {
+      "id": "h4-l28-s34",
+      "zh": "晓雨说，要是他再迟到，她就不原谅他了。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "说|shuo1",
+        "要是|yao4 shi5",
+        "他|ta1",
+        "再|zai4",
+        "迟到|chi2 dao4",
+        "她|ta1",
+        "就|jiu4",
+        "不|bu4",
+        "原谅|yuan2 liang4",
+        "他|ta1",
+        "了|le5"
+      ],
+      "spoken": "xiao2 yu3/shuo1 , yao4 shi5/ta1/zai4/chi2 dao4 , ta1/jiu4/bu4/yuan2 liang4/ta1/le5 .",
+      "de": "Xiaoyu sagt, wenn er noch einmal zu spät kommt, verzeiht sie ihm nicht mehr."
+    },
+    {
+      "id": "h4-l28-s35",
+      "zh": "最后，浩然陪晓雨吃了一晚上的美食。",
+      "words": [
+        "最后|zui4 hou4",
+        "浩然|hao4 ran2",
+        "陪|pei2",
+        "晓雨|xiao3 yu3",
+        "吃|chi1",
+        "了|le5",
+        "一|yi1",
+        "晚上|wan3 shang5",
+        "的|de5",
+        "美食|mei3 shi2"
+      ],
+      "spoken": "zui4 hou4 , hao4 ran2/pei2/xiao2 yu3/chi1/le5/yi4/wan3 shang5/de5/mei3 shi2 .",
+      "de": "Am Ende isst Haoran mit Xiaoyu einen ganzen Abend lang Leckereien.",
+      "lit": "Zuletzt hat Haoran Xiaoyu begleitet und einen ganzen Abend lang leckeres Essen gegessen."
+    },
+    {
+      "id": "h4-l28-s36",
+      "zh": "晓雨原谅了他，还笑他太害羞。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "原谅|yuan2 liang4",
+        "了|le5",
+        "他|ta1",
+        "还|hai2",
+        "笑|xiao4",
+        "他|ta1",
+        "太|tai4",
+        "害羞|hai4 xiu1"
+      ],
+      "spoken": "xiao2 yu3/yuan2 liang4/le5/ta1 , hai2/xiao4/ta1/tai4/hai4 xiu1 .",
+      "de": "Xiaoyu verzeiht ihm und zieht ihn auf, weil er so schüchtern ist.",
+      "lit": "Xiaoyu hat ihm verziehen und lacht ihn noch aus, weil er zu schüchtern ist."
+    },
+    {
+      "id": "h4-l28-s37",
+      "zh": "尽管晓雨原谅了他，浩然还是有点儿不好意思。",
+      "words": [
+        "尽管|jin3 guan3",
+        "晓雨|xiao3 yu3",
+        "原谅|yuan2 liang4",
+        "了|le5",
+        "他|ta1",
+        "浩然|hao4 ran2",
+        "还是|hai2 shi5",
+        "有点儿|you3 dian3 r5",
+        "不好意思|bu4 hao3 yi4 si5"
+      ],
+      "spoken": "jin2 guan2/xiao2 yu3/yuan2 liang4/le5/ta1 , hao4 ran2/hai2 shi5/you2 dian3 r5/bu4 hao3 yi4 si5 .",
+      "de": "Obwohl Xiaoyu ihm verziehen hat, ist es Haoran noch ein bisschen peinlich."
+    },
+    {
+      "id": "h4-l28-s38",
+      "zh": "晓雨已经不气了。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "已经|yi3 jing1",
+        "不|bu4",
+        "气|qi4",
+        "了|le5"
+      ],
+      "spoken": "xiao2 yu2/yi3 jing1/bu2/qi4/le5 .",
+      "de": "Xiaoyu ist nicht mehr böse.",
+      "lit": "Xiaoyu ist schon nicht mehr verärgert."
+    },
+    {
+      "id": "h4-l28-s39",
+      "zh": "啊，这么多美食！",
+      "words": [
+        "啊|a1",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "美食|mei3 shi2"
+      ],
+      "spoken": "a1 , zhe4 me5/duo1/mei3 shi2 !",
+      "de": "Oh, so viele Leckereien!"
+    },
+    {
+      "id": "h4-l28-s40",
+      "zh": "晓雨既喜欢吃，又会吃。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "既|ji4",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "又|you4",
+        "会|hui4",
+        "吃|chi1"
+      ],
+      "spoken": "xiao2 yu3/ji4/xi3 huan5/chi1 , you4/hui4/chi1 .",
+      "de": "Xiaoyu isst gern und weiß auch, was gut schmeckt.",
+      "lit": "Xiaoyu isst sowohl gern als auch versteht sie zu essen."
+    },
+    {
+      "id": "h4-l28-v01",
+      "zh": "你觉得老师会原谅我吗？",
+      "words": [
+        "你|ni3",
+        "觉得|jue2 de5",
+        "老师|lao3 shi1",
+        "会|hui4",
+        "原谅|yuan2 liang4",
+        "我|wo3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jue2 de5/lao3 shi1/hui4/yuan2 liang4/wo3/ma5 ?",
+      "de": "Glaubst du, der Lehrer verzeiht mir?",
+      "lit": "Findest du, der Lehrer wird mir verzeihen?",
+      "of": "h4-l28-s03"
+    },
+    {
+      "id": "h4-l28-v02",
+      "zh": "丽娜建议他请晓雨去看电影。",
+      "words": [
+        "丽娜|li4 na4",
+        "建议|jian4 yi4",
+        "他|ta1",
+        "请|qing3",
+        "晓雨|xiao3 yu3",
+        "去|qu4",
+        "看|kan4",
+        "电影|dian4 ying3"
+      ],
+      "spoken": "li4 na4/jian4 yi4/ta1/qing2/xiao2 yu3/qu4/kan4/dian4 ying3 .",
+      "de": "Lena schlägt vor, dass er Xiaoyu ins Kino einlädt.",
+      "lit": "Lena schlägt vor, dass er Xiaoyu einlädt, einen Film anzusehen.",
+      "of": "h4-l28-s17"
+    },
+    {
+      "id": "h4-l29-s01",
+      "zh": "这几天浩然的心情特别好。",
+      "words": [
+        "这|zhe4",
+        "几|ji3",
+        "天|tian1",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "心情|xin1 qing2",
+        "特别|te4 bie2",
+        "好|hao3"
+      ],
+      "spoken": "zhe4/ji3/tian1/hao4 ran2/de5/xin1 qing2/te4 bie2/hao3 .",
+      "de": "In diesen Tagen ist Haoran besonders gut gelaunt.",
+      "lit": "Diese paar Tage ist Haorans Stimmung besonders gut."
+    },
+    {
+      "id": "h4-l29-s02",
+      "zh": "周末他们过得很愉快。",
+      "words": [
+        "周末|zhou1 mo4",
+        "他们|ta1 men5",
+        "过|guo4",
+        "得|de5",
+        "很|hen3",
+        "愉快|yu2 kuai4"
+      ],
+      "spoken": "zhou1 mo4/ta1 men5/guo4/de5/hen3/yu2 kuai4 .",
+      "de": "Sie hatten ein schönes Wochenende.",
+      "lit": "Am Wochenende haben sie es sehr angenehm verbracht.",
+      "alt": [
+        "他们周末过得很愉快。"
+      ]
+    },
+    {
+      "id": "h4-l29-s03",
+      "zh": "你感觉怎么样？",
+      "words": [
+        "你|ni3",
+        "感觉|gan3 jue2",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni2/gan3 jue2/zen3 me5 yang4 ?",
+      "de": "Wie fühlst du dich?"
+    },
+    {
+      "id": "h4-l29-s04",
+      "zh": "浩然的心跳得很快。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "心|xin1",
+        "跳|tiao4",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "hao4 ran2/de5/xin1/tiao4/de5/hen3/kuai4 .",
+      "de": "Haorans Herz schlägt sehr schnell.",
+      "lit": "Haorans Herz springt sehr schnell."
+    },
+    {
+      "id": "h4-l29-s05",
+      "zh": "妈妈一听，就感觉到他心情不错。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "一|yi1",
+        "听|ting1",
+        "就|jiu4",
+        "感觉|gan3 jue2",
+        "到|dao4",
+        "他|ta1",
+        "心情|xin1 qing2",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "ma1 ma5/yi4/ting1 , jiu4/gan3 jue2/dao4/ta1/xin1 qing2/bu2 cuo4 .",
+      "de": "Kaum hört die Mutter seine Stimme, spürt sie, dass er gute Laune hat.",
+      "lit": "Sobald die Mutter zuhört, fühlt sie, dass seine Stimmung nicht schlecht ist."
+    },
+    {
+      "id": "h4-l29-s06",
+      "zh": "晓雨的心很好，已经不生气了。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "的|de5",
+        "心|xin1",
+        "很|hen3",
+        "好|hao3",
+        "已经|yi3 jing1",
+        "不|bu4",
+        "生气|sheng1 qi4",
+        "了|le5"
+      ],
+      "spoken": "xiao2 yu3/de5/xin1/hen2/hao3 , yi3 jing1/bu4/sheng1 qi4/le5 .",
+      "de": "Xiaoyu ist gutherzig und ist schon nicht mehr böse.",
+      "lit": "Xiaoyus Herz ist sehr gut, sie ärgert sich schon nicht mehr."
+    },
+    {
+      "id": "h4-l29-s07",
+      "zh": "再说，我感觉她也喜欢你。",
+      "words": [
+        "再说|zai4 shuo1",
+        "我|wo3",
+        "感觉|gan3 jue2",
+        "她|ta1",
+        "也|ye3",
+        "喜欢|xi3 huan5",
+        "你|ni3"
+      ],
+      "spoken": "zai4 shuo1 , wo2/gan3 jue2/ta1/ye2/xi3 huan5/ni3 .",
+      "de": "Außerdem habe ich das Gefühl, sie mag dich auch.",
+      "lit": "Außerdem fühle ich, sie mag dich auch."
+    },
+    {
+      "id": "h4-l29-s08",
+      "zh": "你的心不在这儿，一直在看手机。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "心|xin1",
+        "不|bu4",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "看|kan4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "ni3/de5/xin1/bu2/zai4/zhe4 r5 , yi4 zhi2/zai4/kan4/shou3 ji1 .",
+      "de": "Du bist mit den Gedanken woanders, du schaust die ganze Zeit aufs Handy.",
+      "lit": "Dein Herz ist nicht hier, du schaust die ganze Zeit aufs Handy."
+    },
+    {
+      "id": "h4-l29-s09",
+      "zh": "这个电话使妈妈非常高兴。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "电话|dian4 hua4",
+        "使|shi3",
+        "妈妈|ma1 ma5",
+        "非常|fei1 chang2",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "zhe4/ge5/dian4 hua4/shi3/ma1 ma5/fei1 chang2/gao1 xing4 .",
+      "de": "Dieser Anruf macht die Mutter überglücklich.",
+      "lit": "Dieser Anruf bewirkt, dass die Mutter außerordentlich froh ist."
+    },
+    {
+      "id": "h4-l29-s10",
+      "zh": "晓雨的笑让浩然忘了紧张。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "的|de5",
+        "笑|xiao4",
+        "让|rang4",
+        "浩然|hao4 ran2",
+        "忘|wang4",
+        "了|le5",
+        "紧张|jin3 zhang1"
+      ],
+      "spoken": "xiao2 yu3/de5/xiao4/rang4/hao4 ran2/wang4/le5/jin3 zhang1 .",
+      "de": "Xiaoyus Lachen lässt Haoran seine Nervosität vergessen.",
+      "lit": "Xiaoyus Lachen lässt Haoran vergessen, nervös zu sein."
+    },
+    {
+      "id": "h4-l29-s11",
+      "zh": "那次误会使他明白了很多。",
+      "words": [
+        "那|na4",
+        "次|ci4",
+        "误会|wu4 hui4",
+        "使|shi3",
+        "他|ta1",
+        "明白|ming2 bai5",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "na4/ci4/wu4 hui4/shi3/ta1/ming2 bai5/le5/hen3/duo1 .",
+      "de": "Das Missverständnis hat ihm vieles klargemacht.",
+      "lit": "Jenes Missverständnis hat bewirkt, dass er vieles verstanden hat."
+    },
+    {
+      "id": "h4-l29-s12",
+      "zh": "那天晚上使晓雨改变了对浩然的印象。",
+      "words": [
+        "那|na4",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "使|shi3",
+        "晓雨|xiao3 yu3",
+        "改变|gai3 bian4",
+        "了|le5",
+        "对|dui4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "印象|yin4 xiang4"
+      ],
+      "spoken": "na4/tian1/wan3 shang5/shi2/xiao2 yu2/gai3 bian4/le5/dui4/hao4 ran2/de5/yin4 xiang4 .",
+      "de": "Jener Abend hat Xiaoyus Eindruck von Haoran verändert.",
+      "lit": "Jener Abend hat bewirkt, dass Xiaoyu ihren Eindruck von Haoran geändert hat."
+    },
+    {
+      "id": "h4-l29-s13",
+      "zh": "晓雨的幽默让大家都很愉快。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "的|de5",
+        "幽默|you1 mo4",
+        "让|rang4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "很|hen3",
+        "愉快|yu2 kuai4"
+      ],
+      "spoken": "xiao2 yu3/de5/you1 mo4/rang4/da4 jia1/dou1/hen3/yu2 kuai4 .",
+      "de": "Mit ihrem Humor sorgt Xiaoyu bei allen für gute Stimmung.",
+      "lit": "Xiaoyus Humor lässt alle sehr fröhlich sein."
+    },
+    {
+      "id": "h4-l29-s14",
+      "zh": "打羽毛球使人心情愉快。",
+      "words": [
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "使|shi3",
+        "人|ren2",
+        "心情|xin1 qing2",
+        "愉快|yu2 kuai4"
+      ],
+      "spoken": "da2/yu3 mao2 qiu2/shi3/ren2/xin1 qing2/yu2 kuai4 .",
+      "de": "Badminton macht gute Laune.",
+      "lit": "Badminton spielen bewirkt, dass die Stimmung der Menschen fröhlich ist."
+    },
+    {
+      "id": "h4-l29-s15",
+      "zh": "晓雨说，浩然是她见过最害羞的男士。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "说|shuo1",
+        "浩然|hao4 ran2",
+        "是|shi4",
+        "她|ta1",
+        "见|jian4",
+        "过|guo5",
+        "最|zui4",
+        "害羞|hai4 xiu1",
+        "的|de5",
+        "男士|nan2 shi4"
+      ],
+      "spoken": "xiao2 yu3/shuo1 , hao4 ran2/shi4/ta1/jian4/guo5/zui4/hai4 xiu1/de5/nan2 shi4 .",
+      "de": "Xiaoyu sagt, Haoran sei der schüchternste Mann, den sie je getroffen hat.",
+      "lit": "Xiaoyu sagt, Haoran ist der schüchternste Herr, den sie gesehen hat."
+    },
+    {
+      "id": "h4-l29-s16",
+      "zh": "浩然终于敢跟妈妈说了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "终于|zhong1 yu2",
+        "敢|gan3",
+        "跟|gen1",
+        "妈妈|ma1 ma5",
+        "说|shuo1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/zhong1 yu2/gan3/gen1/ma1 ma5/shuo1/le5 .",
+      "de": "Endlich traut sich Haoran, es seiner Mutter zu sagen.",
+      "lit": "Haoran traut sich endlich, es der Mutter zu sagen."
+    },
+    {
+      "id": "h4-l29-s17",
+      "zh": "浩然以前不太相信爱情。",
+      "words": [
+        "浩然|hao4 ran2",
+        "以前|yi3 qian2",
+        "不|bu4",
+        "太|tai4",
+        "相信|xiang1 xin4",
+        "爱情|ai4 qing2"
+      ],
+      "spoken": "hao4 ran2/yi3 qian2/bu2/tai4/xiang1 xin4/ai4 qing2 .",
+      "de": "Früher hat Haoran nicht so recht an die Liebe geglaubt.",
+      "lit": "Haoran hat früher nicht sehr an die Liebe geglaubt.",
+      "alt": [
+        "以前浩然不太相信爱情。"
+      ]
+    },
+    {
+      "id": "h4-l29-s18",
+      "zh": "他们的感情越来越好。",
+      "words": [
+        "他们|ta1 men5",
+        "的|de5",
+        "感情|gan3 qing2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "ta1 men5/de5/gan3 qing2/yue4/lai2/yue4/hao3 .",
+      "de": "Die beiden mögen sich immer mehr.",
+      "lit": "Ihre Gefühle werden immer besser."
+    },
+    {
+      "id": "h4-l29-s19",
+      "zh": "妈妈只希望儿子幸福。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "只|zhi3",
+        "希望|xi1 wang4",
+        "儿子|er2 zi5",
+        "幸福|xing4 fu2"
+      ],
+      "spoken": "ma1 ma5/zhi3/xi1 wang4/er2 zi5/xing4 fu2 .",
+      "de": "Die Mutter wünscht sich nur, dass ihr Sohn glücklich ist.",
+      "lit": "Die Mutter hofft nur, dass der Sohn glücklich ist."
+    },
+    {
+      "id": "h4-l29-s20",
+      "zh": "在中国，很多父母很关心孩子的爱情。",
+      "words": [
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "很|hen3",
+        "多|duo1",
+        "父母|fu4 mu3",
+        "很|hen3",
+        "关心|guan1 xin1",
+        "孩子|hai2 zi5",
+        "的|de5",
+        "爱情|ai4 qing2"
+      ],
+      "spoken": "zai4/zhong1 guo2 , hen3/duo1/fu4 mu2/hen3/guan1 xin1/hai2 zi5/de5/ai4 qing2 .",
+      "de": "In China kümmern sich viele Eltern sehr um das Liebesleben ihrer Kinder.",
+      "lit": "In China kümmern sich viele Eltern sehr um die Liebe ihrer Kinder."
+    },
+    {
+      "id": "h4-l29-s21",
+      "zh": "浩然和晓雨看起来很幸福。",
+      "words": [
+        "浩然|hao4 ran2",
+        "和|he2",
+        "晓雨|xiao3 yu3",
+        "看|kan4",
+        "起来|qi3 lai2",
+        "很|hen3",
+        "幸福|xing4 fu2"
+      ],
+      "spoken": "hao4 ran2/he2/xiao2 yu3/kan4/qi3 lai5/hen3/xing4 fu2 .",
+      "de": "Haoran und Xiaoyu sehen sehr glücklich aus."
+    },
+    {
+      "id": "h4-l29-s22",
+      "zh": "感情的事，要是太着急，就不好了。",
+      "words": [
+        "感情|gan3 qing2",
+        "的|de5",
+        "事|shi4",
+        "要是|yao4 shi5",
+        "太|tai4",
+        "着急|zhao2 ji2",
+        "就|jiu4",
+        "不|bu4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "gan3 qing2/de5/shi4 , yao4 shi5/tai4/zhao2 ji2 , jiu4/bu4/hao3/le5 .",
+      "de": "In Herzensdingen ist es nicht gut, wenn man es überstürzt.",
+      "lit": "Bei Gefühlsangelegenheiten, wenn man zu ungeduldig ist, ist es nicht gut."
+    },
+    {
+      "id": "h4-l29-s23",
+      "zh": "嗯，我现在很幸福。",
+      "words": [
+        "嗯|ng4",
+        "我|wo3",
+        "现在|xian4 zai4",
+        "很|hen3",
+        "幸福|xing4 fu2"
+      ],
+      "spoken": "ng4 , wo3/xian4 zai4/hen3/xing4 fu2 .",
+      "de": "Ja, ich bin jetzt sehr glücklich.",
+      "lit": "Hm, ich bin jetzt sehr glücklich.",
+      "alt": [
+        "嗯，现在我很幸福。"
+      ]
+    },
+    {
+      "id": "h4-l29-s24",
+      "zh": "晓雨既活泼，又很关心别人。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "既|ji4",
+        "活泼|huo2 po1",
+        "又|you4",
+        "很|hen3",
+        "关心|guan1 xin1",
+        "别人|bie2 ren2"
+      ],
+      "spoken": "xiao2 yu3/ji4/huo2 po1 , you4/hen3/guan1 xin1/bie2 ren2 .",
+      "de": "Xiaoyu ist lebhaft und kümmert sich zugleich um andere.",
+      "lit": "Xiaoyu ist sowohl lebhaft als auch kümmert sie sich sehr um andere."
+    },
+    {
+      "id": "h4-l29-s25",
+      "zh": "欣怡有点儿羡慕他们。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "有点儿|you3 dian3 r5",
+        "羡慕|xian4 mu4",
+        "他们|ta1 men5"
+      ],
+      "spoken": "xin1 yi2/you2 dian3 r5/xian4 mu4/ta1 men5 .",
+      "de": "Xinyi beneidet die beiden ein bisschen.",
+      "lit": "Xinyi beneidet sie ein bisschen."
+    },
+    {
+      "id": "h4-l29-s26",
+      "zh": "浩然说，他永远不会忘了那十五分钟。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "永远|yong3 yuan3",
+        "不|bu4",
+        "会|hui4",
+        "忘|wang4",
+        "了|le5",
+        "那|na4",
+        "十|shi2",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "hao4 ran2/shuo1 , ta1/yong2 yuan3/bu2/hui4/wang4/le5/na4/shi2/wu3/fen1 zhong1 .",
+      "de": "Haoran sagt, diese fünfzehn Minuten werde er nie vergessen.",
+      "lit": "Haoran sagt, er wird jene fünfzehn Minuten für immer nicht vergessen."
+    },
+    {
+      "id": "h4-l29-s27",
+      "zh": "找到一个真正喜欢的人，不容易。",
+      "words": [
+        "找|zhao3",
+        "到|dao4",
+        "一|yi1",
+        "个|ge4",
+        "真正|zhen1 zheng4",
+        "喜欢|xi3 huan5",
+        "的|de5",
+        "人|ren2",
+        "不|bu4",
+        "容易|rong2 yi4"
+      ],
+      "spoken": "zhao3/dao4/yi2/ge5/zhen1 zheng4/xi3 huan5/de5/ren2 , bu4/rong2 yi4 .",
+      "de": "Jemanden zu finden, den man wirklich mag, ist nicht leicht.",
+      "lit": "Einen Menschen zu finden, den man wirklich mag, ist nicht leicht."
+    },
+    {
+      "id": "h4-l29-s28",
+      "zh": "妈妈说，这是一生的大事。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "说|shuo1",
+        "这|zhe4",
+        "是|shi4",
+        "一生|yi4 sheng1",
+        "的|de5",
+        "大|da4",
+        "事|shi4"
+      ],
+      "spoken": "ma1 ma5/shuo1 , zhe4/shi4/yi4 sheng1/de5/da4/shi4 .",
+      "de": "Die Mutter sagt, das sei eine Sache fürs ganze Leben.",
+      "lit": "Die Mutter sagt, das ist ein großes Ereignis des ganzen Lebens."
+    },
+    {
+      "id": "h4-l29-s29",
+      "zh": "大家都羡慕浩然。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "羡慕|xian4 mu4",
+        "浩然|hao4 ran2"
+      ],
+      "spoken": "da4 jia1/dou1/xian4 mu4/hao4 ran2 .",
+      "de": "Alle beneiden Haoran."
+    },
+    {
+      "id": "h4-l29-s30",
+      "zh": "我想一生都跟她在一起。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "一生|yi4 sheng1",
+        "都|dou1",
+        "跟|gen1",
+        "她|ta1",
+        "在|zai4",
+        "一起|yi4 qi3"
+      ],
+      "spoken": "wo2/xiang3/yi4 sheng1/dou1/gen1/ta1/zai4/yi4 qi3 .",
+      "de": "Ich möchte mein ganzes Leben mit ihr zusammen sein."
+    },
+    {
+      "id": "h4-l29-s31",
+      "zh": "真正的朋友永远是朋友。",
+      "words": [
+        "真正|zhen1 zheng4",
+        "的|de5",
+        "朋友|peng2 you5",
+        "永远|yong3 yuan3",
+        "是|shi4",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "zhen1 zheng4/de5/peng2 you5/yong2 yuan3/shi4/peng2 you5 .",
+      "de": "Echte Freunde bleiben für immer Freunde.",
+      "lit": "Wahre Freunde sind für immer Freunde."
+    },
+    {
+      "id": "h4-l29-s32",
+      "zh": "人的一生很短。",
+      "words": [
+        "人|ren2",
+        "的|de5",
+        "一生|yi4 sheng1",
+        "很|hen3",
+        "短|duan3"
+      ],
+      "spoken": "ren2/de5/yi4 sheng1/hen2/duan3 .",
+      "de": "Das Leben ist kurz.",
+      "lit": "Das ganze Leben eines Menschen ist sehr kurz."
+    },
+    {
+      "id": "h4-l29-s33",
+      "zh": "妈妈又问他，有没有女朋友。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "又|you4",
+        "问|wen4",
+        "他|ta1",
+        "有|you3",
+        "没有|mei2 you3",
+        "女朋友|nv3 peng2 you5"
+      ],
+      "spoken": "ma1 ma5/you4/wen4/ta1 , you3/mei2 you2/nv3 peng2 you5 .",
+      "de": "Die Mutter fragt ihn wieder, ob er eine Freundin hat.",
+      "lit": "Die Mutter fragt ihn wieder, ob er eine feste Freundin hat oder nicht."
+    },
+    {
+      "id": "h4-l29-s34",
+      "zh": "这次，浩然的回答跟以前不一样。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "回答|hui2 da2",
+        "跟|gen1",
+        "以前|yi3 qian2",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "zhe4/ci4 , hao4 ran2/de5/hui2 da2/gen1/yi3 qian2/bu4/yi2 yang4 .",
+      "de": "Diesmal ist Haorans Antwort anders als früher.",
+      "lit": "Dieses Mal ist Haorans Antwort nicht wie früher."
+    },
+    {
+      "id": "h4-l29-s35",
+      "zh": "他说，今年就带她回家一趟。",
+      "words": [
+        "他|ta1",
+        "说|shuo1",
+        "今年|jin1 nian2",
+        "就|jiu4",
+        "带|dai4",
+        "她|ta1",
+        "回|hui2",
+        "家|jia1",
+        "一|yi1",
+        "趟|tang4"
+      ],
+      "spoken": "ta1/shuo1 , jin1 nian2/jiu4/dai4/ta1/hui2/jia1/yi2/tang4 .",
+      "de": "Er sagt, dass er sie noch dieses Jahr mit nach Hause bringt.",
+      "lit": "Er sagt, dieses Jahr bringt er sie schon nach Hause mit."
+    },
+    {
+      "id": "h4-l29-s36",
+      "zh": "妈妈高兴死了，马上告诉了爸爸。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "高兴|gao1 xing4",
+        "死|si3",
+        "了|le5",
+        "马上|ma3 shang4",
+        "告诉|gao4 su5",
+        "了|le5",
+        "爸爸|ba4 ba5"
+      ],
+      "spoken": "ma1 ma5/gao1 xing4/si3/le5 , ma3 shang4/gao4 su5/le5/ba4 ba5 .",
+      "de": "Die Mutter ist überglücklich und erzählt es sofort dem Vater.",
+      "lit": "Die Mutter ist froh zum Sterben und hat es sofort dem Papa gesagt."
+    },
+    {
+      "id": "h4-l29-s37",
+      "zh": "这才是真正的爱情。",
+      "words": [
+        "这|zhe4",
+        "才|cai2",
+        "是|shi4",
+        "真正|zhen1 zheng4",
+        "的|de5",
+        "爱情|ai4 qing2"
+      ],
+      "spoken": "zhe4/cai2/shi4/zhen1 zheng4/de5/ai4 qing2 .",
+      "de": "Das ist wahre Liebe.",
+      "lit": "Das erst ist echte Liebe."
+    },
+    {
+      "id": "h4-l29-s38",
+      "zh": "欣怡说，浩然今年的计划，已经完成了一个。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "浩然|hao4 ran2",
+        "今年|jin1 nian2",
+        "的|de5",
+        "计划|ji4 hua4",
+        "已经|yi3 jing1",
+        "完成|wan2 cheng2",
+        "了|le5",
+        "一|yi1",
+        "个|ge4"
+      ],
+      "spoken": "xin1 yi2/shuo1 , hao4 ran2/jin1 nian2/de5/ji4 hua4 , yi3 jing1/wan2 cheng2/le5/yi2/ge5 .",
+      "de": "Xinyi sagt, einen von Haorans Plänen für dieses Jahr habe er schon geschafft.",
+      "lit": "Xinyi sagt, von Haorans Plänen für dieses Jahr hat er schon einen erledigt."
+    },
+    {
+      "id": "h4-l29-s39",
+      "zh": "尽管他们认识的时间不长，但是感情已经很好了。",
+      "words": [
+        "尽管|jin3 guan3",
+        "他们|ta1 men5",
+        "认识|ren4 shi5",
+        "的|de5",
+        "时间|shi2 jian1",
+        "不|bu4",
+        "长|chang2",
+        "但是|dan4 shi4",
+        "感情|gan3 qing2",
+        "已经|yi3 jing1",
+        "很|hen3",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "jin2 guan3/ta1 men5/ren4 shi5/de5/shi2 jian1/bu4/chang2 , dan4 shi4/gan3 qing2/yi3 jing1/hen2/hao3/le5 .",
+      "de": "Obwohl sie sich noch nicht lange kennen, mögen sich die beiden schon sehr.",
+      "lit": "Obwohl die Zeit, die sie sich kennen, nicht lang ist, sind die Gefühle schon sehr gut."
+    },
+    {
+      "id": "h4-l29-s40",
+      "zh": "希望你们永远幸福！",
+      "words": [
+        "希望|xi1 wang4",
+        "你们|ni3 men5",
+        "永远|yong3 yuan3",
+        "幸福|xing4 fu2"
+      ],
+      "spoken": "xi1 wang4/ni3 men5/yong2 yuan3/xing4 fu2 !",
+      "de": "Hoffentlich bleibt ihr für immer glücklich!",
+      "lit": "Ich hoffe, ihr seid für immer glücklich!"
+    },
+    {
+      "id": "h4-l29-v01",
+      "zh": "这几天丽娜的心情不太好。",
+      "words": [
+        "这|zhe4",
+        "几|ji3",
+        "天|tian1",
+        "丽娜|li4 na4",
+        "的|de5",
+        "心情|xin1 qing2",
+        "不|bu4",
+        "太|tai4",
+        "好|hao3"
+      ],
+      "spoken": "zhe4/ji3/tian1/li4 na4/de5/xin1 qing2/bu2/tai4/hao3 .",
+      "de": "In diesen Tagen ist Lena nicht so gut gelaunt.",
+      "lit": "Diese paar Tage ist Lenas Stimmung nicht sehr gut.",
+      "of": "h4-l29-s01"
+    },
+    {
+      "id": "h4-l29-v02",
+      "zh": "丽娜有点儿羡慕欣怡。",
+      "words": [
+        "丽娜|li4 na4",
+        "有点儿|you3 dian3 r5",
+        "羡慕|xian4 mu4",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "li4 na4/you2 dian3 r5/xian4 mu4/xin1 yi2 .",
+      "de": "Lena beneidet Xinyi ein bisschen.",
+      "of": "h4-l29-s25"
+    },
+    {
+      "id": "h4-l29-v03",
+      "zh": "丽娜说，她永远不会忘了北京的第一天。",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "她|ta1",
+        "永远|yong3 yuan3",
+        "不|bu4",
+        "会|hui4",
+        "忘|wang4",
+        "了|le5",
+        "北京|bei3 jing1",
+        "的|de5",
+        "第|di4",
+        "一|yi1",
+        "天|tian1"
+      ],
+      "spoken": "li4 na4/shuo1 , ta1/yong2 yuan3/bu2/hui4/wang4/le5/bei3 jing1/de5/di4/yi1/tian1 .",
+      "de": "Lena sagt, ihren ersten Tag in Peking werde sie nie vergessen.",
+      "lit": "Lena sagt, sie wird den ersten Tag in Peking für immer nicht vergessen.",
+      "of": "h4-l29-s26"
     }
   ]
 }

@@ -2050,6 +2050,193 @@
           ]
         }
       ]
+    },
+    {
+      "id": "genervt",
+      "de": "lästig",
+      "lines": [
+        {
+          "words": [
+            "烦|fan2"
+          ],
+          "text": "Genervt sein, die Laune ist schlecht: 我今天很烦。",
+          "cue": "genervt, schlecht gelaunt"
+        },
+        {
+          "words": [
+            "讨厌|tao3 yan4"
+          ],
+          "text": "Etwas oder jemanden nicht mögen: 我讨厌下雨。",
+          "cue": "nicht mögen"
+        },
+        {
+          "words": [
+            "麻烦|ma2 fan5"
+          ],
+          "text": "Umständlich, etwas macht Mühe: 这件事很麻烦。",
+          "cue": "umständlich, mühsam"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran hat schlecht geschlafen und ist heute schlecht gelaunt.",
+          "answer": "烦|fan2",
+          "wrong": [
+            "麻烦|ma2 fan5"
+          ]
+        },
+        {
+          "text": "Xiaoyu mag keine Männer, die immer zu spät kommen.",
+          "answer": "讨厌|tao3 yan4",
+          "wrong": [
+            "麻烦|ma2 fan5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "junge-frau",
+      "de": "Mädchen",
+      "lines": [
+        {
+          "words": [
+            "姑娘|gu1 niang5"
+          ],
+          "text": "Eine junge, meist unverheiratete Frau, herzlich gesagt: 这个姑娘很漂亮。",
+          "cue": "junge Frau"
+        },
+        {
+          "words": [
+            "女孩儿|nv3 hai2 r5"
+          ],
+          "text": "Ein Mädchen, vom Kind bis zur jungen Frau: 那个小女孩儿五岁。",
+          "cue": "Mädchen, auch ein Kind"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein kleines Mädchen von fünf Jahren spielt im Park.",
+          "answer": "女孩儿|nv3 hai2 r5",
+          "wrong": [
+            "姑娘|gu1 niang5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laune",
+      "de": "Laune",
+      "lines": [
+        {
+          "words": [
+            "脾气|pi2 qi5"
+          ],
+          "text": "Das Wesen eines Menschen, vor allem wie schnell er sich ärgert: 他脾气很好。",
+          "cue": "Temperament, Wesen"
+        },
+        {
+          "words": [
+            "心情|xin1 qing2"
+          ],
+          "text": "Die Stimmung gerade jetzt: 今天我心情很好。",
+          "cue": "Stimmung im Moment"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena ärgert sich fast nie, sie ist ein ruhiger Mensch.",
+          "answer": "脾气|pi2 qi5",
+          "wrong": [
+            "心情|xin1 qing2"
+          ]
+        },
+        {
+          "text": "Haoran hat heute gute Laune, weil er Xiaoyu trifft.",
+          "answer": "心情|xin1 qing2",
+          "wrong": [
+            "脾气|pi2 qi5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "froh-gluecklich",
+      "de": "froh, glücklich",
+      "lines": [
+        {
+          "words": [
+            "愉快|yu2 kuai4"
+          ],
+          "text": "Angenehm, meist über eine Zeit oder ein Treffen: 这是一个愉快的周末。",
+          "cue": "angenehm verbracht"
+        },
+        {
+          "words": [
+            "快乐|kuai4 le4"
+          ],
+          "text": "Fröhlich, oft in Wünschen: 生日快乐！",
+          "cue": "fröhlich, in Wünschen"
+        },
+        {
+          "words": [
+            "幸福|xing4 fu2"
+          ],
+          "text": "Tief und lange glücklich, in Familie und Liebe: 他们很幸福。",
+          "cue": "glücklich im Leben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf einer Karte steht: Alles Gute zum Geburtstag!",
+          "answer": "快乐|kuai4 le4",
+          "wrong": [
+            "愉快|yu2 kuai4"
+          ]
+        },
+        {
+          "text": "Zwei Menschen sind seit vielen Jahren zusammen und sehr glücklich.",
+          "answer": "幸福|xing4 fu2",
+          "wrong": [
+            "愉快|yu2 kuai4"
+          ]
+        },
+        {
+          "text": "Nach der Reise sagt Lena: Die Tage waren sehr angenehm.",
+          "answer": "愉快|yu2 kuai4",
+          "wrong": [
+            "幸福|xing4 fu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuehlen",
+      "de": "fühlen",
+      "lines": [
+        {
+          "words": [
+            "感觉|gan3 jue2"
+          ],
+          "text": "Fühlen, und als Nomen „das Gefühl“: 我感觉有点儿冷。",
+          "cue": "fühlen, auch: das Gefühl"
+        },
+        {
+          "words": [
+            "感到|gan3 dao4"
+          ],
+          "text": "Sich fühlen, vor Gefühlswörtern, eher geschrieben: 他感到很高兴。",
+          "cue": "sich fühlen, eher geschrieben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran erzählt: Das war ein ganz neues Gefühl.",
+          "answer": "感觉|gan3 jue2",
+          "wrong": [
+            "感到|gan3 dao4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -2718,6 +2905,182 @@
         "帮|bang1"
       ],
       "why": "帮 heißt „helfen“ bei einer Sache (帮我拿); 支持 „unterstützen“, hinter jemandem oder einer Idee stehen (我支持你)."
+    },
+    {
+      "words": [
+        "约|yue1",
+        "大约|da4 yue1",
+        "大概|da4 gai4",
+        "几乎|ji1 hu1"
+      ],
+      "why": "约 heißt im Alltag „verabreden“ (约朋友); „etwa“ nur geschrieben vor Zahlen. Im Gespräch sagt man 大约 oder 大概; 几乎 heißt „fast“."
+    },
+    {
+      "words": [
+        "使|shi3",
+        "使用|shi3 yong4",
+        "用|yong4"
+      ],
+      "why": "使 heißt „bewirken, dass …“ und steht vor einer Person (使他很高兴); „benutzen“ heißt im Alltag 用 oder 使用."
+    },
+    {
+      "words": [
+        "使|shi3",
+        "叫|jiao4"
+      ],
+      "why": "叫 heißt vor allem „heißen, rufen“ und im Gespräch auch „lassen“; 使 ist eher geschrieben und sagt, was etwas bewirkt."
+    },
+    {
+      "words": [
+        "姑娘|gu1 niang5",
+        "女生|nv3 sheng1"
+      ],
+      "why": "女生 sagt man an Schule und Uni für Schülerinnen und Studentinnen; 姑娘 im Alltag für eine junge Frau."
+    },
+    {
+      "words": [
+        "嗯|ng4",
+        "是|shi4"
+      ],
+      "why": "是 heißt „sein“ und als Antwort „ja, stimmt“; 嗯 ist nur ein Laut im Gespräch, wie „mhm“."
+    },
+    {
+      "words": [
+        "男士|nan2 shi4",
+        "先生|xian1 sheng5"
+      ],
+      "why": "先生 steht hinter dem Familiennamen (王先生) und heißt auch „Ehemann“; 男士 heißt „Herren“ als Gruppe, etwa auf Schildern."
+    },
+    {
+      "words": [
+        "邀请|yao1 qing3",
+        "请|qing3",
+        "请客|qing3 ke4"
+      ],
+      "why": "请 heißt im Alltag „bitten“ und „einladen“, oft zum Essen; 请客 heißt „einen ausgeben“; 邀请 „einladen“ zu Treffen und Festen, auch förmlich."
+    },
+    {
+      "words": [
+        "主意|zhu3 yi5",
+        "意思|yi4 si5"
+      ],
+      "why": "意思 ist die Bedeutung (这个字的意思); 主意 ein Einfall, was man tun könnte (好主意)."
+    },
+    {
+      "words": [
+        "要是|yao4 shi5",
+        "如果|ru2 guo3",
+        "的话|de5 hua4"
+      ],
+      "why": "要是 heißt wie 如果 „falls“ und klingt mündlicher; beide stehen am Anfang der Bedingung, 的话 steht an ihrem Ende."
+    },
+    {
+      "words": [
+        "要是|yao4 shi5",
+        "时|shi2"
+      ],
+      "why": "时 heißt „als, während“ und steht hinter dem, was gerade geschieht (上课时); 要是 leitet eine Bedingung ein: „falls“."
+    },
+    {
+      "words": [
+        "答应|da1 ying5",
+        "回答|hui2 da2",
+        "回|hui2"
+      ],
+      "why": "回答 heißt „antworten“ auf eine Frage; 答应 vor allem „zusagen, versprechen“; 回 als „antworten“ steht bei Nachrichten (回电话)."
+    },
+    {
+      "words": [
+        "解释|jie3 shi4",
+        "讲|jiang3"
+      ],
+      "why": "讲 heißt „sprechen, erzählen“, auch einen Stoff erklären (老师讲课); 解释 heißt „erklären, begründen“, oft bei einem Missverständnis."
+    },
+    {
+      "words": [
+        "老是|lao3 shi4",
+        "一直|yi4 zhi2",
+        "老|lao3",
+        "总是|zong3 shi4",
+        "总|zong3"
+      ],
+      "why": "老是 und 老 heißen „ständig“ und klingen oft genervt (你老是迟到); 总是 und 总 sind neutral „jedes Mal“; 一直 heißt „ohne Pause“."
+    },
+    {
+      "words": [
+        "抱歉|bao4 qian4",
+        "对不起|dui4 bu5 qi3",
+        "不好意思|bu4 hao3 yi4 si5",
+        "请问|qing3 wen4"
+      ],
+      "why": "抱歉 ist förmlicher als 对不起, oft bei Absagen und in Schreiben (很抱歉); 不好意思 ist ein leichtes „sorry“; 请问 steht vor einer Frage."
+    },
+    {
+      "words": [
+        "再说|zai4 shuo1",
+        "还|hai2",
+        "而且|er2 qie3",
+        "又|you4"
+      ],
+      "why": "再说 (zàishuō) steht am Satzanfang und bringt noch einen Grund; 而且 verbindet zwei Aussagen; 还 (hái) und 又 stehen vor dem Verb."
+    },
+    {
+      "words": [
+        "陪|pei2",
+        "送|song4"
+      ],
+      "why": "送 bringt jemanden hin und geht dann (我送你回家); 陪 geht mit und bleibt dabei (我陪你去医院)."
+    },
+    {
+      "words": [
+        "内心|nei4 xin1",
+        "心里|xin1 li3"
+      ],
+      "why": "心里 ist alltäglich „im Herzen, innerlich“ (我心里很高兴); 内心 klingt gehoben und steht oft vor 的 (他的内心)."
+    },
+    {
+      "words": [
+        "愉快|yu2 kuai4",
+        "开心|kai1 xin1"
+      ],
+      "why": "开心 heißt im Gespräch „froh, gut gelaunt“ (我今天很开心); 愉快 sagt man über eine angenehme Zeit (愉快的周末)."
+    },
+    {
+      "words": [
+        "感觉|gan3 jue2",
+        "觉得|jue2 de5"
+      ],
+      "why": "觉得 heißt vor allem „finden, meinen“ (我觉得很好); 感觉 heißt „fühlen“ und ist auch ein Nomen: „das Gefühl“."
+    },
+    {
+      "words": [
+        "感觉|gan3 jue2",
+        "心|xin1"
+      ],
+      "why": "心 ist das Herz, auch als Ort der Gefühle (我的心); 感觉 heißt „fühlen“ und „das Gefühl“, das man von etwas hat."
+    },
+    {
+      "words": [
+        "心|xin1",
+        "中间|zhong1 jian1",
+        "中|zhong1"
+      ],
+      "why": "中间 und 中 (zhōng) heißen „Mitte, zwischen“ als Ortsangabe (两个人中间); 心 heißt „Mitte“ nur in festen Wörtern."
+    },
+    {
+      "words": [
+        "爱情|ai4 qing2",
+        "爱|ai4"
+      ],
+      "why": "爱 heißt „lieben“ und die Liebe allgemein, auch zu Eltern und Heimat; 爱情 nur die Liebe zwischen zwei Menschen."
+    },
+    {
+      "words": [
+        "真正|zhen1 zheng4",
+        "真|zhen1",
+        "可|ke3"
+      ],
+      "why": "真 steht vor Adjektiven (真好); 真正 vor Nomen: „echt, wahr“ (真正的朋友); 可 heißt „aber“ und betont im Gespräch."
     }
   ],
   "examples": {
@@ -2826,6 +3189,18 @@
     "这条鱼很鲜。": "Der Fisch ist sehr frisch.",
     "尽管很累，但是丽娜很高兴。": "Obwohl Lena müde ist, ist sie froh.",
     "你们尽管问。": "Fragt ruhig.",
-    "浩然很得意。": "Haoran ist sehr zufrieden mit sich."
+    "浩然很得意。": "Haoran ist sehr zufrieden mit sich.",
+    "我今天很烦。": "Ich bin heute genervt.",
+    "我讨厌下雨。": "Ich mag keinen Regen.",
+    "这件事很麻烦。": "Diese Sache ist sehr umständlich.",
+    "这个姑娘很漂亮。": "Diese junge Frau ist sehr hübsch.",
+    "那个小女孩儿五岁。": "Das kleine Mädchen dort ist fünf Jahre alt.",
+    "他脾气很好。": "Er ist sehr gutmütig.",
+    "今天我心情很好。": "Heute bin ich gut gelaunt.",
+    "这是一个愉快的周末。": "Das ist ein schönes Wochenende.",
+    "生日快乐！": "Alles Gute zum Geburtstag!",
+    "他们很幸福。": "Sie sind sehr glücklich.",
+    "我感觉有点儿冷。": "Mir ist ein bisschen kalt.",
+    "他感到很高兴。": "Er freut sich sehr."
   }
 }

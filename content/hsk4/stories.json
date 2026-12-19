@@ -2688,6 +2688,561 @@
       }
     },
     {
+      "id": "h4-st06",
+      "title": "Die richtige Zeit",
+      "scene": "Haorans Uhr geht vor. Vor dem ersten Treffen hilft Xinyi ihm, ohne es zu sagen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st06-01",
+          "zh": "浩然的手表快十五分钟，他想这样就不会迟到了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "手表|shou3 biao3",
+            "快|kuai4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "他|ta1",
+            "想|xiang3",
+            "这样|zhe4 yang4",
+            "就|jiu4",
+            "不|bu4",
+            "会|hui4",
+            "迟到|chi2 dao4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/de5/shou2 biao3/kuai4/shi2/wu3/fen1 zhong1 , ta1/xiang3/zhe4 yang4/jiu4/bu2/hui4/chi2 dao4/le5 .",
+          "de": "Haorans Uhr geht fünfzehn Minuten vor; so, dachte er, würde er nicht mehr zu spät kommen.",
+          "lit": "Haorans Armbanduhr ist fünfzehn Minuten schnell, er dachte, so würde er nicht zu spät kommen."
+        },
+        {
+          "id": "h4-st06-02",
+          "zh": "可是他知道手表快，所以还是常常迟到。",
+          "words": [
+            "可是|ke3 shi4",
+            "他|ta1",
+            "知道|zhi1 dao4",
+            "手表|shou3 biao3",
+            "快|kuai4",
+            "所以|suo3 yi3",
+            "还是|hai2 shi5",
+            "常常|chang2 chang2",
+            "迟到|chi2 dao4"
+          ],
+          "spoken": "ke3 shi4/ta1/zhi1 dao4/shou2 biao3/kuai4 , suo2 yi3/hai2 shi5/chang2 chang2/chi2 dao4 .",
+          "de": "Aber er weiß, dass sie vorgeht, und kommt darum trotzdem oft zu spät.",
+          "lit": "Aber er weiß, dass die Uhr schnell ist, darum kommt er trotzdem oft zu spät."
+        },
+        {
+          "id": "h4-st06-03",
+          "zh": "星期六是他和晓雨第一次约会，他们约好六点在饭馆见面。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "是|shi4",
+            "他|ta1",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "约会|yue1 hui4",
+            "他们|ta1 men5",
+            "约|yue1",
+            "好|hao3",
+            "六|liu4",
+            "点|dian3",
+            "在|zai4",
+            "饭馆|fan4 guan3",
+            "见面|jian4 mian4"
+          ],
+          "spoken": "xing1 qi1/liu4/shi4/ta1/he2/xiao2 yu3/di4/yi1/ci4/yue1 hui4 , ta1 men5/yue1/hao3/liu4/dian3/zai4/fan4 guan3/jian4 mian4 .",
+          "de": "Am Samstag haben er und Xiaoyu ihr erstes Date. Sie sind um sechs im Restaurant verabredet.",
+          "lit": "Samstag ist seine und Xiaoyus erste Verabredung, sie haben ausgemacht, sich um sechs im Restaurant zu treffen."
+        },
+        {
+          "id": "h4-st06-04",
+          "para": true,
+          "zh": "星期五晚上，欣怡看到了浩然的手表。",
+          "words": [
+            "星期|xing1 qi1",
+            "五|wu3",
+            "晚上|wan3 shang5",
+            "欣怡|xin1 yi2",
+            "看|kan4",
+            "到|dao4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "手表|shou3 biao3"
+          ],
+          "spoken": "xing1 qi1/wu2/wan3 shang5 , xin1 yi2/kan4/dao4/le5/hao4 ran2/de5/shou2 biao3 .",
+          "de": "Am Freitagabend sieht Xinyi Haorans Uhr.",
+          "lit": "Freitagabend hat Xinyi Haorans Armbanduhr gesehen."
+        },
+        {
+          "id": "h4-st06-05",
+          "zh": "她想帮他，就把手表的时间换了，可是忘了告诉他。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "帮|bang1",
+            "他|ta1",
+            "就|jiu4",
+            "把|ba3",
+            "手表|shou3 biao3",
+            "的|de5",
+            "时间|shi2 jian1",
+            "换|huan4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "忘|wang4",
+            "了|le5",
+            "告诉|gao4 su5",
+            "他|ta1"
+          ],
+          "spoken": "ta1/xiang3/bang1/ta1 , jiu4/ba2/shou2 biao3/de5/shi2 jian1/huan4/le5 , ke3 shi4/wang4/le5/gao4 su5/ta1 .",
+          "de": "Sie will ihm helfen, stellt die Uhr richtig und vergisst, es ihm zu sagen.",
+          "lit": "Sie wollte ihm helfen, hat die Zeit der Uhr umgestellt, aber vergessen, es ihm zu sagen."
+        },
+        {
+          "id": "h4-st06-06",
+          "para": true,
+          "zh": "星期六下午，浩然的手表是五点四十五，他以为现在才五点半，时间还来得及。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "下午|xia4 wu3",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "手表|shou3 biao3",
+            "是|shi4",
+            "五|wu3",
+            "点|dian3",
+            "四|si4",
+            "十|shi2",
+            "五|wu3",
+            "他|ta1",
+            "以为|yi3 wei2",
+            "现在|xian4 zai4",
+            "才|cai2",
+            "五|wu3",
+            "点|dian3",
+            "半|ban4",
+            "时间|shi2 jian1",
+            "还|hai2",
+            "来得及|lai2 de5 ji2"
+          ],
+          "spoken": "xing1 qi1/liu4/xia4 wu3 , hao4 ran2/de5/shou2 biao3/shi4/wu2/dian3/si4/shi2/wu3 , ta1/yi3 wei2/xian4 zai4/cai2/wu2/dian3/ban4 , shi2 jian1/hai2/lai2 de5 ji2 .",
+          "de": "Am Samstagnachmittag zeigt Haorans Uhr Viertel vor sechs. Er glaubt, es sei erst halb sechs, und meint, er habe noch genug Zeit.",
+          "lit": "Samstagnachmittag ist Haorans Uhr fünf Uhr fünfundvierzig, er glaubt, jetzt sei es erst halb sechs, die Zeit reiche noch."
+        },
+        {
+          "id": "h4-st06-07",
+          "zh": "他慢慢地换了衣服，又去买了一些巧克力。",
+          "words": [
+            "他|ta1",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "换|huan4",
+            "了|le5",
+            "衣服|yi1 fu5",
+            "又|you4",
+            "去|qu4",
+            "买|mai3",
+            "了|le5",
+            "一些|yi4 xie1",
+            "巧克力|qiao3 ke4 li4"
+          ],
+          "spoken": "ta1/man4/man4/de5/huan4/le5/yi1 fu5 , you4/qu4/mai3/le5/yi4 xie1/qiao3 ke4 li4 .",
+          "de": "In aller Ruhe zieht er sich um und kauft noch etwas Schokolade.",
+          "lit": "Er hat langsam die Kleidung gewechselt und ist noch etwas Schokolade kaufen gegangen."
+        },
+        {
+          "id": "h4-st06-08",
+          "zh": "到饭馆的时候，他的手表是六点十五，他很高兴，以为这次一分钟也没迟到。",
+          "words": [
+            "到|dao4",
+            "饭馆|fan4 guan3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "他|ta1",
+            "的|de5",
+            "手表|shou3 biao3",
+            "是|shi4",
+            "六|liu4",
+            "点|dian3",
+            "十|shi2",
+            "五|wu3",
+            "他|ta1",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "以为|yi3 wei2",
+            "这|zhe4",
+            "次|ci4",
+            "一|yi1",
+            "分钟|fen1 zhong1",
+            "也|ye3",
+            "没|mei2",
+            "迟到|chi2 dao4"
+          ],
+          "spoken": "dao4/fan4 guan3/de5/shi2 hou5 , ta1/de5/shou2 biao3/shi4/liu4/dian3/shi2/wu3 , ta1/hen3/gao1 xing4 , yi3 wei2/zhe4/ci4/yi4/fen1 zhong1/ye3/mei2/chi2 dao4 .",
+          "de": "Als er im Restaurant ankommt, zeigt seine Uhr Viertel nach sechs. Er freut sich, weil er glaubt, diesmal keine Minute zu spät zu sein.",
+          "lit": "Als er am Restaurant ankam, war seine Uhr sechs Uhr fünfzehn, er war sehr froh und glaubte, diesmal keine einzige Minute zu spät zu sein."
+        },
+        {
+          "id": "h4-st06-09",
+          "zh": "可是晓雨已经等了他十五分钟。",
+          "words": [
+            "可是|ke3 shi4",
+            "晓雨|xiao3 yu3",
+            "已经|yi3 jing1",
+            "等|deng3",
+            "了|le5",
+            "他|ta1",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "ke3 shi4/xiao2 yu2/yi3 jing1/deng3/le5/ta1/shi2/wu3/fen1 zhong1 .",
+          "de": "Aber Xiaoyu wartet schon seit fünfzehn Minuten auf ihn.",
+          "lit": "Aber Xiaoyu hat schon fünfzehn Minuten auf ihn gewartet."
+        },
+        {
+          "id": "h4-st06-10",
+          "zh": "她有点儿失望，以为浩然是故意的。",
+          "words": [
+            "她|ta1",
+            "有点儿|you3 dian3 r5",
+            "失望|shi1 wang4",
+            "以为|yi3 wei2",
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "故意|gu4 yi4",
+            "的|de5"
+          ],
+          "spoken": "ta1/you2 dian3 r5/shi1 wang4 , yi3 wei2/hao4 ran2/shi4/gu4 yi4/de5 .",
+          "de": "Sie ist etwas enttäuscht und glaubt, Haoran habe es mit Absicht getan.",
+          "lit": "Sie ist ein bisschen enttäuscht, sie glaubt, Haoran war absichtlich so."
+        },
+        {
+          "id": "h4-st06-11",
+          "zh": "浩然想解释，可是他自己也不明白为什么会迟到。",
+          "words": [
+            "浩然|hao4 ran2",
+            "想|xiang3",
+            "解释|jie3 shi4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "不|bu4",
+            "明白|ming2 bai5",
+            "为什么|wei4 shen2 me5",
+            "会|hui4",
+            "迟到|chi2 dao4"
+          ],
+          "spoken": "hao4 ran2/xiang2/jie3 shi4 , ke3 shi4/ta1/zi4 ji2/ye3/bu4/ming2 bai5/wei4 shen2 me5/hui4/chi2 dao4 .",
+          "de": "Haoran will es erklären, aber er versteht selbst nicht, wie er zu spät kommen konnte.",
+          "lit": "Haoran will erklären, aber er versteht selbst auch nicht, warum er zu spät gekommen ist."
+        },
+        {
+          "id": "h4-st06-12",
+          "para": true,
+          "zh": "晚上回到家，浩然给欣怡打电话，说了这件事。",
+          "words": [
+            "晚上|wan3 shang5",
+            "回|hui2",
+            "到|dao4",
+            "家|jia1",
+            "浩然|hao4 ran2",
+            "给|gei3",
+            "欣怡|xin1 yi2",
+            "打电话|da3 dian4 hua4",
+            "说|shuo1",
+            "了|le5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "wan3 shang5/hui2/dao4/jia1 , hao4 ran2/gei3/xin1 yi2/da3 dian4 hua4 , shuo1/le5/zhe4/jian4/shi4 .",
+          "de": "Am Abend zu Hause ruft Haoran Xinyi an und erzählt ihr davon.",
+          "lit": "Abends nach Hause zurückgekommen, ruft Haoran Xinyi an und erzählt diese Sache."
+        },
+        {
+          "id": "h4-st06-13",
+          "zh": "欣怡听了，半天没说话。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "听|ting1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "没|mei2",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "xin1 yi2/ting1/le5 , ban4 tian1/mei2/shuo1 hua4 .",
+          "de": "Xinyi hört zu und sagt eine ganze Weile nichts.",
+          "lit": "Xinyi hat zugehört und eine ganze Weile nichts gesagt."
+        },
+        {
+          "id": "h4-st06-14",
+          "zh": "最后她说，他的手表已经不快了，那是她做的。",
+          "words": [
+            "最后|zui4 hou4",
+            "她|ta1",
+            "说|shuo1",
+            "他|ta1",
+            "的|de5",
+            "手表|shou3 biao3",
+            "已经|yi3 jing1",
+            "不|bu4",
+            "快|kuai4",
+            "了|le5",
+            "那|na4",
+            "是|shi4",
+            "她|ta1",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "zui4 hou4/ta1/shuo1 , ta1/de5/shou2 biao2/yi3 jing1/bu2/kuai4/le5 , na4/shi4/ta1/zuo4/de5 .",
+          "de": "Schließlich sagt sie, seine Uhr gehe nicht mehr vor, das sei ihr Werk.",
+          "lit": "Zuletzt sagt sie, seine Uhr ist schon nicht mehr schnell, das hat sie gemacht."
+        },
+        {
+          "id": "h4-st06-15",
+          "zh": "浩然说，以后他只看手机上的时间。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "只|zhi3",
+            "看|kan4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "的|de5",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "hao4 ran2/shuo1 , yi3 hou4/ta1/zhi3/kan4/shou3 ji1/shang5/de5/shi2 jian1 .",
+          "de": "Haoran sagt, von jetzt an schaue er nur noch auf die Uhrzeit im Handy.",
+          "lit": "Haoran sagt, künftig schaut er nur auf die Zeit auf dem Handy."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum geht Haorans Uhr vor?",
+          "options": [
+            "Damit wollte er nicht mehr zu spät kommen.",
+            "Sie ist kaputt.",
+            "Xinyi hat sie ihm so geschenkt."
+          ],
+          "answer": 0,
+          "at": "h4-st06-01"
+        },
+        {
+          "q": "Was macht Xinyi am Freitagabend?",
+          "options": [
+            "Sie stellt Haorans Uhr richtig.",
+            "Sie kauft Schokolade.",
+            "Sie ruft Xiaoyu an."
+          ],
+          "answer": 0,
+          "at": "h4-st06-05"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st06-06",
+            "h4-st06-07",
+            "h4-st06-08"
+          ]
+        },
+        {
+          "q": "Wie lange hat Xiaoyu im Restaurant gewartet?",
+          "options": [
+            "fünfzehn Minuten",
+            "eine Stunde",
+            "dreißig Minuten"
+          ],
+          "answer": 0,
+          "at": "h4-st06-09"
+        },
+        {
+          "q": "Was denkt Xiaoyu?",
+          "options": [
+            "Haoran sei mit Absicht zu spät gekommen.",
+            "Haoran habe sie vergessen.",
+            "Haorans Uhr sei kaputt."
+          ],
+          "answer": 0,
+          "at": "h4-st06-10"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st06-11",
+          "gap": 2,
+          "wrong": [
+            "讨厌|tao3 yan4",
+            "误会|wu4 hui4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st06-06",
+          "at": "h4-st06-11",
+          "q": {
+            "id": "h4-st06-q1",
+            "zh": "星期六浩然为什么觉得时间还来得及？",
+            "words": [
+              "星期|xing1 qi1",
+              "六|liu4",
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "时间|shi2 jian1",
+              "还|hai2",
+              "来得及|lai2 de5 ji2"
+            ],
+            "spoken": "xing1 qi1/liu4/hao4 ran2/wei4 shen2 me5/jue2 de5/shi2 jian1/hai2/lai2 de5 ji2 ?",
+            "de": "Warum meint Haoran am Samstag, er habe noch genug Zeit?"
+          },
+          "options": [
+            {
+              "id": "h4-st06-q1a",
+              "zh": "他以为手表还快十五分钟。",
+              "words": [
+                "他|ta1",
+                "以为|yi3 wei2",
+                "手表|shou3 biao3",
+                "还|hai2",
+                "快|kuai4",
+                "十|shi2",
+                "五|wu3",
+                "分钟|fen1 zhong1"
+              ],
+              "spoken": "ta1/yi3 wei2/shou2 biao3/hai2/kuai4/shi2/wu3/fen1 zhong1 .",
+              "de": "Er glaubt, seine Uhr gehe noch fünfzehn Minuten vor."
+            },
+            {
+              "id": "h4-st06-q1b",
+              "zh": "他坐出租车去饭馆。",
+              "words": [
+                "他|ta1",
+                "坐|zuo4",
+                "出租车|chu1 zu1 che1",
+                "去|qu4",
+                "饭馆|fan4 guan3"
+              ],
+              "spoken": "ta1/zuo4/chu1 zu1 che1/qu4/fan4 guan3 .",
+              "de": "Er fährt mit dem Taxi zum Restaurant."
+            },
+            {
+              "id": "h4-st06-q1c",
+              "zh": "晓雨说她会晚一点儿到。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "说|shuo1",
+                "她|ta1",
+                "会|hui4",
+                "晚|wan3",
+                "一点儿|yi4 dian3 r5",
+                "到|dao4"
+              ],
+              "spoken": "xiao2 yu3/shuo1/ta1/hui4/wan3/yi4 dian3 r5/dao4 .",
+              "de": "Xiaoyu hat gesagt, sie komme etwas später."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h4-st06-12",
+          "at": "h4-st06-15",
+          "q": {
+            "id": "h4-st06-q2",
+            "zh": "欣怡最后告诉了浩然什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "最后|zui4 hou4",
+              "告诉|gao4 su5",
+              "了|le5",
+              "浩然|hao4 ran2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/zui4 hou4/gao4 su5/le5/hao4 ran2/shen2 me5 ?",
+            "de": "Was erzählt Xinyi Haoran am Ende?"
+          },
+          "options": [
+            {
+              "id": "h4-st06-q2a",
+              "zh": "他的手表不快了，那是她做的。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "手表|shou3 biao3",
+                "不|bu4",
+                "快|kuai4",
+                "了|le5",
+                "那|na4",
+                "是|shi4",
+                "她|ta1",
+                "做|zuo4",
+                "的|de5"
+              ],
+              "spoken": "ta1/de5/shou2 biao3/bu2/kuai4/le5 , na4/shi4/ta1/zuo4/de5 .",
+              "de": "Seine Uhr geht nicht mehr vor, das war sie."
+            },
+            {
+              "id": "h4-st06-q2b",
+              "zh": "晓雨不想再见他了。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "不|bu4",
+                "想|xiang3",
+                "再见|zai4 jian4",
+                "他|ta1",
+                "了|le5"
+              ],
+              "spoken": "xiao2 yu3/bu4/xiang3/zai4 jian4/ta1/le5 .",
+              "de": "Xiaoyu will ihn nicht wiedersehen."
+            },
+            {
+              "id": "h4-st06-q2c",
+              "zh": "她也迟到了十五分钟。",
+              "words": [
+                "她|ta1",
+                "也|ye3",
+                "迟到|chi2 dao4",
+                "了|le5",
+                "十|shi2",
+                "五|wu3",
+                "分钟|fen1 zhong1"
+              ],
+              "spoken": "ta1/ye3/chi2 dao4/le5/shi2/wu3/fen1 zhong1 .",
+              "de": "Sie ist auch fünfzehn Minuten zu spät gekommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "手表|shou3 biao3",
+            "巧克力|qiao3 ke4 li4",
+            "饭馆|fan4 guan3",
+            "衣服|yi1 fu5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
