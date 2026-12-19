@@ -190,7 +190,9 @@
     const lag = trail(closed, total / steps)
     const landed = Math.max(1, landIndex(closed, out), landIndex(closedBottom, out))
     const inner = closed.map((c, i) => {
-      const gap = out ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
+      // außerhalb einer Reihe geht der Inhalt genau mit der Form: eilte er voraus, bliebe eine große leere Fläche
+      // stehen, die hell aufblitzt
+      const gap = out && inRow ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
       return Math.min(1, c + gap)
     })
     // wie weit die ganze Form zu ist, an ihrer Lage gemessen: die Kante, die noch am weitesten weg ist, zählt. Erst wenn auch die Unterkante am
@@ -262,7 +264,10 @@
       path.setAttribute('d', paths[k])
       shade.setAttribute('d', paths[k])
       // sobald das echte Fenster darunter liegt, wirft es den Schatten selbst (sonst läge er kurz doppelt)
-      shade.style.opacity = k >= shadeOff ? '0' : String(round(1 - ramp(whole[k], 0.4, 0.95)))
+      shade.style.opacity = k >= shadeOff ? '0' : String(round(inRow ? 1 - ramp(whole[k], 0.4, 0.95) : 1 - smooth(ramp(whole[k], 0.15, 0.9))))
+      // Rand und Schatten kommen außerhalb einer Reihe erst allmählich, wenn die Form schon Fenster ist: Eine helle
+      // Randlinie hob sich sonst gleich am Knopf hart von einer farbigen Fläche ab
+      if (!inRow) path.style.strokeOpacity = String(round(1 - smooth(ramp(whole[k], 0.1, 0.65))))
       path.style.fill = mix(own.backgroundColor, fill, t)
       path.style.stroke = mix(own.borderTopColor, edge, t)
       for (const { band, frames } of bands) {
@@ -705,7 +710,10 @@
     return Array.from({ length: n + 1 }, (_, i) => ({ marginBottom: `${round(from + (to - from) * sp.ease(i / n))}px` }))
   }
   function closeGap(o: HTMLElement) {
-    if (o.closest('.header')) return
+    // nur Zeilen einer Liste untereinander; andere Knöpfe (etwa im Kopf der Rolle) lassen ihren Platz stehen, sonst
+    // verrutscht alles um sie herum
+    const p = o.parentElement && getComputedStyle(o.parentElement)
+    if (!o.classList.contains('list-item') || o.closest('.header') || (p && /flex/.test(p.display) && p.flexDirection.startsWith('row'))) return
     const size = o.offsetHeight + (parseFloat(getComputedStyle(o.parentElement ?? o).rowGap) || 0)
     const base = parseFloat(getComputedStyle(o).marginBottom) || 0
     const anim = o.animate(marginFrames(GAP.close, base, base - size), {
