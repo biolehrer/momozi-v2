@@ -5966,6 +5966,736 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc09",
+      "title": "Zu schnell",
+      "scene": "Diese Woche lesen Xinyi und Haoran Nachrichten von Hörern vor. Die erste kommt aus Hamburg.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc09-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen, unseren Podcast zu hören! Ich bin Xinyi."
+        },
+        {
+          "id": "h4-pc09-02",
+          "who": "haoran",
+          "zh": "大家好，我是浩然。这个星期我们收到了很多消息，今天我们读几条。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "收到|shou1 dao4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "消息|xiao1 xi5",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "读|du2",
+            "几|ji3",
+            "条|tiao2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/hao4 ran2 . zhe4 ge5/xing1 qi1/wo3 men5/shou1 dao4/le5/hen3/duo1/xiao1 xi5 , jin1 tian1/wo3 men5/du2/ji3/tiao2 .",
+          "de": "Hallo zusammen, ich bin Haoran. Diese Woche haben wir viele Nachrichten bekommen, heute lesen wir ein paar vor.",
+          "lit": "Hallo alle, ich bin Haoran. Diese Woche haben wir viele Nachrichten bekommen, heute lesen wir einige."
+        },
+        {
+          "id": "h4-pc09-03",
+          "who": "xinyi",
+          "zh": "第一条短信是从汉堡发出的。一个十六岁的听众说，她是丽娜的妹妹。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "条|tiao2",
+            "短信|duan3 xin4",
+            "是|shi4",
+            "从|cong2",
+            "汉堡|han4 bao3",
+            "发出|fa1 chu1",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "十|shi2",
+            "六|liu4",
+            "岁|sui4",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "说|shuo1",
+            "她|ta1",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "妹妹|mei4 mei5"
+          ],
+          "spoken": "di4/yi1/tiao2/duan3 xin4/shi4/cong2/han4 bao3/fa1 chu1/de5 . yi2/ge5/shi2/liu4/sui4/de5/ting1 zhong4/shuo1 , ta1/shi4/li4 na4/de5/mei4 mei5 .",
+          "de": "Die erste SMS kommt aus Hamburg. Eine sechzehnjährige Hörerin schreibt, sie sei Lenas Schwester.",
+          "lit": "Die erste SMS ist aus Hamburg geschickt worden. Eine sechzehn Jahre alte Hörerin sagt, sie ist Lenas jüngere Schwester."
+        },
+        {
+          "id": "h4-pc09-04",
+          "who": "haoran",
+          "zh": "丽娜的妹妹？她也听我们的节目？",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "妹妹|mei4 mei5",
+            "她|ta1",
+            "也|ye3",
+            "听|ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "li4 na4/de5/mei4 mei5 ? ta1/ye3/ting1/wo3 men5/de5/jie2 mu4 ?",
+          "de": "Lenas Schwester? Sie hört auch unsere Sendung?"
+        },
+        {
+          "id": "h4-pc09-05",
+          "who": "xinyi",
+          "zh": "她说她在学汉语，每个星期都收听。她还有一个意见：浩然说得太快了。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "在|zai4",
+            "学|xue2",
+            "汉语|han4 yu3",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "收听|shou1 ting1",
+            "她|ta1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "意见|yi4 jian4",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1/ta1/zai4/xue2/han4 yu3 , mei3/ge5/xing1 qi1/dou1/shou1 ting1 . ta1/hai2/you3/yi2/ge5/yi4 jian4 : hao4 ran2/shuo1/de5/tai4/kuai4/le5 .",
+          "de": "Sie schreibt, sie lernt Chinesisch und hört jede Woche zu. Und sie hat eine Anmerkung: Haoran spricht zu schnell.",
+          "lit": "Sie sagt, sie lernt Chinesisch und hört jede Woche. Sie hat noch eine Meinung: Haoran spricht zu schnell."
+        },
+        {
+          "id": "h4-pc09-06",
+          "who": "haoran",
+          "zh": "我说得快吗？我觉得我说得不快。",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "快|kuai4",
+            "吗|ma5",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "不|bu4",
+            "快|kuai4"
+          ],
+          "spoken": "wo3/shuo1/de5/kuai4/ma5 ? wo3/jue2 de5/wo3/shuo1/de5/bu2/kuai4 .",
+          "de": "Ich spreche schnell? Finde ich gar nicht.",
+          "lit": "Spreche ich schnell? Ich finde, ich spreche nicht schnell."
+        },
+        {
+          "id": "h4-pc09-07",
+          "who": "xinyi",
+          "zh": "你现在说得就很快。",
+          "words": [
+            "你|ni3",
+            "现在|xian4 zai4",
+            "说|shuo1",
+            "得|de5",
+            "就|jiu4",
+            "很|hen3",
+            "快|kuai4"
+          ],
+          "spoken": "ni3/xian4 zai4/shuo1/de5/jiu4/hen3/kuai4 .",
+          "de": "Gerade jetzt sprichst du schnell.",
+          "lit": "Du sprichst jetzt gerade sehr schnell."
+        },
+        {
+          "id": "h4-pc09-08",
+          "who": "haoran",
+          "zh": "好吧，我慢慢说。下一条。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "慢|man4",
+            "慢|man4",
+            "说|shuo1",
+            "下|xia4",
+            "一|yi1",
+            "条|tiao2"
+          ],
+          "spoken": "hao3/ba5 , wo3/man4/man4/shuo1 . xia4/yi4/tiao2 .",
+          "de": "Na gut, ich spreche langsam. Die nächste.",
+          "lit": "Na gut, ich spreche langsam. Nächste."
+        },
+        {
+          "id": "h4-pc09-09",
+          "who": "xinyi",
+          "zh": "很多听众都提到了你的那个朋友。他们想知道，他现在怎么样了。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "听众|ting1 zhong4",
+            "都|dou1",
+            "提到|ti2 dao4",
+            "了|le5",
+            "你|ni3",
+            "的|de5",
+            "那个|na4 ge5",
+            "朋友|peng2 you5",
+            "他们|ta1 men5",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "他|ta1",
+            "现在|xian4 zai4",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "hen3/duo1/ting1 zhong4/dou1/ti2 dao4/le5/ni3/de5/na4 ge5/peng2 you5 . ta1 men5/xiang3/zhi1 dao4 , ta1/xian4 zai4/zen3 me5 yang4/le5 .",
+          "de": "Viele Hörer erwähnen deinen Freund. Sie wollen wissen, wie es ihm jetzt geht.",
+          "lit": "Viele Hörer haben jenen Freund von dir erwähnt. Sie wollen wissen, wie es ihm jetzt geht."
+        },
+        {
+          "id": "h4-pc09-10",
+          "who": "haoran",
+          "zh": "他……他现在很幸福。",
+          "words": [
+            "他|ta1",
+            "他|ta1",
+            "现在|xian4 zai4",
+            "很|hen3",
+            "幸福|xing4 fu2"
+          ],
+          "spoken": "ta1/ta1/xian4 zai4/hen3/xing4 fu2 .",
+          "de": "Er … er ist jetzt sehr glücklich."
+        },
+        {
+          "id": "h4-pc09-11",
+          "who": "xinyi",
+          "zh": "有一个听众问：他的手表呢？",
+          "words": [
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "听众|ting1 zhong4",
+            "问|wen4",
+            "他|ta1",
+            "的|de5",
+            "手表|shou3 biao3",
+            "呢|ne5"
+          ],
+          "spoken": "you3/yi2/ge5/ting1 zhong4/wen4 : ta1/de5/shou2 biao3/ne5 ?",
+          "de": "Ein Hörer fragt: Und seine Uhr?",
+          "lit": "Ein Hörer fragt: Und seine Armbanduhr?"
+        },
+        {
+          "id": "h4-pc09-12",
+          "who": "haoran",
+          "zh": "这个问题我们不回答。下一条！",
+          "words": [
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我们|wo3 men5",
+            "不|bu4",
+            "回答|hui2 da2",
+            "下|xia4",
+            "一|yi1",
+            "条|tiao2"
+          ],
+          "spoken": "zhe4 ge5/wen4 ti2/wo3 men5/bu4/hui2 da2 . xia4/yi4/tiao2 !",
+          "de": "Diese Frage beantworten wir nicht. Die nächste!"
+        },
+        {
+          "id": "h4-pc09-13",
+          "who": "xinyi",
+          "zh": "一位听众的看法很有意思。他说，浩然的那个朋友就是浩然自己。",
+          "words": [
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "的|de5",
+            "看法|kan4 fa3",
+            "很|hen3",
+            "有意思|you3 yi4 si5",
+            "他|ta1",
+            "说|shuo1",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "那个|na4 ge5",
+            "朋友|peng2 you5",
+            "就|jiu4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "自己|zi4 ji3"
+          ],
+          "spoken": "yi2/wei4/ting1 zhong4/de5/kan4 fa2/hen2/you3 yi4 si5 . ta1/shuo1 , hao4 ran2/de5/na4 ge5/peng2 you5/jiu4/shi4/hao4 ran2/zi4 ji3 .",
+          "de": "Ein Hörer hat eine interessante Meinung. Er sagt, Haorans Freund sei Haoran selbst.",
+          "lit": "Die Ansicht eines Hörers ist sehr interessant. Er sagt, jener Freund von Haoran ist Haoran selbst."
+        },
+        {
+          "id": "h4-pc09-14",
+          "who": "haoran",
+          "zh": "这是谁说的？这条消息我们也不回复。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "谁|shei2",
+            "说|shuo1",
+            "的|de5",
+            "这|zhe4",
+            "条|tiao2",
+            "消息|xiao1 xi5",
+            "我们|wo3 men5",
+            "也|ye3",
+            "不|bu4",
+            "回复|hui2 fu4"
+          ],
+          "spoken": "zhe4/shi4/shei2/shuo1/de5 ? zhe4/tiao2/xiao1 xi5/wo3 men5/ye3/bu4/hui2 fu4 .",
+          "de": "Wer sagt denn so was? Auf diese Nachricht antworten wir auch nicht.",
+          "lit": "Wer hat das gesagt? Diese Nachricht beantworten wir auch nicht."
+        },
+        {
+          "id": "h4-pc09-15",
+          "who": "xinyi",
+          "zh": "好吧。最后一条短信是今天晚上发来的，是浩然的妈妈发的。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "条|tiao2",
+            "短信|duan3 xin4",
+            "是|shi4",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "发|fa1",
+            "来|lai2",
+            "的|de5",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "发|fa1",
+            "的|de5"
+          ],
+          "spoken": "hao3/ba5 . zui4 hou4/yi4/tiao2/duan3 xin4/shi4/jin1 tian1/wan3 shang5/fa1/lai2/de5 , shi4/hao4 ran2/de5/ma1 ma5/fa1/de5 .",
+          "de": "Na gut. Die letzte SMS kam heute Abend, und zwar von Haorans Mutter.",
+          "lit": "Na gut. Die letzte SMS ist heute Abend gekommen, Haorans Mutter hat sie geschickt."
+        },
+        {
+          "id": "h4-pc09-16",
+          "who": "haoran",
+          "zh": "我妈妈？她也收听我们的播客？",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "她|ta1",
+            "也|ye3",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "wo3/ma1 ma5 ? ta1/ye3/shou1 ting1/wo3 men5/de5/bo1 ke4 ?",
+          "de": "Meine Mutter? Sie hört auch unseren Podcast?"
+        },
+        {
+          "id": "h4-pc09-17",
+          "who": "xinyi",
+          "zh": "对，她说她现在是你最认真的听众。她写：儿子，别吃太多包子，早一点儿睡觉。",
+          "words": [
+            "对|dui4",
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "你|ni3",
+            "最|zui4",
+            "认真|ren4 zhen1",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "她|ta1",
+            "写|xie3",
+            "儿子|er2 zi5",
+            "别|bie2",
+            "吃|chi1",
+            "太|tai4",
+            "多|duo1",
+            "包子|bao1 zi5",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "dui4 , ta1/shuo1/ta1/xian4 zai4/shi4/ni3/zui4/ren4 zhen1/de5/ting1 zhong4 . ta1/xie3 : er2 zi5 , bie2/chi1/tai4/duo1/bao1 zi5 , zao3/yi4 dian3 r5/shui4 jiao4 .",
+          "de": "Ja, sie sagt, sie sei jetzt deine treueste Hörerin. Sie schreibt: Mein Sohn, iss nicht so viele Baozi und geh früh schlafen.",
+          "lit": "Ja, sie sagt, sie ist jetzt deine gewissenhafteste Hörerin. Sie schreibt: Sohn, iss nicht zu viele Baozi, schlaf etwas früher."
+        },
+        {
+          "id": "h4-pc09-18",
+          "who": "haoran",
+          "zh": "妈妈！这是节目，不是电话！",
+          "words": [
+            "妈妈|ma1 ma5",
+            "这|zhe4",
+            "是|shi4",
+            "节目|jie2 mu4",
+            "不|bu4",
+            "是|shi4",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "ma1 ma5 ! zhe4/shi4/jie2 mu4 , bu2/shi4/dian4 hua4 !",
+          "de": "Mama! Das ist eine Sendung und kein Telefonat!",
+          "lit": "Mama! Das ist eine Sendung, kein Telefon!"
+        },
+        {
+          "id": "h4-pc09-19",
+          "who": "xinyi",
+          "zh": "大家有什么意见或者看法，就给我们发消息吧。",
+          "words": [
+            "大家|da4 jia1",
+            "有|you3",
+            "什么|shen2 me5",
+            "意见|yi4 jian4",
+            "或者|huo4 zhe3",
+            "看法|kan4 fa3",
+            "就|jiu4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "消息|xiao1 xi5",
+            "吧|ba5"
+          ],
+          "spoken": "da4 jia1/you3/shen2 me5/yi4 jian4/huo4 zhe3/kan4 fa3 , jiu4/gei2/wo3 men5/fa1/xiao1 xi5/ba5 .",
+          "de": "Wenn ihr Anmerkungen oder eine Meinung habt, schickt uns einfach eine Nachricht.",
+          "lit": "Wenn alle irgendwelche Meinungen oder Ansichten haben, dann schickt uns Nachrichten."
+        },
+        {
+          "id": "h4-pc09-20",
+          "who": "haoran",
+          "zh": "好，今天就到这儿。谢谢大家收听！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "收听|shou1 ting1"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . xie4 xie5/da4 jia1/shou1 ting1 !",
+          "de": "Gut, das war es für heute. Danke fürs Zuhören!",
+          "lit": "Gut, heute bis hierher. Danke allen fürs Hören!"
+        },
+        {
+          "id": "h4-pc09-21",
+          "who": "xinyi",
+          "zh": "等一下，你妈妈又发来一条短信。",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "又|you4",
+            "发|fa1",
+            "来|lai2",
+            "一|yi1",
+            "条|tiao2",
+            "短信|duan3 xin4"
+          ],
+          "spoken": "deng3/yi2 xia4 , ni3/ma1 ma5/you4/fa1/lai2/yi4/tiao2/duan3 xin4 .",
+          "de": "Moment, deine Mutter hat noch eine SMS geschickt.",
+          "lit": "Warte kurz, deine Mutter hat wieder eine SMS geschickt."
+        },
+        {
+          "id": "h4-pc09-22",
+          "who": "haoran",
+          "zh": "她写了什么？",
+          "words": [
+            "她|ta1",
+            "写|xie3",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/xie3/le5/shen2 me5 ?",
+          "de": "Was schreibt sie?",
+          "lit": "Was hat sie geschrieben?"
+        },
+        {
+          "id": "h4-pc09-23",
+          "who": "xinyi",
+          "zh": "“节目很好，可是儿子说得太快了。”",
+          "words": [
+            "节目|jie2 mu4",
+            "很|hen3",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "儿子|er2 zi5",
+            "说|shuo1",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5"
+          ],
+          "spoken": "jie2 mu4/hen2/hao3 , ke3 shi4/er2 zi5/shuo1/de5/tai4/kuai4/le5 .",
+          "de": "„Die Sendung ist sehr gut, aber mein Sohn spricht zu schnell.“",
+          "lit": "„Die Sendung ist sehr gut, aber der Sohn spricht zu schnell.“"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Woher kommt die erste SMS?",
+          "options": [
+            "aus Hamburg",
+            "aus Peking",
+            "aus Shanghai"
+          ],
+          "answer": 0,
+          "at": "h4-pc09-03"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc09-03",
+          "at": "h4-pc09-05",
+          "q": {
+            "id": "h4-pc09-q1",
+            "zh": "丽娜的妹妹有什么意见？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "妹妹|mei4 mei5",
+              "有|you3",
+              "什么|shen2 me5",
+              "意见|yi4 jian4"
+            ],
+            "spoken": "li4 na4/de5/mei4 mei5/you3/shen2 me5/yi4 jian4 ?",
+            "de": "Welche Anmerkung hat Lenas Schwester?"
+          },
+          "options": [
+            {
+              "id": "h4-pc09-q1a",
+              "zh": "浩然说得太快了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "说|shuo1",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/shuo1/de5/tai4/kuai4/le5 .",
+              "de": "Haoran spricht zu schnell."
+            },
+            {
+              "id": "h4-pc09-q1b",
+              "zh": "节目太短了。",
+              "words": [
+                "节目|jie2 mu4",
+                "太|tai4",
+                "短|duan3",
+                "了|le5"
+              ],
+              "spoken": "jie2 mu4/tai4/duan3/le5 .",
+              "de": "Die Sendung ist zu kurz."
+            },
+            {
+              "id": "h4-pc09-q1c",
+              "zh": "欣怡说得太少了。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "说|shuo1",
+                "得|de5",
+                "太|tai4",
+                "少|shao3",
+                "了|le5"
+              ],
+              "spoken": "xin1 yi2/shuo1/de5/tai4/shao3/le5 .",
+              "de": "Xinyi sagt zu wenig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Xinyi, als Haoran meint, er spreche nicht schnell?",
+          "options": [
+            "Gerade jetzt spricht er schnell.",
+            "Er spricht zu langsam.",
+            "Er spricht genau richtig."
+          ],
+          "answer": 0,
+          "at": "h4-pc09-07"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc09-09",
+          "gap": 4,
+          "wrong": [
+            "发送|fa1 song4",
+            "收听|shou1 ting1"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-pc09-10"
+        },
+        {
+          "q": "Was sagt Haoran zur Frage nach der Uhr?",
+          "options": [
+            "Er beantwortet sie nicht.",
+            "Die Uhr geht jetzt richtig.",
+            "Er hat eine neue Uhr."
+          ],
+          "answer": 0,
+          "at": "h4-pc09-12"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc09-02",
+            "h4-pc09-08",
+            "h4-pc09-16",
+            "h4-pc09-20"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc09-15",
+            "h4-pc09-16",
+            "h4-pc09-17"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc09-21",
+          "at": "h4-pc09-23",
+          "q": {
+            "id": "h4-pc09-q2",
+            "zh": "浩然的妈妈最后觉得节目怎么样？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "最后|zui4 hou4",
+              "觉得|jue2 de5",
+              "节目|jie2 mu4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "hao4 ran2/de5/ma1 ma5/zui4 hou4/jue2 de5/jie2 mu4/zen3 me5 yang4 ?",
+            "de": "Was hält Haorans Mutter am Ende von der Sendung?"
+          },
+          "options": [
+            {
+              "id": "h4-pc09-q2a",
+              "zh": "节目很好，可是浩然说得太快了。",
+              "words": [
+                "节目|jie2 mu4",
+                "很|hen3",
+                "好|hao3",
+                "可是|ke3 shi4",
+                "浩然|hao4 ran2",
+                "说|shuo1",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "jie2 mu4/hen2/hao3 , ke3 shi4/hao4 ran2/shuo1/de5/tai4/kuai4/le5 .",
+              "de": "Die Sendung ist gut, aber Haoran spricht zu schnell."
+            },
+            {
+              "id": "h4-pc09-q2b",
+              "zh": "节目太长了，她想早一点儿睡觉。",
+              "words": [
+                "节目|jie2 mu4",
+                "太|tai4",
+                "长|chang2",
+                "了|le5",
+                "她|ta1",
+                "想|xiang3",
+                "早|zao3",
+                "一点儿|yi4 dian3 r5",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "jie2 mu4/tai4/chang2/le5 , ta1/xiang2/zao3/yi4 dian3 r5/shui4 jiao4 .",
+              "de": "Die Sendung ist zu lang, sie will früh schlafen."
+            },
+            {
+              "id": "h4-pc09-q2c",
+              "zh": "浩然应该多说说包子。",
+              "words": [
+                "浩然|hao4 ran2",
+                "应该|ying1 gai1",
+                "多|duo1",
+                "说说|shuo1 shuo5",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "hao4 ran2/ying1 gai1/duo1/shuo1 shuo5/bao1 zi5 .",
+              "de": "Haoran sollte mehr über Baozi reden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "听众|ting1 zhong4",
+            "消息|xiao1 xi5",
+            "意见|yi4 jian4",
+            "短信|duan3 xin4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

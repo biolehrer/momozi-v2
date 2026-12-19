@@ -6826,6 +6826,896 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv09",
+      "title": "Kein Wort",
+      "scene": "Die Journalistin will auch Lena ein paar Fragen zum Podcast stellen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "jizhe": {
+          "name": "记者",
+          "de": "Journalistin",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv09-01",
+          "who": "jizhe",
+          "zh": "你好，你就是丽娜吧？我是记者，在写一篇文章，内容是欣怡和浩然的播客。",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "就|jiu4",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "吧|ba5",
+            "我|wo3",
+            "是|shi4",
+            "记者|ji4 zhe3",
+            "在|zai4",
+            "写|xie3",
+            "一|yi1",
+            "篇|pian1",
+            "文章|wen2 zhang1",
+            "内容|nei4 rong2",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "ni2 hao3 , ni3/jiu4/shi4/li4 na4/ba5 ? wo3/shi4/ji4 zhe3 , zai4/xie3/yi4/pian1/wen2 zhang1 , nei4 rong2/shi4/xin1 yi2/he2/hao4 ran2/de5/bo1 ke4 .",
+          "de": "Hallo, du bist bestimmt Lena? Ich bin Journalistin und schreibe einen Artikel über den Podcast von Xinyi und Haoran.",
+          "lit": "Hallo, du bist wohl Lena? Ich bin Journalistin und schreibe gerade einen Artikel, der Inhalt ist der Podcast von Xinyi und Haoran."
+        },
+        {
+          "id": "h4-cv09-02",
+          "who": "lena",
+          "zh": "你好！对，我是丽娜。你想问什么？",
+          "words": [
+            "你好|ni3 hao3",
+            "对|dui4",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "想|xiang3",
+            "问|wen4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ni2 hao3 ! dui4 , wo3/shi4/li4 na4 . ni2/xiang3/wen4/shen2 me5 ?",
+          "de": "Hallo! Ja, ich bin Lena. Was möchtest du wissen?",
+          "lit": "Hallo! Richtig, ich bin Lena. Was willst du fragen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不好意思，我不认识他们。",
+                "words": [
+                  "不好意思|bu4 hao3 yi4 si5",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "他们|ta1 men5"
+                ],
+                "spoken": "bu4 hao3 yi4 si5 , wo3/bu2/ren4 shi5/ta1 men5 .",
+                "de": "Tut mir leid, ich kenne die beiden nicht.",
+                "why": "Xinyi und Haoran sind deine Freunde."
+              },
+              {
+                "zh": "我不想看那篇文章。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "看|kan4",
+                  "那|na4",
+                  "篇|pian1",
+                  "文章|wen2 zhang1"
+                ],
+                "spoken": "wo3/bu4/xiang3/kan4/na4/pian1/wen2 zhang1 .",
+                "de": "Ich will den Artikel nicht lesen.",
+                "why": "Den Artikel gibt es noch nicht. Sie möchte dir erst Fragen stellen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-03",
+          "who": "jizhe",
+          "zh": "听说你是他们的好朋友。你也收听他们的播客吗？",
+          "words": [
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "是|shi4",
+            "他们|ta1 men5",
+            "的|de5",
+            "好|hao3",
+            "朋友|peng2 you5",
+            "你|ni3",
+            "也|ye3",
+            "收听|shou1 ting1",
+            "他们|ta1 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "吗|ma5"
+          ],
+          "spoken": "ting1 shuo1/ni3/shi4/ta1 men5/de5/hao3/peng2 you5 . ni2/ye3/shou1 ting1/ta1 men5/de5/bo1 ke4/ma5 ?",
+          "de": "Ich habe gehört, du bist mit den beiden gut befreundet. Hörst du ihren Podcast auch?",
+          "lit": "Ich habe gehört, du bist ihre gute Freundin. Hörst du ihren Podcast auch?"
+        },
+        {
+          "id": "h4-cv09-04",
+          "who": "lena",
+          "zh": "当然！我每个星期都听。最吸引我的是欣怡的问题。",
+          "words": [
+            "当然|dang1 ran2",
+            "我|wo3",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "听|ting1",
+            "最|zui4",
+            "吸引|xi1 yin3",
+            "我|wo3",
+            "的|de5",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "dang1 ran2 ! wo2/mei3/ge5/xing1 qi1/dou1/ting1 . zui4/xi1 yin2/wo3/de5/shi4/xin1 yi2/de5/wen4 ti2 .",
+          "de": "Na klar! Ich höre jede Woche. Am meisten reizen mich Xinyis Fragen.",
+          "lit": "Natürlich! Ich höre jede Woche. Was mich am meisten anzieht, sind Xinyis Fragen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不听，我不喜欢播客。",
+                "words": [
+                  "不|bu4",
+                  "听|ting1",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "播客|bo1 ke4"
+                ],
+                "spoken": "bu4/ting1 , wo3/bu4/xi3 huan5/bo1 ke4 .",
+                "de": "Nein, ich mag keine Podcasts.",
+                "why": "Du hörst den Podcast deiner Freunde jede Woche."
+              },
+              {
+                "zh": "只有浩然的妈妈听。",
+                "words": [
+                  "只有|zhi3 you3",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "妈妈|ma1 ma5",
+                  "听|ting1"
+                ],
+                "spoken": "zhi2 you3/hao4 ran2/de5/ma1 ma5/ting1 .",
+                "de": "Den hört nur Haorans Mutter.",
+                "why": "Der Podcast hat viele Hörer, und du gehörst dazu."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-05",
+          "who": "jizhe",
+          "zh": "对外国人来说，他们的节目难不难？",
+          "words": [
+            "对|dui4",
+            "外国|wai4 guo2",
+            "人|ren2",
+            "来|lai2",
+            "说|shuo1",
+            "他们|ta1 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "难|nan2",
+            "不|bu4",
+            "难|nan2"
+          ],
+          "spoken": "dui4/wai4 guo2/ren2/lai2/shuo1 , ta1 men5/de5/jie2 mu4/nan2/bu5/nan2 ?",
+          "de": "Ist ihre Sendung für Ausländer schwer?",
+          "lit": "Für Ausländer gesprochen, ist ihre Sendung schwer oder nicht?"
+        },
+        {
+          "id": "h4-cv09-06",
+          "who": "lena",
+          "zh": "欣怡说得很慢，而浩然说得很快。我妹妹也说，浩然说得太快了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "得|de5",
+            "很|hen3",
+            "慢|man4",
+            "而|er2",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "得|de5",
+            "很|hen3",
+            "快|kuai4",
+            "我|wo3",
+            "妹妹|mei4 mei5",
+            "也|ye3",
+            "说|shuo1",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/shuo1/de5/hen3/man4 , er2/hao4 ran2/shuo1/de5/hen3/kuai4 . wo3/mei4 mei5/ye3/shuo1 , hao4 ran2/shuo1/de5/tai4/kuai4/le5 .",
+          "de": "Xinyi spricht langsam, Haoran dagegen sehr schnell. Meine Schwester sagt auch, dass Haoran zu schnell spricht.",
+          "lit": "Xinyi spricht sehr langsam, während Haoran sehr schnell spricht. Meine jüngere Schwester sagt auch, Haoran spricht zu schnell.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一点儿也不难，因为浩然说得很慢。",
+                "words": [
+                  "一点儿|yi4 dian3 r5",
+                  "也|ye3",
+                  "不|bu4",
+                  "难|nan2",
+                  "因为|yin1 wei4",
+                  "浩然|hao4 ran2",
+                  "说|shuo1",
+                  "得|de5",
+                  "很|hen3",
+                  "慢|man4"
+                ],
+                "spoken": "yi4 dian2 r5/ye3/bu4/nan2 , yin1 wei4/hao4 ran2/shuo1/de5/hen3/man4 .",
+                "de": "Überhaupt nicht schwer, weil Haoran sehr langsam spricht.",
+                "why": "Haoran spricht schnell. Das hat sogar deine Schwester geschrieben."
+              },
+              {
+                "zh": "我不知道，我从来不听。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "从|cong2",
+                  "来|lai2",
+                  "不|bu4",
+                  "听|ting1"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , wo3/cong2/lai2/bu4/ting1 .",
+                "de": "Keine Ahnung, ich höre nie zu.",
+                "why": "Du hörst jede Woche zu, das hast du gerade gesagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-07",
+          "who": "jizhe",
+          "zh": "很多听众都提到了浩然的那个朋友。你知道他是谁吗？",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "听众|ting1 zhong4",
+            "都|dou1",
+            "提到|ti2 dao4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "那个|na4 ge5",
+            "朋友|peng2 you5",
+            "你|ni3",
+            "知道|zhi1 dao4",
+            "他|ta1",
+            "是|shi4",
+            "谁|shei2",
+            "吗|ma5"
+          ],
+          "spoken": "hen3/duo1/ting1 zhong4/dou1/ti2 dao4/le5/hao4 ran2/de5/na4 ge5/peng2 you5 . ni3/zhi1 dao4/ta1/shi4/shei2/ma5 ?",
+          "de": "Viele Hörer erwähnen Haorans Freund. Weißt du, wer das ist?",
+          "lit": "Viele Hörer haben jenen Freund von Haoran erwähnt. Weißt du, wer er ist?"
+        },
+        {
+          "id": "h4-cv09-08",
+          "who": "lena",
+          "zh": "我知道，可是我不能说。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "不|bu4",
+            "能|neng2",
+            "说|shuo1"
+          ],
+          "spoken": "wo3/zhi1 dao4 , ke3 shi4/wo3/bu4/neng2/shuo1 .",
+          "de": "Ich weiß es, aber ich darf es nicht sagen.",
+          "lit": "Ich weiß es, aber ich kann es nicht sagen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "当然知道，就是浩然！",
+                "words": [
+                  "当然|dang1 ran2",
+                  "知道|zhi1 dao4",
+                  "就|jiu4",
+                  "是|shi4",
+                  "浩然|hao4 ran2"
+                ],
+                "spoken": "dang1 ran2/zhi1 dao4 , jiu4/shi4/hao4 ran2 !",
+                "de": "Klar weiß ich das, das ist Haoran!",
+                "why": "Haoran will nicht, dass es in der Zeitung steht. Du verrätst ihn nicht."
+              },
+              {
+                "zh": "那个朋友是我的男朋友。",
+                "words": [
+                  "那个|na4 ge5",
+                  "朋友|peng2 you5",
+                  "是|shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "男朋友|nan2 peng2 you5"
+                ],
+                "spoken": "na4 ge5/peng2 you5/shi4/wo3/de5/nan2 peng2 you5 .",
+                "de": "Dieser Freund ist mein Freund.",
+                "why": "Das stimmt nicht, und es hilft niemandem."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-09",
+          "who": "jizhe",
+          "zh": "就说一点儿吧，我不写他的名字。",
+          "words": [
+            "就|jiu4",
+            "说|shuo1",
+            "一点儿|yi4 dian3 r5",
+            "吧|ba5",
+            "我|wo3",
+            "不|bu4",
+            "写|xie3",
+            "他|ta1",
+            "的|de5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "jiu4/shuo1/yi4 dian3 r5/ba5 , wo3/bu4/xie3/ta1/de5/ming2 zi5 .",
+          "de": "Nur ein bisschen, ich schreibe seinen Namen nicht.",
+          "lit": "Sag doch nur ein bisschen, ich schreibe seinen Namen nicht."
+        },
+        {
+          "id": "h4-cv09-10",
+          "who": "lena",
+          "zh": "浩然说，那个朋友并不是他。既然他这么说，我就相信他。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "那个|na4 ge5",
+            "朋友|peng2 you5",
+            "并|bing4",
+            "不|bu4",
+            "是|shi4",
+            "他|ta1",
+            "既然|ji4 ran2",
+            "他|ta1",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "我|wo3",
+            "就|jiu4",
+            "相信|xiang1 xin4",
+            "他|ta1"
+          ],
+          "spoken": "hao4 ran2/shuo1 , na4 ge5/peng2 you5/bing4/bu2/shi4/ta1 . ji4 ran2/ta1/zhe4 me5/shuo1 , wo3/jiu4/xiang1 xin4/ta1 .",
+          "de": "Haoran sagt, dieser Freund sei keineswegs er. Wenn er das schon sagt, glaube ich ihm.",
+          "lit": "Haoran sagt, jener Freund ist gar nicht er. Da er es so sagt, glaube ich ihm.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧，他叫浩然。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "他|ta1",
+                  "叫|jiao4",
+                  "浩然|hao4 ran2"
+                ],
+                "spoken": "hao3/ba5 , ta1/jiao4/hao4 ran2 .",
+                "de": "Na gut, er heißt Haoran.",
+                "why": "Du hast gerade gesagt, dass du es nicht verrätst."
+              },
+              {
+                "zh": "我不认识浩然。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "浩然|hao4 ran2"
+                ],
+                "spoken": "wo3/bu2/ren4 shi5/hao4 ran2 .",
+                "de": "Ich kenne Haoran nicht.",
+                "why": "Haoran ist dein Freund, das weiß die Journalistin schon."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-11",
+          "who": "jizhe",
+          "zh": "好吧。那你觉得，这个节目为什么这么火？",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "那|na4",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "节目|jie2 mu4",
+            "为什么|wei4 shen2 me5",
+            "这么|zhe4 me5",
+            "火|huo3"
+          ],
+          "spoken": "hao3/ba5 . na4/ni3/jue2 de5 , zhe4 ge5/jie2 mu4/wei4 shen2 me5/zhe4 me5/huo3 ?",
+          "de": "Na gut. Und warum ist die Sendung deiner Meinung nach so beliebt?",
+          "lit": "Na gut. Was denkst du dann, warum ist diese Sendung so heiß?"
+        },
+        {
+          "id": "h4-cv09-12",
+          "who": "lena",
+          "zh": "因为他们很幽默，而且说的都是生活里的事。",
+          "words": [
+            "因为|yin1 wei4",
+            "他们|ta1 men5",
+            "很|hen3",
+            "幽默|you1 mo4",
+            "而且|er2 qie3",
+            "说|shuo1",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "生活|sheng1 huo2",
+            "里|li3",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "yin1 wei4/ta1 men5/hen3/you1 mo4 , er2 qie3/shuo1/de5/dou1/shi4/sheng1 huo2/li3/de5/shi4 .",
+          "de": "Weil sie witzig sind und über Dinge aus dem Alltag reden.",
+          "lit": "Weil sie sehr humorvoll sind und alles, was sie sagen, Dinge aus dem Leben sind.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为节目是收费的。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "节目|jie2 mu4",
+                  "是|shi4",
+                  "收费|shou1 fei4",
+                  "的|de5"
+                ],
+                "spoken": "yin1 wei4/jie2 mu4/shi4/shou1 fei4/de5 .",
+                "de": "Weil die Sendung etwas kostet.",
+                "why": "Der Podcast ist kostenlos."
+              },
+              {
+                "zh": "因为浩然每次都迟到。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "浩然|hao4 ran2",
+                  "每|mei3",
+                  "次|ci4",
+                  "都|dou1",
+                  "迟到|chi2 dao4"
+                ],
+                "spoken": "yin1 wei4/hao4 ran2/mei3/ci4/dou1/chi2 dao4 .",
+                "de": "Weil Haoran jedes Mal zu spät kommt.",
+                "why": "Das ist kein Grund, warum Leute zuhören."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-13",
+          "who": "jizhe",
+          "zh": "最后一个问题：你会看我的文章吗？",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "会|hui4",
+            "看|kan4",
+            "我|wo3",
+            "的|de5",
+            "文章|wen2 zhang1",
+            "吗|ma5"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/wen4 ti2 : ni3/hui4/kan4/wo3/de5/wen2 zhang1/ma5 ?",
+          "de": "Letzte Frage: Liest du meinen Artikel?",
+          "lit": "Eine letzte Frage: Wirst du meinen Artikel lesen?"
+        },
+        {
+          "id": "h4-cv09-14",
+          "who": "lena",
+          "zh": "当然会！文章写好了，请发给我。我妹妹在汉堡，她也想看。",
+          "words": [
+            "当然|dang1 ran2",
+            "会|hui4",
+            "文章|wen2 zhang1",
+            "写|xie3",
+            "好|hao3",
+            "了|le5",
+            "请|qing3",
+            "发|fa1",
+            "给|gei3",
+            "我|wo3",
+            "我|wo3",
+            "妹妹|mei4 mei5",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "她|ta1",
+            "也|ye3",
+            "想|xiang3",
+            "看|kan4"
+          ],
+          "spoken": "dang1 ran2/hui4 ! wen2 zhang1/xie2/hao3/le5 , qing3/fa1/gei2/wo3 . wo3/mei4 mei5/zai4/han4 bao3 , ta1/ye2/xiang3/kan4 .",
+          "de": "Na klar! Schick ihn mir bitte, wenn er fertig ist. Meine Schwester in Hamburg will ihn auch lesen.",
+          "lit": "Natürlich! Wenn der Artikel fertig geschrieben ist, schick ihn mir bitte. Meine Schwester ist in Hamburg, sie will ihn auch lesen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不会，我不看文章。",
+                "words": [
+                  "不|bu4",
+                  "会|hui4",
+                  "我|wo3",
+                  "不|bu4",
+                  "看|kan4",
+                  "文章|wen2 zhang1"
+                ],
+                "spoken": "bu2/hui4 , wo3/bu2/kan4/wen2 zhang1 .",
+                "de": "Nein, ich lese keine Artikel.",
+                "why": "Du freust dich auf den Artikel über deine Freunde."
+              },
+              {
+                "zh": "我已经看过了。",
+                "words": [
+                  "我|wo3",
+                  "已经|yi3 jing1",
+                  "看|kan4",
+                  "过|guo5",
+                  "了|le5"
+                ],
+                "spoken": "wo2/yi3 jing1/kan4/guo5/le5 .",
+                "de": "Ich habe ihn schon gelesen.",
+                "why": "Der Artikel ist noch gar nicht fertig."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-15",
+          "who": "jizhe",
+          "zh": "你妹妹看得懂吗？",
+          "words": [
+            "你|ni3",
+            "妹妹|mei4 mei5",
+            "看|kan4",
+            "得|de5",
+            "懂|dong3",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/mei4 mei5/kan4/de5/dong3/ma5 ?",
+          "de": "Versteht deine Schwester ihn denn?",
+          "lit": "Kann deine Schwester ihn lesend verstehen?"
+        },
+        {
+          "id": "h4-cv09-16",
+          "who": "lena",
+          "zh": "看不懂也没关系，我是翻译，我帮她翻译。",
+          "words": [
+            "看|kan4",
+            "不|bu4",
+            "懂|dong3",
+            "也|ye3",
+            "没关系|mei2 guan1 xi5",
+            "我|wo3",
+            "是|shi4",
+            "翻译|fan1 yi4",
+            "我|wo3",
+            "帮|bang1",
+            "她|ta1",
+            "翻译|fan1 yi4"
+          ],
+          "spoken": "kan4/bu4/dong2/ye3/mei2 guan1 xi5 , wo3/shi4/fan1 yi4 , wo3/bang1/ta1/fan1 yi4 .",
+          "de": "Wenn nicht, macht nichts. Ich bin Übersetzerin, ich übersetze ihn für sie.",
+          "lit": "Wenn sie es nicht versteht, macht nichts. Ich bin Übersetzerin, ich helfe ihr übersetzen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "看得懂，她的汉语比我好。",
+                "words": [
+                  "看|kan4",
+                  "得|de5",
+                  "懂|dong3",
+                  "她|ta1",
+                  "的|de5",
+                  "汉语|han4 yu3",
+                  "比|bi3",
+                  "我|wo3",
+                  "好|hao3"
+                ],
+                "spoken": "kan4/de5/dong3 , ta1/de5/han4 yu2/bi2/wo2/hao3 .",
+                "de": "Ja, ihr Chinesisch ist besser als meins.",
+                "why": "Deine Schwester lernt erst seit Kurzem Chinesisch."
+              },
+              {
+                "zh": "她不想看。",
+                "words": [
+                  "她|ta1",
+                  "不|bu4",
+                  "想|xiang3",
+                  "看|kan4"
+                ],
+                "spoken": "ta1/bu4/xiang3/kan4 .",
+                "de": "Sie will ihn nicht lesen.",
+                "why": "Du hast gerade gesagt, dass sie ihn lesen will."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv09-17",
+          "who": "jizhe",
+          "zh": "那个朋友的事，你也翻译吗？",
+          "words": [
+            "那个|na4 ge5",
+            "朋友|peng2 you5",
+            "的|de5",
+            "事|shi4",
+            "你|ni3",
+            "也|ye3",
+            "翻译|fan1 yi4",
+            "吗|ma5"
+          ],
+          "spoken": "na4 ge5/peng2 you5/de5/shi4 , ni2/ye3/fan1 yi4/ma5 ?",
+          "de": "Und die Sache mit dem Freund, übersetzt du die auch?",
+          "lit": "Die Sache mit jenem Freund, übersetzt du die auch?"
+        },
+        {
+          "id": "h4-cv09-18",
+          "who": "lena",
+          "zh": "这个我不翻译。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "不|bu4",
+            "翻译|fan1 yi4"
+          ],
+          "spoken": "zhe4 ge5/wo3/bu4/fan1 yi4 .",
+          "de": "Die übersetze ich nicht.",
+          "lit": "Das übersetze ich nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "都翻译，她很想知道。",
+                "words": [
+                  "都|dou1",
+                  "翻译|fan1 yi4",
+                  "她|ta1",
+                  "很|hen3",
+                  "想|xiang3",
+                  "知道|zhi1 dao4"
+                ],
+                "spoken": "dou1/fan1 yi4 , ta1/hen2/xiang3/zhi1 dao4 .",
+                "de": "Alles, sie will es unbedingt wissen.",
+                "why": "Du verrätst den Freund nicht, auch deiner Schwester nicht."
+              },
+              {
+                "zh": "那个朋友就是浩然。",
+                "words": [
+                  "那个|na4 ge5",
+                  "朋友|peng2 you5",
+                  "就|jiu4",
+                  "是|shi4",
+                  "浩然|hao4 ran2"
+                ],
+                "spoken": "na4 ge5/peng2 you5/jiu4/shi4/hao4 ran2 .",
+                "de": "Dieser Freund ist Haoran.",
+                "why": "Du verrätst den Freund nicht, auch jetzt nicht."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Worüber schreibt die Journalistin?",
+          "options": [
+            "über den Podcast von Xinyi und Haoran",
+            "über Lenas Schwester",
+            "über eine Fahrradfirma"
+          ],
+          "answer": 0,
+          "at": "h4-cv09-01"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv09-03",
+          "at": "h4-cv09-04",
+          "q": {
+            "id": "h4-cv09-q1",
+            "zh": "最吸引丽娜的是什么？",
+            "words": [
+              "最|zui4",
+              "吸引|xi1 yin3",
+              "丽娜|li4 na4",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zui4/xi1 yin3/li4 na4/de5/shi4/shen2 me5 ?",
+            "de": "Was reizt Lena am meisten?"
+          },
+          "options": [
+            {
+              "id": "h4-cv09-q1a",
+              "zh": "欣怡的问题。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "的|de5",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "xin1 yi2/de5/wen4 ti2 .",
+              "de": "Xinyis Fragen."
+            },
+            {
+              "id": "h4-cv09-q1b",
+              "zh": "浩然的那个朋友。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "那个|na4 ge5",
+                "朋友|peng2 you5"
+              ],
+              "spoken": "hao4 ran2/de5/na4 ge5/peng2 you5 .",
+              "de": "Haorans Freund."
+            },
+            {
+              "id": "h4-cv09-q1c",
+              "zh": "节目很短。",
+              "words": [
+                "节目|jie2 mu4",
+                "很|hen3",
+                "短|duan3"
+              ],
+              "spoken": "jie2 mu4/hen2/duan3 .",
+              "de": "Dass die Sendung kurz ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie sprechen Xinyi und Haoran im Podcast?",
+          "options": [
+            "Xinyi langsam, Haoran schnell",
+            "beide langsam",
+            "Xinyi schnell, Haoran langsam"
+          ],
+          "answer": 0,
+          "at": "h4-cv09-06"
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv09-01",
+          "gap": 14,
+          "wrong": [
+            "篇|pian1",
+            "详细|xiang2 xi4"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-cv09-09"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv09-04",
+            "h4-cv09-08",
+            "h4-cv09-12",
+            "h4-cv09-16"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-cv09-09",
+            "h4-cv09-10",
+            "h4-cv09-11"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv09-14",
+          "at": "h4-cv09-16",
+          "q": {
+            "id": "h4-cv09-q2",
+            "zh": "丽娜怎么帮她的妹妹？",
+            "words": [
+              "丽娜|li4 na4",
+              "怎么|zen3 me5",
+              "帮|bang1",
+              "她|ta1",
+              "的|de5",
+              "妹妹|mei4 mei5"
+            ],
+            "spoken": "li4 na4/zen3 me5/bang1/ta1/de5/mei4 mei5 ?",
+            "de": "Wie hilft Lena ihrer Schwester?"
+          },
+          "options": [
+            {
+              "id": "h4-cv09-q2a",
+              "zh": "她帮妹妹翻译文章。",
+              "words": [
+                "她|ta1",
+                "帮|bang1",
+                "妹妹|mei4 mei5",
+                "翻译|fan1 yi4",
+                "文章|wen2 zhang1"
+              ],
+              "spoken": "ta1/bang1/mei4 mei5/fan1 yi4/wen2 zhang1 .",
+              "de": "Sie übersetzt ihr den Artikel."
+            },
+            {
+              "id": "h4-cv09-q2b",
+              "zh": "她让妹妹问浩然。",
+              "words": [
+                "她|ta1",
+                "让|rang4",
+                "妹妹|mei4 mei5",
+                "问|wen4",
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "ta1/rang4/mei4 mei5/wen4/hao4 ran2 .",
+              "de": "Sie lässt ihre Schwester Haoran fragen."
+            },
+            {
+              "id": "h4-cv09-q2c",
+              "zh": "她给妹妹打电话。",
+              "words": [
+                "她|ta1",
+                "给|gei3",
+                "妹妹|mei4 mei5",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "ta1/gei3/mei4 mei5/da3 dian4 hua4 .",
+              "de": "Sie ruft ihre Schwester an."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "记者|ji4 zhe3",
+            "文章|wen2 zhang1",
+            "吸引|xi1 yin3",
+            "内容|nei4 rong2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }
