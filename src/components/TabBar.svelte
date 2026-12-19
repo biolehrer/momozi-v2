@@ -38,10 +38,16 @@
   const marked = (path: string) => (landing ?? tabOf(route.path)) === path
   $effect(() => {
     if (!landing) return
-    if (tabOf(route.path) === landing) landing = null
-    // falls der Wechsel ausbleibt
-    const t = setTimeout(() => (landing = null), 3000)
-    return () => clearTimeout(t)
+    if (tabOf(route.path) === landing) {
+      landing = null
+      return
+    }
+    // falls der Wechsel ausbleibt: sobald die Seiten stehen, gilt wieder, was der Router zeigt
+    let frame = requestAnimationFrame(function check() {
+      if (pager.active()) frame = requestAnimationFrame(check)
+      else landing = null
+    })
+    return () => cancelAnimationFrame(frame)
   })
 
   /** Rail und Seitenleiste (gleiche Bedingung wie unten und in app.css): Markierung hinter dem ganzen Reiter */
@@ -124,6 +130,11 @@
     if (pager.active()) {
       landing = tab
       return pager.release(tabs.findIndex((t) => t.path === tab))
+    }
+    // am Handy liegen die Seiten nebeneinander: Ein Tipp schiebt sie hinüber wie das Wischen
+    if (!isCurrent(tab) && !matchMedia(RAIL).matches && !still()) {
+      landing = tab
+      return pager.slide(tabs.findIndex((t) => t.path === tab))
     }
     // Abbild der Seite, die man verlässt, fürs nächste Wischen
     if (!isCurrent(tab)) pager.remember()
