@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cornerRadius, fitIndex, shapeClosed, follow, funnelContent, funnelPath, funnelShape, morphAt, morphStart, BUTTON_DIM } from './morph'
+import { cornerRadius, fitIndex, shapeClosed, follow, funnelContent, funnelPath, funnelShape, funnelShapeFrom, GLASS, morphAt, morphStart, BUTTON_DIM } from './morph'
 
 const popup = { left: 200, top: 200, width: 400, height: 300 }
 
@@ -161,5 +161,27 @@ describe('follow (Nachlaufen)', () => {
     expect(got[5]).toBeLessThan(goal[5])
     expect(Math.max(...got)).toBeGreaterThan(1)
     expect(got.at(-1)).toBe(1)
+  })
+})
+
+describe('funnelShapeFrom (Fenster über oder unter dem Knopf)', () => {
+  const btn = { left: 20, top: 500, width: 350, height: 56 }
+  const above = { left: 40, top: 80, width: 310, height: 260 }
+
+  it('ist auch gespiegelt am Anfang das Fenster und am Ende der Knopf', () => {
+    const a = funnelShapeFrom(0, above, btn, 20, 16, 0, GLASS)
+    expect([a.top, a.bottom, a.topWidth, a.bottomWidth]).toEqual([80, 340, 310, 310])
+    const b = funnelShapeFrom(1, above, btn, 20, 16, 1, GLASS)
+    expect([b.top, b.bottom, b.topWidth, b.bottomWidth]).toEqual([500, 556, 350, 350])
+  })
+
+  it('hängt bei einem Fenster darüber unten am Knopf', () => {
+    const f = funnelShapeFrom(0.7, above, btn, 20, 16, 0.7, GLASS)
+    expect(Math.abs(f.bottom - 556)).toBeLessThan(Math.abs(f.top - 500))
+  })
+
+  it('rechnet bei einem Fenster darunter wie funnelShape', () => {
+    const below = { left: 40, top: 600, width: 310, height: 200 }
+    expect(funnelShapeFrom(0.4, below, btn, 20, 16)).toEqual(funnelShape(0.4, below, btn, 20, 16))
   })
 })

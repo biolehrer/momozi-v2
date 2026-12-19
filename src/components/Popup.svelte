@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { WAVE, edgesOf, heightFor, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShape, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, GLASS, FLASK, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -193,7 +193,10 @@
     })
     // wie weit die ganze Form zu ist, an ihrer Lage gemessen: die Kante, die noch am weitesten weg ist, zählt. Erst wenn auch die Unterkante am
     // Knopf ist, färbt sich die Fläche ganz und die Beschriftung erscheint (sonst hinge ein fertiger Knopf über einem Sack)
-    const shapes = closed.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, closedBottom[i]))
+    // Knöpfe einer Reihe: Flasche (das Fenster hängt darunter); jede andere Zeile gleitet als Glasstück zum Fenster
+    const flask = inRow ? FLASK : GLASS
+    const shapeAt = (c: number, cb: number) => funnelShapeFrom(c, win, btn, winRadius, btnRadius, cb, flask)
+    const shapes = closed.map((c, i) => shapeAt(c, closedBottom[i]))
     const whole = shapes.map((f) => shapeClosed(f, win, btn))
     const paths = shapes.map((f) => funnelPath(f))
     const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
@@ -201,7 +204,7 @@
     // Höhe (oben schmal wie der Hals, unten breit). Ein starres Rechteck ragte oben seitlich aus der Form heraus
     // so weit bleibt der Inhalt seitlich vom Rand der Form weg (ihr Rand selbst)
     const inset = parseFloat(own.borderTopWidth) || 0
-    const inside = inner.map((c, i) => funnelShape(c, win, btn, winRadius, btnRadius, Math.max(c, closedBottom[i])))
+    const inside = inner.map((c, i) => shapeAt(c, Math.max(c, closedBottom[i])))
     // Alles in der Ebene (Form, Inhalt, Beschriftung) wird im selben Bild aus demselben Schritt gezeichnet. Liefe der
     // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
     // ragte über ihren Rand
@@ -224,7 +227,10 @@
         const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
         // der Abstand zum Rand wächst erst mit der Verformung: als fertiges Fenster liegt der Inhalt genau wie im echten
         const half = Math.max(0, Math.min(seen.half, mine.half) - inset * smooth(ramp(whole[i], 0, 0.15)))
-        const sx = (2 * half) / win.width
+        // außerhalb einer Reihe wird der Inhalt nie breiter gezogen als hoch (aus einer breiten Zeile wirkte er gedehnt),
+        // er sitzt dann mittig in der Form
+        const sx = inRow ? (2 * half) / win.width : Math.min((2 * half) / win.width, sy)
+        if (!inRow) return `translate(${round(seen.x - (sx * win.width) / 2 - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
         return `translate(${round(seen.x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
       })
       return { band, frames }

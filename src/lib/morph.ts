@@ -97,6 +97,12 @@ export function morphAt(p: number, s: MorphStart, dim = BUTTON_DIM) {
  */
 /** over: wie stark das Fenster beim Überschwingen über seine Größe hinaus wächst */
 export const FLASK = { top: 1.7, drop: 1.3, squeeze: 0.6, over: 0.3 }
+/**
+ * Für breite Zeilen, deren Fenster woanders steht (Listen): kein Flaschenhals, beide Kanten und Breiten laufen fast
+ * gleichmäßig, die vordere Kante nur ein wenig voraus. So dehnt sich nichts, die Form gleitet als ein Stück.
+ */
+export const GLASS = { top: 1.15, drop: 1.05, squeeze: 1, over: 0.12 }
+export type Flask = typeof FLASK
 const easeOut = (x: number) => 1 - (1 - x) * (1 - x)
 const smooth = (x: number) => x * x * (3 - 2 * x)
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t
@@ -121,18 +127,19 @@ export function funnelShape(
   btnRadius: number,
   /** die Unterkante darf an einer eigenen, weicheren Feder laufen */
   closedBottom = closed,
+  flask: Flask = FLASK,
 ): FunnelShape {
   const c = Math.max(0, closed)
   const cc = clamp01(c)
-  const atTop = easeOut(clamp01(cc * FLASK.top))
+  const atTop = easeOut(clamp01(cc * flask.top))
   const b = Math.max(0, closedBottom)
-  const drop = clamp01(b) ** FLASK.drop + (b - clamp01(b))
-  const squeeze = cc ** FLASK.squeeze
+  const drop = clamp01(b) ** flask.drop + (b - clamp01(b))
+  const squeeze = cc ** flask.squeeze
   const winX = win.left + win.width / 2
   const btnX = btn.left + btn.width / 2
   // schwingt die Feder über das Fenster hinaus (closed < 0), wird es kurz etwas breiter und länger, oben bleibt es hängen
-  const wide = Math.max(0, -closed) * FLASK.over * win.width
-  const long = Math.max(0, -closedBottom) * FLASK.over * win.height
+  const wide = Math.max(0, -closed) * flask.over * win.width
+  const long = Math.max(0, -closedBottom) * flask.over * win.height
   return {
     top: lerp(win.top, btn.top, atTop),
     topWidth: lerp(win.width, btn.width, atTop) + wide,
@@ -142,6 +149,35 @@ export function funnelShape(
     bottomWidth: lerp(win.width, btn.width, squeeze) + wide,
     bottomX: lerp(winX, btnX, squeeze),
     bottomRadius: lerp(winRadius, btnRadius, cc),
+  }
+}
+
+/**
+ * Steht das Fenster über dem Knopf, hängt die Form unten am Knopf und fließt nach oben: dieselbe Rechnung, an der
+ * Waagerechten gespiegelt
+ */
+export function funnelShapeFrom(
+  closed: number,
+  win: Box,
+  btn: Box,
+  winRadius: number,
+  btnRadius: number,
+  closedBottom = closed,
+  flask: Flask = FLASK,
+): FunnelShape {
+  const up = win.top + win.height / 2 < btn.top + btn.height / 2
+  if (!up) return funnelShape(closed, win, btn, winRadius, btnRadius, closedBottom, flask)
+  const m = (b: Box): Box => ({ left: b.left, top: -(b.top + b.height), width: b.width, height: b.height })
+  const f = funnelShape(closed, m(win), m(btn), winRadius, btnRadius, closedBottom, flask)
+  return {
+    top: -f.bottom,
+    topWidth: f.bottomWidth,
+    topX: f.bottomX,
+    topRadius: f.bottomRadius,
+    bottom: -f.top,
+    bottomWidth: f.topWidth,
+    bottomX: f.topX,
+    bottomRadius: f.topRadius,
   }
 }
 
