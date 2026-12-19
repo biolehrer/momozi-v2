@@ -382,7 +382,7 @@
   /** der Knopf kommt zurück, falls das Fenster ohne Schließen-Bewegung verschwindet (etwa mit seiner Seite) */
   function restore() {
     return () => {
-      if (origin) origin.style.opacity = origin.style.display = ''
+      if (origin) origin.style.opacity = origin.style.display = origin.style.visibility = ''
     }
   }
   /**
@@ -617,14 +617,21 @@
     const r = el.getBoundingClientRect()
     return { left: r.left, top: r.top, width: r.width, height: r.height }
   }
+  /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen in seine Lücke; sonst bleibt sein Platz frei */
+  let inRow = false
+  let shown: ReturnType<typeof setTimeout> | undefined
   function come(node: HTMLElement) {
     origin = opener()
-    folding = !!origin?.closest('[data-fold]') && !still()
+    // jeder Knopf wird ganz zu seinem Fenster und fließt beim Schließen wieder hinein
+    folding = !!origin && !still()
+    inRow = !!origin?.closest('[data-fold]')
     if (origin) place(node, origin)
     if (origin && folding) {
       const t = morph(node, origin, false, true)
       const o = origin
-      slideRow(o, () => (o.style.display = 'none'))
+      clearTimeout(shown)
+      if (inRow) slideRow(o, () => (o.style.display = 'none'))
+      else o.style.visibility = 'hidden'
       return t
     }
     if (origin && !still()) return morph(node, origin, false)
@@ -632,11 +639,21 @@
     return enter(node, { y: 16, scale: 0.92 })
   }
   function go(node: HTMLElement) {
-    if (folding && origin?.isConnected) {
+    if (folding && origin?.isConnected && inRow) {
       const o = origin
       const land = foldArrival()
       const box = slideRow(o, () => (o.style.display = ''), { landing: land.ms, rate: land.rate, width: node.offsetWidth })
       if (box && box.width && box.top + box.height > 0 && box.top < innerHeight) return morph(node, o, true, true, box)
+    }
+    if (folding && origin?.isConnected) {
+      const o = origin
+      const r = o.getBoundingClientRect()
+      if (r.width && r.bottom > 0 && r.top < innerHeight) {
+        // der Knopf ist wieder da, sobald das Fenster ganz in ihm angekommen ist
+        shown = setTimeout(() => (o.style.visibility = ''), foldArrival().ms)
+        return morph(node, o, true, true)
+      }
+      o.style.visibility = ''
     }
     if (origin?.isConnected && !still()) {
       const r = origin.getBoundingClientRect()
