@@ -9,9 +9,12 @@
 // Seiten wieder bildschirmfüllend hin.
 //
 // Echt aufgebaut ist immer nur eine Seite (die des Reiters, den der Router zeigt). Die Nachbarn sind Abbilder aus
-// Elementen (eine Kopie, die nichts mehr tut, wie in lib/zeichen/slide.ts): Wird eine Seite gebraucht, die es noch nicht
-// gibt, wird die echte zum Abbild und der Router wechselt zur neuen. Nach dem Loslassen wird die Seite, auf der der
-// Tropfen landet, wieder echt, und alle Abbilder verschwinden.
+// Elementen (eine Kopie, die nichts mehr tut, wie in lib/zeichen/slide.ts). Sie liegen schon bereit, bevor gewischt
+// wird: Beim Verlassen eines Reiters merkt sich der Pager ein Abbild seiner Seite (`remember`), und Reiter, die noch
+// nie offen waren, baut die Leiste kurz nach dem Start unsichtbar einmal auf (`preload`). So muss während des Wischens
+// keine Seite gebaut werden (das hielte die App am Handy für 0,1 bis 0,2 s an, und die Seiten stockten unter dem
+// Finger). Erst nach dem Loslassen wird die Seite, auf der der Tropfen landet, wieder echt, unter ihrem Abbild. Fehlt
+// ein Abbild doch einmal, wird die echte Seite zum Abbild und der Router wechselt schon während des Wischens.
 import { springStep } from './path/drop'
 
 /** so weit (Seitenbreiten) dürfen die Seiten über die erste und letzte hinaus mitgehen, wenn der Tropfen überläuft */
@@ -68,6 +71,63 @@ const VIEWS = ':scope > :not(nav.tabbar, .momo-layer, .tip, .update, [data-ghost
 /** führt (zieht nicht nach) */
 const LEAD = '.header'
 
+/** Abbild einer Seite: Kopien ihrer Elemente, wo sie standen, und wie weit sie in sich gescrollt waren */
+type Shot = { el: HTMLElement; at: Rect; scrolled: { i: number; left: number; top: number }[] }[]
+
+/**
+ * Abbilder je Reiter, über die Lebenszeit einer Leiste hinaus (die Leiste verschwindet in Lektionen und Übungsrunden).
+ * `key`: Bildschirmgröße und Schriftgröße beim Aufnehmen; passt sie nicht mehr, ist das Abbild verworfen. `top`: Seite
+ * war nicht gescrollt (nur solche frischt `preload` auf, eine gescrollte käme dort zurück, wo sie war)
+ */
+const shots = new Map<number, { shot: Shot; key: string; top: boolean }>()
+const shotKey = () => `${innerWidth}x${innerHeight}/${getComputedStyle(document.documentElement).fontSize}`
+
+/** Abbild der Elemente `els`: Kopien, die nichts mehr tun, fest dort, wo die Elemente stehen (ohne eigene Verschiebung) */
+function snapshot(els: HTMLElement[]): Shot {
+  return els.map((el) => {
+    const at = rectOf(el)
+    const z = getComputedStyle(el).zIndex
+    const g = el.cloneNode(true) as HTMLElement
+    // Ids in SVG bleiben: Verläufe, Masken und <use> (Momo, Landschaft) verweisen darauf, und ist die echte Seite
+    // fort, fände die Kopie sie sonst nicht mehr
+    for (const x of [g, ...g.querySelectorAll('[id]')]) if (!x.closest('svg')) x.removeAttribute('id')
+    g.dataset.ghost = ''
+    g.setAttribute('aria-hidden', 'true')
+    g.inert = true
+    for (const p of ['translate', 'scale', 'clipPath', 'transformOrigin', 'visibility'] as const) g.style[p] = ''
+    Object.assign(g.style, {
+      position: 'fixed',
+      left: `${at.left}px`,
+      top: `${at.top}px`,
+      width: `${at.right - at.left}px`,
+      height: `${at.bottom - at.top}px`,
+      margin: '0',
+      boxSizing: 'border-box',
+      zIndex: z === 'auto' ? '0' : z,
+      pointerEvents: 'none',
+      opacity: '',
+    })
+    // Kopien merken sich nicht, wie weit gescrollt war (die Rolle stünde am Anfang statt bei Momo)
+    const from = [el, ...el.querySelectorAll('*')]
+    const scrolled = from.flatMap((x, i) =>
+      x.scrollLeft || x.scrollTop ? [{ i, left: x.scrollLeft, top: x.scrollTop }] : [],
+    )
+    return { el: g, at, scrolled }
+  })
+}
+
+/** Lage ohne die eigene Verschiebung */
+function rectOf(el: HTMLElement): Rect {
+  const t = el.style.translate
+  const s = el.style.scale
+  el.style.translate = ''
+  el.style.scale = ''
+  const r = el.getBoundingClientRect()
+  el.style.translate = t
+  el.style.scale = s
+  return { left: r.left, top: r.top, right: r.right, bottom: r.bottom }
+}
+
 export interface TabPager {
   /** Lage des Tropfens als Bruchteil der Reiter und wie weit er angehoben ist; null: er steht, die Seiten setzen sich */
   track(at: number | null, lift?: number): void
@@ -75,6 +135,14 @@ export interface TabPager {
   release(index: number): void
   /** läuft gerade ein Wischen? Dann wechselt der Reiter ohne Überblenden */
   active(): boolean
+  /** Abbild der Seite merken, die gerade offen ist (vor dem Wechsel zu einem anderen Reiter) */
+  remember(): void
+  /**
+   * Reiter `index` unsichtbar aufbauen und sein Abbild merken, wenn keins bereitliegt oder es frisch sein soll
+   * (`fresh`, nicht bei gescrollt verlassenen Seiten). `render` baut die Seite in `host` und gibt zurück, wie sie
+   * wieder abgebaut wird.
+   */
+  preload(index: number, render: (host: HTMLElement) => () => void, fresh?: boolean): Promise<void>
   stop(): void
 }
 
@@ -106,7 +174,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   let ending = false
   let frame = 0
   let last = 0
-  const ghosts = new Map<number, { el: HTMLElement; at: Rect }[]>()
+  /** Abbilder, die gerade in der App-Fläche liegen */
+  const ghosts = new Map<number, Shot>()
   /** je Seite ein Blatt (Fläche mit Ecken und Schatten) hinter ihr, darunter ein dunklerer Grund */
   let ground: HTMLElement | null = null
   const sheets = new Map<number, HTMLElement>()
@@ -115,61 +184,36 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
 
   const views = () => (shell ? [...shell.querySelectorAll<HTMLElement>(VIEWS)] : [])
 
-  /** Lage ohne die eigene Verschiebung */
-  function rectOf(el: HTMLElement): Rect {
-    const t = el.style.translate
-    const s = el.style.scale
-    el.style.translate = ''
-    el.style.scale = ''
-    const r = el.getBoundingClientRect()
-    el.style.translate = t
-    el.style.scale = s
-    return { left: r.left, top: r.top, right: r.right, bottom: r.bottom }
-  }
-
-  /** Abbild der echten Seite für Reiter `index`: jedes Element genau dort, wo es steht, festgehalten */
+  /** Abbild der echten Seite für Reiter `index` merken und zeigen */
   function keep(index: number) {
     if (!shell || ghosts.has(index)) return
-    const list = views().map((el) => {
-      const at = rectOf(el)
-      const z = getComputedStyle(el).zIndex
-      const g = el.cloneNode(true) as HTMLElement
-      // Ids in SVG bleiben: Verläufe, Masken und <use> (Momo, Landschaft) verweisen darauf, und ist die echte Seite
-      // fort, fände die Kopie sie sonst nicht mehr
-      for (const x of [g, ...g.querySelectorAll('[id]')]) if (!x.closest('svg')) x.removeAttribute('id')
-      g.dataset.ghost = ''
-      g.setAttribute('aria-hidden', 'true')
-      g.inert = true
-      Object.assign(g.style, {
-        position: 'fixed',
-        left: `${at.left}px`,
-        top: `${at.top}px`,
-        width: `${at.right - at.left}px`,
-        height: `${at.bottom - at.top}px`,
-        margin: '0',
-        boxSizing: 'border-box',
-        zIndex: z === 'auto' ? '0' : z,
-        pointerEvents: 'none',
-        opacity: '',
-      })
-      // Kopien merken sich nicht, wie weit gescrollt war (die Rolle stünde am Anfang statt bei Momo)
-      const from = [el, ...el.querySelectorAll('*')]
-      const scrolled = from.flatMap((x, i) => (x.scrollLeft || x.scrollTop ? [{ i, left: x.scrollLeft, top: x.scrollTop }] : []))
-      shell!.append(g)
-      if (scrolled.length) {
-        const to = [g, ...g.querySelectorAll('*')]
-        for (const p of scrolled) {
+    shots.set(index, { shot: snapshot(views()), key: shotKey(), top: scrollY < 2 })
+    show(index)
+  }
+
+  /** gemerktes Abbild von Reiter `index` in die App-Fläche legen */
+  function show(index: number) {
+    const s = shots.get(index)
+    if (!shell || !s || ghosts.has(index)) return
+    for (const g of s.shot) {
+      shell.append(g.el)
+      if (g.scrolled.length) {
+        const to = [g.el, ...g.el.querySelectorAll('*')]
+        for (const p of g.scrolled) {
           to[p.i].scrollLeft = p.left
           to[p.i].scrollTop = p.top
         }
       }
-      return { el: g, at }
-    })
-    ghosts.set(index, list)
+    }
+    ghosts.set(index, s.shot)
   }
 
+  /** Abbild wieder aus der App-Fläche nehmen (gemerkt bleibt es) */
   function drop(index: number) {
-    for (const g of ghosts.get(index) ?? []) g.el.remove()
+    for (const g of ghosts.get(index) ?? []) {
+      for (const p of ['translate', 'scale', 'clipPath', 'transformOrigin', 'visibility'] as const) g.el.style[p] = ''
+      g.el.remove()
+    }
     ghosts.delete(index)
   }
 
@@ -241,7 +285,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
       }
       place(el, rectOf(el), real, false)
     }
-    for (const [i, list] of ghosts) for (const g of list) place(g.el, g.at, i, !shown.has(i) || (i === real && !switching))
+    for (const [i, list] of ghosts)
+      for (const g of list) place(g.el, g.at, i, !shown.has(i) || (i === real && !switching))
   }
 
   /** zeigt der Router schon die Seite, zu der gewechselt wird? Dann ist sie die echte (auch nach einem verspäteten Wechsel) */
@@ -262,18 +307,25 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     ;({ x: lift, v: vlift } = springStep(lift, vlift, liftGoal, dt, SHEET.lift.response, SHEET.lift.bounce))
     sync()
     if (!switching) {
-      if (ending && goal !== null && goal !== real) switchTo(goal)
-      else if (!ending) need()
+      // nach dem Loslassen wird die Zielseite erst echt, wenn alles steht: Ihr Aufbau hält die App kurz an, und unter
+      // ihrem stehenden Abbild sieht man davon nichts
+      if (ending && goal !== null && goal !== real) {
+        if (calm()) switchTo(goal)
+      } else if (!ending) need()
     }
     layout()
   }
 
+  const calm = () =>
+    Math.abs(trail - f) < 0.001 &&
+    Math.abs(vtrail) < 0.01 &&
+    Math.abs(lift - liftGoal) < 0.002 &&
+    Math.abs(vlift) < 0.01
+
   function run(now: number) {
     frame = 0
     step(now)
-    const calm =
-      Math.abs(trail - f) < 0.001 && Math.abs(vtrail) < 0.01 && Math.abs(lift - liftGoal) < 0.002 && Math.abs(vlift) < 0.01
-    if (ending && calm && !switching && (goal === null || goal === real)) return settle()
+    if (ending && calm() && !switching && (goal === null || goal === real)) return settle()
     frame = requestAnimationFrame(run)
   }
   function wake() {
@@ -287,10 +339,14 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     void go(index).then(wake)
   }
 
-  /** braucht die Lage eine Seite, die es weder echt noch als Abbild gibt, wird sie die echte */
+  /** braucht die Lage eine Seite, die nicht echt ist, kommt ihr Abbild; gibt es keins, wird sie die echte */
   function need() {
     if (switching) return
-    for (const p of pagesAt(f, count)) if (p.index !== real && !ghosts.has(p.index)) return switchTo(p.index)
+    for (const p of pagesAt(f, count)) {
+      if (p.index === real || ghosts.has(p.index)) continue
+      if (shots.get(p.index)?.key === shotKey()) show(p.index)
+      else return switchTo(p.index)
+    }
   }
 
   function settle() {
@@ -298,7 +354,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     frame = 0
     for (const i of [...ghosts.keys()]) drop(i)
     for (const el of views()) {
-      for (const p of ['translate', 'scale', 'clipPath', 'transformOrigin', 'opacity', 'visibility'] as const) el.style[p] = ''
+      for (const p of ['translate', 'scale', 'clipPath', 'transformOrigin', 'opacity', 'visibility'] as const)
+        el.style[p] = ''
       if (raised.has(el)) el.style.position = ''
     }
     raised.clear()
@@ -361,9 +418,51 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     release(index) {
       if (!on) return
       goal = index
-      if (!switching && index !== real) switchTo(index)
+      // ohne Abbild der Zielseite gleich wechseln (sonst stünde die Lücke bis zum Ende der Bewegung leer)
+      if (!switching && index !== real && !ghosts.has(index)) switchTo(index)
     },
     active: () => on,
+    remember() {
+      const i = current()
+      const el = document.querySelector<HTMLElement>('.shell')
+      if (on || i < 0 || !el) return
+      shell = el
+      shots.set(i, { shot: snapshot(views()), key: shotKey(), top: scrollY < 2 })
+    },
+    async preload(index, render, fresh = false) {
+      const have = shots.get(index)
+      if (have && have.key === shotKey() && (!fresh || !have.top)) return
+      const app = document.querySelector<HTMLElement>('.shell')
+      if (!app || on || index === current()) return
+      // wie die App-Fläche (gleiche Klassen, gleiche Breite), aber unsichtbar und ohne Folgen für die Seite
+      const host = document.createElement('div')
+      host.className = app.className
+      host.inert = true
+      host.setAttribute('aria-hidden', 'true')
+      Object.assign(host.style, {
+        position: 'fixed',
+        left: '0',
+        top: '0',
+        width: `${app.clientWidth}px`,
+        height: `${innerHeight}px`,
+        overflow: 'hidden',
+        visibility: 'hidden',
+        pointerEvents: 'none',
+        zIndex: '-1',
+      })
+      document.body.append(host)
+      const unmount = render(host)
+      try {
+        // Inhalt steht, Schrift und Maße sind da
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
+        if (!on && index !== current()) {
+          shots.set(index, { shot: snapshot([...host.children] as HTMLElement[]), key: shotKey(), top: true })
+        }
+      } finally {
+        unmount()
+        host.remove()
+      }
+    },
     stop() {
       if (on) settle()
     },

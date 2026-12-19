@@ -285,7 +285,7 @@
         <Path />
       {/if}
     {/key}
-    {#if !focus}<TabBar />{/if}
+    {#if !focus}<TabBar previews={{ '/ueben': PracticeHub, '/einstellungen': Settings }} />{/if}
     {#if momo.open}<MomoLayer />{/if}
     <ToneTip />
     {#if dbState.wait === 'outdated'}
