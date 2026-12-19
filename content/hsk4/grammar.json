@@ -463,6 +463,206 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g30",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 290",
+      "title": "Mach ruhig: 你吃你的吧",
+      "summary": "Verb + 你的吧 sagt jemandem freundlich, er soll ruhig weitermachen und sich nicht um einen kümmern: 你吃你的吧，不用等我。 Iss ruhig, du musst nicht auf mich warten.",
+      "explain": [
+        "Vorn und hinten steht dieselbe Person: 你 … 你的, 你们 … 你们的, höflich 您 … 您的. Dazwischen steht das Verb dessen, was der andere gerade tut oder tun will: 你忙你的吧 „mach ruhig weiter mit deiner Arbeit“.",
+        "Meist folgt, warum man ihn nicht braucht oder was man selbst tut: 不用等我, 我自己看看, 我去洗碗.",
+        "你的 heißt hier nicht „dein Ding“: 你吃你的吧 meint „iss du ruhig weiter“, nicht „iss dein Essen“."
+      ],
+      "patterns": [
+        {
+          "form": "你 + Verb + 你的吧",
+          "de": "mach ruhig (weiter) …"
+        },
+        {
+          "form": "您 + Verb + 您的吧",
+          "de": "machen Sie ruhig (weiter) … (höflich)"
+        }
+      ],
+      "examples": [
+        "h4-l10-s22",
+        "h4-l10-s23",
+        "h4-l10-s24",
+        "h4-l10-s25"
+      ],
+      "pitfalls": [
+        "吧 gehört dazu: Ohne 吧 klingt 你吃你的 schroff, etwa „iss du nur dein Zeug“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g31",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 295",
+      "title": "Furchtbar: 冷死了, 冷得厉害 (lěng de lìhai)",
+      "summary": "死了 hinter einem Adjektiv heißt „furchtbar, total“: 外面冷死了！ Draußen ist es furchtbar kalt! Etwas ruhiger beschreibt 得厉害 (de lìhai), wie heftig etwas ist: 冷得厉害 (lěng de lìhai).",
+      "explain": [
+        "死了 hat hier nichts mit Sterben zu tun. Man übertreibt damit im Gespräch, meist bei Unangenehmem: 冷死了, 累死了, 饿死了. Es geht auch bei Gefühlen: 高兴死了 „überglücklich“.",
+        "得厉害 (de lìhai) steht hinter Adjektiven und Verben, oft bei Wetter und Schmerzen: 冷得厉害 (lěng de lìhai), 头疼得厉害 (tóu téng de lìhai). Davor darf 很 stehen: 疼得很厉害 (téng de hěn lìhai).",
+        "厉害 allein heißt „heftig“ oder, über Menschen, „toll, beeindruckend“: 你真厉害！ Die anderen Verstärker hinter dem Adjektiv kennst du aus Lektion {lektion:h3-g47}: 热极了, 累坏了."
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv + 死了",
+          "de": "furchtbar …, total … (Gespräch)"
+        },
+        {
+          "form": "Adjektiv / Verb + 得厉害 (de lìhai)",
+          "de": "heftig, sehr …"
+        }
+      ],
+      "examples": [
+        "h4-l11-s21",
+        "h4-l11-s22",
+        "h4-l11-s23",
+        "h4-l11-s24"
+      ],
+      "pitfalls": [
+        "Vor 死了 steht kein 很: 冷死了, nicht 很冷死了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g32",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 275",
+      "title": "Nicht so richtig: 不怎么好吃",
+      "summary": "不怎么 (bù zěnme) vor einem Adjektiv oder Verb heißt „nicht besonders, kaum“: 这个汤不怎么咸。 Diese Suppe ist nicht besonders salzig.",
+      "explain": [
+        "Es macht eine Verneinung milder als 不 allein: 不咸 „nicht salzig“, 不怎么咸 „nicht besonders salzig“. Vor Verben heißt es „kaum, nicht oft“: 她不怎么喝咖啡。",
+        "Oft steht es vor Verben für Vorlieben und Können: 不怎么喜欢, 不怎么会做饭, 不怎么了解.",
+        "Aus Lektion {lektion:h3-g62} kennst du 不怎么样 „nicht besonders (gut)“. Es steht allein am Ende: 这个菜不怎么样。 Hinter 不怎么 kommt dagegen immer ein Adjektiv oder Verb: 这个菜不怎么好吃。"
+      ],
+      "patterns": [
+        {
+          "form": "不怎么 + Adjektiv",
+          "de": "nicht besonders …"
+        },
+        {
+          "form": "不怎么 + Verb",
+          "de": "kaum, nicht so richtig …"
+        }
+      ],
+      "examples": [
+        "h4-l12-s22",
+        "h4-l12-s23",
+        "h4-l12-s24",
+        "h4-l12-s25"
+      ],
+      "pitfalls": [
+        "不怎么 ist keine Frage, obwohl 怎么 darin steckt: 你怎么不吃？ fragt „Warum isst du nicht?“, 你不怎么吃 heißt „Du isst kaum etwas“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g33",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Hamburg und Shanghai",
+      "summary": "Hamburg und Shanghai sind Partnerstädte, auf Chinesisch 友好城市 (yǒuhǎo chéngshì). Beide sind große Hafenstädte und schauen seit Langem aufeinander.",
+      "explain": [
+        "Am 29. Mai 1986 unterschrieben die Bürgermeister beider Städte die Partnerschaft. 2026 wurde sie also vierzig Jahre alt.",
+        "Mitten in Hamburg steht seit 2008 ein Stück Shanghai: der Yu-Garten mit einem Teehaus im südchinesischen Stil. Sein Vorbild ist der berühmte Garten 豫园 (Yùyuán) in Shanghais Altstadt.",
+        "Die Verbindung ist viel älter: Nach Angaben der Stadt Hamburg kommen chinesische Handelsschiffe seit 1731 in den Hamburger Hafen."
+      ],
+      "patterns": [
+        {
+          "form": "友好城市 (yǒuhǎo chéngshì)",
+          "de": "Partnerstadt"
+        },
+        {
+          "form": "豫园 (Yùyuán)",
+          "de": "Yu-Garten"
+        },
+        {
+          "form": "茶馆 (cháguǎn)",
+          "de": "Teehaus"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g34",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 255",
+      "title": "Aber doch: 却",
+      "summary": "却 (què) heißt „aber, jedoch“ und zeigt, dass der zweite Teil anders ist als erwartet: 外面很冷，房间里却很暖和。 Draußen ist es kalt, drinnen dagegen schön warm.",
+      "explain": [
+        "却 ist ein Adverb. Es steht hinter dem Subjekt, direkt vor dem Verb oder Adjektiv. 但是 und 可是 stehen dagegen vor dem Subjekt: 房间里却很暖和, aber 但是房间里很暖和.",
+        "Haben beide Teile dasselbe Subjekt, steht es im zweiten Teil nicht noch einmal: 丽娜是汉堡人，却很少吃汉堡。",
+        "Zusammen mit 虽然 im ersten Teil heißt es „zwar …, aber doch …“: 虽然很冷，她却很高兴。 Es kann auch mit 但是 zusammen stehen: 但是她却很高兴."
+      ],
+      "patterns": [
+        {
+          "form": "…，Subjekt + 却 + Verb / Adjektiv",
+          "de": "…, aber (doch) …"
+        },
+        {
+          "form": "虽然 …，Subjekt + 却 …",
+          "de": "zwar …, aber doch …"
+        }
+      ],
+      "examples": [
+        "h4-l14-s08",
+        "h4-l14-s09",
+        "h4-l14-s10",
+        "h4-l14-s11"
+      ],
+      "pitfalls": [
+        "却 steht nie vor dem Subjekt: 房间里却很暖和, nicht 却房间里很暖和."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g35",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 280",
+      "title": "Zum Beispiel: 拿吃 饭来说",
+      "summary": "拿 … 来说 (ná … lái shuō) heißt „nehmen wir zum Beispiel …“. Erst steht eine allgemeine Aussage, dann folgt mit 拿 … 来说 ein Beispiel dazu.",
+      "explain": [
+        "Zwischen 拿 und 来说 steht das Beispiel: eine Sache (拿吃 饭来说), eine Zeit (拿冬天来说) oder eine Person (拿我来说). Danach steht ein Komma und, was an dem Beispiel zu sehen ist.",
+        "Anders als 对 … 来说 aus Lektion {lektion:h3-g82}: 对我来说 heißt „für mich, aus meiner Sicht“, 拿我来说 dagegen „nimm mich als Beispiel“."
+      ],
+      "patterns": [
+        {
+          "form": "…，拿 + Beispiel + 来说，…",
+          "de": "…, nehmen wir zum Beispiel …"
+        }
+      ],
+      "examples": [
+        "h4-l14-s22",
+        "h4-l14-s23",
+        "h4-l14-s24"
+      ],
+      "pitfalls": [
+        "Vor 拿 … 来说 steht meist schon die allgemeine Aussage. Ein Satz mit 拿 … 来说 allein lässt offen, wofür es ein Beispiel ist."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

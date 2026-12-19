@@ -386,6 +386,10 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Der Flug in Peking hat über eine Stunde Verspätung (Kultur-Karte „Reisen zum Frühlingsfest“). In Frankfurt bleiben zum Umsteigen nur vierzig Minuten; dreißig Sekunden vor dem Schließen der Tür sind sie am Flugzeug.
 - In Hamburg warten Lenas Eltern und ihre Schwester (16) am Ausgang; Lenas Bruder ist nicht dabei. Die Schwester hält ein großes Blatt mit Xinyis Namen in Zeichen. Xinyi ist zum ersten Mal in Deutschland und spricht ein wenig Deutsch, Lenas Mutter lobt sie dafür; Lenas Eltern sprechen kein Chinesisch. Die Schwester mag Xinyi und will Chinesisch lernen.
 - Vom Flughafen fahren sie gut eine Stunde mit Zug und U-Bahn, etwa fünfzehn Kilometer. Lenas Familie wohnt im dritten Stock ohne Aufzug und hat einen kleinen Hund. Xinyi trägt ihren Koffer selbst hinauf und lässt sich nicht helfen, auch nicht von Lenas Vater.
+- Rolle 3 (Winterferien in Hamburg): Lenas Eltern sind beide Lehrer. Bei Lenas Familie zieht man an der Tür die Schuhe aus; Lenas Mutter hat für Xinyi ein Zimmer vorbereitet und gibt ihr ein neues Handtuch, Xinyi hat ihre Zahnpasta vergessen. Xinyi begrüßt die Eltern auf Deutsch und überreicht ihr Geschenk vor dem Essen. Am Wochenende kommen die Verwandten, und Lenas Bruder kommt nach Hause; die Verwandten stellen Xinyi alle dieselbe Frage.
+- In Hamburg hat es etwa drei Grad, es regnet oft, ist windig und schneit selten; die Zimmer bei Lenas Familie sind kühl. Xinyi trägt zwei Pullover; Lenas Schwester trägt auch im Winter keine Mütze.
+- Bei Lenas Familie isst man mittags warm und abends meist nur Brot; Lenas Vater öffnet zum Abendessen eine Flasche Wein. Xinyi isst nicht besonders gern Brot und findet deutschen Kuchen zu süß. Lenas Familie trinkt jeden Tag Tee, sonst kaltes Wasser, auch im Winter; jeder in der Familie hat ein Fahrrad.
+- Lena zeigt Xinyi Hamburg: Hafen, Brücken, eine Fahrt mit dem Schiff (Kultur-Karte „Hamburg und Shanghai“). Xinyi ist überrascht, dass die Läden sonntags geschlossen haben. Nach zwei Wochen hat sie sich eingewöhnt, und ihr Eindruck von Deutschland wird immer besser.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -395,6 +399,9 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | Koffer packen | Podcast „Nur kleine Sachen“ | Am Abend vor dem Flug wiegt Xinyis Koffer achtundzwanzig Kilo, obwohl nur „kleine Sachen“ drin sind: Pullover, zehn Paar Socken, zwei große Pakete Tee. Am schwersten ist das Essen, das ihre Mutter eingepackt hat, weil sie das Essen in Deutschland nicht mag, ohne je dort gewesen zu sein. Haoran will helfen, es aufzuessen, und hat selbst noch ein Päckchen Baozi mitgebracht. |
 | Umsteigen in Frankfurt | Gespräch „Jedes Jahr knapp“ | Ein älterer Herr aus Peking fragt Lena nach dem Flug nach Hamburg. Er besucht dort jedes Jahr zum Frühlingsfest seinen Sohn, kennt den Weg und bleibt ruhig, obwohl er langsam geht. Sie kommen dreißig Sekunden vor dem Schließen an; er steigt jedes Jahr als Letzter ein. |
 | Angekommen | Geschichte „Ein halbes Zeichen“ | Lenas Schwester hat Xinyis Namen einen Abend lang geübt und auf ein großes Blatt geschrieben, daneben eine Katze. Beim zweiten Zeichen fehlt die linke Seite, weil sie sie für ein eigenes Zeichen hielt. Xinyi sagt nichts, lobt die Schrift, umarmt sie und nimmt das Blatt mit nach Peking. |
+| Winter in Hamburg | Podcast „Achtzehn Grad“ | Xinyi ist seit fünf Tagen in Hamburg und macht den Podcast übers Internet mit Haoran in Peking. In Peking sind es minus acht Grad, in Hamburg drei, aber mit Regen und Wind; die Zimmer bei Lenas Familie haben nur achtzehn Grad, und Xinyi schläft mit Mütze und Pullover. Lena findet achtzehn Grad am angenehmsten. Haoran rät zu viel heißem Wasser, Lenas Mutter zu heißem Tee; für Haoran ist das dasselbe. |
+| Abends nur Brot | Geschichte „Abendbrot“ | Abends gibt es bei Lenas Familie nur Brot, und Xinyi wartet vergeblich auf ein warmes Gericht. Um Mitternacht holt sie sich Instantnudeln aus dem Essenspaket ihrer Mutter; Lena sitzt schon am Tisch und isst auch welche. Am Morgen fragt Lenas Mutter nach dem Geruch, am Abend steht eine große Schüssel heiße Suppe neben dem Brot. Sie ist etwas salzig, Xinyi isst zwei Schalen. |
+| Am Hafen | Gespräch „Nächstes Jahr bestimmt“ | Ein Herr aus Shanghai fragt Lena nach dem chinesischen Garten. Lena erklärt den Weg (U-Bahn, etwa zwanzig Minuten) und fotografiert ihn auf einer Brücke für seine Frau. Den berühmten Garten in Shanghai hat er in fünfzig Jahren nie besucht, dort seien zu viele Leute. „Nächstes Jahr bestimmt“, sagt er, und Lena kennt jemanden, der das auch immer sagt. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -404,3 +411,6 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Xinyis Mutter findet das Essen in Deutschland nicht gut, ohne dort gewesen zu sein, und packt ihr ein großes Paket Essen ein.
 - Ein älterer Herr aus Peking, den Lena beim Umsteigen in Frankfurt trifft, besucht jedes Jahr seinen Sohn in Hamburg.
 - Das Blatt mit Xinyis halbem Namen und der Katze daneben hebt Xinyi auf.
+- Lena fand die Zimmer in Peking immer zu warm; achtzehn Grad sind ihr am liebsten.
+- Nach zwei Jahren in Peking hält auch Lena es ohne warmes Abendessen nicht mehr aus. Als Lenas Mutter merkt, dass beide nachts Nudeln essen, kocht sie am nächsten Abend eine heiße Suppe.
+- Ein Herr aus Shanghai, den Lena am Hamburger Hafen trifft, sagt wie Haoran immer „nächstes Jahr“.
