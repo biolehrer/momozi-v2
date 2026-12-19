@@ -57,8 +57,9 @@
   }
 
   /**
-   * Am Handy sitzt jedes Fenster unten über der Tab-Leiste und lässt sich wegwischen (eine Art für alle, auch für
-   * Nachfragen); auf Tablet und PC steht es in der Mitte und lässt sich mit dem Finger ebenso nach unten wegziehen.
+   * Am Handy sitzt jedes Fenster unten über der Tab-Leiste und lässt sich wegwischen; nur Nachfragen aus einer
+   * Listenzeile stehen mittig (float). Auf Tablet und PC steht es in der Mitte und lässt sich mit dem Finger ebenso
+   * nach unten wegziehen.
    * Überall morpht es aus seinem Knopf und läuft beim Schließen, auch aus der gezogenen Lage, in ihn zurück.
    */
   const PHONE = '(max-width: 699px) and (orientation: portrait), (max-width: 559px), (max-width: 699px) and (min-height: 501px)'
@@ -458,6 +459,17 @@
     node.style.transition = ''
   }
   /**
+   * Am Handy steht eine Nachfrage aus einer Listenzeile mittig über dem Inhalt statt unten an der Tab-Leiste: So
+   * sieht man die Liste darunter nachrücken, und der Weg aus der Zeile ist kurz. Wegwischen geht weiter.
+   */
+  function float(node: HTMLElement, from: HTMLElement) {
+    if (sheet || !swipeable() || !from.closest('.list-item') || from.closest('.header, [data-fold]')) return
+    node.style.transition = 'none'
+    node.classList.add('floating')
+    void getComputedStyle(node).transform
+    node.style.transition = ''
+  }
+  /**
    * Knöpfe in einer Reihe mit `data-fold` (Stufe, Serie, XP im Lernpfad): Der gedrückte Knopf wird ganz zum Fenster und
    * verschwindet aus der Reihe, die anderen rutschen federnd in seine Lücke; beim Schließen öffnet sich die Lücke wieder
    * und das Fenster läuft hinein. Das Fenster hängt dann auch am Handy oben unter der Reihe.
@@ -719,7 +731,10 @@
     // jeder Knopf wird ganz zu seinem Fenster und fließt beim Schließen wieder hinein
     folding = !!origin && !still()
     inRow = !!origin?.closest('[data-fold]')
-    if (origin) place(node, origin)
+    if (origin) {
+      place(node, origin)
+      float(node, origin)
+    }
     if (origin && folding) {
       const t = morph(node, origin, false, true)
       const o = origin
@@ -1034,6 +1049,12 @@
       top: var(--ay);
       bottom: auto;
       max-height: calc(100dvh - var(--ay) - var(--tabbar-space) - 16px);
+    }
+    /* Nachfrage aus einer Listenzeile (float): mittig über dem Inhalt */
+    .popup.sheet:global(.floating) {
+      top: calc((100dvh - var(--tabbar-space) + var(--safe-top)) / 2);
+      bottom: auto;
+      transform: translate(calc(-50% + var(--drag-x, 0px)), calc(-50% + var(--drag-y, 0px))) scale(var(--drag-s, 1));
     }
     /* ohne Tab-Leiste (Lektion, Test, Lesen) sitzt das Fenster am unteren Rand */
     :global(html:not(:has(.shell.nav))) .popup.sheet {
