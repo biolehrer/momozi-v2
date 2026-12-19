@@ -571,7 +571,7 @@
    * Einrollen beim Wechsel von Hand: zügig und schneller werdend (wie Gehen in lib/motion.ts), damit die neue Rolle bald
    * kommt
    */
-  const ROLL_AWAY = 0.55
+  const ROLL_AWAY = 0.5
   const rollAwayEase = (t: number) => t * t * (1.6 - 0.6 * t)
 
   /** andere Rolle zeigen: die offene einrollen, dann die neue aufrollen */

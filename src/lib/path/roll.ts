@@ -117,7 +117,7 @@ const ROLL_OUT = ROD_R + BUNDLE_T + 18
  */
 const ROLL_RUN = 1.5
 /** Dauer einer Rollbewegung über `d` px: wächst mit der Wurzel des Wegs (wie ein Wurf), damit kurze Wege nicht kriechen */
-const ROLL_MS_K = 68
+const ROLL_MS_K = 50
 
 /**
  * Halbmesser des eingerollten Papiers um die Stabmitte, wenn die Kante des Papiers bei `edge` (px vom Anfang) steht:
