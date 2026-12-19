@@ -157,7 +157,14 @@
   }
 </script>
 
-<nav class="tabbar" aria-label="Hauptnavigation">
+<!-- Finger auf der Leiste: Abbilder der Nachbarseiten schon bereitlegen (lib/tab-pager.ts, `prime`) -->
+<nav
+  class="tabbar"
+  aria-label="Hauptnavigation"
+  onpointerdown={() => {
+    if (!matchMedia(RAIL).matches && !still()) pager.prime()
+  }}
+>
   <div class="brand" aria-hidden="true">
     <Logo size={44} />
     <span class="name">Momozì 2</span>
