@@ -1594,6 +1594,724 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc03",
+      "title": "Achtzehn Grad",
+      "scene": "Xinyi ist in Hamburg, Haoran in Peking. Den Podcast machen sie übers Internet.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc03-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。今天我不在北京，我在汉堡，在丽娜家。我来汉堡已经五天了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "不|bu4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "在|zai4",
+            "丽娜|li4 na4",
+            "家|jia1",
+            "我|wo3",
+            "来|lai2",
+            "汉堡|han4 bao3",
+            "已经|yi3 jing1",
+            "五|wu3",
+            "天|tian1",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . jin1 tian1/wo3/bu2/zai4/bei3 jing1 , wo3/zai4/han4 bao3 , zai4/li4 na4/jia1 . wo3/lai2/han4 bao2/yi3 jing1/wu3/tian1/le5 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Heute bin ich nicht in Peking, sondern in Hamburg, bei Lena zu Hause. Ich bin schon seit fünf Tagen hier.",
+          "lit": "Hallo alle! Ich bin Xinyi. Heute bin ich nicht in Peking, ich bin in Hamburg, in Lenas Zuhause. Ich bin nach Hamburg gekommen, schon fünf Tage."
+        },
+        {
+          "id": "h4-pc03-02",
+          "who": "haoran",
+          "zh": "我是浩然，我还在北京。欣怡，汉堡冷不冷？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "还|hai2",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "欣怡|xin1 yi2",
+            "汉堡|han4 bao3",
+            "冷|leng3",
+            "不|bu4",
+            "冷|leng3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 , wo3/hai2/zai4/bei3 jing1 . xin1 yi2 , han4 bao2/leng3/bu5/leng3 ?",
+          "de": "Ich bin Haoran, ich bin noch in Peking. Xinyi, ist es kalt in Hamburg?"
+        },
+        {
+          "id": "h4-pc03-03",
+          "who": "xinyi",
+          "zh": "冷死了！我每天都穿两件毛衣。",
+          "words": [
+            "冷|leng3",
+            "死|si3",
+            "了|le5",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "穿|chuan1",
+            "两|liang3",
+            "件|jian4",
+            "毛衣|mao2 yi1"
+          ],
+          "spoken": "leng2/si3/le5 ! wo2/mei3/tian1/dou1/chuan1/liang3/jian4/mao2 yi1 .",
+          "de": "Furchtbar kalt! Ich ziehe jeden Tag zwei Pullover an."
+        },
+        {
+          "id": "h4-pc03-04",
+          "who": "haoran",
+          "zh": "两件？北京今天是零下八摄氏度。汉堡呢？",
+          "words": [
+            "两|liang3",
+            "件|jian4",
+            "北京|bei3 jing1",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "零下|ling2 xia4",
+            "八|ba1",
+            "摄氏度|she4 shi4 du4",
+            "汉堡|han4 bao3",
+            "呢|ne5"
+          ],
+          "spoken": "liang3/jian4 ? bei3 jing1/jin1 tian1/shi4/ling2 xia4/ba1/she4 shi4 du4 . han4 bao3/ne5 ?",
+          "de": "Zwei? In Peking sind es heute minus acht Grad. Und in Hamburg?",
+          "lit": "Zwei? Peking ist heute unter null acht Grad Celsius. Und Hamburg?"
+        },
+        {
+          "id": "h4-pc03-05",
+          "who": "xinyi",
+          "zh": "三摄氏度。可是我觉得比北京还冷。",
+          "words": [
+            "三|san1",
+            "摄氏度|she4 shi4 du4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "比|bi3",
+            "北京|bei3 jing1",
+            "还|hai2",
+            "冷|leng3"
+          ],
+          "spoken": "san1/she4 shi4 du4 . ke3 shi4/wo3/jue2 de5/bi2/bei3 jing1/hai2/leng3 .",
+          "de": "Drei Grad. Aber mir kommt es kälter vor als in Peking.",
+          "lit": "Drei Grad Celsius. Aber ich finde, es ist noch kälter als Peking."
+        },
+        {
+          "id": "h4-pc03-06",
+          "who": "haoran",
+          "zh": "三摄氏度你还说冷？北京比汉堡冷多了！",
+          "words": [
+            "三|san1",
+            "摄氏度|she4 shi4 du4",
+            "你|ni3",
+            "还|hai2",
+            "说|shuo1",
+            "冷|leng3",
+            "北京|bei3 jing1",
+            "比|bi3",
+            "汉堡|han4 bao3",
+            "冷|leng3",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "san1/she4 shi4 du4/ni3/hai2/shuo1/leng3 ? bei3 jing1/bi3/han4 bao2/leng3/duo1/le5 !",
+          "de": "Bei drei Grad sagst du, es ist kalt? Peking ist viel kälter als Hamburg!",
+          "lit": "Drei Grad Celsius, und du sagst noch, es ist kalt? Peking ist viel kälter als Hamburg!"
+        },
+        {
+          "id": "h4-pc03-07",
+          "who": "xinyi",
+          "zh": "汉堡的冷跟北京的不一样。这里常常下雨，风也很大。风一吹，就冷得厉害。",
+          "words": [
+            "汉堡|han4 bao3",
+            "的|de5",
+            "冷|leng3",
+            "跟|gen1",
+            "北京|bei3 jing1",
+            "的|de5",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "这里|zhe4 li3",
+            "常常|chang2 chang2",
+            "下雨|xia4 yu3",
+            "风|feng1",
+            "也|ye3",
+            "很|hen3",
+            "大|da4",
+            "风|feng1",
+            "一|yi1",
+            "吹|chui1",
+            "就|jiu4",
+            "冷|leng3",
+            "得|de5",
+            "厉害|li4 hai5"
+          ],
+          "spoken": "han4 bao3/de5/leng3/gen1/bei3 jing1/de5/bu4/yi2 yang4 . zhe4 li5/chang2 chang2/xia4 yu3 , feng1/ye2/hen3/da4 . feng1/yi4/chui1 , jiu4/leng3/de5/li4 hai5 .",
+          "de": "Die Kälte in Hamburg ist anders als in Peking. Hier regnet es oft, und es ist sehr windig. Sobald der Wind weht, ist es bitterkalt.",
+          "lit": "Hamburgs Kälte ist nicht wie die von Peking. Hier regnet es oft, der Wind ist auch sehr groß. Sobald der Wind weht, ist es heftig kalt."
+        },
+        {
+          "id": "h4-pc03-08",
+          "who": "haoran",
+          "zh": "那在房间里就不冷了吧？",
+          "words": [
+            "那|na4",
+            "在|zai4",
+            "房间|fang2 jian1",
+            "里|li3",
+            "就|jiu4",
+            "不|bu4",
+            "冷|leng3",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "na4/zai4/fang2 jian1/li5/jiu4/bu4/leng3/le5/ba5 ?",
+          "de": "Aber im Zimmer ist es doch nicht mehr kalt, oder?",
+          "lit": "Dann ist es im Zimmer nicht mehr kalt, oder?"
+        },
+        {
+          "id": "h4-pc03-09",
+          "who": "xinyi",
+          "zh": "房间里也冷。丽娜家的房间只有十八摄氏度，睡觉的房间更冷。",
+          "words": [
+            "房间|fang2 jian1",
+            "里|li3",
+            "也|ye3",
+            "冷|leng3",
+            "丽娜|li4 na4",
+            "家|jia1",
+            "的|de5",
+            "房间|fang2 jian1",
+            "只有|zhi3 you3",
+            "十|shi2",
+            "八|ba1",
+            "摄氏度|she4 shi4 du4",
+            "睡觉|shui4 jiao4",
+            "的|de5",
+            "房间|fang2 jian1",
+            "更|geng4",
+            "冷|leng3"
+          ],
+          "spoken": "fang2 jian1/li5/ye2/leng3 . li4 na4/jia1/de5/fang2 jian1/zhi2 you3/shi2/ba1/she4 shi4 du4 , shui4 jiao4/de5/fang2 jian1/geng4/leng3 .",
+          "de": "Im Zimmer ist es auch kalt. Bei Lenas Familie haben die Zimmer nur achtzehn Grad, und das Schlafzimmer ist noch kälter.",
+          "lit": "Im Zimmer ist es auch kalt. Die Zimmer bei Lenas Familie haben nur achtzehn Grad Celsius, das Zimmer zum Schlafen ist noch kälter."
+        },
+        {
+          "id": "h4-pc03-10",
+          "who": "haoran",
+          "zh": "十八？我家里有二十四摄氏度，我在家只穿一件衬衫，还觉得热呢。",
+          "words": [
+            "十|shi2",
+            "八|ba1",
+            "我|wo3",
+            "家|jia1",
+            "里|li3",
+            "有|you3",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "摄氏度|she4 shi4 du4",
+            "我|wo3",
+            "在|zai4",
+            "家|jia1",
+            "只|zhi3",
+            "穿|chuan1",
+            "一|yi1",
+            "件|jian4",
+            "衬衫|chen4 shan1",
+            "还|hai2",
+            "觉得|jue2 de5",
+            "热|re4",
+            "呢|ne5"
+          ],
+          "spoken": "shi2/ba1 ? wo3/jia1/li5/you3/er4/shi2/si4/she4 shi4 du4 , wo3/zai4/jia1/zhi3/chuan1/yi2/jian4/chen4 shan1 , hai2/jue2 de5/re4/ne5 .",
+          "de": "Achtzehn? Bei mir zu Hause sind es vierundzwanzig Grad, da trage ich nur ein Hemd und schwitze trotzdem.",
+          "lit": "Achtzehn? Bei mir zu Hause sind es vierundzwanzig Grad Celsius, zu Hause trage ich nur ein Hemd und finde es trotzdem noch heiß."
+        },
+        {
+          "id": "h4-pc03-11",
+          "who": "xinyi",
+          "zh": "丽娜的父母说，房间太热对身体不好。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "父母|fu4 mu3",
+            "说|shuo1",
+            "房间|fang2 jian1",
+            "太|tai4",
+            "热|re4",
+            "对|dui4",
+            "身体|shen1 ti3",
+            "不|bu4",
+            "好|hao3"
+          ],
+          "spoken": "li4 na4/de5/fu4 mu3/shuo1 , fang2 jian1/tai4/re4/dui4/shen1 ti3/bu4/hao3 .",
+          "de": "Lenas Eltern sagen, zu warme Zimmer seien ungesund.",
+          "lit": "Lenas Eltern sagen, wenn das Zimmer zu heiß ist, ist das nicht gut für den Körper."
+        },
+        {
+          "id": "h4-pc03-12",
+          "who": "haoran",
+          "zh": "那你晚上怎么睡觉？不冷吗？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "晚上|wan3 shang5",
+            "怎么|zen3 me5",
+            "睡觉|shui4 jiao4",
+            "不|bu4",
+            "冷|leng3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/ni2/wan3 shang5/zen3 me5/shui4 jiao4 ? bu4/leng3/ma5 ?",
+          "de": "Und wie schläfst du dann nachts? Frierst du nicht?",
+          "lit": "Wie schläfst du dann abends? Ist es nicht kalt?"
+        },
+        {
+          "id": "h4-pc03-13",
+          "who": "xinyi",
+          "zh": "我戴着帽子睡，还穿着毛衣。",
+          "words": [
+            "我|wo3",
+            "戴|dai4",
+            "着|zhe5",
+            "帽子|mao4 zi5",
+            "睡|shui4",
+            "还|hai2",
+            "穿|chuan1",
+            "着|zhe5",
+            "毛衣|mao2 yi1"
+          ],
+          "spoken": "wo3/dai4/zhe5/mao4 zi5/shui4 , hai2/chuan1/zhe5/mao2 yi1 .",
+          "de": "Mit Mütze, und im Pullover.",
+          "lit": "Ich schlafe mit aufgesetzter Mütze und habe auch noch einen Pullover an."
+        },
+        {
+          "id": "h4-pc03-14",
+          "who": "haoran",
+          "zh": "戴帽子睡觉？丽娜也戴吗？",
+          "words": [
+            "戴|dai4",
+            "帽子|mao4 zi5",
+            "睡觉|shui4 jiao4",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "戴|dai4",
+            "吗|ma5"
+          ],
+          "spoken": "dai4/mao4 zi5/shui4 jiao4 ? li4 na4/ye3/dai4/ma5 ?",
+          "de": "Du schläfst mit Mütze? Lena auch?",
+          "lit": "Mit Mütze schlafen? Trägt Lena auch eine?"
+        },
+        {
+          "id": "h4-pc03-15",
+          "who": "xinyi",
+          "zh": "她不戴。她说十八摄氏度最舒服。在北京的时候，她总是说房间里太热了。",
+          "words": [
+            "她|ta1",
+            "不|bu4",
+            "戴|dai4",
+            "她|ta1",
+            "说|shuo1",
+            "十|shi2",
+            "八|ba1",
+            "摄氏度|she4 shi4 du4",
+            "最|zui4",
+            "舒服|shu1 fu5",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "总是|zong3 shi4",
+            "说|shuo1",
+            "房间|fang2 jian1",
+            "里|li3",
+            "太|tai4",
+            "热|re4",
+            "了|le5"
+          ],
+          "spoken": "ta1/bu2/dai4 . ta1/shuo1/shi2/ba1/she4 shi4 du4/zui4/shu1 fu5 . zai4/bei3 jing1/de5/shi2 hou5 , ta1/zong3 shi4/shuo1/fang2 jian1/li5/tai4/re4/le5 .",
+          "de": "Nein. Sie sagt, achtzehn Grad sind am angenehmsten. In Peking hat sie immer gesagt, die Zimmer seien zu warm.",
+          "lit": "Sie trägt keine. Sie sagt, achtzehn Grad Celsius sind am bequemsten. Als sie in Peking war, hat sie immer gesagt, im Zimmer sei es zu heiß."
+        },
+        {
+          "id": "h4-pc03-16",
+          "who": "haoran",
+          "zh": "欣怡，我告诉你一个好办法：多喝热水！",
+          "words": [
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "办法|ban4 fa3",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "xin1 yi2 , wo3/gao4 su5/ni3/yi2/ge5/hao3/ban4 fa3 : duo1/he1/re4/shui3 !",
+          "de": "Xinyi, ich verrate dir einen guten Trick: viel heißes Wasser trinken!",
+          "lit": "Xinyi, ich sage dir eine gute Methode: viel heißes Wasser trinken!"
+        },
+        {
+          "id": "h4-pc03-17",
+          "who": "xinyi",
+          "zh": "我就知道你要这么说。可是丽娜的妈妈也这么说。",
+          "words": [
+            "我|wo3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "要|yao4",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "可是|ke3 shi4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "也|ye3",
+            "这么|zhe4 me5",
+            "说|shuo1"
+          ],
+          "spoken": "wo3/jiu4/zhi1 dao4/ni3/yao4/zhe4 me5/shuo1 . ke3 shi4/li4 na4/de5/ma1 ma5/ye3/zhe4 me5/shuo1 .",
+          "de": "Ich wusste, dass du das sagst. Aber Lenas Mutter sagt das auch.",
+          "lit": "Ich wusste eben, dass du das sagen wirst. Aber Lenas Mama sagt das auch."
+        },
+        {
+          "id": "h4-pc03-18",
+          "who": "haoran",
+          "zh": "你看！德国人也知道要多喝热水。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "德国|de2 guo2",
+            "人|ren2",
+            "也|ye3",
+            "知道|zhi1 dao4",
+            "要|yao4",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "ni3/kan4 ! de2 guo2/ren2/ye3/zhi1 dao4/yao4/duo1/he1/re4/shui3 .",
+          "de": "Siehst du! Auch die Deutschen wissen, dass man viel heißes Wasser trinken muss.",
+          "lit": "Schau! Deutsche wissen auch, dass man viel heißes Wasser trinken muss."
+        },
+        {
+          "id": "h4-pc03-19",
+          "who": "xinyi",
+          "zh": "她说的是多喝热茶，不是热水。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "茶|cha2",
+            "不|bu4",
+            "是|shi4",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "ta1/shuo1/de5/shi4/duo1/he1/re4/cha2 , bu2/shi4/re4/shui3 .",
+          "de": "Sie sagt: viel heißen Tee trinken, nicht heißes Wasser.",
+          "lit": "Was sie sagt, ist viel heißen Tee trinken, nicht heißes Wasser."
+        },
+        {
+          "id": "h4-pc03-20",
+          "who": "haoran",
+          "zh": "那不是一样吗？茶就是热水加一点儿茶。",
+          "words": [
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "一样|yi2 yang4",
+            "吗|ma5",
+            "茶|cha2",
+            "就|jiu4",
+            "是|shi4",
+            "热|re4",
+            "水|shui3",
+            "加|jia1",
+            "一点儿|yi4 dian3 r5",
+            "茶|cha2"
+          ],
+          "spoken": "na4/bu2/shi4/yi2 yang4/ma5 ? cha2/jiu4/shi4/re4/shui3/jia1/yi4 dian3 r5/cha2 .",
+          "de": "Ist doch dasselbe! Tee ist heißes Wasser mit ein bisschen Tee drin.",
+          "lit": "Ist das nicht gleich? Tee ist eben heißes Wasser plus ein bisschen Tee."
+        },
+        {
+          "id": "h4-pc03-21",
+          "who": "xinyi",
+          "zh": "……好吧，我去喝热水了。大家再见！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "去|qu4",
+            "喝|he1",
+            "热|re4",
+            "水|shui3",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3/ba5 , wo3/qu4/he1/re4/shui3/le5 . da4 jia1/zai4 jian4 !",
+          "de": "… Na gut, ich gehe heißes Wasser trinken. Tschüss zusammen!",
+          "lit": "… Na gut, ich gehe heißes Wasser trinken. Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo ist Xinyi gerade?",
+          "options": [
+            "bei Lenas Familie in Hamburg",
+            "zu Hause in Peking",
+            "mit Haoran im Büro"
+          ],
+          "answer": 0,
+          "at": "h4-pc03-01"
+        },
+        {
+          "q": "Wie viel Grad hat es heute in Hamburg?",
+          "options": [
+            "drei Grad",
+            "minus acht Grad",
+            "achtzehn Grad"
+          ],
+          "answer": 0,
+          "at": "h4-pc03-05"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc03-06",
+          "at": "h4-pc03-07",
+          "q": {
+            "id": "h4-pc03-q1",
+            "zh": "欣怡为什么觉得汉堡很冷？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "汉堡|han4 bao3",
+              "很|hen3",
+              "冷|leng3"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/jue2 de5/han4 bao2/hen2/leng3 ?",
+            "de": "Warum findet Xinyi Hamburg so kalt?"
+          },
+          "options": [
+            {
+              "id": "h4-pc03-q1a",
+              "zh": "这里常常下雨，风也很大。",
+              "words": [
+                "这里|zhe4 li3",
+                "常常|chang2 chang2",
+                "下雨|xia4 yu3",
+                "风|feng1",
+                "也|ye3",
+                "很|hen3",
+                "大|da4"
+              ],
+              "spoken": "zhe4 li5/chang2 chang2/xia4 yu3 , feng1/ye2/hen3/da4 .",
+              "de": "Hier regnet es oft, und es ist sehr windig."
+            },
+            {
+              "id": "h4-pc03-q1b",
+              "zh": "汉堡比北京冷多了。",
+              "words": [
+                "汉堡|han4 bao3",
+                "比|bi3",
+                "北京|bei3 jing1",
+                "冷|leng3",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "han4 bao2/bi2/bei3 jing1/leng3/duo1/le5 .",
+              "de": "Hamburg ist viel kälter als Peking."
+            },
+            {
+              "id": "h4-pc03-q1c",
+              "zh": "她没有带毛衣。",
+              "words": [
+                "她|ta1",
+                "没有|mei2 you3",
+                "带|dai4",
+                "毛衣|mao2 yi1"
+              ],
+              "spoken": "ta1/mei2 you3/dai4/mao2 yi1 .",
+              "de": "Sie hat keinen Pullover mitgebracht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc03-09",
+          "gap": 11,
+          "wrong": [
+            "公里|gong1 li3",
+            "公斤|gong1 jin1"
+          ]
+        },
+        {
+          "q": "Wie schläft Xinyi bei Lenas Familie?",
+          "options": [
+            "mit Mütze und Pullover",
+            "nur im Hemd",
+            "gar nicht, sie geht laufen"
+          ],
+          "answer": 0,
+          "at": "h4-pc03-13"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc03-15"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc03-03",
+            "h4-pc03-06",
+            "h4-pc03-13",
+            "h4-pc03-19"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc03-16",
+            "h4-pc03-17",
+            "h4-pc03-18"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc03-17",
+          "at": "h4-pc03-20",
+          "q": {
+            "id": "h4-pc03-q2",
+            "zh": "丽娜的妈妈让欣怡多喝什么？浩然怎么说？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "让|rang4",
+              "欣怡|xin1 yi2",
+              "多|duo1",
+              "喝|he1",
+              "什么|shen2 me5",
+              "浩然|hao4 ran2",
+              "怎么|zen3 me5",
+              "说|shuo1"
+            ],
+            "spoken": "li4 na4/de5/ma1 ma5/rang4/xin1 yi2/duo1/he1/shen2 me5 ? hao4 ran2/zen3 me5/shuo1 ?",
+            "de": "Was soll Xinyi nach Lenas Mutter viel trinken? Was sagt Haoran dazu?"
+          },
+          "options": [
+            {
+              "id": "h4-pc03-q2a",
+              "zh": "热茶。浩然说茶就是热水。",
+              "words": [
+                "热|re4",
+                "茶|cha2",
+                "浩然|hao4 ran2",
+                "说|shuo1",
+                "茶|cha2",
+                "就|jiu4",
+                "是|shi4",
+                "热|re4",
+                "水|shui3"
+              ],
+              "spoken": "re4/cha2 . hao4 ran2/shuo1/cha2/jiu4/shi4/re4/shui3 .",
+              "de": "Heißen Tee. Haoran sagt, Tee sei eben heißes Wasser."
+            },
+            {
+              "id": "h4-pc03-q2b",
+              "zh": "热水。浩然说德国人不知道。",
+              "words": [
+                "热|re4",
+                "水|shui3",
+                "浩然|hao4 ran2",
+                "说|shuo1",
+                "德国|de2 guo2",
+                "人|ren2",
+                "不|bu4",
+                "知道|zhi1 dao4"
+              ],
+              "spoken": "re4/shui3 . hao4 ran2/shuo1/de2 guo2/ren2/bu4/zhi1 dao4 .",
+              "de": "Heißes Wasser. Haoran sagt, die Deutschen wüssten das nicht."
+            },
+            {
+              "id": "h4-pc03-q2c",
+              "zh": "冷水。浩然说那对身体不好。",
+              "words": [
+                "冷|leng3",
+                "水|shui3",
+                "浩然|hao4 ran2",
+                "说|shuo1",
+                "那|na4",
+                "对|dui4",
+                "身体|shen1 ti3",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "leng2/shui3 . hao4 ran2/shuo1/na4/dui4/shen1 ti3/bu4/hao3 .",
+              "de": "Kaltes Wasser. Haoran sagt, das sei ungesund."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "摄氏度|she4 shi4 du4",
+            "毛衣|mao2 yi1",
+            "帽子|mao4 zi5",
+            "衬衫|chen4 shan1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

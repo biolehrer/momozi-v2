@@ -1080,6 +1080,553 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-st03",
+      "title": "Abendbrot",
+      "scene": "Bei Lenas Familie gibt es abends meist nur Brot. Für Xinyi ist das neu.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st03-01",
+          "zh": "在丽娜家，中午大家吃热的，晚上一般只吃面包。",
+          "words": [
+            "在|zai4",
+            "丽娜|li4 na4",
+            "家|jia1",
+            "中午|zhong1 wu3",
+            "大家|da4 jia1",
+            "吃|chi1",
+            "热|re4",
+            "的|de5",
+            "晚上|wan3 shang5",
+            "一般|yi4 ban1",
+            "只|zhi3",
+            "吃|chi1",
+            "面包|mian4 bao1"
+          ],
+          "spoken": "zai4/li4 na4/jia1 , zhong1 wu3/da4 jia1/chi1/re4/de5 , wan3 shang5/yi4 ban1/zhi3/chi1/mian4 bao1 .",
+          "de": "Bei Lenas Familie isst man mittags warm, abends meistens nur Brot.",
+          "lit": "In Lenas Zuhause essen alle mittags Warmes, abends essen sie meistens nur Brot."
+        },
+        {
+          "id": "h4-st03-02",
+          "zh": "第一天晚上，桌子上有很多种面包，可是没有一个热菜。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "种|zhong3",
+            "面包|mian4 bao1",
+            "可是|ke3 shi4",
+            "没有|mei2 you3",
+            "一|yi1",
+            "个|ge4",
+            "热|re4",
+            "菜|cai4"
+          ],
+          "spoken": "di4/yi1/tian1/wan3 shang5 , zhuo1 zi5/shang5/you2/hen3/duo1/zhong3/mian4 bao1 , ke3 shi4/mei2 you3/yi2/ge5/re4/cai4 .",
+          "de": "Am ersten Abend liegen viele Sorten Brot auf dem Tisch, aber kein einziges warmes Gericht.",
+          "lit": "Am ersten Abend gibt es auf dem Tisch viele Sorten Brot, aber kein einziges warmes Gericht."
+        },
+        {
+          "id": "h4-st03-03",
+          "zh": "欣怡等了半天，以为热菜还没做好。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "等|deng3",
+            "了|le5",
+            "半天|ban4 tian1",
+            "以为|yi3 wei2",
+            "热|re4",
+            "菜|cai4",
+            "还|hai2",
+            "没|mei2",
+            "做|zuo4",
+            "好|hao3"
+          ],
+          "spoken": "xin1 yi2/deng3/le5/ban4 tian1 , yi3 wei2/re4/cai4/hai2/mei2/zuo4/hao3 .",
+          "de": "Xinyi wartet eine ganze Weile, weil sie glaubt, die warmen Gerichte seien noch nicht fertig.",
+          "lit": "Xinyi hat eine ganze Weile gewartet, sie dachte, die warmen Gerichte seien noch nicht fertig gekocht."
+        },
+        {
+          "id": "h4-st03-04",
+          "zh": "可是大家已经吃起来了。欣怡很客气，吃了一点儿面包，说很好吃。",
+          "words": [
+            "可是|ke3 shi4",
+            "大家|da4 jia1",
+            "已经|yi3 jing1",
+            "吃|chi1",
+            "起来|qi3 lai2",
+            "了|le5",
+            "欣怡|xin1 yi2",
+            "很|hen3",
+            "客气|ke4 qi5",
+            "吃|chi1",
+            "了|le5",
+            "一点儿|yi4 dian3 r5",
+            "面包|mian4 bao1",
+            "说|shuo1",
+            "很|hen3",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "ke3 shi4/da4 jia1/yi3 jing1/chi1/qi3 lai5/le5 . xin1 yi2/hen3/ke4 qi5 , chi1/le5/yi4 dian3 r5/mian4 bao1 , shuo1/hen2/hao3 chi1 .",
+          "de": "Aber alle haben schon zu essen angefangen. Xinyi ist sehr höflich, isst ein bisschen Brot und sagt, es schmecke sehr gut.",
+          "lit": "Aber alle haben schon angefangen zu essen. Xinyi ist sehr höflich, sie hat ein bisschen Brot gegessen und gesagt, es sei sehr lecker."
+        },
+        {
+          "id": "h4-st03-05",
+          "para": true,
+          "zh": "晚上十二点，欣怡还没睡，她饿死了。",
+          "words": [
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "欣怡|xin1 yi2",
+            "还|hai2",
+            "没|mei2",
+            "睡|shui4",
+            "她|ta1",
+            "饿|e4",
+            "死|si3",
+            "了|le5"
+          ],
+          "spoken": "wan3 shang5/shi2/er4/dian3 , xin1 yi2/hai2/mei2/shui4 , ta1/e4/si3/le5 .",
+          "de": "Um Mitternacht ist Xinyi noch wach und hat furchtbaren Hunger.",
+          "lit": "Um zwölf Uhr nachts schläft Xinyi noch nicht, sie ist hungrig zum Sterben."
+        },
+        {
+          "id": "h4-st03-06",
+          "zh": "箱子里还有几包妈妈给她装的方便面。",
+          "words": [
+            "箱子|xiang1 zi5",
+            "里|li3",
+            "还|hai2",
+            "有|you3",
+            "几|ji3",
+            "包|bao1",
+            "妈妈|ma1 ma5",
+            "给|gei3",
+            "她|ta1",
+            "装|zhuang1",
+            "的|de5",
+            "方便面|fang1 bian4 mian4"
+          ],
+          "spoken": "xiang1 zi5/li5/hai2/you2/ji3/bao1/ma1 ma5/gei3/ta1/zhuang1/de5/fang1 bian4 mian4 .",
+          "de": "Im Koffer hat sie noch ein paar Packungen Instantnudeln, die ihre Mutter ihr eingepackt hat.",
+          "lit": "Im Koffer gibt es noch einige Packungen Instantnudeln, die Mama ihr eingepackt hat."
+        },
+        {
+          "id": "h4-st03-07",
+          "zh": "她拿了一包，轻轻地走出房间。",
+          "words": [
+            "她|ta1",
+            "拿|na2",
+            "了|le5",
+            "一|yi1",
+            "包|bao1",
+            "轻|qing1",
+            "轻|qing1",
+            "地|de5",
+            "走|zou3",
+            "出|chu1",
+            "房间|fang2 jian1"
+          ],
+          "spoken": "ta1/na2/le5/yi4/bao1 , qing1/qing1/de5/zou3/chu1/fang2 jian1 .",
+          "de": "Sie nimmt eine Packung und geht leise aus dem Zimmer.",
+          "lit": "Sie hat eine Packung genommen und ist leise aus dem Zimmer gegangen."
+        },
+        {
+          "id": "h4-st03-08",
+          "zh": "吃饭的地方开着灯，丽娜坐在桌子旁边，正在吃一碗方便面，闻起来很香。",
+          "words": [
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "地方|di4 fang5",
+            "开|kai1",
+            "着|zhe5",
+            "灯|deng1",
+            "丽娜|li4 na4",
+            "坐|zuo4",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "旁边|pang2 bian1",
+            "正在|zheng4 zai4",
+            "吃|chi1",
+            "一|yi1",
+            "碗|wan3",
+            "方便面|fang1 bian4 mian4",
+            "闻|wen2",
+            "起来|qi3 lai2",
+            "很|hen3",
+            "香|xiang1"
+          ],
+          "spoken": "chi1/fan4/de5/di4 fang5/kai1/zhe5/deng1 , li4 na4/zuo4/zai4/zhuo1 zi5/pang2 bian1 , zheng4 zai4/chi1/yi4/wan3/fang1 bian4 mian4 , wen2/qi3 lai5/hen3/xiang1 .",
+          "de": "Dort, wo gegessen wird, brennt Licht. Lena sitzt am Tisch und isst eine Schüssel Instantnudeln, die herrlich duftet.",
+          "lit": "Am Ort, wo man isst, ist das Licht an. Lena sitzt neben dem Tisch und isst gerade eine Schüssel Instantnudeln, sie riecht sehr gut."
+        },
+        {
+          "id": "h4-st03-09",
+          "para": true,
+          "zh": "丽娜不好意思地笑了。她在北京住了两年，晚上不吃热的，她也受不了了。",
+          "words": [
+            "丽娜|li4 na4",
+            "不好意思|bu4 hao3 yi4 si5",
+            "地|de5",
+            "笑|xiao4",
+            "了|le5",
+            "她|ta1",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "住|zhu4",
+            "了|le5",
+            "两|liang3",
+            "年|nian2",
+            "晚上|wan3 shang5",
+            "不|bu4",
+            "吃|chi1",
+            "热|re4",
+            "的|de5",
+            "她|ta1",
+            "也|ye3",
+            "受不了|shou4 bu5 liao3",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/bu4 hao3 yi4 si5/de5/xiao4/le5 . ta1/zai4/bei3 jing1/zhu4/le5/liang3/nian2 , wan3 shang5/bu4/chi1/re4/de5 , ta1/ye3/shou4 bu5 liao3/le5 .",
+          "de": "Lena lächelt verlegen. Sie hat zwei Jahre in Peking gelebt, und ohne warmes Abendessen hält sie es jetzt auch nicht mehr aus.",
+          "lit": "Lena hat verlegen gelacht. Sie hat zwei Jahre in Peking gewohnt; abends nichts Warmes zu essen, das hält sie auch nicht mehr aus."
+        },
+        {
+          "id": "h4-st03-10",
+          "zh": "两个人一起吃方便面，觉得比什么都香。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "方便面|fang1 bian4 mian4",
+            "觉得|jue2 de5",
+            "比|bi3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "香|xiang1"
+          ],
+          "spoken": "liang3/ge5/ren2/yi4 qi3/chi1/fang1 bian4 mian4 , jue2 de5/bi3/shen2 me5/dou1/xiang1 .",
+          "de": "Die beiden essen zusammen Instantnudeln und finden, dass nichts besser schmeckt.",
+          "lit": "Die zwei essen zusammen Instantnudeln und finden sie duftender als alles."
+        },
+        {
+          "id": "h4-st03-11",
+          "para": true,
+          "zh": "第二天早上，丽娜的母亲问她们，晚上怎么有方便面的味道。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "丽娜|li4 na4",
+            "的|de5",
+            "母亲|mu3 qin1",
+            "问|wen4",
+            "她们|ta1 men5",
+            "晚上|wan3 shang5",
+            "怎么|zen3 me5",
+            "有|you3",
+            "方便面|fang1 bian4 mian4",
+            "的|de5",
+            "味道|wei4 dao4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , li4 na4/de5/mu3 qin1/wen4/ta1 men5 , wan3 shang5/zen3 me5/you3/fang1 bian4 mian4/de5/wei4 dao4 .",
+          "de": "Am nächsten Morgen fragt Lenas Mutter die beiden, warum es nachts nach Instantnudeln gerochen hat.",
+          "lit": "Am zweiten Tag morgens hat Lenas Mutter sie gefragt, wieso es abends den Geruch von Instantnudeln gab."
+        },
+        {
+          "id": "h4-st03-12",
+          "zh": "她们两个都笑了，没有说话。",
+          "words": [
+            "她们|ta1 men5",
+            "两|liang3",
+            "个|ge4",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "没有|mei2 you3",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "ta1 men5/liang3/ge5/dou1/xiao4/le5 , mei2 you3/shuo1 hua4 .",
+          "de": "Die beiden lachen nur und sagen nichts.",
+          "lit": "Sie beide haben gelacht und nichts gesagt."
+        },
+        {
+          "id": "h4-st03-13",
+          "zh": "那天晚上，桌子上除了面包，还有一大碗热汤。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "除了|chu2 le5",
+            "面包|mian4 bao1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "大|da4",
+            "碗|wan3",
+            "热|re4",
+            "汤|tang1"
+          ],
+          "spoken": "na4/tian1/wan3 shang5 , zhuo1 zi5/shang5/chu2 le5/mian4 bao1 , hai2/you3/yi2/da4/wan3/re4/tang1 .",
+          "de": "An diesem Abend steht neben dem Brot auch eine große Schüssel heiße Suppe auf dem Tisch.",
+          "lit": "An jenem Abend gab es auf dem Tisch außer Brot noch eine große Schüssel heiße Suppe."
+        },
+        {
+          "id": "h4-st03-14",
+          "zh": "汤有点儿咸，可是欣怡喝了两碗。",
+          "words": [
+            "汤|tang1",
+            "有点儿|you3 dian3 r5",
+            "咸|xian2",
+            "可是|ke3 shi4",
+            "欣怡|xin1 yi2",
+            "喝|he1",
+            "了|le5",
+            "两|liang3",
+            "碗|wan3"
+          ],
+          "spoken": "tang1/you2 dian3 r5/xian2 , ke3 shi4/xin1 yi2/he1/le5/liang2/wan3 .",
+          "de": "Die Suppe ist ein bisschen salzig, aber Xinyi isst zwei Schalen davon.",
+          "lit": "Die Suppe ist ein bisschen salzig, aber Xinyi hat zwei Schalen getrunken."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was gibt es bei Lenas Familie abends meistens?",
+          "options": [
+            "Brot",
+            "warme Gerichte",
+            "Instantnudeln"
+          ],
+          "answer": 0,
+          "at": "h4-st03-01"
+        },
+        {
+          "q": "Warum wartet Xinyi am ersten Abend so lange?",
+          "options": [
+            "Sie glaubt, die warmen Gerichte kommen noch.",
+            "Lena ist noch nicht zu Hause.",
+            "Sie hat noch keinen Hunger."
+          ],
+          "answer": 0,
+          "at": "h4-st03-03"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st03-05",
+          "at": "h4-st03-08",
+          "q": {
+            "id": "h4-st03-q1",
+            "zh": "欣怡晚上十二点为什么走出房间？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "晚上|wan3 shang5",
+              "十|shi2",
+              "二|er4",
+              "点|dian3",
+              "为什么|wei4 shen2 me5",
+              "走|zou3",
+              "出|chu1",
+              "房间|fang2 jian1"
+            ],
+            "spoken": "xin1 yi2/wan3 shang5/shi2/er4/dian3/wei4 shen2 me5/zou3/chu1/fang2 jian1 ?",
+            "de": "Warum geht Xinyi um Mitternacht aus dem Zimmer?"
+          },
+          "options": [
+            {
+              "id": "h4-st03-q1a",
+              "zh": "她饿了，想吃方便面。",
+              "words": [
+                "她|ta1",
+                "饿|e4",
+                "了|le5",
+                "想|xiang3",
+                "吃|chi1",
+                "方便面|fang1 bian4 mian4"
+              ],
+              "spoken": "ta1/e4/le5 , xiang3/chi1/fang1 bian4 mian4 .",
+              "de": "Sie hat Hunger und will Instantnudeln essen."
+            },
+            {
+              "id": "h4-st03-q1b",
+              "zh": "她想找丽娜说话。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "找|zhao3",
+                "丽娜|li4 na4",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "ta1/xiang2/zhao3/li4 na4/shuo1 hua4 .",
+              "de": "Sie will mit Lena reden."
+            },
+            {
+              "id": "h4-st03-q1c",
+              "zh": "她想喝一杯热茶。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "喝|he1",
+                "一|yi1",
+                "杯|bei1",
+                "热|re4",
+                "茶|cha2"
+              ],
+              "spoken": "ta1/xiang3/he1/yi4/bei1/re4/cha2 .",
+              "de": "Sie will eine Tasse heißen Tee trinken."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-st03-08",
+          "gap": 17,
+          "wrong": [
+            "穿|chuan1",
+            "戴|dai4"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st03-06",
+            "h4-st03-07",
+            "h4-st03-08"
+          ]
+        },
+        {
+          "q": "Warum isst auch Lena nachts Nudeln?",
+          "options": [
+            "In Peking hat sie sich an warmes Abendessen gewöhnt.",
+            "Xinyi hat sie geweckt.",
+            "Ihre Mutter hat es ihr erlaubt."
+          ],
+          "answer": 0,
+          "at": "h4-st03-09"
+        },
+        {
+          "q": "Was steht am nächsten Abend auf dem Tisch?",
+          "options": [
+            "Brot und eine große Schüssel heiße Suppe",
+            "nur Brot, wie immer",
+            "Instantnudeln für alle"
+          ],
+          "answer": 0,
+          "at": "h4-st03-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st03-11",
+          "at": "h4-st03-14",
+          "q": {
+            "id": "h4-st03-q2",
+            "zh": "丽娜的母亲知道了什么？她做了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "母亲|mu3 qin1",
+              "知道|zhi1 dao4",
+              "了|le5",
+              "什么|shen2 me5",
+              "她|ta1",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/de5/mu3 qin1/zhi1 dao4/le5/shen2 me5 ? ta1/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat Lenas Mutter gemerkt? Was hat sie getan?"
+          },
+          "options": [
+            {
+              "id": "h4-st03-q2a",
+              "zh": "她知道她们晚上饿了，就做了热汤。",
+              "words": [
+                "她|ta1",
+                "知道|zhi1 dao4",
+                "她们|ta1 men5",
+                "晚上|wan3 shang5",
+                "饿|e4",
+                "了|le5",
+                "就|jiu4",
+                "做|zuo4",
+                "了|le5",
+                "热|re4",
+                "汤|tang1"
+              ],
+              "spoken": "ta1/zhi1 dao4/ta1 men5/wan3 shang5/e4/le5 , jiu4/zuo4/le5/re4/tang1 .",
+              "de": "Sie hat gemerkt, dass die beiden nachts Hunger hatten, und hat heiße Suppe gekocht."
+            },
+            {
+              "id": "h4-st03-q2b",
+              "zh": "她知道欣怡不喜欢汤，就买了面包。",
+              "words": [
+                "她|ta1",
+                "知道|zhi1 dao4",
+                "欣怡|xin1 yi2",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "汤|tang1",
+                "就|jiu4",
+                "买|mai3",
+                "了|le5",
+                "面包|mian4 bao1"
+              ],
+              "spoken": "ta1/zhi1 dao4/xin1 yi2/bu4/xi3 huan5/tang1 , jiu4/mai3/le5/mian4 bao1 .",
+              "de": "Sie hat gemerkt, dass Xinyi keine Suppe mag, und hat Brot gekauft."
+            },
+            {
+              "id": "h4-st03-q2c",
+              "zh": "她知道丽娜生病了，就让她睡觉。",
+              "words": [
+                "她|ta1",
+                "知道|zhi1 dao4",
+                "丽娜|li4 na4",
+                "生病|sheng1 bing4",
+                "了|le5",
+                "就|jiu4",
+                "让|rang4",
+                "她|ta1",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "ta1/zhi1 dao4/li4 na4/sheng1 bing4/le5 , jiu4/rang4/ta1/shui4 jiao4 .",
+              "de": "Sie hat gemerkt, dass Lena krank ist, und sie schlafen geschickt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "面包|mian4 bao1",
+            "方便面|fang1 bian4 mian4",
+            "味道|wei4 dao4",
+            "汤|tang1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

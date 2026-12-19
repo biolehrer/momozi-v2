@@ -1753,6 +1753,864 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv03",
+      "title": "Nächstes Jahr bestimmt",
+      "scene": "Am Hamburger Hafen spricht ein Herr aus Shanghai Lena an.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "youke": {
+          "name": "游客",
+          "de": "Herr aus Shanghai",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv03-01",
+          "who": "youke",
+          "zh": "不好意思，你们刚才说的是汉语吗？",
+          "words": [
+            "不好意思|bu4 hao3 yi4 si5",
+            "你们|ni3 men5",
+            "刚才|gang1 cai2",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "汉语|han4 yu3",
+            "吗|ma5"
+          ],
+          "spoken": "bu4 hao3 yi4 si5 , ni3 men5/gang1 cai2/shuo1/de5/shi4/han4 yu3/ma5 ?",
+          "de": "Entschuldigung, habt ihr eben Chinesisch gesprochen?",
+          "lit": "Entschuldigung, was ihr eben gesprochen habt, war das Chinesisch?"
+        },
+        {
+          "id": "h4-cv03-02",
+          "who": "lena",
+          "zh": "对，我朋友是北京人，我在北京学汉语。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "北京|bei3 jing1",
+            "人|ren2",
+            "我|wo3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "学|xue2",
+            "汉语|han4 yu3"
+          ],
+          "spoken": "dui4 , wo3/peng2 you5/shi4/bei3 jing1/ren2 , wo3/zai4/bei3 jing1/xue2/han4 yu3 .",
+          "de": "Ja, meine Freundin ist aus Peking, und ich lerne in Peking Chinesisch.",
+          "lit": "Ja, meine Freundin ist Pekingerin, ich lerne in Peking Chinesisch.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不是，我们说的是德语。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "我们|wo3 men5",
+                  "说|shuo1",
+                  "的|de5",
+                  "是|shi4",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "bu2/shi4 , wo3 men5/shuo1/de5/shi4/de2 yu3 .",
+                "de": "Nein, wir haben Deutsch gesprochen.",
+                "why": "Du hast eben mit Xinyi Chinesisch gesprochen, und er hat es gehört."
+              },
+              {
+                "zh": "对，我是上海人。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "是|shi4",
+                  "上海|shang4 hai3",
+                  "人|ren2"
+                ],
+                "spoken": "dui4 , wo3/shi4/shang4 hai3/ren2 .",
+                "de": "Ja, ich bin aus Shanghai.",
+                "why": "Du bist Deutsche, aus Hamburg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv03-03",
+          "who": "youke",
+          "zh": "太好了！我从上海来，第一次来汉堡。我想去一个地方，可是找不到。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "从|cong2",
+            "上海|shang4 hai3",
+            "来|lai2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "汉堡|han4 bao3",
+            "我|wo3",
+            "想|xiang3",
+            "去|qu4",
+            "一|yi1",
+            "个|ge4",
+            "地方|di4 fang5",
+            "可是|ke3 shi4",
+            "找|zhao3",
+            "不|bu4",
+            "到|dao4"
+          ],
+          "spoken": "tai4/hao3/le5 ! wo3/cong2/shang4 hai3/lai2 , di4/yi1/ci4/lai2/han4 bao3 . wo2/xiang3/qu4/yi2/ge5/di4 fang5 , ke3 shi4/zhao3/bu2/dao4 .",
+          "de": "Wunderbar! Ich komme aus Shanghai und bin zum ersten Mal in Hamburg. Ich möchte zu einem Ort, finde ihn aber nicht.",
+          "lit": "Sehr gut! Ich komme aus Shanghai, ich bin zum ersten Mal nach Hamburg gekommen. Ich möchte an einen Ort gehen, aber ich kann ihn nicht finden."
+        },
+        {
+          "id": "h4-cv03-04",
+          "who": "lena",
+          "zh": "您想去哪儿？我是汉堡人，我帮您看看。",
+          "words": [
+            "您|nin2",
+            "想|xiang3",
+            "去|qu4",
+            "哪儿|na3 r5",
+            "我|wo3",
+            "是|shi4",
+            "汉堡|han4 bao3",
+            "人|ren2",
+            "我|wo3",
+            "帮|bang1",
+            "您|nin2",
+            "看看|kan4 kan5"
+          ],
+          "spoken": "nin2/xiang3/qu4/na3 r5 ? wo3/shi4/han4 bao3/ren2 , wo3/bang1/nin2/kan4 kan5 .",
+          "de": "Wo möchten Sie denn hin? Ich bin aus Hamburg, ich helfe Ihnen.",
+          "lit": "Wohin möchten Sie gehen? Ich bin Hamburgerin, ich helfe Ihnen schauen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对不起，我也是第一次来汉堡。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "也|ye3",
+                  "是|shi4",
+                  "第|di4",
+                  "一|yi1",
+                  "次|ci4",
+                  "来|lai2",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo2/ye3/shi4/di4/yi1/ci4/lai2/han4 bao3 .",
+                "de": "Tut mir leid, ich bin auch zum ersten Mal in Hamburg.",
+                "why": "Du bist in Hamburg zu Hause und kennst die Stadt."
+              },
+              {
+                "zh": "您想去北京吗？",
+                "words": [
+                  "您|nin2",
+                  "想|xiang3",
+                  "去|qu4",
+                  "北京|bei3 jing1",
+                  "吗|ma5"
+                ],
+                "spoken": "nin2/xiang3/qu4/bei3 jing1/ma5 ?",
+                "de": "Möchten Sie nach Peking?",
+                "why": "Er sucht einen Ort hier in Hamburg, nicht in China."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv03-05",
+          "who": "youke",
+          "zh": "听说汉堡有一个中国花园，跟上海的一个著名景点一样。",
+          "words": [
+            "听说|ting1 shuo1",
+            "汉堡|han4 bao3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "中国|zhong1 guo2",
+            "花园|hua1 yuan2",
+            "跟|gen1",
+            "上海|shang4 hai3",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "著名|zhu4 ming2",
+            "景点|jing3 dian3",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "ting1 shuo1/han4 bao2/you3/yi2/ge5/zhong1 guo2/hua1 yuan2 , gen1/shang4 hai3/de5/yi2/ge5/zhu4 ming2/jing2 dian3/yi2 yang4 .",
+          "de": "Ich habe gehört, in Hamburg gibt es einen chinesischen Garten, so wie eine berühmte Sehenswürdigkeit in Shanghai.",
+          "lit": "Ich habe gehört, Hamburg hat einen chinesischen Garten, gleich wie eine berühmte Sehenswürdigkeit in Shanghai."
+        },
+        {
+          "id": "h4-cv03-06",
+          "who": "lena",
+          "zh": "对，那个花园很美丽，里面还可以喝茶。可是它不在这儿，要坐地铁，大约二十分钟。",
+          "words": [
+            "对|dui4",
+            "那个|na4 ge5",
+            "花园|hua1 yuan2",
+            "很|hen3",
+            "美丽|mei3 li4",
+            "里面|li3 mian4",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "喝|he1",
+            "茶|cha2",
+            "可是|ke3 shi4",
+            "它|ta1",
+            "不|bu4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "要|yao4",
+            "坐|zuo4",
+            "地铁|di4 tie3",
+            "大约|da4 yue1",
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "dui4 , na4 ge5/hua1 yuan2/hen2/mei3 li4 , li3 mian5/hai2/ke2 yi3/he1/cha2 . ke3 shi4/ta1/bu2/zai4/zhe4 r5 , yao4/zuo4/di4 tie3 , da4 yue1/er4/shi2/fen1 zhong1 .",
+          "de": "Ja, der Garten ist wunderschön, und man kann dort auch Tee trinken. Aber er ist nicht hier, Sie müssen mit der U-Bahn fahren, etwa zwanzig Minuten.",
+          "lit": "Ja, jener Garten ist sehr schön, drinnen kann man auch Tee trinken. Aber er ist nicht hier, man muss die U-Bahn nehmen, ungefähr zwanzig Minuten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，那个花园就在这条河上。",
+                "words": [
+                  "对|dui4",
+                  "那个|na4 ge5",
+                  "花园|hua1 yuan2",
+                  "就|jiu4",
+                  "在|zai4",
+                  "这|zhe4",
+                  "条|tiao2",
+                  "河|he2",
+                  "上|shang4"
+                ],
+                "spoken": "dui4 , na4 ge5/hua1 yuan2/jiu4/zai4/zhe4/tiao2/he2/shang4 .",
+                "de": "Ja, der Garten liegt direkt auf diesem Fluss.",
+                "why": "Ein Garten liegt nicht auf dem Fluss, und am Hafen ist er nicht."
+              },
+              {
+                "zh": "汉堡没有中国花园。",
+                "words": [
+                  "汉堡|han4 bao3",
+                  "没有|mei2 you3",
+                  "中国|zhong1 guo2",
+                  "花园|hua1 yuan2"
+                ],
+                "spoken": "han4 bao3/mei2 you3/zhong1 guo2/hua1 yuan2 .",
+                "de": "In Hamburg gibt es keinen chinesischen Garten.",
+                "why": "Doch, es gibt ihn, das weißt du von der Kultur-Karte."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv03-07",
+          "who": "youke",
+          "zh": "二十分钟？没问题。你能帮我在这儿拍一张照片吗？",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "没|mei2",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "能|neng2",
+            "帮|bang1",
+            "我|wo3",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "拍|pai1",
+            "一|yi1",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "吗|ma5"
+          ],
+          "spoken": "er4/shi2/fen1 zhong1 ? mei2/wen4 ti2 . ni3/neng2/bang1/wo3/zai4/zhe4 r5/pai1/yi4/zhang1/zhao4 pian4/ma5 ?",
+          "de": "Zwanzig Minuten? Kein Problem. Könntest du hier ein Foto von mir machen?",
+          "lit": "Zwanzig Minuten? Kein Problem. Kannst du mir helfen, hier ein Foto zu machen?"
+        },
+        {
+          "id": "h4-cv03-08",
+          "who": "lena",
+          "zh": "当然可以。您站在桥上吧，后面的景色很美丽。",
+          "words": [
+            "当然|dang1 ran2",
+            "可以|ke3 yi3",
+            "您|nin2",
+            "站|zhan4",
+            "在|zai4",
+            "桥|qiao2",
+            "上|shang4",
+            "吧|ba5",
+            "后面|hou4 mian4",
+            "的|de5",
+            "景色|jing3 se4",
+            "很|hen3",
+            "美丽|mei3 li4"
+          ],
+          "spoken": "dang1 ran2/ke2 yi3 . nin2/zhan4/zai4/qiao2/shang4/ba5 , hou4 mian5/de5/jing3 se4/hen2/mei3 li4 .",
+          "de": "Natürlich. Stellen Sie sich doch auf die Brücke, dahinter ist die Aussicht wunderschön.",
+          "lit": "Natürlich geht das. Stellen Sie sich auf die Brücke, die Landschaft dahinter ist sehr schön.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，您帮我拍一张吧。",
+                "words": [
+                  "好|hao3",
+                  "您|nin2",
+                  "帮|bang1",
+                  "我|wo3",
+                  "拍|pai1",
+                  "一|yi1",
+                  "张|zhang1",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , nin2/bang1/wo3/pai1/yi4/zhang1/ba5 .",
+                "de": "Gut, machen Sie doch ein Foto von mir.",
+                "why": "Er möchte, dass du ihn fotografierst, nicht umgekehrt."
+              },
+              {
+                "zh": "对不起，我不会拍照。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "拍照|pai1 zhao4"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/bu2/hui4/pai1 zhao4 .",
+                "de": "Tut mir leid, ich kann nicht fotografieren.",
+                "why": "Ein Foto machen kannst du, und du willst ihm helfen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv03-09",
+          "who": "youke",
+          "zh": "谢谢！我要发给我爱人看，她一直想来汉堡。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "我|wo3",
+            "要|yao4",
+            "发|fa1",
+            "给|gei3",
+            "我|wo3",
+            "爱人|ai4 ren5",
+            "看|kan4",
+            "她|ta1",
+            "一直|yi4 zhi2",
+            "想|xiang3",
+            "来|lai2",
+            "汉堡|han4 bao3"
+          ],
+          "spoken": "xie4 xie5 ! wo3/yao4/fa1/gei2/wo3/ai4 ren5/kan4 , ta1/yi4 zhi2/xiang3/lai2/han4 bao3 .",
+          "de": "Danke! Ich will es meiner Frau schicken, sie wollte schon immer nach Hamburg.",
+          "lit": "Danke! Ich will es meiner Frau zum Anschauen schicken, sie will schon immer nach Hamburg kommen."
+        },
+        {
+          "id": "h4-cv03-10",
+          "who": "lena",
+          "zh": "拍好了！上海也有那个著名的花园吧？",
+          "words": [
+            "拍|pai1",
+            "好|hao3",
+            "了|le5",
+            "上海|shang4 hai3",
+            "也|ye3",
+            "有|you3",
+            "那个|na4 ge5",
+            "著名|zhu4 ming2",
+            "的|de5",
+            "花园|hua1 yuan2",
+            "吧|ba5"
+          ],
+          "spoken": "pai1/hao3/le5 ! shang4 hai2/ye2/you3/na4 ge5/zhu4 ming2/de5/hua1 yuan2/ba5 ?",
+          "de": "Fertig! In Shanghai gibt es doch auch diesen berühmten Garten, oder?",
+          "lit": "Gut aufgenommen! Shanghai hat auch jenen berühmten Garten, oder?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "拍好了！上海没有花园吧？",
+                "words": [
+                  "拍|pai1",
+                  "好|hao3",
+                  "了|le5",
+                  "上海|shang4 hai3",
+                  "没有|mei2 you3",
+                  "花园|hua1 yuan2",
+                  "吧|ba5"
+                ],
+                "spoken": "pai1/hao3/le5 ! shang4 hai3/mei2 you3/hua1 yuan2/ba5 ?",
+                "de": "Fertig! In Shanghai gibt es keine Gärten, oder?",
+                "why": "Er hat eben von einer berühmten Sehenswürdigkeit in Shanghai erzählt."
+              },
+              {
+                "zh": "还没拍呢，您先回上海吧。",
+                "words": [
+                  "还|hai2",
+                  "没|mei2",
+                  "拍|pai1",
+                  "呢|ne5",
+                  "您|nin2",
+                  "先|xian1",
+                  "回|hui2",
+                  "上海|shang4 hai3",
+                  "吧|ba5"
+                ],
+                "spoken": "hai2/mei2/pai1/ne5 , nin2/xian1/hui2/shang4 hai3/ba5 .",
+                "de": "Ich habe noch nicht fotografiert, fahren Sie erst mal zurück nach Shanghai.",
+                "why": "Er steht schon auf der Brücke und wartet auf das Foto."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv03-11",
+          "who": "youke",
+          "zh": "有，很著名。可是我在上海住了五十年，一次也没去过。",
+          "words": [
+            "有|you3",
+            "很|hen3",
+            "著名|zhu4 ming2",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "在|zai4",
+            "上海|shang4 hai3",
+            "住|zhu4",
+            "了|le5",
+            "五|wu3",
+            "十|shi2",
+            "年|nian2",
+            "一|yi1",
+            "次|ci4",
+            "也|ye3",
+            "没|mei2",
+            "去|qu4",
+            "过|guo5"
+          ],
+          "spoken": "you3 , hen3/zhu4 ming2 . ke3 shi4/wo3/zai4/shang4 hai3/zhu4/le5/wu3/shi2/nian2 , yi2/ci4/ye3/mei2/qu4/guo5 .",
+          "de": "Ja, sehr berühmt. Aber ich wohne seit fünfzig Jahren in Shanghai und war kein einziges Mal dort.",
+          "lit": "Es gibt ihn, sehr berühmt. Aber ich habe fünfzig Jahre in Shanghai gewohnt und war kein einziges Mal dort."
+        },
+        {
+          "id": "h4-cv03-12",
+          "who": "lena",
+          "zh": "为什么？",
+          "words": [
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "wei4 shen2 me5 ?",
+          "de": "Warum denn nicht?",
+          "lit": "Warum?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您一定去过很多次了。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "一定|yi2 ding4",
+                  "去|qu4",
+                  "过|guo5",
+                  "很|hen3",
+                  "多|duo1",
+                  "次|ci4",
+                  "了|le5"
+                ],
+                "spoken": "na4/nin2/yi2 ding4/qu4/guo5/hen3/duo1/ci4/le5 .",
+                "de": "Dann waren Sie bestimmt schon oft dort.",
+                "why": "Er hat gerade gesagt, dass er kein einziges Mal dort war."
+              },
+              {
+                "zh": "那您明天就去吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "去|qu4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/ming2 tian1/jiu4/qu4/ba5 .",
+                "de": "Dann gehen Sie doch morgen hin.",
+                "why": "Morgen ist er noch in Hamburg, nicht in Shanghai."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv03-13",
+          "who": "youke",
+          "zh": "人太多了！在汉堡，人少，景色也好。",
+          "words": [
+            "人|ren2",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "人|ren2",
+            "少|shao3",
+            "景色|jing3 se4",
+            "也|ye3",
+            "好|hao3"
+          ],
+          "spoken": "ren2/tai4/duo1/le5 ! zai4/han4 bao3 , ren2/shao3 , jing3 se4/ye2/hao3 .",
+          "de": "Da sind zu viele Leute! In Hamburg sind es wenige, und die Aussicht ist auch schön.",
+          "lit": "Es gibt zu viele Leute! In Hamburg sind die Leute wenige, die Landschaft ist auch gut."
+        },
+        {
+          "id": "h4-cv03-14",
+          "who": "lena",
+          "zh": "那您回上海以后，一定要去看看。",
+          "words": [
+            "那|na4",
+            "您|nin2",
+            "回|hui2",
+            "上海|shang4 hai3",
+            "以后|yi3 hou4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "去|qu4",
+            "看看|kan4 kan5"
+          ],
+          "spoken": "na4/nin2/hui2/shang4 hai2/yi3 hou4 , yi2 ding4/yao4/qu4/kan4 kan5 .",
+          "de": "Dann müssen Sie unbedingt hingehen, wenn Sie wieder in Shanghai sind.",
+          "lit": "Dann, nachdem Sie nach Shanghai zurückgekehrt sind, müssen Sie unbedingt hingehen und schauen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您以后别去了。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "以后|yi3 hou4",
+                  "别|bie2",
+                  "去|qu4",
+                  "了|le5"
+                ],
+                "spoken": "na4/nin2/yi3 hou4/bie2/qu4/le5 .",
+                "de": "Dann gehen Sie lieber nie hin.",
+                "why": "Du findest, er sollte den Garten in seiner eigenen Stadt einmal sehen."
+              },
+              {
+                "zh": "那您在汉堡住五十年吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "在|zai4",
+                  "汉堡|han4 bao3",
+                  "住|zhu4",
+                  "五|wu3",
+                  "十|shi2",
+                  "年|nian2",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/zai4/han4 bao3/zhu4/wu3/shi2/nian2/ba5 .",
+                "de": "Dann wohnen Sie doch fünfzig Jahre in Hamburg.",
+                "why": "Er ist nur zu Besuch und fährt bald nach Hause."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv03-15",
+          "who": "youke",
+          "zh": "好！明年，明年我一定去。",
+          "words": [
+            "好|hao3",
+            "明年|ming2 nian2",
+            "明年|ming2 nian2",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "去|qu4"
+          ],
+          "spoken": "hao3 ! ming2 nian2 , ming2 nian2/wo3/yi2 ding4/qu4 .",
+          "de": "Gut! Nächstes Jahr, nächstes Jahr gehe ich bestimmt hin."
+        },
+        {
+          "id": "h4-cv03-16",
+          "who": "lena",
+          "zh": "明年？我有一个朋友也总是这么说。",
+          "words": [
+            "明年|ming2 nian2",
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "朋友|peng2 you5",
+            "也|ye3",
+            "总是|zong3 shi4",
+            "这么|zhe4 me5",
+            "说|shuo1"
+          ],
+          "spoken": "ming2 nian2 ? wo2/you3/yi2/ge5/peng2 you5/ye2/zong3 shi4/zhe4 me5/shuo1 .",
+          "de": "Nächstes Jahr? Ich habe einen Freund, der sagt das auch immer.",
+          "lit": "Nächstes Jahr? Ich habe einen Freund, der sagt auch immer so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "明年？太晚了，花园明年没有了。",
+                "words": [
+                  "明年|ming2 nian2",
+                  "太|tai4",
+                  "晚|wan3",
+                  "了|le5",
+                  "花园|hua1 yuan2",
+                  "明年|ming2 nian2",
+                  "没有|mei2 you3",
+                  "了|le5"
+                ],
+                "spoken": "ming2 nian2 ? tai4/wan3/le5 , hua1 yuan2/ming2 nian2/mei2 you3/le5 .",
+                "de": "Nächstes Jahr? Zu spät, nächstes Jahr gibt es den Garten nicht mehr.",
+                "why": "Der Garten bleibt. Du denkst bei „nächstes Jahr“ an jemanden."
+              },
+              {
+                "zh": "明年？我明年也去汉堡。",
+                "words": [
+                  "明年|ming2 nian2",
+                  "我|wo3",
+                  "明年|ming2 nian2",
+                  "也|ye3",
+                  "去|qu4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "ming2 nian2 ? wo3/ming2 nian2/ye3/qu4/han4 bao3 .",
+                "de": "Nächstes Jahr? Nächstes Jahr fahre ich auch nach Hamburg.",
+                "why": "Du bist ja gerade in Hamburg, zu Hause bei deiner Familie."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Woher kommt der Herr?",
+          "options": [
+            "aus Shanghai",
+            "aus Peking",
+            "aus Hamburg"
+          ],
+          "answer": 0,
+          "at": "h4-cv03-03"
+        },
+        {
+          "q": "Wie kommt er zum chinesischen Garten?",
+          "options": [
+            "mit der U-Bahn, etwa zwanzig Minuten",
+            "zu Fuß über die Brücke",
+            "mit dem Schiff über den Fluss"
+          ],
+          "answer": 0,
+          "at": "h4-cv03-06"
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv03-07",
+          "gap": 11,
+          "wrong": [
+            "逛|guang4",
+            "闻|wen2"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv03-03",
+            "h4-cv03-07",
+            "h4-cv03-09",
+            "h4-cv03-13"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv03-11",
+          "at": "h4-cv03-13",
+          "q": {
+            "id": "h4-cv03-q1",
+            "zh": "这位先生为什么没去过上海的那个花园？",
+            "words": [
+              "这|zhe4",
+              "位|wei4",
+              "先生|xian1 sheng5",
+              "为什么|wei4 shen2 me5",
+              "没|mei2",
+              "去|qu4",
+              "过|guo5",
+              "上海|shang4 hai3",
+              "的|de5",
+              "那个|na4 ge5",
+              "花园|hua1 yuan2"
+            ],
+            "spoken": "zhe4/wei4/xian1 sheng5/wei4 shen2 me5/mei2/qu4/guo5/shang4 hai3/de5/na4 ge5/hua1 yuan2 ?",
+            "de": "Warum war der Herr nie in dem Garten in Shanghai?"
+          },
+          "options": [
+            {
+              "id": "h4-cv03-q1a",
+              "zh": "因为那里人太多了。",
+              "words": [
+                "因为|yin1 wei4",
+                "那里|na4 li3",
+                "人|ren2",
+                "太|tai4",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/na4 li5/ren2/tai4/duo1/le5 .",
+              "de": "Weil dort zu viele Leute sind."
+            },
+            {
+              "id": "h4-cv03-q1b",
+              "zh": "因为他不喜欢花园。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "花园|hua1 yuan2"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/xi3 huan5/hua1 yuan2 .",
+              "de": "Weil er Gärten nicht mag."
+            },
+            {
+              "id": "h4-cv03-q1c",
+              "zh": "因为他不住在上海。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "不|bu4",
+                "住|zhu4",
+                "在|zai4",
+                "上海|shang4 hai3"
+              ],
+              "spoken": "yin1 wei4/ta1/bu2/zhu4/zai4/shang4 hai3 .",
+              "de": "Weil er nicht in Shanghai wohnt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h4-cv03-09"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-cv03-11",
+            "h4-cv03-12",
+            "h4-cv03-13"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv03-14",
+          "at": "h4-cv03-16",
+          "q": {
+            "id": "h4-cv03-q2",
+            "zh": "丽娜为什么想到了她的一个朋友？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "想|xiang3",
+              "到|dao4",
+              "了|le5",
+              "她|ta1",
+              "的|de5",
+              "一|yi1",
+              "个|ge4",
+              "朋友|peng2 you5"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/xiang3/dao4/le5/ta1/de5/yi2/ge5/peng2 you5 ?",
+            "de": "Warum muss Lena an einen Freund denken?"
+          },
+          "options": [
+            {
+              "id": "h4-cv03-q2a",
+              "zh": "这位先生说“明年”，她的朋友也总是这么说。",
+              "words": [
+                "这|zhe4",
+                "位|wei4",
+                "先生|xian1 sheng5",
+                "说|shuo1",
+                "明年|ming2 nian2",
+                "她|ta1",
+                "的|de5",
+                "朋友|peng2 you5",
+                "也|ye3",
+                "总是|zong3 shi4",
+                "这么|zhe4 me5",
+                "说|shuo1"
+              ],
+              "spoken": "zhe4/wei4/xian1 sheng5/shuo1/ming2 nian2 , ta1/de5/peng2 you5/ye2/zong3 shi4/zhe4 me5/shuo1 .",
+              "de": "Der Herr sagt „nächstes Jahr“, und ihr Freund sagt das auch immer."
+            },
+            {
+              "id": "h4-cv03-q2b",
+              "zh": "她的朋友也是上海人。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "朋友|peng2 you5",
+                "也|ye3",
+                "是|shi4",
+                "上海|shang4 hai3",
+                "人|ren2"
+              ],
+              "spoken": "ta1/de5/peng2 you5/ye3/shi4/shang4 hai3/ren2 .",
+              "de": "Ihr Freund ist auch aus Shanghai."
+            },
+            {
+              "id": "h4-cv03-q2c",
+              "zh": "她的朋友明年也来汉堡。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "朋友|peng2 you5",
+                "明年|ming2 nian2",
+                "也|ye3",
+                "来|lai2",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "ta1/de5/peng2 you5/ming2 nian2/ye3/lai2/han4 bao3 .",
+              "de": "Ihr Freund kommt nächstes Jahr auch nach Hamburg."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "景点|jing3 dian3",
+            "景色|jing3 se4",
+            "著名|zhu4 ming2",
+            "花园|hua1 yuan2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

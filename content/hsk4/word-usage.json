@@ -561,6 +561,704 @@
           ]
         }
       ]
+    },
+    {
+      "id": "vater",
+      "de": "Vater",
+      "lines": [
+        {
+          "words": [
+            "父亲|fu4 qin1"
+          ],
+          "text": "Förmlich und geschrieben, auch über den Vater anderer: 他父亲是医生。",
+          "cue": "Vater, förmlich"
+        },
+        {
+          "words": [
+            "爸爸|ba4 ba5"
+          ],
+          "text": "So spricht man mit dem eigenen Vater und über ihn: 我爸爸.",
+          "cue": "Papa, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Formular steht: Beruf des Vaters.",
+          "answer": "父亲|fu4 qin1",
+          "wrong": [
+            "爸爸|ba4 ba5"
+          ]
+        },
+        {
+          "text": "Xinyi ruft am Telefon: Papa, ich bin gut in Hamburg angekommen!",
+          "answer": "爸爸|ba4 ba5",
+          "wrong": [
+            "父亲|fu4 qin1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mutter",
+      "de": "Mutter",
+      "lines": [
+        {
+          "words": [
+            "母亲|mu3 qin1"
+          ],
+          "text": "Förmlich und geschrieben, auch über die Mutter anderer: 丽娜的母亲是老师。",
+          "cue": "Mutter, förmlich"
+        },
+        {
+          "words": [
+            "妈妈|ma1 ma5"
+          ],
+          "text": "So spricht man mit der eigenen Mutter und über sie: 我妈妈.",
+          "cue": "Mama, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In der Zeitung steht: Die Mutter des Sportlers sah im Stadion zu.",
+          "answer": "母亲|mu3 qin1",
+          "wrong": [
+            "妈妈|ma1 ma5"
+          ]
+        },
+        {
+          "text": "Lenas Schwester ruft durchs Haus: Mama, wo ist meine Mütze?",
+          "answer": "妈妈|ma1 ma5",
+          "wrong": [
+            "母亲|mu3 qin1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "familie-haushalt",
+      "de": "Familie",
+      "lines": [
+        {
+          "words": [
+            "家庭|jia1 ting2"
+          ],
+          "text": "Die Familie als Ganzes, oft mit Adjektiv: 这是一个很快乐的家庭。",
+          "cue": "Familie als Ganzes"
+        },
+        {
+          "words": [
+            "家人|jia1 ren2"
+          ],
+          "text": "Die einzelnen Angehörigen: 我的家人.",
+          "cue": "Familienangehörige"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Artikel: Immer mehr Familien in der Stadt haben einen Hund.",
+          "answer": "家庭|jia1 ting2",
+          "wrong": [
+            "家人|jia1 ren2"
+          ]
+        },
+        {
+          "text": "Xinyi ruft jeden Sonntag ihre Angehörigen in Peking an.",
+          "answer": "家人|jia1 ren2",
+          "wrong": [
+            "家庭|jia1 ting2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoeflich",
+      "de": "höflich",
+      "lines": [
+        {
+          "words": [
+            "礼貌|li3 mao4"
+          ],
+          "text": "Gutes Benehmen, oft 有礼貌 oder 没有礼貌: 这个孩子很有礼貌。",
+          "cue": "gutes Benehmen"
+        },
+        {
+          "words": [
+            "客气|ke4 qi5"
+          ],
+          "text": "Zurückhaltend und förmlich, besonders zu Gästen: 别客气！ „Mach keine Umstände!“",
+          "cue": "zurückhaltend, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Kind grüßt alle Nachbarn freundlich. Es hat gutes Benehmen.",
+          "answer": "礼貌|li3 mao4",
+          "wrong": [
+            "客气|ke4 qi5"
+          ]
+        },
+        {
+          "text": "Lenas Mutter sagt zu Xinyi: Fühl dich wie zu Hause, mach keine Umstände!",
+          "answer": "客气|ke4 qi5",
+          "wrong": [
+            "礼貌|li3 mao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kalt",
+      "de": "kalt",
+      "lines": [
+        {
+          "words": [
+            "寒冷|han2 leng3"
+          ],
+          "text": "Eisig kalt, eher geschrieben, oft vor Nomen: 北京的冬天很寒冷。",
+          "cue": "eisig, eher geschrieben"
+        },
+        {
+          "words": [
+            "冷|leng3"
+          ],
+          "text": "Das Wort für jeden Tag: 今天真冷！",
+          "cue": "kalt, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Reiseführer schreibt über die eisigen Winter im Norden Chinas.",
+          "answer": "寒冷|han2 leng3",
+          "wrong": [
+            "冷|leng3"
+          ]
+        },
+        {
+          "text": "Xinyi kommt ins Haus und sagt: Mir ist kalt!",
+          "answer": "冷|leng3",
+          "wrong": [
+            "寒冷|han2 leng3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pusten-wehen",
+      "de": "wehen",
+      "lines": [
+        {
+          "words": [
+            "吹|chui1"
+          ],
+          "text": "Blasen und pusten, auch der Wind weht: 他吹了一下热茶。",
+          "cue": "blasen, pusten"
+        },
+        {
+          "words": [
+            "刮|gua1"
+          ],
+          "text": "Nur vom Wind, wenn er aufkommt: 外面刮风了。",
+          "cue": "Wind kommt auf"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran pustet auf seine heiße Suppe.",
+          "answer": "吹|chui1",
+          "wrong": [
+            "刮|gua1"
+          ]
+        },
+        {
+          "text": "Der Wetterbericht sagt: Morgen wird es stürmisch.",
+          "answer": "刮|gua1",
+          "wrong": [
+            "吹|chui1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warm",
+      "de": "warm",
+      "lines": [
+        {
+          "words": [
+            "暖和|nuan3 huo5"
+          ],
+          "text": "Angenehm warm, bei Wetter, Zimmern und Kleidung: 房间里很暖和。",
+          "cue": "angenehm warm"
+        },
+        {
+          "words": [
+            "热|re4"
+          ],
+          "text": "Heiß, auch zu warm: 今天太热了。",
+          "cue": "heiß, zu warm"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Im Frühling ist es nicht mehr kalt, sondern angenehm.",
+          "answer": "暖和|nuan3 huo5",
+          "wrong": [
+            "热|re4"
+          ]
+        },
+        {
+          "text": "Im August hat Peking achtunddreißig Grad.",
+          "answer": "热|re4",
+          "wrong": [
+            "暖和|nuan3 huo5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aufsetzen-anziehen",
+      "de": "tragen (am Körper)",
+      "lines": [
+        {
+          "words": [
+            "戴|dai4"
+          ],
+          "text": "Was man aufsetzt oder anlegt: Mütze, Brille, Uhr: 她每天戴帽子。",
+          "cue": "aufsetzen, anlegen"
+        },
+        {
+          "words": [
+            "穿|chuan1"
+          ],
+          "text": "Was man anzieht: Kleidung, Schuhe und Socken.",
+          "cue": "anziehen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi setzt vor dem Schlafen eine Mütze auf.",
+          "answer": "戴|dai4",
+          "wrong": [
+            "穿|chuan1"
+          ]
+        },
+        {
+          "text": "Xinyi zieht zwei Pullover an.",
+          "answer": "穿|chuan1",
+          "wrong": [
+            "戴|dai4"
+          ]
+        },
+        {
+          "text": "Lenas Vater trägt eine Brille.",
+          "answer": "戴|dai4",
+          "wrong": [
+            "穿|chuan1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geschmack",
+      "de": "Geschmack",
+      "lines": [
+        {
+          "words": [
+            "味道|wei4 dao4"
+          ],
+          "text": "Geschmack, auch Geruch, steht allein: 这个菜味道很好。",
+          "cue": "Geschmack, allein"
+        },
+        {
+          "words": [
+            "味|wei4"
+          ],
+          "text": "Meist hinter dem, wonach etwas schmeckt oder riecht: 这个蛋糕有咖啡味。",
+          "cue": "Geschmack nach etwas"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran fragt nach dem Essen: Wie war der Geschmack?",
+          "answer": "味道|wei4 dao4",
+          "wrong": [
+            "味|wei4"
+          ]
+        },
+        {
+          "text": "Das Eis schmeckt nach grünem Tee.",
+          "answer": "味|wei4",
+          "wrong": [
+            "味道|wei4 dao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duft-lecker",
+      "de": "lecker",
+      "lines": [
+        {
+          "words": [
+            "香|xiang1"
+          ],
+          "text": "Es duftet gut, oft schon bevor man isst: 好香！",
+          "cue": "duftet gut"
+        },
+        {
+          "words": [
+            "好吃|hao3 chi1"
+          ],
+          "text": "Es schmeckt gut, beim Essen: 这个菜很好吃。",
+          "cue": "schmeckt gut"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Aus der Küche kommt ein wunderbarer Duft.",
+          "answer": "香|xiang1",
+          "wrong": [
+            "好吃|hao3 chi1"
+          ]
+        },
+        {
+          "text": "Xinyi probiert die Nudeln und sagt: Die schmecken gut!",
+          "answer": "好吃|hao3 chi1",
+          "wrong": [
+            "香|xiang1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beruehmt",
+      "de": "berühmt",
+      "lines": [
+        {
+          "words": [
+            "著名|zhu4 ming2"
+          ],
+          "text": "Eher geschrieben, oft vor Nomen: 这是一个著名的景点。",
+          "cue": "berühmt, eher geschrieben"
+        },
+        {
+          "words": [
+            "有名|you3 ming2"
+          ],
+          "text": "Im Gespräch: 这个饭馆很有名。",
+          "cue": "bekannt, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Reiseführer: Der Yu-Garten ist eine berühmte Sehenswürdigkeit.",
+          "answer": "著名|zhu4 ming2",
+          "wrong": [
+            "有名|you3 ming2"
+          ]
+        },
+        {
+          "text": "Haoran sagt: Der Laden ist echt bekannt, da steht man immer an.",
+          "answer": "有名|you3 ming2",
+          "wrong": [
+            "著名|zhu4 ming2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schoen-gehoben",
+      "de": "schön",
+      "lines": [
+        {
+          "words": [
+            "美丽|mei3 li4"
+          ],
+          "text": "Gehoben, für Landschaften, Städte und Menschen: 汉堡是一个美丽的城市。",
+          "cue": "schön, gehoben"
+        },
+        {
+          "words": [
+            "漂亮|piao4 liang5"
+          ],
+          "text": "Im Alltag, für Menschen und Dinge: 你的衣服真漂亮！",
+          "cue": "hübsch, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Prospekt steht: Hamburg ist eine wunderschöne Stadt am Wasser.",
+          "answer": "美丽|mei3 li4",
+          "wrong": [
+            "漂亮|piao4 liang5"
+          ]
+        },
+        {
+          "text": "Lenas Schwester sagt zu Xinyi: Dein Kleid ist so hübsch!",
+          "answer": "漂亮|piao4 liang5",
+          "wrong": [
+            "美丽|mei3 li4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fotografieren",
+      "de": "fotografieren",
+      "lines": [
+        {
+          "words": [
+            "拍|pai1"
+          ],
+          "text": "Braucht ein Objekt, ein Foto oder ein Bild: 你帮我拍一张吧。",
+          "cue": "aufnehmen, mit Objekt"
+        },
+        {
+          "words": [
+            "拍照|pai1 zhao4"
+          ],
+          "text": "Schon vollständig, ohne Objekt: 这里不能拍照。",
+          "cue": "fotografieren, ohne Objekt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Herr aus Shanghai bittet Lena: Machst du ein Foto von mir?",
+          "answer": "拍|pai1",
+          "wrong": [
+            "拍照|pai1 zhao4"
+          ]
+        },
+        {
+          "text": "Im Museum steht ein Schild: Fotografieren verboten.",
+          "answer": "拍照|pai1 zhao4",
+          "wrong": [
+            "拍|pai1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stadt",
+      "de": "Stadt",
+      "lines": [
+        {
+          "words": [
+            "城|cheng2"
+          ],
+          "text": "Die Stadt als Ort, oft in 进城 und 城里: 周末城里人很多。",
+          "cue": "in die Stadt, in der Stadt"
+        },
+        {
+          "words": [
+            "城市|cheng2 shi4"
+          ],
+          "text": "Die Stadt als Ganzes, auch mit Zählwort: 汉堡是一个大城市。",
+          "cue": "Stadt als Ganzes"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Nachmittag fahren Lena und Xinyi in die Stadt.",
+          "answer": "城|cheng2",
+          "wrong": [
+            "城市|cheng2 shi4"
+          ]
+        },
+        {
+          "text": "Hamburg ist die zweitgrößte Stadt Deutschlands.",
+          "answer": "城市|cheng2 shi4",
+          "wrong": [
+            "城|cheng2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viele-geschrieben",
+      "de": "viele",
+      "lines": [
+        {
+          "words": [
+            "许多|xu3 duo1"
+          ],
+          "text": "Eher geschrieben, direkt vor dem Nomen: 许多人在河边拍照。",
+          "cue": "viele, eher geschrieben"
+        },
+        {
+          "words": [
+            "好多|hao3 duo1"
+          ],
+          "text": "Im Gespräch, oft im Ausruf: 好多人！",
+          "cue": "viele, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Zeitungsartikel steht: Viele Hamburger trinken gern Tee.",
+          "answer": "许多|xu3 duo1",
+          "wrong": [
+            "好多|hao3 duo1"
+          ]
+        },
+        {
+          "text": "Lena ruft am Hafen: Wow, so viele Schiffe!",
+          "answer": "好多|hao3 duo1",
+          "wrong": [
+            "许多|xu3 duo1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gleich-identisch",
+      "de": "gleich",
+      "lines": [
+        {
+          "words": [
+            "相同|xiang1 tong2"
+          ],
+          "text": "Ganz gleich, ohne Unterschied, oft am Satzende: 我们的爱好相同。",
+          "cue": "identisch"
+        },
+        {
+          "words": [
+            "同样|tong2 yang4"
+          ],
+          "text": "Derselbe, ebenso, vor 的 + Nomen oder vor dem Verb: 她也问了同样的问题。",
+          "cue": "derselbe, ebenso"
+        },
+        {
+          "words": [
+            "一样|yi2 yang4"
+          ],
+          "text": "Im Gespräch, oft mit 跟: 我跟你一样。",
+          "cue": "genauso, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Zwei Wörter haben genau dieselbe Bedeutung.",
+          "answer": "相同|xiang1 tong2",
+          "wrong": [
+            "同样|tong2 yang4"
+          ]
+        },
+        {
+          "text": "Sport ist wichtig, und Schlaf ist ebenso wichtig.",
+          "answer": "同样|tong2 yang4",
+          "wrong": [
+            "相同|xiang1 tong2"
+          ]
+        },
+        {
+          "text": "Lena lacht: Ich bin genau wie du!",
+          "answer": "一样|yi2 yang4",
+          "wrong": [
+            "相同|xiang1 tong2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aber-jedoch",
+      "de": "aber",
+      "lines": [
+        {
+          "words": [
+            "却|que4"
+          ],
+          "text": "Steht nach dem Subjekt, nie am Satzanfang: 外面很冷，房间里却很暖和。",
+          "cue": "aber, nach dem Subjekt"
+        },
+        {
+          "words": [
+            "但是|dan4 shi4"
+          ],
+          "text": "Steht am Anfang des zweiten Satzteils, vor dem Subjekt.",
+          "cue": "aber, am Satzanfang"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Wort steht nach dem Subjekt: 丽娜是汉堡人，她 … 很少吃汉堡。",
+          "answer": "却|que4",
+          "wrong": [
+            "但是|dan4 shi4"
+          ]
+        },
+        {
+          "text": "Das Wort steht vor dem Subjekt: 丽娜是汉堡人， … 她很少吃汉堡。",
+          "answer": "但是|dan4 shi4",
+          "wrong": [
+            "却|que4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vertraut-kennen",
+      "de": "kennen",
+      "lines": [
+        {
+          "words": [
+            "熟悉|shu2 xi5"
+          ],
+          "text": "Gut kennen, vertraut sein, auch mit Orten und Arbeit: 我对这里不太熟悉。",
+          "cue": "gut kennen, vertraut"
+        },
+        {
+          "words": [
+            "认识|ren4 shi5"
+          ],
+          "text": "Kennen und kennenlernen, Menschen und Zeichen: 我认识他。",
+          "cue": "kennen, kennenlernen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi ist erst ein paar Tage in Hamburg. Die Stadt ist ihr noch nicht vertraut.",
+          "answer": "熟悉|shu2 xi5",
+          "wrong": [
+            "认识|ren4 shi5"
+          ]
+        },
+        {
+          "text": "Lenas Bruder fragt Xinyi: Kennst du Haoran?",
+          "answer": "认识|ren4 shi5",
+          "wrong": [
+            "熟悉|shu2 xi5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gewoehnlich",
+      "de": "normalerweise",
+      "lines": [
+        {
+          "words": [
+            "平常|ping2 chang2"
+          ],
+          "text": "Auch als Adjektiv „gewöhnlich, ganz normal“: 这在中国很平常。",
+          "cue": "auch: ganz normal"
+        },
+        {
+          "words": [
+            "平时|ping2 shi2"
+          ],
+          "text": "Nur als Zeitangabe „sonst, im Alltag“: 我平时七点起床。",
+          "cue": "sonst, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Diese Dinge sind in China ganz normal.",
+          "answer": "平常|ping2 chang2",
+          "wrong": [
+            "平时|ping2 shi2"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -822,6 +1520,159 @@
         "搬|ban1"
       ],
       "why": "搬 heißt „etwas Schweres an einen anderen Ort bringen“, auch umziehen (搬家); 提 „am Griff in der Hand tragen“."
+    },
+    {
+      "words": [
+        "家庭|jia1 ting2",
+        "家|jia1"
+      ],
+      "why": "家 ist das Zuhause (回家) und die Familie im Alltag (我家有四口人); 家庭 die Familie als Gemeinschaft (一个快乐的家庭)."
+    },
+    {
+      "words": [
+        "厚|hou4",
+        "胖|pang4"
+      ],
+      "why": "胖 sagt man von Menschen und Tieren (他有点儿胖); 厚 von Dingen wie Büchern, Kleidung und Schnee (很厚的毛衣)."
+    },
+    {
+      "words": [
+        "戴|dai4",
+        "搬|ban1"
+      ],
+      "why": "搬 heißt etwas Schweres wegtragen oder umziehen (搬家); 戴 trägt man am Körper: Mütze, Brille, Uhr."
+    },
+    {
+      "words": [
+        "提|ti2",
+        "戴|dai4"
+      ],
+      "why": "提 heißt in der Hand tragen (提箱子); 戴 trägt man am Körper: Mütze, Brille, Uhr."
+    },
+    {
+      "words": [
+        "葡萄酒|pu2 tao5 jiu3",
+        "酒|jiu3"
+      ],
+      "why": "酒 ist jedes alkoholische Getränk (喝酒); 葡萄酒 genau der Wein aus Trauben."
+    },
+    {
+      "words": [
+        "闻|wen2",
+        "听|ting1"
+      ],
+      "why": "闻 heißt im Alltag „riechen“ (闻起来很香); „hören“ ist eine alte Bedeutung, die nur in Wörtern wie 新闻 steckt. Hören heißt 听."
+    },
+    {
+      "words": [
+        "闻|wen2",
+        "听见|ting1 jian4"
+      ],
+      "why": "闻 heißt im Alltag „riechen“; „hören“ steckt nur noch in Wörtern wie 新闻. Etwas hören heißt 听见."
+    },
+    {
+      "words": [
+        "著名|zhu4 ming2",
+        "名|ming2"
+      ],
+      "why": "名 ist vor allem der Name (名字) und steckt in 有名; allein heißt „berühmt“ 著名 oder 有名."
+    },
+    {
+      "words": [
+        "美丽|mei3 li4",
+        "好|hao3"
+      ],
+      "why": "好 heißt vor allem „gut“; „schön“ im Sinn von hübsch heißt 美丽 oder 漂亮."
+    },
+    {
+      "words": [
+        "美丽|mei3 li4",
+        "好看|hao3 kan4"
+      ],
+      "why": "好看 heißt „sieht gut aus“, auch bei Filmen und Büchern (这本书很好看); 美丽 sagt man gehoben über Landschaften und Menschen."
+    },
+    {
+      "words": [
+        "拍|pai1",
+        "照相|zhao4 xiang4"
+      ],
+      "why": "照相 ist wie 拍照 schon vollständig und hat kein Objekt; 拍 braucht eines: 拍照片, 拍一张."
+    },
+    {
+      "words": [
+        "拍|pai1",
+        "照|zhao4"
+      ],
+      "why": "照 heißt vor allem „scheinen“ und steckt in 照片 und 照相; Fotos macht man im Alltag mit 拍: 拍照片."
+    },
+    {
+      "words": [
+        "城|cheng2",
+        "市|shi4"
+      ],
+      "why": "市 steht hinter Namen (北京市) und in Wörtern wie 超市; die Stadt als Ort heißt 城 oder 城市."
+    },
+    {
+      "words": [
+        "许多|xu3 duo1",
+        "多|duo1"
+      ],
+      "why": "多 heißt „viel“ und steht nach 很 (很多人); 许多 steht ohne 很 direkt vor dem Nomen (许多人)."
+    },
+    {
+      "words": [
+        "座|zuo4",
+        "楼|lou2"
+      ],
+      "why": "座 ist ein Zählwort für Gebäude, Berge und Brücken (一座桥); das Gebäude selbst heißt 楼."
+    },
+    {
+      "words": [
+        "座|zuo4",
+        "房子|fang2 zi5"
+      ],
+      "why": "座 ist ein Zählwort (一座房子); das Haus selbst heißt 房子."
+    },
+    {
+      "words": [
+        "相同|xiang1 tong2",
+        "同样|tong2 yang4",
+        "就|jiu4",
+        "快要|kuai4 yao4",
+        "马上|ma3 shang4"
+      ],
+      "why": "„Gleich“ im Sinn von „sofort, bald“ heißt 就, 快要 oder 马上; 相同 und 同样 heißen „gleich“ im Sinn von „identisch, ebenso“."
+    },
+    {
+      "words": [
+        "却|que4",
+        "可是|ke3 shi4",
+        "但|dan4",
+        "可|ke3"
+      ],
+      "why": "可是, 但 und 可 stehen wie 但是 am Anfang des zweiten Satzteils; 却 steht nach dem Subjekt."
+    },
+    {
+      "words": [
+        "熟悉|shu2 xi5",
+        "知道|zhi1 dao4",
+        "认得|ren4 de5"
+      ],
+      "why": "知道 heißt „wissen“ (我知道); 认得 „wiedererkennen“ (我认得这个字); 熟悉 „gut kennen, vertraut sein“ (我很熟悉这里)."
+    },
+    {
+      "words": [
+        "平常|ping2 chang2",
+        "简单|jian3 dan1"
+      ],
+      "why": "简单 heißt „einfach, nicht schwer“; 平常 „gewöhnlich, alltäglich“."
+    },
+    {
+      "words": [
+        "平常|ping2 chang2",
+        "一般|yi4 ban1"
+      ],
+      "why": "一般 heißt „in der Regel“ und auch „mittelmäßig“ (这个菜很一般); 平常 „im Alltag, sonst“ und „ganz normal“."
     }
   ],
   "examples": {
@@ -858,6 +1709,40 @@
     "乘车，乘飞机。": "Mit dem Auto fahren, fliegen.",
     "火车很快。": "Der Zug ist schnell.",
     "快走！": "Schnell, geh!",
-    "明天去汉堡，欣怡很兴奋。": "Morgen geht es nach Hamburg, Xinyi ist ganz aufgeregt."
+    "明天去汉堡，欣怡很兴奋。": "Morgen geht es nach Hamburg, Xinyi ist ganz aufgeregt.",
+    "他父亲是医生。": "Sein Vater ist Arzt.",
+    "丽娜的母亲是老师。": "Lenas Mutter ist Lehrerin.",
+    "这是一个很快乐的家庭。": "Das ist eine sehr fröhliche Familie.",
+    "这个孩子很有礼貌。": "Dieses Kind ist sehr höflich.",
+    "别客气！": "Keine Ursache!",
+    "北京的冬天很寒冷。": "Der Winter in Peking ist eisig.",
+    "今天真冷！": "Heute ist es wirklich kalt!",
+    "他吹了一下热茶。": "Er hat kurz auf den heißen Tee gepustet.",
+    "外面刮风了。": "Draußen ist Wind aufgekommen.",
+    "房间里很暖和。": "Im Zimmer ist es schön warm.",
+    "今天太热了。": "Heute ist es zu heiß.",
+    "她每天戴帽子。": "Sie trägt jeden Tag eine Mütze.",
+    "这个菜味道很好。": "Dieses Gericht schmeckt sehr gut.",
+    "这个蛋糕有咖啡味。": "Dieser Kuchen schmeckt nach Kaffee.",
+    "好香！": "Das riecht gut!",
+    "这个菜很好吃。": "Dieses Gericht ist sehr lecker.",
+    "这是一个著名的景点。": "Das ist eine berühmte Sehenswürdigkeit.",
+    "这个饭馆很有名。": "Dieses Restaurant ist sehr bekannt.",
+    "汉堡是一个美丽的城市。": "Hamburg ist eine schöne Stadt.",
+    "你的衣服真漂亮！": "Deine Kleidung ist wirklich hübsch!",
+    "你帮我拍一张吧。": "Mach doch bitte ein Foto von mir.",
+    "这里不能拍照。": "Hier darf man nicht fotografieren.",
+    "周末城里人很多。": "Am Wochenende ist in der Stadt viel los.",
+    "汉堡是一个大城市。": "Hamburg ist eine große Stadt.",
+    "许多人在河边拍照。": "Viele Leute fotografieren am Fluss.",
+    "好多人！": "So viele Leute!",
+    "我们的爱好相同。": "Wir haben dieselben Hobbys.",
+    "她也问了同样的问题。": "Sie hat dieselbe Frage auch gestellt.",
+    "我跟你一样。": "Mir geht es genauso wie dir.",
+    "外面很冷，房间里却很暖和。": "Draußen ist es kalt, drinnen dagegen schön warm.",
+    "我对这里不太熟悉。": "Hier kenne ich mich nicht so gut aus.",
+    "我认识他。": "Ich kenne ihn.",
+    "这在中国很平常。": "Das ist in China ganz normal.",
+    "我平时七点起床。": "An normalen Tagen stehe ich um sieben auf."
   }
 }
