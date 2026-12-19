@@ -97,7 +97,7 @@
     cancelAnimationFrame(drawing)
     node.querySelector(':scope > .morph-skin')?.remove()
     node.parentElement?.querySelector(':scope > .genie')?.remove()
-    const set = inRow ? FOLD : SOFT
+    const set = springsFor(node)
     const spring = out ? set.out : set.in
     const win = node.getBoundingClientRect()
     const own = getComputedStyle(node)
@@ -123,10 +123,30 @@
     const mix = (a: string, b: string, t: number) => `color-mix(in srgb, ${a} ${round(100 - t * 100)}%, ${b})`
     path.setAttribute('stroke-width', own.borderTopWidth)
     // der Schatten des Fensters wandert mit der Form und vergeht, während sie zum Knopf wird
-    const shade = document.createElementNS(svgNs, 'path')
-    shade.setAttribute('fill', own.backgroundColor)
-    shade.style.filter = dropShadow(own.boxShadow)
-    svg.append(shade, path)
+    // Der Schatten wird klein auf einer Leinwand gezeichnet und vergrößert: Als Filter an der SVG-Form rechnete der
+    // Prozessor ihn in jedem Bild in voller Größe neu. Das war der größte Teil der Arbeit, große Fenster ruckelten
+    const shade = document.createElement('canvas')
+    shade.width = Math.ceil(innerWidth * SHADE_SCALE)
+    shade.height = Math.ceil(innerHeight * SHADE_SCALE)
+    Object.assign(shade.style, { position: 'absolute', left: '0', top: '0', width: `${innerWidth}px`, height: `${innerHeight}px` })
+    const pen = shade.getContext('2d')
+    const casts = shadowsOf(own.boxShadow)
+    const cast = (d: string) => {
+      if (!pen) return
+      pen.setTransform(1, 0, 0, 1, 0, 0)
+      pen.clearRect(0, 0, shade.width, shade.height)
+      const form = new Path2D(d)
+      // die Form selbst liegt weit links außerhalb, nur ihr Schatten fällt auf die Leinwand
+      pen.setTransform(SHADE_SCALE, 0, 0, SHADE_SCALE, -FAR * SHADE_SCALE, 0)
+      for (const c of casts) {
+        pen.shadowColor = c.color
+        pen.shadowBlur = c.blur * SHADE_SCALE
+        pen.shadowOffsetX = (c.x + FAR) * SHADE_SCALE
+        pen.shadowOffsetY = c.y * SHADE_SCALE
+        pen.fill(form)
+      }
+    }
+    svg.append(path)
     // der Inhalt: eine Kopie des Fensters ohne eigene Fläche
     const copy = node.cloneNode(true) as HTMLElement
     copy.removeAttribute('role')
@@ -135,8 +155,8 @@
     Object.assign(copy.style, {
       position: 'absolute',
       inset: 'auto',
-      left: `${win.left}px`,
-      top: `${win.top}px`,
+      left: '0',
+      top: '0',
       width: `${win.width}px`,
       height: `${win.height}px`,
       maxHeight: 'none',
@@ -168,7 +188,7 @@
       opacity: '1',
       display: '',
     })
-    layer.append(svg, copy, label)
+    layer.append(shade, svg, label)
     node.parentElement?.append(layer)
 
     const bottomSpring = out ? set.outBottom : set.inBottom
@@ -190,7 +210,9 @@
     const lag = trail(closed, total / steps)
     const landed = Math.max(1, landIndex(closed, out), landIndex(closedBottom, out))
     const inner = closed.map((c, i) => {
-      const gap = out ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
+      // außerhalb einer Wackelreihe geht der Inhalt genau mit der Form: eilte er voraus, bliebe eine große leere Fläche
+      // stehen, die hell aufblitzt
+      const gap = out && slides ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
       return Math.min(1, c + gap)
     })
     // wie weit die ganze Form zu ist, an ihrer Lage gemessen: die Kante, die noch am weitesten weg ist, zählt. Erst wenn auch die Unterkante am
@@ -220,13 +242,28 @@
     // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
     // ragte über ihren Rand
     const bands = Array.from({ length: BANDS }, (_, b) => {
-      const band = b ? (copy.cloneNode(true) as HTMLElement) : copy
-      const y0 = (win.height * b) / BANDS
-      const y1 = (win.height * (b + 1)) / BANDS
+      // Jedes Band ist ein Streifen, der nur seinen Teil der Kopie zeigt. Er wird auf seine eigene Größe gerastert:
+      // Als ganze, beschnittene Kopie rasterte jedes Band das ganze Fenster, bei großen Fenstern mit Bildern
+      // (Rollen) kam das Zeichnen nicht mehr mit. Der Drehpunkt bleibt die obere linke Ecke des Fensters, so
+      // rechnet jedes Band wie das ganze Fenster
       // die Bänder überlappen um einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint
-      band.style.clipPath = `inset(${Math.max(0, y0 - 0.5)}px 0 ${Math.max(0, win.height - y1 - 0.5)}px 0)`
-      band.style.willChange = 'transform, opacity'
-      if (b) label.before(band)
+      const y0 = Math.max(0, (win.height * b) / BANDS - 0.5)
+      const y1 = Math.min(win.height, (win.height * (b + 1)) / BANDS + 0.5)
+      const band = document.createElement('div')
+      Object.assign(band.style, {
+        position: 'absolute',
+        left: `${win.left}px`,
+        top: `${win.top + y0}px`,
+        width: `${win.width}px`,
+        height: `${y1 - y0}px`,
+        overflow: 'hidden',
+        transformOrigin: `0 ${-y0}px`,
+        willChange: 'transform, opacity',
+      })
+      const part = b ? (copy.cloneNode(true) as HTMLElement) : copy
+      part.style.top = `${-y0}px`
+      band.append(part)
+      label.before(band)
       const frames = inside.map((fi, i) => {
         // nie über die sichtbare Form hinaus: oben, unten und an jeder Seite gilt die engere der beiden Formen
         const f = shapes[i]
@@ -252,7 +289,7 @@
     // Ein einzelner Knopf liegt oft weit vom Fenster (am Handy unten) und ist so breit wie es: Dort vergeht der Inhalt
     // erst, wenn die ganze Form klein wird, sonst bliebe eine leere Fläche stehen
     const fades = inner.map((c, i) =>
-      String(round(out ? (inRow ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(whole[i], 0.55, 0.85)) : 1 - ramp(c, 0.82, 0.97))),
+      String(round(out ? (slides ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(whole[i], 0.55, 0.85)) : 1 - ramp(c, 0.82, 0.97))),
     )
     const labels = whole.map((c) => ({ transform: `scale(${round(0.6 + 0.4 * ramp(c, 0.6, 1))})`, opacity: String(round(ramp(c, 0.8, 0.98))) }))
     label.style.willChange = 'transform, opacity'
@@ -260,9 +297,12 @@
     const paintAt = (k: number) => {
       const t = ramp(whole[k], 0.5, 1)
       path.setAttribute('d', paths[k])
-      shade.setAttribute('d', paths[k])
+      if (shade.style.opacity !== '0') cast(paths[k])
       // sobald das echte Fenster darunter liegt, wirft es den Schatten selbst (sonst läge er kurz doppelt)
-      shade.style.opacity = k >= shadeOff ? '0' : String(round(1 - ramp(whole[k], 0.4, 0.95)))
+      shade.style.opacity = k >= shadeOff ? '0' : String(round(inRow ? 1 - ramp(whole[k], 0.4, 0.95) : 1 - smooth(ramp(whole[k], 0.15, 0.9))))
+      // Rand und Schatten kommen außerhalb einer Reihe erst allmählich, wenn die Form schon Fenster ist: Eine helle
+      // Randlinie hob sich sonst gleich am Knopf hart von einer farbigen Fläche ab
+      if (!slides) path.style.strokeOpacity = String(round(1 - smooth(ramp(whole[k], 0.1, 0.65))))
       path.style.fill = mix(own.backgroundColor, fill, t)
       path.style.stroke = mix(own.borderTopColor, edge, t)
       for (const { band, frames } of bands) {
@@ -348,17 +388,23 @@
   }
   const smooth = (x: number) => x * x * (3 - 2 * x)
   /** box-shadow (auch mehrere Lagen) als filter: drop-shadow, für Flächen ohne Kasten */
-  function dropShadow(box: string) {
-    if (!box || box === 'none') return ''
+  /** Größe der Leinwand für den Schatten im Fenster-Morph, gemessen am Bildschirm (er ist ohnehin weich) */
+  const SHADE_SCALE = 0.5
+  /** so weit links außerhalb liegt die Form, deren Schatten auf die Leinwand fällt */
+  const FAR = 20000
+  /** die Schatten eines box-shadow einzeln: Versatz, Weichheit, Farbe */
+  function shadowsOf(box: string) {
+    if (!box || box === 'none') return []
     return box
       .split(/,(?![^(]*\))/)
+      .filter((layer) => !/\binset\b/.test(layer))
       .map((layer) => {
         const color = layer.match(/(rgba?|hsla?|color|oklch|lab)\([^)]*\)|#[0-9a-f]+/i)?.[0] ?? 'rgb(0 0 0 / 0.2)'
-        const [x = '0px', y = '0px', blur = '0px'] = layer.replace(color, '').trim().split(/\s+/)
-        return `drop-shadow(${x} ${y} ${blur} ${color})`
+        const [x = 0, y = 0, blur = 0] = layer.replace(color, '').trim().split(/\s+/).map((v) => parseFloat(v) || 0)
+        return { x, y, blur, color }
       })
-      .join(' ')
   }
+
   /** wann das Fenster beim Schließen ganz im Knopf ist: wenn beide Kanten zum ersten Mal angekommen sind */
   function foldArrival(set: { out: Spring; outBottom: Spring } = FOLD) {
     const a = arrival(set.out)
@@ -489,24 +535,47 @@
     const end = sp.ease(p)
     return { ms: Math.round(sp.ms * p), ease: (x) => (x >= 1 ? 1 : Math.min(1, sp.ease(x * p) / end)) }
   }
-  const FOLD = {
-    in: springOf(0.45, 0.25),
-    out: trimmed(springOf(0.3, 0)),
-    /** die Unterkante des Fensters läuft weicher und schwingt mehr nach als die Oberkante */
-    inBottom: springOf(0.52, 0.32),
-    outBottom: trimmed(springOf(0.34, 0)),
-    slide: springOf(0.42, 0.35),
-  }  /**
+  /** Federn als [Dauer, Nachschwingen]: herein, hinaus, Unterkante herein, Unterkante hinaus */
+  type Raw = readonly (readonly [number, number])[]
+  const FOLD_RAW: Raw = [[0.45, 0.25], [0.3, 0], [0.52, 0.32], [0.34, 0]]
+  /** die Federn eines Satzes, um `k` gedehnt */
+  function springSet([i, o, ib, ob]: Raw, k = 1) {
+    return {
+      in: springOf(i[0] * k, i[1]),
+      out: trimmed(springOf(o[0] * k, o[1])),
+      inBottom: springOf(ib[0] * k, ib[1]),
+      outBottom: trimmed(springOf(ob[0] * k, ob[1])),
+    }
+  }
+  /** die Unterkante des Fensters läuft weicher und schwingt mehr nach als die Oberkante */
+  const FOLD = { ...springSet(FOLD_RAW), slide: springOf(0.42, 0.35) }
+  /**
    * Fenster aus Listenzeilen laufen weicher: wenig Überschwingen, etwas längere Federn, damit Form, Inhalt und das
    * Nachrücken der Liste als eine ruhige Bewegung wirken
    */
-  const SOFT = {
-    in: springOf(0.5, 0.18),
-    out: trimmed(springOf(0.36, 0)),
-    inBottom: springOf(0.56, 0.22),
-    outBottom: trimmed(springOf(0.4, 0)),
-  }
+  const SOFT_RAW: Raw = [[0.5, 0.18], [0.36, 0], [0.56, 0.22], [0.4, 0]]
+  const SOFT = springSet(SOFT_RAW)
 
+  /**
+   * Große Fenster laufen mit länger gedehnten Federn: Bei gleicher Dauer legten sie je Bild viel mehr Weg zurück als die
+   * kleinen Fenster der Kopfzeile und wirkten ruckelig, als liefen sie mit weniger Bildern. So bleibt der Weg je Bild
+   * ähnlich (wie bei Apple: Großes bewegt sich gemächlicher). Kopfzeile und kleine Fenster bleiben unverändert
+   */
+  const SIZE_REF = 640
+  const SIZE_MAX = 1.4
+  const sizedSets = new Map<string, typeof SOFT>()
+  function sized(raw: Raw, k: number) {
+    const key = `${raw === FOLD_RAW ? 'fold' : 'soft'}${k}`
+    let set = sizedSets.get(key)
+    if (!set) sizedSets.set(key, (set = springSet(raw, k)))
+    return set
+  }
+  /** die Federn für das Fenster `node`: die Reihe der Kopfzeile wie immer, sonst nach Größe gedehnt */
+  function springsFor(node: HTMLElement) {
+    if (slides) return FOLD
+    const k = Math.round(Math.min(SIZE_MAX, Math.max(1, Math.sqrt(Math.hypot(node.offsetWidth, node.offsetHeight) / SIZE_REF))) * 20) / 20
+    return k === 1 ? (inRow ? FOLD : SOFT) : sized(inRow ? FOLD_RAW : SOFT_RAW, k)
+  }
   let folding = false
   /** so viel der Verformung macht die Schrift mit; den Rest trägt nur die Form */
   const TEXT_GIVE = 0.3
@@ -693,6 +762,7 @@
   }
   /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen als Feder-Kette in seine Lücke (slideRow) */
   let inRow = false
+  let slides = false
   /**
    * Eine Zeile, die zum Fenster wird, gibt ihren Platz frei: Ihr Außenabstand wird weich negativ, so rückt alles danach
    * in einem Stück nach, auch der Rest der Seite. Das beginnt mit dem Lösen der Form und läuft etwas länger als sie,
@@ -705,7 +775,10 @@
     return Array.from({ length: n + 1 }, (_, i) => ({ marginBottom: `${round(from + (to - from) * sp.ease(i / n))}px` }))
   }
   function closeGap(o: HTMLElement) {
-    if (o.closest('.header')) return
+    // nur Zeilen einer Liste untereinander; andere Knöpfe (etwa im Kopf der Rolle) lassen ihren Platz stehen, sonst
+    // verrutscht alles um sie herum
+    const p = o.parentElement && getComputedStyle(o.parentElement)
+    if (!o.classList.contains('list-item') || o.closest('.header') || (p && /flex/.test(p.display) && p.flexDirection.startsWith('row'))) return
     const size = o.offsetHeight + (parseFloat(getComputedStyle(o.parentElement ?? o).rowGap) || 0)
     const base = parseFloat(getComputedStyle(o).marginBottom) || 0
     const anim = o.animate(marginFrames(GAP.close, base, base - size), {
@@ -730,7 +803,9 @@
     origin = opener()
     // jeder Knopf wird ganz zu seinem Fenster und fließt beim Schließen wieder hinein
     folding = !!origin && !still()
-    inRow = !!origin?.closest('[data-fold]')
+    // `data-flask`: fließt wie die Knöpfe einer Reihe aus dem Knopf, ohne dass die Nachbarn nachrücken
+    inRow = !!origin?.closest('[data-fold], [data-flask]')
+    slides = !!origin?.closest('[data-fold]')
     if (origin) {
       place(node, origin)
       float(node, origin)
@@ -739,7 +814,8 @@
       const t = morph(node, origin, false, true)
       const o = origin
       clearTimeout(shown)
-      if (inRow) slideRow(o, () => (o.style.display = 'none'))
+      if (slides) slideRow(o, () => (o.style.display = 'none'))
+      else if (inRow) o.style.opacity = '0'
       // Eine Zeile bleibt als leerer Platz in der Liste stehen (nichts rückt nach), bis das Fenster zurückfließt
       else {
         o.style.opacity = '0'
@@ -752,7 +828,7 @@
     return enter(node, { y: 16, scale: 0.92 })
   }
   function go(node: HTMLElement) {
-    if (folding && origin?.isConnected && inRow) {
+    if (folding && origin?.isConnected && slides) {
       const o = origin
       const land = foldArrival()
       const box = slideRow(o, () => (o.style.display = ''), { landing: land.ms, rate: land.rate, width: node.offsetWidth })
@@ -760,7 +836,7 @@
     }
     if (folding && origin?.isConnected) {
       // die Zeile kommt zurück, wenn die Fläche zu ihr geworden ist (funnel); ihr Platz öffnet sich bis dahin
-      openGap(foldArrival(SOFT).ms)
+      openGap(foldArrival(springsFor(node)).ms)
       const b = origin.getBoundingClientRect()
       if (b.width && b.bottom > 0 && b.top < innerHeight) return morph(node, origin, true, true)
     }

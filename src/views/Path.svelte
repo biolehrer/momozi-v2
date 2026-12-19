@@ -1192,7 +1192,7 @@
         aria-label={prevLocked ? `Rolle ${viewIndex} ansehen, noch gesperrt` : 'Vorige Rolle'}
         onclick={() => openRoll(prevUnit)}><Icon name="back" size={24} /></button
       >
-      <button class="rtitle" aria-haspopup="dialog" aria-label="Alle Rollen zeigen" onclick={() => (shelf = true)}>
+      <button class="rtitle" data-flask aria-haspopup="dialog" aria-label="Alle Rollen zeigen" onclick={() => (shelf = true)}>
         <span class="useal"><RollSeal hanzi={hanziOf(view)} sealed={isSealed} /></span>
         <span class="rtext">
           <span class="rkicker">Einheit {view.number} · Rolle {viewIndex + 1} von {shownUnits.length}</span>
