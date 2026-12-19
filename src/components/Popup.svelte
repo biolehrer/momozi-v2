@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { WAVE, edgesOf, heightFor, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, GLASS, FLASK, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, GLASS, FLASK, inertia, stretchShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -196,15 +196,24 @@
     // Knöpfe einer Reihe: Flasche (das Fenster hängt darunter); jede andere Zeile gleitet als Glasstück zum Fenster
     const flask = inRow ? FLASK : GLASS
     const shapeAt = (c: number, cb: number) => funnelShapeFrom(c, win, btn, winRadius, btnRadius, cb, flask)
-    const shapes = closed.map((c, i) => shapeAt(c, closedBottom[i]))
-    const whole = shapes.map((f) => shapeClosed(f, win, btn))
+    const plain = closed.map((c, i) => shapeAt(c, closedBottom[i]))
+    const whole = plain.map((f) => shapeClosed(f, win, btn))
+    // Listenzeilen: Die Form ist träge wie ein Tropfen (länger im Lauf, kurzes Zurückfedern beim Anhalten). Am Knopf
+    // ist sie wieder genau der Knopf, damit die Übergabe sitzt
+    const drip = inRow
+      ? plain.map(() => 0)
+      : inertia(
+          plain.map((f) => (f.top + f.bottom) / 2),
+          total / steps,
+        ).map((d, i) => d * (1 - ramp(whole[i], 0.8, 1)))
+    const shapes = plain.map((f, i) => stretchShape(f, drip[i]))
     const paths = shapes.map((f) => funnelPath(f))
     const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
     // Der Inhalt verformt sich mit der Form: in waagerechte Bänder geschnitten, jedes so breit wie die Form auf seiner
     // Höhe (oben schmal wie der Hals, unten breit). Ein starres Rechteck ragte oben seitlich aus der Form heraus
     // so weit bleibt der Inhalt seitlich vom Rand der Form weg (ihr Rand selbst)
     const inset = parseFloat(own.borderTopWidth) || 0
-    const inside = inner.map((c, i) => shapeAt(c, Math.max(c, closedBottom[i])))
+    const inside = inner.map((c, i) => stretchShape(shapeAt(c, Math.max(c, closedBottom[i])), drip[i]))
     // Alles in der Ebene (Form, Inhalt, Beschriftung) wird im selben Bild aus demselben Schritt gezeichnet. Liefe der
     // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
     // ragte über ihren Rand
@@ -267,7 +276,7 @@
     // übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide Animationen laufen
     // auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
     from.style.opacity = ''
-    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed, closedBottom)) / steps)
+    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed.map((c, i) => Math.max(Math.abs(c), Math.abs(drip[i]))), closedBottom)) / steps)
     const swap = (a: number, b: number, at = handoff) => [
       { opacity: a, offset: 0 },
       { opacity: a, offset: at },

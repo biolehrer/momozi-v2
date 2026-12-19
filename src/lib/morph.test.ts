@@ -9,6 +9,8 @@ import {
   funnelShape,
   funnelShapeFrom,
   GLASS,
+  inertia,
+  stretchShape,
   morphAt,
   morphStart,
   BUTTON_DIM,
@@ -196,5 +198,39 @@ describe('funnelShapeFrom (Fenster über oder unter dem Knopf)', () => {
   it('rechnet bei einem Fenster darunter wie funnelShape', () => {
     const below = { left: 40, top: 600, width: 310, height: 200 }
     expect(funnelShapeFrom(0.4, below, btn, 20, 16)).toEqual(funnelShape(0.4, below, btn, 20, 16))
+  })
+})
+
+describe('inertia und stretchShape (Tropfen)', () => {
+  it('dehnt im Lauf, federt beim Anhalten gestaucht zurück und kommt zur Ruhe', () => {
+    // 60 Schritte zu 4 ms mit 2 px/ms, dann 200 Schritte still
+    const centers = Array.from({ length: 260 }, (_, i) => Math.min(i, 60) * 8)
+    const d = inertia(centers, 4)
+    expect(Math.max(...d.slice(0, 61))).toBeGreaterThan(0.08)
+    expect(Math.min(...d.slice(60))).toBeLessThan(0)
+    expect(Math.abs(d.at(-1)!)).toBeLessThan(0.005)
+  })
+
+  it('bleibt in den Grenzen', () => {
+    const d = inertia(
+      Array.from({ length: 100 }, (_, i) => i * 400),
+      4,
+    )
+    expect(Math.max(...d.map(Math.abs))).toBeLessThanOrEqual(0.18)
+  })
+
+  it('dehnt um die Mitte und macht die Form schmaler', () => {
+    const f = funnelShape(
+      0,
+      { left: 0, top: 100, width: 200, height: 100 },
+      { left: 0, top: 0, width: 50, height: 20 },
+      10,
+      10,
+    )
+    const g = stretchShape(f, 0.2)
+    expect((g.top + g.bottom) / 2).toBeCloseTo(150)
+    expect(g.bottom - g.top).toBeCloseTo(120)
+    expect(g.topWidth).toBeLessThan(200)
+    expect(stretchShape(f, 0)).toBe(f)
   })
 })

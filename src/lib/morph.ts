@@ -181,6 +181,37 @@ export function funnelShapeFrom(
   }
 }
 
+/**
+ * Trägheit der Form wie bei einem Tropfen: Solange sie schnell läuft, wird sie in Laufrichtung (senkrecht) länger und
+ * quer dazu schmaler; hält sie an, federt sie kurz zurück (etwas gestaucht) und kommt zur Ruhe. `gain`: Dehnung je
+ * px/ms, `max`: höchste Dehnung, `response`/`damping`: Feder, mit der die Dehnung dem Tempo folgt.
+ */
+export const INERTIA = { gain: 0.07, max: 0.18, response: 0.2, damping: 0.45 }
+
+/** Dehnung je Schritt aus der Lage der Mitte je Schritt (`dt` ms Abstand); positiv länger, negativ gestaucht */
+export function inertia(centers: number[], dt: number, o = INERTIA): number[] {
+  const k = ((2 * Math.PI) / o.response) ** 2 / 1e6
+  const c = (4 * Math.PI * o.damping) / o.response / 1e3
+  let x = 0
+  let v = 0
+  return centers.map((y, i) => {
+    const speed = i ? Math.abs(y - centers[i - 1]) / dt : 0
+    const target = Math.min(o.max, o.gain * speed)
+    v += (-k * (x - target) - c * v) * dt
+    x += v * dt
+    return Math.max(-o.max, Math.min(o.max, x))
+  })
+}
+
+/** die Form um ihre Mitte gedehnt (`s` > 0 länger und schmaler, < 0 kürzer und breiter), Fläche etwa gleich */
+export function stretchShape(f: FunnelShape, s: number): FunnelShape {
+  if (!s) return f
+  const mid = (f.top + f.bottom) / 2
+  const half = ((f.bottom - f.top) / 2) * (1 + s)
+  const q = 1 / Math.sqrt(1 + s)
+  return { ...f, top: mid - half, bottom: mid + half, topWidth: f.topWidth * q, bottomWidth: f.bottomWidth * q }
+}
+
 /** wie weit die Form vom Fenster (0) zum Knopf (1) ist: die Kante oder Breite, die noch am weitesten weg ist */
 export function shapeClosed(f: FunnelShape, win: Box, btn: Box) {
   const part = (now: number, from: number, to: number) => (Math.abs(to - from) < 0.5 ? 1 : (now - from) / (to - from))
