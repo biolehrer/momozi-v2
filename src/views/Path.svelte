@@ -66,7 +66,6 @@
   import Header from '../components/Header.svelte'
   import Facts from '../components/Facts.svelte'
   import Icon from '../components/Icon.svelte'
-  import PullDrop from '../components/PullDrop.svelte'
   import RollNumber from '../components/RollNumber.svelte'
   import RollSeal from '../components/RollSeal.svelte'
   import PartRing from '../components/PartRing.svelte'
@@ -112,9 +111,8 @@
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
   import { BOUNCY, CALM, SNAPPY, cssEase, enter, leave, spring } from '../lib/motion'
-  import { PULL_GUARD, ROD_W, centerOn, fingerSpeed, pullCalm, pullReady, pullRested, rollPull, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
+  import { ROD_W, centerOn, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
-  import { haptic } from '../lib/haptics'
   import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
   const data = course.data!
@@ -723,18 +721,6 @@
   // ---------- Ziehen mit der Maus, Mausrad ----------
 
   let drag: { x: number; s: number; moved: boolean } | null = null
-  /**
-   * Am Ende der Rolle weiterziehen (am Anfang zurück): ein Zeichen am Rand wächst mit dem Weg, und ist er weit genug,
-   * geht es beim Loslassen zur nächsten (vorigen) Rolle wie mit dem Pfeil oben (lib/path/roll.ts, rollPull)
-   */
-  let pullFrom: { x: number; y: number; atStart: boolean; atEnd: boolean } | null = null
-  let pull = $state<{ dir: -1 | 0 | 1; share: number; ready: boolean }>({ dir: 0, share: 0, ready: false })
-  /** gegen versehentliches Weiterblättern (PULL_GUARD): letzter Scroll, Fingerpunkte, seit wann ruhig weit genug */
-  let lastScroll = 0
-  let trail: { t: number; x: number }[] = []
-  let calm: number | null = null
-  let calmTimer = 0
-  const pullUnit = (dir: number) => (dir === 1 ? nextUnit : dir === -1 ? prevUnit : undefined)
   let dragged = false
   function rollInput(el: HTMLElement) {
     const down = (e: PointerEvent) => {
@@ -765,68 +751,8 @@
       placeNotch()
     })
     resize.observe(el)
-    const touchStart = (e: TouchEvent) => {
-      pullFrom = null
-      if (e.touches.length !== 1 || busy) return
-      const max = el.scrollWidth - el.clientWidth
-      // wer die Rolle gerade erst an den Rand gewischt hat (oder sie noch gleitet), blättert nicht gleich weiter
-      const now = performance.now()
-      const rested = pullRested(lastScroll, now)
-      pullFrom = {
-        x: e.touches[0].clientX,
-        y: e.touches[0].clientY,
-        atStart: rested && el.scrollLeft <= 1,
-        atEnd: rested && el.scrollLeft >= max - 1,
-      }
-      trail = [{ t: now, x: e.touches[0].clientX }]
-      calm = null
-    }
-    const scroll = () => {
-      if (!pullFrom) lastScroll = performance.now()
-    }
-    /** „Loslassen“ erst nach kurzem ruhigem Halten; hält der Finger still, kommen keine Ereignisse, darum ein Wecker */
-    const settle = (share: number, speed: number, now: number) => {
-      calm = pullCalm(calm, share, speed, now)
-      const ready = pullReady(calm, now)
-      clearTimeout(calmTimer)
-      // noch nicht so weit (Halten) oder zu schnell: nachsehen, sobald der Finger ruht, auch ohne neue Ereignisse
-      if (share >= 1 && !ready)
-        calmTimer = window.setTimeout(() => {
-          if (pullFrom && pull.dir) settle(pull.share, fingerSpeed(trail, performance.now()), performance.now())
-        }, calm === null ? 90 : calm + PULL_GUARD.hold - now + 5)
-      if (ready && !pull.ready) haptic('tap')
-      if (ready !== pull.ready) pull = { ...pull, ready }
-    }
-    const touchMove = (e: TouchEvent) => {
-      if (!pullFrom) return
-      const dx = e.touches[0].clientX - pullFrom.x
-      const r = rollPull(dx, pullFrom.atStart, pullFrom.atEnd)
-      // nur ein deutlich waagerechter Zug zählt
-      const flat = Math.abs(dx) > 1.5 * Math.abs(e.touches[0].clientY - pullFrom.y)
-      const next = pullUnit(r.dir) && flat ? r : { dir: 0 as const, share: 0 }
-      const now = performance.now()
-      trail.push({ t: now, x: e.touches[0].clientX })
-      if (trail.length > 12) trail.shift()
-      pull = { ...next, ready: pull.ready && next.share >= 1 }
-      settle(next.share, fingerSpeed(trail, now), now)
-    }
-    const touchEnd = () => {
-      const r = pull
-      // im vollen Schwung losgelassen: das war ein Wisch, kein Ziehen
-      const flung = Math.abs(fingerSpeed(trail, performance.now())) >= PULL_GUARD.flick
-      pullFrom = null
-      clearTimeout(calmTimer)
-      calm = null
-      pull = { dir: 0, share: 0, ready: false }
-      if (r.ready && !flung) openRoll(pullUnit(r.dir))
-    }
     // Rand federt am Handy wie unter iOS (dort tut es der Browser selbst)
     const unBounce = sideBounce(el, () => paper, () => busy)
-    el.addEventListener('scroll', scroll, { passive: true })
-    el.addEventListener('touchstart', touchStart, { passive: true })
-    el.addEventListener('touchmove', touchMove, { passive: true })
-    el.addEventListener('touchend', touchEnd)
-    el.addEventListener('touchcancel', touchEnd)
     el.addEventListener('pointerdown', down)
     el.addEventListener('wheel', wheel, { passive: false })
     window.addEventListener('pointermove', move)
@@ -834,12 +760,6 @@
     return () => {
       unBounce()
       resize.disconnect()
-      clearTimeout(calmTimer)
-      el.removeEventListener('scroll', scroll)
-      el.removeEventListener('touchstart', touchStart)
-      el.removeEventListener('touchmove', touchMove)
-      el.removeEventListener('touchend', touchEnd)
-      el.removeEventListener('touchcancel', touchEnd)
       el.removeEventListener('pointerdown', down)
       el.removeEventListener('wheel', wheel)
       window.removeEventListener('pointermove', move)
@@ -1305,7 +1225,6 @@
 
     <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
     <div class="wrap tint {unitHue(view.number, view.level)}" class:mastered={isMastered && !(painting && view.id === paintUnit)}>
-      <PullDrop dir={pull.dir} share={pull.share} ready={pull.ready} />
       <div class="strip" class:busy bind:this={strip} {@attach rollInput} onscroll={placeNotch}>
         <i class="pad"></i>
         {#if layout && scenery}
