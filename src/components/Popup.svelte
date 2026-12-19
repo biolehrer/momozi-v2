@@ -97,7 +97,7 @@
     cancelAnimationFrame(drawing)
     node.querySelector(':scope > .morph-skin')?.remove()
     node.parentElement?.querySelector(':scope > .genie')?.remove()
-    const set = inRow ? FOLD : SOFT
+    const set = springsFor(node)
     const spring = out ? set.out : set.in
     const win = node.getBoundingClientRect()
     const own = getComputedStyle(node)
@@ -535,24 +535,47 @@
     const end = sp.ease(p)
     return { ms: Math.round(sp.ms * p), ease: (x) => (x >= 1 ? 1 : Math.min(1, sp.ease(x * p) / end)) }
   }
-  const FOLD = {
-    in: springOf(0.45, 0.25),
-    out: trimmed(springOf(0.3, 0)),
-    /** die Unterkante des Fensters läuft weicher und schwingt mehr nach als die Oberkante */
-    inBottom: springOf(0.52, 0.32),
-    outBottom: trimmed(springOf(0.34, 0)),
-    slide: springOf(0.42, 0.35),
-  }  /**
+  /** Federn als [Dauer, Nachschwingen]: herein, hinaus, Unterkante herein, Unterkante hinaus */
+  type Raw = readonly (readonly [number, number])[]
+  const FOLD_RAW: Raw = [[0.45, 0.25], [0.3, 0], [0.52, 0.32], [0.34, 0]]
+  /** die Federn eines Satzes, um `k` gedehnt */
+  function springSet([i, o, ib, ob]: Raw, k = 1) {
+    return {
+      in: springOf(i[0] * k, i[1]),
+      out: trimmed(springOf(o[0] * k, o[1])),
+      inBottom: springOf(ib[0] * k, ib[1]),
+      outBottom: trimmed(springOf(ob[0] * k, ob[1])),
+    }
+  }
+  /** die Unterkante des Fensters läuft weicher und schwingt mehr nach als die Oberkante */
+  const FOLD = { ...springSet(FOLD_RAW), slide: springOf(0.42, 0.35) }
+  /**
    * Fenster aus Listenzeilen laufen weicher: wenig Überschwingen, etwas längere Federn, damit Form, Inhalt und das
    * Nachrücken der Liste als eine ruhige Bewegung wirken
    */
-  const SOFT = {
-    in: springOf(0.5, 0.18),
-    out: trimmed(springOf(0.36, 0)),
-    inBottom: springOf(0.56, 0.22),
-    outBottom: trimmed(springOf(0.4, 0)),
-  }
+  const SOFT_RAW: Raw = [[0.5, 0.18], [0.36, 0], [0.56, 0.22], [0.4, 0]]
+  const SOFT = springSet(SOFT_RAW)
 
+  /**
+   * Große Fenster laufen mit länger gedehnten Federn: Bei gleicher Dauer legten sie je Bild viel mehr Weg zurück als die
+   * kleinen Fenster der Kopfzeile und wirkten ruckelig, als liefen sie mit weniger Bildern. So bleibt der Weg je Bild
+   * ähnlich (wie bei Apple: Großes bewegt sich gemächlicher). Kopfzeile und kleine Fenster bleiben unverändert
+   */
+  const SIZE_REF = 640
+  const SIZE_MAX = 1.4
+  const sizedSets = new Map<string, typeof SOFT>()
+  function sized(raw: Raw, k: number) {
+    const key = `${raw === FOLD_RAW ? 'fold' : 'soft'}${k}`
+    let set = sizedSets.get(key)
+    if (!set) sizedSets.set(key, (set = springSet(raw, k)))
+    return set
+  }
+  /** die Federn für das Fenster `node`: die Reihe der Kopfzeile wie immer, sonst nach Größe gedehnt */
+  function springsFor(node: HTMLElement) {
+    if (slides) return FOLD
+    const k = Math.round(Math.min(SIZE_MAX, Math.max(1, Math.sqrt(Math.hypot(node.offsetWidth, node.offsetHeight) / SIZE_REF))) * 20) / 20
+    return k === 1 ? (inRow ? FOLD : SOFT) : sized(inRow ? FOLD_RAW : SOFT_RAW, k)
+  }
   let folding = false
   /** so viel der Verformung macht die Schrift mit; den Rest trägt nur die Form */
   const TEXT_GIVE = 0.3
@@ -813,7 +836,7 @@
     }
     if (folding && origin?.isConnected) {
       // die Zeile kommt zurück, wenn die Fläche zu ihr geworden ist (funnel); ihr Platz öffnet sich bis dahin
-      openGap(foldArrival(SOFT).ms)
+      openGap(foldArrival(springsFor(node)).ms)
       const b = origin.getBoundingClientRect()
       if (b.width && b.bottom > 0 && b.top < innerHeight) return morph(node, origin, true, true)
     }
