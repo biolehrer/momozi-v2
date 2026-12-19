@@ -227,9 +227,11 @@
         const mine = funnelProfile(fi, (y - fi.top) / Math.max(1, fi.bottom - fi.top))
         // der Abstand zum Rand wächst erst mit der Verformung: als fertiges Fenster liegt der Inhalt genau wie im echten
         const half = Math.max(0, Math.min(seen.half, mine.half) - inset * smooth(ramp(whole[i], 0, 0.15)))
-        // außerhalb einer Reihe wird der Inhalt nie breiter gezogen als hoch (aus einer breiten Zeile wirkte er gedehnt),
-        // er sitzt dann mittig in der Form
-        const sx = inRow ? (2 * half) / win.width : Math.min((2 * half) / win.width, sy)
+        // Außerhalb einer Reihe geht der Inhalt mit der Form, aber gedämpft: Wird sie schmaler, folgt er ganz; wird
+        // sie breiter, als er hoch ist, zieht er sich nur ein Stück mit (ganz mitgezogen wirkte er aus einer breiten
+        // Zeile zerrissen, gar nicht mitgezogen wie ein Bild, das nur kleiner wird). Er sitzt mittig in der Form
+        const full = (2 * half) / win.width
+        const sx = inRow ? full : Math.min(full, sy * Math.max(1, full / sy) ** STRETCH)
         if (!inRow) return `translate(${round(seen.x - (sx * win.width) / 2 - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
         return `translate(${round(seen.x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
       })
@@ -303,6 +305,8 @@
     return { duration: total }
   }
   let drawing = 0
+  /** wie stark der Inhalt einer Listenzeile der Breite der Form folgt (0 gar nicht, 1 ganz) */
+  const STRETCH = 0.6
   /**
    * Eckige Zeilen einer Liste: Die Form löst sich als abgerundetes Stück etwas innerhalb der Zeile (wie eine
    * markierte Zeile), statt als hartes Rechteck von Rand zu Rand; beim Schließen fließt sie dorthin zurück
