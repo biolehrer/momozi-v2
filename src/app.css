@@ -877,6 +877,8 @@ h2 {
   opacity: 1;
   scale: 1;
 }
+/* Die Markierung ist ein Tropfen (lib/liquid.ts): Lage, Dehnung und Anheben rechnet JavaScript Bild für Bild und setzt
+   sie als transform; hier nur Aussehen. Angehoben (unter dem Finger, unterwegs) liegt er höher und heller wie Glas. */
 .glides > .seg-glide {
   position: absolute;
   left: 0;
@@ -884,10 +886,23 @@ h2 {
   background: var(--accent-soft);
   box-shadow: var(--shadow-card);
   pointer-events: none;
+  transform-origin: 50% 50%;
+  will-change: transform;
   transition:
-    transform var(--dur-snappy) var(--spring-snappy),
-    width var(--dur-snappy) var(--spring-snappy),
-    opacity 0.15s;
+    opacity 0.15s,
+    box-shadow 0.25s ease-out,
+    background-color 0.25s ease-out;
+}
+.glides > .seg-glide.lifted {
+  background: color-mix(in srgb, var(--accent-soft) 70%, var(--surface));
+  box-shadow:
+    var(--shadow-card),
+    0 6px 18px rgb(0 0 0 / 0.16),
+    inset 0 0 0 1px rgb(255 255 255 / 0.45);
+}
+/* den Tropfen greift man seitlich: die Leiste lässt nur senkrechtes Scrollen ans Dokument */
+[data-liquid] {
+  touch-action: pan-y;
 }
 .segmented.glides button[aria-pressed='true'] {
   background: transparent;

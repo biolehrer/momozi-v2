@@ -12,7 +12,7 @@ import { EDGE, WHEEL_STEP, dragAxis, dragCommits, dragOffset, neighborTab, tabIn
 
 /** Gesten hier drin gehören dem Element selbst */
 const OWN =
-  'input, textarea, select, [contenteditable], [role="menu"], [role="dialog"], [role="slider"], [data-backdrop], .table-scroll'
+  'input, textarea, select, [contenteditable], [role="menu"], [role="dialog"], [role="slider"], [data-backdrop], [data-liquid], .table-scroll'
 
 /** Liegt `el` (bis zum Bereich hinauf) in etwas, das selbst seitlich scrollt? */
 function scrollsSideways(el: Element, area: Element): boolean {

@@ -4,8 +4,11 @@
   // wächst nur die Vorschau; die ganze App übernimmt die Stufe beim Loslassen, mit den Pfeiltasten sofort. Die Vorschau
   // hält den Platz der größten Stufe frei, damit der Regler beim Ziehen nicht unter dem Finger wegrutscht, und beim
   // Übernehmen bleibt er an seiner Stelle auf dem Bildschirm, während die Seite darüber wächst oder schrumpft. Das kleine
-  // und das große A an den Enden gehen eine Stufe zurück oder vor (auf iOS lässt sich die Leiste nur ziehen, nicht
-  // antippen).
+  // und das große A an den Enden gehen eine Stufe zurück oder vor.
+  // Der Knopf ist ein Tropfen wie die Markierung der Auswahlfelder (lib/liquid.ts): Gegriffen hebt er sich, folgt dem
+  // Finger stufenlos, dehnt sich mit dem Tempo und rastet beim Loslassen wabbelnd in der nächsten Stufe ein; ein Tipp
+  // auf die Leiste lässt ihn dorthin gleiten. Ziehen und Tippen übernimmt die Leiste selbst, der eigentliche Regler
+  // darunter bleibt für Tastatur und Bildschirmleser.
   // Die Vorschau rechnet in em: Ihre Schrift ist die des Wurzelelements bei der gezeigten Stufe, und ihre Größen
   // entsprechen denen in rem von SentenceText (Pinyin 0.8, Zeichen 1.9) und der Grundschrift (1.0625).
   import { tick } from 'svelte'
@@ -25,6 +28,8 @@
     type TextSize,
   } from '../lib/text-size'
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
+  import { liquid, pickIndex, rubber, shapeOf } from '../lib/liquid'
+  import { still } from '../lib/motion'
 
   /** Stufe in der Vorschau: folgt dem Regler schon beim Ziehen */
   let shown = $state<TextSize>(app.settings.textSize)
@@ -52,6 +57,92 @@
   }
 
   const valueOf = (e: Event & { currentTarget: HTMLInputElement }) => textSizeAt(Number(e.currentTarget.value))
+
+  /** Knopf (28 px) als Tropfen auf der Leiste: Mitte je Stufe, gefüllt bis zu seiner Mitte */
+  const THUMB = 28
+  /** der Tropfen steht (bis dahin zeigt der eigentliche Regler seinen Knopf) */
+  let knobReady = $state(false)
+  /** erst ab so viel Weg (px) wird aus einem Tipp ein Ziehen */
+  const SLOP = 6
+
+  function knobDrag(track: HTMLElement) {
+    const knob = track.querySelector<HTMLElement>('.knob')!
+    const fill = track.querySelector<HTMLElement>('.fill')!
+    const centers = () => TEXT_SIZES.map((_, k) => THUMB / 2 + ((track.clientWidth - THUMB) * k) / last)
+    const drop = liquid((b) => {
+      const s = shapeOf(b, THUMB)
+      knob.style.transform = `translate(${b.x - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
+      knob.classList.toggle('lifted', b.lift > 0.35)
+      fill.style.width = `${Math.max(0, b.x)}px`
+    })
+    const at = (k: number) => drop.set({ x: centers()[k], w: THUMB, held: false }, !drop.body)
+    knobReady = true
+
+    let grab: { id: number; x: number; y: number; moved: boolean; off: number } | null = null
+    const inTrack = (clientX: number) => clientX - track.getBoundingClientRect().left
+    const nearest = () => pickIndex(centers(), drop.body?.x ?? 0, 0)
+
+    const down = (e: PointerEvent) => {
+      if (!e.isPrimary || e.button !== 0 || !drop.body) return
+      const onKnob = Math.abs(inTrack(e.clientX) - drop.body.x) <= THUMB * 0.8
+      grab = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: false, off: onKnob ? drop.body.x - inTrack(e.clientX) : 0 }
+      if (onKnob) drop.set({ x: drop.body.x, lift: 1, held: true })
+    }
+    const move = (e: PointerEvent) => {
+      if (!grab || e.pointerId !== grab.id) return
+      const dx = e.clientX - grab.x
+      const dy = e.clientY - grab.y
+      if (!grab.moved) {
+        if (Math.abs(dx) < SLOP && Math.abs(dy) < SLOP) return
+        if (Math.abs(dy) > Math.abs(dx)) return cancel(e)
+        grab.moved = true
+        try {
+          track.setPointerCapture(e.pointerId)
+        } catch {
+          // schon losgelassen
+        }
+      }
+      const c = centers()
+      drop.set({ x: rubber(inTrack(e.clientX) + grab.off, c[0], c[last], track.clientWidth * 0.3), held: true, lift: 1 })
+      shown = textSizeAt(nearest())
+    }
+    const up = (e: PointerEvent) => {
+      if (!grab || e.pointerId !== grab.id) return
+      const g = grab
+      grab = null
+      const b = drop.body!
+      const k = g.moved ? pickIndex(centers(), b.x, b.v) : pickIndex(centers(), inTrack(e.clientX), 0)
+      drop.set({ x: centers()[k], w: THUMB, held: false })
+      void commit(textSizeAt(k))
+    }
+    const cancel = (e: PointerEvent) => {
+      if (!grab || e.pointerId !== grab.id) return
+      grab = null
+      shown = app.settings.textSize
+      drop.set({ x: centers()[textSizeIndex(shown)], held: false, lift: 0 })
+    }
+    track.addEventListener('pointerdown', down)
+    track.addEventListener('pointermove', move)
+    track.addEventListener('pointerup', up)
+    track.addEventListener('pointercancel', cancel)
+    // Breite geändert: ohne Bewegung an die Stelle
+    const ro = new ResizeObserver(() => !grab && drop.set({ x: centers()[index], w: THUMB, held: false }, true))
+    ro.observe(track)
+    // Stufe von außen (Tastatur, A-Knöpfe): hinübergleiten
+    $effect(() => {
+      const k = index
+      if (!grab) (still() ? drop.set({ x: centers()[k], w: THUMB, held: false }, true) : at(k))
+    })
+    return () => {
+      drop.stop()
+      ro.disconnect()
+      track.removeEventListener('pointerdown', down)
+      track.removeEventListener('pointermove', move)
+      track.removeEventListener('pointerup', up)
+      track.removeEventListener('pointercancel', cancel)
+      knobReady = false
+    }
+  }
 </script>
 
 <div class="stack text-size">
@@ -79,10 +170,11 @@
   </div>
   <div class="slider-row">
     <button class="end small-a" aria-label="Kleiner" disabled={index === 0} onclick={() => commit(textSizeAt(index - 1))}>A</button>
-    <div class="track" style:--i={index} style:--n={last}>
+    <div class="track" class:ready={knobReady} style:--i={index} style:--n={last} data-liquid {@attach knobDrag}>
       <span class="rail" aria-hidden="true"
         ><span class="fill"></span>{#each TEXT_SIZES as size, k (size)}<span class="tick" class:on={k <= index} style:--k={k}></span>{/each}</span
       >
+      <span class="knob" aria-hidden="true"></span>
       <input
         type="range"
         min="0"
@@ -243,6 +335,51 @@
   .tick.on {
     background: var(--surface);
     opacity: 0.85;
+  }
+  /* der Knopf als Tropfen (knobDrag): liegt über der Leiste, Lage und Form setzt das Skript; bis dahin zeigt der
+     eigentliche Regler seinen Knopf selbst */
+  .knob {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    top: 50%;
+    width: var(--thumb);
+    height: var(--thumb);
+    border-radius: 999px;
+    background: #fff;
+    box-shadow:
+      0 1px 4px rgb(0 0 0 / 0.3),
+      0 0 0 1px rgb(0 0 0 / 0.06);
+    pointer-events: none;
+    transform-origin: 50% 50%;
+    will-change: transform;
+    transition:
+      background-color 0.25s ease-out,
+      box-shadow 0.25s ease-out;
+  }
+  .knob:global(.lifted) {
+    background: rgb(255 255 255 / 0.72);
+    box-shadow:
+      0 6px 16px rgb(0 0 0 / 0.22),
+      0 0 0 1px rgb(0 0 0 / 0.05),
+      inset 0 0 0 1.5px rgb(255 255 255 / 0.9);
+  }
+  .track.ready .knob {
+    display: block;
+  }
+  .track.ready {
+    cursor: pointer;
+  }
+  /* Ziehen und Tippen nimmt die Leiste an; der Regler bleibt für Tastatur und Bildschirmleser, sein Knopf unsichtbar */
+  .track.ready input[type='range'] {
+    pointer-events: none;
+  }
+  .track.ready input[type='range']::-webkit-slider-thumb {
+    opacity: 0;
+  }
+  .track.ready input[type='range']::-moz-range-thumb {
+    opacity: 0;
   }
   input[type='range'] {
     position: relative;

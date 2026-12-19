@@ -24,8 +24,13 @@
 
   /** Rail und Seitenleiste (gleiche Bedingung wie unten und in app.css): Markierung hinter dem ganzen Reiter */
   const RAIL = '(min-width: 700px), (orientation: landscape) and (min-width: 560px) and (max-height: 500px)'
-  /** Markierung gleitet zum gewählten Reiter: am Handy die Pille hinter dem Symbol, sonst der ganze Reiter */
-  const mark = glideWith('[aria-current="page"]', (el) => (matchMedia(RAIL).matches ? el : el.querySelector<HTMLElement>('.icon-wrap')))
+  /** Markierung gleitet zum gewählten Reiter: am Handy die Pille hinter dem Symbol, sonst der ganze Reiter. Gegriffen
+   * oder unterwegs wächst sie am Handy zu einem Tropfen über den ganzen Reiter (lib/glide.ts) */
+  const mark = glideWith(
+    '[aria-current="page"]',
+    (el) => (matchMedia(RAIL).matches ? el : el.querySelector<HTMLElement>('.icon-wrap')),
+    (el) => el,
+  )
 
   /** erst nach dem Start federt das Symbol eines neu gewählten Reiters, nicht schon beim Öffnen der App */
   let ready = $state(false)
