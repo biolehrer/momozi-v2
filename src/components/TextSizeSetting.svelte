@@ -29,7 +29,7 @@
     type TextSize,
   } from '../lib/text-size'
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
-  import { liquid, pickIndex, pressFor, shapeOf, wallShift } from '../lib/liquid'
+  import { leanShift, liquid, overrun, pickIndex, shapeOf, wallShift } from '../lib/liquid'
   import { still } from '../lib/motion'
   import { haptic } from '../lib/haptics'
 
@@ -73,7 +73,7 @@
     const centers = () => TEXT_SIZES.map((_, k) => THUMB / 2 + ((track.clientWidth - THUMB) * k) / last)
     const drop = liquid((b) => {
       const s = shapeOf(b, THUMB)
-      knob.style.transform = `translate(${b.x + wallShift(b, drop.target, s.w, THUMB) - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
+      knob.style.transform = `translate(${b.x + leanShift(b, THUMB * s.grow) + wallShift(b, drop.target, THUMB * s.grow, THUMB) - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
       knob.classList.toggle('lifted', b.lift > 0.35)
       fill.style.width = `${Math.max(0, b.x)}px`
     })
@@ -108,7 +108,7 @@
       // über das Ende hinaus: Der Knopf bleibt am Rand und staucht sich
       const raw = inTrack(e.clientX) + grab.off
       const x = Math.max(c[0], Math.min(c[last], raw))
-      drop.set({ x, lo: c[0], hi: c[last], press: pressFor(raw - x, THUMB), held: true, lift: 1 })
+      drop.set({ x: x + overrun(raw - x, THUMB), lo: c[0], hi: c[last], held: true, lift: 1 })
       const next = textSizeAt(nearest())
       // an jeder Stufe eine Rast (kurzes Vibrieren, wo das Gerät es kann)
       if (next !== shown) haptic('tap')
@@ -120,14 +120,14 @@
       grab = null
       const b = drop.body!
       const k = g.moved ? pickIndex(centers(), b.x, b.v) : pickIndex(centers(), inTrack(e.clientX), 0)
-      drop.set({ x: centers()[k], w: THUMB, held: false, press: 0 })
+      drop.set({ x: centers()[k], w: THUMB, held: false })
       void commit(textSizeAt(k))
     }
     const cancel = (e: PointerEvent) => {
       if (!grab || e.pointerId !== grab.id) return
       grab = null
       shown = app.settings.textSize
-      drop.set({ x: centers()[textSizeIndex(shown)], held: false, lift: 0, press: 0 })
+      drop.set({ x: centers()[textSizeIndex(shown)], held: false, lift: 0 })
     }
     track.addEventListener('pointerdown', down)
     track.addEventListener('pointermove', move)

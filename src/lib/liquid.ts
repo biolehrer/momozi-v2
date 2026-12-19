@@ -6,8 +6,9 @@
 //          die Verformung über die Ruhe hinaus (kurz gestaucht) und wabbelt aus wie Gelee.
 //   lift   angehoben (0 bis 1): Unter dem Finger und unterwegs zu einem neuen Ziel wächst der Tropfen etwas über
 //          die Leiste hinaus und setzt sich beim Ankommen wieder.
-// An den Enden stehen Wände (lo, hi): Wer mit Schwung anstößt, prallt ab und staucht sich; zieht der Finger über das
-// Ende hinaus, bleibt der Tropfen an der Wand und wird gegen sie gedrückt (press).
+// Hinter den Plätzen ganz außen (lo, hi) stehen weiche Wände: Wer mit Schwung anstößt, läuft ein Stück hinein, die
+// vordere Kante staucht sich zuerst, die hintere läuft nach, und der Tropfen federt von der Wand weg. Zieht der Finger
+// über das Ende hinaus, folgt ihm die Mitte zäh ein Stück (overrun) und der Tropfen drückt sich in die Wand.
 // Hier nur die Rechnung und die Schleife, ohne DOM.
 import { still } from './motion'
 
@@ -22,6 +23,10 @@ export interface Drop {
   vl: number
   /** schon an die Wand geprallt (bis er sich wieder von ihr löst): zielt dann nicht mehr hinter sie */
   hit?: boolean
+  /** so weit (px) steckt eine Kante in der Wand: + rechts, − links */
+  into?: number
+  /** welche Kante vorn ist (+1 rechts, −1 links, dazwischen gleitend): Dort bleibt sie, verformt wird hinten */
+  lean?: number
 }
 
 export interface DropTarget {
@@ -32,11 +37,9 @@ export interface DropTarget {
   lift: number
   /** am Finger: folgt straff statt weich */
   held: boolean
-  /** Wände: so weit darf die Mitte (die Plätze ganz außen); wer mit Schwung anstößt, prallt ab und staucht sich */
+  /** die Plätze ganz außen; eine halbe Breite dahinter steht je eine weiche Wand */
   lo?: number
   hi?: number
-  /** gegen eine Wand gedrückt (Finger über das Ende hinaus): so stark gestaucht (0 bis SQUASH_MAX), + rechts, − links */
-  press?: number
 }
 
 /** Federn als Antwortzeit (s) und Nachschwingen (0 bis 1), wie in lib/motion.ts */
@@ -55,32 +58,39 @@ export const LIQUID = {
   flatten: 0.55,
   /** unterwegs setzt er sich, wenn dieser Anteil des Wegs übrig ist */
   landAt: 0.3,
-  /** Anprall an der Wand: so viel Geschwindigkeit bleibt (zurück), so stark staucht er sich je px/s */
-  restitution: 0.35,
-  impact: 0.012,
-  /** höchstens so viel Stauch-Schwung (je s) bei einem Aufprall */
-  impactMax: 8,
+  /**
+   * Weiche Wand: Sie drückt die Kante, die in sie hineinragt, mit wall px/s² je px zurück und bremst sie mit
+   * wallDamp. So läuft der Tropfen ein Stück über das Ende, bevor sie ihn zurückschiebt.
+   */
+  wall: 1500,
+  wallDamp: 10,
+  /** so stark wirkt der Stoß der Wand auf die Form (die vordere Kante bremst, die hintere läuft nach) */
+  give: 1,
   /** so weit (Anteil seiner Breite) zielt er auf dem Weg zur Wand hinter sie */
-  aimPast: 0.35,
-  /** höchstens so stark gestaucht, wenn der Finger ihn gegen die Wand drückt */
-  squashMax: 0.32,
+  aimPast: 0.2,
+  /** ab diesem Tempo (px/s) ist die Kante in Fahrtrichtung vorn; so schnell (s) wechselt das */
+  leanSpeed: 120,
+  leanTime: 0.08,
+  /** so weit (Anteil seiner Breite) folgt seine Mitte dem Finger höchstens über den letzten Platz hinaus */
+  overrun: 0.12,
 }
 
 type SpringSpec = { response: number; bounce: number }
 
 /** Ein Schritt einer Feder (Masse 1) um dt Sekunden: neue Lage und Geschwindigkeit */
 export function springStep(x: number, v: number, to: number, s: SpringSpec, dt: number): [number, number] {
-  const w = (2 * Math.PI) / s.response
-  const k = w * w
-  const c = 2 * (1 - s.bounce) * w
-  const a = -k * (x - to) - c * v
-  const nv = v + a * dt
+  const nv = v + springAcc(x, v, to, s) * dt
   return [x + nv * dt, nv]
 }
 
+function springAcc(x: number, v: number, to: number, s: SpringSpec): number {
+  const w = (2 * Math.PI) / s.response
+  return -w * w * (x - to) - 2 * (1 - s.bounce) * w * v
+}
+
 /** Tropfen in Ruhe am Ziel */
-export function restAt(t: Pick<DropTarget, 'x' | 'w'>): Drop {
-  return { x: t.x, v: 0, w: t.w, vw: 0, d: 1, vd: 0, lift: 0, vl: 0 }
+export function restAt(t: Pick<DropTarget, 'x' | 'w'>, lean = 0): Drop {
+  return { x: t.x, v: 0, w: t.w, vw: 0, d: 1, vd: 0, lift: 0, vl: 0, lean }
 }
 
 /** Dehnung, die zur Geschwindigkeit gehört */
@@ -88,51 +98,86 @@ export function stretchFor(v: number): number {
   return 1 + Math.min(LIQUID.stretchMax, Math.abs(v) * LIQUID.stretch)
 }
 
-/** Den Tropfen um dt Sekunden weiterrechnen (in kleinen Schritten, damit die straffen Federn stabil bleiben) */
+/**
+ * Den Tropfen um dt Sekunden weiterrechnen (in kleinen Schritten, damit die straffen Federn stabil bleiben).
+ * Er hat zwei Kanten: Die Wand (eine halbe Breite hinter dem letzten Platz) stößt nur die Kante, die in sie
+ * hineinragt. Die bremst, die andere läuft weiter, der Tropfen staucht sich, federt auseinander und schiebt sich
+ * so von der Wand weg; das Wabbeln läuft dabei von vorn nach hinten durch ihn.
+ */
 export function advance(b: Drop, t: DropTarget, dt: number): Drop {
   const n = Math.max(1, Math.ceil(dt / (1 / 480)))
   const h = dt / n
   const lo = t.lo ?? -Infinity
   const hi = t.hi ?? Infinity
-  const to = Math.max(lo, Math.min(hi, t.x))
-  const squash = Math.min(LIQUID.squashMax, Math.abs(t.press ?? 0))
-  let { x, v, w, vw, d, vd, lift, vl, hit = false } = b
+  const to = t.held ? t.x : Math.max(lo, Math.min(hi, t.x))
+  const wallR = hi + t.w / 2
+  const wallL = lo - t.w / 2
+  let { x, v, w, vw, d, vd, lift, vl, hit = false, lean = 0 } = b
+  let into = 0
   for (let i = 0; i < n; i++) {
-    // liegt das Ziel an der Wand, zielt er auf dem Hinweg etwas hinter sie: So kommt er mit Schwung an und prallt
-    // einmal ab, statt vorher sanft abzubremsen
-    const past = !t.held && !hit ? t.w * LIQUID.aimPast : 0
-    const aim = to >= hi && v >= 0 ? hi + past : to <= lo && v <= 0 ? lo - past : to
-    ;[x, v] = springStep(x, v, aim, t.held ? LIQUID.held : LIQUID.glide, h)
-    // an der Wand: zurückprallen; die Dehnung der Fahrt fängt die Wand ab, der Schwung drückt ihn platt, und die
-    // Gelee-Feder schwingt danach aus
-    if ((x > hi && v > 0) || (x < lo && v < 0)) {
-      d = Math.min(d, 1)
-      vd = Math.min(vd, 0) - Math.min(LIQUID.impactMax, Math.abs(v) * LIQUID.impact)
-      v = -v * LIQUID.restitution
+    // liegt das Ziel am letzten Platz, zielt er auf dem Hinweg etwas hinter ihn: So kommt er mit Schwung an der Wand
+    // an, statt vorher sanft abzubremsen
+    const past = !hit ? t.w * LIQUID.aimPast : 0
+    const aim = t.held ? to : to >= hi && v >= 0 ? hi + past : to <= lo && v <= 0 ? lo - past : to
+    let ax = springAcc(x, v, aim, t.held ? LIQUID.held : LIQUID.glide)
+    let ad = springAcc(d, vd, stretchFor(v), LIQUID.jelly)
+    // die Kanten und wie weit sie in der Wand stecken
+    const [l, r] = edgesOf({ x, w, d, lean })
+    const pr = r - wallR
+    const pl = wallL - l
+    into = pr > 0 ? pr : pl > 0 ? -pl : 0
+    if (into) {
+      const side = Math.sign(into)
+      const edgeV = v + (side * (1 - side * lean) * w * vd) / 2
+      // Kraft der Wand auf die Kante (nach innen), gebremst, solange sie hineinläuft. Sie bremst nur die vordere
+      // Kante: die hintere läuft weiter, also wird er kürzer
+      const f = LIQUID.wall * Math.abs(into) + LIQUID.wallDamp * Math.max(0, side * edgeV)
+      ax -= side * f
+      ad -= (f * LIQUID.give) / Math.max(1, w)
       hit = true
     }
-    x = Math.max(lo, Math.min(hi, x))
+    v += ax * h
+    x += v * h
+    vd += ad * h
+    d += vd * h
+    // welche Kante vorn ist: die in Fahrtrichtung, an der Wand die zur Wand
+    const ahead = into ? Math.sign(into) : Math.abs(v) > LIQUID.leanSpeed ? Math.sign(v) : lean
+    lean += (ahead - lean) * Math.min(1, h / LIQUID.leanTime)
     if (Math.abs(x - to) > t.w * 0.5) hit = false
     ;[w, vw] = springStep(w, vw, t.w, LIQUID.width, h)
-    ;[d, vd] = springStep(d, vd, stretchFor(v) - squash, LIQUID.jelly, h)
     ;[lift, vl] = springStep(lift, vl, t.lift, LIQUID.lift, h)
   }
-  return { x, v, w, vw, d, vd, lift, vl, hit }
+  return { x, v, w, vw, d, vd, lift, vl, hit, into, lean }
 }
 
 /**
- * Gegen die Wand gedrückt: Wie stark staucht sich der Tropfen, wenn der Finger `over` px über das Ende hinaus zieht
- * (Tropfen `w` breit)? Mit dem Vorzeichen der Seite.
+ * Linke und rechte Kante (ohne Anheben). Die Verformung sitzt hinten: Die vordere Kante (`lean` +1 rechts, −1 links)
+ * bleibt, wo sie ohne Verformung wäre, gedehnt zieht er einen Schweif hinter sich her, gestaucht holt der Schweif auf.
  */
-export function pressFor(over: number, w: number): number {
-  if (!over || w <= 0) return 0
-  return Math.sign(over) * LIQUID.squashMax * (1 - 1 / (1 + (Math.abs(over) / w) * 1.6))
+export function edgesOf(b: Pick<Drop, 'x' | 'w' | 'd' | 'lean'>): [number, number] {
+  const lean = b.lean ?? 0
+  const grow = (b.w * (b.d - 1)) / 2
+  return [b.x - b.w / 2 - (1 + lean) * grow, b.x + b.w / 2 + (1 - lean) * grow]
+}
+
+/** Um so viel liegt die Mitte der Form neben `x`, wenn sie `width` breit wäre (Verformung hinten, siehe edgesOf) */
+export function leanShift(b: Pick<Drop, 'd' | 'lean'>, width: number): number {
+  return (-(b.lean ?? 0) * width * (b.d - 1)) / 2
 }
 
 /**
- * An der Wand bleibt die Kante des Tropfens, wo sie ohne Anheben und Verformung wäre (`slot`: so breit wäre er dann):
- * angehoben wächst er nach innen statt über die Leiste hinaus, gestaucht bleibt er an der Wand kleben. Um so viel
- * rückt seine Mitte (`shown`: gezeichnete Breite); weich eingeblendet auf dem letzten halben Platz vor der Wand.
+ * Finger `over` px über den letzten Platz hinaus (Tropfen `w` breit): so weit folgt ihm die Mitte, immer zäher. Die
+ * Kante läuft damit in die Wand und wird dort gestaucht.
+ */
+export function overrun(over: number, w: number): number {
+  if (!over || w <= 0) return 0
+  const max = LIQUID.overrun * w
+  return Math.sign(over) * max * (1 - 1 / (1 + Math.abs(over) / max))
+}
+
+/**
+ * Angehoben wächst der Tropfen am Ende nach innen statt über die Leiste hinaus: Um so viel rückt seine Mitte
+ * (`shown`: Breite angehoben, `slot`: Breite ohne Anheben); weich eingeblendet auf dem letzten halben Platz.
  */
 export function wallShift(b: Drop, t: DropTarget, shown: number, slot: number): number {
   if (slot <= 0) return 0
@@ -161,7 +206,7 @@ export function shapeOf(b: Drop, h: number) {
   const grow = 1 + LIQUID.grow * Math.max(0, b.lift)
   const sx = grow * b.d
   const sy = grow * (1 - LIQUID.flatten * (b.d - 1))
-  return { x: b.x, w: b.w * sx, h: h * sy, sx, sy }
+  return { x: b.x, w: b.w * sx, h: h * sy, sx, sy, grow }
 }
 
 /** Wo landet der losgelassene Tropfen? Am nächsten Platz zu der Stelle, zu der ihn sein Schwung noch trüge */
@@ -183,8 +228,9 @@ export interface Liquid {
 /**
  * Die Schleife: rechnet je Bild weiter und ruft `draw`, bis der Tropfen ruht. Bekommt er ein neues Ziel, ohne am
  * Finger zu hängen, hebt er sich und setzt sich auf dem letzten Stück wieder (`landed` mit seiner Geschwindigkeit).
+ * Stößt er an eine Wand, meldet `bumped` die Seite (+1 rechts, −1 links) und sein Tempo davor.
  */
-export function liquid(draw: (b: Drop) => void, landed?: (v: number) => void): Liquid {
+export function liquid(draw: (b: Drop) => void, landed?: (v: number) => void, bumped?: (side: number, v: number) => void): Liquid {
   let b: Drop | null = null
   const target: DropTarget = { x: 0, w: 0, lift: 0, held: false }
   let raf = 0
@@ -197,13 +243,16 @@ export function liquid(draw: (b: Drop) => void, landed?: (v: number) => void): L
     if (!b) return
     const dt = Math.min(1 / 30, Math.max(0, (now - last) / 1000))
     last = now
+    const before = b
     b = advance(b, target, dt)
+    // eben an die Wand gestoßen: mit dem Tempo davor
+    if (!before.into && b.into) bumped?.(Math.sign(b.into), before.v)
     if (travel && Math.abs(target.x - b.x) <= travel * LIQUID.landAt) {
       travel = 0
       target.lift = 0
       landed?.(b.v)
     }
-    if (resting(b, target)) b = { ...restAt({ x: Math.max(target.lo ?? -Infinity, Math.min(target.hi ?? Infinity, target.x)), w: target.w }), lift: target.lift }
+    if (resting(b, target)) b = { ...restAt({ x: Math.max(target.lo ?? -Infinity, Math.min(target.hi ?? Infinity, target.x)), w: target.w }, b.lean), lift: target.lift }
     draw(b)
     if (!resting(b, target) || travel) schedule()
   }
