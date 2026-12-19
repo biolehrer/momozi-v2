@@ -66,6 +66,7 @@
   import Header from '../components/Header.svelte'
   import Facts from '../components/Facts.svelte'
   import Icon from '../components/Icon.svelte'
+  import EdgeDrop from '../components/EdgeDrop.svelte'
   import RollNumber from '../components/RollNumber.svelte'
   import RollSeal from '../components/RollSeal.svelte'
   import PartRing from '../components/PartRing.svelte'
@@ -1409,13 +1410,10 @@
         {/if}
         <i class="pad"></i>
       </div>
-      <!-- Momos Station aus dem Bild gewischt: ein Chip am Rand (mit Momo) holt sie zurück -->
-      {#if momoStep && momoAway && !busy}
-        <button class="back-chip {momoAway}" in:enter={{ x: momoAway === 'left' ? -16 : 16, scale: 0.8, spring: SNAPPY }} out:leave={{ scale: 0.85 }} onclick={backToMomo} aria-label="Zurück zu Momo: {shortTitle(momoStep)}"
-          >{#if momoAway === 'left'}<span class="flip"><Icon name="chevron" size={16} stroke={2.5} /></span>{/if}<span class="chip-momo"
-            ><Momo size={22} /></span
-          ><span class="ellipsis">{shortTitle(momoStep)}</span
-          >{#if momoAway === 'right'}<Icon name="chevron" size={16} stroke={2.5} />{/if}</button
+      <!-- Momos Station aus dem Bild gewischt: ein Tropfen aus dem Rand (mit Momo) holt sie zurück -->
+      {#if momoStep}
+        <EdgeDrop side={momoAway && !busy ? momoAway : null} label="Zurück zu Momo: {shortTitle(momoStep)}" onclick={backToMomo}
+          ><span class="chip-momo"><Momo size={22} /></span><span class="ellipsis">{shortTitle(momoStep)}</span></EdgeDrop
         >
       {/if}
       <!-- gesperrte Rolle: nur ein Schild oben auf dem Bild, kein Fenster; Wischen geht hindurch. Erst, wenn die Rolle
@@ -3062,49 +3060,11 @@
     }
   }
 
-  /* gewählte Station aus dem Bild: Chip am Rand, der zu ihr zurückholt */
-  .back-chip {
-    position: absolute;
-    z-index: 5;
-    bottom: 26px;
-    max-width: 45%;
-    display: inline-flex;
-    align-items: center;
-    gap: 2px;
-    height: 34px;
-    padding: 0 12px;
-    border-radius: 999px;
-    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
-    background: color-mix(in srgb, var(--surface) 88%, transparent);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
-    box-shadow: var(--shadow-float);
-    color: var(--u);
-    font: inherit;
-    font-size: min(0.85rem, 15px);
-    font-weight: 750;
-    cursor: pointer;
-  }
-  .back-chip.left {
-    left: 22px;
-    padding-left: 6px;
-  }
-  .back-chip.right {
-    right: 22px;
-    padding-right: 6px;
-  }
+  /* Momo im Tropfen „Zurück zu Momo“ (EdgeDrop) */
   .chip-momo {
     display: inline-flex;
     margin: 0 4px 0 2px;
     flex: none;
-  }
-  .back-chip .flip {
-    display: inline-flex;
-    transform: rotate(180deg);
-  }
-  .back-chip:focus-visible {
-    outline: 2px solid var(--u);
-    outline-offset: 2px;
   }
 
   /* Fenster: Hauptteil und Seite; untereinander (Handy, Tablet hochkant) wirken die Hüllen nicht */

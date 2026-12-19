@@ -11,6 +11,7 @@ import { WAVE, edgesOf, heightFor, settle, simulate } from './jelly'
 import { shockWave } from './shock'
 import { frameStretch, leanShift, lensScale, liquid, overrun, pickIndex, shapeOf, wallShift, type Drop } from './liquid'
 import { haptic } from './haptics'
+import { tabFraction } from './tab-pager'
 import { still } from './motion'
 
 const CHOSEN = '[aria-pressed="true"], [aria-checked="true"]'
@@ -24,15 +25,18 @@ export function glide(box: HTMLElement) {
  * Gleitende Markierung für beliebige Gruppen: `chosen` findet das gewählte Element, `pick` das, worunter die
  * Markierung liegt (etwa die Pille hinter dem Symbol eines Reiters statt des ganzen Reiters), `lens` das, was der
  * angehobene Tropfen bedeckt (der ganze Reiter: Er wächst beim Anheben aus der kleinen Pille heraus), `frame` die sichtbare
- * Leiste, die beim Greifen nachgibt (Standard: die Hülle selbst).
+ * Leiste, die beim Greifen nachgibt (Standard: die Hülle selbst). `track`: bekommt beim Ziehen und bis der Tropfen nach
+ * dem Loslassen steht in jedem Bild seine Lage als Bruchteil der Plätze (1,5: mitten zwischen dem zweiten und dritten
+ * Knopf) und wie weit er angehoben ist, danach null (Menüleiste: die Seiten gleiten mit, lib/tab-pager.ts).
  */
 export function glideWith(
   chosen: string,
   pick: (el: HTMLElement) => HTMLElement | null = (el) => el,
   lens?: (el: HTMLElement) => HTMLElement | null,
   frame?: (box: HTMLElement) => HTMLElement | null,
+  track?: (at: number | null, lift?: number) => void,
 ) {
-  return (box: HTMLElement) => glideMark(box, chosen, pick, false, lens, frame)
+  return (box: HTMLElement) => glideMark(box, chosen, pick, false, lens, frame, track)
 }
 
 /**
@@ -116,6 +120,7 @@ function glideMark(
   follow = false,
   lens?: (el: HTMLElement) => HTMLElement | null,
   frame: (box: HTMLElement) => HTMLElement | null = (b) => b,
+  track?: (at: number | null, lift?: number) => void,
 ) {
   const mark = document.createElement('span')
   mark.className = 'seg-glide'
@@ -171,6 +176,22 @@ function glideMark(
     mark.style.transform = `translate(${x - rest.w / 2}px, ${cy - rest.h / 2}px) scale(${rest.w ? w / rest.w : 1}, ${rest.h ? h / rest.h : 1})`
     mark.classList.toggle('lifted', b.lift > 0.35)
     bend(b, w)
+    if (track) report(b)
+  }
+  /** meldet die Lage an `track`, solange gezogen wird und bis der Tropfen danach steht */
+  let tracking = false
+  let trackTimer: ReturnType<typeof setTimeout> | undefined
+  const report = (b: Drop) => {
+    if (grab?.moved) tracking = true
+    if (!tracking || laid.x.length < 2) return
+    track!(tabFraction(laid.x, b.x), Math.max(0, Math.min(1, b.lift)))
+    if (!grab && Math.abs(b.x - drop.target.x) < 0.5 && Math.abs(b.v) < 8) stopTracking()
+  }
+  const stopTracking = () => {
+    clearTimeout(trackTimer)
+    if (!tracking) return
+    tracking = false
+    track!(null)
   }
   /**
    * Was der Tropfen mitbewegt: Unter ihm erscheinen die Knöpfe vergrößert wie unter Glas, beim Ziehen färbt sich der
@@ -368,6 +389,11 @@ function glideMark(
     if (!grab || e.pointerId !== grab.id) return
     const g = grab
     grab = null
+    // falls der Tropfen nicht mehr gezeichnet wird (steht schon), endet das Melden spätestens hier
+    if (tracking) {
+      clearTimeout(trackTimer)
+      trackTimer = setTimeout(stopTracking, 1500)
+    }
     const b = drop.body
     if (!g.moved || !b) {
       // Tipp: auf den gewählten setzt sich der Tropfen wieder, auf einen anderen gleitet er nach dem Klick hinüber
@@ -406,6 +432,7 @@ function glideMark(
   place()
   return () => {
     shock.stop()
+    stopTracking()
     if (follow && drop.body) handoff = { key, drop: { ...drop.body }, t: performance.now() }
     drop.stop()
     clearTimeout(swallowTimer)

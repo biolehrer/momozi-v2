@@ -10,6 +10,7 @@
   import { tabOf, type Tab } from '../lib/tabs'
   import { streak } from '../lib/streak.svelte'
   import { glideWith, hoverGlide } from '../lib/glide'
+  import { tabPager } from '../lib/tab-pager'
   import { still } from '../lib/motion'
 
   const tabs = [
@@ -25,14 +26,33 @@
   /** Rail und Seitenleiste (gleiche Bedingung wie unten und in app.css): Markierung hinter dem ganzen Reiter */
   const RAIL = '(min-width: 700px), (orientation: landscape) and (min-width: 560px) and (max-height: 500px)'
   /** Markierung gleitet zum gewählten Reiter: am Handy die Pille hinter dem Symbol, sonst der ganze Reiter. Gegriffen
-   * oder unterwegs wächst sie am Handy zu einem Tropfen über den ganzen Reiter, und die Leiste gibt nach (lib/glide.ts) */
+   * oder unterwegs wächst sie am Handy zu einem Tropfen über den ganzen Reiter, und die Leiste gibt nach (lib/glide.ts).
+   * Beim Wischen über die Leiste gleiten am Handy die Seiten mit dem Tropfen zur Seite (lib/tab-pager.ts) */
   const mark = glideWith(
     '[aria-current="page"]',
     (el) => (matchMedia(RAIL).matches ? el : el.querySelector<HTMLElement>('.icon-wrap')),
     (el) => el,
     // am Handy gibt die ganze schwebende Leiste nach, die Seitenleiste bleibt stehen
     (box) => (matchMedia(RAIL).matches ? null : box.closest<HTMLElement>('.tabbar')),
+    (at, lift) => {
+      if (at === null || !matchMedia(RAIL).matches) pager.track(at, lift)
+    },
   )
+
+  /** zu Reiter `i` wechseln, ohne Überblenden; erfüllt, sobald die neue Seite steht */
+  async function show(i: number) {
+    const changed = nextRoute()
+    if (!goTab(tabs[i].path)) return
+    // höchstens kurz auf die neue Seite warten (der Verlauf springt erst zurück, dann vor)
+    await Promise.race([changed, new Promise((r) => setTimeout(r, 400))])
+    await tick()
+  }
+  const pager = tabPager(
+    tabs.length,
+    () => tabs.findIndex((t) => isCurrent(t.path)),
+    show,
+  )
+  onMount(() => () => pager.stop())
 
   /** erst nach dem Start federt das Symbol eines neu gewählten Reiters, nicht schon beim Öffnen der App */
   let ready = $state(false)
@@ -46,6 +66,8 @@
    * beendet einen laufenden Übergang). Ist die Startseite des Reiters schon offen, scrollt sie nach oben.
    */
   function open(tab: Tab) {
+    // nach dem Wischen: Die Seiten gleiten schon, der Reiter wechselt ohne Überblenden
+    if (pager.active()) return pager.release(tabs.findIndex((t) => t.path === tab))
     if (!isCurrent(tab) && typeof document.startViewTransition === 'function' && !still()) {
       const root = document.documentElement
       root.dataset.vt = 'tab'
