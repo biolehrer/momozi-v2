@@ -1176,6 +1176,13 @@
           ],
           "text": "Steht am Anfang des zweiten Satzteils, vor dem Subjekt.",
           "cue": "aber, am Satzanfang"
+        },
+        {
+          "words": [
+            "不过|bu2 guo4"
+          ],
+          "text": "Weicher als 但是, schränkt oft nur ein wenig ein: 工资不太高，不过离学校很近。",
+          "cue": "aber, weicher"
         }
       ],
       "quiz": [
@@ -1189,6 +1196,13 @@
         {
           "text": "Das Wort steht vor dem Subjekt: 丽娜是汉堡人， … 她很少吃汉堡。",
           "answer": "但是|dan4 shi4",
+          "wrong": [
+            "却|que4"
+          ]
+        },
+        {
+          "text": "Das Wort schränkt nur ein wenig ein: 这个工作很好， … 工资不太高。",
+          "answer": "不过|bu2 guo4",
           "wrong": [
             "却|que4"
           ]
@@ -1256,6 +1270,409 @@
           "answer": "平常|ping2 chang2",
           "wrong": [
             "平时|ping2 shi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puenktlich",
+      "de": "pünktlich",
+      "lines": [
+        {
+          "words": [
+            "按时|an4 shi2"
+          ],
+          "text": "Zur festgelegten Zeit, nach Plan, oft bei Aufgaben und Medikamenten: 你要按时吃药。",
+          "cue": "zur festen Zeit, nach Plan"
+        },
+        {
+          "words": [
+            "准时|zhun3 shi2"
+          ],
+          "text": "Genau zur Uhrzeit, bei Terminen, Zügen und Arbeitsbeginn: 火车准时到了。",
+          "cue": "genau zur Uhrzeit"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Arzt sagt: Nehmen Sie die Tabletten immer zur festgelegten Zeit.",
+          "answer": "按时|an4 shi2",
+          "wrong": [
+            "准时|zhun3 shi2"
+          ]
+        },
+        {
+          "text": "Der Zug kommt auf die Minute genau an.",
+          "answer": "准时|zhun3 shi2",
+          "wrong": [
+            "按时|an4 shi2"
+          ]
+        },
+        {
+          "text": "Die Übersetzung muss bis zum vereinbarten Termin fertig sein.",
+          "answer": "按时|an4 shi2",
+          "wrong": [
+            "准时|zhun3 shi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorgfaeltig",
+      "de": "sorgfältig",
+      "lines": [
+        {
+          "words": [
+            "仔细|zi3 xi4"
+          ],
+          "text": "Bei einer Tätigkeit genau hinschauen, oft vor dem Verb: 他仔细看了这个文件。",
+          "cue": "genau, bei einer Tätigkeit"
+        },
+        {
+          "words": [
+            "细心|xi4 xin1"
+          ],
+          "text": "Eine Eigenschaft: aufmerksam, denkt an alles: 老李是一个很细心的人。",
+          "cue": "aufmerksam, als Eigenschaft"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lies das Dokument bitte noch einmal genau durch!",
+          "answer": "仔细|zi3 xi4",
+          "wrong": [
+            "细心|xi4 xin1"
+          ]
+        },
+        {
+          "text": "Lao Li ist ein Mensch, der an alles denkt.",
+          "answer": "细心|xi4 xin1",
+          "wrong": [
+            "仔细|zi3 xi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fehler",
+      "de": "Fehler",
+      "lines": [
+        {
+          "words": [
+            "错误|cuo4 wu4"
+          ],
+          "text": "Meist Nomen, eher förmlich und geschrieben: 这个翻译有一个错误。",
+          "cue": "Fehler, förmlich"
+        },
+        {
+          "words": [
+            "错|cuo4"
+          ],
+          "text": "Im Alltag, oft direkt hinter dem Verb: 你写错了。",
+          "cue": "falsch, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Bericht: In der Übersetzung wurde ein schwerer Fehler gefunden.",
+          "answer": "错误|cuo4 wu4",
+          "wrong": [
+            "错|cuo4"
+          ]
+        },
+        {
+          "text": "Haoran merkt: Ich habe das Zeichen falsch geschrieben.",
+          "answer": "错|cuo4",
+          "wrong": [
+            "错误|cuo4 wu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muede",
+      "de": "müde",
+      "lines": [
+        {
+          "words": [
+            "困|kun4"
+          ],
+          "text": "Schläfrig, man will schlafen: 我困了，想睡觉。",
+          "cue": "schläfrig"
+        },
+        {
+          "words": [
+            "累|lei4"
+          ],
+          "text": "Erschöpft, nach Arbeit oder Sport: 我今天很累。",
+          "cue": "erschöpft"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Nach Mitternacht fallen Haoran die Augen zu.",
+          "answer": "困|kun4",
+          "wrong": [
+            "累|lei4"
+          ]
+        },
+        {
+          "text": "Nach dem Umzug tun Lena Arme und Beine weh.",
+          "answer": "累|lei4",
+          "wrong": [
+            "困|kun4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schon-bereits",
+      "de": "schon",
+      "lines": [
+        {
+          "words": [
+            "已|yi3"
+          ],
+          "text": "Kurz und geschrieben, etwa in Mitteilungen: 资料已发给您。",
+          "cue": "schon, geschrieben"
+        },
+        {
+          "words": [
+            "已经|yi3 jing1"
+          ],
+          "text": "Im Gespräch: 我已经吃饭了。",
+          "cue": "schon, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einer kurzen Mitteilung steht: Unterlagen bereits verschickt.",
+          "answer": "已|yi3",
+          "wrong": [
+            "已经|yi3 jing1"
+          ]
+        },
+        {
+          "text": "Haoran sagt zu Lena: Ich habe schon gegessen.",
+          "answer": "已经|yi3 jing1",
+          "wrong": [
+            "已|yi3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suchen",
+      "de": "suchen",
+      "lines": [
+        {
+          "words": [
+            "查找|cha2 zhao3"
+          ],
+          "text": "Gezielt in Unterlagen oder Daten suchen, eher geschrieben: 他在文件里查找错误。",
+          "cue": "gezielt heraussuchen"
+        },
+        {
+          "words": [
+            "找|zhao3"
+          ],
+          "text": "Das Wort für jeden Tag: 我在找我的手机。",
+          "cue": "suchen, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran geht die Unterlagen durch und sucht die falsche Zahl.",
+          "answer": "查找|cha2 zhao3",
+          "wrong": [
+            "找|zhao3"
+          ]
+        },
+        {
+          "text": "Xinyi fragt: Hast du meinen Schlüssel gesehen? Ich suche ihn schon lange.",
+          "answer": "找|zhao3",
+          "wrong": [
+            "查找|cha2 zhao3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "koennen-foermlich",
+      "de": "können",
+      "lines": [
+        {
+          "words": [
+            "能够|neng2 gou4"
+          ],
+          "text": "Etwas schaffen, in der Lage sein, eher förmlich: 这个办法能够解决问题。",
+          "cue": "in der Lage, förmlich"
+        },
+        {
+          "words": [
+            "能|neng2"
+          ],
+          "text": "Im Gespräch: 我明天不能来。",
+          "cue": "können, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Bericht: Mit dieser Methode kann man das Problem lösen.",
+          "answer": "能够|neng2 gou4",
+          "wrong": [
+            "能|neng2"
+          ]
+        },
+        {
+          "text": "Lena sagt am Telefon: Morgen kann ich nicht kommen.",
+          "answer": "能|neng2",
+          "wrong": [
+            "能够|neng2 gou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schwierig",
+      "de": "schwierig",
+      "lines": [
+        {
+          "words": [
+            "困难|kun4 nan5"
+          ],
+          "text": "Meist Nomen: eine Schwierigkeit, ein Problem: 有什么困难，就告诉我。",
+          "cue": "Schwierigkeit"
+        },
+        {
+          "words": [
+            "难|nan2"
+          ],
+          "text": "Adjektiv: schwer, schwierig: 汉字很难写。",
+          "cue": "schwer, als Adjektiv"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Chef sagt: Wenn ihr Schwierigkeiten habt, kommt zu mir.",
+          "answer": "困难|kun4 nan5",
+          "wrong": [
+            "难|nan2"
+          ]
+        },
+        {
+          "text": "Lena findet: Diese Prüfungsfrage ist schwer.",
+          "answer": "难|nan2",
+          "wrong": [
+            "困难|kun4 nan5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weitermachen",
+      "de": "weitermachen",
+      "lines": [
+        {
+          "words": [
+            "继续|ji4 xu4"
+          ],
+          "text": "Steht vor dem Verb: 我们明天继续工作。",
+          "cue": "vor dem Verb"
+        },
+        {
+          "words": [
+            "下去|xia4 qu4"
+          ],
+          "text": "Steht hinter dem Verb: 你说下去，我在听。",
+          "cue": "hinter dem Verb"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Wort steht vor dem Verb: 我们明天 … 工作。",
+          "answer": "继续|ji4 xu4",
+          "wrong": [
+            "下去|xia4 qu4"
+          ]
+        },
+        {
+          "text": "Das Wort steht hinter dem Verb: 你说 … ，我在听。",
+          "answer": "下去|xia4 qu4",
+          "wrong": [
+            "继续|ji4 xu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unterlagen",
+      "de": "Unterlagen",
+      "lines": [
+        {
+          "words": [
+            "材料|cai2 liao4"
+          ],
+          "text": "Unterlagen, die man einreicht, und Material: 我的材料都准备好了。",
+          "cue": "Unterlagen zum Einreichen"
+        },
+        {
+          "words": [
+            "资料|zi1 liao4"
+          ],
+          "text": "Informationen zum Nachlesen, Daten: 我在网上查了很多资料。",
+          "cue": "Informationen, Daten"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Für das Visum muss Xinyi ihre Unterlagen abgeben.",
+          "answer": "材料|cai2 liao4",
+          "wrong": [
+            "资料|zi1 liao4"
+          ]
+        },
+        {
+          "text": "Für die Übersetzung liest Lena im Internet viel über Fahrräder nach.",
+          "answer": "资料|zi1 liao4",
+          "wrong": [
+            "材料|cai2 liao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wort-ausdruck",
+      "de": "Wort",
+      "lines": [
+        {
+          "words": [
+            "词语|ci2 yu3"
+          ],
+          "text": "Wörter und Ausdrücke allgemein, eher geschrieben: 这些词语很难翻译。",
+          "cue": "Wörter und Ausdrücke"
+        },
+        {
+          "words": [
+            "词|ci2"
+          ],
+          "text": "Ein einzelnes Wort: 这个词是什么意思？",
+          "cue": "ein einzelnes Wort"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Lehrbuch hat am Ende eine Liste: wichtige Wörter und Ausdrücke.",
+          "answer": "词语|ci2 yu3",
+          "wrong": [
+            "词|ci2"
+          ]
+        },
+        {
+          "text": "Lena zeigt auf ein Wort und fragt: Was heißt das?",
+          "answer": "词|ci2",
+          "wrong": [
+            "词语|ci2 yu3"
           ]
         }
       ]
@@ -1673,6 +2090,120 @@
         "一般|yi4 ban1"
       ],
       "why": "一般 heißt „in der Regel“ und auch „mittelmäßig“ (这个菜很一般); 平常 „im Alltag, sonst“ und „ganz normal“."
+    },
+    {
+      "words": [
+        "不过|bu2 guo4",
+        "才|cai2",
+        "只|zhi3",
+        "只有|zhi3 you3",
+        "只是|zhi3 shi4"
+      ],
+      "why": "才, 只, 只有 und 只是 heißen im Alltag „nur“. 不过 heißt „nur“ bloß in gehobener Sprache (不过三天 „nicht mehr als drei Tage“); sonst heißt es „aber“."
+    },
+    {
+      "words": [
+        "不过|bu2 guo4",
+        "可是|ke3 shi4",
+        "但|dan4",
+        "可|ke3"
+      ],
+      "why": "可是, 但 und 可 stehen wie 不过 am Anfang des zweiten Satzteils; 不过 klingt weicher und schränkt oft nur ein."
+    },
+    {
+      "words": [
+        "文件|wen2 jian4",
+        "证件|zheng4 jian4"
+      ],
+      "why": "证件 ist ein Ausweis wie 护照 oder 学生证; 文件 ein Dokument oder eine Datei zum Lesen und Bearbeiten."
+    },
+    {
+      "words": [
+        "及时|ji2 shi2",
+        "来得及|lai2 de5 ji2"
+      ],
+      "why": "来得及 heißt „es noch schaffen, Zeit genug haben“ (还来得及); 及时 heißt „rechtzeitig, sofort“ (及时告诉我)."
+    },
+    {
+      "words": [
+        "博士|bo2 shi4",
+        "医生|yi1 sheng1"
+      ],
+      "why": "医生 ist der Arzt; 博士 ist der Doktortitel nach einer Promotion, in jedem Fach."
+    },
+    {
+      "words": [
+        "词语|ci2 yu3",
+        "字|zi4"
+      ],
+      "why": "字 ist ein einzelnes Schriftzeichen; 词语 sind Wörter und Ausdrücke aus einem oder mehreren Zeichen."
+    },
+    {
+      "words": [
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4"
+      ],
+      "why": "准确 sagt, dass ein Ergebnis stimmt (翻译得很准确); 仔细, dass jemand sorgfältig arbeitet (仔细看)."
+    },
+    {
+      "words": [
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4",
+        "刚|gang1"
+      ],
+      "why": "刚 heißt „gerade eben“ (他刚走) und „genau“ nur bei Mengen und Zeiten (刚好); 准确 und 仔细 sagen, wie genau gearbeitet wird."
+    },
+    {
+      "words": [
+        "任务|ren4 wu5",
+        "题|ti2"
+      ],
+      "why": "题 ist eine Aufgabe in Prüfung oder Lehrbuch (这个题很难); 任务 ein Auftrag bei der Arbeit (完成任务)."
+    },
+    {
+      "words": [
+        "已|yi3",
+        "都|dou1",
+        "就|jiu4"
+      ],
+      "why": "都 heißt „schon“ nur mit Nachdruck, oft mit 了 (都十点了！); 就 „schon“ im Sinn von „so früh“ (他七点就来了). 已 sagt nur, dass etwas geschehen ist."
+    },
+    {
+      "words": [
+        "查找|cha2 zhao3",
+        "查|cha2"
+      ],
+      "why": "查 heißt „prüfen, nachschlagen“ (查词典, 查一下); 查找 heißt „gezielt heraussuchen“ (查找资料)."
+    },
+    {
+      "words": [
+        "对方|dui4 fang1",
+        "对|dui4"
+      ],
+      "why": "对 heißt „richtig“ und „gegenüber, zu“ (对他说); 对方 ist die Person auf der anderen Seite, das Gegenüber."
+    },
+    {
+      "words": [
+        "实际|shi2 ji4",
+        "方便|fang1 bian4"
+      ],
+      "why": "方便 heißt „praktisch“ im Sinn von bequem (坐地铁很方便); 实际 „praktisch“ im Sinn von realistisch, in der Wirklichkeit (这个计划不太实际)."
+    },
+    {
+      "words": [
+        "实际|shi2 ji4",
+        "其实|qi2 shi2"
+      ],
+      "why": "其实 heißt „eigentlich, in Wahrheit“ und steht vor dem Satz; 实际 ist „die Wirklichkeit“ oder „realistisch“, „in Wirklichkeit“ heißt 实际上."
+    },
+    {
+      "words": [
+        "能够|neng2 gou4",
+        "会|hui4",
+        "可以|ke3 yi3",
+        "可|ke3"
+      ],
+      "why": "会 heißt „können“ als etwas Gelerntes (会说汉语); 可以 und 可 heißen „dürfen, möglich sein“ (这里可以拍照吗). 能够 heißt „in der Lage sein“ wie 能."
     }
   ],
   "examples": {
@@ -1743,6 +2274,29 @@
     "我对这里不太熟悉。": "Hier kenne ich mich nicht so gut aus.",
     "我认识他。": "Ich kenne ihn.",
     "这在中国很平常。": "Das ist in China ganz normal.",
-    "我平时七点起床。": "An normalen Tagen stehe ich um sieben auf."
+    "我平时七点起床。": "An normalen Tagen stehe ich um sieben auf.",
+    "你要按时吃药。": "Du musst die Medizin regelmäßig nehmen.",
+    "火车准时到了。": "Der Zug ist pünktlich angekommen.",
+    "他仔细看了这个文件。": "Er hat sich das Dokument genau angesehen.",
+    "老李是一个很细心的人。": "Lao Li ist ein sehr aufmerksamer Mensch.",
+    "这个翻译有一个错误。": "In dieser Übersetzung ist ein Fehler.",
+    "你写错了。": "Du hast es falsch geschrieben.",
+    "我困了，想睡觉。": "Ich bin müde und will schlafen.",
+    "我今天很累。": "Ich bin heute sehr erschöpft.",
+    "资料已发给您。": "Die Unterlagen sind Ihnen bereits geschickt worden.",
+    "我已经吃饭了。": "Ich habe schon gegessen.",
+    "他在文件里查找错误。": "Er sucht im Dokument nach Fehlern.",
+    "我在找我的手机。": "Ich suche mein Handy.",
+    "这个办法能够解决问题。": "Mit dieser Methode lässt sich das Problem lösen.",
+    "我明天不能来。": "Ich kann morgen nicht kommen.",
+    "有什么困难，就告诉我。": "Wenn es Schwierigkeiten gibt, sag mir Bescheid.",
+    "汉字很难写。": "Chinesische Zeichen sind schwer zu schreiben.",
+    "我们明天继续工作。": "Morgen arbeiten wir weiter.",
+    "你说下去，我在听。": "Sprich weiter, ich höre zu.",
+    "我的材料都准备好了。": "Meine Unterlagen sind alle fertig.",
+    "我在网上查了很多资料。": "Ich habe im Internet viel nachgelesen.",
+    "这些词语很难翻译。": "Diese Ausdrücke sind schwer zu übersetzen.",
+    "这个词是什么意思？": "Was bedeutet dieses Wort?",
+    "工资不太高，不过离学校很近。": "Der Lohn ist nicht besonders hoch, aber es ist nah an der Uni."
   }
 }

@@ -2611,6 +2611,857 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv04",
+      "title": "Nur Freunde",
+      "scene": "Lena kommt zum Vorstellungsgespräch ins Büro von Haorans Chef.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "jingli": {
+          "name": "经理",
+          "de": "Chef",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv04-01",
+          "who": "jingli",
+          "zh": "请进，请坐。你就是来面试的丽娜吧？",
+          "words": [
+            "请|qing3",
+            "进|jin4",
+            "请|qing3",
+            "坐|zuo4",
+            "你|ni3",
+            "就|jiu4",
+            "是|shi4",
+            "来|lai2",
+            "面试|mian4 shi4",
+            "的|de5",
+            "丽娜|li4 na4",
+            "吧|ba5"
+          ],
+          "spoken": "qing3/jin4 , qing3/zuo4 . ni3/jiu4/shi4/lai2/mian4 shi4/de5/li4 na4/ba5 ?",
+          "de": "Herein, setz dich bitte. Du bist Lena, die zum Vorstellungsgespräch kommt, oder?",
+          "lit": "Bitte herein, bitte setz dich. Du bist die Lena, die zum Vorstellungsgespräch kommt, nicht wahr?"
+        },
+        {
+          "id": "h4-cv04-02",
+          "who": "lena",
+          "zh": "对，经理您好，我是丽娜。",
+          "words": [
+            "对|dui4",
+            "经理|jing1 li3",
+            "您|nin2",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "dui4 , jing1 li3/nin2/hao3 , wo3/shi4/li4 na4 .",
+          "de": "Ja, guten Tag, ich bin Lena.",
+          "lit": "Richtig, Manager, guten Tag, ich bin Lena.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不是，我是来找浩然的。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "我|wo3",
+                  "是|shi4",
+                  "来|lai2",
+                  "找|zhao3",
+                  "浩然|hao4 ran2",
+                  "的|de5"
+                ],
+                "spoken": "bu2/shi4 , wo3/shi4/lai2/zhao3/hao4 ran2/de5 .",
+                "de": "Nein, ich will zu Haoran.",
+                "why": "Du bist zum Vorstellungsgespräch gekommen."
+              },
+              {
+                "zh": "对，我是来买自行车的。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "是|shi4",
+                  "来|lai2",
+                  "买|mai3",
+                  "自行车|zi4 xing2 che1",
+                  "的|de5"
+                ],
+                "spoken": "dui4 , wo3/shi4/lai2/mai3/zi4 xing2 che1/de5 .",
+                "de": "Ja, ich möchte ein Fahrrad kaufen.",
+                "why": "Du kommst wegen der Stelle, nicht wegen eines Fahrrads."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-03",
+          "who": "jingli",
+          "zh": "我们好像见过……你是小刘的女朋友！",
+          "words": [
+            "我们|wo3 men5",
+            "好像|hao3 xiang4",
+            "见|jian4",
+            "过|guo5",
+            "你|ni3",
+            "是|shi4",
+            "小|xiao3",
+            "刘|liu2",
+            "的|de5",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "wo3 men5/hao3 xiang4/jian4/guo5/ni3/shi4/xiao3/liu2/de5/nv3 peng2 you5 !",
+          "de": "Wir kennen uns doch … Du bist Xiao Lius Freundin!",
+          "lit": "Wir haben uns anscheinend schon gesehen … Du bist Xiao Lius Freundin!"
+        },
+        {
+          "id": "h4-cv04-04",
+          "who": "lena",
+          "zh": "不是，不是。我跟浩然只是朋友，上次我是来给他送手机的。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "跟|gen1",
+            "浩然|hao4 ran2",
+            "只是|zhi3 shi4",
+            "朋友|peng2 you5",
+            "上|shang4",
+            "次|ci4",
+            "我|wo3",
+            "是|shi4",
+            "来|lai2",
+            "给|gei3",
+            "他|ta1",
+            "送|song4",
+            "手机|shou3 ji1",
+            "的|de5"
+          ],
+          "spoken": "bu2/shi4 , bu2/shi4 . wo3/gen1/hao4 ran2/zhi3 shi4/peng2 you5 , shang4/ci4/wo3/shi4/lai2/gei3/ta1/song4/shou3 ji1/de5 .",
+          "de": "Nein, nein. Haoran und ich sind nur befreundet. Letztes Mal habe ich ihm sein Handy gebracht.",
+          "lit": "Nein, nein. Ich und Haoran sind nur Freunde, letztes Mal bin ich gekommen, um ihm das Handy zu bringen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，我们下个月结婚。",
+                "words": [
+                  "对|dui4",
+                  "我们|wo3 men5",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "结婚|jie2 hun1"
+                ],
+                "spoken": "dui4 , wo3 men5/xia4/ge5/yue4/jie2 hun1 .",
+                "de": "Ja, wir heiraten nächsten Monat.",
+                "why": "Du und Haoran seid nur befreundet."
+              },
+              {
+                "zh": "不是，我不认识小刘。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "小|xiao3",
+                  "刘|liu2"
+                ],
+                "spoken": "bu2/shi4 , wo3/bu2/ren4 shi5/xiao3/liu2 .",
+                "de": "Nein, ich kenne Xiao Liu nicht.",
+                "why": "Xiao Liu ist Haoran, und den kennst du gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-05",
+          "who": "jingli",
+          "zh": "明白，明白，我不会告诉别人的。那我们开始吧。你有翻译经验吗？",
+          "words": [
+            "明白|ming2 bai5",
+            "明白|ming2 bai5",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "告诉|gao4 su5",
+            "别人|bie2 ren2",
+            "的|de5",
+            "那|na4",
+            "我们|wo3 men5",
+            "开始|kai1 shi3",
+            "吧|ba5",
+            "你|ni3",
+            "有|you3",
+            "翻译|fan1 yi4",
+            "经验|jing1 yan4",
+            "吗|ma5"
+          ],
+          "spoken": "ming2 bai5 , ming2 bai5 , wo3/bu2/hui4/gao4 su5/bie2 ren2/de5 . na4/wo3 men5/kai1 shi3/ba5 . ni2/you3/fan1 yi4/jing1 yan4/ma5 ?",
+          "de": "Verstehe, verstehe, ich sag es niemandem. Dann fangen wir an. Hast du Erfahrung im Übersetzen?",
+          "lit": "Verstanden, verstanden, ich werde es anderen nicht sagen. Dann fangen wir an. Hast du Übersetzungserfahrung?"
+        },
+        {
+          "id": "h4-cv04-06",
+          "who": "lena",
+          "zh": "在翻译方面，我还没有经验。不过我的德语和英语都很流利。",
+          "words": [
+            "在|zai4",
+            "翻译|fan1 yi4",
+            "方面|fang1 mian4",
+            "我|wo3",
+            "还|hai2",
+            "没有|mei2 you3",
+            "经验|jing1 yan4",
+            "不过|bu2 guo4",
+            "我|wo3",
+            "的|de5",
+            "德语|de2 yu3",
+            "和|he2",
+            "英语|ying1 yu3",
+            "都|dou1",
+            "很|hen3",
+            "流利|liu2 li4"
+          ],
+          "spoken": "zai4/fan1 yi4/fang1 mian4 , wo3/hai2/mei2 you3/jing1 yan4 . bu2 guo4/wo3/de5/de2 yu3/he2/ying1 yu3/dou1/hen3/liu2 li4 .",
+          "de": "Was das Übersetzen angeht, habe ich noch keine Erfahrung. Aber ich spreche fließend Deutsch und Englisch.",
+          "lit": "Was das Übersetzen betrifft, habe ich noch keine Erfahrung. Aber mein Deutsch und Englisch sind beide sehr fließend.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我有很多经验，我是博士。",
+                "words": [
+                  "我|wo3",
+                  "有|you3",
+                  "很|hen3",
+                  "多|duo1",
+                  "经验|jing1 yan4",
+                  "我|wo3",
+                  "是|shi4",
+                  "博士|bo2 shi4"
+                ],
+                "spoken": "wo2/you2/hen3/duo1/jing1 yan4 , wo3/shi4/bo2 shi4 .",
+                "de": "Ich habe viel Erfahrung, ich habe einen Doktortitel.",
+                "why": "Du hast noch keine Erfahrung im Übersetzen, und du bist ehrlich."
+              },
+              {
+                "zh": "我没有经验，也不会说德语。",
+                "words": [
+                  "我|wo3",
+                  "没有|mei2 you3",
+                  "经验|jing1 yan4",
+                  "也|ye3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "wo3/mei2 you3/jing1 yan4 , ye3/bu2/hui4/shuo1/de2 yu3 .",
+                "de": "Ich habe keine Erfahrung und spreche auch kein Deutsch.",
+                "why": "Deutsch ist deine Muttersprache."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-07",
+          "who": "jingli",
+          "zh": "你的汉语也说得很流利。你觉得自己有什么优点和缺点？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "也|ye3",
+            "说|shuo1",
+            "得|de5",
+            "很|hen3",
+            "流利|liu2 li4",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "有|you3",
+            "什么|shen2 me5",
+            "优点|you1 dian3",
+            "和|he2",
+            "缺点|que1 dian3"
+          ],
+          "spoken": "ni3/de5/han4 yu2/ye3/shuo1/de5/hen3/liu2 li4 . ni3/jue2 de5/zi4 ji2/you3/shen2 me5/you1 dian3/he2/que1 dian3 ?",
+          "de": "Dein Chinesisch ist auch fließend. Was sind deine Stärken und Schwächen, was meinst du?",
+          "lit": "Du sprichst auch Chinesisch sehr fließend. Was für Stärken und Schwächen hast du, findest du?"
+        },
+        {
+          "id": "h4-cv04-08",
+          "who": "lena",
+          "zh": "我的优点是做事认真。我的缺点是……太诚实了。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "优点|you1 dian3",
+            "是|shi4",
+            "做|zuo4",
+            "事|shi4",
+            "认真|ren4 zhen1",
+            "我|wo3",
+            "的|de5",
+            "缺点|que1 dian3",
+            "是|shi4",
+            "太|tai4",
+            "诚实|cheng2 shi2",
+            "了|le5"
+          ],
+          "spoken": "wo3/de5/you1 dian3/shi4/zuo4/shi4/ren4 zhen1 . wo3/de5/que1 dian3/shi4/tai4/cheng2 shi2/le5 .",
+          "de": "Meine Stärke ist, dass ich gewissenhaft arbeite. Meine Schwäche ist … ich bin zu ehrlich.",
+          "lit": "Meine Stärke ist, die Dinge gewissenhaft zu tun. Meine Schwäche ist … zu ehrlich zu sein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我没有缺点，也没有优点。",
+                "words": [
+                  "我|wo3",
+                  "没有|mei2 you3",
+                  "缺点|que1 dian3",
+                  "也|ye3",
+                  "没有|mei2 you3",
+                  "优点|you1 dian3"
+                ],
+                "spoken": "wo3/mei2 you3/que1 dian3 , ye3/mei2 you3/you1 dian3 .",
+                "de": "Ich habe keine Schwächen und auch keine Stärken.",
+                "why": "Er will etwas über dich wissen, und jeder hat beides."
+              },
+              {
+                "zh": "我的优点是每天都迟到。",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "优点|you1 dian3",
+                  "是|shi4",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "迟到|chi2 dao4"
+                ],
+                "spoken": "wo3/de5/you1 dian3/shi4/mei3/tian1/dou1/chi2 dao4 .",
+                "de": "Meine Stärke ist, dass ich jeden Tag zu spät komme.",
+                "why": "Zuspätkommen ist keine Stärke."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-09",
+          "who": "jingli",
+          "zh": "太诚实？好，那你说说，你觉得我们公司怎么样？",
+          "words": [
+            "太|tai4",
+            "诚实|cheng2 shi2",
+            "好|hao3",
+            "那|na4",
+            "你|ni3",
+            "说说|shuo1 shuo5",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "我们|wo3 men5",
+            "公司|gong1 si1",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "tai4/cheng2 shi2 ? hao3 , na4/ni3/shuo1 shuo5 , ni3/jue2 de5/wo3 men5/gong1 si1/zen3 me5 yang4 ?",
+          "de": "Zu ehrlich? Gut, dann sag mal: Wie findest du unsere Firma?",
+          "lit": "Zu ehrlich? Gut, dann sag ein wenig, wie findest du unsere Firma?"
+        },
+        {
+          "id": "h4-cv04-10",
+          "who": "lena",
+          "zh": "公司很好，就是会议室里没有椅子。",
+          "words": [
+            "公司|gong1 si1",
+            "很|hen3",
+            "好|hao3",
+            "就|jiu4",
+            "是|shi4",
+            "会议|hui4 yi4",
+            "室|shi4",
+            "里|li3",
+            "没有|mei2 you3",
+            "椅子|yi3 zi5"
+          ],
+          "spoken": "gong1 si1/hen2/hao3 , jiu4/shi4/hui4 yi4/shi4/li5/mei2 you2/yi3 zi5 .",
+          "de": "Die Firma ist toll, nur gibt es im Sitzungsraum keine Stühle.",
+          "lit": "Die Firma ist sehr gut, nur gibt es im Sitzungsraum keine Stühle.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "公司很好，可是我不喜欢自行车。",
+                "words": [
+                  "公司|gong1 si1",
+                  "很|hen3",
+                  "好|hao3",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "自行车|zi4 xing2 che1"
+                ],
+                "spoken": "gong1 si1/hen2/hao3 , ke3 shi4/wo3/bu4/xi3 huan5/zi4 xing2 che1 .",
+                "de": "Die Firma ist toll, aber ich mag keine Fahrräder.",
+                "why": "Das wäre unhöflich, und es stimmt auch nicht."
+              },
+              {
+                "zh": "我不知道，我没来过。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "没|mei2",
+                  "来|lai2",
+                  "过|guo5"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , wo3/mei2/lai2/guo5 .",
+                "de": "Weiß ich nicht, ich war noch nie hier.",
+                "why": "Du warst schon einmal hier und hast Haoran sein Handy gebracht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-11",
+          "who": "jingli",
+          "zh": "你说得对！我们开会都站着，那是小刘想的办法。",
+          "words": [
+            "你|ni3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "我们|wo3 men5",
+            "开会|kai1 hui4",
+            "都|dou1",
+            "站|zhan4",
+            "着|zhe5",
+            "那|na4",
+            "是|shi4",
+            "小|xiao3",
+            "刘|liu2",
+            "想|xiang3",
+            "的|de5",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "ni3/shuo1/de5/dui4 ! wo3 men5/kai1 hui4/dou1/zhan4/zhe5 , na4/shi4/xiao3/liu2/xiang3/de5/ban4 fa3 .",
+          "de": "Stimmt genau! Wir tagen im Stehen, das war Xiao Lius Idee.",
+          "lit": "Du sagst richtig! Wir stehen bei Sitzungen alle, das ist die Methode, die Xiao Liu sich ausgedacht hat."
+        },
+        {
+          "id": "h4-cv04-12",
+          "who": "lena",
+          "zh": "我知道，他跟我说过。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "他|ta1",
+            "跟|gen1",
+            "我|wo3",
+            "说|shuo1",
+            "过|guo5"
+          ],
+          "spoken": "wo3/zhi1 dao4 , ta1/gen1/wo3/shuo1/guo5 .",
+          "de": "Ich weiß, er hat es mir erzählt.",
+          "lit": "Ich weiß, er hat es mir gesagt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "小刘是谁？",
+                "words": [
+                  "小|xiao3",
+                  "刘|liu2",
+                  "是|shi4",
+                  "谁|shei2"
+                ],
+                "spoken": "xiao3/liu2/shi4/shei2 ?",
+                "de": "Wer ist Xiao Liu?",
+                "why": "Xiao Liu ist Haoran, so nennt ihn der Chef."
+              },
+              {
+                "zh": "我知道，是我想的办法。",
+                "words": [
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "是|shi4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "的|de5",
+                  "办法|ban4 fa3"
+                ],
+                "spoken": "wo3/zhi1 dao4 , shi4/wo2/xiang3/de5/ban4 fa3 .",
+                "de": "Ich weiß, das war meine Idee.",
+                "why": "Die Idee mit den Stühlen hatte Haoran, nicht du."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-13",
+          "who": "jingli",
+          "zh": "好。你的条件符合我们的要求。下个星期二能来上班吗？",
+          "words": [
+            "好|hao3",
+            "你|ni3",
+            "的|de5",
+            "条件|tiao2 jian4",
+            "符合|fu2 he2",
+            "我们|wo3 men5",
+            "的|de5",
+            "要求|yao1 qiu2",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "二|er4",
+            "能|neng2",
+            "来|lai2",
+            "上班|shang4 ban1",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 . ni3/de5/tiao2 jian4/fu2 he2/wo3 men5/de5/yao1 qiu2 . xia4/ge5/xing1 qi1/er4/neng2/lai2/shang4 ban1/ma5 ?",
+          "de": "Gut. Du erfüllst unsere Anforderungen. Kannst du nächsten Dienstag anfangen?",
+          "lit": "Gut. Deine Voraussetzungen entsprechen unseren Anforderungen. Kannst du nächsten Dienstag zur Arbeit kommen?"
+        },
+        {
+          "id": "h4-cv04-14",
+          "who": "lena",
+          "zh": "能！谢谢经理！",
+          "words": [
+            "能|neng2",
+            "谢谢|xie4 xie5",
+            "经理|jing1 li3"
+          ],
+          "spoken": "neng2 ! xie4 xie5/jing1 li3 !",
+          "de": "Ja! Vielen Dank!",
+          "lit": "Kann ich! Danke, Manager!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不能，下个星期二我要去汉堡。",
+                "words": [
+                  "不|bu4",
+                  "能|neng2",
+                  "下|xia4",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "二|er4",
+                  "我|wo3",
+                  "要|yao4",
+                  "去|qu4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "bu4/neng2 , xia4/ge5/xing1 qi1/er4/wo3/yao4/qu4/han4 bao3 .",
+                "de": "Nein, nächsten Dienstag fliege ich nach Hamburg.",
+                "why": "Du bist gerade erst aus Hamburg zurück und willst die Stelle."
+              },
+              {
+                "zh": "不用了，谢谢。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "谢谢|xie4 xie5"
+                ],
+                "spoken": "bu2 yong4/le5 , xie4 xie5 .",
+                "de": "Nein danke, nicht nötig.",
+                "why": "Du willst den Job doch haben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-15",
+          "who": "jingli",
+          "zh": "对了，小刘知道你今天来面试吗？",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "小|xiao3",
+            "刘|liu2",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "来|lai2",
+            "面试|mian4 shi4",
+            "吗|ma5"
+          ],
+          "spoken": "dui4/le5 , xiao3/liu2/zhi1 dao4/ni3/jin1 tian1/lai2/mian4 shi4/ma5 ?",
+          "de": "Ach ja, weiß Xiao Liu, dass du heute zum Vorstellungsgespräch kommst?",
+          "lit": "Richtig, weiß Xiao Liu, dass du heute zum Vorstellungsgespräch kommst?"
+        },
+        {
+          "id": "h4-cv04-16",
+          "who": "lena",
+          "zh": "知道，招聘信息就是他发给我的。",
+          "words": [
+            "知道|zhi1 dao4",
+            "招聘|zhao1 pin4",
+            "信息|xin4 xi1",
+            "就|jiu4",
+            "是|shi4",
+            "他|ta1",
+            "发|fa1",
+            "给|gei3",
+            "我|wo3",
+            "的|de5"
+          ],
+          "spoken": "zhi1 dao4 , zhao1 pin4/xin4 xi1/jiu4/shi4/ta1/fa1/gei2/wo3/de5 .",
+          "de": "Ja, er hat mir die Stellenanzeige doch geschickt.",
+          "lit": "Ja, die Stelleninformation hat genau er mir geschickt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不知道，他现在在汉堡。",
+                "words": [
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "他|ta1",
+                  "现在|xian4 zai4",
+                  "在|zai4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "bu4/zhi1 dao4 , ta1/xian4 zai4/zai4/han4 bao3 .",
+                "de": "Nein, er ist gerade in Hamburg.",
+                "why": "Haoran ist in Peking, er arbeitet hier im Haus."
+              },
+              {
+                "zh": "不知道，我是在网上看见的。",
+                "words": [
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "是|shi4",
+                  "在|zai4",
+                  "网上|wang3 shang5",
+                  "看见|kan4 jian4",
+                  "的|de5"
+                ],
+                "spoken": "bu4/zhi1 dao4 , wo3/shi4/zai4/wang3 shang5/kan4 jian4/de5 .",
+                "de": "Nein, ich habe sie im Internet gesehen.",
+                "why": "Haoran hat dir die Anzeige geschickt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv04-17",
+          "who": "jingli",
+          "zh": "明白，明白。放心，我什么都不会说的。",
+          "words": [
+            "明白|ming2 bai5",
+            "明白|ming2 bai5",
+            "放心|fang4 xin1",
+            "我|wo3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "的|de5"
+          ],
+          "spoken": "ming2 bai5 , ming2 bai5 . fang4 xin1 , wo3/shen2 me5/dou1/bu2/hui4/shuo1/de5 .",
+          "de": "Verstehe, verstehe. Keine Sorge, ich sag kein Wort.",
+          "lit": "Verstanden, verstanden. Beruhige dich, ich werde gar nichts sagen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Für wen hält der Chef Lena zuerst?",
+          "options": [
+            "für Haorans Freundin",
+            "für eine Kundin",
+            "für Haorans Schwester"
+          ],
+          "answer": 0,
+          "at": "h4-cv04-03"
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv04-04",
+          "q": {
+            "id": "h4-cv04-q1",
+            "zh": "丽娜上次为什么来公司？",
+            "words": [
+              "丽娜|li4 na4",
+              "上|shang4",
+              "次|ci4",
+              "为什么|wei4 shen2 me5",
+              "来|lai2",
+              "公司|gong1 si1"
+            ],
+            "spoken": "li4 na4/shang4/ci4/wei4 shen2 me5/lai2/gong1 si1 ?",
+            "de": "Warum war Lena letztes Mal in der Firma?"
+          },
+          "options": [
+            {
+              "id": "h4-cv04-q1a",
+              "zh": "她来给浩然送手机。",
+              "words": [
+                "她|ta1",
+                "来|lai2",
+                "给|gei3",
+                "浩然|hao4 ran2",
+                "送|song4",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "ta1/lai2/gei3/hao4 ran2/song4/shou3 ji1 .",
+              "de": "Sie hat Haoran sein Handy gebracht."
+            },
+            {
+              "id": "h4-cv04-q1b",
+              "zh": "她来面试。",
+              "words": [
+                "她|ta1",
+                "来|lai2",
+                "面试|mian4 shi4"
+              ],
+              "spoken": "ta1/lai2/mian4 shi4 .",
+              "de": "Sie hatte ein Vorstellungsgespräch."
+            },
+            {
+              "id": "h4-cv04-q1c",
+              "zh": "她来买自行车。",
+              "words": [
+                "她|ta1",
+                "来|lai2",
+                "买|mai3",
+                "自行车|zi4 xing2 che1"
+              ],
+              "spoken": "ta1/lai2/mai3/zi4 xing2 che1 .",
+              "de": "Sie wollte ein Fahrrad kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv04-05",
+          "gap": 15,
+          "wrong": [
+            "缺点|que1 dian3",
+            "博士|bo2 shi4"
+          ]
+        },
+        {
+          "q": "Was ist nach Lenas Worten ihre Schwäche?",
+          "options": [
+            "Sie ist zu ehrlich.",
+            "Sie kommt oft zu spät.",
+            "Sie spricht nicht gut Chinesisch."
+          ],
+          "answer": 0,
+          "at": "h4-cv04-08"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv04-05",
+            "h4-cv04-07",
+            "h4-cv04-13",
+            "h4-cv04-15"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv04-09",
+          "at": "h4-cv04-11",
+          "q": {
+            "id": "h4-cv04-q2",
+            "zh": "会议室里为什么没有椅子？",
+            "words": [
+              "会议|hui4 yi4",
+              "室|shi4",
+              "里|li3",
+              "为什么|wei4 shen2 me5",
+              "没有|mei2 you3",
+              "椅子|yi3 zi5"
+            ],
+            "spoken": "hui4 yi4/shi4/li5/wei4 shen2 me5/mei2 you2/yi3 zi5 ?",
+            "de": "Warum gibt es im Sitzungsraum keine Stühle?"
+          },
+          "options": [
+            {
+              "id": "h4-cv04-q2a",
+              "zh": "他们开会都站着。",
+              "words": [
+                "他们|ta1 men5",
+                "开会|kai1 hui4",
+                "都|dou1",
+                "站|zhan4",
+                "着|zhe5"
+              ],
+              "spoken": "ta1 men5/kai1 hui4/dou1/zhan4/zhe5 .",
+              "de": "Sie tagen im Stehen."
+            },
+            {
+              "id": "h4-cv04-q2b",
+              "zh": "椅子太贵了。",
+              "words": [
+                "椅子|yi3 zi5",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "yi3 zi5/tai4/gui4/le5 .",
+              "de": "Stühle sind zu teuer."
+            },
+            {
+              "id": "h4-cv04-q2c",
+              "zh": "椅子都在经理的办公室。",
+              "words": [
+                "椅子|yi3 zi5",
+                "都|dou1",
+                "在|zai4",
+                "经理|jing1 li3",
+                "的|de5",
+                "办公室|ban4 gong1 shi4"
+              ],
+              "spoken": "yi3 zi5/dou1/zai4/jing1 li3/de5/ban4 gong1 shi4 .",
+              "de": "Die Stühle sind alle im Büro des Chefs."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h4-cv04-12"
+        },
+        {
+          "q": "Wann fängt Lena an?",
+          "options": [
+            "nächsten Dienstag",
+            "morgen",
+            "nach dem Frühlingsfest"
+          ],
+          "answer": 0,
+          "at": "h4-cv04-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "面试|mian4 shi4",
+            "经验|jing1 yan4",
+            "诚实|cheng2 shi2",
+            "符合|fu2 he2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

@@ -663,6 +663,201 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g60",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 323",
+      "title": "Aber: 不过",
+      "summary": "不过 (búguò) verbindet zwei Sätze wie 但是 und 可是: Erst kommt etwas, dann eine Einschränkung oder etwas, das anders ist. 工资不太高，不过离学校很近。 Der Lohn ist nicht besonders hoch, aber es ist nah an der Uni.",
+      "explain": [
+        "不过 klingt weicher als 但是. Oft ist der erste Teil gut und der zweite schränkt nur ein wenig ein: 我也想去，不过明天我有课。",
+        "不过 steht am Anfang des zweiten Satzes, vor dem Subjekt oder ohne Subjekt: 她很想去应聘，不过她要先问问学校。",
+        "Am Satzanfang mit Komma kann 不过 auch nur etwas nachschieben: 不过，你要先问问学校。"
+      ],
+      "patterns": [
+        {
+          "form": "…，不过 …",
+          "de": "…, aber / allerdings …"
+        }
+      ],
+      "examples": [
+        "h4-l15-s23",
+        "h4-l15-s24",
+        "h4-l15-s25",
+        "h4-l15-s26"
+      ],
+      "pitfalls": [
+        "不过 steht vorn im zweiten Satz, nie am Ende: 工资不高，不过很有意思, nicht 工资不高，很有意思不过."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g61",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 278",
+      "title": "Was … betrifft: 在 … 方面",
+      "summary": "在 … 方面 (zài … fāngmiàn) nennt den Bereich, über den man spricht: 在翻译方面，丽娜还没有经验。 Was das Übersetzen angeht, hat Lena noch keine Erfahrung.",
+      "explain": [
+        "Zwischen 在 und 方面 steht ein Nomen oder ein kurzes Verb: 在学习方面, 在语言方面, 在工作方面.",
+        "Meist steht 在 … 方面 vorn, mit Komma. Es kann auch hinter dem Subjekt stehen: 她在语言方面很有能力。",
+        "Du kennst 方面 aus 一方面 …，另一方面 … (einerseits …, andererseits …). Mit 在 … 方面 grenzt man einen Bereich ab: in diesem Punkt so, in einem anderen vielleicht anders."
+      ],
+      "patterns": [
+        {
+          "form": "在 + Bereich + 方面，…",
+          "de": "was … betrifft, im Bereich …"
+        },
+        {
+          "form": "Subjekt + 在 + Bereich + 方面 + …",
+          "de": "jemand ist im Bereich … (so)"
+        }
+      ],
+      "examples": [
+        "h4-l16-s09",
+        "h4-l16-s10",
+        "h4-l16-s12"
+      ],
+      "pitfalls": [
+        "方面 gehört dazu: 在翻译方面, nicht nur 在翻译 (das hieße „beim Übersetzen gerade“)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g62",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Sich in China bewerben",
+      "summary": "Stellen werden in China meist im Internet ausgeschrieben (招聘信息). Wer sich bewirbt (应聘), schickt einen Lebenslauf, und oft folgt ein Vorstellungsgespräch (面试 miànshì).",
+      "explain": [
+        "Ein Lebenslauf (简历 jiǎnlì) hat in China oft ein Foto. Im Gespräch wird gern nach Stärken und Schwächen gefragt: 你有什么优点和缺点？",
+        "Für ausländische Studierende gilt eine eigene Regel: Wer außerhalb der Uni jobben oder ein Praktikum machen will, braucht zuerst die Zustimmung seiner Uni. Danach trägt die Ausländerbehörde der Polizei Ort und Zeitraum in den Aufenthaltstitel ein. Ohne diesen Eintrag ist der Job nicht erlaubt.",
+        "So steht es seit dem 1. September 2013 in Paragraf 22 der chinesischen Verordnung über die Ein- und Ausreise von Ausländern."
+      ],
+      "patterns": [
+        {
+          "form": "招聘 (zhāopìn)",
+          "de": "Stellen ausschreiben, einstellen (die Firma)"
+        },
+        {
+          "form": "应聘 (yìngpìn)",
+          "de": "sich bewerben (wer die Stelle will)"
+        },
+        {
+          "form": "面试 (miànshì)",
+          "de": "Vorstellungsgespräch"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g63",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 301",
+      "title": "Wie oft, wie lange: 把文件看了两遍",
+      "summary": "Im Satz mit 把 kann hinter dem Verb stehen, wie oft oder wie lange man etwas tut: 丽娜把文件仔细地看了两遍。 Lena liest das Dokument zweimal sorgfältig durch.",
+      "explain": [
+        "Die Reihenfolge ist: Subjekt + 把 + Ding + Verb + 了 + wie oft / wie lange. Wie oft: 一遍, 两次, 一下. Wie lange: 半天, 很久, 一个小时.",
+        "遍 (biàn) heißt „einmal ganz, von Anfang bis Ende“: 读了一遍 heißt, man hat alles gelesen. 次 zählt nur, wie oft etwas geschieht.",
+        "Mit 把 steht das Ding im Mittelpunkt: Mit diesem Dokument geschieht etwas, und zwar zweimal. Ohne 把 sagt man 她看了两遍文件."
+      ],
+      "patterns": [
+        {
+          "form": "把 + Ding + Verb + 了 + 一遍 / 两次 / 一下",
+          "de": "etwas einmal / zweimal / kurz …"
+        },
+        {
+          "form": "把 + Ding + Verb + 了 + 半天 / 很久",
+          "de": "etwas eine ganze Weile / lange …"
+        }
+      ],
+      "examples": [
+        "h4-l17-s23",
+        "h4-l17-s24",
+        "h4-l17-s25",
+        "h4-l17-s26"
+      ],
+      "pitfalls": [
+        "Die Zahl steht hinter dem Verb, nicht davor: 把文件看了两遍, nicht 把文件两遍看了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g64",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 252",
+      "title": "Rechtzeitig und schon: 按时, 已",
+      "summary": "按时 (ànshí) heißt „zur festgesetzten Zeit, termingerecht“, 已 (yǐ) heißt „schon“ wie 已经, nur kürzer und förmlicher: 我们一定要按时完成任务。 Wir müssen die Aufgabe unbedingt termingerecht erledigen. 资料已准备好。 Die Unterlagen sind bereits fertig.",
+      "explain": [
+        "按时 steht vor dem Verb und sagt, dass etwas zum vereinbarten Termin geschieht: 按时完成, 按时吃药, 按时交. 准时 heißt „pünktlich“ zu einem Zeitpunkt: 准时到, 准时开会.",
+        "已 steht wie 已经 vor dem Verb, aber vor allem in Mitteilungen, Nachrichten und Geschriebenem: 客人已买好了飞机票。 Im Gespräch sagt man meist 已经.",
+        "已 ist nur eine Silbe. Ein 了 am Satzende braucht es nicht unbedingt: 会议已结束。"
+      ],
+      "patterns": [
+        {
+          "form": "按时 + Verb",
+          "de": "zum festgesetzten Termin …, termingerecht …"
+        },
+        {
+          "form": "已 + Verb",
+          "de": "bereits … (förmlich, geschrieben)"
+        }
+      ],
+      "examples": [
+        "h4-l18-s16",
+        "h4-l18-s17",
+        "h4-l18-s18"
+      ],
+      "pitfalls": [
+        "已 steht nie allein als Antwort. Auf „Schon fertig?“ antwortet man 已经好了, nicht 已."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g65",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 286",
+      "title": "Arbeit ist Arbeit: X是X，Y是Y",
+      "summary": "X是X，Y是Y sagt, dass man zwei Dinge auseinanderhält: 工作是工作，朋友是朋友。 Arbeit ist Arbeit, und Freunde sind Freunde.",
+      "explain": [
+        "Vor und hinter 是 steht dasselbe Wort: 你是你，我是我. Oft folgt, warum man trennt: 你是你，我是我，我们的任务不一样。",
+        "Man sagt damit: Das eine hat mit dem anderen nichts zu tun, man mischt es nicht. 学习是学习，打工是打工。"
+      ],
+      "patterns": [
+        {
+          "form": "X是X，Y是Y",
+          "de": "X ist X, und Y ist Y (man trennt beides)"
+        }
+      ],
+      "examples": [
+        "h4-l18-s30",
+        "h4-l18-s31",
+        "h4-l18-s32",
+        "h4-l18-s33"
+      ],
+      "pitfalls": [
+        "Beide Hälften gehören dazu: 工作是工作 allein klingt unfertig; man sagt, wovon man es trennt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }
