@@ -190,9 +190,9 @@
     const lag = trail(closed, total / steps)
     const landed = Math.max(1, landIndex(closed, out), landIndex(closedBottom, out))
     const inner = closed.map((c, i) => {
-      // außerhalb einer Reihe geht der Inhalt genau mit der Form: eilte er voraus, bliebe eine große leere Fläche
+      // außerhalb einer Wackelreihe geht der Inhalt genau mit der Form: eilte er voraus, bliebe eine große leere Fläche
       // stehen, die hell aufblitzt
-      const gap = out && inRow ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
+      const gap = out && slides ? Math.max(0, c - lag[i]) * (1 - smooth(ramp(i / landed, 0.5, 1))) : 0
       return Math.min(1, c + gap)
     })
     // wie weit die ganze Form zu ist, an ihrer Lage gemessen: die Kante, die noch am weitesten weg ist, zählt. Erst wenn auch die Unterkante am
@@ -254,7 +254,7 @@
     // Ein einzelner Knopf liegt oft weit vom Fenster (am Handy unten) und ist so breit wie es: Dort vergeht der Inhalt
     // erst, wenn die ganze Form klein wird, sonst bliebe eine leere Fläche stehen
     const fades = inner.map((c, i) =>
-      String(round(out ? (inRow ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(whole[i], 0.55, 0.85)) : 1 - ramp(c, 0.82, 0.97))),
+      String(round(out ? (slides ? 1 - ramp(c, 0.4, 0.72) : 1 - ramp(whole[i], 0.55, 0.85)) : 1 - ramp(c, 0.82, 0.97))),
     )
     const labels = whole.map((c) => ({ transform: `scale(${round(0.6 + 0.4 * ramp(c, 0.6, 1))})`, opacity: String(round(ramp(c, 0.8, 0.98))) }))
     label.style.willChange = 'transform, opacity'
@@ -267,7 +267,7 @@
       shade.style.opacity = k >= shadeOff ? '0' : String(round(inRow ? 1 - ramp(whole[k], 0.4, 0.95) : 1 - smooth(ramp(whole[k], 0.15, 0.9))))
       // Rand und Schatten kommen außerhalb einer Reihe erst allmählich, wenn die Form schon Fenster ist: Eine helle
       // Randlinie hob sich sonst gleich am Knopf hart von einer farbigen Fläche ab
-      if (!inRow) path.style.strokeOpacity = String(round(1 - smooth(ramp(whole[k], 0.1, 0.65))))
+      if (!slides) path.style.strokeOpacity = String(round(1 - smooth(ramp(whole[k], 0.1, 0.65))))
       path.style.fill = mix(own.backgroundColor, fill, t)
       path.style.stroke = mix(own.borderTopColor, edge, t)
       for (const { band, frames } of bands) {
@@ -698,6 +698,7 @@
   }
   /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen als Feder-Kette in seine Lücke (slideRow) */
   let inRow = false
+  let slides = false
   /**
    * Eine Zeile, die zum Fenster wird, gibt ihren Platz frei: Ihr Außenabstand wird weich negativ, so rückt alles danach
    * in einem Stück nach, auch der Rest der Seite. Das beginnt mit dem Lösen der Form und läuft etwas länger als sie,
@@ -738,7 +739,9 @@
     origin = opener()
     // jeder Knopf wird ganz zu seinem Fenster und fließt beim Schließen wieder hinein
     folding = !!origin && !still()
-    inRow = !!origin?.closest('[data-fold]')
+    // `data-flask`: fließt wie die Knöpfe einer Reihe aus dem Knopf, ohne dass die Nachbarn nachrücken
+    inRow = !!origin?.closest('[data-fold], [data-flask]')
+    slides = !!origin?.closest('[data-fold]')
     if (origin) {
       place(node, origin)
       float(node, origin)
@@ -747,7 +750,8 @@
       const t = morph(node, origin, false, true)
       const o = origin
       clearTimeout(shown)
-      if (inRow) slideRow(o, () => (o.style.display = 'none'))
+      if (slides) slideRow(o, () => (o.style.display = 'none'))
+      else if (inRow) o.style.opacity = '0'
       // Eine Zeile bleibt als leerer Platz in der Liste stehen (nichts rückt nach), bis das Fenster zurückfließt
       else {
         o.style.opacity = '0'
@@ -760,7 +764,7 @@
     return enter(node, { y: 16, scale: 0.92 })
   }
   function go(node: HTMLElement) {
-    if (folding && origin?.isConnected && inRow) {
+    if (folding && origin?.isConnected && slides) {
       const o = origin
       const land = foldArrival()
       const box = slideRow(o, () => (o.style.display = ''), { landing: land.ms, rate: land.rate, width: node.offsetWidth })
