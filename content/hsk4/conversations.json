@@ -3462,6 +3462,917 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv05",
+      "title": "Heute bin ich die Kundin",
+      "scene": "Am Abend nach der ersten Verhandlung üben Lena und Haoran für morgen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv05-01",
+          "who": "haoran",
+          "zh": "丽娜，经理说，明天让我跟客人谈价格。我有点儿紧张。",
+          "words": [
+            "丽娜|li4 na4",
+            "经理|jing1 li3",
+            "说|shuo1",
+            "明天|ming2 tian1",
+            "让|rang4",
+            "我|wo3",
+            "跟|gen1",
+            "客人|ke4 ren2",
+            "谈|tan2",
+            "价格|jia4 ge2",
+            "我|wo3",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "li4 na4 , jing1 li3/shuo1 , ming2 tian1/rang4/wo3/gen1/ke4 ren2/tan2/jia4 ge2 . wo2/you2 dian2 r5/jin3 zhang1 .",
+          "de": "Lena, der Chef sagt, morgen soll ich mit den Gästen über den Preis verhandeln. Ich bin ein bisschen nervös.",
+          "lit": "Lena, der Chef sagt, morgen lässt er mich mit den Gästen über den Preis sprechen. Ich bin etwas nervös."
+        },
+        {
+          "id": "h4-cv05-02",
+          "who": "lena",
+          "zh": "别紧张，我们先练习一下。今天我是那位女士，你是负责人。",
+          "words": [
+            "别|bie2",
+            "紧张|jin3 zhang1",
+            "我们|wo3 men5",
+            "先|xian1",
+            "练习|lian4 xi2",
+            "一下|yi2 xia4",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "是|shi4",
+            "那|na4",
+            "位|wei4",
+            "女士|nv3 shi4",
+            "你|ni3",
+            "是|shi4",
+            "负责人|fu4 ze2 ren2"
+          ],
+          "spoken": "bie2/jin3 zhang1 , wo3 men5/xian1/lian4 xi2/yi2 xia4 . jin1 tian1/wo3/shi4/na4/wei4/nv3 shi4 , ni3/shi4/fu4 ze2 ren2 .",
+          "de": "Keine Panik, wir üben erst mal. Heute bin ich die Dame, und du bist der Verantwortliche.",
+          "lit": "Sei nicht nervös, wir üben zuerst kurz. Heute bin ich jene Dame, du bist der Verantwortliche.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "别紧张，明天你不用去公司。",
+                "words": [
+                  "别|bie2",
+                  "紧张|jin3 zhang1",
+                  "明天|ming2 tian1",
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "去|qu4",
+                  "公司|gong1 si1"
+                ],
+                "spoken": "bie2/jin3 zhang1 , ming2 tian1/ni3/bu2 yong4/qu4/gong1 si1 .",
+                "de": "Keine Panik, morgen musst du nicht in die Firma.",
+                "why": "Der Chef will, dass er morgen verhandelt."
+              },
+              {
+                "zh": "那你明天别去了，让经理谈吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "别|bie2",
+                  "去|qu4",
+                  "了|le5",
+                  "让|rang4",
+                  "经理|jing1 li3",
+                  "谈|tan2",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/ming2 tian1/bie2/qu4/le5 , rang4/jing1 li3/tan2/ba5 .",
+                "de": "Dann geh morgen eben nicht hin und lass den Chef verhandeln.",
+                "why": "Du willst ihm Mut machen und ihm nicht raten, sich zu drücken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-03",
+          "who": "haoran",
+          "zh": "好。您好，欢迎您来我们公司！",
+          "words": [
+            "好|hao3",
+            "您|nin2",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "您|nin2",
+            "来|lai2",
+            "我们|wo3 men5",
+            "公司|gong1 si1"
+          ],
+          "spoken": "hao3 . nin2/hao3 , huan1 ying2/nin2/lai2/wo3 men5/gong1 si1 !",
+          "de": "Gut. Guten Tag, willkommen in unserer Firma!",
+          "lit": "Gut. Guten Tag, willkommen, dass Sie zu unserer Firma kommen!"
+        },
+        {
+          "id": "h4-cv05-04",
+          "who": "lena",
+          "zh": "谢谢。可是你们的价格太高了，高于别的工厂。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "可是|ke3 shi4",
+            "你们|ni3 men5",
+            "的|de5",
+            "价格|jia4 ge2",
+            "太|tai4",
+            "高|gao1",
+            "了|le5",
+            "高于|gao1 yu2",
+            "别的|bie2 de5",
+            "工厂|gong1 chang3"
+          ],
+          "spoken": "xie4 xie5 . ke3 shi4/ni3 men5/de5/jia4 ge2/tai4/gao1/le5 , gao1 yu2/bie2 de5/gong1 chang3 .",
+          "de": "Danke. Aber Ihre Preise sind zu hoch, höher als bei anderen Fabriken.",
+          "lit": "Danke. Aber euer Preis ist zu hoch, höher als andere Fabriken.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢。你们的价格很便宜，我们都买了。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "你们|ni3 men5",
+                  "的|de5",
+                  "价格|jia4 ge2",
+                  "很|hen3",
+                  "便宜|pian2 yi5",
+                  "我们|wo3 men5",
+                  "都|dou1",
+                  "买|mai3",
+                  "了|le5"
+                ],
+                "spoken": "xie4 xie5 . ni3 men5/de5/jia4 ge2/hen3/pian2 yi5 , wo3 men5/dou1/mai3/le5 .",
+                "de": "Danke. Ihre Preise sind sehr günstig, wir kaufen alles.",
+                "why": "Du spielst die Kundin, die hart verhandelt."
+              },
+              {
+                "zh": "谢谢。我今天不想谈价格。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "想|xiang3",
+                  "谈|tan2",
+                  "价格|jia4 ge2"
+                ],
+                "spoken": "xie4 xie5 . wo3/jin1 tian1/bu4/xiang3/tan2/jia4 ge2 .",
+                "de": "Danke. Heute möchte ich nicht über den Preis sprechen.",
+                "why": "Ihr übt gerade die Preisverhandlung."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-05",
+          "who": "haoran",
+          "zh": "可是我们的质量也高于别的工厂。",
+          "words": [
+            "可是|ke3 shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "质量|zhi4 liang4",
+            "也|ye3",
+            "高于|gao1 yu2",
+            "别的|bie2 de5",
+            "工厂|gong1 chang3"
+          ],
+          "spoken": "ke3 shi4/wo3 men5/de5/zhi4 liang4/ye3/gao1 yu2/bie2 de5/gong1 chang3 .",
+          "de": "Aber unsere Qualität ist auch höher als bei anderen Fabriken."
+        },
+        {
+          "id": "h4-cv05-06",
+          "who": "lena",
+          "zh": "别的工厂的车也不错，而且便宜两百来块。",
+          "words": [
+            "别的|bie2 de5",
+            "工厂|gong1 chang3",
+            "的|de5",
+            "车|che1",
+            "也|ye3",
+            "不错|bu2 cuo4",
+            "而且|er2 qie3",
+            "便宜|pian2 yi5",
+            "两|liang3",
+            "百|bai3",
+            "来|lai2",
+            "块|kuai4"
+          ],
+          "spoken": "bie2 de5/gong1 chang3/de5/che1/ye3/bu2 cuo4 , er2 qie3/pian2 yi5/liang2/bai3/lai2/kuai4 .",
+          "de": "Die Räder anderer Fabriken sind auch nicht schlecht und dazu etwa zweihundert Yuan billiger.",
+          "lit": "Die Fahrzeuge anderer Fabriken sind auch nicht schlecht, und außerdem um die zweihundert Yuan billiger.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您说得对，别的工厂的车都不好。",
+                "words": [
+                  "您|nin2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "别的|bie2 de5",
+                  "工厂|gong1 chang3",
+                  "的|de5",
+                  "车|che1",
+                  "都|dou1",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "nin2/shuo1/de5/dui4 , bie2 de5/gong1 chang3/de5/che1/dou1/bu4/hao3 .",
+                "de": "Sie haben recht, die Räder anderer Fabriken taugen alle nichts.",
+                "why": "Du spielst die Kundin, nicht Haorans Kollegin."
+              },
+              {
+                "zh": "别的工厂的车更贵，质量也不好。",
+                "words": [
+                  "别的|bie2 de5",
+                  "工厂|gong1 chang3",
+                  "的|de5",
+                  "车|che1",
+                  "更|geng4",
+                  "贵|gui4",
+                  "质量|zhi4 liang4",
+                  "也|ye3",
+                  "不|bu4",
+                  "好|hao3"
+                ],
+                "spoken": "bie2 de5/gong1 chang3/de5/che1/geng4/gui4 , zhi4 liang4/ye3/bu4/hao3 .",
+                "de": "Die Räder anderer Fabriken sind teurer und auch schlechter.",
+                "why": "Als Kundin willst du den Preis drücken, also sagst du, dass andere billiger sind."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-07",
+          "who": "haoran",
+          "zh": "那……我们可以便宜五十块。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "可以|ke3 yi3",
+            "便宜|pian2 yi5",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "na4/wo3 men5/ke2 yi3/pian2 yi5/wu3/shi2/kuai4 .",
+          "de": "Dann … können wir fünfzig Yuan nachlassen.",
+          "lit": "Dann … wir können fünfzig Yuan billiger sein."
+        },
+        {
+          "id": "h4-cv05-08",
+          "who": "lena",
+          "zh": "五十块？我们要买三百来辆车，你们再便宜一点儿吧。",
+          "words": [
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "我们|wo3 men5",
+            "要|yao4",
+            "买|mai3",
+            "三|san1",
+            "百|bai3",
+            "来|lai2",
+            "辆|liang4",
+            "车|che1",
+            "你们|ni3 men5",
+            "再|zai4",
+            "便宜|pian2 yi5",
+            "一点儿|yi4 dian3 r5",
+            "吧|ba5"
+          ],
+          "spoken": "wu3/shi2/kuai4 ? wo3 men5/yao4/mai3/san1/bai3/lai2/liang4/che1 , ni3 men5/zai4/pian2 yi5/yi4 dian3 r5/ba5 .",
+          "de": "Fünfzig Yuan? Wir wollen etwa dreihundert Räder kaufen, da müssen Sie noch etwas runtergehen.",
+          "lit": "Fünfzig Yuan? Wir wollen um die dreihundert Fahrzeuge kaufen, seid noch etwas billiger.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "五十块？太好了，我们买吧。",
+                "words": [
+                  "五|wu3",
+                  "十|shi2",
+                  "块|kuai4",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "买|mai3",
+                  "吧|ba5"
+                ],
+                "spoken": "wu3/shi2/kuai4 ? tai4/hao3/le5 , wo3 men5/mai3/ba5 .",
+                "de": "Fünfzig Yuan? Super, dann kaufen wir.",
+                "why": "Als harte Kundin gibst du dich nicht so schnell zufrieden."
+              },
+              {
+                "zh": "五十块？我们只买一辆车。",
+                "words": [
+                  "五|wu3",
+                  "十|shi2",
+                  "块|kuai4",
+                  "我们|wo3 men5",
+                  "只|zhi1",
+                  "买|mai3",
+                  "一|yi1",
+                  "辆|liang4",
+                  "车|che1"
+                ],
+                "spoken": "wu3/shi2/kuai4 ? wo3 men5/zhi1/mai3/yi2/liang4/che1 .",
+                "de": "Fünfzig Yuan? Wir kaufen nur ein Rad.",
+                "why": "Die Gäste wollen etwa dreihundert Räder kaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-09",
+          "who": "haoran",
+          "zh": "好吧，一百块。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "一|yi1",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "hao3/ba5 , yi4/bai3/kuai4 .",
+          "de": "Na gut, hundert Yuan."
+        },
+        {
+          "id": "h4-cv05-10",
+          "who": "lena",
+          "zh": "浩然！你怎么这么快就降价了？我还没说完呢！",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "这么|zhe4 me5",
+            "快|kuai4",
+            "就|jiu4",
+            "降价|jiang4 jia4",
+            "了|le5",
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "说|shuo1",
+            "完|wan2",
+            "呢|ne5"
+          ],
+          "spoken": "hao4 ran2 ! ni2/zen3 me5/zhe4 me5/kuai4/jiu4/jiang4 jia4/le5 ? wo3/hai2/mei2/shuo1/wan2/ne5 !",
+          "de": "Haoran! Warum gehst du so schnell mit dem Preis runter? Ich bin ja noch gar nicht fertig!",
+          "lit": "Haoran! Wie kommt es, dass du so schnell den Preis gesenkt hast? Ich habe noch nicht fertig gesprochen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然！一百块太少了，你再降价吧！",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "一|yi1",
+                  "百|bai3",
+                  "块|kuai4",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "你|ni3",
+                  "再|zai4",
+                  "降价|jiang4 jia4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 ! yi4/bai3/kuai4/tai4/shao3/le5 , ni3/zai4/jiang4 jia4/ba5 !",
+                "de": "Haoran! Hundert Yuan ist zu wenig, geh noch weiter runter!",
+                "why": "Du fällst aus der Rolle, weil er viel zu schnell nachgibt."
+              },
+              {
+                "zh": "浩然！你谈得太好了，明天就这样谈！",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "谈|tan2",
+                  "得|de5",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "这样|zhe4 yang4",
+                  "谈|tan2"
+                ],
+                "spoken": "hao4 ran2 ! ni3/tan2/de5/tai4/hao3/le5 , ming2 tian1/jiu4/zhe4 yang4/tan2 !",
+                "de": "Haoran! Du verhandelst super, mach es morgen genauso!",
+                "why": "Er hat sofort nachgegeben, das ist kein gutes Verhandeln."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-11",
+          "who": "haoran",
+          "zh": "因为是你，我觉得你说的都对。",
+          "words": [
+            "因为|yin1 wei4",
+            "是|shi4",
+            "你|ni3",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "都|dou1",
+            "对|dui4"
+          ],
+          "spoken": "yin1 wei4/shi4/ni3 , wo3/jue2 de5/ni3/shuo1/de5/dou1/dui4 .",
+          "de": "Weil du es bist, finde ich, dass alles stimmt, was du sagst.",
+          "lit": "Weil es du bist, finde ich alles richtig, was du sagst."
+        },
+        {
+          "id": "h4-cv05-12",
+          "who": "lena",
+          "zh": "明天来的不是我，是那位女士。她很会谈生意。",
+          "words": [
+            "明天|ming2 tian1",
+            "来|lai2",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "是|shi4",
+            "那|na4",
+            "位|wei4",
+            "女士|nv3 shi4",
+            "她|ta1",
+            "很|hen3",
+            "会|hui4",
+            "谈|tan2",
+            "生意|sheng1 yi5"
+          ],
+          "spoken": "ming2 tian1/lai2/de5/bu2/shi4/wo3 , shi4/na4/wei4/nv3 shi4 . ta1/hen3/hui4/tan2/sheng1 yi5 .",
+          "de": "Morgen komme nicht ich, sondern die Dame. Und die kann sehr gut verhandeln.",
+          "lit": "Die morgen kommt, bin nicht ich, sondern jene Dame. Sie kann sehr gut über Geschäfte sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "明天来的也是我，你别担心。",
+                "words": [
+                  "明天|ming2 tian1",
+                  "来|lai2",
+                  "的|de5",
+                  "也|ye3",
+                  "是|shi4",
+                  "我|wo3",
+                  "你|ni3",
+                  "别|bie2",
+                  "担心|dan1 xin1"
+                ],
+                "spoken": "ming2 tian1/lai2/de5/ye3/shi4/wo3 , ni3/bie2/dan1 xin1 .",
+                "de": "Morgen komme auch ich, keine Sorge.",
+                "why": "Morgen verhandelt die echte Kundin, nicht du."
+              },
+              {
+                "zh": "明天那位女士不来了。",
+                "words": [
+                  "明天|ming2 tian1",
+                  "那|na4",
+                  "位|wei4",
+                  "女士|nv3 shi4",
+                  "不|bu4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "ming2 tian1/na4/wei4/nv3 shi4/bu4/lai2/le5 .",
+                "de": "Morgen kommt die Dame nicht mehr.",
+                "why": "Die Dame verhandelt morgen weiter, das ist ja der Grund fürs Üben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-13",
+          "who": "haoran",
+          "zh": "那明天你坐在我旁边，帮我谈吧。",
+          "words": [
+            "那|na4",
+            "明天|ming2 tian1",
+            "你|ni3",
+            "坐|zuo4",
+            "在|zai4",
+            "我|wo3",
+            "旁边|pang2 bian1",
+            "帮|bang1",
+            "我|wo3",
+            "谈|tan2",
+            "吧|ba5"
+          ],
+          "spoken": "na4/ming2 tian1/ni3/zuo4/zai4/wo3/pang2 bian1 , bang1/wo3/tan2/ba5 .",
+          "de": "Dann setz dich morgen neben mich und verhandle für mich.",
+          "lit": "Dann sitzt du morgen neben mir und hilfst mir verhandeln."
+        },
+        {
+          "id": "h4-cv05-14",
+          "who": "lena",
+          "zh": "我是翻译，不能帮你谈。可是我可以把你说的翻译得很好听。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "翻译|fan1 yi4",
+            "不|bu4",
+            "能|neng2",
+            "帮|bang1",
+            "你|ni3",
+            "谈|tan2",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "把|ba3",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "翻译|fan1 yi4",
+            "得|de5",
+            "很|hen3",
+            "好听|hao3 ting1"
+          ],
+          "spoken": "wo3/shi4/fan1 yi4 , bu4/neng2/bang1/ni3/tan2 . ke3 shi4/wo2/ke2 yi2/ba2/ni3/shuo1/de5/fan1 yi4/de5/hen2/hao3 ting1 .",
+          "de": "Ich bin Übersetzerin, ich kann nicht für dich verhandeln. Aber ich kann das, was du sagst, schön klingen lassen.",
+          "lit": "Ich bin Übersetzerin, ich kann dir nicht verhandeln helfen. Aber ich kann, was du sagst, sehr schön klingend übersetzen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，明天我跟那位女士谈，你去休息吧。",
+                "words": [
+                  "好|hao3",
+                  "明天|ming2 tian1",
+                  "我|wo3",
+                  "跟|gen1",
+                  "那|na4",
+                  "位|wei4",
+                  "女士|nv3 shi4",
+                  "谈|tan2",
+                  "你|ni3",
+                  "去|qu4",
+                  "休息|xiu1 xi5",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , ming2 tian1/wo3/gen1/na4/wei4/nv3 shi4/tan2 , ni3/qu4/xiu1 xi5/ba5 .",
+                "de": "Gut, morgen verhandle ich mit der Dame, und du ruhst dich aus.",
+                "why": "Als Übersetzerin verhandelst du nicht selbst."
+              },
+              {
+                "zh": "我是翻译，明天我不去公司。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "翻译|fan1 yi4",
+                  "明天|ming2 tian1",
+                  "我|wo3",
+                  "不|bu4",
+                  "去|qu4",
+                  "公司|gong1 si1"
+                ],
+                "spoken": "wo3/shi4/fan1 yi4 , ming2 tian1/wo3/bu2/qu4/gong1 si1 .",
+                "de": "Ich bin Übersetzerin, morgen gehe ich nicht in die Firma.",
+                "why": "Als Übersetzerin bist du morgen dabei."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-15",
+          "who": "haoran",
+          "zh": "好！我们再练习一次。这次我不降价。",
+          "words": [
+            "好|hao3",
+            "我们|wo3 men5",
+            "再|zai4",
+            "练习|lian4 xi2",
+            "一|yi1",
+            "次|ci4",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "不|bu4",
+            "降价|jiang4 jia4"
+          ],
+          "spoken": "hao3 ! wo3 men5/zai4/lian4 xi2/yi2/ci4 . zhe4/ci4/wo3/bu2/jiang4 jia4 .",
+          "de": "Gut! Wir üben noch einmal. Diesmal gehe ich nicht runter.",
+          "lit": "Gut! Wir üben noch einmal. Dieses Mal senke ich den Preis nicht."
+        },
+        {
+          "id": "h4-cv05-16",
+          "who": "lena",
+          "zh": "好。你们的价格太高了。",
+          "words": [
+            "好|hao3",
+            "你们|ni3 men5",
+            "的|de5",
+            "价格|jia4 ge2",
+            "太|tai4",
+            "高|gao1",
+            "了|le5"
+          ],
+          "spoken": "hao3 . ni3 men5/de5/jia4 ge2/tai4/gao1/le5 .",
+          "de": "Gut. Ihre Preise sind zu hoch.",
+          "lit": "Gut. Euer Preis ist zu hoch.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好。你们的价格很好，我们买了。",
+                "words": [
+                  "好|hao3",
+                  "你们|ni3 men5",
+                  "的|de5",
+                  "价格|jia4 ge2",
+                  "很|hen3",
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "买|mai3",
+                  "了|le5"
+                ],
+                "spoken": "hao3 . ni3 men5/de5/jia4 ge2/hen2/hao3 , wo3 men5/mai3/le5 .",
+                "de": "Gut. Ihre Preise sind gut, wir kaufen.",
+                "why": "Ihr übt die harte Verhandlung noch einmal von vorn."
+              },
+              {
+                "zh": "好。今天我们不练习了。",
+                "words": [
+                  "好|hao3",
+                  "今天|jin1 tian1",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "练习|lian4 xi2",
+                  "了|le5"
+                ],
+                "spoken": "hao3 . jin1 tian1/wo3 men5/bu2/lian4 xi2/le5 .",
+                "de": "Gut. Heute üben wir nicht mehr.",
+                "why": "Er will noch einmal üben, und du spielst mit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv05-17",
+          "who": "haoran",
+          "zh": "那……我们可以便宜一百块。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "可以|ke3 yi3",
+            "便宜|pian2 yi5",
+            "一|yi1",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "na4/wo3 men5/ke2 yi3/pian2 yi5/yi4/bai3/kuai4 .",
+          "de": "Dann … können wir hundert Yuan nachlassen.",
+          "lit": "Dann … wir können hundert Yuan billiger sein."
+        },
+        {
+          "id": "h4-cv05-18",
+          "who": "lena",
+          "zh": "浩然！",
+          "words": [
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "hao4 ran2 !",
+          "de": "Haoran!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了！",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5"
+                ],
+                "spoken": "tai4/hao3/le5 !",
+                "de": "Super!",
+                "why": "Er hat schon wieder sofort nachgegeben, gerade das wollte er nicht."
+              },
+              {
+                "zh": "谢谢！",
+                "words": [
+                  "谢谢|xie4 xie5"
+                ],
+                "spoken": "xie4 xie5 !",
+                "de": "Danke!",
+                "why": "Er hat schon wieder sofort nachgegeben, gerade das wollte er nicht."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Haoran nervös?",
+          "options": [
+            "Morgen soll er selbst über den Preis verhandeln.",
+            "Er hat seinen Zeitplan verloren.",
+            "Er muss morgen nach Deutschland."
+          ],
+          "answer": 0,
+          "at": "h4-cv05-01"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv05-04",
+            "h4-cv05-06",
+            "h4-cv05-09",
+            "h4-cv05-15"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv05-05",
+          "gap": 5,
+          "wrong": [
+            "作为|zuo4 wei2",
+            "按照|an4 zhao4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv05-06",
+          "q": {
+            "id": "h4-cv05-q1",
+            "zh": "丽娜说，别的工厂的车怎么样？",
+            "words": [
+              "丽娜|li4 na4",
+              "说|shuo1",
+              "别的|bie2 de5",
+              "工厂|gong1 chang3",
+              "的|de5",
+              "车|che1",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "li4 na4/shuo1 , bie2 de5/gong1 chang3/de5/che1/zen3 me5 yang4 ?",
+            "de": "Was sagt Lena über die Räder der anderen Fabriken?"
+          },
+          "options": [
+            {
+              "id": "h4-cv05-q1a",
+              "zh": "也不错，而且便宜两百来块。",
+              "words": [
+                "也|ye3",
+                "不错|bu2 cuo4",
+                "而且|er2 qie3",
+                "便宜|pian2 yi5",
+                "两|liang3",
+                "百|bai3",
+                "来|lai2",
+                "块|kuai4"
+              ],
+              "spoken": "ye3/bu2 cuo4 , er2 qie3/pian2 yi5/liang2/bai3/lai2/kuai4 .",
+              "de": "Auch nicht schlecht und etwa zweihundert Yuan billiger."
+            },
+            {
+              "id": "h4-cv05-q1b",
+              "zh": "质量不好，也很贵。",
+              "words": [
+                "质量|zhi4 liang4",
+                "不|bu4",
+                "好|hao3",
+                "也|ye3",
+                "很|hen3",
+                "贵|gui4"
+              ],
+              "spoken": "zhi4 liang4/bu4/hao3 , ye2/hen3/gui4 .",
+              "de": "Schlechte Qualität und dazu teuer."
+            },
+            {
+              "id": "h4-cv05-q1c",
+              "zh": "跟他们的车一样。",
+              "words": [
+                "跟|gen1",
+                "他们|ta1 men5",
+                "的|de5",
+                "车|che1",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "gen1/ta1 men5/de5/che1/yi2 yang4 .",
+              "de": "Genauso wie ihre Räder."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum gibt Haoran so schnell nach?",
+          "options": [
+            "Weil Lena die Kundin spielt.",
+            "Weil der Chef es so will.",
+            "Weil die Räder zu teuer sind."
+          ],
+          "answer": 0,
+          "at": "h4-cv05-11"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv05-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv05-12",
+          "at": "h4-cv05-14",
+          "q": {
+            "id": "h4-cv05-q2",
+            "zh": "明天丽娜为什么不能帮浩然谈？",
+            "words": [
+              "明天|ming2 tian1",
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "能|neng2",
+              "帮|bang1",
+              "浩然|hao4 ran2",
+              "谈|tan2"
+            ],
+            "spoken": "ming2 tian1/li4 na4/wei4 shen2 me5/bu4/neng2/bang1/hao4 ran2/tan2 ?",
+            "de": "Warum kann Lena morgen nicht für Haoran verhandeln?"
+          },
+          "options": [
+            {
+              "id": "h4-cv05-q2a",
+              "zh": "因为她是翻译。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "是|shi4",
+                "翻译|fan1 yi4"
+              ],
+              "spoken": "yin1 wei4/ta1/shi4/fan1 yi4 .",
+              "de": "Weil sie Übersetzerin ist."
+            },
+            {
+              "id": "h4-cv05-q2b",
+              "zh": "因为她明天不去公司。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "明天|ming2 tian1",
+                "不|bu4",
+                "去|qu4",
+                "公司|gong1 si1"
+              ],
+              "spoken": "yin1 wei4/ta1/ming2 tian1/bu2/qu4/gong1 si1 .",
+              "de": "Weil sie morgen nicht in die Firma kommt."
+            },
+            {
+              "id": "h4-cv05-q2c",
+              "zh": "因为她不会说德语。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "不|bu4",
+                "会|hui4",
+                "说|shuo1",
+                "德语|de2 yu3"
+              ],
+              "spoken": "yin1 wei4/ta1/bu2/hui4/shuo1/de2 yu3 .",
+              "de": "Weil sie kein Deutsch kann."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-cv05-15",
+            "h4-cv05-16",
+            "h4-cv05-17"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "价格|jia4 ge2",
+            "降价|jiang4 jia4",
+            "高于|gao1 yu2",
+            "生意|sheng1 yi5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

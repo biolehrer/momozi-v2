@@ -395,6 +395,10 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Lena übersetzt Unterlagen über Fahrräder aus dem Deutschen. Haoran und 老李 sitzen im selben Büro im 八层; 老李 kümmert sich ums Kopieren und Drucken. Lena liest alles zweimal durch und ist manchmal unachtsam.
 - Nächste Woche kommen Gäste aus Deutschland; Haoran ist dafür verantwortlich, seine Abteilung bereitet die Unterlagen vor, alle machen Überstunden. Lena ist Studentin, der Chef lässt sie keine Überstunden machen; sie geht um sechs, Haoran um zehn. Wenn Haoran unter Druck steht, isst er Baozi.
 - Lena findet in ihrer Übersetzung rechtzeitig einen Fehler (三千 statt 三万), Haoran klärt es mit der deutschen Seite, der Chef lobt Lena.
+- Rolle 5 (März): Zwei Gäste einer deutschen Fahrradfirma kommen eigens nach Peking: eine Dame, Chefin der Firma und seit etwa zwanzig Jahren im Fahrradgeschäft, und ein Herr, der Wirtschaft studiert hat; beide haben keine Namen. Haoran hält zuerst den Herrn für den Chef. Haoran ist als Verantwortlicher für den Zeitplan zuständig, Lena übersetzt und ist die ganze Zeit bei den Gästen.
+- Die Fabrik liegt am Stadtrand, vierzig Kilometer vom Büro, und hat über dreihundert Arbeiter. Die Gäste wollen etwa dreihundert Räder kaufen; am ersten Tag wird man beim Preis nicht einig, der Chef verhandelt am nächsten Tag weiter, am Nachmittag sehen sie die Große Mauer.
+- Beim Abendessen (Kultur-Karte „Essen mit Gästen“) lädt der Chef ein und bietet Baijiu an. Der Herr trinkt viel und verträgt viel, Haoran ist nach zwei Gläsern fertig, Lena trinkt als Übersetzerin nur Tee.
+- Am Ende ist das Geschäft gemacht. Der Chef dankt Lena, sie bekommt eine Prämie, obwohl sie nur aushilft, Haoran auch; er will davon als Erstes Baozi essen. Haoran fährt nächsten Monat auf Dienstreise nach Deutschland, der Chef will Lena beim nächsten Mal mitnehmen. Haoran ist hinterher etwas eingebildet.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -411,6 +415,9 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | Vorstellungsgespräch | Gespräch „Nur Freunde“ | Der Chef erkennt Lena als „Xiao Lius Freundin“ wieder; Lena sagt, sie seien nur befreundet. Ihre Schwäche: Sie sei zu ehrlich, im Sitzungsraum gebe es keine Stühle. Das Tagen im Stehen war Haorans Idee. Lena bekommt die Stelle; dass Haoran ihr die Anzeige geschickt hat, will der Chef niemandem verraten. |
 | Erster Arbeitstag | Geschichte „Fünfzig Seiten“ | Der Drucker im siebten Stock rührt sich nicht, Lena druckt zehnmal. 老李 merkt, dass ihr Computer im Sitzungsraum im zweiten Stock druckt. Dort liegen fünfzig Seiten, der Chef liest mitten in einer Sitzung ihre Übersetzung, lobt sie und verteilt die Blätter an alle. |
 | Viel zu tun | Podcast „Strenger als der Chef“ | Haoran macht vor dem Besuch aus Deutschland jeden Tag Überstunden. In der Firma ist Lena strenger als der Chef: Unterlagen pünktlich, sie nennt ihn „刘先生“, Arbeit ist Arbeit. Abends kauft sie ihm Baozi und 老李 Kaffee. Der Chef hält sie weiter für Haorans Freundin und sagt, er solle sie keine Überstunden machen lassen; darum geht Lena um sechs und Haoran um zehn. |
+| In der Fabrik | Geschichte „Nicht zu verkaufen“ | Vor der Fabrik steht ihr erstes Fahrrad. Ein alter Arbeiter, seit dreißig Jahren im Werk, fährt jeden Tag damit zur Arbeit. Die Dame fährt Probe und will es zu jedem Preis kaufen, um in Deutschland die Qualität zu zeigen. Der Arbeiter lacht: nicht zu verkaufen, die neuen Räder seien noch besser. Dann kauft sie eben neue. Haoran meint, der beste Verkäufer der Firma sei der alte Arbeiter. |
+| Über den Preis reden | Gespräch „Heute bin ich die Kundin“ | Am Abend üben Lena und Haoran für die Verhandlung am nächsten Tag; Lena spielt die Dame. Haoran geht sofort fünfzig, dann hundert Yuan mit dem Preis herunter, „weil du es bist“. Lena kann als Übersetzerin nicht für ihn verhandeln, nur seine Worte schön klingen lassen. Beim zweiten Versuch bietet er gleich hundert Yuan Nachlass an. |
+| Abendessen mit Baijiu | Podcast „Noch zwei Portionen“ | Haoran erzählt Xinyi vom Abendessen: zwei Gläser Baijiu, Lena nur Tee, ein Fisch, den der Koch extra gemacht hat. Haoran bestellt eine Portion Baozi, alle lachen; dann probiert die Dame, findet sie das beste chinesische Essen und bestellt zwei Portionen nach. Der Fisch bleibt halb liegen. Das nächste Firmenessen soll Haoran planen; Xinyi fürchtet, dann gibt es nur Baozi. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -425,3 +432,6 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Ein Herr aus Shanghai, den Lena am Hamburger Hafen trifft, sagt wie Haoran immer „nächstes Jahr“.
 - Haorans Chef hält Lena für Haorans Freundin, sagt jedes Mal „明白，明白“ und will es niemandem verraten. Im Sitzungsraum wird im Stehen getagt, das war Haorans Idee.
 - In der Firma nennt Lena Haoran „刘先生“; Arbeit ist für sie Arbeit, Freunde sind Freunde.
+- Vor Haorans Fabrik steht ihr erstes Fahrrad; ein alter Arbeiter fährt seit dreißig Jahren damit zur Arbeit und verkauft es nicht.
+- Haoran gibt beim Verhandeln schnell nach, besonders bei Lena. Lena übersetzt, verhandelt aber nicht selbst.
+- Die deutsche Chefin mag Baozi; Haoran soll das nächste Firmenessen planen.
