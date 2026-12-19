@@ -1,14 +1,14 @@
 // Auswahlfelder (Pinyin immer/automatisch/aus, Stimme, Farbschema, Tastatur …) und die Menüleiste: Die Markierung der
 // gewählten Möglichkeit ist ein Tropfen (lib/liquid.ts). Antippen: Er hebt sich, gleitet hinüber, zieht sich dabei in
 // die Länge und setzt sich wabbelnd. Man kann ihn auch greifen und ziehen oder über die Leiste wischen: Er folgt dem
-// Finger, gibt an den Enden nach wie ein Gummiband und rastet beim Loslassen dort ein, wohin ihn sein Schwung trägt.
+// Finger, prallt an den Enden ab und staucht sich dort und rastet beim Loslassen dort ein, wohin ihn sein Schwung trägt.
 // Wo er landet, läuft sein Stoß als Welle durch die Knöpfe der Leiste (lib/jelly.ts), wie bei der Kopfzeile.
 // `{@attach glide}` an der Hülle (.segmented in den Optionen, .seg im Zahnrad-Menü). Die Hülle bekommt die Klasse
 // `glides`, `data-liquid` (andere Gesten lassen sie in Ruhe, app.css: nur senkrecht scrollen) und ein eigenes
 // Markierungs-Element (.seg-glide in app.css); die gewählten Knöpfe selbst bleiben dann durchsichtig. Ohne JavaScript
 // oder vor dem ersten Messen markiert sich der gewählte Knopf wie bisher selbst.
 import { WAVE, edgesOf, heightFor, settle, simulate } from './jelly'
-import { frameStretch, lensScale, liquid, pickIndex, rubber, shapeOf, type Drop } from './liquid'
+import { frameStretch, lensScale, liquid, pickIndex, pressFor, shapeOf, wallShift, type Drop } from './liquid'
 import { haptic } from './haptics'
 import { still } from './motion'
 
@@ -146,6 +146,8 @@ function glideMark(
     const spots = all.map(spot)
     const ok = all.filter((_, i) => spots[i])
     laid = { items: ok, x: spots.filter((p) => !!p).map((p) => p.x), w: ok.map((e) => e.offsetWidth), width: box.offsetWidth }
+    // die äußersten Plätze sind die Wände, an denen der Tropfen abprallt
+    if (laid.x.length) Object.assign(drop.target, { lo: laid.x[0], hi: laid.x[laid.x.length - 1] })
   }
   /** Knopf, über dem der Tropfen beim Ziehen gerade steht (färbt sich schon, Rast mit kurzem Vibrieren) */
   let under = -1
@@ -159,7 +161,8 @@ function glideMark(
     const w = mix(b.w, cover ? cover.w * (b.w / rest.w || 1) : b.w, t) * s.sx
     const h = mix(rest.h, cover?.h ?? rest.h, t) * s.sy
     const cy = mix(rest.y + rest.h / 2, cover?.cy ?? 0, t)
-    mark.style.transform = `translate(${b.x - rest.w / 2}px, ${cy - rest.h / 2}px) scale(${rest.w ? w / rest.w : 1}, ${rest.h ? h / rest.h : 1})`
+    const x = b.x + wallShift(b, drop.target, w, w / s.sx)
+    mark.style.transform = `translate(${x - rest.w / 2}px, ${cy - rest.h / 2}px) scale(${rest.w ? w / rest.w : 1}, ${rest.h ? h / rest.h : 1})`
     mark.classList.toggle('lifted', b.lift > 0.35)
     bend(b, w)
   }
@@ -179,8 +182,8 @@ function glideMark(
     })
     const f = frame(box)
     if (f && x.length) {
-      const over = b.x - Math.max(x[0], Math.min(x[x.length - 1], b.x))
-      const st = frameStretch(over, laid.width, grab ? lift : 0)
+      // gegen die Wand gedrückt, gibt die Leiste in diese Richtung ein wenig nach
+      const st = frameStretch((drop.target.press ?? 0) * rest.w * 0.25, laid.width, grab ? lift : 0)
       f.style.transformOrigin = st.anchor
       f.style.transform = active && (st.sx !== 1 || st.sy !== 1) ? `scale(${st.sx}, ${st.sy})` : ''
     }
@@ -318,7 +321,10 @@ function glideMark(
     if (!spots.length) return
     const lo = spots[0].x
     const hi = spots[spots.length - 1].x
-    drop.set({ x: rubber(inBox(clientX) + grab!.off, lo, hi, box.offsetWidth * 0.5), held: true, lift: 1 })
+    // über das Ende hinaus: Der Tropfen bleibt an der Wand und staucht sich, statt hinauszurutschen
+    const raw = inBox(clientX) + grab!.off
+    const x = Math.max(lo, Math.min(hi, raw))
+    drop.set({ x, lo, hi, press: pressFor(raw - x, rest.w), held: true, lift: 1 })
   }
   const move = (e: PointerEvent) => {
     if (!grab || e.pointerId !== grab.id) return
@@ -358,7 +364,7 @@ function glideMark(
     if (!p) return place()
     size(p)
     // losgelassen: gleitet angehoben zum Platz und setzt sich dort (oder gleich, wenn er schon da ist)
-    drop.set({ x: p.x, w: p.w, held: false })
+    drop.set({ x: p.x, w: p.w, held: false, press: 0 })
     if (at !== chosenAt) {
       swallow = false
       all[at].click()

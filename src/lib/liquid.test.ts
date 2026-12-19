@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { LIQUID, advance, pickIndex, restAt, resting, rubber, shapeOf, stretchFor, type Drop, type DropTarget } from './liquid'
+import { LIQUID, advance, pickIndex, pressFor, restAt, resting, shapeOf, stretchFor, wallShift, type Drop, type DropTarget } from './liquid'
 
 /** den Tropfen in 60-Hz-Schritten laufen lassen, bis er ruht (höchstens `ms`) */
 function run(b: Drop, t: DropTarget, ms = 3000) {
@@ -53,12 +53,28 @@ describe('liquid', () => {
     expect(stretchFor(1e6)).toBe(1 + LIQUID.stretchMax)
   })
 
-  it('gibt über die Enden hinaus nach wie ein Gummiband', () => {
-    expect(rubber(50, 0, 100, 200)).toBe(50)
-    const over = rubber(200, 0, 100, 200)
-    expect(over).toBeGreaterThan(100)
-    expect(over).toBeLessThan(160)
-    expect(-rubber(-100, 0, 100, 200)).toBeCloseTo(rubber(200, 0, 100, 200) - 100)
+  it('prallt an der Wand ab und staucht sich dabei', () => {
+    const t = { x: 200, w: 60, lift: 0, held: false, lo: 0, hi: 200 }
+    const frames = run({ ...restAt({ x: 0, w: 60 }), v: 2500 }, t)
+    expect(Math.max(...frames.map((b) => b.x))).toBeLessThanOrEqual(200)
+    expect(Math.min(...frames.map((b) => b.d))).toBeLessThan(0.88)
+    expect(resting(frames.at(-1)!, t)).toBe(true)
+  })
+
+  it('gegen die Wand gedrückt: gestaucht, die Kante bleibt an der Wand', () => {
+    expect(pressFor(0, 60)).toBe(0)
+    expect(pressFor(30, 60)).toBeGreaterThan(0)
+    expect(pressFor(-30, 60)).toBeLessThan(0)
+    expect(pressFor(1e6, 60)).toBeLessThanOrEqual(LIQUID.squashMax)
+    const t = { x: 200, w: 60, lift: 1, held: true, hi: 200, press: pressFor(60, 60) }
+    let b = restAt({ x: 200, w: 60 })
+    for (let i = 0; i < 90; i++) b = advance(b, t, 1 / 60)
+    expect(b.d).toBeLessThan(0.9)
+    expect(b.x).toBe(200)
+    // gestaucht (schmaler gezeichnet) rückt er zur Wand, angehoben (breiter) nach innen
+    expect(wallShift(b, t, 60 * b.d, 60)).toBeGreaterThan(0)
+    expect(wallShift(b, t, 75, 60)).toBeCloseTo(-7.5)
+    expect(wallShift(restAt({ x: 100, w: 60 }), t, 75, 60)).toBe(0)
   })
 
   it('rastet dort ein, wohin der Schwung trägt', () => {
@@ -84,12 +100,12 @@ describe('Lupe und Leiste', () => {
     const { frameStretch } = await import('./liquid')
     const rest = frameStretch(0, 300, 0)
     expect(rest).toEqual({ sx: 1, sy: 1, anchor: 'center' })
-    expect(frameStretch(0, 300, 1).sx).toBeCloseTo(1.03)
+    expect(frameStretch(0, 300, 1).sx).toBeCloseTo(1.015)
     const right = frameStretch(30, 300, 1)
     expect(right.anchor).toBe('left')
-    expect(right.sx).toBeGreaterThan(1.03)
+    expect(right.sx).toBeGreaterThan(1.015)
     expect(right.sy).toBeLessThan(right.sx)
-    expect(frameStretch(-1000, 300, 1).sx).toBeCloseTo(1.15)
+    expect(frameStretch(-1000, 300, 1).sx).toBeCloseTo(1.135)
     expect(frameStretch(-30, 300, 1).anchor).toBe('right')
   })
 })
