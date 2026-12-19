@@ -123,10 +123,30 @@
     const mix = (a: string, b: string, t: number) => `color-mix(in srgb, ${a} ${round(100 - t * 100)}%, ${b})`
     path.setAttribute('stroke-width', own.borderTopWidth)
     // der Schatten des Fensters wandert mit der Form und vergeht, während sie zum Knopf wird
-    const shade = document.createElementNS(svgNs, 'path')
-    shade.setAttribute('fill', own.backgroundColor)
-    shade.style.filter = dropShadow(own.boxShadow)
-    svg.append(shade, path)
+    // Der Schatten wird klein auf einer Leinwand gezeichnet und vergrößert: Als Filter an der SVG-Form rechnete der
+    // Prozessor ihn in jedem Bild in voller Größe neu. Das war der größte Teil der Arbeit, große Fenster ruckelten
+    const shade = document.createElement('canvas')
+    shade.width = Math.ceil(innerWidth * SHADE_SCALE)
+    shade.height = Math.ceil(innerHeight * SHADE_SCALE)
+    Object.assign(shade.style, { position: 'absolute', left: '0', top: '0', width: `${innerWidth}px`, height: `${innerHeight}px` })
+    const pen = shade.getContext('2d')
+    const casts = shadowsOf(own.boxShadow)
+    const cast = (d: string) => {
+      if (!pen) return
+      pen.setTransform(1, 0, 0, 1, 0, 0)
+      pen.clearRect(0, 0, shade.width, shade.height)
+      const form = new Path2D(d)
+      // die Form selbst liegt weit links außerhalb, nur ihr Schatten fällt auf die Leinwand
+      pen.setTransform(SHADE_SCALE, 0, 0, SHADE_SCALE, -FAR * SHADE_SCALE, 0)
+      for (const c of casts) {
+        pen.shadowColor = c.color
+        pen.shadowBlur = c.blur * SHADE_SCALE
+        pen.shadowOffsetX = (c.x + FAR) * SHADE_SCALE
+        pen.shadowOffsetY = c.y * SHADE_SCALE
+        pen.fill(form)
+      }
+    }
+    svg.append(path)
     // der Inhalt: eine Kopie des Fensters ohne eigene Fläche
     const copy = node.cloneNode(true) as HTMLElement
     copy.removeAttribute('role')
@@ -135,8 +155,8 @@
     Object.assign(copy.style, {
       position: 'absolute',
       inset: 'auto',
-      left: `${win.left}px`,
-      top: `${win.top}px`,
+      left: '0',
+      top: '0',
       width: `${win.width}px`,
       height: `${win.height}px`,
       maxHeight: 'none',
@@ -168,7 +188,7 @@
       opacity: '1',
       display: '',
     })
-    layer.append(svg, copy, label)
+    layer.append(shade, svg, label)
     node.parentElement?.append(layer)
 
     const bottomSpring = out ? set.outBottom : set.inBottom
@@ -222,13 +242,28 @@
     // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
     // ragte über ihren Rand
     const bands = Array.from({ length: BANDS }, (_, b) => {
-      const band = b ? (copy.cloneNode(true) as HTMLElement) : copy
-      const y0 = (win.height * b) / BANDS
-      const y1 = (win.height * (b + 1)) / BANDS
+      // Jedes Band ist ein Streifen, der nur seinen Teil der Kopie zeigt. Er wird auf seine eigene Größe gerastert:
+      // Als ganze, beschnittene Kopie rasterte jedes Band das ganze Fenster, bei großen Fenstern mit Bildern
+      // (Rollen) kam das Zeichnen nicht mehr mit. Der Drehpunkt bleibt die obere linke Ecke des Fensters, so
+      // rechnet jedes Band wie das ganze Fenster
       // die Bänder überlappen um einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint
-      band.style.clipPath = `inset(${Math.max(0, y0 - 0.5)}px 0 ${Math.max(0, win.height - y1 - 0.5)}px 0)`
-      band.style.willChange = 'transform, opacity'
-      if (b) label.before(band)
+      const y0 = Math.max(0, (win.height * b) / BANDS - 0.5)
+      const y1 = Math.min(win.height, (win.height * (b + 1)) / BANDS + 0.5)
+      const band = document.createElement('div')
+      Object.assign(band.style, {
+        position: 'absolute',
+        left: `${win.left}px`,
+        top: `${win.top + y0}px`,
+        width: `${win.width}px`,
+        height: `${y1 - y0}px`,
+        overflow: 'hidden',
+        transformOrigin: `0 ${-y0}px`,
+        willChange: 'transform, opacity',
+      })
+      const part = b ? (copy.cloneNode(true) as HTMLElement) : copy
+      part.style.top = `${-y0}px`
+      band.append(part)
+      label.before(band)
       const frames = inside.map((fi, i) => {
         // nie über die sichtbare Form hinaus: oben, unten und an jeder Seite gilt die engere der beiden Formen
         const f = shapes[i]
@@ -262,7 +297,7 @@
     const paintAt = (k: number) => {
       const t = ramp(whole[k], 0.5, 1)
       path.setAttribute('d', paths[k])
-      shade.setAttribute('d', paths[k])
+      if (shade.style.opacity !== '0') cast(paths[k])
       // sobald das echte Fenster darunter liegt, wirft es den Schatten selbst (sonst läge er kurz doppelt)
       shade.style.opacity = k >= shadeOff ? '0' : String(round(inRow ? 1 - ramp(whole[k], 0.4, 0.95) : 1 - smooth(ramp(whole[k], 0.15, 0.9))))
       // Rand und Schatten kommen außerhalb einer Reihe erst allmählich, wenn die Form schon Fenster ist: Eine helle
@@ -353,17 +388,23 @@
   }
   const smooth = (x: number) => x * x * (3 - 2 * x)
   /** box-shadow (auch mehrere Lagen) als filter: drop-shadow, für Flächen ohne Kasten */
-  function dropShadow(box: string) {
-    if (!box || box === 'none') return ''
+  /** Größe der Leinwand für den Schatten im Fenster-Morph, gemessen am Bildschirm (er ist ohnehin weich) */
+  const SHADE_SCALE = 0.5
+  /** so weit links außerhalb liegt die Form, deren Schatten auf die Leinwand fällt */
+  const FAR = 20000
+  /** die Schatten eines box-shadow einzeln: Versatz, Weichheit, Farbe */
+  function shadowsOf(box: string) {
+    if (!box || box === 'none') return []
     return box
       .split(/,(?![^(]*\))/)
+      .filter((layer) => !/\binset\b/.test(layer))
       .map((layer) => {
         const color = layer.match(/(rgba?|hsla?|color|oklch|lab)\([^)]*\)|#[0-9a-f]+/i)?.[0] ?? 'rgb(0 0 0 / 0.2)'
-        const [x = '0px', y = '0px', blur = '0px'] = layer.replace(color, '').trim().split(/\s+/)
-        return `drop-shadow(${x} ${y} ${blur} ${color})`
+        const [x = 0, y = 0, blur = 0] = layer.replace(color, '').trim().split(/\s+/).map((v) => parseFloat(v) || 0)
+        return { x, y, blur, color }
       })
-      .join(' ')
   }
+
   /** wann das Fenster beim Schließen ganz im Knopf ist: wenn beide Kanten zum ersten Mal angekommen sind */
   function foldArrival(set: { out: Spring; outBottom: Spring } = FOLD) {
     const a = arrival(set.out)
