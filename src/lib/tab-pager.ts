@@ -26,6 +26,17 @@ const SWITCH_MS = 1200
  * wischt oder tippt, soll nicht in ihren Aufbau geraten (der die App am Handy kurz anhält)
  */
 const SWITCH_IDLE = 300
+/**
+ * Chrome am Handy zeichnet eine neu eingefügte Fläche erst im Hintergrund fertig und zeigt bis dahin nichts (im
+ * Dunkelmodus schwarz, bei der Lernpfad-Seite mehrere Bilder lang). Darum: so lange (ms) bleibt das Abbild nach dem
+ * Wechsel noch über der neuen echten Seite liegen, bis sie gezeichnet ist (die beiden sind deckungsgleich) …
+ */
+const COVER_MS = 220
+/** … und so lange (ms) bleiben Abbilder nach dem Wischen fast unsichtbar liegen, damit sie beim nächsten Wischen schon
+ * gezeichnet sind */
+const PRIMED_MS = 2500
+/** Deckkraft eines bereitliegenden Abbilds: nicht 0, sonst zeichnet Chrome es nicht vor */
+const PRIMED = '0.002'
 
 /**
  * Angehobene Seiten: so viel kleiner, Spalt und Ecken (px); Inhalt zieht nach (Anteil des Abstands zur Kopfzeile,
@@ -143,6 +154,8 @@ export interface TabPager {
   track(at: number | null, lift?: number): void
   /** losgelassen über Reiter `index` */
   release(index: number): void
+  /** Finger auf der Leiste: Abbilder der Nachbarn schon bereitlegen, damit sie gezeichnet sind, wenn gewischt wird */
+  prime(): void
   /** Tipp auf Reiter `index`: Die Seiten gleiten von selbst hinüber */
   slide(index: number): void
   /** läuft gerade ein Wischen? Dann wechselt der Reiter ohne Überblenden */
@@ -200,6 +213,10 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   const rects = new Map<HTMLElement, Rect>()
   /** letzte Berührung (Wischen, Loslassen, Tipp) */
   let touched = 0
+  /** Abbild von Reiter `index` bleibt bis `until` über der neuen echten Seite (siehe COVER_MS) */
+  let cover: { index: number; until: number } | null = null
+  /** räumt bereitliegende Abbilder weg, wenn eine Weile nicht gewischt wurde */
+  let unprime: ReturnType<typeof setTimeout> | undefined
   /** Elemente der echten Seite, deren `position` für die Dauer auf relative steht (damit sie über den Blättern liegen) */
   const raised = new Set<HTMLElement>()
 
@@ -207,7 +224,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
 
   /** Abbild der echten Seite für Reiter `index` merken und zeigen */
   function keep(index: number) {
-    if (!shell || ghosts.has(index)) return
+    if (!shell) return
+    drop(index)
     shots.set(index, { shot: snapshot(views()), key: shotKey(), top: scrollY < 2 })
     show(index)
   }
@@ -308,12 +326,39 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
         continue
       }
       el.style.opacity = ''
-      el.style.willChange = 'translate, scale'
       if (raised.has(el)) el.style.position = 'relative'
       place(el, rects.get(el)!, real, false)
     }
+    for (const [i, list] of ghosts) {
+      const visible = shown.has(i) && (i !== real || switching !== null || cover?.index === i)
+      for (const g of list) {
+        if (visible) {
+          g.el.style.opacity = ''
+          place(g.el, g.at, i, false)
+        } else primed(g.el)
+      }
+    }
+  }
+
+  /** Abbild liegt bereit: fast unsichtbar an seinem Platz, damit Chrome es schon zeichnet */
+  function primed(el: HTMLElement) {
+    el.style.visibility = ''
+    el.style.opacity = PRIMED
+    el.style.translate = ''
+    el.style.scale = ''
+    el.style.clipPath = ''
+  }
+
+  /** alle gemerkten Abbilder außer dem der echten Seite bereitlegen */
+  function prime() {
+    for (const [i, s] of shots) if (i !== real && s.key === shotKey()) show(i)
     for (const [i, list] of ghosts)
-      for (const g of list) place(g.el, g.at, i, !shown.has(i) || (i === real && !switching))
+      if (!on || !pagesAt(f, count).some((p) => p.index === i)) for (const g of list) primed(g.el)
+    clearTimeout(unprime)
+    unprime = setTimeout(() => {
+      if (on) return
+      for (const i of [...ghosts.keys()]) drop(i)
+    }, PRIMED_MS)
   }
 
   /** zeigt der Router schon die Seite, zu der gewechselt wird? Dann ist sie die echte (auch nach einem verspäteten Wechsel) */
@@ -324,9 +369,12 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     if (now >= 0 && now !== real) {
       real = now
       rects.clear()
+      // ihr Abbild deckt die neue echte Seite noch, bis sie gezeichnet ist
+      if (ghosts.has(real)) cover = { index: real, until: performance.now() + COVER_MS }
     }
+    if (cover && (cover.index !== real || performance.now() >= cover.until)) cover = null
     // die echte Seite zeigt sich selbst, ihr Abbild würde sie doppeln
-    drop(real)
+    if (!cover) drop(real)
   }
 
   /** ein Schritt: Federn weiter, Wechsel nachhalten, Seiten setzen */
@@ -360,7 +408,7 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   function run(now: number) {
     frame = 0
     step(now)
-    if (ending && calm() && !switching && (goal === null || goal === real) && now - touched > SWITCH_IDLE)
+    if (ending && calm() && !switching && !cover && (goal === null || goal === real) && now - touched > SWITCH_IDLE)
       return settle()
     frame = requestAnimationFrame(run)
   }
@@ -415,12 +463,15 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     vtrail = 0
     lift = 0
     vlift = 0
+    // Nachbarn gleich bereitlegen, nicht erst, wenn sie hereingleiten
+    prime()
   }
 
   function settle() {
     cancelAnimationFrame(frame)
     frame = 0
-    for (const i of [...ghosts.keys()]) drop(i)
+    drop(real)
+    on = false
     for (const el of views()) {
       for (const p of [
         'translate',
@@ -441,8 +492,10 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     ground?.remove()
     ground = null
     if (shell) shell.style.overflowX = ''
-    on = false
     ending = false
+    cover = null
+    // bleiben fast unsichtbar liegen, fürs nächste Wischen
+    prime()
     sliding = null
     switching = null
     goal = null
@@ -531,8 +584,18 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
         host.remove()
       }
     },
+    prime() {
+      if (on) return
+      const el = document.querySelector<HTMLElement>('.shell')
+      if (!el) return
+      shell = el
+      real = current()
+      prime()
+    },
     stop() {
       if (on) settle()
+      clearTimeout(unprime)
+      for (const i of [...ghosts.keys()]) drop(i)
     },
   }
 }
