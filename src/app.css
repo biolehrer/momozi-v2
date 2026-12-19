@@ -878,7 +878,7 @@ h2 {
   scale: 1;
 }
 /* Die Markierung ist ein Tropfen (lib/liquid.ts): Lage, Dehnung und Anheben rechnet JavaScript Bild für Bild und setzt
-   sie als transform; hier nur Aussehen. Angehoben (unter dem Finger, unterwegs) liegt er höher und heller wie Glas. */
+   sie als transform; hier nur Aussehen. */
 .glides > .seg-glide {
   position: absolute;
   left: 0;
@@ -893,17 +893,11 @@ h2 {
     box-shadow 0.25s ease-out,
     background-color 0.25s ease-out;
 }
-/* angehoben wie ein Glas: durchscheinend, oben ein Lichtrand, unten ein dunklerer Rand, darunter ein weicher Schatten */
+/* angehoben: dieselbe Farbe, nur ein weicher Schatten darunter, als läge er etwas höher */
 .glides > .seg-glide.lifted {
-  background:
-    linear-gradient(180deg, rgb(255 255 255 / 0.38), rgb(255 255 255 / 0.04) 55%, rgb(0 0 0 / 0.03)),
-    color-mix(in srgb, var(--accent-soft) 62%, transparent);
   box-shadow:
-    0 8px 22px rgb(0 0 0 / 0.16),
-    0 1px 3px rgb(0 0 0 / 0.1),
-    inset 0 1px 0 rgb(255 255 255 / 0.75),
-    inset 0 0 0 1px rgb(255 255 255 / 0.35),
-    inset 0 -1px 2px rgb(0 0 0 / 0.06);
+    var(--shadow-card),
+    0 6px 16px rgb(0 0 0 / 0.14);
 }
 /* unter dem Tropfen erscheinen die Knöpfe vergrößert (Lupe, lib/glide.ts setzt transform je Bild): dabei kein Übergang
    auf transform, sonst hinkt die Lupe hinterher */

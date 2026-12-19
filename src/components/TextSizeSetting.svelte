@@ -6,7 +6,8 @@
   // Übernehmen bleibt er an seiner Stelle auf dem Bildschirm, während die Seite darüber wächst oder schrumpft. Das kleine
   // und das große A an den Enden gehen eine Stufe zurück oder vor.
   // Der Knopf ist ein Tropfen wie die Markierung der Auswahlfelder (lib/liquid.ts): Gegriffen hebt er sich, folgt dem
-  // Finger stufenlos, dehnt sich mit dem Tempo und rastet beim Loslassen wabbelnd in der nächsten Stufe ein; ein Tipp
+  // Finger stufenlos, dehnt sich mit dem Tempo, prallt an den Enden ab und staucht sich dort, und er rastet beim
+  // Loslassen wabbelnd in der nächsten Stufe ein; ein Tipp
   // auf die Leiste lässt ihn dorthin gleiten. Ziehen und Tippen übernimmt die Leiste selbst, der eigentliche Regler
   // darunter bleibt für Tastatur und Bildschirmleser.
   // Die Vorschau rechnet in em: Ihre Schrift ist die des Wurzelelements bei der gezeigten Stufe, und ihre Größen
@@ -28,7 +29,7 @@
     type TextSize,
   } from '../lib/text-size'
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
-  import { liquid, pickIndex, rubber, shapeOf } from '../lib/liquid'
+  import { liquid, pickIndex, pressFor, shapeOf, wallShift } from '../lib/liquid'
   import { still } from '../lib/motion'
   import { haptic } from '../lib/haptics'
 
@@ -72,11 +73,11 @@
     const centers = () => TEXT_SIZES.map((_, k) => THUMB / 2 + ((track.clientWidth - THUMB) * k) / last)
     const drop = liquid((b) => {
       const s = shapeOf(b, THUMB)
-      knob.style.transform = `translate(${b.x - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
+      knob.style.transform = `translate(${b.x + wallShift(b, drop.target, s.w, THUMB) - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
       knob.classList.toggle('lifted', b.lift > 0.35)
       fill.style.width = `${Math.max(0, b.x)}px`
     })
-    const at = (k: number) => drop.set({ x: centers()[k], w: THUMB, held: false }, !drop.body)
+    const at = (k: number) => drop.set({ x: centers()[k], w: THUMB, held: false, lo: centers()[0], hi: centers()[last] }, !drop.body)
     knobReady = true
 
     let grab: { id: number; x: number; y: number; moved: boolean; off: number } | null = null
@@ -104,7 +105,10 @@
         }
       }
       const c = centers()
-      drop.set({ x: rubber(inTrack(e.clientX) + grab.off, c[0], c[last], track.clientWidth * 0.3), held: true, lift: 1 })
+      // über das Ende hinaus: Der Knopf bleibt am Rand und staucht sich
+      const raw = inTrack(e.clientX) + grab.off
+      const x = Math.max(c[0], Math.min(c[last], raw))
+      drop.set({ x, lo: c[0], hi: c[last], press: pressFor(raw - x, THUMB), held: true, lift: 1 })
       const next = textSizeAt(nearest())
       // an jeder Stufe eine Rast (kurzes Vibrieren, wo das Gerät es kann)
       if (next !== shown) haptic('tap')
@@ -116,14 +120,14 @@
       grab = null
       const b = drop.body!
       const k = g.moved ? pickIndex(centers(), b.x, b.v) : pickIndex(centers(), inTrack(e.clientX), 0)
-      drop.set({ x: centers()[k], w: THUMB, held: false })
+      drop.set({ x: centers()[k], w: THUMB, held: false, press: 0 })
       void commit(textSizeAt(k))
     }
     const cancel = (e: PointerEvent) => {
       if (!grab || e.pointerId !== grab.id) return
       grab = null
       shown = app.settings.textSize
-      drop.set({ x: centers()[textSizeIndex(shown)], held: false, lift: 0 })
+      drop.set({ x: centers()[textSizeIndex(shown)], held: false, lift: 0, press: 0 })
     }
     track.addEventListener('pointerdown', down)
     track.addEventListener('pointermove', move)
@@ -363,11 +367,9 @@
       box-shadow 0.25s ease-out;
   }
   .knob:global(.lifted) {
-    background: rgb(255 255 255 / 0.72);
     box-shadow:
-      0 6px 16px rgb(0 0 0 / 0.22),
-      0 0 0 1px rgb(0 0 0 / 0.05),
-      inset 0 0 0 1.5px rgb(255 255 255 / 0.9);
+      0 6px 16px rgb(0 0 0 / 0.24),
+      0 0 0 1px rgb(0 0 0 / 0.06);
   }
   .track.ready .knob {
     display: block;
