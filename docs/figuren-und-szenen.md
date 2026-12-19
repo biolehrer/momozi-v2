@@ -408,6 +408,11 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Der Kühlschrank geht kaputt; ein Handwerker (师傅) kommt am nächsten Vormittag und repariert ihn, der Vermieter zahlt. Dann läuft in der Küche Wasser unter dem Spülbecken heraus; Haoran will helfen, Xinyi lässt ihn nicht.
 - Lena kommt nachts um eins nach Hause und hat ihren Schlüssel vergessen. Xinyi geht jeden Abend um zehn schlafen und ist kaum wach zu bekommen. Lenas Rufen im Hof weckt Frau Li (李阿姨, 六层), die herunterkommt und an die Tür klopft.
 - Vor dem Besuch des Vermieters putzen Lena und Xinyi die ganze Wohnung einen Tag lang; Haoran ist faul, wischt nur kurz über den Spiegel und schläft den Nachmittag auf dem Sofa, das er für das Wohnzimmer gekauft hat. Die meisten Möbel gehören dem Vermieter. Sie mieten noch ein Jahr.
+- Rolle 8 (Mai): Lenas und Xinyis Wohnanlage macht neue Regeln für den Müll: vier Sorten, Tonnen nur noch am Haupttor und hinter Haus 3, Müll abends zwischen sieben und neun (Kultur-Karte „Müll trennen in China“). Zuständig ist eine strenge ältere Nachbarin direkt unter Lena und Xinyi (楼下的阿姨, ohne Namen, Haus 3, 四层); sie schaut in jede Tüte, sortiert falsch Getrenntes nach und lobt Lena, weil sie richtig trennt. Xinyi stellt in der Küche zwei Eimer auf. In Haorans Wohnanlage gibt es die Regel noch nicht.
+- Xinyi kauft nur noch mit eigener Tasche ein. Haoran nimmt für alles eine Plastiktüte, sogar für eine Flasche Wasser, und hat über hundert zu Hause. Xinyi hat es ihm oft gesagt; Xiaoyu schenkt ihm eine große Einkaufstasche, und er hört sofort auf sie. Das ärgert Xinyi ein bisschen.
+- Am Wochenende pflanzen alle vier bei einer Aktion der Uni Bäume am Stadtrand, dreißig Kilometer von der Uni. Xiaoyu kennt viele Pflanzen; Haoran trägt allein zwei Säcke Erde und setzt seinen Baum neben Xiaoyus. Lenas Mutter hat zu Hause viele Blumen.
+- An einem Tag mit sehr schlechter Luft will Haoran trotzdem draußen laufen, sein Vorsatz für dieses Jahr; Xiaoyu lässt ihn nicht, er sieht den ganzen Tag fern. Haorans Chef hat früher geraucht.
+- In der Umweltwoche der Uni ist Xinyi verantwortlich; beim Abend zum Umweltschutz erklärt sie, was an Plastik schlecht ist, Haoran kommt mit Xiaoyus Tasche, und am Ende bekommt Xinyi einen Preis der Uni.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -433,6 +438,10 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | Die Miete steigt | Podcast „Hundert Baozi“ | Xinyi erzählt im Podcast, dass die Miete um fünfhundert Yuan steigt. Haoran rechnet in Baozi: zweihundertfünfzig Yuan sind hundert Baozi. Umziehen lohnt sich nicht, denn auswärts essen kostet mindestens fünfzehnhundert im Monat, und Xinyis Mutter bringt jeden Abend Essen. Haoran will für zweihundertfünfzig im Monat mitessen; Xinyi: Das Essen ihrer Mutter wird nicht vermietet. |
 | Ausgesperrt | Geschichte „Licht im fünften Stock“ | Lena kommt nachts um eins ohne Schlüssel nach Hause. Xinyi schläft und hört weder Klopfen noch Handy. Lena ruft im Hof dreimal nach ihr; ihr Fenster bleibt dunkel, dafür geht im fünften Stock Licht an, dann im sechsten, dritten und zweiten. Frau Li klopft, Xinyi wacht auf und bittet Lena, leiser zu sein. Am Morgen liegt der Schlüssel auf dem Kühlschrank. |
 | Der Vermieter kommt | Gespräch „Fenster putzen“ | Der Vermieter sieht die Wohnung an und lobt, wie sauber sie ist; die Mieter davor waren faul. Weil alles so sauber ist, will er nur dreihundert Yuan mehr. Dafür sollen Lena und Xinyi bei ihm die Fenster putzen; Lena handelt noch einmal hundert Yuan herunter, „两百就两百吧“. |
+| Neue Regeln | Aushang „Neue Regeln für den Müll“ | Im Aufzug hängt ein Zettel des Büros der Wohnanlage: Ab dem 1. Juni stehen die Tonnen nur noch am Haupttor und hinter Haus 3, Müll jeden Abend von sieben bis neun, in vier Sorten getrennt, nichts vor die Tür und nichts aus dem Fenster. Jeden Abend hilft eine Nachbarin aus Haus 3, dritter Stock, beim Trennen. |
+| Plastiktüten | Podcast „Hundertdreißig Tüten“ | Haoran hat zu Hause hundertdreißig Plastiktüten gezählt und will sie alle für den Müll wiederverwenden. Xinyi hat ihm in drei Jahren drei Taschen geschenkt, ohne Erfolg; seit Xiaoyu ihm eine geschenkt hat, hat er sie immer dabei. Um die Tüten schneller aufzubrauchen, will er mehr Baozi essen, aber dafür braucht er wieder eine Tüte: hunderteinunddreißig. |
+| Bäume pflanzen | Geschichte „Nächstes Jahr“ | Haoran trägt viel Erde, um Xiaoyu zu beeindrucken, und ist oben zu müde zum Reden; er pflanzt zwei Bäume, Xiaoyu fünf und seinen dritten. An seinen Baum schreibt er, dass er ihn nächstes Jahr besucht, und Lena und Xinyi lachen. Xiaoyu schreibt darunter: Sie kommt mit. Diesmal glaubt Lena an Haorans „nächstes Jahr“. |
+| Schlechte Luft | Gespräch „Zwanzig Stockwerke“ | Haoran war wegen der Luft drei Tage nicht laufen. Lena schlägt das Treppenhaus vor, sein Haus hat zwanzig Stockwerke. Er will gleich alle zwanzig laufen, sie rät zu fünf. Dann fragt er, ob er hinauf den Aufzug nehmen und nur hinunterlaufen darf. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -455,3 +464,6 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Lena und Xinyi zahlen ab Juni nur zweihundert Yuan mehr Miete, weil sie beim Vermieter die Fenster putzen.
 - Xinyi schläft so fest, dass sie Klopfen und Handy nicht hört. Lenas Rufen hat in der Nacht fast das ganze Haus geweckt.
 - Haoran rechnet Geld gern in Baozi um.
+- Haoran wohnt in einem Haus mit zwanzig Stockwerken.
+- Xinyi hat Haoran in drei Jahren drei Einkaufstaschen geschenkt, die er nie benutzt hat; Xiaoyus Tasche hat er immer dabei.
+- Am Baum, den Haoran gepflanzt hat, hängt sein Zettel „明年一定来看“, darunter Xiaoyus Zusatz, dass sie mitkommt.

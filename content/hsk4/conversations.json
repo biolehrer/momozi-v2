@@ -6021,6 +6021,811 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv08",
+      "title": "Zwanzig Stockwerke",
+      "scene": "Abends ruft Haoran Lena an. Er war seit drei Tagen nicht laufen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv08-01",
+          "who": "haoran",
+          "zh": "丽娜，空气这么差，我已经三天没跑步了。",
+          "words": [
+            "丽娜|li4 na4",
+            "空气|kong1 qi4",
+            "这么|zhe4 me5",
+            "差|cha4",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "三|san1",
+            "天|tian1",
+            "没|mei2",
+            "跑步|pao3 bu4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , kong1 qi4/zhe4 me5/cha4 , wo2/yi3 jing1/san1/tian1/mei2/pao3 bu4/le5 .",
+          "de": "Lena, bei der schlechten Luft war ich schon drei Tage nicht laufen.",
+          "lit": "Lena, die Luft ist so schlecht, ich bin schon drei Tage nicht gelaufen."
+        },
+        {
+          "id": "h4-cv08-02",
+          "who": "lena",
+          "zh": "由于空气污染，现在出去跑很危险。你别出去了。",
+          "words": [
+            "由于|you2 yu2",
+            "空气|kong1 qi4",
+            "污染|wu1 ran3",
+            "现在|xian4 zai4",
+            "出去|chu1 qu4",
+            "跑|pao3",
+            "很|hen3",
+            "危险|wei1 xian3",
+            "你|ni3",
+            "别|bie2",
+            "出去|chu1 qu4",
+            "了|le5"
+          ],
+          "spoken": "you2 yu2/kong1 qi4/wu1 ran3 , xian4 zai4/chu1 qu5/pao2/hen3/wei1 xian3 . ni3/bie2/chu1 qu5/le5 .",
+          "de": "Wegen der Luftverschmutzung ist es gerade gefährlich, draußen zu laufen. Bleib lieber drin.",
+          "lit": "Wegen der Luftverschmutzung ist es jetzt sehr gefährlich, rauszugehen und zu laufen. Geh nicht raus.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "空气很好，你快出去跑吧。",
+                "words": [
+                  "空气|kong1 qi4",
+                  "很|hen3",
+                  "好|hao3",
+                  "你|ni3",
+                  "快|kuai4",
+                  "出去|chu1 qu4",
+                  "跑|pao3",
+                  "吧|ba5"
+                ],
+                "spoken": "kong1 qi4/hen2/hao3 , ni3/kuai4/chu1 qu5/pao3/ba5 .",
+                "de": "Die Luft ist super, geh schnell laufen.",
+                "why": "Die Luft ist gerade sehr schlecht."
+              },
+              {
+                "zh": "三天没跑？那你以后都别跑了。",
+                "words": [
+                  "三|san1",
+                  "天|tian1",
+                  "没|mei2",
+                  "跑|pao3",
+                  "那|na4",
+                  "你|ni3",
+                  "以后|yi3 hou4",
+                  "都|dou1",
+                  "别|bie2",
+                  "跑|pao3",
+                  "了|le5"
+                ],
+                "spoken": "san1/tian1/mei2/pao3 ? na4/ni2/yi3 hou4/dou1/bie2/pao3/le5 .",
+                "de": "Drei Tage nicht gelaufen? Dann lauf doch gar nicht mehr.",
+                "why": "Du willst ihm nicht raten, ganz aufzuhören."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv08-03",
+          "who": "haoran",
+          "zh": "可是我今年的计划是每天跑步。晓雨说，这次我一定要完成。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "今年|jin1 nian2",
+            "的|de5",
+            "计划|ji4 hua4",
+            "是|shi4",
+            "每|mei3",
+            "天|tian1",
+            "跑步|pao3 bu4",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "完成|wan2 cheng2"
+          ],
+          "spoken": "ke3 shi4/wo3/jin1 nian2/de5/ji4 hua4/shi4/mei3/tian1/pao3 bu4 . xiao2 yu3/shuo1 , zhe4/ci4/wo3/yi2 ding4/yao4/wan2 cheng2 .",
+          "de": "Aber mein Plan für dieses Jahr ist, jeden Tag zu laufen. Xiaoyu sagt, diesmal muss ich das schaffen.",
+          "lit": "Aber mein Plan dieses Jahr ist, jeden Tag zu laufen. Xiaoyu sagt, dieses Mal muss ich es unbedingt vollenden."
+        },
+        {
+          "id": "h4-cv08-04",
+          "who": "lena",
+          "zh": "你住的楼有多少层？",
+          "words": [
+            "你|ni3",
+            "住|zhu4",
+            "的|de5",
+            "楼|lou2",
+            "有|you3",
+            "多少|duo1 shao5",
+            "层|ceng2"
+          ],
+          "spoken": "ni3/zhu4/de5/lou2/you3/duo1 shao5/ceng2 ?",
+          "de": "Wie viele Stockwerke hat dein Haus?",
+          "lit": "Wie viele Stockwerke hat das Gebäude, in dem du wohnst?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你家有几个房间？",
+                "words": [
+                  "你|ni3",
+                  "家|jia1",
+                  "有|you3",
+                  "几|ji3",
+                  "个|ge4",
+                  "房间|fang2 jian1"
+                ],
+                "spoken": "ni3/jia1/you2/ji3/ge5/fang2 jian1 ?",
+                "de": "Wie viele Zimmer hat deine Wohnung?",
+                "why": "Du denkst an die Treppe, nicht an die Zimmer."
+              },
+              {
+                "zh": "你住的楼离公司远吗？",
+                "words": [
+                  "你|ni3",
+                  "住|zhu4",
+                  "的|de5",
+                  "楼|lou2",
+                  "离|li2",
+                  "公司|gong1 si1",
+                  "远|yuan3",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/zhu4/de5/lou2/li2/gong1 si1/yuan3/ma5 ?",
+                "de": "Ist dein Haus weit von der Firma?",
+                "why": "Du denkst an die Treppe, nicht an den Weg zur Arbeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv08-05",
+          "who": "haoran",
+          "zh": "二十层。怎么了？",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "层|ceng2",
+            "怎么|zen3 me5",
+            "了|le5"
+          ],
+          "spoken": "er4/shi2/ceng2 . zen3 me5/le5 ?",
+          "de": "Zwanzig. Wieso?",
+          "lit": "Zwanzig Stockwerke. Was ist?"
+        },
+        {
+          "id": "h4-cv08-06",
+          "who": "lena",
+          "zh": "你可以在楼梯上跑，上去，下来，再上去。",
+          "words": [
+            "你|ni3",
+            "可以|ke3 yi3",
+            "在|zai4",
+            "楼梯|lou2 ti1",
+            "上|shang4",
+            "跑|pao3",
+            "上去|shang4 qu4",
+            "下来|xia4 lai2",
+            "再|zai4",
+            "上去|shang4 qu4"
+          ],
+          "spoken": "ni2/ke2 yi3/zai4/lou2 ti1/shang4/pao3 , shang4 qu5 , xia4 lai5 , zai4/shang4 qu5 .",
+          "de": "Du kannst im Treppenhaus laufen: hoch, runter und wieder hoch.",
+          "lit": "Du kannst auf der Treppe laufen, hinauf, herunter, wieder hinauf.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你可以坐电梯，上去，下来。",
+                "words": [
+                  "你|ni3",
+                  "可以|ke3 yi3",
+                  "坐|zuo4",
+                  "电梯|dian4 ti1",
+                  "上去|shang4 qu4",
+                  "下来|xia4 lai2"
+                ],
+                "spoken": "ni2/ke2 yi3/zuo4/dian4 ti1 , shang4 qu5 , xia4 lai5 .",
+                "de": "Du kannst Aufzug fahren, hoch und runter.",
+                "why": "Aufzugfahren ist kein Sport."
+              },
+              {
+                "zh": "你可以在床上休息。",
+                "words": [
+                  "你|ni3",
+                  "可以|ke3 yi3",
+                  "在|zai4",
+                  "床|chuang2",
+                  "上|shang4",
+                  "休息|xiu1 xi5"
+                ],
+                "spoken": "ni2/ke2 yi3/zai4/chuang2/shang5/xiu1 xi5 .",
+                "de": "Du kannst dich ins Bett legen.",
+                "why": "Er will Sport machen, nicht ausruhen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv08-07",
+          "who": "haoran",
+          "zh": "在楼里跑？邻居会觉得我很奇怪。",
+          "words": [
+            "在|zai4",
+            "楼|lou2",
+            "里|li3",
+            "跑|pao3",
+            "邻居|lin2 ju1",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "我|wo3",
+            "很|hen3",
+            "奇怪|qi2 guai4"
+          ],
+          "spoken": "zai4/lou2/li5/pao3 ? lin2 ju1/hui4/jue2 de5/wo2/hen3/qi2 guai4 .",
+          "de": "Im Haus laufen? Die Nachbarn halten mich doch für verrückt.",
+          "lit": "Im Gebäude laufen? Die Nachbarn werden mich sehr seltsam finden."
+        },
+        {
+          "id": "h4-cv08-08",
+          "who": "lena",
+          "zh": "不管邻居怎么想，对身体有好处就行。",
+          "words": [
+            "不管|bu4 guan3",
+            "邻居|lin2 ju1",
+            "怎么|zen3 me5",
+            "想|xiang3",
+            "对|dui4",
+            "身体|shen1 ti3",
+            "有|you3",
+            "好处|hao3 chu4",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "bu4 guan3/lin2 ju1/zen3 me5/xiang3 , dui4/shen1 ti2/you2/hao3 chu4/jiu4/xing2 .",
+          "de": "Egal, was die Nachbarn denken, Hauptsache, es ist gut für dich.",
+          "lit": "Egal, wie die Nachbarn denken, wenn es dem Körper nützt, ist es in Ordnung.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，邻居一定会生气，你别跑了。",
+                "words": [
+                  "对|dui4",
+                  "邻居|lin2 ju1",
+                  "一定|yi2 ding4",
+                  "会|hui4",
+                  "生气|sheng1 qi4",
+                  "你|ni3",
+                  "别|bie2",
+                  "跑|pao3",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , lin2 ju1/yi2 ding4/hui4/sheng1 qi4 , ni3/bie2/pao3/le5 .",
+                "de": "Stimmt, die Nachbarn werden sich bestimmt ärgern, lass es lieber.",
+                "why": "Du willst ihn ja zum Laufen bringen."
+              },
+              {
+                "zh": "不管邻居怎么想，你都要坐电梯。",
+                "words": [
+                  "不管|bu4 guan3",
+                  "邻居|lin2 ju1",
+                  "怎么|zen3 me5",
+                  "想|xiang3",
+                  "你|ni3",
+                  "都|dou1",
+                  "要|yao4",
+                  "坐|zuo4",
+                  "电梯|dian4 ti1"
+                ],
+                "spoken": "bu4 guan3/lin2 ju1/zen3 me5/xiang3 , ni3/dou1/yao4/zuo4/dian4 ti1 .",
+                "de": "Egal, was die Nachbarn denken, du musst den Aufzug nehmen.",
+                "why": "Du hast ihm gerade die Treppe vorgeschlagen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv08-09",
+          "who": "haoran",
+          "zh": "好吧。我明天早上就从一层跑到二十层！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "就|jiu4",
+            "从|cong2",
+            "一|yi1",
+            "层|ceng2",
+            "跑|pao3",
+            "到|dao4",
+            "二|er4",
+            "十|shi2",
+            "层|ceng2"
+          ],
+          "spoken": "hao3/ba5 . wo3/ming2 tian1/zao3 shang5/jiu4/cong2/yi4/ceng2/pao3/dao4/er4/shi2/ceng2 !",
+          "de": "Na gut. Morgen früh laufe ich vom Erdgeschoss bis ganz nach oben!",
+          "lit": "Na gut. Morgen früh laufe ich vom ersten bis zum zwanzigsten Stockwerk!"
+        },
+        {
+          "id": "h4-cv08-10",
+          "who": "lena",
+          "zh": "先别跑那么多。少量的运动也有好处，你先跑五层吧。",
+          "words": [
+            "先|xian1",
+            "别|bie2",
+            "跑|pao3",
+            "那么|na4 me5",
+            "多|duo1",
+            "少量|shao3 liang4",
+            "的|de5",
+            "运动|yun4 dong4",
+            "也|ye3",
+            "有|you3",
+            "好处|hao3 chu4",
+            "你|ni3",
+            "先|xian1",
+            "跑|pao3",
+            "五|wu3",
+            "层|ceng2",
+            "吧|ba5"
+          ],
+          "spoken": "xian1/bie2/pao3/na4 me5/duo1 . shao3 liang4/de5/yun4 dong4/ye2/you2/hao3 chu4 , ni3/xian1/pao2/wu3/ceng2/ba5 .",
+          "de": "Fang nicht gleich mit so viel an. Ein bisschen Bewegung tut auch gut, lauf erst mal fünf Stockwerke.",
+          "lit": "Lauf erst nicht so viel. Eine kleine Menge Sport hat auch Vorteile, lauf zuerst fünf Stockwerke.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太少了，你跑三十层吧。",
+                "words": [
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "你|ni3",
+                  "跑|pao3",
+                  "三|san1",
+                  "十|shi2",
+                  "层|ceng2",
+                  "吧|ba5"
+                ],
+                "spoken": "tai4/shao3/le5 , ni2/pao3/san1/shi2/ceng2/ba5 .",
+                "de": "Das ist zu wenig, lauf dreißig Stockwerke.",
+                "why": "Das Haus hat nur zwanzig Stockwerke."
+              },
+              {
+                "zh": "二十层太少了，再多跑一点儿。",
+                "words": [
+                  "二|er4",
+                  "十|shi2",
+                  "层|ceng2",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "再|zai4",
+                  "多|duo1",
+                  "跑|pao3",
+                  "一点儿|yi4 dian3 r5"
+                ],
+                "spoken": "er4/shi2/ceng2/tai4/shao3/le5 , zai4/duo1/pao3/yi4 dian3 r5 .",
+                "de": "Zwanzig sind zu wenig, lauf noch mehr.",
+                "why": "Für den Anfang ist das schon viel zu viel."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv08-11",
+          "who": "haoran",
+          "zh": "五层？太少了吧。",
+          "words": [
+            "五|wu3",
+            "层|ceng2",
+            "太|tai4",
+            "少|shao3",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "wu3/ceng2 ? tai4/shao3/le5/ba5 .",
+          "de": "Fünf? Das ist doch zu wenig.",
+          "lit": "Fünf Stockwerke? Das ist wohl zu wenig."
+        },
+        {
+          "id": "h4-cv08-12",
+          "who": "lena",
+          "zh": "你三天没运动了，别太累了。以后再多跑一点儿。",
+          "words": [
+            "你|ni3",
+            "三|san1",
+            "天|tian1",
+            "没|mei2",
+            "运动|yun4 dong4",
+            "了|le5",
+            "别|bie2",
+            "太|tai4",
+            "累|lei4",
+            "了|le5",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "多|duo1",
+            "跑|pao3",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "ni3/san1/tian1/mei2/yun4 dong4/le5 , bie2/tai4/lei4/le5 . yi3 hou4/zai4/duo1/pao3/yi4 dian3 r5 .",
+          "de": "Du hast drei Tage keinen Sport gemacht, übertreib es nicht. Später kannst du mehr laufen.",
+          "lit": "Du hast drei Tage keinen Sport gemacht, werd nicht zu müde. Später läufst du dann etwas mehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你说得对，你每天跑一百层吧。",
+                "words": [
+                  "你|ni3",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "你|ni3",
+                  "每|mei3",
+                  "天|tian1",
+                  "跑|pao3",
+                  "一|yi1",
+                  "百|bai3",
+                  "层|ceng2",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/shuo1/de5/dui4 , ni2/mei3/tian1/pao3/yi4/bai3/ceng2/ba5 .",
+                "de": "Du hast recht, lauf jeden Tag hundert Stockwerke.",
+                "why": "Du willst, dass er langsam anfängt."
+              },
+              {
+                "zh": "那你明天别跑了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "别|bie2",
+                  "跑|pao3",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/ming2 tian1/bie2/pao3/le5 .",
+                "de": "Dann lauf morgen eben gar nicht.",
+                "why": "Du willst ihm Mut machen, nicht abraten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv08-13",
+          "who": "haoran",
+          "zh": "好，听你的。不过，我还有一个问题。",
+          "words": [
+            "好|hao3",
+            "听|ting1",
+            "你|ni3",
+            "的|de5",
+            "不过|bu2 guo4",
+            "我|wo3",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "hao3 , ting1/ni3/de5 . bu2 guo4 , wo3/hai2/you3/yi2/ge5/wen4 ti2 .",
+          "de": "Gut, ich mache, was du sagst. Aber ich habe noch eine Frage.",
+          "lit": "Gut, ich höre auf dich. Aber ich habe noch eine Frage."
+        },
+        {
+          "id": "h4-cv08-14",
+          "who": "lena",
+          "zh": "什么问题？",
+          "words": [
+            "什么|shen2 me5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "shen2 me5/wen4 ti2 ?",
+          "de": "Was denn für eine?",
+          "lit": "Was für eine Frage?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没问题，明天见。",
+                "words": [
+                  "没|mei2",
+                  "问题|wen4 ti2",
+                  "明天|ming2 tian1",
+                  "见|jian4"
+                ],
+                "spoken": "mei2/wen4 ti2 , ming2 tian1/jian4 .",
+                "de": "Kein Problem, bis morgen.",
+                "why": "Er hat noch eine Frage, und du willst sie hören."
+              },
+              {
+                "zh": "你不用问了，我很忙。",
+                "words": [
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "问|wen4",
+                  "了|le5",
+                  "我|wo3",
+                  "很|hen3",
+                  "忙|mang2"
+                ],
+                "spoken": "ni3/bu2 yong4/wen4/le5 , wo2/hen3/mang2 .",
+                "de": "Frag nicht, ich habe zu tun.",
+                "why": "Du hilfst ihm gern weiter."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv08-15",
+          "who": "haoran",
+          "zh": "跑上去的时候，我可以坐电梯吗？只跑下来。",
+          "words": [
+            "跑|pao3",
+            "上去|shang4 qu4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "坐|zuo4",
+            "电梯|dian4 ti1",
+            "吗|ma5",
+            "只|zhi3",
+            "跑|pao3",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "pao3/shang4 qu5/de5/shi2 hou5 , wo2/ke2 yi3/zuo4/dian4 ti1/ma5 ? zhi2/pao3/xia4 lai5 .",
+          "de": "Darf ich für den Weg nach oben den Aufzug nehmen? Und nur runterlaufen.",
+          "lit": "Wenn ich hinauflaufe, kann ich da den Aufzug nehmen? Nur herunterlaufen."
+        },
+        {
+          "id": "h4-cv08-16",
+          "who": "lena",
+          "zh": "浩然！跑下来也叫跑步吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "跑|pao3",
+            "下来|xia4 lai2",
+            "也|ye3",
+            "叫|jiao4",
+            "跑步|pao3 bu4",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 ! pao3/xia4 lai5/ye3/jiao4/pao3 bu4/ma5 ?",
+          "de": "Haoran! Nennst du Runterlaufen etwa Laufen?",
+          "lit": "Haoran! Heißt Herunterlaufen etwa auch Laufen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "当然可以，这样最好。",
+                "words": [
+                  "当然|dang1 ran2",
+                  "可以|ke3 yi3",
+                  "这样|zhe4 yang4",
+                  "最好|zui4 hao3"
+                ],
+                "spoken": "dang1 ran2/ke2 yi3 , zhe4 yang4/zui4 hao3 .",
+                "de": "Klar, so ist es am besten.",
+                "why": "Mit dem Aufzug nach oben ist das kaum noch Sport."
+              },
+              {
+                "zh": "好，那你明天坐电梯上下。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "坐|zuo4",
+                  "电梯|dian4 ti1",
+                  "上|shang4",
+                  "下|xia4"
+                ],
+                "spoken": "hao3 , na4/ni3/ming2 tian1/zuo4/dian4 ti1/shang4/xia4 .",
+                "de": "Gut, dann fahr morgen mit dem Aufzug hoch und runter.",
+                "why": "Er soll ja laufen, nicht nur fahren."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum war Haoran seit drei Tagen nicht laufen?",
+          "options": [
+            "Die Luft ist zu schlecht.",
+            "Er ist krank.",
+            "Er hat zu viel Arbeit."
+          ],
+          "answer": 0,
+          "at": "h4-cv08-01"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv08-03",
+            "h4-cv08-05",
+            "h4-cv08-07",
+            "h4-cv08-11"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv08-03",
+          "at": "h4-cv08-05",
+          "q": {
+            "id": "h4-cv08-q1",
+            "zh": "浩然住的楼有多少层？",
+            "words": [
+              "浩然|hao4 ran2",
+              "住|zhu4",
+              "的|de5",
+              "楼|lou2",
+              "有|you3",
+              "多少|duo1 shao5",
+              "层|ceng2"
+            ],
+            "spoken": "hao4 ran2/zhu4/de5/lou2/you3/duo1 shao5/ceng2 ?",
+            "de": "Wie viele Stockwerke hat Haorans Haus?"
+          },
+          "options": [
+            {
+              "id": "h4-cv08-q1a",
+              "zh": "二十层。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "层|ceng2"
+              ],
+              "spoken": "er4/shi2/ceng2 .",
+              "de": "Zwanzig."
+            },
+            {
+              "id": "h4-cv08-q1b",
+              "zh": "五层。",
+              "words": [
+                "五|wu3",
+                "层|ceng2"
+              ],
+              "spoken": "wu3/ceng2 .",
+              "de": "Fünf."
+            },
+            {
+              "id": "h4-cv08-q1c",
+              "zh": "三十层。",
+              "words": [
+                "三|san1",
+                "十|shi2",
+                "层|ceng2"
+              ],
+              "spoken": "san1/shi2/ceng2 .",
+              "de": "Dreißig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv08-08",
+          "gap": 0,
+          "wrong": [
+            "尽管|jin3 guan3",
+            "例如|li4 ru2"
+          ]
+        },
+        {
+          "q": "Was schlägt Lena für den Anfang vor?",
+          "options": [
+            "erst fünf Stockwerke laufen",
+            "gleich zwanzig Stockwerke laufen",
+            "lieber gar nicht laufen"
+          ],
+          "answer": 0,
+          "at": "h4-cv08-10"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv08-11"
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv08-15",
+          "q": {
+            "id": "h4-cv08-q2",
+            "zh": "浩然最后想怎么做？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最后|zui4 hou4",
+              "想|xiang3",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "hao4 ran2/zui4 hou4/xiang2/zen3 me5/zuo4 ?",
+            "de": "Was will Haoran am Ende machen?"
+          },
+          "options": [
+            {
+              "id": "h4-cv08-q2a",
+              "zh": "坐电梯上去，跑下来。",
+              "words": [
+                "坐|zuo4",
+                "电梯|dian4 ti1",
+                "上去|shang4 qu4",
+                "跑|pao3",
+                "下来|xia4 lai2"
+              ],
+              "spoken": "zuo4/dian4 ti1/shang4 qu5 , pao3/xia4 lai5 .",
+              "de": "Mit dem Aufzug hoch und zu Fuß runter."
+            },
+            {
+              "id": "h4-cv08-q2b",
+              "zh": "跑上去，跑下来。",
+              "words": [
+                "跑|pao3",
+                "上去|shang4 qu4",
+                "跑|pao3",
+                "下来|xia4 lai2"
+              ],
+              "spoken": "pao3/shang4 qu5 , pao3/xia4 lai5 .",
+              "de": "Hoch und runter laufen."
+            },
+            {
+              "id": "h4-cv08-q2c",
+              "zh": "在外面跑步。",
+              "words": [
+                "在|zai4",
+                "外面|wai4 mian4",
+                "跑步|pao3 bu4"
+              ],
+              "spoken": "zai4/wai4 mian5/pao3 bu4 .",
+              "de": "Draußen laufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-cv08-13",
+            "h4-cv08-14",
+            "h4-cv08-15"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "空气|kong1 qi4",
+            "污染|wu1 ran3",
+            "危险|wei1 xian3",
+            "少量|shao3 liang4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

@@ -2467,6 +2467,186 @@
           ]
         }
       ]
+    },
+    {
+      "id": "richtig-korrekt",
+      "de": "richtig",
+      "lines": [
+        {
+          "words": [
+            "对|dui4"
+          ],
+          "text": "Das Alltagswort: Es stimmt, auch als kurze Antwort.",
+          "cue": "im Alltag, als Antwort"
+        },
+        {
+          "words": [
+            "正确|zheng4 que4"
+          ],
+          "text": "Förmlicher: richtig nach einer Regel oder Vorschrift: 这样分垃圾是正确的。",
+          "cue": "nach Regel, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi fragt: Ist das hier dein Schlüssel? Lena: Ja, stimmt!",
+          "answer": "对|dui4",
+          "wrong": [
+            "正确|zheng4 que4"
+          ]
+        },
+        {
+          "text": "Auf dem Aushang steht: Bitte trennen Sie den Müll korrekt.",
+          "answer": "正确|zheng4 que4",
+          "wrong": [
+            "对|dui4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zum-beispiel",
+      "de": "zum Beispiel",
+      "lines": [
+        {
+          "words": [
+            "比如|bi3 ru2"
+          ],
+          "text": "Im Gespräch und beim Schreiben, ganz alltäglich.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "例如|li4 ru2"
+          ],
+          "text": "Gehobener, oft in Texten und Hinweisen vor einer Aufzählung: 例如，塑料和纸不能放在一起。",
+          "cue": "in Texten, vor Aufzählungen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf dem Aushang der Wohnanlage: Wertstoffe, zum Beispiel Papier und Plastik, kommen in die blaue Tonne.",
+          "answer": "例如|li4 ru2",
+          "wrong": [
+            "比如|bi3 ru2"
+          ]
+        },
+        {
+          "text": "Haoran erzählt Xinyi locker: Ich mag viele Sachen, zum Beispiel Baozi und … Baozi.",
+          "answer": "比如|bi3 ru2",
+          "wrong": [
+            "例如|li4 ru2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verringern",
+      "de": "verringern",
+      "lines": [
+        {
+          "words": [
+            "减少|jian3 shao3"
+          ],
+          "text": "Eine Menge oder Zahl wird kleiner: 用自己的袋子，可以减少垃圾。",
+          "cue": "Menge, Zahl"
+        },
+        {
+          "words": [
+            "减|jian3"
+          ],
+          "text": "Kurz: beim Rechnen „minus“ und beim Gewicht: 十减三是七。",
+          "cue": "kurz: minus, abnehmen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran sagt: Diesen Sommer will ich drei Kilo abnehmen.",
+          "answer": "减|jian3",
+          "wrong": [
+            "减少|jian3 shao3"
+          ]
+        },
+        {
+          "text": "In der Wohnanlage gibt es seit der Mülltrennung weniger Müll.",
+          "answer": "减少|jian3 shao3",
+          "wrong": [
+            "减|jian3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wald",
+      "de": "Wald",
+      "lines": [
+        {
+          "words": [
+            "森林|sen1 lin2"
+          ],
+          "text": "Ein großer Wald, auch in Berichten über Natur: 德国有很多森林。",
+          "cue": "großer Wald"
+        },
+        {
+          "words": [
+            "树林|shu4 lin2"
+          ],
+          "text": "Ein kleiner Wald, ein Wäldchen, etwa am Stadtrand: 树林里很安静。",
+          "cue": "Wäldchen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Hinter der Wohnanlage gibt es ein kleines Wäldchen.",
+          "answer": "树林|shu4 lin2",
+          "wrong": [
+            "森林|sen1 lin2"
+          ]
+        },
+        {
+          "text": "Im Bericht: Der Nordosten Chinas hat große Wälder.",
+          "answer": "森林|sen1 lin2",
+          "wrong": [
+            "树林|shu4 lin2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weil-wegen",
+      "de": "weil, wegen",
+      "lines": [
+        {
+          "words": [
+            "因为|yin1 wei4"
+          ],
+          "text": "Das Alltagswort, steht vorn oder hinten im Satz.",
+          "cue": "im Alltag, vorn oder hinten"
+        },
+        {
+          "words": [
+            "由于|you2 yu2"
+          ],
+          "text": "Förmlicher, steht vorn, oft vor einem Nomen: 由于空气污染，今天的体育课不上了。",
+          "cue": "förmlich, steht vorn"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lautsprecher am Flughafen: Aufgrund des Wetters ist der Flug verschoben.",
+          "answer": "由于|you2 yu2",
+          "wrong": [
+            "因为|yin1 wei4"
+          ]
+        },
+        {
+          "text": "Lena schreibt Xinyi: Ich komme später, weil ich noch im Supermarkt bin.",
+          "answer": "因为|yin1 wei4",
+          "wrong": [
+            "由于|you2 yu2"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -3407,6 +3587,149 @@
         "整|zheng3"
       ],
       "why": "整个 steht vor einem Nomen: der, die, das ganze … (整个房子, 整个下午); 整 steht vor Zählwort oder Zeit (一整天) und heißt bei Uhrzeiten „genau“ (十点整)."
+    },
+    {
+      "words": [
+        "扔|reng1",
+        "丢|diu1"
+      ],
+      "why": "丢 heißt vor allem „verlieren“ (钱包丢了); 扔 heißt „werfen, wegwerfen“ (扔垃圾)."
+    },
+    {
+      "words": [
+        "正确|zheng4 que4",
+        "正|zheng4"
+      ],
+      "why": "正 heißt „gerade, genau“ und steht vor Verben oder in Wörtern (正在, 正好); 正确 heißt „richtig, korrekt“."
+    },
+    {
+      "words": [
+        "管|guan3",
+        "关心|guan1 xin1",
+        "照顾|zhao4 gu4"
+      ],
+      "why": "照顾 heißt „sich um jemanden kümmern, pflegen“; 关心 „sich für jemanden sorgen, an ihn denken“; 管 „für etwas zuständig sein, sich einmischen“ (什么都要管)."
+    },
+    {
+      "words": [
+        "将|jiang1",
+        "会|hui4",
+        "要|yao4"
+      ],
+      "why": "会 und 要 sagen im Alltag, was kommt (明天会下雨); 将 sagt dasselbe nur in geschriebenen Texten (小区将有新的规定) und steht dort auch für 把."
+    },
+    {
+      "words": [
+        "将|jiang1",
+        "变|bian4"
+      ],
+      "why": "变 heißt „werden“ im Sinn von „sich verändern“ (天变冷了); 将 heißt „werden“ als Zukunft in Texten."
+    },
+    {
+      "words": [
+        "由|you2",
+        "从|cong2"
+      ],
+      "why": "从 heißt „von, ab“ bei Ort und Zeit (从北京来); 由 sagt, durch wen etwas geschieht (由浩然安排)."
+    },
+    {
+      "words": [
+        "由|you2",
+        "经过|jing1 guo4"
+      ],
+      "why": "经过 heißt „vorbeikommen an, durch etwas hindurch“; 由 „durch jemanden“ (由阿姨负责)."
+    },
+    {
+      "words": [
+        "由于|you2 yu2",
+        "为|wei4"
+      ],
+      "why": "为 (wèi) heißt „für, wegen“ und steht vor einer Person (为你高兴); 由于 nennt einen Grund am Satzanfang (由于下雨)."
+    },
+    {
+      "words": [
+        "购物|gou4 wu4",
+        "买|mai3"
+      ],
+      "why": "买 heißt „kaufen“ und hat ein Ding dahinter (买水果); 购物 heißt „einkaufen (gehen)“ ohne Ding (去商场购物)."
+    },
+    {
+      "words": [
+        "缺|que1",
+        "差|cha4"
+      ],
+      "why": "差 heißt vor allem „schlecht, schwach“ (空气很差); 缺 heißt „fehlen, nicht genug haben“ (家里缺什么)."
+    },
+    {
+      "words": [
+        "自然|zi4 ran2",
+        "当然|dang1 ran2"
+      ],
+      "why": "当然 heißt „natürlich, selbstverständlich“ (当然可以); 自然 ist die Natur und „natürlich, ungezwungen“ (说话很自然)."
+    },
+    {
+      "words": [
+        "土|tu3",
+        "地球|di4 qiu2",
+        "地|di4"
+      ],
+      "why": "地球 ist der Planet Erde; 地 (dì) der Boden, auf dem man steht; 土 die lockere Erde, in der Pflanzen wachsen (手上都是土)."
+    },
+    {
+      "words": [
+        "下降|xia4 jiang4",
+        "降落|jiang4 luo4"
+      ],
+      "why": "降落 heißt „landen“ (飞机降落了); 下降 „sinken, zurückgehen“ bei Zahlen und Werten (气温下降了)."
+    },
+    {
+      "words": [
+        "下降|xia4 jiang4",
+        "回去|hui2 qu4"
+      ],
+      "why": "回去 heißt „zurückgehen“ an einen Ort; 下降 „zurückgehen, sinken“ bei Zahlen und Werten (污染下降了)."
+    },
+    {
+      "words": [
+        "好处|hao3 chu4",
+        "优点|you1 dian3"
+      ],
+      "why": "优点 ist eine gute Eigenschaft von jemandem oder etwas; 好处 der Nutzen, den etwas bringt (对身体有好处)."
+    },
+    {
+      "words": [
+        "坏处|huai4 chu4",
+        "缺点|que1 dian3"
+      ],
+      "why": "缺点 ist eine schwache Seite von jemandem oder etwas; 坏处 der Schaden, den etwas bringt (塑料袋有很多坏处)."
+    },
+    {
+      "words": [
+        "管|guan3",
+        "管理|guan3 li3"
+      ],
+      "why": "管理 heißt „leiten, verwalten“ (管理工厂); 管 „zuständig sein, sich kümmern, sich einmischen“ (你别管我)."
+    },
+    {
+      "words": [
+        "空气|kong1 qi4",
+        "气|qi4"
+      ],
+      "why": "气 heißt „Gas, Atem“ und im Gespräch auch „ärgern“; 空气 ist die Luft um uns (空气很好)."
+    },
+    {
+      "words": [
+        "海洋|hai3 yang2",
+        "海|hai3"
+      ],
+      "why": "海 ist das Alltagswort für das Meer; 海洋 klingt sachlicher und meint die Meere und Ozeane der Erde."
+    },
+    {
+      "words": [
+        "因此|yin1 ci3",
+        "所以|suo3 yi3"
+      ],
+      "why": "所以 ist das Alltagswort für „deshalb“; 因此 klingt förmlicher, oft in Texten und nach 由于."
     }
   ],
   "examples": {
@@ -3540,6 +3863,13 @@
     "他叫我。": "Er ruft mich.",
     "房租要增加五百块。": "Die Miete soll um fünfhundert Yuan steigen.",
     "他的汉语提高了很多。": "Sein Chinesisch ist viel besser geworden.",
-    "她在整理桌子上的书。": "Sie sortiert die Bücher auf dem Tisch."
+    "她在整理桌子上的书。": "Sie sortiert die Bücher auf dem Tisch.",
+    "这样分垃圾是正确的。": "So trennt man den Müll richtig.",
+    "例如，塑料和纸不能放在一起。": "Plastik und Papier zum Beispiel dürfen nicht zusammen.",
+    "用自己的袋子，可以减少垃圾。": "Wer eine eigene Tasche benutzt, macht weniger Müll.",
+    "十减三是七。": "Zehn minus drei ist sieben.",
+    "德国有很多森林。": "In Deutschland gibt es viel Wald.",
+    "树林里很安静。": "Im Wäldchen ist es sehr still.",
+    "由于空气污染，今天的体育课不上了。": "Wegen der Luftverschmutzung fällt heute der Sportunterricht aus."
   }
 }
