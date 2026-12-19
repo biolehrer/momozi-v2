@@ -21,6 +21,11 @@ import { springStep } from './path/drop'
 export const PAGER_OVER = 0.06
 /** so lange (ms) wartet ein Wechsel höchstens darauf, dass der Router die neue Seite zeigt */
 const SWITCH_MS = 1200
+/**
+ * so lange (ms) nach der letzten Berührung bleibt die Zielseite ein Abbild, auch wenn alles steht: Wer gleich weiter
+ * wischt oder tippt, soll nicht in ihren Aufbau geraten (der die App am Handy kurz anhält)
+ */
+const SWITCH_IDLE = 300
 
 /**
  * Angehobene Seiten: so viel kleiner, Spalt und Ecken (px); Inhalt zieht nach (Anteil des Abstands zur Kopfzeile,
@@ -66,6 +71,9 @@ export function sheetAt(width: number, f: number, trail: number, lift: number) {
   return { scale, pitch, radius: SHEET.radius * lift, lag }
 }
 
+/** Tipp auf einen Reiter: Die Seiten gleiten mit dieser Feder hinüber und heben sich dabei so weit (0 bis 1) */
+export const TAP = { response: 0.5, bounce: 0.08, lift: 0.6 }
+
 /** Kinder der App-Fläche, die zur Seite gehören (nicht Leiste, Momo, Ton-Hinweis, Update-Zeile, Abbilder) */
 const VIEWS = ':scope > :not(nav.tabbar, .momo-layer, .tip, .update, [data-ghost], [data-sheet], [inert])'
 /** führt (zieht nicht nach) */
@@ -94,6 +102,8 @@ function snapshot(els: HTMLElement[]): Shot {
     g.dataset.ghost = ''
     g.setAttribute('aria-hidden', 'true')
     g.inert = true
+    // eigene Ebene: Verschieben und Verkleinern ohne neu zu zeichnen
+    g.style.willChange = 'translate, scale'
     for (const p of ['translate', 'scale', 'clipPath', 'transformOrigin', 'visibility'] as const) g.style[p] = ''
     Object.assign(g.style, {
       position: 'fixed',
@@ -133,6 +143,8 @@ export interface TabPager {
   track(at: number | null, lift?: number): void
   /** losgelassen über Reiter `index` */
   release(index: number): void
+  /** Tipp auf Reiter `index`: Die Seiten gleiten von selbst hinüber */
+  slide(index: number): void
   /** läuft gerade ein Wischen? Dann wechselt der Reiter ohne Überblenden */
   active(): boolean
   /** Abbild der Seite merken, die gerade offen ist (vor dem Wechsel zu einem anderen Reiter) */
@@ -172,6 +184,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   /** Wechsel des Routers zu Reiter `to`, seit `since` (ms); fertig, sobald der Router ihn zeigt */
   let switching: { to: number; since: number } | null = null
   let ending = false
+  /** Tipp: Die Lage folgt einer eigenen Feder zum Ziel (sonst dem Tropfen) */
+  let sliding: { v: number } | null = null
   let frame = 0
   let last = 0
   /** Abbilder, die gerade in der App-Fläche liegen */
@@ -179,6 +193,13 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   /** je Seite ein Blatt (Fläche mit Ecken und Schatten) hinter ihr, darunter ein dunklerer Grund */
   let ground: HTMLElement | null = null
   const sheets = new Map<number, HTMLElement>()
+  /**
+   * Lage der Elemente der echten Seite ohne Verschiebung, einmal gemessen: Verschieben ändert die Lage nicht, und in
+   * jedem Bild neu zu messen hieße, die ganze Seite in jedem Bild neu zu setzen
+   */
+  const rects = new Map<HTMLElement, Rect>()
+  /** letzte Berührung (Wischen, Loslassen, Tipp) */
+  let touched = 0
   /** Elemente der echten Seite, deren `position` für die Dauer auf relative steht (damit sie über den Blättern liegen) */
   const raised = new Set<HTMLElement>()
 
@@ -226,6 +247,7 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
       Object.assign(s.style, {
         position: 'fixed',
         inset: '0',
+        willChange: 'translate, scale',
         background: 'var(--bg)',
         boxShadow: 'var(--shadow-float)',
         pointerEvents: 'none',
@@ -273,17 +295,22 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
       const d = lag / k.scale
       el.style.clipPath = `inset(${-r.top}px ${r.right - W + d}px ${r.bottom - H}px ${-r.left - d}px round ${k.radius / k.scale}px)`
     }
-    for (const el of views()) {
+    const list = views()
+    // erst messen (nur neue Elemente), dann setzen
+    for (const el of list) {
+      if (switching || rects.has(el)) continue
+      rects.set(el, rectOf(el))
+      if (getComputedStyle(el).position === 'static') raised.add(el)
+    }
+    for (const el of list) {
       if (switching) {
         el.style.opacity = '0'
         continue
       }
       el.style.opacity = ''
-      if (getComputedStyle(el).position === 'static') {
-        el.style.position = 'relative'
-        raised.add(el)
-      }
-      place(el, rectOf(el), real, false)
+      el.style.willChange = 'translate, scale'
+      if (raised.has(el)) el.style.position = 'relative'
+      place(el, rects.get(el)!, real, false)
     }
     for (const [i, list] of ghosts)
       for (const g of list) place(g.el, g.at, i, !shown.has(i) || (i === real && !switching))
@@ -294,7 +321,10 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     const now = current()
     if (switching && (now === switching.to || performance.now() - switching.since > SWITCH_MS)) switching = null
     if (switching) return
-    if (now >= 0) real = now
+    if (now >= 0 && now !== real) {
+      real = now
+      rects.clear()
+    }
     // die echte Seite zeigt sich selbst, ihr Abbild würde sie doppeln
     drop(real)
   }
@@ -303,20 +333,25 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   function step(now: number) {
     const dt = Math.min(0.05, last ? Math.max(0, (now - last) / 1000) : 1 / 60)
     last = now
+    if (sliding && goal !== null) {
+      ;({ x: f, v: sliding.v } = springStep(f, sliding.v, goal, dt, TAP.response, TAP.bounce))
+      // unterwegs angehoben, auf dem letzten Stück setzen sie sich
+      liftGoal = Math.abs(goal - f) > 0.35 ? TAP.lift : 0
+    }
     ;({ x: trail, v: vtrail } = springStep(trail, vtrail, f, dt, SHEET.follow.response, SHEET.follow.bounce))
     ;({ x: lift, v: vlift } = springStep(lift, vlift, liftGoal, dt, SHEET.lift.response, SHEET.lift.bounce))
     sync()
     if (!switching) {
       // nach dem Loslassen wird die Zielseite erst echt, wenn alles steht: Ihr Aufbau hält die App kurz an, und unter
       // ihrem stehenden Abbild sieht man davon nichts
-      if (ending && goal !== null && goal !== real) {
-        if (calm()) switchTo(goal)
-      } else if (!ending) need()
+      need(!ending)
+      if (ending && goal !== null && goal !== real && calm() && now - touched > SWITCH_IDLE) switchTo(goal)
     }
     layout()
   }
 
   const calm = () =>
+    (!sliding || (Math.abs(f - (goal ?? f)) < 0.001 && Math.abs(sliding.v) < 0.01)) &&
     Math.abs(trail - f) < 0.001 &&
     Math.abs(vtrail) < 0.01 &&
     Math.abs(lift - liftGoal) < 0.002 &&
@@ -325,7 +360,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   function run(now: number) {
     frame = 0
     step(now)
-    if (ending && calm() && !switching && (goal === null || goal === real)) return settle()
+    if (ending && calm() && !switching && (goal === null || goal === real) && now - touched > SWITCH_IDLE)
+      return settle()
     frame = requestAnimationFrame(run)
   }
   function wake() {
@@ -339,14 +375,46 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     void go(index).then(wake)
   }
 
-  /** braucht die Lage eine Seite, die nicht echt ist, kommt ihr Abbild; gibt es keins, wird sie die echte */
-  function need() {
+  /**
+   * braucht die Lage eine Seite, die nicht echt ist, kommt ihr Abbild; gibt es keins, wird sie die echte (`swap`, nur
+   * solange der Finger führt)
+   */
+  function need(swap: boolean) {
     if (switching) return
     for (const p of pagesAt(f, count)) {
       if (p.index === real || ghosts.has(p.index)) continue
       if (shots.get(p.index)?.key === shotKey()) show(p.index)
-      else return switchTo(p.index)
+      else if (swap) return switchTo(p.index)
     }
+  }
+
+  /** Wischen beginnt bei Lage `at`: Grund und Beschnitt vorbereiten */
+  function begin(at: number) {
+    shell = document.querySelector<HTMLElement>('.shell')
+    if (!shell) return
+    on = true
+    goal = null
+    real = current()
+    width = shell.clientWidth || innerWidth
+    // die verschobene echte Seite ragt über den Rand: Ohne Beschnitt würde die Seite breiter (am Handy zoomt der
+    // Browser dann heraus, und die Leiste wird mit breiter)
+    shell.style.overflowX = 'clip'
+    ground = document.createElement('div')
+    ground.dataset.sheet = ''
+    ground.setAttribute('aria-hidden', 'true')
+    Object.assign(ground.style, {
+      position: 'fixed',
+      inset: '0',
+      background: 'color-mix(in srgb, var(--bg), #000 5%)',
+      pointerEvents: 'none',
+      opacity: '0',
+    })
+    shell.prepend(ground)
+    f = Math.max(-PAGER_OVER, Math.min(count - 1 + PAGER_OVER, at))
+    trail = f
+    vtrail = 0
+    lift = 0
+    vlift = 0
   }
 
   function settle() {
@@ -354,11 +422,20 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     frame = 0
     for (const i of [...ghosts.keys()]) drop(i)
     for (const el of views()) {
-      for (const p of ['translate', 'scale', 'clipPath', 'transformOrigin', 'opacity', 'visibility'] as const)
+      for (const p of [
+        'translate',
+        'scale',
+        'clipPath',
+        'transformOrigin',
+        'opacity',
+        'visibility',
+        'willChange',
+      ] as const)
         el.style[p] = ''
       if (raised.has(el)) el.style.position = ''
     }
     raised.clear()
+    rects.clear()
     for (const s of sheets.values()) s.remove()
     sheets.clear()
     ground?.remove()
@@ -366,6 +443,7 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     if (shell) shell.style.overflowX = ''
     on = false
     ending = false
+    sliding = null
     switching = null
     goal = null
     last = 0
@@ -373,6 +451,7 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
 
   return {
     track(at, to = 0) {
+      touched = performance.now()
       if (at === null) {
         if (!on) return
         ending = true
@@ -381,33 +460,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
         wake()
         return
       }
-      if (!on) {
-        shell = document.querySelector<HTMLElement>('.shell')
-        if (!shell) return
-        on = true
-        goal = null
-        real = current()
-        width = shell.clientWidth || innerWidth
-        // die verschobene echte Seite ragt über den Rand: Ohne Beschnitt würde die Seite breiter (am Handy zoomt der
-        // Browser dann heraus, und die Leiste wird mit breiter)
-        shell.style.overflowX = 'clip'
-        ground = document.createElement('div')
-        ground.dataset.sheet = ''
-        ground.setAttribute('aria-hidden', 'true')
-        Object.assign(ground.style, {
-          position: 'fixed',
-          inset: '0',
-          background: 'color-mix(in srgb, var(--bg), #000 5%)',
-          pointerEvents: 'none',
-          opacity: '0',
-        })
-        shell.prepend(ground)
-        f = Math.max(-PAGER_OVER, Math.min(count - 1 + PAGER_OVER, at))
-        trail = f
-        vtrail = 0
-        lift = 0
-        vlift = 0
-      }
+      if (!on) begin(at)
+      if (!on) return
       ending = false
       liftGoal = to
       f = Math.max(-PAGER_OVER, Math.min(count - 1 + PAGER_OVER, at))
@@ -417,9 +471,23 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     },
     release(index) {
       if (!on) return
+      touched = performance.now()
       goal = index
       // ohne Abbild der Zielseite gleich wechseln (sonst stünde die Lücke bis zum Ende der Bewegung leer)
       if (!switching && index !== real && !ghosts.has(index)) switchTo(index)
+    },
+    slide(index) {
+      if (on) return this.release(index)
+      touched = performance.now()
+      begin(current())
+      if (!on) return
+      ending = true
+      goal = index
+      sliding = { v: 0 }
+      liftGoal = TAP.lift
+      if (index !== real && shots.get(index)?.key !== shotKey()) switchTo(index)
+      step(performance.now())
+      wake()
     },
     active: () => on,
     remember() {
