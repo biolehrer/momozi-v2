@@ -2647,6 +2647,56 @@
           ]
         }
       ]
+    },
+    {
+      "id": "noch-einmal-erneut",
+      "de": "noch einmal, erneut",
+      "lines": [
+        {
+          "words": [
+            "重新|chong2 xin1"
+          ],
+          "text": "Noch einmal und diesmal von vorn oder anders: 错了很多，她只能重新做一遍。",
+          "cue": "von vorn, anders"
+        },
+        {
+          "words": [
+            "再次|zai4 ci4"
+          ],
+          "text": "Ein weiteres Mal, eher förmlich: 王老师再次告诉大家。",
+          "cue": "ein weiteres Mal, förmlich"
+        },
+        {
+          "words": [
+            "重|chong2"
+          ],
+          "text": "Kurz vor einem einsilbigen Verb (chóng): 这个字写错了，重写一遍吧。",
+          "cue": "kurz, vor einsilbigem Verb"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena hat viele Fehler und macht die ganze Aufgabe von vorn.",
+          "answer": "重新|chong2 xin1",
+          "wrong": [
+            "再次|zai4 ci4"
+          ]
+        },
+        {
+          "text": "In einer Mitteilung der Uni steht: Wir weisen erneut darauf hin …",
+          "answer": "再次|zai4 ci4",
+          "wrong": [
+            "重|chong2"
+          ]
+        },
+        {
+          "text": "Ein Zeichen ist falsch: Schreib es neu! Kurz vor 写 steht …",
+          "answer": "重|chong2",
+          "wrong": [
+            "再次|zai4 ci4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -4009,6 +4059,190 @@
         "竟然|jing4 ran2"
       ],
       "why": "竟然 zeigt Staunen: „doch tatsächlich, wer hätte das gedacht“; 实际 heißt „in Wirklichkeit“ ohne Staunen (实际上)."
+    },
+    {
+      "words": [
+        "偶尔|ou3 er3",
+        "有时|you3 shi2"
+      ],
+      "why": "偶尔 heißt „ab und zu, selten“, seltener als 有时 oder 有时候 „manchmal“."
+    },
+    {
+      "words": [
+        "好好|hao3 hao3",
+        "好|hao3",
+        "不错|bu2 cuo4"
+      ],
+      "why": "好好 steht vor einem Verb und heißt „ordentlich, richtig“ (好好休息); 好 und 不错 sagen, wie etwas ist."
+    },
+    {
+      "words": [
+        "基础|ji1 chu3",
+        "根据|gen1 ju4"
+      ],
+      "why": "基础 ist die Grundlage, das Fundament (基础很好); 根据 heißt „gemäß, nach“ (根据天气预报) oder „Grund, Beleg“."
+    },
+    {
+      "words": [
+        "知识|zhi1 shi5",
+        "知道|zhi1 dao4",
+        "懂得|dong3 de5"
+      ],
+      "why": "知识 ist das Nomen „Wissen“ (电脑知识); 知道 und 懂得 sind Verben: etwas wissen, verstehen."
+    },
+    {
+      "words": [
+        "预习|yu4 xi2",
+        "准备|zhun3 bei4"
+      ],
+      "why": "预习 heißt nur: Unterrichtsstoff vorher lernen (预习明天的课); 准备 heißt allgemein „vorbereiten“."
+    },
+    {
+      "words": [
+        "答案|da2 an4",
+        "回答|hui2 da2"
+      ],
+      "why": "答案 ist die Lösung einer Aufgabe (看后面的答案); 回答 heißt „antworten“ oder „Antwort“ im Gespräch."
+    },
+    {
+      "words": [
+        "答|da2",
+        "回答|hui2 da2",
+        "回|hui2"
+      ],
+      "why": "答 ist kurz und steht meist in festen Verbindungen (一边听一边答); 回答 ist das übliche „antworten“; 回 antwortet auf Nachrichten (回信息)."
+    },
+    {
+      "words": [
+        "重新|chong2 xin1",
+        "再次|zai4 ci4",
+        "再|zai4",
+        "又|you4"
+      ],
+      "why": "再 sagt „noch einmal“ für Künftiges (明天再来), 又 für Geschehenes (他又来了). 重新 heißt „von vorn“, 再次 ist förmlich."
+    },
+    {
+      "words": [
+        "重|chong2",
+        "复习|fu4 xi2"
+      ],
+      "why": "复习 heißt Lernstoff wiederholen (复习语法); 重 (chóng) steht vor einem Verb: etwas noch einmal tun (重写)."
+    },
+    {
+      "words": [
+        "往往|wang3 wang3",
+        "经常|jing1 chang2",
+        "常|chang2",
+        "常常|chang2 chang2"
+      ],
+      "why": "往往 sagt, was unter bestimmten Umständen meistens so ist (题越长，往往越难); 常常 und 经常 heißen nur „oft“, auch für Pläne."
+    },
+    {
+      "words": [
+        "恐怕|kong3 pa4",
+        "大概|da4 gai4",
+        "怕|pa4"
+      ],
+      "why": "恐怕 vermutet etwas Unangenehmes (恐怕来不及了); 大概 vermutet neutral; 怕 ist das Verb „Angst haben“."
+    },
+    {
+      "words": [
+        "也许|ye3 xu3",
+        "可能|ke3 neng2",
+        "或者|huo4 zhe3"
+      ],
+      "why": "也许 heißt nur „vielleicht“; 可能 auch „möglich“ (有可能). 或者 heißt „oder“ bei Möglichkeiten (八月或者九月)."
+    },
+    {
+      "words": [
+        "想法|xiang3 fa3",
+        "意思|yi4 si5"
+      ],
+      "why": "想法 ist ein Gedanke, eine Idee, die jemand hat; 意思 ist die Bedeutung von etwas (这个字是什么意思)."
+    },
+    {
+      "words": [
+        "轻松|qing1 song1",
+        "容易|rong2 yi4"
+      ],
+      "why": "轻松 heißt „entspannt, ohne Druck“ (工作很轻松); 容易 heißt „einfach, nicht schwer“ (这个题很容易)."
+    },
+    {
+      "words": [
+        "有趣|you3 qu4",
+        "有意思|you3 yi4 si5",
+        "好玩儿|hao3 wan2 r5"
+      ],
+      "why": "有趣 und 有意思 heißen „interessant, unterhaltsam“, 有趣 klingt etwas geschriebener. 好玩儿 sagt man über Dinge und Orte, die Spaß machen."
+    },
+    {
+      "words": [
+        "轻|qing1",
+        "轻松|qing1 song1"
+      ],
+      "why": "轻 heißt „leicht“ an Gewicht (箱子很轻); 轻松 heißt „leicht“ im Sinn von entspannt, mühelos (工作很轻松)."
+    },
+    {
+      "words": [
+        "难道|nan2 dao4",
+        "大约|da4 yue1",
+        "左右|zuo3 you4"
+      ],
+      "why": "大约 und 左右 heißen „etwa“ bei Zahlen (大约一个小时); 难道 ist das „etwa“ einer rhetorischen Frage (难道你想放弃吗？)."
+    },
+    {
+      "words": [
+        "自信|zi4 xin4",
+        "信心|xin4 xin1"
+      ],
+      "why": "自信 heißt meist „selbstbewusst“ (她很自信); 信心 ist das Nomen „Zuversicht“ (有信心, 没有信心)."
+    },
+    {
+      "words": [
+        "想法|xiang3 fa3",
+        "主意|zhu3 yi5",
+        "意见|yi4 jian4",
+        "看法|kan4 fa3"
+      ],
+      "why": "想法 ist allgemein ein Gedanke; 主意 ein Einfall, was man tun kann (好主意); 看法 die Meinung über etwas; 意见 auch Einwand, Kritik."
+    },
+    {
+      "words": [
+        "说法|shuo1 fa3",
+        "看法|kan4 fa3"
+      ],
+      "why": "说法 ist, wie man etwas sagt, eine Ausdrucksweise oder Darstellung; 看法 ist die eigene Meinung über etwas."
+    },
+    {
+      "words": [
+        "答|da2",
+        "答应|da1 ying5",
+        "回复|hui2 fu4"
+      ],
+      "why": "答 heißt „antworten“ auf eine Frage (一边听一边答); 答应 heißt „zusagen“; 回复 antwortet schriftlich auf Nachrichten."
+    },
+    {
+      "words": [
+        "效果|xiao4 guo3",
+        "作用|zuo4 yong4"
+      ],
+      "why": "效果 ist die Wirkung, die man sieht (效果很好); 作用 die Funktion oder Rolle, die etwas hat (起到作用)."
+    },
+    {
+      "words": [
+        "作文|zuo4 wen2",
+        "文章|wen2 zhang1"
+      ],
+      "why": "作文 ist ein Aufsatz, den Schüler oder Prüflinge schreiben; 文章 ist jeder Artikel oder Text (一篇中文文章)."
+    },
+    {
+      "words": [
+        "阅读|yue4 du2",
+        "看|kan4",
+        "读|du2",
+        "读书|du2 shu1"
+      ],
+      "why": "阅读 ist förmlich und meint Lesen als Tätigkeit oder Prüfungsteil (考阅读); im Alltag sagt man 看书. 读 heißt auch „laut lesen“, 读书 auch „studieren“."
     }
   ],
   "examples": {
@@ -4149,6 +4383,9 @@
     "十减三是七。": "Zehn minus drei ist sieben.",
     "德国有很多森林。": "In Deutschland gibt es viel Wald.",
     "树林里很安静。": "Im Wäldchen ist es sehr still.",
-    "由于空气污染，今天的体育课不上了。": "Wegen der Luftverschmutzung fällt heute der Sportunterricht aus."
+    "由于空气污染，今天的体育课不上了。": "Wegen der Luftverschmutzung fällt heute der Sportunterricht aus.",
+    "错了很多，她只能重新做一遍。": "Sie hat viele Fehler und muss alles noch einmal machen.",
+    "王老师再次告诉大家。": "Herr Wang sagt es allen noch einmal.",
+    "这个字写错了，重写一遍吧。": "Dieses Zeichen ist falsch, schreib es noch einmal."
   }
 }

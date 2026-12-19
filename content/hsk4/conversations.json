@@ -3790,13 +3790,13 @@
                   "十|shi2",
                   "块|kuai4",
                   "我们|wo3 men5",
-                  "只|zhi1",
+                  "只|zhi3",
                   "买|mai3",
                   "一|yi1",
                   "辆|liang4",
                   "车|che1"
                 ],
-                "spoken": "wu3/shi2/kuai4 ? wo3 men5/zhi1/mai3/yi2/liang4/che1 .",
+                "spoken": "wu3/shi2/kuai4 ? wo3 men5/zhi2/mai3/yi2/liang4/che1 .",
                 "de": "Fünfzig Yuan? Wir kaufen nur ein Rad.",
                 "why": "Die Gäste wollen etwa dreihundert Räder kaufen."
               }
@@ -5577,13 +5577,13 @@
             "干净|gan1 jing4",
             "房租|fang2 zu1",
             "我|wo3",
-            "只|zhi1",
+            "只|zhi3",
             "增加|zeng1 jia1",
             "三|san1",
             "百|bai3",
             "吧|ba5"
           ],
-          "spoken": "hao3 . ni3 men5/da2 sao3/de5/zhe4 me5/gan1 jing4 , fang2 zu1/wo3/zhi1/zeng1 jia1/san1/bai3/ba5 .",
+          "spoken": "hao3 . ni3 men5/da2 sao3/de5/zhe4 me5/gan1 jing4 , fang2 zu1/wo2/zhi3/zeng1 jia1/san1/bai3/ba5 .",
           "de": "Gut. Weil ihr so sauber geputzt habt … erhöhe ich die Miete nur um dreihundert.",
           "lit": "Gut. Ihr putzt so sauber, die Miete … ich erhöhe nur um dreihundert."
         },
@@ -7709,6 +7709,774 @@
             "文章|wen2 zhang1",
             "吸引|xi1 yin3",
             "内容|nei4 rong2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-cv10",
+      "title": "Erst das Jahr",
+      "scene": "Lena meldet sich am Computer für die Prüfung an, Xinyi sitzt neben ihr.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv10-01",
+          "who": "xinyi",
+          "zh": "网址我发给你了，你打开了吗？",
+          "words": [
+            "网址|wang3 zhi3",
+            "我|wo3",
+            "发|fa1",
+            "给|gei3",
+            "你|ni3",
+            "了|le5",
+            "你|ni3",
+            "打开|da3 kai1",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "wang2 zhi2/wo3/fa1/gei2/ni3/le5 , ni2/da3 kai1/le5/ma5 ?",
+          "de": "Ich habe dir die Adresse geschickt. Hast du die Seite offen?",
+          "lit": "Die Internetadresse habe ich dir geschickt, hast du sie geöffnet?"
+        },
+        {
+          "id": "h4-cv10-02",
+          "who": "lena",
+          "zh": "打开了。报名的网页上要写很多东西。",
+          "words": [
+            "打开|da3 kai1",
+            "了|le5",
+            "报名|bao4 ming2",
+            "的|de5",
+            "网页|wang3 ye4",
+            "上|shang4",
+            "要|yao4",
+            "写|xie3",
+            "很|hen3",
+            "多|duo1",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "da3 kai1/le5 . bao4 ming2/de5/wang3 ye4/shang5/yao4/xie2/hen3/duo1/dong1 xi5 .",
+          "de": "Ja. Auf der Anmeldeseite muss man viel eintragen.",
+          "lit": "Geöffnet. Auf der Webseite der Anmeldung muss man viele Sachen schreiben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没有，我想明年再报名。",
+                "words": [
+                  "没有|mei2 you3",
+                  "我|wo3",
+                  "想|xiang3",
+                  "明年|ming2 nian2",
+                  "再|zai4",
+                  "报名|bao4 ming2"
+                ],
+                "spoken": "mei2 you3 , wo2/xiang3/ming2 nian2/zai4/bao4 ming2 .",
+                "de": "Nein, ich melde mich erst nächstes Jahr an.",
+                "why": "Du willst dich jetzt für die Prüfung im Juni anmelden."
+              },
+              {
+                "zh": "打开了，可是考试已经结束了。",
+                "words": [
+                  "打开|da3 kai1",
+                  "了|le5",
+                  "可是|ke3 shi4",
+                  "考试|kao3 shi4",
+                  "已经|yi3 jing1",
+                  "结束|jie2 shu4",
+                  "了|le5"
+                ],
+                "spoken": "da3 kai1/le5 , ke3 shi4/kao3 shi4/yi3 jing1/jie2 shu4/le5 .",
+                "de": "Ja, aber die Prüfung ist schon vorbei.",
+                "why": "Die Prüfung ist erst im Juni."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-03",
+          "who": "xinyi",
+          "zh": "先写姓名和国籍，再选考试的日期。",
+          "words": [
+            "先|xian1",
+            "写|xie3",
+            "姓名|xing4 ming2",
+            "和|he2",
+            "国籍|guo2 ji2",
+            "再|zai4",
+            "选|xuan3",
+            "考试|kao3 shi4",
+            "的|de5",
+            "日期|ri4 qi1"
+          ],
+          "spoken": "xian1/xie3/xing4 ming2/he2/guo2 ji2 , zai4/xuan2/kao3 shi4/de5/ri4 qi1 .",
+          "de": "Zuerst Name und Staatsangehörigkeit, dann wählst du das Prüfungsdatum.",
+          "lit": "Zuerst Namen und Staatsangehörigkeit schreiben, dann das Datum der Prüfung wählen."
+        },
+        {
+          "id": "h4-cv10-04",
+          "who": "lena",
+          "zh": "好，我选六月的笔试。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "选|xuan3",
+            "六|liu4",
+            "月|yue4",
+            "的|de5",
+            "笔试|bi3 shi4"
+          ],
+          "spoken": "hao3 , wo2/xuan3/liu4/yue4/de5/bi3 shi4 .",
+          "de": "Gut, ich nehme die schriftliche Prüfung im Juni.",
+          "lit": "Gut, ich wähle die schriftliche Prüfung im Juni.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我选十二月的吧，好有时间玩。",
+                "words": [
+                  "我|wo3",
+                  "选|xuan3",
+                  "十|shi2",
+                  "二|er4",
+                  "月|yue4",
+                  "的|de5",
+                  "吧|ba5",
+                  "好|hao3",
+                  "有时|you3 shi2",
+                  "间|jian1",
+                  "玩|wan2"
+                ],
+                "spoken": "wo2/xuan3/shi2/er4/yue4/de5/ba5 , hao2/you3 shi2/jian1/wan2 .",
+                "de": "Ich nehme die im Dezember, dann habe ich Zeit zum Spielen.",
+                "why": "Du willst die Prüfung im Juni machen."
+              },
+              {
+                "zh": "我不选日期，什么时候都行。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "选|xuan3",
+                  "日期|ri4 qi1",
+                  "什么|shen2 me5",
+                  "时候|shi2 hou5",
+                  "都|dou1",
+                  "行|xing2"
+                ],
+                "spoken": "wo3/bu4/xuan3/ri4 qi1 , shen2 me5/shi2 hou5/dou1/xing2 .",
+                "de": "Ich wähle kein Datum, mir ist jeder Termin recht.",
+                "why": "Ohne Datum geht die Anmeldung nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-05",
+          "who": "xinyi",
+          "zh": "还要写你的生日。",
+          "words": [
+            "还|hai2",
+            "要|yao4",
+            "写|xie3",
+            "你|ni3",
+            "的|de5",
+            "生日|sheng1 ri4"
+          ],
+          "spoken": "hai2/yao4/xie2/ni3/de5/sheng1 ri4 .",
+          "de": "Dann noch dein Geburtsdatum.",
+          "lit": "Du musst noch deinen Geburtstag schreiben."
+        },
+        {
+          "id": "h4-cv10-06",
+          "who": "lena",
+          "zh": "写好了。可是网页说，日期不正确。",
+          "words": [
+            "写|xie3",
+            "好|hao3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "网页|wang3 ye4",
+            "说|shuo1",
+            "日期|ri4 qi1",
+            "不|bu4",
+            "正确|zheng4 que4"
+          ],
+          "spoken": "xie2/hao3/le5 . ke3 shi4/wang3 ye4/shuo1 , ri4 qi1/bu2/zheng4 que4 .",
+          "de": "Fertig. Aber die Seite sagt, das Datum stimmt nicht.",
+          "lit": "Fertig geschrieben. Aber die Webseite sagt, das Datum ist nicht korrekt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你写吧，我忘了自己的生日。",
+                "words": [
+                  "你|ni3",
+                  "写|xie3",
+                  "吧|ba5",
+                  "我|wo3",
+                  "忘|wang4",
+                  "了|le5",
+                  "自己|zi4 ji3",
+                  "的|de5",
+                  "生日|sheng1 ri4"
+                ],
+                "spoken": "ni2/xie3/ba5 , wo3/wang4/le5/zi4 ji3/de5/sheng1 ri4 .",
+                "de": "Schreib du, ich habe meinen Geburtstag vergessen.",
+                "why": "Deinen Geburtstag kennst du natürlich."
+              },
+              {
+                "zh": "写好了。网页说，我报名成功了。",
+                "words": [
+                  "写|xie3",
+                  "好|hao3",
+                  "了|le5",
+                  "网页|wang3 ye4",
+                  "说|shuo1",
+                  "我|wo3",
+                  "报名|bao4 ming2",
+                  "成功|cheng2 gong1",
+                  "了|le5"
+                ],
+                "spoken": "xie2/hao3/le5 . wang3 ye4/shuo1 , wo3/bao4 ming2/cheng2 gong1/le5 .",
+                "de": "Fertig. Die Seite sagt, die Anmeldung hat geklappt.",
+                "why": "Es fehlen noch Angaben, und die Seite meldet einen Fehler."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-07",
+          "who": "xinyi",
+          "zh": "我看看。你先写了日，再写了月，最后写了年。",
+          "words": [
+            "我|wo3",
+            "看看|kan4 kan5",
+            "你|ni3",
+            "先|xian1",
+            "写|xie3",
+            "了|le5",
+            "日|ri4",
+            "再|zai4",
+            "写|xie3",
+            "了|le5",
+            "月|yue4",
+            "最后|zui4 hou4",
+            "写|xie3",
+            "了|le5",
+            "年|nian2"
+          ],
+          "spoken": "wo3/kan4 kan5 . ni3/xian1/xie3/le5/ri4 , zai4/xie3/le5/yue4 , zui4 hou4/xie3/le5/nian2 .",
+          "de": "Lass mal sehen. Du hast zuerst den Tag geschrieben, dann den Monat und zuletzt das Jahr.",
+          "lit": "Ich schaue mal. Du hast zuerst den Tag geschrieben, dann den Monat, zuletzt das Jahr."
+        },
+        {
+          "id": "h4-cv10-08",
+          "who": "lena",
+          "zh": "对，在德国我们都这样写。",
+          "words": [
+            "对|dui4",
+            "在|zai4",
+            "德国|de2 guo2",
+            "我们|wo3 men5",
+            "都|dou1",
+            "这样|zhe4 yang4",
+            "写|xie3"
+          ],
+          "spoken": "dui4 , zai4/de2 guo2/wo3 men5/dou1/zhe4 yang4/xie3 .",
+          "de": "Ja, in Deutschland schreiben wir das so.",
+          "lit": "Richtig, in Deutschland schreiben wir alle so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，在德国我们先写年。",
+                "words": [
+                  "对|dui4",
+                  "在|zai4",
+                  "德国|de2 guo2",
+                  "我们|wo3 men5",
+                  "先|xian1",
+                  "写|xie3",
+                  "年|nian2"
+                ],
+                "spoken": "dui4 , zai4/de2 guo2/wo3 men5/xian1/xie3/nian2 .",
+                "de": "Ja, in Deutschland schreiben wir zuerst das Jahr.",
+                "why": "In Deutschland steht das Jahr am Ende."
+              },
+              {
+                "zh": "没有，我只写了年。",
+                "words": [
+                  "没有|mei2 you3",
+                  "我|wo3",
+                  "只|zhi3",
+                  "写|xie3",
+                  "了|le5",
+                  "年|nian2"
+                ],
+                "spoken": "mei2 you3 , wo2/zhi2/xie3/le5/nian2 .",
+                "de": "Nein, ich habe nur das Jahr geschrieben.",
+                "why": "Du hast Tag, Monat und Jahr eingetragen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-09",
+          "who": "xinyi",
+          "zh": "在中国正好相反：先写年，再写月，最后写日。",
+          "words": [
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "正|zheng4",
+            "好|hao3",
+            "相反|xiang1 fan3",
+            "先|xian1",
+            "写|xie3",
+            "年|nian2",
+            "再|zai4",
+            "写|xie3",
+            "月|yue4",
+            "最后|zui4 hou4",
+            "写|xie3",
+            "日|ri4"
+          ],
+          "spoken": "zai4/zhong1 guo2/zheng4/hao3/xiang1 fan3 : xian1/xie3/nian2 , zai4/xie3/yue4 , zui4 hou4/xie3/ri4 .",
+          "de": "In China ist es genau umgekehrt: erst das Jahr, dann der Monat, zuletzt der Tag.",
+          "lit": "In China ist es gerade umgekehrt: zuerst das Jahr schreiben, dann den Monat, zuletzt den Tag."
+        },
+        {
+          "id": "h4-cv10-10",
+          "who": "lena",
+          "zh": "所以网页以为，我的生日在二十三月？",
+          "words": [
+            "所以|suo3 yi3",
+            "网页|wang3 ye4",
+            "以为|yi3 wei2",
+            "我|wo3",
+            "的|de5",
+            "生日|sheng1 ri4",
+            "在|zai4",
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "月|yue4"
+          ],
+          "spoken": "suo2 yi2/wang3 ye4/yi3 wei2 , wo3/de5/sheng1 ri4/zai4/er4/shi2/san1/yue4 ?",
+          "de": "Darum glaubt die Seite, mein Geburtstag sei im dreiundzwanzigsten Monat?",
+          "lit": "Deshalb hält die Webseite meinen Geburtstag für im dreiundzwanzigsten Monat?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "所以中国人的生日没有月？",
+                "words": [
+                  "所以|suo3 yi3",
+                  "中国|zhong1 guo2",
+                  "人|ren2",
+                  "的|de5",
+                  "生日|sheng1 ri4",
+                  "没有|mei2 you3",
+                  "月|yue4"
+                ],
+                "spoken": "suo2 yi3/zhong1 guo2/ren2/de5/sheng1 ri4/mei2 you3/yue4 ?",
+                "de": "Dann haben Chinesen keinen Geburtsmonat?",
+                "why": "Den Monat schreibt man in China auch, nur an anderer Stelle."
+              },
+              {
+                "zh": "那我换一个生日吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "换|huan4",
+                  "一|yi1",
+                  "个|ge4",
+                  "生日|sheng1 ri4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3/huan4/yi2/ge5/sheng1 ri4/ba5 .",
+                "de": "Dann nehme ich eben einen anderen Geburtstag.",
+                "why": "Den Geburtstag kann man nicht wechseln, nur die Reihenfolge."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-11",
+          "who": "xinyi",
+          "zh": "对。弄好了吗？最后还要放一张照片。",
+          "words": [
+            "对|dui4",
+            "弄|nong4",
+            "好|hao3",
+            "了|le5",
+            "吗|ma5",
+            "最后|zui4 hou4",
+            "还|hai2",
+            "要|yao4",
+            "放|fang4",
+            "一|yi1",
+            "张|zhang1",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "dui4 . nong4/hao3/le5/ma5 ? zui4 hou4/hai2/yao4/fang4/yi4/zhang1/zhao4 pian4 .",
+          "de": "Genau. Hast du es korrigiert? Zum Schluss kommt noch ein Foto dazu.",
+          "lit": "Richtig. Hast du es hingekriegt? Zuletzt muss man noch ein Foto hineinstellen."
+        },
+        {
+          "id": "h4-cv10-12",
+          "who": "lena",
+          "zh": "照片我有。浩然上次给我拍了很多。",
+          "words": [
+            "照片|zhao4 pian4",
+            "我|wo3",
+            "有|you3",
+            "浩然|hao4 ran2",
+            "上|shang4",
+            "次|ci4",
+            "给|gei3",
+            "我|wo3",
+            "拍|pai1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "zhao4 pian4/wo2/you3 . hao4 ran2/shang4/ci4/gei2/wo3/pai1/le5/hen3/duo1 .",
+          "de": "Ein Foto habe ich. Haoran hat letztes Mal viele von mir gemacht.",
+          "lit": "Fotos habe ich. Haoran hat mir letztes Mal viele gemacht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我没有照片，你给我画一张吧。",
+                "words": [
+                  "我|wo3",
+                  "没有|mei2 you3",
+                  "照片|zhao4 pian4",
+                  "你|ni3",
+                  "给|gei3",
+                  "我|wo3",
+                  "画|hua4",
+                  "一|yi1",
+                  "张|zhang1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/mei2 you3/zhao4 pian4 , ni2/gei2/wo3/hua4/yi4/zhang1/ba5 .",
+                "de": "Ich habe kein Foto, mal mir doch eins.",
+                "why": "Für die Anmeldung braucht man ein echtes Foto."
+              },
+              {
+                "zh": "不用照片，网页上已经有我的照片了。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "照片|zhao4 pian4",
+                  "网页|wang3 ye4",
+                  "上|shang4",
+                  "已经|yi3 jing1",
+                  "有|you3",
+                  "我|wo3",
+                  "的|de5",
+                  "照片|zhao4 pian4",
+                  "了|le5"
+                ],
+                "spoken": "bu2 yong4/zhao4 pian4 , wang3 ye4/shang5/yi3 jing1/you2/wo3/de5/zhao4 pian4/le5 .",
+                "de": "Ein Foto brauche ich nicht, die Seite hat schon eins von mir.",
+                "why": "Du meldest dich zum ersten Mal an, dort ist noch kein Foto."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-13",
+          "who": "xinyi",
+          "zh": "别用浩然拍的！他给我拍了八十多张，每张上我都这么小。",
+          "words": [
+            "别|bie2",
+            "用|yong4",
+            "浩然|hao4 ran2",
+            "拍|pai1",
+            "的|de5",
+            "他|ta1",
+            "给|gei3",
+            "我|wo3",
+            "拍|pai1",
+            "了|le5",
+            "八|ba1",
+            "十|shi2",
+            "多|duo1",
+            "张|zhang1",
+            "每|mei3",
+            "张|zhang1",
+            "上|shang4",
+            "我|wo3",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "小|xiao3"
+          ],
+          "spoken": "bie2/yong4/hao4 ran2/pai1/de5 ! ta1/gei2/wo3/pai1/le5/ba1/shi2/duo1/zhang1 , mei3/zhang1/shang4/wo3/dou1/zhe4 me5/xiao3 .",
+          "de": "Bloß keins von Haoran! Er hat über achtzig Fotos von mir gemacht, und auf jedem bin ich nur so klein.",
+          "lit": "Nimm nicht die, die Haoran gemacht hat! Er hat mir über achtzig gemacht, auf jedem bin ich so klein."
+        },
+        {
+          "id": "h4-cv10-14",
+          "who": "lena",
+          "zh": "好，那我用别的。报名好了！",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我|wo3",
+            "用|yong4",
+            "别的|bie2 de5",
+            "报名|bao4 ming2",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "hao3 , na4/wo3/yong4/bie2 de5 . bao4 ming2/hao3/le5 !",
+          "de": "Gut, dann nehme ich ein anderes. Angemeldet!",
+          "lit": "Gut, dann benutze ich ein anderes. Die Anmeldung ist fertig!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我不报名了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "不|bu4",
+                  "报名|bao4 ming2",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3/bu2/bao4 ming2/le5 .",
+                "de": "Dann melde ich mich eben nicht an.",
+                "why": "Wegen eines Fotos gibst du nicht auf."
+              },
+              {
+                "zh": "好，那我用你的照片吧。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我|wo3",
+                  "用|yong4",
+                  "你|ni3",
+                  "的|de5",
+                  "照片|zhao4 pian4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/wo3/yong4/ni3/de5/zhao4 pian4/ba5 .",
+                "de": "Gut, dann nehme ich dein Foto.",
+                "why": "Auf dem Foto musst du selbst zu sehen sein."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-15",
+          "who": "xinyi",
+          "zh": "太好了！报名早，好有时间准备。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "报名|bao4 ming2",
+            "早|zao3",
+            "好|hao3",
+            "有时|you3 shi2",
+            "间|jian1",
+            "准备|zhun3 bei4"
+          ],
+          "spoken": "tai4/hao3/le5 ! bao4 ming2/zao3 , hao2/you3 shi2/jian1/zhun3 bei4 .",
+          "de": "Prima! Früh angemeldet, da bleibt Zeit zum Vorbereiten.",
+          "lit": "Sehr gut! Früh angemeldet, damit (du) Zeit zum Vorbereiten hast."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was will Lena gerade tun?",
+          "options": [
+            "sich für die Prüfung anmelden",
+            "alte Prüfungen üben",
+            "ein Foto machen"
+          ],
+          "answer": 0,
+          "at": "h4-cv10-02"
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv10-03",
+          "q": {
+            "id": "h4-cv10-q1",
+            "zh": "丽娜先要写什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "先|xian1",
+              "要|yao4",
+              "写|xie3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/xian1/yao4/xie3/shen2 me5 ?",
+            "de": "Was muss Lena zuerst eintragen?"
+          },
+          "options": [
+            {
+              "id": "h4-cv10-q1a",
+              "zh": "姓名和国籍。",
+              "words": [
+                "姓名|xing4 ming2",
+                "和|he2",
+                "国籍|guo2 ji2"
+              ],
+              "spoken": "xing4 ming2/he2/guo2 ji2 .",
+              "de": "Namen und Staatsangehörigkeit."
+            },
+            {
+              "id": "h4-cv10-q1b",
+              "zh": "考试的日期。",
+              "words": [
+                "考试|kao3 shi4",
+                "的|de5",
+                "日期|ri4 qi1"
+              ],
+              "spoken": "kao3 shi4/de5/ri4 qi1 .",
+              "de": "Das Prüfungsdatum."
+            },
+            {
+              "id": "h4-cv10-q1c",
+              "zh": "她的生日。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "生日|sheng1 ri4"
+              ],
+              "spoken": "ta1/de5/sheng1 ri4 .",
+              "de": "Ihren Geburtstag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv10-04",
+          "gap": 6,
+          "wrong": [
+            "网址|wang3 zhi3",
+            "听力|ting1 li4"
+          ]
+        },
+        {
+          "q": "Warum meldet die Seite einen Fehler?",
+          "options": [
+            "Lena hat den Tag zuerst geschrieben.",
+            "Lena hat ihren Geburtstag vergessen.",
+            "Die Seite ist kaputt."
+          ],
+          "answer": 0,
+          "at": "h4-cv10-07"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv10-09"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv10-03",
+            "h4-cv10-06",
+            "h4-cv10-10",
+            "h4-cv10-14"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv10-07",
+          "at": "h4-cv10-09",
+          "q": {
+            "id": "h4-cv10-q2",
+            "zh": "在中国，日期怎么写？",
+            "words": [
+              "在|zai4",
+              "中国|zhong1 guo2",
+              "日期|ri4 qi1",
+              "怎么|zen3 me5",
+              "写|xie3"
+            ],
+            "spoken": "zai4/zhong1 guo2 , ri4 qi1/zen3 me5/xie3 ?",
+            "de": "Wie schreibt man in China ein Datum?"
+          },
+          "options": [
+            {
+              "id": "h4-cv10-q2a",
+              "zh": "先写年，再写月和日。",
+              "words": [
+                "先|xian1",
+                "写|xie3",
+                "年|nian2",
+                "再|zai4",
+                "写|xie3",
+                "月|yue4",
+                "和|he2",
+                "日|ri4"
+              ],
+              "spoken": "xian1/xie3/nian2 , zai4/xie3/yue4/he2/ri4 .",
+              "de": "Zuerst das Jahr, dann Monat und Tag."
+            },
+            {
+              "id": "h4-cv10-q2b",
+              "zh": "先写日，再写月和年。",
+              "words": [
+                "先|xian1",
+                "写|xie3",
+                "日|ri4",
+                "再|zai4",
+                "写|xie3",
+                "月|yue4",
+                "和|he2",
+                "年|nian2"
+              ],
+              "spoken": "xian1/xie3/ri4 , zai4/xie3/yue4/he2/nian2 .",
+              "de": "Zuerst den Tag, dann Monat und Jahr."
+            },
+            {
+              "id": "h4-cv10-q2c",
+              "zh": "只写月和日。",
+              "words": [
+                "只|zhi3",
+                "写|xie3",
+                "月|yue4",
+                "和|he2",
+                "日|ri4"
+              ],
+              "spoken": "zhi2/xie3/yue4/he2/ri4 .",
+              "de": "Nur Monat und Tag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum soll Lena kein Foto von Haoran nehmen?",
+          "options": [
+            "Auf seinen Fotos ist man ganz klein.",
+            "Haoran hat keine Fotos von ihr.",
+            "Seine Fotos sind zu teuer."
+          ],
+          "answer": 0,
+          "at": "h4-cv10-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "报名|bao4 ming2",
+            "网页|wang3 ye4",
+            "日期|ri4 qi1",
+            "国籍|guo2 ji2"
           ]
         }
       ],
