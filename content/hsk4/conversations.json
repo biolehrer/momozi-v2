@@ -5237,6 +5237,790 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv07",
+      "title": "Fenster putzen",
+      "scene": "Am Montag kommt der Vermieter, um sich die Wohnung anzusehen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "fangdong": {
+          "name": "房东",
+          "de": "Vermieter",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv07-01",
+          "who": "fangdong",
+          "zh": "你好，丽娜。我来看看房子。",
+          "words": [
+            "你好|ni3 hao3",
+            "丽娜|li4 na4",
+            "我|wo3",
+            "来|lai2",
+            "看看|kan4 kan5",
+            "房子|fang2 zi5"
+          ],
+          "spoken": "ni2 hao3 , li4 na4 . wo3/lai2/kan4 kan5/fang2 zi5 .",
+          "de": "Hallo, Lena. Ich komme, um mir die Wohnung anzusehen.",
+          "lit": "Hallo, Lena. Ich komme, die Wohnung ein bisschen anschauen."
+        },
+        {
+          "id": "h4-cv07-02",
+          "who": "lena",
+          "zh": "您好！请进。欣怡去上课了。",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "请|qing3",
+            "进|jin4",
+            "欣怡|xin1 yi2",
+            "去|qu4",
+            "上课|shang4 ke4",
+            "了|le5"
+          ],
+          "spoken": "nin2/hao3 ! qing3/jin4 . xin1 yi2/qu4/shang4 ke4/le5 .",
+          "de": "Guten Tag! Kommen Sie herein. Xinyi ist im Unterricht.",
+          "lit": "Guten Tag! Bitte treten Sie ein. Xinyi ist zum Unterricht gegangen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您好！对不起，我们今天不在家。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "对不起|dui4 bu5 qi3",
+                  "我们|wo3 men5",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "在|zai4",
+                  "家|jia1"
+                ],
+                "spoken": "nin2/hao3 ! dui4 bu5 qi3 , wo3 men5/jin1 tian1/bu2/zai4/jia1 .",
+                "de": "Guten Tag! Tut mir leid, wir sind heute nicht zu Hause.",
+                "why": "Du bist zu Hause und lässt ihn herein."
+              },
+              {
+                "zh": "您好！师傅，冰箱又坏了。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "师傅|shi1 fu5",
+                  "冰箱|bing1 xiang1",
+                  "又|you4",
+                  "坏|huai4",
+                  "了|le5"
+                ],
+                "spoken": "nin2/hao3 ! shi1 fu5 , bing1 xiang1/you4/huai4/le5 .",
+                "de": "Guten Tag! Der Kühlschrank ist schon wieder kaputt.",
+                "why": "Er ist der Vermieter, kein Handwerker, und der Kühlschrank geht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv07-03",
+          "who": "fangdong",
+          "zh": "房子这么干净！镜子和窗户都这么亮。",
+          "words": [
+            "房子|fang2 zi5",
+            "这么|zhe4 me5",
+            "干净|gan1 jing4",
+            "镜子|jing4 zi5",
+            "和|he2",
+            "窗户|chuang1 hu5",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "亮|liang4"
+          ],
+          "spoken": "fang2 zi5/zhe4 me5/gan1 jing4 ! jing4 zi5/he2/chuang1 hu5/dou1/zhe4 me5/liang4 .",
+          "de": "Die Wohnung ist ja so sauber! Spiegel und Fenster glänzen richtig.",
+          "lit": "Die Wohnung ist so sauber! Spiegel und Fenster sind alle so hell."
+        },
+        {
+          "id": "h4-cv07-04",
+          "who": "lena",
+          "zh": "我们打扫了一整天，整个房子都打扫了一遍。",
+          "words": [
+            "我们|wo3 men5",
+            "打扫|da3 sao3",
+            "了|le5",
+            "一|yi1",
+            "整|zheng3",
+            "天|tian1",
+            "整个|zheng3 ge4",
+            "房子|fang2 zi5",
+            "都|dou1",
+            "打扫|da3 sao3",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "wo3 men5/da2 sao3/le5/yi4/zheng3/tian1 , zheng3 ge4/fang2 zi5/dou1/da2 sao3/le5/yi2/bian4 .",
+          "de": "Wir haben den ganzen Tag geputzt, die ganze Wohnung einmal durch.",
+          "lit": "Wir haben einen ganzen Tag geputzt, die ganze Wohnung haben wir einmal (ganz) geputzt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没有，我们很懒，一年没打扫了。",
+                "words": [
+                  "没有|mei2 you3",
+                  "我们|wo3 men5",
+                  "很|hen3",
+                  "懒|lan3",
+                  "一|yi1",
+                  "年|nian2",
+                  "没|mei2",
+                  "打扫|da3 sao3",
+                  "了|le5"
+                ],
+                "spoken": "mei2 you3 , wo3 men5/hen2/lan3 , yi4/nian2/mei2/da2 sao3/le5 .",
+                "de": "Nein, wir sind faul, wir haben ein Jahr nicht geputzt.",
+                "why": "Ihr habt am Wochenende gründlich geputzt."
+              },
+              {
+                "zh": "是房东您打扫的。",
+                "words": [
+                  "是|shi4",
+                  "房东|fang2 dong1",
+                  "您|nin2",
+                  "打扫|da3 sao3",
+                  "的|de5"
+                ],
+                "spoken": "shi4/fang2 dong1/nin2/da2 sao3/de5 .",
+                "de": "Das haben Sie doch geputzt.",
+                "why": "Er war nicht da, ihr habt selbst geputzt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv07-05",
+          "who": "fangdong",
+          "zh": "以前租房子的人太懒了，客厅总是很乱。你们把家具也擦了？",
+          "words": [
+            "以前|yi3 qian2",
+            "租|zu1",
+            "房子|fang2 zi5",
+            "的|de5",
+            "人|ren2",
+            "太|tai4",
+            "懒|lan3",
+            "了|le5",
+            "客厅|ke4 ting1",
+            "总是|zong3 shi4",
+            "很|hen3",
+            "乱|luan4",
+            "你们|ni3 men5",
+            "把|ba3",
+            "家具|jia1 ju4",
+            "也|ye3",
+            "擦|ca1",
+            "了|le5"
+          ],
+          "spoken": "yi3 qian2/zu1/fang2 zi5/de5/ren2/tai4/lan3/le5 , ke4 ting1/zong3 shi4/hen3/luan4 . ni3 men5/ba3/jia1 ju4/ye3/ca1/le5 ?",
+          "de": "Die Mieter vor euch waren zu faul, das Wohnzimmer war immer unordentlich. Habt ihr auch die Möbel abgewischt?",
+          "lit": "Die Leute, die früher die Wohnung gemietet haben, waren zu faul, das Wohnzimmer war immer unordentlich. Habt ihr die Möbel auch abgewischt?"
+        },
+        {
+          "id": "h4-cv07-06",
+          "who": "lena",
+          "zh": "擦是擦了，可是厨房的油很难擦。",
+          "words": [
+            "擦|ca1",
+            "是|shi4",
+            "擦|ca1",
+            "了|le5",
+            "可是|ke3 shi4",
+            "厨房|chu2 fang2",
+            "的|de5",
+            "油|you2",
+            "很|hen3",
+            "难|nan2",
+            "擦|ca1"
+          ],
+          "spoken": "ca1/shi4/ca1/le5 , ke3 shi4/chu2 fang2/de5/you2/hen3/nan2/ca1 .",
+          "de": "Abgewischt haben wir sie schon, aber das Fett in der Küche geht schwer ab.",
+          "lit": "Gewischt haben wir schon, aber das Öl in der Küche ist sehr schwer abzuwischen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "家具？我们没有家具。",
+                "words": [
+                  "家具|jia1 ju4",
+                  "我们|wo3 men5",
+                  "没有|mei2 you3",
+                  "家具|jia1 ju4"
+                ],
+                "spoken": "jia1 ju4 ? wo3 men5/mei2 you3/jia1 ju4 .",
+                "de": "Möbel? Wir haben keine Möbel.",
+                "why": "Die Möbel gehören ihm, und sie stehen in der Wohnung."
+              },
+              {
+                "zh": "擦了，我们把家具都卖了。",
+                "words": [
+                  "擦|ca1",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "把|ba3",
+                  "家具|jia1 ju4",
+                  "都|dou1",
+                  "卖|mai4",
+                  "了|le5"
+                ],
+                "spoken": "ca1/le5 , wo3 men5/ba3/jia1 ju4/dou1/mai4/le5 .",
+                "de": "Ja, wir haben alle Möbel verkauft.",
+                "why": "Die Möbel gehören dem Vermieter, ihr dürft sie nicht verkaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv07-07",
+          "who": "fangdong",
+          "zh": "厨房现在怎么样？上次流水是什么原因？",
+          "words": [
+            "厨房|chu2 fang2",
+            "现在|xian4 zai4",
+            "怎么样|zen3 me5 yang4",
+            "上|shang4",
+            "次|ci4",
+            "流|liu2",
+            "水|shui3",
+            "是|shi4",
+            "什么|shen2 me5",
+            "原因|yuan2 yin1"
+          ],
+          "spoken": "chu2 fang2/xian4 zai4/zen3 me5 yang4 ? shang4/ci4/liu2/shui3/shi4/shen2 me5/yuan2 yin1 ?",
+          "de": "Und wie ist es jetzt in der Küche? Woher kam letztes Mal das Wasser?",
+          "lit": "Wie ist die Küche jetzt? Was war letztes Mal der Grund, dass Wasser floss?"
+        },
+        {
+          "id": "h4-cv07-08",
+          "who": "lena",
+          "zh": "师傅说，洗碗的地方底下有一个地方破了。现在都正常了。",
+          "words": [
+            "师傅|shi1 fu5",
+            "说|shuo1",
+            "洗|xi3",
+            "碗|wan3",
+            "的|de5",
+            "地方|di4 fang5",
+            "底下|di3 xia5",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "地方|di4 fang5",
+            "破|po4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "都|dou1",
+            "正常|zheng4 chang2",
+            "了|le5"
+          ],
+          "spoken": "shi1 fu5/shuo1 , xi2/wan3/de5/di4 fang5/di3 xia5/you3/yi2/ge5/di4 fang5/po4/le5 . xian4 zai4/dou1/zheng4 chang2/le5 .",
+          "de": "Der Handwerker sagt, unter dem Spülbecken war etwas kaputt. Jetzt ist alles wieder normal.",
+          "lit": "Der Meister sagt, unter der Stelle zum Geschirrspülen war eine Stelle kaputt. Jetzt ist alles normal.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然把冰箱弄坏了，现在还在流。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "把|ba3",
+                  "冰箱|bing1 xiang1",
+                  "弄|nong4",
+                  "坏|huai4",
+                  "了|le5",
+                  "现在|xian4 zai4",
+                  "还|hai2",
+                  "在|zai4",
+                  "流|liu2"
+                ],
+                "spoken": "hao4 ran2/ba3/bing1 xiang1/nong4/huai4/le5 , xian4 zai4/hai2/zai4/liu2 .",
+                "de": "Haoran hat den Kühlschrank kaputt gemacht, es läuft immer noch.",
+                "why": "Xinyi hat Haoran nicht ran gelassen, und repariert ist es."
+              },
+              {
+                "zh": "不知道，师傅没来。",
+                "words": [
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "师傅|shi1 fu5",
+                  "没|mei2",
+                  "来|lai2"
+                ],
+                "spoken": "bu4/zhi1 dao4 , shi1 fu5/mei2/lai2 .",
+                "de": "Weiß ich nicht, der Handwerker ist nicht gekommen.",
+                "why": "Der Handwerker war da und hat die Ursache gefunden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv07-09",
+          "who": "fangdong",
+          "zh": "好。你们打扫得这么干净，房租……我只增加三百吧。",
+          "words": [
+            "好|hao3",
+            "你们|ni3 men5",
+            "打扫|da3 sao3",
+            "得|de5",
+            "这么|zhe4 me5",
+            "干净|gan1 jing4",
+            "房租|fang2 zu1",
+            "我|wo3",
+            "只|zhi1",
+            "增加|zeng1 jia1",
+            "三|san1",
+            "百|bai3",
+            "吧|ba5"
+          ],
+          "spoken": "hao3 . ni3 men5/da2 sao3/de5/zhe4 me5/gan1 jing4 , fang2 zu1/wo3/zhi1/zeng1 jia1/san1/bai3/ba5 .",
+          "de": "Gut. Weil ihr so sauber geputzt habt … erhöhe ich die Miete nur um dreihundert.",
+          "lit": "Gut. Ihr putzt so sauber, die Miete … ich erhöhe nur um dreihundert."
+        },
+        {
+          "id": "h4-cv07-10",
+          "who": "lena",
+          "zh": "真的吗？太谢谢您了！",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "太|tai4",
+            "谢谢|xie4 xie5",
+            "您|nin2",
+            "了|le5"
+          ],
+          "spoken": "zhen1/de5/ma5 ? tai4/xie4 xie5/nin2/le5 !",
+          "de": "Wirklich? Vielen Dank!",
+          "lit": "Wirklich? Ich danke Ihnen zu sehr!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "三百？太贵了，我们搬家。",
+                "words": [
+                  "三|san1",
+                  "百|bai3",
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "搬家|ban1 jia1"
+                ],
+                "spoken": "san1/bai3 ? tai4/gui4/le5 , wo3 men5/ban1 jia1 .",
+                "de": "Dreihundert? Zu teuer, wir ziehen aus.",
+                "why": "Ihr wolltet sogar fünfhundert mehr zahlen, dreihundert ist weniger."
+              },
+              {
+                "zh": "不用了，您增加五百吧。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "您|nin2",
+                  "增加|zeng1 jia1",
+                  "五|wu3",
+                  "百|bai3",
+                  "吧|ba5"
+                ],
+                "spoken": "bu2 yong4/le5 , nin2/zeng1 jia1/wu2/bai3/ba5 .",
+                "de": "Nicht nötig, erhöhen Sie ruhig um fünfhundert.",
+                "why": "Weniger Miete ist doch gut für euch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv07-11",
+          "who": "fangdong",
+          "zh": "不过，我有一个要求。",
+          "words": [
+            "不过|bu2 guo4",
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "要求|yao1 qiu2"
+          ],
+          "spoken": "bu2 guo4 , wo2/you3/yi2/ge5/yao1 qiu2 .",
+          "de": "Aber ich habe eine Bitte.",
+          "lit": "Aber ich habe eine Anforderung."
+        },
+        {
+          "id": "h4-cv07-12",
+          "who": "lena",
+          "zh": "什么要求？",
+          "words": [
+            "什么|shen2 me5",
+            "要求|yao1 qiu2"
+          ],
+          "spoken": "shen2 me5/yao1 qiu2 ?",
+          "de": "Was für eine Bitte?",
+          "lit": "Was für eine Anforderung?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我们明天就搬家。",
+                "words": [
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "搬家|ban1 jia1"
+                ],
+                "spoken": "hao3 , wo3 men5/ming2 tian1/jiu4/ban1 jia1 .",
+                "de": "Gut, wir ziehen morgen aus.",
+                "why": "Ihr wollt bleiben, und du weißt noch nicht, worum es geht."
+              },
+              {
+                "zh": "我不知道，您问欣怡吧。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "您|nin2",
+                  "问|wen4",
+                  "欣怡|xin1 yi2",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , nin2/wen4/xin1 yi2/ba5 .",
+                "de": "Weiß ich nicht, fragen Sie Xinyi.",
+                "why": "Er hat seine Bitte noch nicht gesagt; frag ihn danach."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv07-13",
+          "who": "fangdong",
+          "zh": "你们能不能去我家，把我家的窗户也擦一擦？",
+          "words": [
+            "你们|ni3 men5",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "去|qu4",
+            "我|wo3",
+            "家|jia1",
+            "把|ba3",
+            "我|wo3",
+            "家|jia1",
+            "的|de5",
+            "窗户|chuang1 hu5",
+            "也|ye3",
+            "擦一擦|ca1 yi5 ca1"
+          ],
+          "spoken": "ni3 men5/neng2/bu5/neng2/qu4/wo3/jia1 , ba2/wo3/jia1/de5/chuang1 hu5/ye3/ca1 yi5 ca1 ?",
+          "de": "Könntet ihr zu mir kommen und bei mir auch die Fenster putzen?",
+          "lit": "Könnt ihr zu mir nach Hause gehen und die Fenster meiner Wohnung auch mal wischen?"
+        },
+        {
+          "id": "h4-cv07-14",
+          "who": "lena",
+          "zh": "擦窗户？那房租再便宜一百吧！",
+          "words": [
+            "擦|ca1",
+            "窗户|chuang1 hu5",
+            "那|na4",
+            "房租|fang2 zu1",
+            "再|zai4",
+            "便宜|pian2 yi5",
+            "一|yi1",
+            "百|bai3",
+            "吧|ba5"
+          ],
+          "spoken": "ca1/chuang1 hu5 ? na4/fang2 zu1/zai4/pian2 yi5/yi4/bai3/ba5 !",
+          "de": "Fenster putzen? Dann noch einmal hundert weniger Miete!",
+          "lit": "Fenster wischen? Dann ist die Miete noch hundert billiger!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "擦窗户？我不会擦。",
+                "words": [
+                  "擦|ca1",
+                  "窗户|chuang1 hu5",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "擦|ca1"
+                ],
+                "spoken": "ca1/chuang1 hu5 ? wo3/bu2/hui4/ca1 .",
+                "de": "Fenster putzen? Das kann ich nicht.",
+                "why": "Du hast gerade alle Fenster selbst geputzt."
+              },
+              {
+                "zh": "好，那房租再增加一百吧。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "房租|fang2 zu1",
+                  "再|zai4",
+                  "增加|zeng1 jia1",
+                  "一|yi1",
+                  "百|bai3",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/fang2 zu1/zai4/zeng1 jia1/yi4/bai3/ba5 .",
+                "de": "Gut, dann erhöhen Sie die Miete noch um hundert.",
+                "why": "Für Arbeit bei ihm willst du nicht mehr zahlen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv07-15",
+          "who": "fangdong",
+          "zh": "好，好，两百就两百吧。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "两|liang3",
+            "百|bai3",
+            "就|jiu4",
+            "两|liang3",
+            "百|bai3",
+            "吧|ba5"
+          ],
+          "spoken": "hao3 , hao3 , liang2/bai3/jiu4/liang2/bai3/ba5 .",
+          "de": "Gut, gut, dann eben zweihundert.",
+          "lit": "Gut, gut, zweihundert, dann eben zweihundert."
+        },
+        {
+          "id": "h4-cv07-16",
+          "who": "lena",
+          "zh": "太好了！我马上告诉欣怡。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "马上|ma3 shang4",
+            "告诉|gao4 su5",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "tai4/hao3/le5 ! wo2/ma3 shang4/gao4 su5/xin1 yi2 .",
+          "de": "Super! Das sage ich gleich Xinyi.",
+          "lit": "Zu gut! Ich sage es sofort Xinyi.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了！我马上去买新家具。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "去|qu4",
+                  "买|mai3",
+                  "新|xin1",
+                  "家具|jia1 ju4"
+                ],
+                "spoken": "tai4/hao3/le5 ! wo2/ma3 shang4/qu4/mai3/xin1/jia1 ju4 .",
+                "de": "Super! Ich kaufe gleich neue Möbel.",
+                "why": "Ihr habt nichts davon gesagt, neue Möbel zu kaufen."
+              },
+              {
+                "zh": "不行，三百就三百吧。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "三|san1",
+                  "百|bai3",
+                  "就|jiu4",
+                  "三|san1",
+                  "百|bai3",
+                  "吧|ba5"
+                ],
+                "spoken": "bu4 xing2 , san1/bai3/jiu4/san1/bai3/ba5 .",
+                "de": "Nein, dann eben dreihundert.",
+                "why": "Zweihundert sind besser für euch."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum kommt der Vermieter?",
+          "options": [
+            "Er will sich die Wohnung ansehen.",
+            "Er will den Kühlschrank reparieren.",
+            "Er bringt Essen."
+          ],
+          "answer": 0,
+          "at": "h4-cv07-01"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv07-01",
+          "at": "h4-cv07-03",
+          "q": {
+            "id": "h4-cv07-q1",
+            "zh": "房东觉得房子怎么样？",
+            "words": [
+              "房东|fang2 dong1",
+              "觉得|jue2 de5",
+              "房子|fang2 zi5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "fang2 dong1/jue2 de5/fang2 zi5/zen3 me5 yang4 ?",
+            "de": "Wie findet der Vermieter die Wohnung?"
+          },
+          "options": [
+            {
+              "id": "h4-cv07-q1a",
+              "zh": "很干净。",
+              "words": [
+                "很|hen3",
+                "干净|gan1 jing4"
+              ],
+              "spoken": "hen3/gan1 jing4 .",
+              "de": "Sehr sauber."
+            },
+            {
+              "id": "h4-cv07-q1b",
+              "zh": "太乱了。",
+              "words": [
+                "太|tai4",
+                "乱|luan4",
+                "了|le5"
+              ],
+              "spoken": "tai4/luan4/le5 .",
+              "de": "Zu unordentlich."
+            },
+            {
+              "id": "h4-cv07-q1c",
+              "zh": "太旧了。",
+              "words": [
+                "太|tai4",
+                "旧|jiu4",
+                "了|le5"
+              ],
+              "spoken": "tai4/jiu4/le5 .",
+              "de": "Zu alt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv07-04",
+          "gap": 6,
+          "wrong": [
+            "正常|zheng4 chang2",
+            "底下|di3 xia5"
+          ]
+        },
+        {
+          "q": "Wie waren die Mieter davor?",
+          "options": [
+            "faul",
+            "pünktlich",
+            "sehr ordentlich"
+          ],
+          "answer": 0,
+          "at": "h4-cv07-05"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv07-08"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv07-03",
+            "h4-cv07-07",
+            "h4-cv07-09",
+            "h4-cv07-13"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv07-07",
+          "at": "h4-cv07-09",
+          "q": {
+            "id": "h4-cv07-q2",
+            "zh": "房东先说房租增加多少？",
+            "words": [
+              "房东|fang2 dong1",
+              "先|xian1",
+              "说|shuo1",
+              "房租|fang2 zu1",
+              "增加|zeng1 jia1",
+              "多少|duo1 shao5"
+            ],
+            "spoken": "fang2 dong1/xian1/shuo1/fang2 zu1/zeng1 jia1/duo1 shao5 ?",
+            "de": "Um wie viel will der Vermieter die Miete zuerst erhöhen?"
+          },
+          "options": [
+            {
+              "id": "h4-cv07-q2a",
+              "zh": "三百块。",
+              "words": [
+                "三|san1",
+                "百|bai3",
+                "块|kuai4"
+              ],
+              "spoken": "san1/bai3/kuai4 .",
+              "de": "Um dreihundert Yuan."
+            },
+            {
+              "id": "h4-cv07-q2b",
+              "zh": "五百块。",
+              "words": [
+                "五|wu3",
+                "百|bai3",
+                "块|kuai4"
+              ],
+              "spoken": "wu2/bai3/kuai4 .",
+              "de": "Um fünfhundert Yuan."
+            },
+            {
+              "id": "h4-cv07-q2c",
+              "zh": "一百块。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "块|kuai4"
+              ],
+              "spoken": "yi4/bai3/kuai4 .",
+              "de": "Um hundert Yuan."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sollen Lena und Xinyi für den Vermieter tun?",
+          "options": [
+            "bei ihm die Fenster putzen",
+            "seine Möbel reparieren",
+            "seiner Tochter Deutsch beibringen"
+          ],
+          "answer": 0,
+          "at": "h4-cv07-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "擦|ca1",
+            "镜子|jing4 zi5",
+            "家具|jia1 ju4",
+            "懒|lan3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

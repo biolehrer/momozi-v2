@@ -3243,6 +3243,544 @@
       }
     },
     {
+      "id": "h4-st07",
+      "title": "Licht im fünften Stock",
+      "scene": "Lena kommt mitten in der Nacht nach Hause, ohne Schlüssel.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st07-01",
+          "zh": "星期四晚上，丽娜去一个同学家过生日，夜里一点才回来。",
+          "words": [
+            "星期|xing1 qi1",
+            "四|si4",
+            "晚上|wan3 shang5",
+            "丽娜|li4 na4",
+            "去|qu4",
+            "一|yi1",
+            "个|ge4",
+            "同学|tong2 xue2",
+            "家|jia1",
+            "过|guo4",
+            "生日|sheng1 ri4",
+            "夜|ye4",
+            "里|li3",
+            "一|yi1",
+            "点|dian3",
+            "才|cai2",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "xing1 qi1/si4/wan3 shang5 , li4 na4/qu4/yi2/ge5/tong2 xue2/jia1/guo4/sheng1 ri4 , ye4/li5/yi1/dian3/cai2/hui2 lai5 .",
+          "de": "Am Donnerstagabend feiert Lena bei einer Kommilitonin Geburtstag und kommt erst um ein Uhr nachts zurück.",
+          "lit": "Donnerstagabend geht Lena zu einer Kommilitonin nach Hause, Geburtstag feiern, und kommt erst nachts um eins zurück."
+        },
+        {
+          "id": "h4-st07-02",
+          "zh": "到了家门口，她才发现自己把钥匙忘了。",
+          "words": [
+            "到|dao4",
+            "了|le5",
+            "家|jia1",
+            "门口|men2 kou3",
+            "她|ta1",
+            "才|cai2",
+            "发现|fa1 xian4",
+            "自己|zi4 ji3",
+            "把|ba3",
+            "钥匙|yao4 shi5",
+            "忘|wang4",
+            "了|le5"
+          ],
+          "spoken": "dao4/le5/jia1/men2 kou3 , ta1/cai2/fa1 xian4/zi4 ji2/ba3/yao4 shi5/wang4/le5 .",
+          "de": "Erst vor der Wohnungstür merkt sie, dass sie ihren Schlüssel vergessen hat.",
+          "lit": "Am Hauseingang angekommen, merkt sie erst, dass sie selbst den Schlüssel vergessen hat."
+        },
+        {
+          "id": "h4-st07-03",
+          "zh": "她在包里和衣服里找了很久，怎么也没找到。",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "包|bao1",
+            "里|li3",
+            "和|he2",
+            "衣服|yi1 fu5",
+            "里|li3",
+            "找|zhao3",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "怎么|zen3 me5",
+            "也|ye3",
+            "没|mei2",
+            "找|zhao3",
+            "到|dao4"
+          ],
+          "spoken": "ta1/zai4/bao1/li5/he2/yi1 fu5/li5/zhao3/le5/hen2/jiu3 , zen3 me5/ye3/mei2/zhao3/dao4 .",
+          "de": "Sie sucht lange in ihrer Tasche und in ihren Kleidern, findet ihn aber einfach nicht.",
+          "lit": "Sie hat sehr lange in der Tasche und in der Kleidung gesucht, wie auch immer, sie hat ihn nicht gefunden."
+        },
+        {
+          "id": "h4-st07-04",
+          "zh": "她敲了半天门，欣怡也没开门。",
+          "words": [
+            "她|ta1",
+            "敲|qiao1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "门|men2",
+            "欣怡|xin1 yi2",
+            "也|ye3",
+            "没|mei2",
+            "开|kai1",
+            "门|men2"
+          ],
+          "spoken": "ta1/qiao1/le5/ban4 tian1/men2 , xin1 yi2/ye3/mei2/kai1/men2 .",
+          "de": "Sie klopft lange an die Tür, aber Xinyi macht nicht auf.",
+          "lit": "Sie hat lange an die Tür geklopft, Xinyi hat trotzdem nicht aufgemacht."
+        },
+        {
+          "id": "h4-st07-05",
+          "para": true,
+          "zh": "她给欣怡打电话，听见欣怡的手机在门里面响，可是欣怡没有接。",
+          "words": [
+            "她|ta1",
+            "给|gei3",
+            "欣怡|xin1 yi2",
+            "打电话|da3 dian4 hua4",
+            "听见|ting1 jian4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "手机|shou3 ji1",
+            "在|zai4",
+            "门|men2",
+            "里面|li3 mian4",
+            "响|xiang3",
+            "可是|ke3 shi4",
+            "欣怡|xin1 yi2",
+            "没有|mei2 you3",
+            "接|jie1"
+          ],
+          "spoken": "ta1/gei3/xin1 yi2/da3 dian4 hua4 , ting1 jian4/xin1 yi2/de5/shou3 ji1/zai4/men2/li3 mian5/xiang3 , ke3 shi4/xin1 yi2/mei2 you3/jie1 .",
+          "de": "Sie ruft Xinyi an und hört Xinyis Handy hinter der Tür klingeln, aber Xinyi geht nicht ran.",
+          "lit": "Sie ruft Xinyi an, hört Xinyis Handy innen hinter der Tür klingeln, aber Xinyi nimmt nicht ab."
+        },
+        {
+          "id": "h4-st07-06",
+          "zh": "欣怡每天晚上十点就睡，睡着了以后，很难叫醒。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "就|jiu4",
+            "睡|shui4",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5",
+            "以后|yi3 hou4",
+            "很|hen3",
+            "难|nan2",
+            "叫|jiao4",
+            "醒|xing3"
+          ],
+          "spoken": "xin1 yi2/mei3/tian1/wan3 shang5/shi2/dian3/jiu4/shui4 , shui4/zhao2/le5/yi3 hou4 , hen3/nan2/jiao4/xing3 .",
+          "de": "Xinyi geht jeden Abend schon um zehn schlafen, und wenn sie einmal eingeschlafen ist, bekommt man sie kaum wach.",
+          "lit": "Xinyi schläft jeden Abend schon um zehn, nachdem sie eingeschlafen ist, ist sie sehr schwer wach zu rufen."
+        },
+        {
+          "id": "h4-st07-07",
+          "zh": "丽娜走到院子里，大声喊欣怡的名字。",
+          "words": [
+            "丽娜|li4 na4",
+            "走|zou3",
+            "到|dao4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "大|da4",
+            "声|sheng1",
+            "喊|han3",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "li4 na4/zou3/dao4/yuan4 zi5/li5 , da4/sheng1/han3/xin1 yi2/de5/ming2 zi5 .",
+          "de": "Lena geht in den Hof und ruft laut Xinyis Namen.",
+          "lit": "Lena geht in den Hof und ruft mit lauter Stimme Xinyis Namen."
+        },
+        {
+          "id": "h4-st07-08",
+          "zh": "她喊了三声，她们的窗户还是不亮。",
+          "words": [
+            "她|ta1",
+            "喊|han3",
+            "了|le5",
+            "三|san1",
+            "声|sheng1",
+            "她们|ta1 men5",
+            "的|de5",
+            "窗户|chuang1 hu5",
+            "还是|hai2 shi5",
+            "不|bu4",
+            "亮|liang4"
+          ],
+          "spoken": "ta1/han3/le5/san1/sheng1 , ta1 men5/de5/chuang1 hu5/hai2 shi5/bu2/liang4 .",
+          "de": "Dreimal ruft sie, aber ihr Fenster bleibt dunkel.",
+          "lit": "Sie hat dreimal gerufen, ihr Fenster ist immer noch nicht hell."
+        },
+        {
+          "id": "h4-st07-09",
+          "zh": "院子里很安静，只有一只猫看着她。",
+          "words": [
+            "院子|yuan4 zi5",
+            "里|li3",
+            "很|hen3",
+            "安静|an1 jing4",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "只|zhi3",
+            "猫|mao1",
+            "看|kan4",
+            "着|zhe5",
+            "她|ta1"
+          ],
+          "spoken": "yuan4 zi5/li5/hen3/an1 jing4 , zhi2 you3/yi4/zhi3/mao1/kan4/zhe5/ta1 .",
+          "de": "Im Hof ist es still, nur eine Katze schaut sie an.",
+          "lit": "Im Hof ist es sehr still, nur eine Katze schaut sie an."
+        },
+        {
+          "id": "h4-st07-10",
+          "para": true,
+          "zh": "可是六层的窗户亮了，然后七层、四层、三层的窗户也亮了。",
+          "words": [
+            "可是|ke3 shi4",
+            "六|liu4",
+            "层|ceng2",
+            "的|de5",
+            "窗户|chuang1 hu5",
+            "亮|liang4",
+            "了|le5",
+            "然后|ran2 hou4",
+            "七|qi1",
+            "层|ceng2",
+            "四|si4",
+            "层|ceng2",
+            "三|san1",
+            "层|ceng2",
+            "的|de5",
+            "窗户|chuang1 hu5",
+            "也|ye3",
+            "亮|liang4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/liu4/ceng2/de5/chuang1 hu5/liang4/le5 , ran2 hou4/qi1/ceng2 , si4/ceng2 , san1/ceng2/de5/chuang1 hu5/ye3/liang4/le5 .",
+          "de": "Doch im fünften Stock geht Licht an, dann auch im sechsten, im dritten und im zweiten.",
+          "lit": "Aber das Fenster im 6. Geschoss ist hell geworden, danach sind auch die Fenster im 7., 4. und 3. Geschoss hell geworden."
+        },
+        {
+          "id": "h4-st07-11",
+          "zh": "李阿姨很快下楼来，帮丽娜敲门。",
+          "words": [
+            "李|li3",
+            "阿姨|a1 yi2",
+            "很|hen3",
+            "快|kuai4",
+            "下|xia4",
+            "楼|lou2",
+            "来|lai2",
+            "帮|bang1",
+            "丽娜|li4 na4",
+            "敲|qiao1",
+            "门|men2"
+          ],
+          "spoken": "li3/a1 yi2/hen3/kuai4/xia4/lou2/lai2 , bang1/li4 na4/qiao1/men2 .",
+          "de": "Frau Li kommt schnell herunter und klopft für Lena an die Tür.",
+          "lit": "Tante Li kommt schnell die Treppe herunter und hilft Lena, an die Tür zu klopfen."
+        },
+        {
+          "id": "h4-st07-12",
+          "zh": "她敲门的声音真够大的，欣怡终于醒了。",
+          "words": [
+            "她|ta1",
+            "敲|qiao1",
+            "门|men2",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "真|zhen1",
+            "够|gou4",
+            "大|da4",
+            "的|de5",
+            "欣怡|xin1 yi2",
+            "终于|zhong1 yu2",
+            "醒|xing3",
+            "了|le5"
+          ],
+          "spoken": "ta1/qiao1/men2/de5/sheng1 yin1/zhen1/gou4/da4/de5 , xin1 yi2/zhong1 yu2/xing3/le5 .",
+          "de": "Sie klopft wirklich ganz schön laut, und endlich wacht Xinyi auf.",
+          "lit": "Das Geräusch ihres Klopfens ist wirklich ganz schön laut, Xinyi ist endlich aufgewacht."
+        },
+        {
+          "id": "h4-st07-13",
+          "para": true,
+          "zh": "欣怡开了门，让丽娜小声一点儿，别把邻居叫醒了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "开|kai1",
+            "了|le5",
+            "门|men2",
+            "让|rang4",
+            "丽娜|li4 na4",
+            "小|xiao3",
+            "声|sheng1",
+            "一点儿|yi4 dian3 r5",
+            "别|bie2",
+            "把|ba3",
+            "邻居|lin2 ju1",
+            "叫|jiao4",
+            "醒|xing3",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/kai1/le5/men2 , rang4/li4 na4/xiao3/sheng1/yi4 dian3 r5 , bie2/ba3/lin2 ju1/jiao4/xing3/le5 .",
+          "de": "Xinyi macht auf und bittet Lena, leiser zu sein, damit sie die Nachbarn nicht weckt.",
+          "lit": "Xinyi hat die Tür geöffnet und lässt Lena ein bisschen leiser sein, sie soll die Nachbarn nicht wach rufen."
+        },
+        {
+          "id": "h4-st07-14",
+          "zh": "丽娜往院子里看了看，楼里差不多每个窗户都亮着。",
+          "words": [
+            "丽娜|li4 na4",
+            "往|wang3",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "看了看|kan4 le5 kan4",
+            "楼|lou2",
+            "里|li3",
+            "差不多|cha4 bu5 duo1",
+            "每|mei3",
+            "个|ge4",
+            "窗户|chuang1 hu5",
+            "都|dou1",
+            "亮|liang4",
+            "着|zhe5"
+          ],
+          "spoken": "li4 na4/wang3/yuan4 zi5/li5/kan4 le5 kan4 , lou2/li5/cha4 bu5 duo1/mei3/ge5/chuang1 hu5/dou1/liang4/zhe5 .",
+          "de": "Lena schaut in den Hof: Im Haus ist fast jedes Fenster hell erleuchtet.",
+          "lit": "Lena schaut ein wenig in den Hof, im Gebäude ist fast jedes Fenster hell."
+        },
+        {
+          "id": "h4-st07-15",
+          "zh": "第二天早上，欣怡在冰箱上发现了丽娜的钥匙。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "欣怡|xin1 yi2",
+            "在|zai4",
+            "冰箱|bing1 xiang1",
+            "上|shang4",
+            "发现|fa1 xian4",
+            "了|le5",
+            "丽娜|li4 na4",
+            "的|de5",
+            "钥匙|yao4 shi5"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , xin1 yi2/zai4/bing1 xiang1/shang5/fa1 xian4/le5/li4 na4/de5/yao4 shi5 .",
+          "de": "Am nächsten Morgen findet Xinyi Lenas Schlüssel auf dem Kühlschrank.",
+          "lit": "Am nächsten Morgen hat Xinyi auf dem Kühlschrank Lenas Schlüssel entdeckt."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h4-st07-01",
+          "q": {
+            "id": "h4-st07-q1",
+            "zh": "丽娜几点回来？",
+            "words": [
+              "丽娜|li4 na4",
+              "几|ji3",
+              "点|dian3",
+              "回来|hui2 lai2"
+            ],
+            "spoken": "li4 na4/ji2/dian3/hui2 lai5 ?",
+            "de": "Wann kommt Lena zurück?"
+          },
+          "options": [
+            {
+              "id": "h4-st07-q1a",
+              "zh": "夜里一点。",
+              "words": [
+                "夜|ye4",
+                "里|li3",
+                "一|yi1",
+                "点|dian3"
+              ],
+              "spoken": "ye4/li5/yi1/dian3 .",
+              "de": "Um ein Uhr nachts."
+            },
+            {
+              "id": "h4-st07-q1b",
+              "zh": "晚上十点。",
+              "words": [
+                "晚上|wan3 shang5",
+                "十|shi2",
+                "点|dian3"
+              ],
+              "spoken": "wan3 shang5/shi2/dian3 .",
+              "de": "Um zehn Uhr abends."
+            },
+            {
+              "id": "h4-st07-q1c",
+              "zh": "早上七点。",
+              "words": [
+                "早上|zao3 shang5",
+                "七|qi1",
+                "点|dian3"
+              ],
+              "spoken": "zao3 shang5/qi1/dian3 .",
+              "de": "Um sieben Uhr morgens."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kommt Lena nicht in die Wohnung?",
+          "options": [
+            "Sie hat ihren Schlüssel vergessen.",
+            "Xinyi ist nicht zu Hause.",
+            "Die Tür ist kaputt."
+          ],
+          "answer": 0,
+          "at": "h4-st07-02"
+        },
+        {
+          "q": "Warum geht Xinyi nicht ans Telefon?",
+          "options": [
+            "Sie schläft fest.",
+            "Sie ist bei ihren Eltern.",
+            "Ihr Handy ist kaputt."
+          ],
+          "answer": 0,
+          "at": "h4-st07-06"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st07-07",
+          "gap": 7,
+          "wrong": [
+            "敲|qiao1",
+            "付|fu4"
+          ]
+        },
+        {
+          "q": "Wo geht zuerst das Licht an?",
+          "options": [
+            "im fünften Stock",
+            "in Lenas und Xinyis Wohnung",
+            "im zweiten Stock"
+          ],
+          "answer": 0,
+          "at": "h4-st07-10"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st07-10",
+            "h4-st07-11",
+            "h4-st07-12",
+            "h4-st07-13"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st07-13",
+          "at": "h4-st07-15",
+          "q": {
+            "id": "h4-st07-q2",
+            "zh": "欣怡开门以后，让丽娜做什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "开|kai1",
+              "门|men2",
+              "以后|yi3 hou4",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/kai1/men2/yi3 hou4 , rang4/li4 na4/zuo4/shen2 me5 ?",
+            "de": "Worum bittet Xinyi Lena, als sie die Tür aufmacht?"
+          },
+          "options": [
+            {
+              "id": "h4-st07-q2a",
+              "zh": "小声一点儿。",
+              "words": [
+                "小|xiao3",
+                "声|sheng1",
+                "一点儿|yi4 dian3 r5"
+              ],
+              "spoken": "xiao3/sheng1/yi4 dian3 r5 .",
+              "de": "Leiser zu sein."
+            },
+            {
+              "id": "h4-st07-q2b",
+              "zh": "去李阿姨家睡觉。",
+              "words": [
+                "去|qu4",
+                "李|li3",
+                "阿姨|a1 yi2",
+                "家|jia1",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "qu4/li3/a1 yi2/jia1/shui4 jiao4 .",
+              "de": "Bei Frau Li zu schlafen."
+            },
+            {
+              "id": "h4-st07-q2c",
+              "zh": "以后早一点儿回家。",
+              "words": [
+                "以后|yi3 hou4",
+                "早|zao3",
+                "一点儿|yi4 dian3 r5",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "yi3 hou4/zao3/yi4 dian3 r5/hui2/jia1 .",
+              "de": "Künftig früher heimzukommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo ist Lenas Schlüssel?",
+          "options": [
+            "auf dem Kühlschrank",
+            "in ihrer Tasche",
+            "bei Frau Li"
+          ],
+          "answer": 0,
+          "at": "h4-st07-15"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "钥匙|yao4 shi5",
+            "窗户|chuang1 hu5",
+            "院子|yuan4 zi5",
+            "醒|xing3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",

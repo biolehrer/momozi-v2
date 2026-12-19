@@ -1384,6 +1384,325 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g150",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 293",
+      "title": "Dann eben: 贵就贵一点儿吧",
+      "summary": "Mit X就X一点儿吧 nimmt man einen Nachteil hin, weil etwas anderes wichtiger ist: 贵就贵一点儿吧，这儿离学校很近。 Dann ist es eben etwas teurer, dafür ist es nah an der Uni.",
+      "explain": [
+        "Vor und hinter 就 steht dasselbe Wort, meist ein Adjektiv: 贵就贵一点儿吧, 远就远一点儿吧, 慢就慢一点儿吧. 一点儿 heißt hier „etwas“; im Gespräch fällt 一 oft weg, und 一点儿 kann auch ganz fehlen: 贵就贵吧.",
+        "Auch ein Verb geht, dann ohne 一点儿: 增加就增加吧 „dann steigt sie eben“, 买就买吧 „dann kaufen wir es eben“.",
+        "Danach steht oft, warum man es hinnimmt: 远就远一点儿吧，房租便宜。"
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv + 就 + Adjektiv + 一点儿吧",
+          "de": "dann ist es eben etwas …"
+        },
+        {
+          "form": "Verb + 就 + Verb + 吧",
+          "de": "dann … eben"
+        }
+      ],
+      "examples": [
+        "h4-l30-s17",
+        "h4-l30-s19",
+        "h4-l30-s20"
+      ],
+      "pitfalls": [
+        "Das zweite Wort ist dasselbe wie das erste: 贵就贵一点儿吧, nicht 贵就便宜一点儿吧."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g151",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Wohnung mieten in Peking",
+      "summary": "Viele junge Leute in Peking wohnen zur Miete, oft zu zweit oder zu dritt in einer Wohnung. Man findet sie im Internet oder über einen Makler (中介 zhōngjiè) und unterschreibt einen Mietvertrag (合同 hétong).",
+      "explain": [
+        "Verbreitet ist 押一付三 (yā yī fù sān): eine Monatsmiete als Kaution (押金 yājīn), die Miete zahlt man jeweils für drei Monate im Voraus.",
+        "Die Pekinger Mietverordnung (seit 1. September 2022) sagt dazu: Die Kaution beträgt in der Regel nicht mehr als eine Monatsmiete (§ 14), und Wohnungsfirmen verlangen in der Regel höchstens drei Monatsmieten auf einmal (§ 36).",
+        "Seit dem 15. September 2025 gilt in ganz China eine Mietverordnung. Danach muss im Vertrag stehen, wie hoch die Kaution ist, wann man sie zurückbekommt und wofür etwas abgezogen werden darf; ohne guten Grund darf der Vermieter nichts abziehen (§ 10)."
+      ],
+      "patterns": [
+        {
+          "form": "房东 (fángdōng)",
+          "de": "Vermieter(in)"
+        },
+        {
+          "form": "房租 (fángzū)",
+          "de": "Miete"
+        },
+        {
+          "form": "押一付三 (yā yī fù sān)",
+          "de": "eine Monatsmiete Kaution, drei Monate Miete im Voraus"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g152",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 324",
+      "title": "Zwar …, aber: 便宜是便宜，不过 …",
+      "summary": "Mit X是X，不过 … gibt man erst etwas zu und nennt dann den Haken: 便宜是便宜，不过离学校太远了。 Billig ist sie zwar, aber zu weit von der Uni.",
+      "explain": [
+        "Vor und hinter 是 steht dasselbe Adjektiv: 好是好, 大是大, 便宜是便宜. Der erste Teil gibt zu, dass es stimmt.",
+        "Im zweiten Teil folgt 不过, 可是 oder 但是 mit dem Nachteil. Im Gespräch hört man dort auch 就是 (jiùshì) „nur“.",
+        "Die Sache selbst steht davor: 那个房子大是大，不过太旧了。"
+      ],
+      "patterns": [
+        {
+          "form": "… + Adjektiv + 是 + Adjektiv，不过 …",
+          "de": "… ist zwar …, aber …"
+        }
+      ],
+      "examples": [
+        "h4-l30-s32",
+        "h4-l30-s33"
+      ],
+      "pitfalls": [
+        "Beide Male dasselbe Wort: 便宜是便宜, nicht 便宜是贵."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g153",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 248",
+      "title": "Voller …: 一手油, 一脸水",
+      "summary": "Mit 一 + Körperteil oder Raum + Ding sagt man, dass etwas ganz voll davon ist: 师傅修完冰箱，弄了一手油。 Als der Handwerker mit dem Kühlschrank fertig ist, hat er die Hände voller Fett.",
+      "explain": [
+        "Hier zählt nicht das Wort 一 „eins“: 一手油 heißt „die ganze Hand voll Öl“, 一脸水 „das ganze Gesicht nass“.",
+        "So gehen auch Räume und Möbel: 一屋子书 „ein Zimmer voller Bücher“, 一桌子菜 „ein Tisch voller Gerichte“. Zwischen beides kann 的 treten: 一屋子的书.",
+        "Oft steht davor ein Verb wie 弄 oder 做: 弄了一手油, 做了一桌子菜."
+      ],
+      "patterns": [
+        {
+          "form": "一 + 手 / 脸 + Ding",
+          "de": "die ganze Hand / das ganze Gesicht voll …"
+        },
+        {
+          "form": "一 + 屋子 / 桌子 + (的) + Ding",
+          "de": "ein ganzes Zimmer / ein ganzer Tisch voll …"
+        }
+      ],
+      "examples": [
+        "h4-l31-s17",
+        "h4-l31-s18",
+        "h4-l31-s19",
+        "h4-l31-s20"
+      ],
+      "pitfalls": [
+        "Kein Zählwort dazwischen: 一手油, nicht 一个手油."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g154",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 288",
+      "title": "Dann mach es einfach: 说就是了",
+      "summary": "就是了 am Satzende sagt: Mach es einfach, das ist kein Problem. 有什么问题，你说就是了。 Wenn es ein Problem gibt, sag es einfach.",
+      "explain": [
+        "Man beruhigt damit jemanden oder schlägt einen einfachen Weg vor: 别着急，明天师傅来修就是了。",
+        "Oft steht davor ein Satz mit 就: 坏了就找师傅，钱他付就是了。",
+        "Ohne 就是了 klingt der Satz neutral; mit 就是了 heißt es „mehr ist nicht nötig“."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 就是了",
+          "de": "einfach …, mehr nicht"
+        }
+      ],
+      "examples": [
+        "h4-l31-s33",
+        "h4-l31-s34",
+        "h4-l31-s35"
+      ],
+      "pitfalls": [
+        "就是了 steht ganz am Ende des Satzes: 你说就是了, nicht 你就是了说."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g155",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 300",
+      "title": "Verloren und vergessen: 我把钥匙忘了",
+      "summary": "Bei Verben wie 忘 und 丢 reicht im Satz mit 把 ein 了 hinter dem Verb: 丽娜把钥匙忘了。 Lena hat ihren Schlüssel vergessen.",
+      "explain": [
+        "Die Reihenfolge ist: Subjekt + 把 + Ding + 忘 / 丢 + 了. Das Ding ist danach weg oder vergessen, mehr muss nicht folgen.",
+        "Bei anderen Verben braucht 把 sonst etwas hinter dem Verb, etwa ein Ziel oder ein Ergebnis: 把箱子放在这儿, 把房间打扫干净.",
+        "Ohne 把 geht es auch: 我忘了密码。 Mit 把 steht das Ding im Mittelpunkt: Gerade das ist weg."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 把 + Ding + 忘了 / 丢了",
+          "de": "jemand hat etwas vergessen / verloren"
+        }
+      ],
+      "examples": [
+        "h4-l32-s01",
+        "h4-l32-s02",
+        "h4-l32-s03"
+      ],
+      "pitfalls": [
+        "Das 了 gehört dazu: 我把钥匙忘了, nicht 我把钥匙忘."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g156",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 282",
+      "title": "Wie auch immer, nicht: 怎么也找不到",
+      "summary": "怎么也 + 不 / 没 + Verb heißt: Man versucht es auf jede Weise, aber es klappt nicht. 丽娜找了很久，怎么也找不到钥匙。 Lena sucht lange, findet den Schlüssel aber einfach nicht.",
+      "explain": [
+        "Statt 也 geht auch 都: 怎么都睡不着 (zěnme dōu shuì bu zháo).",
+        "Oft folgt eine Möglichkeitsform mit 不: 找不到, 想不起来, 睡不着 (shuì bu zháo).",
+        "Das Verb kann auch zwischen 怎么 und 也 stehen: 怎么敲门也不醒 „egal wie man klopft, sie wacht nicht auf“."
+      ],
+      "patterns": [
+        {
+          "form": "怎么也 / 怎么都 + 不 / 没 + Verb",
+          "de": "einfach nicht …, egal wie"
+        },
+        {
+          "form": "怎么 + Verb + 也 + 不 …",
+          "de": "egal wie man …, es geht nicht"
+        }
+      ],
+      "examples": [
+        "h4-l32-s16",
+        "h4-l32-s17",
+        "h4-l32-s18",
+        "h4-l32-s19"
+      ],
+      "pitfalls": [
+        "Die Verneinung steht hinter 也: 怎么也找不到, nicht 不怎么也找到. 不怎么 heißt „nicht besonders“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g157",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 279",
+      "title": "Ganz schön: 够晚的",
+      "summary": "够 + Adjektiv + 的 heißt „ganz schön …, wirklich …“: 现在真够晚的。 Es ist wirklich ganz schön spät.",
+      "explain": [
+        "Oft steht 真 davor: 真够冷的, 真够大的. Man staunt oder beschwert sich ein wenig.",
+        "够 allein heißt „genug, es reicht“: 钱够了, 你的钱够不够？ Mit 的 am Ende wird es zum Ausruf."
+      ],
+      "patterns": [
+        {
+          "form": "(真) 够 + Adjektiv + 的",
+          "de": "ganz schön …, wirklich …"
+        }
+      ],
+      "examples": [
+        "h4-l32-s31",
+        "h4-l32-s32",
+        "h4-l32-s33"
+      ],
+      "pitfalls": [
+        "Das 的 am Ende gehört dazu: 真够晚的. 够 allein heißt „genug“: 时间够了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g158",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 299",
+      "title": "Mal eben: 把窗户擦一擦",
+      "summary": "Im Satz mit 把 kann hinter dem Verb das Verb verdoppelt stehen: 把窗户擦一擦 „die Fenster mal eben putzen“. Das klingt freundlich und nach wenig Aufwand.",
+      "explain": [
+        "Die Formen sind: Verb + 一 + Verb (擦一擦), Verb + Verb (擦擦) und für Vergangenes Verb + 了 + Verb (擦了擦).",
+        "So bittet man jemanden um etwas Kleines: 你把窗户擦一擦，我把地扫一扫。",
+        "Ohne 把 sagt man dasselbe so: 你擦一擦窗户. Mit 把 steht das Ding vorn im Mittelpunkt."
+      ],
+      "patterns": [
+        {
+          "form": "把 + Ding + Verb + 一 + Verb",
+          "de": "etwas mal eben …"
+        },
+        {
+          "form": "把 + Ding + Verb + 了 + Verb",
+          "de": "etwas kurz … (vorbei)"
+        }
+      ],
+      "examples": [
+        "h4-l33-s01",
+        "h4-l33-s02"
+      ],
+      "pitfalls": [
+        "Hinter der Verdopplung folgt nichts mehr: 把镜子擦一擦, nicht 把镜子擦一擦干净."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g159",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 294",
+      "title": "Gemacht hat man es schon: 擦是擦了",
+      "summary": "X是X steht auch mit Verben: 窗户擦是擦了，可是还不太干净。 Die Fenster sind zwar geputzt, aber noch nicht richtig sauber.",
+      "explain": [
+        "Mit Verb und 了 sagt man: Getan ist es, aber das Ergebnis ist nicht so, wie es sein soll: 来是来了，可是 …, 做是做了，不过 ….",
+        "Mit einem Adjektiv kennst du es schon: 便宜是便宜，不过太远了。 Ebenso 累是累，不过 … „anstrengend ist es zwar, aber …“.",
+        "Im zweiten Teil steht 可是, 不过 oder 但是."
+      ],
+      "patterns": [
+        {
+          "form": "… + Verb + 是 + Verb + 了，可是 …",
+          "de": "… hat man zwar …, aber …"
+        },
+        {
+          "form": "Adjektiv + 是 + Adjektiv，不过 …",
+          "de": "zwar …, aber …"
+        }
+      ],
+      "examples": [
+        "h4-l33-s16",
+        "h4-l33-s17"
+      ],
+      "pitfalls": [
+        "Das 了 steht hinter dem zweiten Verb: 擦是擦了, nicht 擦了是擦."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

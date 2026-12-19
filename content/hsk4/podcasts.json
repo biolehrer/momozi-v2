@@ -4473,6 +4473,731 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc07",
+      "title": "Hundert Baozi",
+      "scene": "Der Vermieter will mehr Miete. Xinyi erzählt im Podcast davon.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc07-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天我们说说房租。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "说说|shuo1 shuo5",
+            "房租|fang2 zu1"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/wo3 men5/shuo1 shuo5/fang2 zu1 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute geht es um die Miete.",
+          "lit": "Hallo alle, ich bin Xinyi. Heute sprechen wir ein bisschen über die Miete."
+        },
+        {
+          "id": "h4-pc07-02",
+          "who": "haoran",
+          "zh": "我是浩然。房租怎么了？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "房租|fang2 zu1",
+            "怎么|zen3 me5",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . fang2 zu1/zen3 me5/le5 ?",
+          "de": "Ich bin Haoran. Was ist mit der Miete?",
+          "lit": "Ich bin Haoran. Was ist mit der Miete los?"
+        },
+        {
+          "id": "h4-pc07-03",
+          "who": "xinyi",
+          "zh": "昨天房东打电话来，说六月以后房租要增加五百块。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "房东|fang2 dong1",
+            "打电话|da3 dian4 hua4",
+            "来|lai2",
+            "说|shuo1",
+            "六|liu4",
+            "月|yue4",
+            "以后|yi3 hou4",
+            "房租|fang2 zu1",
+            "要|yao4",
+            "增加|zeng1 jia1",
+            "五|wu3",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "zuo2 tian1/fang2 dong1/da3 dian4 hua4/lai2 , shuo1/liu4/yue4/yi3 hou4/fang2 zu1/yao4/zeng1 jia1/wu2/bai3/kuai4 .",
+          "de": "Gestern hat der Vermieter angerufen: Ab Juni soll die Miete um fünfhundert Yuan steigen.",
+          "lit": "Gestern hat der Vermieter angerufen und gesagt, nach dem Juni wird die Miete um fünfhundert Yuan zunehmen."
+        },
+        {
+          "id": "h4-pc07-04",
+          "who": "haoran",
+          "zh": "五百块！那是多少个包子？",
+          "words": [
+            "五|wu3",
+            "百|bai3",
+            "块|kuai4",
+            "那|na4",
+            "是|shi4",
+            "多少|duo1 shao5",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wu2/bai3/kuai4 ! na4/shi4/duo1 shao5/ge5/bao1 zi5 ?",
+          "de": "Fünfhundert Yuan! Wie viele Baozi sind das?"
+        },
+        {
+          "id": "h4-pc07-05",
+          "who": "xinyi",
+          "zh": "你又算包子……我和丽娜两个人，一个人一个月多付两百五十块。",
+          "words": [
+            "你|ni3",
+            "又|you4",
+            "算|suan4",
+            "包子|bao1 zi5",
+            "我|wo3",
+            "和|he2",
+            "丽娜|li4 na4",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "多|duo1",
+            "付|fu4",
+            "两|liang3",
+            "百|bai3",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "ni3/you4/suan4/bao1 zi5/wo3/he2/li4 na4/liang3/ge5/ren2 , yi2/ge5/ren2/yi2/ge5/yue4/duo1/fu4/liang2/bai2/wu3/shi2/kuai4 .",
+          "de": "Du rechnest schon wieder in Baozi … Lena und ich sind zu zweit, jede zahlt im Monat zweihundertfünfzig mehr.",
+          "lit": "Du rechnest wieder Baozi … Lena und ich sind zwei Personen, eine Person zahlt pro Monat zweihundertfünfzig Yuan mehr."
+        },
+        {
+          "id": "h4-pc07-06",
+          "who": "haoran",
+          "zh": "两百五十块，能买一百个包子！",
+          "words": [
+            "两|liang3",
+            "百|bai3",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "能|neng2",
+            "买|mai3",
+            "一|yi1",
+            "百|bai3",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "liang2/bai2/wu3/shi2/kuai4 , neng2/mai3/yi4/bai3/ge5/bao1 zi5 !",
+          "de": "Für zweihundertfünfzig Yuan bekommt man hundert Baozi!",
+          "lit": "Zweihundertfünfzig Yuan, damit kann man hundert Baozi kaufen!"
+        },
+        {
+          "id": "h4-pc07-07",
+          "who": "xinyi",
+          "zh": "我们算了算，一年一共要多付六千块。",
+          "words": [
+            "我们|wo3 men5",
+            "算了算|suan4 le5 suan4",
+            "一|yi1",
+            "年|nian2",
+            "一共|yi2 gong4",
+            "要|yao4",
+            "多|duo1",
+            "付|fu4",
+            "六|liu4",
+            "千|qian1",
+            "块|kuai4"
+          ],
+          "spoken": "wo3 men5/suan4 le5 suan4 , yi4/nian2/yi2 gong4/yao4/duo1/fu4/liu4/qian1/kuai4 .",
+          "de": "Wir haben nachgerechnet: Im Jahr zahlen wir insgesamt sechstausend Yuan mehr.",
+          "lit": "Wir haben ein wenig gerechnet, in einem Jahr müssen wir insgesamt sechstausend Yuan mehr zahlen."
+        },
+        {
+          "id": "h4-pc07-08",
+          "who": "haoran",
+          "zh": "那你们搬家吧。网上有很多房子出租。",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "搬家|ban1 jia1",
+            "吧|ba5",
+            "网上|wang3 shang5",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "房子|fang2 zi5",
+            "出租|chu1 zu1"
+          ],
+          "spoken": "na4/ni3 men5/ban1 jia1/ba5 . wang3 shang5/you2/hen3/duo1/fang2 zi5/chu1 zu1 .",
+          "de": "Dann zieht doch um. Im Internet werden viele Wohnungen vermietet.",
+          "lit": "Dann zieht ihr eben um. Im Internet gibt es viele Wohnungen zu vermieten."
+        },
+        {
+          "id": "h4-pc07-09",
+          "who": "xinyi",
+          "zh": "我们看了。有一个房子便宜是便宜，不过离学校太远了，坐地铁要一个多小时。",
+          "words": [
+            "我们|wo3 men5",
+            "看|kan4",
+            "了|le5",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "房子|fang2 zi5",
+            "便宜|pian2 yi5",
+            "是|shi4",
+            "便宜|pian2 yi5",
+            "不过|bu2 guo4",
+            "离|li2",
+            "学校|xue2 xiao4",
+            "太|tai4",
+            "远|yuan3",
+            "了|le5",
+            "坐|zuo4",
+            "地铁|di4 tie3",
+            "要|yao4",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "wo3 men5/kan4/le5 . you3/yi2/ge5/fang2 zi5/pian2 yi5/shi4/pian2 yi5 , bu2 guo4/li2/xue2 xiao4/tai4/yuan3/le5 , zuo4/di4 tie3/yao4/yi2/ge5/duo1/xiao3 shi2 .",
+          "de": "Haben wir uns angesehen. Eine Wohnung ist zwar billig, aber zu weit von der Uni, mit der U-Bahn über eine Stunde.",
+          "lit": "Wir haben geschaut. Eine Wohnung, billig ist sie billig, aber sie ist zu weit von der Schule, mit der U-Bahn braucht man über eine Stunde."
+        },
+        {
+          "id": "h4-pc07-10",
+          "who": "haoran",
+          "zh": "离学校近的呢？",
+          "words": [
+            "离|li2",
+            "学校|xue2 xiao4",
+            "近|jin4",
+            "的|de5",
+            "呢|ne5"
+          ],
+          "spoken": "li2/xue2 xiao4/jin4/de5/ne5 ?",
+          "de": "Und die nah an der Uni?",
+          "lit": "Und die, die nah an der Schule sind?"
+        },
+        {
+          "id": "h4-pc07-11",
+          "who": "xinyi",
+          "zh": "离学校近的，房租是我们现在的两倍。",
+          "words": [
+            "离|li2",
+            "学校|xue2 xiao4",
+            "近|jin4",
+            "的|de5",
+            "房租|fang2 zu1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "现在|xian4 zai4",
+            "的|de5",
+            "两|liang3",
+            "倍|bei4"
+          ],
+          "spoken": "li2/xue2 xiao4/jin4/de5 , fang2 zu1/shi4/wo3 men5/xian4 zai4/de5/liang3/bei4 .",
+          "de": "Die nah an der Uni kosten doppelt so viel wie unsere jetzt.",
+          "lit": "Bei denen nah an der Schule ist die Miete das Zweifache von unserer jetzigen."
+        },
+        {
+          "id": "h4-pc07-12",
+          "who": "haoran",
+          "zh": "那搬到我那儿吧。我们公司附近的房租不太贵。",
+          "words": [
+            "那|na4",
+            "搬|ban1",
+            "到|dao4",
+            "我|wo3",
+            "那儿|na4 r5",
+            "吧|ba5",
+            "我们|wo3 men5",
+            "公司|gong1 si1",
+            "附近|fu4 jin4",
+            "的|de5",
+            "房租|fang2 zu1",
+            "不|bu4",
+            "太|tai4",
+            "贵|gui4"
+          ],
+          "spoken": "na4/ban1/dao4/wo3/na4 r5/ba5 . wo3 men5/gong1 si1/fu4 jin4/de5/fang2 zu1/bu2/tai4/gui4 .",
+          "de": "Dann zieht doch zu mir in die Gegend. Bei unserer Firma sind die Mieten nicht so hoch.",
+          "lit": "Dann zieht zu mir dorthin. Die Mieten in der Nähe unserer Firma sind nicht sehr teuer."
+        },
+        {
+          "id": "h4-pc07-13",
+          "who": "xinyi",
+          "zh": "你那儿离我父母家太远了。",
+          "words": [
+            "你|ni3",
+            "那儿|na4 r5",
+            "离|li2",
+            "我|wo3",
+            "父母|fu4 mu3",
+            "家|jia1",
+            "太|tai4",
+            "远|yuan3",
+            "了|le5"
+          ],
+          "spoken": "ni3/na4 r5/li2/wo3/fu4 mu3/jia1/tai4/yuan3/le5 .",
+          "de": "Von dir aus ist es zu weit zu meinen Eltern.",
+          "lit": "Dein Ort ist zu weit vom Haus meiner Eltern."
+        },
+        {
+          "id": "h4-pc07-14",
+          "who": "haoran",
+          "zh": "离你父母家远一点儿，不是更好吗？你妈妈就不能每天来了。",
+          "words": [
+            "离|li2",
+            "你|ni3",
+            "父母|fu4 mu3",
+            "家|jia1",
+            "远|yuan3",
+            "一点儿|yi4 dian3 r5",
+            "不|bu4",
+            "是|shi4",
+            "更|geng4",
+            "好|hao3",
+            "吗|ma5",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "就|jiu4",
+            "不|bu4",
+            "能|neng2",
+            "每|mei3",
+            "天|tian1",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "li2/ni3/fu4 mu3/jia1/yuan3/yi4 dian3 r5 , bu2/shi4/geng4/hao3/ma5 ? ni3/ma1 ma5/jiu4/bu4/neng2/mei3/tian1/lai2/le5 .",
+          "de": "Etwas weiter weg von deinen Eltern, ist das nicht sogar besser? Dann kann deine Mutter nicht mehr jeden Tag kommen.",
+          "lit": "Ein bisschen weiter vom Haus deiner Eltern, ist das nicht besser? Deine Mutter kann dann nicht jeden Tag kommen."
+        },
+        {
+          "id": "h4-pc07-15",
+          "who": "xinyi",
+          "zh": "不好！我妈妈每天晚上都给我们送饭。",
+          "words": [
+            "不|bu4",
+            "好|hao3",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "给|gei3",
+            "我们|wo3 men5",
+            "送|song4",
+            "饭|fan4"
+          ],
+          "spoken": "bu4/hao3 ! wo3/ma1 ma5/mei3/tian1/wan3 shang5/dou1/gei2/wo3 men5/song4/fan4 .",
+          "de": "Gar nicht besser! Meine Mutter bringt uns jeden Abend Essen.",
+          "lit": "Nicht gut! Meine Mutter bringt uns jeden Abend Essen."
+        },
+        {
+          "id": "h4-pc07-16",
+          "who": "haoran",
+          "zh": "每天都送？那在外面吃，一个月要多少钱？",
+          "words": [
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "送|song4",
+            "那|na4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "要|yao4",
+            "多少|duo1 shao5",
+            "钱|qian2"
+          ],
+          "spoken": "mei3/tian1/dou1/song4 ? na4/zai4/wai4 mian5/chi1 , yi2/ge5/yue4/yao4/duo1 shao5/qian2 ?",
+          "de": "Jeden Tag? Und wenn man auswärts isst, was kostet das im Monat?",
+          "lit": "Jeden Tag bringt sie es? Wenn man dann draußen isst, wie viel Geld braucht man im Monat?"
+        },
+        {
+          "id": "h4-pc07-17",
+          "who": "xinyi",
+          "zh": "丽娜算过，在外面吃，一个月至少要花一千五。",
+          "words": [
+            "丽娜|li4 na4",
+            "算|suan4",
+            "过|guo5",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "至少|zhi4 shao3",
+            "要|yao4",
+            "花|hua1",
+            "一|yi1",
+            "千|qian1",
+            "五|wu3"
+          ],
+          "spoken": "li4 na4/suan4/guo5 , zai4/wai4 mian5/chi1 , yi2/ge5/yue4/zhi4 shao3/yao4/hua1/yi4/qian1/wu3 .",
+          "de": "Lena hat es ausgerechnet: Auswärts essen kostet mindestens fünfzehnhundert im Monat.",
+          "lit": "Lena hat gerechnet, draußen essen, im Monat muss man mindestens tausendfünfhundert ausgeben."
+        },
+        {
+          "id": "h4-pc07-18",
+          "who": "haoran",
+          "zh": "一千五比两百五十多多了！",
+          "words": [
+            "一|yi1",
+            "千|qian1",
+            "五|wu3",
+            "比|bi3",
+            "两|liang3",
+            "百|bai3",
+            "五|wu3",
+            "十|shi2",
+            "多|duo1",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "yi4/qian1/wu2/bi2/liang2/bai2/wu3/shi2/duo1/duo1/le5 !",
+          "de": "Fünfzehnhundert ist viel mehr als zweihundertfünfzig!",
+          "lit": "Tausendfünfhundert ist viel mehr als zweihundertfünfzig!"
+        },
+        {
+          "id": "h4-pc07-19",
+          "who": "xinyi",
+          "zh": "对，所以贵就贵一点儿吧，我们不搬了。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "贵|gui4",
+            "就|jiu4",
+            "贵|gui4",
+            "一点儿|yi4 dian3 r5",
+            "吧|ba5",
+            "我们|wo3 men5",
+            "不|bu4",
+            "搬|ban1",
+            "了|le5"
+          ],
+          "spoken": "dui4 , suo2 yi3/gui4/jiu4/gui4/yi4 dian3 r5/ba5 , wo3 men5/bu4/ban1/le5 .",
+          "de": "Genau. Dann ist es eben etwas teurer, wir ziehen nicht um.",
+          "lit": "Richtig, also teuer, dann eben ein bisschen teuer, wir ziehen nicht um."
+        },
+        {
+          "id": "h4-pc07-20",
+          "who": "haoran",
+          "zh": "那我也想付一点儿房租。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "也|ye3",
+            "想|xiang3",
+            "付|fu4",
+            "一点儿|yi4 dian3 r5",
+            "房租|fang2 zu1"
+          ],
+          "spoken": "na4/wo2/ye2/xiang3/fu4/yi4 dian3 r5/fang2 zu1 .",
+          "de": "Dann möchte ich auch ein bisschen Miete zahlen."
+        },
+        {
+          "id": "h4-pc07-21",
+          "who": "xinyi",
+          "zh": "你？为什么？",
+          "words": [
+            "你|ni3",
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "ni3 ? wei4 shen2 me5 ?",
+          "de": "Du? Warum denn?",
+          "lit": "Du? Warum?"
+        },
+        {
+          "id": "h4-pc07-22",
+          "who": "haoran",
+          "zh": "一个月付两百五十块，每天晚上去你们那儿吃饭，太便宜了！",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "付|fu4",
+            "两|liang3",
+            "百|bai3",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "去|qu4",
+            "你们|ni3 men5",
+            "那儿|na4 r5",
+            "吃|chi1",
+            "饭|fan4",
+            "太|tai4",
+            "便宜|pian2 yi5",
+            "了|le5"
+          ],
+          "spoken": "yi2/ge5/yue4/fu4/liang2/bai2/wu3/shi2/kuai4 , mei3/tian1/wan3 shang5/qu4/ni3 men5/na4 r5/chi1/fan4 , tai4/pian2 yi5/le5 !",
+          "de": "Zweihundertfünfzig im Monat zahlen und jeden Abend bei euch essen, das ist doch spottbillig!",
+          "lit": "Im Monat zweihundertfünfzig Yuan zahlen und jeden Abend zu euch essen gehen, das ist zu billig!"
+        },
+        {
+          "id": "h4-pc07-23",
+          "who": "xinyi",
+          "zh": "不行！我妈妈做的饭不出租。好了，今天就到这儿，大家再见！",
+          "words": [
+            "不行|bu4 xing2",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "做|zuo4",
+            "的|de5",
+            "饭|fan4",
+            "不|bu4",
+            "出租|chu1 zu1",
+            "好|hao3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "bu4 xing2 ! wo3/ma1 ma5/zuo4/de5/fan4/bu4/chu1 zu1 . hao3/le5 , jin1 tian1/jiu4/dao4/zhe4 r5 , da4 jia1/zai4 jian4 !",
+          "de": "Kommt nicht in Frage! Das Essen meiner Mutter wird nicht vermietet. So, das war es für heute, tschüss zusammen!",
+          "lit": "Geht nicht! Das Essen, das meine Mutter macht, wird nicht vermietet. Gut, heute bis hierher, alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Um wie viel soll die Miete steigen?",
+          "options": [
+            "um fünfhundert Yuan im Monat",
+            "um zweihundertfünfzig Yuan im Jahr",
+            "um sechstausend Yuan im Monat"
+          ],
+          "answer": 0,
+          "at": "h4-pc07-03"
+        },
+        {
+          "type": "zh",
+          "at": "h4-pc07-05",
+          "q": {
+            "id": "h4-pc07-q1",
+            "zh": "一个人一个月要多付多少钱？",
+            "words": [
+              "一|yi1",
+              "个|ge4",
+              "人|ren2",
+              "一|yi1",
+              "个|ge4",
+              "月|yue4",
+              "要|yao4",
+              "多|duo1",
+              "付|fu4",
+              "多少|duo1 shao5",
+              "钱|qian2"
+            ],
+            "spoken": "yi2/ge5/ren2/yi2/ge5/yue4/yao4/duo1/fu4/duo1 shao5/qian2 ?",
+            "de": "Wie viel mehr zahlt jede im Monat?"
+          },
+          "options": [
+            {
+              "id": "h4-pc07-q1a",
+              "zh": "两百五十块。",
+              "words": [
+                "两|liang3",
+                "百|bai3",
+                "五|wu3",
+                "十|shi2",
+                "块|kuai4"
+              ],
+              "spoken": "liang2/bai2/wu3/shi2/kuai4 .",
+              "de": "Zweihundertfünfzig Yuan."
+            },
+            {
+              "id": "h4-pc07-q1b",
+              "zh": "五百块。",
+              "words": [
+                "五|wu3",
+                "百|bai3",
+                "块|kuai4"
+              ],
+              "spoken": "wu2/bai3/kuai4 .",
+              "de": "Fünfhundert Yuan."
+            },
+            {
+              "id": "h4-pc07-q1c",
+              "zh": "六千块。",
+              "words": [
+                "六|liu4",
+                "千|qian1",
+                "块|kuai4"
+              ],
+              "spoken": "liu4/qian1/kuai4 .",
+              "de": "Sechstausend Yuan."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h4-pc07-06"
+        },
+        {
+          "q": "Was ist mit der billigen Wohnung im Internet?",
+          "options": [
+            "Sie ist zu weit von der Uni.",
+            "Sie ist zu klein.",
+            "Sie ist schon vermietet."
+          ],
+          "answer": 0,
+          "at": "h4-pc07-09"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc07-11",
+          "gap": 10,
+          "wrong": [
+            "费|fei4",
+            "算|suan4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc07-04",
+            "h4-pc07-08",
+            "h4-pc07-14",
+            "h4-pc07-18"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc07-13",
+          "at": "h4-pc07-15",
+          "q": {
+            "id": "h4-pc07-q2",
+            "zh": "欣怡的妈妈每天晚上做什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "每|mei3",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/de5/ma1 ma5/mei3/tian1/wan3 shang5/zuo4/shen2 me5 ?",
+            "de": "Was macht Xinyis Mutter jeden Abend?"
+          },
+          "options": [
+            {
+              "id": "h4-pc07-q2a",
+              "zh": "给她们送饭。",
+              "words": [
+                "给|gei3",
+                "她们|ta1 men5",
+                "送|song4",
+                "饭|fan4"
+              ],
+              "spoken": "gei3/ta1 men5/song4/fan4 .",
+              "de": "Sie bringt ihnen Essen."
+            },
+            {
+              "id": "h4-pc07-q2b",
+              "zh": "给她们打电话。",
+              "words": [
+                "给|gei3",
+                "她们|ta1 men5",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "gei3/ta1 men5/da3 dian4 hua4 .",
+              "de": "Sie ruft sie an."
+            },
+            {
+              "id": "h4-pc07-q2c",
+              "zh": "帮她们算房租。",
+              "words": [
+                "帮|bang1",
+                "她们|ta1 men5",
+                "算|suan4",
+                "房租|fang2 zu1"
+              ],
+              "spoken": "bang1/ta1 men5/suan4/fang2 zu1 .",
+              "de": "Sie rechnet ihnen die Miete aus."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum will Haoran auch Miete zahlen?",
+          "options": [
+            "Dann kann er jeden Abend bei ihnen essen.",
+            "Er will bei ihnen wohnen.",
+            "Seine eigene Miete ist zu niedrig."
+          ],
+          "answer": 0,
+          "at": "h4-pc07-22"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc07-19",
+            "h4-pc07-20",
+            "h4-pc07-21",
+            "h4-pc07-22"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "房东|fang2 dong1",
+            "房租|fang2 zu1",
+            "增加|zeng1 jia1",
+            "出租|chu1 zu1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

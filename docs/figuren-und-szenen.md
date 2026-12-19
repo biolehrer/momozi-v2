@@ -403,6 +403,11 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Haoran traut sich lange nicht, Xiaoyu einzuladen. Beim ersten Date (Samstag, sechs Uhr, Restaurant) kommt er fünfzehn Minuten zu spät und sagt beim Essen, sie könne ganz schön viel essen; gemeint war, dass er Frauen mag, die gern essen. Xiaoyu geht früher und nimmt einen Tag lang seine Anrufe nicht an.
 - Haoran entschuldigt sich mit Blumen, Xinyi rät ihm zu gutem Essen. Xiaoyu verzeiht ihm, aber nur, wenn er nie wieder zu spät kommt; sie findet ihn den schüchternsten Mann, den sie kennt (Kultur-Karte „Kennenlernen in China“).
 - Als seine Mutter wieder nach einer Freundin fragt, sagt Haoran zum ersten Mal: noch dieses Jahr bringt er sie mit nach Hause. Einer seiner Vorsätze ist damit erfüllt, sagt Xinyi.
+- Rolle 7 (April): Lena und Xinyi wohnen seit Mai letzten Jahres zur Miete (Haus 3, 五层). Der Vermieter (房东) ist ein Mann ohne Namen und wohnt nicht selbst dort. Der Vertrag läuft im Mai aus; ab Juni will er 500 Yuan mehr, 6500 statt 6000 Yuan im Monat, für jede 250 mehr. Sie zahlen die Miete pünktlich alle drei Monate (Kultur-Karte „Wohnung mieten in Peking“).
+- Lena und Xinyi rechnen nach und sehen sich Wohnungen im Netz an; die billigen sind zu weit weg, die nahen doppelt so teuer. Pauls Freund ist Anwalt und sagt, nach Ablauf des Vertrags darf der Vermieter mehr verlangen. Sie bleiben: nah an der Uni und an Xinyis Eltern, zu Fuß zehn Minuten. Xinyis Mutter bringt jeden Abend Essen vorbei.
+- Der Kühlschrank geht kaputt; ein Handwerker (师傅) kommt am nächsten Vormittag und repariert ihn, der Vermieter zahlt. Dann läuft in der Küche Wasser unter dem Spülbecken heraus; Haoran will helfen, Xinyi lässt ihn nicht.
+- Lena kommt nachts um eins nach Hause und hat ihren Schlüssel vergessen. Xinyi geht jeden Abend um zehn schlafen und ist kaum wach zu bekommen. Lenas Rufen im Hof weckt Frau Li (李阿姨, 六层), die herunterkommt und an die Tür klopft.
+- Vor dem Besuch des Vermieters putzen Lena und Xinyi die ganze Wohnung einen Tag lang; Haoran ist faul, wischt nur kurz über den Spiegel und schläft den Nachmittag auf dem Sofa, das er für das Wohnzimmer gekauft hat. Die meisten Möbel gehören dem Vermieter. Sie mieten noch ein Jahr.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -425,6 +430,9 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | Die erste Verabredung | Gespräch „Einfach anrufen“ | In einer Kaffeepause in der Firma fragt Haoran Lena, ob Xiaoyu am Samstag Zeit hat. Er traut sich nicht, Lena rät zum Essen statt Blumen und dazu, nicht zu spät zu kommen. Seine Uhr geht fünfzehn Minuten vor, aber weil er das weiß, kommt er trotzdem zu spät. Zum Schluss verrät Lena: Xiaoyu hat sie gestern gefragt, ob Haoran eine Freundin hat. |
 | Ein Missverständnis | Geschichte „Die richtige Zeit“ | Am Abend vor dem ersten Date stellt Xinyi Haorans Uhr heimlich richtig und vergisst, es ihm zu sagen. Haoran rechnet wie immer fünfzehn Minuten zurück und kommt genau fünfzehn Minuten zu spät; Xiaoyu glaubt, er habe es mit Absicht getan. Am Ende gesteht Xinyi; Haoran schaut seitdem nur noch aufs Handy. |
 | Sich entschuldigen | Podcast „Ein Freund von mir“ | Haoran ist zum ersten Mal pünktlich im Podcast und fragt die Hörer, wie man sich entschuldigt, angeblich für einen Freund. Xinyi durchschaut ihn: erst entschuldigen, sagen, was falsch war, zu gutem Essen einladen und die Geschichte mit der Uhr weglassen, weil sie keiner glaubt. |
+| Die Miete steigt | Podcast „Hundert Baozi“ | Xinyi erzählt im Podcast, dass die Miete um fünfhundert Yuan steigt. Haoran rechnet in Baozi: zweihundertfünfzig Yuan sind hundert Baozi. Umziehen lohnt sich nicht, denn auswärts essen kostet mindestens fünfzehnhundert im Monat, und Xinyis Mutter bringt jeden Abend Essen. Haoran will für zweihundertfünfzig im Monat mitessen; Xinyi: Das Essen ihrer Mutter wird nicht vermietet. |
+| Ausgesperrt | Geschichte „Licht im fünften Stock“ | Lena kommt nachts um eins ohne Schlüssel nach Hause. Xinyi schläft und hört weder Klopfen noch Handy. Lena ruft im Hof dreimal nach ihr; ihr Fenster bleibt dunkel, dafür geht im fünften Stock Licht an, dann im sechsten, dritten und zweiten. Frau Li klopft, Xinyi wacht auf und bittet Lena, leiser zu sein. Am Morgen liegt der Schlüssel auf dem Kühlschrank. |
+| Der Vermieter kommt | Gespräch „Fenster putzen“ | Der Vermieter sieht die Wohnung an und lobt, wie sauber sie ist; die Mieter davor waren faul. Weil alles so sauber ist, will er nur dreihundert Yuan mehr. Dafür sollen Lena und Xinyi bei ihm die Fenster putzen; Lena handelt noch einmal hundert Yuan herunter, „两百就两百吧“. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -444,3 +452,6 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Die deutsche Chefin mag Baozi; Haoran soll das nächste Firmenessen planen.
 - Xiaoyu hat Lena vor dem ersten Date gefragt, ob Haoran eine Freundin hat.
 - Haorans Uhr ging fünfzehn Minuten vor; Xinyi hat sie heimlich richtig gestellt. Seitdem richtet sich Haoran nach der Uhrzeit auf dem Handy.
+- Lena und Xinyi zahlen ab Juni nur zweihundert Yuan mehr Miete, weil sie beim Vermieter die Fenster putzen.
+- Xinyi schläft so fest, dass sie Klopfen und Handy nicht hört. Lenas Rufen hat in der Nacht fast das ganze Haus geweckt.
+- Haoran rechnet Geld gern in Baozi um.
