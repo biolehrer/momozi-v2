@@ -79,3 +79,17 @@ describe('Schriftgröße', () => {
     expect(previewSentence(new Map([['a', long], ['b', short]]))).toBeUndefined()
   })
 })
+
+describe('Übergänge zwischen den Stufen', () => {
+  it('wächst stufenlos zwischen den Stufen, außerhalb gilt der Rand', async () => {
+    const { textSizeBetween } = await import('./text-size')
+    expect(textSizeBetween(0)).toBe(15)
+    expect(textSizeBetween(1)).toBe(17)
+    expect(textSizeBetween(1.5)).toBe(18)
+    expect(textSizeBetween(4)).toBe(23)
+    expect(textSizeBetween(-2)).toBe(15)
+    expect(textSizeBetween(7)).toBe(23)
+    expect(textSizeBetween(Number.NaN)).toBe(17)
+    expect(rootFontSize(18)).toBe('105.88%')
+  })
+})

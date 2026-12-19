@@ -22,8 +22,9 @@
     LARGEST_TEXT_SIZE,
     TEXT_SIZES,
     previewSentence,
-    textScale,
+    rootFontSize,
     textSizeAt,
+    textSizeBetween,
     textSizeIndex,
     textSizeLabel,
     type TextSize,
@@ -40,22 +41,86 @@
 
   const index = $derived(textSizeIndex(shown))
   const last = TEXT_SIZES.length - 1
-  /** Schrift der Vorschau und Platz der größten Stufe, beide gemessen an der Schrift, die gerade gilt */
-  const sampleScale = $derived(textScale(shown) / textScale(app.settings.textSize))
-  const roomScale = $derived(textScale(LARGEST_TEXT_SIZE) / textScale(app.settings.textSize))
+
+  /**
+   * Die Stufen bleiben, die Übergänge fließen: Die Vorschau wächst stufenlos mit dem Knopf (`live`, auch zwischen den
+   * Stufen), und beim Übernehmen gleitet die Schrift der ganzen App in die neue Stufe (`rootNow`). Beides wird je Bild
+   * direkt gesetzt, nicht über Svelte.
+   */
+  let live: number = app.settings.textSize
+  let rootNow: number = app.settings.textSize
+  let preview = $state<HTMLElement | null>(null)
+  let sample = $state<HTMLElement | null>(null)
+  /** Schrift der Vorschau und Platz der größten Stufe, gemessen an der Schrift, die gerade am Wurzelelement gilt */
+  const paint = () => {
+    sample?.style.setProperty('font-size', `calc(1rem * ${live / rootNow})`)
+    preview?.style.setProperty('--room', `${LARGEST_TEXT_SIZE / rootNow}`)
+  }
+  $effect(() => {
+    if (preview && sample) paint()
+  })
+  /** gerade gleitet die Schrift der App */
+  let gliding = false
+  // Stufe von anderswo geändert (Abgleich mit einem anderen Gerät): ohne Gleiten übernehmen
+  $effect(() => {
+    const size = app.settings.textSize
+    if (!gliding && size !== rootNow) {
+      rootNow = size
+      paint()
+    }
+  })
+
+  /** so lange (ms) gleitet die Schrift der App von einer Stufe zur nächsten */
+  const ROOT_MS = 320
+  let rootRaf = 0
+  /** Schrift des Wurzelelements weich von `rootNow` zu `size`; der Regler bleibt dabei an seiner Stelle */
+  function glideRoot(size: TextSize, keep: () => void): Promise<void> {
+    cancelAnimationFrame(rootRaf)
+    const from = rootNow
+    const root = document.documentElement
+    if (still() || from === size) {
+      rootNow = size
+      paint()
+      return Promise.resolve()
+    }
+    const t0 = performance.now()
+    gliding = true
+    return new Promise((done) => {
+      const step = (now: number) => {
+        const t = Math.min(1, (now - t0) / ROOT_MS)
+        // weich an- und auslaufen (wie ease-in-out), ohne Überschwingen: Text, der wabbelt, liest sich schlecht
+        const e = t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2
+        rootNow = from + (size - from) * e
+        root.style.fontSize = rootFontSize(rootNow)
+        paint()
+        keep()
+        if (t < 1) rootRaf = requestAnimationFrame(step)
+        else {
+          gliding = false
+          done()
+        }
+      }
+      rootRaf = requestAnimationFrame(step)
+    })
+  }
 
   const sentence = $derived(course.data ? previewSentence(course.data.sentences) : undefined)
   const groups = $derived(sentence ? wrapGroups(sentenceParts(sentence, (k) => course.data?.words.get(k))) : [])
 
-  /** Stufe für die ganze App übernehmen; der Regler bleibt dabei an seiner Stelle auf dem Bildschirm */
+  /** Stufe für die ganze App übernehmen; die Schrift gleitet hinüber, der Regler bleibt an seiner Stelle */
   async function commit(size: TextSize) {
     shown = size
     if (size === app.settings.textSize) return
     const before = slider?.getBoundingClientRect().top
+    const keep = () => {
+      if (slider && before !== undefined) window.scrollBy(0, slider.getBoundingClientRect().top - before)
+    }
+    gliding = !still()
     app.settings.textSize = size
+    await glideRoot(size, keep)
     applyTheme()
     await tick()
-    if (slider && before !== undefined) window.scrollBy(0, slider.getBoundingClientRect().top - before)
+    keep()
     await saveSettings()
   }
 
@@ -77,6 +142,10 @@
       knob.style.transform = `translate(${b.x + leanShift(b, THUMB * s.grow) + wallShift(b, drop.target, THUMB * s.grow, THUMB) - THUMB / 2}px, -50%) scale(${s.w / THUMB}, ${s.sy})`
       knob.classList.toggle('lifted', b.lift > 0.35)
       fill.style.width = `${Math.max(0, b.x)}px`
+      // die Vorschau wächst stufenlos mit dem Knopf
+      const c = centers()
+      live = textSizeBetween(((b.x - c[0]) / (c[last] - c[0] || 1)) * last)
+      paint()
     }, undefined, (side, v) => {
       shock.hit(side, v)
       line.hit(side, v)
@@ -167,9 +236,9 @@
     <span class="title" id="text-size-title">Schriftgröße</span>
     <span class="level muted">{textSizeLabel(shown)}</span>
   </div>
-  <div class="preview" style:--room={roomScale} aria-hidden="true">
+  <div class="preview" bind:this={preview} aria-hidden="true">
     {#if sentence}
-      <div class="sample" style:font-size="calc(1rem * {sampleScale})">
+      <div class="sample" bind:this={sample}>
         <p class="zh" lang="zh-Hans">
           {#each groups as g, gi (gi)}<span class="group"
               >{#each g as p, i (i)}{#if p.kind === 'punct'}<span class="ch"><span class="py">&nbsp;</span><span class="hz">{p.text}</span></span
