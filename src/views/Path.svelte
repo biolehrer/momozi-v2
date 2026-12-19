@@ -112,7 +112,24 @@
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
   import { BOUNCY, CALM, SNAPPY, cssEase, enter, leave, spring } from '../lib/motion'
-  import { ROD_W, centerOn, easeInOut, unrollScroll, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
+  import {
+    ROD_R,
+    bundleOpacity,
+    bundleRadius,
+    centerOn,
+    easeInOut,
+    inkPath,
+    pathMode,
+    rollEase,
+    rollLayout,
+    rollUpPlan,
+    shelfShare,
+    stationDots,
+    unrollPlan,
+    wayPoints,
+    type Pt,
+    type RollPlan,
+  } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
   import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
@@ -469,40 +486,67 @@
   const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
   /**
-   * Beschnitt des Papiers beim Auf- und Einrollen: Das Papier endet am Stab (`edge` px von links), der Rest ist noch
-   * eingerollt. Oben und unten ragen Stäbe samt Knäufen und der Schatten über das Papier hinaus; dort bleibt Luft, damit
-   * der Sockel der Rolle die ganze Zeit zu sehen ist und nicht erst nach dem Ausrollen erscheint.
+   * Beschnitt des Papiers beim Auf- und Einrollen: Das Papier reicht bis unter das Bündel um den Stab (Mitte `edge` −
+   * ROD_R, Halbmesser `r`), der Rest ist noch eingerollt. Oben und unten ragen Stäbe samt Knäufen und der Schatten über
+   * das Papier hinaus; dort bleibt Luft, damit der Sockel der Rolle die ganze Zeit zu sehen ist.
    */
-  function rollClip(edge: number) {
-    const cap = edge + 4
+  function rollClip(edge: number, r: number) {
+    // knapp innerhalb des Bündels, sonst blitzt an seiner Kante ein Haar breit Papier dahinter durch
+    const side = edge - ROD_R + r - 1
+    const cap = Math.max(edge + 4, side)
     const air = 'calc(100% + 40px)'
-    return `polygon(-40px -40px, ${cap}px -40px, ${cap}px 0, ${edge}px 0, ${edge}px 100%, ${cap}px 100%, ${cap}px ${air}, -40px ${air})`
+    return `polygon(-40px -40px, ${cap}px -40px, ${cap}px 0, ${side}px 0, ${side}px 100%, ${cap}px 100%, ${cap}px ${air}, -40px ${air})`
   }
 
   /**
-   * neue Rolle von links aufrollen: Der Stab am Ende fährt mit Schwung nach rechts und läuft weich aus (Feder wie bei
-   * Seiten und Fenstern, lib/motion.ts); das Bild läuft mit, bis die gewählte Station in der Mitte steht, und bleibt
-   * dort stehen, während der Stab allein weiterrollt
+   * Rolle in einem Zwischenstand zeichnen: Kante des Papiers bei `edge` (px vom Anfang), dort der Stab mit dem noch
+   * eingerollten Papier als Bündel darum. `spin`: gerollter Weg, dreht die Fasern auf dem Bündel mit.
    */
-  async function unroll(ms: number) {
-    const s = strip
+  function drawRoll(edge: number, spin: number) {
     const p = paper
-    if (!s || !p || !layout) return
+    if (!p || !layout) return
     const w = layout.width
-    const target = centerOn(focusX(sel), s.clientWidth, OFF)
-    momoHidden = true
-    await play(
-      ms,
-      (t) => {
-        const f = rollFrame(t, w, s.clientWidth, OFF)
-        p.style.clipPath = rollClip(w - f.hidden)
-        p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
-        s.scrollLeft = unrollScroll(f.scroll, target)
-      },
-      CALM.ease,
-    )
+    const r = bundleRadius(edge, w)
+    p.classList.add('rolling')
+    p.style.clipPath = rollClip(edge, r)
+    p.style.setProperty('--rod-dx', `${edge - w}px`)
+    p.style.setProperty('--bundle-r', `${r}px`)
+    p.style.setProperty('--bundle-o', String(bundleOpacity(edge, w)))
+    p.style.setProperty('--bundle-spin', `${spin}px`)
+  }
+  function clearRoll() {
+    const p = paper
+    if (!p) return
+    p.classList.remove('rolling')
     p.style.clipPath = ''
-    p.style.removeProperty('--rod-dx')
+    for (const k of ['--rod-dx', '--bundle-r', '--bundle-o', '--bundle-spin']) p.style.removeProperty(k)
+  }
+
+  /** eine Rollbewegung nach `plan` abspielen; `slow` streckt sie (Abschluss einer Einheit) */
+  function rollPlay(plan: RollPlan, ease: (t: number) => number, slow = 1): Promise<void> {
+    const { from, to, stop } = plan
+    drawRoll(from, 0)
+    return play(Math.round(plan.ms * slow * stop), (t) => {
+      const edge = from + (to - from) * ease(t * stop)
+      drawRoll(edge, edge - from)
+    }, (t) => t)
+  }
+
+  /** linker Rand des sichtbaren Ausschnitts auf dem Papier */
+  const viewLeft = (s: HTMLElement) => s.scrollLeft - OFF
+
+  /**
+   * neue Rolle aufrollen: Das Bild steht gleich an seinem Ziel (die gewählte Station in der Mitte), die geschlossene
+   * Rolle liegt am linken Rand und rollt nach rechts auf, bis das Papier endet oder das Bündel aus dem Bild gerollt ist
+   * (lib/path/roll.ts unrollPlan). So sieht man auf dem Handy wie auf dem iPad dieselbe ruhige Bewegung.
+   */
+  async function unroll(slow = 1) {
+    const s = strip
+    if (!s || !paper || !layout) return
+    s.scrollLeft = centerOn(focusX(sel), s.clientWidth, OFF)
+    momoHidden = true
+    await rollPlay(unrollPlan(layout.width, viewLeft(s), s.clientWidth), rollEase, slow)
+    clearRoll()
     momoHidden = false
     hopMomo()
   }
@@ -510,47 +554,44 @@
   /** Rolle ganz eingerollt hinstellen (Anfang von unroll), etwa bevor sie hereinkommt */
   function showRolled() {
     const s = strip
-    const p = paper
-    if (!s || !p || !layout) return
-    const w = layout.width
-    const f = rollFrame(0, w, s.clientWidth, OFF)
-    p.style.clipPath = rollClip(w - f.hidden)
-    p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
-    s.scrollLeft = f.scroll
+    if (!s || !layout) return
+    s.scrollLeft = centerOn(focusX(sel), s.clientWidth, OFF)
+    drawRoll(unrollPlan(layout.width, viewLeft(s), s.clientWidth).from, 0)
     momoHidden = true
   }
 
-  /** geschaffte Rolle einrollen: Der Stab fährt zurück nach links */
-  async function rollUp(ms: number, ease?: (t: number) => number) {
+  /** Rolle einrollen: Der Stab kommt vom rechten Bildrand und rollt bis an den linken (lib/path/roll.ts rollUpPlan) */
+  async function rollUp(ease: (t: number) => number = easeInOut, slow = 1) {
     const s = strip
-    const p = paper
-    if (!s || !p || !layout) return
-    const w = layout.width
-    await play(ms, (t) => {
-      const f = rollFrame(1 - t, w, s.clientWidth, OFF, 0.75)
-      p.style.clipPath = rollClip(w - f.hidden)
-      p.style.setProperty('--rod-dx', `${f.rod - (w - ROD_W)}px`)
-      s.scrollLeft = f.scroll
-    }, ease)
+    if (!s || !paper || !layout) return
+    await rollPlay(rollUpPlan(layout.width, viewLeft(s), s.clientWidth), ease, slow)
   }
 
-  /** Dauer des Aufrollens beim Wechsel von Hand (Pfeile, „Alle Rollen“, Bild auf/ab) */
-  const ROLL_SWITCH_MS = 700
+  /**
+   * Einrollen beim Wechsel von Hand: zügig und schneller werdend (wie Gehen in lib/motion.ts), damit die neue Rolle bald
+   * kommt
+   */
+  const ROLL_AWAY = 0.55
+  const rollAwayEase = (t: number) => t * t * (1.6 - 0.6 * t)
 
-  /** andere Rolle zeigen (aufrollen) */
+  /** andere Rolle zeigen: die offene einrollen, dann die neue aufrollen */
   async function switchTo(u: PathUnitSteps | undefined) {
     if (!u || busy || u.id === viewId) return
-    viewId = u.id
-    selId = null
-    momoFrom = null
-    await tick()
     if (reduce()) {
+      viewId = u.id
+      selId = null
+      momoFrom = null
+      await tick()
       strip?.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF) })
       return
     }
     busy = true
-    // beim Wechsel von Hand kurz (beim Abschluss einer Einheit länger, finale)
-    await unroll(ROLL_SWITCH_MS)
+    momoFrom = null
+    await rollUp(rollAwayEase, ROLL_AWAY)
+    viewId = u.id
+    selId = null
+    await tick()
+    await unroll()
     busy = false
   }
 
@@ -568,7 +609,7 @@
     await wait(120)
     // Der Stab läuft ungebremst in den Anschlag, sein Schwung geht auf den Bereich über: der gleitet aus und kommt am
     // äußersten Punkt zur Ruhe, sodass der Neuaufbau dort keinen Ruck macht.
-    await rollUp(620, easeInSine)
+    await rollUp(easeInSine, LEVEL_ROLL_UP)
     await document
       .querySelector<HTMLElement>('.learn')
       ?.animate([{ translate: '0 0' }, { translate: `${LEVEL_KICK}px 0` }], {
@@ -582,6 +623,8 @@
     go(to, { replace: true })
   }
 
+  /** Einrollen vor dem Stufenwechsel: zügig, damit der Anschlag Schwung hat */
+  const LEVEL_ROLL_UP = 0.75
   /** so weit (px) stößt der Anschlag des Stabs beim Einrollen den Bereich nach rechts */
   const LEVEL_KICK = 36
   /** Rückweg nach dem Stoß: weich, mit kaum sichtbarem Nachschwingen */
@@ -602,9 +645,12 @@
       .querySelector<HTMLElement>('.level-pill')
       ?.animate([{ scale: 0.8 }, { scale: 1 }], { duration: BOUNCY.ms, easing: cssEase(BOUNCY) })
     await wait(260)
-    await unroll(1000)
+    await unroll()
     busy = false
   }
+
+  /** Abschluss einer Einheit: Ein- und Aufrollen feierlicher als beim Wechsel von Hand */
+  const FINALE_SLOW = 1.3
 
   /** gerade geschaffte Einheit: Siegel aufdrücken, einrollen, nächste Rolle aufrollen */
   async function finale() {
@@ -629,12 +675,12 @@
     if (finaleNext) {
       momoFrom = null
       await wait(250)
-      await rollUp(1300)
+      await rollUp(easeInOut, FINALE_SLOW)
       viewId = finaleNext.id
       selId = null
       stampSeal = false
       await tick()
-      await unroll(1700)
+      await unroll(FINALE_SLOW)
     }
     busy = false
   }
@@ -1295,6 +1341,8 @@
             </svg>
             <span class="rod" aria-hidden="true"></span>
             <span class="rod end" aria-hidden="true"></span>
+            <!-- beim Auf- und Einrollen: das noch eingerollte Papier um den Stab (drawRoll) -->
+            <span class="bundle" aria-hidden="true"></span>
 
             <!-- Siegel der Einheit am Ende: Tipp zeigt die Kurzübersicht der Einheit -->
             <button
@@ -2398,6 +2446,34 @@
   .rod.end {
     left: calc(100% - 16px);
     translate: var(--rod-dx, 0px) 0;
+  }
+  /*
+   * Papier, das noch um den Stab gewickelt ist: ein Zylinder in Papierfarbe mit den Randstreifen oben und unten, so dick,
+   * wie noch Papier aufgerollt ist (--bundle-r), mit Fasern, die beim Rollen mitlaufen (--bundle-spin), und einem
+   * weichen Schatten auf das offene Papier. Der Stab selbst schaut nur oben und unten mit den Knäufen heraus.
+   */
+  .bundle {
+    display: none;
+    position: absolute;
+    z-index: 5;
+    top: -7px;
+    bottom: -7px;
+    left: calc(100% - 8px - var(--bundle-r, 8px));
+    width: calc(2 * var(--bundle-r, 8px));
+    translate: var(--rod-dx, 0px) 0;
+    opacity: var(--bundle-o, 1);
+    border-radius: 5px / 3px;
+    background:
+      linear-gradient(90deg, rgb(70 45 20 / 0.34), rgb(70 45 20 / 0.06) 22%, rgb(255 255 255 / 0.5) 38%, rgb(255 255 255 / 0) 55%, rgb(70 45 20 / 0.12) 78%, rgb(70 45 20 / 0.4)),
+      repeating-linear-gradient(90deg, rgb(90 60 30 / 0.07) 0 1px, transparent 1px 5px) var(--bundle-spin, 0px) 0 / 100% 100%,
+      linear-gradient(var(--paper-edge) 7px, var(--paper) 7px calc(100% - 7px), var(--paper-edge) calc(100% - 7px));
+    box-shadow:
+      -5px 0 9px -4px rgb(60 40 20 / 0.32),
+      inset 0 0 0 0.5px rgb(60 40 20 / 0.18);
+    pointer-events: none;
+  }
+  .paper:global(.rolling) .bundle {
+    display: block;
   }
   .rod::before,
   .rod::after {
