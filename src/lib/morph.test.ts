@@ -1,5 +1,18 @@
 import { describe, expect, it } from 'vitest'
-import { cornerRadius, fitIndex, shapeClosed, follow, funnelContent, funnelPath, funnelShape, funnelShapeFrom, GLASS, morphAt, morphStart, BUTTON_DIM } from './morph'
+import {
+  cornerRadius,
+  fitIndex,
+  shapeClosed,
+  follow,
+  funnelContent,
+  funnelPath,
+  funnelShape,
+  funnelShapeFrom,
+  GLASS,
+  morphAt,
+  morphStart,
+  BUTTON_DIM,
+} from './morph'
 
 const popup = { left: 200, top: 200, width: 400, height: 300 }
 
