@@ -16,6 +16,8 @@ import { springStep } from './path/drop'
 
 /** so weit (Seitenbreiten) dürfen die Seiten über die erste und letzte hinaus mitgehen, wenn der Tropfen überläuft */
 export const PAGER_OVER = 0.06
+/** so lange (ms) wartet ein Wechsel höchstens darauf, dass der Router die neue Seite zeigt */
+const SWITCH_MS = 1200
 
 /**
  * Angehobene Seiten: so viel kleiner, Spalt und Ecken (px); Inhalt zieht nach (Anteil des Abstands zur Kopfzeile,
@@ -99,7 +101,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   let liftGoal = 0
   let real = 0
   let goal: number | null = null
-  let switching: Promise<void> | null = null
+  /** Wechsel des Routers zu Reiter `to`, seit `since` (ms); fertig, sobald der Router ihn zeigt */
+  let switching: { to: number; since: number } | null = null
   let ending = false
   let frame = 0
   let last = 0
@@ -131,7 +134,9 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
       const at = rectOf(el)
       const z = getComputedStyle(el).zIndex
       const g = el.cloneNode(true) as HTMLElement
-      for (const x of [g, ...g.querySelectorAll('[id]')]) x.removeAttribute('id')
+      // Ids in SVG bleiben: Verläufe, Masken und <use> (Momo, Landschaft) verweisen darauf, und ist die echte Seite
+      // fort, fände die Kopie sie sonst nicht mehr
+      for (const x of [g, ...g.querySelectorAll('[id]')]) if (!x.closest('svg')) x.removeAttribute('id')
       g.dataset.ghost = ''
       g.setAttribute('aria-hidden', 'true')
       g.inert = true
@@ -147,7 +152,17 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
         pointerEvents: 'none',
         opacity: '',
       })
+      // Kopien merken sich nicht, wie weit gescrollt war (die Rolle stünde am Anfang statt bei Momo)
+      const from = [el, ...el.querySelectorAll('*')]
+      const scrolled = from.flatMap((x, i) => (x.scrollLeft || x.scrollTop ? [{ i, left: x.scrollLeft, top: x.scrollTop }] : []))
       shell!.append(g)
+      if (scrolled.length) {
+        const to = [g, ...g.querySelectorAll('*')]
+        for (const p of scrolled) {
+          to[p.i].scrollLeft = p.left
+          to[p.i].scrollTop = p.top
+        }
+      }
       return { el: g, at }
     })
     ghosts.set(index, list)
@@ -229,41 +244,47 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     for (const [i, list] of ghosts) for (const g of list) place(g.el, g.at, i, !shown.has(i) || (i === real && !switching))
   }
 
-  function run(now: number) {
-    const dt = Math.min(0.05, last ? (now - last) / 1000 : 1 / 60)
+  /** zeigt der Router schon die Seite, zu der gewechselt wird? Dann ist sie die echte (auch nach einem verspäteten Wechsel) */
+  function sync() {
+    const now = current()
+    if (switching && (now === switching.to || performance.now() - switching.since > SWITCH_MS)) switching = null
+    if (switching) return
+    if (now >= 0) real = now
+    // die echte Seite zeigt sich selbst, ihr Abbild würde sie doppeln
+    drop(real)
+  }
+
+  /** ein Schritt: Federn weiter, Wechsel nachhalten, Seiten setzen */
+  function step(now: number) {
+    const dt = Math.min(0.05, last ? Math.max(0, (now - last) / 1000) : 1 / 60)
     last = now
     ;({ x: trail, v: vtrail } = springStep(trail, vtrail, f, dt, SHEET.follow.response, SHEET.follow.bounce))
     ;({ x: lift, v: vlift } = springStep(lift, vlift, liftGoal, dt, SHEET.lift.response, SHEET.lift.bounce))
+    sync()
+    if (!switching) {
+      if (ending && goal !== null && goal !== real) switchTo(goal)
+      else if (!ending) need()
+    }
     layout()
+  }
+
+  function run(now: number) {
+    frame = 0
+    step(now)
     const calm =
       Math.abs(trail - f) < 0.001 && Math.abs(vtrail) < 0.01 && Math.abs(lift - liftGoal) < 0.002 && Math.abs(vlift) < 0.01
-    if (ending && calm) {
-      frame = 0
-      settle()
-      return
-    }
+    if (ending && calm && !switching && (goal === null || goal === real)) return settle()
     frame = requestAnimationFrame(run)
   }
   function wake() {
     if (frame) return
-    last = 0
     frame = requestAnimationFrame(run)
   }
 
   function switchTo(index: number) {
     keep(real)
-    const mine = go(index).then(() => {
-      if (switching !== mine) return
-      switching = null
-      real = current()
-      // die echte Seite zeigt jetzt, was das Abbild zeigte
-      drop(real)
-      layout()
-      if (ending) wake()
-      else need()
-    })
-    switching = mine
-    layout()
+    switching = { to: index, since: performance.now() }
+    void go(index).then(wake)
   }
 
   /** braucht die Lage eine Seite, die es weder echt noch als Abbild gibt, wird sie die echte */
@@ -273,8 +294,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   }
 
   function settle() {
-    if (switching || frame) return
-    if (goal !== null && goal !== real) return switchTo(goal)
+    cancelAnimationFrame(frame)
+    frame = 0
     for (const i of [...ghosts.keys()]) drop(i)
     for (const el of views()) {
       for (const p of ['translate', 'scale', 'clipPath', 'transformOrigin', 'opacity', 'visibility'] as const) el.style[p] = ''
@@ -288,7 +309,9 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     if (shell) shell.style.overflowX = ''
     on = false
     ending = false
+    switching = null
     goal = null
+    last = 0
   }
 
   return {
@@ -331,22 +354,18 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
       ending = false
       liftGoal = to
       f = Math.max(-PAGER_OVER, Math.min(count - 1 + PAGER_OVER, at))
-      need()
+      // im selben Bild wie der Tropfen setzen (nicht erst im nächsten Takt der eigenen Schleife)
+      step(performance.now())
       wake()
     },
     release(index) {
       if (!on) return
       goal = index
-      if (!switching && index !== real && ghosts.has(index)) switchTo(index)
+      if (!switching && index !== real) switchTo(index)
     },
     active: () => on,
     stop() {
-      cancelAnimationFrame(frame)
-      frame = 0
-      switching = null
-      goal = null
-      ending = true
-      settle()
+      if (on) settle()
     },
   }
 }
