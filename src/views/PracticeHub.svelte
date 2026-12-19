@@ -27,6 +27,7 @@
   import { dueSummary } from '../lib/memory'
   import { progress } from '../lib/progress.svelte'
   import { queueMomo } from '../lib/momo/momo.svelte'
+  import { inPreview } from '../lib/preview'
   import { go } from '../lib/router.svelte'
   import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
   import { MediaQuery } from 'svelte/reactivity'
@@ -50,8 +51,9 @@
   const due = $derived(summary.words + summary.sentences)
   const hasItems = $derived(progress.items.size > 0)
 
+  const preview = inPreview()
   $effect(() => {
-    if (!hasItems) return
+    if (!hasItems || preview) return
     return queueMomo(['ueben'], { spot: () => document.querySelector('.hub .review') })
   })
 

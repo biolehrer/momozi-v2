@@ -16,6 +16,7 @@
   import type { KeyboardLayout } from '../lib/lesson/ime'
   import { canVibrate } from '../lib/haptics'
   import { measureStorage } from '../lib/offline.svelte'
+  import { inPreview } from '../lib/preview'
   import { STRICT_LEVEL, type PinyinMode } from '../lib/pinyin/pinyin-mode'
   import { course } from '../lib/course.svelte'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin/pinyin-mode.svelte'
@@ -113,7 +114,10 @@
 
   /** belegter Platz für den Eintrag „Speicher verwalten“ (Seite views/Storage.svelte) */
   let used = $state<number | null>(null)
+  // (nicht für das Abbild, das die Menüleiste vorab aufbaut: Messen geht durch alle Zwischenspeicher)
+  const preview = inPreview()
   onMount(() => {
+    if (preview) return
     measureStorage()
       .then((u) => (used = u ? u.audio + u.dict + u.strokes + u.app : null))
       .catch(() => {})
