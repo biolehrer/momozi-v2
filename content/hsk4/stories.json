@@ -1627,6 +1627,960 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-st04",
+      "title": "Fünfzig Seiten",
+      "scene": "Lenas erster Arbeitstag. Sie will ihre Übersetzung ausdrucken.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st04-01",
+          "zh": "丽娜第一天上班，经理让她翻译五页介绍自行车的资料。",
+          "words": [
+            "丽娜|li4 na4",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "上班|shang4 ban1",
+            "经理|jing1 li3",
+            "让|rang4",
+            "她|ta1",
+            "翻译|fan1 yi4",
+            "五|wu3",
+            "页|ye4",
+            "介绍|jie4 shao4",
+            "自行车|zi4 xing2 che1",
+            "的|de5",
+            "资料|zi1 liao4"
+          ],
+          "spoken": "li4 na4/di4/yi1/tian1/shang4 ban1 , jing1 li3/rang4/ta1/fan1 yi4/wu3/ye4/jie4 shao4/zi4 xing2 che1/de5/zi1 liao4 .",
+          "de": "An ihrem ersten Arbeitstag soll Lena fünf Seiten Unterlagen über Fahrräder übersetzen.",
+          "lit": "Lena arbeitet den ersten Tag, der Manager lässt sie fünf Seiten Unterlagen übersetzen, die Fahrräder vorstellen."
+        },
+        {
+          "id": "h4-st04-02",
+          "zh": "下午三点，她翻译完了，又把资料仔细地看了一遍。",
+          "words": [
+            "下午|xia4 wu3",
+            "三|san1",
+            "点|dian3",
+            "她|ta1",
+            "翻译|fan1 yi4",
+            "完|wan2",
+            "了|le5",
+            "又|you4",
+            "把|ba3",
+            "资料|zi1 liao4",
+            "仔细|zi3 xi4",
+            "地|de5",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "xia4 wu3/san1/dian3 , ta1/fan1 yi4/wan2/le5 , you4/ba3/zi1 liao4/zi3 xi4/de5/kan4/le5/yi2/bian4 .",
+          "de": "Um drei Uhr nachmittags ist sie fertig und liest alles noch einmal sorgfältig durch.",
+          "lit": "Nachmittags um drei hat sie fertig übersetzt und die Unterlagen noch einmal sorgfältig (ganz) gelesen."
+        },
+        {
+          "id": "h4-st04-03",
+          "zh": "她想把翻译打印出来，给经理看看。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "把|ba3",
+            "翻译|fan1 yi4",
+            "打印|da3 yin4",
+            "出来|chu1 lai2",
+            "给|gei3",
+            "经理|jing1 li3",
+            "看看|kan4 kan5"
+          ],
+          "spoken": "ta1/xiang2/ba3/fan1 yi4/da3 yin4/chu1 lai5 , gei3/jing1 li3/kan4 kan5 .",
+          "de": "Sie will die Übersetzung ausdrucken und dem Chef zeigen.",
+          "lit": "Sie will die Übersetzung ausdrucken und dem Manager zum Anschauen geben."
+        },
+        {
+          "id": "h4-st04-04",
+          "para": true,
+          "zh": "可是八层的打印机一点儿也不动。",
+          "words": [
+            "可是|ke3 shi4",
+            "八|ba1",
+            "层|ceng2",
+            "的|de5",
+            "打印机|da3 yin4 ji1",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "动|dong4"
+          ],
+          "spoken": "ke3 shi4/ba1/ceng2/de5/da3 yin4 ji1/yi4 dian2 r5/ye3/bu2/dong4 .",
+          "de": "Aber der Drucker im siebten Stock rührt sich nicht.",
+          "lit": "Aber der Drucker im 8. Geschoss bewegt sich kein bisschen."
+        },
+        {
+          "id": "h4-st04-05",
+          "zh": "丽娜以为自己做错了，就又打印了一次、两次……一共打印了十次。",
+          "words": [
+            "丽娜|li4 na4",
+            "以为|yi3 wei2",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "错|cuo4",
+            "了|le5",
+            "就|jiu4",
+            "又|you4",
+            "打印|da3 yin4",
+            "了|le5",
+            "一|yi1",
+            "次|ci4",
+            "两|liang3",
+            "次|ci4",
+            "一共|yi2 gong4",
+            "打印|da3 yin4",
+            "了|le5",
+            "十|shi2",
+            "次|ci4"
+          ],
+          "spoken": "li4 na4/yi3 wei2/zi4 ji3/zuo4/cuo4/le5 , jiu4/you4/da3 yin4/le5/yi2/ci4 , liang3/ci4/yi2 gong4/da3 yin4/le5/shi2/ci4 .",
+          "de": "Lena glaubt, sie hat etwas falsch gemacht, und druckt noch einmal, zweimal … insgesamt zehnmal.",
+          "lit": "Lena glaubt (irrtümlich), sie hat es falsch gemacht, und druckt noch einmal, zweimal … insgesamt hat sie zehnmal gedruckt."
+        },
+        {
+          "id": "h4-st04-06",
+          "zh": "老李过来把打印机检查了一下，说打印机没有问题。",
+          "words": [
+            "老|lao3",
+            "李|li3",
+            "过来|guo4 lai2",
+            "把|ba3",
+            "打印机|da3 yin4 ji1",
+            "检查|jian3 cha2",
+            "了|le5",
+            "一下|yi2 xia4",
+            "说|shuo1",
+            "打印机|da3 yin4 ji1",
+            "没有|mei2 you3",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "lao2/li3/guo4 lai5/ba2/da3 yin4 ji1/jian3 cha2/le5/yi2 xia4 , shuo1/da3 yin4 ji1/mei2 you3/wen4 ti2 .",
+          "de": "Lao Li kommt, sieht sich den Drucker kurz an und sagt, der Drucker ist in Ordnung.",
+          "lit": "Lao Li kommt herüber, überprüft den Drucker kurz und sagt, der Drucker hat kein Problem."
+        },
+        {
+          "id": "h4-st04-07",
+          "zh": "他又看了看丽娜的电脑，发现她的电脑一直在用三层会议室的打印机。",
+          "words": [
+            "他|ta1",
+            "又|you4",
+            "看了看|kan4 le5 kan4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "电脑|dian4 nao3",
+            "发现|fa1 xian4",
+            "她|ta1",
+            "的|de5",
+            "电脑|dian4 nao3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "用|yong4",
+            "三|san1",
+            "层|ceng2",
+            "会议|hui4 yi4",
+            "室|shi4",
+            "的|de5",
+            "打印机|da3 yin4 ji1"
+          ],
+          "spoken": "ta1/you4/kan4 le5 kan4/li4 na4/de5/dian4 nao3 , fa1 xian4/ta1/de5/dian4 nao3/yi4 zhi2/zai4/yong4/san1/ceng2/hui4 yi4/shi4/de5/da3 yin4 ji1 .",
+          "de": "Dann schaut er sich Lenas Computer an und entdeckt, dass er die ganze Zeit den Drucker im Sitzungsraum im zweiten Stock benutzt.",
+          "lit": "Er schaut sich auch Lenas Computer an und entdeckt, dass ihr Computer die ganze Zeit den Drucker des Sitzungsraums im 3. Geschoss benutzt."
+        },
+        {
+          "id": "h4-st04-08",
+          "para": true,
+          "zh": "丽娜赶紧往三层跑。",
+          "words": [
+            "丽娜|li4 na4",
+            "赶紧|gan3 jin3",
+            "往|wang3",
+            "三|san1",
+            "层|ceng2",
+            "跑|pao3"
+          ],
+          "spoken": "li4 na4/gan2 jin2/wang3/san1/ceng2/pao3 .",
+          "de": "Lena läuft sofort hinunter in den zweiten Stock.",
+          "lit": "Lena rennt schnell zum 3. Geschoss."
+        },
+        {
+          "id": "h4-st04-09",
+          "zh": "会议室里，经理正在跟大家开会，大家都站着。",
+          "words": [
+            "会议|hui4 yi4",
+            "室|shi4",
+            "里|li3",
+            "经理|jing1 li3",
+            "正在|zheng4 zai4",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "开会|kai1 hui4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "站|zhan4",
+            "着|zhe5"
+          ],
+          "spoken": "hui4 yi4/shi4/li5 , jing1 li3/zheng4 zai4/gen1/da4 jia1/kai1 hui4 , da4 jia1/dou1/zhan4/zhe5 .",
+          "de": "Im Sitzungsraum hat der Chef gerade eine Sitzung mit allen, und alle stehen.",
+          "lit": "Im Sitzungsraum hat der Manager gerade mit allen eine Sitzung, alle stehen."
+        },
+        {
+          "id": "h4-st04-10",
+          "zh": "打印机旁边已经有五十页纸了。",
+          "words": [
+            "打印机|da3 yin4 ji1",
+            "旁边|pang2 bian1",
+            "已经|yi3 jing1",
+            "有|you3",
+            "五|wu3",
+            "十|shi2",
+            "页|ye4",
+            "纸|zhi3",
+            "了|le5"
+          ],
+          "spoken": "da3 yin4 ji1/pang2 bian1/yi3 jing1/you2/wu3/shi2/ye4/zhi3/le5 .",
+          "de": "Neben dem Drucker liegen schon fünfzig Seiten.",
+          "lit": "Neben dem Drucker gibt es schon fünfzig Seiten Papier."
+        },
+        {
+          "id": "h4-st04-11",
+          "zh": "经理手里拿着一页，看得很认真。",
+          "words": [
+            "经理|jing1 li3",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "一|yi1",
+            "页|ye4",
+            "看|kan4",
+            "得|de5",
+            "很|hen3",
+            "认真|ren4 zhen1"
+          ],
+          "spoken": "jing1 li2/shou3/li5/na2/zhe5/yi2/ye4 , kan4/de5/hen3/ren4 zhen1 .",
+          "de": "Der Chef hat eine Seite in der Hand und liest aufmerksam.",
+          "lit": "Der Manager hält eine Seite in der Hand und liest sehr gewissenhaft."
+        },
+        {
+          "id": "h4-st04-12",
+          "para": true,
+          "zh": "丽娜很不好意思，说自己太粗心了。",
+          "words": [
+            "丽娜|li4 na4",
+            "很|hen3",
+            "不好意思|bu4 hao3 yi4 si5",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "太|tai4",
+            "粗心|cu1 xin1",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/hen3/bu4 hao3 yi4 si5 , shuo1/zi4 ji3/tai4/cu1 xin1/le5 .",
+          "de": "Lena ist das sehr peinlich, und sie sagt, sie war zu unachtsam.",
+          "lit": "Lena ist sehr verlegen und sagt, sie selbst war zu unachtsam."
+        },
+        {
+          "id": "h4-st04-13",
+          "zh": "经理笑了，说她翻译得很准确，不过打印一次就可以了。",
+          "words": [
+            "经理|jing1 li3",
+            "笑|xiao4",
+            "了|le5",
+            "说|shuo1",
+            "她|ta1",
+            "翻译|fan1 yi4",
+            "得|de5",
+            "很|hen3",
+            "准确|zhun3 que4",
+            "不过|bu2 guo4",
+            "打印|da3 yin4",
+            "一|yi1",
+            "次|ci4",
+            "就|jiu4",
+            "可以|ke3 yi3",
+            "了|le5"
+          ],
+          "spoken": "jing1 li3/xiao4/le5 , shuo1/ta1/fan1 yi4/de5/hen2/zhun3 que4 , bu2 guo4/da3 yin4/yi2/ci4/jiu4/ke2 yi3/le5 .",
+          "de": "Der Chef lacht und sagt, sie hat sehr genau übersetzt, aber einmal drucken hätte gereicht.",
+          "lit": "Der Manager hat gelacht und gesagt, sie übersetzt sehr genau, aber einmal drucken genügt."
+        },
+        {
+          "id": "h4-st04-14",
+          "zh": "然后，他把这些纸给了会议室里的每一个人。",
+          "words": [
+            "然后|ran2 hou4",
+            "他|ta1",
+            "把|ba3",
+            "这些|zhe4 xie1",
+            "纸|zhi3",
+            "给|gei3",
+            "了|le5",
+            "会议|hui4 yi4",
+            "室|shi4",
+            "里|li3",
+            "的|de5",
+            "每|mei3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2"
+          ],
+          "spoken": "ran2 hou4 , ta1/ba3/zhe4 xie1/zhi2/gei3/le5/hui4 yi4/shi4/li5/de5/mei3/yi2/ge5/ren2 .",
+          "de": "Dann verteilt er die Blätter an alle im Sitzungsraum.",
+          "lit": "Danach hat er diese Blätter jedem einzelnen im Sitzungsraum gegeben."
+        },
+        {
+          "id": "h4-st04-15",
+          "zh": "这样，丽娜第一天上班，公司里很多人就都看过她的翻译了。",
+          "words": [
+            "这样|zhe4 yang4",
+            "丽娜|li4 na4",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "上班|shang4 ban1",
+            "公司|gong1 si1",
+            "里|li3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "就|jiu4",
+            "都|dou1",
+            "看|kan4",
+            "过|guo5",
+            "她|ta1",
+            "的|de5",
+            "翻译|fan1 yi4",
+            "了|le5"
+          ],
+          "spoken": "zhe4 yang4 , li4 na4/di4/yi1/tian1/shang4 ban1 , gong1 si1/li5/hen3/duo1/ren2/jiu4/dou1/kan4/guo5/ta1/de5/fan1 yi4/le5 .",
+          "de": "So haben schon an Lenas erstem Arbeitstag viele in der Firma ihre Übersetzung gelesen.",
+          "lit": "So haben am ersten Tag, an dem Lena arbeitet, schon viele Leute in der Firma ihre Übersetzung gelesen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was soll Lena übersetzen?",
+          "options": [
+            "fünf Seiten über Fahrräder",
+            "fünfzig Seiten über Fahrräder",
+            "einen Brief an den Chef"
+          ],
+          "answer": 0,
+          "at": "h4-st04-01"
+        },
+        {
+          "q": "Was passiert, als Lena drucken will?",
+          "options": [
+            "Der Drucker im siebten Stock rührt sich nicht.",
+            "Der Drucker druckt alles falsch.",
+            "Lao Li benutzt gerade den Drucker."
+          ],
+          "answer": 0,
+          "at": "h4-st04-04"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st04-05",
+          "q": {
+            "id": "h4-st04-q1",
+            "zh": "丽娜一共打印了几次？",
+            "words": [
+              "丽娜|li4 na4",
+              "一共|yi2 gong4",
+              "打印|da3 yin4",
+              "了|le5",
+              "几|ji3",
+              "次|ci4"
+            ],
+            "spoken": "li4 na4/yi2 gong4/da3 yin4/le5/ji3/ci4 ?",
+            "de": "Wie oft hat Lena insgesamt gedruckt?"
+          },
+          "options": [
+            {
+              "id": "h4-st04-q1a",
+              "zh": "十次。",
+              "words": [
+                "十|shi2",
+                "次|ci4"
+              ],
+              "spoken": "shi2/ci4 .",
+              "de": "Zehnmal."
+            },
+            {
+              "id": "h4-st04-q1b",
+              "zh": "五次。",
+              "words": [
+                "五|wu3",
+                "次|ci4"
+              ],
+              "spoken": "wu3/ci4 .",
+              "de": "Fünfmal."
+            },
+            {
+              "id": "h4-st04-q1c",
+              "zh": "两次。",
+              "words": [
+                "两|liang3",
+                "次|ci4"
+              ],
+              "spoken": "liang3/ci4 .",
+              "de": "Zweimal."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was entdeckt Lao Li?",
+          "options": [
+            "Lenas Computer druckt im Sitzungsraum.",
+            "Der Drucker ist kaputt.",
+            "Lena hat kein Papier."
+          ],
+          "answer": 0,
+          "at": "h4-st04-07"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st04-13",
+          "gap": 8,
+          "wrong": [
+            "粗心|cu1 xin1",
+            "紧张|jin3 zhang1"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st04-08",
+            "h4-st04-09",
+            "h4-st04-10",
+            "h4-st04-11"
+          ]
+        },
+        {
+          "q": "Was macht der Chef mit den fünfzig Seiten?",
+          "options": [
+            "Er verteilt sie an alle in der Sitzung.",
+            "Er wirft sie weg.",
+            "Er gibt sie Lena zurück."
+          ],
+          "answer": 0,
+          "at": "h4-st04-14"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st04-12",
+          "at": "h4-st04-15",
+          "q": {
+            "id": "h4-st04-q2",
+            "zh": "经理觉得丽娜的翻译怎么样？",
+            "words": [
+              "经理|jing1 li3",
+              "觉得|jue2 de5",
+              "丽娜|li4 na4",
+              "的|de5",
+              "翻译|fan1 yi4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "jing1 li3/jue2 de5/li4 na4/de5/fan1 yi4/zen3 me5 yang4 ?",
+            "de": "Was hält der Chef von Lenas Übersetzung?"
+          },
+          "options": [
+            {
+              "id": "h4-st04-q2a",
+              "zh": "翻译得很准确。",
+              "words": [
+                "翻译|fan1 yi4",
+                "得|de5",
+                "很|hen3",
+                "准确|zhun3 que4"
+              ],
+              "spoken": "fan1 yi4/de5/hen2/zhun3 que4 .",
+              "de": "Sie ist sehr genau übersetzt."
+            },
+            {
+              "id": "h4-st04-q2b",
+              "zh": "错误太多。",
+              "words": [
+                "错误|cuo4 wu4",
+                "太|tai4",
+                "多|duo1"
+              ],
+              "spoken": "cuo4 wu4/tai4/duo1 .",
+              "de": "Es sind zu viele Fehler darin."
+            },
+            {
+              "id": "h4-st04-q2c",
+              "zh": "翻译得太慢。",
+              "words": [
+                "翻译|fan1 yi4",
+                "得|de5",
+                "太|tai4",
+                "慢|man4"
+              ],
+              "spoken": "fan1 yi4/de5/tai4/man4 .",
+              "de": "Sie hat zu langsam übersetzt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "打印机|da3 yin4 ji1",
+            "准确|zhun3 que4",
+            "粗心|cu1 xin1",
+            "资料|zi1 liao4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-st21",
+      "title": "Deutsch gesucht",
+      "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h4-st21-01",
+          "look": "title",
+          "zh": "招聘德语翻译",
+          "words": [
+            "招聘|zhao1 pin4",
+            "德语|de2 yu3",
+            "翻译|fan1 yi4"
+          ],
+          "spoken": "zhao1 pin4/de2 yu3/fan1 yi4",
+          "de": "Wir suchen: Übersetzer/in für Deutsch",
+          "lit": "Deutsch-Übersetzer gesucht"
+        },
+        {
+          "id": "h4-st21-02",
+          "zh": "我们是一家自行车公司，在北京已经有二十多年了。",
+          "words": [
+            "我们|wo3 men5",
+            "是|shi4",
+            "一|yi1",
+            "家|jia1",
+            "自行车|zi4 xing2 che1",
+            "公司|gong1 si1",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "已经|yi3 jing1",
+            "有|you3",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "wo3 men5/shi4/yi4/jia1/zi4 xing2 che1/gong1 si1 , zai4/bei3 jing1/yi3 jing1/you3/er4/shi2/duo1/nian2/le5 .",
+          "de": "Wir sind eine Fahrradfirma und seit über zwanzig Jahren in Peking.",
+          "lit": "Wir sind eine Fahrradfirma, in Peking gibt es uns schon über zwanzig Jahre."
+        },
+        {
+          "id": "h4-st21-03",
+          "zh": "今年，我们要把自行车卖到德国去，所以要找一个德语翻译。",
+          "words": [
+            "今年|jin1 nian2",
+            "我们|wo3 men5",
+            "要|yao4",
+            "把|ba3",
+            "自行车|zi4 xing2 che1",
+            "卖|mai4",
+            "到|dao4",
+            "德国|de2 guo2",
+            "去|qu4",
+            "所以|suo3 yi3",
+            "要|yao4",
+            "找|zhao3",
+            "一|yi1",
+            "个|ge4",
+            "德语|de2 yu3",
+            "翻译|fan1 yi4"
+          ],
+          "spoken": "jin1 nian2 , wo3 men5/yao4/ba3/zi4 xing2 che1/mai4/dao4/de2 guo2/qu4 , suo2 yi3/yao4/zhao3/yi2/ge5/de2 yu3/fan1 yi4 .",
+          "de": "Dieses Jahr wollen wir unsere Fahrräder auch nach Deutschland verkaufen und suchen deshalb jemanden, der Deutsch übersetzt.",
+          "lit": "Dieses Jahr wollen wir Fahrräder nach Deutschland verkaufen, darum wollen wir einen Deutsch-Übersetzer finden."
+        },
+        {
+          "id": "h4-st21-04",
+          "para": true,
+          "zh": "要求：德语和汉语都要好。大学生也可以来应聘。",
+          "words": [
+            "要求|yao1 qiu2",
+            "德语|de2 yu3",
+            "和|he2",
+            "汉语|han4 yu3",
+            "都|dou1",
+            "要|yao4",
+            "好|hao3",
+            "大学生|da4 xue2 sheng1",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "来|lai2",
+            "应聘|ying4 pin4"
+          ],
+          "spoken": "yao1 qiu2 : de2 yu3/he2/han4 yu3/dou1/yao4/hao3 . da4 xue2 sheng1/ye2/ke2 yi3/lai2/ying4 pin4 .",
+          "de": "Anforderungen: gutes Deutsch und Chinesisch. Auch Studierende können sich bewerben.",
+          "lit": "Anforderung: Deutsch und Chinesisch müssen beide gut sein. Studenten können sich auch bewerben."
+        },
+        {
+          "id": "h4-st21-05",
+          "zh": "工作时间：每个星期至少两个下午。",
+          "words": [
+            "工作|gong1 zuo4",
+            "时间|shi2 jian1",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "至少|zhi4 shao3",
+            "两|liang3",
+            "个|ge4",
+            "下午|xia4 wu3"
+          ],
+          "spoken": "gong1 zuo4/shi2 jian1 : mei3/ge5/xing1 qi1/zhi4 shao2/liang3/ge5/xia4 wu3 .",
+          "de": "Arbeitszeit: mindestens zwei Nachmittage pro Woche.",
+          "lit": "Arbeitszeit: jede Woche mindestens zwei Nachmittage."
+        },
+        {
+          "id": "h4-st21-06",
+          "zh": "工资：一个小时一百元。",
+          "words": [
+            "工资|gong1 zi1",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "一|yi1",
+            "百|bai3",
+            "元|yuan2"
+          ],
+          "spoken": "gong1 zi1 : yi2/ge5/xiao3 shi2/yi4/bai3/yuan2 .",
+          "de": "Lohn: hundert Yuan pro Stunde.",
+          "lit": "Lohn: eine Stunde hundert Yuan."
+        },
+        {
+          "id": "h4-st21-07",
+          "zh": "地点：公司在地铁站旁边，离几个大学都不远。",
+          "words": [
+            "地点|di4 dian3",
+            "公司|gong1 si1",
+            "在|zai4",
+            "地铁|di4 tie3",
+            "站|zhan4",
+            "旁边|pang2 bian1",
+            "离|li2",
+            "几|ji3",
+            "个|ge4",
+            "大学|da4 xue2",
+            "都|dou1",
+            "不|bu4",
+            "远|yuan3"
+          ],
+          "spoken": "di4 dian3 : gong1 si1/zai4/di4 tie3/zhan4/pang2 bian1 , li2/ji3/ge5/da4 xue2/dou1/bu4/yuan3 .",
+          "de": "Ort: Die Firma liegt neben einer U-Bahn-Station, nicht weit von mehreren Unis.",
+          "lit": "Ort: Die Firma ist neben der U-Bahn-Station, von einigen Universitäten nicht weit."
+        },
+        {
+          "id": "h4-st21-08",
+          "para": true,
+          "zh": "有兴趣的同学，请在三月十号以前给我们发邮件，介绍一下自己。",
+          "words": [
+            "有|you3",
+            "兴趣|xing4 qu4",
+            "的|de5",
+            "同学|tong2 xue2",
+            "请|qing3",
+            "在|zai4",
+            "三|san1",
+            "月|yue4",
+            "十|shi2",
+            "号|hao4",
+            "以前|yi3 qian2",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "邮件|you2 jian4",
+            "介绍|jie4 shao4",
+            "一下|yi2 xia4",
+            "自己|zi4 ji3"
+          ],
+          "spoken": "you3/xing4 qu4/de5/tong2 xue2 , qing3/zai4/san1/yue4/shi2/hao4/yi3 qian2/gei2/wo3 men5/fa1/you2 jian4 , jie4 shao4/yi2 xia4/zi4 ji3 .",
+          "de": "Wer Interesse hat, schickt uns bitte bis zum 10. März eine E-Mail und stellt sich kurz vor.",
+          "lit": "Studenten mit Interesse, bitte schickt uns vor dem 10. März eine E-Mail und stellt euch kurz vor."
+        },
+        {
+          "id": "h4-st21-09",
+          "zh": "留学生请先问一下学校，学校同意了才可以来打工。",
+          "words": [
+            "留学生|liu2 xue2 sheng1",
+            "请|qing3",
+            "先|xian1",
+            "问|wen4",
+            "一下|yi2 xia4",
+            "学校|xue2 xiao4",
+            "学校|xue2 xiao4",
+            "同意|tong2 yi4",
+            "了|le5",
+            "才|cai2",
+            "可以|ke3 yi3",
+            "来|lai2",
+            "打工|da3 gong1"
+          ],
+          "spoken": "liu2 xue2 sheng1/qing3/xian1/wen4/yi2 xia4/xue2 xiao4 , xue2 xiao4/tong2 yi4/le5/cai2/ke2 yi3/lai2/da3 gong1 .",
+          "de": "Auslandsstudierende fragen bitte zuerst ihre Uni; erst wenn die Uni zustimmt, dürfen sie bei uns jobben.",
+          "lit": "Auslandsstudenten fragen bitte zuerst kurz die Schule; erst wenn die Schule zugestimmt hat, dürfen sie zum Jobben kommen."
+        },
+        {
+          "id": "h4-st21-10",
+          "zh": "有问题，请找刘先生。",
+          "words": [
+            "有|you3",
+            "问题|wen4 ti2",
+            "请|qing3",
+            "找|zhao3",
+            "刘|liu2",
+            "先生|xian1 sheng5"
+          ],
+          "spoken": "you3/wen4 ti2 , qing2/zhao3/liu2/xian1 sheng5 .",
+          "de": "Bei Fragen wenden Sie sich bitte an Herrn Liu.",
+          "lit": "Bei Problemen bitte Herrn Liu suchen."
+        },
+        {
+          "id": "h4-st21-11",
+          "look": "sign",
+          "zh": "公司办公室",
+          "words": [
+            "公司|gong1 si1",
+            "办公室|ban4 gong1 shi4"
+          ],
+          "spoken": "gong1 si1/ban4 gong1 shi4",
+          "de": "Büro der Firma"
+        },
+        {
+          "id": "h4-st21-12",
+          "look": "sign",
+          "zh": "三月二号",
+          "words": [
+            "三|san1",
+            "月|yue4",
+            "二|er4",
+            "号|hao4"
+          ],
+          "spoken": "san1/yue4/er4/hao4",
+          "de": "2. März"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was für eine Firma sucht hier?",
+          "options": [
+            "eine Fahrradfirma",
+            "ein Café",
+            "eine Uni"
+          ],
+          "answer": 0,
+          "at": "h4-st21-02"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st21-02",
+          "at": "h4-st21-03",
+          "q": {
+            "id": "h4-st21-q1",
+            "zh": "公司为什么要找德语翻译？",
+            "words": [
+              "公司|gong1 si1",
+              "为什么|wei4 shen2 me5",
+              "要|yao4",
+              "找|zhao3",
+              "德语|de2 yu3",
+              "翻译|fan1 yi4"
+            ],
+            "spoken": "gong1 si1/wei4 shen2 me5/yao4/zhao3/de2 yu3/fan1 yi4 ?",
+            "de": "Warum sucht die Firma jemanden, der Deutsch übersetzt?"
+          },
+          "options": [
+            {
+              "id": "h4-st21-q1a",
+              "zh": "他们要把自行车卖到德国去。",
+              "words": [
+                "他们|ta1 men5",
+                "要|yao4",
+                "把|ba3",
+                "自行车|zi4 xing2 che1",
+                "卖|mai4",
+                "到|dao4",
+                "德国|de2 guo2",
+                "去|qu4"
+              ],
+              "spoken": "ta1 men5/yao4/ba3/zi4 xing2 che1/mai4/dao4/de2 guo2/qu4 .",
+              "de": "Sie wollen Fahrräder nach Deutschland verkaufen."
+            },
+            {
+              "id": "h4-st21-q1b",
+              "zh": "经理想学德语。",
+              "words": [
+                "经理|jing1 li3",
+                "想|xiang3",
+                "学|xue2",
+                "德语|de2 yu3"
+              ],
+              "spoken": "jing1 li2/xiang3/xue2/de2 yu3 .",
+              "de": "Der Chef will Deutsch lernen."
+            },
+            {
+              "id": "h4-st21-q1c",
+              "zh": "公司要搬到德国去。",
+              "words": [
+                "公司|gong1 si1",
+                "要|yao4",
+                "搬|ban1",
+                "到|dao4",
+                "德国|de2 guo2",
+                "去|qu4"
+              ],
+              "spoken": "gong1 si1/yao4/ban1/dao4/de2 guo2/qu4 .",
+              "de": "Die Firma zieht nach Deutschland um."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer kann sich bewerben?",
+          "options": [
+            "auch Studierende",
+            "nur Leute mit Doktortitel",
+            "nur Deutsche"
+          ],
+          "answer": 0,
+          "at": "h4-st21-04"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st21-05",
+          "gap": 5,
+          "wrong": [
+            "首先|shou3 xian1",
+            "直接|zhi2 jie1"
+          ]
+        },
+        {
+          "q": "Wie viel verdient man?",
+          "options": [
+            "hundert Yuan pro Stunde",
+            "hundert Yuan pro Tag",
+            "zwanzig Yuan pro Stunde"
+          ],
+          "answer": 0,
+          "at": "h4-st21-06"
+        },
+        {
+          "q": "Bis wann soll man eine E-Mail schicken?",
+          "options": [
+            "bis zum 10. März",
+            "bis zum 2. März",
+            "bis zum Frühlingsfest"
+          ],
+          "answer": 0,
+          "at": "h4-st21-08"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st21-09",
+          "q": {
+            "id": "h4-st21-q2",
+            "zh": "留学生要先做什么？",
+            "words": [
+              "留学生|liu2 xue2 sheng1",
+              "要|yao4",
+              "先|xian1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "liu2 xue2 sheng1/yao4/xian1/zuo4/shen2 me5 ?",
+            "de": "Was müssen Auslandsstudierende zuerst tun?"
+          },
+          "options": [
+            {
+              "id": "h4-st21-q2a",
+              "zh": "先问一下学校。",
+              "words": [
+                "先|xian1",
+                "问|wen4",
+                "一下|yi2 xia4",
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "xian1/wen4/yi2 xia4/xue2 xiao4 .",
+              "de": "Zuerst die Uni fragen."
+            },
+            {
+              "id": "h4-st21-q2b",
+              "zh": "先给刘先生打电话。",
+              "words": [
+                "先|xian1",
+                "给|gei3",
+                "刘|liu2",
+                "先生|xian1 sheng5",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "xian1/gei3/liu2/xian1 sheng5/da3 dian4 hua4 .",
+              "de": "Zuerst Herrn Liu anrufen."
+            },
+            {
+              "id": "h4-st21-q2c",
+              "zh": "先去德国。",
+              "words": [
+                "先|xian1",
+                "去|qu4",
+                "德国|de2 guo2"
+              ],
+              "spoken": "xian1/qu4/de2 guo2 .",
+              "de": "Zuerst nach Deutschland fahren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "An wen wendet man sich mit Fragen?",
+          "options": [
+            "an Herrn Liu",
+            "an den Chef",
+            "an die Uni"
+          ],
+          "answer": 0,
+          "at": "h4-st21-10"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "招聘|zhao1 pin4",
+            "应聘|ying4 pin4",
+            "工资|gong1 zi1",
+            "至少|zhi4 shao3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

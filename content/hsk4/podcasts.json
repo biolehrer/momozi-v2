@@ -2312,6 +2312,695 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc04",
+      "title": "Strenger als der Chef",
+      "scene": "Nach einem langen Tag mit Überstunden kommt Haoran spät zum Podcast.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc04-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。今天浩然来得有点儿晚，我等了他半个小时。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "浩然|hao4 ran2",
+            "来|lai2",
+            "得|de5",
+            "有点儿|you3 dian3 r5",
+            "晚|wan3",
+            "我|wo3",
+            "等|deng3",
+            "了|le5",
+            "他|ta1",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . jin1 tian1/hao4 ran2/lai2/de5/you2 dian2 r5/wan3 , wo2/deng3/le5/ta1/ban4/ge5/xiao3 shi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Haoran ist heute etwas spät dran, ich habe eine halbe Stunde auf ihn gewartet.",
+          "lit": "Hallo alle! Ich bin Xinyi. Heute ist Haoran etwas spät gekommen, ich habe eine halbe Stunde auf ihn gewartet."
+        },
+        {
+          "id": "h4-pc04-02",
+          "who": "haoran",
+          "zh": "对不起，我是浩然。这个星期我们每天都加班，我困死了。",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "加班|jia1 ban1",
+            "我|wo3",
+            "困|kun4",
+            "死|si3",
+            "了|le5"
+          ],
+          "spoken": "dui4 bu5 qi3 , wo3/shi4/hao4 ran2 . zhe4 ge5/xing1 qi1/wo3 men5/mei3/tian1/dou1/jia1 ban1 , wo3/kun4/si3/le5 .",
+          "de": "Entschuldigung, ich bin Haoran. Diese Woche machen wir jeden Tag Überstunden, ich bin todmüde.",
+          "lit": "Entschuldigung, ich bin Haoran. Diese Woche machen wir jeden Tag Überstunden, ich bin müde zum Sterben."
+        },
+        {
+          "id": "h4-pc04-03",
+          "who": "xinyi",
+          "zh": "为什么这么忙？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "这么|zhe4 me5",
+            "忙|mang2"
+          ],
+          "spoken": "wei4 shen2 me5/zhe4 me5/mang2 ?",
+          "de": "Warum ist so viel los?",
+          "lit": "Warum so beschäftigt?"
+        },
+        {
+          "id": "h4-pc04-04",
+          "who": "haoran",
+          "zh": "下个星期德国的客人要来。我是负责人，资料都得我们部门准备。",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "德国|de2 guo2",
+            "的|de5",
+            "客人|ke4 ren2",
+            "要|yao4",
+            "来|lai2",
+            "我|wo3",
+            "是|shi4",
+            "负责人|fu4 ze2 ren2",
+            "资料|zi1 liao4",
+            "都|dou1",
+            "得|dei3",
+            "我们|wo3 men5",
+            "部门|bu4 men2",
+            "准备|zhun3 bei4"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/de2 guo2/de5/ke4 ren2/yao4/lai2 . wo3/shi4/fu4 ze2 ren2 , zi1 liao4/dou1/dei2/wo3 men5/bu4 men2/zhun3 bei4 .",
+          "de": "Nächste Woche kommen die Gäste aus Deutschland. Ich bin der Verantwortliche, und unsere Abteilung muss alle Unterlagen vorbereiten.",
+          "lit": "Nächste Woche wollen die deutschen Gäste kommen. Ich bin der Verantwortliche, die Unterlagen muss alle unsere Abteilung vorbereiten."
+        },
+        {
+          "id": "h4-pc04-05",
+          "who": "xinyi",
+          "zh": "丽娜不是也在你们公司打工吗？她也加班吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "不|bu4",
+            "是|shi4",
+            "也|ye3",
+            "在|zai4",
+            "你们|ni3 men5",
+            "公司|gong1 si1",
+            "打工|da3 gong1",
+            "吗|ma5",
+            "她|ta1",
+            "也|ye3",
+            "加班|jia1 ban1",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4/bu2/shi4/ye3/zai4/ni3 men5/gong1 si1/da3 gong1/ma5 ? ta1/ye3/jia1 ban1/ma5 ?",
+          "de": "Jobbt Lena nicht auch bei euch? Macht sie auch Überstunden?",
+          "lit": "Jobbt Lena nicht auch in eurer Firma? Macht sie auch Überstunden?"
+        },
+        {
+          "id": "h4-pc04-06",
+          "who": "haoran",
+          "zh": "她不加班。经理说她是学生，学习最重要，六点就让她下班。",
+          "words": [
+            "她|ta1",
+            "不|bu4",
+            "加班|jia1 ban1",
+            "经理|jing1 li3",
+            "说|shuo1",
+            "她|ta1",
+            "是|shi4",
+            "学生|xue2 sheng1",
+            "学习|xue2 xi2",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "六|liu4",
+            "点|dian3",
+            "就|jiu4",
+            "让|rang4",
+            "她|ta1",
+            "下班|xia4 ban1"
+          ],
+          "spoken": "ta1/bu4/jia1 ban1 . jing1 li3/shuo1/ta1/shi4/xue2 sheng1 , xue2 xi2/zui4/zhong4 yao4 , liu4/dian3/jiu4/rang4/ta1/xia4 ban1 .",
+          "de": "Sie macht keine Überstunden. Der Chef sagt, sie ist Studentin und das Studium geht vor, und schickt sie um sechs nach Hause.",
+          "lit": "Sie macht keine Überstunden. Der Manager sagt, sie ist Studentin, Lernen ist am wichtigsten, um sechs lässt er sie schon Feierabend machen."
+        },
+        {
+          "id": "h4-pc04-07",
+          "who": "xinyi",
+          "zh": "那她在公司一定很舒服吧？",
+          "words": [
+            "那|na4",
+            "她|ta1",
+            "在|zai4",
+            "公司|gong1 si1",
+            "一定|yi2 ding4",
+            "很|hen3",
+            "舒服|shu1 fu5",
+            "吧|ba5"
+          ],
+          "spoken": "na4/ta1/zai4/gong1 si1/yi2 ding4/hen3/shu1 fu5/ba5 ?",
+          "de": "Dann hat sie es in der Firma bestimmt ganz bequem, oder?",
+          "lit": "Dann ist es für sie in der Firma bestimmt sehr bequem?"
+        },
+        {
+          "id": "h4-pc04-08",
+          "who": "haoran",
+          "zh": "舒服？她在公司比经理还严格！",
+          "words": [
+            "舒服|shu1 fu5",
+            "她|ta1",
+            "在|zai4",
+            "公司|gong1 si1",
+            "比|bi3",
+            "经理|jing1 li3",
+            "还|hai2",
+            "严格|yan2 ge2"
+          ],
+          "spoken": "shu1 fu5 ? ta1/zai4/gong1 si1/bi3/jing1 li3/hai2/yan2 ge2 !",
+          "de": "Bequem? In der Firma ist sie strenger als der Chef!",
+          "lit": "Bequem? In der Firma ist sie noch strenger als der Manager!"
+        },
+        {
+          "id": "h4-pc04-09",
+          "who": "xinyi",
+          "zh": "怎么严格？",
+          "words": [
+            "怎么|zen3 me5",
+            "严格|yan2 ge2"
+          ],
+          "spoken": "zen3 me5/yan2 ge2 ?",
+          "de": "Wie streng denn?",
+          "lit": "Wie streng?"
+        },
+        {
+          "id": "h4-pc04-10",
+          "who": "haoran",
+          "zh": "她要的资料，我一定要按时给她，晚十分钟都不行。",
+          "words": [
+            "她|ta1",
+            "要|yao4",
+            "的|de5",
+            "资料|zi1 liao4",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "按时|an4 shi2",
+            "给|gei3",
+            "她|ta1",
+            "晚|wan3",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "都|dou1",
+            "不行|bu4 xing2"
+          ],
+          "spoken": "ta1/yao4/de5/zi1 liao4 , wo3/yi2 ding4/yao4/an4 shi2/gei3/ta1 , wan3/shi2/fen1 zhong1/dou1/bu4 xing2 .",
+          "de": "Die Unterlagen, die sie braucht, muss ich ihr pünktlich zum Termin geben, nicht mal zehn Minuten später.",
+          "lit": "Die Unterlagen, die sie will, muss ich ihr unbedingt zur festgesetzten Zeit geben, zehn Minuten später geht auch nicht."
+        },
+        {
+          "id": "h4-pc04-11",
+          "who": "xinyi",
+          "zh": "你们不是好朋友吗？",
+          "words": [
+            "你们|ni3 men5",
+            "不|bu4",
+            "是|shi4",
+            "好|hao3",
+            "朋友|peng2 you5",
+            "吗|ma5"
+          ],
+          "spoken": "ni3 men5/bu2/shi4/hao3/peng2 you5/ma5 ?",
+          "de": "Ihr seid doch gute Freunde?",
+          "lit": "Seid ihr nicht gute Freunde?"
+        },
+        {
+          "id": "h4-pc04-12",
+          "who": "haoran",
+          "zh": "她说，工作是工作，朋友是朋友。在公司，她叫我“刘先生”。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "工作|gong1 zuo4",
+            "是|shi4",
+            "工作|gong1 zuo4",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "朋友|peng2 you5",
+            "在|zai4",
+            "公司|gong1 si1",
+            "她|ta1",
+            "叫|jiao4",
+            "我|wo3",
+            "刘|liu2",
+            "先生|xian1 sheng5"
+          ],
+          "spoken": "ta1/shuo1 , gong1 zuo4/shi4/gong1 zuo4 , peng2 you5/shi4/peng2 you5 . zai4/gong1 si1 , ta1/jiao4/wo3/liu2/xian1 sheng5 .",
+          "de": "Sie sagt, Arbeit ist Arbeit und Freunde sind Freunde. In der Firma nennt sie mich „Herr Liu“.",
+          "lit": "Sie sagt, Arbeit ist Arbeit, Freunde sind Freunde. In der Firma nennt sie mich „Herr Liu“."
+        },
+        {
+          "id": "h4-pc04-13",
+          "who": "xinyi",
+          "zh": "刘先生？那下班以后呢？",
+          "words": [
+            "刘|liu2",
+            "先生|xian1 sheng5",
+            "那|na4",
+            "下班|xia4 ban1",
+            "以后|yi3 hou4",
+            "呢|ne5"
+          ],
+          "spoken": "liu2/xian1 sheng5 ? na4/xia4 ban1/yi3 hou4/ne5 ?",
+          "de": "Herr Liu? Und nach Feierabend?",
+          "lit": "Herr Liu? Und nach Feierabend?"
+        },
+        {
+          "id": "h4-pc04-14",
+          "who": "haoran",
+          "zh": "下班以前，她每天都给我买一大包包子，还给老李买一杯咖啡。",
+          "words": [
+            "下班|xia4 ban1",
+            "以前|yi3 qian2",
+            "她|ta1",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "给|gei3",
+            "我|wo3",
+            "买|mai3",
+            "一|yi1",
+            "大|da4",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "还|hai2",
+            "给|gei3",
+            "老|lao3",
+            "李|li3",
+            "买|mai3",
+            "一|yi1",
+            "杯|bei1",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "xia4 ban1/yi3 qian2 , ta1/mei3/tian1/dou1/gei2/wo2/mai3/yi2/da4/bao1/bao1 zi5 , hai2/gei2/lao2/li2/mai3/yi4/bei1/ka1 fei1 .",
+          "de": "Bevor sie geht, kauft sie mir jeden Tag eine große Tüte Baozi und Lao Li einen Kaffee.",
+          "lit": "Vor Feierabend kauft sie mir jeden Tag ein großes Paket Baozi und kauft Lao Li noch eine Tasse Kaffee."
+        },
+        {
+          "id": "h4-pc04-15",
+          "who": "xinyi",
+          "zh": "你看，她还是你的好朋友。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "她|ta1",
+            "还是|hai2 shi5",
+            "你|ni3",
+            "的|de5",
+            "好|hao3",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "ni3/kan4 , ta1/hai2 shi5/ni3/de5/hao3/peng2 you5 .",
+          "de": "Siehst du, sie ist doch deine gute Freundin.",
+          "lit": "Schau, sie ist immer noch deine gute Freundin."
+        },
+        {
+          "id": "h4-pc04-16",
+          "who": "haoran",
+          "zh": "对。可是经理每天看见包子，都说我的女朋友对我真好。",
+          "words": [
+            "对|dui4",
+            "可是|ke3 shi4",
+            "经理|jing1 li3",
+            "每|mei3",
+            "天|tian1",
+            "看见|kan4 jian4",
+            "包子|bao1 zi5",
+            "都|dou1",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "对|dui4",
+            "我|wo3",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "dui4 . ke3 shi4/jing1 li2/mei3/tian1/kan4 jian4/bao1 zi5 , dou1/shuo1/wo3/de5/nv3 peng2 you5/dui4/wo3/zhen1/hao3 .",
+          "de": "Ja. Aber jeden Tag, wenn der Chef die Baozi sieht, sagt er, meine Freundin ist wirklich lieb zu mir.",
+          "lit": "Richtig. Aber jeden Tag, wenn der Manager die Baozi sieht, sagt er, meine feste Freundin ist wirklich gut zu mir."
+        },
+        {
+          "id": "h4-pc04-17",
+          "who": "xinyi",
+          "zh": "你没告诉他，你们只是朋友吗？",
+          "words": [
+            "你|ni3",
+            "没|mei2",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "你们|ni3 men5",
+            "只是|zhi3 shi4",
+            "朋友|peng2 you5",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/mei2/gao4 su5/ta1 , ni3 men5/zhi3 shi4/peng2 you5/ma5 ?",
+          "de": "Hast du ihm nicht gesagt, dass ihr nur befreundet seid?",
+          "lit": "Hast du ihm nicht gesagt, dass ihr nur Freunde seid?"
+        },
+        {
+          "id": "h4-pc04-18",
+          "who": "haoran",
+          "zh": "说了十次了。他每次都说：“明白，明白。”",
+          "words": [
+            "说|shuo1",
+            "了|le5",
+            "十|shi2",
+            "次|ci4",
+            "了|le5",
+            "他|ta1",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "说|shuo1",
+            "明白|ming2 bai5",
+            "明白|ming2 bai5"
+          ],
+          "spoken": "shuo1/le5/shi2/ci4/le5 . ta1/mei3/ci4/dou1/shuo1 : ming2 bai5 , ming2 bai5 .",
+          "de": "Zehnmal hab ich es ihm gesagt. Jedes Mal sagt er: „Verstehe, verstehe.“",
+          "lit": "Ich habe es zehnmal gesagt. Er sagt jedes Mal: „Verstanden, verstanden.“"
+        },
+        {
+          "id": "h4-pc04-19",
+          "who": "xinyi",
+          "zh": "那他明白了吗？",
+          "words": [
+            "那|na4",
+            "他|ta1",
+            "明白|ming2 bai5",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "na4/ta1/ming2 bai5/le5/ma5 ?",
+          "de": "Und, hat er es verstanden?",
+          "lit": "Hat er es dann verstanden?"
+        },
+        {
+          "id": "h4-pc04-20",
+          "who": "haoran",
+          "zh": "没有。昨天他还说，别让你女朋友加班。",
+          "words": [
+            "没有|mei2 you3",
+            "昨天|zuo2 tian1",
+            "他|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "别|bie2",
+            "让|rang4",
+            "你|ni3",
+            "女朋友|nv3 peng2 you5",
+            "加班|jia1 ban1"
+          ],
+          "spoken": "mei2 you3 . zuo2 tian1/ta1/hai2/shuo1 , bie2/rang4/ni2/nv3 peng2 you5/jia1 ban1 .",
+          "de": "Nein. Gestern hat er sogar gesagt, ich soll meine Freundin keine Überstunden machen lassen.",
+          "lit": "Nein. Gestern hat er noch gesagt, lass deine feste Freundin keine Überstunden machen."
+        },
+        {
+          "id": "h4-pc04-21",
+          "who": "xinyi",
+          "zh": "所以丽娜六点就下班了！",
+          "words": [
+            "所以|suo3 yi3",
+            "丽娜|li4 na4",
+            "六|liu4",
+            "点|dian3",
+            "就|jiu4",
+            "下班|xia4 ban1",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi3/li4 na4/liu4/dian3/jiu4/xia4 ban1/le5 !",
+          "de": "Deshalb geht Lena also schon um sechs!",
+          "lit": "Darum hat Lena um sechs schon Feierabend!"
+        },
+        {
+          "id": "h4-pc04-22",
+          "who": "haoran",
+          "zh": "对，所以我每天十点才下班。好了，今天就到这儿，我得回家睡觉了。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "十|shi2",
+            "点|dian3",
+            "才|cai2",
+            "下班|xia4 ban1",
+            "好|hao3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "我|wo3",
+            "得|dei3",
+            "回|hui2",
+            "家|jia1",
+            "睡觉|shui4 jiao4",
+            "了|le5"
+          ],
+          "spoken": "dui4 , suo2 yi2/wo2/mei3/tian1/shi2/dian3/cai2/xia4 ban1 . hao3/le5 , jin1 tian1/jiu4/dao4/zhe4 r5 , wo2/dei3/hui2/jia1/shui4 jiao4/le5 .",
+          "de": "Genau, und deshalb habe ich jeden Tag erst um zehn Feierabend. So, das war es für heute, ich muss nach Hause und schlafen.",
+          "lit": "Richtig, darum habe ich jeden Tag erst um zehn Feierabend. Gut, heute bis hierher, ich muss nach Hause gehen und schlafen."
+        },
+        {
+          "id": "h4-pc04-23",
+          "who": "xinyi",
+          "zh": "别在椅子上睡！大家再见！",
+          "words": [
+            "别|bie2",
+            "在|zai4",
+            "椅子|yi3 zi5",
+            "上|shang4",
+            "睡|shui4",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "bie2/zai4/yi3 zi5/shang5/shui4 ! da4 jia1/zai4 jian4 !",
+          "de": "Schlaf nicht auf dem Stuhl ein! Tschüss zusammen!",
+          "lit": "Schlaf nicht auf dem Stuhl! Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Haoran heute so müde?",
+          "options": [
+            "Er macht die ganze Woche Überstunden.",
+            "Er hat die ganze Nacht Baozi gegessen.",
+            "Er war gestern in Hamburg."
+          ],
+          "answer": 0,
+          "at": "h4-pc04-02"
+        },
+        {
+          "type": "zh",
+          "at": "h4-pc04-04",
+          "q": {
+            "id": "h4-pc04-q1",
+            "zh": "下个星期谁要来公司？",
+            "words": [
+              "下|xia4",
+              "个|ge4",
+              "星期|xing1 qi1",
+              "谁|shei2",
+              "要|yao4",
+              "来|lai2",
+              "公司|gong1 si1"
+            ],
+            "spoken": "xia4/ge5/xing1 qi1/shei2/yao4/lai2/gong1 si1 ?",
+            "de": "Wer kommt nächste Woche in die Firma?"
+          },
+          "options": [
+            {
+              "id": "h4-pc04-q1a",
+              "zh": "德国的客人。",
+              "words": [
+                "德国|de2 guo2",
+                "的|de5",
+                "客人|ke4 ren2"
+              ],
+              "spoken": "de2 guo2/de5/ke4 ren2 .",
+              "de": "Die Gäste aus Deutschland."
+            },
+            {
+              "id": "h4-pc04-q1b",
+              "zh": "丽娜的父母。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "父母|fu4 mu3"
+              ],
+              "spoken": "li4 na4/de5/fu4 mu3 .",
+              "de": "Lenas Eltern."
+            },
+            {
+              "id": "h4-pc04-q1c",
+              "zh": "浩然的妈妈。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "hao4 ran2/de5/ma1 ma5 .",
+              "de": "Haorans Mutter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h4-pc04-06"
+        },
+        {
+          "q": "Wie ist Lena laut Haoran in der Firma?",
+          "options": [
+            "strenger als der Chef",
+            "oft zu spät",
+            "sehr still"
+          ],
+          "answer": 0,
+          "at": "h4-pc04-08"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc04-10",
+          "gap": 7,
+          "wrong": [
+            "辛苦|xin1 ku3",
+            "困|kun4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc04-02",
+            "h4-pc04-08",
+            "h4-pc04-12",
+            "h4-pc04-14"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc04-10",
+          "at": "h4-pc04-12",
+          "q": {
+            "id": "h4-pc04-q2",
+            "zh": "在公司，丽娜叫浩然什么？",
+            "words": [
+              "在|zai4",
+              "公司|gong1 si1",
+              "丽娜|li4 na4",
+              "叫|jiao4",
+              "浩然|hao4 ran2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zai4/gong1 si1 , li4 na4/jiao4/hao4 ran2/shen2 me5 ?",
+            "de": "Wie nennt Lena Haoran in der Firma?"
+          },
+          "options": [
+            {
+              "id": "h4-pc04-q2a",
+              "zh": "刘先生。",
+              "words": [
+                "刘|liu2",
+                "先生|xian1 sheng5"
+              ],
+              "spoken": "liu2/xian1 sheng5 .",
+              "de": "Herr Liu."
+            },
+            {
+              "id": "h4-pc04-q2b",
+              "zh": "小刘。",
+              "words": [
+                "小|xiao3",
+                "刘|liu2"
+              ],
+              "spoken": "xiao3/liu2 .",
+              "de": "Xiao Liu."
+            },
+            {
+              "id": "h4-pc04-q2c",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt der Chef jeden Tag, wenn er die Baozi sieht?",
+          "options": [
+            "Haorans Freundin ist lieb zu ihm.",
+            "Haoran soll weniger essen.",
+            "Er möchte auch Baozi."
+          ],
+          "answer": 0,
+          "at": "h4-pc04-16"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc04-17",
+            "h4-pc04-18",
+            "h4-pc04-19",
+            "h4-pc04-20"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "加班|jia1 ban1",
+            "负责人|fu4 ze2 ren2",
+            "部门|bu4 men2",
+            "困|kun4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

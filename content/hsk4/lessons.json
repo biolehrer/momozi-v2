@@ -3230,6 +3230,1223 @@
           "after": "h4-l14"
         }
       ]
+    },
+    {
+      "id": "h4-u04",
+      "title": "Übersetzen in Haorans Firma",
+      "icon": "translate",
+      "goal": "Du lernst, über Nebenjob, Bewerbung und Büroarbeit zu sprechen, Stärken und Schwächen zu nennen und Fehler zu klären.",
+      "lessons": [
+        {
+          "id": "h4-l15",
+          "title": "Stellenanzeigen",
+          "goal": "Du kannst über Nebenjobs, Lohn und Stellenanzeigen sprechen und mit 不过 einschränken.",
+          "scene": "Zurück in Peking sucht Lena einen Nebenjob und liest Stellenanzeigen.",
+          "kind": "neu",
+          "words": [
+            "打工|da3 gong1",
+            "赚|zhuan4",
+            "收入|shou1 ru4",
+            "招聘|zhao1 pin4",
+            "信息|xin4 xi1",
+            "翻译|fan1 yi4",
+            "单位|dan1 wei4",
+            "职业|zhi2 ye4",
+            "应聘|ying4 pin4",
+            "工资|gong1 zi1",
+            "至少|zhi4 shao3",
+            "不过|bu2 guo4"
+          ],
+          "grammar": [
+            "h4-g60"
+          ],
+          "sentences": [
+            "h4-l15-s01",
+            "h4-l15-s02",
+            "h4-l15-s03",
+            "h4-l15-s04",
+            "h4-l15-s09",
+            "h4-l15-s10",
+            "h4-l15-s11",
+            "h4-l15-s12",
+            "h4-l15-s16",
+            "h4-l15-s17",
+            "h4-l15-s18",
+            "h4-l15-s19",
+            "h4-l15-s23",
+            "h4-l15-s24",
+            "h4-l15-s25",
+            "h4-l15-s26",
+            "h4-l15-s31",
+            "h4-l15-s32",
+            "h4-l15-s33",
+            "h4-l15-s34"
+          ],
+          "practice": [
+            "h4-l15-s05",
+            "h4-l15-s06",
+            "h4-l15-s07",
+            "h4-l15-s08",
+            "h4-l15-s13",
+            "h4-l15-s14",
+            "h4-l15-s15",
+            "h4-l15-s20",
+            "h4-l15-s21",
+            "h4-l15-s22",
+            "h4-l15-s27",
+            "h4-l15-s28",
+            "h4-l15-s29",
+            "h4-l15-s30",
+            "h4-l15-s35",
+            "h4-l15-s36",
+            "h4-l15-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l15-v01",
+            "h4-l15-v02",
+            "h4-l15-v04",
+            "h4-l15-v03"
+          ],
+          "write": [
+            "广播|guang3 bo1",
+            "推迟|tui1 chi2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l15-s24",
+              "gap": 6,
+              "wrong": [
+                "否则|fou3 ze2",
+                "首先|shou3 xian1"
+              ]
+            },
+            {
+              "s": "h4-l15-s16",
+              "gap": 6,
+              "wrong": [
+                "收入|shou1 ru4",
+                "信息|xin4 xi1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "打工|da3 gong1",
+                "赚|zhuan4",
+                "收入|shou1 ru4"
+              ],
+              "sentences": [
+                "h4-l15-s01",
+                "h4-l15-s02",
+                "h4-l15-s03",
+                "h4-l15-s04"
+              ],
+              "practice": [
+                "h4-l15-s05",
+                "h4-l15-s06",
+                "h4-l15-s07",
+                "h4-l15-s08"
+              ],
+              "variants": [
+                "h4-l15-v01"
+              ]
+            },
+            {
+              "words": [
+                "招聘|zhao1 pin4",
+                "信息|xin4 xi1",
+                "翻译|fan1 yi4"
+              ],
+              "sentences": [
+                "h4-l15-s09",
+                "h4-l15-s10",
+                "h4-l15-s11",
+                "h4-l15-s12"
+              ],
+              "practice": [
+                "h4-l15-s13",
+                "h4-l15-s14",
+                "h4-l15-s15"
+              ],
+              "variants": [
+                "h4-l15-v02"
+              ]
+            },
+            {
+              "words": [
+                "单位|dan1 wei4",
+                "职业|zhi2 ye4",
+                "应聘|ying4 pin4",
+                "工资|gong1 zi1"
+              ],
+              "sentences": [
+                "h4-l15-s16",
+                "h4-l15-s17",
+                "h4-l15-s18",
+                "h4-l15-s19"
+              ],
+              "practice": [
+                "h4-l15-s20",
+                "h4-l15-s21",
+                "h4-l15-s22",
+                "h4-l15-s27"
+              ]
+            },
+            {
+              "words": [
+                "至少|zhi4 shao3",
+                "不过|bu2 guo4"
+              ],
+              "grammar": [
+                "h4-g60"
+              ],
+              "sentences": [
+                "h4-l15-s23",
+                "h4-l15-s24",
+                "h4-l15-s25",
+                "h4-l15-s26"
+              ],
+              "practice": [
+                "h4-l15-s28",
+                "h4-l15-s29",
+                "h4-l15-s30"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l15-s31",
+                "h4-l15-s32",
+                "h4-l15-s33",
+                "h4-l15-s34"
+              ],
+              "practice": [
+                "h4-l15-s35",
+                "h4-l15-s36",
+                "h4-l15-s37"
+              ],
+              "variants": [
+                "h4-l15-v04",
+                "h4-l15-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st21",
+          "title": "Deutsch gesucht",
+          "goal": "Du liest eine Stellenanzeige und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l16",
+          "title": "Das Vorstellungsgespräch",
+          "goal": "Du kannst über Erfahrung, Stärken und Schwächen sprechen und mit 在 … 方面 einen Bereich nennen.",
+          "scene": "Lena hat ein Vorstellungsgespräch als Übersetzerin in Haorans Firma.",
+          "kind": "neu",
+          "words": [
+            "面试|mian4 shi4",
+            "紧张|jin3 zhang1",
+            "自信|zi4 xin4",
+            "经验|jing1 yan4",
+            "能力|neng2 li4",
+            "流利|liu2 li4",
+            "优点|you1 dian3",
+            "缺点|que1 dian3",
+            "诚实|cheng2 shi2",
+            "性格|xing4 ge2",
+            "符合|fu2 he2",
+            "博士|bo2 shi4"
+          ],
+          "grammar": [
+            "h4-g61",
+            "h4-g62"
+          ],
+          "sentences": [
+            "h4-l16-s01",
+            "h4-l16-s02",
+            "h4-l16-s03",
+            "h4-l16-s04",
+            "h4-l16-s08",
+            "h4-l16-s09",
+            "h4-l16-s10",
+            "h4-l16-s11",
+            "h4-l16-s12",
+            "h4-l16-s16",
+            "h4-l16-s17",
+            "h4-l16-s18",
+            "h4-l16-s19",
+            "h4-l16-s23",
+            "h4-l16-s24",
+            "h4-l16-s25",
+            "h4-l16-s26",
+            "h4-l16-s30",
+            "h4-l16-s31",
+            "h4-l16-s32"
+          ],
+          "practice": [
+            "h4-l16-s05",
+            "h4-l16-s06",
+            "h4-l16-s07",
+            "h4-l16-s13",
+            "h4-l16-s14",
+            "h4-l16-s15",
+            "h4-l16-s20",
+            "h4-l16-s21",
+            "h4-l16-s22",
+            "h4-l16-s27",
+            "h4-l16-s28",
+            "h4-l16-s29",
+            "h4-l16-s33",
+            "h4-l16-s34",
+            "h4-l16-s35",
+            "h4-l16-s36"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l16-v01",
+            "h4-l16-v03",
+            "h4-l16-v04",
+            "h4-l16-v02"
+          ],
+          "write": [
+            "通知|tong1 zhi1",
+            "禁止|jin4 zhi3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l16-s02",
+              "gap": 4,
+              "wrong": [
+                "咸|xian2",
+                "轻|qing1"
+              ]
+            },
+            {
+              "s": "h4-l16-s23",
+              "gap": 3,
+              "wrong": [
+                "经验|jing1 yan4",
+                "缺点|que1 dian3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "面试|mian4 shi4",
+                "紧张|jin3 zhang1",
+                "自信|zi4 xin4"
+              ],
+              "sentences": [
+                "h4-l16-s01",
+                "h4-l16-s02",
+                "h4-l16-s03",
+                "h4-l16-s04"
+              ],
+              "practice": [
+                "h4-l16-s05",
+                "h4-l16-s06",
+                "h4-l16-s07"
+              ],
+              "variants": [
+                "h4-l16-v01"
+              ]
+            },
+            {
+              "words": [
+                "经验|jing1 yan4",
+                "能力|neng2 li4",
+                "流利|liu2 li4"
+              ],
+              "grammar": [
+                "h4-g61"
+              ],
+              "sentences": [
+                "h4-l16-s08",
+                "h4-l16-s09",
+                "h4-l16-s10",
+                "h4-l16-s11",
+                "h4-l16-s12"
+              ],
+              "practice": [
+                "h4-l16-s13",
+                "h4-l16-s14",
+                "h4-l16-s15"
+              ]
+            },
+            {
+              "words": [
+                "优点|you1 dian3",
+                "缺点|que1 dian3",
+                "诚实|cheng2 shi2",
+                "性格|xing4 ge2"
+              ],
+              "sentences": [
+                "h4-l16-s16",
+                "h4-l16-s17",
+                "h4-l16-s18",
+                "h4-l16-s19"
+              ],
+              "practice": [
+                "h4-l16-s20",
+                "h4-l16-s21",
+                "h4-l16-s22"
+              ],
+              "variants": [
+                "h4-l16-v03"
+              ]
+            },
+            {
+              "words": [
+                "符合|fu2 he2",
+                "博士|bo2 shi4"
+              ],
+              "grammar": [
+                "h4-g62"
+              ],
+              "sentences": [
+                "h4-l16-s23",
+                "h4-l16-s24",
+                "h4-l16-s25",
+                "h4-l16-s26"
+              ],
+              "practice": [
+                "h4-l16-s27",
+                "h4-l16-s28",
+                "h4-l16-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l16-s30",
+                "h4-l16-s31",
+                "h4-l16-s32"
+              ],
+              "practice": [
+                "h4-l16-s33",
+                "h4-l16-s34",
+                "h4-l16-s35",
+                "h4-l16-s36"
+              ],
+              "variants": [
+                "h4-l16-v04",
+                "h4-l16-v02"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv04",
+          "title": "Nur Freunde",
+          "goal": "Du spielst Lena im Vorstellungsgespräch bei Haorans Chef.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l17",
+          "title": "Erster Arbeitstag",
+          "goal": "Du kannst über Dokumente, Drucker und genaues Arbeiten sprechen und sagen, wie oft man etwas tut.",
+          "scene": "Lenas erster Tag im Büro: Sie übersetzt Dokumente und kämpft mit dem Drucker.",
+          "kind": "neu",
+          "words": [
+            "办公|ban4 gong1",
+            "文件|wen2 jian4",
+            "资料|zi1 liao4",
+            "打印|da3 yin4",
+            "打印机|da3 yin4 ji1",
+            "复印|fu4 yin4",
+            "词语|ci2 yu3",
+            "准确|zhun3 que4",
+            "以内|yi3 nei4",
+            "仔细|zi3 xi4",
+            "粗心|cu1 xin1",
+            "错误|cuo4 wu4"
+          ],
+          "grammar": [
+            "h4-g63"
+          ],
+          "sentences": [
+            "h4-l17-s01",
+            "h4-l17-s02",
+            "h4-l17-s03",
+            "h4-l17-s04",
+            "h4-l17-s05",
+            "h4-l17-s09",
+            "h4-l17-s10",
+            "h4-l17-s11",
+            "h4-l17-s12",
+            "h4-l17-s16",
+            "h4-l17-s17",
+            "h4-l17-s18",
+            "h4-l17-s19",
+            "h4-l17-s23",
+            "h4-l17-s24",
+            "h4-l17-s25",
+            "h4-l17-s26",
+            "h4-l17-s30",
+            "h4-l17-s31",
+            "h4-l17-s32",
+            "h4-l17-s36",
+            "h4-l17-s37"
+          ],
+          "practice": [
+            "h4-l17-s06",
+            "h4-l17-s07",
+            "h4-l17-s08",
+            "h4-l17-s13",
+            "h4-l17-s14",
+            "h4-l17-s15",
+            "h4-l17-s20",
+            "h4-l17-s21",
+            "h4-l17-s22",
+            "h4-l17-s27",
+            "h4-l17-s28",
+            "h4-l17-s29",
+            "h4-l17-s33",
+            "h4-l17-s34",
+            "h4-l17-s35",
+            "h4-l17-s41",
+            "h4-l17-s38",
+            "h4-l17-s39",
+            "h4-l17-s40",
+            "h4-l17-s42",
+            "h4-l17-s43",
+            "h4-l17-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l17-v01",
+            "h4-l17-v02",
+            "h4-l17-v03",
+            "h4-l17-v04"
+          ],
+          "drills": [
+            {
+              "s": "h4-l17-s10",
+              "gap": 1,
+              "wrong": [
+                "资料|zi1 liao4",
+                "收入|shou1 ru4"
+              ]
+            },
+            {
+              "s": "h4-l17-s16",
+              "gap": 2,
+              "wrong": [
+                "打印机|da3 yin4 ji1",
+                "办公|ban4 gong1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "办公|ban4 gong1",
+                "文件|wen2 jian4",
+                "资料|zi1 liao4"
+              ],
+              "sentences": [
+                "h4-l17-s01",
+                "h4-l17-s02",
+                "h4-l17-s03",
+                "h4-l17-s04",
+                "h4-l17-s05"
+              ],
+              "practice": [
+                "h4-l17-s06",
+                "h4-l17-s07",
+                "h4-l17-s08"
+              ],
+              "variants": [
+                "h4-l17-v01"
+              ]
+            },
+            {
+              "words": [
+                "打印|da3 yin4",
+                "打印机|da3 yin4 ji1",
+                "复印|fu4 yin4"
+              ],
+              "sentences": [
+                "h4-l17-s09",
+                "h4-l17-s10",
+                "h4-l17-s11",
+                "h4-l17-s12"
+              ],
+              "practice": [
+                "h4-l17-s13",
+                "h4-l17-s14",
+                "h4-l17-s15"
+              ],
+              "variants": [
+                "h4-l17-v02"
+              ]
+            },
+            {
+              "words": [
+                "词语|ci2 yu3",
+                "准确|zhun3 que4",
+                "以内|yi3 nei4"
+              ],
+              "sentences": [
+                "h4-l17-s16",
+                "h4-l17-s17",
+                "h4-l17-s18",
+                "h4-l17-s19"
+              ],
+              "practice": [
+                "h4-l17-s20",
+                "h4-l17-s21",
+                "h4-l17-s22"
+              ],
+              "variants": [
+                "h4-l17-v03"
+              ]
+            },
+            {
+              "words": [
+                "仔细|zi3 xi4"
+              ],
+              "grammar": [
+                "h4-g63"
+              ],
+              "sentences": [
+                "h4-l17-s23",
+                "h4-l17-s24",
+                "h4-l17-s25",
+                "h4-l17-s26"
+              ],
+              "practice": [
+                "h4-l17-s27",
+                "h4-l17-s28",
+                "h4-l17-s29"
+              ]
+            },
+            {
+              "words": [
+                "粗心|cu1 xin1",
+                "错误|cuo4 wu4"
+              ],
+              "sentences": [
+                "h4-l17-s30",
+                "h4-l17-s31",
+                "h4-l17-s32"
+              ],
+              "practice": [
+                "h4-l17-s33",
+                "h4-l17-s34",
+                "h4-l17-s35",
+                "h4-l17-s41"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l17-s36",
+                "h4-l17-s37"
+              ],
+              "practice": [
+                "h4-l17-s38",
+                "h4-l17-s39",
+                "h4-l17-s40",
+                "h4-l17-s42",
+                "h4-l17-s43",
+                "h4-l17-s44"
+              ],
+              "variants": [
+                "h4-l17-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st04",
+          "title": "Fünfzig Seiten",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr04",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Stellenanzeigen“, „Das Vorstellungsgespräch“ und „Erster Arbeitstag“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l18",
+          "title": "Viel zu tun",
+          "goal": "Du kannst über Aufgaben, Überstunden und Druck sprechen, Termine nennen und zwei Dinge auseinanderhalten.",
+          "scene": "Vor einem wichtigen Termin muss das ganze Team länger bleiben.",
+          "kind": "neu",
+          "words": [
+            "任务|ren4 wu5",
+            "部门|bu4 men2",
+            "负责|fu4 ze2",
+            "负责人|fu4 ze2 ren2",
+            "加班|jia1 ban1",
+            "辛苦|xin1 ku3",
+            "困|kun4",
+            "按时|an4 shi2",
+            "准时|zhun3 shi2",
+            "已|yi3",
+            "压力|ya1 li4",
+            "责任|ze2 ren4"
+          ],
+          "grammar": [
+            "h4-g64",
+            "h4-g65"
+          ],
+          "sentences": [
+            "h4-l18-s01",
+            "h4-l18-s02",
+            "h4-l18-s03",
+            "h4-l18-s04",
+            "h4-l18-s09",
+            "h4-l18-s10",
+            "h4-l18-s11",
+            "h4-l18-s12",
+            "h4-l18-s16",
+            "h4-l18-s17",
+            "h4-l18-s18",
+            "h4-l18-s19",
+            "h4-l18-s23",
+            "h4-l18-s24",
+            "h4-l18-s25",
+            "h4-l18-s26",
+            "h4-l18-s30",
+            "h4-l18-s31",
+            "h4-l18-s32",
+            "h4-l18-s33",
+            "h4-l18-s35",
+            "h4-l18-s36",
+            "h4-l18-s37"
+          ],
+          "practice": [
+            "h4-l18-s05",
+            "h4-l18-s06",
+            "h4-l18-s07",
+            "h4-l18-s08",
+            "h4-l18-s13",
+            "h4-l18-s14",
+            "h4-l18-s15",
+            "h4-l18-s20",
+            "h4-l18-s21",
+            "h4-l18-s22",
+            "h4-l18-s27",
+            "h4-l18-s28",
+            "h4-l18-s29",
+            "h4-l18-s34",
+            "h4-l18-s41",
+            "h4-l18-s42",
+            "h4-l18-s38",
+            "h4-l18-s39",
+            "h4-l18-s40",
+            "h4-l18-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l18-v02",
+            "h4-l18-v03",
+            "h4-l18-v01"
+          ],
+          "write": [
+            "允许|yun3 xu3",
+            "转机|zhuan3 ji1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l18-s09",
+              "gap": 7,
+              "wrong": [
+                "部门|bu4 men2",
+                "任务|ren4 wu5"
+              ]
+            },
+            {
+              "s": "h4-l18-s23",
+              "gap": 5,
+              "wrong": [
+                "打印机|da3 yin4 ji1",
+                "词语|ci2 yu3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "任务|ren4 wu5",
+                "部门|bu4 men2",
+                "负责|fu4 ze2",
+                "负责人|fu4 ze2 ren2"
+              ],
+              "sentences": [
+                "h4-l18-s01",
+                "h4-l18-s02",
+                "h4-l18-s03",
+                "h4-l18-s04"
+              ],
+              "practice": [
+                "h4-l18-s05",
+                "h4-l18-s06",
+                "h4-l18-s07",
+                "h4-l18-s08"
+              ]
+            },
+            {
+              "words": [
+                "加班|jia1 ban1",
+                "辛苦|xin1 ku3",
+                "困|kun4"
+              ],
+              "sentences": [
+                "h4-l18-s09",
+                "h4-l18-s10",
+                "h4-l18-s11",
+                "h4-l18-s12"
+              ],
+              "practice": [
+                "h4-l18-s13",
+                "h4-l18-s14",
+                "h4-l18-s15"
+              ],
+              "variants": [
+                "h4-l18-v02"
+              ]
+            },
+            {
+              "words": [
+                "按时|an4 shi2",
+                "准时|zhun3 shi2",
+                "已|yi3"
+              ],
+              "grammar": [
+                "h4-g64"
+              ],
+              "sentences": [
+                "h4-l18-s16",
+                "h4-l18-s17",
+                "h4-l18-s18",
+                "h4-l18-s19"
+              ],
+              "practice": [
+                "h4-l18-s20",
+                "h4-l18-s21",
+                "h4-l18-s22"
+              ]
+            },
+            {
+              "words": [
+                "压力|ya1 li4",
+                "责任|ze2 ren4"
+              ],
+              "sentences": [
+                "h4-l18-s23",
+                "h4-l18-s24",
+                "h4-l18-s25",
+                "h4-l18-s26"
+              ],
+              "practice": [
+                "h4-l18-s27",
+                "h4-l18-s28",
+                "h4-l18-s29"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g65"
+              ],
+              "sentences": [
+                "h4-l18-s30",
+                "h4-l18-s31",
+                "h4-l18-s32",
+                "h4-l18-s33"
+              ],
+              "practice": [
+                "h4-l18-s34",
+                "h4-l18-s41",
+                "h4-l18-s42"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l18-s35",
+                "h4-l18-s36",
+                "h4-l18-s37"
+              ],
+              "practice": [
+                "h4-l18-s38",
+                "h4-l18-s39",
+                "h4-l18-s40",
+                "h4-l18-s43"
+              ],
+              "variants": [
+                "h4-l18-v03",
+                "h4-l18-v01"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc04",
+          "title": "Strenger als der Chef",
+          "goal": "Du hörst, wie Haoran von der Arbeit mit Lena erzählt, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l19",
+          "title": "Ein Fehler",
+          "goal": "Du kannst über Fehler und Schwierigkeiten sprechen, Kontakt aufnehmen und sagen, wie es weitergeht.",
+          "scene": "In Lenas Übersetzung steckt ein Fehler. Sie muss ihn finden, bevor der Kunde es merkt.",
+          "kind": "neu",
+          "words": [
+            "细心|xi4 xin1",
+            "查找|cha2 zhao3",
+            "及时|ji2 shi2",
+            "联系|lian2 xi4",
+            "对方|dui4 fang1",
+            "判断|pan4 duan4",
+            "实际|shi2 ji4",
+            "能够|neng2 gou4",
+            "继续|ji4 xu4",
+            "困难|kun4 nan5",
+            "进行|jin4 xing2",
+            "办事|ban4 shi4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l19-s01",
+            "h4-l19-s02",
+            "h4-l19-s03",
+            "h4-l19-s04",
+            "h4-l19-s08",
+            "h4-l19-s09",
+            "h4-l19-s10",
+            "h4-l19-s11",
+            "h4-l19-s15",
+            "h4-l19-s16",
+            "h4-l19-s17",
+            "h4-l19-s18",
+            "h4-l19-s22",
+            "h4-l19-s23",
+            "h4-l19-s24",
+            "h4-l19-s25",
+            "h4-l19-s30",
+            "h4-l19-s31",
+            "h4-l19-s32"
+          ],
+          "practice": [
+            "h4-l19-s05",
+            "h4-l19-s06",
+            "h4-l19-s07",
+            "h4-l19-s12",
+            "h4-l19-s13",
+            "h4-l19-s14",
+            "h4-l19-s19",
+            "h4-l19-s20",
+            "h4-l19-s21",
+            "h4-l19-s26",
+            "h4-l19-s27",
+            "h4-l19-s28",
+            "h4-l19-s29",
+            "h4-l19-s33",
+            "h4-l19-s34",
+            "h4-l19-s35",
+            "h4-l19-s36",
+            "h4-l19-s37",
+            "h4-l19-s38",
+            "h4-l19-s39",
+            "h4-l19-s40",
+            "h4-l19-s41",
+            "h4-l19-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l19-v01",
+            "h4-l19-v02",
+            "h4-l19-v03",
+            "h4-l19-v05",
+            "h4-l19-v04"
+          ],
+          "write": [
+            "及时|ji2 shi2",
+            "麻烦|ma2 fan5"
+          ],
+          "drills": [
+            {
+              "s": "h4-l19-s02",
+              "gap": 2,
+              "wrong": [
+                "咸|xian2",
+                "厚|hou4"
+              ]
+            },
+            {
+              "s": "h4-l19-s24",
+              "gap": 4,
+              "wrong": [
+                "联系|lian2 xi4",
+                "判断|pan4 duan4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "细心|xi4 xin1",
+                "查找|cha2 zhao3"
+              ],
+              "sentences": [
+                "h4-l19-s01",
+                "h4-l19-s02",
+                "h4-l19-s03",
+                "h4-l19-s04"
+              ],
+              "practice": [
+                "h4-l19-s05",
+                "h4-l19-s06",
+                "h4-l19-s07"
+              ],
+              "variants": [
+                "h4-l19-v01"
+              ]
+            },
+            {
+              "words": [
+                "及时|ji2 shi2",
+                "联系|lian2 xi4",
+                "对方|dui4 fang1"
+              ],
+              "sentences": [
+                "h4-l19-s08",
+                "h4-l19-s09",
+                "h4-l19-s10",
+                "h4-l19-s11"
+              ],
+              "practice": [
+                "h4-l19-s12",
+                "h4-l19-s13",
+                "h4-l19-s14"
+              ],
+              "variants": [
+                "h4-l19-v02"
+              ]
+            },
+            {
+              "words": [
+                "判断|pan4 duan4",
+                "实际|shi2 ji4",
+                "能够|neng2 gou4"
+              ],
+              "sentences": [
+                "h4-l19-s15",
+                "h4-l19-s16",
+                "h4-l19-s17",
+                "h4-l19-s18"
+              ],
+              "practice": [
+                "h4-l19-s19",
+                "h4-l19-s20",
+                "h4-l19-s21"
+              ],
+              "variants": [
+                "h4-l19-v03"
+              ]
+            },
+            {
+              "words": [
+                "继续|ji4 xu4",
+                "困难|kun4 nan5",
+                "进行|jin4 xing2",
+                "办事|ban4 shi4"
+              ],
+              "sentences": [
+                "h4-l19-s22",
+                "h4-l19-s23",
+                "h4-l19-s24",
+                "h4-l19-s25"
+              ],
+              "practice": [
+                "h4-l19-s26",
+                "h4-l19-s27",
+                "h4-l19-s28",
+                "h4-l19-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l19-s30",
+                "h4-l19-s31",
+                "h4-l19-s32"
+              ],
+              "practice": [
+                "h4-l19-s33",
+                "h4-l19-s34",
+                "h4-l19-s35",
+                "h4-l19-s36"
+              ],
+              "variants": [
+                "h4-l19-v05",
+                "h4-l19-v04"
+              ]
+            },
+            {
+              "practice": [
+                "h4-l19-s37",
+                "h4-l19-s38",
+                "h4-l19-s39",
+                "h4-l19-s40",
+                "h4-l19-s41",
+                "h4-l19-s42"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t04",
+          "title": "Test: Übersetzen in Haorans Firma",
+          "goal": "Du zeigst, dass du über Nebenjob, Bewerbung und Büroarbeit sprechen und Sätze mit 不过, 在 … 方面 und X是X，Y是Y bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l15-s02",
+            "h4-l15-s10",
+            "h4-l15-s16",
+            "h4-l15-s23",
+            "h4-l15-s25",
+            "h4-l15-s32",
+            "h4-l16-s03",
+            "h4-l16-s09",
+            "h4-l16-s11",
+            "h4-l16-s17",
+            "h4-l16-s23",
+            "h4-l16-s31",
+            "h4-l17-s04",
+            "h4-l17-s12",
+            "h4-l17-s17",
+            "h4-l17-s23",
+            "h4-l17-s31",
+            "h4-l18-s03",
+            "h4-l18-s10",
+            "h4-l18-s16",
+            "h4-l18-s24",
+            "h4-l18-s30",
+            "h4-l19-s02",
+            "h4-l19-s09",
+            "h4-l19-s17",
+            "h4-l19-s23"
+          ],
+          "write": [
+            "广播|guang3 bo1",
+            "推迟|tui1 chi2",
+            "通知|tong1 zhi1",
+            "禁止|jin4 zhi3",
+            "允许|yun3 xu3",
+            "转机|zhuan3 ji1",
+            "及时|ji2 shi2",
+            "麻烦|ma2 fan5"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l15-s02",
+                "h4-l15-s10",
+                "h4-l15-s16",
+                "h4-l15-s23",
+                "h4-l15-s25",
+                "h4-l15-s32",
+                "h4-l16-s03"
+              ]
+            },
+            {
+              "review": [
+                "h4-l16-s09",
+                "h4-l16-s11",
+                "h4-l16-s17",
+                "h4-l16-s23",
+                "h4-l16-s31",
+                "h4-l17-s04",
+                "h4-l17-s12"
+              ]
+            },
+            {
+              "review": [
+                "h4-l17-s17",
+                "h4-l17-s23",
+                "h4-l17-s31",
+                "h4-l18-s03",
+                "h4-l18-s10",
+                "h4-l18-s16",
+                "h4-l18-s24"
+              ]
+            },
+            {
+              "review": [
+                "h4-l18-s30",
+                "h4-l19-s02",
+                "h4-l19-s09",
+                "h4-l19-s17",
+                "h4-l19-s23"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-cv04-zeichen",
+          "after": "h4-cv04"
+        },
+        {
+          "id": "h4-u04-zeichen",
+          "after": "h4-l19"
+        }
+      ]
     }
   ]
 }
