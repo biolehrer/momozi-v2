@@ -6696,6 +6696,801 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc10",
+      "title": "Ein Platz mit Baozi",
+      "scene": "Xinyi und Haoran sprechen darüber, wie man im Mai in der Bibliothek einen Platz findet.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc10-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的节目。我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/jie2 mu4 . wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, willkommen bei unserer Sendung. Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unserer Sendung. Ich bin Xinyi."
+        },
+        {
+          "id": "h4-pc10-02",
+          "who": "haoran",
+          "zh": "我是浩然。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 .",
+          "de": "Ich bin Haoran."
+        },
+        {
+          "id": "h4-pc10-03",
+          "who": "xinyi",
+          "zh": "五月了，很多学生都在准备考试，图书馆里每天都是人。",
+          "words": [
+            "五|wu3",
+            "月|yue4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "学生|xue2 sheng1",
+            "都|dou1",
+            "在|zai4",
+            "准备|zhun3 bei4",
+            "考试|kao3 shi4",
+            "图书馆|tu2 shu1 guan3",
+            "里|li3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "是|shi4",
+            "人|ren2"
+          ],
+          "spoken": "wu3/yue4/le5 , hen3/duo1/xue2 sheng1/dou1/zai4/zhun3 bei4/kao3 shi4 , tu2 shu1 guan3/li5/mei3/tian1/dou1/shi4/ren2 .",
+          "de": "Es ist Mai, viele Studierende bereiten sich auf Prüfungen vor, die Bibliothek ist jeden Tag voll.",
+          "lit": "Es ist Mai geworden, viele Studenten bereiten Prüfungen vor, in der Bibliothek sind jeden Tag überall Leute."
+        },
+        {
+          "id": "h4-pc10-04",
+          "who": "xinyi",
+          "zh": "我的朋友丽娜六月要考汉语水平考试，现在每天都去图书馆自习。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "丽娜|li4 na4",
+            "六|liu4",
+            "月|yue4",
+            "要|yao4",
+            "考|kao3",
+            "汉语|han4 yu3",
+            "水平|shui3 ping2",
+            "考试|kao3 shi4",
+            "现在|xian4 zai4",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "去|qu4",
+            "图书馆|tu2 shu1 guan3",
+            "自习|zi4 xi2"
+          ],
+          "spoken": "wo3/de5/peng2 you5/li4 na4/liu4/yue4/yao4/kao3/han4 yu2/shui3 ping2/kao3 shi4 , xian4 zai4/mei3/tian1/dou1/qu4/tu2 shu1 guan3/zi4 xi2 .",
+          "de": "Meine Freundin Lena macht im Juni die HSK-Prüfung und lernt jetzt jeden Tag in der Bibliothek.",
+          "lit": "Meine Freundin Lena legt im Juni die Chinesisch-Niveauprüfung ab, jetzt geht sie jeden Tag in die Bibliothek, um selbst zu lernen."
+        },
+        {
+          "id": "h4-pc10-05",
+          "who": "haoran",
+          "zh": "图书馆早上七点开门，可是六点半门口就有很多人了。",
+          "words": [
+            "图书馆|tu2 shu1 guan3",
+            "早上|zao3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "开|kai1",
+            "门|men2",
+            "可是|ke3 shi4",
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "门口|men2 kou3",
+            "就|jiu4",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "了|le5"
+          ],
+          "spoken": "tu2 shu1 guan2/zao3 shang5/qi1/dian3/kai1/men2 , ke3 shi4/liu4/dian3/ban4/men2 kou3/jiu4/you2/hen3/duo1/ren2/le5 .",
+          "de": "Die Bibliothek öffnet um sieben, aber schon um halb sieben stehen viele vor der Tür.",
+          "lit": "Die Bibliothek öffnet morgens um sieben, aber um halb sieben gibt es am Eingang schon viele Leute."
+        },
+        {
+          "id": "h4-pc10-06",
+          "who": "xinyi",
+          "zh": "你怎么知道？你去图书馆不是睡觉吗？",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "去|qu4",
+            "图书馆|tu2 shu1 guan3",
+            "不|bu4",
+            "是|shi4",
+            "睡觉|shui4 jiao4",
+            "吗|ma5"
+          ],
+          "spoken": "ni2/zen3 me5/zhi1 dao4 ? ni3/qu4/tu2 shu1 guan3/bu2/shi4/shui4 jiao4/ma5 ?",
+          "de": "Woher weißt du das? Du schläfst doch in der Bibliothek nur.",
+          "lit": "Wie weißt du das? Gehst du nicht zum Schlafen in die Bibliothek?"
+        },
+        {
+          "id": "h4-pc10-07",
+          "who": "haoran",
+          "zh": "我昨天去得很早！我想帮丽娜找一个好座位。",
+          "words": [
+            "我|wo3",
+            "昨天|zuo2 tian1",
+            "去|qu4",
+            "得|de5",
+            "很|hen3",
+            "早|zao3",
+            "我|wo3",
+            "想|xiang3",
+            "帮|bang1",
+            "丽娜|li4 na4",
+            "找|zhao3",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "座位|zuo4 wei4"
+          ],
+          "spoken": "wo3/zuo2 tian1/qu4/de5/hen2/zao3 ! wo2/xiang3/bang1/li4 na4/zhao3/yi2/ge5/hao3/zuo4 wei4 .",
+          "de": "Gestern war ich ganz früh da! Ich wollte Lena einen guten Platz besorgen.",
+          "lit": "Gestern bin ich sehr früh hingegangen! Ich wollte Lena helfen, einen guten Sitzplatz zu finden."
+        },
+        {
+          "id": "h4-pc10-08",
+          "who": "haoran",
+          "zh": "我六点半就到了，找到了一个窗户旁边的座位。",
+          "words": [
+            "我|wo3",
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "窗户|chuang1 hu5",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "座位|zuo4 wei4"
+          ],
+          "spoken": "wo3/liu4/dian3/ban4/jiu4/dao4/le5 , zhao3/dao4/le5/yi2/ge5/chuang1 hu5/pang2 bian1/de5/zuo4 wei4 .",
+          "de": "Ich war schon um halb sieben da und habe einen Platz am Fenster gefunden.",
+          "lit": "Ich bin schon um halb sieben angekommen und habe einen Sitzplatz neben dem Fenster gefunden."
+        },
+        {
+          "id": "h4-pc10-09",
+          "who": "xinyi",
+          "zh": "然后呢？",
+          "words": [
+            "然后|ran2 hou4",
+            "呢|ne5"
+          ],
+          "spoken": "ran2 hou4/ne5 ?",
+          "de": "Und dann?"
+        },
+        {
+          "id": "h4-pc10-10",
+          "who": "haoran",
+          "zh": "丽娜八点半才来。我想去买咖啡，就在座位上放了一袋包子。",
+          "words": [
+            "丽娜|li4 na4",
+            "八|ba1",
+            "点|dian3",
+            "半|ban4",
+            "才|cai2",
+            "来|lai2",
+            "我|wo3",
+            "想|xiang3",
+            "去|qu4",
+            "买|mai3",
+            "咖啡|ka1 fei1",
+            "就|jiu4",
+            "在|zai4",
+            "座位|zuo4 wei4",
+            "上|shang4",
+            "放|fang4",
+            "了|le5",
+            "一|yi1",
+            "袋|dai4|袋子",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "li4 na4/ba1/dian3/ban4/cai2/lai2 . wo2/xiang3/qu4/mai3/ka1 fei1 , jiu4/zai4/zuo4 wei4/shang5/fang4/le5/yi2/dai4/bao1 zi5 .",
+          "de": "Lena kam erst um halb neun. Ich wollte Kaffee holen und habe eine Tüte Baozi auf den Platz gelegt.",
+          "lit": "Lena kam erst um halb neun. Ich wollte Kaffee kaufen gehen, da habe ich auf den Sitzplatz eine Tüte Baozi gelegt."
+        },
+        {
+          "id": "h4-pc10-11",
+          "who": "xinyi",
+          "zh": "你在座位上放包子？",
+          "words": [
+            "你|ni3",
+            "在|zai4",
+            "座位|zuo4 wei4",
+            "上|shang4",
+            "放|fang4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ni3/zai4/zuo4 wei4/shang5/fang4/bao1 zi5 ?",
+          "de": "Du legst Baozi auf den Platz?",
+          "lit": "Du legst Baozi auf den Sitzplatz?"
+        },
+        {
+          "id": "h4-pc10-12",
+          "who": "haoran",
+          "zh": "书太重了。包子又香又好吃，大家一看就知道有人。",
+          "words": [
+            "书|shu1",
+            "太|tai4",
+            "重|zhong4",
+            "了|le5",
+            "包子|bao1 zi5",
+            "又|you4",
+            "香|xiang1",
+            "又|you4",
+            "好吃|hao3 chi1",
+            "大家|da4 jia1",
+            "一|yi1",
+            "看|kan4",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "有|you3",
+            "人|ren2"
+          ],
+          "spoken": "shu1/tai4/zhong4/le5 . bao1 zi5/you4/xiang1/you4/hao3 chi1 , da4 jia1/yi2/kan4/jiu4/zhi1 dao4/you3/ren2 .",
+          "de": "Bücher sind zu schwer. Baozi duften und schmecken, da sieht jeder sofort, dass der Platz besetzt ist.",
+          "lit": "Bücher sind zu schwer. Baozi duften und sind lecker, sobald alle sie sehen, wissen sie, dass jemand da ist."
+        },
+        {
+          "id": "h4-pc10-13",
+          "who": "xinyi",
+          "zh": "可是我们学校的图书馆有规定：离开座位一个小时，座位就给别人了。",
+          "words": [
+            "可是|ke3 shi4",
+            "我们|wo3 men5",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "图书馆|tu2 shu1 guan3",
+            "有|you3",
+            "规定|gui1 ding4",
+            "离开|li2 kai1",
+            "座位|zuo4 wei4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "座位|zuo4 wei4",
+            "就|jiu4",
+            "给|gei3",
+            "别人|bie2 ren2",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/wo3 men5/xue2 xiao4/de5/tu2 shu1 guan2/you3/gui1 ding4 : li2 kai1/zuo4 wei4/yi2/ge5/xiao3 shi2 , zuo4 wei4/jiu4/gei3/bie2 ren2/le5 .",
+          "de": "Aber unsere Unibibliothek hat eine Regel: Wer seinen Platz eine Stunde verlässt, verliert ihn an jemand anderen.",
+          "lit": "Aber die Bibliothek unserer Uni hat eine Vorschrift: Verlässt man den Sitzplatz eine Stunde, wird der Platz anderen gegeben."
+        },
+        {
+          "id": "h4-pc10-14",
+          "who": "haoran",
+          "zh": "现在我知道了。咖啡店里人太多，我回来的时候，已经过了一个多小时。",
+          "words": [
+            "现在|xian4 zai4",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "里|li3",
+            "人|ren2",
+            "太|tai4",
+            "多|duo1",
+            "我|wo3",
+            "回来|hui2 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "已经|yi3 jing1",
+            "过|guo4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "xian4 zai4/wo3/zhi1 dao4/le5 . ka1 fei1/dian4/li5/ren2/tai4/duo1 , wo3/hui2 lai5/de5/shi2 hou5 , yi3 jing1/guo4/le5/yi2/ge5/duo1/xiao3 shi2 .",
+          "de": "Jetzt weiß ich das auch. Im Café war es so voll, dass schon über eine Stunde vorbei war, als ich zurückkam.",
+          "lit": "Jetzt weiß ich es. Im Café waren zu viele Leute, als ich zurückkam, war schon über eine Stunde vergangen."
+        },
+        {
+          "id": "h4-pc10-15",
+          "who": "haoran",
+          "zh": "我的座位上坐着一个男生，正在看书。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "座位|zuo4 wei4",
+            "上|shang4",
+            "坐|zuo4",
+            "着|zhe5",
+            "一|yi1",
+            "个|ge4",
+            "男生|nan2 sheng1",
+            "正在|zheng4 zai4",
+            "看|kan4",
+            "书|shu1"
+          ],
+          "spoken": "wo3/de5/zuo4 wei4/shang5/zuo4/zhe5/yi2/ge5/nan2 sheng1 , zheng4 zai4/kan4/shu1 .",
+          "de": "Auf meinem Platz saß ein Student und las.",
+          "lit": "Auf meinem Sitzplatz saß ein junger Mann und las gerade ein Buch."
+        },
+        {
+          "id": "h4-pc10-16",
+          "who": "xinyi",
+          "zh": "那包子呢？",
+          "words": [
+            "那|na4",
+            "包子|bao1 zi5",
+            "呢|ne5"
+          ],
+          "spoken": "na4/bao1 zi5/ne5 ?",
+          "de": "Und die Baozi?"
+        },
+        {
+          "id": "h4-pc10-17",
+          "who": "haoran",
+          "zh": "工作人员把包子拿走了。我找了半天，最后在门口拿到了。",
+          "words": [
+            "工作|gong1 zuo4",
+            "人员|ren2 yuan2",
+            "把|ba3",
+            "包子|bao1 zi5",
+            "拿|na2",
+            "走|zou3",
+            "了|le5",
+            "我|wo3",
+            "找|zhao3",
+            "了|le5",
+            "半天|ban4 tian1",
+            "最后|zui4 hou4",
+            "在|zai4",
+            "门口|men2 kou3",
+            "拿|na2",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "gong1 zuo4/ren2 yuan2/ba3/bao1 zi5/na2/zou3/le5 . wo2/zhao3/le5/ban4 tian1 , zui4 hou4/zai4/men2 kou3/na2/dao4/le5 .",
+          "de": "Die haben die Mitarbeiter weggenommen. Ich habe lange gesucht und sie schließlich am Eingang bekommen.",
+          "lit": "Die Mitarbeiter haben die Baozi weggenommen. Ich habe lange gesucht, zuletzt habe ich sie am Eingang bekommen."
+        },
+        {
+          "id": "h4-pc10-18",
+          "who": "xinyi",
+          "zh": "丽娜来了以后，坐在哪儿？",
+          "words": [
+            "丽娜|li4 na4",
+            "来|lai2",
+            "了|le5",
+            "以后|yi3 hou4",
+            "坐|zuo4",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "li4 na4/lai2/le5/yi3 hou4 , zuo4/zai4/na3 r5 ?",
+          "de": "Und wo hat Lena gesessen, als sie kam?",
+          "lit": "Nachdem Lena gekommen war, wo hat sie gesessen?"
+        },
+        {
+          "id": "h4-pc10-19",
+          "who": "haoran",
+          "zh": "她没有座位，我们就在外面等，等了半个小时。",
+          "words": [
+            "她|ta1",
+            "没有|mei2 you3",
+            "座位|zuo4 wei4",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "等|deng3",
+            "等|deng3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "ta1/mei2 you3/zuo4 wei4 , wo3 men5/jiu4/zai4/wai4 mian5/deng3 , deng3/le5/ban4/ge5/xiao3 shi2 .",
+          "de": "Sie hatte keinen Platz, also haben wir draußen gewartet, eine halbe Stunde lang.",
+          "lit": "Sie hatte keinen Sitzplatz, da haben wir draußen gewartet, eine halbe Stunde gewartet."
+        },
+        {
+          "id": "h4-pc10-20",
+          "who": "haoran",
+          "zh": "我饿了，等的时候，能吃一个是一个……",
+          "words": [
+            "我|wo3",
+            "饿|e4",
+            "了|le5",
+            "等|deng3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "能|neng2",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "wo3/e4/le5 , deng3/de5/shi2 hou5 , neng2/chi1/yi2/ge5/shi4/yi2/ge5",
+          "de": "Ich hatte Hunger, und beim Warten habe ich gegessen, so viele ich konnte …",
+          "lit": "Ich hatte Hunger, beim Warten, einen essen können ist einer …"
+        },
+        {
+          "id": "h4-pc10-21",
+          "who": "xinyi",
+          "zh": "最后一个也没剩？",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "没|mei2",
+            "剩|sheng4"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/ye3/mei2/sheng4 ?",
+          "de": "Und am Ende war keiner mehr übrig?",
+          "lit": "Am Ende ist auch keiner übrig geblieben?"
+        },
+        {
+          "id": "h4-pc10-22",
+          "who": "haoran",
+          "zh": "剩了一个，给丽娜了。她说，这是她吃过的最贵的包子。",
+          "words": [
+            "剩|sheng4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "她|ta1",
+            "吃|chi1",
+            "过|guo5",
+            "的|de5",
+            "最|zui4",
+            "贵|gui4",
+            "的|de5",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "sheng4/le5/yi2/ge5 , gei3/li4 na4/le5 . ta1/shuo1 , zhe4/shi4/ta1/chi1/guo5/de5/zui4/gui4/de5/bao1 zi5 .",
+          "de": "Einer ist übrig geblieben, den hat Lena bekommen. Sie sagt, das war das teuerste Baozi, das sie je gegessen hat.",
+          "lit": "Einer ist übrig geblieben, den hat Lena bekommen. Sie sagt, das ist das teuerste Baozi, das sie gegessen hat."
+        },
+        {
+          "id": "h4-pc10-23",
+          "who": "xinyi",
+          "zh": "好了，各位听众，你们有什么自习的好办法？",
+          "words": [
+            "好|hao3",
+            "了|le5",
+            "各位|ge4 wei4",
+            "听众|ting1 zhong4",
+            "你们|ni3 men5",
+            "有|you3",
+            "什么|shen2 me5",
+            "自习|zi4 xi2",
+            "的|de5",
+            "好|hao3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "hao3/le5 , ge4 wei4/ting1 zhong4 , ni3 men5/you3/shen2 me5/zi4 xi2/de5/hao3/ban4 fa3 ?",
+          "de": "Gut, liebe Hörerinnen und Hörer, wie lernt ihr am besten allein?",
+          "lit": "Gut, werte Hörer, was für gute Methoden zum selbstständigen Lernen habt ihr?"
+        },
+        {
+          "id": "h4-pc10-24",
+          "who": "xinyi",
+          "zh": "一位听众说：先预习，找到重点，学五十分钟，休息十分钟，效果最好。",
+          "words": [
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "说|shuo1",
+            "先|xian1",
+            "预习|yu4 xi2",
+            "找|zhao3",
+            "到|dao4",
+            "重点|zhong4 dian3",
+            "学|xue2",
+            "五|wu3",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "休息|xiu1 xi5",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "效果|xiao4 guo3",
+            "最好|zui4 hao3"
+          ],
+          "spoken": "yi2/wei4/ting1 zhong4/shuo1 : xian1/yu4 xi2 , zhao3/dao4/zhong4 dian3 , xue2/wu3/shi2/fen1 zhong1 , xiu1 xi5/shi2/fen1 zhong1 , xiao4 guo3/zui4 hao3 .",
+          "de": "Eine Hörerin schreibt: Erst vorbereiten, das Wichtigste finden, fünfzig Minuten lernen, zehn Minuten Pause, das bringt am meisten.",
+          "lit": "Ein Hörer sagt: Zuerst vorbereiten, die Schwerpunkte finden, fünfzig Minuten lernen, zehn Minuten ausruhen, die Wirkung ist am besten."
+        },
+        {
+          "id": "h4-pc10-25",
+          "who": "haoran",
+          "zh": "还有一位说：别在座位上放吃的。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "说|shuo1",
+            "别|bie2",
+            "在|zai4",
+            "座位|zuo4 wei4",
+            "上|shang4",
+            "放|fang4",
+            "吃|chi1",
+            "的|de5"
+          ],
+          "spoken": "hai2/you3/yi2/wei4/shuo1 : bie2/zai4/zuo4 wei4/shang5/fang4/chi1/de5 .",
+          "de": "Und einer schreibt: Lasst nichts zu essen auf dem Platz liegen.",
+          "lit": "Noch einer sagt: Legt nichts zu essen auf den Sitzplatz."
+        },
+        {
+          "id": "h4-pc10-26",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。我们下次见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . wo3 men5/xia4/ci4/jian4 !",
+          "de": "Gut, das war es für heute. Bis zum nächsten Mal!",
+          "lit": "Gut, heute bis hierher. Wir sehen uns nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann öffnet die Bibliothek?",
+          "options": [
+            "um sieben Uhr",
+            "um halb sieben",
+            "um halb neun"
+          ],
+          "answer": 0,
+          "at": "h4-pc10-05"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc10-06"
+        },
+        {
+          "type": "zh",
+          "at": "h4-pc10-07",
+          "q": {
+            "id": "h4-pc10-q1",
+            "zh": "浩然为什么去图书馆？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "去|qu4",
+              "图书馆|tu2 shu1 guan3"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/qu4/tu2 shu1 guan3 ?",
+            "de": "Warum geht Haoran in die Bibliothek?"
+          },
+          "options": [
+            {
+              "id": "h4-pc10-q1a",
+              "zh": "帮丽娜找座位。",
+              "words": [
+                "帮|bang1",
+                "丽娜|li4 na4",
+                "找|zhao3",
+                "座位|zuo4 wei4"
+              ],
+              "spoken": "bang1/li4 na4/zhao3/zuo4 wei4 .",
+              "de": "Um Lena einen Platz zu suchen."
+            },
+            {
+              "id": "h4-pc10-q1b",
+              "zh": "自己想自习。",
+              "words": [
+                "自己|zi4 ji3",
+                "想|xiang3",
+                "自习|zi4 xi2"
+              ],
+              "spoken": "zi4 ji2/xiang3/zi4 xi2 .",
+              "de": "Weil er selbst lernen will."
+            },
+            {
+              "id": "h4-pc10-q1c",
+              "zh": "去买咖啡。",
+              "words": [
+                "去|qu4",
+                "买|mai3",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "qu4/mai3/ka1 fei1 .",
+              "de": "Um Kaffee zu kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Womit hält Haoran den Platz frei?",
+          "options": [
+            "mit einer Tüte Baozi",
+            "mit einem Buch",
+            "mit seinem Kaffee"
+          ],
+          "answer": 0,
+          "at": "h4-pc10-10"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc10-13",
+          "gap": 6,
+          "wrong": [
+            "基础|ji1 chu3",
+            "效果|xiao4 guo3"
+          ]
+        },
+        {
+          "q": "Warum ist der Platz weg, als Haoran zurückkommt?",
+          "options": [
+            "Er war über eine Stunde weg.",
+            "Lena hat ihn einem Freund gegeben.",
+            "Die Bibliothek hat geschlossen."
+          ],
+          "answer": 0,
+          "at": "h4-pc10-14"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc10-05",
+            "h4-pc10-12",
+            "h4-pc10-19",
+            "h4-pc10-24"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc10-17",
+          "at": "h4-pc10-19",
+          "q": {
+            "id": "h4-pc10-q2",
+            "zh": "丽娜来了以后怎么样？",
+            "words": [
+              "丽娜|li4 na4",
+              "来|lai2",
+              "了|le5",
+              "以后|yi3 hou4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "li4 na4/lai2/le5/yi3 hou4/zen3 me5 yang4 ?",
+            "de": "Was ist, als Lena kommt?"
+          },
+          "options": [
+            {
+              "id": "h4-pc10-q2a",
+              "zh": "她没有座位，在外面等。",
+              "words": [
+                "她|ta1",
+                "没有|mei2 you3",
+                "座位|zuo4 wei4",
+                "在|zai4",
+                "外面|wai4 mian4",
+                "等|deng3"
+              ],
+              "spoken": "ta1/mei2 you3/zuo4 wei4 , zai4/wai4 mian5/deng3 .",
+              "de": "Sie hat keinen Platz und wartet draußen."
+            },
+            {
+              "id": "h4-pc10-q2b",
+              "zh": "她坐在窗户旁边。",
+              "words": [
+                "她|ta1",
+                "坐|zuo4",
+                "在|zai4",
+                "窗户|chuang1 hu5",
+                "旁边|pang2 bian1"
+              ],
+              "spoken": "ta1/zuo4/zai4/chuang1 hu5/pang2 bian1 .",
+              "de": "Sie sitzt am Fenster."
+            },
+            {
+              "id": "h4-pc10-q2c",
+              "zh": "她去买咖啡了。",
+              "words": [
+                "她|ta1",
+                "去|qu4",
+                "买|mai3",
+                "咖啡|ka1 fei1",
+                "了|le5"
+              ],
+              "spoken": "ta1/qu4/mai3/ka1 fei1/le5 .",
+              "de": "Sie geht Kaffee kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was rät eine Hörerin?",
+          "options": [
+            "fünfzig Minuten lernen, zehn Minuten Pause",
+            "die ganze Nacht lernen",
+            "im Café lernen"
+          ],
+          "answer": 0,
+          "at": "h4-pc10-24"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "自习|zi4 xi2",
+            "预习|yu4 xi2",
+            "重点|zhong4 dian3",
+            "效果|xiao4 guo3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

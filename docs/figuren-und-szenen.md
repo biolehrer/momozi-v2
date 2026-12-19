@@ -418,6 +418,9 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Eine Baozi-Firma will im Podcast werben; Xinyi ist dagegen, Haoran dafür. Sie nehmen nur eine Werbung ganz am Ende an, der Podcast bleibt kostenlos, und die Firma stellt Baozi für die Hörer.
 - Eine Journalistin (ohne Namen) schreibt einen Artikel über den Podcast und fragt auch Lena. Haoran wollte früher selbst Journalist werden.
 - Am Samstag treffen sich die Hörer in einem Café neben der Uni, wer nicht kommen kann, ist online dabei. Xiaoyu kommt auch und sagt, der „Freund“ sei heute pünktlich gewesen.
+- Rolle 10 (Mai): Lena meldet sich im Netz für die HSK-4-Prüfung im Juni an (schriftlich, 80 Minuten; die mündliche Prüfung hat eine eigene Anmeldung). Xinyi schickt ihr die Adresse und sucht alte Prüfungsaufgaben heraus.
+- Lena lernt jeden Tag im Lesesaal der Uni-Bibliothek, die um sieben öffnet. Haoran kommt ab und zu mit und schläft dort ein. Beim Üben mit alten Prüfungen wird ihr Hören besser, das Lesen bleibt zu langsam.
+- Nach einem schlechten Übungsergebnis zweifelt Lena und will aufgeben; Xinyi und Haoran machen ihr Mut, Xinyi zeigt ihr die Aufgaben vom Januar. Am Abend liest Lena in ihrem chinesischen Tagebuch nach, was seit Januar passiert ist (Kultur-Karte „Lernen im Lesesaal“).
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -451,6 +454,9 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | Post von den Hörern | Podcast „Zu schnell“ | Die erste SMS kommt von Lenas Schwester aus Hamburg: Sie lernt Chinesisch, hört jede Woche zu und findet, Haoran spricht zu schnell. Hörer fragen nach dem Freund („sehr glücklich“) und nach seiner Uhr (keine Antwort); einer meint, der Freund sei Haoran selbst. Haorans Mutter schreibt, er solle weniger Baozi essen und früh schlafen, und nach der Sendung noch einmal: Er spreche zu schnell. |
 | Eine Reporterin kommt | Gespräch „Kein Wort“ | Die Journalistin fragt Lena aus: Am meisten reizen sie Xinyis Fragen, Xinyi spricht langsam, Haoran schnell. Wer der Freund ist, verrät Lena nicht; Haoran sagt, er sei es nicht, also glaubt sie ihm. Den Artikel will sie ihrer Schwester übersetzen, nur die Stelle über den Freund nicht. |
 | Eine Reporterin kommt | Zeitungsartikel „Zwei junge Leute und ein Podcast“ | Der Artikel vom 20. Mai: kostenloser Podcast über den Alltag, über zwanzigtausend Hörer, ein Drittel aus dem Ausland, Xinyis Fragen und Haorans Humor, das Video aus dem April. Die beiden wollen kein Geld, lesen jeden Tag die Nachrichten der Hörer, und zum Freund sagt Haoran bis heute nichts. |
+| Anmeldung zur Prüfung | Gespräch „Erst das Jahr“ | Lena meldet sich am Computer an, Xinyi sitzt daneben. Die Seite meldet einen Fehler, weil Lena das Datum deutsch geschrieben hat, Tag vor Monat und Jahr; jetzt liegt ihr Geburtstag „im dreiundzwanzigsten Monat“. Fürs Foto soll sie keins von Haoran nehmen: Auf seinen achtzig Fotos von Xinyi ist sie überall winzig. |
+| In der Bibliothek | Podcast „Ein Platz mit Baozi“ | Haoran ist um halb sieben an der Bibliothek, um Lena einen Fensterplatz freizuhalten, legt eine Tüte Baozi darauf und holt Kaffee. Nach über einer Stunde ist der Platz nach der Regel der Bibliothek weg und die Baozi am Eingang. Die beiden warten eine halbe Stunde draußen, Lena bekommt das letzte Baozi, das teuerste ihres Lebens. |
+| Mut machen | Geschichte „Drei Zeichen“ | Lena zweifelt nach einem schlechten Übungstest. Haoran will zeigen, wie leicht die Prüfung ist, und macht sie selbst: Hören und Lesen schnell, aber beim Schreiben mit dem Stift hat er drei Zeichen vergessen, die Lena gerade geübt hat. „Willst du jetzt etwa auch aufgeben?“ Seitdem üben beide abends zehn Zeichen. |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -478,3 +484,6 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Am Baum, den Haoran gepflanzt hat, hängt sein Zettel „明年一定来看“, darunter Xiaoyus Zusatz, dass sie mitkommt.
 - Lenas Schwester lernt Chinesisch und hört seit Mai jede Woche den Podcast; Haoran spricht ihr zu schnell. Haorans Mutter hört seit dem Video auch jede Woche zu und schreibt in die Sendung.
 - Lena verrät nicht, dass der „Freund“ aus dem Podcast Haoran ist, auch der Journalistin und ihrer Schwester nicht.
+- Lena schreibt ein Datum aus Gewohnheit deutsch (Tag, Monat, Jahr).
+- In der Uni-Bibliothek ist ein Platz nach einer Stunde ohne jemanden wieder frei. Haoran hat dort einmal mit Baozi einen Platz freigehalten und ihn verloren.
+- Haoran tippt sonst nur auf dem Handy und vergisst beim Schreiben mit der Hand Zeichen. Seit Rolle 10 übt er jeden Abend mit Lena zehn Zeichen.

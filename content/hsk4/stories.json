@@ -4881,6 +4881,553 @@
       }
     },
     {
+      "id": "h4-st10",
+      "title": "Drei Zeichen",
+      "scene": "Lena will aufgeben. Haoran macht selbst eine alte Prüfung, um ihr Mut zu machen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st10-01",
+          "zh": "这个星期，丽娜每天都在图书馆做以前的试题。",
+          "words": [
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "在|zai4",
+            "图书馆|tu2 shu1 guan3",
+            "做|zuo4",
+            "以前|yi3 qian2",
+            "的|de5",
+            "试题|shi4 ti2"
+          ],
+          "spoken": "zhe4 ge5/xing1 qi1 , li4 na4/mei3/tian1/dou1/zai4/tu2 shu1 guan3/zuo4/yi3 qian2/de5/shi4 ti2 .",
+          "de": "Diese Woche löst Lena jeden Tag in der Bibliothek alte Prüfungsaufgaben.",
+          "lit": "Diese Woche macht Lena jeden Tag in der Bibliothek frühere Prüfungsfragen."
+        },
+        {
+          "id": "h4-st10-02",
+          "zh": "可是昨天的成绩很差，阅读她做得太慢，最后五个题都是猜的。",
+          "words": [
+            "可是|ke3 shi4",
+            "昨天|zuo2 tian1",
+            "的|de5",
+            "成绩|cheng2 ji4",
+            "很|hen3",
+            "差|cha4",
+            "阅读|yue4 du2",
+            "她|ta1",
+            "做|zuo4",
+            "得|de5",
+            "太|tai4",
+            "慢|man4",
+            "最后|zui4 hou4",
+            "五|wu3",
+            "个|ge4",
+            "题|ti2",
+            "都|dou1",
+            "是|shi4",
+            "猜|cai1",
+            "的|de5"
+          ],
+          "spoken": "ke3 shi4/zuo2 tian1/de5/cheng2 ji4/hen3/cha4 , yue4 du2/ta1/zuo4/de5/tai4/man4 , zui4 hou4/wu3/ge5/ti2/dou1/shi4/cai1/de5 .",
+          "de": "Doch gestern war ihr Ergebnis schlecht: Beim Lesen war sie zu langsam, die letzten fünf Aufgaben hat sie geraten.",
+          "lit": "Aber das Ergebnis gestern war sehr schlecht, das Lesen hat sie zu langsam gemacht, die letzten fünf Aufgaben waren alle geraten."
+        },
+        {
+          "id": "h4-st10-03",
+          "zh": "她开始怀疑自己，说也许应该放弃，明年再考。",
+          "words": [
+            "她|ta1",
+            "开始|kai1 shi3",
+            "怀疑|huai2 yi2",
+            "自己|zi4 ji3",
+            "说|shuo1",
+            "也许|ye3 xu3",
+            "应该|ying1 gai1",
+            "放弃|fang4 qi4",
+            "明年|ming2 nian2",
+            "再|zai4",
+            "考|kao3"
+          ],
+          "spoken": "ta1/kai1 shi3/huai2 yi2/zi4 ji3 , shuo1/ye2 xu3/ying1 gai1/fang4 qi4 , ming2 nian2/zai4/kao3 .",
+          "de": "Sie beginnt an sich zu zweifeln und sagt, vielleicht sollte sie aufgeben und es nächstes Jahr noch einmal versuchen.",
+          "lit": "Sie beginnt an sich zu zweifeln und sagt, vielleicht sollte sie aufgeben und nächstes Jahr wieder prüfen."
+        },
+        {
+          "id": "h4-st10-04",
+          "para": true,
+          "zh": "浩然老说这个考试很容易，他决定自己做一次，好让丽娜有信心。",
+          "words": [
+            "浩然|hao4 ran2",
+            "老|lao3",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "考试|kao3 shi4",
+            "很|hen3",
+            "容易|rong2 yi4",
+            "他|ta1",
+            "决定|jue2 ding4",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "一|yi1",
+            "次|ci4",
+            "好|hao3",
+            "让|rang4",
+            "丽娜|li4 na4",
+            "有|you3",
+            "信心|xin4 xin1"
+          ],
+          "spoken": "hao4 ran2/lao3/shuo1/zhe4 ge5/kao3 shi4/hen3/rong2 yi4 , ta1/jue2 ding4/zi4 ji3/zuo4/yi2/ci4 , hao3/rang4/li4 na4/you3/xin4 xin1 .",
+          "de": "Haoran sagt immer, diese Prüfung sei leicht. Er beschließt, sie selbst einmal zu machen, damit Lena wieder Zuversicht bekommt.",
+          "lit": "Haoran sagt immer, diese Prüfung ist sehr leicht, er beschließt, sie selbst einmal zu machen, damit Lena Zuversicht hat."
+        },
+        {
+          "id": "h4-st10-05",
+          "zh": "欣怡和丽娜都不太相信。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "丽娜|li4 na4",
+            "都|dou1",
+            "不|bu4",
+            "太|tai4",
+            "相信|xiang1 xin4"
+          ],
+          "spoken": "xin1 yi2/he2/li4 na4/dou1/bu2/tai4/xiang1 xin4 .",
+          "de": "Xinyi und Lena glauben ihm nicht so recht.",
+          "lit": "Xinyi und Lena glauben beide nicht sehr."
+        },
+        {
+          "id": "h4-st10-06",
+          "zh": "欣怡给他看着时间。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "给|gei3",
+            "他|ta1",
+            "看|kan4",
+            "着|zhe5",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "xin1 yi2/gei3/ta1/kan4/zhe5/shi2 jian1 .",
+          "de": "Xinyi stoppt ihm die Zeit.",
+          "lit": "Xinyi achtet für ihn auf die Zeit."
+        },
+        {
+          "id": "h4-st10-07",
+          "zh": "听力和阅读，浩然做得很快，比丽娜快多了。",
+          "words": [
+            "听力|ting1 li4",
+            "和|he2",
+            "阅读|yue4 du2",
+            "浩然|hao4 ran2",
+            "做|zuo4",
+            "得|de5",
+            "很|hen3",
+            "快|kuai4",
+            "比|bi3",
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "ting1 li4/he2/yue4 du2 , hao4 ran2/zuo4/de5/hen3/kuai4 , bi3/li4 na4/kuai4/duo1/le5 .",
+          "de": "Hören und Lesen schafft Haoran schnell, viel schneller als Lena.",
+          "lit": "Hörverstehen und Lesen macht Haoran sehr schnell, viel schneller als Lena."
+        },
+        {
+          "id": "h4-st10-08",
+          "zh": "可是最后要用笔写句子，有三个字他忘了怎么写。",
+          "words": [
+            "可是|ke3 shi4",
+            "最后|zui4 hou4",
+            "要|yao4",
+            "用|yong4",
+            "笔|bi3",
+            "写|xie3",
+            "句子|ju4 zi5",
+            "有|you3",
+            "三|san1",
+            "个|ge4",
+            "字|zi4",
+            "他|ta1",
+            "忘|wang4",
+            "了|le5",
+            "怎么|zen3 me5",
+            "写|xie3"
+          ],
+          "spoken": "ke3 shi4/zui4 hou4/yao4/yong4/bi2/xie3/ju4 zi5 , you3/san1/ge5/zi4/ta1/wang4/le5/zen3 me5/xie3 .",
+          "de": "Doch am Ende muss er Sätze mit dem Stift schreiben, und bei drei Zeichen hat er vergessen, wie sie gehen.",
+          "lit": "Aber zuletzt muss man mit dem Stift Sätze schreiben, bei drei Zeichen hat er vergessen, wie man sie schreibt."
+        },
+        {
+          "id": "h4-st10-09",
+          "para": true,
+          "zh": "他平时只用手机打字，已经很久没有用笔写字了。",
+          "words": [
+            "他|ta1",
+            "平时|ping2 shi2",
+            "只|zhi3",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "打|da3",
+            "字|zi4",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "久|jiu3",
+            "没有|mei2 you3",
+            "用|yong4",
+            "笔|bi3",
+            "写|xie3",
+            "字|zi4",
+            "了|le5"
+          ],
+          "spoken": "ta1/ping2 shi2/zhi3/yong4/shou3 ji1/da3/zi4 , yi3 jing1/hen2/jiu3/mei2 you3/yong4/bi2/xie3/zi4/le5 .",
+          "de": "Sonst tippt er nur auf dem Handy und hat lange nicht mehr mit dem Stift geschrieben.",
+          "lit": "Gewöhnlich tippt er nur mit dem Handy, er hat schon lange nicht mehr mit dem Stift Zeichen geschrieben."
+        },
+        {
+          "id": "h4-st10-10",
+          "zh": "他小声问丽娜，丽娜马上就写出来了。",
+          "words": [
+            "他|ta1",
+            "小|xiao3",
+            "声|sheng1",
+            "问|wen4",
+            "丽娜|li4 na4",
+            "丽娜|li4 na4",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "写|xie3",
+            "出来|chu1 lai2",
+            "了|le5"
+          ],
+          "spoken": "ta1/xiao3/sheng1/wen4/li4 na4 , li4 na4/ma3 shang4/jiu4/xie3/chu1 lai5/le5 .",
+          "de": "Er fragt Lena leise, und Lena schreibt sie ihm sofort hin.",
+          "lit": "Er fragt Lena mit leiser Stimme, Lena schreibt sie sofort heraus."
+        },
+        {
+          "id": "h4-st10-11",
+          "zh": "这三个字，她这个星期刚刚练习过。",
+          "words": [
+            "这|zhe4",
+            "三|san1",
+            "个|ge4",
+            "字|zi4",
+            "她|ta1",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "刚刚|gang1 gang1",
+            "练习|lian4 xi2",
+            "过|guo5"
+          ],
+          "spoken": "zhe4/san1/ge5/zi4 , ta1/zhe4 ge5/xing1 qi1/gang1 gang1/lian4 xi2/guo5 .",
+          "de": "Genau diese drei Zeichen hat sie diese Woche geübt.",
+          "lit": "Diese drei Zeichen hat sie diese Woche gerade eben geübt."
+        },
+        {
+          "id": "h4-st10-12",
+          "zh": "浩然很不好意思。",
+          "words": [
+            "浩然|hao4 ran2",
+            "很|hen3",
+            "不好意思|bu4 hao3 yi4 si5"
+          ],
+          "spoken": "hao4 ran2/hen3/bu4 hao3 yi4 si5 .",
+          "de": "Haoran ist das sehr peinlich."
+        },
+        {
+          "id": "h4-st10-13",
+          "para": true,
+          "zh": "最后，写句子浩然错的比丽娜还多。",
+          "words": [
+            "最后|zui4 hou4",
+            "写|xie3",
+            "句子|ju4 zi5",
+            "浩然|hao4 ran2",
+            "错|cuo4",
+            "的|de5",
+            "比|bi3",
+            "丽娜|li4 na4",
+            "还|hai2",
+            "多|duo1"
+          ],
+          "spoken": "zui4 hou4 , xie3/ju4 zi5/hao4 ran2/cuo4/de5/bi3/li4 na4/hai2/duo1 .",
+          "de": "Am Ende hat Haoran beim Sätzeschreiben sogar mehr Fehler als Lena.",
+          "lit": "Am Ende, beim Sätzeschreiben, sind Haorans falsche (Antworten) sogar mehr als Lenas."
+        },
+        {
+          "id": "h4-st10-14",
+          "zh": "丽娜笑着问他：“难道你也想放弃吗？”",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "着|zhe5",
+            "问|wen4",
+            "他|ta1",
+            "难道|nan2 dao4",
+            "你|ni3",
+            "也|ye3",
+            "想|xiang3",
+            "放弃|fang4 qi4",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4/xiao4/zhe5/wen4/ta1 : nan2 dao4/ni2/ye2/xiang3/fang4 qi4/ma5 ?",
+          "de": "Lena fragt ihn lachend: „Willst du jetzt etwa auch aufgeben?“",
+          "lit": "Lena fragt ihn lachend: „Willst du etwa auch aufgeben?“"
+        },
+        {
+          "id": "h4-st10-15",
+          "zh": "浩然说不放弃，从那天起，他每天晚上都跟丽娜一起练习写字，一天写十个字。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "不|bu4",
+            "放弃|fang4 qi4",
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "起|qi3",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "一起|yi4 qi3",
+            "练习|lian4 xi2",
+            "写|xie3",
+            "字|zi4",
+            "一|yi1",
+            "天|tian1",
+            "写|xie3",
+            "十|shi2",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "hao4 ran2/shuo1/bu2/fang4 qi4 , cong2/na4/tian1/qi3 , ta1/mei3/tian1/wan3 shang5/dou1/gen1/li4 na4/yi4 qi3/lian4 xi2/xie3/zi4 , yi4/tian1/xie3/shi2/ge5/zi4 .",
+          "de": "Haoran sagt, er gibt nicht auf. Seit dem Tag übt er jeden Abend mit Lena Zeichenschreiben, zehn Zeichen am Tag.",
+          "lit": "Haoran sagt, nicht aufgeben; von jenem Tag an übt er jeden Abend zusammen mit Lena, Zeichen zu schreiben, an einem Tag schreibt er zehn Zeichen."
+        },
+        {
+          "id": "h4-st10-16",
+          "zh": "丽娜的信心也回来了。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "信心|xin4 xin1",
+            "也|ye3",
+            "回来|hui2 lai2",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/de5/xin4 xin1/ye3/hui2 lai5/le5 .",
+          "de": "Und Lena hat ihre Zuversicht wieder.",
+          "lit": "Lenas Zuversicht ist auch zurückgekommen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht Lena diese Woche jeden Tag?",
+          "options": [
+            "Sie löst alte Prüfungsaufgaben.",
+            "Sie lernt im Café.",
+            "Sie schreibt Aufsätze."
+          ],
+          "answer": 0,
+          "at": "h4-st10-01"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st10-02",
+          "q": {
+            "id": "h4-st10-q1",
+            "zh": "丽娜昨天为什么猜了五个题？",
+            "words": [
+              "丽娜|li4 na4",
+              "昨天|zuo2 tian1",
+              "为什么|wei4 shen2 me5",
+              "猜|cai1",
+              "了|le5",
+              "五|wu3",
+              "个|ge4",
+              "题|ti2"
+            ],
+            "spoken": "li4 na4/zuo2 tian1/wei4 shen2 me5/cai1/le5/wu3/ge5/ti2 ?",
+            "de": "Warum hat Lena gestern fünf Aufgaben geraten?"
+          },
+          "options": [
+            {
+              "id": "h4-st10-q1a",
+              "zh": "她阅读做得太慢了。",
+              "words": [
+                "她|ta1",
+                "阅读|yue4 du2",
+                "做|zuo4",
+                "得|de5",
+                "太|tai4",
+                "慢|man4",
+                "了|le5"
+              ],
+              "spoken": "ta1/yue4 du2/zuo4/de5/tai4/man4/le5 .",
+              "de": "Sie war beim Lesen zu langsam."
+            },
+            {
+              "id": "h4-st10-q1b",
+              "zh": "她的听力不好。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "听力|ting1 li4",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "ta1/de5/ting1 li4/bu4/hao3 .",
+              "de": "Ihr Hörverstehen ist schlecht."
+            },
+            {
+              "id": "h4-st10-q1c",
+              "zh": "她不想做了。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "做|zuo4",
+                "了|le5"
+              ],
+              "spoken": "ta1/bu4/xiang3/zuo4/le5 .",
+              "de": "Sie hatte keine Lust mehr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum macht Haoran selbst eine Prüfung?",
+          "options": [
+            "Lena soll wieder Zuversicht bekommen.",
+            "Er will sich auch anmelden.",
+            "Xinyi will ihn prüfen."
+          ],
+          "answer": 0,
+          "at": "h4-st10-04"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st10-03",
+          "gap": 2,
+          "wrong": [
+            "复杂|fu4 za2",
+            "答案|da2 an4"
+          ]
+        },
+        {
+          "q": "Wo hat Haoran Probleme?",
+          "options": [
+            "beim Schreiben mit dem Stift",
+            "beim Hören",
+            "beim Lesen"
+          ],
+          "answer": 0,
+          "at": "h4-st10-08"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st10-09",
+          "at": "h4-st10-12",
+          "q": {
+            "id": "h4-st10-q2",
+            "zh": "浩然为什么忘了怎么写？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "忘|wang4",
+              "了|le5",
+              "怎么|zen3 me5",
+              "写|xie3"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/wang4/le5/zen3 me5/xie3 ?",
+            "de": "Warum weiß Haoran nicht mehr, wie man die Zeichen schreibt?"
+          },
+          "options": [
+            {
+              "id": "h4-st10-q2a",
+              "zh": "他平时只用手机打字。",
+              "words": [
+                "他|ta1",
+                "平时|ping2 shi2",
+                "只|zhi3",
+                "用|yong4",
+                "手机|shou3 ji1",
+                "打|da3",
+                "字|zi4"
+              ],
+              "spoken": "ta1/ping2 shi2/zhi3/yong4/shou3 ji1/da3/zi4 .",
+              "de": "Er tippt sonst nur auf dem Handy."
+            },
+            {
+              "id": "h4-st10-q2b",
+              "zh": "他没有笔。",
+              "words": [
+                "他|ta1",
+                "没有|mei2 you3",
+                "笔|bi3"
+              ],
+              "spoken": "ta1/mei2 you2/bi3 .",
+              "de": "Er hat keinen Stift."
+            },
+            {
+              "id": "h4-st10-q2c",
+              "zh": "这些字太复杂了。",
+              "words": [
+                "这些|zhe4 xie1",
+                "字|zi4",
+                "太|tai4",
+                "复杂|fu4 za2",
+                "了|le5"
+              ],
+              "spoken": "zhe4 xie1/zi4/tai4/fu4 za2/le5 .",
+              "de": "Die Zeichen sind zu kompliziert."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st10-13",
+            "h4-st10-14",
+            "h4-st10-15",
+            "h4-st10-16"
+          ]
+        },
+        {
+          "q": "Was macht Haoran seit diesem Tag?",
+          "options": [
+            "Er übt jeden Abend mit Lena Zeichen.",
+            "Er tippt nur noch auf dem Handy.",
+            "Er meldet sich für die Prüfung an."
+          ],
+          "answer": 0,
+          "at": "h4-st10-15"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "怀疑|huai2 yi2",
+            "放弃|fang4 qi4",
+            "信心|xin4 xin1",
+            "试题|shi4 ti2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
@@ -5373,7 +5920,7 @@
           "zh": "小区只在两个地方放垃圾桶：大门口和三号楼后面。",
           "words": [
             "小区|xiao3 qu1",
-            "只|zhi1",
+            "只|zhi3",
             "在|zai4",
             "两|liang3",
             "个|ge4",
@@ -5389,7 +5936,7 @@
             "楼|lou2",
             "后面|hou4 mian4"
           ],
-          "spoken": "xiao3 qu1/zhi1/zai4/liang3/ge5/di4 fang5/fang4/la1 ji1/tong3 : da4/men2 kou3/he2/san1/hao4/lou2/hou4 mian5 .",
+          "spoken": "xiao3 qu1/zhi3/zai4/liang3/ge5/di4 fang5/fang4/la1 ji1/tong3 : da4/men2 kou3/he2/san1/hao4/lou2/hou4 mian5 .",
           "de": "Tonnen gibt es dann nur noch an zwei Stellen: am Haupttor und hinter Haus 3.",
           "lit": "Die Wohnanlage stellt nur an zwei Orten Mülltonnen hin: am großen Tor und hinter Haus Nummer drei."
         },

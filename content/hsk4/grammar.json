@@ -2597,6 +2597,206 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g240",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 332",
+      "title": "Damit: 早一点儿报名，好有时间准备",
+      "summary": "Steht 好 im zweiten Teil eines Satzes vor einem Verb, heißt es „damit, um … zu können“: 早一点儿报名，好有时间准备。 Melde dich früh an, damit du Zeit zur Vorbereitung hast.",
+      "explain": [
+        "Der erste Teil sagt, was man tut, der zweite mit 好, wozu: 你把网址发给我，我好去看看。",
+        "Hat der zweite Teil ein eigenes Subjekt, steht es vor 好: 我好去看看. Oft folgt 让: 好让她练习 „damit sie üben kann“.",
+        "好 heißt hier nicht „gut“; es klingt nach Gespräch. Geschrieben sagt man eher 以便 (yǐbiàn) oder 为了."
+      ],
+      "patterns": [
+        {
+          "form": "…，(Subjekt) + 好 + Verb …",
+          "de": "…, damit (jemand) … kann"
+        },
+        {
+          "form": "…，好让 + Person + Verb …",
+          "de": "…, damit jemand … kann"
+        }
+      ],
+      "examples": [
+        "h4-l44-s25",
+        "h4-l44-s26",
+        "h4-l44-s28"
+      ],
+      "pitfalls": [
+        "好 steht im zweiten Teil, nie am Anfang des ganzen Satzes: 早一点儿报名，好有时间准备."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g241",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 284",
+      "title": "Jedes bisschen zählt: 学一点儿是一点儿",
+      "summary": "Mit Verb + 一X是一X sagt man: Mach so viel, wie eben geht, jedes Stück zählt. 时间不多了，学一点儿是一点儿。 Viel Zeit ist nicht mehr, jedes bisschen Lernen zählt.",
+      "explain": [
+        "Vor und hinter 是 steht dieselbe Menge, davor ein Verb: 学一点儿是一点儿, 看一点儿是一点儿. Oft steht 能 davor: 能记一点儿是一点儿 „was man sich merken kann, ist gewonnen“.",
+        "Statt 一点儿 geht auch ein Zählwort: 过一天是一天 (guò yì tiān shì yì tiān). Das heißt „einfach in den Tag hinein leben“, ohne Plan und Ziel, und klingt nicht gut."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 一点儿是一点儿",
+          "de": "jedes bisschen … zählt"
+        },
+        {
+          "form": "过一天是一天 (guò yì tiān shì yì tiān)",
+          "de": "in den Tag hinein leben"
+        }
+      ],
+      "examples": [
+        "h4-l45-s09",
+        "h4-l45-s12",
+        "h4-l45-s14"
+      ],
+      "pitfalls": [
+        "Beide Male dieselbe Menge: 学一点儿是一点儿, nicht 学一点儿是一天."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g242",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Lernen im Lesesaal",
+      "summary": "Vor Prüfungen lernen viele Studierende in China jeden Tag in der Bibliothek oder im Lesesaal (自习室 zìxíshì). Dann sind die Plätze knapp, und wer früh kommt, bekommt einen.",
+      "explain": [
+        "Wer einen Platz freihalten will, legt Bücher auf den Tisch (占座 zhàn zuò). Viele Unibibliotheken erlauben das nicht mehr: Man wählt den Platz am Automaten oder mit dem Handy. In der Bibliothek der China University of Petroleum in Peking bleibt ein Platz frei, wenn man kurz weggeht, sonst nur 20 Minuten (mittags und abends 50).",
+        "Auch öffentliche Bibliotheken in Peking sind streng. In der Hauptstadtbibliothek gilt seit November 2026: ein Mensch, ein Platz, wer zuerst kommt, sitzt. Wer länger als 60 Minuten weg ist, hat seinen Platz aufgegeben."
+      ],
+      "patterns": [
+        {
+          "form": "自习室 (zìxíshì)",
+          "de": "Lesesaal, Raum zum selbstständigen Lernen"
+        },
+        {
+          "form": "占座 (zhàn zuò)",
+          "de": "einen Platz freihalten"
+        },
+        {
+          "form": "一人一座 (yì rén yí zuò)",
+          "de": "ein Mensch, ein Platz"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g243",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 253",
+      "title": "Wie oft: 重新, 再次, 往往, 偶尔, 老",
+      "summary": "Diese Wörter stehen vor dem Verb und sagen, wie oft etwas geschieht: 重新 „noch einmal, von vorn“, 再次 „ein weiteres Mal“, 往往 „meistens, in der Regel“, 偶尔 „ab und zu“, 老 und 老是 „immer wieder“. 错了很多，她只能重新做一遍。 Sie hat viele Fehler und muss alles noch einmal machen.",
+      "explain": [
+        "重新 heißt: noch einmal und diesmal anders oder von vorn (重新做, 重新开始). 再次 zählt nur ein weiteres Mal und klingt förmlich: 王老师再次告诉大家 ….",
+        "往往 sagt, was unter bestimmten Umständen meistens so ist, eine Erfahrung: 题越长，往往越难. Für eigene Pläne sagt man 常常: 我以后常常来.",
+        "偶尔 heißt „ab und zu, selten“. 老 und 老是 heißen „immer wieder“ und klingen oft nach Ärger: 他老是迟到."
+      ],
+      "patterns": [
+        {
+          "form": "重新 / 再次 + Verb",
+          "de": "noch einmal, von vorn / erneut …"
+        },
+        {
+          "form": "往往 + Verb",
+          "de": "meistens, in der Regel …"
+        },
+        {
+          "form": "偶尔 / 老 + Verb",
+          "de": "ab und zu / immer wieder …"
+        }
+      ],
+      "examples": [
+        "h4-l46-s09",
+        "h4-l46-s10",
+        "h4-l46-s13"
+      ],
+      "pitfalls": [
+        "往往 nicht für Pläne: 我以后常常来, nicht 我以后往往来."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g244",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 256",
+      "title": "Vielleicht und leider: 也许, 恐怕",
+      "summary": "也许 heißt „vielleicht“. 恐怕 heißt „wahrscheinlich, ich fürchte“ und sagt, dass man etwas Unangenehmes erwartet. 也许你太累了。 Vielleicht bist du zu müde. 这次我恐怕要失败了。 Ich fürchte, diesmal falle ich durch.",
+      "explain": [
+        "Beide stehen vor dem Verb oder am Anfang des Satzes: 也许明天会下雨, 恐怕时间来不及了.",
+        "也许 ist neutral und unsicher, wie 可能. 恐怕 vermutet und fürchtet zugleich; es passt zu schlechten Nachrichten und höflichen Absagen: 今天晚上恐怕不行."
+      ],
+      "patterns": [
+        {
+          "form": "也许 + Verb / Satz",
+          "de": "vielleicht …"
+        },
+        {
+          "form": "恐怕 + Verb / Satz",
+          "de": "wahrscheinlich, ich fürchte …"
+        }
+      ],
+      "examples": [
+        "h4-l47-s08",
+        "h4-l47-s09",
+        "h4-l47-s10",
+        "h4-l47-s11"
+      ],
+      "pitfalls": [
+        "Für Gutes klingt 恐怕 seltsam: 也许考试比练习容易, nicht 恐怕考试比练习容易."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g245",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 297",
+      "title": "Etwa nicht? 难道 … 吗？",
+      "summary": "难道 macht eine Frage zur rhetorischen Frage: Man erwartet keine Antwort, sondern meint das Gegenteil. 难道你想放弃吗？ Du willst doch nicht etwa aufgeben?",
+      "explain": [
+        "难道 steht vor dem Verb oder am Anfang des Satzes, am Ende steht meist 吗.",
+        "Ist die Frage bejaht, meint man „nein“: 难道考试比身体更重要吗？ „Ist die Prüfung etwa wichtiger als die Gesundheit?“ Ist sie verneint, meint man „doch“: 难道你不知道吗？ „Weißt du das etwa nicht?“",
+        "Man ist dabei erstaunt oder ein wenig vorwurfsvoll."
+      ],
+      "patterns": [
+        {
+          "form": "难道 + Satz + 吗？",
+          "de": "etwa …? (gemeint ist das Gegenteil)"
+        }
+      ],
+      "examples": [
+        "h4-l47-s22",
+        "h4-l47-s23",
+        "h4-l47-s24",
+        "h4-l47-s25"
+      ],
+      "pitfalls": [
+        "Wer wirklich etwas wissen will, fragt ohne 难道: 你想放弃吗？ 难道你想放弃吗？ sagt schon, dass man es für falsch hält."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }
