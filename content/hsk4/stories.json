@@ -2151,6 +2151,543 @@
       }
     },
     {
+      "id": "h4-st05",
+      "title": "Nicht zu verkaufen",
+      "scene": "Die Gäste aus Deutschland besichtigen die Fabrik. Vor dem Werk steht ein altes Fahrrad.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st05-01",
+          "zh": "第二天，浩然和丽娜带着两位德国客人去参观工厂。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "丽娜|li4 na4",
+            "带|dai4",
+            "着|zhe5",
+            "两|liang3",
+            "位|wei4",
+            "德国|de2 guo2",
+            "客人|ke4 ren2",
+            "去|qu4",
+            "参观|can1 guan1",
+            "工厂|gong1 chang3"
+          ],
+          "spoken": "di4/er4/tian1 , hao4 ran2/he2/li4 na4/dai4/zhe5/liang3/wei4/de2 guo2/ke4 ren2/qu4/can1 guan1/gong1 chang3 .",
+          "de": "Am nächsten Tag besichtigen Haoran und Lena mit den beiden Gästen aus Deutschland die Fabrik.",
+          "lit": "Am zweiten Tag nehmen Haoran und Lena die zwei deutschen Gäste mit, die Fabrik besichtigen."
+        },
+        {
+          "id": "h4-st05-02",
+          "zh": "工厂在城外，离公司有四十公里。",
+          "words": [
+            "工厂|gong1 chang3",
+            "在|zai4",
+            "城|cheng2",
+            "外|wai4",
+            "离|li2",
+            "公司|gong1 si1",
+            "有|you3",
+            "四|si4",
+            "十|shi2",
+            "公里|gong1 li3"
+          ],
+          "spoken": "gong1 chang3/zai4/cheng2/wai4 , li2/gong1 si1/you3/si4/shi2/gong1 li3 .",
+          "de": "Die Fabrik liegt außerhalb der Stadt, vierzig Kilometer vom Büro entfernt.",
+          "lit": "Die Fabrik ist außerhalb der Stadt, von der Firma vierzig Kilometer entfernt."
+        },
+        {
+          "id": "h4-st05-03",
+          "zh": "那位女士是德国公司的经理，她什么都想看看，问了很多技术的问题。",
+          "words": [
+            "那|na4",
+            "位|wei4",
+            "女士|nv3 shi4",
+            "是|shi4",
+            "德国|de2 guo2",
+            "公司|gong1 si1",
+            "的|de5",
+            "经理|jing1 li3",
+            "她|ta1",
+            "什么|shen2 me5",
+            "都|dou1",
+            "想|xiang3",
+            "看看|kan4 kan5",
+            "问|wen4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "技术|ji4 shu4",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "na4/wei4/nv3 shi4/shi4/de2 guo2/gong1 si1/de5/jing1 li3 , ta1/shen2 me5/dou1/xiang3/kan4 kan5 , wen4/le5/hen3/duo1/ji4 shu4/de5/wen4 ti2 .",
+          "de": "Die Dame ist die Chefin der deutschen Firma. Sie will alles sehen und stellt viele Fragen zur Technik.",
+          "lit": "Jene Dame ist die Geschäftsführerin der deutschen Firma, sie will alles anschauen und hat viele Technikfragen gestellt."
+        },
+        {
+          "id": "h4-st05-04",
+          "zh": "有些技术词语，丽娜用德语也不知道怎么说。",
+          "words": [
+            "有些|you3 xie1",
+            "技术|ji4 shu4",
+            "词语|ci2 yu3",
+            "丽娜|li4 na4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "you3 xie1/ji4 shu4/ci2 yu3 , li4 na4/yong4/de2 yu2/ye3/bu4/zhi1 dao4/zen3 me5/shuo1 .",
+          "de": "Manche Fachwörter kann Lena nicht einmal auf Deutsch sagen.",
+          "lit": "Bei manchen Technikwörtern weiß Lena auch auf Deutsch nicht, wie man sie sagt."
+        },
+        {
+          "id": "h4-st05-05",
+          "para": true,
+          "zh": "在工厂门口，放着一辆很旧的自行车。",
+          "words": [
+            "在|zai4",
+            "工厂|gong1 chang3",
+            "门口|men2 kou3",
+            "放|fang4",
+            "着|zhe5",
+            "一|yi1",
+            "辆|liang4",
+            "很|hen3",
+            "旧|jiu4",
+            "的|de5",
+            "自行车|zi4 xing2 che1"
+          ],
+          "spoken": "zai4/gong1 chang3/men2 kou3 , fang4/zhe5/yi2/liang4/hen3/jiu4/de5/zi4 xing2 che1 .",
+          "de": "Vor dem Eingang der Fabrik steht ein sehr altes Fahrrad.",
+          "lit": "Am Eingang der Fabrik steht ein sehr altes Fahrrad."
+        },
+        {
+          "id": "h4-st05-06",
+          "zh": "一位老工人告诉他们，这是工厂做的第一辆车。",
+          "words": [
+            "一|yi1",
+            "位|wei4",
+            "老|lao3",
+            "工人|gong1 ren2",
+            "告诉|gao4 su5",
+            "他们|ta1 men5",
+            "这|zhe4",
+            "是|shi4",
+            "工厂|gong1 chang3",
+            "做|zuo4",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "辆|liang4",
+            "车|che1"
+          ],
+          "spoken": "yi2/wei4/lao3/gong1 ren2/gao4 su5/ta1 men5 , zhe4/shi4/gong1 chang3/zuo4/de5/di4/yi1/liang4/che1 .",
+          "de": "Ein alter Arbeiter erzählt ihnen, dass es das erste Rad ist, das die Fabrik gebaut hat.",
+          "lit": "Ein alter Arbeiter sagt ihnen, das ist das erste Fahrzeug, das die Fabrik gemacht hat."
+        },
+        {
+          "id": "h4-st05-07",
+          "zh": "他在这儿干活儿已经三十年了，每天都骑这辆车上班。",
+          "words": [
+            "他|ta1",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "干活儿|gan4 huo2 r5",
+            "已经|yi3 jing1",
+            "三|san1",
+            "十|shi2",
+            "年|nian2",
+            "了|le5",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "骑|qi2",
+            "这|zhe4",
+            "辆|liang4",
+            "车|che1",
+            "上班|shang4 ban1"
+          ],
+          "spoken": "ta1/zai4/zhe4 r5/gan4 huo2 r5/yi3 jing1/san1/shi2/nian2/le5 , mei3/tian1/dou1/qi2/zhe4/liang4/che1/shang4 ban1 .",
+          "de": "Er arbeitet hier schon seit dreißig Jahren und fährt jeden Tag mit diesem Rad zur Arbeit.",
+          "lit": "Er arbeitet hier schon dreißig Jahre, jeden Tag fährt er dieses Rad zur Arbeit."
+        },
+        {
+          "id": "h4-st05-08",
+          "para": true,
+          "zh": "那位女士骑了一会儿，觉得它不仅还能骑，而且骑起来很舒服。",
+          "words": [
+            "那|na4",
+            "位|wei4",
+            "女士|nv3 shi4",
+            "骑|qi2",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "觉得|jue2 de5",
+            "它|ta1",
+            "不仅|bu4 jin3",
+            "还|hai2",
+            "能|neng2",
+            "骑|qi2",
+            "而且|er2 qie3",
+            "骑|qi2",
+            "起来|qi3 lai2",
+            "很|hen3",
+            "舒服|shu1 fu5"
+          ],
+          "spoken": "na4/wei4/nv3 shi4/qi2/le5/yi2 hui4 r5 , jue2 de5/ta1/bu4 jin3/hai2/neng2/qi2 , er2 qie3/qi2/qi3 lai5/hen3/shu1 fu5 .",
+          "de": "Die Dame fährt eine Weile damit und findet, dass es nicht nur noch fährt, sondern sich auch sehr angenehm fährt.",
+          "lit": "Jene Dame ist eine Weile gefahren und findet, es kann nicht nur noch gefahren werden, sondern ist beim Fahren auch sehr bequem."
+        },
+        {
+          "id": "h4-st05-09",
+          "zh": "她想把这辆车买回德国，让那儿的客人看看中国自行车的质量。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "把|ba3",
+            "这|zhe4",
+            "辆|liang4",
+            "车|che1",
+            "买|mai3",
+            "回|hui2",
+            "德国|de2 guo2",
+            "让|rang4",
+            "那儿|na4 r5",
+            "的|de5",
+            "客人|ke4 ren2",
+            "看看|kan4 kan5",
+            "中国|zhong1 guo2",
+            "自行车|zi4 xing2 che1",
+            "的|de5",
+            "质量|zhi4 liang4"
+          ],
+          "spoken": "ta1/xiang2/ba3/zhe4/liang4/che1/mai3/hui2/de2 guo2 , rang4/na4 r5/de5/ke4 ren2/kan4 kan5/zhong1 guo2/zi4 xing2 che1/de5/zhi4 liang4 .",
+          "de": "Sie will das Rad kaufen und mit nach Deutschland nehmen, damit die Kunden dort sehen, welche Qualität chinesische Fahrräder haben.",
+          "lit": "Sie will dieses Fahrzeug kaufen und nach Deutschland zurückbringen, die Kunden dort die Qualität chinesischer Fahrräder sehen lassen."
+        },
+        {
+          "id": "h4-st05-10",
+          "zh": "她说，多少钱都可以。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "多少|duo1 shao5",
+            "钱|qian2",
+            "都|dou1",
+            "可以|ke3 yi3"
+          ],
+          "spoken": "ta1/shuo1 , duo1 shao5/qian2/dou1/ke2 yi3 .",
+          "de": "Sie sagt, der Preis spielt keine Rolle.",
+          "lit": "Sie sagt, wie viel Geld auch immer, es geht."
+        },
+        {
+          "id": "h4-st05-11",
+          "para": true,
+          "zh": "老工人笑了笑，说这辆车不卖。",
+          "words": [
+            "老|lao3",
+            "工人|gong1 ren2",
+            "笑了笑|xiao4 le5 xiao4",
+            "说|shuo1",
+            "这|zhe4",
+            "辆|liang4",
+            "车|che1",
+            "不|bu4",
+            "卖|mai4"
+          ],
+          "spoken": "lao3/gong1 ren2/xiao4 le5 xiao4 , shuo1/zhe4/liang4/che1/bu2/mai4 .",
+          "de": "Der alte Arbeiter lächelt und sagt, das Rad ist nicht zu verkaufen.",
+          "lit": "Der alte Arbeiter hat kurz gelacht und gesagt, dieses Fahrzeug verkauft man nicht."
+        },
+        {
+          "id": "h4-st05-12",
+          "zh": "他说，厂里的新车比这辆还好，她可以买新的。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "厂|chang3",
+            "里|li3",
+            "的|de5",
+            "新|xin1",
+            "车|che1",
+            "比|bi3",
+            "这|zhe4",
+            "辆|liang4",
+            "还|hai2",
+            "好|hao3",
+            "她|ta1",
+            "可以|ke3 yi3",
+            "买|mai3",
+            "新|xin1",
+            "的|de5"
+          ],
+          "spoken": "ta1/shuo1 , chang3/li5/de5/xin1/che1/bi3/zhe4/liang4/hai2/hao3 , ta1/ke2 yi2/mai3/xin1/de5 .",
+          "de": "Er sagt, die neuen Räder des Werks sind noch besser als dieses, sie kann ja neue kaufen.",
+          "lit": "Er sagt, die neuen Fahrzeuge im Werk sind noch besser als dieses, sie kann neue kaufen."
+        },
+        {
+          "id": "h4-st05-13",
+          "zh": "那位女士听了，也笑了，说那她就买新的吧。",
+          "words": [
+            "那|na4",
+            "位|wei4",
+            "女士|nv3 shi4",
+            "听|ting1",
+            "了|le5",
+            "也|ye3",
+            "笑|xiao4",
+            "了|le5",
+            "说|shuo1",
+            "那|na4",
+            "她|ta1",
+            "就|jiu4",
+            "买|mai3",
+            "新|xin1",
+            "的|de5",
+            "吧|ba5"
+          ],
+          "spoken": "na4/wei4/nv3 shi4/ting1/le5 , ye3/xiao4/le5 , shuo1/na4/ta1/jiu4/mai3/xin1/de5/ba5 .",
+          "de": "Die Dame hört das, lacht auch und sagt, dann kauft sie eben neue.",
+          "lit": "Jene Dame hat es gehört, auch gelacht und gesagt, dann kauft sie eben neue."
+        },
+        {
+          "id": "h4-st05-14",
+          "zh": "回去的路上，浩然说，公司里最会卖车的人不是他，是那位老工人。",
+          "words": [
+            "回去|hui2 qu4",
+            "的|de5",
+            "路上|lu4 shang5",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "公司|gong1 si1",
+            "里|li3",
+            "最|zui4",
+            "会|hui4",
+            "卖|mai4",
+            "车|che1",
+            "的|de5",
+            "人|ren2",
+            "不|bu4",
+            "是|shi4",
+            "他|ta1",
+            "是|shi4",
+            "那|na4",
+            "位|wei4",
+            "老|lao3",
+            "工人|gong1 ren2"
+          ],
+          "spoken": "hui2 qu5/de5/lu4 shang5 , hao4 ran2/shuo1 , gong1 si1/li5/zui4/hui4/mai4/che1/de5/ren2/bu2/shi4/ta1 , shi4/na4/wei4/lao3/gong1 ren2 .",
+          "de": "Auf dem Rückweg sagt Haoran, der beste Verkäufer der Firma ist nicht er, sondern der alte Arbeiter.",
+          "lit": "Auf dem Weg zurück sagt Haoran, der Mensch in der Firma, der am besten Räder verkaufen kann, ist nicht er, sondern jener alte Arbeiter."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo liegt die Fabrik?",
+          "options": [
+            "außerhalb der Stadt",
+            "neben Haorans Büro",
+            "am Flughafen"
+          ],
+          "answer": 0,
+          "at": "h4-st05-02"
+        },
+        {
+          "q": "Was fällt Lena schwer?",
+          "options": [
+            "Manche Fachwörter kennt sie nicht einmal auf Deutsch.",
+            "Sie versteht die Dame nicht.",
+            "Sie kann nicht Rad fahren."
+          ],
+          "answer": 0,
+          "at": "h4-st05-04"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st05-05",
+          "at": "h4-st05-07",
+          "q": {
+            "id": "h4-st05-q1",
+            "zh": "门口的那辆自行车是什么车？",
+            "words": [
+              "门口|men2 kou3",
+              "的|de5",
+              "那|na4",
+              "辆|liang4",
+              "自行车|zi4 xing2 che1",
+              "是|shi4",
+              "什么|shen2 me5",
+              "车|che1"
+            ],
+            "spoken": "men2 kou3/de5/na4/liang4/zi4 xing2 che1/shi4/shen2 me5/che1 ?",
+            "de": "Was für ein Fahrrad steht vor dem Eingang?"
+          },
+          "options": [
+            {
+              "id": "h4-st05-q1a",
+              "zh": "工厂做的第一辆车。",
+              "words": [
+                "工厂|gong1 chang3",
+                "做|zuo4",
+                "的|de5",
+                "第|di4",
+                "一|yi1",
+                "辆|liang4",
+                "车|che1"
+              ],
+              "spoken": "gong1 chang3/zuo4/de5/di4/yi1/liang4/che1 .",
+              "de": "Das erste Rad, das die Fabrik gebaut hat."
+            },
+            {
+              "id": "h4-st05-q1b",
+              "zh": "那位女士的车。",
+              "words": [
+                "那|na4",
+                "位|wei4",
+                "女士|nv3 shi4",
+                "的|de5",
+                "车|che1"
+              ],
+              "spoken": "na4/wei4/nv3 shi4/de5/che1 .",
+              "de": "Das Rad der Dame."
+            },
+            {
+              "id": "h4-st05-q1c",
+              "zh": "工厂最新的车。",
+              "words": [
+                "工厂|gong1 chang3",
+                "最|zui4",
+                "新|xin1",
+                "的|de5",
+                "车|che1"
+              ],
+              "spoken": "gong1 chang3/zui4/xin1/de5/che1 .",
+              "de": "Das neueste Rad der Fabrik."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st05-08",
+            "h4-st05-09",
+            "h4-st05-10"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-st05-09",
+          "gap": 17,
+          "wrong": [
+            "工人|gong1 ren2",
+            "门口|men2 kou3"
+          ]
+        },
+        {
+          "q": "Wie lange arbeitet der alte Arbeiter schon in der Fabrik?",
+          "options": [
+            "seit dreißig Jahren",
+            "seit drei Jahren",
+            "seit dreizehn Jahren"
+          ],
+          "answer": 0,
+          "at": "h4-st05-07"
+        },
+        {
+          "q": "Was antwortet der alte Arbeiter auf das Angebot?",
+          "options": [
+            "Das Rad ist nicht zu verkaufen.",
+            "Sie soll mehr Geld geben.",
+            "Sie kann es morgen abholen."
+          ],
+          "answer": 0,
+          "at": "h4-st05-11"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st05-11",
+          "at": "h4-st05-13",
+          "q": {
+            "id": "h4-st05-q2",
+            "zh": "最后，那位女士要买什么？",
+            "words": [
+              "最后|zui4 hou4",
+              "那|na4",
+              "位|wei4",
+              "女士|nv3 shi4",
+              "要|yao4",
+              "买|mai3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zui4 hou4 , na4/wei4/nv3 shi4/yao4/mai3/shen2 me5 ?",
+            "de": "Was will die Dame am Ende kaufen?"
+          },
+          "options": [
+            {
+              "id": "h4-st05-q2a",
+              "zh": "厂里的新车。",
+              "words": [
+                "厂|chang3",
+                "里|li3",
+                "的|de5",
+                "新|xin1",
+                "车|che1"
+              ],
+              "spoken": "chang3/li5/de5/xin1/che1 .",
+              "de": "Neue Räder aus dem Werk."
+            },
+            {
+              "id": "h4-st05-q2b",
+              "zh": "那辆旧车。",
+              "words": [
+                "那|na4",
+                "辆|liang4",
+                "旧|jiu4",
+                "车|che1"
+              ],
+              "spoken": "na4/liang4/jiu4/che1 .",
+              "de": "Das alte Rad."
+            },
+            {
+              "id": "h4-st05-q2c",
+              "zh": "什么也不买。",
+              "words": [
+                "什么|shen2 me5",
+                "也|ye3",
+                "不|bu4",
+                "买|mai3"
+              ],
+              "spoken": "shen2 me5/ye3/bu4/mai3 .",
+              "de": "Gar nichts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "工厂|gong1 chang3",
+            "技术|ji4 shu4",
+            "质量|zhi4 liang4",
+            "干活儿|gan4 huo2 r5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",

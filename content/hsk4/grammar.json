@@ -858,6 +858,250 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g90",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 262",
+      "title": "Als und gemäß: 作为, 按, 按照",
+      "summary": "作为 (zuòwéi) heißt „als, in der Rolle von“: 作为翻译，丽娜要一直跟客人在一起。 按照 (ànzhào) und 按 (àn) heißen „gemäß, nach“: 我们按照时间表参观。",
+      "explain": [
+        "作为 steht mit seiner Rolle meist vorn im Satz, durch ein Komma getrennt. Es sagt, als wer oder was jemand etwas tut: 作为德国人，丽娜知道客人喜欢什么。",
+        "按照 und 按 sagen, wonach man sich richtet: nach einem Plan, einer Gewohnheit, einer Anweisung. 按照 klingt etwas voller, 按 ist kürzer und steht gern vor einem einzelnen Wort: 按小时 „pro Stunde, stundenweise“, 按时 „pünktlich, zur festgesetzten Zeit“.",
+        "按 heißt allein auch „drücken“. Steht ein Nomen dahinter und folgt ein Verb, ist es „gemäß“: 请按经理说的做。"
+      ],
+      "patterns": [
+        {
+          "form": "作为 + Rolle，…",
+          "de": "als …, in der Rolle von …"
+        },
+        {
+          "form": "按照 + Plan, Gewohnheit + Verb",
+          "de": "gemäß, nach …"
+        },
+        {
+          "form": "按 + Nomen + Verb",
+          "de": "nach, pro …"
+        }
+      ],
+      "examples": [
+        "h4-l20-s15",
+        "h4-l20-s16",
+        "h4-l20-s17",
+        "h4-l20-s18",
+        "h4-l20-s19",
+        "h4-l20-s20"
+      ],
+      "pitfalls": [
+        "作为 heißt nicht „wie“ beim Vergleichen: „wie ein Lehrer reden“ heißt 像老师一样说话, nicht 作为老师说话."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g91",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 317, 265",
+      "title": "Nicht nur, sondern auch: 不仅 … 而且 …",
+      "summary": "不仅 (bùjǐn) und 不光 (bùguāng) heißen „nicht nur“. Im zweiten Teil steht 而且, 还 (hái) oder 也: 这些自行车不仅好看，而且很轻。 Diese Räder sehen nicht nur gut aus, sie sind auch leicht.",
+      "explain": [
+        "Du kennst 不但 … 而且 … (HSK 3). 不仅 heißt dasselbe und klingt etwas gehobener, 不光 eher nach Alltag und Gespräch.",
+        "Hat der Satz ein Subjekt, steht 不仅 oder 不光 dahinter: 丽娜不仅要翻译，还要给客人介绍北京。 Sind es zwei verschiedene Subjekte, steht es ganz vorn: 不光客人是第一次来，丽娜也是。",
+        "而且 steht am Anfang des zweiten Teils, 还 (hái) und 也 hinter dessen Subjekt, vor dem Verb."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 不仅/不光 …，而且 …",
+          "de": "nicht nur …, sondern auch …"
+        },
+        {
+          "form": "Subjekt + 不仅/不光 …，还 (hái) + Verb …",
+          "de": "nicht nur …, sondern auch noch …"
+        },
+        {
+          "form": "不仅/不光 + Subjekt 1 …，Subjekt 2 + 也 …",
+          "de": "nicht nur …, auch …"
+        }
+      ],
+      "examples": [
+        "h4-l21-s15",
+        "h4-l21-s16",
+        "h4-l21-s17",
+        "h4-l21-s18"
+      ],
+      "pitfalls": [
+        "而且 steht vor dem Subjekt des zweiten Teils, 还 (hái) und 也 dahinter: 丽娜也是, nicht 也丽娜是."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g92",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 337",
+      "title": "Etwa: 二十来个",
+      "summary": "Zahl + 来 (lái) + Zählwort heißt „etwa, um die“: 我们想买三百来辆车。 Wir möchten etwa dreihundert Räder kaufen.",
+      "explain": [
+        "来 steht hinter einer runden Zahl wie 十, 二十, 一百 und vor dem Zählwort: 十来分钟 „um die zehn Minuten“, 二十来年 „etwa zwanzig Jahre“.",
+        "Gemeint ist eine Zahl um diese herum, etwas mehr oder etwas weniger. 二十多个 (HSK 2) heißt dagegen „mehr als zwanzig“.",
+        "来 ist hier kein Verb und heißt nicht „kommen“."
+      ],
+      "patterns": [
+        {
+          "form": "runde Zahl + 来 + Zählwort (+ Nomen)",
+          "de": "etwa, um die …"
+        }
+      ],
+      "examples": [
+        "h4-l22-s15",
+        "h4-l22-s16",
+        "h4-l22-s17",
+        "h4-l22-s18"
+      ],
+      "pitfalls": [
+        "Hinter einer Zahl wie 三 oder 二十五 steht kein 来: 三个左右, nicht 三来个."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g93",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Essen mit Gästen",
+      "summary": "Wer Gäste zum Essen einlädt, ist Gastgeber und kümmert sich um alles: Er wählt das Restaurant, bestellt die Gerichte und bezahlt.",
+      "explain": [
+        "Der wichtigste Platz am runden Tisch ist der mit Blick zur Tür. Dort sitzt der Gastgeber oder der wichtigste Gast, die anderen sitzen nach Rang daneben. Man wartet, bis einem ein Platz gezeigt wird. Alle Gerichte stehen in der Mitte und gehören allen. Für die gemeinsamen Teller gibt es eigene Stäbchen, 公筷 (gōngkuài). Der Gastgeber legt den Gästen gern etwas auf.",
+        "Getrunken wird zusammen. 干杯 (gānbēi) heißt wörtlich „das Glas trocken machen“, man trinkt also aus. Wer anstößt, hält sein Glas etwas tiefer als das des Gastgebers oder eines Älteren, das ist höflich.",
+        "Anbieten zu bezahlen ist höflich, aber meist besteht der Gastgeber darauf, dass er die Rechnung übernimmt."
+      ],
+      "patterns": [
+        {
+          "form": "干杯！",
+          "de": "Prost! (wörtlich: das Glas leeren)"
+        },
+        {
+          "form": "请客",
+          "de": "einladen, die Rechnung übernehmen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g94",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 309",
+      "title": "Doppelt verneint: 没有人不喜欢",
+      "summary": "Zwei Verneinungen ergeben ein starkes Ja: 没有人不喜欢这家餐厅的菜。 „Es gibt niemanden, der das Essen hier nicht mag“, also: Alle mögen es.",
+      "explain": [
+        "Häufig sind 没有 + Person + 不 + Verb („alle“) und 不可能不 / 不会不 („ganz sicher“): 这么重要的客人，经理不可能不来。 Bei so wichtigen Gästen kommt der Chef ganz sicher.",
+        "Auch 没有一个 … 不 … 的 heißt „alle ohne Ausnahme“: 德国客人没有一个不喜欢中餐的。",
+        "Die doppelte Verneinung betont stärker als das einfache Ja. 大家都喜欢 sagt dasselbe, aber ruhiger."
+      ],
+      "patterns": [
+        {
+          "form": "没有 + Person + 不 + Verb",
+          "de": "alle …, niemand … nicht"
+        },
+        {
+          "form": "不可能不 / 不会不 + Verb",
+          "de": "ganz sicher, auf jeden Fall"
+        }
+      ],
+      "examples": [
+        "h4-l23-s17",
+        "h4-l23-s18",
+        "h4-l23-s19",
+        "h4-l23-s20"
+      ],
+      "pitfalls": [
+        "不能不 heißt „muss einfach“, nicht „kann“: 这个菜你不能不吃 heißt „dieses Gericht musst du probieren“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g95",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 249",
+      "title": "Mal und Runde: 一场, 一顿, 一趟",
+      "summary": "场 (chǎng), 顿 (dùn) und 趟 (tàng) zählen, wie oft etwas geschieht: 一场比赛 „ein Spiel“, 一顿饭 „eine Mahlzeit“, 去一趟 „einmal hin und zurück“.",
+      "explain": [
+        "场 zählt Veranstaltungen mit Anfang und Ende, die man ansieht oder besucht: 一场足球比赛, 一场电影.",
+        "顿 zählt Mahlzeiten: 吃一顿饺子, 这顿饭. 趟 zählt Wege und Fahrten, meist hin und zurück: 我去一趟工厂, 她来了一趟。",
+        "Steht ein Ort oder ein Ding dabei, kommt es hinter das Zählwort: 去了一趟公司, 吃了一顿饺子. Die Zahl mit Zählwort steht hinter dem Verb und hinter 了."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 了 + 一场 + Veranstaltung",
+          "de": "einmal (Spiel, Film …)"
+        },
+        {
+          "form": "Verb + 了 + 一顿 + Essen",
+          "de": "eine Mahlzeit …"
+        },
+        {
+          "form": "去 / 来 + 一趟 (+ Ort)",
+          "de": "einmal hin, einmal vorbei"
+        }
+      ],
+      "examples": [
+        "h4-l24-s09",
+        "h4-l24-s10",
+        "h4-l24-s11",
+        "h4-l24-s12"
+      ],
+      "pitfalls": [
+        "趟 zählt den ganzen Weg, nicht die Besuche an einem Ort: 去一趟 heißt „einmal hin und wieder zurück“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g96",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 321",
+      "title": "Obwohl: 尽管 …, 但是 …",
+      "summary": "尽管 (jǐnguǎn) … ，但是 / 可是 … heißt „obwohl …, (doch) …“: 尽管很累，但是丽娜很高兴。 Obwohl sie müde ist, ist Lena froh.",
+      "explain": [
+        "尽管 heißt dasselbe wie 虽然 (HSK 2), klingt aber etwas stärker, als ob man sagen wollte „auch wenn es so ist“. Im zweiten Teil steht 但是, 可是 oder auch 还是 (háishi) „trotzdem“.",
+        "尽管 steht vor oder hinter dem Subjekt des ersten Teils: 尽管浩然喝了很多白酒 oder 浩然尽管喝了很多白酒.",
+        "Vor einem Verb und ohne zweiten Teil heißt 尽管 „ruhig, ohne Bedenken“: 有什么问题，你们尽管问。 Fragt ruhig, wenn ihr etwas wissen wollt."
+      ],
+      "patterns": [
+        {
+          "form": "尽管 …，但是 / 可是 …",
+          "de": "obwohl …, (doch) …"
+        },
+        {
+          "form": "尽管 + Verb",
+          "de": "ruhig, ohne Bedenken …"
+        }
+      ],
+      "examples": [
+        "h4-l24-s23",
+        "h4-l24-s24",
+        "h4-l24-s25",
+        "h4-l24-s26"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

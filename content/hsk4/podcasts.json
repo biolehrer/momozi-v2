@@ -3001,6 +3001,764 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc05",
+      "title": "Noch zwei Portionen",
+      "scene": "Am Morgen nach dem Essen mit den Gästen erzählt Haoran im Podcast vom Abend.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc05-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。昨天晚上浩然的公司聚餐，德国客人也去了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "公司|gong1 si1",
+            "聚餐|ju4 can1",
+            "德国|de2 guo2",
+            "客人|ke4 ren2",
+            "也|ye3",
+            "去|qu4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . zuo2 tian1/wan3 shang5/hao4 ran2/de5/gong1 si1/ju4 can1 , de2 guo2/ke4 ren2/ye3/qu4/le5 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Gestern Abend war Haorans Firma essen, und die Gäste aus Deutschland waren auch dabei.",
+          "lit": "Hallo alle, ich bin Xinyi. Gestern Abend hat Haorans Firma zusammen gegessen, die deutschen Gäste sind auch hingegangen."
+        },
+        {
+          "id": "h4-pc05-02",
+          "who": "haoran",
+          "zh": "我是浩然。昨天的晚餐真不错！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "昨天|zuo2 tian1",
+            "的|de5",
+            "晚餐|wan3 can1",
+            "真|zhen1",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zuo2 tian1/de5/wan3 can1/zhen1/bu2 cuo4 !",
+          "de": "Ich bin Haoran. Das Abendessen gestern war wirklich toll!",
+          "lit": "Ich bin Haoran. Das gestrige Abendessen war wirklich nicht schlecht!"
+        },
+        {
+          "id": "h4-pc05-03",
+          "who": "xinyi",
+          "zh": "我听丽娜说，你们喝了白酒？",
+          "words": [
+            "我|wo3",
+            "听|ting1",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "你们|ni3 men5",
+            "喝|he1",
+            "了|le5",
+            "白酒|bai2 jiu3"
+          ],
+          "spoken": "wo3/ting1/li4 na4/shuo1 , ni3 men5/he1/le5/bai2 jiu3 ?",
+          "de": "Lena hat erzählt, ihr habt Baijiu getrunken?",
+          "lit": "Ich habe Lena sagen hören, ihr habt Baijiu getrunken?"
+        },
+        {
+          "id": "h4-pc05-04",
+          "who": "haoran",
+          "zh": "对，经理请客人喝白酒。那位德国先生特别喜欢，跟每个人都干杯。",
+          "words": [
+            "对|dui4",
+            "经理|jing1 li3",
+            "请客|qing3 ke4",
+            "人|ren2",
+            "喝|he1",
+            "白酒|bai2 jiu3",
+            "那|na4",
+            "位|wei4",
+            "德国|de2 guo2",
+            "先生|xian1 sheng5",
+            "特别|te4 bie2",
+            "喜欢|xi3 huan5",
+            "跟|gen1",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "都|dou1",
+            "干杯|gan1 bei1"
+          ],
+          "spoken": "dui4 , jing1 li2/qing3 ke4/ren2/he1/bai2 jiu3 . na4/wei4/de2 guo2/xian1 sheng5/te4 bie2/xi3 huan5 , gen1/mei3/ge5/ren2/dou1/gan1 bei1 .",
+          "de": "Ja, der Chef hat den Gästen Baijiu angeboten. Der deutsche Herr mochte ihn besonders und hat mit jedem angestoßen.",
+          "lit": "Richtig, der Chef lud die Gäste zu Baijiu ein. Jener deutsche Herr mochte ihn besonders, er hat mit jedem Menschen die Gläser geleert."
+        },
+        {
+          "id": "h4-pc05-05",
+          "who": "xinyi",
+          "zh": "你喝了多少？",
+          "words": [
+            "你|ni3",
+            "喝|he1",
+            "了|le5",
+            "多少|duo1 shao5"
+          ],
+          "spoken": "ni3/he1/le5/duo1 shao5 ?",
+          "de": "Wie viel hast du getrunken?"
+        },
+        {
+          "id": "h4-pc05-06",
+          "who": "haoran",
+          "zh": "两杯。喝了两杯，我就不行了。",
+          "words": [
+            "两|liang3",
+            "杯|bei1",
+            "喝|he1",
+            "了|le5",
+            "两|liang3",
+            "杯|bei1",
+            "我|wo3",
+            "就|jiu4",
+            "不行|bu4 xing2",
+            "了|le5"
+          ],
+          "spoken": "liang3/bei1 . he1/le5/liang3/bei1 , wo3/jiu4/bu4 xing2/le5 .",
+          "de": "Zwei Gläser. Nach zwei Gläsern konnte ich nicht mehr.",
+          "lit": "Zwei Gläser. Zwei Gläser getrunken, und schon ging es bei mir nicht mehr."
+        },
+        {
+          "id": "h4-pc05-07",
+          "who": "xinyi",
+          "zh": "丽娜呢？她也喝了吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "呢|ne5",
+            "她|ta1",
+            "也|ye3",
+            "喝|he1",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4/ne5 ? ta1/ye3/he1/le5/ma5 ?",
+          "de": "Und Lena? Hat sie auch getrunken?"
+        },
+        {
+          "id": "h4-pc05-08",
+          "who": "haoran",
+          "zh": "她一口也没喝。作为翻译，她得一直听，一直说，所以只喝茶。",
+          "words": [
+            "她|ta1",
+            "一|yi1",
+            "口|kou3",
+            "也|ye3",
+            "没|mei2",
+            "喝|he1",
+            "作为|zuo4 wei2",
+            "翻译|fan1 yi4",
+            "她|ta1",
+            "得|dei3",
+            "一直|yi4 zhi2",
+            "听|ting1",
+            "一直|yi4 zhi2",
+            "说|shuo1",
+            "所以|suo3 yi3",
+            "只|zhi3",
+            "喝|he1",
+            "茶|cha2"
+          ],
+          "spoken": "ta1/yi4/kou2/ye3/mei2/he1 . zuo4 wei2/fan1 yi4 , ta1/dei3/yi4 zhi2/ting1 , yi4 zhi2/shuo1 , suo2 yi2/zhi3/he1/cha2 .",
+          "de": "Keinen Schluck. Als Übersetzerin muss sie die ganze Zeit zuhören und reden, deshalb trinkt sie nur Tee.",
+          "lit": "Sie hat keinen einzigen Schluck getrunken. Als Übersetzerin muss sie die ganze Zeit hören, die ganze Zeit sprechen, darum trinkt sie nur Tee."
+        },
+        {
+          "id": "h4-pc05-09",
+          "who": "xinyi",
+          "zh": "菜怎么样？",
+          "words": [
+            "菜|cai4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "cai4/zen3 me5 yang4 ?",
+          "de": "Und wie war das Essen?",
+          "lit": "Wie waren die Gerichte?"
+        },
+        {
+          "id": "h4-pc05-10",
+          "who": "haoran",
+          "zh": "那家餐厅的厨师专门给客人做了一条鱼，非常鲜。",
+          "words": [
+            "那|na4",
+            "家|jia1",
+            "餐厅|can1 ting1",
+            "的|de5",
+            "厨师|chu2 shi1",
+            "专门|zhuan1 men2",
+            "给|gei3",
+            "客人|ke4 ren2",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "条|tiao2",
+            "鱼|yu2",
+            "非常|fei1 chang2",
+            "鲜|xian1"
+          ],
+          "spoken": "na4/jia1/can1 ting1/de5/chu2 shi1/zhuan1 men2/gei3/ke4 ren2/zuo4/le5/yi4/tiao2/yu2 , fei1 chang2/xian1 .",
+          "de": "Der Koch des Restaurants hat extra für die Gäste einen Fisch gemacht, ganz frisch.",
+          "lit": "Der Koch jenes Restaurants hat eigens für die Gäste einen Fisch gemacht, äußerst frisch."
+        },
+        {
+          "id": "h4-pc05-11",
+          "who": "xinyi",
+          "zh": "我知道那家餐厅，没有人不喜欢那儿的鱼。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "那|na4",
+            "家|jia1",
+            "餐厅|can1 ting1",
+            "没有|mei2 you3",
+            "人|ren2",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "那儿|na4 r5",
+            "的|de5",
+            "鱼|yu2"
+          ],
+          "spoken": "wo3/zhi1 dao4/na4/jia1/can1 ting1 , mei2 you3/ren2/bu4/xi3 huan5/na4 r5/de5/yu2 .",
+          "de": "Das Restaurant kenne ich, deren Fisch mag wirklich jeder.",
+          "lit": "Ich kenne jenes Restaurant, es gibt niemanden, der den Fisch dort nicht mag."
+        },
+        {
+          "id": "h4-pc05-12",
+          "who": "haoran",
+          "zh": "可是喝了白酒以后，我特别想吃包子。",
+          "words": [
+            "可是|ke3 shi4",
+            "喝|he1",
+            "了|le5",
+            "白酒|bai2 jiu3",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "特别|te4 bie2",
+            "想|xiang3",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ke3 shi4/he1/le5/bai2 jiu2/yi3 hou4 , wo3/te4 bie2/xiang3/chi1/bao1 zi5 .",
+          "de": "Aber nach dem Baijiu hatte ich riesige Lust auf Baozi.",
+          "lit": "Aber nachdem ich Baijiu getrunken hatte, wollte ich besonders Baozi essen."
+        },
+        {
+          "id": "h4-pc05-13",
+          "who": "xinyi",
+          "zh": "在那么好的餐厅里吃包子？",
+          "words": [
+            "在|zai4",
+            "那么|na4 me5",
+            "好|hao3",
+            "的|de5",
+            "餐厅|can1 ting1",
+            "里|li3",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "zai4/na4 me5/hao3/de5/can1 ting1/li5/chi1/bao1 zi5 ?",
+          "de": "In so einem guten Restaurant Baozi essen?",
+          "lit": "In einem so guten Restaurant Baozi essen?"
+        },
+        {
+          "id": "h4-pc05-14",
+          "who": "haoran",
+          "zh": "对！我请厨师给我做了一份包子。大家都笑我。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "请|qing3",
+            "厨师|chu2 shi1",
+            "给|gei3",
+            "我|wo3",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "份|fen4",
+            "包子|bao1 zi5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "我|wo3"
+          ],
+          "spoken": "dui4 ! wo2/qing3/chu2 shi1/gei2/wo3/zuo4/le5/yi2/fen4/bao1 zi5 . da4 jia1/dou1/xiao4/wo3 .",
+          "de": "Genau! Ich habe den Koch gebeten, mir eine Portion Baozi zu machen. Alle haben über mich gelacht.",
+          "lit": "Richtig! Ich habe den Koch gebeten, mir eine Portion Baozi zu machen. Alle haben mich ausgelacht."
+        },
+        {
+          "id": "h4-pc05-15",
+          "who": "xinyi",
+          "zh": "经理一定不高兴吧？",
+          "words": [
+            "经理|jing1 li3",
+            "一定|yi2 ding4",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "吧|ba5"
+          ],
+          "spoken": "jing1 li3/yi2 ding4/bu4/gao1 xing4/ba5 ?",
+          "de": "Der Chef war bestimmt nicht begeistert, oder?",
+          "lit": "Der Chef war bestimmt nicht froh, oder?"
+        },
+        {
+          "id": "h4-pc05-16",
+          "who": "haoran",
+          "zh": "开始的时候不太高兴。可是那位女士吃了一个，说这是她吃过的最好的中餐。",
+          "words": [
+            "开始|kai1 shi3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "不|bu4",
+            "太|tai4",
+            "高兴|gao1 xing4",
+            "可是|ke3 shi4",
+            "那|na4",
+            "位|wei4",
+            "女士|nv3 shi4",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "她|ta1",
+            "吃|chi1",
+            "过|guo5",
+            "的|de5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "中餐|zhong1 can1"
+          ],
+          "spoken": "kai1 shi3/de5/shi2 hou5/bu2/tai4/gao1 xing4 . ke3 shi4/na4/wei4/nv3 shi4/chi1/le5/yi2/ge5 , shuo1/zhe4/shi4/ta1/chi1/guo5/de5/zui4 hao3/de5/zhong1 can1 .",
+          "de": "Am Anfang nicht so. Aber dann hat die Dame einen probiert und gesagt, das ist das beste chinesische Essen, das sie je gegessen hat.",
+          "lit": "Am Anfang war er nicht sehr froh. Aber jene Dame hat eins gegessen und gesagt, das ist das beste chinesische Essen, das sie gegessen hat."
+        },
+        {
+          "id": "h4-pc05-17",
+          "who": "xinyi",
+          "zh": "真的吗？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "zhen1/de5/ma5 ?",
+          "de": "Wirklich?"
+        },
+        {
+          "id": "h4-pc05-18",
+          "who": "haoran",
+          "zh": "真的！她又要了两份，那位先生一个人就吃了一份。",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "她|ta1",
+            "又|you4",
+            "要|yao4",
+            "了|le5",
+            "两|liang3",
+            "份|fen4",
+            "那|na4",
+            "位|wei4",
+            "先生|xian1 sheng5",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "就|jiu4",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "份|fen4"
+          ],
+          "spoken": "zhen1/de5 ! ta1/you4/yao4/le5/liang3/fen4 , na4/wei4/xian1 sheng5/yi2/ge5/ren2/jiu4/chi1/le5/yi2/fen4 .",
+          "de": "Wirklich! Sie hat noch zwei Portionen bestellt, und der Herr hat allein eine ganze Portion gegessen.",
+          "lit": "Wirklich! Sie hat noch zwei Portionen verlangt, jener Herr hat allein schon eine Portion gegessen."
+        },
+        {
+          "id": "h4-pc05-19",
+          "who": "xinyi",
+          "zh": "那厨师专门做的鱼呢？",
+          "words": [
+            "那|na4",
+            "厨师|chu2 shi1",
+            "专门|zhuan1 men2",
+            "做|zuo4",
+            "的|de5",
+            "鱼|yu2",
+            "呢|ne5"
+          ],
+          "spoken": "na4/chu2 shi1/zhuan1 men2/zuo4/de5/yu2/ne5 ?",
+          "de": "Und der Fisch, den der Koch extra gemacht hat?",
+          "lit": "Und der Fisch, den der Koch eigens gemacht hat?"
+        },
+        {
+          "id": "h4-pc05-20",
+          "who": "haoran",
+          "zh": "鱼还有一半，包子一个也没有了。",
+          "words": [
+            "鱼|yu2",
+            "还|hai2",
+            "有|you3",
+            "一半|yi2 ban4",
+            "包子|bao1 zi5",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "了|le5"
+          ],
+          "spoken": "yu2/hai2/you3/yi2 ban4 , bao1 zi5/yi2/ge5/ye3/mei2 you3/le5 .",
+          "de": "Vom Fisch war noch die Hälfte übrig, von den Baozi kein einziges.",
+          "lit": "Vom Fisch gab es noch eine Hälfte, Baozi gab es kein einziges mehr."
+        },
+        {
+          "id": "h4-pc05-21",
+          "who": "xinyi",
+          "zh": "你真会给厨师找麻烦。",
+          "words": [
+            "你|ni3",
+            "真|zhen1",
+            "会|hui4",
+            "给|gei3",
+            "厨师|chu2 shi1",
+            "找|zhao3",
+            "麻烦|ma2 fan5"
+          ],
+          "spoken": "ni3/zhen1/hui4/gei3/chu2 shi1/zhao3/ma2 fan5 .",
+          "de": "Du weißt wirklich, wie man einem Koch Ärger macht.",
+          "lit": "Du kannst wirklich gut dem Koch Ärger machen."
+        },
+        {
+          "id": "h4-pc05-22",
+          "who": "haoran",
+          "zh": "可是我帮公司做了生意！经理说，下次聚餐让我来安排。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "帮|bang1",
+            "公司|gong1 si1",
+            "做|zuo4",
+            "了|le5",
+            "生意|sheng1 yi5",
+            "经理|jing1 li3",
+            "说|shuo1",
+            "下|xia4",
+            "次|ci4",
+            "聚餐|ju4 can1",
+            "让|rang4",
+            "我|wo3",
+            "来|lai2",
+            "安排|an1 pai2"
+          ],
+          "spoken": "ke3 shi4/wo3/bang1/gong1 si1/zuo4/le5/sheng1 yi5 ! jing1 li3/shuo1 , xia4/ci4/ju4 can1/rang4/wo3/lai2/an1 pai2 .",
+          "de": "Aber ich habe der Firma beim Geschäft geholfen! Der Chef sagt, das nächste Firmenessen soll ich planen.",
+          "lit": "Aber ich habe der Firma geholfen, Geschäfte zu machen! Der Chef sagt, beim nächsten gemeinsamen Essen lässt er mich planen."
+        },
+        {
+          "id": "h4-pc05-23",
+          "who": "xinyi",
+          "zh": "你来安排？那下次大家只能吃包子了。",
+          "words": [
+            "你|ni3",
+            "来|lai2",
+            "安排|an1 pai2",
+            "那|na4",
+            "下|xia4",
+            "次|ci4",
+            "大家|da4 jia1",
+            "只能|zhi3 neng2",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "了|le5"
+          ],
+          "spoken": "ni3/lai2/an1 pai2 ? na4/xia4/ci4/da4 jia1/zhi3 neng2/chi1/bao1 zi5/le5 .",
+          "de": "Du planst? Dann gibt es nächstes Mal für alle nur Baozi.",
+          "lit": "Du planst? Dann können nächstes Mal alle nur Baozi essen."
+        },
+        {
+          "id": "h4-pc05-24",
+          "who": "haoran",
+          "zh": "包子不好吗？没有人不喜欢包子！",
+          "words": [
+            "包子|bao1 zi5",
+            "不|bu4",
+            "好|hao3",
+            "吗|ma5",
+            "没有|mei2 you3",
+            "人|ren2",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "bao1 zi5/bu4/hao3/ma5 ? mei2 you3/ren2/bu4/xi3 huan5/bao1 zi5 !",
+          "de": "Sind Baozi etwa nicht gut? Baozi mag doch jeder!",
+          "lit": "Sind Baozi nicht gut? Es gibt niemanden, der Baozi nicht mag!"
+        },
+        {
+          "id": "h4-pc05-25",
+          "who": "xinyi",
+          "zh": "好吧，今天就到这儿。大家再见！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3/ba5 , jin1 tian1/jiu4/dao4/zhe4 r5 . da4 jia1/zai4 jian4 !",
+          "de": "Na gut, das war es für heute. Tschüss zusammen!",
+          "lit": "Na gut, heute bis hierher. Alle, auf Wiedersehen!"
+        },
+        {
+          "id": "h4-pc05-26",
+          "who": "haoran",
+          "zh": "大家再见！",
+          "words": [
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "da4 jia1/zai4 jian4 !",
+          "de": "Tschüss zusammen!",
+          "lit": "Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer mochte den Baijiu besonders?",
+          "options": [
+            "der deutsche Herr",
+            "Lena",
+            "der Koch"
+          ],
+          "answer": 0,
+          "at": "h4-pc05-04"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc05-06"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc05-08",
+            "h4-pc05-10",
+            "h4-pc05-14",
+            "h4-pc05-20"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc05-07",
+          "at": "h4-pc05-08",
+          "q": {
+            "id": "h4-pc05-q1",
+            "zh": "丽娜为什么只喝茶？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "只|zhi3",
+              "喝|he1",
+              "茶|cha2"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/zhi3/he1/cha2 ?",
+            "de": "Warum trinkt Lena nur Tee?"
+          },
+          "options": [
+            {
+              "id": "h4-pc05-q1a",
+              "zh": "因为她是翻译。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "是|shi4",
+                "翻译|fan1 yi4"
+              ],
+              "spoken": "yin1 wei4/ta1/shi4/fan1 yi4 .",
+              "de": "Weil sie Übersetzerin ist."
+            },
+            {
+              "id": "h4-pc05-q1b",
+              "zh": "因为她不喜欢那家餐厅。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "那|na4",
+                "家|jia1",
+                "餐厅|can1 ting1"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/xi3 huan5/na4/jia1/can1 ting1 .",
+              "de": "Weil sie das Restaurant nicht mag."
+            },
+            {
+              "id": "h4-pc05-q1c",
+              "zh": "因为她喝了两杯就不行了。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "喝|he1",
+                "了|le5",
+                "两|liang3",
+                "杯|bei1",
+                "就|jiu4",
+                "不行|bu4 xing2",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/he1/le5/liang3/bei1/jiu4/bu4 xing2/le5 .",
+              "de": "Weil sie nach zwei Gläsern nicht mehr konnte."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc05-14",
+          "gap": 9,
+          "wrong": [
+            "条|tiao2",
+            "辆|liang4"
+          ]
+        },
+        {
+          "q": "Was hat Haoran nach dem Baijiu gemacht?",
+          "options": [
+            "Er hat den Koch um Baozi gebeten.",
+            "Er ist nach Hause gegangen.",
+            "Er hat noch einen Fisch bestellt."
+          ],
+          "answer": 0,
+          "at": "h4-pc05-14"
+        },
+        {
+          "q": "Was sagt die Dame über die Baozi?",
+          "options": [
+            "Sie sind das beste chinesische Essen, das sie je hatte.",
+            "Sie sind zu klein.",
+            "Sie mag lieber Fisch."
+          ],
+          "answer": 0,
+          "at": "h4-pc05-16"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc05-18",
+          "at": "h4-pc05-20",
+          "q": {
+            "id": "h4-pc05-q2",
+            "zh": "最后，鱼和包子还有多少？",
+            "words": [
+              "最后|zui4 hou4",
+              "鱼|yu2",
+              "和|he2",
+              "包子|bao1 zi5",
+              "还|hai2",
+              "有|you3",
+              "多少|duo1 shao5"
+            ],
+            "spoken": "zui4 hou4 , yu2/he2/bao1 zi5/hai2/you3/duo1 shao5 ?",
+            "de": "Wie viel ist am Ende vom Fisch und von den Baozi übrig?"
+          },
+          "options": [
+            {
+              "id": "h4-pc05-q2a",
+              "zh": "鱼还有一半，包子一个也没有了。",
+              "words": [
+                "鱼|yu2",
+                "还|hai2",
+                "有|you3",
+                "一半|yi2 ban4",
+                "包子|bao1 zi5",
+                "一|yi1",
+                "个|ge4",
+                "也|ye3",
+                "没有|mei2 you3",
+                "了|le5"
+              ],
+              "spoken": "yu2/hai2/you3/yi2 ban4 , bao1 zi5/yi2/ge5/ye3/mei2 you3/le5 .",
+              "de": "Vom Fisch die Hälfte, von den Baozi nichts."
+            },
+            {
+              "id": "h4-pc05-q2b",
+              "zh": "鱼没有了，包子还有一半。",
+              "words": [
+                "鱼|yu2",
+                "没有|mei2 you3",
+                "了|le5",
+                "包子|bao1 zi5",
+                "还|hai2",
+                "有|you3",
+                "一半|yi2 ban4"
+              ],
+              "spoken": "yu2/mei2 you3/le5 , bao1 zi5/hai2/you3/yi2 ban4 .",
+              "de": "Der Fisch ist weg, von den Baozi ist die Hälfte übrig."
+            },
+            {
+              "id": "h4-pc05-q2c",
+              "zh": "鱼和包子都没有了。",
+              "words": [
+                "鱼|yu2",
+                "和|he2",
+                "包子|bao1 zi5",
+                "都|dou1",
+                "没有|mei2 you3",
+                "了|le5"
+              ],
+              "spoken": "yu2/he2/bao1 zi5/dou1/mei2 you3/le5 .",
+              "de": "Beides ist weg."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc05-22",
+            "h4-pc05-23",
+            "h4-pc05-24"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "白酒|bai2 jiu3",
+            "干杯|gan1 bei1",
+            "厨师|chu2 shi1",
+            "聚餐|ju4 can1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

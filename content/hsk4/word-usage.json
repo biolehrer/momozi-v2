@@ -1676,6 +1676,380 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fabrik-werk",
+      "de": "Fabrik",
+      "lines": [
+        {
+          "words": [
+            "工厂|gong1 chang3"
+          ],
+          "text": "Das ganze Wort, steht auch allein: 工厂离公司有四十公里。",
+          "cue": "Fabrik, allein stehend"
+        },
+        {
+          "words": [
+            "厂|chang3"
+          ],
+          "text": "Kurz, hinter 我们, 这个 oder in Wörtern: 我们厂，厂里。",
+          "cue": "kurz: unser Werk, im Werk"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Arbeiter sagt stolz: In unserem Werk arbeiten dreihundert Leute.",
+          "answer": "厂|chang3",
+          "wrong": [
+            "工厂|gong1 chang3"
+          ]
+        },
+        {
+          "text": "Die Gäste fragen: Wie weit ist die Fabrik von hier?",
+          "answer": "工厂|gong1 chang3",
+          "wrong": [
+            "厂|chang3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemaess",
+      "de": "gemäß, nach",
+      "lines": [
+        {
+          "words": [
+            "按照|an4 zhao4"
+          ],
+          "text": "Nach einem Plan, einer Regel, einer Gewohnheit: 我们按照时间表参观。",
+          "cue": "nach Plan, Regel, Gewohnheit"
+        },
+        {
+          "words": [
+            "按|an4"
+          ],
+          "text": "Kurz, gern vor einem einzelnen Wort: 按小时，按时。",
+          "cue": "kurz: pro Stunde, pünktlich"
+        },
+        {
+          "words": [
+            "根据|gen1 ju4"
+          ],
+          "text": "Auf Grundlage von etwas, oft von Zahlen, Nachrichten oder Tatsachen.",
+          "cue": "auf Grundlage von"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena wird pro Stunde bezahlt.",
+          "answer": "按|an4",
+          "wrong": [
+            "根据|gen1 ju4"
+          ]
+        },
+        {
+          "text": "Laut Wetterbericht regnet es morgen.",
+          "answer": "根据|gen1 ju4",
+          "wrong": [
+            "按|an4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arbeiten-anpacken",
+      "de": "arbeiten",
+      "lines": [
+        {
+          "words": [
+            "工作|gong1 zuo4"
+          ],
+          "text": "Das allgemeine Wort für Arbeit und Beruf, auch im Büro.",
+          "cue": "Arbeit, Beruf"
+        },
+        {
+          "words": [
+            "干活儿|gan4 huo2 r5"
+          ],
+          "text": "Umgangssprachlich, meist mit den Händen anpacken: 工人们正在干活儿。",
+          "cue": "umgangssprachlich: anpacken"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran fragt Lena: Wo arbeitet eigentlich dein Vater?",
+          "answer": "工作|gong1 zuo4",
+          "wrong": [
+            "干活儿|gan4 huo2 r5"
+          ]
+        },
+        {
+          "text": "Opa sagt: Ich bin achtzig, aber im Garten packe ich noch selbst mit an.",
+          "answer": "干活儿|gan4 huo2 r5",
+          "wrong": [
+            "工作|gong1 zuo4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benutzen",
+      "de": "benutzen",
+      "lines": [
+        {
+          "words": [
+            "用|yong4"
+          ],
+          "text": "Das Alltagswort für alles, was man benutzt.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "使用|shi3 yong4"
+          ],
+          "text": "Förmlicher, oft in Anleitungen und auf Schildern: 这个东西怎么使用？",
+          "cue": "förmlich, Anleitungen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi fragt Lena: Darf ich kurz deinen Stift benutzen?",
+          "answer": "用|yong4",
+          "wrong": [
+            "使用|shi3 yong4"
+          ]
+        },
+        {
+          "text": "Schild in der Bibliothek: Bitte benutzen Sie hier keine Handys.",
+          "answer": "使用|shi3 yong4",
+          "wrong": [
+            "用|yong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nicht-nur",
+      "de": "nicht nur",
+      "lines": [
+        {
+          "words": [
+            "不但|bu2 dan4"
+          ],
+          "text": "Neutral, im Gespräch und beim Schreiben.",
+          "cue": "neutral"
+        },
+        {
+          "words": [
+            "不仅|bu4 jin3"
+          ],
+          "text": "Etwas gehobener, oft in Texten: 这家工厂不仅在中国卖自行车，而且卖到了外国。",
+          "cue": "gehoben, in Texten"
+        },
+        {
+          "words": [
+            "不光|bu4 guang1"
+          ],
+          "text": "Locker und mündlich: 不光客人是第一次来，丽娜也是。",
+          "cue": "locker, mündlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Zeitungsartikel: Die Fabrik ist nicht nur groß, sondern auch modern.",
+          "answer": "不仅|bu4 jin3",
+          "wrong": [
+            "不光|bu4 guang1"
+          ]
+        },
+        {
+          "text": "Haoran sagt beim Essen lachend: Nicht nur die Gäste haben Hunger, ich auch!",
+          "answer": "不光|bu4 guang1",
+          "wrong": [
+            "不仅|bu4 jin3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wert-lohnen",
+      "de": "wert sein",
+      "lines": [
+        {
+          "words": [
+            "值|zhi2"
+          ],
+          "text": "Mit Geld oder Preis: 这辆车值多少钱？",
+          "cue": "Geld wert"
+        },
+        {
+          "words": [
+            "值得|zhi2 de2"
+          ],
+          "text": "Es lohnt sich, oft mit einem Verb dahinter: 这本书值得看。",
+          "cue": "es lohnt sich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das alte Fahrrad ist heute nicht mehr viel Geld wert.",
+          "answer": "值|zhi2",
+          "wrong": [
+            "值得|zhi2 de2"
+          ]
+        },
+        {
+          "text": "Haoran sagt: Die Fabrik ist einen Besuch wert.",
+          "answer": "值得|zhi2 de2",
+          "wrong": [
+            "值|zhi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abendessen",
+      "de": "Abendessen",
+      "lines": [
+        {
+          "words": [
+            "晚饭|wan3 fan4"
+          ],
+          "text": "Das Alltagswort, zu Hause und unter Freunden.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "晚餐|wan3 can1"
+          ],
+          "text": "Förmlicher, bei Einladungen und im Restaurant: 晚餐七点开始。",
+          "cue": "förmlich, Einladungen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf der Einladung der Firma steht: Abendessen um 19 Uhr im Restaurant.",
+          "answer": "晚餐|wan3 can1",
+          "wrong": [
+            "晚饭|wan3 fan4"
+          ]
+        },
+        {
+          "text": "Lenas Mutter ruft: Kinder, das Abendessen ist fertig!",
+          "answer": "晚饭|wan3 fan4",
+          "wrong": [
+            "晚餐|wan3 can1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frisch",
+      "de": "frisch",
+      "lines": [
+        {
+          "words": [
+            "新鲜|xin1 xian1"
+          ],
+          "text": "Das Alltagswort, für Obst, Gemüse, Fisch und auch Luft.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "鲜|xian1"
+          ],
+          "text": "Kurz, beim Essen: frisch und voller Geschmack, besonders Fisch und Suppe: 这条鱼很鲜。",
+          "cue": "frisch und voller Geschmack"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf dem Markt: Die Äpfel hier sind ganz frisch.",
+          "answer": "新鲜|xin1 xian1",
+          "wrong": [
+            "鲜|xian1"
+          ]
+        },
+        {
+          "text": "Der Koch lobt seine Fischsuppe: frisch und voller Geschmack!",
+          "answer": "鲜|xian1",
+          "wrong": [
+            "新鲜|xin1 xian1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obwohl",
+      "de": "obwohl",
+      "lines": [
+        {
+          "words": [
+            "虽然|sui1 ran2"
+          ],
+          "text": "Das Alltagswort, oft mit „zwar … aber“ übersetzt.",
+          "cue": "zwar … aber"
+        },
+        {
+          "words": [
+            "尽管|jin3 guan3"
+          ],
+          "text": "Etwas stärker, „auch wenn“: 尽管很累，但是丽娜很高兴。 Vor einem Verb auch „ruhig“: 你们尽管问。",
+          "cue": "auch wenn; ruhig (tun)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena sagt zu den Gästen: Fragen Sie ruhig, wenn Sie etwas wissen wollen!",
+          "answer": "尽管|jin3 guan3",
+          "wrong": [
+            "虽然|sui1 ran2"
+          ]
+        },
+        {
+          "text": "Xinyi schreibt: Das Zimmer ist zwar klein, aber sehr hell.",
+          "answer": "虽然|sui1 ran2",
+          "wrong": [
+            "尽管|jin3 guan3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stolz",
+      "de": "stolz",
+      "lines": [
+        {
+          "words": [
+            "骄傲|jiao1 ao4"
+          ],
+          "text": "Stolz auf jemanden oder etwas, oft 为 (wèi) … 骄傲; kann auch „hochmütig“ heißen.",
+          "cue": "stolz auf; auch hochmütig"
+        },
+        {
+          "words": [
+            "得意|de2 yi4"
+          ],
+          "text": "Zufrieden mit sich selbst, und man sieht es einem an: 浩然很得意。",
+          "cue": "selbstzufrieden, sichtbar"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lenas Eltern sind sehr stolz auf ihre Tochter in Peking.",
+          "answer": "骄傲|jiao1 ao4",
+          "wrong": [
+            "得意|de2 yi4"
+          ]
+        },
+        {
+          "text": "Haoran hat beim Preis gewonnen und grinst zufrieden in die Runde.",
+          "answer": "得意|de2 yi4",
+          "wrong": [
+            "骄傲|jiao1 ao4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -2204,6 +2578,146 @@
         "可|ke3"
       ],
       "why": "会 heißt „können“ als etwas Gelerntes (会说汉语); 可以 und 可 heißen „dürfen, möglich sein“ (这里可以拍照吗). 能够 heißt „in der Lage sein“ wie 能."
+    },
+    {
+      "words": [
+        "作为|zuo4 wei2",
+        "比|bi3"
+      ],
+      "why": "比 vergleicht zwei Dinge (他比我高); 作为 sagt, in welcher Rolle jemand etwas tut (作为翻译)."
+    },
+    {
+      "words": [
+        "按照|an4 zhao4",
+        "照|zhao4"
+      ],
+      "why": "照 heißt vor allem „fotografieren“ und „scheinen“; „gemäß“ ist es nur kurz und mündlich (照他说的做). Sonst steht 按照 oder 按."
+    },
+    {
+      "words": [
+        "按|an4",
+        "照|zhao4"
+      ],
+      "why": "按 heißt „drücken“ und „gemäß“ (按小时); 照 vor allem „fotografieren“ und „scheinen“."
+    },
+    {
+      "words": [
+        "按照|an4 zhao4",
+        "声|sheng1"
+      ],
+      "why": "声 ist der Laut oder die Stimme; 按照 heißt „laut, gemäß“ (按照时间表)."
+    },
+    {
+      "words": [
+        "标准|biao1 zhun3",
+        "水平|shui3 ping2"
+      ],
+      "why": "水平 ist das Niveau, das jemand erreicht hat (汉语水平); 标准 die Norm, nach der man misst (按照标准检查)."
+    },
+    {
+      "words": [
+        "谈|tan2",
+        "说|shuo1"
+      ],
+      "why": "说 heißt ganz allgemein „sagen, sprechen“; 谈 „über etwas sprechen, verhandeln“, oft über Ernstes oder Geschäftliches (谈生意)."
+    },
+    {
+      "words": [
+        "谈|tan2",
+        "说话|shuo1 hua4"
+      ],
+      "why": "说话 heißt „sprechen, reden“ ohne Thema dahinter (他不说话); 谈 hat ein Thema: 谈价格, 谈生意."
+    },
+    {
+      "words": [
+        "谈|tan2",
+        "讲|jiang3"
+      ],
+      "why": "讲 heißt „erzählen, erklären“ (讲故事); 谈 „sich über etwas unterhalten, verhandeln“ (谈生意)."
+    },
+    {
+      "words": [
+        "价格|jia4 ge2",
+        "奖|jiang3"
+      ],
+      "why": "价格 ist der Preis, den etwas kostet; 奖 der Preis, den man gewinnt (得奖)."
+    },
+    {
+      "words": [
+        "生意|sheng1 yi5",
+        "商店|shang1 dian4"
+      ],
+      "why": "商店 ist der Laden; 生意 das Geschäft im Sinn von Handel (做生意)."
+    },
+    {
+      "words": [
+        "生意|sheng1 yi5",
+        "店|dian4"
+      ],
+      "why": "店 ist der Laden; 生意 das Geschäft im Sinn von Handel (谈生意)."
+    },
+    {
+      "words": [
+        "高于|gao1 yu2",
+        "多|duo1"
+      ],
+      "why": "多 steht hinter einer Zahl (三十多); 高于 vergleicht zwei Werte (价格高于去年)."
+    },
+    {
+      "words": [
+        "高于|gao1 yu2",
+        "以上|yi3 shang4"
+      ],
+      "why": "以上 steht hinter einer Zahl (三百以上); 高于 vor dem, womit man vergleicht (高于去年)."
+    },
+    {
+      "words": [
+        "餐厅|can1 ting1",
+        "饭店|fan4 dian4"
+      ],
+      "why": "饭店 ist ein Restaurant, oft auch ein Hotel; 餐厅 ein Restaurant oder ein Speisesaal, etwa im Hotel oder in der Firma."
+    },
+    {
+      "words": [
+        "餐厅|can1 ting1",
+        "饭馆|fan4 guan3"
+      ],
+      "why": "饭馆 ist ein einfaches Restaurant im Alltag; 餐厅 klingt gehobener und ist auch der Speisesaal im Hotel oder in der Firma."
+    },
+    {
+      "words": [
+        "鲜|xian1",
+        "新|xin1"
+      ],
+      "why": "新 heißt vor allem „neu“ (新车); 鲜 „frisch und voller Geschmack“ beim Essen (这条鱼很鲜)."
+    },
+    {
+      "words": [
+        "份|fen4",
+        "个|ge4"
+      ],
+      "why": "个 ist das allgemeine Zählwort; 份 zählt Portionen, Exemplare und Geschenke (一份礼物)."
+    },
+    {
+      "words": [
+        "份|fen4",
+        "件|jian4"
+      ],
+      "why": "件 zählt Kleidung und Angelegenheiten (一件事); 份 Portionen, Zeitungen und Geschenke (一份饭)."
+    },
+    {
+      "words": [
+        "份|fen4",
+        "位|wei4"
+      ],
+      "why": "位 zählt Personen, höflich (一位客人); 份 Portionen, Exemplare und Geschenke."
+    },
+    {
+      "words": [
+        "支持|zhi1 chi2",
+        "帮|bang1"
+      ],
+      "why": "帮 heißt „helfen“ bei einer Sache (帮我拿); 支持 „unterstützen“, hinter jemandem oder einer Idee stehen (我支持你)."
     }
   ],
   "examples": {
@@ -2297,6 +2811,21 @@
     "我在网上查了很多资料。": "Ich habe im Internet viel nachgelesen.",
     "这些词语很难翻译。": "Diese Ausdrücke sind schwer zu übersetzen.",
     "这个词是什么意思？": "Was bedeutet dieses Wort?",
-    "工资不太高，不过离学校很近。": "Der Lohn ist nicht besonders hoch, aber es ist nah an der Uni."
+    "工资不太高，不过离学校很近。": "Der Lohn ist nicht besonders hoch, aber es ist nah an der Uni.",
+    "工厂离公司有四十公里。": "Die Fabrik ist vierzig Kilometer vom Büro entfernt.",
+    "我们按照时间表参观。": "Wir besichtigen alles nach dem Zeitplan.",
+    "工人们正在干活儿。": "Die Arbeiter sind gerade bei der Arbeit.",
+    "这个东西怎么使用？": "Wie benutzt man dieses Ding?",
+    "这家工厂不仅在中国卖自行车，而且卖到了外国。": "Diese Fabrik verkauft ihre Fahrräder nicht nur in China, sondern auch im Ausland.",
+    "不光客人是第一次来，丽娜也是。": "Nicht nur die Gäste sind zum ersten Mal hier, Lena auch.",
+    "这辆车值多少钱？": "Wie viel ist dieses Rad wert?",
+    "这本书值得看。": "Dieses Buch lohnt sich zu lesen.",
+    "我们厂，厂里。": "Unser Werk, im Werk.",
+    "按小时，按时。": "Pro Stunde, pünktlich.",
+    "晚餐七点开始。": "Das Abendessen beginnt um sieben.",
+    "这条鱼很鲜。": "Der Fisch ist sehr frisch.",
+    "尽管很累，但是丽娜很高兴。": "Obwohl Lena müde ist, ist sie froh.",
+    "你们尽管问。": "Fragt ruhig.",
+    "浩然很得意。": "Haoran ist sehr zufrieden mit sich."
   }
 }
