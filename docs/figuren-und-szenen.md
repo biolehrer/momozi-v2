@@ -370,3 +370,27 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Haorans Vater weiß, dass Haoran seiner Mutter jedes Jahr „nächstes Jahr“ sagt; Lena hat es ihm im Taxi bestätigt.
 - Haoran sagt Kranken weiter „viel heißes Wasser“, auch sich selbst; in Rolle 12 hat Xinyi allen gesagt, dass es nicht hilft, und niemand sagt es ihm. Am Ende sagt sie es doch.
 - Haoran durfte beim Neujahrsabend der Uni als Freund von Lena und Xinyi singen. Er singt schlecht und hält das Mitsingen aller für Begeisterung; nächstes Jahr singt er wieder, aber alle singen mit.
+
+### HSK 4
+
+Gleiche Regeln wie bei HSK 3. HSK 4 erzählt Lenas drittes Jahr in Peking, von Januar bis Dezember, in zwanzig Rollen (Plan: Lena überlegt, in Peking einen Master zu machen, fährt mit Xinyi nach Hamburg, arbeitet neben dem Studium, legt die HSK-4-Prüfung ab und beginnt im Herbst den Master).
+
+Was die HSK-4-Lektionen über die Figuren festlegen:
+
+- Rolle 1 (Januar): Das Semester endet mit den Prüfungen (Kultur-Karte „Das Studienjahr in China“). Lena und Xinyi haben sehr gute Noten; Herr Wang (王老师) ist streng, ruft in jeder Stunde die Namen auf, lässt jeden Tag Zeichen schreiben, lobt viel und kritisiert selten, und alle mögen seinen Unterricht. Lena kam einmal zu spät zum Namenaufrufen.
+- Alle schreiben auf, was sie im neuen Jahr vorhaben. Xinyi schreibt jeden Abend Tagebuch und ihre Pläne hinein; Lena will auf Chinesisch Tagebuch schreiben, und Herr Wang lobt sie dafür. Haorans Pläne sind dieselben wie im Vorjahr, sein Traum ist ein eigener Baozi-Laden. Xinyis Traum ist ein Studium in Deutschland.
+- Lena hat ihren Bachelor in Deutschland gemacht (das Fach bleibt offen) und überlegt, in Peking einen Master zu machen: einerseits für ihr Chinesisch, andererseits, um bei ihren Freunden zu bleiben. Für ein Stipendium zählen Noten und Chinesischniveau. Xinyi will auch einen Master machen. Entschieden hat sich noch keine von beiden.
+- Xinyi will in den Winterferien mit Lena nach Hamburg, Hamburg ansehen und Lenas Familie kennenlernen. Für das Visum braucht sie Formular, Foto, eine Bescheinigung der Uni und der Bank; Lenas Eltern haben einen Brief geschrieben, dass Xinyi bei ihnen wohnen kann. Nach zwei Wochen ist das Visum fertig.
+- Lena verlegt immer wieder ihren Studentenausweis, und Xinyi schimpft deshalb mit ihr.
+
+| Nach | Text | Worum es geht |
+| --- | --- | --- |
+| Gute Vorsätze | Podcast „Nur ein Zeichen“ | Haoran liest im Podcast seine drei Vorsätze vor: jeden Tag laufen, nur einmal in der Woche Baozi, eine Freundin finden. Es sind dieselben wie letztes Jahr, nur steht statt 明年 jetzt 今年 da. An Neujahr sagte seine Mutter: „现在是明年了。“ Sein Traum ist ein Baozi-Laden, auch wenn er dann selbst keine isst. Xinyi wettet, dass er nächstes Jahr wieder ein Zeichen ändert. |
+| Weiterstudieren? | Gespräch „Alles interessant“ | Lena fragt im Büro der Fakultät, was man für einen Master braucht: Bachelor, eine gute HSK-Prüfung (sie macht sie im Juni). Welches Fach? Sie findet alles interessant, aber drei Master dauerten sechs bis neun Jahre. Sie will es sich überlegen und morgen wiederkommen, doch morgen ist Samstag; also heute Nachmittag. |
+| Ein Visum für Xinyi | Geschichte „Achtzig Fotos“ | Für Xinyis Visum fehlt nur ein Foto. Haoran macht im Park über achtzig Fotos, auf allen ist ein großer Baum zu sehen und Xinyi winzig klein. Im Fotoladen dauert es fünf Minuten, das Visum kommt nach zwei Wochen. Lena schickt ihrer Mutter eins von Haorans Fotos, und die fragt, welche davon Xinyi ist. Haoran erfährt davon nichts. |
+
+Was die HSK-4-Texte über die Figuren festlegen:
+
+- Haorans Vorsätze sind jedes Jahr dieselben; er ändert nur das Jahr. Seine Mutter erinnert ihn an Neujahr daran.
+- Lena macht die HSK-4-Prüfung im Juni; ihr Masterfach ist noch offen, sie interessiert sich für vieles.
+- Lenas Mutter hat ein Foto von Xinyi gesehen, auf dem man sie kaum erkennt.

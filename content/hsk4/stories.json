@@ -1,0 +1,541 @@
+{
+  "level": 4,
+  "stories": [
+    {
+      "id": "h4-st01",
+      "title": "Achtzig Fotos",
+      "scene": "Xinyi hat alle Unterlagen für ihr Visum beisammen. Nur ein Foto fehlt noch.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st01-01",
+          "zh": "放假的时候，欣怡要跟丽娜一起去汉堡，所以她得办理签证。",
+          "words": [
+            "放假|fang4 jia4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "欣怡|xin1 yi2",
+            "要|yao4",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "所以|suo3 yi3",
+            "她|ta1",
+            "得|dei3",
+            "办理|ban4 li3",
+            "签证|qian1 zheng4"
+          ],
+          "spoken": "fang4 jia4/de5/shi2 hou5 , xin1 yi2/yao4/gen1/li4 na4/yi4 qi3/qu4/han4 bao3 , suo2 yi3/ta1/dei3/ban4 li3/qian1 zheng4 .",
+          "de": "In den Ferien will Xinyi mit Lena nach Hamburg, darum muss sie ein Visum beantragen.",
+          "lit": "Wenn Ferien sind, will Xinyi mit Lena zusammen nach Hamburg, darum muss sie ein Visum erledigen lassen."
+        },
+        {
+          "id": "h4-st01-02",
+          "zh": "她准备了很多材料：申请表格、学校的证明、银行的证明，还有丽娜爸爸妈妈写的信。",
+          "words": [
+            "她|ta1",
+            "准备|zhun3 bei4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "材料|cai2 liao4",
+            "申请|shen1 qing3",
+            "表格|biao3 ge2",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "证明|zheng4 ming2",
+            "银行|yin2 hang2",
+            "的|de5",
+            "证明|zheng4 ming2",
+            "还|hai2",
+            "有|you3",
+            "丽娜|li4 na4",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "写|xie3",
+            "的|de5",
+            "信|xin4"
+          ],
+          "spoken": "ta1/zhun3 bei4/le5/hen3/duo1/cai2 liao4 : shen1 qing2/biao3 ge2 , xue2 xiao4/de5/zheng4 ming2 , yin2 hang2/de5/zheng4 ming2 , hai2/you3/li4 na4/ba4 ba5/ma1 ma5/xie3/de5/xin4 .",
+          "de": "Sie hat viele Unterlagen vorbereitet: das Antragsformular, eine Bescheinigung der Uni, eine der Bank und den Brief von Lenas Eltern.",
+          "lit": "Sie hat viele Unterlagen vorbereitet: Antragsformular, Nachweis der Schule, Nachweis der Bank, und dazu den Brief, den Lenas Vater und Mutter geschrieben haben."
+        },
+        {
+          "id": "h4-st01-03",
+          "zh": "欣怡做事一直很认真，每个材料都看了三遍。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "做|zuo4",
+            "事|shi4",
+            "一直|yi4 zhi2",
+            "很|hen3",
+            "认真|ren4 zhen1",
+            "每|mei3",
+            "个|ge4",
+            "材料|cai2 liao4",
+            "都|dou1",
+            "看|kan4",
+            "了|le5",
+            "三|san1",
+            "遍|bian4"
+          ],
+          "spoken": "xin1 yi2/zuo4/shi4/yi4 zhi2/hen3/ren4 zhen1 , mei3/ge5/cai2 liao4/dou1/kan4/le5/san1/bian4 .",
+          "de": "Xinyi ist immer sehr gründlich und hat jede Unterlage dreimal durchgesehen.",
+          "lit": "Xinyi macht die Dinge immer sehr gewissenhaft, jede Unterlage hat sie dreimal angesehen."
+        },
+        {
+          "id": "h4-st01-04",
+          "zh": "最后只差一张照片。照片要新的，否则使馆不会办理。",
+          "words": [
+            "最后|zui4 hou4",
+            "只|zhi3",
+            "差|cha4",
+            "一|yi1",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "照片|zhao4 pian4",
+            "要|yao4",
+            "新|xin1",
+            "的|de5",
+            "否则|fou3 ze2",
+            "使馆|shi3 guan3",
+            "不|bu4",
+            "会|hui4",
+            "办理|ban4 li3"
+          ],
+          "spoken": "zui4 hou4/zhi3/cha4/yi4/zhang1/zhao4 pian4 . zhao4 pian4/yao4/xin1/de5 , fou3 ze2/shi2 guan3/bu2/hui4/ban4 li3 .",
+          "de": "Am Ende fehlt nur noch ein Foto. Es muss neu sein, sonst bearbeitet die Botschaft den Antrag nicht.",
+          "lit": "Zuletzt fehlt nur ein Foto. Das Foto muss ein neues sein, sonst wird die Botschaft es nicht bearbeiten."
+        },
+        {
+          "id": "h4-st01-05",
+          "para": true,
+          "zh": "浩然听说以后，马上说他来照。他觉得自己照相照得最好。",
+          "words": [
+            "浩然|hao4 ran2",
+            "听说|ting1 shuo1",
+            "以后|yi3 hou4",
+            "马上|ma3 shang4",
+            "说|shuo1",
+            "他|ta1",
+            "来|lai2",
+            "照|zhao4",
+            "他|ta1",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "照相|zhao4 xiang4",
+            "照|zhao4",
+            "得|de5",
+            "最好|zui4 hao3"
+          ],
+          "spoken": "hao4 ran2/ting1 shuo1/yi3 hou4 , ma3 shang4/shuo1/ta1/lai2/zhao4 . ta1/jue2 de5/zi4 ji3/zhao4 xiang4/zhao4/de5/zui4 hao3 .",
+          "de": "Als Haoran davon hört, sagt er sofort, er mache das Foto. Er findet, dass niemand so gut fotografiert wie er.",
+          "lit": "Nachdem Haoran es gehört hat, sagt er sofort, er fotografiert. Er findet, er selbst fotografiert am besten."
+        },
+        {
+          "id": "h4-st01-06",
+          "zh": "星期天上午，他们去了公园，浩然一共照了八十多张。",
+          "words": [
+            "星期天|xing1 qi1 tian1",
+            "上午|shang4 wu3",
+            "他们|ta1 men5",
+            "去|qu4",
+            "了|le5",
+            "公园|gong1 yuan2",
+            "浩然|hao4 ran2",
+            "一共|yi2 gong4",
+            "照|zhao4",
+            "了|le5",
+            "八|ba1",
+            "十|shi2",
+            "多|duo1",
+            "张|zhang1"
+          ],
+          "spoken": "xing1 qi1 tian1/shang4 wu3 , ta1 men5/qu4/le5/gong1 yuan2 , hao4 ran2/yi2 gong4/zhao4/le5/ba1/shi2/duo1/zhang1 .",
+          "de": "Am Sonntagvormittag gehen sie in den Park, und Haoran macht über achtzig Fotos.",
+          "lit": "Am Sonntagvormittag sind sie in den Park gegangen, Haoran hat insgesamt über achtzig Stück fotografiert."
+        },
+        {
+          "id": "h4-st01-07",
+          "zh": "晚上，欣怡一张一张地看，越看越不高兴。",
+          "words": [
+            "晚上|wan3 shang5",
+            "欣怡|xin1 yi2",
+            "一|yi1",
+            "张|zhang1",
+            "一|yi1",
+            "张|zhang1",
+            "地|de5",
+            "看|kan4",
+            "越|yue4",
+            "看|kan4",
+            "越|yue4",
+            "不|bu4",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "wan3 shang5 , xin1 yi2/yi4/zhang1/yi4/zhang1/de5/kan4 , yue4/kan4/yue4/bu4/gao1 xing4 .",
+          "de": "Abends sieht Xinyi sie eins nach dem anderen durch und wird immer missmutiger.",
+          "lit": "Am Abend schaut Xinyi sie Stück für Stück an, je mehr sie schaut, desto unfroher wird sie."
+        },
+        {
+          "id": "h4-st01-08",
+          "zh": "每张照片上都有很大的树和很蓝的天，可是她自己小得看不清楚。",
+          "words": [
+            "每|mei3",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "都|dou1",
+            "有|you3",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "树|shu4",
+            "和|he2",
+            "很|hen3",
+            "蓝|lan2",
+            "的|de5",
+            "天|tian1",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "小|xiao3",
+            "得|de5",
+            "看|kan4",
+            "不|bu4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "mei3/zhang1/zhao4 pian4/shang5/dou1/you2/hen3/da4/de5/shu4/he2/hen3/lan2/de5/tian1 , ke3 shi4/ta1/zi4 ji2/xiao3/de5/kan4/bu4/qing1 chu5 .",
+          "de": "Auf jedem Foto sind ein riesiger Baum und ein blauer Himmel, aber sie selbst ist so klein, dass man sie kaum erkennt.",
+          "lit": "Auf jedem Foto gibt es einen sehr großen Baum und einen sehr blauen Himmel, aber sie selbst ist so klein, dass man sie nicht deutlich sieht."
+        },
+        {
+          "id": "h4-st01-09",
+          "para": true,
+          "zh": "第二天，她去学校旁边的一个小店照了一张，五分钟就好了。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "她|ta1",
+            "去|qu4",
+            "学校|xue2 xiao4",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "店|dian4",
+            "照|zhao4",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "就|jiu4",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "di4/er4/tian1 , ta1/qu4/xue2 xiao4/pang2 bian1/de5/yi2/ge5/xiao3/dian4/zhao4/le5/yi4/zhang1 , wu3/fen1 zhong1/jiu4/hao3/le5 .",
+          "de": "Am nächsten Tag lässt sie in einem kleinen Laden neben der Uni ein Foto machen. Nach fünf Minuten ist es fertig.",
+          "lit": "Am zweiten Tag ist sie in einen kleinen Laden neben der Schule gegangen und hat eins gemacht, in fünf Minuten war es fertig."
+        },
+        {
+          "id": "h4-st01-10",
+          "zh": "两个星期以后，签证办好了。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以后|yi3 hou4",
+            "签证|qian1 zheng4",
+            "办|ban4",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "liang3/ge5/xing1 qi1/yi3 hou4 , qian1 zheng4/ban4/hao3/le5 .",
+          "de": "Zwei Wochen später ist das Visum fertig.",
+          "lit": "Zwei Wochen danach ist das Visum erledigt."
+        },
+        {
+          "id": "h4-st01-11",
+          "para": true,
+          "zh": "浩然的照片也有用。丽娜把一张发给了妈妈，想让她先认识一下欣怡。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "也|ye3",
+            "有用|you3 yong4",
+            "丽娜|li4 na4",
+            "把|ba3",
+            "一|yi1",
+            "张|zhang1",
+            "发|fa1",
+            "给|gei3",
+            "了|le5",
+            "妈妈|ma1 ma5",
+            "想|xiang3",
+            "让|rang4",
+            "她|ta1",
+            "先|xian1",
+            "认识|ren4 shi5",
+            "一下|yi2 xia4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "hao4 ran2/de5/zhao4 pian4/ye2/you3 yong4 . li4 na4/ba3/yi4/zhang1/fa1/gei3/le5/ma1 ma5 , xiang3/rang4/ta1/xian1/ren4 shi5/yi2 xia4/xin1 yi2 .",
+          "de": "Auch Haorans Fotos sind zu etwas gut: Lena schickt eins ihrer Mutter, damit sie Xinyi schon mal kennenlernt.",
+          "lit": "Haorans Fotos sind auch nützlich. Lena hat eins ihrer Mama geschickt, sie möchte, dass sie Xinyi vorher kurz kennenlernt."
+        },
+        {
+          "id": "h4-st01-12",
+          "zh": "妈妈看了很久，然后问丽娜，照片上哪个是欣怡。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "看|kan4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "然后|ran2 hou4",
+            "问|wen4",
+            "丽娜|li4 na4",
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "哪个|na3 ge5",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "ma1 ma5/kan4/le5/hen2/jiu3 , ran2 hou4/wen4/li4 na4 , zhao4 pian4/shang5/na3 ge5/shi4/xin1 yi2 .",
+          "de": "Die Mutter schaut lange hin und fragt Lena dann, wer auf dem Foto Xinyi ist.",
+          "lit": "Mama hat sehr lange geschaut und dann Lena gefragt, welche auf dem Foto Xinyi ist."
+        },
+        {
+          "id": "h4-st01-13",
+          "zh": "丽娜笑了半天，可是这件事她没有告诉浩然。",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "了|le5",
+            "半天|ban4 tian1",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "她|ta1",
+            "没有|mei2 you3",
+            "告诉|gao4 su5",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "li4 na4/xiao4/le5/ban4 tian1 , ke3 shi4/zhe4/jian4/shi4/ta1/mei2 you3/gao4 su5/hao4 ran2 .",
+          "de": "Lena lacht eine ganze Weile, aber das erzählt sie Haoran nicht.",
+          "lit": "Lena hat eine ganze Weile gelacht, aber diese Sache hat sie Haoran nicht erzählt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum braucht Xinyi ein Visum?",
+          "options": [
+            "Sie fährt mit Lena nach Hamburg.",
+            "Sie will in Deutschland studieren.",
+            "Lenas Eltern besuchen sie in Peking."
+          ],
+          "answer": 0,
+          "at": "h4-st01-01"
+        },
+        {
+          "q": "Was fehlt am Ende noch?",
+          "options": [
+            "ein neues Foto",
+            "der Brief von Lenas Eltern",
+            "die Bescheinigung der Bank"
+          ],
+          "answer": 0,
+          "at": "h4-st01-04"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st01-05",
+          "at": "h4-st01-08",
+          "q": {
+            "id": "h4-st01-q1",
+            "zh": "浩然照的照片怎么样？",
+            "words": [
+              "浩然|hao4 ran2",
+              "照|zhao4",
+              "的|de5",
+              "照片|zhao4 pian4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "hao4 ran2/zhao4/de5/zhao4 pian4/zen3 me5 yang4 ?",
+            "de": "Wie sind die Fotos, die Haoran gemacht hat?"
+          },
+          "options": [
+            {
+              "id": "h4-st01-q1a",
+              "zh": "照片上的树很大，欣怡很小。",
+              "words": [
+                "照片|zhao4 pian4",
+                "上|shang4",
+                "的|de5",
+                "树|shu4",
+                "很|hen3",
+                "大|da4",
+                "欣怡|xin1 yi2",
+                "很|hen3",
+                "小|xiao3"
+              ],
+              "spoken": "zhao4 pian4/shang5/de5/shu4/hen3/da4 , xin1 yi2/hen2/xiao3 .",
+              "de": "Auf den Fotos ist der Baum groß und Xinyi klein."
+            },
+            {
+              "id": "h4-st01-q1b",
+              "zh": "照片上只有欣怡，没有树。",
+              "words": [
+                "照片|zhao4 pian4",
+                "上|shang4",
+                "只有|zhi3 you3",
+                "欣怡|xin1 yi2",
+                "没有|mei2 you3",
+                "树|shu4"
+              ],
+              "spoken": "zhao4 pian4/shang5/zhi2 you3/xin1 yi2 , mei2 you3/shu4 .",
+              "de": "Auf den Fotos ist nur Xinyi, kein Baum."
+            },
+            {
+              "id": "h4-st01-q1c",
+              "zh": "照片都很好，欣怡很高兴。",
+              "words": [
+                "照片|zhao4 pian4",
+                "都|dou1",
+                "很|hen3",
+                "好|hao3",
+                "欣怡|xin1 yi2",
+                "很|hen3",
+                "高兴|gao1 xing4"
+              ],
+              "spoken": "zhao4 pian4/dou1/hen2/hao3 , xin1 yi2/hen3/gao1 xing4 .",
+              "de": "Die Fotos sind alle gut, Xinyi ist sehr froh."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st01-05",
+            "h4-st01-06",
+            "h4-st01-07"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-st01-04",
+          "gap": 10,
+          "wrong": [
+            "所以|suo3 yi3",
+            "因为|yin1 wei4"
+          ]
+        },
+        {
+          "q": "Wie lange dauert das Foto im kleinen Laden?",
+          "options": [
+            "fünf Minuten",
+            "einen Vormittag",
+            "zwei Wochen"
+          ],
+          "answer": 0,
+          "at": "h4-st01-09"
+        },
+        {
+          "q": "Warum schickt Lena ihrer Mutter ein Foto?",
+          "options": [
+            "Die Mutter soll Xinyi schon mal kennenlernen.",
+            "Die Botschaft will es so.",
+            "Haoran hat sie darum gebeten."
+          ],
+          "answer": 0,
+          "at": "h4-st01-11"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st01-12",
+          "q": {
+            "id": "h4-st01-q2",
+            "zh": "丽娜的妈妈看了照片以后问了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "看|kan4",
+              "了|le5",
+              "照片|zhao4 pian4",
+              "以后|yi3 hou4",
+              "问|wen4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/de5/ma1 ma5/kan4/le5/zhao4 pian4/yi3 hou4/wen4/le5/shen2 me5 ?",
+            "de": "Was fragt Lenas Mutter, nachdem sie das Foto angesehen hat?"
+          },
+          "options": [
+            {
+              "id": "h4-st01-q2a",
+              "zh": "照片上哪个是欣怡。",
+              "words": [
+                "照片|zhao4 pian4",
+                "上|shang4",
+                "哪个|na3 ge5",
+                "是|shi4",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "zhao4 pian4/shang5/na3 ge5/shi4/xin1 yi2 .",
+              "de": "Wer auf dem Foto Xinyi ist."
+            },
+            {
+              "id": "h4-st01-q2b",
+              "zh": "照片是谁照的。",
+              "words": [
+                "照片|zhao4 pian4",
+                "是|shi4",
+                "谁|shei2",
+                "照|zhao4",
+                "的|de5"
+              ],
+              "spoken": "zhao4 pian4/shi4/shei2/zhao4/de5 .",
+              "de": "Wer das Foto gemacht hat."
+            },
+            {
+              "id": "h4-st01-q2c",
+              "zh": "欣怡什么时候来汉堡。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "什么|shen2 me5",
+                "时候|shi2 hou5",
+                "来|lai2",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "xin1 yi2/shen2 me5/shi2 hou5/lai2/han4 bao3 .",
+              "de": "Wann Xinyi nach Hamburg kommt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "签证|qian1 zheng4",
+            "材料|cai2 liao4",
+            "证明|zheng4 ming2",
+            "照片|zhao4 pian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    }
+  ]
+}

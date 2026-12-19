@@ -1,0 +1,931 @@
+{
+  "level": 4,
+  "units": [
+    {
+      "id": "h4-u01",
+      "title": "Pläne fürs neue Jahr",
+      "icon": "notebook",
+      "goal": "Du lernst, über Noten und Studium zu sprechen, Pläne und Ziele zu nennen und einen Antrag vorzubereiten.",
+      "lessons": [
+        {
+          "id": "h4-l01",
+          "title": "Semesterende",
+          "goal": "Du kannst über Prüfungen, Kurse und Noten sprechen und sagen, wofür jemand gelobt oder kritisiert wird.",
+          "scene": "Das Semester ist vorbei. Lena und Xinyi bekommen ihre Noten.",
+          "kind": "neu",
+          "words": [
+            "期末|qi1 mo4",
+            "期中|qi1 zhong1",
+            "课程|ke4 cheng2",
+            "课堂|ke4 tang2",
+            "严格|yan2 ge2",
+            "点名|dian3 ming2",
+            "功课|gong1 ke4",
+            "表现|biao3 xian4",
+            "优秀|you1 xiu4",
+            "表扬|biao3 yang2",
+            "批评|pi1 ping2",
+            "总结|zong3 jie2"
+          ],
+          "grammar": [
+            "h4-g01",
+            "h4-g02"
+          ],
+          "sentences": [
+            "h4-l01-s01",
+            "h4-l01-s02",
+            "h4-l01-s03",
+            "h4-l01-s04",
+            "h4-l01-s08",
+            "h4-l01-s09",
+            "h4-l01-s10",
+            "h4-l01-s11",
+            "h4-l01-s15",
+            "h4-l01-s16",
+            "h4-l01-s17",
+            "h4-l01-s18",
+            "h4-l01-s22",
+            "h4-l01-s23",
+            "h4-l01-s24",
+            "h4-l01-s25",
+            "h4-l01-s28",
+            "h4-l01-s29",
+            "h4-l01-s30"
+          ],
+          "practice": [
+            "h4-l01-s05",
+            "h4-l01-s06",
+            "h4-l01-s07",
+            "h4-l01-s12",
+            "h4-l01-s13",
+            "h4-l01-s14",
+            "h4-l01-s19",
+            "h4-l01-s20",
+            "h4-l01-s21",
+            "h4-l01-s26",
+            "h4-l01-s27",
+            "h4-l01-s31",
+            "h4-l01-s32"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l01-v01",
+            "h4-l01-v02",
+            "h4-l01-v03",
+            "h4-l01-v04"
+          ],
+          "write": [
+            "课程|ke4 cheng2",
+            "课堂|ke4 tang2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l01-s08",
+              "gap": 3,
+              "wrong": [
+                "期中|qi1 zhong1",
+                "课堂|ke4 tang2"
+              ]
+            },
+            {
+              "s": "h4-l01-s23",
+              "gap": 1,
+              "wrong": [
+                "课程|ke4 cheng2",
+                "期中|qi1 zhong1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "期末|qi1 mo4",
+                "期中|qi1 zhong1",
+                "课程|ke4 cheng2",
+                "课堂|ke4 tang2"
+              ],
+              "grammar": [
+                "h4-g01"
+              ],
+              "sentences": [
+                "h4-l01-s01",
+                "h4-l01-s02",
+                "h4-l01-s03",
+                "h4-l01-s04"
+              ],
+              "practice": [
+                "h4-l01-s05",
+                "h4-l01-s06",
+                "h4-l01-s07"
+              ]
+            },
+            {
+              "words": [
+                "严格|yan2 ge2",
+                "点名|dian3 ming2",
+                "功课|gong1 ke4",
+                "表现|biao3 xian4"
+              ],
+              "sentences": [
+                "h4-l01-s08",
+                "h4-l01-s09",
+                "h4-l01-s10",
+                "h4-l01-s11"
+              ],
+              "practice": [
+                "h4-l01-s12",
+                "h4-l01-s13",
+                "h4-l01-s14"
+              ],
+              "variants": [
+                "h4-l01-v01",
+                "h4-l01-v02"
+              ]
+            },
+            {
+              "words": [
+                "优秀|you1 xiu4",
+                "表扬|biao3 yang2",
+                "批评|pi1 ping2",
+                "总结|zong3 jie2"
+              ],
+              "sentences": [
+                "h4-l01-s15",
+                "h4-l01-s16",
+                "h4-l01-s17",
+                "h4-l01-s18"
+              ],
+              "practice": [
+                "h4-l01-s19",
+                "h4-l01-s20",
+                "h4-l01-s21"
+              ],
+              "variants": [
+                "h4-l01-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g02"
+              ],
+              "sentences": [
+                "h4-l01-s22",
+                "h4-l01-s23",
+                "h4-l01-s24",
+                "h4-l01-s25"
+              ],
+              "practice": [
+                "h4-l01-s26",
+                "h4-l01-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l01-s28",
+                "h4-l01-s29",
+                "h4-l01-s30"
+              ],
+              "practice": [
+                "h4-l01-s31",
+                "h4-l01-s32"
+              ],
+              "variants": [
+                "h4-l01-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l02",
+          "title": "Gute Vorsätze",
+          "goal": "Du kannst Pläne, Ziele und Träume nennen und sagen, was du auf jeden Fall tun willst.",
+          "scene": "Nach den Prüfungen schreiben alle auf, was sie dieses Jahr erreichen wollen.",
+          "kind": "neu",
+          "words": [
+            "计划|ji4 hua4",
+            "目标|mu4 biao1",
+            "日记|ri4 ji4",
+            "积极|ji1 ji2",
+            "理想|li3 xiang3",
+            "梦想|meng4 xiang3",
+            "梦|meng4",
+            "做梦|zuo4 meng4",
+            "将来|jiang1 lai2",
+            "今后|jin1 hou4",
+            "养成|yang3 cheng2",
+            "改变|gai3 bian4"
+          ],
+          "grammar": [
+            "h4-g03"
+          ],
+          "sentences": [
+            "h4-l02-s01",
+            "h4-l02-s02",
+            "h4-l02-s03",
+            "h4-l02-s04",
+            "h4-l02-s08",
+            "h4-l02-s09",
+            "h4-l02-s10",
+            "h4-l02-s11",
+            "h4-l02-s15",
+            "h4-l02-s16",
+            "h4-l02-s17",
+            "h4-l02-s18",
+            "h4-l02-s22",
+            "h4-l02-s23",
+            "h4-l02-s24",
+            "h4-l02-s25",
+            "h4-l02-s28",
+            "h4-l02-s29",
+            "h4-l02-s30",
+            "h4-l02-s34",
+            "h4-l02-s35",
+            "h4-l02-s36"
+          ],
+          "practice": [
+            "h4-l02-s05",
+            "h4-l02-s06",
+            "h4-l02-s07",
+            "h4-l02-s12",
+            "h4-l02-s13",
+            "h4-l02-s14",
+            "h4-l02-s19",
+            "h4-l02-s20",
+            "h4-l02-s21",
+            "h4-l02-s26",
+            "h4-l02-s27",
+            "h4-l02-s31",
+            "h4-l02-s32",
+            "h4-l02-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l02-v01",
+            "h4-l02-v02",
+            "h4-l02-v03",
+            "h4-l02-v04"
+          ],
+          "write": [
+            "计划|ji4 hua4",
+            "目标|mu4 biao1",
+            "将来|jiang1 lai2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l02-s17",
+              "gap": 2,
+              "wrong": [
+                "日记|ri4 ji4",
+                "理想|li3 xiang3"
+              ]
+            },
+            {
+              "s": "h4-l02-s03",
+              "gap": 6,
+              "wrong": [
+                "积极|ji1 ji2",
+                "严格|yan2 ge2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "计划|ji4 hua4",
+                "目标|mu4 biao1",
+                "日记|ri4 ji4",
+                "积极|ji1 ji2"
+              ],
+              "sentences": [
+                "h4-l02-s01",
+                "h4-l02-s02",
+                "h4-l02-s03",
+                "h4-l02-s04"
+              ],
+              "practice": [
+                "h4-l02-s05",
+                "h4-l02-s06",
+                "h4-l02-s07"
+              ],
+              "variants": [
+                "h4-l02-v01"
+              ]
+            },
+            {
+              "words": [
+                "理想|li3 xiang3",
+                "梦想|meng4 xiang3",
+                "梦|meng4",
+                "做梦|zuo4 meng4"
+              ],
+              "sentences": [
+                "h4-l02-s08",
+                "h4-l02-s09",
+                "h4-l02-s10",
+                "h4-l02-s11"
+              ],
+              "practice": [
+                "h4-l02-s12",
+                "h4-l02-s13",
+                "h4-l02-s14"
+              ],
+              "variants": [
+                "h4-l02-v02"
+              ]
+            },
+            {
+              "words": [
+                "将来|jiang1 lai2",
+                "今后|jin1 hou4",
+                "养成|yang3 cheng2",
+                "改变|gai3 bian4"
+              ],
+              "sentences": [
+                "h4-l02-s15",
+                "h4-l02-s16",
+                "h4-l02-s17",
+                "h4-l02-s18"
+              ],
+              "practice": [
+                "h4-l02-s19",
+                "h4-l02-s20",
+                "h4-l02-s21"
+              ],
+              "variants": [
+                "h4-l02-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g03"
+              ],
+              "sentences": [
+                "h4-l02-s22",
+                "h4-l02-s23",
+                "h4-l02-s24",
+                "h4-l02-s25"
+              ],
+              "practice": [
+                "h4-l02-s26",
+                "h4-l02-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l02-s28",
+                "h4-l02-s29",
+                "h4-l02-s30",
+                "h4-l02-s34",
+                "h4-l02-s35",
+                "h4-l02-s36"
+              ],
+              "practice": [
+                "h4-l02-s31",
+                "h4-l02-s32",
+                "h4-l02-s33"
+              ],
+              "variants": [
+                "h4-l02-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc01",
+          "title": "Nur ein Zeichen",
+          "goal": "Du hörst, wie Haoran seine Pläne fürs neue Jahr vorliest, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l03",
+          "title": "Weiterstudieren?",
+          "goal": "Du kannst über Studium, Kosten und Bewerbungen sprechen und zwei Seiten einer Sache abwägen.",
+          "scene": "Lena überlegt, nach dem Sprachkurs in Peking einen Master zu machen.",
+          "kind": "neu",
+          "words": [
+            "硕士|shuo4 shi4",
+            "本科|ben3 ke1",
+            "研究生|yan2 jiu1 sheng1",
+            "专业|zhuan1 ye4",
+            "学院|xue2 yuan4",
+            "学费|xue2 fei4",
+            "奖学金|jiang3 xue2 jin1",
+            "申请|shen1 qing3",
+            "条件|tiao2 jian4",
+            "考虑|kao3 lv4",
+            "另|ling4",
+            "方面|fang1 mian4"
+          ],
+          "grammar": [
+            "h4-g04"
+          ],
+          "sentences": [
+            "h4-l03-s01",
+            "h4-l03-s02",
+            "h4-l03-s03",
+            "h4-l03-s04",
+            "h4-l03-s08",
+            "h4-l03-s09",
+            "h4-l03-s10",
+            "h4-l03-s11",
+            "h4-l03-s15",
+            "h4-l03-s16",
+            "h4-l03-s17",
+            "h4-l03-s18",
+            "h4-l03-s22",
+            "h4-l03-s23",
+            "h4-l03-s24",
+            "h4-l03-s27",
+            "h4-l03-s28",
+            "h4-l03-s29",
+            "h4-l03-s32",
+            "h4-l03-s34"
+          ],
+          "practice": [
+            "h4-l03-s05",
+            "h4-l03-s06",
+            "h4-l03-s07",
+            "h4-l03-s12",
+            "h4-l03-s13",
+            "h4-l03-s14",
+            "h4-l03-s19",
+            "h4-l03-s20",
+            "h4-l03-s21",
+            "h4-l03-s25",
+            "h4-l03-s26",
+            "h4-l03-s30",
+            "h4-l03-s31",
+            "h4-l03-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l03-v01",
+            "h4-l03-v02",
+            "h4-l03-v03",
+            "h4-l03-v04"
+          ],
+          "drills": [
+            {
+              "s": "h4-l03-s11",
+              "gap": 2,
+              "wrong": [
+                "学费|xue2 fei4",
+                "本科|ben3 ke1"
+              ]
+            },
+            {
+              "s": "h4-l03-s16",
+              "gap": 3,
+              "wrong": [
+                "条件|tiao2 jian4",
+                "专业|zhuan1 ye4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "硕士|shuo4 shi4",
+                "本科|ben3 ke1",
+                "研究生|yan2 jiu1 sheng1",
+                "专业|zhuan1 ye4"
+              ],
+              "sentences": [
+                "h4-l03-s01",
+                "h4-l03-s02",
+                "h4-l03-s03",
+                "h4-l03-s04"
+              ],
+              "practice": [
+                "h4-l03-s05",
+                "h4-l03-s06",
+                "h4-l03-s07"
+              ],
+              "variants": [
+                "h4-l03-v01"
+              ]
+            },
+            {
+              "words": [
+                "学院|xue2 yuan4",
+                "学费|xue2 fei4",
+                "奖学金|jiang3 xue2 jin1",
+                "申请|shen1 qing3"
+              ],
+              "sentences": [
+                "h4-l03-s08",
+                "h4-l03-s09",
+                "h4-l03-s10",
+                "h4-l03-s11"
+              ],
+              "practice": [
+                "h4-l03-s12",
+                "h4-l03-s13",
+                "h4-l03-s14"
+              ],
+              "variants": [
+                "h4-l03-v02"
+              ]
+            },
+            {
+              "words": [
+                "条件|tiao2 jian4",
+                "考虑|kao3 lv4",
+                "另|ling4",
+                "方面|fang1 mian4"
+              ],
+              "sentences": [
+                "h4-l03-s15",
+                "h4-l03-s16",
+                "h4-l03-s17",
+                "h4-l03-s18"
+              ],
+              "practice": [
+                "h4-l03-s19",
+                "h4-l03-s20",
+                "h4-l03-s21"
+              ],
+              "variants": [
+                "h4-l03-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g04"
+              ],
+              "sentences": [
+                "h4-l03-s22",
+                "h4-l03-s23",
+                "h4-l03-s24"
+              ],
+              "practice": [
+                "h4-l03-s25",
+                "h4-l03-s26"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l03-s27",
+                "h4-l03-s28",
+                "h4-l03-s29",
+                "h4-l03-s32",
+                "h4-l03-s34"
+              ],
+              "practice": [
+                "h4-l03-s30",
+                "h4-l03-s31",
+                "h4-l03-s33"
+              ],
+              "variants": [
+                "h4-l03-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv01",
+          "title": "Alles interessant",
+          "goal": "Du spielst Lena und fragst nach den Voraussetzungen für einen Master.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr01",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Semesterende“, „Gute Vorsätze“ und „Weiterstudieren?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l04",
+          "title": "Ein Visum für Xinyi",
+          "goal": "Du kannst über Anträge, Formulare und Ausweise sprechen und sagen, was sonst passiert.",
+          "scene": "Xinyi will in den Winterferien mit nach Hamburg und beantragt ein Visum.",
+          "kind": "neu",
+          "words": [
+            "签证|qian1 zheng4",
+            "使馆|shi3 guan3",
+            "办理|ban4 li3",
+            "材料|cai2 liao4",
+            "填写|tian2 xie3",
+            "表格|biao3 ge2",
+            "国籍|guo2 ji2",
+            "身份证|shen1 fen4 zheng4",
+            "证明|zheng4 ming2",
+            "证件|zheng4 jian4",
+            "证|zheng4",
+            "否则|fou3 ze2"
+          ],
+          "grammar": [
+            "h4-g05"
+          ],
+          "sentences": [
+            "h4-l04-s01",
+            "h4-l04-s02",
+            "h4-l04-s03",
+            "h4-l04-s04",
+            "h4-l04-s08",
+            "h4-l04-s09",
+            "h4-l04-s10",
+            "h4-l04-s11",
+            "h4-l04-s15",
+            "h4-l04-s16",
+            "h4-l04-s17",
+            "h4-l04-s18",
+            "h4-l04-s22",
+            "h4-l04-s23",
+            "h4-l04-s24",
+            "h4-l04-s25",
+            "h4-l04-s28",
+            "h4-l04-s29",
+            "h4-l04-s30",
+            "h4-l04-s34",
+            "h4-l04-s35",
+            "h4-l04-s36"
+          ],
+          "practice": [
+            "h4-l04-s05",
+            "h4-l04-s06",
+            "h4-l04-s07",
+            "h4-l04-s12",
+            "h4-l04-s13",
+            "h4-l04-s14",
+            "h4-l04-s19",
+            "h4-l04-s20",
+            "h4-l04-s21",
+            "h4-l04-s26",
+            "h4-l04-s27",
+            "h4-l04-s31",
+            "h4-l04-s32",
+            "h4-l04-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l04-v01",
+            "h4-l04-v02",
+            "h4-l04-v03",
+            "h4-l04-v04"
+          ],
+          "write": [
+            "寄|ji4",
+            "亚洲|ya4 zhou1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l04-s08",
+              "gap": 3,
+              "wrong": [
+                "国籍|guo2 ji2",
+                "身份证|shen1 fen4 zheng4"
+              ]
+            },
+            {
+              "s": "h4-l04-s22",
+              "gap": 3,
+              "wrong": [
+                "证明|zheng4 ming2",
+                "材料|cai2 liao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "签证|qian1 zheng4",
+                "使馆|shi3 guan3",
+                "办理|ban4 li3",
+                "材料|cai2 liao4"
+              ],
+              "sentences": [
+                "h4-l04-s01",
+                "h4-l04-s02",
+                "h4-l04-s03",
+                "h4-l04-s04"
+              ],
+              "practice": [
+                "h4-l04-s05",
+                "h4-l04-s06",
+                "h4-l04-s07"
+              ],
+              "variants": [
+                "h4-l04-v01"
+              ]
+            },
+            {
+              "words": [
+                "填写|tian2 xie3",
+                "表格|biao3 ge2",
+                "国籍|guo2 ji2",
+                "身份证|shen1 fen4 zheng4"
+              ],
+              "sentences": [
+                "h4-l04-s08",
+                "h4-l04-s09",
+                "h4-l04-s10",
+                "h4-l04-s11"
+              ],
+              "practice": [
+                "h4-l04-s12",
+                "h4-l04-s13",
+                "h4-l04-s14"
+              ],
+              "variants": [
+                "h4-l04-v02"
+              ]
+            },
+            {
+              "words": [
+                "证明|zheng4 ming2",
+                "证件|zheng4 jian4",
+                "证|zheng4"
+              ],
+              "sentences": [
+                "h4-l04-s15",
+                "h4-l04-s16",
+                "h4-l04-s17",
+                "h4-l04-s18"
+              ],
+              "practice": [
+                "h4-l04-s19",
+                "h4-l04-s20",
+                "h4-l04-s21"
+              ],
+              "variants": [
+                "h4-l04-v03"
+              ]
+            },
+            {
+              "words": [
+                "否则|fou3 ze2"
+              ],
+              "grammar": [
+                "h4-g05"
+              ],
+              "sentences": [
+                "h4-l04-s22",
+                "h4-l04-s23",
+                "h4-l04-s24",
+                "h4-l04-s25"
+              ],
+              "practice": [
+                "h4-l04-s26",
+                "h4-l04-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l04-s28",
+                "h4-l04-s29",
+                "h4-l04-s30",
+                "h4-l04-s34",
+                "h4-l04-s35",
+                "h4-l04-s36"
+              ],
+              "practice": [
+                "h4-l04-s31",
+                "h4-l04-s32",
+                "h4-l04-s33"
+              ],
+              "variants": [
+                "h4-l04-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st01",
+          "title": "Achtzig Fotos",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t01",
+          "title": "Test: Pläne fürs neue Jahr",
+          "goal": "Du zeigst, dass du über Noten, Pläne, ein Studium und einen Antrag sprechen und Sätze mit 否则 und 一方面 bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l01-s04",
+            "h4-l01-s08",
+            "h4-l01-s15",
+            "h4-l01-s22",
+            "h4-l01-s24",
+            "h4-l01-s29",
+            "h4-l02-s02",
+            "h4-l02-s09",
+            "h4-l02-s16",
+            "h4-l02-s17",
+            "h4-l02-s22",
+            "h4-l02-s25",
+            "h4-l03-s01",
+            "h4-l03-s10",
+            "h4-l03-s15",
+            "h4-l03-s17",
+            "h4-l03-s23",
+            "h4-l03-s28",
+            "h4-l04-s02",
+            "h4-l04-s08",
+            "h4-l04-s16",
+            "h4-l04-s18",
+            "h4-l04-s22",
+            "h4-l04-s24"
+          ],
+          "write": [
+            "课程|ke4 cheng2",
+            "课堂|ke4 tang2",
+            "计划|ji4 hua4",
+            "目标|mu4 biao1",
+            "将来|jiang1 lai2",
+            "寄|ji4",
+            "亚洲|ya4 zhou1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l01-s04",
+                "h4-l01-s08",
+                "h4-l01-s15",
+                "h4-l01-s22",
+                "h4-l01-s24",
+                "h4-l01-s29",
+                "h4-l02-s02",
+                "h4-l02-s09"
+              ]
+            },
+            {
+              "review": [
+                "h4-l02-s16",
+                "h4-l02-s17",
+                "h4-l02-s22",
+                "h4-l02-s25",
+                "h4-l03-s01",
+                "h4-l03-s10",
+                "h4-l03-s15",
+                "h4-l03-s17"
+              ]
+            },
+            {
+              "review": [
+                "h4-l03-s23",
+                "h4-l03-s28",
+                "h4-l04-s02",
+                "h4-l04-s08",
+                "h4-l04-s16",
+                "h4-l04-s18",
+                "h4-l04-s22",
+                "h4-l04-s24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-pc01-zeichen",
+          "after": "h4-pc01"
+        },
+        {
+          "id": "h4-u01-zeichen",
+          "after": "h4-st01"
+        }
+      ]
+    }
+  ]
+}

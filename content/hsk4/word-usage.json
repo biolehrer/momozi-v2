@@ -1,0 +1,372 @@
+{
+  "level": 4,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-19"
+  },
+  "usage": {},
+  "groups": [
+    {
+      "id": "traum",
+      "de": "Traum, träumen",
+      "lines": [
+        {
+          "words": [
+            "梦|meng4"
+          ],
+          "text": "Der Traum im Schlaf: 这个梦很有意思。",
+          "cue": "Traum im Schlaf"
+        },
+        {
+          "words": [
+            "做梦|zuo4 meng4"
+          ],
+          "text": "Im Schlaf träumen. 了 und mehr passen dazwischen: 我做了一个很奇怪的梦。",
+          "cue": "im Schlaf träumen"
+        },
+        {
+          "words": [
+            "梦想|meng4 xiang3"
+          ],
+          "text": "Der große Wunsch fürs Leben: 浩然的梦想是开一个包子店。",
+          "cue": "Lebenstraum, großer Wunsch"
+        },
+        {
+          "words": [
+            "理想|li3 xiang3"
+          ],
+          "text": "Ein Ziel, nach dem man strebt, oft der Beruf: 我的理想是做一个好老师。 Auch „ideal“.",
+          "cue": "Ideal, Lebensziel"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Heute Nacht hat Haoran im Schlaf von Baozi geträumt.",
+          "answer": "做梦|zuo4 meng4",
+          "wrong": [
+            "梦想|meng4 xiang3"
+          ]
+        },
+        {
+          "text": "Xinyi möchte einmal in Deutschland leben. Das wünscht sie sich schon lange.",
+          "answer": "梦想|meng4 xiang3",
+          "wrong": [
+            "梦|meng4"
+          ]
+        },
+        {
+          "text": "Lena will einmal Lehrerin werden. Dieses Ziel hat sie sich gesetzt.",
+          "answer": "理想|li3 xiang3",
+          "wrong": [
+            "做梦|zuo4 meng4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan-vorhaben",
+      "de": "Plan, vorhaben",
+      "lines": [
+        {
+          "words": [
+            "计划|ji4 hua4"
+          ],
+          "text": "Ein Plan, oft aufgeschrieben und für längere Zeit: 我写了一个学习计划。",
+          "cue": "Plan, länger und geordnet"
+        },
+        {
+          "words": [
+            "打算|da3 suan4"
+          ],
+          "text": "Was man gerade vorhat, eher im Gespräch: 周末你打算做什么？",
+          "cue": "gerade vorhaben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Universität schreibt auf, was sie in den nächsten fünf Jahren tun will.",
+          "answer": "计划|ji4 hua4",
+          "wrong": [
+            "打算|da3 suan4"
+          ]
+        },
+        {
+          "text": "Du fragst Haoran beim Essen, was er am Wochenende vorhat.",
+          "answer": "打算|da3 suan4",
+          "wrong": [
+            "计划|ji4 hua4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hausaufgaben",
+      "de": "Hausaufgaben, Lernstoff",
+      "lines": [
+        {
+          "words": [
+            "作业|zuo4 ye4"
+          ],
+          "text": "Die Aufgaben, die der Lehrer aufgibt: 今天的作业很多。",
+          "cue": "aufgegebene Hausaufgaben"
+        },
+        {
+          "words": [
+            "功课|gong1 ke4"
+          ],
+          "text": "Lernstoff und Schularbeiten insgesamt, auch die Leistungen: 她的功课一直很好。",
+          "cue": "Lernstoff, Schulleistungen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Lehrer sagt: Für morgen macht ihr die Übungen drei und vier.",
+          "answer": "作业|zuo4 ye4",
+          "wrong": [
+            "功课|gong1 ke4"
+          ]
+        },
+        {
+          "text": "Xinyi war schon in der Schule in allen Fächern sehr gut.",
+          "answer": "功课|gong1 ke4",
+          "wrong": [
+            "作业|zuo4 ye4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aendern",
+      "de": "ändern, Veränderung",
+      "lines": [
+        {
+          "words": [
+            "改变|gai3 bian4"
+          ],
+          "text": "Etwas ändern, mit Objekt: 我想改变我的习惯。",
+          "cue": "etwas ändern"
+        },
+        {
+          "words": [
+            "变化|bian4 hua4"
+          ],
+          "text": "Die Veränderung, oder sich verändern: 北京的变化很大。",
+          "cue": "Veränderung, sich verändern"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran will in diesem Jahr seine Gewohnheiten ändern.",
+          "answer": "改变|gai3 bian4",
+          "wrong": [
+            "变化|bian4 hua4"
+          ]
+        },
+        {
+          "text": "Lenas Heimatstadt sieht nach zehn Jahren ganz anders aus. Die Veränderung ist groß.",
+          "answer": "变化|bian4 hua4",
+          "wrong": [
+            "改变|gai3 bian4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erledigen-amt",
+      "de": "erledigen, beantragen",
+      "lines": [
+        {
+          "words": [
+            "办|ban4"
+          ],
+          "text": "Etwas erledigen, im Alltag und im Gespräch: 这件事我来办。",
+          "cue": "erledigen, im Alltag"
+        },
+        {
+          "words": [
+            "办理|ban4 li3"
+          ],
+          "text": "Förmlich, bei Ämtern und Banken: 她在使馆办理签证。 Im Gespräch sagt man auch 办签证.",
+          "cue": "abwickeln, bei Ämtern"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf einem Schild in der Botschaft steht: Hier werden Visa bearbeitet.",
+          "answer": "办理|ban4 li3",
+          "wrong": [
+            "办|ban4"
+          ]
+        },
+        {
+          "text": "Haoran sagt zu Lena: Keine Sorge, das erledige ich.",
+          "answer": "办|ban4",
+          "wrong": [
+            "办理|ban4 li3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ausweis",
+      "de": "Ausweis, Bescheinigung",
+      "lines": [
+        {
+          "words": [
+            "证件|zheng4 jian4",
+            "证|zheng4"
+          ],
+          "text": "Ausweis, Dokument: 我的证件不见了。",
+          "later": "证 steht am Wortende: 学生证.",
+          "cue": "Ausweis, Dokument"
+        },
+        {
+          "words": [
+            "证明|zheng4 ming2"
+          ],
+          "text": "Eine Bescheinigung, die etwas zeigt, oder beweisen: 这是银行的证明。",
+          "cue": "Bescheinigung, beweisen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Flughafen will die Polizei sehen, wer du bist.",
+          "answer": "证件|zheng4 jian4",
+          "wrong": [
+            "证明|zheng4 ming2"
+          ]
+        },
+        {
+          "text": "Die Universität bestätigt schriftlich, dass Lena dort studiert.",
+          "answer": "证明|zheng4 ming2",
+          "wrong": [
+            "证件|zheng4 jian4"
+          ]
+        }
+      ]
+    }
+  ],
+  "distinct": [
+    {
+      "words": [
+        "课堂|ke4 tang2",
+        "课|ke4"
+      ],
+      "why": "课 ist die einzelne Stunde oder Lektion (上课, 第一课); 课堂 der Unterricht als Rahmen, meist in 课堂上."
+    },
+    {
+      "words": [
+        "课堂|ke4 tang2",
+        "教室|jiao4 shi4"
+      ],
+      "why": "教室 ist der Raum; 课堂 der Unterricht, der darin stattfindet (课堂上不能玩手机)."
+    },
+    {
+      "words": [
+        "表现|biao3 xian4",
+        "成绩|cheng2 ji4"
+      ],
+      "why": "成绩 sind Noten und Ergebnisse (考试成绩); 表现 ist, wie sich jemand zeigt und verhält (他在课堂上的表现很好)."
+    },
+    {
+      "words": [
+        "计划|ji4 hua4",
+        "准备|zhun3 bei4"
+      ],
+      "why": "准备 übt der Kurs als „vorbereiten“ (准备考试); einen Plan nennt man 计划."
+    },
+    {
+      "words": [
+        "养成|yang3 cheng2",
+        "发展|fa1 zhan3"
+      ],
+      "why": "发展 heißt „entwickeln, wachsen“ (城市发展得很快); 养成 sagt man nur von Gewohnheiten (养成习惯)."
+    },
+    {
+      "words": [
+        "改变|gai3 bian4",
+        "了|le5"
+      ],
+      "why": "了 ist eine Partikel für Abschluss und Veränderung; „etwas ändern“ heißt 改变."
+    },
+    {
+      "words": [
+        "学院|xue2 yuan4",
+        "大学|da4 xue2"
+      ],
+      "why": "大学 ist die ganze Universität; 学院 eine Fakultät darin oder eine kleinere Hochschule (外语学院)."
+    },
+    {
+      "words": [
+        "另|ling4",
+        "别|bie2"
+      ],
+      "why": "别 übt der Kurs als „nicht (tun)!“ (别说话); „ein anderer“ heißt 另, meist mit Zahl und Zählwort (另一个)."
+    },
+    {
+      "words": [
+        "另|ling4",
+        "别人|bie2 ren2"
+      ],
+      "why": "别人 heißt „andere Leute“ und steht allein; 另 steht vor Zahl und Zählwort: 另一个人."
+    },
+    {
+      "words": [
+        "另|ling4",
+        "其他|qi2 ta1"
+      ],
+      "why": "其他 „die übrigen“ steht direkt vor dem Nomen (其他同学); 另 meist mit 一 und Zählwort (另一个同学)."
+    },
+    {
+      "words": [
+        "方面|fang1 mian4",
+        "边|bian1"
+      ],
+      "why": "边 ist die Seite im Raum (左边, 这边); 方面 die Seite einer Sache, eine Hinsicht (一方面)."
+    },
+    {
+      "words": [
+        "方面|fang1 mian4",
+        "页|ye4"
+      ],
+      "why": "页 ist die Buchseite (第十页); 方面 die Seite einer Sache, eine Hinsicht."
+    },
+    {
+      "words": [
+        "方面|fang1 mian4",
+        "旁边|pang2 bian1"
+      ],
+      "why": "旁边 heißt „daneben“ (在学校旁边); 方面 ist die Seite einer Sache, eine Hinsicht."
+    },
+    {
+      "words": [
+        "方面|fang1 mian4",
+        "面|mian4"
+      ],
+      "why": "面 steckt in Ortswörtern (前面, 外面); 方面 ist die Seite einer Sache, eine Hinsicht."
+    },
+    {
+      "words": [
+        "办理|ban4 li3",
+        "完成|wan2 cheng2"
+      ],
+      "why": "完成 heißt „fertigstellen“ (完成作业); 办理 „abwickeln“, etwa bei Ämtern (办理签证)."
+    }
+  ],
+  "examples": {
+    "这个梦很有意思。": "Dieser Traum war sehr interessant.",
+    "我做了一个很奇怪的梦。": "Ich hatte einen sehr seltsamen Traum.",
+    "浩然的梦想是开一个包子店。": "Haorans Traum ist ein eigener Baozi-Laden.",
+    "我的理想是做一个好老师。": "Mein Lebensziel ist es, eine gute Lehrerin zu werden.",
+    "我写了一个学习计划。": "Ich habe einen Lernplan geschrieben.",
+    "周末你打算做什么？": "Was hast du am Wochenende vor?",
+    "今天的作业很多。": "Heute gibt es viele Hausaufgaben.",
+    "她的功课一直很好。": "Sie war in der Schule immer gut.",
+    "我想改变我的习惯。": "Ich möchte meine Gewohnheiten ändern.",
+    "北京的变化很大。": "Peking hat sich sehr verändert.",
+    "这件事我来办。": "Das erledige ich.",
+    "她在使馆办理签证。": "Sie beantragt ihr Visum bei der Botschaft.",
+    "我的证件不见了。": "Mein Ausweis ist weg.",
+    "这是银行的证明。": "Das ist die Bescheinigung der Bank."
+  }
+}
