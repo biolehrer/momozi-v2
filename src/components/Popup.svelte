@@ -96,7 +96,8 @@
     cancelAnimationFrame(drawing)
     node.querySelector(':scope > .morph-skin')?.remove()
     node.parentElement?.querySelector(':scope > .genie')?.remove()
-    const spring = out ? FOLD.out : FOLD.in
+    const set = inRow ? FOLD : SOFT
+    const spring = out ? set.out : set.in
     const win = node.getBoundingClientRect()
     const own = getComputedStyle(node)
     const look = getComputedStyle(from)
@@ -169,7 +170,7 @@
     layer.append(svg, copy, label)
     node.parentElement?.append(layer)
 
-    const bottomSpring = out ? FOLD.outBottom : FOLD.inBottom
+    const bottomSpring = out ? set.outBottom : set.inBottom
     const total = Math.max(spring.ms, bottomSpring.ms)
     // fein vorausberechnet (alle 4 ms), damit auch Bildschirme mit 90 oder 120 Hz in jedem Bild einen eigenen Schritt
     // zeigen statt zwei gleiche
@@ -358,9 +359,9 @@
       .join(' ')
   }
   /** wann das Fenster beim Schließen ganz im Knopf ist: wenn beide Kanten zum ersten Mal angekommen sind */
-  function foldArrival() {
-    const a = arrival(FOLD.out)
-    const b = arrival(FOLD.outBottom)
+  function foldArrival(set: { out: Spring; outBottom: Spring } = FOLD) {
+    const a = arrival(set.out)
+    const b = arrival(set.outBottom)
     return a.ms >= b.ms ? a : b
   }
   function morph(node: HTMLElement, from: HTMLElement, out: boolean, fold = false, target?: Box): TransitionConfig {
@@ -432,6 +433,8 @@
   function restore() {
     return () => {
       if (origin) origin.style.opacity = origin.style.display = ''
+      gap?.anim.cancel()
+      gap = null
     }
   }
   /**
@@ -481,7 +484,17 @@
     inBottom: springOf(0.52, 0.32),
     outBottom: trimmed(springOf(0.34, 0)),
     slide: springOf(0.42, 0.35),
+  }  /**
+   * Fenster aus Listenzeilen laufen weicher: kaum Überschwingen, etwas längere Federn, damit Form, Inhalt und das
+   * Nachrücken der Liste als eine ruhige Bewegung wirken
+   */
+  const SOFT = {
+    in: springOf(0.52, 0.12),
+    out: trimmed(springOf(0.36, 0)),
+    inBottom: springOf(0.58, 0.16),
+    outBottom: trimmed(springOf(0.4, 0)),
   }
+
   let folding = false
   /** so viel der Verformung macht die Schrift mit; den Rest trägt nur die Form */
   const TEXT_GIVE = 0.3
@@ -668,6 +681,38 @@
   }
   /** Knopf in einer Reihe (`data-fold`): die Nachbarn rutschen als Feder-Kette in seine Lücke (slideRow) */
   let inRow = false
+  /**
+   * Eine Zeile, die zum Fenster wird, gibt ihren Platz frei: Ihr Außenabstand wird weich negativ, so rückt alles danach
+   * in einem Stück nach, auch der Rest der Seite. Das beginnt mit dem Lösen der Form und läuft etwas länger als sie,
+   * ohne Nachschwingen. Beim Schließen öffnet sich der Platz wieder, bis das Fenster ankommt.
+   */
+  const GAP = { close: springOf(0.62, 0), open: springOf(0.4, 0) }
+  let gap: { el: HTMLElement; size: number; anim: Animation } | null = null
+  function marginFrames(sp: Spring, from: number, to: number) {
+    const n = Math.max(12, Math.round(sp.ms / 16))
+    return Array.from({ length: n + 1 }, (_, i) => ({ marginBottom: `${round(from + (to - from) * sp.ease(i / n))}px` }))
+  }
+  function closeGap(o: HTMLElement) {
+    if (o.closest('.header')) return
+    const size = o.offsetHeight + (parseFloat(getComputedStyle(o.parentElement ?? o).rowGap) || 0)
+    const base = parseFloat(getComputedStyle(o).marginBottom) || 0
+    const anim = o.animate(marginFrames(GAP.close, base, base - size), {
+      duration: GAP.close.ms,
+      delay: liftMs(SOFT.in) / 2,
+      easing: 'linear',
+      fill: 'forwards',
+    })
+    gap = { el: o, size, anim }
+  }
+  function openGap(ms: number) {
+    if (!gap) return
+    const { el, size, anim } = gap
+    gap = null
+    anim.cancel()
+    const base = parseFloat(getComputedStyle(el).marginBottom) || 0
+    const d = Math.max(120, ms)
+    el.animate(marginFrames({ ...GAP.open, ms: d }, base - size, base), { duration: d, easing: 'linear' })
+  }
   let shown: ReturnType<typeof setTimeout> | undefined
   function come(node: HTMLElement) {
     origin = opener()
@@ -681,7 +726,10 @@
       clearTimeout(shown)
       if (inRow) slideRow(o, () => (o.style.display = 'none'))
       // Eine Zeile bleibt als leerer Platz in der Liste stehen (nichts rückt nach), bis das Fenster zurückfließt
-      else o.style.opacity = '0'
+      else {
+        o.style.opacity = '0'
+        closeGap(o)
+      }
       return t
     }
     if (origin && !still()) return morph(node, origin, false)
@@ -696,7 +744,8 @@
       if (box && box.width && box.top + box.height > 0 && box.top < innerHeight) return morph(node, o, true, true, box)
     }
     if (folding && origin?.isConnected) {
-      // die Zeile kommt zurück, wenn die Fläche zu ihr geworden ist (funnel)
+      // die Zeile kommt zurück, wenn die Fläche zu ihr geworden ist (funnel); ihr Platz öffnet sich bis dahin
+      openGap(foldArrival(SOFT).ms)
       const b = origin.getBoundingClientRect()
       if (b.width && b.bottom > 0 && b.top < innerHeight) return morph(node, origin, true, true)
     }

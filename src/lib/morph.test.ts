@@ -216,7 +216,7 @@ describe('inertia und stretchShape (Tropfen)', () => {
       Array.from({ length: 100 }, (_, i) => i * 400),
       4,
     )
-    expect(Math.max(...d.map(Math.abs))).toBeLessThanOrEqual(0.18)
+    expect(Math.max(...d.map(Math.abs))).toBeLessThanOrEqual(0.15)
   })
 
   it('dehnt um die Mitte und macht die Form schmaler', () => {
