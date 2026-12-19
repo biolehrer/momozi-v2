@@ -1,8 +1,15 @@
-// Auswahlfelder (Pinyin immer/automatisch/aus, Stimme, Farbschema, Tastatur …): Die Markierung der gewählten
-// Möglichkeit gleitet zur neuen, statt zu springen. `{@attach glide}` an der Hülle (.segmented in den Optionen, .seg im
-// Zahnrad-Menü). Die Hülle bekommt die Klasse `glides` und ein eigenes Markierungs-Element (.seg-glide in app.css); die
-// gewählten Knöpfe selbst bleiben dann durchsichtig. Ohne JavaScript oder vor dem ersten Messen markiert sich der
-// gewählte Knopf wie bisher selbst.
+// Auswahlfelder (Pinyin immer/automatisch/aus, Stimme, Farbschema, Tastatur …) und die Menüleiste: Die Markierung der
+// gewählten Möglichkeit ist ein Tropfen (lib/liquid.ts). Antippen: Er hebt sich, gleitet hinüber, zieht sich dabei in
+// die Länge und setzt sich wabbelnd. Man kann ihn auch greifen und ziehen oder über die Leiste wischen: Er folgt dem
+// Finger, gibt an den Enden nach wie ein Gummiband und rastet beim Loslassen dort ein, wohin ihn sein Schwung trägt.
+// Wo er landet, läuft sein Stoß als Welle durch die Knöpfe der Leiste (lib/jelly.ts), wie bei der Kopfzeile.
+// `{@attach glide}` an der Hülle (.segmented in den Optionen, .seg im Zahnrad-Menü). Die Hülle bekommt die Klasse
+// `glides`, `data-liquid` (andere Gesten lassen sie in Ruhe, app.css: nur senkrecht scrollen) und ein eigenes
+// Markierungs-Element (.seg-glide in app.css); die gewählten Knöpfe selbst bleiben dann durchsichtig. Ohne JavaScript
+// oder vor dem ersten Messen markiert sich der gewählte Knopf wie bisher selbst.
+import { WAVE, edgesOf, heightFor, settle, simulate } from './jelly'
+import { liquid, pickIndex, rubber, shapeOf, type Drop } from './liquid'
+import { still } from './motion'
 
 const CHOSEN = '[aria-pressed="true"], [aria-checked="true"]'
 
@@ -13,10 +20,15 @@ export function glide(box: HTMLElement) {
 
 /**
  * Gleitende Markierung für beliebige Gruppen: `chosen` findet das gewählte Element, `pick` das, worunter die
- * Markierung liegt (etwa die Pille hinter dem Symbol eines Reiters statt des ganzen Reiters).
+ * Markierung liegt (etwa die Pille hinter dem Symbol eines Reiters statt des ganzen Reiters), `lens` das, was der
+ * angehobene Tropfen bedeckt (der ganze Reiter: Er wächst beim Anheben aus der kleinen Pille heraus).
  */
-export function glideWith(chosen: string, pick: (el: HTMLElement) => HTMLElement | null = (el) => el) {
-  return (box: HTMLElement) => glideMark(box, chosen, pick)
+export function glideWith(
+  chosen: string,
+  pick: (el: HTMLElement) => HTMLElement | null = (el) => el,
+  lens?: (el: HTMLElement) => HTMLElement | null,
+) {
+  return (box: HTMLElement) => glideMark(box, chosen, pick, false, lens)
 }
 
 /**
@@ -31,10 +43,10 @@ export function glideTabs(box: HTMLElement) {
 /** Ereignis an die Reiter: `progress` Anteil des Wegs zum rechten (positiv) oder linken Nachbarn, null: zurück */
 export const FOLLOW_EVENT = 'glide-follow'
 
-/** Lage der Markierung einer eben abgebauten Reiterleiste, für die neue mit denselben Reitern */
-let handoff: { key: string; x: number; w: number; t: number } | null = null
-/** Reiterleisten, die gerade stehen, mit der Lage ihrer Markierung (die alte steht noch, wenn die neue kommt) */
-const live = new Map<HTMLElement, { key: string; shown: () => { x: number; w: number } }>()
+/** Tropfen einer eben abgebauten Reiterleiste (Lage samt Schwung), für die neue mit denselben Reitern */
+let handoff: { key: string; drop: Drop; t: number } | null = null
+/** Reiterleisten, die gerade stehen, mit ihrem Tropfen (die alte steht noch, wenn die neue kommt) */
+const live = new Map<HTMLElement, { key: string; shown: () => Drop | null }>()
 /** so lange (ms) gilt sie */
 const HANDOFF_MS = 700
 
@@ -54,61 +66,133 @@ function offsetIn(el: HTMLElement, box: HTMLElement) {
   return { x, y }
 }
 
-function glideMark(box: HTMLElement, chosen: string, pick: (el: HTMLElement) => HTMLElement | null = (el) => el, follow = false) {
+/** Erst ab so viel Weg (px) wird aus einem Tipp ein Ziehen */
+const DRAG_SLOP = 8
+/** Stoß der Landung auf die Knöpfe der Leiste: Anteil der Geschwindigkeit des Tropfens, höchstens KICK_MAX px/s;
+ * er wirkt als kurzer weicher Zug (KICK_MS), damit kein Knopf ruckartig losspringt */
+const KICK = 0.5
+const KICK_MAX = 500
+const KICK_MS = 90
+/** etwas weniger gedämpft als die Kette der Kopfzeile: Die Welle schwingt sichtbar nach und läuft zu den Enden aus */
+const BAR_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
+
+/**
+ * Die Knöpfe der Leiste als weiche Kette (lib/jelly.ts): Der Knopf, auf dem der Tropfen landet, bekommt seinen Stoß
+ * in Fahrtrichtung mit, die Nachbarn schwingen nach. Die Leiste hängt an beiden Enden.
+ */
+function ripple(items: HTMLElement[], at: number, v: number) {
+  if (still() || items.length < 2 || at < 0) return
+  const kick = Math.max(-KICK_MAX, Math.min(KICK_MAX, v * KICK))
+  if (Math.abs(kick) < 40) return
+  const spans = items.map((e) => ({ left: e.offsetLeft, width: e.offsetWidth }))
+  const pos = edgesOf(spans)
+  // sin² über KICK_MS hat den Mittelwert 1/2: so viel Kraft, dass der Knopf am Ende `kick` px/s schnell wäre
+  const force = kick / ((KICK_MS / 1000) * 0.5)
+  const pulls = [2 * at, 2 * at + 1].map((edge) => ({ edge, force, ms: KICK_MS }))
+  const { frames, ms } = simulate(spans, spans, { pos, vel: pos.map(() => 0) }, { wallLeft: true, wallRight: true, pulls }, BAR_WAVE)
+  settle(frames)
+  items.forEach((e, i) => {
+    for (const a of e.getAnimations()) if ((a as Animation & { ripple?: boolean }).ripple) a.cancel()
+    const a = e.animate(
+      frames.map((f) => ({ translate: `${f.x[i]}px 0`, scale: `${f.sx[i]} ${heightFor(f.sx[i])}` })),
+      { duration: ms, easing: 'linear' },
+    )
+    ;(a as Animation & { ripple?: boolean }).ripple = true
+  })
+}
+
+function glideMark(
+  box: HTMLElement,
+  chosen: string,
+  pick: (el: HTMLElement) => HTMLElement | null = (el) => el,
+  follow = false,
+  lens?: (el: HTMLElement) => HTMLElement | null,
+) {
   const mark = document.createElement('span')
   mark.className = 'seg-glide'
   mark.setAttribute('aria-hidden', 'true')
   box.prepend(mark)
   // ab jetzt ist die Hülle der Bezugsrahmen der Markierung (position: relative in app.css)
   box.classList.add('glides')
+  box.dataset.liquid = ''
   let first = true
 
-  const key = follow ? box.textContent ?? '' : ''
-  /** zuletzt gesetzte Lage (für die Übergabe) */
-  let shown = { x: 0, w: 0 }
+  const key = follow ? (box.textContent ?? '') : ''
+  /** Ruhemaße der Markierung (gesetzt, wenn sich das Ziel ändert; die Bewegung läuft nur über transform) und was sie
+   * angehoben bedeckt (Mitte senkrecht, Breite, Höhe) */
+  let rest = { y: 0, w: 0, h: 0 }
+  let cover: { cy: number; w: number; h: number } | null = null
 
-  /** Lage der Markierung der alten Leiste mit denselben Reitern: die noch stehende oder die eben abgebaute */
+  /** die Knöpfe der Leiste, ihr gewählter und die Fläche, unter der die Markierung bei jedem liegt */
+  const items = () => [...box.children].filter((e): e is HTMLElement => e instanceof HTMLElement && !e.matches('.seg-glide, .seg-hover'))
+  const chosenItem = () => items().find((e) => e.matches(chosen)) ?? null
+  const spot = (item: HTMLElement) => {
+    const on = pick(item)
+    if (!on || !on.offsetWidth) return null
+    const at = offsetIn(on, box)
+    const big = lens?.(item)
+    const c = big && big !== on && big.offsetWidth ? { cy: offsetIn(big, box).y + big.offsetHeight / 2, w: big.offsetWidth, h: big.offsetHeight } : null
+    return { x: at.x + on.offsetWidth / 2, y: at.y, w: on.offsetWidth, h: on.offsetHeight, el: on, cover: c }
+  }
+
+  const draw = (b: Drop) => {
+    const s = shapeOf(b, 1)
+    // angehoben wächst die Markierung aus ihrer Ruheform zu dem, was sie bedeckt (lens), und noch etwas darüber hinaus
+    const t = cover ? Math.max(0, Math.min(1.15, b.lift)) : 0
+    const w = mix(b.w, cover ? cover.w * (b.w / rest.w || 1) : b.w, t) * s.sx
+    const h = mix(rest.h, cover?.h ?? rest.h, t) * s.sy
+    const cy = mix(rest.y + rest.h / 2, cover?.cy ?? 0, t)
+    mark.style.transform = `translate(${b.x - rest.w / 2}px, ${cy - rest.h / 2}px) scale(${rest.w ? w / rest.w : 1}, ${rest.h ? h / rest.h : 1})`
+    mark.classList.toggle('lifted', b.lift > 0.35)
+  }
+  const drop = liquid(draw, (v) => {
+    const all = items()
+    const b = drop.body
+    if (!b) return
+    const at = all.findIndex((e) => {
+      const p = spot(e)
+      return p && Math.abs(p.x - drop.target.x) < 1
+    })
+    ripple(all, at, v)
+  })
+
+  /** Tropfen der alten Leiste mit denselben Reitern: die noch stehende oder die eben abgebaute */
   const previous = () => {
-    for (const [b, o] of live) if (b !== box && o.key === key && o.shown().w) return o.shown()
-    if (handoff && handoff.key === key && performance.now() - handoff.t < HANDOFF_MS) return handoff
+    for (const [b, o] of live) if (b !== box && o.key === key && o.shown()) return o.shown()
+    if (handoff && handoff.key === key && performance.now() - handoff.t < HANDOFF_MS) return handoff.drop
     return null
   }
 
-  const put = (x: number, y: number, w: number, h: number) => {
-    mark.style.width = `${w}px`
-    mark.style.height = `${h}px`
-    mark.style.transform = `translate(${x}px, ${y}px)`
-    shown = { x, w }
+  /** Ruhemaße für die Markierung unter `on` setzen */
+  const size = (p: { y: number; w: number; h: number; el: HTMLElement; cover: typeof cover }) => {
+    rest = { y: p.y, w: p.w, h: p.h }
+    cover = p.cover
+    mark.style.width = `${p.w}px`
+    mark.style.height = `${p.h}px`
+    mark.style.borderRadius = getComputedStyle(p.el).borderRadius
   }
 
   const place = () => {
-    const sel = box.querySelector<HTMLElement>(chosen)
-    const on = sel && pick(sel)
-    if (!on || !on.offsetWidth) {
+    const item = chosenItem()
+    const p = item && spot(item)
+    if (!p) {
       mark.style.opacity = '0'
       return
     }
+    mark.style.opacity = '1'
+    size(p)
     // neue Reiterleiste nach einem Wechsel: von der Lage der alten aus weitergleiten
     const old = first && follow ? previous() : null
     if (old) {
-      mark.style.transition = 'none'
-      mark.style.opacity = '1'
-      put(old.x, offsetIn(on, box).y, old.w, on.offsetHeight)
-      mark.style.borderRadius = getComputedStyle(on).borderRadius
       handoff = null
-      void mark.offsetWidth
       first = false
+      drop.set({ x: old.x, w: old.w, lift: 0, held: false }, true)
+      Object.assign(drop.body!, { v: old.v, d: old.d, vd: old.vd })
     }
     // erstes Mal und nach Größenänderung ohne Bewegung an die Stelle setzen
-    mark.style.transition = first ? 'none' : ''
-    mark.style.opacity = '1'
-    const at = offsetIn(on, box)
-    put(at.x, at.y, on.offsetWidth, on.offsetHeight)
-    mark.style.borderRadius = getComputedStyle(on).borderRadius
-    if (first) {
-      void mark.offsetWidth
-      first = false
-    }
+    if (grab?.moved) return
+    drop.set({ x: p.x, w: p.w, held: false }, first)
+    first = false
   }
 
   const mo = new MutationObserver(place)
@@ -120,51 +204,143 @@ function glideMark(box: HTMLElement, chosen: string, pick: (el: HTMLElement) => 
   }
   // der Beobachter meldet sich auch gleich zu Beginn; nur echte Größenänderungen zählen, sonst springt eine
   // übergebene Markierung (glideTabs) ans Ziel, statt zu gleiten
-  let size = `${box.offsetWidth}x${box.offsetHeight}`
+  let boxSize = `${box.offsetWidth}x${box.offsetHeight}`
   const ro = new ResizeObserver(() => {
     const now = `${box.offsetWidth}x${box.offsetHeight}`
-    if (now === size) return
-    size = now
+    if (now === boxSize) return
+    boxSize = now
     jump()
   })
   ro.observe(box)
   // Bildschirm gedreht oder Fenster breiter: Leiste wechselt ihre Form (unten, Rail, Seitenleiste)
   window.addEventListener('resize', jump)
 
-  /** beim Wischen: Markierung zwischen gewähltem Reiter und Nachbarn, ohne Gleiten; null: zurück an ihren Platz */
+  /** beim Wischen der Seite: Markierung zwischen gewähltem Reiter und Nachbarn, am Finger; null: zurück an ihren Platz */
   const onFollow = (e: Event) => {
     const p = (e as CustomEvent<number | null>).detail
     if (p === null) {
-      mark.style.transition = ''
       place()
       return
     }
-    const tabs = [...box.querySelectorAll<HTMLElement>(':scope > :not(.seg-glide)')]
-    const i = tabs.findIndex((t) => t.matches(chosen))
-    const from = tabs[i]
-    const to = tabs[i + Math.sign(p)]
-    if (!from || !to) return
-    const a = offsetIn(from, box)
-    const b = offsetIn(to, box)
+    const all = items()
+    const i = all.findIndex((t) => t.matches(chosen))
+    const a = all[i] && spot(all[i])
+    const b = all[i + Math.sign(p)] && spot(all[i + Math.sign(p)])
+    if (!a || !b) return
     const t = Math.min(1, Math.abs(p))
-    mark.style.transition = 'none'
-    put(mix(a.x, b.x, t), a.y, mix(from.offsetWidth, to.offsetWidth, t), from.offsetHeight)
+    drop.set({ x: mix(a.x, b.x, t), w: mix(a.w, b.w, t), held: true, lift: 0 })
   }
   if (follow) {
     box.addEventListener(FOLLOW_EVENT, onFollow)
-    live.set(box, { key, shown: () => shown })
+    live.set(box, { key, shown: () => drop.body && { ...drop.body } })
   }
+
+  // ---------- greifen, ziehen, wischen ----------
+  /** der Finger (oder die Maus) auf der Leiste: wo er anfing, ob er schon zieht, Abstand zur Mitte des Tropfens */
+  let grab: { id: number; x: number; y: number; moved: boolean; onMark: boolean; off: number } | null = null
+  /** nach einem Ziehen kommt kein Tipp mehr an (der Knopf unter dem Finger würde sonst gewählt) */
+  let swallow = false
+  let swallowTimer: ReturnType<typeof setTimeout> | undefined
+  const swallowNext = () => {
+    swallow = true
+    clearTimeout(swallowTimer)
+    swallowTimer = setTimeout(() => (swallow = false), 400)
+  }
+  /** Finger in Koordinaten der Hülle */
+  const inBox = (clientX: number) => clientX - box.getBoundingClientRect().left - box.clientLeft
+
+  const down = (e: PointerEvent) => {
+    swallow = false
+    if (!e.isPrimary || e.button !== 0 || still() || !drop.body) return
+    const hit = items().find((i) => i.contains(e.target as Node))
+    if (!hit || (hit as HTMLButtonElement).disabled) return
+    const onMark = hit === chosenItem()
+    grab = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: false, onMark, off: onMark ? drop.body.x - inBox(e.clientX) : 0 }
+    // den Tropfen gegriffen: er hebt sich schon beim Berühren und bleibt unter dem Finger
+    if (onMark) drop.set({ x: drop.body.x, lift: 1, held: true })
+  }
+  const moveTo = (clientX: number) => {
+    const spots = items().map(spot).filter((p) => !!p)
+    if (!spots.length) return
+    const lo = spots[0].x
+    const hi = spots[spots.length - 1].x
+    drop.set({ x: rubber(inBox(clientX) + grab!.off, lo, hi, box.offsetWidth * 0.5), held: true, lift: 1 })
+  }
+  const move = (e: PointerEvent) => {
+    if (!grab || e.pointerId !== grab.id) return
+    const dx = e.clientX - grab.x
+    const dy = e.clientY - grab.y
+    if (!grab.moved) {
+      if (Math.abs(dx) < DRAG_SLOP && Math.abs(dy) < DRAG_SLOP) return
+      // senkrecht: die Seite scrollt, der Tropfen bleibt
+      if (Math.abs(dy) > Math.abs(dx)) return end(e)
+      grab.moved = true
+      swallowNext()
+      try {
+        box.setPointerCapture(e.pointerId)
+      } catch {
+        // schon losgelassen
+      }
+    }
+    moveTo(e.clientX)
+  }
+  const end = (e: PointerEvent) => {
+    if (!grab || e.pointerId !== grab.id) return
+    const g = grab
+    grab = null
+    const b = drop.body
+    if (!g.moved || !b) {
+      // Tipp: auf den gewählten setzt sich der Tropfen wieder, auf einen anderen gleitet er nach dem Klick hinüber
+      const p = g.onMark && chosenItem() && spot(chosenItem()!)
+      if (p) drop.set({ x: p.x, w: p.w, held: false })
+      return
+    }
+    const all = items()
+    const spots = all.map(spot)
+    const cancelled = e.type === 'pointercancel'
+    const chosenAt = all.indexOf(chosenItem()!)
+    const at = cancelled ? chosenAt : pickIndex(spots.map((p) => p?.x ?? Infinity), b.x, b.v)
+    const p = spots[at]
+    if (!p) return place()
+    size(p)
+    // losgelassen: gleitet angehoben zum Platz und setzt sich dort (oder gleich, wenn er schon da ist)
+    drop.set({ x: p.x, w: p.w, held: false })
+    if (at !== chosenAt) {
+      swallow = false
+      all[at].click()
+      swallowNext()
+    }
+  }
+  const eat = (e: MouseEvent) => {
+    if (!swallow) return
+    swallow = false
+    e.stopPropagation()
+    e.preventDefault()
+  }
+  box.addEventListener('pointerdown', down)
+  box.addEventListener('pointermove', move)
+  box.addEventListener('pointerup', end)
+  box.addEventListener('pointercancel', end)
+  box.addEventListener('click', eat, true)
 
   place()
   return () => {
-    if (follow && shown.w) handoff = { key, ...shown, t: performance.now() }
+    if (follow && drop.body) handoff = { key, drop: { ...drop.body }, t: performance.now() }
+    drop.stop()
+    clearTimeout(swallowTimer)
     live.delete(box)
     box.removeEventListener(FOLLOW_EVENT, onFollow)
+    box.removeEventListener('pointerdown', down)
+    box.removeEventListener('pointermove', move)
+    box.removeEventListener('pointerup', end)
+    box.removeEventListener('pointercancel', end)
+    box.removeEventListener('click', eat, true)
     mo.disconnect()
     ro.disconnect()
     window.removeEventListener('resize', jump)
     mark.remove()
     box.classList.remove('glides')
+    delete box.dataset.liquid
   }
 }
 

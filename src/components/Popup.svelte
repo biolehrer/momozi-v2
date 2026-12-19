@@ -825,7 +825,8 @@
           head: !!target.closest('.head'),
           top: !inContent || content!.scrollTop <= 0,
           bottom: !inContent || content!.scrollTop >= content!.scrollHeight - content!.clientHeight - 1,
-          scrollsSideways: scrollsSideways(target, popup),
+          // seitlich gehört der Finger Leisten mit Tropfen (lib/glide.ts) und Flächen, die selbst seitlich scrollen
+          scrollsSideways: !!target.closest('[data-liquid]') || scrollsSideways(target, popup),
         },
       }
       decided = false

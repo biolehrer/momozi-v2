@@ -36,7 +36,7 @@ export function impactSpeed(pxPerMs: number): number {
 }
 
 /** Hier drin gehört die Geste dem Element selbst (Fenster, Leisten, Felder) */
-const OWN = '.dock, .tabbar, .header, [role="dialog"], [data-backdrop], .momo-layer, .update, input, textarea, select'
+const OWN = '.dock, .tabbar, .header, [role="dialog"], [data-backdrop], [data-liquid], .momo-layer, .update, input, textarea, select'
 /** Achse erst nach so viel Bewegung (px) festlegen */
 const SLOP = 8
 

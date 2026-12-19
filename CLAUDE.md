@@ -27,7 +27,7 @@ Neue Oberflächen nutzen die vorhandenen Bausteine, damit sich alles gleich bewe
 
 - Fenster, Nachfragen und Auswahllisten immer über `components/Popup.svelte`: Es morpht aus dem Knopf, der es öffnet (Form, Ecken, Farbe; `lib/morph.ts`, nur transform und opacity), läuft beim Schließen in ihn zurück und lässt sich mit dem Finger in jede Richtung wegziehen; am Handy sitzt jedes Fenster unten, nur Nachfragen aus einer Listenzeile stehen mittig über dem Inhalt. Nachfragen, bevor Lernstand oder Einstellungen verloren gehen, sind ein solches Fenster (deutlich bei Unwiderruflichem, ruhig bei Harmlosem), keine zweite Zeile und kein zweiter Tipp.
 - Kommen und Gehen in Svelte mit `enter`/`leave` (Federn `CALM`, `SNAPPY`, `BOUNCY`), in CSS mit `--spring-*`, in Web Animations mit `cssEase`. Bei „Bewegung reduzieren“ greift `still()`.
-- Tipp-Feedback gilt für alle Knöpfe von selbst (`lib/press.ts`). Gleitende Markierung in Reitern und Umschaltern: `glide.ts`. Seitenwechsel: `page-motion.ts` mit dem Router. Federn am Seitenrand: `edge-bounce.ts` (feste Leisten mit `data-edge-hold`). Feste Flächen über Übungen: `hold-page.ts`.
+- Tipp-Feedback gilt für alle Knöpfe von selbst (`lib/press.ts`). Markierung in Reitern, Umschaltern und der Menüleiste: `glide.ts` (ein Tropfen aus `liquid.ts`, lässt sich tippen, ziehen und wischen; Regler-Knöpfe nutzen denselben Tropfen). Seitenwechsel: `page-motion.ts` mit dem Router. Federn am Seitenrand: `edge-bounce.ts` (feste Leisten mit `data-edge-hold`). Feste Flächen über Übungen: `hold-page.ts`.
 
 ## Erfahrungswissen aus Momozì
 
