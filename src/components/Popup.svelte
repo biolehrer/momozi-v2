@@ -463,7 +463,7 @@
    * sieht man die Liste darunter nachrücken, und der Weg aus der Zeile ist kurz. Wegwischen geht weiter.
    */
   function float(node: HTMLElement, from: HTMLElement) {
-    if (sheet || !swipeable() || !from.closest('.list-item') || from.closest('.header, [data-fold]')) return
+    if (!swipeable() || !from.closest('.list-item') || from.closest('.header, [data-fold]')) return
     node.style.transition = 'none'
     node.classList.add('floating')
     void getComputedStyle(node).transform
