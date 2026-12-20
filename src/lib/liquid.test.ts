@@ -47,6 +47,16 @@ describe('liquid', () => {
     expect(long.h).toBeLessThan(40)
   })
 
+  it('zeigt gedämpft nur einen Teil der Verformung, in Fahrtrichtung wächst er angehoben weiter ganz', () => {
+    const drop = { ...restAt({ x: 0, w: 50 }), d: 1.2, lift: 1 }
+    const full = shapeOf(drop, 40)
+    const calm = shapeOf(drop, 40, 0.35)
+    expect(shapeOf(drop, 40, 1)).toEqual(full)
+    expect(calm.sx).toBeCloseTo((1 + LIQUID.grow) * (1 + 0.2 * 0.35))
+    expect(calm.sy).toBeCloseTo((1 + LIQUID.grow * 0.35) * (1 - LIQUID.flatten * 0.2 * 0.35))
+    expect(calm.grow).toBe(full.grow)
+  })
+
   it('dehnt sich mit dem Tempo, aber begrenzt', () => {
     expect(stretchFor(0)).toBe(1)
     expect(stretchFor(-500)).toBe(stretchFor(500))

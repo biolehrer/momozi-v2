@@ -44,6 +44,13 @@ describe('Stoßwelle', () => {
     // derselbe Umriss, nur gekippt: x und y vertauscht
     expect(upright).toEqual(flat.map(([x, y]) => [y, x]))
   })
+
+  it('wölbt einen dicken Tropfen nicht weiter als einen mit der größten vollen Dicke', () => {
+    const ys = (d: string) => [...d.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => Number(m[2]))
+    const bulge = (h: number) => Math.max(...ys(shockPath(300, h, 12, 1, 0.05, 1))) - h
+    expect(bulge(2 * SHOCK.thick)).toBeGreaterThan(5)
+    expect(bulge(200)).toBeCloseTo(bulge(2 * SHOCK.thick), 0)
+  })
 })
 
 describe('Schatten am Wulst', () => {

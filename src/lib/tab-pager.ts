@@ -39,9 +39,10 @@ const SWITCH_IDLE = 300
 /** so lange (ms) liegt neuer Inhalt der Bühne mindestens unsichtbar bereit, bevor sie die Seite ersetzt */
 const PRIME_LEAD = 90
 /**
- * so nah (Seitenbreiten) am Ziel läuft eine Fahrt der Seiten langsam aus: Erst dann baut die App die neue Seite auf.
- * Das hält sie am Handy kurz an; die Seiten fahren im Browser weiter, und der Tropfen ist dann gelandet. Gezeichnet
- * wird die neue Seite erst, wenn die Seiten stehen (oder man sie berührt): Zeichnen kostet sonst Bilder der Fahrt.
+ * so nah (Seitenbreiten) am Ziel läuft eine Fahrt der Seiten aus: Ab dann baut die App die neue Seite auf, sobald der
+ * Tropfen gelandet ist (das kommt nach einem Tipp kurz danach). Das hält sie am Handy kurz an; die Seiten fahren im
+ * Browser weiter, der Tropfen steht schon. Gezeichnet wird die neue Seite erst, wenn die Seiten stehen (oder man sie
+ * berührt): Zeichnen kostet sonst Bilder der Fahrt.
  */
 const TAIL = 0.05
 /**
@@ -97,7 +98,7 @@ export function sheetAt(width: number, f: number, trail: number, lift: number) {
 }
 
 /** Tipp auf einen Reiter: Die Seiten gleiten mit dieser Feder hinüber und heben sich dabei so weit (0 bis 1) */
-export const TAP = { response: 0.5, bounce: 0.08, lift: 0.6 }
+export const TAP = { response: 0.42, bounce: 0.08, lift: 0.6 }
 
 /** Feder als Antwortzeit (s) und Nachschwingen (0 bis 1) */
 export type Spring = { response: number; bounce: number }

@@ -16,6 +16,11 @@ export const SHOCK = {
   width: 0.26,
   /** so viel dicker (Anteil der Höhe) ist der Tropfen höchstens im Wulst */
   amp: 0.5,
+  /**
+   * ab dieser halben Dicke (px) wächst der Wulst nicht mehr mit: Ein breiter Tropfen (Menüleiste links) wölbte sich
+   * sonst weit über die Leiste hinaus
+   */
+  thick: 32,
   /** ab diesem Tempo (px/s) ist der Stoß voll */
   full: 1400,
 }
@@ -65,6 +70,7 @@ export function shockPath(
   for (let i = 1; i < MID; i++) xs.push(r + ((w - 2 * r) * i) / MID)
   for (let i = CAP; i >= 0; i--) xs.push(w - r * (1 - Math.cos((i / CAP) * (Math.PI / 2))))
   const half = h / 2
+  const k = Math.min(1, SHOCK.thick / Math.max(half, 1e-6))
   const top: string[] = []
   const bottom: string[] = []
   for (const x of xs) {
@@ -72,7 +78,7 @@ export function shockPath(
     // wie weit die Ecke den Rand hier einzieht
     const inset = edge < r ? r - Math.sqrt(Math.max(0, r * r - (r - edge) ** 2)) : 0
     const u = side > 0 ? 1 - x / w : x / w
-    const reach = (half - inset) * (1 + shockAt(u, age, strength))
+    const reach = (half - inset) * (1 + k * shockAt(u, age, strength))
     const at = x.toFixed(2)
     const near = (half - reach).toFixed(2)
     const far = (half + reach).toFixed(2)

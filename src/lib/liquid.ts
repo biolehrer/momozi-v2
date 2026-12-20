@@ -201,11 +201,16 @@ export function resting(b: Drop, t: DropTarget): boolean {
   )
 }
 
-/** Was zu zeichnen ist: Mitte, Breite und Höhe (bei Ruhehöhe h) und die Faktoren dazu */
-export function shapeOf(b: Drop, h: number) {
-  const grow = 1 + LIQUID.grow * Math.max(0, b.lift)
-  const sx = grow * b.d
-  const sy = grow * (1 - LIQUID.flatten * (b.d - 1))
+/**
+ * Was zu zeichnen ist: Mitte, Breite und Höhe (bei Ruhehöhe h) und die Faktoren dazu. `k` (0 bis 1): so viel der
+ * Verformung zeigt er (Dehnen, Stauchen und quer dazu das Wachsen beim Anheben); 1 = ganz.
+ */
+export function shapeOf(b: Drop, h: number, k = 1) {
+  const lift = Math.max(0, b.lift)
+  const grow = 1 + LIQUID.grow * lift
+  const d = 1 + (b.d - 1) * k
+  const sx = grow * d
+  const sy = (1 + LIQUID.grow * lift * k) * (1 - LIQUID.flatten * (d - 1))
   return { x: b.x, w: b.w * sx, h: h * sy, sx, sy, grow }
 }
 
