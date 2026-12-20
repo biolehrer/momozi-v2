@@ -6043,7 +6043,7 @@
         {
           "id": "h4-cv08-01",
           "who": "haoran",
-          "zh": "丽娜，空气这么差，我已经三天没跑步了。",
+          "zh": "丽娜，空气这么差，我已经三天没跑步了，真难受。",
           "words": [
             "丽娜|li4 na4",
             "空气|kong1 qi4",
@@ -6055,11 +6055,14 @@
             "天|tian1",
             "没|mei2",
             "跑步|pao3 bu4",
-            "了|le5"
+            "了|le5",
+            "真|zhen1",
+            "难|nan2",
+            "受|shou4"
           ],
-          "spoken": "li4 na4 , kong1 qi4/zhe4 me5/cha4 , wo2/yi3 jing1/san1/tian1/mei2/pao3 bu4/le5 .",
-          "de": "Lena, bei der schlechten Luft war ich schon drei Tage nicht laufen.",
-          "lit": "Lena, die Luft ist so schlecht, ich bin schon drei Tage nicht gelaufen."
+          "spoken": "li4 na4 , kong1 qi4/zhe4 me5/cha4 , wo2/yi3 jing1/san1/tian1/mei2/pao3 bu4/le5 , zhen1/nan2/shou4 .",
+          "de": "Lena, bei der schlechten Luft war ich schon drei Tage nicht laufen. Das ist echt unangenehm.",
+          "lit": "Lena, die Luft ist so schlecht, ich bin schon drei Tage nicht gelaufen, wirklich unangenehm."
         },
         {
           "id": "h4-cv08-02",
@@ -6125,7 +6128,7 @@
         {
           "id": "h4-cv08-03",
           "who": "haoran",
-          "zh": "可是我今年的计划是每天跑步。晓雨说，这次我一定要完成。",
+          "zh": "可是我今年的计划是每天跑步。晓雨说，这次我一定要完成，她每天都会问我。",
           "words": [
             "可是|ke3 shi4",
             "我|wo3",
@@ -6143,11 +6146,18 @@
             "我|wo3",
             "一定|yi2 ding4",
             "要|yao4",
-            "完成|wan2 cheng2"
+            "完成|wan2 cheng2",
+            "她|ta1",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "会|hui4",
+            "问|wen4",
+            "我|wo3"
           ],
-          "spoken": "ke3 shi4/wo3/jin1 nian2/de5/ji4 hua4/shi4/mei3/tian1/pao3 bu4 . xiao2 yu3/shuo1 , zhe4/ci4/wo3/yi2 ding4/yao4/wan2 cheng2 .",
-          "de": "Aber mein Plan für dieses Jahr ist, jeden Tag zu laufen. Xiaoyu sagt, diesmal muss ich das schaffen.",
-          "lit": "Aber mein Plan dieses Jahr ist, jeden Tag zu laufen. Xiaoyu sagt, dieses Mal muss ich es unbedingt vollenden."
+          "spoken": "ke3 shi4/wo3/jin1 nian2/de5/ji4 hua4/shi4/mei3/tian1/pao3 bu4 . xiao2 yu3/shuo1 , zhe4/ci4/wo3/yi2 ding4/yao4/wan2 cheng2 , ta1/mei3/tian1/dou1/hui4/wen4/wo3 .",
+          "de": "Aber mein Plan für dieses Jahr ist, jeden Tag zu laufen. Xiaoyu sagt, diesmal muss ich das schaffen, sie fragt mich jeden Tag danach.",
+          "lit": "Aber mein Plan für dieses Jahr ist, jeden Tag zu laufen. Xiaoyu sagt, diesmal muss ich ihn unbedingt erfüllen, sie wird mich jeden Tag fragen."
         },
         {
           "id": "h4-cv08-04",
@@ -6270,22 +6280,25 @@
         {
           "id": "h4-cv08-07",
           "who": "haoran",
-          "zh": "在楼里跑？邻居会觉得我很奇怪。",
+          "zh": "在楼里跑？如果遇见邻居，他们一定觉得我很奇怪。",
           "words": [
             "在|zai4",
             "楼|lou2",
             "里|li3",
             "跑|pao3",
+            "如果|ru2 guo3",
+            "遇见|yu4 jian4",
             "邻居|lin2 ju1",
-            "会|hui4",
+            "他们|ta1 men5",
+            "一定|yi2 ding4",
             "觉得|jue2 de5",
             "我|wo3",
             "很|hen3",
             "奇怪|qi2 guai4"
           ],
-          "spoken": "zai4/lou2/li5/pao3 ? lin2 ju1/hui4/jue2 de5/wo2/hen3/qi2 guai4 .",
-          "de": "Im Haus laufen? Die Nachbarn halten mich doch für verrückt.",
-          "lit": "Im Gebäude laufen? Die Nachbarn werden mich sehr seltsam finden."
+          "spoken": "zai4/lou2/li5/pao3 ? ru2 guo3/yu4 jian4/lin2 ju1 , ta1 men5/yi2 ding4/jue2 de5/wo2/hen3/qi2 guai4 .",
+          "de": "Im Haus laufen? Wenn mir Nachbarn begegnen, halten die mich doch für verrückt.",
+          "lit": "Im Haus laufen? Wenn ich Nachbarn begegne, finden sie mich bestimmt sehr seltsam."
         },
         {
           "id": "h4-cv08-08",
@@ -6438,18 +6451,27 @@
         {
           "id": "h4-cv08-11",
           "who": "haoran",
-          "zh": "五层？太少了吧。",
+          "zh": "五层？太少了吧。我以前一次能跑十公里呢。",
           "words": [
             "五|wu3",
             "层|ceng2",
             "太|tai4",
             "少|shao3",
             "了|le5",
-            "吧|ba5"
+            "吧|ba5",
+            "我|wo3",
+            "以前|yi3 qian2",
+            "一|yi1",
+            "次|ci4",
+            "能|neng2",
+            "跑|pao3",
+            "十|shi2",
+            "公里|gong1 li3",
+            "呢|ne5"
           ],
-          "spoken": "wu3/ceng2 ? tai4/shao3/le5/ba5 .",
-          "de": "Fünf? Das ist doch zu wenig.",
-          "lit": "Fünf Stockwerke? Das ist wohl zu wenig."
+          "spoken": "wu3/ceng2 ? tai4/shao3/le5/ba5 . wo2/yi3 qian2/yi2/ci4/neng2/pao3/shi2/gong1 li3/ne5 .",
+          "de": "Fünf? Das ist doch zu wenig. Früher bin ich zehn Kilometer am Stück gelaufen.",
+          "lit": "Fünf Stockwerke? Zu wenig, oder? Früher konnte ich auf einmal zehn Kilometer laufen."
         },
         {
           "id": "h4-cv08-12",
@@ -6581,9 +6603,13 @@
         {
           "id": "h4-cv08-15",
           "who": "haoran",
-          "zh": "跑上去的时候，我可以坐电梯吗？只跑下来。",
+          "zh": "跑上去太累了，上去的时候我可以坐电梯吗？我只跑下来。",
           "words": [
             "跑|pao3",
+            "上去|shang4 qu4",
+            "太|tai4",
+            "累|lei4",
+            "了|le5",
             "上去|shang4 qu4",
             "的|de5",
             "时候|shi2 hou5",
@@ -6592,13 +6618,14 @@
             "坐|zuo4",
             "电梯|dian4 ti1",
             "吗|ma5",
+            "我|wo3",
             "只|zhi3",
             "跑|pao3",
             "下来|xia4 lai2"
           ],
-          "spoken": "pao3/shang4 qu5/de5/shi2 hou5 , wo2/ke2 yi3/zuo4/dian4 ti1/ma5 ? zhi2/pao3/xia4 lai5 .",
-          "de": "Darf ich für den Weg nach oben den Aufzug nehmen? Und nur runterlaufen.",
-          "lit": "Wenn ich hinauflaufe, kann ich da den Aufzug nehmen? Nur herunterlaufen."
+          "spoken": "pao3/shang4 qu5/tai4/lei4/le5 , shang4 qu5/de5/shi2 hou5/wo2/ke2 yi3/zuo4/dian4 ti1/ma5 ? wo2/zhi2/pao3/xia4 lai5 .",
+          "de": "Hochlaufen ist so anstrengend. Darf ich für den Weg nach oben den Aufzug nehmen? Ich laufe nur runter.",
+          "lit": "Hinauflaufen ist zu anstrengend; beim Hinauffahren darf ich den Aufzug nehmen? Ich laufe nur herunter."
         },
         {
           "id": "h4-cv08-16",
@@ -7285,7 +7312,7 @@
             "的|de5",
             "事|shi4"
           ],
-          "spoken": "yin1 wei4/ta1 men5/hen3/you1 mo4 , er2 qie3/shuo1/de5/dou1/shi4/sheng1 huo2/li3/de5/shi4 .",
+          "spoken": "yin1 wei4/ta1 men5/hen3/you1 mo4 , er2 qie3/shuo1/de5/dou1/shi4/sheng1 huo2/li5/de5/shi4 .",
           "de": "Weil sie witzig sind und über Dinge aus dem Alltag reden.",
           "lit": "Weil sie sehr humorvoll sind und alles, was sie sagen, Dinge aus dem Leben sind.",
           "choice": {
@@ -7758,7 +7785,7 @@
         {
           "id": "h4-cv10-02",
           "who": "lena",
-          "zh": "打开了。报名的网页上要写很多东西。",
+          "zh": "打开了。报名的网页上要写很多东西，我有点儿紧张。",
           "words": [
             "打开|da3 kai1",
             "了|le5",
@@ -7770,11 +7797,14 @@
             "写|xie3",
             "很|hen3",
             "多|duo1",
-            "东西|dong1 xi5"
+            "东西|dong1 xi5",
+            "我|wo3",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1"
           ],
-          "spoken": "da3 kai1/le5 . bao4 ming2/de5/wang3 ye4/shang5/yao4/xie2/hen3/duo1/dong1 xi5 .",
-          "de": "Ja. Auf der Anmeldeseite muss man viel eintragen.",
-          "lit": "Geöffnet. Auf der Webseite der Anmeldung muss man viele Sachen schreiben.",
+          "spoken": "da3 kai1/le5 . bao4 ming2/de5/wang3 ye4/shang5/yao4/xie2/hen3/duo1/dong1 xi5 , wo2/you2 dian2 r5/jin3 zhang1 .",
+          "de": "Ja. Auf der Anmeldeseite muss man viel eintragen, ich bin ein bisschen nervös.",
+          "lit": "Geöffnet. Auf der Webseite der Anmeldung muss man viele Sachen schreiben, ich bin etwas nervös.",
           "choice": {
             "wrong": [
               {
@@ -7812,7 +7842,7 @@
         {
           "id": "h4-cv10-03",
           "who": "xinyi",
-          "zh": "先写姓名和国籍，再选考试的日期。",
+          "zh": "先写姓名和国籍，再选考试的日期和地点。",
           "words": [
             "先|xian1",
             "写|xie3",
@@ -7823,11 +7853,13 @@
             "选|xuan3",
             "考试|kao3 shi4",
             "的|de5",
-            "日期|ri4 qi1"
+            "日期|ri4 qi1",
+            "和|he2",
+            "地点|di4 dian3"
           ],
-          "spoken": "xian1/xie3/xing4 ming2/he2/guo2 ji2 , zai4/xuan2/kao3 shi4/de5/ri4 qi1 .",
-          "de": "Zuerst Name und Staatsangehörigkeit, dann wählst du das Prüfungsdatum.",
-          "lit": "Zuerst Namen und Staatsangehörigkeit schreiben, dann das Datum der Prüfung wählen."
+          "spoken": "xian1/xie3/xing4 ming2/he2/guo2 ji2 , zai4/xuan2/kao3 shi4/de5/ri4 qi1/he2/di4 dian3 .",
+          "de": "Zuerst Name und Staatsangehörigkeit, dann wählst du Datum und Ort der Prüfung.",
+          "lit": "Zuerst Name und Staatsangehörigkeit schreiben, dann Datum und Ort der Prüfung wählen."
         },
         {
           "id": "h4-cv10-04",
@@ -7888,18 +7920,21 @@
         {
           "id": "h4-cv10-05",
           "who": "xinyi",
-          "zh": "还要写你的生日。",
+          "zh": "还要写你的生日和护照号码。",
           "words": [
             "还|hai2",
             "要|yao4",
             "写|xie3",
             "你|ni3",
             "的|de5",
-            "生日|sheng1 ri4"
+            "生日|sheng1 ri4",
+            "和|he2",
+            "护照|hu4 zhao4",
+            "号码|hao4 ma3"
           ],
-          "spoken": "hai2/yao4/xie2/ni3/de5/sheng1 ri4 .",
-          "de": "Dann noch dein Geburtsdatum.",
-          "lit": "Du musst noch deinen Geburtstag schreiben."
+          "spoken": "hai2/yao4/xie2/ni3/de5/sheng1 ri4/he2/hu4 zhao4/hao4 ma3 .",
+          "de": "Dann noch dein Geburtsdatum und deine Passnummer.",
+          "lit": "Außerdem musst du deinen Geburtstag und deine Passnummer schreiben."
         },
         {
           "id": "h4-cv10-06",
@@ -8115,7 +8150,7 @@
         {
           "id": "h4-cv10-11",
           "who": "xinyi",
-          "zh": "对。弄好了吗？最后还要放一张照片。",
+          "zh": "对。弄好了吗？最后还要放一张照片，要最近半年的。",
           "words": [
             "对|dui4",
             "弄|nong4",
@@ -8128,11 +8163,16 @@
             "放|fang4",
             "一|yi1",
             "张|zhang1",
-            "照片|zhao4 pian4"
+            "照片|zhao4 pian4",
+            "要|yao4",
+            "最近|zui4 jin4",
+            "半|ban4",
+            "年|nian2",
+            "的|de5"
           ],
-          "spoken": "dui4 . nong4/hao3/le5/ma5 ? zui4 hou4/hai2/yao4/fang4/yi4/zhang1/zhao4 pian4 .",
-          "de": "Genau. Hast du es korrigiert? Zum Schluss kommt noch ein Foto dazu.",
-          "lit": "Richtig. Hast du es hingekriegt? Zuletzt muss man noch ein Foto hineinstellen."
+          "spoken": "dui4 . nong4/hao3/le5/ma5 ? zui4 hou4/hai2/yao4/fang4/yi4/zhang1/zhao4 pian4 , yao4/zui4 jin4/ban4/nian2/de5 .",
+          "de": "Genau. Hast du es korrigiert? Zum Schluss kommt noch ein Foto dazu, eins aus dem letzten halben Jahr.",
+          "lit": "Richtig. Fertig gemacht? Zuletzt muss man noch ein Foto hineinstellen, eins aus dem letzten halben Jahr."
         },
         {
           "id": "h4-cv10-12",
@@ -8199,7 +8239,7 @@
         {
           "id": "h4-cv10-13",
           "who": "xinyi",
-          "zh": "别用浩然拍的！他给我拍了八十多张，每张上我都这么小。",
+          "zh": "别用浩然拍的！他给我拍了八十多张，每张上我都这么小，后面的山却很大。",
           "words": [
             "别|bie2",
             "用|yong4",
@@ -8221,11 +8261,17 @@
             "我|wo3",
             "都|dou1",
             "这么|zhe4 me5",
-            "小|xiao3"
+            "小|xiao3",
+            "后面|hou4 mian4",
+            "的|de5",
+            "山|shan1",
+            "却|que4",
+            "很|hen3",
+            "大|da4"
           ],
-          "spoken": "bie2/yong4/hao4 ran2/pai1/de5 ! ta1/gei2/wo3/pai1/le5/ba1/shi2/duo1/zhang1 , mei3/zhang1/shang4/wo3/dou1/zhe4 me5/xiao3 .",
-          "de": "Bloß keins von Haoran! Er hat über achtzig Fotos von mir gemacht, und auf jedem bin ich nur so klein.",
-          "lit": "Nimm nicht die, die Haoran gemacht hat! Er hat mir über achtzig gemacht, auf jedem bin ich so klein."
+          "spoken": "bie2/yong4/hao4 ran2/pai1/de5 ! ta1/gei2/wo3/pai1/le5/ba1/shi2/duo1/zhang1 , mei3/zhang1/shang4/wo3/dou1/zhe4 me5/xiao3 , hou4 mian5/de5/shan1/que4/hen3/da4 .",
+          "de": "Bloß keins von Haoran! Er hat über achtzig Fotos von mir gemacht, und auf jedem bin ich winzig, aber der Berg dahinter ist riesig.",
+          "lit": "Benutze keins, das Haoran gemacht hat! Er hat über achtzig von mir gemacht, auf jedem bin ich so klein, der Berg dahinter aber sehr groß."
         },
         {
           "id": "h4-cv10-14",
@@ -8281,7 +8327,7 @@
         {
           "id": "h4-cv10-15",
           "who": "xinyi",
-          "zh": "太好了！报名早，好有时间准备。",
+          "zh": "太好了！报名早，好有时间准备。离考试还有一个多月，你一定没问题。",
           "words": [
             "太|tai4",
             "好|hao3",
@@ -8291,11 +8337,105 @@
             "好|hao3",
             "有时|you3 shi2",
             "间|jian1",
-            "准备|zhun3 bei4"
+            "准备|zhun3 bei4",
+            "离|li2",
+            "考试|kao3 shi4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "月|yue4",
+            "你|ni3",
+            "一定|yi2 ding4",
+            "没|mei2",
+            "问题|wen4 ti2"
           ],
-          "spoken": "tai4/hao3/le5 ! bao4 ming2/zao3 , hao2/you3 shi2/jian1/zhun3 bei4 .",
-          "de": "Prima! Früh angemeldet, da bleibt Zeit zum Vorbereiten.",
-          "lit": "Sehr gut! Früh angemeldet, damit (du) Zeit zum Vorbereiten hast."
+          "spoken": "tai4/hao3/le5 ! bao4 ming2/zao3 , hao2/you3 shi2/jian1/zhun3 bei4 . li2/kao3 shi4/hai2/you3/yi2/ge5/duo1/yue4 , ni3/yi2 ding4/mei2/wen4 ti2 .",
+          "de": "Prima! Früh angemeldet, da bleibt Zeit zum Vorbereiten. Bis zur Prüfung ist noch über ein Monat Zeit, du schaffst das bestimmt.",
+          "lit": "Sehr gut! Früh angemeldet, damit es Zeit zum Vorbereiten gibt. Bis zur Prüfung ist noch über ein Monat, du hast bestimmt kein Problem."
+        },
+        {
+          "id": "h4-cv10-16",
+          "who": "lena",
+          "zh": "希望吧。考完以后，我请你吃饭。",
+          "words": [
+            "希望|xi1 wang4",
+            "吧|ba5",
+            "考|kao3",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "请|qing3",
+            "你|ni3",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "xi1 wang4/ba5 . kao3/wan2/yi3 hou4 , wo2/qing2/ni3/chi1/fan4 .",
+          "de": "Hoffentlich. Nach der Prüfung lade ich dich zum Essen ein.",
+          "lit": "Hoffen wir. Nachdem ich die Prüfung gemacht habe, lade ich dich zum Essen ein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "希望吧。考完以后，你请我吃饭。",
+                "words": [
+                  "希望|xi1 wang4",
+                  "吧|ba5",
+                  "考|kao3",
+                  "完|wan2",
+                  "以后|yi3 hou4",
+                  "你|ni3",
+                  "请|qing3",
+                  "我|wo3",
+                  "吃|chi1",
+                  "饭|fan4"
+                ],
+                "spoken": "xi1 wang4/ba5 . kao3/wan2/yi3 hou4 , ni2/qing2/wo3/chi1/fan4 .",
+                "de": "Hoffentlich. Nach der Prüfung lädst du mich zum Essen ein.",
+                "why": "Xinyi hilft dir, also lädst du sie ein, nicht umgekehrt."
+              },
+              {
+                "zh": "不用准备了，我已经考完了。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "准备|zhun3 bei4",
+                  "了|le5",
+                  "我|wo3",
+                  "已经|yi3 jing1",
+                  "考|kao3",
+                  "完|wan2",
+                  "了|le5"
+                ],
+                "spoken": "bu2 yong4/zhun3 bei4/le5 , wo2/yi3 jing1/kao3/wan2/le5 .",
+                "de": "Ich muss mich nicht mehr vorbereiten, ich habe die Prüfung schon hinter mir.",
+                "why": "Die Prüfung ist erst im Juni."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv10-17",
+          "who": "xinyi",
+          "zh": "好啊。不过别叫浩然，他吃饭的时候也要拍照。",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "不过|bu2 guo4",
+            "别|bie2",
+            "叫|jiao4",
+            "浩然|hao4 ran2",
+            "他|ta1",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "要|yao4",
+            "拍照|pai1 zhao4"
+          ],
+          "spoken": "hao3/a5 . bu2 guo4/bie2/jiao4/hao4 ran2 , ta1/chi1/fan4/de5/shi2 hou5/ye3/yao4/pai1 zhao4 .",
+          "de": "Gern. Aber lad Haoran nicht ein, der fotografiert sogar beim Essen.",
+          "lit": "Gut. Aber ruf Haoran nicht, er will auch beim Essen Fotos machen."
         }
       ],
       "questions": [
@@ -10427,7 +10567,7 @@
         {
           "id": "h4-cv13-05",
           "who": "guide",
-          "zh": "你给他打个电话吧。",
+          "zh": "你给他打个电话吧，告诉他车马上要开了。",
           "words": [
             "你|ni3",
             "给|gei3",
@@ -10435,11 +10575,18 @@
             "打|da3",
             "个|ge4",
             "电话|dian4 hua4",
-            "吧|ba5"
+            "吧|ba5",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "车|che1",
+            "马上|ma3 shang4",
+            "要|yao4",
+            "开|kai1",
+            "了|le5"
           ],
-          "spoken": "ni2/gei3/ta1/da3/ge4/dian4 hua4/ba5 .",
-          "de": "Ruf ihn doch an.",
-          "lit": "Ruf ihn doch an."
+          "spoken": "ni2/gei3/ta1/da3/ge4/dian4 hua4/ba5 , gao4 su5/ta1/che1/ma3 shang4/yao4/kai1/le5 .",
+          "de": "Ruf ihn doch an und sag ihm, dass der Bus gleich abfährt.",
+          "lit": "Ruf ihn an und sag ihm, das Auto fährt gleich los."
         },
         {
           "id": "h4-cv13-06",
@@ -10645,7 +10792,7 @@
         {
           "id": "h4-cv13-11",
           "who": "guide",
-          "zh": "这么多吃的，他一个人吃吗？",
+          "zh": "这么多吃的，他一个人吃得完吗？",
           "words": [
             "这么|zhe4 me5",
             "多|duo1",
@@ -10656,11 +10803,13 @@
             "个|ge4",
             "人|ren2",
             "吃|chi1",
+            "得|de5",
+            "完|wan2",
             "吗|ma5"
           ],
-          "spoken": "zhe4 me5/duo1/chi1/de5 , ta1/yi2/ge5/ren2/chi1/ma5 ?",
-          "de": "So viel zu essen, isst er das allein?",
-          "lit": "So viele Sachen zum Essen, isst er sie allein?"
+          "spoken": "zhe4 me5/duo1/chi1/de5 , ta1/yi2/ge5/ren2/chi1/de5/wan2/ma5 ?",
+          "de": "So viel zu essen, schafft er das allein?",
+          "lit": "So viel Essbares, kann er das allein aufessen?"
         },
         {
           "id": "h4-cv13-12",
@@ -10724,12 +10873,18 @@
         {
           "id": "h4-cv13-13",
           "who": "guide",
-          "zh": "他上车了。他说，馒头是给车上每个人的，一人一个。",
+          "zh": "他上车了，还在跟司机说对不起。他说，馒头是给车上每个人的，一人一个。",
           "words": [
             "他|ta1",
             "上|shang4",
             "车|che1",
             "了|le5",
+            "还|hai2",
+            "在|zai4",
+            "跟|gen1",
+            "司机|si1 ji1",
+            "说|shuo1",
+            "对不起|dui4 bu5 qi3",
             "他|ta1",
             "说|shuo1",
             "馒头|man2 tou5",
@@ -10746,9 +10901,9 @@
             "一|yi1",
             "个|ge4"
           ],
-          "spoken": "ta1/shang4/che1/le5 . ta1/shuo1 , man2 tou5/shi4/gei3/che1/shang5/mei3/ge5/ren2/de5 , yi4/ren2/yi2/ge5 .",
-          "de": "Er ist eingestiegen. Er sagt, die Mantou sind für alle im Bus, für jeden einer.",
-          "lit": "Er ist ins Auto gestiegen. Er sagt, die Mantou sind für jeden im Auto, eine Person einer."
+          "spoken": "ta1/shang4/che1/le5 , hai2/zai4/gen1/si1 ji1/shuo1/dui4 bu5 qi3 . ta1/shuo1 , man2 tou5/shi4/gei3/che1/shang5/mei3/ge5/ren2/de5 , yi4/ren2/yi2/ge5 .",
+          "de": "Er ist eingestiegen und entschuldigt sich noch beim Fahrer. Er sagt, die Mantou sind für alle im Bus, für jeden einer.",
+          "lit": "Er ist eingestiegen und sagt dem Fahrer noch Entschuldigung. Er sagt, die Mantou sind für jeden im Bus, eine Person einer."
         },
         {
           "id": "h4-cv13-14",
@@ -10817,7 +10972,7 @@
         {
           "id": "h4-cv13-15",
           "who": "guide",
-          "zh": "四十一个。他说，他自己要吃两个。",
+          "zh": "四十一个。他说，他自己要吃两个，因为他跑得最累。",
           "words": [
             "四|si4",
             "十|shi2",
@@ -10830,11 +10985,17 @@
             "要|yao4",
             "吃|chi1",
             "两|liang3",
-            "个|ge4"
+            "个|ge4",
+            "因为|yin1 wei4",
+            "他|ta1",
+            "跑|pao3",
+            "得|de5",
+            "最|zui4",
+            "累|lei4"
           ],
-          "spoken": "si4/shi2/yi1/ge5 . ta1/shuo1 , ta1/zi4 ji3/yao4/chi1/liang3/ge5 .",
-          "de": "Einundvierzig. Er sagt, er selbst isst zwei.",
-          "lit": "Einundvierzig. Er sagt, er selbst will zwei essen."
+          "spoken": "si4/shi2/yi1/ge5 . ta1/shuo1 , ta1/zi4 ji3/yao4/chi1/liang3/ge5 , yin1 wei4/ta1/pao3/de5/zui4/lei4 .",
+          "de": "Einundvierzig. Er sagt, er selbst isst zwei, weil er sich am meisten abgehetzt hat.",
+          "lit": "Einundvierzig. Er sagt, er selbst will zwei essen, weil er sich am müdesten gerannt hat."
         },
         {
           "id": "h4-cv13-16",
@@ -10904,7 +11065,7 @@
         {
           "id": "h4-cv13-17",
           "who": "guide",
-          "zh": "好！不过下次，馒头我来买。",
+          "zh": "好！不过下次，馒头我来买，他只要负责吃就行了。",
           "words": [
             "好|hao3",
             "不过|bu2 guo4",
@@ -10913,11 +11074,18 @@
             "馒头|man2 tou5",
             "我|wo3",
             "来|lai2",
-            "买|mai3"
+            "买|mai3",
+            "他|ta1",
+            "只要|zhi3 yao4",
+            "负责|fu4 ze2",
+            "吃|chi1",
+            "就|jiu4",
+            "行|xing2",
+            "了|le5"
           ],
-          "spoken": "hao3 ! bu2 guo4/xia4/ci4 , man2 tou5/wo3/lai2/mai3 .",
-          "de": "Gut! Aber nächstes Mal kaufe ich die Mantou.",
-          "lit": "Gut! Aber nächstes Mal kaufe ich die Mantou."
+          "spoken": "hao3 ! bu2 guo4/xia4/ci4 , man2 tou5/wo3/lai2/mai3 , ta1/zhi3 yao4/fu4 ze2/chi1/jiu4/xing2/le5 .",
+          "de": "Gut! Aber nächstes Mal kaufe ich die Mantou, er muss sie nur essen.",
+          "lit": "Gut! Aber nächstes Mal kaufe ich die Mantou, er muss nur fürs Essen zuständig sein."
         }
       ],
       "questions": [
@@ -11441,7 +11609,7 @@
         {
           "id": "h4-cv14-09",
           "who": "daoyou",
-          "zh": "奶奶说，那她不用给浩然介绍姑娘了。",
+          "zh": "奶奶说，那她不用给浩然介绍姑娘了。她已经想好了两个呢。",
           "words": [
             "奶奶|nai3 nai5",
             "说|shuo1",
@@ -11452,11 +11620,19 @@
             "浩然|hao4 ran2",
             "介绍|jie4 shao4",
             "姑娘|gu1 niang5",
-            "了|le5"
+            "了|le5",
+            "她|ta1",
+            "已经|yi3 jing1",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "呢|ne5"
           ],
-          "spoken": "nai3 nai5/shuo1 , na4/ta1/bu2 yong4/gei3/hao4 ran2/jie4 shao4/gu1 niang5/le5 .",
-          "de": "Dann, sagt Großmutter, muss sie Haoran ja keine junge Frau vorstellen.",
-          "lit": "Großmutter sagt, dann braucht sie Haoran kein Mädchen vorzustellen."
+          "spoken": "nai3 nai5/shuo1 , na4/ta1/bu2 yong4/gei3/hao4 ran2/jie4 shao4/gu1 niang5/le5 . ta1/yi3 jing1/xiang2/hao3/le5/liang3/ge5/ne5 .",
+          "de": "Dann, sagt Großmutter, muss sie Haoran ja keine junge Frau vorstellen. Dabei hatte sie schon zwei im Sinn.",
+          "lit": "Großmutter sagt, dann braucht sie Haoran kein Mädchen vorzustellen. Sie hat sich schon zwei überlegt."
         },
         {
           "id": "h4-cv14-10",
@@ -11585,7 +11761,7 @@
         {
           "id": "h4-cv14-13",
           "who": "daoyou",
-          "zh": "奶奶笑了。她说，我哥哥在城市里工作，二十六岁，也没有女朋友。",
+          "zh": "奶奶笑了。她说，我哥哥在城市里工作，二十六岁，个子很高，人也很好，也没有女朋友。",
           "words": [
             "奶奶|nai3 nai5",
             "笑|xiao4",
@@ -11602,13 +11778,20 @@
             "十|shi2",
             "六|liu4",
             "岁|sui4",
+            "个子|ge4 zi5",
+            "很|hen3",
+            "高|gao1",
+            "人|ren2",
+            "也|ye3",
+            "很|hen3",
+            "好|hao3",
             "也|ye3",
             "没有|mei2 you3",
             "女朋友|nv3 peng2 you5"
           ],
-          "spoken": "nai3 nai5/xiao4/le5 . ta1/shuo1 , wo3/ge1 ge5/zai4/cheng2 shi4/li5/gong1 zuo4 , er4/shi2/liu4/sui4 , ye3/mei2 you2/nv3 peng2 you5 .",
-          "de": "Großmutter lacht. Sie sagt, mein älterer Bruder arbeitet in der Stadt, ist sechsundzwanzig und hat auch keine Freundin.",
-          "lit": "Großmutter hat gelacht. Sie sagt, mein älterer Bruder arbeitet in der Stadt, ist sechsundzwanzig Jahre alt und hat auch keine feste Freundin."
+          "spoken": "nai3 nai5/xiao4/le5 . ta1/shuo1 , wo3/ge1 ge5/zai4/cheng2 shi4/li5/gong1 zuo4 , er4/shi2/liu4/sui4 , ge4 zi5/hen3/gao1 , ren2/ye2/hen2/hao3 , ye3/mei2 you2/nv3 peng2 you5 .",
+          "de": "Großmutter lacht. Sie sagt, mein älterer Bruder arbeitet in der Stadt, ist sechsundzwanzig, groß, ein netter Kerl und hat auch keine Freundin.",
+          "lit": "Großmutter lacht. Sie sagt, mein älterer Bruder arbeitet in der Stadt, ist 26, groß gewachsen, auch ein guter Mensch, und hat auch keine Freundin."
         },
         {
           "id": "h4-cv14-14",
@@ -11663,7 +11846,7 @@
         {
           "id": "h4-cv14-15",
           "who": "daoyou",
-          "zh": "奶奶说没关系，火把节那天我哥哥就回来了。",
+          "zh": "奶奶说没关系，火把节那天我哥哥就回来了，你们可以一起跳舞。",
           "words": [
             "奶奶|nai3 nai5",
             "说|shuo1",
@@ -11676,11 +11859,15 @@
             "哥哥|ge1 ge5",
             "就|jiu4",
             "回来|hui2 lai2",
-            "了|le5"
+            "了|le5",
+            "你们|ni3 men5",
+            "可以|ke3 yi3",
+            "一起|yi4 qi3",
+            "跳舞|tiao4 wu3"
           ],
-          "spoken": "nai3 nai5/shuo1/mei2 guan1 xi5 , huo2 ba3/jie2/na4/tian1/wo3/ge1 ge5/jiu4/hui2 lai5/le5 .",
-          "de": "Großmutter sagt, das macht nichts, am Tag des Fackelfests kommt mein Bruder sowieso nach Hause.",
-          "lit": "Großmutter sagt, macht nichts, am Tag des Fackelfests kommt mein Bruder zurück."
+          "spoken": "nai3 nai5/shuo1/mei2 guan1 xi5 , huo2 ba3/jie2/na4/tian1/wo3/ge1 ge5/jiu4/hui2 lai5/le5 , ni3 men5/ke2 yi3/yi4 qi3/tiao4 wu3 .",
+          "de": "Großmutter sagt, das macht nichts, am Tag des Fackelfests kommt mein Bruder sowieso nach Hause, dann könnt ihr zusammen tanzen.",
+          "lit": "Großmutter sagt, macht nichts, am Tag des Fackelfests kommt mein Bruder zurück, ihr könnt zusammen tanzen."
         },
         {
           "id": "h4-cv14-16",
@@ -11732,6 +11919,35 @@
               }
             ]
           }
+        },
+        {
+          "id": "h4-cv14-17",
+          "who": "daoyou",
+          "zh": "奶奶听了很高兴。她说，那火把节的时候，让我哥哥站在欣怡旁边。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "听|ting1",
+            "了|le5",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "她|ta1",
+            "说|shuo1",
+            "那|na4",
+            "火把|huo3 ba3",
+            "节|jie2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "让|rang4",
+            "我|wo3",
+            "哥哥|ge1 ge5",
+            "站|zhan4",
+            "在|zai4",
+            "欣怡|xin1 yi2",
+            "旁边|pang2 bian1"
+          ],
+          "spoken": "nai3 nai5/ting1/le5/hen3/gao1 xing4 . ta1/shuo1 , na4/huo2 ba3/jie2/de5/shi2 hou5 , rang4/wo3/ge1 ge5/zhan4/zai4/xin1 yi2/pang2 bian1 .",
+          "de": "Da freut sich Großmutter. Sie sagt, dann soll mein Bruder beim Fackelfest neben Xinyi stehen.",
+          "lit": "Großmutter hört es und ist sehr froh. Sie sagt, dann lass beim Fackelfest meinen Bruder neben Xinyi stehen."
         }
       ],
       "questions": [
@@ -11926,7 +12142,7 @@
         {
           "id": "h4-cv15-01",
           "who": "xinyi",
-          "zh": "丽娜，你能看到我吗？我这儿是下午三点。",
+          "zh": "丽娜，你能看到我吗？我这儿是下午三点，刚上完课。",
           "words": [
             "丽娜|li4 na4",
             "你|ni3",
@@ -11940,11 +12156,15 @@
             "是|shi4",
             "下午|xia4 wu3",
             "三|san1",
-            "点|dian3"
+            "点|dian3",
+            "刚|gang1",
+            "上|shang4",
+            "完|wan2",
+            "课|ke4"
           ],
-          "spoken": "li4 na4 , ni3/neng2/kan4/dao4/wo3/ma5 ? wo3/zhe4 r5/shi4/xia4 wu3/san1/dian3 .",
-          "de": "Lena, kannst du mich sehen? Bei mir ist es drei Uhr nachmittags.",
-          "lit": "Lena, kannst du mich sehen? Bei mir hier ist es drei Uhr nachmittags."
+          "spoken": "li4 na4 , ni3/neng2/kan4/dao4/wo3/ma5 ? wo3/zhe4 r5/shi4/xia4 wu3/san1/dian3 , gang1/shang4/wan2/ke4 .",
+          "de": "Lena, kannst du mich sehen? Bei mir ist es drei Uhr nachmittags, ich komme gerade aus dem Unterricht.",
+          "lit": "Lena, kannst du mich sehen? Bei mir ist es drei Uhr nachmittags, der Unterricht ist gerade vorbei."
         },
         {
           "id": "h4-cv15-02",
@@ -12001,13 +12221,21 @@
         {
           "id": "h4-cv15-03",
           "who": "xinyi",
-          "zh": "今天汉堡又下雨了。跟北京相比，这儿凉快多了。",
+          "zh": "今天汉堡又下雨了，我已经买了两把雨伞。跟北京相比，这儿凉快多了。",
           "words": [
             "今天|jin1 tian1",
             "汉堡|han4 bao3",
             "又|you4",
             "下雨|xia4 yu3",
             "了|le5",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "买|mai3",
+            "了|le5",
+            "两|liang3",
+            "把|ba3",
+            "雨|yu3",
+            "伞|san3",
             "跟|gen1",
             "北京|bei3 jing1",
             "相比|xiang1 bi3",
@@ -12016,9 +12244,9 @@
             "多|duo1",
             "了|le5"
           ],
-          "spoken": "jin1 tian1/han4 bao3/you4/xia4 yu3/le5 . gen1/bei3 jing1/xiang1 bi3 , zhe4 r5/liang2 kuai5/duo1/le5 .",
-          "de": "Heute regnet es in Hamburg schon wieder. Im Vergleich zu Peking ist es hier viel kühler.",
-          "lit": "Heute hat es in Hamburg wieder geregnet. Im Vergleich zu Peking ist es hier viel kühler."
+          "spoken": "jin1 tian1/han4 bao3/you4/xia4 yu3/le5 , wo2/yi3 jing1/mai3/le5/liang2/ba2/yu2/san3 . gen1/bei3 jing1/xiang1 bi3 , zhe4 r5/liang2 kuai5/duo1/le5 .",
+          "de": "Heute regnet es in Hamburg schon wieder, ich habe schon zwei Regenschirme gekauft. Im Vergleich zu Peking ist es hier viel kühler.",
+          "lit": "Heute hat es in Hamburg wieder geregnet, ich habe schon zwei Regenschirme gekauft. Verglichen mit Peking ist es hier viel kühler."
         },
         {
           "id": "h4-cv15-04",
@@ -12077,7 +12305,7 @@
         {
           "id": "h4-cv15-05",
           "who": "xinyi",
-          "zh": "挺好的。你妈妈每个周末都做中国菜，是我妈妈在视频里教的。",
+          "zh": "挺好的。你妈妈每个周末都做中国菜，是我妈妈在视频里教的。你爸爸每次都吃三碗米饭。",
           "words": [
             "挺|ting3",
             "好|hao3",
@@ -12098,11 +12326,20 @@
             "视频|shi4 pin2",
             "里|li3",
             "教|jiao1",
-            "的|de5"
+            "的|de5",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "吃|chi1",
+            "三|san1",
+            "碗|wan3",
+            "米饭|mi3 fan4"
           ],
-          "spoken": "ting2/hao3/de5 . ni3/ma1 ma5/mei3/ge5/zhou1 mo4/dou1/zuo4/zhong1 guo2/cai4 , shi4/wo3/ma1 ma5/zai4/shi4 pin2/li3/jiao1/de5 .",
-          "de": "Ganz gut. Deine Mutter kocht jedes Wochenende chinesisch, meine Mutter bringt es ihr per Video bei.",
-          "lit": "Ziemlich gut. Deine Mutter macht jedes Wochenende chinesisches Essen, meine Mutter hat es im Video beigebracht."
+          "spoken": "ting2/hao3/de5 . ni3/ma1 ma5/mei3/ge5/zhou1 mo4/dou1/zuo4/zhong1 guo2/cai4 , shi4/wo3/ma1 ma5/zai4/shi4 pin2/li5/jiao1/de5 . ni3/ba4 ba5/mei3/ci4/dou1/chi1/san1/wan2/mi3 fan4 .",
+          "de": "Ganz gut. Deine Mutter kocht jedes Wochenende chinesisch, meine Mutter bringt es ihr per Video bei. Dein Vater isst jedes Mal drei Schalen Reis.",
+          "lit": "Ziemlich gut. Deine Mutter macht jedes Wochenende chinesisches Essen, meine Mutter hat es im Video beigebracht. Dein Vater isst jedes Mal drei Schalen Reis."
         },
         {
           "id": "h4-cv15-06",
@@ -12161,7 +12398,7 @@
         {
           "id": "h4-cv15-07",
           "who": "xinyi",
-          "zh": "说真的，不如我妈妈做的好吃，可是比我做的好吃多了！",
+          "zh": "说真的，不如我妈妈做的好吃，可是比我做的好吃多了！我做的菜，连我自己都不想吃。",
           "words": [
             "说|shuo1",
             "真|zhen1",
@@ -12179,11 +12416,22 @@
             "的|de5",
             "好吃|hao3 chi1",
             "多|duo1",
-            "了|le5"
+            "了|le5",
+            "我|wo3",
+            "做|zuo4",
+            "的|de5",
+            "菜|cai4",
+            "连|lian2",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "都|dou1",
+            "不|bu4",
+            "想|xiang3",
+            "吃|chi1"
           ],
-          "spoken": "shuo1/zhen1/de5 , bu4 ru2/wo3/ma1 ma5/zuo4/de5/hao3 chi1 , ke3 shi4/bi2/wo3/zuo4/de5/hao3 chi1/duo1/le5 !",
-          "de": "Ehrlich gesagt nicht so gut wie bei meiner Mutter, aber viel besser als meins!",
-          "lit": "Ehrlich gesagt ist es nicht so lecker wie das, was meine Mutter macht, aber viel leckerer als das, was ich mache!"
+          "spoken": "shuo1/zhen1/de5 , bu4 ru2/wo3/ma1 ma5/zuo4/de5/hao3 chi1 , ke3 shi4/bi2/wo3/zuo4/de5/hao3 chi1/duo1/le5 ! wo3/zuo4/de5/cai4 , lian2/wo3/zi4 ji3/dou1/bu4/xiang3/chi1 .",
+          "de": "Ehrlich gesagt nicht so gut wie bei meiner Mutter, aber viel besser als meins! Was ich koche, will nicht mal ich selbst essen.",
+          "lit": "Ehrlich gesagt, nicht so lecker wie das meiner Mutter, aber viel leckerer als meins! Die Gerichte, die ich mache, will nicht einmal ich selbst essen."
         },
         {
           "id": "h4-cv15-08",
@@ -12478,7 +12726,7 @@
         {
           "id": "h4-cv15-15",
           "who": "xinyi",
-          "zh": "好吧。你那儿太晚了，快睡觉吧。晚安！",
+          "zh": "好吧。你那儿太晚了，快睡觉吧，明天你还要早起呢。晚安！",
           "words": [
             "好|hao3",
             "吧|ba5",
@@ -12490,11 +12738,18 @@
             "快|kuai4",
             "睡觉|shui4 jiao4",
             "吧|ba5",
+            "明天|ming2 tian1",
+            "你|ni3",
+            "还|hai2",
+            "要|yao4",
+            "早|zao3",
+            "起|qi3",
+            "呢|ne5",
             "晚安|wan3 an1"
           ],
-          "spoken": "hao3/ba5 . ni3/na4 r5/tai4/wan3/le5 , kuai4/shui4 jiao4/ba5 . wan3 an1 !",
-          "de": "Na gut. Bei dir ist es schon spät, geh schlafen. Gute Nacht!",
-          "lit": "Na gut. Bei dir ist es zu spät, geh schnell schlafen. Gute Nacht!"
+          "spoken": "hao3/ba5 . ni3/na4 r5/tai4/wan3/le5 , kuai4/shui4 jiao4/ba5 , ming2 tian1/ni3/hai2/yao4/zao2/qi3/ne5 . wan3 an1 !",
+          "de": "Na gut. Bei dir ist es schon spät, geh schlafen, du musst ja morgen früh raus. Gute Nacht!",
+          "lit": "Gut. Bei dir ist es zu spät, schlaf schnell, morgen musst du noch früh aufstehen. Gute Nacht!"
         },
         {
           "id": "h4-cv15-16",
@@ -13068,7 +13323,7 @@
         {
           "id": "h4-cv16-09",
           "who": "tongxue",
-          "zh": "欣怡和浩然的播客。欣怡现在就在汉堡，每个星期都说一点儿德国的生活。",
+          "zh": "欣怡和浩然的播客。欣怡现在就在汉堡，每个星期都说一点儿德国的生活。比如上次，她说汉堡的人晚上十二点也等红绿灯。",
           "words": [
             "欣怡|xin1 yi2",
             "和|he2",
@@ -13088,11 +13343,26 @@
             "一点儿|yi4 dian3 r5",
             "德国|de2 guo2",
             "的|de5",
-            "生活|sheng1 huo2"
+            "生活|sheng1 huo2",
+            "比如|bi3 ru2",
+            "上|shang4",
+            "次|ci4",
+            "她|ta1",
+            "说|shuo1",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "人|ren2",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "也|ye3",
+            "等|deng3",
+            "红绿灯|hong2 lv4 deng1"
           ],
-          "spoken": "xin1 yi2/he2/hao4 ran2/de5/bo1 ke4 . xin1 yi2/xian4 zai4/jiu4/zai4/han4 bao3 , mei3/ge5/xing1 qi1/dou1/shuo1/yi4 dian3 r5/de2 guo2/de5/sheng1 huo2 .",
-          "de": "Der Podcast von Xinyi und Haoran. Xinyi ist gerade in Hamburg und erzählt jede Woche ein bisschen vom Leben in Deutschland.",
-          "lit": "Der Podcast von Xinyi und Haoran. Xinyi ist jetzt gerade in Hamburg und erzählt jede Woche ein bisschen über das deutsche Leben."
+          "spoken": "xin1 yi2/he2/hao4 ran2/de5/bo1 ke4 . xin1 yi2/xian4 zai4/jiu4/zai4/han4 bao3 , mei3/ge5/xing1 qi1/dou1/shuo1/yi4 dian3 r5/de2 guo2/de5/sheng1 huo2 . bi3 ru2/shang4/ci4 , ta1/shuo1/han4 bao3/de5/ren2/wan3 shang5/shi2/er4/dian2/ye2/deng3/hong2 lv4 deng1 .",
+          "de": "Der Podcast von Xinyi und Haoran. Xinyi ist gerade in Hamburg und erzählt jede Woche ein bisschen vom Leben in Deutschland. Letztes Mal zum Beispiel, dass die Leute in Hamburg auch um Mitternacht an der Ampel warten.",
+          "lit": "Der Podcast von Xinyi und Haoran. Xinyi ist jetzt in Hamburg und erzählt jede Woche ein wenig vom Leben in Deutschland. Zum Beispiel letztes Mal hat sie gesagt, die Hamburger warten auch um zwölf Uhr nachts an der Ampel."
         },
         {
           "id": "h4-cv16-10",
@@ -13301,7 +13571,7 @@
         {
           "id": "h4-cv16-15",
           "who": "tongxue",
-          "zh": "那你一定知道，那个“朋友”是谁！",
+          "zh": "那你一定知道，那个“朋友”是谁！你告诉我，我不告诉别人。",
           "words": [
             "那|na4",
             "你|ni3",
@@ -13310,10 +13580,18 @@
             "那个|na4 ge5",
             "朋友|peng2 you5",
             "是|shi4",
-            "谁|shei2"
+            "谁|shei2",
+            "你|ni3",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "我|wo3",
+            "不|bu4",
+            "告诉|gao4 su5",
+            "别人|bie2 ren2"
           ],
-          "spoken": "na4/ni3/yi2 ding4/zhi1 dao4 , na4 ge5/peng2 you5/shi4/shei2 !",
-          "de": "Dann weißt du bestimmt, wer der „Freund“ ist!"
+          "spoken": "na4/ni3/yi2 ding4/zhi1 dao4 , na4 ge5/peng2 you5/shi4/shei2 ! ni3/gao4 su5/wo3 , wo3/bu2/gao4 su5/bie2 ren2 .",
+          "de": "Dann weißt du bestimmt, wer der „Freund“ ist! Sag es mir, ich verrate es keinem.",
+          "lit": "Dann weißt du bestimmt, wer jener „Freund“ ist! Sag es mir, ich sage es niemand anderem."
         },
         {
           "id": "h4-cv16-16",
@@ -13964,7 +14242,7 @@
         {
           "id": "h4-cv17-11",
           "who": "paul",
-          "zh": "当然紧张！我第一次在医院讲的时候，说错了一个很重要的数字。",
+          "zh": "当然紧张！我第一次在医院讲的时候，说错了一个很重要的数字：应该是三点五，我说的是三十五。",
           "words": [
             "当然|dang1 ran2",
             "紧张|jin3 zhang1",
@@ -13985,11 +14263,23 @@
             "很|hen3",
             "重要|zhong4 yao4",
             "的|de5",
-            "数字|shu4 zi4"
+            "数字|shu4 zi4",
+            "应该|ying1 gai1",
+            "是|shi4",
+            "三|san1",
+            "点|dian3",
+            "五|wu3",
+            "我|wo3",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "三|san1",
+            "十|shi2",
+            "五|wu3"
           ],
-          "spoken": "dang1 ran2/jin3 zhang1 ! wo3/di4/yi1/ci4/zai4/yi1 yuan4/jiang3/de5/shi2 hou5 , shuo1/cuo4/le5/yi2/ge5/hen3/zhong4 yao4/de5/shu4 zi4 .",
-          "de": "Und wie! Bei meinem ersten Vortrag im Krankenhaus habe ich eine sehr wichtige Zahl falsch gesagt.",
-          "lit": "Natürlich nervös! Als ich das erste Mal im Krankenhaus vorgetragen habe, habe ich eine sehr wichtige Zahl falsch gesagt."
+          "spoken": "dang1 ran2/jin3 zhang1 ! wo3/di4/yi1/ci4/zai4/yi1 yuan4/jiang3/de5/shi2 hou5 , shuo1/cuo4/le5/yi2/ge5/hen3/zhong4 yao4/de5/shu4 zi4 : ying1 gai1/shi4/san1/dian2/wu3 , wo3/shuo1/de5/shi4/san1/shi2/wu3 .",
+          "de": "Und wie! Bei meinem ersten Vortrag im Krankenhaus habe ich eine sehr wichtige Zahl falsch gesagt: fünfunddreißig statt drei Komma fünf.",
+          "lit": "Natürlich nervös! Als ich das erste Mal im Krankenhaus vorgetragen habe, habe ich eine sehr wichtige Zahl falsch gesagt: Es sollte drei Komma fünf sein, ich sagte fünfunddreißig."
         },
         {
           "id": "h4-cv17-12",
@@ -14216,7 +14506,7 @@
         {
           "id": "h4-cv17-18",
           "who": "paul",
-          "zh": "就是说，你们明年还要再做一个调查。",
+          "zh": "就是说，你们明年还要再做一个调查。我可以帮你们问问德国的朋友。",
           "words": [
             "就是|jiu4 shi4",
             "说|shuo1",
@@ -14228,11 +14518,19 @@
             "做|zuo4",
             "一|yi1",
             "个|ge4",
-            "调查|diao4 cha2"
+            "调查|diao4 cha2",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "帮|bang1",
+            "你们|ni3 men5",
+            "问问|wen4 wen5",
+            "德国|de2 guo2",
+            "的|de5",
+            "朋友|peng2 you5"
           ],
-          "spoken": "jiu4 shi4/shuo1 , ni3 men5/ming2 nian2/hai2/yao4/zai4/zuo4/yi2/ge5/diao4 cha2 .",
-          "de": "Das heißt, nächstes Jahr macht ihr gleich noch eine Umfrage.",
-          "lit": "Das heißt, ihr müsst nächstes Jahr noch einmal eine Untersuchung machen."
+          "spoken": "jiu4 shi4/shuo1 , ni3 men5/ming2 nian2/hai2/yao4/zai4/zuo4/yi2/ge5/diao4 cha2 . wo2/ke2 yi3/bang1/ni3 men5/wen4 wen5/de2 guo2/de5/peng2 you5 .",
+          "de": "Das heißt, nächstes Jahr macht ihr gleich noch eine Umfrage. Ich kann für euch meine Freunde in Deutschland fragen.",
+          "lit": "Das heißt, ihr müsst nächstes Jahr noch eine Umfrage machen. Ich kann euch helfen, deutsche Freunde zu fragen."
         }
       ],
       "questions": [
@@ -14444,7 +14742,7 @@
         {
           "id": "h4-cv18-01",
           "who": "haoran",
-          "zh": "第二名也很好！你们球队五年来第一次获奖。",
+          "zh": "第二名也很好！你们球队五年来第一次获奖。可惜你的胳膊受伤了，没能参加比赛。",
           "words": [
             "第|di4",
             "二|er4",
@@ -14460,16 +14758,26 @@
             "第|di4",
             "一|yi1",
             "次|ci4",
-            "获奖|huo4 jiang3"
+            "获奖|huo4 jiang3",
+            "可惜|ke3 xi1",
+            "你|ni3",
+            "的|de5",
+            "胳膊|ge1 bo5",
+            "受伤|shou4 shang1",
+            "了|le5",
+            "没|mei2",
+            "能|neng2",
+            "参加|can1 jia1",
+            "比赛|bi3 sai4"
           ],
-          "spoken": "di4/er4/ming2/ye2/hen2/hao3 ! ni3 men5/qiu2 dui4/wu3/nian2/lai2/di4/yi1/ci4/huo4 jiang3 .",
-          "de": "Der zweite Platz ist doch toll! Eure Mannschaft hat zum ersten Mal seit fünf Jahren einen Preis gewonnen.",
-          "lit": "Der zweite Platz ist auch sehr gut! Eure Mannschaft hat in fünf Jahren zum ersten Mal einen Preis gewonnen."
+          "spoken": "di4/er4/ming2/ye2/hen2/hao3 ! ni3 men5/qiu2 dui4/wu3/nian2/lai2/di4/yi1/ci4/huo4 jiang3 . ke3 xi1/ni3/de5/ge1 bo5/shou4 shang1/le5 , mei2/neng2/can1 jia1/bi3 sai4 .",
+          "de": "Der zweite Platz ist doch toll! Eure Mannschaft hat zum ersten Mal seit fünf Jahren einen Preis gewonnen. Schade nur, dass du mit dem verletzten Arm nicht mitspielen konntest.",
+          "lit": "Der zweite Platz ist auch sehr gut! Eure Mannschaft hat zum ersten Mal seit fünf Jahren einen Preis bekommen. Schade, dass dein Arm verletzt war und du nicht am Turnier teilnehmen konntest."
         },
         {
           "id": "h4-cv18-02",
           "who": "lena",
-          "zh": "对，可惜最后一场我们二比三输了。",
+          "zh": "对，可惜最后一场我们二比三输了，只差一点儿。",
           "words": [
             "对|dui4",
             "可惜|ke3 xi1",
@@ -14481,11 +14789,14 @@
             "比|bi3",
             "三|san1",
             "输|shu1",
-            "了|le5"
+            "了|le5",
+            "只|zhi3",
+            "差|cha4",
+            "一点儿|yi4 dian3 r5"
           ],
-          "spoken": "dui4 , ke3 xi1/zui4 hou4/yi4/chang2/wo3 men5/er4/bi3/san1/shu1/le5 .",
-          "de": "Ja, nur schade, dass wir das letzte Spiel zwei zu drei verloren haben.",
-          "lit": "Ja, schade, das letzte Spiel haben wir zwei zu drei verloren.",
+          "spoken": "dui4 , ke3 xi1/zui4 hou4/yi4/chang2/wo3 men5/er4/bi3/san1/shu1/le5 , zhi3/cha4/yi4 dian3 r5 .",
+          "de": "Ja, nur schade, dass wir das letzte Spiel zwei zu drei verloren haben, ganz knapp.",
+          "lit": "Ja, leider haben wir das letzte Spiel zwei zu drei verloren, es hat nur ganz wenig gefehlt.",
           "choice": {
             "wrong": [
               {
@@ -14523,7 +14834,7 @@
         {
           "id": "h4-cv18-03",
           "who": "haoran",
-          "zh": "比赛太紧张了。我一紧张，就想吃东西。",
+          "zh": "比赛太紧张了。我一紧张，就想吃东西，什么都想吃。",
           "words": [
             "比赛|bi3 sai4",
             "太|tai4",
@@ -14535,11 +14846,15 @@
             "就|jiu4",
             "想|xiang3",
             "吃|chi1",
-            "东西|dong1 xi5"
+            "东西|dong1 xi5",
+            "什么|shen2 me5",
+            "都|dou1",
+            "想|xiang3",
+            "吃|chi1"
           ],
-          "spoken": "bi3 sai4/tai4/jin3 zhang1/le5 . wo3/yi4/jin3 zhang1 , jiu4/xiang3/chi1/dong1 xi5 .",
-          "de": "Das war so spannend. Wenn ich nervös bin, muss ich immer etwas essen.",
-          "lit": "Das Spiel war zu angespannt. Sobald ich nervös bin, will ich etwas essen."
+          "spoken": "bi3 sai4/tai4/jin3 zhang1/le5 . wo3/yi4/jin3 zhang1 , jiu4/xiang3/chi1/dong1 xi5 , shen2 me5/dou1/xiang3/chi1 .",
+          "de": "Das war so spannend. Wenn ich nervös bin, muss ich immer etwas essen, egal was.",
+          "lit": "Das Spiel war so spannend. Sobald ich nervös bin, will ich etwas essen, alles Mögliche."
         },
         {
           "id": "h4-cv18-04",
@@ -14599,7 +14914,7 @@
         {
           "id": "h4-cv18-05",
           "who": "haoran",
-          "zh": "没吃光，还剩一块呢。",
+          "zh": "没吃光，还剩一块呢。我留给晓雨了。",
           "words": [
             "没|mei2",
             "吃|chi1",
@@ -14608,11 +14923,16 @@
             "剩|sheng4",
             "一|yi1",
             "块|kuai4",
-            "呢|ne5"
+            "呢|ne5",
+            "我|wo3",
+            "留|liu2",
+            "给|gei3",
+            "晓雨|xiao3 yu3",
+            "了|le5"
           ],
-          "spoken": "mei2/chi1/guang1 , hai2/sheng4/yi2/kuai4/ne5 .",
-          "de": "Nicht ganz, einer ist noch übrig.",
-          "lit": "Nicht aufgegessen, es ist noch ein Stück übrig."
+          "spoken": "mei2/chi1/guang1 , hai2/sheng4/yi2/kuai4/ne5 . wo3/liu2/gei2/xiao2 yu3/le5 .",
+          "de": "Nicht ganz, einer ist noch übrig. Den habe ich für Xiaoyu aufgehoben.",
+          "lit": "Nicht aufgegessen, es ist noch ein Stück übrig. Das habe ich Xiaoyu aufgehoben."
         },
         {
           "id": "h4-cv18-06",
@@ -14694,7 +15014,7 @@
         {
           "id": "h4-cv18-08",
           "who": "lena",
-          "zh": "对，是一家酸奶公司送的。每个队员每天一瓶。",
+          "zh": "对，是一家酸奶公司送的。每个队员每天一瓶，从下个月开始。",
           "words": [
             "对|dui4",
             "是|shi4",
@@ -14710,11 +15030,16 @@
             "每|mei3",
             "天|tian1",
             "一|yi1",
-            "瓶|ping2"
+            "瓶|ping2",
+            "从|cong2",
+            "下|xia4",
+            "个|ge4",
+            "月|yue4",
+            "开始|kai1 shi3"
           ],
-          "spoken": "dui4 , shi4/yi4/jia1/suan1 nai3/gong1 si1/song4/de5 . mei3/ge5/dui4 yuan2/mei3/tian1/yi4/ping2 .",
-          "de": "Ja, eine Joghurtfirma schenkt ihn uns. Jeder in der Mannschaft bekommt jeden Tag einen.",
-          "lit": "Ja, eine Joghurtfirma schenkt ihn. Jedes Teammitglied jeden Tag eine Flasche.",
+          "spoken": "dui4 , shi4/yi4/jia1/suan1 nai3/gong1 si1/song4/de5 . mei3/ge5/dui4 yuan2/mei3/tian1/yi4/ping2 , cong2/xia4/ge5/yue4/kai1 shi3 .",
+          "de": "Ja, eine Joghurtfirma schenkt ihn uns. Jeder in der Mannschaft bekommt jeden Tag einen, ab nächstem Monat.",
+          "lit": "Ja, eine Joghurtfirma schenkt ihn. Jeder Spieler jeden Tag eine Flasche, ab nächstem Monat.",
           "choice": {
             "wrong": [
               {
@@ -14751,7 +15076,7 @@
         {
           "id": "h4-cv18-09",
           "who": "haoran",
-          "zh": "那第一名的奖是什么？",
+          "zh": "那第一名的奖是什么？也是酸奶吗？",
           "words": [
             "那|na4",
             "第|di4",
@@ -14760,24 +15085,30 @@
             "的|de5",
             "奖|jiang3",
             "是|shi4",
-            "什么|shen2 me5"
+            "什么|shen2 me5",
+            "也|ye3",
+            "是|shi4",
+            "酸奶|suan1 nai3",
+            "吗|ma5"
           ],
-          "spoken": "na4/di4/yi1/ming2/de5/jiang3/shi4/shen2 me5 ?",
-          "de": "Und was bekommt der erste Platz?",
-          "lit": "Was ist dann der Preis des ersten Platzes?"
+          "spoken": "na4/di4/yi1/ming2/de5/jiang3/shi4/shen2 me5 ? ye3/shi4/suan1 nai3/ma5 ?",
+          "de": "Und was bekommt der erste Platz? Auch Joghurt?",
+          "lit": "Was ist dann der Preis für den ersten Platz? Auch Joghurt?"
         },
         {
           "id": "h4-cv18-10",
           "who": "lena",
-          "zh": "一千块钱。",
+          "zh": "一千块钱，大家分。",
           "words": [
             "一|yi1",
             "千|qian1",
             "块|kuai4",
-            "钱|qian2"
+            "钱|qian2",
+            "大家|da4 jia1",
+            "分|fen1"
           ],
-          "spoken": "yi4/qian1/kuai4/qian2 .",
-          "de": "Tausend Yuan.",
+          "spoken": "yi4/qian1/kuai4/qian2 , da4 jia1/fen1 .",
+          "de": "Tausend Yuan, zum Aufteilen.",
           "choice": {
             "wrong": [
               {
@@ -14849,15 +15180,20 @@
         {
           "id": "h4-cv18-12",
           "who": "lena",
-          "zh": "那又怎么样？",
+          "zh": "那又怎么样？你又不是队员。",
           "words": [
             "那|na4",
             "又|you4",
-            "怎么样|zen3 me5 yang4"
+            "怎么样|zen3 me5 yang4",
+            "你|ni3",
+            "又|you4",
+            "不|bu4",
+            "是|shi4",
+            "队员|dui4 yuan2"
           ],
-          "spoken": "na4/you4/zen3 me5 yang4 ?",
-          "de": "Und was heißt das?",
-          "lit": "Und wie ist das dann?",
+          "spoken": "na4/you4/zen3 me5 yang4 ? ni3/you4/bu2/shi4/dui4 yuan2 .",
+          "de": "Und was heißt das? Du bist doch gar nicht in der Mannschaft.",
+          "lit": "Und was dann? Du bist doch kein Spieler.",
           "choice": {
             "wrong": [
               {
@@ -14901,7 +15237,7 @@
         {
           "id": "h4-cv18-13",
           "who": "haoran",
-          "zh": "所以第二名比第一名好！今天的结果最好。",
+          "zh": "所以第二名比第一名好！今天的结果最好，我们都应该感谢最后那一场。",
           "words": [
             "所以|suo3 yi3",
             "第|di4",
@@ -14915,11 +15251,19 @@
             "今天|jin1 tian1",
             "的|de5",
             "结果|jie2 guo3",
-            "最好|zui4 hao3"
+            "最好|zui4 hao3",
+            "我们|wo3 men5",
+            "都|dou1",
+            "应该|ying1 gai1",
+            "感谢|gan3 xie4",
+            "最后|zui4 hou4",
+            "那|na4",
+            "一|yi1",
+            "场|chang3"
           ],
-          "spoken": "suo2 yi3/di4/er4/ming2/bi3/di4/yi1/ming2/hao3 ! jin1 tian1/de5/jie2 guo3/zui4 hao3 .",
-          "de": "Also ist der zweite Platz besser als der erste! Heute ist es am besten ausgegangen.",
-          "lit": "Also ist der zweite Platz besser als der erste! Das heutige Ergebnis ist das beste."
+          "spoken": "suo2 yi3/di4/er4/ming2/bi3/di4/yi1/ming2/hao3 ! jin1 tian1/de5/jie2 guo3/zui4 hao3 , wo3 men5/dou1/ying1 gai1/gan3 xie4/zui4 hou4/na4/yi4/chang3 .",
+          "de": "Also ist der zweite Platz besser als der erste! Heute ist es am besten ausgegangen, wir sollten alle dem letzten Spiel dankbar sein.",
+          "lit": "Also ist der zweite Platz besser als der erste! Das heutige Ergebnis ist das beste, wir sollten alle dem letzten Spiel danken."
         },
         {
           "id": "h4-cv18-14",
@@ -14996,6 +15340,88 @@
           "spoken": "dang1 ran2/zhi1 chi2/ni3 men5/dui4 . ye3/zhi1 chi2/suan1 nai3 .",
           "de": "Natürlich für eure Mannschaft. Und für den Joghurt.",
           "lit": "Natürlich unterstütze ich eure Mannschaft. Und auch den Joghurt."
+        },
+        {
+          "id": "h4-cv18-16",
+          "who": "lena",
+          "zh": "那你说，一年的酸奶，谁帮我喝？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "说|shuo1",
+            "一|yi1",
+            "年|nian2",
+            "的|de5",
+            "酸奶|suan1 nai3",
+            "谁|shei2",
+            "帮|bang1",
+            "我|wo3",
+            "喝|he1"
+          ],
+          "spoken": "na4/ni3/shuo1 , yi4/nian2/de5/suan1 nai3 , shei2/bang1/wo3/he1 ?",
+          "de": "Dann sag mal: Wer hilft mir, ein Jahr Joghurt zu trinken?",
+          "lit": "Dann sag, ein Jahr Joghurt, wer hilft mir beim Trinken?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们明年不参加比赛了。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "明年|ming2 nian2",
+                  "不|bu4",
+                  "参加|can1 jia1",
+                  "比赛|bi3 sai4",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3 men5/ming2 nian2/bu4/can1 jia1/bi3 sai4/le5 .",
+                "de": "Dann machen wir nächstes Jahr beim Turnier nicht mit.",
+                "why": "Über den Preis freut ihr euch doch."
+              },
+              {
+                "zh": "那你明天去打比赛吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "去|qu4",
+                  "打|da3",
+                  "比赛|bi3 sai4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/ming2 tian1/qu4/da2/bi3 sai4/ba5 .",
+                "de": "Dann spiel du morgen beim Turnier.",
+                "why": "Das Turnier ist vorbei, und Haoran ist nicht in der Mannschaft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-17",
+          "who": "haoran",
+          "zh": "我啊！你一个人喝不完，我每天早上来帮你喝。",
+          "words": [
+            "我|wo3",
+            "啊|a5",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "喝|he1",
+            "不|bu4",
+            "完|wan2",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "来|lai2",
+            "帮|bang1",
+            "你|ni3",
+            "喝|he1"
+          ],
+          "spoken": "wo3/a5 ! ni3/yi2/ge5/ren2/he1/bu4/wan2 , wo2/mei3/tian1/zao3 shang5/lai2/bang1/ni3/he1 .",
+          "de": "Ich natürlich! Allein schaffst du das nie, ich komme jeden Morgen und helfe dir.",
+          "lit": "Ich! Allein kannst du nicht alles austrinken, ich komme jeden Morgen und helfe dir beim Trinken."
         }
       ],
       "questions": [
@@ -15281,7 +15707,7 @@
         {
           "id": "h4-cv19-03",
           "who": "paul",
-          "zh": "量体重以前，护士让你把毛衣和鞋都脱了。",
+          "zh": "量体重以前，护士让你把毛衣和鞋都脱了。我看得很清楚。",
           "words": [
             "量|liang2",
             "体重|ti3 zhong4",
@@ -15295,11 +15721,16 @@
             "鞋|xie2",
             "都|dou1",
             "脱|tuo1",
-            "了|le5"
+            "了|le5",
+            "我|wo3",
+            "看|kan4",
+            "得|de5",
+            "很|hen3",
+            "清楚|qing1 chu5"
           ],
-          "spoken": "liang2/ti3 zhong4/yi3 qian2 , hu4 shi5/rang4/ni2/ba3/mao2 yi1/he2/xie2/dou1/tuo1/le5 .",
-          "de": "Vor dem Wiegen hat dich die Krankenschwester Pullover und Schuhe ausziehen lassen.",
-          "lit": "Vor dem Messen des Körpergewichts hat die Krankenpflegerin dich Pullover und Schuhe alle ausziehen lassen."
+          "spoken": "liang2/ti3 zhong4/yi3 qian2 , hu4 shi5/rang4/ni2/ba3/mao2 yi1/he2/xie2/dou1/tuo1/le5 . wo3/kan4/de5/hen3/qing1 chu5 .",
+          "de": "Vor dem Wiegen hat dich die Krankenschwester Pullover und Schuhe ausziehen lassen. Das habe ich genau gesehen.",
+          "lit": "Vor dem Wiegen hat die Krankenschwester dich Pullover und Schuhe ausziehen lassen. Ich habe es sehr deutlich gesehen."
         },
         {
           "id": "h4-cv19-04",
@@ -15528,7 +15959,7 @@
         {
           "id": "h4-cv19-09",
           "who": "paul",
-          "zh": "那你就多运动吧。你的胳膊怎么样了？",
+          "zh": "那你就多运动吧。你的胳膊怎么样了？还痛吗？",
           "words": [
             "那|na4",
             "你|ni3",
@@ -15540,11 +15971,14 @@
             "的|de5",
             "胳膊|ge1 bo5",
             "怎么样|zen3 me5 yang4",
-            "了|le5"
+            "了|le5",
+            "还|hai2",
+            "痛|tong4",
+            "吗|ma5"
           ],
-          "spoken": "na4/ni3/jiu4/duo1/yun4 dong4/ba5 . ni3/de5/ge1 bo5/zen3 me5 yang4/le5 ?",
-          "de": "Dann treib mehr Sport. Was macht dein Arm?",
-          "lit": "Dann treib eben viel Sport. Wie ist es mit deinem Arm geworden?"
+          "spoken": "na4/ni3/jiu4/duo1/yun4 dong4/ba5 . ni3/de5/ge1 bo5/zen3 me5 yang4/le5 ? hai2/tong4/ma5 ?",
+          "de": "Dann treib mehr Sport. Was macht dein Arm? Tut er noch weh?",
+          "lit": "Dann mach mehr Sport. Wie geht es deinem Arm? Tut er noch weh?"
         },
         {
           "id": "h4-cv19-10",
@@ -15604,7 +16038,7 @@
         {
           "id": "h4-cv19-11",
           "who": "paul",
-          "zh": "对了，浩然上个星期也来做了体检，体重多了五千克。",
+          "zh": "对了，浩然上个星期也来做了体检，体重多了五千克，可是他说自己最近吃得很少。",
           "words": [
             "对|dui4",
             "了|le5",
@@ -15621,11 +16055,20 @@
             "多|duo1",
             "了|le5",
             "五|wu3",
-            "千克|qian1 ke4"
+            "千克|qian1 ke4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "最近|zui4 jin4",
+            "吃|chi1",
+            "得|de5",
+            "很|hen3",
+            "少|shao3"
           ],
-          "spoken": "dui4/le5 , hao4 ran2/shang4/ge5/xing1 qi1/ye3/lai2/zuo4/le5/ti2 jian3 , ti3 zhong4/duo1/le5/wu3/qian1 ke4 .",
-          "de": "Ach ja, Haoran war letzte Woche auch zur Untersuchung hier und wiegt fünf Kilo mehr.",
-          "lit": "Richtig, Haoran ist letzte Woche auch zur Untersuchung gekommen, das Körpergewicht ist fünf Kilogramm mehr geworden."
+          "spoken": "dui4/le5 , hao4 ran2/shang4/ge5/xing1 qi1/ye3/lai2/zuo4/le5/ti2 jian3 , ti3 zhong4/duo1/le5/wu3/qian1 ke4 , ke3 shi4/ta1/shuo1/zi4 ji3/zui4 jin4/chi1/de5/hen2/shao3 .",
+          "de": "Ach ja, Haoran war letzte Woche auch zur Untersuchung hier und wiegt fünf Kilo mehr, dabei sagt er, er esse in letzter Zeit ganz wenig.",
+          "lit": "Übrigens, Haoran war letzte Woche auch zur Untersuchung da, sein Gewicht ist um fünf Kilo gestiegen, aber er sagt, er isst in letzter Zeit sehr wenig."
         },
         {
           "id": "h4-cv19-12",
@@ -15826,7 +16269,7 @@
         {
           "id": "h4-cv19-17",
           "who": "paul",
-          "zh": "好。早上六点，跑十公里，别迟到。",
+          "zh": "好。早上六点，跑十公里，别迟到。我在你家楼下等你。",
           "words": [
             "好|hao3",
             "早上|zao3 shang5",
@@ -15836,11 +16279,19 @@
             "十|shi2",
             "公里|gong1 li3",
             "别|bie2",
-            "迟到|chi2 dao4"
+            "迟到|chi2 dao4",
+            "我|wo3",
+            "在|zai4",
+            "你|ni3",
+            "家|jia1",
+            "楼|lou2",
+            "下|xia4",
+            "等|deng3",
+            "你|ni3"
           ],
-          "spoken": "hao3 . zao3 shang5/liu4/dian3 , pao3/shi2/gong1 li3 , bie2/chi2 dao4 .",
-          "de": "Gut. Morgens um sechs, zehn Kilometer, sei pünktlich.",
-          "lit": "Gut. Morgens um sechs Uhr, zehn Kilometer laufen, komm nicht zu spät."
+          "spoken": "hao3 . zao3 shang5/liu4/dian3 , pao3/shi2/gong1 li3 , bie2/chi2 dao4 . wo3/zai4/ni3/jia1/lou2/xia4/deng2/ni3 .",
+          "de": "Gut. Morgens um sechs, zehn Kilometer, sei pünktlich. Ich warte unten vor deinem Haus.",
+          "lit": "Gut. Morgens um sechs, zehn Kilometer laufen, komm nicht zu spät. Ich warte unten vor deinem Haus auf dich."
         },
         {
           "id": "h4-cv19-18",
@@ -16118,9 +16569,14 @@
         {
           "id": "h4-cv20-01",
           "who": "yeye",
-          "zh": "丽娜，下个星期六是我八十岁生日。",
+          "zh": "丽娜，今天的京剧好看吗？下个星期六是我八十岁生日。",
           "words": [
             "丽娜|li4 na4",
+            "今天|jin1 tian1",
+            "的|de5",
+            "京剧|jing1 ju4",
+            "好看|hao3 kan4",
+            "吗|ma5",
             "下|xia4",
             "个|ge4",
             "星期|xing1 qi1",
@@ -16132,9 +16588,9 @@
             "岁|sui4",
             "生日|sheng1 ri4"
           ],
-          "spoken": "li4 na4 , xia4/ge5/xing1 qi1/liu4/shi4/wo3/ba1/shi2/sui4/sheng1 ri4 .",
-          "de": "Lena, nächsten Samstag werde ich achtzig.",
-          "lit": "Lena, nächsten Samstag ist mein achtzigster Geburtstag."
+          "spoken": "li4 na4 , jin1 tian1/de5/jing1 ju4/hao3 kan4/ma5 ? xia4/ge5/xing1 qi1/liu4/shi4/wo3/ba1/shi2/sui4/sheng1 ri4 .",
+          "de": "Lena, hat dir die Peking-Oper heute gefallen? Nächsten Samstag werde ich achtzig.",
+          "lit": "Lena, war die Peking-Oper heute schön? Nächsten Samstag ist mein achtzigster Geburtstag."
         },
         {
           "id": "h4-cv20-02",
@@ -16196,7 +16652,7 @@
         {
           "id": "h4-cv20-03",
           "who": "yeye",
-          "zh": "我想回老家过。我十八岁离开家乡，已经六十多年了。",
+          "zh": "我想回老家过。我十八岁离开家乡，已经六十多年了。我弟弟还住在老房子里。",
           "words": [
             "我|wo3",
             "想|xiang3",
@@ -16214,11 +16670,19 @@
             "十|shi2",
             "多|duo1",
             "年|nian2",
-            "了|le5"
+            "了|le5",
+            "我|wo3",
+            "弟弟|di4 di5",
+            "还|hai2",
+            "住|zhu4",
+            "在|zai4",
+            "老|lao3",
+            "房子|fang2 zi5",
+            "里|li3"
           ],
-          "spoken": "wo2/xiang3/hui2/lao3 jia1/guo4 . wo3/shi2/ba1/sui4/li2 kai1/jia1 xiang1 , yi3 jing1/liu4/shi2/duo1/nian2/le5 .",
-          "de": "Ich möchte in meiner alten Heimat feiern. Mit achtzehn bin ich fortgegangen, das ist über sechzig Jahre her.",
-          "lit": "Ich will in den alten Heimatort zurück und dort feiern. Mit achtzehn habe ich die Heimat verlassen, schon über sechzig Jahre."
+          "spoken": "wo2/xiang3/hui2/lao3 jia1/guo4 . wo3/shi2/ba1/sui4/li2 kai1/jia1 xiang1 , yi3 jing1/liu4/shi2/duo1/nian2/le5 . wo3/di4 di5/hai2/zhu4/zai4/lao3/fang2 zi5/li3 .",
+          "de": "Ich möchte in meiner alten Heimat feiern. Mit achtzehn bin ich fortgegangen, das ist über sechzig Jahre her. Mein jüngerer Bruder wohnt noch im alten Haus.",
+          "lit": "Ich will in meinem Heimatort feiern. Mit achtzehn habe ich die Heimat verlassen, das sind schon über sechzig Jahre. Mein jüngerer Bruder wohnt noch im alten Haus."
         },
         {
           "id": "h4-cv20-04",
@@ -16298,21 +16762,23 @@
         {
           "id": "h4-cv20-06",
           "who": "yeye",
-          "zh": "欣怡不在北京，你就是我的孙女。",
+          "zh": "欣怡在汉堡回不来，你就是我的孙女。",
           "words": [
             "欣怡|xin1 yi2",
-            "不|bu4",
             "在|zai4",
-            "北京|bei3 jing1",
+            "汉堡|han4 bao3",
+            "回|hui2",
+            "不|bu4",
+            "来|lai2",
             "你|ni3",
             "就是|jiu4 shi4",
             "我|wo3",
             "的|de5",
             "孙女|sun1 nv3"
           ],
-          "spoken": "xin1 yi2/bu2/zai4/bei3 jing1 , ni3/jiu4 shi4/wo3/de5/sun1 nv3 .",
-          "de": "Xinyi ist nicht in Peking, also bist du meine Enkelin.",
-          "lit": "Xinyi ist nicht in Peking, du bist eben meine Enkeltochter."
+          "spoken": "xin1 yi2/zai4/han4 bao3/hui2/bu4/lai2 , ni3/jiu4 shi4/wo3/de5/sun1 nv3 .",
+          "de": "Xinyi kann aus Hamburg nicht kommen, also bist du meine Enkelin.",
+          "lit": "Xinyi ist in Hamburg und kann nicht zurückkommen, du bist meine Enkelin."
         },
         {
           "id": "h4-cv20-07",
@@ -16382,7 +16848,7 @@
         {
           "id": "h4-cv20-08",
           "who": "yeye",
-          "zh": "放心吧。他们说的，连我的孙子都不懂。",
+          "zh": "放心吧。他们说的，连我的孙子都不懂。他去年回去，一句也没听懂。",
           "words": [
             "放心|fang4 xin1",
             "吧|ba5",
@@ -16395,11 +16861,20 @@
             "孙子|sun1 zi5",
             "都|dou1",
             "不|bu4",
+            "懂|dong3",
+            "他|ta1",
+            "去年|qu4 nian2",
+            "回去|hui2 qu4",
+            "一|yi1",
+            "句|ju4",
+            "也|ye3",
+            "没|mei2",
+            "听|ting1",
             "懂|dong3"
           ],
-          "spoken": "fang4 xin1/ba5 . ta1 men5/shuo1/de5 , lian2/wo3/de5/sun1 zi5/dou1/bu4/dong3 .",
-          "de": "Keine Sorge. Was die sagen, versteht nicht einmal mein Enkel.",
-          "lit": "Sei beruhigt. Was sie sagen, versteht sogar mein Enkel nicht."
+          "spoken": "fang4 xin1/ba5 . ta1 men5/shuo1/de5 , lian2/wo3/de5/sun1 zi5/dou1/bu4/dong3 . ta1/qu4 nian2/hui2 qu5 , yi2/ju4/ye3/mei2/ting1/dong3 .",
+          "de": "Keine Sorge. Was die sagen, versteht nicht einmal mein Enkel. Letztes Jahr war er dort und hat keinen einzigen Satz verstanden.",
+          "lit": "Beruhige dich. Was sie sagen, versteht nicht einmal mein Enkel. Als er letztes Jahr zurückgefahren ist, hat er keinen Satz verstanden."
         },
         {
           "id": "h4-cv20-09",
@@ -16456,7 +16931,7 @@
         {
           "id": "h4-cv20-10",
           "who": "yeye",
-          "zh": "我离开六十多年了，也只懂一半。",
+          "zh": "我离开六十多年了，也只懂一半，有的时候连一半也不到。",
           "words": [
             "我|wo3",
             "离开|li2 kai1",
@@ -16468,11 +16943,18 @@
             "也|ye3",
             "只|zhi3",
             "懂|dong3",
-            "一半|yi2 ban4"
+            "一半|yi2 ban4",
+            "有的|you3 de5",
+            "时候|shi2 hou5",
+            "连|lian2",
+            "一半|yi2 ban4",
+            "也|ye3",
+            "不|bu4",
+            "到|dao4"
           ],
-          "spoken": "wo3/li2 kai1/liu4/shi2/duo1/nian2/le5 , ye2/zhi2/dong3/yi2 ban4 .",
-          "de": "Ich bin seit über sechzig Jahren weg, ich verstehe auch nur die Hälfte.",
-          "lit": "Ich bin über sechzig Jahre weg, ich verstehe auch nur die Hälfte."
+          "spoken": "wo3/li2 kai1/liu4/shi2/duo1/nian2/le5 , ye2/zhi2/dong3/yi2 ban4 , you3 de5/shi2 hou5/lian2/yi2 ban4/ye3/bu2/dao4 .",
+          "de": "Ich bin seit über sechzig Jahren weg, ich verstehe auch nur die Hälfte, manchmal nicht einmal das.",
+          "lit": "Ich bin über sechzig Jahre weg, verstehe auch nur die Hälfte, manchmal nicht einmal die Hälfte."
         },
         {
           "id": "h4-cv20-11",
@@ -16524,7 +17006,7 @@
         {
           "id": "h4-cv20-12",
           "who": "yeye",
-          "zh": "很简单：他们说，我笑；我说，他们笑。",
+          "zh": "很简单：他们说，我笑；我说，他们笑。大家笑完了，就都懂了。",
           "words": [
             "很|hen3",
             "简单|jian3 dan1",
@@ -16535,11 +17017,19 @@
             "我|wo3",
             "说|shuo1",
             "他们|ta1 men5",
-            "笑|xiao4"
+            "笑|xiao4",
+            "大家|da4 jia1",
+            "笑|xiao4",
+            "完|wan2",
+            "了|le5",
+            "就|jiu4",
+            "都|dou1",
+            "懂|dong3",
+            "了|le5"
           ],
-          "spoken": "hen2/jian3 dan1 : ta1 men5/shuo1 , wo3/xiao4 ; wo3/shuo1 , ta1 men5/xiao4 .",
-          "de": "Ganz einfach: Wenn die reden, lache ich; wenn ich rede, lachen sie.",
-          "lit": "Sehr einfach: Sie reden, ich lache; ich rede, sie lachen."
+          "spoken": "hen2/jian3 dan1 : ta1 men5/shuo1 , wo3/xiao4 ; wo3/shuo1 , ta1 men5/xiao4 . da4 jia1/xiao4/wan2/le5 , jiu4/dou1/dong3/le5 .",
+          "de": "Ganz einfach: Wenn die reden, lache ich; wenn ich rede, lachen sie. Und wenn alle gelacht haben, haben alle verstanden.",
+          "lit": "Sehr einfach: Sie reden, ich lache; ich rede, sie lachen. Wenn alle fertig gelacht haben, verstehen alle."
         },
         {
           "id": "h4-cv20-13",
@@ -16701,6 +17191,87 @@
           "spoken": "suo2 yi2/ni3/shuo1/shen2 me5/ye2/dei3/lai2 . ni3/bu4/lai2 , ta1 men5/jiu4/bu4/xiang1 xin4/wo3/le5 !",
           "de": "Darum musst du unbedingt kommen. Wenn du nicht kommst, glauben die mir nicht mehr!",
           "lit": "Deshalb musst du auf jeden Fall kommen. Kommst du nicht, glauben sie mir nicht mehr!"
+        },
+        {
+          "id": "h4-cv20-17",
+          "who": "lena",
+          "zh": "好，我一定去。那我准备一个什么礼物呢？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "去|qu4",
+            "那|na4",
+            "我|wo3",
+            "准备|zhun3 bei4",
+            "一|yi1",
+            "个|ge4",
+            "什么|shen2 me5",
+            "礼物|li3 wu4",
+            "呢|ne5"
+          ],
+          "spoken": "hao3 , wo3/yi2 ding4/qu4 . na4/wo2/zhun3 bei4/yi2/ge5/shen2 me5/li3 wu4/ne5 ?",
+          "de": "Gut, ich komme bestimmt. Was für ein Geschenk soll ich denn vorbereiten?",
+          "lit": "Gut, ich gehe bestimmt hin. Was für ein Geschenk bereite ich dann vor?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那我请您吃包子。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我|wo3",
+                  "请|qing3",
+                  "您|nin2",
+                  "吃|chi1",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "hao3 , na4/wo2/qing3/nin2/chi1/bao1 zi5 .",
+                "de": "Gut, dann lade ich Sie zu Baozi ein.",
+                "why": "Opa lädt dich in sein Dorf ein, nicht zum Essen in der Stadt."
+              },
+              {
+                "zh": "可是我不想去您的老家。",
+                "words": [
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "去|qu4",
+                  "您|nin2",
+                  "的|de5",
+                  "老家|lao3 jia1"
+                ],
+                "spoken": "ke3 shi4/wo3/bu4/xiang3/qu4/nin2/de5/lao3 jia1 .",
+                "de": "Aber ich will nicht in Ihren Heimatort.",
+                "why": "Du möchtest doch mitkommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-18",
+          "who": "yeye",
+          "zh": "什么都不用带。你多说几句汉语，就是最好的礼物。",
+          "words": [
+            "什么|shen2 me5",
+            "都|dou1",
+            "不用|bu2 yong4",
+            "带|dai4",
+            "你|ni3",
+            "多|duo1",
+            "说|shuo1",
+            "几|ji3",
+            "句|ju4",
+            "汉语|han4 yu3",
+            "就是|jiu4 shi4",
+            "最好|zui4 hao3",
+            "的|de5",
+            "礼物|li3 wu4"
+          ],
+          "spoken": "shen2 me5/dou1/bu2 yong4/dai4 . ni3/duo1/shuo1/ji3/ju4/han4 yu3 , jiu4 shi4/zui4 hao3/de5/li3 wu4 .",
+          "de": "Du brauchst gar nichts mitzubringen. Sag einfach ein paar Sätze auf Chinesisch, das ist das schönste Geschenk.",
+          "lit": "Du musst nichts mitbringen. Wenn du ein paar Sätze mehr Chinesisch sprichst, ist das das beste Geschenk."
         }
       ],
       "questions": [
@@ -16768,7 +17339,7 @@
         {
           "type": "gap",
           "line": "h4-cv20-06",
-          "gap": 8,
+          "gap": 10,
           "wrong": [
             "老年|lao3 nian2",
             "家乡|jia1 xiang1"

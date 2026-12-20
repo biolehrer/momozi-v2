@@ -739,7 +739,7 @@ Neues soll nach seiner Einführung wiederkommen, und eine Stufe soll sich steige
 - Jede Regelkarte kommt in mindestens drei späteren Lektionen wieder, erkannt an ihren Schlüsselwörtern (neue Wörter ihrer Lektion, die in ihren Mustern stehen, etwa 把 oder 虽然). Reine Satzbauregeln, Kultur-Karten und Gegenüberstellungen misst die Prüfung nicht; für sie bleibt es Handarbeit.
 - Mindestens 80 % der neuen Wörter der Stufe davor stehen in Lernsätzen dieser Stufe.
 - Jede Hälfte der Stufe hat eine Wiederholungslektion ohne neue Wörter (wie h3-l25a und h3-l50a).
-- Geschichten (ohne Alltagstexte) und Podcasts sind im letzten Drittel des Pfads im Mittel länger als im ersten.
+- Geschichten (ohne Alltagstexte), Gespräche und Podcasts sind im letzten Drittel des Pfads im Mittel mindestens 15 % länger als im ersten. Ab HSK 4 sollen die letzten Rollen den oberen Rand des Textbands erreichen.
 
 ## Übungsteile: wie viel Neues ein Teil bringt
 
