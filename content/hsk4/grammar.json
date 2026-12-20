@@ -4573,6 +4573,171 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-g540",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 292",
+      "title": "Auf jeden Fall: 说什么也得 (shuō shénme yě děi)",
+      "summary": "说什么也得 (shuō shénme yě děi) + Verb heißt „auf jeden Fall, egal was kommt“: Nichts hält einen ab. 丽娜想，爷爷八十岁生日，她说什么也得去。 Lena denkt: Zu Opas achtzigstem Geburtstag muss sie auf jeden Fall hin.",
+      "explain": [
+        "得 (děi) heißt hier „müssen“. 说什么也 heißt wörtlich „was man auch sagt“: Egal, was dagegen spricht, es muss sein.",
+        "Mit 你 davor ist es eine dringende Einladung oder Bitte: 爷爷对丽娜说：你说什么也得来！ Opa sagt zu Lena: Du musst unbedingt kommen!",
+        "Genauso sagt man 怎么也得 (zěnme yě děi): 欣怡说，她不在北京，怎么也得给爷爷打个视频电话。 Beides klingt nach Alltagssprache."
+      ],
+      "patterns": [
+        {
+          "form": "(Person +) 说什么也得 (shuō shénme yě děi) + Verb",
+          "de": "auf jeden Fall, unbedingt …"
+        },
+        {
+          "form": "(Person +) 怎么也得 (zěnme yě děi) + Verb",
+          "de": "ebenso: unbedingt …"
+        }
+      ],
+      "examples": [
+        "h4-l84-s09",
+        "h4-l84-s10",
+        "h4-l84-s11"
+      ],
+      "pitfalls": [
+        "得 (děi) heißt hier „müssen“: shuō shénme yě děi qù, nicht de."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g541",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 270",
+      "title": "Ohne …: 无儿无女, 无日无夜",
+      "summary": "无 heißt geschrieben „ohne, kein“, wie 没有. In festen Ausdrücken aus vier Zeichen steht es zweimal: 无 A 无 B. 无日无夜 „ohne Tag und Nacht“ heißt „Tag und Nacht, ohne Pause“. 无儿无女 heißt „ohne Kinder“.",
+      "explain": [
+        "A und B sind zwei Zeichen, die zusammengehören, wie 日 und 夜 oder Sohn (儿) und Tochter (女). 爷爷生病那年，奶奶无日无夜地照顾他。 In dem Jahr, als Opa krank war, hat Oma ihn Tag und Nacht gepflegt.",
+        "Solche Ausdrücke sind knapp und klingen etwas gehoben. Im Gespräch sagt man auch 没有孩子 oder 每天都.",
+        "Genauso gebaut, nur mit 有, ist 有说有笑 „redend und lachend“."
+      ],
+      "patterns": [
+        {
+          "form": "无 A 无 B",
+          "de": "ohne A und ohne B"
+        },
+        {
+          "form": "无日无夜地 (wú rì wú yè de) + Verb",
+          "de": "Tag und Nacht, ohne Pause"
+        },
+        {
+          "form": "无儿无女",
+          "de": "ohne Kinder"
+        }
+      ],
+      "examples": [
+        "h4-l84-s22",
+        "h4-l84-s23",
+        "h4-l84-s24"
+      ],
+      "pitfalls": [
+        "无 allein steht nicht vor einem Verb wie 没: 我没去, nicht 我无去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g542",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 258",
+      "title": "Als und mit der Zeit: 当 … 时, 随着",
+      "summary": "当 … 时 heißt „als, wenn“ und klingt etwas geschriebener als … 的时候. 随着 heißt „mit, im Zuge von“: Wenn sich etwas ändert, ändert sich etwas anderes mit. 随着动车往北开，外面的雪越来越多。 Je weiter der Zug nach Norden fährt, desto mehr Schnee liegt draußen.",
+      "explain": [
+        "当 steht vorn, 时 hinten, dazwischen das Geschehen: 当火车路过一条大河时 „als der Zug an einem großen Fluss vorbeifuhr“. Statt 时 geht auch 的时候: 当他回来的时候.",
+        "随着 steht vor einer Veränderung, meist mit einem Substantiv: 随着生活水平的提高 „mit dem steigenden Lebensstandard“, 随着年底的到来 „mit dem nahenden Jahresende“. Im zweiten Teil steht, was sich mit verändert, oft mit 越来越 oder 也.",
+        "Beides hört man vor allem in Texten, Berichten und Reden; im Gespräch genügen … 的时候 und 越 … 越."
+      ],
+      "patterns": [
+        {
+          "form": "当 + Geschehen + 时，…",
+          "de": "als …, wenn …"
+        },
+        {
+          "form": "随着 + Veränderung，…",
+          "de": "mit …, im Zuge von …"
+        }
+      ],
+      "examples": [
+        "h4-l85-s15",
+        "h4-l85-s16",
+        "h4-l85-s17",
+        "h4-l85-s18"
+      ],
+      "pitfalls": [
+        "随着 braucht einen zweiten Teil, der sich mit verändert: 随着天气变冷，感冒的人多了, nicht nur 随着天气变冷."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g543",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 335",
+      "title": "Kurz gesagt: 站得高看得远 (zhàn de gāo kàn de yuǎn)",
+      "summary": "Zwei kurze Satzteile können ohne Bindewort nebeneinanderstehen. Wie sie zusammenhängen, „wenn – dann“ oder „aber“, ergibt sich aus dem Sinn. 爷爷站在山上说：站得高看得远。 Opa steht auf dem Berg und sagt: Wer hoch steht, sieht weit. 你累你先回去。 Wenn du müde bist, geh schon zurück.",
+      "explain": [
+        "So sagt man es kurz und lebendig, vor allem im Gespräch und in Sprichwörtern. Ausgeschrieben hieße es 如果你累了，你就先回去吧.",
+        "Oft sind beide Teile gleich gebaut: 站得高 (zhàn de gāo) – 看得远 (kàn de yuǎn), 他同意 – 我不同意. Dann hört man den Zusammenhang am Gleichklang.",
+        "Ein Komma steht zwischen den Teilen, wenn sie länger sind: 爷爷同意，奶奶不同意。"
+      ],
+      "patterns": [
+        {
+          "form": "A，B",
+          "de": "wenn A, dann B (ohne Bindewort)"
+        },
+        {
+          "form": "A，B",
+          "de": "A, aber B (ohne Bindewort)"
+        }
+      ],
+      "examples": [
+        "h4-l87-s21",
+        "h4-l87-s22",
+        "h4-l87-s23"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g544",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Runde Geburtstage",
+      "summary": "Ab sechzig feiert man in China die runden Geburtstage besonders: mit sechzig, siebzig, achtzig. Kinder und Enkel kommen nach Hause und gratulieren. Man isst lange Nudeln, 长寿面 (chángshòumiàn), denn lange Nudeln stehen für ein langes Leben.",
+      "explain": [
+        "Zum Fest gibt es oft auch Brötchen in Form eines Pfirsichs, 寿桃 (shòutáo); der Pfirsich steht in China für ein langes Leben. Die Jüngeren wünschen den Älteren 身体健康 und 生日快乐.",
+        "Den Geburtstag älterer Menschen nennt man 做寿 (zuò shòu) oder 过寿 (guò shòu). Ein achtzigster Geburtstag heißt 八十大寿 (bāshí dà shòu).",
+        "Rote Umschläge (红包) mit Geld bekommen sonst vor allem Kinder zum Frühlingsfest. Bei einem großen Geburtstag geben manche Großeltern auch den Enkeln einen."
+      ],
+      "patterns": [
+        {
+          "form": "做寿 (zuò shòu) / 过寿 (guò shòu)",
+          "de": "den Geburtstag älterer Menschen feiern"
+        },
+        {
+          "form": "八十大寿 (bāshí dà shòu)",
+          "de": "der achtzigste Geburtstag"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
