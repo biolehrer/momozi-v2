@@ -8950,6 +8950,759 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc13",
+      "title": "Ein Zimmer fürs Essen",
+      "scene": "Xinyi und Haoran erzählen im Podcast von ihren Plänen für die Sommerferien.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc13-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的节目。我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/jie2 mu4 . wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, willkommen bei unserer Sendung. Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unserer Sendung. Ich bin Xinyi."
+        },
+        {
+          "id": "h4-pc13-02",
+          "who": "haoran",
+          "zh": "我是浩然。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 .",
+          "de": "Ich bin Haoran."
+        },
+        {
+          "id": "h4-pc13-03",
+          "who": "xinyi",
+          "zh": "七月了，大学生都放暑假了。很多听众问我们：暑假去哪儿旅行好？",
+          "words": [
+            "七|qi1",
+            "月|yue4",
+            "了|le5",
+            "大学生|da4 xue2 sheng1",
+            "都|dou1",
+            "放|fang4",
+            "暑假|shu3 jia4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "听众|ting1 zhong4",
+            "问|wen4",
+            "我们|wo3 men5",
+            "暑假|shu3 jia4",
+            "去|qu4",
+            "哪儿|na3 r5",
+            "旅行|lv3 xing2",
+            "好|hao3"
+          ],
+          "spoken": "qi1/yue4/le5 , da4 xue2 sheng1/dou1/fang4/shu3 jia4/le5 . hen3/duo1/ting1 zhong4/wen4/wo3 men5 : shu3 jia4/qu4/na2 r5/lv3 xing2/hao3 ?",
+          "de": "Es ist Juli, die Studierenden haben Sommerferien. Viele Hörer fragen uns: Wohin fährt man in den Sommerferien am besten?",
+          "lit": "Es ist Juli geworden, die Studenten haben alle Sommerferien. Viele Hörer fragen uns: Wohin ist es gut, in den Sommerferien zu reisen?"
+        },
+        {
+          "id": "h4-pc13-04",
+          "who": "haoran",
+          "zh": "我每年暑假不是在家睡觉，就是去吃包子，所以我不知道。",
+          "words": [
+            "我|wo3",
+            "每|mei3",
+            "年|nian2",
+            "暑假|shu3 jia4",
+            "不|bu4",
+            "是|shi4",
+            "在|zai4",
+            "家|jia1",
+            "睡觉|shui4 jiao4",
+            "就|jiu4",
+            "是|shi4",
+            "去|qu4",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "wo2/mei3/nian2/shu3 jia4/bu2/shi4/zai4/jia1/shui4 jiao4 , jiu4/shi4/qu4/chi1/bao1 zi5 , suo2 yi2/wo3/bu4/zhi1 dao4 .",
+          "de": "Ich schlafe jeden Sommer entweder zu Hause oder gehe Baozi essen, darum weiß ich das nicht.",
+          "lit": "Jedes Jahr in den Sommerferien schlafe ich entweder zu Hause oder gehe Baozi essen, deshalb weiß ich es nicht."
+        },
+        {
+          "id": "h4-pc13-05",
+          "who": "xinyi",
+          "zh": "今年不一样了。今年我们要跟丽娜一起去云南。",
+          "words": [
+            "今年|jin1 nian2",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "了|le5",
+            "今年|jin1 nian2",
+            "我们|wo3 men5",
+            "要|yao4",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "云南|yun2 nan2"
+          ],
+          "spoken": "jin1 nian2/bu4/yi2 yang4/le5 . jin1 nian2/wo3 men5/yao4/gen1/li4 na4/yi4 qi3/qu4/yun2 nan2 .",
+          "de": "Dieses Jahr ist es anders. Dieses Jahr fahren wir mit Lena nach Yunnan.",
+          "lit": "Dieses Jahr ist es anders geworden. Dieses Jahr wollen wir zusammen mit Lena nach Yunnan."
+        },
+        {
+          "id": "h4-pc13-06",
+          "who": "haoran",
+          "zh": "一开始我想去看海，欣怡想去山里，我们一直没有决定。",
+          "words": [
+            "一|yi1",
+            "开始|kai1 shi3",
+            "我|wo3",
+            "想|xiang3",
+            "去|qu4",
+            "看|kan4",
+            "海|hai3",
+            "欣怡|xin1 yi2",
+            "想|xiang3",
+            "去|qu4",
+            "山|shan1",
+            "里|li3",
+            "我们|wo3 men5",
+            "一直|yi4 zhi2",
+            "没有|mei2 you3",
+            "决定|jue2 ding4"
+          ],
+          "spoken": "yi4/kai1 shi2/wo2/xiang3/qu4/kan4/hai3 , xin1 yi2/xiang3/qu4/shan1/li3 , wo3 men5/yi4 zhi2/mei2 you3/jue2 ding4 .",
+          "de": "Zuerst wollte ich ans Meer und Xinyi in die Berge, wir konnten uns lange nicht entscheiden.",
+          "lit": "Am Anfang wollte ich das Meer sehen gehen, Xinyi wollte in die Berge, wir haben uns die ganze Zeit nicht entschieden."
+        },
+        {
+          "id": "h4-pc13-07",
+          "who": "xinyi",
+          "zh": "丽娜说，云南有山也有水，夏天很多地方也不太热。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "云南|yun2 nan2",
+            "有|you3",
+            "山|shan1",
+            "也|ye3",
+            "有|you3",
+            "水|shui3",
+            "夏天|xia4 tian1",
+            "很|hen3",
+            "多|duo1",
+            "地方|di4 fang5",
+            "也|ye3",
+            "不|bu4",
+            "太|tai4",
+            "热|re4"
+          ],
+          "spoken": "li4 na4/shuo1 , yun2 nan2/you3/shan1/ye2/you2/shui3 , xia4 tian1/hen3/duo1/di4 fang5/ye3/bu2/tai4/re4 .",
+          "de": "Lena sagt, Yunnan hat Berge und Wasser, und im Sommer ist es an vielen Orten nicht so heiß.",
+          "lit": "Lena sagt, Yunnan hat Berge und auch Wasser, im Sommer sind viele Orte auch nicht sehr heiß."
+        },
+        {
+          "id": "h4-pc13-08",
+          "who": "haoran",
+          "zh": "所以我们就去云南了。我休假十天，已经跟公司说好了。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "去|qu4",
+            "云南|yun2 nan2",
+            "了|le5",
+            "我|wo3",
+            "休假|xiu1 jia4",
+            "十|shi2",
+            "天|tian1",
+            "已经|yi3 jing1",
+            "跟|gen1",
+            "公司|gong1 si1",
+            "说|shuo1",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/jiu4/qu4/yun2 nan2/le5 . wo3/xiu1 jia4/shi2/tian1 , yi3 jing1/gen1/gong1 si1/shuo1/hao3/le5 .",
+          "de": "Also fahren wir nach Yunnan. Ich habe zehn Tage Urlaub, das ist mit der Firma schon abgesprochen.",
+          "lit": "Deshalb gehen wir nach Yunnan. Ich nehme zehn Tage Urlaub, mit der Firma habe ich es schon vereinbart."
+        },
+        {
+          "id": "h4-pc13-09",
+          "who": "xinyi",
+          "zh": "晓雨不跟我们去吗？",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "不|bu4",
+            "跟|gen1",
+            "我们|wo3 men5",
+            "去|qu4",
+            "吗|ma5"
+          ],
+          "spoken": "xiao2 yu3/bu4/gen1/wo3 men5/qu4/ma5 ?",
+          "de": "Kommt Xiaoyu nicht mit?",
+          "lit": "Geht Xiaoyu nicht mit uns?"
+        },
+        {
+          "id": "h4-pc13-10",
+          "who": "haoran",
+          "zh": "她要上班。她让我多拍一些照片，回来给她看。",
+          "words": [
+            "她|ta1",
+            "要|yao4",
+            "上班|shang4 ban1",
+            "她|ta1",
+            "让|rang4",
+            "我|wo3",
+            "多|duo1",
+            "拍|pai1",
+            "一些|yi4 xie1",
+            "照片|zhao4 pian4",
+            "回来|hui2 lai2",
+            "给|gei3",
+            "她|ta1",
+            "看|kan4"
+          ],
+          "spoken": "ta1/yao4/shang4 ban1 . ta1/rang4/wo3/duo1/pai1/yi4 xie1/zhao4 pian4 , hui2 lai5/gei3/ta1/kan4 .",
+          "de": "Sie muss arbeiten. Ich soll viele Fotos machen und sie ihr zeigen, wenn ich zurück bin.",
+          "lit": "Sie muss zur Arbeit. Sie lässt mich mehr Fotos machen und sie ihr nach der Rückkehr zeigen."
+        },
+        {
+          "id": "h4-pc13-11",
+          "who": "xinyi",
+          "zh": "浩然，你给大家讲一下订旅馆的事吧。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "给|gei3",
+            "大家|da4 jia1",
+            "讲|jiang3",
+            "一下|yi2 xia4",
+            "订|ding4",
+            "旅馆|lv3 guan3",
+            "的|de5",
+            "事|shi4",
+            "吧|ba5"
+          ],
+          "spoken": "hao4 ran2 , ni2/gei3/da4 jia1/jiang3/yi2 xia4/ding4/lv2 guan3/de5/shi4/ba5 .",
+          "de": "Haoran, erzähl doch allen, wie du das Hotel gebucht hast.",
+          "lit": "Haoran, erzähl allen doch kurz die Sache mit dem Hotelbuchen."
+        },
+        {
+          "id": "h4-pc13-12",
+          "who": "haoran",
+          "zh": "我在网上订了一家旅馆，又干净又便宜，一个房间一个晚上八十块。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "订|ding4",
+            "了|le5",
+            "一|yi1",
+            "家|jia1",
+            "旅馆|lv3 guan3",
+            "又|you4",
+            "干净|gan1 jing4",
+            "又|you4",
+            "便宜|pian2 yi5",
+            "一|yi1",
+            "个|ge4",
+            "房间|fang2 jian1",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "wo3/zai4/wang3 shang5/ding4/le5/yi4/jia1/lv2 guan3 , you4/gan1 jing4/you4/pian2 yi5 , yi2/ge5/fang2 jian1/yi2/ge5/wan3 shang5/ba1/shi2/kuai4 .",
+          "de": "Ich habe im Internet ein Hotel gebucht, sauber und billig, achtzig Yuan pro Zimmer und Nacht.",
+          "lit": "Ich habe im Internet ein Hotel gebucht, sowohl sauber als auch billig, ein Zimmer eine Nacht achtzig Yuan."
+        },
+        {
+          "id": "h4-pc13-13",
+          "who": "xinyi",
+          "zh": "可是他一共订了三个房间。",
+          "words": [
+            "可是|ke3 shi4",
+            "他|ta1",
+            "一共|yi2 gong4",
+            "订|ding4",
+            "了|le5",
+            "三|san1",
+            "个|ge4",
+            "房间|fang2 jian1"
+          ],
+          "spoken": "ke3 shi4/ta1/yi2 gong4/ding4/le5/san1/ge5/fang2 jian1 .",
+          "de": "Aber er hat insgesamt drei Zimmer gebucht."
+        },
+        {
+          "id": "h4-pc13-14",
+          "who": "haoran",
+          "zh": "我们不是有三个人吗？",
+          "words": [
+            "我们|wo3 men5",
+            "不|bu4",
+            "是|shi4",
+            "有|you3",
+            "三|san1",
+            "个|ge4",
+            "人|ren2",
+            "吗|ma5"
+          ],
+          "spoken": "wo3 men5/bu2/shi4/you3/san1/ge5/ren2/ma5 ?",
+          "de": "Wir sind doch drei Leute.",
+          "lit": "Haben wir nicht drei Personen?"
+        },
+        {
+          "id": "h4-pc13-15",
+          "who": "xinyi",
+          "zh": "我跟丽娜住一个房间就行了，所以我让他取消一个。",
+          "words": [
+            "我|wo3",
+            "跟|gen1",
+            "丽娜|li4 na4",
+            "住|zhu4",
+            "一|yi1",
+            "个|ge4",
+            "房间|fang2 jian1",
+            "就|jiu4",
+            "行|xing2",
+            "了|le5",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "让|rang4",
+            "他|ta1",
+            "取消|qu3 xiao1",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "wo3/gen1/li4 na4/zhu4/yi2/ge5/fang2 jian1/jiu4/xing2/le5 , suo2 yi2/wo3/rang4/ta1/qu3 xiao1/yi2/ge5 .",
+          "de": "Lena und ich nehmen ein Zimmer zusammen, darum habe ich ihm gesagt, er soll eins stornieren.",
+          "lit": "Ich und Lena wohnen in einem Zimmer, das reicht, deshalb habe ich ihn eins stornieren lassen."
+        },
+        {
+          "id": "h4-pc13-16",
+          "who": "haoran",
+          "zh": "我去取消，网上说：取消一个房间，要付五十块钱。",
+          "words": [
+            "我|wo3",
+            "去|qu4",
+            "取消|qu3 xiao1",
+            "网上|wang3 shang5",
+            "说|shuo1",
+            "取消|qu3 xiao1",
+            "一|yi1",
+            "个|ge4",
+            "房间|fang2 jian1",
+            "要|yao4",
+            "付|fu4",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "钱|qian2"
+          ],
+          "spoken": "wo3/qu4/qu3 xiao1 , wang3 shang5/shuo1 : qu3 xiao1/yi2/ge5/fang2 jian1 , yao4/fu4/wu3/shi2/kuai4/qian2 .",
+          "de": "Ich wollte stornieren, und im Netz steht: Wer ein Zimmer storniert, zahlt fünfzig Yuan.",
+          "lit": "Ich gehe stornieren, im Internet steht: Ein Zimmer stornieren, man muss fünfzig Yuan zahlen."
+        },
+        {
+          "id": "h4-pc13-17",
+          "who": "xinyi",
+          "zh": "五十块，什么都没有！",
+          "words": [
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没有|mei2 you3"
+          ],
+          "spoken": "wu3/shi2/kuai4 , shen2 me5/dou1/mei2 you3 !",
+          "de": "Fünfzig Yuan für gar nichts!",
+          "lit": "Fünfzig Yuan, und man hat nichts!"
+        },
+        {
+          "id": "h4-pc13-18",
+          "who": "haoran",
+          "zh": "所以我不取消了。三个房间，我一个人住两个。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "不|bu4",
+            "取消|qu3 xiao1",
+            "了|le5",
+            "三|san1",
+            "个|ge4",
+            "房间|fang2 jian1",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "住|zhu4",
+            "两|liang3",
+            "个|ge4"
+          ],
+          "spoken": "suo2 yi2/wo3/bu4/qu3 xiao1/le5 . san1/ge5/fang2 jian1 , wo3/yi2/ge5/ren2/zhu4/liang3/ge5 .",
+          "de": "Darum storniere ich nicht. Drei Zimmer, und ich allein nehme zwei.",
+          "lit": "Deshalb storniere ich nicht mehr. Drei Zimmer, ich allein wohne in zweien."
+        },
+        {
+          "id": "h4-pc13-19",
+          "who": "xinyi",
+          "zh": "你一个人住两个房间做什么？",
+          "words": [
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "住|zhu4",
+            "两|liang3",
+            "个|ge4",
+            "房间|fang2 jian1",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ni3/yi2/ge5/ren2/zhu4/liang3/ge5/fang2 jian1/zuo4/shen2 me5 ?",
+          "de": "Was willst du allein mit zwei Zimmern?",
+          "lit": "Wozu wohnst du allein in zwei Zimmern?"
+        },
+        {
+          "id": "h4-pc13-20",
+          "who": "haoran",
+          "zh": "一个睡觉，一个放吃的。没有花五十块，还多了一个房间！",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "睡觉|shui4 jiao4",
+            "一|yi1",
+            "个|ge4",
+            "放|fang4",
+            "吃|chi1",
+            "的|de5",
+            "没有|mei2 you3",
+            "花|hua1",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "还|hai2",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "房间|fang2 jian1"
+          ],
+          "spoken": "yi2/ge5/shui4 jiao4 , yi2/ge5/fang4/chi1/de5 . mei2 you3/hua1/wu3/shi2/kuai4 , hai2/duo1/le5/yi2/ge5/fang2 jian1 !",
+          "de": "In einem schlafe ich, in dem anderen kommt das Essen hin. Keine fünfzig Yuan ausgegeben und ein Zimmer mehr!",
+          "lit": "Eins zum Schlafen, eins zum Hinstellen von Essen. Fünfzig Yuan nicht ausgegeben, und es gibt noch ein Zimmer mehr!"
+        },
+        {
+          "id": "h4-pc13-21",
+          "who": "xinyi",
+          "zh": "还有一个问题：这家旅馆下午两点以后才能入住，可是我们的飞机上午十点就到。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "这|zhe4",
+            "家|jia1",
+            "旅馆|lv3 guan3",
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3",
+            "以后|yi3 hou4",
+            "才|cai2",
+            "能|neng2",
+            "入住|ru4 zhu4",
+            "可是|ke3 shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "飞机|fei1 ji1",
+            "上午|shang4 wu3",
+            "十|shi2",
+            "点|dian3",
+            "就|jiu4",
+            "到|dao4"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/wen4 ti2 : zhe4/jia1/lv2 guan3/xia4 wu2/liang2/dian2/yi3 hou4/cai2/neng2/ru4 zhu4 , ke3 shi4/wo3 men5/de5/fei1 ji1/shang4 wu3/shi2/dian3/jiu4/dao4 .",
+          "de": "Da ist noch ein Problem: In diesem Hotel kann man erst ab zwei Uhr nachmittags einchecken, aber unser Flug kommt schon um zehn Uhr morgens an.",
+          "lit": "Es gibt noch ein Problem: Dieses Hotel kann man erst nach zwei Uhr nachmittags beziehen, aber unser Flugzeug kommt schon um zehn Uhr vormittags an."
+        },
+        {
+          "id": "h4-pc13-22",
+          "who": "haoran",
+          "zh": "没关系，我们先去吃饭。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "我们|wo3 men5",
+            "先|xian1",
+            "去|qu4",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "mei2 guan1 xi5 , wo3 men5/xian1/qu4/chi1/fan4 .",
+          "de": "Macht nichts, dann gehen wir zuerst essen.",
+          "lit": "Macht nichts, wir gehen zuerst essen."
+        },
+        {
+          "id": "h4-pc13-23",
+          "who": "xinyi",
+          "zh": "我就知道你会这么说。好，各位听众，我们从云南回来再见！",
+          "words": [
+            "我|wo3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "会|hui4",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "好|hao3",
+            "各位|ge4 wei4",
+            "听众|ting1 zhong4",
+            "我们|wo3 men5",
+            "从|cong2",
+            "云南|yun2 nan2",
+            "回来|hui2 lai2",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "wo3/jiu4/zhi1 dao4/ni3/hui4/zhe4 me5/shuo1 . hao3 , ge4 wei4/ting1 zhong4 , wo3 men5/cong2/yun2 nan2/hui2 lai5/zai4 jian4 !",
+          "de": "Ich wusste, dass du das sagst. Gut, liebe Hörerinnen und Hörer, bis wir aus Yunnan zurück sind!",
+          "lit": "Ich wusste schon, dass du so sprechen würdest. Gut, werte Hörer, wir sehen uns wieder, wenn wir aus Yunnan zurückkommen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht Haoran sonst in den Sommerferien?",
+          "options": [
+            "Er schläft zu Hause oder isst Baozi.",
+            "Er fährt ans Meer.",
+            "Er arbeitet in der Firma."
+          ],
+          "answer": 0,
+          "at": "h4-pc13-04"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc13-06"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc13-05",
+          "at": "h4-pc13-08",
+          "q": {
+            "id": "h4-pc13-q1",
+            "zh": "他们为什么去云南？",
+            "words": [
+              "他们|ta1 men5",
+              "为什么|wei4 shen2 me5",
+              "去|qu4",
+              "云南|yun2 nan2"
+            ],
+            "spoken": "ta1 men5/wei4 shen2 me5/qu4/yun2 nan2 ?",
+            "de": "Warum fahren sie nach Yunnan?"
+          },
+          "options": [
+            {
+              "id": "h4-pc13-q1a",
+              "zh": "云南有山也有水，夏天不太热。",
+              "words": [
+                "云南|yun2 nan2",
+                "有|you3",
+                "山|shan1",
+                "也|ye3",
+                "有|you3",
+                "水|shui3",
+                "夏天|xia4 tian1",
+                "不|bu4",
+                "太|tai4",
+                "热|re4"
+              ],
+              "spoken": "yun2 nan2/you3/shan1/ye2/you2/shui3 , xia4 tian1/bu2/tai4/re4 .",
+              "de": "Yunnan hat Berge und Wasser, im Sommer ist es nicht so heiß."
+            },
+            {
+              "id": "h4-pc13-q1b",
+              "zh": "云南的旅馆很便宜。",
+              "words": [
+                "云南|yun2 nan2",
+                "的|de5",
+                "旅馆|lv3 guan3",
+                "很|hen3",
+                "便宜|pian2 yi5"
+              ],
+              "spoken": "yun2 nan2/de5/lv2 guan2/hen3/pian2 yi5 .",
+              "de": "Die Hotels in Yunnan sind billig."
+            },
+            {
+              "id": "h4-pc13-q1c",
+              "zh": "晓雨想去云南。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "想|xiang3",
+                "去|qu4",
+                "云南|yun2 nan2"
+              ],
+              "spoken": "xiao2 yu2/xiang3/qu4/yun2 nan2 .",
+              "de": "Xiaoyu will nach Yunnan."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kommt Xiaoyu nicht mit?",
+          "options": [
+            "Sie muss arbeiten.",
+            "Sie war schon in Yunnan.",
+            "Sie mag keine Reisen."
+          ],
+          "answer": 0,
+          "at": "h4-pc13-10"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc13-12",
+          "gap": 3,
+          "wrong": [
+            "出行|chu1 xing2",
+            "度假|du4 jia4"
+          ]
+        },
+        {
+          "q": "Wie viele Zimmer hat Haoran gebucht?",
+          "options": [
+            "drei",
+            "zwei",
+            "eins"
+          ],
+          "answer": 0,
+          "at": "h4-pc13-13"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc13-03",
+            "h4-pc13-12",
+            "h4-pc13-16",
+            "h4-pc13-21"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc13-15",
+          "at": "h4-pc13-18",
+          "q": {
+            "id": "h4-pc13-q2",
+            "zh": "浩然为什么不取消房间？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "取消|qu3 xiao1",
+              "房间|fang2 jian1"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/bu4/qu3 xiao1/fang2 jian1 ?",
+            "de": "Warum storniert Haoran das Zimmer nicht?"
+          },
+          "options": [
+            {
+              "id": "h4-pc13-q2a",
+              "zh": "取消要付五十块钱。",
+              "words": [
+                "取消|qu3 xiao1",
+                "要|yao4",
+                "付|fu4",
+                "五|wu3",
+                "十|shi2",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "qu3 xiao1/yao4/fu4/wu3/shi2/kuai4/qian2 .",
+              "de": "Stornieren kostet fünfzig Yuan."
+            },
+            {
+              "id": "h4-pc13-q2b",
+              "zh": "晓雨也要来。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "也|ye3",
+                "要|yao4",
+                "来|lai2"
+              ],
+              "spoken": "xiao2 yu2/ye3/yao4/lai2 .",
+              "de": "Xiaoyu kommt auch."
+            },
+            {
+              "id": "h4-pc13-q2c",
+              "zh": "丽娜想一个人住。",
+              "words": [
+                "丽娜|li4 na4",
+                "想|xiang3",
+                "一|yi1",
+                "个|ge4",
+                "人|ren2",
+                "住|zhu4"
+              ],
+              "spoken": "li4 na4/xiang3/yi2/ge5/ren2/zhu4 .",
+              "de": "Lena will allein wohnen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür will Haoran das zweite Zimmer?",
+          "options": [
+            "für das Essen",
+            "für Xiaoyu",
+            "für Lena"
+          ],
+          "answer": 0,
+          "at": "h4-pc13-20"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "暑假|shu3 jia4",
+            "旅馆|lv3 guan3",
+            "取消|qu3 xiao1",
+            "入住|ru4 zhu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }
