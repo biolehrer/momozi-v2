@@ -200,6 +200,12 @@ function runRoundCheck(r: RoundCheck, sentence: (id: string) => Sentence | undef
   return problems
 }
 
+/** Zwischenstand eines Workers: so viele seiner Runden fertig, von so vielen Runden insgesamt */
+export interface WorkerProgress {
+  done: number
+  rounds: number
+}
+
 /** Anteil eines Workers: die Runden mit Nummer i, für die i % of === index (abwechselnd, weil spätere Runden länger dauern) */
 export interface PlanShare {
   index: number
@@ -213,18 +219,34 @@ export interface PlanResults {
   results: [number, string[]][]
 }
 
-/** Prüft die Runden des Anteils `share` */
-export function planResults(files: CourseFiles, share: PlanShare = { index: 0, of: 1 }): PlanResults {
+/** Prüft die Runden des Anteils `share`; `progress` erfährt nach jeder Runde, wie viele des Anteils fertig sind und wie viele es insgesamt gibt */
+export function planResults(files: CourseFiles, share: PlanShare = { index: 0, of: 1 }, progress?: (done: number, rounds: number) => void): PlanResults {
   const c = courseIndex(files)
   const sentence = (id: string) => c.sentences.get(id)
   const { checks, rules } = roundChecks(c)
   const results: [number, string[]][] = []
+  let done = 0
   checks.forEach((r, i) => {
     if (i % share.of !== share.index) return
     const problems = runRoundCheck(r, sentence)
     if (problems.length) results.push([i, problems])
+    progress?.(++done, checks.length)
   })
   return { rounds: checks.length, rules, results }
+}
+
+/**
+ * Zwischenstand der Planung auf stderr, je zehn Prozent: Sie dauert auf vier Kernen einige Minuten, auf einem viermal so
+ * lang, und ohne Ausgabe sieht das aus wie ein hängender Lauf.
+ */
+function progressPrinter(): (done: number, rounds: number) => void {
+  let shown = 0
+  return (done, rounds) => {
+    const tenth = Math.floor((done / rounds) * 10)
+    if (tenth <= shown) return
+    shown = tenth
+    process.stderr.write(`    Satzbau in den Runden: ${tenth * 10} % von ${rounds} Runden\n`)
+  }
 }
 
 function summarize(parts: readonly PlanResults[]): { summary: string; problems: Problems } {
@@ -238,8 +260,8 @@ function summarize(parts: readonly PlanResults[]): { summary: string; problems: 
 }
 
 /** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück */
-export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
-  return summarize([planResults(files)])
+export function checkPlans(files: CourseFiles, showProgress = false): { summary: string; problems: Problems } {
+  return summarize([planResults(files, undefined, showProgress ? progressPrinter() : undefined)])
 }
 
 /**
@@ -247,14 +269,22 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
  * längste Teil der Inhaltsprüfung, und jede Runde lässt sich für sich prüfen. Gleiches Ergebnis in gleicher Reihenfolge.
  */
 export async function checkPlansParallel(files: CourseFiles, workers = Math.min(4, os.availableParallelism())): Promise<{ summary: string; problems: Problems }> {
-  if (workers <= 1) return checkPlans(files)
+  if (workers <= 1) return checkPlans(files, true)
+  const print = progressPrinter()
+  const done = new Array<number>(workers).fill(0)
   const parts = await Promise.all(
     Array.from(
       { length: workers },
       (_, index) =>
         new Promise<PlanResults>((resolve, reject) => {
           const worker = new Worker(new URL('./plan-worker.ts', import.meta.url), { workerData: { files, share: { index, of: workers } } })
-          worker.once('message', resolve)
+          // Zwischenstände ({ done, rounds }), am Ende das Ergebnis
+          worker.on('message', (m: PlanResults | WorkerProgress) => {
+            if ('done' in m) {
+              done[index] = m.done
+              print(done.reduce((a, b) => a + b, 0), m.rounds)
+            } else resolve(m)
+          })
           worker.once('error', reject)
           worker.once('exit', (code) => reject(new Error(`Worker ${index + 1} endete mit Code ${code}`)))
         }),

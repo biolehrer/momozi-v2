@@ -140,11 +140,16 @@ function splitsOf(group: string): string[][] {
 
 /**
  * Pinyin in Klammern als Lesung der Zeichen `han` lesen, Silben in Zahlenschreibweise. null, wenn der Text kein
- * Pinyin ist (deutsche Wörter, Satzzeichen, kein Tonzeichen) oder sich nicht eindeutig in genau so viele Silben
- * zerlegen lässt, wie es Zeichen sind. Erhua-r gehört zu 儿 (nǎr für 哪儿).
+ * Pinyin ist (deutsche Wörter, Satzzeichen, kein Tonzeichen außer bei einer einzelnen leichten Silbe) oder sich nicht
+ * eindeutig in genau so viele Silben zerlegen lässt, wie es Zeichen sind. Erhua-r gehört zu 儿 (nǎr für 哪儿).
  */
 export function readingOf(note: string, han: readonly string[]): string[] | null {
-  if (!/^[\p{L}\s'’-]+$/u.test(note) || !TONE_MARK.test(note)) return null
+  if (!/^[\p{L}\s'’-]+$/u.test(note)) return null
+  // eine Silbe ohne Tonzeichen hinter einem einzelnen Zeichen: leichter Ton, etwa 过 (guo), 了 (le), 吧 (ba)
+  if (!TONE_MARK.test(note)) {
+    const plain = toneless(note.trim())
+    return han.length === 1 && SYLLABLES.has(plain) ? [`${plain}5`] : null
+  }
   const groups = note.split(/[\s'’-]+/).filter(Boolean)
   let combos: string[][] = [[]]
   for (const g of groups) {

@@ -319,6 +319,12 @@ export function checkSpoken(s: Pick<Sentence, 'zh' | 'words' | 'spoken'>, words:
   syls.forEach((x, i) => {
     const next = nextOf(i)
     const t = x.said
+    // Ordnungszahl und Bruch: 第一, 三分之一, 之一 – das 一 ist Zahlwort und bleibt yī, auch vor einem 4. Ton
+    const prev = i > 0 && syls[i - 1].seg === x.seg ? syls[i - 1].ch : undefined
+    if (x.ch === '一' && (prev === '第' || prev === '之') && t !== 1) {
+      problems.push(`„一“ nach „${prev}“ ist Zahlwort (Ordnungszahl, Bruch) und bleibt im 1. Ton, gesprochen ist Ton ${t}`)
+      return
+    }
     if (t === x.cit || t === 5 || x.alt.has(t)) return
     if (x.ch === '一' && (t === 1 || (t === 2 && next?.cit === 4) || (t === 4 && !!next && [1, 2, 3].includes(next.cit)))) return
     if (x.ch === '不' && (t === 4 || (t === 2 && next?.cit === 4))) return
@@ -1037,16 +1043,45 @@ function grammarTexts(g: GrammarPoint): [string, unknown][] {
   ]
 }
 
+const HAN_RUN = /[\u3400-\u9fff]+/g
+
+/**
+ * Passt ein Verweis zum Chinesischen, neben dem er steht? „虽然 …，但是 … (Lektion {lektion:x})“ muss auf eine Karte
+ * zeigen, deren Titel oder Muster 虽然 oder 但是 nennt (oder deren Titel-Zeichen im Satz stehen). Betrachtet wird der Satz
+ * um den Verweis: vom letzten Satzende oder Verweis davor bis zum nächsten. Ohne Chinesisch im Satz („Weitere Anreden
+ * kommen in Lektion …“) lässt sich nichts abgleichen.
+ */
+export function refFitsTarget(text: string, start: number, end: number, target: { title: string; patterns?: { form: string }[] }): boolean {
+  let before = text.slice(0, start)
+  before = before.slice(Math.max(before.lastIndexOf('. '), before.lastIndexOf('; '), before.lastIndexOf('}')) + 1)
+  let after = text.slice(end)
+  const stops = [after.indexOf('. '), after.indexOf('; '), after.indexOf('{lektion:')].filter((i) => i >= 0)
+  if (stops.length) after = after.slice(0, Math.min(...stops))
+  const around = before + ' ' + after
+  const runs = around.match(HAN_RUN) ?? []
+  if (!runs.length) return true
+  const card = `${target.title} ${(target.patterns ?? []).map((p) => p.form).join(' ')}`
+  return runs.some((r) => card.includes(r)) || (target.title.match(HAN_RUN) ?? []).some((r) => around.includes(r))
+}
+
 /**
  * Verweise auf Lektionen: nur als {lektion:<Grammatik-ID>} mit einem Punkt, den eine Lektion einführt (`introduced`),
- * keine festen Nummern („Lektion 6“) und keine anderen Platzhalter
+ * keine festen Nummern („Lektion 6“) und keine anderen Platzhalter. Mit `cardOf` muss die Karte außerdem zum Chinesischen
+ * im Satz passen (`refFitsTarget`): ein Tippfehler in der ID zeigt sonst still auf eine fremde Karte.
  */
-export function checkLessonRefs(texts: readonly [string, unknown][], introduced: (grammarId: string) => boolean): Problems {
+export function checkLessonRefs(
+  texts: readonly [string, unknown][],
+  introduced: (grammarId: string) => boolean,
+  cardOf?: (grammarId: string) => { title: string; patterns?: { form: string }[] } | undefined,
+): Problems {
   const problems: Problems = []
   for (const [label, text] of texts) {
     if (typeof text !== 'string') continue
     for (const m of text.matchAll(LESSON_REF)) {
       if (!introduced(m[1])) problems.push(`${label}: ${m[0]} nennt keinen Grammatikpunkt, den eine Lektion einführt`)
+      const card = cardOf?.(m[1])
+      if (card && !refFitsTarget(text, m.index, m.index + m[0].length, card))
+        problems.push(`${label}: ${m[0]} zeigt auf „${card.title}“, das passt nicht zum Chinesischen davor oder danach`)
       // Der Platzhalter wird zur nackten Zahl: Davor steht „Lektion“ oder ein weiterer Platzhalter einer Aufzählung
       // („Lektion {lektion:a} und {lektion:b}“), sonst liest man „(6)“ statt „(Lektion 6)“.
       const before = text.slice(0, m.index)
@@ -1793,7 +1828,17 @@ export function checkCourse(input: CourseInput): CourseReport {
   for (const [id, { file }] of grammar) if (!grammarIntro.has(id)) c.one(`${file} ${id}`, 'Grammatikpunkt wird in keiner Lektion eingeführt')
   // Verweise auf Lektionen in den Grammatiktexten nur als Platzhalter {lektion:<Grammatik-ID>} (LESSON_REF): Die Nummern
   // verschieben sich, sobald eine Lektion eingeschoben wird, und feste Zahlen würden still falsch
-  for (const [id, { g, file }] of grammar) c.add(`${file} ${id}`, checkLessonRefs(grammarTexts(g), (x) => grammarIntro.has(x)))
+  for (const [id, { g, file }] of grammar) c.add(
+      `${file} ${id}`,
+      checkLessonRefs(
+        grammarTexts(g),
+        (x) => grammarIntro.has(x),
+        (x) => {
+          const t = grammar.get(x)?.g
+          return t && typeof t.title === 'string' ? { title: t.title, patterns: Array.isArray(t.patterns) ? t.patterns : [] } : undefined
+        },
+      ),
+    )
 
   if (unreviewed) notes.push(`${unreviewed} Lektion${unreviewed === 1 ? '' : 'en'} ohne Prüfvermerk, ab ${firstUnreviewed} erscheint nichts in der App`)
   for (const lv of levels) {
