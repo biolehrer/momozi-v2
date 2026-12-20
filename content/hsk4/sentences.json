@@ -46297,8 +46297,8 @@
         "词语|ci2 yu3"
       ],
       "spoken": "dao3 you2/jiao1/le5/da4 jia1/ji3/ge5/chang2 yong4/de5/yi2 zu2/ci2 yu3 .",
-      "de": "Die Reiseführerin bringt allen ein paar gängige Sätze auf Yi bei.",
-      "lit": "Die Reiseführerin hat allen ein paar häufig gebrauchte Sätze der Yi-Sprache beigebracht."
+      "de": "Die Reiseführerin bringt allen ein paar gängige Wörter auf Yi bei.",
+      "lit": "Die Reiseführerin hat allen ein paar häufig gebrauchte Wörter der Yi-Sprache beigebracht."
     },
     {
       "id": "h4-l60-s33",
@@ -55067,6 +55067,23 @@
       "lit": "Ein Verkehrspolizist ist ein Polizist, der den Verkehr verwaltet."
     },
     {
+      "id": "h4-l70-s49",
+      "zh": "交警说：骑电动车一定要戴头盔。",
+      "words": [
+        "交警|jiao1 jing3",
+        "说|shuo1",
+        "骑|qi2",
+        "电动车|dian4 dong4 che1",
+        "一定|yi2 ding4",
+        "要|yao4",
+        "戴|dai4",
+        "头盔|tou2 kui1"
+      ],
+      "spoken": "jiao1 jing3/shuo1 : qi2/dian4 dong4 che1/yi2 ding4/yao4/dai4/tou2 kui1 .",
+      "de": "Der Verkehrspolizist sagt: Auf dem E-Bike muss man unbedingt einen Helm tragen.",
+      "lit": "Der Verkehrspolizist sagt: Wer E-Bike fährt, muss unbedingt einen Helm aufsetzen."
+    },
+    {
       "id": "h4-l70-s21",
       "zh": "有问题，可以去找警察。",
       "words": [
@@ -55112,26 +55129,6 @@
       "spoken": "jiao1 jing3/kan4 le5 kan4/li4 na4/de5/che1/pai2 .",
       "de": "Der Verkehrspolizist sieht sich Lenas Kennzeichen an.",
       "lit": "Der Verkehrspolizist hat sich Lenas Fahrzeugschild angesehen."
-    },
-    {
-      "id": "h4-l70-v03",
-      "zh": "浩然很害怕，他第一次跟警察说话。",
-      "words": [
-        "浩然|hao4 ran2",
-        "很|hen3",
-        "害怕|hai4 pa4",
-        "他|ta1",
-        "第|di4",
-        "一|yi1",
-        "次|ci4",
-        "跟|gen1",
-        "警察|jing3 cha2",
-        "说话|shuo1 hua4"
-      ],
-      "spoken": "hao4 ran2/hen3/hai4 pa4 , ta1/di4/yi1/ci4/gen1/jing3 cha2/shuo1 hua4 .",
-      "de": "Haoran hat Angst, er spricht zum ersten Mal mit einem Polizisten.",
-      "lit": "Haoran hat große Angst, er spricht zum ersten Mal mit der Polizei.",
-      "of": "h4-l70-s19"
     },
     {
       "id": "h4-l70-s24",
@@ -55271,22 +55268,21 @@
       "lit": "Lena stellt das Fahrzeug schnell am Straßenrand ab."
     },
     {
-      "id": "h4-l70-v04",
-      "zh": "法律是为了每个人的安全。",
+      "id": "h4-l70-s50",
+      "zh": "丽娜每次骑车都戴头盔。",
       "words": [
-        "法律|fa3 lv4",
-        "是|shi4",
-        "为了|wei4 le5",
+        "丽娜|li4 na4",
         "每|mei3",
-        "个|ge4",
-        "人|ren2",
-        "的|de5",
-        "安全|an1 quan2"
+        "次|ci4",
+        "骑|qi2",
+        "车|che1",
+        "都|dou1",
+        "戴|dai4",
+        "头盔|tou2 kui1"
       ],
-      "spoken": "fa3 lv4/shi4/wei4 le5/mei3/ge5/ren2/de5/an1 quan2 .",
-      "de": "Gesetze sind für die Sicherheit jedes Einzelnen da.",
-      "lit": "Das Gesetz ist für die Sicherheit jedes Menschen.",
-      "of": "h4-l70-s26"
+      "spoken": "li4 na4/mei3/ci4/qi2/che1/dou1/dai4/tou2 kui1 .",
+      "de": "Lena trägt jedes Mal einen Helm, wenn sie fährt.",
+      "lit": "Lena setzt jedes Mal, wenn sie fährt, einen Helm auf."
     },
     {
       "id": "h4-l70-s31",
@@ -55433,6 +55429,26 @@
       "spoken": "cong2/na4/yi3 hou4 , dao4/le5/lu4 kou3 , li4 na4/dou1/xian1/ting2/xia4 lai5/kan4/hong2 lv4 deng1 .",
       "de": "Seitdem hält Lena an jeder Kreuzung zuerst an und schaut auf die Ampel.",
       "lit": "Von da an, wenn sie an eine Kreuzung kommt, hält Lena immer zuerst an und schaut auf die Ampel."
+    },
+    {
+      "id": "h4-l70-s51",
+      "zh": "夏天戴头盔很热，可是为了安全，还是要戴。",
+      "words": [
+        "夏天|xia4 tian1",
+        "戴|dai4",
+        "头盔|tou2 kui1",
+        "很|hen3",
+        "热|re4",
+        "可是|ke3 shi4",
+        "为了|wei4 le5",
+        "安全|an1 quan2",
+        "还是|hai2 shi5",
+        "要|yao4",
+        "戴|dai4"
+      ],
+      "spoken": "xia4 tian1/dai4/tou2 kui1/hen3/re4 , ke3 shi4/wei4 le5/an1 quan2 , hai2 shi5/yao4/dai4 .",
+      "de": "Im Sommer ist ein Helm heiß, aber der Sicherheit zuliebe trägt man ihn trotzdem.",
+      "lit": "Im Sommer ist es sehr heiß, einen Helm zu tragen, aber für die Sicherheit muss man ihn doch tragen."
     },
     {
       "id": "h4-l70-v05",
@@ -55621,6 +55637,44 @@
       "spoken": "hao4 ran2/shuo1 , qi2/dian4 dong4 che1/neng2/sheng3/yi4 dian3 r5/shi4/yi4 dian3 r5 .",
       "de": "Haoran sagt, mit dem E-Bike spart man, und jedes bisschen zählt.",
       "lit": "Haoran sagt, wenn man mit dem E-Bike ein bisschen sparen kann, ist das ein bisschen."
+    },
+    {
+      "id": "h4-l70-v03",
+      "zh": "浩然很害怕，他第一次跟警察说话。",
+      "words": [
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "害怕|hai4 pa4",
+        "他|ta1",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "跟|gen1",
+        "警察|jing3 cha2",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "hao4 ran2/hen3/hai4 pa4 , ta1/di4/yi1/ci4/gen1/jing3 cha2/shuo1 hua4 .",
+      "de": "Haoran hat Angst, er spricht zum ersten Mal mit einem Polizisten.",
+      "lit": "Haoran hat große Angst, er spricht zum ersten Mal mit der Polizei.",
+      "of": "h4-l70-s19"
+    },
+    {
+      "id": "h4-l70-v04",
+      "zh": "法律是为了每个人的安全。",
+      "words": [
+        "法律|fa3 lv4",
+        "是|shi4",
+        "为了|wei4 le5",
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "的|de5",
+        "安全|an1 quan2"
+      ],
+      "spoken": "fa3 lv4/shi4/wei4 le5/mei3/ge5/ren2/de5/an1 quan2 .",
+      "de": "Gesetze sind für die Sicherheit jedes Einzelnen da.",
+      "lit": "Das Gesetz ist für die Sicherheit jedes Menschen.",
+      "of": "h4-l70-s26"
     },
     {
       "id": "h4-l71-s01",
@@ -69970,8 +70024,8 @@
         "牛|niu2"
       ],
       "spoken": "lu4/shang5/ou2 er3/neng2/kan4/dao4/ji3/tou2/niu2 .",
-      "de": "Unterwegs sieht man ab und zu ein paar kleine Dörfer.",
-      "lit": "Unterwegs kann man gelegentlich ein paar kleine Dörfer sehen."
+      "de": "Unterwegs sieht man ab und zu ein paar Rinder.",
+      "lit": "Unterwegs kann man gelegentlich ein paar Rinder sehen."
     },
     {
       "id": "h4-l85-s44",
@@ -69991,7 +70045,7 @@
     },
     {
       "id": "h4-l85-s49",
-      "zh": "从北京到爷爷家，要五个小时左右。",
+      "zh": "从北京到爷爷家，要三个小时左右。",
       "words": [
         "从|cong2",
         "北京|bei3 jing1",
@@ -69999,14 +70053,14 @@
         "爷爷|ye2 ye5",
         "家|jia1",
         "要|yao4",
-        "五|wu3",
+        "三|san1",
         "个|ge4",
         "小时|xiao3 shi2",
         "左右|zuo3 you4"
       ],
-      "spoken": "cong2/bei3 jing1/dao4/ye2 ye5/jia1 , yao4/wu3/ge5/xiao3 shi2/zuo3 you4 .",
-      "de": "Von Peking bis zu Opas Haus braucht man etwa fünf Stunden.",
-      "lit": "Von Peking bis zu Opas Zuhause braucht man ungefähr fünf Stunden."
+      "spoken": "cong2/bei3 jing1/dao4/ye2 ye5/jia1 , yao4/san1/ge5/xiao3 shi2/zuo3 you4 .",
+      "de": "Von Peking bis zu Opas Haus braucht man etwa drei Stunden.",
+      "lit": "Von Peking bis zu Opas Zuhause braucht man ungefähr drei Stunden."
     },
     {
       "id": "h4-l85-s19",
@@ -70470,7 +70524,7 @@
     },
     {
       "id": "h4-l85-s48",
-      "zh": "弟弟笑浩然：还北京人呢，连动车站都找不到！",
+      "zh": "弟弟笑浩然：还北京人呢，连火车站都找不到！",
       "words": [
         "弟弟|di4 di5",
         "笑|xiao4",
@@ -70480,16 +70534,16 @@
         "人|ren2",
         "呢|ne5",
         "连|lian2",
-        "动车|dong4 che1",
+        "火车|huo3 che1",
         "站|zhan4",
         "都|dou1",
         "找|zhao3",
         "不|bu4",
         "到|dao4"
       ],
-      "spoken": "di4 di5/xiao4/hao4 ran2 : hai2/bei3 jing1/ren2/ne5 , lian2/dong4 che1/zhan4/dou1/zhao3/bu2/dao4 !",
+      "spoken": "di4 di5/xiao4/hao4 ran2 : hai2/bei3 jing1/ren2/ne5 , lian2/huo3 che1/zhan4/dou1/zhao3/bu2/dao4 !",
       "de": "Der kleine Bruder lacht Haoran aus: Und das will ein Pekinger sein, findet nicht mal den Bahnhof!",
-      "lit": "Der jüngere Bruder lacht über Haoran: Noch Pekinger, und findet nicht einmal den Schnellzugbahnhof!"
+      "lit": "Der jüngere Bruder lacht über Haoran: Noch Pekinger, und findet nicht einmal den Bahnhof!"
     },
     {
       "id": "h4-l85-s38",
