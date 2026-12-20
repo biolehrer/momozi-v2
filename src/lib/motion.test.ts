@@ -8,6 +8,15 @@ describe('Federn', () => {
       expect(s.ease(1)).toBe(1)
     }
   })
+  it('kommen ohne Ruck zur Ruhe: der letzte Schritt ist der kleinste', () => {
+    for (const s of [CALM, SNAPPY, BOUNCY]) {
+      const n = Math.round(s.ms / (1000 / 60))
+      const at = Array.from({ length: n + 1 }, (_, i) => s.ease(i / n))
+      const steps = at.slice(1).map((v, i) => Math.abs(v - at[i]))
+      expect(steps.at(-1)!).toBeLessThan(0.002)
+      expect(steps.at(-1)!).toBeLessThanOrEqual(steps.at(-2)!)
+    }
+  })
   it('ruhig schwingt nicht über, straff kaum, verspielt sichtbar', () => {
     const peak = (e: (p: number) => number) => Math.max(...Array.from({ length: 201 }, (_, i) => e(i / 200)))
     expect(peak(CALM.ease)).toBeLessThanOrEqual(1)

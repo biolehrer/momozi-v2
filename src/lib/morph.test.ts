@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest'
 import {
   cornerRadius,
   fitIndex,
+  insetShape,
+  restIndex,
   shapeClosed,
   follow,
   funnelContent,
@@ -166,6 +168,39 @@ describe('fitIndex (Übergabe an den Knopf)', () => {
   it('nimmt sonst das Bild, das dem Knopf am nächsten kommt', () => {
     const shapes = [0, 0.5, 0.9, 0.95, 0.9].map((c) => funnelShape(c, win, btn, 20, 18))
     expect(fitIndex(shapes, btn)).toBe(3)
+  })
+})
+
+describe('restIndex (Übergabe an das Fenster)', () => {
+  const win = { left: 20, top: 60, width: 350, height: 240 }
+  const btn = { left: 160, top: 8, width: 52, height: 36 }
+
+  it('übergibt erst, wenn die Form auch nach dem Überschwingen höchstens einen Viertelpixel neben dem Fenster liegt', () => {
+    const shapes = [1, 0.5, -0.02, 0.01, 0, 0].map((c) => funnelShape(c, win, btn, 20, 18))
+    expect(restIndex(shapes, win)).toBe(4)
+  })
+
+  it('fitIndex übergibt an den Knopf erst auf einen Viertelpixel genau', () => {
+    const shapes = [0, 0.5, 0.995, 0.9999, 1].map((c) => funnelShape(c, win, btn, 20, 18))
+    expect(fitIndex(shapes, btn)).toBe(3)
+  })
+})
+
+describe('insetShape', () => {
+  it('rückt Kanten, Breiten und Ecken um d nach innen', () => {
+    const f = funnelShape(
+      0,
+      { left: 0, top: 10, width: 100, height: 50 },
+      { left: 0, top: 0, width: 10, height: 10 },
+      20,
+      5,
+    )
+    const g = insetShape(f, 0.5)
+    expect(g.top).toBe(10.5)
+    expect(g.bottom).toBe(59.5)
+    expect(g.topWidth).toBe(99)
+    expect(g.topRadius).toBe(19.5)
+    expect(g.topX).toBe(f.topX)
   })
 })
 

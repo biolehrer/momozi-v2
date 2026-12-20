@@ -36,11 +36,23 @@ export interface Spring {
   ease: EasingFunction
 }
 
-/** Feder als Dauer und Verlauf (für Bewegungen, deren Feder vom Weg abhängt, etwa beim Satzbau) */
+/** ab diesem Anteil der Dauer schwindet der Rest der Feder, bis sie am Ende ruht (spring) */
+const SETTLE_FROM = 0.6
+
+/**
+ * Feder als Dauer und Verlauf (für Bewegungen, deren Feder vom Weg abhängt, etwa beim Satzbau). Nach `settle` ist eine
+ * Feder nur fast am Ziel (bis auf `eps`): Abgeschnitten sprang sie im letzten Bild um diesen Rest, ein sichtbares
+ * Nachrücken großer Fenster. Deshalb schwindet ihre Abweichung im letzten Teil weich auf null; sie kommt mit Tempo 0
+ * genau am Ziel an
+ */
 export function spring(response: number, bounce: number): Spring {
   const s = settle(response, bounce)
   const x = springAt(response, bounce)
-  return { ms: Math.round(s * 1000), ease: (p) => (p >= 1 ? 1 : x(p * s)) }
+  const fade = (p: number) => {
+    const u = Math.min(1, Math.max(0, (p - SETTLE_FROM) / (1 - SETTLE_FROM)))
+    return 1 - u * u * (3 - 2 * u)
+  }
+  return { ms: Math.round(s * 1000), ease: (p) => (p >= 1 ? 1 : 1 - (1 - x(p * s)) * fade(p)) }
 }
 
 /** Seiten, Fenster, Rückmeldung (in app.css: --spring-calm, --dur-calm) */
