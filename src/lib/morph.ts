@@ -187,6 +187,8 @@ export function funnelShapeFrom(
  * px/ms, `max`: höchste Dehnung, `response`/`damping`: Feder, mit der die Dehnung dem Tempo folgt.
  */
 export const INERTIA = { gain: 0.06, max: 0.15, response: 0.21, damping: 0.5 }
+/** dieselbe Trägheit, aber gerade gedämpft: Die Form wird im Lauf länger und hält ohne Zurückfedern an */
+export const INERTIA_STILL = { ...INERTIA, damping: 1 }
 
 /** Dehnung je Schritt aus der Lage der Mitte je Schritt (`dt` ms Abstand); positiv länger, negativ gestaucht */
 export function inertia(centers: number[], dt: number, o = INERTIA): number[] {
