@@ -537,6 +537,17 @@ export function tabPager(
     stage = null
   }
 
+  /**
+   * Solange die Bühne die Seite ersetzt (bis die Seiten stehen und die echte Seite gezeichnet ist), trägt das Dokument
+   * `data-paging`:
+   * Was auf einer Seite dauernd läuft (das Atmen im Lernpfad), steht dann in seiner Anfangslage wie auf ihrem Abbild
+   * und beginnt erst danach von vorn, statt beim Ankommen mitten aus der Bewegung zu springen.
+   */
+  function paging(yes: boolean) {
+    if (yes) document.documentElement.dataset.paging = ''
+    else delete document.documentElement.dataset.paging
+  }
+
   /** Bühne bereitlegen, mit frischem Abbild der offenen Seite und den gemerkten der anderen */
   function ready() {
     const app = shell()
@@ -590,6 +601,7 @@ export function tabPager(
   function reveal() {
     shown = true
     hideViews()
+    paging(true)
     if (!stage) return
     put(stage.el, 'opacity', '1')
     // fängt Tipps ab: Die echte Seite darunter ist noch die alte
@@ -808,6 +820,7 @@ export function tabPager(
     stopGlide(false)
     listen(false)
     on = false
+    paging(false)
     shown = false
     ending = false
     sliding = null
@@ -954,6 +967,7 @@ export function tabPager(
       stopGlide(false)
       listen(false)
       on = false
+      paging(false)
       clearTimeout(unprime)
       unidle(refresh)
       unhide()

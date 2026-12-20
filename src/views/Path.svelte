@@ -2564,14 +2564,22 @@
     height: calc(100% - 8px);
     box-shadow: 0 0 0 3px var(--paper);
   }
-  /* der nächste Knoten atmet: ein Lichthof in der Farbe der Einheit */
+  /* der nächste Knoten atmet: ein Lichthof in der Farbe der Einheit; ohne Animation steht er in der Anfangslage */
   .nd.current::before {
     content: '';
     position: absolute;
     inset: -9px;
     border-radius: 50%;
     background: var(--u-soft);
+    transform: scale(0.88);
+    opacity: 0.5;
     animation: breathe 2.8s ease-in-out infinite alternate;
+  }
+  /* auf der Bühne der Menüleiste (Abbild) und solange dort gewischt wird, steht er still; ist man auf der Seite
+     angekommen, atmet er von vorn (lib/tab-pager.ts, data-paging) */
+  :global(:root[data-paging]) .nd.current::before,
+  :global([data-pager]) .nd.current::before {
+    animation: none;
   }
   .nd.current.ringed::before {
     inset: -14px;
