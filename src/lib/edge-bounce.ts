@@ -51,6 +51,24 @@ function scrollsItself(el: Element, stop: Element): boolean {
   return false
 }
 
+/** Seiten der App, ohne Seiten in Fenstern und auf der Bühne der Menüleiste (lib/tab-pager.ts) */
+function pagesIn(scope: ParentNode): HTMLElement[] {
+  return [...scope.querySelectorAll<HTMLElement>('.page')].filter(
+    (p) => !p.parentElement?.closest('.page, [role="dialog"], [data-pager]'),
+  )
+}
+
+/**
+ * Seiten senkrecht um `y` px verschieben (0 = zurück); was `data-edge-hold` trägt, bleibt stehen. Für den federnden
+ * Rand und für das Gleiten der Schriftgröße (components/TextSizeSetting.svelte), das den Regler so an seiner Stelle hält.
+ */
+export function shiftPages(y: number, scope: ParentNode = document) {
+  for (const p of pagesIn(scope)) {
+    p.style.translate = y ? `0 ${y}px` : ''
+    for (const h of p.querySelectorAll<HTMLElement>('[data-edge-hold]')) h.style.translate = y ? `0 ${-y}px` : ''
+  }
+}
+
 /** `{@attach edgeBounce}` an der Fläche der App (App.svelte) */
 export function edgeBounce(shell: HTMLElement) {
   const root = document.documentElement
@@ -58,12 +76,6 @@ export function edgeBounce(shell: HTMLElement) {
 
   let offset = 0
   let anim = 0
-  function pages(): HTMLElement[] {
-    // ohne Seiten in Fenstern und auf der Bühne der Menüleiste (lib/tab-pager.ts)
-    return [...shell.querySelectorAll<HTMLElement>('.page')].filter(
-      (p) => !p.parentElement?.closest('.page, [role="dialog"], [data-pager]'),
-    )
-  }
   /** zuletzt gesetzter Versatz in ganzen Pixeln (die halten Schrift scharf) */
   let applied = 0
   function set(y: number) {
@@ -71,10 +83,7 @@ export function edgeBounce(shell: HTMLElement) {
     const r = Math.round(y)
     if (r === applied) return
     applied = r
-    for (const p of pages()) {
-      p.style.translate = r ? `0 ${r}px` : ''
-      for (const h of p.querySelectorAll<HTMLElement>('[data-edge-hold]')) h.style.translate = r ? `0 ${-r}px` : ''
-    }
+    shiftPages(r, shell)
   }
   function stop() {
     cancelAnimationFrame(anim)
@@ -87,7 +96,7 @@ export function edgeBounce(shell: HTMLElement) {
     const frame = (now: number) => {
       const t = (now - t0) / 1000
       const x = bounceAt(x0, v0, t)
-      if (root.dataset.vt || root.dataset.slide || (t > 0.1 && Math.abs(x) < 0.5)) {
+      if (root.dataset.vt || root.dataset.slide || root.dataset.resize || (t > 0.1 && Math.abs(x) < 0.5)) {
         set(0)
         anim = 0
         return
@@ -99,7 +108,7 @@ export function edgeBounce(shell: HTMLElement) {
   }
   function calm(): boolean {
     // Vollbild (Lektion, Übungsrunde) steht fest; Übersichten federn auch, wenn sie ganz auf den Bildschirm passen
-    return !still() && shell.classList.contains('nav') && !root.dataset.vt && !root.dataset.slide
+    return !still() && shell.classList.contains('nav') && !root.dataset.vt && !root.dataset.slide && !root.dataset.resize
   }
   function maxTop() {
     return se().scrollHeight - window.innerHeight
@@ -177,6 +186,13 @@ export function edgeBounce(shell: HTMLElement) {
   function onScroll() {
     const now = performance.now()
     const top = se().scrollTop
+    if (root.dataset.resize) {
+      // die Seite wächst oder schrumpft (Schriftgröße) und scrollt dabei: kein Schwung, kein Anprall
+      speed = 0
+      prevTop = top
+      prevTime = now
+      return
+    }
     const dt = now - prevTime
     const dy = top - prevTop
     // nur zusammenhängendes Auslaufen zählt; Sprünge (Seitenwechsel, gemerkte Position) nicht

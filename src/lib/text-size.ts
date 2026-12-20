@@ -79,6 +79,18 @@ export function textSizeBetween(index: number): number {
   return TEXT_SIZES[i] + (TEXT_SIZES[i + 1] - TEXT_SIZES[i]) * (f - i)
 }
 
+/**
+ * Den Regler beim Gleiten der Schrift an seiner Stelle halten. `drift`: so weit (px) wäre er bei unverändertem Scrollen
+ * gewandert, weil die Seite darüber wächst oder schrumpft. Ergebnis: wohin die Seite am Ende scrollt (`scroll`, in den
+ * Grenzen 0 bis `maxScroll`), und um wie viel sie bis dahin verschoben steht (`shift`, ganze Pixel für scharfe Schrift).
+ * Während des Gleitens scrollt nichts: Scrollen je Bild lief am iPad gegen Safaris eigene Scroll-Verankerung und den
+ * federnden Rand, die Seite sprang auf und ab. Verschieben landet im selben Bild wie die neue Schrift.
+ */
+export function holdAt(scroll: number, drift: number, maxScroll: number): { scroll: number; shift: number } {
+  const target = Math.min(Math.max(0, maxScroll), Math.max(0, scroll + drift))
+  return { scroll: target, shift: Math.round(scroll - target) || 0 }
+}
+
 /** Satz der Vorschau in den Optionen: 我学习汉语。 („Ich lerne Chinesisch.“) */
 export const PREVIEW_SENTENCE = 'h1-l15-s06'
 

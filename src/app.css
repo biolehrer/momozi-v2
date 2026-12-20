@@ -392,6 +392,12 @@ body {
   overscroll-behavior: none;
 }
 
+/* Schriftgröße gleitet (TextSizeSetting.svelte hält den Regler selbst an seiner Stelle): keine Scroll-Verankerung des
+   Browsers, sie verschöbe die Seite zusätzlich (Safari ab 26 sprang so auf und ab) */
+:root[data-resize] {
+  overflow-anchor: none;
+}
+
 /* Grundschrift 17 px in rem, damit sie mit der Schriftgröße aus den Optionen wächst (lib/text-size.ts) */
 body {
   font: 1.0625rem/1.45 var(--font);

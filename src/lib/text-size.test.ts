@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  holdAt,
   DEFAULT_TEXT_SIZE,
   LARGEST_TEXT_SIZE,
   PREVIEW_SENTENCE,
@@ -91,5 +92,22 @@ describe('Übergänge zwischen den Stufen', () => {
     expect(textSizeBetween(7)).toBe(23)
     expect(textSizeBetween(Number.NaN)).toBe(17)
     expect(rootFontSize(18)).toBe('105.88%')
+  })
+})
+
+describe('holdAt', () => {
+  it('scrollt um die Wanderung des Reglers und verschiebt die Seite bis dahin gegenläufig', () => {
+    expect(holdAt(1000, 120, 5000)).toEqual({ scroll: 1120, shift: -120 })
+    expect(holdAt(1000, -80, 5000)).toEqual({ scroll: 920, shift: 80 })
+  })
+  it('bleibt in den Grenzen des Scrollens; dort wandert der Regler mit', () => {
+    expect(holdAt(50, -200, 5000)).toEqual({ scroll: 0, shift: 50 })
+    expect(holdAt(900, 300, 1000)).toEqual({ scroll: 1000, shift: -100 })
+    expect(holdAt(0, 40, -20)).toEqual({ scroll: 0, shift: 0 })
+  })
+  it('verschiebt um ganze Pixel', () => {
+    expect(holdAt(100, 10.4, 5000).shift).toBe(-10)
+    expect(holdAt(100, 0.2, 5000).shift).toBe(0)
+    expect(Object.is(holdAt(100, 0.2, 5000).shift, -0)).toBe(false)
   })
 })
