@@ -11,29 +11,39 @@
 // Seite (Kopien der Elemente, die nichts mehr tun). Sie entsteht, sobald ein Finger die Leiste berührt (`prime`), erst
 // fast unsichtbar und mit allen Blättern übereinander, damit der Browser alles schon zeichnet. Beim Wischen ändert sich
 // auf ihr nur, wo die Blätter stehen und wie groß sie sind (transform und opacity fertig gezeichneter Ebenen): Nichts
-// wird eingefügt, neu gemalt oder aufgebaut, und der Router wechselt nicht. Chrome am Handy zeigte neue oder neu zu
-// malende Flächen sonst manchmal ein, zwei Bilder lang leer (im Dunkelmodus „schwarz“), vor allem bei schnellem
-// Wischen. Die echte Seite ist so lange unsichtbar. Erst wenn alles steht, wechselt der Reiter, unter der Bühne. Die
-// bleibt, bis die neue Seite gezeichnet ist und ihre Eingangsanimationen durch sind (dabei ist sie einen Hauch
-// durchsichtig, sonst gälte die Seite darunter als verdeckt und würde nicht gezeichnet), und liegt danach noch kurz
-// fast unsichtbar bereit, fürs nächste Wischen.
+// wird eingefügt, neu gemalt oder aufgebaut. Chrome am Handy zeigte neue oder neu zu malende Flächen sonst manchmal ein,
+// zwei Bilder lang leer (im Dunkelmodus „schwarz“), vor allem bei schnellem Wischen. Die echte Seite ist so lange
+// unsichtbar. Fahren die Seiten von selbst (nach einem Tipp oder dem Loslassen), rechnet der Pager ihre Bahn voraus
+// und lässt sie den Browser als Animation abspielen (`glidePath`): Die läuft auch weiter, während die App die neue
+// Seite aufbaut. So wechselt der Reiter schon im Auslaufen der Fahrt, unter der Bühne, und die neue Seite nimmt
+// Berührungen an, sobald sie steht. Gezeichnet wird sie, wenn die Fahrt endet, unter der Bühne (die dabei einen Hauch
+// durchsichtig ist, sonst gälte die Seite darunter als verdeckt und würde nicht gezeichnet); die Bühne geht, sobald
+// das geschehen ist und die Eingangsanimationen der Seite durch sind, oder gleich, wenn man in die Seite greift.
+// Danach liegt sie noch kurz fast unsichtbar bereit, fürs nächste Wischen.
 //
 // Abbilder: Die offene Seite wird bei der Berührung frisch abgebildet. Beim Verlassen eines Reiters bleibt sein Abbild
 // gemerkt (`remember`; nach dem Wischen ist es sein Blatt), und Reiter, die noch nie offen waren, baut die Leiste kurz
 // nach dem Start unsichtbar einmal auf (`preload`). Fehlt ein Abbild doch, bleibt sein Blatt leer.
 import { springStep } from './path/drop'
+import { LIQUID } from './liquid'
 
 /** so weit (Seitenbreiten) dürfen die Seiten über die erste und letzte hinaus mitgehen, wenn der Tropfen überläuft */
 export const PAGER_OVER = 0.06
 /** so lange (ms) wartet ein Wechsel höchstens darauf, dass der Router die neue Seite zeigt */
 const SWITCH_MS = 1200
 /**
- * so lange (ms) nach der letzten Berührung wartet der Wechsel, auch wenn alles steht: Wer gleich weiter wischt oder
- * tippt, soll nicht in den Aufbau der Seite geraten (der die App am Handy kurz anhält)
+ * so lange (ms) nach dem Loslassen wartet der Wechsel: Wer gleich weiter wischt, soll nicht in den Aufbau der Seite
+ * geraten (der die App am Handy kurz anhält). Nach einem Tipp wartet er nur auf das Auslaufen der Fahrt (`TAIL`).
  */
 const SWITCH_IDLE = 300
 /** so lange (ms) liegt neuer Inhalt der Bühne mindestens unsichtbar bereit, bevor sie die Seite ersetzt */
 const PRIME_LEAD = 90
+/**
+ * so nah (Seitenbreiten) am Ziel läuft eine Fahrt der Seiten langsam aus: Erst dann baut die App die neue Seite auf.
+ * Das hält sie am Handy kurz an; die Seiten fahren im Browser weiter, und der Tropfen ist dann gelandet. Gezeichnet
+ * wird die neue Seite erst, wenn die Seiten stehen (oder man sie berührt): Zeichnen kostet sonst Bilder der Fahrt.
+ */
+const TAIL = 0.05
 /**
  * Nach dem Wechsel bleibt die Bühne über der neuen Seite: mindestens so viele Bilder und ms (bis sie gezeichnet ist),
  * höchstens `max` ms, solange ihre Eingangsanimationen laufen (etwa der Strich unter der gewählten Station; das
@@ -89,6 +99,61 @@ export function sheetAt(width: number, f: number, trail: number, lift: number) {
 /** Tipp auf einen Reiter: Die Seiten gleiten mit dieser Feder hinüber und heben sich dabei so weit (0 bis 1) */
 export const TAP = { response: 0.5, bounce: 0.08, lift: 0.6 }
 
+/** Feder als Antwortzeit (s) und Nachschwingen (0 bis 1) */
+export type Spring = { response: number; bounce: number }
+/** Stand der Seiten: Lage `f` (Bruchteil der Reiter), nachziehender Inhalt `trail`, Anheben `lift`, je mit Tempo je s */
+export type Pose = { f: number; v: number; trail: number; vtrail: number; lift: number; vlift: number }
+/** Takt (s) der vorausberechneten Bahn einer Fahrt */
+export const GLIDE_FRAME = 1 / 60
+
+/** steht alles am Ziel `goal`, so nah, dass man den letzten Schritt nicht sieht? */
+export function settled(p: Pose, goal: number): boolean {
+  return (
+    Math.abs(goal - p.f) < 0.0005 &&
+    Math.abs(p.v) < 0.01 &&
+    Math.abs(goal - p.trail) < 0.002 &&
+    Math.abs(p.vtrail) < 0.02 &&
+    Math.abs(p.lift) < 0.002 &&
+    Math.abs(p.vlift) < 0.02
+  )
+}
+
+/**
+ * Bahn einer Fahrt der Seiten von `from` zum Reiter `goal`, ein Stand je `GLIDE_FRAME` bis alles steht (höchstens
+ * 3 s); der letzte ist genau das Ziel. Die Lage folgt der Feder `spring`; unterwegs sind die Seiten bis `lift`
+ * angehoben und setzen sich auf dem letzten Stück, der Inhalt zieht nach wie beim Wischen.
+ */
+export function glidePath(from: Pose, goal: number, spring: Spring, lift: number): Pose[] {
+  const path = [{ ...from }]
+  let p = { ...from }
+  for (let i = 0; i < 3 / GLIDE_FRAME && !settled(p, goal); i++) {
+    const a = springStep(p.f, p.v, goal, GLIDE_FRAME, spring.response, spring.bounce)
+    const t = springStep(p.trail, p.vtrail, a.x, GLIDE_FRAME, SHEET.follow.response, SHEET.follow.bounce)
+    const aim = Math.abs(goal - a.x) > 0.35 ? lift : 0
+    const l = springStep(p.lift, p.vlift, aim, GLIDE_FRAME, SHEET.lift.response, SHEET.lift.bounce)
+    p = { f: a.x, v: a.v, trail: t.x, vtrail: t.v, lift: l.x, vlift: l.v }
+    path.push(p)
+  }
+  path[path.length - 1] = { f: goal, v: 0, trail: goal, vtrail: 0, lift: 0, vlift: 0 }
+  if (path.length < 2) path.push({ ...path[0] })
+  return path
+}
+
+/** Stand der Bahn `path` nach `ms`, zwischen zwei Ständen gemittelt (so spielt der Browser sie ab) */
+export function poseAt(path: Pose[], ms: number): Pose {
+  const at = Math.max(0, ms / (GLIDE_FRAME * 1000))
+  const i = Math.min(path.length - 1, Math.floor(at))
+  const a = path[i]
+  const b = path[Math.min(path.length - 1, i + 1)]
+  const t = Math.min(1, at - i)
+  const out = { ...a }
+  for (const k of Object.keys(a) as (keyof Pose)[]) out[k] = a[k] + (b[k] - a[k]) * t
+  return out
+}
+
+/** Dauer (ms) einer Bahn */
+export const glideMs = (path: Pose[]) => (path.length - 1) * GLIDE_FRAME * 1000
+
 /**
  * Ecken eines Blatts: Kantenlänge (px im Blatt) der Masken, die beim Anheben aus den Ecken wachsen (Maßstab = Anheben).
  * So misst die Rundung am voll angehobenen, verkleinerten Blatt `SHEET.radius`.
@@ -129,14 +194,17 @@ export function coverDone(frames: number, ms: number, animating: boolean): boole
 }
 
 export interface TabPager {
-  /** Lage des Tropfens als Bruchteil der Reiter und wie weit er angehoben ist; null: er steht, die Seiten setzen sich */
-  track(at: number | null, lift?: number): void
+  /**
+   * Lage des Tropfens als Bruchteil der Reiter und wie weit er angehoben ist, `held`: am Finger (sonst landet er nach
+   * dem Loslassen); null: er steht, die Seiten setzen sich
+   */
+  track(at: number | null, lift?: number, held?: boolean): void
   /** losgelassen über Reiter `index` (oder nach dem Wischen auf ihn getippt) */
   release(index: number): void
   /** Finger auf der Leiste: Bühne mit frischem Abbild schon bereitlegen, damit sie gezeichnet ist, wenn gewischt wird */
   prime(): void
-  /** Tipp auf Reiter `index`: Die Seiten gleiten von selbst hinüber */
-  slide(index: number): void
+  /** Tipp auf Reiter `index`: Die Seiten gleiten von selbst hinüber; false, wenn das nicht geht (keine App-Fläche) */
+  slide(index: number): boolean
   /** läuft gerade ein Wischen? Dann wechselt der Reiter ohne Überblenden */
   active(): boolean
   /** Abbild der Seite merken, die gerade offen ist (vor dem Wechsel zu einem anderen Reiter) */
@@ -355,22 +423,61 @@ function fill(s: Sheet, shot: Shot | null): boolean {
   return true
 }
 
+/** Stile der Bühne für einen Stand: Grund, Schatten, Ecken, nachziehender Inhalt und je Blatt Lage und Maßstab */
+type Looks = { tint: string; shadow: string; corner: string; lag: string; sheets: string[] }
+function looks(stage: Stage, p: Pick<Pose, 'f' | 'trail' | 'lift'>): Looks {
+  const k = sheetAt(stage.width, p.f, p.trail, p.lift)
+  return {
+    tint: p.lift < 0.002 ? '0' : p.lift.toFixed(3),
+    // fast 0 statt 0: Schatten und Ecken bleiben gezeichnet
+    shadow: Math.max(0.002, Math.min(1, p.lift * 3)).toFixed(3),
+    corner: `scale(${Math.max(0.001, Math.min(1, p.lift)).toFixed(3)})`,
+    lag: `translate3d(${(k.lag / k.scale).toFixed(1)}px, 0, 0)`,
+    sheets: stage.sheets.map(
+      (s) => `translate3d(${Math.round((s.index - p.f) * k.pitch * 10) / 10}px, 0, 0) scale(${k.scale.toFixed(4)})`,
+    ),
+  }
+}
+
+/** Bahn `path` als Animationen der Bühne, die der Browser selbst abspielt (nur transform und opacity) */
+function play(stage: Stage, path: Pose[]): Animation[] {
+  const frames = path.map((p) => looks(stage, p))
+  const timing: KeyframeAnimationOptions = { duration: glideMs(path), easing: 'linear', fill: 'forwards' }
+  const run = (el: HTMLElement, key: (l: Looks) => Keyframe) => el.animate(frames.map(key), timing)
+  const anims = [run(stage.tint, (l) => ({ opacity: l.tint }))]
+  for (const s of stage.sheets) {
+    anims.push(run(s.el, (l) => ({ transform: l.sheets[s.index] })))
+    anims.push(run(s.shadow, (l) => ({ transform: l.sheets[s.index], opacity: l.shadow })))
+    anims.push(run(s.back, (l) => ({ transform: l.lag })))
+    for (const c of s.corners) anims.push(run(c, (l) => ({ transform: l.corner })))
+  }
+  return anims
+}
+
 const idle = (fn: () => void): number =>
   typeof requestIdleCallback === 'function' ? requestIdleCallback(fn, { timeout: 400 }) : Number(setTimeout(fn, 200))
 const unidle = (id: number) => (typeof cancelIdleCallback === 'function' ? cancelIdleCallback(id) : clearTimeout(id))
 
 /**
- * `current`: Reiter, den der Router gerade zeigt; `go`: zu einem Reiter wechseln, erfüllt, sobald die neue Seite steht
+ * `current`: Reiter, den der Router gerade zeigt; `go`: zu einem Reiter wechseln, erfüllt, sobald die neue Seite steht;
+ * `flying`: ist der Tropfen der Leiste noch unterwegs? Er bewegt sich mit der App und stünde still, solange sie die neue
+ * Seite aufbaut.
  */
-export function tabPager(count: number, current: () => number, go: (index: number) => Promise<void>): TabPager {
+export function tabPager(
+  count: number,
+  current: () => number,
+  go: (index: number) => Promise<void>,
+  flying: () => boolean = () => false,
+): TabPager {
   let stage: Stage | null = null
   /** seit wann (ms) der Inhalt der Bühne so ist, wie er ist: Neues braucht ein paar Bilder, bis es gezeichnet ist */
   let built = 0
   /** läuft ein Wischen (auch das Gleiten danach und das Abdecken des Wechsels)? Ersetzt die Bühne die Seite? */
   let on = false
   let shown = false
-  /** Lage des Tropfens, nachziehende Lage des Inhalts, Anheben (gefedert), Reiter der echten Seite, Ziel */
+  /** Stand der Seiten (siehe `Pose`), Ziel des Anhebens, Reiter der echten Seite, Ziel */
   let f = 0
+  let v = 0
   let trail = 0
   let vtrail = 0
   let lift = 0
@@ -384,15 +491,22 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
    * die neue Seite wird unter der Bühne gezeichnet, seit `since` (ms), seit `frames` Bildern; `waits`: ihre
    * Eingangsanimationen (was erst danach beginnt, etwa Momos Hüpfer, soll man sehen)
    */
-  let cover: { since: number; frames: number; waits: Animation[] | null } | null = null
-  /** Finger fort, Tropfen steht: Die Seiten setzen sich */
+  let cover: { since: number; frames: number; waits: Animation[] | null; hurry: boolean } | null = null
+  /** Finger fort: Die Seiten setzen sich (folgen dem landenden Tropfen oder fahren von selbst) */
   let ending = false
-  /** Tipp: Die Lage folgt einer eigenen Feder zum Ziel (sonst dem Tropfen) */
-  let sliding: { v: number } | null = null
+  /**
+   * Die Seiten fahren von selbst zum Ziel (Tipp, Loslassen): mit welcher Feder, wie weit angehoben, und wie lange (ms)
+   * nach der letzten Berührung der Reiter frühestens wechselt
+   */
+  let sliding: { spring: Spring; lift: number; idle: number } | null = null
+  /** die Fahrt, die der Browser gerade abspielt, seit `since` (ms) */
+  let glide: { path: Pose[]; anims: Animation[]; since: number } | null = null
   let frame = 0
   let last = 0
   /** letzte Berührung (Wischen, Loslassen, Tipp) */
   let touched = 0
+  /** zuletzt gemeldete Lage am Finger (für das Tempo beim Loslassen) */
+  let held = { f: 0, t: 0 }
   /** räumt die Bühne weg, wenn eine Weile nicht gewischt wurde */
   let unprime: ReturnType<typeof setTimeout> | undefined
   let refresh = 0
@@ -404,6 +518,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     const app = shell()
     return app ? [...app.querySelectorAll<HTMLElement>(VIEWS)] : []
   }
+  const pose = (): Pose => ({ f, v, trail, vtrail, lift, vlift })
+  const setPose = (p: Pose) => ({ f, v, trail, vtrail, lift, vlift } = p)
 
   function discard() {
     stage?.el.remove()
@@ -474,19 +590,43 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     hidden.clear()
   }
 
+  /**
+   * greift man in die neue Seite, solange die Bühne sie noch abdeckt, geht die Bühne, sobald die Seite gezeichnet ist
+   * (läuft sie noch aus, auch vorher; ihr letztes Stück entfällt)
+   */
+  const interrupt = (e: Event) => {
+    const t = e.target
+    if (t instanceof Element && t.closest('nav.tabbar')) return
+    if (!cover) uncover(performance.now())
+    cover!.hurry = true
+    wake()
+  }
+  function listen(yes: boolean) {
+    const opts = { capture: true, passive: true }
+    for (const type of ['pointerdown', 'wheel', 'keydown'] as const) {
+      if (yes) window.addEventListener(type, interrupt, opts)
+      else window.removeEventListener(type, interrupt, opts)
+    }
+  }
+
+  /** die neue Seite steht unter der Bühne, noch unsichtbar: Berührungen gehen schon an sie */
+  function handover() {
+    if (stage) stage.el.style.pointerEvents = 'none'
+    listen(true)
+  }
+
   /** die neue Seite zeigt sich unter der fast deckenden Bühne, damit sie gezeichnet wird */
   function uncover(now: number) {
     unhide()
-    if (stage) {
-      put(stage.el, 'opacity', SEE_THROUGH)
-      stage.el.style.pointerEvents = 'none'
-    }
-    cover = { since: now, frames: 0, waits: null }
+    if (stage) put(stage.el, 'opacity', SEE_THROUGH)
+    handover()
+    cover = { since: now, frames: 0, waits: null, hurry: false }
   }
 
   /** es wird wieder gewischt, während die Seiten sich setzen: Die Bühne deckt wieder */
   function resume() {
     cover = null
+    listen(false)
     if (!shown) return
     hideViews()
     if (!stage) return
@@ -509,67 +649,101 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
 
   function layout() {
     if (!stage) return
-    const k = sheetAt(stage.width, f, trail, lift)
-    put(stage.tint, 'opacity', lift < 0.002 ? '0' : lift.toFixed(3))
-    // fast 0 statt 0: Schatten und Ecken bleiben gezeichnet
-    const shadow = Math.max(0.002, Math.min(1, lift * 3)).toFixed(3)
-    const corner = `scale(${Math.max(0.001, Math.min(1, lift)).toFixed(3)})`
-    const lag = `translate3d(${(k.lag / k.scale).toFixed(1)}px, 0, 0)`
+    const l = looks(stage, { f, trail, lift })
+    put(stage.tint, 'opacity', l.tint)
     for (const s of stage.sheets) {
-      const x = Math.round((s.index - f) * k.pitch * 10) / 10
-      const t = `translate3d(${x}px, 0, 0) scale(${k.scale.toFixed(4)})`
-      put(s.el, 'transform', t)
-      put(s.shadow, 'transform', t)
-      put(s.shadow, 'opacity', shadow)
-      put(s.back, 'transform', lag)
-      for (const c of s.corners) put(c, 'transform', corner)
+      put(s.el, 'transform', l.sheets[s.index])
+      put(s.shadow, 'transform', l.sheets[s.index])
+      put(s.shadow, 'opacity', l.shadow)
+      put(s.back, 'transform', l.lag)
+      for (const c of s.corners) put(c, 'transform', l.corner)
     }
   }
 
-  /** ein Schritt: Federn weiter, Wechsel nachhalten, Blätter setzen */
+  /** wie weit (ms) die Fahrt ist, die der Browser abspielt */
+  const glideTime = () => {
+    const t = glide?.anims[0]?.currentTime
+    return typeof t === 'number' ? t : 0
+  }
+  /** Fahrt zum Ziel beginnen, vom jetzigen Stand aus (mit seinem Tempo) */
+  function startGlide(now: number) {
+    if (!stage || !sliding || goal === null) return
+    const path = glidePath(pose(), goal, sliding.spring, sliding.lift)
+    glide = { path, anims: play(stage, path), since: now }
+  }
+  /** Fahrt beenden: ihren Stand übernehmen (`keep`: als eigene Stile, damit nichts springt) und die Animationen fort */
+  function stopGlide(keep = true) {
+    if (!glide) return
+    if (keep) {
+      setPose(poseAt(glide.path, glideTime()))
+      layout()
+    }
+    for (const a of glide.anims) a.cancel()
+    glide = null
+  }
+
+  /** läuft die Fahrt schon langsam aus (nahe am Ziel)? */
+  const near = () => goal !== null && Math.abs(goal - f) < TAIL && Math.abs(goal - trail) < 2 * TAIL
+
+  /**
+   * darf der Router jetzt zum Ziel wechseln? Während einer Fahrt erst im Auslaufen und wenn der Tropfen gelandet ist:
+   * Die Seiten fahren im Browser weiter, während die App die neue Seite aufbaut, der Tropfen aber nicht
+   */
+  function mayswitch(now: number) {
+    if (now - touched <= (sliding?.idle ?? SWITCH_IDLE)) return false
+    return glide ? near() && !flying() : calm()
+  }
+
+  /** ein Schritt: Federn weiter (oder der Fahrt folgen), Wechsel nachhalten, Blätter setzen */
   function step(now: number) {
     const dt = Math.min(0.05, last ? Math.max(0, (now - last) / 1000) : 1 / 60)
     last = now
-    if (sliding && goal !== null) {
-      ;({ x: f, v: sliding.v } = springStep(f, sliding.v, goal, dt, TAP.response, TAP.bounce))
-      // unterwegs angehoben, auf dem letzten Stück setzen sie sich
-      liftGoal = Math.abs(goal - f) > 0.35 ? TAP.lift : 0
+    if (glide) {
+      const t = glideTime()
+      setPose(poseAt(glide.path, t))
+      if (t >= glideMs(glide.path)) stopGlide()
+    } else {
+      ;({ x: trail, v: vtrail } = springStep(trail, vtrail, f, dt, SHEET.follow.response, SHEET.follow.bounce))
+      ;({ x: lift, v: vlift } = springStep(lift, vlift, liftGoal, dt, SHEET.lift.response, SHEET.lift.bounce))
     }
-    ;({ x: trail, v: vtrail } = springStep(trail, vtrail, f, dt, SHEET.follow.response, SHEET.follow.bounce))
-    ;({ x: lift, v: vlift } = springStep(lift, vlift, liftGoal, dt, SHEET.lift.response, SHEET.lift.bounce))
     // neuer Inhalt der Bühne ersetzt die Seite erst, wenn Chrome ihn gezeichnet haben kann
     if (!shown) {
       if (now - built < PRIME_LEAD) return
       reveal()
     }
+    if (sliding && !glide && goal !== null && !settled(pose(), goal)) startGlide(now)
     if (switching) {
       const to = current()
       if (to === switching.to || now - switching.since > SWITCH_MS) {
         switching = null
         if (to >= 0) real = to
-        // ohne Abbild zeigt die Bühne nur ein leeres Blatt: dann gleich die echte Seite
-        if (ending && !stage?.sheets[real]?.shot) return finish()
-        if (ending) uncover(now)
+        if (ending && (goal === null || goal === real)) {
+          // ohne Abbild zeigt die Bühne nur ein leeres Blatt: dann gleich die echte Seite
+          if (!stage?.sheets[real]?.shot) return finish()
+          handover()
+        }
       }
     } else if (cover) {
       cover.frames++
       // nach zwei Bildern stehen die Eingangsanimationen der neuen Seite fest
       if (cover.frames === 2) cover.waits = entering()
       const busy = !cover.waits || cover.waits.some((a) => a.playState === 'running')
-      if (coverDone(cover.frames, now - cover.since, busy)) return finish()
-    } else if (ending && calm() && now - touched > SWITCH_IDLE) {
-      if (goal !== null && goal !== real) {
+      // berührt: gehen, sobald die Seite gezeichnet sein kann, auch wenn die Bühne noch ausläuft
+      if (cover.hurry ? cover.frames >= COVER.frames : !glide && coverDone(cover.frames, now - cover.since, busy))
+        return finish()
+    } else if (ending && goal !== null && goal !== real) {
+      if (mayswitch(now)) {
         switching = { to: goal, since: now }
         void go(goal).then(wake)
-      } else uncover(now)
-    }
+      }
+    } else if (ending && !glide && calm() && now - touched > SWITCH_IDLE) uncover(now)
     // was der Router unter der deckenden Bühne neu zeigt, bleibt unsichtbar, bis die Seiten stehen
     if (!cover) hideViews()
-    layout()
+    if (!glide) layout()
   }
 
   const calm = () =>
-    (!sliding || (Math.abs(f - (goal ?? f)) < 0.001 && Math.abs(sliding.v) < 0.01)) &&
+    (!sliding || (Math.abs(f - (goal ?? f)) < 0.001 && Math.abs(v) < 0.01)) &&
     Math.abs(trail - f) < 0.001 &&
     Math.abs(vtrail) < 0.01 &&
     Math.abs(lift - liftGoal) < 0.002 &&
@@ -599,11 +773,13 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     cover = null
     ending = false
     f = Math.max(-PAGER_OVER, Math.min(count - 1 + PAGER_OVER, at))
+    v = 0
     trail = f
     vtrail = 0
     lift = 0
     vlift = 0
     liftGoal = 0
+    held = { f, t: 0 }
     last = 0
   }
 
@@ -611,6 +787,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   function finish() {
     cancelAnimationFrame(frame)
     frame = 0
+    stopGlide(false)
+    listen(false)
     on = false
     shown = false
     ending = false
@@ -641,8 +819,7 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
   }
 
   return {
-    track(at, to = 0) {
-      touched = performance.now()
+    track(at, to = 0, finger = true) {
       if (at === null) {
         if (!on) return
         ending = true
@@ -651,40 +828,62 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
         wake()
         return
       }
+      // nach dem Loslassen fahren die Seiten von selbst (`release`): Der landende Tropfen zieht sie nicht mehr
+      if (!finger && sliding) return
+      const now = performance.now()
+      if (finger) touched = now
       if (!on) begin(at)
       if (!on) return
       if (cover) resume()
+      stopGlide()
       ending = false
       sliding = null
       liftGoal = to
-      f = Math.max(-PAGER_OVER, Math.min(count - 1 + PAGER_OVER, at))
+      const x = Math.max(-PAGER_OVER, Math.min(count - 1 + PAGER_OVER, at))
+      // Tempo am Finger (für das Loslassen), geglättet über die letzten Bilder
+      const gap = (now - held.t) / 1000
+      if (finger) {
+        v = held.t && gap > 0.004 && gap < 0.1 ? v * 0.5 + ((x - held.f) / gap) * 0.5 : 0
+        held = { f: x, t: now }
+      }
+      f = x
       // im selben Bild wie der Tropfen setzen (nicht erst im nächsten Takt der eigenen Schleife)
-      step(performance.now())
+      step(now)
       wake()
     },
     release(index) {
       if (!on) return
-      touched = performance.now()
+      const now = performance.now()
       goal = index
-      // Finger schon fort, Tropfen steht (ein Tipp nach dem Wischen): Die Seiten gleiten selbst hinüber
+      if (cover) resume()
+      stopGlide()
       if (ending) {
-        if (cover) resume()
-        sliding ??= { v: 0 }
-        liftGoal = TAP.lift
+        // ein Tipp, während die Seiten sich setzen: hinüber wie bei jedem Tipp, und gleich wechseln
+        sliding = { spring: TAP, lift: TAP.lift, idle: 0 }
+      } else {
+        // eben losgelassen: Die Seiten fahren mit dem Schwung des Fingers weiter, mit der Feder, mit der auch der
+        // Tropfen landet (lib/liquid.ts)
+        if (now - held.t > 100) v = 0
+        sliding = { spring: LIQUID.glide, lift: Math.max(lift, liftGoal), idle: SWITCH_IDLE }
+        ending = true
       }
+      touched = now
       wake()
     },
     slide(index) {
-      if (on) return this.release(index)
+      if (on) {
+        this.release(index)
+        return true
+      }
       touched = performance.now()
       begin(current())
-      if (!on) return
+      if (!on) return false
       ending = true
       goal = index
-      sliding = { v: 0 }
-      liftGoal = TAP.lift
+      sliding = { spring: TAP, lift: TAP.lift, idle: 0 }
       step(performance.now())
       wake()
+      return true
     },
     active: () => on,
     remember() {
@@ -734,6 +933,8 @@ export function tabPager(count: number, current: () => number, go: (index: numbe
     stop() {
       cancelAnimationFrame(frame)
       frame = 0
+      stopGlide(false)
+      listen(false)
       on = false
       clearTimeout(unprime)
       unidle(refresh)

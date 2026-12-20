@@ -27,14 +27,15 @@ export function glide(box: HTMLElement) {
  * angehobene Tropfen bedeckt (der ganze Reiter: Er wächst beim Anheben aus der kleinen Pille heraus), `frame` die sichtbare
  * Leiste, die beim Greifen nachgibt (Standard: die Hülle selbst). `track`: bekommt beim Ziehen und bis der Tropfen nach
  * dem Loslassen steht in jedem Bild seine Lage als Bruchteil der Plätze (1,5: mitten zwischen dem zweiten und dritten
- * Knopf) und wie weit er angehoben ist, danach null (Menüleiste: die Seiten gleiten mit, lib/tab-pager.ts).
+ * Knopf), wie weit er angehoben ist und ob er am Finger hängt, danach null (Menüleiste: die Seiten gleiten mit,
+ * lib/tab-pager.ts).
  */
 export function glideWith(
   chosen: string,
   pick: (el: HTMLElement) => HTMLElement | null = (el) => el,
   lens?: (el: HTMLElement) => HTMLElement | null,
   frame?: (box: HTMLElement) => HTMLElement | null,
-  track?: (at: number | null, lift?: number) => void,
+  track?: (at: number | null, lift?: number, held?: boolean) => void,
 ) {
   return (box: HTMLElement) => glideMark(box, chosen, pick, false, lens, frame, track)
 }
@@ -120,7 +121,7 @@ function glideMark(
   follow = false,
   lens?: (el: HTMLElement) => HTMLElement | null,
   frame: (box: HTMLElement) => HTMLElement | null = (b) => b,
-  track?: (at: number | null, lift?: number) => void,
+  track?: (at: number | null, lift?: number, held?: boolean) => void,
 ) {
   const mark = document.createElement('span')
   mark.className = 'seg-glide'
@@ -184,7 +185,7 @@ function glideMark(
   const report = (b: Drop) => {
     if (grab?.moved) tracking = true
     if (!tracking || laid.x.length < 2) return
-    track!(tabFraction(laid.x, b.x), Math.max(0, Math.min(1, b.lift)))
+    track!(tabFraction(laid.x, b.x), Math.max(0, Math.min(1, b.lift)), !!grab)
     if (!grab && Math.abs(b.x - drop.target.x) < 0.5 && Math.abs(b.v) < 8) stopTracking()
   }
   const stopTracking = () => {

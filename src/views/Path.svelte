@@ -1830,7 +1830,9 @@
   }
 
   /* ---------- Seite: fest wie eine App, nur die Rolle bewegt sich ---------- */
-  :global(html:has(.learn)) {
+  /* nur die echte Seite: Ihr Abbild auf der Bühne der Menüleiste (lib/tab-pager.ts) liegt tiefer und sperrte sonst
+     jede andere Seite, solange die Bühne bereitliegt */
+  :global(html:has(.shell > .learn)) {
     overflow: hidden;
   }
   /* neue Stufe: steht vom Anschlag des Einrollens nach rechts versetzt, bis sie zurückfedert (enterLevel) */
