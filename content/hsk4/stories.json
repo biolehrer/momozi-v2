@@ -9781,6 +9781,570 @@
       }
     },
     {
+      "id": "h4-st19",
+      "title": "Die Katze kauft ein",
+      "scene": "Haoran wartet am Abend vor dem 11. November auf einen günstigen Computer.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st19-01",
+          "zh": "十一月十号晚上，浩然很早就坐在了电脑前面。",
+          "words": [
+            "十|shi2",
+            "一|yi1",
+            "月|yue4",
+            "十|shi2",
+            "号|hao4",
+            "晚上|wan3 shang5",
+            "浩然|hao4 ran2",
+            "很|hen3",
+            "早|zao3",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "了|le5",
+            "电脑|dian4 nao3",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "shi2/yi1/yue4/shi2/hao4/wan3 shang5 , hao4 ran2/hen2/zao3/jiu4/zuo4/zai4/le5/dian4 nao3/qian2 mian5 .",
+          "de": "Am Abend des 10. November sitzt Haoran schon früh vor dem Computer.",
+          "lit": "Am Abend des 10. November hat sich Haoran schon sehr früh vor den Computer gesetzt."
+        },
+        {
+          "id": "h4-st19-02",
+          "zh": "他是一个购物网站的会员。十二点一到，一台新电脑就会降到三千九，平时要五千多。",
+          "words": [
+            "他|ta1",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "购物|gou4 wu4",
+            "网站|wang3 zhan4",
+            "的|de5",
+            "会员|hui4 yuan2",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "一|yi1",
+            "到|dao4",
+            "一|yi1",
+            "台|tai2",
+            "新|xin1",
+            "电脑|dian4 nao3",
+            "就|jiu4",
+            "会|hui4",
+            "降|jiang4",
+            "到|dao4",
+            "三|san1",
+            "千|qian1",
+            "九|jiu3",
+            "平时|ping2 shi2",
+            "要|yao4",
+            "五|wu3",
+            "千|qian1",
+            "多|duo1"
+          ],
+          "spoken": "ta1/shi4/yi2/ge5/gou4 wu4/wang3 zhan4/de5/hui4 yuan2 . shi2/er4/dian3/yi2/dao4 , yi4/tai2/xin1/dian4 nao3/jiu4/hui4/jiang4/dao4/san1/qian1/jiu3 , ping2 shi2/yao4/wu3/qian1/duo1 .",
+          "de": "Er ist Mitglied einer Shopping-Website. Um Punkt zwölf sinkt ein neuer Computer auf 3900 Yuan, sonst kostet er über fünftausend.",
+          "lit": "Er ist Mitglied einer Einkaufs-Website. Sobald es zwölf Uhr ist, sinkt ein neuer Computer auf dreitausendneunhundert, sonst braucht man über fünftausend."
+        },
+        {
+          "id": "h4-st19-03",
+          "zh": "可是低价的电脑只有一百台，要很快才能买到。",
+          "words": [
+            "可是|ke3 shi4",
+            "低价|di1 jia4",
+            "的|de5",
+            "电脑|dian4 nao3",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "百|bai3",
+            "台|tai2",
+            "要|yao4",
+            "很|hen3",
+            "快|kuai4",
+            "才|cai2",
+            "能|neng2",
+            "买|mai3",
+            "到|dao4"
+          ],
+          "spoken": "ke3 shi4/di1 jia4/de5/dian4 nao2/zhi2 you3/yi4/bai3/tai2 , yao4/hen3/kuai4/cai2/neng2/mai3/dao4 .",
+          "de": "Aber es gibt nur hundert Computer zum niedrigen Preis, man muss sehr schnell sein.",
+          "lit": "Aber Computer zum niedrigen Preis gibt es nur hundert, man muss sehr schnell sein, um einen zu bekommen."
+        },
+        {
+          "id": "h4-st19-04",
+          "para": true,
+          "zh": "十一点半，他的猫跳到桌子上，在电脑上躺了下来。",
+          "words": [
+            "十|shi2",
+            "一|yi1",
+            "点|dian3",
+            "半|ban4",
+            "他|ta1",
+            "的|de5",
+            "猫|mao1",
+            "跳|tiao4",
+            "到|dao4",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "躺|tang3",
+            "了|le5",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "shi2/yi1/dian3/ban4 , ta1/de5/mao1/tiao4/dao4/zhuo1 zi5/shang5 , zai4/dian4 nao3/shang5/tang3/le5/xia4 lai5 .",
+          "de": "Um halb zwölf springt seine Katze auf den Tisch und legt sich auf den Computer.",
+          "lit": "Um halb zwölf ist seine Katze auf den Tisch gesprungen und hat sich auf den Computer gelegt."
+        },
+        {
+          "id": "h4-st19-05",
+          "zh": "这是它最喜欢的地方，因为电脑上很暖和。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "它|ta1",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "的|de5",
+            "地方|di4 fang5",
+            "因为|yin1 wei4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "很|hen3",
+            "暖和|nuan3 huo5"
+          ],
+          "spoken": "zhe4/shi4/ta1/zui4/xi3 huan5/de5/di4 fang5 , yin1 wei4/dian4 nao3/shang5/hen2/nuan3 huo5 .",
+          "de": "Das ist ihr Lieblingsplatz, denn auf dem Computer ist es schön warm.",
+          "lit": "Das ist ihr liebster Ort, weil es auf dem Computer sehr warm ist."
+        },
+        {
+          "id": "h4-st19-06",
+          "zh": "浩然觉得还早，就让它睡，自己去厨房做了一包方便面。",
+          "words": [
+            "浩然|hao4 ran2",
+            "觉得|jue2 de5",
+            "还|hai2",
+            "早|zao3",
+            "就|jiu4",
+            "让|rang4",
+            "它|ta1",
+            "睡|shui4",
+            "自己|zi4 ji3",
+            "去|qu4",
+            "厨房|chu2 fang2",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "包|bao1",
+            "方便面|fang1 bian4 mian4"
+          ],
+          "spoken": "hao4 ran2/jue2 de5/hai2/zao3 , jiu4/rang4/ta1/shui4 , zi4 ji3/qu4/chu2 fang2/zuo4/le5/yi4/bao1/fang1 bian4 mian4 .",
+          "de": "Haoran findet, es ist noch früh, lässt sie schlafen und kocht sich in der Küche Instantnudeln.",
+          "lit": "Haoran findet, es ist noch früh, lässt sie schlafen und hat sich selbst in der Küche eine Packung Instantnudeln gemacht."
+        },
+        {
+          "id": "h4-st19-07",
+          "zh": "他吃完回来，已经是十二点零五分了。",
+          "words": [
+            "他|ta1",
+            "吃|chi1",
+            "完|wan2",
+            "回来|hui2 lai2",
+            "已经|yi3 jing1",
+            "是|shi4",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "零|ling2",
+            "五|wu3",
+            "分|fen1",
+            "了|le5"
+          ],
+          "spoken": "ta1/chi1/wan2/hui2 lai5 , yi3 jing1/shi4/shi2/er4/dian3/ling2/wu3/fen1/le5 .",
+          "de": "Als er aufgegessen hat und zurückkommt, ist es schon fünf nach zwölf.",
+          "lit": "Als er fertig gegessen hat und zurückkommt, ist es schon zwölf Uhr null fünf."
+        },
+        {
+          "id": "h4-st19-08",
+          "zh": "网站上写着：低价的电脑已经没有了。",
+          "words": [
+            "网站|wang3 zhan4",
+            "上|shang4",
+            "写|xie3",
+            "着|zhe5",
+            "低价|di1 jia4",
+            "的|de5",
+            "电脑|dian4 nao3",
+            "已经|yi3 jing1",
+            "没有|mei2 you3",
+            "了|le5"
+          ],
+          "spoken": "wang3 zhan4/shang5/xie3/zhe5 : di1 jia4/de5/dian4 nao2/yi3 jing1/mei2 you3/le5 .",
+          "de": "Auf der Website steht: Die günstigen Computer sind schon weg.",
+          "lit": "Auf der Website steht geschrieben: Computer zum niedrigen Preis gibt es schon nicht mehr."
+        },
+        {
+          "id": "h4-st19-09",
+          "zh": "浩然非常难过：他等了一个晚上，只晚了五分钟。",
+          "words": [
+            "浩然|hao4 ran2",
+            "非常|fei1 chang2",
+            "难过|nan2 guo4",
+            "他|ta1",
+            "等|deng3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "只|zhi3",
+            "晚|wan3",
+            "了|le5",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "hao4 ran2/fei1 chang2/nan2 guo4 : ta1/deng3/le5/yi2/ge5/wan3 shang5 , zhi2/wan3/le5/wu3/fen1 zhong1 .",
+          "de": "Haoran ist sehr traurig: Er hat den ganzen Abend gewartet und war nur fünf Minuten zu spät.",
+          "lit": "Haoran ist sehr traurig: Er hat einen ganzen Abend gewartet und ist nur fünf Minuten zu spät gekommen."
+        },
+        {
+          "id": "h4-st19-10",
+          "para": true,
+          "zh": "两天以后，有人送来了一个大盒子。",
+          "words": [
+            "两|liang3",
+            "天|tian1",
+            "以后|yi3 hou4",
+            "有|you3",
+            "人|ren2",
+            "送|song4",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "盒子|he2 zi5"
+          ],
+          "spoken": "liang3/tian1/yi3 hou4 , you3/ren2/song4/lai2/le5/yi2/ge5/da4/he2 zi5 .",
+          "de": "Zwei Tage später bringt jemand eine große Schachtel.",
+          "lit": "Zwei Tage später hat jemand eine große Schachtel hergebracht."
+        },
+        {
+          "id": "h4-st19-11",
+          "zh": "浩然打开一看，里面是一张给猫睡觉的小床。",
+          "words": [
+            "浩然|hao4 ran2",
+            "打开|da3 kai1",
+            "一|yi1",
+            "看|kan4",
+            "里面|li3 mian4",
+            "是|shi4",
+            "一|yi1",
+            "张|zhang1",
+            "给|gei3",
+            "猫|mao1",
+            "睡觉|shui4 jiao4",
+            "的|de5",
+            "小|xiao3",
+            "床|chuang2"
+          ],
+          "spoken": "hao4 ran2/da3 kai1/yi2/kan4 , li3 mian5/shi4/yi4/zhang1/gei3/mao1/shui4 jiao4/de5/xiao3/chuang2 .",
+          "de": "Haoran macht sie auf: Darin ist ein kleines Bett für die Katze.",
+          "lit": "Haoran öffnet und schaut, darin ist ein kleines Bett, in dem die Katze schlafen kann."
+        },
+        {
+          "id": "h4-st19-12",
+          "zh": "他上网一看，原来十二点的时候，猫在电脑上动了几下。",
+          "words": [
+            "他|ta1",
+            "上网|shang4 wang3",
+            "一|yi1",
+            "看|kan4",
+            "原来|yuan2 lai2",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "猫|mao1",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "动|dong4",
+            "了|le5",
+            "几|ji3",
+            "下|xia4"
+          ],
+          "spoken": "ta1/shang4 wang3/yi2/kan4 , yuan2 lai2/shi2/er4/dian3/de5/shi2 hou5 , mao1/zai4/dian4 nao3/shang5/dong4/le5/ji3/xia4 .",
+          "de": "Er schaut im Internet nach: Um zwölf hat sich die Katze auf dem Computer ein paarmal bewegt.",
+          "lit": "Er geht ins Internet und schaut, es zeigt sich, um zwölf Uhr hat sich die Katze auf dem Computer ein paarmal bewegt."
+        },
+        {
+          "id": "h4-st19-13",
+          "zh": "这张小床也打折，价钱降了一半，是猫自己买的。",
+          "words": [
+            "这|zhe4",
+            "张|zhang1",
+            "小|xiao3",
+            "床|chuang2",
+            "也|ye3",
+            "打折|da3 zhe2",
+            "价钱|jia4 qian2",
+            "降|jiang4",
+            "了|le5",
+            "一半|yi2 ban4",
+            "是|shi4",
+            "猫|mao1",
+            "自己|zi4 ji3",
+            "买|mai3",
+            "的|de5"
+          ],
+          "spoken": "zhe4/zhang1/xiao3/chuang2/ye2/da3 zhe2 , jia4 qian2/jiang4/le5/yi2 ban4 , shi4/mao1/zi4 ji2/mai3/de5 .",
+          "de": "Das kleine Bett war auch reduziert, um die Hälfte billiger, und die Katze hat es selbst gekauft.",
+          "lit": "Dieses kleine Bett ist auch reduziert, der Preis ist um die Hälfte gesunken, die Katze hat es selbst gekauft."
+        },
+        {
+          "id": "h4-st19-14",
+          "para": true,
+          "zh": "猫马上躺了进去。从那天起，它不在电脑上睡觉了。",
+          "words": [
+            "猫|mao1",
+            "马上|ma3 shang4",
+            "躺|tang3",
+            "了|le5",
+            "进去|jin4 qu4",
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "起|qi3",
+            "它|ta1",
+            "不|bu4",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "睡觉|shui4 jiao4",
+            "了|le5"
+          ],
+          "spoken": "mao1/ma3 shang4/tang3/le5/jin4 qu5 . cong2/na4/tian1/qi3 , ta1/bu2/zai4/dian4 nao3/shang5/shui4 jiao4/le5 .",
+          "de": "Die Katze legt sich sofort hinein. Seit diesem Tag schläft sie nicht mehr auf dem Computer.",
+          "lit": "Die Katze hat sich sofort hineingelegt. Von jenem Tag an schläft sie nicht mehr auf dem Computer."
+        },
+        {
+          "id": "h4-st19-15",
+          "zh": "浩然说，他家最会网购的不是他，而是他的猫。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "他|ta1",
+            "家|jia1",
+            "最|zui4",
+            "会|hui4",
+            "网购|wang3 gou4",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "他|ta1",
+            "而|er2",
+            "是|shi4",
+            "他|ta1",
+            "的|de5",
+            "猫|mao1"
+          ],
+          "spoken": "hao4 ran2/shuo1 , ta1/jia1/zui4/hui4/wang3 gou4/de5/bu2/shi4/ta1 , er2/shi4/ta1/de5/mao1 .",
+          "de": "Haoran sagt, wer bei ihm zu Hause am besten online einkauft, ist nicht er, sondern seine Katze.",
+          "lit": "Haoran sagt, der in seinem Haus, der am besten online einkaufen kann, ist nicht er, sondern seine Katze."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was will Haoran um Mitternacht kaufen?",
+          "options": [
+            "einen neuen Computer",
+            "ein Bett für die Katze",
+            "Instantnudeln"
+          ],
+          "answer": 0,
+          "at": "h4-st19-02"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st19-02",
+          "gap": 7,
+          "wrong": [
+            "商品|shang1 pin3",
+            "价钱|jia4 qian2"
+          ]
+        },
+        {
+          "q": "Warum muss Haoran schnell sein?",
+          "options": [
+            "Es gibt nur hundert Computer zum niedrigen Preis.",
+            "Die Website schließt um eins.",
+            "Seine Katze will schlafen."
+          ],
+          "answer": 0,
+          "at": "h4-st19-03"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st19-04",
+          "at": "h4-st19-09",
+          "q": {
+            "id": "h4-st19-q1",
+            "zh": "浩然回来的时候是几点？",
+            "words": [
+              "浩然|hao4 ran2",
+              "回来|hui2 lai2",
+              "的|de5",
+              "时候|shi2 hou5",
+              "是|shi4",
+              "几|ji3",
+              "点|dian3"
+            ],
+            "spoken": "hao4 ran2/hui2 lai5/de5/shi2 hou5/shi4/ji2/dian3 ?",
+            "de": "Wie spät ist es, als Haoran zurückkommt?"
+          },
+          "options": [
+            {
+              "id": "h4-st19-q1a",
+              "zh": "十二点零五分。",
+              "words": [
+                "十|shi2",
+                "二|er4",
+                "点|dian3",
+                "零|ling2",
+                "五|wu3",
+                "分|fen1"
+              ],
+              "spoken": "shi2/er4/dian3/ling2/wu3/fen1 .",
+              "de": "Fünf nach zwölf."
+            },
+            {
+              "id": "h4-st19-q1b",
+              "zh": "十一点半。",
+              "words": [
+                "十|shi2",
+                "一|yi1",
+                "点|dian3",
+                "半|ban4"
+              ],
+              "spoken": "shi2/yi1/dian3/ban4 .",
+              "de": "Halb zwölf."
+            },
+            {
+              "id": "h4-st19-q1c",
+              "zh": "十二点。",
+              "words": [
+                "十|shi2",
+                "二|er4",
+                "点|dian3"
+              ],
+              "spoken": "shi2/er4/dian3 .",
+              "de": "Zwölf Uhr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist Haoran traurig?",
+          "options": [
+            "Er war nur fünf Minuten zu spät.",
+            "Der Computer ist zu teuer.",
+            "Die Katze ist krank."
+          ],
+          "answer": 0,
+          "at": "h4-st19-09"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st19-10",
+            "h4-st19-11",
+            "h4-st19-12"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st19-10",
+          "at": "h4-st19-13",
+          "q": {
+            "id": "h4-st19-q2",
+            "zh": "这张小床是谁买的？",
+            "words": [
+              "这|zhe4",
+              "张|zhang1",
+              "小|xiao3",
+              "床|chuang2",
+              "是|shi4",
+              "谁|shei2",
+              "买|mai3",
+              "的|de5"
+            ],
+            "spoken": "zhe4/zhang1/xiao3/chuang2/shi4/shei2/mai3/de5 ?",
+            "de": "Wer hat das kleine Bett gekauft?"
+          },
+          "options": [
+            {
+              "id": "h4-st19-q2a",
+              "zh": "猫自己。",
+              "words": [
+                "猫|mao1",
+                "自己|zi4 ji3"
+              ],
+              "spoken": "mao1/zi4 ji3 .",
+              "de": "Die Katze selbst."
+            },
+            {
+              "id": "h4-st19-q2b",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            },
+            {
+              "id": "h4-st19-q2c",
+              "zh": "浩然的妈妈。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "hao4 ran2/de5/ma1 ma5 .",
+              "de": "Haorans Mutter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo schläft die Katze jetzt?",
+          "options": [
+            "in dem kleinen Bett",
+            "auf dem Computer",
+            "in Haorans Bett"
+          ],
+          "answer": 0,
+          "at": "h4-st19-14"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "会员|hui4 yuan2",
+            "低价|di1 jia4",
+            "降|jiang4",
+            "打折|da3 zhe2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",

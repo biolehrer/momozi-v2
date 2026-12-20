@@ -13388,6 +13388,705 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-pc19",
+      "title": "Wieder heißes Wasser",
+      "scene": "Xinyi in Hamburg und Haoran in Peking sprechen im Podcast über Lenas Erkältung.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc19-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。我在汉堡，这儿是中午一点。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "这儿|zhe4 r5",
+            "是|shi4",
+            "中午|zhong1 wu3",
+            "一|yi1",
+            "点|dian3"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . wo3/zai4/han4 bao3 , zhe4 r5/shi4/zhong1 wu3/yi1/dian3 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Ich bin in Hamburg, hier ist es ein Uhr mittags.",
+          "lit": "Hallo alle, ich bin Xinyi. Ich bin in Hamburg, hier ist es ein Uhr mittags."
+        },
+        {
+          "id": "h4-pc19-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天丽娜本来也要来，可是她感冒了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "丽娜|li4 na4",
+            "本来|ben3 lai2",
+            "也|ye3",
+            "要|yao4",
+            "来|lai2",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "感冒|gan3 mao4",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/li4 na4/ben3 lai2/ye3/yao4/lai2 , ke3 shi4/ta1/gan3 mao4/le5 .",
+          "de": "Ich bin Haoran. Eigentlich wollte Lena heute auch dabei sein, aber sie ist erkältet.",
+          "lit": "Ich bin Haoran. Heute sollte Lena eigentlich auch kommen, aber sie hat sich erkältet."
+        },
+        {
+          "id": "h4-pc19-03",
+          "who": "xinyi",
+          "zh": "我听说她发烧了，体温很高，还头痛。",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "她|ta1",
+            "发烧|fa1 shao1",
+            "了|le5",
+            "体温|ti3 wen1",
+            "很|hen3",
+            "高|gao1",
+            "还|hai2",
+            "头痛|tou2 tong4"
+          ],
+          "spoken": "wo3/ting1 shuo1/ta1/fa1 shao1/le5 , ti3 wen1/hen3/gao1 , hai2/tou2 tong4 .",
+          "de": "Ich habe gehört, sie hat Fieber, eine hohe Temperatur und auch noch Kopfschmerzen.",
+          "lit": "Ich habe gehört, sie hat Fieber bekommen, die Körpertemperatur ist hoch, außerdem hat sie Kopfschmerzen."
+        },
+        {
+          "id": "h4-pc19-04",
+          "who": "haoran",
+          "zh": "对。她咳嗽得很厉害，每天躺在床上看电视剧，一天用两包纸巾。",
+          "words": [
+            "对|dui4",
+            "她|ta1",
+            "咳嗽|ke2 sou5",
+            "得|de5",
+            "很|hen3",
+            "厉害|li4 hai5",
+            "每|mei3",
+            "天|tian1",
+            "躺|tang3",
+            "在|zai4",
+            "床|chuang2",
+            "上|shang4",
+            "看|kan4",
+            "电视剧|dian4 shi4 ju4",
+            "一|yi1",
+            "天|tian1",
+            "用|yong4",
+            "两|liang3",
+            "包|bao1",
+            "纸巾|zhi3 jin1"
+          ],
+          "spoken": "dui4 . ta1/ke2 sou5/de5/hen3/li4 hai5 , mei3/tian1/tang3/zai4/chuang2/shang5/kan4/dian4 shi4 ju4 , yi4/tian1/yong4/liang3/bao1/zhi3 jin1 .",
+          "de": "Ja. Sie hustet stark, liegt jeden Tag im Bett, schaut Serien und braucht zwei Packungen Taschentücher am Tag.",
+          "lit": "Richtig. Sie hustet sehr heftig, liegt jeden Tag im Bett und schaut Fernsehserien, an einem Tag benutzt sie zwei Packungen Papiertaschentücher."
+        },
+        {
+          "id": "h4-pc19-05",
+          "who": "xinyi",
+          "zh": "我妈妈每天晚上都给她送一碗汤。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "给|gei3",
+            "她|ta1",
+            "送|song4",
+            "一|yi1",
+            "碗|wan3",
+            "汤|tang1"
+          ],
+          "spoken": "wo3/ma1 ma5/mei3/tian1/wan3 shang5/dou1/gei3/ta1/song4/yi4/wan3/tang1 .",
+          "de": "Meine Mutter bringt ihr jeden Abend eine Schüssel Suppe."
+        },
+        {
+          "id": "h4-pc19-06",
+          "who": "haoran",
+          "zh": "我昨天晚上也去看她了，给她带了包子，还有十包纸巾，是打折的。",
+          "words": [
+            "我|wo3",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "也|ye3",
+            "去|qu4",
+            "看|kan4",
+            "她|ta1",
+            "了|le5",
+            "给|gei3",
+            "她|ta1",
+            "带|dai4",
+            "了|le5",
+            "包子|bao1 zi5",
+            "还|hai2",
+            "有|you3",
+            "十|shi2",
+            "包|bao1",
+            "纸巾|zhi3 jin1",
+            "是|shi4",
+            "打折|da3 zhe2",
+            "的|de5"
+          ],
+          "spoken": "wo3/zuo2 tian1/wan3 shang5/ye3/qu4/kan4/ta1/le5 , gei3/ta1/dai4/le5/bao1 zi5 , hai2/you3/shi2/bao1/zhi3 jin1 , shi4/da3 zhe2/de5 .",
+          "de": "Ich war gestern Abend auch bei ihr und habe ihr Baozi mitgebracht und zehn Packungen Taschentücher, im Angebot.",
+          "lit": "Ich bin gestern Abend auch hingegangen, sie besuchen, habe ihr Baozi mitgebracht, außerdem zehn Packungen Papiertaschentücher, sie waren reduziert."
+        },
+        {
+          "id": "h4-pc19-07",
+          "who": "xinyi",
+          "zh": "你给了她什么好办法？",
+          "words": [
+            "你|ni3",
+            "给|gei3",
+            "了|le5",
+            "她|ta1",
+            "什么|shen2 me5",
+            "好|hao3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "ni2/gei3/le5/ta1/shen2 me5/hao3/ban4 fa3 ?",
+          "de": "Und was hast du ihr Gutes geraten?",
+          "lit": "Was für eine gute Methode hast du ihr gegeben?"
+        },
+        {
+          "id": "h4-pc19-08",
+          "who": "haoran",
+          "zh": "我说，多喝热水。",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "wo3/shuo1 , duo1/he1/re4/shui3 .",
+          "de": "Ich habe gesagt: viel heißes Wasser trinken."
+        },
+        {
+          "id": "h4-pc19-09",
+          "who": "xinyi",
+          "zh": "又是热水！浩然，你每次都这么说。上个星期，我们问了大家：感冒了怎么办？",
+          "words": [
+            "又|you4",
+            "是|shi4",
+            "热|re4",
+            "水|shui3",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "问|wen4",
+            "了|le5",
+            "大家|da4 jia1",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "you4/shi4/re4/shui3 ! hao4 ran2 , ni2/mei3/ci4/dou1/zhe4 me5/shuo1 . shang4/ge5/xing1 qi1 , wo3 men5/wen4/le5/da4 jia1 : gan3 mao4/le5/zen3 me5 ban4 ?",
+          "de": "Schon wieder heißes Wasser! Haoran, das sagst du jedes Mal. Letzte Woche haben wir euch gefragt: Was macht man bei einer Erkältung?",
+          "lit": "Schon wieder heißes Wasser! Haoran, du sagst jedes Mal so. Letzte Woche haben wir alle gefragt: Was tun, wenn man erkältet ist?"
+        },
+        {
+          "id": "h4-pc19-10",
+          "who": "haoran",
+          "zh": "我们收到了一百多条消息。百分之八十都说：多喝热水。",
+          "words": [
+            "我们|wo3 men5",
+            "收到|shou1 dao4",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "条|tiao2",
+            "消息|xiao1 xi5",
+            "百|bai3",
+            "分|fen1",
+            "之|zhi1",
+            "八|ba1",
+            "十|shi2",
+            "都|dou1",
+            "说|shuo1",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "wo3 men5/shou1 dao4/le5/yi4/bai3/duo1/tiao2/xiao1 xi5 . bai3/fen1/zhi1/ba1/shi2/dou1/shuo1 : duo1/he1/re4/shui3 .",
+          "de": "Wir haben über hundert Nachrichten bekommen. Achtzig Prozent schreiben: viel heißes Wasser trinken.",
+          "lit": "Wir haben über hundert Nachrichten bekommen. Achtzig Prozent sagen alle: Viel heißes Wasser trinken."
+        },
+        {
+          "id": "h4-pc19-11",
+          "who": "xinyi",
+          "zh": "就是说，我们的听众都跟浩然一样。",
+          "words": [
+            "就是|jiu4 shi4",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "都|dou1",
+            "跟|gen1",
+            "浩然|hao4 ran2",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "jiu4 shi4/shuo1 , wo3 men5/de5/ting1 zhong4/dou1/gen1/hao4 ran2/yi2 yang4 .",
+          "de": "Das heißt, unsere Hörer sind alle wie Haoran."
+        },
+        {
+          "id": "h4-pc19-12",
+          "who": "haoran",
+          "zh": "对！所以我说得对。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4"
+          ],
+          "spoken": "dui4 ! suo2 yi2/wo3/shuo1/de5/dui4 .",
+          "de": "Genau! Also habe ich recht.",
+          "lit": "Richtig! Also habe ich richtig gesagt."
+        },
+        {
+          "id": "h4-pc19-13",
+          "who": "xinyi",
+          "zh": "还有一条是保罗写的。保罗是医生，他说：多喝水，多休息，别听浩然的。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "是|shi4",
+            "保罗|bao3 luo2",
+            "写|xie3",
+            "的|de5",
+            "保罗|bao3 luo2",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "他|ta1",
+            "说|shuo1",
+            "多|duo1",
+            "喝|he1",
+            "水|shui3",
+            "多|duo1",
+            "休息|xiu1 xi5",
+            "别|bie2",
+            "听|ting1",
+            "浩然|hao4 ran2",
+            "的|de5"
+          ],
+          "spoken": "hai2/you3/yi4/tiao2/shi4/bao3 luo2/xie3/de5 . bao3 luo2/shi4/yi1 sheng1 , ta1/shuo1 : duo1/he1/shui3 , duo1/xiu1 xi5 , bie2/ting1/hao4 ran2/de5 .",
+          "de": "Eine Nachricht kommt von Paul. Paul ist Arzt, und er schreibt: viel trinken, viel ausruhen, nicht auf Haoran hören.",
+          "lit": "Außerdem gibt es eine, die Paul geschrieben hat. Paul ist Arzt, er sagt: Viel Wasser trinken, viel ausruhen, nicht auf Haoran hören."
+        },
+        {
+          "id": "h4-pc19-14",
+          "who": "haoran",
+          "zh": "保罗也说喝水，这跟我说的差不多。",
+          "words": [
+            "保罗|bao3 luo2",
+            "也|ye3",
+            "说|shuo1",
+            "喝|he1",
+            "水|shui3",
+            "这|zhe4",
+            "跟|gen1",
+            "我|wo3",
+            "说|shuo1",
+            "的|de5",
+            "差不多|cha4 bu5 duo1"
+          ],
+          "spoken": "bao3 luo2/ye3/shuo1/he1/shui3 , zhe4/gen1/wo3/shuo1/de5/cha4 bu5 duo1 .",
+          "de": "Paul sagt auch Wasser trinken, das ist fast dasselbe wie bei mir.",
+          "lit": "Paul sagt auch Wasser trinken, das ist ungefähr gleich wie das, was ich gesagt habe."
+        },
+        {
+          "id": "h4-pc19-15",
+          "who": "xinyi",
+          "zh": "不一样。保罗说的是多休息。你昨天在丽娜那儿坐了多长时间？",
+          "words": [
+            "不|bu4",
+            "一样|yi2 yang4",
+            "保罗|bao3 luo2",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "多|duo1",
+            "休息|xiu1 xi5",
+            "你|ni3",
+            "昨天|zuo2 tian1",
+            "在|zai4",
+            "丽娜|li4 na4",
+            "那儿|na4 r5",
+            "坐|zuo4",
+            "了|le5",
+            "多|duo1",
+            "长|chang2",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "bu4/yi2 yang4 . bao3 luo2/shuo1/de5/shi4/duo1/xiu1 xi5 . ni3/zuo2 tian1/zai4/li4 na4/na4 r5/zuo4/le5/duo1/chang2/shi2 jian1 ?",
+          "de": "Nicht dasselbe. Paul sagt: viel ausruhen. Wie lange warst du gestern bei Lena?",
+          "lit": "Nicht gleich. Was Paul sagt, ist viel ausruhen. Wie lange hast du gestern bei Lena gesessen?"
+        },
+        {
+          "id": "h4-pc19-16",
+          "who": "haoran",
+          "zh": "我是去照顾她的。我给她倒水，还陪她看了一晚上电视剧。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "去|qu4",
+            "照顾|zhao4 gu4",
+            "她|ta1",
+            "的|de5",
+            "我|wo3",
+            "给|gei3",
+            "她|ta1",
+            "倒|dao4",
+            "水|shui3",
+            "还|hai2",
+            "陪|pei2",
+            "她|ta1",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "晚上|wan3 shang5",
+            "电视剧|dian4 shi4 ju4"
+          ],
+          "spoken": "wo3/shi4/qu4/zhao4 gu4/ta1/de5 . wo2/gei3/ta1/dao4/shui3 , hai2/pei2/ta1/kan4/le5/yi4/wan3 shang5/dian4 shi4 ju4 .",
+          "de": "Ich war da, um mich um sie zu kümmern. Ich habe ihr Wasser eingegossen und mit ihr den ganzen Abend Serie geschaut.",
+          "lit": "Ich bin hingegangen, um mich um sie zu kümmern. Ich habe ihr Wasser eingegossen und sie außerdem einen ganzen Abend beim Serienschauen begleitet."
+        },
+        {
+          "id": "h4-pc19-17",
+          "who": "xinyi",
+          "zh": "一晚上？浩然，你今天的声音也不太对。",
+          "words": [
+            "一|yi1",
+            "晚上|wan3 shang5",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "也|ye3",
+            "不|bu4",
+            "太|tai4",
+            "对|dui4"
+          ],
+          "spoken": "yi4/wan3 shang5 ? hao4 ran2 , ni3/jin1 tian1/de5/sheng1 yin1/ye3/bu2/tai4/dui4 .",
+          "de": "Den ganzen Abend? Haoran, deine Stimme klingt heute auch nicht ganz richtig.",
+          "lit": "Einen ganzen Abend? Haoran, deine Stimme ist heute auch nicht ganz richtig."
+        },
+        {
+          "id": "h4-pc19-18",
+          "who": "haoran",
+          "zh": "没事，我很好……咳，咳。",
+          "words": [
+            "没事|mei2 shi4",
+            "我|wo3",
+            "很|hen3",
+            "好|hao3",
+            "咳|ke2",
+            "咳|ke2"
+          ],
+          "spoken": "mei2 shi4 , wo2/hen2/hao3/ke2 , ke2 .",
+          "de": "Alles gut, mir geht es prima … hust, hust.",
+          "lit": "Nichts los, mir geht es sehr gut … hust, hust."
+        },
+        {
+          "id": "h4-pc19-19",
+          "who": "xinyi",
+          "zh": "你也感冒了吧？让你休息你就休息。我们先暂停一下，你去喝水。",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "吧|ba5",
+            "让|rang4",
+            "你|ni3",
+            "休息|xiu1 xi5",
+            "你|ni3",
+            "就|jiu4",
+            "休息|xiu1 xi5",
+            "我们|wo3 men5",
+            "先|xian1",
+            "暂停|zan4 ting2",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "去|qu4",
+            "喝|he1",
+            "水|shui3"
+          ],
+          "spoken": "ni2/ye2/gan3 mao4/le5/ba5 ? rang4/ni3/xiu1 xi5/ni3/jiu4/xiu1 xi5 . wo3 men5/xian1/zan4 ting2/yi2 xia4 , ni3/qu4/he1/shui3 .",
+          "de": "Du bist auch erkältet, oder? Wenn ich sage, ruh dich aus, dann ruhst du dich aus. Wir machen kurz Pause, und du trinkst etwas.",
+          "lit": "Du hast dich auch erkältet, nicht wahr? Wenn man dir sagt, ruh dich aus, dann ruh dich aus. Wir pausieren zuerst kurz, du gehst Wasser trinken."
+        },
+        {
+          "id": "h4-pc19-20",
+          "who": "haoran",
+          "zh": "好。热水。",
+          "words": [
+            "好|hao3",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "hao3 . re4/shui3 .",
+          "de": "Gut. Heißes Wasser."
+        },
+        {
+          "id": "h4-pc19-21",
+          "who": "xinyi",
+          "zh": "……各位，浩然也感冒了。我们下个星期见。",
+          "words": [
+            "各位|ge4 wei4",
+            "浩然|hao4 ran2",
+            "也|ye3",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "我们|wo3 men5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "见|jian4"
+          ],
+          "spoken": "ge4 wei4 , hao4 ran2/ye2/gan3 mao4/le5 . wo3 men5/xia4/ge5/xing1 qi1/jian4 .",
+          "de": "… Liebe Leute, Haoran ist auch erkältet. Bis nächste Woche.",
+          "lit": "… Alle zusammen, Haoran hat sich auch erkältet. Wir sehen uns nächste Woche."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Lena nicht in der Sendung?",
+          "options": [
+            "Sie ist erkältet.",
+            "Sie muss arbeiten.",
+            "Sie ist in Hamburg."
+          ],
+          "answer": 0,
+          "at": "h4-pc19-02"
+        },
+        {
+          "q": "Was macht Lena den ganzen Tag?",
+          "options": [
+            "Sie liegt im Bett und schaut Serien.",
+            "Sie lernt in der Bibliothek.",
+            "Sie spielt Badminton."
+          ],
+          "answer": 0,
+          "at": "h4-pc19-04"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc19-05",
+            "h4-pc19-08",
+            "h4-pc19-11",
+            "h4-pc19-20"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc19-04",
+          "at": "h4-pc19-06",
+          "q": {
+            "id": "h4-pc19-q1",
+            "zh": "浩然给丽娜带了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "带|dai4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/gei3/li4 na4/dai4/le5/shen2 me5 ?",
+            "de": "Was hat Haoran Lena mitgebracht?"
+          },
+          "options": [
+            {
+              "id": "h4-pc19-q1a",
+              "zh": "包子和纸巾。",
+              "words": [
+                "包子|bao1 zi5",
+                "和|he2",
+                "纸巾|zhi3 jin1"
+              ],
+              "spoken": "bao1 zi5/he2/zhi3 jin1 .",
+              "de": "Baozi und Taschentücher."
+            },
+            {
+              "id": "h4-pc19-q1b",
+              "zh": "汤和药。",
+              "words": [
+                "汤|tang1",
+                "和|he2",
+                "药|yao4"
+              ],
+              "spoken": "tang1/he2/yao4 .",
+              "de": "Suppe und Medikamente."
+            },
+            {
+              "id": "h4-pc19-q1c",
+              "zh": "热水和咖啡。",
+              "words": [
+                "热|re4",
+                "水|shui3",
+                "和|he2",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "re4/shui3/he2/ka1 fei1 .",
+              "de": "Heißes Wasser und Kaffee."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc19-04",
+          "gap": 19,
+          "wrong": [
+            "体温|ti3 wen1",
+            "头痛|tou2 tong4"
+          ]
+        },
+        {
+          "q": "Was raten die meisten Hörer?",
+          "options": [
+            "viel heißes Wasser trinken",
+            "zum Arzt gehen",
+            "früh schlafen"
+          ],
+          "answer": 0,
+          "at": "h4-pc19-10"
+        },
+        {
+          "q": "Was schreibt Paul?",
+          "options": [
+            "viel trinken, viel ausruhen, nicht auf Haoran hören",
+            "heißes Wasser trinken",
+            "jeden Tag Suppe essen"
+          ],
+          "answer": 0,
+          "at": "h4-pc19-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc19-14",
+          "at": "h4-pc19-16",
+          "q": {
+            "id": "h4-pc19-q2",
+            "zh": "浩然昨天在丽娜那儿做了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "昨天|zuo2 tian1",
+              "在|zai4",
+              "丽娜|li4 na4",
+              "那儿|na4 r5",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/zuo2 tian1/zai4/li4 na4/na4 r5/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat Haoran gestern bei Lena gemacht?"
+          },
+          "options": [
+            {
+              "id": "h4-pc19-q2a",
+              "zh": "陪她看电视剧。",
+              "words": [
+                "陪|pei2",
+                "她|ta1",
+                "看|kan4",
+                "电视剧|dian4 shi4 ju4"
+              ],
+              "spoken": "pei2/ta1/kan4/dian4 shi4 ju4 .",
+              "de": "Mit ihr Serie geschaut."
+            },
+            {
+              "id": "h4-pc19-q2b",
+              "zh": "给她做饭。",
+              "words": [
+                "给|gei3",
+                "她|ta1",
+                "做饭|zuo4 fan4"
+              ],
+              "spoken": "gei3/ta1/zuo4 fan4 .",
+              "de": "Für sie gekocht."
+            },
+            {
+              "id": "h4-pc19-q2c",
+              "zh": "帮她网购。",
+              "words": [
+                "帮|bang1",
+                "她|ta1",
+                "网购|wang3 gou4"
+              ],
+              "spoken": "bang1/ta1/wang3 gou4 .",
+              "de": "Für sie online eingekauft."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was merkt Xinyi am Ende?",
+          "options": [
+            "Haoran ist auch erkältet.",
+            "Lena hört zu.",
+            "Die Sendung ist zu lang."
+          ],
+          "answer": 0,
+          "at": "h4-pc19-19",
+          "from": "h4-pc19-17"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "感冒|gan3 mao4",
+            "纸巾|zhi3 jin1",
+            "暂停|zan4 ting2",
+            "电视剧|dian4 shi4 ju4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

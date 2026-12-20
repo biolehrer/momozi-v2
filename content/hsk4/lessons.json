@@ -19641,6 +19641,1024 @@
           "after": "h4-cv18"
         }
       ]
+    },
+    {
+      "id": "h4-u19",
+      "title": "Einkaufsfest und Erkältung",
+      "icon": "tag",
+      "goal": "Du lernst, online einzukaufen und Preise zu vergleichen, dich über ein Paket zu beschweren und beim Arzt über eine Erkältung zu sprechen.",
+      "lessons": [
+        {
+          "id": "h4-l80",
+          "title": "Das Einkaufsfest",
+          "goal": "Du kannst online einkaufen, Preise und Rabatte vergleichen und sagen, wie stark etwas billiger wird.",
+          "scene": "Am 11. November gibt es überall Rabatte. Haoran kauft um Mitternacht ein.",
+          "kind": "neu",
+          "words": [
+            "网购|wang3 gou4",
+            "购买|gou4 mai3",
+            "打折|da3 zhe2",
+            "商品|shang1 pin3",
+            "会员|hui4 yuan2",
+            "价钱|jia4 qian2",
+            "低价|di1 jia4",
+            "高价|gao1 jia4",
+            "降|jiang4",
+            "大大|da4 da4"
+          ],
+          "grammar": [
+            "h4-g510"
+          ],
+          "sentences": [
+            "h4-l80-s01",
+            "h4-l80-s02",
+            "h4-l80-s03",
+            "h4-l80-s04",
+            "h4-l80-s09",
+            "h4-l80-s10",
+            "h4-l80-s11",
+            "h4-l80-s12",
+            "h4-l80-s17",
+            "h4-l80-s18",
+            "h4-l80-s19",
+            "h4-l80-s20",
+            "h4-l80-s25",
+            "h4-l80-s26",
+            "h4-l80-s27",
+            "h4-l80-s28",
+            "h4-l80-s33",
+            "h4-l80-s34",
+            "h4-l80-s35",
+            "h4-l80-s36",
+            "h4-l80-s40",
+            "h4-l80-s41",
+            "h4-l80-s42"
+          ],
+          "practice": [
+            "h4-l80-s05",
+            "h4-l80-s06",
+            "h4-l80-s07",
+            "h4-l80-s08",
+            "h4-l80-s13",
+            "h4-l80-s14",
+            "h4-l80-s15",
+            "h4-l80-s16",
+            "h4-l80-s21",
+            "h4-l80-s22",
+            "h4-l80-s23",
+            "h4-l80-s24",
+            "h4-l80-s29",
+            "h4-l80-s30",
+            "h4-l80-s31",
+            "h4-l80-s32",
+            "h4-l80-s37",
+            "h4-l80-s38",
+            "h4-l80-s39",
+            "h4-l80-s43",
+            "h4-l80-s44",
+            "h4-l80-s45",
+            "h4-l80-s46",
+            "h4-l80-s47"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l80-v01",
+            "h4-l80-v02",
+            "h4-l80-v04",
+            "h4-l80-v05",
+            "h4-l80-v03",
+            "h4-l80-v06"
+          ],
+          "write": [
+            "杂志|za2 zhi4",
+            "小组|xiao3 zu3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l80-s03",
+              "gap": 3,
+              "wrong": [
+                "参加|can1 jia1",
+                "打败|da3 bai4"
+              ]
+            },
+            {
+              "s": "h4-l80-s18",
+              "gap": 2,
+              "wrong": [
+                "会员|hui4 yuan2",
+                "商品|shang1 pin3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "网购|wang3 gou4",
+                "购买|gou4 mai3"
+              ],
+              "sentences": [
+                "h4-l80-s01",
+                "h4-l80-s02",
+                "h4-l80-s03",
+                "h4-l80-s04"
+              ],
+              "practice": [
+                "h4-l80-s05",
+                "h4-l80-s06",
+                "h4-l80-s07",
+                "h4-l80-s08"
+              ],
+              "variants": [
+                "h4-l80-v01"
+              ]
+            },
+            {
+              "words": [
+                "打折|da3 zhe2",
+                "商品|shang1 pin3"
+              ],
+              "sentences": [
+                "h4-l80-s09",
+                "h4-l80-s10",
+                "h4-l80-s11",
+                "h4-l80-s12"
+              ],
+              "practice": [
+                "h4-l80-s13",
+                "h4-l80-s14",
+                "h4-l80-s15",
+                "h4-l80-s16"
+              ],
+              "variants": [
+                "h4-l80-v02"
+              ]
+            },
+            {
+              "words": [
+                "会员|hui4 yuan2",
+                "价钱|jia4 qian2"
+              ],
+              "grammar": [
+                "h4-g510"
+              ],
+              "sentences": [
+                "h4-l80-s17",
+                "h4-l80-s18",
+                "h4-l80-s19",
+                "h4-l80-s20"
+              ],
+              "practice": [
+                "h4-l80-s21",
+                "h4-l80-s22",
+                "h4-l80-s23",
+                "h4-l80-s24"
+              ]
+            },
+            {
+              "words": [
+                "低价|di1 jia4",
+                "高价|gao1 jia4"
+              ],
+              "sentences": [
+                "h4-l80-s25",
+                "h4-l80-s26",
+                "h4-l80-s27",
+                "h4-l80-s28"
+              ],
+              "practice": [
+                "h4-l80-s29",
+                "h4-l80-s30",
+                "h4-l80-s31",
+                "h4-l80-s32"
+              ],
+              "variants": [
+                "h4-l80-v04"
+              ]
+            },
+            {
+              "words": [
+                "降|jiang4",
+                "大大|da4 da4"
+              ],
+              "sentences": [
+                "h4-l80-s33",
+                "h4-l80-s34",
+                "h4-l80-s35",
+                "h4-l80-s36"
+              ],
+              "practice": [
+                "h4-l80-s37",
+                "h4-l80-s38",
+                "h4-l80-s39"
+              ],
+              "variants": [
+                "h4-l80-v05",
+                "h4-l80-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l80-s40",
+                "h4-l80-s41",
+                "h4-l80-s42"
+              ],
+              "practice": [
+                "h4-l80-s43",
+                "h4-l80-s44",
+                "h4-l80-s45",
+                "h4-l80-s46",
+                "h4-l80-s47"
+              ],
+              "variants": [
+                "h4-l80-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-st19",
+          "title": "Die Katze kauft ein",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l81",
+          "title": "Das falsche Paket",
+          "goal": "Du kannst über Pakete und Lieferungen sprechen, sagen, was fehlt oder gefälscht ist, und dich beschweren.",
+          "scene": "Haorans Paket kommt, aber es ist das Falsche. Er beschwert sich.",
+          "kind": "neu",
+          "words": [
+            "快递|kuai4 di4",
+            "千克|qian1 ke4",
+            "低温|di1 wen1",
+            "缺少|que1 shao3",
+            "假|jia3",
+            "顾客|gu4 ke4",
+            "不满|bu4 man3",
+            "拒绝|ju4 jue2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l81-s01",
+            "h4-l81-s02",
+            "h4-l81-s03",
+            "h4-l81-s04",
+            "h4-l81-s09",
+            "h4-l81-s10",
+            "h4-l81-s11",
+            "h4-l81-s12",
+            "h4-l81-s17",
+            "h4-l81-s18",
+            "h4-l81-s19",
+            "h4-l81-s20",
+            "h4-l81-s25",
+            "h4-l81-s26",
+            "h4-l81-s27",
+            "h4-l81-s28",
+            "h4-l81-s33",
+            "h4-l81-s34",
+            "h4-l81-s35"
+          ],
+          "practice": [
+            "h4-l81-s05",
+            "h4-l81-s06",
+            "h4-l81-s07",
+            "h4-l81-s08",
+            "h4-l81-s13",
+            "h4-l81-s14",
+            "h4-l81-s15",
+            "h4-l81-s16",
+            "h4-l81-s21",
+            "h4-l81-s22",
+            "h4-l81-s23",
+            "h4-l81-s24",
+            "h4-l81-s29",
+            "h4-l81-s30",
+            "h4-l81-s31",
+            "h4-l81-s32",
+            "h4-l81-s36",
+            "h4-l81-s37",
+            "h4-l81-s38",
+            "h4-l81-s39",
+            "h4-l81-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l81-v01",
+            "h4-l81-v02",
+            "h4-l81-v03",
+            "h4-l81-v04",
+            "h4-l81-v05"
+          ],
+          "write": [
+            "态度|tai4 du4",
+            "指出|zhi3 chu1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l81-s02",
+              "gap": 2,
+              "wrong": [
+                "会员|hui4 yuan2",
+                "价钱|jia4 qian2"
+              ]
+            },
+            {
+              "s": "h4-l81-s25",
+              "gap": 6,
+              "wrong": [
+                "低价|di1 jia4",
+                "缺少|que1 shao3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "快递|kuai4 di4",
+                "千克|qian1 ke4"
+              ],
+              "sentences": [
+                "h4-l81-s01",
+                "h4-l81-s02",
+                "h4-l81-s03",
+                "h4-l81-s04"
+              ],
+              "practice": [
+                "h4-l81-s05",
+                "h4-l81-s06",
+                "h4-l81-s07",
+                "h4-l81-s08"
+              ],
+              "variants": [
+                "h4-l81-v01"
+              ]
+            },
+            {
+              "words": [
+                "低温|di1 wen1",
+                "缺少|que1 shao3"
+              ],
+              "sentences": [
+                "h4-l81-s09",
+                "h4-l81-s10",
+                "h4-l81-s11",
+                "h4-l81-s12"
+              ],
+              "practice": [
+                "h4-l81-s13",
+                "h4-l81-s14",
+                "h4-l81-s15",
+                "h4-l81-s16"
+              ],
+              "variants": [
+                "h4-l81-v02"
+              ]
+            },
+            {
+              "words": [
+                "假|jia3",
+                "顾客|gu4 ke4"
+              ],
+              "sentences": [
+                "h4-l81-s17",
+                "h4-l81-s18",
+                "h4-l81-s19",
+                "h4-l81-s20"
+              ],
+              "practice": [
+                "h4-l81-s21",
+                "h4-l81-s22",
+                "h4-l81-s23",
+                "h4-l81-s24"
+              ],
+              "variants": [
+                "h4-l81-v03"
+              ]
+            },
+            {
+              "words": [
+                "不满|bu4 man3",
+                "拒绝|ju4 jue2"
+              ],
+              "sentences": [
+                "h4-l81-s25",
+                "h4-l81-s26",
+                "h4-l81-s27",
+                "h4-l81-s28"
+              ],
+              "practice": [
+                "h4-l81-s29",
+                "h4-l81-s30",
+                "h4-l81-s31",
+                "h4-l81-s32"
+              ],
+              "variants": [
+                "h4-l81-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l81-s33",
+                "h4-l81-s34",
+                "h4-l81-s35"
+              ],
+              "practice": [
+                "h4-l81-s36",
+                "h4-l81-s37",
+                "h4-l81-s38",
+                "h4-l81-s39",
+                "h4-l81-s40"
+              ],
+              "variants": [
+                "h4-l81-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-tr19",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Das Einkaufsfest“ und „Das falsche Paket“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l82",
+          "title": "Erkältet",
+          "goal": "Du kannst Fieber, Husten und Kopfweh beschreiben, sagen, wie es dir geht, und über Fernsehserien sprechen.",
+          "scene": "Es wird kalt, und Lena hat Fieber. Sie bleibt im Bett und schaut Serien.",
+          "kind": "neu",
+          "words": [
+            "体温|ti3 wen1",
+            "头痛|tou2 tong4",
+            "咳嗽|ke2 sou5",
+            "咳|ke2",
+            "鼻子|bi2 zi5",
+            "纸巾|zhi3 jin1",
+            "电视剧|dian4 shi4 ju4",
+            "暂停|zan4 ting2",
+            "感|gan3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l82-s01",
+            "h4-l82-s02",
+            "h4-l82-s03",
+            "h4-l82-s04",
+            "h4-l82-s09",
+            "h4-l82-s10",
+            "h4-l82-s11",
+            "h4-l82-s12",
+            "h4-l82-s16",
+            "h4-l82-s17",
+            "h4-l82-s18",
+            "h4-l82-s19",
+            "h4-l82-s23",
+            "h4-l82-s24",
+            "h4-l82-s25",
+            "h4-l82-s26",
+            "h4-l82-s31",
+            "h4-l82-s32",
+            "h4-l82-s33"
+          ],
+          "practice": [
+            "h4-l82-s05",
+            "h4-l82-s06",
+            "h4-l82-s07",
+            "h4-l82-s08",
+            "h4-l82-s13",
+            "h4-l82-s14",
+            "h4-l82-s15",
+            "h4-l82-s20",
+            "h4-l82-s21",
+            "h4-l82-s22",
+            "h4-l82-s27",
+            "h4-l82-s28",
+            "h4-l82-s29",
+            "h4-l82-s39",
+            "h4-l82-s30",
+            "h4-l82-s34",
+            "h4-l82-s35",
+            "h4-l82-s36",
+            "h4-l82-s37",
+            "h4-l82-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l82-v01",
+            "h4-l82-v02",
+            "h4-l82-v03",
+            "h4-l82-v04",
+            "h4-l82-v05"
+          ],
+          "write": [
+            "早晨|zao3 chen5",
+            "头痛|tou2 tong4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l82-s09",
+              "gap": 1,
+              "wrong": [
+                "体温|ti3 wen1",
+                "网购|wang3 gou4"
+              ]
+            },
+            {
+              "s": "h4-l82-s24",
+              "gap": 6,
+              "wrong": [
+                "购买|gou4 mai3",
+                "拒绝|ju4 jue2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "体温|ti3 wen1",
+                "头痛|tou2 tong4"
+              ],
+              "sentences": [
+                "h4-l82-s01",
+                "h4-l82-s02",
+                "h4-l82-s03",
+                "h4-l82-s04"
+              ],
+              "practice": [
+                "h4-l82-s05",
+                "h4-l82-s06",
+                "h4-l82-s07",
+                "h4-l82-s08"
+              ],
+              "variants": [
+                "h4-l82-v01"
+              ]
+            },
+            {
+              "words": [
+                "咳嗽|ke2 sou5",
+                "咳|ke2"
+              ],
+              "sentences": [
+                "h4-l82-s09",
+                "h4-l82-s10",
+                "h4-l82-s11",
+                "h4-l82-s12"
+              ],
+              "practice": [
+                "h4-l82-s13",
+                "h4-l82-s14",
+                "h4-l82-s15"
+              ],
+              "variants": [
+                "h4-l82-v02"
+              ]
+            },
+            {
+              "words": [
+                "鼻子|bi2 zi5",
+                "纸巾|zhi3 jin1"
+              ],
+              "sentences": [
+                "h4-l82-s16",
+                "h4-l82-s17",
+                "h4-l82-s18",
+                "h4-l82-s19"
+              ],
+              "practice": [
+                "h4-l82-s20",
+                "h4-l82-s21",
+                "h4-l82-s22"
+              ],
+              "variants": [
+                "h4-l82-v03"
+              ]
+            },
+            {
+              "words": [
+                "电视剧|dian4 shi4 ju4",
+                "暂停|zan4 ting2",
+                "感|gan3"
+              ],
+              "sentences": [
+                "h4-l82-s23",
+                "h4-l82-s24",
+                "h4-l82-s25",
+                "h4-l82-s26"
+              ],
+              "practice": [
+                "h4-l82-s27",
+                "h4-l82-s28",
+                "h4-l82-s29",
+                "h4-l82-s39",
+                "h4-l82-s30"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l82-s31",
+                "h4-l82-s32",
+                "h4-l82-s33"
+              ],
+              "practice": [
+                "h4-l82-s34",
+                "h4-l82-s35",
+                "h4-l82-s36",
+                "h4-l82-s37",
+                "h4-l82-s38"
+              ],
+              "variants": [
+                "h4-l82-v04",
+                "h4-l82-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-pc19",
+          "title": "Wieder heißes Wasser",
+          "goal": "Du hörst, wie Xinyi und Haoran über Lenas Erkältung und Ratschläge der Hörer sprechen, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l83",
+          "title": "Bei Paul im Krankenhaus",
+          "goal": "Du kannst beim Arzt Beschwerden schildern, eine Untersuchung verstehen und mit X 也得 X sagen, dass etwas sein muss.",
+          "scene": "Paul untersucht Lena und macht gleich die Gesundheitsuntersuchung für die Uni.",
+          "kind": "neu",
+          "words": [
+            "大夫|dai4 fu5",
+            "护士|hu4 shi5",
+            "情况|qing2 kuang4",
+            "减轻|jian3 qing1",
+            "肚子|du4 zi5",
+            "体检|ti3 jian3",
+            "体重|ti3 zhong4",
+            "量|liang2",
+            "眼镜|yan3 jing4",
+            "打针|da3 zhen1"
+          ],
+          "grammar": [
+            "h4-g511"
+          ],
+          "sentences": [
+            "h4-l83-s01",
+            "h4-l83-s02",
+            "h4-l83-s03",
+            "h4-l83-s04",
+            "h4-l83-s09",
+            "h4-l83-s10",
+            "h4-l83-s11",
+            "h4-l83-s12",
+            "h4-l83-s17",
+            "h4-l83-s18",
+            "h4-l83-s19",
+            "h4-l83-s20",
+            "h4-l83-s25",
+            "h4-l83-s26",
+            "h4-l83-s27",
+            "h4-l83-s28",
+            "h4-l83-s29",
+            "h4-l83-s30",
+            "h4-l83-s31",
+            "h4-l83-s32",
+            "h4-l83-s37",
+            "h4-l83-s38",
+            "h4-l83-s39"
+          ],
+          "practice": [
+            "h4-l83-s05",
+            "h4-l83-s06",
+            "h4-l83-s07",
+            "h4-l83-s08",
+            "h4-l83-s13",
+            "h4-l83-s14",
+            "h4-l83-s15",
+            "h4-l83-s16",
+            "h4-l83-s21",
+            "h4-l83-s22",
+            "h4-l83-s23",
+            "h4-l83-s24",
+            "h4-l83-s48",
+            "h4-l83-s49",
+            "h4-l83-s33",
+            "h4-l83-s34",
+            "h4-l83-s35",
+            "h4-l83-s36",
+            "h4-l83-s40",
+            "h4-l83-s41",
+            "h4-l83-s42",
+            "h4-l83-s43",
+            "h4-l83-s44",
+            "h4-l83-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l83-v01",
+            "h4-l83-v02",
+            "h4-l83-v03",
+            "h4-l83-v04",
+            "h4-l83-v05"
+          ],
+          "write": [
+            "加强|jia1 qiang2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l83-s13",
+              "gap": 6,
+              "wrong": [
+                "护士|hu4 shi5",
+                "价钱|jia4 qian2"
+              ]
+            },
+            {
+              "s": "h4-l83-s21",
+              "gap": 6,
+              "wrong": [
+                "情况|qing2 kuang4",
+                "护士|hu4 shi5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "大夫|dai4 fu5",
+                "护士|hu4 shi5"
+              ],
+              "sentences": [
+                "h4-l83-s01",
+                "h4-l83-s02",
+                "h4-l83-s03",
+                "h4-l83-s04"
+              ],
+              "practice": [
+                "h4-l83-s05",
+                "h4-l83-s06",
+                "h4-l83-s07",
+                "h4-l83-s08"
+              ],
+              "variants": [
+                "h4-l83-v01"
+              ]
+            },
+            {
+              "words": [
+                "情况|qing2 kuang4",
+                "减轻|jian3 qing1",
+                "肚子|du4 zi5"
+              ],
+              "sentences": [
+                "h4-l83-s09",
+                "h4-l83-s10",
+                "h4-l83-s11",
+                "h4-l83-s12"
+              ],
+              "practice": [
+                "h4-l83-s13",
+                "h4-l83-s14",
+                "h4-l83-s15",
+                "h4-l83-s16"
+              ],
+              "variants": [
+                "h4-l83-v02"
+              ]
+            },
+            {
+              "words": [
+                "体检|ti3 jian3",
+                "体重|ti3 zhong4",
+                "量|liang2"
+              ],
+              "sentences": [
+                "h4-l83-s17",
+                "h4-l83-s18",
+                "h4-l83-s19",
+                "h4-l83-s20"
+              ],
+              "practice": [
+                "h4-l83-s21",
+                "h4-l83-s22",
+                "h4-l83-s23",
+                "h4-l83-s24"
+              ],
+              "variants": [
+                "h4-l83-v03"
+              ]
+            },
+            {
+              "words": [
+                "眼镜|yan3 jing4"
+              ],
+              "sentences": [
+                "h4-l83-s25",
+                "h4-l83-s26",
+                "h4-l83-s27",
+                "h4-l83-s28"
+              ],
+              "practice": [
+                "h4-l83-s48",
+                "h4-l83-s49"
+              ],
+              "variants": [
+                "h4-l83-v04"
+              ]
+            },
+            {
+              "words": [
+                "打针|da3 zhen1"
+              ],
+              "grammar": [
+                "h4-g511"
+              ],
+              "sentences": [
+                "h4-l83-s29",
+                "h4-l83-s30",
+                "h4-l83-s31",
+                "h4-l83-s32"
+              ],
+              "practice": [
+                "h4-l83-s33",
+                "h4-l83-s34",
+                "h4-l83-s35",
+                "h4-l83-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l83-s37",
+                "h4-l83-s38",
+                "h4-l83-s39"
+              ],
+              "practice": [
+                "h4-l83-s40",
+                "h4-l83-s41",
+                "h4-l83-s42",
+                "h4-l83-s43",
+                "h4-l83-s44",
+                "h4-l83-s45"
+              ],
+              "variants": [
+                "h4-l83-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-cv19",
+          "title": "Drei Kilo",
+          "goal": "Du spielst Lena und sprichst mit Paul über das Ergebnis deiner Untersuchung.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-t19",
+          "title": "Test: Einkaufsfest und Erkältung",
+          "goal": "Du zeigst, dass du online einkaufen, dich beschweren, eine Erkältung beschreiben und X 也得 X nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l80-s01",
+            "h4-l80-s03",
+            "h4-l80-s10",
+            "h4-l80-s17",
+            "h4-l80-s18",
+            "h4-l80-s26",
+            "h4-l80-s33",
+            "h4-l80-s35",
+            "h4-l81-s02",
+            "h4-l81-s03",
+            "h4-l81-s09",
+            "h4-l81-s11",
+            "h4-l81-s17",
+            "h4-l81-s19",
+            "h4-l81-s25",
+            "h4-l81-s26",
+            "h4-l82-s01",
+            "h4-l82-s02",
+            "h4-l82-s09",
+            "h4-l82-s16",
+            "h4-l82-s23",
+            "h4-l82-s24",
+            "h4-l82-s31",
+            "h4-l83-s03",
+            "h4-l83-s09",
+            "h4-l83-s10",
+            "h4-l83-s19",
+            "h4-l83-s26",
+            "h4-l83-s29",
+            "h4-l83-s32"
+          ],
+          "write": [
+            "杂志|za2 zhi4",
+            "小组|xiao3 zu3",
+            "态度|tai4 du4",
+            "指出|zhi3 chu1",
+            "早晨|zao3 chen5",
+            "头痛|tou2 tong4",
+            "加强|jia1 qiang2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l80-s01",
+                "h4-l80-s03",
+                "h4-l80-s10",
+                "h4-l80-s17",
+                "h4-l80-s18",
+                "h4-l80-s26",
+                "h4-l80-s33",
+                "h4-l80-s35"
+              ]
+            },
+            {
+              "review": [
+                "h4-l81-s02",
+                "h4-l81-s03",
+                "h4-l81-s09",
+                "h4-l81-s11",
+                "h4-l81-s17",
+                "h4-l81-s19",
+                "h4-l81-s25",
+                "h4-l81-s26"
+              ]
+            },
+            {
+              "review": [
+                "h4-l82-s01",
+                "h4-l82-s02",
+                "h4-l82-s09",
+                "h4-l82-s16",
+                "h4-l82-s23",
+                "h4-l82-s24",
+                "h4-l82-s31",
+                "h4-l83-s03"
+              ]
+            },
+            {
+              "review": [
+                "h4-l83-s09",
+                "h4-l83-s10",
+                "h4-l83-s19",
+                "h4-l83-s26",
+                "h4-l83-s29",
+                "h4-l83-s32"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-l82-zeichen",
+          "after": "h4-pc19"
+        },
+        {
+          "id": "h4-u19-zeichen",
+          "after": "h4-cv19"
+        }
+      ]
     }
   ]
 }
