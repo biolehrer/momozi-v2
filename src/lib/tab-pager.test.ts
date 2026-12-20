@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PAGER_OVER, SHEET, pagesAt, sheetAt, tabFraction } from './tab-pager'
+import { CORNER, COVER, SHEET, coverDone, inFront, sheetAt, shotFit, tabFraction } from './tab-pager'
 
 describe('tabFraction', () => {
   const x = [50, 180, 310]
@@ -21,25 +21,6 @@ describe('tabFraction', () => {
   })
 })
 
-describe('pagesAt', () => {
-  it('zeigt auf einem Reiter nur dessen Seite, unverschoben', () => {
-    expect(pagesAt(1, 3)).toEqual([{ index: 1, shift: 0 }])
-  })
-  it('zeigt zwischen zwei Reitern beide, die nächste rechts daneben', () => {
-    const p = pagesAt(0.25, 3)
-    expect(p.map((q) => q.index)).toEqual([0, 1])
-    expect(p[0].shift).toBeCloseTo(-0.25)
-    expect(p[1].shift).toBeCloseTo(0.75)
-  })
-  it('lässt über das Ende hinaus nur die letzte Seite ein Stück mitgehen', () => {
-    const p = pagesAt(2 + PAGER_OVER, 3)
-    expect(p).toHaveLength(1)
-    expect(p[0].index).toBe(2)
-    expect(p[0].shift).toBeCloseTo(-PAGER_OVER)
-    expect(pagesAt(-PAGER_OVER, 3)[0]).toMatchObject({ index: 0 })
-  })
-})
-
 describe('sheetAt', () => {
   it('liegt in Ruhe bildschirmfüllend, ohne Spalt und Ecken', () => {
     expect(sheetAt(390, 1, 1, 0)).toEqual({ scale: 1, pitch: 390, radius: 0, lag: 0 })
@@ -54,5 +35,53 @@ describe('sheetAt', () => {
     expect(sheetAt(390, 1.1, 1, 1).lag).toBeGreaterThan(0)
     expect(sheetAt(390, 0.9, 1, 1).lag).toBeLessThan(0)
     expect(sheetAt(390, 3, 0, 1).lag).toBe(SHEET.lagMax)
+  })
+})
+
+describe('CORNER', () => {
+  it('rundet das voll angehobene, verkleinerte Blatt genau mit SHEET.radius', () => {
+    expect(CORNER * sheetAt(390, 1, 1, 1).scale).toBeCloseTo(SHEET.radius)
+  })
+})
+
+describe('inFront', () => {
+  it('legt die Kopfzeile nach vorn, auch ohne eigenen z-index', () => {
+    expect(inFront(true, null, 6)).toBe(true)
+  })
+  it('lässt den Inhalt unter der Kopfzeile hinten (er zieht nach)', () => {
+    expect(inFront(false, null, 6)).toBe(false)
+    expect(inFront(false, 6, 6)).toBe(false)
+  })
+  it('legt, was über der Kopfzeile liegt (Fenster), mit nach vorn', () => {
+    expect(inFront(false, 40, 6)).toBe(true)
+  })
+  it('lässt ohne Kopfzeile alles hinten', () => {
+    expect(inFront(false, 40, Infinity)).toBe(false)
+  })
+})
+
+describe('shotFit', () => {
+  const key = { w: 390, h: 844, font: '16px' }
+  it('ist frisch auf demselben Bildschirm', () => {
+    expect(shotFit(key, { ...key })).toBe('fresh')
+  })
+  it('bleibt brauchbar, wenn nur Höhe oder Schrift anders sind', () => {
+    expect(shotFit(key, { ...key, h: 780 })).toBe('stale')
+    expect(shotFit(key, { ...key, font: '18px' })).toBe('stale')
+  })
+  it('passt nicht mehr bei anderer Breite', () => {
+    expect(shotFit(key, { ...key, w: 844 })).toBe('off')
+  })
+})
+
+describe('coverDone', () => {
+  it('deckt die neue Seite mindestens ein paar Bilder und COVER.min ms', () => {
+    expect(coverDone(COVER.frames - 1, COVER.max, false)).toBe(false)
+    expect(coverDone(COVER.frames, COVER.min - 1, false)).toBe(false)
+    expect(coverDone(COVER.frames, COVER.min, false)).toBe(true)
+  })
+  it('wartet auf Animationen der Seite, aber höchstens COVER.max ms', () => {
+    expect(coverDone(COVER.frames, COVER.min, true)).toBe(false)
+    expect(coverDone(COVER.frames, COVER.max, true)).toBe(true)
   })
 })
