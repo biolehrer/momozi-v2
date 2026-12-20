@@ -190,6 +190,11 @@ describe('chinesische Stellen in deutschen Texten', () => {
   it('Pinyin in Klammern in Silben zerlegen: genau eine Silbe je Zeichen, Erhua-r bei 儿', () => {
     expect(readingOf('bù hǎoyìsi', [...'不好意思'])).toEqual(['bu4', 'hao3', 'yi4', 'si5'])
     expect(readingOf('xièxie', [...'谢谢'])).toEqual(['xie4', 'xie5'])
+    // eine einzelne Silbe ohne Tonzeichen: leichter Ton, nur hinter einem einzelnen Zeichen
+    expect(readingOf('guo', ['过'])).toEqual(['guo5'])
+    expect(readingOf('le', ['了'])).toEqual(['le5'])
+    expect(readingOf('guo', [...'去过'])).toBeNull()
+    expect(readingOf('links', ['边'])).toBeNull()
     expect(readingOf('gāogāoxìngxìng de', [...'高高兴兴地'])).toEqual(['gao1', 'gao1', 'xing4', 'xing4', 'de5'])
     expect(readingOf('fāndào dì-wǔ yè', [...'翻到第五页'])).toEqual(['fan1', 'dao4', 'di4', 'wu3', 'ye4'])
     expect(readingOf('Tiān’ānmén Xī', [...'天安门西'])).toEqual(['Tian1', 'an1', 'men2', 'Xi1'])

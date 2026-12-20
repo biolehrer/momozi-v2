@@ -63,12 +63,28 @@ export interface ParenContext {
   apart: ReadonlySet<string>
 }
 
+/**
+ * Eine Silbe ohne Tonzeichen hinter genau einem Zeichen liest die App als leichten Ton (过 (guo), 了 (le), src/lib/zh-text.ts
+ * readingOf): Das Zeichen muss diese Lesung haben. Alles andere ohne Tonzeichen ist kein Pinyin und bleibt Text.
+ */
+function lightSyllable(label: string, text: string, at: number, inner: string, ctx: ParenContext): Problems {
+  if (!/^[a-zü]+$/i.test(inner) || !SYLLABLES.has(baseOf(inner))) return []
+  const before = text.slice(0, at).trimEnd()
+  const chars = [...before]
+  const ch = chars[chars.length - 1]
+  if (!ch || !isHan(ch) || (chars.length > 1 && isHan(chars[chars.length - 2]))) return []
+  return checkPinyin(ch, `${baseOf(inner)}5`, ctx.readings, ctx.exceptions).map((p) => `${label}: „${ch} (${inner})“: ${p}`)
+}
+
 /** Alle Pinyin-Klammern in einem Text prüfen */
 export function checkParenPinyin(label: string, text: string, ctx: ParenContext): Problems {
   const problems: Problems = []
   for (const m of text.matchAll(PAREN)) {
     const inner = m[1].trim()
-    if (!MARKED.test(inner)) continue
+    if (!MARKED.test(inner)) {
+      problems.push(...lightSyllable(label, text, m.index, inner, ctx))
+      continue
+    }
     const tokens = inner.split(/\s+/).filter(Boolean)
     const split = tokens.map((t) => splitMarked(t.replace(/[,，.;!?]+$/, '')))
     if (split.some((s) => !s)) continue // kein reines Pinyin

@@ -5,7 +5,7 @@ import type { Readings } from './rules.ts'
 const readings: Readings = new Map(
   Object.entries({
     高: ['gao1'], 西: ['xi1'], 考: ['kao3'], 哪: ['na3'], 有: ['you3'], 平: ['ping2'], 安: ['an1'], 一: ['yi1'], 起: ['qi3'],
-    千: ['qian1'], 万: ['wan4'], 丽: ['li4'], 娜: ['na4'], 点: ['dian3'], 儿: ['er2'],
+    千: ['qian1'], 万: ['wan4'], 丽: ['li4'], 娜: ['na4'], 点: ['dian3'], 儿: ['er2'], 过: ['guo4', 'guo5'],
   }).map(([k, v]) => [k, new Set(v)]),
 )
 const ctx = (apart: string[] = []) => ({ readings, exceptions: new Set<string>(), words: new Set(['高考', '平安', '一起', '千万', '一点儿']), apart: new Set(apart) })
@@ -26,6 +26,12 @@ describe('checkParenPinyin', () => {
     expect(checkParenPinyin('t', 'Die Prüfung 高考 (gāokǎo) und 哪有 (nǎ yǒu).', ctx())).toEqual([])
     expect(checkParenPinyin('t', '一起 (yìqǐ), 一点儿 (yìdiǎnr)', ctx())).toEqual([])
     expect(checkParenPinyin('t', '点 (Uhr), 有 (danke)', ctx())).toEqual([])
+  })
+  it('liest eine Silbe ohne Tonzeichen hinter einem Zeichen als leichten Ton und prüft sie', () => {
+    expect(checkParenPinyin('t', 'Verb + 过 (guo)', ctx())).toEqual([])
+    expect(checkParenPinyin('t', 'Verb + 高 (ba)', ctx())[0]).toContain('„高 (ba)“')
+    // hinter mehreren Zeichen ist es kein Pinyin für die App (readingOf), also auch hier nicht
+    expect(checkParenPinyin('t', '高考 (ba)', ctx())).toEqual([])
   })
   it('verlangt Wörter zusammen und den Apostroph', () => {
     expect(checkParenPinyin('t', '高考 (gāo kǎo)', ctx())).toEqual(['t: „高考 (gāo kǎo)“: 高考 ist ein Wort, sein Pinyin steht zusammen (gāokǎo)'])
