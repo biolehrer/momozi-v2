@@ -3873,6 +3873,147 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-g420",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 334, 266",
+      "title": "Selbst wenn: 就是 …，也 …",
+      "summary": "就是 …，也 … heißt „selbst wenn …, (dann) trotzdem …“: 就是下雨，丽娜也骑电动车去。 Selbst wenn es regnet, fährt Lena mit dem E-Bike. Der erste Teil ist eine Annahme, oft etwas Extremes.",
+      "explain": [
+        "就是 steht vor der Annahme, 也 im zweiten Teil vor dem Verb. Das Subjekt steht vor 就是 oder erst im zweiten Teil: 我就是不睡觉，也要看完.",
+        "就是 heißt auch „genau, eben das“: 这就是丽娜的电动车 „Das ist (genau) Lenas E-Bike.“ Dann steht kein 也 dabei.",
+        "Am Satzende macht 就是了 eine Bitte oder ein Versprechen leicht: 你放心就是了 „Mach dir einfach keine Sorgen“ (wie 说就是了)."
+      ],
+      "patterns": [
+        {
+          "form": "就是 + Annahme，(Subjekt) + 也 + …",
+          "de": "selbst wenn …, trotzdem …"
+        },
+        {
+          "form": "这 / 那 + 就是 + …",
+          "de": "das ist genau …"
+        },
+        {
+          "form": "… 就是了",
+          "de": "… einfach (Bitte, Versprechen)"
+        }
+      ],
+      "examples": [
+        "h4-l69-s29",
+        "h4-l69-s30",
+        "h4-l69-s31",
+        "h4-l69-s32"
+      ],
+      "pitfalls": [
+        "Im zweiten Teil steht 也, nicht 就: 就是下雨，我也去.",
+        "Für etwas, das schon so ist, nimmt man 虽然 …，但是 …: 虽然下雨了，丽娜还是骑车去了. 就是 …，也 … ist eine Annahme."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g421",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: E-Bikes in China",
+      "summary": "In China fahren sehr viele Menschen 电动车 (diàndòngchē), meist kleine E-Bikes ohne Treten: 2024 waren es über 350 Millionen, so viele wie nirgends sonst. Für kurze Wege, zur Arbeit oder zum Einkaufen, sind sie das wichtigste Verkehrsmittel vieler Familien.",
+      "explain": [
+        "Ein E-Bike darf nach der nationalen Norm höchstens 25 Kilometer pro Stunde fahren. In Peking braucht es seit einer neuen Verordnung (Mai 2026) eine Anmeldung und ein Nummernschild, 牌 (pái); fahren darf man ab 16 Jahren, mit Helm, 头盔 (tóukuī), auch auf dem Sitz hinten.",
+        "E-Bikes fahren auf dem Radweg und halten wie alle an der Ampel. Wer bei Rot fährt, bekommt von der Verkehrspolizei (交警) eine Verwarnung oder eine kleine Geldstrafe. Auch die meisten Essenslieferungen kommen mit dem E-Bike."
+      ],
+      "patterns": [
+        {
+          "form": "电动车 (diàndòngchē)",
+          "de": "E-Bike, Elektroroller"
+        },
+        {
+          "form": "头盔 (tóukuī)",
+          "de": "Helm"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g422",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 313",
+      "title": "Erstens, zweitens: 首先 …，其次 …",
+      "summary": "首先 …，其次 … ordnet Gründe oder Schritte: „zuerst, vor allem …; danach, zweitens …“. 丽娜读研究生，首先是为了学好汉语，其次是因为朋友都在北京。",
+      "explain": [
+        "首先 nennt das Erste oder Wichtigste, 其次 das Zweite. Beide stehen am Anfang ihres Satzteils, oft mit 是 dahinter: 首先是便宜，其次是方便.",
+        "其次 kann auch allein „zweitrangig“ heißen: 价格是其次的 „Der Preis ist zweitrangig.“",
+        "Gibt es mehr Punkte, folgt am Ende 最后: 首先 …，其次 …，最后 …."
+      ],
+      "patterns": [
+        {
+          "form": "首先 …，其次 …",
+          "de": "zuerst …, zweitens …"
+        },
+        {
+          "form": "首先是 A，其次是 B",
+          "de": "vor allem A, außerdem B"
+        },
+        {
+          "form": "A 是其次的",
+          "de": "A ist zweitrangig"
+        }
+      ],
+      "examples": [
+        "h4-l71-s15",
+        "h4-l71-s16",
+        "h4-l71-s17",
+        "h4-l71-s18"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g423",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 254",
+      "title": "Gegenseitig und mit Absicht: 互相, 相互, 故意",
+      "summary": "互相 und 相互 heißen „gegenseitig, einander“ und stehen vor dem Verb: 我们互相帮助。 Wir helfen einander. 故意 heißt „absichtlich“: 我不是故意的。 Das war keine Absicht.",
+      "explain": [
+        "互相 ist das Alltagswort. 相互 klingt etwas schriftlicher und kann auch vor einem Nomen stehen: 相互的影响 „gegenseitiger Einfluss“.",
+        "Vor 互相 und 相互 stehen mehrere Personen oder Dinge: 我们, 他们俩, 大家, 不同的文化.",
+        "故意 steht vor dem Verb: 他故意说得很慢 (tā gùyì shuō de hěn màn). Sehr häufig ist die Entschuldigung 我不是故意的 „Das war keine Absicht.“"
+      ],
+      "patterns": [
+        {
+          "form": "(mehrere) + 互相 / 相互 + Verb",
+          "de": "einander …, sich gegenseitig …"
+        },
+        {
+          "form": "故意 + Verb",
+          "de": "etwas absichtlich tun"
+        },
+        {
+          "form": "我不是故意的。",
+          "de": "Das war keine Absicht."
+        }
+      ],
+      "examples": [
+        "h4-l71-s31",
+        "h4-l71-s32",
+        "h4-l71-s33",
+        "h4-l71-s34"
+      ],
+      "pitfalls": [
+        "互相 braucht mehrere Personen als Subjekt: 我和她互相认识, nicht 我互相认识她."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

@@ -16499,6 +16499,1045 @@
           "after": "h4-cv15"
         }
       ]
+    },
+    {
+      "id": "h4-u16",
+      "title": "Allein in Peking",
+      "icon": "scooter",
+      "goal": "Du lernst, Möbel umzustellen, über E-Bikes und den Verkehr zu sprechen, Regeln zu verstehen und vom Studienbeginn zu erzählen.",
+      "lessons": [
+        {
+          "id": "h4-l68",
+          "title": "Ein leeres Zimmer",
+          "goal": "Du kannst Möbel umstellen, sagen, wo etwas steht, und mit einer Gebrauchsanweisung arbeiten.",
+          "scene": "Xinyis Zimmer ist leer. Lena stellt die Möbel um und baut einen Schreibtisch auf.",
+          "kind": "neu",
+          "words": [
+            "空|kong1",
+            "窗|chuang1",
+            "对面|dui4 mian4",
+            "推|tui1",
+            "拉|la1",
+            "抬|tai2",
+            "躺|tang3",
+            "不便|bu2 bian4",
+            "说明书|shuo1 ming2 shu1",
+            "说明|shuo1 ming2",
+            "粗|cu1",
+            "细|xi4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l68-s01",
+            "h4-l68-s02",
+            "h4-l68-s03",
+            "h4-l68-s04",
+            "h4-l68-s09",
+            "h4-l68-s10",
+            "h4-l68-s11",
+            "h4-l68-s12",
+            "h4-l68-s16",
+            "h4-l68-s17",
+            "h4-l68-s18",
+            "h4-l68-s19",
+            "h4-l68-s21",
+            "h4-l68-s22",
+            "h4-l68-s23",
+            "h4-l68-s24",
+            "h4-l68-s28",
+            "h4-l68-s29",
+            "h4-l68-s30",
+            "h4-l68-s31",
+            "h4-l68-s35",
+            "h4-l68-s36",
+            "h4-l68-s37"
+          ],
+          "practice": [
+            "h4-l68-s05",
+            "h4-l68-s06",
+            "h4-l68-s07",
+            "h4-l68-s08",
+            "h4-l68-s13",
+            "h4-l68-s14",
+            "h4-l68-s15",
+            "h4-l68-s20",
+            "h4-l68-s42",
+            "h4-l68-s43",
+            "h4-l68-s25",
+            "h4-l68-s26",
+            "h4-l68-s27",
+            "h4-l68-s44",
+            "h4-l68-s32",
+            "h4-l68-s33",
+            "h4-l68-s34",
+            "h4-l68-s38",
+            "h4-l68-s39",
+            "h4-l68-s40",
+            "h4-l68-s41",
+            "h4-l68-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l68-v01",
+            "h4-l68-v02",
+            "h4-l68-v03",
+            "h4-l68-v04",
+            "h4-l68-v05",
+            "h4-l68-v06"
+          ],
+          "write": [
+            "台|tai2",
+            "取|qu3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l68-s04",
+              "gap": 8,
+              "wrong": [
+                "窗|chuang1",
+                "空调|kong1 tiao2"
+              ]
+            },
+            {
+              "s": "h4-l68-s21",
+              "gap": 10,
+              "wrong": [
+                "洗衣机|xi3 yi1 ji1",
+                "镜子|jing4 zi5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "空|kong1",
+                "窗|chuang1",
+                "对面|dui4 mian4"
+              ],
+              "sentences": [
+                "h4-l68-s01",
+                "h4-l68-s02",
+                "h4-l68-s03",
+                "h4-l68-s04"
+              ],
+              "practice": [
+                "h4-l68-s05",
+                "h4-l68-s06",
+                "h4-l68-s07",
+                "h4-l68-s08"
+              ],
+              "variants": [
+                "h4-l68-v01"
+              ]
+            },
+            {
+              "words": [
+                "推|tui1",
+                "拉|la1",
+                "抬|tai2"
+              ],
+              "sentences": [
+                "h4-l68-s09",
+                "h4-l68-s10",
+                "h4-l68-s11",
+                "h4-l68-s12"
+              ],
+              "practice": [
+                "h4-l68-s13",
+                "h4-l68-s14",
+                "h4-l68-s15"
+              ],
+              "variants": [
+                "h4-l68-v02"
+              ]
+            },
+            {
+              "words": [
+                "躺|tang3",
+                "不便|bu2 bian4"
+              ],
+              "sentences": [
+                "h4-l68-s16",
+                "h4-l68-s17",
+                "h4-l68-s18",
+                "h4-l68-s19"
+              ],
+              "practice": [
+                "h4-l68-s20",
+                "h4-l68-s42",
+                "h4-l68-s43"
+              ],
+              "variants": [
+                "h4-l68-v03"
+              ]
+            },
+            {
+              "words": [
+                "说明书|shuo1 ming2 shu1",
+                "说明|shuo1 ming2"
+              ],
+              "sentences": [
+                "h4-l68-s21",
+                "h4-l68-s22",
+                "h4-l68-s23",
+                "h4-l68-s24"
+              ],
+              "practice": [
+                "h4-l68-s25",
+                "h4-l68-s26",
+                "h4-l68-s27",
+                "h4-l68-s44"
+              ],
+              "variants": [
+                "h4-l68-v04"
+              ]
+            },
+            {
+              "words": [
+                "粗|cu1",
+                "细|xi4"
+              ],
+              "sentences": [
+                "h4-l68-s28",
+                "h4-l68-s29",
+                "h4-l68-s30",
+                "h4-l68-s31"
+              ],
+              "practice": [
+                "h4-l68-s32",
+                "h4-l68-s33",
+                "h4-l68-s34"
+              ],
+              "variants": [
+                "h4-l68-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l68-s35",
+                "h4-l68-s36",
+                "h4-l68-s37"
+              ],
+              "practice": [
+                "h4-l68-s38",
+                "h4-l68-s39",
+                "h4-l68-s40",
+                "h4-l68-s41",
+                "h4-l68-s45"
+              ],
+              "variants": [
+                "h4-l68-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-st16",
+          "title": "Zwei kleine Teile",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l69",
+          "title": "Ein E-Bike",
+          "goal": "Du kannst ein E-Bike kaufen, über Marken, Tempo und Wege in der Stadt sprechen und mit 就是 …，也 … „selbst wenn“ sagen.",
+          "scene": "Lena kauft ein E-Bike, um schneller zur Arbeit und in die Stadt zu kommen.",
+          "kind": "neu",
+          "words": [
+            "电动车|dian4 dong4 che1",
+            "牌子|pai2 zi5",
+            "牌|pai2",
+            "快速|kuai4 su4",
+            "车速|che1 su4",
+            "便于|bian4 yu2",
+            "市区|shi4 qu1",
+            "外出|wai4 chu1",
+            "就是|jiu4 shi4"
+          ],
+          "grammar": [
+            "h4-g420"
+          ],
+          "sentences": [
+            "h4-l69-s01",
+            "h4-l69-s02",
+            "h4-l69-s03",
+            "h4-l69-s04",
+            "h4-l69-s09",
+            "h4-l69-s10",
+            "h4-l69-s11",
+            "h4-l69-s12",
+            "h4-l69-s17",
+            "h4-l69-s18",
+            "h4-l69-s19",
+            "h4-l69-s20",
+            "h4-l69-s29",
+            "h4-l69-s30",
+            "h4-l69-s31",
+            "h4-l69-s32",
+            "h4-l69-s36",
+            "h4-l69-s37",
+            "h4-l69-s38"
+          ],
+          "practice": [
+            "h4-l69-s05",
+            "h4-l69-s06",
+            "h4-l69-s07",
+            "h4-l69-s08",
+            "h4-l69-s13",
+            "h4-l69-s14",
+            "h4-l69-s15",
+            "h4-l69-s16",
+            "h4-l69-s21",
+            "h4-l69-s22",
+            "h4-l69-s23",
+            "h4-l69-s24",
+            "h4-l69-s33",
+            "h4-l69-s34",
+            "h4-l69-s35",
+            "h4-l69-s39",
+            "h4-l69-s40",
+            "h4-l69-s41",
+            "h4-l69-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l69-v01",
+            "h4-l69-v02",
+            "h4-l69-v03",
+            "h4-l69-v04",
+            "h4-l69-v05"
+          ],
+          "write": [
+            "达到|da2 dao4",
+            "北京|bei3 jing1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l69-s03",
+              "gap": 2,
+              "wrong": [
+                "号码|hao4 ma3",
+                "大小|da4 xiao3"
+              ]
+            },
+            {
+              "s": "h4-l69-s18",
+              "gap": 2,
+              "wrong": [
+                "选择|xuan3 ze2",
+                "预习|yu4 xi2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "电动车|dian4 dong4 che1",
+                "牌子|pai2 zi5"
+              ],
+              "sentences": [
+                "h4-l69-s01",
+                "h4-l69-s02",
+                "h4-l69-s03",
+                "h4-l69-s04"
+              ],
+              "practice": [
+                "h4-l69-s05",
+                "h4-l69-s06",
+                "h4-l69-s07",
+                "h4-l69-s08"
+              ],
+              "variants": [
+                "h4-l69-v01"
+              ]
+            },
+            {
+              "words": [
+                "牌|pai2",
+                "快速|kuai4 su4",
+                "车速|che1 su4"
+              ],
+              "sentences": [
+                "h4-l69-s09",
+                "h4-l69-s10",
+                "h4-l69-s11",
+                "h4-l69-s12"
+              ],
+              "practice": [
+                "h4-l69-s13",
+                "h4-l69-s14",
+                "h4-l69-s15",
+                "h4-l69-s16"
+              ],
+              "variants": [
+                "h4-l69-v02"
+              ]
+            },
+            {
+              "words": [
+                "便于|bian4 yu2",
+                "市区|shi4 qu1",
+                "外出|wai4 chu1"
+              ],
+              "sentences": [
+                "h4-l69-s17",
+                "h4-l69-s18",
+                "h4-l69-s19",
+                "h4-l69-s20"
+              ],
+              "practice": [
+                "h4-l69-s21",
+                "h4-l69-s22",
+                "h4-l69-s23",
+                "h4-l69-s24"
+              ],
+              "variants": [
+                "h4-l69-v03"
+              ]
+            },
+            {
+              "words": [
+                "就是|jiu4 shi4"
+              ],
+              "grammar": [
+                "h4-g420"
+              ],
+              "sentences": [
+                "h4-l69-s29",
+                "h4-l69-s30",
+                "h4-l69-s31",
+                "h4-l69-s32"
+              ],
+              "practice": [
+                "h4-l69-s33",
+                "h4-l69-s34",
+                "h4-l69-s35"
+              ],
+              "variants": [
+                "h4-l69-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l69-s36",
+                "h4-l69-s37",
+                "h4-l69-s38"
+              ],
+              "practice": [
+                "h4-l69-s39",
+                "h4-l69-s40",
+                "h4-l69-s41",
+                "h4-l69-s42"
+              ],
+              "variants": [
+                "h4-l69-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l70",
+          "title": "Im Verkehr",
+          "goal": "Du kannst über Straßen, Stau und Ampeln sprechen, mit der Polizei reden und sagen, was das Gesetz verlangt.",
+          "scene": "An einer Kreuzung fährt Lena bei Rot. Ein Verkehrspolizist hält sie an.",
+          "kind": "neu",
+          "words": [
+            "十字路口|shi2 zi4 lu4 kou3",
+            "街道|jie1 dao4",
+            "交通|jiao1 tong1",
+            "堵车|du3 che1",
+            "停止|ting2 zhi3",
+            "交警|jiao1 jing3",
+            "警察|jing3 cha2",
+            "法律|fa3 lv4",
+            "法|fa3"
+          ],
+          "grammar": [
+            "h4-g421"
+          ],
+          "sentences": [
+            "h4-l70-s01",
+            "h4-l70-s02",
+            "h4-l70-s03",
+            "h4-l70-s04",
+            "h4-l70-s09",
+            "h4-l70-s10",
+            "h4-l70-s11",
+            "h4-l70-s12",
+            "h4-l70-s17",
+            "h4-l70-s18",
+            "h4-l70-s19",
+            "h4-l70-s20",
+            "h4-l70-s24",
+            "h4-l70-s25",
+            "h4-l70-s26",
+            "h4-l70-s27",
+            "h4-l70-s31",
+            "h4-l70-s32",
+            "h4-l70-s33"
+          ],
+          "practice": [
+            "h4-l70-s05",
+            "h4-l70-s06",
+            "h4-l70-s07",
+            "h4-l70-s08",
+            "h4-l70-s13",
+            "h4-l70-s14",
+            "h4-l70-s15",
+            "h4-l70-s16",
+            "h4-l70-s21",
+            "h4-l70-s22",
+            "h4-l70-s23",
+            "h4-l70-s28",
+            "h4-l70-s29",
+            "h4-l70-s30",
+            "h4-l70-s39",
+            "h4-l70-s34",
+            "h4-l70-s35",
+            "h4-l70-s36",
+            "h4-l70-s37",
+            "h4-l70-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l70-v01",
+            "h4-l70-v02",
+            "h4-l70-v03",
+            "h4-l70-v04",
+            "h4-l70-v05"
+          ],
+          "write": [
+            "停止|ting2 zhi3",
+            "表示|biao3 shi4"
+          ],
+          "drills": [
+            {
+              "s": "h4-l70-s02",
+              "gap": 2,
+              "wrong": [
+                "街道|jie1 dao4",
+                "市区|shi4 qu1"
+              ]
+            },
+            {
+              "s": "h4-l70-s10",
+              "gap": 8,
+              "wrong": [
+                "外出|wai4 chu1",
+                "抬|tai2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "十字路口|shi2 zi4 lu4 kou3",
+                "街道|jie1 dao4",
+                "交通|jiao1 tong1"
+              ],
+              "sentences": [
+                "h4-l70-s01",
+                "h4-l70-s02",
+                "h4-l70-s03",
+                "h4-l70-s04"
+              ],
+              "practice": [
+                "h4-l70-s05",
+                "h4-l70-s06",
+                "h4-l70-s07",
+                "h4-l70-s08"
+              ],
+              "variants": [
+                "h4-l70-v01"
+              ]
+            },
+            {
+              "words": [
+                "堵车|du3 che1",
+                "停止|ting2 zhi3"
+              ],
+              "sentences": [
+                "h4-l70-s09",
+                "h4-l70-s10",
+                "h4-l70-s11",
+                "h4-l70-s12"
+              ],
+              "practice": [
+                "h4-l70-s13",
+                "h4-l70-s14",
+                "h4-l70-s15",
+                "h4-l70-s16"
+              ],
+              "variants": [
+                "h4-l70-v02"
+              ]
+            },
+            {
+              "words": [
+                "交警|jiao1 jing3",
+                "警察|jing3 cha2"
+              ],
+              "grammar": [
+                "h4-g421"
+              ],
+              "sentences": [
+                "h4-l70-s17",
+                "h4-l70-s18",
+                "h4-l70-s19",
+                "h4-l70-s20"
+              ],
+              "practice": [
+                "h4-l70-s21",
+                "h4-l70-s22",
+                "h4-l70-s23"
+              ],
+              "variants": [
+                "h4-l70-v03"
+              ]
+            },
+            {
+              "words": [
+                "法律|fa3 lv4",
+                "法|fa3"
+              ],
+              "sentences": [
+                "h4-l70-s24",
+                "h4-l70-s25",
+                "h4-l70-s26",
+                "h4-l70-s27"
+              ],
+              "practice": [
+                "h4-l70-s28",
+                "h4-l70-s29",
+                "h4-l70-s30",
+                "h4-l70-s39"
+              ],
+              "variants": [
+                "h4-l70-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l70-s31",
+                "h4-l70-s32",
+                "h4-l70-s33"
+              ],
+              "practice": [
+                "h4-l70-s34",
+                "h4-l70-s35",
+                "h4-l70-s36",
+                "h4-l70-s37",
+                "h4-l70-s38"
+              ],
+              "variants": [
+                "h4-l70-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-pc16",
+          "title": "Aus dem Taxi gesehen",
+          "goal": "Du hörst, wie Xinyi und Haoran über den Verkehr in Hamburg und Peking sprechen, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-tr16",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein leeres Zimmer“, „Ein E-Bike“ und „Im Verkehr“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l71",
+          "title": "Erster Tag im Master",
+          "goal": "Du kannst vom Studienbeginn und deiner Gruppe erzählen, Gründe mit 首先 …，其次 … ordnen und „einander“ sagen.",
+          "scene": "Lena beginnt ihren Master. In ihrer Gruppe sind nur wenige Ausländer.",
+          "kind": "neu",
+          "words": [
+            "入学|ru4 xue2",
+            "食堂|shi2 tang2",
+            "重视|zhong4 shi4",
+            "小组|xiao3 zu3",
+            "组|zu3",
+            "之间|zhi1 jian1",
+            "其次|qi2 ci4",
+            "之中|zhi1 zhong1",
+            "其中|qi2 zhong1",
+            "同时|tong2 shi2",
+            "互相|hu4 xiang1",
+            "相互|xiang1 hu4"
+          ],
+          "grammar": [
+            "h4-g422",
+            "h4-g423"
+          ],
+          "sentences": [
+            "h4-l71-s01",
+            "h4-l71-s02",
+            "h4-l71-s03",
+            "h4-l71-s04",
+            "h4-l71-s09",
+            "h4-l71-s10",
+            "h4-l71-s11",
+            "h4-l71-s12",
+            "h4-l71-s15",
+            "h4-l71-s16",
+            "h4-l71-s17",
+            "h4-l71-s18",
+            "h4-l71-s22",
+            "h4-l71-s23",
+            "h4-l71-s24",
+            "h4-l71-s25",
+            "h4-l71-s31",
+            "h4-l71-s32",
+            "h4-l71-s33",
+            "h4-l71-s34",
+            "h4-l71-s39",
+            "h4-l71-s40",
+            "h4-l71-s41"
+          ],
+          "practice": [
+            "h4-l71-s05",
+            "h4-l71-s06",
+            "h4-l71-s07",
+            "h4-l71-s08",
+            "h4-l71-s13",
+            "h4-l71-s14",
+            "h4-l71-s42",
+            "h4-l71-s43",
+            "h4-l71-s19",
+            "h4-l71-s20",
+            "h4-l71-s21",
+            "h4-l71-s50",
+            "h4-l71-s26",
+            "h4-l71-s27",
+            "h4-l71-s28",
+            "h4-l71-s29",
+            "h4-l71-s35",
+            "h4-l71-s36",
+            "h4-l71-s37",
+            "h4-l71-s38",
+            "h4-l71-s44",
+            "h4-l71-s45",
+            "h4-l71-s46",
+            "h4-l71-s47",
+            "h4-l71-s49"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l71-v01",
+            "h4-l71-v02",
+            "h4-l71-v03",
+            "h4-l71-v04",
+            "h4-l71-v05",
+            "h4-l71-v06"
+          ],
+          "write": [
+            "正式|zheng4 shi4",
+            "食品|shi2 pin3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l71-s02",
+              "gap": 0,
+              "wrong": [
+                "外出|wai4 chu1",
+                "停止|ting2 zhi3"
+              ]
+            },
+            {
+              "s": "h4-l71-s24",
+              "gap": 6,
+              "wrong": [
+                "其中|qi2 zhong1",
+                "之间|zhi1 jian1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "入学|ru4 xue2",
+                "食堂|shi2 tang2",
+                "重视|zhong4 shi4"
+              ],
+              "sentences": [
+                "h4-l71-s01",
+                "h4-l71-s02",
+                "h4-l71-s03",
+                "h4-l71-s04"
+              ],
+              "practice": [
+                "h4-l71-s05",
+                "h4-l71-s06",
+                "h4-l71-s07",
+                "h4-l71-s08"
+              ],
+              "variants": [
+                "h4-l71-v01"
+              ]
+            },
+            {
+              "words": [
+                "小组|xiao3 zu3",
+                "组|zu3",
+                "之间|zhi1 jian1"
+              ],
+              "sentences": [
+                "h4-l71-s09",
+                "h4-l71-s10",
+                "h4-l71-s11",
+                "h4-l71-s12"
+              ],
+              "practice": [
+                "h4-l71-s13",
+                "h4-l71-s14",
+                "h4-l71-s42",
+                "h4-l71-s43"
+              ],
+              "variants": [
+                "h4-l71-v02"
+              ]
+            },
+            {
+              "words": [
+                "其次|qi2 ci4"
+              ],
+              "grammar": [
+                "h4-g422"
+              ],
+              "sentences": [
+                "h4-l71-s15",
+                "h4-l71-s16",
+                "h4-l71-s17",
+                "h4-l71-s18"
+              ],
+              "practice": [
+                "h4-l71-s19",
+                "h4-l71-s20",
+                "h4-l71-s21",
+                "h4-l71-s50"
+              ],
+              "variants": [
+                "h4-l71-v03"
+              ]
+            },
+            {
+              "words": [
+                "之中|zhi1 zhong1",
+                "其中|qi2 zhong1",
+                "同时|tong2 shi2"
+              ],
+              "sentences": [
+                "h4-l71-s22",
+                "h4-l71-s23",
+                "h4-l71-s24",
+                "h4-l71-s25"
+              ],
+              "practice": [
+                "h4-l71-s26",
+                "h4-l71-s27",
+                "h4-l71-s28",
+                "h4-l71-s29"
+              ],
+              "variants": [
+                "h4-l71-v04"
+              ]
+            },
+            {
+              "words": [
+                "互相|hu4 xiang1",
+                "相互|xiang1 hu4"
+              ],
+              "grammar": [
+                "h4-g423"
+              ],
+              "sentences": [
+                "h4-l71-s31",
+                "h4-l71-s32",
+                "h4-l71-s33",
+                "h4-l71-s34"
+              ],
+              "practice": [
+                "h4-l71-s35",
+                "h4-l71-s36",
+                "h4-l71-s37",
+                "h4-l71-s38"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l71-s39",
+                "h4-l71-s40",
+                "h4-l71-s41"
+              ],
+              "practice": [
+                "h4-l71-s44",
+                "h4-l71-s45",
+                "h4-l71-s46",
+                "h4-l71-s47",
+                "h4-l71-s49"
+              ],
+              "variants": [
+                "h4-l71-v05",
+                "h4-l71-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-cv16",
+          "title": "Nur ein Freund",
+          "goal": "Du spielst Lena und unterhältst dich in der Mensa mit einer Studentin aus deiner Gruppe.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-t16",
+          "title": "Test: Allein in Peking",
+          "goal": "Du zeigst, dass du über Möbel, E-Bikes, Verkehr und Studienbeginn sprechen und 就是 …，也 … und 首先 …，其次 … nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l68-s01",
+            "h4-l68-s04",
+            "h4-l68-s10",
+            "h4-l68-s16",
+            "h4-l68-s18",
+            "h4-l68-s21",
+            "h4-l68-s28",
+            "h4-l68-s36",
+            "h4-l69-s01",
+            "h4-l69-s03",
+            "h4-l69-s09",
+            "h4-l69-s11",
+            "h4-l69-s17",
+            "h4-l69-s29",
+            "h4-l69-s30",
+            "h4-l70-s02",
+            "h4-l70-s09",
+            "h4-l70-s10",
+            "h4-l70-s17",
+            "h4-l70-s19",
+            "h4-l70-s24",
+            "h4-l70-s25",
+            "h4-l71-s01",
+            "h4-l71-s10",
+            "h4-l71-s15",
+            "h4-l71-s17",
+            "h4-l71-s23",
+            "h4-l71-s24",
+            "h4-l71-s31",
+            "h4-l71-s34"
+          ],
+          "write": [
+            "台|tai2",
+            "取|qu3",
+            "达到|da2 dao4",
+            "北京|bei3 jing1",
+            "停止|ting2 zhi3",
+            "表示|biao3 shi4",
+            "正式|zheng4 shi4",
+            "食品|shi2 pin3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l68-s01",
+                "h4-l68-s04",
+                "h4-l68-s10",
+                "h4-l68-s16",
+                "h4-l68-s18",
+                "h4-l68-s21",
+                "h4-l68-s28",
+                "h4-l68-s36"
+              ]
+            },
+            {
+              "review": [
+                "h4-l69-s01",
+                "h4-l69-s03",
+                "h4-l69-s09",
+                "h4-l69-s11",
+                "h4-l69-s17",
+                "h4-l69-s29",
+                "h4-l69-s30",
+                "h4-l70-s02"
+              ]
+            },
+            {
+              "review": [
+                "h4-l70-s09",
+                "h4-l70-s10",
+                "h4-l70-s17",
+                "h4-l70-s19",
+                "h4-l70-s24",
+                "h4-l70-s25",
+                "h4-l71-s01",
+                "h4-l71-s10"
+              ]
+            },
+            {
+              "review": [
+                "h4-l71-s15",
+                "h4-l71-s17",
+                "h4-l71-s23",
+                "h4-l71-s24",
+                "h4-l71-s31",
+                "h4-l71-s34"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-l69-zeichen",
+          "after": "h4-l69"
+        },
+        {
+          "id": "h4-u16-zeichen",
+          "after": "h4-cv16"
+        }
+      ]
     }
   ]
 }
