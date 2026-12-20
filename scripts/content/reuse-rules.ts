@@ -5,8 +5,11 @@
 //
 // 1. Jedes neue Wort steht in mindestens MIN_SENTENCES Lernsätzen der Stufe.
 // 2. Jede Regelkarte kommt in mindestens MIN_LATER_LESSONS späteren Lektionen wieder. Erkannt an ihren Schlüsselwörtern:
-//    neue Wörter ihrer Lektion, die in den Mustern der Karte stehen (把, 虽然 …). Karten ohne solche Wörter (reine
-//    Satzbauregeln), Kultur-Karten und Gegenüberstellungen misst die Regel nicht.
+//    neue Wörter ihrer Lektion, die als eigenes Stück in den Mustern der Karte stehen (把, 虽然 …). Hat eine Karte mehrere
+//    (Sammelkarten wie 重新 / 再次 / 往往 / 偶尔), muss jedes für sich so oft wiederkommen. Karten ohne eigenes neues Wort
+//    (Muster aus bekannten Wörtern wie 再也不, 不是 … 而是) misst die Regel an ihren Mustern: Eine Lektion zählt, wenn ein
+//    Lernsatz die chinesischen Stücke eines Musters in dieser Reihenfolge enthält. Karten, deren Muster gar kein
+//    Chinesisch enthalten, Kultur-Karten und Gegenüberstellungen misst die Regel nicht.
 // 3. Mindestens MIN_PREV_SHARE der neuen Wörter der Stufe davor stehen in Lernsätzen dieser Stufe.
 // 4. Jede Hälfte der Stufe hat eine Wiederholungslektion ohne neue Wörter (kind „neu“, words leer).
 // 5. Geschichten (ohne Alltagstexte), Gespräche und Podcasts werden spürbar länger: Im letzten Drittel des Pfads haben sie
@@ -41,7 +44,7 @@ interface Text {
 export interface ReuseLevel {
   level: number
   units: { id: string; lessons: Item[] }[]
-  sentences: { id: string; words: string[] }[]
+  sentences: { id: string; words: string[]; zh?: string }[]
   grammar: Card[]
   stories?: Text[]
   conversations?: Text[]
@@ -53,6 +56,33 @@ const surface = (k: string) => k.split('|')[0]
 const han = (t: Text) => t.lines.reduce((n, l) => n + [...l.zh].filter((c) => c >= '\u4e00' && c <= '\u9fff').length, 0)
 const list = (xs: string[]) => xs.slice(0, MAX_EXAMPLES).join(', ') + (xs.length > MAX_EXAMPLES ? ` … (${xs.length})` : '')
 const mean = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length
+
+/**
+ * Die chinesischen Stücke eines Musters in Reihenfolge, je Stück die Möglichkeiten: „重新 / 再次 + Verb“ → [[重新, 再次]],
+ * „把 + Ding + 往 + Ort“ → [[把], [往]]. Was in Klammern steht (Pinyin, Freiwilliges), zählt nicht.
+ */
+export function patternPieces(form: string): string[][] {
+  const tokens = form.replace(/\([^)]*\)/g, ' ').match(/[\u4e00-\u9fff]+|\//g) ?? []
+  const pieces: string[][] = []
+  tokens.forEach((tok, i) => {
+    if (tok === '/') return
+    if (i > 0 && tokens[i - 1] === '/' && pieces.length) pieces[pieces.length - 1].push(tok)
+    else pieces.push([tok])
+  })
+  return pieces
+}
+
+/** Ob ein Satz die Stücke eines Musters in dieser Reihenfolge enthält (je Stück eine der Möglichkeiten) */
+export function followsPattern(zh: string, pieces: readonly string[][]): boolean {
+  let at = 0
+  for (const options of pieces) {
+    const hits = options.map((o) => [zh.indexOf(o, at), o.length]).filter(([i]) => i >= 0)
+    if (!hits.length) return false
+    const [i, len] = hits.reduce((a, b) => (b[0] < a[0] ? b : a))
+    at = i + len
+  }
+  return true
+}
 
 /** Lektion eines Satzes: h3-l14-s29 → h3-l14 (Abwandlungen h3-l14-v03 ebenso) */
 const lessonOfSentence = (id: string) => id.slice(0, id.lastIndexOf('-'))
@@ -77,9 +107,11 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
     const lessons = path.filter((l) => l.kind === 'neu')
     const order = lessons.map((l) => l.id)
     const wordsByLesson = new Map<string, Set<string>>()
+    const textsByLesson = new Map<string, string[]>()
     const sentenceCount = new Map<string, number>()
     for (const s of lv.sentences) {
       const lid = lessonOfSentence(s.id)
+      if (s.zh) textsByLesson.set(lid, [...(textsByLesson.get(lid) ?? []), s.zh])
       const set = wordsByLesson.get(lid) ?? new Set<string>()
       for (const k of new Set(s.words)) {
         set.add(k)
@@ -105,18 +137,25 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
       for (const id of ids) {
         const card = cards.get(id)
         if (!card || card.contrast || card.title.startsWith('Kultur')) continue
-        const forms = (card.patterns ?? []).map((p) => p.form).join(' ')
-        const keys = (l.words ?? []).filter((k) => forms.includes(surface(k)))
-        if (!keys.length) {
-          unmeasured++
-          continue
-        }
-        const later = order.slice(i + 1).filter((lid) => keys.some((k) => wordsByLesson.get(lid)?.has(k))).length
-        if (later < MIN_LATER_LESSONS) fewLater.push(`${id} ${card.title} (${keys.map(surface).join(' ')}: ${later})`)
+        const patterns = (card.patterns ?? []).map((p) => patternPieces(p.form)).filter((p) => p.length)
+        const pieces = new Set(patterns.flat(2))
+        const keys = (l.words ?? []).filter((k) => pieces.has(surface(k)))
+        const rest = order.slice(i + 1)
+        if (keys.length) {
+          // jedes Schlüsselwort für sich, damit bei Sammelkarten keins verschwindet
+          for (const k of keys) {
+            const later = rest.filter((lid) => wordsByLesson.get(lid)?.has(k)).length
+            if (later < MIN_LATER_LESSONS) fewLater.push(`${id} ${card.title} (${surface(k)}: ${later})`)
+          }
+        } else if (patterns.length) {
+          const later = rest.filter((lid) => (textsByLesson.get(lid) ?? []).some((zh) => patterns.some((p) => followsPattern(zh, p)))).length
+          const shown = [...new Set(patterns.map((p) => p.map((o) => o.join('/')).join(' … ')))].join(' | ')
+          if (later < MIN_LATER_LESSONS) fewLater.push(`${id} ${card.title} (Muster ${shown}: ${later})`)
+        } else unmeasured++
       }
     }
     report(`Regelkarte in weniger als ${MIN_LATER_LESSONS} späteren Lektionen`, fewLater)
-    if (unmeasured) notes.push(`HSK ${lv.level}: ${unmeasured} Regelkarten ohne eigenes Schlüsselwort, Wiederkehr nicht gemessen`)
+    if (unmeasured) notes.push(`HSK ${lv.level}: ${unmeasured} Regelkarten ohne chinesisches Muster, Wiederkehr nicht gemessen`)
 
     // 3. Wortschatz der Stufe davor im Gebrauch
     const prev = sorted.find((x) => x.level === lv.level - 1)

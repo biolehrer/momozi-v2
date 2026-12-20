@@ -1,6 +1,6 @@
 // Prüft die Regeln zum Wiederholen und Steigern innerhalb einer Stufe (reuse-rules.ts) an kleinen gebauten Stufen.
 import { describe, expect, it } from 'vitest'
-import { checkReuse, type ReuseLevel } from './reuse-rules.ts'
+import { checkReuse, followsPattern, patternPieces, type ReuseLevel } from './reuse-rules.ts'
 
 const W = (s: string) => `${s}|x1`
 const S = (lesson: string, n: number, ...words: string[]) => ({ id: `${lesson}-s${n}`, words: words.map(W) })
@@ -101,5 +101,44 @@ describe('checkReuse', () => {
     expect(r.problems.filter((p) => p.includes('Wörter von HSK 3'))).toEqual([
       'HSK 4, nur 50 % der Wörter von HSK 3 in Lernsätzen (mindestens 80 %), fehlen etwa: 甲, 乙, 丙, 丁',
     ])
+  })
+
+  it('misst bei Sammelkarten jedes Schlüsselwort für sich', () => {
+    const lv = level(4)
+    const l1 = lv.units[0].lessons[0]
+    l1.words = [W('把'), W('书'), W('往')]
+    lv.grammar[0].patterns = [{ form: 'A + 把 / 往 + Ding + Verb' }]
+    lv.sentences.push(S('h4-l1', 4, '往'), S('h4-l1', 5, '往'), S('h4-l1', 6, '往'), S('h4-l2', 3, '往'))
+    // 把 kommt in drei späteren Lektionen wieder, 往 nur in einer: das reicht nicht mehr
+    expect(checkReuse([lv]).problems).toEqual(['HSK 4, Regelkarte in weniger als 3 späteren Lektionen: h4-g1 Der 把-Satz (往: 1)'])
+  })
+
+  it('zählt nur Wörter, die als eigenes Stück im Muster stehen', () => {
+    const lv = level(4)
+    lv.units[0].lessons[0].words = [W('把'), W('书')]
+    // 书 steckt nur in 书包, ist also kein Schlüsselwort der Karte
+    lv.grammar[0].patterns = [{ form: 'A + 把 + 书包 + Verb' }]
+    expect(checkReuse([lv]).problems).toEqual([])
+  })
+
+  it('misst Karten ohne eigenes neues Wort an ihren Mustern', () => {
+    const lv = level(4)
+    lv.grammar[0].patterns = [{ form: '再也不 / 再也没 + Verb (+ 了)' }]
+    lv.units[0].lessons[0].words = [W('书')]
+    const zh = (l: string, n: number, text: string) => ({ id: `${l}-s${n}`, words: [W('书')], zh: text })
+    lv.sentences.push(zh('h4-l2', 9, '他再也不来了。'), zh('h4-l3', 9, '我再也没去过。'))
+    expect(checkReuse([lv]).problems).toEqual([
+      'HSK 4, Regelkarte in weniger als 3 späteren Lektionen: h4-g1 Der 把-Satz (Muster 再也不/再也没: 2)',
+    ])
+    lv.sentences.push(zh('h4-l4', 9, '她再也不说了。'))
+    expect(checkReuse([lv]).problems).toEqual([])
+  })
+
+  it('zerlegt Muster in chinesische Stücke und findet sie in Reihenfolge', () => {
+    expect(patternPieces('重新 / 再次 + Verb')).toEqual([['重新', '再次']])
+    expect(patternPieces('不是 …，而是 … (bú shì)')).toEqual([['不是'], ['而是']])
+    expect(patternPieces('Verb + 了 (le)')).toEqual([['了']])
+    expect(followsPattern('他不是老师，而是学生。', [['不是'], ['而是']])).toBe(true)
+    expect(followsPattern('他而是不是', [['不是'], ['而是']])).toBe(false)
   })
 })
