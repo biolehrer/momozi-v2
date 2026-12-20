@@ -311,7 +311,8 @@ type Sheet = {
   shadow: HTMLElement
   shot: Shot | null
 }
-type Stage = { el: HTMLElement; tint: HTMLElement; sheets: Sheet[]; key: ScreenKey; width: number }
+/** `size`: Länge (px) der Bühne entlang der Fahrt; `vertical`: Die Seiten liegen untereinander (Leiste links) */
+type Stage = { el: HTMLElement; tint: HTMLElement; sheets: Sheet[]; key: ScreenKey; size: number; vertical: boolean }
 
 /** Ecken: an welchen Kanten sie sitzen */
 const CORNERS = [
@@ -332,15 +333,19 @@ function layer(parent: HTMLElement, style: Partial<CSSStyleDeclaration>): HTMLEl
 /**
  * Bühne bauen: Grund, darüber die Schatten aller Blätter (so fallen sie nur auf den Grund, nie auf ein Nachbarblatt),
  * darüber die Blätter. Jedes Teil, das sich bewegt, ist eine eigene Ebene mit fester Auflösung (will-change), damit
- * Verschieben und Verkleinern nichts neu zeichnet.
+ * Verschieben und Verkleinern nichts neu zeichnet. `vertical`: Die Seiten liegen untereinander, die Bühne neben der
+ * Leiste links (über der Fläche der Seiten, `padding-left` der App).
  */
-function build(app: HTMLElement, count: number): Stage {
+function build(app: HTMLElement, count: number, vertical: boolean): Stage {
+  // Breite der Leiste links, neben der die Seiten liegen
+  const nav = vertical ? parseFloat(getComputedStyle(app).paddingLeft) || 0 : 0
   const el = document.createElement('div')
   el.dataset.pager = ''
   el.setAttribute('aria-hidden', 'true')
   Object.assign(el.style, {
     position: 'fixed',
     inset: '0',
+    left: `${nav}px`,
     zIndex: '9',
     overflow: 'hidden',
     contain: 'strict',
@@ -357,8 +362,9 @@ function build(app: HTMLElement, count: number): Stage {
     // das Blatt bewegt sich als Ganzes; darin die Fläche, die den nachziehenden Inhalt beschneidet, und die Ecken
     const s = layer(el, { willChange: 'transform' })
     const page = layer(s, { overflow: 'hidden', background: 'var(--bg)' })
-    const back = layer(page, { overflow: 'hidden', willChange: 'transform' })
-    const front = layer(page, { overflow: 'hidden', willChange: 'transform' })
+    // die Abbilder liegen an ihrer Stelle auf dem Bildschirm: Ihre Flächen beginnen am linken Rand, auch neben der Leiste
+    const back = layer(page, { overflow: 'hidden', willChange: 'transform', left: `${-nav}px` })
+    const front = layer(page, { overflow: 'hidden', willChange: 'transform', left: `${-nav}px` })
     // Maske einer Ecke: außerhalb einer runden Fläche Grund samt dem Schatten, den das Blatt dort wirft (ohne ihn wirkte
     // die Ecke im Dunkeln eckig, Grund und Seite sind fast gleich dunkel), innen durchsichtig. Sie wächst aus der Ecke.
     const out = `${-CORNER_EDGE}px`
@@ -392,7 +398,8 @@ function build(app: HTMLElement, count: number): Stage {
     return { index, el: s, back, front, corners, shadow, shot: null }
   })
   app.append(el)
-  return { el, tint, sheets, key: screenKey(), width: el.clientWidth || innerWidth }
+  const size = (vertical ? el.clientHeight : el.clientWidth) || (vertical ? innerHeight : innerWidth)
+  return { el, tint, sheets, key: screenKey(), size, vertical }
 }
 
 /** zuletzt gesetzte Werte je Element: nur Änderungen schreiben (jedes Schreiben kostet den Browser einen Abgleich) */
@@ -426,15 +433,17 @@ function fill(s: Sheet, shot: Shot | null): boolean {
 /** Stile der Bühne für einen Stand: Grund, Schatten, Ecken, nachziehender Inhalt und je Blatt Lage und Maßstab */
 type Looks = { tint: string; shadow: string; corner: string; lag: string; sheets: string[] }
 function looks(stage: Stage, p: Pick<Pose, 'f' | 'trail' | 'lift'>): Looks {
-  const k = sheetAt(stage.width, p.f, p.trail, p.lift)
+  const k = sheetAt(stage.size, p.f, p.trail, p.lift)
+  // entlang der Fahrt verschoben: nebeneinander waagrecht, untereinander senkrecht
+  const move = (px: string) => (stage.vertical ? `translate3d(0, ${px}px, 0)` : `translate3d(${px}px, 0, 0)`)
   return {
     tint: p.lift < 0.002 ? '0' : p.lift.toFixed(3),
     // fast 0 statt 0: Schatten und Ecken bleiben gezeichnet
     shadow: Math.max(0.002, Math.min(1, p.lift * 3)).toFixed(3),
     corner: `scale(${Math.max(0.001, Math.min(1, p.lift)).toFixed(3)})`,
-    lag: `translate3d(${(k.lag / k.scale).toFixed(1)}px, 0, 0)`,
+    lag: move((k.lag / k.scale).toFixed(1)),
     sheets: stage.sheets.map(
-      (s) => `translate3d(${Math.round((s.index - p.f) * k.pitch * 10) / 10}px, 0, 0) scale(${k.scale.toFixed(4)})`,
+      (s) => `${move(String(Math.round((s.index - p.f) * k.pitch * 10) / 10))} scale(${k.scale.toFixed(4)})`,
     ),
   }
 }
@@ -461,13 +470,14 @@ const unidle = (id: number) => (typeof cancelIdleCallback === 'function' ? cance
 /**
  * `current`: Reiter, den der Router gerade zeigt; `go`: zu einem Reiter wechseln, erfüllt, sobald die neue Seite steht;
  * `flying`: ist der Tropfen der Leiste noch unterwegs? Er bewegt sich mit der App und stünde still, solange sie die neue
- * Seite aufbaut.
+ * Seite aufbaut. `vertical`: Stehen die Reiter untereinander (Leiste links)? Dann liegen auch die Seiten untereinander.
  */
 export function tabPager(
   count: number,
   current: () => number,
   go: (index: number) => Promise<void>,
   flying: () => boolean = () => false,
+  vertical: () => boolean = () => false,
 ): TabPager {
   let stage: Stage | null = null
   /** seit wann (ms) der Inhalt der Bühne so ist, wie er ist: Neues braucht ein paar Bilder, bis es gezeichnet ist */
@@ -531,10 +541,17 @@ export function tabPager(
     const app = shell()
     if (!app) return
     const key = screenKey()
-    if (stage && (stage.el.parentElement !== app || shotFit(stage.key, key) === 'off' || stage.key.h !== key.h))
+    const down = vertical()
+    if (
+      stage &&
+      (stage.el.parentElement !== app ||
+        shotFit(stage.key, key) === 'off' ||
+        stage.key.h !== key.h ||
+        stage.vertical !== down)
+    )
       discard()
     if (!stage) {
-      stage = build(app, count)
+      stage = build(app, count, down)
       built = performance.now()
     }
     const i = current()
