@@ -10459,6 +10459,733 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-pc15",
+      "title": "Dreißig Punkte",
+      "scene": "Xinyi fliegt am Samstag nach Hamburg. Haoran hat für sie eine lange Liste geschrieben.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc15-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen, unseren Podcast zu hören! Ich bin Xinyi."
+        },
+        {
+          "id": "h4-pc15-02",
+          "who": "haoran",
+          "zh": "大家好，我是浩然。这是欣怡去汉堡以前的最后一次节目。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这|zhe4",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "以前|yi3 qian2",
+            "的|de5",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "次|ci4",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/hao4 ran2 . zhe4/shi4/xin1 yi2/qu4/han4 bao2/yi3 qian2/de5/zui4 hou4/yi2/ci4/jie2 mu4 .",
+          "de": "Hallo zusammen, ich bin Haoran. Das ist die letzte Sendung, bevor Xinyi nach Hamburg geht.",
+          "lit": "Hallo alle, ich bin Haoran. Das ist die letzte Sendung, bevor Xinyi nach Hamburg geht."
+        },
+        {
+          "id": "h4-pc15-03",
+          "who": "xinyi",
+          "zh": "对，这个星期六我就要走了。以后我们在网上做节目。",
+          "words": [
+            "对|dui4",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我|wo3",
+            "就|jiu4",
+            "要|yao4",
+            "走|zou3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "我们|wo3 men5",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "做|zuo4",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "dui4 , zhe4 ge5/xing1 qi1/liu4/wo3/jiu4/yao4/zou3/le5 . yi3 hou4/wo3 men5/zai4/wang3 shang5/zuo4/jie2 mu4 .",
+          "de": "Ja, diesen Samstag fliege ich. Danach machen wir die Sendung übers Internet.",
+          "lit": "Ja, diesen Samstag gehe ich schon. Später machen wir die Sendung im Internet."
+        },
+        {
+          "id": "h4-pc15-04",
+          "who": "haoran",
+          "zh": "汉堡比北京晚六个小时。北京晚上八点，汉堡是下午两点。",
+          "words": [
+            "汉堡|han4 bao3",
+            "比|bi3",
+            "北京|bei3 jing1",
+            "晚|wan3",
+            "六|liu4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "北京|bei3 jing1",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "汉堡|han4 bao3",
+            "是|shi4",
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3"
+          ],
+          "spoken": "han4 bao2/bi2/bei3 jing1/wan3/liu4/ge5/xiao3 shi2 . bei3 jing1/wan3 shang5/ba1/dian3 , han4 bao3/shi4/xia4 wu2/liang2/dian3 .",
+          "de": "Hamburg ist sechs Stunden hinter Peking. Wenn es in Peking acht Uhr abends ist, ist es in Hamburg zwei Uhr nachmittags.",
+          "lit": "Hamburg ist sechs Stunden später als Peking. Peking acht Uhr abends, Hamburg ist zwei Uhr nachmittags."
+        },
+        {
+          "id": "h4-pc15-05",
+          "who": "xinyi",
+          "zh": "所以我们的节目还是晚上八点。浩然，千万别迟到。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "还是|hai2 shi5",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "浩然|hao4 ran2",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "迟到|chi2 dao4"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/de5/jie2 mu4/hai2 shi5/wan3 shang5/ba1/dian3 . hao4 ran2 , qian1 wan4/bie2/chi2 dao4 .",
+          "de": "Unsere Sendung bleibt also um acht Uhr abends. Haoran, komm bloß nicht zu spät.",
+          "lit": "Also ist unsere Sendung weiter um acht Uhr abends. Haoran, komm bloß nicht zu spät."
+        },
+        {
+          "id": "h4-pc15-06",
+          "who": "haoran",
+          "zh": "我现在每次都准时！今天我还提前到了呢。",
+          "words": [
+            "我|wo3",
+            "现在|xian4 zai4",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "准时|zhun3 shi2",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "还|hai2",
+            "提前|ti2 qian2",
+            "到|dao4",
+            "了|le5",
+            "呢|ne5"
+          ],
+          "spoken": "wo3/xian4 zai4/mei3/ci4/dou1/zhun3 shi2 ! jin1 tian1/wo3/hai2/ti2 qian2/dao4/le5/ne5 .",
+          "de": "Ich bin jetzt jedes Mal pünktlich! Heute war ich sogar früher da.",
+          "lit": "Ich bin jetzt jedes Mal pünktlich! Heute bin ich sogar früher angekommen."
+        },
+        {
+          "id": "h4-pc15-07",
+          "who": "xinyi",
+          "zh": "好吧。很多听众问我，去汉堡要带什么。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "很|hen3",
+            "多|duo1",
+            "听众|ting1 zhong4",
+            "问|wen4",
+            "我|wo3",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "要|yao4",
+            "带|dai4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao3/ba5 . hen3/duo1/ting1 zhong4/wen4/wo3 , qu4/han4 bao3/yao4/dai4/shen2 me5 .",
+          "de": "Na gut. Viele Hörer fragen mich, was ich nach Hamburg mitnehme.",
+          "lit": "Na gut. Viele Hörer fragen mich, was man mitnehmen muss, wenn man nach Hamburg geht."
+        },
+        {
+          "id": "h4-pc15-08",
+          "who": "haoran",
+          "zh": "这个问题我帮你想好了，一共三十条。",
+          "words": [
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "帮|bang1",
+            "你|ni3",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "一共|yi2 gong4",
+            "三|san1",
+            "十|shi2",
+            "条|tiao2"
+          ],
+          "spoken": "zhe4 ge5/wen4 ti2/wo3/bang1/ni2/xiang2/hao3/le5 , yi2 gong4/san1/shi2/tiao2 .",
+          "de": "Darüber habe ich für dich schon nachgedacht: insgesamt dreißig Punkte.",
+          "lit": "Diese Frage habe ich für dich fertig durchdacht, insgesamt dreißig Punkte."
+        },
+        {
+          "id": "h4-pc15-09",
+          "who": "xinyi",
+          "zh": "三十条？丽娜已经提醒过我了：护照、签证、雨伞，还有现金。",
+          "words": [
+            "三|san1",
+            "十|shi2",
+            "条|tiao2",
+            "丽娜|li4 na4",
+            "已经|yi3 jing1",
+            "提醒|ti2 xing3",
+            "过|guo5",
+            "我|wo3",
+            "了|le5",
+            "护照|hu4 zhao4",
+            "签证|qian1 zheng4",
+            "雨|yu3",
+            "伞|san3",
+            "还|hai2",
+            "有|you3",
+            "现金|xian4 jin1"
+          ],
+          "spoken": "san1/shi2/tiao2 ? li4 na4/yi3 jing1/ti2 xing3/guo5/wo3/le5 : hu4 zhao4 , qian1 zheng4 , yu2/san3 , hai2/you3/xian4 jin1 .",
+          "de": "Dreißig? Lena hat mich schon an alles erinnert: Pass, Visum, Regenschirm und Bargeld.",
+          "lit": "Dreißig Punkte? Lena hat mich schon erinnert: Pass, Visum, Regenschirm und dazu Bargeld."
+        },
+        {
+          "id": "h4-pc15-10",
+          "who": "haoran",
+          "zh": "那些都太简单了。第一条：别人的手表，千万别动。",
+          "words": [
+            "那些|na4 xie1",
+            "都|dou1",
+            "太|tai4",
+            "简单|jian3 dan1",
+            "了|le5",
+            "第|di4",
+            "一|yi1",
+            "条|tiao2",
+            "别人|bie2 ren2",
+            "的|de5",
+            "手表|shou3 biao3",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "动|dong4"
+          ],
+          "spoken": "na4 xie1/dou1/tai4/jian3 dan1/le5 . di4/yi1/tiao2 : bie2 ren2/de5/shou2 biao3 , qian1 wan4/bie2/dong4 .",
+          "de": "Das ist alles zu einfach. Erstens: An fremden Uhren nicht herumdrehen, auf keinen Fall.",
+          "lit": "Das ist alles zu einfach. Punkt eins: Die Uhr anderer Leute bloß nicht anfassen."
+        },
+        {
+          "id": "h4-pc15-11",
+          "who": "xinyi",
+          "zh": "你还记得那块手表？",
+          "words": [
+            "你|ni3",
+            "还|hai2",
+            "记得|ji4 de5",
+            "那|na4",
+            "块|kuai4",
+            "手表|shou3 biao3"
+          ],
+          "spoken": "ni3/hai2/ji4 de5/na4/kuai4/shou2 biao3 ?",
+          "de": "Du denkst noch an die Uhr?",
+          "lit": "Du erinnerst dich noch an die Uhr?"
+        },
+        {
+          "id": "h4-pc15-12",
+          "who": "haoran",
+          "zh": "当然记得。第二条：给别人拍照的时候，别把人拍得那么小。",
+          "words": [
+            "当然|dang1 ran2",
+            "记得|ji4 de5",
+            "第|di4",
+            "二|er4",
+            "条|tiao2",
+            "给|gei3",
+            "别人|bie2 ren2",
+            "拍照|pai1 zhao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "别|bie2",
+            "把|ba3",
+            "人|ren2",
+            "拍|pai1",
+            "得|de5",
+            "那么|na4 me5",
+            "小|xiao3"
+          ],
+          "spoken": "dang1 ran2/ji4 de5 . di4/er4/tiao2 : gei3/bie2 ren2/pai1 zhao4/de5/shi2 hou5 , bie2/ba3/ren2/pai1/de5/na4 me5/xiao3 .",
+          "de": "Natürlich. Zweitens: Wenn du jemanden fotografierst, mach die Leute nicht so winzig.",
+          "lit": "Natürlich erinnere ich mich. Punkt zwei: Wenn du andere fotografierst, fotografiere die Leute nicht so klein."
+        },
+        {
+          "id": "h4-pc15-13",
+          "who": "xinyi",
+          "zh": "这条应该写给你自己吧？一月的时候，是谁把我拍得那么小？",
+          "words": [
+            "这|zhe4",
+            "条|tiao2",
+            "应该|ying1 gai1",
+            "写|xie3",
+            "给|gei3",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "吧|ba5",
+            "一|yi1",
+            "月|yue4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "是|shi4",
+            "谁|shei2",
+            "把|ba3",
+            "我|wo3",
+            "拍|pai1",
+            "得|de5",
+            "那么|na4 me5",
+            "小|xiao3"
+          ],
+          "spoken": "zhe4/tiao2/ying1 gai1/xie2/gei2/ni3/zi4 ji3/ba5 ? yi1/yue4/de5/shi2 hou5 , shi4/shei2/ba2/wo3/pai1/de5/na4 me5/xiao3 ?",
+          "de": "Den Punkt solltest du dir selbst aufschreiben, oder? Wer hat mich denn im Januar so winzig fotografiert?",
+          "lit": "Diesen Punkt sollte man dir selbst schreiben, oder? Wer hat mich im Januar so klein fotografiert?"
+        },
+        {
+          "id": "h4-pc15-14",
+          "who": "haoran",
+          "zh": "那是为了拍那棵大树！第三条：在汉堡，千万别把手机号码给不认识的男生。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "为了|wei4 le5",
+            "拍|pai1",
+            "那|na4",
+            "棵|ke1",
+            "大|da4",
+            "树|shu4",
+            "第|di4",
+            "三|san1",
+            "条|tiao2",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "把|ba3",
+            "手机|shou3 ji1",
+            "号码|hao4 ma3",
+            "给|gei3",
+            "不|bu4",
+            "认识|ren4 shi5",
+            "的|de5",
+            "男生|nan2 sheng1"
+          ],
+          "spoken": "na4/shi4/wei4 le5/pai1/na4/ke1/da4/shu4 ! di4/san1/tiao2 : zai4/han4 bao3 , qian1 wan4/bie2/ba2/shou3 ji1/hao4 ma2/gei3/bu2/ren4 shi5/de5/nan2 sheng1 .",
+          "de": "Das war wegen des großen Baums! Drittens: Gib in Hamburg bloß keinem fremden jungen Mann deine Handynummer.",
+          "lit": "Das war, um den großen Baum zu fotografieren! Punkt drei: In Hamburg gib bloß nicht deine Handynummer einem Mann, den du nicht kennst."
+        },
+        {
+          "id": "h4-pc15-15",
+          "who": "xinyi",
+          "zh": "你怎么知道跳舞那天晚上的事？",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "跳舞|tiao4 wu3",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "ni2/zen3 me5/zhi1 dao4/tiao4 wu3/na4/tian1/wan3 shang5/de5/shi4 ?",
+          "de": "Woher weißt du, was an dem Abend beim Tanzen war?",
+          "lit": "Wie weißt du von der Sache an jenem Abend, als getanzt wurde?"
+        },
+        {
+          "id": "h4-pc15-16",
+          "who": "haoran",
+          "zh": "全村的人都知道！",
+          "words": [
+            "全|quan2",
+            "村|cun1",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "quan2/cun1/de5/ren2/dou1/zhi1 dao4 !",
+          "de": "Das ganze Dorf weiß es!",
+          "lit": "Die Leute im ganzen Dorf wissen es alle!"
+        },
+        {
+          "id": "h4-pc15-17",
+          "who": "xinyi",
+          "zh": "好了，不必读三十条了，光这三条就够了。",
+          "words": [
+            "好|hao3",
+            "了|le5",
+            "不必|bu2 bi4",
+            "读|du2",
+            "三|san1",
+            "十|shi2",
+            "条|tiao2",
+            "了|le5",
+            "光|guang1",
+            "这|zhe4",
+            "三|san1",
+            "条|tiao2",
+            "就|jiu4",
+            "够|gou4",
+            "了|le5"
+          ],
+          "spoken": "hao3/le5 , bu2 bi4/du2/san1/shi2/tiao2/le5 , guang1/zhe4/san1/tiao2/jiu4/gou4/le5 .",
+          "de": "Schon gut, du musst nicht alle dreißig vorlesen. Allein diese drei reichen.",
+          "lit": "Gut, es ist nicht nötig, dreißig Punkte vorzulesen, allein diese drei reichen schon."
+        },
+        {
+          "id": "h4-pc15-18",
+          "who": "haoran",
+          "zh": "好，最后一条，也是最重要的一条。",
+          "words": [
+            "好|hao3",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "条|tiao2",
+            "也|ye3",
+            "是|shi4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "一|yi1",
+            "条|tiao2"
+          ],
+          "spoken": "hao3 , zui4 hou4/yi4/tiao2 , ye3/shi4/zui4/zhong4 yao4/de5/yi4/tiao2 .",
+          "de": "Gut, der letzte Punkt, und der wichtigste.",
+          "lit": "Gut, der letzte Punkt, auch der wichtigste Punkt."
+        },
+        {
+          "id": "h4-pc15-19",
+          "who": "xinyi",
+          "zh": "什么？",
+          "words": [
+            "什么|shen2 me5"
+          ],
+          "spoken": "shen2 me5 ?",
+          "de": "Welcher?",
+          "lit": "Was?"
+        },
+        {
+          "id": "h4-pc15-20",
+          "who": "haoran",
+          "zh": "每个星期六晚上八点，千万别迟到！",
+          "words": [
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "千万|qian1 wan4",
+            "别|bie2",
+            "迟到|chi2 dao4"
+          ],
+          "spoken": "mei3/ge5/xing1 qi1/liu4/wan3 shang5/ba1/dian3 , qian1 wan4/bie2/chi2 dao4 !",
+          "de": "Jeden Samstag um acht Uhr abends: bloß nicht zu spät kommen!",
+          "lit": "Jeden Samstagabend um acht Uhr, komm bloß nicht zu spät!"
+        },
+        {
+          "id": "h4-pc15-21",
+          "who": "xinyi",
+          "zh": "这个应该是我对你说的吧？",
+          "words": [
+            "这个|zhe4 ge5",
+            "应该|ying1 gai1",
+            "是|shi4",
+            "我|wo3",
+            "对|dui4",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "吧|ba5"
+          ],
+          "spoken": "zhe4 ge5/ying1 gai1/shi4/wo3/dui4/ni3/shuo1/de5/ba5 ?",
+          "de": "Das sollte doch eigentlich ich zu dir sagen, oder?",
+          "lit": "Das sollte doch ich zu dir sagen, oder?"
+        },
+        {
+          "id": "h4-pc15-22",
+          "who": "haoran",
+          "zh": "我已经提醒晓雨了。每个星期六七点五十，她都给我打电话。",
+          "words": [
+            "我|wo3",
+            "已经|yi3 jing1",
+            "提醒|ti2 xing3",
+            "晓雨|xiao3 yu3",
+            "了|le5",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "七|qi1",
+            "点|dian3",
+            "五|wu3",
+            "十|shi2",
+            "她|ta1",
+            "都|dou1",
+            "给|gei3",
+            "我|wo3",
+            "打电话|da3 dian4 hua4"
+          ],
+          "spoken": "wo2/yi3 jing1/ti2 xing2/xiao2 yu3/le5 . mei3/ge5/xing1 qi1/liu4/qi1/dian2/wu3/shi2 , ta1/dou1/gei2/wo2/da3 dian4 hua4 .",
+          "de": "Ich habe schon Xiaoyu gebeten, mich zu erinnern. Jeden Samstag um zehn vor acht ruft sie mich an.",
+          "lit": "Ich habe Xiaoyu schon erinnert. Jeden Samstag um sieben Uhr fünfzig ruft sie mich an."
+        },
+        {
+          "id": "h4-pc15-23",
+          "who": "xinyi",
+          "zh": "那我就放心了。好，下个星期，我们汉堡和北京见！",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "就|jiu4",
+            "放心|fang4 xin1",
+            "了|le5",
+            "好|hao3",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "汉堡|han4 bao3",
+            "和|he2",
+            "北京|bei3 jing1",
+            "见|jian4"
+          ],
+          "spoken": "na4/wo3/jiu4/fang4 xin1/le5 . hao3 , xia4/ge5/xing1 qi1 , wo3 men5/han4 bao3/he2/bei3 jing1/jian4 !",
+          "de": "Dann bin ich beruhigt. Also, nächste Woche hören wir uns: in Hamburg und Peking!",
+          "lit": "Dann bin ich beruhigt. Gut, nächste Woche sehen wir uns in Hamburg und Peking!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann fliegt Xinyi nach Hamburg?",
+          "options": [
+            "diesen Samstag",
+            "nächsten Monat",
+            "heute Abend"
+          ],
+          "answer": 0,
+          "at": "h4-pc15-03"
+        },
+        {
+          "q": "Wie spät ist es in Hamburg, wenn es in Peking acht Uhr abends ist?",
+          "options": [
+            "zwei Uhr nachmittags",
+            "acht Uhr morgens",
+            "zwei Uhr nachts"
+          ],
+          "answer": 0,
+          "at": "h4-pc15-04"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc15-07",
+          "at": "h4-pc15-09",
+          "q": {
+            "id": "h4-pc15-q1",
+            "zh": "丽娜提醒欣怡带什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "提醒|ti2 xing3",
+              "欣怡|xin1 yi2",
+              "带|dai4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/ti2 xing3/xin1 yi2/dai4/shen2 me5 ?",
+            "de": "Woran hat Lena Xinyi erinnert?"
+          },
+          "options": [
+            {
+              "id": "h4-pc15-q1a",
+              "zh": "护照、签证、雨伞和现金。",
+              "words": [
+                "护照|hu4 zhao4",
+                "签证|qian1 zheng4",
+                "雨|yu3",
+                "伞|san3",
+                "和|he2",
+                "现金|xian4 jin1"
+              ],
+              "spoken": "hu4 zhao4 , qian1 zheng4 , yu2/san3/he2/xian4 jin1 .",
+              "de": "Pass, Visum, Regenschirm und Bargeld."
+            },
+            {
+              "id": "h4-pc15-q1b",
+              "zh": "三十条提醒。",
+              "words": [
+                "三|san1",
+                "十|shi2",
+                "条|tiao2",
+                "提醒|ti2 xing3"
+              ],
+              "spoken": "san1/shi2/tiao2/ti2 xing3 .",
+              "de": "Dreißig Erinnerungen."
+            },
+            {
+              "id": "h4-pc15-q1c",
+              "zh": "一棵大树。",
+              "words": [
+                "一|yi1",
+                "棵|ke1",
+                "大|da4",
+                "树|shu4"
+              ],
+              "spoken": "yi4/ke1/da4/shu4 .",
+              "de": "Einen großen Baum."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc15-10",
+          "gap": 11,
+          "wrong": [
+            "只好|zhi3 hao3",
+            "提前|ti2 qian2"
+          ]
+        },
+        {
+          "q": "Wer hat im Januar jemanden winzig klein fotografiert?",
+          "options": [
+            "Haoran",
+            "Xinyi",
+            "Lena"
+          ],
+          "answer": 0,
+          "at": "h4-pc15-13"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc15-16"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc15-05",
+            "h4-pc15-11",
+            "h4-pc15-17",
+            "h4-pc15-21"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc15-18",
+            "h4-pc15-19",
+            "h4-pc15-20"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc15-18",
+          "at": "h4-pc15-22",
+          "q": {
+            "id": "h4-pc15-q2",
+            "zh": "谁会提醒浩然别迟到？",
+            "words": [
+              "谁|shei2",
+              "会|hui4",
+              "提醒|ti2 xing3",
+              "浩然|hao4 ran2",
+              "别|bie2",
+              "迟到|chi2 dao4"
+            ],
+            "spoken": "shei2/hui4/ti2 xing3/hao4 ran2/bie2/chi2 dao4 ?",
+            "de": "Wer wird Haoran daran erinnern, nicht zu spät zu kommen?"
+          },
+          "options": [
+            {
+              "id": "h4-pc15-q2a",
+              "zh": "晓雨。",
+              "words": [
+                "晓雨|xiao3 yu3"
+              ],
+              "spoken": "xiao2 yu3 .",
+              "de": "Xiaoyu."
+            },
+            {
+              "id": "h4-pc15-q2b",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h4-pc15-q2c",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "提醒|ti2 xing3",
+            "千万|qian1 wan4",
+            "现金|xian4 jin1",
+            "号码|hao4 ma3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
