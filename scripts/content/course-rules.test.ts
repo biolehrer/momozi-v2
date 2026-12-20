@@ -2,7 +2,7 @@
 // korrekte Inhalte durchlassen.
 import { describe, expect, it } from 'vitest'
 import type { Word } from '../../src/lib/types.ts'
-import { checkCourse, checkSpoken, isPermutationOf, zeichenSpotProblems, type CourseInput } from './course-rules.ts'
+import { checkCourse, checkLessonRefs, checkSpoken, isPermutationOf, zeichenSpotProblems, type CourseInput } from './course-rules.ts'
 import { buildReadings } from './rules.ts'
 
 const W = (s: string, n: string, m: string, extra: Partial<Word> = {}): Word => ({ s, n, m, ...extra })
@@ -86,6 +86,12 @@ describe('gesprochenes Pinyin', () => {
     ok('一个人。', ['一|yi1', '个|ge4', '人|ren2'], 'yi2/ge5/ren2 .')
     ok('一点。', ['一|yi1', '点|dian3'], 'yi4/dian3 .')
     bad('一个。', ['一|yi1', '个|ge4'], 'yi4/ge4 .', '„一“ gesprochen mit Ton 4')
+    // Ordnungszahl und Bruch: 一 bleibt yī, auch vor einem 4. Ton (三分之一是 …)
+    const num = new Map([...WORDS, ...[W('第', 'di4', '(Ordnungszahl)'), W('三', 'san1', 'drei'), W('分', 'fen1', 'Teil'), W('之', 'zhi1', '(von)')].map((x): [string, Word] => [`${x.s}|${x.n}`, x])])
+    const said = (zh: string, words: string[], spoken: string) => checkSpoken({ zh, words, spoken }, num)
+    expect(said('第一是。', ['第|di4', '一|yi1', '是|shi4'], 'di4/yi1/shi4 .')).toEqual([])
+    expect(said('第一是。', ['第|di4', '一|yi1', '是|shi4'], 'di4/yi2/shi4 .').join()).toContain('„一“ nach „第“ ist Zahlwort')
+    expect(said('三分之一是。', ['三|san1', '分|fen1', '之|zhi1', '一|yi1', '是|shi4'], 'san1/fen1/zhi1/yi2/shi4 .').join()).toContain('„一“ nach „之“ ist Zahlwort')
     bad('不是。', ['不|bu4', '是|shi4'], 'bu1/shi4 .', '„不“ gesprochen mit Ton 1')
   })
   it('neutraler Ton und weitere Lesungen aus der Wortliste', () => {
@@ -1563,5 +1569,26 @@ describe('feste Zeichen-Knoten einer Einheit (zeichen)', () => {
     expect(check([{ id: 'z-eins', after: 'a2' }, { id: 'z-zwei', after: 'a1' }])).toEqual(['zeichen[1]: nicht in Pfad-Reihenfolge'])
     expect(check([{ id: 'z-eins', after: 'a1' }, { id: 'z-zwei', after: 'a1' }])).toEqual(['zeichen[1]: hinter „a1“ steht schon ein Zeichen-Knoten'])
     expect(check([])).toEqual(['zeichen: erwartet eine Liste [{ id, after }]'])
+  })
+})
+
+describe('checkLessonRefs: Verweis passt zum Chinesischen daneben', () => {
+  const cards: Record<string, { title: string; patterns?: { form: string }[] }> = {
+    'h2-g42': { title: 'Mit Ergebnis: 听懂, 写错' },
+    'h2-g67': { title: 'Obwohl: 虽然 … 但是 …' },
+    'h4-g96': { title: 'Obwohl: 尽管 …, 但是 …', patterns: [{ form: '尽管 …，还是 …' }] },
+    'h1-g83': { title: 'Kultur: Wie man Menschen anredet' },
+    'h3-g47': { title: 'Sehr, äußerst: 极了' },
+  }
+  const refs = (text: string) => checkLessonRefs([['t', text]], () => true, (id) => cards[id])
+  it('lässt passende Verweise und Verweise ohne Chinesisch durch', () => {
+    expect(refs('虽然 …，但是 … (Lektion {lektion:h2-g67}) ist das übliche „obwohl“.')).toEqual([])
+    expect(refs('Das übliche „obwohl“. 尽管 …，还是 … (Lektion {lektion:h4-g96}) klingt stärker.')).toEqual([])
+    expect(refs('Hinter dem Adjektiv kennst du aus Lektion {lektion:h3-g47}: 热极了.')).toEqual([])
+    expect(refs('Weitere Anreden kommen in Lektion {lektion:h1-g83}.')).toEqual([])
+  })
+  it('findet Verweise auf eine fremde Karte (Testbericht HSK 4, h4-g486)', () => {
+    expect(refs('虽然 …，但是 … (Lektion {lektion:h2-g42}) ist das übliche „obwohl“.')[0]).toContain('zeigt auf „Mit Ergebnis')
+    expect(refs('Gut. 尽管 …，还是 … (Lektion {lektion:h2-g42}) heißt auch „obwohl“.')).toHaveLength(1)
   })
 })

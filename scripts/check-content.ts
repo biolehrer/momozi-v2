@@ -69,20 +69,33 @@ interface Section {
 }
 const sections: Section[] = []
 
+// Fortschritt sofort (stderr), das Ergebnis gesammelt am Ende: Die ganze Prüfung dauert einige Minuten, und ohne
+// Zwischenstand sieht ein langer Lauf aus wie ein hängender.
+const started = performance.now()
+function progress(name: string, since: number) {
+  const s = (performance.now() - since) / 1000
+  const total = Math.round((performance.now() - started) / 1000)
+  process.stderr.write(`  … ${name}${s >= 1 ? ` (${Math.round(s)} s)` : ''}, bisher ${total} s\n`)
+}
+
 function section(name: string, run: () => { summary: string; problems: Problems; notes?: string[] }) {
+  const since = performance.now()
   try {
     sections.push({ name, ...run() })
   } catch (e) {
     sections.push({ name, summary: '', problems: [`konnte nicht geprüft werden: ${(e as Error).message}`] })
   }
+  progress(name, since)
 }
 
 async function sectionAsync(name: string, run: () => Promise<{ summary: string; problems: Problems; notes?: string[] }>) {
+  const since = performance.now()
   try {
     sections.push({ name, ...(await run()) })
   } catch (e) {
     sections.push({ name, summary: '', problems: [`konnte nicht geprüft werden: ${(e as Error).message}`] })
   }
+  progress(name, since)
 }
 
 /** Heutiges Datum in Deutschland (JJJJ-MM-TT), damit ein Prüfvermerk von heute auch im CI (UTC) gilt */

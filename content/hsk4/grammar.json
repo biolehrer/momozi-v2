@@ -639,10 +639,10 @@
       "id": "h4-g35",
       "level": 4,
       "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 280",
-      "title": "Zum Beispiel: 拿吃 饭来说",
+      "title": "Zum Beispiel: 拿吃饭来说",
       "summary": "拿 … 来说 (ná … lái shuō) heißt „nehmen wir zum Beispiel …“. Erst steht eine allgemeine Aussage, dann folgt mit 拿 … 来说 ein Beispiel dazu.",
       "explain": [
-        "Zwischen 拿 und 来说 steht das Beispiel: eine Sache (拿吃 饭来说), eine Zeit (拿冬天来说) oder eine Person (拿我来说). Danach steht ein Komma und, was an dem Beispiel zu sehen ist.",
+        "Zwischen 拿 und 来说 steht das Beispiel: eine Sache (拿吃饭来说), eine Zeit (拿冬天来说) oder eine Person (拿我来说). Danach steht ein Komma und, was an dem Beispiel zu sehen ist.",
         "Anders als 对 … 来说 aus Lektion {lektion:h3-g82}: 对我来说 heißt „für mich, aus meiner Sicht“, 拿我来说 dagegen „nimm mich als Beispiel“."
       ],
       "patterns": [
@@ -682,7 +682,6 @@
         }
       ],
       "examples": [
-        "h4-l15-s23",
         "h4-l15-s24",
         "h4-l15-s25",
         "h4-l15-s26"
@@ -1297,7 +1296,7 @@
       "summary": "再也不 (zài yě bù) heißt „nie wieder“ und blickt nach vorn: 我保证再也不迟到了。 Ich verspreche, nie wieder zu spät zu kommen. 再也没 (zài yě méi) heißt „seitdem nie mehr“ und blickt zurück.",
       "explain": [
         "再也不 steht vor dem Verb, am Ende steht oft 了: 以后再也不这么说了.",
-        "再也没 sagt, dass etwas seit einem Zeitpunkt nicht mehr geschehen ist. Hinter dem Verb steht oft guo: 我们再也没去过 (wǒmen zài yě méi qùguo).",
+        "再也没 sagt, dass etwas seit einem Zeitpunkt nicht mehr geschehen ist. Hinter dem Verb steht oft 过 (guo): 我们再也没去过 (wǒmen zài yě méi qùguo).",
         "再 allein heißt „noch einmal“ (Lektion {lektion:h1-g75}). Mit 也 und der Verneinung wird daraus „nie wieder“."
       ],
       "patterns": [
@@ -1306,7 +1305,7 @@
           "de": "nie wieder …"
         },
         {
-          "form": "再也没 + Verb (+ guo)",
+          "form": "再也没 + Verb (+ 过 (guo))",
           "de": "seitdem nie mehr …"
         }
       ],
@@ -1362,7 +1361,7 @@
       "summary": "Viele lernen sich im Studium, bei der Arbeit oder über Freunde kennen. Daneben lebt in China eine ältere Form fort: das 相亲 (xiāngqīn), ein Treffen, das Familie oder Bekannte vermitteln.",
       "explain": [
         "Beim 相亲 (xiāngqīn) treffen sich zwei, die sich noch nicht kennen, oft in einem Café oder Restaurant. Eltern, Verwandte oder Kollegen haben vorher Alter, Beruf und Wohnort ausgetauscht. Viele Eltern fragen ihre erwachsenen Kinder bei jedem Anruf, ob sie schon jemanden haben.",
-        "In manchen Parks treffen sich Eltern unverheirateter Kinder und tauschen Angaben über ihre Söhne und Töchter aus, ohne die Kinder. Im Volkspark 人民公园 (Rénmín Gōngyuán) in Shanghai gibt es so eine Ecke, das 相亲角 (xiāngqīnjiǎo), seit 2005 (The Paper, 2016).",
+        "In manchen Parks treffen sich Eltern unverheirateter Kinder und tauschen Angaben über ihre Söhne und Töchter aus, ohne die Kinder. Im Volkspark 人民公园 (Rénmín Gōngyuán) in Shanghai entstand 2005 so eine Ecke, das 相亲角 (xiāngqīnjiǎo) (The Paper, 2016).",
         "Viele Paare feiern den 20. Mai als „520“ (wǔ èr líng), weil die Zahlen ähnlich klingen wie 我爱你 „ich liebe dich“. An diesem Tag heiraten besonders viele (Xinhua, 2026)."
       ],
       "patterns": [
@@ -2498,7 +2497,7 @@
         "h4-l43-s12"
       ],
       "pitfalls": [
-        "Zwischen 各 und dem Nomen steht kein 个: 各国, nicht 各个国."
+        "各 steht direkt vor einsilbigen Nomen und Zählwörtern: 各国, 各位. Vor zweisilbigen Nomen geht auch 各个: 各个国家. Nur 各个国 sagt man nicht."
       ],
       "reviewed": {
         "by": "Claude",
@@ -2672,7 +2671,7 @@
       "title": "Kultur: Lernen im Lesesaal",
       "summary": "Vor Prüfungen lernen viele Studierende in China jeden Tag in der Bibliothek oder im Lesesaal (自习室 zìxíshì). Dann sind die Plätze knapp, und wer früh kommt, bekommt einen.",
       "explain": [
-        "Wer einen Platz freihalten will, legt Bücher auf den Tisch (占座 zhàn zuò). Viele Unibibliotheken erlauben das nicht mehr: Man wählt den Platz am Automaten oder mit dem Handy. In der Bibliothek der China University of Petroleum in Peking bleibt ein Platz frei, wenn man kurz weggeht, sonst nur 20 Minuten (mittags und abends 50).",
+        "Wer einen Platz freihalten will, legt Bücher auf den Tisch (占座 zhàn zuò). Viele Unibibliotheken erlauben das nicht mehr: Man wählt den Platz am Automaten oder mit dem Handy. In der Bibliothek der China University of Petroleum in Peking bleibt ein Platz nach den Regeln vom Dezember 2026 frei, wenn man kurz weggeht: 20 Minuten, mittags und abends 50.",
         "Auch öffentliche Bibliotheken in Peking sind streng. In der Hauptstadtbibliothek gilt seit November 2026: ein Mensch, ein Platz, wer zuerst kommt, sitzt. Wer länger als 60 Minuten weg ist, hat seinen Platz aufgegeben."
       ],
       "patterns": [
@@ -3039,7 +3038,7 @@
       "explain": [
         "Die Stufen 1 bis 3 gelten als Anfängerstufen, 4 bis 6 als Mittelstufe, 7 bis 9 als Fortgeschrittene. Stufe 4 gilt als sprachliche Grundvoraussetzung für ein Studium in China.",
         "Der neue Standard erschien im November 2025; am 31. Januar 2026 wurde die neue Prüfung zum ersten Mal erprobt, an Prüfungszentren in 168 Ländern. Wer Stufe 3 bis 6 ablegt, meldet sich zugleich für die mündliche Prüfung an.",
-        "Man meldet sich im Netz an und schreibt je nach Prüfungszentrum auf Papier oder am Computer. Das Zeugnis gilt zwei Jahre. Im Jahr 2025 wurde die HSK über 800 000-mal abgelegt."
+        "Man meldet sich im Netz an und schreibt je nach Prüfungszentrum auf Papier oder am Computer. Das Zeugnis gilt zwei Jahre (Stand Dezember 2025). Im Jahr 2025 wurde die HSK über 800 000-mal abgelegt."
       ],
       "patterns": [
         {
@@ -3162,7 +3161,7 @@
       "level": 4,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Die Peking-Oper",
-      "summary": "Die Peking-Oper, 京剧 (jīngjù), verbindet Gesang, Sprechen, Spiel und Kampfkunst. Gesungen und gesprochen wird vor allem in der Mundart von Peking, darum verstehen auch viele Chinesen nicht jedes Wort.",
+      "summary": "Die Peking-Oper, 京剧 (jīngjù), verbindet Gesang, Sprechen, Spiel und Kampfkunst. Gesungen und meist auch gesprochen wird in einer alten Bühnensprache mit eigener Aussprache; nur manche Rollen reden Pekinger Umgangssprache. Darum verstehen auch viele Chinesen nicht jedes Wort.",
       "explain": [
         "Auf der Bühne steht fast nichts, oft nur ein Tisch und zwei Stühle. Vieles zeigen die Schauspieler mit festen Bewegungen: Wer ein Stück im Kreis über die Bühne geht, hat einen langen Weg hinter sich.",
         "Die Kostüme sind prächtig, die Gesichter stark geschminkt (脸谱 (liǎnpǔ)). Farben und Muster sagen, was für ein Mensch eine Figur ist; Rot steht oft für Mut und Treue.",
@@ -3306,7 +3305,7 @@
       "summary": "In China haben alle seit 2025 dreizehn gesetzliche Feiertage im Jahr, die meisten zum Frühlingsfest (4) und zum Nationalfeiertag (3). Damit daraus lange Ferien werden, verschiebt man Arbeitstage: Man arbeitet dafür an einem Samstag oder Sonntag. Das heißt 调休 (tiáoxiū).",
       "explain": [
         "2027 hat man zum Frühlingsfest neun Tage frei (5. bis 13. Februar), dafür wird am Sonntag, 31. Januar, und am Sonntag, 14. Februar, gearbeitet. Zum Nationalfeiertag gibt es sieben Tage (1. bis 7. Oktober) und zwei Arbeitstage am Wochenende. Seit 2025 gilt: vor und nach einem Feiertag meist nicht mehr als sechs Arbeitstage am Stück.",
-        "An diesen Feiertagen (节假日) reisen sehr viele Menschen, Ausflugsgebiete und Straßen sind voll. Zum Frühlingsfest, zu Qingming, zum 1. Mai und zum Nationalfeiertag fahren Autos mit höchstens sieben Sitzen kostenlos auf der Autobahn, Reisebusse nicht. Wer kann, verreist darum lieber in den Ferien dazwischen."
+        "An diesen Feiertagen (节假日) reisen sehr viele Menschen, Ausflugsgebiete und Straßen sind voll. Seit 2012 fahren zum Frühlingsfest, zu Qingming, zum 1. Mai und zum Nationalfeiertag Autos mit höchstens sieben Sitzen kostenlos auf der Autobahn, Reisebusse nicht. Wer kann, verreist darum lieber in den Ferien dazwischen."
       ],
       "patterns": [
         {
@@ -3546,13 +3545,13 @@
       "title": "Nie und eigentlich: 从来, 从不, 本来",
       "summary": "从来 (cónglái) steht fast immer mit einer Verneinung und heißt „noch nie, nie“: 欣怡从来没有离开家这么长时间。 Xinyi war noch nie so lange von zu Hause weg. 本来 (běnlái) heißt „eigentlich, ursprünglich“.",
       "explain": [
-        "从来没(有) + Verb + guo sagt, dass etwas bis jetzt nie geschehen ist. 从来不 und das kürzere, geschriebenere 从不 sagen, dass jemand etwas grundsätzlich nie tut: 保罗从不迟到.",
+        "从来没(有) + Verb + 过 (guo) sagt, dass etwas bis jetzt nie geschehen ist. 从来不 und das kürzere, geschriebenere 从不 sagen, dass jemand etwas grundsätzlich nie tut: 保罗从不迟到.",
         "本来 nennt, was zuerst geplant oder so war, bevor es sich änderte: 丽娜本来只打算在北京学一年. Oft folgt 可是, 后来 oder 现在.",
         "原来 heißt auch „ursprünglich“, aber vor allem „ach so, wie sich zeigt“: 原来他去买礼物了. Wo etwas Neues herauskommt, steht 原来, nicht 本来."
       ],
       "patterns": [
         {
-          "form": "从来没(有) + Verb + guo, etwa 从来没去过 (cónglái méi qùguo)",
+          "form": "从来没(有) + Verb + 过 (guo), etwa 从来没去过 (cónglái méi qùguo)",
           "de": "noch nie …"
         },
         {
@@ -3921,7 +3920,7 @@
       "title": "Kultur: E-Bikes in China",
       "summary": "In China fahren sehr viele Menschen 电动车 (diàndòngchē), meist kleine E-Bikes ohne Treten: 2024 waren es über 350 Millionen, so viele wie nirgends sonst. Für kurze Wege, zur Arbeit oder zum Einkaufen, sind sie das wichtigste Verkehrsmittel vieler Familien.",
       "explain": [
-        "Ein E-Bike darf nach der nationalen Norm höchstens 25 Kilometer pro Stunde fahren. In Peking braucht es seit einer neuen Verordnung (Mai 2026) eine Anmeldung und ein Nummernschild, 牌 (pái); fahren darf man ab 16 Jahren, mit Helm, 头盔 (tóukuī), auch auf dem Sitz hinten.",
+        "Ein E-Bike darf nach der nationalen Norm (seit 2019) höchstens 25 Kilometer pro Stunde fahren. In Peking braucht es eine Anmeldung und ein Nummernschild, 牌 (pái), und fahren darf man ab 16 Jahren. Seit Mai 2026 müssen dort Fahrer und Mitfahrer einen Helm, 头盔 (tóukuī), tragen.",
         "E-Bikes fahren auf dem Radweg und halten wie alle an der Ampel. Wer bei Rot fährt, bekommt von der Verkehrspolizei (交警) eine Verwarnung oder eine kleine Geldstrafe. Auch die meisten Essenslieferungen kommen mit dem E-Bike."
       ],
       "patterns": [
@@ -4228,7 +4227,7 @@
       "summary": "Tischtennis, 乒乓球 (pīngpāngqiú), gilt in China als 国球 (guóqiú), als „Nationalsport“. Platten stehen in Schulen, Parks und Wohnanlagen, und viele Kinder spielen es, bevor sie einen anderen Sport kennen.",
       "explain": [
         "Am 5. April 1959 gewann Rong Guotuan, 容国团 (Róng Guótuán), bei der Tischtennis-Weltmeisterschaft in Dortmund das Einzel der Männer. Es war der erste Weltmeistertitel der Volksrepublik China überhaupt.",
-        "Am 10. April 1971 kam eine amerikanische Tischtennismannschaft nach Peking, die ersten Amerikaner, die seit 1949 einreisen durften. Diese „Ping-Pong-Diplomatie“ half, die Beziehungen beider Länder zu verbessern. Man sagt dazu 小球推动大球 (xiǎo qiú tuīdòng dà qiú): Der kleine Ball bewegt den großen.",
+        "Am 10. April 1971 kam eine amerikanische Tischtennismannschaft nach Peking, die erste amerikanische Gruppe, die seit 1949 eingeladen wurde. Diese „Ping-Pong-Diplomatie“ half, die Beziehungen beider Länder zu verbessern. Man sagt dazu 小球推动大球 (xiǎo qiú tuīdòng dà qiú): Der kleine Ball bewegt den großen.",
         "Bis April 2025 sind 119 Spielerinnen und Spieler aus China Weltmeister im Tischtennis geworden, so die Nachrichtenagentur Xinhua."
       ],
       "patterns": [
@@ -4403,7 +4402,7 @@
       "title": "Gegenüberstellung: 虽然, 尽管, 即使, 就是",
       "summary": "Alle vier sagen, dass etwas trotzdem gilt. 虽然 und 尽管 nennen etwas, das wirklich so ist; 即使 und 就是 etwas, das vielleicht so kommt.",
       "explain": [
-        "虽然 …，但是 … (Lektion {lektion:h2-g42}) ist das übliche „obwohl“. 尽管 …，还是 … (Lektion {lektion:h4-g95}) heißt auch „obwohl“, klingt aber stärker und etwas geschriebener.",
+        "虽然 …，但是 … (Lektion {lektion:h2-g67}) ist das übliche „obwohl“. 尽管 …，还是 … (Lektion {lektion:h4-g96}) heißt auch „obwohl“, klingt aber stärker und etwas geschriebener.",
         "即使 …，也 … (Lektion {lektion:h4-g485}) und 就是 …，也 … (Lektion {lektion:h4-g420}) heißen „selbst wenn“: 即使 klingt geschriebener, 就是 nach Gespräch."
       ],
       "patterns": [
@@ -4521,7 +4520,7 @@
       "summary": "Der 11. November heißt in China 双十一 (Shuāng Shíyī), „doppelte Elf“. An diesem Tag geben fast alle Online-Shops große Rabatte, und viele kaufen um Mitternacht ein, sobald es losgeht. Es ist das größte Einkaufsfest im Netz.",
       "explain": [
         "Früher hieß der Tag 光棍节 (Guānggùn Jié), „Tag der Singles“: Die vier Einsen sehen aus wie vier einzelne Stöcke. 2009 machte die Plattform 淘宝商城 (Táobǎo Shāngchéng) daraus einen Einkaufstag. Beim ersten Mal machten 27 Marken mit, verkauft wurde für 52 Millionen Yuan.",
-        "Heute beginnen die Rabatte schon im Oktober. Danach haben die Paketdienste am meisten zu tun: Vom 21. Oktober bis zum 11. November 2025 nahmen sie in China über 13,9 Milliarden Pakete an, an einem einzigen Tag bis zu 777 Millionen.",
+        "2025 begannen die Angebote schon im Oktober, und die Paketdienste hatten viel zu tun: Vom 21. Oktober bis zum 11. November 2025 nahmen sie in China über 13,9 Milliarden Pakete an, an einem einzigen Tag bis zu 777 Millionen.",
         "Rabatte nennt man anders als im Deutschen: 打八折 (dǎ bā zhé) heißt „man zahlt acht Zehntel“, also 20 Prozent Rabatt. 打五折 ist die Hälfte."
       ],
       "patterns": [
