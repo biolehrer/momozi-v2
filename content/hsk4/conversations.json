@@ -14422,6 +14422,763 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-cv18",
+      "title": "Ein Jahr Joghurt",
+      "scene": "Das Turnier ist vorbei. Lena und Haoran gehen zusammen nach Hause.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv18-01",
+          "who": "haoran",
+          "zh": "第二名也很好！你们球队五年来第一次获奖。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "名|ming2",
+            "也|ye3",
+            "很|hen3",
+            "好|hao3",
+            "你们|ni3 men5",
+            "球队|qiu2 dui4",
+            "五|wu3",
+            "年|nian2",
+            "来|lai2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "获奖|huo4 jiang3"
+          ],
+          "spoken": "di4/er4/ming2/ye2/hen2/hao3 ! ni3 men5/qiu2 dui4/wu3/nian2/lai2/di4/yi1/ci4/huo4 jiang3 .",
+          "de": "Der zweite Platz ist doch toll! Eure Mannschaft hat zum ersten Mal seit fünf Jahren einen Preis gewonnen.",
+          "lit": "Der zweite Platz ist auch sehr gut! Eure Mannschaft hat in fünf Jahren zum ersten Mal einen Preis gewonnen."
+        },
+        {
+          "id": "h4-cv18-02",
+          "who": "lena",
+          "zh": "对，可惜最后一场我们二比三输了。",
+          "words": [
+            "对|dui4",
+            "可惜|ke3 xi1",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "场|chang3",
+            "我们|wo3 men5",
+            "二|er4",
+            "比|bi3",
+            "三|san1",
+            "输|shu1",
+            "了|le5"
+          ],
+          "spoken": "dui4 , ke3 xi1/zui4 hou4/yi4/chang2/wo3 men5/er4/bi3/san1/shu1/le5 .",
+          "de": "Ja, nur schade, dass wir das letzte Spiel zwei zu drei verloren haben.",
+          "lit": "Ja, schade, das letzte Spiel haben wir zwei zu drei verloren.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，我们赢了，是第一名！",
+                "words": [
+                  "对|dui4",
+                  "我们|wo3 men5",
+                  "赢|ying2",
+                  "了|le5",
+                  "是|shi4",
+                  "第|di4",
+                  "一|yi1",
+                  "名|ming2"
+                ],
+                "spoken": "dui4 , wo3 men5/ying2/le5 , shi4/di4/yi1/ming2 !",
+                "de": "Ja, wir haben gewonnen, wir sind Erste!",
+                "why": "Ihr habt das letzte Spiel verloren und seid Zweite geworden."
+              },
+              {
+                "zh": "我没去看比赛。",
+                "words": [
+                  "我|wo3",
+                  "没|mei2",
+                  "去|qu4",
+                  "看|kan4",
+                  "比赛|bi3 sai4"
+                ],
+                "spoken": "wo3/mei2/qu4/kan4/bi3 sai4 .",
+                "de": "Ich war nicht beim Turnier.",
+                "why": "Du warst als Kapitänin die ganze Zeit in der Halle."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-03",
+          "who": "haoran",
+          "zh": "比赛太紧张了。我一紧张，就想吃东西。",
+          "words": [
+            "比赛|bi3 sai4",
+            "太|tai4",
+            "紧张|jin3 zhang1",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "紧张|jin3 zhang1",
+            "就|jiu4",
+            "想|xiang3",
+            "吃|chi1",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "bi3 sai4/tai4/jin3 zhang1/le5 . wo3/yi4/jin3 zhang1 , jiu4/xiang3/chi1/dong1 xi5 .",
+          "de": "Das war so spannend. Wenn ich nervös bin, muss ich immer etwas essen.",
+          "lit": "Das Spiel war zu angespannt. Sobald ich nervös bin, will ich etwas essen."
+        },
+        {
+          "id": "h4-cv18-04",
+          "who": "lena",
+          "zh": "所以你把队员们的饼干都吃光了？",
+          "words": [
+            "所以|suo3 yi3",
+            "你|ni3",
+            "把|ba3",
+            "队员|dui4 yuan2",
+            "们|men5",
+            "的|de5",
+            "饼干|bing3 gan1",
+            "都|dou1",
+            "吃|chi1",
+            "光|guang1",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi2/ni2/ba3/dui4 yuan2/men5/de5/bing3 gan1/dou1/chi1/guang1/le5 ?",
+          "de": "Deshalb hast du die Kekse der Mannschaft ganz aufgegessen?",
+          "lit": "Darum hast du die Kekse der Teammitglieder alle aufgegessen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "所以你一直在喝酸奶？",
+                "words": [
+                  "所以|suo3 yi3",
+                  "你|ni3",
+                  "一直|yi4 zhi2",
+                  "在|zai4",
+                  "喝|he1",
+                  "酸奶|suan1 nai3"
+                ],
+                "spoken": "suo2 yi2/ni3/yi4 zhi2/zai4/he1/suan1 nai3 ?",
+                "de": "Deshalb hast du die ganze Zeit Joghurt getrunken?",
+                "why": "Den Joghurt hat Xiaoyu gekauft, Haoran hat die Kekse gegessen."
+              },
+              {
+                "zh": "所以你一块饼干都没吃？",
+                "words": [
+                  "所以|suo3 yi3",
+                  "你|ni3",
+                  "一|yi1",
+                  "块|kuai4",
+                  "饼干|bing3 gan1",
+                  "都|dou1",
+                  "没|mei2",
+                  "吃|chi1"
+                ],
+                "spoken": "suo2 yi2/ni3/yi2/kuai4/bing3 gan1/dou1/mei2/chi1 ?",
+                "de": "Deshalb hast du keinen einzigen Keks gegessen?",
+                "why": "Die Kekse waren schon vor dem Ende des ersten Spiels weg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-05",
+          "who": "haoran",
+          "zh": "没吃光，还剩一块呢。",
+          "words": [
+            "没|mei2",
+            "吃|chi1",
+            "光|guang1",
+            "还|hai2",
+            "剩|sheng4",
+            "一|yi1",
+            "块|kuai4",
+            "呢|ne5"
+          ],
+          "spoken": "mei2/chi1/guang1 , hai2/sheng4/yi2/kuai4/ne5 .",
+          "de": "Nicht ganz, einer ist noch übrig.",
+          "lit": "Nicht aufgegessen, es ist noch ein Stück übrig."
+        },
+        {
+          "id": "h4-cv18-06",
+          "who": "lena",
+          "zh": "晓雨说过，饼干是给队员们的！",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "过|guo5",
+            "饼干|bing3 gan1",
+            "是|shi4",
+            "给|gei3",
+            "队员|dui4 yuan2",
+            "们|men5",
+            "的|de5"
+          ],
+          "spoken": "xiao2 yu3/shuo1/guo5 , bing3 gan1/shi4/gei3/dui4 yuan2/men5/de5 !",
+          "de": "Xiaoyu hat doch gesagt, die Kekse sind für die Mannschaft!",
+          "lit": "Xiaoyu hat gesagt, die Kekse sind für die Teammitglieder!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢你给我们买饼干。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "你|ni3",
+                  "给|gei3",
+                  "我们|wo3 men5",
+                  "买|mai3",
+                  "饼干|bing3 gan1"
+                ],
+                "spoken": "xie4 xie5/ni2/gei2/wo3 men5/mai2/bing3 gan1 .",
+                "de": "Danke, dass du uns Kekse gekauft hast.",
+                "why": "Er hat die Kekse selbst gegessen, ein Dank passt nicht."
+              },
+              {
+                "zh": "没关系，饼干是给球迷的。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "饼干|bing3 gan1",
+                  "是|shi4",
+                  "给|gei3",
+                  "球迷|qiu2 mi2",
+                  "的|de5"
+                ],
+                "spoken": "mei2 guan1 xi5 , bing3 gan1/shi4/gei3/qiu2 mi2/de5 .",
+                "de": "Macht nichts, die Kekse sind für die Fans.",
+                "why": "Xiaoyu hat gesagt, sie sind für die Mannschaft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-07",
+          "who": "haoran",
+          "zh": "对不起。不过我听说，第二名的奖是一年的酸奶，对吗？",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "不过|bu2 guo4",
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "第|di4",
+            "二|er4",
+            "名|ming2",
+            "的|de5",
+            "奖|jiang3",
+            "是|shi4",
+            "一|yi1",
+            "年|nian2",
+            "的|de5",
+            "酸奶|suan1 nai3",
+            "对|dui4",
+            "吗|ma5"
+          ],
+          "spoken": "dui4 bu5 qi3 . bu2 guo4/wo3/ting1 shuo1 , di4/er4/ming2/de5/jiang3/shi4/yi4/nian2/de5/suan1 nai3 , dui4/ma5 ?",
+          "de": "Entschuldigung. Aber ich habe gehört, der Preis für den zweiten Platz ist ein Jahr Joghurt, stimmt das?",
+          "lit": "Entschuldigung. Aber ich habe gehört, der Preis des zweiten Platzes ist Joghurt für ein Jahr, stimmt das?"
+        },
+        {
+          "id": "h4-cv18-08",
+          "who": "lena",
+          "zh": "对，是一家酸奶公司送的。每个队员每天一瓶。",
+          "words": [
+            "对|dui4",
+            "是|shi4",
+            "一|yi1",
+            "家|jia1",
+            "酸奶|suan1 nai3",
+            "公司|gong1 si1",
+            "送|song4",
+            "的|de5",
+            "每|mei3",
+            "个|ge4",
+            "队员|dui4 yuan2",
+            "每|mei3",
+            "天|tian1",
+            "一|yi1",
+            "瓶|ping2"
+          ],
+          "spoken": "dui4 , shi4/yi4/jia1/suan1 nai3/gong1 si1/song4/de5 . mei3/ge5/dui4 yuan2/mei3/tian1/yi4/ping2 .",
+          "de": "Ja, eine Joghurtfirma schenkt ihn uns. Jeder in der Mannschaft bekommt jeden Tag einen.",
+          "lit": "Ja, eine Joghurtfirma schenkt ihn. Jedes Teammitglied jeden Tag eine Flasche.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不对，第二名没有奖。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "第|di4",
+                  "二|er4",
+                  "名|ming2",
+                  "没有|mei2 you3",
+                  "奖|jiang3"
+                ],
+                "spoken": "bu2/dui4 , di4/er4/ming2/mei2 you2/jiang3 .",
+                "de": "Nein, der zweite Platz bekommt keinen Preis.",
+                "why": "Ihr habt einen Preis gewonnen, zum ersten Mal seit fünf Jahren."
+              },
+              {
+                "zh": "对，可是我们没有参赛。",
+                "words": [
+                  "对|dui4",
+                  "可是|ke3 shi4",
+                  "我们|wo3 men5",
+                  "没有|mei2 you3",
+                  "参赛|can1 sai4"
+                ],
+                "spoken": "dui4 , ke3 shi4/wo3 men5/mei2 you3/can1 sai4 .",
+                "de": "Ja, aber wir haben nicht teilgenommen.",
+                "why": "Ihr habt am Turnier teilgenommen, du bist die Kapitänin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-09",
+          "who": "haoran",
+          "zh": "那第一名的奖是什么？",
+          "words": [
+            "那|na4",
+            "第|di4",
+            "一|yi1",
+            "名|ming2",
+            "的|de5",
+            "奖|jiang3",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/di4/yi1/ming2/de5/jiang3/shi4/shen2 me5 ?",
+          "de": "Und was bekommt der erste Platz?",
+          "lit": "Was ist dann der Preis des ersten Platzes?"
+        },
+        {
+          "id": "h4-cv18-10",
+          "who": "lena",
+          "zh": "一千块钱。",
+          "words": [
+            "一|yi1",
+            "千|qian1",
+            "块|kuai4",
+            "钱|qian2"
+          ],
+          "spoken": "yi4/qian1/kuai4/qian2 .",
+          "de": "Tausend Yuan.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第一名是我们队。",
+                "words": [
+                  "第|di4",
+                  "一|yi1",
+                  "名|ming2",
+                  "是|shi4",
+                  "我们|wo3 men5",
+                  "队|dui4"
+                ],
+                "spoken": "di4/yi1/ming2/shi4/wo3 men5/dui4 .",
+                "de": "Erster ist unsere Mannschaft.",
+                "why": "Ihr habt das letzte Spiel verloren und seid Zweite."
+              },
+              {
+                "zh": "我不知道第一名是谁。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "第|di4",
+                  "一|yi1",
+                  "名|ming2",
+                  "是|shi4",
+                  "谁|shei2"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4/di4/yi1/ming2/shi4/shei2 .",
+                "de": "Ich weiß nicht, wer Erster ist.",
+                "why": "Haoran fragt nach dem Preis, nicht nach der Mannschaft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-11",
+          "who": "haoran",
+          "zh": "一千块，十个队员，每个人才一百。一年的酸奶是三百六十五瓶！",
+          "words": [
+            "一|yi1",
+            "千|qian1",
+            "块|kuai4",
+            "十|shi2",
+            "个|ge4",
+            "队员|dui4 yuan2",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "才|cai2",
+            "一|yi1",
+            "百|bai3",
+            "一|yi1",
+            "年|nian2",
+            "的|de5",
+            "酸奶|suan1 nai3",
+            "是|shi4",
+            "三|san1",
+            "百|bai3",
+            "六|liu4",
+            "十|shi2",
+            "五|wu3",
+            "瓶|ping2"
+          ],
+          "spoken": "yi4/qian1/kuai4 , shi2/ge5/dui4 yuan2 , mei3/ge5/ren2/cai2/yi4/bai3 . yi4/nian2/de5/suan1 nai3/shi4/san1/bai3/liu4/shi2/wu3/ping2 !",
+          "de": "Tausend Yuan für zehn Leute, das sind für jeden nur hundert. Ein Jahr Joghurt sind dreihundertfünfundsechzig Flaschen!",
+          "lit": "Tausend Yuan, zehn Teammitglieder, jeder nur hundert. Joghurt für ein Jahr sind dreihundertfünfundsechzig Flaschen!"
+        },
+        {
+          "id": "h4-cv18-12",
+          "who": "lena",
+          "zh": "那又怎么样？",
+          "words": [
+            "那|na4",
+            "又|you4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "na4/you4/zen3 me5 yang4 ?",
+          "de": "Und was heißt das?",
+          "lit": "Und wie ist das dann?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "三百六十五瓶太少了。",
+                "words": [
+                  "三|san1",
+                  "百|bai3",
+                  "六|liu4",
+                  "十|shi2",
+                  "五|wu3",
+                  "瓶|ping2",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5"
+                ],
+                "spoken": "san1/bai3/liu4/shi2/wu3/ping2/tai4/shao3/le5 .",
+                "de": "Dreihundertfünfundsechzig Flaschen sind zu wenig.",
+                "why": "Das ist eine ganze Menge Joghurt."
+              },
+              {
+                "zh": "一百块钱能买一年的酸奶。",
+                "words": [
+                  "一|yi1",
+                  "百|bai3",
+                  "块|kuai4",
+                  "钱|qian2",
+                  "能|neng2",
+                  "买|mai3",
+                  "一|yi1",
+                  "年|nian2",
+                  "的|de5",
+                  "酸奶|suan1 nai3"
+                ],
+                "spoken": "yi4/bai3/kuai4/qian2/neng2/mai3/yi4/nian2/de5/suan1 nai3 .",
+                "de": "Für hundert Yuan bekommt man Joghurt für ein Jahr.",
+                "why": "Für hundert Yuan bekommt man keine 365 Flaschen Joghurt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-13",
+          "who": "haoran",
+          "zh": "所以第二名比第一名好！今天的结果最好。",
+          "words": [
+            "所以|suo3 yi3",
+            "第|di4",
+            "二|er4",
+            "名|ming2",
+            "比|bi3",
+            "第|di4",
+            "一|yi1",
+            "名|ming2",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "结果|jie2 guo3",
+            "最好|zui4 hao3"
+          ],
+          "spoken": "suo2 yi3/di4/er4/ming2/bi3/di4/yi1/ming2/hao3 ! jin1 tian1/de5/jie2 guo3/zui4 hao3 .",
+          "de": "Also ist der zweite Platz besser als der erste! Heute ist es am besten ausgegangen.",
+          "lit": "Also ist der zweite Platz besser als der erste! Das heutige Ergebnis ist das beste."
+        },
+        {
+          "id": "h4-cv18-14",
+          "who": "lena",
+          "zh": "还球迷呢！你到底支持哪个队？",
+          "words": [
+            "还|hai2",
+            "球迷|qiu2 mi2",
+            "呢|ne5",
+            "你|ni3",
+            "到底|dao4 di3",
+            "支持|zhi1 chi2",
+            "哪个|na3 ge5",
+            "队|dui4"
+          ],
+          "spoken": "hai2/qiu2 mi2/ne5 ! ni3/dao4 di3/zhi1 chi2/na3 ge5/dui4 ?",
+          "de": "Und du willst ein Fan sein! Für welche Mannschaft bist du eigentlich?",
+          "lit": "Und noch Fan! Welche Mannschaft unterstützt du eigentlich?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你说得对，明年我们也当第二名。",
+                "words": [
+                  "你|ni3",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "明年|ming2 nian2",
+                  "我们|wo3 men5",
+                  "也|ye3",
+                  "当|dang1",
+                  "第|di4",
+                  "二|er4",
+                  "名|ming2"
+                ],
+                "spoken": "ni3/shuo1/de5/dui4 , ming2 nian2/wo3 men5/ye3/dang1/di4/er4/ming2 .",
+                "de": "Du hast recht, nächstes Jahr werden wir wieder Zweite.",
+                "why": "Lena will gewinnen, nicht Zweite werden."
+              },
+              {
+                "zh": "那我们把酸奶送给第一名吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "把|ba3",
+                  "酸奶|suan1 nai3",
+                  "送|song4",
+                  "给|gei3",
+                  "第|di4",
+                  "一|yi1",
+                  "名|ming2",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/ba3/suan1 nai3/song4/gei3/di4/yi1/ming2/ba5 .",
+                "de": "Dann schenken wir den Joghurt dem Ersten.",
+                "why": "Haoran soll sagen, zu wem er hält, es geht nicht ums Verschenken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv18-15",
+          "who": "haoran",
+          "zh": "当然支持你们队。也支持酸奶。",
+          "words": [
+            "当然|dang1 ran2",
+            "支持|zhi1 chi2",
+            "你们|ni3 men5",
+            "队|dui4",
+            "也|ye3",
+            "支持|zhi1 chi2",
+            "酸奶|suan1 nai3"
+          ],
+          "spoken": "dang1 ran2/zhi1 chi2/ni3 men5/dui4 . ye3/zhi1 chi2/suan1 nai3 .",
+          "de": "Natürlich für eure Mannschaft. Und für den Joghurt.",
+          "lit": "Natürlich unterstütze ich eure Mannschaft. Und auch den Joghurt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum isst Haoran beim Zuschauen?",
+          "options": [
+            "Er ist nervös.",
+            "Er hat Hunger.",
+            "Die Kekse sind für ihn."
+          ],
+          "answer": 0,
+          "at": "h4-cv18-03"
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv18-02",
+          "gap": 9,
+          "wrong": [
+            "赢|ying2",
+            "打败|da3 bai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv18-07",
+          "at": "h4-cv18-08",
+          "q": {
+            "id": "h4-cv18-q1",
+            "zh": "第二名的奖是什么？",
+            "words": [
+              "第|di4",
+              "二|er4",
+              "名|ming2",
+              "的|de5",
+              "奖|jiang3",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "di4/er4/ming2/de5/jiang3/shi4/shen2 me5 ?",
+            "de": "Was ist der Preis für den zweiten Platz?"
+          },
+          "options": [
+            {
+              "id": "h4-cv18-q1a",
+              "zh": "一年的酸奶。",
+              "words": [
+                "一|yi1",
+                "年|nian2",
+                "的|de5",
+                "酸奶|suan1 nai3"
+              ],
+              "spoken": "yi4/nian2/de5/suan1 nai3 .",
+              "de": "Ein Jahr Joghurt."
+            },
+            {
+              "id": "h4-cv18-q1b",
+              "zh": "一千块钱。",
+              "words": [
+                "一|yi1",
+                "千|qian1",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "yi4/qian1/kuai4/qian2 .",
+              "de": "Tausend Yuan."
+            },
+            {
+              "id": "h4-cv18-q1c",
+              "zh": "一大包饼干。",
+              "words": [
+                "一|yi1",
+                "大|da4",
+                "包|bao1",
+                "饼干|bing3 gan1"
+              ],
+              "spoken": "yi2/da4/bao1/bing3 gan1 .",
+              "de": "Eine große Packung Kekse."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv18-03",
+            "h4-cv18-05",
+            "h4-cv18-09",
+            "h4-cv18-11"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-cv18-13"
+        },
+        {
+          "q": "Warum findet Haoran den zweiten Platz besser?",
+          "options": [
+            "Er rechnet: Joghurt für ein Jahr ist mehr wert als hundert Yuan.",
+            "Er mag Joghurt nicht.",
+            "Der erste Platz bekommt keinen Preis."
+          ],
+          "answer": 0,
+          "at": "h4-cv18-13"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-cv18-09",
+            "h4-cv18-10",
+            "h4-cv18-11"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv18-13",
+          "at": "h4-cv18-15",
+          "q": {
+            "id": "h4-cv18-q2",
+            "zh": "浩然支持哪个队？",
+            "words": [
+              "浩然|hao4 ran2",
+              "支持|zhi1 chi2",
+              "哪个|na3 ge5",
+              "队|dui4"
+            ],
+            "spoken": "hao4 ran2/zhi1 chi2/na3 ge5/dui4 ?",
+            "de": "Zu welcher Mannschaft hält Haoran?"
+          },
+          "options": [
+            {
+              "id": "h4-cv18-q2a",
+              "zh": "丽娜的球队。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "球队|qiu2 dui4"
+              ],
+              "spoken": "li4 na4/de5/qiu2 dui4 .",
+              "de": "Zu Lenas Mannschaft."
+            },
+            {
+              "id": "h4-cv18-q2b",
+              "zh": "第一名的球队。",
+              "words": [
+                "第|di4",
+                "一|yi1",
+                "名|ming2",
+                "的|de5",
+                "球队|qiu2 dui4"
+              ],
+              "spoken": "di4/yi1/ming2/de5/qiu2 dui4 .",
+              "de": "Zur Mannschaft auf dem ersten Platz."
+            },
+            {
+              "id": "h4-cv18-q2c",
+              "zh": "哪个队都不支持。",
+              "words": [
+                "哪个|na3 ge5",
+                "队|dui4",
+                "都|dou1",
+                "不|bu4",
+                "支持|zhi1 chi2"
+              ],
+              "spoken": "na3 ge5/dui4/dou1/bu4/zhi1 chi2 .",
+              "de": "Zu keiner."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "获奖|huo4 jiang3",
+            "饼干|bing3 gan1",
+            "酸奶|suan1 nai3",
+            "球迷|qiu2 mi2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

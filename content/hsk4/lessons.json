@@ -18601,6 +18601,1046 @@
           "after": "h4-st17"
         }
       ]
+    },
+    {
+      "id": "h4-u18",
+      "title": "Das Badmintonturnier",
+      "icon": "shuttle",
+      "goal": "Du lernst, über Mannschaften und Training zu sprechen, eine Verletzung zu beschreiben und von einem Turnier zu erzählen.",
+      "lessons": [
+        {
+          "id": "h4-l76",
+          "title": "In der Mannschaft",
+          "goal": "Du kannst über eine Mannschaft sprechen, mit 选 … 当 … sagen, wer welche Rolle bekommt, und von einem Turnier erzählen.",
+          "scene": "Lena kommt in die Badmintonmannschaft der Uni. Die Mannschaft wählt eine Kapitänin.",
+          "kind": "neu",
+          "words": [
+            "队|dui4",
+            "队员|dui4 yuan2",
+            "球队|qiu2 dui4",
+            "教练|jiao4 lian4",
+            "队长|dui4 zhang3",
+            "为|wei2",
+            "参赛|can1 sai4",
+            "大赛|da4 sai4",
+            "操场|cao1 chang3",
+            "排球|pai2 qiu2",
+            "乒乓球|ping1 pang1 qiu2"
+          ],
+          "grammar": [
+            "h4-g480",
+            "h4-g481"
+          ],
+          "sentences": [
+            "h4-l76-s01",
+            "h4-l76-s02",
+            "h4-l76-s03",
+            "h4-l76-s04",
+            "h4-l76-s09",
+            "h4-l76-s10",
+            "h4-l76-s11",
+            "h4-l76-s12",
+            "h4-l76-s17",
+            "h4-l76-s18",
+            "h4-l76-s19",
+            "h4-l76-s20",
+            "h4-l76-s25",
+            "h4-l76-s26",
+            "h4-l76-s27",
+            "h4-l76-s28",
+            "h4-l76-s33",
+            "h4-l76-s34",
+            "h4-l76-s35",
+            "h4-l76-s36",
+            "h4-l76-s41",
+            "h4-l76-s42",
+            "h4-l76-s43",
+            "h4-l76-s44"
+          ],
+          "practice": [
+            "h4-l76-s05",
+            "h4-l76-s06",
+            "h4-l76-s07",
+            "h4-l76-s08",
+            "h4-l76-s13",
+            "h4-l76-s14",
+            "h4-l76-s15",
+            "h4-l76-s16",
+            "h4-l76-s21",
+            "h4-l76-s22",
+            "h4-l76-s23",
+            "h4-l76-s24",
+            "h4-l76-s29",
+            "h4-l76-s30",
+            "h4-l76-s31",
+            "h4-l76-s32",
+            "h4-l76-s37",
+            "h4-l76-s38",
+            "h4-l76-s39",
+            "h4-l76-s40",
+            "h4-l76-s45",
+            "h4-l76-s46",
+            "h4-l76-s47",
+            "h4-l76-s48"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l76-v01",
+            "h4-l76-v02",
+            "h4-l76-v03"
+          ],
+          "write": [
+            "队|dui4",
+            "俩|lia3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l76-s09",
+              "gap": 2,
+              "wrong": [
+                "队长|dui4 zhang3",
+                "队员|dui4 yuan2"
+              ]
+            },
+            {
+              "s": "h4-l76-s26",
+              "gap": 7,
+              "wrong": [
+                "操场|cao1 chang3",
+                "队长|dui4 zhang3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "队|dui4",
+                "队员|dui4 yuan2",
+                "球队|qiu2 dui4"
+              ],
+              "sentences": [
+                "h4-l76-s01",
+                "h4-l76-s02",
+                "h4-l76-s03",
+                "h4-l76-s04"
+              ],
+              "practice": [
+                "h4-l76-s05",
+                "h4-l76-s06",
+                "h4-l76-s07",
+                "h4-l76-s08"
+              ]
+            },
+            {
+              "words": [
+                "教练|jiao4 lian4",
+                "队长|dui4 zhang3"
+              ],
+              "sentences": [
+                "h4-l76-s09",
+                "h4-l76-s10",
+                "h4-l76-s11",
+                "h4-l76-s12"
+              ],
+              "practice": [
+                "h4-l76-s13",
+                "h4-l76-s14",
+                "h4-l76-s15",
+                "h4-l76-s16"
+              ]
+            },
+            {
+              "words": [
+                "为|wei2"
+              ],
+              "grammar": [
+                "h4-g480"
+              ],
+              "sentences": [
+                "h4-l76-s17",
+                "h4-l76-s18",
+                "h4-l76-s19",
+                "h4-l76-s20"
+              ],
+              "practice": [
+                "h4-l76-s21",
+                "h4-l76-s22",
+                "h4-l76-s23",
+                "h4-l76-s24"
+              ]
+            },
+            {
+              "words": [
+                "参赛|can1 sai4",
+                "大赛|da4 sai4",
+                "操场|cao1 chang3"
+              ],
+              "sentences": [
+                "h4-l76-s25",
+                "h4-l76-s26",
+                "h4-l76-s27",
+                "h4-l76-s28"
+              ],
+              "practice": [
+                "h4-l76-s29",
+                "h4-l76-s30",
+                "h4-l76-s31",
+                "h4-l76-s32"
+              ]
+            },
+            {
+              "words": [
+                "排球|pai2 qiu2",
+                "乒乓球|ping1 pang1 qiu2"
+              ],
+              "grammar": [
+                "h4-g481"
+              ],
+              "sentences": [
+                "h4-l76-s33",
+                "h4-l76-s34",
+                "h4-l76-s35",
+                "h4-l76-s36"
+              ],
+              "practice": [
+                "h4-l76-s37",
+                "h4-l76-s38",
+                "h4-l76-s39",
+                "h4-l76-s40"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l76-s41",
+                "h4-l76-s42",
+                "h4-l76-s43",
+                "h4-l76-s44"
+              ],
+              "practice": [
+                "h4-l76-s45",
+                "h4-l76-s46",
+                "h4-l76-s47",
+                "h4-l76-s48"
+              ],
+              "variants": [
+                "h4-l76-v01",
+                "h4-l76-v02",
+                "h4-l76-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-pc18",
+          "title": "Fünfzig zu eins",
+          "goal": "Du hörst, wie Haoran und Xinyi im Podcast eine Wahl machen, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l77",
+          "title": "Training",
+          "goal": "Du kannst über Training und Kraft sprechen, mit 一天比一天 Fortschritte beschreiben und mit 才 … 呢, 就 und 还 etwas betonen.",
+          "scene": "Der Trainer ist streng. Lena trainiert jeden Morgen.",
+          "kind": "neu",
+          "words": [
+            "早晨|zao3 chen5",
+            "健身|jian4 shen1",
+            "健身房|jian4 shen1 fang2",
+            "力气|li4 qi5",
+            "强|qiang2",
+            "加强|jia1 qiang2",
+            "步|bu4",
+            "加快|jia1 kuai4",
+            "不断|bu2 duan4",
+            "功夫|gong1 fu5"
+          ],
+          "grammar": [
+            "h4-g482",
+            "h4-g483"
+          ],
+          "sentences": [
+            "h4-l77-s01",
+            "h4-l77-s02",
+            "h4-l77-s03",
+            "h4-l77-s04",
+            "h4-l77-s09",
+            "h4-l77-s10",
+            "h4-l77-s11",
+            "h4-l77-s12",
+            "h4-l77-s16",
+            "h4-l77-s17",
+            "h4-l77-s18",
+            "h4-l77-s19",
+            "h4-l77-s20",
+            "h4-l77-s25",
+            "h4-l77-s26",
+            "h4-l77-s27",
+            "h4-l77-s28",
+            "h4-l77-s33",
+            "h4-l77-s34",
+            "h4-l77-s35",
+            "h4-l77-s36"
+          ],
+          "practice": [
+            "h4-l77-s05",
+            "h4-l77-s06",
+            "h4-l77-s07",
+            "h4-l77-s08",
+            "h4-l77-s13",
+            "h4-l77-s14",
+            "h4-l77-s15",
+            "h4-l77-s21",
+            "h4-l77-s22",
+            "h4-l77-s23",
+            "h4-l77-s24",
+            "h4-l77-s29",
+            "h4-l77-s30",
+            "h4-l77-s31",
+            "h4-l77-s32",
+            "h4-l77-s37",
+            "h4-l77-s38",
+            "h4-l77-s39",
+            "h4-l77-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l77-v01",
+            "h4-l77-v02",
+            "h4-l77-v03"
+          ],
+          "write": [
+            "随便|sui2 bian4",
+            "拉|la1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l77-s02",
+              "gap": 6,
+              "wrong": [
+                "操场|cao1 chang3",
+                "早晨|zao3 chen5"
+              ]
+            },
+            {
+              "s": "h4-l77-s18",
+              "gap": 2,
+              "wrong": [
+                "加强|jia1 qiang2",
+                "健身|jian4 shen1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "早晨|zao3 chen5",
+                "健身|jian4 shen1",
+                "健身房|jian4 shen1 fang2"
+              ],
+              "sentences": [
+                "h4-l77-s01",
+                "h4-l77-s02",
+                "h4-l77-s03",
+                "h4-l77-s04"
+              ],
+              "practice": [
+                "h4-l77-s05",
+                "h4-l77-s06",
+                "h4-l77-s07",
+                "h4-l77-s08"
+              ]
+            },
+            {
+              "words": [
+                "力气|li4 qi5",
+                "强|qiang2",
+                "加强|jia1 qiang2"
+              ],
+              "grammar": [
+                "h4-g482"
+              ],
+              "sentences": [
+                "h4-l77-s09",
+                "h4-l77-s10",
+                "h4-l77-s11",
+                "h4-l77-s12",
+                "h4-l77-s16"
+              ],
+              "practice": [
+                "h4-l77-s13",
+                "h4-l77-s14",
+                "h4-l77-s15"
+              ]
+            },
+            {
+              "words": [
+                "步|bu4",
+                "加快|jia1 kuai4"
+              ],
+              "sentences": [
+                "h4-l77-s17",
+                "h4-l77-s18",
+                "h4-l77-s19",
+                "h4-l77-s20"
+              ],
+              "practice": [
+                "h4-l77-s21",
+                "h4-l77-s22",
+                "h4-l77-s23",
+                "h4-l77-s24"
+              ]
+            },
+            {
+              "words": [
+                "不断|bu2 duan4",
+                "功夫|gong1 fu5"
+              ],
+              "grammar": [
+                "h4-g483"
+              ],
+              "sentences": [
+                "h4-l77-s25",
+                "h4-l77-s26",
+                "h4-l77-s27",
+                "h4-l77-s28"
+              ],
+              "practice": [
+                "h4-l77-s29",
+                "h4-l77-s30",
+                "h4-l77-s31",
+                "h4-l77-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l77-s33",
+                "h4-l77-s34",
+                "h4-l77-s35",
+                "h4-l77-s36"
+              ],
+              "practice": [
+                "h4-l77-s37",
+                "h4-l77-s38",
+                "h4-l77-s39",
+                "h4-l77-s40"
+              ],
+              "variants": [
+                "h4-l77-v01",
+                "h4-l77-v02",
+                "h4-l77-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l78",
+          "title": "Verletzt",
+          "goal": "Du kannst eine Verletzung beschreiben, mit 即使 …，也 … „selbst wenn“ sagen und mit 让你 …，你就 … fest raten.",
+          "scene": "Beim Training verletzt sich Lena am Arm.",
+          "kind": "neu",
+          "words": [
+            "全身|quan2 shen1",
+            "身|shen1",
+            "掉|diao4",
+            "受伤|shou4 shang1",
+            "胳膊|ge1 bo5",
+            "血|xie3",
+            "皮肤|pi2 fu1",
+            "痛|tong4",
+            "压|ya1",
+            "倒|dao4",
+            "即使|ji2 shi3"
+          ],
+          "grammar": [
+            "h4-g484",
+            "h4-g485",
+            "h4-g486"
+          ],
+          "sentences": [
+            "h4-l78-s01",
+            "h4-l78-s02",
+            "h4-l78-s03",
+            "h4-l78-s04",
+            "h4-l78-s09",
+            "h4-l78-s10",
+            "h4-l78-s11",
+            "h4-l78-s12",
+            "h4-l78-s17",
+            "h4-l78-s18",
+            "h4-l78-s19",
+            "h4-l78-s25",
+            "h4-l78-s26",
+            "h4-l78-s27",
+            "h4-l78-s28",
+            "h4-l78-s33",
+            "h4-l78-s34",
+            "h4-l78-s35",
+            "h4-l78-s36",
+            "h4-l78-s41",
+            "h4-l78-s42",
+            "h4-l78-s43",
+            "h4-l78-s44"
+          ],
+          "practice": [
+            "h4-l78-s05",
+            "h4-l78-s06",
+            "h4-l78-s07",
+            "h4-l78-s08",
+            "h4-l78-s13",
+            "h4-l78-s14",
+            "h4-l78-s15",
+            "h4-l78-s16",
+            "h4-l78-s20",
+            "h4-l78-s21",
+            "h4-l78-s22",
+            "h4-l78-s23",
+            "h4-l78-s24",
+            "h4-l78-s29",
+            "h4-l78-s30",
+            "h4-l78-s31",
+            "h4-l78-s32",
+            "h4-l78-s49",
+            "h4-l78-s37",
+            "h4-l78-s38",
+            "h4-l78-s39",
+            "h4-l78-s40",
+            "h4-l78-s50",
+            "h4-l78-s45",
+            "h4-l78-s46",
+            "h4-l78-s47",
+            "h4-l78-s48",
+            "h4-l78-s51"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l78-v01",
+            "h4-l78-v02",
+            "h4-l78-v03"
+          ],
+          "write": [
+            "民族|min2 zu2",
+            "云南|yun2 nan2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l78-s10",
+              "gap": 6,
+              "wrong": [
+                "皮肤|pi2 fu1",
+                "全身|quan2 shen1"
+              ]
+            },
+            {
+              "s": "h4-l78-s20",
+              "gap": 1,
+              "wrong": [
+                "倒|dao4",
+                "掉|diao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "全身|quan2 shen1",
+                "身|shen1",
+                "掉|diao4"
+              ],
+              "sentences": [
+                "h4-l78-s01",
+                "h4-l78-s02",
+                "h4-l78-s03",
+                "h4-l78-s04"
+              ],
+              "practice": [
+                "h4-l78-s05",
+                "h4-l78-s06",
+                "h4-l78-s07",
+                "h4-l78-s08"
+              ]
+            },
+            {
+              "words": [
+                "受伤|shou4 shang1",
+                "胳膊|ge1 bo5",
+                "血|xie3",
+                "皮肤|pi2 fu1"
+              ],
+              "sentences": [
+                "h4-l78-s09",
+                "h4-l78-s10",
+                "h4-l78-s11",
+                "h4-l78-s12"
+              ],
+              "practice": [
+                "h4-l78-s13",
+                "h4-l78-s14",
+                "h4-l78-s15",
+                "h4-l78-s16"
+              ]
+            },
+            {
+              "words": [
+                "痛|tong4",
+                "压|ya1",
+                "倒|dao4"
+              ],
+              "grammar": [
+                "h4-g484"
+              ],
+              "sentences": [
+                "h4-l78-s17",
+                "h4-l78-s18",
+                "h4-l78-s19"
+              ],
+              "practice": [
+                "h4-l78-s20",
+                "h4-l78-s21",
+                "h4-l78-s22",
+                "h4-l78-s23",
+                "h4-l78-s24"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l78-s25",
+                "h4-l78-s26",
+                "h4-l78-s27",
+                "h4-l78-s28"
+              ],
+              "practice": [
+                "h4-l78-s29",
+                "h4-l78-s30",
+                "h4-l78-s31",
+                "h4-l78-s32",
+                "h4-l78-s49"
+              ],
+              "variants": [
+                "h4-l78-v01",
+                "h4-l78-v02",
+                "h4-l78-v03"
+              ]
+            },
+            {
+              "words": [
+                "即使|ji2 shi3"
+              ],
+              "grammar": [
+                "h4-g485"
+              ],
+              "sentences": [
+                "h4-l78-s33",
+                "h4-l78-s34",
+                "h4-l78-s35",
+                "h4-l78-s36"
+              ],
+              "practice": [
+                "h4-l78-s37",
+                "h4-l78-s38",
+                "h4-l78-s39",
+                "h4-l78-s40",
+                "h4-l78-s50"
+              ]
+            },
+            {
+              "grammar": [
+                "h4-g486"
+              ],
+              "sentences": [
+                "h4-l78-s41",
+                "h4-l78-s42",
+                "h4-l78-s43",
+                "h4-l78-s44"
+              ],
+              "practice": [
+                "h4-l78-s45",
+                "h4-l78-s46",
+                "h4-l78-s47",
+                "h4-l78-s48",
+                "h4-l78-s51"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-st18",
+          "title": "Mit links",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-tr18",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „In der Mannschaft“, „Training“ und „Verletzt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l79",
+          "title": "Das Finale",
+          "goal": "Du kannst von einem Turnier erzählen, wer gewinnt und wer verliert, anfeuern und mit 还 … 呢 über jemanden spotten.",
+          "scene": "Lena schaut mit verletztem Arm das Finale ihrer Mannschaft.",
+          "kind": "neu",
+          "words": [
+            "球迷|qiu2 mi2",
+            "加油|jia1 you2",
+            "举|ju3",
+            "饼干|bing3 gan1",
+            "酸奶|suan1 nai3",
+            "赢|ying2",
+            "输|shu1",
+            "打败|da3 bai4",
+            "最终|zui4 zhong1",
+            "可惜|ke3 xi1",
+            "失去|shi1 qu4",
+            "获奖|huo4 jiang3"
+          ],
+          "grammar": [
+            "h4-g487"
+          ],
+          "sentences": [
+            "h4-l79-s01",
+            "h4-l79-s02",
+            "h4-l79-s03",
+            "h4-l79-s04",
+            "h4-l79-s09",
+            "h4-l79-s10",
+            "h4-l79-s11",
+            "h4-l79-s12",
+            "h4-l79-s17",
+            "h4-l79-s18",
+            "h4-l79-s19",
+            "h4-l79-s20",
+            "h4-l79-s25",
+            "h4-l79-s26",
+            "h4-l79-s27",
+            "h4-l79-s28",
+            "h4-l79-s33",
+            "h4-l79-s34",
+            "h4-l79-s35",
+            "h4-l79-s36",
+            "h4-l79-s41",
+            "h4-l79-s42",
+            "h4-l79-s43",
+            "h4-l79-s44"
+          ],
+          "practice": [
+            "h4-l79-s05",
+            "h4-l79-s06",
+            "h4-l79-s07",
+            "h4-l79-s08",
+            "h4-l79-s49",
+            "h4-l79-s13",
+            "h4-l79-s14",
+            "h4-l79-s15",
+            "h4-l79-s16",
+            "h4-l79-s50",
+            "h4-l79-s21",
+            "h4-l79-s22",
+            "h4-l79-s23",
+            "h4-l79-s24",
+            "h4-l79-s51",
+            "h4-l79-s29",
+            "h4-l79-s30",
+            "h4-l79-s31",
+            "h4-l79-s32",
+            "h4-l79-s52",
+            "h4-l79-s37",
+            "h4-l79-s38",
+            "h4-l79-s39",
+            "h4-l79-s40",
+            "h4-l79-s53",
+            "h4-l79-s45",
+            "h4-l79-s46",
+            "h4-l79-s47",
+            "h4-l79-s48",
+            "h4-l79-s54"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l79-v01",
+            "h4-l79-v02",
+            "h4-l79-v03"
+          ],
+          "write": [
+            "牌子|pai2 zi5"
+          ],
+          "drills": [
+            {
+              "s": "h4-l79-s01",
+              "gap": 8,
+              "wrong": [
+                "队员|dui4 yuan2",
+                "教练|jiao4 lian4"
+              ]
+            },
+            {
+              "s": "h4-l79-s26",
+              "gap": 1,
+              "wrong": [
+                "最终|zui4 zhong1",
+                "失去|shi1 qu4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "球迷|qiu2 mi2",
+                "加油|jia1 you2",
+                "举|ju3"
+              ],
+              "sentences": [
+                "h4-l79-s01",
+                "h4-l79-s02",
+                "h4-l79-s03",
+                "h4-l79-s04"
+              ],
+              "practice": [
+                "h4-l79-s05",
+                "h4-l79-s06",
+                "h4-l79-s07",
+                "h4-l79-s08",
+                "h4-l79-s49"
+              ]
+            },
+            {
+              "words": [
+                "饼干|bing3 gan1",
+                "酸奶|suan1 nai3"
+              ],
+              "sentences": [
+                "h4-l79-s09",
+                "h4-l79-s10",
+                "h4-l79-s11",
+                "h4-l79-s12"
+              ],
+              "practice": [
+                "h4-l79-s13",
+                "h4-l79-s14",
+                "h4-l79-s15",
+                "h4-l79-s16",
+                "h4-l79-s50"
+              ]
+            },
+            {
+              "words": [
+                "赢|ying2",
+                "输|shu1",
+                "打败|da3 bai4"
+              ],
+              "sentences": [
+                "h4-l79-s17",
+                "h4-l79-s18",
+                "h4-l79-s19",
+                "h4-l79-s20"
+              ],
+              "practice": [
+                "h4-l79-s21",
+                "h4-l79-s22",
+                "h4-l79-s23",
+                "h4-l79-s24",
+                "h4-l79-s51"
+              ]
+            },
+            {
+              "words": [
+                "最终|zui4 zhong1",
+                "可惜|ke3 xi1",
+                "失去|shi1 qu4"
+              ],
+              "sentences": [
+                "h4-l79-s25",
+                "h4-l79-s26",
+                "h4-l79-s27",
+                "h4-l79-s28"
+              ],
+              "practice": [
+                "h4-l79-s29",
+                "h4-l79-s30",
+                "h4-l79-s31",
+                "h4-l79-s32",
+                "h4-l79-s52"
+              ]
+            },
+            {
+              "words": [
+                "获奖|huo4 jiang3"
+              ],
+              "grammar": [
+                "h4-g487"
+              ],
+              "sentences": [
+                "h4-l79-s33",
+                "h4-l79-s34",
+                "h4-l79-s35",
+                "h4-l79-s36"
+              ],
+              "practice": [
+                "h4-l79-s37",
+                "h4-l79-s38",
+                "h4-l79-s39",
+                "h4-l79-s40",
+                "h4-l79-s53"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l79-s41",
+                "h4-l79-s42",
+                "h4-l79-s43",
+                "h4-l79-s44"
+              ],
+              "practice": [
+                "h4-l79-s45",
+                "h4-l79-s46",
+                "h4-l79-s47",
+                "h4-l79-s48",
+                "h4-l79-s54"
+              ],
+              "variants": [
+                "h4-l79-v01",
+                "h4-l79-v02",
+                "h4-l79-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-cv18",
+          "title": "Ein Jahr Joghurt",
+          "goal": "Du spielst Lena und redest mit Haoran auf dem Heimweg vom Turnier.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-t18",
+          "title": "Test: Das Badmintonturnier",
+          "goal": "Du sprichst über Mannschaft, Training, eine Verletzung und ein Turnier und bildest Sätze mit 选 … 当 …, 一天比一天, 即使 … 也 … und 还 … 呢.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l76-s01",
+            "h4-l76-s09",
+            "h4-l76-s17",
+            "h4-l76-s18",
+            "h4-l76-s26",
+            "h4-l76-s34",
+            "h4-l77-s02",
+            "h4-l77-s09",
+            "h4-l77-s12",
+            "h4-l77-s18",
+            "h4-l77-s25",
+            "h4-l77-s27",
+            "h4-l78-s02",
+            "h4-l78-s10",
+            "h4-l78-s11",
+            "h4-l78-s17",
+            "h4-l78-s33",
+            "h4-l78-s41",
+            "h4-l79-s03",
+            "h4-l79-s09",
+            "h4-l79-s18",
+            "h4-l79-s25",
+            "h4-l79-s33",
+            "h4-l79-s36"
+          ],
+          "write": [
+            "队|dui4",
+            "俩|lia3",
+            "随便|sui2 bian4",
+            "拉|la1",
+            "民族|min2 zu2",
+            "云南|yun2 nan2",
+            "牌子|pai2 zi5"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l76-s01",
+                "h4-l76-s09",
+                "h4-l76-s17",
+                "h4-l76-s18",
+                "h4-l76-s26",
+                "h4-l76-s34",
+                "h4-l77-s02",
+                "h4-l77-s09"
+              ]
+            },
+            {
+              "review": [
+                "h4-l77-s12",
+                "h4-l77-s18",
+                "h4-l77-s25",
+                "h4-l77-s27",
+                "h4-l78-s02",
+                "h4-l78-s10",
+                "h4-l78-s11",
+                "h4-l78-s17"
+              ]
+            },
+            {
+              "review": [
+                "h4-l78-s33",
+                "h4-l78-s41",
+                "h4-l79-s03",
+                "h4-l79-s09",
+                "h4-l79-s18",
+                "h4-l79-s25",
+                "h4-l79-s33",
+                "h4-l79-s36"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-l77-zeichen",
+          "after": "h4-l77"
+        },
+        {
+          "id": "h4-u18-zeichen",
+          "after": "h4-cv18"
+        }
+      ]
     }
   ]
 }

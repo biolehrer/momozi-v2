@@ -12700,6 +12700,694 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-pc18",
+      "title": "Fünfzig zu eins",
+      "scene": "Lena ist Kapitänin der Badmintonmannschaft. Haoran will, dass auch der Podcast gewählt wird.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc18-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是在汉堡的欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/zai4/han4 bao3/de5/xin1 yi2 .",
+          "de": "Hallo zusammen, willkommen bei unserem Podcast! Ich bin Xinyi aus Hamburg.",
+          "lit": "Hallo alle, willkommen, unseren Podcast zu hören! Ich bin Xinyi in Hamburg."
+        },
+        {
+          "id": "h4-pc18-02",
+          "who": "haoran",
+          "zh": "我是在北京的浩然。今天有一个大消息：丽娜当队长了！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "消息|xiao1 xi5",
+            "丽娜|li4 na4",
+            "当|dang1",
+            "队长|dui4 zhang3",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/zai4/bei3 jing1/de5/hao4 ran2 . jin1 tian1/you3/yi2/ge5/da4/xiao1 xi5 : li4 na4/dang1/dui4 zhang3/le5 !",
+          "de": "Ich bin Haoran aus Peking. Heute gibt es große Neuigkeiten: Lena ist Kapitänin geworden!",
+          "lit": "Ich bin Haoran in Peking. Heute gibt es eine große Nachricht: Lena ist Kapitänin geworden!"
+        },
+        {
+          "id": "h4-pc18-03",
+          "who": "xinyi",
+          "zh": "什么队长？",
+          "words": [
+            "什么|shen2 me5",
+            "队长|dui4 zhang3"
+          ],
+          "spoken": "shen2 me5/dui4 zhang3 ?",
+          "de": "Kapitänin von was?",
+          "lit": "Was für ein Kapitän?"
+        },
+        {
+          "id": "h4-pc18-04",
+          "who": "haoran",
+          "zh": "学校羽毛球队的队长。这个月底，北京八个大学的球队都要参赛。",
+          "words": [
+            "学校|xue2 xiao4",
+            "羽毛球|yu3 mao2 qiu2",
+            "队|dui4",
+            "的|de5",
+            "队长|dui4 zhang3",
+            "这个|zhe4 ge5",
+            "月|yue4",
+            "底|di3",
+            "北京|bei3 jing1",
+            "八|ba1",
+            "个|ge4",
+            "大学|da4 xue2",
+            "的|de5",
+            "球队|qiu2 dui4",
+            "都|dou1",
+            "要|yao4",
+            "参赛|can1 sai4"
+          ],
+          "spoken": "xue2 xiao4/yu3 mao2 qiu2/dui4/de5/dui4 zhang3 . zhe4 ge5/yue4/di3 , bei3 jing1/ba1/ge5/da4 xue2/de5/qiu2 dui4/dou1/yao4/can1 sai4 .",
+          "de": "Kapitänin der Badmintonmannschaft der Uni. Ende des Monats spielen die Mannschaften von acht Pekinger Unis gegeneinander.",
+          "lit": "Kapitänin des Badmintonteams der Schule. Ende dieses Monats nehmen die Mannschaften von acht Pekinger Universitäten am Wettkampf teil."
+        },
+        {
+          "id": "h4-pc18-05",
+          "who": "xinyi",
+          "zh": "她刚进球队，大家就选她当队长？",
+          "words": [
+            "她|ta1",
+            "刚|gang1",
+            "进|jin4",
+            "球队|qiu2 dui4",
+            "大家|da4 jia1",
+            "就|jiu4",
+            "选|xuan3",
+            "她|ta1",
+            "当|dang1",
+            "队长|dui4 zhang3"
+          ],
+          "spoken": "ta1/gang1/jin4/qiu2 dui4 , da4 jia1/jiu4/xuan3/ta1/dang1/dui4 zhang3 ?",
+          "de": "Sie ist gerade erst in die Mannschaft gekommen, und schon wählen alle sie zur Kapitänin?",
+          "lit": "Sie ist gerade in die Mannschaft gekommen, und alle wählen sie gleich zum Kapitän?"
+        },
+        {
+          "id": "h4-pc18-06",
+          "who": "haoran",
+          "zh": "对。她练习得最认真，每天早上六点半就在操场上跑步了。",
+          "words": [
+            "对|dui4",
+            "她|ta1",
+            "练习|lian4 xi2",
+            "得|de5",
+            "最|zui4",
+            "认真|ren4 zhen1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "就|jiu4",
+            "在|zai4",
+            "操场|cao1 chang3",
+            "上|shang4",
+            "跑步|pao3 bu4",
+            "了|le5"
+          ],
+          "spoken": "dui4 . ta1/lian4 xi2/de5/zui4/ren4 zhen1 , mei3/tian1/zao3 shang5/liu4/dian3/ban4/jiu4/zai4/cao1 chang3/shang4/pao3 bu4/le5 .",
+          "de": "Ja. Sie trainiert am fleißigsten, jeden Morgen um halb sieben läuft sie schon auf dem Sportplatz.",
+          "lit": "Ja. Sie übt am ernsthaftesten, jeden Morgen um halb sieben läuft sie schon auf dem Sportplatz."
+        },
+        {
+          "id": "h4-pc18-07",
+          "who": "xinyi",
+          "zh": "这个我相信。她是晓雨介绍去的吧？",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "相信|xiang1 xin4",
+            "她|ta1",
+            "是|shi4",
+            "晓雨|xiao3 yu3",
+            "介绍|jie4 shao4",
+            "去|qu4",
+            "的|de5",
+            "吧|ba5"
+          ],
+          "spoken": "zhe4 ge5/wo3/xiang1 xin4 . ta1/shi4/xiao2 yu3/jie4 shao4/qu4/de5/ba5 ?",
+          "de": "Das glaube ich. Xiaoyu hat sie hingebracht, oder?",
+          "lit": "Das glaube ich. Sie ist durch Xiaoyus Vermittlung hingegangen, oder?"
+        },
+        {
+          "id": "h4-pc18-08",
+          "who": "haoran",
+          "zh": "对，晓雨上大学的时候也是那个队的，还当过队长。",
+          "words": [
+            "对|dui4",
+            "晓雨|xiao3 yu3",
+            "上|shang4",
+            "大学|da4 xue2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "是|shi4",
+            "那个|na4 ge5",
+            "队|dui4",
+            "的|de5",
+            "还|hai2",
+            "当|dang1",
+            "过|guo5",
+            "队长|dui4 zhang3"
+          ],
+          "spoken": "dui4 , xiao2 yu3/shang4/da4 xue2/de5/shi2 hou5/ye3/shi4/na4 ge5/dui4/de5 , hai2/dang1/guo5/dui4 zhang3 .",
+          "de": "Genau, Xiaoyu war in ihrer Studienzeit auch in der Mannschaft und sogar Kapitänin.",
+          "lit": "Ja, als Xiaoyu an der Uni war, war sie auch in diesem Team und war auch schon Kapitän."
+        },
+        {
+          "id": "h4-pc18-09",
+          "who": "xinyi",
+          "zh": "浩然，你是不是也想进球队？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "也|ye3",
+            "想|xiang3",
+            "进|jin4",
+            "球队|qiu2 dui4"
+          ],
+          "spoken": "hao4 ran2 , ni3/shi4/bu5/shi4/ye2/xiang3/jin4/qiu2 dui4 ?",
+          "de": "Haoran, willst du nicht auch in die Mannschaft?",
+          "lit": "Haoran, willst du vielleicht auch in die Mannschaft?"
+        },
+        {
+          "id": "h4-pc18-10",
+          "who": "haoran",
+          "zh": "想，可是球队只收学生。所以我有一个新想法：我们的播客也选一个队长！",
+          "words": [
+            "想|xiang3",
+            "可是|ke3 shi4",
+            "球队|qiu2 dui4",
+            "只|zhi3",
+            "收|shou1",
+            "学生|xue2 sheng1",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "新|xin1",
+            "想法|xiang3 fa3",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "也|ye3",
+            "选|xuan3",
+            "一|yi1",
+            "个|ge4",
+            "队长|dui4 zhang3"
+          ],
+          "spoken": "xiang3 , ke3 shi4/qiu2 dui4/zhi3/shou1/xue2 sheng1 . suo2 yi2/wo2/you3/yi2/ge5/xin1/xiang2 fa3 : wo3 men5/de5/bo1 ke4/ye2/xuan3/yi2/ge5/dui4 zhang3 !",
+          "de": "Schon, aber die Mannschaft nimmt nur Studierende. Darum habe ich eine neue Idee: Unser Podcast wählt auch einen Kapitän!",
+          "lit": "Ich will, aber die Mannschaft nimmt nur Studenten. Darum habe ich eine neue Idee: Unser Podcast wählt auch einen Kapitän!"
+        },
+        {
+          "id": "h4-pc18-11",
+          "who": "xinyi",
+          "zh": "我们只有两个人，也要队长？",
+          "words": [
+            "我们|wo3 men5",
+            "只有|zhi3 you3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "也|ye3",
+            "要|yao4",
+            "队长|dui4 zhang3"
+          ],
+          "spoken": "wo3 men5/zhi2 you2/liang3/ge5/ren2 , ye3/yao4/dui4 zhang3 ?",
+          "de": "Wir sind nur zu zweit und brauchen eine Kapitänin?",
+          "lit": "Wir haben nur zwei Leute und wollen auch einen Kapitän?"
+        },
+        {
+          "id": "h4-pc18-12",
+          "who": "haoran",
+          "zh": "当然。请听众朋友们给我们发消息，选我或者选欣怡。",
+          "words": [
+            "当然|dang1 ran2",
+            "请|qing3",
+            "听众|ting1 zhong4",
+            "朋友|peng2 you5",
+            "们|men5",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "消息|xiao1 xi5",
+            "选|xuan3",
+            "我|wo3",
+            "或者|huo4 zhe3",
+            "选|xuan3",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "dang1 ran2 . qing3/ting1 zhong4/peng2 you5/men5/gei2/wo3 men5/fa1/xiao1 xi5 , xuan2/wo3/huo4 zhe2/xuan3/xin1 yi2 .",
+          "de": "Natürlich. Liebe Hörerinnen und Hörer, schickt uns eine Nachricht: Wählt mich oder Xinyi.",
+          "lit": "Natürlich. Bitte, liebe Hörerfreunde, schickt uns Nachrichten, wählt mich oder Xinyi."
+        },
+        {
+          "id": "h4-pc18-13",
+          "who": "xinyi",
+          "zh": "好吧。那我们先聊别的，一会儿再看结果。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "那|na4",
+            "我们|wo3 men5",
+            "先|xian1",
+            "聊|liao2",
+            "别的|bie2 de5",
+            "一会儿|yi2 hui4 r5",
+            "再|zai4",
+            "看|kan4",
+            "结果|jie2 guo3"
+          ],
+          "spoken": "hao3/ba5 . na4/wo3 men5/xian1/liao2/bie2 de5 , yi2 hui4 r5/zai4/kan4/jie2 guo3 .",
+          "de": "Na gut. Dann reden wir erst über etwas anderes und schauen später aufs Ergebnis.",
+          "lit": "Na gut. Dann reden wir erst über anderes und sehen uns gleich das Ergebnis an."
+        },
+        {
+          "id": "h4-pc18-14",
+          "who": "haoran",
+          "zh": "不用等了，消息已经来了！第一条：选欣怡，因为她说话慢，我都听得懂。",
+          "words": [
+            "不用|bu2 yong4",
+            "等|deng3",
+            "了|le5",
+            "消息|xiao1 xi5",
+            "已经|yi3 jing1",
+            "来|lai2",
+            "了|le5",
+            "第|di4",
+            "一|yi1",
+            "条|tiao2",
+            "选|xuan3",
+            "欣怡|xin1 yi2",
+            "因为|yin1 wei4",
+            "她|ta1",
+            "说话|shuo1 hua4",
+            "慢|man4",
+            "我|wo3",
+            "都|dou1",
+            "听|ting1",
+            "得|de5",
+            "懂|dong3"
+          ],
+          "spoken": "bu2 yong4/deng3/le5 , xiao1 xi5/yi3 jing1/lai2/le5 ! di4/yi1/tiao2 : xuan3/xin1 yi2 , yin1 wei4/ta1/shuo1 hua4/man4 , wo3/dou1/ting1/de5/dong3 .",
+          "de": "Wir müssen nicht warten, die Nachrichten sind schon da! Die erste: Ich wähle Xinyi, weil sie langsam spricht und ich alles verstehe.",
+          "lit": "Nicht mehr warten, Nachrichten sind schon gekommen! Erste: Wähle Xinyi, weil sie langsam spricht, ich verstehe alles."
+        },
+        {
+          "id": "h4-pc18-15",
+          "who": "xinyi",
+          "zh": "第二条呢？",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "条|tiao2",
+            "呢|ne5"
+          ],
+          "spoken": "di4/er4/tiao2/ne5 ?",
+          "de": "Und die zweite?"
+        },
+        {
+          "id": "h4-pc18-16",
+          "who": "haoran",
+          "zh": "第二条……也选你。第三条、第四条也都选你。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "条|tiao2",
+            "也|ye3",
+            "选|xuan3",
+            "你|ni3",
+            "第|di4",
+            "三|san1",
+            "条|tiao2",
+            "第|di4",
+            "四|si4",
+            "条|tiao2",
+            "也|ye3",
+            "都|dou1",
+            "选|xuan3",
+            "你|ni3"
+          ],
+          "spoken": "di4/er4/tiao2/ye2/xuan2/ni3 . di4/san1/tiao2 , di4/si4/tiao2/ye3/dou1/xuan2/ni3 .",
+          "de": "Die zweite … wählt auch dich. Die dritte und die vierte auch.",
+          "lit": "Die zweite … wählt auch dich. Die dritte und vierte wählen auch alle dich."
+        },
+        {
+          "id": "h4-pc18-17",
+          "who": "xinyi",
+          "zh": "一共多少条？",
+          "words": [
+            "一共|yi2 gong4",
+            "多少|duo1 shao5",
+            "条|tiao2"
+          ],
+          "spoken": "yi2 gong4/duo1 shao5/tiao2 ?",
+          "de": "Wie viele sind es insgesamt?",
+          "lit": "Insgesamt wie viele?"
+        },
+        {
+          "id": "h4-pc18-18",
+          "who": "haoran",
+          "zh": "一共五十一条，五十条选你。",
+          "words": [
+            "一共|yi2 gong4",
+            "五|wu3",
+            "十|shi2",
+            "一|yi1",
+            "条|tiao2",
+            "五|wu3",
+            "十|shi2",
+            "条|tiao2",
+            "选|xuan3",
+            "你|ni3"
+          ],
+          "spoken": "yi2 gong4/wu3/shi2/yi1/tiao2 , wu3/shi2/tiao2/xuan2/ni3 .",
+          "de": "Insgesamt einundfünfzig, fünfzig davon für dich.",
+          "lit": "Insgesamt einundfünfzig, fünfzig wählen dich."
+        },
+        {
+          "id": "h4-pc18-19",
+          "who": "xinyi",
+          "zh": "还有一条呢？",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "呢|ne5"
+          ],
+          "spoken": "hai2/you3/yi4/tiao2/ne5 ?",
+          "de": "Und die eine?",
+          "lit": "Und die übrige eine?"
+        },
+        {
+          "id": "h4-pc18-20",
+          "who": "haoran",
+          "zh": "还有一条选我。是谁发的，我不知道。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "选|xuan3",
+            "我|wo3",
+            "是|shi4",
+            "谁|shei2",
+            "发|fa1",
+            "的|de5",
+            "我|wo3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "hai2/you3/yi4/tiao2/xuan2/wo3 . shi4/shei2/fa1/de5 , wo3/bu4/zhi1 dao4 .",
+          "de": "Eine wählt mich. Von wem sie ist, weiß ich nicht.",
+          "lit": "Noch eine wählt mich. Wer sie geschickt hat, weiß ich nicht."
+        },
+        {
+          "id": "h4-pc18-21",
+          "who": "xinyi",
+          "zh": "我知道。刚才你一直在玩手机。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "刚才|gang1 cai2",
+            "你|ni3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "玩|wan2",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "wo3/zhi1 dao4 . gang1 cai2/ni3/yi4 zhi2/zai4/wan2/shou3 ji1 .",
+          "de": "Ich weiß es. Du hast die ganze Zeit am Handy gespielt.",
+          "lit": "Ich weiß es. Eben hast du die ganze Zeit mit dem Handy gespielt."
+        },
+        {
+          "id": "h4-pc18-22",
+          "who": "haoran",
+          "zh": "我……我也是听众！",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "听众|ting1 zhong4"
+          ],
+          "spoken": "wo2/wo2/ye3/shi4/ting1 zhong4 !",
+          "de": "Ich … ich bin auch ein Hörer!"
+        },
+        {
+          "id": "h4-pc18-23",
+          "who": "xinyi",
+          "zh": "好，五十比一，我当队长。队长说：今天的节目就到这儿，下个星期见！",
+          "words": [
+            "好|hao3",
+            "五|wu3",
+            "十|shi2",
+            "比|bi3",
+            "一|yi1",
+            "我|wo3",
+            "当|dang1",
+            "队长|dui4 zhang3",
+            "队长|dui4 zhang3",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , wu3/shi2/bi3/yi1 , wo3/dang1/dui4 zhang3 . dui4 zhang3/shuo1 : jin1 tian1/de5/jie2 mu4/jiu4/dao4/zhe4 r5 , xia4/ge5/xing1 qi1/jian4 !",
+          "de": "Gut, fünfzig zu eins, ich bin die Kapitänin. Die Kapitänin sagt: Das war die heutige Sendung, bis nächste Woche!",
+          "lit": "Gut, fünfzig zu eins, ich bin Kapitän. Der Kapitän sagt: Die heutige Sendung endet hier, bis nächste Woche!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist Lena geworden?",
+          "options": [
+            "Kapitänin der Badmintonmannschaft",
+            "Trainerin",
+            "Kapitänin der Volleyballmannschaft"
+          ],
+          "answer": 0,
+          "at": "h4-pc18-04"
+        },
+        {
+          "q": "Warum ist Lena Kapitänin geworden?",
+          "options": [
+            "Sie trainiert am fleißigsten.",
+            "Sie ist die Jüngste.",
+            "Xiaoyu hat sie gewählt."
+          ],
+          "answer": 0,
+          "at": "h4-pc18-06"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc18-07",
+          "at": "h4-pc18-08",
+          "q": {
+            "id": "h4-pc18-q1",
+            "zh": "晓雨以前在球队做过什么？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "以前|yi3 qian2",
+              "在|zai4",
+              "球队|qiu2 dui4",
+              "做|zuo4",
+              "过|guo5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao2 yu2/yi3 qian2/zai4/qiu2 dui4/zuo4/guo5/shen2 me5 ?",
+            "de": "Was war Xiaoyu früher in der Mannschaft?"
+          },
+          "options": [
+            {
+              "id": "h4-pc18-q1a",
+              "zh": "队长。",
+              "words": [
+                "队长|dui4 zhang3"
+              ],
+              "spoken": "dui4 zhang3 .",
+              "de": "Kapitänin."
+            },
+            {
+              "id": "h4-pc18-q1b",
+              "zh": "教练。",
+              "words": [
+                "教练|jiao4 lian4"
+              ],
+              "spoken": "jiao4 lian4 .",
+              "de": "Trainerin."
+            },
+            {
+              "id": "h4-pc18-q1c",
+              "zh": "老师。",
+              "words": [
+                "老师|lao3 shi1"
+              ],
+              "spoken": "lao3 shi1 .",
+              "de": "Lehrerin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc18-10",
+          "gap": 12,
+          "wrong": [
+            "队长|dui4 zhang3",
+            "球队|qiu2 dui4"
+          ]
+        },
+        {
+          "q": "Wie sollen die Hörer wählen?",
+          "options": [
+            "Sie schicken Nachrichten.",
+            "Sie rufen an.",
+            "Sie kommen ins Studio."
+          ],
+          "answer": 0,
+          "at": "h4-pc18-12"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc18-21"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc18-05",
+            "h4-pc18-11",
+            "h4-pc18-17",
+            "h4-pc18-19"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc18-14",
+            "h4-pc18-15",
+            "h4-pc18-16"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc18-18",
+          "at": "h4-pc18-23",
+          "q": {
+            "id": "h4-pc18-q2",
+            "zh": "最后谁当队长？",
+            "words": [
+              "最后|zui4 hou4",
+              "谁|shei2",
+              "当|dang1",
+              "队长|dui4 zhang3"
+            ],
+            "spoken": "zui4 hou4/shei2/dang1/dui4 zhang3 ?",
+            "de": "Wer wird am Ende Kapitän?"
+          },
+          "options": [
+            {
+              "id": "h4-pc18-q2a",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h4-pc18-q2b",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            },
+            {
+              "id": "h4-pc18-q2c",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "队长|dui4 zhang3",
+            "参赛|can1 sai4",
+            "操场|cao1 chang3",
+            "听众|ting1 zhong4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

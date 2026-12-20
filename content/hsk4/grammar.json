@@ -4185,6 +4185,333 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-g480",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 305",
+      "title": "Wählen zu: 选她当队长",
+      "summary": "Mit 选, 收 und ähnlichen Verben sagt man, dass jemand eine Rolle bekommt: 大家选丽娜当队长。 Alle wählen Lena zur Kapitänin. Die Person steht hinter dem ersten Verb, die Rolle hinter 当, 做 oder 为 (wéi).",
+      "explain": [
+        "Der Satz hat zwei Verben: 选 (wählen) oder 收 (aufnehmen) mit der Person, dann 当 oder 做 (sein, arbeiten als) mit der Rolle. Die Person ist Objekt des ersten und zugleich Subjekt des zweiten Teils.",
+        "为 (wéi) heißt hier „als, zu“ und klingt geschrieben: 教练收她为队员 (jiàoliàn shōu tā wéi duìyuán). Im Gespräch sagt man lieber 当 oder 做: 收她当队员."
+      ],
+      "patterns": [
+        {
+          "form": "选 + Person + 当 / 做 + Rolle",
+          "de": "jemanden zu … wählen"
+        },
+        {
+          "form": "收 + Person + 为 (wéi) + Rolle",
+          "de": "jemanden als … aufnehmen"
+        }
+      ],
+      "examples": [
+        "h4-l76-s17",
+        "h4-l76-s18",
+        "h4-l76-s19",
+        "h4-l76-s20"
+      ],
+      "pitfalls": [
+        "Die Rolle steht hinter 当, nicht hinter 选: 选她当队长, nicht 选队长她."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g481",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Tischtennis in China",
+      "summary": "Tischtennis, 乒乓球 (pīngpāngqiú), gilt in China als 国球 (guóqiú), als „Nationalsport“. Platten stehen in Schulen, Parks und Wohnanlagen, und viele Kinder spielen es, bevor sie einen anderen Sport kennen.",
+      "explain": [
+        "Am 5. April 1959 gewann Rong Guotuan, 容国团 (Róng Guótuán), bei der Tischtennis-Weltmeisterschaft in Dortmund das Einzel der Männer. Es war der erste Weltmeistertitel der Volksrepublik China überhaupt.",
+        "Am 10. April 1971 kam eine amerikanische Tischtennismannschaft nach Peking, die ersten Amerikaner, die seit 1949 einreisen durften. Diese „Ping-Pong-Diplomatie“ half, die Beziehungen beider Länder zu verbessern. Man sagt dazu 小球推动大球 (xiǎo qiú tuīdòng dà qiú): Der kleine Ball bewegt den großen.",
+        "Bis April 2025 sind 119 Spielerinnen und Spieler aus China Weltmeister im Tischtennis geworden, so die Nachrichtenagentur Xinhua."
+      ],
+      "patterns": [
+        {
+          "form": "国球 (guóqiú)",
+          "de": "Nationalsport"
+        },
+        {
+          "form": "打乒乓球",
+          "de": "Tischtennis spielen"
+        },
+        {
+          "form": "小球推动大球 (xiǎo qiú tuīdòng dà qiú)",
+          "de": "der kleine Ball bewegt den großen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g482",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 277",
+      "title": "Von Mal zu Mal: 一天比一天好",
+      "summary": "Mit 一 + Zählwort + 比 + 一 + Zählwort sagt man, dass etwas immer weiter zunimmt: 丽娜跑得一天比一天快。 Lena läuft von Tag zu Tag schneller.",
+      "explain": [
+        "Das Zählwort ist meist eine Zeit oder ein Mal: 一天比一天, 一年比一年, 一次比一次. Dahinter steht ein Adjektiv: 一次比一次好.",
+        "Die Wendung steht vor dem Adjektiv, als Prädikat oder als Ergänzung hinter dem Verb: 天气一天比一天冷; 她打得一次比一次好 (tā dǎ de yí cì bǐ yí cì hǎo).",
+        "越来越 sagt fast dasselbe, nennt aber keinen Schritt. Mit 一天比一天 hört man, dass es Tag für Tag weitergeht."
+      ],
+      "patterns": [
+        {
+          "form": "一 + Zählwort + 比 + 一 + Zählwort + Adjektiv",
+          "de": "von Mal zu Mal …er"
+        },
+        {
+          "form": "一天比一天 + Adjektiv",
+          "de": "von Tag zu Tag …er"
+        }
+      ],
+      "examples": [
+        "h4-l77-s09",
+        "h4-l77-s10",
+        "h4-l77-s11",
+        "h4-l77-s16"
+      ],
+      "pitfalls": [
+        "Kein 很 vor dem Adjektiv: 一天比一天快, nicht 一天比一天很快."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g483",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 257",
+      "title": "Und ob: 才 … 呢, 就, 还 (hái)",
+      "summary": "Im Gespräch machen 才, 就 und 还 (hái) eine Aussage stärker. 这才叫练习呢！ Das nenne ich mal Training! 我就知道！ Hab ich es doch gewusst! 你还真快 (nǐ hái zhēn kuài)！ Du bist ja wirklich schnell!",
+      "explain": [
+        "才 + Adjektiv + 呢 heißt „wirklich, und wie“: 这才累呢. Mit Verneinung heißt 才不 … 呢 „ganz bestimmt nicht“: 我才不怕呢！",
+        "就 vor dem Verb heißt „genau, eben doch“: 我就知道你会来. Man war sich sicher, und es stimmt.",
+        "还 (hái) vor einem lobenden Wort heißt „ganz schön, ziemlich“, oft mit leichter Überraschung: 你的步还真快. Mit 真 klingt es stärker."
+      ],
+      "patterns": [
+        {
+          "form": "才 + Adjektiv + 呢",
+          "de": "wirklich …!"
+        },
+        {
+          "form": "才不 + Verb / Adjektiv + 呢",
+          "de": "ganz bestimmt nicht"
+        },
+        {
+          "form": "就 + Verb",
+          "de": "eben doch, genau"
+        },
+        {
+          "form": "还 (hái) + 真 + Adjektiv",
+          "de": "ganz schön, ziemlich"
+        }
+      ],
+      "examples": [
+        "h4-l77-s25",
+        "h4-l77-s26",
+        "h4-l77-s27",
+        "h4-l77-s28"
+      ],
+      "pitfalls": [
+        "呢 gehört zu 才: 我才不怕呢, nicht 我才不怕."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g484",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 291",
+      "title": "Mach, was man dir sagt: 让你休息你就休息",
+      "summary": "Mit 让你 X 你就 X sagt man jemandem fest, dass er tun soll, was ein anderer ihm sagt: 医生让你休息你就休息！ Wenn der Arzt sagt, du sollst dich ausruhen, dann ruh dich aus!",
+      "explain": [
+        "Dasselbe Verb steht zweimal: einmal nach 让 (oder 叫), einmal nach 就. Der Satz klingt freundlich, aber bestimmt; Widerspruch ist nicht erwünscht.",
+        "Mit 别 sagt man das Gegenteil: 让你别动你就别动. Oft folgt ein Grund: 让你休息你就休息，身体最重要."
+      ],
+      "patterns": [
+        {
+          "form": "(Person) 让 / 叫 + 你 + Verb，你就 + Verb",
+          "de": "wenn … dir sagt, du sollst …, dann tu es"
+        },
+        {
+          "form": "让 / 叫 + 你 + 别 + Verb，你就 + 别 + Verb",
+          "de": "wenn man dir sagt, lass es, dann lass es"
+        }
+      ],
+      "examples": [
+        "h4-l78-s17",
+        "h4-l78-s18",
+        "h4-l78-s19"
+      ],
+      "pitfalls": [
+        "Beide Male dasselbe Verb: 让你休息你就休息, nicht 让你休息你就睡觉."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g485",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 333",
+      "title": "Selbst wenn: 即使 …，也 …",
+      "summary": "即使 …，也 … heißt „selbst wenn …, …“: 即使不痛了，也不能马上打球。 Selbst wenn es nicht mehr wehtut, darf sie nicht gleich spielen. Die Bedingung ist oft nur gedacht.",
+      "explain": [
+        "即使 steht im ersten Teil, 也 im zweiten vor dem Verb. Der zweite Teil gilt in jedem Fall: Auch wenn das Erste eintritt, ändert sich nichts.",
+        "即使 klingt etwas geschriebener als 就是 …，也 … (Lektion {lektion:h4-g420}). Oft steht 再 im ersten Teil: 即使工作再忙，也要来 – egal wie viel zu tun ist."
+      ],
+      "patterns": [
+        {
+          "form": "即使 + Bedingung，(Subjekt) 也 + Verb",
+          "de": "selbst wenn …, …"
+        },
+        {
+          "form": "即使 + 再 + Adjektiv，也 …",
+          "de": "egal wie …, …"
+        }
+      ],
+      "examples": [
+        "h4-l78-s33",
+        "h4-l78-s34",
+        "h4-l78-s35",
+        "h4-l78-s36"
+      ],
+      "pitfalls": [
+        "也 steht vor dem Verb, nicht vor dem Subjekt: 她也要去, nicht 也她要去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g486",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 321, 333, 334",
+      "title": "Gegenüberstellung: 虽然, 尽管, 即使, 就是",
+      "summary": "Alle vier sagen, dass etwas trotzdem gilt. 虽然 und 尽管 nennen etwas, das wirklich so ist; 即使 und 就是 etwas, das vielleicht so kommt.",
+      "explain": [
+        "虽然 …，但是 … (Lektion {lektion:h2-g42}) ist das übliche „obwohl“. 尽管 …，还是 … (Lektion {lektion:h4-g95}) heißt auch „obwohl“, klingt aber stärker und etwas geschriebener.",
+        "即使 …，也 … (Lektion {lektion:h4-g485}) und 就是 …，也 … (Lektion {lektion:h4-g420}) heißen „selbst wenn“: 即使 klingt geschriebener, 就是 nach Gespräch."
+      ],
+      "patterns": [
+        {
+          "form": "虽然 …，但是 …",
+          "de": "obwohl … (Tatsache)"
+        },
+        {
+          "form": "尽管 …，还是 …",
+          "de": "obwohl …, trotzdem … (Tatsache, stärker)"
+        },
+        {
+          "form": "即使 …，也 …",
+          "de": "selbst wenn … (vielleicht)"
+        },
+        {
+          "form": "就是 …，也 …",
+          "de": "selbst wenn … (im Gespräch)"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "虽然",
+            "text": "Es ist so, und trotzdem: das übliche „obwohl“.",
+            "sentence": "h4-l78-s41"
+          },
+          {
+            "label": "尽管",
+            "text": "Es ist so, und trotzdem: stärker, etwas geschriebener.",
+            "sentence": "h4-l78-s42"
+          },
+          {
+            "label": "即使",
+            "text": "Vielleicht kommt es so, und trotzdem: „selbst wenn“.",
+            "sentence": "h4-l78-s33"
+          },
+          {
+            "label": "就是",
+            "text": "Wie 即使, aber im Gespräch.",
+            "sentence": "h4-l78-s43"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Lenas Arm tut wirklich weh, sie lacht aber trotzdem.",
+            "answer": "h4-l78-s41",
+            "wrong": [
+              "h4-l78-s33"
+            ],
+            "why": "Der Schmerz ist eine Tatsache: Das sagt 虽然. 即使 spricht von etwas, das vielleicht erst kommt."
+          },
+          {
+            "situation": "Der Arzt sagt, was gilt, falls der Arm bald nicht mehr wehtut.",
+            "answer": "h4-l78-s33",
+            "wrong": [
+              "h4-l78-s42"
+            ],
+            "why": "Ob es bald nicht mehr wehtut, weiß man noch nicht: 即使 „selbst wenn“."
+          },
+          {
+            "situation": "Haoran sagt ganz locker, was er tut, falls er sich freinehmen muss.",
+            "answer": "h4-l78-s43",
+            "wrong": [
+              "h4-l78-s41"
+            ],
+            "why": "Eine gedachte Bedingung im Gespräch: 就是 …，也 …."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g487",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 289",
+      "title": "Und das will … sein: 还队长呢 (hái duìzhǎng ne)",
+      "summary": "Mit 还 (hái) + Nomen + 呢 macht man sich darüber lustig, dass jemand seiner Rolle nicht gerecht wird: 还队长呢，在下面吃饼干！ Und das will eine Kapitänin sein, sitzt am Rand und isst Kekse!",
+      "explain": [
+        "Das Nomen nennt eine Rolle oder einen Titel: 队长, 球迷, 老师. Der Satz steht meist vorn, danach folgt, was nicht dazu passt.",
+        "Der Satz klingt spöttisch. Unter Freunden ist er ein Scherz; zu Fremden oder Älteren ist er unhöflich."
+      ],
+      "patterns": [
+        {
+          "form": "还 (hái) + Nomen + 呢，…",
+          "de": "und das will ein … sein, …"
+        },
+        {
+          "form": "还 (hái) + … 的 + Nomen + 呢，…",
+          "de": "und das will … sein (mit 的)"
+        }
+      ],
+      "examples": [
+        "h4-l79-s33",
+        "h4-l79-s34",
+        "h4-l79-s35"
+      ],
+      "pitfalls": [
+        "还 (hái) heißt hier nicht „noch“: 还队长呢 (hái duìzhǎng ne) sagt nichts über die Zeit, es ist Spott."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

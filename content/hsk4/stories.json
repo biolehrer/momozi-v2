@@ -9206,6 +9206,581 @@
       }
     },
     {
+      "id": "h4-st18",
+      "title": "Mit links",
+      "scene": "Lenas rechter Arm ist verletzt. Wie soll sie jetzt ihr Tagebuch schreiben?",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st18-01",
+          "zh": "丽娜的右胳膊受伤了，两个星期不能打球。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "右|you4",
+            "胳膊|ge1 bo5",
+            "受伤|shou4 shang1",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "不|bu4",
+            "能|neng2",
+            "打|da3",
+            "球|qiu2"
+          ],
+          "spoken": "li4 na4/de5/you4/ge1 bo5/shou4 shang1/le5 , liang3/ge5/xing1 qi1/bu4/neng2/da3/qiu2 .",
+          "de": "Lenas rechter Arm ist verletzt, zwei Wochen lang darf sie kein Badminton spielen.",
+          "lit": "Lenas rechter Arm wurde verletzt, zwei Wochen kann sie nicht Ball spielen."
+        },
+        {
+          "id": "h4-st18-02",
+          "zh": "从一月开始，她每天晚上都用汉语写日记。",
+          "words": [
+            "从|cong2",
+            "一|yi1",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "她|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "用|yong4",
+            "汉语|han4 yu3",
+            "写|xie3",
+            "日记|ri4 ji4"
+          ],
+          "spoken": "cong2/yi1/yue4/kai1 shi3 , ta1/mei3/tian1/wan3 shang5/dou1/yong4/han4 yu2/xie3/ri4 ji4 .",
+          "de": "Seit Januar schreibt sie jeden Abend Tagebuch auf Chinesisch.",
+          "lit": "Seit Januar schreibt sie jeden Abend auf Chinesisch Tagebuch."
+        },
+        {
+          "id": "h4-st18-03",
+          "zh": "现在右手不能动，她只好用左手写。",
+          "words": [
+            "现在|xian4 zai4",
+            "右|you4",
+            "手|shou3",
+            "不|bu4",
+            "能|neng2",
+            "动|dong4",
+            "她|ta1",
+            "只好|zhi3 hao3",
+            "用|yong4",
+            "左|zuo3",
+            "手|shou3",
+            "写|xie3"
+          ],
+          "spoken": "xian4 zai4/you4/shou3/bu4/neng2/dong4 , ta1/zhi2 hao3/yong4/zuo2/shou2/xie3 .",
+          "de": "Jetzt kann sie die rechte Hand nicht bewegen, also muss sie mit der linken schreiben.",
+          "lit": "Jetzt kann sich die rechte Hand nicht bewegen, ihr bleibt nichts anderes übrig, als mit der linken Hand zu schreiben."
+        },
+        {
+          "id": "h4-st18-04",
+          "zh": "写了一个小时，才写了三句，字像小孩儿写的。",
+          "words": [
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "才|cai2",
+            "写|xie3",
+            "了|le5",
+            "三|san1",
+            "句|ju4",
+            "字|zi4",
+            "像|xiang4",
+            "小孩儿|xiao3 hai2 r5",
+            "写|xie3",
+            "的|de5"
+          ],
+          "spoken": "xie3/le5/yi2/ge5/xiao3 shi2 , cai2/xie3/le5/san1/ju4 , zi4/xiang4/xiao3 hai2 r5/xie3/de5 .",
+          "de": "Nach einer Stunde hat sie erst drei Sätze geschafft, und die Schrift sieht aus wie von einem kleinen Kind.",
+          "lit": "Sie hat eine Stunde geschrieben und erst drei Sätze geschrieben, die Zeichen sind wie von einem kleinen Kind geschrieben."
+        },
+        {
+          "id": "h4-st18-05",
+          "zh": "她觉得，用左手写汉字比学汉语还难。",
+          "words": [
+            "她|ta1",
+            "觉得|jue2 de5",
+            "用|yong4",
+            "左|zuo3",
+            "手|shou3",
+            "写|xie3",
+            "汉字|han4 zi4",
+            "比|bi3",
+            "学|xue2",
+            "汉语|han4 yu3",
+            "还|hai2",
+            "难|nan2"
+          ],
+          "spoken": "ta1/jue2 de5 , yong4/zuo2/shou2/xie3/han4 zi4/bi3/xue2/han4 yu3/hai2/nan2 .",
+          "de": "Mit links Zeichen zu schreiben, findet sie, ist noch schwerer, als Chinesisch zu lernen.",
+          "lit": "Sie findet, mit der linken Hand chinesische Zeichen zu schreiben ist noch schwerer als Chinesisch zu lernen."
+        },
+        {
+          "id": "h4-st18-06",
+          "para": true,
+          "zh": "晚上，浩然带着包子来看她。",
+          "words": [
+            "晚上|wan3 shang5",
+            "浩然|hao4 ran2",
+            "带|dai4",
+            "着|zhe5",
+            "包子|bao1 zi5",
+            "来|lai2",
+            "看|kan4",
+            "她|ta1"
+          ],
+          "spoken": "wan3 shang5 , hao4 ran2/dai4/zhe5/bao1 zi5/lai2/kan4/ta1 .",
+          "de": "Am Abend kommt Haoran mit Baozi vorbei.",
+          "lit": "Abends kommt Haoran mit Baozi, um sie zu besuchen."
+        },
+        {
+          "id": "h4-st18-07",
+          "zh": "他说，他可以帮她写：她说一句，他写一句。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "他|ta1",
+            "可以|ke3 yi3",
+            "帮|bang1",
+            "她|ta1",
+            "写|xie3",
+            "她|ta1",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "他|ta1",
+            "写|xie3",
+            "一|yi1",
+            "句|ju4"
+          ],
+          "spoken": "ta1/shuo1 , ta1/ke2 yi3/bang1/ta1/xie3 : ta1/shuo1/yi2/ju4 , ta1/xie3/yi2/ju4 .",
+          "de": "Er sagt, er könne für sie schreiben: Sie sagt einen Satz, er schreibt einen Satz.",
+          "lit": "Er sagt, er kann ihr beim Schreiben helfen: Sie sagt einen Satz, er schreibt einen Satz."
+        },
+        {
+          "id": "h4-st18-08",
+          "zh": "可是浩然平时只用手机，很多字都忘记怎么写了。",
+          "words": [
+            "可是|ke3 shi4",
+            "浩然|hao4 ran2",
+            "平时|ping2 shi2",
+            "只|zhi3",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "很|hen3",
+            "多|duo1",
+            "字|zi4",
+            "都|dou1",
+            "忘记|wang4 ji4",
+            "怎么|zen3 me5",
+            "写|xie3",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/hao4 ran2/ping2 shi2/zhi3/yong4/shou3 ji1 , hen3/duo1/zi4/dou1/wang4 ji4/zen3 me5/xie3/le5 .",
+          "de": "Aber Haoran benutzt sonst nur das Handy und hat bei vielen Zeichen vergessen, wie man sie schreibt.",
+          "lit": "Aber Haoran benutzt gewöhnlich nur das Handy, bei vielen Zeichen hat er vergessen, wie man sie schreibt."
+        },
+        {
+          "id": "h4-st18-09",
+          "zh": "有的字他想了很久，也不知道怎么写。",
+          "words": [
+            "有的|you3 de5",
+            "字|zi4",
+            "他|ta1",
+            "想|xiang3",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "怎么|zen3 me5",
+            "写|xie3"
+          ],
+          "spoken": "you3 de5/zi4/ta1/xiang3/le5/hen2/jiu3 , ye3/bu4/zhi1 dao4/zen3 me5/xie3 .",
+          "de": "Bei manchen Zeichen denkt er lange nach und weiß trotzdem nicht, wie man sie schreibt.",
+          "lit": "Bei manchen Zeichen hat er lange nachgedacht und weiß auch nicht, wie man sie schreibt."
+        },
+        {
+          "id": "h4-st18-10",
+          "zh": "每次他不会写，丽娜就用左手在桌子上一笔一笔地写给他看。",
+          "words": [
+            "每|mei3",
+            "次|ci4",
+            "他|ta1",
+            "不|bu4",
+            "会|hui4",
+            "写|xie3",
+            "丽娜|li4 na4",
+            "就|jiu4",
+            "用|yong4",
+            "左|zuo3",
+            "手|shou3",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "一|yi1",
+            "笔|bi3",
+            "一|yi1",
+            "笔|bi3",
+            "地|de5",
+            "写|xie3",
+            "给|gei3",
+            "他|ta1",
+            "看|kan4"
+          ],
+          "spoken": "mei3/ci4/ta1/bu2/hui4/xie3 , li4 na4/jiu4/yong4/zuo2/shou3/zai4/zhuo1 zi5/shang5/yi4/bi3/yi4/bi3/de5/xie2/gei3/ta1/kan4 .",
+          "de": "Jedes Mal, wenn er ein Zeichen nicht kann, schreibt Lena es ihm mit der linken Hand Strich für Strich auf dem Tisch vor.",
+          "lit": "Jedes Mal, wenn er nicht schreiben kann, schreibt Lena mit der linken Hand auf dem Tisch Strich für Strich, damit er es sieht."
+        },
+        {
+          "id": "h4-st18-11",
+          "zh": "一个中国人跟一个德国人学汉字，两个人都笑了。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "跟|gen1",
+            "一|yi1",
+            "个|ge4",
+            "德国|de2 guo2",
+            "人|ren2",
+            "学|xue2",
+            "汉字|han4 zi4",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "yi2/ge5/zhong1 guo2/ren2/gen1/yi2/ge5/de2 guo2/ren2/xue2/han4 zi4 , liang3/ge5/ren2/dou1/xiao4/le5 .",
+          "de": "Ein Chinese lernt Zeichen bei einer Deutschen, und beide müssen lachen.",
+          "lit": "Ein Chinese lernt bei einem Deutschen chinesische Zeichen, beide haben gelacht."
+        },
+        {
+          "id": "h4-st18-12",
+          "zh": "那天的日记，他们写到十一点才写完。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "的|de5",
+            "日记|ri4 ji4",
+            "他们|ta1 men5",
+            "写|xie3",
+            "到|dao4",
+            "十|shi2",
+            "一|yi1",
+            "点|dian3",
+            "才|cai2",
+            "写|xie3",
+            "完|wan2"
+          ],
+          "spoken": "na4/tian1/de5/ri4 ji4 , ta1 men5/xie3/dao4/shi2/yi1/dian3/cai2/xie3/wan2 .",
+          "de": "An diesem Abend werden sie mit dem Tagebuch erst um elf Uhr fertig.",
+          "lit": "Das Tagebuch dieses Tages haben sie bis elf Uhr geschrieben, erst dann waren sie fertig."
+        },
+        {
+          "id": "h4-st18-13",
+          "para": true,
+          "zh": "第二天早上，丽娜看日记，发现最后多了两句。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "丽娜|li4 na4",
+            "看|kan4",
+            "日记|ri4 ji4",
+            "发现|fa1 xian4",
+            "最后|zui4 hou4",
+            "多|duo1",
+            "了|le5",
+            "两|liang3",
+            "句|ju4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , li4 na4/kan4/ri4 ji4 , fa1 xian4/zui4 hou4/duo1/le5/liang3/ju4 .",
+          "de": "Am nächsten Morgen liest Lena das Tagebuch und entdeckt am Ende zwei Sätze mehr.",
+          "lit": "Am zweiten Tag morgens schaut Lena ins Tagebuch und entdeckt, dass am Ende zwei Sätze mehr sind."
+        },
+        {
+          "id": "h4-st18-14",
+          "zh": "这两句她没有说过。",
+          "words": [
+            "这|zhe4",
+            "两|liang3",
+            "句|ju4",
+            "她|ta1",
+            "没有|mei2 you3",
+            "说|shuo1",
+            "过|guo5"
+          ],
+          "spoken": "zhe4/liang3/ju4/ta1/mei2 you3/shuo1/guo5 .",
+          "de": "Diese beiden Sätze hat sie nicht gesagt."
+        },
+        {
+          "id": "h4-st18-15",
+          "zh": "第一句是：浩然今天写对了二十三个字。第二句是：明天还来。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "句|ju4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "写|xie3",
+            "对|dui4",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "个|ge4",
+            "字|zi4",
+            "第|di4",
+            "二|er4",
+            "句|ju4",
+            "是|shi4",
+            "明天|ming2 tian1",
+            "还|hai2",
+            "来|lai2"
+          ],
+          "spoken": "di4/yi1/ju4/shi4 : hao4 ran2/jin1 tian1/xie3/dui4/le5/er4/shi2/san1/ge5/zi4 . di4/er4/ju4/shi4 : ming2 tian1/hai2/lai2 .",
+          "de": "Der erste lautet: Haoran hat heute dreiundzwanzig Zeichen richtig geschrieben. Der zweite: Morgen komme ich wieder.",
+          "lit": "Der erste Satz ist: Haoran hat heute dreiundzwanzig Zeichen richtig geschrieben. Der zweite Satz ist: Morgen komme ich wieder."
+        },
+        {
+          "id": "h4-st18-16",
+          "zh": "丽娜想，胳膊好得慢一点儿，也没什么不好。",
+          "words": [
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "胳膊|ge1 bo5",
+            "好|hao3",
+            "得|de5",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "没|mei2",
+            "什么|shen2 me5",
+            "不|bu4",
+            "好|hao3"
+          ],
+          "spoken": "li4 na4/xiang3 , ge1 bo5/hao3/de5/man4/yi4 dian3 r5 , ye3/mei2/shen2 me5/bu4/hao3 .",
+          "de": "Lena denkt, wenn der Arm etwas langsamer heilt, ist das auch nicht so schlimm.",
+          "lit": "Lena denkt, wenn der Arm etwas langsamer gesund wird, ist das auch nichts Schlechtes."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum schreibt Lena mit der linken Hand?",
+          "options": [
+            "Ihr rechter Arm ist verletzt.",
+            "Sie übt für das Turnier.",
+            "Ihr Stift ist kaputt."
+          ],
+          "answer": 0,
+          "at": "h4-st18-03"
+        },
+        {
+          "q": "Wie viel schafft Lena in einer Stunde?",
+          "options": [
+            "drei Sätze",
+            "eine ganze Seite",
+            "nichts"
+          ],
+          "answer": 0,
+          "at": "h4-st18-04"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st18-06",
+          "at": "h4-st18-07",
+          "q": {
+            "id": "h4-st18-q1",
+            "zh": "浩然怎么帮丽娜？",
+            "words": [
+              "浩然|hao4 ran2",
+              "怎么|zen3 me5",
+              "帮|bang1",
+              "丽娜|li4 na4"
+            ],
+            "spoken": "hao4 ran2/zen3 me5/bang1/li4 na4 ?",
+            "de": "Wie hilft Haoran Lena?"
+          },
+          "options": [
+            {
+              "id": "h4-st18-q1a",
+              "zh": "丽娜说一句，他写一句。",
+              "words": [
+                "丽娜|li4 na4",
+                "说|shuo1",
+                "一|yi1",
+                "句|ju4",
+                "他|ta1",
+                "写|xie3",
+                "一|yi1",
+                "句|ju4"
+              ],
+              "spoken": "li4 na4/shuo1/yi2/ju4 , ta1/xie3/yi2/ju4 .",
+              "de": "Lena sagt einen Satz, er schreibt einen Satz."
+            },
+            {
+              "id": "h4-st18-q1b",
+              "zh": "他给丽娜做饭。",
+              "words": [
+                "他|ta1",
+                "给|gei3",
+                "丽娜|li4 na4",
+                "做饭|zuo4 fan4"
+              ],
+              "spoken": "ta1/gei3/li4 na4/zuo4 fan4 .",
+              "de": "Er kocht für Lena."
+            },
+            {
+              "id": "h4-st18-q1c",
+              "zh": "他教丽娜写汉字。",
+              "words": [
+                "他|ta1",
+                "教|jiao1",
+                "丽娜|li4 na4",
+                "写|xie3",
+                "汉字|han4 zi4"
+              ],
+              "spoken": "ta1/jiao1/li4 na4/xie3/han4 zi4 .",
+              "de": "Er bringt Lena Zeichen bei."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-st18-08",
+          "gap": 10,
+          "wrong": [
+            "记得|ji4 de5",
+            "发现|fa1 xian4"
+          ]
+        },
+        {
+          "q": "Wer bringt hier wem Zeichen bei?",
+          "options": [
+            "Lena Haoran",
+            "Haoran Lena",
+            "Xinyi beiden"
+          ],
+          "answer": 0,
+          "at": "h4-st18-11"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st18-13",
+            "h4-st18-14",
+            "h4-st18-15"
+          ]
+        },
+        {
+          "q": "Was will Haoran am nächsten Tag tun?",
+          "options": [
+            "wiederkommen",
+            "Badminton spielen",
+            "Baozi kaufen"
+          ],
+          "answer": 0,
+          "at": "h4-st18-15"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st18-13",
+          "at": "h4-st18-16",
+          "q": {
+            "id": "h4-st18-q2",
+            "zh": "丽娜为什么觉得胳膊好得慢一点儿也不错？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "胳膊|ge1 bo5",
+              "好|hao3",
+              "得|de5",
+              "慢|man4",
+              "一点儿|yi4 dian3 r5",
+              "也|ye3",
+              "不错|bu2 cuo4"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/jue2 de5/ge1 bo5/hao3/de5/man4/yi4 dian2 r5/ye3/bu2 cuo4 ?",
+            "de": "Warum findet Lena es nicht schlimm, wenn ihr Arm langsamer heilt?"
+          },
+          "options": [
+            {
+              "id": "h4-st18-q2a",
+              "zh": "因为浩然每天都来写字。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "来|lai2",
+                "写|xie3",
+                "字|zi4"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/mei3/tian1/dou1/lai2/xie3/zi4 .",
+              "de": "Weil Haoran dann jeden Tag zum Schreiben kommt."
+            },
+            {
+              "id": "h4-st18-q2b",
+              "zh": "因为她不想参赛。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "参赛|can1 sai4"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/xiang3/can1 sai4 .",
+              "de": "Weil sie nicht am Turnier teilnehmen will."
+            },
+            {
+              "id": "h4-st18-q2c",
+              "zh": "因为她不想写日记。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "写|xie3",
+                "日记|ri4 ji4"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/xiang2/xie3/ri4 ji4 .",
+              "de": "Weil sie kein Tagebuch schreiben will."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "胳膊|ge1 bo5",
+            "受伤|shou4 shang1",
+            "日记|ri4 ji4",
+            "忘记|wang4 ji4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
