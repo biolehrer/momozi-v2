@@ -12,6 +12,7 @@ import {
   funnelShapeFrom,
   GLASS,
   inertia,
+  INERTIA_STILL,
   stretchShape,
   morphAt,
   morphStart,
@@ -243,6 +244,14 @@ describe('inertia und stretchShape (Tropfen)', () => {
     const d = inertia(centers, 4)
     expect(Math.max(...d.slice(0, 61))).toBeGreaterThan(0.08)
     expect(Math.min(...d.slice(60))).toBeLessThan(0)
+    expect(Math.abs(d.at(-1)!)).toBeLessThan(0.005)
+  })
+
+  it('gerade gedämpft: dehnt im Lauf und hält ohne Zurückfedern an', () => {
+    const centers = Array.from({ length: 260 }, (_, i) => Math.min(i, 60) * 8)
+    const d = inertia(centers, 4, INERTIA_STILL)
+    expect(Math.max(...d.slice(0, 61))).toBeGreaterThan(0.05)
+    expect(Math.min(...d)).toBeGreaterThanOrEqual(0)
     expect(Math.abs(d.at(-1)!)).toBeLessThan(0.005)
   })
 

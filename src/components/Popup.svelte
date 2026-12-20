@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { WAVE, edgesOf, heightFor, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, restIndex, HANDOFF_PX, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, insetShape, GLASS, FLASK, inertia, stretchShape, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, restIndex, HANDOFF_PX, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, insetShape, GLASS, FLASK, inertia, INERTIA_STILL, stretchShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -213,8 +213,8 @@
       return out ? e : 1 - e
     }
     const closed = Array.from({ length: steps + 1 }, (_, i) => at(spring, i))
-    // Beim Schließen laufen beide Kanten ohne Überschwingen weich in den Knopf (kein harter Anschlag); beim Öffnen
-    // schwingt das Fenster ein wenig über seine Größe hinaus und federt zurück (funnelShape)
+    // Beide Richtungen ohne Überschwingen: Beim Öffnen gleitet das Fenster weich in seine Größe, beim Schließen laufen
+    // beide Kanten weich in den Knopf (kein harter Anschlag). Ein Zurückfedern am Ende wirkte billig
     const closedBottom = Array.from({ length: steps + 1 }, (_, i) => at(bottomSpring, i))
     // Beim Schließen eilt der Inhalt der Form träge voraus (er ist also immer etwas weiter im Knopf und bleibt in
     // ihr); das klingt aus, bis die Form angekommen ist, danach steht er still. Beim Öffnen wächst er genau mit der
@@ -234,13 +234,14 @@
     const shapeAt = (c: number, cb: number) => funnelShapeFrom(c, win, btn, winRadius, btnRadius, cb, flask)
     const plain = closed.map((c, i) => shapeAt(c, closedBottom[i]))
     const whole = plain.map((f) => shapeClosed(f, win, btn))
-    // Listenzeilen: Die Form ist träge wie ein Tropfen (länger im Lauf, kurzes Zurückfedern beim Anhalten). Am Knopf
+    // Listenzeilen: Die Form ist träge wie ein Tropfen (länger im Lauf) und kommt ohne Zurückfedern zur Ruhe. Am Knopf
     // ist sie wieder genau der Knopf, damit die Übergabe sitzt
     const drip = inRow
       ? plain.map(() => 0)
       : inertia(
           plain.map((f) => (f.top + f.bottom) / 2),
           total / steps,
+          INERTIA_STILL,
         ).map((d, i) => d * (1 - ramp(whole[i], 0.8, 1)))
     const shapes = plain.map((f, i) => stretchShape(f, drip[i]))
     // der Rand der Form liegt innen wie beim echten Fenster
@@ -566,7 +567,11 @@
   }
   /** Federn als [Dauer, Nachschwingen]: herein, hinaus, Unterkante herein, Unterkante hinaus */
   type Raw = readonly (readonly [number, number])[]
-  const FOLD_RAW: Raw = [[0.45, 0.25], [0.3, 0], [0.52, 0.32], [0.34, 0]]
+  /**
+   * Fenster der Kopfzeile: ohne Nachschwingen. Die Dauern sind so gewählt, dass das Fenster so früh da ist wie vorher
+   * mit Überschwingen (95 % nach gut 0,25 s)
+   */
+  const FOLD_RAW: Raw = [[0.34, 0], [0.3, 0], [0.38, 0], [0.34, 0]]
   /** die Federn eines Satzes, um `k` gedehnt */
   function springSet([i, o, ib, ob]: Raw, k = 1) {
     return {
@@ -576,13 +581,13 @@
       outBottom: trimmed(springOf(ob[0] * k, ob[1])),
     }
   }
-  /** die Unterkante des Fensters läuft weicher und schwingt mehr nach als die Oberkante */
+  /** die Unterkante des Fensters läuft etwas länger als die Oberkante; `slide` ist die Welle der Knopfreihe */
   const FOLD = { ...springSet(FOLD_RAW), slide: springOf(0.42, 0.35) }
   /**
-   * Fenster aus Listenzeilen laufen weicher: wenig Überschwingen, etwas längere Federn, damit Form, Inhalt und das
-   * Nachrücken der Liste als eine ruhige Bewegung wirken
+   * Fenster aus Listenzeilen laufen weicher: etwas längere Federn, damit Form, Inhalt und das Nachrücken der Liste als
+   * eine ruhige Bewegung wirken
    */
-  const SOFT_RAW: Raw = [[0.5, 0.18], [0.36, 0], [0.56, 0.22], [0.4, 0]]
+  const SOFT_RAW: Raw = [[0.38, 0], [0.36, 0], [0.42, 0], [0.4, 0]]
   const SOFT = springSet(SOFT_RAW)
 
   /**
