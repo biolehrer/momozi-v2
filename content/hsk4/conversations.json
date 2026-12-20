@@ -16096,6 +16096,790 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-cv20",
+      "title": "Damit sie mir glauben",
+      "scene": "Nach der Peking-Oper lädt Xinyis Opa Lena zu seinem Geburtstag ein.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "yeye": {
+          "name": "爷爷",
+          "de": "Xinyis Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv20-01",
+          "who": "yeye",
+          "zh": "丽娜，下个星期六是我八十岁生日。",
+          "words": [
+            "丽娜|li4 na4",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "是|shi4",
+            "我|wo3",
+            "八|ba1",
+            "十|shi2",
+            "岁|sui4",
+            "生日|sheng1 ri4"
+          ],
+          "spoken": "li4 na4 , xia4/ge5/xing1 qi1/liu4/shi4/wo3/ba1/shi2/sui4/sheng1 ri4 .",
+          "de": "Lena, nächsten Samstag werde ich achtzig.",
+          "lit": "Lena, nächsten Samstag ist mein achtzigster Geburtstag."
+        },
+        {
+          "id": "h4-cv20-02",
+          "who": "lena",
+          "zh": "真的吗？祝您生日快乐！您打算怎么过？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "祝|zhu4",
+            "您|nin2",
+            "生日|sheng1 ri4",
+            "快乐|kuai4 le4",
+            "您|nin2",
+            "打算|da3 suan4",
+            "怎么|zen3 me5",
+            "过|guo4"
+          ],
+          "spoken": "zhen1/de5/ma5 ? zhu4/nin2/sheng1 ri4/kuai4 le4 ! nin2/da3 suan4/zen3 me5/guo4 ?",
+          "de": "Wirklich? Alles Gute zum Geburtstag! Wie wollen Sie ihn feiern?",
+          "lit": "Wirklich? Ich wünsche Ihnen einen frohen Geburtstag! Wie planen Sie, ihn zu feiern?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "真的吗？您看起来只有六十岁。",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5",
+                  "您|nin2",
+                  "看|kan4",
+                  "起来|qi3 lai2",
+                  "只有|zhi3 you3",
+                  "六|liu4",
+                  "十|shi2",
+                  "岁|sui4"
+                ],
+                "spoken": "zhen1/de5/ma5 ? nin2/kan4/qi3 lai5/zhi2 you3/liu4/shi2/sui4 .",
+                "de": "Wirklich? Sie sehen aus wie sechzig.",
+                "why": "Opa will dir von seinen Plänen erzählen; frag ihn danach."
+              },
+              {
+                "zh": "对不起，星期六我要上课。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "我|wo3",
+                  "要|yao4",
+                  "上课|shang4 ke4"
+                ],
+                "spoken": "dui4 bu5 qi3 , xing1 qi1/liu4/wo3/yao4/shang4 ke4 .",
+                "de": "Tut mir leid, am Samstag habe ich Unterricht.",
+                "why": "Dein Unterricht ist am Mittwoch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-03",
+          "who": "yeye",
+          "zh": "我想回老家过。我十八岁离开家乡，已经六十多年了。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "回|hui2",
+            "老家|lao3 jia1",
+            "过|guo4",
+            "我|wo3",
+            "十|shi2",
+            "八|ba1",
+            "岁|sui4",
+            "离开|li2 kai1",
+            "家乡|jia1 xiang1",
+            "已经|yi3 jing1",
+            "六|liu4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "wo2/xiang3/hui2/lao3 jia1/guo4 . wo3/shi2/ba1/sui4/li2 kai1/jia1 xiang1 , yi3 jing1/liu4/shi2/duo1/nian2/le5 .",
+          "de": "Ich möchte in meiner alten Heimat feiern. Mit achtzehn bin ich fortgegangen, das ist über sechzig Jahre her.",
+          "lit": "Ich will in den alten Heimatort zurück und dort feiern. Mit achtzehn habe ich die Heimat verlassen, schon über sechzig Jahre."
+        },
+        {
+          "id": "h4-cv20-04",
+          "who": "lena",
+          "zh": "您的老家远吗？",
+          "words": [
+            "您|nin2",
+            "的|de5",
+            "老家|lao3 jia1",
+            "远|yuan3",
+            "吗|ma5"
+          ],
+          "spoken": "nin2/de5/lao3 jia1/yuan3/ma5 ?",
+          "de": "Ist Ihr Heimatort weit weg?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您的老家在德国吗？",
+                "words": [
+                  "您|nin2",
+                  "的|de5",
+                  "老家|lao3 jia1",
+                  "在|zai4",
+                  "德国|de2 guo2",
+                  "吗|ma5"
+                ],
+                "spoken": "nin2/de5/lao3 jia1/zai4/de2 guo2/ma5 ?",
+                "de": "Ist Ihr Heimatort in Deutschland?",
+                "why": "Opa stammt aus einem Dorf in China."
+              },
+              {
+                "zh": "您十八岁就结婚了吗？",
+                "words": [
+                  "您|nin2",
+                  "十|shi2",
+                  "八|ba1",
+                  "岁|sui4",
+                  "就|jiu4",
+                  "结婚|jie2 hun1",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "nin2/shi2/ba1/sui4/jiu4/jie2 hun1/le5/ma5 ?",
+                "de": "Haben Sie mit achtzehn geheiratet?",
+                "why": "Opa hat von seiner Heimat gesprochen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-05",
+          "who": "yeye",
+          "zh": "坐火车两个多小时，再开车四十分钟。你说什么也得来！",
+          "words": [
+            "坐|zuo4",
+            "火车|huo3 che1",
+            "两|liang3",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "再|zai4",
+            "开车|kai1 che1",
+            "四|si4",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "你|ni3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "得|dei3",
+            "来|lai2"
+          ],
+          "spoken": "zuo4/huo3 che1/liang3/ge5/duo1/xiao3 shi2 , zai4/kai1 che1/si4/shi2/fen1 zhong1 . ni3/shuo1/shen2 me5/ye2/dei3/lai2 !",
+          "de": "Gut zwei Stunden mit dem Zug, dann noch vierzig Minuten mit dem Auto. Du musst unbedingt kommen!",
+          "lit": "Mit dem Zug über zwei Stunden, dann noch vierzig Minuten Auto fahren. Was du auch sagst, du musst kommen!"
+        },
+        {
+          "id": "h4-cv20-06",
+          "who": "yeye",
+          "zh": "欣怡不在北京，你就是我的孙女。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "不|bu4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "你|ni3",
+            "就是|jiu4 shi4",
+            "我|wo3",
+            "的|de5",
+            "孙女|sun1 nv3"
+          ],
+          "spoken": "xin1 yi2/bu2/zai4/bei3 jing1 , ni3/jiu4 shi4/wo3/de5/sun1 nv3 .",
+          "de": "Xinyi ist nicht in Peking, also bist du meine Enkelin.",
+          "lit": "Xinyi ist nicht in Peking, du bist eben meine Enkeltochter."
+        },
+        {
+          "id": "h4-cv20-07",
+          "who": "lena",
+          "zh": "我很想去。可是村里的老人说的，我能懂吗？",
+          "words": [
+            "我|wo3",
+            "很|hen3",
+            "想|xiang3",
+            "去|qu4",
+            "可是|ke3 shi4",
+            "村|cun1",
+            "里|li3",
+            "的|de5",
+            "老人|lao3 ren2",
+            "说|shuo1",
+            "的|de5",
+            "我|wo3",
+            "能|neng2",
+            "懂|dong3",
+            "吗|ma5"
+          ],
+          "spoken": "wo2/hen2/xiang3/qu4 . ke3 shi4/cun1/li5/de5/lao3 ren2/shuo1/de5 , wo3/neng2/dong3/ma5 ?",
+          "de": "Ich komme sehr gern. Aber werde ich die alten Leute im Dorf überhaupt verstehen?",
+          "lit": "Ich will sehr gern hin. Aber das, was die alten Leute im Dorf sagen, kann ich das verstehen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我很想去。可是我不认识您的孙女。",
+                "words": [
+                  "我|wo3",
+                  "很|hen3",
+                  "想|xiang3",
+                  "去|qu4",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "您|nin2",
+                  "的|de5",
+                  "孙女|sun1 nv3"
+                ],
+                "spoken": "wo2/hen2/xiang3/qu4 . ke3 shi4/wo3/bu2/ren4 shi5/nin2/de5/sun1 nv3 .",
+                "de": "Ich komme sehr gern. Aber ich kenne Ihre Enkelin nicht.",
+                "why": "Xinyi ist deine beste Freundin."
+              },
+              {
+                "zh": "我不想去，村里太冷了。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "去|qu4",
+                  "村|cun1",
+                  "里|li3",
+                  "太|tai4",
+                  "冷|leng3",
+                  "了|le5"
+                ],
+                "spoken": "wo3/bu4/xiang3/qu4 , cun1/li5/tai4/leng3/le5 .",
+                "de": "Ich will nicht hin, im Dorf ist es zu kalt.",
+                "why": "Du willst Opa nicht absagen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-08",
+          "who": "yeye",
+          "zh": "放心吧。他们说的，连我的孙子都不懂。",
+          "words": [
+            "放心|fang4 xin1",
+            "吧|ba5",
+            "他们|ta1 men5",
+            "说|shuo1",
+            "的|de5",
+            "连|lian2",
+            "我|wo3",
+            "的|de5",
+            "孙子|sun1 zi5",
+            "都|dou1",
+            "不|bu4",
+            "懂|dong3"
+          ],
+          "spoken": "fang4 xin1/ba5 . ta1 men5/shuo1/de5 , lian2/wo3/de5/sun1 zi5/dou1/bu4/dong3 .",
+          "de": "Keine Sorge. Was die sagen, versteht nicht einmal mein Enkel.",
+          "lit": "Sei beruhigt. Was sie sagen, versteht sogar mein Enkel nicht."
+        },
+        {
+          "id": "h4-cv20-09",
+          "who": "lena",
+          "zh": "那您呢？您能听懂吗？",
+          "words": [
+            "那|na4",
+            "您|nin2",
+            "呢|ne5",
+            "您|nin2",
+            "能|neng2",
+            "听|ting1",
+            "懂|dong3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/nin2/ne5 ? nin2/neng2/ting1/dong3/ma5 ?",
+          "de": "Und Sie? Verstehen Sie sie?",
+          "lit": "Und Sie? Können Sie es verstehen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您的孙子会说德语吗？",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "的|de5",
+                  "孙子|sun1 zi5",
+                  "会|hui4",
+                  "说|shuo1",
+                  "德语|de2 yu3",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/nin2/de5/sun1 zi5/hui4/shuo1/de2 yu3/ma5 ?",
+                "de": "Spricht Ihr Enkel denn Deutsch?",
+                "why": "Es geht darum, ob Opa die Leute im Dorf versteht."
+              },
+              {
+                "zh": "那我就不去了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "就|jiu4",
+                  "不|bu4",
+                  "去|qu4",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3/jiu4/bu2/qu4/le5 .",
+                "de": "Dann komme ich eben nicht.",
+                "why": "Du hast schon gesagt, dass du gern kommst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-10",
+          "who": "yeye",
+          "zh": "我离开六十多年了，也只懂一半。",
+          "words": [
+            "我|wo3",
+            "离开|li2 kai1",
+            "六|liu4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "了|le5",
+            "也|ye3",
+            "只|zhi3",
+            "懂|dong3",
+            "一半|yi2 ban4"
+          ],
+          "spoken": "wo3/li2 kai1/liu4/shi2/duo1/nian2/le5 , ye2/zhi2/dong3/yi2 ban4 .",
+          "de": "Ich bin seit über sechzig Jahren weg, ich verstehe auch nur die Hälfte.",
+          "lit": "Ich bin über sechzig Jahre weg, ich verstehe auch nur die Hälfte."
+        },
+        {
+          "id": "h4-cv20-11",
+          "who": "lena",
+          "zh": "那大家怎么交流呢？",
+          "words": [
+            "那|na4",
+            "大家|da4 jia1",
+            "怎么|zen3 me5",
+            "交流|jiao1 liu2",
+            "呢|ne5"
+          ],
+          "spoken": "na4/da4 jia1/zen3 me5/jiao1 liu2/ne5 ?",
+          "de": "Und wie versteht ihr euch dann?",
+          "lit": "Wie tauschen sich dann alle aus?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那大家都说德语吗？",
+                "words": [
+                  "那|na4",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "说|shuo1",
+                  "德语|de2 yu3",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/da4 jia1/dou1/shuo1/de2 yu3/ma5 ?",
+                "de": "Sprechen dann alle Deutsch?",
+                "why": "Im Dorf spricht niemand Deutsch."
+              },
+              {
+                "zh": "那您为什么还想回去？",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "为什么|wei4 shen2 me5",
+                  "还|hai2",
+                  "想|xiang3",
+                  "回去|hui2 qu4"
+                ],
+                "spoken": "na4/nin2/wei4 shen2 me5/hai2/xiang3/hui2 qu5 ?",
+                "de": "Warum wollen Sie dann überhaupt hin?",
+                "why": "Opa freut sich auf seine Heimat; frag lieber, wie man sich dort versteht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-12",
+          "who": "yeye",
+          "zh": "很简单：他们说，我笑；我说，他们笑。",
+          "words": [
+            "很|hen3",
+            "简单|jian3 dan1",
+            "他们|ta1 men5",
+            "说|shuo1",
+            "我|wo3",
+            "笑|xiao4",
+            "我|wo3",
+            "说|shuo1",
+            "他们|ta1 men5",
+            "笑|xiao4"
+          ],
+          "spoken": "hen2/jian3 dan1 : ta1 men5/shuo1 , wo3/xiao4 ; wo3/shuo1 , ta1 men5/xiao4 .",
+          "de": "Ganz einfach: Wenn die reden, lache ich; wenn ich rede, lachen sie.",
+          "lit": "Sehr einfach: Sie reden, ich lache; ich rede, sie lachen."
+        },
+        {
+          "id": "h4-cv20-13",
+          "who": "lena",
+          "zh": "那我也会笑。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "也|ye3",
+            "会|hui4",
+            "笑|xiao4"
+          ],
+          "spoken": "na4/wo2/ye3/hui4/xiao4 .",
+          "de": "Lachen kann ich auch.",
+          "lit": "Dann kann ich auch lachen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我一句也不说。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "一|yi1",
+                  "句|ju4",
+                  "也|ye3",
+                  "不|bu4",
+                  "说|shuo1"
+                ],
+                "spoken": "na4/wo3/yi2/ju4/ye3/bu4/shuo1 .",
+                "de": "Dann sage ich kein Wort.",
+                "why": "Opa hat dir gerade einen Trick verraten."
+              },
+              {
+                "zh": "那我在北京等您。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "在|zai4",
+                  "北京|bei3 jing1",
+                  "等|deng3",
+                  "您|nin2"
+                ],
+                "spoken": "na4/wo3/zai4/bei3 jing1/deng3/nin2 .",
+                "de": "Dann warte ich in Peking auf Sie.",
+                "why": "Du willst mitkommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-14",
+          "who": "yeye",
+          "zh": "还有，我已经告诉全村的人了：有个德国女孩儿，汉语说得比我孙子还好。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "告诉|gao4 su5",
+            "全|quan2",
+            "村|cun1",
+            "的|de5",
+            "人|ren2",
+            "了|le5",
+            "有|you3",
+            "个|ge4",
+            "德国|de2 guo2",
+            "女孩儿|nv3 hai2 r5",
+            "汉语|han4 yu3",
+            "说|shuo1",
+            "得|de5",
+            "比|bi3",
+            "我|wo3",
+            "孙子|sun1 zi5",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "hai2/you3 , wo2/yi3 jing1/gao4 su5/quan2/cun1/de5/ren2/le5 : you3/ge4/de2 guo2/nv3 hai2 r5 , han4 yu3/shuo1/de5/bi2/wo3/sun1 zi5/hai2/hao3 .",
+          "de": "Außerdem habe ich schon dem ganzen Dorf erzählt: Ein deutsches Mädchen spricht besser Chinesisch als mein Enkel.",
+          "lit": "Außerdem habe ich schon allen Leuten im Dorf gesagt: Es gibt ein deutsches Mädchen, das spricht Chinesisch noch besser als mein Enkel."
+        },
+        {
+          "id": "h4-cv20-15",
+          "who": "lena",
+          "zh": "爷爷，您又说我汉语好了。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "又|you4",
+            "说|shuo1",
+            "我|wo3",
+            "汉语|han4 yu3",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "ye2 ye5 , nin2/you4/shuo1/wo3/han4 yu2/hao3/le5 .",
+          "de": "Opa, jetzt loben Sie schon wieder mein Chinesisch.",
+          "lit": "Opa, Sie sagen schon wieder, dass mein Chinesisch gut ist.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷，您的孙子汉语不好吗？",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "您|nin2",
+                  "的|de5",
+                  "孙子|sun1 zi5",
+                  "汉语|han4 yu3",
+                  "不|bu4",
+                  "好|hao3",
+                  "吗|ma5"
+                ],
+                "spoken": "ye2 ye5 , nin2/de5/sun1 zi5/han4 yu3/bu4/hao3/ma5 ?",
+                "de": "Opa, spricht Ihr Enkel denn schlecht Chinesisch?",
+                "why": "Opa übertreibt nur, um dich zu loben."
+              },
+              {
+                "zh": "爷爷，您的孙子也是德国人吗？",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "您|nin2",
+                  "的|de5",
+                  "孙子|sun1 zi5",
+                  "也|ye3",
+                  "是|shi4",
+                  "德国|de2 guo2",
+                  "人|ren2",
+                  "吗|ma5"
+                ],
+                "spoken": "ye2 ye5 , nin2/de5/sun1 zi5/ye3/shi4/de2 guo2/ren2/ma5 ?",
+                "de": "Opa, ist Ihr Enkel auch Deutscher?",
+                "why": "Xinyis Bruder ist Chinese."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv20-16",
+          "who": "yeye",
+          "zh": "所以你说什么也得来。你不来，他们就不相信我了！",
+          "words": [
+            "所以|suo3 yi3",
+            "你|ni3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "得|dei3",
+            "来|lai2",
+            "你|ni3",
+            "不|bu4",
+            "来|lai2",
+            "他们|ta1 men5",
+            "就|jiu4",
+            "不|bu4",
+            "相信|xiang1 xin4",
+            "我|wo3",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi2/ni3/shuo1/shen2 me5/ye2/dei3/lai2 . ni3/bu4/lai2 , ta1 men5/jiu4/bu4/xiang1 xin4/wo3/le5 !",
+          "de": "Darum musst du unbedingt kommen. Wenn du nicht kommst, glauben die mir nicht mehr!",
+          "lit": "Deshalb musst du auf jeden Fall kommen. Kommst du nicht, glauben sie mir nicht mehr!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie alt wird Xinyis Opa?",
+          "options": [
+            "achtzig",
+            "sechzig",
+            "achtzehn"
+          ],
+          "answer": 0,
+          "at": "h4-cv20-01"
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv20-03",
+          "q": {
+            "id": "h4-cv20-q1",
+            "zh": "爷爷想在哪儿过生日？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "想|xiang3",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "过|guo4",
+              "生日|sheng1 ri4"
+            ],
+            "spoken": "ye2 ye5/xiang3/zai4/na3 r5/guo4/sheng1 ri4 ?",
+            "de": "Wo möchte Opa seinen Geburtstag feiern?"
+          },
+          "options": [
+            {
+              "id": "h4-cv20-q1a",
+              "zh": "在老家。",
+              "words": [
+                "在|zai4",
+                "老家|lao3 jia1"
+              ],
+              "spoken": "zai4/lao3 jia1 .",
+              "de": "In seinem Heimatort."
+            },
+            {
+              "id": "h4-cv20-q1b",
+              "zh": "在北京。",
+              "words": [
+                "在|zai4",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "zai4/bei3 jing1 .",
+              "de": "In Peking."
+            },
+            {
+              "id": "h4-cv20-q1c",
+              "zh": "在汉堡。",
+              "words": [
+                "在|zai4",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "zai4/han4 bao3 .",
+              "de": "In Hamburg."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv20-06",
+          "gap": 8,
+          "wrong": [
+            "老年|lao3 nian2",
+            "家乡|jia1 xiang1"
+          ]
+        },
+        {
+          "q": "Wovor hat Lena Angst?",
+          "options": [
+            "dass sie die alten Leute im Dorf nicht versteht",
+            "dass der Weg zu weit ist",
+            "dass es im Dorf zu kalt ist"
+          ],
+          "answer": 0,
+          "at": "h4-cv20-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv20-02",
+            "h4-cv20-04",
+            "h4-cv20-09",
+            "h4-cv20-13"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-cv20-10"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv20-10",
+          "at": "h4-cv20-12",
+          "q": {
+            "id": "h4-cv20-q2",
+            "zh": "村里的人说话的时候，爷爷怎么做？",
+            "words": [
+              "村|cun1",
+              "里|li3",
+              "的|de5",
+              "人|ren2",
+              "说话|shuo1 hua4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "爷爷|ye2 ye5",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "cun1/li5/de5/ren2/shuo1 hua4/de5/shi2 hou5 , ye2 ye5/zen3 me5/zuo4 ?",
+            "de": "Was macht Opa, wenn die Leute im Dorf reden?"
+          },
+          "options": [
+            {
+              "id": "h4-cv20-q2a",
+              "zh": "他笑。",
+              "words": [
+                "他|ta1",
+                "笑|xiao4"
+              ],
+              "spoken": "ta1/xiao4 .",
+              "de": "Er lacht."
+            },
+            {
+              "id": "h4-cv20-q2b",
+              "zh": "他说德语。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "德语|de2 yu3"
+              ],
+              "spoken": "ta1/shuo1/de2 yu3 .",
+              "de": "Er spricht Deutsch."
+            },
+            {
+              "id": "h4-cv20-q2c",
+              "zh": "他回北京。",
+              "words": [
+                "他|ta1",
+                "回|hui2",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "ta1/hui2/bei3 jing1 .",
+              "de": "Er fährt zurück nach Peking."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum muss Lena unbedingt kommen?",
+          "options": [
+            "Sonst glauben die Leute im Dorf Opa nicht.",
+            "Sonst ist Xinyi traurig.",
+            "Sonst muss Opa allein fahren."
+          ],
+          "answer": 0,
+          "at": "h4-cv20-16",
+          "from": "h4-cv20-14"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "老家|lao3 jia1",
+            "孙女|sun1 nv3",
+            "交流|jiao1 liu2",
+            "相信|xiang1 xin4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
