@@ -2,7 +2,7 @@
   "level": 4,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "usage": {},
   "groups": [
@@ -262,6 +262,13 @@
           ],
           "text": "Sauber machen, mit Besen oder Tuch: 我们一起打扫房间吧。",
           "cue": "putzen, sauber machen"
+        },
+        {
+          "words": [
+            "整理|zheng3 li3"
+          ],
+          "text": "Ordnen und sortieren, damit alles seinen Platz hat, auch Bücher und Unterlagen: 她在整理桌子上的书。",
+          "cue": "ordnen, sortieren"
         }
       ],
       "quiz": [
@@ -275,6 +282,13 @@
         {
           "text": "Xinyi legt ihre Kleidung ordentlich in den Koffer.",
           "answer": "收拾|shou1 shi5",
+          "wrong": [
+            "打扫|da3 sao3"
+          ]
+        },
+        {
+          "text": "Lena sortiert die Bücher auf ihrem Tisch.",
+          "answer": "整理|zheng3 li3",
           "wrong": [
             "打扫|da3 sao3"
           ]
@@ -561,6 +575,2128 @@
           ]
         }
       ]
+    },
+    {
+      "id": "vater",
+      "de": "Vater",
+      "lines": [
+        {
+          "words": [
+            "父亲|fu4 qin1"
+          ],
+          "text": "Förmlich und geschrieben, auch über den Vater anderer: 他父亲是医生。",
+          "cue": "Vater, förmlich"
+        },
+        {
+          "words": [
+            "爸爸|ba4 ba5"
+          ],
+          "text": "So spricht man mit dem eigenen Vater und über ihn: 我爸爸.",
+          "cue": "Papa, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Formular steht: Beruf des Vaters.",
+          "answer": "父亲|fu4 qin1",
+          "wrong": [
+            "爸爸|ba4 ba5"
+          ]
+        },
+        {
+          "text": "Xinyi ruft am Telefon: Papa, ich bin gut in Hamburg angekommen!",
+          "answer": "爸爸|ba4 ba5",
+          "wrong": [
+            "父亲|fu4 qin1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mutter",
+      "de": "Mutter",
+      "lines": [
+        {
+          "words": [
+            "母亲|mu3 qin1"
+          ],
+          "text": "Förmlich und geschrieben, auch über die Mutter anderer: 丽娜的母亲是老师。",
+          "cue": "Mutter, förmlich"
+        },
+        {
+          "words": [
+            "妈妈|ma1 ma5"
+          ],
+          "text": "So spricht man mit der eigenen Mutter und über sie: 我妈妈.",
+          "cue": "Mama, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In der Zeitung steht: Die Mutter des Sportlers sah im Stadion zu.",
+          "answer": "母亲|mu3 qin1",
+          "wrong": [
+            "妈妈|ma1 ma5"
+          ]
+        },
+        {
+          "text": "Lenas Schwester ruft durchs Haus: Mama, wo ist meine Mütze?",
+          "answer": "妈妈|ma1 ma5",
+          "wrong": [
+            "母亲|mu3 qin1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "familie-haushalt",
+      "de": "Familie",
+      "lines": [
+        {
+          "words": [
+            "家庭|jia1 ting2"
+          ],
+          "text": "Die Familie als Ganzes, oft mit Adjektiv: 这是一个很快乐的家庭。",
+          "cue": "Familie als Ganzes"
+        },
+        {
+          "words": [
+            "家人|jia1 ren2"
+          ],
+          "text": "Die einzelnen Angehörigen: 我的家人.",
+          "cue": "Familienangehörige"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Artikel: Immer mehr Familien in der Stadt haben einen Hund.",
+          "answer": "家庭|jia1 ting2",
+          "wrong": [
+            "家人|jia1 ren2"
+          ]
+        },
+        {
+          "text": "Xinyi ruft jeden Sonntag ihre Angehörigen in Peking an.",
+          "answer": "家人|jia1 ren2",
+          "wrong": [
+            "家庭|jia1 ting2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoeflich",
+      "de": "höflich",
+      "lines": [
+        {
+          "words": [
+            "礼貌|li3 mao4"
+          ],
+          "text": "Gutes Benehmen, oft 有礼貌 oder 没有礼貌: 这个孩子很有礼貌。",
+          "cue": "gutes Benehmen"
+        },
+        {
+          "words": [
+            "客气|ke4 qi5"
+          ],
+          "text": "Zurückhaltend und förmlich, besonders zu Gästen: 别客气！ „Mach keine Umstände!“",
+          "cue": "zurückhaltend, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Kind grüßt alle Nachbarn freundlich. Es hat gutes Benehmen.",
+          "answer": "礼貌|li3 mao4",
+          "wrong": [
+            "客气|ke4 qi5"
+          ]
+        },
+        {
+          "text": "Lenas Mutter sagt zu Xinyi: Fühl dich wie zu Hause, mach keine Umstände!",
+          "answer": "客气|ke4 qi5",
+          "wrong": [
+            "礼貌|li3 mao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kalt",
+      "de": "kalt",
+      "lines": [
+        {
+          "words": [
+            "寒冷|han2 leng3"
+          ],
+          "text": "Eisig kalt, eher geschrieben, oft vor Nomen: 北京的冬天很寒冷。",
+          "cue": "eisig, eher geschrieben"
+        },
+        {
+          "words": [
+            "冷|leng3"
+          ],
+          "text": "Das Wort für jeden Tag: 今天真冷！",
+          "cue": "kalt, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Reiseführer schreibt über die eisigen Winter im Norden Chinas.",
+          "answer": "寒冷|han2 leng3",
+          "wrong": [
+            "冷|leng3"
+          ]
+        },
+        {
+          "text": "Xinyi kommt ins Haus und sagt: Mir ist kalt!",
+          "answer": "冷|leng3",
+          "wrong": [
+            "寒冷|han2 leng3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pusten-wehen",
+      "de": "wehen",
+      "lines": [
+        {
+          "words": [
+            "吹|chui1"
+          ],
+          "text": "Blasen und pusten, auch der Wind weht: 他吹了一下热茶。",
+          "cue": "blasen, pusten"
+        },
+        {
+          "words": [
+            "刮|gua1"
+          ],
+          "text": "Nur vom Wind, wenn er aufkommt: 外面刮风了。",
+          "cue": "Wind kommt auf"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran pustet auf seine heiße Suppe.",
+          "answer": "吹|chui1",
+          "wrong": [
+            "刮|gua1"
+          ]
+        },
+        {
+          "text": "Der Wetterbericht sagt: Morgen wird es stürmisch.",
+          "answer": "刮|gua1",
+          "wrong": [
+            "吹|chui1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warm",
+      "de": "warm",
+      "lines": [
+        {
+          "words": [
+            "暖和|nuan3 huo5"
+          ],
+          "text": "Angenehm warm, bei Wetter, Zimmern und Kleidung: 房间里很暖和。",
+          "cue": "angenehm warm"
+        },
+        {
+          "words": [
+            "热|re4"
+          ],
+          "text": "Heiß, auch zu warm: 今天太热了。",
+          "cue": "heiß, zu warm"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Im Frühling ist es nicht mehr kalt, sondern angenehm.",
+          "answer": "暖和|nuan3 huo5",
+          "wrong": [
+            "热|re4"
+          ]
+        },
+        {
+          "text": "Im August hat Peking achtunddreißig Grad.",
+          "answer": "热|re4",
+          "wrong": [
+            "暖和|nuan3 huo5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aufsetzen-anziehen",
+      "de": "tragen (am Körper)",
+      "lines": [
+        {
+          "words": [
+            "戴|dai4"
+          ],
+          "text": "Was man aufsetzt oder anlegt: Mütze, Brille, Uhr: 她每天戴帽子。",
+          "cue": "aufsetzen, anlegen"
+        },
+        {
+          "words": [
+            "穿|chuan1"
+          ],
+          "text": "Was man anzieht: Kleidung, Schuhe und Socken.",
+          "cue": "anziehen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi setzt vor dem Schlafen eine Mütze auf.",
+          "answer": "戴|dai4",
+          "wrong": [
+            "穿|chuan1"
+          ]
+        },
+        {
+          "text": "Xinyi zieht zwei Pullover an.",
+          "answer": "穿|chuan1",
+          "wrong": [
+            "戴|dai4"
+          ]
+        },
+        {
+          "text": "Lenas Vater trägt eine Brille.",
+          "answer": "戴|dai4",
+          "wrong": [
+            "穿|chuan1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geschmack",
+      "de": "Geschmack",
+      "lines": [
+        {
+          "words": [
+            "味道|wei4 dao4"
+          ],
+          "text": "Geschmack, auch Geruch, steht allein: 这个菜味道很好。",
+          "cue": "Geschmack, allein"
+        },
+        {
+          "words": [
+            "味|wei4"
+          ],
+          "text": "Meist hinter dem, wonach etwas schmeckt oder riecht: 这个蛋糕有咖啡味。",
+          "cue": "Geschmack nach etwas"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran fragt nach dem Essen: Wie war der Geschmack?",
+          "answer": "味道|wei4 dao4",
+          "wrong": [
+            "味|wei4"
+          ]
+        },
+        {
+          "text": "Das Eis schmeckt nach grünem Tee.",
+          "answer": "味|wei4",
+          "wrong": [
+            "味道|wei4 dao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duft-lecker",
+      "de": "lecker",
+      "lines": [
+        {
+          "words": [
+            "香|xiang1"
+          ],
+          "text": "Es duftet gut, oft schon bevor man isst: 好香！",
+          "cue": "duftet gut"
+        },
+        {
+          "words": [
+            "好吃|hao3 chi1"
+          ],
+          "text": "Es schmeckt gut, beim Essen: 这个菜很好吃。",
+          "cue": "schmeckt gut"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Aus der Küche kommt ein wunderbarer Duft.",
+          "answer": "香|xiang1",
+          "wrong": [
+            "好吃|hao3 chi1"
+          ]
+        },
+        {
+          "text": "Xinyi probiert die Nudeln und sagt: Die schmecken gut!",
+          "answer": "好吃|hao3 chi1",
+          "wrong": [
+            "香|xiang1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beruehmt",
+      "de": "berühmt",
+      "lines": [
+        {
+          "words": [
+            "著名|zhu4 ming2"
+          ],
+          "text": "Eher geschrieben, oft vor Nomen: 这是一个著名的景点。",
+          "cue": "berühmt, eher geschrieben"
+        },
+        {
+          "words": [
+            "有名|you3 ming2"
+          ],
+          "text": "Im Gespräch: 这个饭馆很有名。",
+          "cue": "bekannt, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Reiseführer: Der Yu-Garten ist eine berühmte Sehenswürdigkeit.",
+          "answer": "著名|zhu4 ming2",
+          "wrong": [
+            "有名|you3 ming2"
+          ]
+        },
+        {
+          "text": "Haoran sagt: Der Laden ist echt bekannt, da steht man immer an.",
+          "answer": "有名|you3 ming2",
+          "wrong": [
+            "著名|zhu4 ming2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schoen-gehoben",
+      "de": "schön",
+      "lines": [
+        {
+          "words": [
+            "美丽|mei3 li4"
+          ],
+          "text": "Gehoben, für Landschaften, Städte und Menschen: 汉堡是一个美丽的城市。",
+          "cue": "schön, gehoben"
+        },
+        {
+          "words": [
+            "漂亮|piao4 liang5"
+          ],
+          "text": "Im Alltag, für Menschen und Dinge: 你的衣服真漂亮！",
+          "cue": "hübsch, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Prospekt steht: Hamburg ist eine wunderschöne Stadt am Wasser.",
+          "answer": "美丽|mei3 li4",
+          "wrong": [
+            "漂亮|piao4 liang5"
+          ]
+        },
+        {
+          "text": "Lenas Schwester sagt zu Xinyi: Dein Kleid ist so hübsch!",
+          "answer": "漂亮|piao4 liang5",
+          "wrong": [
+            "美丽|mei3 li4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fotografieren",
+      "de": "fotografieren",
+      "lines": [
+        {
+          "words": [
+            "拍|pai1"
+          ],
+          "text": "Braucht ein Objekt, ein Foto oder ein Bild: 你帮我拍一张吧。",
+          "cue": "aufnehmen, mit Objekt"
+        },
+        {
+          "words": [
+            "拍照|pai1 zhao4"
+          ],
+          "text": "Schon vollständig, ohne Objekt: 这里不能拍照。",
+          "cue": "fotografieren, ohne Objekt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Herr aus Shanghai bittet Lena: Machst du ein Foto von mir?",
+          "answer": "拍|pai1",
+          "wrong": [
+            "拍照|pai1 zhao4"
+          ]
+        },
+        {
+          "text": "Im Museum steht ein Schild: Fotografieren verboten.",
+          "answer": "拍照|pai1 zhao4",
+          "wrong": [
+            "拍|pai1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stadt",
+      "de": "Stadt",
+      "lines": [
+        {
+          "words": [
+            "城|cheng2"
+          ],
+          "text": "Die Stadt als Ort, oft in 进城 und 城里: 周末城里人很多。",
+          "cue": "in die Stadt, in der Stadt"
+        },
+        {
+          "words": [
+            "城市|cheng2 shi4"
+          ],
+          "text": "Die Stadt als Ganzes, auch mit Zählwort: 汉堡是一个大城市。",
+          "cue": "Stadt als Ganzes"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Nachmittag fahren Lena und Xinyi in die Stadt.",
+          "answer": "城|cheng2",
+          "wrong": [
+            "城市|cheng2 shi4"
+          ]
+        },
+        {
+          "text": "Hamburg ist die zweitgrößte Stadt Deutschlands.",
+          "answer": "城市|cheng2 shi4",
+          "wrong": [
+            "城|cheng2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viele-geschrieben",
+      "de": "viele",
+      "lines": [
+        {
+          "words": [
+            "许多|xu3 duo1"
+          ],
+          "text": "Eher geschrieben, direkt vor dem Nomen: 许多人在河边拍照。",
+          "cue": "viele, eher geschrieben"
+        },
+        {
+          "words": [
+            "好多|hao3 duo1"
+          ],
+          "text": "Im Gespräch, oft im Ausruf: 好多人！",
+          "cue": "viele, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Zeitungsartikel steht: Viele Hamburger trinken gern Tee.",
+          "answer": "许多|xu3 duo1",
+          "wrong": [
+            "好多|hao3 duo1"
+          ]
+        },
+        {
+          "text": "Lena ruft am Hafen: Wow, so viele Schiffe!",
+          "answer": "好多|hao3 duo1",
+          "wrong": [
+            "许多|xu3 duo1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gleich-identisch",
+      "de": "gleich",
+      "lines": [
+        {
+          "words": [
+            "相同|xiang1 tong2"
+          ],
+          "text": "Ganz gleich, ohne Unterschied, oft am Satzende: 我们的爱好相同。",
+          "cue": "identisch"
+        },
+        {
+          "words": [
+            "同样|tong2 yang4"
+          ],
+          "text": "Derselbe, ebenso, vor 的 + Nomen oder vor dem Verb: 她也问了同样的问题。",
+          "cue": "derselbe, ebenso"
+        },
+        {
+          "words": [
+            "一样|yi2 yang4"
+          ],
+          "text": "Im Gespräch, oft mit 跟: 我跟你一样。",
+          "cue": "genauso, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Zwei Wörter haben genau dieselbe Bedeutung.",
+          "answer": "相同|xiang1 tong2",
+          "wrong": [
+            "同样|tong2 yang4"
+          ]
+        },
+        {
+          "text": "Sport ist wichtig, und Schlaf ist ebenso wichtig.",
+          "answer": "同样|tong2 yang4",
+          "wrong": [
+            "相同|xiang1 tong2"
+          ]
+        },
+        {
+          "text": "Lena lacht: Ich bin genau wie du!",
+          "answer": "一样|yi2 yang4",
+          "wrong": [
+            "相同|xiang1 tong2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aber-jedoch",
+      "de": "aber",
+      "lines": [
+        {
+          "words": [
+            "却|que4"
+          ],
+          "text": "Steht nach dem Subjekt, nie am Satzanfang: 外面很冷，房间里却很暖和。",
+          "cue": "aber, nach dem Subjekt"
+        },
+        {
+          "words": [
+            "但是|dan4 shi4"
+          ],
+          "text": "Steht am Anfang des zweiten Satzteils, vor dem Subjekt.",
+          "cue": "aber, am Satzanfang"
+        },
+        {
+          "words": [
+            "不过|bu2 guo4"
+          ],
+          "text": "Weicher als 但是, schränkt oft nur ein wenig ein: 工资不太高，不过离学校很近。",
+          "cue": "aber, weicher"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Wort steht nach dem Subjekt: 丽娜是汉堡人，她 … 很少吃汉堡。",
+          "answer": "却|que4",
+          "wrong": [
+            "但是|dan4 shi4"
+          ]
+        },
+        {
+          "text": "Das Wort steht vor dem Subjekt: 丽娜是汉堡人， … 她很少吃汉堡。",
+          "answer": "但是|dan4 shi4",
+          "wrong": [
+            "却|que4"
+          ]
+        },
+        {
+          "text": "Das Wort schränkt nur ein wenig ein: 这个工作很好， … 工资不太高。",
+          "answer": "不过|bu2 guo4",
+          "wrong": [
+            "却|que4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vertraut-kennen",
+      "de": "kennen",
+      "lines": [
+        {
+          "words": [
+            "熟悉|shu2 xi5"
+          ],
+          "text": "Gut kennen, vertraut sein, auch mit Orten und Arbeit: 我对这里不太熟悉。",
+          "cue": "gut kennen, vertraut"
+        },
+        {
+          "words": [
+            "认识|ren4 shi5"
+          ],
+          "text": "Kennen und kennenlernen, Menschen und Zeichen: 我认识他。",
+          "cue": "kennen, kennenlernen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi ist erst ein paar Tage in Hamburg. Die Stadt ist ihr noch nicht vertraut.",
+          "answer": "熟悉|shu2 xi5",
+          "wrong": [
+            "认识|ren4 shi5"
+          ]
+        },
+        {
+          "text": "Lenas Bruder fragt Xinyi: Kennst du Haoran?",
+          "answer": "认识|ren4 shi5",
+          "wrong": [
+            "熟悉|shu2 xi5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gewoehnlich",
+      "de": "normalerweise",
+      "lines": [
+        {
+          "words": [
+            "平常|ping2 chang2"
+          ],
+          "text": "Auch als Adjektiv „gewöhnlich, ganz normal“: 这在中国很平常。",
+          "cue": "auch: ganz normal"
+        },
+        {
+          "words": [
+            "平时|ping2 shi2"
+          ],
+          "text": "Nur als Zeitangabe „sonst, im Alltag“: 我平时七点起床。",
+          "cue": "sonst, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Diese Dinge sind in China ganz normal.",
+          "answer": "平常|ping2 chang2",
+          "wrong": [
+            "平时|ping2 shi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puenktlich",
+      "de": "pünktlich",
+      "lines": [
+        {
+          "words": [
+            "按时|an4 shi2"
+          ],
+          "text": "Zur festgelegten Zeit, nach Plan, oft bei Aufgaben und Medikamenten: 你要按时吃药。",
+          "cue": "zur festen Zeit, nach Plan"
+        },
+        {
+          "words": [
+            "准时|zhun3 shi2"
+          ],
+          "text": "Genau zur Uhrzeit, bei Terminen, Zügen und Arbeitsbeginn: 火车准时到了。",
+          "cue": "genau zur Uhrzeit"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Arzt sagt: Nehmen Sie die Tabletten immer zur festgelegten Zeit.",
+          "answer": "按时|an4 shi2",
+          "wrong": [
+            "准时|zhun3 shi2"
+          ]
+        },
+        {
+          "text": "Der Zug kommt auf die Minute genau an.",
+          "answer": "准时|zhun3 shi2",
+          "wrong": [
+            "按时|an4 shi2"
+          ]
+        },
+        {
+          "text": "Die Übersetzung muss bis zum vereinbarten Termin fertig sein.",
+          "answer": "按时|an4 shi2",
+          "wrong": [
+            "准时|zhun3 shi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorgfaeltig",
+      "de": "sorgfältig",
+      "lines": [
+        {
+          "words": [
+            "仔细|zi3 xi4"
+          ],
+          "text": "Bei einer Tätigkeit genau hinschauen, oft vor dem Verb: 他仔细看了这个文件。",
+          "cue": "genau, bei einer Tätigkeit"
+        },
+        {
+          "words": [
+            "细心|xi4 xin1"
+          ],
+          "text": "Eine Eigenschaft: aufmerksam, denkt an alles: 老李是一个很细心的人。",
+          "cue": "aufmerksam, als Eigenschaft"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lies das Dokument bitte noch einmal genau durch!",
+          "answer": "仔细|zi3 xi4",
+          "wrong": [
+            "细心|xi4 xin1"
+          ]
+        },
+        {
+          "text": "Lao Li ist ein Mensch, der an alles denkt.",
+          "answer": "细心|xi4 xin1",
+          "wrong": [
+            "仔细|zi3 xi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fehler",
+      "de": "Fehler",
+      "lines": [
+        {
+          "words": [
+            "错误|cuo4 wu4"
+          ],
+          "text": "Meist Nomen, eher förmlich und geschrieben: 这个翻译有一个错误。",
+          "cue": "Fehler, förmlich"
+        },
+        {
+          "words": [
+            "错|cuo4"
+          ],
+          "text": "Im Alltag, oft direkt hinter dem Verb: 你写错了。",
+          "cue": "falsch, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Bericht: In der Übersetzung wurde ein schwerer Fehler gefunden.",
+          "answer": "错误|cuo4 wu4",
+          "wrong": [
+            "错|cuo4"
+          ]
+        },
+        {
+          "text": "Haoran merkt: Ich habe das Zeichen falsch geschrieben.",
+          "answer": "错|cuo4",
+          "wrong": [
+            "错误|cuo4 wu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muede",
+      "de": "müde",
+      "lines": [
+        {
+          "words": [
+            "困|kun4"
+          ],
+          "text": "Schläfrig, man will schlafen: 我困了，想睡觉。",
+          "cue": "schläfrig"
+        },
+        {
+          "words": [
+            "累|lei4"
+          ],
+          "text": "Erschöpft, nach Arbeit oder Sport: 我今天很累。",
+          "cue": "erschöpft"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Nach Mitternacht fallen Haoran die Augen zu.",
+          "answer": "困|kun4",
+          "wrong": [
+            "累|lei4"
+          ]
+        },
+        {
+          "text": "Nach dem Umzug tun Lena Arme und Beine weh.",
+          "answer": "累|lei4",
+          "wrong": [
+            "困|kun4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schon-bereits",
+      "de": "schon",
+      "lines": [
+        {
+          "words": [
+            "已|yi3"
+          ],
+          "text": "Kurz und geschrieben, etwa in Mitteilungen: 资料已发给您。",
+          "cue": "schon, geschrieben"
+        },
+        {
+          "words": [
+            "已经|yi3 jing1"
+          ],
+          "text": "Im Gespräch: 我已经吃饭了。",
+          "cue": "schon, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einer kurzen Mitteilung steht: Unterlagen bereits verschickt.",
+          "answer": "已|yi3",
+          "wrong": [
+            "已经|yi3 jing1"
+          ]
+        },
+        {
+          "text": "Haoran sagt zu Lena: Ich habe schon gegessen.",
+          "answer": "已经|yi3 jing1",
+          "wrong": [
+            "已|yi3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suchen",
+      "de": "suchen",
+      "lines": [
+        {
+          "words": [
+            "查找|cha2 zhao3"
+          ],
+          "text": "Gezielt in Unterlagen oder Daten suchen, eher geschrieben: 他在文件里查找错误。",
+          "cue": "gezielt heraussuchen"
+        },
+        {
+          "words": [
+            "找|zhao3"
+          ],
+          "text": "Das Wort für jeden Tag: 我在找我的手机。",
+          "cue": "suchen, im Alltag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran geht die Unterlagen durch und sucht die falsche Zahl.",
+          "answer": "查找|cha2 zhao3",
+          "wrong": [
+            "找|zhao3"
+          ]
+        },
+        {
+          "text": "Xinyi fragt: Hast du meinen Schlüssel gesehen? Ich suche ihn schon lange.",
+          "answer": "找|zhao3",
+          "wrong": [
+            "查找|cha2 zhao3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "koennen-foermlich",
+      "de": "können",
+      "lines": [
+        {
+          "words": [
+            "能够|neng2 gou4"
+          ],
+          "text": "Etwas schaffen, in der Lage sein, eher förmlich: 这个办法能够解决问题。",
+          "cue": "in der Lage, förmlich"
+        },
+        {
+          "words": [
+            "能|neng2"
+          ],
+          "text": "Im Gespräch: 我明天不能来。",
+          "cue": "können, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Bericht: Mit dieser Methode kann man das Problem lösen.",
+          "answer": "能够|neng2 gou4",
+          "wrong": [
+            "能|neng2"
+          ]
+        },
+        {
+          "text": "Lena sagt am Telefon: Morgen kann ich nicht kommen.",
+          "answer": "能|neng2",
+          "wrong": [
+            "能够|neng2 gou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schwierig",
+      "de": "schwierig",
+      "lines": [
+        {
+          "words": [
+            "困难|kun4 nan5"
+          ],
+          "text": "Meist Nomen: eine Schwierigkeit, ein Problem: 有什么困难，就告诉我。",
+          "cue": "Schwierigkeit"
+        },
+        {
+          "words": [
+            "难|nan2"
+          ],
+          "text": "Adjektiv: schwer, schwierig: 汉字很难写。",
+          "cue": "schwer, als Adjektiv"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Chef sagt: Wenn ihr Schwierigkeiten habt, kommt zu mir.",
+          "answer": "困难|kun4 nan5",
+          "wrong": [
+            "难|nan2"
+          ]
+        },
+        {
+          "text": "Lena findet: Diese Prüfungsfrage ist schwer.",
+          "answer": "难|nan2",
+          "wrong": [
+            "困难|kun4 nan5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weitermachen",
+      "de": "weitermachen",
+      "lines": [
+        {
+          "words": [
+            "继续|ji4 xu4"
+          ],
+          "text": "Steht vor dem Verb: 我们明天继续工作。",
+          "cue": "vor dem Verb"
+        },
+        {
+          "words": [
+            "下去|xia4 qu4"
+          ],
+          "text": "Steht hinter dem Verb: 你说下去，我在听。",
+          "cue": "hinter dem Verb"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Wort steht vor dem Verb: 我们明天 … 工作。",
+          "answer": "继续|ji4 xu4",
+          "wrong": [
+            "下去|xia4 qu4"
+          ]
+        },
+        {
+          "text": "Das Wort steht hinter dem Verb: 你说 … ，我在听。",
+          "answer": "下去|xia4 qu4",
+          "wrong": [
+            "继续|ji4 xu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unterlagen",
+      "de": "Unterlagen",
+      "lines": [
+        {
+          "words": [
+            "材料|cai2 liao4"
+          ],
+          "text": "Unterlagen, die man einreicht, und Material: 我的材料都准备好了。",
+          "cue": "Unterlagen zum Einreichen"
+        },
+        {
+          "words": [
+            "资料|zi1 liao4"
+          ],
+          "text": "Informationen zum Nachlesen, Daten: 我在网上查了很多资料。",
+          "cue": "Informationen, Daten"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Für das Visum muss Xinyi ihre Unterlagen abgeben.",
+          "answer": "材料|cai2 liao4",
+          "wrong": [
+            "资料|zi1 liao4"
+          ]
+        },
+        {
+          "text": "Für die Übersetzung liest Lena im Internet viel über Fahrräder nach.",
+          "answer": "资料|zi1 liao4",
+          "wrong": [
+            "材料|cai2 liao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wort-ausdruck",
+      "de": "Wort",
+      "lines": [
+        {
+          "words": [
+            "词语|ci2 yu3"
+          ],
+          "text": "Wörter und Ausdrücke allgemein, eher geschrieben: 这些词语很难翻译。",
+          "cue": "Wörter und Ausdrücke"
+        },
+        {
+          "words": [
+            "词|ci2"
+          ],
+          "text": "Ein einzelnes Wort: 这个词是什么意思？",
+          "cue": "ein einzelnes Wort"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Lehrbuch hat am Ende eine Liste: wichtige Wörter und Ausdrücke.",
+          "answer": "词语|ci2 yu3",
+          "wrong": [
+            "词|ci2"
+          ]
+        },
+        {
+          "text": "Lena zeigt auf ein Wort und fragt: Was heißt das?",
+          "answer": "词|ci2",
+          "wrong": [
+            "词语|ci2 yu3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fabrik-werk",
+      "de": "Fabrik",
+      "lines": [
+        {
+          "words": [
+            "工厂|gong1 chang3"
+          ],
+          "text": "Das ganze Wort, steht auch allein: 工厂离公司有四十公里。",
+          "cue": "Fabrik, allein stehend"
+        },
+        {
+          "words": [
+            "厂|chang3"
+          ],
+          "text": "Kurz, hinter 我们, 这个 oder in Wörtern: 我们厂，厂里。",
+          "cue": "kurz: unser Werk, im Werk"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Arbeiter sagt stolz: In unserem Werk arbeiten dreihundert Leute.",
+          "answer": "厂|chang3",
+          "wrong": [
+            "工厂|gong1 chang3"
+          ]
+        },
+        {
+          "text": "Die Gäste fragen: Wie weit ist die Fabrik von hier?",
+          "answer": "工厂|gong1 chang3",
+          "wrong": [
+            "厂|chang3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemaess",
+      "de": "gemäß, nach",
+      "lines": [
+        {
+          "words": [
+            "按照|an4 zhao4"
+          ],
+          "text": "Nach einem Plan, einer Regel, einer Gewohnheit: 我们按照时间表参观。",
+          "cue": "nach Plan, Regel, Gewohnheit"
+        },
+        {
+          "words": [
+            "按|an4"
+          ],
+          "text": "Kurz, gern vor einem einzelnen Wort: 按小时，按时。",
+          "cue": "kurz: pro Stunde, pünktlich"
+        },
+        {
+          "words": [
+            "根据|gen1 ju4"
+          ],
+          "text": "Auf Grundlage von etwas, oft von Zahlen, Nachrichten oder Tatsachen.",
+          "cue": "auf Grundlage von"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena wird pro Stunde bezahlt.",
+          "answer": "按|an4",
+          "wrong": [
+            "根据|gen1 ju4"
+          ]
+        },
+        {
+          "text": "Laut Wetterbericht regnet es morgen.",
+          "answer": "根据|gen1 ju4",
+          "wrong": [
+            "按|an4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arbeiten-anpacken",
+      "de": "arbeiten",
+      "lines": [
+        {
+          "words": [
+            "工作|gong1 zuo4"
+          ],
+          "text": "Das allgemeine Wort für Arbeit und Beruf, auch im Büro.",
+          "cue": "Arbeit, Beruf"
+        },
+        {
+          "words": [
+            "干活儿|gan4 huo2 r5"
+          ],
+          "text": "Umgangssprachlich, meist mit den Händen anpacken: 工人们正在干活儿。",
+          "cue": "umgangssprachlich: anpacken"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran fragt Lena: Wo arbeitet eigentlich dein Vater?",
+          "answer": "工作|gong1 zuo4",
+          "wrong": [
+            "干活儿|gan4 huo2 r5"
+          ]
+        },
+        {
+          "text": "Opa sagt: Ich bin achtzig, aber im Garten packe ich noch selbst mit an.",
+          "answer": "干活儿|gan4 huo2 r5",
+          "wrong": [
+            "工作|gong1 zuo4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benutzen",
+      "de": "benutzen",
+      "lines": [
+        {
+          "words": [
+            "用|yong4"
+          ],
+          "text": "Das Alltagswort für alles, was man benutzt.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "使用|shi3 yong4"
+          ],
+          "text": "Förmlicher, oft in Anleitungen und auf Schildern: 这个东西怎么使用？",
+          "cue": "förmlich, Anleitungen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi fragt Lena: Darf ich kurz deinen Stift benutzen?",
+          "answer": "用|yong4",
+          "wrong": [
+            "使用|shi3 yong4"
+          ]
+        },
+        {
+          "text": "Schild in der Bibliothek: Bitte benutzen Sie hier keine Handys.",
+          "answer": "使用|shi3 yong4",
+          "wrong": [
+            "用|yong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nicht-nur",
+      "de": "nicht nur",
+      "lines": [
+        {
+          "words": [
+            "不但|bu2 dan4"
+          ],
+          "text": "Neutral, im Gespräch und beim Schreiben.",
+          "cue": "neutral"
+        },
+        {
+          "words": [
+            "不仅|bu4 jin3"
+          ],
+          "text": "Etwas gehobener, oft in Texten: 这家工厂不仅在中国卖自行车，而且卖到了外国。",
+          "cue": "gehoben, in Texten"
+        },
+        {
+          "words": [
+            "不光|bu4 guang1"
+          ],
+          "text": "Locker und mündlich: 不光客人是第一次来，丽娜也是。",
+          "cue": "locker, mündlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Zeitungsartikel: Die Fabrik ist nicht nur groß, sondern auch modern.",
+          "answer": "不仅|bu4 jin3",
+          "wrong": [
+            "不光|bu4 guang1"
+          ]
+        },
+        {
+          "text": "Haoran sagt beim Essen lachend: Nicht nur die Gäste haben Hunger, ich auch!",
+          "answer": "不光|bu4 guang1",
+          "wrong": [
+            "不仅|bu4 jin3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wert-lohnen",
+      "de": "wert sein",
+      "lines": [
+        {
+          "words": [
+            "值|zhi2"
+          ],
+          "text": "Mit Geld oder Preis: 这辆车值多少钱？",
+          "cue": "Geld wert"
+        },
+        {
+          "words": [
+            "值得|zhi2 de2"
+          ],
+          "text": "Es lohnt sich, oft mit einem Verb dahinter: 这本书值得看。",
+          "cue": "es lohnt sich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das alte Fahrrad ist heute nicht mehr viel Geld wert.",
+          "answer": "值|zhi2",
+          "wrong": [
+            "值得|zhi2 de2"
+          ]
+        },
+        {
+          "text": "Haoran sagt: Die Fabrik ist einen Besuch wert.",
+          "answer": "值得|zhi2 de2",
+          "wrong": [
+            "值|zhi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abendessen",
+      "de": "Abendessen",
+      "lines": [
+        {
+          "words": [
+            "晚饭|wan3 fan4"
+          ],
+          "text": "Das Alltagswort, zu Hause und unter Freunden.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "晚餐|wan3 can1"
+          ],
+          "text": "Förmlicher, bei Einladungen und im Restaurant: 晚餐七点开始。",
+          "cue": "förmlich, Einladungen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf der Einladung der Firma steht: Abendessen um 19 Uhr im Restaurant.",
+          "answer": "晚餐|wan3 can1",
+          "wrong": [
+            "晚饭|wan3 fan4"
+          ]
+        },
+        {
+          "text": "Lenas Mutter ruft: Kinder, das Abendessen ist fertig!",
+          "answer": "晚饭|wan3 fan4",
+          "wrong": [
+            "晚餐|wan3 can1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frisch",
+      "de": "frisch",
+      "lines": [
+        {
+          "words": [
+            "新鲜|xin1 xian1"
+          ],
+          "text": "Das Alltagswort, für Obst, Gemüse, Fisch und auch Luft.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "鲜|xian1"
+          ],
+          "text": "Kurz, beim Essen: frisch und voller Geschmack, besonders Fisch und Suppe: 这条鱼很鲜。",
+          "cue": "frisch und voller Geschmack"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf dem Markt: Die Äpfel hier sind ganz frisch.",
+          "answer": "新鲜|xin1 xian1",
+          "wrong": [
+            "鲜|xian1"
+          ]
+        },
+        {
+          "text": "Der Koch lobt seine Fischsuppe: frisch und voller Geschmack!",
+          "answer": "鲜|xian1",
+          "wrong": [
+            "新鲜|xin1 xian1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obwohl",
+      "de": "obwohl",
+      "lines": [
+        {
+          "words": [
+            "虽然|sui1 ran2"
+          ],
+          "text": "Das Alltagswort, oft mit „zwar … aber“ übersetzt.",
+          "cue": "zwar … aber"
+        },
+        {
+          "words": [
+            "尽管|jin3 guan3"
+          ],
+          "text": "Etwas stärker, „auch wenn“: 尽管很累，但是丽娜很高兴。 Vor einem Verb auch „ruhig“: 你们尽管问。",
+          "cue": "auch wenn; ruhig (tun)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena sagt zu den Gästen: Fragen Sie ruhig, wenn Sie etwas wissen wollen!",
+          "answer": "尽管|jin3 guan3",
+          "wrong": [
+            "虽然|sui1 ran2"
+          ]
+        },
+        {
+          "text": "Xinyi schreibt: Das Zimmer ist zwar klein, aber sehr hell.",
+          "answer": "虽然|sui1 ran2",
+          "wrong": [
+            "尽管|jin3 guan3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stolz",
+      "de": "stolz",
+      "lines": [
+        {
+          "words": [
+            "骄傲|jiao1 ao4"
+          ],
+          "text": "Stolz auf jemanden oder etwas, oft 为 (wèi) … 骄傲; kann auch „hochmütig“ heißen.",
+          "cue": "stolz auf; auch hochmütig"
+        },
+        {
+          "words": [
+            "得意|de2 yi4"
+          ],
+          "text": "Zufrieden mit sich selbst, und man sieht es einem an: 浩然很得意。",
+          "cue": "selbstzufrieden, sichtbar"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lenas Eltern sind sehr stolz auf ihre Tochter in Peking.",
+          "answer": "骄傲|jiao1 ao4",
+          "wrong": [
+            "得意|de2 yi4"
+          ]
+        },
+        {
+          "text": "Haoran hat beim Preis gewonnen und grinst zufrieden in die Runde.",
+          "answer": "得意|de2 yi4",
+          "wrong": [
+            "骄傲|jiao1 ao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genervt",
+      "de": "lästig",
+      "lines": [
+        {
+          "words": [
+            "烦|fan2"
+          ],
+          "text": "Genervt sein, die Laune ist schlecht: 我今天很烦。",
+          "cue": "genervt, schlecht gelaunt"
+        },
+        {
+          "words": [
+            "讨厌|tao3 yan4"
+          ],
+          "text": "Etwas oder jemanden nicht mögen: 我讨厌下雨。",
+          "cue": "nicht mögen"
+        },
+        {
+          "words": [
+            "麻烦|ma2 fan5"
+          ],
+          "text": "Umständlich, etwas macht Mühe: 这件事很麻烦。",
+          "cue": "umständlich, mühsam"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran hat schlecht geschlafen und ist heute schlecht gelaunt.",
+          "answer": "烦|fan2",
+          "wrong": [
+            "麻烦|ma2 fan5"
+          ]
+        },
+        {
+          "text": "Xiaoyu mag keine Männer, die immer zu spät kommen.",
+          "answer": "讨厌|tao3 yan4",
+          "wrong": [
+            "麻烦|ma2 fan5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "junge-frau",
+      "de": "Mädchen",
+      "lines": [
+        {
+          "words": [
+            "姑娘|gu1 niang5"
+          ],
+          "text": "Eine junge, meist unverheiratete Frau, herzlich gesagt: 这个姑娘很漂亮。",
+          "cue": "junge Frau"
+        },
+        {
+          "words": [
+            "女孩儿|nv3 hai2 r5"
+          ],
+          "text": "Ein Mädchen, vom Kind bis zur jungen Frau: 那个小女孩儿五岁。",
+          "cue": "Mädchen, auch ein Kind"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein kleines Mädchen von fünf Jahren spielt im Park.",
+          "answer": "女孩儿|nv3 hai2 r5",
+          "wrong": [
+            "姑娘|gu1 niang5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laune",
+      "de": "Laune",
+      "lines": [
+        {
+          "words": [
+            "脾气|pi2 qi5"
+          ],
+          "text": "Das Wesen eines Menschen, vor allem wie schnell er sich ärgert: 他脾气很好。",
+          "cue": "Temperament, Wesen"
+        },
+        {
+          "words": [
+            "心情|xin1 qing2"
+          ],
+          "text": "Die Stimmung gerade jetzt: 今天我心情很好。",
+          "cue": "Stimmung im Moment"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena ärgert sich fast nie, sie ist ein ruhiger Mensch.",
+          "answer": "脾气|pi2 qi5",
+          "wrong": [
+            "心情|xin1 qing2"
+          ]
+        },
+        {
+          "text": "Haoran hat heute gute Laune, weil er Xiaoyu trifft.",
+          "answer": "心情|xin1 qing2",
+          "wrong": [
+            "脾气|pi2 qi5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "froh-gluecklich",
+      "de": "froh, glücklich",
+      "lines": [
+        {
+          "words": [
+            "愉快|yu2 kuai4"
+          ],
+          "text": "Angenehm, meist über eine Zeit oder ein Treffen: 这是一个愉快的周末。",
+          "cue": "angenehm verbracht"
+        },
+        {
+          "words": [
+            "快乐|kuai4 le4"
+          ],
+          "text": "Fröhlich, oft in Wünschen: 生日快乐！",
+          "cue": "fröhlich, in Wünschen"
+        },
+        {
+          "words": [
+            "幸福|xing4 fu2"
+          ],
+          "text": "Tief und lange glücklich, in Familie und Liebe: 他们很幸福。",
+          "cue": "glücklich im Leben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf einer Karte steht: Alles Gute zum Geburtstag!",
+          "answer": "快乐|kuai4 le4",
+          "wrong": [
+            "愉快|yu2 kuai4"
+          ]
+        },
+        {
+          "text": "Zwei Menschen sind seit vielen Jahren zusammen und sehr glücklich.",
+          "answer": "幸福|xing4 fu2",
+          "wrong": [
+            "愉快|yu2 kuai4"
+          ]
+        },
+        {
+          "text": "Nach der Reise sagt Lena: Die Tage waren sehr angenehm.",
+          "answer": "愉快|yu2 kuai4",
+          "wrong": [
+            "幸福|xing4 fu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuehlen",
+      "de": "fühlen",
+      "lines": [
+        {
+          "words": [
+            "感觉|gan3 jue2"
+          ],
+          "text": "Fühlen, und als Nomen „das Gefühl“: 我感觉有点儿冷。",
+          "cue": "fühlen, auch: das Gefühl"
+        },
+        {
+          "words": [
+            "感到|gan3 dao4"
+          ],
+          "text": "Sich fühlen, vor Gefühlswörtern, eher geschrieben: 他感到很高兴。",
+          "cue": "sich fühlen, eher geschrieben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran erzählt: Das war ein ganz neues Gefühl.",
+          "answer": "感觉|gan3 jue2",
+          "wrong": [
+            "感到|gan3 dao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bezahlen",
+      "de": "bezahlen",
+      "lines": [
+        {
+          "words": [
+            "付|fu4"
+          ],
+          "text": "Das Wort im Gespräch, oft mit 钱 oder 房租: 今天我来付钱。",
+          "cue": "bezahlen, im Gespräch"
+        },
+        {
+          "words": [
+            "支付|zhi1 fu4"
+          ],
+          "text": "Förmlicher, bei Verträgen, Rechnungen und mit dem Handy: 可以用手机支付。",
+          "cue": "bezahlen, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran sagt im Restaurant: Heute zahle ich!",
+          "answer": "付|fu4",
+          "wrong": [
+            "支付|zhi1 fu4"
+          ]
+        },
+        {
+          "text": "Auf einem Schild im Laden steht: Bezahlung per Handy möglich.",
+          "answer": "支付|zhi1 fu4",
+          "wrong": [
+            "付|fu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reparieren",
+      "de": "reparieren",
+      "lines": [
+        {
+          "words": [
+            "修|xiu1"
+          ],
+          "text": "Kurz und im Gespräch, auch „bauen“ (修路): 我会修自行车。",
+          "cue": "reparieren, kurz"
+        },
+        {
+          "words": [
+            "修理|xiu1 li3"
+          ],
+          "text": "Etwas vollständiger, gern bei Geräten und auf Schildern: 冰箱坏了，要找人修理。",
+          "cue": "reparieren, ausführlicher"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "An der Werkstatt hängt ein Schild: Reparatur von Kühlschränken.",
+          "answer": "修理|xiu1 li3",
+          "wrong": [
+            "修|xiu1"
+          ]
+        },
+        {
+          "text": "In der Stadt wird eine neue Straße gebaut.",
+          "answer": "修|xiu1",
+          "wrong": [
+            "修理|xiu1 li3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaputt",
+      "de": "kaputt",
+      "lines": [
+        {
+          "words": [
+            "破|po4"
+          ],
+          "text": "Zerbrochen, gerissen, mit Loch: 杯子破了。",
+          "cue": "zerbrochen, gerissen"
+        },
+        {
+          "words": [
+            "坏|huai4"
+          ],
+          "text": "Funktioniert nicht mehr, auch „schlecht“: 我的手机坏了。",
+          "cue": "funktioniert nicht mehr"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lenas Hose hat ein Loch.",
+          "answer": "破|po4",
+          "wrong": [
+            "坏|huai4"
+          ]
+        },
+        {
+          "text": "Der Kühlschrank kühlt nicht mehr.",
+          "answer": "坏|huai4",
+          "wrong": [
+            "破|po4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nacht",
+      "de": "Nacht",
+      "lines": [
+        {
+          "words": [
+            "夜|ye4"
+          ],
+          "text": "Kurz, meist in festen Verbindungen wie 夜里 und 半夜 oder mit Zählwort: 夜里很安静。",
+          "cue": "kurz, in festen Verbindungen"
+        },
+        {
+          "words": [
+            "夜晚|ye4 wan3"
+          ],
+          "text": "Die Nacht als Zeit, die man beschreibt, eher geschrieben: 北京的夜晚很漂亮。",
+          "cue": "die Nacht, beschreibend"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Kurz und fest verbunden: „nachts“ heißt … 里.",
+          "answer": "夜|ye4",
+          "wrong": [
+            "夜晚|ye4 wan3"
+          ]
+        },
+        {
+          "text": "In einem Reiseführer steht: Die Nächte am Meer sind still und schön.",
+          "answer": "夜晚|ye4 wan3",
+          "wrong": [
+            "夜|ye4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rufen",
+      "de": "rufen",
+      "lines": [
+        {
+          "words": [
+            "喊|han3"
+          ],
+          "text": "Laut rufen oder schreien, mit kräftiger Stimme: 她在院子里大声喊。",
+          "cue": "laut rufen, schreien"
+        },
+        {
+          "words": [
+            "叫|jiao4"
+          ],
+          "text": "Jemanden rufen oder holen, auch „heißen“: 他叫我。",
+          "cue": "rufen, holen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena steht nachts im Hof und ruft so laut sie kann.",
+          "answer": "喊|han3",
+          "wrong": [
+            "叫|jiao4"
+          ]
+        },
+        {
+          "text": "Wie heißt du?",
+          "answer": "叫|jiao4",
+          "wrong": [
+            "喊|han3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erhoehen",
+      "de": "erhöhen",
+      "lines": [
+        {
+          "words": [
+            "增加|zeng1 jia1"
+          ],
+          "text": "Eine Menge oder Zahl wird größer: 房租要增加五百块。",
+          "cue": "Menge, Zahl"
+        },
+        {
+          "words": [
+            "提高|ti2 gao1"
+          ],
+          "text": "Ein Niveau wird höher, etwas wird besser: 他的汉语提高了很多。",
+          "cue": "Niveau, Qualität"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Dieses Jahr kommen mehr Gäste als letztes Jahr.",
+          "answer": "增加|zeng1 jia1",
+          "wrong": [
+            "提高|ti2 gao1"
+          ]
+        },
+        {
+          "text": "Lena will ihr Chinesisch verbessern.",
+          "answer": "提高|ti2 gao1",
+          "wrong": [
+            "增加|zeng1 jia1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "richtig-korrekt",
+      "de": "richtig",
+      "lines": [
+        {
+          "words": [
+            "对|dui4"
+          ],
+          "text": "Das Alltagswort: Es stimmt, auch als kurze Antwort.",
+          "cue": "im Alltag, als Antwort"
+        },
+        {
+          "words": [
+            "正确|zheng4 que4"
+          ],
+          "text": "Förmlicher: richtig nach einer Regel oder Vorschrift: 这样分垃圾是正确的。",
+          "cue": "nach Regel, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi fragt: Ist das hier dein Schlüssel? Lena: Ja, stimmt!",
+          "answer": "对|dui4",
+          "wrong": [
+            "正确|zheng4 que4"
+          ]
+        },
+        {
+          "text": "Auf dem Aushang steht: Bitte trennen Sie den Müll korrekt.",
+          "answer": "正确|zheng4 que4",
+          "wrong": [
+            "对|dui4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zum-beispiel",
+      "de": "zum Beispiel",
+      "lines": [
+        {
+          "words": [
+            "比如|bi3 ru2"
+          ],
+          "text": "Im Gespräch und beim Schreiben, ganz alltäglich.",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "例如|li4 ru2"
+          ],
+          "text": "Gehobener, oft in Texten und Hinweisen vor einer Aufzählung: 例如，塑料和纸不能放在一起。",
+          "cue": "in Texten, vor Aufzählungen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf dem Aushang der Wohnanlage: Wertstoffe, zum Beispiel Papier und Plastik, kommen in die blaue Tonne.",
+          "answer": "例如|li4 ru2",
+          "wrong": [
+            "比如|bi3 ru2"
+          ]
+        },
+        {
+          "text": "Haoran erzählt Xinyi locker: Ich mag viele Sachen, zum Beispiel Baozi und … Baozi.",
+          "answer": "比如|bi3 ru2",
+          "wrong": [
+            "例如|li4 ru2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verringern",
+      "de": "verringern",
+      "lines": [
+        {
+          "words": [
+            "减少|jian3 shao3"
+          ],
+          "text": "Eine Menge oder Zahl wird kleiner: 用自己的袋子，可以减少垃圾。",
+          "cue": "Menge, Zahl"
+        },
+        {
+          "words": [
+            "减|jian3"
+          ],
+          "text": "Kurz: beim Rechnen „minus“ und beim Gewicht: 十减三是七。",
+          "cue": "kurz: minus, abnehmen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran sagt: Diesen Sommer will ich drei Kilo abnehmen.",
+          "answer": "减|jian3",
+          "wrong": [
+            "减少|jian3 shao3"
+          ]
+        },
+        {
+          "text": "In der Wohnanlage gibt es seit der Mülltrennung weniger Müll.",
+          "answer": "减少|jian3 shao3",
+          "wrong": [
+            "减|jian3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wald",
+      "de": "Wald",
+      "lines": [
+        {
+          "words": [
+            "森林|sen1 lin2"
+          ],
+          "text": "Ein großer Wald, auch in Berichten über Natur: 德国有很多森林。",
+          "cue": "großer Wald"
+        },
+        {
+          "words": [
+            "树林|shu4 lin2"
+          ],
+          "text": "Ein kleiner Wald, ein Wäldchen, etwa am Stadtrand: 树林里很安静。",
+          "cue": "Wäldchen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Hinter der Wohnanlage gibt es ein kleines Wäldchen.",
+          "answer": "树林|shu4 lin2",
+          "wrong": [
+            "森林|sen1 lin2"
+          ]
+        },
+        {
+          "text": "Im Bericht: Der Nordosten Chinas hat große Wälder.",
+          "answer": "森林|sen1 lin2",
+          "wrong": [
+            "树林|shu4 lin2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weil-wegen",
+      "de": "weil, wegen",
+      "lines": [
+        {
+          "words": [
+            "因为|yin1 wei4"
+          ],
+          "text": "Das Alltagswort, steht vorn oder hinten im Satz.",
+          "cue": "im Alltag, vorn oder hinten"
+        },
+        {
+          "words": [
+            "由于|you2 yu2"
+          ],
+          "text": "Förmlicher, steht vorn, oft vor einem Nomen: 由于空气污染，今天的体育课不上了。",
+          "cue": "förmlich, steht vorn"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lautsprecher am Flughafen: Aufgrund des Wetters ist der Flug verschoben.",
+          "answer": "由于|you2 yu2",
+          "wrong": [
+            "因为|yin1 wei4"
+          ]
+        },
+        {
+          "text": "Lena schreibt Xinyi: Ich komme später, weil ich noch im Supermarkt bin.",
+          "answer": "因为|yin1 wei4",
+          "wrong": [
+            "由于|you2 yu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noch-einmal-erneut",
+      "de": "noch einmal, erneut",
+      "lines": [
+        {
+          "words": [
+            "重新|chong2 xin1"
+          ],
+          "text": "Noch einmal und diesmal von vorn oder anders: 错了很多，她只能重新做一遍。",
+          "cue": "von vorn, anders"
+        },
+        {
+          "words": [
+            "再次|zai4 ci4"
+          ],
+          "text": "Ein weiteres Mal, eher förmlich: 王老师再次告诉大家。",
+          "cue": "ein weiteres Mal, förmlich"
+        },
+        {
+          "words": [
+            "重|chong2"
+          ],
+          "text": "Kurz vor einem einsilbigen Verb (chóng): 这个字写错了，重写一遍吧。",
+          "cue": "kurz, vor einsilbigem Verb"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena hat viele Fehler und macht die ganze Aufgabe von vorn.",
+          "answer": "重新|chong2 xin1",
+          "wrong": [
+            "再次|zai4 ci4"
+          ]
+        },
+        {
+          "text": "In einer Mitteilung der Uni steht: Wir weisen erneut darauf hin …",
+          "answer": "再次|zai4 ci4",
+          "wrong": [
+            "重|chong2"
+          ]
+        },
+        {
+          "text": "Ein Zeichen ist falsch: Schreib es neu! Kurz vor 写 steht …",
+          "answer": "重|chong2",
+          "wrong": [
+            "再次|zai4 ci4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -822,6 +2958,3158 @@
         "搬|ban1"
       ],
       "why": "搬 heißt „etwas Schweres an einen anderen Ort bringen“, auch umziehen (搬家); 提 „am Griff in der Hand tragen“."
+    },
+    {
+      "words": [
+        "家庭|jia1 ting2",
+        "家|jia1"
+      ],
+      "why": "家 ist das Zuhause (回家) und die Familie im Alltag (我家有四口人); 家庭 die Familie als Gemeinschaft (一个快乐的家庭)."
+    },
+    {
+      "words": [
+        "厚|hou4",
+        "胖|pang4"
+      ],
+      "why": "胖 sagt man von Menschen und Tieren (他有点儿胖); 厚 von Dingen wie Büchern, Kleidung und Schnee (很厚的毛衣)."
+    },
+    {
+      "words": [
+        "戴|dai4",
+        "搬|ban1"
+      ],
+      "why": "搬 heißt etwas Schweres wegtragen oder umziehen (搬家); 戴 trägt man am Körper: Mütze, Brille, Uhr."
+    },
+    {
+      "words": [
+        "提|ti2",
+        "戴|dai4"
+      ],
+      "why": "提 heißt in der Hand tragen (提箱子); 戴 trägt man am Körper: Mütze, Brille, Uhr."
+    },
+    {
+      "words": [
+        "葡萄酒|pu2 tao5 jiu3",
+        "酒|jiu3"
+      ],
+      "why": "酒 ist jedes alkoholische Getränk (喝酒); 葡萄酒 genau der Wein aus Trauben."
+    },
+    {
+      "words": [
+        "闻|wen2",
+        "听|ting1"
+      ],
+      "why": "闻 heißt im Alltag „riechen“ (闻起来很香); „hören“ ist eine alte Bedeutung, die nur in Wörtern wie 新闻 steckt. Hören heißt 听."
+    },
+    {
+      "words": [
+        "闻|wen2",
+        "听见|ting1 jian4"
+      ],
+      "why": "闻 heißt im Alltag „riechen“; „hören“ steckt nur noch in Wörtern wie 新闻. Etwas hören heißt 听见."
+    },
+    {
+      "words": [
+        "著名|zhu4 ming2",
+        "名|ming2"
+      ],
+      "why": "名 ist vor allem der Name (名字) und steckt in 有名; allein heißt „berühmt“ 著名 oder 有名."
+    },
+    {
+      "words": [
+        "美丽|mei3 li4",
+        "好|hao3"
+      ],
+      "why": "好 heißt vor allem „gut“; „schön“ im Sinn von hübsch heißt 美丽 oder 漂亮."
+    },
+    {
+      "words": [
+        "美丽|mei3 li4",
+        "好看|hao3 kan4"
+      ],
+      "why": "好看 heißt „sieht gut aus“, auch bei Filmen und Büchern (这本书很好看); 美丽 sagt man gehoben über Landschaften und Menschen."
+    },
+    {
+      "words": [
+        "拍|pai1",
+        "照相|zhao4 xiang4"
+      ],
+      "why": "照相 ist wie 拍照 schon vollständig und hat kein Objekt; 拍 braucht eines: 拍照片, 拍一张."
+    },
+    {
+      "words": [
+        "拍|pai1",
+        "照|zhao4"
+      ],
+      "why": "照 heißt vor allem „scheinen“ und steckt in 照片 und 照相; Fotos macht man im Alltag mit 拍: 拍照片."
+    },
+    {
+      "words": [
+        "城|cheng2",
+        "市|shi4"
+      ],
+      "why": "市 steht hinter Namen (北京市) und in Wörtern wie 超市; die Stadt als Ort heißt 城 oder 城市."
+    },
+    {
+      "words": [
+        "许多|xu3 duo1",
+        "多|duo1"
+      ],
+      "why": "多 heißt „viel“ und steht nach 很 (很多人); 许多 steht ohne 很 direkt vor dem Nomen (许多人)."
+    },
+    {
+      "words": [
+        "座|zuo4",
+        "楼|lou2"
+      ],
+      "why": "座 ist ein Zählwort für Gebäude, Berge und Brücken (一座桥); das Gebäude selbst heißt 楼."
+    },
+    {
+      "words": [
+        "座|zuo4",
+        "房子|fang2 zi5"
+      ],
+      "why": "座 ist ein Zählwort (一座房子); das Haus selbst heißt 房子."
+    },
+    {
+      "words": [
+        "相同|xiang1 tong2",
+        "同样|tong2 yang4",
+        "就|jiu4",
+        "快要|kuai4 yao4",
+        "马上|ma3 shang4"
+      ],
+      "why": "„Gleich“ im Sinn von „sofort, bald“ heißt 就, 快要 oder 马上; 相同 und 同样 heißen „gleich“ im Sinn von „identisch, ebenso“."
+    },
+    {
+      "words": [
+        "却|que4",
+        "可是|ke3 shi4",
+        "但|dan4",
+        "可|ke3"
+      ],
+      "why": "可是, 但 und 可 stehen wie 但是 am Anfang des zweiten Satzteils; 却 steht nach dem Subjekt."
+    },
+    {
+      "words": [
+        "熟悉|shu2 xi5",
+        "知道|zhi1 dao4",
+        "认得|ren4 de5"
+      ],
+      "why": "知道 heißt „wissen“ (我知道); 认得 „wiedererkennen“ (我认得这个字); 熟悉 „gut kennen, vertraut sein“ (我很熟悉这里)."
+    },
+    {
+      "words": [
+        "平常|ping2 chang2",
+        "简单|jian3 dan1"
+      ],
+      "why": "简单 heißt „einfach, nicht schwer“; 平常 „gewöhnlich, alltäglich“."
+    },
+    {
+      "words": [
+        "平常|ping2 chang2",
+        "一般|yi4 ban1"
+      ],
+      "why": "一般 heißt „in der Regel“ und auch „mittelmäßig“ (这个菜很一般); 平常 „im Alltag, sonst“ und „ganz normal“."
+    },
+    {
+      "words": [
+        "不过|bu2 guo4",
+        "才|cai2",
+        "只|zhi3",
+        "只有|zhi3 you3",
+        "只是|zhi3 shi4"
+      ],
+      "why": "才, 只, 只有 und 只是 heißen im Alltag „nur“. 不过 heißt „nur“ bloß in gehobener Sprache (不过三天 „nicht mehr als drei Tage“); sonst heißt es „aber“."
+    },
+    {
+      "words": [
+        "不过|bu2 guo4",
+        "可是|ke3 shi4",
+        "但|dan4",
+        "可|ke3"
+      ],
+      "why": "可是, 但 und 可 stehen wie 不过 am Anfang des zweiten Satzteils; 不过 klingt weicher und schränkt oft nur ein."
+    },
+    {
+      "words": [
+        "文件|wen2 jian4",
+        "证件|zheng4 jian4"
+      ],
+      "why": "证件 ist ein Ausweis wie 护照 oder 学生证; 文件 ein Dokument oder eine Datei zum Lesen und Bearbeiten."
+    },
+    {
+      "words": [
+        "及时|ji2 shi2",
+        "来得及|lai2 de5 ji2"
+      ],
+      "why": "来得及 heißt „es noch schaffen, Zeit genug haben“ (还来得及); 及时 heißt „rechtzeitig, sofort“ (及时告诉我)."
+    },
+    {
+      "words": [
+        "博士|bo2 shi4",
+        "医生|yi1 sheng1"
+      ],
+      "why": "医生 ist der Arzt; 博士 ist der Doktortitel nach einer Promotion, in jedem Fach."
+    },
+    {
+      "words": [
+        "词语|ci2 yu3",
+        "字|zi4"
+      ],
+      "why": "字 ist ein einzelnes Schriftzeichen; 词语 sind Wörter und Ausdrücke aus einem oder mehreren Zeichen."
+    },
+    {
+      "words": [
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4"
+      ],
+      "why": "准确 sagt, dass ein Ergebnis stimmt (翻译得很准确); 仔细, dass jemand sorgfältig arbeitet (仔细看)."
+    },
+    {
+      "words": [
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4",
+        "刚|gang1"
+      ],
+      "why": "刚 heißt „gerade eben“ (他刚走) und „genau“ nur bei Mengen und Zeiten (刚好); 准确 und 仔细 sagen, wie genau gearbeitet wird."
+    },
+    {
+      "words": [
+        "任务|ren4 wu5",
+        "题|ti2"
+      ],
+      "why": "题 ist eine Aufgabe in Prüfung oder Lehrbuch (这个题很难); 任务 ein Auftrag bei der Arbeit (完成任务)."
+    },
+    {
+      "words": [
+        "已|yi3",
+        "都|dou1",
+        "就|jiu4"
+      ],
+      "why": "都 heißt „schon“ nur mit Nachdruck, oft mit 了 (都十点了！); 就 „schon“ im Sinn von „so früh“ (他七点就来了). 已 sagt nur, dass etwas geschehen ist."
+    },
+    {
+      "words": [
+        "查找|cha2 zhao3",
+        "查|cha2"
+      ],
+      "why": "查 heißt „prüfen, nachschlagen“ (查词典, 查一下); 查找 heißt „gezielt heraussuchen“ (查找资料)."
+    },
+    {
+      "words": [
+        "对方|dui4 fang1",
+        "对|dui4"
+      ],
+      "why": "对 heißt „richtig“ und „gegenüber, zu“ (对他说); 对方 ist die Person auf der anderen Seite, das Gegenüber."
+    },
+    {
+      "words": [
+        "实际|shi2 ji4",
+        "方便|fang1 bian4"
+      ],
+      "why": "方便 heißt „praktisch“ im Sinn von bequem (坐地铁很方便); 实际 „praktisch“ im Sinn von realistisch, in der Wirklichkeit (这个计划不太实际)."
+    },
+    {
+      "words": [
+        "实际|shi2 ji4",
+        "其实|qi2 shi2"
+      ],
+      "why": "其实 heißt „eigentlich, in Wahrheit“ und steht vor dem Satz; 实际 ist „die Wirklichkeit“ oder „realistisch“, „in Wirklichkeit“ heißt 实际上."
+    },
+    {
+      "words": [
+        "能够|neng2 gou4",
+        "会|hui4",
+        "可以|ke3 yi3",
+        "可|ke3"
+      ],
+      "why": "会 heißt „können“ als etwas Gelerntes (会说汉语); 可以 und 可 heißen „dürfen, möglich sein“ (这里可以拍照吗). 能够 heißt „in der Lage sein“ wie 能."
+    },
+    {
+      "words": [
+        "作为|zuo4 wei2",
+        "比|bi3"
+      ],
+      "why": "比 vergleicht zwei Dinge (他比我高); 作为 sagt, in welcher Rolle jemand etwas tut (作为翻译)."
+    },
+    {
+      "words": [
+        "按照|an4 zhao4",
+        "照|zhao4"
+      ],
+      "why": "照 heißt vor allem „fotografieren“ und „scheinen“; „gemäß“ ist es nur kurz und mündlich (照他说的做). Sonst steht 按照 oder 按."
+    },
+    {
+      "words": [
+        "按|an4",
+        "照|zhao4"
+      ],
+      "why": "按 heißt „drücken“ und „gemäß“ (按小时); 照 vor allem „fotografieren“ und „scheinen“."
+    },
+    {
+      "words": [
+        "按照|an4 zhao4",
+        "声|sheng1"
+      ],
+      "why": "声 ist der Laut oder die Stimme; 按照 heißt „laut, gemäß“ (按照时间表)."
+    },
+    {
+      "words": [
+        "标准|biao1 zhun3",
+        "水平|shui3 ping2"
+      ],
+      "why": "水平 ist das Niveau, das jemand erreicht hat (汉语水平); 标准 die Norm, nach der man misst (按照标准检查)."
+    },
+    {
+      "words": [
+        "谈|tan2",
+        "说|shuo1"
+      ],
+      "why": "说 heißt ganz allgemein „sagen, sprechen“; 谈 „über etwas sprechen, verhandeln“, oft über Ernstes oder Geschäftliches (谈生意)."
+    },
+    {
+      "words": [
+        "谈|tan2",
+        "说话|shuo1 hua4"
+      ],
+      "why": "说话 heißt „sprechen, reden“ ohne Thema dahinter (他不说话); 谈 hat ein Thema: 谈价格, 谈生意."
+    },
+    {
+      "words": [
+        "谈|tan2",
+        "讲|jiang3"
+      ],
+      "why": "讲 heißt „erzählen, erklären“ (讲故事); 谈 „sich über etwas unterhalten, verhandeln“ (谈生意)."
+    },
+    {
+      "words": [
+        "价格|jia4 ge2",
+        "奖|jiang3"
+      ],
+      "why": "价格 ist der Preis, den etwas kostet; 奖 der Preis, den man gewinnt (得奖)."
+    },
+    {
+      "words": [
+        "生意|sheng1 yi5",
+        "商店|shang1 dian4"
+      ],
+      "why": "商店 ist der Laden; 生意 das Geschäft im Sinn von Handel (做生意)."
+    },
+    {
+      "words": [
+        "生意|sheng1 yi5",
+        "店|dian4"
+      ],
+      "why": "店 ist der Laden; 生意 das Geschäft im Sinn von Handel (谈生意)."
+    },
+    {
+      "words": [
+        "高于|gao1 yu2",
+        "多|duo1"
+      ],
+      "why": "多 steht hinter einer Zahl (三十多); 高于 vergleicht zwei Werte (价格高于去年)."
+    },
+    {
+      "words": [
+        "高于|gao1 yu2",
+        "以上|yi3 shang4"
+      ],
+      "why": "以上 steht hinter einer Zahl (三百以上); 高于 vor dem, womit man vergleicht (高于去年)."
+    },
+    {
+      "words": [
+        "餐厅|can1 ting1",
+        "饭店|fan4 dian4"
+      ],
+      "why": "饭店 ist ein Restaurant, oft auch ein Hotel; 餐厅 ein Restaurant oder ein Speisesaal, etwa im Hotel oder in der Firma."
+    },
+    {
+      "words": [
+        "餐厅|can1 ting1",
+        "饭馆|fan4 guan3"
+      ],
+      "why": "饭馆 ist ein einfaches Restaurant im Alltag; 餐厅 klingt gehobener und ist auch der Speisesaal im Hotel oder in der Firma."
+    },
+    {
+      "words": [
+        "鲜|xian1",
+        "新|xin1"
+      ],
+      "why": "新 heißt vor allem „neu“ (新车); 鲜 „frisch und voller Geschmack“ beim Essen (这条鱼很鲜)."
+    },
+    {
+      "words": [
+        "份|fen4",
+        "个|ge4"
+      ],
+      "why": "个 ist das allgemeine Zählwort; 份 zählt Portionen, Exemplare und Geschenke (一份礼物)."
+    },
+    {
+      "words": [
+        "份|fen4",
+        "件|jian4"
+      ],
+      "why": "件 zählt Kleidung und Angelegenheiten (一件事); 份 Portionen, Zeitungen und Geschenke (一份饭)."
+    },
+    {
+      "words": [
+        "份|fen4",
+        "位|wei4"
+      ],
+      "why": "位 zählt Personen, höflich (一位客人); 份 Portionen, Exemplare und Geschenke."
+    },
+    {
+      "words": [
+        "支持|zhi1 chi2",
+        "帮|bang1"
+      ],
+      "why": "帮 heißt „helfen“ bei einer Sache (帮我拿); 支持 „unterstützen“, hinter jemandem oder einer Idee stehen (我支持你)."
+    },
+    {
+      "words": [
+        "约|yue1",
+        "大约|da4 yue1",
+        "大概|da4 gai4",
+        "几乎|ji1 hu1"
+      ],
+      "why": "约 heißt im Alltag „verabreden“ (约朋友); „etwa“ nur geschrieben vor Zahlen. Im Gespräch sagt man 大约 oder 大概; 几乎 heißt „fast“."
+    },
+    {
+      "words": [
+        "使|shi3",
+        "使用|shi3 yong4",
+        "用|yong4"
+      ],
+      "why": "使 heißt „bewirken, dass …“ und steht vor einer Person (使他很高兴); „benutzen“ heißt im Alltag 用 oder 使用."
+    },
+    {
+      "words": [
+        "使|shi3",
+        "叫|jiao4"
+      ],
+      "why": "叫 heißt vor allem „heißen, rufen“ und im Gespräch auch „lassen“; 使 ist eher geschrieben und sagt, was etwas bewirkt."
+    },
+    {
+      "words": [
+        "姑娘|gu1 niang5",
+        "女生|nv3 sheng1"
+      ],
+      "why": "女生 sagt man an Schule und Uni für Schülerinnen und Studentinnen; 姑娘 im Alltag für eine junge Frau."
+    },
+    {
+      "words": [
+        "嗯|ng4",
+        "是|shi4"
+      ],
+      "why": "是 heißt „sein“ und als Antwort „ja, stimmt“; 嗯 ist nur ein Laut im Gespräch, wie „mhm“."
+    },
+    {
+      "words": [
+        "男士|nan2 shi4",
+        "先生|xian1 sheng5"
+      ],
+      "why": "先生 steht hinter dem Familiennamen (王先生) und heißt auch „Ehemann“; 男士 heißt „Herren“ als Gruppe, etwa auf Schildern."
+    },
+    {
+      "words": [
+        "邀请|yao1 qing3",
+        "请|qing3",
+        "请客|qing3 ke4"
+      ],
+      "why": "请 heißt im Alltag „bitten“ und „einladen“, oft zum Essen; 请客 heißt „einen ausgeben“; 邀请 „einladen“ zu Treffen und Festen, auch förmlich."
+    },
+    {
+      "words": [
+        "主意|zhu3 yi5",
+        "意思|yi4 si5"
+      ],
+      "why": "意思 ist die Bedeutung (这个字的意思); 主意 ein Einfall, was man tun könnte (好主意)."
+    },
+    {
+      "words": [
+        "要是|yao4 shi5",
+        "如果|ru2 guo3",
+        "的话|de5 hua4"
+      ],
+      "why": "要是 heißt wie 如果 „falls“ und klingt mündlicher; beide stehen am Anfang der Bedingung, 的话 steht an ihrem Ende."
+    },
+    {
+      "words": [
+        "要是|yao4 shi5",
+        "时|shi2"
+      ],
+      "why": "时 heißt „als, während“ und steht hinter dem, was gerade geschieht (上课时); 要是 leitet eine Bedingung ein: „falls“."
+    },
+    {
+      "words": [
+        "答应|da1 ying5",
+        "回答|hui2 da2",
+        "回|hui2"
+      ],
+      "why": "回答 heißt „antworten“ auf eine Frage; 答应 vor allem „zusagen, versprechen“; 回 als „antworten“ steht bei Nachrichten (回电话)."
+    },
+    {
+      "words": [
+        "解释|jie3 shi4",
+        "讲|jiang3"
+      ],
+      "why": "讲 heißt „sprechen, erzählen“, auch einen Stoff erklären (老师讲课); 解释 heißt „erklären, begründen“, oft bei einem Missverständnis."
+    },
+    {
+      "words": [
+        "老是|lao3 shi4",
+        "一直|yi4 zhi2",
+        "老|lao3",
+        "总是|zong3 shi4",
+        "总|zong3"
+      ],
+      "why": "老是 und 老 heißen „ständig“ und klingen oft genervt (你老是迟到); 总是 und 总 sind neutral „jedes Mal“; 一直 heißt „ohne Pause“."
+    },
+    {
+      "words": [
+        "抱歉|bao4 qian4",
+        "对不起|dui4 bu5 qi3",
+        "不好意思|bu4 hao3 yi4 si5",
+        "请问|qing3 wen4"
+      ],
+      "why": "抱歉 ist förmlicher als 对不起, oft bei Absagen und in Schreiben (很抱歉); 不好意思 ist ein leichtes „sorry“; 请问 steht vor einer Frage."
+    },
+    {
+      "words": [
+        "再说|zai4 shuo1",
+        "还|hai2",
+        "而且|er2 qie3",
+        "又|you4"
+      ],
+      "why": "再说 (zàishuō) steht am Satzanfang und bringt noch einen Grund; 而且 verbindet zwei Aussagen; 还 (hái) und 又 stehen vor dem Verb."
+    },
+    {
+      "words": [
+        "陪|pei2",
+        "送|song4"
+      ],
+      "why": "送 bringt jemanden hin und geht dann (我送你回家); 陪 geht mit und bleibt dabei (我陪你去医院)."
+    },
+    {
+      "words": [
+        "内心|nei4 xin1",
+        "心里|xin1 li3"
+      ],
+      "why": "心里 ist alltäglich „im Herzen, innerlich“ (我心里很高兴); 内心 klingt gehoben und steht oft vor 的 (他的内心)."
+    },
+    {
+      "words": [
+        "愉快|yu2 kuai4",
+        "开心|kai1 xin1"
+      ],
+      "why": "开心 heißt im Gespräch „froh, gut gelaunt“ (我今天很开心); 愉快 sagt man über eine angenehme Zeit (愉快的周末)."
+    },
+    {
+      "words": [
+        "感觉|gan3 jue2",
+        "觉得|jue2 de5"
+      ],
+      "why": "觉得 heißt vor allem „finden, meinen“ (我觉得很好); 感觉 heißt „fühlen“ und ist auch ein Nomen: „das Gefühl“."
+    },
+    {
+      "words": [
+        "感觉|gan3 jue2",
+        "心|xin1"
+      ],
+      "why": "心 ist das Herz, auch als Ort der Gefühle (我的心); 感觉 heißt „fühlen“ und „das Gefühl“, das man von etwas hat."
+    },
+    {
+      "words": [
+        "心|xin1",
+        "中间|zhong1 jian1",
+        "中|zhong1"
+      ],
+      "why": "中间 und 中 (zhōng) heißen „Mitte, zwischen“ als Ortsangabe (两个人中间); 心 heißt „Mitte“ nur in festen Wörtern."
+    },
+    {
+      "words": [
+        "爱情|ai4 qing2",
+        "爱|ai4"
+      ],
+      "why": "爱 heißt „lieben“ und die Liebe allgemein, auch zu Eltern und Heimat; 爱情 nur die Liebe zwischen zwei Menschen."
+    },
+    {
+      "words": [
+        "真正|zhen1 zheng4",
+        "真|zhen1",
+        "可|ke3"
+      ],
+      "why": "真 steht vor Adjektiven (真好); 真正 vor Nomen: „echt, wahr“ (真正的朋友); 可 heißt „aber“ und betont im Gespräch."
+    },
+    {
+      "words": [
+        "弄|nong4",
+        "做|zuo4",
+        "办|ban4",
+        "完成|wan2 cheng2",
+        "干|gan4",
+        "办理|ban4 li3"
+      ],
+      "why": "弄 ist umgangssprachlich und steht für fast jedes Tun, oft mit Ergebnis: 弄坏 „kaputt machen“, 弄好 „hinkriegen“. Für bestimmte Tätigkeiten nimmt man das genaue Verb (做饭, 办签证)."
+    },
+    {
+      "words": [
+        "拍|pai1",
+        "敲|qiao1"
+      ],
+      "why": "敲 heißt mit dem Finger oder einem Gegenstand klopfen (敲门); 拍 mit der flachen Hand schlagen oder klatschen, außerdem fotografieren (拍照)."
+    },
+    {
+      "words": [
+        "整|zheng3",
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4",
+        "刚|gang1"
+      ],
+      "why": "整 heißt „genau“ nur bei vollen Uhrzeiten und Beträgen (十点整, 一百块整), sonst „ganz“ (一整天). 准确 und 仔细 sagen, wie genau etwas ist oder gemacht wird; 刚 heißt „gerade eben“."
+    },
+    {
+      "words": [
+        "响|xiang3",
+        "按照|an4 zhao4",
+        "根据|gen1 ju4"
+      ],
+      "why": "响 heißt „laut“ im Sinn von tönend, klingelnd (电话响了); 按照 und 根据 heißen „laut“ im Sinn von „gemäß“ (根据天气预报)."
+    },
+    {
+      "words": [
+        "响|xiang3",
+        "声音|sheng1 yin1",
+        "声|sheng1"
+      ],
+      "why": "响 ist meist ein Verb: klingeln, tönen (手机响了); 声音 und 声 sind das Geräusch oder die Stimme selbst."
+    },
+    {
+      "words": [
+        "房租|fang2 zu1",
+        "租|zu1"
+      ],
+      "why": "租 ist meist das Verb „mieten“ (租房子); die Miete als Betrag heißt 房租 (房租是六千块)."
+    },
+    {
+      "words": [
+        "倍|bei4",
+        "次|ci4",
+        "回|hui2",
+        "遍|bian4"
+      ],
+      "why": "倍 heißt „-mal so viel“, ein Vielfaches (两倍 „doppelt so viel“); 次, 回 und 遍 zählen, wie oft etwas geschieht."
+    },
+    {
+      "words": [
+        "底下|di3 xia5",
+        "下|xia4",
+        "下面|xia4 mian4"
+      ],
+      "why": "Nach einem Nomen sind 底下 und 下面 oft austauschbar (沙发底下); 底下 klingt umgangssprachlicher und meint „direkt darunter“, 下面 heißt auch „folgend“. 下 ist die kurze Form (桌子下)."
+    },
+    {
+      "words": [
+        "擦|ca1",
+        "打扫|da3 sao3",
+        "刷|shua1"
+      ],
+      "why": "擦 heißt mit einem Tuch wischen (擦窗户, 擦桌子); 打扫 heißt einen Raum sauber machen, 刷 mit einer Bürste putzen (刷牙)."
+    },
+    {
+      "words": [
+        "整理|zheng3 li3",
+        "整|zheng3"
+      ],
+      "why": "整 als Verb „ordnen“ ist selten; meist heißt es „ganz“ (一整天) oder „genau“ bei Uhrzeiten (十点整). Aufräumen heißt 整理."
+    },
+    {
+      "words": [
+        "卫生|wei4 sheng1",
+        "干净|gan1 jing4"
+      ],
+      "why": "干净 ist das Adjektiv „sauber“ (房间很干净); 卫生 ist die Sauberkeit, die Hygiene (打扫卫生, 厨房的卫生)."
+    },
+    {
+      "words": [
+        "整个|zheng3 ge4",
+        "整|zheng3"
+      ],
+      "why": "整个 steht vor einem Nomen: der, die, das ganze … (整个房子, 整个下午); 整 steht vor Zählwort oder Zeit (一整天) und heißt bei Uhrzeiten „genau“ (十点整)."
+    },
+    {
+      "words": [
+        "扔|reng1",
+        "丢|diu1"
+      ],
+      "why": "丢 heißt vor allem „verlieren“ (钱包丢了); 扔 heißt „werfen, wegwerfen“ (扔垃圾)."
+    },
+    {
+      "words": [
+        "正确|zheng4 que4",
+        "正|zheng4"
+      ],
+      "why": "正 heißt „gerade, genau“ und steht vor Verben oder in Wörtern (正在, 正好); 正确 heißt „richtig, korrekt“."
+    },
+    {
+      "words": [
+        "管|guan3",
+        "关心|guan1 xin1",
+        "照顾|zhao4 gu4"
+      ],
+      "why": "照顾 heißt „sich um jemanden kümmern, pflegen“; 关心 „sich für jemanden sorgen, an ihn denken“; 管 „für etwas zuständig sein, sich einmischen“ (什么都要管)."
+    },
+    {
+      "words": [
+        "将|jiang1",
+        "会|hui4",
+        "要|yao4"
+      ],
+      "why": "会 und 要 sagen im Alltag, was kommt (明天会下雨); 将 sagt dasselbe nur in geschriebenen Texten (小区将有新的规定) und steht dort auch für 把."
+    },
+    {
+      "words": [
+        "将|jiang1",
+        "变|bian4"
+      ],
+      "why": "变 heißt „werden“ im Sinn von „sich verändern“ (天变冷了); 将 heißt „werden“ als Zukunft in Texten."
+    },
+    {
+      "words": [
+        "由|you2",
+        "从|cong2"
+      ],
+      "why": "从 heißt „von, ab“ bei Ort und Zeit (从北京来); 由 sagt, durch wen etwas geschieht (由浩然安排)."
+    },
+    {
+      "words": [
+        "由|you2",
+        "经过|jing1 guo4"
+      ],
+      "why": "经过 heißt „vorbeikommen an, durch etwas hindurch“; 由 „durch jemanden“ (由阿姨负责)."
+    },
+    {
+      "words": [
+        "由于|you2 yu2",
+        "为|wei4"
+      ],
+      "why": "为 (wèi) heißt „für, wegen“ und steht vor einer Person (为你高兴); 由于 nennt einen Grund am Satzanfang (由于下雨)."
+    },
+    {
+      "words": [
+        "购物|gou4 wu4",
+        "买|mai3"
+      ],
+      "why": "买 heißt „kaufen“ und hat ein Ding dahinter (买水果); 购物 heißt „einkaufen (gehen)“ ohne Ding (去商场购物)."
+    },
+    {
+      "words": [
+        "缺|que1",
+        "差|cha4"
+      ],
+      "why": "差 heißt vor allem „schlecht, schwach“ (空气很差); 缺 heißt „fehlen, nicht genug haben“ (家里缺什么)."
+    },
+    {
+      "words": [
+        "自然|zi4 ran2",
+        "当然|dang1 ran2"
+      ],
+      "why": "当然 heißt „natürlich, selbstverständlich“ (当然可以); 自然 ist die Natur und „natürlich, ungezwungen“ (说话很自然)."
+    },
+    {
+      "words": [
+        "土|tu3",
+        "地球|di4 qiu2",
+        "地|di4"
+      ],
+      "why": "地球 ist der Planet Erde; 地 (dì) der Boden, auf dem man steht; 土 die lockere Erde, in der Pflanzen wachsen (手上都是土)."
+    },
+    {
+      "words": [
+        "下降|xia4 jiang4",
+        "降落|jiang4 luo4"
+      ],
+      "why": "降落 heißt „landen“ (飞机降落了); 下降 „sinken, zurückgehen“ bei Zahlen und Werten (气温下降了)."
+    },
+    {
+      "words": [
+        "下降|xia4 jiang4",
+        "回去|hui2 qu4"
+      ],
+      "why": "回去 heißt „zurückgehen“ an einen Ort; 下降 „zurückgehen, sinken“ bei Zahlen und Werten (污染下降了)."
+    },
+    {
+      "words": [
+        "好处|hao3 chu4",
+        "优点|you1 dian3"
+      ],
+      "why": "优点 ist eine gute Eigenschaft von jemandem oder etwas; 好处 der Nutzen, den etwas bringt (对身体有好处)."
+    },
+    {
+      "words": [
+        "坏处|huai4 chu4",
+        "缺点|que1 dian3"
+      ],
+      "why": "缺点 ist eine schwache Seite von jemandem oder etwas; 坏处 der Schaden, den etwas bringt (塑料袋有很多坏处)."
+    },
+    {
+      "words": [
+        "管|guan3",
+        "管理|guan3 li3"
+      ],
+      "why": "管理 heißt „leiten, verwalten“ (管理工厂); 管 „zuständig sein, sich kümmern, sich einmischen“ (你别管我)."
+    },
+    {
+      "words": [
+        "空气|kong1 qi4",
+        "气|qi4"
+      ],
+      "why": "气 heißt „Gas, Atem“ und im Gespräch auch „ärgern“; 空气 ist die Luft um uns (空气很好)."
+    },
+    {
+      "words": [
+        "海洋|hai3 yang2",
+        "海|hai3"
+      ],
+      "why": "海 ist das Alltagswort für das Meer; 海洋 klingt sachlicher und meint die Meere und Ozeane der Erde."
+    },
+    {
+      "words": [
+        "因此|yin1 ci3",
+        "所以|suo3 yi3"
+      ],
+      "why": "所以 ist das Alltagswort für „deshalb“; 因此 klingt förmlicher, oft in Texten und nach 由于."
+    },
+    {
+      "words": [
+        "另|ling4",
+        "另外|ling4 wai4"
+      ],
+      "why": "另 steht nur vor einem Verb oder vor 一 + Zählwort (另一个人); 另外 heißt auch „außerdem“ und steht dann am Satzanfang."
+    },
+    {
+      "words": [
+        "广播|guang3 bo1",
+        "播放|bo1 fang4"
+      ],
+      "why": "广播 ist der Rundfunk oder eine Durchsage (听广播); 播放 heißt „abspielen“, etwa ein Video oder ein Lied (播放视频)."
+    },
+    {
+      "words": [
+        "广播|guang3 bo1",
+        "发送|fa1 song4"
+      ],
+      "why": "发送 heißt „abschicken“, etwa eine Nachricht (发送消息); 广播 heißt „im Radio senden“ und „der Rundfunk“."
+    },
+    {
+      "words": [
+        "提|ti2",
+        "提到|ti2 dao4"
+      ],
+      "why": "提 heißt vor allem „in der Hand tragen“ (提东西) und „ansprechen“; 提到 heißt „erwähnen“ (他提到了你)."
+    },
+    {
+      "words": [
+        "闻|wen2",
+        "收听|shou1 ting1"
+      ],
+      "why": "闻 heißt „riechen“; 收听 heißt „Radio oder einen Podcast hören“ und klingt geschrieben (收听节目)."
+    },
+    {
+      "words": [
+        "却|que4",
+        "而|er2"
+      ],
+      "why": "却 steht hinter dem Subjekt direkt vor dem Verb (他却不来); 而 verbindet zwei Teile und steht vor dem zweiten Subjekt."
+    },
+    {
+      "words": [
+        "却|que4",
+        "然而|ran2 er2"
+      ],
+      "why": "却 steht hinter dem Subjekt direkt vor dem Verb; 然而 steht am Anfang des zweiten Satzes und klingt geschrieben."
+    },
+    {
+      "words": [
+        "不过|bu2 guo4",
+        "而|er2"
+      ],
+      "why": "不过 heißt „aber, nur“ und klingt locker; 而 verbindet zwei Teile, oft als „während“, und klingt geschrieben."
+    },
+    {
+      "words": [
+        "不过|bu2 guo4",
+        "然而|ran2 er2"
+      ],
+      "why": "不过 ist ein weiches „aber, nur“, vor allem im Gespräch; 然而 ist ein geschriebenes „jedoch“, etwa in der Zeitung."
+    },
+    {
+      "words": [
+        "普遍|pu3 bian4",
+        "流行|liu2 xing2"
+      ],
+      "why": "普遍 heißt „allgemein, weit verbreitet“ als Tatsache (很普遍); 流行 heißt „in Mode, gerade beliebt“ (现在很流行)."
+    },
+    {
+      "words": [
+        "信息|xin4 xi1",
+        "消息|xiao1 xi5"
+      ],
+      "why": "消息 ist eine Nachricht, die man bekommt oder schickt, auch eine Neuigkeit (好消息); 信息 heißt „Information, Daten“."
+    },
+    {
+      "words": [
+        "既|ji4",
+        "既然|ji4 ran2"
+      ],
+      "why": "既然 heißt „da nun einmal“ und nennt, was schon feststeht; 既 steht vor allem in 既…又… „sowohl … als auch“."
+    },
+    {
+      "words": [
+        "回复|hui2 fu4",
+        "回|hui2",
+        "回答|hui2 da2",
+        "答应|da1 ying5"
+      ],
+      "why": "回答 antwortet auf eine Frage; 回复 und 回 antworten auf eine Nachricht oder einen Brief (回复消息); 答应 heißt „zusagen“."
+    },
+    {
+      "words": [
+        "建议|jian4 yi4",
+        "意见|yi4 jian4",
+        "看法|kan4 fa3"
+      ],
+      "why": "看法 ist die Meinung zu etwas; 意见 auch eine Anmerkung oder Kritik; 建议 ist ein Vorschlag, was man tun soll."
+    },
+    {
+      "words": [
+        "再说|zai4 shuo1",
+        "另外|ling4 wai4",
+        "此外|ci3 wai4",
+        "并|bing4",
+        "而且|er2 qie3",
+        "又|you4",
+        "还|hai2"
+      ],
+      "why": "另外 und 此外 (geschrieben) stehen am Satzanfang: „außerdem“; 再说 bringt noch einen Grund; 而且, 又 und 还 (hái) stehen im Satz; 并 verbindet zwei Verben."
+    },
+    {
+      "words": [
+        "另外|ling4 wai4",
+        "别|bie2",
+        "别人|bie2 ren2",
+        "其他|qi2 ta1"
+      ],
+      "why": "另外 vor 一 und Zählwort heißt „ein anderer“ (另外一家公司); 其他 steht vor Nomen: „andere“; 别人 sind „die anderen Leute“; 别 heißt meist „nicht!“."
+    },
+    {
+      "words": [
+        "并|bing4",
+        "而|er2",
+        "与|yu3",
+        "和|he2",
+        "跟|gen1"
+      ],
+      "why": "和, 跟 und 与 (geschrieben) verbinden Nomen: A 和 B; 并 verbindet zwei Handlungen; 而 stellt zwei Teile gegenüber: „während“."
+    },
+    {
+      "words": [
+        "而|er2",
+        "然而|ran2 er2",
+        "但是|dan4 shi4",
+        "但|dan4",
+        "可是|ke3 shi4",
+        "可|ke3"
+      ],
+      "why": "但是, 但, 可是 und 可 sind das „aber“ im Alltag; 然而 ist ein geschriebenes „jedoch“ am Satzanfang; 而 stellt zwei Teile gegenüber: „während“."
+    },
+    {
+      "words": [
+        "忽然|hu1 ran2",
+        "突然|tu1 ran2"
+      ],
+      "why": "突然 kann auch Adjektiv sein (很突然); 忽然 steht nur vor dem Verb (他忽然笑了). Beide heißen „plötzlich“."
+    },
+    {
+      "words": [
+        "竟然|jing4 ran2",
+        "其实|qi2 shi2"
+      ],
+      "why": "其实 heißt „eigentlich, in Wahrheit“ und stellt etwas richtig; 竟然 zeigt Staunen: „doch tatsächlich“."
+    },
+    {
+      "words": [
+        "播放|bo1 fang4",
+        "发送|fa1 song4",
+        "放|fang4",
+        "发|fa1"
+      ],
+      "why": "播放 heißt „abspielen“ (播放视频), 放 auch „hinlegen“; 发 und 发送 heißen „schicken“, 发送 vor allem Nachrichten."
+    },
+    {
+      "words": [
+        "转发|zhuan3 fa1",
+        "分|fen1"
+      ],
+      "why": "转发 heißt „weiterleiten, im Netz teilen“ (转发视频); 分 heißt „aufteilen“ und ist Zählwort für Minuten und Punkte."
+    },
+    {
+      "words": [
+        "超过|chao1 guo4",
+        "越|yue4"
+      ],
+      "why": "超过 heißt „mehr als, übertreffen“ (超过十万); 越 steht fast nur in 越来越 und 越…越… „je … desto“."
+    },
+    {
+      "words": [
+        "于是|yu2 shi4",
+        "所以|suo3 yi3"
+      ],
+      "why": "所以 nennt die Folge eines Grundes: „deshalb“; 于是 erzählt, was danach geschah: „daraufhin“."
+    },
+    {
+      "words": [
+        "收听|shou1 ting1",
+        "听|ting1",
+        "听见|ting1 jian4"
+      ],
+      "why": "听 heißt „hören, zuhören“, 听见 „hören, wahrnehmen“; 收听 sagt man bei Radio und Podcast, eher geschrieben."
+    },
+    {
+      "words": [
+        "出现|chu1 xian4",
+        "出|chu1"
+      ],
+      "why": "出 heißt „hinausgehen“ (出门); 出现 heißt „erscheinen, auftauchen“."
+    },
+    {
+      "words": [
+        "加上|jia1 shang4",
+        "加|jia1"
+      ],
+      "why": "加 heißt „hinzufügen, plus“ (三加二); 加上 heißt „dazu kommt“ und steht vor einem weiteren Grund."
+    },
+    {
+      "words": [
+        "接受|jie1 shou4",
+        "接|jie1",
+        "收|shou1"
+      ],
+      "why": "接 heißt „abholen, entgegennehmen“ (接电话); 收 „bekommen“ (收到); 接受 „annehmen“, etwa einen Rat oder ein Angebot."
+    },
+    {
+      "words": [
+        "文章|wen2 zhang1",
+        "篇|pian1"
+      ],
+      "why": "篇 ist das Zählwort für Texte (一篇文章); 文章 ist der Text selbst: Artikel oder Aufsatz."
+    },
+    {
+      "words": [
+        "吸引|xi1 yin3",
+        "穿|chuan1"
+      ],
+      "why": "穿 heißt „Kleidung anziehen“; 吸引 heißt „anziehen“ im Sinne von „reizen, anlocken“."
+    },
+    {
+      "words": [
+        "线上|xian4 shang4",
+        "网上|wang3 shang5"
+      ],
+      "why": "网上 heißt „im Internet“; 线上 heißt „online“ als Gegenteil von 线下 „vor Ort“, etwa bei Treffen."
+    },
+    {
+      "words": [
+        "聚会|ju4 hui4",
+        "见|jian4",
+        "见面|jian4 mian4",
+        "晚会|wan3 hui4"
+      ],
+      "why": "见 und 见面 heißen „sich treffen“; 聚会 ist ein Treffen mit mehreren Leuten; 晚会 ein Abend mit Programm."
+    },
+    {
+      "words": [
+        "各|ge4",
+        "各位|ge4 wei4",
+        "大家|da4 jia1",
+        "每|mei3",
+        "都|dou1"
+      ],
+      "why": "大家 heißt „alle“, 都 steht vor dem Verb; 每 heißt „jeder“, 各 „jeder einzelne“, eher geschrieben; 各位 ist eine höfliche Anrede (各位听众)."
+    },
+    {
+      "words": [
+        "此|ci3",
+        "这|zhe4"
+      ],
+      "why": "这 heißt „dies“ im Alltag; 此 ist geschrieben und steht in festen Wendungen (此外)."
+    },
+    {
+      "words": [
+        "无论|wu2 lun4",
+        "不论|bu2 lun4",
+        "不管|bu4 guan3"
+      ],
+      "why": "不管 sagt man vor allem im Gespräch, 无论 und 不论 klingen geschriebener. Alle drei heißen „egal …“, danach folgt 都 oder 也."
+    },
+    {
+      "words": [
+        "实际|shi2 ji4",
+        "竟然|jing4 ran2"
+      ],
+      "why": "竟然 zeigt Staunen: „doch tatsächlich, wer hätte das gedacht“; 实际 heißt „in Wirklichkeit“ ohne Staunen (实际上)."
+    },
+    {
+      "words": [
+        "偶尔|ou3 er3",
+        "有时|you3 shi2"
+      ],
+      "why": "偶尔 heißt „ab und zu, selten“, seltener als 有时 oder 有时候 „manchmal“."
+    },
+    {
+      "words": [
+        "好好|hao3 hao3",
+        "好|hao3",
+        "不错|bu2 cuo4"
+      ],
+      "why": "好好 steht vor einem Verb und heißt „ordentlich, richtig“ (好好休息); 好 und 不错 sagen, wie etwas ist."
+    },
+    {
+      "words": [
+        "基础|ji1 chu3",
+        "根据|gen1 ju4"
+      ],
+      "why": "基础 ist die Grundlage, das Fundament (基础很好); 根据 heißt „gemäß, nach“ (根据天气预报) oder „Grund, Beleg“."
+    },
+    {
+      "words": [
+        "知识|zhi1 shi5",
+        "知道|zhi1 dao4",
+        "懂得|dong3 de5"
+      ],
+      "why": "知识 ist das Nomen „Wissen“ (电脑知识); 知道 und 懂得 sind Verben: etwas wissen, verstehen."
+    },
+    {
+      "words": [
+        "预习|yu4 xi2",
+        "准备|zhun3 bei4"
+      ],
+      "why": "预习 heißt nur: Unterrichtsstoff vorher lernen (预习明天的课); 准备 heißt allgemein „vorbereiten“."
+    },
+    {
+      "words": [
+        "答案|da2 an4",
+        "回答|hui2 da2"
+      ],
+      "why": "答案 ist die Lösung einer Aufgabe (看后面的答案); 回答 heißt „antworten“ oder „Antwort“ im Gespräch."
+    },
+    {
+      "words": [
+        "答|da2",
+        "回答|hui2 da2",
+        "回|hui2"
+      ],
+      "why": "答 ist kurz und steht meist in festen Verbindungen (一边听一边答); 回答 ist das übliche „antworten“; 回 antwortet auf Nachrichten (回信息)."
+    },
+    {
+      "words": [
+        "重新|chong2 xin1",
+        "再次|zai4 ci4",
+        "再|zai4",
+        "又|you4"
+      ],
+      "why": "再 sagt „noch einmal“ für Künftiges (明天再来), 又 für Geschehenes (他又来了). 重新 heißt „von vorn“, 再次 ist förmlich."
+    },
+    {
+      "words": [
+        "重|chong2",
+        "复习|fu4 xi2"
+      ],
+      "why": "复习 heißt Lernstoff wiederholen (复习语法); 重 (chóng) steht vor einem Verb: etwas noch einmal tun (重写)."
+    },
+    {
+      "words": [
+        "往往|wang3 wang3",
+        "经常|jing1 chang2",
+        "常|chang2",
+        "常常|chang2 chang2"
+      ],
+      "why": "往往 sagt, was unter bestimmten Umständen meistens so ist (题越长，往往越难); 常常 und 经常 heißen nur „oft“, auch für Pläne."
+    },
+    {
+      "words": [
+        "恐怕|kong3 pa4",
+        "大概|da4 gai4",
+        "怕|pa4"
+      ],
+      "why": "恐怕 vermutet etwas Unangenehmes (恐怕来不及了); 大概 vermutet neutral; 怕 ist das Verb „Angst haben“."
+    },
+    {
+      "words": [
+        "也许|ye3 xu3",
+        "可能|ke3 neng2",
+        "或者|huo4 zhe3"
+      ],
+      "why": "也许 heißt nur „vielleicht“; 可能 auch „möglich“ (有可能). 或者 heißt „oder“ bei Möglichkeiten (八月或者九月)."
+    },
+    {
+      "words": [
+        "想法|xiang3 fa3",
+        "意思|yi4 si5"
+      ],
+      "why": "想法 ist ein Gedanke, eine Idee, die jemand hat; 意思 ist die Bedeutung von etwas (这个字是什么意思)."
+    },
+    {
+      "words": [
+        "轻松|qing1 song1",
+        "容易|rong2 yi4"
+      ],
+      "why": "轻松 heißt „entspannt, ohne Druck“ (工作很轻松); 容易 heißt „einfach, nicht schwer“ (这个题很容易)."
+    },
+    {
+      "words": [
+        "有趣|you3 qu4",
+        "有意思|you3 yi4 si5",
+        "好玩儿|hao3 wan2 r5"
+      ],
+      "why": "有趣 und 有意思 heißen „interessant, unterhaltsam“, 有趣 klingt etwas geschriebener. 好玩儿 sagt man über Dinge und Orte, die Spaß machen."
+    },
+    {
+      "words": [
+        "轻|qing1",
+        "轻松|qing1 song1"
+      ],
+      "why": "轻 heißt „leicht“ an Gewicht (箱子很轻); 轻松 heißt „leicht“ im Sinn von entspannt, mühelos (工作很轻松)."
+    },
+    {
+      "words": [
+        "难道|nan2 dao4",
+        "大约|da4 yue1",
+        "左右|zuo3 you4"
+      ],
+      "why": "大约 und 左右 heißen „etwa“ bei Zahlen (大约一个小时); 难道 ist das „etwa“ einer rhetorischen Frage (难道你想放弃吗？)."
+    },
+    {
+      "words": [
+        "自信|zi4 xin4",
+        "信心|xin4 xin1"
+      ],
+      "why": "自信 heißt meist „selbstbewusst“ (她很自信); 信心 ist das Nomen „Zuversicht“ (有信心, 没有信心)."
+    },
+    {
+      "words": [
+        "想法|xiang3 fa3",
+        "主意|zhu3 yi5",
+        "意见|yi4 jian4",
+        "看法|kan4 fa3"
+      ],
+      "why": "想法 ist allgemein ein Gedanke; 主意 ein Einfall, was man tun kann (好主意); 看法 die Meinung über etwas; 意见 auch Einwand, Kritik."
+    },
+    {
+      "words": [
+        "说法|shuo1 fa3",
+        "看法|kan4 fa3"
+      ],
+      "why": "说法 ist, wie man etwas sagt, eine Ausdrucksweise oder Darstellung; 看法 ist die eigene Meinung über etwas."
+    },
+    {
+      "words": [
+        "答|da2",
+        "答应|da1 ying5",
+        "回复|hui2 fu4"
+      ],
+      "why": "答 heißt „antworten“ auf eine Frage (一边听一边答); 答应 heißt „zusagen“; 回复 antwortet schriftlich auf Nachrichten."
+    },
+    {
+      "words": [
+        "效果|xiao4 guo3",
+        "作用|zuo4 yong4"
+      ],
+      "why": "效果 ist die Wirkung, die man sieht (效果很好); 作用 die Funktion oder Rolle, die etwas hat (起到作用)."
+    },
+    {
+      "words": [
+        "作文|zuo4 wen2",
+        "文章|wen2 zhang1"
+      ],
+      "why": "作文 ist ein Aufsatz, den Schüler oder Prüflinge schreiben; 文章 ist jeder Artikel oder Text (一篇中文文章)."
+    },
+    {
+      "words": [
+        "阅读|yue4 du2",
+        "看|kan4",
+        "读|du2",
+        "读书|du2 shu1"
+      ],
+      "why": "阅读 ist förmlich und meint Lesen als Tätigkeit oder Prüfungsteil (考阅读); im Alltag sagt man 看书. 读 heißt auch „laut lesen“, 读书 auch „studieren“."
+    },
+    {
+      "words": [
+        "查看|cha2 kan4",
+        "查|cha2"
+      ],
+      "why": "查 heißt „nachschlagen, prüfen“ (查词典); 查看 heißt „genau nachsehen, sich ansehen“, etwa im Netz oder auf einer Liste (查看地址)."
+    },
+    {
+      "words": [
+        "准|zhun3",
+        "允许|yun3 xu3",
+        "让|rang4"
+      ],
+      "why": "允许 heißt „erlauben“ und klingt sachlich; 准 steht so vor allem in Regeln und Verboten (不准用手机); 让 heißt auch „lassen“."
+    },
+    {
+      "words": [
+        "准|zhun3",
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4",
+        "刚|gang1",
+        "整|zheng3"
+      ],
+      "why": "准 heißt „genau, stimmt“ bei Uhren und Angaben (手表很准); 准确 heißt „präzise“; 仔细 „sorgfältig“; 刚 „gerade eben“; 整 „genau, voll“ bei Uhrzeiten (八点整)."
+    },
+    {
+      "words": [
+        "肯定|ken3 ding4",
+        "一定|yi2 ding4",
+        "安全|an1 quan2"
+      ],
+      "why": "一定 heißt „bestimmt, unbedingt“, auch als Bitte (你一定要来); 肯定 heißt „ganz sicher“ als eigene Überzeugung; 安全 heißt „sicher“ im Sinn von „ohne Gefahr“."
+    },
+    {
+      "words": [
+        "说不定|shuo1 bu5 ding4",
+        "也许|ye3 xu3",
+        "可能|ke3 neng2",
+        "或者|huo4 zhe3"
+      ],
+      "why": "也许 und 说不定 heißen „vielleicht“, 说不定 klingt mündlicher; 可能 heißt auch „möglich“ (不可能); 或者 heißt vor allem „oder“ in Aussagesätzen."
+    },
+    {
+      "words": [
+        "冷静|leng3 jing4",
+        "安静|an1 jing4"
+      ],
+      "why": "安静 heißt „still, leise“, etwa ein ruhiger Ort (这里很安静); 冷静 heißt „gelassen, mit kühlem Kopf“ (要冷静)."
+    },
+    {
+      "words": [
+        "稍微|shao1 wei1",
+        "稍|shao1",
+        "一点儿|yi4 dian3 r5",
+        "有点儿|you3 dian3 r5"
+      ],
+      "why": "稍微 und kurz 稍 stehen vor Verb oder Adjektiv, danach meist 一点儿 oder 一下; 有点儿 steht vor Unangenehmem (有点儿累); 一点儿 steht dahinter."
+    },
+    {
+      "words": [
+        "迟|chi2",
+        "晚|wan3"
+      ],
+      "why": "晚 ist das Alltagswort: „spät“ und „Abend“; 迟 heißt nur „spät, verspätet“ und steht vor allem in 迟到 und festen Wendungen (来迟了)."
+    },
+    {
+      "words": [
+        "入|ru4",
+        "进入|jin4 ru4",
+        "进|jin4"
+      ],
+      "why": "进 ist das Alltagswort (进门); 进入 klingt sachlicher, auch übertragen (进入大学); 入 steht allein fast nur auf Schildern und in festen Wörtern (入口)."
+    },
+    {
+      "words": [
+        "十分|shi2 fen1",
+        "很|hen3",
+        "非常|fei1 chang2",
+        "太|tai4",
+        "挺|ting3",
+        "极|ji2",
+        "好|hao3"
+      ],
+      "why": "很 ist das neutrale „sehr“; 非常 und 十分 (gehobener) sind stärker; 挺 ist „ziemlich“; 太 heißt „zu“ oder steht im Ausruf; 好 und 极 (好极了) eher im Ausruf."
+    },
+    {
+      "words": [
+        "尤其|you2 qi2",
+        "特别|te4 bie2"
+      ],
+      "why": "特别 heißt „besonders“ und als Adjektiv „eigen, anders“ (很特别); 尤其 hebt einen Teil aus einer Menge hervor: „vor allem“ (尤其是听力)."
+    },
+    {
+      "words": [
+        "多么|duo1 me5",
+        "多|duo1",
+        "怎么|zen3 me5",
+        "怎么样|zen3 me5 yang4",
+        "怎样|zen3 yang4",
+        "像|xiang4"
+      ],
+      "why": "怎么, 怎样 und 怎么样 fragen „wie?“; 多 fragt nach dem Maß (多大？); 像 heißt „wie, ähnlich“ im Vergleich; 多么 steht im Ausruf: „wie sehr!“ (多么美！)."
+    },
+    {
+      "words": [
+        "究竟|jiu1 jing4",
+        "到底|dao4 di3",
+        "其实|qi2 shi2"
+      ],
+      "why": "到底 und 究竟 (gehobener) stehen in Fragen: „denn nun“ (到底怎么样？); 其实 steht in Aussagen und stellt etwas richtig: „in Wahrheit“."
+    },
+    {
+      "words": [
+        "到底|dao4 di3",
+        "结果|jie2 guo3",
+        "终于|zhong1 yu2",
+        "最后|zui4 hou4"
+      ],
+      "why": "终于 heißt „endlich“ nach langem Warten; 最后 „zuletzt“ in einer Reihe; 结果 „am Ende“ mit dem Ausgang einer Sache; 到底 steht vor allem in Fragen: „denn nun“."
+    },
+    {
+      "words": [
+        "结果|jie2 guo3",
+        "成绩|cheng2 ji4"
+      ],
+      "why": "成绩 sind Noten und Leistungen (考试成绩); 结果 ist das Ergebnis oder der Ausgang einer Sache, im Satz auch „am Ende“."
+    },
+    {
+      "words": [
+        "确实|que4 shi2",
+        "实在|shi2 zai4",
+        "真|zhen1",
+        "可|ke3"
+      ],
+      "why": "真 ist das Alltagswort; 确实 bestätigt eine Tatsache: „in der Tat“ (确实很难); 实在 verstärkt ein Gefühl: „wirklich, einfach“ (实在太累了); 可 heißt meist „aber“."
+    },
+    {
+      "words": [
+        "确实|que4 shi2",
+        "其实|qi2 shi2",
+        "实际|shi2 ji4",
+        "竟然|jing4 ran2"
+      ],
+      "why": "其实 stellt etwas richtig: „eigentlich“; 实际 heißt „in Wirklichkeit, praktisch“; 竟然 zeigt Staunen; 确实 bestätigt, was man schon dachte: „in der Tat“."
+    },
+    {
+      "words": [
+        "真正|zhen1 zheng4",
+        "确实|que4 shi2",
+        "实在|shi2 zai4"
+      ],
+      "why": "真正 steht vor Nomen: „echt, wahr“ (真正的朋友); 确实 und 实在 stehen vor Verb oder Adjektiv: „in der Tat“ und „wirklich, einfach“."
+    },
+    {
+      "words": [
+        "诚实|cheng2 shi2",
+        "实在|shi2 zai4"
+      ],
+      "why": "诚实 heißt „ehrlich“ als Eigenschaft eines Menschen (他很诚实); 实在 heißt meist „wirklich“ vor Adjektiven, als Adjektiv „bodenständig“."
+    },
+    {
+      "words": [
+        "完全|wan2 quan2",
+        "整个|zheng3 ge4",
+        "整|zheng3"
+      ],
+      "why": "完全 steht vor Verb oder Adjektiv: „völlig“ (完全忘了); 整个 steht vor Nomen: „der ganze“ (整个上午); 整 steht in festen Verbindungen (整天)."
+    },
+    {
+      "words": [
+        "通过|tong1 guo4",
+        "经过|jing1 guo4",
+        "由|you2"
+      ],
+      "why": "通过 heißt „bestehen“ (Prüfung) und „mittels“; 经过 heißt „vorbeikommen“ und „nach, durch (einen Verlauf)“; 由 nennt, wer etwas tut: „von“."
+    },
+    {
+      "words": [
+        "等到|deng3 dao4",
+        "一|yi1"
+      ],
+      "why": "等到 heißt „sobald, wenn (nach einigem Warten)“ (等到成绩出来); 一 heißt „sobald“ nur in 一…就…."
+    },
+    {
+      "words": [
+        "达到|da2 dao4",
+        "取得|qu3 de2",
+        "着|zhao2"
+      ],
+      "why": "达到 erreicht ein Ziel oder eine Grenze (达到要求); 取得 erzielt ein Ergebnis (取得好成绩); 着 (zháo) steht nur hinter Verben: Ziel erreicht."
+    },
+    {
+      "words": [
+        "祝|zhu4",
+        "希望|xi1 wang4"
+      ],
+      "why": "希望 heißt „hoffen“, für sich oder andere; 祝 heißt „wünschen“ als Gruß an jemanden (祝你生日快乐)."
+    },
+    {
+      "words": [
+        "感动|gan3 dong4",
+        "激动|ji1 dong4",
+        "动|dong4"
+      ],
+      "why": "动 heißt „sich bewegen“ (别动); 感动 heißt „rühren, gerührt“ durch die Güte oder Mühe anderer; 激动 heißt „aufgeregt“ vor Freude oder Ärger."
+    },
+    {
+      "words": [
+        "获得|huo4 de2",
+        "获取|huo4 qu3",
+        "赢得|ying2 de2"
+      ],
+      "why": "获得 heißt „bekommen, erhalten“, etwa einen Preis oder ein Stipendium; 获取 „sich beschaffen“, vor allem Informationen; 赢得 „erringen“ durch eigene Leistung."
+    },
+    {
+      "words": [
+        "获得|huo4 de2",
+        "得到|de2 dao4",
+        "收到|shou1 dao4",
+        "收|shou1",
+        "得|de2",
+        "受到|shou4 dao4",
+        "受|shou4"
+      ],
+      "why": "得到 und 收到 (Post, Nachrichten) sind Alltagswörter; 获得 klingt gehoben (获得奖学金); 受到 und 受 stehen vor Lob, Hilfe oder Kritik; 得 (dé) und 收 meist in Wörtern."
+    },
+    {
+      "words": [
+        "庆祝|qing4 zhu4",
+        "过|guo4",
+        "过节|guo4 jie2"
+      ],
+      "why": "过 heißt „verbringen“, 过节 „ein Fest verbringen“, ganz alltäglich (过生日); 庆祝 heißt „feiern“, etwa einen Erfolg (庆祝一下)."
+    },
+    {
+      "words": [
+        "棒|bang4",
+        "厉害|li4 hai5"
+      ],
+      "why": "棒 heißt „super, klasse“ als Lob (太棒了); 厉害 heißt „krass, beeindruckend“, aber auch „heftig“, etwa bei Schmerzen."
+    },
+    {
+      "words": [
+        "猜|cai1",
+        "估计|gu1 ji4"
+      ],
+      "why": "估计 heißt „schätzen, vermuten“ nach Überlegung (估计要两个小时); 猜 heißt „raten“, oft ohne Grund (你猜！)."
+    },
+    {
+      "words": [
+        "表示|biao3 shi4",
+        "表现|biao3 xian4"
+      ],
+      "why": "表示 heißt „ausdrücken, zeigen“, etwa Dank (表示感谢); 表现 ist „Leistung, Verhalten“ oder „sich zeigen“ (表现得很好)."
+    },
+    {
+      "words": [
+        "家长|jia1 zhang3",
+        "父母|fu4 mu3"
+      ],
+      "why": "父母 sind die eigenen Eltern; 家长 sind Eltern in ihrer Rolle gegenüber Schule oder Uni, auch Erziehungsberechtigte."
+    },
+    {
+      "words": [
+        "继续|ji4 xu4",
+        "接着|jie1 zhe5",
+        "下去|xia4 qu4"
+      ],
+      "why": "继续 heißt „fortsetzen“ (继续学习); 接着 macht gleich im Anschluss weiter; 下去 steht hinter dem Verb: 说下去 „weiterreden“."
+    },
+    {
+      "words": [
+        "之后|zhi1 hou4",
+        "以后|yi3 hou4",
+        "然后|ran2 hou4",
+        "后来|hou4 lai2",
+        "接着|jie1 zhe5"
+      ],
+      "why": "以后 und 之后 (geschriebener) stehen hinter Zeit oder Handlung: 吃饭以后; 然后 und 接着 verbinden Schritte: „dann“; 后来 erzählt Vergangenes."
+    },
+    {
+      "words": [
+        "之后|zhi1 hou4",
+        "后|hou4",
+        "到|dao4",
+        "往|wang3",
+        "向|xiang4"
+      ],
+      "why": "往 und 向 heißen „nach“ als Richtung (往前走); 到 heißt „ankommen, bis“; 后 und 之后 (geschriebener) heißen „nach“ zeitlich: 毕业之后."
+    },
+    {
+      "words": [
+        "之前|zhi1 qian2",
+        "以前|yi3 qian2",
+        "前|qian2",
+        "前面|qian2 mian4",
+        "面前|mian4 qian2",
+        "先|xian1"
+      ],
+      "why": "以前 und 之前 (geschriebener) stehen hinter Zeit oder Handlung: 吃饭以前; 前, 前面 und 面前 sagen, wo etwas ist; 先 heißt „zuerst“."
+    },
+    {
+      "words": [
+        "定|ding4",
+        "规定|gui1 ding4"
+      ],
+      "why": "定 heißt „festlegen, feststehen“ im Alltag, etwa bei Terminen (时间定了); 规定 ist eine Vorschrift oder legt etwas durch Regeln fest."
+    },
+    {
+      "words": [
+        "举行|ju3 xing2",
+        "进行|jin4 xing2"
+      ],
+      "why": "举行 heißt „abhalten“: Eine Feier oder ein Treffen findet statt (举行晚会); 进行 heißt „durchführen“, etwa eine Untersuchung."
+    },
+    {
+      "words": [
+        "作品|zuo4 pin3",
+        "厂|chang3"
+      ],
+      "why": "厂 ist ein Werk im Sinn von Fabrik (工厂); 作品 ist das Werk eines Künstlers: ein Bild, ein Buch, ein Lied."
+    },
+    {
+      "words": [
+        "将要|jiang1 yao4",
+        "将|jiang1",
+        "要|yao4",
+        "会|hui4",
+        "变|bian4"
+      ],
+      "why": "将要 und 将 (geschrieben) kündigen Kommendes an, im Alltag 要…了; 会 sagt, was wohl geschieht; 变 heißt „sich ändern, werden zu“."
+    },
+    {
+      "words": [
+        "观众|guan1 zhong4",
+        "听众|ting1 zhong4"
+      ],
+      "why": "听众 hören zu, etwa beim Radio oder Podcast; 观众 schauen zu, etwa im Theater oder beim Fernsehen."
+    },
+    {
+      "words": [
+        "演出|yan3 chu1",
+        "出现|chu1 xian4"
+      ],
+      "why": "演出 ist ein Auftritt auf der Bühne, auch „die Vorstellung“; 出现 heißt „auftauchen, erscheinen“."
+    },
+    {
+      "words": [
+        "院长|yuan4 zhang3",
+        "长|zhang3"
+      ],
+      "why": "长 (zhǎng) steht als Nachsilbe für Leiter (校长); 院长 leitet ein Institut, ein Krankenhaus oder eine Fakultät."
+    },
+    {
+      "words": [
+        "教授|jiao4 shou4",
+        "教|jiao1"
+      ],
+      "why": "教 (jiāo) heißt „lehren, beibringen“ im Alltag; 教授 ist vor allem der Professor oder die Professorin."
+    },
+    {
+      "words": [
+        "样子|yang4 zi5",
+        "种|zhong3",
+        "长|zhang3"
+      ],
+      "why": "样子 ist das Aussehen oder die Art, wie jemand ist; 种 ist eine Sorte (这种); 长 (zhǎng) heißt „aussehen“ als Verb: 长得高."
+    },
+    {
+      "words": [
+        "留|liu2",
+        "待|dai1",
+        "留下|liu2 xia5"
+      ],
+      "why": "待 (dāi) heißt „sich aufhalten“; 留 heißt „bleiben“, auch „übrig lassen“ (给他留一点儿); 留下 heißt „zurücklassen“ oder „hierbleiben“."
+    },
+    {
+      "words": [
+        "演|yan3",
+        "弹|tan2",
+        "玩|wan2",
+        "打|da3"
+      ],
+      "why": "玩 heißt „spielen, Spaß haben“; 打 spielt Ballspiele (打篮球); 弹 spielt ein Instrument (弹钢琴); 演 spielt eine Rolle."
+    },
+    {
+      "words": [
+        "演|yan3",
+        "表演|biao3 yan3"
+      ],
+      "why": "表演 ist das übliche „aufführen, vorführen“ und auch „die Vorstellung“; 演 heißt vor allem „eine Rolle spielen“."
+    },
+    {
+      "words": [
+        "观看|guan1 kan4",
+        "看|kan4"
+      ],
+      "why": "看 heißt „sehen, anschauen“ im Alltag; 观看 klingt geschrieben und steht bei Aufführungen und Spielen (观看演出)."
+    },
+    {
+      "words": [
+        "动作|dong4 zuo4",
+        "运动|yun4 dong4"
+      ],
+      "why": "运动 ist Bewegung als Sport (做运动); 动作 ist eine einzelne Bewegung, etwa eines Schauspielers."
+    },
+    {
+      "words": [
+        "钢琴|gang1 qin2",
+        "琴|qin2"
+      ],
+      "why": "钢琴 ist das Klavier; 琴 ist jedes Saiteninstrument und steht für das Klavier in 弹琴 und 练琴."
+    },
+    {
+      "words": [
+        "演唱|yan3 chang4",
+        "唱|chang4"
+      ],
+      "why": "唱 heißt „singen“ im Alltag; 演唱 heißt „auf der Bühne vortragen“, etwa bei einem Konzert."
+    },
+    {
+      "words": [
+        "气温|qi4 wen1",
+        "温度|wen1 du4"
+      ],
+      "why": "气温 ist die Lufttemperatur draußen (今天气温很高); 温度 ist jede Temperatur, auch von Wasser oder im Zimmer."
+    },
+    {
+      "words": [
+        "凉|liang2",
+        "寒冷|han2 leng3",
+        "冷|leng3"
+      ],
+      "why": "冷 ist das übliche „kalt“; 凉 heißt „kühl“, angenehm oder nicht (水有点儿凉); 寒冷 heißt „eisig kalt“ und klingt geschrieben."
+    },
+    {
+      "words": [
+        "风景|feng1 jing3",
+        "景色|jing3 se4"
+      ],
+      "why": "风景 ist das übliche Wort für eine schöne Gegend (这儿的风景很美); 景色 betont den Anblick und steht oft in Texten."
+    },
+    {
+      "words": [
+        "美好|mei3 hao3",
+        "美丽|mei3 li4",
+        "好|hao3",
+        "好看|hao3 kan4",
+        "漂亮|piao4 liang5"
+      ],
+      "why": "漂亮, 好看 und 美丽 (geschrieben) beschreiben das Aussehen; 美好 ist „schön“ für Zeit, Leben und Wünsche (美好的生活); 好 heißt „gut“."
+    },
+    {
+      "words": [
+        "阳光|yang2 guang1",
+        "愉快|yu2 kuai4",
+        "快乐|kuai4 le4",
+        "开心|kai1 xin1"
+      ],
+      "why": "阳光 ist der Sonnenschein, von Menschen gesagt auch „sonnig, fröhlich“; 快乐, 开心 und 愉快 beschreiben die Stimmung."
+    },
+    {
+      "words": [
+        "由|you2",
+        "自|zi4",
+        "从|cong2"
+      ],
+      "why": "从 ist das übliche „von, seit“; 自 klingt geschrieben (自七月起); 由 heißt „durch“ (wer etwas tut) oder „von … aus“."
+    },
+    {
+      "words": [
+        "自|zi4",
+        "自己|zi4 ji3"
+      ],
+      "why": "自己 ist das Wort für „selbst“ (我自己做); 自 heißt „selbst“ nur in festen Wörtern wie 自学, allein meist „von, seit“."
+    },
+    {
+      "words": [
+        "省|sheng3",
+        "节约|jie2 yue1"
+      ],
+      "why": "省 heißt „sparen“ im Alltag (省钱) und ist auch die Provinz (云南省); 节约 klingt förmlicher: 节约用水."
+    },
+    {
+      "words": [
+        "自然|zi4 ran2",
+        "大自然|da4 zi4 ran2"
+      ],
+      "why": "大自然 ist nur die Natur draußen (我喜欢大自然); 自然 ist auch „natürlich, selbstverständlich“."
+    },
+    {
+      "words": [
+        "停|ting2",
+        "停车|ting2 che1"
+      ],
+      "why": "停 heißt „anhalten, aufhören“ für alles (雨停了); 停车 heißt „ein Fahrzeug anhalten, parken“."
+    },
+    {
+      "words": [
+        "度假|du4 jia4",
+        "休假|xiu1 jia4"
+      ],
+      "why": "休假 heißt „frei nehmen“ von der Arbeit (休假十天); 度假 heißt „die Ferien irgendwo verbringen“ (在海边度假)."
+    },
+    {
+      "words": [
+        "旅行|lv3 xing2",
+        "旅游|lv3 you2",
+        "游|you2"
+      ],
+      "why": "旅游 heißt reisen, um etwas anzusehen, als Tourist; 旅行 heißt allgemein „reisen, unterwegs sein“; 游 steht in festen Wörtern."
+    },
+    {
+      "words": [
+        "南部|nan2 bu4",
+        "南|nan2",
+        "南方|nan2 fang1"
+      ],
+      "why": "南 ist die Himmelsrichtung; 南方 meint oft Südchina; 南部 ist der südliche Teil eines Landes oder einer Provinz (德国南部)."
+    },
+    {
+      "words": [
+        "西部|xi1 bu4",
+        "西|xi1",
+        "西方|xi1 fang1"
+      ],
+      "why": "西 ist die Himmelsrichtung; 西方 meint oft die westlichen Länder; 西部 ist der westliche Teil eines Landes (中国西部)."
+    },
+    {
+      "words": [
+        "出行|chu1 xing2",
+        "出去|chu1 qu4"
+      ],
+      "why": "出去 heißt „hinausgehen“ (出去玩儿); 出行 klingt förmlich und heißt „unterwegs sein, verreisen“, etwa in Nachrichten."
+    },
+    {
+      "words": [
+        "订|ding4",
+        "点|dian3"
+      ],
+      "why": "点 heißt „bestellen“ beim Essen (点菜); 订 heißt „buchen, vorbestellen“: Zimmer, Tickets, Tische (订旅馆)."
+    },
+    {
+      "words": [
+        "旅馆|lv3 guan3",
+        "饭店|fan4 dian4",
+        "酒店|jiu3 dian4",
+        "宾馆|bin1 guan3"
+      ],
+      "why": "酒店 und 宾馆 sind Hotels; 饭店 ist meist ein Restaurant, auch ein großes Hotel; 旅馆 ist ein einfaches, kleines Hotel."
+    },
+    {
+      "words": [
+        "道路|dao4 lu4",
+        "道|dao4",
+        "路|lu4",
+        "马路|ma3 lu4",
+        "街|jie1",
+        "办法|ban4 fa3"
+      ],
+      "why": "路 ist das übliche „Weg, Straße“, 马路 die Straße für Autos, 街 die mit Läden; 道路 klingt allgemein und geschrieben; 办法 ist ein Ausweg."
+    },
+    {
+      "words": [
+        "道|dao4",
+        "说|shuo1",
+        "告诉|gao4 su5"
+      ],
+      "why": "说 und 告诉 sind das übliche „sagen“; 道 heißt „sagen“ nur in Erzählungen; meist ist es das Zählwort für Aufgaben (一道题)."
+    },
+    {
+      "words": [
+        "无聊|wu2 liao2",
+        "没意思|mei2 yi4 si5"
+      ],
+      "why": "没意思 heißt „uninteressant“ (这本书没意思); 无聊 heißt auch „sich langweilen“ (我很无聊) und „albern“."
+    },
+    {
+      "words": [
+        "厕所|ce4 suo3",
+        "洗手间|xi3 shou3 jian1",
+        "卫生间|wei4 sheng1 jian1"
+      ],
+      "why": "厕所 ist das direkte Wort, auch für öffentliche Toiletten; 洗手间 ist höflicher; 卫生间 ist das Bad in Wohnung oder Hotel."
+    },
+    {
+      "words": [
+        "早餐|zao3 can1",
+        "早饭|zao3 fan4"
+      ],
+      "why": "早饭 sagt man im Alltag; 早餐 klingt förmlicher, etwa im Hotel oder auf Schildern."
+    },
+    {
+      "words": [
+        "午餐|wu3 can1",
+        "午饭|wu3 fan4"
+      ],
+      "why": "午饭 sagt man im Alltag; 午餐 klingt förmlicher, etwa in der Kantine oder auf Schildern."
+    },
+    {
+      "words": [
+        "零食|ling2 shi2",
+        "小吃|xiao3 chi1"
+      ],
+      "why": "零食 ist Knabberzeug für zwischendurch (买零食); 小吃 sind kleine Gerichte, oft typisch für eine Gegend (云南小吃)."
+    },
+    {
+      "words": [
+        "食物|shi2 wu4",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "why": "吃 ist das Verb „essen“; 饭 ist die Mahlzeit (吃饭); 食物 ist „Nahrung“ allgemein und klingt geschriebener."
+    },
+    {
+      "words": [
+        "江|jiang1",
+        "电|dian4"
+      ],
+      "why": "江 ist ein großer Fluss, ein Strom (长江); 电 ist elektrischer Strom (没电了)."
+    },
+    {
+      "words": [
+        "落|luo4",
+        "降落|jiang4 luo4",
+        "下降|xia4 jiang4"
+      ],
+      "why": "落 heißt „fallen, sinken“, etwa bei Blättern, Regen oder der Sonne (太阳落山了); 降落 heißt „landen“ bei Flugzeugen; 下降 heißt „zurückgehen“ bei Zahlen und Temperaturen."
+    },
+    {
+      "words": [
+        "低|di1",
+        "降低|jiang4 di1"
+      ],
+      "why": "低 heißt „niedrig“ (云很低); 降低 heißt „senken“ und braucht ein Objekt (降低价格)."
+    },
+    {
+      "words": [
+        "低|di1",
+        "矮|ai3"
+      ],
+      "why": "矮 heißt „klein, niedrig“ bei Menschen, Bäumen und Häusern (个子矮); 低 bei der Höhe über dem Boden, bei Stimmen, Preisen und Temperaturen (云很低)."
+    },
+    {
+      "words": [
+        "连|lian2",
+        "甚至|shen4 zhi4"
+      ],
+      "why": "连 steht vor dem überraschenden Teil und braucht danach 都 oder 也 (连奶奶都知道); 甚至 heißt „sogar“ auch ohne 都 und kann mit 连 zusammenstehen. 连 heißt außerdem „verbinden“."
+    },
+    {
+      "words": [
+        "游玩|you2 wan2",
+        "参观|can1 guan1"
+      ],
+      "why": "参观 heißt „besichtigen“, etwa ein Museum oder eine Fabrik; 游玩 heißt „herumreisen, sich vergnügen“ an schönen Orten (在山里游玩)."
+    },
+    {
+      "words": [
+        "游玩|you2 wan2",
+        "玩|wan2"
+      ],
+      "why": "玩 ist das Alltagswort für „spielen, Spaß haben“; 游玩 klingt schriftlicher und meint Ausflüge an schöne Orte."
+    },
+    {
+      "words": [
+        "美|mei3",
+        "美丽|mei3 li4",
+        "美好|mei3 hao3",
+        "好|hao3",
+        "好看|hao3 kan4",
+        "漂亮|piao4 liang5"
+      ],
+      "why": "漂亮 und 好看 sind die Alltagswörter für das Aussehen; 美丽 klingt schriftlich; 美 ist kurz und steht auch allein (真美); 美好 passt zu Leben und Zukunft; 好 heißt vor allem „gut“."
+    },
+    {
+      "words": [
+        "感受|gan3 shou4",
+        "印象|yin4 xiang4"
+      ],
+      "why": "印象 ist der Eindruck, den etwas hinterlässt (留下印象); 感受 ist, was man selbst dabei empfindet, als Verb „empfinden“ (感受节日的热闹)."
+    },
+    {
+      "words": [
+        "光|guang1",
+        "只|zhi3",
+        "只是|zhi3 shi4",
+        "只有|zhi3 you3",
+        "才|cai2",
+        "不过|bu2 guo4"
+      ],
+      "why": "只 ist das Alltagswort für „nur“; 光 heißt mündlich auch „nur, bloß“ (光吃鱼); 只是 „nur, allerdings“; 只有 „nur wenn“; 才 vor allem „erst“; 不过 vor allem „aber“."
+    },
+    {
+      "words": [
+        "光|guang1",
+        "灯|deng1"
+      ],
+      "why": "灯 ist die Lampe (开灯); 光 ist das Licht selbst, etwa von der Sonne oder vom Feuer (火把的光)."
+    },
+    {
+      "words": [
+        "随便|sui2 bian4",
+        "粗心|cu1 xin1"
+      ],
+      "why": "粗心 heißt „unachtsam“, wenn aus Versehen etwas falsch läuft (粗心写错了); 随便 heißt vor allem „beliebig, wie du willst“ (随便吃) und erst dann „nachlässig“."
+    },
+    {
+      "words": [
+        "热闹|re4 nao5",
+        "活泼|huo2 po1"
+      ],
+      "why": "活泼 beschreibt Menschen, vor allem Kinder: „lebhaft, munter“; 热闹 beschreibt Orte und Feste: „belebt, viel los“ (院子里很热闹)."
+    },
+    {
+      "words": [
+        "结账|jie2 zhang4",
+        "付|fu4",
+        "支付|zhi1 fu4"
+      ],
+      "why": "付 ist das Alltagswort: „bezahlen“ (付钱); 支付 klingt sachlich, etwa beim Bezahlen mit dem Handy; 结账 heißt „die Rechnung bezahlen“, etwa im Restaurant oder Hotel."
+    },
+    {
+      "words": [
+        "摘|zhai1",
+        "减少|jian3 shao3"
+      ],
+      "why": "减少 heißt „weniger werden, verringern“ (减少垃圾); 摘 heißt „pflücken“ (摘茶叶) und „abnehmen“ im Sinn von „absetzen“ (摘眼镜)."
+    },
+    {
+      "words": [
+        "底|di3",
+        "地|di4",
+        "土|tu3"
+      ],
+      "why": "底 ist die Unterseite oder der Boden eines Gefäßes (杯子底); 地 ist der Erdboden, auf dem man steht und geht; 土 ist die Erde selbst, aus der etwas wächst."
+    },
+    {
+      "words": [
+        "底|di3",
+        "结束|jie2 shu4",
+        "头|tou2"
+      ],
+      "why": "底 ist das Ende eines Monats oder Jahres (月底); 结束 heißt „zu Ende gehen, beenden“ (课结束了); 头 ist meist der Kopf, auch das Ende einer Straße (路的那头)."
+    },
+    {
+      "words": [
+        "转|zhuan3",
+        "转发|zhuan3 fa1"
+      ],
+      "why": "转 heißt „wenden, abbiegen“ (向右转) und kurz auch „weiterleiten“ (转给晓雨); 转发 heißt nur „weiterleiten, teilen“ bei Nachrichten und Beiträgen."
+    },
+    {
+      "words": [
+        "村|cun1",
+        "农村|nong2 cun1"
+      ],
+      "why": "村 ist ein einzelnes Dorf, oft mit Namen (这个村); 农村 ist „das Land“ im Gegensatz zur Stadt (在农村生活)."
+    },
+    {
+      "words": [
+        "农村|nong2 cun1",
+        "国|guo2",
+        "国家|guo2 jia1"
+      ],
+      "why": "国 und 国家 sind „Land“ im Sinn von „Staat“ (中国); 农村 ist „Land“ im Gegensatz zur Stadt."
+    },
+    {
+      "words": [
+        "民族|min2 zu2",
+        "国家|guo2 jia1"
+      ],
+      "why": "国家 ist der Staat mit Grenzen und Regierung; 民族 ist ein Volk mit eigener Sprache und Kultur, etwa die Yi (少数民族)."
+    },
+    {
+      "words": [
+        "各地|ge4 di4",
+        "到处|dao4 chu4",
+        "遍|bian4"
+      ],
+      "why": "到处 heißt „überall“ (到处都是人); 各地 heißt „an verschiedenen Orten“, oft eines Landes (中国各地); 遍 heißt vor allem „Mal (von Anfang bis Ende)“ (再说一遍)."
+    },
+    {
+      "words": [
+        "叫作|jiao4 zuo4",
+        "叫|jiao4"
+      ],
+      "why": "叫 ist das Alltagswort: „heißen, rufen“ (我叫丽娜); 叫作 heißt „genannt werden“ und erklärt den Namen einer Sache (这叫作火把节)."
+    },
+    {
+      "words": [
+        "共|gong4",
+        "一共|yi2 gong4",
+        "总|zong3",
+        "共同|gong4 tong2"
+      ],
+      "why": "一共 ist das Alltagswort für „insgesamt“; 共 ist kurz und schriftlich, etwa auf Rechnungen (共三百二十元); 共同 heißt „gemeinsam“ (共同的节日); 总 heißt vor allem „immer“."
+    },
+    {
+      "words": [
+        "取|qu3",
+        "起飞|qi3 fei1"
+      ],
+      "why": "取 heißt „holen, abheben“ bei Geld (取钱); 起飞 heißt „abheben, starten“ bei Flugzeugen."
+    },
+    {
+      "words": [
+        "费用|fei4 yong5",
+        "尝|chang2"
+      ],
+      "why": "费用 sind die Kosten, also Geld; 尝 heißt „kosten“ im Sinn von „probieren“ beim Essen (尝一尝)."
+    },
+    {
+      "words": [
+        "俩|lia3",
+        "两|liang3",
+        "二|er4",
+        "双|shuang1",
+        "都|dou1"
+      ],
+      "why": "俩 heißt „zwei, die beiden“ und ersetzt 两个 (我们俩); 两 steht vor Zählwörtern (两个); 二 beim Zählen; 双 ist das Paar; 都 heißt „alle, beide“."
+    },
+    {
+      "words": [
+        "假日|jia4 ri4",
+        "节日|jie2 ri4"
+      ],
+      "why": "节日 ist ein Fest mit Bräuchen (火把节是彝族的节日); 假日 ist ein freier Tag ohne Arbeit, etwa am Wochenende oder in den Ferien."
+    },
+    {
+      "words": [
+        "仅|jin3",
+        "仅仅|jin3 jin3",
+        "光|guang1",
+        "只|zhi3",
+        "只是|zhi3 shi4",
+        "只有|zhi3 you3",
+        "才|cai2",
+        "不过|bu2 guo4"
+      ],
+      "why": "只 ist das übliche „nur“; 仅 und 仅仅 klingen geschrieben; 光 heißt „bloß, allein schon“; 才 „erst, nur“ bei kleiner Menge; 只是 „bloß“; 只有 „nur wenn“; 不过 „aber“."
+    },
+    {
+      "words": [
+        "当|dang1",
+        "作为|zuo4 wei2",
+        "做|zuo4",
+        "比|bi3"
+      ],
+      "why": "当 heißt „als“ zeitlich (当他来的时候) und „arbeiten als“ (当老师); 做 heißt „machen“, auch „arbeiten als“; 作为 heißt „in der Rolle als“; 比 ist „als“ im Vergleich."
+    },
+    {
+      "words": [
+        "全|quan2",
+        "整个|zheng3 ge4",
+        "整|zheng3",
+        "完全|wan2 quan2"
+      ],
+      "why": "全 heißt „ganz“ direkt vor dem Nomen (全家, 全国); 整个 und 整 heißen „ganz“ vor Zählwort oder Nomen (整个下午); 完全 heißt „völlig“ vor Verb oder Adjektiv."
+    },
+    {
+      "words": [
+        "所有|suo3 you3",
+        "全都|quan2 dou1",
+        "全|quan2",
+        "大家|da4 jia1",
+        "都|dou1",
+        "各位|ge4 wei4"
+      ],
+      "why": "所有 steht vor dem Nomen (所有的人); 全都 und 都 stehen vor dem Verb; 全 vor Nomen oder Verb (全班, 全来了); 大家 sind „alle Leute“; 各位 spricht Anwesende an."
+    },
+    {
+      "words": [
+        "所有|suo3 you3",
+        "有|you3"
+      ],
+      "why": "有 ist das Alltagswort für „haben, es gibt“; 所有 heißt im Alltag „alle“ vor einem Nomen (所有的人), „besitzen“ nur in geschriebener Sprache."
+    },
+    {
+      "words": [
+        "一切|yi2 qie4",
+        "全部|quan2 bu4"
+      ],
+      "why": "一切 heißt „alles“ und steht allein oder vor dem Nomen (一切都好); 全部 heißt „vollständig“ und steht auch vor dem Verb: 全部带走 „alles mitnehmen“."
+    },
+    {
+      "words": [
+        "性|xing4",
+        "自然|zi4 ran2",
+        "大自然|da4 zi4 ran2"
+      ],
+      "why": "自然 und 大自然 sind die Natur draußen; 性 ist das Wesen eines Menschen oder einer Sache und als Nachsilbe „-keit“: 重要性 „Wichtigkeit“."
+    },
+    {
+      "words": [
+        "好笑|hao3 xiao4",
+        "有趣|you3 qu4",
+        "好玩儿|hao3 wan2 r5"
+      ],
+      "why": "好笑 heißt „zum Lachen“, auch „lächerlich“; 有趣 heißt „interessant, unterhaltsam“; 好玩儿 heißt „macht Spaß“, etwa ein Spiel oder ein Ort."
+    },
+    {
+      "words": [
+        "本来|ben3 lai2",
+        "原来|yuan2 lai2",
+        "其实|qi2 shi2",
+        "究竟|jiu1 jing4",
+        "到底|dao4 di3"
+      ],
+      "why": "本来 nennt, was zuerst so war oder geplant war; 原来 auch, dazu „ach so!“, wenn man etwas versteht; 其实 heißt „in Wirklichkeit“; 究竟 und 到底 fragen nach."
+    },
+    {
+      "words": [
+        "提醒|ti2 xing3",
+        "回忆|hui2 yi4"
+      ],
+      "why": "提醒 heißt, jemanden an etwas erinnern, damit er es nicht vergisst (提醒她带护照); 回忆 heißt, sich an Vergangenes erinnern, auch „die Erinnerung“."
+    },
+    {
+      "words": [
+        "千万|qian1 wan4",
+        "一定|yi2 ding4"
+      ],
+      "why": "一定 heißt „bestimmt“ und „unbedingt“ (我一定去); 千万 bittet dringend, meist mit 别 oder 不要: 千万别忘了！"
+    },
+    {
+      "words": [
+        "只好|zhi3 hao3",
+        "不得不|bu4 de2 bu4",
+        "要|yao4",
+        "只能|zhi3 neng2",
+        "必须|bi4 xu1",
+        "该|gai1",
+        "应该|ying1 gai1",
+        "得|dei3"
+      ],
+      "why": "必须 und 得 (děi) sind das klare „müssen“; 要 heißt auch „wollen“; 该 und 应该 „sollen“; 只能 „nur können“; bei 只好 und 不得不 bleibt einem nichts anderes übrig."
+    },
+    {
+      "words": [
+        "不必|bu2 bi4",
+        "不用|bu2 yong4"
+      ],
+      "why": "不用 ist das Alltagswort für „nicht nötig“ (不用谢); 不必 klingt etwas förmlicher: 你不必来."
+    },
+    {
+      "words": [
+        "友谊|you3 yi4",
+        "友情|you3 qing2"
+      ],
+      "why": "友谊 ist die Freundschaft, auch förmlich zwischen Ländern (中德友谊); 友情 ist das Gefühl der Freundschaft zwischen Menschen, persönlicher."
+    },
+    {
+      "words": [
+        "日子|ri4 zi5",
+        "号|hao4",
+        "天|tian1",
+        "日|ri4",
+        "白天|bai2 tian1",
+        "生活|sheng1 huo2"
+      ],
+      "why": "天 ist das übliche „Tag“ (三天); 号 und 日 (geschrieben) stehen im Datum; 白天 heißt „tagsüber“; 日子 ist ein bestimmter Tag oder der Alltag; 生活 ist „Leben, leben“."
+    },
+    {
+      "words": [
+        "月份|yue4 fen4",
+        "月|yue4"
+      ],
+      "why": "月 ist „Monat“ und „Mond“ (三月, 一个月); 月份 nennt den Monat als Abschnitt des Jahres, etwa beim Vergleich: 哪个月份最冷？"
+    },
+    {
+      "words": [
+        "不如|bu4 ru2",
+        "还是|hai2 shi5"
+      ],
+      "why": "还是 rät „lieber doch“ (还是坐地铁吧) und heißt „oder“ in Fragen; 不如 heißt „nicht so gut wie“ (A 不如 B), als Vorschlag auch „dann lieber“."
+    },
+    {
+      "words": [
+        "相比|xiang1 bi3",
+        "比|bi3",
+        "比较|bi3 jiao4"
+      ],
+      "why": "比 ist „als“ im Vergleichssatz (他比我高); 比较 heißt „ziemlich“ und „vergleichen“; 相比 steht in 跟 … 相比 „im Vergleich zu“."
+    },
+    {
+      "words": [
+        "适合|shi4 he2",
+        "合适|he2 shi4"
+      ],
+      "why": "合适 ist ein Adjektiv: 这件衣服很合适; 适合 ist ein Verb und braucht ein Objekt: 这件衣服适合你."
+    },
+    {
+      "words": [
+        "快速|kuai4 su4",
+        "赶快|gan3 kuai4",
+        "快|kuai4"
+      ],
+      "why": "快 ist das Alltagswort für „schnell“ und „bald“; 赶快 treibt an: „schnell, sofort“ (赶快走吧); 快速 beschreibt, wie schnell etwas geschieht, und klingt schriftlich (快速发展)."
+    },
+    {
+      "words": [
+        "抬|tai2",
+        "提|ti2",
+        "搬|ban1",
+        "穿|chuan1",
+        "戴|dai4"
+      ],
+      "why": "抬 heißt „hochheben“, Schweres oft zu zweit (抬桌子); 提 „an der Hand tragen“ (提包); 搬 „wegtragen, umziehen“; 穿 „tragen“ bei Kleidung, 戴 bei Brille, Hut und Schmuck."
+    },
+    {
+      "words": [
+        "粗|cu1",
+        "厚|hou4",
+        "胖|pang4"
+      ],
+      "why": "粗 heißt „dick“ bei langen, runden Dingen wie Beinen, Bäumen oder Stiften, auch „grob“; 厚 bei flachen Dingen wie Büchern oder Kleidung; 胖 bei Menschen und Tieren."
+    },
+    {
+      "words": [
+        "细|xi4",
+        "瘦|shou4"
+      ],
+      "why": "瘦 heißt „dünn, schlank“ bei Menschen und Tieren; 细 heißt „dünn, fein“ bei Dingen wie Haaren, Fäden, Stiften oder Regen, auch „sorgfältig“."
+    },
+    {
+      "words": [
+        "市区|shi4 qu1",
+        "城|cheng2"
+      ],
+      "why": "城 ist die Stadt (进城 „in die Stadt fahren“); 市区 ist das bebaute Stadtgebiet im Gegensatz zu Vororten und Land (住在市区)."
+    },
+    {
+      "words": [
+        "就是|jiu4 shi4",
+        "准确|zhun3 que4",
+        "仔细|zi3 xi4",
+        "整|zheng3",
+        "准|zhun3"
+      ],
+      "why": "就是 bestätigt „genau (das)“ (就是他) und heißt „selbst wenn“; 准确 „präzise“ bei Angaben; 仔细 „sorgfältig“; 整 „genau“ bei Uhrzeiten (八点整); 准 „pünktlich, treffend“."
+    },
+    {
+      "words": [
+        "就是|jiu4 shi4",
+        "刚|gang1"
+      ],
+      "why": "刚 heißt vor allem „gerade eben“ (他刚走), „genau“ nur bei Mengen (刚好); 就是 bestätigt „genau (das)“ (就是他) und heißt „selbst wenn“."
+    },
+    {
+      "words": [
+        "对面|dui4 mian4",
+        "对方|dui4 fang1",
+        "对|dui4"
+      ],
+      "why": "对面 ist ein Ort: „gegenüber“ (学校对面); 对方 ist die andere Person oder Seite in Gespräch oder Spiel; 对 heißt vor allem „richtig“, „gegenüber“ nur vor Personen (对我很好)."
+    },
+    {
+      "words": [
+        "推|tui1",
+        "按|an4"
+      ],
+      "why": "推 heißt „schieben“, auch eine Tür aufdrücken (推门); 按 heißt „drücken“ mit dem Finger, etwa einen Knopf (按电梯), und „gemäß“."
+    },
+    {
+      "words": [
+        "说明|shuo1 ming2",
+        "解释|jie3 shi4",
+        "讲|jiang3"
+      ],
+      "why": "解释 heißt „erklären“, vor allem warum; 讲 „erzählen, erklären“ im Unterricht oder Gespräch (讲故事); 说明 „erläutern“, wie etwas ist oder geht (说明书 „Anleitung“)."
+    },
+    {
+      "words": [
+        "空|kong1",
+        "空气|kong1 qi4",
+        "气|qi4"
+      ],
+      "why": "空 (kōng) heißt vor allem „leer“ (空房间), „Luft, Himmel“ nur in Wörtern wie 空中; 空气 ist die Luft zum Atmen; 气 heißt auch „Gas“ und „Ärger“ (生气)."
+    },
+    {
+      "words": [
+        "其中|qi2 zhong1",
+        "底下|di3 xia5"
+      ],
+      "why": "底下 ist räumlich „darunter“ (桌子底下); 其中 heißt „darunter, davon“ in einer Menge (三十个人，其中三个是外国人)."
+    },
+    {
+      "words": [
+        "窗|chuang1",
+        "窗户|chuang1 hu5"
+      ],
+      "why": "窗户 ist das Alltagswort für „Fenster“; 窗 ist kürzer und steht in festen Wendungen und Wörtern (窗前, 窗外, 窗口)."
+    },
+    {
+      "words": [
+        "停止|ting2 zhi3",
+        "停|ting2"
+      ],
+      "why": "停 ist das Alltagswort: „anhalten, aufhören“, auch „parken“ (车停在楼下); 停止 klingt förmlicher, meist mit Handlungen (停止工作), nicht für „parken“."
+    },
+    {
+      "words": [
+        "拉|la1",
+        "弹|tan2",
+        "打|da3",
+        "玩|wan2",
+        "演|yan3"
+      ],
+      "why": "拉 heißt „ziehen“ und „spielen“ bei Geige und Erhu; 弹 bei Klavier und Gitarre (弹钢琴); 打 bei Ballspielen (打篮球); 玩 „spielen, Spaß haben“; 演 eine Rolle spielen."
+    },
+    {
+      "words": [
+        "牌子|pai2 zi5",
+        "牌|pai2"
+      ],
+      "why": "牌子 ist das Alltagswort für „Schild“ und „Marke“ (什么牌子); 牌 steht vor allem in Wörtern wie 车牌 „Nummernschild“ und heißt auch „Spielkarte“ (打牌)."
+    },
+    {
+      "words": [
+        "外出|wai4 chu1",
+        "出行|chu1 xing2",
+        "出去|chu1 qu4",
+        "走|zou3"
+      ],
+      "why": "出去 heißt „hinausgehen“; 走 „gehen, weggehen“; 外出 „außer Haus sein“, eher schriftlich (外出的时候); 出行 „unterwegs sein, verreisen“, meist zum Verkehr (绿色出行)."
+    },
+    {
+      "words": [
+        "十字路口|shi2 zi4 lu4 kou3",
+        "路口|lu4 kou3"
+      ],
+      "why": "路口 ist jede Stelle, an der Straßen zusammenkommen oder abgehen; 十字路口 ist die Kreuzung zweier Straßen, die sich wie 十 schneiden."
+    },
+    {
+      "words": [
+        "街道|jie1 dao4",
+        "道路|dao4 lu4",
+        "路|lu4",
+        "马路|ma3 lu4",
+        "街|jie1"
+      ],
+      "why": "路 ist das Alltagswort „Weg, Straße“, auch Buslinie; 马路 die Fahrbahn (过马路); 街 die Straße mit Läden (逛街); 街道 die Stadtstraße, auch Straßenviertel; 道路 schriftlich."
+    },
+    {
+      "words": [
+        "法律|fa3 lv4",
+        "法|fa3",
+        "办法|ban4 fa3",
+        "方法|fang1 fa3"
+      ],
+      "why": "法律 ist „Gesetz, Recht“; 法 ist kurz dafür in festen Wendungen (守法 „Gesetze einhalten“) und steckt in 方法 „Methode, Vorgehen“ und 办法 „Ausweg, Lösung“."
+    },
+    {
+      "words": [
+        "小组|xiao3 zu3",
+        "组|zu3",
+        "班|ban1"
+      ],
+      "why": "班 ist die Klasse oder Schicht; 小组 die kleine Arbeitsgruppe (学习小组); 组 ist kurz dafür, Zählwort für Gruppen und Verb „bilden“."
+    },
+    {
+      "words": [
+        "之间|zhi1 jian1",
+        "间|jian1",
+        "中间|zhong1 jian1",
+        "中|zhong1"
+      ],
+      "why": "之间 heißt „zwischen“ und steht hinter beiden Seiten (朋友之间); 中间 heißt „Mitte“ und „zwischen“ im Raum; 间 so nur in Wörtern (时间), sonst Zählwort für Räume; 中 meist „in“."
+    },
+    {
+      "words": [
+        "之中|zhi1 zhong1",
+        "下|xia4",
+        "以下|yi3 xia4"
+      ],
+      "why": "之中 heißt „unter, inmitten“ einer Menge (同学之中); 下 und 以下 heißen „unter“ räumlich oder bei Zahlen (三十岁以下)."
+    },
+    {
+      "words": [
+        "同时|tong2 shi2",
+        "一边|yi4 bian1"
+      ],
+      "why": "一边…一边 verbindet zwei Handlungen einer Person (一边吃一边说); 同时 heißt „zur gleichen Zeit“, auch bei verschiedenen Personen, und „außerdem“."
+    },
+    {
+      "words": [
+        "互相|hu4 xiang1",
+        "相互|xiang1 hu4"
+      ],
+      "why": "互相 ist das Alltagswort und steht vor dem Verb (互相帮助); 相互 klingt schriftlicher und steht auch vor Nomen (相互关系)."
+    },
+    {
+      "words": [
+        "教学|jiao4 xue2",
+        "课|ke4",
+        "课堂|ke4 tang2"
+      ],
+      "why": "课 ist die einzelne Stunde oder Lektion (上课); 课堂 ist der Unterricht im Raum (课堂上); 教学 ist das Unterrichten als Fach und Arbeit (语言教学)."
+    },
+    {
+      "words": [
+        "对于|dui4 yu2",
+        "对|dui4",
+        "关于|guan1 yu2",
+        "给|gei3",
+        "为|wei4",
+        "为了|wei4 le5"
+      ],
+      "why": "对 ist das Alltagswort für „gegenüber, zu“; 对于 klingt schriftlich (对于这个问题); 关于 heißt „über, zum Thema“; 给 „für, an jemanden“; 为 und 为了 „für, um zu“."
+    },
+    {
+      "words": [
+        "理解|li3 jie3",
+        "懂|dong3",
+        "明白|ming2 bai5",
+        "了解|liao3 jie3",
+        "懂得|dong3 de5"
+      ],
+      "why": "懂 und 明白 sind die Alltagswörter für „verstehen“; 理解 heißt auch „Verständnis haben“ für Menschen (理解学生); 了解 heißt „kennen, sich auskennen“; 懂得 „begreifen“."
+    },
+    {
+      "words": [
+        "指|zhi3",
+        "表|biao3",
+        "表现|biao3 xian4",
+        "表示|biao3 shi4"
+      ],
+      "why": "指 heißt „zeigen auf“, etwa mit dem Finger (指着黑板); 表示 heißt „ausdrücken“ (表示感谢); 表现 ist Leistung und Verhalten; 表 ist meist die Tabelle oder die Uhr."
+    },
+    {
+      "words": [
+        "表|biao3",
+        "表格|biao3 ge2"
+      ],
+      "why": "表格 ist ein Formular oder eine Tabelle zum Ausfüllen (填表格); 表 ist kurz für eine Tabelle (做一个表) und heißt auch „Uhr“."
+    },
+    {
+      "words": [
+        "表|biao3",
+        "手表|shou3 biao3",
+        "点|dian3"
+      ],
+      "why": "手表 ist die Armbanduhr; 表 ist kurz dafür und heißt auch „Tabelle“; 点 heißt „Uhr“ nur bei der Uhrzeit (八点)."
+    },
+    {
+      "words": [
+        "指出|zhi3 chu1",
+        "提醒|ti2 xing3"
+      ],
+      "why": "提醒 heißt „erinnern“, damit jemand etwas nicht vergisst; 指出 heißt „aufzeigen, hinweisen auf“, etwa auf Fehler (指出问题)."
+    },
+    {
+      "words": [
+        "提出|ti2 chu1",
+        "建议|jian4 yi4"
+      ],
+      "why": "建议 heißt „vorschlagen; Vorschlag“ (我建议……); 提出 heißt „vorbringen“ und braucht ein Objekt wie Fragen oder Pläne (提出问题)."
+    },
+    {
+      "words": [
+        "调查|diao4 cha2",
+        "检查|jian3 cha2"
+      ],
+      "why": "检查 heißt „prüfen, kontrollieren“, etwa beim Arzt oder bei Hausaufgaben; 调查 heißt „erforschen, befragen“, etwa in einer Umfrage."
+    },
+    {
+      "words": [
+        "目的|mu4 di4",
+        "目标|mu4 biao1"
+      ],
+      "why": "目的 ist der Zweck, warum man etwas tut (调查的目的); 目标 ist das Ziel, das man erreichen will (今年的目标)."
+    },
+    {
+      "words": [
+        "性别|xing4 bie2",
+        "性|xing4"
+      ],
+      "why": "性别 ist das Geschlecht (男或女); 性 heißt allein auch „Geschlecht“, steht aber meist hinter Wörtern für eine Eigenschaft, wie deutsch „-keit“."
+    },
+    {
+      "words": [
+        "女性|nv3 xing4",
+        "女士|nv3 shi4",
+        "女|nv3",
+        "女人|nv3 ren2",
+        "男性|nan2 xing4",
+        "男|nan2",
+        "男人|nan2 ren2"
+      ],
+      "why": "女人 und 男人 sind die Alltagswörter; 女士 ist die höfliche Anrede; 女性 und 男性 klingen sachlich, etwa in Umfragen; 女 und 男 stehen vor anderen Wörtern (女生)."
+    },
+    {
+      "words": [
+        "数字|shu4 zi4",
+        "数|shu4",
+        "几|ji3",
+        "一些|yi4 xie1",
+        "些|xie1",
+        "有些|you3 xie1",
+        "有的|you3 de5"
+      ],
+      "why": "数字 ist die Zahl oder Ziffer; 数 (shù) steht in Wörtern wie 人数 und heißt schriftlich „einige“ (数年); 几, 一些, 些, 有些 und 有的 sind die Alltagswörter für „einige“."
+    },
+    {
+      "words": [
+        "部分|bu4 fen5",
+        "部|bu4"
+      ],
+      "why": "部分 ist ein Teil eines Ganzen (一部分学生); 部 ist vor allem Zählwort für Filme (一部电影) und steht in Namen von Ministerien."
+    },
+    {
+      "words": [
+        "实际上|shi2 ji4 shang4",
+        "实际|shi2 ji4",
+        "其实|qi2 shi2",
+        "确实|que4 shi2",
+        "竟然|jing4 ran2"
+      ],
+      "why": "其实 und 实际上 heißen „in Wirklichkeit“, gegen den Anschein; 实际 heißt „praktisch, real“; 确实 „wirklich, bestimmt“; 竟然 „tatsächlich, wider Erwarten“."
+    },
+    {
+      "words": [
+        "实际上|shi2 ji4 shang4",
+        "究竟|jiu1 jing4",
+        "到底|dao4 di3",
+        "本来|ben3 lai2",
+        "原来|yuan2 lai2"
+      ],
+      "why": "实际上 heißt „in Wirklichkeit“; 究竟 und 到底 heißen „eigentlich“ nur in Fragen (到底是谁？); 本来 und 原来 heißen „ursprünglich“, 原来 auch „ach so“."
+    },
+    {
+      "words": [
+        "图|tu2",
+        "图片|tu2 pian4",
+        "照片|zhao4 pian4",
+        "画|hua4",
+        "地图|di4 tu2",
+        "卡|ka3"
+      ],
+      "why": "图 ist eine Grafik oder Zeichnung (画一张图); 图片 ist ein Bild in Texten und Vorträgen; 照片 ist das Foto; 画 das Gemälde; 地图 die Landkarte; 卡 die Karte zum Bezahlen."
+    },
+    {
+      "words": [
+        "改|gai3",
+        "改变|gai3 bian4"
+      ],
+      "why": "改 heißt „ändern, korrigieren“ bei Texten und Fehlern (改作业); 改变 heißt „verändern“ bei Plänen, Gewohnheiten und Menschen (改变习惯)."
+    },
+    {
+      "words": [
+        "方式|fang1 shi4",
+        "做法|zuo4 fa3",
+        "法|fa3",
+        "方法|fang1 fa3",
+        "办法|ban4 fa3"
+      ],
+      "why": "方法 ist die Methode, 办法 der Ausweg (没有办法); 方式 ist die Art und Weise (学习方式); 做法 ist, wie jemand konkret vorgeht; 法 ist kurz und heißt auch „Gesetz“."
+    },
+    {
+      "words": [
+        "增长|zeng1 zhang3",
+        "长|zhang3",
+        "发展|fa1 zhan3"
+      ],
+      "why": "增长 heißt „wachsen, zunehmen“ bei Zahlen (收入增长了); 长 (zhǎng) heißt „wachsen“ bei Kindern und Pflanzen; 发展 heißt „sich entwickeln“."
+    },
+    {
+      "words": [
+        "过程|guo4 cheng2",
+        "经过|jing1 guo4"
+      ],
+      "why": "过程 ist der Verlauf, der Prozess (学习的过程); 经过 heißt vor allem „vorbeigehen an, durch“ und als Substantiv „Hergang“ eines Ereignisses."
+    },
+    {
+      "words": [
+        "教师|jiao4 shi1",
+        "老师|lao3 shi1"
+      ],
+      "why": "老师 ist das Alltagswort und die Anrede (高老师); 教师 ist die Berufsbezeichnung, etwa in Texten und Zahlen (六十多个教师)."
+    },
+    {
+      "words": [
+        "成为|cheng2 wei2",
+        "变|bian4",
+        "要|yao4",
+        "会|hui4",
+        "将|jiang1",
+        "将要|jiang1 yao4"
+      ],
+      "why": "成为 heißt „werden zu“ vor einem Substantiv (成为老师); 变 heißt „sich verändern“ (变冷了); 要, 会, 将 und 将要 bilden die Zukunft: „werden“ vor einem Verb."
+    },
+    {
+      "words": [
+        "普通|pu3 tong1",
+        "一般|yi4 ban1",
+        "平时|ping2 shi2",
+        "平常|ping2 chang2",
+        "正常|zheng4 chang2",
+        "简单|jian3 dan1"
+      ],
+      "why": "普通 heißt „gewöhnlich, nichts Besonderes“ (普通的中学); 一般 „allgemein, meistens“; 平时 und 平常 „normalerweise“; 正常 „normal, in Ordnung“; 简单 „einfach“."
+    },
+    {
+      "words": [
+        "基本|ji1 ben3",
+        "基本上|ji1 ben3 shang4"
+      ],
+      "why": "基本 heißt „grundlegend“ vor Substantiven (基本的句子); 基本上 heißt „im Großen und Ganzen, fast“ (基本上都懂了)."
+    },
+    {
+      "words": [
+        "内|nei4",
+        "以内|yi3 nei4",
+        "里|li3",
+        "里面|li3 mian4"
+      ],
+      "why": "里 und 里面 sind die Alltagswörter für „in, drinnen“; 内 klingt schriftlich, auch bei Zeit (一个小时内); 以内 heißt „innerhalb, nicht mehr als“ (三天以内)."
+    },
+    {
+      "words": [
+        "队|dui4",
+        "球队|qiu2 dui4",
+        "小组|xiao3 zu3",
+        "排|pai2"
+      ],
+      "why": "队 heißt „Mannschaft“ und „Reihe“ (排队); 球队 ist eine Mannschaft im Ballsport; 小组 ist eine kleine Gruppe, etwa beim Lernen; 排 heißt „Reihe“ und „anordnen“."
+    },
+    {
+      "words": [
+        "为|wei2",
+        "是|shi4",
+        "在|zai4",
+        "做|zuo4",
+        "变成|bian4 cheng2",
+        "由|you2",
+        "从|cong2",
+        "自|zi4"
+      ],
+      "why": "为 (wéi) klingt geschrieben: „als, zu“ (选她为队长); im Alltag sagt man 是, 当, 做 oder 变成. 在 ist „sein“ an einem Ort; 由, 从 und 自 heißen „von“."
+    },
+    {
+      "words": [
+        "赢|ying2",
+        "赢得|ying2 de2",
+        "获得|huo4 de2",
+        "获取|huo4 qu3"
+      ],
+      "why": "赢 heißt „gewinnen“ im Spiel (赢了比赛); 赢得 und 获得 heißen „erringen, erhalten“ und brauchen ein Objekt (获得奖学金); 获取 klingt geschrieben, etwa bei Informationen."
+    },
+    {
+      "words": [
+        "输|shu1",
+        "失去|shi1 qu4",
+        "丢|diu1",
+        "掉|diao4"
+      ],
+      "why": "输 heißt „verlieren“ im Spiel (输了比赛); 丢 heißt, etwas verlieren oder liegen lassen (丢了钥匙); 失去 klingt geschrieben (失去信心); 掉 heißt „herunterfallen“ und nach einem Verb „weg“."
+    },
+    {
+      "words": [
+        "掉|diao4",
+        "路|lu4",
+        "道|dao4",
+        "道路|dao4 lu4",
+        "办法|ban4 fa3"
+      ],
+      "why": "掉 heißt nach einem Verb „weg“ (吃掉, 扔掉); 路, 道 und 道路 sind der Weg, auf dem man geht oder fährt; 办法 ist ein Weg im Sinn von „Lösung“."
+    },
+    {
+      "words": [
+        "最终|zui4 zhong1",
+        "最后|zui4 hou4",
+        "终于|zhong1 yu2",
+        "结果|jie2 guo3",
+        "到底|dao4 di3"
+      ],
+      "why": "最终 heißt „letztendlich“ und klingt etwas förmlich; 最后 heißt „zuletzt, am Ende“; 终于 „endlich“ nach langem Warten; 结果 „und so kam es“; 到底 fragt nach."
+    },
+    {
+      "words": [
+        "早晨|zao3 chen5",
+        "早上|zao3 shang5",
+        "明天|ming2 tian1"
+      ],
+      "why": "早上 ist das Alltagswort für „Morgen, morgens“; 早晨 heißt dasselbe, klingt etwas geschriebener und meint eher den frühen Morgen; 明天 heißt „morgen“, der nächste Tag."
+    },
+    {
+      "words": [
+        "健身|jian4 shen1",
+        "锻炼|duan4 lian4",
+        "练习|lian4 xi2"
+      ],
+      "why": "健身 heißt, für die Fitness trainieren, oft im Fitnessraum (健身房); 锻炼 heißt, Sport treiben, um gesund zu bleiben; 练习 heißt, etwas üben, auch Schreiben oder ein Spiel."
+    },
+    {
+      "words": [
+        "功夫|gong1 fu5",
+        "时间|shi2 jian1",
+        "时候|shi2 hou5",
+        "时|shi2",
+        "麻烦|ma2 fan5"
+      ],
+      "why": "功夫 ist Kung-Fu, im Gespräch auch die Zeit und Mühe, die man in etwas steckt (花功夫); 时间 ist die Zeit, 时候 und 时 der Zeitpunkt; 麻烦 ist Mühe, die man anderen macht."
+    },
+    {
+      "words": [
+        "身|shen1",
+        "身体|shen1 ti3"
+      ],
+      "why": "身体 ist das Alltagswort für „Körper“ und heißt auch „Gesundheit“ (身体好); 身 steht in festen Wendungen (全身, 身上) und ist Zählwort für Kleidung."
+    },
+    {
+      "words": [
+        "痛|tong4",
+        "疼|teng2"
+      ],
+      "why": "疼 ist das Alltagswort für „wehtun“ (我头疼); 痛 heißt dasselbe, klingt etwas geschriebener (胳膊很痛) und steht auch für den Schmerz selbst."
+    },
+    {
+      "words": [
+        "举|ju3",
+        "抬|tai2",
+        "提|ti2"
+      ],
+      "why": "举 heißt, etwas hochhalten oder hochheben (举手, 举牌子); 抬 heißt, den Kopf heben oder etwas zu zweit tragen; 提 heißt, etwas am Griff tragen, auch „erwähnen“."
+    },
+    {
+      "words": [
+        "压|ya1",
+        "按|an4",
+        "推|tui1",
+        "压力|ya1 li4"
+      ],
+      "why": "压 heißt, mit Gewicht auf etwas drücken (别压着胳膊); 按 heißt, auf einen Knopf drücken; 推 heißt „schieben“; 压力 ist der Druck im Sinn von Belastung."
+    },
+    {
+      "words": [
+        "即使|ji2 shi3",
+        "就是|jiu4 shi4"
+      ],
+      "why": "即使 …，也 … heißt „selbst wenn“; 就是 heißt meist „genau, nämlich“ und nur in 就是 …，也 … „selbst wenn“, gesprochener als 即使."
+    },
+    {
+      "words": [
+        "操场|cao1 chang3",
+        "球场|qiu2 chang3"
+      ],
+      "why": "操场 ist der Sportplatz einer Schule oder Uni, auf dem man läuft und turnt; 球场 ist ein Spielfeld für Ballspiele."
+    },
+    {
+      "words": [
+        "倒|dao4",
+        "可是|ke3 shi4"
+      ],
+      "why": "倒 (dào) heißt „(ein)gießen“ und vor dem Verb „dagegen, doch“ (她倒不着急); 可是 ist „aber“ zwischen zwei Sätzen."
+    },
+    {
+      "words": [
+        "降|jiang4",
+        "降低|jiang4 di1",
+        "下降|xia4 jiang4",
+        "降落|jiang4 luo4",
+        "低|di1",
+        "落|luo4"
+      ],
+      "why": "降 ist kurz, oft bei Preisen (降到三千九); 降低 heißt „senken“ mit Objekt (降低价钱); 下降 „zurückgehen“ ohne Objekt; 降落 „landen“; 低 ist meist das Adjektiv „niedrig“; 落 heißt „fallen“ (叶子落了)."
+    },
+    {
+      "words": [
+        "假|jia3",
+        "错|cuo4",
+        "错误|cuo4 wu4"
+      ],
+      "why": "假 heißt „unecht, gefälscht“ (这个包是假的); 错 heißt „falsch“ im Sinn von „nicht richtig“ (写错了); 错误 ist vor allem der „Fehler“ als Nomen und klingt schriftlicher."
+    },
+    {
+      "words": [
+        "价钱|jia4 qian2",
+        "价格|jia4 ge2",
+        "奖|jiang3"
+      ],
+      "why": "价钱 ist das Alltagswort für den Preis beim Einkaufen (价钱不贵); 价格 klingt sachlicher und steht in Nachrichten und Statistiken; 奖 ist ein „Preis“ als Auszeichnung (得奖), kein Geldbetrag für eine Ware."
+    },
+    {
+      "words": [
+        "商品|shang1 pin3",
+        "货|huo4"
+      ],
+      "why": "商品 ist die Ware im Laden oder Online-Shop, eher sachlich (商品的质量); 货 ist kurz und umgangssprachlich, oft bei Lieferung und Lager (送货)."
+    },
+    {
+      "words": [
+        "暂停|zan4 ting2",
+        "顿|dun4"
+      ],
+      "why": "暂停 heißt „kurz unterbrechen, pausieren“ (暂停一下); 顿 ist vor allem Zählwort für Mahlzeiten (一顿饭), „Pause“ nur als kurzes Stocken beim Sprechen."
+    },
+    {
+      "words": [
+        "感|gan3",
+        "感觉|gan3 jue2",
+        "觉得|jue2 de5",
+        "感到|gan3 dao4",
+        "心|xin1"
+      ],
+      "why": "感 steht als Nachsilbe für einen Sinn (幽默感, 方向感); 感觉 ist „Gefühl, fühlen“ allgemein; 觉得 heißt meist „finden, meinen“; 感到 „sich fühlen“ vor einem Zustand (感到高兴); 心 ist das Herz, auch das Gemüt."
+    },
+    {
+      "words": [
+        "减|jian3",
+        "减少|jian3 shao3",
+        "减轻|jian3 qing1"
+      ],
+      "why": "减 ist kurz: „abziehen“ (减了百分之十); 减少 heißt „verringern, weniger werden“ bei Mengen und Zahlen (减少垃圾); 减轻 „erleichtern, lindern“ bei Last, Druck und Schmerzen (减轻头痛)."
+    },
+    {
+      "words": [
+        "缺少|que1 shao3",
+        "缺|que1",
+        "差|cha4"
+      ],
+      "why": "缺少 heißt „fehlen, mangeln“ und steht mit Objekt (缺少一包); 缺 ist kurz dafür, oft in festen Wendungen (缺钱); 差 heißt vor allem „schlecht“, „fehlen“ nur bei Mengen (还差五块)."
+    },
+    {
+      "words": [
+        "拒绝|ju4 jue2",
+        "反对|fan3 dui4"
+      ],
+      "why": "拒绝 heißt „ablehnen, nein sagen“ zu einer Bitte, einem Angebot oder einer Einladung; 反对 heißt „dagegen sein“ bei Meinungen und Plänen (我反对这个计划)."
+    },
+    {
+      "words": [
+        "大大|da4 da4",
+        "强|qiang2"
+      ],
+      "why": "大大 steht vor dem Verb und heißt „erheblich, stark“ bei Veränderungen (价钱大大降低了); 强 ist das Adjektiv „stark, kräftig“ (能力很强)."
+    },
+    {
+      "words": [
+        "购买|gou4 mai3",
+        "买|mai3"
+      ],
+      "why": "买 ist das Alltagswort für „kaufen“; 购买 klingt förmlich und steht in Anzeigen, Regeln und Nachrichten (购买商品)."
+    },
+    {
+      "words": [
+        "会员|hui4 yuan2",
+        "员|yuan2"
+      ],
+      "why": "会员 ist das Mitglied eines Vereins, Clubs oder Online-Shops (网站的会员); 员 steht nur als Nachsilbe für Berufe und Mitglieder (服务员, 队员)."
+    },
+    {
+      "words": [
+        "千克|qian1 ke4",
+        "公斤|gong1 jin1"
+      ],
+      "why": "公斤 ist das Alltagswort für „Kilogramm“; 千克 ist der amtliche Name und steht auf Paketen, Waagen und in Statistiken."
+    },
+    {
+      "words": [
+        "咳嗽|ke2 sou5",
+        "咳|ke2"
+      ],
+      "why": "咳嗽 ist das Alltagswort für „husten“ und „Husten“; 咳 ist kurz, steht als Laut beim Husten (咳，咳) und in Wendungen wie 咳了两声."
+    },
+    {
+      "words": [
+        "大夫|dai4 fu5",
+        "医生|yi1 sheng1"
+      ],
+      "why": "医生 ist das allgemeine Wort für „Arzt“; 大夫 (dàifu) ist umgangssprachlich, besonders in Nordchina, und dient als Anrede (王大夫)."
+    },
+    {
+      "words": [
+        "打针|da3 zhen1",
+        "收到|shou1 dao4",
+        "得到|de2 dao4",
+        "得|de2",
+        "发|fa1"
+      ],
+      "why": "打针 heißt „eine Spritze geben oder bekommen“; 收到 „erhalten“ bei Briefen und Paketen; 得到 „bekommen“ bei Hilfe und Chancen; 得 (dé) ist kurz dafür (得奖); 发 „bekommen“ nur bei Fieber (发烧)."
+    },
+    {
+      "words": [
+        "今后|jin1 hou4",
+        "从此|cong2 ci3"
+      ],
+      "why": "今后 heißt „künftig, von heute an“ und blickt nach vorn; 从此 heißt „von da an, seitdem“ und setzt bei einem Ereignis an, oft beim Erzählen."
+    },
+    {
+      "words": [
+        "经验|jing1 yan4",
+        "经历|jing1 li4"
+      ],
+      "why": "经验 ist Erfahrung als Können (很有经验); 经历 ist das Erlebte oder „erleben, durchmachen“ (经历了很多)."
+    },
+    {
+      "words": [
+        "年龄|nian2 ling2",
+        "老年|lao3 nian2"
+      ],
+      "why": "年龄 ist das Alter in Jahren (年龄多大); 老年 ist das hohe Alter als Lebensabschnitt (老年人)."
+    },
+    {
+      "words": [
+        "上门|shang4 men2",
+        "路过|lu4 guo4"
+      ],
+      "why": "上门 heißt „ins Haus kommen“, etwa als Dienst (送货上门); 路过 heißt „unterwegs vorbeikommen“ (路过一个村子)."
+    },
+    {
+      "words": [
+        "着|zhao2",
+        "着火|zhao2 huo3"
+      ],
+      "why": "着 (zháo) steht hinter Verben für „ans Ziel kommen“ (睡着); 着火 heißt „Feuer fangen, brennen“."
+    },
+    {
+      "words": [
+        "随着|sui2 zhe5",
+        "与|yu3",
+        "和|he2",
+        "跟|gen1"
+      ],
+      "why": "和, 跟 und 与 heißen „und, mit“ (与 eher geschrieben); 随着 heißt „mit, im Zuge von“ und leitet eine Entwicklung ein (随着时间)."
+    },
+    {
+      "words": [
+        "排|pai2",
+        "列|lie4",
+        "队|dui4"
+      ],
+      "why": "排 ist eine Reihe (第三排) oder „anordnen“; 列 zählt Züge (一列火车); 队 ist eine Mannschaft oder Schlange (排队)."
+    },
+    {
+      "words": [
+        "末|mo4",
+        "底|di3",
+        "头|tou2",
+        "结束|jie2 shu4"
+      ],
+      "why": "末 steht geschrieben in festen Wörtern (周末, 月末); 底 ist das Ende von Monat oder Jahr (年底); 头 ist meist der Anfang; 结束 heißt „beenden“."
+    },
+    {
+      "words": [
+        "有着|you3 zhe5",
+        "有|you3",
+        "所有|suo3 you3"
+      ],
+      "why": "有 ist das übliche „haben“; 有着 klingt geschrieben und steht vor Abstraktem (有着很长的历史); 所有 heißt „alle“ (所有的人) oder „besitzen“."
+    },
+    {
+      "words": [
+        "到来|dao4 lai2",
+        "来|lai2"
+      ],
+      "why": "来 heißt „kommen“; 到来 ist das Kommen als Nomen, etwa eines Tages oder Gastes (这一天的到来), und klingt geschrieben."
+    },
+    {
+      "words": [
+        "仍然|reng2 ran2",
+        "仍|reng2",
+        "还是|hai2 shi5"
+      ],
+      "why": "仍然 heißt „immer noch, trotzdem“ und klingt gehoben; 仍 ebenso, kürzer und noch schriftlicher; im Gespräch sagt man meist 还是 oder 还."
+    },
+    {
+      "words": [
+        "生命|sheng1 ming4",
+        "人生|ren2 sheng1",
+        "生活|sheng1 huo2",
+        "日子|ri4 zi5",
+        "活|huo2"
+      ],
+      "why": "生命 ist das Leben selbst, das man hat oder verliert; 人生 der Lebensweg; 生活 und 日子 das tägliche Leben; 活 heißt „leben, am Leben sein“."
+    },
+    {
+      "words": [
+        "活|huo2",
+        "工作|gong1 zuo4"
+      ],
+      "why": "活 heißt umgangssprachlich auch „Arbeit“, die man erledigt (干活); 工作 ist die Arbeit, die Stelle."
+    },
+    {
+      "words": [
+        "老家|lao3 jia1",
+        "家乡|jia1 xiang1"
+      ],
+      "why": "老家 ist der Ort, aus dem die Familie stammt (回老家); 家乡 ist die Heimat, mit mehr Gefühl, auch in Liedern und Texten."
+    },
+    {
+      "words": [
+        "无|wu2",
+        "没有|mei2 you3"
+      ],
+      "why": "无 heißt „kein, ohne“, geschrieben und in festen Ausdrücken (无儿无女); im Gespräch sagt man 没有."
+    },
+    {
+      "words": [
+        "北部|bei3 bu4",
+        "北|bei3",
+        "北方|bei3 fang1"
+      ],
+      "why": "北部 ist der nördliche Teil eines Gebiets (中国北部); 北 ist die Himmelsrichtung (往北走); 北方 ist der Norden allgemein, oft Nordchina."
+    },
+    {
+      "words": [
+        "东部|dong1 bu4",
+        "东|dong1",
+        "东方|dong1 fang1"
+      ],
+      "why": "东部 ist der östliche Teil eines Gebiets (德国东部); 东 ist die Himmelsrichtung; 东方 ist der Osten allgemein, auch „Orient“."
+    },
+    {
+      "words": [
+        "周围|zhou1 wei2",
+        "附近|fu4 jin4",
+        "环境|huan2 jing4"
+      ],
+      "why": "周围 ist, was ringsum liegt (周围都是山); 附近 heißt „in der Nähe“; 环境 ist das Umfeld oder die Umwelt."
+    },
+    {
+      "words": [
+        "片|pian4",
+        "块|kuai4",
+        "张|zhang1"
+      ],
+      "why": "片 zählt dünne Scheiben und Flächen (一片面包, 一片森林); 张 zählt Blätter, Tische, Betten; 块 zählt Stücke (一块蛋糕)."
+    },
+    {
+      "words": [
+        "市场|shi4 chang3",
+        "市|shi4"
+      ],
+      "why": "市场 ist der Markt (去市场买菜); 市 ist die Stadt (北京市), „Markt“ nur in Wörtern wie 超市."
+    },
+    {
+      "words": [
+        "儿童|er2 tong2",
+        "孩子|hai2 zi5",
+        "小朋友|xiao3 peng2 you3",
+        "小孩儿|xiao3 hai2 r5"
+      ],
+      "why": "儿童 sind Kinder allgemein und klingt geschrieben (儿童节); 孩子 ist das Kind, auch das eigene; 小朋友 spricht Kinder freundlich an; 小孩儿 ist locker."
+    },
+    {
+      "words": [
+        "生|sheng1",
+        "外|wai4"
+      ],
+      "why": "生 heißt „fremd“ im Sinn von „unbekannt“ (生词); 外 heißt „außen, ausländisch“ (外国)."
+    },
+    {
+      "words": [
+        "生|sheng1",
+        "出生|chu1 sheng1"
+      ],
+      "why": "生 heißt „gebären“ und „geboren werden“ (生孩子); 出生 heißt nur „geboren werden“ (1945年出生)."
+    },
+    {
+      "words": [
+        "社会|she4 hui4",
+        "公司|gong1 si1"
+      ],
+      "why": "社会 ist die Gesellschaft, in der alle leben; 公司 ist eine Firma, auch Aktiengesellschaft."
     }
   ],
   "examples": {
@@ -858,6 +6146,113 @@
     "乘车，乘飞机。": "Mit dem Auto fahren, fliegen.",
     "火车很快。": "Der Zug ist schnell.",
     "快走！": "Schnell, geh!",
-    "明天去汉堡，欣怡很兴奋。": "Morgen geht es nach Hamburg, Xinyi ist ganz aufgeregt."
+    "明天去汉堡，欣怡很兴奋。": "Morgen geht es nach Hamburg, Xinyi ist ganz aufgeregt.",
+    "他父亲是医生。": "Sein Vater ist Arzt.",
+    "丽娜的母亲是老师。": "Lenas Mutter ist Lehrerin.",
+    "这是一个很快乐的家庭。": "Das ist eine sehr fröhliche Familie.",
+    "这个孩子很有礼貌。": "Dieses Kind ist sehr höflich.",
+    "别客气！": "Keine Ursache!",
+    "北京的冬天很寒冷。": "Der Winter in Peking ist eisig.",
+    "今天真冷！": "Heute ist es wirklich kalt!",
+    "他吹了一下热茶。": "Er hat kurz auf den heißen Tee gepustet.",
+    "外面刮风了。": "Draußen ist Wind aufgekommen.",
+    "房间里很暖和。": "Im Zimmer ist es schön warm.",
+    "今天太热了。": "Heute ist es zu heiß.",
+    "她每天戴帽子。": "Sie trägt jeden Tag eine Mütze.",
+    "这个菜味道很好。": "Dieses Gericht schmeckt sehr gut.",
+    "这个蛋糕有咖啡味。": "Dieser Kuchen schmeckt nach Kaffee.",
+    "好香！": "Das riecht gut!",
+    "这个菜很好吃。": "Dieses Gericht ist sehr lecker.",
+    "这是一个著名的景点。": "Das ist eine berühmte Sehenswürdigkeit.",
+    "这个饭馆很有名。": "Dieses Restaurant ist sehr bekannt.",
+    "汉堡是一个美丽的城市。": "Hamburg ist eine schöne Stadt.",
+    "你的衣服真漂亮！": "Deine Kleidung ist wirklich hübsch!",
+    "你帮我拍一张吧。": "Mach doch bitte ein Foto von mir.",
+    "这里不能拍照。": "Hier darf man nicht fotografieren.",
+    "周末城里人很多。": "Am Wochenende ist in der Stadt viel los.",
+    "汉堡是一个大城市。": "Hamburg ist eine große Stadt.",
+    "许多人在河边拍照。": "Viele Leute fotografieren am Fluss.",
+    "好多人！": "So viele Leute!",
+    "我们的爱好相同。": "Wir haben dieselben Hobbys.",
+    "她也问了同样的问题。": "Sie hat dieselbe Frage auch gestellt.",
+    "我跟你一样。": "Mir geht es genauso wie dir.",
+    "外面很冷，房间里却很暖和。": "Draußen ist es kalt, drinnen dagegen schön warm.",
+    "我对这里不太熟悉。": "Hier kenne ich mich nicht so gut aus.",
+    "我认识他。": "Ich kenne ihn.",
+    "这在中国很平常。": "Das ist in China ganz normal.",
+    "我平时七点起床。": "An normalen Tagen stehe ich um sieben auf.",
+    "你要按时吃药。": "Du musst die Medizin regelmäßig nehmen.",
+    "火车准时到了。": "Der Zug ist pünktlich angekommen.",
+    "他仔细看了这个文件。": "Er hat sich das Dokument genau angesehen.",
+    "老李是一个很细心的人。": "Lao Li ist ein sehr aufmerksamer Mensch.",
+    "这个翻译有一个错误。": "In dieser Übersetzung ist ein Fehler.",
+    "你写错了。": "Du hast es falsch geschrieben.",
+    "我困了，想睡觉。": "Ich bin müde und will schlafen.",
+    "我今天很累。": "Ich bin heute sehr erschöpft.",
+    "资料已发给您。": "Die Unterlagen sind Ihnen bereits geschickt worden.",
+    "我已经吃饭了。": "Ich habe schon gegessen.",
+    "他在文件里查找错误。": "Er sucht im Dokument nach Fehlern.",
+    "我在找我的手机。": "Ich suche mein Handy.",
+    "这个办法能够解决问题。": "Mit dieser Methode lässt sich das Problem lösen.",
+    "我明天不能来。": "Ich kann morgen nicht kommen.",
+    "有什么困难，就告诉我。": "Wenn es Schwierigkeiten gibt, sag mir Bescheid.",
+    "汉字很难写。": "Chinesische Zeichen sind schwer zu schreiben.",
+    "我们明天继续工作。": "Morgen arbeiten wir weiter.",
+    "你说下去，我在听。": "Sprich weiter, ich höre zu.",
+    "我的材料都准备好了。": "Meine Unterlagen sind alle fertig.",
+    "我在网上查了很多资料。": "Ich habe im Internet viel nachgelesen.",
+    "这些词语很难翻译。": "Diese Ausdrücke sind schwer zu übersetzen.",
+    "这个词是什么意思？": "Was bedeutet dieses Wort?",
+    "工资不太高，不过离学校很近。": "Der Lohn ist nicht besonders hoch, aber es ist nah an der Uni.",
+    "工厂离公司有四十公里。": "Die Fabrik ist vierzig Kilometer vom Büro entfernt.",
+    "我们按照时间表参观。": "Wir besichtigen alles nach dem Zeitplan.",
+    "工人们正在干活儿。": "Die Arbeiter sind gerade bei der Arbeit.",
+    "这个东西怎么使用？": "Wie benutzt man dieses Ding?",
+    "这家工厂不仅在中国卖自行车，而且卖到了外国。": "Diese Fabrik verkauft ihre Fahrräder nicht nur in China, sondern auch im Ausland.",
+    "不光客人是第一次来，丽娜也是。": "Nicht nur die Gäste sind zum ersten Mal hier, Lena auch.",
+    "这辆车值多少钱？": "Wie viel ist dieses Rad wert?",
+    "这本书值得看。": "Dieses Buch lohnt sich zu lesen.",
+    "我们厂，厂里。": "Unser Werk, im Werk.",
+    "按小时，按时。": "Pro Stunde, pünktlich.",
+    "晚餐七点开始。": "Das Abendessen beginnt um sieben.",
+    "这条鱼很鲜。": "Der Fisch ist sehr frisch.",
+    "尽管很累，但是丽娜很高兴。": "Obwohl Lena müde ist, ist sie froh.",
+    "你们尽管问。": "Fragt ruhig.",
+    "浩然很得意。": "Haoran ist sehr zufrieden mit sich.",
+    "我今天很烦。": "Ich bin heute genervt.",
+    "我讨厌下雨。": "Ich mag keinen Regen.",
+    "这件事很麻烦。": "Diese Sache ist sehr umständlich.",
+    "这个姑娘很漂亮。": "Diese junge Frau ist sehr hübsch.",
+    "那个小女孩儿五岁。": "Das kleine Mädchen dort ist fünf Jahre alt.",
+    "他脾气很好。": "Er ist sehr gutmütig.",
+    "今天我心情很好。": "Heute bin ich gut gelaunt.",
+    "这是一个愉快的周末。": "Das ist ein schönes Wochenende.",
+    "生日快乐！": "Alles Gute zum Geburtstag!",
+    "他们很幸福。": "Sie sind sehr glücklich.",
+    "我感觉有点儿冷。": "Mir ist ein bisschen kalt.",
+    "他感到很高兴。": "Er freut sich sehr.",
+    "今天我来付钱。": "Heute zahle ich.",
+    "可以用手机支付。": "Man kann mit dem Handy bezahlen.",
+    "我会修自行车。": "Ich kann Fahrräder reparieren.",
+    "冰箱坏了，要找人修理。": "Der Kühlschrank ist kaputt, jemand muss ihn reparieren.",
+    "杯子破了。": "Die Tasse ist kaputt.",
+    "我的手机坏了。": "Mein Handy ist kaputt.",
+    "夜里很安静。": "Nachts ist es sehr ruhig.",
+    "北京的夜晚很漂亮。": "Peking ist nachts sehr schön.",
+    "她在院子里大声喊。": "Sie ruft im Hof laut.",
+    "他叫我。": "Er ruft mich.",
+    "房租要增加五百块。": "Die Miete soll um fünfhundert Yuan steigen.",
+    "他的汉语提高了很多。": "Sein Chinesisch ist viel besser geworden.",
+    "她在整理桌子上的书。": "Sie sortiert die Bücher auf dem Tisch.",
+    "这样分垃圾是正确的。": "So trennt man den Müll richtig.",
+    "例如，塑料和纸不能放在一起。": "Plastik und Papier zum Beispiel dürfen nicht zusammen.",
+    "用自己的袋子，可以减少垃圾。": "Wer eine eigene Tasche benutzt, macht weniger Müll.",
+    "十减三是七。": "Zehn minus drei ist sieben.",
+    "德国有很多森林。": "In Deutschland gibt es viel Wald.",
+    "树林里很安静。": "Im Wäldchen ist es sehr still.",
+    "由于空气污染，今天的体育课不上了。": "Wegen der Luftverschmutzung fällt heute der Sportunterricht aus.",
+    "错了很多，她只能重新做一遍。": "Sie hat viele Fehler und muss alles noch einmal machen.",
+    "王老师再次告诉大家。": "Herr Wang sagt es allen noch einmal.",
+    "这个字写错了，重写一遍吧。": "Dieses Zeichen ist falsch, schreib es noch einmal."
   }
 }

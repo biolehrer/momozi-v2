@@ -2,7 +2,7 @@
   "level": 4,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "units": [
     {
@@ -52,6 +52,456 @@
         {
           "text": "ungefähre Zahlen und Uhrzeiten angeben",
           "sentence": "h4-l08-s20"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u03",
+      "hanzi": "寒",
+      "pinyin": "han2",
+      "meaning": "kalt",
+      "from": "寒冷|han2 leng3",
+      "can": [
+        {
+          "text": "Gästen sagen, dass sie ruhig weitermachen sollen",
+          "sentence": "h4-l10-s23"
+        },
+        {
+          "text": "sagen, wie furchtbar kalt es ist",
+          "sentence": "h4-l11-s21"
+        },
+        {
+          "text": "sagen, was du nicht besonders gern isst",
+          "sentence": "h4-l12-s23"
+        },
+        {
+          "text": "Unterschiede mit einem Beispiel beschreiben",
+          "sentence": "h4-l14-s22"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u04",
+      "hanzi": "译",
+      "pinyin": "yi4",
+      "meaning": "übersetzen",
+      "from": "翻译|fan1 yi4",
+      "can": [
+        {
+          "text": "sagen, was an einem Job gut ist und was nicht",
+          "sentence": "h4-l15-s24"
+        },
+        {
+          "text": "sagen, worin jemand gut ist",
+          "sentence": "h4-l16-s10"
+        },
+        {
+          "text": "sagen, wie oft du etwas gemacht hast",
+          "sentence": "h4-l17-s23"
+        },
+        {
+          "text": "Arbeit und Freundschaft auseinanderhalten",
+          "sentence": "h4-l18-s30"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u05",
+      "hanzi": "谈",
+      "pinyin": "tan2",
+      "meaning": "sprechen",
+      "from": "谈|tan2",
+      "can": [
+        {
+          "text": "sagen, in welcher Rolle jemand etwas tut",
+          "sentence": "h4-l20-s15"
+        },
+        {
+          "text": "aufzählen, was etwas nicht nur, sondern auch ist",
+          "sentence": "h4-l21-s15"
+        },
+        {
+          "text": "mit doppelter Verneinung betonen",
+          "sentence": "h4-l23-s17"
+        },
+        {
+          "text": "sagen, was trotz allem gut ausgeht",
+          "sentence": "h4-l24-s23"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u06",
+      "hanzi": "情",
+      "pinyin": "qing2",
+      "meaning": "Gefühl",
+      "from": "爱情|ai4 qing2",
+      "can": [
+        {
+          "text": "beschreiben, wie jemand ist: sowohl … als auch",
+          "sentence": "h4-l25-s29"
+        },
+        {
+          "text": "fragen, ob jemand Zeit hat",
+          "sentence": "h4-l26-s03"
+        },
+        {
+          "text": "versprechen, etwas nie wieder zu tun",
+          "sentence": "h4-l28-s11"
+        },
+        {
+          "text": "sagen, dass du glücklich bist",
+          "sentence": "h4-l29-s23"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u07",
+      "hanzi": "租",
+      "pinyin": "zu1",
+      "meaning": "mieten",
+      "from": "租|zu1",
+      "can": [
+        {
+          "text": "sagen, dass du etwas in Kauf nimmst",
+          "sentence": "h4-l30-s17"
+        },
+        {
+          "text": "fragen, warum etwas kaputt ist",
+          "sentence": "h4-l31-s32"
+        },
+        {
+          "text": "sagen, dass etwas einfach nicht klappt",
+          "sentence": "h4-l32-s16"
+        },
+        {
+          "text": "beim Putzen Aufgaben verteilen",
+          "sentence": "h4-l33-s01"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u08",
+      "hanzi": "林",
+      "pinyin": "lin2",
+      "meaning": "Wald",
+      "from": "森林|sen1 lin2",
+      "can": [
+        {
+          "text": "sagen, wohin etwas gehört",
+          "sentence": "h4-l34-s16"
+        },
+        {
+          "text": "sagen: egal, was passiert",
+          "sentence": "h4-l35-s08"
+        },
+        {
+          "text": "Bäume und Säcke zählen",
+          "sentence": "h4-l36-s16"
+        },
+        {
+          "text": "Gründe und Folgen nennen",
+          "sentence": "h4-l38-s16"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u09",
+      "hanzi": "播",
+      "pinyin": "bo1",
+      "meaning": "senden",
+      "from": "播放|bo1 fang4",
+      "can": [
+        {
+          "text": "staunen, wenn etwas Unerwartetes passiert",
+          "sentence": "h4-l39-s03"
+        },
+        {
+          "text": "sagen, von wem etwas getan wurde",
+          "sentence": "h4-l40-s27"
+        },
+        {
+          "text": "noch etwas ergänzen: außerdem",
+          "sentence": "h4-l41-s16"
+        },
+        {
+          "text": "sagen, dass etwas auf jeden Fall gilt",
+          "sentence": "h4-l43-s24"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u10",
+      "hanzi": "习",
+      "pinyin": "xi2",
+      "meaning": "üben, lernen",
+      "from": "自习|zi4 xi2",
+      "can": [
+        {
+          "text": "sagen, wozu du etwas tust",
+          "sentence": "h4-l44-s25"
+        },
+        {
+          "text": "sagen, dass jedes bisschen zählt",
+          "sentence": "h4-l45-s09"
+        },
+        {
+          "text": "sagen, was meistens so ist",
+          "sentence": "h4-l46-s17"
+        },
+        {
+          "text": "jemandem Mut machen",
+          "sentence": "h4-l47-s22"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u11",
+      "hanzi": "试",
+      "pinyin": "shi4",
+      "meaning": "Prüfung",
+      "from": "考试|kao3 shi4",
+      "can": [
+        {
+          "text": "vermuten, was passieren könnte",
+          "sentence": "h4-l48-s16"
+        },
+        {
+          "text": "sagen, wie stark etwas ist: äußerst, vor allem",
+          "sentence": "h4-l49-s22"
+        },
+        {
+          "text": "nachfragen, wie etwas denn nun ist",
+          "sentence": "h4-l50-s05"
+        },
+        {
+          "text": "trösten: kein Grund, traurig zu sein",
+          "sentence": "h4-l51-s23"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u12",
+      "hanzi": "毕",
+      "pinyin": "bi4",
+      "meaning": "abschließen",
+      "from": "毕业|bi4 ye4",
+      "can": [
+        {
+          "text": "noch etwas hinzufügen: und außerdem",
+          "sentence": "h4-l52-s17"
+        },
+        {
+          "text": "ankündigen, was bald kommt",
+          "sentence": "h4-l53-s09"
+        },
+        {
+          "text": "über eine Aufführung sprechen",
+          "sentence": "h4-l54-s32"
+        },
+        {
+          "text": "Lieder, Bilder und Klaviere zählen",
+          "sentence": "h4-l55-s27"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u13",
+      "hanzi": "旅",
+      "pinyin": "lv3",
+      "meaning": "reisen",
+      "from": "旅行|lv3 xing2",
+      "can": [
+        {
+          "text": "eine Reise planen und ein Hotel buchen",
+          "sentence": "h4-l56-s23"
+        },
+        {
+          "text": "sagen: entweder das eine oder das andere",
+          "sentence": "h4-l56-s15"
+        },
+        {
+          "text": "über eine lange Fahrt hin und zurück sprechen",
+          "sentence": "h4-l57-s16"
+        },
+        {
+          "text": "sagen, ab wann etwas gilt",
+          "sentence": "h4-l59-s19"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u14",
+      "hanzi": "村",
+      "pinyin": "cun1",
+      "meaning": "Dorf",
+      "from": "村|cun1",
+      "can": [
+        {
+          "text": "sagen, dass etwas sogar für jemanden gilt",
+          "sentence": "h4-l60-s30"
+        },
+        {
+          "text": "eine schöne Aussicht in den Bergen beschreiben",
+          "sentence": "h4-l61-s16"
+        },
+        {
+          "text": "im Restaurant die Rechnung lesen und bezahlen",
+          "sentence": "h4-l62-s10"
+        },
+        {
+          "text": "erzählen, dass bei einem Fest viel los ist",
+          "sentence": "h4-l63-s01"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u15",
+      "hanzi": "友",
+      "pinyin": "you3",
+      "meaning": "Freund",
+      "from": "友谊|you3 yi4",
+      "can": [
+        {
+          "text": "dringend bitten: bloß nicht vergessen",
+          "sentence": "h4-l64-s09"
+        },
+        {
+          "text": "über gemeinsame Erinnerungen sprechen",
+          "sentence": "h4-l65-s27"
+        },
+        {
+          "text": "Ratschläge geben: wenn …, dann …, sonst …",
+          "sentence": "h4-l66-s17"
+        },
+        {
+          "text": "zwei Städte miteinander vergleichen",
+          "sentence": "h4-l67-s25"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u16",
+      "hanzi": "空",
+      "pinyin": "kong1",
+      "meaning": "leer",
+      "from": "空|kong1",
+      "can": [
+        {
+          "text": "Möbel umstellen und zu zweit tragen",
+          "sentence": "h4-l68-s10"
+        },
+        {
+          "text": "sagen, dass du etwas auch dann tust, wenn …",
+          "sentence": "h4-l69-s29"
+        },
+        {
+          "text": "eine Verkehrsregel verstehen und erklären",
+          "sentence": "h4-l70-s25"
+        },
+        {
+          "text": "Gründe ordnen: zuerst …, dann …",
+          "sentence": "h4-l71-s15"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u17",
+      "hanzi": "研",
+      "pinyin": "yan2",
+      "meaning": "forschen",
+      "from": "研究|yan2 jiu1",
+      "can": [
+        {
+          "text": "erzählen, worüber jemand forscht",
+          "sentence": "h4-l72-s01"
+        },
+        {
+          "text": "Ergebnisse einer Umfrage mit Brüchen und Prozenten nennen",
+          "sentence": "h4-l73-s25"
+        },
+        {
+          "text": "nachfragen, was etwas für dich heißt",
+          "sentence": "h4-l74-s25"
+        },
+        {
+          "text": "von einer ersten Unterrichtsstunde erzählen",
+          "sentence": "h4-l75-s10"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u18",
+      "hanzi": "队",
+      "pinyin": "dui4",
+      "meaning": "Mannschaft",
+      "from": "队|dui4",
+      "can": [
+        {
+          "text": "sagen, wer zu was gewählt wird",
+          "sentence": "h4-l76-s17"
+        },
+        {
+          "text": "Fortschritte beschreiben: von Tag zu Tag",
+          "sentence": "h4-l77-s09"
+        },
+        {
+          "text": "sagen, was selbst dann gilt: selbst wenn …",
+          "sentence": "h4-l78-s33"
+        },
+        {
+          "text": "über jemanden spotten: und das will … sein",
+          "sentence": "h4-l79-s33"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u19",
+      "hanzi": "购",
+      "pinyin": "gou4",
+      "meaning": "kaufen",
+      "from": "网购|wang3 gou4",
+      "can": [
+        {
+          "text": "online einkaufen und Preise vergleichen",
+          "sentence": "h4-l80-s04"
+        },
+        {
+          "text": "dich über eine falsche Lieferung beschweren",
+          "sentence": "h4-l81-s25"
+        },
+        {
+          "text": "Fieber, Husten und Kopfschmerzen beschreiben",
+          "sentence": "h4-l82-s09"
+        },
+        {
+          "text": "sagen, dass etwas sein muss, ob man will oder nicht",
+          "sentence": "h4-l83-s29"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u20",
+      "hanzi": "乡",
+      "pinyin": "xiang1",
+      "meaning": "Heimat",
+      "from": "家乡|jia1 xiang1",
+      "can": [
+        {
+          "text": "sagen, dass du auf jeden Fall kommst",
+          "sentence": "h4-l84-s10"
+        },
+        {
+          "text": "beschreiben, wie sich unterwegs etwas verändert",
+          "sentence": "h4-l85-s15"
+        },
+        {
+          "text": "von einem langen Leben erzählen",
+          "sentence": "h4-l86-s22"
+        },
+        {
+          "text": "einen runden Geburtstag beschreiben",
+          "sentence": "h4-l87-s09"
         }
       ]
     }

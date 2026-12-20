@@ -2,7 +2,7 @@
   "level": 4,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "meanings": {
     "梦想|meng4 xiang3": {
@@ -48,6 +48,250 @@
     "乘坐|cheng2 zuo4": {
       "m": "fahren mit (förmlich)",
       "was": "fahren mit"
+    },
+    "家庭|jia1 ting2": {
+      "m": "Familie (als Ganzes); Haushalt",
+      "was": "Familie; Haushalt"
+    },
+    "寒冷|han2 leng3": {
+      "m": "eisig kalt; kalt",
+      "was": "kalt; eisig"
+    },
+    "味|wei4": {
+      "m": "Geruch; Geschmack (nach etwas)",
+      "was": "Geschmack; Geruch"
+    },
+    "城|cheng2": {
+      "m": "Stadt (als Ort), Innenstadt; Stadtmauer",
+      "was": "Stadt; Stadtmauer"
+    },
+    "许多|xu3 duo1": {
+      "m": "viele (eher geschrieben)",
+      "was": "viele"
+    },
+    "相同|xiang1 tong2": {
+      "m": "identisch; gleich",
+      "was": "gleich; identisch"
+    },
+    "同样|tong2 yang4": {
+      "m": "ebenso, derselbe; gleich",
+      "was": "gleich; ebenso"
+    },
+    "却|que4": {
+      "m": "jedoch, dagegen; aber",
+      "was": "aber; jedoch"
+    },
+    "按时|an4 shi2": {
+      "m": "zur festgelegten Zeit; pünktlich",
+      "was": "pünktlich"
+    },
+    "细心|xi4 xin1": {
+      "m": "aufmerksam; sorgfältig",
+      "was": "sorgfältig; aufmerksam"
+    },
+    "已|yi3": {
+      "m": "schon (geschrieben); bereits",
+      "was": "schon; bereits"
+    },
+    "困|kun4": {
+      "m": "schläfrig; müde; in Not sein, festsitzen",
+      "was": "müde; schläfrig; in Not sein, festsitzen"
+    },
+    "能够|neng2 gou4": {
+      "m": "in der Lage sein; können",
+      "was": "können"
+    },
+    "查找|cha2 zhao3": {
+      "m": "heraussuchen; suchen; nachschlagen",
+      "was": "suchen; nachschlagen"
+    },
+    "词语|ci2 yu3": {
+      "m": "Ausdruck; Wort",
+      "was": "Wort; Ausdruck"
+    },
+    "不过|bu2 guo4": {
+      "m": "allerdings; aber; nur",
+      "was": "aber; jedoch; nur"
+    },
+    "厂|chang3": {
+      "m": "Werk; Fabrik",
+      "was": "Fabrik"
+    },
+    "使用|shi3 yong4": {
+      "m": "verwenden (förmlich); benutzen",
+      "was": "benutzen; verwenden"
+    },
+    "不仅|bu4 jin3": {
+      "m": "nicht nur (gehoben)",
+      "was": "nicht nur"
+    },
+    "不光|bu4 guang1": {
+      "m": "nicht nur (mündlich)",
+      "was": "nicht nur"
+    },
+    "晚餐|wan3 can1": {
+      "m": "Abendessen (förmlich)",
+      "was": "Abendessen"
+    },
+    "鲜|xian1": {
+      "m": "frisch und voller Geschmack; frisch",
+      "was": "frisch"
+    },
+    "尽管|jin3 guan3": {
+      "m": "obwohl, auch wenn; ohne Bedenken",
+      "was": "obwohl; ruhig (ohne Bedenken)"
+    },
+    "得意|de2 yi4": {
+      "m": "selbstzufrieden; stolz",
+      "was": "stolz; selbstzufrieden"
+    },
+    "安排|an1 pai2": {
+      "m": "arrangieren; einplanen",
+      "was": "planen; arrangieren"
+    },
+    "场|chang3": {
+      "m": "Zählwort für Veranstaltungen; Schauplatz, Gelände",
+      "was": "Platz (Ort); Zählwort für Veranstaltungen"
+    },
+    "姑娘|gu1 niang5": {
+      "m": "junge Frau; Mädchen, Mädel",
+      "was": "Mädchen, Mädel"
+    },
+    "愉快|yu2 kuai4": {
+      "m": "angenehm; fröhlich",
+      "was": "fröhlich; angenehm"
+    },
+    "支付|zhi1 fu4": {
+      "m": "bezahlen (förmlich); begleichen",
+      "was": "bezahlen"
+    },
+    "修理|xiu1 li3": {
+      "m": "instand setzen; reparieren",
+      "was": "reparieren"
+    },
+    "夜晚|ye4 wan3": {
+      "m": "Nachtzeit; Nacht",
+      "was": "Nacht"
+    },
+    "整理|zheng3 li3": {
+      "m": "ordnen; aufräumen",
+      "was": "aufräumen; ordnen"
+    },
+    "增加|zeng1 jia1": {
+      "m": "steigen, zunehmen; erhöhen",
+      "was": "erhöhen; zunehmen"
+    },
+    "正确|zheng4 que4": {
+      "m": "korrekt; richtig",
+      "was": "richtig; korrekt"
+    },
+    "例如|li4 ru2": {
+      "m": "zum Beispiel (in Texten)",
+      "was": "zum Beispiel"
+    },
+    "减|jian3": {
+      "m": "abziehen, minus; verringern",
+      "was": "verringern; abziehen"
+    },
+    "树林|shu4 lin2": {
+      "m": "Wäldchen; Wald",
+      "was": "Wald; Wäldchen"
+    },
+    "由于|you2 yu2": {
+      "m": "aufgrund, wegen",
+      "was": "wegen; da"
+    },
+    "活动|huo2 dong4": {
+      "m": "Aktion, Veranstaltung; Aktivität",
+      "was": "Aktivität; Veranstaltung; sich bewegen"
+    },
+    "加入|jia1 ru4": {
+      "m": "mitmachen, beitreten",
+      "was": "beitreten; hinzufügen"
+    },
+    "由|you2": {
+      "m": "durch (wer etwas tut); von",
+      "was": "von; durch; wegen"
+    },
+    "重|chong2": {
+      "m": "von vorn (vor einsilbigen Verben); wiederholen",
+      "was": "erneut; wieder; wiederholen"
+    },
+    "关键|guan1 jian4": {
+      "m": "entscheidender Punkt; entscheidend",
+      "was": "Schlüssel(punkt); entscheidend"
+    },
+    "定|ding4": {
+      "m": "feststehen; festlegen",
+      "was": "festlegen; bestimmt"
+    },
+    "交|jiao1": {
+      "m": "abgeben; übergeben; Freunde finden",
+      "was": "übergeben; abgeben; (Freunde) finden"
+    },
+    "早餐|zao3 can1": {
+      "m": "Frühstück (förmlich)",
+      "was": "Frühstück"
+    },
+    "午餐|wu3 can1": {
+      "m": "Mittagessen (förmlich)",
+      "was": "Mittagessen"
+    },
+    "风景|feng1 jing3": {
+      "m": "Landschaft, Szenerie",
+      "was": "Landschaft"
+    },
+    "度假|du4 jia4": {
+      "m": "Ferien verbringen; Urlaub machen",
+      "was": "Urlaub machen"
+    },
+    "厕所|ce4 suo3": {
+      "m": "Toilette (direktes Wort)",
+      "was": "Toilette"
+    },
+    "道路|dao4 lu4": {
+      "m": "Verkehrsweg; Straße; Weg",
+      "was": "Straße; Weg"
+    },
+    "无聊|wu2 liao2": {
+      "m": "öde, langweilig; gelangweilt",
+      "was": "langweilig; gelangweilt"
+    },
+    "零食|ling2 shi2": {
+      "m": "Knabberzeug; Snack",
+      "was": "Snack; Knabberzeug"
+    },
+    "小吃|xiao3 chi1": {
+      "m": "kleine Gerichte, Imbiss; Snack",
+      "was": "Snack; Imbiss"
+    },
+    "旅行|lv3 xing2": {
+      "m": "eine Reise machen; reisen; Reise",
+      "was": "reisen; Reise"
+    },
+    "旅馆|lv3 guan3": {
+      "m": "einfaches Hotel, Pension; Hotel",
+      "was": "Hotel; Pension"
+    },
+    "美好|mei3 hao3": {
+      "m": "wunderbar (Leben, Zeit); schön",
+      "was": "schön; wunderbar"
+    },
+    "自|zi4": {
+      "m": "von, seit (geschrieben); selbst",
+      "was": "selbst; von, seit"
+    },
+    "食物|shi2 wu4": {
+      "m": "Nahrung; Essen",
+      "was": "Essen; Nahrung"
+    },
+    "道|dao4": {
+      "m": "Zählwort für Aufgaben; Weg; sagen",
+      "was": "Weg; Zählwort für Aufgaben; sagen"
+    },
+    "大自然|da4 zi4 ran2": {
+      "m": "die freie Natur; Natur",
+      "was": "Natur"
     }
   }
 }

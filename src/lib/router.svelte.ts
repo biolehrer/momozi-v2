@@ -129,6 +129,12 @@ export function back(fallback = '/') {
 /** zuletzt offene Seiten von „Üben“ und den Optionen, solange ein anderer Reiter offen ist */
 const memory = new Map<Tab, string[]>()
 
+/** Seite, die ein Tipp auf Reiter `tab` öffnen würde (die zuletzt offene Unterseite oder seine Startseite) */
+export function tabPage(tab: Tab): string {
+  const pages = memory.get(tab)
+  return pathOf(pages?.[pages.length - 1] ?? tab)
+}
+
 /** Tipp auf einen Reiter der Hauptnavigation (lib/tabs.ts); `false`, wenn seine Startseite schon offen ist */
 export function goTab(tab: Tab): boolean {
   const move = tabMove([...trail(), current()], tab, memory)

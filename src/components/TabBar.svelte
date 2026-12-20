@@ -5,13 +5,20 @@
   //  Tablet quer / PC (≥ 1100 px): Seitenleiste links mit Namen
   import Icon from './Icon.svelte'
   import Logo from './Logo.svelte'
-  import { onMount, tick } from 'svelte'
-  import { goTab, nextRoute, route } from '../lib/router.svelte'
+  import { mount, onMount, tick, unmount, type Component } from 'svelte'
+  import { goTab, nextRoute, route, tabPage } from '../lib/router.svelte'
+  import { PREVIEW } from '../lib/preview'
   import { tabOf, type Tab } from '../lib/tabs'
   import { streak } from '../lib/streak.svelte'
   import { glideWith, hoverGlide } from '../lib/glide'
   import { tabPager } from '../lib/tab-pager'
   import { still } from '../lib/motion'
+
+  /**
+   * Seiten, die die Leiste vorab unsichtbar aufbauen darf, damit sie beim Wischen schon als Abbild bereitliegen (je
+   * Reiter seine Startseite; der Lernpfad fehlt, er tut beim Aufbau zu viel: Rolle, Momo, Vorladen)
+   */
+  let { previews = {} }: { previews?: Partial<Record<Tab, Component>> } = $props()
 
   const tabs = [
     { path: '/', label: 'Lernen', icon: 'flag' },
@@ -22,6 +29,26 @@
   function isCurrent(path: string) {
     return tabOf(route.path) === path
   }
+
+  /**
+   * Reiter, über dem nach dem Wischen losgelassen wurde: Die Seite wird erst echt, wenn alles steht (lib/tab-pager.ts),
+   * die Leiste zeigt ihn aber gleich als gewählt
+   */
+  let landing = $state<Tab | null>(null)
+  const marked = (path: string) => (landing ?? tabOf(route.path)) === path
+  $effect(() => {
+    if (!landing) return
+    if (tabOf(route.path) === landing) {
+      landing = null
+      return
+    }
+    // falls der Wechsel ausbleibt: sobald die Seiten stehen, gilt wieder, was der Router zeigt
+    let frame = requestAnimationFrame(function check() {
+      if (pager.active()) frame = requestAnimationFrame(check)
+      else landing = null
+    })
+    return () => cancelAnimationFrame(frame)
+  })
 
   /** Rail und Seitenleiste (gleiche Bedingung wie unten und in app.css): Markierung hinter dem ganzen Reiter */
   const RAIL = '(min-width: 700px), (orientation: landscape) and (min-width: 560px) and (max-height: 500px)'
@@ -54,6 +81,39 @@
   )
   onMount(() => () => pager.stop())
 
+  // Nach dem Start und nach jeder Lektion (dann kommt die Leiste neu): die Startseiten der anderen Reiter in ruhigen
+  // Momenten einmal aufbauen und abbilden, eine nach der anderen. Nur am Handy, wo man über die Leiste wischt.
+  onMount(() => {
+    let stopped = false
+    const idle = (fn: () => void) =>
+      'requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 2000 }) : setTimeout(fn, 300)
+    const next = (k: number) => {
+      if (stopped || k >= tabs.length) return
+      const t = tabs[k]
+      const page = previews[t.path]
+      if (!page || isCurrent(t.path) || tabPage(t.path) !== t.path || matchMedia(RAIL).matches) return next(k + 1)
+      idle(() => {
+        if (stopped) return
+        void pager
+          .preload(
+            k,
+            (host) => {
+              const c = mount(page, { target: host, context: new Map([[PREVIEW, true]]) })
+              return () => void unmount(c)
+            },
+            // nach einer Lektion stimmen Zahlen und Stand nicht mehr: neu aufbauen
+            true,
+          )
+          .finally(() => next(k + 1))
+      })
+    }
+    const t = setTimeout(() => next(0), 1200)
+    return () => {
+      stopped = true
+      clearTimeout(t)
+    }
+  })
+
   /** erst nach dem Start federt das Symbol eines neu gewählten Reiters, nicht schon beim Öffnen der App */
   let ready = $state(false)
   onMount(() => {
@@ -67,7 +127,17 @@
    */
   function open(tab: Tab) {
     // nach dem Wischen: Die Seiten gleiten schon, der Reiter wechselt ohne Überblenden
-    if (pager.active()) return pager.release(tabs.findIndex((t) => t.path === tab))
+    if (pager.active()) {
+      landing = tab
+      return pager.release(tabs.findIndex((t) => t.path === tab))
+    }
+    // am Handy liegen die Seiten nebeneinander: Ein Tipp schiebt sie hinüber wie das Wischen
+    if (!isCurrent(tab) && !matchMedia(RAIL).matches && !still()) {
+      landing = tab
+      return pager.slide(tabs.findIndex((t) => t.path === tab))
+    }
+    // Abbild der Seite, die man verlässt, fürs nächste Wischen
+    if (!isCurrent(tab)) pager.remember()
     if (!isCurrent(tab) && typeof document.startViewTransition === 'function' && !still()) {
       const root = document.documentElement
       root.dataset.vt = 'tab'
@@ -87,7 +157,14 @@
   }
 </script>
 
-<nav class="tabbar" aria-label="Hauptnavigation">
+<!-- Finger auf der Leiste: Abbilder der Nachbarseiten schon bereitlegen (lib/tab-pager.ts, `prime`) -->
+<nav
+  class="tabbar"
+  aria-label="Hauptnavigation"
+  onpointerdown={() => {
+    if (!matchMedia(RAIL).matches && !still()) pager.prime()
+  }}
+>
   <div class="brand" aria-hidden="true">
     <Logo size={44} />
     <span class="name">Momozì 2</span>
@@ -96,9 +173,9 @@
     {#each tabs as t (t.path)}
       <button
         class="tab"
-        class:current={isCurrent(t.path)}
+        class:current={marked(t.path)}
         data-tab={t.path}
-        aria-current={isCurrent(t.path) ? 'page' : undefined}
+        aria-current={marked(t.path) ? 'page' : undefined}
         onclick={() => open(t.path)}
       >
         <span class="icon-wrap">
