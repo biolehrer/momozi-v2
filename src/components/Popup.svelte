@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { WAVE, edgesOf, heightFor, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, GLASS, FLASK, inertia, stretchShape, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, restIndex, HANDOFF_PX, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, insetShape, GLASS, FLASK, inertia, stretchShape, morphAt, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -149,6 +149,11 @@
     svg.append(path)
     // der Inhalt: eine Kopie des Fensters ohne eigene Fläche
     const copy = node.cloneNode(true) as HTMLElement
+    // Das echte Fenster liegt per transform an seinem Platz (etwa translate(-50%, -50%)), oft um Bruchteile eines
+    // Pixels. Die Bänder mit der Kopie liegen genauso (Lage ohne transform, dann dieselbe Verschiebung), sonst rundet
+    // der Browser ihre Zeilen anders, und sie rückten bei der Übergabe um einen Pixel
+    const placed = new DOMMatrixReadOnly(own.transform === 'none' ? undefined : own.transform)
+    const offset = placed.a === 1 && placed.d === 1 && !placed.b && !placed.c ? { x: placed.e, y: placed.f } : { x: 0, y: 0 }
     copy.removeAttribute('role')
     copy.removeAttribute('aria-modal')
     copy.classList.remove('morphing')
@@ -166,19 +171,26 @@
       transition: 'none',
       opacity: '1',
       background: 'transparent',
-      border: 'none',
+      backgroundClip: 'padding-box',
+      // Der Rand bleibt, nur unsichtbar: Ohne ihn lag der Inhalt (border-box) einen Pixel weiter oben links und war zwei
+      // Pixel breiter als im echten Fenster und rückte bei der Übergabe sichtbar nach
+      borderColor: 'transparent',
       boxShadow: 'none',
     })
     // die Beschriftung des Knopfs entsteht in der Fläche, wenn sie zum Knopf wird (und vergeht beim Öffnen darin)
     const label = from.cloneNode(true) as HTMLElement
+    // Größe ohne Rundung auf ganze Pixel (offsetWidth): sonst stand die Beschriftung bis zu einen halben Pixel neben der
+    // des echten Knopfs und rückte bei der Übergabe nach
+    const lw = parseFloat(look.width) || from.offsetWidth
+    const lh = parseFloat(look.height) || from.offsetHeight
     label.querySelector(':scope > .fold-skin')?.remove()
     label.removeAttribute('aria-haspopup')
     Object.assign(label.style, {
       position: 'absolute',
-      left: `${btn.left + btn.width / 2 - from.offsetWidth / 2}px`,
-      top: `${btn.top + btn.height / 2 - from.offsetHeight / 2}px`,
-      width: `${from.offsetWidth}px`,
-      height: `${from.offsetHeight}px`,
+      left: `${btn.left + btn.width / 2 - lw / 2}px`,
+      top: `${btn.top + btn.height / 2 - lh / 2}px`,
+      width: `${lw}px`,
+      height: `${lh}px`,
       margin: '0',
       background: 'transparent',
       borderColor: 'transparent',
@@ -231,7 +243,8 @@
           total / steps,
         ).map((d, i) => d * (1 - ramp(whole[i], 0.8, 1)))
     const shapes = plain.map((f, i) => stretchShape(f, drip[i]))
-    const paths = shapes.map((f) => funnelPath(f))
+    // der Rand der Form liegt innen wie beim echten Fenster
+    const paths = shapes.map((f) => funnelPath(insetShape(f, (parseFloat(own.borderTopWidth) || 0) / 2)))
     const timing: KeyframeAnimationOptions = { duration: total, easing: 'linear', fill: 'both' }
     // Der Inhalt verformt sich mit der Form: in waagerechte Bänder geschnitten, jedes so breit wie die Form auf seiner
     // Höhe (oben schmal wie der Hals, unten breit). Ein starres Rechteck ragte oben seitlich aus der Form heraus
@@ -241,19 +254,22 @@
     // Alles in der Ebene (Form, Inhalt, Beschriftung) wird im selben Bild aus demselben Schritt gezeichnet. Liefe der
     // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
     // ragte über ihren Rand
+    const base = `translate(${offset.x}px, ${offset.y}px)`
     const bands = Array.from({ length: BANDS }, (_, b) => {
       // Jedes Band ist ein Streifen, der nur seinen Teil der Kopie zeigt. Er wird auf seine eigene Größe gerastert:
       // Als ganze, beschnittene Kopie rasterte jedes Band das ganze Fenster, bei großen Fenstern mit Bildern
       // (Rollen) kam das Zeichnen nicht mehr mit. Der Drehpunkt bleibt die obere linke Ecke des Fensters, so
       // rechnet jedes Band wie das ganze Fenster
-      // die Bänder überlappen um einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint
-      const y0 = Math.max(0, (win.height * b) / BANDS - 0.5)
+      // Die Bänder überlappen um mindestens einen halben Pixel, damit keine Haarlinie zwischen ihnen durchscheint. Sie
+      // beginnen ganze Pixel unter der Oberkante: So rundet der Browser jedes Band und seinen Teil der Kopie wie das
+      // echte Fenster
+      const y0 = Math.max(0, Math.floor((win.height * b) / BANDS - 0.5))
       const y1 = Math.min(win.height, (win.height * (b + 1)) / BANDS + 0.5)
       const band = document.createElement('div')
       Object.assign(band.style, {
         position: 'absolute',
-        left: `${win.left}px`,
-        top: `${win.top + y0}px`,
+        left: `${win.left - offset.x}px`,
+        top: `${win.top - offset.y + y0}px`,
         width: `${win.width}px`,
         height: `${y1 - y0}px`,
         overflow: 'hidden',
@@ -280,10 +296,15 @@
         // Zeile zerrissen, gar nicht mitgezogen wie ein Bild, das nur kleiner wird). Er sitzt mittig in der Form
         const full = (2 * half) / win.width
         const sx = inRow ? full : Math.min(full, sy * Math.max(1, full / sy) ** STRETCH)
-        if (!inRow) return `translate(${round(seen.x - (sx * win.width) / 2 - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
-        return `translate(${round(seen.x - half - win.left)}px, ${round(top - win.top)}px) scale(${round4(sx)}, ${round4(sy)})`
+        const tx = inRow ? seen.x - half - win.left : seen.x - (sx * win.width) / 2 - win.left
+        const ty = top - win.top
+        // Liegt der Inhalt (fast) wie im echten Fenster, steht er genau so: Schon ein Hauch Skalierung ließ den Browser
+        // die Schrift neu abtasten, sie wirkte weicher und wurde bei der Übergabe sichtbar schärfer
+        const off = Math.max(Math.abs(tx), Math.abs(tx + (sx - 1) * win.width), Math.abs(ty), Math.abs(ty + (sy - 1) * win.height))
+        if (off <= HANDOFF_PX) return base
+        return `${base} translate(${round(tx)}px, ${round(ty)}px) scale(${round4(sx)}, ${round4(sy)})`
       })
-      return { band, frames }
+      return { band, frames, part }
     })
     // beim Öffnen gleich zu sehen, noch klein im Knopf, statt später einzublenden
     // Ein einzelner Knopf liegt oft weit vom Fenster (am Handy unten) und ist so breit wie es: Dort vergeht der Inhalt
@@ -294,6 +315,8 @@
     const labels = whole.map((c) => ({ transform: `scale(${round(0.6 + 0.4 * ramp(c, 0.6, 1))})`, opacity: String(round(ramp(c, 0.8, 0.98))) }))
     label.style.willChange = 'transform, opacity'
     let shadeOff = steps + 1
+    let resting = false
+    const frames0 = bands[0].frames
     const paintAt = (k: number) => {
       const t = ramp(whole[k], 0.5, 1)
       path.setAttribute('d', paths[k])
@@ -309,6 +332,17 @@
         band.style.transform = frames[k]
         band.style.opacity = fades[k]
       }
+      // Steht der Inhalt unverformt, ist er keine eigene Ebene mehr: Dann zeichnet der Browser ihn wie das echte Fenster.
+      // Als eigene Ebene stand die Schrift zeilenweise bis zu einem Pixel anders und rückte bei der Übergabe nach
+      const still = frames0[k] === base
+      if (still !== resting) {
+        resting = still
+        for (const { band, part } of bands) {
+          band.style.willChange = still ? 'auto' : 'transform, opacity'
+          // auf deckendem Grund zeichnet der Browser Schrift wie im echten Fenster, auf durchsichtigem kräftiger
+          part.style.backgroundColor = still ? own.backgroundColor : 'transparent'
+        }
+      }
       label.style.transform = labels[k].transform
       label.style.opacity = labels[k].opacity
     }
@@ -318,7 +352,7 @@
     // übernimmt das Fenster, sobald die Form steht. Ebene und Fenster wechseln im selben Bild (beide Animationen laufen
     // auf derselben Uhr; ein Zeitgeber kann ein Bild daneben liegen und ließ das Fenster aufblitzen)
     from.style.opacity = ''
-    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(closed.map((c, i) => Math.max(Math.abs(c), Math.abs(drip[i]))), closedBottom)) / steps)
+    const handoff = Math.min(0.999, (out ? fitIndex(shapes, btn) : restIndex(shapes, win)) / steps)
     const swap = (a: number, b: number, at = handoff) => [
       { opacity: a, offset: 0 },
       { opacity: a, offset: at },
@@ -375,11 +409,6 @@
       if (!isClear(c)) return c
     }
     return getComputedStyle(document.body).backgroundColor
-  }
-  /** ab welchem Bild beide Kanten ruhen (beim Öffnen, nach dem Überschwingen) */
-  function restIndex(top: number[], bottom: number[]) {
-    for (let i = top.length - 1; i >= 0; i--) if (Math.abs(top[i]) > 0.007 || Math.abs(bottom[i]) > 0.007) return Math.min(top.length - 1, i + 1)
-    return 0
   }
   /** das erste Bild, in dem eine Kante ganz angekommen ist (offen: 0, zu: 1) */
   function landIndex(values: number[], out: boolean) {

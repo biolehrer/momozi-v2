@@ -212,6 +212,23 @@ export function stretchShape(f: FunnelShape, s: number): FunnelShape {
   return { ...f, top: mid - half, bottom: mid + half, topWidth: f.topWidth * q, bottomWidth: f.bottomWidth * q }
 }
 
+/**
+ * die Form um `d` px nach innen gerückt: Ein Rand der Breite 2·d auf diesem Umriss liegt dann wie ein CSS-Rand ganz
+ * innerhalb der Form (ein SVG-Strich liegt halb außen, das Fenster wirkte bis zur Übergabe einen halben Pixel größer)
+ */
+export function insetShape(f: FunnelShape, d: number): FunnelShape {
+  if (!d) return f
+  return {
+    ...f,
+    top: f.top + d,
+    bottom: f.bottom - d,
+    topWidth: Math.max(0, f.topWidth - 2 * d),
+    bottomWidth: Math.max(0, f.bottomWidth - 2 * d),
+    topRadius: Math.max(0, f.topRadius - d),
+    bottomRadius: Math.max(0, f.bottomRadius - d),
+  }
+}
+
 /** wie weit die Form vom Fenster (0) zum Knopf (1) ist: die Kante oder Breite, die noch am weitesten weg ist */
 export function shapeClosed(f: FunnelShape, win: Box, btn: Box) {
   const part = (now: number, from: number, to: number) => (Math.abs(to - from) < 0.5 ? 1 : (now - from) / (to - from))
@@ -225,22 +242,44 @@ export function shapeClosed(f: FunnelShape, win: Box, btn: Box) {
 }
 
 /**
- * Wann die Form zum ersten Mal genau der Knopf ist (Index in `shapes`): Oben- und Unterkante und beide Breiten liegen
- * höchstens `tolerance` px daneben. Sonst das Bild, das ihm in der zweiten Hälfte am nächsten kommt.
+ * Übergabe zwischen Form und echtem Knopf oder Fenster: So weit (px) dürfen Kanten und Breiten der Form höchstens
+ * danebenliegen. Bei einem Pixel rückte das echte Fenster beim Erscheinen sichtbar nach
  */
-export function fitIndex(shapes: FunnelShape[], btn: Box, tolerance = 1) {
-  const miss = (f: FunnelShape) =>
-    Math.max(
-      Math.abs(f.top - btn.top),
-      Math.abs(f.bottom - (btn.top + btn.height)),
-      Math.abs(f.topWidth - btn.width),
-      Math.abs(f.bottomWidth - btn.width),
-    )
-  const first = shapes.findIndex((f) => miss(f) <= tolerance)
+export const HANDOFF_PX = 0.25
+
+/** wie weit (px) die Form vom Kästchen `b` abweicht: die Kante oder Breite, die am weitesten danebenliegt */
+function missOf(f: FunnelShape, b: Box) {
+  return Math.max(
+    Math.abs(f.top - b.top),
+    Math.abs(f.bottom - (b.top + b.height)),
+    Math.abs(f.topWidth - b.width),
+    Math.abs(f.bottomWidth - b.width),
+    Math.abs(f.topX - (b.left + b.width / 2)),
+    Math.abs(f.bottomX - (b.left + b.width / 2)),
+  )
+}
+
+/**
+ * Wann die Form zum ersten Mal genau der Knopf ist (Index in `shapes`): Oben- und Unterkante, beide Breiten und die
+ * Mitte liegen höchstens `tolerance` px daneben. Sonst das Bild, das ihm in der zweiten Hälfte am nächsten kommt.
+ */
+export function fitIndex(shapes: FunnelShape[], btn: Box, tolerance = HANDOFF_PX) {
+  const first = shapes.findIndex((f) => missOf(f, btn) <= tolerance)
   if (first >= 0) return first
   let best = shapes.length - 1
-  for (let k = Math.floor(shapes.length / 2); k < shapes.length; k++) if (miss(shapes[k]) < miss(shapes[best])) best = k
+  for (let k = Math.floor(shapes.length / 2); k < shapes.length; k++)
+    if (missOf(shapes[k], btn) < missOf(shapes[best], btn)) best = k
   return best
+}
+
+/**
+ * Ab wann die Form beim Öffnen ruht (Index in `shapes`): Von dort bis zum Ende liegt sie höchstens `tolerance` px neben
+ * dem Fenster, auch nach dem Überschwingen. Spätestens das letzte Bild
+ */
+export function restIndex(shapes: FunnelShape[], win: Box, tolerance = HANDOFF_PX) {
+  for (let k = shapes.length - 1; k >= 0; k--)
+    if (missOf(shapes[k], win) > tolerance) return Math.min(shapes.length - 1, k + 1)
+  return 0
 }
 
 /** halbe Breite und Mitte in der Höhe `t` (0 oben … 1 unten): oben parallel zum Knopf, weich zum Rumpf geweitet */
