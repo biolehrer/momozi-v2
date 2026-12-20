@@ -89,6 +89,13 @@ const BUMP = 0.8
 const FRAME_GIVE = 0.8
 /** etwas weniger gedämpft als die Kette der Kopfzeile: Die Welle schwingt sichtbar nach und läuft zu den Enden aus */
 const BAR_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
+/**
+ * Senkrechte Leiste (Menüleiste links): Ihre Knöpfe sind breiter als hoch, der Tropfen ist in Fahrtrichtung kurz. Mit
+ * derselben Verformung wie waagrecht sähe er aus, als kippe er um die Querachse. Darum dort schwächer (Anteil der
+ * waagrechten Stärke): Dehnen und Stauchen samt Wachsen quer (`jelly`), Lupe (`lens`), Stoß auf die Knöpfe (`kick`,
+ * sie schwingen nur mit, ohne sich zu strecken) und Stoßwelle (`shock`).
+ */
+const UPRIGHT = { jelly: 0.35, lens: 0.35, kick: 0.5, shock: 0.5 }
 
 /**
  * Die Knöpfe der Leiste als weiche Kette (lib/jelly.ts): Der Knopf, auf dem der Tropfen landet, bekommt seinen Stoß
@@ -96,7 +103,7 @@ const BAR_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
  */
 function ripple(items: HTMLElement[], at: number, v: number, vertical = false) {
   if (still() || items.length < 2 || at < 0) return
-  const kick = Math.max(-KICK_MAX, Math.min(KICK_MAX, v * KICK))
+  const kick = Math.max(-KICK_MAX, Math.min(KICK_MAX, v * KICK * (vertical ? UPRIGHT.kick : 1)))
   if (Math.abs(kick) < 40) return
   const spans = items.map((e) =>
     vertical ? { left: e.offsetTop, width: e.offsetHeight } : { left: e.offsetLeft, width: e.offsetWidth },
@@ -112,7 +119,7 @@ function ripple(items: HTMLElement[], at: number, v: number, vertical = false) {
     const a = e.animate(
       frames.map((f) =>
         vertical
-          ? { translate: `0 ${f.x[i]}px`, scale: `${heightFor(f.sx[i])} ${f.sx[i]}` }
+          ? { translate: `0 ${f.x[i]}px` }
           : { translate: `${f.x[i]}px 0`, scale: `${f.sx[i]} ${heightFor(f.sx[i])}` },
       ),
       { duration: ms, easing: 'linear' },
@@ -197,7 +204,7 @@ function glideMark(
   let bent = false
 
   const draw = (b: Drop) => {
-    const s = shapeOf(b, 1)
+    const s = shapeOf(b, 1, vertical ? UPRIGHT.jelly : 1)
     // angehoben wächst die Markierung aus ihrer Ruheform zu dem, was sie bedeckt (lens), und noch etwas darüber hinaus
     const t = cover ? Math.max(0, Math.min(1.15, b.lift)) : 0
     const base = mix(b.w, cover ? cover.w * (b.w / rest.w || 1) : b.w, t)
@@ -243,7 +250,8 @@ function glideMark(
     bent = active
     const { items: all, x } = laid
     all.forEach((e, i) => {
-      const m = active ? lensScale(x[i] - b.x, w / 2 + laid.w[i] / 4, lift) : 1
+      const lens = active ? lensScale(x[i] - b.x, w / 2 + laid.w[i] / 4, lift) : 1
+      const m = vertical ? 1 + (lens - 1) * UPRIGHT.lens : lens
       e.style.transform = m > 1.001 ? `scale(${m})` : ''
     })
     const f = frame(box)
@@ -284,7 +292,7 @@ function glideMark(
     (side, v) => {
       // an die Wand gestoßen: Ein Wulst läuft durch den Tropfen, der Knopf ganz außen wird mit zur Wand gedrückt,
       // und die Welle läuft von dort zurück durch die Leiste
-      shock.hit(side, v, vertical)
+      shock.hit(side, vertical ? v * UPRIGHT.shock : v, vertical)
       const all = items()
       ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP, vertical)
     },
