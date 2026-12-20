@@ -3,7 +3,8 @@
   // Satz aus dem Kurs (Zeichen mit Pinyin, darunter die Übersetzung), in „Töne farbig“, wenn das an ist. Beim Ziehen
   // wächst nur die Vorschau; die ganze App übernimmt die Stufe beim Loslassen, mit den Pfeiltasten sofort. Die Vorschau
   // hält den Platz der größten Stufe frei, damit der Regler beim Ziehen nicht unter dem Finger wegrutscht, und beim
-  // Übernehmen bleibt er an seiner Stelle auf dem Bildschirm, während die Seite darüber wächst oder schrumpft. Das kleine
+  // Übernehmen bleibt er an seiner Stelle auf dem Bildschirm, während die Seite darüber wächst oder schrumpft (sie steht
+  // dabei verschoben und scrollt erst am Ende, siehe commit). Das kleine
   // und das große A an den Enden gehen eine Stufe zurück oder vor.
   // Der Knopf ist ein Tropfen wie die Markierung der Auswahlfelder (lib/liquid.ts): Gegriffen hebt er sich, folgt dem
   // Finger stufenlos, dehnt sich mit dem Tempo, prallt an den Enden ab und staucht sich dort, und er rastet beim
@@ -21,6 +22,7 @@
   import {
     LARGEST_TEXT_SIZE,
     TEXT_SIZES,
+    holdAt,
     previewSentence,
     rootFontSize,
     textSizeAt,
@@ -34,6 +36,7 @@
   import { shockWave } from '../lib/shock'
   import { FIRM } from '../lib/glide'
   import { still } from '../lib/motion'
+  import { shiftPages } from '../lib/edge-bounce'
   import { haptic } from '../lib/haptics'
 
   /** Stufe in der Vorschau: folgt dem Regler schon beim Ziehen */
@@ -108,20 +111,45 @@
   const sentence = $derived(course.data ? previewSentence(course.data.sentences) : undefined)
   const groups = $derived(sentence ? wrapGroups(sentenceParts(sentence, (k) => course.data?.words.get(k))) : [])
 
-  /** Stufe für die ganze App übernehmen; die Schrift gleitet hinüber, der Regler bleibt an seiner Stelle */
+  /**
+   * Stufe für die ganze App übernehmen; die Schrift gleitet hinüber, der Regler bleibt an seiner Stelle. Dafür steht die
+   * Seite während des Gleitens verschoben (`holdAt`, `shiftPages`) und scrollt erst am Ende einmal; `data-resize` am
+   * Wurzelelement schaltet so lange die Scroll-Verankerung des Browsers (app.css) und den federnden Rand ab.
+   */
   async function commit(size: TextSize) {
     shown = size
     if (size === app.settings.textSize) return
+    const root = document.documentElement
+    const se = document.scrollingElement ?? root
+    // gemessen, wie der Regler gerade zu sehen ist (auch mitten in einem früheren Gleiten, dann samt Verschiebung)
     const before = slider?.getBoundingClientRect().top
+    let target: number | null = null
+    // Die Seite behält ihre Höhe, bis sie am Ende scrollt: Schrumpft sie unten am Ende, würde der Browser sonst schon
+    // unterwegs zurückscrollen. Gerechnet wird mit ihrer eigentlichen Höhe (body, dazu was außerhalb liegt).
+    const extra = se.scrollHeight - document.body.offsetHeight
+    if (!root.style.minHeight) root.style.minHeight = `${se.scrollHeight}px`
     const keep = () => {
-      if (slider && before !== undefined) window.scrollBy(0, slider.getBoundingClientRect().top - before)
+      if (!slider || before === undefined) return
+      shiftPages(0)
+      const drift = slider.getBoundingClientRect().top - before
+      const hold = holdAt(se.scrollTop, drift, document.body.offsetHeight + extra - window.innerHeight)
+      shiftPages(hold.shift)
+      target = hold.scroll
     }
+    root.dataset.resize = 'text'
     gliding = !still()
     app.settings.textSize = size
     await glideRoot(size, keep)
     applyTheme()
     await tick()
     keep()
+    root.style.minHeight = ''
+    shiftPages(0)
+    if (target !== null) window.scrollTo(0, target)
+    // das Scroll-Ereignis dieses Sprungs kommt vor dem nächsten Bild; erst danach federt der Rand wieder
+    requestAnimationFrame(() => {
+      if (!gliding && root.dataset.resize === 'text') delete root.dataset.resize
+    })
     await saveSettings()
   }
 
