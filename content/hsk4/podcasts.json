@@ -9703,6 +9703,762 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc14",
+      "title": "Nach rechts",
+      "scene": "Am Morgen nach dem Fackelfest machen Xinyi und Haoran den Podcast im Dorf.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc14-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天的节目不在北京，我们在云南的一个小村里。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "不|bu4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "我们|wo3 men5",
+            "在|zai4",
+            "云南|yun2 nan2",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "村|cun1",
+            "里|li3"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/de5/jie2 mu4/bu2/zai4/bei3 jing1 , wo3 men5/zai4/yun2 nan2/de5/yi2/ge5/xiao3/cun1/li5 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Die heutige Sendung kommt nicht aus Peking, wir sind in einem kleinen Dorf in Yunnan.",
+          "lit": "Hallo alle, ich bin Xinyi. Die heutige Sendung ist nicht in Peking, wir sind in einem kleinen Dorf in Yunnan."
+        },
+        {
+          "id": "h4-pc14-02",
+          "who": "haoran",
+          "zh": "我是浩然。我们住在导游家里，已经住了四天了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我们|wo3 men5",
+            "住|zhu4",
+            "在|zai4",
+            "导游|dao3 you2",
+            "家|jia1",
+            "里|li3",
+            "已经|yi3 jing1",
+            "住|zhu4",
+            "了|le5",
+            "四|si4",
+            "天|tian1",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . wo3 men5/zhu4/zai4/dao3 you2/jia1/li5 , yi3 jing1/zhu4/le5/si4/tian1/le5 .",
+          "de": "Ich bin Haoran. Wir wohnen bei der Reiseführerin zu Hause, schon seit vier Tagen.",
+          "lit": "Ich bin Haoran. Wir wohnen im Haus der Reiseführerin, wir wohnen schon vier Tage."
+        },
+        {
+          "id": "h4-pc14-03",
+          "who": "xinyi",
+          "zh": "昨天晚上是彝族的火把节，村里特别热闹。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "是|shi4",
+            "彝族|yi2 zu2",
+            "的|de5",
+            "火把|huo3 ba3",
+            "节|jie2",
+            "村|cun1",
+            "里|li3",
+            "特别|te4 bie2",
+            "热闹|re4 nao5"
+          ],
+          "spoken": "zuo2 tian1/wan3 shang5/shi4/yi2 zu2/de5/huo2 ba3/jie2 , cun1/li5/te4 bie2/re4 nao5 .",
+          "de": "Gestern Abend war das Fackelfest der Yi, im Dorf war unglaublich viel los.",
+          "lit": "Gestern Abend war das Fackelfest der Yi, das Dorf war besonders lebhaft."
+        },
+        {
+          "id": "h4-pc14-04",
+          "who": "haoran",
+          "zh": "大家点起了很大的火把，一起跳舞，一直跳到十二点。",
+          "words": [
+            "大家|da4 jia1",
+            "点|dian3",
+            "起|qi3",
+            "了|le5",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "火把|huo3 ba3",
+            "一起|yi4 qi3",
+            "跳舞|tiao4 wu3",
+            "一直|yi4 zhi2",
+            "跳|tiao4",
+            "到|dao4",
+            "十|shi2",
+            "二|er4",
+            "点|dian3"
+          ],
+          "spoken": "da4 jia1/dian2/qi3/le5/hen3/da4/de5/huo2 ba3 , yi4 qi3/tiao4 wu3 , yi4 zhi2/tiao4/dao4/shi2/er4/dian3 .",
+          "de": "Alle haben riesige Fackeln angezündet und zusammen getanzt, bis Mitternacht.",
+          "lit": "Alle haben sehr große Fackeln angezündet, zusammen getanzt, ununterbrochen bis zwölf Uhr getanzt."
+        },
+        {
+          "id": "h4-pc14-05",
+          "who": "xinyi",
+          "zh": "浩然，你不是说你不会跳舞吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "说|shuo1",
+            "你|ni3",
+            "不|bu4",
+            "会|hui4",
+            "跳舞|tiao4 wu3",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 , ni3/bu2/shi4/shuo1/ni3/bu2/hui4/tiao4 wu3/ma5 ?",
+          "de": "Haoran, hast du nicht gesagt, du kannst nicht tanzen?"
+        },
+        {
+          "id": "h4-pc14-06",
+          "who": "haoran",
+          "zh": "我是不会！可是奶奶让我跳，我不敢不跳。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "不|bu4",
+            "会|hui4",
+            "可是|ke3 shi4",
+            "奶奶|nai3 nai5",
+            "让|rang4",
+            "我|wo3",
+            "跳|tiao4",
+            "我|wo3",
+            "不|bu4",
+            "敢|gan3",
+            "不|bu4",
+            "跳|tiao4"
+          ],
+          "spoken": "wo3/shi4/bu2/hui4 ! ke3 shi4/nai3 nai5/rang4/wo3/tiao4 , wo3/bu4/gan3/bu2/tiao4 .",
+          "de": "Kann ich ja auch nicht! Aber die Großmutter wollte, dass ich tanze, da habe ich mich nicht getraut, es nicht zu tun.",
+          "lit": "Ich kann es wirklich nicht! Aber die Großmutter ließ mich tanzen, ich wagte nicht, nicht zu tanzen."
+        },
+        {
+          "id": "h4-pc14-07",
+          "who": "xinyi",
+          "zh": "他跳得很认真，只是方向不对：大家往左转，他往右转。",
+          "words": [
+            "他|ta1",
+            "跳|tiao4",
+            "得|de5",
+            "很|hen3",
+            "认真|ren4 zhen1",
+            "只是|zhi3 shi4",
+            "方向|fang1 xiang4",
+            "不|bu4",
+            "对|dui4",
+            "大家|da4 jia1",
+            "往|wang3",
+            "左|zuo3",
+            "转|zhuan3",
+            "他|ta1",
+            "往|wang3",
+            "右|you4",
+            "转|zhuan3"
+          ],
+          "spoken": "ta1/tiao4/de5/hen3/ren4 zhen1 , zhi3 shi4/fang1 xiang4/bu2/dui4 : da4 jia1/wang2/zuo2/zhuan3 , ta1/wang3/you4/zhuan3 .",
+          "de": "Er hat sehr ernsthaft getanzt, nur in die falsche Richtung: Alle haben sich nach links gedreht, er nach rechts.",
+          "lit": "Er hat sehr gewissenhaft getanzt, nur die Richtung stimmte nicht: Alle wendeten sich nach links, er wendete sich nach rechts."
+        },
+        {
+          "id": "h4-pc14-08",
+          "who": "haoran",
+          "zh": "那是因为我想看看后面的人跳得怎么样。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "我|wo3",
+            "想|xiang3",
+            "看看|kan4 kan5",
+            "后面|hou4 mian4",
+            "的|de5",
+            "人|ren2",
+            "跳|tiao4",
+            "得|de5",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "na4/shi4/yin1 wei4/wo2/xiang3/kan4 kan5/hou4 mian5/de5/ren2/tiao4/de5/zen3 me5 yang4 .",
+          "de": "Das lag nur daran, dass ich sehen wollte, wie die Leute hinter mir tanzen.",
+          "lit": "Das ist, weil ich mir ansehen wollte, wie die Leute hinten tanzen."
+        },
+        {
+          "id": "h4-pc14-09",
+          "who": "xinyi",
+          "zh": "好吧。我旁边的人跳得很好，他是导游的哥哥。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "人|ren2",
+            "跳|tiao4",
+            "得|de5",
+            "很|hen3",
+            "好|hao3",
+            "他|ta1",
+            "是|shi4",
+            "导游|dao3 you2",
+            "的|de5",
+            "哥哥|ge1 ge5"
+          ],
+          "spoken": "hao3/ba5 . wo3/pang2 bian1/de5/ren2/tiao4/de5/hen2/hao3 , ta1/shi4/dao3 you2/de5/ge1 ge5 .",
+          "de": "Na gut. Der neben mir hat sehr gut getanzt, das war der Bruder der Reiseführerin.",
+          "lit": "Na gut. Die Person neben mir hat sehr gut getanzt, er ist der ältere Bruder der Reiseführerin."
+        },
+        {
+          "id": "h4-pc14-10",
+          "who": "haoran",
+          "zh": "他一个晚上都在你旁边跳，还问了你的电话号码。",
+          "words": [
+            "他|ta1",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "在|zai4",
+            "你|ni3",
+            "旁边|pang2 bian1",
+            "跳|tiao4",
+            "还|hai2",
+            "问|wen4",
+            "了|le5",
+            "你|ni3",
+            "的|de5",
+            "电话|dian4 hua4",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "ta1/yi2/ge5/wan3 shang5/dou1/zai4/ni3/pang2 bian1/tiao4 , hai2/wen4/le5/ni3/de5/dian4 hua4/hao4 ma3 .",
+          "de": "Er hat den ganzen Abend neben dir getanzt und dich sogar nach deiner Telefonnummer gefragt.",
+          "lit": "Er hat einen Abend lang neben dir getanzt und außerdem nach deiner Telefonnummer gefragt."
+        },
+        {
+          "id": "h4-pc14-11",
+          "who": "xinyi",
+          "zh": "我告诉他，下个月我就要去汉堡了，要在那儿学习五个月。",
+          "words": [
+            "我|wo3",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "下|xia4",
+            "个|ge4",
+            "月|yue4",
+            "我|wo3",
+            "就|jiu4",
+            "要|yao4",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "了|le5",
+            "要|yao4",
+            "在|zai4",
+            "那儿|na4 r5",
+            "学习|xue2 xi2",
+            "五|wu3",
+            "个|ge4",
+            "月|yue4"
+          ],
+          "spoken": "wo3/gao4 su5/ta1 , xia4/ge5/yue4/wo3/jiu4/yao4/qu4/han4 bao3/le5 , yao4/zai4/na4 r5/xue2 xi2/wu3/ge5/yue4 .",
+          "de": "Ich habe ihm gesagt, dass ich nächsten Monat nach Hamburg gehe und dort fünf Monate studiere.",
+          "lit": "Ich habe ihm gesagt, nächsten Monat gehe ich nach Hamburg, ich werde dort fünf Monate lernen."
+        },
+        {
+          "id": "h4-pc14-12",
+          "who": "haoran",
+          "zh": "他说没关系，汉堡也能上网。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "没关系|mei2 guan1 xi5",
+            "汉堡|han4 bao3",
+            "也|ye3",
+            "能|neng2",
+            "上网|shang4 wang3"
+          ],
+          "spoken": "ta1/shuo1/mei2 guan1 xi5 , han4 bao2/ye3/neng2/shang4 wang3 .",
+          "de": "Er meinte, das macht nichts, in Hamburg gibt es auch Internet.",
+          "lit": "Er sagt, macht nichts, in Hamburg kann man auch ins Internet."
+        },
+        {
+          "id": "h4-pc14-13",
+          "who": "xinyi",
+          "zh": "好了好了，说别的吧。浩然，这几天你有什么感受？",
+          "words": [
+            "好|hao3",
+            "了|le5",
+            "好|hao3",
+            "了|le5",
+            "说|shuo1",
+            "别的|bie2 de5",
+            "吧|ba5",
+            "浩然|hao4 ran2",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "你|ni3",
+            "有|you3",
+            "什么|shen2 me5",
+            "感受|gan3 shou4"
+          ],
+          "spoken": "hao3/le5/hao3/le5 , shuo1/bie2 de5/ba5 . hao4 ran2 , zhe4/ji3/tian1/ni2/you3/shen2 me5/gan3 shou4 ?",
+          "de": "Schon gut, reden wir über etwas anderes. Haoran, wie waren diese Tage für dich?",
+          "lit": "Gut, gut, sprechen wir über anderes. Haoran, was hast du in diesen Tagen für Empfindungen?"
+        },
+        {
+          "id": "h4-pc14-14",
+          "who": "haoran",
+          "zh": "这儿的人特别热情。前天我们请阿姨一家吃饭，结果阿姨早就把钱付了。",
+          "words": [
+            "这儿|zhe4 r5",
+            "的|de5",
+            "人|ren2",
+            "特别|te4 bie2",
+            "热情|re4 qing2",
+            "前天|qian2 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "阿姨|a1 yi2",
+            "一|yi1",
+            "家|jia1",
+            "吃|chi1",
+            "饭|fan4",
+            "结果|jie2 guo3",
+            "阿姨|a1 yi2",
+            "早|zao3",
+            "就|jiu4",
+            "把|ba3",
+            "钱|qian2",
+            "付|fu4",
+            "了|le5"
+          ],
+          "spoken": "zhe4 r5/de5/ren2/te4 bie2/re4 qing2 . qian2 tian1/wo3 men5/qing3/a1 yi2/yi4/jia1/chi1/fan4 , jie2 guo3/a1 yi2/zao3/jiu4/ba3/qian2/fu4/le5 .",
+          "de": "Die Leute hier sind unglaublich herzlich. Vorgestern haben wir die Familie zum Essen eingeladen, und am Ende hatte die Mutter längst bezahlt.",
+          "lit": "Die Leute hier sind besonders herzlich. Vorgestern haben wir die ganze Familie der Tante zum Essen eingeladen, im Ergebnis hatte die Tante das Geld schon längst bezahlt."
+        },
+        {
+          "id": "h4-pc14-15",
+          "who": "xinyi",
+          "zh": "阿姨说，哪儿有客人付钱的？",
+          "words": [
+            "阿姨|a1 yi2",
+            "说|shuo1",
+            "哪儿|na3 r5",
+            "有|you3",
+            "客人|ke4 ren2",
+            "付|fu4",
+            "钱|qian2",
+            "的|de5"
+          ],
+          "spoken": "a1 yi2/shuo1 , na2 r5/you3/ke4 ren2/fu4/qian2/de5 ?",
+          "de": "Die Mutter hat gesagt: Wo gibt es denn so was, dass Gäste bezahlen?",
+          "lit": "Die Tante sagt, wo gibt es Gäste, die bezahlen?"
+        },
+        {
+          "id": "h4-pc14-16",
+          "who": "haoran",
+          "zh": "还有奶奶。她连一句普通话也不会说，可是我们一起摘了一个上午的茶叶。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "奶奶|nai3 nai5",
+            "她|ta1",
+            "连|lian2",
+            "一|yi1",
+            "句|ju4",
+            "普通话|pu3 tong1 hua4",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "可是|ke3 shi4",
+            "我们|wo3 men5",
+            "一起|yi4 qi3",
+            "摘|zhai1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "上午|shang4 wu3",
+            "的|de5",
+            "茶叶|cha2 ye4"
+          ],
+          "spoken": "hai2/you2/nai3 nai5 . ta1/lian2/yi2/ju4/pu3 tong1 hua4/ye3/bu2/hui4/shuo1 , ke3 shi4/wo3 men5/yi4 qi3/zhai1/le5/yi2/ge5/shang4 wu3/de5/cha2 ye4 .",
+          "de": "Und dann die Großmutter. Sie kann nicht einmal einen Satz Hochchinesisch, aber wir haben einen ganzen Vormittag zusammen Tee gepflückt.",
+          "lit": "Außerdem die Großmutter. Sie kann nicht einmal einen Satz Hochchinesisch sprechen, aber wir haben zusammen einen Vormittag lang Teeblätter gepflückt."
+        },
+        {
+          "id": "h4-pc14-17",
+          "who": "xinyi",
+          "zh": "你摘的都是老叶子，那个茶苦死了。",
+          "words": [
+            "你|ni3",
+            "摘|zhai1",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "老|lao3",
+            "叶子|ye4 zi5",
+            "那个|na4 ge5",
+            "茶|cha2",
+            "苦|ku3",
+            "死|si3",
+            "了|le5"
+          ],
+          "spoken": "ni3/zhai1/de5/dou1/shi4/lao3/ye4 zi5 , na4 ge5/cha2/ku2/si3/le5 .",
+          "de": "Du hast nur alte Blätter gepflückt, und der Tee war furchtbar bitter.",
+          "lit": "Was du gepflückt hast, waren alles alte Blätter, der Tee war bitter zum Sterben."
+        },
+        {
+          "id": "h4-pc14-18",
+          "who": "haoran",
+          "zh": "可是我都喝完了，一口也没留！",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "都|dou1",
+            "喝|he1",
+            "完|wan2",
+            "了|le5",
+            "一|yi1",
+            "口|kou3",
+            "也|ye3",
+            "没|mei2",
+            "留|liu2"
+          ],
+          "spoken": "ke3 shi4/wo3/dou1/he1/wan2/le5 , yi4/kou2/ye3/mei2/liu2 !",
+          "de": "Aber ich habe alles ausgetrunken, nicht einen Schluck übrig gelassen!",
+          "lit": "Aber ich habe alles ausgetrunken, nicht einen Schluck gelassen!"
+        },
+        {
+          "id": "h4-pc14-19",
+          "who": "xinyi",
+          "zh": "奶奶还说，明年火把节，让浩然带女朋友一起来。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "还|hai2",
+            "说|shuo1",
+            "明年|ming2 nian2",
+            "火把|huo3 ba3",
+            "节|jie2",
+            "让|rang4",
+            "浩然|hao4 ran2",
+            "带|dai4",
+            "女朋友|nv3 peng2 you5",
+            "一起|yi4 qi3",
+            "来|lai2"
+          ],
+          "spoken": "nai3 nai5/hai2/shuo1 , ming2 nian2/huo2 ba3/jie2 , rang4/hao4 ran2/dai4/nv3 peng2 you5/yi4 qi3/lai2 .",
+          "de": "Die Großmutter hat auch gesagt, Haoran soll nächstes Jahr zum Fackelfest seine Freundin mitbringen.",
+          "lit": "Die Großmutter sagt außerdem, nächstes Jahr zum Fackelfest soll Haoran die Freundin mitbringen."
+        },
+        {
+          "id": "h4-pc14-20",
+          "who": "haoran",
+          "zh": "我已经把火把节的照片转给晓雨了。她说，明年一定来！",
+          "words": [
+            "我|wo3",
+            "已经|yi3 jing1",
+            "把|ba3",
+            "火把|huo3 ba3",
+            "节|jie2",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "转|zhuan3",
+            "给|gei3",
+            "晓雨|xiao3 yu3",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "明年|ming2 nian2",
+            "一定|yi2 ding4",
+            "来|lai2"
+          ],
+          "spoken": "wo2/yi3 jing1/ba2/huo2 ba3/jie2/de5/zhao4 pian4/zhuan2/gei2/xiao2 yu3/le5 . ta1/shuo1 , ming2 nian2/yi2 ding4/lai2 !",
+          "de": "Ich habe Xiaoyu die Fotos vom Fackelfest schon weitergeleitet. Sie sagt, nächstes Jahr kommt sie auf jeden Fall!",
+          "lit": "Ich habe die Fotos des Fackelfests schon an Xiaoyu weitergeleitet. Sie sagt, nächstes Jahr kommt sie bestimmt!"
+        },
+        {
+          "id": "h4-pc14-21",
+          "who": "xinyi",
+          "zh": "那明年的火把节，我们的节目还在这个村里做。",
+          "words": [
+            "那|na4",
+            "明年|ming2 nian2",
+            "的|de5",
+            "火把|huo3 ba3",
+            "节|jie2",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "还|hai2",
+            "在|zai4",
+            "这个|zhe4 ge5",
+            "村|cun1",
+            "里|li3",
+            "做|zuo4"
+          ],
+          "spoken": "na4/ming2 nian2/de5/huo2 ba3/jie2 , wo3 men5/de5/jie2 mu4/hai2/zai4/zhe4 ge5/cun1/li5/zuo4 .",
+          "de": "Dann machen wir die Sendung zum Fackelfest nächstes Jahr wieder hier im Dorf.",
+          "lit": "Dann machen wir unsere Sendung zum Fackelfest nächstes Jahr wieder in diesem Dorf."
+        },
+        {
+          "id": "h4-pc14-22",
+          "who": "haoran",
+          "zh": "好！我回北京以后，每天练习往左转。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "回|hui2",
+            "北京|bei3 jing1",
+            "以后|yi3 hou4",
+            "每|mei3",
+            "天|tian1",
+            "练习|lian4 xi2",
+            "往|wang3",
+            "左|zuo3",
+            "转|zhuan3"
+          ],
+          "spoken": "hao3 ! wo3/hui2/bei3 jing1/yi3 hou4 , mei3/tian1/lian4 xi2/wang2/zuo2/zhuan3 .",
+          "de": "Abgemacht! Wenn ich zurück in Peking bin, übe ich jeden Tag, mich nach links zu drehen.",
+          "lit": "Gut! Nachdem ich nach Peking zurückgekehrt bin, übe ich jeden Tag, mich nach links zu wenden."
+        },
+        {
+          "id": "h4-pc14-23",
+          "who": "xinyi",
+          "zh": "今天就到这儿，大家下次见！",
+          "words": [
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "jin1 tian1/jiu4/dao4/zhe4 r5 , da4 jia1/xia4/ci4/jian4 !",
+          "de": "Das war es für heute, bis zum nächsten Mal!",
+          "lit": "Heute bis hierher, alle bis nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo nehmen Xinyi und Haoran die Sendung auf?",
+          "options": [
+            "in einem Dorf in Yunnan",
+            "in Peking",
+            "in Hamburg"
+          ],
+          "answer": 0,
+          "at": "h4-pc14-01"
+        },
+        {
+          "q": "Bis wann wurde getanzt?",
+          "options": [
+            "bis Mitternacht",
+            "bis zehn Uhr",
+            "bis zum Morgen"
+          ],
+          "answer": 0,
+          "at": "h4-pc14-04"
+        },
+        {
+          "type": "zh",
+          "at": "h4-pc14-06",
+          "q": {
+            "id": "h4-pc14-q1",
+            "zh": "浩然为什么跳舞？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "跳舞|tiao4 wu3"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/tiao4 wu3 ?",
+            "de": "Warum hat Haoran getanzt?"
+          },
+          "options": [
+            {
+              "id": "h4-pc14-q1a",
+              "zh": "奶奶让他跳。",
+              "words": [
+                "奶奶|nai3 nai5",
+                "让|rang4",
+                "他|ta1",
+                "跳|tiao4"
+              ],
+              "spoken": "nai3 nai5/rang4/ta1/tiao4 .",
+              "de": "Die Großmutter wollte es."
+            },
+            {
+              "id": "h4-pc14-q1b",
+              "zh": "他很喜欢跳舞。",
+              "words": [
+                "他|ta1",
+                "很|hen3",
+                "喜欢|xi3 huan5",
+                "跳舞|tiao4 wu3"
+              ],
+              "spoken": "ta1/hen2/xi3 huan5/tiao4 wu3 .",
+              "de": "Er tanzt sehr gern."
+            },
+            {
+              "id": "h4-pc14-q1c",
+              "zh": "晓雨让他跳。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "让|rang4",
+                "他|ta1",
+                "跳|tiao4"
+              ],
+              "spoken": "xiao2 yu3/rang4/ta1/tiao4 .",
+              "de": "Xiaoyu wollte es."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Haoran beim Tanzen falsch gemacht?",
+          "options": [
+            "Er hat sich in die falsche Richtung gedreht.",
+            "Er ist hingefallen.",
+            "Er hat zu langsam getanzt."
+          ],
+          "answer": 0,
+          "at": "h4-pc14-07"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc14-12"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc14-14",
+          "gap": 4,
+          "wrong": [
+            "共同|gong4 tong2",
+            "假日|jia4 ri4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc14-03",
+            "h4-pc14-11",
+            "h4-pc14-15",
+            "h4-pc14-20"
+          ]
+        },
+        {
+          "q": "Wer hatte beim Essen schon bezahlt?",
+          "options": [
+            "die Mutter der Reiseführerin",
+            "Haoran",
+            "Lena"
+          ],
+          "answer": 0,
+          "at": "h4-pc14-15",
+          "from": "h4-pc14-14"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc14-18",
+          "at": "h4-pc14-20",
+          "q": {
+            "id": "h4-pc14-q2",
+            "zh": "明年谁要跟浩然一起来？",
+            "words": [
+              "明年|ming2 nian2",
+              "谁|shei2",
+              "要|yao4",
+              "跟|gen1",
+              "浩然|hao4 ran2",
+              "一起|yi4 qi3",
+              "来|lai2"
+            ],
+            "spoken": "ming2 nian2/shei2/yao4/gen1/hao4 ran2/yi4 qi3/lai2 ?",
+            "de": "Wer will nächstes Jahr mit Haoran kommen?"
+          },
+          "options": [
+            {
+              "id": "h4-pc14-q2a",
+              "zh": "晓雨。",
+              "words": [
+                "晓雨|xiao3 yu3"
+              ],
+              "spoken": "xiao2 yu3 .",
+              "de": "Xiaoyu."
+            },
+            {
+              "id": "h4-pc14-q2b",
+              "zh": "导游的哥哥。",
+              "words": [
+                "导游|dao3 you2",
+                "的|de5",
+                "哥哥|ge1 ge5"
+              ],
+              "spoken": "dao3 you2/de5/ge1 ge5 .",
+              "de": "Der Bruder der Reiseführerin."
+            },
+            {
+              "id": "h4-pc14-q2c",
+              "zh": "丽娜的妈妈。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "li4 na4/de5/ma1 ma5 .",
+              "de": "Lenas Mutter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "热闹|re4 nao5",
+            "感受|gan3 shou4",
+            "转|zhuan3",
+            "方向|fang1 xiang4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

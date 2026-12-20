@@ -11101,6 +11101,809 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv14",
+      "title": "Was die Großmutter fragt",
+      "scene": "Am ersten Abend im Dorf will die Großmutter der Reiseführerin Lena kennenlernen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "daoyou": {
+          "name": "导游",
+          "de": "die Reiseführerin",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv14-01",
+          "who": "daoyou",
+          "zh": "丽娜，我奶奶想问你几个问题。她不会说普通话，我来翻译。",
+          "words": [
+            "丽娜|li4 na4",
+            "我|wo3",
+            "奶奶|nai3 nai5",
+            "想|xiang3",
+            "问|wen4",
+            "你|ni3",
+            "几|ji3",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "她|ta1",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "普通话|pu3 tong1 hua4",
+            "我|wo3",
+            "来|lai2",
+            "翻译|fan1 yi4"
+          ],
+          "spoken": "li4 na4 , wo2/nai3 nai5/xiang3/wen4/ni2/ji3/ge5/wen4 ti2 . ta1/bu2/hui4/shuo1/pu3 tong1 hua4 , wo3/lai2/fan1 yi4 .",
+          "de": "Lena, meine Großmutter möchte dir ein paar Fragen stellen. Sie spricht kein Hochchinesisch, ich übersetze.",
+          "lit": "Lena, meine Großmutter will dir ein paar Fragen stellen. Sie kann kein Hochchinesisch sprechen, ich übersetze."
+        },
+        {
+          "id": "h4-cv14-02",
+          "who": "lena",
+          "zh": "好的，你奶奶想问什么？",
+          "words": [
+            "好|hao3",
+            "的|de5",
+            "你|ni3",
+            "奶奶|nai3 nai5",
+            "想|xiang3",
+            "问|wen4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao3/de5 , ni2/nai3 nai5/xiang3/wen4/shen2 me5 ?",
+          "de": "Gern, was möchte deine Großmutter wissen?",
+          "lit": "Gut, was will deine Großmutter fragen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用了，我听得懂彝族的语言。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "我|wo3",
+                  "听|ting1",
+                  "得|de5",
+                  "懂|dong3",
+                  "彝族|yi2 zu2",
+                  "的|de5",
+                  "语言|yu3 yan2"
+                ],
+                "spoken": "bu2 yong4/le5 , wo3/ting1/de5/dong3/yi2 zu2/de5/yu3 yan2 .",
+                "de": "Nicht nötig, ich verstehe die Sprache der Yi.",
+                "why": "Du verstehst die Sprache der Yi gar nicht."
+              },
+              {
+                "zh": "对不起，我现在要去睡觉了。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "要|yao4",
+                  "去|qu4",
+                  "睡觉|shui4 jiao4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/xian4 zai4/yao4/qu4/shui4 jiao4/le5 .",
+                "de": "Tut mir leid, ich gehe jetzt schlafen.",
+                "why": "Du willst die Großmutter gern kennenlernen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv14-03",
+          "who": "daoyou",
+          "zh": "她问你是哪国人，为什么汉语说得这么好。",
+          "words": [
+            "她|ta1",
+            "问|wen4",
+            "你|ni3",
+            "是|shi4",
+            "哪|na3",
+            "国|guo2",
+            "人|ren2",
+            "为什么|wei4 shen2 me5",
+            "汉语|han4 yu3",
+            "说|shuo1",
+            "得|de5",
+            "这么|zhe4 me5",
+            "好|hao3"
+          ],
+          "spoken": "ta1/wen4/ni3/shi4/na3/guo2/ren2 , wei4 shen2 me5/han4 yu3/shuo1/de5/zhe4 me5/hao3 .",
+          "de": "Sie fragt, woher du kommst und warum du so gut Chinesisch sprichst.",
+          "lit": "Sie fragt, aus welchem Land du bist und warum du Chinesisch so gut sprichst."
+        },
+        {
+          "id": "h4-cv14-04",
+          "who": "lena",
+          "zh": "我是德国人，现在在北京读书。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "德国|de2 guo2",
+            "人|ren2",
+            "现在|xian4 zai4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "读书|du2 shu1"
+          ],
+          "spoken": "wo3/shi4/de2 guo2/ren2 , xian4 zai4/zai4/bei3 jing1/du2 shu1 .",
+          "de": "Ich bin Deutsche und studiere zurzeit in Peking.",
+          "lit": "Ich bin Deutsche, jetzt studiere ich in Peking.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我是中国人，在云南长大。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "中国|zhong1 guo2",
+                  "人|ren2",
+                  "在|zai4",
+                  "云南|yun2 nan2",
+                  "长|chang2",
+                  "大|da4"
+                ],
+                "spoken": "wo3/shi4/zhong1 guo2/ren2 , zai4/yun2 nan2/chang2/da4 .",
+                "de": "Ich bin Chinesin und in Yunnan aufgewachsen.",
+                "why": "Du kommst aus Hamburg."
+              },
+              {
+                "zh": "我是德国人，我不会说汉语。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "德国|de2 guo2",
+                  "人|ren2",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "汉语|han4 yu3"
+                ],
+                "spoken": "wo3/shi4/de2 guo2/ren2 , wo3/bu2/hui4/shuo1/han4 yu3 .",
+                "de": "Ich bin Deutsche und spreche kein Chinesisch.",
+                "why": "Du sprichst doch gerade Chinesisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv14-05",
+          "who": "daoyou",
+          "zh": "奶奶说，你的汉语比她好。她连一句普通话都不会说。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "说|shuo1",
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "比|bi3",
+            "她|ta1",
+            "好|hao3",
+            "她|ta1",
+            "连|lian2",
+            "一|yi1",
+            "句|ju4",
+            "普通话|pu3 tong1 hua4",
+            "都|dou1",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1"
+          ],
+          "spoken": "nai3 nai5/shuo1 , ni3/de5/han4 yu2/bi3/ta1/hao3 . ta1/lian2/yi2/ju4/pu3 tong1 hua4/dou1/bu2/hui4/shuo1 .",
+          "de": "Großmutter sagt, dein Chinesisch ist besser als ihres. Sie kann nicht einmal einen Satz Hochchinesisch.",
+          "lit": "Großmutter sagt, dein Chinesisch ist besser als ihres. Sie kann nicht einmal einen Satz Hochchinesisch sprechen."
+        },
+        {
+          "id": "h4-cv14-06",
+          "who": "lena",
+          "zh": "可是奶奶会说彝族的语言，我连一个字也不会。",
+          "words": [
+            "可是|ke3 shi4",
+            "奶奶|nai3 nai5",
+            "会|hui4",
+            "说|shuo1",
+            "彝族|yi2 zu2",
+            "的|de5",
+            "语言|yu3 yan2",
+            "我|wo3",
+            "连|lian2",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4"
+          ],
+          "spoken": "ke3 shi4/nai3 nai5/hui4/shuo1/yi2 zu2/de5/yu3 yan2 , wo3/lian2/yi2/ge5/zi4/ye3/bu2/hui4 .",
+          "de": "Aber die Großmutter spricht die Sprache der Yi, und ich kann nicht ein einziges Wort davon.",
+          "lit": "Aber die Großmutter kann die Sprache der Yi sprechen, ich kann nicht einmal ein Wort.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，普通话很容易，奶奶应该学一学。",
+                "words": [
+                  "对|dui4",
+                  "普通话|pu3 tong1 hua4",
+                  "很|hen3",
+                  "容易|rong2 yi4",
+                  "奶奶|nai3 nai5",
+                  "应该|ying1 gai1",
+                  "学一学|xue2 yi5 xue2"
+                ],
+                "spoken": "dui4 , pu3 tong1 hua4/hen3/rong2 yi4 , nai3 nai5/ying1 gai1/xue2 yi5 xue2 .",
+                "de": "Stimmt, Hochchinesisch ist leicht, die Großmutter sollte es lernen.",
+                "why": "Du willst höflich sein und sie nicht belehren."
+              },
+              {
+                "zh": "没关系，我也不会说汉语。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "我|wo3",
+                  "也|ye3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "汉语|han4 yu3"
+                ],
+                "spoken": "mei2 guan1 xi5 , wo2/ye3/bu2/hui4/shuo1/han4 yu3 .",
+                "de": "Macht nichts, ich spreche auch kein Chinesisch.",
+                "why": "Du sprichst gut Chinesisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv14-07",
+          "who": "daoyou",
+          "zh": "她又问，浩然是你的男朋友吗？",
+          "words": [
+            "她|ta1",
+            "又|you4",
+            "问|wen4",
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "男朋友|nan2 peng2 you5",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/you4/wen4 , hao4 ran2/shi4/ni3/de5/nan2 peng2 you5/ma5 ?",
+          "de": "Sie fragt noch: Ist Haoran dein Freund?",
+          "lit": "Sie fragt wieder: Ist Haoran dein fester Freund?"
+        },
+        {
+          "id": "h4-cv14-08",
+          "who": "lena",
+          "zh": "不是，我们只是朋友。他已经有女朋友了。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "只是|zhi3 shi4",
+            "朋友|peng2 you5",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "有|you3",
+            "女朋友|nv3 peng2 you5",
+            "了|le5"
+          ],
+          "spoken": "bu2/shi4 , wo3 men5/zhi3 shi4/peng2 you5 . ta1/yi3 jing1/you2/nv3 peng2 you5/le5 .",
+          "de": "Nein, wir sind nur befreundet. Er hat schon eine Freundin.",
+          "lit": "Nein, wir sind nur Freunde. Er hat schon eine feste Freundin.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是，我们下个月就要结婚了。",
+                "words": [
+                  "是|shi4",
+                  "我们|wo3 men5",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "就|jiu4",
+                  "要|yao4",
+                  "结婚|jie2 hun1",
+                  "了|le5"
+                ],
+                "spoken": "shi4 , wo3 men5/xia4/ge5/yue4/jiu4/yao4/jie2 hun1/le5 .",
+                "de": "Ja, wir heiraten nächsten Monat.",
+                "why": "Haoran ist nur ein guter Freund von dir."
+              },
+              {
+                "zh": "不是，他是我哥哥。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "他|ta1",
+                  "是|shi4",
+                  "我|wo3",
+                  "哥哥|ge1 ge5"
+                ],
+                "spoken": "bu2/shi4 , ta1/shi4/wo3/ge1 ge5 .",
+                "de": "Nein, er ist mein Bruder.",
+                "why": "Haoran ist nicht mit dir verwandt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv14-09",
+          "who": "daoyou",
+          "zh": "奶奶说，那她不用给浩然介绍姑娘了。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "说|shuo1",
+            "那|na4",
+            "她|ta1",
+            "不用|bu2 yong4",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "介绍|jie4 shao4",
+            "姑娘|gu1 niang5",
+            "了|le5"
+          ],
+          "spoken": "nai3 nai5/shuo1 , na4/ta1/bu2 yong4/gei3/hao4 ran2/jie4 shao4/gu1 niang5/le5 .",
+          "de": "Dann, sagt Großmutter, muss sie Haoran ja keine junge Frau vorstellen.",
+          "lit": "Großmutter sagt, dann braucht sie Haoran kein Mädchen vorzustellen."
+        },
+        {
+          "id": "h4-cv14-10",
+          "who": "lena",
+          "zh": "对，他的女朋友叫晓雨，在北京工作。",
+          "words": [
+            "对|dui4",
+            "他|ta1",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "叫|jiao4",
+            "晓雨|xiao3 yu3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "dui4 , ta1/de5/nv3 peng2 you5/jiao4/xiao2 yu3 , zai4/bei3 jing1/gong1 zuo4 .",
+          "de": "Genau, seine Freundin heißt Xiaoyu und arbeitet in Peking.",
+          "lit": "Richtig, seine Freundin heißt Xiaoyu, sie arbeitet in Peking.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，他的女朋友就在这个村里。",
+                "words": [
+                  "对|dui4",
+                  "他|ta1",
+                  "的|de5",
+                  "女朋友|nv3 peng2 you5",
+                  "就|jiu4",
+                  "在|zai4",
+                  "这个|zhe4 ge5",
+                  "村|cun1",
+                  "里|li3"
+                ],
+                "spoken": "dui4 , ta1/de5/nv3 peng2 you5/jiu4/zai4/zhe4 ge5/cun1/li5 .",
+                "de": "Genau, seine Freundin wohnt hier im Dorf.",
+                "why": "Xiaoyu ist in Peking geblieben."
+              },
+              {
+                "zh": "不，他还在找女朋友。",
+                "words": [
+                  "不|bu4",
+                  "他|ta1",
+                  "还|hai2",
+                  "在|zai4",
+                  "找|zhao3",
+                  "女朋友|nv3 peng2 you5"
+                ],
+                "spoken": "bu4 , ta1/hai2/zai4/zhao2/nv3 peng2 you5 .",
+                "de": "Nein, er sucht noch eine Freundin.",
+                "why": "Haoran hat schon eine Freundin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv14-11",
+          "who": "daoyou",
+          "zh": "奶奶问，那你呢？你有男朋友吗？",
+          "words": [
+            "奶奶|nai3 nai5",
+            "问|wen4",
+            "那|na4",
+            "你|ni3",
+            "呢|ne5",
+            "你|ni3",
+            "有|you3",
+            "男朋友|nan2 peng2 you5",
+            "吗|ma5"
+          ],
+          "spoken": "nai3 nai5/wen4 , na4/ni3/ne5 ? ni2/you3/nan2 peng2 you5/ma5 ?",
+          "de": "Großmutter fragt: Und du? Hast du einen Freund?",
+          "lit": "Großmutter fragt, und du? Hast du einen festen Freund?"
+        },
+        {
+          "id": "h4-cv14-12",
+          "who": "lena",
+          "zh": "我还没有。我现在只想好好学习。",
+          "words": [
+            "我|wo3",
+            "还|hai2",
+            "没有|mei2 you3",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "只|zhi3",
+            "想|xiang3",
+            "好好|hao3 hao3",
+            "学习|xue2 xi2"
+          ],
+          "spoken": "wo3/hai2/mei2 you3 . wo3/xian4 zai4/zhi2/xiang2/hao2 hao3/xue2 xi2 .",
+          "de": "Noch nicht. Im Moment will ich mich aufs Studium konzentrieren.",
+          "lit": "Ich habe noch keinen. Jetzt will ich nur gut lernen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我有三个男朋友。",
+                "words": [
+                  "我|wo3",
+                  "有|you3",
+                  "三|san1",
+                  "个|ge4",
+                  "男朋友|nan2 peng2 you5"
+                ],
+                "spoken": "wo2/you3/san1/ge5/nan2 peng2 you5 .",
+                "de": "Ich habe drei Freunde.",
+                "why": "Du hast keinen festen Freund."
+              },
+              {
+                "zh": "这个问题，我不想回答奶奶。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "问题|wen4 ti2",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "回答|hui2 da2",
+                  "奶奶|nai3 nai5"
+                ],
+                "spoken": "zhe4 ge5/wen4 ti2 , wo3/bu4/xiang3/hui2 da2/nai3 nai5 .",
+                "de": "Auf diese Frage will ich der Großmutter nicht antworten.",
+                "why": "Du antwortest der Großmutter freundlich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv14-13",
+          "who": "daoyou",
+          "zh": "奶奶笑了。她说，我哥哥在城市里工作，二十六岁，也没有女朋友。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "笑|xiao4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "哥哥|ge1 ge5",
+            "在|zai4",
+            "城市|cheng2 shi4",
+            "里|li3",
+            "工作|gong1 zuo4",
+            "二|er4",
+            "十|shi2",
+            "六|liu4",
+            "岁|sui4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "nai3 nai5/xiao4/le5 . ta1/shuo1 , wo3/ge1 ge5/zai4/cheng2 shi4/li5/gong1 zuo4 , er4/shi2/liu4/sui4 , ye3/mei2 you2/nv3 peng2 you5 .",
+          "de": "Großmutter lacht. Sie sagt, mein älterer Bruder arbeitet in der Stadt, ist sechsundzwanzig und hat auch keine Freundin.",
+          "lit": "Großmutter hat gelacht. Sie sagt, mein älterer Bruder arbeitet in der Stadt, ist sechsundzwanzig Jahre alt und hat auch keine feste Freundin."
+        },
+        {
+          "id": "h4-cv14-14",
+          "who": "lena",
+          "zh": "等一下！我们才认识一个小时！",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "我们|wo3 men5",
+            "才|cai2",
+            "认识|ren4 shi5",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "deng3/yi2 xia4 ! wo3 men5/cai2/ren4 shi5/yi2/ge5/xiao3 shi2 !",
+          "de": "Moment mal! Wir kennen uns erst seit einer Stunde!",
+          "lit": "Warte kurz! Wir kennen uns erst eine Stunde!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，他在哪儿？",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "他|ta1",
+                  "在|zai4",
+                  "哪儿|na3 r5"
+                ],
+                "spoken": "tai4/hao3/le5 , ta1/zai4/na3 r5 ?",
+                "de": "Super, wo ist er?",
+                "why": "Du willst eigentlich niemanden vorgestellt bekommen."
+              },
+              {
+                "zh": "你哥哥是哪国人？",
+                "words": [
+                  "你|ni3",
+                  "哥哥|ge1 ge5",
+                  "是|shi4",
+                  "哪|na3",
+                  "国|guo2",
+                  "人|ren2"
+                ],
+                "spoken": "ni3/ge1 ge5/shi4/na3/guo2/ren2 ?",
+                "de": "Aus welchem Land kommt dein Bruder?",
+                "why": "Er ist aus diesem Dorf."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv14-15",
+          "who": "daoyou",
+          "zh": "奶奶说没关系，火把节那天我哥哥就回来了。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "说|shuo1",
+            "没关系|mei2 guan1 xi5",
+            "火把|huo3 ba3",
+            "节|jie2",
+            "那|na4",
+            "天|tian1",
+            "我|wo3",
+            "哥哥|ge1 ge5",
+            "就|jiu4",
+            "回来|hui2 lai2",
+            "了|le5"
+          ],
+          "spoken": "nai3 nai5/shuo1/mei2 guan1 xi5 , huo2 ba3/jie2/na4/tian1/wo3/ge1 ge5/jiu4/hui2 lai5/le5 .",
+          "de": "Großmutter sagt, das macht nichts, am Tag des Fackelfests kommt mein Bruder sowieso nach Hause.",
+          "lit": "Großmutter sagt, macht nichts, am Tag des Fackelfests kommt mein Bruder zurück."
+        },
+        {
+          "id": "h4-cv14-16",
+          "who": "lena",
+          "zh": "那你告诉奶奶，欣怡也没有男朋友！",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "告诉|gao4 su5",
+            "奶奶|nai3 nai5",
+            "欣怡|xin1 yi2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "男朋友|nan2 peng2 you5"
+          ],
+          "spoken": "na4/ni3/gao4 su5/nai3 nai5 , xin1 yi2/ye3/mei2 you3/nan2 peng2 you5 !",
+          "de": "Dann sag deiner Großmutter: Xinyi hat auch keinen Freund!",
+          "lit": "Dann sag der Großmutter, Xinyi hat auch keinen festen Freund!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我明天就回北京。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "回|hui2",
+                  "北京|bei3 jing1"
+                ],
+                "spoken": "na4/wo3/ming2 tian1/jiu4/hui2/bei3 jing1 .",
+                "de": "Dann fahre ich morgen zurück nach Peking.",
+                "why": "Du bleibst gern bis zum Fest."
+              },
+              {
+                "zh": "那我不去火把节了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "不|bu4",
+                  "去|qu4",
+                  "火把|huo3 ba3",
+                  "节|jie2",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3/bu2/qu4/huo2 ba3/jie2/le5 .",
+                "de": "Dann gehe ich nicht zum Fackelfest.",
+                "why": "Auf das Fest freust du dich."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum übersetzt die Reiseführerin?",
+          "options": [
+            "Die Großmutter spricht kein Hochchinesisch.",
+            "Lena spricht kein Chinesisch.",
+            "Die Großmutter hört schlecht."
+          ],
+          "answer": 0,
+          "at": "h4-cv14-01"
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv14-04",
+          "q": {
+            "id": "h4-cv14-q1",
+            "zh": "丽娜是哪国人？",
+            "words": [
+              "丽娜|li4 na4",
+              "是|shi4",
+              "哪|na3",
+              "国|guo2",
+              "人|ren2"
+            ],
+            "spoken": "li4 na4/shi4/na3/guo2/ren2 ?",
+            "de": "Woher kommt Lena?"
+          },
+          "options": [
+            {
+              "id": "h4-cv14-q1a",
+              "zh": "德国人。",
+              "words": [
+                "德国|de2 guo2",
+                "人|ren2"
+              ],
+              "spoken": "de2 guo2/ren2 .",
+              "de": "Aus Deutschland."
+            },
+            {
+              "id": "h4-cv14-q1b",
+              "zh": "中国人。",
+              "words": [
+                "中国|zhong1 guo2",
+                "人|ren2"
+              ],
+              "spoken": "zhong1 guo2/ren2 .",
+              "de": "Aus China."
+            },
+            {
+              "id": "h4-cv14-q1c",
+              "zh": "彝族人。",
+              "words": [
+                "彝族|yi2 zu2",
+                "人|ren2"
+              ],
+              "spoken": "yi2 zu2/ren2 .",
+              "de": "Sie ist eine Yi."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv14-06",
+          "gap": 8,
+          "wrong": [
+            "各地|ge4 di4",
+            "叫作|jiao4 zuo4"
+          ]
+        },
+        {
+          "q": "Was fragt die Großmutter über Haoran?",
+          "options": [
+            "ob er Lenas Freund ist",
+            "wie alt er ist",
+            "ob er tanzen kann"
+          ],
+          "answer": 0,
+          "at": "h4-cv14-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv14-03",
+            "h4-cv14-08",
+            "h4-cv14-11",
+            "h4-cv14-13"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-cv14-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv14-13",
+          "at": "h4-cv14-15",
+          "q": {
+            "id": "h4-cv14-q2",
+            "zh": "导游的哥哥什么时候回来？",
+            "words": [
+              "导游|dao3 you2",
+              "的|de5",
+              "哥哥|ge1 ge5",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "回来|hui2 lai2"
+            ],
+            "spoken": "dao3 you2/de5/ge1 ge5/shen2 me5/shi2 hou5/hui2 lai5 ?",
+            "de": "Wann kommt der Bruder der Reiseführerin nach Hause?"
+          },
+          "options": [
+            {
+              "id": "h4-cv14-q2a",
+              "zh": "火把节那天。",
+              "words": [
+                "火把|huo3 ba3",
+                "节|jie2",
+                "那|na4",
+                "天|tian1"
+              ],
+              "spoken": "huo2 ba3/jie2/na4/tian1 .",
+              "de": "Am Tag des Fackelfests."
+            },
+            {
+              "id": "h4-cv14-q2b",
+              "zh": "明年。",
+              "words": [
+                "明年|ming2 nian2"
+              ],
+              "spoken": "ming2 nian2 .",
+              "de": "Nächstes Jahr."
+            },
+            {
+              "id": "h4-cv14-q2c",
+              "zh": "今天晚上。",
+              "words": [
+                "今天|jin1 tian1",
+                "晚上|wan3 shang5"
+              ],
+              "spoken": "jin1 tian1/wan3 shang5 .",
+              "de": "Heute Abend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Lena am Ende?",
+          "options": [
+            "Xinyi hat auch keinen Freund.",
+            "Sie fährt morgen zurück.",
+            "Sie will den Bruder sofort treffen."
+          ],
+          "answer": 0,
+          "at": "h4-cv14-16"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "普通话|pu3 tong1 hua4",
+            "翻译|fan1 yi4",
+            "介绍|jie4 shao4",
+            "女朋友|nv3 peng2 you5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
