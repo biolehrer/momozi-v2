@@ -52,17 +52,23 @@
 
   /** Rail und Seitenleiste (gleiche Bedingung wie unten und in app.css): Markierung hinter dem ganzen Reiter */
   const RAIL = '(min-width: 700px), (orientation: landscape) and (min-width: 560px) and (max-height: 500px)'
+  const rail = () => matchMedia(RAIL).matches
+  /**
+   * Gleiten die Seiten mit dem Tropfen (lib/tab-pager.ts)? Am Handy nebeneinander, an der Leiste links untereinander,
+   * dort aber nur mit Touch (Tablet); mit der Maus wechselt ein Klick die Seite wie bisher mit Überblenden
+   */
+  const swipes = () => !rail() || navigator.maxTouchPoints > 0
   /** Markierung gleitet zum gewählten Reiter: am Handy die Pille hinter dem Symbol, sonst der ganze Reiter. Gegriffen
    * oder unterwegs wächst sie am Handy zu einem Tropfen über den ganzen Reiter, und die Leiste gibt nach (lib/glide.ts).
-   * Beim Wischen über die Leiste gleiten am Handy die Seiten mit dem Tropfen zur Seite (lib/tab-pager.ts) */
+   * Beim Wischen über die Leiste gleiten die Seiten mit dem Tropfen mit (`swipes`) */
   const mark = glideWith(
     '[aria-current="page"]',
-    (el) => (matchMedia(RAIL).matches ? el : el.querySelector<HTMLElement>('.icon-wrap')),
+    (el) => (rail() ? el : el.querySelector<HTMLElement>('.icon-wrap')),
     (el) => el,
     // am Handy gibt die ganze schwebende Leiste nach, die Seitenleiste bleibt stehen
-    (box) => (matchMedia(RAIL).matches ? null : box.closest<HTMLElement>('.tabbar')),
+    (box) => (rail() ? null : box.closest<HTMLElement>('.tabbar')),
     (at, lift, held) => {
-      if (at === null || !matchMedia(RAIL).matches) pager.track(at, lift, held)
+      if (at === null || swipes()) pager.track(at, lift, held)
     },
   )
 
@@ -80,11 +86,13 @@
     show,
     // angehoben ist der Tropfen unterwegs (lib/glide.ts), beim Landen setzt er sich
     () => !!document.querySelector('nav.tabbar .seg-glide.lifted'),
+    // an der Leiste links liegen die Seiten untereinander wie ihre Reiter
+    rail,
   )
   onMount(() => () => pager.stop())
 
   // Nach dem Start und nach jeder Lektion (dann kommt die Leiste neu): die Startseiten der anderen Reiter in ruhigen
-  // Momenten einmal aufbauen und abbilden, eine nach der anderen. Nur am Handy, wo man über die Leiste wischt.
+  // Momenten einmal aufbauen und abbilden, eine nach der anderen. Nur wo die Seiten mit dem Tropfen gleiten (`swipes`).
   onMount(() => {
     let stopped = false
     const idle = (fn: () => void) =>
@@ -93,7 +101,7 @@
       if (stopped || k >= tabs.length) return
       const t = tabs[k]
       const page = previews[t.path]
-      if (!page || isCurrent(t.path) || tabPage(t.path) !== t.path || matchMedia(RAIL).matches) return next(k + 1)
+      if (!page || isCurrent(t.path) || tabPage(t.path) !== t.path || !swipes()) return next(k + 1)
       idle(() => {
         if (stopped) return
         void pager
@@ -133,8 +141,8 @@
       landing = tab
       return pager.release(tabs.findIndex((t) => t.path === tab))
     }
-    // am Handy liegen die Seiten nebeneinander: Ein Tipp schiebt sie hinüber wie das Wischen
-    if (!isCurrent(tab) && !matchMedia(RAIL).matches && !still()) {
+    // die Seiten liegen nebeneinander (Handy) oder untereinander (Tablet): Ein Tipp schiebt sie hinüber wie das Wischen
+    if (!isCurrent(tab) && swipes() && !still()) {
       landing = tab
       if (pager.slide(tabs.findIndex((t) => t.path === tab))) return
       landing = null
@@ -165,7 +173,7 @@
   class="tabbar"
   aria-label="Hauptnavigation"
   onpointerdown={() => {
-    if (!matchMedia(RAIL).matches && !still()) pager.prime()
+    if (swipes() && !still()) pager.prime()
   }}
 >
   <div class="brand" aria-hidden="true">

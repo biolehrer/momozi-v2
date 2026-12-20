@@ -953,6 +953,10 @@ svg.shock {
 [data-liquid] {
   touch-action: pan-y;
 }
+/* senkrechte Leiste (Menüleiste links): den Tropfen greift man nach oben und unten */
+[data-liquid='y'] {
+  touch-action: pan-x;
+}
 .segmented.glides button[aria-pressed='true'] {
   background: transparent;
   box-shadow: none;

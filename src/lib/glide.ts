@@ -3,6 +3,7 @@
 // die Länge und setzt sich wabbelnd. Man kann ihn auch greifen und ziehen oder über die Leiste wischen: Er folgt dem
 // Finger, prallt an den Enden ab und staucht sich dort und rastet beim Loslassen dort ein, wohin ihn sein Schwung trägt.
 // Wo er landet, läuft sein Stoß als Welle durch die Knöpfe der Leiste (lib/jelly.ts), wie bei der Kopfzeile.
+// Stehen die Knöpfe untereinander (Menüleiste links am Tablet und PC), läuft alles senkrecht.
 // `{@attach glide}` an der Hülle (.segmented in den Optionen, .seg im Zahnrad-Menü). Die Hülle bekommt die Klasse
 // `glides`, `data-liquid` (andere Gesten lassen sie in Ruhe, app.css: nur senkrecht scrollen) und ein eigenes
 // Markierungs-Element (.seg-glide in app.css); die gewählten Knöpfe selbst bleiben dann durchsichtig. Ohne JavaScript
@@ -93,11 +94,13 @@ const BAR_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
  * Die Knöpfe der Leiste als weiche Kette (lib/jelly.ts): Der Knopf, auf dem der Tropfen landet, bekommt seinen Stoß
  * in Fahrtrichtung mit, die Nachbarn schwingen nach. Die Leiste hängt an beiden Enden.
  */
-function ripple(items: HTMLElement[], at: number, v: number) {
+function ripple(items: HTMLElement[], at: number, v: number, vertical = false) {
   if (still() || items.length < 2 || at < 0) return
   const kick = Math.max(-KICK_MAX, Math.min(KICK_MAX, v * KICK))
   if (Math.abs(kick) < 40) return
-  const spans = items.map((e) => ({ left: e.offsetLeft, width: e.offsetWidth }))
+  const spans = items.map((e) =>
+    vertical ? { left: e.offsetTop, width: e.offsetHeight } : { left: e.offsetLeft, width: e.offsetWidth },
+  )
   const pos = edgesOf(spans)
   // sin² über KICK_MS hat den Mittelwert 1/2: so viel Kraft, dass der Knopf am Ende `kick` px/s schnell wäre
   const force = kick / ((KICK_MS / 1000) * 0.5)
@@ -107,7 +110,11 @@ function ripple(items: HTMLElement[], at: number, v: number) {
   items.forEach((e, i) => {
     for (const a of e.getAnimations()) if ((a as Animation & { ripple?: boolean }).ripple) a.cancel()
     const a = e.animate(
-      frames.map((f) => ({ translate: `${f.x[i]}px 0`, scale: `${f.sx[i]} ${heightFor(f.sx[i])}` })),
+      frames.map((f) =>
+        vertical
+          ? { translate: `0 ${f.x[i]}px`, scale: `${heightFor(f.sx[i])} ${f.sx[i]}` }
+          : { translate: `${f.x[i]}px 0`, scale: `${f.sx[i]} ${heightFor(f.sx[i])}` },
+      ),
       { duration: ms, easing: 'linear' },
     )
     ;(a as Animation & { ripple?: boolean }).ripple = true
@@ -141,12 +148,31 @@ function glideMark(
   /** die Knöpfe der Leiste, ihr gewählter und die Fläche, unter der die Markierung bei jedem liegt */
   const items = () => [...box.children].filter((e): e is HTMLElement => e instanceof HTMLElement && !e.matches('.seg-glide, .seg-hover'))
   const chosenItem = () => items().find((e) => e.matches(chosen)) ?? null
+  /**
+   * Stehen die Knöpfe untereinander? Dann läuft der Tropfen senkrecht: Alle Maße unten heißen nach der waagrechten
+   * Leiste (x, w entlang der Leiste; y, h quer dazu) und sind dann vertauscht. Neu bestimmt, sobald die Leiste ihre
+   * Form wechseln kann (Start, Größe, Greifen).
+   */
+  let vertical = false
+  const orient = () => {
+    const all = items()
+    const a = all[0]
+    const b = all[all.length - 1]
+    vertical = all.length > 1 && Math.abs(b.offsetTop - a.offsetTop) > Math.abs(b.offsetLeft - a.offsetLeft)
+    // senkrecht greift man den Tropfen nach oben und unten: Die Leiste lässt dann nur waagrechtes Scrollen durch
+    box.dataset.liquid = vertical ? 'y' : ''
+  }
   const spot = (item: HTMLElement) => {
     const on = pick(item)
     if (!on || !on.offsetWidth) return null
     const at = offsetIn(on, box)
     const big = lens?.(item)
-    const c = big && big !== on && big.offsetWidth ? { cy: offsetIn(big, box).y + big.offsetHeight / 2, w: big.offsetWidth, h: big.offsetHeight } : null
+    const b = big && big !== on && big.offsetWidth ? { at: offsetIn(big, box), w: big.offsetWidth, h: big.offsetHeight } : null
+    if (vertical) {
+      const c = b ? { cy: b.at.x + b.w / 2, w: b.h, h: b.w } : null
+      return { x: at.y + on.offsetHeight / 2, y: at.x, w: on.offsetHeight, h: on.offsetWidth, el: on, cover: c }
+    }
+    const c = b ? { cy: b.at.y + b.h / 2, w: b.w, h: b.h } : null
     return { x: at.x + on.offsetWidth / 2, y: at.y, w: on.offsetWidth, h: on.offsetHeight, el: on, cover: c }
   }
 
@@ -156,7 +182,12 @@ function glideMark(
     const all = items()
     const spots = all.map(spot)
     const ok = all.filter((_, i) => spots[i])
-    laid = { items: ok, x: spots.filter((p) => !!p).map((p) => p.x), w: ok.map((e) => e.offsetWidth), width: box.offsetWidth }
+    laid = {
+      items: ok,
+      x: spots.filter((p) => !!p).map((p) => p.x),
+      w: ok.map((e) => (vertical ? e.offsetHeight : e.offsetWidth)),
+      width: vertical ? box.offsetHeight : box.offsetWidth,
+    }
     // die äußersten Plätze sind die Wände, an denen der Tropfen abprallt
     if (laid.x.length) Object.assign(drop.target, { lo: laid.x[0], hi: laid.x[laid.x.length - 1] })
   }
@@ -174,7 +205,13 @@ function glideMark(
     const h = mix(rest.h, cover?.h ?? rest.h, t) * s.sy
     const cy = mix(rest.y + rest.h / 2, cover?.cy ?? 0, t)
     const x = b.x + leanShift(b, base * s.grow) + wallShift(b, drop.target, base * s.grow, base)
-    mark.style.transform = `translate(${x - rest.w / 2}px, ${cy - rest.h / 2}px) scale(${rest.w ? w / rest.w : 1}, ${rest.h ? h / rest.h : 1})`
+    const along = `${x - rest.w / 2}px`
+    const across = `${cy - rest.h / 2}px`
+    const sa = rest.w ? w / rest.w : 1
+    const sc = rest.h ? h / rest.h : 1
+    mark.style.transform = vertical
+      ? `translate(${across}, ${along}) scale(${sc}, ${sa})`
+      : `translate(${along}, ${across}) scale(${sa}, ${sc})`
     mark.classList.toggle('lifted', b.lift > 0.35)
     bend(b, w)
     if (track) report(b)
@@ -213,8 +250,9 @@ function glideMark(
     if (f && x.length) {
       // läuft der Tropfen über das Ende hinaus, gibt die Leiste dort ein wenig mit nach
       const st = frameStretch(into * FRAME_GIVE, laid.width, grab ? lift : 0)
-      f.style.transformOrigin = st.anchor
-      f.style.transform = active && (st.sx !== 1 || st.sy !== 1) ? `scale(${st.sx}, ${st.sy})` : ''
+      f.style.transformOrigin = vertical ? ({ left: 'top', right: 'bottom' } as Record<string, string>)[st.anchor] ?? st.anchor : st.anchor
+      const [sx, sy] = vertical ? [st.sy, st.sx] : [st.sx, st.sy]
+      f.style.transform = active && (sx !== 1 || sy !== 1) ? `scale(${sx}, ${sy})` : ''
     }
     box.classList.toggle('bending', active)
     // beim Ziehen: der Knopf darunter färbt sich, an jedem neuen gibt es eine Rast
@@ -241,14 +279,14 @@ function glideMark(
       })
       // fährt er auf den Platz ganz außen zu, stößt er gleich an die Wand: Dann läuft die Welle erst von dort
       const toWall = (at === all.length - 1 && v > 0) || (at === 0 && v < 0)
-      if (!toWall) ripple(all, at, v)
+      if (!toWall) ripple(all, at, v, vertical)
     },
     (side, v) => {
       // an die Wand gestoßen: Ein Wulst läuft durch den Tropfen, der Knopf ganz außen wird mit zur Wand gedrückt,
       // und die Welle läuft von dort zurück durch die Leiste
-      shock.hit(side, v)
+      shock.hit(side, v, vertical)
       const all = items()
-      ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP)
+      ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP, vertical)
     },
   )
   const shock = shockWave(mark)
@@ -265,12 +303,13 @@ function glideMark(
     rest = { y: p.y, w: p.w, h: p.h }
     cover = p.cover
     measure()
-    mark.style.width = `${p.w}px`
-    mark.style.height = `${p.h}px`
+    mark.style.width = `${vertical ? p.h : p.w}px`
+    mark.style.height = `${vertical ? p.w : p.h}px`
     mark.style.borderRadius = getComputedStyle(p.el).borderRadius
   }
 
   const place = () => {
+    orient()
     const item = chosenItem()
     const p = item && spot(item)
     if (!p) {
@@ -344,8 +383,11 @@ function glideMark(
     clearTimeout(swallowTimer)
     swallowTimer = setTimeout(() => (swallow = false), 400)
   }
-  /** Finger in Koordinaten der Hülle */
-  const inBox = (clientX: number) => clientX - box.getBoundingClientRect().left - box.clientLeft
+  /** Finger in Koordinaten der Hülle, entlang der Leiste */
+  const inBox = (e: { clientX: number; clientY: number }) => {
+    const r = box.getBoundingClientRect()
+    return vertical ? e.clientY - r.top - box.clientTop : e.clientX - r.left - box.clientLeft
+  }
 
   const down = (e: PointerEvent) => {
     swallow = false
@@ -353,29 +395,31 @@ function glideMark(
     const hit = items().find((i) => i.contains(e.target as Node))
     if (!hit || (hit as HTMLButtonElement).disabled) return
     const onMark = hit === chosenItem()
+    orient()
     measure()
-    grab = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: false, onMark, off: onMark ? drop.body.x - inBox(e.clientX) : 0 }
+    grab = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: false, onMark, off: onMark ? drop.body.x - inBox(e) : 0 }
     // den Tropfen gegriffen: er hebt sich schon beim Berühren und bleibt unter dem Finger
     if (onMark) drop.set({ x: drop.body.x, lift: 1, held: true })
   }
-  const moveTo = (clientX: number) => {
+  const moveTo = (e: PointerEvent) => {
     const spots = items().map(spot).filter((p) => !!p)
     if (!spots.length) return
     const lo = spots[0].x
     const hi = spots[spots.length - 1].x
     // über das Ende hinaus: Der Tropfen bleibt an der Wand und staucht sich, statt hinauszurutschen
-    const raw = inBox(clientX) + grab!.off
+    const raw = inBox(e) + grab!.off
     const x = Math.max(lo, Math.min(hi, raw))
     drop.set({ x: x + overrun(raw - x, rest.w), lo, hi, held: true, lift: 1 })
   }
   const move = (e: PointerEvent) => {
     if (!grab || e.pointerId !== grab.id) return
-    const dx = e.clientX - grab.x
-    const dy = e.clientY - grab.y
+    // entlang der Leiste und quer dazu
+    const da = vertical ? e.clientY - grab.y : e.clientX - grab.x
+    const dc = vertical ? e.clientX - grab.x : e.clientY - grab.y
     if (!grab.moved) {
-      if (Math.abs(dx) < DRAG_SLOP && Math.abs(dy) < DRAG_SLOP) return
-      // senkrecht: die Seite scrollt, der Tropfen bleibt
-      if (Math.abs(dy) > Math.abs(dx)) return end(e)
+      if (Math.abs(da) < DRAG_SLOP && Math.abs(dc) < DRAG_SLOP) return
+      // quer zur Leiste: Die Seite scrollt, der Tropfen bleibt
+      if (Math.abs(dc) > Math.abs(da)) return end(e)
       grab.moved = true
       swallowNext()
       try {
@@ -384,7 +428,7 @@ function glideMark(
         // schon losgelassen
       }
     }
-    moveTo(e.clientX)
+    moveTo(e)
   }
   const end = (e: PointerEvent) => {
     if (!grab || e.pointerId !== grab.id) return

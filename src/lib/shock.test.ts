@@ -36,6 +36,14 @@ describe('Stoßwelle', () => {
     expect(Math.min(...hit)).toBeLessThan(-3)
     expect(Math.max(...hit)).toBeGreaterThan(35)
   })
+
+  it('läuft am senkrechten Tropfen von oben oder unten, er wölbt sich links und rechts', () => {
+    const pts = (d: string) => [...d.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => [m[1], m[2]])
+    const flat = pts(shockPath(80, 32, 16, 1, 0.05, 1))
+    const upright = pts(shockPath(80, 32, 16, 1, 0.05, 1, true))
+    // derselbe Umriss, nur gekippt: x und y vertauscht
+    expect(upright).toEqual(flat.map(([x, y]) => [y, x]))
+  })
 })
 
 describe('Schatten am Wulst', () => {

@@ -44,8 +44,18 @@ export function shockAt(u: number, age: number, strength: number): number {
 /**
  * Umriss eines Tropfens `w` × `h` mit Eckenradius `r`, durch den die Welle von der Seite `side` (+1 rechts,
  * −1 links) läuft: oben und unten wölbt er sich, wo der Wulst gerade ist. SVG-Pfad in seinen eigenen Koordinaten.
+ * `vertical`: Der Tropfen steht senkrecht (`w` ist dann seine Höhe, `h` seine Breite, `side` +1 unten), die Welle läuft
+ * von oben oder unten, und er wölbt sich links und rechts.
  */
-export function shockPath(w: number, h: number, r: number, side: number, age: number, strength: number): string {
+export function shockPath(
+  w: number,
+  h: number,
+  r: number,
+  side: number,
+  age: number,
+  strength: number,
+  vertical = false,
+): string {
   r = Math.max(0, Math.min(r, h / 2, w / 2))
   // Stützstellen: in den Ecken nach Winkel (rund), dazwischen gleichmäßig
   const xs: number[] = []
@@ -63,8 +73,11 @@ export function shockPath(w: number, h: number, r: number, side: number, age: nu
     const inset = edge < r ? r - Math.sqrt(Math.max(0, r * r - (r - edge) ** 2)) : 0
     const u = side > 0 ? 1 - x / w : x / w
     const reach = (half - inset) * (1 + shockAt(u, age, strength))
-    top.push(`${x.toFixed(2)} ${(half - reach).toFixed(2)}`)
-    bottom.push(`${x.toFixed(2)} ${(half + reach).toFixed(2)}`)
+    const at = x.toFixed(2)
+    const near = (half - reach).toFixed(2)
+    const far = (half + reach).toFixed(2)
+    top.push(vertical ? `${near} ${at}` : `${at} ${near}`)
+    bottom.push(vertical ? `${far} ${at}` : `${at} ${far}`)
   }
   return `M${top.join('L')}L${bottom.reverse().join('L')}Z`
 }
@@ -105,7 +118,8 @@ export function shockWave(host: HTMLElement, boost = 1, feel = true) {
   svg.append(path)
   host.append(svg)
   let raf = 0
-  let wave: { t0: number; side: number; strength: number; w: number; h: number; r: number } | null = null
+  let wave: { t0: number; side: number; strength: number; w: number; h: number; r: number; vertical: boolean } | null =
+    null
 
   /** Schatten zurück ans Element, ohne dass er neu eingeblendet wird */
   const restoreShadow = () => {
@@ -127,13 +141,14 @@ export function shockWave(host: HTMLElement, boost = 1, feel = true) {
     if (!wave) return
     const age = (performance.now() - wave.t0) / 1000
     if (age > shockDuration()) return end()
-    path.setAttribute('d', shockPath(wave.w, wave.h, wave.r, wave.side, age, wave.strength))
+    path.setAttribute('d', shockPath(wave.w, wave.h, wave.r, wave.side, age, wave.strength, wave.vertical))
     raf = requestAnimationFrame(frame)
   }
   end()
 
   return {
-    hit(side: number, v: number) {
+    /** Anprall an der Seite `side` (+1 rechts oder unten) mit Tempo `v`; `vertical`: Der Tropfen läuft senkrecht */
+    hit(side: number, v: number, vertical = false) {
       const strength = shockStrength(v) * boost
       if (feel) hapticBump(shockStrength(v))
       const w = host.offsetWidth
@@ -148,12 +163,13 @@ export function shockWave(host: HTMLElement, boost = 1, feel = true) {
         host.style.transition = 'none'
         host.style.boxShadow = 'none'
       }
-      wave = { t0: performance.now(), side, strength, w, h, r }
+      // entlang der Bewegung gemessen: senkrecht ist die Länge die Höhe
+      wave = { t0: performance.now(), side, strength, w: vertical ? h : w, h: vertical ? w : h, r, vertical }
       svg.setAttribute('viewBox', `0 0 ${w} ${h}`)
       svg.setAttribute('width', `${w}`)
       svg.setAttribute('height', `${h}`)
       path.setAttribute('fill', style.backgroundColor)
-      path.setAttribute('d', shockPath(w, h, r, side, 0, strength))
+      path.setAttribute('d', shockPath(wave.w, wave.h, r, side, 0, strength, vertical))
       svg.style.display = ''
       if (!raf) raf = requestAnimationFrame(frame)
     },
