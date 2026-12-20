@@ -9333,6 +9333,921 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-cv12",
+      "title": "Zwei Mütter",
+      "scene": "Nach der Feier essen alle zusammen. Xinyis Mutter setzt sich neben Lena.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "ayi": {
+          "name": "阿姨",
+          "de": "Xinyis Mutter",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv12-01",
+          "who": "ayi",
+          "zh": "丽娜，欣怡九月就要去汉堡了，我真有点儿担心。",
+          "words": [
+            "丽娜|li4 na4",
+            "欣怡|xin1 yi2",
+            "九|jiu3",
+            "月|yue4",
+            "就|jiu4",
+            "要|yao4",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "了|le5",
+            "我|wo3",
+            "真|zhen1",
+            "有点儿|you3 dian3 r5",
+            "担心|dan1 xin1"
+          ],
+          "spoken": "li4 na4 , xin1 yi2/jiu3/yue4/jiu4/yao4/qu4/han4 bao3/le5 , wo3/zhen1/you2 dian3 r5/dan1 xin1 .",
+          "de": "Lena, Xinyi geht im September nach Hamburg, ich mache mir wirklich ein bisschen Sorgen.",
+          "lit": "Lena, Xinyi geht im September schon nach Hamburg, ich bin wirklich etwas besorgt."
+        },
+        {
+          "id": "h4-cv12-02",
+          "who": "lena",
+          "zh": "阿姨，您放心，欣怡会住在我家。",
+          "words": [
+            "阿姨|a1 yi2",
+            "您|nin2",
+            "放心|fang4 xin1",
+            "欣怡|xin1 yi2",
+            "会|hui4",
+            "住|zhu4",
+            "在|zai4",
+            "我|wo3",
+            "家|jia1"
+          ],
+          "spoken": "a1 yi2 , nin2/fang4 xin1 , xin1 yi2/hui4/zhu4/zai4/wo3/jia1 .",
+          "de": "Keine Sorge, Xinyi wohnt bei meiner Familie.",
+          "lit": "Tante, seien Sie beruhigt, Xinyi wird bei mir zu Hause wohnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "阿姨，欣怡不去汉堡了。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "欣怡|xin1 yi2",
+                  "不|bu4",
+                  "去|qu4",
+                  "汉堡|han4 bao3",
+                  "了|le5"
+                ],
+                "spoken": "a1 yi2 , xin1 yi2/bu2/qu4/han4 bao3/le5 .",
+                "de": "Xinyi geht doch nicht nach Hamburg.",
+                "why": "Xinyi geht im September nach Hamburg, das steht schon fest."
+              },
+              {
+                "zh": "我也很担心，汉堡太远了。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "很|hen3",
+                  "担心|dan1 xin1",
+                  "汉堡|han4 bao3",
+                  "太|tai4",
+                  "远|yuan3",
+                  "了|le5"
+                ],
+                "spoken": "wo2/ye2/hen3/dan1 xin1 , han4 bao3/tai4/yuan3/le5 .",
+                "de": "Ich mache mir auch Sorgen, Hamburg ist zu weit weg.",
+                "why": "Damit machst du ihr noch mehr Sorgen. Du willst sie beruhigen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-03",
+          "who": "ayi",
+          "zh": "欣怡说，你家冬天房间里只有十八摄氏度，是真的吗？",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "你|ni3",
+            "家|jia1",
+            "冬天|dong1 tian1",
+            "房间|fang2 jian1",
+            "里|li3",
+            "只有|zhi3 you3",
+            "十|shi2",
+            "八|ba1",
+            "摄氏度|she4 shi4 du4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "xin1 yi2/shuo1 , ni3/jia1/dong1 tian1/fang2 jian1/li5/zhi2 you3/shi2/ba1/she4 shi4 du4 , shi4/zhen1/de5/ma5 ?",
+          "de": "Xinyi sagt, bei euch seien es im Winter drinnen nur achtzehn Grad. Stimmt das?",
+          "lit": "Xinyi sagt, bei dir zu Hause sind es im Winter im Zimmer nur achtzehn Grad Celsius, ist das wahr?"
+        },
+        {
+          "id": "h4-cv12-04",
+          "who": "lena",
+          "zh": "是真的。我们觉得十八摄氏度最舒服。",
+          "words": [
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "我们|wo3 men5",
+            "觉得|jue2 de5",
+            "十|shi2",
+            "八|ba1",
+            "摄氏度|she4 shi4 du4",
+            "最|zui4",
+            "舒服|shu1 fu5"
+          ],
+          "spoken": "shi4/zhen1/de5 . wo3 men5/jue2 de5/shi2/ba1/she4 shi4 du4/zui4/shu1 fu5 .",
+          "de": "Das stimmt. Wir finden achtzehn Grad am angenehmsten.",
+          "lit": "Es ist wahr. Wir finden achtzehn Grad Celsius am bequemsten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不是，我们家冬天有三十多摄氏度。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "我们|wo3 men5",
+                  "家|jia1",
+                  "冬天|dong1 tian1",
+                  "有|you3",
+                  "三|san1",
+                  "十|shi2",
+                  "多|duo1",
+                  "摄氏度|she4 shi4 du4"
+                ],
+                "spoken": "bu2/shi4 , wo3 men5/jia1/dong1 tian1/you3/san1/shi2/duo1/she4 shi4 du4 .",
+                "de": "Nein, bei uns sind es im Winter über dreißig Grad.",
+                "why": "Bei deiner Familie sind die Zimmer im Winter kühl."
+              },
+              {
+                "zh": "我不知道，我没去过汉堡。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "没|mei2",
+                  "去|qu4",
+                  "过|guo5",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , wo3/mei2/qu4/guo5/han4 bao3 .",
+                "de": "Weiß ich nicht, ich war noch nie in Hamburg.",
+                "why": "Du kommst doch aus Hamburg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-05",
+          "who": "ayi",
+          "zh": "十八摄氏度？那我得给她多带几件毛衣。",
+          "words": [
+            "十|shi2",
+            "八|ba1",
+            "摄氏度|she4 shi4 du4",
+            "那|na4",
+            "我|wo3",
+            "得|dei3",
+            "给|gei3",
+            "她|ta1",
+            "多|duo1",
+            "带|dai4",
+            "几|ji3",
+            "件|jian4",
+            "毛衣|mao2 yi1"
+          ],
+          "spoken": "shi2/ba1/she4 shi4 du4 ? na4/wo2/dei2/gei3/ta1/duo1/dai4/ji3/jian4/mao2 yi1 .",
+          "de": "Achtzehn Grad? Dann muss ich ihr noch ein paar Pullover mehr einpacken.",
+          "lit": "Achtzehn Grad Celsius? Dann muss ich ihr einige Pullover mehr mitgeben."
+        },
+        {
+          "id": "h4-cv12-06",
+          "who": "lena",
+          "zh": "对，在我家，冬天大家在房间里也穿毛衣。",
+          "words": [
+            "对|dui4",
+            "在|zai4",
+            "我|wo3",
+            "家|jia1",
+            "冬天|dong1 tian1",
+            "大家|da4 jia1",
+            "在|zai4",
+            "房间|fang2 jian1",
+            "里|li3",
+            "也|ye3",
+            "穿|chuan1",
+            "毛衣|mao2 yi1"
+          ],
+          "spoken": "dui4 , zai4/wo3/jia1 , dong1 tian1/da4 jia1/zai4/fang2 jian1/li5/ye3/chuan1/mao2 yi1 .",
+          "de": "Ja, bei uns tragen im Winter alle auch drinnen Pullover.",
+          "lit": "Ja, bei mir zu Hause tragen im Winter alle auch im Zimmer Pullover.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用，汉堡的房间都很热。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "汉堡|han4 bao3",
+                  "的|de5",
+                  "房间|fang2 jian1",
+                  "都|dou1",
+                  "很|hen3",
+                  "热|re4"
+                ],
+                "spoken": "bu2 yong4 , han4 bao3/de5/fang2 jian1/dou1/hen3/re4 .",
+                "de": "Nicht nötig, in Hamburg sind die Zimmer alle sehr warm.",
+                "why": "Du hast gerade gesagt: drinnen nur achtzehn Grad."
+              },
+              {
+                "zh": "不用，欣怡冬天不在汉堡。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "欣怡|xin1 yi2",
+                  "冬天|dong1 tian1",
+                  "不|bu4",
+                  "在|zai4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "bu2 yong4 , xin1 yi2/dong1 tian1/bu2/zai4/han4 bao3 .",
+                "de": "Nicht nötig, im Winter ist Xinyi nicht in Hamburg.",
+                "why": "Xinyi ist von September bis Januar in Hamburg, also auch im Winter."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-07",
+          "who": "ayi",
+          "zh": "另外，我听说德国菜不太好吃。",
+          "words": [
+            "另外|ling4 wai4",
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "德国|de2 guo2",
+            "菜|cai4",
+            "不|bu4",
+            "太|tai4",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "ling4 wai4 , wo3/ting1 shuo1/de2 guo2/cai4/bu2/tai4/hao3 chi1 .",
+          "de": "Und außerdem habe ich gehört, dass deutsches Essen nicht besonders schmeckt.",
+          "lit": "Außerdem habe ich gehört, deutsches Essen ist nicht sehr lecker."
+        },
+        {
+          "id": "h4-cv12-08",
+          "who": "lena",
+          "zh": "我妈妈每天都做饭，不过她不会做中国菜。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "做饭|zuo4 fan4",
+            "不过|bu2 guo4",
+            "她|ta1",
+            "不|bu4",
+            "会|hui4",
+            "做|zuo4",
+            "中国|zhong1 guo2",
+            "菜|cai4"
+          ],
+          "spoken": "wo3/ma1 ma5/mei3/tian1/dou1/zuo4 fan4 , bu2 guo4/ta1/bu2/hui4/zuo4/zhong1 guo2/cai4 .",
+          "de": "Meine Mutter kocht jeden Tag, aber chinesisch kochen kann sie nicht.",
+          "lit": "Meine Mutter kocht jeden Tag, aber sie kann kein chinesisches Essen machen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我妈妈不在汉堡，她在美国工作。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "不|bu4",
+                  "在|zai4",
+                  "汉堡|han4 bao3",
+                  "她|ta1",
+                  "在|zai4",
+                  "美国|mei3 guo2",
+                  "工作|gong1 zuo4"
+                ],
+                "spoken": "wo3/ma1 ma5/bu2/zai4/han4 bao3 , ta1/zai4/mei3 guo2/gong1 zuo4 .",
+                "de": "Meine Mutter ist nicht in Hamburg, sie arbeitet in Amerika.",
+                "why": "Deine Mutter ist Lehrerin in Hamburg."
+              },
+              {
+                "zh": "对，所以欣怡在汉堡不吃饭。",
+                "words": [
+                  "对|dui4",
+                  "所以|suo3 yi3",
+                  "欣怡|xin1 yi2",
+                  "在|zai4",
+                  "汉堡|han4 bao3",
+                  "不|bu4",
+                  "吃|chi1",
+                  "饭|fan4"
+                ],
+                "spoken": "dui4 , suo2 yi3/xin1 yi2/zai4/han4 bao3/bu4/chi1/fan4 .",
+                "de": "Stimmt, deshalb isst Xinyi in Hamburg nichts.",
+                "why": "Natürlich isst Xinyi in Hamburg. Es geht nur darum, was."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-09",
+          "who": "ayi",
+          "zh": "不会做中国菜？那欣怡每天吃什么？",
+          "words": [
+            "不|bu4",
+            "会|hui4",
+            "做|zuo4",
+            "中国|zhong1 guo2",
+            "菜|cai4",
+            "那|na4",
+            "欣怡|xin1 yi2",
+            "每|mei3",
+            "天|tian1",
+            "吃|chi1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "bu2/hui4/zuo4/zhong1 guo2/cai4 ? na4/xin1 yi2/mei3/tian1/chi1/shen2 me5 ?",
+          "de": "Sie kann nicht chinesisch kochen? Was isst Xinyi dann jeden Tag?",
+          "lit": "Kann kein chinesisches Essen machen? Was isst Xinyi dann jeden Tag?"
+        },
+        {
+          "id": "h4-cv12-10",
+          "who": "lena",
+          "zh": "汉堡也有中国饭馆，而且欣怡自己也会做饭。",
+          "words": [
+            "汉堡|han4 bao3",
+            "也|ye3",
+            "有|you3",
+            "中国|zhong1 guo2",
+            "饭馆|fan4 guan3",
+            "而且|er2 qie3",
+            "欣怡|xin1 yi2",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "会|hui4",
+            "做饭|zuo4 fan4"
+          ],
+          "spoken": "han4 bao2/ye2/you3/zhong1 guo2/fan4 guan3 , er2 qie3/xin1 yi2/zi4 ji2/ye3/hui4/zuo4 fan4 .",
+          "de": "In Hamburg gibt es auch chinesische Restaurants, und Xinyi kann ja selbst kochen.",
+          "lit": "Hamburg hat auch chinesische Restaurants, und außerdem kann Xinyi selbst kochen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她可以每天吃面包，面包很便宜。",
+                "words": [
+                  "她|ta1",
+                  "可以|ke3 yi3",
+                  "每|mei3",
+                  "天|tian1",
+                  "吃|chi1",
+                  "面包|mian4 bao1",
+                  "面包|mian4 bao1",
+                  "很|hen3",
+                  "便宜|pian2 yi5"
+                ],
+                "spoken": "ta1/ke2 yi2/mei3/tian1/chi1/mian4 bao1 , mian4 bao1/hen3/pian2 yi5 .",
+                "de": "Sie kann jeden Tag Brot essen, Brot ist billig.",
+                "why": "Jeden Tag nur Brot beruhigt sie bestimmt nicht."
+              },
+              {
+                "zh": "您每天坐飞机给她送饭吧。",
+                "words": [
+                  "您|nin2",
+                  "每|mei3",
+                  "天|tian1",
+                  "坐|zuo4",
+                  "飞机|fei1 ji1",
+                  "给|gei3",
+                  "她|ta1",
+                  "送|song4",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "nin2/mei3/tian1/zuo4/fei1 ji1/gei3/ta1/song4/fan4/ba5 .",
+                "de": "Fliegen Sie ihr doch jeden Tag das Essen hin.",
+                "why": "Jeden Tag nach Hamburg fliegen kann niemand."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-11",
+          "who": "ayi",
+          "zh": "饭馆的菜不干净。她自己做的菜……也不太好吃。我想了一个好办法。",
+          "words": [
+            "饭馆|fan4 guan3",
+            "的|de5",
+            "菜|cai4",
+            "不|bu4",
+            "干净|gan1 jing4",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "的|de5",
+            "菜|cai4",
+            "也|ye3",
+            "不|bu4",
+            "太|tai4",
+            "好吃|hao3 chi1",
+            "我|wo3",
+            "想|xiang3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "fan4 guan3/de5/cai4/bu4/gan1 jing4 . ta1/zi4 ji3/zuo4/de5/cai4/ye3/bu2/tai4/hao3 chi1 . wo2/xiang3/le5/yi2/ge5/hao3/ban4 fa3 .",
+          "de": "Restaurantessen ist nicht sauber. Und was sie selbst kocht … schmeckt auch nicht besonders. Ich habe mir etwas Gutes überlegt.",
+          "lit": "Das Essen im Restaurant ist nicht sauber. Das Essen, das sie selbst macht … ist auch nicht sehr lecker. Ich habe mir eine gute Methode ausgedacht."
+        },
+        {
+          "id": "h4-cv12-12",
+          "who": "lena",
+          "zh": "什么办法？您也跟她一起去吗？",
+          "words": [
+            "什么|shen2 me5",
+            "办法|ban4 fa3",
+            "您|nin2",
+            "也|ye3",
+            "跟|gen1",
+            "她|ta1",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "吗|ma5"
+          ],
+          "spoken": "shen2 me5/ban4 fa3 ? nin2/ye3/gen1/ta1/yi4 qi3/qu4/ma5 ?",
+          "de": "Was denn? Fliegen Sie etwa mit?",
+          "lit": "Was für eine Methode? Gehen Sie auch mit ihr zusammen hin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那欣怡别去汉堡了。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "欣怡|xin1 yi2",
+                  "别|bie2",
+                  "去|qu4",
+                  "汉堡|han4 bao3",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , na4/xin1 yi2/bie2/qu4/han4 bao3/le5 .",
+                "de": "Gut, dann soll Xinyi eben nicht nach Hamburg gehen.",
+                "why": "Xinyi will nach Hamburg, und alles steht schon fest."
+              },
+              {
+                "zh": "不用想了，饭馆的菜都很干净。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "想|xiang3",
+                  "了|le5",
+                  "饭馆|fan4 guan3",
+                  "的|de5",
+                  "菜|cai4",
+                  "都|dou1",
+                  "很|hen3",
+                  "干净|gan1 jing4"
+                ],
+                "spoken": "bu2 yong4/xiang3/le5 , fan4 guan3/de5/cai4/dou1/hen3/gan1 jing4 .",
+                "de": "Sie brauchen nicht zu überlegen, Restaurantessen ist immer sauber.",
+                "why": "Du widersprichst ihr nur, statt nach ihrer Idee zu fragen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-13",
+          "who": "ayi",
+          "zh": "不是。我教你妈妈做中国菜！我们可以打视频电话。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "教|jiao1",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "做|zuo4",
+            "中国|zhong1 guo2",
+            "菜|cai4",
+            "我们|wo3 men5",
+            "可以|ke3 yi3",
+            "打|da3",
+            "视频|shi4 pin2",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "bu2/shi4 . wo3/jiao1/ni3/ma1 ma5/zuo4/zhong1 guo2/cai4 ! wo3 men5/ke2 yi2/da3/shi4 pin2/dian4 hua4 .",
+          "de": "Nein. Ich bringe deiner Mutter chinesisches Kochen bei! Wir können ja per Video telefonieren.",
+          "lit": "Nein. Ich lehre deine Mutter, chinesisches Essen zu machen! Wir können Videoanrufe machen."
+        },
+        {
+          "id": "h4-cv12-14",
+          "who": "lena",
+          "zh": "可是我妈妈不会说汉语。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "汉语|han4 yu3"
+          ],
+          "spoken": "ke3 shi4/wo3/ma1 ma5/bu2/hui4/shuo1/han4 yu3 .",
+          "de": "Aber meine Mutter spricht kein Chinesisch.",
+          "lit": "Aber meine Mutter kann kein Chinesisch sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，我妈妈的汉语很好。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "的|de5",
+                  "汉语|han4 yu3",
+                  "很|hen3",
+                  "好|hao3"
+                ],
+                "spoken": "tai4/hao3/le5 , wo3/ma1 ma5/de5/han4 yu2/hen2/hao3 .",
+                "de": "Super, meine Mutter spricht sehr gut Chinesisch.",
+                "why": "Deine Eltern sprechen kein Chinesisch."
+              },
+              {
+                "zh": "我妈妈已经会做中国菜了。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "已经|yi3 jing1",
+                  "会|hui4",
+                  "做|zuo4",
+                  "中国|zhong1 guo2",
+                  "菜|cai4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/ma1 ma5/yi3 jing1/hui4/zuo4/zhong1 guo2/cai4/le5 .",
+                "de": "Meine Mutter kann schon chinesisch kochen.",
+                "why": "Du hast gerade gesagt, dass sie es nicht kann."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-15",
+          "who": "ayi",
+          "zh": "没关系，你给我们翻译。每个周末一次，怎么样？",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "你|ni3",
+            "给|gei3",
+            "我们|wo3 men5",
+            "翻译|fan1 yi4",
+            "每|mei3",
+            "个|ge4",
+            "周末|zhou1 mo4",
+            "一|yi1",
+            "次|ci4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "mei2 guan1 xi5 , ni2/gei2/wo3 men5/fan1 yi4 . mei3/ge5/zhou1 mo4/yi2/ci4 , zen3 me5 yang4 ?",
+          "de": "Macht nichts, du übersetzt für uns. Jedes Wochenende einmal, wie wäre das?",
+          "lit": "Macht nichts, du übersetzt für uns. Jedes Wochenende einmal, wie ist das?"
+        },
+        {
+          "id": "h4-cv12-16",
+          "who": "lena",
+          "zh": "欣怡就住在我家，她也可以翻译。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "就|jiu4",
+            "住|zhu4",
+            "在|zai4",
+            "我|wo3",
+            "家|jia1",
+            "她|ta1",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "翻译|fan1 yi4"
+          ],
+          "spoken": "xin1 yi2/jiu4/zhu4/zai4/wo3/jia1 , ta1/ye2/ke2 yi3/fan1 yi4 .",
+          "de": "Xinyi wohnt doch direkt bei uns, sie kann auch übersetzen.",
+          "lit": "Xinyi wohnt ja bei mir zu Hause, sie kann auch übersetzen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那我每个周末都去汉堡。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我|wo3",
+                  "每|mei3",
+                  "个|ge4",
+                  "周末|zhou1 mo4",
+                  "都|dou1",
+                  "去|qu4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "hao3 , na4/wo2/mei3/ge5/zhou1 mo4/dou1/qu4/han4 bao3 .",
+                "de": "Gut, dann fliege ich jedes Wochenende nach Hamburg.",
+                "why": "Du bleibst in Peking. Übersetzen kannst du am Handy."
+              },
+              {
+                "zh": "翻译？我不会说德语。",
+                "words": [
+                  "翻译|fan1 yi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "fan1 yi4 ? wo3/bu2/hui4/shuo1/de2 yu3 .",
+                "de": "Übersetzen? Ich spreche kein Deutsch.",
+                "why": "Deutsch ist deine Muttersprache."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv12-17",
+          "who": "ayi",
+          "zh": "不行，欣怡要好好学习，她没有时间。",
+          "words": [
+            "不行|bu4 xing2",
+            "欣怡|xin1 yi2",
+            "要|yao4",
+            "好好|hao3 hao3",
+            "学习|xue2 xi2",
+            "她|ta1",
+            "没有|mei2 you3",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "bu4 xing2 , xin1 yi2/yao4/hao2 hao3/xue2 xi2 , ta1/mei2 you3/shi2 jian1 .",
+          "de": "Nein, Xinyi soll ordentlich lernen, dafür hat sie keine Zeit.",
+          "lit": "Geht nicht, Xinyi muss gut lernen, sie hat keine Zeit."
+        },
+        {
+          "id": "h4-cv12-18",
+          "who": "lena",
+          "zh": "好吧，我来翻译。我也正好学学做中国菜。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "来|lai2",
+            "翻译|fan1 yi4",
+            "我|wo3",
+            "也|ye3",
+            "正好|zheng4 hao3",
+            "学学|xue2 xue5",
+            "做|zuo4",
+            "中国|zhong1 guo2",
+            "菜|cai4"
+          ],
+          "spoken": "hao3/ba5 , wo3/lai2/fan1 yi4 . wo2/ye3/zheng4 hao3/xue2 xue5/zuo4/zhong1 guo2/cai4 .",
+          "de": "Na gut, ich übersetze. Dann lerne ich gleich mit, chinesisch zu kochen.",
+          "lit": "Na gut, ich übersetze. Ich lerne dabei passend auch, chinesisches Essen zu machen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧，那欣怡每天给您做饭吧。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "那|na4",
+                  "欣怡|xin1 yi2",
+                  "每|mei3",
+                  "天|tian1",
+                  "给|gei3",
+                  "您|nin2",
+                  "做饭|zuo4 fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3/ba5 , na4/xin1 yi2/mei3/tian1/gei3/nin2/zuo4 fan4/ba5 .",
+                "de": "Na gut, dann kocht Xinyi eben jeden Tag für Sie.",
+                "why": "Xinyi ist dann in Hamburg, nicht bei ihrer Mutter."
+              },
+              {
+                "zh": "不行，我每个周末都要去汉堡。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "我|wo3",
+                  "每|mei3",
+                  "个|ge4",
+                  "周末|zhou1 mo4",
+                  "都|dou1",
+                  "要|yao4",
+                  "去|qu4",
+                  "汉堡|han4 bao3"
+                ],
+                "spoken": "bu4 xing2 , wo2/mei3/ge5/zhou1 mo4/dou1/yao4/qu4/han4 bao3 .",
+                "de": "Geht nicht, ich muss jedes Wochenende nach Hamburg.",
+                "why": "Du bleibst in Peking."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum macht sich Xinyis Mutter Sorgen?",
+          "options": [
+            "Xinyi geht im September nach Hamburg.",
+            "Xinyi hat keine Arbeit gefunden.",
+            "Xinyi ist krank."
+          ],
+          "answer": 0,
+          "at": "h4-cv12-01"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv12-03",
+          "at": "h4-cv12-05",
+          "q": {
+            "id": "h4-cv12-q1",
+            "zh": "妈妈要给欣怡多带什么？",
+            "words": [
+              "妈妈|ma1 ma5",
+              "要|yao4",
+              "给|gei3",
+              "欣怡|xin1 yi2",
+              "多|duo1",
+              "带|dai4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ma1 ma5/yao4/gei3/xin1 yi2/duo1/dai4/shen2 me5 ?",
+            "de": "Was will die Mutter Xinyi mehr einpacken?"
+          },
+          "options": [
+            {
+              "id": "h4-cv12-q1a",
+              "zh": "毛衣。",
+              "words": [
+                "毛衣|mao2 yi1"
+              ],
+              "spoken": "mao2 yi1 .",
+              "de": "Pullover."
+            },
+            {
+              "id": "h4-cv12-q1b",
+              "zh": "饺子。",
+              "words": [
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "jiao3 zi5 .",
+              "de": "Jiaozi."
+            },
+            {
+              "id": "h4-cv12-q1c",
+              "zh": "书。",
+              "words": [
+                "书|shu1"
+              ],
+              "spoken": "shu1 .",
+              "de": "Bücher."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv12-06",
+          "gap": 10,
+          "wrong": [
+            "交|jiao1",
+            "留|liu2"
+          ]
+        },
+        {
+          "q": "Was kann Lenas Mutter nicht?",
+          "options": [
+            "chinesisch kochen",
+            "jeden Tag kochen",
+            "Deutsch sprechen"
+          ],
+          "answer": 0,
+          "at": "h4-cv12-08"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv12-11"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv12-03",
+            "h4-cv12-07",
+            "h4-cv12-13",
+            "h4-cv12-15"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv12-11",
+          "at": "h4-cv12-15",
+          "q": {
+            "id": "h4-cv12-q2",
+            "zh": "欣怡的妈妈想做什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/de5/ma1 ma5/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was will Xinyis Mutter tun?"
+          },
+          "options": [
+            {
+              "id": "h4-cv12-q2a",
+              "zh": "教丽娜的妈妈做中国菜。",
+              "words": [
+                "教|jiao1",
+                "丽娜|li4 na4",
+                "的|de5",
+                "妈妈|ma1 ma5",
+                "做|zuo4",
+                "中国|zhong1 guo2",
+                "菜|cai4"
+              ],
+              "spoken": "jiao1/li4 na4/de5/ma1 ma5/zuo4/zhong1 guo2/cai4 .",
+              "de": "Lenas Mutter chinesisches Kochen beibringen."
+            },
+            {
+              "id": "h4-cv12-q2b",
+              "zh": "跟欣怡一起去汉堡。",
+              "words": [
+                "跟|gen1",
+                "欣怡|xin1 yi2",
+                "一起|yi4 qi3",
+                "去|qu4",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "gen1/xin1 yi2/yi4 qi3/qu4/han4 bao3 .",
+              "de": "Mit Xinyi nach Hamburg fliegen."
+            },
+            {
+              "id": "h4-cv12-q2c",
+              "zh": "每天给欣怡打电话。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "给|gei3",
+                "欣怡|xin1 yi2",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "mei3/tian1/gei3/xin1 yi2/da3 dian4 hua4 .",
+              "de": "Xinyi jeden Tag anrufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer übersetzt am Ende?",
+          "options": [
+            "Lena",
+            "Xinyi",
+            "Xinyis Mutter"
+          ],
+          "answer": 0,
+          "at": "h4-cv12-18"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "毛衣|mao2 yi1",
+            "摄氏度|she4 shi4 du4",
+            "翻译|fan1 yi4",
+            "视频|shi4 pin2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

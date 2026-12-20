@@ -3052,6 +3052,179 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g300",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 318",
+      "title": "Und außerdem: 并且",
+      "summary": "并且 (bìngqiě) heißt „und außerdem, und zudem“ und hängt etwas an, das noch dazukommt: 欣怡顺利毕业了，并且成绩非常好。 Xinyi hat ihren Abschluss geschafft, und ihre Noten sind außerdem sehr gut.",
+      "explain": [
+        "并且 steht am Anfang des zweiten Teils und bringt etwas Weiteres, oft etwas Wichtigeres. Es klingt etwas förmlicher als 而且 (Lektion {lektion:h3-g34}).",
+        "Haben beide Teile dasselbe Subjekt, verbindet 并且 zwei Handlungen: 院长说了几句，并且给每个毕业生送了一本书。",
+        "并 (Lektion {lektion:h4-g219}) ist die kurze, noch geschriebenere Form. Zwei Nomen verbindet man nicht mit 并且, sondern mit 和."
+      ],
+      "patterns": [
+        {
+          "form": "…，并且 …",
+          "de": "und außerdem …"
+        },
+        {
+          "form": "Subjekt + Verb …，并且 + Verb …",
+          "de": "… und dazu noch …"
+        }
+      ],
+      "examples": [
+        "h4-l52-s17",
+        "h4-l52-s18",
+        "h4-l52-s19",
+        "h4-l52-s20"
+      ],
+      "pitfalls": [
+        "Zwei Nomen verbindet 和, nicht 并且: 爸爸和妈妈都来了。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g301",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 283",
+      "title": "Wofür: 为了 … 而 …",
+      "summary": "Mit 为了 … 而 … sagt man feierlich, wofür jemand etwas tut: 他们为了今天而努力了四年。 Für diesen Tag haben sie vier Jahre lang hart gearbeitet.",
+      "explain": [
+        "为了 (Lektion {lektion:h3-g83}) nennt das Ziel, 而 steht direkt vor dem Verb und verbindet Ziel und Handlung. Ohne 而 heißt der Satz dasselbe; mit 而 klingt er geschrieben und feierlich, etwa in einer Rede.",
+        "Das Ziel kann ein Nomen sein (为了梦想而努力) oder ein ganzer Satzteil (为了让父母放心而努力学习).",
+        "Das Subjekt steht vorn: 很多家长为了这一天而来到北京。"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 为了 + Ziel + 而 + Verb …",
+          "de": "für … etwas tun"
+        },
+        {
+          "form": "为了 + Ziel + 而 + Verb",
+          "de": "um … willen …"
+        }
+      ],
+      "examples": [
+        "h4-l52-s32",
+        "h4-l52-s33",
+        "h4-l52-s34"
+      ],
+      "pitfalls": [
+        "而 steht vor dem Verb, nicht vor 为了: 为了梦想而努力, nicht 而为了梦想努力."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g302",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 252",
+      "title": "Werden: 将, 将要",
+      "summary": "将要 (jiāngyào) heißt „bald werden, im Begriff sein“ und klingt geschrieben: 欣怡将要去汉堡读书了。 Xinyi geht bald zum Studieren nach Hamburg.",
+      "explain": [
+        "Vor einem Verb heißt 将 „wird“: 新的学期将在九月开始。 So schreibt man in Mitteilungen, Briefen und Reden; im Gespräch sagt man 会 oder 要.",
+        "将要 sagt, dass etwas bald geschieht. Oft steht am Satzende 了: 这个学期将要结束了。 Im Gespräch sagt man dafür 快要 … 了 (Lektion {lektion:h2-g40}).",
+        "Vor einem Ding steht 将 wie 把 (Lektion {lektion:h4-g181}): 将材料交给学院. Folgt direkt ein Verb, heißt es „wird“."
+      ],
+      "patterns": [
+        {
+          "form": "将 + Verb …",
+          "de": "wird … (geschrieben)"
+        },
+        {
+          "form": "将要 + Verb … (了)",
+          "de": "wird bald …"
+        }
+      ],
+      "examples": [
+        "h4-l53-s09",
+        "h4-l53-s10",
+        "h4-l53-s11",
+        "h4-l53-s12"
+      ],
+      "pitfalls": [
+        "Im Gespräch klingt 将要 steif: Man sagt eher 我快要毕业了 als 我将要毕业了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g303",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die Peking-Oper",
+      "summary": "Die Peking-Oper, 京剧 (jīngjù), verbindet Gesang, Sprechen, Spiel und Kampfkunst. Gesungen und gesprochen wird vor allem in der Mundart von Peking, darum verstehen auch viele Chinesen nicht jedes Wort.",
+      "explain": [
+        "Auf der Bühne steht fast nichts, oft nur ein Tisch und zwei Stühle. Vieles zeigen die Schauspieler mit festen Bewegungen: Wer ein Stück im Kreis über die Bühne geht, hat einen langen Weg hinter sich.",
+        "Die Kostüme sind prächtig, die Gesichter stark geschminkt (脸谱 (liǎnpǔ)). Farben und Muster sagen, was für ein Mensch eine Figur ist; Rot steht oft für Mut und Treue.",
+        "Seit 2010 steht die Peking-Oper auf der UNESCO-Liste des immateriellen Kulturerbes der Menschheit (UNESCO, Nairobi 2010)."
+      ],
+      "patterns": [
+        {
+          "form": "京剧 (jīngjù)",
+          "de": "Peking-Oper"
+        },
+        {
+          "form": "脸谱 (liǎnpǔ)",
+          "de": "geschminktes Gesicht in der Oper"
+        },
+        {
+          "form": "剧院 (jùyuàn)",
+          "de": "Theater"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g304",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 247",
+      "title": "Zählwörter: 一台钢琴, 一幅画",
+      "summary": "台 (tái) zählt Geräte und Maschinen: 一台钢琴 „ein Klavier“, 一台电脑 „ein Computer“. 幅 (fú) zählt Bilder: 一幅画 „ein Bild“.",
+      "explain": [
+        "台 heißt auch „Bühne“ (台上). Als Zählwort steht es vor größeren Geräten: 一台钢琴, 一台电视, 一台冰箱.",
+        "幅 zählt Bilder, auch große Fotos an der Wand: 一幅画, 门口的两幅画. Für ein gewöhnliches Foto sagt man 张: 一张照片 (Lektion {lektion:h3-g09}).",
+        "Lieder und Gedichte zählt 首: 一首歌. Weitere Zählwörter dieser Art: 棵 (kē) und 袋 (dài) (Lektion {lektion:h4-g184})."
+      ],
+      "patterns": [
+        {
+          "form": "一 + 台 + 钢琴 / Gerät",
+          "de": "ein Klavier, ein Gerät"
+        },
+        {
+          "form": "一 + 幅 + 画",
+          "de": "ein Bild"
+        },
+        {
+          "form": "一 + 首 + 歌",
+          "de": "ein Lied"
+        }
+      ],
+      "examples": [
+        "h4-l55-s25",
+        "h4-l55-s26",
+        "h4-l55-s27"
+      ],
+      "pitfalls": [
+        "Ein gewöhnliches Foto zählt 张: 一张照片. 幅 passt zu Bildern."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

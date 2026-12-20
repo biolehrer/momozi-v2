@@ -8216,6 +8216,740 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-pc12",
+      "title": "Mitgesungen",
+      "scene": "Xinyi und Haoran erzählen vom Abschlussabend. Viele Hörer wollen das Video sehen.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc12-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen, unseren Podcast zu hören! Ich bin Xinyi."
+        },
+        {
+          "id": "h4-pc12-02",
+          "who": "haoran",
+          "zh": "大家好，我是浩然。上个星期欣怡毕业了，祝贺你！",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "欣怡|xin1 yi2",
+            "毕业|bi4 ye4",
+            "了|le5",
+            "祝贺|zhu4 he4",
+            "你|ni3"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/hao4 ran2 . shang4/ge5/xing1 qi1/xin1 yi2/bi4 ye4/le5 , zhu4 he4/ni3 !",
+          "de": "Hallo zusammen, ich bin Haoran. Letzte Woche hat Xinyi ihren Abschluss gemacht, herzlichen Glückwunsch!",
+          "lit": "Hallo alle, ich bin Haoran. Letzte Woche hat Xinyi das Studium abgeschlossen, ich gratuliere dir!"
+        },
+        {
+          "id": "h4-pc12-03",
+          "who": "xinyi",
+          "zh": "谢谢！星期五晚上，学院举行了毕业晚会，我演唱了两首歌。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "晚上|wan3 shang5",
+            "学院|xue2 yuan4",
+            "举行|ju3 xing2",
+            "了|le5",
+            "毕业|bi4 ye4",
+            "晚会|wan3 hui4",
+            "我|wo3",
+            "演唱|yan3 chang4",
+            "了|le5",
+            "两|liang3",
+            "首|shou3",
+            "歌|ge1"
+          ],
+          "spoken": "xie4 xie5 ! xing1 qi1/wu2/wan3 shang5 , xue2 yuan4/ju3 xing2/le5/bi4 ye4/wan3 hui4 , wo2/yan3 chang4/le5/liang2/shou3/ge1 .",
+          "de": "Danke! Am Freitagabend hatte die Fakultät ihren Abschlussabend, und ich habe zwei Lieder gesungen.",
+          "lit": "Danke! Freitagabend hat die Fakultät einen Abschlussabend abgehalten, ich habe zwei Lieder vorgetragen."
+        },
+        {
+          "id": "h4-pc12-04",
+          "who": "haoran",
+          "zh": "保罗为她弹钢琴。他是医生，可是钢琴弹得非常好。",
+          "words": [
+            "保罗|bao3 luo2",
+            "为|wei4",
+            "她|ta1",
+            "弹|tan2",
+            "钢琴|gang1 qin2",
+            "他|ta1",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "可是|ke3 shi4",
+            "钢琴|gang1 qin2",
+            "弹|tan2",
+            "得|de5",
+            "非常|fei1 chang2",
+            "好|hao3"
+          ],
+          "spoken": "bao3 luo2/wei4/ta1/tan2/gang1 qin2 . ta1/shi4/yi1 sheng1 , ke3 shi4/gang1 qin2/tan2/de5/fei1 chang2/hao3 .",
+          "de": "Paul hat sie am Klavier begleitet. Er ist Arzt, aber er spielt hervorragend Klavier.",
+          "lit": "Paul hat für sie Klavier gespielt. Er ist Arzt, aber er spielt sehr gut Klavier."
+        },
+        {
+          "id": "h4-pc12-05",
+          "who": "xinyi",
+          "zh": "为了这个晚会，他每天晚上都练一个小时，练了一个月。",
+          "words": [
+            "为了|wei4 le5",
+            "这个|zhe4 ge5",
+            "晚会|wan3 hui4",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "练|lian4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "练|lian4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4"
+          ],
+          "spoken": "wei4 le5/zhe4 ge5/wan3 hui4 , ta1/mei3/tian1/wan3 shang5/dou1/lian4/yi2/ge5/xiao3 shi2 , lian4/le5/yi2/ge5/yue4 .",
+          "de": "Für diesen Abend hat er einen Monat lang jeden Abend eine Stunde geübt.",
+          "lit": "Für diesen Abend hat er jeden Abend eine Stunde geübt, einen Monat lang geübt."
+        },
+        {
+          "id": "h4-pc12-06",
+          "who": "haoran",
+          "zh": "他说，现在他的孩子们也都会唱这两首歌了。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "也|ye3",
+            "都|dou1",
+            "会|hui4",
+            "唱|chang4",
+            "这|zhe4",
+            "两|liang3",
+            "首|shou3",
+            "歌|ge1",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1 , xian4 zai4/ta1/de5/hai2 zi5/men5/ye3/dou1/hui4/chang4/zhe4/liang2/shou3/ge1/le5 .",
+          "de": "Er sagt, jetzt können auch seine Kinder beide Lieder singen.",
+          "lit": "Er sagt, jetzt können seine Kinder auch alle diese zwei Lieder singen."
+        },
+        {
+          "id": "h4-pc12-07",
+          "who": "xinyi",
+          "zh": "晚会以后，丽娜送了我一幅画，画的是汉堡。",
+          "words": [
+            "晚会|wan3 hui4",
+            "以后|yi3 hou4",
+            "丽娜|li4 na4",
+            "送|song4",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "幅|fu2",
+            "画|hua4",
+            "画|hua4",
+            "的|de5",
+            "是|shi4",
+            "汉堡|han4 bao3"
+          ],
+          "spoken": "wan3 hui4/yi3 hou4 , li4 na4/song4/le5/wo3/yi4/fu2/hua4 , hua4/de5/shi4/han4 bao3 .",
+          "de": "Nach dem Abend hat Lena mir ein Bild geschenkt, darauf ist Hamburg zu sehen.",
+          "lit": "Nach dem Abend hat Lena mir ein Bild geschenkt, gemalt ist Hamburg."
+        },
+        {
+          "id": "h4-pc12-08",
+          "who": "haoran",
+          "zh": "我送了她一袋包子，不过我们在回家的路上就吃完了。",
+          "words": [
+            "我|wo3",
+            "送|song4",
+            "了|le5",
+            "她|ta1",
+            "一|yi1",
+            "袋|dai4|袋子",
+            "包子|bao1 zi5",
+            "不过|bu2 guo4",
+            "我们|wo3 men5",
+            "在|zai4",
+            "回|hui2",
+            "家|jia1",
+            "的|de5",
+            "路上|lu4 shang5",
+            "就|jiu4",
+            "吃|chi1",
+            "完|wan2",
+            "了|le5"
+          ],
+          "spoken": "wo3/song4/le5/ta1/yi2/dai4/bao1 zi5 , bu2 guo4/wo3 men5/zai4/hui2/jia1/de5/lu4 shang5/jiu4/chi1/wan2/le5 .",
+          "de": "Ich habe ihr eine Tüte Baozi geschenkt, aber die haben wir schon auf dem Heimweg aufgegessen.",
+          "lit": "Ich habe ihr eine Tüte Baozi geschenkt, aber wir haben sie schon auf dem Weg nach Hause aufgegessen."
+        },
+        {
+          "id": "h4-pc12-09",
+          "who": "xinyi",
+          "zh": "这个星期，很多听众给我们发消息，问晚会有没有视频。",
+          "words": [
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "很|hen3",
+            "多|duo1",
+            "听众|ting1 zhong4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "消息|xiao1 xi5",
+            "问|wen4",
+            "晚会|wan3 hui4",
+            "有|you3",
+            "没有|mei2 you3",
+            "视频|shi4 pin2"
+          ],
+          "spoken": "zhe4 ge5/xing1 qi1 , hen3/duo1/ting1 zhong4/gei2/wo3 men5/fa1/xiao1 xi5 , wen4/wan3 hui4/you3/mei2 you3/shi4 pin2 .",
+          "de": "Diese Woche haben uns viele Hörer geschrieben und gefragt, ob es ein Video von dem Abend gibt.",
+          "lit": "Diese Woche haben viele Hörer uns Nachrichten geschickt und gefragt, ob der Abend ein Video hat."
+        },
+        {
+          "id": "h4-pc12-10",
+          "who": "haoran",
+          "zh": "有！我在台下用手机拍了。",
+          "words": [
+            "有|you3",
+            "我|wo3",
+            "在|zai4",
+            "台|tai2",
+            "下|xia4",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "拍|pai1",
+            "了|le5"
+          ],
+          "spoken": "you3 ! wo3/zai4/tai2/xia4/yong4/shou3 ji1/pai1/le5 .",
+          "de": "Ja! Ich habe es im Saal mit dem Handy gefilmt.",
+          "lit": "Ja! Ich habe unter der Bühne mit dem Handy gefilmt."
+        },
+        {
+          "id": "h4-pc12-11",
+          "who": "xinyi",
+          "zh": "太好了，我们给大家播放一下吧。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "给|gei3",
+            "大家|da4 jia1",
+            "播放|bo1 fang4",
+            "一下|yi2 xia4",
+            "吧|ba5"
+          ],
+          "spoken": "tai4/hao3/le5 , wo3 men5/gei3/da4 jia1/bo1 fang4/yi2 xia4/ba5 .",
+          "de": "Super, dann spielen wir es euch doch mal vor.",
+          "lit": "Zu gut, lass es uns allen kurz abspielen."
+        },
+        {
+          "id": "h4-pc12-12",
+          "who": "haoran",
+          "zh": "好……开始了。",
+          "words": [
+            "好|hao3",
+            "开始|kai1 shi3",
+            "了|le5"
+          ],
+          "spoken": "hao3/kai1 shi3/le5 .",
+          "de": "Gut … es geht los.",
+          "lit": "Gut … es hat angefangen."
+        },
+        {
+          "id": "h4-pc12-13",
+          "who": "xinyi",
+          "zh": "等一下，这是谁在唱？",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "这|zhe4",
+            "是|shi4",
+            "谁|shei2",
+            "在|zai4",
+            "唱|chang4"
+          ],
+          "spoken": "deng3/yi2 xia4 , zhe4/shi4/shei2/zai4/chang4 ?",
+          "de": "Moment mal, wer singt denn da?",
+          "lit": "Warte kurz, wer singt da?"
+        },
+        {
+          "id": "h4-pc12-14",
+          "who": "haoran",
+          "zh": "是……是我。我太感动了，就跟着一起唱了。",
+          "words": [
+            "是|shi4",
+            "是|shi4",
+            "我|wo3",
+            "我|wo3",
+            "太|tai4",
+            "感动|gan3 dong4",
+            "了|le5",
+            "就|jiu4",
+            "跟|gen1",
+            "着|zhe5",
+            "一起|yi4 qi3",
+            "唱|chang4",
+            "了|le5"
+          ],
+          "spoken": "shi4/shi4/wo3 . wo3/tai4/gan3 dong4/le5 , jiu4/gen1/zhe5/yi4 qi3/chang4/le5 .",
+          "de": "Das … das bin ich. Ich war so gerührt, da habe ich einfach mitgesungen.",
+          "lit": "Das ist … das bin ich. Ich war zu gerührt, da habe ich zusammen mitgesungen."
+        },
+        {
+          "id": "h4-pc12-15",
+          "who": "xinyi",
+          "zh": "视频里只有你的声音，没有我的歌声！",
+          "words": [
+            "视频|shi4 pin2",
+            "里|li3",
+            "只有|zhi3 you3",
+            "你|ni3",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "没有|mei2 you3",
+            "我|wo3",
+            "的|de5",
+            "歌声|ge1 sheng1"
+          ],
+          "spoken": "shi4 pin2/li2/zhi2 you2/ni3/de5/sheng1 yin1 , mei2 you2/wo3/de5/ge1 sheng1 !",
+          "de": "Auf dem Video hört man nur dich und gar nicht mich!",
+          "lit": "Im Video gibt es nur deine Stimme, nicht meinen Gesang!"
+        },
+        {
+          "id": "h4-pc12-16",
+          "who": "haoran",
+          "zh": "你的歌声也有，只是有点儿小。",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "歌声|ge1 sheng1",
+            "也|ye3",
+            "有|you3",
+            "只是|zhi3 shi4",
+            "有点儿|you3 dian3 r5",
+            "小|xiao3"
+          ],
+          "spoken": "ni3/de5/ge1 sheng1/ye2/you3 , zhi3 shi4/you2 dian2 r5/xiao3 .",
+          "de": "Dich hört man auch, nur ein bisschen leise.",
+          "lit": "Deinen Gesang gibt es auch, er ist nur etwas klein."
+        },
+        {
+          "id": "h4-pc12-17",
+          "who": "xinyi",
+          "zh": "所以晚会上，坐在你前面的人一直在看你。",
+          "words": [
+            "所以|suo3 yi3",
+            "晚会|wan3 hui4",
+            "上|shang4",
+            "坐|zuo4",
+            "在|zai4",
+            "你|ni3",
+            "前面|qian2 mian4",
+            "的|de5",
+            "人|ren2",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "看|kan4",
+            "你|ni3"
+          ],
+          "spoken": "suo2 yi2/wan3 hui4/shang4 , zuo4/zai4/ni3/qian2 mian5/de5/ren2/yi4 zhi2/zai4/kan4/ni3 .",
+          "de": "Deshalb haben dich die Leute vor dir beim Konzert die ganze Zeit angeschaut.",
+          "lit": "Deshalb haben die Leute, die vor dir saßen, dich auf dem Abend die ganze Zeit angeschaut."
+        },
+        {
+          "id": "h4-pc12-18",
+          "who": "haoran",
+          "zh": "他们是觉得我唱得好。",
+          "words": [
+            "他们|ta1 men5",
+            "是|shi4",
+            "觉得|jue2 de5",
+            "我|wo3",
+            "唱|chang4",
+            "得|de5",
+            "好|hao3"
+          ],
+          "spoken": "ta1 men5/shi4/jue2 de5/wo3/chang4/de5/hao3 .",
+          "de": "Weil sie fanden, dass ich gut singe.",
+          "lit": "Sie finden eben, ich singe gut."
+        },
+        {
+          "id": "h4-pc12-19",
+          "who": "xinyi",
+          "zh": "好吧。对不起大家，这个视频我们不播放了。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "对不起|dui4 bu5 qi3",
+            "大家|da4 jia1",
+            "这个|zhe4 ge5",
+            "视频|shi4 pin2",
+            "我们|wo3 men5",
+            "不|bu4",
+            "播放|bo1 fang4",
+            "了|le5"
+          ],
+          "spoken": "hao3/ba5 . dui4 bu5 qi3/da4 jia1 , zhe4 ge5/shi4 pin2/wo3 men5/bu4/bo1 fang4/le5 .",
+          "de": "Na gut. Tut uns leid, dieses Video spielen wir nicht ab.",
+          "lit": "Na gut. Entschuldigung an alle, dieses Video spielen wir nicht ab."
+        },
+        {
+          "id": "h4-pc12-20",
+          "who": "haoran",
+          "zh": "不过我有一个好消息：明年我要跟保罗学弹钢琴！",
+          "words": [
+            "不过|bu2 guo4",
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "消息|xiao1 xi5",
+            "明年|ming2 nian2",
+            "我|wo3",
+            "要|yao4",
+            "跟|gen1",
+            "保罗|bao3 luo2",
+            "学|xue2",
+            "弹|tan2",
+            "钢琴|gang1 qin2"
+          ],
+          "spoken": "bu2 guo4/wo2/you3/yi2/ge5/hao3/xiao1 xi5 : ming2 nian2/wo3/yao4/gen1/bao3 luo2/xue2/tan2/gang1 qin2 !",
+          "de": "Aber ich habe eine gute Nachricht: Nächstes Jahr lerne ich bei Paul Klavier!",
+          "lit": "Aber ich habe eine gute Nachricht: Nächstes Jahr will ich bei Paul Klavierspielen lernen!"
+        },
+        {
+          "id": "h4-pc12-21",
+          "who": "xinyi",
+          "zh": "又是明年？",
+          "words": [
+            "又|you4",
+            "是|shi4",
+            "明年|ming2 nian2"
+          ],
+          "spoken": "you4/shi4/ming2 nian2 ?",
+          "de": "Schon wieder nächstes Jahr?",
+          "lit": "Wieder nächstes Jahr?"
+        },
+        {
+          "id": "h4-pc12-22",
+          "who": "haoran",
+          "zh": "这次是真的！保罗已经同意了。",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "保罗|bao3 luo2",
+            "已经|yi3 jing1",
+            "同意|tong2 yi4",
+            "了|le5"
+          ],
+          "spoken": "zhe4/ci4/shi4/zhen1/de5 ! bao3 luo2/yi3 jing1/tong2 yi4/le5 .",
+          "de": "Diesmal ist es ernst! Paul hat schon zugesagt.",
+          "lit": "Diesmal ist es wahr! Paul ist schon einverstanden."
+        },
+        {
+          "id": "h4-pc12-23",
+          "who": "xinyi",
+          "zh": "我知道。他还说，第一课是：弹的时候别唱。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "他|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "第|di4",
+            "一|yi1",
+            "课|ke4",
+            "是|shi4",
+            "弹|tan2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "别|bie2",
+            "唱|chang4"
+          ],
+          "spoken": "wo3/zhi1 dao4 . ta1/hai2/shuo1 , di4/yi1/ke4/shi4 : tan2/de5/shi2 hou5/bie2/chang4 .",
+          "de": "Ich weiß. Er hat auch gesagt, die erste Lektion heißt: beim Spielen nicht singen.",
+          "lit": "Ich weiß. Er hat außerdem gesagt, die erste Lektion ist: Beim Spielen nicht singen."
+        },
+        {
+          "id": "h4-pc12-24",
+          "who": "haoran",
+          "zh": "……好吧。今天就到这儿，谢谢大家收听！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "收听|shou1 ting1"
+          ],
+          "spoken": "hao3/ba5 . jin1 tian1/jiu4/dao4/zhe4 r5 , xie4 xie5/da4 jia1/shou1 ting1 !",
+          "de": "… Na gut. Das war es für heute, danke fürs Zuhören!",
+          "lit": "… Na gut. Heute bis hierher, danke allen fürs Hören!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Xinyi am Abschlussabend gemacht?",
+          "options": [
+            "zwei Lieder gesungen",
+            "Klavier gespielt",
+            "eine Rede gehalten"
+          ],
+          "answer": 0,
+          "at": "h4-pc12-03"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc12-03",
+          "at": "h4-pc12-05",
+          "q": {
+            "id": "h4-pc12-q1",
+            "zh": "保罗为了晚会做了什么？",
+            "words": [
+              "保罗|bao3 luo2",
+              "为了|wei4 le5",
+              "晚会|wan3 hui4",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bao3 luo2/wei4 le5/wan3 hui4/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat Paul für den Abend getan?"
+          },
+          "options": [
+            {
+              "id": "h4-pc12-q1a",
+              "zh": "他每天晚上练一个小时钢琴。",
+              "words": [
+                "他|ta1",
+                "每|mei3",
+                "天|tian1",
+                "晚上|wan3 shang5",
+                "练|lian4",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "钢琴|gang1 qin2"
+              ],
+              "spoken": "ta1/mei3/tian1/wan3 shang5/lian4/yi2/ge5/xiao3 shi2/gang1 qin2 .",
+              "de": "Er hat jeden Abend eine Stunde Klavier geübt."
+            },
+            {
+              "id": "h4-pc12-q1b",
+              "zh": "他给欣怡买了一幅画。",
+              "words": [
+                "他|ta1",
+                "给|gei3",
+                "欣怡|xin1 yi2",
+                "买|mai3",
+                "了|le5",
+                "一|yi1",
+                "幅|fu2",
+                "画|hua4"
+              ],
+              "spoken": "ta1/gei3/xin1 yi2/mai3/le5/yi4/fu2/hua4 .",
+              "de": "Er hat Xinyi ein Bild gekauft."
+            },
+            {
+              "id": "h4-pc12-q1c",
+              "zh": "他教孩子们弹钢琴。",
+              "words": [
+                "他|ta1",
+                "教|jiao1",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "弹|tan2",
+                "钢琴|gang1 qin2"
+              ],
+              "spoken": "ta1/jiao1/hai2 zi5/men5/tan2/gang1 qin2 .",
+              "de": "Er hat den Kindern Klavierspielen beigebracht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was können Pauls Kinder jetzt?",
+          "options": [
+            "die beiden Lieder singen",
+            "Klavier spielen",
+            "Peking-Oper singen"
+          ],
+          "answer": 0,
+          "at": "h4-pc12-06"
+        },
+        {
+          "type": "who",
+          "line": "h4-pc12-10"
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc12-11",
+          "gap": 6,
+          "wrong": [
+            "演唱|yan3 chang4",
+            "举行|ju3 xing2"
+          ]
+        },
+        {
+          "q": "Wen hört man auf dem Video?",
+          "options": [
+            "vor allem Haoran",
+            "nur Xinyi",
+            "nur Paul am Klavier"
+          ],
+          "answer": 0,
+          "at": "h4-pc12-15"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc12-13",
+            "h4-pc12-16",
+            "h4-pc12-19",
+            "h4-pc12-21"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-pc12-20",
+            "h4-pc12-21",
+            "h4-pc12-22"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc12-20",
+          "at": "h4-pc12-23",
+          "q": {
+            "id": "h4-pc12-q2",
+            "zh": "保罗的第一课是什么？",
+            "words": [
+              "保罗|bao3 luo2",
+              "的|de5",
+              "第|di4",
+              "一|yi1",
+              "课|ke4",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bao3 luo2/de5/di4/yi1/ke4/shi4/shen2 me5 ?",
+            "de": "Wie lautet Pauls erste Lektion?"
+          },
+          "options": [
+            {
+              "id": "h4-pc12-q2a",
+              "zh": "弹的时候别唱。",
+              "words": [
+                "弹|tan2",
+                "的|de5",
+                "时候|shi2 hou5",
+                "别|bie2",
+                "唱|chang4"
+              ],
+              "spoken": "tan2/de5/shi2 hou5/bie2/chang4 .",
+              "de": "Beim Spielen nicht singen."
+            },
+            {
+              "id": "h4-pc12-q2b",
+              "zh": "每天练一个小时。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "练|lian4",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "mei3/tian1/lian4/yi2/ge5/xiao3 shi2 .",
+              "de": "Jeden Tag eine Stunde üben."
+            },
+            {
+              "id": "h4-pc12-q2c",
+              "zh": "先学唱歌。",
+              "words": [
+                "先|xian1",
+                "学|xue2",
+                "唱|chang4",
+                "歌|ge1"
+              ],
+              "spoken": "xian1/xue2/chang4/ge1 .",
+              "de": "Erst singen lernen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "钢琴|gang1 qin2",
+            "演唱|yan3 chang4",
+            "歌声|ge1 sheng1",
+            "感动|gan3 dong4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

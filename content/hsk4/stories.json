@@ -5984,6 +5984,548 @@
       }
     },
     {
+      "id": "h4-st12",
+      "title": "Vorher gelesen",
+      "scene": "Opa lädt alle in die Peking-Oper ein. Lena hat sich gut vorbereitet.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st12-01",
+          "zh": "星期六晚上，爷爷请大家去剧院看京剧，庆祝欣怡毕业。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "晚上|wan3 shang5",
+            "爷爷|ye2 ye5",
+            "请|qing3",
+            "大家|da4 jia1",
+            "去|qu4",
+            "剧院|ju4 yuan4",
+            "看|kan4",
+            "京剧|jing1 ju4",
+            "庆祝|qing4 zhu4",
+            "欣怡|xin1 yi2",
+            "毕业|bi4 ye4"
+          ],
+          "spoken": "xing1 qi1/liu4/wan3 shang5 , ye2 ye5/qing3/da4 jia1/qu4/ju4 yuan4/kan4/jing1 ju4 , qing4 zhu4/xin1 yi2/bi4 ye4 .",
+          "de": "Am Samstagabend lädt Opa alle ins Theater zur Peking-Oper ein, um Xinyis Abschluss zu feiern.",
+          "lit": "Samstagabend lädt Opa alle ein, ins Theater zu gehen und Peking-Oper zu schauen, um Xinyis Abschluss zu feiern."
+        },
+        {
+          "id": "h4-st12-02",
+          "zh": "丽娜担心自己什么都不懂。",
+          "words": [
+            "丽娜|li4 na4",
+            "担心|dan1 xin1",
+            "自己|zi4 ji3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不|bu4",
+            "懂|dong3"
+          ],
+          "spoken": "li4 na4/dan1 xin1/zi4 ji3/shen2 me5/dou1/bu4/dong3 .",
+          "de": "Lena befürchtet, dass sie gar nichts verstehen wird.",
+          "lit": "Lena ist besorgt, dass sie selbst nichts versteht."
+        },
+        {
+          "id": "h4-st12-03",
+          "zh": "所以前一天晚上，她先在网上读了这个故事的德语介绍。",
+          "words": [
+            "所以|suo3 yi3",
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "她|ta1",
+            "先|xian1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "读|du2",
+            "了|le5",
+            "这个|zhe4 ge5",
+            "故事|gu4 shi5",
+            "的|de5",
+            "德语|de2 yu3",
+            "介绍|jie4 shao4"
+          ],
+          "spoken": "suo2 yi3/qian2/yi4/tian1/wan3 shang5 , ta1/xian1/zai4/wang3 shang5/du2/le5/zhe4 ge5/gu4 shi5/de5/de2 yu3/jie4 shao4 .",
+          "de": "Deshalb liest sie am Abend davor im Netz eine deutsche Beschreibung der Geschichte.",
+          "lit": "Deshalb hat sie am Abend des Vortags zuerst im Netz die deutsche Vorstellung dieser Geschichte gelesen."
+        },
+        {
+          "id": "h4-st12-04",
+          "para": true,
+          "zh": "演出开始了，台上只有一张桌子和两把椅子。",
+          "words": [
+            "演出|yan3 chu1",
+            "开始|kai1 shi3",
+            "了|le5",
+            "台|tai2",
+            "上|shang4",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "张|zhang1",
+            "桌子|zhuo1 zi5",
+            "和|he2",
+            "两|liang3",
+            "把|ba3",
+            "椅子|yi3 zi5"
+          ],
+          "spoken": "yan3 chu1/kai1 shi3/le5 , tai2/shang4/zhi2 you3/yi4/zhang1/zhuo1 zi5/he2/liang2/ba2/yi3 zi5 .",
+          "de": "Die Vorstellung beginnt. Auf der Bühne stehen nur ein Tisch und zwei Stühle.",
+          "lit": "Die Aufführung hat angefangen, auf der Bühne gibt es nur einen Tisch und zwei Stühle."
+        },
+        {
+          "id": "h4-st12-05",
+          "zh": "演员们唱了很多，可是丽娜几乎一句也没听懂。",
+          "words": [
+            "演员|yan3 yuan2",
+            "们|men5",
+            "唱|chang4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "丽娜|li4 na4",
+            "几乎|ji1 hu1",
+            "一|yi1",
+            "句|ju4",
+            "也|ye3",
+            "没|mei2",
+            "听|ting1",
+            "懂|dong3"
+          ],
+          "spoken": "yan3 yuan2/men5/chang4/le5/hen3/duo1 , ke3 shi4/li4 na4/ji1 hu1/yi2/ju4/ye3/mei2/ting1/dong3 .",
+          "de": "Die Darsteller singen viel, aber Lena versteht fast keinen einzigen Satz.",
+          "lit": "Die Schauspieler haben viel gesungen, aber Lena hat fast keinen Satz verstanden."
+        },
+        {
+          "id": "h4-st12-06",
+          "zh": "她就认真地看演员的动作。",
+          "words": [
+            "她|ta1",
+            "就|jiu4",
+            "认真|ren4 zhen1",
+            "地|de5",
+            "看|kan4",
+            "演员|yan3 yuan2",
+            "的|de5",
+            "动作|dong4 zuo4"
+          ],
+          "spoken": "ta1/jiu4/ren4 zhen1/de5/kan4/yan3 yuan2/de5/dong4 zuo4 .",
+          "de": "Also schaut sie genau auf die Bewegungen der Darsteller.",
+          "lit": "Da schaut sie sich die Bewegungen der Schauspieler aufmerksam an."
+        },
+        {
+          "id": "h4-st12-07",
+          "zh": "一个演员在台上走了一会儿，她马上明白了，他走了很远的路。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "演员|yan3 yuan2",
+            "在|zai4",
+            "台|tai2",
+            "上|shang4",
+            "走|zou3",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "她|ta1",
+            "马上|ma3 shang4",
+            "明白|ming2 bai5",
+            "了|le5",
+            "他|ta1",
+            "走|zou3",
+            "了|le5",
+            "很|hen3",
+            "远|yuan3",
+            "的|de5",
+            "路|lu4"
+          ],
+          "spoken": "yi2/ge5/yan3 yuan2/zai4/tai2/shang4/zou3/le5/yi2 hui4 r5 , ta1/ma3 shang4/ming2 bai5/le5 , ta1/zou3/le5/hen2/yuan3/de5/lu4 .",
+          "de": "Ein Darsteller geht eine Weile über die Bühne, und sie versteht sofort: Er hat einen weiten Weg hinter sich.",
+          "lit": "Ein Schauspieler ist auf der Bühne eine Weile gegangen, sie hat sofort verstanden, er ist einen sehr weiten Weg gegangen."
+        },
+        {
+          "id": "h4-st12-08",
+          "zh": "半个小时以后，浩然就睡着了，欣怡也只听懂了一半。",
+          "words": [
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "以后|yi3 hou4",
+            "浩然|hao4 ran2",
+            "就|jiu4",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5",
+            "欣怡|xin1 yi2",
+            "也|ye3",
+            "只|zhi3",
+            "听|ting1",
+            "懂|dong3",
+            "了|le5",
+            "一半|yi2 ban4"
+          ],
+          "spoken": "ban4/ge5/xiao3 shi2/yi3 hou4 , hao4 ran2/jiu4/shui4/zhao2/le5 , xin1 yi2/ye2/zhi3/ting1/dong3/le5/yi2 ban4 .",
+          "de": "Nach einer halben Stunde schläft Haoran ein, und Xinyi versteht auch nur die Hälfte.",
+          "lit": "Eine halbe Stunde später ist Haoran schon eingeschlafen, Xinyi hat auch nur die Hälfte verstanden."
+        },
+        {
+          "id": "h4-st12-09",
+          "para": true,
+          "zh": "演出之后，爷爷问大家这个故事讲的是什么。",
+          "words": [
+            "演出|yan3 chu1",
+            "之后|zhi1 hou4",
+            "爷爷|ye2 ye5",
+            "问|wen4",
+            "大家|da4 jia1",
+            "这个|zhe4 ge5",
+            "故事|gu4 shi5",
+            "讲|jiang3",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "yan3 chu1/zhi1 hou4 , ye2 ye5/wen4/da4 jia1/zhe4 ge5/gu4 shi5/jiang3/de5/shi4/shen2 me5 .",
+          "de": "Nach der Vorstellung fragt Opa alle, wovon die Geschichte handelt.",
+          "lit": "Nach der Aufführung fragt Opa alle, was diese Geschichte erzählt."
+        },
+        {
+          "id": "h4-st12-10",
+          "zh": "浩然睡了一个多小时，什么也不知道。",
+          "words": [
+            "浩然|hao4 ran2",
+            "睡|shui4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "什么|shen2 me5",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "hao4 ran2/shui4/le5/yi2/ge5/duo1/xiao3 shi2 , shen2 me5/ye3/bu4/zhi1 dao4 .",
+          "de": "Haoran hat über eine Stunde geschlafen und weiß gar nichts.",
+          "lit": "Haoran hat über eine Stunde geschlafen, er weiß nichts."
+        },
+        {
+          "id": "h4-st12-11",
+          "zh": "欣怡只讲了前面的一半。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "只|zhi3",
+            "讲|jiang3",
+            "了|le5",
+            "前面|qian2 mian4",
+            "的|de5",
+            "一半|yi2 ban4"
+          ],
+          "spoken": "xin1 yi2/zhi2/jiang3/le5/qian2 mian5/de5/yi2 ban4 .",
+          "de": "Xinyi erzählt nur die erste Hälfte.",
+          "lit": "Xinyi hat nur die vordere Hälfte erzählt."
+        },
+        {
+          "id": "h4-st12-12",
+          "zh": "丽娜却把整个故事都讲了一遍，最后的结果也讲对了。",
+          "words": [
+            "丽娜|li4 na4",
+            "却|que4",
+            "把|ba3",
+            "整个|zheng3 ge4",
+            "故事|gu4 shi5",
+            "都|dou1",
+            "讲|jiang3",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "最后|zui4 hou4",
+            "的|de5",
+            "结果|jie2 guo3",
+            "也|ye3",
+            "讲|jiang3",
+            "对|dui4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/que4/ba2/zheng3 ge4/gu4 shi5/dou1/jiang3/le5/yi2/bian4 , zui4 hou4/de5/jie2 guo2/ye2/jiang3/dui4/le5 .",
+          "de": "Lena aber erzählt die ganze Geschichte, und sogar das Ende stimmt.",
+          "lit": "Lena hat aber die ganze Geschichte einmal erzählt, auch das Ergebnis am Schluss hat sie richtig erzählt."
+        },
+        {
+          "id": "h4-st12-13",
+          "para": true,
+          "zh": "爷爷非常高兴，说丽娜的汉语比欣怡的还好。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "非常|fei1 chang2",
+            "高兴|gao1 xing4",
+            "说|shuo1",
+            "丽娜|li4 na4",
+            "的|de5",
+            "汉语|han4 yu3",
+            "比|bi3",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "ye2 ye5/fei1 chang2/gao1 xing4 , shuo1/li4 na4/de5/han4 yu2/bi3/xin1 yi2/de5/hai2/hao3 .",
+          "de": "Opa freut sich sehr und sagt, Lenas Chinesisch sei sogar besser als Xinyis.",
+          "lit": "Opa ist sehr froh und sagt, Lenas Chinesisch ist noch besser als Xinyis."
+        },
+        {
+          "id": "h4-st12-14",
+          "zh": "丽娜想告诉他，她前一天读了德语介绍，可是爷爷已经给她买了下个月的票。",
+          "words": [
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "她|ta1",
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "读|du2",
+            "了|le5",
+            "德语|de2 yu3",
+            "介绍|jie4 shao4",
+            "可是|ke3 shi4",
+            "爷爷|ye2 ye5",
+            "已经|yi3 jing1",
+            "给|gei3",
+            "她|ta1",
+            "买|mai3",
+            "了|le5",
+            "下|xia4",
+            "个|ge4",
+            "月|yue4",
+            "的|de5",
+            "票|piao4"
+          ],
+          "spoken": "li4 na4/xiang3/gao4 su5/ta1 , ta1/qian2/yi4/tian1/du2/le5/de2 yu3/jie4 shao4 , ke3 shi4/ye2 ye5/yi3 jing1/gei3/ta1/mai3/le5/xia4/ge5/yue4/de5/piao4 .",
+          "de": "Lena will ihm sagen, dass sie am Tag davor eine deutsche Beschreibung gelesen hat, aber Opa hat ihr schon eine Karte für nächsten Monat gekauft.",
+          "lit": "Lena will ihm sagen, sie hat am Vortag die deutsche Vorstellung gelesen, aber Opa hat ihr schon die Karte für nächsten Monat gekauft."
+        },
+        {
+          "id": "h4-st12-15",
+          "zh": "现在，丽娜每个月都得先读一个新故事。",
+          "words": [
+            "现在|xian4 zai4",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "都|dou1",
+            "得|dei3",
+            "先|xian1",
+            "读|du2",
+            "一|yi1",
+            "个|ge4",
+            "新|xin1",
+            "故事|gu4 shi5"
+          ],
+          "spoken": "xian4 zai4 , li4 na4/mei3/ge5/yue4/dou1/dei3/xian1/du2/yi2/ge5/xin1/gu4 shi5 .",
+          "de": "Jetzt muss Lena jeden Monat vorher eine neue Geschichte lesen.",
+          "lit": "Jetzt muss Lena jeden Monat zuerst eine neue Geschichte lesen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum gehen alle in die Peking-Oper?",
+          "options": [
+            "Sie feiern Xinyis Abschluss.",
+            "Opa hat Geburtstag.",
+            "Lena will Peking-Oper lernen."
+          ],
+          "answer": 0,
+          "at": "h4-st12-01"
+        },
+        {
+          "q": "Was macht Lena am Abend vor der Vorstellung?",
+          "options": [
+            "Sie liest im Netz eine deutsche Beschreibung.",
+            "Sie kauft die Karten.",
+            "Sie übt Peking-Oper singen."
+          ],
+          "answer": 0,
+          "at": "h4-st12-03"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st12-06",
+          "gap": 7,
+          "wrong": [
+            "剧院|ju4 yuan4",
+            "艺术|yi4 shu4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st12-04",
+          "at": "h4-st12-07",
+          "q": {
+            "id": "h4-st12-q1",
+            "zh": "丽娜怎么知道演员走了很远的路？",
+            "words": [
+              "丽娜|li4 na4",
+              "怎么|zen3 me5",
+              "知道|zhi1 dao4",
+              "演员|yan3 yuan2",
+              "走|zou3",
+              "了|le5",
+              "很|hen3",
+              "远|yuan3",
+              "的|de5",
+              "路|lu4"
+            ],
+            "spoken": "li4 na4/zen3 me5/zhi1 dao4/yan3 yuan2/zou3/le5/hen2/yuan3/de5/lu4 ?",
+            "de": "Woher weiß Lena, dass der Darsteller einen weiten Weg hinter sich hat?"
+          },
+          "options": [
+            {
+              "id": "h4-st12-q1a",
+              "zh": "她看了演员的动作。",
+              "words": [
+                "她|ta1",
+                "看|kan4",
+                "了|le5",
+                "演员|yan3 yuan2",
+                "的|de5",
+                "动作|dong4 zuo4"
+              ],
+              "spoken": "ta1/kan4/le5/yan3 yuan2/de5/dong4 zuo4 .",
+              "de": "Sie hat auf die Bewegungen des Darstellers geachtet."
+            },
+            {
+              "id": "h4-st12-q1b",
+              "zh": "她听懂了演员唱的歌。",
+              "words": [
+                "她|ta1",
+                "听|ting1",
+                "懂|dong3",
+                "了|le5",
+                "演员|yan3 yuan2",
+                "唱|chang4",
+                "的|de5",
+                "歌|ge1"
+              ],
+              "spoken": "ta1/ting1/dong3/le5/yan3 yuan2/chang4/de5/ge1 .",
+              "de": "Sie hat das Lied des Darstellers verstanden."
+            },
+            {
+              "id": "h4-st12-q1c",
+              "zh": "欣怡告诉了她。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "告诉|gao4 su5",
+                "了|le5",
+                "她|ta1"
+              ],
+              "spoken": "xin1 yi2/gao4 su5/le5/ta1 .",
+              "de": "Xinyi hat es ihr gesagt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Haoran während der Vorstellung?",
+          "options": [
+            "Er schläft ein.",
+            "Er singt mit.",
+            "Er fotografiert."
+          ],
+          "answer": 0,
+          "at": "h4-st12-08"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st12-10",
+            "h4-st12-11",
+            "h4-st12-12"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st12-09",
+          "at": "h4-st12-12",
+          "q": {
+            "id": "h4-st12-q2",
+            "zh": "演出之后，谁把整个故事都讲对了？",
+            "words": [
+              "演出|yan3 chu1",
+              "之后|zhi1 hou4",
+              "谁|shei2",
+              "把|ba3",
+              "整个|zheng3 ge4",
+              "故事|gu4 shi5",
+              "都|dou1",
+              "讲|jiang3",
+              "对|dui4",
+              "了|le5"
+            ],
+            "spoken": "yan3 chu1/zhi1 hou4 , shei2/ba2/zheng3 ge4/gu4 shi5/dou1/jiang3/dui4/le5 ?",
+            "de": "Wer erzählt nach der Vorstellung die ganze Geschichte richtig?"
+          },
+          "options": [
+            {
+              "id": "h4-st12-q2a",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h4-st12-q2b",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h4-st12-q2c",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Opa über Lenas Chinesisch?",
+          "options": [
+            "Es ist sogar besser als Xinyis.",
+            "Sie muss noch viel lernen.",
+            "Sie spricht zu schnell."
+          ],
+          "answer": 0,
+          "at": "h4-st12-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "京剧|jing1 ju4",
+            "剧院|ju4 yuan4",
+            "演员|yan3 yuan2",
+            "动作|dong4 zuo4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
