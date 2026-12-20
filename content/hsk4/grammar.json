@@ -4014,6 +4014,177 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-g450",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 261",
+      "title": "In Bezug auf: 对于, 与",
+      "summary": "对于 leitet ein, worum es geht: „was … betrifft, für“. 对于这个问题，高老师有自己的看法。 Zu dieser Frage hat Frau Gao ihre eigene Meinung. 与 heißt „mit“ wie 跟, klingt aber geschriebener: 与别人交流 „sich mit anderen austauschen“.",
+      "explain": [
+        "对于 steht vor einer Sache oder einem Thema, oft ganz am Satzanfang. Mit 来说 dahinter heißt es „für …“: 对于留学生来说 „für ausländische Studierende“.",
+        "Wie man jemanden behandelt, sagt man mit 对, nicht mit 对于: 高老师对学生很严格.",
+        "与 steht wie 跟 vor der Person, mit der man etwas tut: 与同学交流, 与你没关系. Im Gespräch sagt man meist 跟; 与 hört man in Texten und Reden. 与 als „und“ zwischen zwei Wörtern kennst du schon (并, 而, 与)."
+      ],
+      "patterns": [
+        {
+          "form": "对于 + Sache / Thema，…",
+          "de": "was … betrifft; zu …"
+        },
+        {
+          "form": "对于 + Person + 来说，…",
+          "de": "für …"
+        },
+        {
+          "form": "与 + Person + Verb",
+          "de": "mit … (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h4-l72-s09",
+        "h4-l72-s10",
+        "h4-l72-s11",
+        "h4-l72-s12"
+      ],
+      "pitfalls": [
+        "对于 steht vor dem Thema, nicht hinter dem Verb: 对于这个问题，我有一个想法, nicht 我有一个想法对于这个问题."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g451",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 310",
+      "title": "Nicht …, sondern: 不是 …，而是 …",
+      "summary": "不是 A，而是 B stellt etwas richtig: Nicht A stimmt, sondern B. 高老师不是不想帮你，而是想让你自己找答案。 Frau Gao will dir nicht etwa nicht helfen, sie will, dass du die Antwort selbst findest.",
+      "explain": [
+        "Der erste Teil sagt, was nicht stimmt, der zweite, was stimmt. So räumt man ein Missverständnis aus, oft bei Gründen: 不是因为 …，而是因为 ….",
+        "Beide Teile sind gleich gebaut: 不是今天，而是明天; 不是不想去，而是没有时间.",
+        "Im Gespräch sagt man auch einfach 不是 A，是 B; 而是 klingt klarer und etwas geschriebener."
+      ],
+      "patterns": [
+        {
+          "form": "不是 A，而是 B",
+          "de": "nicht A, sondern B"
+        }
+      ],
+      "examples": [
+        "h4-l72-s33",
+        "h4-l72-s34",
+        "h4-l72-s35"
+      ],
+      "pitfalls": [
+        "Nicht verwechseln mit 不是 A，就是 B „entweder A oder B“: 他不是在看书，就是在写作业."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g452",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Lehrer und Professoren anreden",
+      "summary": "In China redet man alle, die unterrichten, mit 老师 an, auch Professorinnen und Professoren: 高老师 „Frau Gao“. 教授 (jiàoshòu) ist der Titel; man hört ihn, wenn jemand vorgestellt wird: 这位是高教授。",
+      "explain": [
+        "Studierende sagen auch zu ihrer Professorin 高老师 und nicht 高教授; das klingt näher und ist trotzdem höflich. 老师 ohne Namen geht immer: 老师，我有一个问题。 Wer eine Abschlussarbeit betreut, heißt 导师 (dǎoshī), angeredet wird aber auch sie mit 老师.",
+        "Mit dem Vornamen redet man Lehrkräfte nicht an, auch nach vielen Jahren nicht. In vielen Schulen stehen die Kinder zu Beginn der Stunde auf und grüßen: 老师好！",
+        "Seit 1985 ist der 10. September in China der Tag der Lehrer (教师节 jiàoshījié). Schüler und Studierende schenken ihren Lehrkräften dann Karten oder Blumen."
+      ],
+      "patterns": [
+        {
+          "form": "Familienname + 老师",
+          "de": "Anrede für alle, die unterrichten"
+        },
+        {
+          "form": "Familienname + 教授",
+          "de": "Titel, etwa beim Vorstellen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g453",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 339",
+      "title": "Zahlen genau: 零点五, 三分之一, 百分之二十, 两倍",
+      "summary": "Kommazahlen sagt man mit 点: 零点五 (0,5). Brüche mit 分之, der Nenner zuerst: 三分之一 „ein Drittel“. Prozent sind Hundertstel: 百分之二十 „20 Prozent“. Und 倍 heißt „-fach“: A 是 B 的两倍 „A ist doppelt so viel wie B“.",
+      "explain": [
+        "Nach 点 liest man die Ziffern einzeln: 零点二五 (0,25). 0,5 Punkte sind 零点五分.",
+        "Bei 分之 steht der Nenner vorn, der Zähler hinten: 四分之三 heißt drei Viertel. Prozent sind dasselbe mit 百: 百分之六十 = 60 %. Auch „20 %“ liest man so: 百分之二十.",
+        "倍 steht hinter der Zahl: 两倍, 三倍. A 是 B 的两倍: A ist doppelt so groß wie B. Mit 比 sagt man, wie viel mehr: A 比 B 多一倍 heißt ebenfalls „doppelt so viel“, also das Einfache dazu."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 点 + Ziffern",
+          "de": "Kommazahl: 零点五 = 0,5"
+        },
+        {
+          "form": "Nenner + 分之 + Zähler",
+          "de": "Bruch: 三分之一 = ein Drittel"
+        },
+        {
+          "form": "百分之 + Zahl",
+          "de": "Prozent: 百分之二十 = 20 %"
+        },
+        {
+          "form": "A 是 B 的 + Zahl + 倍",
+          "de": "A ist …-mal so viel wie B"
+        }
+      ],
+      "examples": [
+        "h4-l73-s25",
+        "h4-l73-s26",
+        "h4-l73-s27",
+        "h4-l73-s28"
+      ],
+      "pitfalls": [
+        "Der Nenner kommt zuerst: 三分之一, nicht 一分之三.",
+        "Das 一 in 三分之一 ist eine Zahl und bleibt im ersten Ton: sān fēn zhī yī."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g454",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 276",
+      "title": "Das heißt: 就是说",
+      "summary": "就是说 (auch 这就是说) leitet eine Erklärung oder einen Schluss ein: „das heißt, also“. 百分之六十是女性，就是说，女生比男生多。 60 Prozent sind Frauen, das heißt, es gibt mehr Studentinnen als Studenten.",
+      "explain": [
+        "就是说 steht vor dem zweiten Teil, meist zwischen Kommas: …，就是说，… Was folgt, sagt dasselbe einfacher oder zieht einen Schluss daraus.",
+        "Am Anfang einer Frage prüft man, ob man richtig verstanden hat: 就是说，你下星期一要讲十五分钟？",
+        "Mit 这 davor klingt es etwas förmlicher: 这就是说. 就是说 ist ein fester Ausdruck; 就是 allein heißt „selbst wenn“ oder „eben, genau“."
+      ],
+      "patterns": [
+        {
+          "form": "…，(这)就是说，…",
+          "de": "das heißt, …; also …"
+        },
+        {
+          "form": "就是说，…？",
+          "de": "Heißt das, …?"
+        }
+      ],
+      "examples": [
+        "h4-l74-s23",
+        "h4-l74-s24",
+        "h4-l74-s25"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

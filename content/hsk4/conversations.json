@@ -13541,6 +13541,887 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-cv17",
+      "title": "Eine Zahl falsch",
+      "scene": "Am Wochenende vor dem Referat übt Lena bei Paul.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv17-01",
+          "who": "paul",
+          "zh": "丽娜，听说你下个星期要在课上讲你们的调查？",
+          "words": [
+            "丽娜|li4 na4",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "要|yao4",
+            "在|zai4",
+            "课|ke4",
+            "上|shang4",
+            "讲|jiang3",
+            "你们|ni3 men5",
+            "的|de5",
+            "调查|diao4 cha2"
+          ],
+          "spoken": "li4 na4 , ting1 shuo1/ni3/xia4/ge5/xing1 qi1/yao4/zai4/ke4/shang4/jiang2/ni3 men5/de5/diao4 cha2 ?",
+          "de": "Lena, ich habe gehört, du stellst nächste Woche im Seminar eure Umfrage vor?",
+          "lit": "Lena, ich habe gehört, du sollst nächste Woche im Unterricht eure Untersuchung erklären?"
+        },
+        {
+          "id": "h4-cv17-02",
+          "who": "lena",
+          "zh": "对，我要讲十五分钟。我现在讲给你听，好吗？",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "要|yao4",
+            "讲|jiang3",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "讲|jiang3",
+            "给|gei3",
+            "你|ni3",
+            "听|ting1",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "dui4 , wo3/yao4/jiang3/shi2/wu3/fen1 zhong1 . wo3/xian4 zai4/jiang2/gei2/ni3/ting1 , hao3/ma5 ?",
+          "de": "Ja, ich soll fünfzehn Minuten reden. Darf ich es dir einmal vortragen?",
+          "lit": "Ja, ich muss fünfzehn Minuten reden. Ich trage es dir jetzt vor, ist das gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不，我们的调查还没有开始。",
+                "words": [
+                  "不|bu4",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "调查|diao4 cha2",
+                  "还|hai2",
+                  "没有|mei2 you3",
+                  "开始|kai1 shi3"
+                ],
+                "spoken": "bu4 , wo3 men5/de5/diao4 cha2/hai2/mei2 you3/kai1 shi3 .",
+                "de": "Nein, unsere Umfrage hat noch gar nicht angefangen.",
+                "why": "Eure Umfrage ist schon fertig."
+              },
+              {
+                "zh": "对，可是我只讲一分钟。",
+                "words": [
+                  "对|dui4",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "只|zhi3",
+                  "讲|jiang3",
+                  "一|yi1",
+                  "分钟|fen1 zhong1"
+                ],
+                "spoken": "dui4 , ke3 shi4/wo2/zhi2/jiang3/yi4/fen1 zhong1 .",
+                "de": "Ja, aber ich rede nur eine Minute.",
+                "why": "Du sollst fünfzehn Minuten reden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-03",
+          "who": "paul",
+          "zh": "好，你开始吧。现在我是你的老师。",
+          "words": [
+            "好|hao3",
+            "你|ni3",
+            "开始|kai1 shi3",
+            "吧|ba5",
+            "现在|xian4 zai4",
+            "我|wo3",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "hao3 , ni3/kai1 shi3/ba5 . xian4 zai4/wo3/shi4/ni3/de5/lao3 shi1 .",
+          "de": "Gern, fang an. Jetzt bin ich dein Lehrer.",
+          "lit": "Gut, fang an. Jetzt bin ich dein Lehrer."
+        },
+        {
+          "id": "h4-cv17-04",
+          "who": "lena",
+          "zh": "大家好，我们小组一共调查了两百个学生……",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我们|wo3 men5",
+            "小组|xiao3 zu3",
+            "一共|yi2 gong4",
+            "调查|diao4 cha2",
+            "了|le5",
+            "两|liang3",
+            "百|bai3",
+            "个|ge4",
+            "学生|xue2 sheng1"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3 men5/xiao2 zu3/yi2 gong4/diao4 cha2/le5/liang2/bai3/ge5/xue2 sheng1",
+          "de": "Hallo zusammen, unsere Gruppe hat insgesamt zweihundert Studierende befragt …",
+          "lit": "Hallo alle, unsere Gruppe hat insgesamt zweihundert Studenten untersucht …",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "大家好，我们小组一共调查了两个学生……",
+                "words": [
+                  "大家|da4 jia1",
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "小组|xiao3 zu3",
+                  "一共|yi2 gong4",
+                  "调查|diao4 cha2",
+                  "了|le5",
+                  "两|liang3",
+                  "个|ge4",
+                  "学生|xue2 sheng1"
+                ],
+                "spoken": "da4 jia1/hao3 , wo3 men5/xiao2 zu3/yi2 gong4/diao4 cha2/le5/liang3/ge5/xue2 sheng1",
+                "de": "Hallo zusammen, unsere Gruppe hat insgesamt zwei Studierende befragt …",
+                "why": "Ihr habt zweihundert Leute befragt."
+              },
+              {
+                "zh": "大家好，今天我给大家唱一首歌。",
+                "words": [
+                  "大家|da4 jia1",
+                  "好|hao3",
+                  "今天|jin1 tian1",
+                  "我|wo3",
+                  "给|gei3",
+                  "大家|da4 jia1",
+                  "唱|chang4",
+                  "一|yi1",
+                  "首|shou3",
+                  "歌|ge1"
+                ],
+                "spoken": "da4 jia1/hao3 , jin1 tian1/wo2/gei3/da4 jia1/chang4/yi4/shou3/ge1 .",
+                "de": "Hallo zusammen, heute singe ich euch ein Lied vor.",
+                "why": "Du hältst ein Referat über eure Umfrage."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-05",
+          "who": "paul",
+          "zh": "等一下。你为什么一直看着纸？",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "着|zhe5",
+            "纸|zhi3"
+          ],
+          "spoken": "deng3/yi2 xia4 . ni3/wei4 shen2 me5/yi4 zhi2/kan4/zhe5/zhi3 ?",
+          "de": "Moment mal. Warum schaust du die ganze Zeit aufs Blatt?",
+          "lit": "Warte kurz. Warum schaust du die ganze Zeit aufs Papier?"
+        },
+        {
+          "id": "h4-cv17-06",
+          "who": "lena",
+          "zh": "因为我怕说错数字。表里的数字太多了。",
+          "words": [
+            "因为|yin1 wei4",
+            "我|wo3",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4",
+            "数字|shu4 zi4",
+            "表|biao3",
+            "里|li3",
+            "的|de5",
+            "数字|shu4 zi4",
+            "太|tai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "yin1 wei4/wo3/pa4/shuo1/cuo4/shu4 zi4 . biao2/li3/de5/shu4 zi4/tai4/duo1/le5 .",
+          "de": "Weil ich Angst habe, mich bei den Zahlen zu vertun. In der Tabelle stehen so viele.",
+          "lit": "Weil ich Angst habe, Zahlen falsch zu sagen. Die Zahlen in der Tabelle sind zu viele.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为我不认识这些字。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "这些|zhe4 xie1",
+                  "字|zi4"
+                ],
+                "spoken": "yin1 wei4/wo3/bu2/ren4 shi5/zhe4 xie1/zi4 .",
+                "de": "Weil ich diese Zeichen nicht kenne.",
+                "why": "Du hast den Text selbst geschrieben."
+              },
+              {
+                "zh": "因为我不想看你。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "看|kan4",
+                  "你|ni3"
+                ],
+                "spoken": "yin1 wei4/wo3/bu4/xiang3/kan4/ni3 .",
+                "de": "Weil ich dich nicht ansehen will.",
+                "why": "Du bist nur nervös."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-07",
+          "who": "paul",
+          "zh": "数字都在图上，大家自己会看。你应该多看大家。",
+          "words": [
+            "数字|shu4 zi4",
+            "都|dou1",
+            "在|zai4",
+            "图|tu2",
+            "上|shang4",
+            "大家|da4 jia1",
+            "自己|zi4 ji3",
+            "会|hui4",
+            "看|kan4",
+            "你|ni3",
+            "应该|ying1 gai1",
+            "多|duo1",
+            "看|kan4",
+            "大家|da4 jia1"
+          ],
+          "spoken": "shu4 zi4/dou1/zai4/tu2/shang4 , da4 jia1/zi4 ji3/hui4/kan4 . ni3/ying1 gai1/duo1/kan4/da4 jia1 .",
+          "de": "Die Zahlen stehen doch in den Grafiken, die lesen die Leute selbst. Du solltest lieber die Zuhörer anschauen.",
+          "lit": "Die Zahlen sind alle auf den Bildern, alle werden selbst schauen. Du solltest mehr alle anschauen."
+        },
+        {
+          "id": "h4-cv17-08",
+          "who": "lena",
+          "zh": "好，那我不看纸了。还有别的问题吗？",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我|wo3",
+            "不|bu4",
+            "看|kan4",
+            "纸|zhi3",
+            "了|le5",
+            "还|hai2",
+            "有|you3",
+            "别的|bie2 de5",
+            "问题|wen4 ti2",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 , na4/wo3/bu2/kan4/zhi3/le5 . hai2/you3/bie2 de5/wen4 ti2/ma5 ?",
+          "de": "Gut, dann schaue ich nicht mehr aufs Blatt. Fällt dir sonst noch etwas auf?",
+          "lit": "Gut, dann schaue ich nicht mehr aufs Papier. Gibt es noch andere Probleme?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "可是图上一个数字也没有。",
+                "words": [
+                  "可是|ke3 shi4",
+                  "图|tu2",
+                  "上|shang4",
+                  "一|yi1",
+                  "个|ge4",
+                  "数字|shu4 zi4",
+                  "也|ye3",
+                  "没有|mei2 you3"
+                ],
+                "spoken": "ke3 shi4/tu2/shang4/yi2/ge5/shu4 zi4/ye3/mei2 you3 .",
+                "de": "Aber in den Grafiken steht keine einzige Zahl.",
+                "why": "Die Zahlen stehen in den Grafiken."
+              },
+              {
+                "zh": "那我把纸给你，你来讲吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "把|ba3",
+                  "纸|zhi3",
+                  "给|gei3",
+                  "你|ni3",
+                  "你|ni3",
+                  "来|lai2",
+                  "讲|jiang3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo2/ba2/zhi2/gei2/ni3 , ni3/lai2/jiang3/ba5 .",
+                "de": "Dann gebe ich dir das Blatt, und du hältst das Referat.",
+                "why": "Das Referat hältst du selbst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-09",
+          "who": "paul",
+          "zh": "还有，你讲得太快了。慢一点儿，十五分钟够了。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "你|ni3",
+            "讲|jiang3",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "够|gou4",
+            "了|le5"
+          ],
+          "spoken": "hai2/you3 , ni2/jiang3/de5/tai4/kuai4/le5 . man4/yi4 dian3 r5 , shi2/wu3/fen1 zhong1/gou4/le5 .",
+          "de": "Ja, du redest zu schnell. Etwas langsamer, fünfzehn Minuten reichen.",
+          "lit": "Außerdem sprichst du zu schnell. Etwas langsamer, fünfzehn Minuten sind genug."
+        },
+        {
+          "id": "h4-cv17-10",
+          "who": "lena",
+          "zh": "我太紧张了。你第一次讲的时候紧张吗？",
+          "words": [
+            "我|wo3",
+            "太|tai4",
+            "紧张|jin3 zhang1",
+            "了|le5",
+            "你|ni3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "讲|jiang3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "紧张|jin3 zhang1",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/tai4/jin3 zhang1/le5 . ni3/di4/yi1/ci4/jiang3/de5/shi2 hou5/jin3 zhang1/ma5 ?",
+          "de": "Ich bin so nervös. Warst du bei deinem ersten Vortrag auch nervös?",
+          "lit": "Ich bin zu nervös. Als du das erste Mal vorgetragen hast, warst du nervös?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我一点儿也不紧张。",
+                "words": [
+                  "我|wo3",
+                  "一点儿|yi4 dian3 r5",
+                  "也|ye3",
+                  "不|bu4",
+                  "紧张|jin3 zhang1"
+                ],
+                "spoken": "wo3/yi4 dian2 r5/ye3/bu4/jin3 zhang1 .",
+                "de": "Ich bin überhaupt nicht nervös.",
+                "why": "Du bist sehr nervös."
+              },
+              {
+                "zh": "你讲得比我还快。",
+                "words": [
+                  "你|ni3",
+                  "讲|jiang3",
+                  "得|de5",
+                  "比|bi3",
+                  "我|wo3",
+                  "还|hai2",
+                  "快|kuai4"
+                ],
+                "spoken": "ni2/jiang3/de5/bi2/wo3/hai2/kuai4 .",
+                "de": "Du redest ja noch schneller als ich.",
+                "why": "Paul hat dir noch gar nichts vorgetragen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-11",
+          "who": "paul",
+          "zh": "当然紧张！我第一次在医院讲的时候，说错了一个很重要的数字。",
+          "words": [
+            "当然|dang1 ran2",
+            "紧张|jin3 zhang1",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "讲|jiang3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "数字|shu4 zi4"
+          ],
+          "spoken": "dang1 ran2/jin3 zhang1 ! wo3/di4/yi1/ci4/zai4/yi1 yuan4/jiang3/de5/shi2 hou5 , shuo1/cuo4/le5/yi2/ge5/hen3/zhong4 yao4/de5/shu4 zi4 .",
+          "de": "Und wie! Bei meinem ersten Vortrag im Krankenhaus habe ich eine sehr wichtige Zahl falsch gesagt.",
+          "lit": "Natürlich nervös! Als ich das erste Mal im Krankenhaus vorgetragen habe, habe ich eine sehr wichtige Zahl falsch gesagt."
+        },
+        {
+          "id": "h4-cv17-12",
+          "who": "lena",
+          "zh": "那大家怎么样？",
+          "words": [
+            "那|na4",
+            "大家|da4 jia1",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "na4/da4 jia1/zen3 me5 yang4 ?",
+          "de": "Und wie haben die anderen reagiert?",
+          "lit": "Und wie waren alle?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你为什么不看纸？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "为什么|wei4 shen2 me5",
+                  "不|bu4",
+                  "看|kan4",
+                  "纸|zhi3"
+                ],
+                "spoken": "na4/ni3/wei4 shen2 me5/bu2/kan4/zhi3 ?",
+                "de": "Warum hast du dann nicht aufs Blatt geschaut?",
+                "why": "Du willst wissen, wie die anderen reagiert haben."
+              },
+              {
+                "zh": "那个数字是多少？我们表里也有。",
+                "words": [
+                  "那个|na4 ge5",
+                  "数字|shu4 zi4",
+                  "是|shi4",
+                  "多少|duo1 shao5",
+                  "我们|wo3 men5",
+                  "表|biao3",
+                  "里|li3",
+                  "也|ye3",
+                  "有|you3"
+                ],
+                "spoken": "na4 ge5/shu4 zi4/shi4/duo1 shao5 ? wo3 men5/biao2/li2/ye2/you3 .",
+                "de": "Welche Zahl war das? Die steht auch in unserer Tabelle.",
+                "why": "Pauls Vortrag hatte nichts mit eurer Umfrage zu tun."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-13",
+          "who": "paul",
+          "zh": "大家都笑了。可是到现在，大家还记得我讲的东西。",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "大家|da4 jia1",
+            "还|hai2",
+            "记得|ji4 de5",
+            "我|wo3",
+            "讲|jiang3",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "da4 jia1/dou1/xiao4/le5 . ke3 shi4/dao4/xian4 zai4 , da4 jia1/hai2/ji4 de5/wo2/jiang3/de5/dong1 xi5 .",
+          "de": "Alle haben gelacht. Aber bis heute erinnern sich alle daran, was ich erzählt habe.",
+          "lit": "Alle haben gelacht. Aber bis jetzt erinnern sich alle noch an das, was ich erklärt habe."
+        },
+        {
+          "id": "h4-cv17-14",
+          "who": "lena",
+          "zh": "就是说，我应该故意说错一个数字？",
+          "words": [
+            "就是|jiu4 shi4",
+            "说|shuo1",
+            "我|wo3",
+            "应该|ying1 gai1",
+            "故意|gu4 yi4",
+            "说|shuo1",
+            "错|cuo4",
+            "一|yi1",
+            "个|ge4",
+            "数字|shu4 zi4"
+          ],
+          "spoken": "jiu4 shi4/shuo1 , wo3/ying1 gai1/gu4 yi4/shuo1/cuo4/yi2/ge5/shu4 zi4 ?",
+          "de": "Heißt das, ich sollte absichtlich eine Zahl falsch sagen?",
+          "lit": "Das heißt, ich sollte absichtlich eine Zahl falsch sagen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "就是说，我不用准备了？",
+                "words": [
+                  "就是|jiu4 shi4",
+                  "说|shuo1",
+                  "我|wo3",
+                  "不用|bu2 yong4",
+                  "准备|zhun3 bei4",
+                  "了|le5"
+                ],
+                "spoken": "jiu4 shi4/shuo1 , wo3/bu2 yong4/zhun3 bei4/le5 ?",
+                "de": "Heißt das, ich brauche mich nicht vorzubereiten?",
+                "why": "Paul hat dir gerade zwei Ratschläge gegeben."
+              },
+              {
+                "zh": "就是说，大家都不记得了？",
+                "words": [
+                  "就是|jiu4 shi4",
+                  "说|shuo1",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "不|bu4",
+                  "记得|ji4 de5",
+                  "了|le5"
+                ],
+                "spoken": "jiu4 shi4/shuo1 , da4 jia1/dou1/bu2/ji4 de5/le5 ?",
+                "de": "Heißt das, keiner erinnert sich mehr?",
+                "why": "Alle erinnern sich noch an Pauls Vortrag."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-15",
+          "who": "paul",
+          "zh": "不是让你说错，而是让你别怕说错。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "让|rang4",
+            "你|ni3",
+            "说|shuo1",
+            "错|cuo4",
+            "而|er2",
+            "是|shi4",
+            "让|rang4",
+            "你|ni3",
+            "别|bie2",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4"
+          ],
+          "spoken": "bu2/shi4/rang4/ni3/shuo1/cuo4 , er2/shi4/rang4/ni3/bie2/pa4/shuo1/cuo4 .",
+          "de": "Du sollst nicht absichtlich Fehler machen, sondern keine Angst vor Fehlern haben.",
+          "lit": "Nicht dich falsch sagen lassen, sondern dich keine Angst vor dem Falschsagen haben lassen."
+        },
+        {
+          "id": "h4-cv17-16",
+          "who": "paul",
+          "zh": "对了，德国的大学生怎样学汉语？你们也调查了吗？",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "德国|de2 guo2",
+            "的|de5",
+            "大学生|da4 xue2 sheng1",
+            "怎样|zen3 yang4",
+            "学|xue2",
+            "汉语|han4 yu3",
+            "你们|ni3 men5",
+            "也|ye3",
+            "调查|diao4 cha2",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "dui4/le5 , de2 guo2/de5/da4 xue2 sheng1/zen3 yang4/xue2/han4 yu3 ? ni3 men5/ye3/diao4 cha2/le5/ma5 ?",
+          "de": "Übrigens: Wie lernen Studierende in Deutschland Chinesisch? Habt ihr das auch untersucht?",
+          "lit": "Übrigens, wie lernen deutsche Studenten Chinesisch? Habt ihr auch untersucht?"
+        },
+        {
+          "id": "h4-cv17-17",
+          "who": "lena",
+          "zh": "这个……我们没有调查过。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我们|wo3 men5",
+            "没有|mei2 you3",
+            "调查|diao4 cha2",
+            "过|guo5"
+          ],
+          "spoken": "zhe4 ge5/wo3 men5/mei2 you3/diao4 cha2/guo5 .",
+          "de": "Äh … das haben wir nicht untersucht.",
+          "lit": "Das … haben wir nicht untersucht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "调查了，一共两百个德国学生。",
+                "words": [
+                  "调查|diao4 cha2",
+                  "了|le5",
+                  "一共|yi2 gong4",
+                  "两|liang3",
+                  "百|bai3",
+                  "个|ge4",
+                  "德国|de2 guo2",
+                  "学生|xue2 sheng1"
+                ],
+                "spoken": "diao4 cha2/le5 , yi2 gong4/liang2/bai3/ge5/de2 guo2/xue2 sheng1 .",
+                "de": "Ja, insgesamt zweihundert Studierende in Deutschland.",
+                "why": "Ihr habt nur an eurer Uni in Peking gefragt."
+              },
+              {
+                "zh": "德国的大学生都不学汉语。",
+                "words": [
+                  "德国|de2 guo2",
+                  "的|de5",
+                  "大学生|da4 xue2 sheng1",
+                  "都|dou1",
+                  "不|bu4",
+                  "学|xue2",
+                  "汉语|han4 yu3"
+                ],
+                "spoken": "de2 guo2/de5/da4 xue2 sheng1/dou1/bu4/xue2/han4 yu3 .",
+                "de": "In Deutschland lernt kein Student Chinesisch.",
+                "why": "Das wisst ihr gar nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv17-18",
+          "who": "paul",
+          "zh": "就是说，你们明年还要再做一个调查。",
+          "words": [
+            "就是|jiu4 shi4",
+            "说|shuo1",
+            "你们|ni3 men5",
+            "明年|ming2 nian2",
+            "还|hai2",
+            "要|yao4",
+            "再|zai4",
+            "做|zuo4",
+            "一|yi1",
+            "个|ge4",
+            "调查|diao4 cha2"
+          ],
+          "spoken": "jiu4 shi4/shuo1 , ni3 men5/ming2 nian2/hai2/yao4/zai4/zuo4/yi2/ge5/diao4 cha2 .",
+          "de": "Das heißt, nächstes Jahr macht ihr gleich noch eine Umfrage.",
+          "lit": "Das heißt, ihr müsst nächstes Jahr noch einmal eine Untersuchung machen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange soll Lena reden?",
+          "options": [
+            "fünfzehn Minuten",
+            "zehn Minuten",
+            "eine Stunde"
+          ],
+          "answer": 0,
+          "at": "h4-cv17-02"
+        },
+        {
+          "type": "zh",
+          "at": "h4-cv17-05",
+          "q": {
+            "id": "h4-cv17-q1",
+            "zh": "丽娜讲的时候一直看什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "讲|jiang3",
+              "的|de5",
+              "时候|shi2 hou5",
+              "一直|yi4 zhi2",
+              "看|kan4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/jiang3/de5/shi2 hou5/yi4 zhi2/kan4/shen2 me5 ?",
+            "de": "Wohin schaut Lena beim Vortragen die ganze Zeit?"
+          },
+          "options": [
+            {
+              "id": "h4-cv17-q1a",
+              "zh": "看纸。",
+              "words": [
+                "看|kan4",
+                "纸|zhi3"
+              ],
+              "spoken": "kan4/zhi3 .",
+              "de": "Aufs Blatt."
+            },
+            {
+              "id": "h4-cv17-q1b",
+              "zh": "看保罗。",
+              "words": [
+                "看|kan4",
+                "保罗|bao3 luo2"
+              ],
+              "spoken": "kan4/bao3 luo2 .",
+              "de": "Auf Paul."
+            },
+            {
+              "id": "h4-cv17-q1c",
+              "zh": "看手机。",
+              "words": [
+                "看|kan4",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "kan4/shou3 ji1 .",
+              "de": "Aufs Handy."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv17-07",
+          "gap": 3,
+          "wrong": [
+            "顺序|shun4 xu4",
+            "方式|fang1 shi4"
+          ]
+        },
+        {
+          "q": "Was rät Paul Lena außerdem?",
+          "options": [
+            "langsamer zu reden",
+            "mehr Bilder zu zeigen",
+            "kürzer zu reden"
+          ],
+          "answer": 0,
+          "at": "h4-cv17-09"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv17-03",
+            "h4-cv17-07",
+            "h4-cv17-11",
+            "h4-cv17-15"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-cv17-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv17-10",
+          "at": "h4-cv17-12",
+          "q": {
+            "id": "h4-cv17-q2",
+            "zh": "保罗第一次讲的时候怎么了？",
+            "words": [
+              "保罗|bao3 luo2",
+              "第|di4",
+              "一|yi1",
+              "次|ci4",
+              "讲|jiang3",
+              "的|de5",
+              "时候|shi2 hou5",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "bao3 luo2/di4/yi1/ci4/jiang3/de5/shi2 hou5/zen3 me5/le5 ?",
+            "de": "Was ist Paul bei seinem ersten Vortrag passiert?"
+          },
+          "options": [
+            {
+              "id": "h4-cv17-q2a",
+              "zh": "他说错了一个数字。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "错|cuo4",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "数字|shu4 zi4"
+              ],
+              "spoken": "ta1/shuo1/cuo4/le5/yi2/ge5/shu4 zi4 .",
+              "de": "Er hat eine Zahl falsch gesagt."
+            },
+            {
+              "id": "h4-cv17-q2b",
+              "zh": "他忘了带纸。",
+              "words": [
+                "他|ta1",
+                "忘|wang4",
+                "了|le5",
+                "带|dai4",
+                "纸|zhi3"
+              ],
+              "spoken": "ta1/wang4/le5/dai4/zhi3 .",
+              "de": "Er hat das Blatt vergessen."
+            },
+            {
+              "id": "h4-cv17-q2c",
+              "zh": "他讲了两个小时。",
+              "words": [
+                "他|ta1",
+                "讲|jiang3",
+                "了|le5",
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "ta1/jiang3/le5/liang3/ge5/xiao3 shi2 .",
+              "de": "Er hat zwei Stunden geredet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was meint Paul?",
+          "options": [
+            "Lena soll keine Angst vor Fehlern haben.",
+            "Lena soll absichtlich einen Fehler machen.",
+            "Lena soll das Referat nicht halten."
+          ],
+          "answer": 0,
+          "at": "h4-cv17-15",
+          "from": "h4-cv17-14"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "紧张|jin3 zhang1",
+            "数字|shu4 zi4",
+            "故意|gu4 yi4",
+            "调查|diao4 cha2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

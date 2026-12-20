@@ -17538,6 +17538,1069 @@
           "after": "h4-cv16"
         }
       ]
+    },
+    {
+      "id": "h4-u17",
+      "title": "Master und Deutschunterricht",
+      "icon": "chart",
+      "goal": "Du lernst, über Forschung und Unterricht zu sprechen, eine Umfrage mit Zahlen auszuwerten, ein Referat zu halten und vom Unterrichten zu erzählen.",
+      "lessons": [
+        {
+          "id": "h4-l72",
+          "title": "Die Professorin",
+          "goal": "Du kannst über Unterricht und Forschung sprechen, Beispiele geben und mit 对于 und 不是 …，而是 … genauer sagen, was du meinst.",
+          "scene": "Lenas Professorin ist streng, aber sehr hilfsbereit.",
+          "kind": "neu",
+          "words": [
+            "研究|yan2 jiu1",
+            "教学|jiao4 xue2",
+            "科学|ke1 xue2",
+            "对于|dui4 yu2",
+            "态度|tai4 du4",
+            "理解|li3 jie3",
+            "指|zhi3",
+            "指出|zhi3 chu1",
+            "举例|ju3 li4",
+            "例子|li4 zi5",
+            "提出|ti2 chu1",
+            "从中|cong2 zhong1"
+          ],
+          "grammar": [
+            "h4-g450",
+            "h4-g452",
+            "h4-g451"
+          ],
+          "sentences": [
+            "h4-l72-s01",
+            "h4-l72-s02",
+            "h4-l72-s03",
+            "h4-l72-s04",
+            "h4-l72-s09",
+            "h4-l72-s10",
+            "h4-l72-s11",
+            "h4-l72-s12",
+            "h4-l72-s15",
+            "h4-l72-s16",
+            "h4-l72-s17",
+            "h4-l72-s18",
+            "h4-l72-s19",
+            "h4-l72-s23",
+            "h4-l72-s24",
+            "h4-l72-s25",
+            "h4-l72-s26",
+            "h4-l72-s31",
+            "h4-l72-s32",
+            "h4-l72-s33",
+            "h4-l72-s34",
+            "h4-l72-s35",
+            "h4-l72-s38",
+            "h4-l72-s39",
+            "h4-l72-s40"
+          ],
+          "practice": [
+            "h4-l72-s05",
+            "h4-l72-s06",
+            "h4-l72-s07",
+            "h4-l72-s08",
+            "h4-l72-s13",
+            "h4-l72-s14",
+            "h4-l72-s20",
+            "h4-l72-s21",
+            "h4-l72-s22",
+            "h4-l72-s27",
+            "h4-l72-s28",
+            "h4-l72-s29",
+            "h4-l72-s30",
+            "h4-l72-s36",
+            "h4-l72-s37",
+            "h4-l72-s41",
+            "h4-l72-s42",
+            "h4-l72-s43",
+            "h4-l72-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l72-v01",
+            "h4-l72-v02",
+            "h4-l72-v05",
+            "h4-l72-v06",
+            "h4-l72-v03",
+            "h4-l72-v04"
+          ],
+          "write": [
+            "省|sheng3",
+            "大巴|da4 ba1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l72-s01",
+              "gap": 6,
+              "wrong": [
+                "科学|ke1 xue2",
+                "课程|ke4 cheng2"
+              ]
+            },
+            {
+              "s": "h4-l72-s24",
+              "gap": 2,
+              "wrong": [
+                "对于|dui4 yu2",
+                "指出|zhi3 chu1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "研究|yan2 jiu1",
+                "教学|jiao4 xue2",
+                "科学|ke1 xue2"
+              ],
+              "sentences": [
+                "h4-l72-s01",
+                "h4-l72-s02",
+                "h4-l72-s03",
+                "h4-l72-s04"
+              ],
+              "practice": [
+                "h4-l72-s05",
+                "h4-l72-s06",
+                "h4-l72-s07",
+                "h4-l72-s08"
+              ],
+              "variants": [
+                "h4-l72-v01"
+              ]
+            },
+            {
+              "words": [
+                "对于|dui4 yu2"
+              ],
+              "grammar": [
+                "h4-g450"
+              ],
+              "sentences": [
+                "h4-l72-s09",
+                "h4-l72-s10",
+                "h4-l72-s11",
+                "h4-l72-s12"
+              ],
+              "practice": [
+                "h4-l72-s13",
+                "h4-l72-s14"
+              ],
+              "variants": [
+                "h4-l72-v02"
+              ]
+            },
+            {
+              "words": [
+                "态度|tai4 du4",
+                "理解|li3 jie3"
+              ],
+              "grammar": [
+                "h4-g452"
+              ],
+              "sentences": [
+                "h4-l72-s15",
+                "h4-l72-s16",
+                "h4-l72-s17",
+                "h4-l72-s18",
+                "h4-l72-s19"
+              ],
+              "practice": [
+                "h4-l72-s20",
+                "h4-l72-s21",
+                "h4-l72-s22"
+              ]
+            },
+            {
+              "words": [
+                "指|zhi3",
+                "指出|zhi3 chu1",
+                "举例|ju3 li4",
+                "例子|li4 zi5"
+              ],
+              "sentences": [
+                "h4-l72-s23",
+                "h4-l72-s24",
+                "h4-l72-s25",
+                "h4-l72-s26"
+              ],
+              "practice": [
+                "h4-l72-s27",
+                "h4-l72-s28",
+                "h4-l72-s29",
+                "h4-l72-s30"
+              ]
+            },
+            {
+              "words": [
+                "提出|ti2 chu1",
+                "从中|cong2 zhong1"
+              ],
+              "grammar": [
+                "h4-g451"
+              ],
+              "sentences": [
+                "h4-l72-s31",
+                "h4-l72-s32",
+                "h4-l72-s33",
+                "h4-l72-s34",
+                "h4-l72-s35"
+              ],
+              "practice": [
+                "h4-l72-s36",
+                "h4-l72-s37"
+              ],
+              "variants": [
+                "h4-l72-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l72-s38",
+                "h4-l72-s39",
+                "h4-l72-s40"
+              ],
+              "practice": [
+                "h4-l72-s41",
+                "h4-l72-s42",
+                "h4-l72-s43",
+                "h4-l72-s44"
+              ],
+              "variants": [
+                "h4-l72-v06",
+                "h4-l72-v03",
+                "h4-l72-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l73",
+          "title": "Eine Umfrage",
+          "goal": "Du kannst eine Umfrage planen und auswerten und Brüche, Prozente und Kommazahlen auf Chinesisch sagen.",
+          "scene": "Lenas Gruppe macht eine Umfrage unter Studierenden und wertet sie aus.",
+          "kind": "neu",
+          "words": [
+            "调查|diao4 cha2",
+            "目的|mu4 di4",
+            "讨论|tao3 lun4",
+            "性别|xing4 bie2",
+            "女性|nv3 xing4",
+            "男性|nan2 xing4",
+            "数字|shu4 zi4",
+            "数量|shu4 liang4",
+            "数|shu4",
+            "部分|bu4 fen5",
+            "实际上|shi2 ji4 shang4",
+            "各个|ge4 ge4"
+          ],
+          "grammar": [
+            "h4-g453"
+          ],
+          "sentences": [
+            "h4-l73-s01",
+            "h4-l73-s02",
+            "h4-l73-s03",
+            "h4-l73-s04",
+            "h4-l73-s09",
+            "h4-l73-s10",
+            "h4-l73-s11",
+            "h4-l73-s12",
+            "h4-l73-s16",
+            "h4-l73-s17",
+            "h4-l73-s18",
+            "h4-l73-s19",
+            "h4-l73-s23",
+            "h4-l73-s24",
+            "h4-l73-s25",
+            "h4-l73-s26",
+            "h4-l73-s27",
+            "h4-l73-s28",
+            "h4-l73-s30",
+            "h4-l73-s31",
+            "h4-l73-s32",
+            "h4-l73-s33",
+            "h4-l73-s37",
+            "h4-l73-s38",
+            "h4-l73-s39"
+          ],
+          "practice": [
+            "h4-l73-s05",
+            "h4-l73-s06",
+            "h4-l73-s07",
+            "h4-l73-s08",
+            "h4-l73-s13",
+            "h4-l73-s14",
+            "h4-l73-s15",
+            "h4-l73-s20",
+            "h4-l73-s21",
+            "h4-l73-s22",
+            "h4-l73-s29",
+            "h4-l73-s34",
+            "h4-l73-s35",
+            "h4-l73-s36",
+            "h4-l73-s40",
+            "h4-l73-s41",
+            "h4-l73-s42",
+            "h4-l73-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l73-v01",
+            "h4-l73-v02",
+            "h4-l73-v03",
+            "h4-l73-v04",
+            "h4-l73-v05"
+          ],
+          "write": [
+            "导游|dao3 you2",
+            "江|jiang1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l73-s03",
+              "gap": 2,
+              "wrong": [
+                "性格|xing4 ge2",
+                "态度|tai4 du4"
+              ]
+            },
+            {
+              "s": "h4-l73-s12",
+              "gap": 4,
+              "wrong": [
+                "目的|mu4 di4",
+                "讨论|tao3 lun4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "调查|diao4 cha2",
+                "目的|mu4 di4",
+                "讨论|tao3 lun4"
+              ],
+              "sentences": [
+                "h4-l73-s01",
+                "h4-l73-s02",
+                "h4-l73-s03",
+                "h4-l73-s04"
+              ],
+              "practice": [
+                "h4-l73-s05",
+                "h4-l73-s06",
+                "h4-l73-s07",
+                "h4-l73-s08"
+              ],
+              "variants": [
+                "h4-l73-v01"
+              ]
+            },
+            {
+              "words": [
+                "性别|xing4 bie2",
+                "女性|nv3 xing4",
+                "男性|nan2 xing4"
+              ],
+              "sentences": [
+                "h4-l73-s09",
+                "h4-l73-s10",
+                "h4-l73-s11",
+                "h4-l73-s12"
+              ],
+              "practice": [
+                "h4-l73-s13",
+                "h4-l73-s14",
+                "h4-l73-s15"
+              ],
+              "variants": [
+                "h4-l73-v02"
+              ]
+            },
+            {
+              "words": [
+                "数字|shu4 zi4",
+                "数量|shu4 liang4",
+                "数|shu4"
+              ],
+              "sentences": [
+                "h4-l73-s16",
+                "h4-l73-s17",
+                "h4-l73-s18",
+                "h4-l73-s19"
+              ],
+              "practice": [
+                "h4-l73-s20",
+                "h4-l73-s21",
+                "h4-l73-s22"
+              ],
+              "variants": [
+                "h4-l73-v03"
+              ]
+            },
+            {
+              "words": [
+                "部分|bu4 fen5"
+              ],
+              "grammar": [
+                "h4-g453"
+              ],
+              "sentences": [
+                "h4-l73-s23",
+                "h4-l73-s24",
+                "h4-l73-s25",
+                "h4-l73-s26",
+                "h4-l73-s27",
+                "h4-l73-s28"
+              ],
+              "practice": [
+                "h4-l73-s29"
+              ]
+            },
+            {
+              "words": [
+                "实际上|shi2 ji4 shang4",
+                "各个|ge4 ge4"
+              ],
+              "sentences": [
+                "h4-l73-s30",
+                "h4-l73-s31",
+                "h4-l73-s32",
+                "h4-l73-s33"
+              ],
+              "practice": [
+                "h4-l73-s34",
+                "h4-l73-s35",
+                "h4-l73-s36"
+              ],
+              "variants": [
+                "h4-l73-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l73-s37",
+                "h4-l73-s38",
+                "h4-l73-s39"
+              ],
+              "practice": [
+                "h4-l73-s40",
+                "h4-l73-s41",
+                "h4-l73-s42",
+                "h4-l73-s43"
+              ],
+              "variants": [
+                "h4-l73-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-pc17",
+          "title": "Zum Einschlafen",
+          "goal": "Du hörst, was Haoran aus Lenas Umfrage über die Hörer erfährt, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l74",
+          "title": "Ein Referat",
+          "goal": "Du kannst ein Referat mit Tabellen und Grafiken vorbereiten, Abläufe und Methoden beschreiben und mit 就是说 erklären.",
+          "scene": "Lena muss die Ergebnisse vortragen und hat Angst davor.",
+          "kind": "neu",
+          "words": [
+            "表|biao3",
+            "图|tu2",
+            "图片|tu2 pian4",
+            "顺序|shun4 xu4",
+            "改|gai3",
+            "方式|fang1 shi4",
+            "做法|zuo4 fa3",
+            "用于|yong4 yu2",
+            "增长|zeng1 zhang3",
+            "过程|guo4 cheng2",
+            "部|bu4",
+            "杂志|za2 zhi4"
+          ],
+          "grammar": [
+            "h4-g454"
+          ],
+          "sentences": [
+            "h4-l74-s01",
+            "h4-l74-s02",
+            "h4-l74-s03",
+            "h4-l74-s04",
+            "h4-l74-s08",
+            "h4-l74-s09",
+            "h4-l74-s10",
+            "h4-l74-s11",
+            "h4-l74-s15",
+            "h4-l74-s16",
+            "h4-l74-s17",
+            "h4-l74-s18",
+            "h4-l74-s22",
+            "h4-l74-s23",
+            "h4-l74-s24",
+            "h4-l74-s25",
+            "h4-l74-s28",
+            "h4-l74-s29",
+            "h4-l74-s30",
+            "h4-l74-s31",
+            "h4-l74-s36",
+            "h4-l74-s37",
+            "h4-l74-s38"
+          ],
+          "practice": [
+            "h4-l74-s05",
+            "h4-l74-s06",
+            "h4-l74-s07",
+            "h4-l74-s12",
+            "h4-l74-s13",
+            "h4-l74-s14",
+            "h4-l74-s19",
+            "h4-l74-s20",
+            "h4-l74-s21",
+            "h4-l74-s26",
+            "h4-l74-s27",
+            "h4-l74-s32",
+            "h4-l74-s33",
+            "h4-l74-s34",
+            "h4-l74-s35",
+            "h4-l74-s39",
+            "h4-l74-s40",
+            "h4-l74-s41",
+            "h4-l74-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l74-v01",
+            "h4-l74-v02",
+            "h4-l74-v03",
+            "h4-l74-v04",
+            "h4-l74-v05"
+          ],
+          "write": [
+            "深|shen1",
+            "农村|nong2 cun1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l74-s08",
+              "gap": 8,
+              "wrong": [
+                "顺序|shun4 xu4",
+                "图片|tu2 pian4"
+              ]
+            },
+            {
+              "s": "h4-l74-s17",
+              "gap": 3,
+              "wrong": [
+                "图片|tu2 pian4",
+                "顺序|shun4 xu4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "表|biao3",
+                "图|tu2",
+                "图片|tu2 pian4"
+              ],
+              "sentences": [
+                "h4-l74-s01",
+                "h4-l74-s02",
+                "h4-l74-s03",
+                "h4-l74-s04"
+              ],
+              "practice": [
+                "h4-l74-s05",
+                "h4-l74-s06",
+                "h4-l74-s07"
+              ],
+              "variants": [
+                "h4-l74-v01"
+              ]
+            },
+            {
+              "words": [
+                "顺序|shun4 xu4",
+                "改|gai3"
+              ],
+              "sentences": [
+                "h4-l74-s08",
+                "h4-l74-s09",
+                "h4-l74-s10",
+                "h4-l74-s11"
+              ],
+              "practice": [
+                "h4-l74-s12",
+                "h4-l74-s13",
+                "h4-l74-s14"
+              ],
+              "variants": [
+                "h4-l74-v02"
+              ]
+            },
+            {
+              "words": [
+                "方式|fang1 shi4",
+                "做法|zuo4 fa3",
+                "用于|yong4 yu2"
+              ],
+              "sentences": [
+                "h4-l74-s15",
+                "h4-l74-s16",
+                "h4-l74-s17",
+                "h4-l74-s18"
+              ],
+              "practice": [
+                "h4-l74-s19",
+                "h4-l74-s20",
+                "h4-l74-s21"
+              ],
+              "variants": [
+                "h4-l74-v03"
+              ]
+            },
+            {
+              "words": [
+                "增长|zeng1 zhang3"
+              ],
+              "grammar": [
+                "h4-g454"
+              ],
+              "sentences": [
+                "h4-l74-s22",
+                "h4-l74-s23",
+                "h4-l74-s24",
+                "h4-l74-s25"
+              ],
+              "practice": [
+                "h4-l74-s26",
+                "h4-l74-s27"
+              ]
+            },
+            {
+              "words": [
+                "过程|guo4 cheng2",
+                "部|bu4",
+                "杂志|za2 zhi4"
+              ],
+              "sentences": [
+                "h4-l74-s28",
+                "h4-l74-s29",
+                "h4-l74-s30",
+                "h4-l74-s31"
+              ],
+              "practice": [
+                "h4-l74-s32",
+                "h4-l74-s33",
+                "h4-l74-s34",
+                "h4-l74-s35"
+              ],
+              "variants": [
+                "h4-l74-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l74-s36",
+                "h4-l74-s37",
+                "h4-l74-s38"
+              ],
+              "practice": [
+                "h4-l74-s39",
+                "h4-l74-s40",
+                "h4-l74-s41",
+                "h4-l74-s42"
+              ],
+              "variants": [
+                "h4-l74-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-cv17",
+          "title": "Eine Zahl falsch",
+          "goal": "Du spielst Lena und probst dein Referat vor Paul.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-tr17",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Die Professorin“, „Eine Umfrage“ und „Ein Referat“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l75",
+          "title": "Deutsch unterrichten",
+          "goal": "Du kannst über Schule, Lehrkräfte und Bildung sprechen und erzählen, wie eine erste Unterrichtsstunde läuft.",
+          "scene": "Lena gibt an einer Mittelschule Deutschunterricht.",
+          "kind": "neu",
+          "words": [
+            "教师|jiao4 shi1",
+            "教育|jiao4 yu4",
+            "成为|cheng2 wei2",
+            "普通|pu3 tong1",
+            "基本|ji1 ben3",
+            "首都|shou3 du1",
+            "内|nei4",
+            "积累|ji1 lei3",
+            "爱心|ai4 xin1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l75-s01",
+            "h4-l75-s02",
+            "h4-l75-s03",
+            "h4-l75-s04",
+            "h4-l75-s09",
+            "h4-l75-s10",
+            "h4-l75-s11",
+            "h4-l75-s12",
+            "h4-l75-s14",
+            "h4-l75-s15",
+            "h4-l75-s16",
+            "h4-l75-s17",
+            "h4-l75-s19",
+            "h4-l75-s20",
+            "h4-l75-s21",
+            "h4-l75-s22",
+            "h4-l75-s26",
+            "h4-l75-s27",
+            "h4-l75-s28",
+            "h4-l75-s37",
+            "h4-l75-s38",
+            "h4-l75-s39",
+            "h4-l75-s40"
+          ],
+          "practice": [
+            "h4-l75-s05",
+            "h4-l75-s06",
+            "h4-l75-s07",
+            "h4-l75-s08",
+            "h4-l75-s13",
+            "h4-l75-s33",
+            "h4-l75-s34",
+            "h4-l75-s18",
+            "h4-l75-s35",
+            "h4-l75-s36",
+            "h4-l75-s23",
+            "h4-l75-s24",
+            "h4-l75-s25",
+            "h4-l75-s29",
+            "h4-l75-s30",
+            "h4-l75-s31",
+            "h4-l75-s32",
+            "h4-l75-s41",
+            "h4-l75-s42",
+            "h4-l75-s43",
+            "h4-l75-s44",
+            "h4-l75-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l75-v01",
+            "h4-l75-v02",
+            "h4-l75-v03",
+            "h4-l75-v04",
+            "h4-l75-v05"
+          ],
+          "write": [
+            "连|lian2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l75-s14",
+              "gap": 8,
+              "wrong": [
+                "基本|ji1 ben3",
+                "教育|jiao4 yu4"
+              ]
+            },
+            {
+              "s": "h4-l75-s19",
+              "gap": 4,
+              "wrong": [
+                "首都|shou3 du1",
+                "成为|cheng2 wei2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "教师|jiao4 shi1",
+                "教育|jiao4 yu4",
+                "成为|cheng2 wei2"
+              ],
+              "sentences": [
+                "h4-l75-s01",
+                "h4-l75-s02",
+                "h4-l75-s03",
+                "h4-l75-s04"
+              ],
+              "practice": [
+                "h4-l75-s05",
+                "h4-l75-s06",
+                "h4-l75-s07",
+                "h4-l75-s08"
+              ],
+              "variants": [
+                "h4-l75-v01"
+              ]
+            },
+            {
+              "words": [
+                "普通|pu3 tong1",
+                "基本|ji1 ben3"
+              ],
+              "sentences": [
+                "h4-l75-s09",
+                "h4-l75-s10",
+                "h4-l75-s11",
+                "h4-l75-s12"
+              ],
+              "practice": [
+                "h4-l75-s13",
+                "h4-l75-s33",
+                "h4-l75-s34"
+              ],
+              "variants": [
+                "h4-l75-v02"
+              ]
+            },
+            {
+              "words": [
+                "首都|shou3 du1",
+                "内|nei4"
+              ],
+              "sentences": [
+                "h4-l75-s14",
+                "h4-l75-s15",
+                "h4-l75-s16",
+                "h4-l75-s17"
+              ],
+              "practice": [
+                "h4-l75-s18",
+                "h4-l75-s35",
+                "h4-l75-s36"
+              ],
+              "variants": [
+                "h4-l75-v03"
+              ]
+            },
+            {
+              "words": [
+                "积累|ji1 lei3",
+                "爱心|ai4 xin1"
+              ],
+              "sentences": [
+                "h4-l75-s19",
+                "h4-l75-s20",
+                "h4-l75-s21",
+                "h4-l75-s22"
+              ],
+              "practice": [
+                "h4-l75-s23",
+                "h4-l75-s24",
+                "h4-l75-s25"
+              ],
+              "variants": [
+                "h4-l75-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l75-s26",
+                "h4-l75-s27",
+                "h4-l75-s28"
+              ],
+              "practice": [
+                "h4-l75-s29",
+                "h4-l75-s30",
+                "h4-l75-s31",
+                "h4-l75-s32"
+              ],
+              "variants": [
+                "h4-l75-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l75-s37",
+                "h4-l75-s38",
+                "h4-l75-s39",
+                "h4-l75-s40"
+              ],
+              "practice": [
+                "h4-l75-s41",
+                "h4-l75-s42",
+                "h4-l75-s43",
+                "h4-l75-s44",
+                "h4-l75-s45"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-st17",
+          "title": "Nur auf Deutsch",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-t17",
+          "title": "Test: Master und Deutschunterricht",
+          "goal": "Du zeigst, dass du über Forschung, Umfragen, Referate und Unterricht sprechen und 对于, 不是 …，而是 … und 就是说 verwenden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l72-s01",
+            "h4-l72-s09",
+            "h4-l72-s17",
+            "h4-l72-s19",
+            "h4-l72-s23",
+            "h4-l72-s25",
+            "h4-l72-s33",
+            "h4-l72-s34",
+            "h4-l73-s02",
+            "h4-l73-s03",
+            "h4-l73-s10",
+            "h4-l73-s17",
+            "h4-l73-s25",
+            "h4-l73-s26",
+            "h4-l73-s30",
+            "h4-l74-s02",
+            "h4-l74-s09",
+            "h4-l74-s11",
+            "h4-l74-s15",
+            "h4-l74-s17",
+            "h4-l74-s23",
+            "h4-l74-s29",
+            "h4-l75-s02",
+            "h4-l75-s04",
+            "h4-l75-s10",
+            "h4-l75-s14",
+            "h4-l75-s16",
+            "h4-l75-s19",
+            "h4-l75-s20",
+            "h4-l75-s28"
+          ],
+          "write": [
+            "省|sheng3",
+            "大巴|da4 ba1",
+            "导游|dao3 you2",
+            "江|jiang1",
+            "深|shen1",
+            "农村|nong2 cun1",
+            "连|lian2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l72-s01",
+                "h4-l72-s09",
+                "h4-l72-s17",
+                "h4-l72-s19",
+                "h4-l72-s23",
+                "h4-l72-s25",
+                "h4-l72-s33",
+                "h4-l72-s34"
+              ]
+            },
+            {
+              "review": [
+                "h4-l73-s02",
+                "h4-l73-s03",
+                "h4-l73-s10",
+                "h4-l73-s17",
+                "h4-l73-s25",
+                "h4-l73-s26",
+                "h4-l73-s30",
+                "h4-l74-s02"
+              ]
+            },
+            {
+              "review": [
+                "h4-l74-s09",
+                "h4-l74-s11",
+                "h4-l74-s15",
+                "h4-l74-s17",
+                "h4-l74-s23",
+                "h4-l74-s29",
+                "h4-l75-s02",
+                "h4-l75-s04"
+              ]
+            },
+            {
+              "review": [
+                "h4-l75-s10",
+                "h4-l75-s14",
+                "h4-l75-s16",
+                "h4-l75-s19",
+                "h4-l75-s20",
+                "h4-l75-s28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-pc17-zeichen",
+          "after": "h4-pc17"
+        },
+        {
+          "id": "h4-u17-zeichen",
+          "after": "h4-st17"
+        }
+      ]
     }
   ]
 }

@@ -8677,6 +8677,535 @@
       }
     },
     {
+      "id": "h4-st17",
+      "title": "Nur auf Deutsch",
+      "scene": "Lena gibt ihre erste Deutschstunde an der Mittelschule.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st17-01",
+          "zh": "第一次上课，教室里有十五个学生，大家都很安静。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "上课|shang4 ke4",
+            "教室|jiao4 shi4",
+            "里|li3",
+            "有|you3",
+            "十|shi2",
+            "五|wu3",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "大家|da4 jia1",
+            "都|dou1",
+            "很|hen3",
+            "安静|an1 jing4"
+          ],
+          "spoken": "di4/yi1/ci4/shang4 ke4 , jiao4 shi4/li5/you3/shi2/wu3/ge5/xue2 sheng1 , da4 jia1/dou1/hen3/an1 jing4 .",
+          "de": "In der ersten Stunde sitzen fünfzehn Schüler im Klassenzimmer, alle ganz still.",
+          "lit": "Beim ersten Unterricht sind im Klassenzimmer fünfzehn Schüler, alle sind sehr ruhig."
+        },
+        {
+          "id": "h4-st17-02",
+          "zh": "丽娜用德语跟他们打招呼，可是没有人敢回答。",
+          "words": [
+            "丽娜|li4 na4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "跟|gen1",
+            "他们|ta1 men5",
+            "打招呼|da3 zhao1 hu5",
+            "可是|ke3 shi4",
+            "没有|mei2 you3",
+            "人|ren2",
+            "敢|gan3",
+            "回答|hui2 da2"
+          ],
+          "spoken": "li4 na4/yong4/de2 yu3/gen1/ta1 men5/da3 zhao1 hu5 , ke3 shi4/mei2 you3/ren2/gan3/hui2 da2 .",
+          "de": "Lena begrüßt sie auf Deutsch, aber keiner traut sich zu antworten.",
+          "lit": "Lena grüßt sie auf Deutsch, aber niemand traut sich zu antworten."
+        },
+        {
+          "id": "h4-st17-03",
+          "zh": "这时候，一个女生站了起来。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "一|yi1",
+            "个|ge4",
+            "女生|nv3 sheng1",
+            "站|zhan4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "zhe4/shi2 hou5 , yi2/ge5/nv3 sheng1/zhan4/le5/qi3 lai5 .",
+          "de": "Da steht ein Mädchen auf.",
+          "lit": "In diesem Moment ist ein Mädchen aufgestanden."
+        },
+        {
+          "id": "h4-st17-04",
+          "zh": "她问丽娜，是不是欣怡和浩然的节目里常常说的那个丽娜。",
+          "words": [
+            "她|ta1",
+            "问|wen4",
+            "丽娜|li4 na4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "节目|jie2 mu4",
+            "里|li3",
+            "常常|chang2 chang2",
+            "说|shuo1",
+            "的|de5",
+            "那个|na4 ge5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "ta1/wen4/li4 na4 , shi4/bu5/shi4/xin1 yi2/he2/hao4 ran2/de5/jie2 mu4/li3/chang2 chang2/shuo1/de5/na4 ge5/li4 na4 .",
+          "de": "Sie fragt Lena, ob sie die Lena ist, von der Xinyi und Haoran in ihrer Sendung so oft erzählen.",
+          "lit": "Sie fragt Lena, ob sie die Lena ist, über die in Xinyis und Haorans Sendung oft gesprochen wird."
+        },
+        {
+          "id": "h4-st17-05",
+          "para": true,
+          "zh": "丽娜说是，教室里马上就不安静了。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "是|shi4",
+            "教室|jiao4 shi4",
+            "里|li3",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "不|bu4",
+            "安静|an1 jing4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/shuo1/shi4 , jiao4 shi4/li5/ma3 shang4/jiu4/bu4/an1 jing4/le5 .",
+          "de": "Lena sagt ja, und sofort ist es mit der Ruhe vorbei.",
+          "lit": "Lena sagt ja, im Klassenzimmer ist es sofort nicht mehr ruhig."
+        },
+        {
+          "id": "h4-st17-06",
+          "zh": "大家都想知道一件事：浩然有没有女朋友？",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "浩然|hao4 ran2",
+            "有|you3",
+            "没有|mei2 you3",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "da4 jia1/dou1/xiang3/zhi1 dao4/yi2/jian4/shi4 : hao4 ran2/you3/mei2 you2/nv3 peng2 you5 ?",
+          "de": "Alle wollen nur eines wissen: Hat Haoran eine Freundin?",
+          "lit": "Alle wollen eine Sache wissen: Hat Haoran eine feste Freundin oder nicht?"
+        },
+        {
+          "id": "h4-st17-07",
+          "zh": "丽娜笑了。她说，用汉语问的问题，她不回答，只回答用德语问的。",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "用|yong4",
+            "汉语|han4 yu3",
+            "问|wen4",
+            "的|de5",
+            "问题|wen4 ti2",
+            "她|ta1",
+            "不|bu4",
+            "回答|hui2 da2",
+            "只|zhi3",
+            "回答|hui2 da2",
+            "用|yong4",
+            "德语|de2 yu3",
+            "问|wen4",
+            "的|de5"
+          ],
+          "spoken": "li4 na4/xiao4/le5 . ta1/shuo1 , yong4/han4 yu3/wen4/de5/wen4 ti2 , ta1/bu4/hui2 da2 , zhi3/hui2 da2/yong4/de2 yu3/wen4/de5 .",
+          "de": "Lena lacht. Fragen auf Chinesisch beantworte sie nicht, sagt sie, nur Fragen auf Deutsch.",
+          "lit": "Lena hat gelacht. Sie sagt, Fragen, die auf Chinesisch gestellt werden, beantwortet sie nicht, sie beantwortet nur die auf Deutsch gestellten."
+        },
+        {
+          "id": "h4-st17-08",
+          "zh": "她把这个问题用德语写在了黑板上。",
+          "words": [
+            "她|ta1",
+            "把|ba3",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "用|yong4",
+            "德语|de2 yu3",
+            "写|xie3",
+            "在|zai4",
+            "了|le5",
+            "黑板|hei1 ban3",
+            "上|shang4"
+          ],
+          "spoken": "ta1/ba3/zhe4 ge5/wen4 ti2/yong4/de2 yu2/xie3/zai4/le5/hei1 ban3/shang4 .",
+          "de": "Sie schreibt die Frage auf Deutsch an die Tafel.",
+          "lit": "Sie hat diese Frage auf Deutsch an die Tafel geschrieben."
+        },
+        {
+          "id": "h4-st17-09",
+          "para": true,
+          "zh": "学生们一遍一遍地读，一会儿以后，大家都会用德语问了。",
+          "words": [
+            "学生|xue2 sheng1",
+            "们|men5",
+            "一|yi1",
+            "遍|bian4",
+            "一|yi1",
+            "遍|bian4",
+            "地|de5",
+            "读|du2",
+            "一会儿|yi2 hui4 r5",
+            "以后|yi3 hou4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "会|hui4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "问|wen4",
+            "了|le5"
+          ],
+          "spoken": "xue2 sheng1/men5/yi2/bian4/yi2/bian4/de5/du2 , yi2 hui4 r5/yi3 hou4 , da4 jia1/dou1/hui4/yong4/de2 yu3/wen4/le5 .",
+          "de": "Die Schüler lesen sie immer wieder vor, und schon bald können alle sie auf Deutsch stellen.",
+          "lit": "Die Schüler lesen Mal um Mal, nach einer Weile können alle auf Deutsch fragen."
+        },
+        {
+          "id": "h4-st17-10",
+          "zh": "连最害羞的男生都问了两次。",
+          "words": [
+            "连|lian2",
+            "最|zui4",
+            "害羞|hai4 xiu1",
+            "的|de5",
+            "男生|nan2 sheng1",
+            "都|dou1",
+            "问|wen4",
+            "了|le5",
+            "两|liang3",
+            "次|ci4"
+          ],
+          "spoken": "lian2/zui4/hai4 xiu1/de5/nan2 sheng1/dou1/wen4/le5/liang3/ci4 .",
+          "de": "Sogar der schüchternste Junge fragt zweimal.",
+          "lit": "Sogar der schüchternste Junge hat zweimal gefragt."
+        },
+        {
+          "id": "h4-st17-11",
+          "zh": "可是丽娜还是没有告诉他们。",
+          "words": [
+            "可是|ke3 shi4",
+            "丽娜|li4 na4",
+            "还是|hai2 shi5",
+            "没有|mei2 you3",
+            "告诉|gao4 su5",
+            "他们|ta1 men5"
+          ],
+          "spoken": "ke3 shi4/li4 na4/hai2 shi5/mei2 you3/gao4 su5/ta1 men5 .",
+          "de": "Aber Lena verrät es trotzdem nicht.",
+          "lit": "Aber Lena hat es ihnen trotzdem nicht gesagt."
+        },
+        {
+          "id": "h4-st17-12",
+          "zh": "她说，答案下个星期三告诉大家，也用德语。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "答案|da2 an4",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "也|ye3",
+            "用|yong4",
+            "德语|de2 yu3"
+          ],
+          "spoken": "ta1/shuo1 , da2 an4/xia4/ge5/xing1 qi1/san1/gao4 su5/da4 jia1 , ye3/yong4/de2 yu3 .",
+          "de": "Die Antwort gebe es nächsten Mittwoch, sagt sie, natürlich auch auf Deutsch.",
+          "lit": "Sie sagt, die Antwort sagt sie allen nächsten Mittwoch, auch auf Deutsch."
+        },
+        {
+          "id": "h4-st17-13",
+          "para": true,
+          "zh": "那天晚上，欣怡和浩然的播客收到了几条德语消息。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "播客|bo1 ke4",
+            "收到|shou1 dao4",
+            "了|le5",
+            "几|ji3",
+            "条|tiao2",
+            "德语|de2 yu3",
+            "消息|xiao1 xi5"
+          ],
+          "spoken": "na4/tian1/wan3 shang5 , xin1 yi2/he2/hao4 ran2/de5/bo1 ke4/shou1 dao4/le5/ji3/tiao2/de2 yu3/xiao1 xi5 .",
+          "de": "Am selben Abend bekommt der Podcast von Xinyi und Haoran ein paar Nachrichten auf Deutsch.",
+          "lit": "An jenem Abend hat Xinyis und Haorans Podcast einige deutsche Nachrichten bekommen."
+        },
+        {
+          "id": "h4-st17-14",
+          "zh": "每一条都只问了一个问题：浩然有没有女朋友？",
+          "words": [
+            "每|mei3",
+            "一|yi1",
+            "条|tiao2",
+            "都|dou1",
+            "只|zhi3",
+            "问|wen4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "浩然|hao4 ran2",
+            "有|you3",
+            "没有|mei2 you3",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "mei3/yi4/tiao2/dou1/zhi3/wen4/le5/yi2/ge5/wen4 ti2 : hao4 ran2/you3/mei2 you2/nv3 peng2 you5 ?",
+          "de": "In jeder steht nur eine Frage: Hat Haoran eine Freundin?",
+          "lit": "Jede hat nur eine Frage gefragt: Hat Haoran eine feste Freundin oder nicht?"
+        },
+        {
+          "id": "h4-st17-15",
+          "zh": "欣怡很高兴，节目又多了几个学德语的听众。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "节目|jie2 mu4",
+            "又|you4",
+            "多|duo1",
+            "了|le5",
+            "几|ji3",
+            "个|ge4",
+            "学|xue2",
+            "德语|de2 yu3",
+            "的|de5",
+            "听众|ting1 zhong4"
+          ],
+          "spoken": "xin1 yi2/hen3/gao1 xing4 , jie2 mu4/you4/duo1/le5/ji3/ge5/xue2/de2 yu3/de5/ting1 zhong4 .",
+          "de": "Xinyi freut sich: Die Sendung hat schon wieder ein paar Hörer mehr, die Deutsch lernen.",
+          "lit": "Xinyi ist sehr froh, die Sendung hat wieder einige Zuhörer mehr, die Deutsch lernen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Schüler sind in der ersten Stunde da?",
+          "options": [
+            "fünfzehn",
+            "zwölf",
+            "fünf"
+          ],
+          "answer": 0,
+          "at": "h4-st17-01"
+        },
+        {
+          "q": "Was passiert, als Lena die Schüler auf Deutsch begrüßt?",
+          "options": [
+            "Keiner traut sich zu antworten.",
+            "Alle antworten auf Deutsch.",
+            "Alle lachen."
+          ],
+          "answer": 0,
+          "at": "h4-st17-02"
+        },
+        {
+          "type": "zh",
+          "at": "h4-st17-04",
+          "q": {
+            "id": "h4-st17-q1",
+            "zh": "那个女生问了丽娜什么？",
+            "words": [
+              "那个|na4 ge5",
+              "女生|nv3 sheng1",
+              "问|wen4",
+              "了|le5",
+              "丽娜|li4 na4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "na4 ge5/nv3 sheng1/wen4/le5/li4 na4/shen2 me5 ?",
+            "de": "Was fragt das Mädchen Lena?"
+          },
+          "options": [
+            {
+              "id": "h4-st17-q1a",
+              "zh": "她是不是节目里说的那个丽娜。",
+              "words": [
+                "她|ta1",
+                "是|shi4",
+                "不|bu4",
+                "是|shi4",
+                "节目|jie2 mu4",
+                "里|li3",
+                "说|shuo1",
+                "的|de5",
+                "那个|na4 ge5",
+                "丽娜|li4 na4"
+              ],
+              "spoken": "ta1/shi4/bu5/shi4/jie2 mu4/li3/shuo1/de5/na4 ge5/li4 na4 .",
+              "de": "Ob sie die Lena aus der Sendung ist."
+            },
+            {
+              "id": "h4-st17-q1b",
+              "zh": "她是哪国人。",
+              "words": [
+                "她|ta1",
+                "是|shi4",
+                "哪|na3",
+                "国|guo2",
+                "人|ren2"
+              ],
+              "spoken": "ta1/shi4/na3/guo2/ren2 .",
+              "de": "Woher sie kommt."
+            },
+            {
+              "id": "h4-st17-q1c",
+              "zh": "她有没有男朋友。",
+              "words": [
+                "她|ta1",
+                "有|you3",
+                "没有|mei2 you3",
+                "男朋友|nan2 peng2 you5"
+              ],
+              "spoken": "ta1/you3/mei2 you3/nan2 peng2 you5 .",
+              "de": "Ob sie einen Freund hat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was wollen danach alle wissen?",
+          "options": [
+            "ob Haoran eine Freundin hat",
+            "wie alt Xinyi ist",
+            "wo Lena wohnt"
+          ],
+          "answer": 0,
+          "at": "h4-st17-06"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st17-06",
+            "h4-st17-07",
+            "h4-st17-08"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h4-st17-10",
+          "gap": 2,
+          "wrong": [
+            "首都|shou3 du1",
+            "积累|ji1 lei3"
+          ]
+        },
+        {
+          "q": "Wann bekommen die Schüler die Antwort?",
+          "options": [
+            "nächsten Mittwoch",
+            "am nächsten Tag",
+            "gleich nach der Stunde"
+          ],
+          "answer": 0,
+          "at": "h4-st17-12"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st17-13",
+          "at": "h4-st17-15",
+          "q": {
+            "id": "h4-st17-q2",
+            "zh": "那天晚上，播客收到了什么？",
+            "words": [
+              "那|na4",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "播客|bo1 ke4",
+              "收到|shou1 dao4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "na4/tian1/wan3 shang5 , bo1 ke4/shou1 dao4/le5/shen2 me5 ?",
+            "de": "Was bekommt der Podcast an diesem Abend?"
+          },
+          "options": [
+            {
+              "id": "h4-st17-q2a",
+              "zh": "几条德语消息。",
+              "words": [
+                "几|ji3",
+                "条|tiao2",
+                "德语|de2 yu3",
+                "消息|xiao1 xi5"
+              ],
+              "spoken": "ji3/tiao2/de2 yu3/xiao1 xi5 .",
+              "de": "Ein paar Nachrichten auf Deutsch."
+            },
+            {
+              "id": "h4-st17-q2b",
+              "zh": "一封汉语信。",
+              "words": [
+                "一|yi1",
+                "封|feng1",
+                "汉语|han4 yu3",
+                "信|xin4"
+              ],
+              "spoken": "yi4/feng1/han4 yu3/xin4 .",
+              "de": "Einen Brief auf Chinesisch."
+            },
+            {
+              "id": "h4-st17-q2c",
+              "zh": "十五张照片。",
+              "words": [
+                "十|shi2",
+                "五|wu3",
+                "张|zhang1",
+                "照片|zhao4 pian4"
+              ],
+              "spoken": "shi2/wu3/zhang1/zhao4 pian4 .",
+              "de": "Fünfzehn Fotos."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "害羞|hai4 xiu1",
+            "安静|an1 jing4",
+            "黑板|hei1 ban3",
+            "答案|da2 an4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",
