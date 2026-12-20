@@ -30,11 +30,43 @@ export function shuffle<T>(a: T[], rand: () => number = Math.random): T[] {
 }
 
 /**
+ * Höchstens so viele Karten derselben Abfrageart am Stück, solange eine andere Art dran sein darf. Ohne diese Grenze
+ * kamen in der Wiederholung erst alle Schreib-Karten und dann alle Töne nacheinander (orderSession reiht die Karten
+ * eines Wortes reihum, und fast jedes Wort hat Schreiben plus eine weitere Art).
+ */
+export const MAX_TYPE_RUN = 2
+
+/** Abfrageart einer Karte; Kennenlern-Karten zählen als eigene Art */
+const typeOf = (it: SessionItem): string => (it.kind === 'quiz' ? it.type : 'learn')
+
+/**
+ * Welche der freien Karten (`free`: Stellen in `rest`, jede darf nach dem Wortabstand jetzt kommen) als Nächstes?
+ * Die Abfrageart, von der noch am meisten offen ist (`left`), damit sich keine am Ende staut; dieselbe Art wie die
+ * letzten MAX_TYPE_RUN Karten nur, wenn es keine andere gibt. Innerhalb einer Art gilt die Reihenfolge der
+ * Warteschlange, also die Fälligkeit. Kennenlern-Karten rücken dabei nie nach hinten: Steht eine vor der gewählten
+ * Karte, kommt sie zuerst, so bleiben neue Wörter über die Runde verteilt.
+ */
+function pickVaried(rest: readonly SessionItem[], free: readonly number[], played: readonly SessionItem[], left: ReadonlyMap<string, number>): number {
+  const runType = played.length >= MAX_TYPE_RUN ? typeOf(played[played.length - 1]) : undefined
+  const blocked =
+    runType !== undefined && played.slice(-MAX_TYPE_RUN).every((it) => typeOf(it) === runType) ? runType : undefined
+  const quizzes = free.filter((i) => rest[i].kind === 'quiz')
+  const allowed = quizzes.filter((i) => typeOf(rest[i]) !== blocked)
+  const pool = allowed.length ? allowed : quizzes.length ? quizzes : free
+  let best = pool[0]
+  for (const i of pool) if ((left.get(typeOf(rest[i])) ?? 0) > (left.get(typeOf(rest[best])) ?? 0)) best = i
+  const learn = free.find((i) => rest[i].kind === 'learn')
+  return learn !== undefined && learn < best ? learn : best
+}
+
+/**
  * Karten so anordnen, dass Karten zum selben Wort mindestens `gap` andere Karten Abstand haben.
- * `queue` ist nach Vorrang sortiert. An jeder Stelle kommt die erste Karte dran, deren Wort lange genug
- * nicht dran war – außer ein Wort hat so viele offene Karten, dass sie sonst nicht mehr mit Abstand
+ * `queue` ist nach Vorrang sortiert. An jeder Stelle kommt eine Karte dran, deren Wort lange genug nicht dran war
+ * (welche, entscheidet pickVaried) – außer ein Wort hat so viele offene Karten, dass sie sonst nicht mehr mit Abstand
  * in den Rest passen (meist gegen Ende): dann dieses. Passt gar keine, die Karte, deren Wort am längsten her ist.
  * Abfragen zu einem neuen Wort kommen erst nach seiner Kennenlern-Karte.
+ * pickVaried sorgt dabei für Abwechslung bei den Abfragearten. Das ändert nur die Reihenfolge in der Runde, nicht,
+ * welche Karten dabei sind oder wann sie wieder fällig werden.
  * `recent`: zuletzt gespielte Karten (älteste zuerst), damit der Abstand auch über den Anfang hinweg gilt.
  */
 export function interleave(queue: SessionItem[], gap = MIN_GAP, recent: SessionItem[] = [], urgentAt = URGENT_SLACK): SessionItem[] {
@@ -45,9 +77,13 @@ export function interleave(queue: SessionItem[], gap = MIN_GAP, recent: SessionI
   const open = new Map<string, number>()
   for (const it of rest) open.set(spreadKey(it), (open.get(spreadKey(it)) ?? 0) + 1)
   const learnFirst = new Set(queue.filter((it) => it.kind === 'learn').map((it) => readingKey(it.word)))
+  const left = new Map<string, number>()
+  for (const it of rest) left.set(typeOf(it), (left.get(typeOf(it)) ?? 0) + 1)
+  const played = [...recent]
   while (rest.length) {
     const pos = out.length
-    let pick = -1
+    const free: number[] = []
+    const seen = new Set<string>()
     let urgent = -1
     let urgentSlack = Infinity
     let oldest = -1
@@ -56,9 +92,12 @@ export function interleave(queue: SessionItem[], gap = MIN_GAP, recent: SessionI
       const it = rest[i]
       if (it.kind === 'quiz' && learnFirst.has(readingKey(it.word))) continue
       const k = spreadKey(it)
+      // je Wort nur seine vorderste Karte: Schreiben bleibt vor den Abfragen, die das Zeichen zeigen (orderSession)
+      if (seen.has(k)) continue
+      seen.add(k)
       const at = last.get(k) ?? -Infinity
       if (pos - at - 1 >= gap) {
-        if (pick < 0) pick = i
+        free.push(i)
         // Platz, den die offenen Karten dieses Wortes mit Abstand brauchen, gegen den Platz, der noch übrig ist
         const slack = rest.length - ((open.get(k)! - 1) * (gap + 1) + 1)
         if (slack < urgentSlack) {
@@ -71,14 +110,85 @@ export function interleave(queue: SessionItem[], gap = MIN_GAP, recent: SessionI
       }
     }
     // Es gibt immer eine Kandidatin: die Kennenlern-Karte eines wartenden neuen Wortes ist nie gesperrt
-    const chosen = urgent >= 0 && urgentSlack <= urgentAt ? urgent : pick >= 0 ? pick : oldest
+    const chosen = urgent >= 0 && urgentSlack <= urgentAt ? urgent : free.length ? pickVaried(rest, free, played, left) : oldest
     const [it] = rest.splice(chosen, 1)
     out.push(it)
+    played.push(it)
+    left.set(typeOf(it), left.get(typeOf(it))! - 1)
     last.set(spreadKey(it), pos)
     open.set(spreadKey(it), open.get(spreadKey(it))! - 1)
     if (it.kind === 'learn') learnFirst.delete(readingKey(it.word))
   }
-  return out
+  return varyTypes(out, gap, recent)
+}
+
+/** So weit (Stellen) tauscht varyTypes höchstens eine Karte: Die Runde bleibt ungefähr in der Reihenfolge der Fälligkeit */
+export const VARY_REACH = 10
+
+/** Karten über MAX_TYPE_RUN hinaus in Folgen gleicher Abfrageart, gezählt in seq[from..to] samt der Folgen, die dort hineinreichen */
+function runExcess(seq: readonly SessionItem[], from: number, to: number): number {
+  let a = Math.max(0, from)
+  while (a > 0 && typeOf(seq[a - 1]) === typeOf(seq[a])) a--
+  let b = Math.min(seq.length - 1, to)
+  while (b < seq.length - 1 && typeOf(seq[b + 1]) === typeOf(seq[b])) b++
+  let excess = 0
+  for (let i = a; i <= b; ) {
+    let j = i
+    while (j < b && typeOf(seq[j + 1]) === typeOf(seq[i])) j++
+    excess += Math.max(0, j - i + 1 - MAX_TYPE_RUN)
+    i = j + 1
+  }
+  return excess
+}
+
+/** kleinster Abstand (andere Karten dazwischen) der Karte an Stelle i zur nächsten Karte zum selben Wort davor und danach */
+function nearest(seq: readonly SessionItem[], i: number): number {
+  const k = spreadKey(seq[i])
+  let d = Infinity
+  for (let j = i - 1; j >= 0 && i - j - 1 < d; j--) if (spreadKey(seq[j]) === k) d = i - j - 1
+  for (let j = i + 1; j < seq.length && j - i - 1 < d; j++) if (spreadKey(seq[j]) === k) d = j - i - 1
+  return d
+}
+
+/**
+ * Lange Folgen derselben Abfrageart aufbrechen, die interleave nicht vermeiden konnte (der Wortabstand hat dort
+ * Vorrang): Karten zweier Wörter tauschen die Plätze, wenn das die Folgen kürzer macht. Getauscht wird nur, was
+ * höchstens VARY_REACH Stellen auseinander liegt, die Reihenfolge der Karten eines Wortes bleibt (Kennenlernen zuerst,
+ * Schreiben vor den anderen Arten), und kein Wort rückt näher an seine anderen Karten, als `gap` erlaubt (oder als es
+ * vorher schon stand). `recent` steht fest davor und zählt mit.
+ */
+function varyTypes(items: SessionItem[], gap: number, recent: readonly SessionItem[]): SessionItem[] {
+  const seq = [...recent, ...items]
+  const start = recent.length
+  const between = (key: string, i: number, j: number) => seq.slice(i + 1, j).some((x) => spreadKey(x) === key)
+  for (let guard = seq.length * 4; guard > 0; guard--) {
+    let best: [number, number] | undefined
+    let bestGain = 0
+    for (let i = start; i < seq.length; i++) {
+      if (runExcess(seq, i, i) === 0) continue
+      for (let j = Math.max(start, i - VARY_REACH); j <= Math.min(seq.length - 1, i + VARY_REACH); j++) {
+        const [a, b] = j < i ? [j, i] : [i, j]
+        const ka = spreadKey(seq[a])
+        const kb = spreadKey(seq[b])
+        if (a === b || ka === kb || typeOf(seq[a]) === typeOf(seq[b]) || between(ka, a, b) || between(kb, a, b)) continue
+        const before = runExcess(seq, a - 1, b + 1)
+        const da = nearest(seq, a)
+        const db = nearest(seq, b)
+        ;[seq[a], seq[b]] = [seq[b], seq[a]]
+        const gain = before - runExcess(seq, a - 1, b + 1)
+        const ok = nearest(seq, a) >= Math.min(gap, db) && nearest(seq, b) >= Math.min(gap, da)
+        ;[seq[a], seq[b]] = [seq[b], seq[a]]
+        if (ok && gain > bestGain) {
+          bestGain = gain
+          best = [a, b]
+        }
+      }
+    }
+    if (!best) break
+    const [a, b] = best
+    ;[seq[a], seq[b]] = [seq[b], seq[a]]
+  }
+  return seq.slice(start)
 }
 
 

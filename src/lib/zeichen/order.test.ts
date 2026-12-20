@@ -4,6 +4,7 @@ import type { Word } from '../types'
 import {
   dropSecond,
   interleave,
+  MAX_TYPE_RUN,
   MIN_GAP,
   mixCards,
   orderPathRound,
@@ -130,6 +131,86 @@ describe('orderSession', () => {
     expect(orderSession(small, [], makeRng(1), PORTION)).toHaveLength(6)
     const big: DueCard[] = TYPES.map((t) => ({ item: quiz(many[0], t), at: 0 }))
     expect(orderSession(big, [], makeRng(1), 3)).toHaveLength(4)
+  })
+})
+
+/** längste Folge von Karten derselben Abfrageart (Kennenlernen als eigene Art) */
+function longestRun(items: SessionItem[]): number {
+  const t = (it: SessionItem) => (it.kind === 'quiz' ? it.type : 'learn')
+  let max = 0
+  let run = 0
+  items.forEach((it, i) => {
+    run = i > 0 && t(items[i - 1]) === t(it) ? run + 1 : 1
+    max = Math.max(max, run)
+  })
+  return max
+}
+
+describe('Abwechslung der Abfragearten (interleave, orderSession)', () => {
+  // je Wort Schreiben plus eine weitere Art, meist Töne
+  const words = Array.from({ length: 30 }, (_, i) => w(String.fromCodePoint(0x4e00 + i)))
+  const due = (rng: () => number): DueCard[] =>
+    words.flatMap((x, i) => {
+      const other: QuizType = rng() < 0.7 ? 'tone' : 'meaning'
+      return [
+        { item: quiz(x, 'write'), at: i },
+        { item: quiz(x, other), at: i },
+      ]
+    })
+  const fresh = [0, 1, 2].map((i) => ({ word: w(String.fromCodePoint(0x5000 + i)), types: ['write'] as QuizType[] }))
+
+  it('keine langen Folgen derselben Art mehr (früher erst alle Schreib-Karten, dann alle Töne)', () => {
+    // gemischt wie im Alltag: Schreiben und Töne, nur Töne, nur Bedeutung, nur Schreiben fällig
+    const mixed = (rng: () => number): DueCard[] =>
+      words.flatMap((x, i) => {
+        const r = rng()
+        const types: QuizType[] = r < 0.4 ? ['write', 'tone'] : r < 0.7 ? ['tone'] : r < 0.85 ? ['meaning'] : ['write']
+        return types.map((t) => ({ item: quiz(x, t), at: i + rng() }))
+      })
+    // vorher: meist 5 bis 7 gleiche am Stück, bis zu 13
+    const runs = Array.from({ length: 100 }, (_, seed) =>
+      longestRun(orderSession(mixed(makeRng(seed)), seed % 2 ? fresh : [], makeRng(seed), PORTION)),
+    )
+    expect(runs.filter((n) => n <= 3).length).toBeGreaterThanOrEqual(90)
+    expect(Math.max(...runs)).toBeLessThanOrEqual(7)
+    for (let seed = 1; seed <= 20; seed++) {
+      // jedes Wort mit Schreiben: Die ersten fünf sind zwangsläufig Schreiben (Wortabstand), danach wechselt es
+      expect(longestRun(orderSession(due(makeRng(seed)), fresh, makeRng(seed), PORTION))).toBeLessThanOrEqual(5)
+      expect(longestRun(orderSession(due(makeRng(seed)), fresh, makeRng(seed)))).toBeLessThanOrEqual(6)
+    }
+  })
+
+  it('ändert nur die Reihenfolge: dieselben Karten, Wortabstand, Kennenlernen bzw. Schreiben zuerst', () => {
+    const id = (it: SessionItem) => `${it.word.s}|${it.kind === 'quiz' ? it.type : 'learn'}`
+    for (let seed = 1; seed <= 20; seed++) {
+      const d = due(makeRng(seed))
+      const out = orderSession(d, fresh, makeRng(seed))
+      const expected: SessionItem[] = [...d.map((x) => x.item), ...fresh.flatMap((f): SessionItem[] => [{ kind: 'learn', word: f.word }, quiz(f.word, 'write')])]
+      expect(out.map(id).sort()).toEqual(expected.map(id).sort())
+      expect(minGap(out)).toBeGreaterThanOrEqual(MIN_GAP)
+      for (const x of [...words, ...fresh.map((f) => f.word)]) {
+        const first = out.find((it) => it.word.s === x.s)!
+        expect(first.kind === 'learn' || first.type === 'write').toBe(true)
+      }
+    }
+  })
+
+  it('bleibt ungefähr bei der Fälligkeit: das am längsten fällige Wort kommt unter den ersten Karten', () => {
+    const out = orderSession(due(makeRng(3)), [], makeRng(3))
+    expect(out.findIndex((it) => it.word.s === words[0].s)).toBeLessThan(MIN_GAP)
+  })
+
+  it('beachtet die zuletzt gespielten Karten (Nochmal)', () => {
+    const tones = words.slice(0, 8).map((x) => quiz(x, 'tone'))
+    const writes = words.slice(8, 16).map((x) => quiz(x, 'write'))
+    const recent = words.slice(20, 20 + MAX_TYPE_RUN).map((x) => quiz(x, 'tone'))
+    const out = interleave([...tones, ...writes], MIN_GAP, recent)
+    expect(longestRun([...recent, ...out])).toBeLessThanOrEqual(MAX_TYPE_RUN)
+  })
+
+  it('nur eine Art fällig: bleibt, wie es ist', () => {
+    const only = words.slice(0, 10).map((x) => quiz(x, 'tone'))
+    expect(interleave(only).map((it) => it.word.s)).toEqual(only.map((it) => it.word.s))
   })
 })
 
