@@ -34,6 +34,8 @@ export const ICONS = {
   shieldEmpty: 'M12 3 5 5.8v5.5c0 4.3 3 8 7 9.2 4-1.2 7-4.9 7-9.2V5.8L12 3Z',
   shieldAlert: 'M12 3 5 5.8v5.5c0 4.3 3 8 7 9.2 4-1.2 7-4.9 7-9.2V5.8L12 3ZM12 8.5v4M12 15.8v.1',
   upload: 'M12 15.5V4M7.5 8.5 12 4l4.5 4.5M4.5 15v3.5A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5V15',
+  // QR-Code: drei Eckquadrate und ein paar Module (Gerät hinzufügen unter Backup & Sync)
+  qr: 'M4 4h6v6H4ZM14 4h6v6h-6ZM4 14h6v6H4ZM14 14h2.5v2.5H14ZM20 14v.01M14 20v.01M17.5 17.5H20V20h-2.5Z',
   sync: 'M19.5 10A7.75 7.75 0 0 0 5.4 7.4M4.5 14a7.75 7.75 0 0 0 14.1 2.6M5 3.5v4.25h4.25M19 20.5v-4.25h-4.25',
   download: 'M12 4v11.5M7.5 11 12 15.5l4.5-4.5M4.5 15v3.5A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5V15',
   clipboard:

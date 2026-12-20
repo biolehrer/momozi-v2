@@ -23,7 +23,8 @@
   import { shareLernstand } from '../lib/sync/share'
   import { sinceText } from '../lib/sync/since'
   import { importLernstand, lernstandText } from '../lib/sync/store'
-  import { glide } from '../lib/glide'
+  import { disclose } from '../lib/disclose'
+  import { SNAPPY, enter } from '../lib/motion'
 
   /** jede halbe Minute neu, damit „vor 2 Min.“ stimmt */
   let now = $state(Date.now())
@@ -34,22 +35,40 @@
 
   // ── Koppeln ──────────────────────────────────────────────────────────────
   // Ein Gerät startet die Sync-Kette und zeigt danach einen QR-Code; weitere Geräte scannen ihn in der App (wie bei
-  // anderen Diensten zuerst QR-Code, den Code zum Abtippen nur, wenn das nicht klappt).
+  // anderen Diensten zuerst QR-Code, den Code zum Abtippen nur, wenn das nicht klappt). Jeder Schritt ist ein Fenster,
+  // das aus seiner Zeile wächst (components/Popup.svelte): Zugangswort, Kamera, QR-Code.
   let role = $state<'first' | 'second'>('first')
   let code = $state('')
   let scanning = $state(false)
-  /** Eingabefeld für den Code statt Scannen */
+  /** Code abtippen statt scannen: steht dann im Fenster mit dem Zugangswort */
   let typing = $state(false)
-  /** QR-Code zum Hinzufügen offen (gleich nach dem Start der Kette von selbst) */
+  /** Fenster mit dem QR-Code zum Hinzufügen offen (gleich nach dem Start der Kette von selbst) */
   let showQr = $state(false)
-  /** Code als Text statt QR-Code */
-  let showCode = $state(false)
 
   const link = $derived(sync.code ? pairLink(sync.code.replace(/-/g, ''), location.origin + location.pathname) : '')
+
+  function startChain() {
+    role = 'first'
+    typing = false
+    void openAsk('setup')
+  }
+
+  function addDevice() {
+    role = 'second'
+    typing = false
+    scanning = true
+  }
 
   function scanned(text: string) {
     scanning = false
     code = codeFromScan(text) ?? ''
+    void openAsk('setup')
+  }
+
+  function typeCode() {
+    scanning = false
+    typing = true
+    code = ''
     void openAsk('setup')
   }
 
@@ -74,13 +93,16 @@
   let busy = $state(false)
   let askError = $state('')
   let pwInput = $state<HTMLInputElement>()
+  let codeInput = $state<HTMLInputElement>()
+  /** Fenster mit dem Zugangswort fragt auch nach dem Code (abtippen statt scannen) */
+  const askCode = $derived(ask === 'setup' && role === 'second' && typing)
 
   async function openAsk(kind: 'setup' | 'change') {
     askError = ''
     password = ''
     ask = kind
     await tick()
-    pwInput?.focus()
+    ;(askCode ? codeInput : pwInput)?.focus()
   }
 
   async function submitPassword() {
@@ -89,7 +111,8 @@
     try {
       if (ask === 'change') await changePassword(password)
       else await setupSync(password, role === 'second' ? code : undefined)
-      if (ask === 'setup' && role === 'first') showQr = true
+      // Nach dem Start der Kette gleich den QR-Code zeigen, sobald das Fenster mit dem Zugangswort zu ist
+      if (ask === 'setup' && role === 'first') setTimeout(() => (showQr = true), QR_AFTER_MS)
       linkCode = null
       ask = ''
       code = ''
@@ -101,6 +124,15 @@
       password = ''
     }
   }
+
+  /** so lange läuft das Fenster mit dem Zugangswort zu, bevor der QR-Code aufgeht */
+  const QR_AFTER_MS = 320
+
+  /** Zustand als Symbol vor der Statuszeile */
+  const statusIcon = $derived(
+    sync.status === 'fehler' || sync.status === 'offline' ? 'notice' : sync.status === 'laeuft' ? 'sync' : 'check',
+  )
+  const statusTitle = $derived(sync.status === 'fehler' ? 'Synchronisieren klappt gerade nicht' : 'Synchronisieren ist an')
 
   const statusText = $derived.by(() => {
     if (sync.status === 'laeuft') return 'Synchronisiert gerade …'
@@ -203,86 +235,60 @@
     <p class="section-title">Geräte synchronisieren</p>
     {#if !sync.configured}
       <div class="list">
-        <div class="list-item stacked">
-          <span class="small">
-            Dein Lernstand gleicht sich dann von selbst zwischen deinen Geräten ab, etwa Handy und iPad: beim Öffnen der App
-            und nach jeder Runde. Ohne Netz lernst du normal weiter.
+        <button class="list-item" onclick={startChain}>
+          <span class="row-icon" aria-hidden="true"><Icon name="sync" size={22} /></span>
+          <span class="grow">
+            <span class="label block">Neue Sync-Kette starten</span>
+            <span class="muted small block">Auf deinem ersten Gerät. Weitere fügst du danach per QR-Code hinzu.</span>
           </span>
-          <div class="segmented" role="group" {@attach glide} aria-label="Neue Sync-Kette oder Gerät hinzufügen">
-            <button aria-pressed={role === 'first'} onclick={() => (role = 'first')}>Neue Sync-Kette</button>
-            <button aria-pressed={role === 'second'} onclick={() => (role = 'second')}>Gerät hinzufügen</button>
-          </div>
-          {#if role === 'first'}
-            <span class="muted small">Startet die Sync-Kette mit einem Kopplungscode. Mit ihm fügst du danach deine anderen Geräte hinzu.</span>
-            <button class="btn primary" onclick={() => openAsk('setup')}>Kopplungscode erstellen</button>
-          {:else if !typing}
-            <span class="muted small">Scanne den QR-Code, den ein Gerät mit Sync-Kette unter Backup & Sync → Gerät hinzufügen zeigt.</span>
-            <button class="btn primary" onclick={() => (scanning = true)}>QR-Code scannen</button>
-            <button class="link small" onclick={() => (typing = true)}>Klappt nicht? Code abtippen</button>
-          {:else}
-            <label class="muted small" for="sync-code">Kopplungscode (das andere Gerät zeigt ihn unter dem QR-Code)</label>
-            <input
-              id="sync-code"
-              class="input code-input"
-              autocomplete="off"
-              autocapitalize="characters"
-              spellcheck="false"
-              placeholder="XXXX-XXXX-XXXX-XXXX-XXXX"
-              bind:value={code}
-              onkeydown={(e) => e.key === 'Enter' && code.trim() && openAsk('setup')}
-            />
-            <button class="btn primary" disabled={!code.trim()} onclick={() => openAsk('setup')}>Hinzufügen</button>
-            <button class="link small" onclick={() => (typing = false)}>Doch lieber scannen</button>
-          {/if}
-        </div>
+          <Icon name="chevron" size={20} />
+        </button>
+        <button class="list-item" onclick={addDevice}>
+          <span class="row-icon" aria-hidden="true"><Icon name="camera" size={22} /></span>
+          <span class="grow">
+            <span class="label block">Einer Sync-Kette beitreten</span>
+            <span class="muted small block">QR-Code eines Geräts scannen, das schon synchronisiert</span>
+          </span>
+          <Icon name="chevron" size={20} />
+        </button>
       </div>
+      <p class="note muted small">
+        Dein Lernstand gleicht sich dann von selbst zwischen deinen Geräten ab, etwa Handy und iPad: beim Öffnen der App und
+        nach jeder Runde. Ohne Netz lernst du normal weiter.
+      </p>
     {:else}
       <div class="list">
-        <div class="list-item stacked" role="status">
-          <span class="label" class:bad={sync.status === 'fehler'}>{statusText}</span>
-          {#if sync.message && sync.status === 'ok'}<span class="muted small">{sync.message}</span>{/if}
+        <div class="list-item" role="status">
+          {#key statusIcon}
+            <span class="row-icon state {sync.status}" aria-hidden="true" in:enter={{ scale: 0.5, spring: SNAPPY }}
+              ><Icon name={statusIcon} size={22} /></span
+            >
+          {/key}
+          <span class="grow">
+            <span class="label block" class:bad={sync.status === 'fehler'}>{statusTitle}</span>
+            <span class="muted small block">{statusText}</span>
+            {#if sync.message && sync.status === 'ok'}<span class="muted small block">{sync.message}</span>{/if}
+          </span>
         </div>
         {#if sync.badPassword}
           <button class="list-item" onclick={() => openAsk('change')}>
+            <span class="row-icon" aria-hidden="true"><Icon name="key" size={22} /></span>
             <span class="grow label">Zugangswort neu eingeben</span>
             <Icon name="chevron" size={20} />
           </button>
         {/if}
         <button class="list-item" disabled={sync.status === 'laeuft'} onclick={() => void syncNow()}>
+          <span class="row-icon" aria-hidden="true"><span class="spin" class:on={sync.status === 'laeuft'}><Icon name="sync" size={22} /></span></span>
           <span class="grow label">Jetzt synchronisieren</span>
-          <span class="spin" class:on={sync.status === 'laeuft'}><Icon name="sync" size={20} /></span>
         </button>
-      </div>
-
-      <p class="section-title">Gerät hinzufügen</p>
-      <div class="list">
-        {#if !showQr}
-          <button class="list-item" onclick={() => (showQr = true)}>
-            <span class="grow">
-              <span class="label block">QR-Code zeigen</span>
-              <span class="muted small block">Für ein weiteres Gerät, etwa Handy oder iPad</span>
-            </span>
-            <Icon name="plus" size={20} />
-          </button>
-        {:else}
-          <div class="list-item stacked center">
-            <QrCode text={link} label="QR-Code zum Hinzufügen eines Geräts" />
-            <span class="muted small">
-              Auf dem anderen Gerät: Optionen → Backup & Sync → Gerät hinzufügen → QR-Code scannen. Behalte den Code für
-              dich, er ist zugleich der Schlüssel zu deinem Lernstand.
-            </span>
-            {#if showCode}
-              <span class="code" aria-label="Kopplungscode">{sync.code}</span>
-              <span class="row">
-                <button class="btn small" onclick={copyCode}>{copied ? 'Kopiert' : 'Kopieren'}</button>
-                {#if canShare}<button class="btn small" onclick={shareCode}>Teilen</button>{/if}
-              </span>
-            {:else}
-              <button class="link small" onclick={() => (showCode = true)}>Klappt nicht? Code zum Abtippen zeigen</button>
-            {/if}
-            <button class="btn small" onclick={() => ((showQr = false), (showCode = false))}>Fertig</button>
-          </div>
-        {/if}
+        <button class="list-item" onclick={() => (showQr = true)}>
+          <span class="row-icon" aria-hidden="true"><Icon name="qr" size={22} /></span>
+          <span class="grow">
+            <span class="label block">Gerät hinzufügen</span>
+            <span class="muted small block">QR-Code zeigen, für ein weiteres Gerät, etwa Handy oder iPad</span>
+          </span>
+          <Icon name="chevron" size={20} />
+        </button>
       </div>
     {/if}
   {/if}
@@ -305,7 +311,7 @@
     </button>
     <input type="file" accept=".json,.txt,application/json,text/plain" hidden bind:this={fileInput} onchange={importFile} />
     {#if importNote}
-      <div class="list-item" role="status">
+      <div class="list-item" role="status" in:enter={{ y: -8 }}>
         <span class="grow small" class:bad={importNote.error}>{importNote.text}</span>
         {#if importNote.changed}<button class="btn small" onclick={() => location.reload()}>Weiter</button>{/if}
       </div>
@@ -328,7 +334,7 @@
         </span>
       </button>
     </div>
-    {#if stopError}<p class="bad small" role="alert">{stopError}</p>{/if}
+    {#if stopError}<p class="bad small" role="alert" in:enter={{ y: -8 }}>{stopError}</p>{/if}
   {/if}
 
   <p class="foot muted small">
@@ -345,8 +351,34 @@
     onresult={scanned}
     onclose={() => (scanning = false)}
     fallback="Klappt nicht? Code abtippen"
-    onfallback={() => ((scanning = false), (typing = true))}
+    onfallback={typeCode}
   />
+{/if}
+
+{#if showQr}
+  <Popup title="Gerät hinzufügen" sheet onclose={() => (showQr = false)}>
+    <div class="qr-box">
+      <QrCode text={link} label="QR-Code zum Hinzufügen eines Geräts" />
+      <p class="small">
+        Auf dem anderen Gerät: Optionen → Backup & Sync → Einer Sync-Kette beitreten. Oder einfach mit der Kamera-App
+        scannen.
+      </p>
+      <p class="muted small">Behalte den Code für dich, er ist zugleich der Schlüssel zu deinem Lernstand.</p>
+      <details class="code-more" {@attach disclose}>
+        <summary class="link small">Klappt nicht? Code zum Abtippen zeigen</summary>
+        <div class="code-box">
+          <span class="code" aria-label="Kopplungscode">{sync.code}</span>
+          <span class="row">
+            <button class="btn small" onclick={copyCode}>{copied ? 'Kopiert' : 'Kopieren'}</button>
+            {#if canShare}<button class="btn small" onclick={shareCode}>Teilen</button>{/if}
+          </span>
+        </div>
+      </details>
+    </div>
+    {#snippet footer()}
+      <button class="btn primary wide-btn" onclick={() => (showQr = false)}>Fertig</button>
+    {/snippet}
+  </Popup>
 {/if}
 
 {#if confirm}
@@ -367,7 +399,7 @@
 {/if}
 
 {#if ask}
-  <Popup title="Zugangswort" sheet onclose={() => !busy && (ask = '')}>
+  <Popup title={askCode ? 'Gerät hinzufügen' : 'Zugangswort'} sheet onclose={() => !busy && (ask = '')}>
     <form
       class="ask"
       onsubmit={(e) => {
@@ -375,21 +407,30 @@
         void submitPassword()
       }}
     >
-      <p class="small">
-        {ask === 'change'
-          ? 'Der Sync-Dienst nimmt das gemerkte Zugangswort nicht mehr an. Gib das neue ein.'
-          : 'Der Sync-Dienst ist durch ein Zugangswort geschützt. Die App merkt es sich auf diesem Gerät.'}
-      </p>
-      <input
-        bind:this={pwInput}
-        class="input"
-        type="password"
-        autocomplete="off"
-        aria-label="Zugangswort"
-        bind:value={password}
-      />
-      {#if askError}<p class="bad small" role="alert">{askError}</p>{/if}
-      <button class="btn primary" type="submit" disabled={busy || !password.trim()}>
+      {#if askCode}
+        <label class="field">
+          <span class="small">Kopplungscode, das andere Gerät zeigt ihn unter dem QR-Code</span>
+          <input
+            bind:this={codeInput}
+            class="input code-input"
+            autocomplete="off"
+            autocapitalize="characters"
+            spellcheck="false"
+            placeholder="XXXX-XXXX-XXXX-XXXX-XXXX"
+            bind:value={code}
+          />
+        </label>
+      {/if}
+      <label class="field">
+        <span class="small">
+          {ask === 'change'
+            ? 'Der Sync-Dienst nimmt das gemerkte Zugangswort nicht mehr an. Gib das neue ein.'
+            : 'Der Sync-Dienst ist durch ein Zugangswort geschützt. Die App merkt es sich auf diesem Gerät.'}
+        </span>
+        <input bind:this={pwInput} class="input" type="password" autocomplete="off" aria-label="Zugangswort" bind:value={password} />
+      </label>
+      {#if askError}<p class="bad small" role="alert" in:enter={{ y: -6 }}>{askError}</p>{/if}
+      <button class="btn primary" type="submit" disabled={busy || !password.trim() || (askCode && !code.trim())}>
         {busy ? 'Einen Moment …' : ask === 'change' ? 'Speichern' : role === 'first' ? 'Code erstellen' : 'Hinzufügen'}
       </button>
     </form>
@@ -397,13 +438,81 @@
 {/if}
 
 <style>
-  .stacked {
+  /* Zeilen mit Symbol vorn (wie in den Einstellungen von iOS), Bezeichnung kräftig, Erklärung klein darunter */
+  .list-item {
+    gap: 14px;
+    padding: 12px 16px;
+  }
+  .label {
+    font-weight: 600;
+  }
+  .list-item .muted.block {
+    margin-top: 2px;
+  }
+  .row-icon {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+  .state.ok,
+  .state.laeuft {
+    background: var(--good-soft);
+    color: var(--good);
+  }
+  .state.offline {
+    color: var(--muted);
+  }
+  .state.fehler {
+    background: var(--bad-soft);
+    color: var(--bad);
+  }
+  .note {
+    margin: 8px 16px 0;
+    line-height: 1.4;
+  }
+  /* Fenster „Gerät hinzufügen“: QR-Code mittig, Code zum Abtippen klappt darunter auf */
+  .qr-box {
+    display: flex;
     flex-direction: column;
-    align-items: stretch;
+    align-items: center;
+    text-align: center;
     gap: 10px;
   }
-  .segmented {
-    margin-top: 4px;
+  .qr-box p {
+    margin: 0;
+    max-width: 34ch;
+  }
+  .code-more {
+    width: 100%;
+  }
+  .code-more summary {
+    list-style: none;
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+  }
+  .code-more summary::-webkit-details-marker {
+    display: none;
+  }
+  .code-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0 4px;
+  }
+  .wide-btn {
+    width: 100%;
+  }
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
   }
   .code-input,
   .code {
@@ -420,10 +529,6 @@
   .row {
     display: flex;
     gap: 8px;
-  }
-  .center {
-    align-items: center;
-    text-align: center;
   }
   .link {
     align-self: center;

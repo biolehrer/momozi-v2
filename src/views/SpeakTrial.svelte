@@ -8,6 +8,7 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
+  import Popup from '../components/Popup.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import { currentPinyin } from '../lib/pinyin/pinyin-mode.svelte'
   import PitchChart, { type ChartSyllable } from '../components/speech/PitchChart.svelte'
@@ -344,12 +345,9 @@
       copied = false
     }
   }
+  /** Protokoll löschen, nachdem das Fenster gefragt hat */
   let confirmClear = $state(false)
   function clearLog() {
-    if (!confirmClear) {
-      confirmClear = true
-      return
-    }
     entries = []
     saveLog()
     confirmClear = false
@@ -550,7 +548,7 @@
       <span class="muted small">Zählt nur, wo du „richtig?“ beantwortet hast. Tipp: Sprich auch mal absichtlich einen falschen Ton oder eine ganz andere Silbe.</span>
       <div class="row wrap">
         <button class="btn small" onclick={copyLog}><Icon name="clipboard" size={16} /> {copied ? 'Kopiert' : 'Ergebnis kopieren'}</button>
-        <button class="btn small ghost" class:bad={confirmClear} onclick={clearLog}>{confirmClear ? 'Wirklich löschen?' : 'Protokoll löschen'}</button>
+        <button class="btn small ghost" onclick={() => (confirmClear = true)}>Protokoll löschen</button>
       </div>
     {:else}
       <span class="muted small">Noch keine Wörter geprüft. Das Protokoll (Wort, Zielton, gemessener Ton, dein Daumen) bleibt nur in diesem Browser.</span>
@@ -558,7 +556,26 @@
   </div>
 </div>
 
+
+{#if confirmClear}
+  <Popup title="Protokoll löschen?" sheet onclose={() => (confirmClear = false)}>
+    <p class="ask">Die Auswertung des Versuchs fängt dann von vorn an. Dein Lernstand bleibt.</p>
+    <div class="ask-row">
+      <button class="btn" onclick={() => (confirmClear = false)}>Abbrechen</button>
+      <button class="btn primary" onclick={clearLog}>Löschen</button>
+    </div>
+  </Popup>
+{/if}
 <style>
+  .ask {
+    margin: 0 0 20px;
+    line-height: 1.45;
+  }
+  .ask-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
   .trial {
     display: flex;
     flex-direction: column;

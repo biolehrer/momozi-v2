@@ -346,7 +346,7 @@
       <Icon name="chevron" size={20} />
     </button>
     {#if resetDone}
-      <div class="list-item"><span class="small">Lernstand gelöscht.</span></div>
+      <div class="list-item" in:enter={{ y: -6 }}><span class="small">Lernstand gelöscht.</span></div>
     {:else}
       <button class="list-item danger" onclick={() => (confirmReset = true)}>
         <span class="grow label">Lernstand zurücksetzen</span>
@@ -363,7 +363,7 @@
         </span>
       </button>
     {:else if momoReset}
-      <div class="list-item momo-row">
+      <div class="list-item momo-row" in:enter={{ y: -6 }}>
         <span class="momo-face" aria-hidden="true"><Momo size={32} /></span>
         <span class="grow small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
       </div>
