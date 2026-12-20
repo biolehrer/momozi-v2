@@ -87,6 +87,9 @@ export default defineConfig({
       workbox: {
         // fest gespeichert: App und HSK-Wortlisten (klein)
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'data/words/*.json', 'data/sources.json'],
+        // Lernsätze einer Stufe sind je ein Stück (HSK 4 gut 2 MB, übertragen gepackt nur ein Bruchteil); sie müssen
+        // offline da sein, darum über der Workbox-Grenze von 2 MiB fest speichern
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         // große Symbole und Startbilder braucht nur das System beim Installieren; Wörterbuch, Audio und Strichdaten kommen bei Bedarf
         globIgnores: ['splash/**', 'audio/**', 'strokes/**', 'data/dict.json', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
         navigateFallback: 'index.html',
