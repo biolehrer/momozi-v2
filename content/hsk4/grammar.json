@@ -3225,6 +3225,142 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g330",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 320",
+      "title": "Entweder … oder: 不是 …，就是 …",
+      "summary": "Mit 不是 …，就是 … nennt man zwei Möglichkeiten, und eine davon trifft immer zu: 每年暑假，浩然不是在家睡觉，就是去吃包子。 Jeden Sommer schläft Haoran entweder zu Hause oder geht Baozi essen.",
+      "explain": [
+        "不是 steht vor der ersten Möglichkeit, 就是 vor der zweiten; dazwischen steht ein Komma. Beide Teile sind gleich gebaut: 不是在家睡觉，就是去吃包子.",
+        "Oft beschreibt man damit, was jemand immer wieder tut, oder dass es keine dritte Möglichkeit gibt: 机票不是太贵，就是没有了.",
+        "Für eine Frage nach zwei Möglichkeiten nimmt man 还是: 坐飞机还是坐高铁？"
+      ],
+      "patterns": [
+        {
+          "form": "不是 A，就是 B",
+          "de": "entweder A oder B"
+        },
+        {
+          "form": "Subjekt + 不是 + Verb …，就是 + Verb …",
+          "de": "jemand tut entweder … oder …"
+        }
+      ],
+      "examples": [
+        "h4-l56-s15",
+        "h4-l56-s16",
+        "h4-l56-s19"
+      ],
+      "pitfalls": [
+        "Nicht mit 还是 mischen: 不是坐飞机，就是坐高铁, nicht 不是坐飞机，还是坐高铁."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g331",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 269",
+      "title": "Hin und zurück: 一来一回",
+      "summary": "In festen Vierergruppen steht 一 zweimal, davor je ein Wort eines Paars: 一来一回 „hin und zurück“, 一问一答 „Frage und Antwort“, 一字一句 „Wort für Wort“. 一来一回，要坐十个小时的车。 Hin und zurück sitzt man zehn Stunden im Bus.",
+      "explain": [
+        "Die beiden Wörter gehören zusammen: Gegensätze (来/回, 前/后, 问/答) oder Ähnliches (字/句). Das Ganze heißt: beides nacheinander, abwechselnd oder eins nach dem anderen.",
+        "Solche Vierergruppen sind fest; man bildet sie nicht frei. Häufig sind 一来一回, 一问一答, 一前一后 und 一字一句 (yí zì yí jù).",
+        "Vor einem Verb hängt man oft de an: 一字一句地讲 (yí zì yí jù de jiǎng) „Wort für Wort erklären“."
+      ],
+      "patterns": [
+        {
+          "form": "一来一回",
+          "de": "hin und zurück"
+        },
+        {
+          "form": "一问一答",
+          "de": "abwechselnd fragen und antworten"
+        },
+        {
+          "form": "一字一句 (yí zì yí jù)",
+          "de": "Wort für Wort"
+        }
+      ],
+      "examples": [
+        "h4-l57-s16",
+        "h4-l57-s17",
+        "h4-l57-s19"
+      ],
+      "pitfalls": [
+        "一 folgt den Tonregeln: yì lái yì huí, yí wèn yì dá, yí zì yí jù."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g332",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Feiertage und Ersatzarbeitstage",
+      "summary": "In China haben alle seit 2025 dreizehn gesetzliche Feiertage im Jahr, die meisten zum Frühlingsfest (4) und zum Nationalfeiertag (3). Damit daraus lange Ferien werden, verschiebt man Arbeitstage: Man arbeitet dafür an einem Samstag oder Sonntag. Das heißt 调休 (tiáoxiū).",
+      "explain": [
+        "2027 hat man zum Frühlingsfest neun Tage frei (5. bis 13. Februar), dafür wird am Sonntag, 31. Januar, und am Sonntag, 14. Februar, gearbeitet. Zum Nationalfeiertag gibt es sieben Tage (1. bis 7. Oktober) und zwei Arbeitstage am Wochenende. Seit 2025 gilt: vor und nach einem Feiertag meist nicht mehr als sechs Arbeitstage am Stück.",
+        "An diesen Feiertagen (节假日) reisen sehr viele Menschen, Ausflugsgebiete und Straßen sind voll. Zum Frühlingsfest, zu Qingming, zum 1. Mai und zum Nationalfeiertag fahren Autos mit höchstens sieben Sitzen kostenlos auf der Autobahn, Reisebusse nicht. Wer kann, verreist darum lieber in den Ferien dazwischen."
+      ],
+      "patterns": [
+        {
+          "form": "节假日",
+          "de": "Feiertage"
+        },
+        {
+          "form": "调休 (tiáoxiū)",
+          "de": "Arbeitstage verschieben, Ersatzarbeitstag"
+        },
+        {
+          "form": "国庆节 (Guóqìng Jié)",
+          "de": "Nationalfeiertag (1. Oktober)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "h4-g333",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 258",
+      "title": "Von, ab, sobald: 自, 由, 等",
+      "summary": "Drei Wörter, vor allem geschrieben und förmlich, leiten eine Zeit oder einen Ort ein: 自 „von, seit“, 由 „von … aus, ab“, 等 „sobald, wenn erst“. 船由这儿出发。 Das Boot fährt hier ab. 等太阳下山了，温度就会降低。 Sobald die Sonne untergeht, sinkt die Temperatur.",
+      "explain": [
+        "自 und 由 stehen vor Ort oder Zeit wie 从, klingen aber geschriebener: 自北京出发, 由这儿上船. Oft mit 起 oder 开始: 自七月起 „ab Juli“, 由下个月开始.",
+        "等 steht vor einem ganzen Satzteil und sagt: Erst wenn das geschehen ist, kommt das Nächste. Im zweiten Teil steht oft 就 oder 再: 等我们到了，再给你打电话.",
+        "等 heißt hier nicht „warten“; es bringt nur die Zeit. Im Alltag sagt man für 自 und 由 meist 从."
+      ],
+      "patterns": [
+        {
+          "form": "自 / 由 + Ort / Zeit + Verb",
+          "de": "von …, ab …"
+        },
+        {
+          "form": "等 + Satzteil，(Subjekt) 就 / 再 …",
+          "de": "sobald …, wenn erst …"
+        }
+      ],
+      "examples": [
+        "h4-l59-s15",
+        "h4-l59-s16",
+        "h4-l59-s17"
+      ],
+      "pitfalls": [
+        "等 braucht einen zweiten Teil: 等太阳下山了，我们再回去, nicht nur 等太阳下山了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-19"
+      }
     }
   ]
 }

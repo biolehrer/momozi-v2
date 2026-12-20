@@ -13525,6 +13525,943 @@
           "after": "h4-pc12"
         }
       ]
+    },
+    {
+      "id": "h4-u13",
+      "title": "Mit dem Bus in den Südwesten",
+      "icon": "bus",
+      "goal": "Du lernst, eine Reise zu planen und zu buchen, über eine lange Busfahrt, Essen unterwegs und Ausflüge in die Natur zu sprechen.",
+      "lessons": [
+        {
+          "id": "h4-l56",
+          "title": "Wohin im Sommer?",
+          "goal": "Du kannst über Ferienpläne sprechen, ein Hotel buchen und mit 不是 …，就是 … zwei Möglichkeiten nennen.",
+          "scene": "Lena, Xinyi und Haoran planen eine Reise in den Südwesten.",
+          "kind": "neu",
+          "words": [
+            "暑假|shu3 jia4",
+            "度假|du4 jia4",
+            "旅行|lv3 xing2",
+            "省|sheng3",
+            "南部|nan2 bu4",
+            "西部|xi1 bu4",
+            "出行|chu1 xing2",
+            "自|zi4",
+            "订|ding4",
+            "旅馆|lv3 guan3",
+            "入住|ru4 zhu4",
+            "取消|qu3 xiao1"
+          ],
+          "extra": [
+            "云南|yun2 nan2"
+          ],
+          "grammar": [
+            "h4-g330"
+          ],
+          "sentences": [
+            "h4-l56-s01",
+            "h4-l56-s02",
+            "h4-l56-s03",
+            "h4-l56-s04",
+            "h4-l56-s08",
+            "h4-l56-s09",
+            "h4-l56-s10",
+            "h4-l56-s11",
+            "h4-l56-s15",
+            "h4-l56-s16",
+            "h4-l56-s17",
+            "h4-l56-s18",
+            "h4-l56-s19",
+            "h4-l56-s23",
+            "h4-l56-s24",
+            "h4-l56-s25",
+            "h4-l56-s26",
+            "h4-l56-s31",
+            "h4-l56-s32",
+            "h4-l56-s33"
+          ],
+          "practice": [
+            "h4-l56-s05",
+            "h4-l56-s06",
+            "h4-l56-s07",
+            "h4-l56-s12",
+            "h4-l56-s13",
+            "h4-l56-s14",
+            "h4-l56-s20",
+            "h4-l56-s21",
+            "h4-l56-s22",
+            "h4-l56-s27",
+            "h4-l56-s28",
+            "h4-l56-s29",
+            "h4-l56-s30",
+            "h4-l56-s34",
+            "h4-l56-s35",
+            "h4-l56-s36",
+            "h4-l56-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l56-v01",
+            "h4-l56-v02",
+            "h4-l56-v03"
+          ],
+          "write": [
+            "夜晚|ye4 wan3",
+            "喊|han3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l56-s24",
+              "gap": 9,
+              "wrong": [
+                "出行|chu1 xing2",
+                "度假|du4 jia4"
+              ]
+            },
+            {
+              "s": "h4-l56-s10",
+              "gap": 5,
+              "wrong": [
+                "暑假|shu3 jia4",
+                "度假|du4 jia4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "暑假|shu3 jia4",
+                "度假|du4 jia4",
+                "旅行|lv3 xing2"
+              ],
+              "sentences": [
+                "h4-l56-s01",
+                "h4-l56-s02",
+                "h4-l56-s03",
+                "h4-l56-s04"
+              ],
+              "practice": [
+                "h4-l56-s05",
+                "h4-l56-s06",
+                "h4-l56-s07"
+              ]
+            },
+            {
+              "words": [
+                "省|sheng3",
+                "南部|nan2 bu4",
+                "西部|xi1 bu4"
+              ],
+              "extra": [
+                "云南|yun2 nan2"
+              ],
+              "sentences": [
+                "h4-l56-s08",
+                "h4-l56-s09",
+                "h4-l56-s10",
+                "h4-l56-s11"
+              ],
+              "practice": [
+                "h4-l56-s12",
+                "h4-l56-s13",
+                "h4-l56-s14"
+              ]
+            },
+            {
+              "words": [
+                "出行|chu1 xing2",
+                "自|zi4"
+              ],
+              "grammar": [
+                "h4-g330"
+              ],
+              "sentences": [
+                "h4-l56-s15",
+                "h4-l56-s16",
+                "h4-l56-s17",
+                "h4-l56-s18",
+                "h4-l56-s19"
+              ],
+              "practice": [
+                "h4-l56-s20",
+                "h4-l56-s21",
+                "h4-l56-s22"
+              ]
+            },
+            {
+              "words": [
+                "订|ding4",
+                "旅馆|lv3 guan3",
+                "入住|ru4 zhu4",
+                "取消|qu3 xiao1"
+              ],
+              "sentences": [
+                "h4-l56-s23",
+                "h4-l56-s24",
+                "h4-l56-s25",
+                "h4-l56-s26"
+              ],
+              "practice": [
+                "h4-l56-s27",
+                "h4-l56-s28",
+                "h4-l56-s29",
+                "h4-l56-s30"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l56-s31",
+                "h4-l56-s32",
+                "h4-l56-s33"
+              ],
+              "practice": [
+                "h4-l56-s34",
+                "h4-l56-s35",
+                "h4-l56-s36",
+                "h4-l56-s37"
+              ],
+              "variants": [
+                "h4-l56-v01",
+                "h4-l56-v02",
+                "h4-l56-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-pc13",
+          "title": "Ein Zimmer fürs Essen",
+          "goal": "Du hörst, wie Haoran für die Reise nach Yunnan ein Hotel bucht, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l57",
+          "title": "Mit dem Reisebus",
+          "goal": "Du kannst über eine lange Busfahrt sprechen, nach Parkplatz, Tankstelle und Toilette fragen und Paare wie 一来一回 verwenden.",
+          "scene": "Ein Reisebus bringt die drei ins Ausflugsgebiet. Die Fahrt ist lang.",
+          "kind": "neu",
+          "words": [
+            "大巴|da4 ba1",
+            "导游|dao3 you2",
+            "景区|jing3 qu1",
+            "高速|gao1 su4",
+            "速度|su4 du4",
+            "公路|gong1 lu4",
+            "道路|dao4 lu4",
+            "无聊|wu2 liao2",
+            "节假日|jie2 jia4 ri4",
+            "加油站|jia1 you2 zhan4",
+            "停车场|ting2 che1 chang3",
+            "厕所|ce4 suo3"
+          ],
+          "grammar": [
+            "h4-g331",
+            "h4-g332"
+          ],
+          "sentences": [
+            "h4-l57-s01",
+            "h4-l57-s02",
+            "h4-l57-s03",
+            "h4-l57-s04",
+            "h4-l57-s08",
+            "h4-l57-s09",
+            "h4-l57-s10",
+            "h4-l57-s11",
+            "h4-l57-s12",
+            "h4-l57-s16",
+            "h4-l57-s17",
+            "h4-l57-s18",
+            "h4-l57-s19",
+            "h4-l57-s23",
+            "h4-l57-s24",
+            "h4-l57-s25",
+            "h4-l57-s26",
+            "h4-l57-s29",
+            "h4-l57-s30",
+            "h4-l57-s31",
+            "h4-l57-s32",
+            "h4-l57-s36",
+            "h4-l57-s37",
+            "h4-l57-s38"
+          ],
+          "practice": [
+            "h4-l57-s05",
+            "h4-l57-s06",
+            "h4-l57-s07",
+            "h4-l57-s13",
+            "h4-l57-s14",
+            "h4-l57-s15",
+            "h4-l57-s20",
+            "h4-l57-s21",
+            "h4-l57-s22",
+            "h4-l57-s27",
+            "h4-l57-s28",
+            "h4-l57-s33",
+            "h4-l57-s34",
+            "h4-l57-s35",
+            "h4-l57-s39",
+            "h4-l57-s40",
+            "h4-l57-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l57-v01",
+            "h4-l57-v02",
+            "h4-l57-v03"
+          ],
+          "write": [
+            "挂|gua4",
+            "扔|reng1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l57-s11",
+              "gap": 7,
+              "wrong": [
+                "导游|dao3 you2",
+                "游客|you2 ke4"
+              ]
+            },
+            {
+              "s": "h4-l57-s29",
+              "gap": 2,
+              "wrong": [
+                "停车场|ting2 che1 chang3",
+                "厕所|ce4 suo3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "大巴|da4 ba1",
+                "导游|dao3 you2",
+                "景区|jing3 qu1"
+              ],
+              "sentences": [
+                "h4-l57-s01",
+                "h4-l57-s02",
+                "h4-l57-s03",
+                "h4-l57-s04"
+              ],
+              "practice": [
+                "h4-l57-s05",
+                "h4-l57-s06",
+                "h4-l57-s07"
+              ]
+            },
+            {
+              "words": [
+                "高速|gao1 su4",
+                "速度|su4 du4",
+                "公路|gong1 lu4",
+                "道路|dao4 lu4"
+              ],
+              "sentences": [
+                "h4-l57-s08",
+                "h4-l57-s09",
+                "h4-l57-s10",
+                "h4-l57-s11",
+                "h4-l57-s12"
+              ],
+              "practice": [
+                "h4-l57-s13",
+                "h4-l57-s14",
+                "h4-l57-s15"
+              ]
+            },
+            {
+              "words": [
+                "无聊|wu2 liao2"
+              ],
+              "grammar": [
+                "h4-g331"
+              ],
+              "sentences": [
+                "h4-l57-s16",
+                "h4-l57-s17",
+                "h4-l57-s18",
+                "h4-l57-s19"
+              ],
+              "practice": [
+                "h4-l57-s20",
+                "h4-l57-s21",
+                "h4-l57-s22"
+              ]
+            },
+            {
+              "words": [
+                "节假日|jie2 jia4 ri4"
+              ],
+              "grammar": [
+                "h4-g332"
+              ],
+              "sentences": [
+                "h4-l57-s23",
+                "h4-l57-s24",
+                "h4-l57-s25",
+                "h4-l57-s26"
+              ],
+              "practice": [
+                "h4-l57-s27",
+                "h4-l57-s28"
+              ]
+            },
+            {
+              "words": [
+                "加油站|jia1 you2 zhan4",
+                "停车场|ting2 che1 chang3",
+                "厕所|ce4 suo3"
+              ],
+              "sentences": [
+                "h4-l57-s29",
+                "h4-l57-s30",
+                "h4-l57-s31",
+                "h4-l57-s32"
+              ],
+              "practice": [
+                "h4-l57-s33",
+                "h4-l57-s34",
+                "h4-l57-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l57-s36",
+                "h4-l57-s37",
+                "h4-l57-s38"
+              ],
+              "practice": [
+                "h4-l57-s39",
+                "h4-l57-s40",
+                "h4-l57-s41"
+              ],
+              "variants": [
+                "h4-l57-v01",
+                "h4-l57-v02",
+                "h4-l57-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l58",
+          "title": "An der Raststätte",
+          "goal": "Du kannst Essen und Getränke für unterwegs kaufen und über Frühstück, Mittagessen und Snacks sprechen.",
+          "scene": "Der Bus hält. Alle kaufen etwas zu essen, und Haoran kommt fast zu spät zurück.",
+          "kind": "neu",
+          "words": [
+            "停车|ting2 che1",
+            "早餐|zao3 can1",
+            "午餐|wu3 can1",
+            "零食|ling2 shi2",
+            "汽水|qi4 shui3",
+            "果汁|guo3 zhi1",
+            "小吃|xiao3 chi1",
+            "馒头|man2 tou5",
+            "西红柿|xi1 hong2 shi4",
+            "食物|shi2 wu4",
+            "食品|shi2 pin3",
+            "快餐|kuai4 can1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l58-s01",
+            "h4-l58-s02",
+            "h4-l58-s03",
+            "h4-l58-s04",
+            "h4-l58-s08",
+            "h4-l58-s09",
+            "h4-l58-s10",
+            "h4-l58-s11",
+            "h4-l58-s14",
+            "h4-l58-s15",
+            "h4-l58-s16",
+            "h4-l58-s17",
+            "h4-l58-s21",
+            "h4-l58-s22",
+            "h4-l58-s23",
+            "h4-l58-s24",
+            "h4-l58-s28",
+            "h4-l58-s29",
+            "h4-l58-s30"
+          ],
+          "practice": [
+            "h4-l58-s05",
+            "h4-l58-s06",
+            "h4-l58-s07",
+            "h4-l58-s12",
+            "h4-l58-s13",
+            "h4-l58-s18",
+            "h4-l58-s19",
+            "h4-l58-s20",
+            "h4-l58-s25",
+            "h4-l58-s26",
+            "h4-l58-s27",
+            "h4-l58-s31",
+            "h4-l58-s32",
+            "h4-l58-s33",
+            "h4-l58-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l58-v01",
+            "h4-l58-v02",
+            "h4-l58-v03"
+          ],
+          "write": [
+            "例如|li4 ru2",
+            "由于|you2 yu2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l58-s02",
+              "gap": 7,
+              "wrong": [
+                "晚饭|wan3 fan4",
+                "午饭|wu3 fan4"
+              ]
+            },
+            {
+              "s": "h4-l58-s14",
+              "gap": 8,
+              "wrong": [
+                "停车|ting2 che1",
+                "汽水|qi4 shui3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "停车|ting2 che1",
+                "早餐|zao3 can1",
+                "午餐|wu3 can1"
+              ],
+              "sentences": [
+                "h4-l58-s01",
+                "h4-l58-s02",
+                "h4-l58-s03",
+                "h4-l58-s04"
+              ],
+              "practice": [
+                "h4-l58-s05",
+                "h4-l58-s06",
+                "h4-l58-s07"
+              ]
+            },
+            {
+              "words": [
+                "零食|ling2 shi2",
+                "汽水|qi4 shui3",
+                "果汁|guo3 zhi1"
+              ],
+              "sentences": [
+                "h4-l58-s08",
+                "h4-l58-s09",
+                "h4-l58-s10",
+                "h4-l58-s11"
+              ],
+              "practice": [
+                "h4-l58-s12",
+                "h4-l58-s13"
+              ]
+            },
+            {
+              "words": [
+                "小吃|xiao3 chi1",
+                "馒头|man2 tou5",
+                "西红柿|xi1 hong2 shi4"
+              ],
+              "sentences": [
+                "h4-l58-s14",
+                "h4-l58-s15",
+                "h4-l58-s16",
+                "h4-l58-s17"
+              ],
+              "practice": [
+                "h4-l58-s18",
+                "h4-l58-s19",
+                "h4-l58-s20"
+              ]
+            },
+            {
+              "words": [
+                "食物|shi2 wu4",
+                "食品|shi2 pin3",
+                "快餐|kuai4 can1"
+              ],
+              "sentences": [
+                "h4-l58-s21",
+                "h4-l58-s22",
+                "h4-l58-s23",
+                "h4-l58-s24"
+              ],
+              "practice": [
+                "h4-l58-s25",
+                "h4-l58-s26",
+                "h4-l58-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l58-s28",
+                "h4-l58-s29",
+                "h4-l58-s30"
+              ],
+              "practice": [
+                "h4-l58-s31",
+                "h4-l58-s32",
+                "h4-l58-s33",
+                "h4-l58-s34"
+              ],
+              "variants": [
+                "h4-l58-v01",
+                "h4-l58-v02",
+                "h4-l58-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-cv13",
+          "title": "Einundvierzig Mantou",
+          "goal": "Du spielst Lena und suchst mit der Reiseführerin nach Haoran, bevor der Bus abfährt.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-tr13",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Wohin im Sommer?“, „Mit dem Reisebus“ und „An der Raststätte“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-l59",
+          "title": "Am großen Fluss",
+          "goal": "Du kannst Landschaft, Hitze und Natur beschreiben und mit 自, 由 und 等 sagen, von wo, seit wann und sobald etwas geschieht.",
+          "scene": "Am Fluss leihen sie ein Boot. Haoran fällt fast ins Wasser.",
+          "kind": "neu",
+          "words": [
+            "江|jiang1",
+            "风景|feng1 jing3",
+            "大自然|da4 zi4 ran2",
+            "阳光|yang2 guang1",
+            "高温|gao1 wen1",
+            "温度|wen1 du4",
+            "汗|han4",
+            "售票员|shou4 piao4 yuan2",
+            "深|shen1",
+            "凉|liang2",
+            "道|dao4",
+            "美好|mei3 hao3"
+          ],
+          "grammar": [
+            "h4-g333"
+          ],
+          "sentences": [
+            "h4-l59-s01",
+            "h4-l59-s02",
+            "h4-l59-s03",
+            "h4-l59-s04",
+            "h4-l59-s08",
+            "h4-l59-s09",
+            "h4-l59-s10",
+            "h4-l59-s11",
+            "h4-l59-s15",
+            "h4-l59-s16",
+            "h4-l59-s17",
+            "h4-l59-s18",
+            "h4-l59-s19",
+            "h4-l59-s22",
+            "h4-l59-s23",
+            "h4-l59-s24",
+            "h4-l59-s25",
+            "h4-l59-s29",
+            "h4-l59-s30",
+            "h4-l59-s31"
+          ],
+          "practice": [
+            "h4-l59-s05",
+            "h4-l59-s06",
+            "h4-l59-s07",
+            "h4-l59-s12",
+            "h4-l59-s13",
+            "h4-l59-s14",
+            "h4-l59-s20",
+            "h4-l59-s21",
+            "h4-l59-s26",
+            "h4-l59-s27",
+            "h4-l59-s28",
+            "h4-l59-s32",
+            "h4-l59-s33",
+            "h4-l59-s34",
+            "h4-l59-s35",
+            "h4-l59-s36",
+            "h4-l59-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l59-v01",
+            "h4-l59-v02",
+            "h4-l59-v03"
+          ],
+          "write": [
+            "土|tu3",
+            "产生|chan3 sheng1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l59-s04",
+              "gap": 2,
+              "wrong": [
+                "速度|su4 du4",
+                "高速|gao1 su4"
+              ]
+            },
+            {
+              "s": "h4-l59-s22",
+              "gap": 3,
+              "wrong": [
+                "汗|han4",
+                "阳光|yang2 guang1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "江|jiang1",
+                "风景|feng1 jing3",
+                "大自然|da4 zi4 ran2"
+              ],
+              "sentences": [
+                "h4-l59-s01",
+                "h4-l59-s02",
+                "h4-l59-s03",
+                "h4-l59-s04"
+              ],
+              "practice": [
+                "h4-l59-s05",
+                "h4-l59-s06",
+                "h4-l59-s07"
+              ]
+            },
+            {
+              "words": [
+                "阳光|yang2 guang1",
+                "高温|gao1 wen1",
+                "温度|wen1 du4",
+                "汗|han4"
+              ],
+              "sentences": [
+                "h4-l59-s08",
+                "h4-l59-s09",
+                "h4-l59-s10",
+                "h4-l59-s11"
+              ],
+              "practice": [
+                "h4-l59-s12",
+                "h4-l59-s13",
+                "h4-l59-s14"
+              ]
+            },
+            {
+              "words": [
+                "售票员|shou4 piao4 yuan2"
+              ],
+              "grammar": [
+                "h4-g333"
+              ],
+              "sentences": [
+                "h4-l59-s15",
+                "h4-l59-s16",
+                "h4-l59-s17",
+                "h4-l59-s18",
+                "h4-l59-s19"
+              ],
+              "practice": [
+                "h4-l59-s20",
+                "h4-l59-s21"
+              ]
+            },
+            {
+              "words": [
+                "深|shen1",
+                "凉|liang2",
+                "道|dao4",
+                "美好|mei3 hao3"
+              ],
+              "sentences": [
+                "h4-l59-s22",
+                "h4-l59-s23",
+                "h4-l59-s24",
+                "h4-l59-s25"
+              ],
+              "practice": [
+                "h4-l59-s26",
+                "h4-l59-s27",
+                "h4-l59-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l59-s29",
+                "h4-l59-s30",
+                "h4-l59-s31"
+              ],
+              "practice": [
+                "h4-l59-s32",
+                "h4-l59-s33",
+                "h4-l59-s34",
+                "h4-l59-s35",
+                "h4-l59-s36",
+                "h4-l59-s37"
+              ],
+              "variants": [
+                "h4-l59-v01",
+                "h4-l59-v02",
+                "h4-l59-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-st13",
+          "title": "Wo ist Haoran?",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "h4-t13",
+          "title": "Test: Mit dem Bus in den Südwesten",
+          "goal": "Du sprichst über Reisepläne, Busfahrt, Essen unterwegs und Natur und bildest Sätze mit 不是 …，就是 …, 一来一回 und 等.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l56-s02",
+            "h4-l56-s08",
+            "h4-l56-s15",
+            "h4-l56-s18",
+            "h4-l56-s23",
+            "h4-l56-s25",
+            "h4-l56-s32",
+            "h4-l57-s01",
+            "h4-l57-s08",
+            "h4-l57-s11",
+            "h4-l57-s16",
+            "h4-l57-s23",
+            "h4-l57-s29",
+            "h4-l58-s02",
+            "h4-l58-s09",
+            "h4-l58-s15",
+            "h4-l58-s22",
+            "h4-l58-s29",
+            "h4-l59-s02",
+            "h4-l59-s09",
+            "h4-l59-s15",
+            "h4-l59-s17",
+            "h4-l59-s22",
+            "h4-l59-s23"
+          ],
+          "write": [
+            "夜晚|ye4 wan3",
+            "喊|han3",
+            "挂|gua4",
+            "扔|reng1",
+            "例如|li4 ru2",
+            "由于|you2 yu2",
+            "土|tu3",
+            "产生|chan3 sheng1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l56-s02",
+                "h4-l56-s08",
+                "h4-l56-s15",
+                "h4-l56-s18",
+                "h4-l56-s23",
+                "h4-l56-s25",
+                "h4-l56-s32",
+                "h4-l57-s01"
+              ]
+            },
+            {
+              "review": [
+                "h4-l57-s08",
+                "h4-l57-s11",
+                "h4-l57-s16",
+                "h4-l57-s23",
+                "h4-l57-s29",
+                "h4-l58-s02",
+                "h4-l58-s09",
+                "h4-l58-s15"
+              ]
+            },
+            {
+              "review": [
+                "h4-l58-s22",
+                "h4-l58-s29",
+                "h4-l59-s02",
+                "h4-l59-s09",
+                "h4-l59-s15",
+                "h4-l59-s17",
+                "h4-l59-s22",
+                "h4-l59-s23"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-l57-zeichen",
+          "after": "h4-l57"
+        },
+        {
+          "id": "h4-u13-zeichen",
+          "after": "h4-st13"
+        }
+      ]
     }
   ]
 }

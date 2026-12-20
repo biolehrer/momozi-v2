@@ -2,7 +2,7 @@
   "level": 4,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "units": [
     {
@@ -302,6 +302,31 @@
         {
           "text": "Lieder, Bilder und Klaviere zählen",
           "sentence": "h4-l55-s27"
+        }
+      ]
+    },
+    {
+      "unit": "h4-u13",
+      "hanzi": "旅",
+      "pinyin": "lv3",
+      "meaning": "reisen",
+      "from": "旅行|lv3 xing2",
+      "can": [
+        {
+          "text": "eine Reise planen und ein Hotel buchen",
+          "sentence": "h4-l56-s23"
+        },
+        {
+          "text": "sagen: entweder das eine oder das andere",
+          "sentence": "h4-l56-s15"
+        },
+        {
+          "text": "über eine lange Fahrt hin und zurück sprechen",
+          "sentence": "h4-l57-s16"
+        },
+        {
+          "text": "sagen, ab wann etwas gilt",
+          "sentence": "h4-l59-s19"
         }
       ]
     }
