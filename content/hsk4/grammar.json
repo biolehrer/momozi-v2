@@ -3423,6 +3423,456 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-g390",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 251",
+      "title": "Insgesamt, ganz, allein, nur, mindestens: 共, 全, 光, 仅, 至少",
+      "summary": "Mit 共, 全, 光, 仅 und 至少 sagt man, wie viel etwas umfasst: alles zusammen, alles ohne Rest, allein schon, nur oder mindestens. 光书就有十公斤。 Allein die Bücher wiegen zehn Kilo.",
+      "explain": [
+        "共 (gòng) heißt „insgesamt“ und klingt geschriebener als 一共: 两个箱子共四十六公斤. 全 (quán) heißt „ganz, vollständig“ und steht vor dem Verb: 衣服已经全放进去了.",
+        "光 (guāng) heißt „bloß, allein schon“. Oft folgt 就: 光书就有十公斤. 仅 (jǐn) und 仅仅 (jǐnjǐn) heißen „nur“ und klingen geschrieben; im Gespräch sagt man meist 只 (zhǐ).",
+        "至少 (zhìshǎo) heißt „mindestens“ und steht vor dem Verb oder vor der Zahl: 至少带两件毛衣."
+      ],
+      "patterns": [
+        {
+          "form": "共 + Verb + Zahl",
+          "de": "insgesamt …"
+        },
+        {
+          "form": "全 + Verb",
+          "de": "ganz, vollständig"
+        },
+        {
+          "form": "光 + Nomen + 就 …",
+          "de": "allein schon …"
+        },
+        {
+          "form": "仅 (仅) + Verb / Zahl",
+          "de": "nur …"
+        }
+      ],
+      "examples": [
+        "h4-l64-s25",
+        "h4-l64-s26",
+        "h4-l64-s27",
+        "h4-l64-s28"
+      ],
+      "pitfalls": [
+        "全 steht vor dem Verb, nicht vor dem Nomen: 衣服全放进去了, nicht 全衣服放进去了 (dafür 所有的衣服)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g391",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 257",
+      "title": "Bloß nicht und nichts anderes: 千万, 只好",
+      "summary": "Mit 千万 (qiānwàn) bittet man dringend: 千万别忘了护照！ Vergiss bloß nicht deinen Pass! Mit 只好 (zhǐhǎo) sagt man, dass einem nichts anderes übrig bleibt.",
+      "explain": [
+        "千万 steht vor 别 oder 不要 („bloß nicht“) oder vor 要 („unbedingt“): 到了汉堡，千万要给妈妈打电话. Man sagt es zu jemand anderem, nicht über sich selbst.",
+        "只好 steht vor dem Verb. Davor steht meist der Grund: 箱子太重了，欣怡只好拿出几本书. Man hätte es lieber anders gemacht, aber es geht nicht anders.",
+        "Als Zahl heißt 千万 „zehn Millionen“; als Wort für „bloß, unbedingt“ steht es immer vor dem Verb."
+      ],
+      "patterns": [
+        {
+          "form": "千万 + 别 / 不要 + Verb",
+          "de": "bloß nicht …"
+        },
+        {
+          "form": "千万 + 要 + Verb",
+          "de": "unbedingt …"
+        },
+        {
+          "form": "Grund，Subjekt + 只好 + Verb",
+          "de": "da bleibt nichts anderes übrig, als …"
+        }
+      ],
+      "examples": [
+        "h4-l64-s09",
+        "h4-l64-s10",
+        "h4-l64-s11",
+        "h4-l64-s12"
+      ],
+      "pitfalls": [
+        "千万 bittet andere: 你千万别忘了. Über sich selbst sagt man 我一定不会忘."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g392",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 271",
+      "title": "Mit Reden und Lachen: 有说有笑",
+      "summary": "Mit 有 A 有 B sagt man, dass zwei Dinge zusammen da sind. Am häufigsten ist 有说有笑 (yǒu shuō yǒu xiào): reden und lachen. 大家有说有笑地吃饺子。 Alle essen Jiaozi, reden und lachen.",
+      "explain": [
+        "A und B sind zwei einsilbige Wörter, die zusammengehören, meist zwei Verben. Die Wendung steht vor einem Verb, verbunden durch das Hilfswort de: 有说有笑地吃饭 (yǒu shuō yǒu xiào de chī fàn). Oder sie steht allein als Prädikat: 他们一路有说有笑.",
+        "Es ist eine feste Form mit vier Silben. Man kann sie nicht mit jedem Wortpaar frei bilden; lerne sie als Ganzes."
+      ],
+      "patterns": [
+        {
+          "form": "有说有笑",
+          "de": "redend und lachend"
+        },
+        {
+          "form": "有说有笑地 (yǒu shuō yǒu xiào de) + Verb",
+          "de": "beim … reden und lachen"
+        }
+      ],
+      "examples": [
+        "h4-l65-s09",
+        "h4-l65-s12",
+        "h4-l65-s14"
+      ],
+      "pitfalls": [
+        "Nicht mit 很 davor: 大家有说有笑, nicht 大家很有说有笑."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g393",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 252",
+      "title": "Nie und eigentlich: 从来, 从不, 本来",
+      "summary": "从来 (cónglái) steht fast immer mit einer Verneinung und heißt „noch nie, nie“: 欣怡从来没有离开家这么长时间。 Xinyi war noch nie so lange von zu Hause weg. 本来 (běnlái) heißt „eigentlich, ursprünglich“.",
+      "explain": [
+        "从来没(有) + Verb + guo sagt, dass etwas bis jetzt nie geschehen ist. 从来不 und das kürzere, geschriebenere 从不 sagen, dass jemand etwas grundsätzlich nie tut: 保罗从不迟到.",
+        "本来 nennt, was zuerst geplant oder so war, bevor es sich änderte: 丽娜本来只打算在北京学一年. Oft folgt 可是, 后来 oder 现在.",
+        "原来 heißt auch „ursprünglich“, aber vor allem „ach so, wie sich zeigt“: 原来他去买礼物了. Wo etwas Neues herauskommt, steht 原来, nicht 本来."
+      ],
+      "patterns": [
+        {
+          "form": "从来没(有) + Verb + guo, etwa 从来没去过 (cónglái méi qùguo)",
+          "de": "noch nie …"
+        },
+        {
+          "form": "从来不 / 从不 + Verb",
+          "de": "nie, grundsätzlich nicht"
+        },
+        {
+          "form": "本来 …，(可是 / 后来) …",
+          "de": "eigentlich …, aber dann …"
+        }
+      ],
+      "examples": [
+        "h4-l65-s33",
+        "h4-l65-s34",
+        "h4-l65-s35",
+        "h4-l65-s36"
+      ],
+      "pitfalls": [
+        "Ohne Verneinung steht 从来 kaum: Man sagt 他从来不迟到, nicht 他从来迟到."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g394",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Abschied nehmen",
+      "summary": "Wer in China eine weite Reise antritt, wird selten allein gelassen: Familie und Freunde essen vorher mit ihm und bringen ihn zum Bahnhof oder Flughafen. Ein Sprichwort aus dem Norden sagt: 上车饺子，下车面 (shàng chē jiǎozi, xià chē miàn), zum Abschied Jiaozi, zur Ankunft Nudeln.",
+      "explain": [
+        "Die Jiaozi wünschen eine gute Reise und ein baldiges Wiedersehen, die langen Nudeln für den Heimkehrenden ein langes Zusammensein. So erklärt es etwa ein Bericht der Shanghaier Nachrichtenseite Pengpai vom Juli 2018.",
+        "Schon vor zweitausend Jahren brachte man Reisende aus Chang’an (heute Xi’an) bis zu einer Brücke und brach dort einen Weidenzweig ab. Weide heißt 柳 (liǔ) und klingt fast wie 留 (liú) „bleiben“. An den großen Straßen standen Rastpavillons, 长亭 (chángtíng); das Wort steht in Gedichten bis heute für den Abschied.",
+        "Beim Abschied sagt man 一路平安 (yílù píng’ān) „gute Reise“, und zur Ankunft fragt man, ob die Reise gut war."
+      ],
+      "patterns": [
+        {
+          "form": "上车饺子，下车面 (shàng chē jiǎozi, xià chē miàn)",
+          "de": "zum Abschied Jiaozi, zur Ankunft Nudeln"
+        },
+        {
+          "form": "一路平安 (yílù píng’ān)",
+          "de": "gute Reise"
+        },
+        {
+          "form": "柳 (liǔ) – 留 (liú)",
+          "de": "Weide – bleiben"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g395",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 327",
+      "title": "Wenn, dann, sonst: 要是 …，就 …，否则 …",
+      "summary": "Mit 要是 …，就 …，否则 … sagt man, was jemand tun soll und was sonst passiert: 要是到了，就给妈妈打个电话，否则她会一直担心。 Wenn du angekommen bist, ruf deine Mutter an, sonst macht sie sich die ganze Zeit Sorgen.",
+      "explain": [
+        "Der Satz verbindet 要是 … 就 … (Lektion {lektion:h4-g123}) mit 否则 (Lektion {lektion:h4-g05}): erst die Bedingung, dann der Rat, zuletzt die Folge, wenn man ihn nicht befolgt. 就 darf fehlen.",
+        "Die Folge mit 否则 ist meist etwas Unangenehmes, oft mit 会 oder 就 … 了: 否则就来不及了."
+      ],
+      "patterns": [
+        {
+          "form": "要是 + Bedingung，就 + Rat，否则 + Folge",
+          "de": "wenn …, dann …, sonst …"
+        },
+        {
+          "form": "Rat，否则 + Folge",
+          "de": "…, sonst …"
+        }
+      ],
+      "examples": [
+        "h4-l66-s17",
+        "h4-l66-s18",
+        "h4-l66-s19"
+      ],
+      "pitfalls": [
+        "否则 steht vor der Folge, nicht vor dem Rat: 快走吧，否则来不及了, nicht 否则快走吧."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g396",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 326, 327, 325",
+      "title": "Gegenüberstellung: 如果, 要是, 的话, 否则",
+      "summary": "如果, 要是 und … 的话 sagen alle „wenn, falls“. 否则 dreht es um und nennt, was passiert, wenn man etwas nicht tut.",
+      "explain": [
+        "如果 (Lektion {lektion:h3-g33}) passt überall, im Gespräch wie im Text. 要是 (Lektion {lektion:h4-g123}) klingt mehr nach Gespräch. … 的话 (Lektion {lektion:h3-g56}) steht hinter der Bedingung, allein oder zusätzlich: 如果你想家的话.",
+        "否则 (Lektion {lektion:h4-g05}) heißt „sonst“: Vorn steht, was man tun soll, dahinter, was sonst geschieht."
+      ],
+      "patterns": [
+        {
+          "form": "如果 / 要是 …，就 …",
+          "de": "wenn …, dann …"
+        },
+        {
+          "form": "…的话，…",
+          "de": "falls …"
+        },
+        {
+          "form": "…，否则 …",
+          "de": "…, sonst …"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "如果",
+            "text": "Das allgemeine „wenn“, gesprochen und geschrieben.",
+            "sentence": "h4-l66-s41"
+          },
+          {
+            "label": "要是",
+            "text": "Wie 如果, aber mehr im Gespräch.",
+            "sentence": "h4-l66-s17"
+          },
+          {
+            "label": "的话",
+            "text": "Steht hinter der Bedingung, oft ganz locker ohne 如果.",
+            "sentence": "h4-l66-s42"
+          },
+          {
+            "label": "否则",
+            "text": "Nennt die Folge, wenn man es nicht tut.",
+            "sentence": "h4-l66-s19"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Es ist spät: Xinyi muss jetzt durch die Kontrolle, sonst verpasst sie den Flug.",
+            "answer": "h4-l66-s19",
+            "wrong": [
+              "h4-l66-s42"
+            ],
+            "why": "Hier geht es darum, was sonst passiert: Das sagt 否则."
+          },
+          {
+            "situation": "Xinyi lädt alle ganz locker nach Hamburg ein, falls sie Zeit haben.",
+            "answer": "h4-l66-s42",
+            "wrong": [
+              "h4-l66-s41"
+            ],
+            "why": "… 的话 hinter der Bedingung klingt locker und passt zu einer Einladung unter Freunden."
+          },
+          {
+            "situation": "Xinyis Mutter sagt, was Xinyi nach der Landung tun soll und was sonst passiert.",
+            "answer": "h4-l66-s17",
+            "wrong": [
+              "h4-l66-s41"
+            ],
+            "why": "Bedingung, Rat und Folge in einem Satz: 要是 …，就 …，否则 …."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g397",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 307",
+      "title": "Nicht so gut wie: A 不如 B",
+      "summary": "A 不如 B heißt „A ist nicht so gut wie B“: 汉堡的天气不如北京好。 Das Wetter in Hamburg ist nicht so gut wie in Peking. Ohne Adjektiv heißt es „lieber B“.",
+      "explain": [
+        "Hinter B kann ein Adjektiv stehen, das sagt, worin A nicht so gut ist: 坐公交车不如骑自行车快. Es ist fast immer ein positives Wort (好, 快, 好吃, 有意思).",
+        "Ohne Adjektiv rät 不如 zu etwas Besserem: 每天吃外卖，不如自己做饭 – statt jeden Tag zu bestellen, kocht man lieber selbst.",
+        "没有 (Lektion {lektion:h2-g16}) sagt dasselbe, klingt aber neutraler: 汉堡没有北京那么热."
+      ],
+      "patterns": [
+        {
+          "form": "A 不如 B + Adjektiv",
+          "de": "A ist nicht so … wie B"
+        },
+        {
+          "form": "A，不如 B",
+          "de": "statt A lieber B"
+        }
+      ],
+      "examples": [
+        "h4-l67-s09",
+        "h4-l67-s10",
+        "h4-l67-s11",
+        "h4-l67-s12"
+      ],
+      "pitfalls": [
+        "Kein 很 vor dem Adjektiv: 不如北京好, nicht 不如北京很好."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g398",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 308",
+      "title": "Im Vergleich: 跟 … 相比",
+      "summary": "跟 … 相比 (gēn … xiāngbǐ) heißt „im Vergleich zu …“ und steht am Satzanfang: 跟北京相比，汉堡安静多了。 Im Vergleich zu Peking ist Hamburg viel ruhiger.",
+      "explain": [
+        "Nach dem Komma folgt, worin sich das Zweite unterscheidet, oft mit 更, 多了 oder 一些. So kann man Städte, Zeiten oder Menschen ausführlicher vergleichen als mit 比.",
+        "Statt 跟 steht im Text auch 和 oder 与: 与北京相比. Die Wendung klingt etwas geschriebener als 比."
+      ],
+      "patterns": [
+        {
+          "form": "跟 A 相比，B …",
+          "de": "im Vergleich zu A ist B …"
+        },
+        {
+          "form": "跟 A 相比，B 更 …",
+          "de": "im Vergleich zu A ist B noch …"
+        }
+      ],
+      "examples": [
+        "h4-l67-s25",
+        "h4-l67-s26",
+        "h4-l67-s29"
+      ],
+      "pitfalls": [
+        "相比 steht am Ende des ersten Teils: 跟北京相比，…, nicht 相比跟北京."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g399",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 307, 308",
+      "title": "Gegenüberstellung: 比, 没有, 不如, 跟 … 相比",
+      "summary": "Alle vier vergleichen zwei Dinge. 比 sagt, wer mehr hat; 没有 und 不如 sagen, wer weniger hat; 跟 … 相比 leitet einen längeren Vergleich ein.",
+      "explain": [
+        "A 比 B (Lektion {lektion:h2-g12}) heißt „A ist …er als B“. A 没有 B (那么) … (Lektion {lektion:h2-g16}) heißt „A ist nicht so … wie B“. A 不如 B (Lektion {lektion:h4-g397}) heißt dasselbe, klingt aber wertender: B ist besser.",
+        "跟 A 相比 (Lektion {lektion:h4-g398}) steht vorn und stellt A als Maßstab hin; dahinter folgt der Unterschied, oft mit 更 oder 多了."
+      ],
+      "patterns": [
+        {
+          "form": "A 比 B + Adjektiv",
+          "de": "A ist …er als B"
+        },
+        {
+          "form": "A 没有 B (那么) + Adjektiv",
+          "de": "A ist nicht so … wie B"
+        },
+        {
+          "form": "A 不如 B + Adjektiv",
+          "de": "A ist nicht so gut / … wie B"
+        },
+        {
+          "form": "跟 A 相比，B …",
+          "de": "im Vergleich zu A ist B …"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "比",
+            "text": "A hat mehr davon als B.",
+            "sentence": "h4-l67-s41"
+          },
+          {
+            "label": "没有",
+            "text": "A hat weniger davon als B, ganz neutral.",
+            "sentence": "h4-l67-s42"
+          },
+          {
+            "label": "不如",
+            "text": "A ist nicht so gut wie B: Man findet B besser.",
+            "sentence": "h4-l67-s09"
+          },
+          {
+            "label": "跟 … 相比",
+            "text": "A steht vorn als Maßstab, dann folgt der Unterschied.",
+            "sentence": "h4-l67-s25"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Xinyi findet das Wetter in Peking besser als in Hamburg.",
+            "answer": "h4-l67-s09",
+            "wrong": [
+              "h4-l67-s41"
+            ],
+            "why": "不如 sagt, dass Peking besser ist. Der Satz mit 比 sagt nur, dass Hamburg kühler ist."
+          },
+          {
+            "situation": "Xinyi sagt ganz neutral, dass es in Hamburg weniger heiß ist.",
+            "answer": "h4-l67-s42",
+            "wrong": [
+              "h4-l67-s09"
+            ],
+            "why": "没有 … 那么 vergleicht ohne Urteil; 不如 würde sagen, dass Peking besser ist."
+          },
+          {
+            "situation": "Xinyi stellt Peking als Maßstab hin und erzählt, wie anders Hamburg ist.",
+            "answer": "h4-l67-s25",
+            "wrong": [
+              "h4-l67-s42"
+            ],
+            "why": "跟北京相比 setzt Peking vorn als Maßstab, danach kommt der Unterschied."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
