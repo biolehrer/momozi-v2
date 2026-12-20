@@ -7,7 +7,7 @@ const S = (lesson: string, n: number, ...words: string[]) => ({ id: `${lesson}-s
 const text = (id: string, chars: number) => ({ id, lines: [{ zh: '好'.repeat(chars) }] })
 
 /** Stufe mit Lektionen in 2 Einheiten; l1 führt 把 mit Karte g1 ein, l2b und l4 bringen keine neuen Wörter */
-function level(n: number, opts: { later?: number; test?: boolean; podcasts?: number[] } = {}): ReuseLevel {
+function level(n: number, opts: { later?: number; test?: boolean; podcasts?: number[]; conversations?: number[] } = {}): ReuseLevel {
   const p = `h${n}`
   const later = opts.later ?? 3
   const sentences = [
@@ -20,6 +20,7 @@ function level(n: number, opts: { later?: number; test?: boolean; podcasts?: num
     S(`${p}-l4`, 2, '新'),
   ]
   const pod = opts.podcasts ?? [10, 10, 10, 20, 20, 20]
+  const conv = opts.conversations ?? []
   return {
     level: n,
     units: [
@@ -30,6 +31,7 @@ function level(n: number, opts: { later?: number; test?: boolean; podcasts?: num
           { id: `${p}-l2`, kind: 'neu', words: [W('新')] },
           { id: `${p}-l2b`, kind: 'neu', words: [] },
           ...pod.slice(0, 3).map((_, i) => ({ id: `${p}-pc${i + 1}`, kind: 'podcast' })),
+          ...conv.slice(0, 3).map((_, i) => ({ id: `${p}-cv${i + 1}`, kind: 'gespraech' })),
         ],
       },
       {
@@ -38,6 +40,7 @@ function level(n: number, opts: { later?: number; test?: boolean; podcasts?: num
           { id: `${p}-l3`, kind: 'neu', words: [W('旧')] },
           { id: `${p}-l4`, kind: 'neu', words: [] },
           ...pod.slice(3).map((_, i) => ({ id: `${p}-pc${i + 4}`, kind: 'podcast' })),
+          ...conv.slice(3).map((_, i) => ({ id: `${p}-cv${i + 4}`, kind: 'gespraech' })),
           ...(opts.test === false ? [] : [{ id: `${p}-l5`, kind: 'test' }]),
         ],
       },
@@ -45,6 +48,7 @@ function level(n: number, opts: { later?: number; test?: boolean; podcasts?: num
     sentences,
     grammar: [{ id: `${p}-g1`, title: 'Der 把-Satz', patterns: [{ form: 'A + 把 + Ding + Verb' }] }],
     podcasts: pod.map((c, i) => text(`${p}-pc${i + 1}`, c)),
+    conversations: conv.map((c, i) => text(`${p}-cv${i + 1}`, c)),
   }
 }
 
@@ -80,7 +84,14 @@ describe('checkReuse', () => {
 
   it('meldet Texte, die zum Ende nicht länger werden', () => {
     const r = checkReuse([level(4, { podcasts: [20, 20, 20, 10, 10, 10] })])
-    expect(r.problems).toEqual(['HSK 4, Texte werden nicht länger: Podcasts: im letzten Drittel 10 Schriftzeichen, im ersten 20'])
+    expect(r.problems).toEqual(['HSK 4, Texte werden nicht um 15 % länger: Podcasts: im letzten Drittel 10 Schriftzeichen, im ersten 20'])
+  })
+
+  it('verlangt spürbares Wachstum, auch bei Gesprächen', () => {
+    const r = checkReuse([level(4, { podcasts: [100, 100, 100, 108, 108, 108], conversations: [100, 100, 100, 115, 115, 115] })])
+    expect(r.problems).toEqual(['HSK 4, Texte werden nicht um 15 % länger: Podcasts: im letzten Drittel 108 Schriftzeichen, im ersten 100'])
+    const g = checkReuse([level(4, { conversations: [100, 100, 100, 110, 110, 110] })])
+    expect(g.problems).toEqual(['HSK 4, Texte werden nicht um 15 % länger: Gespräche: im letzten Drittel 110 Schriftzeichen, im ersten 100'])
   })
 
   it('verlangt, dass die Wörter der Stufe davor im Gebrauch bleiben', () => {

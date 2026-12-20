@@ -9,14 +9,16 @@
 //    Satzbauregeln), Kultur-Karten und Gegenüberstellungen misst die Regel nicht.
 // 3. Mindestens MIN_PREV_SHARE der neuen Wörter der Stufe davor stehen in Lernsätzen dieser Stufe.
 // 4. Jede Hälfte der Stufe hat eine Wiederholungslektion ohne neue Wörter (kind „neu“, words leer).
-// 5. Geschichten (ohne Alltagstexte) und Podcasts werden länger: Im letzten Drittel des Pfads haben sie im Mittel mehr
-//    Schriftzeichen als im ersten.
+// 5. Geschichten (ohne Alltagstexte), Gespräche und Podcasts werden spürbar länger: Im letzten Drittel des Pfads haben sie
+//    im Mittel mindestens MIN_TEXT_GROWTH mehr Schriftzeichen als im ersten. Ein paar Zeichen mehr reichen nicht, denn ab
+//    HSK 4 sollen die letzten Rollen den oberen Rand des Textbands erreichen (text-shape.ts).
 import type { Problems } from './rules.ts'
 
 export const REUSE_FROM_LEVEL = 4
 export const MIN_SENTENCES = 3
 export const MIN_LATER_LESSONS = 3
 export const MIN_PREV_SHARE = 0.8
+export const MIN_TEXT_GROWTH = 0.15
 
 interface Item {
   id: string
@@ -42,6 +44,7 @@ export interface ReuseLevel {
   sentences: { id: string; words: string[] }[]
   grammar: Card[]
   stories?: Text[]
+  conversations?: Text[]
   podcasts?: Text[]
 }
 
@@ -139,10 +142,11 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
         .map(({ h, i }) => `${i === 0 ? 'erste' : 'zweite'} Hälfte (${h[0].id} bis ${h[h.length - 1].id})`),
     )
 
-    // 5. Texte werden länger
+    // 5. Texte werden spürbar länger
     const position = new Map(path.map((l, i) => [l.id, i]))
     for (const [name, texts] of [
       ['Geschichten', (lv.stories ?? []).filter((t) => !t.form)],
+      ['Gespräche', lv.conversations ?? []],
       ['Podcasts', lv.podcasts ?? []],
     ] as const) {
       const placed = texts.filter((t) => position.has(t.id)).sort((a, b) => position.get(a.id)! - position.get(b.id)!)
@@ -150,8 +154,10 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
       const third = Math.floor(placed.length / 3)
       const first = mean(placed.slice(0, third).map(han))
       const last = mean(placed.slice(-third).map(han))
-      if (last <= first)
-        report('Texte werden nicht länger', [`${name}: im letzten Drittel ${Math.round(last)} Schriftzeichen, im ersten ${Math.round(first)}`])
+      if (last < first * (1 + MIN_TEXT_GROWTH))
+        report(`Texte werden nicht um ${Math.round(MIN_TEXT_GROWTH * 100)} % länger`, [
+          `${name}: im letzten Drittel ${Math.round(last)} Schriftzeichen, im ersten ${Math.round(first)}`,
+        ])
     }
   }
   return { summary: `${judged} fertige Stufen gemessen, Pflicht ab HSK ${REUSE_FROM_LEVEL}`, problems, notes }

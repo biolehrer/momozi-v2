@@ -463,6 +463,7 @@ section('Wiederholen und Steigern je Stufe', () => {
       sentences: list('sentences', 'sentences'),
       grammar: list('grammar', 'grammar'),
       stories: list('stories', 'stories'),
+      conversations: list('conversations', 'conversations'),
       podcasts: list('podcasts', 'podcasts'),
     })
   }
