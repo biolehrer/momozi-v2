@@ -12741,6 +12741,806 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-cv16",
+      "title": "Nur ein Freund",
+      "scene": "Mittags in der Mensa setzt sich eine Studentin aus Lenas Gruppe zu ihr.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "tongxue": {
+          "name": "同学",
+          "de": "die Studentin",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv16-01",
+          "who": "tongxue",
+          "zh": "丽娜，我可以坐这儿吗？我们是一个小组的。",
+          "words": [
+            "丽娜|li4 na4",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "坐|zuo4",
+            "这儿|zhe4 r5",
+            "吗|ma5",
+            "我们|wo3 men5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "小组|xiao3 zu3",
+            "的|de5"
+          ],
+          "spoken": "li4 na4 , wo2/ke2 yi3/zuo4/zhe4 r5/ma5 ? wo3 men5/shi4/yi2/ge5/xiao2 zu3/de5 .",
+          "de": "Lena, darf ich mich hierher setzen? Wir sind in derselben Gruppe.",
+          "lit": "Lena, kann ich hier sitzen? Wir sind von einer Gruppe."
+        },
+        {
+          "id": "h4-cv16-02",
+          "who": "lena",
+          "zh": "当然可以，你坐吧。",
+          "words": [
+            "当然|dang1 ran2",
+            "可以|ke3 yi3",
+            "你|ni3",
+            "坐|zuo4",
+            "吧|ba5"
+          ],
+          "spoken": "dang1 ran2/ke2 yi3 , ni3/zuo4/ba5 .",
+          "de": "Natürlich, setz dich.",
+          "lit": "Natürlich kannst du, setz dich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，这儿有人。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "这儿|zhe4 r5",
+                  "有|you3",
+                  "人|ren2"
+                ],
+                "spoken": "bu4 xing2 , zhe4 r5/you3/ren2 .",
+                "de": "Nein, hier sitzt schon jemand.",
+                "why": "Der Platz ist frei, und du freust dich über Gesellschaft."
+              },
+              {
+                "zh": "对不起，我不认识你。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "你|ni3"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/bu2/ren4 shi5/ni3 .",
+                "de": "Entschuldigung, ich kenne dich nicht.",
+                "why": "Ihr seid in derselben Gruppe."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv16-03",
+          "who": "tongxue",
+          "zh": "你的汉语真好。我们组只有你一个外国人，你是故意选我们组的吗？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "真|zhen1",
+            "好|hao3",
+            "我们|wo3 men5",
+            "组|zu3",
+            "只有|zhi3 you3",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "外国|wai4 guo2",
+            "人|ren2",
+            "你|ni3",
+            "是|shi4",
+            "故意|gu4 yi4",
+            "选|xuan3",
+            "我们|wo3 men5",
+            "组|zu3",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/de5/han4 yu3/zhen1/hao3 . wo3 men5/zu2/zhi2 you2/ni3/yi2/ge5/wai4 guo2/ren2 , ni3/shi4/gu4 yi4/xuan2/wo3 men5/zu3/de5/ma5 ?",
+          "de": "Dein Chinesisch ist wirklich gut. Du bist die einzige Ausländerin in unserer Gruppe. Hast du sie absichtlich gewählt?",
+          "lit": "Dein Chinesisch ist wirklich gut. Unsere Gruppe hat nur dich als einzige Ausländerin, hast du unsere Gruppe absichtlich gewählt?"
+        },
+        {
+          "id": "h4-cv16-04",
+          "who": "lena",
+          "zh": "是的，我想多说汉语，所以故意选了这个小组。",
+          "words": [
+            "是|shi4",
+            "的|de5",
+            "我|wo3",
+            "想|xiang3",
+            "多|duo1",
+            "说|shuo1",
+            "汉语|han4 yu3",
+            "所以|suo3 yi3",
+            "故意|gu4 yi4",
+            "选|xuan3",
+            "了|le5",
+            "这个|zhe4 ge5",
+            "小组|xiao3 zu3"
+          ],
+          "spoken": "shi4/de5 , wo2/xiang3/duo1/shuo1/han4 yu3 , suo2 yi3/gu4 yi4/xuan3/le5/zhe4 ge5/xiao2 zu3 .",
+          "de": "Ja, ich will mehr Chinesisch sprechen, darum habe ich mir diese Gruppe absichtlich ausgesucht.",
+          "lit": "Ja, ich will viel Chinesisch sprechen, darum habe ich absichtlich diese Gruppe gewählt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不是，我不会说汉语。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "汉语|han4 yu3"
+                ],
+                "spoken": "bu2/shi4 , wo3/bu2/hui4/shuo1/han4 yu3 .",
+                "de": "Nein, ich spreche kein Chinesisch.",
+                "why": "Du sprichst gerade Chinesisch mit ihr."
+              },
+              {
+                "zh": "是的，因为我们组的人最少。",
+                "words": [
+                  "是|shi4",
+                  "的|de5",
+                  "因为|yin1 wei4",
+                  "我们|wo3 men5",
+                  "组|zu3",
+                  "的|de5",
+                  "人|ren2",
+                  "最|zui4",
+                  "少|shao3"
+                ],
+                "spoken": "shi4/de5 , yin1 wei4/wo3 men5/zu3/de5/ren2/zui4/shao3 .",
+                "de": "Ja, weil unsere Gruppe die wenigsten Leute hat.",
+                "why": "Dir geht es ums Chinesischsprechen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv16-05",
+          "who": "tongxue",
+          "zh": "可是我正在学德语，很想跟你练习练习。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "正在|zheng4 zai4",
+            "学|xue2",
+            "德语|de2 yu3",
+            "很|hen3",
+            "想|xiang3",
+            "跟|gen1",
+            "你|ni3",
+            "练习练习|lian4 xi2 lian4 xi2"
+          ],
+          "spoken": "ke3 shi4/wo3/zheng4 zai4/xue2/de2 yu3 , hen2/xiang3/gen1/ni3/lian4 xi2 lian4 xi2 .",
+          "de": "Aber ich lerne gerade Deutsch und würde gern mit dir üben.",
+          "lit": "Aber ich lerne gerade Deutsch und möchte sehr gern mit dir ein bisschen üben."
+        },
+        {
+          "id": "h4-cv16-06",
+          "who": "lena",
+          "zh": "那我们互相学习吧：吃饭的时候说汉语，喝咖啡的时候说德语。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "互相|hu4 xiang1",
+            "学习|xue2 xi2",
+            "吧|ba5",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "说|shuo1",
+            "汉语|han4 yu3",
+            "喝|he1",
+            "咖啡|ka1 fei1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "说|shuo1",
+            "德语|de2 yu3"
+          ],
+          "spoken": "na4/wo3 men5/hu4 xiang1/xue2 xi2/ba5 : chi1/fan4/de5/shi2 hou5/shuo1/han4 yu3 , he1/ka1 fei1/de5/shi2 hou5/shuo1/de2 yu3 .",
+          "de": "Dann lernen wir voneinander: beim Essen Chinesisch, beim Kaffee Deutsch.",
+          "lit": "Dann lernen wir voneinander: Beim Essen sprechen wir Chinesisch, beim Kaffeetrinken Deutsch.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，我只想说汉语。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "我|wo3",
+                  "只|zhi3",
+                  "想|xiang3",
+                  "说|shuo1",
+                  "汉语|han4 yu3"
+                ],
+                "spoken": "bu4 xing2 , wo2/zhi2/xiang3/shuo1/han4 yu3 .",
+                "de": "Nein, ich will nur Chinesisch sprechen.",
+                "why": "Du willst ihr gern beim Deutschlernen helfen."
+              },
+              {
+                "zh": "好，那我们以后只说德语。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "以后|yi3 hou4",
+                  "只|zhi3",
+                  "说|shuo1",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "hao3 , na4/wo3 men5/yi3 hou4/zhi3/shuo1/de2 yu3 .",
+                "de": "Gut, dann sprechen wir ab jetzt nur Deutsch.",
+                "why": "Du willst auch Chinesisch üben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv16-07",
+          "who": "tongxue",
+          "zh": "好！我学德语，首先是因为一个播客，其次是因为我想去德国读书。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "学|xue2",
+            "德语|de2 yu3",
+            "首先|shou3 xian1",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "一|yi1",
+            "个|ge4",
+            "播客|bo1 ke4",
+            "其次|qi2 ci4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "我|wo3",
+            "想|xiang3",
+            "去|qu4",
+            "德国|de2 guo2",
+            "读书|du2 shu1"
+          ],
+          "spoken": "hao3 ! wo3/xue2/de2 yu3 , shou3 xian1/shi4/yin1 wei4/yi2/ge5/bo1 ke4 , qi2 ci4/shi4/yin1 wei4/wo2/xiang3/qu4/de2 guo2/du2 shu1 .",
+          "de": "Super! Ich lerne Deutsch vor allem wegen eines Podcasts und außerdem, weil ich in Deutschland studieren will.",
+          "lit": "Gut! Ich lerne Deutsch zuerst wegen eines Podcasts, zweitens, weil ich in Deutschland studieren will."
+        },
+        {
+          "id": "h4-cv16-08",
+          "who": "lena",
+          "zh": "什么播客？",
+          "words": [
+            "什么|shen2 me5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "shen2 me5/bo1 ke4 ?",
+          "de": "Was für ein Podcast?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你去德国做什么？",
+                "words": [
+                  "你|ni3",
+                  "去|qu4",
+                  "德国|de2 guo2",
+                  "做|zuo4",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "ni3/qu4/de2 guo2/zuo4/shen2 me5 ?",
+                "de": "Was machst du in Deutschland?",
+                "why": "Das hat sie gerade gesagt: studieren."
+              },
+              {
+                "zh": "我从来不听播客。",
+                "words": [
+                  "我|wo3",
+                  "从来|cong2 lai2",
+                  "不|bu4",
+                  "听|ting1",
+                  "播客|bo1 ke4"
+                ],
+                "spoken": "wo3/cong2 lai2/bu4/ting1/bo1 ke4 .",
+                "de": "Ich höre nie Podcasts.",
+                "why": "Du hörst jede Sendung von Xinyi und Haoran."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv16-09",
+          "who": "tongxue",
+          "zh": "欣怡和浩然的播客。欣怡现在就在汉堡，每个星期都说一点儿德国的生活。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "播客|bo1 ke4",
+            "欣怡|xin1 yi2",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "说|shuo1",
+            "一点儿|yi4 dian3 r5",
+            "德国|de2 guo2",
+            "的|de5",
+            "生活|sheng1 huo2"
+          ],
+          "spoken": "xin1 yi2/he2/hao4 ran2/de5/bo1 ke4 . xin1 yi2/xian4 zai4/jiu4/zai4/han4 bao3 , mei3/ge5/xing1 qi1/dou1/shuo1/yi4 dian3 r5/de2 guo2/de5/sheng1 huo2 .",
+          "de": "Der Podcast von Xinyi und Haoran. Xinyi ist gerade in Hamburg und erzählt jede Woche ein bisschen vom Leben in Deutschland.",
+          "lit": "Der Podcast von Xinyi und Haoran. Xinyi ist jetzt gerade in Hamburg und erzählt jede Woche ein bisschen über das deutsche Leben."
+        },
+        {
+          "id": "h4-cv16-10",
+          "who": "lena",
+          "zh": "我知道这个播客，我每次都听。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "这个|zhe4 ge5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "听|ting1"
+          ],
+          "spoken": "wo3/zhi1 dao4/zhe4 ge5/bo1 ke4 , wo2/mei3/ci4/dou1/ting1 .",
+          "de": "Den Podcast kenne ich, ich höre jede Folge.",
+          "lit": "Ich kenne diesen Podcast, ich höre ihn jedes Mal.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我没听说过这个播客。",
+                "words": [
+                  "我|wo3",
+                  "没|mei2",
+                  "听说|ting1 shuo1",
+                  "过|guo5",
+                  "这个|zhe4 ge5",
+                  "播客|bo1 ke4"
+                ],
+                "spoken": "wo3/mei2/ting1 shuo1/guo5/zhe4 ge5/bo1 ke4 .",
+                "de": "Von dem Podcast habe ich noch nie gehört.",
+                "why": "Du hörst jede Sendung."
+              },
+              {
+                "zh": "欣怡不在汉堡，她在北京。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "不|bu4",
+                  "在|zai4",
+                  "汉堡|han4 bao3",
+                  "她|ta1",
+                  "在|zai4",
+                  "北京|bei3 jing1"
+                ],
+                "spoken": "xin1 yi2/bu2/zai4/han4 bao3 , ta1/zai4/bei3 jing1 .",
+                "de": "Xinyi ist nicht in Hamburg, sondern in Peking.",
+                "why": "Xinyi ist gerade in Hamburg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv16-11",
+          "who": "tongxue",
+          "zh": "我最想知道，播客里那个“朋友”是谁。四月的那个视频，你看过吗？",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "播客|bo1 ke4",
+            "里|li3",
+            "那个|na4 ge5",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "谁|shei2",
+            "四|si4",
+            "月|yue4",
+            "的|de5",
+            "那个|na4 ge5",
+            "视频|shi4 pin2",
+            "你|ni3",
+            "看|kan4",
+            "过|guo5",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/zui4/xiang3/zhi1 dao4 , bo1 ke4/li3/na4 ge5/peng2 you5/shi4/shei2 . si4/yue4/de5/na4 ge5/shi4 pin2 , ni3/kan4/guo5/ma5 ?",
+          "de": "Am meisten will ich wissen, wer der „Freund“ aus dem Podcast ist. Hast du das Video vom April gesehen?",
+          "lit": "Ich will am meisten wissen, wer jener „Freund“ im Podcast ist. Jenes Video vom April, hast du es gesehen?"
+        },
+        {
+          "id": "h4-cv16-12",
+          "who": "lena",
+          "zh": "看过。可是这个我也不知道。",
+          "words": [
+            "看|kan4",
+            "过|guo5",
+            "可是|ke3 shi4",
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "kan4/guo5 . ke3 shi4/zhe4 ge5/wo2/ye3/bu4/zhi1 dao4 .",
+          "de": "Ja, hab ich. Aber das weiß ich auch nicht.",
+          "lit": "Gesehen. Aber das weiß ich auch nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我知道，就是浩然自己！",
+                "words": [
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "就是|jiu4 shi4",
+                  "浩然|hao4 ran2",
+                  "自己|zi4 ji3"
+                ],
+                "spoken": "wo3/zhi1 dao4 , jiu4 shi4/hao4 ran2/zi4 ji3 !",
+                "de": "Ich weiß es, das ist Haoran selbst!",
+                "why": "Du verrätst nicht, wer der Freund ist."
+              },
+              {
+                "zh": "那个朋友是我。",
+                "words": [
+                  "那个|na4 ge5",
+                  "朋友|peng2 you5",
+                  "是|shi4",
+                  "我|wo3"
+                ],
+                "spoken": "na4 ge5/peng2 you5/shi4/wo3 .",
+                "de": "Der Freund bin ich.",
+                "why": "Das stimmt nicht, und du willst nichts verraten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv16-13",
+          "who": "tongxue",
+          "zh": "你的手机响了。上面写着“浩然”……是播客里的那个浩然吗？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "响|xiang3",
+            "了|le5",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "着|zhe5",
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "播客|bo1 ke4",
+            "里|li3",
+            "的|de5",
+            "那个|na4 ge5",
+            "浩然|hao4 ran2",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/de5/shou3 ji1/xiang3/le5 . shang4 mian5/xie3/zhe5/hao4 ran2/shi4/bo1 ke4/li3/de5/na4 ge5/hao4 ran2/ma5 ?",
+          "de": "Dein Handy klingelt. Da steht „Haoran“ … Ist das der Haoran aus dem Podcast?",
+          "lit": "Dein Handy hat geklingelt. Darauf steht „Haoran“ geschrieben … Ist das jener Haoran aus dem Podcast?"
+        },
+        {
+          "id": "h4-cv16-14",
+          "who": "lena",
+          "zh": "对，就是他。他是我的朋友。",
+          "words": [
+            "对|dui4",
+            "就是|jiu4 shi4",
+            "他|ta1",
+            "他|ta1",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "dui4 , jiu4 shi4/ta1 . ta1/shi4/wo3/de5/peng2 you5 .",
+          "de": "Ja, genau der. Er ist ein Freund von mir.",
+          "lit": "Richtig, genau er. Er ist mein Freund.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不是，他是我哥哥。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "他|ta1",
+                  "是|shi4",
+                  "我|wo3",
+                  "哥哥|ge1 ge5"
+                ],
+                "spoken": "bu2/shi4 , ta1/shi4/wo3/ge1 ge5 .",
+                "de": "Nein, das ist mein Bruder.",
+                "why": "Haoran ist nicht dein Bruder."
+              },
+              {
+                "zh": "不是，我不认识他。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "他|ta1"
+                ],
+                "spoken": "bu2/shi4 , wo3/bu2/ren4 shi5/ta1 .",
+                "de": "Nein, den kenne ich nicht.",
+                "why": "Haoran ist ein guter Freund von dir."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv16-15",
+          "who": "tongxue",
+          "zh": "那你一定知道，那个“朋友”是谁！",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "一定|yi2 ding4",
+            "知道|zhi1 dao4",
+            "那个|na4 ge5",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "na4/ni3/yi2 ding4/zhi1 dao4 , na4 ge5/peng2 you5/shi4/shei2 !",
+          "de": "Dann weißt du bestimmt, wer der „Freund“ ist!"
+        },
+        {
+          "id": "h4-cv16-16",
+          "who": "lena",
+          "zh": "我什么也没说！我先接一下电话。",
+          "words": [
+            "我|wo3",
+            "什么|shen2 me5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1",
+            "我|wo3",
+            "先|xian1",
+            "接|jie1",
+            "一下|yi2 xia4",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "wo3/shen2 me5/ye3/mei2/shuo1 ! wo3/xian1/jie1/yi2 xia4/dian4 hua4 .",
+          "de": "Ich habe nichts gesagt! Ich gehe erst mal ans Telefon.",
+          "lit": "Ich habe nichts gesagt! Ich nehme zuerst einen Anruf an.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我告诉你，那个朋友就是他。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "告诉|gao4 su5",
+                  "你|ni3",
+                  "那个|na4 ge5",
+                  "朋友|peng2 you5",
+                  "就是|jiu4 shi4",
+                  "他|ta1"
+                ],
+                "spoken": "hao3 , wo3/gao4 su5/ni3 , na4 ge5/peng2 you5/jiu4 shi4/ta1 .",
+                "de": "Gut, ich sag’s dir: Der Freund ist er.",
+                "why": "Du verrätst nicht, wer der Freund ist."
+              },
+              {
+                "zh": "我不接，我们吃饭吧。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "接|jie1",
+                  "我们|wo3 men5",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/bu4/jie1 , wo3 men5/chi1/fan4/ba5 .",
+                "de": "Ich gehe nicht ran, lass uns essen.",
+                "why": "Haoran ruft an, du gehst ran."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum hat Lena diese Gruppe gewählt?",
+          "options": [
+            "Sie will mehr Chinesisch sprechen.",
+            "Dort sind ihre Freunde.",
+            "Die Gruppe ist am kleinsten."
+          ],
+          "answer": 0,
+          "at": "h4-cv16-04"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv16-04",
+          "at": "h4-cv16-06",
+          "q": {
+            "id": "h4-cv16-q1",
+            "zh": "她们说好了什么？",
+            "words": [
+              "她们|ta1 men5",
+              "说|shuo1",
+              "好|hao3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ta1 men5/shuo1/hao3/le5/shen2 me5 ?",
+            "de": "Worauf einigen sich die beiden?"
+          },
+          "options": [
+            {
+              "id": "h4-cv16-q1a",
+              "zh": "互相学习。",
+              "words": [
+                "互相|hu4 xiang1",
+                "学习|xue2 xi2"
+              ],
+              "spoken": "hu4 xiang1/xue2 xi2 .",
+              "de": "Voneinander zu lernen."
+            },
+            {
+              "id": "h4-cv16-q1b",
+              "zh": "只说德语。",
+              "words": [
+                "只|zhi3",
+                "说|shuo1",
+                "德语|de2 yu3"
+              ],
+              "spoken": "zhi3/shuo1/de2 yu3 .",
+              "de": "Nur Deutsch zu sprechen."
+            },
+            {
+              "id": "h4-cv16-q1c",
+              "zh": "不一起吃饭。",
+              "words": [
+                "不|bu4",
+                "一起|yi4 qi3",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "bu2/yi4 qi3/chi1/fan4 .",
+              "de": "Nicht zusammen zu essen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv16-06",
+          "gap": 2,
+          "wrong": [
+            "其中|qi2 zhong1",
+            "之间|zhi1 jian1"
+          ]
+        },
+        {
+          "q": "Warum lernt die Studentin vor allem Deutsch?",
+          "options": [
+            "wegen eines Podcasts",
+            "wegen ihrer Arbeit",
+            "wegen Lena"
+          ],
+          "answer": 0,
+          "at": "h4-cv16-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv16-03",
+            "h4-cv16-09",
+            "h4-cv16-13",
+            "h4-cv16-15"
+          ]
+        },
+        {
+          "q": "Was möchte die Studentin am meisten wissen?",
+          "options": [
+            "wer der „Freund“ aus dem Podcast ist",
+            "wo Xinyi wohnt",
+            "wie alt Haoran ist"
+          ],
+          "answer": 0,
+          "at": "h4-cv16-11"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv16-15"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv16-12",
+          "at": "h4-cv16-14",
+          "q": {
+            "id": "h4-cv16-q2",
+            "zh": "谁给丽娜打电话？",
+            "words": [
+              "谁|shei2",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "打电话|da3 dian4 hua4"
+            ],
+            "spoken": "shei2/gei3/li4 na4/da3 dian4 hua4 ?",
+            "de": "Wer ruft Lena an?"
+          },
+          "options": [
+            {
+              "id": "h4-cv16-q2a",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            },
+            {
+              "id": "h4-cv16-q2b",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h4-cv16-q2c",
+              "zh": "丽娜的妈妈。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "li4 na4/de5/ma1 ma5 .",
+              "de": "Lenas Mutter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "故意|gu4 yi4",
+            "互相|hu4 xiang1",
+            "小组|xiao3 zu3",
+            "播客|bo1 ke4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

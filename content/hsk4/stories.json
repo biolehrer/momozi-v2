@@ -8136,6 +8136,547 @@
       }
     },
     {
+      "id": "h4-st16",
+      "title": "Zwei kleine Teile",
+      "scene": "Lena baut in Xinyis leerem Zimmer einen Schreibtisch auf.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st16-01",
+          "zh": "欣怡去了汉堡以后，她的房间就空了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "去|qu4",
+            "了|le5",
+            "汉堡|han4 bao3",
+            "以后|yi3 hou4",
+            "她|ta1",
+            "的|de5",
+            "房间|fang2 jian1",
+            "就|jiu4",
+            "空|kong1",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/qu4/le5/han4 bao2/yi3 hou4 , ta1/de5/fang2 jian1/jiu4/kong1/le5 .",
+          "de": "Seit Xinyi nach Hamburg gegangen ist, steht ihr Zimmer leer.",
+          "lit": "Nachdem Xinyi nach Hamburg gegangen ist, ist ihr Zimmer leer geworden."
+        },
+        {
+          "id": "h4-st16-02",
+          "zh": "丽娜在网上买了一张桌子和一把椅子，想在窗前学习。",
+          "words": [
+            "丽娜|li4 na4",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "桌子|zhuo1 zi5",
+            "和|he2",
+            "一|yi1",
+            "把|ba3",
+            "椅子|yi3 zi5",
+            "想|xiang3",
+            "在|zai4",
+            "窗|chuang1",
+            "前|qian2",
+            "学习|xue2 xi2"
+          ],
+          "spoken": "li4 na4/zai4/wang3 shang5/mai3/le5/yi4/zhang1/zhuo1 zi5/he2/yi4/ba2/yi3 zi5 , xiang3/zai4/chuang1/qian2/xue2 xi2 .",
+          "de": "Lena hat im Internet einen Tisch und einen Stuhl gekauft, sie will am Fenster lernen.",
+          "lit": "Lena hat im Internet einen Tisch und einen Stuhl gekauft und will vor dem Fenster lernen."
+        },
+        {
+          "id": "h4-st16-03",
+          "zh": "东西到了以后，她一个人把两个大箱子拉到了房间里。",
+          "words": [
+            "东西|dong1 xi5",
+            "到|dao4",
+            "了|le5",
+            "以后|yi3 hou4",
+            "她|ta1",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "把|ba3",
+            "两|liang3",
+            "个|ge4",
+            "大|da4",
+            "箱子|xiang1 zi5",
+            "拉|la1",
+            "到|dao4",
+            "了|le5",
+            "房间|fang2 jian1",
+            "里|li3"
+          ],
+          "spoken": "dong1 xi5/dao4/le5/yi3 hou4 , ta1/yi2/ge5/ren2/ba2/liang3/ge5/da4/xiang1 zi5/la1/dao4/le5/fang2 jian1/li5 .",
+          "de": "Als die Sachen ankommen, zieht sie die zwei großen Kartons allein ins Zimmer.",
+          "lit": "Nachdem die Sachen angekommen sind, hat sie allein die zwei großen Kisten ins Zimmer gezogen."
+        },
+        {
+          "id": "h4-st16-04",
+          "para": true,
+          "zh": "她先装桌子。说明书上的字很小，她看了半天，装了两个小时。",
+          "words": [
+            "她|ta1",
+            "先|xian1",
+            "装|zhuang1",
+            "桌子|zhuo1 zi5",
+            "说明书|shuo1 ming2 shu1",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "很|hen3",
+            "小|xiao3",
+            "她|ta1",
+            "看|kan4",
+            "了|le5",
+            "半天|ban4 tian1",
+            "装|zhuang1",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "ta1/xian1/zhuang1/zhuo1 zi5 . shuo1 ming2 shu1/shang5/de5/zi4/hen2/xiao3 , ta1/kan4/le5/ban4 tian1 , zhuang1/le5/liang3/ge5/xiao3 shi2 .",
+          "de": "Sie baut zuerst den Tisch auf. Die Schrift in der Anleitung ist winzig, sie liest ewig darin und braucht zwei Stunden.",
+          "lit": "Sie baut zuerst den Tisch auf. Die Zeichen auf der Gebrauchsanweisung sind sehr klein, sie hat lange geschaut und zwei Stunden aufgebaut."
+        },
+        {
+          "id": "h4-st16-05",
+          "zh": "桌子装好了，可是地上还有两个小东西，她不知道是哪儿的。",
+          "words": [
+            "桌子|zhuo1 zi5",
+            "装|zhuang1",
+            "好|hao3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "地|di4",
+            "上|shang4",
+            "还|hai2",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
+            "小|xiao3",
+            "东西|dong1 xi5",
+            "她|ta1",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "是|shi4",
+            "哪儿|na3 r5",
+            "的|de5"
+          ],
+          "spoken": "zhuo1 zi5/zhuang1/hao3/le5 , ke3 shi4/di4/shang5/hai2/you2/liang3/ge5/xiao3/dong1 xi5 , ta1/bu4/zhi1 dao4/shi4/na3 r5/de5 .",
+          "de": "Der Tisch steht, aber auf dem Boden liegen noch zwei kleine Teile, und sie weiß nicht, wohin sie gehören.",
+          "lit": "Der Tisch ist fertig aufgebaut, aber auf dem Boden gibt es noch zwei kleine Dinge, sie weiß nicht, wovon sie sind."
+        },
+        {
+          "id": "h4-st16-06",
+          "zh": "她给浩然打电话，浩然说，他下了班就来。",
+          "words": [
+            "她|ta1",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "打电话|da3 dian4 hua4",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "他|ta1",
+            "下|xia4",
+            "了|le5",
+            "班|ban1",
+            "就|jiu4",
+            "来|lai2"
+          ],
+          "spoken": "ta1/gei3/hao4 ran2/da3 dian4 hua4 , hao4 ran2/shuo1 , ta1/xia4/le5/ban1/jiu4/lai2 .",
+          "de": "Sie ruft Haoran an, und Haoran sagt, er kommt gleich nach der Arbeit.",
+          "lit": "Sie ruft Haoran an, Haoran sagt, sobald er Feierabend hat, kommt er."
+        },
+        {
+          "id": "h4-st16-07",
+          "para": true,
+          "zh": "浩然从来不看说明书。他把桌子推到一边，全部重新装了一次。",
+          "words": [
+            "浩然|hao4 ran2",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "看|kan4",
+            "说明书|shuo1 ming2 shu1",
+            "他|ta1",
+            "把|ba3",
+            "桌子|zhuo1 zi5",
+            "推|tui1",
+            "到|dao4",
+            "一边|yi4 bian1",
+            "全部|quan2 bu4",
+            "重新|chong2 xin1",
+            "装|zhuang1",
+            "了|le5",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "hao4 ran2/cong2 lai2/bu2/kan4/shuo1 ming2 shu1 . ta1/ba3/zhuo1 zi5/tui1/dao4/yi4 bian1 , quan2 bu4/chong2 xin1/zhuang1/le5/yi2/ci4 .",
+          "de": "Haoran liest nie Gebrauchsanweisungen. Er schiebt den Tisch zur Seite und baut alles noch einmal neu auf.",
+          "lit": "Haoran liest nie Gebrauchsanweisungen. Er hat den Tisch zur Seite geschoben und alles noch einmal neu aufgebaut."
+        },
+        {
+          "id": "h4-st16-08",
+          "zh": "他装了三个小时，最后地上还是有两个小东西。",
+          "words": [
+            "他|ta1",
+            "装|zhuang1",
+            "了|le5",
+            "三|san1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "最后|zui4 hou4",
+            "地|di4",
+            "上|shang4",
+            "还是|hai2 shi5",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
+            "小|xiao3",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "ta1/zhuang1/le5/san1/ge5/xiao3 shi2 , zui4 hou4/di4/shang5/hai2 shi5/you2/liang3/ge5/xiao3/dong1 xi5 .",
+          "de": "Er braucht drei Stunden, und am Ende liegen wieder zwei kleine Teile auf dem Boden.",
+          "lit": "Er hat drei Stunden aufgebaut, am Ende gibt es auf dem Boden immer noch zwei kleine Dinge."
+        },
+        {
+          "id": "h4-st16-09",
+          "zh": "丽娜在桌子上放了很多书，桌子一动也不动。",
+          "words": [
+            "丽娜|li4 na4",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "放|fang4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "书|shu1",
+            "桌子|zhuo1 zi5",
+            "一|yi1",
+            "动|dong4",
+            "也|ye3",
+            "不|bu4",
+            "动|dong4"
+          ],
+          "spoken": "li4 na4/zai4/zhuo1 zi5/shang5/fang4/le5/hen3/duo1/shu1 , zhuo1 zi5/yi2/dong4/ye3/bu2/dong4 .",
+          "de": "Lena legt viele Bücher auf den Tisch, und der Tisch wackelt kein bisschen.",
+          "lit": "Lena hat viele Bücher auf den Tisch gelegt, der Tisch bewegt sich kein bisschen."
+        },
+        {
+          "id": "h4-st16-10",
+          "zh": "浩然很高兴，他说，这两个东西一定是多的。",
+          "words": [
+            "浩然|hao4 ran2",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "他|ta1",
+            "说|shuo1",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "东西|dong1 xi5",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "多|duo1",
+            "的|de5"
+          ],
+          "spoken": "hao4 ran2/hen3/gao1 xing4 , ta1/shuo1 , zhe4/liang3/ge5/dong1 xi5/yi2 ding4/shi4/duo1/de5 .",
+          "de": "Haoran freut sich und sagt, die beiden Teile sind bestimmt übrig.",
+          "lit": "Haoran ist sehr froh, er sagt, diese zwei Dinge sind bestimmt zu viel."
+        },
+        {
+          "id": "h4-st16-11",
+          "para": true,
+          "zh": "晚上，丽娜给在汉堡的欣怡打了视频电话，那儿是中午。",
+          "words": [
+            "晚上|wan3 shang5",
+            "丽娜|li4 na4",
+            "给|gei3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "欣怡|xin1 yi2",
+            "打|da3",
+            "了|le5",
+            "视频|shi4 pin2",
+            "电话|dian4 hua4",
+            "那儿|na4 r5",
+            "是|shi4",
+            "中午|zhong1 wu3"
+          ],
+          "spoken": "wan3 shang5 , li4 na4/gei3/zai4/han4 bao3/de5/xin1 yi2/da3/le5/shi4 pin2/dian4 hua4 , na4 r5/shi4/zhong1 wu3 .",
+          "de": "Am Abend ruft Lena Xinyi in Hamburg per Video an, dort ist es Mittag.",
+          "lit": "Abends hat Lena die Xinyi in Hamburg per Video angerufen, dort ist es Mittag."
+        },
+        {
+          "id": "h4-st16-12",
+          "zh": "欣怡让丽娜把说明书给她看，看了一会儿，就笑了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "让|rang4",
+            "丽娜|li4 na4",
+            "把|ba3",
+            "说明书|shuo1 ming2 shu1",
+            "给|gei3",
+            "她|ta1",
+            "看|kan4",
+            "看|kan4",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "就|jiu4",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/rang4/li4 na4/ba3/shuo1 ming2 shu1/gei3/ta1/kan4 , kan4/le5/yi2 hui4 r5 , jiu4/xiao4/le5 .",
+          "de": "Xinyi lässt sich die Anleitung zeigen, schaut eine Weile hinein und lacht.",
+          "lit": "Xinyi lässt Lena ihr die Gebrauchsanweisung zeigen, hat eine Weile geschaut und dann gelacht."
+        },
+        {
+          "id": "h4-st16-13",
+          "zh": "那两个小东西不是桌子的，是椅子的。椅子还在箱子里，两个人都忘了。",
+          "words": [
+            "那|na4",
+            "两|liang3",
+            "个|ge4",
+            "小|xiao3",
+            "东西|dong1 xi5",
+            "不|bu4",
+            "是|shi4",
+            "桌子|zhuo1 zi5",
+            "的|de5",
+            "是|shi4",
+            "椅子|yi3 zi5",
+            "的|de5",
+            "椅子|yi3 zi5",
+            "还|hai2",
+            "在|zai4",
+            "箱子|xiang1 zi5",
+            "里|li3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "都|dou1",
+            "忘|wang4",
+            "了|le5"
+          ],
+          "spoken": "na4/liang3/ge5/xiao3/dong1 xi5/bu2/shi4/zhuo1 zi5/de5 , shi4/yi3 zi5/de5 . yi3 zi5/hai2/zai4/xiang1 zi5/li5 , liang3/ge5/ren2/dou1/wang4/le5 .",
+          "de": "Die beiden kleinen Teile gehören nicht zum Tisch, sondern zum Stuhl. Der Stuhl liegt noch im Karton, beide haben ihn vergessen.",
+          "lit": "Diese zwei kleinen Dinge sind nicht vom Tisch, sondern vom Stuhl. Der Stuhl ist noch in der Kiste, beide haben es vergessen."
+        },
+        {
+          "id": "h4-st16-14",
+          "zh": "浩然说他明天再来装椅子。丽娜说，不用了，椅子她自己装。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "他|ta1",
+            "明天|ming2 tian1",
+            "再|zai4",
+            "来|lai2",
+            "装|zhuang1",
+            "椅子|yi3 zi5",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "不用|bu2 yong4",
+            "了|le5",
+            "椅子|yi3 zi5",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "装|zhuang1"
+          ],
+          "spoken": "hao4 ran2/shuo1/ta1/ming2 tian1/zai4/lai2/zhuang1/yi3 zi5 . li4 na4/shuo1 , bu2 yong4/le5 , yi3 zi5/ta1/zi4 ji3/zhuang1 .",
+          "de": "Haoran sagt, er kommt morgen wieder und baut den Stuhl auf. Lena sagt, nicht nötig, den Stuhl baut sie selbst auf.",
+          "lit": "Haoran sagt, er kommt morgen wieder, den Stuhl aufbauen. Lena sagt, nicht nötig, den Stuhl baut sie selbst auf."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wozu hat Lena Tisch und Stuhl gekauft?",
+          "options": [
+            "Sie will am Fenster lernen.",
+            "Sie will sie Xinyi schenken.",
+            "Ihr alter Tisch ist kaputt."
+          ],
+          "answer": 0,
+          "at": "h4-st16-02"
+        },
+        {
+          "q": "Wie lange braucht Lena für den Tisch?",
+          "options": [
+            "zwei Stunden",
+            "drei Stunden",
+            "eine halbe Stunde"
+          ],
+          "answer": 0,
+          "at": "h4-st16-04"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st16-07",
+          "gap": 8,
+          "wrong": [
+            "躺|tang3",
+            "对面|dui4 mian4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-st16-07",
+          "at": "h4-st16-08",
+          "q": {
+            "id": "h4-st16-q1",
+            "zh": "浩然装了多长时间？",
+            "words": [
+              "浩然|hao4 ran2",
+              "装|zhuang1",
+              "了|le5",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1"
+            ],
+            "spoken": "hao4 ran2/zhuang1/le5/duo1/chang2/shi2 jian1 ?",
+            "de": "Wie lange hat Haoran aufgebaut?"
+          },
+          "options": [
+            {
+              "id": "h4-st16-q1a",
+              "zh": "三个小时。",
+              "words": [
+                "三|san1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "san1/ge5/xiao3 shi2 .",
+              "de": "Drei Stunden."
+            },
+            {
+              "id": "h4-st16-q1b",
+              "zh": "两个小时。",
+              "words": [
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "liang3/ge5/xiao3 shi2 .",
+              "de": "Zwei Stunden."
+            },
+            {
+              "id": "h4-st16-q1c",
+              "zh": "一个小时。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "yi2/ge5/xiao3 shi2 .",
+              "de": "Eine Stunde."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Haoran über die zwei Teile?",
+          "options": [
+            "Sie sind bestimmt übrig.",
+            "Sie gehören zum Stuhl.",
+            "Lena hat sie verloren."
+          ],
+          "answer": 0,
+          "at": "h4-st16-10"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st16-06",
+            "h4-st16-07",
+            "h4-st16-08"
+          ]
+        },
+        {
+          "q": "Wohin gehören die zwei kleinen Teile?",
+          "options": [
+            "zum Stuhl",
+            "zum Tisch",
+            "zum Bett"
+          ],
+          "answer": 0,
+          "at": "h4-st16-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st16-11",
+          "at": "h4-st16-14",
+          "q": {
+            "id": "h4-st16-q2",
+            "zh": "椅子谁来装？",
+            "words": [
+              "椅子|yi3 zi5",
+              "谁|shei2",
+              "来|lai2",
+              "装|zhuang1"
+            ],
+            "spoken": "yi3 zi5/shei2/lai2/zhuang1 ?",
+            "de": "Wer baut den Stuhl auf?"
+          },
+          "options": [
+            {
+              "id": "h4-st16-q2a",
+              "zh": "丽娜自己装。",
+              "words": [
+                "丽娜|li4 na4",
+                "自己|zi4 ji3",
+                "装|zhuang1"
+              ],
+              "spoken": "li4 na4/zi4 ji3/zhuang1 .",
+              "de": "Lena selbst."
+            },
+            {
+              "id": "h4-st16-q2b",
+              "zh": "浩然明天来装。",
+              "words": [
+                "浩然|hao4 ran2",
+                "明天|ming2 tian1",
+                "来|lai2",
+                "装|zhuang1"
+              ],
+              "spoken": "hao4 ran2/ming2 tian1/lai2/zhuang1 .",
+              "de": "Haoran morgen."
+            },
+            {
+              "id": "h4-st16-q2c",
+              "zh": "欣怡回来装。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "回来|hui2 lai2",
+                "装|zhuang1"
+              ],
+              "spoken": "xin1 yi2/hui2 lai5/zhuang1 .",
+              "de": "Xinyi, wenn sie zurück ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "说明书|shuo1 ming2 shu1",
+            "装|zhuang1",
+            "箱子|xiang1 zi5",
+            "推|tui1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",

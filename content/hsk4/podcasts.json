@@ -11186,6 +11186,804 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-pc16",
+      "title": "Aus dem Taxi gesehen",
+      "scene": "Xinyi in Hamburg und Haoran in Peking sprechen im Podcast über den Verkehr.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-pc16-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。我现在在汉堡，这儿是下午两点。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "这儿|zhe4 r5",
+            "是|shi4",
+            "下午|xia4 wu3",
+            "两|liang3",
+            "点|dian3"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . wo3/xian4 zai4/zai4/han4 bao3 , zhe4 r5/shi4/xia4 wu2/liang2/dian3 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Ich bin gerade in Hamburg, hier ist es zwei Uhr nachmittags.",
+          "lit": "Hallo alle, ich bin Xinyi. Ich bin jetzt in Hamburg, hier ist es zwei Uhr nachmittags."
+        },
+        {
+          "id": "h4-pc16-02",
+          "who": "haoran",
+          "zh": "我是浩然，我在北京，这儿已经是晚上八点了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "这儿|zhe4 r5",
+            "已经|yi3 jing1",
+            "是|shi4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 , wo3/zai4/bei3 jing1 , zhe4 r5/yi3 jing1/shi4/wan3 shang5/ba1/dian3/le5 .",
+          "de": "Ich bin Haoran, ich bin in Peking, hier ist es schon acht Uhr abends."
+        },
+        {
+          "id": "h4-pc16-03",
+          "who": "xinyi",
+          "zh": "今天我们说说交通。在汉堡，很多人骑自行车，电动车不太多。",
+          "words": [
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "说说|shuo1 shuo5",
+            "交通|jiao1 tong1",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "骑|qi2",
+            "自行车|zi4 xing2 che1",
+            "电动车|dian4 dong4 che1",
+            "不|bu4",
+            "太|tai4",
+            "多|duo1"
+          ],
+          "spoken": "jin1 tian1/wo3 men5/shuo1 shuo5/jiao1 tong1 . zai4/han4 bao3 , hen3/duo1/ren2/qi2/zi4 xing2 che1 , dian4 dong4 che1/bu2/tai4/duo1 .",
+          "de": "Heute geht es um den Verkehr. In Hamburg fahren viele Leute Fahrrad, E-Bikes gibt es nicht so viele.",
+          "lit": "Heute sprechen wir über den Verkehr. In Hamburg fahren viele Leute Fahrrad, E-Bikes sind nicht sehr viele."
+        },
+        {
+          "id": "h4-pc16-04",
+          "who": "haoran",
+          "zh": "北京的电动车特别多。丽娜也买了一辆，现在她外出都骑电动车。",
+          "words": [
+            "北京|bei3 jing1",
+            "的|de5",
+            "电动车|dian4 dong4 che1",
+            "特别|te4 bie2",
+            "多|duo1",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "辆|liang4",
+            "现在|xian4 zai4",
+            "她|ta1",
+            "外出|wai4 chu1",
+            "都|dou1",
+            "骑|qi2",
+            "电动车|dian4 dong4 che1"
+          ],
+          "spoken": "bei3 jing1/de5/dian4 dong4 che1/te4 bie2/duo1 . li4 na4/ye2/mai3/le5/yi2/liang4 , xian4 zai4/ta1/wai4 chu1/dou1/qi2/dian4 dong4 che1 .",
+          "de": "In Peking gibt es besonders viele E-Bikes. Lena hat sich auch eins gekauft, jetzt fährt sie überall mit dem E-Bike hin.",
+          "lit": "Pekings E-Bikes sind besonders viele. Lena hat auch eins gekauft, jetzt fährt sie beim Ausgehen immer E-Bike."
+        },
+        {
+          "id": "h4-pc16-05",
+          "who": "xinyi",
+          "zh": "我听说，她骑电动车的第一个星期，就认识了一个交警？",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "她|ta1",
+            "骑|qi2",
+            "电动车|dian4 dong4 che1",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "就|jiu4",
+            "认识|ren4 shi5",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "交警|jiao1 jing3"
+          ],
+          "spoken": "wo3/ting1 shuo1 , ta1/qi2/dian4 dong4 che1/de5/di4/yi1/ge5/xing1 qi1 , jiu4/ren4 shi5/le5/yi2/ge5/jiao1 jing3 ?",
+          "de": "Ich habe gehört, sie hat in der ersten Woche mit dem E-Bike gleich einen Verkehrspolizisten kennengelernt?",
+          "lit": "Ich habe gehört, in der ersten Woche, in der sie E-Bike fuhr, hat sie gleich einen Verkehrspolizisten kennengelernt?"
+        },
+        {
+          "id": "h4-pc16-06",
+          "who": "haoran",
+          "zh": "对。上个星期二，她来我们公司的时候，在一个十字路口没有看红绿灯。",
+          "words": [
+            "对|dui4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "二|er4",
+            "她|ta1",
+            "来|lai2",
+            "我们|wo3 men5",
+            "公司|gong1 si1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "十字路口|shi2 zi4 lu4 kou3",
+            "没有|mei2 you3",
+            "看|kan4",
+            "红绿灯|hong2 lv4 deng1"
+          ],
+          "spoken": "dui4 . shang4/ge5/xing1 qi1/er4 , ta1/lai2/wo3 men5/gong1 si1/de5/shi2 hou5 , zai4/yi2/ge5/shi2 zi4 lu4 kou3/mei2 you3/kan4/hong2 lv4 deng1 .",
+          "de": "Ja. Letzten Dienstag, auf dem Weg zu uns in die Firma, hat sie an einer Kreuzung nicht auf die Ampel geachtet.",
+          "lit": "Richtig. Letzten Dienstag, als sie zu unserer Firma kam, hat sie an einer Kreuzung nicht auf die Ampel geschaut."
+        },
+        {
+          "id": "h4-pc16-07",
+          "who": "xinyi",
+          "zh": "她是不是怕迟到，太着急了？",
+          "words": [
+            "她|ta1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "怕|pa4",
+            "迟到|chi2 dao4",
+            "太|tai4",
+            "着急|zhao2 ji2",
+            "了|le5"
+          ],
+          "spoken": "ta1/shi4/bu5/shi4/pa4/chi2 dao4 , tai4/zhao2 ji2/le5 ?",
+          "de": "Hatte sie Angst, zu spät zu kommen, und es zu eilig?",
+          "lit": "War es so, dass sie Angst hatte, sich zu verspäten, und zu aufgeregt war?"
+        },
+        {
+          "id": "h4-pc16-08",
+          "who": "haoran",
+          "zh": "对。一个交警让她停下来，问她没看见红绿灯吗。",
+          "words": [
+            "对|dui4",
+            "一|yi1",
+            "个|ge4",
+            "交警|jiao1 jing3",
+            "让|rang4",
+            "她|ta1",
+            "停|ting2",
+            "下来|xia4 lai2",
+            "问|wen4",
+            "她|ta1",
+            "没|mei2",
+            "看见|kan4 jian4",
+            "红绿灯|hong2 lv4 deng1",
+            "吗|ma5"
+          ],
+          "spoken": "dui4 . yi2/ge5/jiao1 jing3/rang4/ta1/ting2/xia4 lai5 , wen4/ta1/mei2/kan4 jian4/hong2 lv4 deng1/ma5 .",
+          "de": "Genau. Ein Verkehrspolizist ließ sie anhalten und fragte, ob sie die Ampel nicht gesehen habe.",
+          "lit": "Richtig. Ein Verkehrspolizist hat sie anhalten lassen und gefragt, ob sie die Ampel nicht gesehen hat."
+        },
+        {
+          "id": "h4-pc16-09",
+          "who": "xinyi",
+          "zh": "交警说什么了？",
+          "words": [
+            "交警|jiao1 jing3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "jiao1 jing3/shuo1/shen2 me5/le5 ?",
+          "de": "Was hat der Polizist gesagt?",
+          "lit": "Was hat der Verkehrspolizist gesagt?"
+        },
+        {
+          "id": "h4-pc16-10",
+          "who": "haoran",
+          "zh": "他说，法就是法，外国人也一样。不过他没有生气，只让她以后注意。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "法|fa3",
+            "就是|jiu4 shi4",
+            "法|fa3",
+            "外国|wai4 guo2",
+            "人|ren2",
+            "也|ye3",
+            "一样|yi2 yang4",
+            "不过|bu2 guo4",
+            "他|ta1",
+            "没有|mei2 you3",
+            "生气|sheng1 qi4",
+            "只|zhi3",
+            "让|rang4",
+            "她|ta1",
+            "以后|yi3 hou4",
+            "注意|zhu4 yi4"
+          ],
+          "spoken": "ta1/shuo1 , fa3/jiu4 shi4/fa3 , wai4 guo2/ren2/ye3/yi2 yang4 . bu2 guo4/ta1/mei2 you3/sheng1 qi4 , zhi3/rang4/ta1/yi3 hou4/zhu4 yi4 .",
+          "de": "Er sagte, Gesetz ist Gesetz, auch für Ausländer. Aber er war nicht böse und sagte ihr nur, sie solle künftig aufpassen.",
+          "lit": "Er hat gesagt, Gesetz ist eben Gesetz, Ausländer sind genauso. Aber er ist nicht böse geworden, er ließ sie nur in Zukunft aufpassen."
+        },
+        {
+          "id": "h4-pc16-11",
+          "who": "xinyi",
+          "zh": "这件事你是怎么知道的？丽娜告诉你的？",
+          "words": [
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "你|ni3",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "的|de5",
+            "丽娜|li4 na4",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "的|de5"
+          ],
+          "spoken": "zhe4/jian4/shi4/ni3/shi4/zen3 me5/zhi1 dao4/de5 ? li4 na4/gao4 su5/ni3/de5 ?",
+          "de": "Woher weißt du das? Hat Lena es dir erzählt?",
+          "lit": "Wie hast du von dieser Sache erfahren? Hat Lena es dir gesagt?"
+        },
+        {
+          "id": "h4-pc16-12",
+          "who": "haoran",
+          "zh": "不是。那天早上，我爸爸的出租车就停在那个路口。他都看见了。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "那|na4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "的|de5",
+            "出租车|chu1 zu1 che1",
+            "就|jiu4",
+            "停|ting2",
+            "在|zai4",
+            "那个|na4 ge5",
+            "路口|lu4 kou3",
+            "他|ta1",
+            "都|dou1",
+            "看见|kan4 jian4",
+            "了|le5"
+          ],
+          "spoken": "bu2/shi4 . na4/tian1/zao3 shang5 , wo3/ba4 ba5/de5/chu1 zu1 che1/jiu4/ting2/zai4/na4 ge5/lu4 kou3 . ta1/dou1/kan4 jian4/le5 .",
+          "de": "Nein. An dem Morgen stand das Taxi meines Vaters genau an dieser Kreuzung. Er hat alles gesehen.",
+          "lit": "Nein. An jenem Morgen hielt das Taxi meines Vaters genau an jener Kreuzung. Er hat alles gesehen."
+        },
+        {
+          "id": "h4-pc16-13",
+          "who": "xinyi",
+          "zh": "你爸爸认识丽娜？",
+          "words": [
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "认识|ren4 shi5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "ni3/ba4 ba5/ren4 shi5/li4 na4 ?",
+          "de": "Dein Vater kennt Lena?"
+        },
+        {
+          "id": "h4-pc16-14",
+          "who": "haoran",
+          "zh": "认识，丽娜坐过他的车。他晚上就给我打电话了。",
+          "words": [
+            "认识|ren4 shi5",
+            "丽娜|li4 na4",
+            "坐|zuo4",
+            "过|guo5",
+            "他|ta1",
+            "的|de5",
+            "车|che1",
+            "他|ta1",
+            "晚上|wan3 shang5",
+            "就|jiu4",
+            "给|gei3",
+            "我|wo3",
+            "打电话|da3 dian4 hua4",
+            "了|le5"
+          ],
+          "spoken": "ren4 shi5 , li4 na4/zuo4/guo5/ta1/de5/che1 . ta1/wan3 shang5/jiu4/gei2/wo2/da3 dian4 hua4/le5 .",
+          "de": "Ja, Lena ist schon einmal in seinem Taxi mitgefahren. Am Abend hat er mich gleich angerufen.",
+          "lit": "Er kennt sie, Lena ist schon in seinem Wagen gefahren. Abends hat er mich gleich angerufen."
+        },
+        {
+          "id": "h4-pc16-15",
+          "who": "xinyi",
+          "zh": "他也在等红绿灯吗？",
+          "words": [
+            "他|ta1",
+            "也|ye3",
+            "在|zai4",
+            "等|deng3",
+            "红绿灯|hong2 lv4 deng1",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/ye3/zai4/deng3/hong2 lv4 deng1/ma5 ?",
+          "de": "Hat er auch an der Ampel gewartet?",
+          "lit": "Hat er auch auf die Ampel gewartet?"
+        },
+        {
+          "id": "h4-pc16-16",
+          "who": "haoran",
+          "zh": "不是，他在堵车。那天早上市区里车特别多，他在那儿停了半个小时。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "他|ta1",
+            "在|zai4",
+            "堵车|du3 che1",
+            "那|na4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "市区|shi4 qu1",
+            "里|li3",
+            "车|che1",
+            "特别|te4 bie2",
+            "多|duo1",
+            "他|ta1",
+            "在|zai4",
+            "那儿|na4 r5",
+            "停|ting2",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "bu2/shi4 , ta1/zai4/du3 che1 . na4/tian1/zao3 shang5/shi4 qu1/li5/che1/te4 bie2/duo1 , ta1/zai4/na4 r5/ting2/le5/ban4/ge5/xiao3 shi2 .",
+          "de": "Nein, er stand im Stau. An dem Morgen waren in der Innenstadt besonders viele Autos, er stand dort eine halbe Stunde.",
+          "lit": "Nein, er war im Stau. An jenem Morgen waren in der Innenstadt besonders viele Fahrzeuge, er hat dort eine halbe Stunde gehalten."
+        },
+        {
+          "id": "h4-pc16-17",
+          "who": "xinyi",
+          "zh": "所以丽娜的电动车比你爸爸的出租车还快。",
+          "words": [
+            "所以|suo3 yi3",
+            "丽娜|li4 na4",
+            "的|de5",
+            "电动车|dian4 dong4 che1",
+            "比|bi3",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "的|de5",
+            "出租车|chu1 zu1 che1",
+            "还|hai2",
+            "快|kuai4"
+          ],
+          "spoken": "suo2 yi3/li4 na4/de5/dian4 dong4 che1/bi2/ni3/ba4 ba5/de5/chu1 zu1 che1/hai2/kuai4 .",
+          "de": "Also ist Lenas E-Bike noch schneller als das Taxi deines Vaters."
+        },
+        {
+          "id": "h4-pc16-18",
+          "who": "haoran",
+          "zh": "我爸爸也这么说。他说，就是丽娜每个路口都等红绿灯，也比他快。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "也|ye3",
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "他|ta1",
+            "说|shuo1",
+            "就是|jiu4 shi4",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "个|ge4",
+            "路口|lu4 kou3",
+            "都|dou1",
+            "等|deng3",
+            "红绿灯|hong2 lv4 deng1",
+            "也|ye3",
+            "比|bi3",
+            "他|ta1",
+            "快|kuai4"
+          ],
+          "spoken": "wo3/ba4 ba5/ye3/zhe4 me5/shuo1 . ta1/shuo1 , jiu4 shi4/li4 na4/mei3/ge5/lu4 kou3/dou1/deng3/hong2 lv4 deng1 , ye2/bi3/ta1/kuai4 .",
+          "de": "Das sagt mein Vater auch. Er sagt, selbst wenn Lena an jeder Kreuzung auf Grün wartet, ist sie noch schneller als er.",
+          "lit": "Mein Vater sagt das auch so. Er sagt, selbst wenn Lena an jeder Kreuzung auf die Ampel wartet, ist sie auch schneller als er."
+        },
+        {
+          "id": "h4-pc16-19",
+          "who": "xinyi",
+          "zh": "在汉堡，晚上十二点，路上一辆车也没有，大家也等红绿灯。",
+          "words": [
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "路上|lu4 shang5",
+            "一|yi1",
+            "辆|liang4",
+            "车|che1",
+            "也|ye3",
+            "没有|mei2 you3",
+            "大家|da4 jia1",
+            "也|ye3",
+            "等|deng3",
+            "红绿灯|hong2 lv4 deng1"
+          ],
+          "spoken": "zai4/han4 bao3 , wan3 shang5/shi2/er4/dian3 , lu4 shang5/yi2/liang4/che1/ye3/mei2 you3 , da4 jia1/ye2/deng3/hong2 lv4 deng1 .",
+          "de": "In Hamburg ist um Mitternacht kein einziges Auto auf der Straße, und trotzdem warten alle an der Ampel.",
+          "lit": "In Hamburg, um zwölf Uhr nachts, gibt es auf der Straße kein einziges Fahrzeug, alle warten auch auf die Ampel."
+        },
+        {
+          "id": "h4-pc16-20",
+          "who": "haoran",
+          "zh": "你呢？你也等吗？",
+          "words": [
+            "你|ni3",
+            "呢|ne5",
+            "你|ni3",
+            "也|ye3",
+            "等|deng3",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/ne5 ? ni2/ye2/deng3/ma5 ?",
+          "de": "Und du? Wartest du auch?"
+        },
+        {
+          "id": "h4-pc16-21",
+          "who": "xinyi",
+          "zh": "刚来的时候我不等，可是一个老人看了我很久。现在我也等。",
+          "words": [
+            "刚|gang1",
+            "来|lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "不|bu4",
+            "等|deng3",
+            "可是|ke3 shi4",
+            "一|yi1",
+            "个|ge4",
+            "老人|lao3 ren2",
+            "看|kan4",
+            "了|le5",
+            "我|wo3",
+            "很|hen3",
+            "久|jiu3",
+            "现在|xian4 zai4",
+            "我|wo3",
+            "也|ye3",
+            "等|deng3"
+          ],
+          "spoken": "gang1/lai2/de5/shi2 hou5/wo3/bu4/deng3 , ke3 shi4/yi2/ge5/lao3 ren2/kan4/le5/wo2/hen2/jiu3 . xian4 zai4/wo2/ye2/deng3 .",
+          "de": "Als ich gerade angekommen war, habe ich nicht gewartet, aber ein alter Mann hat mich lange angeschaut. Jetzt warte ich auch.",
+          "lit": "Als ich gerade gekommen war, habe ich nicht gewartet, aber ein alter Mensch hat mich lange angeschaut. Jetzt warte ich auch."
+        },
+        {
+          "id": "h4-pc16-22",
+          "who": "haoran",
+          "zh": "丽娜说，从那以后，到了路口她都先停下来。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "从|cong2",
+            "那|na4",
+            "以后|yi3 hou4",
+            "到|dao4",
+            "了|le5",
+            "路口|lu4 kou3",
+            "她|ta1",
+            "都|dou1",
+            "先|xian1",
+            "停|ting2",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "li4 na4/shuo1 , cong2/na4/yi3 hou4 , dao4/le5/lu4 kou3/ta1/dou1/xian1/ting2/xia4 lai5 .",
+          "de": "Lena sagt, seitdem hält sie an jeder Kreuzung zuerst an.",
+          "lit": "Lena sagt, seit damals hält sie, wenn sie an eine Kreuzung kommt, immer zuerst an."
+        },
+        {
+          "id": "h4-pc16-23",
+          "who": "xinyi",
+          "zh": "好。各位，骑电动车的时候，安全最重要。",
+          "words": [
+            "好|hao3",
+            "各位|ge4 wei4",
+            "骑|qi2",
+            "电动车|dian4 dong4 che1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "安全|an1 quan2",
+            "最|zui4",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "hao3 . ge4 wei4 , qi2/dian4 dong4 che1/de5/shi2 hou5 , an1 quan2/zui4/zhong4 yao4 .",
+          "de": "Gut. Liebe Leute, beim E-Bike-Fahren ist Sicherheit das Wichtigste.",
+          "lit": "Gut. Alle zusammen, beim E-Bike-Fahren ist Sicherheit am wichtigsten."
+        },
+        {
+          "id": "h4-pc16-24",
+          "who": "haoran",
+          "zh": "还有，别告诉丽娜我们今天说了这件事。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "别|bie2",
+            "告诉|gao4 su5",
+            "丽娜|li4 na4",
+            "我们|wo3 men5",
+            "今天|jin1 tian1",
+            "说|shuo1",
+            "了|le5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "hai2/you3 , bie2/gao4 su5/li4 na4/wo3 men5/jin1 tian1/shuo1/le5/zhe4/jian4/shi4 .",
+          "de": "Und noch etwas: Sagt Lena nicht, dass wir heute darüber geredet haben.",
+          "lit": "Außerdem, sagt Lena nicht, dass wir heute über diese Sache gesprochen haben."
+        },
+        {
+          "id": "h4-pc16-25",
+          "who": "xinyi",
+          "zh": "浩然，我们的节目，丽娜每次都听。",
+          "words": [
+            "浩然|hao4 ran2",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "听|ting1"
+          ],
+          "spoken": "hao4 ran2 , wo3 men5/de5/jie2 mu4 , li4 na4/mei3/ci4/dou1/ting1 .",
+          "de": "Haoran, Lena hört jede unserer Sendungen.",
+          "lit": "Haoran, unsere Sendung hört Lena jedes Mal."
+        },
+        {
+          "id": "h4-pc16-26",
+          "who": "haoran",
+          "zh": "……那我们下次见！",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "na4/wo3 men5/xia4/ci4/jian4 !",
+          "de": "… Na dann, bis zum nächsten Mal!",
+          "lit": "… Dann sehen wir uns nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie spät ist es in Hamburg, als die Sendung beginnt?",
+          "options": [
+            "zwei Uhr nachmittags",
+            "acht Uhr abends",
+            "acht Uhr morgens"
+          ],
+          "answer": 0,
+          "at": "h4-pc16-01"
+        },
+        {
+          "q": "Was ist in Peking anders als in Hamburg?",
+          "options": [
+            "Es gibt viel mehr E-Bikes.",
+            "Es gibt mehr Fahrräder.",
+            "Es gibt keine Ampeln."
+          ],
+          "answer": 0,
+          "at": "h4-pc16-04",
+          "from": "h4-pc16-03"
+        },
+        {
+          "q": "Warum ist Lena über die Kreuzung gefahren?",
+          "options": [
+            "Sie hatte Angst, zu spät zu kommen.",
+            "Die Ampel war kaputt.",
+            "Ein Polizist hat es erlaubt."
+          ],
+          "answer": 0,
+          "at": "h4-pc16-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-pc16-06",
+            "h4-pc16-10",
+            "h4-pc16-16",
+            "h4-pc16-22"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc16-11",
+          "at": "h4-pc16-12",
+          "q": {
+            "id": "h4-pc16-q1",
+            "zh": "浩然是怎么知道这件事的？",
+            "words": [
+              "浩然|hao4 ran2",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "知道|zhi1 dao4",
+              "这|zhe4",
+              "件|jian4",
+              "事|shi4",
+              "的|de5"
+            ],
+            "spoken": "hao4 ran2/shi4/zen3 me5/zhi1 dao4/zhe4/jian4/shi4/de5 ?",
+            "de": "Woher weiß Haoran davon?"
+          },
+          "options": [
+            {
+              "id": "h4-pc16-q1a",
+              "zh": "他爸爸看见了。",
+              "words": [
+                "他|ta1",
+                "爸爸|ba4 ba5",
+                "看见|kan4 jian4",
+                "了|le5"
+              ],
+              "spoken": "ta1/ba4 ba5/kan4 jian4/le5 .",
+              "de": "Sein Vater hat es gesehen."
+            },
+            {
+              "id": "h4-pc16-q1b",
+              "zh": "丽娜告诉他的。",
+              "words": [
+                "丽娜|li4 na4",
+                "告诉|gao4 su5",
+                "他|ta1",
+                "的|de5"
+              ],
+              "spoken": "li4 na4/gao4 su5/ta1/de5 .",
+              "de": "Lena hat es ihm erzählt."
+            },
+            {
+              "id": "h4-pc16-q1c",
+              "zh": "交警告诉他的。",
+              "words": [
+                "交警|jiao1 jing3",
+                "告诉|gao4 su5",
+                "他|ta1",
+                "的|de5"
+              ],
+              "spoken": "jiao1 jing3/gao4 su5/ta1/de5 .",
+              "de": "Der Polizist hat es ihm erzählt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-pc16-16",
+          "gap": 4,
+          "wrong": [
+            "外出|wai4 chu1",
+            "交通|jiao1 tong1"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h4-pc16-18"
+        },
+        {
+          "q": "Was ist in Hamburg auch um Mitternacht so?",
+          "options": [
+            "Alle warten an der roten Ampel.",
+            "Es gibt viel Stau.",
+            "Niemand fährt Fahrrad."
+          ],
+          "answer": 0,
+          "at": "h4-pc16-19"
+        },
+        {
+          "type": "zh",
+          "from": "h4-pc16-19",
+          "at": "h4-pc16-21",
+          "q": {
+            "id": "h4-pc16-q2",
+            "zh": "欣怡现在等红绿灯吗？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "现在|xian4 zai4",
+              "等|deng3",
+              "红绿灯|hong2 lv4 deng1",
+              "吗|ma5"
+            ],
+            "spoken": "xin1 yi2/xian4 zai4/deng3/hong2 lv4 deng1/ma5 ?",
+            "de": "Wartet Xinyi jetzt an der Ampel?"
+          },
+          "options": [
+            {
+              "id": "h4-pc16-q2a",
+              "zh": "等。",
+              "words": [
+                "等|deng3"
+              ],
+              "spoken": "deng3 .",
+              "de": "Ja."
+            },
+            {
+              "id": "h4-pc16-q2b",
+              "zh": "不等。",
+              "words": [
+                "不|bu4",
+                "等|deng3"
+              ],
+              "spoken": "bu4/deng3 .",
+              "de": "Nein."
+            },
+            {
+              "id": "h4-pc16-q2c",
+              "zh": "只在晚上等。",
+              "words": [
+                "只|zhi3",
+                "在|zai4",
+                "晚上|wan3 shang5",
+                "等|deng3"
+              ],
+              "spoken": "zhi3/zai4/wan3 shang5/deng3 .",
+              "de": "Nur nachts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "交警|jiao1 jing3",
+            "十字路口|shi2 zi4 lu4 kou3",
+            "堵车|du3 che1",
+            "红绿灯|hong2 lv4 deng1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
