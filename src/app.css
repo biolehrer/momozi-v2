@@ -1849,6 +1849,18 @@ kbd.key {
   }
 }
 
+/* ---------- Menüleiste wischen (lib/tab-pager.ts) ----------
+   Die Abbilder der Seiten auf der Bühne stehen still: Eingefügte Kopien würden ihre Animationen sonst neu abspielen
+   (Strich unter der Station, Atmen des Knotens). Mit Dauer 0 zeigen sie sofort ihren Endstand. */
+[data-pager] *,
+[data-pager] *::before,
+[data-pager] *::after {
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition: none !important;
+}
+
 /* ---------- Tagesserie: kurzes Aufleuchten, wenn sie wächst ----------
    Am Ende der ersten Übung des Tages (components/lesson/Done.svelte, Töne, Pinyin) und oben im Lernpfad beim
    Zurückkommen: kurz größer, mit warmem Schein in der Farbe der Flamme, während die Zahl weiterrollt

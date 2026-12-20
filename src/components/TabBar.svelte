@@ -157,7 +157,7 @@
   }
 </script>
 
-<!-- Finger auf der Leiste: Abbilder der Nachbarseiten schon bereitlegen (lib/tab-pager.ts, `prime`) -->
+<!-- Finger auf der Leiste: Bühne mit den Abbildern der Seiten schon bereitlegen (lib/tab-pager.ts, `prime`) -->
 <nav
   class="tabbar"
   aria-label="Hauptnavigation"

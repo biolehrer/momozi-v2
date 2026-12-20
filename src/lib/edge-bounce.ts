@@ -59,8 +59,9 @@ export function edgeBounce(shell: HTMLElement) {
   let offset = 0
   let anim = 0
   function pages(): HTMLElement[] {
+    // ohne Seiten in Fenstern und auf der Bühne der Menüleiste (lib/tab-pager.ts)
     return [...shell.querySelectorAll<HTMLElement>('.page')].filter(
-      (p) => !p.parentElement?.closest('.page, [role="dialog"]'),
+      (p) => !p.parentElement?.closest('.page, [role="dialog"], [data-pager]'),
     )
   }
   /** zuletzt gesetzter Versatz in ganzen Pixeln (die halten Schrift scharf) */
