@@ -22884,7 +22884,7 @@
         "沙发|sha1 fa1",
         "上|shang4"
       ],
-      "spoken": "hao4 ran2/lai2/shi4/lai2/le5 , ke3 shi4/yi4 zhi2/zuo4/zai4/sha1 fa1/shang4 .",
+      "spoken": "hao4 ran2/lai2/shi4/lai2/le5 , ke3 shi4/yi4 zhi2/zuo4/zai4/sha1 fa1/shang5 .",
       "de": "Haoran ist zwar gekommen, sitzt aber die ganze Zeit auf dem Sofa.",
       "lit": "Haoran, gekommen ist er gekommen, aber er sitzt die ganze Zeit auf dem Sofa."
     },
@@ -26870,7 +26870,7 @@
         "他|ta1",
         "自己|zi4 ji3"
       ],
-      "spoken": "shi4 pin2/li3/de5/ren2/jing4 ran2/shi4/ta1/zi4 ji3 !",
+      "spoken": "shi4 pin2/li5/de5/ren2/jing4 ran2/shi4/ta1/zi4 ji3 !",
       "de": "Der Mann im Video ist doch tatsächlich er selbst!",
       "lit": "Die Person im Video ist überraschenderweise er selbst!"
     },
@@ -27489,7 +27489,7 @@
         "问|wen4",
         "问题|wen4 ti2"
       ],
-      "spoken": "shi4 pin2/li3 , hao4 ran2/shuo1/ta1/zai4/bang1/yi2/ge5/peng2 you5/wen4/wen4 ti2 .",
+      "spoken": "shi4 pin2/li5 , hao4 ran2/shuo1/ta1/zai4/bang1/yi2/ge5/peng2 you5/wen4/wen4 ti2 .",
       "de": "Im Video sagt Haoran, er stelle eine Frage für einen Freund.",
       "lit": "Im Video sagt Haoran, er hilft einem Freund, eine Frage zu stellen."
     },
@@ -52070,7 +52070,7 @@
         "不|bu4",
         "动|dong4"
       ],
-      "spoken": "hao4 ran2/tang3/zai4/sha1 fa1/shang4 , yi2/dong4/ye3/bu2/dong4 .",
+      "spoken": "hao4 ran2/tang3/zai4/sha1 fa1/shang5 , yi2/dong4/ye3/bu2/dong4 .",
       "de": "Haoran liegt auf dem Sofa und rührt sich nicht.",
       "lit": "Haoran liegt auf dem Sofa, er bewegt sich kein bisschen."
     },
@@ -62487,6 +62487,3652 @@
       "de": "Das erste Spiel verliert die Mannschaft unserer Uni.",
       "lit": "Im ersten Spiel hat die Mannschaft unserer Schule verloren.",
       "of": "h4-l79-s17"
+    },
+    {
+      "id": "h4-l80-s01",
+      "zh": "浩然很喜欢网购，什么都在网上买。",
+      "words": [
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "网购|wang3 gou4",
+        "什么|shen2 me5",
+        "都|dou1",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3"
+      ],
+      "spoken": "hao4 ran2/hen2/xi3 huan5/wang3 gou4 , shen2 me5/dou1/zai4/wang3 shang5/mai3 .",
+      "de": "Haoran kauft gern online ein, er kauft alles im Internet.",
+      "lit": "Haoran kauft sehr gern online ein, alles kauft er im Internet."
+    },
+    {
+      "id": "h4-l80-s02",
+      "zh": "十一月十一号，网购的人特别多。",
+      "words": [
+        "十|shi2",
+        "一|yi1",
+        "月|yue4",
+        "十|shi2",
+        "一|yi1",
+        "号|hao4",
+        "网购|wang3 gou4",
+        "的|de5",
+        "人|ren2",
+        "特别|te4 bie2",
+        "多|duo1"
+      ],
+      "spoken": "shi2/yi1/yue4/shi2/yi1/hao4 , wang3 gou4/de5/ren2/te4 bie2/duo1 .",
+      "de": "Am 11. November kaufen besonders viele Leute online ein.",
+      "lit": "Am 11. November sind die Leute, die online einkaufen, besonders viele."
+    },
+    {
+      "id": "h4-l80-s03",
+      "zh": "今年，浩然想购买一台新电脑。",
+      "words": [
+        "今年|jin1 nian2",
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "购买|gou4 mai3",
+        "一|yi1",
+        "台|tai2",
+        "新|xin1",
+        "电脑|dian4 nao3"
+      ],
+      "spoken": "jin1 nian2 , hao4 ran2/xiang3/gou4 mai3/yi4/tai2/xin1/dian4 nao3 .",
+      "de": "Dieses Jahr will Haoran einen neuen Computer kaufen."
+    },
+    {
+      "id": "h4-l80-s04",
+      "zh": "购买以前，他在网上比较了很多家店。",
+      "words": [
+        "购买|gou4 mai3",
+        "以前|yi3 qian2",
+        "他|ta1",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "比较|bi3 jiao4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "家|jia1",
+        "店|dian4"
+      ],
+      "spoken": "gou4 mai2/yi3 qian2 , ta1/zai4/wang3 shang5/bi3 jiao4/le5/hen3/duo1/jia1/dian4 .",
+      "de": "Vor dem Kauf vergleicht er im Internet viele Läden.",
+      "lit": "Vor dem Kaufen hat er im Internet viele Läden verglichen."
+    },
+    {
+      "id": "h4-l80-s05",
+      "zh": "网购很方便，可是不能先试一下。",
+      "words": [
+        "网购|wang3 gou4",
+        "很|hen3",
+        "方便|fang1 bian4",
+        "可是|ke3 shi4",
+        "不|bu4",
+        "能|neng2",
+        "先|xian1",
+        "试|shi4",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "wang3 gou4/hen3/fang1 bian4 , ke3 shi4/bu4/neng2/xian1/shi4/yi2 xia4 .",
+      "de": "Online einkaufen ist bequem, aber man kann nichts vorher anprobieren.",
+      "lit": "Online einkaufen ist sehr bequem, aber man kann nicht zuerst kurz probieren."
+    },
+    {
+      "id": "h4-l80-s06",
+      "zh": "浩然的妈妈不会网购，都让浩然帮她买。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "会|hui4",
+        "网购|wang3 gou4",
+        "都|dou1",
+        "让|rang4",
+        "浩然|hao4 ran2",
+        "帮|bang1",
+        "她|ta1",
+        "买|mai3"
+      ],
+      "spoken": "hao4 ran2/de5/ma1 ma5/bu2/hui4/wang3 gou4 , dou1/rang4/hao4 ran2/bang1/ta1/mai3 .",
+      "de": "Haorans Mutter kann nicht online einkaufen und lässt Haoran alles für sie kaufen.",
+      "lit": "Haorans Mutter kann nicht online einkaufen, sie lässt Haoran immer für sie kaufen."
+    },
+    {
+      "id": "h4-l80-s07",
+      "zh": "在这个网站购买，可以用信用卡。",
+      "words": [
+        "在|zai4",
+        "这|zhe4",
+        "个|ge4",
+        "网站|wang3 zhan4",
+        "购买|gou4 mai3",
+        "可以|ke3 yi3",
+        "用|yong4",
+        "信用卡|xin4 yong4 ka3"
+      ],
+      "spoken": "zai4/zhe4/ge5/wang3 zhan4/gou4 mai3 , ke2 yi3/yong4/xin4 yong4 ka3 .",
+      "de": "Auf dieser Website kann man mit Kreditkarte zahlen.",
+      "lit": "Wenn man auf dieser Website kauft, kann man eine Kreditkarte benutzen."
+    },
+    {
+      "id": "h4-l80-s08",
+      "zh": "欣怡说，汉堡的人也网购，可是没有北京多。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "汉堡|han4 bao3",
+        "的|de5",
+        "人|ren2",
+        "也|ye3",
+        "网购|wang3 gou4",
+        "可是|ke3 shi4",
+        "没有|mei2 you3",
+        "北京|bei3 jing1",
+        "多|duo1"
+      ],
+      "spoken": "xin1 yi2/shuo1 , han4 bao3/de5/ren2/ye2/wang3 gou4 , ke3 shi4/mei2 you2/bei3 jing1/duo1 .",
+      "de": "Xinyi sagt, in Hamburg kaufen die Leute auch online ein, aber nicht so viel wie in Peking.",
+      "lit": "Xinyi sagt, die Leute in Hamburg kaufen auch online ein, aber nicht so viel wie in Peking."
+    },
+    {
+      "id": "h4-l80-v01",
+      "zh": "今年，浩然想购买一台新冰箱。",
+      "words": [
+        "今年|jin1 nian2",
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "购买|gou4 mai3",
+        "一|yi1",
+        "台|tai2",
+        "新|xin1",
+        "冰箱|bing1 xiang1"
+      ],
+      "spoken": "jin1 nian2 , hao4 ran2/xiang3/gou4 mai3/yi4/tai2/xin1/bing1 xiang1 .",
+      "de": "Dieses Jahr will Haoran einen neuen Kühlschrank kaufen.",
+      "of": "h4-l80-s03"
+    },
+    {
+      "id": "h4-l80-s09",
+      "zh": "这一天，网上很多商品都打折。",
+      "words": [
+        "这|zhe4",
+        "一|yi1",
+        "天|tian1",
+        "网上|wang3 shang5",
+        "很|hen3",
+        "多|duo1",
+        "商品|shang1 pin3",
+        "都|dou1",
+        "打折|da3 zhe2"
+      ],
+      "spoken": "zhe4/yi4/tian1 , wang3 shang5/hen3/duo1/shang1 pin3/dou1/da3 zhe2 .",
+      "de": "An diesem Tag sind im Internet viele Waren reduziert."
+    },
+    {
+      "id": "h4-l80-s10",
+      "zh": "这台电脑打折以后，便宜了一千块。",
+      "words": [
+        "这|zhe4",
+        "台|tai2",
+        "电脑|dian4 nao3",
+        "打折|da3 zhe2",
+        "以后|yi3 hou4",
+        "便宜|pian2 yi5",
+        "了|le5",
+        "一|yi1",
+        "千|qian1",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4/tai2/dian4 nao2/da3 zhe2/yi3 hou4 , pian2 yi5/le5/yi4/qian1/kuai4 .",
+      "de": "Mit dem Rabatt ist dieser Computer tausend Yuan billiger.",
+      "lit": "Nachdem dieser Computer reduziert ist, ist er tausend Kuai billiger geworden."
+    },
+    {
+      "id": "h4-l80-s11",
+      "zh": "这家店的商品质量很好，很少打折。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "店|dian4",
+        "的|de5",
+        "商品|shang1 pin3",
+        "质量|zhi4 liang4",
+        "很|hen3",
+        "好|hao3",
+        "很|hen3",
+        "少|shao3",
+        "打折|da3 zhe2"
+      ],
+      "spoken": "zhe4/jia1/dian4/de5/shang1 pin3/zhi4 liang4/hen2/hao3 , hen2/shao2/da3 zhe2 .",
+      "de": "Die Waren dieses Ladens sind sehr gut und selten reduziert.",
+      "lit": "Die Qualität der Waren dieses Ladens ist sehr gut, sie sind sehr selten reduziert."
+    },
+    {
+      "id": "h4-l80-s12",
+      "zh": "浩然早就选好了想买的商品。",
+      "words": [
+        "浩然|hao4 ran2",
+        "早|zao3",
+        "就|jiu4",
+        "选|xuan3",
+        "好|hao3",
+        "了|le5",
+        "想|xiang3",
+        "买|mai3",
+        "的|de5",
+        "商品|shang1 pin3"
+      ],
+      "spoken": "hao4 ran2/zao3/jiu4/xuan2/hao3/le5/xiang2/mai3/de5/shang1 pin3 .",
+      "de": "Haoran hat die Waren, die er kaufen will, längst ausgesucht.",
+      "lit": "Haoran hat die Waren, die er kaufen will, schon längst fertig ausgewählt."
+    },
+    {
+      "id": "h4-l80-s13",
+      "zh": "打八折，就是说，一百块的东西卖八十块。",
+      "words": [
+        "打|da3|打折",
+        "八|ba1",
+        "折|zhe2|打折",
+        "就是|jiu4 shi4",
+        "说|shuo1",
+        "一|yi1",
+        "百|bai3",
+        "块|kuai4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "卖|mai4",
+        "八|ba1",
+        "十|shi2",
+        "块|kuai4"
+      ],
+      "spoken": "da3/ba1/zhe2 , jiu4 shi4/shuo1 , yi4/bai3/kuai4/de5/dong1 xi5/mai4/ba1/shi2/kuai4 .",
+      "de": "Zwanzig Prozent Rabatt heißt: Was hundert Yuan kostet, wird für achtzig verkauft.",
+      "lit": "Acht Zehntel berechnen, das heißt, eine Sache für hundert Kuai wird für achtzig Kuai verkauft."
+    },
+    {
+      "id": "h4-l80-s14",
+      "zh": "衣服打折的时候，欣怡的妈妈一次买了五件。",
+      "words": [
+        "衣服|yi1 fu5",
+        "打折|da3 zhe2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "一|yi1",
+        "次|ci4",
+        "买|mai3",
+        "了|le5",
+        "五|wu3",
+        "件|jian4"
+      ],
+      "spoken": "yi1 fu5/da3 zhe2/de5/shi2 hou5 , xin1 yi2/de5/ma1 ma5/yi2/ci4/mai3/le5/wu3/jian4 .",
+      "de": "Als die Kleidung reduziert war, hat Xinyis Mutter auf einmal fünf Teile gekauft.",
+      "lit": "Als die Kleidung reduziert war, hat Xinyis Mutter auf einmal fünf Stück gekauft."
+    },
+    {
+      "id": "h4-l80-s15",
+      "zh": "网上的商品，很多是从外地寄来的。",
+      "words": [
+        "网上|wang3 shang5",
+        "的|de5",
+        "商品|shang1 pin3",
+        "很|hen3",
+        "多|duo1",
+        "是|shi4",
+        "从|cong2",
+        "外地|wai4 di4",
+        "寄|ji4",
+        "来|lai2",
+        "的|de5"
+      ],
+      "spoken": "wang3 shang5/de5/shang1 pin3 , hen3/duo1/shi4/cong2/wai4 di4/ji4/lai2/de5 .",
+      "de": "Viele Waren aus dem Internet werden von auswärts geschickt.",
+      "lit": "Von den Waren im Internet werden viele von auswärts hergeschickt."
+    },
+    {
+      "id": "h4-l80-s16",
+      "zh": "只有今天打折，明天就不打折了。",
+      "words": [
+        "只|zhi3",
+        "有|you3",
+        "今天|jin1 tian1",
+        "打折|da3 zhe2",
+        "明天|ming2 tian1",
+        "就|jiu4",
+        "不|bu4",
+        "打折|da3 zhe2",
+        "了|le5"
+      ],
+      "spoken": "zhi2/you3/jin1 tian1/da3 zhe2 , ming2 tian1/jiu4/bu4/da3 zhe2/le5 .",
+      "de": "Nur heute gibt es Rabatt, morgen nicht mehr.",
+      "lit": "Nur heute ist es reduziert, morgen ist es nicht mehr reduziert."
+    },
+    {
+      "id": "h4-l80-v02",
+      "zh": "这家店的商品质量很好，从来不打折。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "店|dian4",
+        "的|de5",
+        "商品|shang1 pin3",
+        "质量|zhi4 liang4",
+        "很|hen3",
+        "好|hao3",
+        "从来|cong2 lai2",
+        "不|bu4",
+        "打折|da3 zhe2"
+      ],
+      "spoken": "zhe4/jia1/dian4/de5/shang1 pin3/zhi4 liang4/hen2/hao3 , cong2 lai2/bu4/da3 zhe2 .",
+      "de": "Die Waren dieses Ladens sind sehr gut und nie reduziert.",
+      "lit": "Die Qualität der Waren dieses Ladens ist sehr gut, sie sind nie reduziert.",
+      "of": "h4-l80-s11"
+    },
+    {
+      "id": "h4-l80-s17",
+      "zh": "浩然是一个购物网站的会员。",
+      "words": [
+        "浩然|hao4 ran2",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "购物|gou4 wu4",
+        "网站|wang3 zhan4",
+        "的|de5",
+        "会员|hui4 yuan2"
+      ],
+      "spoken": "hao4 ran2/shi4/yi2/ge5/gou4 wu4/wang3 zhan4/de5/hui4 yuan2 .",
+      "de": "Haoran ist Mitglied bei einer Shopping-Website.",
+      "lit": "Haoran ist Mitglied einer Einkaufs-Website."
+    },
+    {
+      "id": "h4-l80-s18",
+      "zh": "会员的价钱比别人低一点儿。",
+      "words": [
+        "会员|hui4 yuan2",
+        "的|de5",
+        "价钱|jia4 qian2",
+        "比|bi3",
+        "别人|bie2 ren2",
+        "低|di1",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "hui4 yuan2/de5/jia4 qian2/bi3/bie2 ren2/di1/yi4 dian3 r5 .",
+      "de": "Für Mitglieder ist der Preis etwas niedriger als für andere.",
+      "lit": "Der Preis der Mitglieder ist etwas niedriger als der von anderen."
+    },
+    {
+      "id": "h4-l80-s19",
+      "zh": "这个价钱太贵了，浩然不买。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "价钱|jia4 qian2",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "买|mai3"
+      ],
+      "spoken": "zhe4/ge5/jia4 qian2/tai4/gui4/le5 , hao4 ran2/bu4/mai3 .",
+      "de": "Das ist zu teuer, Haoran kauft es nicht.",
+      "lit": "Dieser Preis ist zu teuer, Haoran kauft nicht."
+    },
+    {
+      "id": "h4-l80-s20",
+      "zh": "十一月十一号是中国网上购物最多的一天。",
+      "words": [
+        "十|shi2",
+        "一|yi1",
+        "月|yue4",
+        "十|shi2",
+        "一|yi1",
+        "号|hao4",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "网上|wang3 shang5",
+        "购物|gou4 wu4",
+        "最|zui4",
+        "多|duo1",
+        "的|de5",
+        "一|yi1",
+        "天|tian1"
+      ],
+      "spoken": "shi2/yi1/yue4/shi2/yi1/hao4/shi4/zhong1 guo2/wang3 shang5/gou4 wu4/zui4/duo1/de5/yi4/tian1 .",
+      "de": "Der 11. November ist der Tag, an dem in China am meisten online eingekauft wird.",
+      "lit": "Der 11. November ist der Tag, an dem in China im Internet am meisten eingekauft wird."
+    },
+    {
+      "id": "h4-l80-s21",
+      "zh": "你先问一下价钱吧。",
+      "words": [
+        "你|ni3",
+        "先|xian1",
+        "问|wen4",
+        "一下|yi2 xia4",
+        "价钱|jia4 qian2",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/xian1/wen4/yi2 xia4/jia4 qian2/ba5 .",
+      "de": "Frag doch erst mal nach dem Preis.",
+      "lit": "Frag zuerst kurz nach dem Preis."
+    },
+    {
+      "id": "h4-l80-s22",
+      "zh": "会员每年要交两百块钱。",
+      "words": [
+        "会员|hui4 yuan2",
+        "每|mei3",
+        "年|nian2",
+        "要|yao4",
+        "交|jiao1",
+        "两|liang3",
+        "百|bai3",
+        "块|kuai4",
+        "钱|qian2"
+      ],
+      "spoken": "hui4 yuan2/mei3/nian2/yao4/jiao1/liang2/bai3/kuai4/qian2 .",
+      "de": "Mitglieder zahlen zweihundert Yuan im Jahr.",
+      "lit": "Mitglieder müssen jedes Jahr zweihundert Kuai bezahlen."
+    },
+    {
+      "id": "h4-l80-s23",
+      "zh": "这两家店的价钱差不多。",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "家|jia1",
+        "店|dian4",
+        "的|de5",
+        "价钱|jia4 qian2",
+        "差不多|cha4 bu5 duo1"
+      ],
+      "spoken": "zhe4/liang3/jia1/dian4/de5/jia4 qian2/cha4 bu5 duo1 .",
+      "de": "Die beiden Läden haben ungefähr die gleichen Preise.",
+      "lit": "Die Preise dieser zwei Läden sind ungefähr gleich."
+    },
+    {
+      "id": "h4-l80-s24",
+      "zh": "很多人等到晚上十二点，一打折就买。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "等|deng3",
+        "到|dao4",
+        "晚上|wan3 shang5",
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "一|yi1",
+        "打折|da3 zhe2",
+        "就|jiu4",
+        "买|mai3"
+      ],
+      "spoken": "hen3/duo1/ren2/deng3/dao4/wan3 shang5/shi2/er4/dian3 , yi4/da3 zhe2/jiu4/mai3 .",
+      "de": "Viele warten bis Mitternacht und kaufen, sobald es Rabatt gibt.",
+      "lit": "Viele Leute warten bis zwölf Uhr nachts, sobald es reduziert ist, kaufen sie."
+    },
+    {
+      "id": "h4-l80-s25",
+      "zh": "这台电脑平时卖五千块，今天低价卖三千九。",
+      "words": [
+        "这|zhe4",
+        "台|tai2",
+        "电脑|dian4 nao3",
+        "平时|ping2 shi2",
+        "卖|mai4",
+        "五|wu3",
+        "千|qian1",
+        "块|kuai4",
+        "今天|jin1 tian1",
+        "低价|di1 jia4",
+        "卖|mai4",
+        "三|san1",
+        "千|qian1",
+        "九|jiu3"
+      ],
+      "spoken": "zhe4/tai2/dian4 nao3/ping2 shi2/mai4/wu3/qian1/kuai4 , jin1 tian1/di1 jia4/mai4/san1/qian1/jiu3 .",
+      "de": "Dieser Computer kostet sonst fünftausend Yuan, heute gibt es ihn günstig für 3900.",
+      "lit": "Dieser Computer wird sonst für fünftausend Kuai verkauft, heute wird er zum niedrigen Preis für dreitausendneunhundert verkauft."
+    },
+    {
+      "id": "h4-l80-s26",
+      "zh": "低价的东西，质量不一定好。",
+      "words": [
+        "低价|di1 jia4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "质量|zhi4 liang4",
+        "不|bu4",
+        "一定|yi2 ding4",
+        "好|hao3"
+      ],
+      "spoken": "di1 jia4/de5/dong1 xi5 , zhi4 liang4/bu4/yi2 ding4/hao3 .",
+      "de": "Billige Sachen sind nicht unbedingt gut.",
+      "lit": "Bei Sachen zum niedrigen Preis ist die Qualität nicht unbedingt gut."
+    },
+    {
+      "id": "h4-l80-s27",
+      "zh": "有的人低价买，再高价卖给别人。",
+      "words": [
+        "有|you3",
+        "的|de5",
+        "人|ren2",
+        "低价|di1 jia4",
+        "买|mai3",
+        "再|zai4",
+        "高价|gao1 jia4",
+        "卖|mai4",
+        "给|gei3",
+        "别人|bie2 ren2"
+      ],
+      "spoken": "you3/de5/ren2/di1 jia4/mai3 , zai4/gao1 jia4/mai4/gei3/bie2 ren2 .",
+      "de": "Manche kaufen billig ein und verkaufen dann teuer an andere weiter.",
+      "lit": "Manche Leute kaufen zum niedrigen Preis und verkaufen dann zum hohen Preis an andere."
+    },
+    {
+      "id": "h4-l80-s28",
+      "zh": "浩然不想花高价，所以一直等到了十一号。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "想|xiang3",
+        "花|hua1",
+        "高价|gao1 jia4",
+        "所以|suo3 yi3",
+        "一直|yi4 zhi2",
+        "等|deng3",
+        "到|dao4",
+        "了|le5",
+        "十|shi2",
+        "一|yi1",
+        "号|hao4"
+      ],
+      "spoken": "hao4 ran2/bu4/xiang3/hua1/gao1 jia4 , suo2 yi3/yi4 zhi2/deng3/dao4/le5/shi2/yi1/hao4 .",
+      "de": "Haoran will keinen hohen Preis zahlen, darum hat er bis zum Elften gewartet.",
+      "lit": "Haoran will keinen hohen Preis ausgeben, darum hat er die ganze Zeit bis zum Elften gewartet."
+    },
+    {
+      "id": "h4-l80-s29",
+      "zh": "这么低的价钱，浩然从来没见过。",
+      "words": [
+        "这么|zhe4 me5",
+        "低|di1",
+        "的|de5",
+        "价钱|jia4 qian2",
+        "浩然|hao4 ran2",
+        "从来|cong2 lai2",
+        "没|mei2",
+        "见|jian4",
+        "过|guo5"
+      ],
+      "spoken": "zhe4 me5/di1/de5/jia4 qian2 , hao4 ran2/cong2 lai2/mei2/jian4/guo5 .",
+      "de": "So einen niedrigen Preis hat Haoran noch nie gesehen.",
+      "lit": "Einen so niedrigen Preis hat Haoran noch nie gesehen."
+    },
+    {
+      "id": "h4-l80-s30",
+      "zh": "高价买的，也不一定是最好的。",
+      "words": [
+        "高价|gao1 jia4",
+        "买|mai3",
+        "的|de5",
+        "也|ye3",
+        "不|bu4",
+        "一定|yi2 ding4",
+        "是|shi4",
+        "最|zui4",
+        "好|hao3",
+        "的|de5"
+      ],
+      "spoken": "gao1 jia4/mai3/de5 , ye3/bu4/yi2 ding4/shi4/zui4/hao3/de5 .",
+      "de": "Was man teuer kauft, ist auch nicht unbedingt das Beste.",
+      "lit": "Was zum hohen Preis gekauft ist, ist auch nicht unbedingt das Beste."
+    },
+    {
+      "id": "h4-l80-s31",
+      "zh": "低价的时候买，可以省很多钱。",
+      "words": [
+        "低价|di1 jia4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "买|mai3",
+        "可以|ke3 yi3",
+        "省|sheng3",
+        "很|hen3",
+        "多|duo1",
+        "钱|qian2"
+      ],
+      "spoken": "di1 jia4/de5/shi2 hou5/mai3 , ke2 yi2/sheng2/hen3/duo1/qian2 .",
+      "de": "Wer bei niedrigen Preisen kauft, spart viel Geld.",
+      "lit": "Wenn man zur Zeit der niedrigen Preise kauft, kann man viel Geld sparen."
+    },
+    {
+      "id": "h4-l80-s32",
+      "zh": "这些杂志都是低价卖的。",
+      "words": [
+        "这些|zhe4 xie1",
+        "杂志|za2 zhi4",
+        "都|dou1",
+        "是|shi4",
+        "低价|di1 jia4",
+        "卖|mai4",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/za2 zhi4/dou1/shi4/di1 jia4/mai4/de5 .",
+      "de": "Diese Zeitschriften werden alle günstig verkauft.",
+      "lit": "Diese Zeitschriften werden alle zum niedrigen Preis verkauft."
+    },
+    {
+      "id": "h4-l80-v04",
+      "zh": "高价的东西，质量不一定好。",
+      "words": [
+        "高价|gao1 jia4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "质量|zhi4 liang4",
+        "不|bu4",
+        "一定|yi2 ding4",
+        "好|hao3"
+      ],
+      "spoken": "gao1 jia4/de5/dong1 xi5 , zhi4 liang4/bu4/yi2 ding4/hao3 .",
+      "de": "Teure Sachen sind nicht unbedingt gut.",
+      "lit": "Bei Sachen zum hohen Preis ist die Qualität nicht unbedingt gut.",
+      "of": "h4-l80-s26"
+    },
+    {
+      "id": "h4-l80-s33",
+      "zh": "十二点一到，价钱就降了。",
+      "words": [
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "一|yi1",
+        "到|dao4",
+        "价钱|jia4 qian2",
+        "就|jiu4",
+        "降|jiang4",
+        "了|le5"
+      ],
+      "spoken": "shi2/er4/dian3/yi2/dao4 , jia4 qian2/jiu4/jiang4/le5 .",
+      "de": "Kaum ist es zwölf, sinkt der Preis.",
+      "lit": "Sobald zwölf Uhr ist, ist der Preis gesunken."
+    },
+    {
+      "id": "h4-l80-s34",
+      "zh": "天气一天比一天冷，温度降得很快。",
+      "words": [
+        "天气|tian1 qi4",
+        "一|yi1",
+        "天|tian1",
+        "比|bi3",
+        "一|yi1",
+        "天|tian1",
+        "冷|leng3",
+        "温度|wen1 du4",
+        "降|jiang4",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "tian1 qi4/yi4/tian1/bi3/yi4/tian1/leng3 , wen1 du4/jiang4/de5/hen3/kuai4 .",
+      "de": "Es wird von Tag zu Tag kälter, die Temperatur sinkt schnell.",
+      "lit": "Das Wetter wird von Tag zu Tag kälter, die Temperatur sinkt sehr schnell."
+    },
+    {
+      "id": "h4-l80-s35",
+      "zh": "打折以后，电脑的价钱大大降低了。",
+      "words": [
+        "打折|da3 zhe2",
+        "以后|yi3 hou4",
+        "电脑|dian4 nao3",
+        "的|de5",
+        "价钱|jia4 qian2",
+        "大大|da4 da4",
+        "降低|jiang4 di1",
+        "了|le5"
+      ],
+      "spoken": "da3 zhe2/yi3 hou4 , dian4 nao3/de5/jia4 qian2/da4 da4/jiang4 di1/le5 .",
+      "de": "Mit dem Rabatt ist der Preis des Computers stark gesunken.",
+      "lit": "Nach dem Rabatt ist der Preis des Computers stark gesunken."
+    },
+    {
+      "id": "h4-l80-s36",
+      "zh": "网购大大方便了我们的生活。",
+      "words": [
+        "网购|wang3 gou4",
+        "大大|da4 da4",
+        "方便|fang1 bian4",
+        "了|le5",
+        "我们|wo3 men5",
+        "的|de5",
+        "生活|sheng1 huo2"
+      ],
+      "spoken": "wang3 gou4/da4 da4/fang1 bian4/le5/wo3 men5/de5/sheng1 huo2 .",
+      "de": "Online-Shopping hat unser Leben viel bequemer gemacht.",
+      "lit": "Online einkaufen hat unser Leben erheblich bequem gemacht."
+    },
+    {
+      "id": "h4-l80-s37",
+      "zh": "这个月，浩然的钱大大减少了。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "月|yue4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "钱|qian2",
+        "大大|da4 da4",
+        "减少|jian3 shao3",
+        "了|le5"
+      ],
+      "spoken": "zhe4/ge5/yue4 , hao4 ran2/de5/qian2/da4 da4/jian2 shao3/le5 .",
+      "de": "Diesen Monat ist Haorans Geld stark geschrumpft.",
+      "lit": "Diesen Monat hat sich Haorans Geld erheblich verringert."
+    },
+    {
+      "id": "h4-l80-s38",
+      "zh": "价钱降了一半，浩然买了两个。",
+      "words": [
+        "价钱|jia4 qian2",
+        "降|jiang4",
+        "了|le5",
+        "一半|yi2 ban4",
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "了|le5",
+        "两|liang3",
+        "个|ge4"
+      ],
+      "spoken": "jia4 qian2/jiang4/le5/yi2 ban4 , hao4 ran2/mai3/le5/liang3/ge5 .",
+      "de": "Der Preis ist um die Hälfte gesunken, Haoran kauft zwei.",
+      "lit": "Der Preis ist um die Hälfte gesunken, Haoran hat zwei gekauft."
+    },
+    {
+      "id": "h4-l80-s39",
+      "zh": "会员的价钱又减了百分之十。",
+      "words": [
+        "会员|hui4 yuan2",
+        "的|de5",
+        "价钱|jia4 qian2",
+        "又|you4",
+        "减|jian3",
+        "了|le5",
+        "百|bai3",
+        "分|fen1",
+        "之|zhi1",
+        "十|shi2"
+      ],
+      "spoken": "hui4 yuan2/de5/jia4 qian2/you4/jian3/le5/bai3/fen1/zhi1/shi2 .",
+      "de": "Der Preis für Mitglieder ist noch einmal um zehn Prozent gesenkt.",
+      "lit": "Der Preis der Mitglieder ist noch einmal um zehn Prozent verringert worden."
+    },
+    {
+      "id": "h4-l80-v05",
+      "zh": "十二点一到，价钱就降下来了。",
+      "words": [
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "一|yi1",
+        "到|dao4",
+        "价钱|jia4 qian2",
+        "就|jiu4",
+        "降|jiang4",
+        "下来|xia4 lai2",
+        "了|le5"
+      ],
+      "spoken": "shi2/er4/dian3/yi2/dao4 , jia4 qian2/jiu4/jiang4/xia4 lai5/le5 .",
+      "de": "Kaum ist es zwölf, geht der Preis herunter.",
+      "lit": "Sobald zwölf Uhr ist, ist der Preis heruntergegangen.",
+      "of": "h4-l80-s33"
+    },
+    {
+      "id": "h4-l80-v03",
+      "zh": "浩然的妈妈是一个购物网站的会员。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "购物|gou4 wu4",
+        "网站|wang3 zhan4",
+        "的|de5",
+        "会员|hui4 yuan2"
+      ],
+      "spoken": "hao4 ran2/de5/ma1 ma5/shi4/yi2/ge5/gou4 wu4/wang3 zhan4/de5/hui4 yuan2 .",
+      "de": "Haorans Mutter ist Mitglied bei einer Shopping-Website.",
+      "lit": "Haorans Mutter ist Mitglied einer Einkaufs-Website.",
+      "of": "h4-l80-s17"
+    },
+    {
+      "id": "h4-l80-s40",
+      "zh": "浩然在网上看了一晚上，一直等到十二点。",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "看|kan4",
+        "了|le5",
+        "一|yi1",
+        "晚上|wan3 shang5",
+        "一直|yi4 zhi2",
+        "等|deng3",
+        "到|dao4",
+        "十|shi2",
+        "二|er4",
+        "点|dian3"
+      ],
+      "spoken": "hao4 ran2/zai4/wang3 shang5/kan4/le5/yi4/wan3 shang5 , yi4 zhi2/deng3/dao4/shi2/er4/dian3 .",
+      "de": "Haoran sitzt den ganzen Abend im Internet und wartet bis zwölf.",
+      "lit": "Haoran hat einen ganzen Abend im Internet geschaut und die ganze Zeit bis zwölf Uhr gewartet."
+    },
+    {
+      "id": "h4-l80-s41",
+      "zh": "对于浩然来说，十一月十一号比新年还重要。",
+      "words": [
+        "对于|dui4 yu2",
+        "浩然|hao4 ran2",
+        "来|lai2",
+        "说|shuo1",
+        "十|shi2",
+        "一|yi1",
+        "月|yue4",
+        "十|shi2",
+        "一|yi1",
+        "号|hao4",
+        "比|bi3",
+        "新年|xin1 nian2",
+        "还|hai2",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "dui4 yu2/hao4 ran2/lai2/shuo1 , shi2/yi1/yue4/shi2/yi1/hao4/bi3/xin1 nian2/hai2/zhong4 yao4 .",
+      "de": "Für Haoran ist der 11. November noch wichtiger als Neujahr."
+    },
+    {
+      "id": "h4-l80-s42",
+      "zh": "浩然买东西不是因为需要，而是因为便宜。",
+      "words": [
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "东西|dong1 xi5",
+        "不|bu4",
+        "是|shi4",
+        "因为|yin1 wei4",
+        "需要|xu1 yao4",
+        "而|er2",
+        "是|shi4",
+        "因为|yin1 wei4",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "hao4 ran2/mai3/dong1 xi5/bu2/shi4/yin1 wei4/xu1 yao4 , er2/shi4/yin1 wei4/pian2 yi5 .",
+      "de": "Haoran kauft Dinge nicht, weil er sie braucht, sondern weil sie billig sind.",
+      "lit": "Haoran kauft Dinge nicht, weil er sie braucht, sondern weil sie billig sind."
+    },
+    {
+      "id": "h4-l80-s43",
+      "zh": "即使打折，这台电脑也不便宜。",
+      "words": [
+        "即使|ji2 shi3",
+        "打折|da3 zhe2",
+        "这|zhe4",
+        "台|tai2",
+        "电脑|dian4 nao3",
+        "也|ye3",
+        "不|bu4",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "ji2 shi2/da3 zhe2 , zhe4/tai2/dian4 nao2/ye3/bu4/pian2 yi5 .",
+      "de": "Selbst mit Rabatt ist dieser Computer nicht billig.",
+      "lit": "Selbst wenn er reduziert ist, ist dieser Computer auch nicht billig."
+    },
+    {
+      "id": "h4-l80-s44",
+      "zh": "欣怡说，德国十一月底也有很多商品打折。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "德国|de2 guo2",
+        "十|shi2",
+        "一|yi1",
+        "月|yue4",
+        "底|di3",
+        "也|ye3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "商品|shang1 pin3",
+        "打折|da3 zhe2"
+      ],
+      "spoken": "xin1 yi2/shuo1 , de2 guo2/shi2/yi1/yue4/di2/ye2/you2/hen3/duo1/shang1 pin2/da3 zhe2 .",
+      "de": "Xinyi sagt, auch in Deutschland sind Ende November viele Waren reduziert.",
+      "lit": "Xinyi sagt, in Deutschland sind am Ende des Novembers auch viele Waren reduziert."
+    },
+    {
+      "id": "h4-l80-s45",
+      "zh": "浩然给妈妈买了一件毛衣，给晓雨买了一双鞋。",
+      "words": [
+        "浩然|hao4 ran2",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "件|jian4",
+        "毛衣|mao2 yi1",
+        "给|gei3",
+        "晓雨|xiao3 yu3",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "双|shuang1",
+        "鞋|xie2"
+      ],
+      "spoken": "hao4 ran2/gei3/ma1 ma5/mai3/le5/yi2/jian4/mao2 yi1 , gei2/xiao2 yu2/mai3/le5/yi4/shuang1/xie2 .",
+      "de": "Haoran kauft seiner Mutter einen Pullover und Xiaoyu ein Paar Schuhe.",
+      "lit": "Haoran hat für seine Mutter einen Pullover gekauft und für Xiaoyu ein Paar Schuhe."
+    },
+    {
+      "id": "h4-l80-s46",
+      "zh": "公司的小组里，大家都选浩然为最会网购的人。",
+      "words": [
+        "公司|gong1 si1",
+        "的|de5",
+        "小组|xiao3 zu3",
+        "里|li3",
+        "大家|da4 jia1",
+        "都|dou1",
+        "选|xuan3",
+        "浩然|hao4 ran2",
+        "为|wei2",
+        "最|zui4",
+        "会|hui4",
+        "网购|wang3 gou4",
+        "的|de5",
+        "人|ren2"
+      ],
+      "spoken": "gong1 si1/de5/xiao2 zu3/li5 , da4 jia1/dou1/xuan3/hao4 ran2/wei2/zui4/hui4/wang3 gou4/de5/ren2 .",
+      "de": "In der Arbeitsgruppe der Firma wählen alle Haoran zum besten Online-Einkäufer.",
+      "lit": "In der Gruppe der Firma wählen alle Haoran zu dem Menschen, der am besten online einkaufen kann."
+    },
+    {
+      "id": "h4-l80-s47",
+      "zh": "晚上十二点，浩然的猫还在电脑上睡觉。",
+      "words": [
+        "晚上|wan3 shang5",
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "猫|mao1",
+        "还|hai2",
+        "在|zai4",
+        "电脑|dian4 nao3",
+        "上|shang4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "wan3 shang5/shi2/er4/dian3 , hao4 ran2/de5/mao1/hai2/zai4/dian4 nao3/shang5/shui4 jiao4 .",
+      "de": "Um Mitternacht schläft Haorans Katze noch auf dem Computer.",
+      "lit": "Um zwölf Uhr nachts schläft Haorans Katze noch auf dem Computer."
+    },
+    {
+      "id": "h4-l80-v06",
+      "zh": "浩然给妈妈买了一件外套，给晓雨买了一双鞋。",
+      "words": [
+        "浩然|hao4 ran2",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "件|jian4",
+        "外套|wai4 tao4",
+        "给|gei3",
+        "晓雨|xiao3 yu3",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "双|shuang1",
+        "鞋|xie2"
+      ],
+      "spoken": "hao4 ran2/gei3/ma1 ma5/mai3/le5/yi2/jian4/wai4 tao4 , gei2/xiao2 yu2/mai3/le5/yi4/shuang1/xie2 .",
+      "de": "Haoran kauft seiner Mutter eine Jacke und Xiaoyu ein Paar Schuhe.",
+      "lit": "Haoran hat für seine Mutter eine Jacke gekauft und für Xiaoyu ein Paar Schuhe.",
+      "of": "h4-l80-s45"
+    },
+    {
+      "id": "h4-l81-s01",
+      "zh": "十一号买的东西，十三号就到了。",
+      "words": [
+        "十|shi2",
+        "一|yi1",
+        "号|hao4",
+        "买|mai3",
+        "的|de5",
+        "东西|dong1 xi5",
+        "十|shi2",
+        "三|san1",
+        "号|hao4",
+        "就|jiu4",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "shi2/yi1/hao4/mai3/de5/dong1 xi5 , shi2/san1/hao4/jiu4/dao4/le5 .",
+      "de": "Was er am Elften gekauft hat, ist am Dreizehnten schon da.",
+      "lit": "Die am Elften gekauften Sachen sind am Dreizehnten schon angekommen."
+    },
+    {
+      "id": "h4-l81-s02",
+      "zh": "浩然的快递放在楼下，一共有五个。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "快递|kuai4 di4",
+        "放|fang4",
+        "在|zai4",
+        "楼|lou2",
+        "下|xia4",
+        "一共|yi2 gong4",
+        "有|you3",
+        "五|wu3",
+        "个|ge4"
+      ],
+      "spoken": "hao4 ran2/de5/kuai4 di4/fang4/zai4/lou2/xia4 , yi2 gong4/you2/wu3/ge5 .",
+      "de": "Haorans Pakete liegen unten im Haus, insgesamt fünf.",
+      "lit": "Haorans Expresssendungen sind unten abgestellt, insgesamt sind es fünf."
+    },
+    {
+      "id": "h4-l81-s03",
+      "zh": "最大的那个盒子有五千克重。",
+      "words": [
+        "最|zui4",
+        "大|da4",
+        "的|de5",
+        "那|na4",
+        "个|ge4",
+        "盒子|he2 zi5",
+        "有|you3",
+        "五|wu3",
+        "千克|qian1 ke4",
+        "重|zhong4"
+      ],
+      "spoken": "zui4/da4/de5/na4/ge5/he2 zi5/you2/wu3/qian1 ke4/zhong4 .",
+      "de": "Die größte Schachtel wiegt fünf Kilo.",
+      "lit": "Die größte Schachtel ist fünf Kilogramm schwer."
+    },
+    {
+      "id": "h4-l81-s04",
+      "zh": "里面是五千克包子，是浩然最喜欢的那家店的。",
+      "words": [
+        "里面|li3 mian4",
+        "是|shi4",
+        "五|wu3",
+        "千克|qian1 ke4",
+        "包子|bao1 zi5",
+        "是|shi4",
+        "浩然|hao4 ran2",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "的|de5",
+        "那|na4",
+        "家|jia1",
+        "店|dian4",
+        "的|de5"
+      ],
+      "spoken": "li3 mian5/shi4/wu3/qian1 ke4/bao1 zi5 , shi4/hao4 ran2/zui4/xi3 huan5/de5/na4/jia1/dian4/de5 .",
+      "de": "Darin sind fünf Kilo Baozi aus Haorans Lieblingsladen.",
+      "lit": "Darin sind fünf Kilogramm Baozi, sie sind von dem Laden, den Haoran am liebsten mag."
+    },
+    {
+      "id": "h4-l81-s05",
+      "zh": "这两天快递太多，送得很慢。",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "天|tian1",
+        "快递|kuai4 di4",
+        "太|tai4",
+        "多|duo1",
+        "送|song4",
+        "得|de5",
+        "很|hen3",
+        "慢|man4"
+      ],
+      "spoken": "zhe4/liang3/tian1/kuai4 di4/tai4/duo1 , song4/de5/hen3/man4 .",
+      "de": "In diesen Tagen gibt es zu viele Pakete, sie kommen nur langsam.",
+      "lit": "In diesen zwei Tagen sind die Expresssendungen zu viele, sie werden sehr langsam gebracht."
+    },
+    {
+      "id": "h4-l81-s06",
+      "zh": "一千克就是一公斤。",
+      "words": [
+        "一|yi1",
+        "千克|qian1 ke4",
+        "就是|jiu4 shi4",
+        "一|yi1",
+        "公斤|gong1 jin1"
+      ],
+      "spoken": "yi4/qian1 ke4/jiu4 shi4/yi4/gong1 jin1 .",
+      "de": "Ein Kilogramm ist dasselbe wie ein Kilo.",
+      "lit": "Ein Kilogramm ist genau ein Kilo."
+    },
+    {
+      "id": "h4-l81-s07",
+      "zh": "浩然不在家，快递只能放在门口。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "在|zai4",
+        "家|jia1",
+        "快递|kuai4 di4",
+        "只能|zhi3 neng2",
+        "放|fang4",
+        "在|zai4",
+        "门口|men2 kou3"
+      ],
+      "spoken": "hao4 ran2/bu2/zai4/jia1 , kuai4 di4/zhi3 neng2/fang4/zai4/men2 kou3 .",
+      "de": "Haoran ist nicht zu Hause, das Paket kann nur vor die Tür gelegt werden.",
+      "lit": "Haoran ist nicht zu Hause, die Expresssendung kann nur an der Tür abgestellt werden."
+    },
+    {
+      "id": "h4-l81-s08",
+      "zh": "寄一千克的东西到汉堡，要多少钱？",
+      "words": [
+        "寄|ji4",
+        "一|yi1",
+        "千克|qian1 ke4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "到|dao4",
+        "汉堡|han4 bao3",
+        "要|yao4",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "ji4/yi4/qian1 ke4/de5/dong1 xi5/dao4/han4 bao3 , yao4/duo1 shao5/qian2 ?",
+      "de": "Was kostet es, ein Kilo nach Hamburg zu schicken?",
+      "lit": "Eine Sache von einem Kilogramm nach Hamburg schicken, wie viel Geld braucht man?"
+    },
+    {
+      "id": "h4-l81-v01",
+      "zh": "浩然的快递放在门口，一共有五个。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "快递|kuai4 di4",
+        "放|fang4",
+        "在|zai4",
+        "门口|men2 kou3",
+        "一共|yi2 gong4",
+        "有|you3",
+        "五|wu3",
+        "个|ge4"
+      ],
+      "spoken": "hao4 ran2/de5/kuai4 di4/fang4/zai4/men2 kou3 , yi2 gong4/you2/wu3/ge5 .",
+      "de": "Haorans Pakete liegen vor der Tür, insgesamt fünf.",
+      "lit": "Haorans Expresssendungen sind an der Tür abgestellt, insgesamt sind es fünf.",
+      "of": "h4-l81-s02"
+    },
+    {
+      "id": "h4-l81-s09",
+      "zh": "包子要低温寄，否则会坏。",
+      "words": [
+        "包子|bao1 zi5",
+        "要|yao4",
+        "低温|di1 wen1",
+        "寄|ji4",
+        "否则|fou3 ze2",
+        "会|hui4",
+        "坏|huai4"
+      ],
+      "spoken": "bao1 zi5/yao4/di1 wen1/ji4 , fou3 ze2/hui4/huai4 .",
+      "de": "Baozi müssen gekühlt verschickt werden, sonst verderben sie.",
+      "lit": "Baozi muss man bei niedriger Temperatur schicken, sonst werden sie schlecht."
+    },
+    {
+      "id": "h4-l81-s10",
+      "zh": "浩然打开盒子，发现里面不是低温的。",
+      "words": [
+        "浩然|hao4 ran2",
+        "打开|da3 kai1",
+        "盒子|he2 zi5",
+        "发现|fa1 xian4",
+        "里面|li3 mian4",
+        "不|bu4",
+        "是|shi4",
+        "低温|di1 wen1",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/da3 kai1/he2 zi5 , fa1 xian4/li3 mian5/bu2/shi4/di1 wen1/de5 .",
+      "de": "Haoran öffnet die Schachtel und merkt, dass darin nichts gekühlt ist.",
+      "lit": "Haoran öffnet die Schachtel und entdeckt, dass es darin nicht niedrige Temperatur hat."
+    },
+    {
+      "id": "h4-l81-s11",
+      "zh": "盒子上写着十包，盒子里只有九包，缺少一包。",
+      "words": [
+        "盒子|he2 zi5",
+        "上|shang4",
+        "写|xie3",
+        "着|zhe5",
+        "十|shi2",
+        "包|bao1",
+        "盒子|he2 zi5",
+        "里|li3",
+        "只|zhi3",
+        "有|you3",
+        "九|jiu3",
+        "包|bao1",
+        "缺少|que1 shao3",
+        "一|yi1",
+        "包|bao1"
+      ],
+      "spoken": "he2 zi5/shang5/xie3/zhe5/shi2/bao1 , he2 zi5/li5/zhi2/you2/jiu3/bao1 , que1 shao3/yi4/bao1 .",
+      "de": "Auf der Schachtel steht zehn Packungen, darin sind nur neun, eine fehlt.",
+      "lit": "Auf der Schachtel steht zehn Packungen geschrieben, in der Schachtel sind nur neun Packungen, es fehlt eine Packung."
+    },
+    {
+      "id": "h4-l81-s12",
+      "zh": "浩然的小组缺少一个会说德语的人。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "小组|xiao3 zu3",
+        "缺少|que1 shao3",
+        "一|yi1",
+        "个|ge4",
+        "会|hui4",
+        "说|shuo1",
+        "德语|de2 yu3",
+        "的|de5",
+        "人|ren2"
+      ],
+      "spoken": "hao4 ran2/de5/xiao2 zu3/que1 shao3/yi2/ge5/hui4/shuo1/de2 yu3/de5/ren2 .",
+      "de": "Haorans Arbeitsgruppe fehlt jemand, der Deutsch kann.",
+      "lit": "Haorans Gruppe fehlt ein Mensch, der Deutsch sprechen kann."
+    },
+    {
+      "id": "h4-l81-s13",
+      "zh": "冰箱里是低温，包子可以放很久。",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "里|li3",
+        "是|shi4",
+        "低温|di1 wen1",
+        "包子|bao1 zi5",
+        "可以|ke3 yi3",
+        "放|fang4",
+        "很|hen3",
+        "久|jiu3"
+      ],
+      "spoken": "bing1 xiang1/li5/shi4/di1 wen1 , bao1 zi5/ke2 yi3/fang4/hen2/jiu3 .",
+      "de": "Im Kühlschrank ist es kalt, da halten sich Baozi lange.",
+      "lit": "Im Kühlschrank ist niedrige Temperatur, Baozi kann man sehr lange aufbewahren."
+    },
+    {
+      "id": "h4-l81-s14",
+      "zh": "低温的商品，快递要送得特别快。",
+      "words": [
+        "低温|di1 wen1",
+        "的|de5",
+        "商品|shang1 pin3",
+        "快递|kuai4 di4",
+        "要|yao4",
+        "送|song4",
+        "得|de5",
+        "特别|te4 bie2",
+        "快|kuai4"
+      ],
+      "spoken": "di1 wen1/de5/shang1 pin3 , kuai4 di4/yao4/song4/de5/te4 bie2/kuai4 .",
+      "de": "Gekühlte Waren muss der Paketdienst besonders schnell liefern.",
+      "lit": "Waren bei niedriger Temperatur muss der Expressdienst besonders schnell bringen."
+    },
+    {
+      "id": "h4-l81-s15",
+      "zh": "浩然数了两次，还是缺少一包。",
+      "words": [
+        "浩然|hao4 ran2",
+        "数|shu4",
+        "了|le5",
+        "两|liang3",
+        "次|ci4",
+        "还|hai2",
+        "是|shi4",
+        "缺少|que1 shao3",
+        "一|yi1",
+        "包|bao1"
+      ],
+      "spoken": "hao4 ran2/shu4/le5/liang3/ci4 , hai2/shi4/que1 shao3/yi4/bao1 .",
+      "de": "Haoran zählt zweimal nach, es fehlt immer noch eine Packung.",
+      "lit": "Haoran hat zweimal gezählt, es fehlt immer noch eine Packung."
+    },
+    {
+      "id": "h4-l81-s16",
+      "zh": "这个季节，北京缺少雨水。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "季节|ji4 jie2",
+        "北京|bei3 jing1",
+        "缺少|que1 shao3",
+        "雨|yu3",
+        "水|shui3"
+      ],
+      "spoken": "zhe4/ge5/ji4 jie2 , bei3 jing1/que1 shao2/yu2/shui3 .",
+      "de": "In dieser Jahreszeit fehlt es in Peking an Regen.",
+      "lit": "In dieser Jahreszeit fehlt Peking Regenwasser."
+    },
+    {
+      "id": "h4-l81-v02",
+      "zh": "浩然的小组缺少一个会说英语的人。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "小组|xiao3 zu3",
+        "缺少|que1 shao3",
+        "一|yi1",
+        "个|ge4",
+        "会|hui4",
+        "说|shuo1",
+        "英语|ying1 yu3",
+        "的|de5",
+        "人|ren2"
+      ],
+      "spoken": "hao4 ran2/de5/xiao2 zu3/que1 shao3/yi2/ge5/hui4/shuo1/ying1 yu3/de5/ren2 .",
+      "de": "Haorans Arbeitsgruppe fehlt jemand, der Englisch kann.",
+      "lit": "Haorans Gruppe fehlt ein Mensch, der Englisch sprechen kann.",
+      "of": "h4-l81-s12"
+    },
+    {
+      "id": "h4-l81-s17",
+      "zh": "这些包子的牌子是假的！",
+      "words": [
+        "这些|zhe4 xie1",
+        "包子|bao1 zi5",
+        "的|de5",
+        "牌子|pai2 zi5",
+        "是|shi4",
+        "假|jia3",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/bao1 zi5/de5/pai2 zi5/shi4/jia3/de5 !",
+      "de": "Die Marke dieser Baozi ist gefälscht!",
+      "lit": "Die Marke dieser Baozi ist falsch!"
+    },
+    {
+      "id": "h4-l81-s18",
+      "zh": "盒子上的名字差一个字，一定是假的。",
+      "words": [
+        "盒子|he2 zi5",
+        "上|shang4",
+        "的|de5",
+        "名字|ming2 zi5",
+        "差|cha4",
+        "一|yi1",
+        "个|ge4",
+        "字|zi4",
+        "一定|yi2 ding4",
+        "是|shi4",
+        "假|jia3",
+        "的|de5"
+      ],
+      "spoken": "he2 zi5/shang5/de5/ming2 zi5/cha4/yi2/ge5/zi4 , yi2 ding4/shi4/jia3/de5 .",
+      "de": "Auf der Schachtel ist der Name um ein Zeichen anders, sie muss gefälscht sein.",
+      "lit": "Dem Namen auf der Schachtel fehlt ein Zeichen, sie ist bestimmt unecht."
+    },
+    {
+      "id": "h4-l81-s19",
+      "zh": "浩然给店里打电话：我是你们的顾客。",
+      "words": [
+        "浩然|hao4 ran2",
+        "给|gei3",
+        "店|dian4",
+        "里|li3",
+        "打|da3",
+        "电话|dian4 hua4",
+        "我|wo3",
+        "是|shi4",
+        "你们|ni3 men5",
+        "的|de5",
+        "顾客|gu4 ke4"
+      ],
+      "spoken": "hao4 ran2/gei3/dian4/li5/da3/dian4 hua4 : wo3/shi4/ni3 men5/de5/gu4 ke4 .",
+      "de": "Haoran ruft beim Laden an: Ich bin Ihr Kunde.",
+      "lit": "Haoran ruft im Laden an: Ich bin euer Kunde."
+    },
+    {
+      "id": "h4-l81-s20",
+      "zh": "这家店的顾客太多，浩然等了二十多分钟。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "店|dian4",
+        "的|de5",
+        "顾客|gu4 ke4",
+        "太|tai4",
+        "多|duo1",
+        "浩然|hao4 ran2",
+        "等|deng3",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "zhe4/jia1/dian4/de5/gu4 ke4/tai4/duo1 , hao4 ran2/deng3/le5/er4/shi2/duo1/fen1 zhong1 .",
+      "de": "Der Laden hat zu viele Kunden, Haoran wartet über zwanzig Minuten.",
+      "lit": "Die Kunden dieses Ladens sind zu viele, Haoran hat über zwanzig Minuten gewartet."
+    },
+    {
+      "id": "h4-l81-s21",
+      "zh": "网上有一些假的商品，买的时候要小心。",
+      "words": [
+        "网上|wang3 shang5",
+        "有|you3",
+        "一些|yi4 xie1",
+        "假|jia3",
+        "的|de5",
+        "商品|shang1 pin3",
+        "买|mai3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "wang3 shang5/you3/yi4 xie1/jia3/de5/shang1 pin3 , mai3/de5/shi2 hou5/yao4/xiao3 xin1 .",
+      "de": "Im Internet gibt es gefälschte Waren, beim Kaufen muss man aufpassen.",
+      "lit": "Im Internet gibt es einige unechte Waren, beim Kaufen muss man vorsichtig sein."
+    },
+    {
+      "id": "h4-l81-s22",
+      "zh": "顾客有问题，店里应该马上回答。",
+      "words": [
+        "顾客|gu4 ke4",
+        "有|you3",
+        "问题|wen4 ti2",
+        "店|dian4",
+        "里|li3",
+        "应该|ying1 gai1",
+        "马上|ma3 shang4",
+        "回答|hui2 da2"
+      ],
+      "spoken": "gu4 ke4/you3/wen4 ti2 , dian4/li5/ying1 gai1/ma3 shang4/hui2 da2 .",
+      "de": "Wenn Kunden Fragen haben, sollte der Laden sofort antworten.",
+      "lit": "Wenn Kunden Probleme haben, sollte der Laden sofort antworten."
+    },
+    {
+      "id": "h4-l81-s23",
+      "zh": "浩然说的是真的还是假的？",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "的|de5",
+        "是|shi4",
+        "真|zhen1",
+        "的|de5",
+        "还是|hai2 shi5",
+        "假|jia3",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/shuo1/de5/shi4/zhen1/de5/hai2 shi5/jia3/de5 ?",
+      "de": "Stimmt das, was Haoran sagt?",
+      "lit": "Ist das, was Haoran sagt, wahr oder falsch?"
+    },
+    {
+      "id": "h4-l81-s24",
+      "zh": "这些顾客都是来买低价商品的。",
+      "words": [
+        "这些|zhe4 xie1",
+        "顾客|gu4 ke4",
+        "都|dou1",
+        "是|shi4",
+        "来|lai2",
+        "买|mai3",
+        "低价|di1 jia4",
+        "商品|shang1 pin3",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/gu4 ke4/dou1/shi4/lai2/mai3/di1 jia4/shang1 pin3/de5 .",
+      "de": "Diese Kunden sind alle gekommen, um günstige Waren zu kaufen.",
+      "lit": "Diese Kunden sind alle gekommen, um Waren zum niedrigen Preis zu kaufen."
+    },
+    {
+      "id": "h4-l81-v03",
+      "zh": "这些耳机的牌子是假的！",
+      "words": [
+        "这些|zhe4 xie1",
+        "耳机|er3 ji1",
+        "的|de5",
+        "牌子|pai2 zi5",
+        "是|shi4",
+        "假|jia3",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/er3 ji1/de5/pai2 zi5/shi4/jia3/de5 !",
+      "de": "Die Marke dieser Kopfhörer ist gefälscht!",
+      "lit": "Die Marke dieser Kopfhörer ist falsch!",
+      "of": "h4-l81-s17"
+    },
+    {
+      "id": "h4-l81-s25",
+      "zh": "浩然对这次网购很不满。",
+      "words": [
+        "浩然|hao4 ran2",
+        "对|dui4",
+        "这|zhe4",
+        "次|ci4",
+        "网购|wang3 gou4",
+        "很|hen3",
+        "不满|bu4 man3"
+      ],
+      "spoken": "hao4 ran2/dui4/zhe4/ci4/wang3 gou4/hen3/bu4 man3 .",
+      "de": "Haoran ist mit diesem Online-Einkauf sehr unzufrieden."
+    },
+    {
+      "id": "h4-l81-s26",
+      "zh": "店里的人拒绝了，说盒子已经打开了。",
+      "words": [
+        "店|dian4",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "拒绝|ju4 jue2",
+        "了|le5",
+        "说|shuo1",
+        "盒子|he2 zi5",
+        "已经|yi3 jing1",
+        "打开|da3 kai1",
+        "了|le5"
+      ],
+      "spoken": "dian4/li5/de5/ren2/ju4 jue2/le5 , shuo1/he2 zi5/yi3 jing1/da3 kai1/le5 .",
+      "de": "Der Laden lehnt ab, weil die Schachtel schon geöffnet ist.",
+      "lit": "Die Leute im Laden haben abgelehnt und gesagt, die Schachtel sei schon geöffnet."
+    },
+    {
+      "id": "h4-l81-s27",
+      "zh": "很多顾客都对这家店的服务态度不满。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "顾客|gu4 ke4",
+        "都|dou1",
+        "对|dui4",
+        "这|zhe4",
+        "家|jia1",
+        "店|dian4",
+        "的|de5",
+        "服务|fu2 wu4",
+        "态度|tai4 du4",
+        "不满|bu4 man3"
+      ],
+      "spoken": "hen3/duo1/gu4 ke4/dou1/dui4/zhe4/jia1/dian4/de5/fu2 wu4/tai4 du4/bu4 man3 .",
+      "de": "Viele Kunden sind unzufrieden damit, wie der Laden sie behandelt.",
+      "lit": "Viele Kunden sind mit der Servicehaltung dieses Ladens unzufrieden."
+    },
+    {
+      "id": "h4-l81-s28",
+      "zh": "晓雨请浩然吃饭，他从来不拒绝。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "请|qing3",
+        "浩然|hao4 ran2",
+        "吃|chi1",
+        "饭|fan4",
+        "他|ta1",
+        "从来|cong2 lai2",
+        "不|bu4",
+        "拒绝|ju4 jue2"
+      ],
+      "spoken": "xiao2 yu2/qing3/hao4 ran2/chi1/fan4 , ta1/cong2 lai2/bu2/ju4 jue2 .",
+      "de": "Wenn Xiaoyu Haoran zum Essen einlädt, sagt er nie nein.",
+      "lit": "Wenn Xiaoyu Haoran zum Essen einlädt, lehnt er nie ab."
+    },
+    {
+      "id": "h4-l81-s29",
+      "zh": "浩然指出，盒子上的名字是假的。",
+      "words": [
+        "浩然|hao4 ran2",
+        "指出|zhi3 chu1",
+        "盒子|he2 zi5",
+        "上|shang4",
+        "的|de5",
+        "名字|ming2 zi5",
+        "是|shi4",
+        "假|jia3",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/zhi3 chu1 , he2 zi5/shang5/de5/ming2 zi5/shi4/jia3/de5 .",
+      "de": "Haoran weist darauf hin, dass der Name auf der Schachtel gefälscht ist.",
+      "lit": "Haoran weist darauf hin, dass der Name auf der Schachtel falsch ist."
+    },
+    {
+      "id": "h4-l81-s30",
+      "zh": "有不满的地方，可以写在网上。",
+      "words": [
+        "有|you3",
+        "不满|bu4 man3",
+        "的|de5",
+        "地方|di4 fang5",
+        "可以|ke3 yi3",
+        "写|xie3",
+        "在|zai4",
+        "网上|wang3 shang5"
+      ],
+      "spoken": "you3/bu4 man3/de5/di4 fang5 , ke2 yi2/xie3/zai4/wang3 shang5 .",
+      "de": "Wenn man mit etwas unzufrieden ist, kann man es im Internet schreiben.",
+      "lit": "Wenn es Stellen gibt, mit denen man unzufrieden ist, kann man sie ins Internet schreiben."
+    },
+    {
+      "id": "h4-l81-s31",
+      "zh": "他拒绝回答这个问题。",
+      "words": [
+        "他|ta1",
+        "拒绝|ju4 jue2",
+        "回答|hui2 da2",
+        "这|zhe4",
+        "个|ge4",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "ta1/ju4 jue2/hui2 da2/zhe4/ge5/wen4 ti2 .",
+      "de": "Er weigert sich, auf diese Frage zu antworten.",
+      "lit": "Er lehnt ab, diese Frage zu beantworten."
+    },
+    {
+      "id": "h4-l81-s32",
+      "zh": "后来，店里的人态度很好，马上道歉了。",
+      "words": [
+        "后来|hou4 lai2",
+        "店|dian4",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "态度|tai4 du4",
+        "很|hen3",
+        "好|hao3",
+        "马上|ma3 shang4",
+        "道歉|dao4 qian4",
+        "了|le5"
+      ],
+      "spoken": "hou4 lai2 , dian4/li5/de5/ren2/tai4 du4/hen2/hao3 , ma3 shang4/dao4 qian4/le5 .",
+      "de": "Danach ist der Laden sehr freundlich und entschuldigt sich sofort.",
+      "lit": "Später war die Haltung der Leute im Laden sehr gut, sie haben sich sofort entschuldigt."
+    },
+    {
+      "id": "h4-l81-v04",
+      "zh": "晓雨请浩然看电影，他从来不拒绝。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "请|qing3",
+        "浩然|hao4 ran2",
+        "看|kan4",
+        "电影|dian4 ying3",
+        "他|ta1",
+        "从来|cong2 lai2",
+        "不|bu4",
+        "拒绝|ju4 jue2"
+      ],
+      "spoken": "xiao2 yu2/qing3/hao4 ran2/kan4/dian4 ying3 , ta1/cong2 lai2/bu2/ju4 jue2 .",
+      "de": "Wenn Xiaoyu Haoran ins Kino einlädt, sagt er nie nein.",
+      "lit": "Wenn Xiaoyu Haoran zum Film einlädt, lehnt er nie ab.",
+      "of": "h4-l81-s28"
+    },
+    {
+      "id": "h4-l81-s33",
+      "zh": "最后，店里把钱还给了浩然。",
+      "words": [
+        "最后|zui4 hou4",
+        "店|dian4",
+        "里|li3",
+        "把|ba3",
+        "钱|qian2",
+        "还|huan2",
+        "给|gei3",
+        "了|le5",
+        "浩然|hao4 ran2"
+      ],
+      "spoken": "zui4 hou4 , dian4/li5/ba3/qian2/huan2/gei3/le5/hao4 ran2 .",
+      "de": "Am Ende gibt der Laden Haoran das Geld zurück.",
+      "lit": "Am Ende hat der Laden Haoran das Geld zurückgegeben."
+    },
+    {
+      "id": "h4-l81-s34",
+      "zh": "浩然说：不是我不想吃，而是不敢吃。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "不|bu4",
+        "是|shi4",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "吃|chi1",
+        "而|er2",
+        "是|shi4",
+        "不|bu4",
+        "敢|gan3",
+        "吃|chi1"
+      ],
+      "spoken": "hao4 ran2/shuo1 : bu2/shi4/wo3/bu4/xiang3/chi1 , er2/shi4/bu4/gan3/chi1 .",
+      "de": "Haoran sagt: Es ist nicht so, dass ich sie nicht essen will, ich traue mich nur nicht.",
+      "lit": "Haoran sagt: Nicht, dass ich nicht essen will, sondern ich traue mich nicht zu essen."
+    },
+    {
+      "id": "h4-l81-s35",
+      "zh": "即使便宜，假的东西也不能买。",
+      "words": [
+        "即使|ji2 shi3",
+        "便宜|pian2 yi5",
+        "假|jia3",
+        "的|de5",
+        "东西|dong1 xi5",
+        "也|ye3",
+        "不|bu4",
+        "能|neng2",
+        "买|mai3"
+      ],
+      "spoken": "ji2 shi3/pian2 yi5 , jia3/de5/dong1 xi5/ye3/bu4/neng2/mai3 .",
+      "de": "Selbst wenn sie billig sind, gefälschte Sachen sollte man nicht kaufen.",
+      "lit": "Selbst wenn es billig ist, unechte Sachen darf man auch nicht kaufen."
+    },
+    {
+      "id": "h4-l81-s36",
+      "zh": "对于网购的问题，浩然很有经验。",
+      "words": [
+        "对于|dui4 yu2",
+        "网购|wang3 gou4",
+        "的|de5",
+        "问题|wen4 ti2",
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "有|you3",
+        "经验|jing1 yan4"
+      ],
+      "spoken": "dui4 yu2/wang3 gou4/de5/wen4 ti2 , hao4 ran2/hen2/you3/jing1 yan4 .",
+      "de": "Mit Problemen beim Online-Einkauf kennt Haoran sich gut aus.",
+      "lit": "Was Probleme beim Online-Einkaufen betrifft, hat Haoran viel Erfahrung."
+    },
+    {
+      "id": "h4-l81-s37",
+      "zh": "丽娜说：让你少买你就少买，现在后悔了吧？",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "让|rang4",
+        "你|ni3",
+        "少|shao3",
+        "买|mai3",
+        "你|ni3",
+        "就|jiu4",
+        "少|shao3",
+        "买|mai3",
+        "现在|xian4 zai4",
+        "后悔|hou4 hui3",
+        "了|le5",
+        "吧|ba5"
+      ],
+      "spoken": "li4 na4/shuo1 : rang4/ni2/shao2/mai2/ni3/jiu4/shao2/mai3 , xian4 zai4/hou4 hui3/le5/ba5 ?",
+      "de": "Lena sagt: Ich hab dir gesagt, kauf weniger. Jetzt bereust du es, oder?",
+      "lit": "Lena sagt: Wenn man dir sagt, kauf weniger, dann kauf weniger. Jetzt bereust du es, nicht wahr?"
+    },
+    {
+      "id": "h4-l81-s38",
+      "zh": "这件事以后，浩然买包子都去店里买。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "以后|yi3 hou4",
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "包子|bao1 zi5",
+        "都|dou1",
+        "去|qu4",
+        "店|dian4",
+        "里|li3",
+        "买|mai3"
+      ],
+      "spoken": "zhe4/jian4/shi4/yi3 hou4 , hao4 ran2/mai3/bao1 zi5/dou1/qu4/dian4/li5/mai3 .",
+      "de": "Seitdem kauft Haoran Baozi nur noch im Laden.",
+      "lit": "Nach dieser Sache geht Haoran zum Baozi-Kaufen immer in den Laden."
+    },
+    {
+      "id": "h4-l81-s39",
+      "zh": "浩然的猫很喜欢这些空盒子。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "猫|mao1",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "这些|zhe4 xie1",
+        "空|kong1",
+        "盒子|he2 zi5"
+      ],
+      "spoken": "hao4 ran2/de5/mao1/hen2/xi3 huan5/zhe4 xie1/kong1/he2 zi5 .",
+      "de": "Haorans Katze mag die leeren Schachteln sehr.",
+      "lit": "Haorans Katze mag diese leeren Schachteln sehr."
+    },
+    {
+      "id": "h4-l81-s40",
+      "zh": "这家店被很多顾客选为最差的店。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "店|dian4",
+        "被|bei4",
+        "很|hen3",
+        "多|duo1",
+        "顾客|gu4 ke4",
+        "选|xuan3",
+        "为|wei2",
+        "最|zui4",
+        "差|cha4",
+        "的|de5",
+        "店|dian4"
+      ],
+      "spoken": "zhe4/jia1/dian4/bei4/hen3/duo1/gu4 ke4/xuan3/wei2/zui4/cha4/de5/dian4 .",
+      "de": "Viele Kunden haben diesen Laden zum schlechtesten Laden gewählt.",
+      "lit": "Dieser Laden ist von vielen Kunden zum schlechtesten Laden gewählt worden."
+    },
+    {
+      "id": "h4-l81-v05",
+      "zh": "最后，店里把钱还给了顾客。",
+      "words": [
+        "最后|zui4 hou4",
+        "店|dian4",
+        "里|li3",
+        "把|ba3",
+        "钱|qian2",
+        "还|huan2",
+        "给|gei3",
+        "了|le5",
+        "顾客|gu4 ke4"
+      ],
+      "spoken": "zui4 hou4 , dian4/li5/ba3/qian2/huan2/gei3/le5/gu4 ke4 .",
+      "de": "Am Ende gibt der Laden dem Kunden das Geld zurück.",
+      "lit": "Am Ende hat der Laden dem Kunden das Geld zurückgegeben.",
+      "of": "h4-l81-s33"
+    },
+    {
+      "id": "h4-l82-s01",
+      "zh": "早晨起来，丽娜觉得头痛。",
+      "words": [
+        "早晨|zao3 chen5",
+        "起来|qi3 lai2",
+        "丽娜|li4 na4",
+        "觉得|jue2 de5",
+        "头痛|tou2 tong4"
+      ],
+      "spoken": "zao3 chen5/qi3 lai5 , li4 na4/jue2 de5/tou2 tong4 .",
+      "de": "Als Lena morgens aufsteht, hat sie Kopfschmerzen.",
+      "lit": "Am Morgen aufgestanden, fühlt Lena Kopfschmerzen."
+    },
+    {
+      "id": "h4-l82-s02",
+      "zh": "丽娜的体温很高，她发烧了。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "体温|ti3 wen1",
+        "很|hen3",
+        "高|gao1",
+        "她|ta1",
+        "发烧|fa1 shao1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/de5/ti3 wen1/hen3/gao1 , ta1/fa1 shao1/le5 .",
+      "de": "Lena hat eine hohe Temperatur, sie hat Fieber.",
+      "lit": "Lenas Körpertemperatur ist sehr hoch, sie hat Fieber bekommen."
+    },
+    {
+      "id": "h4-l82-s03",
+      "zh": "体温超过三十七点三摄氏度，就是发烧。",
+      "words": [
+        "体温|ti3 wen1",
+        "超过|chao1 guo4",
+        "三|san1",
+        "十|shi2",
+        "七|qi1",
+        "点|dian3",
+        "三|san1",
+        "摄氏度|she4 shi4 du4",
+        "就是|jiu4 shi4",
+        "发烧|fa1 shao1"
+      ],
+      "spoken": "ti3 wen1/chao1 guo4/san1/shi2/qi1/dian3/san1/she4 shi4 du4 , jiu4 shi4/fa1 shao1 .",
+      "de": "Über 37,3 Grad Körpertemperatur hat man Fieber.",
+      "lit": "Wenn die Körpertemperatur 37,3 Grad Celsius übersteigt, ist es Fieber."
+    },
+    {
+      "id": "h4-l82-s04",
+      "zh": "头痛的时候，丽娜什么也不想做。",
+      "words": [
+        "头痛|tou2 tong4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "丽娜|li4 na4",
+        "什么|shen2 me5",
+        "也|ye3",
+        "不|bu4",
+        "想|xiang3",
+        "做|zuo4"
+      ],
+      "spoken": "tou2 tong4/de5/shi2 hou5 , li4 na4/shen2 me5/ye3/bu4/xiang3/zuo4 .",
+      "de": "Wenn Lena Kopfschmerzen hat, will sie nichts tun.",
+      "lit": "Wenn sie Kopfschmerzen hat, will Lena gar nichts machen."
+    },
+    {
+      "id": "h4-l82-s05",
+      "zh": "这个问题真让人头痛。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "问题|wen4 ti2",
+        "真|zhen1",
+        "让|rang4",
+        "人|ren2",
+        "头痛|tou2 tong4"
+      ],
+      "spoken": "zhe4/ge5/wen4 ti2/zhen1/rang4/ren2/tou2 tong4 .",
+      "de": "Diese Frage bereitet einem echt Kopfzerbrechen.",
+      "lit": "Dieses Problem macht einem wirklich Kopfschmerzen."
+    },
+    {
+      "id": "h4-l82-s06",
+      "zh": "晚上，丽娜的体温降了一点儿。",
+      "words": [
+        "晚上|wan3 shang5",
+        "丽娜|li4 na4",
+        "的|de5",
+        "体温|ti3 wen1",
+        "降|jiang4",
+        "了|le5",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "wan3 shang5 , li4 na4/de5/ti3 wen1/jiang4/le5/yi4 dian3 r5 .",
+      "de": "Am Abend ist Lenas Temperatur etwas gesunken.",
+      "lit": "Abends ist Lenas Körpertemperatur ein bisschen gesunken."
+    },
+    {
+      "id": "h4-l82-s07",
+      "zh": "欣怡的妈妈听说丽娜头痛，马上送来了汤。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "听说|ting1 shuo1",
+        "丽娜|li4 na4",
+        "头痛|tou2 tong4",
+        "马上|ma3 shang4",
+        "送|song4",
+        "来|lai2",
+        "了|le5",
+        "汤|tang1"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/ting1 shuo1/li4 na4/tou2 tong4 , ma3 shang4/song4/lai2/le5/tang1 .",
+      "de": "Als Xinyis Mutter hört, dass Lena Kopfschmerzen hat, bringt sie sofort Suppe.",
+      "lit": "Xinyis Mutter hat gehört, dass Lena Kopfschmerzen hat, und sofort Suppe hergebracht."
+    },
+    {
+      "id": "h4-l82-s08",
+      "zh": "发烧的病人，体温会一会儿高一会儿低。",
+      "words": [
+        "发烧|fa1 shao1",
+        "的|de5",
+        "病人|bing4 ren2",
+        "体温|ti3 wen1",
+        "会|hui4",
+        "一会儿|yi2 hui4 r5",
+        "高|gao1",
+        "一会儿|yi2 hui4 r5",
+        "低|di1"
+      ],
+      "spoken": "fa1 shao1/de5/bing4 ren2 , ti3 wen1/hui4/yi2 hui4 r5/gao1/yi2 hui4 r5/di1 .",
+      "de": "Bei Fieber ist die Temperatur mal höher, mal niedriger.",
+      "lit": "Bei fiebernden Kranken ist die Körpertemperatur einen Moment hoch, einen Moment niedrig."
+    },
+    {
+      "id": "h4-l82-v01",
+      "zh": "晚上回来，丽娜觉得头痛。",
+      "words": [
+        "晚上|wan3 shang5",
+        "回来|hui2 lai2",
+        "丽娜|li4 na4",
+        "觉得|jue2 de5",
+        "头痛|tou2 tong4"
+      ],
+      "spoken": "wan3 shang5/hui2 lai5 , li4 na4/jue2 de5/tou2 tong4 .",
+      "de": "Als Lena abends zurückkommt, hat sie Kopfschmerzen.",
+      "lit": "Abends zurückgekommen, fühlt Lena Kopfschmerzen.",
+      "of": "h4-l82-s01"
+    },
+    {
+      "id": "h4-l82-s09",
+      "zh": "丽娜咳嗽得很厉害，一晚上没睡好。",
+      "words": [
+        "丽娜|li4 na4",
+        "咳嗽|ke2 sou5",
+        "得|de5",
+        "很|hen3",
+        "厉害|li4 hai5",
+        "一|yi1",
+        "晚上|wan3 shang5",
+        "没|mei2",
+        "睡|shui4",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/ke2 sou5/de5/hen3/li4 hai5 , yi4/wan3 shang5/mei2/shui4/hao3 .",
+      "de": "Lena hustet stark und hat die ganze Nacht schlecht geschlafen.",
+      "lit": "Lena hustet sehr heftig, einen ganzen Abend hat sie nicht gut geschlafen."
+    },
+    {
+      "id": "h4-l82-s10",
+      "zh": "她一说话就咳。",
+      "words": [
+        "她|ta1",
+        "一|yi1",
+        "说话|shuo1 hua4",
+        "就|jiu4",
+        "咳|ke2"
+      ],
+      "spoken": "ta1/yi4/shuo1 hua4/jiu4/ke2 .",
+      "de": "Sobald sie spricht, muss sie husten.",
+      "lit": "Sobald sie spricht, hustet sie."
+    },
+    {
+      "id": "h4-l82-s11",
+      "zh": "咳嗽的时候，最好别去人多的地方。",
+      "words": [
+        "咳嗽|ke2 sou5",
+        "的|de5",
+        "时候|shi2 hou5",
+        "最|zui4",
+        "好|hao3",
+        "别|bie2",
+        "去|qu4",
+        "人|ren2",
+        "多|duo1",
+        "的|de5",
+        "地方|di4 fang5"
+      ],
+      "spoken": "ke2 sou5/de5/shi2 hou5 , zui4/hao3/bie2/qu4/ren2/duo1/de5/di4 fang5 .",
+      "de": "Wenn man hustet, geht man besser nicht dorthin, wo viele Leute sind.",
+      "lit": "Wenn man hustet, geht man am besten nicht an Orte mit vielen Menschen."
+    },
+    {
+      "id": "h4-l82-s12",
+      "zh": "丽娜咳了两声，说：我没事。",
+      "words": [
+        "丽娜|li4 na4",
+        "咳|ke2",
+        "了|le5",
+        "两|liang3",
+        "声|sheng1",
+        "说|shuo1",
+        "我|wo3",
+        "没事|mei2 shi4"
+      ],
+      "spoken": "li4 na4/ke2/le5/liang3/sheng1 , shuo1 : wo3/mei2 shi4 .",
+      "de": "Lena hustet zweimal und sagt: Mir geht es gut.",
+      "lit": "Lena hat zweimal gehustet und gesagt: Mir fehlt nichts."
+    },
+    {
+      "id": "h4-l82-s13",
+      "zh": "多喝水，咳嗽会好得快一点儿。",
+      "words": [
+        "多|duo1",
+        "喝|he1",
+        "水|shui3",
+        "咳嗽|ke2 sou5",
+        "会|hui4",
+        "好|hao3",
+        "得|de5",
+        "快|kuai4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "duo1/he1/shui3 , ke2 sou5/hui4/hao3/de5/kuai4/yi4 dian3 r5 .",
+      "de": "Wer viel trinkt, wird den Husten schneller los.",
+      "lit": "Viel Wasser trinken, dann wird der Husten etwas schneller gut."
+    },
+    {
+      "id": "h4-l82-s14",
+      "zh": "电话里，欣怡听见丽娜一直在咳。",
+      "words": [
+        "电话|dian4 hua4",
+        "里|li3",
+        "欣怡|xin1 yi2",
+        "听见|ting1 jian4",
+        "丽娜|li4 na4",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "咳|ke2"
+      ],
+      "spoken": "dian4 hua4/li5 , xin1 yi2/ting1 jian4/li4 na4/yi4 zhi2/zai4/ke2 .",
+      "de": "Am Telefon hört Xinyi, dass Lena die ganze Zeit hustet.",
+      "lit": "Im Telefon hört Xinyi Lena die ganze Zeit husten."
+    },
+    {
+      "id": "h4-l82-s15",
+      "zh": "你咳嗽几天了？",
+      "words": [
+        "你|ni3",
+        "咳嗽|ke2 sou5",
+        "几|ji3",
+        "天|tian1",
+        "了|le5"
+      ],
+      "spoken": "ni3/ke2 sou5/ji3/tian1/le5 ?",
+      "de": "Seit wie vielen Tagen hustest du?",
+      "lit": "Wie viele Tage hustest du schon?"
+    },
+    {
+      "id": "h4-l82-v02",
+      "zh": "丽娜咳嗽得很厉害，一晚上没休息好。",
+      "words": [
+        "丽娜|li4 na4",
+        "咳嗽|ke2 sou5",
+        "得|de5",
+        "很|hen3",
+        "厉害|li4 hai5",
+        "一|yi1",
+        "晚上|wan3 shang5",
+        "没|mei2",
+        "休息|xiu1 xi5",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/ke2 sou5/de5/hen3/li4 hai5 , yi4/wan3 shang5/mei2/xiu1 xi5/hao3 .",
+      "de": "Lena hustet stark und hat sich die ganze Nacht nicht richtig ausgeruht.",
+      "lit": "Lena hustet sehr heftig, einen ganzen Abend hat sie sich nicht gut ausgeruht.",
+      "of": "h4-l82-s09"
+    },
+    {
+      "id": "h4-l82-s16",
+      "zh": "丽娜的鼻子不舒服，一天用了两包纸巾。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "鼻子|bi2 zi5",
+        "不|bu4",
+        "舒服|shu1 fu5",
+        "一|yi1",
+        "天|tian1",
+        "用|yong4",
+        "了|le5",
+        "两|liang3",
+        "包|bao1",
+        "纸巾|zhi3 jin1"
+      ],
+      "spoken": "li4 na4/de5/bi2 zi5/bu4/shu1 fu5 , yi4/tian1/yong4/le5/liang3/bao1/zhi3 jin1 .",
+      "de": "Lenas Nase macht ihr zu schaffen, an einem Tag braucht sie zwei Packungen Taschentücher.",
+      "lit": "Lenas Nase ist unwohl, an einem Tag hat sie zwei Packungen Papiertaschentücher benutzt."
+    },
+    {
+      "id": "h4-l82-s17",
+      "zh": "鼻子不舒服，吃什么都没有味道。",
+      "words": [
+        "鼻子|bi2 zi5",
+        "不|bu4",
+        "舒服|shu1 fu5",
+        "吃|chi1",
+        "什么|shen2 me5",
+        "都|dou1",
+        "没有|mei2 you3",
+        "味道|wei4 dao4"
+      ],
+      "spoken": "bi2 zi5/bu4/shu1 fu5 , chi1/shen2 me5/dou1/mei2 you3/wei4 dao4 .",
+      "de": "Mit verstopfter Nase schmeckt alles nach nichts.",
+      "lit": "Wenn die Nase unwohl ist, hat alles, was man isst, keinen Geschmack."
+    },
+    {
+      "id": "h4-l82-s18",
+      "zh": "床边放着一包纸巾。",
+      "words": [
+        "床|chuang2",
+        "边|bian1",
+        "放|fang4",
+        "着|zhe5",
+        "一|yi1",
+        "包|bao1",
+        "纸巾|zhi3 jin1"
+      ],
+      "spoken": "chuang2/bian1/fang4/zhe5/yi4/bao1/zhi3 jin1 .",
+      "de": "Neben dem Bett liegt eine Packung Taschentücher.",
+      "lit": "Neben dem Bett liegt eine Packung Papiertaschentücher."
+    },
+    {
+      "id": "h4-l82-s19",
+      "zh": "吃饭的时候，桌子上都有纸巾。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "都|dou1",
+        "有|you3",
+        "纸巾|zhi3 jin1"
+      ],
+      "spoken": "chi1/fan4/de5/shi2 hou5 , zhuo1 zi5/shang5/dou1/you2/zhi3 jin1 .",
+      "de": "Beim Essen liegen immer Servietten auf dem Tisch.",
+      "lit": "Beim Essen gibt es auf dem Tisch immer Papierservietten."
+    },
+    {
+      "id": "h4-l82-s20",
+      "zh": "浩然给丽娜买了十包纸巾，是打折的。",
+      "words": [
+        "浩然|hao4 ran2",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "买|mai3",
+        "了|le5",
+        "十|shi2",
+        "包|bao1",
+        "纸巾|zhi3 jin1",
+        "是|shi4",
+        "打折|da3 zhe2",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/gei3/li4 na4/mai3/le5/shi2/bao1/zhi3 jin1 , shi4/da3 zhe2/de5 .",
+      "de": "Haoran kauft Lena zehn Packungen Taschentücher, im Angebot.",
+      "lit": "Haoran hat Lena zehn Packungen Papiertaschentücher gekauft, sie waren reduziert."
+    },
+    {
+      "id": "h4-l82-s21",
+      "zh": "外面风很大，丽娜的鼻子冷得很难受。",
+      "words": [
+        "外面|wai4 mian4",
+        "风|feng1",
+        "很|hen3",
+        "大|da4",
+        "丽娜|li4 na4",
+        "的|de5",
+        "鼻子|bi2 zi5",
+        "冷|leng3",
+        "得|de5",
+        "很|hen3",
+        "难受|nan2 shou4"
+      ],
+      "spoken": "wai4 mian5/feng1/hen3/da4 , li4 na4/de5/bi2 zi5/leng3/de5/hen3/nan2 shou4 .",
+      "de": "Draußen ist es sehr windig, Lenas Nase tut vor Kälte weh.",
+      "lit": "Draußen ist der Wind sehr stark, Lenas Nase ist so kalt, dass es unangenehm ist."
+    },
+    {
+      "id": "h4-l82-s22",
+      "zh": "丽娜的鼻子跟她妈妈的很像。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "鼻子|bi2 zi5",
+        "跟|gen1",
+        "她|ta1",
+        "妈妈|ma1 ma5",
+        "的|de5",
+        "很|hen3",
+        "像|xiang4"
+      ],
+      "spoken": "li4 na4/de5/bi2 zi5/gen1/ta1/ma1 ma5/de5/hen3/xiang4 .",
+      "de": "Lena hat die Nase ihrer Mutter.",
+      "lit": "Lenas Nase ist der ihrer Mutter sehr ähnlich."
+    },
+    {
+      "id": "h4-l82-v03",
+      "zh": "桌子上放着一包纸巾。",
+      "words": [
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "放|fang4",
+        "着|zhe5",
+        "一|yi1",
+        "包|bao1",
+        "纸巾|zhi3 jin1"
+      ],
+      "spoken": "zhuo1 zi5/shang5/fang4/zhe5/yi4/bao1/zhi3 jin1 .",
+      "de": "Auf dem Tisch liegt eine Packung Taschentücher.",
+      "lit": "Auf dem Tisch liegt eine Packung Papiertaschentücher.",
+      "of": "h4-l82-s18"
+    },
+    {
+      "id": "h4-l82-s23",
+      "zh": "丽娜躺在床上看电视剧。",
+      "words": [
+        "丽娜|li4 na4",
+        "躺|tang3",
+        "在|zai4",
+        "床|chuang2",
+        "上|shang4",
+        "看|kan4",
+        "电视剧|dian4 shi4 ju4"
+      ],
+      "spoken": "li4 na4/tang3/zai4/chuang2/shang5/kan4/dian4 shi4 ju4 .",
+      "de": "Lena liegt im Bett und schaut eine Fernsehserie.",
+      "lit": "Lena liegt auf dem Bett und schaut eine Fernsehserie."
+    },
+    {
+      "id": "h4-l82-s24",
+      "zh": "每次咳嗽，她就先暂停一下。",
+      "words": [
+        "每|mei3",
+        "次|ci4",
+        "咳嗽|ke2 sou5",
+        "她|ta1",
+        "就|jiu4",
+        "先|xian1",
+        "暂停|zan4 ting2",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "mei3/ci4/ke2 sou5 , ta1/jiu4/xian1/zan4 ting2/yi2 xia4 .",
+      "de": "Jedes Mal, wenn sie husten muss, hält sie zuerst kurz an.",
+      "lit": "Jedes Mal, wenn sie hustet, pausiert sie zuerst kurz."
+    },
+    {
+      "id": "h4-l82-s25",
+      "zh": "这部电视剧很有幽默感，丽娜一边看一边笑。",
+      "words": [
+        "这|zhe4",
+        "部|bu4",
+        "电视剧|dian4 shi4 ju4",
+        "很|hen3",
+        "有|you3",
+        "幽默|you1 mo4",
+        "感|gan3",
+        "丽娜|li4 na4",
+        "一边|yi4 bian1",
+        "看|kan4",
+        "一边|yi4 bian1",
+        "笑|xiao4"
+      ],
+      "spoken": "zhe4/bu4/dian4 shi4 ju4/hen2/you3/you1 mo4/gan3 , li4 na4/yi4 bian1/kan4/yi4 bian1/xiao4 .",
+      "de": "Diese Serie ist sehr witzig, Lena lacht beim Schauen.",
+      "lit": "Diese Fernsehserie hat viel Sinn für Humor, Lena schaut und lacht dabei."
+    },
+    {
+      "id": "h4-l82-s26",
+      "zh": "看中国电视剧，丽娜学到了很多生活里的汉语。",
+      "words": [
+        "看|kan4",
+        "中国|zhong1 guo2",
+        "电视剧|dian4 shi4 ju4",
+        "丽娜|li4 na4",
+        "学|xue2",
+        "到|dao4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "生活|sheng1 huo2",
+        "里|li3",
+        "的|de5",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "kan4/zhong1 guo2/dian4 shi4 ju4 , li4 na4/xue2/dao4/le5/hen3/duo1/sheng1 huo2/li5/de5/han4 yu3 .",
+      "de": "Durch chinesische Serien lernt Lena viel Alltagschinesisch.",
+      "lit": "Beim Schauen chinesischer Serien hat Lena viel Chinesisch aus dem Leben gelernt."
+    },
+    {
+      "id": "h4-l82-s27",
+      "zh": "没听清楚的时候，她就暂停，再听一遍。",
+      "words": [
+        "没|mei2",
+        "听|ting1",
+        "清楚|qing1 chu5",
+        "的|de5",
+        "时候|shi2 hou5",
+        "她|ta1",
+        "就|jiu4",
+        "暂停|zan4 ting2",
+        "再|zai4",
+        "听|ting1",
+        "一|yi1",
+        "遍|bian4"
+      ],
+      "spoken": "mei2/ting1/qing1 chu5/de5/shi2 hou5 , ta1/jiu4/zan4 ting2 , zai4/ting1/yi2/bian4 .",
+      "de": "Wenn sie etwas nicht richtig verstanden hat, hält sie an und hört es noch einmal.",
+      "lit": "Wenn sie es nicht deutlich gehört hat, pausiert sie und hört noch einmal."
+    },
+    {
+      "id": "h4-l82-s28",
+      "zh": "当了队长以后，丽娜很有责任感。",
+      "words": [
+        "当|dang1",
+        "了|le5",
+        "队长|dui4 zhang3",
+        "以后|yi3 hou4",
+        "丽娜|li4 na4",
+        "很|hen3",
+        "有|you3",
+        "责任|ze2 ren4",
+        "感|gan3"
+      ],
+      "spoken": "dang1/le5/dui4 zhang2/yi3 hou4 , li4 na4/hen2/you3/ze2 ren4/gan3 .",
+      "de": "Seit Lena Kapitänin ist, hat sie ein großes Verantwortungsgefühl.",
+      "lit": "Nachdem sie Kapitänin geworden ist, hat Lena viel Verantwortungsgefühl."
+    },
+    {
+      "id": "h4-l82-s29",
+      "zh": "比赛暂停了十分钟，队员们喝了一点儿水。",
+      "words": [
+        "比赛|bi3 sai4",
+        "暂停|zan4 ting2",
+        "了|le5",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "队员|dui4 yuan2",
+        "们|men5",
+        "喝|he1",
+        "了|le5",
+        "一点儿|yi4 dian3 r5",
+        "水|shui3"
+      ],
+      "spoken": "bi3 sai4/zan4 ting2/le5/shi2/fen1 zhong1 , dui4 yuan2/men5/he1/le5/yi4 dian2 r5/shui3 .",
+      "de": "Das Spiel wird zehn Minuten unterbrochen, die Spieler trinken etwas.",
+      "lit": "Das Spiel hat zehn Minuten pausiert, die Mannschaftsmitglieder haben ein bisschen Wasser getrunken."
+    },
+    {
+      "id": "h4-l82-s39",
+      "zh": "丽娜的方向感很好，浩然的不太好。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "方向|fang1 xiang4",
+        "感|gan3",
+        "很|hen3",
+        "好|hao3",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "不|bu4",
+        "太|tai4",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/de5/fang1 xiang4/gan2/hen2/hao3 , hao4 ran2/de5/bu2/tai4/hao3 .",
+      "de": "Lena hat einen guten Orientierungssinn, Haoran keinen besonders guten.",
+      "lit": "Lenas Richtungsgefühl ist sehr gut, Haorans ist nicht sehr gut."
+    },
+    {
+      "id": "h4-l82-s30",
+      "zh": "欣怡在汉堡也看这部电视剧。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "汉堡|han4 bao3",
+        "也|ye3",
+        "看|kan4",
+        "这|zhe4",
+        "部|bu4",
+        "电视剧|dian4 shi4 ju4"
+      ],
+      "spoken": "xin1 yi2/zai4/han4 bao2/ye3/kan4/zhe4/bu4/dian4 shi4 ju4 .",
+      "de": "Xinyi schaut die Serie in Hamburg auch.",
+      "lit": "Xinyi schaut in Hamburg auch diese Fernsehserie."
+    },
+    {
+      "id": "h4-l82-s31",
+      "zh": "欣怡在视频里说：让你休息你就休息，别看了！",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "视频|shi4 pin2",
+        "里|li3",
+        "说|shuo1",
+        "让|rang4",
+        "你|ni3",
+        "休息|xiu1 xi5",
+        "你|ni3",
+        "就|jiu4",
+        "休息|xiu1 xi5",
+        "别|bie2",
+        "看|kan4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/zai4/shi4 pin2/li5/shuo1 : rang4/ni3/xiu1 xi5/ni3/jiu4/xiu1 xi5 , bie2/kan4/le5 !",
+      "de": "Xinyi sagt im Video: Du sollst dich ausruhen, also ruh dich aus und hör auf zu schauen!",
+      "lit": "Xinyi sagt im Video: Wenn man dir sagt, ruh dich aus, dann ruh dich aus, schau nicht mehr!"
+    },
+    {
+      "id": "h4-l82-s32",
+      "zh": "即使发烧，丽娜也不想去医院。",
+      "words": [
+        "即使|ji2 shi3",
+        "发烧|fa1 shao1",
+        "丽娜|li4 na4",
+        "也|ye3",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "ji2 shi3/fa1 shao1 , li4 na4/ye3/bu4/xiang3/qu4/yi1 yuan4 .",
+      "de": "Selbst mit Fieber will Lena nicht ins Krankenhaus.",
+      "lit": "Selbst wenn sie Fieber hat, will Lena auch nicht ins Krankenhaus gehen."
+    },
+    {
+      "id": "h4-l82-s33",
+      "zh": "浩然在电话里说：多喝热水！",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "电话|dian4 hua4",
+        "里|li3",
+        "说|shuo1",
+        "多|duo1",
+        "喝|he1",
+        "热|re4",
+        "水|shui3"
+      ],
+      "spoken": "hao4 ran2/zai4/dian4 hua4/li5/shuo1 : duo1/he1/re4/shui3 !",
+      "de": "Haoran sagt am Telefon: Trink viel heißes Wasser!",
+      "lit": "Haoran sagt im Telefon: Viel heißes Wasser trinken!"
+    },
+    {
+      "id": "h4-l82-s34",
+      "zh": "欣怡的妈妈每天晚上都给丽娜送汤。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "都|dou1",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "送|song4",
+        "汤|tang1"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/mei3/tian1/wan3 shang5/dou1/gei3/li4 na4/song4/tang1 .",
+      "de": "Xinyis Mutter bringt Lena jeden Abend Suppe."
+    },
+    {
+      "id": "h4-l82-s35",
+      "zh": "丽娜的胳膊刚刚好，又感冒了。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "胳膊|ge1 bo5",
+        "刚刚|gang1 gang1",
+        "好|hao3",
+        "又|you4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/de5/ge1 bo5/gang1 gang1/hao3 , you4/gan3 mao4/le5 .",
+      "de": "Lenas Arm ist gerade erst wieder gut, und schon ist sie erkältet.",
+      "lit": "Lenas Arm ist gerade eben gut geworden, sie hat sich wieder erkältet."
+    },
+    {
+      "id": "h4-l82-s36",
+      "zh": "对于感冒，每个国家都有自己的办法。",
+      "words": [
+        "对于|dui4 yu2",
+        "感冒|gan3 mao4",
+        "每|mei3",
+        "个|ge4",
+        "国家|guo2 jia1",
+        "都|dou1",
+        "有|you3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "dui4 yu2/gan3 mao4 , mei3/ge5/guo2 jia1/dou1/you3/zi4 ji3/de5/ban4 fa3 .",
+      "de": "Gegen Erkältungen hat jedes Land seine eigenen Mittel.",
+      "lit": "Was Erkältungen betrifft, hat jedes Land seine eigenen Methoden."
+    },
+    {
+      "id": "h4-l82-s37",
+      "zh": "才三天，丽娜就看完了一部电视剧。",
+      "words": [
+        "才|cai2",
+        "三|san1",
+        "天|tian1",
+        "丽娜|li4 na4",
+        "就|jiu4",
+        "看|kan4",
+        "完|wan2",
+        "了|le5",
+        "一|yi1",
+        "部|bu4",
+        "电视剧|dian4 shi4 ju4"
+      ],
+      "spoken": "cai2/san1/tian1 , li4 na4/jiu4/kan4/wan2/le5/yi2/bu4/dian4 shi4 ju4 .",
+      "de": "In nur drei Tagen schaut Lena eine ganze Serie durch.",
+      "lit": "Erst drei Tage, und Lena hat schon eine Fernsehserie zu Ende geschaut."
+    },
+    {
+      "id": "h4-l82-s38",
+      "zh": "外面越来越冷，丽娜全身都不舒服。",
+      "words": [
+        "外面|wai4 mian4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "冷|leng3",
+        "丽娜|li4 na4",
+        "全身|quan2 shen1",
+        "都|dou1",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "wai4 mian5/yue4/lai2/yue4/leng3 , li4 na4/quan2 shen1/dou1/bu4/shu1 fu5 .",
+      "de": "Draußen wird es immer kälter, und Lena fühlt sich am ganzen Körper elend.",
+      "lit": "Draußen wird es immer kälter, Lena ist am ganzen Körper unwohl."
+    },
+    {
+      "id": "h4-l82-v04",
+      "zh": "丽娜躺在沙发上看电视剧。",
+      "words": [
+        "丽娜|li4 na4",
+        "躺|tang3",
+        "在|zai4",
+        "沙发|sha1 fa1",
+        "上|shang4",
+        "看|kan4",
+        "电视剧|dian4 shi4 ju4"
+      ],
+      "spoken": "li4 na4/tang3/zai4/sha1 fa1/shang5/kan4/dian4 shi4 ju4 .",
+      "de": "Lena liegt auf dem Sofa und schaut eine Fernsehserie.",
+      "of": "h4-l82-s23"
+    },
+    {
+      "id": "h4-l82-v05",
+      "zh": "欣怡的妈妈每天晚上都给丽娜送饭。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "都|dou1",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "送|song4",
+        "饭|fan4"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/mei3/tian1/wan3 shang5/dou1/gei3/li4 na4/song4/fan4 .",
+      "de": "Xinyis Mutter bringt Lena jeden Abend Essen.",
+      "of": "h4-l82-s34"
+    },
+    {
+      "id": "h4-l83-s01",
+      "zh": "感冒一个星期还没好，丽娜去医院找韦大夫。",
+      "words": [
+        "感冒|gan3 mao4",
+        "一|yi1",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "还|hai2",
+        "没|mei2",
+        "好|hao3",
+        "丽娜|li4 na4",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "找|zhao3",
+        "韦|wei2",
+        "大夫|dai4 fu5"
+      ],
+      "spoken": "gan3 mao4/yi2/ge5/xing1 qi1/hai2/mei2/hao3 , li4 na4/qu4/yi1 yuan4/zhao3/wei2/dai4 fu5 .",
+      "de": "Nach einer Woche ist die Erkältung immer noch nicht weg, Lena geht ins Krankenhaus zu Dr. Weber.",
+      "lit": "Die Erkältung ist nach einer Woche noch nicht gut, Lena geht ins Krankenhaus und sucht Doktor Weber."
+    },
+    {
+      "id": "h4-l83-s02",
+      "zh": "北京人常常叫医生大夫。",
+      "words": [
+        "北京|bei3 jing1",
+        "人|ren2",
+        "常常|chang2 chang2",
+        "叫|jiao4",
+        "医生|yi1 sheng1",
+        "大夫|dai4 fu5"
+      ],
+      "spoken": "bei3 jing1/ren2/chang2 chang2/jiao4/yi1 sheng1/dai4 fu5 .",
+      "de": "In Peking sagt man zum Arzt oft „Daifu“.",
+      "lit": "Pekinger nennen Ärzte oft Daifu."
+    },
+    {
+      "id": "h4-l83-s03",
+      "zh": "一个护士带丽娜去见韦大夫。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "护士|hu4 shi5",
+        "带|dai4",
+        "丽娜|li4 na4",
+        "去|qu4",
+        "见|jian4",
+        "韦|wei2",
+        "大夫|dai4 fu5"
+      ],
+      "spoken": "yi2/ge5/hu4 shi5/dai4/li4 na4/qu4/jian4/wei2/dai4 fu5 .",
+      "de": "Eine Krankenschwester bringt Lena zu Dr. Weber.",
+      "lit": "Eine Krankenpflegerin führt Lena, Doktor Weber zu sehen."
+    },
+    {
+      "id": "h4-l83-s04",
+      "zh": "护士说：韦大夫今天病人很多，请等一下。",
+      "words": [
+        "护士|hu4 shi5",
+        "说|shuo1",
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "今天|jin1 tian1",
+        "病人|bing4 ren2",
+        "很|hen3",
+        "多|duo1",
+        "请|qing3",
+        "等|deng3",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "hu4 shi5/shuo1 : wei2/dai4 fu5/jin1 tian1/bing4 ren2/hen3/duo1 , qing2/deng3/yi2 xia4 .",
+      "de": "Die Krankenschwester sagt: Dr. Weber hat heute viele Patienten, bitte warten Sie kurz.",
+      "lit": "Die Krankenpflegerin sagt: Doktor Weber hat heute sehr viele Kranke, bitte warten Sie kurz."
+    },
+    {
+      "id": "h4-l83-s05",
+      "zh": "这位护士在这儿工作十年了。",
+      "words": [
+        "这|zhe4",
+        "位|wei4",
+        "护士|hu4 shi5",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "工作|gong1 zuo4",
+        "十|shi2",
+        "年|nian2",
+        "了|le5"
+      ],
+      "spoken": "zhe4/wei4/hu4 shi5/zai4/zhe4 r5/gong1 zuo4/shi2/nian2/le5 .",
+      "de": "Diese Krankenschwester arbeitet seit zehn Jahren hier.",
+      "lit": "Diese Krankenpflegerin arbeitet hier schon zehn Jahre."
+    },
+    {
+      "id": "h4-l83-s06",
+      "zh": "大夫，我的孩子发烧了。",
+      "words": [
+        "大夫|dai4 fu5",
+        "我|wo3",
+        "的|de5",
+        "孩子|hai2 zi5",
+        "发烧|fa1 shao1",
+        "了|le5"
+      ],
+      "spoken": "dai4 fu5 , wo3/de5/hai2 zi5/fa1 shao1/le5 .",
+      "de": "Herr Doktor, mein Kind hat Fieber.",
+      "lit": "Doktor, mein Kind hat Fieber bekommen."
+    },
+    {
+      "id": "h4-l83-s07",
+      "zh": "护士很忙，可是态度很好。",
+      "words": [
+        "护士|hu4 shi5",
+        "很|hen3",
+        "忙|mang2",
+        "可是|ke3 shi4",
+        "态度|tai4 du4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "hu4 shi5/hen3/mang2 , ke3 shi4/tai4 du4/hen2/hao3 .",
+      "de": "Die Krankenschwestern haben viel zu tun, sind aber sehr freundlich.",
+      "lit": "Die Krankenpfleger sind sehr beschäftigt, aber ihre Haltung ist sehr gut."
+    },
+    {
+      "id": "h4-l83-s08",
+      "zh": "韦大夫的病人都很喜欢他。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "的|de5",
+        "病人|bing4 ren2",
+        "都|dou1",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "他|ta1"
+      ],
+      "spoken": "wei2/dai4 fu5/de5/bing4 ren2/dou1/hen2/xi3 huan5/ta1 .",
+      "de": "Dr. Webers Patienten mögen ihn alle sehr.",
+      "lit": "Doktor Webers Kranke mögen ihn alle sehr."
+    },
+    {
+      "id": "h4-l83-v01",
+      "zh": "一个护士带浩然去见韦大夫。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "护士|hu4 shi5",
+        "带|dai4",
+        "浩然|hao4 ran2",
+        "去|qu4",
+        "见|jian4",
+        "韦|wei2",
+        "大夫|dai4 fu5"
+      ],
+      "spoken": "yi2/ge5/hu4 shi5/dai4/hao4 ran2/qu4/jian4/wei2/dai4 fu5 .",
+      "de": "Eine Krankenschwester bringt Haoran zu Dr. Weber.",
+      "lit": "Eine Krankenpflegerin führt Haoran, Doktor Weber zu sehen.",
+      "of": "h4-l83-s03"
+    },
+    {
+      "id": "h4-l83-s09",
+      "zh": "韦大夫问丽娜：你的情况怎么样？",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "问|wen4",
+        "丽娜|li4 na4",
+        "你|ni3",
+        "的|de5",
+        "情况|qing2 kuang4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "wei2/dai4 fu5/wen4/li4 na4 : ni3/de5/qing2 kuang4/zen3 me5 yang4 ?",
+      "de": "Dr. Weber fragt Lena: Wie geht es Ihnen?",
+      "lit": "Doktor Weber fragt Lena: Wie ist deine Lage?"
+    },
+    {
+      "id": "h4-l83-s10",
+      "zh": "吃了药以后，咳嗽减轻了一点儿。",
+      "words": [
+        "吃|chi1",
+        "了|le5",
+        "药|yao4",
+        "以后|yi3 hou4",
+        "咳嗽|ke2 sou5",
+        "减轻|jian3 qing1",
+        "了|le5",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "chi1/le5/yao4/yi3 hou4 , ke2 sou5/jian3 qing1/le5/yi4 dian3 r5 .",
+      "de": "Seit sie das Medikament nimmt, ist der Husten etwas besser.",
+      "lit": "Nachdem sie Medizin genommen hat, hat sich der Husten etwas verringert."
+    },
+    {
+      "id": "h4-l83-s11",
+      "zh": "丽娜说，她的肚子也有点儿不舒服。",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "她|ta1",
+        "的|de5",
+        "肚子|du4 zi5",
+        "也|ye3",
+        "有点儿|you3 dian3 r5",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "li4 na4/shuo1 , ta1/de5/du4 zi5/ye2/you2 dian3 r5/bu4/shu1 fu5 .",
+      "de": "Lena sagt, ihr Bauch fühlt sich auch nicht ganz gut an.",
+      "lit": "Lena sagt, ihr Bauch ist auch ein bisschen unwohl."
+    },
+    {
+      "id": "h4-l83-s12",
+      "zh": "这种药可以减轻头痛。",
+      "words": [
+        "这|zhe4",
+        "种|zhong3",
+        "药|yao4",
+        "可以|ke3 yi3",
+        "减轻|jian3 qing1",
+        "头痛|tou2 tong4"
+      ],
+      "spoken": "zhe4/zhong3/yao4/ke2 yi2/jian3 qing1/tou2 tong4 .",
+      "de": "Dieses Medikament lindert Kopfschmerzen.",
+      "lit": "Diese Art Medizin kann Kopfschmerzen verringern."
+    },
+    {
+      "id": "h4-l83-s13",
+      "zh": "你先说一下你的情况吧。",
+      "words": [
+        "你|ni3",
+        "先|xian1",
+        "说|shuo1",
+        "一下|yi2 xia4",
+        "你|ni3",
+        "的|de5",
+        "情况|qing2 kuang4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/xian1/shuo1/yi2 xia4/ni3/de5/qing2 kuang4/ba5 .",
+      "de": "Erzählen Sie erst einmal, wie es Ihnen geht.",
+      "lit": "Sag zuerst kurz, wie deine Lage ist."
+    },
+    {
+      "id": "h4-l83-s14",
+      "zh": "吃得太多，肚子会疼。",
+      "words": [
+        "吃|chi1",
+        "得|de5",
+        "太|tai4",
+        "多|duo1",
+        "肚子|du4 zi5",
+        "会|hui4",
+        "疼|teng2"
+      ],
+      "spoken": "chi1/de5/tai4/duo1 , du4 zi5/hui4/teng2 .",
+      "de": "Wer zu viel isst, bekommt Bauchweh.",
+      "lit": "Wenn man zu viel isst, tut der Bauch weh."
+    },
+    {
+      "id": "h4-l83-s15",
+      "zh": "浩然一紧张，肚子就疼。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一|yi1",
+        "紧张|jin3 zhang1",
+        "肚子|du4 zi5",
+        "就|jiu4",
+        "疼|teng2"
+      ],
+      "spoken": "hao4 ran2/yi4/jin3 zhang1 , du4 zi5/jiu4/teng2 .",
+      "de": "Sobald Haoran nervös ist, bekommt er Bauchweh.",
+      "lit": "Sobald Haoran nervös ist, tut der Bauch weh."
+    },
+    {
+      "id": "h4-l83-s16",
+      "zh": "多运动，可以减轻学习的压力。",
+      "words": [
+        "多|duo1",
+        "运动|yun4 dong4",
+        "可以|ke3 yi3",
+        "减轻|jian3 qing1",
+        "学习|xue2 xi2",
+        "的|de5",
+        "压力|ya1 li4"
+      ],
+      "spoken": "duo1/yun4 dong4 , ke2 yi2/jian3 qing1/xue2 xi2/de5/ya1 li4 .",
+      "de": "Viel Sport hilft gegen den Druck beim Lernen.",
+      "lit": "Viel Sport kann den Lerndruck verringern."
+    },
+    {
+      "id": "h4-l83-v02",
+      "zh": "这种药可以减轻咳嗽。",
+      "words": [
+        "这|zhe4",
+        "种|zhong3",
+        "药|yao4",
+        "可以|ke3 yi3",
+        "减轻|jian3 qing1",
+        "咳嗽|ke2 sou5"
+      ],
+      "spoken": "zhe4/zhong3/yao4/ke2 yi2/jian3 qing1/ke2 sou5 .",
+      "de": "Dieses Medikament lindert den Husten.",
+      "lit": "Diese Art Medizin kann Husten verringern.",
+      "of": "h4-l83-s12"
+    },
+    {
+      "id": "h4-l83-s17",
+      "zh": "学校要求新研究生都要做体检。",
+      "words": [
+        "学校|xue2 xiao4",
+        "要求|yao1 qiu2",
+        "新|xin1",
+        "研究生|yan2 jiu1 sheng1",
+        "都|dou1",
+        "要|yao4",
+        "做|zuo4",
+        "体检|ti3 jian3"
+      ],
+      "spoken": "xue2 xiao4/yao1 qiu2/xin1/yan2 jiu1 sheng1/dou1/yao4/zuo4/ti2 jian3 .",
+      "de": "Die Uni verlangt, dass alle neuen Masterstudierenden eine ärztliche Untersuchung machen.",
+      "lit": "Die Schule verlangt, dass neue Masterstudierende alle eine körperliche Untersuchung machen."
+    },
+    {
+      "id": "h4-l83-s18",
+      "zh": "丽娜的胳膊受伤了，所以体检还没做。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "胳膊|ge1 bo5",
+        "受伤|shou4 shang1",
+        "了|le5",
+        "所以|suo3 yi3",
+        "体检|ti3 jian3",
+        "还|hai2",
+        "没|mei2",
+        "做|zuo4"
+      ],
+      "spoken": "li4 na4/de5/ge1 bo5/shou4 shang1/le5 , suo2 yi2/ti2 jian3/hai2/mei2/zuo4 .",
+      "de": "Wegen ihres verletzten Arms hat Lena die Untersuchung noch nicht gemacht.",
+      "lit": "Lenas Arm war verletzt, die Untersuchung hat sie noch nicht gemacht."
+    },
+    {
+      "id": "h4-l83-s19",
+      "zh": "护士给丽娜量了体温和体重。",
+      "words": [
+        "护士|hu4 shi5",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "量|liang2",
+        "了|le5",
+        "体温|ti3 wen1",
+        "和|he2",
+        "体重|ti3 zhong4"
+      ],
+      "spoken": "hu4 shi5/gei3/li4 na4/liang2/le5/ti3 wen1/he2/ti3 zhong4 .",
+      "de": "Die Krankenschwester misst Lenas Temperatur und Gewicht.",
+      "lit": "Die Krankenpflegerin hat Lenas Körpertemperatur und Körpergewicht gemessen."
+    },
+    {
+      "id": "h4-l83-s20",
+      "zh": "丽娜的体重比春天多了三千克。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "体重|ti3 zhong4",
+        "比|bi3",
+        "春天|chun1 tian1",
+        "多|duo1",
+        "了|le5",
+        "三|san1",
+        "千克|qian1 ke4"
+      ],
+      "spoken": "li4 na4/de5/ti3 zhong4/bi3/chun1 tian1/duo1/le5/san1/qian1 ke4 .",
+      "de": "Lena wiegt drei Kilo mehr als im Frühling.",
+      "lit": "Lenas Körpergewicht ist drei Kilogramm mehr als im Frühling."
+    },
+    {
+      "id": "h4-l83-s21",
+      "zh": "先量一下身高，再量体重。",
+      "words": [
+        "先|xian1",
+        "量|liang2",
+        "一下|yi2 xia4",
+        "身高|shen1 gao1",
+        "再|zai4",
+        "量|liang2",
+        "体重|ti3 zhong4"
+      ],
+      "spoken": "xian1/liang2/yi2 xia4/shen1 gao1 , zai4/liang2/ti3 zhong4 .",
+      "de": "Zuerst wird die Größe gemessen, dann das Gewicht.",
+      "lit": "Zuerst kurz die Körpergröße messen, dann das Gewicht messen."
+    },
+    {
+      "id": "h4-l83-s22",
+      "zh": "每年做一次体检，对身体好。",
+      "words": [
+        "每|mei3",
+        "年|nian2",
+        "做|zuo4",
+        "一|yi1",
+        "次|ci4",
+        "体检|ti3 jian3",
+        "对|dui4",
+        "身体|shen1 ti3",
+        "好|hao3"
+      ],
+      "spoken": "mei3/nian2/zuo4/yi2/ci4/ti2 jian3 , dui4/shen1 ti2/hao3 .",
+      "de": "Jedes Jahr eine Untersuchung zu machen, ist gut für die Gesundheit.",
+      "lit": "Jedes Jahr einmal eine Untersuchung machen ist gut für den Körper."
+    },
+    {
+      "id": "h4-l83-s23",
+      "zh": "欣怡的妈妈每天送饭，丽娜胖了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "每|mei3",
+        "天|tian1",
+        "送|song4",
+        "饭|fan4",
+        "丽娜|li4 na4",
+        "胖|pang4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/mei3/tian1/song4/fan4 , li4 na4/pang4/le5 .",
+      "de": "Xinyis Mutter bringt jeden Tag Essen, Lena hat zugenommen.",
+      "lit": "Xinyis Mutter bringt jeden Tag Essen, Lena ist dick geworden."
+    },
+    {
+      "id": "h4-l83-s24",
+      "zh": "体检的时候，先要量体温。",
+      "words": [
+        "体检|ti3 jian3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "先|xian1",
+        "要|yao4",
+        "量|liang2",
+        "体温|ti3 wen1"
+      ],
+      "spoken": "ti2 jian3/de5/shi2 hou5 , xian1/yao4/liang2/ti3 wen1 .",
+      "de": "Bei der Untersuchung wird zuerst Fieber gemessen.",
+      "lit": "Bei der Untersuchung muss man zuerst die Körpertemperatur messen."
+    },
+    {
+      "id": "h4-l83-v03",
+      "zh": "浩然的体重比春天多了五千克。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "体重|ti3 zhong4",
+        "比|bi3",
+        "春天|chun1 tian1",
+        "多|duo1",
+        "了|le5",
+        "五|wu3",
+        "千克|qian1 ke4"
+      ],
+      "spoken": "hao4 ran2/de5/ti3 zhong4/bi3/chun1 tian1/duo1/le5/wu3/qian1 ke4 .",
+      "de": "Haoran wiegt fünf Kilo mehr als im Frühling.",
+      "lit": "Haorans Körpergewicht ist fünf Kilogramm mehr als im Frühling.",
+      "of": "h4-l83-s20"
+    },
+    {
+      "id": "h4-l83-s25",
+      "zh": "丽娜说，最近黑板上的字看得不太清楚。",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "最近|zui4 jin4",
+        "黑板|hei1 ban3",
+        "上|shang4",
+        "的|de5",
+        "字|zi4",
+        "看|kan4",
+        "得|de5",
+        "不|bu4",
+        "太|tai4",
+        "清楚|qing1 chu5"
+      ],
+      "spoken": "li4 na4/shuo1 , zui4 jin4/hei1 ban3/shang5/de5/zi4/kan4/de5/bu2/tai4/qing1 chu5 .",
+      "de": "Lena sagt, sie kann die Zeichen an der Tafel in letzter Zeit nicht so gut sehen.",
+      "lit": "Lena sagt, in letzter Zeit sieht sie die Zeichen an der Tafel nicht sehr deutlich."
+    },
+    {
+      "id": "h4-l83-s26",
+      "zh": "韦大夫说，她可能要戴眼镜了。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "说|shuo1",
+        "她|ta1",
+        "可能|ke3 neng2",
+        "要|yao4",
+        "戴|dai4",
+        "眼镜|yan3 jing4",
+        "了|le5"
+      ],
+      "spoken": "wei2/dai4 fu5/shuo1 , ta1/ke3 neng2/yao4/dai4/yan3 jing4/le5 .",
+      "de": "Dr. Weber meint, sie braucht vielleicht eine Brille.",
+      "lit": "Doktor Weber sagt, sie muss vielleicht eine Brille tragen."
+    },
+    {
+      "id": "h4-l83-s27",
+      "zh": "欣怡的爷爷看报纸的时候要戴眼镜。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "爷爷|ye2 ye5",
+        "看|kan4",
+        "报纸|bao4 zhi3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "戴|dai4",
+        "眼镜|yan3 jing4"
+      ],
+      "spoken": "xin1 yi2/de5/ye2 ye5/kan4/bao4 zhi3/de5/shi2 hou5/yao4/dai4/yan3 jing4 .",
+      "de": "Xinyis Opa braucht zum Zeitunglesen eine Brille.",
+      "lit": "Wenn Xinyis Opa Zeitung liest, muss er eine Brille tragen."
+    },
+    {
+      "id": "h4-l83-s28",
+      "zh": "浩然的爸爸开出租车的时候，也戴眼镜。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "开|kai1",
+        "出租车|chu1 zu1 che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "也|ye3",
+        "戴|dai4",
+        "眼镜|yan3 jing4"
+      ],
+      "spoken": "hao4 ran2/de5/ba4 ba5/kai1/chu1 zu1 che1/de5/shi2 hou5 , ye3/dai4/yan3 jing4 .",
+      "de": "Haorans Vater trägt beim Taxifahren auch eine Brille.",
+      "lit": "Wenn Haorans Vater Taxi fährt, trägt er auch eine Brille."
+    },
+    {
+      "id": "h4-l83-s48",
+      "zh": "戴上眼镜，丽娜看得清楚多了。",
+      "words": [
+        "戴|dai4",
+        "上|shang4",
+        "眼镜|yan3 jing4",
+        "丽娜|li4 na4",
+        "看|kan4",
+        "得|de5",
+        "清楚|qing1 chu5",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "dai4/shang4/yan3 jing4 , li4 na4/kan4/de5/qing1 chu5/duo1/le5 .",
+      "de": "Mit Brille sieht Lena viel deutlicher.",
+      "lit": "Mit aufgesetzter Brille sieht Lena viel deutlicher."
+    },
+    {
+      "id": "h4-l83-s49",
+      "zh": "眼镜放在哪儿了？爷爷又忘记了。",
+      "words": [
+        "眼镜|yan3 jing4",
+        "放|fang4",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "了|le5",
+        "爷爷|ye2 ye5",
+        "又|you4",
+        "忘记|wang4 ji4",
+        "了|le5"
+      ],
+      "spoken": "yan3 jing4/fang4/zai4/na3 r5/le5 ? ye2 ye5/you4/wang4 ji4/le5 .",
+      "de": "Wo ist die Brille? Opa hat es schon wieder vergessen.",
+      "lit": "Wohin ist die Brille gelegt worden? Opa hat es wieder vergessen."
+    },
+    {
+      "id": "h4-l83-v04",
+      "zh": "欣怡的奶奶看报纸的时候要戴眼镜。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "奶奶|nai3 nai5",
+        "看|kan4",
+        "报纸|bao4 zhi3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "戴|dai4",
+        "眼镜|yan3 jing4"
+      ],
+      "spoken": "xin1 yi2/de5/nai3 nai5/kan4/bao4 zhi3/de5/shi2 hou5/yao4/dai4/yan3 jing4 .",
+      "de": "Xinyis Oma braucht zum Zeitunglesen eine Brille.",
+      "lit": "Wenn Xinyis Oma Zeitung liest, muss sie eine Brille tragen.",
+      "of": "h4-l83-s27"
+    },
+    {
+      "id": "h4-l83-s29",
+      "zh": "学校规定的，体检你做也得做，不做也得做。",
+      "words": [
+        "学校|xue2 xiao4",
+        "规定|gui1 ding4",
+        "的|de5",
+        "体检|ti3 jian3",
+        "你|ni3",
+        "做|zuo4",
+        "也|ye3",
+        "得|dei3",
+        "做|zuo4",
+        "不|bu4",
+        "做|zuo4",
+        "也|ye3",
+        "得|dei3",
+        "做|zuo4"
+      ],
+      "spoken": "xue2 xiao4/gui1 ding4/de5 , ti2 jian2/ni3/zuo4/ye2/dei3/zuo4 , bu2/zuo4/ye2/dei3/zuo4 .",
+      "de": "Die Uni schreibt es vor: Die Untersuchung musst du machen, ob du willst oder nicht.",
+      "lit": "Die Schule hat es festgelegt, die Untersuchung, machst du sie, musst du sie machen, machst du sie nicht, musst du sie auch machen."
+    },
+    {
+      "id": "h4-l83-s30",
+      "zh": "浩然最怕打针，可是大夫说了，打也得打。",
+      "words": [
+        "浩然|hao4 ran2",
+        "最|zui4",
+        "怕|pa4",
+        "打针|da3 zhen1",
+        "可是|ke3 shi4",
+        "大夫|dai4 fu5",
+        "说|shuo1",
+        "了|le5",
+        "打|da3",
+        "也|ye3",
+        "得|dei3",
+        "打|da3"
+      ],
+      "spoken": "hao4 ran2/zui4/pa4/da3 zhen1 , ke3 shi4/dai4 fu5/shuo1/le5 , da2/ye2/dei2/da3 .",
+      "de": "Haoran hat vor Spritzen am meisten Angst, aber der Arzt hat es gesagt, also muss er eine bekommen.",
+      "lit": "Haoran fürchtet Spritzen am meisten, aber der Arzt hat es gesagt, bekommt er sie, muss er sie bekommen."
+    },
+    {
+      "id": "h4-l83-s31",
+      "zh": "韦大夫说：这个星期，你休息也得休息，不休息也得休息。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "说|shuo1",
+        "这|zhe4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "你|ni3",
+        "休息|xiu1 xi5",
+        "也|ye3",
+        "得|dei3",
+        "休息|xiu1 xi5",
+        "不|bu4",
+        "休息|xiu1 xi5",
+        "也|ye3",
+        "得|dei3",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "wei2/dai4 fu5/shuo1 : zhe4/ge5/xing1 qi1 , ni3/xiu1 xi5/ye2/dei3/xiu1 xi5 , bu4/xiu1 xi5/ye2/dei3/xiu1 xi5 .",
+      "de": "Dr. Weber sagt: Diese Woche ruhst du dich aus, ob du willst oder nicht.",
+      "lit": "Doktor Weber sagt: Diese Woche, ruhst du dich aus, musst du dich ausruhen, ruhst du dich nicht aus, musst du dich auch ausruhen."
+    },
+    {
+      "id": "h4-l83-s32",
+      "zh": "浩然说，感冒了打针，好得快。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "感冒|gan3 mao4",
+        "了|le5",
+        "打针|da3 zhen1",
+        "好|hao3",
+        "得|de5",
+        "快|kuai4"
+      ],
+      "spoken": "hao4 ran2/shuo1 , gan3 mao4/le5/da3 zhen1 , hao3/de5/kuai4 .",
+      "de": "Haoran meint, mit einer Spritze wird eine Erkältung schneller gut.",
+      "lit": "Haoran sagt, wenn man erkältet ist und eine Spritze bekommt, wird man schnell gut."
+    },
+    {
+      "id": "h4-l83-s33",
+      "zh": "韦大夫说：感冒不用打针，多休息就好了。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "说|shuo1",
+        "感冒|gan3 mao4",
+        "不|bu4",
+        "用|yong4",
+        "打针|da3 zhen1",
+        "多|duo1",
+        "休息|xiu1 xi5",
+        "就|jiu4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "wei2/dai4 fu5/shuo1 : gan3 mao4/bu2/yong4/da3 zhen1 , duo1/xiu1 xi5/jiu4/hao3/le5 .",
+      "de": "Dr. Weber sagt: Bei einer Erkältung braucht man keine Spritze, viel Ruhe genügt.",
+      "lit": "Doktor Weber sagt: Bei einer Erkältung muss man keine Spritze bekommen, viel ausruhen, dann wird es gut."
+    },
+    {
+      "id": "h4-l83-s34",
+      "zh": "明天的会很重要，你去也得去，不去也得去。",
+      "words": [
+        "明天|ming2 tian1",
+        "的|de5",
+        "会|hui4",
+        "很|hen3",
+        "重要|zhong4 yao4",
+        "你|ni3",
+        "去|qu4",
+        "也|ye3",
+        "得|dei3",
+        "去|qu4",
+        "不|bu4",
+        "去|qu4",
+        "也|ye3",
+        "得|dei3",
+        "去|qu4"
+      ],
+      "spoken": "ming2 tian1/de5/hui4/hen3/zhong4 yao4 , ni3/qu4/ye2/dei3/qu4 , bu2/qu4/ye2/dei3/qu4 .",
+      "de": "Das Treffen morgen ist wichtig, du musst hin, ob du willst oder nicht.",
+      "lit": "Die Sitzung morgen ist sehr wichtig, gehst du hin, musst du hin, gehst du nicht hin, musst du auch hin."
+    },
+    {
+      "id": "h4-l83-s35",
+      "zh": "这个药很苦，可是吃也得吃。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "药|yao4",
+        "很|hen3",
+        "苦|ku3",
+        "可是|ke3 shi4",
+        "吃|chi1",
+        "也|ye3",
+        "得|dei3",
+        "吃|chi1"
+      ],
+      "spoken": "zhe4/ge5/yao4/hen2/ku3 , ke3 shi4/chi1/ye2/dei3/chi1 .",
+      "de": "Das Medikament ist sehr bitter, aber nehmen muss man es trotzdem.",
+      "lit": "Diese Medizin ist sehr bitter, aber essen musst du sie trotzdem."
+    },
+    {
+      "id": "h4-l83-s36",
+      "zh": "护士给浩然打了一针，他一声也没说。",
+      "words": [
+        "护士|hu4 shi5",
+        "给|gei3",
+        "浩然|hao4 ran2",
+        "打|da3|打针",
+        "了|le5",
+        "一|yi1",
+        "针|zhen1|打针",
+        "他|ta1",
+        "一|yi1",
+        "声|sheng1",
+        "也|ye3",
+        "没|mei2",
+        "说|shuo1"
+      ],
+      "spoken": "hu4 shi5/gei3/hao4 ran2/da3/le5/yi4/zhen1 , ta1/yi4/sheng1/ye3/mei2/shuo1 .",
+      "de": "Die Krankenschwester gibt Haoran eine Spritze, und er sagt keinen Ton.",
+      "lit": "Die Krankenpflegerin hat Haoran eine Spritze gegeben, er hat keinen Laut gesagt."
+    },
+    {
+      "id": "h4-l83-s37",
+      "zh": "韦大夫说，丽娜的情况不严重。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "说|shuo1",
+        "丽娜|li4 na4",
+        "的|de5",
+        "情况|qing2 kuang4",
+        "不|bu4",
+        "严重|yan2 zhong4"
+      ],
+      "spoken": "wei2/dai4 fu5/shuo1 , li4 na4/de5/qing2 kuang4/bu4/yan2 zhong4 .",
+      "de": "Dr. Weber sagt, Lenas Zustand ist nicht ernst.",
+      "lit": "Doktor Weber sagt, Lenas Lage ist nicht schlimm."
+    },
+    {
+      "id": "h4-l83-s38",
+      "zh": "丽娜的胳膊也好了，下个星期就能打球了。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "胳膊|ge1 bo5",
+        "也|ye3",
+        "好|hao3",
+        "了|le5",
+        "下|xia4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "就|jiu4",
+        "能|neng2",
+        "打|da3",
+        "球|qiu2",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/de5/ge1 bo5/ye2/hao3/le5 , xia4/ge5/xing1 qi1/jiu4/neng2/da3/qiu2/le5 .",
+      "de": "Lenas Arm ist auch wieder gut, nächste Woche kann sie wieder spielen.",
+      "lit": "Lenas Arm ist auch gut geworden, nächste Woche kann sie Ball spielen."
+    },
+    {
+      "id": "h4-l83-s39",
+      "zh": "韦大夫让她多运动，加强身体。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "让|rang4",
+        "她|ta1",
+        "多|duo1",
+        "运动|yun4 dong4",
+        "加强|jia1 qiang2",
+        "身体|shen1 ti3"
+      ],
+      "spoken": "wei2/dai4 fu5/rang4/ta1/duo1/yun4 dong4 , jia1 qiang2/shen1 ti3 .",
+      "de": "Dr. Weber rät ihr, mehr Sport zu treiben und sich zu kräftigen.",
+      "lit": "Doktor Weber lässt sie viel Sport treiben und den Körper stärken."
+    },
+    {
+      "id": "h4-l83-s40",
+      "zh": "韦大夫说：体重多了三千克，就是说，要少吃一点儿。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "说|shuo1",
+        "体重|ti3 zhong4",
+        "多|duo1",
+        "了|le5",
+        "三|san1",
+        "千克|qian1 ke4",
+        "就是|jiu4 shi4",
+        "说|shuo1",
+        "要|yao4",
+        "少|shao3",
+        "吃|chi1",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "wei2/dai4 fu5/shuo1 : ti3 zhong4/duo1/le5/san1/qian1 ke4 , jiu4 shi4/shuo1 , yao4/shao3/chi1/yi4 dian3 r5 .",
+      "de": "Dr. Weber sagt: Drei Kilo mehr, das heißt, du solltest etwas weniger essen.",
+      "lit": "Doktor Weber sagt: Das Körpergewicht ist drei Kilogramm mehr, das heißt, man muss etwas weniger essen."
+    },
+    {
+      "id": "h4-l83-s41",
+      "zh": "丽娜的身体一天比一天好。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "身体|shen1 ti3",
+        "一|yi1",
+        "天|tian1",
+        "比|bi3",
+        "一|yi1",
+        "天|tian1",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/de5/shen1 ti3/yi4/tian1/bi3/yi4/tian1/hao3 .",
+      "de": "Lena geht es von Tag zu Tag besser.",
+      "lit": "Lenas Körper wird von Tag zu Tag besser."
+    },
+    {
+      "id": "h4-l83-s42",
+      "zh": "即使不想去，体检也要做。",
+      "words": [
+        "即使|ji2 shi3",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4",
+        "体检|ti3 jian3",
+        "也|ye3",
+        "要|yao4",
+        "做|zuo4"
+      ],
+      "spoken": "ji2 shi3/bu4/xiang3/qu4 , ti2 jian2/ye3/yao4/zuo4 .",
+      "de": "Selbst wenn man keine Lust hat, die Untersuchung muss man machen.",
+      "lit": "Selbst wenn man nicht hingehen will, die Untersuchung muss man machen."
+    },
+    {
+      "id": "h4-l83-s43",
+      "zh": "护士给丽娜倒了一杯水。",
+      "words": [
+        "护士|hu4 shi5",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "倒|dao4",
+        "了|le5",
+        "一|yi1",
+        "杯|bei1",
+        "水|shui3"
+      ],
+      "spoken": "hu4 shi5/gei3/li4 na4/dao4/le5/yi4/bei1/shui3 .",
+      "de": "Die Krankenschwester schenkt Lena ein Glas Wasser ein.",
+      "lit": "Die Krankenpflegerin hat Lena ein Glas Wasser eingegossen."
+    },
+    {
+      "id": "h4-l83-s44",
+      "zh": "韦大夫不是不让丽娜吃，而是让她多运动。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "不|bu4",
+        "是|shi4",
+        "不|bu4",
+        "让|rang4",
+        "丽娜|li4 na4",
+        "吃|chi1",
+        "而|er2",
+        "是|shi4",
+        "让|rang4",
+        "她|ta1",
+        "多|duo1",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "wei2/dai4 fu5/bu2/shi4/bu2/rang4/li4 na4/chi1 , er2/shi4/rang4/ta1/duo1/yun4 dong4 .",
+      "de": "Dr. Weber verbietet Lena nicht das Essen, er will nur, dass sie mehr Sport macht.",
+      "lit": "Doktor Weber lässt Lena nicht etwa nicht essen, sondern lässt sie viel Sport treiben."
+    },
+    {
+      "id": "h4-l83-s45",
+      "zh": "韦大夫每天早上六点跑步，一天也不停。",
+      "words": [
+        "韦|wei2",
+        "大夫|dai4 fu5",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "六|liu4",
+        "点|dian3",
+        "跑步|pao3 bu4",
+        "一|yi1",
+        "天|tian1",
+        "也|ye3",
+        "不|bu4",
+        "停|ting2"
+      ],
+      "spoken": "wei2/dai4 fu5/mei3/tian1/zao3 shang5/liu4/dian2/pao3 bu4 , yi4/tian1/ye3/bu4/ting2 .",
+      "de": "Dr. Weber läuft jeden Morgen um sechs, keinen Tag lässt er aus.",
+      "lit": "Doktor Weber läuft jeden Tag um sechs Uhr morgens, nicht einen Tag hört er auf."
+    },
+    {
+      "id": "h4-l83-v05",
+      "zh": "丽娜的胳膊也好了，下个星期就能上课了。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "胳膊|ge1 bo5",
+        "也|ye3",
+        "好|hao3",
+        "了|le5",
+        "下|xia4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "就|jiu4",
+        "能|neng2",
+        "上课|shang4 ke4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/de5/ge1 bo5/ye2/hao3/le5 , xia4/ge5/xing1 qi1/jiu4/neng2/shang4 ke4/le5 .",
+      "de": "Lenas Arm ist auch wieder gut, nächste Woche kann sie wieder zum Unterricht.",
+      "lit": "Lenas Arm ist auch gut geworden, nächste Woche kann sie Unterricht haben.",
+      "of": "h4-l83-s38"
     }
   ]
 }

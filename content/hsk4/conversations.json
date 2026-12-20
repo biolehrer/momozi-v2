@@ -15179,6 +15179,923 @@
         "by": "Claude",
         "date": "2026-12-20"
       }
+    },
+    {
+      "id": "h4-cv19",
+      "title": "Drei Kilo",
+      "scene": "Nach der Untersuchung sitzt Lena in Pauls Sprechzimmer.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h4-cv19-01",
+          "who": "paul",
+          "zh": "丽娜，体检做完了。情况不错，就是体重比春天多了三千克。",
+          "words": [
+            "丽娜|li4 na4",
+            "体检|ti3 jian3",
+            "做|zuo4",
+            "完|wan2",
+            "了|le5",
+            "情况|qing2 kuang4",
+            "不错|bu2 cuo4",
+            "就是|jiu4 shi4",
+            "体重|ti3 zhong4",
+            "比|bi3",
+            "春天|chun1 tian1",
+            "多|duo1",
+            "了|le5",
+            "三|san1",
+            "千克|qian1 ke4"
+          ],
+          "spoken": "li4 na4 , ti2 jian3/zuo4/wan2/le5 . qing2 kuang4/bu2 cuo4 , jiu4 shi4/ti3 zhong4/bi3/chun1 tian1/duo1/le5/san1/qian1 ke4 .",
+          "de": "Lena, die Untersuchung ist fertig. Alles in Ordnung, nur wiegst du drei Kilo mehr als im Frühling.",
+          "lit": "Lena, die Untersuchung ist fertig gemacht. Die Lage ist nicht schlecht, nur ist das Körpergewicht drei Kilogramm mehr als im Frühling."
+        },
+        {
+          "id": "h4-cv19-02",
+          "who": "lena",
+          "zh": "三千克？一定是我的毛衣太重了。",
+          "words": [
+            "三|san1",
+            "千克|qian1 ke4",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "毛衣|mao2 yi1",
+            "太|tai4",
+            "重|zhong4",
+            "了|le5"
+          ],
+          "spoken": "san1/qian1 ke4 ? yi2 ding4/shi4/wo3/de5/mao2 yi1/tai4/zhong4/le5 .",
+          "de": "Drei Kilo? Das liegt bestimmt an meinem Pullover, der ist so schwer.",
+          "lit": "Drei Kilogramm? Bestimmt ist mein Pullover zu schwer.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，我正想胖一点儿。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我|wo3",
+                  "正|zheng4",
+                  "想|xiang3",
+                  "胖|pang4",
+                  "一点儿|yi4 dian3 r5"
+                ],
+                "spoken": "tai4/hao3/le5 , wo3/zheng4/xiang3/pang4/yi4 dian3 r5 .",
+                "de": "Super, ich wollte sowieso etwas zunehmen.",
+                "why": "Über die drei Kilo freust du dich nicht."
+              },
+              {
+                "zh": "我最近一点儿东西也没吃。",
+                "words": [
+                  "我|wo3",
+                  "最近|zui4 jin4",
+                  "一点儿|yi4 dian3 r5",
+                  "东西|dong1 xi5",
+                  "也|ye3",
+                  "没|mei2",
+                  "吃|chi1"
+                ],
+                "spoken": "wo3/zui4 jin4/yi4 dian3 r5/dong1 xi5/ye3/mei2/chi1 .",
+                "de": "Ich habe in letzter Zeit überhaupt nichts gegessen.",
+                "why": "Du isst jeden Abend gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-03",
+          "who": "paul",
+          "zh": "量体重以前，护士让你把毛衣和鞋都脱了。",
+          "words": [
+            "量|liang2",
+            "体重|ti3 zhong4",
+            "以前|yi3 qian2",
+            "护士|hu4 shi5",
+            "让|rang4",
+            "你|ni3",
+            "把|ba3",
+            "毛衣|mao2 yi1",
+            "和|he2",
+            "鞋|xie2",
+            "都|dou1",
+            "脱|tuo1",
+            "了|le5"
+          ],
+          "spoken": "liang2/ti3 zhong4/yi3 qian2 , hu4 shi5/rang4/ni2/ba3/mao2 yi1/he2/xie2/dou1/tuo1/le5 .",
+          "de": "Vor dem Wiegen hat dich die Krankenschwester Pullover und Schuhe ausziehen lassen.",
+          "lit": "Vor dem Messen des Körpergewichts hat die Krankenpflegerin dich Pullover und Schuhe alle ausziehen lassen."
+        },
+        {
+          "id": "h4-cv19-04",
+          "who": "lena",
+          "zh": "那是因为欣怡的妈妈。她每天晚上都给我送饭，还跟我一起吃。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "妈妈|ma1 ma5",
+            "她|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "给|gei3",
+            "我|wo3",
+            "送|song4",
+            "饭|fan4",
+            "还|hai2",
+            "跟|gen1",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "吃|chi1"
+          ],
+          "spoken": "na4/shi4/yin1 wei4/xin1 yi2/de5/ma1 ma5 . ta1/mei3/tian1/wan3 shang5/dou1/gei2/wo3/song4/fan4 , hai2/gen1/wo3/yi4 qi3/chi1 .",
+          "de": "Dann liegt es an Xinyis Mutter. Sie bringt mir jeden Abend Essen und isst auch noch mit mir.",
+          "lit": "Das ist wegen Xinyis Mutter. Sie bringt mir jeden Abend Essen und isst außerdem mit mir zusammen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那是因为我每天去饭馆。",
+                "words": [
+                  "那|na4",
+                  "是|shi4",
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "去|qu4",
+                  "饭馆|fan4 guan3"
+                ],
+                "spoken": "na4/shi4/yin1 wei4/wo2/mei3/tian1/qu4/fan4 guan3 .",
+                "de": "Das liegt daran, dass ich jeden Tag ins Restaurant gehe.",
+                "why": "Xinyis Mutter bringt dir jeden Abend Essen."
+              },
+              {
+                "zh": "那是因为浩然每天给我买包子。",
+                "words": [
+                  "那|na4",
+                  "是|shi4",
+                  "因为|yin1 wei4",
+                  "浩然|hao4 ran2",
+                  "每|mei3",
+                  "天|tian1",
+                  "给|gei3",
+                  "我|wo3",
+                  "买|mai3",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "na4/shi4/yin1 wei4/hao4 ran2/mei3/tian1/gei2/wo2/mai3/bao1 zi5 .",
+                "de": "Das liegt daran, dass Haoran mir jeden Tag Baozi kauft.",
+                "why": "Das Essen bringt dir Xinyis Mutter."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-05",
+          "who": "paul",
+          "zh": "那你少吃一点儿，不就行了？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "少|shao3",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "不|bu4",
+            "就|jiu4",
+            "行|xing2",
+            "了|le5"
+          ],
+          "spoken": "na4/ni2/shao3/chi1/yi4 dian3 r5 , bu2/jiu4/xing2/le5 ?",
+          "de": "Dann iss doch einfach etwas weniger, oder?",
+          "lit": "Dann isst du etwas weniger, geht das nicht?"
+        },
+        {
+          "id": "h4-cv19-06",
+          "who": "lena",
+          "zh": "不行。阿姨做的菜，我吃也得吃，不吃也得吃。",
+          "words": [
+            "不行|bu4 xing2",
+            "阿姨|a1 yi2",
+            "做|zuo4",
+            "的|de5",
+            "菜|cai4",
+            "我|wo3",
+            "吃|chi1",
+            "也|ye3",
+            "得|dei3",
+            "吃|chi1",
+            "不|bu4",
+            "吃|chi1",
+            "也|ye3",
+            "得|dei3",
+            "吃|chi1"
+          ],
+          "spoken": "bu4 xing2 . a1 yi2/zuo4/de5/cai4 , wo3/chi1/ye2/dei3/chi1 , bu4/chi1/ye2/dei3/chi1 .",
+          "de": "Geht nicht. Was Xinyis Mutter kocht, muss ich essen, ob ich will oder nicht.",
+          "lit": "Geht nicht. Die Gerichte, die die Tante macht, esse ich, muss ich essen, esse ich nicht, muss ich auch essen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我明天就不吃了。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "不|bu4",
+                  "吃|chi1",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , wo3/ming2 tian1/jiu4/bu4/chi1/le5 .",
+                "de": "Gut, ab morgen esse ich nichts mehr.",
+                "why": "Das Essen von Xinyis Mutter kannst du nicht ablehnen."
+              },
+              {
+                "zh": "阿姨做的菜不好吃。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "做|zuo4",
+                  "的|de5",
+                  "菜|cai4",
+                  "不|bu4",
+                  "好吃|hao3 chi1"
+                ],
+                "spoken": "a1 yi2/zuo4/de5/cai4/bu4/hao3 chi1 .",
+                "de": "Xinyis Mutter kocht nicht gut.",
+                "why": "Ihr Essen schmeckt dir sehr gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-07",
+          "who": "paul",
+          "zh": "为什么？你可以拒绝。",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "拒绝|ju4 jue2"
+          ],
+          "spoken": "wei4 shen2 me5 ? ni2/ke2 yi3/ju4 jue2 .",
+          "de": "Warum? Du kannst doch nein sagen.",
+          "lit": "Warum? Du kannst ablehnen."
+        },
+        {
+          "id": "h4-cv19-08",
+          "who": "lena",
+          "zh": "阿姨说，我比欣怡吃得多，所以她更喜欢我。我要是少吃，她会不高兴的。",
+          "words": [
+            "阿姨|a1 yi2",
+            "说|shuo1",
+            "我|wo3",
+            "比|bi3",
+            "欣怡|xin1 yi2",
+            "吃|chi1",
+            "得|de5",
+            "多|duo1",
+            "所以|suo3 yi3",
+            "她|ta1",
+            "更|geng4",
+            "喜欢|xi3 huan5",
+            "我|wo3",
+            "我|wo3",
+            "要是|yao4 shi5",
+            "少|shao3",
+            "吃|chi1",
+            "她|ta1",
+            "会|hui4",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "的|de5"
+          ],
+          "spoken": "a1 yi2/shuo1 , wo2/bi3/xin1 yi2/chi1/de5/duo1 , suo2 yi3/ta1/geng4/xi3 huan5/wo3 . wo3/yao4 shi5/shao3/chi1 , ta1/hui4/bu4/gao1 xing4/de5 .",
+          "de": "Sie sagt, ich esse mehr als Xinyi, darum mag sie mich lieber. Wenn ich weniger esse, ist sie traurig.",
+          "lit": "Die Tante sagt, ich esse mehr als Xinyi, darum mag sie mich mehr. Wenn ich weniger esse, wird sie unglücklich sein.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "阿姨说，我吃得太多了。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "说|shuo1",
+                  "我|wo3",
+                  "吃|chi1",
+                  "得|de5",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5"
+                ],
+                "spoken": "a1 yi2/shuo1 , wo3/chi1/de5/tai4/duo1/le5 .",
+                "de": "Sie sagt, ich esse zu viel.",
+                "why": "Xinyis Mutter freut sich, wenn du viel isst."
+              },
+              {
+                "zh": "因为阿姨不会做饭。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "阿姨|a1 yi2",
+                  "不|bu4",
+                  "会|hui4",
+                  "做饭|zuo4 fan4"
+                ],
+                "spoken": "yin1 wei4/a1 yi2/bu2/hui4/zuo4 fan4 .",
+                "de": "Weil sie nicht kochen kann.",
+                "why": "Sie kocht sehr gut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-09",
+          "who": "paul",
+          "zh": "那你就多运动吧。你的胳膊怎么样了？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "就|jiu4",
+            "多|duo1",
+            "运动|yun4 dong4",
+            "吧|ba5",
+            "你|ni3",
+            "的|de5",
+            "胳膊|ge1 bo5",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "na4/ni3/jiu4/duo1/yun4 dong4/ba5 . ni3/de5/ge1 bo5/zen3 me5 yang4/le5 ?",
+          "de": "Dann treib mehr Sport. Was macht dein Arm?",
+          "lit": "Dann treib eben viel Sport. Wie ist es mit deinem Arm geworden?"
+        },
+        {
+          "id": "h4-cv19-10",
+          "who": "lena",
+          "zh": "已经不痛了，下个星期就可以打球了。",
+          "words": [
+            "已经|yi3 jing1",
+            "不|bu4",
+            "痛|tong4",
+            "了|le5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "就|jiu4",
+            "可以|ke3 yi3",
+            "打|da3",
+            "球|qiu2",
+            "了|le5"
+          ],
+          "spoken": "yi3 jing1/bu2/tong4/le5 , xia4/ge5/xing1 qi1/jiu4/ke2 yi2/da3/qiu2/le5 .",
+          "de": "Er tut nicht mehr weh, nächste Woche kann ich wieder spielen.",
+          "lit": "Er tut schon nicht mehr weh, nächste Woche kann ich Ball spielen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "还很痛，一点儿也不能动。",
+                "words": [
+                  "还|hai2",
+                  "很|hen3",
+                  "痛|tong4",
+                  "一点儿|yi4 dian3 r5",
+                  "也|ye3",
+                  "不|bu4",
+                  "能|neng2",
+                  "动|dong4"
+                ],
+                "spoken": "hai2/hen3/tong4 , yi4 dian2 r5/ye3/bu4/neng2/dong4 .",
+                "de": "Er tut noch sehr weh, ich kann ihn gar nicht bewegen.",
+                "why": "Dein Arm ist wieder gesund."
+              },
+              {
+                "zh": "我的胳膊没有受伤。",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "胳膊|ge1 bo5",
+                  "没有|mei2 you3",
+                  "受伤|shou4 shang1"
+                ],
+                "spoken": "wo3/de5/ge1 bo5/mei2 you3/shou4 shang1 .",
+                "de": "Mein Arm war gar nicht verletzt.",
+                "why": "Im Oktober hast du dich am Arm verletzt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-11",
+          "who": "paul",
+          "zh": "对了，浩然上个星期也来做了体检，体重多了五千克。",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "也|ye3",
+            "来|lai2",
+            "做|zuo4",
+            "了|le5",
+            "体检|ti3 jian3",
+            "体重|ti3 zhong4",
+            "多|duo1",
+            "了|le5",
+            "五|wu3",
+            "千克|qian1 ke4"
+          ],
+          "spoken": "dui4/le5 , hao4 ran2/shang4/ge5/xing1 qi1/ye3/lai2/zuo4/le5/ti2 jian3 , ti3 zhong4/duo1/le5/wu3/qian1 ke4 .",
+          "de": "Ach ja, Haoran war letzte Woche auch zur Untersuchung hier und wiegt fünf Kilo mehr.",
+          "lit": "Richtig, Haoran ist letzte Woche auch zur Untersuchung gekommen, das Körpergewicht ist fünf Kilogramm mehr geworden."
+        },
+        {
+          "id": "h4-cv19-12",
+          "who": "lena",
+          "zh": "他是怎么说的？",
+          "words": [
+            "他|ta1",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "的|de5"
+          ],
+          "spoken": "ta1/shi4/zen3 me5/shuo1/de5 ?",
+          "de": "Und was hat er dazu gesagt?",
+          "lit": "Wie hat er es erklärt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然也是研究生吗？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "也|ye3",
+                  "是|shi4",
+                  "研究生|yan2 jiu1 sheng1",
+                  "吗|ma5"
+                ],
+                "spoken": "hao4 ran2/ye3/shi4/yan2 jiu1 sheng1/ma5 ?",
+                "de": "Ist Haoran auch Masterstudent?",
+                "why": "Haoran arbeitet in einer Firma."
+              },
+              {
+                "zh": "那他一定很高兴。",
+                "words": [
+                  "那|na4",
+                  "他|ta1",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "高兴|gao1 xing4"
+                ],
+                "spoken": "na4/ta1/yi2 ding4/hen3/gao1 xing4 .",
+                "de": "Dann freut er sich bestimmt.",
+                "why": "Über fünf Kilo mehr freut sich niemand."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-13",
+          "who": "paul",
+          "zh": "他说，都是因为他的眼镜太重了。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "都|dou1",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "他|ta1",
+            "的|de5",
+            "眼镜|yan3 jing4",
+            "太|tai4",
+            "重|zhong4",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1 , dou1/shi4/yin1 wei4/ta1/de5/yan3 jing4/tai4/zhong4/le5 .",
+          "de": "Er hat gesagt, das liegt alles an seiner Brille, die sei zu schwer.",
+          "lit": "Er sagt, alles ist, weil seine Brille zu schwer ist."
+        },
+        {
+          "id": "h4-cv19-14",
+          "who": "lena",
+          "zh": "可是浩然不戴眼镜！",
+          "words": [
+            "可是|ke3 shi4",
+            "浩然|hao4 ran2",
+            "不|bu4",
+            "戴|dai4",
+            "眼镜|yan3 jing4"
+          ],
+          "spoken": "ke3 shi4/hao4 ran2/bu2/dai4/yan3 jing4 !",
+          "de": "Aber Haoran trägt doch gar keine Brille!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，他的眼镜很重。",
+                "words": [
+                  "对|dui4",
+                  "他|ta1",
+                  "的|de5",
+                  "眼镜|yan3 jing4",
+                  "很|hen3",
+                  "重|zhong4"
+                ],
+                "spoken": "dui4 , ta1/de5/yan3 jing4/hen3/zhong4 .",
+                "de": "Stimmt, seine Brille ist sehr schwer.",
+                "why": "Haoran trägt gar keine Brille."
+              },
+              {
+                "zh": "那他应该买一个新的。",
+                "words": [
+                  "那|na4",
+                  "他|ta1",
+                  "应该|ying1 gai1",
+                  "买|mai3",
+                  "一|yi1",
+                  "个|ge4",
+                  "新|xin1",
+                  "的|de5"
+                ],
+                "spoken": "na4/ta1/ying1 gai1/mai3/yi2/ge5/xin1/de5 .",
+                "de": "Dann sollte er eine neue kaufen.",
+                "why": "Haoran hat gar keine Brille."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-15",
+          "who": "paul",
+          "zh": "对。所以我觉得，你的毛衣跟他的眼镜一样重。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "你|ni3",
+            "的|de5",
+            "毛衣|mao2 yi1",
+            "跟|gen1",
+            "他|ta1",
+            "的|de5",
+            "眼镜|yan3 jing4",
+            "一样|yi2 yang4",
+            "重|zhong4"
+          ],
+          "spoken": "dui4 . suo2 yi2/wo3/jue2 de5 , ni3/de5/mao2 yi1/gen1/ta1/de5/yan3 jing4/yi2 yang4/zhong4 .",
+          "de": "Genau. Darum glaube ich, dein Pullover ist genauso schwer wie seine Brille.",
+          "lit": "Richtig. Darum finde ich, dein Pullover ist genauso schwer wie seine Brille."
+        },
+        {
+          "id": "h4-cv19-16",
+          "who": "lena",
+          "zh": "……好吧。从明天起，我每天早上跟你一起跑步。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "从|cong2",
+            "明天|ming2 tian1",
+            "起|qi3",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "跟|gen1",
+            "你|ni3",
+            "一起|yi4 qi3",
+            "跑步|pao3 bu4"
+          ],
+          "spoken": "hao3/ba5 . cong2/ming2 tian1/qi3 , wo2/mei3/tian1/zao3 shang5/gen1/ni3/yi4 qi2/pao3 bu4 .",
+          "de": "… Na gut. Ab morgen laufe ich jeden Morgen mit dir.",
+          "lit": "… Gut. Von morgen an laufe ich jeden Morgen mit dir zusammen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我明天就买一件新毛衣。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "买|mai3",
+                  "一|yi1",
+                  "件|jian4",
+                  "新|xin1",
+                  "毛衣|mao2 yi1"
+                ],
+                "spoken": "na4/wo3/ming2 tian1/jiu4/mai3/yi2/jian4/xin1/mao2 yi1 .",
+                "de": "Dann kaufe ich morgen einen neuen Pullover.",
+                "why": "Paul meint, es liegt nicht am Pullover."
+              },
+              {
+                "zh": "那我以后不来体检了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "以后|yi3 hou4",
+                  "不|bu4",
+                  "来|lai2",
+                  "体检|ti3 jian3",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo2/yi3 hou4/bu4/lai2/ti2 jian3/le5 .",
+                "de": "Dann komme ich nicht mehr zur Untersuchung.",
+                "why": "Du willst etwas gegen die drei Kilo tun."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h4-cv19-17",
+          "who": "paul",
+          "zh": "好。早上六点，跑十公里，别迟到。",
+          "words": [
+            "好|hao3",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "跑|pao3",
+            "十|shi2",
+            "公里|gong1 li3",
+            "别|bie2",
+            "迟到|chi2 dao4"
+          ],
+          "spoken": "hao3 . zao3 shang5/liu4/dian3 , pao3/shi2/gong1 li3 , bie2/chi2 dao4 .",
+          "de": "Gut. Morgens um sechs, zehn Kilometer, sei pünktlich.",
+          "lit": "Gut. Morgens um sechs Uhr, zehn Kilometer laufen, komm nicht zu spät."
+        },
+        {
+          "id": "h4-cv19-18",
+          "who": "lena",
+          "zh": "十公里？那我还是先请阿姨少做一点儿吧。",
+          "words": [
+            "十|shi2",
+            "公里|gong1 li3",
+            "那|na4",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "先|xian1",
+            "请|qing3",
+            "阿姨|a1 yi2",
+            "少|shao3",
+            "做|zuo4",
+            "一点儿|yi4 dian3 r5",
+            "吧|ba5"
+          ],
+          "spoken": "shi2/gong1 li3 ? na4/wo3/hai2 shi5/xian1/qing3/a1 yi2/shao3/zuo4/yi4 dian3 r5/ba5 .",
+          "de": "Zehn Kilometer? Dann bitte ich doch lieber Xinyis Mutter, etwas weniger zu kochen.",
+          "lit": "Zehn Kilometer? Dann bitte ich doch zuerst die Tante, etwas weniger zu machen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "十公里太少了，二十公里吧。",
+                "words": [
+                  "十|shi2",
+                  "公里|gong1 li3",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "二|er4",
+                  "十|shi2",
+                  "公里|gong1 li3",
+                  "吧|ba5"
+                ],
+                "spoken": "shi2/gong1 li3/tai4/shao3/le5 , er4/shi2/gong1 li3/ba5 .",
+                "de": "Zehn Kilometer sind zu wenig, lieber zwanzig.",
+                "why": "Mit der Mannschaft läufst du nur drei Kilometer."
+              },
+              {
+                "zh": "好，我们跑二十公里。",
+                "words": [
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "跑|pao3",
+                  "二|er4",
+                  "十|shi2",
+                  "公里|gong1 li3"
+                ],
+                "spoken": "hao3 , wo3 men5/pao3/er4/shi2/gong1 li3 .",
+                "de": "Gut, wir laufen zwanzig Kilometer.",
+                "why": "Zehn Kilometer sind dir schon viel zu viel."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat die Untersuchung ergeben?",
+          "options": [
+            "Lena wiegt drei Kilo mehr.",
+            "Lena hat Fieber.",
+            "Lena braucht eine Spritze."
+          ],
+          "answer": 0,
+          "at": "h4-cv19-01"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv19-02",
+          "at": "h4-cv19-04",
+          "q": {
+            "id": "h4-cv19-q1",
+            "zh": "丽娜说，她为什么胖了？",
+            "words": [
+              "丽娜|li4 na4",
+              "说|shuo1",
+              "她|ta1",
+              "为什么|wei4 shen2 me5",
+              "胖|pang4",
+              "了|le5"
+            ],
+            "spoken": "li4 na4/shuo1 , ta1/wei4 shen2 me5/pang4/le5 ?",
+            "de": "Woran liegt es, dass Lena zugenommen hat, laut ihr selbst?"
+          },
+          "options": [
+            {
+              "id": "h4-cv19-q1a",
+              "zh": "欣怡的妈妈每天给她送饭。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "的|de5",
+                "妈妈|ma1 ma5",
+                "每|mei3",
+                "天|tian1",
+                "给|gei3",
+                "她|ta1",
+                "送|song4",
+                "饭|fan4"
+              ],
+              "spoken": "xin1 yi2/de5/ma1 ma5/mei3/tian1/gei3/ta1/song4/fan4 .",
+              "de": "Xinyis Mutter bringt ihr jeden Tag Essen."
+            },
+            {
+              "id": "h4-cv19-q1b",
+              "zh": "她每天吃包子。",
+              "words": [
+                "她|ta1",
+                "每|mei3",
+                "天|tian1",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/mei3/tian1/chi1/bao1 zi5 .",
+              "de": "Sie isst jeden Tag Baozi."
+            },
+            {
+              "id": "h4-cv19-q1c",
+              "zh": "她每天去饭馆。",
+              "words": [
+                "她|ta1",
+                "每|mei3",
+                "天|tian1",
+                "去|qu4",
+                "饭馆|fan4 guan3"
+              ],
+              "spoken": "ta1/mei3/tian1/qu4/fan4 guan3 .",
+              "de": "Sie geht jeden Tag ins Restaurant."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h4-cv19-07",
+          "gap": 3,
+          "wrong": [
+            "暂停|zan4 ting2",
+            "缺少|que1 shao3"
+          ]
+        },
+        {
+          "q": "Warum isst Lena alles auf?",
+          "options": [
+            "Xinyis Mutter mag sie, weil sie viel isst.",
+            "Sie hat immer großen Hunger.",
+            "Paul hat es ihr geraten."
+          ],
+          "answer": 0,
+          "at": "h4-cv19-08"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h4-cv19-03",
+            "h4-cv19-09",
+            "h4-cv19-13",
+            "h4-cv19-17"
+          ]
+        },
+        {
+          "q": "Wie geht es Lenas Arm?",
+          "options": [
+            "Er tut nicht mehr weh.",
+            "Er ist noch verletzt.",
+            "Er braucht eine Spritze."
+          ],
+          "answer": 0,
+          "at": "h4-cv19-10"
+        },
+        {
+          "type": "who",
+          "line": "h4-cv19-13"
+        },
+        {
+          "type": "zh",
+          "from": "h4-cv19-11",
+          "at": "h4-cv19-13",
+          "q": {
+            "id": "h4-cv19-q2",
+            "zh": "浩然说，他为什么胖了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "说|shuo1",
+              "他|ta1",
+              "为什么|wei4 shen2 me5",
+              "胖|pang4",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/shuo1 , ta1/wei4 shen2 me5/pang4/le5 ?",
+            "de": "Womit erklärt Haoran seine fünf Kilo?"
+          },
+          "options": [
+            {
+              "id": "h4-cv19-q2a",
+              "zh": "他的眼镜太重了。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "眼镜|yan3 jing4",
+                "太|tai4",
+                "重|zhong4",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/yan3 jing4/tai4/zhong4/le5 .",
+              "de": "Seine Brille sei zu schwer."
+            },
+            {
+              "id": "h4-cv19-q2b",
+              "zh": "他的毛衣太重了。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "毛衣|mao2 yi1",
+                "太|tai4",
+                "重|zhong4",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/mao2 yi1/tai4/zhong4/le5 .",
+              "de": "Sein Pullover sei zu schwer."
+            },
+            {
+              "id": "h4-cv19-q2c",
+              "zh": "他吃了太多包子。",
+              "words": [
+                "他|ta1",
+                "吃|chi1",
+                "了|le5",
+                "太|tai4",
+                "多|duo1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/chi1/le5/tai4/duo1/bao1 zi5 .",
+              "de": "Er habe zu viele Baozi gegessen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "体检|ti3 jian3",
+            "体重|ti3 zhong4",
+            "眼镜|yan3 jing4",
+            "拒绝|ju4 jue2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
