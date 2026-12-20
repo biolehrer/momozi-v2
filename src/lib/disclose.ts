@@ -1,22 +1,27 @@
-// Aufklappen ohne Sprung (<details>, etwa „Mehr“ in den Optionen): Der Inhalt unter der Zusammenfassung wächst weich auf
-// und schrumpft beim Zuklappen wieder, statt dass alles darunter auf einmal springt. `{@attach disclose}` am <details>.
-// Ohne Web Animations oder bei „Bewegung reduzieren“ klappt es wie gewohnt sofort.
+// Aufklappen ohne Sprung (<details>, etwa „Mehr“ in den Optionen, Einheiten im Lehrplan): Der Inhalt unter der
+// Zusammenfassung wächst weich auf und schrumpft beim Zuklappen wieder, statt dass alles darunter auf einmal springt.
+// `{@attach disclose}` am <details>. Ohne Web Animations oder bei „Bewegung reduzieren“ klappt es wie gewohnt sofort.
+// Während des Zuklappens ist `open` noch gesetzt (sonst wäre der Inhalt sofort fort); `data-closing` sagt CSS, dass es
+// schon zugeht, etwa damit ein Pfeil gleich zurückdreht: `details[open]:not([data-closing])`.
 import { CALM, EXIT_MS, exitEase, still } from './motion'
 
 export function disclose(details: HTMLDetailsElement) {
   const summary = details.querySelector(':scope > summary')
   if (!summary) return
   let anim: Animation | null = null
-  /** Ziel des letzten Tipps (während des Zuklappens ist details.open noch an) */
-  let shut = !details.open
+  /** gerade am Zuklappen (details.open ist dabei noch an) */
+  let closing = false
 
   const onclick = (e: Event) => {
     if (still() || typeof details.animate !== 'function') return
     e.preventDefault()
     anim?.cancel()
     const from = details.offsetHeight
-    const opening = shut
-    shut = !opening
+    // Ziel aus dem echten Zustand, nicht aus einem gemerkten: Auch von außen geöffnet (etwa „Alles aufklappen“) klappt
+    // der nächste Tipp zu
+    const opening = !details.open || closing
+    closing = !opening
+    details.toggleAttribute('data-closing', closing)
     if (opening) details.open = true
     const to = opening ? details.scrollHeight : (summary as HTMLElement).offsetHeight
     details.style.overflow = 'hidden'
@@ -28,7 +33,9 @@ export function disclose(details: HTMLDetailsElement) {
       { duration: opening ? CALM.ms : EXIT_MS },
     )
     anim.onfinish = () => {
-      if (shut) details.open = false
+      if (closing) details.open = false
+      closing = false
+      details.removeAttribute('data-closing')
       details.style.overflow = ''
       anim = null
     }

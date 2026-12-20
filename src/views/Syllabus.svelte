@@ -37,6 +37,7 @@
   import { route } from '../lib/router.svelte'
   import { isIconName } from '../lib/icons'
   import { levelBadge } from '../lib/words'
+  import { disclose } from '../lib/disclose'
 
   const data = course.data!
   const levels = syllabus(data.path, data.levels, data.words, data.grammar)
@@ -120,7 +121,7 @@
     </p>
     <div class="units">
       {#each lv.units as u (u.id)}
-        <details class="unit {unitHue(u.number, lv.level)}" id="syl-{u.id}" bind:open={unitOpen[u.id]}>
+        <details class="unit {unitHue(u.number, lv.level)}" id="syl-{u.id}" bind:open={unitOpen[u.id]} {@attach disclose}>
           <summary class="unit-head">
             <span class="unit-icon" aria-hidden="true"
               >{#if isIconName(u.icon)}<Icon name={u.icon} size={22} />{:else}{u.number}{/if}</span
@@ -136,7 +137,7 @@
           <div class="lessons">
             {#each u.lessons as entry (entry.lesson.id)}
               {@const l = entry.lesson}
-              <details class="lesson" bind:open={lessonOpen[l.id]}>
+              <details class="lesson" bind:open={lessonOpen[l.id]} {@attach disclose}>
                 <summary>
                   <span class="num" aria-hidden="true"
                     >{#if l.kind === 'test'}<Icon name="trophy" size={16} />{:else if l.kind === 'wiederholung'}<Icon
@@ -339,9 +340,9 @@
     display: inline-flex;
     flex-shrink: 0;
     color: var(--muted);
-    transition: transform 0.15s ease;
+    transition: transform var(--dur-snappy) var(--spring-snappy);
   }
-  details[open] > summary > .chev {
+  details[open]:not([data-closing]) > summary > .chev {
     transform: rotate(90deg);
   }
   /* Lektionen der Einheit: Zeilen mit Trennlinie, Nummer im Kreis */
