@@ -61,8 +61,8 @@
     (el) => el,
     // am Handy gibt die ganze schwebende Leiste nach, die Seitenleiste bleibt stehen
     (box) => (matchMedia(RAIL).matches ? null : box.closest<HTMLElement>('.tabbar')),
-    (at, lift) => {
-      if (at === null || !matchMedia(RAIL).matches) pager.track(at, lift)
+    (at, lift, held) => {
+      if (at === null || !matchMedia(RAIL).matches) pager.track(at, lift, held)
     },
   )
 
@@ -78,6 +78,8 @@
     tabs.length,
     () => tabs.findIndex((t) => isCurrent(t.path)),
     show,
+    // angehoben ist der Tropfen unterwegs (lib/glide.ts), beim Landen setzt er sich
+    () => !!document.querySelector('nav.tabbar .seg-glide.lifted'),
   )
   onMount(() => () => pager.stop())
 
@@ -134,7 +136,8 @@
     // am Handy liegen die Seiten nebeneinander: Ein Tipp schiebt sie hinüber wie das Wischen
     if (!isCurrent(tab) && !matchMedia(RAIL).matches && !still()) {
       landing = tab
-      return pager.slide(tabs.findIndex((t) => t.path === tab))
+      if (pager.slide(tabs.findIndex((t) => t.path === tab))) return
+      landing = null
     }
     // Abbild der Seite, die man verlässt, fürs nächste Wischen
     if (!isCurrent(tab)) pager.remember()
