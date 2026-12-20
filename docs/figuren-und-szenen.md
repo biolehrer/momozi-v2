@@ -428,9 +428,6 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 - Beim Essen nach der Feier fragen alle nach ihren Plänen: Das Semester beginnt im September; von September bis Januar studiert sie ein Semester (fünf Monate) in Hamburg und wohnt bei Lenas Familie, den Podcast machen sie solange online. Lena bleibt für ihren Master in Peking, Haoran auch. Xinyis Mutter sorgt sich um Kälte und Essen in Hamburg.
 - Zur Feier lädt Opa alle in die Peking-Oper ein (Kultur-Karte „Die Peking-Oper“); er mag sie seit seiner Jugend und geht jeden Monat einmal ins Theater. Lena versteht fast keinen Satz und achtet auf die Bewegungen, Xinyi versteht die Hälfte, Haoran sieht lieber Sprechtheater.
 - Beim Abschlussabend der Fakultät singt Xinyi zwei Lieder, ein chinesisches und ein deutsches; Paul begleitet sie am Klavier. Er spielt seit seiner Kindheit, hat einen Monat lang jeden Abend geübt, und seine Kinder haben zugehört. Xinyis Mutter weint. Lena schenkt Xinyi ein Bild von Hamburg, Haoran eine Tüte Baozi. Haoran will nächstes Jahr Klavier lernen.
-- Rolle 13 (Juli): In den Sommerferien fahren Lena, Xinyi und Haoran zwei Wochen nach Yunnan; Haoran nimmt zehn Tage Urlaub. Xiaoyu muss arbeiten und war letztes Jahr schon dort; Haoran soll ihr viele Fotos mitbringen. Sie fliegen von Peking nach Yunnan. Haoran bucht im Netz ein einfaches Hotel (achtzig Yuan das Zimmer, Einchecken erst ab zwei Uhr).
-- Mit einem Reisebus (vierzig Leute, eine Reiseführerin ohne Namen aus Yunnan) fahren sie über Autobahn und Bergstraßen in ein Ausflugsgebiet im Westen, über fünf Stunden. Im Bus singen die Reiseführerin und Xinyi; alle finden, Xinyi singt besser. An der Raststätte kauft Haoran Mantou und Knabberzeug und kommt fast zu spät zurück.
-- Am großen Fluss hat es fünfunddreißig Grad. Sie fahren Boot, Haoran fotografiert im Stehen und fällt fast ins Wasser; Xinyi fotografiert ihn, auf den Fotos ist er winzig.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -474,9 +471,6 @@ Was die HSK-4-Lektionen über die Figuren festlegen:
 | Wie geht es weiter? | Gespräch „Zwei Mütter“ | Xinyis Mutter sorgt sich um Xinyis Semester in Hamburg: achtzehn Grad im Zimmer, deutsches Essen. Lenas Mutter kocht jeden Tag, aber nicht chinesisch, und Restaurantessen findet Xinyis Mutter nicht sauber. Sie will Lenas Mutter jedes Wochenende per Videoanruf chinesisch kochen beibringen. Übersetzen soll Lena, denn Xinyi soll lernen. |
 | In der Peking-Oper | Geschichte „Vorher gelesen“ | Lena liest am Abend vorher im Netz eine deutsche Beschreibung des Stücks. In der Oper versteht sie keinen Satz, Haoran schläft ein, Xinyi versteht die Hälfte. Danach erzählt nur Lena die ganze Geschichte. Opa lobt ihr Chinesisch und kauft ihr sofort eine Karte für nächsten Monat. |
 | Ein Konzert | Podcast „Mitgesungen“ | Xinyi und Haoran erzählen vom Abschlussabend. Haoran hat Xinyis Lieder gefilmt, aber vor Rührung laut mitgesungen: Auf dem Video hört man nur ihn. Nächstes Jahr lernt er bei Paul Klavier, und Pauls erste Lektion lautet: beim Spielen nicht singen. |
-| Wohin im Sommer? | Podcast „Ein Zimmer fürs Essen“ | Xinyi und Haoran erzählen von der Reise nach Yunnan. Haoran hat drei Zimmer gebucht (achtzig Yuan je Nacht); Stornieren kostet fünfzig Yuan, also behält er sie: Lena und Xinyi teilen sich eins, Haoran nimmt eins zum Schlafen und eins für das Essen. Einchecken geht erst ab zwei, der Flug landet um zehn: Dann gehen sie zuerst essen. |
-| An der Raststätte | Gespräch „Einundvierzig Mantou“ | Der Bus hält eine halbe Stunde, Haoran fehlt nach achtundzwanzig Minuten und geht nicht ans Telefon. Er kommt mit einem großen Beutel zurück: Mantou für alle vierzig im Bus, einundvierzig, denn er selbst isst zwei. Die Reiseführerin kauft nächstes Mal selbst. |
-| Am großen Fluss | Geschichte „Wo ist Haoran?“ | Bei fünfunddreißig Grad fahren die drei Boot. Haoran fotografiert für Xiaoyu im Stehen und fällt fast ins Wasser. Xinyi fotografiert nur Haoran, winzig vor Fluss und Bergen, und schickt ein Foto seiner Mutter: „Welcher ist Haoran?“ Er findet sich selbst nicht. Xinyi hat sieben Monate auf diese Rache gewartet (Fotos vom Januar). |
 
 Was die HSK-4-Texte über die Figuren festlegen:
 
@@ -513,5 +507,3 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Xinyis Mutter will Lenas Mutter per Videoanruf chinesisch kochen beibringen; Lena übersetzt jedes Wochenende.
 - Seit der Oper geht Lena jeden Monat mit Opa ins Theater und liest die Geschichte vorher auf Deutsch.
 - Haoran singt bei Konzerten laut mit; Paul gibt ihm ab nächstem Jahr Klavierunterricht.
-- Auf Reisen ist für Haoran das Essen das Wichtigste; an Raststätten kauft er für den ganzen Bus ein.
-- Im Juli hat Xinyi sich für Haorans Januarfotos gerächt: Haoran ist auf ihren Flussfotos kaum zu finden.
