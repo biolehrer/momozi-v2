@@ -17,9 +17,9 @@ import { still } from './motion'
 
 const CHOSEN = '[aria-pressed="true"], [aria-checked="true"]'
 
-/** Auswahlfelder: markiert den gedrückten Knopf */
+/** Auswahlfelder: markiert den gedrückten Knopf; der Tropfen wabbelt etwas ruhiger als in der Menüleiste (`FIRM`) */
 export function glide(box: HTMLElement) {
-  return glideMark(box, CHOSEN)
+  return glideMark(box, CHOSEN, undefined, false, undefined, undefined, undefined, FIRM)
 }
 
 /**
@@ -90,20 +90,28 @@ const FRAME_GIVE = 0.8
 /** etwas weniger gedämpft als die Kette der Kopfzeile: Die Welle schwingt sichtbar nach und läuft zu den Enden aus */
 const BAR_WAVE = { ...WAVE, dHome: 12, dGap: 10, dBody: 7 }
 /**
- * Senkrechte Leiste (Menüleiste links): Ihre Knöpfe sind breiter als hoch, der Tropfen ist in Fahrtrichtung kurz. Mit
- * derselben Verformung wie waagrecht sähe er aus, als kippe er um die Querachse. Darum dort schwächer (Anteil der
- * waagrechten Stärke): Dehnen und Stauchen samt Wachsen quer (`jelly`), Lupe (`lens`), Stoß auf die Knöpfe (`kick`,
- * sie schwingen nur mit, ohne sich zu strecken) und Stoßwelle (`shock`).
+ * Wie kräftig eine Leiste wabbelt, als Anteil der vollen Stärke: Dehnen und Stauchen des Tropfens samt Wachsen quer
+ * (`jelly`), Lupe (`lens`), Stoß auf die Knöpfe (`kick`; `stretch`: ob sie sich dabei strecken) und Stoßwelle (`shock`)
  */
-const UPRIGHT = { jelly: 0.35, lens: 0.35, kick: 0.5, shock: 0.5 }
+export type Feel = { jelly: number; lens: number; kick: number; stretch: boolean; shock: number }
+/** Menüleiste und Reiter: voll */
+const LIVELY: Feel = { jelly: 1, lens: 1, kick: 1, stretch: true, shock: 1 }
+/** Auswahlfelder und Regler (Optionen, Zahnrad): etwas ruhiger, sie sollen fest wirken */
+export const FIRM: Feel = { jelly: 0.55, lens: 0.6, kick: 0.6, stretch: true, shock: 0.6 }
+/**
+ * Senkrechte Leiste (Menüleiste links): Ihre Knöpfe sind breiter als hoch, der Tropfen ist in Fahrtrichtung kurz. Mit
+ * derselben Verformung wie waagrecht sähe er aus, als kippe er um die Querachse. Darum dort deutlich schwächer, und die
+ * Knöpfe schwingen nur mit, ohne sich zu strecken.
+ */
+const UPRIGHT: Feel = { jelly: 0.35, lens: 0.35, kick: 0.5, stretch: false, shock: 0.5 }
 
 /**
  * Die Knöpfe der Leiste als weiche Kette (lib/jelly.ts): Der Knopf, auf dem der Tropfen landet, bekommt seinen Stoß
  * in Fahrtrichtung mit, die Nachbarn schwingen nach. Die Leiste hängt an beiden Enden.
  */
-function ripple(items: HTMLElement[], at: number, v: number, vertical = false) {
+function ripple(items: HTMLElement[], at: number, v: number, vertical = false, feel = LIVELY) {
   if (still() || items.length < 2 || at < 0) return
-  const kick = Math.max(-KICK_MAX, Math.min(KICK_MAX, v * KICK * (vertical ? UPRIGHT.kick : 1)))
+  const kick = Math.max(-KICK_MAX, Math.min(KICK_MAX, v * KICK * feel.kick))
   if (Math.abs(kick) < 40) return
   const spans = items.map((e) =>
     vertical ? { left: e.offsetTop, width: e.offsetHeight } : { left: e.offsetLeft, width: e.offsetWidth },
@@ -117,11 +125,13 @@ function ripple(items: HTMLElement[], at: number, v: number, vertical = false) {
   items.forEach((e, i) => {
     for (const a of e.getAnimations()) if ((a as Animation & { ripple?: boolean }).ripple) a.cancel()
     const a = e.animate(
-      frames.map((f) =>
-        vertical
-          ? { translate: `0 ${f.x[i]}px` }
-          : { translate: `${f.x[i]}px 0`, scale: `${f.sx[i]} ${heightFor(f.sx[i])}` },
-      ),
+      frames.map((f) => {
+        const translate = vertical ? `0 ${f.x[i]}px` : `${f.x[i]}px 0`
+        if (!feel.stretch) return { translate }
+        const along = f.sx[i]
+        const across = heightFor(along)
+        return { translate, scale: vertical ? `${across} ${along}` : `${along} ${across}` }
+      }),
       { duration: ms, easing: 'linear' },
     )
     ;(a as Animation & { ripple?: boolean }).ripple = true
@@ -136,6 +146,7 @@ function glideMark(
   lens?: (el: HTMLElement) => HTMLElement | null,
   frame: (box: HTMLElement) => HTMLElement | null = (b) => b,
   track?: (at: number | null, lift?: number, held?: boolean) => void,
+  calm: Feel = LIVELY,
 ) {
   const mark = document.createElement('span')
   mark.className = 'seg-glide'
@@ -161,6 +172,8 @@ function glideMark(
    * Form wechseln kann (Start, Größe, Greifen).
    */
   let vertical = false
+  /** wie kräftig er wabbelt: senkrecht immer ruhig */
+  const feel = () => (vertical ? UPRIGHT : calm)
   const orient = () => {
     const all = items()
     const a = all[0]
@@ -204,7 +217,7 @@ function glideMark(
   let bent = false
 
   const draw = (b: Drop) => {
-    const s = shapeOf(b, 1, vertical ? UPRIGHT.jelly : 1)
+    const s = shapeOf(b, 1, feel().jelly)
     // angehoben wächst die Markierung aus ihrer Ruheform zu dem, was sie bedeckt (lens), und noch etwas darüber hinaus
     const t = cover ? Math.max(0, Math.min(1.15, b.lift)) : 0
     const base = mix(b.w, cover ? cover.w * (b.w / rest.w || 1) : b.w, t)
@@ -251,7 +264,7 @@ function glideMark(
     const { items: all, x } = laid
     all.forEach((e, i) => {
       const lens = active ? lensScale(x[i] - b.x, w / 2 + laid.w[i] / 4, lift) : 1
-      const m = vertical ? 1 + (lens - 1) * UPRIGHT.lens : lens
+      const m = 1 + (lens - 1) * feel().lens
       e.style.transform = m > 1.001 ? `scale(${m})` : ''
     })
     const f = frame(box)
@@ -287,14 +300,14 @@ function glideMark(
       })
       // fährt er auf den Platz ganz außen zu, stößt er gleich an die Wand: Dann läuft die Welle erst von dort
       const toWall = (at === all.length - 1 && v > 0) || (at === 0 && v < 0)
-      if (!toWall) ripple(all, at, v, vertical)
+      if (!toWall) ripple(all, at, v, vertical, feel())
     },
     (side, v) => {
       // an die Wand gestoßen: Ein Wulst läuft durch den Tropfen, der Knopf ganz außen wird mit zur Wand gedrückt,
       // und die Welle läuft von dort zurück durch die Leiste
-      shock.hit(side, vertical ? v * UPRIGHT.shock : v, vertical)
+      shock.hit(side, v * feel().shock, vertical)
       const all = items()
-      ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP, vertical)
+      ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP, vertical, feel())
     },
   )
   const shock = shockWave(mark)
