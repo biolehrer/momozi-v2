@@ -14466,6 +14466,983 @@
           "after": "h4-st13"
         }
       ]
+    },
+    {
+      "id": "h4-u14",
+      "title": "Fackelfest im Dorf",
+      "icon": "torch",
+      "goal": "Du lernst, über ein Dorf, Sprachen und Bräuche zu sprechen, Berge und Wetter zu beschreiben, im Restaurant zu bezahlen und ein Fest zu feiern.",
+      "lessons": [
+        {
+          "id": "h4-l60",
+          "title": "Im Dorf",
+          "goal": "Du kannst ein Dorf und seine Bewohner beschreiben, über Sprachen und Schriften sprechen und mit 连 … 都 „sogar, nicht einmal“ sagen.",
+          "scene": "In einem Dorf lebt eine Minderheit. Eine Familie lädt die drei zu sich ein.",
+          "kind": "neu",
+          "words": [
+            "村|cun1",
+            "农村|nong2 cun1",
+            "各地|ge4 di4",
+            "民族|min2 zu2",
+            "少数|shao3 shu4",
+            "多数|duo1 shu4",
+            "普通话|pu3 tong1 hua4",
+            "文字|wen2 zi4",
+            "日常|ri4 chang2",
+            "叫作|jiao4 zuo4",
+            "尊重|zun1 zhong4",
+            "连|lian2"
+          ],
+          "extra": [
+            "彝族|yi2 zu2",
+            "火把|huo3 ba3"
+          ],
+          "grammar": [
+            "h4-g361",
+            "h4-g360"
+          ],
+          "sentences": [
+            "h4-l60-s01",
+            "h4-l60-s02",
+            "h4-l60-s03",
+            "h4-l60-s04",
+            "h4-l60-s08",
+            "h4-l60-s09",
+            "h4-l60-s10",
+            "h4-l60-s11",
+            "h4-l60-s15",
+            "h4-l60-s16",
+            "h4-l60-s17",
+            "h4-l60-s18",
+            "h4-l60-s22",
+            "h4-l60-s23",
+            "h4-l60-s24",
+            "h4-l60-s25",
+            "h4-l60-s29",
+            "h4-l60-s30",
+            "h4-l60-s31",
+            "h4-l60-s32",
+            "h4-l60-s35",
+            "h4-l60-s36",
+            "h4-l60-s37"
+          ],
+          "practice": [
+            "h4-l60-s05",
+            "h4-l60-s06",
+            "h4-l60-s07",
+            "h4-l60-s41",
+            "h4-l60-s12",
+            "h4-l60-s13",
+            "h4-l60-s14",
+            "h4-l60-s19",
+            "h4-l60-s20",
+            "h4-l60-s21",
+            "h4-l60-s42",
+            "h4-l60-s26",
+            "h4-l60-s27",
+            "h4-l60-s28",
+            "h4-l60-s43",
+            "h4-l60-s33",
+            "h4-l60-s34",
+            "h4-l60-s38",
+            "h4-l60-s39",
+            "h4-l60-s40",
+            "h4-l60-s44",
+            "h4-l60-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l60-v01",
+            "h4-l60-v03",
+            "h4-l60-v04",
+            "h4-l60-v02",
+            "h4-l60-v05"
+          ],
+          "write": [
+            "因此|yin1 ci3",
+            "忽然|hu1 ran2"
+          ],
+          "drills": [
+            {
+              "s": "h4-l60-s15",
+              "gap": 6,
+              "wrong": [
+                "文字|wen2 zi4",
+                "日常|ri4 chang2"
+              ]
+            },
+            {
+              "s": "h4-l60-s23",
+              "gap": 5,
+              "wrong": [
+                "叫作|jiao4 zuo4",
+                "各地|ge4 di4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "村|cun1",
+                "农村|nong2 cun1",
+                "各地|ge4 di4"
+              ],
+              "sentences": [
+                "h4-l60-s01",
+                "h4-l60-s02",
+                "h4-l60-s03",
+                "h4-l60-s04"
+              ],
+              "practice": [
+                "h4-l60-s05",
+                "h4-l60-s06",
+                "h4-l60-s07",
+                "h4-l60-s41"
+              ],
+              "variants": [
+                "h4-l60-v01"
+              ]
+            },
+            {
+              "words": [
+                "民族|min2 zu2",
+                "少数|shao3 shu4",
+                "多数|duo1 shu4"
+              ],
+              "extra": [
+                "彝族|yi2 zu2"
+              ],
+              "grammar": [
+                "h4-g361"
+              ],
+              "sentences": [
+                "h4-l60-s08",
+                "h4-l60-s09",
+                "h4-l60-s10",
+                "h4-l60-s11"
+              ],
+              "practice": [
+                "h4-l60-s12",
+                "h4-l60-s13",
+                "h4-l60-s14"
+              ]
+            },
+            {
+              "words": [
+                "普通话|pu3 tong1 hua4",
+                "文字|wen2 zi4",
+                "日常|ri4 chang2"
+              ],
+              "sentences": [
+                "h4-l60-s15",
+                "h4-l60-s16",
+                "h4-l60-s17",
+                "h4-l60-s18"
+              ],
+              "practice": [
+                "h4-l60-s19",
+                "h4-l60-s20",
+                "h4-l60-s21",
+                "h4-l60-s42"
+              ],
+              "variants": [
+                "h4-l60-v03"
+              ]
+            },
+            {
+              "words": [
+                "叫作|jiao4 zuo4",
+                "尊重|zun1 zhong4"
+              ],
+              "extra": [
+                "火把|huo3 ba3"
+              ],
+              "sentences": [
+                "h4-l60-s22",
+                "h4-l60-s23",
+                "h4-l60-s24",
+                "h4-l60-s25"
+              ],
+              "practice": [
+                "h4-l60-s26",
+                "h4-l60-s27",
+                "h4-l60-s28",
+                "h4-l60-s43"
+              ],
+              "variants": [
+                "h4-l60-v04",
+                "h4-l60-v02"
+              ]
+            },
+            {
+              "words": [
+                "连|lian2"
+              ],
+              "grammar": [
+                "h4-g360"
+              ],
+              "sentences": [
+                "h4-l60-s29",
+                "h4-l60-s30",
+                "h4-l60-s31",
+                "h4-l60-s32"
+              ],
+              "practice": [
+                "h4-l60-s33",
+                "h4-l60-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l60-s35",
+                "h4-l60-s36",
+                "h4-l60-s37"
+              ],
+              "practice": [
+                "h4-l60-s38",
+                "h4-l60-s39",
+                "h4-l60-s40",
+                "h4-l60-s44",
+                "h4-l60-s45"
+              ],
+              "variants": [
+                "h4-l60-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-cv14",
+          "title": "Was die Großmutter fragt",
+          "goal": "Du spielst Lena und beantwortest die Fragen der Großmutter.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l61",
+          "title": "Auf dem Teeberg",
+          "goal": "Du kannst Landschaft und Wetter in den Bergen beschreiben und über Tee, Ausflüge und den Sternenhimmel sprechen.",
+          "scene": "Die Familie zeigt ihnen die Teefelder am Berg. Die Wolken hängen tief.",
+          "kind": "neu",
+          "words": [
+            "茶叶|cha2 ye4",
+            "底|di3",
+            "多样|duo1 yang4",
+            "丰富|feng1 fu4",
+            "游玩|you2 wan2",
+            "美景|mei3 jing3",
+            "云|yun2",
+            "低|di1",
+            "落|luo4",
+            "星星|xing1 xing5"
+          ],
+          "extra": [
+            "摘|zhai1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l61-s01",
+            "h4-l61-s02",
+            "h4-l61-s03",
+            "h4-l61-s04",
+            "h4-l61-s08",
+            "h4-l61-s09",
+            "h4-l61-s10",
+            "h4-l61-s11",
+            "h4-l61-s15",
+            "h4-l61-s16",
+            "h4-l61-s17",
+            "h4-l61-s18",
+            "h4-l61-s22",
+            "h4-l61-s23",
+            "h4-l61-s24",
+            "h4-l61-s25",
+            "h4-l61-s29",
+            "h4-l61-s30",
+            "h4-l61-s31"
+          ],
+          "practice": [
+            "h4-l61-s05",
+            "h4-l61-s06",
+            "h4-l61-s07",
+            "h4-l61-s12",
+            "h4-l61-s13",
+            "h4-l61-s14",
+            "h4-l61-s41",
+            "h4-l61-s19",
+            "h4-l61-s20",
+            "h4-l61-s21",
+            "h4-l61-s42",
+            "h4-l61-s26",
+            "h4-l61-s27",
+            "h4-l61-s28",
+            "h4-l61-s32",
+            "h4-l61-s33",
+            "h4-l61-s34",
+            "h4-l61-s43",
+            "h4-l61-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l61-v01",
+            "h4-l61-v02",
+            "h4-l61-v03",
+            "h4-l61-v04",
+            "h4-l61-v05"
+          ],
+          "write": [
+            "观众|guan1 zhong4",
+            "文章|wen2 zhang1"
+          ],
+          "drills": [
+            {
+              "s": "h4-l61-s11",
+              "gap": 5,
+              "wrong": [
+                "多样|duo1 yang4",
+                "游玩|you2 wan2"
+              ]
+            },
+            {
+              "s": "h4-l61-s19",
+              "gap": 7,
+              "wrong": [
+                "底|di3",
+                "美景|mei3 jing3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "茶叶|cha2 ye4",
+                "底|di3"
+              ],
+              "extra": [
+                "摘|zhai1"
+              ],
+              "sentences": [
+                "h4-l61-s01",
+                "h4-l61-s02",
+                "h4-l61-s03",
+                "h4-l61-s04"
+              ],
+              "practice": [
+                "h4-l61-s05",
+                "h4-l61-s06",
+                "h4-l61-s07"
+              ],
+              "variants": [
+                "h4-l61-v01"
+              ]
+            },
+            {
+              "words": [
+                "多样|duo1 yang4",
+                "丰富|feng1 fu4",
+                "游玩|you2 wan2"
+              ],
+              "sentences": [
+                "h4-l61-s08",
+                "h4-l61-s09",
+                "h4-l61-s10",
+                "h4-l61-s11"
+              ],
+              "practice": [
+                "h4-l61-s12",
+                "h4-l61-s13",
+                "h4-l61-s14",
+                "h4-l61-s41"
+              ],
+              "variants": [
+                "h4-l61-v02"
+              ]
+            },
+            {
+              "words": [
+                "美景|mei3 jing3",
+                "云|yun2",
+                "低|di1"
+              ],
+              "sentences": [
+                "h4-l61-s15",
+                "h4-l61-s16",
+                "h4-l61-s17",
+                "h4-l61-s18"
+              ],
+              "practice": [
+                "h4-l61-s19",
+                "h4-l61-s20",
+                "h4-l61-s21",
+                "h4-l61-s42"
+              ],
+              "variants": [
+                "h4-l61-v03"
+              ]
+            },
+            {
+              "words": [
+                "落|luo4",
+                "星星|xing1 xing5"
+              ],
+              "sentences": [
+                "h4-l61-s22",
+                "h4-l61-s23",
+                "h4-l61-s24",
+                "h4-l61-s25"
+              ],
+              "practice": [
+                "h4-l61-s26",
+                "h4-l61-s27",
+                "h4-l61-s28"
+              ],
+              "variants": [
+                "h4-l61-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l61-s29",
+                "h4-l61-s30",
+                "h4-l61-s31"
+              ],
+              "practice": [
+                "h4-l61-s32",
+                "h4-l61-s33",
+                "h4-l61-s34",
+                "h4-l61-s43",
+                "h4-l61-s44"
+              ],
+              "variants": [
+                "h4-l61-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-st14",
+          "title": "Haorans Tee",
+          "goal": "Du liest eine Geschichte und löst neun Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l62",
+          "title": "Wer bezahlt?",
+          "goal": "Du kannst im Restaurant bestellen und bezahlen, über Bargeld, Kleingeld und Kosten sprechen und sagen, dass alles aufgegessen ist.",
+          "scene": "Eines Abends essen alle scharf, und alle drei wollen bezahlen.",
+          "kind": "neu",
+          "words": [
+            "烤|kao3",
+            "辣|la4",
+            "随便|sui2 bian4",
+            "光|guang1",
+            "共|gong4",
+            "结账|jie2 zhang4",
+            "现金|xian4 jin1",
+            "零钱|ling2 qian2",
+            "取|qu3",
+            "存|cun2",
+            "费用|fei4 yong5"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l62-s01",
+            "h4-l62-s02",
+            "h4-l62-s03",
+            "h4-l62-s04",
+            "h4-l62-s08",
+            "h4-l62-s09",
+            "h4-l62-s10",
+            "h4-l62-s11",
+            "h4-l62-s15",
+            "h4-l62-s16",
+            "h4-l62-s17",
+            "h4-l62-s18",
+            "h4-l62-s22",
+            "h4-l62-s23",
+            "h4-l62-s24",
+            "h4-l62-s27",
+            "h4-l62-s28",
+            "h4-l62-s29"
+          ],
+          "practice": [
+            "h4-l62-s05",
+            "h4-l62-s06",
+            "h4-l62-s07",
+            "h4-l62-s41",
+            "h4-l62-s12",
+            "h4-l62-s13",
+            "h4-l62-s14",
+            "h4-l62-s42",
+            "h4-l62-s19",
+            "h4-l62-s20",
+            "h4-l62-s21",
+            "h4-l62-s43",
+            "h4-l62-s25",
+            "h4-l62-s26",
+            "h4-l62-s44",
+            "h4-l62-s30",
+            "h4-l62-s31",
+            "h4-l62-s32",
+            "h4-l62-s45",
+            "h4-l62-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l62-v01",
+            "h4-l62-v02",
+            "h4-l62-v03",
+            "h4-l62-v04"
+          ],
+          "write": [
+            "篇|pian1",
+            "与|yu3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l62-s09",
+              "gap": 1,
+              "wrong": [
+                "共|gong4",
+                "辣|la4"
+              ]
+            },
+            {
+              "s": "h4-l62-s16",
+              "gap": 2,
+              "wrong": [
+                "现金|xian4 jin1",
+                "光|guang1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "烤|kao3",
+                "辣|la4",
+                "随便|sui2 bian4"
+              ],
+              "sentences": [
+                "h4-l62-s01",
+                "h4-l62-s02",
+                "h4-l62-s03",
+                "h4-l62-s04"
+              ],
+              "practice": [
+                "h4-l62-s05",
+                "h4-l62-s06",
+                "h4-l62-s07",
+                "h4-l62-s41"
+              ],
+              "variants": [
+                "h4-l62-v01"
+              ]
+            },
+            {
+              "words": [
+                "光|guang1",
+                "共|gong4",
+                "结账|jie2 zhang4"
+              ],
+              "sentences": [
+                "h4-l62-s08",
+                "h4-l62-s09",
+                "h4-l62-s10",
+                "h4-l62-s11"
+              ],
+              "practice": [
+                "h4-l62-s12",
+                "h4-l62-s13",
+                "h4-l62-s14",
+                "h4-l62-s42"
+              ],
+              "variants": [
+                "h4-l62-v02"
+              ]
+            },
+            {
+              "words": [
+                "现金|xian4 jin1",
+                "零钱|ling2 qian2",
+                "取|qu3",
+                "存|cun2"
+              ],
+              "sentences": [
+                "h4-l62-s15",
+                "h4-l62-s16",
+                "h4-l62-s17",
+                "h4-l62-s18"
+              ],
+              "practice": [
+                "h4-l62-s19",
+                "h4-l62-s20",
+                "h4-l62-s21",
+                "h4-l62-s43"
+              ]
+            },
+            {
+              "words": [
+                "费用|fei4 yong5"
+              ],
+              "sentences": [
+                "h4-l62-s22",
+                "h4-l62-s23",
+                "h4-l62-s24"
+              ],
+              "practice": [
+                "h4-l62-s25",
+                "h4-l62-s26",
+                "h4-l62-s44"
+              ],
+              "variants": [
+                "h4-l62-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l62-s27",
+                "h4-l62-s28",
+                "h4-l62-s29"
+              ],
+              "practice": [
+                "h4-l62-s30",
+                "h4-l62-s31",
+                "h4-l62-s32",
+                "h4-l62-s45",
+                "h4-l62-s46"
+              ],
+              "variants": [
+                "h4-l62-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-tr14",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Im Dorf“, „Auf dem Teeberg“ und „Wer bezahlt?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-l63",
+          "title": "Das Fackelfest",
+          "goal": "Du kannst ein Fest beschreiben, sagen, wie es dir dabei geht, und Richtungen und Weiterleiten mit 转 ausdrücken.",
+          "scene": "Im Dorf wird mit Fackeln gefeiert. Alle tanzen zusammen ums Feuer.",
+          "kind": "neu",
+          "words": [
+            "热闹|re4 nao5",
+            "美|mei3",
+            "葡萄|pu2 tao5",
+            "俩|lia3",
+            "转|zhuan3",
+            "感受|gan3 shou4",
+            "共同|gong4 tong2",
+            "假日|jia4 ri4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h4-l63-s01",
+            "h4-l63-s02",
+            "h4-l63-s03",
+            "h4-l63-s04",
+            "h4-l63-s08",
+            "h4-l63-s09",
+            "h4-l63-s10",
+            "h4-l63-s11",
+            "h4-l63-s15",
+            "h4-l63-s16",
+            "h4-l63-s17",
+            "h4-l63-s18",
+            "h4-l63-s22",
+            "h4-l63-s23",
+            "h4-l63-s24"
+          ],
+          "practice": [
+            "h4-l63-s05",
+            "h4-l63-s06",
+            "h4-l63-s07",
+            "h4-l63-s41",
+            "h4-l63-s12",
+            "h4-l63-s13",
+            "h4-l63-s14",
+            "h4-l63-s42",
+            "h4-l63-s19",
+            "h4-l63-s20",
+            "h4-l63-s21",
+            "h4-l63-s43",
+            "h4-l63-s25",
+            "h4-l63-s26",
+            "h4-l63-s27",
+            "h4-l63-s28",
+            "h4-l63-s29",
+            "h4-l63-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h4-l63-v01",
+            "h4-l63-v02",
+            "h4-l63-v03",
+            "h4-l63-v04"
+          ],
+          "write": [
+            "并且|bing4 qie3"
+          ],
+          "drills": [
+            {
+              "s": "h4-l63-s01",
+              "gap": 7,
+              "wrong": [
+                "葡萄|pu2 tao5",
+                "美|mei3"
+              ]
+            },
+            {
+              "s": "h4-l63-s17",
+              "gap": 8,
+              "wrong": [
+                "假日|jia4 ri4",
+                "热闹|re4 nao5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "热闹|re4 nao5",
+                "美|mei3",
+                "葡萄|pu2 tao5"
+              ],
+              "sentences": [
+                "h4-l63-s01",
+                "h4-l63-s02",
+                "h4-l63-s03",
+                "h4-l63-s04"
+              ],
+              "practice": [
+                "h4-l63-s05",
+                "h4-l63-s06",
+                "h4-l63-s07",
+                "h4-l63-s41"
+              ],
+              "variants": [
+                "h4-l63-v01"
+              ]
+            },
+            {
+              "words": [
+                "俩|lia3",
+                "转|zhuan3"
+              ],
+              "sentences": [
+                "h4-l63-s08",
+                "h4-l63-s09",
+                "h4-l63-s10",
+                "h4-l63-s11"
+              ],
+              "practice": [
+                "h4-l63-s12",
+                "h4-l63-s13",
+                "h4-l63-s14",
+                "h4-l63-s42"
+              ],
+              "variants": [
+                "h4-l63-v02"
+              ]
+            },
+            {
+              "words": [
+                "感受|gan3 shou4",
+                "共同|gong4 tong2",
+                "假日|jia4 ri4"
+              ],
+              "sentences": [
+                "h4-l63-s15",
+                "h4-l63-s16",
+                "h4-l63-s17",
+                "h4-l63-s18"
+              ],
+              "practice": [
+                "h4-l63-s19",
+                "h4-l63-s20",
+                "h4-l63-s21",
+                "h4-l63-s43"
+              ],
+              "variants": [
+                "h4-l63-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h4-l63-s22",
+                "h4-l63-s23",
+                "h4-l63-s24"
+              ],
+              "practice": [
+                "h4-l63-s25",
+                "h4-l63-s26",
+                "h4-l63-s27",
+                "h4-l63-s28",
+                "h4-l63-s29",
+                "h4-l63-s44"
+              ],
+              "variants": [
+                "h4-l63-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-pc14",
+          "title": "Nach rechts",
+          "goal": "Du hörst, wie Xinyi und Haoran vom Fackelfest erzählen, und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "h4-t14",
+          "title": "Test: Fackelfest im Dorf",
+          "goal": "Du zeigst, dass du über ein Dorf, die Berge, das Bezahlen und ein Fest sprechen und Sätze mit 连 … 都 bilden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h4-l60-s02",
+            "h4-l60-s09",
+            "h4-l60-s11",
+            "h4-l60-s15",
+            "h4-l60-s23",
+            "h4-l60-s29",
+            "h4-l60-s30",
+            "h4-l60-s35",
+            "h4-l61-s02",
+            "h4-l61-s04",
+            "h4-l61-s09",
+            "h4-l61-s15",
+            "h4-l61-s17",
+            "h4-l61-s22",
+            "h4-l61-s29",
+            "h4-l62-s03",
+            "h4-l62-s08",
+            "h4-l62-s10",
+            "h4-l62-s16",
+            "h4-l62-s17",
+            "h4-l62-s22",
+            "h4-l62-s28",
+            "h4-l63-s01",
+            "h4-l63-s04",
+            "h4-l63-s09",
+            "h4-l63-s10",
+            "h4-l63-s15",
+            "h4-l63-s17",
+            "h4-l63-s22",
+            "h4-l63-s23"
+          ],
+          "write": [
+            "因此|yin1 ci3",
+            "忽然|hu1 ran2",
+            "观众|guan1 zhong4",
+            "文章|wen2 zhang1",
+            "篇|pian1",
+            "与|yu3",
+            "并且|bing4 qie3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h4-l60-s02",
+                "h4-l60-s09",
+                "h4-l60-s11",
+                "h4-l60-s15",
+                "h4-l60-s23",
+                "h4-l60-s29",
+                "h4-l60-s30",
+                "h4-l60-s35"
+              ]
+            },
+            {
+              "review": [
+                "h4-l61-s02",
+                "h4-l61-s04",
+                "h4-l61-s09",
+                "h4-l61-s15",
+                "h4-l61-s17",
+                "h4-l61-s22",
+                "h4-l61-s29",
+                "h4-l62-s03"
+              ]
+            },
+            {
+              "review": [
+                "h4-l62-s08",
+                "h4-l62-s10",
+                "h4-l62-s16",
+                "h4-l62-s17",
+                "h4-l62-s22",
+                "h4-l62-s28",
+                "h4-l63-s01",
+                "h4-l63-s04"
+              ]
+            },
+            {
+              "review": [
+                "h4-l63-s09",
+                "h4-l63-s10",
+                "h4-l63-s15",
+                "h4-l63-s17",
+                "h4-l63-s22",
+                "h4-l63-s23"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h4-st14-zeichen",
+          "after": "h4-st14"
+        },
+        {
+          "id": "h4-u14-zeichen",
+          "after": "h4-pc14"
+        }
+      ]
     }
   ]
 }

@@ -3361,6 +3361,68 @@
         "by": "Claude",
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "h4-g360",
+      "level": 4,
+      "ref": "HSK-Lehrplan 2025, Stufe 4: Nr. 319",
+      "title": "Nicht einmal: 连 … 都 …，更 …",
+      "summary": "连 … 都/也 … heißt „sogar, selbst … (nicht)“: 连导游都走得很慢 (lián dǎoyóu dōu zǒu de hěn màn)。 Sogar die Reiseführerin geht langsam. Mit 更 folgt oft ein zweiter Teil, „und erst recht …“: 奶奶连普通话都不会说，更不会写汉字了。",
+      "explain": [
+        "连 steht vor dem Wort, das man hervorhebt, 都 oder 也 vor dem Verb: 连一个字也不认识. Hervorgehoben wird das, wovon man es am wenigsten erwartet.",
+        "Oft steht eine Verneinung dabei: 连水都没喝 „nicht einmal Wasser getrunken“. Mit 一 + Zählwort klingt es besonders stark: 连一句普通话都不会说.",
+        "Der zweite Teil mit 更 sagt: Wenn schon das nicht geht, dann das andere erst recht nicht. Am Ende steht oft 了."
+      ],
+      "patterns": [
+        {
+          "form": "连 + Wort + 都 / 也 + Verb …",
+          "de": "sogar …, nicht einmal …"
+        },
+        {
+          "form": "连 A 都 / 也 …，更 + B …",
+          "de": "nicht einmal A …, erst recht nicht B"
+        }
+      ],
+      "examples": [
+        "h4-l60-s29",
+        "h4-l60-s30",
+        "h4-l60-s31",
+        "h4-l60-s32"
+      ],
+      "pitfalls": [
+        "都 oder 也 gehört dazu: 连导游都不知道, nicht nur 连导游不知道.",
+        "连 steht direkt vor dem hervorgehobenen Wort: 他连饭都不吃, nicht 他饭连都不吃."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "h4-g361",
+      "level": 4,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Völker in China",
+      "summary": "In China gibt es 56 anerkannte Völker (民族). Die Han sind die große Mehrheit, gut 91 Prozent; die anderen 55 heißen 少数民族 (shǎoshù mínzú) „Minderheiten“. Zusammen sind das über 125 Millionen Menschen (Volkszählung 2020).",
+      "explain": [
+        "Viele Minderheiten leben im Süden, Westen und Norden des Landes, besonders viele in der Provinz Yunnan. Viele haben eine eigene Sprache, manche auch eine eigene Schrift, etwa die Yi (彝族 Yízú), die Tibeter und die Uiguren. Hochchinesisch (普通话) lernen alle in der Schule; ältere Menschen auf dem Land sprechen es oft kaum.",
+        "Jedes Volk hat eigene Feste. Das Fackelfest (火把节 huǒbǎjié) der Yi feiert man am 24. Tag des sechsten Mondmonats, also im Juli oder August: Im Dorf brennen große Fackeln, junge Leute singen und tanzen darum herum. Auch Bai, Naxi und Lahu feiern es. Seit 2006 steht es auf Chinas Liste des immateriellen Kulturerbes."
+      ],
+      "patterns": [
+        {
+          "form": "少数民族 (shǎoshù mínzú)",
+          "de": "ethnische Minderheit(en)"
+        },
+        {
+          "form": "火把节 (huǒbǎjié)",
+          "de": "Fackelfest"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
     }
   ]
 }

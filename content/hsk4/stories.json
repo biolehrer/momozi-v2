@@ -7057,6 +7057,540 @@
       }
     },
     {
+      "id": "h4-st14",
+      "title": "Haorans Tee",
+      "scene": "Auf dem Teeberg will Haoran zum ersten Mal selbst Tee pflücken.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h4-st14-01",
+          "zh": "第二天早上，云很低，叔叔和奶奶带大家去山上摘茶叶。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "云|yun2",
+            "很|hen3",
+            "低|di1",
+            "叔叔|shu1 shu5",
+            "和|he2",
+            "奶奶|nai3 nai5",
+            "带|dai4",
+            "大家|da4 jia1",
+            "去|qu4",
+            "山|shan1",
+            "上|shang4",
+            "摘|zhai1",
+            "茶叶|cha2 ye4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , yun2/hen3/di1 , shu1 shu5/he2/nai3 nai5/dai4/da4 jia1/qu4/shan1/shang5/zhai1/cha2 ye4 .",
+          "de": "Am nächsten Morgen hängen die Wolken tief, und der Vater und die Großmutter nehmen alle mit auf den Berg zum Teepflücken.",
+          "lit": "Am nächsten Morgen sind die Wolken sehr niedrig, der Onkel und die Großmutter bringen alle auf den Berg, Teeblätter pflücken."
+        },
+        {
+          "id": "h4-st14-02",
+          "zh": "奶奶摘茶叶已经摘了六十年了，摘得又快又好。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "摘|zhai1",
+            "茶叶|cha2 ye4",
+            "已经|yi3 jing1",
+            "摘|zhai1",
+            "了|le5",
+            "六|liu4",
+            "十|shi2",
+            "年|nian2",
+            "了|le5",
+            "摘|zhai1",
+            "得|de5",
+            "又|you4",
+            "快|kuai4",
+            "又|you4",
+            "好|hao3"
+          ],
+          "spoken": "nai3 nai5/zhai1/cha2 ye4/yi3 jing1/zhai1/le5/liu4/shi2/nian2/le5 , zhai1/de5/you4/kuai4/you4/hao3 .",
+          "de": "Die Großmutter pflückt seit sechzig Jahren Tee, schnell und sorgfältig.",
+          "lit": "Die Großmutter pflückt Teeblätter schon sechzig Jahre lang, sie pflückt schnell und gut."
+        },
+        {
+          "id": "h4-st14-03",
+          "zh": "浩然看了一会儿，觉得这件事很容易，也开始摘。",
+          "words": [
+            "浩然|hao4 ran2",
+            "看|kan4",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "很|hen3",
+            "容易|rong2 yi4",
+            "也|ye3",
+            "开始|kai1 shi3",
+            "摘|zhai1"
+          ],
+          "spoken": "hao4 ran2/kan4/le5/yi2 hui4 r5 , jue2 de5/zhe4/jian4/shi4/hen3/rong2 yi4 , ye3/kai1 shi3/zhai1 .",
+          "de": "Haoran schaut eine Weile zu, findet, dass es ganz leicht ist, und fängt auch an.",
+          "lit": "Haoran hat eine Weile geschaut, findet diese Sache sehr leicht und beginnt auch zu pflücken."
+        },
+        {
+          "id": "h4-st14-04",
+          "para": true,
+          "zh": "他摘得很认真，一个小时就摘满了一大包。",
+          "words": [
+            "他|ta1",
+            "摘|zhai1",
+            "得|de5",
+            "很|hen3",
+            "认真|ren4 zhen1",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "就|jiu4",
+            "摘|zhai1",
+            "满|man3",
+            "了|le5",
+            "一|yi1",
+            "大|da4",
+            "包|bao1"
+          ],
+          "spoken": "ta1/zhai1/de5/hen3/ren4 zhen1 , yi2/ge5/xiao3 shi2/jiu4/zhai1/man3/le5/yi2/da4/bao1 .",
+          "de": "Er pflückt sehr gewissenhaft und hat in einer Stunde eine große Tüte voll.",
+          "lit": "Er pflückt sehr gewissenhaft, in einer Stunde hat er eine große Tüte voll gepflückt."
+        },
+        {
+          "id": "h4-st14-05",
+          "zh": "可是奶奶看了看他的茶叶，就笑了。",
+          "words": [
+            "可是|ke3 shi4",
+            "奶奶|nai3 nai5",
+            "看了看|kan4 le5 kan4",
+            "他|ta1",
+            "的|de5",
+            "茶叶|cha2 ye4",
+            "就|jiu4",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/nai3 nai5/kan4 le5 kan4/ta1/de5/cha2 ye4 , jiu4/xiao4/le5 .",
+          "de": "Doch die Großmutter wirft einen Blick auf seine Blätter und lacht.",
+          "lit": "Aber die Großmutter hat sich seine Teeblätter angesehen und gelacht."
+        },
+        {
+          "id": "h4-st14-06",
+          "zh": "导游告诉他，好茶只摘上面新的叶子，他摘的都是老叶子。",
+          "words": [
+            "导游|dao3 you2",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "好|hao3",
+            "茶|cha2",
+            "只|zhi3",
+            "摘|zhai1",
+            "上面|shang4 mian4",
+            "新|xin1",
+            "的|de5",
+            "叶子|ye4 zi5",
+            "他|ta1",
+            "摘|zhai1",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "老|lao3",
+            "叶子|ye4 zi5"
+          ],
+          "spoken": "dao3 you2/gao4 su5/ta1 , hao3/cha2/zhi3/zhai1/shang4 mian5/xin1/de5/ye4 zi5 , ta1/zhai1/de5/dou1/shi4/lao3/ye4 zi5 .",
+          "de": "Die Reiseführerin erklärt ihm, dass man für guten Tee nur die neuen Blätter oben pflückt; er hat lauter alte erwischt.",
+          "lit": "Die Reiseführerin sagt ihm, für guten Tee pflückt man nur die neuen Blätter oben, was er gepflückt hat, sind alles alte Blätter."
+        },
+        {
+          "id": "h4-st14-07",
+          "zh": "浩然有点儿不好意思，可是他说，自己摘的茶叶，要自己喝。",
+          "words": [
+            "浩然|hao4 ran2",
+            "有点儿|you3 dian3 r5",
+            "不好意思|bu4 hao3 yi4 si5",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "摘|zhai1",
+            "的|de5",
+            "茶叶|cha2 ye4",
+            "要|yao4",
+            "自己|zi4 ji3",
+            "喝|he1"
+          ],
+          "spoken": "hao4 ran2/you2 dian3 r5/bu4 hao3 yi4 si5 , ke3 shi4/ta1/shuo1 , zi4 ji3/zhai1/de5/cha2 ye4 , yao4/zi4 ji3/he1 .",
+          "de": "Haoran ist das etwas peinlich, aber er sagt, den Tee, den er selbst gepflückt hat, will er auch selbst trinken.",
+          "lit": "Haoran ist etwas verlegen, aber er sagt, die selbst gepflückten Teeblätter will er selbst trinken."
+        },
+        {
+          "id": "h4-st14-08",
+          "para": true,
+          "zh": "晚上，奶奶真的用浩然的茶叶给他做了茶。",
+          "words": [
+            "晚上|wan3 shang5",
+            "奶奶|nai3 nai5",
+            "真|zhen1",
+            "的|de5",
+            "用|yong4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "茶叶|cha2 ye4",
+            "给|gei3",
+            "他|ta1",
+            "做|zuo4",
+            "了|le5",
+            "茶|cha2"
+          ],
+          "spoken": "wan3 shang5 , nai3 nai5/zhen1/de5/yong4/hao4 ran2/de5/cha2 ye4/gei3/ta1/zuo4/le5/cha2 .",
+          "de": "Am Abend macht die Großmutter ihm tatsächlich Tee aus seinen Blättern.",
+          "lit": "Abends hat die Großmutter ihm wirklich mit Haorans Teeblättern Tee gemacht."
+        },
+        {
+          "id": "h4-st14-09",
+          "zh": "茶很苦，大家喝了一口，就都不喝了。",
+          "words": [
+            "茶|cha2",
+            "很|hen3",
+            "苦|ku3",
+            "大家|da4 jia1",
+            "喝|he1",
+            "了|le5",
+            "一|yi1",
+            "口|kou3",
+            "就|jiu4",
+            "都|dou1",
+            "不|bu4",
+            "喝|he1",
+            "了|le5"
+          ],
+          "spoken": "cha2/hen2/ku3 , da4 jia1/he1/le5/yi4/kou3 , jiu4/dou1/bu4/he1/le5 .",
+          "de": "Der Tee ist sehr bitter; alle trinken einen Schluck und hören dann auf.",
+          "lit": "Der Tee ist sehr bitter, alle haben einen Schluck getrunken und trinken dann nicht mehr."
+        },
+        {
+          "id": "h4-st14-10",
+          "zh": "连欣怡都说，这是她喝过的最苦的茶。",
+          "words": [
+            "连|lian2",
+            "欣怡|xin1 yi2",
+            "都|dou1",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "她|ta1",
+            "喝|he1",
+            "过|guo5",
+            "的|de5",
+            "最|zui4",
+            "苦|ku3",
+            "的|de5",
+            "茶|cha2"
+          ],
+          "spoken": "lian2/xin1 yi2/dou1/shuo1 , zhe4/shi4/ta1/he1/guo5/de5/zui4/ku3/de5/cha2 .",
+          "de": "Sogar Xinyi sagt, das ist der bitterste Tee, den sie je getrunken hat.",
+          "lit": "Sogar Xinyi sagt, das ist der bitterste Tee, den sie getrunken hat."
+        },
+        {
+          "id": "h4-st14-11",
+          "zh": "浩然却什么也没说，一口一口地把茶都喝完了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "却|que4",
+            "什么|shen2 me5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1",
+            "一|yi1",
+            "口|kou3",
+            "一|yi1",
+            "口|kou3",
+            "地|de5",
+            "把|ba3",
+            "茶|cha2",
+            "都|dou1",
+            "喝|he1",
+            "完|wan2",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/que4/shen2 me5/ye3/mei2/shuo1 , yi4/kou3/yi4/kou3/de5/ba3/cha2/dou1/he1/wan2/le5 .",
+          "de": "Haoran dagegen sagt kein Wort und trinkt den Tee Schluck für Schluck aus.",
+          "lit": "Haoran hingegen hat nichts gesagt und den Tee Schluck für Schluck ganz ausgetrunken."
+        },
+        {
+          "id": "h4-st14-12",
+          "zh": "喝完以后，他告诉大家，这是他喝过的最好的茶，因为是他自己摘的。",
+          "words": [
+            "喝|he1",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "这|zhe4",
+            "是|shi4",
+            "他|ta1",
+            "喝|he1",
+            "过|guo5",
+            "的|de5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "茶|cha2",
+            "因为|yin1 wei4",
+            "是|shi4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "摘|zhai1",
+            "的|de5"
+          ],
+          "spoken": "he1/wan2/yi3 hou4 , ta1/gao4 su5/da4 jia1 , zhe4/shi4/ta1/he1/guo5/de5/zui4 hao3/de5/cha2 , yin1 wei4/shi4/ta1/zi4 ji3/zhai1/de5 .",
+          "de": "Danach erklärt er allen, das sei der beste Tee, den er je getrunken habe, weil er ihn selbst gepflückt hat.",
+          "lit": "Nach dem Austrinken sagt er allen, das ist der beste Tee, den er getrunken hat, weil er ihn selbst gepflückt hat."
+        },
+        {
+          "id": "h4-st14-13",
+          "para": true,
+          "zh": "第二天早上，奶奶送给浩然一小包新茶叶。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "奶奶|nai3 nai5",
+            "送|song4",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "小|xiao3",
+            "包|bao1",
+            "新|xin1",
+            "茶叶|cha2 ye4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , nai3 nai5/song4/gei3/hao4 ran2/yi4/xiao3/bao1/xin1/cha2 ye4 .",
+          "de": "Am nächsten Morgen schenkt die Großmutter Haoran ein kleines Päckchen frischen Tee.",
+          "lit": "Am nächsten Morgen schenkt die Großmutter Haoran ein kleines Paket neue Teeblätter."
+        },
+        {
+          "id": "h4-st14-14",
+          "zh": "他摘的那一大包老叶子，奶奶也还给了他。",
+          "words": [
+            "他|ta1",
+            "摘|zhai1",
+            "的|de5",
+            "那|na4",
+            "一|yi1",
+            "大|da4",
+            "包|bao1",
+            "老|lao3",
+            "叶子|ye4 zi5",
+            "奶奶|nai3 nai5",
+            "也|ye3",
+            "还|huan2",
+            "给|gei3",
+            "了|le5",
+            "他|ta1"
+          ],
+          "spoken": "ta1/zhai1/de5/na4/yi2/da4/bao1/lao3/ye4 zi5 , nai3 nai5/ye3/huan2/gei3/le5/ta1 .",
+          "de": "Und die große Tüte mit den alten Blättern, die er gepflückt hat, gibt sie ihm auch zurück.",
+          "lit": "Die große Tüte alter Blätter, die er gepflückt hat, hat die Großmutter ihm auch zurückgegeben."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange pflückt die Großmutter schon Tee?",
+          "options": [
+            "seit sechzig Jahren",
+            "seit sechs Jahren",
+            "seit einem Jahr"
+          ],
+          "answer": 0,
+          "at": "h4-st14-02"
+        },
+        {
+          "q": "Was hat Haoran falsch gemacht?",
+          "options": [
+            "Er hat nur alte Blätter gepflückt.",
+            "Er hat zu wenig gepflückt.",
+            "Er hat die Tüte verloren."
+          ],
+          "answer": 0,
+          "at": "h4-st14-06"
+        },
+        {
+          "type": "gap",
+          "line": "h4-st14-04",
+          "gap": 4,
+          "wrong": [
+            "低|di1",
+            "多样|duo1 yang4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h4-st14-09",
+          "q": {
+            "id": "h4-st14-q1",
+            "zh": "浩然的茶怎么样？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "茶|cha2",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "hao4 ran2/de5/cha2/zen3 me5 yang4 ?",
+            "de": "Wie ist Haorans Tee?"
+          },
+          "options": [
+            {
+              "id": "h4-st14-q1a",
+              "zh": "很苦。",
+              "words": [
+                "很|hen3",
+                "苦|ku3"
+              ],
+              "spoken": "hen2/ku3 .",
+              "de": "Sehr bitter."
+            },
+            {
+              "id": "h4-st14-q1b",
+              "zh": "很甜。",
+              "words": [
+                "很|hen3",
+                "甜|tian2"
+              ],
+              "spoken": "hen3/tian2 .",
+              "de": "Sehr süß."
+            },
+            {
+              "id": "h4-st14-q1c",
+              "zh": "很香。",
+              "words": [
+                "很|hen3",
+                "香|xiang1"
+              ],
+              "spoken": "hen3/xiang1 .",
+              "de": "Sehr aromatisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Haoran mit seinem Tee?",
+          "options": [
+            "Er trinkt ihn ganz aus.",
+            "Er schüttet ihn weg.",
+            "Er gibt ihn Xinyi."
+          ],
+          "answer": 0,
+          "at": "h4-st14-11"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h4-st14-08",
+            "h4-st14-09",
+            "h4-st14-10"
+          ]
+        },
+        {
+          "q": "Warum ist es für Haoran der beste Tee?",
+          "options": [
+            "Weil er ihn selbst gepflückt hat.",
+            "Weil er süß ist.",
+            "Weil die Großmutter ihn gemacht hat."
+          ],
+          "answer": 0,
+          "at": "h4-st14-12"
+        },
+        {
+          "type": "zh",
+          "from": "h4-st14-13",
+          "at": "h4-st14-14",
+          "q": {
+            "id": "h4-st14-q2",
+            "zh": "奶奶第二天给了浩然什么？",
+            "words": [
+              "奶奶|nai3 nai5",
+              "第|di4",
+              "二|er4",
+              "天|tian1",
+              "给|gei3",
+              "了|le5",
+              "浩然|hao4 ran2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "nai3 nai5/di4/er4/tian1/gei3/le5/hao4 ran2/shen2 me5 ?",
+            "de": "Was gibt die Großmutter Haoran am nächsten Morgen?"
+          },
+          "options": [
+            {
+              "id": "h4-st14-q2a",
+              "zh": "一小包新茶叶和他摘的老叶子。",
+              "words": [
+                "一|yi1",
+                "小|xiao3",
+                "包|bao1",
+                "新|xin1",
+                "茶叶|cha2 ye4",
+                "和|he2",
+                "他|ta1",
+                "摘|zhai1",
+                "的|de5",
+                "老|lao3",
+                "叶子|ye4 zi5"
+              ],
+              "spoken": "yi4/xiao3/bao1/xin1/cha2 ye4/he2/ta1/zhai1/de5/lao3/ye4 zi5 .",
+              "de": "Ein Päckchen frischen Tee und seine alten Blätter."
+            },
+            {
+              "id": "h4-st14-q2b",
+              "zh": "一大包包子。",
+              "words": [
+                "一|yi1",
+                "大|da4",
+                "包|bao1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "yi2/da4/bao1/bao1 zi5 .",
+              "de": "Eine große Tüte Baozi."
+            },
+            {
+              "id": "h4-st14-q2c",
+              "zh": "一张火把节的照片。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "火把|huo3 ba3",
+                "节|jie2",
+                "的|de5",
+                "照片|zhao4 pian4"
+              ],
+              "spoken": "yi4/zhang1/huo2 ba3/jie2/de5/zhao4 pian4 .",
+              "de": "Ein Foto vom Fackelfest."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "茶叶|cha2 ye4",
+            "摘|zhai1",
+            "认真|ren4 zhen1",
+            "容易|rong2 yi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-20"
+      }
+    },
+    {
       "id": "h4-st21",
       "title": "Deutsch gesucht",
       "scene": "Haoran schickt Lena eine Stellenanzeige seiner Firma.",

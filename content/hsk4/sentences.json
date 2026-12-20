@@ -42384,7 +42384,7 @@
         "山|shan1",
         "里|li3"
       ],
-      "spoken": "hao4 ran2/xiang3/qu4/kan4/hai3 , xin1 yi2/que4/xiang3/qu4/shan1/li3 .",
+      "spoken": "hao4 ran2/xiang3/qu4/kan4/hai3 , xin1 yi2/que4/xiang3/qu4/shan1/li5 .",
       "de": "Haoran will ans Meer, Xinyi dagegen in die Berge.",
       "lit": "Haoran will das Meer sehen gehen, Xinyi aber will in die Berge."
     },
@@ -42755,7 +42755,7 @@
         "的|de5",
         "公路|gong1 lu4"
       ],
-      "spoken": "xia4/le5/gao1 su4 , da4 ba1/kai1/shang4/le5/yi4/tiao2/shan1/li3/de5/gong1 lu4 .",
+      "spoken": "xia4/le5/gao1 su4 , da4 ba1/kai1/shang4/le5/yi4/tiao2/shan1/li5/de5/gong1 lu4 .",
       "de": "Nach der Autobahn fährt der Bus auf eine Landstraße in den Bergen.",
       "lit": "Von der Autobahn heruntergekommen, ist der Reisebus auf eine Landstraße in den Bergen gefahren."
     },
@@ -42794,7 +42794,7 @@
         "很|hen3",
         "慢|man4"
       ],
-      "spoken": "shan1/li3/de5/dao4 lu4/bu4/hao2/zou3 , si1 ji1/kai1/de5/hen3/man4 .",
+      "spoken": "shan1/li5/de5/dao4 lu4/bu4/hao2/zou3 , si1 ji1/kai1/de5/hen3/man4 .",
       "de": "Die Straßen in den Bergen sind schwierig, der Fahrer fährt sehr langsam.",
       "lit": "Die Straßen in den Bergen sind nicht gut zu gehen, der Fahrer fährt sehr langsam."
     },
@@ -44234,7 +44234,7 @@
         "的|de5",
         "风景|feng1 jing3"
       ],
-      "spoken": "wo3/zui4/xi3 huan5/shan1/li3/de5/feng1 jing3 .",
+      "spoken": "wo3/zui4/xi3 huan5/shan1/li5/de5/feng1 jing3 .",
       "de": "Am liebsten mag ich die Landschaft in den Bergen."
     },
     {
@@ -44850,6 +44850,3227 @@
       "de": "Das Wasser des Flusses ist tief und sauber.",
       "lit": "Das Flusswasser ist sehr tief und auch sehr sauber.",
       "of": "h4-l59-s22"
+    },
+    {
+      "id": "h4-l60-s01",
+      "zh": "导游的家在山里的一个小村里。",
+      "words": [
+        "导游|dao3 you2",
+        "的|de5",
+        "家|jia1",
+        "在|zai4",
+        "山|shan1",
+        "里|li3",
+        "的|de5",
+        "一|yi1",
+        "个|ge4",
+        "小|xiao3",
+        "村|cun1",
+        "里|li3"
+      ],
+      "spoken": "dao3 you2/de5/jia1/zai4/shan1/li5/de5/yi2/ge5/xiao3/cun1/li5 .",
+      "de": "Die Reiseführerin ist in einem kleinen Dorf in den Bergen zu Hause.",
+      "lit": "Das Zuhause der Reiseführerin ist in einem kleinen Dorf in den Bergen."
+    },
+    {
+      "id": "h4-l60-s02",
+      "zh": "她请丽娜他们去她家住几天。",
+      "words": [
+        "她|ta1",
+        "请|qing3",
+        "丽娜|li4 na4",
+        "他们|ta1 men5",
+        "去|qu4",
+        "她|ta1",
+        "家|jia1",
+        "住|zhu4",
+        "几|ji3",
+        "天|tian1"
+      ],
+      "spoken": "ta1/qing3/li4 na4/ta1 men5/qu4/ta1/jia1/zhu4/ji3/tian1 .",
+      "de": "Sie lädt Lena und die anderen ein, ein paar Tage bei ihr zu wohnen.",
+      "lit": "Sie bittet Lena und die anderen, ein paar Tage bei ihr zu Hause zu wohnen."
+    },
+    {
+      "id": "h4-l60-s03",
+      "zh": "农村的生活跟北京很不一样。",
+      "words": [
+        "农村|nong2 cun1",
+        "的|de5",
+        "生活|sheng1 huo2",
+        "跟|gen1",
+        "北京|bei3 jing1",
+        "很|hen3",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "nong2 cun1/de5/sheng1 huo2/gen1/bei3 jing1/hen3/bu4/yi2 yang4 .",
+      "de": "Das Leben auf dem Land ist ganz anders als in Peking.",
+      "lit": "Das Leben auf dem Land ist mit Peking sehr nicht gleich."
+    },
+    {
+      "id": "h4-l60-s04",
+      "zh": "每年夏天，各地的游客都来这儿玩。",
+      "words": [
+        "每|mei3",
+        "年|nian2",
+        "夏天|xia4 tian1",
+        "各地|ge4 di4",
+        "的|de5",
+        "游客|you2 ke4",
+        "都|dou1",
+        "来|lai2",
+        "这儿|zhe4 r5",
+        "玩|wan2"
+      ],
+      "spoken": "mei3/nian2/xia4 tian1 , ge4 di4/de5/you2 ke4/dou1/lai2/zhe4 r5/wan2 .",
+      "de": "Jeden Sommer kommen Touristen von überall her, um hier Urlaub zu machen.",
+      "lit": "Jedes Jahr im Sommer kommen Touristen aus allen Gegenden hierher zum Spielen."
+    },
+    {
+      "id": "h4-l60-s05",
+      "zh": "这个村很小，可是很漂亮。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "村|cun1",
+        "很|hen3",
+        "小|xiao3",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "zhe4/ge5/cun1/hen2/xiao3 , ke3 shi4/hen3/piao4 liang5 .",
+      "de": "Das Dorf ist klein, aber sehr schön."
+    },
+    {
+      "id": "h4-l60-s06",
+      "zh": "中国各地的菜都不一样。",
+      "words": [
+        "中国|zhong1 guo2",
+        "各地|ge4 di4",
+        "的|de5",
+        "菜|cai4",
+        "都|dou1",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "zhong1 guo2/ge4 di4/de5/cai4/dou1/bu4/yi2 yang4 .",
+      "de": "In jeder Gegend Chinas isst man anders.",
+      "lit": "Die Gerichte aller Gegenden Chinas sind alle verschieden."
+    },
+    {
+      "id": "h4-l60-s07",
+      "zh": "导游在城市里工作，她的家人都在农村。",
+      "words": [
+        "导游|dao3 you2",
+        "在|zai4",
+        "城市|cheng2 shi4",
+        "里|li3",
+        "工作|gong1 zuo4",
+        "她|ta1",
+        "的|de5",
+        "家人|jia1 ren2",
+        "都|dou1",
+        "在|zai4",
+        "农村|nong2 cun1"
+      ],
+      "spoken": "dao3 you2/zai4/cheng2 shi4/li5/gong1 zuo4 , ta1/de5/jia1 ren2/dou1/zai4/nong2 cun1 .",
+      "de": "Die Reiseführerin arbeitet in der Stadt, ihre ganze Familie lebt auf dem Land.",
+      "lit": "Die Reiseführerin arbeitet in der Stadt, ihre Familienangehörigen sind alle auf dem Land."
+    },
+    {
+      "id": "h4-l60-s41",
+      "zh": "浩然觉得，农村的空气比城市好。",
+      "words": [
+        "浩然|hao4 ran2",
+        "觉得|jue2 de5",
+        "农村|nong2 cun1",
+        "的|de5",
+        "空气|kong1 qi4",
+        "比|bi3",
+        "城市|cheng2 shi4",
+        "好|hao3"
+      ],
+      "spoken": "hao4 ran2/jue2 de5 , nong2 cun1/de5/kong1 qi4/bi3/cheng2 shi4/hao3 .",
+      "de": "Haoran findet, auf dem Land ist die Luft besser als in der Stadt.",
+      "lit": "Haoran findet, die Luft auf dem Land ist besser als in der Stadt."
+    },
+    {
+      "id": "h4-l60-v01",
+      "zh": "她请丽娜他们去她家住三天。",
+      "words": [
+        "她|ta1",
+        "请|qing3",
+        "丽娜|li4 na4",
+        "他们|ta1 men5",
+        "去|qu4",
+        "她|ta1",
+        "家|jia1",
+        "住|zhu4",
+        "三|san1",
+        "天|tian1"
+      ],
+      "spoken": "ta1/qing3/li4 na4/ta1 men5/qu4/ta1/jia1/zhu4/san1/tian1 .",
+      "de": "Sie lädt Lena und die anderen ein, drei Tage bei ihr zu wohnen.",
+      "lit": "Sie bittet Lena und die anderen, drei Tage bei ihr zu Hause zu wohnen.",
+      "of": "h4-l60-s02"
+    },
+    {
+      "id": "h4-l60-s08",
+      "zh": "村里的人都是彝族。",
+      "words": [
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "都|dou1",
+        "是|shi4",
+        "彝族|yi2 zu2"
+      ],
+      "spoken": "cun1/li5/de5/ren2/dou1/shi4/yi2 zu2 .",
+      "de": "Die Leute im Dorf sind alle Yi."
+    },
+    {
+      "id": "h4-l60-s09",
+      "zh": "彝族是中国的一个少数民族。",
+      "words": [
+        "彝族|yi2 zu2",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "一|yi1",
+        "个|ge4",
+        "少数|shao3 shu4",
+        "民族|min2 zu2"
+      ],
+      "spoken": "yi2 zu2/shi4/zhong1 guo2/de5/yi2/ge5/shao3 shu4/min2 zu2 .",
+      "de": "Die Yi sind eine Minderheit in China.",
+      "lit": "Die Yi sind ein Minderheitenvolk Chinas."
+    },
+    {
+      "id": "h4-l60-s10",
+      "zh": "导游说，云南的少数民族特别多。",
+      "words": [
+        "导游|dao3 you2",
+        "说|shuo1",
+        "云南|yun2 nan2",
+        "的|de5",
+        "少数|shao3 shu4",
+        "民族|min2 zu2",
+        "特别|te4 bie2",
+        "多|duo1"
+      ],
+      "spoken": "dao3 you2/shuo1 , yun2 nan2/de5/shao3 shu4/min2 zu2/te4 bie2/duo1 .",
+      "de": "Die Reiseführerin sagt, in Yunnan gibt es besonders viele Minderheiten.",
+      "lit": "Die Reiseführerin sagt, Yunnans Minderheitenvölker sind besonders viele."
+    },
+    {
+      "id": "h4-l60-s11",
+      "zh": "村里的年轻人多数都去城市工作了。",
+      "words": [
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "年轻|nian2 qing1",
+        "人|ren2",
+        "多数|duo1 shu4",
+        "都|dou1",
+        "去|qu4",
+        "城市|cheng2 shi4",
+        "工作|gong1 zuo4",
+        "了|le5"
+      ],
+      "spoken": "cun1/li5/de5/nian2 qing1/ren2/duo1 shu4/dou1/qu4/cheng2 shi4/gong1 zuo4/le5 .",
+      "de": "Die meisten jungen Leute aus dem Dorf arbeiten inzwischen in der Stadt.",
+      "lit": "Die jungen Leute im Dorf sind mehrheitlich in die Stadt arbeiten gegangen."
+    },
+    {
+      "id": "h4-l60-s12",
+      "zh": "中国有五十六个民族。",
+      "words": [
+        "中国|zhong1 guo2",
+        "有|you3",
+        "五|wu3",
+        "十|shi2",
+        "六|liu4",
+        "个|ge4",
+        "民族|min2 zu2"
+      ],
+      "spoken": "zhong1 guo2/you2/wu3/shi2/liu4/ge5/min2 zu2 .",
+      "de": "In China gibt es 56 Völker.",
+      "lit": "China hat sechsundfünfzig Völker."
+    },
+    {
+      "id": "h4-l60-s13",
+      "zh": "这次来的游客，多数是外国人。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "来|lai2",
+        "的|de5",
+        "游客|you2 ke4",
+        "多数|duo1 shu4",
+        "是|shi4",
+        "外国|wai4 guo2",
+        "人|ren2"
+      ],
+      "spoken": "zhe4/ci4/lai2/de5/you2 ke4 , duo1 shu4/shi4/wai4 guo2/ren2 .",
+      "de": "Die Touristen, die diesmal kommen, sind meistens Ausländer.",
+      "lit": "Von den Touristen, die diesmal kommen, sind die meisten Ausländer."
+    },
+    {
+      "id": "h4-l60-s14",
+      "zh": "同意的人是少数。",
+      "words": [
+        "同意|tong2 yi4",
+        "的|de5",
+        "人|ren2",
+        "是|shi4",
+        "少数|shao3 shu4"
+      ],
+      "spoken": "tong2 yi4/de5/ren2/shi4/shao3 shu4 .",
+      "de": "Nur wenige sind einverstanden.",
+      "lit": "Die Leute, die einverstanden sind, sind eine Minderheit."
+    },
+    {
+      "id": "h4-l60-s15",
+      "zh": "导游的奶奶不会说普通话。",
+      "words": [
+        "导游|dao3 you2",
+        "的|de5",
+        "奶奶|nai3 nai5",
+        "不|bu4",
+        "会|hui4",
+        "说|shuo1",
+        "普通话|pu3 tong1 hua4"
+      ],
+      "spoken": "dao3 you2/de5/nai3 nai5/bu2/hui4/shuo1/pu3 tong1 hua4 .",
+      "de": "Die Großmutter der Reiseführerin spricht kein Hochchinesisch.",
+      "lit": "Die Großmutter der Reiseführerin kann kein Hochchinesisch sprechen."
+    },
+    {
+      "id": "h4-l60-s16",
+      "zh": "奶奶说的是彝族的语言。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "说|shuo1",
+        "的|de5",
+        "是|shi4",
+        "彝族|yi2 zu2",
+        "的|de5",
+        "语言|yu3 yan2"
+      ],
+      "spoken": "nai3 nai5/shuo1/de5/shi4/yi2 zu2/de5/yu3 yan2 .",
+      "de": "Die Großmutter spricht die Sprache der Yi.",
+      "lit": "Was die Großmutter spricht, ist die Sprache der Yi."
+    },
+    {
+      "id": "h4-l60-s17",
+      "zh": "彝族有自己的文字。",
+      "words": [
+        "彝族|yi2 zu2",
+        "有|you3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "文字|wen2 zi4"
+      ],
+      "spoken": "yi2 zu2/you3/zi4 ji3/de5/wen2 zi4 .",
+      "de": "Die Yi haben eine eigene Schrift."
+    },
+    {
+      "id": "h4-l60-s18",
+      "zh": "在日常生活中，村里的年轻人也说普通话。",
+      "words": [
+        "在|zai4",
+        "日常|ri4 chang2",
+        "生活|sheng1 huo2",
+        "中|zhong1",
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "年轻|nian2 qing1",
+        "人|ren2",
+        "也|ye3",
+        "说|shuo1",
+        "普通话|pu3 tong1 hua4"
+      ],
+      "spoken": "zai4/ri4 chang2/sheng1 huo2/zhong1 , cun1/li5/de5/nian2 qing1/ren2/ye3/shuo1/pu3 tong1 hua4 .",
+      "de": "Im Alltag sprechen die jungen Leute im Dorf auch Hochchinesisch.",
+      "lit": "Im alltäglichen Leben sprechen die jungen Leute im Dorf auch Hochchinesisch."
+    },
+    {
+      "id": "h4-l60-s19",
+      "zh": "导游的普通话说得很好。",
+      "words": [
+        "导游|dao3 you2",
+        "的|de5",
+        "普通话|pu3 tong1 hua4",
+        "说|shuo1",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "dao3 you2/de5/pu3 tong1 hua4/shuo1/de5/hen2/hao3 .",
+      "de": "Die Reiseführerin spricht sehr gut Hochchinesisch.",
+      "lit": "Das Hochchinesisch der Reiseführerin wird sehr gut gesprochen."
+    },
+    {
+      "id": "h4-l60-s20",
+      "zh": "日常的汉语，丽娜都听得懂。",
+      "words": [
+        "日常|ri4 chang2",
+        "的|de5",
+        "汉语|han4 yu3",
+        "丽娜|li4 na4",
+        "都|dou1",
+        "听|ting1",
+        "得|de5",
+        "懂|dong3"
+      ],
+      "spoken": "ri4 chang2/de5/han4 yu3 , li4 na4/dou1/ting1/de5/dong3 .",
+      "de": "Alltagschinesisch versteht Lena problemlos.",
+      "lit": "Das alltägliche Chinesisch versteht Lena alles."
+    },
+    {
+      "id": "h4-l60-s21",
+      "zh": "这些字是什么文字？",
+      "words": [
+        "这|zhe4",
+        "些|xie1",
+        "字|zi4",
+        "是|shi4",
+        "什么|shen2 me5",
+        "文字|wen2 zi4"
+      ],
+      "spoken": "zhe4/xie1/zi4/shi4/shen2 me5/wen2 zi4 ?",
+      "de": "Was für eine Schrift ist das?",
+      "lit": "Was für eine Schrift sind diese Zeichen?"
+    },
+    {
+      "id": "h4-l60-s42",
+      "zh": "导游会写彝族的文字，也会写汉字。",
+      "words": [
+        "导游|dao3 you2",
+        "会|hui4",
+        "写|xie3",
+        "彝族|yi2 zu2",
+        "的|de5",
+        "文字|wen2 zi4",
+        "也|ye3",
+        "会|hui4",
+        "写|xie3",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "dao3 you2/hui4/xie3/yi2 zu2/de5/wen2 zi4 , ye3/hui4/xie3/han4 zi4 .",
+      "de": "Die Reiseführerin kann die Schrift der Yi schreiben und auch chinesische Schriftzeichen."
+    },
+    {
+      "id": "h4-l60-v03",
+      "zh": "导游的爷爷不会说普通话。",
+      "words": [
+        "导游|dao3 you2",
+        "的|de5",
+        "爷爷|ye2 ye5",
+        "不|bu4",
+        "会|hui4",
+        "说|shuo1",
+        "普通话|pu3 tong1 hua4"
+      ],
+      "spoken": "dao3 you2/de5/ye2 ye5/bu2/hui4/shuo1/pu3 tong1 hua4 .",
+      "de": "Der Großvater der Reiseführerin spricht kein Hochchinesisch.",
+      "lit": "Der Großvater der Reiseführerin kann kein Hochchinesisch sprechen.",
+      "of": "h4-l60-s15"
+    },
+    {
+      "id": "h4-l60-s22",
+      "zh": "彝族的这个节日叫作火把节。",
+      "words": [
+        "彝族|yi2 zu2",
+        "的|de5",
+        "这|zhe4",
+        "个|ge4",
+        "节日|jie2 ri4",
+        "叫作|jiao4 zuo4",
+        "火把|huo3 ba3",
+        "节|jie2"
+      ],
+      "spoken": "yi2 zu2/de5/zhe4/ge5/jie2 ri4/jiao4 zuo4/huo2 ba3/jie2 .",
+      "de": "Dieses Fest der Yi heißt Fackelfest.",
+      "lit": "Dieses Fest der Yi wird Fackelfest genannt."
+    },
+    {
+      "id": "h4-l60-s23",
+      "zh": "到别人家里，要尊重别人的习惯。",
+      "words": [
+        "到|dao4",
+        "别人|bie2 ren2",
+        "家|jia1",
+        "里|li3",
+        "要|yao4",
+        "尊重|zun1 zhong4",
+        "别人|bie2 ren2",
+        "的|de5",
+        "习惯|xi2 guan4"
+      ],
+      "spoken": "dao4/bie2 ren2/jia1/li5 , yao4/zun1 zhong4/bie2 ren2/de5/xi2 guan4 .",
+      "de": "Wenn man bei anderen zu Gast ist, soll man ihre Gewohnheiten achten.",
+      "lit": "Wenn man zu anderen nach Hause kommt, muss man die Gewohnheiten der anderen respektieren."
+    },
+    {
+      "id": "h4-l60-s24",
+      "zh": "火把节就要到了，村里的人都在准备。",
+      "words": [
+        "火把|huo3 ba3",
+        "节|jie2",
+        "就|jiu4",
+        "要|yao4",
+        "到|dao4",
+        "了|le5",
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "都|dou1",
+        "在|zai4",
+        "准备|zhun3 bei4"
+      ],
+      "spoken": "huo2 ba3/jie2/jiu4/yao4/dao4/le5 , cun1/li5/de5/ren2/dou1/zai4/zhun3 bei4 .",
+      "de": "Das Fackelfest steht kurz bevor, alle im Dorf bereiten sich vor.",
+      "lit": "Das Fackelfest kommt bald, die Leute im Dorf bereiten alle vor."
+    },
+    {
+      "id": "h4-l60-s25",
+      "zh": "浩然问：这个村叫作什么？",
+      "words": [
+        "浩然|hao4 ran2",
+        "问|wen4",
+        "这|zhe4",
+        "个|ge4",
+        "村|cun1",
+        "叫作|jiao4 zuo4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "hao4 ran2/wen4 : zhe4/ge5/cun1/jiao4 zuo4/shen2 me5 ?",
+      "de": "Haoran fragt: Wie heißt dieses Dorf?"
+    },
+    {
+      "id": "h4-l60-s26",
+      "zh": "我们要尊重每个民族的文化。",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "尊重|zun1 zhong4",
+        "每|mei3",
+        "个|ge4",
+        "民族|min2 zu2",
+        "的|de5",
+        "文化|wen2 hua4"
+      ],
+      "spoken": "wo3 men5/yao4/zun1 zhong4/mei3/ge5/min2 zu2/de5/wen2 hua4 .",
+      "de": "Wir sollen die Kultur jedes Volkes achten.",
+      "lit": "Wir müssen die Kultur jedes Volkes respektieren."
+    },
+    {
+      "id": "h4-l60-s27",
+      "zh": "欣怡很尊重奶奶，先请她吃。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "尊重|zun1 zhong4",
+        "奶奶|nai3 nai5",
+        "先|xian1",
+        "请|qing3",
+        "她|ta1",
+        "吃|chi1"
+      ],
+      "spoken": "xin1 yi2/hen3/zun1 zhong4/nai3 nai5 , xian1/qing3/ta1/chi1 .",
+      "de": "Xinyi begegnet der Großmutter mit Respekt und lässt sie zuerst essen.",
+      "lit": "Xinyi respektiert die Großmutter sehr und bittet sie zuerst zu essen."
+    },
+    {
+      "id": "h4-l60-s28",
+      "zh": "火把节是彝族最重要的节日之一。",
+      "words": [
+        "火把|huo3 ba3",
+        "节|jie2",
+        "是|shi4",
+        "彝族|yi2 zu2",
+        "最|zui4",
+        "重要|zhong4 yao4",
+        "的|de5",
+        "节日|jie2 ri4",
+        "之|zhi1",
+        "一|yi1"
+      ],
+      "spoken": "huo2 ba3/jie2/shi4/yi2 zu2/zui4/zhong4 yao4/de5/jie2 ri4/zhi1/yi1 .",
+      "de": "Das Fackelfest ist eines der wichtigsten Feste der Yi."
+    },
+    {
+      "id": "h4-l60-s43",
+      "zh": "火把节的时候，各地的游客都来看。",
+      "words": [
+        "火把|huo3 ba3",
+        "节|jie2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "各地|ge4 di4",
+        "的|de5",
+        "游客|you2 ke4",
+        "都|dou1",
+        "来|lai2",
+        "看|kan4"
+      ],
+      "spoken": "huo2 ba3/jie2/de5/shi2 hou5 , ge4 di4/de5/you2 ke4/dou1/lai2/kan4 .",
+      "de": "Zum Fackelfest kommen Touristen von überall her, um zuzuschauen.",
+      "lit": "Zur Zeit des Fackelfests kommen Touristen aus allen Gegenden zum Schauen."
+    },
+    {
+      "id": "h4-l60-v04",
+      "zh": "欣怡问：这个村叫作什么？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "问|wen4",
+        "这|zhe4",
+        "个|ge4",
+        "村|cun1",
+        "叫作|jiao4 zuo4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "xin1 yi2/wen4 : zhe4/ge5/cun1/jiao4 zuo4/shen2 me5 ?",
+      "de": "Xinyi fragt: Wie heißt dieses Dorf?",
+      "of": "h4-l60-s25"
+    },
+    {
+      "id": "h4-l60-v02",
+      "zh": "村里的年轻人多数都去城市上大学了。",
+      "words": [
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "年轻|nian2 qing1",
+        "人|ren2",
+        "多数|duo1 shu4",
+        "都|dou1",
+        "去|qu4",
+        "城市|cheng2 shi4",
+        "上|shang4",
+        "大学|da4 xue2",
+        "了|le5"
+      ],
+      "spoken": "cun1/li5/de5/nian2 qing1/ren2/duo1 shu4/dou1/qu4/cheng2 shi4/shang5/da4 xue2/le5 .",
+      "de": "Die meisten jungen Leute aus dem Dorf studieren inzwischen in der Stadt.",
+      "lit": "Die jungen Leute im Dorf sind mehrheitlich in die Stadt an die Universität gegangen.",
+      "of": "h4-l60-s11"
+    },
+    {
+      "id": "h4-l60-s29",
+      "zh": "奶奶连一句普通话都不会说，更不会写汉字了。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "连|lian2",
+        "一|yi1",
+        "句|ju4",
+        "普通话|pu3 tong1 hua4",
+        "都|dou1",
+        "不|bu4",
+        "会|hui4",
+        "说|shuo1",
+        "更|geng4",
+        "不|bu4",
+        "会|hui4",
+        "写|xie3",
+        "汉字|han4 zi4",
+        "了|le5"
+      ],
+      "spoken": "nai3 nai5/lian2/yi2/ju4/pu3 tong1 hua4/dou1/bu2/hui4/shuo1 , geng4/bu2/hui4/xie3/han4 zi4/le5 .",
+      "de": "Die Großmutter spricht nicht einmal einen Satz Hochchinesisch, und Schriftzeichen schreiben kann sie erst recht nicht.",
+      "lit": "Die Großmutter kann nicht einmal einen Satz Hochchinesisch sprechen, noch weniger kann sie chinesische Zeichen schreiben."
+    },
+    {
+      "id": "h4-l60-s30",
+      "zh": "山路很难走，连导游都走得很慢，浩然就更慢了。",
+      "words": [
+        "山|shan1",
+        "路|lu4",
+        "很|hen3",
+        "难|nan2",
+        "走|zou3",
+        "连|lian2",
+        "导游|dao3 you2",
+        "都|dou1",
+        "走|zou3",
+        "得|de5",
+        "很|hen3",
+        "慢|man4",
+        "浩然|hao4 ran2",
+        "就|jiu4",
+        "更|geng4",
+        "慢|man4",
+        "了|le5"
+      ],
+      "spoken": "shan1/lu4/hen3/nan2/zou3 , lian2/dao3 you2/dou1/zou3/de5/hen3/man4 , hao4 ran2/jiu4/geng4/man4/le5 .",
+      "de": "Der Bergweg ist schwer zu gehen; sogar die Reiseführerin geht langsam, und Haoran erst recht.",
+      "lit": "Der Bergweg ist schwer zu gehen, sogar die Reiseführerin geht sehr langsam, Haoran ist dann noch langsamer."
+    },
+    {
+      "id": "h4-l60-s31",
+      "zh": "浩然连一个彝族的字也不认识。",
+      "words": [
+        "浩然|hao4 ran2",
+        "连|lian2",
+        "一|yi1",
+        "个|ge4",
+        "彝族|yi2 zu2",
+        "的|de5",
+        "字|zi4",
+        "也|ye3",
+        "不|bu4",
+        "认识|ren4 shi5"
+      ],
+      "spoken": "hao4 ran2/lian2/yi2/ge5/yi2 zu2/de5/zi4/ye3/bu2/ren4 shi5 .",
+      "de": "Haoran kann nicht ein einziges Zeichen der Yi lesen.",
+      "lit": "Haoran kennt nicht einmal ein Zeichen der Yi."
+    },
+    {
+      "id": "h4-l60-s32",
+      "zh": "丽娜累得连饭都不想吃了。",
+      "words": [
+        "丽娜|li4 na4",
+        "累|lei4",
+        "得|de5",
+        "连|lian2",
+        "饭|fan4",
+        "都|dou1",
+        "不|bu4",
+        "想|xiang3",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/lei4/de5/lian2/fan4/dou1/bu4/xiang3/chi1/le5 .",
+      "de": "Lena ist so müde, dass sie nicht einmal mehr essen will.",
+      "lit": "Lena ist so müde, dass sie sogar nicht mehr essen will."
+    },
+    {
+      "id": "h4-l60-s33",
+      "zh": "他忙得连喝水的时间都没有。",
+      "words": [
+        "他|ta1",
+        "忙|mang2",
+        "得|de5",
+        "连|lian2",
+        "喝|he1",
+        "水|shui3",
+        "的|de5",
+        "时间|shi2 jian1",
+        "都|dou1",
+        "没有|mei2 you3"
+      ],
+      "spoken": "ta1/mang2/de5/lian2/he1/shui3/de5/shi2 jian1/dou1/mei2 you3 .",
+      "de": "Er ist so beschäftigt, dass er nicht einmal Zeit hat, Wasser zu trinken."
+    },
+    {
+      "id": "h4-l60-s34",
+      "zh": "这件事连小孩儿都知道。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "连|lian2",
+        "小孩儿|xiao3 hai2 r5",
+        "都|dou1",
+        "知道|zhi1 dao4"
+      ],
+      "spoken": "zhe4/jian4/shi4/lian2/xiao3 hai2 r5/dou1/zhi1 dao4 .",
+      "de": "Das weiß sogar ein Kind.",
+      "lit": "Diese Sache weiß sogar ein Kind."
+    },
+    {
+      "id": "h4-l60-s35",
+      "zh": "奶奶和丽娜一问一答，导游在中间翻译。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "和|he2",
+        "丽娜|li4 na4",
+        "一|yi1",
+        "问|wen4",
+        "一|yi1",
+        "答|da2",
+        "导游|dao3 you2",
+        "在|zai4",
+        "中间|zhong1 jian1",
+        "翻译|fan1 yi4"
+      ],
+      "spoken": "nai3 nai5/he2/li4 na4/yi2/wen4/yi4/da2 , dao3 you2/zai4/zhong1 jian1/fan1 yi4 .",
+      "de": "Die Großmutter und Lena fragen und antworten abwechselnd, die Reiseführerin übersetzt dazwischen.",
+      "lit": "Die Großmutter und Lena fragen und antworten, die Reiseführerin übersetzt in der Mitte."
+    },
+    {
+      "id": "h4-l60-s36",
+      "zh": "奶奶每天不是在院子里干活儿，就是去山上看茶。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "每|mei3",
+        "天|tian1",
+        "不|bu4",
+        "是|shi4",
+        "在|zai4",
+        "院子|yuan4 zi5",
+        "里|li3",
+        "干活儿|gan4 huo2 r5",
+        "就|jiu4",
+        "是|shi4",
+        "去|qu4",
+        "山|shan1",
+        "上|shang4",
+        "看|kan4",
+        "茶|cha2"
+      ],
+      "spoken": "nai3 nai5/mei3/tian1/bu2/shi4/zai4/yuan4 zi5/li5/gan4 huo2 r5 , jiu4/shi4/qu4/shan1/shang5/kan4/cha2 .",
+      "de": "Die Großmutter arbeitet jeden Tag entweder im Hof oder geht auf den Berg, um nach dem Tee zu sehen.",
+      "lit": "Die Großmutter ist jeden Tag entweder im Hof bei der Arbeit oder geht auf den Berg den Tee ansehen.",
+      "alt": [
+        "每天奶奶不是在院子里干活儿，就是去山上看茶。"
+      ]
+    },
+    {
+      "id": "h4-l60-s37",
+      "zh": "等太阳下山了，村里就安静了。",
+      "words": [
+        "等|deng3",
+        "太阳|tai4 yang2",
+        "下|xia4",
+        "山|shan1",
+        "了|le5",
+        "村|cun1",
+        "里|li3",
+        "就|jiu4",
+        "安静|an1 jing4",
+        "了|le5"
+      ],
+      "spoken": "deng3/tai4 yang2/xia4/shan1/le5 , cun1/li5/jiu4/an1 jing4/le5 .",
+      "de": "Sobald die Sonne untergegangen ist, wird es still im Dorf.",
+      "lit": "Wenn die Sonne den Berg hinuntergegangen ist, ist das Dorf dann still."
+    },
+    {
+      "id": "h4-l60-s38",
+      "zh": "导游自小就会说两种语言。",
+      "words": [
+        "导游|dao3 you2",
+        "自|zi4",
+        "小|xiao3",
+        "就|jiu4",
+        "会|hui4",
+        "说|shuo1",
+        "两|liang3",
+        "种|zhong3",
+        "语言|yu3 yan2"
+      ],
+      "spoken": "dao3 you2/zi4/xiao3/jiu4/hui4/shuo1/liang2/zhong2/yu3 yan2 .",
+      "de": "Die Reiseführerin spricht seit ihrer Kindheit zwei Sprachen.",
+      "lit": "Die Reiseführerin kann seit klein auf zwei Sprachen sprechen."
+    },
+    {
+      "id": "h4-l60-s39",
+      "zh": "因此，她的普通话和彝族的语言都很好。",
+      "words": [
+        "因此|yin1 ci3",
+        "她|ta1",
+        "的|de5",
+        "普通话|pu3 tong1 hua4",
+        "和|he2",
+        "彝族|yi2 zu2",
+        "的|de5",
+        "语言|yu3 yan2",
+        "都|dou1",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "yin1 ci3 , ta1/de5/pu3 tong1 hua4/he2/yi2 zu2/de5/yu3 yan2/dou1/hen2/hao3 .",
+      "de": "Deshalb spricht sie Hochchinesisch und die Sprache der Yi gleich gut.",
+      "lit": "Deshalb sind ihr Hochchinesisch und ihre Yi-Sprache beide sehr gut."
+    },
+    {
+      "id": "h4-l60-s40",
+      "zh": "晚上，阿姨做了很多菜欢迎他们。",
+      "words": [
+        "晚上|wan3 shang5",
+        "阿姨|a1 yi2",
+        "做|zuo4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "菜|cai4",
+        "欢迎|huan1 ying2",
+        "他们|ta1 men5"
+      ],
+      "spoken": "wan3 shang5 , a1 yi2/zuo4/le5/hen3/duo1/cai4/huan1 ying2/ta1 men5 .",
+      "de": "Am Abend kocht ihre Mutter viele Gerichte, um sie willkommen zu heißen.",
+      "lit": "Abends hat die Tante viele Gerichte gemacht, um sie willkommen zu heißen."
+    },
+    {
+      "id": "h4-l60-s44",
+      "zh": "在日常生活中，奶奶每天都喝茶。",
+      "words": [
+        "在|zai4",
+        "日常|ri4 chang2",
+        "生活|sheng1 huo2",
+        "中|zhong1",
+        "奶奶|nai3 nai5",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "zai4/ri4 chang2/sheng1 huo2/zhong1 , nai3 nai5/mei3/tian1/dou1/he1/cha2 .",
+      "de": "Im Alltag trinkt die Großmutter jeden Tag Tee.",
+      "lit": "Im alltäglichen Leben trinkt die Großmutter jeden Tag Tee.",
+      "alt": [
+        "在日常生活中，每天奶奶都喝茶。"
+      ]
+    },
+    {
+      "id": "h4-l60-s45",
+      "zh": "这种茶，彝族的语言里叫作什么？",
+      "words": [
+        "这|zhe4",
+        "种|zhong3",
+        "茶|cha2",
+        "彝族|yi2 zu2",
+        "的|de5",
+        "语言|yu3 yan2",
+        "里|li3",
+        "叫作|jiao4 zuo4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "zhe4/zhong3/cha2 , yi2 zu2/de5/yu3 yan2/li3/jiao4 zuo4/shen2 me5 ?",
+      "de": "Wie heißt dieser Tee in der Sprache der Yi?",
+      "lit": "Diese Teesorte, wie wird sie in der Sprache der Yi genannt?"
+    },
+    {
+      "id": "h4-l60-v05",
+      "zh": "等太阳下山了，院子里就安静了。",
+      "words": [
+        "等|deng3",
+        "太阳|tai4 yang2",
+        "下|xia4",
+        "山|shan1",
+        "了|le5",
+        "院子|yuan4 zi5",
+        "里|li3",
+        "就|jiu4",
+        "安静|an1 jing4",
+        "了|le5"
+      ],
+      "spoken": "deng3/tai4 yang2/xia4/shan1/le5 , yuan4 zi5/li5/jiu4/an1 jing4/le5 .",
+      "de": "Sobald die Sonne untergegangen ist, wird es still im Hof.",
+      "lit": "Wenn die Sonne den Berg hinuntergegangen ist, ist der Hof dann still.",
+      "of": "h4-l60-s37"
+    },
+    {
+      "id": "h4-l61-s01",
+      "zh": "早上，叔叔带他们去山上看茶。",
+      "words": [
+        "早上|zao3 shang5",
+        "叔叔|shu1 shu5",
+        "带|dai4",
+        "他们|ta1 men5",
+        "去|qu4",
+        "山|shan1",
+        "上|shang4",
+        "看|kan4",
+        "茶|cha2"
+      ],
+      "spoken": "zao3 shang5 , shu1 shu5/dai4/ta1 men5/qu4/shan1/shang5/kan4/cha2 .",
+      "de": "Am Morgen nimmt der Vater sie mit auf den Berg zu den Teefeldern.",
+      "lit": "Morgens bringt der Onkel sie auf den Berg, den Tee anzusehen."
+    },
+    {
+      "id": "h4-l61-s02",
+      "zh": "奶奶摘茶叶已经摘了六十年了。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "摘|zhai1",
+        "茶叶|cha2 ye4",
+        "已经|yi3 jing1",
+        "摘|zhai1",
+        "了|le5",
+        "六|liu4",
+        "十|shi2",
+        "年|nian2",
+        "了|le5"
+      ],
+      "spoken": "nai3 nai5/zhai1/cha2 ye4/yi3 jing1/zhai1/le5/liu4/shi2/nian2/le5 .",
+      "de": "Die Großmutter pflückt schon seit sechzig Jahren Tee.",
+      "lit": "Die Großmutter pflückt Teeblätter schon sechzig Jahre lang."
+    },
+    {
+      "id": "h4-l61-s03",
+      "zh": "浩然也想摘，可是他摘的都是老叶子。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "想|xiang3",
+        "摘|zhai1",
+        "可是|ke3 shi4",
+        "他|ta1",
+        "摘|zhai1",
+        "的|de5",
+        "都|dou1",
+        "是|shi4",
+        "老|lao3",
+        "叶子|ye4 zi5"
+      ],
+      "spoken": "hao4 ran2/ye2/xiang3/zhai1 , ke3 shi4/ta1/zhai1/de5/dou1/shi4/lao3/ye4 zi5 .",
+      "de": "Haoran will auch pflücken, aber er erwischt nur alte Blätter.",
+      "lit": "Haoran will auch pflücken, aber was er pflückt, sind alles alte Blätter."
+    },
+    {
+      "id": "h4-l61-s04",
+      "zh": "喝完茶，杯子底还有一些茶叶。",
+      "words": [
+        "喝|he1",
+        "完|wan2",
+        "茶|cha2",
+        "杯子|bei1 zi5",
+        "底|di3",
+        "还|hai2",
+        "有|you3",
+        "一些|yi4 xie1",
+        "茶叶|cha2 ye4"
+      ],
+      "spoken": "he1/wan2/cha2 , bei1 zi5/di3/hai2/you3/yi4 xie1/cha2 ye4 .",
+      "de": "Als sie ausgetrunken haben, liegen am Boden der Tasse noch ein paar Teeblätter.",
+      "lit": "Nachdem sie den Tee ausgetrunken haben, gibt es am Tassenboden noch einige Teeblätter."
+    },
+    {
+      "id": "h4-l61-s05",
+      "zh": "他们家的茶叶都是自己种的。",
+      "words": [
+        "他们|ta1 men5",
+        "家|jia1",
+        "的|de5",
+        "茶叶|cha2 ye4",
+        "都|dou1",
+        "是|shi4",
+        "自己|zi4 ji3",
+        "种|zhong4",
+        "的|de5"
+      ],
+      "spoken": "ta1 men5/jia1/de5/cha2 ye4/dou1/shi4/zi4 ji3/zhong4/de5 .",
+      "de": "Den Tee der Familie bauen sie alle selbst an.",
+      "lit": "Die Teeblätter ihrer Familie sind alle selbst angebaut."
+    },
+    {
+      "id": "h4-l61-s06",
+      "zh": "到了月底，叔叔要把茶叶卖给城市里的茶店。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "月|yue4",
+        "底|di3",
+        "叔叔|shu1 shu5",
+        "要|yao4",
+        "把|ba3",
+        "茶叶|cha2 ye4",
+        "卖|mai4",
+        "给|gei3",
+        "城市|cheng2 shi4",
+        "里|li3",
+        "的|de5",
+        "茶|cha2",
+        "店|dian4"
+      ],
+      "spoken": "dao4/le5/yue4/di3 , shu1 shu5/yao4/ba3/cha2 ye4/mai4/gei3/cheng2 shi4/li5/de5/cha2/dian4 .",
+      "de": "Am Monatsende verkauft der Vater die Teeblätter an Teeläden in der Stadt.",
+      "lit": "Wenn das Monatsende kommt, will der Onkel die Teeblätter an Teegeschäfte in der Stadt verkaufen."
+    },
+    {
+      "id": "h4-l61-s07",
+      "zh": "欣怡想买两斤茶叶，寄给丽娜的妈妈。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "买|mai3",
+        "两|liang3",
+        "斤|jin1",
+        "茶叶|cha2 ye4",
+        "寄|ji4",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "的|de5",
+        "妈妈|ma1 ma5"
+      ],
+      "spoken": "xin1 yi2/xiang2/mai2/liang3/jin1/cha2 ye4 , ji4/gei3/li4 na4/de5/ma1 ma5 .",
+      "de": "Xinyi will zwei Jin Tee kaufen und an Lenas Mutter schicken.",
+      "lit": "Xinyi will zwei Jin Teeblätter kaufen und sie Lenas Mutter schicken."
+    },
+    {
+      "id": "h4-l61-v01",
+      "zh": "喝完茶，杯子底还有很多茶叶。",
+      "words": [
+        "喝|he1",
+        "完|wan2",
+        "茶|cha2",
+        "杯子|bei1 zi5",
+        "底|di3",
+        "还|hai2",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "茶叶|cha2 ye4"
+      ],
+      "spoken": "he1/wan2/cha2 , bei1 zi5/di3/hai2/you2/hen3/duo1/cha2 ye4 .",
+      "de": "Als sie ausgetrunken haben, liegen am Boden der Tasse noch viele Teeblätter.",
+      "lit": "Nachdem sie den Tee ausgetrunken haben, gibt es am Tassenboden noch viele Teeblätter.",
+      "of": "h4-l61-s04"
+    },
+    {
+      "id": "h4-l61-s08",
+      "zh": "山上的茶很多样，有绿茶，也有红茶。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "的|de5",
+        "茶|cha2",
+        "很|hen3",
+        "多样|duo1 yang4",
+        "有|you3",
+        "绿茶|lv4 cha2",
+        "也|ye3",
+        "有|you3",
+        "红茶|hong2 cha2"
+      ],
+      "spoken": "shan1/shang5/de5/cha2/hen3/duo1 yang4 , you3/lv4 cha2 , ye2/you3/hong2 cha2 .",
+      "de": "Am Berg wächst Tee aller Art, grüner Tee und auch Schwarztee.",
+      "lit": "Der Tee auf dem Berg ist vielfältig, es gibt grünen Tee und auch Schwarztee."
+    },
+    {
+      "id": "h4-l61-s09",
+      "zh": "阿姨说，这几年村里的生活越来越丰富了。",
+      "words": [
+        "阿姨|a1 yi2",
+        "说|shuo1",
+        "这|zhe4",
+        "几|ji3",
+        "年|nian2",
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "生活|sheng1 huo2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "丰富|feng1 fu4",
+        "了|le5"
+      ],
+      "spoken": "a1 yi2/shuo1 , zhe4/ji3/nian2/cun1/li5/de5/sheng1 huo2/yue4/lai2/yue4/feng1 fu4/le5 .",
+      "de": "Die Mutter sagt, das Leben im Dorf ist in den letzten Jahren immer reicher geworden.",
+      "lit": "Die Tante sagt, in diesen paar Jahren ist das Leben im Dorf immer reichhaltiger geworden."
+    },
+    {
+      "id": "h4-l61-s10",
+      "zh": "很多游客白天在山里游玩，晚上住在村里。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "游客|you2 ke4",
+        "白天|bai2 tian1",
+        "在|zai4",
+        "山|shan1",
+        "里|li3",
+        "游玩|you2 wan2",
+        "晚上|wan3 shang5",
+        "住|zhu4",
+        "在|zai4",
+        "村|cun1",
+        "里|li3"
+      ],
+      "spoken": "hen3/duo1/you2 ke4/bai2 tian1/zai4/shan1/li5/you2 wan2 , wan3 shang5/zhu4/zai4/cun1/li5 .",
+      "de": "Viele Touristen sind tagsüber in den Bergen unterwegs und übernachten im Dorf.",
+      "lit": "Viele Touristen vergnügen sich tagsüber in den Bergen und wohnen abends im Dorf."
+    },
+    {
+      "id": "h4-l61-s11",
+      "zh": "阿姨做的早饭很丰富。",
+      "words": [
+        "阿姨|a1 yi2",
+        "做|zuo4",
+        "的|de5",
+        "早饭|zao3 fan4",
+        "很|hen3",
+        "丰富|feng1 fu4"
+      ],
+      "spoken": "a1 yi2/zuo4/de5/zao3 fan4/hen3/feng1 fu4 .",
+      "de": "Das Frühstück, das die Mutter macht, ist sehr reichhaltig.",
+      "lit": "Das Frühstück, das die Tante macht, ist sehr reichhaltig."
+    },
+    {
+      "id": "h4-l61-s12",
+      "zh": "云南的民族文化很多样。",
+      "words": [
+        "云南|yun2 nan2",
+        "的|de5",
+        "民族|min2 zu2",
+        "文化|wen2 hua4",
+        "很|hen3",
+        "多样|duo1 yang4"
+      ],
+      "spoken": "yun2 nan2/de5/min2 zu2/wen2 hua4/hen3/duo1 yang4 .",
+      "de": "Die Kulturen der Völker in Yunnan sind sehr vielfältig.",
+      "lit": "Yunnans Volkskultur ist sehr vielfältig."
+    },
+    {
+      "id": "h4-l61-s13",
+      "zh": "来云南游玩的人越来越多。",
+      "words": [
+        "来|lai2",
+        "云南|yun2 nan2",
+        "游玩|you2 wan2",
+        "的|de5",
+        "人|ren2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1"
+      ],
+      "spoken": "lai2/yun2 nan2/you2 wan2/de5/ren2/yue4/lai2/yue4/duo1 .",
+      "de": "Immer mehr Leute machen Urlaub in Yunnan.",
+      "lit": "Die Leute, die nach Yunnan kommen, um sich zu vergnügen, werden immer mehr."
+    },
+    {
+      "id": "h4-l61-s14",
+      "zh": "这次旅行让浩然的经验丰富了很多。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "旅行|lv3 xing2",
+        "让|rang4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "经验|jing1 yan4",
+        "丰富|feng1 fu4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zhe4/ci4/lv3 xing2/rang4/hao4 ran2/de5/jing1 yan4/feng1 fu4/le5/hen3/duo1 .",
+      "de": "Durch diese Reise hat Haoran viel Erfahrung gesammelt.",
+      "lit": "Diese Reise hat Haorans Erfahrung um vieles bereichert."
+    },
+    {
+      "id": "h4-l61-s41",
+      "zh": "阿姨做的早饭很丰富，也很多样。",
+      "words": [
+        "阿姨|a1 yi2",
+        "做|zuo4",
+        "的|de5",
+        "早饭|zao3 fan4",
+        "很|hen3",
+        "丰富|feng1 fu4",
+        "也|ye3",
+        "很|hen3",
+        "多样|duo1 yang4"
+      ],
+      "spoken": "a1 yi2/zuo4/de5/zao3 fan4/hen3/feng1 fu4 , ye2/hen3/duo1 yang4 .",
+      "de": "Das Frühstück der Mutter ist reichhaltig und abwechslungsreich.",
+      "lit": "Das Frühstück, das die Tante macht, ist sehr reichhaltig und auch vielfältig."
+    },
+    {
+      "id": "h4-l61-v02",
+      "zh": "很多游客白天在江上游玩，晚上住在村里。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "游客|you2 ke4",
+        "白天|bai2 tian1",
+        "在|zai4",
+        "江|jiang1",
+        "上|shang4",
+        "游玩|you2 wan2",
+        "晚上|wan3 shang5",
+        "住|zhu4",
+        "在|zai4",
+        "村|cun1",
+        "里|li3"
+      ],
+      "spoken": "hen3/duo1/you2 ke4/bai2 tian1/zai4/jiang1/shang5/you2 wan2 , wan3 shang5/zhu4/zai4/cun1/li5 .",
+      "de": "Viele Touristen sind tagsüber auf dem Fluss unterwegs und übernachten im Dorf.",
+      "lit": "Viele Touristen vergnügen sich tagsüber auf dem Fluss und wohnen abends im Dorf.",
+      "of": "h4-l61-s10"
+    },
+    {
+      "id": "h4-l61-s15",
+      "zh": "早上云很低，茶山好像在云里一样。",
+      "words": [
+        "早上|zao3 shang5",
+        "云|yun2",
+        "很|hen3",
+        "低|di1",
+        "茶|cha2",
+        "山|shan1",
+        "好像|hao3 xiang4",
+        "在|zai4",
+        "云|yun2",
+        "里|li3",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "zao3 shang5/yun2/hen3/di1 , cha2/shan1/hao3 xiang4/zai4/yun2/li5/yi2 yang4 .",
+      "de": "Morgens hängen die Wolken tief, und der Teeberg liegt wie mitten in den Wolken.",
+      "lit": "Morgens sind die Wolken sehr niedrig, der Teeberg ist, als ob er in den Wolken wäre."
+    },
+    {
+      "id": "h4-l61-s16",
+      "zh": "山上的美景，让大家都不想走了。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "的|de5",
+        "美景|mei3 jing3",
+        "让|rang4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "不|bu4",
+        "想|xiang3",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "shan1/shang5/de5/mei2 jing3 , rang4/da4 jia1/dou1/bu4/xiang2/zou3/le5 .",
+      "de": "Die Aussicht vom Berg ist so schön, dass keiner mehr gehen will.",
+      "lit": "Die schöne Landschaft auf dem Berg lässt alle nicht mehr gehen wollen."
+    },
+    {
+      "id": "h4-l61-s17",
+      "zh": "太阳出来以后，云慢慢地不见了。",
+      "words": [
+        "太阳|tai4 yang2",
+        "出来|chu1 lai2",
+        "以后|yi3 hou4",
+        "云|yun2",
+        "慢慢|man4 man4",
+        "地|de5",
+        "不|bu4",
+        "见|jian4",
+        "了|le5"
+      ],
+      "spoken": "tai4 yang2/chu1 lai5/yi3 hou4 , yun2/man4 man4/de5/bu2/jian4/le5 .",
+      "de": "Als die Sonne herauskommt, verschwinden die Wolken langsam.",
+      "lit": "Nachdem die Sonne herausgekommen ist, sind die Wolken langsam nicht mehr zu sehen."
+    },
+    {
+      "id": "h4-l61-s18",
+      "zh": "欣怡用手机拍了很多美景。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "拍|pai1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "美景|mei3 jing3"
+      ],
+      "spoken": "xin1 yi2/yong4/shou3 ji1/pai1/le5/hen3/duo1/mei2 jing3 .",
+      "de": "Xinyi fotografiert mit dem Handy viele schöne Ausblicke.",
+      "lit": "Xinyi hat mit dem Handy viele schöne Landschaften fotografiert."
+    },
+    {
+      "id": "h4-l61-s19",
+      "zh": "山上的温度比江边低很多。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "的|de5",
+        "温度|wen1 du4",
+        "比|bi3",
+        "江|jiang1",
+        "边|bian1",
+        "低|di1",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "shan1/shang5/de5/wen1 du4/bi3/jiang1/bian1/di1/hen3/duo1 .",
+      "de": "Oben am Berg ist es viel kühler als am Fluss.",
+      "lit": "Die Temperatur auf dem Berg ist viel niedriger als am Flussufer."
+    },
+    {
+      "id": "h4-l61-s20",
+      "zh": "这张桌子太低了，浩然坐得不舒服。",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "桌子|zhuo1 zi5",
+        "太|tai4",
+        "低|di1",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "坐|zuo4",
+        "得|de5",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "zhe4/zhang1/zhuo1 zi5/tai4/di1/le5 , hao4 ran2/zuo4/de5/bu4/shu1 fu5 .",
+      "de": "Der Tisch ist zu niedrig, Haoran sitzt unbequem.",
+      "lit": "Dieser Tisch ist zu niedrig, Haoran sitzt nicht bequem."
+    },
+    {
+      "id": "h4-l61-s21",
+      "zh": "天上一点儿云也没有。",
+      "words": [
+        "天|tian1",
+        "上|shang4",
+        "一点儿|yi4 dian3 r5",
+        "云|yun2",
+        "也|ye3",
+        "没有|mei2 you3"
+      ],
+      "spoken": "tian1/shang4/yi4 dian3 r5/yun2/ye3/mei2 you3 .",
+      "de": "Am Himmel ist keine einzige Wolke.",
+      "lit": "Am Himmel gibt es nicht ein bisschen Wolke."
+    },
+    {
+      "id": "h4-l61-s42",
+      "zh": "来这儿游玩的人，都是为了看美景。",
+      "words": [
+        "来|lai2",
+        "这儿|zhe4 r5",
+        "游玩|you2 wan2",
+        "的|de5",
+        "人|ren2",
+        "都|dou1",
+        "是|shi4",
+        "为了|wei4 le5",
+        "看|kan4",
+        "美景|mei3 jing3"
+      ],
+      "spoken": "lai2/zhe4 r5/you2 wan2/de5/ren2 , dou1/shi4/wei4 le5/kan4/mei2 jing3 .",
+      "de": "Wer hierher in den Urlaub kommt, kommt wegen der schönen Landschaft.",
+      "lit": "Die Leute, die hierher kommen, um sich zu vergnügen, kommen alle, um die schöne Landschaft zu sehen."
+    },
+    {
+      "id": "h4-l61-v03",
+      "zh": "欣怡用手机拍了很多茶山的美景。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "拍|pai1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "茶|cha2",
+        "山|shan1",
+        "的|de5",
+        "美景|mei3 jing3"
+      ],
+      "spoken": "xin1 yi2/yong4/shou3 ji1/pai1/le5/hen3/duo1/cha2/shan1/de5/mei2 jing3 .",
+      "de": "Xinyi fotografiert mit dem Handy viele schöne Ausblicke auf den Teeberg.",
+      "lit": "Xinyi hat mit dem Handy viele schöne Landschaften des Teebergs fotografiert.",
+      "of": "h4-l61-s18"
+    },
+    {
+      "id": "h4-l61-s22",
+      "zh": "太阳落山以后，山里很快就凉了。",
+      "words": [
+        "太阳|tai4 yang2",
+        "落|luo4",
+        "山|shan1",
+        "以后|yi3 hou4",
+        "山|shan1",
+        "里|li3",
+        "很|hen3",
+        "快|kuai4",
+        "就|jiu4",
+        "凉|liang2",
+        "了|le5"
+      ],
+      "spoken": "tai4 yang2/luo4/shan1/yi3 hou4 , shan1/li5/hen3/kuai4/jiu4/liang2/le5 .",
+      "de": "Wenn die Sonne hinter den Bergen versinkt, wird es dort schnell kühl.",
+      "lit": "Nachdem die Sonne hinter den Berg gesunken ist, wird es in den Bergen schnell kühl."
+    },
+    {
+      "id": "h4-l61-s23",
+      "zh": "晚上，天上的星星特别多。",
+      "words": [
+        "晚上|wan3 shang5",
+        "天|tian1",
+        "上|shang4",
+        "的|de5",
+        "星星|xing1 xing5",
+        "特别|te4 bie2",
+        "多|duo1"
+      ],
+      "spoken": "wan3 shang5 , tian1/shang4/de5/xing1 xing5/te4 bie2/duo1 .",
+      "de": "Abends stehen besonders viele Sterne am Himmel.",
+      "lit": "Abends sind die Sterne am Himmel besonders viele."
+    },
+    {
+      "id": "h4-l61-s24",
+      "zh": "在北京，丽娜很少看见这么多星星。",
+      "words": [
+        "在|zai4",
+        "北京|bei3 jing1",
+        "丽娜|li4 na4",
+        "很|hen3",
+        "少|shao3",
+        "看|kan4",
+        "见|jian4",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "星星|xing1 xing5"
+      ],
+      "spoken": "zai4/bei3 jing1 , li4 na4/hen2/shao3/kan4/jian4/zhe4 me5/duo1/xing1 xing5 .",
+      "de": "In Peking sieht Lena selten so viele Sterne.",
+      "lit": "In Peking sieht Lena sehr selten so viele Sterne."
+    },
+    {
+      "id": "h4-l61-s25",
+      "zh": "下雨了，雨落在院子里的树上。",
+      "words": [
+        "下|xia4",
+        "雨|yu3",
+        "了|le5",
+        "雨|yu3",
+        "落|luo4",
+        "在|zai4",
+        "院子|yuan4 zi5",
+        "里|li3",
+        "的|de5",
+        "树|shu4",
+        "上|shang4"
+      ],
+      "spoken": "xia4/yu3/le5 , yu3/luo4/zai4/yuan4 zi5/li5/de5/shu4/shang5 .",
+      "de": "Es fängt an zu regnen, der Regen fällt auf die Bäume im Hof.",
+      "lit": "Es regnet, der Regen fällt auf die Bäume im Hof."
+    },
+    {
+      "id": "h4-l61-s26",
+      "zh": "丽娜和欣怡坐在院子里看星星。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "坐|zuo4",
+        "在|zai4",
+        "院子|yuan4 zi5",
+        "里|li3",
+        "看|kan4",
+        "星星|xing1 xing5"
+      ],
+      "spoken": "li4 na4/he2/xin1 yi2/zuo4/zai4/yuan4 zi5/li5/kan4/xing1 xing5 .",
+      "de": "Lena und Xinyi sitzen im Hof und schauen sich die Sterne an."
+    },
+    {
+      "id": "h4-l61-s27",
+      "zh": "太阳快落了，我们回家吧。",
+      "words": [
+        "太阳|tai4 yang2",
+        "快|kuai4",
+        "落|luo4",
+        "了|le5",
+        "我们|wo3 men5",
+        "回|hui2",
+        "家|jia1",
+        "吧|ba5"
+      ],
+      "spoken": "tai4 yang2/kuai4/luo4/le5 , wo3 men5/hui2/jia1/ba5 .",
+      "de": "Die Sonne geht bald unter, lass uns nach Hause gehen.",
+      "lit": "Die Sonne sinkt bald, gehen wir nach Hause."
+    },
+    {
+      "id": "h4-l61-s28",
+      "zh": "浩然说，他要给晓雨拍星星。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "要|yao4",
+        "给|gei3",
+        "晓雨|xiao3 yu3",
+        "拍|pai1",
+        "星星|xing1 xing5"
+      ],
+      "spoken": "hao4 ran2/shuo1 , ta1/yao4/gei2/xiao2 yu3/pai1/xing1 xing5 .",
+      "de": "Haoran sagt, er will für Xiaoyu die Sterne fotografieren."
+    },
+    {
+      "id": "h4-l61-v04",
+      "zh": "丽娜和浩然坐在院子里看星星。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "浩然|hao4 ran2",
+        "坐|zuo4",
+        "在|zai4",
+        "院子|yuan4 zi5",
+        "里|li3",
+        "看|kan4",
+        "星星|xing1 xing5"
+      ],
+      "spoken": "li4 na4/he2/hao4 ran2/zuo4/zai4/yuan4 zi5/li5/kan4/xing1 xing5 .",
+      "de": "Lena und Haoran sitzen im Hof und schauen sich die Sterne an.",
+      "of": "h4-l61-s26"
+    },
+    {
+      "id": "h4-l61-s29",
+      "zh": "连浩然都说，这儿的茶比包子还好。",
+      "words": [
+        "连|lian2",
+        "浩然|hao4 ran2",
+        "都|dou1",
+        "说|shuo1",
+        "这儿|zhe4 r5",
+        "的|de5",
+        "茶|cha2",
+        "比|bi3",
+        "包子|bao1 zi5",
+        "还|hai2",
+        "好|hao3"
+      ],
+      "spoken": "lian2/hao4 ran2/dou1/shuo1 , zhe4 r5/de5/cha2/bi3/bao1 zi5/hai2/hao3 .",
+      "de": "Sogar Haoran sagt, der Tee hier ist noch besser als Baozi.",
+      "lit": "Sogar Haoran sagt, der Tee hier ist noch besser als Baozi."
+    },
+    {
+      "id": "h4-l61-s30",
+      "zh": "山上空气新鲜，并且一点儿也不热。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "空气|kong1 qi4",
+        "新鲜|xin1 xian1",
+        "并且|bing4 qie3",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "热|re4"
+      ],
+      "spoken": "shan1/shang5/kong1 qi4/xin1 xian1 , bing4 qie3/yi4 dian2 r5/ye3/bu2/re4 .",
+      "de": "Oben am Berg ist die Luft frisch, und es ist überhaupt nicht heiß.",
+      "lit": "Auf dem Berg ist die Luft frisch, und außerdem ist es kein bisschen heiß."
+    },
+    {
+      "id": "h4-l61-s31",
+      "zh": "阿姨说，等新茶好了，就给他们寄到北京去。",
+      "words": [
+        "阿姨|a1 yi2",
+        "说|shuo1",
+        "等|deng3",
+        "新|xin1",
+        "茶|cha2",
+        "好|hao3",
+        "了|le5",
+        "就|jiu4",
+        "给|gei3",
+        "他们|ta1 men5",
+        "寄|ji4",
+        "到|dao4",
+        "北京|bei3 jing1",
+        "去|qu4"
+      ],
+      "spoken": "a1 yi2/shuo1 , deng3/xin1/cha2/hao3/le5 , jiu4/gei3/ta1 men5/ji4/dao4/bei3 jing1/qu4 .",
+      "de": "Die Mutter sagt, sobald der neue Tee fertig ist, schickt sie ihn ihnen nach Peking.",
+      "lit": "Die Tante sagt, wenn der neue Tee fertig ist, schickt sie ihn ihnen nach Peking."
+    },
+    {
+      "id": "h4-l61-s32",
+      "zh": "欣怡不是在拍照片，就是在唱歌。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "是|shi4",
+        "在|zai4",
+        "拍|pai1",
+        "照片|zhao4 pian4",
+        "就|jiu4",
+        "是|shi4",
+        "在|zai4",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "xin1 yi2/bu2/shi4/zai4/pai1/zhao4 pian4 , jiu4/shi4/zai4/chang4/ge1 .",
+      "de": "Xinyi fotografiert entweder oder sie singt.",
+      "lit": "Xinyi ist entweder beim Fotografieren oder beim Singen."
+    },
+    {
+      "id": "h4-l61-s33",
+      "zh": "村里的茶叶由叔叔拿到城市里去卖。",
+      "words": [
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "茶叶|cha2 ye4",
+        "由|you2",
+        "叔叔|shu1 shu5",
+        "拿|na2",
+        "到|dao4",
+        "城市|cheng2 shi4",
+        "里|li3",
+        "去|qu4",
+        "卖|mai4"
+      ],
+      "spoken": "cun1/li5/de5/cha2 ye4/you2/shu1 shu5/na2/dao4/cheng2 shi4/li5/qu4/mai4 .",
+      "de": "Den Tee des Dorfes bringt der Vater in die Stadt und verkauft ihn.",
+      "lit": "Die Teeblätter des Dorfes werden vom Onkel in die Stadt gebracht und verkauft."
+    },
+    {
+      "id": "h4-l61-s34",
+      "zh": "他们将要在村里再住两天。",
+      "words": [
+        "他们|ta1 men5",
+        "将要|jiang1 yao4",
+        "在|zai4",
+        "村|cun1",
+        "里|li3",
+        "再|zai4",
+        "住|zhu4",
+        "两|liang3",
+        "天|tian1"
+      ],
+      "spoken": "ta1 men5/jiang1 yao4/zai4/cun1/li5/zai4/zhu4/liang3/tian1 .",
+      "de": "Sie werden noch zwei Tage im Dorf bleiben.",
+      "lit": "Sie werden noch zwei Tage im Dorf wohnen."
+    },
+    {
+      "id": "h4-l61-s43",
+      "zh": "浩然摘了一个小时，才摘了一点儿。",
+      "words": [
+        "浩然|hao4 ran2",
+        "摘|zhai1",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "才|cai2",
+        "摘|zhai1",
+        "了|le5",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "hao4 ran2/zhai1/le5/yi2/ge5/xiao3 shi2 , cai2/zhai1/le5/yi4 dian3 r5 .",
+      "de": "Haoran pflückt eine Stunde lang und hat erst ein bisschen.",
+      "lit": "Haoran hat eine Stunde gepflückt und erst ein bisschen gepflückt."
+    },
+    {
+      "id": "h4-l61-s44",
+      "zh": "茶叶慢慢地落到了杯子底。",
+      "words": [
+        "茶叶|cha2 ye4",
+        "慢慢|man4 man4",
+        "地|de5",
+        "落|luo4",
+        "到|dao4",
+        "了|le5",
+        "杯子|bei1 zi5",
+        "底|di3"
+      ],
+      "spoken": "cha2 ye4/man4 man4/de5/luo4/dao4/le5/bei1 zi5/di3 .",
+      "de": "Die Teeblätter sinken langsam auf den Boden der Tasse.",
+      "lit": "Die Teeblätter sind langsam auf den Tassenboden gefallen."
+    },
+    {
+      "id": "h4-l61-v05",
+      "zh": "山上空气新鲜，并且一点儿也不冷。",
+      "words": [
+        "山|shan1",
+        "上|shang4",
+        "空气|kong1 qi4",
+        "新鲜|xin1 xian1",
+        "并且|bing4 qie3",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "冷|leng3"
+      ],
+      "spoken": "shan1/shang5/kong1 qi4/xin1 xian1 , bing4 qie3/yi4 dian2 r5/ye3/bu4/leng3 .",
+      "de": "Oben am Berg ist die Luft frisch, und es ist überhaupt nicht kalt.",
+      "lit": "Auf dem Berg ist die Luft frisch, und außerdem ist es kein bisschen kalt.",
+      "of": "h4-l61-s30"
+    },
+    {
+      "id": "h4-l62-s01",
+      "zh": "一天晚上，丽娜他们请导游一家去饭馆吃饭。",
+      "words": [
+        "一|yi1",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "丽娜|li4 na4",
+        "他们|ta1 men5",
+        "请|qing3",
+        "导游|dao3 you2",
+        "一|yi1",
+        "家|jia1",
+        "去|qu4",
+        "饭馆|fan4 guan3",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "yi4/tian1/wan3 shang5 , li4 na4/ta1 men5/qing2/dao3 you2/yi4/jia1/qu4/fan4 guan3/chi1/fan4 .",
+      "de": "Eines Abends laden Lena und die anderen die Familie der Reiseführerin ins Restaurant ein.",
+      "lit": "Eines Abends bitten Lena und die anderen die ganze Familie der Reiseführerin, ins Restaurant essen zu gehen."
+    },
+    {
+      "id": "h4-l62-s02",
+      "zh": "这家饭馆的烤鱼很有名。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "的|de5",
+        "烤|kao3",
+        "鱼|yu2",
+        "很|hen3",
+        "有名|you3 ming2"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/de5/kao3/yu2/hen2/you3 ming2 .",
+      "de": "Der gegrillte Fisch in diesem Restaurant ist berühmt.",
+      "lit": "Der Grillfisch dieses Restaurants ist sehr berühmt."
+    },
+    {
+      "id": "h4-l62-s03",
+      "zh": "云南菜很辣，浩然一边吃一边喝水。",
+      "words": [
+        "云南|yun2 nan2",
+        "菜|cai4",
+        "很|hen3",
+        "辣|la4",
+        "浩然|hao4 ran2",
+        "一边|yi4 bian1",
+        "吃|chi1",
+        "一边|yi4 bian1",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "yun2 nan2/cai4/hen3/la4 , hao4 ran2/yi4 bian1/chi1/yi4 bian1/he1/shui3 .",
+      "de": "Das Essen in Yunnan ist sehr scharf, Haoran trinkt beim Essen ständig Wasser.",
+      "lit": "Yunnan-Gerichte sind sehr scharf, Haoran isst und trinkt dabei Wasser."
+    },
+    {
+      "id": "h4-l62-s04",
+      "zh": "丽娜对阿姨说：您随便点，别客气！",
+      "words": [
+        "丽娜|li4 na4",
+        "对|dui4",
+        "阿姨|a1 yi2",
+        "说|shuo1",
+        "您|nin2",
+        "随便|sui2 bian4",
+        "点|dian3",
+        "别|bie2",
+        "客气|ke4 qi5"
+      ],
+      "spoken": "li4 na4/dui4/a1 yi2/shuo1 : nin2/sui2 bian4/dian3 , bie2/ke4 qi5 !",
+      "de": "Lena sagt zur Mutter: Bestellen Sie, was Sie möchten, nur keine Scheu!",
+      "lit": "Lena sagt zur Tante: Bestellen Sie nach Belieben, seien Sie nicht höflich!"
+    },
+    {
+      "id": "h4-l62-s05",
+      "zh": "欣怡不怕辣，丽娜有点儿怕。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "怕|pa4",
+        "辣|la4",
+        "丽娜|li4 na4",
+        "有点儿|you3 dian3 r5",
+        "怕|pa4"
+      ],
+      "spoken": "xin1 yi2/bu2/pa4/la4 , li4 na4/you2 dian3 r5/pa4 .",
+      "de": "Xinyi macht Schärfe nichts aus, Lena ein bisschen schon.",
+      "lit": "Xinyi fürchtet Schärfe nicht, Lena fürchtet sie ein bisschen."
+    },
+    {
+      "id": "h4-l62-s06",
+      "zh": "奶奶只吃了一点儿烤肉。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "只|zhi3",
+        "吃|chi1",
+        "了|le5",
+        "一点儿|yi4 dian3 r5",
+        "烤|kao3",
+        "肉|rou4"
+      ],
+      "spoken": "nai3 nai5/zhi3/chi1/le5/yi4 dian2 r5/kao3/rou4 .",
+      "de": "Die Großmutter isst nur ein bisschen gegrilltes Fleisch.",
+      "lit": "Die Großmutter hat nur ein bisschen Grillfleisch gegessen."
+    },
+    {
+      "id": "h4-l62-s07",
+      "zh": "喝什么都行，随便。",
+      "words": [
+        "喝|he1",
+        "什么|shen2 me5",
+        "都|dou1",
+        "行|xing2",
+        "随便|sui2 bian4"
+      ],
+      "spoken": "he1/shen2 me5/dou1/xing2 , sui2 bian4 .",
+      "de": "Was wir trinken, ist egal, wie du willst.",
+      "lit": "Was man trinkt, ist alles in Ordnung, beliebig."
+    },
+    {
+      "id": "h4-l62-s41",
+      "zh": "浩然说，烤鱼一点儿也不辣，可是他一直在喝水。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "烤|kao3",
+        "鱼|yu2",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "辣|la4",
+        "可是|ke3 shi4",
+        "他|ta1",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "hao4 ran2/shuo1 , kao3/yu2/yi4 dian2 r5/ye3/bu2/la4 , ke3 shi4/ta1/yi4 zhi2/zai4/he1/shui3 .",
+      "de": "Haoran sagt, der Grillfisch sei überhaupt nicht scharf, aber er trinkt die ganze Zeit Wasser.",
+      "lit": "Haoran sagt, der Grillfisch ist kein bisschen scharf, aber er trinkt ununterbrochen Wasser."
+    },
+    {
+      "id": "h4-l62-v01",
+      "zh": "云南菜很辣，浩然一边吃一边喝茶。",
+      "words": [
+        "云南|yun2 nan2",
+        "菜|cai4",
+        "很|hen3",
+        "辣|la4",
+        "浩然|hao4 ran2",
+        "一边|yi4 bian1",
+        "吃|chi1",
+        "一边|yi4 bian1",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "yun2 nan2/cai4/hen3/la4 , hao4 ran2/yi4 bian1/chi1/yi4 bian1/he1/cha2 .",
+      "de": "Das Essen in Yunnan ist sehr scharf, Haoran trinkt beim Essen ständig Tee.",
+      "lit": "Yunnan-Gerichte sind sehr scharf, Haoran isst und trinkt dabei Tee.",
+      "of": "h4-l62-s03"
+    },
+    {
+      "id": "h4-l62-s08",
+      "zh": "不到一个小时，菜就都吃光了。",
+      "words": [
+        "不|bu4",
+        "到|dao4",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "菜|cai4",
+        "就|jiu4",
+        "都|dou1",
+        "吃|chi1",
+        "光|guang1",
+        "了|le5"
+      ],
+      "spoken": "bu2/dao4/yi2/ge5/xiao3 shi2 , cai4/jiu4/dou1/chi1/guang1/le5 .",
+      "de": "Nach nicht einmal einer Stunde ist alles aufgegessen.",
+      "lit": "Nicht einmal eine Stunde, die Gerichte sind schon alle aufgegessen."
+    },
+    {
+      "id": "h4-l62-s09",
+      "zh": "浩然光吃肉，不吃菜。",
+      "words": [
+        "浩然|hao4 ran2",
+        "光|guang1",
+        "吃|chi1",
+        "肉|rou4",
+        "不|bu4",
+        "吃|chi1",
+        "菜|cai4"
+      ],
+      "spoken": "hao4 ran2/guang1/chi1/rou4 , bu4/chi1/cai4 .",
+      "de": "Haoran isst nur Fleisch und kein Gemüse.",
+      "lit": "Haoran isst nur Fleisch, er isst kein Gemüse."
+    },
+    {
+      "id": "h4-l62-s10",
+      "zh": "纸上写着：共三百二十元。",
+      "words": [
+        "纸|zhi3",
+        "上|shang4",
+        "写|xie3",
+        "着|zhe5",
+        "共|gong4",
+        "三|san1",
+        "百|bai3",
+        "二|er4",
+        "十|shi2",
+        "元|yuan2"
+      ],
+      "spoken": "zhi3/shang5/xie3/zhe5 : gong4/san1/bai3/er4/shi2/yuan2 .",
+      "de": "Auf dem Zettel steht: insgesamt 320 Yuan.",
+      "lit": "Auf dem Papier steht geschrieben: insgesamt dreihundertzwanzig Yuan."
+    },
+    {
+      "id": "h4-l62-s11",
+      "zh": "吃完饭，三个人都站起来去结账。",
+      "words": [
+        "吃|chi1",
+        "完|wan2",
+        "饭|fan4",
+        "三|san1",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "去|qu4",
+        "结账|jie2 zhang4"
+      ],
+      "spoken": "chi1/wan2/fan4 , san1/ge5/ren2/dou1/zhan4/qi3 lai5/qu4/jie2 zhang4 .",
+      "de": "Nach dem Essen stehen alle drei auf, um zu bezahlen.",
+      "lit": "Nach dem Essen stehen die drei Leute alle auf, um die Rechnung zu begleichen."
+    },
+    {
+      "id": "h4-l62-s12",
+      "zh": "服务员，结账！",
+      "words": [
+        "服务|fu2 wu4",
+        "员|yuan2",
+        "结账|jie2 zhang4"
+      ],
+      "spoken": "fu2 wu4/yuan2 , jie2 zhang4 !",
+      "de": "Bedienung, zahlen bitte!",
+      "lit": "Kellner, Rechnung begleichen!"
+    },
+    {
+      "id": "h4-l62-s13",
+      "zh": "这次旅行，他们的钱快花光了。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "旅行|lv3 xing2",
+        "他们|ta1 men5",
+        "的|de5",
+        "钱|qian2",
+        "快|kuai4",
+        "花|hua1",
+        "光|guang1",
+        "了|le5"
+      ],
+      "spoken": "zhe4/ci4/lv3 xing2 , ta1 men5/de5/qian2/kuai4/hua1/guang1/le5 .",
+      "de": "Auf dieser Reise haben sie fast ihr ganzes Geld ausgegeben.",
+      "lit": "Auf dieser Reise ist ihr Geld bald ganz ausgegeben."
+    },
+    {
+      "id": "h4-l62-s14",
+      "zh": "这个村共有两百多个人。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "村|cun1",
+        "共|gong4",
+        "有|you3",
+        "两|liang3",
+        "百|bai3",
+        "多|duo1",
+        "个|ge4",
+        "人|ren2"
+      ],
+      "spoken": "zhe4/ge5/cun1/gong4/you2/liang2/bai3/duo1/ge5/ren2 .",
+      "de": "Das Dorf hat insgesamt gut zweihundert Einwohner.",
+      "lit": "Dieses Dorf hat insgesamt über zweihundert Leute."
+    },
+    {
+      "id": "h4-l62-s42",
+      "zh": "这本书共有十篇文章。",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "共|gong4",
+        "有|you3",
+        "十|shi2",
+        "篇|pian1",
+        "文章|wen2 zhang1"
+      ],
+      "spoken": "zhe4/ben3/shu1/gong4/you3/shi2/pian1/wen2 zhang1 .",
+      "de": "Das Buch enthält insgesamt zehn Artikel.",
+      "lit": "Dieses Buch hat insgesamt zehn Artikel."
+    },
+    {
+      "id": "h4-l62-v02",
+      "zh": "浩然光吃鱼，不吃菜。",
+      "words": [
+        "浩然|hao4 ran2",
+        "光|guang1",
+        "吃|chi1",
+        "鱼|yu2",
+        "不|bu4",
+        "吃|chi1",
+        "菜|cai4"
+      ],
+      "spoken": "hao4 ran2/guang1/chi1/yu2 , bu4/chi1/cai4 .",
+      "de": "Haoran isst nur Fisch und kein Gemüse.",
+      "lit": "Haoran isst nur Fisch, er isst kein Gemüse.",
+      "of": "h4-l62-s09"
+    },
+    {
+      "id": "h4-l62-s15",
+      "zh": "村里的小店，有的只收现金。",
+      "words": [
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "小|xiao3",
+        "店|dian4",
+        "有的|you3 de5",
+        "只|zhi3",
+        "收|shou1",
+        "现金|xian4 jin1"
+      ],
+      "spoken": "cun1/li5/de5/xiao3/dian4 , you3 de5/zhi3/shou1/xian4 jin1 .",
+      "de": "Manche kleinen Läden im Dorf nehmen nur Bargeld.",
+      "lit": "Von den kleinen Läden im Dorf nehmen manche nur Bargeld an."
+    },
+    {
+      "id": "h4-l62-s16",
+      "zh": "浩然没有零钱，只有一张一百块的。",
+      "words": [
+        "浩然|hao4 ran2",
+        "没有|mei2 you3",
+        "零钱|ling2 qian2",
+        "只|zhi3",
+        "有|you3",
+        "一|yi1",
+        "张|zhang1",
+        "一|yi1",
+        "百|bai3",
+        "块|kuai4",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/mei2 you3/ling2 qian2 , zhi2/you3/yi4/zhang1/yi4/bai3/kuai4/de5 .",
+      "de": "Haoran hat kein Kleingeld, nur einen Hundert-Yuan-Schein.",
+      "lit": "Haoran hat kein Kleingeld, er hat nur einen zu hundert Kuai."
+    },
+    {
+      "id": "h4-l62-s17",
+      "zh": "来村里以前，丽娜在城市里取了一些现金。",
+      "words": [
+        "来|lai2",
+        "村|cun1",
+        "里|li3",
+        "以前|yi3 qian2",
+        "丽娜|li4 na4",
+        "在|zai4",
+        "城市|cheng2 shi4",
+        "里|li3",
+        "取|qu3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "现金|xian4 jin1"
+      ],
+      "spoken": "lai2/cun1/li5/yi3 qian2 , li4 na4/zai4/cheng2 shi4/li5/qu3/le5/yi4 xie1/xian4 jin1 .",
+      "de": "Bevor sie ins Dorf kamen, hat Lena in der Stadt etwas Bargeld abgehoben.",
+      "lit": "Vor dem Kommen ins Dorf hat Lena in der Stadt etwas Bargeld abgehoben."
+    },
+    {
+      "id": "h4-l62-s18",
+      "zh": "浩然把这几天的照片都存在手机里了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "这|zhe4",
+        "几|ji3",
+        "天|tian1",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "都|dou1",
+        "存|cun2",
+        "在|zai4",
+        "手机|shou3 ji1",
+        "里|li3",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/zhe4/ji3/tian1/de5/zhao4 pian4/dou1/cun2/zai4/shou3 ji1/li5/le5 .",
+      "de": "Haoran hat alle Fotos der letzten Tage auf dem Handy gespeichert.",
+      "lit": "Haoran hat die Fotos dieser paar Tage alle im Handy gespeichert."
+    },
+    {
+      "id": "h4-l62-s19",
+      "zh": "现在，中国人多数用手机付钱，很少用现金。",
+      "words": [
+        "现在|xian4 zai4",
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "多数|duo1 shu4",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "付|fu4",
+        "钱|qian2",
+        "很|hen3",
+        "少|shao3",
+        "用|yong4",
+        "现金|xian4 jin1"
+      ],
+      "spoken": "xian4 zai4 , zhong1 guo2/ren2/duo1 shu4/yong4/shou3 ji1/fu4/qian2 , hen2/shao3/yong4/xian4 jin1 .",
+      "de": "Heute zahlen die meisten Chinesen mit dem Handy und selten bar.",
+      "lit": "Jetzt bezahlen Chinesen mehrheitlich mit dem Handy, sehr selten mit Bargeld."
+    },
+    {
+      "id": "h4-l62-s20",
+      "zh": "这是找您的零钱。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "找|zhao3",
+        "您|nin2",
+        "的|de5",
+        "零钱|ling2 qian2"
+      ],
+      "spoken": "zhe4/shi4/zhao3/nin2/de5/ling2 qian2 .",
+      "de": "Hier ist Ihr Wechselgeld.",
+      "lit": "Das ist das Kleingeld, das ich Ihnen herausgebe."
+    },
+    {
+      "id": "h4-l62-s21",
+      "zh": "我要去银行存钱。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "去|qu4",
+        "银行|yin2 hang2",
+        "存|cun2",
+        "钱|qian2"
+      ],
+      "spoken": "wo3/yao4/qu4/yin2 hang2/cun2/qian2 .",
+      "de": "Ich muss Geld auf die Bank bringen.",
+      "lit": "Ich will zur Bank gehen, Geld einzahlen."
+    },
+    {
+      "id": "h4-l62-s43",
+      "zh": "浩然想取钱，可是村里没有银行。",
+      "words": [
+        "浩然|hao4 ran2",
+        "想|xiang3",
+        "取|qu3",
+        "钱|qian2",
+        "可是|ke3 shi4",
+        "村|cun1",
+        "里|li3",
+        "没有|mei2 you3",
+        "银行|yin2 hang2"
+      ],
+      "spoken": "hao4 ran2/xiang2/qu3/qian2 , ke3 shi4/cun1/li5/mei2 you3/yin2 hang2 .",
+      "de": "Haoran will Geld abheben, aber im Dorf gibt es keine Bank."
+    },
+    {
+      "id": "h4-l62-s22",
+      "zh": "这次旅行的费用，三个人一起出。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "旅行|lv3 xing2",
+        "的|de5",
+        "费用|fei4 yong5",
+        "三|san1",
+        "个|ge4",
+        "人|ren2",
+        "一起|yi4 qi3",
+        "出|chu1"
+      ],
+      "spoken": "zhe4/ci4/lv3 xing2/de5/fei4 yong5 , san1/ge5/ren2/yi4 qi3/chu1 .",
+      "de": "Die Kosten der Reise teilen sich die drei.",
+      "lit": "Die Kosten dieser Reise tragen die drei Leute zusammen."
+    },
+    {
+      "id": "h4-l62-s23",
+      "zh": "浩然把每天的费用都记在手机上。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "每|mei3",
+        "天|tian1",
+        "的|de5",
+        "费用|fei4 yong5",
+        "都|dou1",
+        "记|ji4",
+        "在|zai4",
+        "手机|shou3 ji1",
+        "上|shang4"
+      ],
+      "spoken": "hao4 ran2/ba2/mei3/tian1/de5/fei4 yong5/dou1/ji4/zai4/shou3 ji1/shang5 .",
+      "de": "Haoran notiert die Ausgaben jedes Tages im Handy.",
+      "lit": "Haoran schreibt die Kosten jedes Tages alle im Handy auf."
+    },
+    {
+      "id": "h4-l62-s24",
+      "zh": "住在村里，费用比住旅馆低多了。",
+      "words": [
+        "住|zhu4",
+        "在|zai4",
+        "村|cun1",
+        "里|li3",
+        "费用|fei4 yong5",
+        "比|bi3",
+        "住|zhu4",
+        "旅馆|lv3 guan3",
+        "低|di1",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "zhu4/zai4/cun1/li5 , fei4 yong5/bi3/zhu4/lv2 guan3/di1/duo1/le5 .",
+      "de": "Im Dorf zu wohnen kostet viel weniger als im Hotel.",
+      "lit": "Wenn man im Dorf wohnt, sind die Kosten viel niedriger als im Hotel."
+    },
+    {
+      "id": "h4-l62-s25",
+      "zh": "一来一回，机票的费用最高。",
+      "words": [
+        "一|yi1",
+        "来|lai2",
+        "一|yi1",
+        "回|hui2",
+        "机票|ji1 piao4",
+        "的|de5",
+        "费用|fei4 yong5",
+        "最|zui4",
+        "高|gao1"
+      ],
+      "spoken": "yi4/lai2/yi4/hui2 , ji1 piao4/de5/fei4 yong5/zui4/gao1 .",
+      "de": "Hin und zurück sind die Flugtickets der größte Kostenpunkt.",
+      "lit": "Hin und zurück sind die Kosten der Flugtickets am höchsten."
+    },
+    {
+      "id": "h4-l62-s26",
+      "zh": "上大学的费用很高。",
+      "words": [
+        "上|shang4",
+        "大学|da4 xue2",
+        "的|de5",
+        "费用|fei4 yong5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "shang4/da4 xue2/de5/fei4 yong5/hen3/gao1 .",
+      "de": "Ein Studium kostet viel.",
+      "lit": "Die Kosten, um auf die Universität zu gehen, sind sehr hoch."
+    },
+    {
+      "id": "h4-l62-s44",
+      "zh": "浩然说：费用我都记好了，你们随便什么时候给我都行。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "费用|fei4 yong5",
+        "我|wo3",
+        "都|dou1",
+        "记|ji4",
+        "好|hao3",
+        "了|le5",
+        "你们|ni3 men5",
+        "随便|sui2 bian4",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "给|gei3",
+        "我|wo3",
+        "都|dou1",
+        "行|xing2"
+      ],
+      "spoken": "hao4 ran2/shuo1 : fei4 yong5/wo3/dou1/ji4/hao3/le5 , ni3 men5/sui2 bian4/shen2 me5/shi2 hou5/gei2/wo3/dou1/xing2 .",
+      "de": "Haoran sagt: Die Kosten habe ich notiert, ihr könnt mir das Geld geben, wann ihr wollt.",
+      "lit": "Haoran sagt: Die Kosten habe ich alle aufgeschrieben, wann immer ihr es mir gebt, ist in Ordnung."
+    },
+    {
+      "id": "h4-l62-v03",
+      "zh": "来村里以前，欣怡在城市里取了一些现金。",
+      "words": [
+        "来|lai2",
+        "村|cun1",
+        "里|li3",
+        "以前|yi3 qian2",
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "城市|cheng2 shi4",
+        "里|li3",
+        "取|qu3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "现金|xian4 jin1"
+      ],
+      "spoken": "lai2/cun1/li5/yi3 qian2 , xin1 yi2/zai4/cheng2 shi4/li5/qu3/le5/yi4 xie1/xian4 jin1 .",
+      "de": "Bevor sie ins Dorf kamen, hat Xinyi in der Stadt etwas Bargeld abgehoben.",
+      "lit": "Vor dem Kommen ins Dorf hat Xinyi in der Stadt etwas Bargeld abgehoben.",
+      "of": "h4-l62-s17"
+    },
+    {
+      "id": "h4-l62-s27",
+      "zh": "浩然去结账，服务员说，已经付过钱了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "去|qu4",
+        "结账|jie2 zhang4",
+        "服务|fu2 wu4",
+        "员|yuan2",
+        "说|shuo1",
+        "已经|yi3 jing1",
+        "付|fu4",
+        "过|guo5",
+        "钱|qian2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/qu4/jie2 zhang4 , fu2 wu4/yuan2/shuo1 , yi3 jing1/fu4/guo5/qian2/le5 .",
+      "de": "Haoran geht bezahlen, aber die Bedienung sagt, es ist schon bezahlt.",
+      "lit": "Haoran geht die Rechnung begleichen, der Kellner sagt, das Geld ist schon bezahlt."
+    },
+    {
+      "id": "h4-l62-s28",
+      "zh": "连浩然都没看见，阿姨是什么时候去付的钱。",
+      "words": [
+        "连|lian2",
+        "浩然|hao4 ran2",
+        "都|dou1",
+        "没|mei2",
+        "看|kan4",
+        "见|jian4",
+        "阿姨|a1 yi2",
+        "是|shi4",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "去|qu4",
+        "付|fu4",
+        "的|de5",
+        "钱|qian2"
+      ],
+      "spoken": "lian2/hao4 ran2/dou1/mei2/kan4/jian4 , a1 yi2/shi4/shen2 me5/shi2 hou5/qu4/fu4/de5/qian2 .",
+      "de": "Nicht einmal Haoran hat gesehen, wann die Mutter bezahlen gegangen ist.",
+      "lit": "Sogar Haoran hat nicht gesehen, wann die Tante gegangen ist, das Geld zu bezahlen."
+    },
+    {
+      "id": "h4-l62-s29",
+      "zh": "阿姨说：你们是客人，哪儿有客人付钱的？",
+      "words": [
+        "阿姨|a1 yi2",
+        "说|shuo1",
+        "你们|ni3 men5",
+        "是|shi4",
+        "客人|ke4 ren2",
+        "哪儿|na3 r5",
+        "有|you3",
+        "客人|ke4 ren2",
+        "付|fu4",
+        "钱|qian2",
+        "的|de5"
+      ],
+      "spoken": "a1 yi2/shuo1 : ni3 men5/shi4/ke4 ren2 , na2 r5/you3/ke4 ren2/fu4/qian2/de5 ?",
+      "de": "Die Mutter sagt: Ihr seid Gäste. Wo gibt es denn so etwas, dass Gäste bezahlen?",
+      "lit": "Die Tante sagt: Ihr seid Gäste, wo gibt es Gäste, die bezahlen?"
+    },
+    {
+      "id": "h4-l62-s30",
+      "zh": "等你们来北京，我们一定请你们吃饭。",
+      "words": [
+        "等|deng3",
+        "你们|ni3 men5",
+        "来|lai2",
+        "北京|bei3 jing1",
+        "我们|wo3 men5",
+        "一定|yi2 ding4",
+        "请|qing3",
+        "你们|ni3 men5",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "deng2/ni3 men5/lai2/bei3 jing1 , wo3 men5/yi2 ding4/qing2/ni3 men5/chi1/fan4 .",
+      "de": "Wenn ihr nach Peking kommt, laden wir euch auf jeden Fall zum Essen ein.",
+      "lit": "Wenn ihr nach Peking kommt, laden wir euch bestimmt zum Essen ein."
+    },
+    {
+      "id": "h4-l62-s31",
+      "zh": "丽娜付钱，不是用手机，就是用现金。",
+      "words": [
+        "丽娜|li4 na4",
+        "付|fu4",
+        "钱|qian2",
+        "不|bu4",
+        "是|shi4",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "就|jiu4",
+        "是|shi4",
+        "用|yong4",
+        "现金|xian4 jin1"
+      ],
+      "spoken": "li4 na4/fu4/qian2 , bu2/shi4/yong4/shou3 ji1 , jiu4/shi4/yong4/xian4 jin1 .",
+      "de": "Lena zahlt entweder mit dem Handy oder bar.",
+      "lit": "Wenn Lena bezahlt, ist es entweder mit dem Handy oder mit Bargeld."
+    },
+    {
+      "id": "h4-l62-s32",
+      "zh": "自那天起，浩然吃饭的时候总是先去结账。",
+      "words": [
+        "自|zi4",
+        "那|na4",
+        "天|tian1",
+        "起|qi3",
+        "浩然|hao4 ran2",
+        "吃|chi1",
+        "饭|fan4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "总是|zong3 shi4",
+        "先|xian1",
+        "去|qu4",
+        "结账|jie2 zhang4"
+      ],
+      "spoken": "zi4/na4/tian1/qi3 , hao4 ran2/chi1/fan4/de5/shi2 hou5/zong3 shi4/xian1/qu4/jie2 zhang4 .",
+      "de": "Seit diesem Tag geht Haoran beim Essen immer zuerst bezahlen.",
+      "lit": "Von jenem Tag an geht Haoran beim Essen immer zuerst die Rechnung begleichen."
+    },
+    {
+      "id": "h4-l62-s45",
+      "zh": "欣怡把奶奶的照片也存在手机里了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "奶奶|nai3 nai5",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "也|ye3",
+        "存|cun2",
+        "在|zai4",
+        "手机|shou3 ji1",
+        "里|li3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/ba2/nai3 nai5/de5/zhao4 pian4/ye3/cun2/zai4/shou3 ji1/li5/le5 .",
+      "de": "Xinyi hat das Foto der Großmutter auch auf dem Handy gespeichert.",
+      "lit": "Xinyi hat die Fotos der Großmutter auch im Handy gespeichert."
+    },
+    {
+      "id": "h4-l62-s46",
+      "zh": "回到城市以后，浩然要先去银行取钱。",
+      "words": [
+        "回|hui2",
+        "到|dao4",
+        "城市|cheng2 shi4",
+        "以后|yi3 hou4",
+        "浩然|hao4 ran2",
+        "要|yao4",
+        "先|xian1",
+        "去|qu4",
+        "银行|yin2 hang2",
+        "取|qu3",
+        "钱|qian2"
+      ],
+      "spoken": "hui2/dao4/cheng2 shi4/yi3 hou4 , hao4 ran2/yao4/xian1/qu4/yin2 hang2/qu3/qian2 .",
+      "de": "Zurück in der Stadt will Haoran als Erstes zur Bank, um Geld abzuheben.",
+      "lit": "Nachdem er in die Stadt zurückgekehrt ist, will Haoran zuerst zur Bank, Geld abheben."
+    },
+    {
+      "id": "h4-l62-v04",
+      "zh": "欣怡去结账，服务员说，已经付过钱了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "去|qu4",
+        "结账|jie2 zhang4",
+        "服务|fu2 wu4",
+        "员|yuan2",
+        "说|shuo1",
+        "已经|yi3 jing1",
+        "付|fu4",
+        "过|guo5",
+        "钱|qian2",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/qu4/jie2 zhang4 , fu2 wu4/yuan2/shuo1 , yi3 jing1/fu4/guo5/qian2/le5 .",
+      "de": "Xinyi geht bezahlen, aber die Bedienung sagt, es ist schon bezahlt.",
+      "lit": "Xinyi geht die Rechnung begleichen, der Kellner sagt, das Geld ist schon bezahlt.",
+      "of": "h4-l62-s27"
+    },
+    {
+      "id": "h4-l63-s01",
+      "zh": "火把节那天，村里特别热闹。",
+      "words": [
+        "火把|huo3 ba3",
+        "节|jie2",
+        "那|na4",
+        "天|tian1",
+        "村|cun1",
+        "里|li3",
+        "特别|te4 bie2",
+        "热闹|re4 nao5"
+      ],
+      "spoken": "huo2 ba3/jie2/na4/tian1 , cun1/li5/te4 bie2/re4 nao5 .",
+      "de": "Am Tag des Fackelfests ist im Dorf besonders viel los.",
+      "lit": "An jenem Tag des Fackelfests ist es im Dorf besonders lebhaft."
+    },
+    {
+      "id": "h4-l63-s02",
+      "zh": "晚上，村里点起了很大的火把。",
+      "words": [
+        "晚上|wan3 shang5",
+        "村|cun1",
+        "里|li3",
+        "点|dian3",
+        "起|qi3",
+        "了|le5",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "火把|huo3 ba3"
+      ],
+      "spoken": "wan3 shang5 , cun1/li5/dian2/qi3/le5/hen3/da4/de5/huo2 ba3 .",
+      "de": "Am Abend werden im Dorf riesige Fackeln angezündet.",
+      "lit": "Abends hat man im Dorf sehr große Fackeln angezündet."
+    },
+    {
+      "id": "h4-l63-s03",
+      "zh": "火光下，村里姑娘的衣服特别美。",
+      "words": [
+        "火|huo3",
+        "光|guang1",
+        "下|xia4",
+        "村|cun1",
+        "里|li3",
+        "姑娘|gu1 niang5",
+        "的|de5",
+        "衣服|yi1 fu5",
+        "特别|te4 bie2",
+        "美|mei3"
+      ],
+      "spoken": "huo3/guang1/xia4 , cun1/li5/gu1 niang5/de5/yi1 fu5/te4 bie2/mei3 .",
+      "de": "Im Feuerschein sehen die Kleider der jungen Frauen aus dem Dorf besonders schön aus.",
+      "lit": "Unter dem Feuerlicht sind die Kleider der Mädchen aus dem Dorf besonders schön."
+    },
+    {
+      "id": "h4-l63-s04",
+      "zh": "阿姨给大家拿来了一盘子葡萄。",
+      "words": [
+        "阿姨|a1 yi2",
+        "给|gei3",
+        "大家|da4 jia1",
+        "拿|na2",
+        "来|lai2",
+        "了|le5",
+        "一|yi1",
+        "盘子|pan2 zi5",
+        "葡萄|pu2 tao5"
+      ],
+      "spoken": "a1 yi2/gei3/da4 jia1/na2/lai2/le5/yi4/pan2 zi5/pu2 tao5 .",
+      "de": "Die Mutter bringt allen einen Teller Weintrauben.",
+      "lit": "Die Tante hat allen einen Teller Weintrauben gebracht."
+    },
+    {
+      "id": "h4-l63-s05",
+      "zh": "这儿的夜晚美极了。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "夜晚|ye4 wan3",
+        "美|mei3",
+        "极|ji2",
+        "了|le5"
+      ],
+      "spoken": "zhe4 r5/de5/ye4 wan2/mei3/ji2/le5 .",
+      "de": "Die Nächte hier sind wunderschön.",
+      "lit": "Die Nacht hier ist äußerst schön."
+    },
+    {
+      "id": "h4-l63-s06",
+      "zh": "浩然一个人吃了半盘子葡萄。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "吃|chi1",
+        "了|le5",
+        "半|ban4",
+        "盘子|pan2 zi5",
+        "葡萄|pu2 tao5"
+      ],
+      "spoken": "hao4 ran2/yi2/ge5/ren2/chi1/le5/ban4/pan2 zi5/pu2 tao5 .",
+      "de": "Haoran isst allein einen halben Teller Trauben.",
+      "lit": "Haoran hat allein einen halben Teller Weintrauben gegessen."
+    },
+    {
+      "id": "h4-l63-s07",
+      "zh": "过节的时候，北京的公园也很热闹。",
+      "words": [
+        "过节|guo4 jie2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "北京|bei3 jing1",
+        "的|de5",
+        "公园|gong1 yuan2",
+        "也|ye3",
+        "很|hen3",
+        "热闹|re4 nao5"
+      ],
+      "spoken": "guo4 jie2/de5/shi2 hou5 , bei3 jing1/de5/gong1 yuan2/ye2/hen3/re4 nao5 .",
+      "de": "An Feiertagen ist in den Pekinger Parks auch viel los.",
+      "lit": "Wenn man ein Fest feiert, sind Pekings Parks auch sehr lebhaft."
+    },
+    {
+      "id": "h4-l63-s41",
+      "zh": "火把节的晚上，又热闹又美。",
+      "words": [
+        "火把|huo3 ba3",
+        "节|jie2",
+        "的|de5",
+        "晚上|wan3 shang5",
+        "又|you4",
+        "热闹|re4 nao5",
+        "又|you4",
+        "美|mei3"
+      ],
+      "spoken": "huo2 ba3/jie2/de5/wan3 shang5 , you4/re4 nao5/you4/mei3 .",
+      "de": "Der Abend des Fackelfests ist lebhaft und schön zugleich.",
+      "lit": "Der Abend des Fackelfests ist sowohl lebhaft als auch schön."
+    },
+    {
+      "id": "h4-l63-v01",
+      "zh": "火把节那天，院子里特别热闹。",
+      "words": [
+        "火把|huo3 ba3",
+        "节|jie2",
+        "那|na4",
+        "天|tian1",
+        "院子|yuan4 zi5",
+        "里|li3",
+        "特别|te4 bie2",
+        "热闹|re4 nao5"
+      ],
+      "spoken": "huo2 ba3/jie2/na4/tian1 , yuan4 zi5/li5/te4 bie2/re4 nao5 .",
+      "de": "Am Tag des Fackelfests ist im Hof besonders viel los.",
+      "lit": "An jenem Tag des Fackelfests ist es im Hof besonders lebhaft.",
+      "of": "h4-l63-s01"
+    },
+    {
+      "id": "h4-l63-s08",
+      "zh": "丽娜和欣怡她们俩跟村里的姑娘一起跳舞。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "她们|ta1 men5",
+        "俩|lia3",
+        "跟|gen1",
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "姑娘|gu1 niang5",
+        "一起|yi4 qi3",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "li4 na4/he2/xin1 yi2/ta1 men5/lia3/gen1/cun1/li5/de5/gu1 niang5/yi4 qi3/tiao4 wu3 .",
+      "de": "Lena und Xinyi tanzen beide mit den jungen Frauen aus dem Dorf.",
+      "lit": "Lena und Xinyi, die beiden, tanzen zusammen mit den Mädchen aus dem Dorf."
+    },
+    {
+      "id": "h4-l63-s09",
+      "zh": "跳舞的时候，大家都往左转，只有浩然往右转。",
+      "words": [
+        "跳舞|tiao4 wu3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "往|wang3",
+        "左|zuo3",
+        "转|zhuan3",
+        "只|zhi3",
+        "有|you3",
+        "浩然|hao4 ran2",
+        "往|wang3",
+        "右|you4",
+        "转|zhuan3"
+      ],
+      "spoken": "tiao4 wu3/de5/shi2 hou5 , da4 jia1/dou1/wang2/zuo2/zhuan3 , zhi2/you3/hao4 ran2/wang3/you4/zhuan3 .",
+      "de": "Beim Tanzen drehen sich alle nach links, nur Haoran nach rechts.",
+      "lit": "Beim Tanzen wenden sich alle nach links, nur Haoran wendet sich nach rechts."
+    },
+    {
+      "id": "h4-l63-s10",
+      "zh": "浩然把火把节的照片转给了晓雨。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "火把|huo3 ba3",
+        "节|jie2",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "转|zhuan3",
+        "给|gei3",
+        "了|le5",
+        "晓雨|xiao3 yu3"
+      ],
+      "spoken": "hao4 ran2/ba2/huo2 ba3/jie2/de5/zhao4 pian4/zhuan2/gei3/le5/xiao2 yu3 .",
+      "de": "Haoran leitet die Fotos vom Fackelfest an Xiaoyu weiter.",
+      "lit": "Haoran hat die Fotos des Fackelfests an Xiaoyu weitergeleitet."
+    },
+    {
+      "id": "h4-l63-s11",
+      "zh": "奶奶问：你们俩是一起来的吗？",
+      "words": [
+        "奶奶|nai3 nai5",
+        "问|wen4",
+        "你们|ni3 men5",
+        "俩|lia3",
+        "是|shi4",
+        "一起|yi4 qi3",
+        "来|lai2",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "nai3 nai5/wen4 : ni3 men5/lia3/shi4/yi4 qi3/lai2/de5/ma5 ?",
+      "de": "Die Großmutter fragt: Seid ihr beiden zusammen gekommen?"
+    },
+    {
+      "id": "h4-l63-s12",
+      "zh": "前面往左转，就到导游家了。",
+      "words": [
+        "前面|qian2 mian4",
+        "往|wang3",
+        "左|zuo3",
+        "转|zhuan3",
+        "就|jiu4",
+        "到|dao4",
+        "导游|dao3 you2",
+        "家|jia1",
+        "了|le5"
+      ],
+      "spoken": "qian2 mian5/wang2/zuo2/zhuan3 , jiu4/dao4/dao3 you2/jia1/le5 .",
+      "de": "Vorne links abbiegen, dann ist man bei der Reiseführerin zu Hause.",
+      "lit": "Vorne nach links wenden, dann ist man am Haus der Reiseführerin angekommen."
+    },
+    {
+      "id": "h4-l63-s13",
+      "zh": "我们俩明天一起去吧。",
+      "words": [
+        "我们|wo3 men5",
+        "俩|lia3",
+        "明天|ming2 tian1",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/lia3/ming2 tian1/yi4 qi3/qu4/ba5 .",
+      "de": "Lass uns beide morgen zusammen hingehen.",
+      "lit": "Wir beide gehen morgen zusammen hin."
+    },
+    {
+      "id": "h4-l63-s14",
+      "zh": "这个消息，请你转给大家。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "消息|xiao1 xi5",
+        "请|qing3",
+        "你|ni3",
+        "转|zhuan3",
+        "给|gei3",
+        "大家|da4 jia1"
+      ],
+      "spoken": "zhe4/ge5/xiao1 xi5 , qing2/ni2/zhuan2/gei3/da4 jia1 .",
+      "de": "Bitte leite diese Nachricht an alle weiter.",
+      "lit": "Diese Nachricht, bitte leite sie an alle weiter."
+    },
+    {
+      "id": "h4-l63-s42",
+      "zh": "她们俩一边吃葡萄，一边看大家跳舞。",
+      "words": [
+        "她们|ta1 men5",
+        "俩|lia3",
+        "一边|yi4 bian1",
+        "吃|chi1",
+        "葡萄|pu2 tao5",
+        "一边|yi4 bian1",
+        "看|kan4",
+        "大家|da4 jia1",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "ta1 men5/lia3/yi4 bian1/chi1/pu2 tao5 , yi4 bian1/kan4/da4 jia1/tiao4 wu3 .",
+      "de": "Die beiden essen Trauben und schauen den anderen beim Tanzen zu.",
+      "lit": "Die beiden essen Weintrauben und sehen dabei allen beim Tanzen zu."
+    },
+    {
+      "id": "h4-l63-v02",
+      "zh": "浩然把火把节的照片转给了保罗。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "火把|huo3 ba3",
+        "节|jie2",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "转|zhuan3",
+        "给|gei3",
+        "了|le5",
+        "保罗|bao3 luo2"
+      ],
+      "spoken": "hao4 ran2/ba2/huo2 ba3/jie2/de5/zhao4 pian4/zhuan2/gei3/le5/bao3 luo2 .",
+      "de": "Haoran leitet die Fotos vom Fackelfest an Paul weiter.",
+      "lit": "Haoran hat die Fotos des Fackelfests an Paul weitergeleitet.",
+      "of": "h4-l63-s10"
+    },
+    {
+      "id": "h4-l63-s15",
+      "zh": "丽娜第一次感受到彝族的文化。",
+      "words": [
+        "丽娜|li4 na4",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "感受|gan3 shou4",
+        "到|dao4",
+        "彝族|yi2 zu2",
+        "的|de5",
+        "文化|wen2 hua4"
+      ],
+      "spoken": "li4 na4/di4/yi1/ci4/gan3 shou4/dao4/yi2 zu2/de5/wen2 hua4 .",
+      "de": "Lena erlebt zum ersten Mal die Kultur der Yi.",
+      "lit": "Lena empfindet zum ersten Mal die Kultur der Yi."
+    },
+    {
+      "id": "h4-l63-s16",
+      "zh": "在假日里，在城市工作的年轻人都回村里来了。",
+      "words": [
+        "在|zai4",
+        "假日|jia4 ri4",
+        "里|li3",
+        "在|zai4",
+        "城市|cheng2 shi4",
+        "工作|gong1 zuo4",
+        "的|de5",
+        "年轻|nian2 qing1",
+        "人|ren2",
+        "都|dou1",
+        "回|hui2",
+        "村|cun1",
+        "里|li3",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "zai4/jia4 ri4/li5 , zai4/cheng2 shi4/gong1 zuo4/de5/nian2 qing1/ren2/dou1/hui2/cun1/li5/lai2/le5 .",
+      "de": "Über die Feiertage sind alle jungen Leute, die in der Stadt arbeiten, ins Dorf zurückgekommen.",
+      "lit": "In den Feiertagen sind die jungen Leute, die in der Stadt arbeiten, alle ins Dorf zurückgekommen."
+    },
+    {
+      "id": "h4-l63-s17",
+      "zh": "为了这个节日，村里的人共同准备了一个月。",
+      "words": [
+        "为了|wei4 le5",
+        "这|zhe4",
+        "个|ge4",
+        "节日|jie2 ri4",
+        "村|cun1",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "共同|gong4 tong2",
+        "准备|zhun3 bei4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "月|yue4"
+      ],
+      "spoken": "wei4 le5/zhe4/ge5/jie2 ri4 , cun1/li5/de5/ren2/gong4 tong2/zhun3 bei4/le5/yi2/ge5/yue4 .",
+      "de": "Für dieses Fest haben die Leute im Dorf einen Monat lang gemeinsam alles vorbereitet.",
+      "lit": "Für dieses Fest haben die Leute im Dorf gemeinsam einen Monat lang vorbereitet."
+    },
+    {
+      "id": "h4-l63-s18",
+      "zh": "导游问丽娜：你有什么感受？",
+      "words": [
+        "导游|dao3 you2",
+        "问|wen4",
+        "丽娜|li4 na4",
+        "你|ni3",
+        "有|you3",
+        "什么|shen2 me5",
+        "感受|gan3 shou4"
+      ],
+      "spoken": "dao3 you2/wen4/li4 na4 : ni2/you3/shen2 me5/gan3 shou4 ?",
+      "de": "Die Reiseführerin fragt Lena: Wie fühlt sich das für dich an?",
+      "lit": "Die Reiseführerin fragt Lena: Was hast du für Empfindungen?"
+    },
+    {
+      "id": "h4-l63-s19",
+      "zh": "欣怡和丽娜有很多共同的爱好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "和|he2",
+        "丽娜|li4 na4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "共同|gong4 tong2",
+        "的|de5",
+        "爱好|ai4 hao4"
+      ],
+      "spoken": "xin1 yi2/he2/li4 na4/you2/hen3/duo1/gong4 tong2/de5/ai4 hao4 .",
+      "de": "Xinyi und Lena haben viele gemeinsame Hobbys."
+    },
+    {
+      "id": "h4-l63-s20",
+      "zh": "这个假日，你想去哪儿玩？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "假日|jia4 ri4",
+        "你|ni3",
+        "想|xiang3",
+        "去|qu4",
+        "哪儿|na3 r5",
+        "玩|wan2"
+      ],
+      "spoken": "zhe4/ge5/jia4 ri4 , ni2/xiang3/qu4/na3 r5/wan2 ?",
+      "de": "Wohin möchtest du an diesen freien Tagen fahren?",
+      "lit": "Diese Feiertage, wohin willst du zum Spielen gehen?"
+    },
+    {
+      "id": "h4-l63-s21",
+      "zh": "请说一下你的感受。",
+      "words": [
+        "请|qing3",
+        "说|shuo1",
+        "一下|yi2 xia4",
+        "你|ni3",
+        "的|de5",
+        "感受|gan3 shou4"
+      ],
+      "spoken": "qing3/shuo1/yi2 xia4/ni3/de5/gan3 shou4 .",
+      "de": "Erzähl doch mal, wie es dir dabei ging.",
+      "lit": "Bitte sag kurz deine Empfindung."
+    },
+    {
+      "id": "h4-l63-s43",
+      "zh": "奶奶说，火把节是大家共同的节日。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "说|shuo1",
+        "火把|huo3 ba3",
+        "节|jie2",
+        "是|shi4",
+        "大家|da4 jia1",
+        "共同|gong4 tong2",
+        "的|de5",
+        "节日|jie2 ri4"
+      ],
+      "spoken": "nai3 nai5/shuo1 , huo2 ba3/jie2/shi4/da4 jia1/gong4 tong2/de5/jie2 ri4 .",
+      "de": "Die Großmutter sagt, das Fackelfest ist ein Fest für alle gemeinsam.",
+      "lit": "Die Großmutter sagt, das Fackelfest ist das gemeinsame Fest aller."
+    },
+    {
+      "id": "h4-l63-v03",
+      "zh": "导游问欣怡：你有什么感受？",
+      "words": [
+        "导游|dao3 you2",
+        "问|wen4",
+        "欣怡|xin1 yi2",
+        "你|ni3",
+        "有|you3",
+        "什么|shen2 me5",
+        "感受|gan3 shou4"
+      ],
+      "spoken": "dao3 you2/wen4/xin1 yi2 : ni2/you3/shen2 me5/gan3 shou4 ?",
+      "de": "Die Reiseführerin fragt Xinyi: Wie fühlt sich das für dich an?",
+      "lit": "Die Reiseführerin fragt Xinyi: Was hast du für Empfindungen?",
+      "of": "h4-l63-s18"
+    },
+    {
+      "id": "h4-l63-s22",
+      "zh": "连不爱跳舞的浩然，也跳了一个晚上。",
+      "words": [
+        "连|lian2",
+        "不|bu4",
+        "爱|ai4",
+        "跳舞|tiao4 wu3",
+        "的|de5",
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "跳|tiao4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "晚上|wan3 shang5"
+      ],
+      "spoken": "lian2/bu2/ai4/tiao4 wu3/de5/hao4 ran2 , ye3/tiao4/le5/yi2/ge5/wan3 shang5 .",
+      "de": "Sogar Haoran, der nicht gern tanzt, tanzt den ganzen Abend.",
+      "lit": "Sogar Haoran, der Tanzen nicht mag, hat einen Abend lang getanzt."
+    },
+    {
+      "id": "h4-l63-s23",
+      "zh": "大家跳得很开心，并且一直跳到十二点。",
+      "words": [
+        "大家|da4 jia1",
+        "跳|tiao4",
+        "得|de5",
+        "很|hen3",
+        "开心|kai1 xin1",
+        "并且|bing4 qie3",
+        "一直|yi4 zhi2",
+        "跳|tiao4",
+        "到|dao4",
+        "十|shi2",
+        "二|er4",
+        "点|dian3"
+      ],
+      "spoken": "da4 jia1/tiao4/de5/hen3/kai1 xin1 , bing4 qie3/yi4 zhi2/tiao4/dao4/shi2/er4/dian3 .",
+      "de": "Alle haben großen Spaß beim Tanzen und tanzen bis Mitternacht.",
+      "lit": "Alle tanzen sehr fröhlich und tanzen außerdem ununterbrochen bis zwölf Uhr."
+    },
+    {
+      "id": "h4-l63-s24",
+      "zh": "奶奶对浩然说：明年火把节，带女朋友一起来！",
+      "words": [
+        "奶奶|nai3 nai5",
+        "对|dui4",
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "明年|ming2 nian2",
+        "火把|huo3 ba3",
+        "节|jie2",
+        "带|dai4",
+        "女朋友|nv3 peng2 you5",
+        "一起|yi4 qi3",
+        "来|lai2"
+      ],
+      "spoken": "nai3 nai5/dui4/hao4 ran2/shuo1 : ming2 nian2/huo2 ba3/jie2 , dai4/nv3 peng2 you5/yi4 qi3/lai2 !",
+      "de": "Die Großmutter sagt zu Haoran: Nächstes Jahr zum Fackelfest bringst du deine Freundin mit!",
+      "lit": "Die Großmutter sagt zu Haoran: Nächstes Jahr zum Fackelfest bring die Freundin mit!"
+    },
+    {
+      "id": "h4-l63-s25",
+      "zh": "火把节的晚上，大家不是在唱歌，就是在跳舞。",
+      "words": [
+        "火把|huo3 ba3",
+        "节|jie2",
+        "的|de5",
+        "晚上|wan3 shang5",
+        "大家|da4 jia1",
+        "不|bu4",
+        "是|shi4",
+        "在|zai4",
+        "唱|chang4",
+        "歌|ge1",
+        "就|jiu4",
+        "是|shi4",
+        "在|zai4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "huo2 ba3/jie2/de5/wan3 shang5 , da4 jia1/bu2/shi4/zai4/chang4/ge1 , jiu4/shi4/zai4/tiao4 wu3 .",
+      "de": "Am Abend des Fackelfests singen oder tanzen alle.",
+      "lit": "Am Abend des Fackelfests sind alle entweder beim Singen oder beim Tanzen."
+    },
+    {
+      "id": "h4-l63-s26",
+      "zh": "等回了北京，浩然要把照片给大家看。",
+      "words": [
+        "等|deng3",
+        "回|hui2",
+        "了|le5",
+        "北京|bei3 jing1",
+        "浩然|hao4 ran2",
+        "要|yao4",
+        "把|ba3",
+        "照片|zhao4 pian4",
+        "给|gei3",
+        "大家|da4 jia1",
+        "看|kan4"
+      ],
+      "spoken": "deng3/hui2/le5/bei3 jing1 , hao4 ran2/yao4/ba3/zhao4 pian4/gei3/da4 jia1/kan4 .",
+      "de": "Sobald sie zurück in Peking sind, will Haoran allen die Fotos zeigen.",
+      "lit": "Wenn sie nach Peking zurück sind, will Haoran die Fotos allen zum Ansehen geben."
+    },
+    {
+      "id": "h4-l63-s27",
+      "zh": "明天，他们将离开这个村。",
+      "words": [
+        "明天|ming2 tian1",
+        "他们|ta1 men5",
+        "将|jiang1",
+        "离开|li2 kai1",
+        "这|zhe4",
+        "个|ge4",
+        "村|cun1"
+      ],
+      "spoken": "ming2 tian1 , ta1 men5/jiang1/li2 kai1/zhe4/ge5/cun1 .",
+      "de": "Morgen werden sie das Dorf verlassen."
+    },
+    {
+      "id": "h4-l63-s28",
+      "zh": "一来一回，这次旅行一共两个星期。",
+      "words": [
+        "一|yi1",
+        "来|lai2",
+        "一|yi1",
+        "回|hui2",
+        "这|zhe4",
+        "次|ci4",
+        "旅行|lv3 xing2",
+        "一共|yi2 gong4",
+        "两|liang3",
+        "个|ge4",
+        "星期|xing1 qi1"
+      ],
+      "spoken": "yi4/lai2/yi4/hui2 , zhe4/ci4/lv3 xing2/yi2 gong4/liang3/ge5/xing1 qi1 .",
+      "de": "Mit Hin- und Rückreise dauert die Reise insgesamt zwei Wochen.",
+      "lit": "Ein Hin und ein Zurück, diese Reise ist insgesamt zwei Wochen."
+    },
+    {
+      "id": "h4-l63-s29",
+      "zh": "这个假日，丽娜他们过得特别开心。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "假日|jia4 ri4",
+        "丽娜|li4 na4",
+        "他们|ta1 men5",
+        "过|guo4",
+        "得|de5",
+        "特别|te4 bie2",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "zhe4/ge5/jia4 ri4 , li4 na4/ta1 men5/guo4/de5/te4 bie2/kai1 xin1 .",
+      "de": "Diese freien Tage verbringen Lena und die anderen besonders fröhlich.",
+      "lit": "Diese Feiertage haben Lena und die anderen besonders fröhlich verbracht."
+    },
+    {
+      "id": "h4-l63-s44",
+      "zh": "丽娜用零钱买了一些葡萄。",
+      "words": [
+        "丽娜|li4 na4",
+        "用|yong4",
+        "零钱|ling2 qian2",
+        "买|mai3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "葡萄|pu2 tao5"
+      ],
+      "spoken": "li4 na4/yong4/ling2 qian2/mai3/le5/yi4 xie1/pu2 tao5 .",
+      "de": "Lena kauft mit Kleingeld ein paar Weintrauben.",
+      "lit": "Lena hat mit Kleingeld einige Weintrauben gekauft."
+    },
+    {
+      "id": "h4-l63-v04",
+      "zh": "奶奶对浩然说：明年火把节，带女朋友一起来玩！",
+      "words": [
+        "奶奶|nai3 nai5",
+        "对|dui4",
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "明年|ming2 nian2",
+        "火把|huo3 ba3",
+        "节|jie2",
+        "带|dai4",
+        "女朋友|nv3 peng2 you5",
+        "一起|yi4 qi3",
+        "来|lai2",
+        "玩|wan2"
+      ],
+      "spoken": "nai3 nai5/dui4/hao4 ran2/shuo1 : ming2 nian2/huo2 ba3/jie2 , dai4/nv3 peng2 you5/yi4 qi3/lai2/wan2 !",
+      "de": "Die Großmutter sagt zu Haoran: Nächstes Jahr zum Fackelfest bringst du deine Freundin mit, zum Feiern!",
+      "lit": "Die Großmutter sagt zu Haoran: Nächstes Jahr zum Fackelfest bring die Freundin mit, zum Spielen!",
+      "of": "h4-l63-s24"
     }
   ]
 }
