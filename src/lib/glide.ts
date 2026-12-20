@@ -10,7 +10,18 @@
 // oder vor dem ersten Messen markiert sich der gewählte Knopf wie bisher selbst.
 import { WAVE, edgesOf, heightFor, settle, simulate } from './jelly'
 import { shockWave } from './shock'
-import { frameStretch, leanShift, lensScale, liquid, overrun, pickIndex, shapeOf, wallShift, type Drop } from './liquid'
+import {
+  frameStretch,
+  leanShift,
+  lensScale,
+  liquid,
+  overrun,
+  pickIndex,
+  shapeOf,
+  wallShift,
+  type Course,
+  type Drop,
+} from './liquid'
 import { haptic } from './haptics'
 import { tabFraction } from './tab-pager'
 import { still } from './motion'
@@ -106,6 +117,14 @@ export const FIRM: Feel = { jelly: 0.55, lens: 0.6, kick: 0.6, stretch: true, sh
 const UPRIGHT: Feel = { jelly: 0.35, lens: 0.35, kick: 0.5, stretch: false, shock: 0.5 }
 
 /**
+ * Safari (iPhone, iPad) zeichnet im Stromsparmodus, was die App selbst Bild für Bild bewegt, nur mit 30 Bildern/s;
+ * Browser-Animationen laufen weiter mit voller Bildrate. Dort spielt der Browser den Weg des Tropfens ab, sobald ihn
+ * kein Finger hält (vorausgerechnet, `liquid` mit `ahead`), wie schon die Seiten der Menüleiste. Chrome drosselt so
+ * nicht; dort bleibt es beim Zeichnen je Bild. Am Finger zeichnet die App auch in Safari selbst.
+ */
+const AHEAD = typeof CSS !== 'undefined' && CSS.supports('-webkit-touch-callout', 'none')
+
+/**
  * Die Knöpfe der Leiste als weiche Kette (lib/jelly.ts): Der Knopf, auf dem der Tropfen landet, bekommt seinen Stoß
  * in Fahrtrichtung mit, die Nachbarn schwingen nach. Die Leiste hängt an beiden Enden.
  */
@@ -197,7 +216,13 @@ function glideMark(
   }
 
   /** Mitten der Plätze und die Knöpfe dazu, gemessen beim Setzen des Ziels und beim Greifen (nicht in jedem Bild) */
-  let laid: { items: HTMLElement[]; x: number[]; w: number[]; width: number } = { items: [], x: [], w: [], width: 0 }
+  let laid: { items: HTMLElement[]; x: number[]; w: number[]; width: number; frame: { w: number; h: number } } = {
+    items: [],
+    x: [],
+    w: [],
+    width: 0,
+    frame: { w: 0, h: 0 },
+  }
   const measure = () => {
     const all = items()
     const spots = all.map(spot)
@@ -207,6 +232,7 @@ function glideMark(
       x: spots.filter((p) => !!p).map((p) => p.x),
       w: ok.map((e) => (vertical ? e.offsetHeight : e.offsetWidth)),
       width: vertical ? box.offsetHeight : box.offsetWidth,
+      frame: { w: frame(box)?.offsetWidth ?? 0, h: frame(box)?.offsetHeight ?? 0 },
     }
     // die äußersten Plätze sind die Wände, an denen der Tropfen abprallt
     if (laid.x.length) Object.assign(drop.target, { lo: laid.x[0], hi: laid.x[laid.x.length - 1] })
@@ -216,7 +242,11 @@ function glideMark(
   /** Lupe und Leiste stehen gerade nicht in Ruhe */
   let bent = false
 
-  const draw = (b: Drop) => {
+  /**
+   * Wie der Tropfen bei `b` aussieht: transform der Markierung, Lupe je Knopf und die Leiste (transform um ihre Mitte;
+   * die Seite, an der sie festhält, steckt in der Verschiebung). Nur gerechnet, damit es auch als Animation geht.
+   */
+  const look = (b: Drop) => {
     const s = shapeOf(b, 1, feel().jelly)
     // angehoben wächst die Markierung aus ihrer Ruheform zu dem, was sie bedeckt (lens), und noch etwas darüber hinaus
     const t = cover ? Math.max(0, Math.min(1.15, b.lift)) : 0
@@ -229,11 +259,49 @@ function glideMark(
     const across = `${cy - rest.h / 2}px`
     const sa = rest.w ? w / rest.w : 1
     const sc = rest.h ? h / rest.h : 1
-    mark.style.transform = vertical
+    const markAt = vertical
       ? `translate(${across}, ${along}) scale(${sc}, ${sa})`
       : `translate(${along}, ${across}) scale(${sa}, ${sc})`
+    // Lupe: unter ihm erscheinen die Knöpfe vergrößert wie unter Glas
+    const lift = Math.max(0, b.lift)
+    const into = b.into ?? 0
+    const active = lift > 0.01 || !!grab?.moved || Math.abs(into) > 0.05
+    const { x: at } = laid
+    const lens = laid.items.map((_, i) => {
+      const l = active ? lensScale(at[i] - b.x, w / 2 + laid.w[i] / 4, lift) : 1
+      const m = 1 + (l - 1) * feel().lens
+      return m > 1.001 ? `scale(${m})` : ''
+    })
+    // läuft der Tropfen über das Ende hinaus, gibt die Leiste dort ein wenig mit nach; gegriffen wird sie etwas größer
+    const st = frameStretch(into * FRAME_GIVE, laid.width, grab ? lift : 0)
+    const [sx, sy] = vertical ? [st.sy, st.sx] : [st.sx, st.sy]
+    let bar = ''
+    if (active && at.length && (sx !== 1 || sy !== 1)) {
+      // fest an einer Seite: um die Mitte skaliert und so verschoben, dass diese Seite stehen bleibt
+      const side = st.anchor === 'left' ? 1 : st.anchor === 'right' ? -1 : 0
+      const shift = vertical ? ((sy - 1) * laid.frame.h) / 2 : ((sx - 1) * laid.frame.w) / 2
+      const move = vertical ? `translate(0px, ${side * shift}px) ` : `translate(${side * shift}px, 0px) `
+      bar = `${side ? move : ''}scale(${sx}, ${sy})`
+    }
+    return { mark: markAt, lens, bar, active }
+  }
+  /** das Aussehen setzen; Lupe und Leiste nur, wenn sie nicht ohnehin in Ruhe stehen (oder `all`) */
+  const paint = (l: ReturnType<typeof look>, all = false) => {
+    mark.style.transform = l.mark
+    if (!l.active && !bent && !all) return
+    laid.items.forEach((e, i) => (e.style.transform = l.lens[i] ?? ''))
+    const f = frame(box)
+    if (f) {
+      f.style.transformOrigin = ''
+      f.style.transform = l.bar
+    }
+  }
+  /** `shown`: Der Browser spielt den Weg gerade als Animation ab, gesetzt werden dann nur Zustände */
+  const draw = (b: Drop, shown = false) => {
+    const l = look(b)
+    if (!shown) paint(l)
     mark.classList.toggle('lifted', b.lift > 0.35)
-    bend(b, w)
+    flags(b, l.active)
     if (track) report(b)
   }
   /** meldet die Lage an `track`, solange gezogen wird und bis der Tropfen danach steht */
@@ -251,32 +319,13 @@ function glideMark(
     tracking = false
     track!(null)
   }
-  /**
-   * Was der Tropfen mitbewegt: Unter ihm erscheinen die Knöpfe vergrößert wie unter Glas, beim Ziehen färbt sich der
-   * Knopf darunter schon, und die Leiste selbst wird gegriffen etwas größer und dehnt sich über ihre Enden hinaus.
-   */
-  const bend = (b: Drop, w: number) => {
-    const lift = Math.max(0, b.lift)
-    const into = b.into ?? 0
-    const active = lift > 0.01 || !!grab?.moved || Math.abs(into) > 0.05
+  /** Zustände, die der Tropfen mitbringt: Leiste in Bewegung, beim Ziehen färbt sich der Knopf darunter schon */
+  const flags = (b: Drop, active: boolean) => {
     if (!active && !bent) return
     bent = active
-    const { items: all, x } = laid
-    all.forEach((e, i) => {
-      const lens = active ? lensScale(x[i] - b.x, w / 2 + laid.w[i] / 4, lift) : 1
-      const m = 1 + (lens - 1) * feel().lens
-      e.style.transform = m > 1.001 ? `scale(${m})` : ''
-    })
-    const f = frame(box)
-    if (f && x.length) {
-      // läuft der Tropfen über das Ende hinaus, gibt die Leiste dort ein wenig mit nach
-      const st = frameStretch(into * FRAME_GIVE, laid.width, grab ? lift : 0)
-      f.style.transformOrigin = vertical ? ({ left: 'top', right: 'bottom' } as Record<string, string>)[st.anchor] ?? st.anchor : st.anchor
-      const [sx, sy] = vertical ? [st.sy, st.sx] : [st.sx, st.sy]
-      f.style.transform = active && (sx !== 1 || sy !== 1) ? `scale(${sx}, ${sy})` : ''
-    }
     box.classList.toggle('bending', active)
     // beim Ziehen: der Knopf darunter färbt sich, an jedem neuen gibt es eine Rast
+    const { items: all, x } = laid
     const now = grab?.moved && x.length ? pickIndex(x, b.x, 0) : -1
     if (now !== under) {
       if (under >= 0) all[under]?.classList.remove('under')
@@ -287,6 +336,42 @@ function glideMark(
       under = now
       box.classList.toggle('dragging', now >= 0)
     }
+  }
+  /** der Weg, den der Browser gerade abspielt (Markierung, Lupe, Leiste) */
+  let playing: Animation[] = []
+  /**
+   * Ohne Finger unterwegs (nur Safari, siehe `AHEAD`): den vorausgerechneten Weg als Animationen abspielen, Bild für
+   * Bild als Keyframes, ab derselben Startzeit wie die Rechnung. `null`: abbrechen und den Stand selbst setzen.
+   */
+  const ahead = (c: Course | null, start: number) => {
+    for (const a of playing) a.cancel()
+    playing = []
+    if (!c) {
+      const b = drop.body
+      if (b) paint(look(b), true)
+      return false
+    }
+    if (!AHEAD) return false
+    const looks = c.frames.map(look)
+    const timing: KeyframeAnimationOptions = { duration: (c.frames.length - 1) * c.dt * 1000, easing: 'linear', fill: 'both' }
+    const play = (el: Element, frames: string[]) => {
+      const a = el.animate(
+        frames.map((transform) => ({ transform: transform || 'none' })),
+        timing,
+      )
+      a.startTime = start
+      playing.push(a)
+    }
+    play(mark, looks.map((l) => l.mark))
+    laid.items.forEach((e, i) => {
+      if (looks.some((l) => l.lens[i])) play(e, looks.map((l) => l.lens[i]))
+    })
+    const f = frame(box)
+    if (f && looks.some((l) => l.bar)) {
+      f.style.transformOrigin = ''
+      play(f, looks.map((l) => l.bar))
+    }
+    return true
   }
   const drop = liquid(
     draw,
@@ -309,6 +394,7 @@ function glideMark(
       const all = items()
       ripple(all, side > 0 ? all.length - 1 : 0, v * BUMP, vertical, feel())
     },
+    ahead,
   )
   const shock = shockWave(mark)
 

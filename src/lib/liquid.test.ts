@@ -1,5 +1,21 @@
-import { describe, expect, it } from 'vitest'
-import { LIQUID, advance, edgesOf, overrun, pickIndex, restAt, resting, shapeOf, stretchFor, wallShift, type Drop, type DropTarget } from './liquid'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import {
+  LIQUID,
+  advance,
+  course,
+  edgesOf,
+  liquid,
+  overrun,
+  pickIndex,
+  restAt,
+  resting,
+  shapeOf,
+  stretchFor,
+  wallShift,
+  type Course,
+  type Drop,
+  type DropTarget,
+} from './liquid'
 
 /** den Tropfen in 60-Hz-Schritten laufen lassen, bis er ruht (höchstens `ms`) */
 function run(b: Drop, t: DropTarget, ms = 3000) {
@@ -113,6 +129,93 @@ describe('liquid', () => {
     expect(pickIndex(centers, 90, 800)).toBe(1)
     expect(pickIndex(centers, 210, -900)).toBe(1)
     expect(pickIndex(centers, 400, 0)).toBe(2)
+  })
+})
+
+describe('vorausgerechneter Weg', () => {
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('rechnet bis zur Ruhe, setzt sich unterwegs genau einmal und meldet den Anprall an der Wand', () => {
+    const t: DropTarget = { x: 300, w: 60, lift: 1, held: false, lo: 60, hi: 300 }
+    const c = course(restAt({ x: 60, w: 60 }), t, 240)
+    const end = c.frames.at(-1)!
+    expect(end.x).toBeCloseTo(300)
+    expect(end.lift).toBe(0)
+    expect(c.events.filter((e) => e.kind === 'landed')).toHaveLength(1)
+    expect(c.events.find((e) => e.kind === 'bumped')).toMatchObject({ side: 1 })
+    // das Ziel draußen bleibt unberührt
+    expect(t.lift).toBe(1)
+    // Bild für Bild dieselbe Rechnung wie advance in 60-Hz-Schritten (bis er sich setzt)
+    const landed = c.events.find((e) => e.kind === 'landed')!.i
+    let b = restAt({ x: 60, w: 60 })
+    for (let i = 1; i < landed; i++) {
+      b = advance(b, t, 1 / 60)
+      expect(c.frames[i].x).toBeCloseTo(b.x, 6)
+    }
+  })
+
+  /** Schleife mit eigener Uhr: rAF nur alle `every` ms (gedrosselt), Browser spielt den Weg ab */
+  function setup(every: number) {
+    let now = 1000
+    let pending: FrameRequestCallback | null = null
+    vi.stubGlobal('performance', { now: () => now })
+    vi.stubGlobal('requestAnimationFrame', (cb: FrameRequestCallback) => ((pending = cb), 1))
+    vi.stubGlobal('cancelAnimationFrame', () => (pending = null))
+    const shown: [Drop, boolean][] = []
+    const plays: (Course | null)[] = []
+    const landed = vi.fn()
+    const drop = liquid(
+      (b, s = false) => shown.push([b, s]),
+      landed,
+      undefined,
+      (c) => (plays.push(c), !!c),
+    )
+    const run = (ms: number) => {
+      for (let t = 0; t < ms; t += every) {
+        now += every
+        const cb = pending
+        pending = null
+        cb?.(now)
+      }
+    }
+    return { drop, shown, plays, landed, run, at: () => now }
+  }
+
+  it('spielt den Weg ab und liest gedrosselt nur das Bild zur Zeit ab', () => {
+    const { drop, shown, plays, landed, run } = setup(1000 / 30)
+    drop.set({ x: 0, w: 60, lo: 0, hi: 200 }, true)
+    drop.set({ x: 200, w: 60 })
+    const c = plays[0]!
+    expect(c.frames.length).toBeGreaterThan(10)
+    run(200)
+    // gezeigt wird er vom Browser; die Schleife setzt nur Zustände, mit dem Bild zur jeweiligen Zeit
+    const mid = shown.at(-1)!
+    expect(mid[1]).toBe(true)
+    expect(c.frames).toContain(mid[0])
+    run(3000)
+    expect(landed).toHaveBeenCalledTimes(1)
+    // am Ende setzt die Schleife den Stand selbst und beendet das Abspielen
+    expect(shown.at(-1)![1]).toBe(false)
+    expect(shown.at(-1)![0].x).toBeCloseTo(200)
+    expect(plays.at(-1)).toBeNull()
+    expect(drop.target.lift).toBe(0)
+  })
+
+  it('greift der Finger mitten im Weg zu, übernimmt die Schleife den Stand von jetzt', () => {
+    const { drop, shown, plays, run } = setup(1000 / 30)
+    drop.set({ x: 0, w: 60, lo: 0, hi: 200 }, true)
+    drop.set({ x: 200, w: 60 })
+    const c = plays[0]!
+    run(150)
+    drop.set({ x: 120, held: true, lift: 1 })
+    expect(plays.at(-1)).toBeNull()
+    // Stand von jetzt (5 gedrosselte Bilder, 167 ms): Bild 10 bei 60 Hz, auch wenn zuletzt Bild 9 abgelesen wurde
+    const now = shown.at(-1)!
+    expect(now[1]).toBe(false)
+    expect(now[0].x).toBeCloseTo(c.frames[10].x, 3)
+    expect(now[0].lift).toBeCloseTo(c.frames[10].lift, 3)
+    // am Finger wird nichts vorausgerechnet
+    expect(plays.filter((p) => p)).toHaveLength(1)
   })
 })
 

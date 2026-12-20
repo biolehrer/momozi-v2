@@ -230,76 +230,209 @@ export interface Liquid {
   stop(): void
 }
 
+/** Was der Tropfen auf dem Weg erlebt: angekommen (setzt sich) oder an eine Wand gestoßen, mit dem Tempo davor */
+export type DropEvent = { kind: 'landed'; v: number } | { kind: 'bumped'; side: number; v: number }
+
+/** Lauf ohne Finger: der Tropfen, sein Ziel und die Länge des Wegs, solange er unterwegs angehoben ist */
+interface Run {
+  b: Drop
+  target: DropTarget
+  travel: number
+}
+
+/**
+ * Ein Bild weiter (dt s): rechnen, auf dem letzten Stück des Wegs setzen, in Ruhe genau aufs Ziel legen. Gibt zurück,
+ * was dabei geschah, und ob er weiterläuft.
+ */
+function tick(r: Run, dt: number): { events: DropEvent[]; moving: boolean } {
+  const events: DropEvent[] = []
+  const before = r.b
+  let b = advance(before, r.target, dt)
+  // eben an die Wand gestoßen: mit dem Tempo davor
+  if (!before.into && b.into) events.push({ kind: 'bumped', side: Math.sign(b.into), v: before.v })
+  if (r.travel && Math.abs(r.target.x - b.x) <= r.travel * LIQUID.landAt) {
+    r.travel = 0
+    r.target.lift = 0
+    events.push({ kind: 'landed', v: b.v })
+  }
+  const t = r.target
+  if (resting(b, t))
+    b = { ...restAt({ x: Math.max(t.lo ?? -Infinity, Math.min(t.hi ?? Infinity, t.x)), w: t.w }, b.lean), lift: t.lift }
+  r.b = b
+  return { events, moving: !resting(b, t) || !!r.travel }
+}
+
+/** Ein vorausgerechneter Lauf: Bild i zeigt den Tropfen nach i · dt Sekunden, `events` nennt das Bild, in dem es geschah */
+export interface Course {
+  dt: number
+  frames: Drop[]
+  events: (DropEvent & { i: number })[]
+}
+
+/**
+ * Wie der Tropfen ohne Finger weiterläuft, Bild für Bild (60 Hz), bis er ruht (höchstens `max` s): dieselbe Rechnung
+ * wie die Schleife in `liquid`. So kann ihn der Browser als Animation abspielen (siehe `ahead` dort).
+ */
+export function course(b: Drop, target: DropTarget, travel: number, dt = 1 / 60, max = 4): Course {
+  const r: Run = { b, target: { ...target }, travel }
+  const frames = [b]
+  const events: Course['events'] = []
+  for (let i = 1; i <= max / dt; i++) {
+    const step = tick(r, dt)
+    frames.push(r.b)
+    for (const e of step.events) events.push({ ...e, i })
+    if (!step.moving) break
+  }
+  return { dt, frames, events }
+}
+
 /**
  * Die Schleife: rechnet je Bild weiter und ruft `draw`, bis der Tropfen ruht. Bekommt er ein neues Ziel, ohne am
  * Finger zu hängen, hebt er sich und setzt sich auf dem letzten Stück wieder (`landed` mit seiner Geschwindigkeit).
  * Stößt er an eine Wand, meldet `bumped` die Seite (+1 rechts, −1 links) und sein Tempo davor.
+ *
+ * `ahead`: Läuft er ohne Finger, rechnet die Schleife den ganzen Weg voraus und bietet ihn an (Startzeit wie
+ * `performance.now()`). Spielt ihn der Browser ab (Rückgabe true), liest sie danach nur noch das Bild zur Zeit ab und
+ * ruft `draw(b, true)`: gezeigt wird er schon. Endet der Lauf vorzeitig (neues Ziel, Finger), kommt `ahead(null)`.
  */
-export function liquid(draw: (b: Drop) => void, landed?: (v: number) => void, bumped?: (side: number, v: number) => void): Liquid {
-  let b: Drop | null = null
-  const target: DropTarget = { x: 0, w: 0, lift: 0, held: false }
+export function liquid(
+  draw: (b: Drop, shown?: boolean) => void,
+  landed?: (v: number) => void,
+  bumped?: (side: number, v: number) => void,
+  ahead?: (c: Course | null, start: number) => boolean,
+): Liquid {
+  const run: Run = { b: null as unknown as Drop, target: { x: 0, w: 0, lift: 0, held: false }, travel: 0 }
+  let has = false
   let raf = 0
   let last = 0
-  /** unterwegs zu einem neuen Ziel: Länge des Wegs */
-  let travel = 0
+  /** zu welcher Zeit (ms) der Stand `run.b` gehört */
+  let bAt = 0
+  /** der Lauf, den der Browser gerade abspielt, seit `start` (ms), zuletzt gezeigt Bild `at` */
+  let played: { c: Course; start: number; at: number } | null = null
+
+  const fire = (events: DropEvent[]) => {
+    for (const e of events) {
+      if (e.kind === 'bumped') bumped?.(e.side, e.v)
+      else landed?.(e.v)
+    }
+  }
+  /** Bild des abgespielten Laufs zur Zeit `now`; was bis dahin geschah, wird gemeldet */
+  const follow = (p: NonNullable<typeof played>, now: number) => {
+    const k = Math.max(p.at, Math.min(p.c.frames.length - 1, Math.floor((now - p.start) / 1000 / p.c.dt)))
+    const due = p.c.events.filter((e) => e.i > p.at && e.i <= k)
+    for (const e of due) {
+      if (e.kind === 'landed') {
+        run.travel = 0
+        run.target.lift = 0
+      }
+    }
+    p.at = k
+    run.b = p.c.frames[k]
+    fire(due)
+    return k === p.c.frames.length - 1
+  }
+  /** den abgespielten Lauf an der Stelle von jetzt übernehmen (genau, zwischen zwei Bildern) und selbst weiterrechnen */
+  const unplay = () => {
+    if (!played) return
+    const p = played
+    played = null
+    const now = performance.now()
+    const end = follow(p, now)
+    const rest = (now - p.start) / 1000 - p.at * p.c.dt
+    if (!end && rest > 1e-4) run.b = advance(run.b, run.target, rest)
+    bAt = now
+    ahead?.(null, 0)
+    draw(run.b)
+  }
 
   const frame = (now: number) => {
     raf = 0
-    if (!b) return
+    if (!has) return
+    if (played) {
+      const done = follow(played, now)
+      bAt = now
+      if (done) {
+        played = null
+        draw(run.b)
+        ahead?.(null, 0)
+      } else {
+        draw(run.b, true)
+        schedule()
+      }
+      return
+    }
     const dt = Math.min(1 / 30, Math.max(0, (now - last) / 1000))
     last = now
-    const before = b
-    b = advance(b, target, dt)
-    // eben an die Wand gestoßen: mit dem Tempo davor
-    if (!before.into && b.into) bumped?.(Math.sign(b.into), before.v)
-    if (travel && Math.abs(target.x - b.x) <= travel * LIQUID.landAt) {
-      travel = 0
-      target.lift = 0
-      landed?.(b.v)
-    }
-    if (resting(b, target)) b = { ...restAt({ x: Math.max(target.lo ?? -Infinity, Math.min(target.hi ?? Infinity, target.x)), w: target.w }, b.lean), lift: target.lift }
-    draw(b)
-    if (!resting(b, target) || travel) schedule()
+    const step = tick(run, dt)
+    bAt = now
+    fire(step.events)
+    draw(run.b)
+    if (step.moving) schedule()
   }
   const schedule = () => {
     if (raf) return
     last = performance.now()
     raf = requestAnimationFrame(frame)
   }
+  /** ohne Finger unterwegs: den Weg vorausrechnen und, wenn der Browser ihn abspielt, nur noch ablesen */
+  const plan = () => {
+    if (!ahead || run.target.held) return
+    // läuft er schon, gehört sein Stand zum letzten Bild: ab dann, sonst ab jetzt
+    const start = raf ? bAt : performance.now()
+    const c = course(run.b, run.target, run.travel)
+    if (c.frames.length > 2 && ahead(c, start)) played = { c, start, at: 0 }
+  }
 
   return {
     set(t, jump = false) {
+      // dasselbe Ziel noch einmal (die Leiste misst neu): Der Lauf geht einfach weiter
+      const same = (Object.keys(t) as (keyof DropTarget)[]).every((k) => {
+        const a = run.target[k]
+        const b = t[k]
+        return typeof a === 'number' && typeof b === 'number' ? Math.abs(a - b) < 0.5 : a === b
+      })
+      if (played && !jump && same) return
+      unplay()
+      const target = run.target
       const was = target.x
       const wasHeld = target.held
       Object.assign(target, t)
-      if (!b || jump || still()) {
+      if (!has || jump || still()) {
         // ohne Bewegung an die Stelle: ein Anheben unterwegs endet damit (sonst bliebe er angehoben stehen)
         if (t.lift === undefined && !target.held) target.lift = 0
-        b = { ...restAt(target), lift: still() ? 0 : target.lift }
-        travel = 0
-        draw(b)
+        run.b = { ...restAt(target), lift: still() ? 0 : target.lift }
+        has = true
+        run.travel = 0
+        draw(run.b)
         return
       }
-      if (target.held) travel = 0
+      if (target.held) run.travel = 0
       else if (t.x !== undefined && (wasHeld || Math.abs(t.x - was) > 1)) {
         // neues Ziel oder losgelassen: angehoben hinüber, auf dem letzten Stück setzt er sich
-        const far = Math.abs(target.x - b.x)
+        const far = Math.abs(target.x - run.b.x)
         if (far > 4) {
-          travel = far
+          run.travel = far
           target.lift = 1
         } else if (wasHeld) {
-          travel = 0
+          run.travel = 0
           target.lift = 0
-          landed?.(b.v)
+          landed?.(run.b.v)
         }
       }
+      plan()
       schedule()
     },
     get body() {
-      return b
+      return has ? run.b : null
     },
-    target,
+    get target() {
+      return run.target
+    },
     stop() {
+      if (played) {
+        played = null
+        ahead?.(null, 0)
+      }
       if (raf) cancelAnimationFrame(raf)
       raf = 0
     },
