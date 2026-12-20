@@ -363,26 +363,57 @@ function deliveryScooter(x: number, y: number, s: number, dir = 1): { body: stri
 }
 
 /** Fabrikhalle am Stadtrand: lang und flach mit Fensterband und Oberlichtern auf dem Dach */
-function factoryHall(x: number, y: number, w: number, h: number, kind = 0): { body: string; band: string; lights: string; doors: string } {
-  // flaches Satteldach oder Tonnendach, oben ein Fensterband, unten Rolltore
+function factoryHall(
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  kind = 0,
+  r: () => number = () => 0.5,
+): { body: string; band: string; lights: string; doors: string } {
+  // Dachform nach `kind`: 0 flaches Satteldach, 1 Tonnendach, 2 Sheddach, 3 Flachdach mit Oberlichtaufsatz, 4 mehrere
+  // kleine Giebel nebeneinander; die Fenster mal als durchgehendes Band, mal einzeln, mal hoch oben unter dem Dach
   const top = y - h
-  const body =
-    rect(x, top, w, h) +
-    (kind % 2
-      ? `M${f(x - 2)} ${f(top)} Q${f(x + w / 2)} ${f(top - h * 0.55)} ${f(x + w + 2)} ${f(top)} Z`
-      : `M${f(x - 2)} ${f(top)} L${f(x + w / 2)} ${f(top - h * 0.3)} L${f(x + w + 2)} ${f(top)} Z`)
-  let band = ''
-  const n = Math.max(3, Math.round(w / (h * 0.22)))
-  for (let k = 0; k < n; k++) band += rect(x + w * 0.04 + (k * w * 0.92) / n + 1, top + h * 0.16, (w * 0.92) / n - 2, h * 0.18)
-  let doors = ''
-  const nd = w > h * 4 ? 2 : 1
-  for (let k = 0; k < nd; k++) {
-    const dx = x + w * (nd === 1 ? 0.55 : 0.2 + k * 0.45)
-    band += rect(dx, y - h * 0.52, w * 0.16, h * 0.52)
-    for (let ly = y - h * 0.48; ly < y - 1; ly += h * 0.08) doors += `M${f(dx + 1)} ${f(ly)} H${f(dx + w * 0.16 - 1)}`
-  }
+  let body = rect(x, top, w, h)
   let lights = ''
-  if (kind % 2 === 0) for (let lx = x + w * 0.1; lx < x + w * 0.9; lx += w * 0.16) lights += rect(lx, top - h * 0.3 * (1 - Math.abs(lx + w * 0.03 - x - w / 2) / (w / 2)) - 1, w * 0.06, h * 0.06)
+  const k5 = kind % 5
+  if (k5 === 0) body += `M${f(x - 2)} ${f(top)} L${f(x + w / 2)} ${f(top - h * 0.3)} L${f(x + w + 2)} ${f(top)} Z`
+  else if (k5 === 1) body += `M${f(x - 2)} ${f(top)} Q${f(x + w / 2)} ${f(top - h * 0.55)} ${f(x + w + 2)} ${f(top)} Z`
+  else if (k5 === 2) {
+    const n = Math.max(3, Math.round(w / (h * 0.45)))
+    const sw = w / n
+    for (let k = 0; k < n; k++) {
+      body += `M${f(x + k * sw)} ${f(top)} L${f(x + (k + 0.8) * sw)} ${f(top - h * 0.28)} V${f(top)} Z`
+      lights += `M${f(x + (k + 0.8) * sw)} ${f(top - h * 0.26)} L${f(x + (k + 1) * sw)} ${f(top)} H${f(x + (k + 0.8) * sw)} Z`
+    }
+  } else if (k5 === 3) {
+    body += rect(x + w * 0.25, top - h * 0.22, w * 0.5, h * 0.22)
+    for (let lx = x + w * 0.28; lx < x + w * 0.7; lx += w * 0.07) lights += rect(lx, top - h * 0.17, w * 0.045, h * 0.12)
+  } else {
+    const n = 2 + Math.floor(r() * 2)
+    const sw = w / n
+    for (let k = 0; k < n; k++) body += `M${f(x + k * sw)} ${f(top)} L${f(x + (k + 0.5) * sw)} ${f(top - h * 0.35)} L${f(x + (k + 1) * sw)} ${f(top)} Z`
+  }
+  let band = ''
+  const look = Math.floor(r() * 3)
+  const n = Math.max(3, Math.round(w / (h * (0.18 + r() * 0.12))))
+  for (let k = 0; k < n; k++) {
+    const bx = x + w * 0.04 + (k * w * 0.92) / n + 1
+    const bw = (w * 0.92) / n - 2
+    if (look === 0) band += rect(bx, top + h * 0.16, bw, h * 0.18)
+    else if (look === 1) band += rect(bx + bw * 0.25, top + h * 0.12, bw * 0.5, h * 0.3)
+    else band += rect(bx + bw * 0.1, top + h * 0.06, bw * 0.8, h * 0.1)
+  }
+  let doors = ''
+  const nd = 1 + Math.floor(r() * (w > h * 4 ? 3 : 2))
+  for (let k = 0; k < nd; k++) {
+    const dw = w * (0.1 + r() * 0.06)
+    const dx = x + w * (0.08 + ((k + 0.5) / nd) * 0.84) - dw / 2
+    const dh = h * (0.4 + r() * 0.15)
+    band += rect(dx, y - dh, dw, dh)
+    for (let ly = y - dh + h * 0.05; ly < y - 1; ly += h * 0.08) doors += `M${f(dx + 1)} ${f(ly)} H${f(dx + dw - 1)}`
+  }
+  if (k5 === 0) for (let lx = x + w * 0.1; lx < x + w * 0.9; lx += w * 0.16) lights += rect(lx, top - h * 0.3 * (1 - Math.abs(lx + w * 0.03 - x - w / 2) / (w / 2)) - 1, w * 0.06, h * 0.06)
   return { body, band, lights, doors }
 }
 
@@ -450,6 +481,136 @@ function windowRows(x: number, top: number, w: number, h: number, H: number): st
   for (let fy = top + fh * 0.5; fy < top + h - fh * 0.7; fy += fh) for (let k = 0; k < cols; k++) win += rect(x + pad + k * cw + cw * 0.25, fy, cw * 0.5, fh * 0.5)
   return win
 }
+
+/** Sammeltopf für eine Häuserreihe: alles in wenigen Pfaden, gezeichnet mit `drawTown` */
+type Town = { body: string; win: string; lit: string; trim: string; roof: string; red: string; leaf: string }
+const newTown = (): Town => ({ body: '', win: '', lit: '', trim: '', roof: '', red: '', leaf: '' })
+
+function drawTown(c: Ctx, t: Town, cls: InkClass = 'arch-far') {
+  add(c.out, cls, t.body)
+  add(c.out, 'wall', t.win)
+  add(c.out, 'glow', t.lit)
+  add(c.out, 'roof', t.trim + t.roof)
+  add(c.out, 'accent', t.red)
+  add(c.out, 'leaf', t.leaf)
+}
+
+/** Fensterbilder: kleines Raster, hohe schmale Fenster, Paare, Bänder, Rundbögen, Balkonplatten, Treppenhaus, Ladeluken */
+type FacadeStyle = 'raster' | 'hoch' | 'paar' | 'band' | 'bogen' | 'balkon' | 'treppe' | 'luke'
+
+/**
+ * Fenster einer Fassade, damit Nachbarhäuser sich nicht gleichen: Stockwerkhöhe und Achsabstand schwanken je Haus, das
+ * Fensterbild wechselt mit `style`, und manchmal ist ein ganzes Stockwerk erleuchtet statt einzelner Fenster
+ */
+function facade(t: Town, x: number, top: number, w: number, h: number, H: number, r: () => number, style: FacadeStyle, light = 0.08) {
+  const fh = H * (0.028 + r() * 0.012)
+  const cw = H * (style === 'paar' ? 0.06 + r() * 0.02 : 0.03 + r() * 0.02)
+  const cols = Math.max(1, Math.floor((w - H * 0.01) / cw))
+  const pad = (w - cols * cw) / 2
+  const floors = Math.max(1, Math.floor((h - fh * 0.4) / fh))
+  const litFloor = r() < 0.35 ? Math.floor(r() * floors) : -1
+  const put = (d: string, i: number) => {
+    if (i === litFloor || r() < light) t.lit += d
+    else t.win += d
+  }
+  for (let i = 0; i < floors; i++) {
+    const fy = top + fh * 0.45 + i * fh
+    if (fy > top + h - fh * 0.6) break
+    if (style === 'band') {
+      put(rect(x + w * 0.06, fy, w * 0.88, fh * 0.46), i)
+      for (let k = 1; k < cols; k++) t.trim += rect(x + pad + k * cw - 0.5, fy, 1, fh * 0.46)
+      continue
+    }
+    if (style === 'balkon') t.trim += rect(x + w * 0.02, fy + fh * 0.56, w * 0.96, fh * 0.14)
+    if (style === 'treppe') {
+      if (i < floors - 1) t.win += rect(x + w * 0.46, fy, H * 0.012, fh)
+    }
+    for (let k = 0; k < cols; k++) {
+      const cx = x + pad + k * cw
+      if (style === 'raster' || style === 'balkon') put(rect(cx + cw * 0.22, fy, cw * 0.56, fh * (style === 'balkon' ? 0.46 : 0.5)), i)
+      else if (style === 'hoch') put(rect(cx + cw * 0.34, fy - fh * 0.05, cw * 0.32, fh * 0.66), i)
+      else if (style === 'paar') put(rect(cx + cw * 0.14, fy, cw * 0.3, fh * 0.52) + rect(cx + cw * 0.56, fy, cw * 0.3, fh * 0.52), i)
+      else if (style === 'bogen') {
+        const ww = cw * 0.4
+        const wx = cx + cw * 0.3
+        put(`M${f(wx)} ${f(fy + fh * 0.64)} V${f(fy + ww / 2)} A${f(ww / 2)} ${f(ww / 2)} 0 0 1 ${f(wx + ww)} ${f(fy + ww / 2)} V${f(fy + fh * 0.64)} Z`, i)
+      } else if (style === 'treppe') {
+        if (Math.abs(cx + cw / 2 - x - w * 0.47) > cw * 0.7 && r() < 0.7) put(rect(cx + cw * 0.3, fy + fh * 0.05, cw * 0.4, fh * 0.4), i)
+      } else if (style === 'luke') {
+        // Speicher: in der Mitte die Ladeluken übereinander, außen schmale Bogenfenster
+        const mid = Math.abs(cx + cw / 2 - x - w / 2) < cw * 0.6
+        if (mid) t.trim += rect(cx + cw * 0.2, fy - fh * 0.08, cw * 0.6, fh * 0.74)
+        else put(rect(cx + cw * 0.34, fy, cw * 0.32, fh * 0.58), i)
+      }
+    }
+  }
+  if (style === 'luke') {
+    // Windenbalken über der obersten Luke
+    t.trim += rect(x + w / 2 - H * 0.002, top - H * 0.012, H * 0.004, H * 0.016) + rect(x + w / 2 - H * 0.002, top - H * 0.012, H * 0.016, H * 0.004)
+  }
+}
+
+/** Dachabschlüsse: flach mit Brüstung, Aufzugshaus und Tank, flaches Ziegeldach, großes geschwungenes Dach, Staffelgeschoss, Schild, Pultdach, Stufengiebel, Spitzgiebel, Türmchen */
+type TopKind = 'flach' | 'haus' | 'ziegel' | 'schwung' | 'staffel' | 'schild' | 'pult' | 'stufen' | 'giebel' | 'turm'
+
+function roofTop(t: Town, x: number, top: number, w: number, H: number, r: () => number, kind: TopKind) {
+  const e = H * 0.006
+  if (kind === 'flach') t.roof += rect(x - e * 0.5, top - e, w + e, e)
+  else if (kind === 'haus') {
+    t.body += rect(x + w * (0.15 + r() * 0.4), top - H * 0.024, w * 0.22, H * 0.024)
+    const tx = x + w * (0.66 + r() * 0.15)
+    t.body += rect(tx, top - H * 0.04, H * 0.022, H * 0.016) + rect(tx + 1, top - H * 0.025, 1.2, H * 0.025) + rect(tx + H * 0.02 - 2, top - H * 0.025, 1.2, H * 0.025)
+  } else if (kind === 'ziegel') t.roof += `M${f(x - e)} ${f(top)} L${f(x + w * 0.08)} ${f(top - H * (0.026 + r() * 0.012))} H${f(x + w * 0.92)} L${f(x + w + e)} ${f(top)} Z`
+  else if (kind === 'schwung') t.roof += roof(x + w / 2, top + H * 0.004, w * 1.1, H * (0.04 + r() * 0.02))
+  else if (kind === 'staffel') {
+    const sw = w * (0.5 + r() * 0.25)
+    const sx = x + (r() < 0.5 ? w * 0.06 : w - sw - w * 0.06)
+    t.body += rect(sx, top - H * 0.03, sw, H * 0.03)
+    t.roof += rect(sx - e * 0.5, top - H * 0.03 - e, sw + e, e)
+  } else if (kind === 'schild') {
+    const sw = w * (0.45 + r() * 0.3)
+    const sx = x + (w - sw) / 2
+    t.trim += rect(sx + sw * 0.2 - 0.6, top - H * 0.014, 1.2, H * 0.014) + rect(sx + sw * 0.8 - 0.6, top - H * 0.014, 1.2, H * 0.014)
+    t.red += rect(sx, top - H * 0.036, sw, H * 0.022)
+  } else if (kind === 'pult') t.body += `M${f(x)} ${f(top)} V${f(top - H * 0.035)} L${f(x + w)} ${f(top - H * 0.008)} V${f(top)} Z`
+  else if (kind === 'stufen') {
+    const steps = 3 + Math.floor(r() * 2)
+    const sh = H * (0.014 + r() * 0.006)
+    let d = `M${f(x + w * 0.12)} ${f(top)}`
+    for (let k = 0; k < steps; k++) {
+      const sx = x + w * 0.12 + (k * w * 0.32) / steps
+      d += ` V${f(top - (k + 1) * sh)} H${f(sx + (w * 0.32) / steps)}`
+    }
+    for (let k = steps - 1; k >= 0; k--) d += ` H${f(x + w * 0.88 - (k * w * 0.32) / steps)} V${f(top - k * sh)}`
+    t.body += d + ' Z'
+  } else if (kind === 'giebel') {
+    const gh = H * (0.04 + r() * 0.03)
+    t.body += `M${f(x)} ${f(top)} L${f(x + w / 2)} ${f(top - gh)} L${f(x + w)} ${f(top)} Z`
+    t.win += circle(x + w / 2, top - gh * 0.42, H * 0.006)
+  } else {
+    // grünes Kupfertürmchen auf einem Sockel
+    const tw = w * 0.2
+    const tx = x + w * (0.3 + r() * 0.3)
+    t.body += rect(tx, top - H * 0.035, tw, H * 0.035)
+    t.leaf += `M${f(tx - tw * 0.15)} ${f(top - H * 0.035)} L${f(tx + tw / 2)} ${f(top - H * 0.075)} L${f(tx + tw * 1.15)} ${f(top - H * 0.035)} Z`
+  }
+}
+
+/** Ein Haus der Reihe: Körper, Fenster nach `style`, Dach nach `top`, unten auf Wunsch ein Ladengeschoss mit Markisen */
+function house(t: Town, x: number, y: number, w: number, h: number, H: number, r: () => number, style: FacadeStyle, top: TopKind, shop = false, light = 0.08) {
+  t.body += rect(x, y - h, w, h)
+  const sh = shop ? H * 0.04 : 0
+  facade(t, x, y - h, w, h - sh, H, r, style, light)
+  if (shop) {
+    t.lit += rect(x + w * 0.06, y - sh * 0.8, w * 0.88, sh * 0.6)
+    const n = Math.max(1, Math.round(w / (H * 0.06)))
+    for (let k = 0; k < n; k++) if (r() < 0.6) t.red += rect(x + w * 0.06 + (k * w * 0.88) / n, y - sh, (w * 0.88) / n - 1, sh * 0.22)
+  }
+  roofTop(t, x, y - h, w, H, r, top)
+}
+
+/** zufällig aus einer Liste wählen */
+const pick = <T,>(r: () => number, xs: readonly T[]): T => xs[Math.floor(r() * xs.length) % xs.length]
 
 function edgeTrees(c: Ctx, kind: (x: number, h: number, d: number) => void) {
   kind(10, c.H * 0.55, 1)
@@ -771,9 +932,11 @@ function hamburg(c: Ctx) {
   add(out, 'far', far)
   const teaX = between(c, W * 0.5)
   const hallX = between(c, W * 0.22)
-  // Speicher in Reihen, Konzerthaus, Kräne; Lücke für das Teehaus
-  const ws = { brick: '', win: '', gable: '' }
-  let turrets = ''
+  // Speicher in Reihen, Konzerthaus, Kräne; Lücke für das Teehaus. Jeder Speicher anders: Stufengiebel, Spitzgiebel,
+  // Kupfertürmchen oder flach, mit Ladeluken, hohen Fenstern, Bögen oder Fensterpaaren, verschieden breit und hoch
+  const ws = newTown()
+  const tops = ['stufen', 'giebel', 'turm', 'flach', 'stufen', 'giebel', 'staffel'] as const
+  const looks = ['luke', 'hoch', 'bogen', 'paar', 'luke', 'raster'] as const
   for (let x = -20 + r() * 30; x < W + 20; ) {
     if (Math.abs(x - hallX) < H * 0.4) {
       x = hallX + H * 0.41
@@ -783,24 +946,21 @@ function hamburg(c: Ctx) {
       x = teaX + H * 0.55
       continue
     }
-    // ein Block Speicher: verschieden breit und hoch, mal mit grünem Kupfertürmchen; dazwischen Fleete
-    const n = 3 + Math.floor(r() * 3)
-    const bh = H * (0.13 + r() * 0.03)
+    const n = 2 + Math.floor(r() * 4)
+    const bh = H * (0.11 + r() * 0.05)
+    let last = ''
     for (let k = 0; k < n; k++) {
-      const w = H * (0.09 + r() * 0.06)
-      const h = bh + (k % 2 ? H * 0.025 : 0) * (r() < 0.5 ? 1 : -1)
-      const wh = warehouse(x, y0, w, h, r)
-      ws.brick += wh.brick
-      ws.win += wh.win
-      ws.gable += wh.gable
-      if (k === 1 || r() < 0.15) turrets += rect(x + w * 0.42, y0 - h - h * 0.5, w * 0.16, h * 0.22) + `M${f(x + w * 0.39)} ${f(y0 - h - h * 0.5)} L${f(x + w * 0.5)} ${f(y0 - h - h * 0.72)} L${f(x + w * 0.61)} ${f(y0 - h - h * 0.5)} Z`
-      x += w + 1
+      const w = H * (0.07 + r() * 0.1)
+      const h = bh + H * (r() - 0.5) * 0.05
+      let top: (typeof tops)[number] = pick(r, tops)
+      if (top === last) top = top === 'flach' ? 'giebel' : 'flach'
+      last = top
+      house(ws, x, y0, w, h, H, r, pick(r, looks), top, false, 0.04)
+      x += w + (r() < 0.3 ? H * 0.012 : 1)
     }
     x += H * (0.2 + r() * 0.35)
   }
-  add(out, 'arch-far', ws.brick + ws.gable)
-  add(out, 'leaf', turrets)
-  add(out, 'wall', ws.win)
+  drawTown(c, ws)
   const ch = concertHall(hallX - H * 0.25, y0, H * 0.5, H * 0.32)
   add(out, 'arch-far', ch.base)
   add(out, 'wall', windowRows(hallX - H * 0.25, y0 - H * 0.32 * 0.42, H * 0.5, H * 0.32 * 0.42, H))
@@ -911,7 +1071,7 @@ function magnolien(c: Ctx) {
   // vorn Gruppen aus zwei, drei Bürohäusern dicht beieinander: Glasturm neben Rasterhaus, dazwischen ein alter Hof;
   // in den Lücken zwischen den Gruppen stehen die Magnolien
   const tw = { body: '', lines: '', shine: '', lit: '' }
-  const ob = { body: '', win: '', lit: '', people: '', sign: '', cap: '' }
+  const ob = newTown()
   const gaps: number[] = []
   let gi = Math.floor(r() * 3)
   for (let x = -H * 0.1 + r() * H * 0.2; x < W + H * 0.1; gi++) {
@@ -930,9 +1090,10 @@ function magnolien(c: Ctx) {
           for (const k of Object.keys(tw) as (keyof typeof tw)[]) tw[k] += t[k]
           x += w
         } else {
-          const w = H * (0.2 + r() * 0.08)
-          const o = officeBlock(x, y0, w, H * (0.13 + r() * 0.05), r)
-          for (const k of Object.keys(ob) as (keyof typeof ob)[]) ob[k] += o[k]
+          // Bürohaus, jedes mit eigenem Fensterbild und Dach: Bänder, Raster, Balkone, Fensterpaare, Treppenhaus
+          const w = H * (0.12 + r() * 0.14)
+          const h = H * (0.1 + r() * 0.09)
+          house(ob, x, y0, w, h, H, r, pick(r, ['band', 'raster', 'balkon', 'paar', 'treppe'] as const), pick(r, ['flach', 'haus', 'staffel', 'schild', 'ziegel', 'pult'] as const), r() < 0.4, 0.06)
           x += w
         }
         x += H * (0.012 + r() * 0.02)
@@ -942,13 +1103,10 @@ function magnolien(c: Ctx) {
     gaps.push(x + gap / 2)
     x += gap
   }
-  add(out, 'arch-far', tw.body + ob.body)
+  add(out, 'arch-far', tw.body)
   add(out, 'farline', tw.lines)
-  add(out, 'roof', ob.cap)
-  add(out, 'accent', ob.sign)
-  add(out, 'wall', ob.win)
-  add(out, 'glow', ob.lit + tw.lit)
-  add(out, 'inkfill', ob.people)
+  add(out, 'glow', tw.lit)
+  drawTown(c, ob)
   // Magnolien in den Lücken, je Lücke eine Gruppe; jede dritte Lücke Weiden im ersten Grün oder junge Straßenbäume
   let wood = ''
   let white = ''
@@ -1052,10 +1210,12 @@ function gaeste(c: Ctx) {
   let tanks = ''
   let tankBands = ''
   let admin = ''
-  let adminWin = ''
+  let pipes = ''
+  const adm = newTown()
   let n = Math.floor(r() * 3)
+  let hk = Math.floor(r() * 5)
   for (let x = -20 + r() * 30; x < restX - H * 0.6; n++) {
-    const kind = [0, 1, 0, 2, 0][n % 5]
+    const kind = [0, 1, 0, 2, 0, 3, 0][n % 7]
     if (r() < 0.6) {
       const bw = H * (0.3 + r() * 0.5)
       const bh = H * (0.12 + r() * 0.08)
@@ -1069,7 +1229,7 @@ function gaeste(c: Ctx) {
     }
     if (kind === 0) {
       w = H * (0.35 + r() * 0.3)
-      const fh = factoryHall(x, y0, w, H * (0.1 + r() * 0.04), n)
+      const fh = factoryHall(x, y0, w, H * (0.09 + r() * 0.06), hk++, r)
       hall.body += fh.body
       hall.band += fh.band
       hall.lights += fh.lights
@@ -1077,9 +1237,16 @@ function gaeste(c: Ctx) {
     } else if (kind === 1) {
       w = H * (0.16 + r() * 0.06)
       const h = H * (0.2 + r() * 0.05)
-      admin += rect(x, y0 - h, w, h)
-      adminWin += windowRows(x, y0 - h + H * 0.01, w, h - H * 0.04, H)
-      hall.band += rect(x + w * 0.15, y0 - h - H * 0.035, w * 0.7, H * 0.03)
+      house(adm, x, y0, w, h, H, r, pick(r, ['band', 'raster', 'treppe', 'paar'] as const), pick(r, ['schild', 'haus', 'staffel'] as const))
+    } else if (kind === 3) {
+      // Kesselhaus mit hohem Schornstein und Rohrbrücke
+      w = H * (0.12 + r() * 0.05)
+      const h = H * (0.1 + r() * 0.03)
+      house(adm, x, y0, w, h, H, r, 'hoch', 'flach', false, 0.02)
+      const chx = x + w * (0.6 + r() * 0.2)
+      admin += `M${f(chx)} ${f(y0 - h)} L${f(chx + H * 0.008)} ${f(y0 - h - H * 0.2)} H${f(chx + H * 0.026)} L${f(chx + H * 0.034)} ${f(y0 - h)} Z`
+      tankBands += rect(chx + H * 0.004, y0 - h - H * 0.15, H * 0.026, H * 0.008) + rect(chx + H * 0.007, y0 - h - H * 0.185, H * 0.02, H * 0.008)
+      pipes += `M${f(x + w)} ${f(y0 - h * 0.7)} H${f(x + w + H * 0.06)}`
     } else {
       w = H * 0.18
       for (const [dx, tr] of [
@@ -1096,8 +1263,10 @@ function gaeste(c: Ctx) {
   add(out, 'far', farHalls)
   add(out, 'arch-far', hall.body + admin + tanks)
   add(out, 'roof', hall.lights + tankBands)
-  add(out, 'wall', hall.band + adminWin)
+  add(out, 'wall', hall.band)
   add(out, 'farline', hall.doors)
+  drawTown(c, adm)
+  add(out, 'midline', pipes)
   // Wasserturm des Werks als Wahrzeichen
   const wt = gateX + H * 0.55
   add(out, 'ink', `M${f(wt - H * 0.03)} ${f(y0)} L${f(wt - H * 0.015)} ${f(y0 - H * 0.2)} M${f(wt + H * 0.03)} ${f(y0)} L${f(wt + H * 0.015)} ${f(y0 - H * 0.2)}`)
@@ -1283,37 +1452,98 @@ function haitang(c: Ctx) {
   let walls = ''
   let beams = ''
   let holes = ''
-  let gi = Math.floor(r() * 4)
+  let rocks = ''
+  // sechs Bauarten im Wechsel, jede mit eigener Form: langer Gang mit Pavillon (quadratisch oder sechseckig), weiße
+  // Mauer mit Mondtor oder Vasentür und verschieden geformten Zierfenstern, zweistöckiger Turm mit Gitterfenstern,
+  // Kletter-Gang in Stufen, Felsberg mit kleinem Pavillon obendrauf, Halle mit Gittertüren unter breitem Dach
+  const order = [0, 1, 2, 3, 4, 5]
+  for (let k = order.length - 1; k > 0; k--) {
+    const j = Math.floor(r() * (k + 1))
+    ;[order[k], order[j]] = [order[j], order[k]]
+  }
+  let gi = 0
+  const holeShape = (hx: number, hy: number, s0: number, q: number) => {
+    if (q === 0) return circle(hx, hy, s0)
+    if (q === 1) return `M${f(hx - s0)} ${f(hy)} L${f(hx - s0 / 2)} ${f(hy - s0 * 0.87)} H${f(hx + s0 / 2)} L${f(hx + s0)} ${f(hy)} L${f(hx + s0 / 2)} ${f(hy + s0 * 0.87)} H${f(hx - s0 / 2)} Z`
+    if (q === 2) return `M${f(hx - s0 * 1.2)} ${f(hy - s0 * 0.3)} A${f(s0 * 1.3)} ${f(s0 * 1.3)} 0 0 1 ${f(hx + s0 * 1.2)} ${f(hy - s0 * 0.3)} L${f(hx + s0 * 0.4)} ${f(hy + s0 * 0.7)} H${f(hx - s0 * 0.4)} Z`
+    return `M${f(hx)} ${f(hy - s0)} L${f(hx + s0)} ${f(hy)} L${f(hx)} ${f(hy + s0)} L${f(hx - s0)} ${f(hy)} Z`
+  }
   for (let x = -20 + r() * 60; x < W + 20; gi++) {
-    const kind = gi % 4
-    if (kind === 0 || kind === 3) {
-      const len = H * (kind ? 0.35 + r() * 0.25 : 0.6 + r() * 0.6)
-      const co = corridor(x, x + len, y0 - (r() < 0.5 ? 0 : H * 0.015), H * 0.11)
+    const kind = order[gi % order.length]
+    if (kind === 0) {
+      const len = H * (0.5 + r() * 0.5)
+      const ph = H * (0.1 + r() * 0.025)
+      const co = corridor(x, x + len, y0, ph)
       posts += co.posts
       roofs += co.roofD
       rails += co.rail
       beams += co.beam
-      if (!kind) {
-        roofs += roof(x + len, y0 - H * 0.12, H * 0.16, H * 0.06)
-        posts += rect(x + len - H * 0.05, y0 - H * 0.12, H * 0.008, H * 0.12) + rect(x + len + H * 0.05, y0 - H * 0.12, H * 0.008, H * 0.12)
+      const px = x + len + H * 0.02
+      if (r() < 0.5) {
+        roofs += roof(px, y0 - H * 0.13, H * 0.17, H * 0.06)
+        posts += rect(px - H * 0.05, y0 - H * 0.13, H * 0.008, H * 0.13) + rect(px + H * 0.05, y0 - H * 0.13, H * 0.008, H * 0.13)
+      } else {
+        // sechseckiger Pavillon: spitzes Zeltdach mit Knauf
+        posts += rect(px - H * 0.045, y0 - H * 0.12, H * 0.008, H * 0.12) + rect(px - H * 0.004, y0 - H * 0.12, H * 0.008, H * 0.12) + rect(px + H * 0.037, y0 - H * 0.12, H * 0.008, H * 0.12)
+        roofs += `M${f(px - H * 0.09)} ${f(y0 - H * 0.115)} Q${f(px - H * 0.05)} ${f(y0 - H * 0.125)} ${f(px)} ${f(y0 - H * 0.21)} Q${f(px + H * 0.05)} ${f(y0 - H * 0.125)} ${f(px + H * 0.09)} ${f(y0 - H * 0.115)} Q${f(px)} ${f(y0 - H * 0.13)} ${f(px - H * 0.09)} ${f(y0 - H * 0.115)} Z`
+        roofs += rect(px - 1.5, y0 - H * 0.235, 3, H * 0.03)
       }
-      x += len + H * 0.12
+      x += len + H * 0.14
     } else if (kind === 1) {
-      const len = H * (0.4 + r() * 0.2)
-      const wh = H * 0.08
+      const len = H * (0.35 + r() * 0.25)
+      const wh = H * (0.07 + r() * 0.025)
       walls += rect(x, y0 - wh, len, wh)
       roofs += rect(x - H * 0.01, y0 - wh - H * 0.012, len + H * 0.02, H * 0.014)
+      roofs += rect(x - H * 0.02, y0 - wh - H * 0.02, H * 0.012, H * 0.01) + rect(x + len + H * 0.008, y0 - wh - H * 0.02, H * 0.012, H * 0.01)
       const mgx = x + len * (0.35 + r() * 0.3)
-      holes += `M${f(mgx - H * 0.032)} ${f(y0)} A${f(H * 0.034)} ${f(H * 0.034)} 0 1 1 ${f(mgx + H * 0.032)} ${f(y0)} Z`
-      for (const fx of [x + len * 0.12, x + len * 0.85]) holes += `M${f(fx)} ${f(y0 - wh * 0.7)} l${f(H * 0.015)} ${f(-H * 0.015)} l${f(H * 0.015)} ${f(H * 0.015)} l${f(-H * 0.015)} ${f(H * 0.015)} Z`
+      if (r() < 0.5) holes += `M${f(mgx - H * 0.032)} ${f(y0)} A${f(H * 0.034)} ${f(H * 0.034)} 0 1 1 ${f(mgx + H * 0.032)} ${f(y0)} Z`
+      else
+        // Vasentür
+        holes += `M${f(mgx - H * 0.016)} ${f(y0)} C${f(mgx - H * 0.04)} ${f(y0 - H * 0.03)} ${f(mgx - H * 0.012)} ${f(y0 - H * 0.04)} ${f(mgx - H * 0.012)} ${f(y0 - H * 0.055)} H${f(mgx + H * 0.012)} C${f(mgx + H * 0.012)} ${f(y0 - H * 0.04)} ${f(mgx + H * 0.04)} ${f(y0 - H * 0.03)} ${f(mgx + H * 0.016)} ${f(y0)} Z`
+      const q0 = Math.floor(r() * 4)
+      for (let fx = x + len * 0.1; fx < x + len * 0.95; fx += len * 0.2)
+        if (Math.abs(fx - mgx) > H * 0.06) holes += holeShape(fx, y0 - wh * 0.55, H * 0.012, (q0 + Math.round((fx - x) / (len * 0.2))) % 4)
       x += len + H * 0.1
-    } else {
-      const tw = H * 0.12
-      posts += rect(x, y0 - H * 0.16, H * 0.008, H * 0.16) + rect(x + tw - H * 0.008, y0 - H * 0.16, H * 0.008, H * 0.16)
-      walls += rect(x + tw * 0.15, y0 - H * 0.15, tw * 0.7, H * 0.05)
-      roofs += roof(x + tw / 2, y0 - H * 0.08, tw * 1.5, H * 0.04) + roof(x + tw / 2, y0 - H * 0.16, tw * 1.35, H * 0.06)
-      rails += rect(x - tw * 0.1, y0 - H * 0.03, tw * 1.2, H * 0.006)
+    } else if (kind === 2) {
+      const tw = H * (0.1 + r() * 0.04)
+      const th = H * (0.15 + r() * 0.03)
+      posts += rect(x, y0 - th, H * 0.008, th) + rect(x + tw - H * 0.008, y0 - th, H * 0.008, th)
+      walls += rect(x + tw * 0.12, y0 - th * 0.95, tw * 0.76, th * 0.32) + rect(x + tw * 0.12, y0 - th * 0.45, tw * 0.76, th * 0.4)
+      for (let lx = x + tw * 0.18; lx < x + tw * 0.86; lx += tw * 0.12) holes += rect(lx, y0 - th * 0.9, 1, th * 0.24) + rect(lx, y0 - th * 0.4, 1, th * 0.3)
+      roofs += roof(x + tw / 2, y0 - th * 0.5, tw * 1.5, H * 0.035) + roof(x + tw / 2, y0 - th, tw * 1.35, H * 0.06)
+      rails += rect(x - tw * 0.1, y0 - th * 0.5, tw * 1.2, H * 0.006)
       x += tw + H * 0.12
+    } else if (kind === 3) {
+      // Kletter-Gang (爬山廊): drei Stücke, jedes etwas höher
+      const seg = H * (0.16 + r() * 0.06)
+      for (let k = 0; k < 3; k++) {
+        const co = corridor(x + k * seg, x + (k + 1) * seg - H * 0.02, y0 - k * H * 0.02, H * 0.09)
+        posts += co.posts
+        if (k) rails += rect(x + k * seg - H * 0.01, y0 - k * H * 0.02, seg, k * H * 0.02 + 1)
+        roofs += co.roofD
+        beams += co.beam
+      }
+      x += seg * 3 + H * 0.12
+    } else if (kind === 4) {
+      // Felsberg mit kleinem Pavillon obendrauf
+      const rw = H * (0.22 + r() * 0.08)
+      const rh = H * (0.07 + r() * 0.03)
+      rocks += `M${f(x)} ${f(y0)} Q${f(x + rw * 0.1)} ${f(y0 - rh * 0.8)} ${f(x + rw * 0.3)} ${f(y0 - rh)} Q${f(x + rw * 0.5)} ${f(y0 - rh * 1.2)} ${f(x + rw * 0.7)} ${f(y0 - rh * 0.9)} Q${f(x + rw * 0.95)} ${f(y0 - rh * 0.6)} ${f(x + rw)} ${f(y0)} Z`
+      const tr = taihuRock(x + rw * 0.15, y0 - rh * 0.3, H * 0.09, r)
+      rocks += tr.rock
+      holes += tr.holes
+      roofs += pavilion(x + rw * 0.55, y0 - rh * 1.02, H * 0.12)
+      x += rw + H * 0.12
+    } else {
+      // Halle (轩) mit Gittertüren unter breitem Walmdach auf niedriger Terrasse
+      const hw = H * (0.22 + r() * 0.08)
+      const hh = H * 0.085
+      rails += rect(x - H * 0.01, y0 - H * 0.015, hw + H * 0.02, H * 0.015)
+      walls += rect(x + hw * 0.08, y0 - H * 0.015 - hh, hw * 0.84, hh)
+      for (let lx = x + hw * 0.1; lx < x + hw * 0.9; lx += hw * 0.05) holes += rect(lx, y0 - H * 0.015 - hh * 0.9, 1, hh * 0.75)
+      for (let k = 0; k <= 4; k++) posts += rect(x + hw * 0.06 + (k * hw * 0.84) / 4, y0 - H * 0.015 - hh, H * 0.008, hh)
+      roofs += roof(x + hw / 2, y0 - H * 0.015 - hh + 1, hw * 1.25, H * 0.07)
+      x += hw + H * 0.12
     }
     const n = 2 + Math.floor(r() * 3)
     for (let k = 0; k < n; k++) {
@@ -1330,6 +1560,7 @@ function haitang(c: Ctx) {
     }
     x += n * H * 0.12 + H * (0.1 + r() * 0.3)
   }
+  add(out, 'arch-far', rocks)
   add(out, 'wall', walls)
   add(out, 'arch-far', holes)
   add(out, 'accent', posts)
@@ -1663,32 +1894,65 @@ function aufforstung(c: Ctx) {
   let stakes = ''
   let forest = ''
   const slope = (x: number) => (x < W * 0.8 ? y0 - H * 0.16 * Math.min(1, (x - W * 0.25) / (W * 0.45)) : y0 - H * 0.14)
-  // der Hang ist in Terrassen gelegt (梯田式): Höhenlinien quer über den Hang, auf jeder Linie eine Reihe Setzlinge mit
-  // Stützen, die Reihen brechen ab und setzen versetzt wieder an; weiter rechts der schon gewachsene Wald in zwei Reihen
-  let contours = ''
-  for (const dy of [0.012, 0.042, 0.072, 0.1]) {
-    let d = ''
-    for (let x = W * 0.27; x <= W * 0.66; x += 12) d += `${d ? 'L' : 'M'}${f(x)} ${f(slope(x) + H * dy + Math.sin(x * 0.01) * H * 0.004)}`
-    contours += d
-  }
-  add(out, 'farline', contours)
-  for (const [row, dy] of [
-    [0, 0.012],
-    [1, 0.042],
-    [2, 0.072],
-  ])
-    for (let x = W * 0.3 + row * H * 0.05 + r() * H * 0.1; x < W * 0.64; ) {
-      const n = 4 + Math.floor(r() * 5)
-      for (let k = 0; k < n && x < W * 0.64; k++, x += H * (0.07 + r() * 0.015)) {
-        const t = (x - W * 0.3) / (W * 0.34)
-        const yy = slope(x) + H * dy + Math.sin(x * 0.01) * H * 0.004
-        const yt = youngTree(x, yy, H * (0.08 + t * 0.06 + r() * 0.02), r)
-        trunks += yt.trunk
-        crowns += yt.crown
-        stakes += yt.stakes
-      }
-      x += H * (0.1 + r() * 0.2)
+  // zwei Hügel sind in Terrassen gelegt (梯田式), der hintere kleiner: jede Stufe folgt der Höhenlinie und biegt sich
+  // vorn zum Betrachter, vorn eine dunkle Stützmauer aus Bruchstein mit heller Kante, die zu den Enden hin ausläuft.
+  // Auf jeder Stufe eine Reihe Setzlinge mit Stützen, die Reihen brechen ab und setzen versetzt wieder an
+  for (const [hx, hw, hh] of [
+    [between(c, W * 0.56), H * 1.5, H * 0.17],
+    [between(c, W * 0.4), H * 2.1, H * 0.25],
+  ]) {
+    const height = (x: number) => {
+      const t = (x - hx) / (hw / 2)
+      return Math.abs(t) >= 1 ? 0 : hh * Math.pow(Math.cos((t * Math.PI) / 2), 1.4)
     }
+    let mound = ''
+    for (let x = hx - hw / 2; x <= hx + hw / 2 + 0.1; x += hw / 40) mound += `${mound ? 'L' : 'M'}${f(x)} ${f(y0 - height(x))}`
+    add(out, 'mid', mound + 'Z')
+    let risers = ''
+    let lips = ''
+    let stones = ''
+    const n = Math.round(hh / (H * 0.035))
+    const rows: [number, number, number][] = []
+    for (let i = n - 1; i >= 0; i--) {
+      const L = (hh * (i + 0.45)) / n
+      // Ausdehnung der Stufe: wo der Hügel mindestens so hoch ist
+      const half = (hw / 2) * (Math.acos(Math.pow(L / hh, 1 / 1.4)) / (Math.PI / 2))
+      const xs = hx - half + H * 0.02
+      const xe = hx + half - H * 0.02
+      if (xe - xs < H * 0.12) continue
+      const ey = (x: number) => y0 - L + H * 0.012 * (1 - Math.pow((2 * (x - hx)) / (xe - xs), 2))
+      const rh = (x: number) => H * 0.014 * Math.pow(Math.max(0, Math.sin((Math.PI * (x - xs)) / (xe - xs))), 0.35)
+      rows.push([xs, xe, L])
+      let top = ''
+      let bot = ''
+      let lip = ''
+      let lipB = ''
+      const step = (xe - xs) / 16
+      for (let x = xs; x <= xe + 0.1; x += step) {
+        top += `${top ? 'L' : 'M'}${f(x)} ${f(ey(x))}`
+        bot = `L${f(x)} ${f(ey(x) + rh(x))}` + bot
+        lip += `${lip ? 'L' : 'M'}${f(x)} ${f(ey(x) - 1)}`
+        lipB = `L${f(x)} ${f(ey(x) + 0.6)}` + lipB
+      }
+      risers += top + bot + 'Z'
+      lips += lip + lipB + 'Z'
+      for (let x = xs + 5; x < xe - 5; x += 6 + r() * 7) if (rh(x) > 3) stones += `M${f(x)} ${f(ey(x) + rh(x) * 0.2)} v${f(rh(x) * 0.6)}`
+      const sc = hh / (H * 0.25)
+      for (let x = xs + H * 0.03 + r() * H * 0.04; x < xe - H * 0.03; ) {
+        const m = 3 + Math.floor(r() * 5)
+        for (let k = 0; k < m && x < xe - H * 0.03; k++, x += H * (0.06 + r() * 0.015) * sc) {
+          const yt = youngTree(x, ey(x) - H * 0.003, H * (0.055 + r() * 0.02) * sc, r)
+          trunks += yt.trunk
+          crowns += yt.crown
+          stakes += yt.stakes
+        }
+        x += H * (0.1 + r() * 0.16)
+      }
+    }
+    add(out, 'arch', risers)
+    add(out, 'farline', stones)
+    add(out, 'wall', lips)
+  }
   let pads = ''
   for (const [dy, sc] of [
     [0.0, 0.85],
@@ -1769,7 +2033,17 @@ function aufforstung(c: Ctx) {
  * Alte Fabrikhalle mit Sägezahndach (wie im Kunstviertel 798): Backsteinwand mit hohen Fenstern und Lagen, die
  * steilen Seiten der Zähne sind verglaste Oberlichter; Boden bei y
  */
-function sawtoothHall(x: number, y: number, w: number, h: number, n: number): { body: string; glass: string; win: string; brick: string } {
+function sawtoothHall(
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  n: number,
+  kind = 0,
+  look = 0,
+): { body: string; glass: string; win: string; brick: string } {
+  // `kind` 0 gerade Sägezähne, 1 Bauhaus-Bögen wie im Werk 798; `look` wechselt das Fensterbild der Wand: Paare, ein
+  // breites Fenster, drei schmale, Rundfenster über einer Tür
   let body = `M${f(x)} ${f(y)} V${f(y - h)}`
   let glass = ''
   let win = ''
@@ -1779,9 +2053,17 @@ function sawtoothHall(x: number, y: number, w: number, h: number, n: number): { 
     const tx = x + k * tw
     const px = tx + tw * 0.78
     const py = y - h - tw * 0.6
-    body += ` L${f(px)} ${f(py)} V${f(y - h)}`
-    glass += `M${f(px - tw * 0.03)} ${f(py + tw * 0.08)} L${f(px - tw * 0.24)} ${f(py + tw * 0.27)} V${f(y - h - 1)} H${f(px - tw * 0.03)} Z`
-    win += rect(tx + tw * 0.2, y - h * 0.78, tw * 0.22, h * 0.56) + rect(tx + tw * 0.58, y - h * 0.78, tw * 0.22, h * 0.56)
+    if (kind === 1) {
+      body += ` Q${f(tx + tw * 0.25)} ${f(py - tw * 0.05)} ${f(px)} ${f(py)} V${f(y - h)}`
+      glass += `M${f(px - tw * 0.02)} ${f(py + tw * 0.06)} Q${f(px - tw * 0.18)} ${f(py + tw * 0.08)} ${f(px - tw * 0.3)} ${f(py + tw * 0.3)} V${f(y - h - 1)} H${f(px - tw * 0.02)} Z`
+    } else {
+      body += ` L${f(px)} ${f(py)} V${f(y - h)}`
+      glass += `M${f(px - tw * 0.03)} ${f(py + tw * 0.08)} L${f(px - tw * 0.24)} ${f(py + tw * 0.27)} V${f(y - h - 1)} H${f(px - tw * 0.03)} Z`
+    }
+    if (look === 0) win += rect(tx + tw * 0.2, y - h * 0.78, tw * 0.22, h * 0.56) + rect(tx + tw * 0.58, y - h * 0.78, tw * 0.22, h * 0.56)
+    else if (look === 1) win += rect(tx + tw * 0.12, y - h * 0.72, tw * 0.76, h * 0.34)
+    else if (look === 2) for (const q of [0.18, 0.43, 0.68]) win += rect(tx + tw * q, y - h * 0.84, tw * 0.14, h * 0.5)
+    else win += k % 2 ? circle(tx + tw / 2, y - h * 0.62, tw * 0.16) : rect(tx + tw * 0.3, y - h * 0.62, tw * 0.4, h * 0.62)
   }
   body += ` H${f(x + w)} V${f(y)} Z`
   for (let ly = y - h * 0.12; ly > y - h; ly -= h * 0.16) brick += `M${f(x + 2)} ${f(ly)} H${f(x + w - 2)}`
@@ -1834,18 +2116,30 @@ function kunstviertel(c: Ctx) {
   let crowns = ''
   const gaps: number[] = []
   let gi = Math.floor(r() * 3)
+  let hk = Math.floor(r() * 8)
+  let boxes = ''
+  let boxes2 = ''
+  let boxes3 = ''
+  let ribs = ''
+  // Gruppen aus zwei bis vier Bauten, die Arten gemischt: Sägezahnhalle (gerade oder Bauhaus-Bögen, Fenster je anders),
+  // Backsteinhaus (Giebel oder flach, mal mit langer, mal mit kurzer Losung), Galerie im Glaswürfel, Café aus gestapelten
+  // Containern, alter Wasserturm
   for (let x = -H * 0.1 + r() * H * 0.15; x < W + H * 0.1; gi++) {
-    const n = 2 + (gi % 2)
-    const order = [0, 1, 0, 2, 0][gi % 5] === 0 ? [0, 1, 0] : [1, 0, 2]
+    const n = 2 + Math.floor(r() * 3)
+    const pool = [0, 1, 0, 2, 3, 1, 4, 0]
+    let prev = -1
     for (let i = 0; i < n; i++) {
-      const kind = order[i]
+      let kind = pool[Math.floor(r() * pool.length)]
+      if (kind === prev) kind = kind === 0 ? 1 : 0
+      prev = kind
       let w: number
       let h: number
       if (kind === 0) {
-        const t = 3 + Math.floor(r() * 3)
-        w = H * 0.075 * t
-        h = H * (0.1 + r() * 0.03)
-        const sh = sawtoothHall(x, y0, w, h, t)
+        const t = 2 + Math.floor(r() * 4)
+        w = H * (0.06 + r() * 0.03) * t
+        h = H * (0.08 + r() * 0.05)
+        const sh = sawtoothHall(x, y0, w, h, t, hk % 2, (hk >> 1) % 4)
+        hk++
         hall.body += sh.body
         hall.glass += sh.glass
         hall.win += sh.win
@@ -1854,52 +2148,94 @@ function kunstviertel(c: Ctx) {
         const mt = (gi + i) % 3
         const mx = x + w * (0.2 + r() * 0.3)
         const mh = h * 0.7
-        if (mt === 0) {
-          murals += circle(mx + mh * 0.4, y0 - mh * 0.6, mh * 0.36)
-          murals2 += circle(mx + mh * 0.4, y0 - mh * 0.6, mh * 0.2)
-          murals3 += rect(mx + mh * 0.26, y0 - mh * 0.68, mh * 0.08, mh * 0.08) + rect(mx + mh * 0.46, y0 - mh * 0.68, mh * 0.08, mh * 0.08)
-        } else if (mt === 1) {
-          murals += rect(mx, y0 - mh, mh * 0.22, mh * 0.85)
-          murals2 += rect(mx + mh * 0.22, y0 - mh, mh * 0.22, mh * 0.85)
-          murals3 += rect(mx + mh * 0.44, y0 - mh, mh * 0.22, mh * 0.85)
-        } else {
-          murals2 += `M${f(mx)} ${f(y0 - mh * 0.15)} l${f(mh * 0.4)} ${f(-mh * 0.7)} l${f(mh * 0.4)} ${f(mh * 0.7)} Z`
-          murals += `M${f(mx + mh * 0.5)} ${f(y0 - mh * 0.15)} l${f(mh * 0.3)} ${f(-mh * 0.5)} l${f(mh * 0.3)} ${f(mh * 0.5)} Z`
-          murals3 += circle(mx + mh * 0.9, y0 - mh * 0.8, mh * 0.1)
+        if (r() < 0.6) {
+          if (mt === 0) {
+            murals += circle(mx + mh * 0.4, y0 - mh * 0.6, mh * 0.36)
+            murals2 += circle(mx + mh * 0.4, y0 - mh * 0.6, mh * 0.2)
+            murals3 += rect(mx + mh * 0.26, y0 - mh * 0.68, mh * 0.08, mh * 0.08) + rect(mx + mh * 0.46, y0 - mh * 0.68, mh * 0.08, mh * 0.08)
+          } else if (mt === 1) {
+            murals += rect(mx, y0 - mh, mh * 0.22, mh * 0.85)
+            murals2 += rect(mx + mh * 0.22, y0 - mh, mh * 0.22, mh * 0.85)
+            murals3 += rect(mx + mh * 0.44, y0 - mh, mh * 0.22, mh * 0.85)
+          } else {
+            murals2 += `M${f(mx)} ${f(y0 - mh * 0.15)} l${f(mh * 0.4)} ${f(-mh * 0.7)} l${f(mh * 0.4)} ${f(mh * 0.7)} Z`
+            murals += `M${f(mx + mh * 0.5)} ${f(y0 - mh * 0.15)} l${f(mh * 0.3)} ${f(-mh * 0.5)} l${f(mh * 0.3)} ${f(mh * 0.5)} Z`
+            murals3 += circle(mx + mh * 0.9, y0 - mh * 0.8, mh * 0.1)
+          }
         }
       } else if (kind === 1) {
-        w = H * (0.2 + r() * 0.05)
-        h = H * (0.2 + r() * 0.03)
-        hall.body += rect(x, y0 - h, w, h) + `M${f(x - 2)} ${f(y0 - h)} L${f(x + w / 2)} ${f(y0 - h - H * 0.04)} L${f(x + w + 2)} ${f(y0 - h)} Z`
-        for (let row = 0; row < 2; row++)
-          for (let fx = x + w * 0.1; fx < x + w * 0.85; fx += w * 0.2) {
-            const fb = y0 - h * (0.12 + row * 0.38)
-            hall.win += `M${f(fx)} ${f(fb)} V${f(fb - h * 0.2)} a${f(w * 0.05)} ${f(w * 0.05)} 0 0 1 ${f(w * 0.1)} 0 V${f(fb)} Z`
+        w = H * (0.12 + r() * 0.12)
+        h = H * (0.14 + r() * 0.09)
+        const gable = r() < 0.55
+        hall.body += rect(x, y0 - h, w, h)
+        if (gable) hall.body += `M${f(x - 2)} ${f(y0 - h)} L${f(x + w / 2)} ${f(y0 - h - H * (0.03 + r() * 0.03))} L${f(x + w + 2)} ${f(y0 - h)} Z`
+        else hall.body += rect(x - 2, y0 - h - H * 0.01, w + 4, H * 0.01)
+        const rows = Math.max(1, Math.round(h / (H * 0.075)))
+        const cols = Math.max(2, Math.round(w / (H * 0.045)))
+        const arched = r() < 0.6
+        for (let row = 0; row < rows; row++)
+          for (let q = 0; q < cols; q++) {
+            const fw = (w / cols) * (arched ? 0.5 : 0.36)
+            const fx = x + (w / cols) * (q + 0.5) - fw / 2
+            const fb = y0 - h * 0.1 - (row * h * 0.82) / rows
+            const fh2 = (h * 0.82) / rows - h * 0.12
+            if (arched) hall.win += `M${f(fx)} ${f(fb)} V${f(fb - fh2 + fw / 2)} a${f(fw / 2)} ${f(fw / 2)} 0 0 1 ${f(fw)} 0 V${f(fb)} Z`
+            else hall.win += rect(fx, fb - fh2, fw, fh2)
           }
         for (let ly = y0 - h * 0.1; ly > y0 - h; ly -= h * 0.1) hall.brick += `M${f(x + 2)} ${f(ly)} H${f(x + w - 2)}`
-        // rote Losung aus der Fabrikzeit, fünf Felder unter dem Giebel
-        for (let q = 0; q < 5; q++) slogans += rect(x + w * (0.11 + q * 0.16), y0 - h * 0.94, w * 0.12, h * 0.1)
-      } else {
+        // rote Losung aus der Fabrikzeit: mal lang unter dem Dach, mal als senkrechtes Schild an der Ecke, mal keine
+        const sl = r()
+        if (sl < 0.4) {
+          const nq = 3 + Math.floor(r() * 4)
+          for (let q = 0; q < nq; q++) slogans += rect(x + w * 0.08 + (q * w * 0.84) / nq, y0 - h * 0.97, (w * 0.84) / nq - 1.5, H * 0.016)
+        } else if (sl < 0.7) for (let q = 0; q < 4; q++) slogans += rect(x + w + 1, y0 - h * 0.9 + q * H * 0.02, H * 0.016, H * 0.017)
+      } else if (kind === 2) {
         // Galerie im Glaswürfel mit Sprossen, drinnen Besucher vor Bildern
-        w = H * (0.17 + r() * 0.04)
-        h = H * (0.12 + r() * 0.02)
+        w = H * (0.13 + r() * 0.06)
+        h = H * (0.1 + r() * 0.04)
         cube += rect(x, y0 - h, w, h)
         hall.body += rect(x - 2, y0 - h - H * 0.012, w + 4, H * 0.012)
-        for (let mx = x + w / 4; mx < x + w - 1; mx += w / 4) mull += `M${f(mx)} ${f(y0 - h)} V${f(y0)}`
+        const nm = 3 + Math.floor(r() * 3)
+        for (let mx = x + w / nm; mx < x + w - 1; mx += w / nm) mull += `M${f(mx)} ${f(y0 - h)} V${f(y0)}`
         mull += `M${f(x)} ${f(y0 - h * 0.55)} H${f(x + w)}`
         murals += rect(x + w * 0.08, y0 - h * 0.48, w * 0.12, h * 0.16)
         murals3 += rect(x + w * 0.58, y0 - h * 0.48, w * 0.14, h * 0.18)
         for (const px of [0.35, 0.48, 0.82]) visitors += circle(x + w * px, y0 - h * 0.36, H * 0.007) + rect(x + w * px - H * 0.005, y0 - h * 0.31, H * 0.01, h * 0.31)
+      } else if (kind === 3) {
+        // Café aus Containern, versetzt gestapelt, mit Wellblech-Rippen und einer Außentreppe
+        const cw = H * (0.1 + r() * 0.03)
+        const ch = H * 0.04
+        w = cw * 1.4
+        h = ch * 2
+        const tones = [r() < 0.5 ? 0 : 1, 2]
+        const put = (bx: number, by: number, q: number) => {
+          const d = rect(bx, by - ch, cw, ch)
+          if (q === 0) boxes += d
+          else if (q === 1) boxes2 += d
+          else boxes3 += d
+          for (let rx = bx + cw * 0.06; rx < bx + cw * 0.95; rx += cw * 0.06) ribs += `M${f(rx)} ${f(by - ch + 1)} V${f(by - 1)}`
+        }
+        put(x, y0, tones[0])
+        put(x + cw * 0.4, y0 - ch, tones[1])
+        visitors += `M${f(x + cw)} ${f(y0)} L${f(x + cw * 1.35)} ${f(y0 - ch)} h${f(H * 0.004)} L${f(x + cw + H * 0.004)} ${f(y0)} Z`
+      } else {
+        // alter Wasserturm: Kessel auf vier Stützen
+        w = H * 0.08
+        h = H * (0.2 + r() * 0.04)
+        hall.body += rect(x + w * 0.1, y0 - h, w * 0.8, h * 0.28) + `M${f(x + w * 0.05)} ${f(y0 - h)} L${f(x + w / 2)} ${f(y0 - h - H * 0.03)} L${f(x + w * 0.95)} ${f(y0 - h)} Z`
+        pipes += `M${f(x + w * 0.2)} ${f(y0)} L${f(x + w * 0.25)} ${f(y0 - h * 0.72)} H${f(x + w * 0.75)} L${f(x + w * 0.8)} ${f(y0)} h${f(-H * 0.005)} L${f(x + w * 0.745)} ${f(y0 - h * 0.7)} H${f(x + w * 0.255)} L${f(x + w * 0.2 + H * 0.005)} ${f(y0)} Z`
+        hall.brick += `M${f(x + w * 0.22)} ${f(y0 - h * 0.2)} L${f(x + w * 0.78)} ${f(y0 - h * 0.5)} M${f(x + w * 0.78)} ${f(y0 - h * 0.2)} L${f(x + w * 0.22)} ${f(y0 - h * 0.5)}`
+        hall.win += rect(x + w * 0.2, y0 - h * 0.9, w * 0.6, h * 0.03)
       }
       // Rohr auf zwei Stützen zur nächsten Halle der Gruppe
-      if (i < n - 1) {
-        const py = y0 - H * (0.13 + r() * 0.03)
+      if (i < n - 1 && r() < 0.45) {
+        const py = y0 - H * (0.07 + r() * 0.04)
         const gx = x + w
         const gw = H * 0.05
         pipes += rect(gx - H * 0.02, py, gw + H * 0.04, H * 0.01) + rect(gx - H * 0.02, py + H * 0.016, gw + H * 0.04, H * 0.007)
         pipes += rect(gx + gw * 0.15, py, H * 0.006, y0 - py) + rect(gx + gw * 0.75, py, H * 0.006, y0 - py)
         x += w + gw
-      } else x += w
+      } else x += w + (i < n - 1 ? H * (0.004 + r() * 0.02) : 0)
     }
     const gap = H * (0.22 + r() * 0.26)
     gaps.push(x + gap / 2)
@@ -1911,7 +2247,10 @@ function kunstviertel(c: Ctx) {
   add(out, 'glow', cube)
   add(out, 'farline', mull)
   add(out, 'inkfill', visitors)
-  add(out, 'accent', murals + slogans)
+  add(out, 'accent', murals + slogans + boxes)
+  add(out, 'roof', boxes2)
+  add(out, 'glow', boxes3)
+  add(out, 'farline', ribs)
   add(out, 'blossom', murals2)
   add(out, 'leaf', murals3)
   // in den Lücken Pappeln oder ein Sommerbaum mit Café darunter
@@ -2040,10 +2379,9 @@ function lesesaal(c: Ctx) {
   const libs = [between(c, W * 0.2), between(c, W * 0.64)]
   // der Campus als Reihe in Gruppen: Lehrgebäude mit grauem Walmdach (大屋顶) und Wohnheime mit flachem Dach, abends
   // brennt in vielen Fenstern Licht; die Lücken gehören den Pergolen und Bäumen
-  let other = ''
-  let otherWin = ''
-  let otherRoof = ''
-  let lit = ''
+  // jedes Haus mit eigenem Fensterbild: Lehrgebäude mit hohen Fenstern oder Fensterpaaren unter dem Walmdach, Wohnheime
+  // mit Balkonplatten, Treppenhaus oder Raster, Labor mit Fensterbändern und Staffelgeschoss
+  const campus = newTown()
   const gaps: number[] = []
   let gi0 = Math.floor(r() * 2)
   for (let x = -H * 0.1 + r() * 40; x < W + 20; gi0++) {
@@ -2052,33 +2390,31 @@ function lesesaal(c: Ctx) {
       x = hit + H * 0.52
       continue
     }
-    for (let k = 0; k < 2 && !libs.some((l) => x + H * 0.3 > l - H * 0.5 && x < l + H * 0.5); k++) {
-      const hipped = (gi0 + k) % 2 === 0
-      const w = H * (hipped ? 0.3 + r() * 0.08 : 0.2 + r() * 0.06)
-      const h = H * (hipped ? 0.1 + r() * 0.02 : 0.13 + r() * 0.04)
-      other += rect(x, y0 - h, w, h)
-      if (hipped) otherRoof += roof(x + w / 2, y0 - h + H * 0.008, w * 1.12, H * 0.06)
-      else otherRoof += rect(x - 2, y0 - h - H * 0.01, w + 4, H * 0.01)
-      const fh = H * 0.03
-      const cw = H * 0.036
-      const cols = Math.max(1, Math.floor((w - H * 0.012) / cw))
-      const pad = (w - cols * cw) / 2
-      for (let fy = y0 - h + fh * 0.5; fy < y0 - fh * 0.7; fy += fh)
-        for (let q = 0; q < cols; q++) {
-          const d = rect(x + pad + q * cw + cw * 0.25, fy, cw * 0.5, fh * 0.5)
-          if (r() < 0.4) lit += d
-          else otherWin += d
-        }
-      x += w + H * 0.02
+    const n = 1 + Math.floor(r() * 3)
+    for (let k = 0; k < n && !libs.some((l) => x + H * 0.3 > l - H * 0.5 && x < l + H * 0.5); k++) {
+      const kind = (gi0 + k + Math.floor(r() * 2)) % 3
+      if (kind === 0) {
+        const w = H * (0.22 + r() * 0.14)
+        const h = H * (0.08 + r() * 0.04)
+        house(campus, x, y0, w, h, H, r, pick(r, ['hoch', 'paar', 'bogen'] as const), 'schwung', false, 0.35)
+        x += w + H * 0.035
+      } else if (kind === 1) {
+        const w = H * (0.12 + r() * 0.1)
+        const h = H * (0.12 + r() * 0.06)
+        house(campus, x, y0, w, h, H, r, pick(r, ['balkon', 'treppe', 'raster'] as const), pick(r, ['flach', 'haus', 'ziegel'] as const), false, 0.45)
+        x += w + H * 0.02
+      } else {
+        const w = H * (0.18 + r() * 0.08)
+        const h = H * (0.09 + r() * 0.03)
+        house(campus, x, y0, w, h, H, r, 'band', pick(r, ['staffel', 'pult', 'flach'] as const), false, 0.3)
+        x += w + H * 0.02
+      }
     }
     const gap = H * (0.25 + r() * 0.3)
     gaps.push(x + gap * 0.15)
     x += gap
   }
-  add(out, 'arch-far', other)
-  add(out, 'roof', otherRoof)
-  add(out, 'wall', otherWin)
-  add(out, 'glow', lit)
+  drawTown(c, campus)
   // vorn die neue Bibliothek mit Glasfront, hinten das alte Bibliotheksgebäude mit grauem Walmdach und hellen Fenstern
   const lb = libraryHall(libs[0], y0, H * 0.7, H * 0.22)
   add(out, 'arch-far', lb.body)
@@ -2726,8 +3062,9 @@ function bonfire(x: number, y: number, s: number): { halo: string; flames: strin
 }
 
 /**
- * HSK 4, Im Dorf: Fackelfest in einem Dorf im Südwesten, Nacht mit Sternen. Pfahlhäuser am Hang, Teesträucher in Reihen,
- * tief hängende Wolken; unten tanzen alle ums Feuer, andere tragen Fackeln
+ * HSK 4, Im Dorf: Fackelfest (火把节) in einem Dorf der Yi im Südwesten, Nacht mit Sternen. Lehmhäuser in Stufen am Hang,
+ * Holzhäuser mit bemalter Traufe, Dorftore mit Büffelhörnern; auf dem Festplatz das große Feuer, die hohe Fackel und der
+ * Kreistanz, von den Dörfern zieht der Fackelzug herunter; unten Ringer, Musiker und Kinder mit Fackeln
  */
 function fackelfest(c: Ctx) {
   const { W, H, r, out } = c
@@ -2743,68 +3080,137 @@ function fackelfest(c: Ctx) {
   for (let x = -40 + r() * 60; x < W; x += H * (0.8 + r() * 0.8)) clouds += cloudStroke(x, H * (0.3 + r() * 0.06), H * (0.4 + r() * 0.3))
   add(out, 'cloud', clouds)
   const y0 = H * 0.5
-  // Hang mit Teereihen und Pfahlhäusern
+  // Hang, darauf die Dörfer der Yi: flache Lehmhäuser (土掌房) in Stufen übereinander, das Dach des einen ist der Hof
+  // des nächsten; dazwischen Holzhäuser mit steilem Dach und der Traufe in Schwarz, Rot und Gelb, den Farben der Yi
   add(out, 'far', `M-20 ${f(y0)} C${f(W * 0.2)} ${f(y0 - H * 0.12)} ${f(W * 0.4)} ${f(y0 - H * 0.08)} ${f(W * 0.6)} ${f(y0 - H * 0.14)} C${f(W * 0.8)} ${f(y0 - H * 0.18)} ${f(W * 0.9)} ${f(y0 - H * 0.1)} ${f(W + 20)} ${f(y0 - H * 0.12)} V${f(y0)} Z`)
-  // Teefelder als einzelne Stücke am Hang, verschieden lang, mit zwei bis vier Reihen
-  let rows = ''
-  for (let x = -20 + r() * 80; x < W + 20; ) {
-    const len = H * (0.3 + r() * 0.5)
-    const nr = 2 + Math.floor(r() * 2)
-    for (let k = 0; k < nr; k++) {
-      const yy = y0 - H * (0.03 + k * 0.025)
-      for (let q = x + k * H * 0.03; q < x + len - k * H * 0.03; q += H * 0.035) rows += `M${f(q)} ${f(yy)} a${f(H * 0.016)} ${f(H * 0.011)} 0 0 1 ${f(H * 0.032)} 0`
-    }
-    x += len + H * (0.5 + r() * 0.8)
-  }
-  add(out, 'leaf', rows)
-  // Dörfer der Yi in Gruppen am Hang: Pfahlhäuser und flache Lehmhäuser (土掌房), in zwei Reihen übereinander, die
-  // hintere kleiner; zwischen den Dörfern zieht ein Fackelzug als Lichterkette den Hang hinauf
-  const st = { posts: '', body: '', roofD: '', lit: '', rail: '' }
-  let mud = ''
-  let mudTop = ''
-  let mudLit = ''
+  const sqX = between(c, W * (0.45 + r() * 0.1))
+  const vil = newTown()
+  let doors = ''
+  let eaveRed = ''
+  let eaveGold = ''
+  let eaveBlack = ''
+  let pines = ''
+  let path = ''
   let torches = ''
   let halo = ''
-  let gi = Math.floor(r() * 2)
-  for (let x = -H * 0.1 + r() * 60; x < W + 20; gi++) {
-    const n = 3 + Math.floor(r() * 3)
-    const x0 = x
-    for (const back of [1, 0])
-      for (let k = 0, bx = x0 + (back ? H * 0.06 : 0); k < n - back; k++) {
-        const sc = back ? 0.75 : 1
-        const w = H * (0.12 + r() * 0.05) * sc
-        const yy = y0 - H * (back ? 0.07 : 0.015) - r() * H * 0.01
-        if ((gi + k + back) % 3 !== 2) {
-          const s2 = stiltHouse(bx, yy, w, H * (0.17 + r() * 0.04) * sc, r)
-          for (const q of Object.keys(st) as (keyof typeof st)[]) st[q] += s2[q]
-        } else {
-          const h = H * (0.06 + r() * 0.02) * sc
-          mud += rect(bx, yy - h, w, h) + rect(bx + w * 0.5, yy - h - H * 0.035 * sc, w * 0.45, H * 0.035 * sc)
-          mudTop += rect(bx - 2, yy - h - 2, w * 0.55, 2.5) + rect(bx + w * 0.48, yy - h - H * 0.035 * sc - 2, w * 0.5, 2.5)
-          mudLit += rect(bx + w * 0.2, yy - h * 0.6, w * 0.12, h * 0.3)
-        }
-        bx += w + H * (0.012 + r() * 0.02)
-        x = Math.max(x, bx)
-      }
-    // der Fackelzug: Lichtpunkte auf einem Weg in Kehren zwischen zwei Dörfern
-    const gap = H * (0.35 + r() * 0.4)
-    if (gi % 2 === 0) {
-      const tx = x + gap * 0.5
-      for (let q = 0; q < 14; q++) {
-        const t = q / 13
-        const px = tx + Math.sin(t * Math.PI * 2.2) * H * 0.08
-        const py = y0 - H * 0.01 - t * H * 0.11
-        torches += circle(px, py, H * 0.005)
-        halo += circle(px, py, H * 0.014)
+  let gate = ''
+  // Fackelzug: kleine Flammen an Stangen auf einem Weg in Kehren, vom Dorf hinunter zum Festplatz
+  const procession = (x0: number, x1: number) => {
+    const n = Math.max(6, Math.round(Math.abs(x1 - x0) / (H * 0.05)))
+    let d = ''
+    for (let q = 0; q <= n; q++) {
+      const t = q / n
+      const px = x0 + (x1 - x0) * t
+      const py = y0 - H * 0.012 - (1 - t) * H * 0.09 + Math.sin(t * Math.PI * 3) * H * 0.012
+      d += `${q ? 'L' : 'M'}${f(px)} ${f(py)}`
+      if (q % 2 === 0 || r() < 0.4) {
+        torches += `M${f(px - H * 0.005)} ${f(py - H * 0.022)} Q${f(px)} ${f(py - H * 0.042)} ${f(px + H * 0.005)} ${f(py - H * 0.022)} Q${f(px)} ${f(py - H * 0.017)} ${f(px - H * 0.005)} ${f(py - H * 0.022)} Z`
+        halo += circle(px, py - H * 0.026, H * 0.018)
+        path += `M${f(px)} ${f(py)} V${f(py - H * 0.022)}`
       }
     }
-    x += gap
+    gate += d
   }
-  add(out, 'ink', st.posts)
-  add(out, 'arch-far', st.body + mud)
-  add(out, 'roof', st.roofD + st.rail + mudTop)
-  add(out, 'glow', st.lit + mudLit)
+  let gi = Math.floor(r() * 2)
+  for (let x = -H * 0.1 + r() * 60; x < W + 20; gi++) {
+    if (x > sqX - H * 0.75 && x < sqX + H * 0.7) {
+      x = sqX + H * 0.7
+      continue
+    }
+    // ein Dorf: drei Stufen Lehmhäuser, hinten kleiner und höher am Hang, je Dorf ein, zwei Holzhäuser
+    const len = H * (0.6 + r() * 0.5)
+    const x0 = x
+    for (const row of [2, 1, 0]) {
+      const yy = y0 - H * (0.012 + row * 0.04)
+      const sc = 1 - row * 0.15
+      for (let bx = x0 + row * H * 0.05 + r() * H * 0.03; bx < x0 + len - row * H * 0.06; ) {
+        const w = H * (0.07 + r() * 0.07) * sc
+        const h = H * (0.045 + r() * 0.02) * sc
+        if (row < 2 && r() < 0.22) {
+          // Holzhaus mit steilem Dach, die Traufe bemalt
+          const hh = h * 1.3
+          vil.body += rect(bx, yy - hh, w, hh)
+          vil.roof += `M${f(bx - w * 0.12)} ${f(yy - hh)} L${f(bx + w * 0.5)} ${f(yy - hh - H * 0.05 * sc)} L${f(bx + w * 1.12)} ${f(yy - hh)} Z`
+          const eb = H * 0.009 * sc
+          eaveRed += rect(bx - w * 0.06, yy - hh, w * 1.12, eb)
+          for (let ex = bx - w * 0.04; ex < bx + w * 1.04; ex += eb * 1.6) {
+            eaveGold += `M${f(ex)} ${f(yy - hh + eb)} l${f(eb * 0.4)} ${f(eb * 0.8)} l${f(eb * 0.4)} ${f(-eb * 0.8)} Z`
+            eaveBlack += rect(ex + eb * 0.6, yy - hh + eb * 0.2, eb * 0.4, eb * 0.4)
+          }
+          doors += rect(bx + w * 0.4, yy - hh * 0.6, w * 0.2, hh * 0.6)
+          vil.lit += rect(bx + w * 0.12, yy - hh * 0.7, w * 0.16, hh * 0.22) + rect(bx + w * 0.72, yy - hh * 0.7, w * 0.16, hh * 0.22)
+        } else {
+          vil.body += rect(bx, yy - h, w, h)
+          vil.roof += rect(bx - H * 0.004, yy - h - H * 0.006, w + H * 0.008, H * 0.006)
+          if (r() < 0.45) {
+            // kleines Obergeschoss auf dem flachen Dach
+            const uw = w * (0.35 + r() * 0.2)
+            const ux = bx + (r() < 0.5 ? w * 0.05 : w - uw - w * 0.05)
+            vil.body += rect(ux, yy - h - H * 0.03 * sc, uw, H * 0.03 * sc)
+            vil.roof += rect(ux - 1, yy - h - H * 0.03 * sc - H * 0.005, uw + 2, H * 0.005)
+            if (r() < 0.6) vil.lit += rect(ux + uw * 0.35, yy - h - H * 0.02 * sc, uw * 0.3, H * 0.01 * sc)
+          }
+          const q = r()
+          if (q < 0.5) vil.lit += rect(bx + w * (0.15 + r() * 0.5), yy - h * 0.65, w * 0.14, h * 0.28)
+          if (q > 0.3) doors += rect(bx + w * (0.1 + r() * 0.6), yy - h * 0.6, w * 0.13, h * 0.6)
+        }
+        bx += w + (r() < 0.3 ? H * 0.02 : 0)
+      }
+    }
+    // Dorftor aus zwei Pfosten mit Querbalken und Büffelhörnern
+    const gx = x0 + len * (gi % 2 ? 0.1 : 0.85)
+    vil.trim += rect(gx - H * 0.03, y0 - H * 0.09, H * 0.006, H * 0.08) + rect(gx + H * 0.024, y0 - H * 0.09, H * 0.006, H * 0.08) + rect(gx - H * 0.04, y0 - H * 0.095, H * 0.08, H * 0.008)
+    vil.red += rect(gx - H * 0.036, y0 - H * 0.085, H * 0.072, H * 0.006)
+    gate += `M${f(gx - H * 0.012)} ${f(y0 - H * 0.096)} q${f(-H * 0.02)} ${f(-H * 0.004)} ${f(-H * 0.022)} ${f(-H * 0.026)} M${f(gx + H * 0.012)} ${f(y0 - H * 0.096)} q${f(H * 0.02)} ${f(-H * 0.004)} ${f(H * 0.022)} ${f(-H * 0.026)}`
+    // Kiefern am Dorfrand
+    for (let q = 0; q < 2; q++) {
+      const p2 = pine(x0 + (q ? len + H * 0.06 : -H * 0.06), y0 - H * 0.005, H * (0.1 + r() * 0.05), r, q ? 1 : -1)
+      pines += p2.trunk + p2.pads
+    }
+    x = x0 + len + H * (0.25 + r() * 0.3)
+    // der Fackelzug kommt vom Dorf herunter zum Festplatz
+    if (x0 + len < sqX && x > sqX - H * 0.9) procession(x0 + len * 0.6, sqX - H * 0.3)
+    if (x0 > sqX && x0 < sqX + H * 1.4) procession(x0 + len * 0.4, sqX + H * 0.3)
+  }
+  drawTown(c, vil)
+  add(out, 'inkfill', doors + pines)
+  add(out, 'accent', eaveRed)
+  add(out, 'glow', eaveGold)
+  add(out, 'inkfill', eaveBlack)
+  add(out, 'midline', gate)
+  // der Festplatz: großes Feuer, daneben die hohe Fackel aus gebündeltem Kiefernholz, rundherum der Kreistanz
+  {
+    const fy = y0 - H * 0.01
+    const bf = bonfire(sqX, fy, H * 0.11)
+    add(out, 'halo', bf.halo + circle(sqX, fy - H * 0.04, H * 0.14))
+    const tx = sqX + H * 0.27
+    add(out, 'halo', circle(tx, fy - H * 0.27, H * 0.07))
+    add(out, 'roof', `M${f(tx - H * 0.016)} ${f(fy)} L${f(tx - H * 0.022)} ${f(fy - H * 0.24)} H${f(tx + H * 0.022)} L${f(tx + H * 0.016)} ${f(fy)} Z`)
+    let bands = ''
+    for (let q = 1; q < 5; q++) bands += rect(tx - H * 0.021, fy - q * H * 0.05, H * 0.042, H * 0.008)
+    add(out, 'accent', bands)
+    const tf = bonfire(tx, fy - H * 0.24, H * 0.06)
+    add(out, 'accent', bf.flames + tf.flames)
+    add(out, 'glow', bf.core + tf.core)
+    add(out, 'ink', bf.logs)
+    // Kreistanz (达体舞): hinten kleinere Tänzer, vorn größere, alle mit erhobenen Händen
+    let bodies = ''
+    let heads = ''
+    for (let q = 0; q < 14; q++) {
+      const a = (q / 14) * Math.PI * 2
+      const px = sqX + Math.cos(a) * H * 0.2
+      const back = Math.sin(a) < 0
+      if (Math.abs(Math.cos(a)) < 0.25 && !back) continue
+      const fgy = fy + Math.sin(a) * H * 0.02
+      const fg = figure(px, fgy, H * (back ? 0.045 : 0.055), Math.cos(a) < 0 ? 1 : -1, 'jubel')
+      bodies += fg.body
+      heads += fg.head
+    }
+    add(out, 'ink', bodies)
+    add(out, 'inkfill', heads)
+  }
   add(out, 'halo', halo)
+  add(out, 'ink', path)
   add(out, 'glow', torches)
   mist(c, 0.47, 0.15)
   add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
@@ -2828,18 +3234,12 @@ function fackelfest(c: Ctx) {
       add(out, 'ink', `M${f(hand.x + H * 0.005)} ${f(hand.y + H * 0.005)} l${f(H * 0.04)} ${f(-H * 0.04)}`)
       person(c, x + H * 0.1, H * 0.11, -1, 'jubel')
     } else if (k === 0) {
-      const bf = bonfire(x, H * 0.975, H * 0.12)
-      add(out, 'halo', bf.halo)
-      add(out, 'accent', bf.flames)
-      add(out, 'glow', bf.core)
-      add(out, 'ink', bf.logs)
-      for (const [dx, d] of [
-        [-0.16, 1],
-        [-0.1, 1],
-        [0.1, -1],
-        [0.16, -1],
-      ])
-        person(c, x + H * dx, H * 0.11, d, 'jubel')
+      // Ringkampf (摔跤) zum Fest: zwei Ringer mit roten Gürteln, die Arme verschränkt, daneben ein Zuschauer
+      const a = person(c, x - H * 0.025, H * 0.12, 1, 'schieb')
+      const b = person(c, x + H * 0.025, H * 0.12, -1, 'schieb')
+      add(out, 'accent', rect(x - H * 0.045, H * 0.975 - H * 0.065, H * 0.035, H * 0.008) + rect(x + H * 0.012, H * 0.975 - H * 0.065, H * 0.035, H * 0.008))
+      add(out, 'ink', `M${f(a.x)} ${f(a.y)} L${f(b.x)} ${f(b.y)}`)
+      person(c, x + H * 0.14, H * 0.1, -1, 'jubel')
     } else if (k === 1) {
       // Fackelträger
       for (const dx of [-0.05, 0.05]) {
@@ -3071,22 +3471,37 @@ function kreuzung(c: Ctx) {
   add(out, 'far', back)
   const tw = { body: '', lines: '', shine: '', lit: '' }
   const sl = { body: '', lines: '', balconies: '', ac: '', poles: '', cloth: '', cloth2: '', cap: '' }
-  let gi0 = Math.floor(r() * 2)
-  for (let x = -H * 0.1 + r() * 40; x < W + 20; gi0++) {
-    const n = 2 + (gi0 % 2)
+  // jede Gruppe gemischt: Glasturm, Wohnscheibe mit Wäsche, Wohnhaus mit eigenem Fensterbild und Dach, Kaufhaus mit
+  // Schild und Läden unten; Breite und Höhe schwanken stark
+  const mix = newTown()
+  let gk = Math.floor(r() * 3)
+  for (let x = -H * 0.1 + r() * 40; x < W + 20; ) {
+    const n = 2 + Math.floor(r() * 3)
+    let prev = -1
     for (let k = 0; k < n; k++) {
-      if ((k + gi0) % 2 === 0) {
-        const w = H * (0.1 + r() * 0.04)
-        const t = glassTower(x, y0, w, H * (0.22 + r() * 0.06), (gi0 + k) % 3, r)
+      let kind = [0, 1, 2, 2, 1, 0, 3, 2][Math.floor(r() * 8)]
+      if (kind === prev) kind = (kind + 1) % 3
+      prev = kind
+      if (kind === 0) {
+        const w = H * (0.08 + r() * 0.06)
+        const t = glassTower(x, y0, w, H * (0.2 + r() * 0.1), gk++ % 3, r)
         for (const q of Object.keys(tw) as (keyof typeof tw)[]) tw[q] += t[q]
         x += w
-      } else {
-        const w = H * (0.2 + r() * 0.08)
-        const b = slabBlock(x, y0, w, H * (0.16 + r() * 0.06), H, r, r() < 0.4)
+      } else if (kind === 1) {
+        const w = H * (0.16 + r() * 0.1)
+        const b = slabBlock(x, y0, w, H * (0.14 + r() * 0.08), H, r, r() < 0.4)
         for (const q of Object.keys(sl) as (keyof typeof sl)[]) sl[q] += b[q]
         x += w
+      } else if (kind === 2) {
+        const w = H * (0.1 + r() * 0.1)
+        house(mix, x, y0, w, H * (0.12 + r() * 0.1), H, r, pick(r, ['balkon', 'raster', 'paar', 'treppe'] as const), pick(r, ['haus', 'ziegel', 'staffel', 'flach'] as const), r() < 0.25, 0.06)
+        x += w
+      } else {
+        const w = H * (0.2 + r() * 0.1)
+        house(mix, x, y0, w, H * (0.08 + r() * 0.04), H, r, 'band', 'schild', true, 0.15)
+        x += w
       }
-      x += H * (0.012 + r() * 0.02)
+      x += H * (0.008 + r() * 0.025)
     }
     x += H * (0.2 + r() * 0.3)
   }
@@ -3098,6 +3513,7 @@ function kreuzung(c: Ctx) {
   add(out, 'accent', sl.cloth)
   add(out, 'blossom', sl.cloth2)
   add(out, 'glow', tw.lit)
+  drawTown(c, mix)
   // Hochstraßen: eine lange gerade Bahn, dazu Rampen in Bögen, die auf- und absteigen
   const deckY = y0 - H * 0.1
   const th = H * 0.018
@@ -3304,6 +3720,7 @@ function weiming(c: Ctx) {
   let campusRoofs = ''
   let campusCols = ''
   let campusWin = ''
+  let campusWall = ''
   let gi0 = Math.floor(r() * 3)
   for (let x = -H * 0.1 + r() * 60; x < W + 20; gi0++) {
     if (Math.abs(x - px) < H * 0.22) {
@@ -3314,20 +3731,65 @@ function weiming(c: Ctx) {
       x = sx + H * 0.1
       continue
     }
-    const n = 2 + (gi0 % 2)
+    const n = 2 + Math.floor(r() * 3)
+    let prev = -1
     for (let k = 0; k < n && Math.abs(x - px) > H * 0.2 && !(x > sx - H * 0.95 && x < sx + H * 0.1); k++) {
-      const two = (gi0 + k) % 3 === 0
-      const w = H * (two ? 0.16 + r() * 0.04 : 0.2 + r() * 0.08)
-      const h = H * (two ? 0.1 : 0.055 + r() * 0.015)
+      // Bauarten im Wechsel: Halle mit Walmdach und roten Säulen, zweistöckiger Bau mit Doppeldach und Galerie,
+      // Torhaus in der weißen Mauer, langes Haus mit Satteldach und Gitterfenstern, Halle auf hoher Steinterrasse
+      let kind = Math.floor(r() * 5)
+      if (kind === prev) kind = (kind + 2) % 5
+      prev = kind
       const bx = x
-      campus += rect(bx, y0 - h, w, h)
-      campusRoofs += roof(bx + w / 2, y0 - h + H * 0.005, w * 1.18, H * 0.042)
-      if (two) {
-        campusRoofs += roof(bx + w / 2, y0 - h * 0.5 + H * 0.004, w * 1.3, H * 0.03)
-        campusWin += rect(bx + w * 0.2, y0 - h * 0.85, w * 0.6, h * 0.22)
+      let w: number
+      if (kind === 0 || kind === 4) {
+        w = H * (0.14 + r() * 0.12)
+        const base = kind === 4 ? H * 0.025 : 0
+        const h = H * (0.05 + r() * 0.02)
+        if (base) {
+          campus += rect(bx - H * 0.015, y0 - base, w + H * 0.03, base)
+          campusWin += rect(bx + w * 0.4, y0 - base, w * 0.2, base)
+          for (let q = 1; q < 4; q++) campusRoofs += rect(bx + w * 0.4, y0 - (q * base) / 4, w * 0.2, 0.8)
+        }
+        campus += rect(bx, y0 - base - h, w, h)
+        campusRoofs += roof(bx + w / 2, y0 - base - h + H * 0.005, w * 1.18, H * (0.036 + r() * 0.014))
+        const nc = 4 + Math.floor(r() * 4)
+        for (let q = 1; q < nc; q++) campusCols += rect(bx + (q * w) / nc - 1, y0 - base - h * 0.85, 2, h * 0.85)
+        if (r() < 0.5) campusWin += rect(bx + w * 0.42, y0 - base - h * 0.75, w * 0.16, h * 0.75)
+      } else if (kind === 1) {
+        w = H * (0.12 + r() * 0.06)
+        const h = H * (0.09 + r() * 0.02)
+        campus += rect(bx, y0 - h, w, h)
+        campusRoofs += roof(bx + w / 2, y0 - h + H * 0.005, w * 1.18, H * 0.04) + roof(bx + w / 2, y0 - h * 0.5 + H * 0.004, w * 1.3, H * 0.028)
+        campusRoofs += rect(bx - w * 0.05, y0 - h * 0.5 - H * 0.008, w * 1.1, 1.2)
+        for (let lx = bx + w * 0.12; lx < bx + w * 0.88; lx += w * 0.08) campusWin += rect(lx, y0 - h * 0.88, w * 0.05, h * 0.24)
+        for (let q = 1; q < 5; q++) campusCols += rect(bx + (q * w) / 5 - 1, y0 - h * 0.42, 2, h * 0.42)
+      } else if (kind === 2) {
+        // Torhaus mit roter Tür und Löwen davor, links und rechts die weiße Mauer mit grauer Ziegelkappe
+        const ww = H * (0.12 + r() * 0.1)
+        w = ww * 2 + H * 0.08
+        const wh = H * 0.035
+        campusWall += rect(bx, y0 - wh, w, wh)
+        campusRoofs += rect(bx - 2, y0 - wh - H * 0.007, w + 4, H * 0.008)
+        const gx = bx + ww
+        campus += rect(gx, y0 - H * 0.06, H * 0.08, H * 0.06)
+        campusRoofs += roof(gx + H * 0.04, y0 - H * 0.06 + H * 0.004, H * 0.11, H * 0.035)
+        campusCols += rect(gx + H * 0.025, y0 - H * 0.045, H * 0.03, H * 0.045)
+        campusWin += circle(gx + H * 0.037, y0 - H * 0.025, 0.9) + circle(gx + H * 0.043, y0 - H * 0.025, 0.9)
+      } else {
+        // langes Haus mit Satteldach, graue Ziegelwand, Gitterfenster
+        w = H * (0.18 + r() * 0.12)
+        const h = H * (0.045 + r() * 0.015)
+        campus += rect(bx, y0 - h, w, h)
+        campusRoofs += `M${f(bx - H * 0.008)} ${f(y0 - h)} L${f(bx + w * 0.06)} ${f(y0 - h - H * 0.03)} H${f(bx + w * 0.94)} L${f(bx + w + H * 0.008)} ${f(y0 - h)} Z`
+        campusRoofs += rect(bx + w * 0.04, y0 - h - H * 0.036, H * 0.012, H * 0.01) + rect(bx + w * 0.96 - H * 0.012, y0 - h - H * 0.036, H * 0.012, H * 0.01)
+        const nw = Math.max(2, Math.round(w / (H * 0.06)))
+        for (let q = 0; q < nw; q++) {
+          const wx = bx + (w * (q + 0.5)) / nw - H * 0.012
+          campusWin += rect(wx, y0 - h * 0.75, H * 0.024, h * 0.4)
+          campusRoofs += rect(wx + H * 0.0115, y0 - h * 0.75, 0.8, h * 0.4)
+        }
       }
-      for (let q = 1; q < 6; q++) campusCols += rect(bx + (q * w) / 6 - 1, y0 - h * (two ? 0.42 : 0.85), 2, h * (two ? 0.42 : 0.85))
-      x += w + H * 0.03
+      x += w + H * (0.015 + r() * 0.03)
     }
     const gap = H * (0.15 + r() * 0.25)
     const tx = x + gap / 2
@@ -3344,6 +3806,7 @@ function weiming(c: Ctx) {
     }
     x += gap
   }
+  add(out, 'wall', campusWall)
   add(out, 'arch-far', campus)
   add(out, 'accent', campusCols)
   add(out, 'wall', campusWin)
@@ -3675,6 +4138,7 @@ function novemberwind(c: Ctx) {
   const scr = [between(c, W * 0.3), between(c, W * 0.78)]
   // eine Geschäftsstraße in Gruppen zu zwei, drei Häusern mit Läden unten, abends schon Licht in den Fenstern
   const sb = { body: '', win: '', shop: '', frame: '', sign: '', cap: '' }
+  const street = newTown()
   let lit = ''
   const gaps: number[] = []
   let gi0 = Math.floor(r() * 2)
@@ -3684,14 +4148,18 @@ function novemberwind(c: Ctx) {
       x = hit + H * 0.44
       continue
     }
-    const n = 2 + (gi0 % 2)
+    const n = 1 + Math.floor(r() * 4)
     for (let k = 0; k < n && !scr.some((s) => x + H * 0.2 > s - H * 0.42 && x < s + H * 0.42); k++) {
-      const w = H * (0.13 + r() * 0.07)
-      const h = H * (0.13 + r() * 0.08)
-      const b = streetBuilding(x, y0, w, h, H, r)
-      for (const q of Object.keys(sb) as (keyof typeof sb)[]) sb[q] += b[q]
-      for (let fy = y0 - h + H * 0.02; fy < y0 - H * 0.06; fy += H * 0.032) if (r() < 0.25) lit += rect(x + w * (0.15 + r() * 0.6), fy, H * 0.022, H * 0.016)
-      x += w + 1
+      // Häuser jedes anders: schmal und hoch oder breit und niedrig, eigenes Fensterbild und Dach, Läden unten
+      const w = H * (0.08 + r() * 0.14)
+      const h = H * (0.09 + r() * 0.13)
+      if (r() < 0.3) {
+        const b = streetBuilding(x, y0, w, h, H, r)
+        for (const q of Object.keys(sb) as (keyof typeof sb)[]) sb[q] += b[q]
+        for (let fy = y0 - h + H * 0.02; fy < y0 - H * 0.06; fy += H * 0.032) if (r() < 0.25) lit += rect(x + w * (0.15 + r() * 0.6), fy, H * 0.022, H * 0.016)
+      } else
+        house(street, x, y0, w, h, H, r, pick(r, ['raster', 'paar', 'balkon', 'hoch', 'treppe', 'band'] as const), pick(r, ['ziegel', 'haus', 'flach', 'staffel', 'schild', 'pult'] as const), true, 0.18)
+      x += w + (r() < 0.3 ? H * 0.015 : 1)
     }
     const gap = H * (0.18 + r() * 0.24)
     gaps.push(x + gap / 2)
@@ -3703,6 +4171,7 @@ function novemberwind(c: Ctx) {
   add(out, 'glow', lit)
   add(out, 'ink', sb.frame)
   add(out, 'accent', sb.sign)
+  drawTown(c, street)
   // links das Kaufhaus mit dem Countdown-Bildschirm und der Paketstation davor
   {
     const sx = scr[0]
