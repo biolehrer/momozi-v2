@@ -26,6 +26,7 @@ import {
   composeInVariant,
   covers,
   pickEntry,
+  pickWordEntry,
   pickSentenceEntry,
   pruneStamp,
   sampleOf,
@@ -426,7 +427,7 @@ async function pruneAudioCache(idx: AudioIndex) {
 
 /** Eintrag eines Wortes in der gewählten Stimme; `main`: immer die Hauptstimme (für zusammengesetzte Sätze) */
 function wordEntry(key: string, main = false): AudioEntry | undefined {
-  return pickEntry(key, index?.words, main ? undefined : variantFor('words')?.words)
+  return pickWordEntry(key, index?.words, main ? undefined : variantFor('words')?.words)
 }
 
 /**

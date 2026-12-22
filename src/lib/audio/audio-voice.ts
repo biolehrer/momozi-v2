@@ -115,6 +115,17 @@ export function pickEntry<E>(key: string, main: Readonly<Record<string, E>> | un
 }
 
 /**
+ * Eintrag eines Wortes: wie pickEntry; ein Stück eines getrennt gebrauchten Wortes („下|xia4|下班“, lib/word-forms.ts)
+ * hat keine eigene Aufnahme und klingt wie sein Zeichen allein („下|xia4“).
+ */
+export function pickWordEntry<E>(key: string, main: Readonly<Record<string, E>> | undefined, variant: Readonly<Record<string, E>> | undefined): E | undefined {
+  const e = pickEntry(key, main, variant)
+  if (e) return e
+  const parts = key.split('|')
+  return parts.length === 3 ? pickEntry(`${parts[0]}|${parts[1]}`, main, variant) : undefined
+}
+
+/**
  * Aufnahme eines Satzes: aus der Variante, solange sie zum Satz passt (`p` = `spoken`), sonst aus der Hauptstimme,
  * ebenso nur passend. Zeilen mit Sprecher (`who`: Gespräche, Podcasts) nehmen nie die Variante, sie behalten die
  * Stimmen ihrer Rollen.

@@ -4,6 +4,7 @@ import {
   covers,
   pickEntry,
   pickSentenceEntry,
+  pickWordEntry,
   pruneStamp,
   sampleOf,
   variantCurrent,
@@ -72,6 +73,17 @@ describe('Stimme der Aussprache', () => {
     expect(pickEntry('你好|ni3 hao3', main, undefined)).toEqual({ f: 'hsk1/w/a.mp3' })
     expect(pickEntry('猫|mao1', main, variant)).toBeUndefined()
     expect(pickEntry('你好|ni3 hao3', undefined, undefined)).toBeUndefined()
+  })
+
+  it('spielt ein Stück eines getrennten Wortes wie sein Zeichen allein', () => {
+    const main = { '下|xia4': { f: 'hsk1/w/x.mp3' }, '下班|xia4 ban1': { f: 'hsk1/w/xb.mp3' } }
+    const variant = { '下|xia4': { f: 'hsk1/m/x.mp3' } }
+    expect(pickWordEntry('下|xia4|下班', main, variant)).toEqual({ f: 'hsk1/m/x.mp3' })
+    expect(pickWordEntry('下|xia4|下班', main, undefined)).toEqual({ f: 'hsk1/w/x.mp3' })
+    expect(pickWordEntry('下班|xia4 ban1', main, variant)).toEqual({ f: 'hsk1/w/xb.mp3' })
+    // Zeichen mit anderem Ton als im Stück oder ganz ohne Aufnahme: stumm
+    expect(pickWordEntry('班|ban1|下班', main, variant)).toBeUndefined()
+    expect(pickWordEntry('看看|kan4 kan5', main, variant)).toBeUndefined()
   })
 
   it('spielt einen Satz aus der Variante, solange er passt, sonst in der Hauptstimme', () => {
