@@ -1,0 +1,4762 @@
+{
+  "level": 5,
+  "sentences": [
+    {
+      "id": "h5-l01-s01",
+      "zh": "元旦那天，丽娜一个人在北京。",
+      "words": [
+        "元旦|yuan2 dan4",
+        "那|na4",
+        "天|tian1",
+        "丽娜|li4 na4",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "在|zai4",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "yuan2 dan4/na4/tian1 , li4 na4/yi2/ge5/ren2/zai4/bei3 jing1 .",
+      "de": "An Neujahr ist Lena allein in Peking.",
+      "lit": "An jenem Tag Neujahr ist Lena als eine Person in Peking."
+    },
+    {
+      "id": "h5-l01-s02",
+      "zh": "今天早上有很大的雾。",
+      "words": [
+        "今天|jin1 tian1",
+        "早上|zao3 shang5",
+        "有|you3",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "雾|wu4"
+      ],
+      "spoken": "jin1 tian1/zao3 shang5/you2/hen3/da4/de5/wu4 .",
+      "de": "Heute Morgen ist es sehr neblig.",
+      "lit": "Heute Morgen gibt es einen sehr großen Nebel."
+    },
+    {
+      "id": "h5-l01-s03",
+      "zh": "年初的时候，北京常常很冷。",
+      "words": [
+        "年初|nian2 chu1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "北京|bei3 jing1",
+        "常常|chang2 chang2",
+        "很|hen3",
+        "冷|leng3"
+      ],
+      "spoken": "nian2 chu1/de5/shi2 hou5 , bei3 jing1/chang2 chang2/hen2/leng3 .",
+      "de": "Am Jahresanfang ist es in Peking oft sehr kalt."
+    },
+    {
+      "id": "h5-l01-s04",
+      "zh": "傍晚的时候，雾更大了。",
+      "words": [
+        "傍晚|bang4 wan3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "雾|wu4",
+        "更|geng4",
+        "大|da4",
+        "了|le5"
+      ],
+      "spoken": "bang4 wan3/de5/shi2 hou5 , wu4/geng4/da4/le5 .",
+      "de": "Am frühen Abend wird der Nebel noch dichter.",
+      "lit": "Zur Abenddämmerung ist der Nebel noch größer geworden."
+    },
+    {
+      "id": "h5-l01-s05",
+      "zh": "元旦你打算做什么？",
+      "words": [
+        "元旦|yuan2 dan4",
+        "你|ni3",
+        "打算|da3 suan4",
+        "做|zuo4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "yuan2 dan4/ni2/da3 suan4/zuo4/shen2 me5 ?",
+      "de": "Was hast du an Neujahr vor?"
+    },
+    {
+      "id": "h5-l01-s06",
+      "zh": "年初我想写一个新的计划。",
+      "words": [
+        "年初|nian2 chu1",
+        "我|wo3",
+        "想|xiang3",
+        "写|xie3",
+        "一|yi1",
+        "个|ge4",
+        "新|xin1",
+        "的|de5",
+        "计划|ji4 hua4"
+      ],
+      "spoken": "nian2 chu1/wo2/xiang2/xie3/yi2/ge5/xin1/de5/ji4 hua4 .",
+      "de": "Zu Jahresbeginn möchte ich einen neuen Plan schreiben."
+    },
+    {
+      "id": "h5-l01-s07",
+      "zh": "雾这么大，开车要小心。",
+      "words": [
+        "雾|wu4",
+        "这么|zhe4 me5",
+        "大|da4",
+        "开车|kai1 che1",
+        "要|yao4",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "wu4/zhe4 me5/da4 , kai1 che1/yao4/xiao3 xin1 .",
+      "de": "Bei so dichtem Nebel muss man vorsichtig fahren.",
+      "lit": "Der Nebel ist so groß, beim Autofahren muss man vorsichtig sein."
+    },
+    {
+      "id": "h5-l01-v01",
+      "zh": "傍晚的时候，外面有雾。",
+      "words": [
+        "傍晚|bang4 wan3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "外面|wai4 mian4",
+        "有|you3",
+        "雾|wu4"
+      ],
+      "spoken": "bang4 wan3/de5/shi2 hou5 , wai4 mian5/you3/wu4 .",
+      "de": "Am frühen Abend ist es draußen neblig.",
+      "lit": "Zur Abenddämmerung gibt es draußen Nebel.",
+      "of": "h5-l01-s02"
+    },
+    {
+      "id": "h5-l01-v02",
+      "zh": "早上的雾很大，傍晚就没有了。",
+      "words": [
+        "早上|zao3 shang5",
+        "的|de5",
+        "雾|wu4",
+        "很|hen3",
+        "大|da4",
+        "傍晚|bang4 wan3",
+        "就|jiu4",
+        "没有|mei2 you3",
+        "了|le5"
+      ],
+      "spoken": "zao3 shang5/de5/wu4/hen3/da4 , bang4 wan3/jiu4/mei2 you3/le5 .",
+      "de": "Morgens war der Nebel dicht, am frühen Abend war er weg.",
+      "lit": "Der Nebel am Morgen war sehr groß, zur Abenddämmerung war er dann nicht mehr da.",
+      "of": "h5-l01-s04"
+    },
+    {
+      "id": "h5-l01-v03",
+      "zh": "元旦那天，很多人都不上班。",
+      "words": [
+        "元旦|yuan2 dan4",
+        "那|na4",
+        "天|tian1",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "都|dou1",
+        "不|bu4",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "yuan2 dan4/na4/tian1 , hen3/duo1/ren2/dou1/bu2/shang4 ban1 .",
+      "de": "An Neujahr arbeiten viele Leute nicht.",
+      "lit": "An jenem Tag Neujahr gehen viele Leute nicht zur Arbeit.",
+      "of": "h5-l01-s01"
+    },
+    {
+      "id": "h5-l01-s08",
+      "zh": "丽娜很想念欣怡。",
+      "words": [
+        "丽娜|li4 na4",
+        "很|hen3",
+        "想念|xiang3 nian4",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "li4 na4/hen2/xiang3 nian4/xin1 yi2 .",
+      "de": "Lena vermisst Xinyi sehr."
+    },
+    {
+      "id": "h5-l01-s09",
+      "zh": "今天放假，丽娜很闲。",
+      "words": [
+        "今天|jin1 tian1",
+        "放假|fang4 jia4",
+        "丽娜|li4 na4",
+        "很|hen3",
+        "闲|xian2"
+      ],
+      "spoken": "jin1 tian1/fang4 jia4 , li4 na4/hen3/xian2 .",
+      "de": "Heute ist frei, und Lena hat nichts zu tun.",
+      "lit": "Heute sind Ferien, Lena ist sehr unbeschäftigt."
+    },
+    {
+      "id": "h5-l01-s10",
+      "zh": "此时，汉堡才早上七点。",
+      "words": [
+        "此时|ci3 shi2",
+        "汉堡|han4 bao3",
+        "才|cai2",
+        "早上|zao3 shang5",
+        "七|qi1",
+        "点|dian3"
+      ],
+      "spoken": "ci3 shi2 , han4 bao3/cai2/zao3 shang5/qi1/dian3 .",
+      "de": "In diesem Moment ist es in Hamburg erst sieben Uhr morgens.",
+      "lit": "Jetzt ist Hamburg erst sieben Uhr morgens."
+    },
+    {
+      "id": "h5-l01-s11",
+      "zh": "丽娜整整一个上午都在看书。",
+      "words": [
+        "丽娜|li4 na4",
+        "整整|zheng3 zheng3",
+        "一|yi1",
+        "个|ge4",
+        "上午|shang4 wu3",
+        "都|dou1",
+        "在|zai4",
+        "看|kan4",
+        "书|shu1"
+      ],
+      "spoken": "li4 na4/zheng2 zheng3/yi2/ge5/shang4 wu3/dou1/zai4/kan4/shu1 .",
+      "de": "Lena hat den ganzen Vormittag gelesen.",
+      "lit": "Lena hat einen vollen Vormittag lang Bücher gelesen."
+    },
+    {
+      "id": "h5-l01-s12",
+      "zh": "你想念家人吗？",
+      "words": [
+        "你|ni3",
+        "想念|xiang3 nian4",
+        "家人|jia1 ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xiang3 nian4/jia1 ren2/ma5 ?",
+      "de": "Vermisst du deine Familie?"
+    },
+    {
+      "id": "h5-l01-s13",
+      "zh": "你什么时候闲？我们一起吃个饭吧。",
+      "words": [
+        "你|ni3",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "闲|xian2",
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "吃|chi1",
+        "个|ge4",
+        "饭|fan4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/shen2 me5/shi2 hou5/xian2 ? wo3 men5/yi4 qi3/chi1/ge4/fan4/ba5 .",
+      "de": "Wann hast du mal frei? Lass uns zusammen essen gehen.",
+      "lit": "Wann bist du unbeschäftigt? Lass uns zusammen eine Mahlzeit essen."
+    },
+    {
+      "id": "h5-l01-s14",
+      "zh": "昨天我整整睡了十个小时。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "我|wo3",
+        "整整|zheng3 zheng3",
+        "睡|shui4",
+        "了|le5",
+        "十|shi2",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "zuo2 tian1/wo2/zheng2 zheng3/shui4/le5/shi2/ge5/xiao3 shi2 .",
+      "de": "Gestern habe ich volle zehn Stunden geschlafen.",
+      "alt": [
+        "我昨天整整睡了十个小时。"
+      ]
+    },
+    {
+      "id": "h5-l01-v04",
+      "zh": "欣怡也很想念丽娜。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "也|ye3",
+        "很|hen3",
+        "想念|xiang3 nian4",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "xin1 yi2/ye2/hen2/xiang3 nian4/li4 na4 .",
+      "de": "Xinyi vermisst Lena auch sehr.",
+      "of": "h5-l01-s08"
+    },
+    {
+      "id": "h5-l01-v05",
+      "zh": "此时，欣怡还在睡觉。",
+      "words": [
+        "此时|ci3 shi2",
+        "欣怡|xin1 yi2",
+        "还|hai2",
+        "在|zai4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "ci3 shi2 , xin1 yi2/hai2/zai4/shui4 jiao4 .",
+      "de": "In diesem Moment schläft Xinyi noch.",
+      "of": "h5-l01-s10"
+    },
+    {
+      "id": "h5-l01-v06",
+      "zh": "这本书丽娜整整看了一天。",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "丽娜|li4 na4",
+        "整整|zheng3 zheng3",
+        "看|kan4",
+        "了|le5",
+        "一|yi1",
+        "天|tian1"
+      ],
+      "spoken": "zhe4/ben3/shu1/li4 na4/zheng2 zheng3/kan4/le5/yi4/tian1 .",
+      "de": "An diesem Buch hat Lena einen ganzen Tag lang gelesen.",
+      "lit": "Dieses Buch hat Lena einen vollen Tag lang gelesen.",
+      "of": "h5-l01-s11"
+    },
+    {
+      "id": "h5-l01-s15",
+      "zh": "外面非常冷，丽娜冻得不想出门。",
+      "words": [
+        "外面|wai4 mian4",
+        "非常|fei1 chang2",
+        "冷|leng3",
+        "丽娜|li4 na4",
+        "冻|dong4",
+        "得|de5",
+        "不|bu4",
+        "想|xiang3",
+        "出门|chu1 men2"
+      ],
+      "spoken": "wai4 mian5/fei1 chang2/leng3 , li4 na4/dong4/de5/bu4/xiang3/chu1 men2 .",
+      "de": "Draußen ist es eiskalt, und Lena friert so, dass sie nicht rausgehen will.",
+      "lit": "Draußen ist es äußerst kalt, Lena friert so, dass sie nicht aus dem Haus gehen will."
+    },
+    {
+      "id": "h5-l01-s16",
+      "zh": "外面的水都冻了。",
+      "words": [
+        "外面|wai4 mian4",
+        "的|de5",
+        "水|shui3",
+        "都|dou1",
+        "冻|dong4",
+        "了|le5"
+      ],
+      "spoken": "wai4 mian5/de5/shui3/dou1/dong4/le5 .",
+      "de": "Draußen ist alles Wasser gefroren.",
+      "lit": "Das Wasser draußen ist ganz gefroren."
+    },
+    {
+      "id": "h5-l01-s17",
+      "zh": "丽娜和欣怡将近四个月没见面了。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "将近|jiang1 jin4",
+        "四|si4",
+        "个|ge4",
+        "月|yue4",
+        "没|mei2",
+        "见面|jian4 mian4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/he2/xin1 yi2/jiang1 jin4/si4/ge5/yue4/mei2/jian4 mian4/le5 .",
+      "de": "Lena und Xinyi haben sich fast vier Monate nicht gesehen."
+    },
+    {
+      "id": "h5-l01-s18",
+      "zh": "将近中午的时候，雾才没有了。",
+      "words": [
+        "将近|jiang1 jin4",
+        "中午|zhong1 wu3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "雾|wu4",
+        "才|cai2",
+        "没有|mei2 you3",
+        "了|le5"
+      ],
+      "spoken": "jiang1 jin4/zhong1 wu3/de5/shi2 hou5 , wu4/cai2/mei2 you3/le5 .",
+      "de": "Erst gegen Mittag ist der Nebel verschwunden.",
+      "lit": "Als es fast Mittag war, war der Nebel erst weg."
+    },
+    {
+      "id": "h5-l01-s19",
+      "zh": "我的手冻得很疼。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手|shou3",
+        "冻|dong4",
+        "得|de5",
+        "很|hen3",
+        "疼|teng2"
+      ],
+      "spoken": "wo3/de5/shou3/dong4/de5/hen3/teng2 .",
+      "de": "Meine Hände tun vor Kälte weh.",
+      "lit": "Meine Hände frieren so, dass sie sehr wehtun."
+    },
+    {
+      "id": "h5-l01-s20",
+      "zh": "外面太冷了，别冻着。",
+      "words": [
+        "外面|wai4 mian4",
+        "太|tai4",
+        "冷|leng3",
+        "了|le5",
+        "别|bie2",
+        "冻|dong4",
+        "着|zhao2"
+      ],
+      "spoken": "wai4 mian5/tai4/leng3/le5 , bie2/dong4/zhao2 .",
+      "de": "Draußen ist es zu kalt, erfrier dir nichts.",
+      "lit": "Draußen ist es zu kalt, friere dich nicht."
+    },
+    {
+      "id": "h5-l01-v07",
+      "zh": "浩然在外面等了半天，冻得不行。",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "外面|wai4 mian4",
+        "等|deng3",
+        "了|le5",
+        "半天|ban4 tian1",
+        "冻|dong4",
+        "得|de5",
+        "不|bu4",
+        "行|xing2"
+      ],
+      "spoken": "hao4 ran2/zai4/wai4 mian5/deng3/le5/ban4 tian1 , dong4/de5/bu4/xing2 .",
+      "de": "Haoran hat draußen ewig gewartet und friert entsetzlich.",
+      "lit": "Haoran hat draußen einen halben Tag gewartet, er friert so, dass es nicht geht.",
+      "of": "h5-l01-s15"
+    },
+    {
+      "id": "h5-l01-v08",
+      "zh": "丽娜和家人将近一年没见面了。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "家人|jia1 ren2",
+        "将近|jiang1 jin4",
+        "一|yi1",
+        "年|nian2",
+        "没|mei2",
+        "见面|jian4 mian4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/he2/jia1 ren2/jiang1 jin4/yi4/nian2/mei2/jian4 mian4/le5 .",
+      "de": "Lena hat ihre Familie fast ein Jahr nicht gesehen.",
+      "lit": "Lena und die Familie haben sich fast ein Jahr nicht gesehen.",
+      "of": "h5-l01-s17"
+    },
+    {
+      "id": "h5-l01-v20",
+      "zh": "将近傍晚的时候，外面更冷了。",
+      "words": [
+        "将近|jiang1 jin4",
+        "傍晚|bang4 wan3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "外面|wai4 mian4",
+        "更|geng4",
+        "冷|leng3",
+        "了|le5"
+      ],
+      "spoken": "jiang1 jin4/bang4 wan3/de5/shi2 hou5 , wai4 mian5/geng4/leng3/le5 .",
+      "de": "Gegen Abend wird es draußen noch kälter.",
+      "lit": "Als es fast Abend war, ist es draußen noch kälter geworden.",
+      "of": "h5-l01-s18"
+    },
+    {
+      "id": "h5-l01-v21",
+      "zh": "浩然的耳朵冻得很疼。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "耳朵|er3 duo5",
+        "冻|dong4",
+        "得|de5",
+        "很|hen3",
+        "疼|teng2"
+      ],
+      "spoken": "hao4 ran2/de5/er3 duo5/dong4/de5/hen3/teng2 .",
+      "de": "Haorans Ohren tun vor Kälte weh.",
+      "lit": "Haorans Ohren frieren so, dass sie sehr wehtun.",
+      "of": "h5-l01-s19"
+    },
+    {
+      "id": "h5-l01-s21",
+      "zh": "丽娜早已习惯了北京的冬天。",
+      "words": [
+        "丽娜|li4 na4",
+        "早已|zao3 yi3",
+        "习惯|xi2 guan4",
+        "了|le5",
+        "北京|bei3 jing1",
+        "的|de5",
+        "冬天|dong1 tian1"
+      ],
+      "spoken": "li4 na4/zao2 yi3/xi2 guan4/le5/bei3 jing1/de5/dong1 tian1 .",
+      "de": "Lena hat sich längst an den Pekinger Winter gewöhnt."
+    },
+    {
+      "id": "h5-l01-s22",
+      "zh": "欣怡的新年消息早已到了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "新年|xin1 nian2",
+        "消息|xiao1 xi5",
+        "早已|zao3 yi3",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/de5/xin1 nian2/xiao1 xi5/zao2 yi3/dao4/le5 .",
+      "de": "Xinyis Neujahrsnachricht ist längst angekommen.",
+      "lit": "Xinyis Neujahrsnachricht ist längst da."
+    },
+    {
+      "id": "h5-l01-s23",
+      "zh": "这些事情她早已忘了。",
+      "words": [
+        "这|zhe4",
+        "些|xie1",
+        "事情|shi4 qing5",
+        "她|ta1",
+        "早已|zao3 yi3",
+        "忘|wang4",
+        "了|le5"
+      ],
+      "spoken": "zhe4/xie1/shi4 qing5/ta1/zao2 yi3/wang4/le5 .",
+      "de": "Diese Dinge hat sie längst vergessen."
+    },
+    {
+      "id": "h5-l01-s24",
+      "zh": "丽娜早已不是刚来北京的那个学生了。",
+      "words": [
+        "丽娜|li4 na4",
+        "早已|zao3 yi3",
+        "不|bu4",
+        "是|shi4",
+        "刚|gang1",
+        "来|lai2",
+        "北京|bei3 jing1",
+        "的|de5",
+        "那|na4",
+        "个|ge4",
+        "学生|xue2 sheng1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/zao2 yi3/bu2/shi4/gang1/lai2/bei3 jing1/de5/na4/ge5/xue2 sheng1/le5 .",
+      "de": "Lena ist längst nicht mehr die Studentin, die gerade erst nach Peking gekommen war.",
+      "lit": "Lena ist längst nicht mehr jene Studentin, die gerade nach Peking gekommen ist."
+    },
+    {
+      "id": "h5-l01-s25",
+      "zh": "新年的计划我早已写好了。",
+      "words": [
+        "新年|xin1 nian2",
+        "的|de5",
+        "计划|ji4 hua4",
+        "我|wo3",
+        "早已|zao3 yi3",
+        "写|xie3",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "xin1 nian2/de5/ji4 hua4/wo2/zao2 yi2/xie2/hao3/le5 .",
+      "de": "Meine Pläne fürs neue Jahr habe ich längst aufgeschrieben.",
+      "lit": "Den Neujahrsplan habe ich längst fertig geschrieben."
+    },
+    {
+      "id": "h5-l01-s26",
+      "zh": "他们早已是很好的朋友了。",
+      "words": [
+        "他们|ta1 men5",
+        "早已|zao3 yi3",
+        "是|shi4",
+        "很|hen3",
+        "好|hao3",
+        "的|de5",
+        "朋友|peng2 you5",
+        "了|le5"
+      ],
+      "spoken": "ta1 men5/zao2 yi3/shi4/hen2/hao3/de5/peng2 you5/le5 .",
+      "de": "Sie sind längst sehr gute Freunde."
+    },
+    {
+      "id": "h5-l01-v09",
+      "zh": "欣怡早已习惯了汉堡的天气。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "早已|zao3 yi3",
+        "习惯|xi2 guan4",
+        "了|le5",
+        "汉堡|han4 bao3",
+        "的|de5",
+        "天气|tian1 qi4"
+      ],
+      "spoken": "xin1 yi2/zao2 yi3/xi2 guan4/le5/han4 bao3/de5/tian1 qi4 .",
+      "de": "Xinyi hat sich längst an das Hamburger Wetter gewöhnt.",
+      "of": "h5-l01-s21"
+    },
+    {
+      "id": "h5-l01-v10",
+      "zh": "那天的事情浩然早已忘了。",
+      "words": [
+        "那|na4",
+        "天|tian1",
+        "的|de5",
+        "事情|shi4 qing5",
+        "浩然|hao4 ran2",
+        "早已|zao3 yi3",
+        "忘|wang4",
+        "了|le5"
+      ],
+      "spoken": "na4/tian1/de5/shi4 qing5/hao4 ran2/zao2 yi3/wang4/le5 .",
+      "de": "Was an jenem Tag war, hat Haoran längst vergessen.",
+      "lit": "Die Dinge jenes Tages hat Haoran längst vergessen.",
+      "of": "h5-l01-s23"
+    },
+    {
+      "id": "h5-l01-v11",
+      "zh": "浩然早已不是刚来公司的那个年轻人了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "早已|zao3 yi3",
+        "不|bu4",
+        "是|shi4",
+        "刚|gang1",
+        "来|lai2",
+        "公司|gong1 si1",
+        "的|de5",
+        "那|na4",
+        "个|ge4",
+        "年轻|nian2 qing1",
+        "人|ren2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/zao2 yi3/bu2/shi4/gang1/lai2/gong1 si1/de5/na4/ge5/nian2 qing1/ren2/le5 .",
+      "de": "Haoran ist längst nicht mehr der junge Mann, der gerade erst in die Firma gekommen war.",
+      "lit": "Haoran ist längst nicht mehr jener junge Mensch, der gerade in die Firma gekommen ist.",
+      "of": "h5-l01-s24"
+    },
+    {
+      "id": "h5-l01-v22",
+      "zh": "去年的照片，丽娜早已发给欣怡了。",
+      "words": [
+        "去年|qu4 nian2",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "丽娜|li4 na4",
+        "早已|zao3 yi3",
+        "发|fa1",
+        "给|gei3",
+        "欣怡|xin1 yi2",
+        "了|le5"
+      ],
+      "spoken": "qu4 nian2/de5/zhao4 pian4 , li4 na4/zao2 yi3/fa1/gei3/xin1 yi2/le5 .",
+      "de": "Die Fotos vom letzten Jahr hat Lena Xinyi längst geschickt.",
+      "of": "h5-l01-s25"
+    },
+    {
+      "id": "h5-l01-v23",
+      "zh": "丽娜和浩然早已是很好的朋友了。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "浩然|hao4 ran2",
+        "早已|zao3 yi3",
+        "是|shi4",
+        "很|hen3",
+        "好|hao3",
+        "的|de5",
+        "朋友|peng2 you5",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/he2/hao4 ran2/zao2 yi3/shi4/hen2/hao3/de5/peng2 you5/le5 .",
+      "de": "Lena und Haoran sind längst sehr gute Freunde.",
+      "of": "h5-l01-s26"
+    },
+    {
+      "id": "h5-l01-s27",
+      "zh": "元旦的傍晚，窗户外面还有雾。",
+      "words": [
+        "元旦|yuan2 dan4",
+        "的|de5",
+        "傍晚|bang4 wan3",
+        "窗户|chuang1 hu5",
+        "外面|wai4 mian4",
+        "还|hai2",
+        "有|you3",
+        "雾|wu4"
+      ],
+      "spoken": "yuan2 dan4/de5/bang4 wan3 , chuang1 hu5/wai4 mian5/hai2/you3/wu4 .",
+      "de": "Am Neujahrsabend ist vor dem Fenster immer noch Nebel.",
+      "lit": "Am frühen Abend von Neujahr gibt es außerhalb des Fensters noch Nebel."
+    },
+    {
+      "id": "h5-l01-s28",
+      "zh": "一个人过元旦，丽娜有点儿想家。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "过|guo4",
+        "元旦|yuan2 dan4",
+        "丽娜|li4 na4",
+        "有点儿|you3 dian3 r5",
+        "想|xiang3",
+        "家|jia1"
+      ],
+      "spoken": "yi2/ge5/ren2/guo4/yuan2 dan4 , li4 na4/you2 dian2 r5/xiang3/jia1 .",
+      "de": "Neujahr allein zu verbringen, macht Lena ein bisschen Heimweh.",
+      "lit": "Allein Neujahr verbringen, Lena denkt ein bisschen an zu Hause."
+    },
+    {
+      "id": "h5-l01-s29",
+      "zh": "闲的时候，丽娜就看看以前的照片。",
+      "words": [
+        "闲|xian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "丽娜|li4 na4",
+        "就|jiu4",
+        "看看|kan4 kan5",
+        "以前|yi3 qian2",
+        "的|de5",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "xian2/de5/shi2 hou5 , li4 na4/jiu4/kan4 kan5/yi3 qian2/de5/zhao4 pian4 .",
+      "de": "Wenn sie nichts zu tun hat, schaut Lena sich alte Fotos an.",
+      "lit": "Wenn sie unbeschäftigt ist, schaut Lena sich frühere Fotos an."
+    },
+    {
+      "id": "h5-l01-s30",
+      "zh": "下午，浩然给丽娜打电话，说他一会儿过来。",
+      "words": [
+        "下午|xia4 wu3",
+        "浩然|hao4 ran2",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "打|da3",
+        "电话|dian4 hua4",
+        "说|shuo1",
+        "他|ta1",
+        "一会儿|yi2 hui4 r5",
+        "过来|guo4 lai2"
+      ],
+      "spoken": "xia4 wu3 , hao4 ran2/gei3/li4 na4/da3/dian4 hua4 , shuo1/ta1/yi2 hui4 r5/guo4 lai5 .",
+      "de": "Am Nachmittag ruft Haoran Lena an und sagt, er komme gleich vorbei."
+    },
+    {
+      "id": "h5-l01-s31",
+      "zh": "雾这么大，飞机能准时到吗？",
+      "words": [
+        "雾|wu4",
+        "这么|zhe4 me5",
+        "大|da4",
+        "飞机|fei1 ji1",
+        "能|neng2",
+        "准时|zhun3 shi2",
+        "到|dao4",
+        "吗|ma5"
+      ],
+      "spoken": "wu4/zhe4 me5/da4 , fei1 ji1/neng2/zhun3 shi2/dao4/ma5 ?",
+      "de": "Kann das Flugzeug bei so dichtem Nebel pünktlich ankommen?",
+      "lit": "Der Nebel ist so groß, kann das Flugzeug pünktlich ankommen?"
+    },
+    {
+      "id": "h5-l01-v12",
+      "zh": "元旦的早上，公园里都是雾。",
+      "words": [
+        "元旦|yuan2 dan4",
+        "的|de5",
+        "早上|zao3 shang5",
+        "公园|gong1 yuan2",
+        "里|li3",
+        "都|dou1",
+        "是|shi4",
+        "雾|wu4"
+      ],
+      "spoken": "yuan2 dan4/de5/zao3 shang5 , gong1 yuan2/li5/dou1/shi4/wu4 .",
+      "de": "Am Neujahrsmorgen liegt der ganze Park im Nebel.",
+      "lit": "Am Morgen von Neujahr ist im Park überall Nebel.",
+      "of": "h5-l01-s27"
+    },
+    {
+      "id": "h5-l01-v13",
+      "zh": "闲的时候，欣怡喜欢唱歌。",
+      "words": [
+        "闲|xian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "欣怡|xin1 yi2",
+        "喜欢|xi3 huan5",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "xian2/de5/shi2 hou5 , xin1 yi2/xi3 huan5/chang4/ge1 .",
+      "de": "Wenn sie Zeit hat, singt Xinyi gern.",
+      "lit": "Wenn sie unbeschäftigt ist, singt Xinyi gern Lieder.",
+      "of": "h5-l01-s29"
+    },
+    {
+      "id": "h5-l01-v14",
+      "zh": "一个人在家，丽娜觉得很安静。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "在|zai4",
+        "家|jia1",
+        "丽娜|li4 na4",
+        "觉得|jue2 de5",
+        "很|hen3",
+        "安静|an1 jing4"
+      ],
+      "spoken": "yi2/ge5/ren2/zai4/jia1 , li4 na4/jue2 de5/hen3/an1 jing4 .",
+      "de": "Allein zu Hause findet Lena es sehr still.",
+      "of": "h5-l01-s28"
+    },
+    {
+      "id": "h5-l01-v15",
+      "zh": "元旦那天，丽娜整整睡了九个小时。",
+      "words": [
+        "元旦|yuan2 dan4",
+        "那|na4",
+        "天|tian1",
+        "丽娜|li4 na4",
+        "整整|zheng3 zheng3",
+        "睡|shui4",
+        "了|le5",
+        "九|jiu3",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "yuan2 dan4/na4/tian1 , li4 na4/zheng2 zheng3/shui4/le5/jiu3/ge5/xiao3 shi2 .",
+      "de": "An Neujahr hat Lena volle neun Stunden geschlafen.",
+      "of": "h5-l01-s14"
+    },
+    {
+      "id": "h5-l01-v24",
+      "zh": "傍晚，浩然带着包子来了。",
+      "words": [
+        "傍晚|bang4 wan3",
+        "浩然|hao4 ran2",
+        "带|dai4",
+        "着|zhe5",
+        "包子|bao1 zi5",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "bang4 wan3 , hao4 ran2/dai4/zhe5/bao1 zi5/lai2/le5 .",
+      "de": "Am frühen Abend kommt Haoran mit Baozi vorbei.",
+      "lit": "Zur Abenddämmerung ist Haoran mit Baozi gekommen.",
+      "of": "h5-l01-s30"
+    },
+    {
+      "id": "h5-l01-v25",
+      "zh": "一个人吃晚饭，丽娜觉得没意思。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "吃|chi1",
+        "晚饭|wan3 fan4",
+        "丽娜|li4 na4",
+        "觉得|jue2 de5",
+        "没意思|mei2 yi4 si5"
+      ],
+      "spoken": "yi2/ge5/ren2/chi1/wan3 fan4 , li4 na4/jue2 de5/mei2 yi4 si5 .",
+      "de": "Allein zu Abend zu essen, findet Lena langweilig.",
+      "lit": "Allein zu Abend essen, Lena findet es uninteressant.",
+      "of": "h5-l01-s28"
+    },
+    {
+      "id": "h5-l01-s32",
+      "zh": "此时，浩然正在路上。",
+      "words": [
+        "此时|ci3 shi2",
+        "浩然|hao4 ran2",
+        "正在|zheng4 zai4",
+        "路|lu4",
+        "上|shang4"
+      ],
+      "spoken": "ci3 shi2 , hao4 ran2/zheng4 zai4/lu4/shang5 .",
+      "de": "In diesem Moment ist Haoran gerade unterwegs.",
+      "lit": "Jetzt ist Haoran gerade auf dem Weg."
+    },
+    {
+      "id": "h5-l01-s33",
+      "zh": "整整一天，丽娜都没有出门。",
+      "words": [
+        "整整|zheng3 zheng3",
+        "一|yi1",
+        "天|tian1",
+        "丽娜|li4 na4",
+        "都|dou1",
+        "没有|mei2 you3",
+        "出门|chu1 men2"
+      ],
+      "spoken": "zheng2 zheng3/yi4/tian1 , li4 na4/dou1/mei2 you3/chu1 men2 .",
+      "de": "Einen ganzen Tag lang ist Lena nicht aus dem Haus gegangen.",
+      "lit": "Einen vollen Tag lang ist Lena nicht aus dem Haus gegangen."
+    },
+    {
+      "id": "h5-l01-s34",
+      "zh": "年初，很多人都想改变自己。",
+      "words": [
+        "年初|nian2 chu1",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "都|dou1",
+        "想|xiang3",
+        "改变|gai3 bian4",
+        "自己|zi4 ji3"
+      ],
+      "spoken": "nian2 chu1 , hen3/duo1/ren2/dou1/xiang2/gai3 bian4/zi4 ji3 .",
+      "de": "Am Jahresanfang wollen viele Leute sich ändern.",
+      "lit": "Am Jahresbeginn wollen viele Leute sich selbst verändern."
+    },
+    {
+      "id": "h5-l01-s35",
+      "zh": "此时你在做什么？",
+      "words": [
+        "此时|ci3 shi2",
+        "你|ni3",
+        "在|zai4",
+        "做|zuo4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ci3 shi2/ni3/zai4/zuo4/shen2 me5 ?",
+      "de": "Was machst du in diesem Moment?"
+    },
+    {
+      "id": "h5-l01-v26",
+      "zh": "此时，欣怡在汉堡刚起床。",
+      "words": [
+        "此时|ci3 shi2",
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "汉堡|han4 bao3",
+        "刚|gang1",
+        "起床|qi3 chuang2"
+      ],
+      "spoken": "ci3 shi2 , xin1 yi2/zai4/han4 bao3/gang1/qi3 chuang2 .",
+      "de": "Zur selben Zeit steht Xinyi in Hamburg gerade auf.",
+      "lit": "Jetzt ist Xinyi in Hamburg gerade aufgestanden.",
+      "of": "h5-l01-s32"
+    },
+    {
+      "id": "h5-l01-v27",
+      "zh": "整整一个星期，外面都有雾。",
+      "words": [
+        "整整|zheng3 zheng3",
+        "一|yi1",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "外面|wai4 mian4",
+        "都|dou1",
+        "有|you3",
+        "雾|wu4"
+      ],
+      "spoken": "zheng2 zheng3/yi2/ge5/xing1 qi1 , wai4 mian5/dou1/you3/wu4 .",
+      "de": "Eine ganze Woche lang ist es draußen neblig.",
+      "lit": "Eine volle Woche lang gibt es draußen Nebel.",
+      "of": "h5-l01-s33"
+    },
+    {
+      "id": "h5-l01-v16",
+      "zh": "年初的时候，大家都会写新年计划。",
+      "words": [
+        "年初|nian2 chu1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "会|hui4",
+        "写|xie3",
+        "新年|xin1 nian2",
+        "计划|ji4 hua4"
+      ],
+      "spoken": "nian2 chu1/de5/shi2 hou5 , da4 jia1/dou1/hui4/xie3/xin1 nian2/ji4 hua4 .",
+      "de": "Zu Jahresbeginn schreiben alle Pläne fürs neue Jahr.",
+      "lit": "Am Jahresbeginn schreiben alle einen Neujahrsplan.",
+      "of": "h5-l01-s03"
+    },
+    {
+      "id": "h5-l01-v17",
+      "zh": "元旦你回汉堡吗？",
+      "words": [
+        "元旦|yuan2 dan4",
+        "你|ni3",
+        "回|hui2",
+        "汉堡|han4 bao3",
+        "吗|ma5"
+      ],
+      "spoken": "yuan2 dan4/ni3/hui2/han4 bao3/ma5 ?",
+      "de": "Fährst du an Neujahr nach Hamburg?",
+      "lit": "Kehrst du an Neujahr nach Hamburg zurück?",
+      "of": "h5-l01-s05"
+    },
+    {
+      "id": "h5-l01-v18",
+      "zh": "你想念汉堡吗？",
+      "words": [
+        "你|ni3",
+        "想念|xiang3 nian4",
+        "汉堡|han4 bao3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xiang3 nian4/han4 bao3/ma5 ?",
+      "de": "Vermisst du Hamburg?",
+      "of": "h5-l01-s12"
+    },
+    {
+      "id": "h5-l01-v19",
+      "zh": "浩然一闲下来就想吃包子。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一|yi1",
+        "闲|xian2",
+        "下来|xia4 lai2",
+        "就|jiu4",
+        "想|xiang3",
+        "吃|chi1",
+        "包子|bao1 zi5"
+      ],
+      "spoken": "hao4 ran2/yi4/xian2/xia4 lai5/jiu4/xiang3/chi1/bao1 zi5 .",
+      "de": "Sobald Haoran nichts zu tun hat, will er Baozi essen.",
+      "lit": "Sobald Haoran unbeschäftigt wird, will er Baozi essen.",
+      "of": "h5-l01-s09"
+    },
+    {
+      "id": "h5-l02-s01",
+      "zh": "妈妈从汉堡给丽娜邮寄了一个包裹。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "从|cong2",
+        "汉堡|han4 bao3",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "邮寄|you2 ji4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "包裹|bao1 guo3"
+      ],
+      "spoken": "ma1 ma5/cong2/han4 bao2/gei3/li4 na4/you2 ji4/le5/yi2/ge5/bao1 guo3 .",
+      "de": "Lenas Mutter hat ihr aus Hamburg ein Paket geschickt.",
+      "lit": "Mama hat Lena aus Hamburg ein Paket per Post geschickt."
+    },
+    {
+      "id": "h5-l02-s02",
+      "zh": "这个包裹在路上走了将近三个星期。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "包裹|bao1 guo3",
+        "在|zai4",
+        "路|lu4",
+        "上|shang4",
+        "走|zou3",
+        "了|le5",
+        "将近|jiang1 jin4",
+        "三|san1",
+        "个|ge4",
+        "星期|xing1 qi1"
+      ],
+      "spoken": "zhe4/ge5/bao1 guo3/zai4/lu4/shang5/zou3/le5/jiang1 jin4/san1/ge5/xing1 qi1 .",
+      "de": "Das Paket war fast drei Wochen unterwegs.",
+      "lit": "Dieses Paket ist auf dem Weg fast drei Wochen gegangen."
+    },
+    {
+      "id": "h5-l02-s03",
+      "zh": "从德国寄到中国，运费很贵。",
+      "words": [
+        "从|cong2",
+        "德国|de2 guo2",
+        "寄|ji4",
+        "到|dao4",
+        "中国|zhong1 guo2",
+        "运费|yun4 fei4",
+        "很|hen3",
+        "贵|gui4"
+      ],
+      "spoken": "cong2/de2 guo2/ji4/dao4/zhong1 guo2 , yun4 fei4/hen3/gui4 .",
+      "de": "Der Versand von Deutschland nach China ist teuer.",
+      "lit": "Von Deutschland nach China schicken, die Versandkosten sind sehr teuer."
+    },
+    {
+      "id": "h5-l02-s04",
+      "zh": "包裹里有两双拖鞋。",
+      "words": [
+        "包裹|bao1 guo3",
+        "里|li3",
+        "有|you3",
+        "两|liang3",
+        "双|shuang1",
+        "拖鞋|tuo1 xie2"
+      ],
+      "spoken": "bao1 guo3/li5/you2/liang3/shuang1/tuo1 xie2 .",
+      "de": "Im Paket sind zwei Paar Hausschuhe."
+    },
+    {
+      "id": "h5-l02-s05",
+      "zh": "这个包裹是谁寄的？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "包裹|bao1 guo3",
+        "是|shi4",
+        "谁|shei2",
+        "寄|ji4",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ge5/bao1 guo3/shi4/shei2/ji4/de5 ?",
+      "de": "Wer hat dieses Paket geschickt?"
+    },
+    {
+      "id": "h5-l02-s06",
+      "zh": "运费一共多少钱？",
+      "words": [
+        "运费|yun4 fei4",
+        "一共|yi2 gong4",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "yun4 fei4/yi2 gong4/duo1 shao5/qian2 ?",
+      "de": "Wie viel kostet der Versand insgesamt?",
+      "lit": "Wie viel Geld sind die Versandkosten insgesamt?"
+    },
+    {
+      "id": "h5-l02-s07",
+      "zh": "在家里我喜欢穿拖鞋。",
+      "words": [
+        "在|zai4",
+        "家|jia1",
+        "里|li3",
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "穿|chuan1",
+        "拖鞋|tuo1 xie2"
+      ],
+      "spoken": "zai4/jia1/li5/wo2/xi3 huan5/chuan1/tuo1 xie2 .",
+      "de": "Zu Hause trage ich gern Hausschuhe."
+    },
+    {
+      "id": "h5-l02-v01",
+      "zh": "丽娜给妈妈邮寄了一些中国茶。",
+      "words": [
+        "丽娜|li4 na4",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "邮寄|you2 ji4",
+        "了|le5",
+        "一|yi1",
+        "些|xie1",
+        "中国|zhong1 guo2",
+        "茶|cha2"
+      ],
+      "spoken": "li4 na4/gei3/ma1 ma5/you2 ji4/le5/yi4/xie1/zhong1 guo2/cha2 .",
+      "de": "Lena hat ihrer Mutter etwas chinesischen Tee geschickt.",
+      "of": "h5-l02-s01"
+    },
+    {
+      "id": "h5-l02-v02",
+      "zh": "一双拖鞋是丽娜的，一双是欣怡的。",
+      "words": [
+        "一|yi1",
+        "双|shuang1",
+        "拖鞋|tuo1 xie2",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "的|de5",
+        "一|yi1",
+        "双|shuang1",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "的|de5"
+      ],
+      "spoken": "yi4/shuang1/tuo1 xie2/shi4/li4 na4/de5 , yi4/shuang1/shi4/xin1 yi2/de5 .",
+      "de": "Ein Paar Hausschuhe ist für Lena, eins für Xinyi.",
+      "lit": "Ein Paar Hausschuhe gehört Lena, ein Paar gehört Xinyi.",
+      "of": "h5-l02-s04"
+    },
+    {
+      "id": "h5-l02-v03",
+      "zh": "寄包裹的运费比里面的东西还贵。",
+      "words": [
+        "寄|ji4",
+        "包裹|bao1 guo3",
+        "的|de5",
+        "运费|yun4 fei4",
+        "比|bi3",
+        "里面|li3 mian4",
+        "的|de5",
+        "东西|dong1 xi5",
+        "还|hai2",
+        "贵|gui4"
+      ],
+      "spoken": "ji4/bao1 guo3/de5/yun4 fei4/bi2/li3 mian5/de5/dong1 xi5/hai2/gui4 .",
+      "de": "Der Versand des Pakets kostet mehr als sein Inhalt.",
+      "lit": "Die Versandkosten des Pakets sind noch teurer als die Sachen darin.",
+      "of": "h5-l02-s03"
+    },
+    {
+      "id": "h5-l02-s08",
+      "zh": "丽娜把欣怡的卧室打扫干净了。",
+      "words": [
+        "丽娜|li4 na4",
+        "把|ba3",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "卧室|wo4 shi4",
+        "打扫|da3 sao3",
+        "干净|gan1 jing4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/ba3/xin1 yi2/de5/wo4 shi4/da2 sao3/gan1 jing4/le5 .",
+      "de": "Lena hat Xinyis Schlafzimmer geputzt.",
+      "lit": "Lena hat Xinyis Schlafzimmer sauber geputzt."
+    },
+    {
+      "id": "h5-l02-s09",
+      "zh": "她给欣怡的床换了新床单。",
+      "words": [
+        "她|ta1",
+        "给|gei3",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "床|chuang2",
+        "换|huan4",
+        "了|le5",
+        "新|xin1",
+        "床单|chuang2 dan1"
+      ],
+      "spoken": "ta1/gei3/xin1 yi2/de5/chuang2/huan4/le5/xin1/chuang2 dan1 .",
+      "de": "Sie hat Xinyis Bett frisch bezogen.",
+      "lit": "Sie hat für Xinyis Bett ein neues Bettlaken gewechselt."
+    },
+    {
+      "id": "h5-l02-s10",
+      "zh": "她把被子拿到阳台上。",
+      "words": [
+        "她|ta1",
+        "把|ba3",
+        "被子|bei4 zi5",
+        "拿|na2",
+        "到|dao4",
+        "阳台|yang2 tai2",
+        "上|shang4"
+      ],
+      "spoken": "ta1/ba3/bei4 zi5/na2/dao4/yang2 tai2/shang5 .",
+      "de": "Sie bringt die Bettdecke auf den Balkon.",
+      "lit": "Sie nimmt die Bettdecke auf den Balkon."
+    },
+    {
+      "id": "h5-l02-s11",
+      "zh": "这个阳台很小，可是阳光很好。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "阳台|yang2 tai2",
+        "很|hen3",
+        "小|xiao3",
+        "可是|ke3 shi4",
+        "阳光|yang2 guang1",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "zhe4/ge5/yang2 tai2/hen2/xiao3 , ke3 shi4/yang2 guang1/hen2/hao3 .",
+      "de": "Der Balkon ist klein, aber er bekommt viel Sonne.",
+      "lit": "Dieser Balkon ist sehr klein, aber das Sonnenlicht ist sehr gut."
+    },
+    {
+      "id": "h5-l02-s12",
+      "zh": "卧室的桌子放在窗户旁边。",
+      "words": [
+        "卧室|wo4 shi4",
+        "的|de5",
+        "桌子|zhuo1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "窗户|chuang1 hu5",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "wo4 shi4/de5/zhuo1 zi5/fang4/zai4/chuang1 hu5/pang2 bian1 .",
+      "de": "Der Tisch im Schlafzimmer steht am Fenster.",
+      "lit": "Der Tisch des Schlafzimmers ist neben das Fenster gestellt."
+    },
+    {
+      "id": "h5-l02-s13",
+      "zh": "这条床单是新的吗？",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "床单|chuang2 dan1",
+        "是|shi4",
+        "新|xin1",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4/tiao2/chuang2 dan1/shi4/xin1/de5/ma5 ?",
+      "de": "Ist dieses Laken neu?"
+    },
+    {
+      "id": "h5-l02-s14",
+      "zh": "你的被子太小了。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "被子|bei4 zi5",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5"
+      ],
+      "spoken": "ni3/de5/bei4 zi5/tai4/xiao3/le5 .",
+      "de": "Deine Bettdecke ist zu klein."
+    },
+    {
+      "id": "h5-l02-v04",
+      "zh": "欣怡的卧室里有一张大床。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "卧室|wo4 shi4",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "张|zhang1",
+        "大|da4",
+        "床|chuang2"
+      ],
+      "spoken": "xin1 yi2/de5/wo4 shi4/li5/you3/yi4/zhang1/da4/chuang2 .",
+      "de": "In Xinyis Schlafzimmer steht ein großes Bett.",
+      "lit": "In Xinyis Schlafzimmer gibt es ein großes Bett.",
+      "of": "h5-l02-s08"
+    },
+    {
+      "id": "h5-l02-v05",
+      "zh": "阳台上有很多花。",
+      "words": [
+        "阳台|yang2 tai2",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "花|hua1"
+      ],
+      "spoken": "yang2 tai2/shang5/you2/hen3/duo1/hua1 .",
+      "de": "Auf dem Balkon stehen viele Blumen.",
+      "lit": "Auf dem Balkon gibt es viele Blumen.",
+      "of": "h5-l02-s11"
+    },
+    {
+      "id": "h5-l02-v06",
+      "zh": "丽娜也给自己的床换了床单。",
+      "words": [
+        "丽娜|li4 na4",
+        "也|ye3",
+        "给|gei3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "床|chuang2",
+        "换|huan4",
+        "了|le5",
+        "床单|chuang2 dan1"
+      ],
+      "spoken": "li4 na4/ye2/gei3/zi4 ji3/de5/chuang2/huan4/le5/chuang2 dan1 .",
+      "de": "Lena hat auch ihr eigenes Bett frisch bezogen.",
+      "lit": "Lena hat auch für ihr eigenes Bett das Bettlaken gewechselt.",
+      "of": "h5-l02-s09"
+    },
+    {
+      "id": "h5-l02-s15",
+      "zh": "这条被子太薄了，冬天会冷。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "被子|bei4 zi5",
+        "太|tai4",
+        "薄|bao2",
+        "了|le5",
+        "冬天|dong1 tian1",
+        "会|hui4",
+        "冷|leng3"
+      ],
+      "spoken": "zhe4/tiao2/bei4 zi5/tai4/bao2/le5 , dong1 tian1/hui4/leng3 .",
+      "de": "Diese Bettdecke ist zu dünn, im Winter wird es kalt."
+    },
+    {
+      "id": "h5-l02-s16",
+      "zh": "妈妈的包裹让丽娜觉得很温暖。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "的|de5",
+        "包裹|bao1 guo3",
+        "让|rang4",
+        "丽娜|li4 na4",
+        "觉得|jue2 de5",
+        "很|hen3",
+        "温暖|wen1 nuan3"
+      ],
+      "spoken": "ma1 ma5/de5/bao1 guo3/rang4/li4 na4/jue2 de5/hen3/wen1 nuan3 .",
+      "de": "Das Paket ihrer Mutter wärmt Lena das Herz.",
+      "lit": "Mamas Paket lässt Lena sich sehr warm fühlen."
+    },
+    {
+      "id": "h5-l02-s17",
+      "zh": "晚上别开窗户，小心着凉。",
+      "words": [
+        "晚上|wan3 shang5",
+        "别|bie2",
+        "开|kai1",
+        "窗户|chuang1 hu5",
+        "小心|xiao3 xin1",
+        "着凉|zhao2 liang2"
+      ],
+      "spoken": "wan3 shang5/bie2/kai1/chuang1 hu5 , xiao3 xin1/zhao2 liang2 .",
+      "de": "Mach abends das Fenster nicht auf, sonst erkältest du dich.",
+      "lit": "Abends öffne das Fenster nicht, pass auf, dass du dich nicht erkältest."
+    },
+    {
+      "id": "h5-l02-s18",
+      "zh": "妈妈在信里写：别着凉。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "在|zai4",
+        "信|xin4",
+        "里|li3",
+        "写|xie3",
+        "别|bie2",
+        "着凉|zhao2 liang2"
+      ],
+      "spoken": "ma1 ma5/zai4/xin4/li2/xie3 : bie2/zhao2 liang2 .",
+      "de": "Ihre Mutter schreibt im Brief: Erkälte dich nicht.",
+      "lit": "Mama schreibt im Brief: Erkälte dich nicht."
+    },
+    {
+      "id": "h5-l02-s19",
+      "zh": "你穿得太薄了。",
+      "words": [
+        "你|ni3",
+        "穿|chuan1",
+        "得|de5",
+        "太|tai4",
+        "薄|bao2",
+        "了|le5"
+      ],
+      "spoken": "ni3/chuan1/de5/tai4/bao2/le5 .",
+      "de": "Du bist zu dünn angezogen.",
+      "lit": "Du ziehst dich zu dünn an."
+    },
+    {
+      "id": "h5-l02-s20",
+      "zh": "卧室里很温暖。",
+      "words": [
+        "卧室|wo4 shi4",
+        "里|li3",
+        "很|hen3",
+        "温暖|wen1 nuan3"
+      ],
+      "spoken": "wo4 shi4/li5/hen3/wen1 nuan3 .",
+      "de": "Im Schlafzimmer ist es schön warm.",
+      "lit": "Im Schlafzimmer ist es sehr warm."
+    },
+    {
+      "id": "h5-l02-s21",
+      "zh": "昨天晚上我着凉了。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "晚上|wan3 shang5",
+        "我|wo3",
+        "着凉|zhao2 liang2",
+        "了|le5"
+      ],
+      "spoken": "zuo2 tian1/wan3 shang5/wo3/zhao2 liang2/le5 .",
+      "de": "Gestern Abend habe ich mich erkältet.",
+      "alt": [
+        "我昨天晚上着凉了。",
+        "昨天我晚上着凉了。"
+      ]
+    },
+    {
+      "id": "h5-l02-v07",
+      "zh": "这件毛衣太薄了。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "毛衣|mao2 yi1",
+        "太|tai4",
+        "薄|bao2",
+        "了|le5"
+      ],
+      "spoken": "zhe4/jian4/mao2 yi1/tai4/bao2/le5 .",
+      "de": "Dieser Pullover ist zu dünn.",
+      "of": "h5-l02-s15"
+    },
+    {
+      "id": "h5-l02-v08",
+      "zh": "穿上拖鞋吧，别着凉。",
+      "words": [
+        "穿|chuan1",
+        "上|shang4",
+        "拖鞋|tuo1 xie2",
+        "吧|ba5",
+        "别|bie2",
+        "着凉|zhao2 liang2"
+      ],
+      "spoken": "chuan1/shang4/tuo1 xie2/ba5 , bie2/zhao2 liang2 .",
+      "de": "Zieh Hausschuhe an, damit du dich nicht erkältest.",
+      "lit": "Zieh die Hausschuhe an, erkälte dich nicht.",
+      "of": "h5-l02-s17"
+    },
+    {
+      "id": "h5-l02-v09",
+      "zh": "欣怡的消息让丽娜觉得很温暖。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "消息|xiao1 xi5",
+        "让|rang4",
+        "丽娜|li4 na4",
+        "觉得|jue2 de5",
+        "很|hen3",
+        "温暖|wen1 nuan3"
+      ],
+      "spoken": "xin1 yi2/de5/xiao1 xi5/rang4/li4 na4/jue2 de5/hen3/wen1 nuan3 .",
+      "de": "Xinyis Nachricht wärmt Lena das Herz.",
+      "lit": "Xinyis Nachricht lässt Lena sich sehr warm fühlen.",
+      "of": "h5-l02-s16"
+    },
+    {
+      "id": "h5-l02-v18",
+      "zh": "你穿得这么薄，不冷吗？",
+      "words": [
+        "你|ni3",
+        "穿|chuan1",
+        "得|de5",
+        "这么|zhe4 me5",
+        "薄|bao2",
+        "不|bu4",
+        "冷|leng3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/chuan1/de5/zhe4 me5/bao2 , bu4/leng3/ma5 ?",
+      "de": "Du bist so dünn angezogen, ist dir nicht kalt?",
+      "lit": "Du ziehst dich so dünn an, ist es nicht kalt?",
+      "of": "h5-l02-s19"
+    },
+    {
+      "id": "h5-l02-s22",
+      "zh": "包裹里还有很多巧克力。",
+      "words": [
+        "包裹|bao1 guo3",
+        "里|li3",
+        "还|hai2",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "巧克力|qiao3 ke4 li4"
+      ],
+      "spoken": "bao1 guo3/li5/hai2/you2/hen3/duo1/qiao3 ke4 li4 .",
+      "de": "Im Paket ist auch viel Schokolade.",
+      "lit": "Im Paket gibt es noch viel Schokolade."
+    },
+    {
+      "id": "h5-l02-s23",
+      "zh": "丽娜把一双拖鞋放在欣怡的卧室里。",
+      "words": [
+        "丽娜|li4 na4",
+        "把|ba3",
+        "一|yi1",
+        "双|shuang1",
+        "拖鞋|tuo1 xie2",
+        "放|fang4",
+        "在|zai4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "卧室|wo4 shi4",
+        "里|li3"
+      ],
+      "spoken": "li4 na4/ba3/yi4/shuang1/tuo1 xie2/fang4/zai4/xin1 yi2/de5/wo4 shi4/li5 .",
+      "de": "Lena stellt ein Paar Hausschuhe in Xinyis Schlafzimmer."
+    },
+    {
+      "id": "h5-l02-s24",
+      "zh": "欣怡回来那天，卧室里一切都准备好了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "回来|hui2 lai2",
+        "那|na4",
+        "天|tian1",
+        "卧室|wo4 shi4",
+        "里|li3",
+        "一切|yi2 qie4",
+        "都|dou1",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/hui2 lai5/na4/tian1 , wo4 shi4/li5/yi2 qie4/dou1/zhun3 bei4/hao3/le5 .",
+      "de": "An dem Tag, an dem Xinyi zurückkommt, ist im Schlafzimmer alles bereit.",
+      "lit": "An jenem Tag, an dem Xinyi zurückkommt, ist im Schlafzimmer alles fertig vorbereitet."
+    },
+    {
+      "id": "h5-l02-s25",
+      "zh": "运费这么贵，下次别寄了。",
+      "words": [
+        "运费|yun4 fei4",
+        "这么|zhe4 me5",
+        "贵|gui4",
+        "下|xia4",
+        "次|ci4",
+        "别|bie2",
+        "寄|ji4",
+        "了|le5"
+      ],
+      "spoken": "yun4 fei4/zhe4 me5/gui4 , xia4/ci4/bie2/ji4/le5 .",
+      "de": "Der Versand ist so teuer, schick nächstes Mal nichts mehr.",
+      "lit": "Die Versandkosten sind so teuer, schick nächstes Mal nicht mehr."
+    },
+    {
+      "id": "h5-l02-s26",
+      "zh": "天气冷，被子薄，很容易着凉。",
+      "words": [
+        "天气|tian1 qi4",
+        "冷|leng3",
+        "被子|bei4 zi5",
+        "薄|bao2",
+        "很|hen3",
+        "容易|rong2 yi4",
+        "着凉|zhao2 liang2"
+      ],
+      "spoken": "tian1 qi4/leng3 , bei4 zi5/bao2 , hen3/rong2 yi4/zhao2 liang2 .",
+      "de": "Wenn es kalt ist und die Decke dünn, erkältet man sich leicht.",
+      "lit": "Das Wetter ist kalt, die Bettdecke dünn, man erkältet sich sehr leicht."
+    },
+    {
+      "id": "h5-l02-v10",
+      "zh": "丽娜把新床单放在床上。",
+      "words": [
+        "丽娜|li4 na4",
+        "把|ba3",
+        "新|xin1",
+        "床单|chuang2 dan1",
+        "放|fang4",
+        "在|zai4",
+        "床|chuang2",
+        "上|shang4"
+      ],
+      "spoken": "li4 na4/ba3/xin1/chuang2 dan1/fang4/zai4/chuang2/shang5 .",
+      "de": "Lena legt das neue Laken aufs Bett.",
+      "of": "h5-l02-s23"
+    },
+    {
+      "id": "h5-l02-v11",
+      "zh": "欣怡回来以前，丽娜把卧室打扫了一下。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "回来|hui2 lai2",
+        "以前|yi3 qian2",
+        "丽娜|li4 na4",
+        "把|ba3",
+        "卧室|wo4 shi4",
+        "打扫|da3 sao3",
+        "了|le5",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "xin1 yi2/hui2 lai5/yi3 qian2 , li4 na4/ba3/wo4 shi4/da2 sao3/le5/yi2 xia4 .",
+      "de": "Bevor Xinyi zurückkommt, putzt Lena kurz das Schlafzimmer.",
+      "lit": "Bevor Xinyi zurückkommt, putzt Lena das Schlafzimmer einmal.",
+      "of": "h5-l02-s24"
+    },
+    {
+      "id": "h5-l02-v12",
+      "zh": "包裹里还有妈妈写的一封信。",
+      "words": [
+        "包裹|bao1 guo3",
+        "里|li3",
+        "还|hai2",
+        "有|you3",
+        "妈妈|ma1 ma5",
+        "写|xie3",
+        "的|de5",
+        "一|yi1",
+        "封|feng1",
+        "信|xin4"
+      ],
+      "spoken": "bao1 guo3/li5/hai2/you3/ma1 ma5/xie3/de5/yi4/feng1/xin4 .",
+      "de": "Im Paket ist auch ein Brief, den Lenas Mutter geschrieben hat.",
+      "lit": "Im Paket gibt es noch einen Brief, den Mama geschrieben hat.",
+      "of": "h5-l02-s22"
+    },
+    {
+      "id": "h5-l02-v13",
+      "zh": "晚上风大，窗户开着，很容易着凉。",
+      "words": [
+        "晚上|wan3 shang5",
+        "风|feng1",
+        "大|da4",
+        "窗户|chuang1 hu5",
+        "开|kai1",
+        "着|zhe5",
+        "很|hen3",
+        "容易|rong2 yi4",
+        "着凉|zhao2 liang2"
+      ],
+      "spoken": "wan3 shang5/feng1/da4 , chuang1 hu5/kai1/zhe5 , hen3/rong2 yi4/zhao2 liang2 .",
+      "de": "Wenn abends viel Wind geht und das Fenster offen ist, erkältet man sich leicht.",
+      "lit": "Abends ist der Wind groß, das Fenster ist offen, man erkältet sich sehr leicht.",
+      "of": "h5-l02-s26"
+    },
+    {
+      "id": "h5-l02-v20",
+      "zh": "运费比东西还贵，妈妈还是寄了。",
+      "words": [
+        "运费|yun4 fei4",
+        "比|bi3",
+        "东西|dong1 xi5",
+        "还|hai2",
+        "贵|gui4",
+        "妈妈|ma1 ma5",
+        "还是|hai2 shi5",
+        "寄|ji4",
+        "了|le5"
+      ],
+      "spoken": "yun4 fei4/bi3/dong1 xi5/hai2/gui4 , ma1 ma5/hai2 shi5/ji4/le5 .",
+      "de": "Der Versand ist teurer als der Inhalt, und trotzdem hat ihre Mutter es geschickt.",
+      "lit": "Die Versandkosten sind noch teurer als die Sachen, Mama hat trotzdem geschickt.",
+      "of": "h5-l02-s25"
+    },
+    {
+      "id": "h5-l02-v21",
+      "zh": "冬天被子太薄，晚上会冻醒。",
+      "words": [
+        "冬天|dong1 tian1",
+        "被子|bei4 zi5",
+        "太|tai4",
+        "薄|bao2",
+        "晚上|wan3 shang5",
+        "会|hui4",
+        "冻|dong4",
+        "醒|xing3"
+      ],
+      "spoken": "dong1 tian1/bei4 zi5/tai4/bao2 , wan3 shang5/hui4/dong4/xing3 .",
+      "de": "Ist die Bettdecke im Winter zu dünn, wacht man nachts vor Kälte auf.",
+      "lit": "Im Winter ist die Bettdecke zu dünn, nachts wird man vom Frieren wach.",
+      "of": "h5-l02-s15"
+    },
+    {
+      "id": "h5-l02-s27",
+      "zh": "邮寄包裹以前，妈妈问丽娜要什么。",
+      "words": [
+        "邮寄|you2 ji4",
+        "包裹|bao1 guo3",
+        "以前|yi3 qian2",
+        "妈妈|ma1 ma5",
+        "问|wen4",
+        "丽娜|li4 na4",
+        "要|yao4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "you2 ji4/bao1 guo2/yi3 qian2 , ma1 ma5/wen4/li4 na4/yao4/shen2 me5 .",
+      "de": "Bevor ihre Mutter das Paket abgeschickt hat, hat sie Lena gefragt, was sie möchte.",
+      "lit": "Vor dem Abschicken des Pakets hat Mama Lena gefragt, was sie will."
+    },
+    {
+      "id": "h5-l02-s28",
+      "zh": "这双拖鞋又新又温暖。",
+      "words": [
+        "这|zhe4",
+        "双|shuang1",
+        "拖鞋|tuo1 xie2",
+        "又|you4",
+        "新|xin1",
+        "又|you4",
+        "温暖|wen1 nuan3"
+      ],
+      "spoken": "zhe4/shuang1/tuo1 xie2/you4/xin1/you4/wen1 nuan3 .",
+      "de": "Diese Hausschuhe sind neu und schön warm.",
+      "lit": "Dieses Paar Hausschuhe ist neu und auch warm."
+    },
+    {
+      "id": "h5-l02-s29",
+      "zh": "你要邮寄什么东西？",
+      "words": [
+        "你|ni3",
+        "要|yao4",
+        "邮寄|you2 ji4",
+        "什么|shen2 me5",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "ni3/yao4/you2 ji4/shen2 me5/dong1 xi5 ?",
+      "de": "Was möchtest du verschicken?",
+      "lit": "Was für Sachen willst du per Post schicken?"
+    },
+    {
+      "id": "h5-l02-s30",
+      "zh": "阳台上很冷，别着凉。",
+      "words": [
+        "阳台|yang2 tai2",
+        "上|shang4",
+        "很|hen3",
+        "冷|leng3",
+        "别|bie2",
+        "着凉|zhao2 liang2"
+      ],
+      "spoken": "yang2 tai2/shang5/hen2/leng3 , bie2/zhao2 liang2 .",
+      "de": "Auf dem Balkon ist es kalt, erkälte dich nicht."
+    },
+    {
+      "id": "h5-l02-s31",
+      "zh": "欣怡的卧室，丽娜早已准备好了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "卧室|wo4 shi4",
+        "丽娜|li4 na4",
+        "早已|zao3 yi3",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/de5/wo4 shi4 , li4 na4/zao2 yi2/zhun3 bei4/hao3/le5 .",
+      "de": "Xinyis Schlafzimmer hat Lena längst hergerichtet.",
+      "lit": "Xinyis Schlafzimmer hat Lena längst fertig vorbereitet."
+    },
+    {
+      "id": "h5-l02-v16",
+      "zh": "丽娜把床单拿到阳台上。",
+      "words": [
+        "丽娜|li4 na4",
+        "把|ba3",
+        "床单|chuang2 dan1",
+        "拿|na2",
+        "到|dao4",
+        "阳台|yang2 tai2",
+        "上|shang4"
+      ],
+      "spoken": "li4 na4/ba3/chuang2 dan1/na2/dao4/yang2 tai2/shang5 .",
+      "de": "Lena bringt das Laken auf den Balkon.",
+      "lit": "Lena nimmt das Bettlaken auf den Balkon.",
+      "of": "h5-l02-s10"
+    },
+    {
+      "id": "h5-l02-v17",
+      "zh": "卧室不大，可是很安静。",
+      "words": [
+        "卧室|wo4 shi4",
+        "不|bu4",
+        "大|da4",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "安静|an1 jing4"
+      ],
+      "spoken": "wo4 shi4/bu2/da4 , ke3 shi4/hen3/an1 jing4 .",
+      "de": "Das Schlafzimmer ist nicht groß, aber sehr ruhig.",
+      "of": "h5-l02-s12"
+    },
+    {
+      "id": "h5-l02-v19",
+      "zh": "阳台上的阳光很温暖。",
+      "words": [
+        "阳台|yang2 tai2",
+        "上|shang4",
+        "的|de5",
+        "阳光|yang2 guang1",
+        "很|hen3",
+        "温暖|wen1 nuan3"
+      ],
+      "spoken": "yang2 tai2/shang5/de5/yang2 guang1/hen3/wen1 nuan3 .",
+      "de": "Die Sonne auf dem Balkon ist schön warm.",
+      "lit": "Das Sonnenlicht auf dem Balkon ist sehr warm.",
+      "of": "h5-l02-s20"
+    },
+    {
+      "id": "h5-l02-v22",
+      "zh": "丽娜每年都给家里邮寄中国茶。",
+      "words": [
+        "丽娜|li4 na4",
+        "每|mei3",
+        "年|nian2",
+        "都|dou1",
+        "给|gei3",
+        "家|jia1",
+        "里|li3",
+        "邮寄|you2 ji4",
+        "中国|zhong1 guo2",
+        "茶|cha2"
+      ],
+      "spoken": "li4 na4/mei3/nian2/dou1/gei3/jia1/li5/you2 ji4/zhong1 guo2/cha2 .",
+      "de": "Lena schickt ihrer Familie jedes Jahr chinesischen Tee.",
+      "lit": "Lena schickt jedes Jahr chinesischen Tee nach Hause.",
+      "alt": [
+        "每年丽娜都给家里邮寄中国茶。"
+      ],
+      "of": "h5-l02-s27"
+    },
+    {
+      "id": "h5-l02-v23",
+      "zh": "卧室的床单又新又干净。",
+      "words": [
+        "卧室|wo4 shi4",
+        "的|de5",
+        "床单|chuang2 dan1",
+        "又|you4",
+        "新|xin1",
+        "又|you4",
+        "干净|gan1 jing4"
+      ],
+      "spoken": "wo4 shi4/de5/chuang2 dan1/you4/xin1/you4/gan1 jing4 .",
+      "de": "Das Laken im Schlafzimmer ist neu und sauber.",
+      "lit": "Das Bettlaken des Schlafzimmers ist neu und auch sauber.",
+      "of": "h5-l02-s28"
+    },
+    {
+      "id": "h5-l02-v14",
+      "zh": "这个包裹是从德国寄来的。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "包裹|bao1 guo3",
+        "是|shi4",
+        "从|cong2",
+        "德国|de2 guo2",
+        "寄|ji4",
+        "来|lai2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ge5/bao1 guo3/shi4/cong2/de2 guo2/ji4/lai2/de5 .",
+      "de": "Dieses Paket kommt aus Deutschland.",
+      "lit": "Dieses Paket ist aus Deutschland hergeschickt worden.",
+      "of": "h5-l02-s05"
+    },
+    {
+      "id": "h5-l02-v15",
+      "zh": "欣怡的拖鞋还在门口。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "拖鞋|tuo1 xie2",
+        "还|hai2",
+        "在|zai4",
+        "门口|men2 kou3"
+      ],
+      "spoken": "xin1 yi2/de5/tuo1 xie2/hai2/zai4/men2 kou3 .",
+      "de": "Xinyis Hausschuhe stehen noch an der Tür.",
+      "lit": "Xinyis Hausschuhe sind noch am Eingang.",
+      "of": "h5-l02-s07"
+    },
+    {
+      "id": "h5-l03-s01",
+      "zh": "丽娜和浩然去机场迎接欣怡。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "浩然|hao4 ran2",
+        "去|qu4",
+        "机场|ji1 chang3",
+        "迎接|ying2 jie1",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "li4 na4/he2/hao4 ran2/qu4/ji1 chang3/ying2 jie1/xin1 yi2 .",
+      "de": "Lena und Haoran holen Xinyi am Flughafen ab.",
+      "lit": "Lena und Haoran gehen zum Flughafen, um Xinyi zu empfangen."
+    },
+    {
+      "id": "h5-l03-s02",
+      "zh": "飞机晚上十一点到达北京。",
+      "words": [
+        "飞机|fei1 ji1",
+        "晚上|wan3 shang5",
+        "十|shi2",
+        "一|yi1",
+        "点|dian3",
+        "到达|dao4 da2",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "fei1 ji1/wan3 shang5/shi2/yi1/dian3/dao4 da2/bei3 jing1 .",
+      "de": "Das Flugzeug kommt um elf Uhr abends in Peking an."
+    },
+    {
+      "id": "h5-l03-s03",
+      "zh": "这是一个夜间航班。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "夜间|ye4 jian1",
+        "航班|hang2 ban1"
+      ],
+      "spoken": "zhe4/shi4/yi2/ge5/ye4 jian1/hang2 ban1 .",
+      "de": "Das ist ein Nachtflug."
+    },
+    {
+      "id": "h5-l03-s04",
+      "zh": "看到一个很像欣怡的人，浩然马上迎了上去。",
+      "words": [
+        "看|kan4",
+        "到|dao4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "像|xiang4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "人|ren2",
+        "浩然|hao4 ran2",
+        "马上|ma3 shang4",
+        "迎|ying2",
+        "了|le5",
+        "上去|shang4 qu4"
+      ],
+      "spoken": "kan4/dao4/yi2/ge5/hen3/xiang4/xin1 yi2/de5/ren2 , hao4 ran2/ma3 shang4/ying2/le5/shang4 qu5 .",
+      "de": "Als Haoran jemanden sieht, der Xinyi sehr ähnlich sieht, geht er sofort auf sie zu.",
+      "lit": "Eine Person sehend, die Xinyi sehr ähnlich ist, ging Haoran ihr sofort entgegen."
+    },
+    {
+      "id": "h5-l03-s05",
+      "zh": "我们去门口迎接客人吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "门口|men2 kou3",
+        "迎接|ying2 jie1",
+        "客人|ke4 ren2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/men2 kou3/ying2 jie1/ke4 ren2/ba5 .",
+      "de": "Lass uns die Gäste an der Tür empfangen."
+    },
+    {
+      "id": "h5-l03-s06",
+      "zh": "你的航班几点到达？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "航班|hang2 ban1",
+        "几|ji3",
+        "点|dian3",
+        "到达|dao4 da2"
+      ],
+      "spoken": "ni3/de5/hang2 ban1/ji2/dian3/dao4 da2 ?",
+      "de": "Wann kommt dein Flug an?",
+      "lit": "Um wie viel Uhr kommt dein Flug an?"
+    },
+    {
+      "id": "h5-l03-s07",
+      "zh": "夜间的地铁人很少。",
+      "words": [
+        "夜间|ye4 jian1",
+        "的|de5",
+        "地铁|di4 tie3",
+        "人|ren2",
+        "很|hen3",
+        "少|shao3"
+      ],
+      "spoken": "ye4 jian1/de5/di4 tie3/ren2/hen2/shao3 .",
+      "de": "Nachts ist in der U-Bahn kaum jemand.",
+      "lit": "In der nächtlichen U-Bahn sind sehr wenige Leute."
+    },
+    {
+      "id": "h5-l03-v01",
+      "zh": "丽娜买了花，去机场迎接欣怡。",
+      "words": [
+        "丽娜|li4 na4",
+        "买|mai3",
+        "了|le5",
+        "花|hua1",
+        "去|qu4",
+        "机场|ji1 chang3",
+        "迎接|ying2 jie1",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "li4 na4/mai3/le5/hua1 , qu4/ji1 chang3/ying2 jie1/xin1 yi2 .",
+      "de": "Lena kauft Blumen und holt Xinyi am Flughafen ab.",
+      "lit": "Lena hat Blumen gekauft und geht zum Flughafen, um Xinyi zu empfangen.",
+      "of": "h5-l03-s01"
+    },
+    {
+      "id": "h5-l03-v02",
+      "zh": "欣怡的航班晚上十一点到达。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "航班|hang2 ban1",
+        "晚上|wan3 shang5",
+        "十|shi2",
+        "一|yi1",
+        "点|dian3",
+        "到达|dao4 da2"
+      ],
+      "spoken": "xin1 yi2/de5/hang2 ban1/wan3 shang5/shi2/yi1/dian3/dao4 da2 .",
+      "de": "Xinyis Flug landet um elf Uhr abends.",
+      "lit": "Xinyis Flug kommt um elf Uhr abends an.",
+      "of": "h5-l03-s02"
+    },
+    {
+      "id": "h5-l03-v03",
+      "zh": "夜间航班比较便宜。",
+      "words": [
+        "夜间|ye4 jian1",
+        "航班|hang2 ban1",
+        "比较|bi3 jiao4",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "ye4 jian1/hang2 ban1/bi3 jiao4/pian2 yi5 .",
+      "de": "Nachtflüge sind ziemlich günstig.",
+      "of": "h5-l03-s03"
+    },
+    {
+      "id": "h5-l03-s08",
+      "zh": "很多人在出口等候。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "在|zai4",
+        "出口|chu1 kou3",
+        "等候|deng3 hou4"
+      ],
+      "spoken": "hen3/duo1/ren2/zai4/chu1 kou2/deng3 hou4 .",
+      "de": "Viele Leute warten am Ausgang."
+    },
+    {
+      "id": "h5-l03-s09",
+      "zh": "他们已经等待了一个多小时。",
+      "words": [
+        "他们|ta1 men5",
+        "已经|yi3 jing1",
+        "等待|deng3 dai4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "多|duo1",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "ta1 men5/yi3 jing1/deng3 dai4/le5/yi2/ge5/duo1/xiao3 shi2 .",
+      "de": "Sie warten schon über eine Stunde.",
+      "lit": "Sie haben schon über eine Stunde gewartet."
+    },
+    {
+      "id": "h5-l03-s10",
+      "zh": "欣怡还在海关。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "还|hai2",
+        "在|zai4",
+        "海关|hai3 guan1"
+      ],
+      "spoken": "xin1 yi2/hai2/zai4/hai3 guan1 .",
+      "de": "Xinyi ist noch beim Zoll."
+    },
+    {
+      "id": "h5-l03-s11",
+      "zh": "过海关要多长时间？",
+      "words": [
+        "过|guo4",
+        "海关|hai3 guan1",
+        "要|yao4",
+        "多|duo1",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "guo4/hai3 guan1/yao4/duo1/chang2/shi2 jian1 ?",
+      "de": "Wie lange dauert es durch den Zoll?",
+      "lit": "Durch den Zoll gehen braucht wie viel Zeit?"
+    },
+    {
+      "id": "h5-l03-s12",
+      "zh": "请在这儿等候。",
+      "words": [
+        "请|qing3",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "等候|deng3 hou4"
+      ],
+      "spoken": "qing3/zai4/zhe4 r5/deng3 hou4 .",
+      "de": "Bitte warten Sie hier.",
+      "lit": "Bitte hier warten."
+    },
+    {
+      "id": "h5-l03-s13",
+      "zh": "我们等待这一天已经很久了。",
+      "words": [
+        "我们|wo3 men5",
+        "等待|deng3 dai4",
+        "这|zhe4",
+        "一|yi1",
+        "天|tian1",
+        "已经|yi3 jing1",
+        "很|hen3",
+        "久|jiu3",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/deng3 dai4/zhe4/yi4/tian1/yi3 jing1/hen2/jiu3/le5 .",
+      "de": "Auf diesen Tag warten wir schon lange.",
+      "lit": "Wir warten auf diesen Tag schon sehr lange."
+    },
+    {
+      "id": "h5-l03-s14",
+      "zh": "海关的人要检查她的箱子。",
+      "words": [
+        "海关|hai3 guan1",
+        "的|de5",
+        "人|ren2",
+        "要|yao4",
+        "检查|jian3 cha2",
+        "她|ta1",
+        "的|de5",
+        "箱子|xiang1 zi5"
+      ],
+      "spoken": "hai3 guan1/de5/ren2/yao4/jian3 cha2/ta1/de5/xiang1 zi5 .",
+      "de": "Die Leute vom Zoll wollen ihren Koffer kontrollieren."
+    },
+    {
+      "id": "h5-l03-v04",
+      "zh": "丽娜和浩然在出口等候欣怡。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "出口|chu1 kou3",
+        "等候|deng3 hou4",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "li4 na4/he2/hao4 ran2/zai4/chu1 kou2/deng3 hou4/xin1 yi2 .",
+      "de": "Lena und Haoran warten am Ausgang auf Xinyi.",
+      "of": "h5-l03-s08"
+    },
+    {
+      "id": "h5-l03-v05",
+      "zh": "别着急，她可能还在海关。",
+      "words": [
+        "别|bie2",
+        "着急|zhao2 ji2",
+        "她|ta1",
+        "可能|ke3 neng2",
+        "还|hai2",
+        "在|zai4",
+        "海关|hai3 guan1"
+      ],
+      "spoken": "bie2/zhao2 ji2 , ta1/ke3 neng2/hai2/zai4/hai3 guan1 .",
+      "de": "Keine Sorge, sie ist vielleicht noch beim Zoll.",
+      "lit": "Sei nicht unruhig, sie ist vielleicht noch beim Zoll.",
+      "of": "h5-l03-s10"
+    },
+    {
+      "id": "h5-l03-v06",
+      "zh": "丽娜等待这一天已经四个多月了。",
+      "words": [
+        "丽娜|li4 na4",
+        "等待|deng3 dai4",
+        "这|zhe4",
+        "一|yi1",
+        "天|tian1",
+        "已经|yi3 jing1",
+        "四|si4",
+        "个|ge4",
+        "多|duo1",
+        "月|yue4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/deng3 dai4/zhe4/yi4/tian1/yi3 jing1/si4/ge5/duo1/yue4/le5 .",
+      "de": "Lena wartet schon über vier Monate auf diesen Tag.",
+      "of": "h5-l03-s13"
+    },
+    {
+      "id": "h5-l03-v15",
+      "zh": "请大家在门口等候。",
+      "words": [
+        "请|qing3",
+        "大家|da4 jia1",
+        "在|zai4",
+        "门口|men2 kou3",
+        "等候|deng3 hou4"
+      ],
+      "spoken": "qing3/da4 jia1/zai4/men2 kou2/deng3 hou4 .",
+      "de": "Alle bitte an der Tür warten.",
+      "lit": "Bitte alle am Eingang warten.",
+      "of": "h5-l03-s12"
+    },
+    {
+      "id": "h5-l03-s15",
+      "zh": "欣怡发消息说，一路上都很顺利。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "发|fa1",
+        "消息|xiao1 xi5",
+        "说|shuo1",
+        "一路|yi2 lu4",
+        "上|shang4",
+        "都|dou1",
+        "很|hen3",
+        "顺利|shun4 li4"
+      ],
+      "spoken": "xin1 yi2/fa1/xiao1 xi5/shuo1 , yi2 lu4/shang4/dou1/hen3/shun4 li4 .",
+      "de": "Xinyi schreibt, die ganze Reise sei gut gelaufen.",
+      "lit": "Xinyi schickt eine Nachricht und sagt, auf dem ganzen Weg sei alles sehr reibungslos gewesen."
+    },
+    {
+      "id": "h5-l03-s16",
+      "zh": "希望她一路平安。",
+      "words": [
+        "希望|xi1 wang4",
+        "她|ta1",
+        "一路|yi2 lu4",
+        "平安|ping2 an1"
+      ],
+      "spoken": "xi1 wang4/ta1/yi2 lu4/ping2 an1 .",
+      "de": "Hoffentlich kommt sie gut an.",
+      "lit": "Hoffentlich ist sie den ganzen Weg wohlbehalten."
+    },
+    {
+      "id": "h5-l03-s17",
+      "zh": "哎呀，飞机晚点了半个小时。",
+      "words": [
+        "哎呀|ai1 ya1",
+        "飞机|fei1 ji1",
+        "晚点|wan3 dian3",
+        "了|le5",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "ai1 ya1 , fei1 ji1/wan2 dian3/le5/ban4/ge5/xiao3 shi2 .",
+      "de": "Oje, das Flugzeug hat eine halbe Stunde Verspätung."
+    },
+    {
+      "id": "h5-l03-s18",
+      "zh": "平安到达就好。",
+      "words": [
+        "平安|ping2 an1",
+        "到达|dao4 da2",
+        "就|jiu4",
+        "好|hao3"
+      ],
+      "spoken": "ping2 an1/dao4 da2/jiu4/hao3 .",
+      "de": "Hauptsache, sie kommt gut an.",
+      "lit": "Wohlbehalten ankommen, dann ist es gut."
+    },
+    {
+      "id": "h5-l03-s19",
+      "zh": "哎呀，我的手机没电了。",
+      "words": [
+        "哎呀|ai1 ya1",
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "没|mei2",
+        "电|dian4",
+        "了|le5"
+      ],
+      "spoken": "ai1 ya1 , wo3/de5/shou3 ji1/mei2/dian4/le5 .",
+      "de": "Oje, mein Handy-Akku ist leer.",
+      "lit": "Oje, mein Handy hat keinen Strom mehr."
+    },
+    {
+      "id": "h5-l03-s20",
+      "zh": "一路上，浩然一直在说晓雨。",
+      "words": [
+        "一路|yi2 lu4",
+        "上|shang4",
+        "浩然|hao4 ran2",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "说|shuo1",
+        "晓雨|xiao3 yu3"
+      ],
+      "spoken": "yi2 lu4/shang4 , hao4 ran2/yi4 zhi2/zai4/shuo1/xiao2 yu3 .",
+      "de": "Auf dem ganzen Weg redet Haoran nur von Xiaoyu.",
+      "lit": "Auf dem ganzen Weg spricht Haoran die ganze Zeit von Xiaoyu."
+    },
+    {
+      "id": "h5-l03-s21",
+      "zh": "祝你一路平安！",
+      "words": [
+        "祝|zhu4",
+        "你|ni3",
+        "一路|yi2 lu4",
+        "平安|ping2 an1"
+      ],
+      "spoken": "zhu4/ni3/yi2 lu4/ping2 an1 !",
+      "de": "Komm gut an!",
+      "lit": "Ich wünsche dir, dass du den ganzen Weg wohlbehalten bist!"
+    },
+    {
+      "id": "h5-l03-v07",
+      "zh": "希望大家新的一年都平安。",
+      "words": [
+        "希望|xi1 wang4",
+        "大家|da4 jia1",
+        "新|xin1",
+        "的|de5",
+        "一|yi1",
+        "年|nian2",
+        "都|dou1",
+        "平安|ping2 an1"
+      ],
+      "spoken": "xi1 wang4/da4 jia1/xin1/de5/yi4/nian2/dou1/ping2 an1 .",
+      "de": "Ich hoffe, im neuen Jahr geht es allen gut.",
+      "lit": "Ich hoffe, im neuen Jahr sind alle wohlbehalten.",
+      "of": "h5-l03-s16"
+    },
+    {
+      "id": "h5-l03-v08",
+      "zh": "哎呀，我们来早了。",
+      "words": [
+        "哎呀|ai1 ya1",
+        "我们|wo3 men5",
+        "来|lai2",
+        "早|zao3",
+        "了|le5"
+      ],
+      "spoken": "ai1 ya1 , wo3 men5/lai2/zao3/le5 .",
+      "de": "Oh, wir sind zu früh gekommen.",
+      "of": "h5-l03-s17"
+    },
+    {
+      "id": "h5-l03-v09",
+      "zh": "一路上，丽娜和浩然聊了很多。",
+      "words": [
+        "一路|yi2 lu4",
+        "上|shang4",
+        "丽娜|li4 na4",
+        "和|he2",
+        "浩然|hao4 ran2",
+        "聊|liao2",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "yi2 lu4/shang4 , li4 na4/he2/hao4 ran2/liao2/le5/hen3/duo1 .",
+      "de": "Unterwegs unterhalten sich Lena und Haoran viel.",
+      "lit": "Auf dem ganzen Weg haben Lena und Haoran viel geplaudert.",
+      "of": "h5-l03-s20"
+    },
+    {
+      "id": "h5-l03-v17",
+      "zh": "哎呀，我忘了带钱。",
+      "words": [
+        "哎呀|ai1 ya1",
+        "我|wo3",
+        "忘|wang4",
+        "了|le5",
+        "带|dai4",
+        "钱|qian2"
+      ],
+      "spoken": "ai1 ya1 , wo3/wang4/le5/dai4/qian2 .",
+      "de": "Oje, ich habe vergessen, Geld mitzunehmen.",
+      "of": "h5-l03-s19"
+    },
+    {
+      "id": "h5-l03-s22",
+      "zh": "飞机已经到达了，可是欣怡还没出来。",
+      "words": [
+        "飞机|fei1 ji1",
+        "已经|yi3 jing1",
+        "到达|dao4 da2",
+        "了|le5",
+        "可是|ke3 shi4",
+        "欣怡|xin1 yi2",
+        "还|hai2",
+        "没|mei2",
+        "出来|chu1 lai2"
+      ],
+      "spoken": "fei1 ji1/yi3 jing1/dao4 da2/le5 , ke3 shi4/xin1 yi2/hai2/mei2/chu1 lai5 .",
+      "de": "Das Flugzeug ist schon gelandet, aber Xinyi ist noch nicht herausgekommen.",
+      "lit": "Das Flugzeug ist schon angekommen, aber Xinyi ist noch nicht herausgekommen."
+    },
+    {
+      "id": "h5-l03-s23",
+      "zh": "夜间的机场还有很多人在等候。",
+      "words": [
+        "夜间|ye4 jian1",
+        "的|de5",
+        "机场|ji1 chang3",
+        "还|hai2",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "在|zai4",
+        "等候|deng3 hou4"
+      ],
+      "spoken": "ye4 jian1/de5/ji1 chang3/hai2/you2/hen3/duo1/ren2/zai4/deng3 hou4 .",
+      "de": "Auch nachts warten am Flughafen noch viele Leute.",
+      "lit": "Am nächtlichen Flughafen warten noch viele Leute."
+    },
+    {
+      "id": "h5-l03-s24",
+      "zh": "浩然说：哎呀，我都等饿了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "哎呀|ai1 ya1",
+        "我|wo3",
+        "都|dou1",
+        "等|deng3",
+        "饿|e4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/shuo1 : ai1 ya1 , wo3/dou1/deng3/e4/le5 .",
+      "de": "Haoran sagt: Oje, vom Warten habe ich Hunger bekommen.",
+      "lit": "Haoran sagt: Oje, ich bin vom Warten schon hungrig geworden."
+    },
+    {
+      "id": "h5-l03-s25",
+      "zh": "我们在这儿等候了将近两个小时。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "等候|deng3 hou4",
+        "了|le5",
+        "将近|jiang1 jin4",
+        "两|liang3",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "wo3 men5/zai4/zhe4 r5/deng3 hou4/le5/jiang1 jin4/liang3/ge5/xiao3 shi2 .",
+      "de": "Wir warten hier schon fast zwei Stunden.",
+      "lit": "Wir haben hier fast zwei Stunden gewartet."
+    },
+    {
+      "id": "h5-l03-s26",
+      "zh": "海关那儿人多不多？",
+      "words": [
+        "海关|hai3 guan1",
+        "那儿|na4 r5",
+        "人|ren2",
+        "多|duo1",
+        "不|bu4",
+        "多|duo1"
+      ],
+      "spoken": "hai3 guan1/na4 r5/ren2/duo1/bu5/duo1 ?",
+      "de": "Ist es beim Zoll voll?",
+      "lit": "Sind dort beim Zoll viele Leute oder nicht?"
+    },
+    {
+      "id": "h5-l03-v10",
+      "zh": "航班已经到达了，可是我们还没看见欣怡。",
+      "words": [
+        "航班|hang2 ban1",
+        "已经|yi3 jing1",
+        "到达|dao4 da2",
+        "了|le5",
+        "可是|ke3 shi4",
+        "我们|wo3 men5",
+        "还|hai2",
+        "没|mei2",
+        "看见|kan4 jian4",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "hang2 ban1/yi3 jing1/dao4 da2/le5 , ke3 shi4/wo3 men5/hai2/mei2/kan4 jian4/xin1 yi2 .",
+      "de": "Der Flug ist schon angekommen, aber wir haben Xinyi noch nicht gesehen.",
+      "of": "h5-l03-s22"
+    },
+    {
+      "id": "h5-l03-v11",
+      "zh": "大家平安到达就好。",
+      "words": [
+        "大家|da4 jia1",
+        "平安|ping2 an1",
+        "到达|dao4 da2",
+        "就|jiu4",
+        "好|hao3"
+      ],
+      "spoken": "da4 jia1/ping2 an1/dao4 da2/jiu4/hao3 .",
+      "de": "Hauptsache, alle kommen gut an.",
+      "lit": "Alle wohlbehalten ankommen, dann ist es gut.",
+      "of": "h5-l03-s18"
+    },
+    {
+      "id": "h5-l03-v12",
+      "zh": "浩然说：哎呀，我的脚都冻了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "哎呀|ai1 ya1",
+        "我|wo3",
+        "的|de5",
+        "脚|jiao3",
+        "都|dou1",
+        "冻|dong4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/shuo1 : ai1 ya1 , wo3/de5/jiao3/dou1/dong4/le5 .",
+      "de": "Haoran sagt: Oje, meine Füße sind ganz durchgefroren.",
+      "lit": "Haoran sagt: Oje, meine Füße sind schon gefroren.",
+      "of": "h5-l03-s24"
+    },
+    {
+      "id": "h5-l03-v13",
+      "zh": "夜间的机场比白天安静多了。",
+      "words": [
+        "夜间|ye4 jian1",
+        "的|de5",
+        "机场|ji1 chang3",
+        "比|bi3",
+        "白天|bai2 tian1",
+        "安静|an1 jing4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "ye4 jian1/de5/ji1 chang2/bi3/bai2 tian1/an1 jing4/duo1/le5 .",
+      "de": "Nachts ist es am Flughafen viel ruhiger als am Tag.",
+      "lit": "Der nächtliche Flughafen ist viel ruhiger als tagsüber.",
+      "of": "h5-l03-s23"
+    },
+    {
+      "id": "h5-l03-v19",
+      "zh": "浩然在出口站了将近一个小时。",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "出口|chu1 kou3",
+        "站|zhan4",
+        "了|le5",
+        "将近|jiang1 jin4",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "hao4 ran2/zai4/chu1 kou3/zhan4/le5/jiang1 jin4/yi2/ge5/xiao3 shi2 .",
+      "de": "Haoran hat fast eine Stunde am Ausgang gestanden.",
+      "of": "h5-l03-s25"
+    },
+    {
+      "id": "h5-l03-v20",
+      "zh": "海关那儿要等多久？",
+      "words": [
+        "海关|hai3 guan1",
+        "那儿|na4 r5",
+        "要|yao4",
+        "等|deng3",
+        "多|duo1",
+        "久|jiu3"
+      ],
+      "spoken": "hai3 guan1/na4 r5/yao4/deng3/duo1/jiu3 ?",
+      "de": "Wie lange muss man beim Zoll warten?",
+      "lit": "Wie lange muss man dort beim Zoll warten?",
+      "of": "h5-l03-s26"
+    },
+    {
+      "id": "h5-l03-s27",
+      "zh": "出口又有人出来了，浩然又迎了上去。",
+      "words": [
+        "出口|chu1 kou3",
+        "又|you4",
+        "有|you3",
+        "人|ren2",
+        "出来|chu1 lai2",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "又|you4",
+        "迎|ying2",
+        "了|le5",
+        "上去|shang4 qu4"
+      ],
+      "spoken": "chu1 kou3/you4/you3/ren2/chu1 lai5/le5 , hao4 ran2/you4/ying2/le5/shang4 qu5 .",
+      "de": "Am Ausgang kommt wieder jemand heraus, und Haoran geht wieder auf ihn zu.",
+      "lit": "Am Ausgang ist wieder jemand herausgekommen, Haoran ist ihm wieder entgegengegangen."
+    },
+    {
+      "id": "h5-l03-s28",
+      "zh": "来迎接家人的人越来越多。",
+      "words": [
+        "来|lai2",
+        "迎接|ying2 jie1",
+        "家人|jia1 ren2",
+        "的|de5",
+        "人|ren2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1"
+      ],
+      "spoken": "lai2/ying2 jie1/jia1 ren2/de5/ren2/yue4/lai2/yue4/duo1 .",
+      "de": "Es kommen immer mehr Leute, um ihre Familie abzuholen.",
+      "lit": "Die Leute, die kommen, um Familie zu empfangen, werden immer mehr."
+    },
+    {
+      "id": "h5-l03-s29",
+      "zh": "出口在哪儿？我们在那儿等候吧。",
+      "words": [
+        "出口|chu1 kou3",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "我们|wo3 men5",
+        "在|zai4",
+        "那儿|na4 r5",
+        "等候|deng3 hou4",
+        "吧|ba5"
+      ],
+      "spoken": "chu1 kou3/zai4/na3 r5 ? wo3 men5/zai4/na4 r5/deng3 hou4/ba5 .",
+      "de": "Wo ist der Ausgang? Lass uns dort warten."
+    },
+    {
+      "id": "h5-l03-s30",
+      "zh": "哎呀，人这么多，我们看不见她。",
+      "words": [
+        "哎呀|ai1 ya1",
+        "人|ren2",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "我们|wo3 men5",
+        "看|kan4",
+        "不|bu4",
+        "见|jian4",
+        "她|ta1"
+      ],
+      "spoken": "ai1 ya1 , ren2/zhe4 me5/duo1 , wo3 men5/kan4/bu2/jian4/ta1 .",
+      "de": "Oje, so viele Leute, wir sehen sie gar nicht.",
+      "lit": "Oje, die Leute sind so viele, wir können sie nicht sehen."
+    },
+    {
+      "id": "h5-l03-s31",
+      "zh": "我们早已到了，可是飞机还没到达。",
+      "words": [
+        "我们|wo3 men5",
+        "早已|zao3 yi3",
+        "到|dao4",
+        "了|le5",
+        "可是|ke3 shi4",
+        "飞机|fei1 ji1",
+        "还|hai2",
+        "没|mei2",
+        "到达|dao4 da2"
+      ],
+      "spoken": "wo3 men5/zao2 yi3/dao4/le5 , ke3 shi4/fei1 ji1/hai2/mei2/dao4 da2 .",
+      "de": "Wir sind längst da, aber das Flugzeug ist noch nicht gelandet.",
+      "lit": "Wir sind längst angekommen, aber das Flugzeug ist noch nicht angekommen."
+    },
+    {
+      "id": "h5-l03-v14",
+      "zh": "夜间的出租车比白天贵。",
+      "words": [
+        "夜间|ye4 jian1",
+        "的|de5",
+        "出租车|chu1 zu1 che1",
+        "比|bi3",
+        "白天|bai2 tian1",
+        "贵|gui4"
+      ],
+      "spoken": "ye4 jian1/de5/chu1 zu1 che1/bi3/bai2 tian1/gui4 .",
+      "de": "Nachts sind Taxis teurer als tagsüber.",
+      "lit": "Die nächtlichen Taxis sind teurer als am Tag.",
+      "of": "h5-l03-s07"
+    },
+    {
+      "id": "h5-l03-v16",
+      "zh": "海关的人问她箱子里有什么。",
+      "words": [
+        "海关|hai3 guan1",
+        "的|de5",
+        "人|ren2",
+        "问|wen4",
+        "她|ta1",
+        "箱子|xiang1 zi5",
+        "里|li3",
+        "有|you3",
+        "什么|shen2 me5"
+      ],
+      "spoken": "hai3 guan1/de5/ren2/wen4/ta1/xiang1 zi5/li2/you3/shen2 me5 .",
+      "de": "Die Leute vom Zoll fragen sie, was in ihrem Koffer ist.",
+      "lit": "Die Leute vom Zoll fragen sie, was im Koffer ist.",
+      "of": "h5-l03-s14"
+    },
+    {
+      "id": "h5-l03-v18",
+      "zh": "祝大家新年平安！",
+      "words": [
+        "祝|zhu4",
+        "大家|da4 jia1",
+        "新年|xin1 nian2",
+        "平安|ping2 an1"
+      ],
+      "spoken": "zhu4/da4 jia1/xin1 nian2/ping2 an1 !",
+      "de": "Allen ein gutes und sicheres neues Jahr!",
+      "lit": "Ich wünsche allen ein wohlbehaltenes neues Jahr!",
+      "of": "h5-l03-s21"
+    },
+    {
+      "id": "h5-l03-v21",
+      "zh": "在机场等候的人越来越多。",
+      "words": [
+        "在|zai4",
+        "机场|ji1 chang3",
+        "等候|deng3 hou4",
+        "的|de5",
+        "人|ren2",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1"
+      ],
+      "spoken": "zai4/ji1 chang2/deng3 hou4/de5/ren2/yue4/lai2/yue4/duo1 .",
+      "de": "Am Flughafen warten immer mehr Leute.",
+      "lit": "Die Leute, die am Flughafen warten, werden immer mehr.",
+      "of": "h5-l03-s28"
+    },
+    {
+      "id": "h5-l04-s01",
+      "zh": "欣怡一出来就挥手。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一|yi1",
+        "出来|chu1 lai2",
+        "就|jiu4",
+        "挥|hui1",
+        "手|shou3"
+      ],
+      "spoken": "xin1 yi2/yi4/chu1 lai5/jiu4/hui1/shou3 .",
+      "de": "Kaum kommt Xinyi heraus, winkt sie schon.",
+      "lit": "Xinyi kommt kaum heraus, da schwingt sie die Hand."
+    },
+    {
+      "id": "h5-l04-s02",
+      "zh": "丽娜跑过去，和欣怡拥抱在一起。",
+      "words": [
+        "丽娜|li4 na4",
+        "跑|pao3",
+        "过去|guo4 qu4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "拥抱|yong1 bao4",
+        "在|zai4",
+        "一起|yi4 qi3"
+      ],
+      "spoken": "li4 na4/pao3/guo4 qu5 , he2/xin1 yi2/yong1 bao4/zai4/yi4 qi3 .",
+      "de": "Lena läuft hin und fällt Xinyi in die Arme.",
+      "lit": "Lena läuft hinüber und umarmt sich mit Xinyi."
+    },
+    {
+      "id": "h5-l04-s03",
+      "zh": "欣怡的眼睛里都是泪。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "眼睛|yan3 jing5",
+        "里|li3",
+        "都|dou1",
+        "是|shi4",
+        "泪|lei4"
+      ],
+      "spoken": "xin1 yi2/de5/yan3 jing5/li3/dou1/shi4/lei4 .",
+      "de": "Xinyi hat Tränen in den Augen.",
+      "lit": "In Xinyis Augen sind überall Tränen."
+    },
+    {
+      "id": "h5-l04-s04",
+      "zh": "浩然站在后面，不停地挥手。",
+      "words": [
+        "浩然|hao4 ran2",
+        "站|zhan4",
+        "在|zai4",
+        "后面|hou4 mian4",
+        "不|bu4",
+        "停|ting2",
+        "地|de5",
+        "挥|hui1",
+        "手|shou3"
+      ],
+      "spoken": "hao4 ran2/zhan4/zai4/hou4 mian5 , bu4/ting2/de5/hui1/shou3 .",
+      "de": "Haoran steht dahinter und winkt ununterbrochen.",
+      "lit": "Haoran steht hinten und schwingt ohne Halt die Hand."
+    },
+    {
+      "id": "h5-l04-s05",
+      "zh": "她们拥抱了很长时间。",
+      "words": [
+        "她们|ta1 men5",
+        "拥抱|yong1 bao4",
+        "了|le5",
+        "很|hen3",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "ta1 men5/yong1 bao4/le5/hen3/chang2/shi2 jian1 .",
+      "de": "Sie umarmen sich lange.",
+      "lit": "Sie haben sich sehr lange umarmt."
+    },
+    {
+      "id": "h5-l04-s06",
+      "zh": "他向我们挥了挥手。",
+      "words": [
+        "他|ta1",
+        "向|xiang4",
+        "我们|wo3 men5",
+        "挥|hui1",
+        "了|le5",
+        "挥|hui1",
+        "手|shou3"
+      ],
+      "spoken": "ta1/xiang4/wo3 men5/hui1/le5/hui1/shou3 .",
+      "de": "Er hat uns zugewinkt.",
+      "lit": "Er hat zu uns die Hand geschwungen."
+    },
+    {
+      "id": "h5-l04-s07",
+      "zh": "别哭了，把泪擦了吧。",
+      "words": [
+        "别|bie2",
+        "哭|ku1",
+        "了|le5",
+        "把|ba3",
+        "泪|lei4",
+        "擦|ca1",
+        "了|le5",
+        "吧|ba5"
+      ],
+      "spoken": "bie2/ku1/le5 , ba3/lei4/ca1/le5/ba5 .",
+      "de": "Hör auf zu weinen, wisch dir die Tränen ab."
+    },
+    {
+      "id": "h5-l04-v01",
+      "zh": "浩然也想拥抱欣怡，可是不好意思。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "想|xiang3",
+        "拥抱|yong1 bao4",
+        "欣怡|xin1 yi2",
+        "可是|ke3 shi4",
+        "不好意思|bu4 hao3 yi4 si5"
+      ],
+      "spoken": "hao4 ran2/ye2/xiang3/yong1 bao4/xin1 yi2 , ke3 shi4/bu4 hao3 yi4 si5 .",
+      "de": "Haoran will Xinyi auch umarmen, traut sich aber nicht.",
+      "lit": "Haoran möchte Xinyi auch umarmen, aber er ist verlegen.",
+      "of": "h5-l04-s02"
+    },
+    {
+      "id": "h5-l04-v02",
+      "zh": "丽娜的眼睛里也有泪，可是她在笑。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "眼睛|yan3 jing5",
+        "里|li3",
+        "也|ye3",
+        "有|you3",
+        "泪|lei4",
+        "可是|ke3 shi4",
+        "她|ta1",
+        "在|zai4",
+        "笑|xiao4"
+      ],
+      "spoken": "li4 na4/de5/yan3 jing5/li2/ye2/you3/lei4 , ke3 shi4/ta1/zai4/xiao4 .",
+      "de": "Auch Lena hat Tränen in den Augen, aber sie lacht.",
+      "lit": "In Lenas Augen sind auch Tränen, aber sie lacht.",
+      "of": "h5-l04-s03"
+    },
+    {
+      "id": "h5-l04-v03",
+      "zh": "看到丽娜，欣怡马上挥手。",
+      "words": [
+        "看|kan4",
+        "到|dao4",
+        "丽娜|li4 na4",
+        "欣怡|xin1 yi2",
+        "马上|ma3 shang4",
+        "挥|hui1",
+        "手|shou3"
+      ],
+      "spoken": "kan4/dao4/li4 na4 , xin1 yi2/ma3 shang4/hui1/shou3 .",
+      "de": "Als Xinyi Lena sieht, winkt sie sofort.",
+      "lit": "Lena sehend, schwingt Xinyi sofort die Hand.",
+      "of": "h5-l04-s01"
+    },
+    {
+      "id": "h5-l04-v15",
+      "zh": "丽娜和欣怡拥抱着，很久都不说话。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "拥抱|yong1 bao4",
+        "着|zhe5",
+        "很|hen3",
+        "久|jiu3",
+        "都|dou1",
+        "不|bu4",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "li4 na4/he2/xin1 yi2/yong1 bao4/zhe5 , hen2/jiu3/dou1/bu4/shuo1 hua4 .",
+      "de": "Lena und Xinyi halten sich in den Armen und sagen lange nichts.",
+      "lit": "Lena und Xinyi umarmen sich und sprechen sehr lange nicht.",
+      "of": "h5-l04-s05"
+    },
+    {
+      "id": "h5-l04-s08",
+      "zh": "欣怡说：亲爱的，我回来了！",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "亲爱|qin1 ai4",
+        "的|de5",
+        "我|wo3",
+        "回来|hui2 lai2",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/shuo1 : qin1 ai4/de5 , wo3/hui2 lai5/le5 !",
+      "de": "Xinyi sagt: Meine Liebe, ich bin wieder da!",
+      "lit": "Xinyi sagt: Liebe, ich bin zurückgekommen!"
+    },
+    {
+      "id": "h5-l04-s09",
+      "zh": "欣怡的妈妈叫她宝贝。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "叫|jiao4",
+        "她|ta1",
+        "宝贝|bao3 bei4"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/jiao4/ta1/bao3 bei4 .",
+      "de": "Xinyis Mutter nennt sie Schatz."
+    },
+    {
+      "id": "h5-l04-s10",
+      "zh": "欣怡给大家准备了一个惊喜。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "给|gei3",
+        "大家|da4 jia1",
+        "准备|zhun3 bei4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "惊喜|jing1 xi3"
+      ],
+      "spoken": "xin1 yi2/gei3/da4 jia1/zhun3 bei4/le5/yi2/ge5/jing1 xi3 .",
+      "de": "Xinyi hat für alle eine Überraschung vorbereitet."
+    },
+    {
+      "id": "h5-l04-s11",
+      "zh": "浩然也来了，欣怡很惊喜。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "来|lai2",
+        "了|le5",
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "惊喜|jing1 xi3"
+      ],
+      "spoken": "hao4 ran2/ye3/lai2/le5 , xin1 yi2/hen3/jing1 xi3 .",
+      "de": "Haoran ist auch gekommen, darüber freut sich Xinyi sehr.",
+      "lit": "Haoran ist auch gekommen, Xinyi ist freudig überrascht."
+    },
+    {
+      "id": "h5-l04-s12",
+      "zh": "亲爱的朋友们，新年快乐！",
+      "words": [
+        "亲爱|qin1 ai4",
+        "的|de5",
+        "朋友|peng2 you5",
+        "们|men5",
+        "新年|xin1 nian2",
+        "快乐|kuai4 le4"
+      ],
+      "spoken": "qin1 ai4/de5/peng2 you5/men5 , xin1 nian2/kuai4 le4 !",
+      "de": "Liebe Freunde, frohes neues Jahr!"
+    },
+    {
+      "id": "h5-l04-s13",
+      "zh": "这些照片是她的宝贝。",
+      "words": [
+        "这|zhe4",
+        "些|xie1",
+        "照片|zhao4 pian4",
+        "是|shi4",
+        "她|ta1",
+        "的|de5",
+        "宝贝|bao3 bei4"
+      ],
+      "spoken": "zhe4/xie1/zhao4 pian4/shi4/ta1/de5/bao3 bei4 .",
+      "de": "Diese Fotos sind ihr Schatz."
+    },
+    {
+      "id": "h5-l04-s14",
+      "zh": "你能来，真是一个惊喜！",
+      "words": [
+        "你|ni3",
+        "能|neng2",
+        "来|lai2",
+        "真|zhen1",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "惊喜|jing1 xi3"
+      ],
+      "spoken": "ni3/neng2/lai2 , zhen1/shi4/yi2/ge5/jing1 xi3 !",
+      "de": "Dass du kommen konntest, ist wirklich eine schöne Überraschung!",
+      "lit": "Dass du kommen kannst, ist wirklich eine freudige Überraschung!"
+    },
+    {
+      "id": "h5-l04-v04",
+      "zh": "丽娜也给欣怡准备了一个惊喜。",
+      "words": [
+        "丽娜|li4 na4",
+        "也|ye3",
+        "给|gei3",
+        "欣怡|xin1 yi2",
+        "准备|zhun3 bei4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "惊喜|jing1 xi3"
+      ],
+      "spoken": "li4 na4/ye2/gei3/xin1 yi2/zhun3 bei4/le5/yi2/ge5/jing1 xi3 .",
+      "de": "Auch Lena hat für Xinyi eine Überraschung vorbereitet.",
+      "of": "h5-l04-s10"
+    },
+    {
+      "id": "h5-l04-v05",
+      "zh": "丽娜的妈妈也叫欣怡宝贝。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "也|ye3",
+        "叫|jiao4",
+        "欣怡|xin1 yi2",
+        "宝贝|bao3 bei4"
+      ],
+      "spoken": "li4 na4/de5/ma1 ma5/ye3/jiao4/xin1 yi2/bao3 bei4 .",
+      "de": "Auch Lenas Mutter nennt Xinyi Schatz.",
+      "of": "h5-l04-s09"
+    },
+    {
+      "id": "h5-l04-v06",
+      "zh": "丽娜说：亲爱的，欢迎回来！",
+      "words": [
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "亲爱|qin1 ai4",
+        "的|de5",
+        "欢迎|huan1 ying2",
+        "回来|hui2 lai2"
+      ],
+      "spoken": "li4 na4/shuo1 : qin1 ai4/de5 , huan1 ying2/hui2 lai5 !",
+      "de": "Lena sagt: Meine Liebe, willkommen zurück!",
+      "lit": "Lena sagt: Liebe, willkommen beim Zurückkommen!",
+      "of": "h5-l04-s08"
+    },
+    {
+      "id": "h5-l04-v17",
+      "zh": "亲爱的欣怡，欢迎你回北京！",
+      "words": [
+        "亲爱|qin1 ai4",
+        "的|de5",
+        "欣怡|xin1 yi2",
+        "欢迎|huan1 ying2",
+        "你|ni3",
+        "回|hui2",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "qin1 ai4/de5/xin1 yi2 , huan1 ying2/ni3/hui2/bei3 jing1 !",
+      "de": "Liebe Xinyi, willkommen zurück in Peking!",
+      "lit": "Liebe Xinyi, willkommen, dass du nach Peking zurückkehrst!",
+      "of": "h5-l04-s12"
+    },
+    {
+      "id": "h5-l04-s15",
+      "zh": "欣怡从汉堡返回北京。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "从|cong2",
+        "汉堡|han4 bao3",
+        "返回|fan3 hui2",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "xin1 yi2/cong2/han4 bao2/fan3 hui2/bei3 jing1 .",
+      "de": "Xinyi kehrt aus Hamburg nach Peking zurück."
+    },
+    {
+      "id": "h5-l04-s16",
+      "zh": "冬天北京和汉堡有七个小时的时差。",
+      "words": [
+        "冬天|dong1 tian1",
+        "北京|bei3 jing1",
+        "和|he2",
+        "汉堡|han4 bao3",
+        "有|you3",
+        "七|qi1",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "的|de5",
+        "时差|shi2 cha1"
+      ],
+      "spoken": "dong1 tian1/bei3 jing1/he2/han4 bao2/you3/qi1/ge5/xiao3 shi2/de5/shi2 cha1 .",
+      "de": "Im Winter liegen zwischen Peking und Hamburg sieben Stunden Zeitunterschied.",
+      "lit": "Im Winter haben Peking und Hamburg sieben Stunden Zeitverschiebung."
+    },
+    {
+      "id": "h5-l04-s17",
+      "zh": "因为时差，欣怡现在一点儿也不困。",
+      "words": [
+        "因为|yin1 wei4",
+        "时差|shi2 cha1",
+        "欣怡|xin1 yi2",
+        "现在|xian4 zai4",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "困|kun4"
+      ],
+      "spoken": "yin1 wei4/shi2 cha1 , xin1 yi2/xian4 zai4/yi4 dian2 r5/ye3/bu2/kun4 .",
+      "de": "Wegen der Zeitverschiebung ist Xinyi jetzt überhaupt nicht müde.",
+      "alt": [
+        "因为时差，现在欣怡一点儿也不困。"
+      ]
+    },
+    {
+      "id": "h5-l04-s18",
+      "zh": "走的时候，丽娜的家人对她说：一路顺风！",
+      "words": [
+        "走|zou3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "丽娜|li4 na4",
+        "的|de5",
+        "家人|jia1 ren2",
+        "对|dui4",
+        "她|ta1",
+        "说|shuo1",
+        "一路顺风|yi2 lu4 shun4 feng1"
+      ],
+      "spoken": "zou3/de5/shi2 hou5 , li4 na4/de5/jia1 ren2/dui4/ta1/shuo1 : yi2 lu4 shun4 feng1 !",
+      "de": "Als sie abreiste, hat Lenas Familie zu ihr gesagt: Gute Reise!",
+      "lit": "Als sie ging, hat Lenas Familie zu ihr gesagt: Den ganzen Weg Rückenwind!"
+    },
+    {
+      "id": "h5-l04-s19",
+      "zh": "你什么时候返回学校？",
+      "words": [
+        "你|ni3",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "返回|fan3 hui2",
+        "学校|xue2 xiao4"
+      ],
+      "spoken": "ni3/shen2 me5/shi2 hou5/fan3 hui2/xue2 xiao4 ?",
+      "de": "Wann kehrst du an die Uni zurück?",
+      "lit": "Wann kehrst du an die Schule zurück?"
+    },
+    {
+      "id": "h5-l04-s20",
+      "zh": "你的时差怎么样？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "时差|shi2 cha1",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/de5/shi2 cha1/zen3 me5 yang4 ?",
+      "de": "Wie geht es dir mit dem Jetlag?",
+      "lit": "Wie ist deine Zeitverschiebung?"
+    },
+    {
+      "id": "h5-l04-s21",
+      "zh": "祝你们一路顺风！",
+      "words": [
+        "祝|zhu4",
+        "你们|ni3 men5",
+        "一路顺风|yi2 lu4 shun4 feng1"
+      ],
+      "spoken": "zhu4/ni3 men5/yi2 lu4 shun4 feng1 !",
+      "de": "Ich wünsche euch eine gute Reise!"
+    },
+    {
+      "id": "h5-l04-v07",
+      "zh": "因为有时差，丽娜和欣怡常常晚上打电话。",
+      "words": [
+        "因为|yin1 wei4",
+        "有|you3",
+        "时差|shi2 cha1",
+        "丽娜|li4 na4",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "常常|chang2 chang2",
+        "晚上|wan3 shang5",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "yin1 wei4/you3/shi2 cha1 , li4 na4/he2/xin1 yi2/chang2 chang2/wan3 shang5/da3/dian4 hua4 .",
+      "de": "Wegen der Zeitverschiebung haben Lena und Xinyi oft abends telefoniert.",
+      "lit": "Weil es eine Zeitverschiebung gibt, telefonieren Lena und Xinyi oft abends.",
+      "of": "h5-l04-s16"
+    },
+    {
+      "id": "h5-l04-v08",
+      "zh": "欣怡的妈妈给她发了消息：一路顺风！",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "给|gei3",
+        "她|ta1",
+        "发|fa1",
+        "了|le5",
+        "消息|xiao1 xi5",
+        "一路顺风|yi2 lu4 shun4 feng1"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/gei3/ta1/fa1/le5/xiao1 xi5 : yi2 lu4 shun4 feng1 !",
+      "de": "Xinyis Mutter hat ihr geschrieben: Gute Reise!",
+      "lit": "Xinyis Mutter hat ihr eine Nachricht geschickt: Den ganzen Weg Rückenwind!",
+      "of": "h5-l04-s18"
+    },
+    {
+      "id": "h5-l04-v09",
+      "zh": "浩然去德国出差的时候，也有时差。",
+      "words": [
+        "浩然|hao4 ran2",
+        "去|qu4",
+        "德国|de2 guo2",
+        "出差|chu1 chai1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "也|ye3",
+        "有|you3",
+        "时差|shi2 cha1"
+      ],
+      "spoken": "hao4 ran2/qu4/de2 guo2/chu1 chai1/de5/shi2 hou5 , ye2/you3/shi2 cha1 .",
+      "de": "Als Haoran auf Dienstreise in Deutschland war, hatte er auch Jetlag.",
+      "lit": "Als Haoran nach Deutschland auf Dienstreise ging, gab es auch Zeitverschiebung.",
+      "of": "h5-l04-s17"
+    },
+    {
+      "id": "h5-l04-v19",
+      "zh": "你有时差吗？困不困？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "时差|shi2 cha1",
+        "吗|ma5",
+        "困|kun4",
+        "不|bu4",
+        "困|kun4"
+      ],
+      "spoken": "ni2/you3/shi2 cha1/ma5 ? kun4/bu5/kun4 ?",
+      "de": "Hast du Jetlag? Bist du müde?",
+      "lit": "Hast du Zeitverschiebung? Bist du müde oder nicht?",
+      "of": "h5-l04-s20"
+    },
+    {
+      "id": "h5-l04-s22",
+      "zh": "欣怡说着说着就笑了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "着|zhe5",
+        "说|shuo1",
+        "着|zhe5",
+        "就|jiu4",
+        "笑|xiao4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/shuo1/zhe5/shuo1/zhe5/jiu4/xiao4/le5 .",
+      "de": "Beim Erzählen musste Xinyi auf einmal lachen.",
+      "lit": "Xinyi sprechend sprechend hat dann gelacht."
+    },
+    {
+      "id": "h5-l04-s23",
+      "zh": "丽娜听着听着，也哭了。",
+      "words": [
+        "丽娜|li4 na4",
+        "听|ting1",
+        "着|zhe5",
+        "听|ting1",
+        "着|zhe5",
+        "也|ye3",
+        "哭|ku1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/ting1/zhe5/ting1/zhe5 , ye3/ku1/le5 .",
+      "de": "Beim Zuhören fing auch Lena an zu weinen.",
+      "lit": "Lena zuhörend zuhörend hat auch geweint."
+    },
+    {
+      "id": "h5-l04-s24",
+      "zh": "欣怡看着看着照片，突然很想念汉堡。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "看|kan4",
+        "着|zhe5",
+        "看|kan4",
+        "着|zhe5",
+        "照片|zhao4 pian4",
+        "突然|tu1 ran2",
+        "很|hen3",
+        "想念|xiang3 nian4",
+        "汉堡|han4 bao3"
+      ],
+      "spoken": "xin1 yi2/kan4/zhe5/kan4/zhe5/zhao4 pian4 , tu1 ran2/hen2/xiang3 nian4/han4 bao3 .",
+      "de": "Beim Anschauen der Fotos vermisst Xinyi plötzlich Hamburg.",
+      "lit": "Xinyi die Fotos anschauend anschauend vermisst plötzlich sehr Hamburg."
+    },
+    {
+      "id": "h5-l04-s25",
+      "zh": "浩然等着等着就睡着了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "等|deng3",
+        "着|zhe5",
+        "等|deng3",
+        "着|zhe5",
+        "就|jiu4",
+        "睡|shui4",
+        "着|zhao2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/deng3/zhe5/deng3/zhe5/jiu4/shui4/zhao2/le5 .",
+      "de": "Beim Warten ist Haoran eingeschlafen.",
+      "lit": "Haoran wartend wartend ist dann eingeschlafen."
+    },
+    {
+      "id": "h5-l04-s26",
+      "zh": "我看着看着书就睡着了。",
+      "words": [
+        "我|wo3",
+        "看|kan4",
+        "着|zhe5",
+        "看|kan4",
+        "着|zhe5",
+        "书|shu1",
+        "就|jiu4",
+        "睡|shui4",
+        "着|zhao2",
+        "了|le5"
+      ],
+      "spoken": "wo3/kan4/zhe5/kan4/zhe5/shu1/jiu4/shui4/zhao2/le5 .",
+      "de": "Beim Lesen bin ich eingeschlafen.",
+      "lit": "Ich das Buch lesend lesend bin dann eingeschlafen."
+    },
+    {
+      "id": "h5-l04-s27",
+      "zh": "她唱着唱着就哭了。",
+      "words": [
+        "她|ta1",
+        "唱|chang4",
+        "着|zhe5",
+        "唱|chang4",
+        "着|zhe5",
+        "就|jiu4",
+        "哭|ku1",
+        "了|le5"
+      ],
+      "spoken": "ta1/chang4/zhe5/chang4/zhe5/jiu4/ku1/le5 .",
+      "de": "Beim Singen fing sie auf einmal an zu weinen.",
+      "lit": "Sie singend singend hat dann geweint."
+    },
+    {
+      "id": "h5-l04-v10",
+      "zh": "浩然听着听着也笑了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "听|ting1",
+        "着|zhe5",
+        "听|ting1",
+        "着|zhe5",
+        "也|ye3",
+        "笑|xiao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ting1/zhe5/ting1/zhe5/ye3/xiao4/le5 .",
+      "de": "Beim Zuhören musste auch Haoran lachen.",
+      "lit": "Haoran zuhörend zuhörend hat auch gelacht.",
+      "of": "h5-l04-s23"
+    },
+    {
+      "id": "h5-l04-v11",
+      "zh": "丽娜等着等着，飞机就到了。",
+      "words": [
+        "丽娜|li4 na4",
+        "等|deng3",
+        "着|zhe5",
+        "等|deng3",
+        "着|zhe5",
+        "飞机|fei1 ji1",
+        "就|jiu4",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/deng3/zhe5/deng3/zhe5 , fei1 ji1/jiu4/dao4/le5 .",
+      "de": "Während Lena wartet, ist das Flugzeug auf einmal da.",
+      "lit": "Lena wartend wartend, das Flugzeug ist dann angekommen.",
+      "of": "h5-l04-s25"
+    },
+    {
+      "id": "h5-l04-v21",
+      "zh": "浩然看着看着手机就睡着了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "看|kan4",
+        "着|zhe5",
+        "看|kan4",
+        "着|zhe5",
+        "手机|shou3 ji1",
+        "就|jiu4",
+        "睡|shui4",
+        "着|zhao2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/kan4/zhe5/kan4/zhe5/shou3 ji1/jiu4/shui4/zhao2/le5 .",
+      "de": "Beim Blick aufs Handy ist Haoran eingeschlafen.",
+      "lit": "Haoran aufs Handy schauend schauend ist dann eingeschlafen.",
+      "of": "h5-l04-s26"
+    },
+    {
+      "id": "h5-l04-v22",
+      "zh": "欣怡讲着讲着，突然哭了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "讲|jiang3",
+        "着|zhe5",
+        "讲|jiang3",
+        "着|zhe5",
+        "突然|tu1 ran2",
+        "哭|ku1",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/jiang3/zhe5/jiang3/zhe5 , tu1 ran2/ku1/le5 .",
+      "de": "Beim Erzählen fing Xinyi plötzlich an zu weinen.",
+      "lit": "Xinyi erzählend erzählend hat plötzlich geweint.",
+      "of": "h5-l04-s27"
+    },
+    {
+      "id": "h5-l04-s28",
+      "zh": "欣怡很累，可是一路上说个不停。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "累|lei4",
+        "可是|ke3 shi4",
+        "一路|yi2 lu4",
+        "上|shang4",
+        "说|shuo1",
+        "个|ge4",
+        "不|bu4",
+        "停|ting2"
+      ],
+      "spoken": "xin1 yi2/hen3/lei4 , ke3 shi4/yi2 lu4/shang4/shuo1/ge4/bu4/ting2 .",
+      "de": "Xinyi ist sehr müde, erzählt aber auf dem ganzen Weg ohne Pause.",
+      "lit": "Xinyi ist sehr müde, aber auf dem ganzen Weg redet sie ohne Halt."
+    },
+    {
+      "id": "h5-l04-s29",
+      "zh": "回到家，欣怡看到卧室，很惊喜。",
+      "words": [
+        "回|hui2",
+        "到|dao4",
+        "家|jia1",
+        "欣怡|xin1 yi2",
+        "看|kan4",
+        "到|dao4",
+        "卧室|wo4 shi4",
+        "很|hen3",
+        "惊喜|jing1 xi3"
+      ],
+      "spoken": "hui2/dao4/jia1 , xin1 yi2/kan4/dao4/wo4 shi4 , hen3/jing1 xi3 .",
+      "de": "Zu Hause sieht Xinyi ihr Zimmer und freut sich sehr.",
+      "lit": "Nach Hause zurückgekehrt, sieht Xinyi das Schlafzimmer und ist freudig überrascht."
+    },
+    {
+      "id": "h5-l04-s30",
+      "zh": "欣怡拥抱了丽娜，说：谢谢你，亲爱的！",
+      "words": [
+        "欣怡|xin1 yi2",
+        "拥抱|yong1 bao4",
+        "了|le5",
+        "丽娜|li4 na4",
+        "说|shuo1",
+        "谢谢|xie4 xie5",
+        "你|ni3",
+        "亲爱|qin1 ai4",
+        "的|de5"
+      ],
+      "spoken": "xin1 yi2/yong1 bao4/le5/li4 na4 , shuo1 : xie4 xie5/ni3 , qin1 ai4/de5 !",
+      "de": "Xinyi umarmt Lena und sagt: Danke, meine Liebe!",
+      "lit": "Xinyi hat Lena umarmt und sagt: Danke dir, Liebe!"
+    },
+    {
+      "id": "h5-l04-s31",
+      "zh": "因为时差，欣怡第二天睡到中午。",
+      "words": [
+        "因为|yin1 wei4",
+        "时差|shi2 cha1",
+        "欣怡|xin1 yi2",
+        "第|di4",
+        "二|er4",
+        "天|tian1",
+        "睡|shui4",
+        "到|dao4",
+        "中午|zhong1 wu3"
+      ],
+      "spoken": "yin1 wei4/shi2 cha1 , xin1 yi2/di4/er4/tian1/shui4/dao4/zhong1 wu3 .",
+      "de": "Wegen der Zeitverschiebung schläft Xinyi am nächsten Tag bis Mittag.",
+      "lit": "Wegen der Zeitverschiebung schläft Xinyi am zweiten Tag bis Mittag."
+    },
+    {
+      "id": "h5-l04-s32",
+      "zh": "浩然挥着手说：明天见！",
+      "words": [
+        "浩然|hao4 ran2",
+        "挥|hui1",
+        "着|zhe5",
+        "手|shou3",
+        "说|shuo1",
+        "明天|ming2 tian1",
+        "见|jian4"
+      ],
+      "spoken": "hao4 ran2/hui1/zhe5/shou3/shuo1 : ming2 tian1/jian4 !",
+      "de": "Haoran winkt und sagt: Bis morgen!",
+      "lit": "Haoran sagt die Hand schwingend: Morgen sehen wir uns!"
+    },
+    {
+      "id": "h5-l04-v12",
+      "zh": "欣怡一路上都在说汉堡的事情。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一路|yi2 lu4",
+        "上|shang4",
+        "都|dou1",
+        "在|zai4",
+        "说|shuo1",
+        "汉堡|han4 bao3",
+        "的|de5",
+        "事情|shi4 qing5"
+      ],
+      "spoken": "xin1 yi2/yi2 lu4/shang4/dou1/zai4/shuo1/han4 bao3/de5/shi4 qing5 .",
+      "de": "Auf dem ganzen Weg erzählt Xinyi von Hamburg.",
+      "lit": "Xinyi spricht auf dem ganzen Weg von den Dingen in Hamburg.",
+      "of": "h5-l04-s28"
+    },
+    {
+      "id": "h5-l04-v13",
+      "zh": "看到卧室里的新拖鞋，欣怡很惊喜。",
+      "words": [
+        "看|kan4",
+        "到|dao4",
+        "卧室|wo4 shi4",
+        "里|li3",
+        "的|de5",
+        "新|xin1",
+        "拖鞋|tuo1 xie2",
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "惊喜|jing1 xi3"
+      ],
+      "spoken": "kan4/dao4/wo4 shi4/li5/de5/xin1/tuo1 xie2 , xin1 yi2/hen3/jing1 xi3 .",
+      "de": "Als Xinyi die neuen Hausschuhe im Schlafzimmer sieht, ist sie freudig überrascht.",
+      "lit": "Die neuen Hausschuhe im Schlafzimmer sehend, ist Xinyi freudig überrascht.",
+      "of": "h5-l04-s29"
+    },
+    {
+      "id": "h5-l04-v14",
+      "zh": "丽娜拥抱了欣怡，说：欢迎回家！",
+      "words": [
+        "丽娜|li4 na4",
+        "拥抱|yong1 bao4",
+        "了|le5",
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "欢迎|huan1 ying2",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "li4 na4/yong1 bao4/le5/xin1 yi2 , shuo1 : huan1 ying2/hui2/jia1 !",
+      "de": "Lena umarmt Xinyi und sagt: Willkommen zu Hause!",
+      "lit": "Lena hat Xinyi umarmt und sagt: Willkommen beim Nachhausekommen!",
+      "of": "h5-l04-s30"
+    },
+    {
+      "id": "h5-l04-v23",
+      "zh": "因为时差，欣怡晚上不想睡觉。",
+      "words": [
+        "因为|yin1 wei4",
+        "时差|shi2 cha1",
+        "欣怡|xin1 yi2",
+        "晚上|wan3 shang5",
+        "不|bu4",
+        "想|xiang3",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "yin1 wei4/shi2 cha1 , xin1 yi2/wan3 shang5/bu4/xiang3/shui4 jiao4 .",
+      "de": "Wegen der Zeitverschiebung will Xinyi abends nicht schlafen.",
+      "alt": [
+        "因为时差，晚上欣怡不想睡觉。"
+      ],
+      "of": "h5-l04-s31"
+    },
+    {
+      "id": "h5-l04-v24",
+      "zh": "浩然挥了挥手，先走了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "挥|hui1",
+        "了|le5",
+        "挥|hui1",
+        "手|shou3",
+        "先|xian1",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/hui1/le5/hui1/shou3 , xian1/zou3/le5 .",
+      "de": "Haoran winkt kurz und geht schon mal.",
+      "lit": "Haoran hat die Hand geschwungen und ist zuerst gegangen.",
+      "of": "h5-l04-s32"
+    },
+    {
+      "id": "h5-l04-s33",
+      "zh": "欣怡迎着丽娜跑过来。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "迎|ying2",
+        "着|zhe5",
+        "丽娜|li4 na4",
+        "跑|pao3",
+        "过来|guo4 lai2"
+      ],
+      "spoken": "xin1 yi2/ying2/zhe5/li4 na4/pao3/guo4 lai5 .",
+      "de": "Xinyi läuft Lena entgegen.",
+      "lit": "Xinyi läuft Lena entgegen herüber."
+    },
+    {
+      "id": "h5-l04-s34",
+      "zh": "欣怡说，返回的时候飞机上人很少。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "返回|fan3 hui2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "飞机|fei1 ji1",
+        "上|shang4",
+        "人|ren2",
+        "很|hen3",
+        "少|shao3"
+      ],
+      "spoken": "xin1 yi2/shuo1 , fan3 hui2/de5/shi2 hou5/fei1 ji1/shang5/ren2/hen2/shao3 .",
+      "de": "Xinyi erzählt, auf dem Rückflug sei das Flugzeug fast leer gewesen.",
+      "lit": "Xinyi sagt, beim Zurückkehren seien im Flugzeug sehr wenige Leute gewesen."
+    },
+    {
+      "id": "h5-l04-s35",
+      "zh": "时差要几天才能好。",
+      "words": [
+        "时差|shi2 cha1",
+        "要|yao4",
+        "几|ji3",
+        "天|tian1",
+        "才|cai2",
+        "能|neng2",
+        "好|hao3"
+      ],
+      "spoken": "shi2 cha1/yao4/ji3/tian1/cai2/neng2/hao3 .",
+      "de": "Bis der Jetlag vorbei ist, dauert es ein paar Tage.",
+      "lit": "Die Zeitverschiebung braucht einige Tage, bis sie gut werden kann."
+    },
+    {
+      "id": "h5-l04-s36",
+      "zh": "丽娜拿着花，迎了上去。",
+      "words": [
+        "丽娜|li4 na4",
+        "拿|na2",
+        "着|zhe5",
+        "花|hua1",
+        "迎|ying2",
+        "了|le5",
+        "上去|shang4 qu4"
+      ],
+      "spoken": "li4 na4/na2/zhe5/hua1 , ying2/le5/shang4 qu5 .",
+      "de": "Lena geht ihr mit den Blumen entgegen.",
+      "lit": "Lena hält die Blumen und ist ihr entgegengegangen."
+    },
+    {
+      "id": "h5-l04-v16",
+      "zh": "欣怡擦了擦眼睛里的泪。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "擦|ca1",
+        "了|le5",
+        "擦|ca1",
+        "眼睛|yan3 jing5",
+        "里|li3",
+        "的|de5",
+        "泪|lei4"
+      ],
+      "spoken": "xin1 yi2/ca1/le5/ca1/yan3 jing5/li3/de5/lei4 .",
+      "de": "Xinyi wischt sich die Tränen aus den Augen.",
+      "lit": "Xinyi wischt kurz die Tränen in den Augen ab.",
+      "of": "h5-l04-s07"
+    },
+    {
+      "id": "h5-l04-v18",
+      "zh": "这个箱子里都是她的宝贝。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "箱子|xiang1 zi5",
+        "里|li3",
+        "都|dou1",
+        "是|shi4",
+        "她|ta1",
+        "的|de5",
+        "宝贝|bao3 bei4"
+      ],
+      "spoken": "zhe4/ge5/xiang1 zi5/li3/dou1/shi4/ta1/de5/bao3 bei4 .",
+      "de": "In diesem Koffer sind lauter Schätze von ihr.",
+      "lit": "In diesem Koffer sind alles ihre Schätze.",
+      "of": "h5-l04-s13"
+    },
+    {
+      "id": "h5-l04-v20",
+      "zh": "飞机晚上从法兰克福返回北京。",
+      "words": [
+        "飞机|fei1 ji1",
+        "晚上|wan3 shang5",
+        "从|cong2",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "返回|fan3 hui2",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "fei1 ji1/wan3 shang5/cong2/fa3 lan2 ke4 fu2/fan3 hui2/bei3 jing1 .",
+      "de": "Das Flugzeug fliegt abends von Frankfurt zurück nach Peking.",
+      "lit": "Das Flugzeug kehrt abends aus Frankfurt nach Peking zurück.",
+      "of": "h5-l04-s15"
+    },
+    {
+      "id": "h5-l04-v25",
+      "zh": "浩然迎着她们走过去。",
+      "words": [
+        "浩然|hao4 ran2",
+        "迎|ying2",
+        "着|zhe5",
+        "她们|ta1 men5",
+        "走|zou3",
+        "过去|guo4 qu4"
+      ],
+      "spoken": "hao4 ran2/ying2/zhe5/ta1 men5/zou3/guo4 qu5 .",
+      "de": "Haoran geht den beiden entgegen.",
+      "lit": "Haoran geht ihnen entgegen hinüber.",
+      "of": "h5-l04-s33"
+    },
+    {
+      "id": "h5-l05-s01",
+      "zh": "欣怡带回来很多汉堡的特产。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "带|dai4",
+        "回来|hui2 lai2",
+        "很|hen3",
+        "多|duo1",
+        "汉堡|han4 bao3",
+        "的|de5",
+        "特产|te4 chan3"
+      ],
+      "spoken": "xin1 yi2/dai4/hui2 lai5/hen3/duo1/han4 bao3/de5/te4 chan3 .",
+      "de": "Xinyi hat viele Hamburger Spezialitäten mitgebracht.",
+      "lit": "Xinyi hat viele Spezialitäten aus Hamburg zurückgebracht."
+    },
+    {
+      "id": "h5-l05-s02",
+      "zh": "饭店给他们赠送了一个菜。",
+      "words": [
+        "饭店|fan4 dian4",
+        "给|gei3",
+        "他们|ta1 men5",
+        "赠送|zeng4 song4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "菜|cai4"
+      ],
+      "spoken": "fan4 dian4/gei3/ta1 men5/zeng4 song4/le5/yi2/ge5/cai4 .",
+      "de": "Das Restaurant gibt ihnen ein Gericht gratis dazu.",
+      "lit": "Das Restaurant hat ihnen ein Gericht geschenkt."
+    },
+    {
+      "id": "h5-l05-s03",
+      "zh": "书的第一页上写着：赠欣怡。",
+      "words": [
+        "书|shu1",
+        "的|de5",
+        "第|di4",
+        "一|yi1",
+        "页|ye4",
+        "上|shang4",
+        "写|xie3",
+        "着|zhe5",
+        "赠|zeng4",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "shu1/de5/di4/yi1/ye4/shang4/xie3/zhe5 : zeng4/xin1 yi2 .",
+      "de": "Auf der ersten Seite des Buchs steht: Für Xinyi.",
+      "lit": "Auf der ersten Seite des Buchs ist geschrieben: Geschenkt an Xinyi."
+    },
+    {
+      "id": "h5-l05-s04",
+      "zh": "德国的特产里，浩然最喜欢巧克力。",
+      "words": [
+        "德国|de2 guo2",
+        "的|de5",
+        "特产|te4 chan3",
+        "里|li3",
+        "浩然|hao4 ran2",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "巧克力|qiao3 ke4 li4"
+      ],
+      "spoken": "de2 guo2/de5/te4 chan2/li3 , hao4 ran2/zui4/xi3 huan5/qiao3 ke4 li4 .",
+      "de": "Von den deutschen Spezialitäten mag Haoran Schokolade am liebsten.",
+      "lit": "Unter den deutschen Spezialitäten mag Haoran Schokolade am meisten."
+    },
+    {
+      "id": "h5-l05-s05",
+      "zh": "北京有什么特产？",
+      "words": [
+        "北京|bei3 jing1",
+        "有|you3",
+        "什么|shen2 me5",
+        "特产|te4 chan3"
+      ],
+      "spoken": "bei3 jing1/you3/shen2 me5/te4 chan3 ?",
+      "de": "Was sind Pekinger Spezialitäten?",
+      "lit": "Was für Spezialitäten hat Peking?"
+    },
+    {
+      "id": "h5-l05-s06",
+      "zh": "买两个，赠送一个。",
+      "words": [
+        "买|mai3",
+        "两|liang3",
+        "个|ge4",
+        "赠送|zeng4 song4",
+        "一|yi1",
+        "个|ge4"
+      ],
+      "spoken": "mai2/liang3/ge5 , zeng4 song4/yi2/ge5 .",
+      "de": "Kauf zwei, dann bekommst du eins gratis.",
+      "lit": "Zwei kaufen, eins geschenkt dazu."
+    },
+    {
+      "id": "h5-l05-s07",
+      "zh": "这是我们学校赠送的礼物。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "赠送|zeng4 song4",
+        "的|de5",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "zhe4/shi4/wo3 men5/xue2 xiao4/zeng4 song4/de5/li3 wu4 .",
+      "de": "Das ist ein Geschenk unserer Uni.",
+      "lit": "Das ist ein Geschenk, das unsere Schule geschenkt hat."
+    },
+    {
+      "id": "h5-l05-v01",
+      "zh": "浩然去德国的时候，也带回来了特产。",
+      "words": [
+        "浩然|hao4 ran2",
+        "去|qu4",
+        "德国|de2 guo2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "也|ye3",
+        "带|dai4",
+        "回来|hui2 lai2",
+        "了|le5",
+        "特产|te4 chan3"
+      ],
+      "spoken": "hao4 ran2/qu4/de2 guo2/de5/shi2 hou5 , ye3/dai4/hui2 lai5/le5/te4 chan3 .",
+      "de": "Als Haoran in Deutschland war, hat er auch Spezialitäten mitgebracht.",
+      "lit": "Als Haoran nach Deutschland ging, hat er auch Spezialitäten zurückgebracht.",
+      "of": "h5-l05-s01"
+    },
+    {
+      "id": "h5-l05-s08",
+      "zh": "欣怡下个星期去看望爷爷奶奶。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "下|xia4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "去|qu4",
+        "看望|kan4 wang4",
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5"
+      ],
+      "spoken": "xin1 yi2/xia4/ge5/xing1 qi1/qu4/kan4 wang4/ye2 ye5/nai3 nai5 .",
+      "de": "Nächste Woche besucht Xinyi Opa und Oma.",
+      "alt": [
+        "下个星期欣怡去看望爷爷奶奶。"
+      ]
+    },
+    {
+      "id": "h5-l05-s09",
+      "zh": "春天的时候，她想前往爷爷的老家。",
+      "words": [
+        "春天|chun1 tian1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "她|ta1",
+        "想|xiang3",
+        "前往|qian2 wang3",
+        "爷爷|ye2 ye5",
+        "的|de5",
+        "老家|lao3 jia1"
+      ],
+      "spoken": "chun1 tian1/de5/shi2 hou5 , ta1/xiang3/qian2 wang3/ye2 ye5/de5/lao3 jia1 .",
+      "de": "Im Frühling möchte sie in Opas Heimatdorf fahren.",
+      "lit": "Im Frühling möchte sie sich in Opas Heimatort begeben."
+    },
+    {
+      "id": "h5-l05-s10",
+      "zh": "浩然说：今天太晚了，我们改天再聊吧。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "今天|jin1 tian1",
+        "太|tai4",
+        "晚|wan3",
+        "了|le5",
+        "我们|wo3 men5",
+        "改天|gai3 tian1",
+        "再|zai4",
+        "聊|liao2",
+        "吧|ba5"
+      ],
+      "spoken": "hao4 ran2/shuo1 : jin1 tian1/tai4/wan3/le5 , wo3 men5/gai3 tian1/zai4/liao2/ba5 .",
+      "de": "Haoran sagt: Heute ist es zu spät, lass uns ein andermal weiterreden.",
+      "lit": "Haoran sagt: Heute ist es zu spät, lass uns an einem anderen Tag wieder plaudern."
+    },
+    {
+      "id": "h5-l05-s11",
+      "zh": "改天我请大家吃包子。",
+      "words": [
+        "改天|gai3 tian1",
+        "我|wo3",
+        "请|qing3",
+        "大家|da4 jia1",
+        "吃|chi1",
+        "包子|bao1 zi5"
+      ],
+      "spoken": "gai3 tian1/wo2/qing3/da4 jia1/chi1/bao1 zi5 .",
+      "de": "Ein andermal lade ich alle zu Baozi ein."
+    },
+    {
+      "id": "h5-l05-s12",
+      "zh": "你什么时候去看望他？",
+      "words": [
+        "你|ni3",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "去|qu4",
+        "看望|kan4 wang4",
+        "他|ta1"
+      ],
+      "spoken": "ni3/shen2 me5/shi2 hou5/qu4/kan4 wang4/ta1 ?",
+      "de": "Wann besuchst du ihn?"
+    },
+    {
+      "id": "h5-l05-s13",
+      "zh": "我们改天再去吧。",
+      "words": [
+        "我们|wo3 men5",
+        "改天|gai3 tian1",
+        "再|zai4",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/gai3 tian1/zai4/qu4/ba5 .",
+      "de": "Lass uns ein andermal hingehen.",
+      "lit": "Lass uns an einem anderen Tag wieder hingehen."
+    },
+    {
+      "id": "h5-l05-s14",
+      "zh": "明天他们前往上海。",
+      "words": [
+        "明天|ming2 tian1",
+        "他们|ta1 men5",
+        "前往|qian2 wang3",
+        "上海|shang4 hai3"
+      ],
+      "spoken": "ming2 tian1/ta1 men5/qian2 wang3/shang4 hai3 .",
+      "de": "Morgen reisen sie nach Shanghai.",
+      "lit": "Morgen begeben sie sich nach Shanghai.",
+      "alt": [
+        "他们明天前往上海。"
+      ]
+    },
+    {
+      "id": "h5-l05-v04",
+      "zh": "丽娜也想去看望欣怡的爷爷。",
+      "words": [
+        "丽娜|li4 na4",
+        "也|ye3",
+        "想|xiang3",
+        "去|qu4",
+        "看望|kan4 wang4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "li4 na4/ye2/xiang3/qu4/kan4 wang4/xin1 yi2/de5/ye2 ye5 .",
+      "de": "Lena möchte Xinyis Opa auch besuchen.",
+      "of": "h5-l05-s08"
+    },
+    {
+      "id": "h5-l05-v05",
+      "zh": "改天我们一起去看电影吧。",
+      "words": [
+        "改天|gai3 tian1",
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "看|kan4",
+        "电影|dian4 ying3",
+        "吧|ba5"
+      ],
+      "spoken": "gai3 tian1/wo3 men5/yi4 qi3/qu4/kan4/dian4 ying3/ba5 .",
+      "de": "Lass uns ein andermal zusammen ins Kino gehen.",
+      "lit": "Lass uns an einem anderen Tag zusammen einen Film anschauen gehen.",
+      "of": "h5-l05-s11"
+    },
+    {
+      "id": "h5-l05-v06",
+      "zh": "你什么时候去看望王老师？",
+      "words": [
+        "你|ni3",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "去|qu4",
+        "看望|kan4 wang4",
+        "王|wang2",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ni3/shen2 me5/shi2 hou5/qu4/kan4 wang4/wang2/lao3 shi1 ?",
+      "de": "Wann besuchst du Herrn Wang?",
+      "of": "h5-l05-s12"
+    },
+    {
+      "id": "h5-l05-v14",
+      "zh": "我们改天再来看望您。",
+      "words": [
+        "我们|wo3 men5",
+        "改天|gai3 tian1",
+        "再|zai4",
+        "来|lai2",
+        "看望|kan4 wang4",
+        "您|nin2"
+      ],
+      "spoken": "wo3 men5/gai3 tian1/zai4/lai2/kan4 wang4/nin2 .",
+      "de": "Wir besuchen Sie ein andermal wieder.",
+      "lit": "Wir kommen an einem anderen Tag wieder, um Sie zu besuchen.",
+      "of": "h5-l05-s13"
+    },
+    {
+      "id": "h5-l05-s15",
+      "zh": "春节的行程，欣怡已经安排好了。",
+      "words": [
+        "春节|chun1 jie2",
+        "的|de5",
+        "行程|xing2 cheng2",
+        "欣怡|xin1 yi2",
+        "已经|yi3 jing1",
+        "安排|an1 pai2",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "chun1 jie2/de5/xing2 cheng2 , xin1 yi2/yi3 jing1/an1 pai2/hao3/le5 .",
+      "de": "Xinyi hat schon geplant, wohin es zum Frühlingsfest geht.",
+      "lit": "Den Reiseplan fürs Frühlingsfest hat Xinyi schon fertig geplant."
+    },
+    {
+      "id": "h5-l05-s16",
+      "zh": "回来的时候，她在法兰克福停留了三个小时。",
+      "words": [
+        "回来|hui2 lai2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "她|ta1",
+        "在|zai4",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "停留|ting2 liu2",
+        "了|le5",
+        "三|san1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "hui2 lai5/de5/shi2 hou5 , ta1/zai4/fa3 lan2 ke4 fu2/ting2 liu2/le5/san1/ge5/xiao3 shi2 .",
+      "de": "Auf dem Rückweg hatte sie drei Stunden Aufenthalt in Frankfurt.",
+      "lit": "Beim Zurückkommen hat sie sich drei Stunden in Frankfurt aufgehalten."
+    },
+    {
+      "id": "h5-l05-s17",
+      "zh": "坐火车往返要四个小时。",
+      "words": [
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "往返|wang3 fan3",
+        "要|yao4",
+        "四|si4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "zuo4/huo3 che1/wang2 fan3/yao4/si4/ge5/xiao3 shi2 .",
+      "de": "Mit dem Zug dauert es hin und zurück vier Stunden.",
+      "lit": "Mit dem Zug hin und zurück braucht man vier Stunden."
+    },
+    {
+      "id": "h5-l05-s18",
+      "zh": "往返的火车票一共两百块。",
+      "words": [
+        "往返|wang3 fan3",
+        "的|de5",
+        "火车|huo3 che1",
+        "票|piao4",
+        "一共|yi2 gong4",
+        "两|liang3",
+        "百|bai3",
+        "块|kuai4"
+      ],
+      "spoken": "wang2 fan3/de5/huo3 che1/piao4/yi2 gong4/liang2/bai3/kuai4 .",
+      "de": "Die Zugfahrkarten hin und zurück kosten zusammen zweihundert Yuan."
+    },
+    {
+      "id": "h5-l05-s19",
+      "zh": "你打算在北京停留几天？",
+      "words": [
+        "你|ni3",
+        "打算|da3 suan4",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "停留|ting2 liu2",
+        "几|ji3",
+        "天|tian1"
+      ],
+      "spoken": "ni2/da3 suan4/zai4/bei3 jing1/ting2 liu2/ji3/tian1 ?",
+      "de": "Wie viele Tage willst du in Peking bleiben?",
+      "lit": "Wie viele Tage hast du vor, dich in Peking aufzuhalten?"
+    },
+    {
+      "id": "h5-l05-s20",
+      "zh": "我们的行程有变化。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "行程|xing2 cheng2",
+        "有|you3",
+        "变化|bian4 hua4"
+      ],
+      "spoken": "wo3 men5/de5/xing2 cheng2/you3/bian4 hua4 .",
+      "de": "Unsere Reisepläne haben sich geändert.",
+      "lit": "Unser Reiseplan hat Änderungen."
+    },
+    {
+      "id": "h5-l05-s21",
+      "zh": "往返要多长时间？",
+      "words": [
+        "往返|wang3 fan3",
+        "要|yao4",
+        "多|duo1",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "wang2 fan3/yao4/duo1/chang2/shi2 jian1 ?",
+      "de": "Wie lange dauert es hin und zurück?",
+      "lit": "Hin und zurück braucht wie viel Zeit?"
+    },
+    {
+      "id": "h5-l05-v07",
+      "zh": "他们在那儿只停留了一天。",
+      "words": [
+        "他们|ta1 men5",
+        "在|zai4",
+        "那儿|na4 r5",
+        "只|zhi3",
+        "停留|ting2 liu2",
+        "了|le5",
+        "一|yi1",
+        "天|tian1"
+      ],
+      "spoken": "ta1 men5/zai4/na4 r5/zhi3/ting2 liu2/le5/yi4/tian1 .",
+      "de": "Sie sind dort nur einen Tag geblieben.",
+      "lit": "Sie haben sich dort nur einen Tag aufgehalten.",
+      "of": "h5-l05-s16"
+    },
+    {
+      "id": "h5-l05-v08",
+      "zh": "丽娜帮欣怡看了看行程。",
+      "words": [
+        "丽娜|li4 na4",
+        "帮|bang1",
+        "欣怡|xin1 yi2",
+        "看|kan4",
+        "了|le5",
+        "看|kan4",
+        "行程|xing2 cheng2"
+      ],
+      "spoken": "li4 na4/bang1/xin1 yi2/kan4/le5/kan4/xing2 cheng2 .",
+      "de": "Lena hat sich Xinyis Reiseplan mit angesehen.",
+      "lit": "Lena hat für Xinyi den Reiseplan angesehen.",
+      "of": "h5-l05-s15"
+    },
+    {
+      "id": "h5-l05-v09",
+      "zh": "坐地铁往返要一个半小时。",
+      "words": [
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "往返|wang3 fan3",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "半|ban4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "zuo4/di4 tie2/wang2 fan3/yao4/yi2/ge5/ban4/xiao3 shi2 .",
+      "de": "Mit der U-Bahn dauert es hin und zurück anderthalb Stunden.",
+      "lit": "Mit der U-Bahn hin und zurück braucht man eineinhalb Stunden.",
+      "of": "h5-l05-s17"
+    },
+    {
+      "id": "h5-l05-v16",
+      "zh": "欣怡在法兰克福停留了多长时间？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "法兰克福|fa3 lan2 ke4 fu2",
+        "停留|ting2 liu2",
+        "了|le5",
+        "多|duo1",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "xin1 yi2/zai4/fa3 lan2 ke4 fu2/ting2 liu2/le5/duo1/chang2/shi2 jian1 ?",
+      "de": "Wie lange hatte Xinyi Aufenthalt in Frankfurt?",
+      "lit": "Wie lange hat Xinyi sich in Frankfurt aufgehalten?",
+      "of": "h5-l05-s19"
+    },
+    {
+      "id": "h5-l05-s22",
+      "zh": "吃饭的时候，欣怡把特产送给大家。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "特产|te4 chan3",
+        "送|song4",
+        "给|gei3",
+        "大家|da4 jia1"
+      ],
+      "spoken": "chi1/fan4/de5/shi2 hou5 , xin1 yi2/ba3/te4 chan3/song4/gei3/da4 jia1 .",
+      "de": "Beim Essen verteilt Xinyi die Spezialitäten an alle.",
+      "lit": "Beim Essen schenkt Xinyi allen die Spezialitäten."
+    },
+    {
+      "id": "h5-l05-s23",
+      "zh": "她给浩然的是一双德国拖鞋。",
+      "words": [
+        "她|ta1",
+        "给|gei3",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "是|shi4",
+        "一|yi1",
+        "双|shuang1",
+        "德国|de2 guo2",
+        "拖鞋|tuo1 xie2"
+      ],
+      "spoken": "ta1/gei3/hao4 ran2/de5/shi4/yi4/shuang1/de2 guo2/tuo1 xie2 .",
+      "de": "Für Haoran hat sie ein Paar deutsche Hausschuhe.",
+      "lit": "Was sie Haoran gibt, ist ein Paar deutsche Hausschuhe."
+    },
+    {
+      "id": "h5-l05-s24",
+      "zh": "欣怡的妈妈说：宝贝，多吃一点儿。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "说|shuo1",
+        "宝贝|bao3 bei4",
+        "多|duo1",
+        "吃|chi1",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/shuo1 : bao3 bei4 , duo1/chi1/yi4 dian3 r5 .",
+      "de": "Xinyis Mutter sagt: Schatz, iss noch etwas mehr.",
+      "lit": "Xinyis Mutter sagt: Schatz, iss ein bisschen mehr."
+    },
+    {
+      "id": "h5-l05-s25",
+      "zh": "欣怡一边吃，一边讲她的行程。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一边|yi4 bian1",
+        "吃|chi1",
+        "一边|yi4 bian1",
+        "讲|jiang3",
+        "她|ta1",
+        "的|de5",
+        "行程|xing2 cheng2"
+      ],
+      "spoken": "xin1 yi2/yi4 bian1/chi1 , yi4 bian1/jiang3/ta1/de5/xing2 cheng2 .",
+      "de": "Xinyi isst und erzählt dabei von ihren Reiseplänen.",
+      "lit": "Xinyi isst einerseits und erzählt andererseits von ihrem Reiseplan."
+    },
+    {
+      "id": "h5-l05-s26",
+      "zh": "回来的第一天，欣怡就想吃包子。",
+      "words": [
+        "回来|hui2 lai2",
+        "的|de5",
+        "第|di4",
+        "一|yi1",
+        "天|tian1",
+        "欣怡|xin1 yi2",
+        "就|jiu4",
+        "想|xiang3",
+        "吃|chi1",
+        "包子|bao1 zi5"
+      ],
+      "spoken": "hui2 lai5/de5/di4/yi1/tian1 , xin1 yi2/jiu4/xiang3/chi1/bao1 zi5 .",
+      "de": "Am ersten Tag zurück will Xinyi gleich Baozi essen.",
+      "lit": "Am ersten Tag nach dem Zurückkommen will Xinyi gleich Baozi essen."
+    },
+    {
+      "id": "h5-l05-v10",
+      "zh": "吃饭的时候，欣怡说个不停。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "个|ge4",
+        "不|bu4",
+        "停|ting2"
+      ],
+      "spoken": "chi1/fan4/de5/shi2 hou5 , xin1 yi2/shuo1/ge4/bu4/ting2 .",
+      "de": "Beim Essen redet Xinyi ununterbrochen.",
+      "lit": "Beim Essen redet Xinyi ohne Halt.",
+      "of": "h5-l05-s22"
+    },
+    {
+      "id": "h5-l05-v11",
+      "zh": "她给爸爸的是一瓶德国酒。",
+      "words": [
+        "她|ta1",
+        "给|gei3",
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "是|shi4",
+        "一|yi1",
+        "瓶|ping2",
+        "德国|de2 guo2",
+        "酒|jiu3"
+      ],
+      "spoken": "ta1/gei3/ba4 ba5/de5/shi4/yi4/ping2/de2 guo2/jiu3 .",
+      "de": "Für ihren Vater hat sie eine Flasche Wein aus Deutschland.",
+      "lit": "Was sie Papa gibt, ist eine Flasche deutscher Alkohol.",
+      "of": "h5-l05-s23"
+    },
+    {
+      "id": "h5-l05-v12",
+      "zh": "欣怡的爸爸说：宝贝，欢迎回家！",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "说|shuo1",
+        "宝贝|bao3 bei4",
+        "欢迎|huan1 ying2",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "xin1 yi2/de5/ba4 ba5/shuo1 : bao3 bei4 , huan1 ying2/hui2/jia1 !",
+      "de": "Xinyis Vater sagt: Schatz, willkommen daheim!",
+      "lit": "Xinyis Vater sagt: Schatz, willkommen beim Nachhausekommen!",
+      "of": "h5-l05-s24"
+    },
+    {
+      "id": "h5-l05-v13",
+      "zh": "欣怡一边讲，一边把照片给大家看。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一边|yi4 bian1",
+        "讲|jiang3",
+        "一边|yi4 bian1",
+        "把|ba3",
+        "照片|zhao4 pian4",
+        "给|gei3",
+        "大家|da4 jia1",
+        "看|kan4"
+      ],
+      "spoken": "xin1 yi2/yi4 bian1/jiang3 , yi4 bian1/ba3/zhao4 pian4/gei3/da4 jia1/kan4 .",
+      "de": "Xinyi erzählt und zeigt dabei allen die Fotos.",
+      "lit": "Xinyi erzählt einerseits und gibt andererseits allen die Fotos zum Anschauen.",
+      "of": "h5-l05-s25"
+    },
+    {
+      "id": "h5-l05-v02",
+      "zh": "饭店还赠送了一瓶饮料。",
+      "words": [
+        "饭店|fan4 dian4",
+        "还|hai2",
+        "赠送|zeng4 song4",
+        "了|le5",
+        "一|yi1",
+        "瓶|ping2",
+        "饮料|yin3 liao4"
+      ],
+      "spoken": "fan4 dian4/hai2/zeng4 song4/le5/yi4/ping2/yin3 liao4 .",
+      "de": "Das Restaurant gibt außerdem eine Flasche Saft gratis dazu.",
+      "lit": "Das Restaurant hat noch eine Flasche Getränk geschenkt.",
+      "of": "h5-l05-s02"
+    },
+    {
+      "id": "h5-l05-v03",
+      "zh": "照片后面写着：赠丽娜。",
+      "words": [
+        "照片|zhao4 pian4",
+        "后面|hou4 mian4",
+        "写|xie3",
+        "着|zhe5",
+        "赠|zeng4",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "zhao4 pian4/hou4 mian5/xie3/zhe5 : zeng4/li4 na4 .",
+      "de": "Auf der Rückseite des Fotos steht: Für Lena.",
+      "lit": "Hinten auf dem Foto ist geschrieben: Geschenkt an Lena.",
+      "of": "h5-l05-s03"
+    },
+    {
+      "id": "h5-l05-v18",
+      "zh": "她给丽娜的是一本书。",
+      "words": [
+        "她|ta1",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "的|de5",
+        "是|shi4",
+        "一|yi1",
+        "本|ben3",
+        "书|shu1"
+      ],
+      "spoken": "ta1/gei3/li4 na4/de5/shi4/yi4/ben3/shu1 .",
+      "de": "Für Lena hat sie ein Buch.",
+      "lit": "Was sie Lena gibt, ist ein Buch.",
+      "of": "h5-l05-s23"
+    },
+    {
+      "id": "h5-l05-v19",
+      "zh": "浩然一边吃，一边看欣怡的照片。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一边|yi4 bian1",
+        "吃|chi1",
+        "一边|yi4 bian1",
+        "看|kan4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "hao4 ran2/yi4 bian1/chi1 , yi4 bian1/kan4/xin1 yi2/de5/zhao4 pian4 .",
+      "de": "Haoran isst und schaut sich dabei Xinyis Fotos an.",
+      "lit": "Haoran isst einerseits und schaut andererseits Xinyis Fotos an.",
+      "of": "h5-l05-s25"
+    },
+    {
+      "id": "h5-l05-s27",
+      "zh": "他们打算春天一起前往爷爷的老家。",
+      "words": [
+        "他们|ta1 men5",
+        "打算|da3 suan4",
+        "春天|chun1 tian1",
+        "一起|yi4 qi3",
+        "前往|qian2 wang3",
+        "爷爷|ye2 ye5",
+        "的|de5",
+        "老家|lao3 jia1"
+      ],
+      "spoken": "ta1 men5/da3 suan4/chun1 tian1/yi4 qi3/qian2 wang3/ye2 ye5/de5/lao3 jia1 .",
+      "de": "Sie wollen im Frühling zusammen in Opas Heimatdorf fahren.",
+      "lit": "Sie haben vor, sich im Frühling zusammen in Opas Heimatort zu begeben."
+    },
+    {
+      "id": "h5-l05-s28",
+      "zh": "丽娜的妈妈在书上写：赠亲爱的欣怡。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "在|zai4",
+        "书|shu1",
+        "上|shang4",
+        "写|xie3",
+        "赠|zeng4",
+        "亲爱|qin1 ai4",
+        "的|de5",
+        "欣怡|xin1 yi2"
+      ],
+      "spoken": "li4 na4/de5/ma1 ma5/zai4/shu1/shang5/xie3 : zeng4/qin1 ai4/de5/xin1 yi2 .",
+      "de": "Lenas Mutter hat ins Buch geschrieben: Für die liebe Xinyi.",
+      "lit": "Lenas Mutter schreibt ins Buch: Geschenkt an die liebe Xinyi."
+    },
+    {
+      "id": "h5-l05-s29",
+      "zh": "这是赠送的，不要钱。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "赠送|zeng4 song4",
+        "的|de5",
+        "不|bu4",
+        "要|yao4",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4/shi4/zeng4 song4/de5 , bu2/yao4/qian2 .",
+      "de": "Das gibt es gratis dazu, das kostet nichts.",
+      "lit": "Das ist geschenkt, es will kein Geld."
+    },
+    {
+      "id": "h5-l05-s30",
+      "zh": "改天你们来我家吃饭吧。",
+      "words": [
+        "改天|gai3 tian1",
+        "你们|ni3 men5",
+        "来|lai2",
+        "我|wo3",
+        "家|jia1",
+        "吃|chi1",
+        "饭|fan4",
+        "吧|ba5"
+      ],
+      "spoken": "gai3 tian1/ni3 men5/lai2/wo3/jia1/chi1/fan4/ba5 .",
+      "de": "Kommt doch ein andermal zum Essen zu mir.",
+      "lit": "An einem anderen Tag kommt ihr zu mir nach Hause essen."
+    },
+    {
+      "id": "h5-l05-s31",
+      "zh": "送什么特产，欣怡早已想好了。",
+      "words": [
+        "送|song4",
+        "什么|shen2 me5",
+        "特产|te4 chan3",
+        "欣怡|xin1 yi2",
+        "早已|zao3 yi3",
+        "想|xiang3",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "song4/shen2 me5/te4 chan3 , xin1 yi2/zao2 yi2/xiang2/hao3/le5 .",
+      "de": "Was sie an Spezialitäten verschenkt, hat Xinyi sich längst überlegt.",
+      "lit": "Welche Spezialitäten zu schenken, hat Xinyi sich längst fertig überlegt."
+    },
+    {
+      "id": "h5-l05-s32",
+      "zh": "大家吃着吃着，就聊到了春节的行程。",
+      "words": [
+        "大家|da4 jia1",
+        "吃|chi1",
+        "着|zhe5",
+        "吃|chi1",
+        "着|zhe5",
+        "就|jiu4",
+        "聊|liao2",
+        "到|dao4",
+        "了|le5",
+        "春节|chun1 jie2",
+        "的|de5",
+        "行程|xing2 cheng2"
+      ],
+      "spoken": "da4 jia1/chi1/zhe5/chi1/zhe5 , jiu4/liao2/dao4/le5/chun1 jie2/de5/xing2 cheng2 .",
+      "de": "Beim Essen kommen alle auf einmal auf die Pläne fürs Frühlingsfest.",
+      "lit": "Alle essend essend, sind sie dann zum Reiseplan fürs Frühlingsfest geplaudert."
+    },
+    {
+      "id": "h5-l05-v15",
+      "zh": "欣怡说：我太累了，改天再说吧。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "我|wo3",
+        "太|tai4",
+        "累|lei4",
+        "了|le5",
+        "改天|gai3 tian1",
+        "再|zai4",
+        "说|shuo1",
+        "吧|ba5"
+      ],
+      "spoken": "xin1 yi2/shuo1 : wo3/tai4/lei4/le5 , gai3 tian1/zai4/shuo1/ba5 .",
+      "de": "Xinyi sagt: Ich bin zu müde, reden wir ein andermal darüber.",
+      "lit": "Xinyi sagt: Ich bin zu müde, lass uns an einem anderen Tag wieder sprechen.",
+      "of": "h5-l05-s10"
+    },
+    {
+      "id": "h5-l05-v17",
+      "zh": "浩然的行程总是有变化。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "行程|xing2 cheng2",
+        "总是|zong3 shi4",
+        "有|you3",
+        "变化|bian4 hua4"
+      ],
+      "spoken": "hao4 ran2/de5/xing2 cheng2/zong3 shi4/you3/bian4 hua4 .",
+      "de": "Haorans Reisepläne ändern sich ständig.",
+      "lit": "Haorans Reiseplan hat immer Änderungen.",
+      "of": "h5-l05-s20"
+    },
+    {
+      "id": "h5-l05-v20",
+      "zh": "欣怡在照片后面写：赠亲爱的丽娜。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "照片|zhao4 pian4",
+        "后面|hou4 mian4",
+        "写|xie3",
+        "赠|zeng4",
+        "亲爱|qin1 ai4",
+        "的|de5",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "xin1 yi2/zai4/zhao4 pian4/hou4 mian5/xie3 : zeng4/qin1 ai4/de5/li4 na4 .",
+      "de": "Xinyi hat auf die Rückseite des Fotos geschrieben: Für die liebe Lena.",
+      "lit": "Xinyi schreibt hinten aufs Foto: Geschenkt an die liebe Lena.",
+      "of": "h5-l05-s28"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "level": 5,
+  "practice": [
+    {
+      "grammar": "h5-g000",
+      "sentences": [
+        "h5-l01-s25",
+        "h5-l01-s26",
+        "h5-l02-s31",
+        "h5-l03-s31",
+        "h5-l05-s31"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "grammar": "h5-g001",
+      "sentences": [
+        "h5-l04-s26",
+        "h5-l04-s27",
+        "h5-l05-s32"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    }
+  ]
+}

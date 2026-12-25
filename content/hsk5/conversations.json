@@ -1,0 +1,1195 @@
+{
+  "level": 5,
+  "conversations": [
+    {
+      "id": "h5-cv01",
+      "title": "Wo bleibt sie?",
+      "scene": "Kurz vor Mitternacht warten Lena und Haoran am Flughafen auf Xinyi.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv01-01",
+          "who": "haoran",
+          "zh": "丽娜，欣怡的飞机十一点就到达了，现在都快十二点半了。她怎么还没出来？",
+          "words": [
+            "丽娜|li4 na4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "飞机|fei1 ji1",
+            "十|shi2",
+            "一|yi1",
+            "点|dian3",
+            "就|jiu4",
+            "到达|dao4 da2",
+            "了|le5",
+            "现在|xian4 zai4",
+            "都|dou1",
+            "快|kuai4",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "半|ban4",
+            "了|le5",
+            "她|ta1",
+            "怎么|zen3 me5",
+            "还|hai2",
+            "没|mei2",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "li4 na4 , xin1 yi2/de5/fei1 ji1/shi2/yi1/dian3/jiu4/dao4 da2/le5 , xian4 zai4/dou1/kuai4/shi2/er4/dian3/ban4/le5 . ta1/zen3 me5/hai2/mei2/chu1 lai5 ?",
+          "de": "Lena, Xinyis Flugzeug ist schon um elf gelandet, jetzt ist es fast halb eins. Warum ist sie noch nicht draußen?",
+          "lit": "Lena, Xinyis Flugzeug ist schon um elf angekommen, jetzt ist es schon fast halb eins. Wieso ist sie noch nicht herausgekommen?"
+        },
+        {
+          "id": "h5-cv01-02",
+          "who": "lena",
+          "zh": "别着急。下了飞机还要过海关，还要等行李。",
+          "words": [
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "下|xia4",
+            "了|le5",
+            "飞机|fei1 ji1",
+            "还|hai2",
+            "要|yao4",
+            "过|guo4",
+            "海关|hai3 guan1",
+            "还|hai2",
+            "要|yao4",
+            "等|deng3",
+            "行李|xing2 li5"
+          ],
+          "spoken": "bie2/zhao2 ji2 . xia4/le5/fei1 ji1/hai2/yao4/guo4/hai3 guan1 , hai2/yao4/deng3/xing2 li5 .",
+          "de": "Keine Eile. Nach dem Aussteigen muss sie noch durch den Zoll und auf das Gepäck warten.",
+          "lit": "Werde nicht ungeduldig. Nachdem man aus dem Flugzeug gestiegen ist, muss man noch durch den Zoll und noch auf das Gepäck warten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "别着急。她的飞机还没起飞呢。",
+                "words": [
+                  "别|bie2",
+                  "着急|zhao2 ji2",
+                  "她|ta1",
+                  "的|de5",
+                  "飞机|fei1 ji1",
+                  "还|hai2",
+                  "没|mei2",
+                  "起飞|qi3 fei1",
+                  "呢|ne5"
+                ],
+                "spoken": "bie2/zhao2 ji2 . ta1/de5/fei1 ji1/hai2/mei2/qi3 fei1/ne5 .",
+                "de": "Keine Eile. Ihr Flugzeug ist noch gar nicht gestartet.",
+                "why": "Haoran hat gerade gesagt, dass es schon gelandet ist."
+              },
+              {
+                "zh": "她可能不想回来了。",
+                "words": [
+                  "她|ta1",
+                  "可能|ke3 neng2",
+                  "不|bu4",
+                  "想|xiang3",
+                  "回来|hui2 lai2",
+                  "了|le5"
+                ],
+                "spoken": "ta1/ke3 neng2/bu4/xiang3/hui2 lai5/le5 .",
+                "de": "Vielleicht will sie gar nicht zurückkommen.",
+                "why": "Xinyi freut sich auf Peking; beruhige Haoran lieber."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-03",
+          "who": "haoran",
+          "zh": "我们在这儿等候了将近两个小时。我都等饿了。",
+          "words": [
+            "我们|wo3 men5",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "等候|deng3 hou4",
+            "了|le5",
+            "将近|jiang1 jin4",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我|wo3",
+            "都|dou1",
+            "等|deng3",
+            "饿|e4",
+            "了|le5"
+          ],
+          "spoken": "wo3 men5/zai4/zhe4 r5/deng3 hou4/le5/jiang1 jin4/liang3/ge5/xiao3 shi2 . wo3/dou1/deng3/e4/le5 .",
+          "de": "Wir warten hier schon fast zwei Stunden. Vom Warten habe ich Hunger bekommen.",
+          "lit": "Wir haben hier fast zwei Stunden gewartet. Ich bin vom Warten schon hungrig geworden."
+        },
+        {
+          "id": "h5-cv01-04",
+          "who": "lena",
+          "zh": "你刚才不是吃了一个面包吗？",
+          "words": [
+            "你|ni3",
+            "刚才|gang1 cai2",
+            "不|bu4",
+            "是|shi4",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "面包|mian4 bao1",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/gang1 cai2/bu2/shi4/chi1/le5/yi2/ge5/mian4 bao1/ma5 ?",
+          "de": "Hast du nicht gerade erst ein Brötchen gegessen?",
+          "lit": "Hast du nicht eben ein Brot gegessen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你刚才不是说你不饿吗？我们去吃饭吧。",
+                "words": [
+                  "你|ni3",
+                  "刚才|gang1 cai2",
+                  "不|bu4",
+                  "是|shi4",
+                  "说|shuo1",
+                  "你|ni3",
+                  "不|bu4",
+                  "饿|e4",
+                  "吗|ma5",
+                  "我们|wo3 men5",
+                  "去|qu4",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/gang1 cai2/bu2/shi4/shuo1/ni3/bu2/e4/ma5 ? wo3 men5/qu4/chi1/fan4/ba5 .",
+                "de": "Hast du nicht gerade gesagt, du hast keinen Hunger? Lass uns essen gehen.",
+                "why": "Ihr könnt jetzt nicht weg, Xinyi kommt gleich."
+              },
+              {
+                "zh": "那我们回家吧，明天再来。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "来|lai2"
+                ],
+                "spoken": "na4/wo3 men5/hui2/jia1/ba5 , ming2 tian1/zai4/lai2 .",
+                "de": "Dann fahren wir nach Hause und kommen morgen wieder.",
+                "why": "Ihr wollt Xinyi heute Nacht abholen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-05",
+          "who": "haoran",
+          "zh": "那是一个小时以前。你给她打个电话吧，我的手机没电了。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "以前|yi3 qian2",
+            "你|ni3",
+            "给|gei3",
+            "她|ta1",
+            "打|da3",
+            "个|ge4",
+            "电话|dian4 hua4",
+            "吧|ba5",
+            "我|wo3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "没|mei2",
+            "电|dian4",
+            "了|le5"
+          ],
+          "spoken": "na4/shi4/yi2/ge5/xiao3 shi2/yi3 qian2 . ni2/gei3/ta1/da3/ge4/dian4 hua4/ba5 , wo3/de5/shou3 ji1/mei2/dian4/le5 .",
+          "de": "Das war vor einer Stunde. Ruf sie doch mal an, mein Handy-Akku ist leer.",
+          "lit": "Das war vor einer Stunde. Ruf sie mal an, mein Handy hat keinen Strom mehr."
+        },
+        {
+          "id": "h5-cv01-06",
+          "who": "lena",
+          "zh": "她没接……哎呀，她发来了一条消息。",
+          "words": [
+            "她|ta1",
+            "没|mei2",
+            "接|jie1",
+            "哎呀|ai1 ya1",
+            "她|ta1",
+            "发|fa1",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "条|tiao2",
+            "消息|xiao1 xi5"
+          ],
+          "spoken": "ta1/mei2/jie1/ai1 ya1 , ta1/fa1/lai2/le5/yi4/tiao2/xiao1 xi5 .",
+          "de": "Sie geht nicht ran … oh, sie hat eine Nachricht geschickt.",
+          "lit": "Sie hat nicht abgenommen … oje, sie hat eine Nachricht geschickt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她接了！她说她已经在家了。",
+                "words": [
+                  "她|ta1",
+                  "接|jie1",
+                  "了|le5",
+                  "她|ta1",
+                  "说|shuo1",
+                  "她|ta1",
+                  "已经|yi3 jing1",
+                  "在|zai4",
+                  "家|jia1",
+                  "了|le5"
+                ],
+                "spoken": "ta1/jie1/le5 ! ta1/shuo1/ta1/yi3 jing1/zai4/jia1/le5 .",
+                "de": "Sie ist rangegangen! Sie sagt, sie ist schon zu Hause.",
+                "why": "Xinyi kommt doch hier am Ausgang heraus."
+              },
+              {
+                "zh": "我的手机也没电了。",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "手机|shou3 ji1",
+                  "也|ye3",
+                  "没|mei2",
+                  "电|dian4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/de5/shou3 ji1/ye3/mei2/dian4/le5 .",
+                "de": "Mein Akku ist auch leer.",
+                "why": "Du kannst Xinyi noch erreichen; schau aufs Handy."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-07",
+          "who": "haoran",
+          "zh": "她说什么？",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/shuo1/shen2 me5 ?",
+          "de": "Was schreibt sie?",
+          "lit": "Was sagt sie?"
+        },
+        {
+          "id": "h5-cv01-08",
+          "who": "lena",
+          "zh": "她说她还在海关，海关的人要检查她的箱子。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "还|hai2",
+            "在|zai4",
+            "海关|hai3 guan1",
+            "海关|hai3 guan1",
+            "的|de5",
+            "人|ren2",
+            "要|yao4",
+            "检查|jian3 cha2",
+            "她|ta1",
+            "的|de5",
+            "箱子|xiang1 zi5"
+          ],
+          "spoken": "ta1/shuo1/ta1/hai2/zai4/hai3 guan1 , hai3 guan1/de5/ren2/yao4/jian3 cha2/ta1/de5/xiang1 zi5 .",
+          "de": "Sie schreibt, sie ist noch beim Zoll. Die Leute vom Zoll wollen ihren Koffer kontrollieren.",
+          "lit": "Sie sagt, sie ist noch beim Zoll, die Leute vom Zoll wollen ihren Koffer prüfen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她说她在飞机上睡着了，还没下来。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "她|ta1",
+                  "在|zai4",
+                  "飞机|fei1 ji1",
+                  "上|shang4",
+                  "睡|shui4",
+                  "着|zhe5",
+                  "了|le5",
+                  "还|hai2",
+                  "没|mei2",
+                  "下来|xia4 lai2"
+                ],
+                "spoken": "ta1/shuo1/ta1/zai4/fei1 ji1/shang5/shui4/zhe5/le5 , hai2/mei2/xia4 lai5 .",
+                "de": "Sie schreibt, sie ist im Flugzeug eingeschlafen und noch nicht ausgestiegen.",
+                "why": "Xinyi ist schon beim Zoll."
+              },
+              {
+                "zh": "她说她的飞机又晚点了。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "她|ta1",
+                  "的|de5",
+                  "飞机|fei1 ji1",
+                  "又|you4",
+                  "晚点|wan3 dian3",
+                  "了|le5"
+                ],
+                "spoken": "ta1/shuo1/ta1/de5/fei1 ji1/you4/wan2 dian3/le5 .",
+                "de": "Sie schreibt, ihr Flugzeug hat schon wieder Verspätung.",
+                "why": "Das Flugzeug ist um elf gelandet."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-09",
+          "who": "haoran",
+          "zh": "检查箱子？她带了什么？",
+          "words": [
+            "检查|jian3 cha2",
+            "箱子|xiang1 zi5",
+            "她|ta1",
+            "带|dai4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "jian3 cha2/xiang1 zi5 ? ta1/dai4/le5/shen2 me5 ?",
+          "de": "Den Koffer kontrollieren? Was hat sie denn dabei?",
+          "lit": "Den Koffer prüfen? Was hat sie mitgebracht?"
+        },
+        {
+          "id": "h5-cv01-10",
+          "who": "lena",
+          "zh": "我也不知道……等一下，我妈妈也给我发了消息。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "等|deng3",
+            "一下|yi2 xia4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "也|ye3",
+            "给|gei3",
+            "我|wo3",
+            "发|fa1",
+            "了|le5",
+            "消息|xiao1 xi5"
+          ],
+          "spoken": "wo2/ye3/bu4/zhi1 dao4/deng3/yi2 xia4 , wo3/ma1 ma5/ye2/gei2/wo3/fa1/le5/xiao1 xi5 .",
+          "de": "Ich weiß es auch nicht … Moment, meine Mutter hat mir auch geschrieben.",
+          "lit": "Ich weiß es auch nicht … warte kurz, meine Mama hat mir auch eine Nachricht geschickt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她带了很多书。我们去帮她拿吧。",
+                "words": [
+                  "她|ta1",
+                  "带|dai4",
+                  "了|le5",
+                  "很|hen3",
+                  "多|duo1",
+                  "书|shu1",
+                  "我们|wo3 men5",
+                  "去|qu4",
+                  "帮|bang1",
+                  "她|ta1",
+                  "拿|na2",
+                  "吧|ba5"
+                ],
+                "spoken": "ta1/dai4/le5/hen3/duo1/shu1 . wo3 men5/qu4/bang1/ta1/na2/ba5 .",
+                "de": "Sie hat viele Bücher dabei. Lass uns ihr tragen helfen.",
+                "why": "Ihr dürft nicht zum Zoll hinein, und du weißt nicht, was sie dabeihat."
+              },
+              {
+                "zh": "海关的人不喜欢欣怡。",
+                "words": [
+                  "海关|hai3 guan1",
+                  "的|de5",
+                  "人|ren2",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "欣怡|xin1 yi2"
+                ],
+                "spoken": "hai3 guan1/de5/ren2/bu4/xi3 huan5/xin1 yi2 .",
+                "de": "Die Leute vom Zoll mögen Xinyi nicht.",
+                "why": "Das ist kein Grund für eine Kontrolle."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-11",
+          "who": "haoran",
+          "zh": "你妈妈？这么晚了，她有什么事？",
+          "words": [
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "这么|zhe4 me5",
+            "晚|wan3",
+            "了|le5",
+            "她|ta1",
+            "有|you3",
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "ni3/ma1 ma5 ? zhe4 me5/wan3/le5 , ta1/you3/shen2 me5/shi4 ?",
+          "de": "Deine Mutter? So spät noch, was will sie denn?",
+          "lit": "Deine Mama? Es ist so spät, was hat sie für eine Sache?"
+        },
+        {
+          "id": "h5-cv01-12",
+          "who": "lena",
+          "zh": "她说她在欣怡的箱子里放了两大块肉，让我们尝尝德国的肉。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "在|zai4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "箱子|xiang1 zi5",
+            "里|li3",
+            "放|fang4",
+            "了|le5",
+            "两|liang3",
+            "大|da4",
+            "块|kuai4",
+            "肉|rou4",
+            "让|rang4",
+            "我们|wo3 men5",
+            "尝|chang2",
+            "尝|chang2",
+            "德国|de2 guo2",
+            "的|de5",
+            "肉|rou4"
+          ],
+          "spoken": "ta1/shuo1/ta1/zai4/xin1 yi2/de5/xiang1 zi5/li3/fang4/le5/liang3/da4/kuai4/rou4 , rang4/wo3 men5/chang2/chang2/de2 guo2/de5/rou4 .",
+          "de": "Sie schreibt, sie hat zwei große Stücke Fleisch in Xinyis Koffer gelegt, damit wir deutsches Fleisch probieren.",
+          "lit": "Sie sagt, sie hat in Xinyis Koffer zwei große Stücke Fleisch gelegt, damit wir deutsches Fleisch kosten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她说她给欣怡买了一张新的机票。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "她|ta1",
+                  "给|gei3",
+                  "欣怡|xin1 yi2",
+                  "买|mai3",
+                  "了|le5",
+                  "一|yi1",
+                  "张|zhang1",
+                  "新|xin1",
+                  "的|de5",
+                  "机票|ji1 piao4"
+                ],
+                "spoken": "ta1/shuo1/ta1/gei3/xin1 yi2/mai3/le5/yi4/zhang1/xin1/de5/ji1 piao4 .",
+                "de": "Sie schreibt, sie hat Xinyi ein neues Flugticket gekauft.",
+                "why": "Xinyi ist schon gelandet; es geht um den Koffer."
+              },
+              {
+                "zh": "她说她明天也来北京。",
+                "words": [
+                  "她|ta1",
+                  "说|shuo1",
+                  "她|ta1",
+                  "明天|ming2 tian1",
+                  "也|ye3",
+                  "来|lai2",
+                  "北京|bei3 jing1"
+                ],
+                "spoken": "ta1/shuo1/ta1/ming2 tian1/ye3/lai2/bei3 jing1 .",
+                "de": "Sie schreibt, sie kommt morgen auch nach Peking.",
+                "why": "Lenas Mutter bleibt in Hamburg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-13",
+          "who": "haoran",
+          "zh": "肉？那就是问题！肉是不能带进中国的。",
+          "words": [
+            "肉|rou4",
+            "那|na4",
+            "就是|jiu4 shi4",
+            "问题|wen4 ti2",
+            "肉|rou4",
+            "是|shi4",
+            "不|bu4",
+            "能|neng2",
+            "带|dai4",
+            "进|jin4",
+            "中国|zhong1 guo2",
+            "的|de5"
+          ],
+          "spoken": "rou4 ? na4/jiu4 shi4/wen4 ti2 ! rou4/shi4/bu4/neng2/dai4/jin4/zhong1 guo2/de5 .",
+          "de": "Fleisch? Das ist das Problem! Fleisch darf man nicht nach China mitbringen.",
+          "lit": "Fleisch? Das ist eben das Problem! Fleisch ist etwas, das man nicht nach China hineinbringen darf."
+        },
+        {
+          "id": "h5-cv01-14",
+          "who": "lena",
+          "zh": "我妈妈不知道。她觉得这是送给我们的礼物。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "她|ta1",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "是|shi4",
+            "送|song4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "的|de5",
+            "礼物|li3 wu4"
+          ],
+          "spoken": "wo3/ma1 ma5/bu4/zhi1 dao4 . ta1/jue2 de5/zhe4/shi4/song4/gei2/wo3 men5/de5/li3 wu4 .",
+          "de": "Das wusste meine Mutter nicht. Sie dachte, das ist ein Geschenk für uns.",
+          "lit": "Meine Mama weiß das nicht. Sie findet, das ist ein Geschenk, das sie uns gibt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我妈妈知道，所以她放了两块。",
+                "words": [
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "知道|zhi1 dao4",
+                  "所以|suo3 yi3",
+                  "她|ta1",
+                  "放|fang4",
+                  "了|le5",
+                  "两|liang3",
+                  "块|kuai4"
+                ],
+                "spoken": "wo3/ma1 ma5/zhi1 dao4 , suo2 yi3/ta1/fang4/le5/liang3/kuai4 .",
+                "de": "Meine Mutter weiß das, darum hat sie zwei Stücke eingepackt.",
+                "why": "Hätte sie es gewusst, hätte sie gar nichts eingepackt."
+              },
+              {
+                "zh": "没关系，海关的人也喜欢吃肉。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "海关|hai3 guan1",
+                  "的|de5",
+                  "人|ren2",
+                  "也|ye3",
+                  "喜欢|xi3 huan5",
+                  "吃|chi1",
+                  "肉|rou4"
+                ],
+                "spoken": "mei2 guan1 xi5 , hai3 guan1/de5/ren2/ye2/xi3 huan5/chi1/rou4 .",
+                "de": "Macht nichts, die Leute vom Zoll essen auch gern Fleisch.",
+                "why": "Darum geht es beim Zoll nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-15",
+          "who": "haoran",
+          "zh": "你妈妈真热情。可是海关的人不会让她带进来的……你看，那不是欣怡吗？她出来了！",
+          "words": [
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "真|zhen1",
+            "热情|re4 qing2",
+            "可是|ke3 shi4",
+            "海关|hai3 guan1",
+            "的|de5",
+            "人|ren2",
+            "不|bu4",
+            "会|hui4",
+            "让|rang4",
+            "她|ta1",
+            "带|dai4",
+            "进来|jin4 lai2",
+            "的|de5",
+            "你|ni3",
+            "看|kan4",
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "吗|ma5",
+            "她|ta1",
+            "出来|chu1 lai2",
+            "了|le5"
+          ],
+          "spoken": "ni3/ma1 ma5/zhen1/re4 qing2 . ke3 shi4/hai3 guan1/de5/ren2/bu2/hui4/rang4/ta1/dai4/jin4 lai5/de5/ni3/kan4 , na4/bu2/shi4/xin1 yi2/ma5 ? ta1/chu1 lai5/le5 !",
+          "de": "Deine Mutter ist wirklich herzlich. Aber der Zoll lässt sie das nicht hereinbringen … Schau, ist das nicht Xinyi? Sie ist draußen!",
+          "lit": "Deine Mama ist wirklich herzlich. Aber die Leute vom Zoll werden sie es nicht hereinbringen lassen … Schau, ist das nicht Xinyi? Sie ist herausgekommen!"
+        },
+        {
+          "id": "h5-cv01-16",
+          "who": "lena",
+          "zh": "欣怡！我们在这儿！",
+          "words": [
+            "欣怡|xin1 yi2",
+            "我们|wo3 men5",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "xin1 yi2 ! wo3 men5/zai4/zhe4 r5 !",
+          "de": "Xinyi! Wir sind hier!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "欣怡！我们明天见！",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "见|jian4"
+                ],
+                "spoken": "xin1 yi2 ! wo3 men5/ming2 tian1/jian4 !",
+                "de": "Xinyi! Bis morgen!",
+                "why": "Ihr seid gekommen, um sie jetzt abzuholen."
+              },
+              {
+                "zh": "那不是欣怡，她还在海关。",
+                "words": [
+                  "那|na4",
+                  "不|bu4",
+                  "是|shi4",
+                  "欣怡|xin1 yi2",
+                  "她|ta1",
+                  "还|hai2",
+                  "在|zai4",
+                  "海关|hai3 guan1"
+                ],
+                "spoken": "na4/bu2/shi4/xin1 yi2 , ta1/hai2/zai4/hai3 guan1 .",
+                "de": "Das ist nicht Xinyi, sie ist noch beim Zoll.",
+                "why": "Sie ist es wirklich, sie kommt gerade heraus."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-17",
+          "who": "xinyi",
+          "zh": "丽娜！浩然！对不起，让你们等待了这么久。",
+          "words": [
+            "丽娜|li4 na4",
+            "浩然|hao4 ran2",
+            "对不起|dui4 bu5 qi3",
+            "让|rang4",
+            "你们|ni3 men5",
+            "等待|deng3 dai4",
+            "了|le5",
+            "这么|zhe4 me5",
+            "久|jiu3"
+          ],
+          "spoken": "li4 na4 ! hao4 ran2 ! dui4 bu5 qi3 , rang4/ni3 men5/deng3 dai4/le5/zhe4 me5/jiu3 .",
+          "de": "Lena! Haoran! Entschuldigt, dass ihr so lange warten musstet.",
+          "lit": "Lena! Haoran! Entschuldigung, dass ich euch so lange habe warten lassen."
+        },
+        {
+          "id": "h5-cv01-18",
+          "who": "lena",
+          "zh": "没关系，你平安到达就好。肉呢？",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "你|ni3",
+            "平安|ping2 an1",
+            "到达|dao4 da2",
+            "就|jiu4",
+            "好|hao3",
+            "肉|rou4",
+            "呢|ne5"
+          ],
+          "spoken": "mei2 guan1 xi5 , ni3/ping2 an1/dao4 da2/jiu4/hao3 . rou4/ne5 ?",
+          "de": "Macht nichts, Hauptsache, du bist gut angekommen. Und das Fleisch?",
+          "lit": "Macht nichts, dass du sicher angekommen bist, ist gut. Und das Fleisch?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没关系。你的箱子呢？我们打开看看。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "你|ni3",
+                  "的|de5",
+                  "箱子|xiang1 zi5",
+                  "呢|ne5",
+                  "我们|wo3 men5",
+                  "打开|da3 kai1",
+                  "看看|kan4 kan5"
+                ],
+                "spoken": "mei2 guan1 xi5 . ni3/de5/xiang1 zi5/ne5 ? wo3 men5/da3 kai1/kan4 kan5 .",
+                "de": "Macht nichts. Wo ist dein Koffer? Lass uns ihn aufmachen.",
+                "why": "Fragt nach dem, was ihr wissen wollt: Was ist mit dem Fleisch?"
+              },
+              {
+                "zh": "你怎么这么晚才到？飞机十一点就到了。",
+                "words": [
+                  "你|ni3",
+                  "怎么|zen3 me5",
+                  "这么|zhe4 me5",
+                  "晚|wan3",
+                  "才|cai2",
+                  "到|dao4",
+                  "飞机|fei1 ji1",
+                  "十|shi2",
+                  "一|yi1",
+                  "点|dian3",
+                  "就|jiu4",
+                  "到|dao4",
+                  "了|le5"
+                ],
+                "spoken": "ni2/zen3 me5/zhe4 me5/wan3/cai2/dao4 ? fei1 ji1/shi2/yi1/dian3/jiu4/dao4/le5 .",
+                "de": "Warum kommst du so spät? Das Flugzeug war schon um elf da.",
+                "why": "Du weißt doch, dass sie beim Zoll war."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv01-19",
+          "who": "xinyi",
+          "zh": "你怎么知道？海关的人说不能带，有一块留在那儿了。",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "海关|hai3 guan1",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "不|bu4",
+            "能|neng2",
+            "带|dai4",
+            "有|you3",
+            "一|yi1",
+            "块|kuai4",
+            "留|liu2",
+            "在|zai4",
+            "那儿|na4 r5",
+            "了|le5"
+          ],
+          "spoken": "ni2/zen3 me5/zhi1 dao4 ? hai3 guan1/de5/ren2/shuo1/bu4/neng2/dai4 , you3/yi2/kuai4/liu2/zai4/na4 r5/le5 .",
+          "de": "Woher weißt du das? Der Zoll sagt, man darf es nicht mitbringen. Ein Stück ist dort geblieben.",
+          "lit": "Wie weißt du das? Die Leute vom Zoll sagen, man darf es nicht mitbringen, ein Stück ist dort geblieben."
+        },
+        {
+          "id": "h5-cv01-20",
+          "who": "haoran",
+          "zh": "那另一块呢？",
+          "words": [
+            "那|na4",
+            "另|ling4",
+            "一|yi1",
+            "块|kuai4",
+            "呢|ne5"
+          ],
+          "spoken": "na4/ling4/yi2/kuai4/ne5 ?",
+          "de": "Und das andere Stück?",
+          "lit": "Und das andere Stück?"
+        },
+        {
+          "id": "h5-cv01-21",
+          "who": "xinyi",
+          "zh": "另一块我在飞机上早已吃完了。阿姨说了，肉是给我的。",
+          "words": [
+            "另|ling4",
+            "一|yi1",
+            "块|kuai4",
+            "我|wo3",
+            "在|zai4",
+            "飞机|fei1 ji1",
+            "上|shang4",
+            "早已|zao3 yi3",
+            "吃|chi1",
+            "完|wan2",
+            "了|le5",
+            "阿姨|a1 yi2",
+            "说|shuo1",
+            "了|le5",
+            "肉|rou4",
+            "是|shi4",
+            "给|gei3",
+            "我|wo3",
+            "的|de5"
+          ],
+          "spoken": "ling4/yi2/kuai4/wo3/zai4/fei1 ji1/shang5/zao2 yi3/chi1/wan2/le5 . a1 yi2/shuo1/le5 , rou4/shi4/gei2/wo3/de5 .",
+          "de": "Das andere habe ich längst im Flugzeug aufgegessen. Deine Mutter hat gesagt, das Fleisch ist für mich.",
+          "lit": "Das andere Stück habe ich im Flugzeug längst aufgegessen. Die Tante hat gesagt, das Fleisch ist für mich."
+        },
+        {
+          "id": "h5-cv01-22",
+          "who": "lena",
+          "zh": "好吧。快穿上我的外套，北京很冷，别着凉了。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "快|kuai4",
+            "穿|chuan1",
+            "上|shang4",
+            "我|wo3",
+            "的|de5",
+            "外套|wai4 tao4",
+            "北京|bei3 jing1",
+            "很|hen3",
+            "冷|leng3",
+            "别|bie2",
+            "着凉|zhao2 liang2",
+            "了|le5"
+          ],
+          "spoken": "hao3/ba5 . kuai4/chuan1/shang4/wo3/de5/wai4 tao4 , bei3 jing1/hen2/leng3 , bie2/zhao2 liang2/le5 .",
+          "de": "Na gut. Zieh schnell meine Jacke an, in Peking ist es kalt, erkälte dich nicht.",
+          "lit": "Na gut. Zieh schnell meine Jacke an, Peking ist sehr kalt, erkälte dich nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧。我们在这儿再等两个小时。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "我们|wo3 men5",
+                  "在|zai4",
+                  "这儿|zhe4 r5",
+                  "再|zai4",
+                  "等|deng3",
+                  "两|liang3",
+                  "个|ge4",
+                  "小时|xiao3 shi2"
+                ],
+                "spoken": "hao3/ba5 . wo3 men5/zai4/zhe4 r5/zai4/deng2/liang3/ge5/xiao3 shi2 .",
+                "de": "Na gut. Wir warten hier noch zwei Stunden.",
+                "why": "Xinyi ist da; jetzt geht es nach Hause."
+              },
+              {
+                "zh": "好吧。快把外套脱了，北京很热。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "快|kuai4",
+                  "把|ba3",
+                  "外套|wai4 tao4",
+                  "脱|tuo1",
+                  "了|le5",
+                  "北京|bei3 jing1",
+                  "很|hen3",
+                  "热|re4"
+                ],
+                "spoken": "hao3/ba5 . kuai4/ba3/wai4 tao4/tuo1/le5 , bei3 jing1/hen3/re4 .",
+                "de": "Na gut. Zieh schnell die Jacke aus, in Peking ist es heiß.",
+                "why": "Es ist Januar und Mitternacht."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange warten Lena und Haoran schon?",
+          "options": [
+            "fast zwei Stunden",
+            "eine halbe Stunde",
+            "seit elf Uhr vormittags"
+          ],
+          "answer": 0,
+          "at": "h5-cv01-03"
+        },
+        {
+          "type": "who",
+          "line": "h5-cv01-04"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv01-06",
+          "at": "h5-cv01-08",
+          "q": {
+            "id": "h5-cv01-q1",
+            "zh": "欣怡为什么还没出来？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "还|hai2",
+              "没|mei2",
+              "出来|chu1 lai2"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/hai2/mei2/chu1 lai5 ?",
+            "de": "Warum ist Xinyi noch nicht draußen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv01-q1a",
+              "zh": "因为海关的人要检查她的箱子。",
+              "words": [
+                "因为|yin1 wei4",
+                "海关|hai3 guan1",
+                "的|de5",
+                "人|ren2",
+                "要|yao4",
+                "检查|jian3 cha2",
+                "她|ta1",
+                "的|de5",
+                "箱子|xiang1 zi5"
+              ],
+              "spoken": "yin1 wei4/hai3 guan1/de5/ren2/yao4/jian3 cha2/ta1/de5/xiang1 zi5 .",
+              "de": "Weil der Zoll ihren Koffer kontrollieren will."
+            },
+            {
+              "id": "h5-cv01-q1b",
+              "zh": "因为她的飞机还没到达。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "的|de5",
+                "飞机|fei1 ji1",
+                "还|hai2",
+                "没|mei2",
+                "到达|dao4 da2"
+              ],
+              "spoken": "yin1 wei4/ta1/de5/fei1 ji1/hai2/mei2/dao4 da2 .",
+              "de": "Weil ihr Flugzeug noch nicht gelandet ist."
+            },
+            {
+              "id": "h5-cv01-q1c",
+              "zh": "因为她在飞机上睡着了。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "在|zai4",
+                "飞机|fei1 ji1",
+                "上|shang4",
+                "睡|shui4",
+                "着|zhe5",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/zai4/fei1 ji1/shang5/shui4/zhe5/le5 .",
+              "de": "Weil sie im Flugzeug eingeschlafen ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv01-05",
+            "h5-cv01-09",
+            "h5-cv01-11",
+            "h5-cv01-15"
+          ]
+        },
+        {
+          "q": "Was hat Lenas Mutter in Xinyis Koffer gelegt?",
+          "options": [
+            "zwei große Stücke Fleisch",
+            "ein neues Flugticket",
+            "viele Bücher"
+          ],
+          "answer": 0,
+          "at": "h5-cv01-12"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv01-15",
+          "gap": 5,
+          "wrong": [
+            "被子|bei4 zi5",
+            "阳台|yang2 tai2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv01-13",
+          "at": "h5-cv01-15",
+          "q": {
+            "id": "h5-cv01-q2",
+            "zh": "为什么肉是一个问题？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "肉|rou4",
+              "是|shi4",
+              "一|yi1",
+              "个|ge4",
+              "问题|wen4 ti2"
+            ],
+            "spoken": "wei4 shen2 me5/rou4/shi4/yi2/ge5/wen4 ti2 ?",
+            "de": "Warum ist das Fleisch ein Problem?"
+          },
+          "options": [
+            {
+              "id": "h5-cv01-q2a",
+              "zh": "因为肉是不能带进中国的。",
+              "words": [
+                "因为|yin1 wei4",
+                "肉|rou4",
+                "是|shi4",
+                "不|bu4",
+                "能|neng2",
+                "带|dai4",
+                "进|jin4",
+                "中国|zhong1 guo2",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/rou4/shi4/bu4/neng2/dai4/jin4/zhong1 guo2/de5 .",
+              "de": "Weil man Fleisch nicht nach China mitbringen darf."
+            },
+            {
+              "id": "h5-cv01-q2b",
+              "zh": "因为浩然不喜欢吃肉。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "肉|rou4"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/bu4/xi3 huan5/chi1/rou4 .",
+              "de": "Weil Haoran kein Fleisch mag."
+            },
+            {
+              "id": "h5-cv01-q2c",
+              "zh": "因为肉太多了，箱子放不下。",
+              "words": [
+                "因为|yin1 wei4",
+                "肉|rou4",
+                "太|tai4",
+                "多|duo1",
+                "了|le5",
+                "箱子|xiang1 zi5",
+                "放|fang4",
+                "不|bu4",
+                "下|xia4"
+              ],
+              "spoken": "yin1 wei4/rou4/tai4/duo1/le5 , xiang1 zi5/fang4/bu2/xia4 .",
+              "de": "Weil es zu viel Fleisch ist und es nicht in den Koffer passt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h5-cv01-16",
+            "h5-cv01-17",
+            "h5-cv01-18"
+          ]
+        },
+        {
+          "q": "Was ist mit dem zweiten Stück Fleisch passiert?",
+          "options": [
+            "Xinyi hat es im Flugzeug gegessen.",
+            "Haoran bekommt es.",
+            "Es ist im Koffer."
+          ],
+          "answer": 0,
+          "at": "h5-cv01-21"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv01-18",
+          "at": "h5-cv01-22",
+          "q": {
+            "id": "h5-cv01-q3",
+            "zh": "欣怡到了以后，丽娜让她做什么？为什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "到|dao4",
+              "了|le5",
+              "以后|yi3 hou4",
+              "丽娜|li4 na4",
+              "让|rang4",
+              "她|ta1",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "为什么|wei4 shen2 me5"
+            ],
+            "spoken": "xin1 yi2/dao4/le5/yi3 hou4 , li4 na4/rang4/ta1/zuo4/shen2 me5 ? wei4 shen2 me5 ?",
+            "de": "Was soll Xinyi nach Lenas Worten tun, als sie da ist? Warum?"
+          },
+          "options": [
+            {
+              "id": "h5-cv01-q3a",
+              "zh": "穿上丽娜的外套，因为北京很冷。",
+              "words": [
+                "穿|chuan1",
+                "上|shang4",
+                "丽娜|li4 na4",
+                "的|de5",
+                "外套|wai4 tao4",
+                "因为|yin1 wei4",
+                "北京|bei3 jing1",
+                "很|hen3",
+                "冷|leng3"
+              ],
+              "spoken": "chuan1/shang4/li4 na4/de5/wai4 tao4 , yin1 wei4/bei3 jing1/hen2/leng3 .",
+              "de": "Lenas Jacke anziehen, weil es in Peking kalt ist."
+            },
+            {
+              "id": "h5-cv01-q3b",
+              "zh": "打开箱子，因为丽娜想看看。",
+              "words": [
+                "打开|da3 kai1",
+                "箱子|xiang1 zi5",
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "想|xiang3",
+                "看看|kan4 kan5"
+              ],
+              "spoken": "da3 kai1/xiang1 zi5 , yin1 wei4/li4 na4/xiang3/kan4 kan5 .",
+              "de": "Den Koffer aufmachen, weil Lena hineinsehen will."
+            },
+            {
+              "id": "h5-cv01-q3c",
+              "zh": "再等两个小时，因为海关的人还要检查。",
+              "words": [
+                "再|zai4",
+                "等|deng3",
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "因为|yin1 wei4",
+                "海关|hai3 guan1",
+                "的|de5",
+                "人|ren2",
+                "还|hai2",
+                "要|yao4",
+                "检查|jian3 cha2"
+              ],
+              "spoken": "zai4/deng2/liang3/ge5/xiao3 shi2 , yin1 wei4/hai3 guan1/de5/ren2/hai2/yao4/jian3 cha2 .",
+              "de": "Noch zwei Stunden warten, weil der Zoll noch kontrollieren will."
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    }
+  ]
+}

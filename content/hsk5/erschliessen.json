@@ -1,0 +1,65 @@
+{
+  "level": 5,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-25"
+  },
+  "words": {
+    "运费|yun4 fei4": {
+      "wrong": [
+        "运动|yun4 dong4",
+        "学费|xue2 fei4",
+        "邮寄|you2 ji4"
+      ]
+    },
+    "床单|chuang2 dan1": {
+      "wrong": [
+        "床|chuang2",
+        "菜单|cai4 dan1",
+        "简单|jian3 dan1"
+      ]
+    },
+    "阳台|yang2 tai2": {
+      "wrong": [
+        "太阳|tai4 yang2",
+        "阳光|yang2 guang1",
+        "台|tai2"
+      ]
+    },
+    "海关|hai3 guan1": {
+      "wrong": [
+        "关心|guan1 xin1",
+        "海洋|hai3 yang2",
+        "关系|guan1 xi4"
+      ]
+    },
+    "时差|shi2 cha1": {
+      "wrong": [
+        "时间|shi2 jian1",
+        "差不多|cha4 bu5 duo1",
+        "小时|xiao3 shi2"
+      ]
+    },
+    "一路顺风|yi2 lu4 shun4 feng1": {
+      "wrong": [
+        "顺利|shun4 li4",
+        "风景|feng1 jing3",
+        "路口|lu4 kou3"
+      ]
+    },
+    "行程|xing2 cheng2": {
+      "wrong": [
+        "课程|ke4 cheng2",
+        "旅行|lv3 xing2",
+        "自行车|zi4 xing2 che1"
+      ]
+    },
+    "往返|wang3 fan3": {
+      "wrong": [
+        "前往|qian2 wang3",
+        "往|wang3",
+        "返回|fan3 hui2"
+      ]
+    }
+  }
+}

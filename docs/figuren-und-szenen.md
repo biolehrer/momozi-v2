@@ -578,3 +578,15 @@ Was die HSK-4-Texte über die Figuren festlegen:
 - Opa versteht den Dialekt seines Dorfs nach sechzig Jahren nur noch zur Hälfte und lacht, wenn die anderen reden; er hat dem Dorf erzählt, Lena spreche besser Chinesisch als sein Enkel.
 - Auf der Fahrt ins Dorf fand Opa ohne Netz den Weg; Handy-Taxis kann er nicht rufen.
 - Bei Xinyis Videoanruf zum Achtzigsten fror das Bild beim Geburtstagslied ein. Haoran fährt nächstes Jahr wieder mit („来了就是孙子“) und lädt Xinyi im Januar zum Essen ein (Wette aus dem ersten Podcast).
+
+### HSK 5
+
+Gleiche Regeln wie bei HSK 4. HSK 5 erzählt Lenas viertes Jahr in Peking, von Januar bis Dezember, in 32 Rollen und zwei Teilen (Teil 1: Januar bis Juni, Teil 2: Juli bis Dezember).
+
+Was die HSK-5-Lektionen über die Figuren festlegen:
+
+- Rolle 1 (Januar): Neujahr verbringt Lena allein im Nebel zu Hause; Haoran schläft bis zum Abend. Xinyi ist noch bei Lenas Familie in Hamburg (im Winter sieben Stunden hinter Peking) und macht den Neujahrs-Podcast um zwölf Uhr Pekinger Zeit, um fünf Uhr früh in Hamburg; sie vermisst die Jiaozi, ihre Eltern, ihre Freunde und sogar Haorans Singen.
+- Lenas Mutter schickt ein Paket mit Schokolade und einem Brief; die Versandkosten sind höher als der Inhalt. Lena richtet Xinyis Zimmer wieder her (es war seit September ihr Lernzimmer), mit neuer Bettwäsche.
+- Xinyis Nachtflug landet um elf Uhr abends mit einer halben Stunde Verspätung; in Frankfurt hatte sie drei Stunden Aufenthalt. Lena und Haoran holen sie ab und warten fast zwei Stunden. Lenas Mutter hatte zwei Stück Fleisch in Xinyis Koffer gelegt; der Zoll behält eines (Fleisch darf man nicht nach China mitbringen), das andere hat Xinyi im Flugzeug gegessen.
+- Zum Willkommensessen im Restaurant laden Xinyis Eltern alle ein (Kultur-Karte „Ein Essen zur Heimkehr“); es gibt zuerst Nudeln. Xinyi bringt Schokolade und Tee für ihre Eltern mit, einen Fußball für ihren Bruder, einen Brief von Lenas Mutter für Lena und warme Hausschuhe für Haoran, der sich im Winter zu Hause oft erkältet. Wegen der Zeitverschiebung schläft sie beim Erzählen am Tisch ein; ihre Mutter legt ihr die Jacke über.
+- Xinyi besucht zum Frühlingsfest Opa und Oma und will im Frühling mit ihren Eltern in Opas Heimatdorf fahren.
