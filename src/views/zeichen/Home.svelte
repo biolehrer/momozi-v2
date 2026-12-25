@@ -296,10 +296,11 @@
     background: var(--good);
   }
   .firm {
-    background: color-mix(in oklab, var(--good) 66%, var(--surface));
+    background: color-mix(in oklab, var(--good) 50%, var(--surface));
   }
+  /* am Lernen hellblau: zwei Grüntöne nebeneinander reichen, ein dritter ließ sich kaum unterscheiden */
   .learning {
-    background: color-mix(in oklab, var(--good) 34%, var(--surface));
+    background: color-mix(in oklab, var(--tone3) 32%, var(--surface));
   }
   .fresh {
     background: var(--surface-2);
