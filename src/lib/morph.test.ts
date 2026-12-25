@@ -278,3 +278,17 @@ describe('inertia und stretchShape (Tropfen)', () => {
     expect(stretchShape(f, 0)).toBe(f)
   })
 })
+
+describe('morphBands', () => {
+  it('starke Geräte: 32 Bänder, kleine Fenster weniger', async () => {
+    const { morphBands } = await import('./morph')
+    expect(morphBands(600, 8, 8)).toBe(32)
+    expect(morphBands(120, 8, 8)).toBe(10)
+    expect(morphBands(40, 8, 8)).toBe(8)
+  })
+  it('schwache Geräte: höchstens 16', async () => {
+    const { morphBands } = await import('./morph')
+    expect(morphBands(600, 4, 8)).toBe(16)
+    expect(morphBands(600, 8, 3)).toBe(16)
+  })
+})

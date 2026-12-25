@@ -13,6 +13,9 @@ export const IN_DELAY = 120
 /** so lange nach ihrem Start steht die neue Aufgabe fast (ruhige Feder bei rund 90 %): dann erst Ton und Strichfolge */
 export const SETTLE_MS = 220
 
+/** so lange (ms) blenden die Knöpfe unten von der alten zur neuen Aufgabe über (sie gleiten nicht mit) */
+export const DOCK_FADE_MS = 180
+
 /** so weit (px) gleiten die Aufgaben: die halbe Breite, höchstens 240 px */
 export function slideDistance(width: number): number {
   return Math.round(Math.min(width / 2, 240))
@@ -35,13 +38,16 @@ function animateAll(els: HTMLElement[], frames: Keyframe[], opts: KeyframeAnimat
 
 /** neue Aufgabe: von rechts herein (ruhige Feder) */
 export function taskIn(node: HTMLElement): TransitionConfig {
-  // die Knöpfe unten kommen mit herein (nur ihr Inhalt: Die Leiste selbst ist fest am Bildschirm); stünden sie schon,
-  // sähe die gehende Rückmeldung aus wie das oberste Blatt eines Stapels
-  const els = [...movers(node), ...node.querySelectorAll<HTMLElement>('.dock-inner')]
+  // die Knöpfe unten (.dock-inner) bleiben, wo der Daumen wartet, und blenden nur über: Ein zweiter schneller Tipp
+  // trifft so die neue Taste und nie ins Leere
+  const els = movers(node)
+  const docks = [...node.querySelectorAll<HTMLElement>('.dock-inner')]
   if (still()) {
-    animateAll(els, [{ opacity: 0 }, { opacity: 1 }], { duration: FADE_MS })
+    animateAll([...els, ...docks], [{ opacity: 0 }, { opacity: 1 }], { duration: FADE_MS })
     return { duration: FADE_MS }
   }
+  animateAll(docks, [{ opacity: 0 }, { opacity: 1 }], { duration: DOCK_FADE_MS, delay: IN_DELAY, easing: 'ease-out' })
+  setTimeout(() => docks.forEach((el) => el.getAnimations().forEach((a) => a.cancel())), IN_DELAY + DOCK_FADE_MS + 20)
   const d = slideDistance(node.offsetWidth)
   // Ton und Strichfolge der neuen Aufgabe warten, bis sie fast steht (lib/page-motion.ts, settled)
   holdFor(IN_DELAY + SETTLE_MS)

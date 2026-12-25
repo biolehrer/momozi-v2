@@ -13,6 +13,8 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { EXIT_MS, enter, leave, still } from '../lib/motion'
   import { OUT_EASE, slideDistance } from '../lib/lesson/task-slide'
+  /** so schnell (ms) blendet „Weiter“ beim Gehen aus */
+  const DOCK_OUT_MS = 120
 
   let {
     tone,
@@ -50,11 +52,18 @@
     if (still()) return leave(node)
     const el = node as HTMLElement
     // `translate` statt `transform`: so bleibt eine Lage aus dem Stil (etwa die Mitte) unberührt
-    el.animate([{ translate: '0 0', opacity: 1 }, { translate: `${-slideDistance(el.offsetWidth)}px 0`, opacity: 0 }], {
+    const d = slideDistance(el.offsetWidth)
+    el.animate([{ translate: '0 0', opacity: 1 }, { translate: `${-d}px 0`, opacity: 0 }], {
       duration: EXIT_MS,
       easing: OUT_EASE,
       fill: 'forwards',
     })
+    // die Taste „Weiter“ bleibt am Platz (Gegenbewegung mit derselben Kurve) und blendet rasch aus; an ihrer Stelle
+    // blendet die Taste der neuen Aufgabe ein (lib/lesson/task-slide.ts)
+    for (const b of el.querySelectorAll<HTMLElement>('.fb-inner > .btn')) {
+      b.animate([{ translate: '0 0' }, { translate: `${d}px 0` }], { duration: EXIT_MS, easing: OUT_EASE, fill: 'forwards' })
+      b.animate([{ opacity: 1 }, { opacity: 0 }], { duration: DOCK_OUT_MS, easing: 'ease-in', fill: 'forwards' })
+    }
     return { duration: EXIT_MS }
   }
 </script>
