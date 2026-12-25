@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Lizenz-frei%2C_nicht_kommerziell-4c9a6a" alt="Lizenz: frei, nicht kommerziell">
 </p>
 
-![Vier Bildschirme der App: der Lernpfad mit Momo, das neue Wort 你好 nǐhǎo, eine Übung mit der Rückmeldung „Richtig!“ und die Auswahl der Stufen HSK 1 bis 4](docs/bilder/screenshots.png)
+![Momozì 2 auf iPad und iPhone: links der Lernpfad mit Seitenleiste, rechts das neue Wort 你好](docs/bilder/geraete.png)
 
 Momozì 2 führt deutsche Muttersprachler Schritt für Schritt durch die HSK-Stufen: Wörter, Grammatik, Sätze, Hören und Sprechen, alles direkt Deutsch ↔ Chinesisch erklärt und geprüft, bevor es in die App kommt. Sie läuft als installierbare Web-App auch offline, ohne Konto und ohne Werbung. Sie ist der Nachfolger von [Momozì](https://github.com/biolehrer/momozi), dessen Zeichentraining unter „Zeichen üben“ weiterlebt.
 
@@ -27,8 +27,44 @@ Momozì 2 führt deutsche Muttersprachler Schritt für Schritt durch die HSK-Stu
 - **Üben:** Zeichen mit Strichfolge schreiben und mit FSRS wiederholen, eigene Decks (auch als Link teilbar), Wortsuche; kurze Pfade durch Pinyin und Töne mit Silbentabelle; Grammatik nachschlagen und üben.
 - **Sprechen:** Ton und grober Laut werden direkt auf dem Gerät geprüft, ohne KI und ohne Netz.
 - **Aussprache:** eine einheitliche KI-Stimme, wahlweise Frau oder Mann, aus einer eigenen Audiodatenbank.
-- **Lernstand:** bleibt im Browser und bei Updates erhalten; auf Wunsch als Datei oder über einen kleinen, Ende-zu-Ende-verschlüsselten Dienst zwischen eigenen Geräten abgeglichen.
 - **Momo,** ein kleiner Roter Panda, erklärt Neues, wenn es zum ersten Mal drankommt.
+
+## Streng nach HSK
+
+<img src="docs/bilder/lehrplan.png" align="right" width="230" alt="Der Lehrplan in der App: HSK 1 mit 8 Einheiten, 37 Lektionen und 345 neuen Wörtern">
+
+Momozì 2 folgt der neuen HSK-Prüfung, nicht einem eigenen Lehrbuch:
+
+- **Wortschatz:** die offiziellen HSK-Wortlisten, Stufe für Stufe. Jedes Wort wird genau einmal eingeführt, und Sätze verwenden nur Wörter, die man schon gelernt hat. Eine automatische Prüfung stellt das bei jeder Änderung sicher.
+- **Grammatik:** Jeder Grammatikpunkt ist einem Punkt im offiziellen HSK-Lehrplan 2025 zugeordnet und auf Deutsch erklärt.
+- **Zeichen schreiben:** richtet sich nach dem offiziellen Verzeichnis der Zeichen, die man von Hand schreiben können soll.
+- **Abschlusstest:** am Ende jeder Stufe, aufgebaut wie die echte Prüfung nach dem Musterheft für die neue HSK: dieselben Aufgabenformen, dieselbe Reihenfolge, mit Zeitdruck. Er fragt nur, was bis dahin gelernt ist.
+- **Lehrplan in der App:** Unter Optionen → Lehrplan steht, was in welcher Einheit und Lektion drankommt, mit Ziel, Szene, neuen Wörtern und Grammatik.
+
+<br clear="right">
+
+## Auf allen Geräten, ohne Konto
+
+<img src="docs/bilder/sync.png" align="right" width="230" alt="Die Seite Backup und Sync: Sync-Kette starten oder per QR-Code beitreten, Lernstand als Datei sichern">
+
+Momozì 2 läuft auf Handy, Tablet und Computer. Auf dem iPad und anderen großen Bildschirmen bekommt die App eine eigene Ansicht mit Seitenleiste.
+
+- **Sync per QR-Code:** Auf dem ersten Gerät eine Sync-Kette starten, die anderen scannen den Code. Danach gleicht sich der Lernstand von selbst ab, beim Öffnen der App und nach jeder Runde.
+- **Ende-zu-Ende verschlüsselt:** Der Lernstand wird auf dem Gerät verschlüsselt, bevor er es verlässt. Den Schlüssel kennen nur die gekoppelten Geräte, ein Konto gibt es nicht.
+- **Offline:** Ohne Netz lernt man normal weiter, abgeglichen wird beim nächsten Mal.
+- **Als Datei:** Der Lernstand lässt sich auch exportieren und importieren; dabei werden beide Stände zusammengeführt.
+
+<br clear="right">
+
+## In Bewegung
+
+![Animation auf dem iPad: Das Fenster der HSK-Stufen wächst aus seinem Knopf und läuft beim Schließen in ihn zurück, ebenso die Übersicht aller Rollen aus dem Titel. Die Markierung in der Seitenleiste fließt als Tropfen von „Lernen“ zu „Üben“ und zurück, die Seiten fahren mit.](docs/bilder/animationen.gif)
+
+Fenster wachsen aus dem Knopf, der sie öffnet, laufen beim Schließen in ihn zurück und lassen sich mit dem Finger wegziehen. Die Markierung in Menü- und Seitenleiste fließt als Tropfen zum nächsten Reiter, und die Seiten fahren mit: am Handy seitlich, auf dem iPad nach oben und unten. Alles bewegt sich mit Federn statt starrer Kurven; wer im System „Bewegung reduzieren“ eingeschaltet hat, bekommt ruhige Übergänge.
+
+## Screenshots
+
+![Vier Bildschirme der App: der Lernpfad mit Momo, das neue Wort 你好 nǐhǎo, eine Übung mit der Rückmeldung „Richtig!“ und die Auswahl der Stufen HSK 1 bis 4](docs/bilder/screenshots.png)
 
 ## Installieren
 
