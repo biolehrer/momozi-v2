@@ -32,7 +32,7 @@
     type TextSize,
   } from '../lib/text-size'
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
-  import { leanShift, liquid, overrun, pickIndex, shapeOf, wallShift } from '../lib/liquid'
+  import { STALL_MS, leanShift, liquid, overrun, pickIndex, shapeOf, wallShift } from '../lib/liquid'
   import { shockWave } from '../lib/shock'
   import { FIRM } from '../lib/glide'
   import { still } from '../lib/motion'
@@ -90,6 +90,11 @@
     const t0 = performance.now()
     gliding = true
     return new Promise((done) => {
+      // kommen keine Bilder (Stromsparen, App im Hintergrund), steht die Schrift trotzdem gleich auf der neuen Stufe
+      const guard = setTimeout(() => {
+        cancelAnimationFrame(rootRaf)
+        step(t0 + ROOT_MS)
+      }, ROOT_MS + STALL_MS)
       const step = (now: number) => {
         const t = Math.min(1, (now - t0) / ROOT_MS)
         // weich an- und auslaufen (wie ease-in-out), ohne Überschwingen: Text, der wabbelt, liest sich schlecht
@@ -100,6 +105,7 @@
         keep()
         if (t < 1) rootRaf = requestAnimationFrame(step)
         else {
+          clearTimeout(guard)
           gliding = false
           done()
         }

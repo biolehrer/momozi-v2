@@ -1747,7 +1747,7 @@
       {#if skipped.length}
         <p class="jump-skip">
           Du überspringst {skippedCount} aus {skippedText}. Sie bleiben offen,
-          du kannst sie jederzeit nachholen.
+          du kannst sie jederzeit nachholen. Ihre Wörter fragt „Wiederholen“ nach und nach ab.
         </p>
         <button class="choice main" onclick={() => placement(u)}>
           <span class="choice-title">Einstufungstest machen</span>
@@ -2784,8 +2784,12 @@
       0 0 7px var(--paper);
     text-align: center;
     cursor: pointer;
-    overflow-wrap: break-word;
+    /* Zeilen nur an Wortgrenzen oder Trennstellen; ein Wort ohne Trennstelle macht die Beschriftung etwas breiter,
+       statt vor „!“ oder „?“ zu brechen (das Satzzeichen stünde sonst allein in der Zeile). Sie bleibt mittig unter
+       der Station (translate). */
+    min-width: min-content;
     hyphens: auto;
+    text-wrap: balance;
     -webkit-tap-highlight-color: transparent;
   }
   .lb.locked {

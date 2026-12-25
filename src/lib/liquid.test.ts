@@ -217,6 +217,26 @@ describe('vorausgerechneter Weg', () => {
     // am Finger wird nichts vorausgerechnet
     expect(plays.filter((p) => p)).toHaveLength(1)
   })
+
+  it('kommt kein Bild mehr, steht er nach STALL_MS am Ziel', async () => {
+    const { STALL_MS } = await import('./liquid')
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] })
+    try {
+      const { drop, shown, plays, run } = setup(1000 / 30)
+      drop.set({ x: 0, w: 60, lo: 0, hi: 200 }, true)
+      drop.set({ x: 200, w: 60 })
+      run(100)
+      // ab jetzt keine Bilder mehr (der Browser drosselt ganz)
+      vi.advanceTimersByTime(STALL_MS + 10)
+      const last = shown.at(-1)!
+      expect(last[1]).toBe(false)
+      expect(last[0].x).toBe(200)
+      expect(last[0].lift).toBe(0)
+      expect(plays.at(-1)).toBeNull()
+    } finally {
+      vi.useRealTimers()
+    }
+  })
 })
 
 describe('Lupe und Leiste', () => {

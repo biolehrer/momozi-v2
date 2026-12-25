@@ -847,6 +847,11 @@ h2 {
 .segmented button {
   flex: 1;
   min-height: 44px;
+  /* Luft zum Rand der Markierung; ein langer Knopf („Automatisch“) wird dafür breiter als die anderen. Ab „Größer“
+     wächst die Schrift hier nicht mehr mit, sonst passten drei Möglichkeiten am kleinen Handy nicht in die Zeile. */
+  padding: 4px 8px;
+  line-height: 1.2;
+  font-size: min(1rem, 19px);
   border: none;
   border-radius: 10px;
   background: transparent;

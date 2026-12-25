@@ -457,7 +457,7 @@ Ab HSK 3 bestehen viele neue Wörter nur aus Zeichen, die man schon kennt (病 a
 ```
 
 - `words`: Wortschlüssel → Aufgabe. Nur neue Wörter der Stufe aus mehreren Zeichen, bei denen jedes Zeichen schon in einem früheren Wort mit seiner Bedeutung vorkam (nicht nur in Namen oder Lautschreibungen wie 沙发) und sich das Wort daraus wirklich erschließen lässt.
-- `wrong`: genau drei andere Wörter (HSK-Listen oder Zusatzwörter ohne Namen), deren erste Bedeutung als falsche Antwort dasteht. Mindestens eins teilt ein Zeichen mit dem Wort, damit man auf die Zeichen schauen muss (病人: 家人, 工人, 看病). Keins mit gleicher Bedeutung, keins, das dieselbe Lektion erst danach vorstellt, keine Bedeutung, die ebenso gut aus den Zeichen folgen könnte.
+- `wrong`: genau drei andere Wörter (HSK-Listen oder Zusatzwörter ohne Namen), deren erste Bedeutung als falsche Antwort dasteht. Mindestens eins teilt ein Zeichen mit dem Wort, damit man auf die Zeichen schauen muss (病人: 家人, 工人, 看病); wo es passende Wörter gibt, alle drei, denn ein Ablenker ohne gemeinsames Zeichen lässt sich ohne Nachdenken streichen. Keins mit gleicher Bedeutung, keins, das dieselbe Lektion erst danach vorstellt, keine Bedeutung, die ebenso gut aus den Zeichen folgen könnte.
 - `de` (wahlweise): die Bedeutung als Antwort, wenn nicht die erste der Wortliste die ist, die sich aus den Zeichen ergibt (可爱 „liebenswert; süß“). Nur Bedeutungen aus der Wortliste.
 - `npm run check:content` prüft all das außer der letzten Bedingung von `wrong` (`scripts/content/infer-rules.ts`); ob sich ein Wort erschließen lässt, prüft der Mensch.
 
