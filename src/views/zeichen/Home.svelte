@@ -1,7 +1,7 @@
 <script lang="ts">
   // Reiter „Schreiben“ (#/zeichen). Beim ersten Öffnen erklärt Momo kurz, was man hier tut. Eine Karte mit dem Lernstand der gewählten Quelle: oben die Aufklapp-Auswahl
   // (Zeichen aus den Lektionen oder Meine Decks, lib/zeichen/settings.ts), dann wie viele Wörter gelernt sind,
-  // aufgeteilt in sicher, am Lernen und noch neu, was heute fällig ist und welche Zeichen als Nächstes kommen. Ab HSK 2 darunter die Zeile
+  // aufgeteilt in sicher, gefestigt, am Lernen und noch neu, was heute fällig ist und welche Zeichen als Nächstes kommen. Ab HSK 2 darunter die Zeile
   // „Bausteine“ (Bausteine.svelte), der einzige Weg dorthin. Unten „Üben starten“ (oder eine offene Runde fortsetzen) und darüber klein „Frei zeichnen“. Die Zahlen rechnet
   // lib/zeichen/plan.ts.
   import Hanzi from '../../components/Hanzi.svelte'
@@ -71,7 +71,7 @@
         ].filter((p) => p.n > 0)
       : [],
   )
-  const learning = $derived(ov ? ov.learned - ov.secure : 0)
+  const learning = $derived(ov ? ov.learned - ov.secure - ov.firm : 0)
   const fresh = $derived(ov ? ov.total - ov.learned : 0)
 
   function count(n: number) {
@@ -112,15 +112,19 @@
       </div>
 
       {#if ov}
-        <!-- ein Ganzes in drei Teilen (sicher, am Lernen, noch neu), eine Farbe von dunkel nach hell -->
-        <div class="split" role="img" aria-label="{ov.secure} sicher, {learning} am Lernen, {fresh} noch neu">
+        <!-- ein Ganzes in vier Teilen (sicher, gefestigt, am Lernen, noch neu), eine Farbe von dunkel nach hell -->
+        <div class="split" role="img" aria-label="{ov.secure} sicher, {ov.firm} gefestigt, {learning} am Lernen, {fresh} noch neu">
           {#if ov.secure}<span class="part secure" style:flex-grow={ov.secure}></span>{/if}
+          {#if ov.firm}<span class="part firm" style:flex-grow={ov.firm}></span>{/if}
           {#if learning}<span class="part learning" style:flex-grow={learning}></span>{/if}
           {#if fresh}<span class="part fresh" style:flex-grow={fresh}></span>{/if}
         </div>
         <ul class="legend small">
           <li title="Jede Abfrage sitzt, die nächste kommt frühestens in drei Wochen">
             <span class="sw secure"></span><strong>{ov.secure}</strong> sicher
+          </li>
+          <li title="Jede Abfrage sitzt schon mindestens eine Woche">
+            <span class="sw firm"></span><strong>{ov.firm}</strong> gefestigt
           </li>
           <li><span class="sw learning"></span><strong>{learning}</strong> am Lernen</li>
           <li><span class="sw fresh"></span><strong>{fresh}</strong> noch neu</li>
@@ -276,7 +280,7 @@
     line-height: 1.25;
   }
 
-  /* sicher · am Lernen · noch neu: dünner geteilter Balken, 2px Fuge zwischen den Teilen */
+  /* sicher · gefestigt · am Lernen · noch neu: dünner geteilter Balken, 2px Fuge zwischen den Teilen */
   .split {
     display: flex;
     gap: 2px;
@@ -291,8 +295,11 @@
   .secure {
     background: var(--good);
   }
+  .firm {
+    background: color-mix(in oklab, var(--good) 66%, var(--surface));
+  }
   .learning {
-    background: color-mix(in oklab, var(--good) 42%, var(--surface));
+    background: color-mix(in oklab, var(--good) 34%, var(--surface));
   }
   .fresh {
     background: var(--surface-2);
