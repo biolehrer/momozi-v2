@@ -472,7 +472,7 @@ function restaurant(cx: number, y: number, w: number, h: number): { body: string
 
 /** Bäume am Rand einer Rolle: links und rechts je einer, verschieden hoch */
 /** Fensterreihen in einem Kasten (Sockel, Lager, Halle): kleine Fenster im Raster, Größe nach der Bildhöhe H */
-function windowRows(x: number, top: number, w: number, h: number, H: number): string {
+export function windowRows(x: number, top: number, w: number, h: number, H: number): string {
   let win = ''
   const fh = H * 0.03
   const cw = H * 0.036
@@ -483,10 +483,10 @@ function windowRows(x: number, top: number, w: number, h: number, H: number): st
 }
 
 /** Sammeltopf für eine Häuserreihe: alles in wenigen Pfaden, gezeichnet mit `drawTown` */
-type Town = { body: string; win: string; lit: string; trim: string; roof: string; red: string; leaf: string }
-const newTown = (): Town => ({ body: '', win: '', lit: '', trim: '', roof: '', red: '', leaf: '' })
+export type Town = { body: string; win: string; lit: string; trim: string; roof: string; red: string; leaf: string }
+export const newTown = (): Town => ({ body: '', win: '', lit: '', trim: '', roof: '', red: '', leaf: '' })
 
-function drawTown(c: Ctx, t: Town, cls: InkClass = 'arch-far') {
+export function drawTown(c: Ctx, t: Town, cls: InkClass = 'arch-far') {
   add(c.out, cls, t.body)
   add(c.out, 'wall', t.win)
   add(c.out, 'glow', t.lit)
@@ -496,13 +496,13 @@ function drawTown(c: Ctx, t: Town, cls: InkClass = 'arch-far') {
 }
 
 /** Fensterbilder: kleines Raster, hohe schmale Fenster, Paare, Bänder, Rundbögen, Balkonplatten, Treppenhaus, Ladeluken */
-type FacadeStyle = 'raster' | 'hoch' | 'paar' | 'band' | 'bogen' | 'balkon' | 'treppe' | 'luke'
+export type FacadeStyle = 'raster' | 'hoch' | 'paar' | 'band' | 'bogen' | 'balkon' | 'treppe' | 'luke'
 
 /**
  * Fenster einer Fassade, damit Nachbarhäuser sich nicht gleichen: Stockwerkhöhe und Achsabstand schwanken je Haus, das
  * Fensterbild wechselt mit `style`, und manchmal ist ein ganzes Stockwerk erleuchtet statt einzelner Fenster
  */
-function facade(t: Town, x: number, top: number, w: number, h: number, H: number, r: () => number, style: FacadeStyle, light = 0.08) {
+export function facade(t: Town, x: number, top: number, w: number, h: number, H: number, r: () => number, style: FacadeStyle, light = 0.08) {
   const fh = H * (0.028 + r() * 0.012)
   const cw = H * (style === 'paar' ? 0.06 + r() * 0.02 : 0.03 + r() * 0.02)
   const cols = Math.max(1, Math.floor((w - H * 0.01) / cw))
@@ -551,9 +551,9 @@ function facade(t: Town, x: number, top: number, w: number, h: number, H: number
 }
 
 /** Dachabschlüsse: flach mit Brüstung, Aufzugshaus und Tank, flaches Ziegeldach, großes geschwungenes Dach, Staffelgeschoss, Schild, Pultdach, Stufengiebel, Spitzgiebel, Türmchen */
-type TopKind = 'flach' | 'haus' | 'ziegel' | 'schwung' | 'staffel' | 'schild' | 'pult' | 'stufen' | 'giebel' | 'turm'
+export type TopKind = 'flach' | 'haus' | 'ziegel' | 'schwung' | 'staffel' | 'schild' | 'pult' | 'stufen' | 'giebel' | 'turm'
 
-function roofTop(t: Town, x: number, top: number, w: number, H: number, r: () => number, kind: TopKind) {
+export function roofTop(t: Town, x: number, top: number, w: number, H: number, r: () => number, kind: TopKind) {
   const e = H * 0.006
   if (kind === 'flach') t.roof += rect(x - e * 0.5, top - e, w + e, e)
   else if (kind === 'haus') {
@@ -597,7 +597,7 @@ function roofTop(t: Town, x: number, top: number, w: number, H: number, r: () =>
 }
 
 /** Ein Haus der Reihe: Körper, Fenster nach `style`, Dach nach `top`, unten auf Wunsch ein Ladengeschoss mit Markisen */
-function house(t: Town, x: number, y: number, w: number, h: number, H: number, r: () => number, style: FacadeStyle, top: TopKind, shop = false, light = 0.08) {
+export function house(t: Town, x: number, y: number, w: number, h: number, H: number, r: () => number, style: FacadeStyle, top: TopKind, shop = false, light = 0.08) {
   t.body += rect(x, y - h, w, h)
   const sh = shop ? H * 0.04 : 0
   facade(t, x, y - h, w, h - sh, H, r, style, light)
@@ -610,9 +610,9 @@ function house(t: Town, x: number, y: number, w: number, h: number, H: number, r
 }
 
 /** zufällig aus einer Liste wählen */
-const pick = <T,>(r: () => number, xs: readonly T[]): T => xs[Math.floor(r() * xs.length) % xs.length]
+export const pick = <T,>(r: () => number, xs: readonly T[]): T => xs[Math.floor(r() * xs.length) % xs.length]
 
-function edgeTrees(c: Ctx, kind: (x: number, h: number, d: number) => void) {
+export function edgeTrees(c: Ctx, kind: (x: number, h: number, d: number) => void) {
   kind(10, c.H * 0.55, 1)
   kind(c.W - 22, c.H * 0.5, -1)
 }
