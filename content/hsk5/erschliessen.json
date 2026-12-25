@@ -137,6 +137,83 @@
         "交通|jiao1 tong1",
         "提醒|ti2 xing3"
       ]
+    },
+    "西装|xi1 zhuang1": {
+      "wrong": [
+        "西方|xi1 fang1",
+        "外套|wai4 tao4",
+        "衣服|yi1 fu5"
+      ]
+    },
+    "手套|shou3 tao4": {
+      "wrong": [
+        "手表|shou3 biao3",
+        "外套|wai4 tao4",
+        "手机|shou3 ji1"
+      ]
+    },
+    "围巾|wei2 jin1": {
+      "wrong": [
+        "毛巾|mao2 jin1",
+        "周围|zhou1 wei2",
+        "纸巾|zhi3 jin1"
+      ]
+    },
+    "低头|di1 tou2": {
+      "wrong": [
+        "抬头|tai2 tou2",
+        "点头|dian3 tou2",
+        "降低|jiang4 di1"
+      ]
+    },
+    "目光|mu4 guang1": {
+      "wrong": [
+        "阳光|yang2 guang1",
+        "节目|jie2 mu4",
+        "目的|mu4 di4"
+      ]
+    },
+    "脸色|lian3 se4": {
+      "wrong": [
+        "颜色|yan2 se4",
+        "景色|jing3 se4",
+        "心情|xin1 qing2"
+      ]
+    },
+    "请教|qing3 jiao4": {
+      "wrong": [
+        "请问|qing3 wen4",
+        "教育|jiao4 yu4",
+        "请客|qing3 ke4"
+      ]
+    },
+    "话题|hua4 ti2": {
+      "wrong": [
+        "问题|wen4 ti2",
+        "对话|dui4 hua4",
+        "笑话|xiao4 hua5"
+      ]
+    },
+    "本人|ben3 ren2": {
+      "wrong": [
+        "别人|bie2 ren2",
+        "课本|ke4 ben3",
+        "名人|ming2 ren2"
+      ]
+    },
+    "儿女|er2 nv3": {
+      "wrong": [
+        "女儿|nv3 er2",
+        "儿子|er2 zi5",
+        "女士|nv3 shi4"
+      ]
+    },
+    "难得|nan2 de2": {
+      "wrong": [
+        "难过|nan2 guo4",
+        "值得|zhi2 de2",
+        "难看|nan2 kan4"
+      ]
     }
   }
 }

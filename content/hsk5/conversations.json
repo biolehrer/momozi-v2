@@ -2178,6 +2178,1036 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-cv03",
+      "title": "Tante oder Oma?",
+      "scene": "Am Abend vor dem Besuch bei Haorans Familie übt Xiaoyu mit Lena und Xinyi die Anreden.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv03-01",
+          "who": "xiaoyu",
+          "zh": "这个星期六我要去浩然家，第一次见他的父母。我真的很紧张。",
+          "words": [
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我|wo3",
+            "要|yao4",
+            "去|qu4",
+            "浩然|hao4 ran2",
+            "家|jia1",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "见|jian4",
+            "他|ta1",
+            "的|de5",
+            "父母|fu4 mu3",
+            "我|wo3",
+            "真|zhen1",
+            "的|de5",
+            "很|hen3",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "zhe4 ge5/xing1 qi1/liu4/wo3/yao4/qu4/hao4 ran2/jia1 , di4/yi1/ci4/jian4/ta1/de5/fu4 mu3 . wo3/zhen1/de5/hen2/jin3 zhang1 .",
+          "de": "Diesen Samstag gehe ich zu Haoran nach Hause und lerne zum ersten Mal seine Eltern kennen. Ich bin wirklich nervös.",
+          "lit": "Diesen Samstag gehe ich zu Haoran nach Hause und sehe zum ersten Mal seine Eltern. Ich bin wirklich sehr nervös."
+        },
+        {
+          "id": "h5-cv03-02",
+          "who": "xinyi",
+          "zh": "别紧张。第一次见面，叫他们“叔叔”“阿姨”就行了。",
+          "words": [
+            "别|bie2",
+            "紧张|jin3 zhang1",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "见面|jian4 mian4",
+            "叫|jiao4",
+            "他们|ta1 men5",
+            "叔叔|shu1 shu5",
+            "阿姨|a1 yi2",
+            "就|jiu4",
+            "行|xing2",
+            "了|le5"
+          ],
+          "spoken": "bie2/jin3 zhang1 . di4/yi1/ci4/jian4 mian4 , jiao4/ta1 men5/shu1 shu5/a1 yi2/jiu4/xing2/le5 .",
+          "de": "Keine Sorge. Beim ersten Treffen sagst du einfach „Onkel“ und „Tante“ zu ihnen.",
+          "lit": "Sei nicht nervös. Beim ersten Treffen reicht es, sie „Onkel“ und „Tante“ zu nennen."
+        },
+        {
+          "id": "h5-cv03-03",
+          "who": "lena",
+          "zh": "浩然的姥姥、姥爷也跟他们住在一起，你也要跟老人打招呼。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "姥姥|lao3 lao5",
+            "姥爷|lao3 ye5",
+            "也|ye3",
+            "跟|gen1",
+            "他们|ta1 men5",
+            "住|zhu4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "你|ni3",
+            "也|ye3",
+            "要|yao4",
+            "跟|gen1",
+            "老人|lao3 ren2",
+            "打招呼|da3 zhao1 hu5"
+          ],
+          "spoken": "hao4 ran2/de5/lao3 lao5 , lao3 ye5/ye3/gen1/ta1 men5/zhu4/zai4/yi4 qi3 , ni2/ye3/yao4/gen1/lao3 ren2/da3 zhao1 hu5 .",
+          "de": "Haorans Oma und Opa wohnen auch bei ihnen, die alten Leute musst du auch begrüßen.",
+          "lit": "Haorans Großmutter und Großvater mütterlicherseits wohnen auch mit ihnen zusammen, du musst auch die alten Leute grüßen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然的姥姥、姥爷住在德国，你不用去看他们。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "姥姥|lao3 lao5",
+                  "姥爷|lao3 ye5",
+                  "住|zhu4",
+                  "在|zai4",
+                  "德国|de2 guo2",
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "去|qu4",
+                  "看|kan4",
+                  "他们|ta1 men5"
+                ],
+                "spoken": "hao4 ran2/de5/lao3 lao5 , lao3 ye5/zhu4/zai4/de2 guo2 , ni3/bu2 yong4/qu4/kan4/ta1 men5 .",
+                "de": "Haorans Großeltern wohnen in Deutschland, du musst sie nicht besuchen.",
+                "why": "Haorans Großeltern wohnen mit den Eltern in Peking."
+              },
+              {
+                "zh": "那你就叫他们“大妈”“大爷”吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "叫|jiao4",
+                  "他们|ta1 men5",
+                  "大妈|da4 ma1",
+                  "大爷|da4 ye5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/jiu4/jiao4/ta1 men5/da4 ma1/da4 ye5/ba5 .",
+                "de": "Dann sag doch „Tante“ und „Onkel“ zu ihnen.",
+                "why": "Xinyi meint die Eltern, und für sie passen 叔叔 und 阿姨; 大妈 und 大爷 sagt man zu Nachbarn und Fremden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv03-04",
+          "who": "xiaoyu",
+          "zh": "对，他们年纪都很大了，姥姥七十八，姥爷八十二。那我叫他们什么？",
+          "words": [
+            "对|dui4",
+            "他们|ta1 men5",
+            "年纪|nian2 ji4",
+            "都|dou1",
+            "很|hen3",
+            "大|da4",
+            "了|le5",
+            "姥姥|lao3 lao5",
+            "七|qi1",
+            "十|shi2",
+            "八|ba1",
+            "姥爷|lao3 ye5",
+            "八|ba1",
+            "十|shi2",
+            "二|er4",
+            "那|na4",
+            "我|wo3",
+            "叫|jiao4",
+            "他们|ta1 men5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "dui4 , ta1 men5/nian2 ji4/dou1/hen3/da4/le5 , lao3 lao5/qi1/shi2/ba1 , lao3 ye5/ba1/shi2/er4 . na4/wo3/jiao4/ta1 men5/shen2 me5 ?",
+          "de": "Stimmt, die beiden sind schon alt, die Oma ist achtundsiebzig, der Opa zweiundachtzig. Und wie spreche ich sie an?",
+          "lit": "Ja, sie sind beide schon sehr alt, die Oma achtundsiebzig, der Opa zweiundachtzig. Wie nenne ich sie dann?"
+        },
+        {
+          "id": "h5-cv03-05",
+          "who": "lena",
+          "zh": "浩然怎么叫，你就怎么叫：“姥姥”“姥爷”。他们一定很高兴。",
+          "words": [
+            "浩然|hao4 ran2",
+            "怎么|zen3 me5",
+            "叫|jiao4",
+            "你|ni3",
+            "就|jiu4",
+            "怎么|zen3 me5",
+            "叫|jiao4",
+            "姥姥|lao3 lao5",
+            "姥爷|lao3 ye5",
+            "他们|ta1 men5",
+            "一定|yi2 ding4",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "hao4 ran2/zen3 me5/jiao4 , ni3/jiu4/zen3 me5/jiao4 : lao3 lao5/lao3 ye5 . ta1 men5/yi2 ding4/hen3/gao1 xing4 .",
+          "de": "Sag es so wie Haoran: „Oma“ und „Opa“. Darüber freuen sie sich bestimmt.",
+          "lit": "Wie Haoran sie nennt, so nennst du sie: „Oma“ und „Opa“. Sie freuen sich bestimmt sehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用叫，说“你好”就行了。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "叫|jiao4",
+                  "说|shuo1",
+                  "你好|ni3 hao3",
+                  "就|jiu4",
+                  "行|xing2",
+                  "了|le5"
+                ],
+                "spoken": "bu2 yong4/jiao4 , shuo1/ni2 hao3/jiu4/xing2/le5 .",
+                "de": "Du musst sie nicht ansprechen, „Hallo“ reicht.",
+                "why": "Ältere Verwandte spricht man mit ihrer Anrede an; nur 你好 ist zu wenig."
+              },
+              {
+                "zh": "你叫他们“老师”吧，这样最有礼貌。",
+                "words": [
+                  "你|ni3",
+                  "叫|jiao4",
+                  "他们|ta1 men5",
+                  "老师|lao3 shi1",
+                  "吧|ba5",
+                  "这样|zhe4 yang4",
+                  "最|zui4",
+                  "有|you3",
+                  "礼貌|li3 mao4"
+                ],
+                "spoken": "ni3/jiao4/ta1 men5/lao3 shi1/ba5 , zhe4 yang4/zui4/you2/li3 mao4 .",
+                "de": "Nenn sie „Lehrer“, das ist am höflichsten.",
+                "why": "Haorans Großeltern sind nicht deine Lehrer; in der Familie sagt man 姥姥 und 姥爷."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv03-06",
+          "who": "xinyi",
+          "zh": "还有，进了门先跟老人打招呼，再跟叔叔阿姨打招呼。在家里，大家最尊敬年纪最大的人。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "进|jin4",
+            "了|le5",
+            "门|men2",
+            "先|xian1",
+            "跟|gen1",
+            "老人|lao3 ren2",
+            "打招呼|da3 zhao1 hu5",
+            "再|zai4",
+            "跟|gen1",
+            "叔叔|shu1 shu5",
+            "阿姨|a1 yi2",
+            "打招呼|da3 zhao1 hu5",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "大家|da4 jia1",
+            "最|zui4",
+            "尊敬|zun1 jing4",
+            "年纪|nian2 ji4",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "hai2/you3 , jin4/le5/men2/xian1/gen1/lao3 ren2/da3 zhao1 hu5 , zai4/gen1/shu1 shu5/a1 yi2/da3 zhao1 hu5 . zai4/jia1/li5 , da4 jia1/zui4/zun1 jing4/nian2 ji4/zui4/da4/de5/ren2 .",
+          "de": "Und noch etwas: Wenn du hereinkommst, begrüßt du zuerst die alten Leute und dann Onkel und Tante. In der Familie bekommen die Ältesten den meisten Respekt.",
+          "lit": "Außerdem: Wenn du durch die Tür bist, grüßt du zuerst die Alten, dann Onkel und Tante. Zu Hause respektieren alle die ältesten Leute am meisten."
+        },
+        {
+          "id": "h5-cv03-07",
+          "who": "xiaoyu",
+          "zh": "那我能不能问姥爷：“您贵姓？”",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "问|wen4",
+            "姥爷|lao3 ye5",
+            "您|nin2",
+            "贵姓|gui4 xing4"
+          ],
+          "spoken": "na4/wo3/neng2/bu5/neng2/wen4/lao3 ye5 : nin2/gui4 xing4 ?",
+          "de": "Darf ich den Opa dann fragen: „Wie ist Ihr werter Name?“",
+          "lit": "Kann ich den Opa dann fragen: „Wie ist Ihr werter Familienname?“"
+        },
+        {
+          "id": "h5-cv03-08",
+          "who": "lena",
+          "zh": "最好别问。在家里问“贵姓”太客气了，你先问浩然吧。",
+          "words": [
+            "最好|zui4 hao3",
+            "别|bie2",
+            "问|wen4",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "问|wen4",
+            "贵姓|gui4 xing4",
+            "太|tai4",
+            "客气|ke4 qi5",
+            "了|le5",
+            "你|ni3",
+            "先|xian1",
+            "问|wen4",
+            "浩然|hao4 ran2",
+            "吧|ba5"
+          ],
+          "spoken": "zui4 hao3/bie2/wen4 . zai4/jia1/li5/wen4/gui4 xing4/tai4/ke4 qi5/le5 , ni3/xian1/wen4/hao4 ran2/ba5 .",
+          "de": "Lieber nicht. Zu Hause nach dem „werten Namen“ zu fragen, ist zu förmlich. Frag vorher Haoran.",
+          "lit": "Am besten fragst du nicht. Zu Hause „werter Familienname“ zu fragen, ist zu höflich, frag zuerst Haoran.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "当然可以，姥爷也姓刘。",
+                "words": [
+                  "当然|dang1 ran2",
+                  "可以|ke3 yi3",
+                  "姥爷|lao3 ye5",
+                  "也|ye3",
+                  "姓|xing4",
+                  "刘|liu2"
+                ],
+                "spoken": "dang1 ran2/ke2 yi3 , lao3 ye5/ye3/xing4/liu2 .",
+                "de": "Natürlich, der Opa heißt auch Liu.",
+                "why": "Der Vater der Mutter hat meist einen anderen Familiennamen als Haoran."
+              },
+              {
+                "zh": "你应该先问姥爷多大年纪。",
+                "words": [
+                  "你|ni3",
+                  "应该|ying1 gai1",
+                  "先|xian1",
+                  "问|wen4",
+                  "姥爷|lao3 ye5",
+                  "多|duo1",
+                  "大|da4",
+                  "年纪|nian2 ji4"
+                ],
+                "spoken": "ni3/ying1 gai1/xian1/wen4/lao3 ye5/duo1/da4/nian2 ji4 .",
+                "de": "Du solltest den Opa zuerst fragen, wie alt er ist.",
+                "why": "Xiaoyu weiß schon, wie alt er ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv03-09",
+          "who": "xiaoyu",
+          "zh": "好，我问浩然。我都写在本子上了：叔叔、阿姨、姥姥、姥爷。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "问|wen4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "都|dou1",
+            "写|xie3",
+            "在|zai4",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "了|le5",
+            "叔叔|shu1 shu5",
+            "阿姨|a1 yi2",
+            "姥姥|lao3 lao5",
+            "姥爷|lao3 ye5"
+          ],
+          "spoken": "hao3 , wo3/wen4/hao4 ran2 . wo3/dou1/xie3/zai4/ben3 zi5/shang5/le5 : shu1 shu5 , a1 yi2 , lao3 lao5 , lao3 ye5 .",
+          "de": "Gut, ich frage Haoran. Ich habe alles ins Heft geschrieben: Onkel, Tante, Oma, Opa.",
+          "lit": "Gut, ich frage Haoran. Ich habe alles ins Heft geschrieben: Onkel, Tante, Oma (mütterlicherseits), Opa (mütterlicherseits)."
+        },
+        {
+          "id": "h5-cv03-10",
+          "who": "xinyi",
+          "zh": "院子里还住着一位王大妈和一位李大爷，你一到，他们一定会出来看你。",
+          "words": [
+            "院子|yuan4 zi5",
+            "里|li3",
+            "还|hai2",
+            "住|zhu4",
+            "着|zhe5",
+            "一|yi1",
+            "位|wei4",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "和|he2",
+            "一|yi1",
+            "位|wei4",
+            "李|li3",
+            "大爷|da4 ye5",
+            "你|ni3",
+            "一|yi1",
+            "到|dao4",
+            "他们|ta1 men5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "出来|chu1 lai2",
+            "看|kan4",
+            "你|ni3"
+          ],
+          "spoken": "yuan4 zi5/li3/hai2/zhu4/zhe5/yi2/wei4/wang2/da4 ma1/he2/yi2/wei4/li3/da4 ye5 , ni3/yi2/dao4 , ta1 men5/yi2 ding4/hui4/chu1 lai5/kan4/ni3 .",
+          "de": "Im Hof wohnen noch eine Tante Wang und ein Onkel Li. Sobald du da bist, kommen sie bestimmt heraus und schauen dich an.",
+          "lit": "Im Hof wohnen außerdem eine Tante Wang und ein Onkel Li; sobald du ankommst, kommen sie bestimmt heraus, um dich anzusehen."
+        },
+        {
+          "id": "h5-cv03-11",
+          "who": "lena",
+          "zh": "他们是邻居，你就叫“王大妈”“李大爷”。",
+          "words": [
+            "他们|ta1 men5",
+            "是|shi4",
+            "邻居|lin2 ju1",
+            "你|ni3",
+            "就|jiu4",
+            "叫|jiao4",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "李|li3",
+            "大爷|da4 ye5"
+          ],
+          "spoken": "ta1 men5/shi4/lin2 ju1 , ni3/jiu4/jiao4/wang2/da4 ma1/li3/da4 ye5 .",
+          "de": "Das sind Nachbarn, die nennst du einfach „Tante Wang“ und „Onkel Li“.",
+          "lit": "Sie sind Nachbarn, du nennst sie einfach „Tante Wang“ und „Onkel Li“.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他们是邻居，不用跟他们打招呼。",
+                "words": [
+                  "他们|ta1 men5",
+                  "是|shi4",
+                  "邻居|lin2 ju1",
+                  "不用|bu2 yong4",
+                  "跟|gen1",
+                  "他们|ta1 men5",
+                  "打招呼|da3 zhao1 hu5"
+                ],
+                "spoken": "ta1 men5/shi4/lin2 ju1 , bu2 yong4/gen1/ta1 men5/da3 zhao1 hu5 .",
+                "de": "Das sind Nachbarn, die musst du nicht begrüßen.",
+                "why": "Auch Nachbarn grüßt man, vor allem ältere."
+              },
+              {
+                "zh": "他们也是浩然的姥姥、姥爷。",
+                "words": [
+                  "他们|ta1 men5",
+                  "也|ye3",
+                  "是|shi4",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "姥姥|lao3 lao5",
+                  "姥爷|lao3 ye5"
+                ],
+                "spoken": "ta1 men5/ye3/shi4/hao4 ran2/de5/lao3 lao5 , lao3 ye5 .",
+                "de": "Das sind auch Haorans Oma und Opa.",
+                "why": "Wang und Li sind Nachbarn, keine Verwandten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv03-12",
+          "who": "xiaoyu",
+          "zh": "要是阿姨问我们交往多长时间了，我怎么说？",
+          "words": [
+            "要是|yao4 shi5",
+            "阿姨|a1 yi2",
+            "问|wen4",
+            "我们|wo3 men5",
+            "交往|jiao1 wang3",
+            "多|duo1",
+            "长|chang2",
+            "时间|shi2 jian1",
+            "了|le5",
+            "我|wo3",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "yao4 shi5/a1 yi2/wen4/wo3 men5/jiao1 wang3/duo1/chang2/shi2 jian1/le5 , wo2/zen3 me5/shuo1 ?",
+          "de": "Und wenn die Tante fragt, wie lange wir schon zusammen sind, was sage ich dann?",
+          "lit": "Wenn die Tante fragt, wie lange wir schon miteinander gehen, wie sage ich es?"
+        },
+        {
+          "id": "h5-cv03-13",
+          "who": "xinyi",
+          "zh": "就说去年四月开始的，快一年了。",
+          "words": [
+            "就|jiu4",
+            "说|shuo1",
+            "去年|qu4 nian2",
+            "四|si4",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "的|de5",
+            "快|kuai4",
+            "一|yi1",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "jiu4/shuo1/qu4 nian2/si4/yue4/kai1 shi3/de5 , kuai4/yi4/nian2/le5 .",
+          "de": "Sag einfach, seit April letzten Jahres, bald ein Jahr.",
+          "lit": "Sag einfach, es hat letztes Jahr im April angefangen, bald ist es ein Jahr."
+        },
+        {
+          "id": "h5-cv03-14",
+          "who": "xiaoyu",
+          "zh": "其实她早就知道了。她每个星期都听你们的播客。",
+          "words": [
+            "其实|qi2 shi2",
+            "她|ta1",
+            "早|zao3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "她|ta1",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "听|ting1",
+            "你们|ni3 men5",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "qi2 shi2/ta1/zao3/jiu4/zhi1 dao4/le5 . ta1/mei3/ge5/xing1 qi1/dou1/ting1/ni3 men5/de5/bo1 ke4 .",
+          "de": "Eigentlich weiß sie das längst. Sie hört jede Woche euren Podcast.",
+          "lit": "Eigentlich weiß sie es schon lange. Sie hört jede Woche euren Podcast."
+        },
+        {
+          "id": "h5-cv03-15",
+          "who": "lena",
+          "zh": "那她已经很了解你了，你还紧张什么？",
+          "words": [
+            "那|na4",
+            "她|ta1",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "了解|liao3 jie3",
+            "你|ni3",
+            "了|le5",
+            "你|ni3",
+            "还|hai2",
+            "紧张|jin3 zhang1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/ta1/yi3 jing1/hen2/liao2 jie2/ni3/le5 , ni3/hai2/jin3 zhang1/shen2 me5 ?",
+          "de": "Dann kennt sie dich doch schon gut. Warum bist du dann noch nervös?",
+          "lit": "Dann kennt sie dich schon gut, warum bist du noch nervös?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那她一定不喜欢我们的播客。",
+                "words": [
+                  "那|na4",
+                  "她|ta1",
+                  "一定|yi2 ding4",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "播客|bo1 ke4"
+                ],
+                "spoken": "na4/ta1/yi2 ding4/bu4/xi3 huan5/wo3 men5/de5/bo1 ke4 .",
+                "de": "Dann mag sie unseren Podcast bestimmt nicht.",
+                "why": "Sie hört ihn jede Woche, also mag sie ihn."
+              },
+              {
+                "zh": "那你就别去了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "别|bie2",
+                  "去|qu4",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/jiu4/bie2/qu4/le5 .",
+                "de": "Dann geh eben nicht hin.",
+                "why": "Xiaoyu soll Haorans Familie doch kennenlernen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv03-16",
+          "who": "xiaoyu",
+          "zh": "我就是怕叫错人。你们看，这是浩然给我的照片，他们一家人都在上面。",
+          "words": [
+            "我|wo3",
+            "就是|jiu4 shi4",
+            "怕|pa4",
+            "叫|jiao4",
+            "错|cuo4",
+            "人|ren2",
+            "你们|ni3 men5",
+            "看|kan4",
+            "这|zhe4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "给|gei3",
+            "我|wo3",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "他们|ta1 men5",
+            "一|yi1",
+            "家人|jia1 ren2",
+            "都|dou1",
+            "在|zai4",
+            "上面|shang4 mian4"
+          ],
+          "spoken": "wo3/jiu4 shi4/pa4/jiao4/cuo4/ren2 . ni3 men5/kan4 , zhe4/shi4/hao4 ran2/gei2/wo3/de5/zhao4 pian4 , ta1 men5/yi4/jia1 ren2/dou1/zai4/shang4 mian5 .",
+          "de": "Ich habe nur Angst, jemanden falsch anzusprechen. Schaut mal, das Foto hat Haoran mir gegeben, die ganze Familie ist drauf.",
+          "lit": "Ich fürchte nur, die Leute falsch zu nennen. Schaut, das ist ein Foto, das Haoran mir gegeben hat, seine ganze Familie ist darauf."
+        },
+        {
+          "id": "h5-cv03-17",
+          "who": "lena",
+          "zh": "坐在中间的这位大妈是谁？是王大妈吗？",
+          "words": [
+            "坐|zuo4",
+            "在|zai4",
+            "中间|zhong1 jian1",
+            "的|de5",
+            "这|zhe4",
+            "位|wei4",
+            "大妈|da4 ma1",
+            "是|shi4",
+            "谁|shei2",
+            "是|shi4",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "吗|ma5"
+          ],
+          "spoken": "zuo4/zai4/zhong1 jian1/de5/zhe4/wei4/da4 ma1/shi4/shei2 ? shi4/wang2/da4 ma1/ma5 ?",
+          "de": "Wer ist denn die Frau in der Mitte? Ist das Tante Wang?",
+          "lit": "Wer ist diese Tante, die in der Mitte sitzt? Ist das Tante Wang?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这张照片是在德国照的吗？",
+                "words": [
+                  "这|zhe4",
+                  "张|zhang1",
+                  "照片|zhao4 pian4",
+                  "是|shi4",
+                  "在|zai4",
+                  "德国|de2 guo2",
+                  "照|zhao4",
+                  "的|de5",
+                  "吗|ma5"
+                ],
+                "spoken": "zhe4/zhang1/zhao4 pian4/shi4/zai4/de2 guo2/zhao4/de5/ma5 ?",
+                "de": "Ist das Foto in Deutschland gemacht?",
+                "why": "Haorans Familie lebt in Peking."
+              },
+              {
+                "zh": "照片上怎么没有人？",
+                "words": [
+                  "照片|zhao4 pian4",
+                  "上|shang4",
+                  "怎么|zen3 me5",
+                  "没有|mei2 you3",
+                  "人|ren2"
+                ],
+                "spoken": "zhao4 pian4/shang4/zen3 me5/mei2 you3/ren2 ?",
+                "de": "Warum ist niemand auf dem Foto?",
+                "why": "Xiaoyu hat gerade gesagt, dass die ganze Familie darauf ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv03-18",
+          "who": "xiaoyu",
+          "zh": "王大妈？那是浩然的姥姥！",
+          "words": [
+            "王|wang2",
+            "大妈|da4 ma1",
+            "那|na4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "姥姥|lao3 lao5"
+          ],
+          "spoken": "wang2/da4 ma1 ? na4/shi4/hao4 ran2/de5/lao3 lao5 !",
+          "de": "Tante Wang? Das ist Haorans Oma!",
+          "lit": "Tante Wang? Das ist Haorans Großmutter!"
+        },
+        {
+          "id": "h5-cv03-19",
+          "who": "xinyi",
+          "zh": "看来最需要练习的不是晓雨，是丽娜。",
+          "words": [
+            "看来|kan4 lai2",
+            "最|zui4",
+            "需要|xu1 yao4",
+            "练习|lian4 xi2",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "晓雨|xiao3 yu3",
+            "是|shi4",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "kan4 lai2/zui4/xu1 yao4/lian4 xi2/de5/bu2/shi4/xiao2 yu3 , shi4/li4 na4 .",
+          "de": "Sieht so aus, als müsste nicht Xiaoyu am meisten üben, sondern Lena.",
+          "lit": "Anscheinend ist die, die am meisten üben muss, nicht Xiaoyu, sondern Lena."
+        },
+        {
+          "id": "h5-cv03-20",
+          "who": "lena",
+          "zh": "可是她看起来真年轻，我还以为她只有六十岁。",
+          "words": [
+            "可是|ke3 shi4",
+            "她|ta1",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "真|zhen1",
+            "年轻|nian2 qing1",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "她|ta1",
+            "只有|zhi3 you3",
+            "六|liu4",
+            "十|shi2",
+            "岁|sui4"
+          ],
+          "spoken": "ke3 shi4/ta1/kan4/qi3 lai5/zhen1/nian2 qing1 , wo3/hai2/yi3 wei2/ta1/zhi2 you3/liu4/shi2/sui4 .",
+          "de": "Aber sie sieht wirklich jung aus, ich dachte, sie ist erst sechzig.",
+          "lit": "Aber sie sieht wirklich jung aus, ich habe gedacht, sie ist nur sechzig Jahre alt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我没说错，大妈就是姥姥。",
+                "words": [
+                  "我|wo3",
+                  "没|mei2",
+                  "说|shuo1",
+                  "错|cuo4",
+                  "大妈|da4 ma1",
+                  "就是|jiu4 shi4",
+                  "姥姥|lao3 lao5"
+                ],
+                "spoken": "wo3/mei2/shuo1/cuo4 , da4 ma1/jiu4 shi4/lao3 lao5 .",
+                "de": "Ich habe nichts Falsches gesagt, Tante heißt doch Oma.",
+                "why": "大妈 sagt man zu älteren Frauen, die nicht zur Familie gehören; die Oma heißt 姥姥."
+              },
+              {
+                "zh": "那坐在中间的是浩然的妈妈。",
+                "words": [
+                  "那|na4",
+                  "坐|zuo4",
+                  "在|zai4",
+                  "中间|zhong1 jian1",
+                  "的|de5",
+                  "是|shi4",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "妈妈|ma1 ma5"
+                ],
+                "spoken": "na4/zuo4/zai4/zhong1 jian1/de5/shi4/hao4 ran2/de5/ma1 ma5 .",
+                "de": "Dann ist die in der Mitte Haorans Mutter.",
+                "why": "Xiaoyu hat gerade gesagt, dass es die Oma ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv03-21",
+          "who": "xiaoyu",
+          "zh": "没关系，到了星期六，我第一个就跟她打招呼：“姥姥好！”",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "到|dao4",
+            "了|le5",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "就|jiu4",
+            "跟|gen1",
+            "她|ta1",
+            "打招呼|da3 zhao1 hu5",
+            "姥姥|lao3 lao5",
+            "好|hao3"
+          ],
+          "spoken": "mei2 guan1 xi5 , dao4/le5/xing1 qi1/liu4 , wo3/di4/yi1/ge5/jiu4/gen1/ta1/da3 zhao1 hu5 : lao3 lao5/hao3 !",
+          "de": "Macht nichts. Am Samstag begrüße ich sie als Allererste: „Hallo, Oma!“",
+          "lit": "Macht nichts, wenn Samstag ist, grüße ich sie als Erste: „Guten Tag, Oma!“"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was sagt Xiaoyu beim ersten Treffen zu Haorans Eltern?",
+          "options": [
+            "„Onkel“ und „Tante“",
+            "„Papa“ und „Mama“",
+            "„Herr Liu“ und „Frau Liu“"
+          ],
+          "answer": 0,
+          "at": "h5-cv03-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv03-04",
+          "q": {
+            "id": "h5-cv03-q1",
+            "zh": "浩然的姥爷多大年纪了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "姥爷|lao3 ye5",
+              "多|duo1",
+              "大|da4",
+              "年纪|nian2 ji4",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/de5/lao3 ye5/duo1/da4/nian2 ji4/le5 ?",
+            "de": "Wie alt ist Haorans Opa?"
+          },
+          "options": [
+            {
+              "id": "h5-cv03-q1a",
+              "zh": "八十二岁。",
+              "words": [
+                "八|ba1",
+                "十|shi2",
+                "二|er4",
+                "岁|sui4"
+              ],
+              "spoken": "ba1/shi2/er4/sui4 .",
+              "de": "Zweiundachtzig."
+            },
+            {
+              "id": "h5-cv03-q1b",
+              "zh": "七十八岁。",
+              "words": [
+                "七|qi1",
+                "十|shi2",
+                "八|ba1",
+                "岁|sui4"
+              ],
+              "spoken": "qi1/shi2/ba1/sui4 .",
+              "de": "Achtundsiebzig."
+            },
+            {
+              "id": "h5-cv03-q1c",
+              "zh": "六十岁。",
+              "words": [
+                "六|liu4",
+                "十|shi2",
+                "岁|sui4"
+              ],
+              "spoken": "liu4/shi2/sui4 .",
+              "de": "Sechzig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wen begrüßt man nach Xinyi zuerst?",
+          "options": [
+            "die alten Leute",
+            "Haorans Eltern",
+            "die Nachbarn im Hof"
+          ],
+          "answer": 0,
+          "at": "h5-cv03-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv03-08",
+          "gap": 9,
+          "wrong": [
+            "年轻|nian2 qing1",
+            "紧张|jin3 zhang1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv03-09",
+          "at": "h5-cv03-11",
+          "q": {
+            "id": "h5-cv03-q2",
+            "zh": "王大妈和李大爷是谁？",
+            "words": [
+              "王|wang2",
+              "大妈|da4 ma1",
+              "和|he2",
+              "李|li3",
+              "大爷|da4 ye5",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "wang2/da4 ma1/he2/li3/da4 ye5/shi4/shei2 ?",
+            "de": "Wer sind Tante Wang und Onkel Li?"
+          },
+          "options": [
+            {
+              "id": "h5-cv03-q2a",
+              "zh": "浩然家的邻居。",
+              "words": [
+                "浩然|hao4 ran2",
+                "家|jia1",
+                "的|de5",
+                "邻居|lin2 ju1"
+              ],
+              "spoken": "hao4 ran2/jia1/de5/lin2 ju1 .",
+              "de": "Nachbarn von Haorans Familie."
+            },
+            {
+              "id": "h5-cv03-q2b",
+              "zh": "浩然的姥姥和姥爷。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "姥姥|lao3 lao5",
+                "和|he2",
+                "姥爷|lao3 ye5"
+              ],
+              "spoken": "hao4 ran2/de5/lao3 lao5/he2/lao3 ye5 .",
+              "de": "Haorans Oma und Opa."
+            },
+            {
+              "id": "h5-cv03-q2c",
+              "zh": "晓雨的父母。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "的|de5",
+                "父母|fu4 mu3"
+              ],
+              "spoken": "xiao2 yu3/de5/fu4 mu3 .",
+              "de": "Xiaoyus Eltern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv03-01",
+            "h5-cv03-04",
+            "h5-cv03-13",
+            "h5-cv03-14"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv03-15"
+        },
+        {
+          "q": "Woher weiß Haorans Mutter schon von Xiaoyu?",
+          "options": [
+            "Sie hört jede Woche den Podcast.",
+            "Lena hat es ihr erzählt.",
+            "Sie hat Xiaoyu im Hof gesehen."
+          ],
+          "answer": 0,
+          "at": "h5-cv03-14"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv03-17",
+          "at": "h5-cv03-18",
+          "q": {
+            "id": "h5-cv03-q3",
+            "zh": "坐在照片中间的是谁？",
+            "words": [
+              "坐|zuo4",
+              "在|zai4",
+              "照片|zhao4 pian4",
+              "中间|zhong1 jian1",
+              "的|de5",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "zuo4/zai4/zhao4 pian4/zhong1 jian1/de5/shi4/shei2 ?",
+            "de": "Wer sitzt in der Mitte des Fotos?"
+          },
+          "options": [
+            {
+              "id": "h5-cv03-q3a",
+              "zh": "浩然的姥姥。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "姥姥|lao3 lao5"
+              ],
+              "spoken": "hao4 ran2/de5/lao3 lao5 .",
+              "de": "Haorans Oma."
+            },
+            {
+              "id": "h5-cv03-q3b",
+              "zh": "王大妈。",
+              "words": [
+                "王|wang2",
+                "大妈|da4 ma1"
+              ],
+              "spoken": "wang2/da4 ma1 .",
+              "de": "Tante Wang."
+            },
+            {
+              "id": "h5-cv03-q3c",
+              "zh": "浩然的妈妈。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "hao4 ran2/de5/ma1 ma5 .",
+              "de": "Haorans Mutter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "姥姥|lao3 lao5",
+            "年纪|nian2 ji4",
+            "尊敬|zun1 jing4",
+            "交往|jiao1 wang3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }
