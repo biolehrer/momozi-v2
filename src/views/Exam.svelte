@@ -467,6 +467,10 @@
   }
 
   /** Text schreiben: Satz `k` getippt; gewertet wird der ganze Text (höchstens EXAM_TEXT_WRONG_MAX Satz falsch) */
+  /** Personennamen (Zeichen): dürfen als Subjekt mit einer Zeitangabe die Plätze tauschen (textResult) */
+  const nameHanzi = $derived(new Set([...(course.data?.names ?? [])].map((k) => k.split('|')[0])))
+  const isName = (h: string) => nameHanzi.has(h)
+
   function typedText(k: number, text: string) {
     if (!attempt || panel || task?.form !== 'writeText') return
     const it = setById(file, 'writeText', attempt.sets[task.slot])?.items[task.item]
@@ -474,7 +478,7 @@
     const lines = typedLines(attempt.typed?.[at], it.lines.length)
     lines[k] = text
     const all = joinTyped(lines)
-    saveTyped(all, textResult(it, all).ok)
+    saveTyped(all, textResult(it, all, isName).ok)
   }
 
   /** Text schreiben: der erste noch leere Satz von Aufgabe `i` (alle getippt: der erste) */
@@ -935,7 +939,7 @@
     {:else if t.form === 'writeText'}
       {@const s = setById(file, 'writeText', id)?.items[t.item]}
       {#if s}
-        {@const res = textResult(s, attempt!.typed?.[i])}
+        {@const res = textResult(s, attempt!.typed?.[i], isName)}
         {@const mine = typedLines(attempt!.typed?.[i], s.lines.length)}
         <p class="de">Thema: {s.topic} · {res.right.filter(Boolean).length} von {s.lines.length} Sätzen richtig</p>
         {#each s.lines as l, k (k)}

@@ -361,17 +361,20 @@ export function liquid(
       }
       return
     }
+    // last stammt im laufenden Lauf vom vorigen Bild (gleiche Uhr wie now). Gleich nach dem Start ist es
+    // performance.now() und kann nach dem Bildbeginn liegen: dann zählt dieses eine Bild nicht.
     const dt = Math.min(1 / 30, Math.max(0, (now - last) / 1000))
     last = now
     const step = tick(run, dt)
     bAt = now
     fire(step.events)
     draw(run.b)
-    if (step.moving) schedule()
+    if (step.moving) schedule(true)
   }
-  const schedule = () => {
+  /** `going`: aus dem vorigen Bild heraus; dann bleibt dessen Zeitstempel die Zeitbasis */
+  const schedule = (going = false) => {
     if (raf) return
-    last = performance.now()
+    if (!going) last = performance.now()
     raf = requestAnimationFrame(frame)
     clearTimeout(guard)
     guard = setTimeout(stall, STALL_MS)

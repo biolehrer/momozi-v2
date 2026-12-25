@@ -11,6 +11,7 @@ import {
   FIRM_DAYS,
   isDue,
   mixNew,
+  COURSE_BLOCK,
   NEW_TYPE_MAX_WAIT,
   NEXT_SHOWN,
   overviewOf,
@@ -124,6 +125,15 @@ describe('mixNew (neue Wörter gemischt)', () => {
   it('beginnt nicht mit einem Block aus dem Listenanfang', () => {
     const first = mixNew(list, '2026-12-05').slice(0, 8).map((w) => list.indexOf(w))
     expect(first.filter((i) => i < 8).length).toBeLessThan(5)
+  })
+  it('mit Pfad-Reihenfolge: Blöcke in Kursreihenfolge, darin gemischt, Wörter außerhalb des Pfads zuletzt', () => {
+    // die Liste rückwärts im Pfad: Wort 39 kommt zuerst dran; Wörter 0–4 stehen nicht im Pfad
+    const order = new Map(list.slice(5).map((w, i) => [wordKey(w), 34 - i]))
+    const out = mixNew(list, '2026-12-05', order).map((w) => Number(w.m))
+    const blocks = out.slice(0, 35).map((i) => Math.floor((39 - i) / COURSE_BLOCK))
+    expect(blocks).toEqual([...blocks].sort((a, b) => a - b))
+    expect(out.slice(35).sort((a, b) => a - b)).toEqual([0, 1, 2, 3, 4])
+    expect(out.slice(0, COURSE_BLOCK)).not.toEqual([39, 38, 37, 36, 35, 34, 33, 32, 31, 30])
   })
 })
 

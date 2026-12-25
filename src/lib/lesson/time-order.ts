@@ -44,7 +44,7 @@ function timeUnits(c: readonly string[], i: number): number[] {
     if (TIME_WORDS.has(t)) j++
     else if (t === '每' && ['天', '年', '周'].includes(c[j + 1])) j += 2
     else if (t === '每' && c[j + 1] === '个' && ['星期', '月'].includes(c[j + 2])) j += 3
-    else if (['上', '下', '这'].includes(t) && c[j + 1] === '个' && ['星期', '月'].includes(c[j + 2])) j += 3
+    else if (['上', '下', '这'].includes(t) && c[j + 1] === '个' && ['星期', '月', '周末'].includes(c[j + 2])) j += 3
     else if (t === '星期' && NUMBER.has(c[j + 1])) j += 2
     else {
       const n = num(j)
@@ -76,6 +76,15 @@ function subjectLength(c: readonly string[], i: number, isName: (hanzi: string) 
   while (j < c.length && PERSON_WORDS.has(c[j])) j++
   return j - i
 }
+
+/** Wie viele Wörter am Anfang von `c` (Zeichen) eine Zeitangabe bilden (上个周末, 明天早上 …); 0: keine */
+export function leadingTime(c: readonly string[]): number {
+  const ends = timeUnits(c, 0)
+  return ends.length ? ends[ends.length - 1] : 0
+}
+
+/** Wie viele Wörter ab `i` das Subjekt bilden (subjectLength), für andere Bereiche wie den Abschlusstest */
+export const subjectAt = (c: readonly string[], i: number, isName: (hanzi: string) => boolean = () => false) => subjectLength(c, i, isName)
 
 /** Ein Rest, vor dem Zeit und Subjekt die Plätze tauschen dürfen: nicht leer, kein 的 (我今天的课 ist kein Subjekt + Zeit) */
 const predicate = (rest: readonly string[]) => rest.length > 0 && rest[0] !== '的'

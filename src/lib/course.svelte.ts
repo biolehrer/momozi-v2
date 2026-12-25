@@ -145,7 +145,16 @@ export function zhReaderFor(level: number): ZhReader | undefined {
 
 async function content<T>(path: string): Promise<T | undefined> {
   const load = modules[path]
-  return load ? ((await load()) as T) : undefined
+  if (!load) return undefined
+  // Ein kurzer Netzhänger bei einer der vielen Dateien soll den Start nicht abbrechen: zweimal nachfassen
+  for (let i = 0; ; i++) {
+    try {
+      return (await load()) as T
+    } catch (e) {
+      if (i >= 2) throw e
+      await new Promise((r) => setTimeout(r, 400 * (i + 1)))
+    }
+  }
 }
 
 /** nur geprüfte Aufgabensätze des Abschlusstests (eine Form, die die Datei nicht hat, bleibt leer) */

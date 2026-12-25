@@ -24,6 +24,7 @@
   // fehlt ein Zeichen, das man schon geschrieben hat, und man schreibt es hinein.
   // „Gerade nicht hören“ im Zahnrad (lib/audio/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
   // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
+  import { marked, wordSyllables } from '../lib/pinyin/tone-shift'
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
@@ -653,6 +654,10 @@
         pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
         strict: isStrict(contentLevel),
         sentenceWords: (id) => data.sentences.get(id)?.words,
+        toneShift: (k) => {
+          const w = data.words.get(k)
+          return !!w?.n && wordSyllables(w.s, w.n).some(marked)
+        },
       },
       momoInRound,
     )

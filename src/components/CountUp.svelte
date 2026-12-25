@@ -18,7 +18,15 @@
       if (p < 1) raf = requestAnimationFrame(tick)
     }
     raf = requestAnimationFrame(tick)
-    return () => cancelAnimationFrame(raf)
+    // Kommen keine Bilder (Stromsparen, gedrosselter Browser), steht trotzdem der Endwert da
+    const sure = setTimeout(() => {
+      cancelAnimationFrame(raf)
+      shown = to
+    }, 250 + duration + 300)
+    return () => {
+      cancelAnimationFrame(raf)
+      clearTimeout(sure)
+    }
   })
 </script>
 

@@ -89,7 +89,8 @@
   function onKey(e: KeyboardEvent) {
     if (usageOpen) return
     const k = shortcut(e)
-    if (k && isPrimary(k)) {
+    // Enter erst nach dem Nachzeichnen: Davor heißt der Knopf „Überspringen“ und braucht einen Tipp
+    if (k && isPrimary(k) && traced) {
       consume(e)
       next()
     }
@@ -151,7 +152,7 @@
       }}>Nochmal zeigen</button
     >
     <button class="btn" class:primary={last && traced} onclick={next}>
-      {last ? 'Weiter' : 'Nächstes Zeichen'} <kbd class="key">↵</kbd>
+      {#if traced}{last ? 'Weiter' : 'Nächstes Zeichen'} <kbd class="key">↵</kbd>{:else}Überspringen{/if}
     </button>
   </div>
 </div>

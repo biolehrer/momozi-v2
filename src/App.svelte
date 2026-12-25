@@ -50,6 +50,10 @@
   import ToneStage from './views/tones/ToneStage.svelte'
 
   let error = $state('')
+  /** Merker, dass nach einem Ladefehler schon einmal von selbst neu geladen wurde (gilt bis zum nächsten guten Start) */
+  const RELOADED = 'momozi-reloaded'
+  /** Meldung des Browsers, wenn ein Teil der App nicht geladen wurde (Chrome, Safari, Firefox) */
+  const loadFailed = (m: string) => /dynamically imported module|Importing a module script failed|error loading dynamically/i.test(m)
 
   /** Größe der Seite beobachten (auch wenn Teile nachladen, etwa „Zeichen üben“) */
   function observeFit(el: HTMLElement) {
@@ -88,9 +92,19 @@
 
   onMount(() => {
     initApp()
+      .then(() => sessionStorage.removeItem(RELOADED))
       // automatischer Abgleich mit dem zweiten Gerät (lib/sync/auto.svelte.ts), erst wenn der Lernstand geladen ist
       .then(() => initSync().catch((e) => console.warn('Abgleich', e)))
-      .catch((e) => (error = e instanceof Error ? e.message : String(e)))
+      .catch((e) => {
+        const message = e instanceof Error ? e.message : String(e)
+        // Teil der App nicht geladen (Netz hakte, Update halb da): einmal von selbst neu laden, dann erst die Meldung
+        if (loadFailed(message) && !sessionStorage.getItem(RELOADED)) {
+          sessionStorage.setItem(RELOADED, '1')
+          location.reload()
+          return
+        }
+        error = message
+      })
     // Tastenkürzel-Hinweise (kbd.key in app.css) auch auf Geräten zeigen, die sich nicht als Maus melden, sobald
     // wirklich eine Taste gedrückt wird (iPad mit Tastatur); eine Berührung blendet sie wieder aus
     const root = document.documentElement
@@ -212,8 +226,13 @@
 {#if error}
   <div class="page">
     <h1>Hoppla</h1>
-    <p>Die App konnte nicht starten: {error}</p>
-    <button class="btn" onclick={() => location.reload()}>Neu laden</button>
+    {#if loadFailed(error)}
+      <p>Die Verbindung hat kurz gehakt, deshalb fehlt ein Teil der App.</p>
+    {:else}
+      <p>Die App konnte nicht starten.</p>
+    {/if}
+    <button class="btn" onclick={() => location.reload()}>Nochmal versuchen</button>
+    <p class="error-detail">{error}</p>
   </div>
 {:else if !app.ready}
   <div class="splash" role="status" aria-label="Lädt">
@@ -312,6 +331,12 @@
 {/if}
 
 <style>
+  .error-detail {
+    margin-top: 1.5rem;
+    font-size: 0.75rem;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
   .update {
     position: fixed;
     z-index: 20;

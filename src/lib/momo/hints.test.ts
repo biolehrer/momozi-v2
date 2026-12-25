@@ -96,6 +96,10 @@ describe('hintsForExercise', () => {
     expect(hintsForExercise({ kind: 'word-intro', key: '丽娜|li4 na4' }, ctx())).toEqual(['lena'])
     expect(hintsForExercise({ kind: 'word-intro', key: '你|ni3' }, ctx())).toEqual([])
     expect(hintsForExercise({ kind: 'word-intro', key: '丽娜|li4 na4' }, ctx({ lenaWord: undefined }))).toEqual([])
+    // geänderter Ton beim neuen Wort (你好 ní): erklärt Momo beim ersten Mal
+    const shift = ctx({ toneShift: (k) => k === '你好|ni3 hao3' })
+    expect(hintsForExercise({ kind: 'word-intro', key: '你好|ni3 hao3' }, shift)).toEqual(['tonaenderung'])
+    expect(hintsForExercise({ kind: 'word-intro', key: '你|ni3' }, shift)).toEqual([])
   })
 
   it('erklärt Sprechübung und fehlendes Pinyin, Sprechen zuerst', () => {

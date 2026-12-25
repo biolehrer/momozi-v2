@@ -44,6 +44,7 @@
 // (writtenRight). Hanzi Writer verlangt die richtige Strichfolge, die Prüfung auf Papier nicht.
 // Reine Rechenlogik ohne Svelte-Zustand.
 import type { ExamFile, ExamHearQuestion, ExamReadText, ExamWriteSentence, ExamWriteText, HeardLine, TextLine } from './content.ts'
+import { leadingTime, subjectAt, timeOrders } from './lesson/time-order.ts'
 import type { Rng } from './rng.ts'
 
 export type ExamForm =
@@ -641,9 +642,54 @@ export function typedLines(typed: string | undefined, n: number): string[] {
 /** Text schreiben: die Sätze wieder zu einer Zeichenkette (leer, wenn nichts getippt ist) */
 export const joinTyped = (lines: readonly string[]): string => (lines.some(Boolean) ? lines.join('\n') : '')
 
-/** Text schreiben: je Satz, ob er stimmt (wie Satz schreiben), und ob die Aufgabe zählt */
-export function textResult(it: ExamWriteText, typed: string | undefined): { right: boolean[]; ok: boolean } {
-  const right = typedLines(typed, it.lines.length).map((t, i) => typedRight(it.lines[i], t))
+/**
+ * Text schreiben: Gleichwertiges, das die hinterlegten Fassungen nicht alle aufzählen. Wer frei aus dem Deutschen
+ * übersetzt, schreibt mal 上周末 statt 上个周末 (auch 下/这, Woche), lässt neben 和/跟 das 一起 weg oder setzt es dazu.
+ */
+function looseText(h: string): string {
+  const t = h.replace(/([上下这])个(周末|星期|礼拜)/g, '$1$2')
+  return /[和跟]/.test(t) ? t.replace(/一起/g, '') : t
+}
+
+/**
+ * Text schreiben: alle Fassungen eines Satzes, aus denen gewertet wird: die hinterlegten, dazu jede mit getauschter
+ * Zeitangabe und Subjekt (上个周末我… / 我上个周末…, lib/lesson/time-order.ts), alles durch looseText
+ */
+export function textForms(it: Pick<ExamWriteSentence, 'line' | 'alt'>, isName?: (hanzi: string) => boolean): Set<string> {
+  const out = new Set<string>()
+  for (const words of sentenceForms(it)) {
+    const hz = words.map((k) => k.split('|')[0])
+    const plain = hanziOf(hz.join(''))
+    out.add(looseText(plain))
+    // mit den Satzteilen des Satzes und als ein Satzteil (上个周末，我… steht mit Komma, getippt oft ohne)
+    const zhs = words === it.line.words ? [it.line.zh, plain] : [plain]
+    for (const zh of zhs) for (const v of timeOrders({ zh, words }, isName)) out.add(looseText(hanziOf(v)))
+    // Zeit vorn, das Subjekt mit Begleitung dahinter: 上个周末我和朋友… → 我和朋友上个周末…
+    const tl = leadingTime(hz)
+    const sl = tl ? subjectAt(hz, tl, isName) : 0
+    const partner = tl + sl + 1
+    const pl = sl && ['和', '跟'].includes(hz[tl + sl]) ? subjectAt(hz, partner, isName) : 0
+    if (pl) {
+      const end = partner + pl + (hz[partner + pl] === '们' ? 1 : 0)
+      if (end < hz.length) out.add(looseText([...hz.slice(tl, end), ...hz.slice(0, tl), ...hz.slice(end)].join('')))
+    }
+  }
+  return out
+}
+
+/** Text schreiben: Stimmt ein getippter Satz? Wie Satz schreiben, aber auch mit den Spielräumen aus textForms */
+export function textLineRight(it: Pick<ExamWriteSentence, 'line' | 'alt'>, typed: string, isName?: (hanzi: string) => boolean): boolean {
+  const t = hanziOf(typed)
+  return !!t && (typedRight(it, typed) || textForms(it, isName).has(looseText(t)))
+}
+
+/** Text schreiben: je Satz, ob er stimmt (textLineRight), und ob die Aufgabe zählt. `isName`: Personennamen (Subjekt) */
+export function textResult(
+  it: ExamWriteText,
+  typed: string | undefined,
+  isName?: (hanzi: string) => boolean,
+): { right: boolean[]; ok: boolean } {
+  const right = typedLines(typed, it.lines.length).map((t, i) => textLineRight(it.lines[i], t, isName))
   return { right, ok: right.filter((r) => !r).length <= EXAM_TEXT_WRONG_MAX }
 }
 

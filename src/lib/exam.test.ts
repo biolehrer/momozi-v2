@@ -35,6 +35,7 @@ import {
   sayOf,
   fillPieces,
   textResult,
+  textLineRight,
   typedLines,
   joinTyped,
   hasExample,
@@ -698,6 +699,23 @@ describe('Abschlusstest HSK 4', () => {
     const t = task('writeText', 0)
     expect(answerCount(file, sets, t)).toBe(2)
     expect(isRight(file, sets, t, WRITE_RIGHT)).toBe(true)
+  })
+
+  it('Text schreiben: gleichwertige Fassungen zählen auch (Zeitangabe, 上周末, 一起)', () => {
+    const w = (s: string) => s.split(' ').map((x) => `${x}|x`)
+    const line = {
+      line: { id: 'x', zh: '上个周末，我和朋友去郊区爬山了。', words: w('上 个 周末 我 和 朋友 去 郊区 爬 山 了'), spoken: '', de: '' },
+      alt: [w('上 个 周末 我 跟 朋友 去 郊区 爬 山 了')],
+    }
+    expect(textLineRight(line, '上个周末，我和朋友去郊区爬山了。')).toBe(true)
+    expect(textLineRight(line, '我和朋友上个周末去郊区爬山了')).toBe(true)
+    expect(textLineRight(line, '我和上个周末朋友去郊区爬山了')).toBe(false)
+    expect(textLineRight(line, '我上个周末和朋友去郊区爬山了')).toBe(true)
+    expect(textLineRight(line, '上周末我和朋友去郊区爬山了')).toBe(true)
+    expect(textLineRight(line, '上个周末我和朋友一起去郊区爬山了')).toBe(true)
+    expect(textLineRight(line, '上个周末我跟朋友一起去郊区爬山了')).toBe(true)
+    expect(textLineRight(line, '下个周末我和朋友去郊区爬山了')).toBe(false)
+    expect(textLineRight(line, '上个周末我去郊区爬山了')).toBe(false)
   })
 
   it('Weitermachen behält den getippten Text', () => {

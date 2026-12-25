@@ -3,6 +3,7 @@
 // Termin), plan.ts (was heute dran ist) und order.ts (Reihenfolge). Die Übung zählt für die Tagesserie, gibt aber
 // keine XP.
 import { createEmptyCard } from 'ts-fsrs'
+import { course } from '../course.svelte'
 import { db, getMeta, setMeta } from '../db'
 import { loadWordList } from '../data'
 import { learnedNow } from '../streak.svelte'
@@ -55,6 +56,7 @@ export async function overview(deckId?: string): Promise<Overview> {
     enabled: zeichen.settings.types,
     newLimit: deckId ? Infinity : zeichen.settings.newPerDay - intro,
     everything: deckId === FLAGGED,
+    order: course.data?.wordOrder,
     now: Date.now(),
   })
 }
@@ -69,6 +71,7 @@ export async function buildSession(deckId?: string): Promise<Session> {
     enabled: zeichen.settings.types,
     newLimit: deckId ? Infinity : zeichen.settings.newPerDay - intro,
     everything: deckId === FLAGGED,
+    order: course.data?.wordOrder,
     size: PORTION,
     now: Date.now(),
   })
