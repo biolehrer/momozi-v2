@@ -30,7 +30,13 @@
 <Header title="Quellen & Lizenzen" backTo="/einstellungen" />
 
 <div class="page no-dock stack">
-  <p>Der Code von Momozì 2 steht unter der MIT-Lizenz. Die Wortdaten stammen aus anderen Projekten:</p>
+  <p>
+    Momozì 2 ist frei zum Lernen, Lehren und Weiterentwickeln, aber nicht zum Verkaufen. Der Code steht unter der
+    <a href="https://github.com/biolehrer/momozi-v2/blob/main/LICENSE" target="_blank" rel="noopener"
+      >PolyForm Noncommercial License 1.0.0</a
+    >, die Lerninhalte und Momo unter
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Die Wortdaten stammen aus anderen Projekten:
+  </p>
   <div class="card">
     <h2>Wörterbuch</h2>
     <p>

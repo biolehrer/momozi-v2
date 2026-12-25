@@ -1,6 +1,14 @@
 # Quellen und Lizenzen
 
-Momozì 2 besteht aus eigenem Code (MIT-Lizenz, siehe `LICENSE`) und Daten bzw. Bibliotheken anderer Projekte.
+Momozì 2 ist frei zum Lernen, Lehren und Weiterentwickeln, aber nicht zum Verkaufen. Es besteht aus eigenem Code, eigenen Lerninhalten und Daten bzw. Bibliotheken anderer Projekte.
+
+## Lizenzen von Momozì 2
+
+- **Code:** [PolyForm Noncommercial License 1.0.0](LICENSE). Nutzen, weitergeben und verändern ist für jeden nicht-kommerziellen Zweck erlaubt, ausdrücklich auch für Schulen, Hochschulen und andere Bildungseinrichtungen. Verkaufen oder in kommerzielle Produkte einbauen ist nicht erlaubt.
+- **Eigene Lerninhalte** (`content/`) **und Momo** (Figur und App-Symbol): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Teilen und bearbeiten ist erlaubt: mit Namensnennung („Momozì 2“ mit Link zu diesem Repository), nicht kommerziell und unter derselben Lizenz.
+- **Daten anderer Projekte** behalten ihre eigenen Lizenzen (Tabelle unten). Die Wortlisten und alles, was deren Bedeutungen übernimmt, stehen wegen HanDeDict unter CC BY-SA und dürfen nach deren Bedingungen auch kommerziell genutzt werden.
+
+Stände dieses Repositorys bis einschließlich Commit `9b0ac34` standen unter der MIT-Lizenz; für sie gilt diese weiter. Wer Momozì 2 kommerziell nutzen möchte, kann über die Issues anfragen.
 
 ## Daten
 
@@ -8,9 +16,9 @@ Momozì 2 besteht aus eigenem Code (MIT-Lizenz, siehe `LICENSE`) und Daten bzw. 
 | --- | --- | --- | --- |
 | Chinesisch-deutsches Wörterbuch | `public/data/dict.json` | [HanDeDict](https://github.com/gugray/HanDeDict) (Gábor L. Ugray, ursprünglich mit Unterstützung der Chinesisch-Deutschen Gesellschaft e. V. Hamburg), gekürzt in Momozì | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de) |
 | HSK-Wortlisten mit deutschen Bedeutungen | `public/data/words/*.json` | aus [Momozì](https://github.com/biolehrer/momozi) übernommen: Wortliste [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), Lesungen ursprünglich aus [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0), abgeglichen mit der offiziellen HSK-Wortliste 2025/2026; Bedeutungen aus HanDeDict, von Hand überarbeitet | CC BY-SA (wegen HanDeDict) |
-| App-Symbol | `public/icons/` | Momo, eigene Zeichnung (`src/lib/momo/figure.ts`); das kleine Siegel 墨 aus den Strichdaten von [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) (Arphic) | Momo wie das Repository (`LICENSE`), Siegelzeichen [Arphic Public License](https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT) |
+| App-Symbol | `public/icons/` | Momo, eigene Zeichnung (`src/lib/momo/figure.ts`); das kleine Siegel 墨 aus den Strichdaten von [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) (Arphic) | Momo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de), Siegelzeichen [Arphic Public License](https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT) |
 | Strichfolgen unter „Zeichen üben“ | beim Bauen aus dem Paket hanzi-writer-data nach `strokes/` kopiert (`vite.config.ts`), Lizenztext dort als `ARPHICPL.TXT` | [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) über [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data), gewonnen aus Schriften von Arphic Technology | [Arphic Public License](https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT) |
-| Lerninhalte (Lektionen, Sätze, Grammatik, Zusatzwörter, Töne) | `content/` | für Momozì 2 geschrieben und geprüft; Wörter aus den HSK-Listen oben | wie das Repository (`LICENSE`) |
+| Lerninhalte (Lektionen, Sätze, Grammatik, Zusatzwörter, Töne) | `content/` | für Momozì 2 geschrieben und geprüft; Wörter aus den HSK-Listen oben | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de); übernommene Wortbedeutungen CC BY-SA wie die Wortlisten |
 | Aussprache | eigene Audiodatenbank, nicht in diesem Repository | Angaben zu Modell, Stimme und Lizenz in deren `index.json`, in der App unter „Quellen & Lizenzen“ | siehe dort |
 | Lautvorlagen für die Sprechübung | `public/data/speech/silben.json` | Klangmerkmale (keine Tonaufnahmen), berechnet aus den Einsilbern der eigenen Audiodatenbank (Stimme zf_001 von [Kokoro v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh)) | Apache 2.0 (Kokoro) |
 | Vorläufige Aussprache (Prototyp) | Wort-Aufnahmen der [Momozì-Seite](https://biolehrer.github.io/momozi/), zur Laufzeit geladen, nicht in diesem Repository | Quellen je Datei in Momozìs `audio/CREDITS.txt`, in der App unter „Quellen & Lizenzen“ | siehe dort |

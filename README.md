@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/HSK-1%E2%80%934-e8705a" alt="HSK 1–4">
   <img src="https://img.shields.io/badge/Web--App-offline_%C2%B7_ohne_Konto-555" alt="Web-App: offline, ohne Konto">
-  <img src="https://img.shields.io/badge/Lizenz-MIT-green" alt="Lizenz: MIT">
+  <img src="https://img.shields.io/badge/Lizenz-frei%2C_nicht_kommerziell-4c9a6a" alt="Lizenz: frei, nicht kommerziell">
 </p>
 
 ![Vier Bildschirme der App: der Lernpfad mit Momo, das neue Wort 你好 nǐhǎo, eine Übung mit der Rückmeldung „Richtig!“ und die Auswahl der Stufen HSK 1 bis 4](docs/bilder/screenshots.png)
@@ -112,4 +112,4 @@ Sprechübungen für ein- und zweisilbige Wörter prüft `src/lib/speech/word-che
 
 ## Lizenz
 
-Code: MIT (`LICENSE`). Daten und Bibliotheken: [`LICENSES.md`](LICENSES.md); die Wortdaten stehen wegen HanDeDict unter CC BY-SA.
+Frei zum Lernen, Lehren und Weiterentwickeln, aber nicht zum Verkaufen: Der Code steht unter der [PolyForm Noncommercial License 1.0.0](LICENSE), die eigenen Lerninhalte und Momo unter [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Daten anderer Projekte behalten ihre Lizenzen; die Wortdaten stehen wegen HanDeDict unter CC BY-SA. Einzelheiten: [`LICENSES.md`](LICENSES.md).
