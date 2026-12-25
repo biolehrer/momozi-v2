@@ -1,0 +1,33 @@
+{
+  "level": 5,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-25"
+  },
+  "bausteine": [
+    {
+      "part": "冫",
+      "de": "Eis",
+      "unit": "h5-u01",
+      "chars": [
+        "冻"
+      ],
+      "known": [
+        "冰"
+      ]
+    },
+    {
+      "part": "扌",
+      "de": "Hand",
+      "unit": "h5-u01",
+      "chars": [
+        "挥"
+      ],
+      "known": [
+        "把",
+        "打",
+        "抱"
+      ]
+    }
+  ]
+}

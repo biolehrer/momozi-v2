@@ -1,0 +1,313 @@
+{
+  "level": 5,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-25"
+  },
+  "usage": {},
+  "groups": [
+    {
+      "id": "warten-foermlich",
+      "de": "warten",
+      "lines": [
+        {
+          "words": [
+            "等|deng3"
+          ],
+          "text": "Das alltägliche „warten“: 我等你。",
+          "cue": "warten, im Alltag"
+        },
+        {
+          "words": [
+            "等待|deng3 dai4"
+          ],
+          "text": "Länger und auf etwas, das kommen soll, eher geschrieben: 我们等待这一天已经很久了。",
+          "cue": "auf etwas warten, länger"
+        },
+        {
+          "words": [
+            "等候|deng3 hou4"
+          ],
+          "text": "Höflich, an einem bestimmten Ort, oft auf Schildern: 请在这儿等候。",
+          "cue": "warten, höflich, an einem Ort"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf einem Schild am Schalter steht: Bitte hier warten.",
+          "answer": "等候|deng3 hou4",
+          "wrong": [
+            "等待|deng3 dai4"
+          ]
+        },
+        {
+          "text": "Xinyis Eltern warten schon seit Monaten auf ihre Rückkehr.",
+          "answer": "等待|deng3 dai4",
+          "wrong": [
+            "等候|deng3 hou4"
+          ]
+        },
+        {
+          "text": "Du rufst Haoran hinterher: Warte kurz!",
+          "answer": "等|deng3",
+          "wrong": [
+            "等候|deng3 hou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abholen-empfangen",
+      "de": "abholen, empfangen",
+      "lines": [
+        {
+          "words": [
+            "接|jie1"
+          ],
+          "text": "Jemanden abholen, auch einen Anruf annehmen: 我去机场接她。",
+          "cue": "abholen, im Alltag"
+        },
+        {
+          "words": [
+            "迎接|ying2 jie1"
+          ],
+          "text": "Feierlicher und mit Vorfreude: Gäste, Heimkehrer, auch ein Fest: 大家都来迎接新年。",
+          "cue": "feierlich empfangen"
+        },
+        {
+          "words": [
+            "迎|ying2"
+          ],
+          "text": "Jemandem entgegengehen, meist mit Richtung: 他马上迎了上去。 Steckt auch in 欢迎.",
+          "cue": "entgegengehen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran sieht Xinyi am Ausgang und geht ihr sofort entgegen.",
+          "answer": "迎|ying2",
+          "wrong": [
+            "接|jie1"
+          ]
+        },
+        {
+          "text": "Die ganze Stadt bereitet sich darauf vor, das Frühlingsfest festlich zu empfangen.",
+          "answer": "迎接|ying2 jie1",
+          "wrong": [
+            "接|jie1"
+          ]
+        },
+        {
+          "text": "Dein Handy klingelt, und du nimmst den Anruf an.",
+          "answer": "接|jie1",
+          "wrong": [
+            "迎接|ying2 jie1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schenken-widmen",
+      "de": "schenken",
+      "lines": [
+        {
+          "words": [
+            "送|song4"
+          ],
+          "text": "Das alltägliche „schenken“, auch „bringen, schicken“: 我送你一本书。",
+          "cue": "schenken, im Alltag"
+        },
+        {
+          "words": [
+            "赠送|zeng4 song4"
+          ],
+          "text": "Förmlich, und im Laden „gratis dazugeben“: 买两个，赠送一个。",
+          "cue": "schenken, förmlich; gratis"
+        },
+        {
+          "words": [
+            "赠|zeng4"
+          ],
+          "text": "Schriftlich als Widmung vor dem Namen: 赠亲爱的欣怡。",
+          "cue": "Widmung: für …"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf einem Schild im Laden steht: Kauf zwei, eins gibt es gratis dazu.",
+          "answer": "赠送|zeng4 song4",
+          "wrong": [
+            "送|song4"
+          ]
+        },
+        {
+          "text": "Lena schreibt vorn ins Buch: Für Xinyi.",
+          "answer": "赠|zeng4",
+          "wrong": [
+            "送|song4"
+          ]
+        },
+        {
+          "text": "Haoran schenkt Xiaoyu Blumen zum Geburtstag.",
+          "answer": "送|song4",
+          "wrong": [
+            "赠送|zeng4 song4"
+          ]
+        }
+      ]
+    }
+  ],
+  "distinct": [
+    {
+      "words": [
+        "元旦|yuan2 dan4",
+        "新年|xin1 nian2"
+      ],
+      "why": "新年 ist das neue Jahr allgemein (新年快乐); 元旦 nur der Feiertag am 1. Januar (元旦是一月一日)."
+    },
+    {
+      "words": [
+        "想念|xiang3 nian4",
+        "想|xiang3"
+      ],
+      "why": "想 heißt vor allem „denken, möchten“; 想念 nur „vermissen“, Menschen oder Orte (我想念北京)."
+    },
+    {
+      "words": [
+        "闲|xian2",
+        "空|kong4"
+      ],
+      "why": "有空 heißt im Alltag „Zeit haben“; 闲 beschreibt, dass jemand nichts zu tun hat (他很闲)."
+    },
+    {
+      "words": [
+        "此时|ci3 shi2",
+        "现在|xian4 zai4"
+      ],
+      "why": "现在 ist das alltägliche „jetzt“; 此时 klingt geschrieben, „in diesem Moment“ (此时北京是中午)."
+    },
+    {
+      "words": [
+        "将近|jiang1 jin4",
+        "差不多|cha4 bu5 duo1"
+      ],
+      "why": "差不多 heißt auch „ungefähr gleich“ (两个差不多); 将近 steht vor Zahlen und heißt „knapp“ (将近两个小时)."
+    },
+    {
+      "words": [
+        "将近|jiang1 jin4",
+        "几乎|ji1 hu1"
+      ],
+      "why": "几乎 steht vor Verben und ganzen Aussagen (我几乎没睡); 将近 vor Zahlen und Mengen (将近一百人)."
+    },
+    {
+      "words": [
+        "将近|jiang1 jin4",
+        "差点儿|cha4 dian3 r5"
+      ],
+      "why": "差点儿 heißt „fast wäre es passiert“ (我差点儿迟到); 将近 nennt eine Menge knapp darunter (将近十点)."
+    },
+    {
+      "words": [
+        "包裹|bao1 guo3",
+        "包|bao1"
+      ],
+      "why": "包 ist die Tasche oder Packung (书包, 一包茶); 包裹 das Paket, das man mit der Post schickt."
+    },
+    {
+      "words": [
+        "薄|bao2",
+        "瘦|shou4"
+      ],
+      "why": "瘦 sagt man von Menschen und Tieren, „schlank“; 薄 von flachen Dingen wie Papier und Decken (被子很薄)."
+    },
+    {
+      "words": [
+        "薄|bao2",
+        "细|xi4"
+      ],
+      "why": "细 ist dünn wie ein Faden; 薄 flach und dünn wie Papier oder eine Decke (被子很薄)."
+    },
+    {
+      "words": [
+        "温暖|wen1 nuan3",
+        "热|re4"
+      ],
+      "why": "热 ist „heiß“ (天气很热); 温暖 angenehm warm, auch im übertragenen Sinn (温暖的家)."
+    },
+    {
+      "words": [
+        "温暖|wen1 nuan3",
+        "暖和|nuan3 huo5"
+      ],
+      "why": "暖和 sagt man im Alltag von Wetter und Kleidung (今天很暖和); 温暖 klingt geschriebener und meint auch Gefühle (温暖的家)."
+    },
+    {
+      "words": [
+        "着凉|zhao2 liang2",
+        "感冒|gan3 mao4"
+      ],
+      "why": "感冒 ist die Erkältung selbst, auch als Nomen; 着凉 heißt „sich verkühlen“, oft als Warnung (别着凉)."
+    },
+    {
+      "words": [
+        "迎|ying2",
+        "收到|shou1 dao4"
+      ],
+      "why": "收到 heißt „bekommen“, Briefe und Pakete (收到包裹); 迎 heißt, Menschen entgegenzugehen (迎了上去)."
+    },
+    {
+      "words": [
+        "到达|dao4 da2",
+        "到|dao4"
+      ],
+      "why": "到 ist das alltägliche „ankommen“ und auch „bis“; 到达 klingt förmlich, etwa bei Flügen und Zügen (飞机到达北京)."
+    },
+    {
+      "words": [
+        "拥抱|yong1 bao4",
+        "抱|bao4"
+      ],
+      "why": "抱 heißt auch „im Arm halten“ (抱孩子); 拥抱 nur „sich umarmen“, etwa beim Wiedersehen."
+    },
+    {
+      "words": [
+        "返回|fan3 hui2",
+        "回|hui2"
+      ],
+      "why": "回 ist das alltägliche „zurück“ (回家); 返回 klingt förmlich, etwa bei Reisen (返回北京)."
+    },
+    {
+      "words": [
+        "返回|fan3 hui2",
+        "回来|hui2 lai2"
+      ],
+      "why": "回来 heißt „hierher zurückkommen“, im Alltag (她回来了); 返回 ist förmlich und nennt oft das Ziel (返回北京)."
+    },
+    {
+      "words": [
+        "看望|kan4 wang4",
+        "看|kan4"
+      ],
+      "why": "看 (kàn) heißt vor allem „sehen, lesen“; 看望 nur „besuchen“, Menschen, an die man denkt (看望爷爷)."
+    },
+    {
+      "words": [
+        "停留|ting2 liu2",
+        "待|dai1"
+      ],
+      "why": "待 (dāi) ist das alltägliche „bleiben“ (在家待一天); 停留 klingt förmlich, ein Halt unterwegs (在法兰克福停留三个小时)."
+    }
+  ],
+  "examples": {
+    "我等你。": "Ich warte auf dich.",
+    "我们等待这一天已经很久了。": "Auf diesen Tag warten wir schon lange.",
+    "请在这儿等候。": "Bitte warten Sie hier.",
+    "我去机场接她。": "Ich hole sie am Flughafen ab.",
+    "大家都来迎接新年。": "Alle kommen, um das neue Jahr zu empfangen.",
+    "他马上迎了上去。": "Er geht sofort auf sie zu.",
+    "我送你一本书。": "Ich schenke dir ein Buch.",
+    "买两个，赠送一个。": "Kauf zwei, eins gibt es gratis dazu.",
+    "赠亲爱的欣怡。": "Für die liebe Xinyi."
+  }
+}

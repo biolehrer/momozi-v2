@@ -1,0 +1,821 @@
+{
+  "level": 5,
+  "stories": [
+    {
+      "id": "h5-st01",
+      "title": "Mitten im Satz",
+      "scene": "Beim Essen zur Heimkehr erzählt Xinyi ohne Pause von Hamburg.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st01-01",
+          "zh": "欣怡回到北京的第二天傍晚，她的爸爸妈妈在家附近的饭店请大家吃饭，欢迎女儿回家。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "回|hui2",
+            "到|dao4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "傍晚|bang4 wan3",
+            "她|ta1",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "家|jia1",
+            "附近|fu4 jin4",
+            "的|de5",
+            "饭店|fan4 dian4",
+            "请|qing3",
+            "大家|da4 jia1",
+            "吃|chi1",
+            "饭|fan4",
+            "欢迎|huan1 ying2",
+            "女儿|nv3 er2",
+            "回|hui2",
+            "家|jia1"
+          ],
+          "spoken": "xin1 yi2/hui2/dao4/bei3 jing1/de5/di4/er4/tian1/bang4 wan3 , ta1/de5/ba4 ba5/ma1 ma5/zai4/jia1/fu4 jin4/de5/fan4 dian4/qing3/da4 jia1/chi1/fan4 , huan1 ying2/nv3 er2/hui2/jia1 .",
+          "de": "Am Abend ihres zweiten Tages zurück in Peking laden Xinyis Eltern alle in ein Restaurant in der Nähe ein, um ihre Tochter willkommen zu heißen.",
+          "lit": "Am frühen Abend des zweiten Tages, nachdem Xinyi nach Peking zurückgekommen war, luden ihre Eltern in einem Restaurant in der Nähe alle zum Essen ein, um die Tochter zu Hause willkommen zu heißen."
+        },
+        {
+          "id": "h5-st01-02",
+          "zh": "丽娜和浩然都来了，欣怡的弟弟坐在妈妈旁边。",
+          "words": [
+            "丽娜|li4 na4",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "都|dou1",
+            "来|lai2",
+            "了|le5",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "弟弟|di4 di5",
+            "坐|zuo4",
+            "在|zai4",
+            "妈妈|ma1 ma5",
+            "旁边|pang2 bian1"
+          ],
+          "spoken": "li4 na4/he2/hao4 ran2/dou1/lai2/le5 , xin1 yi2/de5/di4 di5/zuo4/zai4/ma1 ma5/pang2 bian1 .",
+          "de": "Lena und Haoran sind gekommen, und Xinyis kleiner Bruder sitzt neben der Mutter.",
+          "lit": "Lena und Haoran sind beide gekommen, Xinyis jüngerer Bruder sitzt neben der Mutter."
+        },
+        {
+          "id": "h5-st01-03",
+          "zh": "按照北方的习惯，妈妈先给每个人点了一碗面。",
+          "words": [
+            "按照|an4 zhao4",
+            "北方|bei3 fang1",
+            "的|de5",
+            "习惯|xi2 guan4",
+            "妈妈|ma1 ma5",
+            "先|xian1",
+            "给|gei3",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "点|dian3",
+            "了|le5",
+            "一|yi1",
+            "碗|wan3",
+            "面|mian4"
+          ],
+          "spoken": "an4 zhao4/bei3 fang1/de5/xi2 guan4 , ma1 ma5/xian1/gei2/mei3/ge5/ren2/dian3/le5/yi4/wan3/mian4 .",
+          "de": "Wie es im Norden Brauch ist, bestellt die Mutter zuerst für jeden eine Schale Nudeln.",
+          "lit": "Nach der Gewohnheit des Nordens hat die Mutter zuerst jedem eine Schale Nudeln bestellt."
+        },
+        {
+          "id": "h5-st01-04",
+          "zh": "欣怡很快就吃完了自己的面，然后从包里拿出了很多东西。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "很|hen3",
+            "快|kuai4",
+            "就|jiu4",
+            "吃|chi1",
+            "完|wan2",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "面|mian4",
+            "然后|ran2 hou4",
+            "从|cong2",
+            "包|bao1",
+            "里|li3",
+            "拿|na2",
+            "出|chu1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "xin1 yi2/hen3/kuai4/jiu4/chi1/wan2/le5/zi4 ji3/de5/mian4 , ran2 hou4/cong2/bao1/li5/na2/chu1/le5/hen3/duo1/dong1 xi5 .",
+          "de": "Xinyi hat ihre Nudeln schnell aufgegessen und holt dann viele Sachen aus ihrer Tasche.",
+          "lit": "Xinyi hat sehr schnell ihre eigenen Nudeln aufgegessen und dann aus der Tasche viele Dinge herausgeholt."
+        },
+        {
+          "id": "h5-st01-05",
+          "para": true,
+          "zh": "这些都是她从汉堡带回来的特产。",
+          "words": [
+            "这些|zhe4 xie1",
+            "都|dou1",
+            "是|shi4",
+            "她|ta1",
+            "从|cong2",
+            "汉堡|han4 bao3",
+            "带|dai4",
+            "回来|hui2 lai2",
+            "的|de5",
+            "特产|te4 chan3"
+          ],
+          "spoken": "zhe4 xie1/dou1/shi4/ta1/cong2/han4 bao3/dai4/hui2 lai5/de5/te4 chan3 .",
+          "de": "Das sind alles Spezialitäten, die sie aus Hamburg mitgebracht hat.",
+          "lit": "Diese sind alle Spezialitäten, die sie aus Hamburg zurückgebracht hat."
+        },
+        {
+          "id": "h5-st01-06",
+          "zh": "她送给爸爸妈妈巧克力和茶，送给弟弟一个足球，送给丽娜一封妈妈写的信。",
+          "words": [
+            "她|ta1",
+            "送|song4",
+            "给|gei3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "巧克力|qiao3 ke4 li4",
+            "和|he2",
+            "茶|cha2",
+            "送|song4",
+            "给|gei3",
+            "弟弟|di4 di5",
+            "一|yi1",
+            "个|ge4",
+            "足球|zu2 qiu2",
+            "送|song4",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "一|yi1",
+            "封|feng1",
+            "妈妈|ma1 ma5",
+            "写|xie3",
+            "的|de5",
+            "信|xin4"
+          ],
+          "spoken": "ta1/song4/gei3/ba4 ba5/ma1 ma5/qiao3 ke4 li4/he2/cha2 , song4/gei3/di4 di5/yi2/ge5/zu2 qiu2 , song4/gei3/li4 na4/yi4/feng1/ma1 ma5/xie3/de5/xin4 .",
+          "de": "Ihren Eltern schenkt sie Schokolade und Tee, ihrem Bruder einen Fußball und Lena einen Brief von deren Mutter.",
+          "lit": "Sie schenkt Papa und Mama Schokolade und Tee, schenkt dem Bruder einen Fußball, schenkt Lena einen Brief, den die Mutter geschrieben hat."
+        },
+        {
+          "id": "h5-st01-07",
+          "zh": "给浩然的是一双拖鞋，浩然拿在手里看了半天。",
+          "words": [
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "是|shi4",
+            "一|yi1",
+            "双|shuang1",
+            "拖鞋|tuo1 xie2",
+            "浩然|hao4 ran2",
+            "拿|na2",
+            "在|zai4",
+            "手|shou3",
+            "里|li3",
+            "看|kan4",
+            "了|le5",
+            "半天|ban4 tian1"
+          ],
+          "spoken": "gei3/hao4 ran2/de5/shi4/yi4/shuang1/tuo1 xie2 , hao4 ran2/na2/zai4/shou3/li5/kan4/le5/ban4 tian1 .",
+          "de": "Für Haoran gibt es ein Paar Hausschuhe, und Haoran betrachtet sie lange in der Hand.",
+          "lit": "Das für Haoran ist ein Paar Hausschuhe, Haoran hält sie in der Hand und sieht sie lange an."
+        },
+        {
+          "id": "h5-st01-08",
+          "zh": "欣怡解释说，浩然冬天在家里常常着凉，有了这双温暖的拖鞋，他就不会再感冒了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "解释|jie3 shi4",
+            "说|shuo1",
+            "浩然|hao4 ran2",
+            "冬天|dong1 tian1",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "常常|chang2 chang2",
+            "着凉|zhao2 liang2",
+            "有|you3",
+            "了|le5",
+            "这|zhe4",
+            "双|shuang1",
+            "温暖|wen1 nuan3",
+            "的|de5",
+            "拖鞋|tuo1 xie2",
+            "他|ta1",
+            "就|jiu4",
+            "不|bu4",
+            "会|hui4",
+            "再|zai4",
+            "感冒|gan3 mao4",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/jie3 shi4/shuo1 , hao4 ran2/dong1 tian1/zai4/jia1/li5/chang2 chang2/zhao2 liang2 , you3/le5/zhe4/shuang1/wen1 nuan3/de5/tuo1 xie2 , ta1/jiu4/bu2/hui4/zai4/gan3 mao4/le5 .",
+          "de": "Xinyi erklärt, dass Haoran sich im Winter zu Hause oft erkältet; mit diesen warmen Hausschuhen wird er nicht mehr krank.",
+          "lit": "Xinyi erklärt, Haoran erkältet sich im Winter zu Hause oft; wenn er diese warmen Hausschuhe hat, wird er keine Erkältung mehr bekommen."
+        },
+        {
+          "id": "h5-st01-09",
+          "para": true,
+          "zh": "然后欣怡开始讲她在汉堡的生活：丽娜家的狗，下个不停的雨，还有她在法兰克福停留的三个小时。",
+          "words": [
+            "然后|ran2 hou4",
+            "欣怡|xin1 yi2",
+            "开始|kai1 shi3",
+            "讲|jiang3",
+            "她|ta1",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "丽娜|li4 na4",
+            "家|jia1",
+            "的|de5",
+            "狗|gou3",
+            "下|xia4",
+            "个|ge4",
+            "不|bu4",
+            "停|ting2",
+            "的|de5",
+            "雨|yu3",
+            "还|hai2",
+            "有|you3",
+            "她|ta1",
+            "在|zai4",
+            "法兰克福|fa3 lan2 ke4 fu2",
+            "停留|ting2 liu2",
+            "的|de5",
+            "三|san1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "ran2 hou4/xin1 yi2/kai1 shi2/jiang3/ta1/zai4/han4 bao3/de5/sheng1 huo2 : li4 na4/jia1/de5/gou3 , xia4/ge5/bu4/ting2/de5/yu3 , hai2/you3/ta1/zai4/fa3 lan2 ke4 fu2/ting2 liu2/de5/san1/ge5/xiao3 shi2 .",
+          "de": "Dann fängt Xinyi an, von ihrem Leben in Hamburg zu erzählen: von Lenas Hund, vom Regen, der nicht aufhören wollte, und von den drei Stunden Aufenthalt in Frankfurt.",
+          "lit": "Dann beginnt Xinyi, ihr Leben in Hamburg zu erzählen: der Hund von Lenas Familie, der Regen, der ohne Halt fiel, und auch die drei Stunden, die sie in Frankfurt Aufenthalt hatte."
+        },
+        {
+          "id": "h5-st01-10",
+          "zh": "她还讲了春节的行程：先去看望爷爷奶奶，春天再和爸爸妈妈一起前往爷爷的老家。",
+          "words": [
+            "她|ta1",
+            "还|hai2",
+            "讲|jiang3",
+            "了|le5",
+            "春节|chun1 jie2",
+            "的|de5",
+            "行程|xing2 cheng2",
+            "先|xian1",
+            "去|qu4",
+            "看望|kan4 wang4",
+            "爷爷|ye2 ye5",
+            "奶奶|nai3 nai5",
+            "春天|chun1 tian1",
+            "再|zai4",
+            "和|he2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "一起|yi4 qi3",
+            "前往|qian2 wang3",
+            "爷爷|ye2 ye5",
+            "的|de5",
+            "老家|lao3 jia1"
+          ],
+          "spoken": "ta1/hai2/jiang3/le5/chun1 jie2/de5/xing2 cheng2 : xian1/qu4/kan4 wang4/ye2 ye5/nai3 nai5 , chun1 tian1/zai4/he2/ba4 ba5/ma1 ma5/yi4 qi3/qian2 wang3/ye2 ye5/de5/lao3 jia1 .",
+          "de": "Sie erzählt auch von ihren Plänen fürs Frühlingsfest: erst Opa und Oma besuchen, im Frühling dann mit den Eltern in Opas Heimatdorf fahren.",
+          "lit": "Sie hat auch den Reiseplan fürs Frühlingsfest erzählt: zuerst Opa und Oma besuchen, im Frühling dann zusammen mit Papa und Mama in Opas Heimatort reisen."
+        },
+        {
+          "id": "h5-st01-11",
+          "zh": "大家都很想听，可是谁也没有机会说一句。",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "很|hen3",
+            "想|xiang3",
+            "听|ting1",
+            "可是|ke3 shi4",
+            "谁|shei2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "机会|ji1 hui4",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4"
+          ],
+          "spoken": "da4 jia1/dou1/hen2/xiang3/ting1 , ke3 shi4/shei2/ye3/mei2 you3/ji1 hui4/shuo1/yi2/ju4 .",
+          "de": "Alle hören gern zu, aber keiner kommt auch nur mit einem Satz zu Wort.",
+          "lit": "Alle wollen sehr gern zuhören, aber niemand hat die Gelegenheit, einen Satz zu sagen."
+        },
+        {
+          "id": "h5-st01-12",
+          "zh": "丽娜发现，欣怡的眼睛越来越小，说得也越来越慢。",
+          "words": [
+            "丽娜|li4 na4",
+            "发现|fa1 xian4",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "小|xiao3",
+            "说|shuo1",
+            "得|de5",
+            "也|ye3",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "慢|man4"
+          ],
+          "spoken": "li4 na4/fa1 xian4 , xin1 yi2/de5/yan3 jing5/yue4/lai2/yue4/xiao3 , shuo1/de5/ye3/yue4/lai2/yue4/man4 .",
+          "de": "Lena bemerkt, dass Xinyis Augen immer kleiner werden und sie immer langsamer spricht.",
+          "lit": "Lena entdeckt, Xinyis Augen werden immer kleiner, und sie spricht auch immer langsamer."
+        },
+        {
+          "id": "h5-st01-13",
+          "zh": "因为有七个小时的时差，她昨天晚上几乎没睡，今天又忙了整整一天。",
+          "words": [
+            "因为|yin1 wei4",
+            "有|you3",
+            "七|qi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "的|de5",
+            "时差|shi2 cha1",
+            "她|ta1",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "几乎|ji1 hu1",
+            "没|mei2",
+            "睡|shui4",
+            "今天|jin1 tian1",
+            "又|you4",
+            "忙|mang2",
+            "了|le5",
+            "整整|zheng3 zheng3",
+            "一|yi1",
+            "天|tian1"
+          ],
+          "spoken": "yin1 wei4/you3/qi1/ge5/xiao3 shi2/de5/shi2 cha1 , ta1/zuo2 tian1/wan3 shang5/ji1 hu1/mei2/shui4 , jin1 tian1/you4/mang2/le5/zheng2 zheng3/yi4/tian1 .",
+          "de": "Wegen der sieben Stunden Zeitverschiebung hat sie letzte Nacht fast nicht geschlafen, und heute war sie den ganzen Tag beschäftigt.",
+          "lit": "Weil es sieben Stunden Zeitunterschied gibt, hat sie gestern Abend fast nicht geschlafen, heute ist sie wieder einen ganzen Tag beschäftigt gewesen."
+        },
+        {
+          "id": "h5-st01-14",
+          "para": true,
+          "zh": "讲到汉堡的雪的时候，她说着说着，就不说了。",
+          "words": [
+            "讲|jiang3",
+            "到|dao4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "雪|xue3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "说|shuo1",
+            "着|zhe5",
+            "说|shuo1",
+            "着|zhe5",
+            "就|jiu4",
+            "不|bu4",
+            "说|shuo1",
+            "了|le5"
+          ],
+          "spoken": "jiang3/dao4/han4 bao3/de5/xue3/de5/shi2 hou5 , ta1/shuo1/zhe5/shuo1/zhe5 , jiu4/bu4/shuo1/le5 .",
+          "de": "Als sie gerade von Hamburgs Schnee erzählt, hört sie mitten im Erzählen auf zu reden.",
+          "lit": "Als sie beim Schnee in Hamburg angelangt war, sprach sie und sprach, und dann sprach sie nicht mehr."
+        },
+        {
+          "id": "h5-st01-15",
+          "zh": "大家一看，原来她已经睡着了，手里的筷子也没有放下。",
+          "words": [
+            "大家|da4 jia1",
+            "一|yi1",
+            "看|kan4",
+            "原来|yuan2 lai2",
+            "她|ta1",
+            "已经|yi3 jing1",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5",
+            "手|shou3",
+            "里|li3",
+            "的|de5",
+            "筷子|kuai4 zi5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "放|fang4",
+            "下|xia4"
+          ],
+          "spoken": "da4 jia1/yi2/kan4 , yuan2 lai2/ta1/yi3 jing1/shui4/zhao2/le5 , shou3/li5/de5/kuai4 zi5/ye3/mei2 you3/fang4/xia4 .",
+          "de": "Alle schauen hin: Sie ist eingeschlafen, und die Stäbchen hat sie nicht einmal aus der Hand gelegt.",
+          "lit": "Alle schauen, und es stellt sich heraus, dass sie schon eingeschlafen ist; die Stäbchen in der Hand hat sie auch nicht hingelegt."
+        },
+        {
+          "id": "h5-st01-16",
+          "zh": "弟弟想叫她，妈妈对他挥了挥手，让他别说话。",
+          "words": [
+            "弟弟|di4 di5",
+            "想|xiang3",
+            "叫|jiao4",
+            "她|ta1",
+            "妈妈|ma1 ma5",
+            "对|dui4",
+            "他|ta1",
+            "挥|hui1",
+            "了|le5",
+            "挥|hui1",
+            "手|shou3",
+            "让|rang4",
+            "他|ta1",
+            "别|bie2",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "di4 di5/xiang3/jiao4/ta1 , ma1 ma5/dui4/ta1/hui1/le5/hui1/shou3 , rang4/ta1/bie2/shuo1 hua4 .",
+          "de": "Der Bruder will sie rufen, aber die Mutter winkt ab, er soll still sein.",
+          "lit": "Der jüngere Bruder will sie rufen, die Mutter winkt ihm mit der Hand zu und lässt ihn nicht sprechen."
+        },
+        {
+          "id": "h5-st01-17",
+          "zh": "然后妈妈脱下自己的外套，轻轻地放在女儿身上。",
+          "words": [
+            "然后|ran2 hou4",
+            "妈妈|ma1 ma5",
+            "脱|tuo1",
+            "下|xia4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "外套|wai4 tao4",
+            "轻|qing1",
+            "轻|qing1",
+            "地|de5",
+            "放|fang4",
+            "在|zai4",
+            "女儿|nv3 er2",
+            "身|shen1",
+            "上|shang4"
+          ],
+          "spoken": "ran2 hou4/ma1 ma5/tuo1/xia4/zi4 ji3/de5/wai4 tao4 , qing1/qing1/de5/fang4/zai4/nv3 er2/shen1/shang4 .",
+          "de": "Dann zieht die Mutter ihre eigene Jacke aus und legt sie ihrer Tochter sanft über.",
+          "lit": "Dann zieht die Mutter ihren eigenen Mantel aus und legt ihn leicht auf den Körper der Tochter."
+        },
+        {
+          "id": "h5-st01-18",
+          "para": true,
+          "zh": "爸爸笑着说，汉堡的事，改天再听吧。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "事|shi4",
+            "改天|gai3 tian1",
+            "再|zai4",
+            "听|ting1",
+            "吧|ba5"
+          ],
+          "spoken": "ba4 ba5/xiao4/zhe5/shuo1 , han4 bao3/de5/shi4 , gai3 tian1/zai4/ting1/ba5 .",
+          "de": "Der Vater meint lächelnd, die Geschichten aus Hamburg könne man ja ein andermal hören.",
+          "lit": "Der Vater sagt lachend, die Sachen aus Hamburg hört man an einem anderen Tag."
+        },
+        {
+          "id": "h5-st01-19",
+          "zh": "大家都笑了，可是谁也不想叫醒这个刚回家的宝贝。",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "谁|shei2",
+            "也|ye3",
+            "不|bu4",
+            "想|xiang3",
+            "叫|jiao4",
+            "醒|xing3",
+            "这个|zhe4 ge5",
+            "刚|gang1",
+            "回|hui2",
+            "家|jia1",
+            "的|de5",
+            "宝贝|bao3 bei4"
+          ],
+          "spoken": "da4 jia1/dou1/xiao4/le5 , ke3 shi4/shei2/ye3/bu4/xiang3/jiao4/xing3/zhe4 ge5/gang1/hui2/jia1/de5/bao3 bei4 .",
+          "de": "Alle lachen, aber niemand will den Schatz wecken, der gerade erst nach Hause gekommen ist.",
+          "lit": "Alle lachen, aber keiner will diesen Schatz wecken, der gerade nach Hause zurückgekommen ist."
+        },
+        {
+          "id": "h5-st01-20",
+          "zh": "所以那天晚上，没有人知道汉堡的雪后来怎么样了。",
+          "words": [
+            "所以|suo3 yi3",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "没有|mei2 you3",
+            "人|ren2",
+            "知道|zhi1 dao4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "雪|xue3",
+            "后来|hou4 lai2",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi3/na4/tian1/wan3 shang5 , mei2 you3/ren2/zhi1 dao4/han4 bao3/de5/xue3/hou4 lai2/zen3 me5 yang4/le5 .",
+          "de": "Darum hat an diesem Abend niemand erfahren, wie es mit dem Schnee in Hamburg weiterging.",
+          "lit": "Darum wusste an jenem Abend niemand, wie es mit dem Schnee in Hamburg später wurde."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum laden Xinyis Eltern alle zum Essen ein?",
+          "options": [
+            "Ihre Tochter ist zurück.",
+            "Xinyi hat Geburtstag.",
+            "Es ist Frühlingsfest."
+          ],
+          "answer": 0,
+          "at": "h5-st01-01"
+        },
+        {
+          "q": "Was bestellt die Mutter zuerst für jeden?",
+          "options": [
+            "eine Schale Nudeln",
+            "Jiaozi",
+            "deutsche Schokolade"
+          ],
+          "answer": 0,
+          "at": "h5-st01-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st01-05",
+          "at": "h5-st01-08",
+          "q": {
+            "id": "h5-st01-q1",
+            "zh": "欣怡给大家带了什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "给|gei3",
+              "大家|da4 jia1",
+              "带|dai4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/gei3/da4 jia1/dai4/le5/shen2 me5 ?",
+            "de": "Was hat Xinyi allen mitgebracht?"
+          },
+          "options": [
+            {
+              "id": "h5-st01-q1a",
+              "zh": "巧克力、茶、足球、信和拖鞋。",
+              "words": [
+                "巧克力|qiao3 ke4 li4",
+                "茶|cha2",
+                "足球|zu2 qiu2",
+                "信|xin4",
+                "和|he2",
+                "拖鞋|tuo1 xie2"
+              ],
+              "spoken": "qiao3 ke4 li4 , cha2 , zu2 qiu2 , xin4/he2/tuo1 xie2 .",
+              "de": "Schokolade, Tee, einen Fußball, einen Brief und Hausschuhe."
+            },
+            {
+              "id": "h5-st01-q1b",
+              "zh": "只有巧克力。",
+              "words": [
+                "只有|zhi3 you3",
+                "巧克力|qiao3 ke4 li4"
+              ],
+              "spoken": "zhi2 you2/qiao3 ke4 li4 .",
+              "de": "Nur Schokolade."
+            },
+            {
+              "id": "h5-st01-q1c",
+              "zh": "一碗面和一双筷子。",
+              "words": [
+                "一|yi1",
+                "碗|wan3",
+                "面|mian4",
+                "和|he2",
+                "一|yi1",
+                "双|shuang1",
+                "筷子|kuai4 zi5"
+              ],
+              "spoken": "yi4/wan3/mian4/he2/yi4/shuang1/kuai4 zi5 .",
+              "de": "Eine Schale Nudeln und ein Paar Stäbchen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum bekommt Haoran Hausschuhe?",
+          "options": [
+            "Er erkältet sich im Winter zu Hause oft.",
+            "Er hat keine Schuhe.",
+            "Er wollte sich welche wünschen."
+          ],
+          "answer": 0,
+          "at": "h5-st01-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st01-09",
+          "gap": 24,
+          "wrong": [
+            "赠送|zeng4 song4",
+            "前往|qian2 wang3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st01-09",
+          "at": "h5-st01-13",
+          "q": {
+            "id": "h5-st01-q2",
+            "zh": "为什么欣怡的眼睛越来越小？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "眼睛|yan3 jing5",
+              "越|yue4",
+              "来|lai2",
+              "越|yue4",
+              "小|xiao3"
+            ],
+            "spoken": "wei4 shen2 me5/xin1 yi2/de5/yan3 jing5/yue4/lai2/yue4/xiao3 ?",
+            "de": "Warum werden Xinyis Augen immer kleiner?"
+          },
+          "options": [
+            {
+              "id": "h5-st01-q2a",
+              "zh": "因为时差，她昨天晚上几乎没睡。",
+              "words": [
+                "因为|yin1 wei4",
+                "时差|shi2 cha1",
+                "她|ta1",
+                "昨天|zuo2 tian1",
+                "晚上|wan3 shang5",
+                "几乎|ji1 hu1",
+                "没|mei2",
+                "睡|shui4"
+              ],
+              "spoken": "yin1 wei4/shi2 cha1 , ta1/zuo2 tian1/wan3 shang5/ji1 hu1/mei2/shui4 .",
+              "de": "Wegen der Zeitverschiebung hat sie letzte Nacht kaum geschlafen."
+            },
+            {
+              "id": "h5-st01-q2b",
+              "zh": "因为她想念汉堡。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "想念|xiang3 nian4",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "yin1 wei4/ta1/xiang3 nian4/han4 bao3 .",
+              "de": "Weil sie Hamburg vermisst."
+            },
+            {
+              "id": "h5-st01-q2c",
+              "zh": "因为饭店里的灯太亮了。",
+              "words": [
+                "因为|yin1 wei4",
+                "饭店|fan4 dian4",
+                "里|li3",
+                "的|de5",
+                "灯|deng1",
+                "太|tai4",
+                "亮|liang4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/fan4 dian4/li5/de5/deng1/tai4/liang4/le5 .",
+              "de": "Weil das Licht im Restaurant zu hell ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h5-st01-14",
+            "h5-st01-15",
+            "h5-st01-16",
+            "h5-st01-17"
+          ]
+        },
+        {
+          "q": "Was tut die Mutter, als Xinyi schläft?",
+          "options": [
+            "Sie legt ihr ihre Jacke über.",
+            "Sie weckt sie.",
+            "Sie erzählt weiter von Hamburg."
+          ],
+          "answer": 0,
+          "at": "h5-st01-17"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st01-18",
+          "at": "h5-st01-20",
+          "q": {
+            "id": "h5-st01-q3",
+            "zh": "大家为什么不叫醒欣怡？",
+            "words": [
+              "大家|da4 jia1",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "叫|jiao4",
+              "醒|xing3",
+              "欣怡|xin1 yi2"
+            ],
+            "spoken": "da4 jia1/wei4 shen2 me5/bu2/jiao4/xing3/xin1 yi2 ?",
+            "de": "Warum weckt niemand Xinyi?"
+          },
+          "options": [
+            {
+              "id": "h5-st01-q3a",
+              "zh": "因为谁也不想叫醒刚回家的欣怡。",
+              "words": [
+                "因为|yin1 wei4",
+                "谁|shei2",
+                "也|ye3",
+                "不|bu4",
+                "想|xiang3",
+                "叫|jiao4",
+                "醒|xing3",
+                "刚|gang1",
+                "回|hui2",
+                "家|jia1",
+                "的|de5",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "yin1 wei4/shei2/ye3/bu4/xiang3/jiao4/xing3/gang1/hui2/jia1/de5/xin1 yi2 .",
+              "de": "Weil niemand die gerade Heimgekehrte wecken will."
+            },
+            {
+              "id": "h5-st01-q3b",
+              "zh": "因为大家都已经回家了。",
+              "words": [
+                "因为|yin1 wei4",
+                "大家|da4 jia1",
+                "都|dou1",
+                "已经|yi3 jing1",
+                "回|hui2",
+                "家|jia1",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/da4 jia1/dou1/yi3 jing1/hui2/jia1/le5 .",
+              "de": "Weil alle schon nach Hause gegangen sind."
+            },
+            {
+              "id": "h5-st01-q3c",
+              "zh": "因为爸爸想听汉堡的雪。",
+              "words": [
+                "因为|yin1 wei4",
+                "爸爸|ba4 ba5",
+                "想|xiang3",
+                "听|ting1",
+                "汉堡|han4 bao3",
+                "的|de5",
+                "雪|xue3"
+              ],
+              "spoken": "yin1 wei4/ba4 ba5/xiang3/ting1/han4 bao3/de5/xue3 .",
+              "de": "Weil der Vater vom Schnee in Hamburg hören will."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "特产|te4 chan3",
+            "行程|xing2 cheng2",
+            "停留|ting2 liu2",
+            "宝贝|bao3 bei4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    }
+  ]
+}
