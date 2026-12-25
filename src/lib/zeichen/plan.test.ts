@@ -8,6 +8,7 @@ import {
   CREDIT_RETENTION,
   dayString,
   dueOf,
+  FIRM_DAYS,
   isDue,
   mixNew,
   NEW_TYPE_MAX_WAIT,
@@ -138,7 +139,7 @@ describe('Überblick und Übungsrunde', () => {
 
   it('zählt fällige Karten, neue Wörter und gelernte Wörter', () => {
     const ov = overviewOf(words, cards, { enabled: ALL, newLimit: 1, now: NOW })
-    expect(ov).toEqual({ due: 1, newToday: 1, learned: 1, secure: 0, total: 3, next: [mixed[0]] })
+    expect(ov).toEqual({ due: 1, newToday: 1, learned: 1, secure: 0, firm: 0, total: 3, next: [mixed[0]] })
     expect(overviewOf(words, cards, { enabled: ALL, newLimit: 0, now: NOW }).newToday).toBe(0)
     expect(overviewOf(words, cards, { enabled: ALL, newLimit: Infinity, now: NOW }).newToday).toBe(2)
   })
@@ -170,6 +171,15 @@ describe('Überblick und Übungsrunde', () => {
     expect(secure(all(SECURE_DAYS, 'pinyin'), { ...ALL, pinyin: false })).toBe(1)
     // vergessen und neu gelernt: wackelt wieder
     expect(secure(all(SECURE_DAYS + 10, undefined, State.Relearning))).toBe(0)
+
+    // dazwischen gefestigt: jede Abfrageart hält mindestens FIRM_DAYS Tage, die schwächste entscheidet
+    const firm = (m: Map<string, CardRecord>) => overviewOf([hao], m, { enabled: ALL, newLimit: 0, now: NOW })
+    expect(firm(all(FIRM_DAYS))).toMatchObject({ learned: 1, secure: 0, firm: 1 })
+    expect(firm(all(SECURE_DAYS - 1))).toMatchObject({ secure: 0, firm: 1 })
+    expect(firm(all(FIRM_DAYS - 1))).toMatchObject({ secure: 0, firm: 0 })
+    // sicher zählt nicht noch einmal als gefestigt
+    expect(firm(all(SECURE_DAYS))).toMatchObject({ secure: 1, firm: 0 })
+    expect(firm(all(FIRM_DAYS, 'pinyin'))).toMatchObject({ firm: 0 })
   })
 
   it('„Markiert“ übt alle Karten, auch nicht fällige', () => {

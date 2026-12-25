@@ -17,6 +17,13 @@ export function cardId(key: string, type: QuizType): string {
 /** Ab so vielen Tagen Stabilität (FSRS: Abstand, nach dem man die Karte noch zu 90 % weiß) gilt eine Karte als sicher */
 export const SECURE_DAYS = 21
 
+/**
+ * Ab so vielen Tagen Stabilität gilt eine Karte als gefestigt: die Stufe zwischen „am Lernen“ und „sicher“. Bis jede
+ * Abfrageart drei Wochen hält, vergehen bei täglichem Üben meist drei bis vier Wochen; ohne Zwischenstufe stand fast
+ * alles so lange unter „am Lernen“, vom gestern neuen Wort bis zum fast sicheren.
+ */
+export const FIRM_DAYS = 7
+
 /** so viele der neuen Wörter von heute zeigt der Überblick („Als Nächstes“) */
 export const NEXT_SHOWN = 8
 
@@ -111,14 +118,16 @@ export interface Overview {
   learned: number
   /** davon sicher: jede Abfrageart in der Wiederholung mit mindestens SECURE_DAYS Tagen Stabilität */
   secure: number
+  /** davon gefestigt, aber noch nicht sicher: jede Abfrageart mit mindestens FIRM_DAYS Tagen Stabilität */
+  firm: number
   total: number
   /** die ersten der neuen Wörter von heute, in der Reihenfolge, in der sie kommen (höchstens NEXT_SHOWN) */
   next: Word[]
 }
 
-/** Sicher gelernt: Für jede eingeschaltete Abfrageart gibt es eine Karte, und keine wackelt mehr */
-function isSecure(cards: readonly (CardRecord | undefined)[]): boolean {
-  return cards.length > 0 && cards.every((c) => !!c && c.fsrs.state === State.Review && c.fsrs.stability >= SECURE_DAYS)
+/** Für jede eingeschaltete Abfrageart gibt es eine Karte, und jede hält mindestens `days` Tage */
+function holds(cards: readonly (CardRecord | undefined)[], days: number): boolean {
+  return cards.length > 0 && cards.every((c) => !!c && c.fsrs.state === State.Review && c.fsrs.stability >= days)
 }
 
 /**
@@ -265,6 +274,7 @@ function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>,
   const fresh: Word[] = []
   let known = 0
   let secure = 0
+  let firm = 0
   for (const w of words) {
     const k = wordKey(w)
     const types = typesFor(w, o.enabled)
@@ -275,24 +285,26 @@ function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>,
       continue
     }
     known++
-    if (isSecure(existing)) secure++
+    if (holds(existing, SECURE_DAYS)) secure++
+    else if (holds(existing, FIRM_DAYS)) firm++
     const picks = o.everything ? types.map((type, i) => ({ type, card: existing[i] })) : pickForWord(types, existing, o.now, end)
     for (const { type, card } of picks) {
       due.push({ item: { kind: 'quiz', word: w, type }, at: card ? new Date(card.fsrs.due).getTime() : 0 })
     }
   }
-  return { due, fresh: mixNew(fresh, dayString(new Date(o.now))), known, secure }
+  return { due, fresh: mixNew(fresh, dayString(new Date(o.now))), known, secure, firm }
 }
 
 /** Überblick: fällige Karten, neue Wörter für heute, gelernte Wörter */
 export function overviewOf(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>, o: PlanOptions): Overview {
-  const { due, fresh, known, secure } = collect(words, cards, o)
+  const { due, fresh, known, secure, firm } = collect(words, cards, o)
   const newToday = Math.max(0, Math.min(fresh.length, o.newLimit))
   return {
     due: due.length,
     newToday,
     learned: known,
     secure,
+    firm,
     total: words.length,
     next: fresh.slice(0, Math.min(newToday, NEXT_SHOWN)),
   }
