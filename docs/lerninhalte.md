@@ -66,6 +66,7 @@ Ein Vermerk von Claude (`"by": "Claude"`) gilt als Freigabe: Dahinter stehen die
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
 - Einheit: `icon` (optional) ist ihr Symbol in der Siegel-Sammlung und im Lehrplan, ein Name aus `src/lib/icons.ts` (neue Zeichnungen im Stil der übrigen). `goal` (optional, höchstens 160 Zeichen) sagt grob, was man in der Einheit lernt („Du lernst …“), ohne Lektionstitel oder Wörter aufzuzählen; es steht in der Übersicht der Einheit und im Lehrplan.
+- `teil` der Einheit (ab HSK 5, 1 oder 2): Eine große Stufe ist in zwei Teile gegliedert, die sich wie zwei eng gekoppelte Stufen anfühlen, technisch aber eine Stufe bleiben (eine Wortliste, IDs `h5-…`). Entweder tragen alle Einheiten der Stufe ihren Teil oder keine, die von Teil 1 stehen zuerst. Der Test (`kind: "test"`) am Ende von Teil 1 ist der Zwischentest (Abschnitt „Abschlusstest“), der am Ende von Teil 2 der Abschlusstest.
 - `goal` der Lektion (Pflicht, ein Satz, höchstens 130 Zeichen): was man danach kann („Du kannst …“, bei Tests „Du zeigst …“). Es steht im Fenster unter der Station im Pfad und im Lehrplan.
 - `scene` (optional, höchstens 100 Zeichen): die Alltagsszene, in der die Sätze der Lektion spielen, sichtbar im Lehrplan. Figuren und ausführliche Szenen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
 - Der Lehrplan (Optionen → Lehrplan, `src/lib/syllabus.ts`) entsteht aus denselben Daten und zeigt nur geprüfte Lektionen.
@@ -282,6 +283,8 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 
 - `readFill`: Satz `{ "id", "block", "text": [Stücke des Texts ohne die Lücken, je eine Zeile], "options": [die Satzteile, je eine Zeile, so viele wie Lücken], "items": [{ "at": Lücke nach so vielen Stücken, "answer": Stelle des Satzteils }] }`. Die Lücken stehen in Reihenfolge, nie zwei direkt hintereinander; jeder Satzteil passt in genau eine Lücke, und die Lösungen stehen nicht der Reihe nach. Die Satzteile sollen sich durch Inhalt und Satzbau (而且, 不光, 可以) unterscheiden, nicht nur durch ein Wort.
 - `writeText`: Satz `{ "id", "items": [{ "topic": Thema auf Deutsch, "lines": [{ "line": Zeile (3 bis 16 Wörter), "alt": [weitere Fassungen] }, …] }] }` mit genau einer Aufgabe. Zusammen mindestens 80 Schriftzeichen wie der Aufsatz der Prüfung. Jeder Satz wird wie `writeSentence` gewertet; die Aufgabe zählt, wenn höchstens ein Satz nicht stimmt (`EXAM_TEXT_WRONG_MAX`). Einen freien Aufsatz könnte die App nicht werten.
+
+**Zwischentest (ab HSK 5):** In einer Stufe in zwei Teilen (`teil` der Einheiten) steht am Ende von Teil 1 ein Test im selben Aufbau wie der Abschlusstest, aber nur mit den Wörtern von Teil 1. Seine Sätze stehen in derselben `exam.json` und tragen `"teil": 1`; der Abschlusstest am Ende von Teil 2 nimmt alle Sätze ohne `teil` (`examOfLesson` in `src/lib/exam.ts`). Beide brauchen drei Sätze je Block. Die Inhaltsprüfung prüft die Sätze des Zwischentests mit den Wörtern bis zu seiner Stelle; solange es Teil 2 noch nicht gibt, verlangt sie keine Sätze für den Abschlusstest.
 
 **HSK 5:** 72 Aufgaben ohne Pinyin, Hören (35, etwa 25 Minuten), Lesen (35) und Schreiben (2) zusammen in 75 Minuten (Prüfung: 35 und 40). Antworten A–D. Wie viele Fragen genau zu welchem Text gehören, zeigt das Musterheft nur an Beispielen; die Gruppen sind so gewählt, dass die Zahlen der Teile stimmen (`groups` je Block: so viele Fragen je Text; die erste hat den Text, die weiteren nicht). Teile ohne eigene Sätze je Block nehmen in jeden Block einen Satz seiner Größe.
 
@@ -761,6 +764,8 @@ Neues soll nach seiner Einführung wiederkommen, und eine Stufe soll sich steige
 - Mindestens 80 % der neuen Wörter der Stufe davor stehen in Lernsätzen dieser Stufe.
 - Jede Hälfte der Stufe hat eine Wiederholungslektion ohne neue Wörter (wie h3-l25a und h3-l50a).
 - Geschichten (ohne Alltagstexte), Gespräche und Podcasts sind im letzten Drittel des Pfads im Mittel mindestens 15 % länger als im ersten. Ab HSK 4 sollen die letzten Rollen den oberen Rand des Textbands erreichen.
+
+Eine Stufe in zwei Teilen (ab HSK 5) misst jeden Teil wie eine eigene Stufe, sobald sein Test im Pfad steht: Teil 1 mit dem Zwischentest, auch bevor es Teil 2 gibt. Gezählt werden nur die Lernsätze und Lektionen des Teils; eine Regelkarte aus Teil 1 muss also schon in Teil 1 dreimal wiederkommen, und jeder Teil hat in jeder Hälfte eine Wiederholungslektion. Die Stufe davor ist für Teil 1 die vorige Stufe, für Teil 2 Teil 1.
 
 ## Übungsteile: wie viel Neues ein Teil bringt
 

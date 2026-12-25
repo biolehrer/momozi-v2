@@ -28,7 +28,9 @@
       ? ['Die Meisterprüfung dieser Rolle', 'sie']
       : target.kind === 'unit'
         ? ['Das Training dieser Einheit', 'es']
-        : (NAMES[(step?.kind === 'geschichte' && course.data?.texts.get(step.id)?.form) || (step?.kind ?? 'neu')] ?? ['Dieser Schritt', 'er']),
+        : step?.kind === 'test' && step.teil === 1
+          ? ['Dieser Zwischentest', 'er']
+          : (NAMES[(step?.kind === 'geschichte' && course.data?.texts.get(step.id)?.form) || (step?.kind ?? 'neu')] ?? ['Dieser Schritt', 'er']),
   )
   const what = $derived(name[0])
   const when = $derived(

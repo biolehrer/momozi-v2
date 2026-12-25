@@ -7,6 +7,8 @@
 //   - Aufbau: genau die Formen der Stufe (EXAM_LAYOUTS in src/lib/exam.ts), jede mit mindestens einem Satz je Block
 //     (Teile mit zehn Aufgaben: zwei); ein Satz hat eine id „h<N>-pt-…“, ein Beispiel und genau EXAM_ITEMS Aufgaben;
 //     Prüfvermerk (fehlt er, ein Hinweis: der Satz erscheint nicht)
+//   - Zwischentest (ab HSK 5, Stufe in zwei Teilen): Sätze mit `teil: 1` sind ein eigener Test im selben Aufbau, geprüft
+//     mit den Wörtern bis zum Ende von Teil 1 (`ctx.teil`); der Abschlusstest nimmt die Sätze ohne `teil`
 //   - Zeilen: Form wie ein Satz; nur erlaubte Wörter (`allowed`: bis zum Test gelernt, dazu Namen, Orte und Sprachen);
 //     IDs eindeutig, auch gegenüber Sätzen und Texten
 //   - Hören: jede Zeile zum Hören hat eine Stimme (voice f oder m), sonst keine; in Teil 4 beginnt die Frage mit „问：“
@@ -84,6 +86,13 @@ export interface ExamRulesContext {
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
   today: string
+  /**
+   * 1: die Sätze des Zwischentests am Ende von Teil 1 (ab HSK 5, Feld `teil`) prüfen, mit den Wörtern bis dorthin; ohne:
+   * die Sätze des Abschlusstests (alle ohne `teil`) und die Datei selbst
+   */
+  teil?: 1
+  /** nur die Datei prüfen (Formen, Stufe), keine Sätze: eine Stufe in zwei Teilen, die erst Teil 1 hat */
+  fileOnly?: boolean
 }
 
 export interface ExamReport {
@@ -181,11 +190,17 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   if (!layout)
     return { problems: [`HSK ${level} hat noch keinen Aufbau für den Abschlusstest (EXAM_LAYOUTS in src/lib/exam.ts)`], notes, lineIds, words: [], sets }
   const forms = layout.parts.map((p) => p.form)
-  if (!isObj(data)) return { problems: [`erwartet { level, ${forms.join(', ')} }`], notes, lineIds, words: [], sets }
-  for (const k of Object.keys(data))
-    if (k !== 'level' && !forms.includes(k as ExamForm))
-      problems.push(EXAM_FORMS.includes(k as ExamForm) ? `Form „${k}“ gehört nicht zum Abschlusstest von HSK ${level}` : `unbekanntes Feld „${k}“`)
-  if (data.level !== level) problems.push(`level ${String(data.level)} passt nicht zum Ordner (HSK ${level})`)
+  if (!isObj(data)) return { problems: ctx.teil ? [] : [`erwartet { level, ${forms.join(', ')} }`], notes, lineIds, words: [], sets }
+  const mid = ctx.teil === 1
+  if (!mid) {
+    for (const k of Object.keys(data))
+      if (k !== 'level' && !forms.includes(k as ExamForm))
+        problems.push(EXAM_FORMS.includes(k as ExamForm) ? `Form „${k}“ gehört nicht zum Abschlusstest von HSK ${level}` : `unbekanntes Feld „${k}“`)
+    if (data.level !== level) problems.push(`level ${String(data.level)} passt nicht zum Ordner (HSK ${level})`)
+  }
+  if (ctx.fileOnly) return { problems, notes, lineIds, words: [], sets }
+  /** die Sätze dieses Tests: mit `teil: 1` die des Zwischentests, sonst die des Abschlusstests */
+  const ofTest = (list: unknown) => (Array.isArray(list) ? list.filter((s) => (isObj(s) && s.teil === 1) === mid) : list)
   const prefix = `h${level}-pt-`
 
   /** eine Zeile: Form, erlaubte Wörter, Stimme, eindeutige ID */
@@ -209,7 +224,7 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     for (const k of Array.isArray(o.words) ? o.words : []) {
       if (typeof k === 'string') used.add(k)
       if (typeof k === 'string' && ctx.words.has(k) && !ctx.allowed(k))
-        problems.push(`${w}: Wort „${k}“ ist bis zum Abschlusstest nicht gelernt (erlaubt sind dazu nur Namen, Orte und Sprachen)`)
+        problems.push(`${w}: Wort „${k}“ ist bis zum ${mid ? 'Zwischentest' : 'Abschlusstest'} nicht gelernt (erlaubt sind dazu nur Namen, Orte und Sprachen)`)
     }
     return o
   }
@@ -520,7 +535,7 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
 
   for (const part of layout.parts) {
     const form = part.form
-    const list = data[form]
+    const list = ofTest(data[form])
     // Teile mit eigenen Sätzen je Block: Die Blöcke prüft die Schleife darunter
     if (!Array.isArray(list) || (!part.byBlock && list.length < part.blocks)) {
       const ex = hasExample(form) ? 'Beispiel und ' : ''
@@ -551,7 +566,8 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       const where = `${form} ${isObj(s) && typeof s.id === 'string' ? s.id : `#${i + 1}`}`
       if (!isObj(s)) return problems.push(`${where}: kein Satz`)
       sets++
-      problems.push(...unknownFields(s, part.byBlock ? [...SET_FIELDS[form], 'block'] : SET_FIELDS[form]).map((x) => `${where}: ${x}`))
+      problems.push(...unknownFields(s, [...SET_FIELDS[form], ...(part.byBlock ? ['block'] : []), 'teil']).map((x) => `${where}: ${x}`))
+      if (s.teil !== undefined && s.teil !== 1) problems.push(`${where}: teil ist 1 (Satz des Zwischentests nach Teil 1) oder fehlt (Abschlusstest)`)
       const items = Array.isArray(s.items) ? s.items : []
       // ohne eigene Sätze je Block passt ein Satz in jeden Block seiner Größe (HSK 5 Lesen 1: drei, drei und vier Lücken)
       const sizes = Array.from({ length: part.blocks }, (_, b) => blockSize(part, b))
@@ -642,7 +658,9 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       }
     })
   }
-  return { problems, notes, lineIds, words: [...used], sets }
+  // Befunde zu den Sätzen des Zwischentests als solche kenntlich (beide Tests stehen in derselben Datei)
+  const tag = (x: string) => (mid ? `Zwischentest: ${x}` : x)
+  return { problems: problems.map(tag), notes: notes.map(tag), lineIds, words: [...used], sets }
 }
 
 /**

@@ -149,6 +149,12 @@ export interface Unit {
    * auf die Knoten der Einheit, jeder nimmt nur Wörter aus Lektionen vor ihm.
    */
   zeichen?: ZeichenSpot[]
+  /**
+   * Teil der Stufe (ab HSK 5): Eine große Stufe ist in zwei Teile gegliedert, die sich wie zwei eng gekoppelte Stufen
+   * anfühlen. Teil 1 endet mit einem Zwischentest im Format der Stufe (nur seine Wörter), Teil 2 mit dem Abschlusstest.
+   * Entweder tragen alle Einheiten einer Stufe einen Teil oder keine; die Einheiten von Teil 1 kommen zuerst.
+   */
+  teil?: 1 | 2
 }
 
 /** Stelle eines Zeichen-Knotens in der Einheit: id des Knotens (bleibt fest, der Lernstand hängt daran) und Eintrag davor */
@@ -538,6 +544,8 @@ export interface ExamSet<I> {
   id: string
   /** Block (ab 1), zu dem der Satz gehört, in Teilen mit eigenen Sätzen je Block (ExamPart.byBlock, ohne: 1) */
   block?: number
+  /** Zwischentest (ab HSK 5): Satz für den Test am Ende von Teil 1, nur mit dessen Wörtern; ohne: Abschlusstest */
+  teil?: 1
   example: I
   items: I[]
   reviewed?: Reviewed
@@ -582,6 +590,7 @@ export interface ExamFile {
 export interface ExamClozeSet {
   id: string
   block?: number
+  teil?: 1
   text: TextLine[]
   items: ExamReadCloze[]
   reviewed?: Reviewed
@@ -594,6 +603,7 @@ export interface ExamClozeSet {
 export interface ExamOrderSet {
   id: string
   block?: number
+  teil?: 1
   paras: TextLine[][]
   items: ExamReadOrder[]
   reviewed?: Reviewed
@@ -603,6 +613,7 @@ export interface ExamOrderSet {
 export interface ExamFillSet {
   id: string
   block?: number
+  teil?: 1
   text: TextLine[]
   options: TextLine[]
   items: ExamReadFill[]
@@ -613,6 +624,7 @@ export interface ExamFillSet {
 export interface ExamTextSet {
   id: string
   block?: number
+  teil?: 1
   items: ExamWriteText[]
   reviewed?: Reviewed
 }
@@ -947,6 +959,8 @@ export interface PathLesson extends Lesson {
   unitIcon?: string
   /** was man in der Einheit lernt (Unit.goal) */
   unitGoal?: string
+  /** Teil der Stufe (Unit.teil); ein Test in Teil 1 ist der Zwischentest */
+  teil?: 1 | 2
   /**
    * Nummer der Lektion innerhalb der Stufe (ab 1). Gezählt werden nur Lektionen mit neuem Stoff (kind „neu“), denn nur
    * sie heißen in der App „Lektion …“; Test und Abschlusstest tragen die Nummer der Lektion davor und zeigen sie nicht.
@@ -963,6 +977,8 @@ export interface PathUnit {
   title: string
   /** Nummer der Einheit innerhalb der Stufe (ab 1) */
   number: number
+  /** Teil der Stufe (Unit.teil) */
+  teil?: 1 | 2
   lessons: PathLesson[]
 }
 
@@ -978,6 +994,7 @@ export interface PathNodeEntry extends Omit<PathNode, 'kind'> {
   unitNumber: number
   unitIcon?: string
   unitGoal?: string
+  teil?: 1 | 2
   /** Lektionen davor im Pfad: Der Knoten steht zwischen path[at - 1] und path[at] */
   at: number
   /**
@@ -1000,9 +1017,13 @@ export function isNodeStep(step: PathStep): step is PathNodeEntry {
   return step.kind === 'zeichen' || step.kind === 'aussprache' || (NODE_KINDS as readonly string[]).includes(step.kind)
 }
 
-/** Symbol und Lernziel einer Einheit für ihre Schritte im Pfad (nur, was sie hat) */
-function unitInfo(unit: Unit): { unitIcon?: string; unitGoal?: string } {
-  return { ...(unit.icon ? { unitIcon: unit.icon } : {}), ...(unit.goal ? { unitGoal: unit.goal } : {}) }
+/** Symbol, Lernziel und Teil einer Einheit für ihre Schritte im Pfad (nur, was sie hat) */
+function unitInfo(unit: Unit): { unitIcon?: string; unitGoal?: string; teil?: 1 | 2 } {
+  return {
+    ...(unit.icon ? { unitIcon: unit.icon } : {}),
+    ...(unit.goal ? { unitGoal: unit.goal } : {}),
+    ...(unit.teil ? { teil: unit.teil } : {}),
+  }
 }
 
 /**
@@ -1323,7 +1344,7 @@ export function unitsOf(path: readonly PathLesson[]): PathUnit[] {
   for (const l of path) {
     const last = units[units.length - 1]
     if (last && last.level === l.level && last.id === l.unitId) last.lessons.push(l)
-    else units.push({ level: l.level, id: l.unitId, title: l.unitTitle, number: l.unitNumber, lessons: [l] })
+    else units.push({ level: l.level, id: l.unitId, title: l.unitTitle, number: l.unitNumber, ...(l.teil ? { teil: l.teil } : {}), lessons: [l] })
   }
   return units
 }

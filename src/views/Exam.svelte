@@ -87,6 +87,9 @@
     timedRange,
     typedRight,
     writtenRight,
+    examOfLesson,
+    isMidTest,
+    testName,
     type ExamChoice,
     type ExamForm,
     type ExamLayout,
@@ -114,7 +117,9 @@
     readGap: [],
     readText: [],
   }
-  const file: ExamFile = data.exam.get(level) ?? EMPTY
+  /** Sätze dieses Tests: der Zwischentest nach Teil 1 (ab HSK 5) hat eigene, nur mit den Wörtern von Teil 1 */
+  const file: ExamFile = lesson ? examOfLesson(data.exam.get(level) ?? EMPTY, lesson) : EMPTY
+  const name = lesson ? testName(lesson) : 'Abschlusstest'
   /** Aufbau des Tests dieser Stufe; ohne einen gibt es den Test nicht */
   const layout: ExamLayout = examLayout(level) ?? { level, parts: [], minutes: 0 }
   const exists = !!lesson && examReady(file, examLayout(level))
@@ -727,7 +732,7 @@
 <svelte:window {onkeydown} />
 <svelte:document onvisibilitychange={onvisibility} />
 
-<svelte:head><title>{lesson ? lesson.title : 'Abschlusstest'} – Momozì 2</title></svelte:head>
+<svelte:head><title>{lesson ? lesson.title : name} – Momozì 2</title></svelte:head>
 
 {#snippet choiceView(c: ExamChoice)}
   {#if typeof c !== 'string' && 'part' in c}
@@ -1163,7 +1168,7 @@
     {/if}
     {#if !exists}
       <div class="empty">
-        <p>{lesson ? `Für HSK ${level} gibt es noch keine Aufgaben für den Abschlusstest.` : 'Diesen Test gibt es nicht (mehr).'}</p>
+        <p>{lesson ? `Für HSK ${level} gibt es noch keine Aufgaben für den ${name}.` : 'Diesen Test gibt es nicht (mehr).'}</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if phase === 'loading'}
@@ -1171,7 +1176,7 @@
     {:else if phase === 'start'}
       <section class="start-page">
         <span class="badge-icon" aria-hidden="true"><Icon name="trophy" size={36} /></span>
-        <h1>Abschlusstest HSK {level}</h1>
+        <h1>{name} HSK {level}{lesson && isMidTest(lesson) ? ' · Teil 1' : ''}</h1>
         <!-- das Wichtigste in drei Sätzen; wie die Teile im Einzelnen laufen, steht aufgeklappt darunter -->
         <ul class="facts core">
           <li>
@@ -1188,7 +1193,7 @@
           <summary>Wie läuft der Test ab?</summary>
           <ul class="facts">
             <li>
-              Das ist keine normale Lektion, sondern eine Prüfung über alles aus HSK {level}: Aufgabenformen, Reihenfolge und Zeit
+              Das ist keine normale Lektion, sondern eine Prüfung über alles aus {lesson && isMidTest(lesson) ? `Teil 1 von HSK ${level}` : `HSK ${level}`}: Aufgabenformen, Reihenfolge und Zeit
               wie im Original, mit {num(layout.parts.length)} Teilen zu {partSizesText} Aufgaben.{hasForm('hearWord') || hasForm('hearMatch') || hasForm('readMatch')
                 ? ' Wo die Prüfung Fotos zeigt, wählst du hier Wörter in Zeichen.'
                 : ''}

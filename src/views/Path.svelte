@@ -91,7 +91,7 @@
     type PathUnitSteps,
   } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { examFacts } from '../lib/exam'
+  import { examFacts, isMidTest, testName } from '../lib/exam'
   import { canMaster } from '../lib/path/mastery'
   import { isIconName, type IconName } from '../lib/icons'
   import { storyKind } from '../lib/story'
@@ -968,7 +968,7 @@
   /** Beschriftung unter einer Station: kurz */
   function shortTitle(s: PathStep): string {
     if (s.kind === 'wiederholung') return 'Test'
-    if (s.kind === 'test') return 'Abschlusstest'
+    if (s.kind === 'test') return testName(s)
     return s.title
   }
 
@@ -980,7 +980,7 @@
       case 'wiederholung':
         return `Test · alles aus Einheit ${s.unitNumber}`
       case 'test':
-        return ['Prüfung', ...examFacts(s.level)].join(' · ')
+        return [isMidTest(s) ? 'Prüfung über Teil 1' : 'Prüfung', ...examFacts(s.level)].join(' · ')
       case 'training':
         return `Training · ${trainingLabel(s)}`
       case 'zeichen':
