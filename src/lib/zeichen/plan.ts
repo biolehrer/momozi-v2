@@ -84,15 +84,27 @@ export function uniteWords(lists: Iterable<readonly Word[]>): Word[] {
   return out
 }
 
+/** so viele Wörter der Kursreihenfolge bilden einen Block, in dem neue Wörter gemischt kommen (mixNew) */
+export const COURSE_BLOCK = 10
+
 /**
  * Neue Wörter gemischt statt in Listenreihenfolge (sonst kämen in HSK 1 erst 爱, 八, 爸爸 … und in eigenen Decks alles
- * von oben nach unten). Jedes Wort bekommt aus Tag und Schlüssel einen festen Platz: Der Überblick („Als Nächstes“)
- * und die Runde zeigen am selben Tag dieselben Wörter in derselben Reihenfolge, und ein gelerntes Wort verschiebt die
- * übrigen nicht. Am nächsten Tag ist neu gemischt.
+ * von oben nach unten). Mit `order` (Stelle im Lernpfad, introOrder) kommen sie in Blöcken der Kursreihenfolge: erst
+ * die zehn Wörter, die der Pfad zuerst einführt (in HSK 1 你好, 好, 您, 老师 …), gemischt, dann die nächsten zehn;
+ * Wörter außerhalb des Pfads zuletzt. So kennt man die Bausteine und Zeichen, auf die eine Karte verweist, meist schon.
+ * Jedes Wort bekommt aus Tag und Schlüssel einen festen Platz: Der Überblick („Als Nächstes“) und die Runde zeigen am
+ * selben Tag dieselben Wörter in derselben Reihenfolge, und ein gelerntes Wort verschiebt die übrigen nicht. Am nächsten
+ * Tag ist innerhalb der Blöcke neu gemischt.
  */
-export function mixNew(words: readonly Word[], day: string): Word[] {
+export function mixNew(words: readonly Word[], day: string, order?: ReadonlyMap<string, number>): Word[] {
+  const block = (w: Word) => {
+    const i = order?.get(wordKey(w))
+    return i === undefined ? Infinity : Math.floor(i / COURSE_BLOCK)
+  }
   const rank = new Map(words.map((w) => [w, seedFrom(`${day}|${wordKey(w)}`)]))
-  return [...words].sort((a, b) => rank.get(a)! - rank.get(b)! || (wordKey(a) < wordKey(b) ? -1 : 1))
+  return [...words].sort(
+    (a, b) => (block(a) === block(b) ? 0 : block(a) < block(b) ? -1 : 1) || rank.get(a)! - rank.get(b)! || (wordKey(a) < wordKey(b) ? -1 : 1),
+  )
 }
 
 export interface PlanOptions {
@@ -101,6 +113,8 @@ export interface PlanOptions {
   newLimit: number
   /** alle Karten üben, auch nicht fällige (Deck „Markiert“) */
   everything?: boolean
+  /** Stelle jedes Wortes im Lernpfad (introOrder): neue Wörter kommen in Kursreihenfolge (mixNew) */
+  order?: ReadonlyMap<string, number>
   /**
    * höchstens so viele Karten in der Runde (PORTION in order.ts); nicht mit `everything`, das plant jedes Mal dieselben
    * Wörter und käme mit Portionen nie zum Ende
@@ -292,7 +306,7 @@ function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>,
       due.push({ item: { kind: 'quiz', word: w, type }, at: card ? new Date(card.fsrs.due).getTime() : 0 })
     }
   }
-  return { due, fresh: mixNew(fresh, dayString(new Date(o.now))), known, secure, firm }
+  return { due, fresh: mixNew(fresh, dayString(new Date(o.now)), o.order), known, secure, firm }
 }
 
 /** Überblick: fällige Karten, neue Wörter für heute, gelernte Wörter */

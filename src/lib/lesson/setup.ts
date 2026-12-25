@@ -264,12 +264,14 @@ export function planForLesson(
   const fresh = mix ? newWordsOf(lesson) : newWordsOf(part)
   const known = new Set([...before, ...reached.flatMap(newWordsOf)])
   const earlier = sentencesBefore(c.path, index)
-  // Ablenker beim Übersetzen: Sätze bis zu diesem Teil zuerst; spätere Teile nur als deutscher Text unter den Antworten
+  // Ablenker beim Übersetzen: Sätze bis zu diesem Teil zuerst, dann die früherer Lektionen. Sätze späterer Teile nur,
+  // wenn sonst zu wenige da sind (ganz am Anfang des Kurses): Mit Wörtern, die man noch nicht hatte, ließe sich die
+  // Antwort sonst ohne Hinhören finden, weil nur eine Möglichkeit aus Bekanntem besteht.
   const sentencePool = [
     ...reached.flatMap(introducedSentencesOf),
     ...reached.flatMap((p) => p.review),
-    ...parts.slice(at + 1).flatMap(introducedSentencesOf),
     ...[...earlier].reverse(),
+    ...parts.slice(at + 1).flatMap(introducedSentencesOf),
   ]
   const later = new Set(parts.slice(at + 1).flatMap(newWordsOf))
   const ctx = context(c, known, fresh, [...new Set(sentencePool)], lesson.level, audio, rng, later)

@@ -83,6 +83,7 @@ export const MOMO_HINTS = [
   'pruefung',
   'pinyin',
   'pinyinstreng',
+  'tonaenderung',
   'sprechen',
   'tippen',
   'tippensatz',
@@ -205,17 +206,23 @@ export interface ExerciseContext {
   strict?: boolean
   /** Wörter eines Lernsatzes */
   sentenceWords: (id: string) => readonly string[] | undefined
+  /** zeigt das Pinyin dieses Wortes allein gesprochen einen geänderten Ton (你好 ní)? */
+  toneShift?: (key: string) => boolean
 }
 
 /**
  * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte; bei einer
- * Gegenüberstellung deren Hinweis), Lenas Vorstellung, die Sprechübung, Zeichen tippen, Zeichen ergänzen, Wörter
+ * Gegenüberstellung deren Hinweis), Lenas Vorstellung, der erste geänderte Ton beim neuen Wort (你好 ní), die Sprechübung, Zeichen tippen, Zeichen ergänzen, Wörter
  * erschließen, Gegenüberstellungen, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
  * fällige.
  */
 export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId[] {
   if (ex.kind === 'grammar') return ctx.culture(ex.id) ? [] : ctx.contrast?.(ex.id) ? ['gegenueber'] : ['grammatik']
-  if (ex.kind === 'word-intro') return ctx.lenaWord && ex.key === ctx.lenaWord ? ['lena'] : []
+  if (ex.kind === 'word-intro') {
+    const intro: MomoHintId[] = ctx.lenaWord && ex.key === ctx.lenaWord ? ['lena'] : []
+    if (ctx.toneShift?.(ex.key)) intro.push('tonaenderung')
+    return intro
+  }
   const out: MomoHintId[] = []
   if (ex.kind === 'speak') out.push('sprechen')
   if (ex.kind === 'type') out.push('tippen')

@@ -108,6 +108,11 @@
     {/if}
   </div>
 
+  <!-- vor den Schaltern, nicht darunter: dort liegt am Handy die Leiste mit „Deck einfügen“ und „Neues Deck“ -->
+  <p class="muted small hint">
+    Eingeschaltete Decks übst du unter „Meine Decks“ auf der Seite „Schreiben“. Jedes Deck lässt sich auch einzeln üben.
+  </p>
+
   <p class="section-title">Eigene Decks</p>
   <div class="list cols">
     {#each zeichen.decks as d (d.id)}
@@ -147,9 +152,6 @@
       </div>
     {/each}
   </div>
-  <p class="muted small hint">
-    Eingeschaltete Decks übst du unter „Meine Decks“ auf der Seite „Schreiben“. Jedes Deck lässt sich auch einzeln üben.
-  </p>
 
 </div>
 

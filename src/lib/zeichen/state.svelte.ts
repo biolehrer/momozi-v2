@@ -141,8 +141,12 @@ export function isActive(id: string): boolean {
 export async function setActive(id: string, on: boolean) {
   if (id === LESSONS || id === FLAGGED) return
   const list = zeichen.settings.activeDecks.filter((x) => x !== id)
+  const first = on && list.length === 0
   if (on) list.push(id)
   zeichen.settings.activeDecks = list
+  // das erste Deck eingeschaltet, aus den Lektionen aber noch nichts zu üben: „Schreiben“ übt gleich „Meine Decks“,
+  // sonst stünde dort weiter „Noch nichts zu üben“
+  if (first && zeichen.settings.source === 'lessons' && lessonWords().length === 0) zeichen.settings.source = 'own'
   await saveZeichenSettings()
 }
 

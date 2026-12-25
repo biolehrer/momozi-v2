@@ -144,10 +144,10 @@
 
 <style>
   /* Gleichmäßig gesetzt: Jedes Zeichen (auch ein Satzzeichen) steht in einem Kästchen derselben Breite (--cell mal der
-     Zeichengröße), das Pinyin mittig darüber; ist eine Silbe breiter, ragt sie über ihr Kästchen hinaus, statt es zu
-     verbreitern. Zwischen Wörtern bleibt nur ein schmaler Zwischenraum (Innenabstand von .word). Pinyin und Kästchen
-     sind je Größe so bemessen, dass sich die Silben in keinem Satz und keiner Zeile von HSK 1 berühren (gemessen mit
-     der Systemschrift; am knappsten zhōng, chuáng). */
+     Zeichengröße), das Pinyin mittig darüber. Zwischen Wörtern bleibt nur ein schmaler Zwischenraum (Innenabstand von
+     .word). Pinyin und Kästchen sind je Größe so bemessen, dass in HSK 1 fast jede Silbe in ihr Kästchen passt (am
+     knappsten zhōng, chuáng). Ist eine Silbe doch breiter (Chángchéng, shāngchǎng ab HSK 2), wird ihr Kästchen um so viel
+     breiter: lieber ein etwas weiterer Abstand als zwei Silben, die ineinanderlaufen. */
   .sentence {
     --hz: 1.9rem;
     --cell: 1.2;
@@ -193,7 +193,7 @@
   }
   .ch {
     flex: none;
-    width: calc(var(--hz) * var(--cell));
+    min-width: calc(var(--hz) * var(--cell));
     display: inline-flex;
     flex-direction: column;
     align-items: center;
@@ -202,6 +202,7 @@
     font-size: 0.8rem;
     color: var(--muted);
     min-height: 1.1em;
+    padding: 0 0.08em;
     white-space: nowrap;
     font-family: var(--font);
   }

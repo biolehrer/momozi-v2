@@ -1563,7 +1563,8 @@
         "跑|pao3"
       ],
       "spoken": "ni3/bu4/xi3 huan5/pao3 bu4/ye2/dei2/pao3 .",
-      "de": "Auch wenn du Laufen nicht magst, musst du laufen."
+      "de": "Auch wenn du Laufen nicht magst, musst du laufen.",
+      "lit": "Du magst Laufen nicht, trotzdem musst du laufen."
     },
     {
       "id": "h4-l02-s24",
@@ -1597,7 +1598,8 @@
         "去|qu4"
       ],
       "spoken": "ni3/bu4/xiang3/qu4/ye2/dei3/qu4 .",
-      "de": "Auch wenn du nicht willst, musst du hingehen."
+      "de": "Auch wenn du nicht willst, musst du hingehen.",
+      "lit": "Du willst nicht hingehen, trotzdem musst du hingehen."
     },
     {
       "id": "h4-l02-s26",
@@ -1724,6 +1726,7 @@
       ],
       "spoken": "ni3/bu4/xiang2/xie2/ye2/dei2/xie3 .",
       "de": "Auch wenn du nicht willst, musst du es schreiben.",
+      "lit": "Du willst nicht schreiben, trotzdem musst du schreiben.",
       "of": "h4-l02-s25"
     },
     {
@@ -5843,7 +5846,8 @@
         "等|deng3"
       ],
       "spoken": "ni3/bu4/xiang2/deng2/ye2/dei2/deng3 .",
-      "de": "Auch wenn du nicht warten willst, musst du warten."
+      "de": "Auch wenn du nicht warten willst, musst du warten.",
+      "lit": "Du willst nicht warten, trotzdem musst du warten."
     },
     {
       "id": "h4-l06-s32",
@@ -25883,7 +25887,10 @@
         "空|kong4"
       ],
       "spoken": "wo3/zhe4/ge5/zhou1 mo4/mei2/kong4 .",
-      "de": "Ich habe dieses Wochenende keine Zeit."
+      "de": "Ich habe dieses Wochenende keine Zeit.",
+      "alt": [
+        "这个周末我没空。"
+      ]
     },
     {
       "id": "h4-l26-s07",
