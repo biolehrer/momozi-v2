@@ -342,7 +342,7 @@ function wohnheim(c: Ctx) {
   const { W, H, r, out } = c
   // Nacht ab der Mitte, ganz rechts heller Morgen
   // in Streifen übereinander, damit die Nacht weich beginnt und weich endet
-  for (let k = 0; k < 5; k++) add(out, 'dusk', `M${f(W * (0.4 + k * 0.025))} 0 H${f(W * (0.94 - k * 0.015))} V${f(H * 0.55)} H${f(W * (0.4 + k * 0.025))} Z`)
+  for (let k = 0; k < 5; k++) add(out, 'dusk', `M${f(W * (0.36 + k * 0.045))} 0 H${f(W * (0.99 - k * 0.04))} V${f(H * 0.55)} H${f(W * (0.36 + k * 0.045))} Z`)
   for (let x = 60 + r() * 120; x < W * 0.4; x += 260 + r() * 200) add(out, 'cloud', cloudStroke(x, H * (0.05 + r() * 0.08), 70 + r() * 50))
   add(out, 'sun', circle(W * 0.12 + r() * W * 0.1, H * 0.12, Math.max(12, H * 0.04)))
   add(out, 'moon', crescentMoon(W * 0.64, H * 0.12, H * 0.035))
