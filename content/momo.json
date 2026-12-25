@@ -132,6 +132,17 @@
       ]
     },
     {
+      "id": "stumm",
+      "where": "Nur auf iPhone und iPad: erste Hörübung in einer Lektion. Erklärt, warum die App bei Stummschalter oder Stumm-Modus still bleibt; die Übung bleibt sichtbar.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Hörst du nichts?",
+          "text": "Ist der Stummschalter oder der Stumm-Modus an, bleibt die App still, dafür läuft deine Musik weiter. Kannst du gerade nicht hören, tippe oben auf „Gerade nicht hören“. Nur im Hörteil des Abschlusstests spielt die App trotzdem."
+        }
+      ]
+    },
+    {
       "id": "sprechen",
       "where": "Erste Sprechübung in einer Lektion.",
       "pose": "erklaert",

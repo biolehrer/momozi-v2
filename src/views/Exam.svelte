@@ -25,7 +25,7 @@
   import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import CountUp from '../components/CountUp.svelte'
-  import { audio, canPlaySentence, playSentence, preloadSentence, stopAudio } from '../lib/audio/audio.svelte'
+  import { audio, canPlaySentence, playSentence, preloadSentence, setLoudPlayback, stopAudio } from '../lib/audio/audio.svelte'
   import { unitHue } from '../lib/colors'
   import type { HeardLine, ExamFile, ExamFillSet, TextLine } from '../lib/content'
   import { course } from '../lib/course.svelte'
@@ -215,6 +215,12 @@
   let error = $state('')
 
   const task = $derived<ExamTask | undefined>(tasks[at])
+  // Hörteil: Ton auch bei Stummschalter (iOS „playback“, lib/audio/audio.svelte.ts), sonst verliert man still Punkte
+  $effect(() => {
+    if (phase !== 'run' || !inHoeren(at)) return
+    setLoudPlayback(true)
+    return () => setLoudPlayback(false)
+  })
   const part = $derived(task ? partOf(task.form) : undefined)
   const pinyin = $derived(attempt?.pinyin ?? true)
   const choices = $derived(attempt && task ? choicesOf(file, attempt.sets, task) : [])
@@ -1080,7 +1086,10 @@
             <strong>{tasks.length} Aufgaben</strong> wie in der offiziellen HSK-Prüfung{level > OFFICIAL_PINYIN_MAX_LEVEL ? ', dort ganz ohne Pinyin' : ''}, erst
             Hören, dann {writing ? 'Lesen und Schreiben' : 'Lesen'}.
           </li>
-          <li>Das Hören läuft von selbst weiter, am besten mit Kopfhörern und am Stück.</li>
+          <li>
+            Das Hören läuft von selbst weiter, am besten mit Kopfhörern und am Stück. Auf iPhone und iPad klingt es auch bei
+            Stummschalter, nur andere Musik hält dann an.
+          </li>
           <li>Bestanden hast du ab <strong>{examNeeded(tasks.length)} von {tasks.length} Punkten</strong>. Ob deine Antworten richtig sind, siehst du am Ende.</li>
         </ul>
         <details class="more">
