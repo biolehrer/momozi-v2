@@ -1286,7 +1286,8 @@ kbd.key {
     column-gap: 56px;
     row-gap: 20px;
     align-items: start;
-    min-height: calc(100dvh - 120px);
+    /* volle Höhe der Übungsfläche, wie hoch Kopfzeile und Zeilen darüber auch sind (Frei zeichnen hat eine mehr) */
+    min-height: 100%;
     padding-top: 0;
   }
   .practice .body .q-side,

@@ -268,8 +268,10 @@
   function computeSize(): number {
     if (fixedSize !== undefined) return fixedSize
     if (mode !== 'view' && isWidePractice() && !wrap.closest('.lesson')) {
-      // zweispaltiges Üben (iPad quer, PC): Spalte rechts, volle Höhe abzüglich Kopfzeile
-      return Math.round(Math.max(240, Math.min(680, wrap.clientWidth, window.innerHeight - 150)))
+      // zweispaltiges Üben (iPad quer, PC): Spalte rechts, so hoch, wie die Übungsfläche unter Kopfzeile, Statuszeile und
+      // Zeilen wie „0 gezeichnet“ (Frei zeichnen) Platz hat. Eine feste Abzugshöhe ließ die Fläche am iPad überstehen.
+      const room = stageRoom()
+      return Math.round(Math.max(240, Math.min(680, wrap.clientWidth, room ?? window.innerHeight - 150)))
     }
     const max = isTablet() ? Math.max(maxSize, 600) : maxSize
     const room = fit ? fitRoom() : null
@@ -293,6 +295,18 @@
     // alles außer der Fläche selbst: Aufgabe, Abstände, Ergebnis darunter
     const rest = parts.card.getBoundingClientRect().height - padEl.getBoundingClientRect().height
     return inner - rest
+  }
+
+  /** zweispaltig: Höhe der Übungsfläche ohne Ränder, abzüglich allem, was in der rechten Spalte außer der Fläche steht */
+  function stageRoom(): number | null {
+    const body = wrap.closest<HTMLElement>('.practice > .body')
+    const stage = wrap.closest<HTMLElement>('.q-stage')
+    if (!body || !stage) return null
+    const cs = getComputedStyle(body)
+    const inner = body.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)
+    const rest = stage.getBoundingClientRect().height - padEl.getBoundingClientRect().height
+    // abrunden: schon ein halber Pixel zu viel ließe die Fläche scrollen
+    return Math.floor(inner - rest)
   }
 
   // Drehen des Tablets / Fenstergröße ändern: Fläche mitwachsen lassen
