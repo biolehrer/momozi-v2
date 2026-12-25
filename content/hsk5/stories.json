@@ -1528,6 +1528,745 @@
       }
     },
     {
+      "id": "h5-st03",
+      "title": "Der größte Jiaozi",
+      "scene": "Xiaoyu isst zum ersten Mal bei Haorans Familie.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st03-01",
+          "zh": "星期六晚上，浩然带晓雨回家吃饭。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "晚上|wan3 shang5",
+            "浩然|hao4 ran2",
+            "带|dai4",
+            "晓雨|xiao3 yu3",
+            "回|hui2",
+            "家|jia1",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "xing1 qi1/liu4/wan3 shang5 , hao4 ran2/dai4/xiao2 yu3/hui2/jia1/chi1/fan4 .",
+          "de": "Am Samstagabend nahm Haoran Xiaoyu zum Essen mit nach Hause."
+        },
+        {
+          "id": "h5-st03-02",
+          "zh": "他们刚进院子，王大妈和李大爷就都出来看她了。",
+          "words": [
+            "他们|ta1 men5",
+            "刚|gang1",
+            "进|jin4",
+            "院子|yuan4 zi5",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "和|he2",
+            "李|li3",
+            "大爷|da4 ye5",
+            "就|jiu4",
+            "都|dou1",
+            "出来|chu1 lai2",
+            "看|kan4",
+            "她|ta1",
+            "了|le5"
+          ],
+          "spoken": "ta1 men5/gang1/jin4/yuan4 zi5 , wang2/da4 ma1/he2/li3/da4 ye5/jiu4/dou1/chu1 lai5/kan4/ta1/le5 .",
+          "de": "Kaum waren sie im Hof, kamen Tante Wang und Onkel Li heraus, um sie sich anzusehen.",
+          "lit": "Sie waren gerade in den Hof gekommen, da kamen Tante Wang und Onkel Li beide heraus, um sie anzusehen."
+        },
+        {
+          "id": "h5-st03-03",
+          "zh": "晓雨先跟姥姥、姥爷打招呼，再跟叔叔、阿姨打招呼，一个人也没叫错。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "先|xian1",
+            "跟|gen1",
+            "姥姥|lao3 lao5",
+            "姥爷|lao3 ye5",
+            "打招呼|da3 zhao1 hu5",
+            "再|zai4",
+            "跟|gen1",
+            "叔叔|shu1 shu5",
+            "阿姨|a1 yi2",
+            "打招呼|da3 zhao1 hu5",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "也|ye3",
+            "没|mei2",
+            "叫|jiao4",
+            "错|cuo4"
+          ],
+          "spoken": "xiao2 yu3/xian1/gen1/lao3 lao5 , lao3 ye5/da3 zhao1 hu5 , zai4/gen1/shu1 shu5 , a1 yi2/da3 zhao1 hu5 , yi2/ge5/ren2/ye3/mei2/jiao4/cuo4 .",
+          "de": "Xiaoyu begrüßte zuerst Oma und Opa, dann Onkel und Tante, und sprach niemanden falsch an.",
+          "lit": "Xiaoyu grüßte zuerst Oma und Opa, dann Onkel und Tante, und nannte keinen einzigen falsch."
+        },
+        {
+          "id": "h5-st03-04",
+          "zh": "她给阿姨带了一条围巾，给叔叔带了一包茶，两个人都很喜欢。",
+          "words": [
+            "她|ta1",
+            "给|gei3",
+            "阿姨|a1 yi2",
+            "带|dai4",
+            "了|le5",
+            "一|yi1",
+            "条|tiao2",
+            "围巾|wei2 jin1",
+            "给|gei3",
+            "叔叔|shu1 shu5",
+            "带|dai4",
+            "了|le5",
+            "一|yi1",
+            "包|bao1",
+            "茶|cha2",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "都|dou1",
+            "很|hen3",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "ta1/gei3/a1 yi2/dai4/le5/yi4/tiao2/wei2 jin1 , gei3/shu1 shu5/dai4/le5/yi4/bao1/cha2 , liang3/ge5/ren2/dou1/hen2/xi3 huan5 .",
+          "de": "Der Tante hatte sie einen Schal mitgebracht, dem Onkel eine Packung Tee, und beide freuten sich sehr darüber.",
+          "lit": "Sie hat der Tante einen Schal mitgebracht, dem Onkel eine Packung Tee, beide mochten es sehr."
+        },
+        {
+          "id": "h5-st03-05",
+          "para": true,
+          "zh": "阿姨和姥姥包了一百个饺子，晓雨也帮了不少忙。",
+          "words": [
+            "阿姨|a1 yi2",
+            "和|he2",
+            "姥姥|lao3 lao5",
+            "包|bao1",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "个|ge4",
+            "饺子|jiao3 zi5",
+            "晓雨|xiao3 yu3",
+            "也|ye3",
+            "帮|bang1",
+            "了|le5",
+            "不|bu4",
+            "少|shao3",
+            "忙|mang2"
+          ],
+          "spoken": "a1 yi2/he2/lao3 lao5/bao1/le5/yi4/bai3/ge5/jiao3 zi5 , xiao2 yu2/ye3/bang1/le5/bu4/shao3/mang2 .",
+          "de": "Die Tante und die Oma machten hundert Jiaozi, und Xiaoyu half kräftig mit.",
+          "lit": "Die Tante und die Oma haben hundert Jiaozi eingewickelt, Xiaoyu hat auch nicht wenig geholfen."
+        },
+        {
+          "id": "h5-st03-06",
+          "zh": "吃饭的时候，阿姨很少说话，却一直看着晓雨。",
+          "words": [
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "阿姨|a1 yi2",
+            "很|hen3",
+            "少|shao3",
+            "说话|shuo1 hua4",
+            "却|que4",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "着|zhe5",
+            "晓雨|xiao3 yu3"
+          ],
+          "spoken": "chi1/fan4/de5/shi2 hou5 , a1 yi2/hen2/shao3/shuo1 hua4 , que4/yi4 zhi2/kan4/zhe5/xiao2 yu3 .",
+          "de": "Beim Essen sprach die Tante wenig, sah Xiaoyu aber die ganze Zeit an."
+        },
+        {
+          "id": "h5-st03-07",
+          "zh": "晓雨吃一个饺子，她就看一眼；晓雨喝一口汤，她又看一眼。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "饺子|jiao3 zi5",
+            "她|ta1",
+            "就|jiu4",
+            "看|kan4",
+            "一|yi1",
+            "眼|yan3",
+            "晓雨|xiao3 yu3",
+            "喝|he1",
+            "一|yi1",
+            "口|kou3",
+            "汤|tang1",
+            "她|ta1",
+            "又|you4",
+            "看|kan4",
+            "一|yi1",
+            "眼|yan3"
+          ],
+          "spoken": "xiao2 yu3/chi1/yi2/ge5/jiao3 zi5 , ta1/jiu4/kan4/yi4/yan3 ; xiao2 yu3/he1/yi4/kou3/tang1 , ta1/you4/kan4/yi4/yan3 .",
+          "de": "Aß Xiaoyu einen Jiaozi, schaute sie hin; trank Xiaoyu einen Schluck Suppe, schaute sie wieder hin.",
+          "lit": "Xiaoyu isst einen Jiaozi, sie schaut einmal hin; Xiaoyu trinkt einen Schluck Suppe, sie schaut wieder einmal hin."
+        },
+        {
+          "id": "h5-st03-08",
+          "zh": "浩然的脸上全是汗，他觉得妈妈似乎不太满意。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "脸|lian3",
+            "上|shang4",
+            "全|quan2",
+            "是|shi4",
+            "汗|han4",
+            "他|ta1",
+            "觉得|jue2 de5",
+            "妈妈|ma1 ma5",
+            "似乎|si4 hu1",
+            "不|bu4",
+            "太|tai4",
+            "满意|man3 yi4"
+          ],
+          "spoken": "hao4 ran2/de5/lian3/shang4/quan2/shi4/han4 , ta1/jue2 de5/ma1 ma5/si4 hu1/bu2/tai4/man3 yi4 .",
+          "de": "Haoran stand der Schweiß im Gesicht; er hatte den Eindruck, dass seine Mutter nicht ganz zufrieden war.",
+          "lit": "In Haorans Gesicht war überall Schweiß, er fand, die Mutter schien nicht sehr zufrieden."
+        },
+        {
+          "id": "h5-st03-09",
+          "para": true,
+          "zh": "为了找个话题，浩然开始谈自己的工作，可是谁也没在认真听。",
+          "words": [
+            "为了|wei4 le5",
+            "找|zhao3",
+            "个|ge4",
+            "话题|hua4 ti2",
+            "浩然|hao4 ran2",
+            "开始|kai1 shi3",
+            "谈|tan2",
+            "自己|zi4 ji3",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "可是|ke3 shi4",
+            "谁|shei2",
+            "也|ye3",
+            "没|mei2",
+            "在|zai4",
+            "认真|ren4 zhen1",
+            "听|ting1"
+          ],
+          "spoken": "wei4 le5/zhao3/ge4/hua4 ti2 , hao4 ran2/kai1 shi3/tan2/zi4 ji3/de5/gong1 zuo4 , ke3 shi4/shei2/ye3/mei2/zai4/ren4 zhen1/ting1 .",
+          "de": "Um ein Gesprächsthema zu finden, fing Haoran an, von seiner Arbeit zu erzählen, aber niemand hörte richtig zu.",
+          "lit": "Um ein Thema zu finden, fing Haoran an, über seine eigene Arbeit zu sprechen, aber keiner hörte aufmerksam zu."
+        },
+        {
+          "id": "h5-st03-10",
+          "zh": "姥爷耳朵不好，一个问题问了三遍。",
+          "words": [
+            "姥爷|lao3 ye5",
+            "耳朵|er3 duo5",
+            "不|bu4",
+            "好|hao3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "问|wen4",
+            "了|le5",
+            "三|san1",
+            "遍|bian4"
+          ],
+          "spoken": "lao3 ye5/er3 duo5/bu4/hao3 , yi2/ge5/wen4 ti2/wen4/le5/san1/bian4 .",
+          "de": "Opa hörte schlecht und stellte dieselbe Frage dreimal.",
+          "lit": "Opas Ohren sind nicht gut, eine Frage hat er dreimal gefragt."
+        },
+        {
+          "id": "h5-st03-11",
+          "zh": "晓雨每次都笑着回答，表情还是那么亲切。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "笑|xiao4",
+            "着|zhe5",
+            "回答|hui2 da2",
+            "表情|biao3 qing2",
+            "还是|hai2 shi5",
+            "那么|na4 me5",
+            "亲切|qin1 qie4"
+          ],
+          "spoken": "xiao2 yu2/mei3/ci4/dou1/xiao4/zhe5/hui2 da2 , biao3 qing2/hai2 shi5/na4 me5/qin1 qie4 .",
+          "de": "Xiaoyu antwortete jedes Mal mit einem Lächeln, und ihr Gesicht blieb genauso freundlich.",
+          "lit": "Xiaoyu antwortete jedes Mal lächelnd, ihr Gesichtsausdruck war immer noch so herzlich."
+        },
+        {
+          "id": "h5-st03-12",
+          "zh": "叔叔很少说话，只问了晓雨几个工作上的问题，就又低头吃饺子了。",
+          "words": [
+            "叔叔|shu1 shu5",
+            "很|hen3",
+            "少|shao3",
+            "说话|shuo1 hua4",
+            "只|zhi3",
+            "问|wen4",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "几|ji3",
+            "个|ge4",
+            "工作|gong1 zuo4",
+            "上|shang4",
+            "的|de5",
+            "问题|wen4 ti2",
+            "就|jiu4",
+            "又|you4",
+            "低头|di1 tou2",
+            "吃|chi1",
+            "饺子|jiao3 zi5",
+            "了|le5"
+          ],
+          "spoken": "shu1 shu5/hen2/shao3/shuo1 hua4 , zhi3/wen4/le5/xiao2 yu2/ji3/ge5/gong1 zuo4/shang4/de5/wen4 ti2 , jiu4/you4/di1 tou2/chi1/jiao3 zi5/le5 .",
+          "de": "Der Onkel sagte wenig; er stellte Xiaoyu nur ein paar Fragen zu ihrer Arbeit und aß dann mit gesenktem Kopf weiter seine Jiaozi.",
+          "lit": "Der Onkel sprach wenig, fragte Xiaoyu nur ein paar Fragen zur Arbeit und senkte dann wieder den Kopf und aß Jiaozi."
+        },
+        {
+          "id": "h5-st03-13",
+          "para": true,
+          "zh": "饭快吃完的时候，盘子里只有最后一个饺子了，也是最大的一个。",
+          "words": [
+            "饭|fan4",
+            "快|kuai4",
+            "吃|chi1",
+            "完|wan2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "盘子|pan2 zi5",
+            "里|li3",
+            "只有|zhi3 you3",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "饺子|jiao3 zi5",
+            "了|le5",
+            "也|ye3",
+            "是|shi4",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "fan4/kuai4/chi1/wan2/de5/shi2 hou5 , pan2 zi5/li2/zhi2 you3/zui4 hou4/yi2/ge5/jiao3 zi5/le5 , ye3/shi4/zui4/da4/de5/yi2/ge5 .",
+          "de": "Als das Essen fast vorbei war, lag nur noch ein Jiaozi auf dem Teller, und es war der größte.",
+          "lit": "Als das Essen fast aufgegessen war, war im Teller nur noch der letzte Jiaozi, auch der größte."
+        },
+        {
+          "id": "h5-st03-14",
+          "zh": "浩然以为妈妈会给他，因为从小到大，最大的饺子都是他的。",
+          "words": [
+            "浩然|hao4 ran2",
+            "以为|yi3 wei2",
+            "妈妈|ma1 ma5",
+            "会|hui4",
+            "给|gei3",
+            "他|ta1",
+            "因为|yin1 wei4",
+            "从小|cong2 xiao3",
+            "到|dao4",
+            "大|da4",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "饺子|jiao3 zi5",
+            "都|dou1",
+            "是|shi4",
+            "他|ta1",
+            "的|de5"
+          ],
+          "spoken": "hao4 ran2/yi3 wei2/ma1 ma5/hui4/gei3/ta1 , yin1 wei4/cong2 xiao3/dao4/da4 , zui4/da4/de5/jiao3 zi5/dou1/shi4/ta1/de5 .",
+          "de": "Haoran dachte, seine Mutter würde ihn ihm geben, denn von klein auf war der größte Jiaozi immer seiner gewesen.",
+          "lit": "Haoran glaubte, die Mutter gibt ihn ihm, denn von klein bis groß waren die größten Jiaozi alle seine."
+        },
+        {
+          "id": "h5-st03-15",
+          "zh": "可是阿姨看了他一眼，就把饺子放到了晓雨的盘子里。",
+          "words": [
+            "可是|ke3 shi4",
+            "阿姨|a1 yi2",
+            "看|kan4",
+            "了|le5",
+            "他|ta1",
+            "一|yi1",
+            "眼|yan3",
+            "就|jiu4",
+            "把|ba3",
+            "饺子|jiao3 zi5",
+            "放|fang4",
+            "到|dao4",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "的|de5",
+            "盘子|pan2 zi5",
+            "里|li3"
+          ],
+          "spoken": "ke3 shi4/a1 yi2/kan4/le5/ta1/yi4/yan3 , jiu4/ba2/jiao3 zi5/fang4/dao4/le5/xiao2 yu3/de5/pan2 zi5/li3 .",
+          "de": "Aber die Tante warf ihm nur einen Blick zu und legte den Jiaozi auf Xiaoyus Teller.",
+          "lit": "Aber die Tante sah ihn einmal an und legte den Jiaozi dann in Xiaoyus Teller."
+        },
+        {
+          "id": "h5-st03-16",
+          "zh": "那一刻，浩然仿佛又回到了小时候，心里有点儿不高兴。",
+          "words": [
+            "那|na4",
+            "一|yi1",
+            "刻|ke4",
+            "浩然|hao4 ran2",
+            "仿佛|fang3 fu2",
+            "又|you4",
+            "回|hui2",
+            "到|dao4",
+            "了|le5",
+            "小时候|xiao3 shi2 hou5",
+            "心里|xin1 li3",
+            "有点儿|you3 dian3 r5",
+            "不|bu4",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "na4/yi2/ke4 , hao4 ran2/fang3 fu2/you4/hui2/dao4/le5/xiao3 shi2 hou5 , xin1 li2/you2 dian3 r5/bu4/gao1 xing4 .",
+          "de": "In diesem Moment war Haoran, als wäre er wieder ein kleiner Junge, und er war ein bisschen beleidigt.",
+          "lit": "In diesem Augenblick war Haoran, als ob er wieder in seine Kindheit zurückgekehrt wäre, im Herzen war er ein wenig unfroh."
+        },
+        {
+          "id": "h5-st03-17",
+          "para": true,
+          "zh": "他抬头看了看妈妈的脸色，发现她正在笑。",
+          "words": [
+            "他|ta1",
+            "抬头|tai2 tou2",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "妈妈|ma1 ma5",
+            "的|de5",
+            "脸色|lian3 se4",
+            "发现|fa1 xian4",
+            "她|ta1",
+            "正在|zheng4 zai4",
+            "笑|xiao4"
+          ],
+          "spoken": "ta1/tai2 tou2/kan4/le5/kan4/ma1 ma5/de5/lian3 se4 , fa1 xian4/ta1/zheng4 zai4/xiao4 .",
+          "de": "Er hob den Kopf, sah seiner Mutter ins Gesicht und merkte, dass sie lächelte.",
+          "lit": "Er hob den Kopf, schaute sich die Miene der Mutter an und entdeckte, dass sie gerade lachte."
+        },
+        {
+          "id": "h5-st03-18",
+          "zh": "浩然这才明白：妈妈一直看晓雨，不是因为不满意，是因为喜欢她。",
+          "words": [
+            "浩然|hao4 ran2",
+            "这|zhe4",
+            "才|cai2",
+            "明白|ming2 bai5",
+            "妈妈|ma1 ma5",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "晓雨|xiao3 yu3",
+            "不|bu4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "不|bu4",
+            "满意|man3 yi4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "喜欢|xi3 huan5",
+            "她|ta1"
+          ],
+          "spoken": "hao4 ran2/zhe4/cai2/ming2 bai5 : ma1 ma5/yi4 zhi2/kan4/xiao2 yu3 , bu2/shi4/yin1 wei4/bu4/man3 yi4 , shi4/yin1 wei4/xi3 huan5/ta1 .",
+          "de": "Erst jetzt verstand Haoran: Seine Mutter hatte Xiaoyu nicht die ganze Zeit angesehen, weil sie unzufrieden war, sondern weil sie sie mochte.",
+          "lit": "Erst da verstand Haoran: Die Mutter hat Xiaoyu die ganze Zeit angesehen, nicht weil sie unzufrieden war, sondern weil sie sie mag."
+        },
+        {
+          "id": "h5-st03-19",
+          "zh": "他擦了擦脸上的汗，自己也笑了。",
+          "words": [
+            "他|ta1",
+            "擦|ca1",
+            "了|le5",
+            "擦|ca1",
+            "脸|lian3",
+            "上|shang4",
+            "的|de5",
+            "汗|han4",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "ta1/ca1/le5/ca1/lian3/shang4/de5/han4 , zi4 ji2/ye3/xiao4/le5 .",
+          "de": "Er wischte sich den Schweiß aus dem Gesicht und musste selbst lachen.",
+          "lit": "Er wischte den Schweiß in seinem Gesicht ab, und er selbst lachte auch."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wen begrüßte Xiaoyu zuerst?",
+          "options": [
+            "Oma und Opa",
+            "Onkel und Tante",
+            "Tante Wang und Onkel Li"
+          ],
+          "answer": 0,
+          "at": "h5-st03-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st03-01",
+          "at": "h5-st03-04",
+          "q": {
+            "id": "h5-st03-q1",
+            "zh": "晓雨给叔叔、阿姨带了什么？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "给|gei3",
+              "叔叔|shu1 shu5",
+              "阿姨|a1 yi2",
+              "带|dai4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao2 yu2/gei3/shu1 shu5 , a1 yi2/dai4/le5/shen2 me5 ?",
+            "de": "Was hat Xiaoyu Onkel und Tante mitgebracht?"
+          },
+          "options": [
+            {
+              "id": "h5-st03-q1a",
+              "zh": "一条围巾和一包茶。",
+              "words": [
+                "一|yi1",
+                "条|tiao2",
+                "围巾|wei2 jin1",
+                "和|he2",
+                "一|yi1",
+                "包|bao1",
+                "茶|cha2"
+              ],
+              "spoken": "yi4/tiao2/wei2 jin1/he2/yi4/bao1/cha2 .",
+              "de": "Einen Schal und eine Packung Tee."
+            },
+            {
+              "id": "h5-st03-q1b",
+              "zh": "一百个饺子。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "个|ge4",
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "yi4/bai3/ge5/jiao3 zi5 .",
+              "de": "Hundert Jiaozi."
+            },
+            {
+              "id": "h5-st03-q1c",
+              "zh": "一件西装。",
+              "words": [
+                "一|yi1",
+                "件|jian4",
+                "西装|xi1 zhuang1"
+              ],
+              "spoken": "yi2/jian4/xi1 zhuang1 .",
+              "de": "Einen Anzug."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat Haorans Mutter beim Essen?",
+          "options": [
+            "Sie sah Xiaoyu immer wieder an.",
+            "Sie erzählte von ihrer Arbeit.",
+            "Sie fragte Xiaoyu dreimal nach ihrem Alter."
+          ],
+          "answer": 0,
+          "at": "h5-st03-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st03-08",
+          "gap": 10,
+          "wrong": [
+            "一代|yi2 dai4",
+            "本人|ben3 ren2"
+          ]
+        },
+        {
+          "q": "Warum stellte Opa dieselbe Frage dreimal?",
+          "options": [
+            "Er hört schlecht.",
+            "Xiaoyu hat nicht geantwortet.",
+            "Er wollte Xiaoyu prüfen."
+          ],
+          "answer": 0,
+          "at": "h5-st03-10"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st03-09",
+          "at": "h5-st03-12",
+          "q": {
+            "id": "h5-st03-q2",
+            "zh": "吃饭的时候，大家在听浩然谈工作吗？",
+            "words": [
+              "吃|chi1",
+              "饭|fan4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "大家|da4 jia1",
+              "在|zai4",
+              "听|ting1",
+              "浩然|hao4 ran2",
+              "谈|tan2",
+              "工作|gong1 zuo4",
+              "吗|ma5"
+            ],
+            "spoken": "chi1/fan4/de5/shi2 hou5 , da4 jia1/zai4/ting1/hao4 ran2/tan2/gong1 zuo4/ma5 ?",
+            "de": "Hören beim Essen alle zu, als Haoran von seiner Arbeit erzählt?"
+          },
+          "options": [
+            {
+              "id": "h5-st03-q2a",
+              "zh": "没有，谁也没在听。",
+              "words": [
+                "没有|mei2 you3",
+                "谁|shei2",
+                "也|ye3",
+                "没|mei2",
+                "在|zai4",
+                "听|ting1"
+              ],
+              "spoken": "mei2 you3 , shei2/ye3/mei2/zai4/ting1 .",
+              "de": "Nein, niemand hört zu."
+            },
+            {
+              "id": "h5-st03-q2b",
+              "zh": "姥爷听得最认真。",
+              "words": [
+                "姥爷|lao3 ye5",
+                "听|ting1",
+                "得|de5",
+                "最|zui4",
+                "认真|ren4 zhen1"
+              ],
+              "spoken": "lao3 ye5/ting1/de5/zui4/ren4 zhen1 .",
+              "de": "Opa hört am aufmerksamsten zu."
+            },
+            {
+              "id": "h5-st03-q2c",
+              "zh": "大家都很喜欢这个话题。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "很|hen3",
+                "喜欢|xi3 huan5",
+                "这个|zhe4 ge5",
+                "话题|hua4 ti2"
+              ],
+              "spoken": "da4 jia1/dou1/hen2/xi3 huan5/zhe4 ge5/hua4 ti2 .",
+              "de": "Alle mögen das Thema sehr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h5-st03-13",
+            "h5-st03-14",
+            "h5-st03-15",
+            "h5-st03-16"
+          ]
+        },
+        {
+          "q": "Wem gab die Mutter den größten Jiaozi?",
+          "options": [
+            "Xiaoyu",
+            "Haoran",
+            "dem Opa"
+          ],
+          "answer": 0,
+          "at": "h5-st03-15"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st03-17",
+          "at": "h5-st03-19",
+          "q": {
+            "id": "h5-st03-q3",
+            "zh": "妈妈为什么一直看晓雨？",
+            "words": [
+              "妈妈|ma1 ma5",
+              "为什么|wei4 shen2 me5",
+              "一直|yi4 zhi2",
+              "看|kan4",
+              "晓雨|xiao3 yu3"
+            ],
+            "spoken": "ma1 ma5/wei4 shen2 me5/yi4 zhi2/kan4/xiao2 yu3 ?",
+            "de": "Warum hat die Mutter Xiaoyu die ganze Zeit angesehen?"
+          },
+          "options": [
+            {
+              "id": "h5-st03-q3a",
+              "zh": "因为她喜欢晓雨。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "喜欢|xi3 huan5",
+                "晓雨|xiao3 yu3"
+              ],
+              "spoken": "yin1 wei4/ta1/xi3 huan5/xiao2 yu3 .",
+              "de": "Weil sie Xiaoyu mag."
+            },
+            {
+              "id": "h5-st03-q3b",
+              "zh": "因为她不满意。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "不|bu4",
+                "满意|man3 yi4"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/man3 yi4 .",
+              "de": "Weil sie unzufrieden ist."
+            },
+            {
+              "id": "h5-st03-q3c",
+              "zh": "因为晓雨叫错了人。",
+              "words": [
+                "因为|yin1 wei4",
+                "晓雨|xiao3 yu3",
+                "叫|jiao4",
+                "错|cuo4",
+                "了|le5",
+                "人|ren2"
+              ],
+              "spoken": "yin1 wei4/xiao2 yu3/jiao4/cuo4/le5/ren2 .",
+              "de": "Weil Xiaoyu jemanden falsch angesprochen hat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "表情|biao3 qing2",
+            "脸色|lian3 se4",
+            "话题|hua4 ti2",
+            "亲切|qin1 qie4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",

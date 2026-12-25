@@ -194,6 +194,216 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-g060",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die Eltern kennenlernen",
+      "summary": "Wenn es zwei Menschen ernst ist, stellt man den Partner seinen Eltern vor. Das heißt 见家长 (jiàn jiāzhǎng), „die Eltern treffen“. Für viele Familien ist der erste Besuch ein großer Tag.",
+      "explain": [
+        "Man kommt nicht mit leeren Händen. Oft bringt man Obst mit, für den Vater zum Beispiel Tee (茶叶), für die Mutter etwas Kleines. Wichtiger als der Preis ist, dass man an alle denkt, auch an die Großeltern.",
+        "Vor der Hochzeit sagt man zu den Eltern des Partners 叔叔 und 阿姨. Erst nach der Hochzeit „ändert man den Mund“, 改口 (gǎikǒu), und sagt 爸爸 und 妈妈.",
+        "Beim Essen legt man den Älteren Essen auf, schenkt Tee nach und trinkt nicht zu viel. Viele Eltern geben dem Gast beim ersten Besuch einen roten Umschlag (红包) als Geschenk zum Kennenlernen, 见面礼 (jiànmiànlǐ)."
+      ],
+      "patterns": [
+        {
+          "form": "见家长 (jiàn jiāzhǎng)",
+          "de": "die Eltern des Partners treffen"
+        },
+        {
+          "form": "叔叔、阿姨",
+          "de": "Anrede für die Eltern des Partners vor der Hochzeit"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g061",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 343",
+      "title": "Ein Blick: 看了一眼 (kàn le yì yǎn)",
+      "summary": "眼 ist hier ein Zählwort für Blicke: 看 (kàn) + 了 + 一眼 heißt „einen Blick werfen, kurz anschauen“. 妈妈看了晓雨一眼 (Māma kàn le Xiǎoyǔ yì yǎn)，笑了。 Die Mutter wirft Xiaoyu einen Blick zu und lächelt.",
+      "explain": [
+        "Ist das Objekt eine Person, steht es meist vor 一眼: 看了她一眼 (kàn le tā yì yǎn), 看了我一眼 (kàn le wǒ yì yǎn). Ist es eine Sache, steht es oft dahinter: 看了一眼手机 (kàn le yì yǎn shǒujī).",
+        "Mit 一眼 ist der Blick kurz. Verneint heißt es „keinen einzigen Blick“: 他看都没看一眼 (tā kàn dōu méi kàn yì yǎn).",
+        "Auch andere Zahlen gehen: 多看了两眼 (duō kàn le liǎng yǎn) „noch zweimal hingesehen“. Wie bei 次 oder 遍 steht die Zahl hinter dem Verb, nicht davor."
+      ],
+      "patterns": [
+        {
+          "form": "看 (kàn) + 了 + Person + 一眼",
+          "de": "jemandem einen Blick zuwerfen"
+        },
+        {
+          "form": "看 (kàn) + 了 + 一眼 + Sache",
+          "de": "kurz auf etwas schauen"
+        },
+        {
+          "form": "看都没看一眼 (kàn dōu méi kàn yì yǎn)",
+          "de": "keinen einzigen Blick werfen"
+        }
+      ],
+      "examples": [
+        "h5-l13-s21",
+        "h5-l13-s22",
+        "h5-l13-s23"
+      ],
+      "pitfalls": [
+        "Nicht 一个眼: Als Zählwort steht 眼 direkt hinter 一. Die Zahl steht hinter dem Verb: 看了一眼 (kàn le yì yǎn), nicht 一眼看了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g062",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 349",
+      "title": "Anscheinend: 似乎, 仿佛",
+      "summary": "似乎 (sìhū) heißt „anscheinend, es scheint“: Man sagt vorsichtig, welchen Eindruck man hat. 爸爸似乎很满意。 Der Vater scheint sehr zufrieden. 仿佛 (fǎngfú) heißt „als ob, als wäre“ und malt ein Bild: 妈妈仿佛又回到了三十年前。 Es ist, als wäre die Mutter wieder dreißig Jahre jünger.",
+      "explain": [
+        "Beide stehen vor dem Verb oder Adjektiv, wie 好像 (Lektion {lektion:h3-g39}). 似乎 klingt etwas gehobener als 好像, im Gespräch hört man es aber auch.",
+        "仿佛 hört man selten im Gespräch, es steht vor allem in Erzählungen. Oft folgt am Ende 一样: 仿佛在做梦一样.",
+        "Beide sind Vermutungen, keine Gewissheit. Sicher ist man mit 一定 oder 肯定."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 似乎 + Verb/Adjektiv",
+          "de": "anscheinend …, es scheint, dass …"
+        },
+        {
+          "form": "Subjekt + 仿佛 + Verb/Satz (+ 一样)",
+          "de": "als ob …, als wäre …"
+        }
+      ],
+      "examples": [
+        "h5-l14-s22",
+        "h5-l14-s23",
+        "h5-l14-s24"
+      ],
+      "pitfalls": [
+        "似乎 und 仿佛 vergleichen nicht zwei Dinge wie 像: 他很像他爸爸, nicht 他似乎他爸爸."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g063",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 359",
+      "title": "Wie, als ob: 像孩子似的",
+      "summary": "似的 (shìde) steht am Ende eines Vergleichs: 像 … 似的 heißt „wie …, als ob …“. 浩然高兴得像个孩子似的 (Hàorán gāoxìng de xiàng ge háizi shìde)。 Haoran freut sich wie ein Kind.",
+      "explain": [
+        "似的 ist wie 一样 in 像 … 一样, klingt aber lockerer und steht vor allem im Gespräch. Vor 似的 steht ein Nomen oder ein ganzer Satz: 跟换了一个人似的 „als wäre er ein anderer Mensch“.",
+        "Oft steht davor 像, 跟 oder 好像, manchmal auch gar nichts: 他飞似的跑了 „er rannte wie geflogen“.",
+        "Häufig beschreibt 似的 hinter 得 (de), wie stark etwas ist: 累得像一个星期没睡似的 (lèi de xiàng yí ge xīngqī méi shuì shìde)."
+      ],
+      "patterns": [
+        {
+          "form": "像 / 跟 + Nomen oder Satz + 似的",
+          "de": "wie …, als ob …"
+        },
+        {
+          "form": "Verb/Adjektiv + 得 (de) + 像 … 似的",
+          "de": "so …, als ob …"
+        }
+      ],
+      "examples": [
+        "h5-l15-s22",
+        "h5-l15-s24",
+        "h5-l15-s25"
+      ],
+      "pitfalls": [
+        "似 (shì) liest man in 似的 shì, in 似乎 dagegen sì.",
+        "Mit 似的 vergleicht man nur, man sagt keine Gleichheit: 他跟我一样高, nicht 他跟我似的高."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g064",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 349, 359",
+      "title": "Gegenüberstellung: 好像, 似乎, 仿佛, 似的",
+      "summary": "好像, 似乎, 仿佛 und 似的 sagen alle „scheinen, als ob“. Sie unterscheiden sich darin, wie gehoben sie klingen und wo sie im Satz stehen.",
+      "explain": [
+        "好像 (Lektion {lektion:h3-g39}) ist das übliche Wort, im Gespräch wie im Text. 似乎 (Lektion {lektion:h5-g062}) ist eine vorsichtige Vermutung und klingt etwas gehobener.",
+        "仿佛 (Lektion {lektion:h5-g062}) malt ein Bild und steht vor allem in Erzählungen. 似的 (Lektion {lektion:h5-g063}) steht am Ende, nach 像 oder 跟, und ist locker."
+      ],
+      "patterns": [
+        {
+          "form": "好像 / 似乎 / 仿佛 + Verb",
+          "de": "es scheint, als ob …"
+        },
+        {
+          "form": "像 / 跟 … 似的",
+          "de": "wie …, als ob …"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "好像",
+            "text": "Das übliche „scheint, als ob“, im Gespräch und im Text.",
+            "sentence": "h5-l15-s29"
+          },
+          {
+            "label": "似乎",
+            "text": "Eine vorsichtige Vermutung, etwas gehobener; vor dem Verb.",
+            "sentence": "h5-l15-s30"
+          },
+          {
+            "label": "仿佛",
+            "text": "Malt ein Bild, „als wäre es so“, vor allem beim Erzählen.",
+            "sentence": "h5-l15-s31"
+          },
+          {
+            "label": "似的",
+            "text": "Steht am Satzende nach 像 oder 跟: „wie …“, locker.",
+            "sentence": "h5-l15-s32"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Der Opa hat etwas nicht richtig gehört. Man vermutet es vorsichtig, nur aus seinem Verhalten.",
+            "answer": "h5-l15-s30",
+            "wrong": [
+              "h5-l15-s29"
+            ],
+            "why": "似乎 ist die vorsichtige Vermutung über das, was jemand gerade erlebt: Der Opa fragt noch einmal."
+          },
+          {
+            "situation": "Ein Erzähler beschreibt Xiaoyu im Hof, als gehöre sie schon zur Familie.",
+            "answer": "h5-l15-s31",
+            "wrong": [
+              "h5-l15-s32"
+            ],
+            "why": "仿佛 malt ein Bild und passt zum Erzählen: als wäre sie schon jemand aus der Familie."
+          },
+          {
+            "situation": "Lena erzählt locker, dass Haorans Mutter Xiaoyu behandelt wie ihre eigene Tochter.",
+            "answer": "h5-l15-s32",
+            "wrong": [
+              "h5-l15-s29"
+            ],
+            "why": "Ein Vergleich mit 跟 … 似的 am Satzende: wie mit der eigenen Tochter."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }

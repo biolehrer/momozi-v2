@@ -1996,6 +1996,933 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-pc03",
+      "title": "Der Anzug",
+      "scene": "Haoran erzählt im Podcast vom ersten Besuch mit Xiaoyu bei seiner Familie.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc03-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天的话题是：第一次见对象的父母。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "话题|hua4 ti2",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "见|jian4",
+            "对象|dui4 xiang4",
+            "的|de5",
+            "父母|fu4 mu3"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/de5/hua4 ti2/shi4 : di4/yi1/ci4/jian4/dui4 xiang4/de5/fu4 mu3 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Unser Thema heute: das erste Treffen mit den Eltern des Partners.",
+          "lit": "Hallo alle, ich bin Xinyi. Das heutige Thema ist: zum ersten Mal die Eltern des Partners sehen."
+        },
+        {
+          "id": "h5-pc03-02",
+          "who": "haoran",
+          "zh": "我是浩然。上个星期六，我第一次带晓雨回家见我父母。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "带|dai4",
+            "晓雨|xiao3 yu3",
+            "回|hui2",
+            "家|jia1",
+            "见|jian4",
+            "我|wo3",
+            "父母|fu4 mu3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . shang4/ge5/xing1 qi1/liu4 , wo3/di4/yi1/ci4/dai4/xiao2 yu3/hui2/jia1/jian4/wo3/fu4 mu3 .",
+          "de": "Ich bin Haoran. Letzten Samstag habe ich Xiaoyu zum ersten Mal mit nach Hause genommen, zu meinen Eltern.",
+          "lit": "Ich bin Haoran. Letzten Samstag habe ich Xiaoyu zum ersten Mal nach Hause mitgenommen, meine Eltern zu sehen."
+        },
+        {
+          "id": "h5-pc03-03",
+          "who": "xinyi",
+          "zh": "大家知道吗？为了这一天，他穿上了三年前买的西装。",
+          "words": [
+            "大家|da4 jia1",
+            "知道|zhi1 dao4",
+            "吗|ma5",
+            "为了|wei4 le5",
+            "这|zhe4",
+            "一|yi1",
+            "天|tian1",
+            "他|ta1",
+            "穿|chuan1",
+            "上|shang4",
+            "了|le5",
+            "三|san1",
+            "年|nian2",
+            "前|qian2",
+            "买|mai3",
+            "的|de5",
+            "西装|xi1 zhuang1"
+          ],
+          "spoken": "da4 jia1/zhi1 dao4/ma5 ? wei4 le5/zhe4/yi4/tian1 , ta1/chuan1/shang4/le5/san1/nian2/qian2/mai3/de5/xi1 zhuang1 .",
+          "de": "Wisst ihr was? Für diesen Tag hat er den Anzug angezogen, den er vor drei Jahren gekauft hat.",
+          "lit": "Wisst ihr? Für diesen Tag hat er den Anzug angezogen, der vor drei Jahren gekauft wurde."
+        },
+        {
+          "id": "h5-pc03-04",
+          "who": "haoran",
+          "zh": "西装是好西装，就是有点儿小了。",
+          "words": [
+            "西装|xi1 zhuang1",
+            "是|shi4",
+            "好|hao3",
+            "西装|xi1 zhuang1",
+            "就是|jiu4 shi4",
+            "有点儿|you3 dian3 r5",
+            "小|xiao3",
+            "了|le5"
+          ],
+          "spoken": "xi1 zhuang1/shi4/hao3/xi1 zhuang1 , jiu4 shi4/you2 dian2 r5/xiao3/le5 .",
+          "de": "Der Anzug ist ein guter Anzug, er ist nur ein bisschen klein geworden.",
+          "lit": "Der Anzug ist ein guter Anzug, nur ist er ein bisschen klein geworden."
+        },
+        {
+          "id": "h5-pc03-05",
+          "who": "xinyi",
+          "zh": "不是西装小了，是你胖了五公斤。丽娜给你拍了一张照片，你在上面像个包子似的。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "西装|xi1 zhuang1",
+            "小|xiao3",
+            "了|le5",
+            "是|shi4",
+            "你|ni3",
+            "胖|pang4",
+            "了|le5",
+            "五|wu3",
+            "公斤|gong1 jin1",
+            "丽娜|li4 na4",
+            "给|gei3",
+            "你|ni3",
+            "拍|pai1",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "你|ni3",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "像|xiang4",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "似的|shi4 de5"
+          ],
+          "spoken": "bu2/shi4/xi1 zhuang1/xiao3/le5 , shi4/ni3/pang4/le5/wu3/gong1 jin1 . li4 na4/gei2/ni3/pai1/le5/yi4/zhang1/zhao4 pian4 , ni3/zai4/shang4 mian5/xiang4/ge4/bao1 zi5/shi4 de5 .",
+          "de": "Nicht der Anzug ist kleiner geworden, du bist fünf Kilo schwerer. Lena hat ein Foto von dir gemacht, darauf siehst du aus wie ein Baozi.",
+          "lit": "Nicht der Anzug ist klein geworden, du bist fünf Kilo dicker geworden. Lena hat ein Foto von dir gemacht, darauf bist du wie ein Baozi."
+        },
+        {
+          "id": "h5-pc03-06",
+          "who": "haoran",
+          "zh": "哈，那是因为我坐着。站起来就好多了。",
+          "words": [
+            "哈|ha1",
+            "那|na4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "我|wo3",
+            "坐|zuo4",
+            "着|zhe5",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "就|jiu4",
+            "好多|hao3 duo1",
+            "了|le5"
+          ],
+          "spoken": "ha1 , na4/shi4/yin1 wei4/wo3/zuo4/zhe5 . zhan4/qi3 lai5/jiu4/hao3 duo1/le5 .",
+          "de": "Ha, das liegt daran, dass ich sitze. Im Stehen sieht es viel besser aus.",
+          "lit": "Ha, das ist, weil ich sitze. Wenn ich aufstehe, ist es viel besser."
+        },
+        {
+          "id": "h5-pc03-07",
+          "who": "xinyi",
+          "zh": "还有那条领带。十一月十一号在网上买的名牌，便宜了一半，可是谁也不会打。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "那|na4",
+            "条|tiao2",
+            "领带|ling3 dai4",
+            "十|shi2",
+            "一|yi1",
+            "月|yue4",
+            "十|shi2",
+            "一|yi1",
+            "号|hao4",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "的|de5",
+            "名牌|ming2 pai2",
+            "便宜|pian2 yi5",
+            "了|le5",
+            "一半|yi2 ban4",
+            "可是|ke3 shi4",
+            "谁|shei2",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "打|da3"
+          ],
+          "spoken": "hai2/you3/na4/tiao2/ling3 dai4 . shi2/yi1/yue4/shi2/yi1/hao4/zai4/wang3 shang5/mai3/de5/ming2 pai2 , pian2 yi5/le5/yi2 ban4 , ke3 shi4/shei2/ye3/bu2/hui4/da3 .",
+          "de": "Und dann die Krawatte. Ein Markenstück, am 11. November im Netz gekauft, zum halben Preis, aber keiner konnte sie binden.",
+          "lit": "Und noch diese Krawatte. Eine Marke, am 11. November im Netz gekauft, um die Hälfte billiger, aber niemand kann sie binden."
+        },
+        {
+          "id": "h5-pc03-08",
+          "who": "haoran",
+          "zh": "我们看了半个小时的视频，最后还是没打。我就戴了晓雨送我的围巾。",
+          "words": [
+            "我们|wo3 men5",
+            "看|kan4",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "的|de5",
+            "视频|shi4 pin2",
+            "最后|zui4 hou4",
+            "还是|hai2 shi5",
+            "没|mei2",
+            "打|da3",
+            "我|wo3",
+            "就|jiu4",
+            "戴|dai4",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "送|song4",
+            "我|wo3",
+            "的|de5",
+            "围巾|wei2 jin1"
+          ],
+          "spoken": "wo3 men5/kan4/le5/ban4/ge5/xiao3 shi2/de5/shi4 pin2 , zui4 hou4/hai2 shi5/mei2/da3 . wo3/jiu4/dai4/le5/xiao2 yu3/song4/wo3/de5/wei2 jin1 .",
+          "de": "Wir haben eine halbe Stunde lang Videos geschaut und sie am Ende doch nicht gebunden. Also habe ich den Schal umgelegt, den Xiaoyu mir geschenkt hat.",
+          "lit": "Wir haben eine halbe Stunde Video geschaut, zuletzt haben wir sie doch nicht gebunden. Ich habe dann den Schal getragen, den Xiaoyu mir geschenkt hat."
+        },
+        {
+          "id": "h5-pc03-09",
+          "who": "xinyi",
+          "zh": "我觉得这样比打领带好看多了。那天你紧张吗？",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "这样|zhe4 yang4",
+            "比|bi3",
+            "打|da3",
+            "领带|ling3 dai4",
+            "好看|hao3 kan4",
+            "多|duo1",
+            "了|le5",
+            "那|na4",
+            "天|tian1",
+            "你|ni3",
+            "紧张|jin3 zhang1",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/jue2 de5/zhe4 yang4/bi2/da2/ling3 dai4/hao3 kan4/duo1/le5 . na4/tian1/ni2/jin3 zhang1/ma5 ?",
+          "de": "Ich finde, so sieht es viel besser aus als mit Krawatte. Warst du an dem Tag nervös?",
+          "lit": "Ich finde, so ist es viel schöner als eine Krawatte zu binden. Warst du an dem Tag nervös?"
+        },
+        {
+          "id": "h5-pc03-10",
+          "who": "haoran",
+          "zh": "特别紧张。吃饭的时候，我妈妈一直看着晓雨，我还以为她不满意呢。",
+          "words": [
+            "特别|te4 bie2",
+            "紧张|jin3 zhang1",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "着|zhe5",
+            "晓雨|xiao3 yu3",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "她|ta1",
+            "不|bu4",
+            "满意|man3 yi4",
+            "呢|ne5"
+          ],
+          "spoken": "te4 bie2/jin3 zhang1 . chi1/fan4/de5/shi2 hou5 , wo3/ma1 ma5/yi4 zhi2/kan4/zhe5/xiao2 yu3 , wo3/hai2/yi3 wei2/ta1/bu4/man3 yi4/ne5 .",
+          "de": "Sehr. Beim Essen hat meine Mutter Xiaoyu die ganze Zeit angesehen, und ich dachte schon, sie ist unzufrieden.",
+          "lit": "Besonders nervös. Beim Essen hat meine Mutter Xiaoyu die ganze Zeit angeschaut, ich habe sogar geglaubt, sie ist nicht zufrieden."
+        },
+        {
+          "id": "h5-pc03-11",
+          "who": "xinyi",
+          "zh": "结果呢？",
+          "words": [
+            "结果|jie2 guo3",
+            "呢|ne5"
+          ],
+          "spoken": "jie2 guo3/ne5 ?",
+          "de": "Und dann?",
+          "lit": "Und das Ergebnis?"
+        },
+        {
+          "id": "h5-pc03-12",
+          "who": "haoran",
+          "zh": "结果最大的饺子给了晓雨。从小到大，最大的饺子都是我的！",
+          "words": [
+            "结果|jie2 guo3",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "饺子|jiao3 zi5",
+            "给|gei3",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "从小|cong2 xiao3",
+            "到|dao4",
+            "大|da4",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "饺子|jiao3 zi5",
+            "都|dou1",
+            "是|shi4",
+            "我|wo3",
+            "的|de5"
+          ],
+          "spoken": "jie2 guo3/zui4/da4/de5/jiao3 zi5/gei3/le5/xiao2 yu3 . cong2 xiao3/dao4/da4 , zui4/da4/de5/jiao3 zi5/dou1/shi4/wo3/de5 !",
+          "de": "Am Ende hat Xiaoyu den größten Jiaozi bekommen. Von klein auf war der größte Jiaozi immer meiner!",
+          "lit": "Das Ergebnis: Der größte Jiaozi wurde Xiaoyu gegeben. Von klein bis groß waren die größten Jiaozi alle meine!"
+        },
+        {
+          "id": "h5-pc03-13",
+          "who": "xinyi",
+          "zh": "哈哈，这说明阿姨很喜欢她。晓雨嘴巴那么甜，谁会不喜欢她？",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "这|zhe4",
+            "说明|shuo1 ming2",
+            "阿姨|a1 yi2",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "她|ta1",
+            "晓雨|xiao3 yu3",
+            "嘴巴|zui3 ba5",
+            "那么|na4 me5",
+            "甜|tian2",
+            "谁|shei2",
+            "会|hui4",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "她|ta1"
+          ],
+          "spoken": "ha1/ha1 , zhe4/shuo1 ming2/a1 yi2/hen2/xi3 huan5/ta1 . xiao2 yu2/zui3 ba5/na4 me5/tian2 , shei2/hui4/bu4/xi3 huan5/ta1 ?",
+          "de": "Haha, das zeigt doch, dass deine Mutter sie sehr mag. Xiaoyu hat so ein süßes Mundwerk, wer würde sie nicht mögen?",
+          "lit": "Haha, das erklärt, dass die Tante sie sehr mag. Xiaoyus Mund ist so süß, wer würde sie nicht mögen?"
+        },
+        {
+          "id": "h5-pc03-14",
+          "who": "haoran",
+          "zh": "我姥姥也是，一直拉着她的手，仿佛她已经是我们家的人了。",
+          "words": [
+            "我|wo3",
+            "姥姥|lao3 lao5",
+            "也|ye3",
+            "是|shi4",
+            "一直|yi4 zhi2",
+            "拉|la1",
+            "着|zhe5",
+            "她|ta1",
+            "的|de5",
+            "手|shou3",
+            "仿佛|fang3 fu2",
+            "她|ta1",
+            "已经|yi3 jing1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "家|jia1",
+            "的|de5",
+            "人|ren2",
+            "了|le5"
+          ],
+          "spoken": "wo2/lao3 lao5/ye3/shi4 , yi4 zhi2/la1/zhe5/ta1/de5/shou3 , fang3 fu2/ta1/yi3 jing1/shi4/wo3 men5/jia1/de5/ren2/le5 .",
+          "de": "Meine Oma auch: Sie hat die ganze Zeit ihre Hand gehalten, als gehörte sie schon zur Familie.",
+          "lit": "Meine Oma auch, sie hat die ganze Zeit ihre Hand gezogen, als ob sie schon ein Mensch unserer Familie wäre."
+        },
+        {
+          "id": "h5-pc03-15",
+          "who": "xinyi",
+          "zh": "那你爸爸呢？他平时不爱说话吧？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "呢|ne5",
+            "他|ta1",
+            "平时|ping2 shi2",
+            "不|bu4",
+            "爱|ai4",
+            "说话|shuo1 hua4",
+            "吧|ba5"
+          ],
+          "spoken": "na4/ni3/ba4 ba5/ne5 ? ta1/ping2 shi2/bu2/ai4/shuo1 hua4/ba5 ?",
+          "de": "Und dein Vater? Der redet doch sonst nicht gern, oder?",
+          "lit": "Und dein Papa? Er spricht gewöhnlich nicht gern, oder?"
+        },
+        {
+          "id": "h5-pc03-16",
+          "who": "haoran",
+          "zh": "对，我爸爸长得高大，可是很少说话。那天晚上，他难得笑了好几次。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "长|zhang3",
+            "得|de5",
+            "高大|gao1 da4",
+            "可是|ke3 shi4",
+            "很|hen3",
+            "少|shao3",
+            "说话|shuo1 hua4",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "他|ta1",
+            "难得|nan2 de2",
+            "笑|xiao4",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "次|ci4"
+          ],
+          "spoken": "dui4 , wo3/ba4 ba5/zhang3/de5/gao1 da4 , ke3 shi4/hen2/shao3/shuo1 hua4 . na4/tian1/wan3 shang5 , ta1/nan2 de2/xiao4/le5/hao2/ji3/ci4 .",
+          "de": "Genau, mein Vater ist groß und kräftig, aber er sagt wenig. An dem Abend hat er ausnahmsweise ein paarmal gelacht.",
+          "lit": "Ja, mein Papa ist groß und kräftig gewachsen, aber er spricht selten. An jenem Abend hat er seltenerweise mehrmals gelacht."
+        },
+        {
+          "id": "h5-pc03-17",
+          "who": "xinyi",
+          "zh": "他对晓雨说什么了吗？",
+          "words": [
+            "他|ta1",
+            "对|dui4",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/dui4/xiao2 yu3/shuo1/shen2 me5/le5/ma5 ?",
+          "de": "Hat er etwas zu Xiaoyu gesagt?",
+          "lit": "Hat er zu Xiaoyu etwas gesagt?"
+        },
+        {
+          "id": "h5-pc03-18",
+          "who": "haoran",
+          "zh": "对晓雨没说什么。她走了以后，他把我叫到一边，跟我谈了几分钟。",
+          "words": [
+            "对|dui4",
+            "晓雨|xiao3 yu3",
+            "没|mei2",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "她|ta1",
+            "走|zou3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "把|ba3",
+            "我|wo3",
+            "叫|jiao4",
+            "到|dao4",
+            "一边|yi4 bian1",
+            "跟|gen1",
+            "我|wo3",
+            "谈|tan2",
+            "了|le5",
+            "几|ji3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "dui4/xiao2 yu3/mei2/shuo1/shen2 me5 . ta1/zou3/le5/yi3 hou4 , ta1/ba2/wo3/jiao4/dao4/yi4 bian1 , gen1/wo3/tan2/le5/ji3/fen1 zhong1 .",
+          "de": "Zu Xiaoyu nicht viel. Als sie weg war, hat er mich zur Seite genommen und ein paar Minuten mit mir geredet.",
+          "lit": "Zu Xiaoyu hat er nichts Besonderes gesagt. Nachdem sie gegangen war, hat er mich zur Seite gerufen und ein paar Minuten mit mir gesprochen."
+        },
+        {
+          "id": "h5-pc03-19",
+          "who": "xinyi",
+          "zh": "真的吗？他说什么了？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "他|ta1",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "zhen1/de5/ma5 ? ta1/shuo1/shen2 me5/le5 ?",
+          "de": "Echt? Was hat er gesagt?",
+          "lit": "Wirklich? Was hat er gesagt?"
+        },
+        {
+          "id": "h5-pc03-20",
+          "who": "haoran",
+          "zh": "他说：“我说了你二十多年，你都不听。晓雨说一次，你就听了。”",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "说|shuo1",
+            "了|le5",
+            "你|ni3",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "你|ni3",
+            "都|dou1",
+            "不|bu4",
+            "听|ting1",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "一|yi1",
+            "次|ci4",
+            "你|ni3",
+            "就|jiu4",
+            "听|ting1",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1 : wo3/shuo1/le5/ni3/er4/shi2/duo1/nian2 , ni3/dou1/bu4/ting1 . xiao2 yu3/shuo1/yi2/ci4 , ni3/jiu4/ting1/le5 .",
+          "de": "Er hat gesagt: „Zwanzig Jahre lang rede ich auf dich ein, und du hörst nie. Xiaoyu sagt es einmal, und du hörst.“",
+          "lit": "Er sagte: „Ich habe zwanzig Jahre lang mit dir geredet, du hast nie gehört. Xiaoyu sagt es einmal, und du hörst.“"
+        },
+        {
+          "id": "h5-pc03-21",
+          "who": "xinyi",
+          "zh": "他说的是围巾吧？",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "围巾|wei2 jin1",
+            "吧|ba5"
+          ],
+          "spoken": "ta1/shuo1/de5/shi4/wei2 jin1/ba5 ?",
+          "de": "Er meint den Schal, oder?",
+          "lit": "Was er meint, ist der Schal, oder?"
+        },
+        {
+          "id": "h5-pc03-22",
+          "who": "haoran",
+          "zh": "对。他还说：“终于有人能让你好好听别人说话了。”",
+          "words": [
+            "对|dui4",
+            "他|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "终于|zhong1 yu2",
+            "有|you3",
+            "人|ren2",
+            "能|neng2",
+            "让|rang4",
+            "你好|ni3 hao3",
+            "好听|hao3 ting1",
+            "别人|bie2 ren2",
+            "说话|shuo1 hua4",
+            "了|le5"
+          ],
+          "spoken": "dui4 . ta1/hai2/shuo1 : zhong1 yu2/you3/ren2/neng2/rang4/ni2 hao2/hao3 ting1/bie2 ren2/shuo1 hua4/le5 .",
+          "de": "Ja. Und er hat noch gesagt: „Endlich gibt es jemanden, der dich dazu bringt, anderen richtig zuzuhören.“",
+          "lit": "Ja. Er hat noch gesagt: „Endlich gibt es jemanden, der dich anderen gut zuhören lassen kann.“"
+        },
+        {
+          "id": "h5-pc03-23",
+          "who": "xinyi",
+          "zh": "哈哈，要不是叔叔说，我还不相信。那今天的节目，你也好好听我说吧。",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "要不是|yao4 bu2 shi4",
+            "叔叔|shu1 shu5",
+            "说|shuo1",
+            "我|wo3",
+            "还|hai2",
+            "不|bu4",
+            "相信|xiang1 xin4",
+            "那|na4",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "你|ni3",
+            "也|ye3",
+            "好好|hao3 hao3",
+            "听|ting1",
+            "我|wo3",
+            "说|shuo1",
+            "吧|ba5"
+          ],
+          "spoken": "ha1/ha1 , yao4 bu2 shi4/shu1 shu5/shuo1 , wo3/hai2/bu4/xiang1 xin4 . na4/jin1 tian1/de5/jie2 mu4 , ni2/ye2/hao2 hao3/ting1/wo3/shuo1/ba5 .",
+          "de": "Haha, hätte dein Vater das nicht gesagt, würde ich es nicht glauben. Dann hör mir heute in der Sendung auch mal richtig zu.",
+          "lit": "Haha, wenn der Onkel es nicht gesagt hätte, würde ich es noch nicht glauben. Dann hör mir in der heutigen Sendung auch gut zu."
+        },
+        {
+          "id": "h5-pc03-24",
+          "who": "haoran",
+          "zh": "没问题。七点五十，晓雨已经给我打过电话了：今天少说一点儿，多听欣怡的。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "七|qi1",
+            "点|dian3",
+            "五|wu3",
+            "十|shi2",
+            "晓雨|xiao3 yu3",
+            "已经|yi3 jing1",
+            "给|gei3",
+            "我|wo3",
+            "打|da3",
+            "过|guo5",
+            "电话|dian4 hua4",
+            "了|le5",
+            "今天|jin1 tian1",
+            "少|shao3",
+            "说|shuo1",
+            "一点儿|yi4 dian3 r5",
+            "多|duo1",
+            "听|ting1",
+            "欣怡|xin1 yi2",
+            "的|de5"
+          ],
+          "spoken": "mei2/wen4 ti2 . qi1/dian2/wu3/shi2 , xiao2 yu2/yi3 jing1/gei2/wo2/da3/guo5/dian4 hua4/le5 : jin1 tian1/shao3/shuo1/yi4 dian3 r5 , duo1/ting1/xin1 yi2/de5 .",
+          "de": "Kein Problem. Um zehn vor acht hat Xiaoyu mich schon angerufen: heute weniger reden und mehr auf Xinyi hören.",
+          "lit": "Kein Problem. Um sieben Uhr fünfzig hat Xiaoyu mich schon angerufen: heute ein bisschen weniger reden, mehr auf Xinyi hören."
+        },
+        {
+          "id": "h5-pc03-25",
+          "who": "xinyi",
+          "zh": "看来叔叔说得没错。好，我们开始今天的话题！",
+          "words": [
+            "看来|kan4 lai2",
+            "叔叔|shu1 shu5",
+            "说|shuo1",
+            "得|de5",
+            "没|mei2",
+            "错|cuo4",
+            "好|hao3",
+            "我们|wo3 men5",
+            "开始|kai1 shi3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "话题|hua4 ti2"
+          ],
+          "spoken": "kan4 lai2/shu1 shu5/shuo1/de5/mei2/cuo4 . hao3 , wo3 men5/kai1 shi3/jin1 tian1/de5/hua4 ti2 !",
+          "de": "Sieht so aus, als hätte dein Vater recht. Gut, dann fangen wir mit unserem Thema an!",
+          "lit": "Anscheinend hat der Onkel nicht falsch gesprochen. Gut, wir beginnen das heutige Thema!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie alt ist Haorans Anzug?",
+          "options": [
+            "drei Jahre",
+            "fünf Jahre",
+            "ein Jahr"
+          ],
+          "answer": 0,
+          "at": "h5-pc03-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc03-04",
+          "at": "h5-pc03-06",
+          "q": {
+            "id": "h5-pc03-q1",
+            "zh": "浩然的西装为什么小了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "西装|xi1 zhuang1",
+              "为什么|wei4 shen2 me5",
+              "小|xiao3",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/de5/xi1 zhuang1/wei4 shen2 me5/xiao3/le5 ?",
+            "de": "Warum ist Haorans Anzug zu klein?"
+          },
+          "options": [
+            {
+              "id": "h5-pc03-q1a",
+              "zh": "因为他胖了五公斤。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "胖|pang4",
+                "了|le5",
+                "五|wu3",
+                "公斤|gong1 jin1"
+              ],
+              "spoken": "yin1 wei4/ta1/pang4/le5/wu3/gong1 jin1 .",
+              "de": "Weil er fünf Kilo zugenommen hat."
+            },
+            {
+              "id": "h5-pc03-q1b",
+              "zh": "因为西装是晓雨的。",
+              "words": [
+                "因为|yin1 wei4",
+                "西装|xi1 zhuang1",
+                "是|shi4",
+                "晓雨|xiao3 yu3",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/xi1 zhuang1/shi4/xiao2 yu3/de5 .",
+              "de": "Weil der Anzug Xiaoyu gehört."
+            },
+            {
+              "id": "h5-pc03-q1c",
+              "zh": "因为他买错了。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "买|mai3",
+                "错|cuo4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/mai3/cuo4/le5 .",
+              "de": "Weil er die falsche Größe gekauft hat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was trug Haoran statt der Krawatte?",
+          "options": [
+            "Xiaoyus Schal",
+            "Handschuhe",
+            "einen Hut"
+          ],
+          "answer": 0,
+          "at": "h5-pc03-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc03-07",
+          "gap": 15,
+          "wrong": [
+            "话题|hua4 ti2",
+            "对象|dui4 xiang4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc03-04",
+            "h5-pc03-09",
+            "h5-pc03-15",
+            "h5-pc03-19"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc03-10",
+          "at": "h5-pc03-12",
+          "q": {
+            "id": "h5-pc03-q2",
+            "zh": "吃饭的时候，浩然为什么紧张？",
+            "words": [
+              "吃|chi1",
+              "饭|fan4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "紧张|jin3 zhang1"
+            ],
+            "spoken": "chi1/fan4/de5/shi2 hou5 , hao4 ran2/wei4 shen2 me5/jin3 zhang1 ?",
+            "de": "Warum war Haoran beim Essen nervös?"
+          },
+          "options": [
+            {
+              "id": "h5-pc03-q2a",
+              "zh": "他以为妈妈不满意。",
+              "words": [
+                "他|ta1",
+                "以为|yi3 wei2",
+                "妈妈|ma1 ma5",
+                "不|bu4",
+                "满意|man3 yi4"
+              ],
+              "spoken": "ta1/yi3 wei2/ma1 ma5/bu4/man3 yi4 .",
+              "de": "Er dachte, seine Mutter sei unzufrieden."
+            },
+            {
+              "id": "h5-pc03-q2b",
+              "zh": "他不喜欢吃饺子。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "ta1/bu4/xi3 huan5/chi1/jiao3 zi5 .",
+              "de": "Er mag keine Jiaozi."
+            },
+            {
+              "id": "h5-pc03-q2c",
+              "zh": "晓雨叫错了人。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "叫|jiao4",
+                "错|cuo4",
+                "了|le5",
+                "人|ren2"
+              ],
+              "spoken": "xiao2 yu3/jiao4/cuo4/le5/ren2 .",
+              "de": "Xiaoyu hat jemanden falsch angesprochen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Haorans Oma mit Xiaoyu?",
+          "options": [
+            "Sie hält ihre Hand.",
+            "Sie fragt nach ihrem Namen.",
+            "Sie schenkt ihr einen Schal."
+          ],
+          "answer": 0,
+          "at": "h5-pc03-14"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc03-16"
+        },
+        {
+          "q": "Was sagt der Vater über Haoran und Xiaoyu?",
+          "options": [
+            "Auf Xiaoyu hört Haoran sofort.",
+            "Haoran soll mehr reden.",
+            "Xiaoyu soll eine Krawatte kaufen."
+          ],
+          "answer": 0,
+          "at": "h5-pc03-20"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc03-18",
+          "at": "h5-pc03-22",
+          "q": {
+            "id": "h5-pc03-q3",
+            "zh": "浩然的爸爸说，终于有人能让浩然做什么了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "爸爸|ba4 ba5",
+              "说|shuo1",
+              "终于|zhong1 yu2",
+              "有|you3",
+              "人|ren2",
+              "能|neng2",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/de5/ba4 ba5/shuo1 , zhong1 yu2/you3/ren2/neng2/rang4/hao4 ran2/zuo4/shen2 me5/le5 ?",
+            "de": "Wozu bringt endlich jemand Haoran, sagt sein Vater?"
+          },
+          "options": [
+            {
+              "id": "h5-pc03-q3a",
+              "zh": "好好听别人说话。",
+              "words": [
+                "好好|hao3 hao3",
+                "听|ting1",
+                "别人|bie2 ren2",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "hao2 hao3/ting1/bie2 ren2/shuo1 hua4 .",
+              "de": "Anderen richtig zuzuhören."
+            },
+            {
+              "id": "h5-pc03-q3b",
+              "zh": "打领带。",
+              "words": [
+                "打|da3",
+                "领带|ling3 dai4"
+              ],
+              "spoken": "da2/ling3 dai4 .",
+              "de": "Eine Krawatte zu binden."
+            },
+            {
+              "id": "h5-pc03-q3c",
+              "zh": "早一点儿回家。",
+              "words": [
+                "早|zao3",
+                "一点儿|yi4 dian3 r5",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "zao3/yi4 dian3 r5/hui2/jia1 .",
+              "de": "Früher nach Hause zu kommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "西装|xi1 zhuang1",
+            "领带|ling3 dai4",
+            "嘴巴|zui3 ba5",
+            "难得|nan2 de2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }
