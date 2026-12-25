@@ -6,13 +6,15 @@
   // content/hskN/word-parts.json). Neben dem Lautsprecher schreibt die Pinsel-Taste das Wort noch einmal, ein Tipp auf
   // ein Zeichen nur dieses. Weitere Bedeutungen sind eingeklappt („Weitere Bedeutungen“): Ihre Beispiele enthalten oft
   // Zeichen, die man noch nicht kennt.
-  // Darunter der Gebrauch (content/hskN/word-usage.json, lib/word-usage.ts): wann und wie man das Wort sagt, nicht nur
-  // was es heißt. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
+  // Den Gebrauch (content/hskN/word-usage.json, lib/word-usage.ts: wann und wie man das Wort sagt, nicht nur was es
+  // heißt) öffnet der Knopf „Gebrauch“ in einem kleinen Fenster wie „Nicht verwechseln“ unter „Zeichen üben“; auf der
+  // Karte selbst steht nur das Wort, sonst weiß man nicht, wohin man schauen soll. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
   // ein Einschub „Unterschied“ (UsageCompare.svelte).
   // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
   // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
+  import Popup from '../Popup.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import IntroHanzi from './IntroHanzi.svelte'
   import RichText from '../RichText.svelte'
@@ -33,6 +35,7 @@
   const level = $derived(data.wordLevel.get(key))
   const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
   let alsoOpen = $state(false)
+  let usageOpen = $state(false)
   const view = $derived(usageView(key, data.usage, data.wordOrder))
   const readings = $derived(newReadingsOf(key).map(readingHint))
   const reader = $derived(zhReaderFor(level ?? lessonLevel ?? 1))
@@ -48,7 +51,7 @@
   })
 
   function onkeydown(e: KeyboardEvent) {
-    if (e.key === 'Enter' && !e.repeat) {
+    if (e.key === 'Enter' && !e.repeat && !usageOpen) {
       e.preventDefault()
       onnext()
     }
@@ -80,18 +83,26 @@
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
     {/if}
     {#each readings as text, i (i)}<p class="reading"><RichText {text} /></p>{/each}
-    <!-- ein übersetzter Beispielsatz steht in eigener Zeile, seine Übersetzung direkt darunter (lib/word-usage.ts, usageParts) -->
-    {#each view.own as text, i (i)}<p class="usage">
-        {#each usageParts(text, data.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
-              ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
-            >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
-      </p>{/each}
+    {#if view.own.length}<button class="usage-btn" onclick={() => (usageOpen = true)}>Gebrauch ›</button>{/if}
     <div class="tags">
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
     </div>
   </div>
   </div>
 </div>
+
+{#if usageOpen}
+  <Popup title={w.s} sheet onclose={() => (usageOpen = false)}>
+    <!-- ein übersetzter Beispielsatz steht in eigener Zeile, seine Übersetzung direkt darunter (lib/word-usage.ts, usageParts) -->
+    <div class="usage-pop">
+      {#each view.own as text, i (i)}<p class="usage">
+          {#each usageParts(text, data.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
+                ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
+              >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
+        </p>{/each}
+    </div>
+  </Popup>
+{/if}
 
 <div class="dock bottom">
   <div class="dock-inner"><button class="btn primary" onclick={onnext}>Weiter <kbd class="key">↵</kbd></button></div>
@@ -136,7 +147,26 @@
     background: var(--accent-soft);
     text-wrap: pretty;
   }
+  /* im selben Look wie der Knopf „Nicht verwechseln“ unter „Zeichen üben“ (zeichen/LearnCard.svelte) */
+  .usage-btn {
+    border: 1px dashed var(--line);
+    background: var(--surface-2);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .usage-pop {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+  }
   .usage {
+    margin: 0;
     font-size: 0.95rem;
     max-width: 30em;
     text-wrap: pretty;
