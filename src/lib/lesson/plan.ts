@@ -232,12 +232,13 @@ const variantOf = (s: Sentence) => (s.of ? { of: s.of } : {})
  */
 function poolWithoutFamily(s: Sentence, ctx: PlanContext): readonly string[] {
   const root = s.of ?? s.id
-  return ctx.sentencePool.filter((id) => id !== root && ctx.sentence(id)?.of !== root)
+  const family = ctx.course?.variants(root)
+  return ctx.sentencePool.filter((id) => id !== root && (family ? !family.has(id) : ctx.sentence(id)?.of !== root))
 }
 
 function translate(s: Sentence, prompt: 'zh' | 'audio', ctx: PlanContext): Exercise {
   const p = prompt === 'audio' && !ctx.sentenceAudio(s.id) ? 'zh' : prompt
-  const options = translationOptions(s, poolWithoutFamily(s, ctx), ctx.sentence, TRANSLATE_OPTIONS, ctx.rng, p === 'audio')
+  const options = translationOptions(s, poolWithoutFamily(s, ctx), ctx.sentence, TRANSLATE_OPTIONS, ctx.rng, p === 'audio', ctx.course)
   return { kind: 'translate', id: s.id, prompt: p, options, ...variantOf(s) }
 }
 

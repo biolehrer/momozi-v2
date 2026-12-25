@@ -406,6 +406,23 @@ describe('Ablenker beim Satzbau', () => {
     expect([...seen].sort()).toEqual([...near].sort())
   })
 
+  it('Verzeichnis der Sätze ändert nichts an den Antworten, macht sie nur schneller', () => {
+    const all = new Map([...SENTENCES, ...VARIANTS])
+    const course = sentenceIndex(all.values())
+    // dieselben Partner wie together, dieselben Sätze wie sharedWords > 0, die Abwandlungen je Satz
+    for (const a of ['老师', '学生', '你好'])
+      for (const b of ['老师', '学生', '你好', '谢谢', '不']) expect(course.partners(a).has(b)).toBe(course.together(a, b))
+    for (const t of all.values())
+      expect([...course.sharing(t)].sort()).toEqual([...all.values()].filter((s) => sharedWords(t, s) > 0).map((s) => s.id).sort())
+    expect([...course.variants('s9')]).toEqual(['v3'])
+    const look = (id: string) => all.get(id)
+    for (const t of all.values())
+      for (let seed = 1; seed < 20; seed++) {
+        const pool = [...all.keys()]
+        expect(translationOptions(t, pool, look, 3, makeRng(seed), seed % 2 === 0, course)).toEqual(translationOptions(t, pool, look, 3, makeRng(seed), seed % 2 === 0))
+      }
+  })
+
   it('höchstens MAX_TILES Bausteine, aber ein Ablenker, wenn möglich', () => {
     const long = S('t5', '你好你好我是中国人谢谢再见', ['你好|ni3 hao3', '你好|ni3 hao3', '我|wo3', '是|shi4', '中国|zhong1 guo2', '人|ren2', '谢谢|xie4 xie5', '再见|zai4 jian4'], 'x')
     for (let seed = 1; seed < 10; seed++) {
