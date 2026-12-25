@@ -409,7 +409,8 @@ export interface ExamHearMatch {
 
 /**
  * Hören Teil 4: eine kurze Aussage hören, dann die Frage dazu („问：…“), die Antwort aus drei wählen (HSK 4: vier). Ohne
- * `say`: zweite Frage zum Text der Aufgabe davor (HSK 4 Hören 2, zweiter Block: ein längerer Text mit zwei Fragen)
+ * `say`: weitere Frage zum Text der Aufgabe davor (HSK 4 Hören 2, zweiter Block: ein längerer Text mit zwei Fragen;
+ * HSK 5 Hören 2: jeder Text mit zwei oder drei)
  */
 export interface ExamHearQuestion {
   say?: HeardLine
@@ -420,10 +421,11 @@ export interface ExamHearQuestion {
 
 /**
  * Hören Teil 3 in HSK 2: ein kurzes Gespräch aus zwei Zeilen (zwei Stimmen), dann die Frage dazu („问：…“), die Antwort
- * aus drei wählen (HSK 4 Hören 1: aus vier, das Gespräch zwei bis vier Zeilen)
+ * aus drei wählen (HSK 4 Hören 1: aus vier, das Gespräch zwei bis vier Zeilen). Ohne `lines`: weitere Frage zum
+ * Gespräch der Aufgabe davor (HSK 5 Hören 1, zweiter Block: ein längeres Gespräch mit zwei oder drei Fragen)
  */
 export interface ExamHearTalk {
-  lines: HeardLine[]
+  lines?: HeardLine[]
   ask: HeardLine
   options: TextLine[]
   answer: number
@@ -453,8 +455,8 @@ export interface ExamReadGap {
 
 /**
  * Lesen Teil 4 (HSK 3: Teil 3, HSK 4: Teil 2): ein kurzer Text aus einer oder zwei Zeilen (HSK 4: bis vier), eine Frage
- * dazu (★), die Antwort aus drei wählen (HSK 4: vier). Ohne `text`: zweite Frage zum Text der Aufgabe davor (ab HSK 3,
- * zweiter Block)
+ * dazu (★), die Antwort aus drei wählen (HSK 4: vier). Ohne `text`: weitere Frage zum Text der Aufgabe davor (ab HSK 3,
+ * zweiter Block; HSK 5 Lesen 3: lange Texte mit drei oder vier Fragen)
  */
 export interface ExamReadText {
   text?: TextLine[]
@@ -516,6 +518,21 @@ export interface ExamWriteText {
   lines: { line: TextLine; alt?: string[][] }[]
 }
 
+/**
+ * HSK 5 Lesen 1, eine Lücke im Text: Sie steht nach den ersten `at` Stücken des Texts, und anders als in HSK 4 Lesen 3
+ * hat jede Lücke ihre eigenen vier Wahlen (A–D, Wörter oder Satzteile); richtig ist `answer`
+ */
+export interface ExamReadCloze {
+  at: number
+  options: TextLine[]
+  answer: number
+}
+
+/** HSK 5 Lesen 2, eine Stelle der Reihenfolge: welcher der Absätze (A–E, Stelle in `paras`) hier steht */
+export interface ExamReadOrder {
+  answer: number
+}
+
 /** ein Satz einer Aufgabenform: ein Beispiel (vorgelöst wie auf dem Prüfungsbogen) und fünf Aufgaben */
 export interface ExamSet<I> {
   id: string
@@ -555,6 +572,31 @@ export interface ExamFile {
   readFill?: ExamFillSet[]
   /** ab HSK 4: einen kurzen Text tippen (Schreiben 2); ein Satz hat genau eine Aufgabe und kein Beispiel */
   writeText?: ExamTextSet[]
+  /** ab HSK 5: Lückentext, je Lücke vier eigene Wahlen (Lesen 1), ohne Beispiel */
+  readCloze?: ExamClozeSet[]
+  /** ab HSK 5: Absätze in die richtige Reihenfolge bringen (Lesen 2), ohne Beispiel */
+  readOrder?: ExamOrderSet[]
+}
+
+/** Satz von Lesen 1 in HSK 5 (Lückentext): `text` sind die Stücke ohne die Lücken, jede Lücke eine Aufgabe */
+export interface ExamClozeSet {
+  id: string
+  block?: number
+  text: TextLine[]
+  items: ExamReadCloze[]
+  reviewed?: Reviewed
+}
+
+/**
+ * Satz von Lesen 2 in HSK 5: fünf Absätze A–E (`paras`, je eine bis vier Zeilen) in gemischter Reihenfolge; die fünf
+ * Aufgaben sind die Stellen 1 bis 5, jede nennt den Absatz, der dort steht
+ */
+export interface ExamOrderSet {
+  id: string
+  block?: number
+  paras: TextLine[][]
+  items: ExamReadOrder[]
+  reviewed?: Reviewed
 }
 
 /** Satz von Lesen 3 in HSK 4 (Satzteile in einen Text): ohne Beispiel */
@@ -567,9 +609,10 @@ export interface ExamFillSet {
   reviewed?: Reviewed
 }
 
-/** Satz von Schreiben 2 in HSK 4 (kurzen Text tippen): eine Aufgabe, ohne Beispiel */
+/** Satz von Schreiben 2 in HSK 4 (kurzen Text tippen): eine Aufgabe, ohne Beispiel; HSK 5: Block 1 Geschichte, 2 Aufsatz */
 export interface ExamTextSet {
   id: string
+  block?: number
   items: ExamWriteText[]
   reviewed?: Reviewed
 }

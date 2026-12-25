@@ -4,7 +4,8 @@
 //
 // Ab HSK 3 werden die Texte länger: mehr Raum für die Begebenheit, ihre Wendung und die Reaktionen, nicht mehr Themen.
 // Geschichten gliedern sich in Absätze, und eine der Fragen auf Chinesisch fragt nach einem ganzen Abschnitt wie Lesen
-// Teil 3 der Prüfung. HSK 4 verlängert sie noch einmal um etwa die Hälfte.
+// Teil 3 der Prüfung. HSK 4 verlängert sie noch einmal um etwa die Hälfte, HSK 5 noch einmal: Seine Lesetexte in der
+// Prüfung haben 400 bis 500 Zeichen in mehreren Absätzen (Musterheft, Lesen 3), Hörtexte gut 200.
 import type { NodeKind } from './content.ts'
 
 export type TextKind = Exclude<NodeKind, 'training'>
@@ -86,6 +87,19 @@ const BANDS: readonly Band[] = [
       podcast: { lines: [18, 26], han: [350, 500], tasks: 8, zh: [2, 2], zhSpan: 1 },
     },
     alltag: { lines: [6, 14], han: [120, 300], paras: [1, 4], tasks: 7, zh: [2, 2], zhSpan: 1 },
+  },
+  {
+    // HSK 5: beginnt etwa am oberen Rand von HSK 4 und reicht bis zu den langen Lesetexten der Prüfung; gleich viele
+    // Aufgaben, aber eine Frage auf Chinesisch mehr (in der Prüfung hat jeder lange Text drei oder vier Fragen auf
+    // Chinesisch), eine Worthilfe mehr. Alltagstexte bis zu einem kurzen Artikel
+    from: 5,
+    helps: 7,
+    shapes: {
+      geschichte: { lines: [14, 20], han: [380, 600], paras: [4, 5], tasks: 7, zh: [3, 3], zhSpan: 1 },
+      gespraech: { lines: [14, 22], tasks: 7, zh: [3, 3], zhSpan: 1, roleLines: 6 },
+      podcast: { lines: [22, 32], han: [480, 720], tasks: 8, zh: [3, 3], zhSpan: 1 },
+    },
+    alltag: { lines: [8, 16], han: [200, 420], paras: [2, 5], tasks: 7, zh: [3, 3], zhSpan: 1 },
   },
 ]
 
