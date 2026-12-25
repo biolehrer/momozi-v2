@@ -16,7 +16,7 @@
 // sobald die Variante sie abdeckt, Lernsätze und die Silbentabelle in der gewählten Stimme (Einstellung `voice`,
 // lib/audio/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
 // Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
-import { whenSettled } from '../page-motion'
+import { isFocus, whenSettled } from '../page-motion'
 import { envelope, LEVEL_RATE, levelAt, type LevelTrack } from './voice-level'
 import { stretch } from './time-stretch'
 import { lineGap, loudness, speechSpan } from './dialogue-audio'
@@ -586,6 +586,8 @@ function dropContext() {
  * Berührung (initAudio) und beim Antippen des Lautsprechers.
  */
 function prepare(): AudioContext | null {
+  // Art der Sitzung vor dem Entsperren setzen: iOS legt sie fest, sobald der AudioContext läuft
+  if (!capturing) setAudioSession(IDLE_SESSION)
   // nach einer Unterbrechung durch das System hängen geblieben (Safari: „interrupted“): frisch anlegen
   if (ctx?.state === 'interrupted') dropContext()
   const c = context()
@@ -602,9 +604,9 @@ export function setCapturing(on: boolean) {
 /**
  * Art der Audio-Sitzung außerhalb von Aufnahmen (Audio Session API, Safari ab 16.4). „ambient“ spielt neben Musik
  * aus anderen Apps, statt sie anzuhalten: Mit „playback“ hielt iOS sie bei jedem Klang an und setzte sie nicht fort.
- * Leiser stellen („ducking“) kann eine Webseite die andere App auf iOS nicht, WebKit bietet dafür keine Art an. Preis:
- * Bei Stummschalter oder Stumm-Modus bleibt die App still, wie Spiele. Chrome auf Android fordert für Web Audio
- * keinen Audiofokus an, dort läuft Musik ohnehin weiter.
+ * Nicht jede iOS-Version hält sich daran; darum läuft der AudioContext außerdem nur, wo die App wirklich spricht
+ * (initAudio). Leiser stellen („ducking“) kann eine Webseite die andere App auf iOS nicht, WebKit bietet dafür keine
+ * Art an. Preis: Bei Stummschalter oder Stumm-Modus bleibt die App still, wie Spiele.
  */
 export const IDLE_SESSION = 'ambient'
 
@@ -618,18 +620,33 @@ export function setAudioSession(type: typeof IDLE_SESSION | 'play-and-record') {
   }
 }
 
-/** Bei jeder Berührung aufrufen: entsperrt die Wiedergabe (iOS/Safari) */
+/** Bei einer Berührung aufrufen: entsperrt die Wiedergabe (iOS/Safari) */
 export function unlockAudio() {
-  // Art vor dem Entsperren setzen: iOS legt sie fest, sobald der AudioContext läuft
-  if (!capturing) setAudioSession(IDLE_SESSION)
   prepare()
 }
 
-/** einmal beim Start: bei jeder Berührung entsperren, beim Verlassen der App den AudioContext schließen */
+/** Seite, auf der die App von selbst spricht (Übungsrunden, Lektionen, Geschichten …: die Vollbild-Seiten) */
+const onAudioPage = () => isFocus((location.hash.replace(/^#/, '') || '/').split('?')[0])
+
+/** Berührung: nur auf Übungsseiten entsperren (dazu unlockAudio) */
+function touched() {
+  if (onAudioPage()) unlockAudio()
+}
+
+/**
+ * einmal beim Start: auf Übungsseiten bei jeder Berührung entsperren, beim Verlassen der App den AudioContext schließen.
+ * Sonst nicht: Schon ein laufender AudioContext hält auf iOS die Musik anderer Apps an, auch wenn nichts klingt, und
+ * das Antippen von Knöpfen oder Wischen in der Menüleiste soll sie weiterlaufen lassen. Lautsprecher-Knöpfe und Klänge
+ * außerhalb der Übungen entsperren beim Abspielen selbst (prepare, aus dem Antippen heraus).
+ */
 export function initAudio() {
-  const opts: AddEventListenerOptions = { capture: true, passive: true }
-  // pointerup: auf Touch-Geräten gilt erst das Loslassen als Geste, die Ton freigibt
-  for (const type of ['pointerdown', 'pointerup', 'keydown'] as const) window.addEventListener(type, unlockAudio, opts)
+  // pointerup: auf Touch-Geräten gilt erst das Loslassen als Geste, die Ton freigibt. Zweimal hören: vorab (capture),
+  // falls ein Knopf das Ereignis anhält, und danach, wenn das Antippen gerade eine Übungsseite geöffnet hat (go setzt
+  // die Adresse sofort), damit deren erstes Wort von selbst klingen darf
+  for (const type of ['pointerdown', 'pointerup', 'click', 'keydown'] as const) {
+    window.addEventListener(type, touched, { capture: true, passive: true })
+    window.addEventListener(type, touched, { passive: true })
+  }
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') dropContext()
     // nach längerer Pause neue Aufnahmen übernehmen, ohne dass die App neu starten muss
