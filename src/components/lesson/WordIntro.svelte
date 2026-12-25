@@ -4,11 +4,12 @@
   // Die großen Zeichen gibt es nur einmal: Sie schreiben sich beim Erscheinen selbst und gehen dann in die Druckschrift
   // über (IntroHanzi.svelte); bei Wörtern aus mehreren Zeichen steht darunter klein die Zerlegung (你 du + 好 gut,
   // content/hskN/word-parts.json). Neben dem Lautsprecher schreibt die Pinsel-Taste das Wort noch einmal, ein Tipp auf
-  // ein Zeichen nur dieses. Die Stufe steht klein neben „Neues Wort“. Weitere Bedeutungen sind eingeklappt („Weitere Bedeutungen“, neben „Gebrauch“): Ihre Beispiele enthalten oft
-  // Zeichen, die man noch nicht kennt.
+  // ein Zeichen nur dieses. Die Stufe steht klein neben „Neues Wort“. Weitere Bedeutungen sind eingeklappt: Ihre
+  // Beispiele enthalten oft Zeichen, die man noch nicht kennt.
   // Den Gebrauch (content/hskN/word-usage.json, lib/word-usage.ts: wann und wie man das Wort sagt, nicht nur was es
-  // heißt) öffnet der Knopf „Gebrauch“ in einem kleinen Fenster wie „Nicht verwechseln“ unter „Zeichen üben“; auf der
-  // Karte selbst steht nur das Wort, sonst weiß man nicht, wohin man schauen soll. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
+  // heißt) zeigt ein abgesetzter Kasten „Gebrauch“ unter der Bedeutung, aber nur die erste Zeile mit ihrem Beispielsatz;
+  // weitere Zeilen öffnet „Mehr zum Gebrauch“ in einem kleinen Fenster. So bleibt die Karte bei jedem Wort kurz und man
+  // sieht, wohin man schauen soll. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
   // ein Einschub „Unterschied“ (UsageCompare.svelte).
   // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
   // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
@@ -76,17 +77,25 @@
   <div class="ex-stage">
   <div class="prompt intro-more">
     <p class="de-big">{w.m}</p>
-    <!-- Nachschlagen: weitere Bedeutungen (klappt hier auf) und Gebrauch (kleines Fenster) als gleiche Knöpfe in einer Reihe -->
-    {#if also || view.own.length}
+    <!-- weitere Bedeutungen klappen hier auf; der Gebrauch steht abgesetzt im Kasten darunter -->
+    {#if also}
       <div class="more-row">
-        {#if also}
-          <button class="chip" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
-            Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
-          </button>
-        {/if}
-        {#if view.own.length}<button class="chip" onclick={() => (usageOpen = true)}>Gebrauch ›</button>{/if}
+        <button class="chip" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
+          Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
+        </button>
       </div>
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
+    {/if}
+    {#if view.own.length}
+      <section class="usage-box">
+        <p class="usage-head">Gebrauch</p>
+        {#each view.own.slice(0, 1) as text, i (i)}<p class="usage">
+            {#each usageParts(text, data.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
+                  ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
+                >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
+          </p>{/each}
+        {#if view.own.length > 1}<button class="chip more" onclick={() => (usageOpen = true)}>Mehr zum Gebrauch ›</button>{/if}
+      </section>
     {/if}
     {#each readings as text, i (i)}<p class="reading"><RichText {text} /></p>{/each}
   </div>
@@ -160,6 +169,30 @@
     border-radius: 10px;
     background: var(--accent-soft);
     text-wrap: pretty;
+  }
+  .usage-box {
+    width: 100%;
+    max-width: 30em;
+    margin-top: 10px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .usage-head {
+    margin: 0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .usage-box .more {
+    align-self: flex-start;
   }
   .usage-pop {
     display: flex;

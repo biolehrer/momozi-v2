@@ -194,6 +194,22 @@ describe('usageCue', () => {
   it('ist leer für Wörter ohne Gruppe', () => {
     expect(usageCue('谢谢|xie4 xie5', index)).toBe('')
   })
+
+  it('zeigt mit Lernstand nur Gruppen, in denen man ein Wort einer anderen Zeile kennt', () => {
+    const many = usageIndex([
+      {
+        level: 1,
+        groups: [
+          { id: 'heissen', de: 'heißen', lines: [{ words: ['叫|jiao4'], text: 'a', cue: 'heißen, rufen' }, { words: ['让|rang4'], text: 'b', cue: 'lassen' }] },
+          { id: 'rufen', de: 'rufen', lines: [{ words: ['叫|jiao4'], text: 'c', cue: 'rufen, holen' }, { words: ['喊|han3'], text: 'd', cue: 'laut rufen' }] },
+        ],
+      },
+    ])
+    expect(usageCue('叫|jiao4', many, () => false)).toBe('')
+    expect(usageCue('叫|jiao4', many, (k) => k === '叫|jiao4')).toBe('')
+    expect(usageCue('叫|jiao4', many, (k) => k === '让|rang4')).toBe('heißen, rufen')
+    expect(usageCue('叫|jiao4', many, () => true)).toBe('heißen, rufen · rufen, holen')
+  })
 })
 
 describe('taughtApart', () => {
