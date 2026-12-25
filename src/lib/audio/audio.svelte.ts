@@ -568,6 +568,8 @@ function context(): AudioContext | null {
   if (!ctx || ctx.state === 'closed') {
     const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
     if (!AC) return null
+    // auch beim Vorladen (load legt den Kontext zum Dekodieren an): die Art steht, bevor es ihn gibt
+    if (!capturing) setAudioSession(IDLE_SESSION)
     ctx = new AC()
   }
   return ctx
@@ -640,6 +642,8 @@ function touched() {
  * außerhalb der Übungen entsperren beim Abspielen selbst (prepare, aus dem Antippen heraus).
  */
 export function initAudio() {
+  // Art der Sitzung gleich beim Start, vor jedem AudioContext
+  setAudioSession(IDLE_SESSION)
   // pointerup: auf Touch-Geräten gilt erst das Loslassen als Geste, die Ton freigibt. Zweimal hören: vorab (capture),
   // falls ein Knopf das Ereignis anhält, und danach, wenn das Antippen gerade eine Übungsseite geöffnet hat (go setzt
   // die Adresse sofort), damit deren erstes Wort von selbst klingen darf
