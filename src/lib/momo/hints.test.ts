@@ -100,6 +100,10 @@ describe('hintsForExercise', () => {
     const shift = ctx({ toneShift: (k) => k === '你好|ni3 hao3' })
     expect(hintsForExercise({ kind: 'word-intro', key: '你好|ni3 hao3' }, shift)).toEqual(['tonaenderung'])
     expect(hintsForExercise({ kind: 'word-intro', key: '你|ni3' }, shift)).toEqual([])
+    // Stummschalter: nur auf iPhone/iPad und nur bei Hörübungen
+    const hear: Exercise = { kind: 'translate', id: 's1', prompt: 'audio', options: [] }
+    expect(hintsForExercise(hear, ctx({ ios: true }))).toEqual(['stumm'])
+    expect(hintsForExercise(hear, ctx())).toEqual([])
   })
 
   it('erklärt Sprechübung und fehlendes Pinyin, Sprechen zuerst', () => {

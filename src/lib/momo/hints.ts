@@ -69,7 +69,7 @@
 import type { Reviewed } from '../content.ts'
 
 export { lessonOfGrammar } from '../content.ts'
-import type { Exercise } from '../lesson/exercises.ts'
+import { isListening, type Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
 export const MOMO_HINTS = [
@@ -84,6 +84,7 @@ export const MOMO_HINTS = [
   'pinyin',
   'pinyinstreng',
   'tonaenderung',
+  'stumm',
   'sprechen',
   'tippen',
   'tippensatz',
@@ -208,12 +209,14 @@ export interface ExerciseContext {
   sentenceWords: (id: string) => readonly string[] | undefined
   /** zeigt das Pinyin dieses Wortes allein gesprochen einen geänderten Ton (你好 ní)? */
   toneShift?: (key: string) => boolean
+  /** iPhone oder iPad: Stummschalter und Stumm-Modus machen die App still (IDLE_SESSION in audio.svelte.ts) */
+  ios?: boolean
 }
 
 /**
  * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte; bei einer
  * Gegenüberstellung deren Hinweis), Lenas Vorstellung, der erste geänderte Ton beim neuen Wort (你好 ní), die Sprechübung, Zeichen tippen, Zeichen ergänzen, Wörter
- * erschließen, Gegenüberstellungen, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
+ * erschließen, Gegenüberstellungen, auf iPhone/iPad die erste Hörübung (Stummschalter), fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
  * fällige.
  */
 export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId[] {
@@ -232,6 +235,7 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
   if (ex.kind === 'infer') out.push('erschliessen')
   if (ex.kind === 'fits') out.push('gegenueber')
   if (ex.kind === 'reshape') out.push('umformen')
+  if (ctx.ios && isListening(ex)) out.push('stumm')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push(ctx.strict ? 'pinyinstreng' : 'pinyin')
   return out
 }

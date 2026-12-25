@@ -569,7 +569,7 @@ function context(): AudioContext | null {
     const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
     if (!AC) return null
     // auch beim Vorladen (load legt den Kontext zum Dekodieren an): die Art steht, bevor es ihn gibt
-    if (!capturing) setAudioSession(IDLE_SESSION)
+    if (!capturing) setAudioSession(idle())
     ctx = new AC()
   }
   return ctx
@@ -589,7 +589,7 @@ function dropContext() {
  */
 function prepare(): AudioContext | null {
   // Art der Sitzung vor dem Entsperren setzen: iOS legt sie fest, sobald der AudioContext läuft
-  if (!capturing) setAudioSession(IDLE_SESSION)
+  if (!capturing) setAudioSession(idle())
   // nach einer Unterbrechung durch das System hängen geblieben (Safari: „interrupted“): frisch anlegen
   if (ctx?.state === 'interrupted') dropContext()
   const c = context()
@@ -612,7 +612,25 @@ export function setCapturing(on: boolean) {
  */
 export const IDLE_SESSION = 'ambient'
 
-export function setAudioSession(type: typeof IDLE_SESSION | 'play-and-record') {
+/**
+ * Wo Hören der Kern ist und von selbst weiterläuft (Hörteil des Abschlusstests), gilt „playback“: Dann klingt die App
+ * auch bei Stummschalter, und Musik anderer Apps hält dort an. Sonst IDLE_SESSION.
+ */
+let loud = false
+const idle = () => (loud ? 'playback' : IDLE_SESSION)
+
+/** Hörteil des Abschlusstests betreten (true) oder verlassen (false) */
+export function setLoudPlayback(on: boolean) {
+  loud = on
+  if (!capturing) setAudioSession(idle())
+}
+
+/** Art der Sitzung außerhalb von Aufnahmen, wie sie gerade gilt (setLoudPlayback) */
+export function restoreAudioSession() {
+  setAudioSession(idle())
+}
+
+export function setAudioSession(type: typeof IDLE_SESSION | 'playback' | 'play-and-record') {
   const session = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
   if (!session || session.type === type) return
   try {
@@ -643,7 +661,7 @@ function touched() {
  */
 export function initAudio() {
   // Art der Sitzung gleich beim Start, vor jedem AudioContext
-  setAudioSession(IDLE_SESSION)
+  setAudioSession(idle())
   // pointerup: auf Touch-Geräten gilt erst das Loslassen als Geste, die Ton freigibt. Zweimal hören: vorab (capture),
   // falls ein Knopf das Ereignis anhält, und danach, wenn das Antippen gerade eine Übungsseite geöffnet hat (go setzt
   // die Adresse sofort), damit deren erstes Wort von selbst klingen darf
