@@ -816,6 +816,1212 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-st02",
+      "title": "Gelöscht",
+      "scene": "Am Abend der Abgabe ist plötzlich ein ganzer Teil der Hausarbeit weg.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st02-01",
+          "zh": "交论文的那天晚上，丽娜还在修改最后一个部分。",
+          "words": [
+            "交|jiao1",
+            "论文|lun4 wen2",
+            "的|de5",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "丽娜|li4 na4",
+            "还|hai2",
+            "在|zai4",
+            "修改|xiu1 gai3",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "部分|bu4 fen5"
+          ],
+          "spoken": "jiao1/lun4 wen2/de5/na4/tian1/wan3 shang5 , li4 na4/hai2/zai4/xiu1 gai3/zui4 hou4/yi2/ge5/bu4 fen5 .",
+          "de": "Am Abend der Abgabe überarbeitet Lena noch den letzten Teil.",
+          "lit": "Am Abend des Tages, an dem die Abhandlung abgegeben wird, ändert Lena noch den letzten Teil."
+        },
+        {
+          "id": "h5-st02-02",
+          "zh": "高老师下午又发短信催大家：论文晚上十二点以前一定要提交。",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "下午|xia4 wu3",
+            "又|you4",
+            "发|fa1",
+            "短信|duan3 xin4",
+            "催|cui1",
+            "大家|da4 jia1",
+            "论文|lun4 wen2",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "以前|yi3 qian2",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "提交|ti2 jiao1"
+          ],
+          "spoken": "gao1/lao3 shi1/xia4 wu3/you4/fa1/duan3 xin4/cui1/da4 jia1 : lun4 wen2/wan3 shang5/shi2/er4/dian2/yi3 qian2/yi2 ding4/yao4/ti2 jiao1 .",
+          "de": "Am Nachmittag hat Frau Gao noch einmal alle per Nachricht gedrängt: Die Hausarbeit muss unbedingt vor Mitternacht eingereicht sein.",
+          "lit": "Lehrerin Gao hat am Nachmittag wieder eine SMS geschickt und alle gedrängt: Die Abhandlung muss vor zwölf Uhr abends unbedingt eingereicht werden."
+        },
+        {
+          "id": "h5-st02-03",
+          "zh": "丽娜看了看时间，已经十点了，她得抓紧。",
+          "words": [
+            "丽娜|li4 na4",
+            "看了看|kan4 le5 kan4",
+            "时间|shi2 jian1",
+            "已经|yi3 jing1",
+            "十|shi2",
+            "点|dian3",
+            "了|le5",
+            "她|ta1",
+            "得|dei3",
+            "抓紧|zhua1 jin3"
+          ],
+          "spoken": "li4 na4/kan4 le5 kan4/shi2 jian1 , yi3 jing1/shi2/dian3/le5 , ta1/dei3/zhua1 jin3 .",
+          "de": "Lena sieht auf die Uhr: Es ist schon zehn, sie muss sich beeilen.",
+          "lit": "Lena hat auf die Zeit geschaut, es ist schon zehn Uhr, sie muss sich beeilen."
+        },
+        {
+          "id": "h5-st02-04",
+          "para": true,
+          "zh": "她想把第三部分的几个句子复制到结论里，可是鼠标点错了地方。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "把|ba3",
+            "第|di4",
+            "三|san1",
+            "部分|bu4 fen5",
+            "的|de5",
+            "几|ji3",
+            "个|ge4",
+            "句子|ju4 zi5",
+            "复制|fu4 zhi4",
+            "到|dao4",
+            "结论|jie2 lun4",
+            "里|li3",
+            "可是|ke3 shi4",
+            "鼠标|shu3 biao1",
+            "点|dian3",
+            "错|cuo4",
+            "了|le5",
+            "地方|di4 fang5"
+          ],
+          "spoken": "ta1/xiang2/ba3/di4/san1/bu4 fen5/de5/ji3/ge5/ju4 zi5/fu4 zhi4/dao4/jie2 lun4/li3 , ke3 shi4/shu3 biao1/dian3/cuo4/le5/di4 fang5 .",
+          "de": "Sie will einige Sätze aus dem dritten Teil in die Schlussfolgerung kopieren, aber sie klickt mit der Maus an die falsche Stelle.",
+          "lit": "Sie will einige Sätze des dritten Teils in die Schlussfolgerung kopieren, aber die Maus hat die falsche Stelle angeklickt."
+        },
+        {
+          "id": "h5-st02-05",
+          "zh": "第三部分突然都不见了。那是她写得最好的一部分，一共有两千多字。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "部分|bu4 fen5",
+            "突然|tu1 ran2",
+            "都|dou1",
+            "不见|bu2 jian4",
+            "了|le5",
+            "那|na4",
+            "是|shi4",
+            "她|ta1",
+            "写|xie3",
+            "得|de5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "一|yi1",
+            "部分|bu4 fen5",
+            "一共|yi2 gong4",
+            "有|you3",
+            "两|liang3",
+            "千|qian1",
+            "多|duo1",
+            "字|zi4"
+          ],
+          "spoken": "di4/san1/bu4 fen5/tu1 ran2/dou1/bu2 jian4/le5 . na4/shi4/ta1/xie3/de5/zui4 hao3/de5/yi2/bu4 fen5 , yi2 gong4/you2/liang3/qian1/duo1/zi4 .",
+          "de": "Plötzlich ist der ganze dritte Teil verschwunden. Es ist ihr bester Teil, gut zweitausend Zeichen.",
+          "lit": "Der dritte Teil ist plötzlich ganz verschwunden. Das ist der Teil, den sie am besten geschrieben hat, insgesamt über zweitausend Zeichen."
+        },
+        {
+          "id": "h5-st02-06",
+          "zh": "她在计算机里找了半天，也没找到。",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "计算机|ji4 suan4 ji1",
+            "里|li3",
+            "找|zhao3",
+            "了|le5",
+            "半天|ban4 tian1",
+            "也|ye3",
+            "没|mei2",
+            "找|zhao3",
+            "到|dao4"
+          ],
+          "spoken": "ta1/zai4/ji4 suan4 ji1/li2/zhao3/le5/ban4 tian1 , ye3/mei2/zhao3/dao4 .",
+          "de": "Sie sucht lange im Computer, findet ihn aber nicht.",
+          "lit": "Sie hat im Computer einen halben Tag gesucht und ihn trotzdem nicht gefunden."
+        },
+        {
+          "id": "h5-st02-07",
+          "zh": "丽娜难以相信，一个星期的工作，就这样被删除了。",
+          "words": [
+            "丽娜|li4 na4",
+            "难以|nan2 yi3",
+            "相信|xiang1 xin4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "就|jiu4",
+            "这样|zhe4 yang4",
+            "被|bei4",
+            "删除|shan1 chu2",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/nan2 yi3/xiang1 xin4 , yi2/ge5/xing1 qi1/de5/gong1 zuo4 , jiu4/zhe4 yang4/bei4/shan1 chu2/le5 .",
+          "de": "Lena kann es kaum glauben: Die Arbeit einer ganzen Woche ist einfach so gelöscht.",
+          "lit": "Lena kann schwer glauben, die Arbeit einer Woche ist einfach so gelöscht worden."
+        },
+        {
+          "id": "h5-st02-08",
+          "para": true,
+          "zh": "她很着急，可是欣怡每天晚上十点就睡觉了，丽娜不想去叫她。",
+          "words": [
+            "她|ta1",
+            "很|hen3",
+            "着急|zhao2 ji2",
+            "可是|ke3 shi4",
+            "欣怡|xin1 yi2",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "就|jiu4",
+            "睡觉|shui4 jiao4",
+            "了|le5",
+            "丽娜|li4 na4",
+            "不|bu4",
+            "想|xiang3",
+            "去|qu4",
+            "叫|jiao4",
+            "她|ta1"
+          ],
+          "spoken": "ta1/hen3/zhao2 ji2 , ke3 shi4/xin1 yi2/mei3/tian1/wan3 shang5/shi2/dian3/jiu4/shui4 jiao4/le5 , li4 na4/bu4/xiang3/qu4/jiao4/ta1 .",
+          "de": "Sie ist verzweifelt, aber Xinyi geht jeden Abend um zehn schlafen, und Lena will sie nicht wecken.",
+          "lit": "Sie ist sehr in Sorge, aber Xinyi schläft jeden Abend schon um zehn, Lena will sie nicht rufen gehen."
+        },
+        {
+          "id": "h5-st02-09",
+          "zh": "她自己一点儿办法也没有，最后还是去叫了欣怡。",
+          "words": [
+            "她|ta1",
+            "自己|zi4 ji3",
+            "一点儿|yi4 dian3 r5",
+            "办法|ban4 fa3",
+            "也|ye3",
+            "没有|mei2 you3",
+            "最后|zui4 hou4",
+            "还是|hai2 shi5",
+            "去|qu4",
+            "叫|jiao4",
+            "了|le5",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "ta1/zi4 ji3/yi4 dian3 r5/ban4 fa2/ye3/mei2 you3 , zui4 hou4/hai2 shi5/qu4/jiao4/le5/xin1 yi2 .",
+          "de": "Allein weiß sie sich gar nicht zu helfen, und schließlich weckt sie Xinyi doch.",
+          "lit": "Sie selbst hat überhaupt keine Methode, am Ende ist sie doch Xinyi rufen gegangen."
+        },
+        {
+          "id": "h5-st02-10",
+          "zh": "欣怡听完，一点儿也不着急，打开了自己的电脑。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "听|ting1",
+            "完|wan2",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "着急|zhao2 ji2",
+            "打开|da3 kai1",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "电脑|dian4 nao3"
+          ],
+          "spoken": "xin1 yi2/ting1/wan2 , yi4 dian2 r5/ye3/bu4/zhao2 ji2 , da3 kai1/le5/zi4 ji3/de5/dian4 nao3 .",
+          "de": "Xinyi hört zu, bleibt ganz ruhig und schaltet ihren eigenen Computer ein.",
+          "lit": "Xinyi hat fertig zugehört, ist überhaupt nicht in Sorge und hat ihren eigenen Computer geöffnet."
+        },
+        {
+          "id": "h5-st02-11",
+          "para": true,
+          "zh": "原来，两个星期以前，丽娜把论文发给了欣怡，请她帮忙看看。",
+          "words": [
+            "原来|yuan2 lai2",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以前|yi3 qian2",
+            "丽娜|li4 na4",
+            "把|ba3",
+            "论文|lun4 wen2",
+            "发|fa1",
+            "给|gei3",
+            "了|le5",
+            "欣怡|xin1 yi2",
+            "请|qing3",
+            "她|ta1",
+            "帮忙|bang1 mang2",
+            "看看|kan4 kan5"
+          ],
+          "spoken": "yuan2 lai2 , liang3/ge5/xing1 qi1/yi3 qian2 , li4 na4/ba3/lun4 wen2/fa1/gei3/le5/xin1 yi2 , qing3/ta1/bang1 mang2/kan4 kan5 .",
+          "de": "Vor zwei Wochen hatte Lena Xinyi nämlich die Hausarbeit geschickt und sie gebeten, sie durchzusehen.",
+          "lit": "Eigentlich hat Lena vor zwei Wochen die Abhandlung an Xinyi geschickt und sie gebeten, beim Ansehen zu helfen."
+        },
+        {
+          "id": "h5-st02-12",
+          "zh": "丽娜早已忘了这件事，可是欣怡没有忘。",
+          "words": [
+            "丽娜|li4 na4",
+            "早已|zao3 yi3",
+            "忘|wang4",
+            "了|le5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "可是|ke3 shi4",
+            "欣怡|xin1 yi2",
+            "没有|mei2 you3",
+            "忘|wang4"
+          ],
+          "spoken": "li4 na4/zao2 yi3/wang4/le5/zhe4/jian4/shi4 , ke3 shi4/xin1 yi2/mei2 you3/wang4 .",
+          "de": "Lena hatte das längst vergessen, Xinyi aber nicht.",
+          "lit": "Lena hat diese Sache längst vergessen, aber Xinyi hat sie nicht vergessen."
+        },
+        {
+          "id": "h5-st02-13",
+          "zh": "她不但看了，还一个句子一个句子地修改了很多地方。",
+          "words": [
+            "她|ta1",
+            "不但|bu2 dan4",
+            "看|kan4",
+            "了|le5",
+            "还|hai2",
+            "一|yi1",
+            "个|ge4",
+            "句子|ju4 zi5",
+            "一|yi1",
+            "个|ge4",
+            "句子|ju4 zi5",
+            "地|de5",
+            "修改|xiu1 gai3",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "地方|di4 fang5"
+          ],
+          "spoken": "ta1/bu2 dan4/kan4/le5 , hai2/yi2/ge5/ju4 zi5/yi2/ge5/ju4 zi5/de5/xiu1 gai3/le5/hen3/duo1/di4 fang5 .",
+          "de": "Sie hatte den Text nicht nur gelesen, sondern Satz für Satz an vielen Stellen verbessert.",
+          "lit": "Sie hat nicht nur gelesen, sondern auch Satz für Satz viele Stellen geändert."
+        },
+        {
+          "id": "h5-st02-14",
+          "zh": "她怕打断丽娜写论文，所以一直没说。",
+          "words": [
+            "她|ta1",
+            "怕|pa4",
+            "打断|da3 duan4",
+            "丽娜|li4 na4",
+            "写|xie3",
+            "论文|lun4 wen2",
+            "所以|suo3 yi3",
+            "一直|yi4 zhi2",
+            "没|mei2",
+            "说|shuo1"
+          ],
+          "spoken": "ta1/pa4/da3 duan4/li4 na4/xie3/lun4 wen2 , suo2 yi3/yi4 zhi2/mei2/shuo1 .",
+          "de": "Sie wollte Lena beim Schreiben nicht stören und hatte deshalb nichts gesagt.",
+          "lit": "Sie hatte Angst, Lena beim Schreiben der Abhandlung zu unterbrechen, deshalb hat sie die ganze Zeit nichts gesagt."
+        },
+        {
+          "id": "h5-st02-15",
+          "para": true,
+          "zh": "丽娜把欣怡的文件复制回来，第三部分又回来了，而且比原来的还好。",
+          "words": [
+            "丽娜|li4 na4",
+            "把|ba3",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "文件|wen2 jian4",
+            "复制|fu4 zhi4",
+            "回来|hui2 lai2",
+            "第|di4",
+            "三|san1",
+            "部分|bu4 fen5",
+            "又|you4",
+            "回来|hui2 lai2",
+            "了|le5",
+            "而且|er2 qie3",
+            "比|bi3",
+            "原来|yuan2 lai2",
+            "的|de5",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "li4 na4/ba3/xin1 yi2/de5/wen2 jian4/fu4 zhi4/hui2 lai5 , di4/san1/bu4 fen5/you4/hui2 lai5/le5 , er2 qie2/bi3/yuan2 lai2/de5/hai2/hao3 .",
+          "de": "Lena kopiert sich Xinyis Datei, und der dritte Teil ist wieder da, sogar besser als vorher.",
+          "lit": "Lena hat Xinyis Datei zurückkopiert, der dritte Teil ist wieder zurück, und außerdem noch besser als der ursprüngliche."
+        },
+        {
+          "id": "h5-st02-16",
+          "zh": "晚上十一点，她终于把论文提交了，比高老师说的时间还早一个小时。",
+          "words": [
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "一|yi1",
+            "点|dian3",
+            "她|ta1",
+            "终于|zhong1 yu2",
+            "把|ba3",
+            "论文|lun4 wen2",
+            "提交|ti2 jiao1",
+            "了|le5",
+            "比|bi3",
+            "高|gao1",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "的|de5",
+            "时间|shi2 jian1",
+            "还|hai2",
+            "早|zao3",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "wan3 shang5/shi2/yi1/dian3 , ta1/zhong1 yu2/ba3/lun4 wen2/ti2 jiao1/le5 , bi3/gao1/lao3 shi1/shuo1/de5/shi2 jian1/hai2/zao3/yi2/ge5/xiao3 shi2 .",
+          "de": "Um elf Uhr abends reicht sie die Hausarbeit endlich ein, eine Stunde vor Frau Gaos Frist.",
+          "lit": "Abends um elf hat sie endlich die Abhandlung eingereicht, noch eine Stunde früher als die Zeit, die Lehrerin Gao gesagt hat."
+        },
+        {
+          "id": "h5-st02-17",
+          "zh": "她想对欣怡说谢谢，可是欣怡早已回去睡觉了。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "对|dui4",
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "谢谢|xie4 xie5",
+            "可是|ke3 shi4",
+            "欣怡|xin1 yi2",
+            "早已|zao3 yi3",
+            "回去|hui2 qu4",
+            "睡觉|shui4 jiao4",
+            "了|le5"
+          ],
+          "spoken": "ta1/xiang3/dui4/xin1 yi2/shuo1/xie4 xie5 , ke3 shi4/xin1 yi2/zao2 yi3/hui2 qu5/shui4 jiao4/le5 .",
+          "de": "Sie will sich bei Xinyi bedanken, aber Xinyi schläft längst wieder.",
+          "lit": "Sie will zu Xinyi Danke sagen, aber Xinyi ist längst zurückgegangen und schläft."
+        },
+        {
+          "id": "h5-st02-18",
+          "zh": "第二天早上，欣怡笑着告诉她：以后删除东西以前，最好先复制一份。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "欣怡|xin1 yi2",
+            "笑|xiao4",
+            "着|zhe5",
+            "告诉|gao4 su5",
+            "她|ta1",
+            "以后|yi3 hou4",
+            "删除|shan1 chu2",
+            "东西|dong1 xi5",
+            "以前|yi3 qian2",
+            "最好|zui4 hao3",
+            "先|xian1",
+            "复制|fu4 zhi4",
+            "一|yi1",
+            "份|fen4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , xin1 yi2/xiao4/zhe5/gao4 su5/ta1 : yi3 hou4/shan1 chu2/dong1 xi5/yi3 qian2 , zui4 hao3/xian1/fu4 zhi4/yi2/fen4 .",
+          "de": "Am nächsten Morgen rät Xinyi ihr lachend, vor dem Löschen künftig lieber erst eine Kopie zu machen.",
+          "lit": "Am nächsten Morgen sagt Xinyi ihr lachend: Künftig vor dem Löschen von Sachen am besten zuerst eine Kopie machen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht Lena am Abend der Abgabe?",
+          "options": [
+            "Sie überarbeitet den letzten Teil.",
+            "Sie schreibt die Einleitung.",
+            "Sie sucht ein Thema."
+          ],
+          "answer": 0,
+          "at": "h5-st02-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st02-02",
+          "q": {
+            "id": "h5-st02-q1",
+            "zh": "高老师下午做了什么？",
+            "words": [
+              "高|gao1",
+              "老师|lao3 shi1",
+              "下午|xia4 wu3",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "gao1/lao3 shi1/xia4 wu3/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat Frau Gao am Nachmittag gemacht?"
+          },
+          "options": [
+            {
+              "id": "h5-st02-q1a",
+              "zh": "她发短信催大家。",
+              "words": [
+                "她|ta1",
+                "发|fa1",
+                "短信|duan3 xin4",
+                "催|cui1",
+                "大家|da4 jia1"
+              ],
+              "spoken": "ta1/fa1/duan3 xin4/cui1/da4 jia1 .",
+              "de": "Sie hat alle per Nachricht gedrängt."
+            },
+            {
+              "id": "h5-st02-q1b",
+              "zh": "她给丽娜打电话。",
+              "words": [
+                "她|ta1",
+                "给|gei3",
+                "丽娜|li4 na4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "ta1/gei3/li4 na4/da3 dian4 hua4 .",
+              "de": "Sie hat Lena angerufen."
+            },
+            {
+              "id": "h5-st02-q1c",
+              "zh": "她把论文打印出来了。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "论文|lun4 wen2",
+                "打印|da3 yin4",
+                "出来|chu1 lai2",
+                "了|le5"
+              ],
+              "spoken": "ta1/ba3/lun4 wen2/da3 yin4/chu1 lai5/le5 .",
+              "de": "Sie hat die Hausarbeit ausgedruckt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passiert, als Lena Sätze in die Schlussfolgerung kopieren will?",
+          "options": [
+            "Der dritte Teil verschwindet.",
+            "Der Computer geht aus.",
+            "Die Maus geht kaputt."
+          ],
+          "answer": 0,
+          "at": "h5-st02-05",
+          "from": "h5-st02-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st02-06",
+          "gap": 6,
+          "wrong": [
+            "马上|ma3 shang4",
+            "早上|zao3 shang5"
+          ]
+        },
+        {
+          "q": "Warum will Lena Xinyi zuerst nicht wecken?",
+          "options": [
+            "Xinyi schläft schon, sie geht jeden Abend um zehn ins Bett.",
+            "Xinyi ist nicht zu Hause.",
+            "Xinyi ist böse auf sie."
+          ],
+          "answer": 0,
+          "at": "h5-st02-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st02-10",
+          "at": "h5-st02-11",
+          "q": {
+            "id": "h5-st02-q2",
+            "zh": "欣怡为什么一点儿也不着急？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "一点儿|yi4 dian3 r5",
+              "也|ye3",
+              "不|bu4",
+              "着急|zhao2 ji2"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/yi4 dian2 r5/ye3/bu4/zhao2 ji2 ?",
+            "de": "Warum ist Xinyi ganz ruhig?"
+          },
+          "options": [
+            {
+              "id": "h5-st02-q2a",
+              "zh": "因为丽娜两个星期以前把论文发给了她。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "两|liang3",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "以前|yi3 qian2",
+                "把|ba3",
+                "论文|lun4 wen2",
+                "发|fa1",
+                "给|gei3",
+                "了|le5",
+                "她|ta1"
+              ],
+              "spoken": "yin1 wei4/li4 na4/liang3/ge5/xing1 qi1/yi3 qian2/ba3/lun4 wen2/fa1/gei3/le5/ta1 .",
+              "de": "Weil Lena ihr die Hausarbeit vor zwei Wochen geschickt hatte."
+            },
+            {
+              "id": "h5-st02-q2b",
+              "zh": "因为她不知道论文是什么。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "论文|lun4 wen2",
+                "是|shi4",
+                "什么|shen2 me5"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/zhi1 dao4/lun4 wen2/shi4/shen2 me5 .",
+              "de": "Weil sie nicht weiß, was eine Hausarbeit ist."
+            },
+            {
+              "id": "h5-st02-q2c",
+              "zh": "因为她想去睡觉。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "想|xiang3",
+                "去|qu4",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "yin1 wei4/ta1/xiang3/qu4/shui4 jiao4 .",
+              "de": "Weil sie schlafen gehen will."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h5-st02-12",
+            "h5-st02-13",
+            "h5-st02-14"
+          ]
+        },
+        {
+          "q": "Wie ist der dritte Teil jetzt?",
+          "options": [
+            "besser als vorher",
+            "kürzer als vorher",
+            "genau wie vorher"
+          ],
+          "answer": 0,
+          "at": "h5-st02-15"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st02-15",
+          "at": "h5-st02-18",
+          "q": {
+            "id": "h5-st02-q3",
+            "zh": "丽娜几点提交了论文？",
+            "words": [
+              "丽娜|li4 na4",
+              "几|ji3",
+              "点|dian3",
+              "提交|ti2 jiao1",
+              "了|le5",
+              "论文|lun4 wen2"
+            ],
+            "spoken": "li4 na4/ji2/dian3/ti2 jiao1/le5/lun4 wen2 ?",
+            "de": "Um wie viel Uhr hat Lena die Hausarbeit eingereicht?"
+          },
+          "options": [
+            {
+              "id": "h5-st02-q3a",
+              "zh": "晚上十一点。",
+              "words": [
+                "晚上|wan3 shang5",
+                "十|shi2",
+                "一|yi1",
+                "点|dian3"
+              ],
+              "spoken": "wan3 shang5/shi2/yi1/dian3 .",
+              "de": "Um elf Uhr abends."
+            },
+            {
+              "id": "h5-st02-q3b",
+              "zh": "晚上十二点以后。",
+              "words": [
+                "晚上|wan3 shang5",
+                "十|shi2",
+                "二|er4",
+                "点|dian3",
+                "以后|yi3 hou4"
+              ],
+              "spoken": "wan3 shang5/shi2/er4/dian2/yi3 hou4 .",
+              "de": "Nach Mitternacht."
+            },
+            {
+              "id": "h5-st02-q3c",
+              "zh": "第二天早上。",
+              "words": [
+                "第|di4",
+                "二|er4",
+                "天|tian1",
+                "早上|zao3 shang5"
+              ],
+              "spoken": "di4/er4/tian1/zao3 shang5 .",
+              "de": "Am nächsten Morgen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "催|cui1",
+            "抓紧|zhua1 jin3",
+            "删除|shan1 chu2",
+            "打断|da3 duan4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-st33",
+      "title": "Hinweise zur Abgabe",
+      "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
+      "speakers": {},
+      "form": "nachricht",
+      "sender": {
+        "name": "高老师",
+        "de": "Frau Gao"
+      },
+      "lines": [
+        {
+          "id": "h5-st33-01",
+          "zh": "同学们好！下面是关于论文的几点要求，请大家认真看一下。",
+          "words": [
+            "同学|tong2 xue2",
+            "们|men5",
+            "好|hao3",
+            "下面|xia4 mian4",
+            "是|shi4",
+            "关于|guan1 yu2",
+            "论文|lun4 wen2",
+            "的|de5",
+            "几|ji3",
+            "点|dian3",
+            "要求|yao1 qiu2",
+            "请|qing3",
+            "大家|da4 jia1",
+            "认真|ren4 zhen1",
+            "看|kan4",
+            "一下|yi2 xia4"
+          ],
+          "spoken": "tong2 xue2/men5/hao3 ! xia4 mian5/shi4/guan1 yu2/lun4 wen2/de5/ji2/dian3/yao1 qiu2 , qing3/da4 jia1/ren4 zhen1/kan4/yi2 xia4 .",
+          "de": "Hallo zusammen! Hier sind einige Anforderungen an die Hausarbeit, bitte lest sie aufmerksam.",
+          "lit": "Kommilitonen, guten Tag! Unten sind einige Punkte zu den Anforderungen der Abhandlung, bitte alle aufmerksam einmal ansehen."
+        },
+        {
+          "id": "h5-st33-02",
+          "zh": "第一，论文要写五千到八千字，参考资料不算在里面。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "论文|lun4 wen2",
+            "要|yao4",
+            "写|xie3",
+            "五|wu3",
+            "千|qian1",
+            "到|dao4",
+            "八|ba1",
+            "千|qian1",
+            "字|zi4",
+            "参考|can1 kao3",
+            "资料|zi1 liao4",
+            "不|bu4",
+            "算|suan4",
+            "在|zai4",
+            "里面|li3 mian4"
+          ],
+          "spoken": "di4/yi1 , lun4 wen2/yao4/xie2/wu3/qian1/dao4/ba1/qian1/zi4 , can1 kao3/zi1 liao4/bu2/suan4/zai4/li3 mian5 .",
+          "de": "Erstens: Die Hausarbeit soll fünf- bis achttausend Zeichen haben, die Literaturangaben zählen nicht mit.",
+          "lit": "Erstens, die Abhandlung soll man fünftausend bis achttausend Zeichen schreiben, das Referenzmaterial wird nicht mitgezählt."
+        },
+        {
+          "id": "h5-st33-03",
+          "zh": "第二，题目要明确，标题不要太长。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "题目|ti2 mu4",
+            "要|yao4",
+            "明确|ming2 que4",
+            "标题|biao1 ti2",
+            "不要|bu2 yao4",
+            "太|tai4",
+            "长|chang2"
+          ],
+          "spoken": "di4/er4 , ti2 mu4/yao4/ming2 que4 , biao1 ti2/bu2 yao4/tai4/chang2 .",
+          "de": "Zweitens: Das Thema muss klar sein, der Titel nicht zu lang."
+        },
+        {
+          "id": "h5-st33-04",
+          "zh": "第三，结构要清楚：前面要有你的问题，最后要有结论。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "结构|jie2 gou4",
+            "要|yao4",
+            "清楚|qing1 chu5",
+            "前面|qian2 mian4",
+            "要|yao4",
+            "有|you3",
+            "你|ni3",
+            "的|de5",
+            "问题|wen4 ti2",
+            "最后|zui4 hou4",
+            "要|yao4",
+            "有|you3",
+            "结论|jie2 lun4"
+          ],
+          "spoken": "di4/san1 , jie2 gou4/yao4/qing1 chu5 : qian2 mian5/yao4/you2/ni3/de5/wen4 ti2 , zui4 hou4/yao4/you3/jie2 lun4 .",
+          "de": "Drittens: Der Aufbau muss klar sein. Am Anfang steht eure Frage, am Ende die Schlussfolgerung.",
+          "lit": "Drittens, die Struktur muss klar sein: Vorne muss deine Frage sein, zuletzt muss es eine Schlussfolgerung geben."
+        },
+        {
+          "id": "h5-st33-05",
+          "para": true,
+          "zh": "论文要用中文写，外国同学也一样。词汇不用很难，句子清楚就行。",
+          "words": [
+            "论文|lun4 wen2",
+            "要|yao4",
+            "用|yong4",
+            "中文|zhong1 wen2",
+            "写|xie3",
+            "外国|wai4 guo2",
+            "同学|tong2 xue2",
+            "也|ye3",
+            "一样|yi2 yang4",
+            "词汇|ci2 hui4",
+            "不用|bu2 yong4",
+            "很|hen3",
+            "难|nan2",
+            "句子|ju4 zi5",
+            "清楚|qing1 chu5",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "lun4 wen2/yao4/yong4/zhong1 wen2/xie3 , wai4 guo2/tong2 xue2/ye3/yi2 yang4 . ci2 hui4/bu2 yong4/hen3/nan2 , ju4 zi5/qing1 chu5/jiu4/xing2 .",
+          "de": "Die Hausarbeit wird auf Chinesisch geschrieben, auch von den ausländischen Studierenden. Der Wortschatz muss nicht schwierig sein, klare Sätze genügen.",
+          "lit": "Die Abhandlung muss man auf Chinesisch schreiben, die ausländischen Kommilitonen ebenso. Der Wortschatz muss nicht sehr schwer sein, wenn die Sätze klar sind, reicht es."
+        },
+        {
+          "id": "h5-st33-06",
+          "zh": "用别人的观点和数据，一定要写清楚是谁的、在哪本书里。",
+          "words": [
+            "用|yong4",
+            "别人|bie2 ren2",
+            "的|de5",
+            "观点|guan1 dian3",
+            "和|he2",
+            "数据|shu4 ju4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "写|xie3",
+            "清楚|qing1 chu5",
+            "是|shi4",
+            "谁|shei2",
+            "的|de5",
+            "在|zai4",
+            "哪|na3",
+            "本|ben3",
+            "书|shu1",
+            "里|li3"
+          ],
+          "spoken": "yong4/bie2 ren2/de5/guan1 dian3/he2/shu4 ju4 , yi2 ding4/yao4/xie3/qing1 chu5/shi4/shei2/de5 , zai4/na2/ben3/shu1/li5 .",
+          "de": "Wer Standpunkte oder Daten anderer verwendet, muss genau angeben, von wem sie stammen und in welchem Buch sie stehen.",
+          "lit": "Wenn man Standpunkte und Daten anderer verwendet, muss man unbedingt klar schreiben, wessen sie sind und in welchem Buch."
+        },
+        {
+          "id": "h5-st33-07",
+          "zh": "请不要从网上复制别人的文章。复制的论文不能及格。",
+          "words": [
+            "请|qing3",
+            "不要|bu2 yao4",
+            "从|cong2",
+            "网上|wang3 shang5",
+            "复制|fu4 zhi4",
+            "别人|bie2 ren2",
+            "的|de5",
+            "文章|wen2 zhang1",
+            "复制|fu4 zhi4",
+            "的|de5",
+            "论文|lun4 wen2",
+            "不|bu4",
+            "能|neng2",
+            "及格|ji2 ge2"
+          ],
+          "spoken": "qing3/bu2 yao4/cong2/wang3 shang5/fu4 zhi4/bie2 ren2/de5/wen2 zhang1 . fu4 zhi4/de5/lun4 wen2/bu4/neng2/ji2 ge2 .",
+          "de": "Kopiert bitte keine Texte anderer aus dem Netz. Eine kopierte Hausarbeit kann nicht bestehen.",
+          "lit": "Bitte kopiert nicht die Artikel anderer aus dem Netz. Eine kopierte Abhandlung kann nicht bestehen."
+        },
+        {
+          "id": "h5-st33-08",
+          "para": true,
+          "zh": "提交时间：一月二十二号，星期五，晚上十二点以前。",
+          "words": [
+            "提交|ti2 jiao1",
+            "时间|shi2 jian1",
+            "一|yi1",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "二|er4",
+            "号|hao4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "以前|yi3 qian2"
+          ],
+          "spoken": "ti2 jiao1/shi2 jian1 : yi1/yue4/er4/shi2/er4/hao4 , xing1 qi1/wu3 , wan3 shang5/shi2/er4/dian2/yi3 qian2 .",
+          "de": "Abgabe: Freitag, 22. Januar, vor Mitternacht.",
+          "lit": "Einreichzeit: 22. Januar, Freitag, vor zwölf Uhr abends."
+        },
+        {
+          "id": "h5-st33-09",
+          "zh": "论文在网上提交，不用打印。文件的名字里请写上自己的名字。",
+          "words": [
+            "论文|lun4 wen2",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "提交|ti2 jiao1",
+            "不用|bu2 yong4",
+            "打印|da3 yin4",
+            "文件|wen2 jian4",
+            "的|de5",
+            "名字|ming2 zi5",
+            "里|li3",
+            "请|qing3",
+            "写|xie3",
+            "上|shang4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "lun4 wen2/zai4/wang3 shang5/ti2 jiao1 , bu2 yong4/da3 yin4 . wen2 jian4/de5/ming2 zi5/li2/qing2/xie3/shang4/zi4 ji3/de5/ming2 zi5 .",
+          "de": "Die Hausarbeit wird online eingereicht, ausdrucken ist nicht nötig. Bitte schreibt euren Namen in den Dateinamen.",
+          "lit": "Die Abhandlung wird im Netz eingereicht, man muss sie nicht drucken. In den Namen der Datei bitte den eigenen Namen hineinschreiben."
+        },
+        {
+          "id": "h5-st33-10",
+          "zh": "有问题的话，请尽快给我发邮件。时间不多了，请大家抓紧！",
+          "words": [
+            "有|you3",
+            "问题|wen4 ti2",
+            "的话|de5 hua4",
+            "请|qing3",
+            "尽快|jin3 kuai4",
+            "给|gei3",
+            "我|wo3",
+            "发|fa1",
+            "邮件|you2 jian4",
+            "时间|shi2 jian1",
+            "不|bu4",
+            "多|duo1",
+            "了|le5",
+            "请|qing3",
+            "大家|da4 jia1",
+            "抓紧|zhua1 jin3"
+          ],
+          "spoken": "you3/wen4 ti2/de5 hua4 , qing2/jin3 kuai4/gei2/wo3/fa1/you2 jian4 . shi2 jian1/bu4/duo1/le5 , qing3/da4 jia1/zhua1 jin3 !",
+          "de": "Wenn ihr Fragen habt, schreibt mir bitte bald eine Mail. Es bleibt nicht mehr viel Zeit, haltet euch bitte ran!",
+          "lit": "Wenn es Probleme gibt, bitte so schnell wie möglich mir eine E-Mail schicken. Die Zeit ist nicht mehr viel, bitte alle beeilen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lang soll die Hausarbeit sein?",
+          "options": [
+            "fünf- bis achttausend Zeichen",
+            "genau achttausend Zeichen",
+            "zweitausend Zeichen"
+          ],
+          "answer": 0,
+          "at": "h5-st33-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st33-02",
+          "q": {
+            "id": "h5-st33-q1",
+            "zh": "参考资料算不算在里面？",
+            "words": [
+              "参考|can1 kao3",
+              "资料|zi1 liao4",
+              "算|suan4",
+              "不|bu4",
+              "算|suan4",
+              "在|zai4",
+              "里面|li3 mian4"
+            ],
+            "spoken": "can1 kao3/zi1 liao4/suan4/bu5/suan4/zai4/li3 mian5 ?",
+            "de": "Zählen die Literaturangaben mit?"
+          },
+          "options": [
+            {
+              "id": "h5-st33-q1a",
+              "zh": "不算。",
+              "words": [
+                "不|bu4",
+                "算|suan4"
+              ],
+              "spoken": "bu2/suan4 .",
+              "de": "Nein."
+            },
+            {
+              "id": "h5-st33-q1b",
+              "zh": "算。",
+              "words": [
+                "算|suan4"
+              ],
+              "spoken": "suan4 .",
+              "de": "Ja."
+            },
+            {
+              "id": "h5-st33-q1c",
+              "zh": "高老师没说。",
+              "words": [
+                "高|gao1",
+                "老师|lao3 shi1",
+                "没|mei2",
+                "说|shuo1"
+              ],
+              "spoken": "gao1/lao3 shi1/mei2/shuo1 .",
+              "de": "Das sagt Frau Gao nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was steht am Ende der Hausarbeit?",
+          "options": [
+            "die Schlussfolgerung",
+            "die Frage",
+            "der Titel"
+          ],
+          "answer": 0,
+          "at": "h5-st33-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st33-05",
+          "gap": 3,
+          "wrong": [
+            "德语|de2 yu3",
+            "英语|ying1 yu3"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-st33-05",
+          "q": {
+            "id": "h5-st33-q2",
+            "zh": "外国同学要用什么语言写论文？",
+            "words": [
+              "外国|wai4 guo2",
+              "同学|tong2 xue2",
+              "要|yao4",
+              "用|yong4",
+              "什么|shen2 me5",
+              "语言|yu3 yan2",
+              "写|xie3",
+              "论文|lun4 wen2"
+            ],
+            "spoken": "wai4 guo2/tong2 xue2/yao4/yong4/shen2 me5/yu3 yan2/xie3/lun4 wen2 ?",
+            "de": "In welcher Sprache schreiben die ausländischen Studierenden die Hausarbeit?"
+          },
+          "options": [
+            {
+              "id": "h5-st33-q2a",
+              "zh": "中文。",
+              "words": [
+                "中文|zhong1 wen2"
+              ],
+              "spoken": "zhong1 wen2 .",
+              "de": "Auf Chinesisch."
+            },
+            {
+              "id": "h5-st33-q2b",
+              "zh": "德语。",
+              "words": [
+                "德语|de2 yu3"
+              ],
+              "spoken": "de2 yu3 .",
+              "de": "Auf Deutsch."
+            },
+            {
+              "id": "h5-st33-q2c",
+              "zh": "他们可以自己选。",
+              "words": [
+                "他们|ta1 men5",
+                "可以|ke3 yi3",
+                "自己|zi4 ji3",
+                "选|xuan3"
+              ],
+              "spoken": "ta1 men5/ke2 yi3/zi4 ji2/xuan3 .",
+              "de": "Sie dürfen es selbst wählen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was müssen alle angeben, wenn sie Daten anderer verwenden?",
+          "options": [
+            "von wem sie sind und in welchem Buch sie stehen",
+            "wie viele Seiten sie haben",
+            "wann sie gekauft wurden"
+          ],
+          "answer": 0,
+          "at": "h5-st33-06"
+        },
+        {
+          "q": "Was passiert mit einer Hausarbeit, die aus dem Netz kopiert ist?",
+          "options": [
+            "Sie kann nicht bestehen.",
+            "Sie bekommt sechzig Punkte.",
+            "Sie muss ausgedruckt werden."
+          ],
+          "answer": 0,
+          "at": "h5-st33-07"
+        },
+        {
+          "q": "Wie wird die Hausarbeit abgegeben?",
+          "options": [
+            "online, ohne Ausdruck",
+            "ausgedruckt im Büro",
+            "per Post"
+          ],
+          "answer": 0,
+          "at": "h5-st33-09"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st33-08",
+          "at": "h5-st33-10",
+          "q": {
+            "id": "h5-st33-q3",
+            "zh": "论文最晚什么时候提交？",
+            "words": [
+              "论文|lun4 wen2",
+              "最|zui4",
+              "晚|wan3",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "提交|ti2 jiao1"
+            ],
+            "spoken": "lun4 wen2/zui4/wan3/shen2 me5/shi2 hou5/ti2 jiao1 ?",
+            "de": "Bis wann muss die Hausarbeit spätestens eingereicht sein?"
+          },
+          "options": [
+            {
+              "id": "h5-st33-q3a",
+              "zh": "星期五晚上十二点以前。",
+              "words": [
+                "星期|xing1 qi1",
+                "五|wu3",
+                "晚上|wan3 shang5",
+                "十|shi2",
+                "二|er4",
+                "点|dian3",
+                "以前|yi3 qian2"
+              ],
+              "spoken": "xing1 qi1/wu2/wan3 shang5/shi2/er4/dian2/yi3 qian2 .",
+              "de": "Bis Freitag vor Mitternacht."
+            },
+            {
+              "id": "h5-st33-q3b",
+              "zh": "星期一早上。",
+              "words": [
+                "星期|xing1 qi1",
+                "一|yi1",
+                "早上|zao3 shang5"
+              ],
+              "spoken": "xing1 qi1/yi1/zao3 shang5 .",
+              "de": "Bis Montagmorgen."
+            },
+            {
+              "id": "h5-st33-q3c",
+              "zh": "二月以前。",
+              "words": [
+                "二|er4",
+                "月|yue4",
+                "以前|yi3 qian2"
+              ],
+              "spoken": "er4/yue4/yi3 qian2 .",
+              "de": "Bis Februar."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "标题|biao1 ti2",
+            "结论|jie2 lun4",
+            "复制|fu4 zhi4",
+            "提交|ti2 jiao1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }

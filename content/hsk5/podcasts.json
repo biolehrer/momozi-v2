@@ -1061,6 +1061,941 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-pc02",
+      "title": "Nachts um zwei",
+      "scene": "Lena ist zu Gast. Alle erzählen, wann sie am besten arbeiten.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc02-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天丽娜也来了，她这几天都在熬夜写论文。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "来|lai2",
+            "了|le5",
+            "她|ta1",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "都|dou1",
+            "在|zai4",
+            "熬夜|ao2 ye4",
+            "写|xie3",
+            "论文|lun4 wen2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/li4 na4/ye3/lai2/le5 , ta1/zhe4/ji3/tian1/dou1/zai4/ao2 ye4/xie3/lun4 wen2 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute ist auch Lena da, sie bleibt seit Tagen nachts auf und schreibt an ihrer Hausarbeit.",
+          "lit": "Hallo alle, ich bin Xinyi. Heute ist Lena auch gekommen, diese Tage bleibt sie die ganze Nacht auf und schreibt die Abhandlung."
+        },
+        {
+          "id": "h5-pc02-02",
+          "who": "lena",
+          "zh": "大家好！我已经三个晚上没睡好了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "三|san1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "没|mei2",
+            "睡|shui4",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo2/yi3 jing1/san1/ge5/wan3 shang5/mei2/shui4/hao3/le5 .",
+          "de": "Hallo zusammen! Ich habe schon drei Nächte nicht richtig geschlafen.",
+          "lit": "Hallo alle! Ich habe schon drei Abende nicht gut geschlafen."
+        },
+        {
+          "id": "h5-pc02-03",
+          "who": "haoran",
+          "zh": "我是浩然。今天的题目是：你什么时候工作得最好？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "题目|ti2 mu4",
+            "是|shi4",
+            "你|ni3",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "工作|gong1 zuo4",
+            "得|de5",
+            "最好|zui4 hao3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/de5/ti2 mu4/shi4 : ni3/shen2 me5/shi2 hou5/gong1 zuo4/de5/zui4 hao3 ?",
+          "de": "Ich bin Haoran. Unser Thema heute: Wann arbeitest du am besten?"
+        },
+        {
+          "id": "h5-pc02-04",
+          "who": "xinyi",
+          "zh": "丽娜，你先说。你为什么总是半夜写？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "先|xian1",
+            "说|shuo1",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "总是|zong3 shi4",
+            "半夜|ban4 ye4",
+            "写|xie3"
+          ],
+          "spoken": "li4 na4 , ni3/xian1/shuo1 . ni3/wei4 shen2 me5/zong3 shi4/ban4 ye4/xie3 ?",
+          "de": "Lena, fang du an. Warum schreibst du immer mitten in der Nacht?",
+          "lit": "Lena, sprich du zuerst. Warum schreibst du immer um Mitternacht?"
+        },
+        {
+          "id": "h5-pc02-05",
+          "who": "lena",
+          "zh": "白天人太多，手机也一直响。到了半夜，楼里很安静，我最能集中精力。",
+          "words": [
+            "白天|bai2 tian1",
+            "人|ren2",
+            "太|tai4",
+            "多|duo1",
+            "手机|shou3 ji1",
+            "也|ye3",
+            "一直|yi4 zhi2",
+            "响|xiang3",
+            "到|dao4",
+            "了|le5",
+            "半夜|ban4 ye4",
+            "楼|lou2",
+            "里|li3",
+            "很|hen3",
+            "安静|an1 jing4",
+            "我|wo3",
+            "最|zui4",
+            "能|neng2",
+            "集中|ji2 zhong1",
+            "精力|jing1 li4"
+          ],
+          "spoken": "bai2 tian1/ren2/tai4/duo1 , shou3 ji1/ye3/yi4 zhi2/xiang3 . dao4/le5/ban4 ye4 , lou2/li5/hen3/an1 jing4 , wo3/zui4/neng2/ji2 zhong1/jing1 li4 .",
+          "de": "Tagsüber sind zu viele Leute da, und das Handy klingelt ständig. Mitten in der Nacht ist es im Haus still, dann kann ich mich am besten konzentrieren.",
+          "lit": "Am Tag sind zu viele Menschen, das Handy klingelt auch immer. Wenn es Mitternacht wird, ist das Haus still, ich kann am meisten die Kraft sammeln."
+        },
+        {
+          "id": "h5-pc02-06",
+          "who": "haoran",
+          "zh": "半夜几点？",
+          "words": [
+            "半夜|ban4 ye4",
+            "几|ji3",
+            "点|dian3"
+          ],
+          "spoken": "ban4 ye4/ji2/dian3 ?",
+          "de": "Wie spät denn?",
+          "lit": "Mitternacht, wie viel Uhr?"
+        },
+        {
+          "id": "h5-pc02-07",
+          "who": "lena",
+          "zh": "一般是十二点到两点。两点以后，屏幕上的字看起来都一样了。",
+          "words": [
+            "一般|yi4 ban1",
+            "是|shi4",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "到|dao4",
+            "两|liang3",
+            "点|dian3",
+            "两|liang3",
+            "点|dian3",
+            "以后|yi3 hou4",
+            "屏幕|ping2 mu4",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "都|dou1",
+            "一样|yi2 yang4",
+            "了|le5"
+          ],
+          "spoken": "yi4 ban1/shi4/shi2/er4/dian3/dao4/liang2/dian3 . liang2/dian2/yi3 hou4 , ping2 mu4/shang4/de5/zi4/kan4/qi3 lai5/dou1/yi2 yang4/le5 .",
+          "de": "Meistens von zwölf bis zwei. Nach zwei sehen alle Zeichen auf dem Bildschirm gleich aus.",
+          "lit": "Gewöhnlich zwölf bis zwei Uhr. Nach zwei Uhr sehen die Zeichen auf dem Bildschirm alle gleich aus."
+        },
+        {
+          "id": "h5-pc02-08",
+          "who": "xinyi",
+          "zh": "我跟你正好相反。我晚上十点就睡，早上五点起床。",
+          "words": [
+            "我|wo3",
+            "跟|gen1",
+            "你|ni3",
+            "正好|zheng4 hao3",
+            "相反|xiang1 fan3",
+            "我|wo3",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "就|jiu4",
+            "睡|shui4",
+            "早上|zao3 shang5",
+            "五|wu3",
+            "点|dian3",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "wo3/gen1/ni3/zheng4 hao3/xiang1 fan3 . wo2/wan3 shang5/shi2/dian3/jiu4/shui4 , zao3 shang5/wu2/dian2/qi3 chuang2 .",
+          "de": "Bei mir ist es genau umgekehrt. Ich gehe um zehn schlafen und stehe um fünf auf.",
+          "lit": "Ich bin genau umgekehrt wie du. Ich schlafe abends schon um zehn und stehe morgens um fünf auf."
+        },
+        {
+          "id": "h5-pc02-09",
+          "who": "xinyi",
+          "zh": "早上五点，外面一个人也没有。我写一个小时，比下午写三个小时还多。",
+          "words": [
+            "早上|zao3 shang5",
+            "五|wu3",
+            "点|dian3",
+            "外面|wai4 mian4",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "我|wo3",
+            "写|xie3",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "比|bi3",
+            "下午|xia4 wu3",
+            "写|xie3",
+            "三|san1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "还|hai2",
+            "多|duo1"
+          ],
+          "spoken": "zao3 shang5/wu2/dian3 , wai4 mian5/yi2/ge5/ren2/ye3/mei2 you3 . wo2/xie3/yi2/ge5/xiao3 shi2 , bi3/xia4 wu2/xie3/san1/ge5/xiao3 shi2/hai2/duo1 .",
+          "de": "Um fünf Uhr morgens ist draußen niemand. In einer Stunde schreibe ich mehr als nachmittags in dreien.",
+          "lit": "Morgens um fünf ist draußen kein einziger Mensch. Ich schreibe eine Stunde, das ist sogar mehr, als nachmittags drei Stunden zu schreiben."
+        },
+        {
+          "id": "h5-pc02-10",
+          "who": "haoran",
+          "zh": "五点？那时候我还在做梦呢。",
+          "words": [
+            "五|wu3",
+            "点|dian3",
+            "那|na4",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "还|hai2",
+            "在|zai4",
+            "做梦|zuo4 meng4",
+            "呢|ne5"
+          ],
+          "spoken": "wu2/dian3 ? na4/shi2 hou5/wo3/hai2/zai4/zuo4 meng4/ne5 .",
+          "de": "Um fünf? Da träume ich noch.",
+          "lit": "Fünf Uhr? Zu der Zeit träume ich noch."
+        },
+        {
+          "id": "h5-pc02-11",
+          "who": "lena",
+          "zh": "欣怡，你从汉堡回来以后，时差好了吗？",
+          "words": [
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "从|cong2",
+            "汉堡|han4 bao3",
+            "回来|hui2 lai2",
+            "以后|yi3 hou4",
+            "时差|shi2 cha1",
+            "好|hao3",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "xin1 yi2 , ni3/cong2/han4 bao3/hui2 lai5/yi3 hou4 , shi2 cha1/hao3/le5/ma5 ?",
+          "de": "Xinyi, hast du den Jetlag überstanden, seit du aus Hamburg zurück bist?",
+          "lit": "Xinyi, nachdem du aus Hamburg zurückgekommen bist, ist der Jetlag gut geworden?"
+        },
+        {
+          "id": "h5-pc02-12",
+          "who": "xinyi",
+          "zh": "早就好了。在汉堡的时候，我也是早上写作业。",
+          "words": [
+            "早|zao3",
+            "就|jiu4",
+            "好|hao3",
+            "了|le5",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "早上|zao3 shang5",
+            "写|xie3",
+            "作业|zuo4 ye4"
+          ],
+          "spoken": "zao3/jiu4/hao3/le5 . zai4/han4 bao3/de5/shi2 hou5 , wo2/ye3/shi4/zao3 shang5/xie3/zuo4 ye4 .",
+          "de": "Längst. In Hamburg habe ich meine Aufgaben auch morgens gemacht.",
+          "lit": "Schon lange gut. Als ich in Hamburg war, habe ich auch morgens Hausaufgaben geschrieben."
+        },
+        {
+          "id": "h5-pc02-13",
+          "who": "haoran",
+          "zh": "现在听我的。我工作得最好的时候，是吃完饭以后。",
+          "words": [
+            "现在|xian4 zai4",
+            "听|ting1",
+            "我|wo3",
+            "的|de5",
+            "我|wo3",
+            "工作|gong1 zuo4",
+            "得|de5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "是|shi4",
+            "吃|chi1",
+            "完|wan2",
+            "饭|fan4",
+            "以后|yi3 hou4"
+          ],
+          "spoken": "xian4 zai4/ting1/wo3/de5 . wo3/gong1 zuo4/de5/zui4 hao3/de5/shi2 hou5 , shi4/chi1/wan2/fan4/yi3 hou4 .",
+          "de": "Jetzt hört mal mir zu. Am besten arbeite ich nach dem Essen.",
+          "lit": "Jetzt hört auf mich. Die Zeit, in der ich am besten arbeite, ist nach dem Essen."
+        },
+        {
+          "id": "h5-pc02-14",
+          "who": "lena",
+          "zh": "吃完饭以后？大家都很困啊。",
+          "words": [
+            "吃|chi1",
+            "完|wan2",
+            "饭|fan4",
+            "以后|yi3 hou4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "很|hen3",
+            "困|kun4",
+            "啊|a5"
+          ],
+          "spoken": "chi1/wan2/fan4/yi3 hou4 ? da4 jia1/dou1/hen3/kun4/a5 .",
+          "de": "Nach dem Essen? Da sind doch alle müde.",
+          "lit": "Nach dem Essen? Alle sind doch sehr schläfrig."
+        },
+        {
+          "id": "h5-pc02-15",
+          "who": "haoran",
+          "zh": "我跟你们不一样。吃饱了，我的精力就特别好。",
+          "words": [
+            "我|wo3",
+            "跟|gen1",
+            "你们|ni3 men5",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "吃|chi1",
+            "饱|bao3",
+            "了|le5",
+            "我|wo3",
+            "的|de5",
+            "精力|jing1 li4",
+            "就|jiu4",
+            "特别|te4 bie2",
+            "好|hao3"
+          ],
+          "spoken": "wo3/gen1/ni3 men5/bu4/yi2 yang4 . chi1/bao3/le5 , wo3/de5/jing1 li4/jiu4/te4 bie2/hao3 .",
+          "de": "Ich bin anders als ihr. Wenn ich satt bin, habe ich besonders viel Energie.",
+          "lit": "Ich bin nicht gleich wie ihr. Wenn ich satt gegessen habe, ist meine Energie besonders gut."
+        },
+        {
+          "id": "h5-pc02-16",
+          "who": "xinyi",
+          "zh": "那你吃完饭以后做什么？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "吃|chi1",
+            "完|wan2",
+            "饭|fan4",
+            "以后|yi3 hou4",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/ni3/chi1/wan2/fan4/yi3 hou4/zuo4/shen2 me5 ?",
+          "de": "Und was machst du nach dem Essen?",
+          "lit": "Was machst du dann nach dem Essen?"
+        },
+        {
+          "id": "h5-pc02-17",
+          "who": "haoran",
+          "zh": "先坐在计算机前面，打开文件，喝一口茶……",
+          "words": [
+            "先|xian1",
+            "坐|zuo4",
+            "在|zai4",
+            "计算机|ji4 suan4 ji1",
+            "前面|qian2 mian4",
+            "打开|da3 kai1",
+            "文件|wen2 jian4",
+            "喝|he1",
+            "一|yi1",
+            "口|kou3",
+            "茶|cha2"
+          ],
+          "spoken": "xian1/zuo4/zai4/ji4 suan4 ji1/qian2 mian5 , da3 kai1/wen2 jian4 , he1/yi4/kou3/cha2",
+          "de": "Ich setze mich vor den Computer, öffne die Datei, trinke einen Schluck Tee …",
+          "lit": "Zuerst setze ich mich vor den Computer, öffne die Datei, trinke einen Schluck Tee …"
+        },
+        {
+          "id": "h5-pc02-18",
+          "who": "lena",
+          "zh": "然后呢？",
+          "words": [
+            "然后|ran2 hou4",
+            "呢|ne5"
+          ],
+          "spoken": "ran2 hou4/ne5 ?",
+          "de": "Und dann?"
+        },
+        {
+          "id": "h5-pc02-19",
+          "who": "haoran",
+          "zh": "然后……我想先休息五分钟。",
+          "words": [
+            "然后|ran2 hou4",
+            "我|wo3",
+            "想|xiang3",
+            "先|xian1",
+            "休息|xiu1 xi5",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "ran2 hou4/wo2/xiang3/xian1/xiu1 xi5/wu3/fen1 zhong1 .",
+          "de": "Und dann … möchte ich mich erst einmal fünf Minuten ausruhen.",
+          "lit": "Dann … will ich zuerst fünf Minuten ausruhen."
+        },
+        {
+          "id": "h5-pc02-20",
+          "who": "xinyi",
+          "zh": "他的五分钟，一般是两个小时。上个星期，他在公司吃完午饭，就在键盘上睡着了。",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "一般|yi4 ban1",
+            "是|shi4",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "他|ta1",
+            "在|zai4",
+            "公司|gong1 si1",
+            "吃|chi1",
+            "完|wan2",
+            "午饭|wu3 fan4",
+            "就|jiu4",
+            "在|zai4",
+            "键盘|jian4 pan2",
+            "上|shang4",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5"
+          ],
+          "spoken": "ta1/de5/wu3/fen1 zhong1 , yi4 ban1/shi4/liang3/ge5/xiao3 shi2 . shang4/ge5/xing1 qi1 , ta1/zai4/gong1 si1/chi1/wan2/wu3 fan4 , jiu4/zai4/jian4 pan2/shang4/shui4/zhao2/le5 .",
+          "de": "Seine fünf Minuten sind meistens zwei Stunden. Letzte Woche ist er in der Firma nach dem Mittagessen auf der Tastatur eingeschlafen.",
+          "lit": "Seine fünf Minuten sind gewöhnlich zwei Stunden. Letzte Woche hat er in der Firma zu Mittag gegessen und ist dann auf der Tastatur eingeschlafen."
+        },
+        {
+          "id": "h5-pc02-21",
+          "who": "haoran",
+          "zh": "那是因为前一天晚上，我给丽娜送包子，半夜一点才到家！",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "送|song4",
+            "包子|bao1 zi5",
+            "半夜|ban4 ye4",
+            "一|yi1",
+            "点|dian3",
+            "才|cai2",
+            "到|dao4",
+            "家|jia1"
+          ],
+          "spoken": "na4/shi4/yin1 wei4/qian2/yi4/tian1/wan3 shang5 , wo2/gei3/li4 na4/song4/bao1 zi5 , ban4 ye4/yi1/dian3/cai2/dao4/jia1 !",
+          "de": "Das lag daran, dass ich am Abend davor Lena Baozi gebracht habe und erst um ein Uhr nachts zu Hause war!",
+          "lit": "Das ist, weil ich am Abend vorher Lena Baozi gebracht habe und erst um Mitternacht ein Uhr zu Hause angekommen bin!"
+        },
+        {
+          "id": "h5-pc02-22",
+          "who": "lena",
+          "zh": "对不起！谢谢你的包子，还有那个旧鼠标。",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "还|hai2",
+            "有|you3",
+            "那个|na4 ge5",
+            "旧|jiu4",
+            "鼠标|shu3 biao1"
+          ],
+          "spoken": "dui4 bu5 qi3 ! xie4 xie5/ni3/de5/bao1 zi5 , hai2/you3/na4 ge5/jiu4/shu3 biao1 .",
+          "de": "Tut mir leid! Danke für die Baozi und für die alte Maus.",
+          "lit": "Entschuldigung! Danke für deine Baozi, und auch für jene alte Maus."
+        },
+        {
+          "id": "h5-pc02-23",
+          "who": "haoran",
+          "zh": "没关系。从我的数据来看，熬夜的人最需要包子。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "从|cong2",
+            "我|wo3",
+            "的|de5",
+            "数据|shu4 ju4",
+            "来|lai2",
+            "看|kan4",
+            "熬夜|ao2 ye4",
+            "的|de5",
+            "人|ren2",
+            "最|zui4",
+            "需要|xu1 yao4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "mei2 guan1 xi5 . cong2/wo3/de5/shu4 ju4/lai2/kan4 , ao2 ye4/de5/ren2/zui4/xu1 yao4/bao1 zi5 .",
+          "de": "Macht nichts. Meinen Daten nach brauchen Leute, die lange aufbleiben, am meisten Baozi.",
+          "lit": "Macht nichts. Von meinen Daten aus gesehen brauchen die Leute, die aufbleiben, am meisten Baozi."
+        },
+        {
+          "id": "h5-pc02-24",
+          "who": "xinyi",
+          "zh": "你的数据是从哪儿来的？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "数据|shu4 ju4",
+            "是|shi4",
+            "从|cong2",
+            "哪儿|na3 r5",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "ni3/de5/shu4 ju4/shi4/cong2/na3 r5/lai2/de5 ?",
+          "de": "Und woher hast du deine Daten?",
+          "lit": "Woher kommen deine Daten?"
+        },
+        {
+          "id": "h5-pc02-25",
+          "who": "haoran",
+          "zh": "从我自己。我一熬夜，就要吃三个包子。",
+          "words": [
+            "从|cong2",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "我|wo3",
+            "一|yi1",
+            "熬夜|ao2 ye4",
+            "就|jiu4",
+            "要|yao4",
+            "吃|chi1",
+            "三|san1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "cong2/wo3/zi4 ji3 . wo3/yi4/ao2 ye4 , jiu4/yao4/chi1/san1/ge5/bao1 zi5 .",
+          "de": "Von mir selbst. Sobald ich lange aufbleibe, brauche ich drei Baozi.",
+          "lit": "Von mir selbst. Sobald ich aufbleibe, will ich drei Baozi essen."
+        },
+        {
+          "id": "h5-pc02-26",
+          "who": "xinyi",
+          "zh": "好吧。听众朋友们，你们什么时候工作得最好？欢迎给我们发信息。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "听众|ting1 zhong4",
+            "朋友|peng2 you5",
+            "们|men5",
+            "你们|ni3 men5",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "工作|gong1 zuo4",
+            "得|de5",
+            "最好|zui4 hao3",
+            "欢迎|huan1 ying2",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "信息|xin4 xi1"
+          ],
+          "spoken": "hao3/ba5 . ting1 zhong4/peng2 you5/men5 , ni3 men5/shen2 me5/shi2 hou5/gong1 zuo4/de5/zui4 hao3 ? huan1 ying2/gei2/wo3 men5/fa1/xin4 xi1 .",
+          "de": "Na gut. Liebe Hörerinnen und Hörer, wann arbeitet ihr am besten? Schreibt uns gern eine Nachricht.",
+          "lit": "Gut. Liebe Zuhörerfreunde, wann arbeitet ihr am besten? Willkommen, uns Nachrichten zu schicken."
+        },
+        {
+          "id": "h5-pc02-27",
+          "who": "lena",
+          "zh": "我得回去写论文了，现在正好是我的时间。",
+          "words": [
+            "我|wo3",
+            "得|dei3",
+            "回去|hui2 qu4",
+            "写|xie3",
+            "论文|lun4 wen2",
+            "了|le5",
+            "现在|xian4 zai4",
+            "正好|zheng4 hao3",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "wo2/dei3/hui2 qu5/xie3/lun4 wen2/le5 , xian4 zai4/zheng4 hao3/shi4/wo3/de5/shi2 jian1 .",
+          "de": "Ich muss zurück an meine Hausarbeit, jetzt ist genau meine Zeit.",
+          "lit": "Ich muss zurückgehen, die Abhandlung schreiben, jetzt ist genau meine Zeit."
+        },
+        {
+          "id": "h5-pc02-28",
+          "who": "haoran",
+          "zh": "现在才晚上九点啊。",
+          "words": [
+            "现在|xian4 zai4",
+            "才|cai2",
+            "晚上|wan3 shang5",
+            "九|jiu3",
+            "点|dian3",
+            "啊|a5"
+          ],
+          "spoken": "xian4 zai4/cai2/wan3 shang5/jiu2/dian3/a5 .",
+          "de": "Es ist doch erst neun Uhr abends.",
+          "lit": "Jetzt ist es erst neun Uhr abends."
+        },
+        {
+          "id": "h5-pc02-29",
+          "who": "lena",
+          "zh": "所以我先睡三个小时。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "先|xian1",
+            "睡|shui4",
+            "三|san1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "suo2 yi2/wo3/xian1/shui4/san1/ge5/xiao3 shi2 .",
+          "de": "Eben. Deshalb schlafe ich erst einmal drei Stunden.",
+          "lit": "Deshalb schlafe ich zuerst drei Stunden."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum schreibt Lena nachts?",
+          "options": [
+            "Nachts ist es still, und sie kann sich am besten konzentrieren.",
+            "Tagsüber muss sie in der Firma arbeiten.",
+            "Xinyi schläft tagsüber in der Wohnung."
+          ],
+          "answer": 0,
+          "at": "h5-pc02-05"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc02-05",
+          "at": "h5-pc02-07",
+          "q": {
+            "id": "h5-pc02-q1",
+            "zh": "丽娜一般几点写到几点？",
+            "words": [
+              "丽娜|li4 na4",
+              "一般|yi4 ban1",
+              "几|ji3",
+              "点|dian3",
+              "写|xie3",
+              "到|dao4",
+              "几|ji3",
+              "点|dian3"
+            ],
+            "spoken": "li4 na4/yi4 ban1/ji2/dian2/xie3/dao4/ji2/dian3 ?",
+            "de": "Von wann bis wann schreibt Lena meistens?"
+          },
+          "options": [
+            {
+              "id": "h5-pc02-q1a",
+              "zh": "十二点到两点。",
+              "words": [
+                "十|shi2",
+                "二|er4",
+                "点|dian3",
+                "到|dao4",
+                "两|liang3",
+                "点|dian3"
+              ],
+              "spoken": "shi2/er4/dian3/dao4/liang2/dian3 .",
+              "de": "Von zwölf bis zwei."
+            },
+            {
+              "id": "h5-pc02-q1b",
+              "zh": "晚上十点到早上五点。",
+              "words": [
+                "晚上|wan3 shang5",
+                "十|shi2",
+                "点|dian3",
+                "到|dao4",
+                "早上|zao3 shang5",
+                "五|wu3",
+                "点|dian3"
+              ],
+              "spoken": "wan3 shang5/shi2/dian3/dao4/zao3 shang5/wu2/dian3 .",
+              "de": "Von zehn Uhr abends bis fünf Uhr morgens."
+            },
+            {
+              "id": "h5-pc02-q1c",
+              "zh": "吃完饭以后。",
+              "words": [
+                "吃|chi1",
+                "完|wan2",
+                "饭|fan4",
+                "以后|yi3 hou4"
+              ],
+              "spoken": "chi1/wan2/fan4/yi3 hou4 .",
+              "de": "Nach dem Essen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann steht Xinyi auf?",
+          "options": [
+            "um fünf Uhr morgens",
+            "um zehn Uhr",
+            "um zwei Uhr nachts"
+          ],
+          "answer": 0,
+          "at": "h5-pc02-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc02-08",
+          "gap": 4,
+          "wrong": [
+            "一样|yi2 yang4",
+            "方便|fang1 bian4"
+          ]
+        },
+        {
+          "q": "Was sagt Xinyi über eine Stunde am Morgen?",
+          "options": [
+            "Sie schafft darin mehr als in drei Stunden am Nachmittag.",
+            "Sie ist dann noch sehr müde.",
+            "Sie liest dann nur Nachrichten."
+          ],
+          "answer": 0,
+          "at": "h5-pc02-09"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc02-13",
+          "q": {
+            "id": "h5-pc02-q2",
+            "zh": "浩然说，他什么时候工作得最好？",
+            "words": [
+              "浩然|hao4 ran2",
+              "说|shuo1",
+              "他|ta1",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "工作|gong1 zuo4",
+              "得|de5",
+              "最好|zui4 hao3"
+            ],
+            "spoken": "hao4 ran2/shuo1 , ta1/shen2 me5/shi2 hou5/gong1 zuo4/de5/zui4 hao3 ?",
+            "de": "Wann arbeitet Haoran nach eigener Aussage am besten?"
+          },
+          "options": [
+            {
+              "id": "h5-pc02-q2a",
+              "zh": "吃完饭以后。",
+              "words": [
+                "吃|chi1",
+                "完|wan2",
+                "饭|fan4",
+                "以后|yi3 hou4"
+              ],
+              "spoken": "chi1/wan2/fan4/yi3 hou4 .",
+              "de": "Nach dem Essen."
+            },
+            {
+              "id": "h5-pc02-q2b",
+              "zh": "早上五点。",
+              "words": [
+                "早上|zao3 shang5",
+                "五|wu3",
+                "点|dian3"
+              ],
+              "spoken": "zao3 shang5/wu2/dian3 .",
+              "de": "Um fünf Uhr morgens."
+            },
+            {
+              "id": "h5-pc02-q2c",
+              "zh": "半夜两点。",
+              "words": [
+                "半夜|ban4 ye4",
+                "两|liang3",
+                "点|dian3"
+              ],
+              "spoken": "ban4 ye4/liang2/dian3 .",
+              "de": "Um zwei Uhr nachts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h5-pc02-17",
+            "h5-pc02-18",
+            "h5-pc02-19"
+          ]
+        },
+        {
+          "q": "Was ist letzte Woche in Haorans Firma passiert?",
+          "options": [
+            "Er ist nach dem Mittagessen auf der Tastatur eingeschlafen.",
+            "Seine Maus ist kaputtgegangen.",
+            "Er hat das Mittagessen vergessen."
+          ],
+          "answer": 0,
+          "at": "h5-pc02-20"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc02-21",
+          "q": {
+            "id": "h5-pc02-q3",
+            "zh": "浩然为什么前一天半夜一点才到家？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "前|qian2",
+              "一|yi1",
+              "天|tian1",
+              "半夜|ban4 ye4",
+              "一|yi1",
+              "点|dian3",
+              "才|cai2",
+              "到|dao4",
+              "家|jia1"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/qian2/yi4/tian1/ban4 ye4/yi1/dian3/cai2/dao4/jia1 ?",
+            "de": "Warum war Haoran am Abend davor erst um ein Uhr nachts zu Hause?"
+          },
+          "options": [
+            {
+              "id": "h5-pc02-q3a",
+              "zh": "因为他给丽娜送包子。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "给|gei3",
+                "丽娜|li4 na4",
+                "送|song4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "yin1 wei4/ta1/gei3/li4 na4/song4/bao1 zi5 .",
+              "de": "Weil er Lena Baozi gebracht hat."
+            },
+            {
+              "id": "h5-pc02-q3b",
+              "zh": "因为他在公司加班。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "在|zai4",
+                "公司|gong1 si1",
+                "加班|jia1 ban1"
+              ],
+              "spoken": "yin1 wei4/ta1/zai4/gong1 si1/jia1 ban1 .",
+              "de": "Weil er in der Firma Überstunden gemacht hat."
+            },
+            {
+              "id": "h5-pc02-q3c",
+              "zh": "因为他去机场接欣怡。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "去|qu4",
+                "机场|ji1 chang3",
+                "接|jie1",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "yin1 wei4/ta1/qu4/ji1 chang3/jie1/xin1 yi2 .",
+              "de": "Weil er Xinyi vom Flughafen abgeholt hat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-pc02-25"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "熬夜|ao2 ye4",
+            "精力|jing1 li4",
+            "键盘|jian4 pan2",
+            "鼠标|shu3 biao1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }

@@ -8,7 +8,10 @@
         "h5-l01-s26",
         "h5-l02-s31",
         "h5-l03-s31",
-        "h5-l05-s31"
+        "h5-l05-s31",
+        "h5-l06-s30",
+        "h5-l08-s30",
+        "h5-l10-s29"
       ],
       "reviewed": {
         "by": "Claude",
@@ -20,7 +23,38 @@
       "sentences": [
         "h5-l04-s26",
         "h5-l04-s27",
-        "h5-l05-s32"
+        "h5-l05-s32",
+        "h5-l07-s30",
+        "h5-l08-s31",
+        "h5-l09-s41",
+        "h5-l10-s30"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "grammar": "h5-g031",
+      "sentences": [
+        "h5-l07-s12",
+        "h5-l07-s13",
+        "h5-l08-s39",
+        "h5-l09-s44",
+        "h5-l10-s37"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "grammar": "h5-g032",
+      "sentences": [
+        "h5-l09-s20",
+        "h5-l09-s22",
+        "h5-l10-s35",
+        "h5-l10-s38"
       ],
       "reviewed": {
         "by": "Claude",
