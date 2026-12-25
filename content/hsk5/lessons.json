@@ -1297,6 +1297,1290 @@
           "after": "h5-st01"
         }
       ]
+    },
+    {
+      "id": "h5-u02",
+      "title": "Hausarbeiten",
+      "goal": "Du lernst, über Studium und Hausarbeiten zu sprechen, Daten auszuwerten, einen Text aufzubauen und von langen Nächten am Computer zu erzählen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h5-l06",
+          "title": "Die erste Hausarbeit",
+          "goal": "Du kannst über Kurse, Leistungspunkte und Prüfungen sprechen und erklären, was eine Hausarbeit verlangt.",
+          "scene": "Frau Gao erklärt, wie die Hausarbeit am Ende des Semesters aussehen soll.",
+          "kind": "neu",
+          "words": [
+            "论文|lun4 wen2",
+            "试卷|shi4 juan4",
+            "题目|ti2 mu4",
+            "学分|xue2 fen1",
+            "及格|ji2 ge2",
+            "学年|xue2 nian2",
+            "学科|xue2 ke1",
+            "阶段|jie1 duan4",
+            "学术|xue2 shu4",
+            "写作|xie3 zuo4"
+          ],
+          "grammar": [
+            "h5-g030"
+          ],
+          "sentences": [
+            "h5-l06-s01",
+            "h5-l06-s02",
+            "h5-l06-s03",
+            "h5-l06-s04",
+            "h5-l06-s09",
+            "h5-l06-s10",
+            "h5-l06-s11",
+            "h5-l06-s12",
+            "h5-l06-s16",
+            "h5-l06-s17",
+            "h5-l06-s18",
+            "h5-l06-s19",
+            "h5-l06-s23",
+            "h5-l06-s24",
+            "h5-l06-s25",
+            "h5-l06-s26",
+            "h5-l06-s30",
+            "h5-l06-s31",
+            "h5-l06-s32",
+            "h5-l06-s33"
+          ],
+          "practice": [
+            "h5-l06-s05",
+            "h5-l06-s06",
+            "h5-l06-s07",
+            "h5-l06-s08",
+            "h5-l06-s13",
+            "h5-l06-s14",
+            "h5-l06-s15",
+            "h5-l06-s20",
+            "h5-l06-s21",
+            "h5-l06-s22",
+            "h5-l06-s27",
+            "h5-l06-s28",
+            "h5-l06-s29",
+            "h5-l06-s34",
+            "h5-l06-s35"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l06-v01",
+            "h5-l06-v02",
+            "h5-l06-v05",
+            "h5-l06-v06",
+            "h5-l06-v08",
+            "h5-l06-v09",
+            "h5-l06-v10",
+            "h5-l06-v11",
+            "h5-l06-v12",
+            "h5-l06-v13",
+            "h5-l06-v14",
+            "h5-l06-v15",
+            "h5-l06-v16",
+            "h5-l06-v17",
+            "h5-l06-v03",
+            "h5-l06-v04",
+            "h5-l06-v07"
+          ],
+          "drills": [
+            {
+              "s": "h5-l06-s03",
+              "gap": 2,
+              "wrong": [
+                "试卷|shi4 juan4",
+                "作业|zuo4 ye4"
+              ]
+            },
+            {
+              "s": "h5-l06-s16",
+              "gap": 2,
+              "wrong": [
+                "阶段|jie1 duan4",
+                "学年|xue2 nian2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "论文|lun4 wen2",
+                "试卷|shi4 juan4",
+                "题目|ti2 mu4"
+              ],
+              "sentences": [
+                "h5-l06-s01",
+                "h5-l06-s02",
+                "h5-l06-s03",
+                "h5-l06-s04"
+              ],
+              "practice": [
+                "h5-l06-s05",
+                "h5-l06-s06",
+                "h5-l06-s07",
+                "h5-l06-s08"
+              ],
+              "variants": [
+                "h5-l06-v01",
+                "h5-l06-v02"
+              ]
+            },
+            {
+              "words": [
+                "学分|xue2 fen1",
+                "及格|ji2 ge2"
+              ],
+              "grammar": [
+                "h5-g030"
+              ],
+              "sentences": [
+                "h5-l06-s09",
+                "h5-l06-s10",
+                "h5-l06-s11",
+                "h5-l06-s12"
+              ],
+              "practice": [
+                "h5-l06-s13",
+                "h5-l06-s14",
+                "h5-l06-s15"
+              ],
+              "variants": [
+                "h5-l06-v05",
+                "h5-l06-v06"
+              ]
+            },
+            {
+              "words": [
+                "学年|xue2 nian2",
+                "学科|xue2 ke1",
+                "阶段|jie1 duan4"
+              ],
+              "sentences": [
+                "h5-l06-s16",
+                "h5-l06-s17",
+                "h5-l06-s18",
+                "h5-l06-s19"
+              ],
+              "practice": [
+                "h5-l06-s20",
+                "h5-l06-s21",
+                "h5-l06-s22"
+              ],
+              "variants": [
+                "h5-l06-v08",
+                "h5-l06-v09",
+                "h5-l06-v10"
+              ]
+            },
+            {
+              "words": [
+                "学术|xue2 shu4",
+                "写作|xie3 zuo4"
+              ],
+              "sentences": [
+                "h5-l06-s23",
+                "h5-l06-s24",
+                "h5-l06-s25",
+                "h5-l06-s26"
+              ],
+              "practice": [
+                "h5-l06-s27",
+                "h5-l06-s28",
+                "h5-l06-s29"
+              ],
+              "variants": [
+                "h5-l06-v11",
+                "h5-l06-v12",
+                "h5-l06-v13"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l06-s30",
+                "h5-l06-s31",
+                "h5-l06-s32",
+                "h5-l06-s33"
+              ],
+              "practice": [
+                "h5-l06-s34",
+                "h5-l06-s35"
+              ],
+              "variants": [
+                "h5-l06-v14",
+                "h5-l06-v15",
+                "h5-l06-v16",
+                "h5-l06-v17",
+                "h5-l06-v03",
+                "h5-l06-v04",
+                "h5-l06-v07"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l07",
+          "title": "Thema und Daten",
+          "goal": "Du kannst über Daten und Ergebnisse sprechen, einen Standpunkt vertreten und mit 从 … 来看 sagen, worauf du dich stützt.",
+          "scene": "Lena wertet die Antworten ihrer Umfrage aus und sucht ihre Frage.",
+          "kind": "neu",
+          "words": [
+            "数据|shu4 ju4",
+            "分析|fen1 xi1",
+            "角度|jiao3 du4",
+            "观点|guan1 dian3",
+            "明确|ming2 que4",
+            "具体|ju4 ti3",
+            "理论|li3 lun4",
+            "实践|shi2 jian4",
+            "参考|can1 kao3",
+            "针对|zhen1 dui4"
+          ],
+          "grammar": [
+            "h5-g031"
+          ],
+          "sentences": [
+            "h5-l07-s01",
+            "h5-l07-s02",
+            "h5-l07-s03",
+            "h5-l07-s04",
+            "h5-l07-s08",
+            "h5-l07-s09",
+            "h5-l07-s10",
+            "h5-l07-s11",
+            "h5-l07-s15",
+            "h5-l07-s16",
+            "h5-l07-s17",
+            "h5-l07-s18",
+            "h5-l07-s22",
+            "h5-l07-s23",
+            "h5-l07-s24",
+            "h5-l07-s25",
+            "h5-l07-s26",
+            "h5-l07-s30",
+            "h5-l07-s31",
+            "h5-l07-s32",
+            "h5-l07-s35"
+          ],
+          "practice": [
+            "h5-l07-s05",
+            "h5-l07-s06",
+            "h5-l07-s07",
+            "h5-l07-s12",
+            "h5-l07-s13",
+            "h5-l07-s14",
+            "h5-l07-s19",
+            "h5-l07-s20",
+            "h5-l07-s21",
+            "h5-l07-s27",
+            "h5-l07-s28",
+            "h5-l07-s29",
+            "h5-l07-s33",
+            "h5-l07-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l07-v01",
+            "h5-l07-v02",
+            "h5-l07-v03",
+            "h5-l07-v04",
+            "h5-l07-v05",
+            "h5-l07-v06",
+            "h5-l07-v07",
+            "h5-l07-v08",
+            "h5-l07-v09",
+            "h5-l07-v14",
+            "h5-l07-v15",
+            "h5-l07-v16",
+            "h5-l07-v10",
+            "h5-l07-v12",
+            "h5-l07-v13",
+            "h5-l07-v11"
+          ],
+          "drills": [
+            {
+              "s": "h5-l07-s03",
+              "gap": 3,
+              "wrong": [
+                "数据|shu4 ju4",
+                "表格|biao3 ge2"
+              ]
+            },
+            {
+              "s": "h5-l07-s26",
+              "gap": 3,
+              "wrong": [
+                "参考|can1 kao3",
+                "分析|fen1 xi1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "数据|shu4 ju4",
+                "分析|fen1 xi1"
+              ],
+              "sentences": [
+                "h5-l07-s01",
+                "h5-l07-s02",
+                "h5-l07-s03",
+                "h5-l07-s04"
+              ],
+              "practice": [
+                "h5-l07-s05",
+                "h5-l07-s06",
+                "h5-l07-s07"
+              ],
+              "variants": [
+                "h5-l07-v01",
+                "h5-l07-v02",
+                "h5-l07-v03"
+              ]
+            },
+            {
+              "words": [
+                "角度|jiao3 du4"
+              ],
+              "grammar": [
+                "h5-g031"
+              ],
+              "sentences": [
+                "h5-l07-s08",
+                "h5-l07-s09",
+                "h5-l07-s10",
+                "h5-l07-s11"
+              ],
+              "practice": [
+                "h5-l07-s12",
+                "h5-l07-s13",
+                "h5-l07-s14"
+              ],
+              "variants": [
+                "h5-l07-v04",
+                "h5-l07-v05",
+                "h5-l07-v06"
+              ]
+            },
+            {
+              "words": [
+                "观点|guan1 dian3",
+                "明确|ming2 que4",
+                "具体|ju4 ti3"
+              ],
+              "sentences": [
+                "h5-l07-s15",
+                "h5-l07-s16",
+                "h5-l07-s17",
+                "h5-l07-s18"
+              ],
+              "practice": [
+                "h5-l07-s19",
+                "h5-l07-s20",
+                "h5-l07-s21"
+              ],
+              "variants": [
+                "h5-l07-v07",
+                "h5-l07-v08",
+                "h5-l07-v09"
+              ]
+            },
+            {
+              "words": [
+                "理论|li3 lun4",
+                "实践|shi2 jian4",
+                "参考|can1 kao3",
+                "针对|zhen1 dui4"
+              ],
+              "sentences": [
+                "h5-l07-s22",
+                "h5-l07-s23",
+                "h5-l07-s24",
+                "h5-l07-s25",
+                "h5-l07-s26"
+              ],
+              "practice": [
+                "h5-l07-s27",
+                "h5-l07-s28",
+                "h5-l07-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l07-s30",
+                "h5-l07-s31",
+                "h5-l07-s32",
+                "h5-l07-s35"
+              ],
+              "practice": [
+                "h5-l07-s33",
+                "h5-l07-s34"
+              ],
+              "variants": [
+                "h5-l07-v14",
+                "h5-l07-v15",
+                "h5-l07-v16",
+                "h5-l07-v10",
+                "h5-l07-v12",
+                "h5-l07-v13",
+                "h5-l07-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-cv02",
+          "title": "Erst die Frage",
+          "goal": "Du spielst Lena und suchst mit Frau Gao die Frage für deine Hausarbeit.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l08",
+          "title": "Der Aufbau",
+          "goal": "Du kannst den Aufbau eines Texts beschreiben, eine Schlussfolgerung prüfen und sagen, was ein Ergebnis zeigt.",
+          "scene": "Lena zeigt Frau Gao den Aufbau. Der Schluss passt noch nicht zu den Daten.",
+          "kind": "neu",
+          "words": [
+            "结构|jie2 gou4",
+            "标题|biao1 ti2",
+            "逻辑|luo2 ji2",
+            "结论|jie2 lun4",
+            "概括|gai4 kuo4",
+            "表明|biao3 ming2",
+            "反映|fan3 ying4",
+            "思考|si1 kao3",
+            "思维|si1 wei2",
+            "补充|bu3 chong1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l08-s01",
+            "h5-l08-s02",
+            "h5-l08-s03",
+            "h5-l08-s04",
+            "h5-l08-s08",
+            "h5-l08-s09",
+            "h5-l08-s10",
+            "h5-l08-s11",
+            "h5-l08-s15",
+            "h5-l08-s16",
+            "h5-l08-s17",
+            "h5-l08-s18",
+            "h5-l08-s22",
+            "h5-l08-s23",
+            "h5-l08-s24",
+            "h5-l08-s25",
+            "h5-l08-s30",
+            "h5-l08-s31",
+            "h5-l08-s32",
+            "h5-l08-s33"
+          ],
+          "practice": [
+            "h5-l08-s05",
+            "h5-l08-s06",
+            "h5-l08-s07",
+            "h5-l08-s12",
+            "h5-l08-s13",
+            "h5-l08-s14",
+            "h5-l08-s39",
+            "h5-l08-s19",
+            "h5-l08-s20",
+            "h5-l08-s21",
+            "h5-l08-s26",
+            "h5-l08-s27",
+            "h5-l08-s28",
+            "h5-l08-s29",
+            "h5-l08-s34",
+            "h5-l08-s35",
+            "h5-l08-s36",
+            "h5-l08-s37",
+            "h5-l08-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l08-v01",
+            "h5-l08-v02",
+            "h5-l08-v03",
+            "h5-l08-v04",
+            "h5-l08-v05",
+            "h5-l08-v06",
+            "h5-l08-v07",
+            "h5-l08-v08",
+            "h5-l08-v09",
+            "h5-l08-v10",
+            "h5-l08-v11",
+            "h5-l08-v12",
+            "h5-l08-v15",
+            "h5-l08-v16",
+            "h5-l08-v17",
+            "h5-l08-v13"
+          ],
+          "write": [
+            "结构|jie2 gou4",
+            "补充|bu3 chong1",
+            "概括|gai4 kuo4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l08-s03",
+              "gap": 2,
+              "wrong": [
+                "角度|jiao3 du4",
+                "学分|xue2 fen1"
+              ]
+            },
+            {
+              "s": "h5-l08-s24",
+              "gap": 5,
+              "wrong": [
+                "概括|gai4 kuo4",
+                "表明|biao3 ming2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "结构|jie2 gou4",
+                "标题|biao1 ti2"
+              ],
+              "sentences": [
+                "h5-l08-s01",
+                "h5-l08-s02",
+                "h5-l08-s03",
+                "h5-l08-s04"
+              ],
+              "practice": [
+                "h5-l08-s05",
+                "h5-l08-s06",
+                "h5-l08-s07"
+              ],
+              "variants": [
+                "h5-l08-v01",
+                "h5-l08-v02",
+                "h5-l08-v03"
+              ]
+            },
+            {
+              "words": [
+                "逻辑|luo2 ji2",
+                "结论|jie2 lun4"
+              ],
+              "sentences": [
+                "h5-l08-s08",
+                "h5-l08-s09",
+                "h5-l08-s10",
+                "h5-l08-s11"
+              ],
+              "practice": [
+                "h5-l08-s12",
+                "h5-l08-s13",
+                "h5-l08-s14",
+                "h5-l08-s39"
+              ],
+              "variants": [
+                "h5-l08-v04",
+                "h5-l08-v05",
+                "h5-l08-v06"
+              ]
+            },
+            {
+              "words": [
+                "概括|gai4 kuo4",
+                "表明|biao3 ming2",
+                "反映|fan3 ying4"
+              ],
+              "sentences": [
+                "h5-l08-s15",
+                "h5-l08-s16",
+                "h5-l08-s17",
+                "h5-l08-s18"
+              ],
+              "practice": [
+                "h5-l08-s19",
+                "h5-l08-s20",
+                "h5-l08-s21"
+              ],
+              "variants": [
+                "h5-l08-v07",
+                "h5-l08-v08",
+                "h5-l08-v09",
+                "h5-l08-v10"
+              ]
+            },
+            {
+              "words": [
+                "思考|si1 kao3",
+                "思维|si1 wei2",
+                "补充|bu3 chong1"
+              ],
+              "sentences": [
+                "h5-l08-s22",
+                "h5-l08-s23",
+                "h5-l08-s24",
+                "h5-l08-s25"
+              ],
+              "practice": [
+                "h5-l08-s26",
+                "h5-l08-s27",
+                "h5-l08-s28",
+                "h5-l08-s29"
+              ],
+              "variants": [
+                "h5-l08-v11",
+                "h5-l08-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l08-s30",
+                "h5-l08-s31",
+                "h5-l08-s32",
+                "h5-l08-s33"
+              ],
+              "practice": [
+                "h5-l08-s34",
+                "h5-l08-s35",
+                "h5-l08-s36",
+                "h5-l08-s37",
+                "h5-l08-s38"
+              ],
+              "variants": [
+                "h5-l08-v15",
+                "h5-l08-v16",
+                "h5-l08-v17",
+                "h5-l08-v13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-tr02",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Die erste Hausarbeit“, „Thema und Daten“ und „Der Aufbau“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l09",
+          "title": "Nächte am Computer",
+          "goal": "Du kannst über Arbeit am Computer und lange Nächte sprechen und mehrere Angaben vor dem Verb richtig ordnen.",
+          "scene": "Lena schreibt jede Nacht bis spät. Haoran bringt Baozi, und dann streikt die Maus.",
+          "kind": "neu",
+          "words": [
+            "熬夜|ao2 ye4",
+            "半夜|ban4 ye4",
+            "计算机|ji4 suan4 ji1",
+            "屏幕|ping2 mu4",
+            "键盘|jian4 pan2",
+            "鼠标|shu3 biao1",
+            "精力|jing1 li4",
+            "集中|ji2 zhong1",
+            "输入|shu1 ru4",
+            "复制|fu4 zhi4",
+            "删除|shan1 chu2",
+            "删|shan1"
+          ],
+          "grammar": [
+            "h5-g032"
+          ],
+          "sentences": [
+            "h5-l09-s01",
+            "h5-l09-s02",
+            "h5-l09-s03",
+            "h5-l09-s04",
+            "h5-l09-s08",
+            "h5-l09-s09",
+            "h5-l09-s10",
+            "h5-l09-s11",
+            "h5-l09-s16",
+            "h5-l09-s17",
+            "h5-l09-s18",
+            "h5-l09-s19",
+            "h5-l09-s24",
+            "h5-l09-s25",
+            "h5-l09-s26",
+            "h5-l09-s27",
+            "h5-l09-s31",
+            "h5-l09-s32",
+            "h5-l09-s33",
+            "h5-l09-s34",
+            "h5-l09-s38",
+            "h5-l09-s39",
+            "h5-l09-s40",
+            "h5-l09-s43"
+          ],
+          "practice": [
+            "h5-l09-s05",
+            "h5-l09-s06",
+            "h5-l09-s07",
+            "h5-l09-s44",
+            "h5-l09-s12",
+            "h5-l09-s13",
+            "h5-l09-s14",
+            "h5-l09-s15",
+            "h5-l09-s20",
+            "h5-l09-s21",
+            "h5-l09-s22",
+            "h5-l09-s23",
+            "h5-l09-s28",
+            "h5-l09-s29",
+            "h5-l09-s30",
+            "h5-l09-s35",
+            "h5-l09-s36",
+            "h5-l09-s37",
+            "h5-l09-s41",
+            "h5-l09-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l09-v01",
+            "h5-l09-v02",
+            "h5-l09-v03",
+            "h5-l09-v11",
+            "h5-l09-v12",
+            "h5-l09-v13",
+            "h5-l09-v14",
+            "h5-l09-v15",
+            "h5-l09-v16",
+            "h5-l09-v17",
+            "h5-l09-v18",
+            "h5-l09-v19",
+            "h5-l09-v04",
+            "h5-l09-v06",
+            "h5-l09-v07",
+            "h5-l09-v08",
+            "h5-l09-v09",
+            "h5-l09-v10",
+            "h5-l09-v05"
+          ],
+          "drills": [
+            {
+              "s": "h5-l09-s11",
+              "gap": 0,
+              "wrong": [
+                "半夜|ban4 ye4",
+                "学分|xue2 fen1"
+              ]
+            },
+            {
+              "s": "h5-l09-s25",
+              "gap": 3,
+              "wrong": [
+                "集中|ji2 zhong1",
+                "熬夜|ao2 ye4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "熬夜|ao2 ye4",
+                "半夜|ban4 ye4"
+              ],
+              "sentences": [
+                "h5-l09-s01",
+                "h5-l09-s02",
+                "h5-l09-s03",
+                "h5-l09-s04"
+              ],
+              "practice": [
+                "h5-l09-s05",
+                "h5-l09-s06",
+                "h5-l09-s07",
+                "h5-l09-s44"
+              ],
+              "variants": [
+                "h5-l09-v01",
+                "h5-l09-v02",
+                "h5-l09-v03"
+              ]
+            },
+            {
+              "words": [
+                "计算机|ji4 suan4 ji1",
+                "屏幕|ping2 mu4",
+                "键盘|jian4 pan2",
+                "鼠标|shu3 biao1"
+              ],
+              "sentences": [
+                "h5-l09-s08",
+                "h5-l09-s09",
+                "h5-l09-s10",
+                "h5-l09-s11"
+              ],
+              "practice": [
+                "h5-l09-s12",
+                "h5-l09-s13",
+                "h5-l09-s14",
+                "h5-l09-s15"
+              ]
+            },
+            {
+              "words": [
+                "精力|jing1 li4",
+                "集中|ji2 zhong1"
+              ],
+              "grammar": [
+                "h5-g032"
+              ],
+              "sentences": [
+                "h5-l09-s16",
+                "h5-l09-s17",
+                "h5-l09-s18",
+                "h5-l09-s19"
+              ],
+              "practice": [
+                "h5-l09-s20",
+                "h5-l09-s21",
+                "h5-l09-s22",
+                "h5-l09-s23"
+              ]
+            },
+            {
+              "words": [
+                "输入|shu1 ru4",
+                "复制|fu4 zhi4"
+              ],
+              "sentences": [
+                "h5-l09-s24",
+                "h5-l09-s25",
+                "h5-l09-s26",
+                "h5-l09-s27"
+              ],
+              "practice": [
+                "h5-l09-s28",
+                "h5-l09-s29",
+                "h5-l09-s30"
+              ],
+              "variants": [
+                "h5-l09-v11",
+                "h5-l09-v12",
+                "h5-l09-v13"
+              ]
+            },
+            {
+              "words": [
+                "删除|shan1 chu2",
+                "删|shan1"
+              ],
+              "sentences": [
+                "h5-l09-s31",
+                "h5-l09-s32",
+                "h5-l09-s33",
+                "h5-l09-s34"
+              ],
+              "practice": [
+                "h5-l09-s35",
+                "h5-l09-s36",
+                "h5-l09-s37"
+              ],
+              "variants": [
+                "h5-l09-v14",
+                "h5-l09-v15",
+                "h5-l09-v16"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l09-s38",
+                "h5-l09-s39",
+                "h5-l09-s40",
+                "h5-l09-s43"
+              ],
+              "practice": [
+                "h5-l09-s41",
+                "h5-l09-s42"
+              ],
+              "variants": [
+                "h5-l09-v17",
+                "h5-l09-v18",
+                "h5-l09-v19",
+                "h5-l09-v04",
+                "h5-l09-v06",
+                "h5-l09-v07",
+                "h5-l09-v08",
+                "h5-l09-v09",
+                "h5-l09-v10",
+                "h5-l09-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-pc02",
+          "title": "Nachts um zwei",
+          "goal": "Du hörst, wann Lena, Xinyi und Haoran am besten arbeiten, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l10",
+          "title": "Die Abgabe",
+          "goal": "Du kannst über Überarbeiten und Fristen sprechen, jemanden drängen und sagen, wie schwierig etwas ist.",
+          "scene": "Frau Gao drängt. Lena überarbeitet bis zum letzten Tag und reicht die Arbeit ein.",
+          "kind": "neu",
+          "words": [
+            "修改|xiu1 gai3",
+            "词汇|ci2 hui4",
+            "难度|nan2 du4",
+            "难以|nan2 yi3",
+            "催|cui1",
+            "尽快|jin3 kuai4",
+            "抓紧|zhua1 jin3",
+            "打断|da3 duan4",
+            "提交|ti2 jiao1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l10-s01",
+            "h5-l10-s02",
+            "h5-l10-s03",
+            "h5-l10-s04",
+            "h5-l10-s08",
+            "h5-l10-s09",
+            "h5-l10-s10",
+            "h5-l10-s11",
+            "h5-l10-s15",
+            "h5-l10-s16",
+            "h5-l10-s17",
+            "h5-l10-s18",
+            "h5-l10-s22",
+            "h5-l10-s23",
+            "h5-l10-s24",
+            "h5-l10-s25",
+            "h5-l10-s29",
+            "h5-l10-s30",
+            "h5-l10-s31",
+            "h5-l10-s32"
+          ],
+          "practice": [
+            "h5-l10-s05",
+            "h5-l10-s06",
+            "h5-l10-s07",
+            "h5-l10-s12",
+            "h5-l10-s13",
+            "h5-l10-s14",
+            "h5-l10-s37",
+            "h5-l10-s19",
+            "h5-l10-s20",
+            "h5-l10-s21",
+            "h5-l10-s38",
+            "h5-l10-s26",
+            "h5-l10-s27",
+            "h5-l10-s28",
+            "h5-l10-s33",
+            "h5-l10-s34",
+            "h5-l10-s35",
+            "h5-l10-s36"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l10-v01",
+            "h5-l10-v02",
+            "h5-l10-v03",
+            "h5-l10-v04",
+            "h5-l10-v05",
+            "h5-l10-v06",
+            "h5-l10-v07",
+            "h5-l10-v08",
+            "h5-l10-v10",
+            "h5-l10-v11",
+            "h5-l10-v12",
+            "h5-l10-v13",
+            "h5-l10-v14",
+            "h5-l10-v15",
+            "h5-l10-v16"
+          ],
+          "drills": [
+            {
+              "s": "h5-l10-s02",
+              "gap": 4,
+              "wrong": [
+                "修改|xiu1 gai3",
+                "阶段|jie1 duan4"
+              ]
+            },
+            {
+              "s": "h5-l10-s22",
+              "gap": 7,
+              "wrong": [
+                "提交|ti2 jiao1",
+                "修改|xiu1 gai3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "修改|xiu1 gai3",
+                "词汇|ci2 hui4"
+              ],
+              "sentences": [
+                "h5-l10-s01",
+                "h5-l10-s02",
+                "h5-l10-s03",
+                "h5-l10-s04"
+              ],
+              "practice": [
+                "h5-l10-s05",
+                "h5-l10-s06",
+                "h5-l10-s07"
+              ],
+              "variants": [
+                "h5-l10-v01",
+                "h5-l10-v02",
+                "h5-l10-v03"
+              ]
+            },
+            {
+              "words": [
+                "难度|nan2 du4",
+                "难以|nan2 yi3"
+              ],
+              "sentences": [
+                "h5-l10-s08",
+                "h5-l10-s09",
+                "h5-l10-s10",
+                "h5-l10-s11"
+              ],
+              "practice": [
+                "h5-l10-s12",
+                "h5-l10-s13",
+                "h5-l10-s14",
+                "h5-l10-s37"
+              ],
+              "variants": [
+                "h5-l10-v04",
+                "h5-l10-v05",
+                "h5-l10-v06"
+              ]
+            },
+            {
+              "words": [
+                "催|cui1",
+                "尽快|jin3 kuai4",
+                "抓紧|zhua1 jin3"
+              ],
+              "sentences": [
+                "h5-l10-s15",
+                "h5-l10-s16",
+                "h5-l10-s17",
+                "h5-l10-s18"
+              ],
+              "practice": [
+                "h5-l10-s19",
+                "h5-l10-s20",
+                "h5-l10-s21",
+                "h5-l10-s38"
+              ],
+              "variants": [
+                "h5-l10-v07",
+                "h5-l10-v08"
+              ]
+            },
+            {
+              "words": [
+                "打断|da3 duan4",
+                "提交|ti2 jiao1"
+              ],
+              "sentences": [
+                "h5-l10-s22",
+                "h5-l10-s23",
+                "h5-l10-s24",
+                "h5-l10-s25"
+              ],
+              "practice": [
+                "h5-l10-s26",
+                "h5-l10-s27",
+                "h5-l10-s28"
+              ],
+              "variants": [
+                "h5-l10-v10",
+                "h5-l10-v11",
+                "h5-l10-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l10-s29",
+                "h5-l10-s30",
+                "h5-l10-s31",
+                "h5-l10-s32"
+              ],
+              "practice": [
+                "h5-l10-s33",
+                "h5-l10-s34",
+                "h5-l10-s35",
+                "h5-l10-s36"
+              ],
+              "variants": [
+                "h5-l10-v13",
+                "h5-l10-v14",
+                "h5-l10-v15",
+                "h5-l10-v16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-st33",
+          "title": "Hinweise zur Abgabe",
+          "goal": "Du liest eine Nachricht von Frau Gao an ihre Kursgruppe und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-st02",
+          "title": "Gelöscht",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-t02",
+          "title": "Test: Hausarbeiten",
+          "goal": "Du zeigst, dass du über Studium, Daten und eine Hausarbeit sprechen und 从 … 来看 und mehrere Angaben vor dem Verb verwenden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l06-s01",
+            "h5-l06-s10",
+            "h5-l06-s16",
+            "h5-l06-s18",
+            "h5-l06-s24",
+            "h5-l06-s30",
+            "h5-l07-s03",
+            "h5-l07-s08",
+            "h5-l07-s10",
+            "h5-l07-s16",
+            "h5-l07-s23",
+            "h5-l07-s25",
+            "h5-l07-s30",
+            "h5-l08-s03",
+            "h5-l08-s10",
+            "h5-l08-s16",
+            "h5-l08-s17",
+            "h5-l08-s24",
+            "h5-l08-s31",
+            "h5-l09-s02",
+            "h5-l09-s11",
+            "h5-l09-s16",
+            "h5-l09-s18",
+            "h5-l09-s25",
+            "h5-l09-s34",
+            "h5-l10-s02",
+            "h5-l10-s09",
+            "h5-l10-s16",
+            "h5-l10-s22",
+            "h5-l10-s25",
+            "h5-l10-s30"
+          ],
+          "write": [
+            "结构|jie2 gou4",
+            "补充|bu3 chong1",
+            "概括|gai4 kuo4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l06-s01",
+                "h5-l06-s10",
+                "h5-l06-s16",
+                "h5-l06-s18",
+                "h5-l06-s24",
+                "h5-l06-s30",
+                "h5-l07-s03",
+                "h5-l07-s08"
+              ]
+            },
+            {
+              "review": [
+                "h5-l07-s10",
+                "h5-l07-s16",
+                "h5-l07-s23",
+                "h5-l07-s25",
+                "h5-l07-s30",
+                "h5-l08-s03",
+                "h5-l08-s10",
+                "h5-l08-s16"
+              ]
+            },
+            {
+              "review": [
+                "h5-l08-s17",
+                "h5-l08-s24",
+                "h5-l08-s31",
+                "h5-l09-s02",
+                "h5-l09-s11",
+                "h5-l09-s16",
+                "h5-l09-s18",
+                "h5-l09-s25"
+              ]
+            },
+            {
+              "review": [
+                "h5-l09-s34",
+                "h5-l10-s02",
+                "h5-l10-s09",
+                "h5-l10-s16",
+                "h5-l10-s22",
+                "h5-l10-s25",
+                "h5-l10-s30"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-u02-zeichen",
+          "after": "h5-l08"
+        }
+      ]
     }
   ]
 }

@@ -60,6 +60,83 @@
         "往|wang3",
         "返回|fan3 hui2"
       ]
+    },
+    "学分|xue2 fen1": {
+      "wrong": [
+        "学期|xue2 qi1",
+        "分钟|fen1 zhong1",
+        "学费|xue2 fei4"
+      ]
+    },
+    "学年|xue2 nian2": {
+      "wrong": [
+        "学期|xue2 qi1",
+        "今年|jin1 nian2",
+        "年轻|nian2 qing1"
+      ]
+    },
+    "数据|shu4 ju4": {
+      "wrong": [
+        "数学|shu4 xue2",
+        "根据|gen1 ju4",
+        "成绩|cheng2 ji4"
+      ]
+    },
+    "观点|guan1 dian3": {
+      "wrong": [
+        "参观|can1 guan1",
+        "特点|te4 dian3",
+        "观众|guan1 zhong4"
+      ]
+    },
+    "标题|biao1 ti2": {
+      "wrong": [
+        "目标|mu4 biao1",
+        "问题|wen4 ti2",
+        "标准|biao1 zhun3"
+      ]
+    },
+    "半夜|ban4 ye4": {
+      "wrong": [
+        "半天|ban4 tian1",
+        "一半|yi2 ban4",
+        "早上|zao3 shang5"
+      ]
+    },
+    "计算机|ji4 suan4 ji1": {
+      "wrong": [
+        "计划|ji4 hua4",
+        "打算|da3 suan4",
+        "机场|ji1 chang3"
+      ]
+    },
+    "键盘|jian4 pan2": {
+      "wrong": [
+        "关键|guan1 jian4",
+        "盘子|pan2 zi5",
+        "屏幕|ping2 mu4"
+      ]
+    },
+    "难度|nan2 du4": {
+      "wrong": [
+        "难过|nan2 guo4",
+        "温度|wen1 du4",
+        "速度|su4 du4"
+      ]
+    },
+    "打断|da3 duan4": {
+      "wrong": [
+        "打开|da3 kai1",
+        "判断|pan4 duan4",
+        "打扫|da3 sao3"
+      ]
+    },
+    "提交|ti2 jiao1": {
+      "wrong": [
+        "提高|ti2 gao1",
+        "交通|jiao1 tong1",
+        "提醒|ti2 xing3"
+      ]
     }
   }
 }

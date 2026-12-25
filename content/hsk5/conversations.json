@@ -1190,6 +1190,994 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-cv02",
+      "title": "Erst die Frage",
+      "scene": "Lena bringt Frau Gao ihre Daten und viele Tabellen in die Sprechstunde.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "gao": {
+          "name": "高老师",
+          "de": "Frau Gao",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv02-01",
+          "who": "gao",
+          "zh": "丽娜，请进。你的论文准备得怎么样了？",
+          "words": [
+            "丽娜|li4 na4",
+            "请|qing3",
+            "进|jin4",
+            "你|ni3",
+            "的|de5",
+            "论文|lun4 wen2",
+            "准备|zhun3 bei4",
+            "得|de5",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , qing3/jin4 . ni3/de5/lun4 wen2/zhun3 bei4/de5/zen3 me5 yang4/le5 ?",
+          "de": "Komm herein, Lena. Wie weit bist du mit deiner Hausarbeit?",
+          "lit": "Lena, bitte herein. Wie ist deine Abhandlung vorbereitet?"
+        },
+        {
+          "id": "h5-cv02-02",
+          "who": "lena",
+          "zh": "高老师好！我把调查的数据都带来了，一共两百份。",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "好|hao3",
+            "我|wo3",
+            "把|ba3",
+            "调查|diao4 cha2",
+            "的|de5",
+            "数据|shu4 ju4",
+            "都|dou1",
+            "带|dai4",
+            "来|lai2",
+            "了|le5",
+            "一共|yi2 gong4",
+            "两|liang3",
+            "百|bai3",
+            "份|fen4"
+          ],
+          "spoken": "gao1/lao3 shi1/hao3 ! wo2/ba3/diao4 cha2/de5/shu4 ju4/dou1/dai4/lai2/le5 , yi2 gong4/liang2/bai3/fen4 .",
+          "de": "Guten Tag, Frau Gao! Ich habe alle Umfragedaten mitgebracht, zweihundert insgesamt.",
+          "lit": "Lehrerin Gao, guten Tag! Ich habe die Daten der Umfrage alle mitgebracht, insgesamt zweihundert Stück.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "高老师好！我的论文已经写完了。",
+                "words": [
+                  "高|gao1",
+                  "老师|lao3 shi1",
+                  "好|hao3",
+                  "我|wo3",
+                  "的|de5",
+                  "论文|lun4 wen2",
+                  "已经|yi3 jing1",
+                  "写|xie3",
+                  "完|wan2",
+                  "了|le5"
+                ],
+                "spoken": "gao1/lao3 shi1/hao3 ! wo3/de5/lun4 wen2/yi3 jing1/xie3/wan2/le5 .",
+                "de": "Guten Tag, Frau Gao! Meine Hausarbeit ist schon fertig.",
+                "why": "Du hast erst die Daten, geschrieben ist noch nichts."
+              },
+              {
+                "zh": "高老师好！我还没有开始调查。",
+                "words": [
+                  "高|gao1",
+                  "老师|lao3 shi1",
+                  "好|hao3",
+                  "我|wo3",
+                  "还|hai2",
+                  "没有|mei2 you3",
+                  "开始|kai1 shi3",
+                  "调查|diao4 cha2"
+                ],
+                "spoken": "gao1/lao3 shi1/hao3 ! wo3/hai2/mei2 you3/kai1 shi3/diao4 cha2 .",
+                "de": "Guten Tag, Frau Gao! Mit der Umfrage habe ich noch nicht angefangen.",
+                "why": "Die Umfrage habt ihr schon im Herbst gemacht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv02-03",
+          "who": "gao",
+          "zh": "这么多！你都分析了吗？",
+          "words": [
+            "这么|zhe4 me5",
+            "多|duo1",
+            "你|ni3",
+            "都|dou1",
+            "分析|fen1 xi1",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "zhe4 me5/duo1 ! ni3/dou1/fen1 xi1/le5/ma5 ?",
+          "de": "So viele! Hast du alles ausgewertet?",
+          "lit": "So viele! Hast du alles analysiert?"
+        },
+        {
+          "id": "h5-cv02-04",
+          "who": "lena",
+          "zh": "分析了。这是我做的表格，一共二十张。",
+          "words": [
+            "分析|fen1 xi1",
+            "了|le5",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "做|zuo4",
+            "的|de5",
+            "表格|biao3 ge2",
+            "一共|yi2 gong4",
+            "二|er4",
+            "十|shi2",
+            "张|zhang1"
+          ],
+          "spoken": "fen1 xi1/le5 . zhe4/shi4/wo3/zuo4/de5/biao3 ge2 , yi2 gong4/er4/shi2/zhang1 .",
+          "de": "Ja. Das sind meine Tabellen, zwanzig Stück.",
+          "lit": "Analysiert. Das sind die Tabellen, die ich gemacht habe, insgesamt zwanzig.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没有，我不会用电脑。",
+                "words": [
+                  "没有|mei2 you3",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "用|yong4",
+                  "电脑|dian4 nao3"
+                ],
+                "spoken": "mei2 you3 , wo3/bu2/hui4/yong4/dian4 nao3 .",
+                "de": "Nein, ich kann nicht mit dem Computer umgehen.",
+                "why": "Du hast die Daten am Computer ausgewertet."
+              },
+              {
+                "zh": "分析了，可是我没带来。",
+                "words": [
+                  "分析|fen1 xi1",
+                  "了|le5",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "没|mei2",
+                  "带|dai4",
+                  "来|lai2"
+                ],
+                "spoken": "fen1 xi1/le5 , ke3 shi4/wo3/mei2/dai4/lai2 .",
+                "de": "Ja, aber ich habe sie nicht mitgebracht.",
+                "why": "Du hast die Tabellen dabei und willst sie zeigen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv02-05",
+          "who": "gao",
+          "zh": "二十张！从这些表格来看，你做了很多工作。",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "张|zhang1",
+            "从|cong2",
+            "这些|zhe4 xie1",
+            "表格|biao3 ge2",
+            "来|lai2",
+            "看|kan4",
+            "你|ni3",
+            "做|zuo4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "er4/shi2/zhang1 ! cong2/zhe4 xie1/biao3 ge2/lai2/kan4 , ni3/zuo4/le5/hen3/duo1/gong1 zuo4 .",
+          "de": "Zwanzig! Diesen Tabellen nach hast du eine Menge Arbeit hineingesteckt.",
+          "lit": "Zwanzig! Von diesen Tabellen aus gesehen hast du viel Arbeit gemacht."
+        },
+        {
+          "id": "h5-cv02-06",
+          "who": "gao",
+          "zh": "那我问你：你的论文想回答什么问题？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "问|wen4",
+            "你|ni3",
+            "你|ni3",
+            "的|de5",
+            "论文|lun4 wen2",
+            "想|xiang3",
+            "回答|hui2 da2",
+            "什么|shen2 me5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "na4/wo3/wen4/ni3 : ni3/de5/lun4 wen2/xiang3/hui2 da2/shen2 me5/wen4 ti2 ?",
+          "de": "Dann frage ich dich: Welche Frage soll deine Hausarbeit beantworten?",
+          "lit": "Dann frage ich dich: Welche Frage will deine Abhandlung beantworten?"
+        },
+        {
+          "id": "h5-cv02-07",
+          "who": "lena",
+          "zh": "我的问题是……大学生怎么学外语？",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "问题|wen4 ti2",
+            "是|shi4",
+            "大学生|da4 xue2 sheng1",
+            "怎么|zen3 me5",
+            "学|xue2",
+            "外语|wai4 yu3"
+          ],
+          "spoken": "wo3/de5/wen4 ti2/shi4/da4 xue2 sheng1/zen3 me5/xue2/wai4 yu3 ?",
+          "de": "Meine Frage ist … wie Studierende Fremdsprachen lernen?",
+          "lit": "Meine Frage ist … wie lernen Studenten Fremdsprachen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我的问题是：论文要写多少字？",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "问题|wen4 ti2",
+                  "是|shi4",
+                  "论文|lun4 wen2",
+                  "要|yao4",
+                  "写|xie3",
+                  "多少|duo1 shao5",
+                  "字|zi4"
+                ],
+                "spoken": "wo3/de5/wen4 ti2/shi4 : lun4 wen2/yao4/xie3/duo1 shao5/zi4 ?",
+                "de": "Meine Frage ist: Wie viele Zeichen muss die Hausarbeit haben?",
+                "why": "Frau Gao meint die Frage, die deine Arbeit beantwortet."
+              },
+              {
+                "zh": "我的问题是：您几点下课？",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "问题|wen4 ti2",
+                  "是|shi4",
+                  "您|nin2",
+                  "几|ji3",
+                  "点|dian3",
+                  "下课|xia4 ke4"
+                ],
+                "spoken": "wo3/de5/wen4 ti2/shi4 : nin2/ji2/dian3/xia4 ke4 ?",
+                "de": "Meine Frage ist: Wann ist Ihr Unterricht zu Ende?",
+                "why": "Es geht um deine Hausarbeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv02-08",
+          "who": "gao",
+          "zh": "这个题目太大了。两百个学生，每个人都不一样。你具体想知道什么？",
+          "words": [
+            "这个|zhe4 ge5",
+            "题目|ti2 mu4",
+            "太|tai4",
+            "大|da4",
+            "了|le5",
+            "两|liang3",
+            "百|bai3",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "都|dou1",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "你|ni3",
+            "具体|ju4 ti3",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "zhe4 ge5/ti2 mu4/tai4/da4/le5 . liang2/bai3/ge5/xue2 sheng1 , mei3/ge5/ren2/dou1/bu4/yi2 yang4 . ni3/ju4 ti2/xiang3/zhi1 dao4/shen2 me5 ?",
+          "de": "Das Thema ist zu groß. Zweihundert Studierende, jeder ist anders. Was genau willst du wissen?",
+          "lit": "Dieses Thema ist zu groß. Zweihundert Studenten, jeder Mensch ist nicht gleich. Was willst du konkret wissen?"
+        },
+        {
+          "id": "h5-cv02-09",
+          "who": "lena",
+          "zh": "具体的……我也不太清楚。我想先看看数据会告诉我什么。",
+          "words": [
+            "具体|ju4 ti3",
+            "的|de5",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "太|tai4",
+            "清楚|qing1 chu5",
+            "我|wo3",
+            "想|xiang3",
+            "先|xian1",
+            "看看|kan4 kan5",
+            "数据|shu4 ju4",
+            "会|hui4",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ju4 ti3/de5/wo2/ye3/bu2/tai4/qing1 chu5 . wo2/xiang3/xian1/kan4 kan5/shu4 ju4/hui4/gao4 su5/wo3/shen2 me5 .",
+          "de": "Genau … das weiß ich auch nicht so recht. Ich wollte erst sehen, was mir die Daten sagen.",
+          "lit": "Konkret … weiß ich auch nicht sehr klar. Ich will zuerst schauen, was die Daten mir sagen werden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "具体的我早已想好了，可是不想告诉您。",
+                "words": [
+                  "具体|ju4 ti3",
+                  "的|de5",
+                  "我|wo3",
+                  "早已|zao3 yi3",
+                  "想|xiang3",
+                  "好|hao3",
+                  "了|le5",
+                  "可是|ke3 shi4",
+                  "不|bu4",
+                  "想|xiang3",
+                  "告诉|gao4 su5",
+                  "您|nin2"
+                ],
+                "spoken": "ju4 ti3/de5/wo2/zao2 yi2/xiang2/hao3/le5 , ke3 shi4/bu4/xiang3/gao4 su5/nin2 .",
+                "de": "Genau weiß ich es längst, aber ich will es Ihnen nicht sagen.",
+                "why": "Du hast noch keine Frage, und Frau Gao will dir helfen."
+              },
+              {
+                "zh": "我想知道您的观点。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "知道|zhi1 dao4",
+                  "您|nin2",
+                  "的|de5",
+                  "观点|guan1 dian3"
+                ],
+                "spoken": "wo2/xiang3/zhi1 dao4/nin2/de5/guan1 dian3 .",
+                "de": "Ich möchte Ihren Standpunkt wissen.",
+                "why": "Frau Gao fragt nach deiner Frage, nicht du nach ihrer."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv02-10",
+          "who": "gao",
+          "zh": "数据不会自己说话。先要有问题，再去找答案。",
+          "words": [
+            "数据|shu4 ju4",
+            "不|bu4",
+            "会|hui4",
+            "自己|zi4 ji3",
+            "说话|shuo1 hua4",
+            "先|xian1",
+            "要|yao4",
+            "有|you3",
+            "问题|wen4 ti2",
+            "再|zai4",
+            "去|qu4",
+            "找|zhao3",
+            "答案|da2 an4"
+          ],
+          "spoken": "shu4 ju4/bu2/hui4/zi4 ji3/shuo1 hua4 . xian1/yao4/you3/wen4 ti2 , zai4/qu4/zhao3/da2 an4 .",
+          "de": "Daten sprechen nicht von selbst. Zuerst braucht man eine Frage, dann sucht man die Antwort.",
+          "lit": "Daten können nicht selbst sprechen. Zuerst muss man eine Frage haben, dann geht man die Antwort suchen."
+        },
+        {
+          "id": "h5-cv02-11",
+          "who": "gao",
+          "zh": "你看这些数据的时候，什么让你最奇怪？",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "这些|zhe4 xie1",
+            "数据|shu4 ju4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "什么|shen2 me5",
+            "让|rang4",
+            "你|ni3",
+            "最|zui4",
+            "奇怪|qi2 guai4"
+          ],
+          "spoken": "ni3/kan4/zhe4 xie1/shu4 ju4/de5/shi2 hou5 , shen2 me5/rang4/ni3/zui4/qi2 guai4 ?",
+          "de": "Was hat dich beim Ansehen der Daten am meisten überrascht?",
+          "lit": "Als du diese Daten angesehen hast, was hat dich am meisten gewundert?"
+        },
+        {
+          "id": "h5-cv02-12",
+          "who": "lena",
+          "zh": "和朋友一起学的人，说外语的时间多了一倍。",
+          "words": [
+            "和|he2",
+            "朋友|peng2 you5",
+            "一起|yi4 qi3",
+            "学|xue2",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "外语|wai4 yu3",
+            "的|de5",
+            "时间|shi2 jian1",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "倍|bei4"
+          ],
+          "spoken": "he2/peng2 you5/yi4 qi3/xue2/de5/ren2 , shuo1/wai4 yu3/de5/shi2 jian1/duo1/le5/yi2/bei4 .",
+          "de": "Die, die mit Freunden lernen, sprechen doppelt so lange in der Fremdsprache.",
+          "lit": "Bei den Leuten, die mit Freunden zusammen lernen, ist die Zeit, Fremdsprache zu sprechen, um das Doppelte mehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "大家每天都学三个小时。",
+                "words": [
+                  "大家|da4 jia1",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "学|xue2",
+                  "三|san1",
+                  "个|ge4",
+                  "小时|xiao3 shi2"
+                ],
+                "spoken": "da4 jia1/mei3/tian1/dou1/xue2/san1/ge5/xiao3 shi2 .",
+                "de": "Alle lernen jeden Tag drei Stunden.",
+                "why": "Viele lernen nur zwanzig Minuten am Tag."
+              },
+              {
+                "zh": "很多学生不喜欢喝咖啡。",
+                "words": [
+                  "很|hen3",
+                  "多|duo1",
+                  "学生|xue2 sheng1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "喝|he1",
+                  "咖啡|ka1 fei1"
+                ],
+                "spoken": "hen3/duo1/xue2 sheng1/bu4/xi3 huan5/he1/ka1 fei1 .",
+                "de": "Viele Studierende trinken nicht gern Kaffee.",
+                "why": "Danach habt ihr in der Umfrage nicht gefragt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv02-13",
+          "who": "gao",
+          "zh": "好！为什么会这样？",
+          "words": [
+            "好|hao3",
+            "为什么|wei4 shen2 me5",
+            "会|hui4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "hao3 ! wei4 shen2 me5/hui4/zhe4 yang4 ?",
+          "de": "Gut! Woran liegt das?",
+          "lit": "Gut! Warum ist es so?"
+        },
+        {
+          "id": "h5-cv02-14",
+          "who": "lena",
+          "zh": "我不知道……可能是因为跟朋友在一起，不怕说错？",
+          "words": [
+            "我|wo3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "可能|ke3 neng2",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "跟|gen1",
+            "朋友|peng2 you5",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "不|bu4",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4"
+          ],
+          "spoken": "wo3/bu4/zhi1 dao4/ke3 neng2/shi4/yin1 wei4/gen1/peng2 you5/zai4/yi4 qi3 , bu2/pa4/shuo1/cuo4 ?",
+          "de": "Ich weiß nicht … vielleicht, weil man bei Freunden keine Angst hat, Fehler zu machen?",
+          "lit": "Ich weiß nicht … vielleicht, weil man, wenn man mit Freunden zusammen ist, keine Angst hat, falsch zu sprechen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为他们的朋友都是老师。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "他们|ta1 men5",
+                  "的|de5",
+                  "朋友|peng2 you5",
+                  "都|dou1",
+                  "是|shi4",
+                  "老师|lao3 shi1"
+                ],
+                "spoken": "yin1 wei4/ta1 men5/de5/peng2 you5/dou1/shi4/lao3 shi1 .",
+                "de": "Weil ihre Freunde alle Lehrer sind.",
+                "why": "Die Freunde sind Studierende wie sie."
+              },
+              {
+                "zh": "因为他们都不用手机。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "他们|ta1 men5",
+                  "都|dou1",
+                  "不用|bu2 yong4",
+                  "手机|shou3 ji1"
+                ],
+                "spoken": "yin1 wei4/ta1 men5/dou1/bu2 yong4/shou3 ji1 .",
+                "de": "Weil sie alle kein Handy benutzen.",
+                "why": "Mit dem Handy hat das nichts zu tun."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv02-15",
+          "who": "gao",
+          "zh": "这就是你的问题：为什么和朋友一起学的人说得更多？",
+          "words": [
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "你|ni3",
+            "的|de5",
+            "问题|wen4 ti2",
+            "为什么|wei4 shen2 me5",
+            "和|he2",
+            "朋友|peng2 you5",
+            "一起|yi4 qi3",
+            "学|xue2",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "得|de5",
+            "更|geng4",
+            "多|duo1"
+          ],
+          "spoken": "zhe4/jiu4 shi4/ni3/de5/wen4 ti2 : wei4 shen2 me5/he2/peng2 you5/yi4 qi3/xue2/de5/ren2/shuo1/de5/geng4/duo1 ?",
+          "de": "Das ist deine Frage: Warum sprechen die, die mit Freunden lernen, mehr?",
+          "lit": "Das ist deine Frage: Warum sprechen die Leute, die mit Freunden zusammen lernen, mehr?"
+        },
+        {
+          "id": "h5-cv02-16",
+          "who": "gao",
+          "zh": "问题明确了，再回去看数据，你会发现很多表格都不需要。",
+          "words": [
+            "问题|wen4 ti2",
+            "明确|ming2 que4",
+            "了|le5",
+            "再|zai4",
+            "回去|hui2 qu4",
+            "看|kan4",
+            "数据|shu4 ju4",
+            "你|ni3",
+            "会|hui4",
+            "发现|fa1 xian4",
+            "很|hen3",
+            "多|duo1",
+            "表格|biao3 ge2",
+            "都|dou1",
+            "不|bu4",
+            "需要|xu1 yao4"
+          ],
+          "spoken": "wen4 ti2/ming2 que4/le5 , zai4/hui2 qu5/kan4/shu4 ju4 , ni3/hui4/fa1 xian4/hen3/duo1/biao3 ge2/dou1/bu4/xu1 yao4 .",
+          "de": "Wenn die Frage klar ist und du dir die Daten noch einmal ansiehst, merkst du, dass du viele Tabellen gar nicht brauchst.",
+          "lit": "Wenn die Frage klar ist, gehst du zurück und schaust die Daten an, du wirst entdecken, dass viele Tabellen alle nicht nötig sind."
+        },
+        {
+          "id": "h5-cv02-17",
+          "who": "lena",
+          "zh": "二十张表格，我做了一个星期呢。",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "张|zhang1",
+            "表格|biao3 ge2",
+            "我|wo3",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "呢|ne5"
+          ],
+          "spoken": "er4/shi2/zhang1/biao3 ge2 , wo3/zuo4/le5/yi2/ge5/xing1 qi1/ne5 .",
+          "de": "An den zwanzig Tabellen habe ich eine ganze Woche gesessen!",
+          "lit": "Die zwanzig Tabellen, ich habe eine Woche daran gemacht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好的，我把表格都给您。",
+                "words": [
+                  "好|hao3",
+                  "的|de5",
+                  "我|wo3",
+                  "把|ba3",
+                  "表格|biao3 ge2",
+                  "都|dou1",
+                  "给|gei3",
+                  "您|nin2"
+                ],
+                "spoken": "hao3/de5 , wo2/ba2/biao3 ge2/dou1/gei3/nin2 .",
+                "de": "Gut, dann gebe ich Ihnen alle Tabellen.",
+                "why": "Frau Gao will die Tabellen nicht haben, du sollst viele weglassen."
+              },
+              {
+                "zh": "那我再做二十张。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "再|zai4",
+                  "做|zuo4",
+                  "二|er4",
+                  "十|shi2",
+                  "张|zhang1"
+                ],
+                "spoken": "na4/wo3/zai4/zuo4/er4/shi2/zhang1 .",
+                "de": "Dann mache ich noch zwanzig.",
+                "why": "Frau Gao sagt, viele davon brauchst du nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv02-18",
+          "who": "gao",
+          "zh": "没关系。留下最好的三张，就够了。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "留下|liu2 xia5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "三|san1",
+            "张|zhang1",
+            "就|jiu4",
+            "够|gou4",
+            "了|le5"
+          ],
+          "spoken": "mei2 guan1 xi5 . liu2 xia5/zui4 hao3/de5/san1/zhang1 , jiu4/gou4/le5 .",
+          "de": "Macht nichts. Behalte die besten drei, das reicht.",
+          "lit": "Macht nichts. Lass die besten drei übrig, dann reicht es."
+        },
+        {
+          "id": "h5-cv02-19",
+          "who": "lena",
+          "zh": "三张！好吧。从这些数据来看，我是做表格做得最多的学生。",
+          "words": [
+            "三|san1",
+            "张|zhang1",
+            "好|hao3",
+            "吧|ba5",
+            "从|cong2",
+            "这些|zhe4 xie1",
+            "数据|shu4 ju4",
+            "来|lai2",
+            "看|kan4",
+            "我|wo3",
+            "是|shi4",
+            "做|zuo4",
+            "表格|biao3 ge2",
+            "做|zuo4",
+            "得|de5",
+            "最|zui4",
+            "多|duo1",
+            "的|de5",
+            "学生|xue2 sheng1"
+          ],
+          "spoken": "san1/zhang1 ! hao3/ba5 . cong2/zhe4 xie1/shu4 ju4/lai2/kan4 , wo3/shi4/zuo4/biao3 ge2/zuo4/de5/zui4/duo1/de5/xue2 sheng1 .",
+          "de": "Drei! Na gut. Diesen Daten nach bin ich die Studentin, die die meisten Tabellen macht.",
+          "lit": "Drei! Gut. Von diesen Daten aus gesehen bin ich die Studentin, die am meisten Tabellen macht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "三张？我一张也不要。",
+                "words": [
+                  "三|san1",
+                  "张|zhang1",
+                  "我|wo3",
+                  "一|yi1",
+                  "张|zhang1",
+                  "也|ye3",
+                  "不要|bu2 yao4"
+                ],
+                "spoken": "san1/zhang1 ? wo3/yi4/zhang1/ye3/bu2 yao4 .",
+                "de": "Drei? Ich will keine einzige.",
+                "why": "Frau Gao rät dir, die besten drei zu behalten."
+              },
+              {
+                "zh": "三张？那我不写论文了。",
+                "words": [
+                  "三|san1",
+                  "张|zhang1",
+                  "那|na4",
+                  "我|wo3",
+                  "不|bu4",
+                  "写|xie3",
+                  "论文|lun4 wen2",
+                  "了|le5"
+                ],
+                "spoken": "san1/zhang1 ? na4/wo3/bu4/xie3/lun4 wen2/le5 .",
+                "de": "Drei? Dann schreibe ich die Hausarbeit nicht.",
+                "why": "Du willst die Hausarbeit natürlich schreiben."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Umfragen hat Lena mitgebracht?",
+          "options": [
+            "zweihundert",
+            "zwanzig",
+            "drei"
+          ],
+          "answer": 0,
+          "at": "h5-cv02-02"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv02-04",
+          "gap": 7,
+          "wrong": [
+            "论文|lun4 wen2",
+            "试卷|shi4 juan4"
+          ]
+        },
+        {
+          "q": "Was will Frau Gao von Lena wissen?",
+          "options": [
+            "welche Frage ihre Hausarbeit beantworten soll",
+            "wie viele Zeichen sie schon geschrieben hat",
+            "wann sie die Arbeit abgibt"
+          ],
+          "answer": 0,
+          "at": "h5-cv02-06"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv02-08",
+          "q": {
+            "id": "h5-cv02-q1",
+            "zh": "高老师觉得丽娜的题目怎么样？",
+            "words": [
+              "高|gao1",
+              "老师|lao3 shi1",
+              "觉得|jue2 de5",
+              "丽娜|li4 na4",
+              "的|de5",
+              "题目|ti2 mu4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "gao1/lao3 shi1/jue2 de5/li4 na4/de5/ti2 mu4/zen3 me5 yang4 ?",
+            "de": "Was hält Frau Gao von Lenas Thema?"
+          },
+          "options": [
+            {
+              "id": "h5-cv02-q1a",
+              "zh": "太大了。",
+              "words": [
+                "太|tai4",
+                "大|da4",
+                "了|le5"
+              ],
+              "spoken": "tai4/da4/le5 .",
+              "de": "Es ist zu groß."
+            },
+            {
+              "id": "h5-cv02-q1b",
+              "zh": "太小了。",
+              "words": [
+                "太|tai4",
+                "小|xiao3",
+                "了|le5"
+              ],
+              "spoken": "tai4/xiao3/le5 .",
+              "de": "Es ist zu klein."
+            },
+            {
+              "id": "h5-cv02-q1c",
+              "zh": "很好。",
+              "words": [
+                "很|hen3",
+                "好|hao3"
+              ],
+              "spoken": "hen2/hao3 .",
+              "de": "Es ist sehr gut."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Lena an den Daten überrascht?",
+          "options": [
+            "Wer mit Freunden lernt, spricht doppelt so lange in der Fremdsprache.",
+            "Alle lernen jeden Tag drei Stunden.",
+            "Kaum jemand lernt mit dem Handy."
+          ],
+          "answer": 0,
+          "at": "h5-cv02-12",
+          "from": "h5-cv02-11"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv02-11",
+          "at": "h5-cv02-14",
+          "q": {
+            "id": "h5-cv02-q2",
+            "zh": "丽娜觉得，为什么和朋友一起学的人说得多？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "为什么|wei4 shen2 me5",
+              "和|he2",
+              "朋友|peng2 you5",
+              "一起|yi4 qi3",
+              "学|xue2",
+              "的|de5",
+              "人|ren2",
+              "说|shuo1",
+              "得|de5",
+              "多|duo1"
+            ],
+            "spoken": "li4 na4/jue2 de5 , wei4 shen2 me5/he2/peng2 you5/yi4 qi3/xue2/de5/ren2/shuo1/de5/duo1 ?",
+            "de": "Warum sprechen nach Lenas Vermutung die, die mit Freunden lernen, mehr?"
+          },
+          "options": [
+            {
+              "id": "h5-cv02-q2a",
+              "zh": "因为跟朋友在一起不怕说错。",
+              "words": [
+                "因为|yin1 wei4",
+                "跟|gen1",
+                "朋友|peng2 you5",
+                "在|zai4",
+                "一起|yi4 qi3",
+                "不|bu4",
+                "怕|pa4",
+                "说|shuo1",
+                "错|cuo4"
+              ],
+              "spoken": "yin1 wei4/gen1/peng2 you5/zai4/yi4 qi3/bu2/pa4/shuo1/cuo4 .",
+              "de": "Weil man bei Freunden keine Angst vor Fehlern hat."
+            },
+            {
+              "id": "h5-cv02-q2b",
+              "zh": "因为他们的朋友都是老师。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "的|de5",
+                "朋友|peng2 you5",
+                "都|dou1",
+                "是|shi4",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/de5/peng2 you5/dou1/shi4/lao3 shi1 .",
+              "de": "Weil ihre Freunde alle Lehrer sind."
+            },
+            {
+              "id": "h5-cv02-q2c",
+              "zh": "因为他们每天学三个小时。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "每|mei3",
+                "天|tian1",
+                "学|xue2",
+                "三|san1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/mei3/tian1/xue2/san1/ge5/xiao3 shi2 .",
+              "de": "Weil sie jeden Tag drei Stunden lernen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv02-03",
+            "h5-cv02-06",
+            "h5-cv02-10",
+            "h5-cv02-16"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv02-17"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv02-18",
+          "q": {
+            "id": "h5-cv02-q3",
+            "zh": "高老师让丽娜留下几张表格？",
+            "words": [
+              "高|gao1",
+              "老师|lao3 shi1",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "留下|liu2 xia5",
+              "几|ji3",
+              "张|zhang1",
+              "表格|biao3 ge2"
+            ],
+            "spoken": "gao1/lao3 shi1/rang4/li4 na4/liu2 xia5/ji3/zhang1/biao3 ge2 ?",
+            "de": "Wie viele Tabellen soll Lena behalten?"
+          },
+          "options": [
+            {
+              "id": "h5-cv02-q3a",
+              "zh": "三张。",
+              "words": [
+                "三|san1",
+                "张|zhang1"
+              ],
+              "spoken": "san1/zhang1 .",
+              "de": "Drei."
+            },
+            {
+              "id": "h5-cv02-q3b",
+              "zh": "二十张。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "张|zhang1"
+              ],
+              "spoken": "er4/shi2/zhang1 .",
+              "de": "Zwanzig."
+            },
+            {
+              "id": "h5-cv02-q3c",
+              "zh": "一张也不要。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "也|ye3",
+                "不要|bu2 yao4"
+              ],
+              "spoken": "yi4/zhang1/ye3/bu2 yao4 .",
+              "de": "Keine."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "数据|shu4 ju4",
+            "分析|fen1 xi1",
+            "明确|ming2 que4",
+            "具体|ju4 ti3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }
