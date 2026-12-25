@@ -326,6 +326,12 @@ export interface CourseSentences {
    * etwa 我 oder 你) zählen nicht, sonst wäre alles verwandt.
    */
   together: (a: string, b: string) => boolean
+  /** Wörter (Zeichen), mit denen `a` im Kurs in einem Satz vorkommt, wie bei together; leer, wenn `a` sehr häufig ist */
+  partners: (a: string) => ReadonlySet<string>
+  /** Sätze (IDs), die mindestens ein Inhaltswort mit `s` teilen (sharedWords > 0), `s` selbst eingeschlossen */
+  sharing: (s: Pick<Sentence, 'words'>) => ReadonlySet<string>
+  /** Abwandlungen (IDs) des Satzes `root` (Sentence.of) */
+  variants: (root: string) => ReadonlySet<string>
 }
 
 /** Anteil der Sätze, ab dem ein Wort als sehr häufig gilt */
@@ -336,9 +342,21 @@ export function sentenceIndex(sentences: Iterable<Sentence>): CourseSentences {
   const index = new Map<string, Sentence[]>()
   const pairs = new Map<string, Set<string>>()
   const count = new Map<string, number>()
+  const byContent = new Map<string, string[]>()
+  const family = new Map<string, Set<string>>()
   let total = 0
   for (const s of sentences) {
     total++
+    for (const w of new Set(contentHanzi(s))) {
+      const list = byContent.get(w)
+      if (list) list.push(s.id)
+      else byContent.set(w, [s.id])
+    }
+    if (s.of) {
+      const set = family.get(s.of)
+      if (set) set.add(s.id)
+      else family.set(s.of, new Set([s.id]))
+    }
     for (const ch of new Set(plainHanzi([s.zh, ...(s.alt ?? [])].join('')))) {
       const list = index.get(ch)
       if (list) list.push(s)
@@ -353,9 +371,19 @@ export function sentenceIndex(sentences: Iterable<Sentence>): CourseSentences {
     }
   }
   const common = (w: string) => (count.get(w) ?? 0) > total * COMMON
+  const none: ReadonlySet<string> = new Set()
+  const partnerCache = new Map<string, ReadonlySet<string>>()
   return {
     withChar: (ch) => index.get(ch) ?? [],
     together: (a, b) => !common(a) && !common(b) && !!pairs.get(a)?.has(b),
+    partners: (a) => {
+      let set = partnerCache.get(a)
+      // ohne sehr häufige Partner, wie together
+      if (!set) partnerCache.set(a, (set = common(a) ? none : new Set([...(pairs.get(a) ?? [])].filter((b) => !common(b)))))
+      return set
+    },
+    sharing: (s) => new Set(contentHanzi(s).flatMap((w) => byContent.get(w) ?? [])),
+    variants: (root) => family.get(root) ?? none,
   }
 }
 
@@ -441,7 +469,9 @@ export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, w
   const n = Math.min(want, Math.max(1, MAX_TILES - pieces.length))
   const tiles = pieces.map((k) => word(k)?.s ?? '')
   const course = opts.course
-  const related = (w: Word) => !!course && inSentence.some((x) => !NO_DISTRACTOR.has(x.s) && course.together(x.s, w.s))
+  // kommt im Kurs mit einem Wort des Satzes zusammen vor (together); die Partner einmal je Wort statt je Kandidat
+  const partners = course ? inSentence.filter((x) => !NO_DISTRACTOR.has(x.s)).map((x) => course.partners(x.s)) : []
+  const related = (w: Word) => partners.some((set) => set.has(w.s))
   const candidates = pool.filter((k) => !s.words.includes(k) && !pieces.includes(k))
   const near = candidates.filter((k) => {
     const w = word(k)
@@ -537,7 +567,8 @@ export function sharedWords(a: Pick<Sentence, 'words'>, b: Pick<Sentence, 'words
  * in Klammern unterscheiden („Guten Tag! (höflich)“ und „Guten Tag! (zur Lehrkraft)“), gelten als gleich: Beim Hören
  * ließe sich zwischen ihnen nur raten. Kein Ablenker darf dasselbe sagen können wie der Satz (mightMeanSame). Beim
  * Hören (`heard`) auch keiner, der genau so klingt (soundsAlike): 他是中国人 und 她是中国人 sind beide „tā shì
- * Zhōngguórén“, zwischen „Er ist Chinese.“ und „Sie ist Chinesin.“ ließe sich nur raten.
+ * Zhōngguórén“, zwischen „Er ist Chinese.“ und „Sie ist Chinesin.“ ließe sich nur raten. `course`: Sätze des Kurses,
+ * aus denen `sentence` liest (nur schneller, gleiches Ergebnis).
  */
 export function translationOptions(
   target: Sentence,
@@ -546,12 +577,24 @@ export function translationOptions(
   n: number,
   rng: Rng,
   heard = false,
+  course?: CourseSentences,
 ): string[] {
   const seen = new Set([coreDe(target.de)])
   const out: string[] = []
-  const candidates = pool.filter((id) => id !== target.id)
+  // Reihenfolge: die ersten headSize des Vorrats gemischt, dann der Rest wie er steht. Der Rest wird nur durchlaufen,
+  // nicht kopiert: Der Vorrat umfasst bald alle Sätze des Kurses, gebraucht werden aber nur wenige.
   const headSize = Math.max(8, n * 3)
-  const order = [...shuffle(candidates.slice(0, headSize), rng), ...candidates.slice(headSize)]
+  const head: string[] = []
+  let restFrom = 0
+  while (restFrom < pool.length && head.length < headSize) {
+    const id = pool[restFrom++]
+    if (id !== target.id) head.push(id)
+  }
+  const mixed = shuffle(head, rng)
+  const each = (visit: (id: string) => boolean | void) => {
+    for (const id of mixed) if (visit(id) === false) return
+    for (let i = restFrom; i < pool.length; i++) if (pool[i] !== target.id && visit(pool[i]) === false) return
+  }
   const take = (id: string): boolean => {
     const s = sentence(id)
     if (!s || out.includes(id)) return false
@@ -561,20 +604,23 @@ export function translationOptions(
     out.push(id)
     return true
   }
-  const near = order
-    .map((id) => {
-      const s = sentence(id)
-      return { id, shared: s ? Math.min(2, sharedWords(target, s)) : 0 }
-    })
-    .filter((x) => x.shared > 0)
-    .sort((p, q) => q.shared - p.shared)
+  // Sätze ohne gemeinsames Wort gleich aussortieren (course.sharing), statt jeden einzeln zu vergleichen
+  const sharing = course?.sharing(target)
+  const near: { id: string; shared: number }[] = []
+  each((id) => {
+    if (sharing && !sharing.has(id)) return
+    const s = sentence(id)
+    const shared = s ? Math.min(2, sharedWords(target, s)) : 0
+    if (shared > 0) near.push({ id, shared })
+  })
+  near.sort((p, q) => q.shared - p.shared)
   for (const { id } of near) {
     if (out.length >= Math.max(1, n - 2)) break
     take(id)
   }
-  for (const id of order) {
-    if (out.length >= n - 1) break
+  each((id) => {
+    if (out.length >= n - 1) return false
     take(id)
-  }
+  })
   return shuffle([target.id, ...out], rng)
 }
