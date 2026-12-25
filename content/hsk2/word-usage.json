@@ -2,7 +2,7 @@
   "level": 2,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-12"
+    "date": "2026-12-25"
   },
   "usage": {
     "正|zheng4": "Vor dem Verb „gerade“; betont den Moment und hat meist 呢 am Ende: 我正写汉字呢。 Ohne Betonung reicht 在.",
@@ -1172,5 +1172,22 @@
     "你能来帮忙吗？": "Kannst du kommen und helfen?",
     "我七点起床。": "Ich stehe um sieben auf.",
     "大家都站起来了。": "Alle sind aufgestanden."
+  },
+  "senses": {
+    "着|zhe5": [
+      {"de": "ein Zustand bleibt (开着)", "grammar": "h2-g53"},
+      {"de": "dort ist etwas (画着)", "grammar": "h2-g54"},
+      {"de": "dabei, während (笑着说)", "grammar": "h2-g55"}
+    ],
+    "就|jiu4": [
+      {"de": "genau, gleich (就在旁边)", "grammar": "h2-g02"},
+      {"de": "sobald (一 … 就)", "grammar": "h2-g58"},
+      {"de": "schon (früher als gedacht)", "grammar": "h3-g27"},
+      {"de": "dann (如果 … 就)", "grammar": "h3-g33"}
+    ],
+    "跟|gen1": [
+      {"de": "mit jemandem", "grammar": "h2-g24"},
+      {"de": "genauso wie (跟 … 一样)", "grammar": "h3-g60"}
+    ]
   }
 }

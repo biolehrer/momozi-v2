@@ -1,6 +1,6 @@
 {
   "level": 1,
-  "reviewed": {"by": "Claude", "date": "2026-12-12"},
+  "reviewed": {"by": "Claude", "date": "2026-12-25"},
   "usage": {
     "谢谢|xie4 xie5": "„Danke“. Wem man dankt, steht dahinter: 谢谢你, 谢谢老师.",
     "再见|zai4 jian4": "„Auf Wiedersehen, tschüss“: passt zu allen, auch locker unter Freunden.",
@@ -698,5 +698,82 @@
     "我觉得这个菜很好吃。": "Ich finde dieses Gericht lecker.",
     "我喜欢喝茶。": "Ich trinke gern Tee.",
     "他爱吃饺子。": "Er isst wahnsinnig gern Jiaozi."
+  },
+  "senses": {
+    "在|zai4": [
+      {"de": "ist an einem Ort", "grammar": "h1-g25"},
+      {"de": "Ort, an dem man etwas tut", "grammar": "h1-g28"},
+      {"de": "gerade dabei sein", "grammar": "h1-g70"},
+      {"de": "nach dem Verb: wohin (放在)", "grammar": "h3-g04"}
+    ],
+    "呢|ne5": [
+      {"de": "Gegenfrage: „Und du?“", "grammar": "h1-g11"},
+      {"de": "„Wo ist …?“", "grammar": "h1-g27"},
+      {"de": "gerade dabei sein", "grammar": "h1-g70"},
+      {"de": "noch nicht (还没 … 呢)", "grammar": "h2-g34"}
+    ],
+    "了|le5": [
+      {"de": "nach dem Verb: Es ist geschehen", "grammar": "h1-g67"},
+      {"de": "am Satzende: Jetzt ist es so", "grammar": "h1-g66"},
+      {"de": "schon (已经 … 了)", "grammar": "h2-g34", "sentences": ["h2-l15-s07", "h2-l15-s10", "h2-l15-s11", "h2-l15-s17"]},
+      {"de": "gleich ist es so weit (快要 … 了)", "grammar": "h2-g40"}
+    ],
+    "吧|ba5": [
+      {"de": "Vorschlag oder Aufforderung", "grammar": "h1-g73"},
+      {"de": "Vermutung: …, oder?", "grammar": "h2-g35"},
+      {"de": "lieber doch (还是 … 吧)", "grammar": "h2-g37"}
+    ],
+    "的|de5": [
+      {"de": "wem etwas gehört (我的)", "grammar": "h1-g12"},
+      {"de": "ohne Nomen danach (红色的)", "grammar": "h2-g10", "sentences": ["h2-l05-s08", "h2-l05-s10", "h2-l05-s11", "h2-l05-s12", "h2-l05-s16", "h2-l05-s18", "h2-l05-s30"]},
+      {"de": "beschreibt ein Nomen (打球的人)", "grammar": "h2-g63"},
+      {"de": "是 … 的: wann, wo, wie", "grammar": "h2-g59"}
+    ],
+    "还|hai2": [
+      {"de": "außerdem, dazu noch", "grammar": "h1-g42"},
+      {"de": "noch nicht (还没)", "grammar": "h2-g34"},
+      {"de": "noch …er (im Vergleich)", "grammar": "h3-g48"}
+    ],
+    "都|dou1": [
+      {"de": "alle, beide", "grammar": "h1-g09"},
+      {"de": "schon (都 … 了)", "grammar": "h2-g41"},
+      {"de": "wer auch immer (谁都)", "grammar": "h3-g45"}
+    ],
+    "也|ye3": [
+      {"de": "auch", "grammar": "h1-g09"},
+      {"de": "überhaupt nicht (一点儿也不)", "grammar": "h3-g51"},
+      {"de": "selbst wenn (即使 … 也)", "grammar": "h4-g485"}
+    ],
+    "给|gei3": [
+      {"de": "geben", "grammar": "h1-g76"},
+      {"de": "für jemanden (给我打电话)", "grammar": "h2-g08"},
+      {"de": "an jemanden (送给)", "grammar": "h2-g17"}
+    ],
+    "和|he2": [
+      {"de": "und (zwischen Nomen)", "grammar": "h1-g21"},
+      {"de": "mit jemandem", "grammar": "h1-g78"}
+    ],
+    "有|you3": [
+      {"de": "haben", "grammar": "h1-g18"},
+      {"de": "es gibt", "grammar": "h1-g33"}
+    ],
+    "再|zai4": [
+      {"de": "noch einmal", "grammar": "h1-g75"},
+      {"de": "erst …, dann (做完再走)", "grammar": "h2-g46"}
+    ],
+    "要|yao4": [
+      {"de": "wollen, möchten", "grammar": "h1-g37"},
+      {"de": "gleich (要 … 了)", "grammar": "h2-g40"}
+    ],
+    "多|duo1": [
+      {"de": "wie (多大)", "grammar": "h1-g17"},
+      {"de": "viel …er (贵多了)", "grammar": "h2-g15"},
+      {"de": "mehr als (二十多)", "grammar": "h2-g49", "sentences": ["h2-l21-s08", "h2-l21-s09", "h2-l21-s10", "h2-l21-s15", "h2-l21-s17", "h2-l22-s18", "h2-l24-s23"]}
+    ],
+    "对|dui4": [
+      {"de": "richtig, genau", "grammar": "h1-g77", "sentences": ["h1-l42-s01", "h1-l42-s02", "h1-l42-s03"]},
+      {"de": "zu jemandem (对我很好)", "grammar": "h1-g77", "sentences": ["h1-l42-s04", "h1-l42-s05"]},
+      {"de": "für (对我来说)", "grammar": "h3-g82"}
+    ]
   }
 }

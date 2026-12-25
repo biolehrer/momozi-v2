@@ -3,7 +3,8 @@
   // Übung, bewertet nichts), Aussprache, Bedeutungen, zu einem eigenen Deck hinzufügen, markieren oder ausblenden und der
   // Lernstand je Abfrageart. Geöffnet aus der Wortsuche (dann mit ?ziel=Deck), aus „Wörter hinzufügen“ eines Decks
   // (?deck=…&from=auswahl), aus einem Deck (?deck=…) oder von der Seite eines Bausteins (?baustein=…). Wörter aus dem Wörterbuch bringen sich selbst mit (?w=…).
-  // Unter „Gebrauch“ steht, wie man das Wort sagt, und „Nicht verwechseln“ mit Wörtern gleicher deutscher Bedeutung.
+  // Unter „Gebrauch“ steht, wie man das Wort sagt, Beispielsätze aus den Lektionen (bei Wörtern mit mehreren Funktionen
+  // je Bedeutung, mit „Regel ›“; lib/word-examples.ts) und „Nicht verwechseln“ mit Wörtern gleicher deutscher Bedeutung.
   // Ab HSK 2 nennt „Bausteine“ die schon erreichten Bausteine in seinen Zeichen; ein Tipp öffnet die Seite des Bausteins.
   import { onMount } from 'svelte'
   import Hanzi from '../../components/Hanzi.svelte'
@@ -16,6 +17,9 @@
   import WordSpeak from '../../components/zeichen/WordSpeak.svelte'
   import WritingPad from '../../components/zeichen/WritingPad.svelte'
   import UsageNotes from '../../components/UsageNotes.svelte'
+  import WordExamples from '../../components/WordExamples.svelte'
+  import { courseExamples } from '../../lib/examples.svelte'
+  import { PAGE, wordExamples } from '../../lib/word-examples'
   import { course } from '../../lib/course.svelte'
   import { alsoPinyin } from '../../lib/pinyin/pinyin'
   import { otherReadings } from '../../lib/pinyin/tone-shift'
@@ -70,6 +74,11 @@
   const word = findWord()
   /** wie man das Wort gebraucht, und Wörter mit gleicher deutscher Bedeutung (lib/word-usage.ts) */
   const usage = word && course.data ? referenceView(wordKey(word), course.data.usage) : { own: [], confusable: [] }
+  /** Beispielsätze aus den Lektionen (lib/word-examples.ts) */
+  const examples = (() => {
+    const src = courseExamples()
+    return !!word && !!src && wordExamples(wordKey(word), src, PAGE).length > 0
+  })()
   /** erreichte Bausteine in den Zeichen des Worts (ab HSK 2), je einer führt auf seine Seite */
   const parts = $derived(word ? bausteineInWord(word.s, reachedBausteine()) : [])
   const reviewed = !!word && isReviewedWord(word)
@@ -244,9 +253,13 @@
       </ul>
     {/if}
 
-    {#if usage.own.length || usage.confusable.length}
+    {#if usage.own.length || usage.confusable.length || examples}
       <p class="section-title">Gebrauch</p>
-      <div class="card stack usage"><UsageNotes wordKey={wordKey(word)} view={usage} /></div>
+      <div class="card stack usage">
+        <UsageNotes wordKey={wordKey(word)} view={{ own: usage.own, confusable: [] }} />
+        <WordExamples wordKey={wordKey(word)} size="page" />
+        <UsageNotes wordKey={wordKey(word)} view={{ own: [], confusable: usage.confusable }} />
+      </div>
     {/if}
 
     {#if parts.length}

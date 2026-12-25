@@ -19,6 +19,7 @@ import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
 import { checkInfer } from './content/infer-rules.ts'
 import { checkUsageAcrossLevels, checkWordUsage } from './content/usage-rules.ts'
+import { checkWordSenses } from './content/sense-rules.ts'
 import { checkWordMeanings } from './content/meaning-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkParenPinyinIn } from './content/paren-pinyin-rules.ts'
@@ -341,6 +342,35 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f
     const names = new Set(extra.filter((w) => w.k === 'name').map((w) => wordKey(w)))
     const reader = zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences, (k) => extraKeys.has(k))
     return checkWordUsage(f, readJson(f), { words, names, path: buildPath(lessons), reader, today })
+  })
+
+// Bedeutungen eines Wortes mit Beispielsätzen (senses in word-usage.json; Auswahl: src/lib/word-examples.ts, Regeln:
+// scripts/content/sense-rules.ts), gegen die Lernsätze und Grammatikregeln aller Stufen
+for (const f of files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f)))
+  section(`Bedeutungen mit Beispielen ${f.split('/')[1].toUpperCase()}`, () => {
+    const all = (name: string) => files.filter((x) => new RegExp(`^content/hsk\\d+/${name}\\.json$`).test(x))
+    const words = courseWords()
+    const sentences = all('sentences').flatMap((x) => readJson<{ sentences?: Sentence[] }>(x).sentences ?? [])
+    const rules = new Map<string, string[]>()
+    for (const x of all('grammar')) for (const r of readJson<{ grammar?: { id: string; examples?: string[] }[] }>(x).grammar ?? []) rules.set(r.id, [...(r.examples ?? [])])
+    for (const x of all('grammar-practice'))
+      for (const e of readJson<{ practice?: { grammar: string; sentences: string[] }[] }>(x).practice ?? []) rules.get(e.grammar)?.push(...e.sentences)
+    const extra = files.includes(EXTRA) ? (readJson<{ words?: (Word & { k?: string })[] }>(EXTRA).words ?? []) : []
+    const extraKeys = new Set(extra.map((w) => wordKey(w)))
+    const readers = new Map<number, ReturnType<typeof zhReader>>()
+    const readerFor = (level: number) => {
+      let r = readers.get(level)
+      if (!r) readers.set(level, (r = zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences, (k) => extraKeys.has(k))))
+      return r
+    }
+    const first = new Map<string, number>()
+    for (const x of files.filter((x) => /^public\/data\/words\/hsk\d+\.json$/.test(x))) {
+      const list = readJson<WordList>(x)
+      for (const w of list.words ?? []) if ((first.get(wordKey(w)) ?? Infinity) > list.level) first.set(wordKey(w), list.level)
+    }
+    const problems = checkWordSenses(f, readJson(f), { words, levelOf: (k) => first.get(k), sentences: new Map(sentences.map((s) => [s.id, s])), rules, readerFor })
+    const n = Object.keys(readJson<{ senses?: object }>(f).senses ?? {}).length
+    return { summary: `${n} Wörter mit Bedeutungen`, problems }
   })
 
 // Dieselben Dateien über alle Stufen: Gruppen-IDs und Gebrauchszeilen nur einmal (die App legt sie zusammen)
