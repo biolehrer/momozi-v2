@@ -73,7 +73,7 @@ describe('HSK 2', () => {
     expect(sceneOf(1, 2)).toBe('stadt-schnee')
     expect(sceneOf(8, 2)).toBe('pfirsich')
     // Stufen ohne eigene Bilder nehmen die von HSK 1
-    expect(sceneOf(3, 5)).toBe(sceneOf(3))
+    expect(sceneOf(3, 6)).toBe(sceneOf(3))
   })
 
   for (let unit = 1; unit <= 8; unit++) {
@@ -190,4 +190,36 @@ describe('HSK 4', () => {
     const pics = units.map((u) => JSON.stringify(rollLandscape(u, rollLayout(16, 330, u), 4)))
     expect(new Set(pics).size).toBe(units.length)
   })
+})
+
+describe('HSK 5', () => {
+  const units = Array.from({ length: 32 }, (_, i) => i + 1)
+
+  it('hat 32 eigene Themen, keins aus HSK 1 bis 4', () => {
+    const five = units.map((u) => sceneOf(u, 5))
+    expect(new Set(five).size).toBe(32)
+    const earlier = Array.from({ length: 20 }, (_, i) => i + 1).flatMap((u) => [1, 2, 3, 4].map((l) => sceneOf(u, l)))
+    for (const s of five) expect(earlier).not.toContain(s)
+    expect(sceneOf(1, 5)).toBe('bahnhof')
+    expect(sceneOf(16, 5)).toBe('flohmarkt')
+    expect(sceneOf(32, 5)).toBe('glocke')
+  })
+
+  for (const unit of units) {
+    it(`zeichnet Einheit ${unit} ohne kaputte Zahlen, auf Handy- und Tablethöhe`, () => {
+      for (const h of [260, 330, 520]) {
+        for (const n of [10, 16, 22]) {
+          const shapes = rollLandscape(unit, rollLayout(n, h, unit), 5)
+          expect(shapes.length).toBeGreaterThan(4)
+          for (const s of shapes) {
+            expect(s.d).toMatch(/^M/)
+            expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
+          }
+        }
+      }
+      const mini = miniLandscape(unit, 112, 44, 5)
+      expect(mini.length).toBeGreaterThan(2)
+      for (const s of mini) expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
+    })
+  }
 })
