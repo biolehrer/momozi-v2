@@ -1111,6 +1111,10 @@
               </li>
             {/if}
             <li>Unterbrichst du, beginnt eine Höraufgabe von vorn und die Uhr hält an.</li>
+            <li>
+              Die Grenze zum Bestehen liegt bewusst höher als in der echten Prüfung, wo bisher 60 Prozent der Punkte reichten. Wer
+              hier besteht, hat dort Luft.
+            </li>
           </ul>
         </details>
         {#if !audioOk}

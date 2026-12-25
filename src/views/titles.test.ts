@@ -13,6 +13,13 @@ describe('Seitentitel', () => {
   })
 
   it.each(views)('%s setzt einen eigenen Titel', (view) => {
-    expect(sources[view]).toMatch(/<svelte:head>\s*<title>[^<]*Momozì 2<\/title>/)
+    expect(sources[view]).toMatch(/<svelte:head>\s*(\{#if !preview\}\s*)?<title>[^<]*Momozì 2<\/title>/)
+  })
+
+  // Die Menüleiste baut Üben und Optionen vorab unsichtbar auf (TabBar `previews`). Setzten sie dabei ihren Titel,
+  // hieße der Tab nach dem Start „Optionen“, obwohl „Lernen“ offen ist.
+  it.each(['./PracticeHub.svelte', './Settings.svelte'])('%s setzt als Abbild keinen Titel', (view) => {
+    expect(sources[view]).toMatch(/<svelte:head>\{#if !preview\}<title>/)
+    expect(sources[view]).toMatch(/const preview = inPreview\(\)/)
   })
 })

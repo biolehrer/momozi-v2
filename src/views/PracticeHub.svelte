@@ -146,7 +146,8 @@
   </button>
 {/snippet}
 
-<svelte:head><title>Üben – Momozì 2</title></svelte:head>
+<!-- als Abbild für die Menüleiste (lib/preview.ts) keinen Titel setzen, sonst bliebe „Üben“ im Tab stehen -->
+<svelte:head>{#if !preview}<title>Üben – Momozì 2</title>{/if}</svelte:head>
 
 <Header title="Üben" />
 

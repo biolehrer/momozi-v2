@@ -373,6 +373,27 @@ export function liquid(
     if (raf) return
     last = performance.now()
     raf = requestAnimationFrame(frame)
+    clearTimeout(guard)
+    guard = setTimeout(stall, STALL_MS)
+  }
+  /**
+   * Kommt so lange kein Bild (Stromsparen, App im Hintergrund, gedrosselter Browser), steht der Tropfen sofort am Ziel:
+   * Die Anzeige darf nie auf dem alten Stand bleiben, während der neue schon gilt.
+   */
+  let guard: ReturnType<typeof setTimeout> | undefined
+  const stall = () => {
+    if (!raf || !has) return
+    cancelAnimationFrame(raf)
+    raf = 0
+    run.travel = 0
+    if (!run.target.held) run.target.lift = 0
+    run.b = { ...restAt(run.target), lift: run.target.lift }
+    bAt = performance.now()
+    if (played) {
+      played = null
+      ahead?.(null, 0)
+    }
+    draw(run.b)
   }
   /** ohne Finger unterwegs: den Weg vorausrechnen und, wenn der Browser ihn abspielt, nur noch ablesen */
   const plan = () => {
@@ -435,9 +456,13 @@ export function liquid(
       }
       if (raf) cancelAnimationFrame(raf)
       raf = 0
+      clearTimeout(guard)
     },
   }
 }
+
+/** so lange (ms) ohne Bild, dann springt eine Bewegung ans Ziel (`liquid`, Schriftgröße) */
+export const STALL_MS = 1000
 
 /** Lupe: so viel größer (Anteil) erscheint, was mitten unter dem angehobenen Tropfen liegt */
 export const LENS = 0.16

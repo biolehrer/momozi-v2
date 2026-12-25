@@ -152,7 +152,8 @@
   }
 </script>
 
-<svelte:head><title>Optionen – Momozì 2</title></svelte:head>
+<!-- als Abbild für die Menüleiste (lib/preview.ts) keinen Titel setzen, sonst bliebe „Optionen“ im Tab stehen -->
+<svelte:head>{#if !preview}<title>Optionen – Momozì 2</title>{/if}</svelte:head>
 
 <Header title="Optionen">
   {#snippet actions()}
