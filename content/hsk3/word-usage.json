@@ -2,7 +2,7 @@
   "level": 3,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-14"
+    "date": "2026-12-25"
   },
   "usage": {
     "方便|fang1 bian4": "Praktisch, gut gelegen: 小区离学校很近，很方便。 Bequem zum Sitzen oder Liegen heißt dagegen 舒服.",
@@ -2633,5 +2633,18 @@
     "这个节目很受欢迎。": "Dieser Programmpunkt ist sehr beliebt.",
     "我没生气，只是有点儿累。": "Ich bin nicht böse, nur ein bisschen müde.",
     "我几乎每天说汉语。": "Ich spreche fast jeden Tag Chinesisch."
+  },
+  "senses": {
+    "把|ba3": [
+      {"de": "wohin damit (放在)", "grammar": "h3-g04"},
+      {"de": "was mit dem Ding geschieht", "grammar": "h3-g10"},
+      {"de": "wem man es gibt (送给)", "grammar": "h3-g12"},
+      {"de": "Zählwort für Stühle, Schirme", "grammar": "h3-g17"}
+    ],
+    "才|cai2": [
+      {"de": "gerade erst", "grammar": "h3-g06", "sentences": ["h3-l03-s01", "h3-l03-s04", "h3-l05-s36"]},
+      {"de": "erst (später als gedacht)", "grammar": "h3-g27"},
+      {"de": "nur wenn (只有 … 才)", "grammar": "h3-g97"}
+    ]
   }
 }

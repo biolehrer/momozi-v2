@@ -1,8 +1,12 @@
 <script lang="ts">
   // Neues Wort kennenlernen: Wort, Pinyin, Bedeutung; je Zeichen Strichfolge ansehen und nachzeichnen. Die Aussprache
   // spielt beim Erscheinen und noch einmal, wenn das letzte Zeichen nachgezeichnet ist (replayWord). Hat das Wort einen
-  // Gebrauchshinweis oder Wörter mit gleicher deutscher Bedeutung (lib/word-usage.ts), öffnet „Gebrauch“ bzw. „Nicht
-  // verwechseln“ unter der Bedeutung ein Fenster damit; auf der Karte selbst ist dafür kein Platz neben dem Zeichenfeld.
+  // Gebrauchshinweis, Beispielsätze aus den Lektionen (lib/word-examples.ts) oder Wörter mit gleicher deutscher Bedeutung
+  // (lib/word-usage.ts), öffnet ein Knopf unter der Bedeutung ein kleines Fenster damit; er heißt nach dem, was drinsteht
+  // („Beispiele“, „Beispiele · Nicht verwechseln“, „Gebrauch“). Auf der Karte selbst ist dafür kein Platz neben dem
+  // Zeichenfeld. Unten im Fenster führt „Mehr auf der Wortseite“ zur Wortseite; die Runde ist gespeichert, „Zurück“ macht
+  // bei derselben Karte weiter. In einem Zeichen-Knoten des Lernpfads (`wordLink` aus) fehlt der Verweis: Diese Runde
+  // wird nicht gespeichert.
   // Führt eine Einheit mit dem gerade gezeigten Zeichen einen Baustein ein (lib/zeichen/bausteine.ts), steht er mit
   // Bedeutung und den schon bekannten Zeichen, die ihn teilen, über dem Zeichenfeld; `onchar` meldet das Zeichen, damit
   // Momo beim ersten Baustein erklären kann, was das ist. Trägt der Baustein nichts zur Bedeutung des Zeichens bei
@@ -24,13 +28,37 @@
   import Popup from '../Popup.svelte'
   import UsageNotes from '../UsageNotes.svelte'
   import UsageCue from '../UsageCue.svelte'
+  import WordExamples from '../WordExamples.svelte'
+  import { courseExamples } from '../../lib/examples.svelte'
+  import { go } from '../../lib/router.svelte'
+  import { WINDOW, wordExamples } from '../../lib/word-examples'
 
-  let { word, ondone, onchar }: { word: Word; ondone: () => void; onchar?: (ch: string) => void } = $props()
+  let {
+    word,
+    ondone,
+    onchar,
+    wordLink = true,
+  }: { word: Word; ondone: () => void; onchar?: (ch: string) => void; wordLink?: boolean } = $props()
 
   const chars = $derived([...word.s])
   const also = $derived(alsoMeanings(word))
   const usage = $derived(course.data ? referenceView(wordKey(word), course.data.usage) : { own: [], confusable: [] })
+  const examples = $derived.by(() => {
+    const src = courseExamples()
+    return src ? wordExamples(wordKey(word), src, WINDOW).length > 0 : false
+  })
+  /** Name des Knopfs nach dem, was im Fenster steht */
+  const usageLabel = $derived(
+    examples ? (usage.confusable.length ? 'Beispiele · Nicht verwechseln' : 'Beispiele') : usage.confusable.length ? 'Nicht verwechseln' : 'Gebrauch',
+  )
   let usageOpen = $state(false)
+
+  function toWordPage() {
+    // erst die Adresse, dann schließen: Die Runde ist gespeichert und macht nach „Zurück“ bei dieser Karte weiter
+    const to = `/zeichen/wort?k=${encodeURIComponent(wordKey(word))}`
+    usageOpen = false
+    go(to)
+  }
   let idx = $state(0)
   let traced = $state(false)
   let run = $state(0)
@@ -88,8 +116,8 @@
     </div>
     <UsageCue wordKey={wordKey(word)} />
     {#if also}<p class="also-line">{also}</p>{/if}
-    {#if usage.own.length || usage.confusable.length}
-      <button class="usage-btn" onclick={() => (usageOpen = true)}>{usage.confusable.length ? 'Nicht verwechseln' : 'Gebrauch'} ›</button>
+    {#if examples || usage.own.length || usage.confusable.length}
+      <button class="usage-btn" onclick={() => (usageOpen = true)}>{usageLabel} ›</button>
     {/if}
 
     {#if chars.length > 1}
@@ -130,7 +158,12 @@
 
 {#if usageOpen}
   <Popup title={word.s} sheet onclose={() => (usageOpen = false)}>
-    <div class="usage-pop"><UsageNotes wordKey={wordKey(word)} view={usage} /></div>
+    <div class="usage-pop">
+      <UsageNotes wordKey={wordKey(word)} view={{ own: usage.own, confusable: [] }} />
+      <WordExamples wordKey={wordKey(word)} />
+      <UsageNotes wordKey={wordKey(word)} view={{ own: [], confusable: usage.confusable }} />
+      {#if wordLink}<button class="to-page" onclick={toWordPage}>Mehr auf der Wortseite ›</button>{/if}
+    </div>
   </Popup>
 {/if}
 
@@ -165,6 +198,17 @@
     background: var(--surface-2);
     color: var(--ink);
     font-size: 1.05rem;
+  }
+  .to-page {
+    align-self: flex-start;
+    border: none;
+    background: none;
+    padding: 0;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--link);
+    cursor: pointer;
   }
   .usage-pop {
     display: flex;

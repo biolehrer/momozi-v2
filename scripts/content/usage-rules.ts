@@ -26,7 +26,8 @@ import { zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { partsOf } from '../../src/lib/content.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
-const FIELDS = new Set(['level', 'reviewed', 'usage', 'groups', 'distinct', 'examples'])
+/** `senses` prüft sense-rules.ts */
+const FIELDS = new Set(['level', 'reviewed', 'usage', 'groups', 'distinct', 'examples', 'senses'])
 const GROUP_FIELDS = new Set(['id', 'de', 'lines', 'tip', 'quiz'])
 const QUIZ_FIELDS = new Set(['text', 'answer', 'wrong'])
 const LINE_FIELDS = new Set(['words', 'text', 'later', 'cue'])

@@ -9,7 +9,8 @@
 // Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
 // Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
 // lib/recap.ts), nur mit Prüfvermerk. Für die Karte „Neues Wort“ der Gebrauch von Wörtern und Wortgruppen mit gleicher
-// deutscher Bedeutung (content/hskN/word-usage.json, lib/word-usage.ts), nur mit Prüfvermerk. Beim Kennenlernen eines
+// deutscher Bedeutung (content/hskN/word-usage.json, lib/word-usage.ts), nur mit Prüfvermerk; dort auch die Bedeutungen
+// von Wörtern mit mehreren Funktionen für ihre Beispielsätze (lib/word-examples.ts). Beim Kennenlernen eines
 // Zeichens seine Bausteine (content/hskN/bausteine.json, lib/zeichen/bausteine.ts), nur mit Prüfvermerk.
 import {
   allLinesVoiced,
@@ -64,6 +65,7 @@ import { wordKey, type Word, type WordListInfo } from './types'
 import { zhReader, type ZhReader } from './zh-text'
 import { WordsWithForms } from './word-forms'
 import { introOrder, usageIndex, type UsageIndex, type WordUsageFile } from './word-usage'
+import { sentenceOrder } from './word-examples'
 
 const modules = import.meta.glob('/content/**/*.json', { import: 'default' })
 // Nur im Entwicklungsserver mit `--mode teststufe`: dazu die kleine Teststufe HSK 3 (scripts/teststufe/), als läge sie
@@ -100,6 +102,8 @@ export interface Course extends CourseIndex {
   usage: UsageIndex
   /** Reihenfolge, in der der Pfad die Wörter vorstellt (introOrder): mit welchen Wörtern man ein neues verwechseln kann */
   wordOrder: ReadonlyMap<string, number>
+  /** Reihenfolge, in der der Pfad die Sätze einführt: welche Beispielsätze zu einem Wort zuerst kommen (lib/word-examples.ts) */
+  sentenceOrder: ReadonlyMap<string, number>
   /** Abschluss je Einheit (Unit.id): Zeichen und „Das kannst du jetzt“, nur geprüfte */
   recaps: ReadonlyMap<string, UnitRecapEntry>
   /** neue Wörter und Zeichen je Einheit (Unit.id) */
@@ -284,6 +288,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     parts,
     usage: usageIndex(usageFiles),
     wordOrder: introOrder(path),
+    sentenceOrder: sentenceOrder(path),
     recaps: recapsOf(recapFiles),
     unitCounts: unitCounts(lessonFiles),
     bausteine: bausteinIndex(bausteinFiles),

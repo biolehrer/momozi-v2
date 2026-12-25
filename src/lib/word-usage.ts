@@ -13,6 +13,7 @@
 //     需要), erscheint sein Teil der Zeile (`later`) erst mit ihm; Einschübe zeigen nur Wörter, die man schon kennt.
 // Nur abstreifbares TypeScript und Importe mit Endung: die Inhaltsprüfung nutzt dieselbe Logik.
 import { newWordsOf, partsOf } from './content.ts'
+import type { WordSense } from './word-examples.ts'
 
 /** Eine Zeile einer Wortgruppe: für welche Wörter sie gilt und wie man sie gebraucht */
 export interface UsageLine {
@@ -72,6 +73,8 @@ export interface WordUsageFile {
   distinct?: DistinctWords[]
   /** deutsche Übersetzung der Beispielsätze in den Gebrauchszeilen (Satz wie im Text → Deutsch) */
   examples?: Record<string, string>
+  /** Bedeutungen von Wörtern mit mehreren Funktionen (在, 了, 吧 …) für ihre Beispielsätze (lib/word-examples.ts) */
+  senses?: Record<string, WordSense[]>
 }
 
 /** Was die Karte „Neues Wort“ zum Gebrauch zeigt */
@@ -114,6 +117,8 @@ export interface UsageIndex {
   groups: ReadonlyMap<string, WordGroup>
   /** Übersetzungen der Beispielsätze aller Stufen */
   examples: ReadonlyMap<string, string>
+  /** Bedeutungen je Wort für die Beispielsätze (lib/word-examples.ts) */
+  senses: ReadonlyMap<string, readonly WordSense[]>
 }
 
 export function usageIndex(files: readonly WordUsageFile[]): UsageIndex {
@@ -121,7 +126,9 @@ export function usageIndex(files: readonly WordUsageFile[]): UsageIndex {
   const groupsOf = new Map<string, WordGroup[]>()
   const groups = new Map<string, WordGroup>()
   const examples = new Map<string, string>()
+  const senses = new Map<string, readonly WordSense[]>()
   for (const f of files) {
+    for (const [k, list] of Object.entries(f.senses ?? {})) senses.set(k, list)
     for (const [k, text] of Object.entries(f.usage ?? {})) usage.set(k, text)
     for (const [zh, de] of Object.entries(f.examples ?? {})) examples.set(zh, de)
     for (const g of f.groups ?? []) {
@@ -129,7 +136,7 @@ export function usageIndex(files: readonly WordUsageFile[]): UsageIndex {
       for (const k of new Set(g.lines.flatMap((l) => l.words))) groupsOf.set(k, [...(groupsOf.get(k) ?? []), g])
     }
   }
-  return { usage, groupsOf, groups, examples }
+  return { usage, groupsOf, groups, examples, senses }
 }
 
 /**

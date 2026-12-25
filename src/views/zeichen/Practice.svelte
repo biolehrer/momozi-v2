@@ -538,7 +538,7 @@
     {:else}
       {#key session.index}
         {#if item.kind === 'learn'}
-          <LearnCard word={item.word} ondone={learned} onchar={(ch) => (learnChar = ch)} />
+          <LearnCard word={item.word} ondone={learned} onchar={(ch) => (learnChar = ch)} wordLink={!pathMode} />
         {:else if item.type === 'write'}
           <WriteQuiz
             word={item.word}
