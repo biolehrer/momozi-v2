@@ -6,7 +6,7 @@
 // „play-and-record“ (audio.svelte.ts lässt sie währenddessen in Ruhe). Wie im übrigen App-Audio wird der
 // AudioContext beim Verlassen der App geschlossen und beim nächsten Antippen neu angelegt.
 import workletUrl from './capture-worklet.js?url&no-inline'
-import { setCapturing, stopAudio } from '../audio/audio.svelte'
+import { IDLE_SESSION, setAudioSession, setCapturing, stopAudio } from '../audio/audio.svelte'
 import { createEndpoint, levelOf, rmsOf, type EndpointOptions } from './endpoint'
 
 export type MicError = 'unsupported' | 'denied' | 'nodevice' | 'failed'
@@ -36,17 +36,6 @@ let playingSources: AudioBufferSourceNode[] = []
 /** Mikrofon überhaupt möglich? (HTTPS und eine Browser-Schnittstelle) */
 export function micSupported(): boolean {
   return typeof window !== 'undefined' && window.isSecureContext && !!navigator.mediaDevices?.getUserMedia
-}
-
-function audioSession(type: 'playback' | 'play-and-record') {
-  const s = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
-  if (s && s.type !== type) {
-    try {
-      s.type = type
-    } catch {
-      /* ältere Safari-Versionen */
-    }
-  }
 }
 
 function newContext(sampleRate?: number): AudioContext {
@@ -101,7 +90,7 @@ export async function record(opts: EndpointOptions): Promise<Take | null> {
   mic.level = 0
   mic.heard = false
   setCapturing(true)
-  audioSession('play-and-record')
+  setAudioSession('play-and-record')
 
   let stream: MediaStream | null = null
   const nodes: AudioNode[] = []
@@ -176,7 +165,7 @@ export async function record(opts: EndpointOptions): Promise<Take | null> {
     for (const n of nodes) n.disconnect()
     stream?.getTracks().forEach((t) => t.stop())
     setCapturing(false)
-    audioSession('playback')
+    setAudioSession(IDLE_SESSION)
     mic.phase = 'idle'
     mic.level = 0
   }

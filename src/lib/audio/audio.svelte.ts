@@ -599,12 +599,30 @@ export function setCapturing(on: boolean) {
   capturing = on
 }
 
+/**
+ * Art der Audio-Sitzung außerhalb von Aufnahmen (Audio Session API, Safari ab 16.4). „ambient“ spielt neben Musik
+ * aus anderen Apps, statt sie anzuhalten: Mit „playback“ hielt iOS sie bei jedem Klang an und setzte sie nicht fort.
+ * Leiser stellen („ducking“) kann eine Webseite die andere App auf iOS nicht, WebKit bietet dafür keine Art an. Preis:
+ * Bei Stummschalter oder Stumm-Modus bleibt die App still, wie Spiele. Chrome auf Android fordert für Web Audio
+ * keinen Audiofokus an, dort läuft Musik ohnehin weiter.
+ */
+export const IDLE_SESSION = 'ambient'
+
+export function setAudioSession(type: typeof IDLE_SESSION | 'play-and-record') {
+  const session = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
+  if (!session || session.type === type) return
+  try {
+    session.type = type
+  } catch {
+    /* ältere Safari-Versionen */
+  }
+}
+
 /** Bei jeder Berührung aufrufen: entsperrt die Wiedergabe (iOS/Safari) */
 export function unlockAudio() {
+  // Art vor dem Entsperren setzen: iOS legt sie fest, sobald der AudioContext läuft
+  if (!capturing) setAudioSession(IDLE_SESSION)
   prepare()
-  // iOS 16.4+: auch bei Stummschalter abspielen, wie bei Medien üblich
-  const session = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
-  if (session && !capturing && session.type !== 'playback') session.type = 'playback'
 }
 
 /** einmal beim Start: bei jeder Berührung entsperren, beim Verlassen der App den AudioContext schließen */
