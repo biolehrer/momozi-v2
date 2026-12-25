@@ -4,15 +4,17 @@
   // Die großen Zeichen gibt es nur einmal: Sie schreiben sich beim Erscheinen selbst und gehen dann in die Druckschrift
   // über (IntroHanzi.svelte); bei Wörtern aus mehreren Zeichen steht darunter klein die Zerlegung (你 du + 好 gut,
   // content/hskN/word-parts.json). Neben dem Lautsprecher schreibt die Pinsel-Taste das Wort noch einmal, ein Tipp auf
-  // ein Zeichen nur dieses. Weitere Bedeutungen sind eingeklappt („Weitere Bedeutungen“): Ihre Beispiele enthalten oft
+  // ein Zeichen nur dieses. Die Stufe steht klein neben „Neues Wort“. Weitere Bedeutungen sind eingeklappt („Weitere Bedeutungen“, neben „Gebrauch“): Ihre Beispiele enthalten oft
   // Zeichen, die man noch nicht kennt.
-  // Darunter der Gebrauch (content/hskN/word-usage.json, lib/word-usage.ts): wann und wie man das Wort sagt, nicht nur
-  // was es heißt. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
+  // Den Gebrauch (content/hskN/word-usage.json, lib/word-usage.ts: wann und wie man das Wort sagt, nicht nur was es
+  // heißt) öffnet der Knopf „Gebrauch“ in einem kleinen Fenster wie „Nicht verwechseln“ unter „Zeichen üben“; auf der
+  // Karte selbst steht nur das Wort, sonst weiß man nicht, wohin man schauen soll. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
   // ein Einschub „Unterschied“ (UsageCompare.svelte).
   // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
   // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
+  import Popup from '../Popup.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import IntroHanzi from './IntroHanzi.svelte'
   import RichText from '../RichText.svelte'
@@ -33,6 +35,7 @@
   const level = $derived(data.wordLevel.get(key))
   const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
   let alsoOpen = $state(false)
+  let usageOpen = $state(false)
   const view = $derived(usageView(key, data.usage, data.wordOrder))
   const readings = $derived(newReadingsOf(key).map(readingHint))
   const reader = $derived(zhReaderFor(level ?? lessonLevel ?? 1))
@@ -48,7 +51,7 @@
   })
 
   function onkeydown(e: KeyboardEvent) {
-    if (e.key === 'Enter' && !e.repeat) {
+    if (e.key === 'Enter' && !e.repeat && !usageOpen) {
       e.preventDefault()
       onnext()
     }
@@ -59,7 +62,7 @@
 
 <div class="ex intro">
   <div class="ex-side">
-  <p class="ex-label">Neues Wort</p>
+  <p class="ex-label">Neues Wort <span class="badge level">{levelBadge(level, lessonLevel)}</span></p>
   <div class="prompt">
     <div class="py-big"><Pinyin tip s={w.s} n={w.n} /></div>
     {#key key}<IntroHanzi bind:this={writer} bind:playable bind:writing s={w.s} n={w.n} parts={data.parts.get(key)} />{/key}
@@ -73,51 +76,73 @@
   <div class="ex-stage">
   <div class="prompt intro-more">
     <p class="de-big">{w.m}</p>
-    {#if also}
-      <button class="also-toggle" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
-        Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
-      </button>
+    <!-- Nachschlagen: weitere Bedeutungen (klappt hier auf) und Gebrauch (kleines Fenster) als gleiche Knöpfe in einer Reihe -->
+    {#if also || view.own.length}
+      <div class="more-row">
+        {#if also}
+          <button class="chip" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
+            Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
+          </button>
+        {/if}
+        {#if view.own.length}<button class="chip" onclick={() => (usageOpen = true)}>Gebrauch ›</button>{/if}
+      </div>
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
     {/if}
     {#each readings as text, i (i)}<p class="reading"><RichText {text} /></p>{/each}
-    <!-- ein übersetzter Beispielsatz steht in eigener Zeile, seine Übersetzung direkt darunter (lib/word-usage.ts, usageParts) -->
-    {#each view.own as text, i (i)}<p class="usage">
-        {#each usageParts(text, data.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
-              ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
-            >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
-      </p>{/each}
-    <div class="tags">
-      <span class="badge">{levelBadge(level, lessonLevel)}</span>
-    </div>
   </div>
   </div>
 </div>
+
+{#if usageOpen}
+  <Popup title={w.s} sheet onclose={() => (usageOpen = false)}>
+    <!-- ein übersetzter Beispielsatz steht in eigener Zeile, seine Übersetzung direkt darunter (lib/word-usage.ts, usageParts) -->
+    <div class="usage-pop">
+      {#each view.own as text, i (i)}<p class="usage">
+          {#each usageParts(text, data.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
+                ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
+              >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
+        </p>{/each}
+    </div>
+  </Popup>
+{/if}
 
 <div class="dock bottom">
   <div class="dock-inner"><button class="btn primary" onclick={onnext}>Weiter <kbd class="key">↵</kbd></button></div>
 </div>
 
 <style>
-  .also-toggle {
-    margin: -4px 0 0;
-    padding: 4px 10px;
-    border: 0;
-    border-radius: 999px;
-    background: none;
+  .more-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: inherit;
+  }
+  /* im selben Look wie der Knopf „Nicht verwechseln“ unter „Zeichen üben“ (zeichen/LearnCard.svelte) */
+  .chip {
+    border: 1px dashed var(--line);
+    background: var(--surface-2);
+    color: var(--ink);
     font: inherit;
-    font-size: 0.8rem;
-    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
     cursor: pointer;
     display: inline-flex;
     align-items: center;
     gap: 4px;
   }
-  .also-toggle .caret {
+  .chip .caret {
     display: inline-block;
     transition: transform 0.15s;
   }
-  .also-toggle .caret.open {
+  .chip .caret.open {
     transform: rotate(90deg);
+  }
+  .level {
+    margin-left: 6px;
+    vertical-align: 2px;
+    font-weight: 600;
   }
   .also-line {
     margin-top: -6px !important;
@@ -136,7 +161,14 @@
     background: var(--accent-soft);
     text-wrap: pretty;
   }
+  .usage-pop {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+  }
   .usage {
+    margin: 0;
     font-size: 0.95rem;
     max-width: 30em;
     text-wrap: pretty;
@@ -152,11 +184,5 @@
     margin-top: 2px;
     font-size: 0.85rem;
     color: var(--muted);
-  }
-  .tags {
-    display: flex;
-    gap: 6px;
-    flex-wrap: wrap;
-    justify-content: center;
   }
 </style>
