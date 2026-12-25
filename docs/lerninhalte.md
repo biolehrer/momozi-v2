@@ -206,17 +206,17 @@ Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt
 
 #### Wie lang ein Text ist
 
-| | HSK 1 und 2 | HSK 3 | ab HSK 4 |
-| --- | --- | --- | --- |
-| Geschichte | 3 bis 6 kurze Zeilen | 8 bis 12 Zeilen, 150 bis 250 Schriftzeichen, 2 oder 3 Absätze | 12 bis 16 Zeilen, 260 bis 400 Schriftzeichen, 3 oder 4 Absätze |
-| Gespräch | 5 bis 8 Zeilen, eigene Rolle mindestens 2 | 10 bis 14 Zeilen, eigene Rolle mindestens 4 | 12 bis 18 Zeilen, eigene Rolle mindestens 5 |
-| Podcast | 6 bis 12 Zeilen | 14 bis 20 Zeilen, 220 bis 320 Schriftzeichen | 18 bis 26 Zeilen, 350 bis 500 Schriftzeichen |
-| Aufgaben ohne die Fragen auf Chinesisch | Geschichte 5, Gespräch 6, Podcast 6 | Geschichte 6, Gespräch 7, Podcast 7 | Geschichte 7, Gespräch 7, Podcast 8 |
-| Fragen auf Chinesisch | HSK 1 keine oder eine, HSK 2 genau eine | genau zwei, eine davon zu einem ganzen Abschnitt | wie HSK 3 |
-| Worthilfen beim Lesen | 3 | 5 | 6 |
-| Alltagstext (Aushang, Nachricht, Artikel) | keine | 4 bis 10 Zeilen, 60 bis 200 Schriftzeichen, 1 bis 3 Absätze; Aufgaben wie die Geschichte | 6 bis 14 Zeilen, 120 bis 300 Schriftzeichen, 1 bis 4 Absätze; Aufgaben wie die Geschichte |
+| | HSK 1 und 2 | HSK 3 | HSK 4 | ab HSK 5 |
+| --- | --- | --- | --- | --- |
+| Geschichte | 3 bis 6 kurze Zeilen | 8 bis 12 Zeilen, 150 bis 250 Schriftzeichen, 2 oder 3 Absätze | 12 bis 16 Zeilen, 260 bis 400 Schriftzeichen, 3 oder 4 Absätze | 14 bis 20 Zeilen, 380 bis 600 Schriftzeichen, 4 oder 5 Absätze |
+| Gespräch | 5 bis 8 Zeilen, eigene Rolle mindestens 2 | 10 bis 14 Zeilen, eigene Rolle mindestens 4 | 12 bis 18 Zeilen, eigene Rolle mindestens 5 | 14 bis 22 Zeilen, eigene Rolle mindestens 6 |
+| Podcast | 6 bis 12 Zeilen | 14 bis 20 Zeilen, 220 bis 320 Schriftzeichen | 18 bis 26 Zeilen, 350 bis 500 Schriftzeichen | 22 bis 32 Zeilen, 480 bis 720 Schriftzeichen |
+| Aufgaben ohne die Fragen auf Chinesisch | Geschichte 5, Gespräch 6, Podcast 6 | Geschichte 6, Gespräch 7, Podcast 7 | Geschichte 7, Gespräch 7, Podcast 8 | wie HSK 4 |
+| Fragen auf Chinesisch | HSK 1 keine oder eine, HSK 2 genau eine | genau zwei, eine davon zu einem ganzen Abschnitt | wie HSK 3 | genau drei, eine davon zu einem ganzen Abschnitt |
+| Worthilfen beim Lesen | 3 | 5 | 6 | 7 |
+| Alltagstext (Aushang, Nachricht, Artikel) | keine | 4 bis 10 Zeilen, 60 bis 200 Schriftzeichen, 1 bis 3 Absätze; Aufgaben wie die Geschichte | 6 bis 14 Zeilen, 120 bis 300 Schriftzeichen, 1 bis 4 Absätze; Aufgaben wie die Geschichte | 8 bis 16 Zeilen, 200 bis 420 Schriftzeichen, 2 bis 5 Absätze; Aufgaben wie die Geschichte |
 
-Schriftzeichen zählen ohne Satzzeichen. Länger heißt mehr Raum für die Begebenheit, ihre Wendung und die Reaktionen, nicht mehr Themen in einem Text; der Leitfaden in `docs/figuren-und-szenen.md` gilt unverändert, und bei langen Texten antwortet erst recht jede Zeile auf die vorige. Innerhalb von HSK 3 wachsen die Texte: die ersten Rollen am unteren Rand, die letzten am oberen.
+Schriftzeichen zählen ohne Satzzeichen. Länger heißt mehr Raum für die Begebenheit, ihre Wendung und die Reaktionen, nicht mehr Themen in einem Text; der Leitfaden in `docs/figuren-und-szenen.md` gilt unverändert, und bei langen Texten antwortet erst recht jede Zeile auf die vorige. Innerhalb von HSK 3 wachsen die Texte: die ersten Rollen am unteren Rand, die letzten am oberen. HSK 5 beginnt etwa dort, wo HSK 4 endet, und reicht bis zu den Lesetexten der Prüfung (400 bis 500 Schriftzeichen in Absätzen); in der Prüfung hat jeder lange Text drei oder vier Fragen auf Chinesisch, darum ab HSK 5 drei.
 - Rollenspiel (`choice`): Jede Zeile der eigenen Rolle ist eine Antwortrunde. Meist passt eine Antwort, manchmal zwei: andere Worte mit gleichem Inhalt (两个。/我要两个。) oder eine eigene Wahl, nach der das Gespräch genauso weitergeht (Milch oder Tee). Verzweigungen, bei denen die Antwort den Verlauf ändert, gibt es nicht. Was nicht passt, ist wirklich falsch, nicht nur anders: Es antwortet auf eine andere Frage (几岁 statt 几个, 在 statt 去), passt nicht zu dem, was gesagt wurde, oder widerspricht der Szene oder den Figuren (Lena ist Deutsche). Dass Lena etwas anderes isst als im Text, macht eine Antwort nicht falsch; solche Antworten gehören, wenn das Gespräch sie hergibt, in `also`. Alle Sätze zur Wahl sind korrektes Chinesisch; Grammatikfehler üben die Lücken der Lektionen. Fragen nach dem Gespräch fragen nicht nach etwas, das man selbst gewählt hat.
 
 ## Abschlusstest
@@ -266,7 +266,7 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 | Schreiben 2 | `writeSentence` | den deutschen Satz mit der Pinyin-Tastatur auf Chinesisch tippen, mit dem gegebenen Wort darin |
 
 - `writeSentence` (ab HSK 3): Aufgabe `{ "line": Zeile (der Satz, 3 bis 12 Wörter; `de` ist die Vorgabe), "word": Stelle des gegebenen Worts in words, "alt": [weitere richtige Fassungen, je eine Liste von Wortschlüsseln ohne Satzzeichen] }`. Getippt wird wie in „Zeichen tippen“; die Leiste kennt nur Zeichen aus den HSK-Listen, darum keine Namen im Satz (die Inhaltsprüfung achtet darauf). Richtig ist der Satz oder eine Fassung aus `alt`, Satzzeichen zählen nicht; `alt` sollte jede andere Wortstellung und jedes gleichwertige Wort nennen, das die deutsche Vorgabe zulässt. Die Prüfung verlangt einen eigenen Satz zu einem Bild; den könnte die App nicht werten.
-- Jeder Block sollte mindestens zwei Sätze haben: Ein neuer Versuch nimmt nach Möglichkeit andere Sätze als der letzte (`pickSets`).
+- Jeder Block sollte mindestens zwei Sätze haben, ab HSK 5 drei: Ein neuer Versuch nimmt nach Möglichkeit keinen Satz der letzten zwei Versuche, sonst keinen des letzten (`pickSets`; gemerkt unter `exam-last:` und `exam-before:`).
 
 **HSK 4:** 70 Aufgaben ohne Pinyin, Hören (32, etwa 20 Minuten), Lesen (32) und Schreiben (6) zusammen in 55 Minuten (Prüfung: 30 und 25). Vier Antworten (A–D) statt drei, wo eine Aufgabe eigene Antworten hat. Teile mit Blöcken verschiedener Größe nennen sie in `sizes`.
 
@@ -283,9 +283,24 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 - `readFill`: Satz `{ "id", "block", "text": [Stücke des Texts ohne die Lücken, je eine Zeile], "options": [die Satzteile, je eine Zeile, so viele wie Lücken], "items": [{ "at": Lücke nach so vielen Stücken, "answer": Stelle des Satzteils }] }`. Die Lücken stehen in Reihenfolge, nie zwei direkt hintereinander; jeder Satzteil passt in genau eine Lücke, und die Lösungen stehen nicht der Reihe nach. Die Satzteile sollen sich durch Inhalt und Satzbau (而且, 不光, 可以) unterscheiden, nicht nur durch ein Wort.
 - `writeText`: Satz `{ "id", "items": [{ "topic": Thema auf Deutsch, "lines": [{ "line": Zeile (3 bis 16 Wörter), "alt": [weitere Fassungen] }, …] }] }` mit genau einer Aufgabe. Zusammen mindestens 80 Schriftzeichen wie der Aufsatz der Prüfung. Jeder Satz wird wie `writeSentence` gewertet; die Aufgabe zählt, wenn höchstens ein Satz nicht stimmt (`EXAM_TEXT_WRONG_MAX`). Einen freien Aufsatz könnte die App nicht werten.
 
+**HSK 5:** 72 Aufgaben ohne Pinyin, Hören (35, etwa 25 Minuten), Lesen (35) und Schreiben (2) zusammen in 75 Minuten (Prüfung: 35 und 40). Antworten A–D. Wie viele Fragen genau zu welchem Text gehören, zeigt das Musterheft nur an Beispielen; die Gruppen sind so gewählt, dass die Zahlen der Teile stimmen (`groups` je Block: so viele Fragen je Text; die erste hat den Text, die weiteren nicht). Teile ohne eigene Sätze je Block nehmen in jeden Block einen Satz seiner Größe.
+
+| Teil | Form | Aufgabe |
+| --- | --- | --- |
+| Hören 1 | `hearTalk` | Block 1 zehn Gespräche aus drei oder vier Zeilen mit je einer Frage; Block 2 längere Gespräche (5 bis 10 Zeilen) mit je zwei oder drei Fragen, zusammen neun (weitere Fragen ohne `lines`) |
+| Hören 2 | `hearQuestion` | zwei Blöcke zu acht: Erzählungen und Berichte mit je zwei oder drei Fragen (weitere ohne `say`) |
+| Lesen 1 | `readCloze` | drei Lückentexte (drei, drei und vier Lücken), jede Lücke mit eigenen vier Wahlen, Wörter oder Satzteile gemischt, ohne Beispiel |
+| Lesen 2 | `readOrder` | zwei Blöcke: fünf Absätze A–E in die richtige Reihenfolge, ohne Beispiel |
+| Lesen 3 | `readText` | Block 1 sieben, Block 2 acht Fragen: lange Texte (bis 12 Zeilen) mit je drei oder vier Fragen |
+| Schreiben | `writeText` ×2 | Block 1 eine Geschichte (6 bis 8 Sätze, mindestens 100 Schriftzeichen), Block 2 ein Text zu einem Thema (10 bis 14 Sätze, mindestens 200); je fünf Sätze darf einer nicht stimmen (`textWrongMax`) |
+
+- `readCloze`: Satz `{ "id", "text": [Stücke des Texts ohne die Lücken], "items": [{ "at": Lücke nach so vielen Stücken, "options": [vier Zeilen], "answer": Stelle der richtigen }] }`. Wie in der Prüfung mischt ein Text Lücken für Wörter (面积, 满足) und für Satzteile (比起其他交通工具); die falschen Wahlen sind derselben Art und passen in den Satz, aber nicht in den Zusammenhang. Die Lösungen haben nicht alle denselben Buchstaben.
+- `readOrder`: Satz `{ "id", "block", "paras": [fünf Absätze, je 1 bis 4 Zeilen], "items": [fünf { "answer": Stelle des Absatzes } in der richtigen Reihenfolge] }`. Die Absätze stehen gemischt da (nie schon richtig), und die Reihenfolge ergibt sich aus dem Inhalt (Zeit, Ursache und Folge, Verweise wie 这件事, 后来), nicht aus Äußerlichkeiten.
+- `writeText` in HSK 5: wie in HSK 4, aber mit `block` (1: Geschichte, 2: Thema). Die Prüfung zeigt für die Geschichte vier Bilder; hier erzählt die deutsche Vorgabe, was auf ihnen zu sehen wäre.
+
 - Pinyin: Vor dem Start wählt man mit oder ohne Pinyin („Ohne Pinyin“ ist vorgewählt). Für HSK 1 und 2 sagt die App dazu, dass die offizielle Prüfung Pinyin über die Zeichen setzt (`OFFICIAL_PINYIN_MAX_LEVEL`, belegt mit den offiziellen Probeprüfungen und dem Musterheft; für höhere Stufen ist nichts belegt).
 - Hören läuft von selbst: Jede Aufgabe kommt zweimal (`EXAM_HEAR_PLAYS`; das Musterheft nennt keine Zahl, die bisherige HSK 1 spielte zweimal), danach 12 Sekunden Antwortzeit (`EXAM_ANSWER_TIME`). Zurück geht es nicht. Die Zeilen spielen in der Stimme ihrer Rolle (`voice`); ohne eigene Aufnahme setzt die App sie aus Wort-Aufnahmen zusammen.
-- Nach dem Hören läuft eine Uhr für alle übrigen Aufgaben zusammen, eine Minute je Aufgabe wie in der Prüfung (`EXAM_READ_PER_TASK`): in HSK 1 für das Lesen (20 Minuten), in HSK 2 für Lesen und Schreiben (35 Minuten); ab HSK 3 legt der Aufbau die Minuten fest (`timedMinutes`: HSK 3 50, HSK 4 55). Die Prüfung misst Lesen und Schreiben getrennt; die gemeinsame Uhr hat dieselbe Summe und lässt einem die Wahl, wo man die Zeit braucht. Man springt frei zwischen den Aufgaben; ist die Zeit um, wird abgegeben.
+- Nach dem Hören läuft eine Uhr für alle übrigen Aufgaben zusammen, eine Minute je Aufgabe wie in der Prüfung (`EXAM_READ_PER_TASK`): in HSK 1 für das Lesen (20 Minuten), in HSK 2 für Lesen und Schreiben (35 Minuten); ab HSK 3 legt der Aufbau die Minuten fest (`timedMinutes`: HSK 3 50, HSK 4 55, HSK 5 75). Die Prüfung misst Lesen und Schreiben getrennt; die gemeinsame Uhr hat dieselbe Summe und lässt einem die Wahl, wo man die Zeit braucht. Man springt frei zwischen den Aufgaben; ist die Zeit um, wird abgegeben.
 - Schreiben 2: Die Schreibfläche aus „Zeichen üben“ zeigt im Test keine Hinweise. Beim vierten Versuch an einem Strich gibt sie ihn vor (`EXAM_STROKE_TRIES`); dann zählt das Zeichen als falsch, ebenso „Weiß ich nicht“. Richtig ist es, wenn es ohne vorgegebenen Strich fertig wird. Hanzi Writer verlangt dabei die richtige Strichfolge, die Prüfung auf Papier nicht.
 - Während des Tests gibt es keine Rückmeldung und keine Übersetzung. Jede Antwort ist sofort gespeichert (`meta`, Schlüssel `exam:<Lektion>`), eine Unterbrechung hält die Uhr an.
 - Wertung: ein Punkt je Aufgabe, bestanden ab 80 % (`EXAM_PASS`, also 32 von 40 in HSK 1 und 48 von 60 in HSK 2). Für die neue Prüfung ist keine Grenze veröffentlicht, die bisherige HSK 1 verlangte 60 %; die App ist bewusst strenger. Bestanden schließt die Stufe ab, gesperrt wird nichts. Die Aufgaben kommen nicht in die Lernkartei, weil sie nicht aus dem Lernpfad stammen.

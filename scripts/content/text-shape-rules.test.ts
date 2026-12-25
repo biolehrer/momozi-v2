@@ -56,7 +56,7 @@ describe('Umfang der Texte je Stufe', () => {
     expect(textShape(4, 'geschichte').lines[0]).toBeGreaterThan(textShape(3, 'geschichte').lines[0])
     expect(textShape(4, 'podcast').han![0]).toBeGreaterThan(textShape(3, 'podcast').han![1])
     expect(wordHelps(4)).toBe(6)
-    expect(textShape(6, 'gespraech')).toEqual(textShape(4, 'gespraech'))
+    expect(textShape(6, 'gespraech')).toEqual(textShape(5, 'gespraech'))
     expect(wordHelps(undefined)).toBe(3)
   })
 
@@ -148,5 +148,25 @@ describe('Umfang in HSK 4', () => {
       '2 Absätze (Geschichte in HSK 4: 3 bis 4; para an der ersten Zeile jedes weiteren)',
       '6 Aufgaben ohne die Fragen auf Chinesisch (Geschichte in HSK 4: 7)',
     ])
+  })
+})
+
+describe('Umfang in HSK 5', () => {
+  it('eine Geschichte mit 16 Zeilen, 480 Zeichen in vier Absätzen, 7 Aufgaben und drei Fragen auf Chinesisch besteht', () => {
+    const story5 = {
+      lines: lines('h5-st01', 16, 30, [4, 8, 12]),
+      questions: [...q(7), zh({ at: 'h5-st01-03' }), zh({ from: 'h5-st01-05', at: 'h5-st01-08' }), zh({ at: 'h5-st01-14' })],
+    }
+    expect(checkTextSize(story5, 'geschichte', 5)).toEqual([])
+    expect(checkZhQuestions(story5, 'geschichte', 5)).toEqual([])
+    expect(wordHelps(5)).toBe(7)
+    // die Länge von HSK 4 reicht nicht mehr, zwei Fragen auf Chinesisch auch nicht
+    const story4 = { lines: lines('h5-st02', 13, 23, [5, 10]), questions: [...q(7), zh({ at: 'h5-st02-03' }), zh({ from: 'h5-st02-06', at: 'h5-st02-10' })] }
+    expect(checkTextSize(story4, 'geschichte', 5)).toEqual([
+      '13 Zeilen (Geschichte in HSK 5: 14 bis 20)',
+      '299 Schriftzeichen ohne Satzzeichen (Geschichte in HSK 5: 380 bis 600)',
+      '3 Absätze (Geschichte in HSK 5: 4 bis 5; para an der ersten Zeile jedes weiteren)',
+    ])
+    expect(checkZhQuestions(story4, 'geschichte', 5)[0]).toContain('2 Fragen auf Chinesisch (type zh), in HSK 5 genau 3 je Text')
   })
 })

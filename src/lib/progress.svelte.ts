@@ -226,13 +226,20 @@ export async function finishMastery(unitId: string, r: RoundResult, passed: bool
 /** Schlüssel im Speicher „meta“: angefangener Versuch eines Abschlusstests und die Aufgabensätze seines letzten Versuchs */
 const EXAM_KEY = 'exam:'
 const EXAM_LAST_KEY = 'exam-last:'
+/** Aufgabensätze des Versuchs vor dem letzten (ab HSK 5 drei Sätze je Block: Der dritte Versuch meidet beide) */
+const EXAM_BEFORE_KEY = 'exam-before:'
 /** alle Schlüssel, die mit `prefix` beginnen */
 const startingWith = (prefix: string) => IDBKeyRange.bound(prefix, `${prefix}\uffff`)
 
 /** Abschlusstest `lessonId`: der gespeicherte Versuch (ungeprüft, lib/exam.ts resumeExam) und die letzten Aufgabensätze */
-export async function loadExam(lessonId: string): Promise<{ state: unknown; last?: Partial<ExamSets> }> {
-  const [state, last] = await Promise.all([getMeta<unknown>(EXAM_KEY + lessonId), getMeta<unknown>(EXAM_LAST_KEY + lessonId)])
-  return { state, ...(last && typeof last === 'object' ? { last: last as Partial<ExamSets> } : {}) }
+export async function loadExam(lessonId: string): Promise<{ state: unknown; last?: Partial<ExamSets>; before?: Partial<ExamSets> }> {
+  const [state, last, before] = await Promise.all([
+    getMeta<unknown>(EXAM_KEY + lessonId),
+    getMeta<unknown>(EXAM_LAST_KEY + lessonId),
+    getMeta<unknown>(EXAM_BEFORE_KEY + lessonId),
+  ])
+  const sets = (x: unknown) => (x && typeof x === 'object' ? (x as Partial<ExamSets>) : undefined)
+  return { state, ...(sets(last) ? { last: sets(last) } : {}), ...(sets(before) ? { before: sets(before) } : {}) }
 }
 
 /** angefangenen Versuch speichern (nach jeder Antwort, jedem Schritt und beim Unterbrechen) */
@@ -244,7 +251,8 @@ export async function saveExam(state: ExamState) {
  * Abschlusstest abgegeben (lib/exam.ts, examResult): Bestanden ist die Testlektion geschafft, beim ersten Mal mit
  * LESSON_XP.test, danach mit der Hälfte; nicht bestanden gibt es XP wie für eine Wiederholung. Die Aufgaben sind eigene
  * Sätze im Prüfungsformat, nicht die des Lernpfads, und kommen darum nicht in die Lernkartei. Der Versuch wird
- * gelöscht, seine Aufgabensätze gemerkt (beim nächsten Versuch kommen nach Möglichkeit andere).
+ * gelöscht, seine Aufgabensätze gemerkt, die des Versuchs davor ebenso (beim nächsten Versuch kommen nach Möglichkeit
+ * andere als in beiden).
  */
 export async function finishExam(
   lesson: PathLesson,
@@ -258,7 +266,13 @@ export async function finishExam(
   await save({ first: {}, forms: {}, correct, answered: total }, { kind: 'pruefung', lessonId: lesson.id, xp }, res?.record)
   const d = await db()
   const tx = d.transaction('meta', 'readwrite')
-  await Promise.all([tx.store.delete(EXAM_KEY + lesson.id), tx.store.put(plain(state.sets), EXAM_LAST_KEY + lesson.id), tx.done])
+  const before = await tx.store.get(EXAM_LAST_KEY + lesson.id)
+  await Promise.all([
+    tx.store.delete(EXAM_KEY + lesson.id),
+    tx.store.put(plain(state.sets), EXAM_LAST_KEY + lesson.id),
+    before ? tx.store.put(before, EXAM_BEFORE_KEY + lesson.id) : tx.store.delete(EXAM_BEFORE_KEY + lesson.id),
+    tx.done,
+  ])
   return { xp, fresh: !!res?.fresh }
 }
 
@@ -282,6 +296,7 @@ export async function resetProgress() {
     tx.objectStore('meta').delete(INTRO_META),
     tx.objectStore('meta').delete(startingWith(EXAM_KEY)),
     tx.objectStore('meta').delete(startingWith(EXAM_LAST_KEY)),
+    tx.objectStore('meta').delete(startingWith(EXAM_BEFORE_KEY)),
     // für den Abgleich: Älteres gilt auch auf dem anderen Gerät als gelöscht (lib/sync/merge.ts, afterReset)
     tx.objectStore('meta').put(Date.now(), RESET_META),
     tx.done,

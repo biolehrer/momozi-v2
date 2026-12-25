@@ -27,7 +27,7 @@
   import CountUp from '../components/CountUp.svelte'
   import { audio, canPlaySentence, playSentence, preloadSentence, setLoudPlayback, stopAudio } from '../lib/audio/audio.svelte'
   import { unitHue } from '../lib/colors'
-  import type { HeardLine, ExamFile, ExamFillSet, TextLine } from '../lib/content'
+  import type { HeardLine, ExamFile, ExamFillSet, ExamClozeSet, ExamOrderSet, TextLine } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
   import { still } from '../lib/motion'
@@ -43,7 +43,6 @@
     EXAM_HEAR_PLAYS,
     EXAM_QUESTION_PAUSE,
     EXAM_STROKE_TRIES,
-    EXAM_TEXT_WRONG_MAX,
     WRITE_RIGHT,
     WRITE_WRONG,
     OFFICIAL_PINYIN_MAX_LEVEL,
@@ -56,8 +55,11 @@
     hasExample,
     isWriteForm,
     joinTyped,
+    groupAt,
     sayOf,
     sharesChoices,
+    talkOf,
+    textWrongMax,
     textResult,
     textSentence,
     typedLines,
@@ -133,8 +135,9 @@
 
   /**
    * Zeilen, die eine Höraufgabe vorspielt: die Wendung (Teil 1), die Frage (Teil 2), die zwei Zeilen des Gesprächs
-   * (Teil 3), in Teil 4 erst die Aussage und dann die Frage; in HSK 2 Teil 3 das Gespräch und dann die Frage. Die zweite
-   * Frage zu einem Text (HSK 4 Hören 2) spielt nur die Frage, in der Auswertung (`review`) auch den Text davor
+   * (Teil 3), in Teil 4 erst die Aussage und dann die Frage; in HSK 2 Teil 3 das Gespräch und dann die Frage. Eine
+   * weitere Frage zu einem Text oder Gespräch (HSK 4 Hören 2, HSK 5 Hören 1 und 2) spielt nur die Frage, in der
+   * Auswertung (`review`) auch den Text davor
    */
   function heardLines(form: ExamForm, set: string, item: number | 'example', review = false): HeardLine[] {
     if (form === 'hearWord') {
@@ -161,7 +164,8 @@
     if (form === 'hearTalk') {
       const s = setById(file, 'hearTalk', set)
       const it = item === 'example' ? s?.example : s?.items[item]
-      return it ? [...it.lines, it.ask] : []
+      const talk = it?.lines ?? (review && s && item !== 'example' ? talkOf(s.items, item) : [])
+      return it ? [...talk, it.ask] : []
     }
     return []
   }
@@ -191,7 +195,8 @@
 
   let phase = $state<'loading' | 'start' | 'run' | 'result'>('loading')
   let saved = $state.raw<ExamState | null>(null)
-  let last: Partial<ExamSets> | undefined
+  /** Aufgabensätze der letzten zwei Versuche (der letzte zuerst): Ein neuer nimmt nach Möglichkeit andere */
+  let recent: (Partial<ExamSets> | undefined)[] = []
   let attempt = $state.raw<ExamState | null>(null)
   /** verbleibende Lesezeit (ms); gespeichert wird sie mit dem Versuch */
   let left = $state(readTime(layout))
@@ -248,7 +253,7 @@
     await waitForAudio(4000)
     try {
       const stored = await loadExam(lesson!.id)
-      last = stored.last
+      recent = [stored.last, stored.before]
       saved = resumeExam(stored.state, lesson!.id, file, layout)
     } catch (e) {
       error = e instanceof Error ? e.message : String(e)
@@ -312,7 +317,7 @@
   function begin(withPinyin: boolean) {
     askPinyin = false
     if (!lesson || !audioOk) return
-    const sets = pickSets(usable, layout, last, makeRng(seedFrom(`${lesson.id}:${Date.now()}`)))
+    const sets = pickSets(usable, layout, recent, makeRng(seedFrom(`${lesson.id}:${Date.now()}`)))
     if (!sets) return
     const state = newExamState(layout, lesson.id, sets, withPinyin, Date.now())
     left = state.readLeft
@@ -505,26 +510,33 @@
     return true
   }
 
-  /**
-   * Hören 2 in HSK 4: Folgt auf die Aufgabe `i` eine zweite Frage zum selben Text, deren Antworten (auf dem Prüfungsbogen
-   * stehen sie schon da, während der Text läuft)
-   */
-  function nextQuestionChoices(i: number): ExamChoice[] | undefined {
+  /** Fragen zu Text oder Gespräch einer Höraufgabe (HSK 4 Hören 2, HSK 5 Hören 1 und 2); ohne Gruppen undefined */
+  function hearGroup(i: number): { items: readonly { options: TextLine[] }[]; index: number; size: number; start: number } | undefined {
     const t = tasks[i]
-    const n = tasks[i + 1]
-    if (!attempt || t?.form !== 'hearQuestion' || n?.slot !== t.slot) return undefined
-    const items = setById(file, 'hearQuestion', attempt.sets[t.slot])?.items
-    if (!items?.[t.item]?.say || items[n.item]?.say) return undefined
-    return items[n.item]?.options
+    if (!attempt || (t?.form !== 'hearQuestion' && t?.form !== 'hearTalk')) return undefined
+    const items = setById(file, t.form, attempt.sets[t.slot])?.items
+    if (!items?.[t.item]) return undefined
+    const g = groupAt(items, t.item)
+    return { items, ...g, start: t.item - g.index }
   }
 
-  /** zweite Frage zu einem Text (HSK 4 Hören 2): Die Aufgabe hat keinen eigenen Text */
-  function secondQuestion(i: number): boolean {
-    const t = tasks[i]
-    if (!attempt || t?.form !== 'hearQuestion') return false
-    const it = setById(file, 'hearQuestion', attempt.sets[t.slot])?.items[t.item]
-    return !!it && !it.say
+  /**
+   * Folgen auf die Aufgabe `i` weitere Fragen zum selben Text oder Gespräch: deren Antworten (auf dem Prüfungsbogen
+   * stehen sie schon da, während der Text läuft)
+   */
+  function laterQuestions(i: number): ExamChoice[][] {
+    const g = hearGroup(i)
+    if (!g || g.index || g.size < 2) return []
+    return g.items.slice(g.start + 1, g.start + g.size).map((it) => it.options)
   }
+
+  /** weitere Frage zu einem Text oder Gespräch: die wievielte (2, 3), sonst 0 */
+  function followUp(i: number): number {
+    const g = hearGroup(i)
+    return g && g.index ? g.index + 1 : 0
+  }
+  const ORDINAL = ['', 'erste', 'zweite', 'dritte', 'vierte']
+  const cap = (w: string) => w.charAt(0).toUpperCase() + w.slice(1)
 
   /** nach dem Hören zu Aufgabe `i`; kommt man dabei zum ersten Mal in einen Teil oder Block, erst sein Fenster */
   function visit(i: number) {
@@ -700,6 +712,16 @@
   const partSizesText =
     partSizes.length > 2 ? `${partSizes[0]} bis ${partSizes.at(-1)}` : partSizes.length > 1 ? `je ${num(partSizes[0])} oder ${num(partSizes[1])}` : `je ${num(partSizes[0])}`
   const hasForm = (f: ExamForm) => layout.parts.some((p) => p.form === f)
+  /** Schreiben auf der Startseite: was man tippt und wann ein Text zählt (aus den Satzzahlen des Aufbaus, textWrongMax) */
+  const textBlocks = layout.parts.find((p) => p.form === 'writeText')?.texts ?? []
+  const writeIntro = hasForm('writeText')
+    ? `${hasForm('writeSentence') ? 'Sätze und ' : ''}${textBlocks.length > 1 ? `${num(textBlocks.length)} Texte` : 'einen kurzen Text'}`
+    : 'Sätze'
+  const wrongMaxes = [...new Set(textBlocks.map((b) => textWrongMax(b.sentences[1])))]
+  const textRule =
+    wrongMaxes.length > 1
+      ? `Ein Text zählt als richtig, wenn höchstens einer von je fünf Sätzen nicht stimmt.`
+      : `${textBlocks.length > 1 ? 'Ein' : 'Der'} Text zählt als richtig, wenn höchstens ${(wrongMaxes[0] ?? 1) === 1 ? 'ein Satz' : `${wrongMaxes[0]} Sätze`} nicht stimmt.`
 </script>
 
 <svelte:window {onkeydown} />
@@ -810,6 +832,61 @@
       {/if}
     {/each}
   </p>
+{/snippet}
+
+<!-- Lesen 1 in HSK 5: wie fillText, aber jede Lücke hat ihre eigenen Wahlen (Wörter oder Satzteile) -->
+{#snippet clozeText(s: ExamClozeSet, slot: string, current: number, solved: boolean)}
+  {@const first = tasks.findIndex((t) => t.slot === slot)}
+  <p class="fill-text">
+    {#each fillPieces(s) as piece, k (k)}
+      {#if 'line' in piece}
+        <SentenceText s={piece.line} pinyin={solved || pinyin} flow row size="sm" tappable={false} />
+      {:else}
+        {@const i = first + piece.gap}
+        {@const it = s.items[piece.gap]}
+        {@const a = solved ? it.answer : attempt!.answers[i]}
+        {#if a != null && it.options[a]}
+          <span class="fill-tag" class:current={i === current} aria-label="Lücke {i + 1}: {LETTERS[a]}">{LETTERS[a]}</span>
+          <SentenceText s={it.options[a]} pinyin={solved || pinyin} flow row size="sm" tappable={false} hi={i === current} />
+        {:else}
+          <button class="fill-gap" class:current={i === current} disabled={solved || i === current} aria-label="Lücke {i + 1}" onclick={() => visit(i)}
+            >{i + 1}</button
+          >
+        {/if}
+      {/if}
+    {/each}
+  </p>
+{/snippet}
+
+<!-- Lesen 2 in HSK 5: oben die fünf Stellen mit dem gewählten Absatz (antippen springt zur Stelle), darunter die
+     Absätze A–E, jeder mit der Stelle, an die er gelegt ist; `solved`: mit den Lösungen (Auswertung) -->
+{#snippet orderView(s: ExamOrderSet, slot: string, current: number, solved: boolean)}
+  {@const first = tasks.findIndex((t) => t.slot === slot)}
+  {@const placed = s.items.map((it, k) => (solved ? it.answer : attempt!.answers[first + k]))}
+  <ol class="order-row" aria-label="Reihenfolge der Absätze">
+    {#each s.items as _, k (k)}
+      {@const a = placed[k]}
+      <li>
+        <button class="order-slot" class:current={first + k === current} class:filled={a != null} disabled={solved || first + k === current} onclick={() => visit(first + k)}>
+          <span class="order-no">{k + 1}</span><span class="order-letter">{a != null ? LETTERS[a] : '?'}</span>
+        </button>
+      </li>
+    {/each}
+  </ol>
+  <div class="order-paras">
+    {#each s.paras as para, j (j)}
+      {@const at = placed.indexOf(j)}
+      <div class="order-para" class:placed={at >= 0}>
+        <span class="letter" aria-hidden="true">{LETTERS[j]}</span>
+        <div class="order-text">
+          {#each para as l (l.id)}
+            <SentenceText s={l} pinyin={solved || pinyin} flow row size="sm" tappable={false} />
+          {/each}
+          {#if at >= 0}<span class="taken">an Stelle {at + 1}</span>{/if}
+        </div>
+      </div>
+    {/each}
+  </div>
 {/snippet}
 
 <!-- Beispiel eines Blocks, wie es im Prüfungsheft steht: mit der Lösung -->
@@ -941,6 +1018,21 @@
       {@const s = setById(file, 'readFill', id)}
       {#if s}
         {@render fillText(s, t.slot, i, true)}
+      {/if}
+    {:else if t.form === 'readCloze'}
+      {@const s = setById(file, 'readCloze', id)}
+      {#if s}
+        {@render clozeText(s, t.slot, i, true)}
+      {/if}
+    {:else if t.form === 'readOrder'}
+      {@const s = setById(file, 'readOrder', id)}
+      {@const para = s?.paras[s.items[t.item]?.answer ?? -1]}
+      {#if para}
+        <p class="de">An Stelle {t.item + 1} steht:</p>
+        {#each para as l (l.id)}
+          <div class="sentence-left"><SentenceText s={l} size="sm" pinyin /></div>
+          <p class="de">{l.de}</p>
+        {/each}
       {/if}
     {:else if t.form === 'writeText'}
       {@const s = setById(file, 'writeText', id)?.items[t.item]}
@@ -1117,9 +1209,8 @@
               </li>
             {:else if writing}
               <li>
-                Im Schreiben tippst du Sätze{hasForm('writeText') ? ' und einen kurzen Text' : ''} mit der Pinyin-Tastatur. Es zählen die Zeichen, nicht
-                die Satzzeichen.{hasForm('writeText')
-                  ? ` Der Text zählt als richtig, wenn höchstens ${EXAM_TEXT_WRONG_MAX === 1 ? 'ein Satz' : `${EXAM_TEXT_WRONG_MAX} Sätze`} nicht stimmt.`
+                Im Schreiben tippst du {writeIntro} mit der Pinyin-Tastatur. Es zählen die Zeichen, nicht die Satzzeichen.{hasForm('writeText')
+                  ? ` ${textRule}`
                   : ''}
               </li>
             {/if}
@@ -1302,8 +1393,8 @@
                 <span class="muted small">noch {Math.max(0, Math.ceil((hear.ends - now) / 1000))} s</span>
               {/if}
             </div>
-            {#if secondQuestion(at)}
-              <p class="next-q">Zweite Frage zum selben Text</p>
+            {#if followUp(at)}
+              <p class="next-q">{cap(ORDINAL[followUp(at)] ?? `${followUp(at)}.`)} Frage zum selben {task.form === 'hearTalk' ? 'Gespräch' : 'Text'}</p>
             {/if}
             {@render choiceList(choices, {
               selected: answerAt,
@@ -1311,13 +1402,13 @@
               used: shared(task.form) ? exampleSolution(file, attempt.sets, task.form, task.slot) : undefined,
               grid: wordGrid(task.form),
             })}
-            {@const later = nextQuestionChoices(at)}
-            {#if later}
+            {@const later = laterQuestions(at)}
+            {#each later as opts, k (k)}
               <div class="later">
-                <p class="next-q">Danach kommt eine zweite Frage zum selben Text:</p>
-                {@render choiceList(later, { compact: true })}
+                <p class="next-q">Danach kommt eine {ORDINAL[k + 2] ?? `${k + 2}.`} Frage zum selben {task.form === 'hearTalk' ? 'Gespräch' : 'Text'}:</p>
+                {@render choiceList(opts, { compact: true })}
               </div>
-            {/if}
+            {/each}
           {:else if task.form === 'readMatch'}
             {@const s = setById(file, 'readMatch', attempt.sets[task.slot])}
             {#if s}
@@ -1386,6 +1477,28 @@
             {#if s}
               <div class="text-block">{@render fillText(s, task.slot, at, false)}</div>
               {@render choiceList(choices, { selected: answerAt, onpick: choose, compact: true })}
+            {/if}
+          {:else if task.form === 'readCloze'}
+            {@const s = setById(file, 'readCloze', attempt.sets[task.slot])}
+            {#if s}
+              <div class="text-block">{@render clozeText(s, task.slot, at, false)}</div>
+              {@render choiceList(choices, { selected: answerAt, onpick: choose, compact: true })}
+            {/if}
+          {:else if task.form === 'readOrder'}
+            {@const s = setById(file, 'readOrder', attempt.sets[task.slot])}
+            {#if s}
+              {@render orderView(s, task.slot, at, false)}
+              <p class="next-q">Welcher Absatz steht an Stelle {task.item + 1}?</p>
+              <!-- nur die Buchstaben: Die Absätze stehen schon ganz darüber -->
+              <div class="order-pick">
+                {#each s.paras as _, j (j)}
+                  {@const taken = takenBy(j)}
+                  <button class="option" class:selected={answerAt === j} aria-pressed={answerAt === j} onclick={() => choose(j)}>
+                    <span class="letter">{LETTERS[j]}</span>
+                    {#if taken.length}<span class="taken">bei {taken.join(', ')}</span>{/if}
+                  </button>
+                {/each}
+              </div>
             {/if}
           {:else if task.form === 'writeText'}
             {@const it = setById(file, 'writeText', attempt.sets[task.slot])?.items[task.item]}
@@ -1873,6 +1986,87 @@
   .fill-tag.current {
     background: var(--accent);
     color: var(--accent-ink);
+  }
+  /* HSK 5 Lesen 2: fünf Stellen in einer Reihe, darunter die Absätze A–E; gelegte Absätze treten zurück */
+  .order-row {
+    list-style: none;
+    margin: 1vh 0 12px;
+    padding: 0;
+    display: flex;
+    gap: 6px;
+  }
+  .order-row li {
+    flex: 1;
+  }
+  .order-slot {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 6px 0;
+    border: 2px dashed var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--muted);
+    font: inherit;
+    cursor: pointer;
+  }
+  .order-slot:disabled {
+    cursor: default;
+  }
+  .order-slot.filled {
+    border-style: solid;
+    color: var(--ink);
+  }
+  .order-slot.current {
+    border-style: solid;
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .order-no {
+    font-size: 0.72rem;
+    font-weight: 650;
+  }
+  .order-letter {
+    font-weight: 800;
+  }
+  .order-paras {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .order-para {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .order-para.placed {
+    opacity: 0.6;
+  }
+  .order-text {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    row-gap: 6px;
+    line-height: 1.1;
+  }
+  .order-text .taken {
+    margin-left: 6px;
+  }
+  .order-pick {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+  }
+  .order-pick .option {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    padding: 8px 0;
+  }
+  .order-pick .taken {
+    margin: 0;
   }
   /* HSK 4 Schreiben 2: Thema und die deutschen Sätze; der Satz, der gerade getippt wird, ist hervorgehoben */
   .topic {
