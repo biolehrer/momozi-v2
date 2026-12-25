@@ -58,9 +58,9 @@ Momozì 2 läuft auf Handy, Tablet und Computer. Auf dem iPad und anderen große
 
 ## In Bewegung
 
-<p align="center"><img src="docs/bilder/animationen.gif" width="300" alt="Animation: Das Fenster der HSK-Stufen wächst aus seinem Knopf und läuft beim Schließen in ihn zurück; die Markierung in der Menüleiste fließt als Tropfen zum nächsten Reiter, die Seiten gleiten seitlich"></p>
+![Animation auf dem iPad: Das Fenster der HSK-Stufen wächst aus seinem Knopf und läuft beim Schließen in ihn zurück, ebenso die Übersicht aller Rollen aus dem Titel. Die Markierung in der Seitenleiste fließt als Tropfen von „Lernen“ zu „Üben“ und zurück, die Seiten fahren mit.](docs/bilder/animationen.gif)
 
-Fenster wachsen aus dem Knopf, der sie öffnet, laufen beim Schließen in ihn zurück und lassen sich mit dem Finger wegziehen. Die Markierung in der Menüleiste fließt als Tropfen zum nächsten Reiter, Seiten gleiten seitlich. Alles bewegt sich mit Federn statt starrer Kurven; wer im System „Bewegung reduzieren“ eingeschaltet hat, bekommt ruhige Übergänge.
+Fenster wachsen aus dem Knopf, der sie öffnet, laufen beim Schließen in ihn zurück und lassen sich mit dem Finger wegziehen. Die Markierung in Menü- und Seitenleiste fließt als Tropfen zum nächsten Reiter, und die Seiten fahren mit: am Handy seitlich, auf dem iPad nach oben und unten. Alles bewegt sich mit Federn statt starrer Kurven; wer im System „Bewegung reduzieren“ eingeschaltet hat, bekommt ruhige Übergänge.
 
 ## Screenshots
 
