@@ -38,6 +38,8 @@
 //     zwei Blöcken), je länger der Text, desto mehr Sätze dürfen falsch sein (textWrongMax).
 //   Ab HSK 5 hat jeder Block drei Aufgabensätze, und ein Versuch nimmt nach Möglichkeit keinen der letzten zwei
 //   Versuche (pickSets): So bringt auch der dritte Versuch Neues.
+//   Eine Stufe in zwei Teilen (ab HSK 5, Unit.teil) hat am Ende von Teil 1 einen Zwischentest: derselbe Aufbau, aber
+//   eigene Sätze nur mit den Wörtern von Teil 1 (`teil: 1`, examOfLesson). Der Abschlusstest am Ende nimmt die übrigen.
 // Pinyin steht in HSK 1 und 2 über allen Zeichen, in HSK 3 nur über der Lücke in Schreiben 1, ab HSK 4 nirgends. Wo die
 // Prüfung Fotos zeigt, wählt man hier Wörter in Zeichen.
 //
@@ -549,6 +551,24 @@ interface AnySet {
   id: string
   block?: number
   items: readonly unknown[]
+}
+
+/** Ist die Lektion der Zwischentest am Ende von Teil 1 einer Stufe in zwei Teilen (statt des Abschlusstests)? */
+export const isMidTest = (l: { kind: string; teil?: number }): boolean => l.kind === 'test' && l.teil === 1
+
+/** Name des Tests im Pfad, im Lehrplan und auf seiner Seite */
+export const testName = (l: { kind: string; teil?: number }): string => (isMidTest(l) ? 'Zwischentest' : 'Abschlusstest')
+
+/**
+ * Die Sätze, die der Test einer Lektion nimmt: der Zwischentest die mit `teil: 1`, der Abschlusstest alle übrigen. So
+ * kann Teil 1 einer Stufe mit seinem Test fertig sein, bevor es Teil 2 gibt.
+ */
+export function examOfLesson(file: ExamFile, lesson: { kind: string; teil?: number }): ExamFile {
+  const mid = isMidTest(lesson)
+  const out: Record<string, unknown> = { level: file.level }
+  for (const [k, v] of Object.entries(file))
+    if (Array.isArray(v)) out[k] = (v as { teil?: number }[]).filter((s) => (s.teil === 1) === mid)
+  return out as unknown as ExamFile
 }
 
 /** die Sätze einer Form (nur geprüfte; das filtert das Laden der Inhalte) */

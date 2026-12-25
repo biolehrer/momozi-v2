@@ -600,3 +600,32 @@ describe('Abschlusstest HSK 5: neue Formen', () => {
     })
   })
 })
+
+describe('Zwischentest nach Teil 1 (Sätze mit teil 1)', () => {
+  /** gültiger Test, alle Sätze für den Zwischentest */
+  const mid = () => {
+    const d = valid() as Record<string, unknown>
+    for (const v of Object.values(d)) if (Array.isArray(v)) for (const s of v) s.teil = 1
+    return d
+  }
+
+  it('prüft die Sätze mit teil 1 als eigenen Test, der Abschlusstest nimmt sie nicht', () => {
+    expect(checkExamFile(mid(), 1, { ...ctx, teil: 1 }).problems).toEqual([])
+    expect(checkExamFile(mid(), 1, ctx).problems).toContain('hearWord: mindestens ein Satz (Beispiel und 5 Aufgaben)')
+    expect(check(valid()).problems).toEqual([])
+    expect(checkExamFile(valid(), 1, { ...ctx, teil: 1 }).problems).toContain('Zwischentest: hearWord: mindestens ein Satz (Beispiel und 5 Aufgaben)')
+  })
+
+  it('kennzeichnet Befunde des Zwischentests und kennt nur teil 1', () => {
+    const d = mid()
+    ;(d.hearWord as Record<string, unknown>[])[0].items = []
+    expect(checkExamFile(d, 1, { ...ctx, teil: 1 }).problems).toContain('Zwischentest: hearWord h1-pt-hb1: genau 5 Aufgaben (items), nicht 0')
+    const e = valid() as Record<string, unknown>
+    ;(e.hearWord as Record<string, unknown>[])[0].teil = 2
+    expect(check(e).problems).toContain('hearWord h1-pt-hb1: teil ist 1 (Satz des Zwischentests nach Teil 1) oder fehlt (Abschlusstest)')
+  })
+
+  it('fileOnly prüft nur die Datei, keine Sätze', () => {
+    expect(checkExamFile({ ...mid(), level: 2 }, 1, { ...ctx, fileOnly: true }).problems).toEqual(['level 2 passt nicht zum Ordner (HSK 1)'])
+  })
+})

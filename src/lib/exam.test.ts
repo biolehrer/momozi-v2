@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import type { HeardLine, ExamFile, TextLine } from './content'
 import {
+  examOfLesson,
+  isMidTest,
+  testName,
   canVisit,
   choicesOf,
   clock,
@@ -865,5 +868,32 @@ describe('Abschlusstest HSK 5', () => {
     const typed = (wrong: number) => n(10).map((i) => (i < wrong ? '' : '你好')).join('\n')
     expect(textResult(essay, typed(2)).ok).toBe(true)
     expect(textResult(essay, typed(3)).ok).toBe(false)
+  })
+})
+
+describe('Zwischentest nach Teil 1 (ab HSK 5)', () => {
+  const file = {
+    level: 5,
+    readCloze: [{ id: 'a', teil: 1 }, { id: 'b' }],
+    readOrder: [{ id: 'c' }],
+  } as unknown as ExamFile
+
+  it('erkennt den Test in Teil 1 als Zwischentest', () => {
+    expect(isMidTest({ kind: 'test', teil: 1 })).toBe(true)
+    expect(isMidTest({ kind: 'test', teil: 2 })).toBe(false)
+    expect(isMidTest({ kind: 'test' })).toBe(false)
+    expect(isMidTest({ kind: 'wiederholung', teil: 1 })).toBe(false)
+    expect(testName({ kind: 'test', teil: 1 })).toBe('Zwischentest')
+    expect(testName({ kind: 'test', teil: 2 })).toBe('Abschlusstest')
+  })
+
+  it('gibt jedem Test seine Sätze: Zwischentest die mit teil 1, Abschlusstest die übrigen', () => {
+    const mid = examOfLesson(file, { kind: 'test', teil: 1 })
+    expect(mid.readCloze!.map((s) => s.id)).toEqual(['a'])
+    expect(mid.readOrder).toEqual([])
+    const end = examOfLesson(file, { kind: 'test', teil: 2 })
+    expect(end.readCloze!.map((s) => s.id)).toEqual(['b'])
+    expect(end.readOrder!.map((s) => s.id)).toEqual(['c'])
+    expect(end.level).toBe(5)
   })
 })

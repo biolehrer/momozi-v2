@@ -1317,6 +1317,8 @@ export function checkCourse(input: CourseInput): CourseReport {
 
   /** Stufen, deren Abschlusstest schon geprüft ist (höchstens einer je Stufe) */
   const examLevels = new Set<number>()
+  /** Stufen in zwei Teilen, deren Zwischentest am Ende von Teil 1 schon geprüft ist */
+  const midLevels = new Set<number>()
   /** Aufgabensätze für den Abschlusstest (alle Stufen) */
   let examSets = 0
 
@@ -1327,6 +1329,8 @@ export function checkCourse(input: CourseInput): CourseReport {
     file: string
     /** id der Einheit (Schriftrolle) */
     unit: string
+    /** Teil der Stufe (Unit.teil, ab HSK 5) */
+    teil?: 1 | 2
   }
   const path: Entry[] = []
   interface NodeEntry {
@@ -1353,7 +1357,8 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (!isObj(u)) return c.one(`${file} Einheit ${ui + 1}`, 'keine Einheit')
       const uWhere = `${file} ${typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}`}`
       c.add(uWhere, [
-        ...unknownFields(u, ['id', 'title', 'icon', 'goal', 'lessons', 'zeichen']),
+        ...unknownFields(u, ['id', 'title', 'icon', 'goal', 'lessons', 'zeichen', 'teil']),
+        ...(u.teil !== undefined && u.teil !== 1 && u.teil !== 2 ? ['teil ist 1 oder 2 (Teil der Stufe)'] : []),
         ...idProblems(u.id),
         ...checkGermanText('title', u.title),
         ...unitIconProblems(u.icon),
@@ -1383,10 +1388,24 @@ export function checkCourse(input: CourseInput): CourseReport {
         if (lessonIds.has(o.id)) return c.one(where, 'id doppelt')
         lessonIds.add(o.id)
         if (p.some((x) => x.includes('keine Liste') || x.endsWith(' fehlt'))) return // Form kaputt: Inhalt nicht weiter prüfen
-        path.push({ lesson: o as unknown as Lesson, level: lv.level, file, unit: typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}` })
+        path.push({
+          lesson: o as unknown as Lesson,
+          level: lv.level,
+          file,
+          unit: typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}`,
+          ...(u.teil === 1 || u.teil === 2 ? { teil: u.teil } : {}),
+        })
       })
       c.add(uWhere, zeichenSpotProblems(u.zeichen, u.lessons, lessonIds))
     })
+    // Stufe in zwei Teilen (ab HSK 5): alle Einheiten mit Teil oder keine, erst Teil 1, dann Teil 2
+    const teile = data.units.map((u: unknown) => (isObj(u) ? u.teil : undefined))
+    if (teile.some((t: unknown) => t !== undefined)) {
+      if (teile.some((t: unknown) => t === undefined)) c.one(file, 'teil: entweder alle Einheiten der Stufe tragen ihren Teil (1 oder 2) oder keine')
+      if (teile.findIndex((t: unknown) => t === 2) >= 0 && teile.slice(teile.findIndex((t: unknown) => t === 2)).some((t: unknown) => t === 1))
+        c.one(file, 'teil: die Einheiten von Teil 1 kommen vor denen von Teil 2')
+      if (!teile.includes(1)) c.one(file, 'teil: Teil 2 ohne Teil 1')
+    }
   }
 
   const known = new Set<string>()
@@ -1471,7 +1490,7 @@ export function checkCourse(input: CourseInput): CourseReport {
   /** Leiste der Pinyin-Tastatur wie in der App (lesson/typing.ts typingIndex): alle Wörter der HSK-Listen */
   let ime: ImeIndex | undefined
   const imeIndex = () => (ime ??= buildImeIndex([...hsk].map(([, { word, level }]) => ({ s: word.s, n: word.n, a: word.a, level }))))
-  const checkExam = (level: number, knownNow: (key: string) => boolean, written: (char: string) => boolean) => {
+  const checkExam = (level: number, knownNow: (key: string) => boolean, written: (char: string) => boolean, teil?: 1, fileOnly = false) => {
     const lv = levels.find((x) => x.level === level)
     if (!lv?.exam) return
     const { file, data } = lv.exam
@@ -1488,6 +1507,8 @@ export function checkCourse(input: CourseInput): CourseReport {
       },
       takenBy: (id) => (sentences.has(id) ? sentences.get(id)!.file : lineFile.get(id)),
       today,
+      ...(teil ? { teil } : {}),
+      fileOnly,
     })
     c.add(file, report.problems)
     for (const n of report.notes) notes.push(`${file} ${n}`)
@@ -1597,8 +1618,27 @@ export function checkCourse(input: CourseInput): CourseReport {
     if (L.kind !== 'neu' && hasNew) c.one(where, `${L.kind}: keine neuen Wörter, Grammatik oder Sätze – nur review`)
     if (L.kind === 'wiederholung' && !L.review.length) c.one(where, 'wiederholung: review nennt keine Sätze')
     // Abschlusstest: Aufgaben im HSK-Format aus content/hskN/exam.json (src/lib/exam.ts), am Ende der Stufe, einmal je
-    // Stufe; die Aufgabensätze prüft checkExam mit allem bis hierhin Gelernten
-    if (L.kind === 'test') {
+    // Stufe; die Aufgabensätze prüft checkExam mit allem bis hierhin Gelernten. In einer Stufe in zwei Teilen (ab HSK 5)
+    // ist der Test in Teil 1 der Zwischentest: am Ende von Teil 1, mit den Sätzen `teil: 1` und den Wörtern bis dorthin
+    const mid = L.kind === 'test' && path[idx].teil === 1
+    if (mid) {
+      if (L.review.length || L.parts || L.drills)
+        c.one(where, 'test: der Zwischentest hat eigene Aufgaben (content/hskN/exam.json, teil 1) – review leer, ohne parts und drills')
+      if (path.slice(idx + 1).some((e) => e.level === level && e.teil === 1))
+        c.one(where, `test: der Zwischentest steht am Ende von Teil 1 von HSK ${level}, danach keine Lektion von Teil 1`)
+      if (midLevels.has(level)) c.one(where, `test: HSK ${level} hat schon einen Zwischentest`)
+      else {
+        midLevels.add(level)
+        const knownNow = new Set(known)
+        const writtenNow = new Set(writtenChars)
+        checkExam(
+          level,
+          (k) => knownNow.has(formBase(k)),
+          (ch) => writtenNow.has(ch),
+          1,
+        )
+      }
+    } else if (L.kind === 'test') {
       if (L.review.length || L.parts || L.drills)
         c.one(where, 'test: der Abschlusstest hat eigene Aufgaben (content/hskN/exam.json) – review leer, ohne parts und drills')
       if (path.slice(idx + 1).some((e) => e.level === level)) c.one(where, `test: der Abschlusstest steht am Ende von HSK ${level}, danach keine Lektion der Stufe`)
@@ -1784,6 +1824,13 @@ export function checkCourse(input: CourseInput): CourseReport {
   nodesUpTo(Number.POSITIVE_INFINITY)
   for (const lv of levels) {
     if (!lv.exam || examLevels.has(lv.level)) continue
+    // Stufe in zwei Teilen, die erst Teil 1 mit seinem Zwischentest hat: noch keine Sätze für den Abschlusstest nötig
+    const data = lv.exam.data
+    const finalSets = isObj(data) && Object.values(data).some((v) => Array.isArray(v) && v.some((x) => isObj(x) && x.teil === undefined))
+    if (midLevels.has(lv.level) && !finalSets) {
+      checkExam(lv.level, () => false, () => false, undefined, true)
+      continue
+    }
     // ohne Abschlusstest im Pfad: Form trotzdem prüfen, Wörter bis zur Stufe
     notes.push(`${lv.exam.file}: HSK ${lv.level} hat keinen Abschlusstest (Lektion mit kind „test“), die Aufgaben erscheinen nirgends`)
     checkExam(
@@ -1797,6 +1844,28 @@ export function checkCourse(input: CourseInput): CourseReport {
   }
   for (const level of examLevels)
     if (!levels.find((x) => x.level === level)?.exam) notes.push(`HSK ${level}: Abschlusstest ohne Aufgaben (content/hsk${level}/exam.json fehlt)`)
+  // Sätze für einen Zwischentest (teil 1), den der Pfad nicht hat: nur in einer Stufe in zwei Teilen, sonst erscheinen sie nie
+  for (const lv of levels) {
+    if (!lv.exam || midLevels.has(lv.level) || !isObj(lv.exam.data)) continue
+    const data = lv.exam.data
+    const midSets = Object.values(data).some((v) => Array.isArray(v) && v.some((x) => isObj(x) && x.teil === 1))
+    if (!midSets) continue
+    const split = path.some((e) => e.level === lv.level && e.teil)
+    if (!split) c.one(lv.exam.file, `Sätze mit teil 1 (Zwischentest), HSK ${lv.level} ist aber nicht in Teile gegliedert (Unit.teil)`)
+    else {
+      notes.push(`${lv.exam.file}: HSK ${lv.level} hat keinen Zwischentest (Lektion mit kind „test“ in Teil 1), die Sätze mit teil 1 erscheinen nirgends`)
+      const teil1 = new Set(path.filter((e) => e.level === lv.level && e.teil === 1).flatMap((e) => newWordsOf(e.lesson)))
+      checkExam(
+        lv.level,
+        (k) => {
+          const l = levelOf.get(k)
+          return (typeof l === 'number' && l < lv.level) || teil1.has(k)
+        },
+        (ch) => writtenChars.has(ch),
+        1,
+      )
+    }
+  }
   for (const [id, text] of texts)
     if (!text.usedBy) c.one(`${text.file} ${id}`, `steht nicht im Pfad: in lessons.json einen Eintrag mit kind „${text.kind}“ und id „${id}“ anlegen`)
   if (unreviewedNodes.length) {

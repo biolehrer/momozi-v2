@@ -1553,6 +1553,52 @@ describe('Abschlusstest', () => {
   })
 })
 
+describe('Stufe in zwei Teilen: Zwischentest nach Teil 1', () => {
+  /** Kurs mit Test, die Einheit in Teil 1, die Aufgabensätze für den Zwischentest (teil 1) */
+  function withMidTest(marked = true): Course {
+    const c = withExam()
+    ;(c.lessons.units[0] as { teil?: number }).teil = 1
+    if (marked) for (const v of Object.values(c.exam!)) if (Array.isArray(v)) for (const x of v) (x as { teil?: number }).teil = 1
+    return c
+  }
+
+  it('Teil 1 mit seinem Zwischentest ist fertig, bevor es Teil 2 und den Abschlusstest gibt', () => {
+    const r = run(withMidTest())
+    expect(r.problems).toEqual([])
+    expect(r.notes.join('\n')).not.toContain('hat keinen Abschlusstest')
+  })
+
+  it('der Zwischentest nimmt nur die Sätze mit teil 1', () => {
+    const r = run(withMidTest(false))
+    expect(r.problems).toContain('content/hsk1/exam.json: Zwischentest: hearWord: mindestens ein Satz (Beispiel und 5 Aufgaben)')
+    expect(r.notes).toContain('content/hsk1/exam.json: HSK 1 hat keinen Abschlusstest (Lektion mit kind „test“), die Aufgaben erscheinen nirgends')
+  })
+
+  it('Zwischentest am Ende von Teil 1, Wörter nur bis dorthin', () => {
+    let c = withMidTest()
+    c.lessons.units[0].lessons.push({ ...lesson(c, 2), id: 'h1-l05' })
+    expectProblem(c, 'test: der Zwischentest steht am Ende von Teil 1 von HSK 1')
+    c = withMidTest()
+    c.exam!.readText[0].items[0].ask = examLine('h1-pt-lt1-1q', '高兴|gao1 xing4')
+    expectProblem(c, 'Zwischentest: readText h1-pt-lt1 items[0] ask h1-pt-lt1-1q: Wort „高兴|gao1 xing4“ ist bis zum Zwischentest nicht gelernt')
+  })
+
+  it('Sätze mit teil 1 nur in einer Stufe in Teilen; Teile für alle Einheiten, Teil 1 zuerst', () => {
+    let c = withExam()
+    ;(c.exam!.readText[0] as { teil?: number }).teil = 1
+    expectProblem(c, 'Sätze mit teil 1 (Zwischentest), HSK 1 ist aber nicht in Teile gegliedert (Unit.teil)')
+    c = withMidTest()
+    c.lessons.units.push({ id: 'h1-u2', title: 'Noch eine', lessons: [] } as never)
+    expectProblem(c, 'teil: entweder alle Einheiten der Stufe tragen ihren Teil (1 oder 2) oder keine')
+    c = withMidTest()
+    ;(c.lessons.units[0] as { teil?: number }).teil = 2
+    expectProblem(c, 'teil: Teil 2 ohne Teil 1')
+    c = withMidTest()
+    ;(c.lessons.units[0] as { teil?: number }).teil = 3
+    expectProblem(c, 'teil ist 1 oder 2 (Teil der Stufe)')
+  })
+})
+
 describe('feste Zeichen-Knoten einer Einheit (zeichen)', () => {
   const entries = [{ id: 'a1', kind: 'neu' }, { id: 'p1', kind: 'podcast' }, { id: 'a2', kind: 'neu' }, { id: 'w1', kind: 'wiederholung' }]
   const check = (spots: unknown, ids = new Set<string>()) => zeichenSpotProblems(spots, entries, ids)
