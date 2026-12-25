@@ -29,7 +29,7 @@
   import type { TransitionConfig } from 'svelte/transition'
   import { CALM, EXIT_MORPH, enter, leave, spring as springOf, still, veil, type Spring } from '../lib/motion'
   import { WAVE, edgesOf, heightFor, settle, simulate, type WaveFrame } from '../lib/jelly'
-  import { BUTTON_DIM, cornerRadius, fitIndex, restIndex, HANDOFF_PX, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, insetShape, GLASS, FLASK, inertia, INERTIA_STILL, stretchShape, morphAt, morphStart, type Box } from '../lib/morph'
+  import { BUTTON_DIM, cornerRadius, fitIndex, restIndex, HANDOFF_PX, follow as trail, funnelProfile, shapeClosed, funnelPath, funnelShapeFrom, insetShape, GLASS, FLASK, inertia, INERTIA_STILL, stretchShape, morphAt, morphBands, morphStart, type Box } from '../lib/morph'
   import { stylusTap } from '../lib/stylus'
 
   let {
@@ -84,8 +84,6 @@
   const ramp = (x: number, a: number, b: number) => Math.min(1, Math.max(0, (x - a) / (b - a)))
   const round = (x: number) => Math.round(x * 100) / 100
   const round4 = (x: number) => Math.round(x * 10000) / 10000
-  /** in so viele waagerechte Bänder wird der Inhalt geschnitten, wenn er sich mit der Form verformt */
-  const BANDS = 32
   /**
    * Fenster aus der Reihe (`data-fold`): Es läuft wie durch einen Trichter aus dem Knopf und wieder hinein
    * (funnelShape in lib/morph.ts). Während der Bewegung liegt darüber eine Ebene mit der Form als glatter Fläche und
@@ -256,6 +254,9 @@
     // Inhalt als eigene Animation, eilte er der Form voraus, sobald das Zeichnen einmal ein Bild hinterherkommt, und
     // ragte über ihren Rand
     const base = `translate(${offset.x}px, ${offset.y}px)`
+    // in so viele waagerechte Bänder wird der Inhalt geschnitten, wenn er sich mit der Form verformt (je nach Gerät)
+    const nav = navigator as Navigator & { deviceMemory?: number }
+    const BANDS = morphBands(win.height, nav.hardwareConcurrency || 8, nav.deviceMemory ?? 8)
     const bands = Array.from({ length: BANDS }, (_, b) => {
       // Jedes Band ist ein Streifen, der nur seinen Teil der Kopie zeigt. Er wird auf seine eigene Größe gerastert:
       // Als ganze, beschnittene Kopie rasterte jedes Band das ganze Fenster, bei großen Fenstern mit Bildern

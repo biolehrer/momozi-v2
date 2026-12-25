@@ -317,7 +317,13 @@
 
   /** angezeigte Rolle noch gesperrt: ansehen ja, starten nein */
   const viewLocked = $derived(!!view && canJump(view.id))
-  const viewIndex = $derived(view ? shownUnits.indexOf(view) : -1)
+  /**
+   * Ziel eines laufenden Rollenwechsels von Hand: Der Kopf zeigt es gleich beim ersten Tipp, die Pfeile zählen von dort
+   * weiter (ein zweiter Tipp blättert also eine Rolle weiter, während die Rolle noch rollt)
+   */
+  let headId = $state<string | null>(null)
+  const head = $derived((headId && shownUnits.find((u) => u.id === headId)) || view)
+  const viewIndex = $derived(head ? shownUnits.indexOf(head) : -1)
   const prevUnit = $derived(viewIndex > 0 ? shownUnits[viewIndex - 1] : undefined)
   const nextUnit = $derived(viewIndex >= 0 ? shownUnits[viewIndex + 1] : undefined)
 
@@ -337,6 +343,7 @@
   const scenery = $derived(view && layout ? rollLandscape(view.number, layout, view.level) : null)
   const way = $derived(layout ? wayPoints(layout) : [])
   const isSealed = $derived(!!view && sealed.has(view.id))
+  const headSealed = $derived(!!head && sealed.has(head.id))
   const isMastered = $derived(!!view && mastered.has(view.id))
   /**
    * Gerade gemeistert (zurück aus der Prüfung): Über der Tuschrolle liegt dieselbe Landschaft in Farbe, und eine Maske
@@ -573,10 +580,23 @@
    */
   const ROLL_AWAY = 0.5
   const rollAwayEase = (t: number) => t * t * (1.6 - 0.6 * t)
+  /** läuft gerade ein Wechsel von Hand (dann nimmt er weitere Tipps auf die Pfeile an) */
+  let switching = false
 
-  /** andere Rolle zeigen: die offene einrollen, dann die neue aufrollen */
+  /**
+   * andere Rolle zeigen: die offene einrollen, dann die neue aufrollen. Der Kopf zeigt die neue sofort. Ein weiterer Tipp
+   * auf einen Pfeil, solange es läuft, springt ans Ende der laufenden Bewegung und geht gleich zur nächsten Rolle weiter.
+   */
   async function switchTo(u: PathUnitSteps | undefined) {
-    if (!u || busy || u.id === viewId) return
+    if (!u) return
+    if (busy) {
+      if (switching && u.id !== headId) {
+        headId = u.id
+        skipping = true
+      }
+      return
+    }
+    if (u.id === viewId) return
     if (reduce()) {
       viewId = u.id
       selId = null
@@ -586,12 +606,18 @@
       return
     }
     busy = true
+    switching = true
     momoFrom = null
-    await rollUp(rollAwayEase, ROLL_AWAY)
-    viewId = u.id
-    selId = null
-    await tick()
-    await unroll()
+    headId = u.id
+    while (headId && headId !== viewId) {
+      await rollUp(rollAwayEase, ROLL_AWAY)
+      viewId = headId
+      selId = null
+      await tick()
+      await unroll()
+    }
+    headId = null
+    switching = false
     busy = false
   }
 
@@ -1226,12 +1252,12 @@
 </Header>
 
 <div class="learn {mode}" class:entering {@attach learnArea}>
-  {#if view}
-    {@const t = tally(view)}
+  {#if view && head}
+    {@const t = tally(head)}
     {@const nextLocked = !!nextUnit && canJump(nextUnit.id)}
     {@const prevLocked = !!prevUnit && canJump(prevUnit.id)}
     <!-- Kopf der Rolle: Pfeile zur vorigen und nächsten Rolle, dazwischen der Tipp auf „Alle Rollen“ -->
-    <div class="rhead tint {unitHue(view.number, view.level)}">
+    <div class="rhead tint {unitHue(head.number, head.level)}">
       <button
         class="roll-nav"
         class:locked={prevLocked}
@@ -1240,16 +1266,16 @@
         onclick={() => openRoll(prevUnit)}><Icon name="back" size={24} /></button
       >
       <button class="rtitle" data-flask aria-haspopup="dialog" aria-label="Alle Rollen zeigen" onclick={() => (shelf = true)}>
-        <span class="useal"><RollSeal hanzi={hanziOf(view)} sealed={isSealed} /></span>
+        <span class="useal"><RollSeal hanzi={hanziOf(head)} sealed={headSealed} /></span>
         <span class="rtext">
-          <span class="rkicker">Einheit {view.number} · Rolle {viewIndex + 1} von {shownUnits.length}</span>
-          <span class="rname">{view.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span></span>
+          <span class="rkicker">Einheit {head.number} · Rolle {viewIndex + 1} von {shownUnits.length}</span>
+          <span class="rname">{head.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span></span>
         </span>
         <span class="rcount">
           <span>{t.done} von {t.total}</span>
           <!-- Stationspunkte (zum Ausprobieren): je Station ein winziger Punkt, geschaffte gefüllt, die nächste größer;
                was gerade im Bild der Rolle ist, steht kräftig, der Rest blass -->
-          {#if layout}
+          {#if layout && head === view}
             {@const list = view.steps.map((s, i) => [s, i] as const).filter(([s]) => counts(s))}
             <span class="sdots" aria-hidden="true">
               {#each stationDots(list.map(([, i]) => layout.pts[i]?.x ?? 0), list.map(([s]) => stateIn(s)), seen.from, seen.to) as d, k (k)}<i

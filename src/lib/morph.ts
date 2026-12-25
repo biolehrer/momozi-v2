@@ -335,3 +335,17 @@ export function follow(values: number[], frameMs: number, { period, damping } = 
     return round(x)
   })
 }
+
+/** Bänder des Inhalts beim Fenster-Morph (components/Popup.svelte): so viele auf starken Geräten … */
+export const MORPH_BANDS = 32
+/** … und so viele auf schwachen (höchstens 4 Kerne oder 4 GB Speicher), wo 32 Kopien eines großen Fensters ruckeln können */
+export const MORPH_BANDS_LIGHT = 16
+
+/**
+ * Bänder für den Fenster-Morph: Jedes Band ist eine Kopie des Fensters. Schwache Geräte bekommen weniger; kleine Fenster
+ * brauchen nie mehr als ein Band je 12 px Höhe.
+ */
+export function morphBands(height: number, cores = 8, memory = 8): number {
+  const most = cores <= 4 || memory <= 4 ? MORPH_BANDS_LIGHT : MORPH_BANDS
+  return Math.max(8, Math.min(most, Math.ceil(height / 12)))
+}
