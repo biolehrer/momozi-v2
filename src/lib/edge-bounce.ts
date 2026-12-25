@@ -2,9 +2,10 @@
 // gibt der Inhalt gedämpft nach und federt beim Loslassen zurück; schwungvoll an den Rand gescrollt, schwingt er kurz
 // über. Kopfzeile, Tab-Leiste und Knopfleiste bleiben stehen, ebenso was `data-edge-hold` trägt (Verzeichnis der
 // Optionen). Das Gummiband des Browsers bleibt aus (overscroll-behavior: none in app.css), weil es die ganze Seite
-// samt Leisten verschiebt und Neuladen per Ziehen auslösen kann. Auf allen Seiten mit Tab-Leiste, auch wenn sie ganz auf
-// den Bildschirm passen (wie Listen in iOS); Vollbild-Seiten (Lektion, Übungsrunden) stehen fest. Innere Scrollbereiche
-// federn wie gehabt selbst.
+// samt Leisten verschiebt und Neuladen per Ziehen auslösen kann. Nur auf Seiten mit Tab-Leiste, die länger sind als der
+// Bildschirm: Passt eine Seite ganz darauf (html.fits, App.svelte), steht sie fest wie die Vollbild-Seiten (Lektion,
+// Übungsrunden). Sonst gab sie am iPad gut die Hälfte des Fingerwegs nach und wirkte, als ließe sie sich scrollen.
+// Innere Scrollbereiche federn wie gehabt selbst.
 import { still } from './motion'
 
 /** Gummiband nach Apples Formel: je weiter gezogen, desto weniger gibt der Inhalt nach; nie mehr als `dim` */
@@ -107,8 +108,15 @@ export function edgeBounce(shell: HTMLElement) {
     anim = requestAnimationFrame(frame)
   }
   function calm(): boolean {
-    // Vollbild (Lektion, Übungsrunde) steht fest; Übersichten federn auch, wenn sie ganz auf den Bildschirm passen
-    return !still() && shell.classList.contains('nav') && !root.dataset.vt && !root.dataset.slide && !root.dataset.resize
+    // Vollbild (Lektion, Übungsrunde) steht fest, ebenso eine Übersicht, die ganz auf den Bildschirm passt
+    return (
+      !still() &&
+      shell.classList.contains('nav') &&
+      !root.classList.contains('fits') &&
+      !root.dataset.vt &&
+      !root.dataset.slide &&
+      !root.dataset.resize
+    )
   }
   function maxTop() {
     return se().scrollHeight - window.innerHeight
