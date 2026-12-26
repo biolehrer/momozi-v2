@@ -9,6 +9,10 @@
 //     Beispielen und weiteren Übungssätzen der Regel (grammar.json, grammar-practice.json), die das Wort enthalten.
 // Bevorzugt werden Sätze, die man im Lernpfad schon hatte (dann sind alle Wörter darin bekannt), danach die frühesten
 // des Pfads. Bedeutungen, deren Regel man noch nicht hatte, bleiben weg, solange man schon eine andere hatte.
+// Dazu kommen Beispielsätze von Hand für die Karte „Neues Wort“ im Lernpfad (content/hskN/word-examples.json, Prüfung:
+// scripts/content/example-rules.ts): je Wort ein kurzer Satz zur obersten Bedeutung, bei Wörtern mit deutlich
+// verschiedenen Bedeutungen bis zu zwei weitere. Sie nutzen nur Wörter, die man am Ende der Lektion des Wortes kennt, und
+// gleichen keinem Satz dieser Lektion, damit die Karte nichts vorwegnimmt.
 // Reine Rechenlogik ohne Svelte-Zustand, nur abstreifbares TypeScript (die Inhaltsprüfung nutzt dieselbe Logik).
 import { partsOf, type GrammarPoint, type PathLesson, type Sentence } from './content.ts'
 import { learnedContent, ruleHad, ruleSources, type PartsDone } from './grammar.ts'
@@ -186,4 +190,49 @@ export function exampleSource(c: ExampleCourse, done: PartsDone, all = false): E
     },
     ...(c.names ? { names: c.names } : {}),
   }
+}
+
+/** Beispielsatz von Hand zu einem Wort (content/hskN/word-examples.json) */
+export interface WordExample {
+  /**
+   * kurze Bedeutung auf Deutsch, wenn der Satz nicht die oberste zeigt („gern (etwas tun)“): Solche Sätze stehen beim
+   * Aufklappen von „Weitere Bedeutungen“, der Satz ohne `sense` im Kasten unter der Bedeutung
+   */
+  sense?: string
+  /** Zeichen mit chinesischen Satzzeichen */
+  zh: string
+  de: string
+  /** Wortschlüssel in Satzfolge, ohne Satzzeichen, wie bei den Lernsätzen: Sie legen Zerlegung und Pinyin fest */
+  words: string[]
+}
+
+export interface WordExampleFile {
+  level: number
+  reviewed?: { by: string; date: string }
+  /** Wortschlüssel → Beispielsätze; ein Wort steht in der Datei der Stufe, deren Lernpfad es einführt */
+  examples: Record<string, WordExample[]>
+}
+
+/** höchstens so viele Beispielsätze je Wort: einer zur obersten Bedeutung, zwei zu weiteren */
+export const EXAMPLES_PER_WORD = 3
+
+/** Beispielsätze aller geladenen Stufen, nach Wort nachschlagbar */
+export function exampleIndex(files: readonly Pick<WordExampleFile, 'examples'>[]): Map<string, readonly WordExample[]> {
+  const out = new Map<string, readonly WordExample[]>()
+  for (const f of files) for (const [k, list] of Object.entries(f.examples ?? {})) out.set(k, list)
+  return out
+}
+
+/** Was die Karte „Neues Wort“ von den Beispielsätzen zeigt */
+export interface CardExamples {
+  /** Satz zur obersten Bedeutung, im Kasten unter der Bedeutung */
+  top?: WordExample
+  /** Sätze zu weiteren Bedeutungen, beim Aufklappen von „Weitere Bedeutungen“ */
+  more: WordExample[]
+}
+
+export function cardExamples(key: string, index: ReadonlyMap<string, readonly WordExample[]>): CardExamples {
+  const list = index.get(key) ?? []
+  const top = list.find((e) => !e.sense)
+  return { ...(top ? { top } : {}), more: list.filter((e) => e.sense) }
 }

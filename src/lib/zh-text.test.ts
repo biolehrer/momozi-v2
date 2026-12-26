@@ -130,6 +130,34 @@ describe('chinesische Stellen in deutschen Texten', () => {
     expect(pinyin('你是老师，对不对？')).toBe('ni3 shi4 lao3 shi1 · dui4 bu5 dui4 ·')
   })
 
+  it('Sätze mit fester Zerlegung (Beispielsätze der Karte „Neues Wort“): Silben aus den Wörtern, Töne wie gesprochen', () => {
+    const keyed = zhReader(
+      WORDS.map(([w]) => [wordKey(w), w] as const),
+      (k) => (level.get(k) ?? 0) <= 1,
+      [
+        { zh: '丽娜，你好！', words: ['丽娜|li4 na4', '你好|ni3 hao3'] },
+        { zh: '我不看。', words: ['我|wo3', '不|bu4', '看|kan4'] },
+        { zh: '我看看。', words: ['我|wo3', '看看|kan4 kan5'] },
+        { zh: '我很好。', words: ['我|wo3', '很|hen3', '好|hao3'] },
+        { zh: '一点。', words: ['一|yi1', '点|dian3'] },
+        { zh: '我是。', words: ['你|ni3', '是|shi4'] },
+      ],
+    )
+    const read = (text: string) => {
+      const zh = zhTextParts(text, keyed).find((p) => p.kind === 'zh')
+      if (!zh || zh.kind !== 'zh') throw new Error('keine chinesische Stelle')
+      return zh.words ? zh.words.map((w) => w.map((c) => c.syl || '·').join(' ')).join(' | ') : `?? ${zh.problem}`
+    }
+    // Namen groß wie in der Liste, 3.-Ton-Sandhi im Wort und über Wortgrenzen bis zum Satzzeichen
+    expect(read('丽娜，你好！')).toBe('Li4 na4 · | ni2 hao3 ·')
+    expect(read('我很好。')).toBe('wo2 | hen2 | hao3 ·')
+    // 不 vor dem 4. Ton, die gewählte Lesung (看 kān gäbe es auch), Formen lesen ihre Silben aus dem Schlüssel
+    expect(read('我不看。')).toBe('wo3 | bu2 | kan4 ·')
+    expect(read('我看看。')).toBe('wo3 | kan4 kan5 ·')
+    expect(read('一点。')).toBe('?? „一点“: Ton von 一 hängt von der Bedeutung ab')
+    expect(read('我是。')).toBe('?? Wort 1 („你“) passt nicht zu den Zeichen')
+  })
+
   it('gesprochene Töne von 不: vor dem 4. Ton bú, in „Verb 不 Verb“ leicht, in Listenwörtern wie in der Liste', () => {
     expect(pinyin('不是')).toBe('bu2 shi4')
     expect(pinyin('不好')).toBe('bu4 hao3')
