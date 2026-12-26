@@ -3926,6 +3926,1356 @@
           "after": "h5-pc03"
         }
       ]
+    },
+    {
+      "id": "h5-u04",
+      "title": "Frühlingsfest",
+      "icon": "lantern",
+      "goal": "Du lernst, über Bräuche, Kochen und ein Festessen zu sprechen, die Tierkreiszeichen zu erklären und von der Neujahrsnacht zu erzählen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h5-l16",
+          "title": "Vor dem Fest",
+          "goal": "Du kannst über Bräuche und Traditionen zum Frühlingsfest sprechen und sagen, worauf man dabei Wert legt.",
+          "scene": "Am Tag vor Neujahr klebt Lena mit Haorans Mutter Schriftzeichen an die Tür.",
+          "kind": "neu",
+          "words": [
+            "除夕|chu2 xi1",
+            "传统|chuan2 tong3",
+            "风俗|feng1 su2",
+            "讲究|jiang3 jiu5",
+            "贴|tie1",
+            "福|fu2",
+            "红|hong2",
+            "灯光|deng1 guang1",
+            "亲朋好友|qin1 peng2 hao3 you3",
+            "齐|qi2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l16-s01",
+            "h5-l16-s02",
+            "h5-l16-s03",
+            "h5-l16-s04",
+            "h5-l16-s09",
+            "h5-l16-s10",
+            "h5-l16-s11",
+            "h5-l16-s12",
+            "h5-l16-s13",
+            "h5-l16-s17",
+            "h5-l16-s18",
+            "h5-l16-s19",
+            "h5-l16-s20",
+            "h5-l16-s24",
+            "h5-l16-s25",
+            "h5-l16-s26",
+            "h5-l16-s27",
+            "h5-l16-s31",
+            "h5-l16-s32",
+            "h5-l16-s33",
+            "h5-l16-s34",
+            "h5-l16-s38",
+            "h5-l16-s39"
+          ],
+          "practice": [
+            "h5-l16-s05",
+            "h5-l16-s06",
+            "h5-l16-s07",
+            "h5-l16-s08",
+            "h5-l16-s14",
+            "h5-l16-s15",
+            "h5-l16-s16",
+            "h5-l16-s21",
+            "h5-l16-s22",
+            "h5-l16-s23",
+            "h5-l16-s28",
+            "h5-l16-s29",
+            "h5-l16-s30",
+            "h5-l16-s35",
+            "h5-l16-s36",
+            "h5-l16-s37",
+            "h5-l16-s40",
+            "h5-l16-s41",
+            "h5-l16-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l16-v01",
+            "h5-l16-v02",
+            "h5-l16-v04",
+            "h5-l16-v05",
+            "h5-l16-v07",
+            "h5-l16-v08",
+            "h5-l16-v09",
+            "h5-l16-v10",
+            "h5-l16-v11",
+            "h5-l16-v12",
+            "h5-l16-v13",
+            "h5-l16-v14",
+            "h5-l16-v15",
+            "h5-l16-v16",
+            "h5-l16-v17",
+            "h5-l16-v18",
+            "h5-l16-v19",
+            "h5-l16-v03",
+            "h5-l16-v06"
+          ],
+          "write": [
+            "传统|chuan2 tong3",
+            "齐|qi2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l16-s04",
+              "gap": 6,
+              "wrong": [
+                "筷子|kuai4 zi5",
+                "鸡蛋|ji1 dan4"
+              ]
+            },
+            {
+              "s": "h5-l16-s25",
+              "gap": 7,
+              "wrong": [
+                "红|hong2",
+                "亮|liang4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "除夕|chu2 xi1",
+                "传统|chuan2 tong3",
+                "风俗|feng1 su2"
+              ],
+              "sentences": [
+                "h5-l16-s01",
+                "h5-l16-s02",
+                "h5-l16-s03",
+                "h5-l16-s04"
+              ],
+              "practice": [
+                "h5-l16-s05",
+                "h5-l16-s06",
+                "h5-l16-s07",
+                "h5-l16-s08"
+              ],
+              "variants": [
+                "h5-l16-v01",
+                "h5-l16-v02"
+              ]
+            },
+            {
+              "words": [
+                "讲究|jiang3 jiu5",
+                "贴|tie1",
+                "福|fu2"
+              ],
+              "sentences": [
+                "h5-l16-s09",
+                "h5-l16-s10",
+                "h5-l16-s11",
+                "h5-l16-s12",
+                "h5-l16-s13"
+              ],
+              "practice": [
+                "h5-l16-s14",
+                "h5-l16-s15",
+                "h5-l16-s16"
+              ],
+              "variants": [
+                "h5-l16-v04",
+                "h5-l16-v05"
+              ]
+            },
+            {
+              "words": [
+                "红|hong2",
+                "灯光|deng1 guang1"
+              ],
+              "sentences": [
+                "h5-l16-s17",
+                "h5-l16-s18",
+                "h5-l16-s19",
+                "h5-l16-s20"
+              ],
+              "practice": [
+                "h5-l16-s21",
+                "h5-l16-s22",
+                "h5-l16-s23"
+              ],
+              "variants": [
+                "h5-l16-v07",
+                "h5-l16-v08",
+                "h5-l16-v09"
+              ]
+            },
+            {
+              "words": [
+                "亲朋好友|qin1 peng2 hao3 you3",
+                "齐|qi2"
+              ],
+              "sentences": [
+                "h5-l16-s24",
+                "h5-l16-s25",
+                "h5-l16-s26",
+                "h5-l16-s27"
+              ],
+              "practice": [
+                "h5-l16-s28",
+                "h5-l16-s29",
+                "h5-l16-s30"
+              ],
+              "variants": [
+                "h5-l16-v10",
+                "h5-l16-v11",
+                "h5-l16-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l16-s31",
+                "h5-l16-s32",
+                "h5-l16-s33",
+                "h5-l16-s34"
+              ],
+              "practice": [
+                "h5-l16-s35",
+                "h5-l16-s36",
+                "h5-l16-s37"
+              ],
+              "variants": [
+                "h5-l16-v13",
+                "h5-l16-v14",
+                "h5-l16-v15",
+                "h5-l16-v16",
+                "h5-l16-v17"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l16-s38",
+                "h5-l16-s39"
+              ],
+              "practice": [
+                "h5-l16-s40",
+                "h5-l16-s41",
+                "h5-l16-s42"
+              ],
+              "variants": [
+                "h5-l16-v18",
+                "h5-l16-v19",
+                "h5-l16-v03",
+                "h5-l16-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l17",
+          "title": "In der Küche",
+          "goal": "Du kannst über Kochen und Küchenarbeit sprechen: schneiden, braten, kochen, frittieren und aufwärmen.",
+          "scene": "Alle kochen für den Neujahrsabend. Haoran darf nur Gemüse schneiden.",
+          "kind": "neu",
+          "words": [
+            "锅|guo1",
+            "切|qie1",
+            "炒|chao3",
+            "煮|zhu3",
+            "开水|kai1 shui3",
+            "加热|jia1 re4",
+            "炸|zha2",
+            "豆腐|dou4 fu5",
+            "盆|pen2",
+            "盖|gai4",
+            "团|tuan2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l17-s01",
+            "h5-l17-s02",
+            "h5-l17-s03",
+            "h5-l17-s04",
+            "h5-l17-s09",
+            "h5-l17-s10",
+            "h5-l17-s11",
+            "h5-l17-s12",
+            "h5-l17-s16",
+            "h5-l17-s17",
+            "h5-l17-s18",
+            "h5-l17-s19",
+            "h5-l17-s23",
+            "h5-l17-s24",
+            "h5-l17-s25",
+            "h5-l17-s26",
+            "h5-l17-s29",
+            "h5-l17-s30",
+            "h5-l17-s31",
+            "h5-l17-s32",
+            "h5-l17-s36",
+            "h5-l17-s37"
+          ],
+          "practice": [
+            "h5-l17-s05",
+            "h5-l17-s06",
+            "h5-l17-s07",
+            "h5-l17-s08",
+            "h5-l17-s13",
+            "h5-l17-s14",
+            "h5-l17-s15",
+            "h5-l17-s20",
+            "h5-l17-s21",
+            "h5-l17-s22",
+            "h5-l17-s27",
+            "h5-l17-s28",
+            "h5-l17-s33",
+            "h5-l17-s34",
+            "h5-l17-s35",
+            "h5-l17-s38",
+            "h5-l17-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l17-v01",
+            "h5-l17-v02",
+            "h5-l17-v04",
+            "h5-l17-v05",
+            "h5-l17-v06",
+            "h5-l17-v07",
+            "h5-l17-v08",
+            "h5-l17-v09",
+            "h5-l17-v10",
+            "h5-l17-v11",
+            "h5-l17-v12",
+            "h5-l17-v13",
+            "h5-l17-v14",
+            "h5-l17-v15",
+            "h5-l17-v16",
+            "h5-l17-v17",
+            "h5-l17-v03"
+          ],
+          "write": [
+            "豆腐|dou4 fu5",
+            "盆|pen2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l17-s09",
+              "gap": 10,
+              "wrong": [
+                "炒|chao3",
+                "切|qie1"
+              ]
+            },
+            {
+              "s": "h5-l17-s18",
+              "gap": 11,
+              "wrong": [
+                "开水|kai1 shui3",
+                "油|you2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "锅|guo1",
+                "切|qie1",
+                "炒|chao3"
+              ],
+              "sentences": [
+                "h5-l17-s01",
+                "h5-l17-s02",
+                "h5-l17-s03",
+                "h5-l17-s04"
+              ],
+              "practice": [
+                "h5-l17-s05",
+                "h5-l17-s06",
+                "h5-l17-s07",
+                "h5-l17-s08"
+              ],
+              "variants": [
+                "h5-l17-v01",
+                "h5-l17-v02"
+              ]
+            },
+            {
+              "words": [
+                "煮|zhu3",
+                "开水|kai1 shui3",
+                "加热|jia1 re4"
+              ],
+              "sentences": [
+                "h5-l17-s09",
+                "h5-l17-s10",
+                "h5-l17-s11",
+                "h5-l17-s12"
+              ],
+              "practice": [
+                "h5-l17-s13",
+                "h5-l17-s14",
+                "h5-l17-s15"
+              ],
+              "variants": [
+                "h5-l17-v04",
+                "h5-l17-v05",
+                "h5-l17-v06"
+              ]
+            },
+            {
+              "words": [
+                "炸|zha2",
+                "豆腐|dou4 fu5",
+                "盆|pen2"
+              ],
+              "sentences": [
+                "h5-l17-s16",
+                "h5-l17-s17",
+                "h5-l17-s18",
+                "h5-l17-s19"
+              ],
+              "practice": [
+                "h5-l17-s20",
+                "h5-l17-s21",
+                "h5-l17-s22"
+              ],
+              "variants": [
+                "h5-l17-v07",
+                "h5-l17-v08",
+                "h5-l17-v09"
+              ]
+            },
+            {
+              "words": [
+                "盖|gai4",
+                "团|tuan2"
+              ],
+              "sentences": [
+                "h5-l17-s23",
+                "h5-l17-s24",
+                "h5-l17-s25",
+                "h5-l17-s26"
+              ],
+              "practice": [
+                "h5-l17-s27",
+                "h5-l17-s28"
+              ],
+              "variants": [
+                "h5-l17-v10",
+                "h5-l17-v11",
+                "h5-l17-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l17-s29",
+                "h5-l17-s30",
+                "h5-l17-s31",
+                "h5-l17-s32"
+              ],
+              "practice": [
+                "h5-l17-s33",
+                "h5-l17-s34",
+                "h5-l17-s35"
+              ],
+              "variants": [
+                "h5-l17-v13",
+                "h5-l17-v14",
+                "h5-l17-v15",
+                "h5-l17-v16"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l17-s36",
+                "h5-l17-s37"
+              ],
+              "practice": [
+                "h5-l17-s38",
+                "h5-l17-s39"
+              ],
+              "variants": [
+                "h5-l17-v17",
+                "h5-l17-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l18",
+          "title": "Das Festessen",
+          "goal": "Du kannst über ein Festessen, Geschmack und Essgewohnheiten sprechen und erzählen, was am Tisch passiert.",
+          "scene": "Die ganze Familie sitzt um den Tisch. Ein Onkel trinkt zu viel, ein Glas zerbricht.",
+          "kind": "neu",
+          "words": [
+            "年夜饭|nian2 ye4 fan4",
+            "主食|zhu3 shi2",
+            "围|wei2",
+            "口味|kou3 wei4",
+            "美味|mei3 wei4",
+            "饮食|yin3 shi2",
+            "点心|dian3 xin5",
+            "甜品|tian2 pin3",
+            "醉|zui4",
+            "洒|sa3",
+            "碎|sui4"
+          ],
+          "extra": [
+            "舅舅|jiu4 jiu5"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l18-s01",
+            "h5-l18-s02",
+            "h5-l18-s03",
+            "h5-l18-s04",
+            "h5-l18-s08",
+            "h5-l18-s09",
+            "h5-l18-s10",
+            "h5-l18-s11",
+            "h5-l18-s15",
+            "h5-l18-s16",
+            "h5-l18-s17",
+            "h5-l18-s18",
+            "h5-l18-s22",
+            "h5-l18-s23",
+            "h5-l18-s24",
+            "h5-l18-s25",
+            "h5-l18-s29",
+            "h5-l18-s30",
+            "h5-l18-s31",
+            "h5-l18-s32",
+            "h5-l18-s36",
+            "h5-l18-s37"
+          ],
+          "practice": [
+            "h5-l18-s05",
+            "h5-l18-s06",
+            "h5-l18-s07",
+            "h5-l18-s12",
+            "h5-l18-s13",
+            "h5-l18-s14",
+            "h5-l18-s19",
+            "h5-l18-s20",
+            "h5-l18-s21",
+            "h5-l18-s26",
+            "h5-l18-s27",
+            "h5-l18-s28",
+            "h5-l18-s33",
+            "h5-l18-s34",
+            "h5-l18-s35",
+            "h5-l18-s38",
+            "h5-l18-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l18-v01",
+            "h5-l18-v02",
+            "h5-l18-v03",
+            "h5-l18-v04",
+            "h5-l18-v05",
+            "h5-l18-v06",
+            "h5-l18-v07",
+            "h5-l18-v08",
+            "h5-l18-v09",
+            "h5-l18-v10",
+            "h5-l18-v11",
+            "h5-l18-v12",
+            "h5-l18-v13",
+            "h5-l18-v14",
+            "h5-l18-v15",
+            "h5-l18-v16",
+            "h5-l18-v17"
+          ],
+          "drills": [
+            {
+              "s": "h5-l18-s08",
+              "gap": 4,
+              "wrong": [
+                "桌子|zhuo1 zi5",
+                "筷子|kuai4 zi5"
+              ]
+            },
+            {
+              "s": "h5-l18-s23",
+              "gap": 6,
+              "wrong": [
+                "碎|sui4",
+                "醉|zui4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "年夜饭|nian2 ye4 fan4",
+                "主食|zhu3 shi2",
+                "围|wei2"
+              ],
+              "sentences": [
+                "h5-l18-s01",
+                "h5-l18-s02",
+                "h5-l18-s03",
+                "h5-l18-s04"
+              ],
+              "practice": [
+                "h5-l18-s05",
+                "h5-l18-s06",
+                "h5-l18-s07"
+              ],
+              "variants": [
+                "h5-l18-v01",
+                "h5-l18-v02",
+                "h5-l18-v03"
+              ]
+            },
+            {
+              "words": [
+                "口味|kou3 wei4",
+                "美味|mei3 wei4",
+                "饮食|yin3 shi2"
+              ],
+              "sentences": [
+                "h5-l18-s08",
+                "h5-l18-s09",
+                "h5-l18-s10",
+                "h5-l18-s11"
+              ],
+              "practice": [
+                "h5-l18-s12",
+                "h5-l18-s13",
+                "h5-l18-s14"
+              ],
+              "variants": [
+                "h5-l18-v04",
+                "h5-l18-v05",
+                "h5-l18-v06"
+              ]
+            },
+            {
+              "words": [
+                "点心|dian3 xin5",
+                "甜品|tian2 pin3"
+              ],
+              "sentences": [
+                "h5-l18-s15",
+                "h5-l18-s16",
+                "h5-l18-s17",
+                "h5-l18-s18"
+              ],
+              "practice": [
+                "h5-l18-s19",
+                "h5-l18-s20",
+                "h5-l18-s21"
+              ],
+              "variants": [
+                "h5-l18-v07",
+                "h5-l18-v08",
+                "h5-l18-v09"
+              ]
+            },
+            {
+              "words": [
+                "醉|zui4",
+                "洒|sa3",
+                "碎|sui4"
+              ],
+              "extra": [
+                "舅舅|jiu4 jiu5"
+              ],
+              "sentences": [
+                "h5-l18-s22",
+                "h5-l18-s23",
+                "h5-l18-s24",
+                "h5-l18-s25"
+              ],
+              "practice": [
+                "h5-l18-s26",
+                "h5-l18-s27",
+                "h5-l18-s28"
+              ],
+              "variants": [
+                "h5-l18-v10",
+                "h5-l18-v11",
+                "h5-l18-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l18-s29",
+                "h5-l18-s30",
+                "h5-l18-s31",
+                "h5-l18-s32"
+              ],
+              "practice": [
+                "h5-l18-s33",
+                "h5-l18-s34",
+                "h5-l18-s35"
+              ],
+              "variants": [
+                "h5-l18-v13",
+                "h5-l18-v14",
+                "h5-l18-v15",
+                "h5-l18-v16"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l18-s36",
+                "h5-l18-s37"
+              ],
+              "practice": [
+                "h5-l18-s38",
+                "h5-l18-s39"
+              ],
+              "variants": [
+                "h5-l18-v17"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-pc04",
+          "title": "Nicht kehren",
+          "goal": "Du hörst, was man an Neujahr nicht tun soll, und erfährst, wer das Glas zerbrochen hat. Dazu löst du elf Aufgaben.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-tr04",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Vor dem Fest“, „In der Küche“ und „Das Festessen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l19",
+          "title": "Tiere des Jahres",
+          "goal": "Du kannst über die Tierkreiszeichen sprechen, über Neujahrsgeld reden und mit 什么客气不客气的 Dank herzlich abwehren.",
+          "scene": "Haorans Großeltern erklären die Tierkreiszeichen und verteilen Neujahrsgeld.",
+          "kind": "neu",
+          "words": [
+            "生肖|sheng1 xiao4",
+            "龙|long2",
+            "蛇|she2",
+            "猪|zhu1",
+            "猴子|hou2 zi5",
+            "压岁钱|ya1 sui4 qian2",
+            "代|dai4",
+            "如今|ru2 jin1",
+            "至今|zhi4 jin1"
+          ],
+          "extra": [
+            "属|shu3"
+          ],
+          "grammar": [
+            "h5-g090",
+            "h5-g091"
+          ],
+          "sentences": [
+            "h5-l19-s01",
+            "h5-l19-s02",
+            "h5-l19-s03",
+            "h5-l19-s04",
+            "h5-l19-s08",
+            "h5-l19-s09",
+            "h5-l19-s10",
+            "h5-l19-s11",
+            "h5-l19-s15",
+            "h5-l19-s16",
+            "h5-l19-s17",
+            "h5-l19-s18",
+            "h5-l19-s19",
+            "h5-l19-s22",
+            "h5-l19-s23",
+            "h5-l19-s24",
+            "h5-l19-s25",
+            "h5-l19-s29",
+            "h5-l19-s30",
+            "h5-l19-s31",
+            "h5-l19-s32",
+            "h5-l19-s36",
+            "h5-l19-s37"
+          ],
+          "practice": [
+            "h5-l19-s05",
+            "h5-l19-s06",
+            "h5-l19-s07",
+            "h5-l19-s12",
+            "h5-l19-s13",
+            "h5-l19-s14",
+            "h5-l19-s20",
+            "h5-l19-s21",
+            "h5-l19-s26",
+            "h5-l19-s27",
+            "h5-l19-s28",
+            "h5-l19-s33",
+            "h5-l19-s34",
+            "h5-l19-s35",
+            "h5-l19-s38",
+            "h5-l19-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l19-v04",
+            "h5-l19-v05",
+            "h5-l19-v06",
+            "h5-l19-v07",
+            "h5-l19-v08",
+            "h5-l19-v10",
+            "h5-l19-v11",
+            "h5-l19-v12",
+            "h5-l19-v13",
+            "h5-l19-v14",
+            "h5-l19-v15",
+            "h5-l19-v16",
+            "h5-l19-v01",
+            "h5-l19-v02",
+            "h5-l19-v03",
+            "h5-l19-v09"
+          ],
+          "write": [
+            "龙|long2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l19-s09",
+              "gap": 4,
+              "wrong": [
+                "猪|zhu1",
+                "龙|long2"
+              ]
+            },
+            {
+              "s": "h5-l19-s23",
+              "gap": 1,
+              "wrong": [
+                "明年|ming2 nian2",
+                "刚才|gang1 cai2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "生肖|sheng1 xiao4",
+                "龙|long2",
+                "蛇|she2"
+              ],
+              "extra": [
+                "属|shu3"
+              ],
+              "grammar": [
+                "h5-g090"
+              ],
+              "sentences": [
+                "h5-l19-s01",
+                "h5-l19-s02",
+                "h5-l19-s03",
+                "h5-l19-s04"
+              ],
+              "practice": [
+                "h5-l19-s05",
+                "h5-l19-s06",
+                "h5-l19-s07"
+              ]
+            },
+            {
+              "words": [
+                "猪|zhu1",
+                "猴子|hou2 zi5"
+              ],
+              "sentences": [
+                "h5-l19-s08",
+                "h5-l19-s09",
+                "h5-l19-s10",
+                "h5-l19-s11"
+              ],
+              "practice": [
+                "h5-l19-s12",
+                "h5-l19-s13",
+                "h5-l19-s14"
+              ],
+              "variants": [
+                "h5-l19-v04",
+                "h5-l19-v05",
+                "h5-l19-v06"
+              ]
+            },
+            {
+              "words": [
+                "压岁钱|ya1 sui4 qian2",
+                "代|dai4"
+              ],
+              "grammar": [
+                "h5-g091"
+              ],
+              "sentences": [
+                "h5-l19-s15",
+                "h5-l19-s16",
+                "h5-l19-s17",
+                "h5-l19-s18",
+                "h5-l19-s19"
+              ],
+              "practice": [
+                "h5-l19-s20",
+                "h5-l19-s21"
+              ],
+              "variants": [
+                "h5-l19-v07",
+                "h5-l19-v08"
+              ]
+            },
+            {
+              "words": [
+                "如今|ru2 jin1",
+                "至今|zhi4 jin1"
+              ],
+              "sentences": [
+                "h5-l19-s22",
+                "h5-l19-s23",
+                "h5-l19-s24",
+                "h5-l19-s25"
+              ],
+              "practice": [
+                "h5-l19-s26",
+                "h5-l19-s27",
+                "h5-l19-s28"
+              ],
+              "variants": [
+                "h5-l19-v10",
+                "h5-l19-v11",
+                "h5-l19-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l19-s29",
+                "h5-l19-s30",
+                "h5-l19-s31",
+                "h5-l19-s32"
+              ],
+              "practice": [
+                "h5-l19-s33",
+                "h5-l19-s34",
+                "h5-l19-s35"
+              ],
+              "variants": [
+                "h5-l19-v13",
+                "h5-l19-v14",
+                "h5-l19-v15"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l19-s36",
+                "h5-l19-s37"
+              ],
+              "practice": [
+                "h5-l19-s38",
+                "h5-l19-s39"
+              ],
+              "variants": [
+                "h5-l19-v16",
+                "h5-l19-v01",
+                "h5-l19-v02",
+                "h5-l19-v03",
+                "h5-l19-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-cv04",
+          "title": "Welches Tier bist du?",
+          "goal": "Du spielst Lena und erfährst von Haorans Oma, warum Haoran ein Affe ist.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-l20",
+          "title": "Bis Mitternacht",
+          "goal": "Du kannst von der Neujahrsnacht erzählen, über Familie und Nähe sprechen und mit 自从 … 以来 sagen, seit wann etwas so ist.",
+          "scene": "Alle bleiben bis Mitternacht wach. Draußen ist es laut, drinnen wird erzählt.",
+          "kind": "neu",
+          "words": [
+            "守|shou3",
+            "闹|nao4",
+            "响声|xiang3 sheng1",
+            "鼓|gu3",
+            "鼓掌|gu3 zhang3",
+            "亲情|qin1 qing2",
+            "亲人|qin1 ren2",
+            "亲|qin1",
+            "以来|yi3 lai2",
+            "自从|zi4 cong2"
+          ],
+          "grammar": [
+            "h5-g092"
+          ],
+          "sentences": [
+            "h5-l20-s01",
+            "h5-l20-s02",
+            "h5-l20-s03",
+            "h5-l20-s04",
+            "h5-l20-s08",
+            "h5-l20-s09",
+            "h5-l20-s10",
+            "h5-l20-s11",
+            "h5-l20-s14",
+            "h5-l20-s15",
+            "h5-l20-s16",
+            "h5-l20-s17",
+            "h5-l20-s22",
+            "h5-l20-s23",
+            "h5-l20-s24",
+            "h5-l20-s25",
+            "h5-l20-s28",
+            "h5-l20-s29",
+            "h5-l20-s30",
+            "h5-l20-s31",
+            "h5-l20-s36",
+            "h5-l20-s37"
+          ],
+          "practice": [
+            "h5-l20-s05",
+            "h5-l20-s06",
+            "h5-l20-s07",
+            "h5-l20-s12",
+            "h5-l20-s13",
+            "h5-l20-s18",
+            "h5-l20-s19",
+            "h5-l20-s20",
+            "h5-l20-s21",
+            "h5-l20-s26",
+            "h5-l20-s27",
+            "h5-l20-s32",
+            "h5-l20-s33",
+            "h5-l20-s34",
+            "h5-l20-s35",
+            "h5-l20-s38",
+            "h5-l20-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l20-v01",
+            "h5-l20-v02",
+            "h5-l20-v03",
+            "h5-l20-v04",
+            "h5-l20-v05",
+            "h5-l20-v06",
+            "h5-l20-v07",
+            "h5-l20-v08",
+            "h5-l20-v10",
+            "h5-l20-v11",
+            "h5-l20-v12",
+            "h5-l20-v13",
+            "h5-l20-v14",
+            "h5-l20-v15",
+            "h5-l20-v16",
+            "h5-l20-v17",
+            "h5-l20-v09"
+          ],
+          "drills": [
+            {
+              "s": "h5-l20-s03",
+              "gap": 6,
+              "wrong": [
+                "口味|kou3 wei4",
+                "主食|zhu3 shi2"
+              ]
+            },
+            {
+              "s": "h5-l20-s15",
+              "gap": 2,
+              "wrong": [
+                "亲情|qin1 qing2",
+                "主人|zhu3 ren2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "守|shou3",
+                "闹|nao4",
+                "响声|xiang3 sheng1"
+              ],
+              "sentences": [
+                "h5-l20-s01",
+                "h5-l20-s02",
+                "h5-l20-s03",
+                "h5-l20-s04"
+              ],
+              "practice": [
+                "h5-l20-s05",
+                "h5-l20-s06",
+                "h5-l20-s07"
+              ],
+              "variants": [
+                "h5-l20-v01",
+                "h5-l20-v02",
+                "h5-l20-v03"
+              ]
+            },
+            {
+              "words": [
+                "鼓|gu3",
+                "鼓掌|gu3 zhang3"
+              ],
+              "sentences": [
+                "h5-l20-s08",
+                "h5-l20-s09",
+                "h5-l20-s10",
+                "h5-l20-s11"
+              ],
+              "practice": [
+                "h5-l20-s12",
+                "h5-l20-s13"
+              ],
+              "variants": [
+                "h5-l20-v04",
+                "h5-l20-v05",
+                "h5-l20-v06"
+              ]
+            },
+            {
+              "words": [
+                "亲情|qin1 qing2",
+                "亲人|qin1 ren2",
+                "亲|qin1"
+              ],
+              "sentences": [
+                "h5-l20-s14",
+                "h5-l20-s15",
+                "h5-l20-s16",
+                "h5-l20-s17"
+              ],
+              "practice": [
+                "h5-l20-s18",
+                "h5-l20-s19",
+                "h5-l20-s20",
+                "h5-l20-s21"
+              ],
+              "variants": [
+                "h5-l20-v07",
+                "h5-l20-v08"
+              ]
+            },
+            {
+              "words": [
+                "以来|yi3 lai2",
+                "自从|zi4 cong2"
+              ],
+              "grammar": [
+                "h5-g092"
+              ],
+              "sentences": [
+                "h5-l20-s22",
+                "h5-l20-s23",
+                "h5-l20-s24",
+                "h5-l20-s25"
+              ],
+              "practice": [
+                "h5-l20-s26",
+                "h5-l20-s27"
+              ],
+              "variants": [
+                "h5-l20-v10",
+                "h5-l20-v11",
+                "h5-l20-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l20-s28",
+                "h5-l20-s29",
+                "h5-l20-s30",
+                "h5-l20-s31"
+              ],
+              "practice": [
+                "h5-l20-s32",
+                "h5-l20-s33",
+                "h5-l20-s34",
+                "h5-l20-s35"
+              ],
+              "variants": [
+                "h5-l20-v13",
+                "h5-l20-v14",
+                "h5-l20-v15",
+                "h5-l20-v16"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l20-s36",
+                "h5-l20-s37"
+              ],
+              "practice": [
+                "h5-l20-s38",
+                "h5-l20-s39"
+              ],
+              "variants": [
+                "h5-l20-v17",
+                "h5-l20-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-st04",
+          "title": "Der rote Umschlag",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "id": "h5-t04",
+          "title": "Test: Frühlingsfest",
+          "goal": "Du zeigst, dass du über Bräuche, Kochen und Tierkreiszeichen sprechen, Dank herzlich abwehren und mit 自从 sagen kannst, seit wann.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l16-s01",
+            "h5-l16-s04",
+            "h5-l16-s11",
+            "h5-l16-s13",
+            "h5-l16-s19",
+            "h5-l16-s25",
+            "h5-l17-s02",
+            "h5-l17-s09",
+            "h5-l17-s11",
+            "h5-l17-s16",
+            "h5-l17-s18",
+            "h5-l17-s23",
+            "h5-l18-s01",
+            "h5-l18-s08",
+            "h5-l18-s11",
+            "h5-l18-s17",
+            "h5-l18-s22",
+            "h5-l18-s24",
+            "h5-l19-s02",
+            "h5-l19-s08",
+            "h5-l19-s15",
+            "h5-l19-s19",
+            "h5-l19-s22",
+            "h5-l19-s23",
+            "h5-l20-s01",
+            "h5-l20-s03",
+            "h5-l20-s10",
+            "h5-l20-s16",
+            "h5-l20-s22",
+            "h5-l20-s24"
+          ],
+          "write": [
+            "传统|chuan2 tong3",
+            "齐|qi2",
+            "豆腐|dou4 fu5",
+            "盆|pen2",
+            "龙|long2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l16-s01",
+                "h5-l16-s04",
+                "h5-l16-s11",
+                "h5-l16-s13",
+                "h5-l16-s19",
+                "h5-l16-s25",
+                "h5-l17-s02",
+                "h5-l17-s09"
+              ]
+            },
+            {
+              "review": [
+                "h5-l17-s11",
+                "h5-l17-s16",
+                "h5-l17-s18",
+                "h5-l17-s23",
+                "h5-l18-s01",
+                "h5-l18-s08",
+                "h5-l18-s11",
+                "h5-l18-s17"
+              ]
+            },
+            {
+              "review": [
+                "h5-l18-s22",
+                "h5-l18-s24",
+                "h5-l19-s02",
+                "h5-l19-s08",
+                "h5-l19-s15",
+                "h5-l19-s19",
+                "h5-l19-s22",
+                "h5-l19-s23"
+              ]
+            },
+            {
+              "review": [
+                "h5-l20-s01",
+                "h5-l20-s03",
+                "h5-l20-s10",
+                "h5-l20-s16",
+                "h5-l20-s22",
+                "h5-l20-s24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-l17-zeichen",
+          "after": "h5-l17"
+        },
+        {
+          "id": "h5-u04-zeichen",
+          "after": "h5-st04"
+        }
+      ]
     }
   ]
 }

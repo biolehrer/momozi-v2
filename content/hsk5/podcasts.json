@@ -2923,6 +2923,1059 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-pc04",
+      "title": "Nicht kehren",
+      "scene": "Am ersten Tag des Frühlingsfests reden die drei im Netz darüber, was man an Neujahr nicht tut.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc04-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天是春节的第一天，祝大家新年快乐！",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "春节|chun1 jie2",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "祝|zhu4",
+            "大家|da4 jia1",
+            "新年|xin1 nian2",
+            "快乐|kuai4 le4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/shi4/chun1 jie2/de5/di4/yi1/tian1 , zhu4/da4 jia1/xin1 nian2/kuai4 le4 !",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute ist der erste Tag des Frühlingsfests, ich wünsche euch allen ein frohes neues Jahr!",
+          "lit": "Hallo alle, ich bin Xinyi. Heute ist der erste Tag des Frühlingsfests, ich wünsche allen ein fröhliches neues Jahr!"
+        },
+        {
+          "id": "h5-pc04-02",
+          "who": "haoran",
+          "zh": "我是浩然，新年快乐！今天我们三个人不在一起，是在网上做节目。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "新年|xin1 nian2",
+            "快乐|kuai4 le4",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "三|san1",
+            "个|ge4",
+            "人|ren2",
+            "不|bu4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "是|shi4",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "做|zuo4",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 , xin1 nian2/kuai4 le4 ! jin1 tian1/wo3 men5/san1/ge5/ren2/bu2/zai4/yi4 qi3 , shi4/zai4/wang3 shang5/zuo4/jie2 mu4 .",
+          "de": "Ich bin Haoran, frohes neues Jahr! Heute sind wir drei nicht zusammen, wir machen die Sendung übers Netz.",
+          "lit": "Ich bin Haoran, fröhliches neues Jahr! Heute sind wir drei Personen nicht zusammen, wir machen das Programm im Internet."
+        },
+        {
+          "id": "h5-pc04-03",
+          "who": "lena",
+          "zh": "大家好，我是丽娜。这是我第一次在浩然家过春节。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "在|zai4",
+            "浩然|hao4 ran2",
+            "家|jia1",
+            "过|guo4",
+            "春节|chun1 jie2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/li4 na4 . zhe4/shi4/wo3/di4/yi1/ci4/zai4/hao4 ran2/jia1/guo4/chun1 jie2 .",
+          "de": "Hallo zusammen, ich bin Lena. Ich feiere das Frühlingsfest zum ersten Mal bei Haorans Familie.",
+          "lit": "Hallo alle, ich bin Lena. Das ist das erste Mal, dass ich bei Haoran zu Hause das Frühlingsfest verbringe."
+        },
+        {
+          "id": "h5-pc04-04",
+          "who": "xinyi",
+          "zh": "今天的题目是：过年的时候，有哪些事不能做？",
+          "words": [
+            "今天|jin1 tian1",
+            "的|de5",
+            "题目|ti2 mu4",
+            "是|shi4",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "有|you3",
+            "哪些|na3 xie1",
+            "事|shi4",
+            "不|bu4",
+            "能|neng2",
+            "做|zuo4"
+          ],
+          "spoken": "jin1 tian1/de5/ti2 mu4/shi4 : guo4 nian2/de5/shi2 hou5 , you2/na3 xie1/shi4/bu4/neng2/zuo4 ?",
+          "de": "Unser Thema heute: Was darf man an Neujahr nicht tun?",
+          "lit": "Das heutige Thema ist: Wenn man Neujahr feiert, welche Dinge kann man nicht tun?"
+        },
+        {
+          "id": "h5-pc04-05",
+          "who": "lena",
+          "zh": "这个我今天早上就知道了。我起床以后想帮阿姨扫地，阿姨马上说：今天不能扫！",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "我|wo3",
+            "起床|qi3 chuang2",
+            "以后|yi3 hou4",
+            "想|xiang3",
+            "帮|bang1",
+            "阿姨|a1 yi2",
+            "扫|sao3",
+            "地|di4",
+            "阿姨|a1 yi2",
+            "马上|ma3 shang4",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "不|bu4",
+            "能|neng2",
+            "扫|sao3"
+          ],
+          "spoken": "zhe4 ge5/wo3/jin1 tian1/zao3 shang5/jiu4/zhi1 dao4/le5 . wo2/qi3 chuang2/yi3 hou4/xiang3/bang1/a1 yi2/sao3/di4 , a1 yi2/ma3 shang4/shuo1 : jin1 tian1/bu4/neng2/sao3 !",
+          "de": "Das habe ich heute Morgen schon gelernt. Nach dem Aufstehen wollte ich Haorans Mutter beim Fegen helfen, und sie sagte sofort: Heute wird nicht gefegt!",
+          "lit": "Das habe ich heute Morgen schon gewusst. Nachdem ich aufgestanden bin, wollte ich Tante beim Bodenfegen helfen, Tante sagte sofort: Heute kann man nicht fegen!"
+        },
+        {
+          "id": "h5-pc04-06",
+          "who": "haoran",
+          "zh": "我妈妈很讲究这个。春节第一天，家里再脏也不扫。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "很|hen3",
+            "讲究|jiang3 jiu5",
+            "这个|zhe4 ge5",
+            "春节|chun1 jie2",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "家|jia1",
+            "里|li3",
+            "再|zai4",
+            "脏|zang1",
+            "也|ye3",
+            "不|bu4",
+            "扫|sao3"
+          ],
+          "spoken": "wo3/ma1 ma5/hen2/jiang3 jiu5/zhe4 ge5 . chun1 jie2/di4/yi1/tian1 , jia1/li5/zai4/zang1/ye3/bu4/sao3 .",
+          "de": "Darauf legt meine Mutter großen Wert. Am ersten Tag des Festes wird nicht gefegt, egal wie schmutzig es ist.",
+          "lit": "Meine Mutter legt sehr Wert darauf. Am ersten Tag des Frühlingsfests wird zu Hause nicht gefegt, wie schmutzig es auch ist."
+        },
+        {
+          "id": "h5-pc04-07",
+          "who": "lena",
+          "zh": "为什么？地上都是昨天晚上的垃圾。",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "地|di4",
+            "上|shang4",
+            "都|dou1",
+            "是|shi4",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "的|de5",
+            "垃圾|la1 ji1"
+          ],
+          "spoken": "wei4 shen2 me5 ? di4/shang4/dou1/shi4/zuo2 tian1/wan3 shang5/de5/la1 ji1 .",
+          "de": "Warum? Auf dem Boden liegt überall der Müll von gestern Abend.",
+          "lit": "Warum? Auf dem Boden ist überall der Müll von gestern Abend."
+        },
+        {
+          "id": "h5-pc04-08",
+          "who": "xinyi",
+          "zh": "因为老人觉得，扫地会把家里的福扫出去。垃圾也不能倒，要等到明天。",
+          "words": [
+            "因为|yin1 wei4",
+            "老人|lao3 ren2",
+            "觉得|jue2 de5",
+            "扫|sao3",
+            "地|di4",
+            "会|hui4",
+            "把|ba3",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "福|fu2",
+            "扫|sao3",
+            "出去|chu1 qu4",
+            "垃圾|la1 ji1",
+            "也|ye3",
+            "不|bu4",
+            "能|neng2",
+            "倒|dao4",
+            "要|yao4",
+            "等到|deng3 dao4",
+            "明天|ming2 tian1"
+          ],
+          "spoken": "yin1 wei4/lao3 ren2/jue2 de5 , sao3/di4/hui4/ba3/jia1/li5/de5/fu2/sao3/chu1 qu5 . la1 ji1/ye3/bu4/neng2/dao4 , yao4/deng3 dao4/ming2 tian1 .",
+          "de": "Weil die Älteren glauben, dass man beim Fegen das Glück aus dem Haus kehrt. Auch den Müll bringt man nicht hinaus, das wartet bis morgen.",
+          "lit": "Weil die alten Leute finden, Fegen fegt das Glück der Familie hinaus. Müll kann man auch nicht ausleeren, man muss bis morgen warten."
+        },
+        {
+          "id": "h5-pc04-09",
+          "who": "haoran",
+          "zh": "所以我们家门上的福是倒着贴的，福到了。可是垃圾一倒，福就走了。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "家|jia1",
+            "门|men2",
+            "上|shang4",
+            "的|de5",
+            "福|fu2",
+            "是|shi4",
+            "倒|dao4",
+            "着|zhe5",
+            "贴|tie1",
+            "的|de5",
+            "福|fu2",
+            "到|dao4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "垃圾|la1 ji1",
+            "一|yi1",
+            "倒|dao4",
+            "福|fu2",
+            "就|jiu4",
+            "走|zou3",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/jia1/men2/shang5/de5/fu2/shi4/dao4/zhe5/tie1/de5 , fu2/dao4/le5 . ke3 shi4/la1 ji1/yi2/dao4 , fu2/jiu4/zou3/le5 .",
+          "de": "Deshalb hängt bei uns das 福 an der Tür verkehrt herum: Das Glück ist da. Aber kippt man den Müll aus, geht das Glück.",
+          "lit": "Darum ist das Glück an unserer Tür umgedreht geklebt, das Glück ist angekommen. Aber sobald man den Müll ausleert, geht das Glück weg."
+        },
+        {
+          "id": "h5-pc04-10",
+          "who": "lena",
+          "zh": "原来倒这个字有两个意思。",
+          "words": [
+            "原来|yuan2 lai2",
+            "倒|dao4",
+            "这个|zhe4 ge5",
+            "字|zi4",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
+            "意思|yi4 si5"
+          ],
+          "spoken": "yuan2 lai2/dao4/zhe4 ge5/zi4/you2/liang3/ge5/yi4 si5 .",
+          "de": "Das Zeichen 倒 hat also zwei Bedeutungen.",
+          "lit": "Ach so, dieses Zeichen 倒 hat zwei Bedeutungen."
+        },
+        {
+          "id": "h5-pc04-11",
+          "who": "xinyi",
+          "zh": "还有，过年的时候，最好别把东西弄碎了。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "最好|zui4 hao3",
+            "别|bie2",
+            "把|ba3",
+            "东西|dong1 xi5",
+            "弄|nong4",
+            "碎|sui4",
+            "了|le5"
+          ],
+          "spoken": "hai2/you3 , guo4 nian2/de5/shi2 hou5 , zui4 hao3/bie2/ba3/dong1 xi5/nong4/sui4/le5 .",
+          "de": "Und noch etwas: Über Neujahr sollte man lieber nichts zerbrechen.",
+          "lit": "Außerdem, wenn man Neujahr feiert, am besten keine Sachen zerbrechen lassen."
+        },
+        {
+          "id": "h5-pc04-12",
+          "who": "lena",
+          "zh": "弄碎了会怎么样？",
+          "words": [
+            "弄|nong4",
+            "碎|sui4",
+            "了|le5",
+            "会|hui4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "nong4/sui4/le5/hui4/zen3 me5 yang4 ?",
+          "de": "Und was passiert, wenn doch?",
+          "lit": "Wenn man etwas zerbrochen hat, wie wird es dann?"
+        },
+        {
+          "id": "h5-pc04-13",
+          "who": "xinyi",
+          "zh": "老人会担心，新的一年家里不太平安。",
+          "words": [
+            "老人|lao3 ren2",
+            "会|hui4",
+            "担心|dan1 xin1",
+            "新|xin1",
+            "的|de5",
+            "一|yi1",
+            "年|nian2",
+            "家|jia1",
+            "里|li3",
+            "不|bu4",
+            "太|tai4",
+            "平安|ping2 an1"
+          ],
+          "spoken": "lao3 ren2/hui4/dan1 xin1 , xin1/de5/yi4/nian2/jia1/li5/bu2/tai4/ping2 an1 .",
+          "de": "Die Älteren machen sich dann Sorgen, dass das neue Jahr für die Familie nicht ganz friedlich wird.",
+          "lit": "Die alten Leute werden sich sorgen, dass im neuen Jahr die Familie nicht sehr sicher ist."
+        },
+        {
+          "id": "h5-pc04-14",
+          "who": "haoran",
+          "zh": "其实……我得告诉你们一件事。",
+          "words": [
+            "其实|qi2 shi2",
+            "我|wo3",
+            "得|dei3",
+            "告诉|gao4 su5",
+            "你们|ni3 men5",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "qi2 shi2/wo2/dei3/gao4 su5/ni3 men5/yi2/jian4/shi4 .",
+          "de": "Also … ich muss euch etwas sagen.",
+          "lit": "Eigentlich … muss ich euch eine Sache sagen."
+        },
+        {
+          "id": "h5-pc04-15",
+          "who": "haoran",
+          "zh": "昨天吃年夜饭的时候，一个杯子掉在地上碎了。大家都以为是舅舅，因为他喝醉了。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "吃|chi1",
+            "年夜饭|nian2 ye4 fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "一|yi1",
+            "个|ge4",
+            "杯子|bei1 zi5",
+            "掉|diao4",
+            "在|zai4",
+            "地|di4",
+            "上|shang4",
+            "碎|sui4",
+            "了|le5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "以为|yi3 wei2",
+            "是|shi4",
+            "舅舅|jiu4 jiu5",
+            "因为|yin1 wei4",
+            "他|ta1",
+            "喝|he1",
+            "醉|zui4",
+            "了|le5"
+          ],
+          "spoken": "zuo2 tian1/chi1/nian2 ye4 fan4/de5/shi2 hou5 , yi2/ge5/bei1 zi5/diao4/zai4/di4/shang4/sui4/le5 . da4 jia1/dou1/yi3 wei2/shi4/jiu4 jiu5 , yin1 wei4/ta1/he1/zui4/le5 .",
+          "de": "Gestern beim Neujahrsessen ist ein Glas auf den Boden gefallen und zerbrochen. Alle dachten, es war der Onkel, weil er betrunken war.",
+          "lit": "Gestern, als wir das Neujahrsessen aßen, ist ein Glas auf den Boden gefallen und zerbrochen. Alle haben geglaubt, es war der Onkel, weil er betrunken war."
+        },
+        {
+          "id": "h5-pc04-16",
+          "who": "lena",
+          "zh": "对，我也以为是他。舅舅自己还说了对不起呢。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "也|ye3",
+            "以为|yi3 wei2",
+            "是|shi4",
+            "他|ta1",
+            "舅舅|jiu4 jiu5",
+            "自己|zi4 ji3",
+            "还|hai2",
+            "说|shuo1",
+            "了|le5",
+            "对不起|dui4 bu5 qi3",
+            "呢|ne5"
+          ],
+          "spoken": "dui4 , wo2/ye2/yi3 wei2/shi4/ta1 . jiu4 jiu5/zi4 ji3/hai2/shuo1/le5/dui4 bu5 qi3/ne5 .",
+          "de": "Stimmt, das dachte ich auch. Der Onkel hat sich sogar selbst entschuldigt.",
+          "lit": "Ja, ich habe auch geglaubt, dass er es war. Der Onkel selbst hat sogar Entschuldigung gesagt."
+        },
+        {
+          "id": "h5-pc04-17",
+          "who": "haoran",
+          "zh": "其实是我。我站起来拿点心，胳膊把杯子弄到地上了。",
+          "words": [
+            "其实|qi2 shi2",
+            "是|shi4",
+            "我|wo3",
+            "我|wo3",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "拿|na2",
+            "点心|dian3 xin5",
+            "胳膊|ge1 bo5",
+            "把|ba3",
+            "杯子|bei1 zi5",
+            "弄|nong4",
+            "到|dao4",
+            "地|di4",
+            "上|shang4",
+            "了|le5"
+          ],
+          "spoken": "qi2 shi2/shi4/wo3 . wo3/zhan4/qi3 lai5/na2/dian3 xin5 , ge1 bo5/ba3/bei1 zi5/nong4/dao4/di4/shang4/le5 .",
+          "de": "In Wahrheit war ich es. Ich bin aufgestanden, um mir Gebäck zu nehmen, und habe das Glas mit dem Arm vom Tisch gestoßen.",
+          "lit": "Eigentlich war ich es. Ich bin aufgestanden und habe Gebäck genommen, der Arm hat das Glas auf den Boden gebracht."
+        },
+        {
+          "id": "h5-pc04-18",
+          "who": "xinyi",
+          "zh": "那你怎么不说呢？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "不|bu4",
+            "说|shuo1",
+            "呢|ne5"
+          ],
+          "spoken": "na4/ni2/zen3 me5/bu4/shuo1/ne5 ?",
+          "de": "Und warum hast du nichts gesagt?",
+          "lit": "Warum hast du dann nichts gesagt?"
+        },
+        {
+          "id": "h5-pc04-19",
+          "who": "haoran",
+          "zh": "我刚想说，姥姥就看了我一眼，马上说：碎碎平安！大家都笑了，我就没说。",
+          "words": [
+            "我|wo3",
+            "刚|gang1",
+            "想|xiang3",
+            "说|shuo1",
+            "姥姥|lao3 lao5",
+            "就|jiu4",
+            "看|kan4",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "眼|yan3",
+            "马上|ma3 shang4",
+            "说|shuo1",
+            "碎|sui4",
+            "碎|sui4",
+            "平安|ping2 an1",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "我|wo3",
+            "就|jiu4",
+            "没|mei2",
+            "说|shuo1"
+          ],
+          "spoken": "wo3/gang1/xiang3/shuo1 , lao3 lao5/jiu4/kan4/le5/wo3/yi4/yan3 , ma3 shang4/shuo1 : sui4/sui4/ping2 an1 ! da4 jia1/dou1/xiao4/le5 , wo3/jiu4/mei2/shuo1 .",
+          "de": "Gerade wollte ich es sagen, da warf mir Oma einen Blick zu und rief sofort: suìsuì píng'ān! Alle lachten, also habe ich nichts gesagt.",
+          "lit": "Ich wollte gerade sprechen, da hat Oma mich einmal angesehen und sofort gesagt: Zerbrochen, zerbrochen, in Frieden! Alle haben gelacht, also habe ich nichts gesagt."
+        },
+        {
+          "id": "h5-pc04-20",
+          "who": "lena",
+          "zh": "碎碎平安到底是什么意思？昨天我没敢问。",
+          "words": [
+            "碎|sui4",
+            "碎|sui4",
+            "平安|ping2 an1",
+            "到底|dao4 di3",
+            "是|shi4",
+            "什么|shen2 me5",
+            "意思|yi4 si5",
+            "昨天|zuo2 tian1",
+            "我|wo3",
+            "没|mei2",
+            "敢|gan3",
+            "问|wen4"
+          ],
+          "spoken": "sui4/sui4/ping2 an1/dao4 di3/shi4/shen2 me5/yi4 si5 ? zuo2 tian1/wo3/mei2/gan3/wen4 .",
+          "de": "Was heißt suìsuì píng'ān eigentlich genau? Gestern habe ich mich nicht getraut zu fragen.",
+          "lit": "Was ist die Bedeutung von „zerbrochen, zerbrochen, in Frieden“ eigentlich? Gestern habe ich nicht gewagt zu fragen."
+        },
+        {
+          "id": "h5-pc04-21",
+          "who": "xinyi",
+          "zh": "碎和岁听起来一样。碎碎平安，就是岁岁平安，每年都平安。",
+          "words": [
+            "碎|sui4",
+            "和|he2",
+            "岁|sui4",
+            "听|ting1",
+            "起来|qi3 lai2",
+            "一样|yi2 yang4",
+            "碎|sui4",
+            "碎|sui4",
+            "平安|ping2 an1",
+            "就是|jiu4 shi4",
+            "岁|sui4",
+            "岁|sui4",
+            "平安|ping2 an1",
+            "每|mei3",
+            "年|nian2",
+            "都|dou1",
+            "平安|ping2 an1"
+          ],
+          "spoken": "sui4/he2/sui4/ting1/qi3 lai5/yi2 yang4 . sui4/sui4/ping2 an1 , jiu4 shi4/sui4/sui4/ping2 an1 , mei3/nian2/dou1/ping2 an1 .",
+          "de": "碎 „zerbrochen“ klingt wie 岁 „Jahr“. Aus suìsuì píng'ān wird also „jedes Jahr in Frieden“.",
+          "lit": "碎 und 岁 klingen gleich. Zerbrochen, zerbrochen, in Frieden ist eben Jahr für Jahr in Frieden, jedes Jahr ist sicher."
+        },
+        {
+          "id": "h5-pc04-22",
+          "who": "haoran",
+          "zh": "东西碎了，老人这么一说，坏事就变成好事了。",
+          "words": [
+            "东西|dong1 xi5",
+            "碎|sui4",
+            "了|le5",
+            "老人|lao3 ren2",
+            "这么|zhe4 me5",
+            "一|yi1",
+            "说|shuo1",
+            "坏|huai4",
+            "事|shi4",
+            "就|jiu4",
+            "变成|bian4 cheng2",
+            "好|hao3",
+            "事|shi4",
+            "了|le5"
+          ],
+          "spoken": "dong1 xi5/sui4/le5 , lao3 ren2/zhe4 me5/yi4/shuo1 , huai4/shi4/jiu4/bian4 cheng2/hao3/shi4/le5 .",
+          "de": "Geht etwas kaputt und die Älteren sagen das, wird aus dem Unglück etwas Gutes.",
+          "lit": "Wenn eine Sache zerbrochen ist und die alten Leute es so sagen, wird die schlechte Sache zu einer guten Sache."
+        },
+        {
+          "id": "h5-pc04-23",
+          "who": "lena",
+          "zh": "在德国也有差不多的说法。结婚以前，朋友们会把很多旧盘子扔在地上，越碎越好。",
+          "words": [
+            "在|zai4",
+            "德国|de2 guo2",
+            "也|ye3",
+            "有|you3",
+            "差不多|cha4 bu5 duo1",
+            "的|de5",
+            "说法|shuo1 fa3",
+            "结婚|jie2 hun1",
+            "以前|yi3 qian2",
+            "朋友|peng2 you5",
+            "们|men5",
+            "会|hui4",
+            "把|ba3",
+            "很|hen3",
+            "多|duo1",
+            "旧|jiu4",
+            "盘子|pan2 zi5",
+            "扔|reng1",
+            "在|zai4",
+            "地|di4",
+            "上|shang4",
+            "越|yue4",
+            "碎|sui4",
+            "越|yue4",
+            "好|hao3"
+          ],
+          "spoken": "zai4/de2 guo2/ye2/you3/cha4 bu5 duo1/de5/shuo1 fa3 . jie2 hun1/yi3 qian2 , peng2 you5/men5/hui4/ba2/hen3/duo1/jiu4/pan2 zi5/reng1/zai4/di4/shang4 , yue4/sui4/yue4/hao3 .",
+          "de": "In Deutschland gibt es etwas ganz Ähnliches. Vor der Hochzeit werfen Freunde viele alte Teller auf den Boden, je mehr Scherben, desto besser.",
+          "lit": "In Deutschland gibt es auch eine ähnliche Auffassung. Vor der Hochzeit werfen die Freunde viele alte Teller auf den Boden, je zerbrochener, desto besser."
+        },
+        {
+          "id": "h5-pc04-24",
+          "who": "lena",
+          "zh": "然后两个人要一起把地扫干净。",
+          "words": [
+            "然后|ran2 hou4",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "要|yao4",
+            "一起|yi4 qi3",
+            "把|ba3",
+            "地|di4",
+            "扫|sao3",
+            "干净|gan1 jing4"
+          ],
+          "spoken": "ran2 hou4/liang3/ge5/ren2/yao4/yi4 qi2/ba3/di4/sao3/gan1 jing4 .",
+          "de": "Danach müssen die beiden zusammen die Scherben aufkehren.",
+          "lit": "Dann müssen die zwei Personen zusammen den Boden sauber fegen."
+        },
+        {
+          "id": "h5-pc04-25",
+          "who": "haoran",
+          "zh": "扫地？春节的时候，这在中国可不行。",
+          "words": [
+            "扫|sao3",
+            "地|di4",
+            "春节|chun1 jie2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "这|zhe4",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "可|ke3",
+            "不行|bu4 xing2"
+          ],
+          "spoken": "sao3/di4 ? chun1 jie2/de5/shi2 hou5 , zhe4/zai4/zhong1 guo2/ke3/bu4 xing2 .",
+          "de": "Fegen? Am Frühlingsfest geht das in China gar nicht.",
+          "lit": "Den Boden fegen? Zur Zeit des Frühlingsfests geht das in China wirklich nicht."
+        },
+        {
+          "id": "h5-pc04-26",
+          "who": "lena",
+          "zh": "不是春节，是结婚以前。我们觉得，碎了的盘子会给两个人带来好的生活。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "春节|chun1 jie2",
+            "是|shi4",
+            "结婚|jie2 hun1",
+            "以前|yi3 qian2",
+            "我们|wo3 men5",
+            "觉得|jue2 de5",
+            "碎|sui4",
+            "了|le5",
+            "的|de5",
+            "盘子|pan2 zi5",
+            "会|hui4",
+            "给|gei3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "带|dai4",
+            "来|lai2",
+            "好|hao3",
+            "的|de5",
+            "生活|sheng1 huo2"
+          ],
+          "spoken": "bu2/shi4/chun1 jie2 , shi4/jie2 hun1/yi3 qian2 . wo3 men5/jue2 de5 , sui4/le5/de5/pan2 zi5/hui4/gei2/liang3/ge5/ren2/dai4/lai2/hao3/de5/sheng1 huo2 .",
+          "de": "Nicht am Frühlingsfest, vor der Hochzeit. Bei uns glaubt man, dass die Scherben den beiden ein gutes Leben bringen.",
+          "lit": "Nicht zum Frühlingsfest, sondern vor der Hochzeit. Wir finden, die zerbrochenen Teller bringen den zwei Personen ein gutes Leben."
+        },
+        {
+          "id": "h5-pc04-27",
+          "who": "xinyi",
+          "zh": "看来，中国人和德国人都希望，碎了的东西能变成好事。",
+          "words": [
+            "看来|kan4 lai2",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "和|he2",
+            "德国|de2 guo2",
+            "人|ren2",
+            "都|dou1",
+            "希望|xi1 wang4",
+            "碎|sui4",
+            "了|le5",
+            "的|de5",
+            "东西|dong1 xi5",
+            "能|neng2",
+            "变成|bian4 cheng2",
+            "好|hao3",
+            "事|shi4"
+          ],
+          "spoken": "kan4 lai2 , zhong1 guo2/ren2/he2/de2 guo2/ren2/dou1/xi1 wang4 , sui4/le5/de5/dong1 xi5/neng2/bian4 cheng2/hao3/shi4 .",
+          "de": "Chinesen und Deutsche hoffen also beide, dass aus Zerbrochenem etwas Gutes wird.",
+          "lit": "Anscheinend hoffen Chinesen und Deutsche beide, dass zerbrochene Dinge zu guten Sachen werden können."
+        },
+        {
+          "id": "h5-pc04-28",
+          "who": "haoran",
+          "zh": "所以昨天我也做了一件好事。",
+          "words": [
+            "所以|suo3 yi3",
+            "昨天|zuo2 tian1",
+            "我|wo3",
+            "也|ye3",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "好|hao3",
+            "事|shi4"
+          ],
+          "spoken": "suo2 yi3/zuo2 tian1/wo2/ye3/zuo4/le5/yi2/jian4/hao3/shi4 .",
+          "de": "Dann habe ich gestern also auch etwas Gutes getan.",
+          "lit": "Also habe ich gestern auch eine gute Sache gemacht."
+        },
+        {
+          "id": "h5-pc04-29",
+          "who": "xinyi",
+          "zh": "好吧。听众朋友们，你们家过年有什么讲究？欢迎给我们发信息。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "听众|ting1 zhong4",
+            "朋友|peng2 you5",
+            "们|men5",
+            "你们|ni3 men5",
+            "家|jia1",
+            "过年|guo4 nian2",
+            "有|you3",
+            "什么|shen2 me5",
+            "讲究|jiang3 jiu5",
+            "欢迎|huan1 ying2",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "信息|xin4 xi1"
+          ],
+          "spoken": "hao3/ba5 . ting1 zhong4/peng2 you5/men5 , ni3 men5/jia1/guo4 nian2/you3/shen2 me5/jiang3 jiu5 ? huan1 ying2/gei2/wo3 men5/fa1/xin4 xi1 .",
+          "de": "Na gut. Liebe Hörerinnen und Hörer, worauf legt ihr in eurer Familie an Neujahr Wert? Schreibt uns gern.",
+          "lit": "Gut. Liebe Zuhörerfreunde, welche Bräuche hat eure Familie beim Neujahrsfest? Willkommen, uns Nachrichten zu schicken."
+        },
+        {
+          "id": "h5-pc04-30",
+          "who": "lena",
+          "zh": "我得去帮阿姨了。今天不能扫地，可是我可以洗碗。",
+          "words": [
+            "我|wo3",
+            "得|dei3",
+            "去|qu4",
+            "帮|bang1",
+            "阿姨|a1 yi2",
+            "了|le5",
+            "今天|jin1 tian1",
+            "不|bu4",
+            "能|neng2",
+            "扫|sao3",
+            "地|di4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "洗|xi3",
+            "碗|wan3"
+          ],
+          "spoken": "wo2/dei3/qu4/bang1/a1 yi2/le5 . jin1 tian1/bu4/neng2/sao3/di4 , ke3 shi4/wo2/ke2 yi2/xi2/wan3 .",
+          "de": "Ich muss Haorans Mutter helfen gehen. Fegen darf ich heute nicht, aber abwaschen.",
+          "lit": "Ich muss gehen und Tante helfen. Heute kann ich nicht fegen, aber ich kann die Schüsseln waschen."
+        },
+        {
+          "id": "h5-pc04-31",
+          "who": "haoran",
+          "zh": "洗碗的时候可要小心，别再碎碎平安了。",
+          "words": [
+            "洗|xi3",
+            "碗|wan3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "可|ke3",
+            "要|yao4",
+            "小心|xiao3 xin1",
+            "别|bie2",
+            "再|zai4",
+            "碎|sui4",
+            "碎|sui4",
+            "平安|ping2 an1",
+            "了|le5"
+          ],
+          "spoken": "xi2/wan3/de5/shi2 hou5/ke3/yao4/xiao3 xin1 , bie2/zai4/sui4/sui4/ping2 an1/le5 .",
+          "de": "Pass beim Abwaschen bloß auf, nicht dass es wieder suìsuì píng'ān heißt.",
+          "lit": "Wenn du die Schüsseln wäschst, sei wirklich vorsichtig, nicht noch einmal zerbrochen, zerbrochen, in Frieden."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum sind die drei heute nicht zusammen?",
+          "options": [
+            "Xinyi feiert bei ihrer Familie, Lena und Haoran bei Haorans Familie; sie sprechen übers Netz.",
+            "Haoran ist krank.",
+            "Lena ist nach Hamburg geflogen."
+          ],
+          "answer": 0,
+          "at": "h5-pc04-03",
+          "from": "h5-pc04-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc04-05",
+          "q": {
+            "id": "h5-pc04-q1",
+            "zh": "丽娜早上想做什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "早上|zao3 shang5",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/zao3 shang5/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was wollte Lena am Morgen tun?"
+          },
+          "options": [
+            {
+              "id": "h5-pc04-q1a",
+              "zh": "她想帮阿姨扫地。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "帮|bang1",
+                "阿姨|a1 yi2",
+                "扫|sao3",
+                "地|di4"
+              ],
+              "spoken": "ta1/xiang3/bang1/a1 yi2/sao3/di4 .",
+              "de": "Sie wollte Haorans Mutter beim Fegen helfen."
+            },
+            {
+              "id": "h5-pc04-q1b",
+              "zh": "她想去买点心。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "去|qu4",
+                "买|mai3",
+                "点心|dian3 xin5"
+              ],
+              "spoken": "ta1/xiang3/qu4/mai2/dian3 xin5 .",
+              "de": "Sie wollte Gebäck kaufen gehen."
+            },
+            {
+              "id": "h5-pc04-q1c",
+              "zh": "她想贴福字。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "贴|tie1",
+                "福|fu2",
+                "字|zi4"
+              ],
+              "spoken": "ta1/xiang3/tie1/fu2/zi4 .",
+              "de": "Sie wollte 福-Zeichen aufkleben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc04-06",
+          "gap": 3,
+          "wrong": [
+            "讨厌|tao3 yan4",
+            "忘记|wang4 ji4"
+          ]
+        },
+        {
+          "q": "Warum fegt man am ersten Tag des Festes nicht?",
+          "options": [
+            "Man würde das Glück aus dem Haus kehren.",
+            "Am Feiertag arbeitet man überhaupt nicht.",
+            "Der Müll wird erst nach dem Fest abgeholt."
+          ],
+          "answer": 0,
+          "at": "h5-pc04-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc04-14",
+          "at": "h5-pc04-16",
+          "q": {
+            "id": "h5-pc04-q2",
+            "zh": "大家以为杯子是谁弄碎的？",
+            "words": [
+              "大家|da4 jia1",
+              "以为|yi3 wei2",
+              "杯子|bei1 zi5",
+              "是|shi4",
+              "谁|shei2",
+              "弄|nong4",
+              "碎|sui4",
+              "的|de5"
+            ],
+            "spoken": "da4 jia1/yi3 wei2/bei1 zi5/shi4/shei2/nong4/sui4/de5 ?",
+            "de": "Wer hat das Glas nach Meinung aller zerbrochen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc04-q2a",
+              "zh": "舅舅。",
+              "words": [
+                "舅舅|jiu4 jiu5"
+              ],
+              "spoken": "jiu4 jiu5 .",
+              "de": "Der Onkel."
+            },
+            {
+              "id": "h5-pc04-q2b",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h5-pc04-q2c",
+              "zh": "姥姥。",
+              "words": [
+                "姥姥|lao3 lao5"
+              ],
+              "spoken": "lao3 lao5 .",
+              "de": "Die Oma."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Haoran gestern beim Neujahrsessen getan?",
+          "options": [
+            "Er hat mit dem Arm ein Glas auf den Boden gestoßen.",
+            "Er hat zu viel Baijiu getrunken.",
+            "Er hat den Fisch fallen lassen."
+          ],
+          "answer": 0,
+          "at": "h5-pc04-17",
+          "from": "h5-pc04-15"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h5-pc04-17",
+            "h5-pc04-18",
+            "h5-pc04-19"
+          ]
+        },
+        {
+          "q": "Warum heißt suìsuì píng'ān „jedes Jahr in Frieden“?",
+          "options": [
+            "碎 „zerbrochen“ klingt wie 岁 „Jahr“.",
+            "Weil man es nur einmal im Jahr sagt.",
+            "Weil das Glas ein Jahr alt war."
+          ],
+          "answer": 0,
+          "at": "h5-pc04-21"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc04-23",
+          "q": {
+            "id": "h5-pc04-q3",
+            "zh": "在德国，结婚以前，朋友们会做什么？",
+            "words": [
+              "在|zai4",
+              "德国|de2 guo2",
+              "结婚|jie2 hun1",
+              "以前|yi3 qian2",
+              "朋友|peng2 you5",
+              "们|men5",
+              "会|hui4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zai4/de2 guo2 , jie2 hun1/yi3 qian2 , peng2 you5/men5/hui4/zuo4/shen2 me5 ?",
+            "de": "Was tun in Deutschland die Freunde vor einer Hochzeit?"
+          },
+          "options": [
+            {
+              "id": "h5-pc04-q3a",
+              "zh": "把很多旧盘子扔在地上。",
+              "words": [
+                "把|ba3",
+                "很|hen3",
+                "多|duo1",
+                "旧|jiu4",
+                "盘子|pan2 zi5",
+                "扔|reng1",
+                "在|zai4",
+                "地|di4",
+                "上|shang4"
+              ],
+              "spoken": "ba2/hen3/duo1/jiu4/pan2 zi5/reng1/zai4/di4/shang4 .",
+              "de": "Sie werfen viele alte Teller auf den Boden."
+            },
+            {
+              "id": "h5-pc04-q3b",
+              "zh": "给两个人贴福字。",
+              "words": [
+                "给|gei3",
+                "两|liang3",
+                "个|ge4",
+                "人|ren2",
+                "贴|tie1",
+                "福|fu2",
+                "字|zi4"
+              ],
+              "spoken": "gei2/liang3/ge5/ren2/tie1/fu2/zi4 .",
+              "de": "Sie kleben den beiden 福-Zeichen an."
+            },
+            {
+              "id": "h5-pc04-q3c",
+              "zh": "一起吃年夜饭。",
+              "words": [
+                "一起|yi4 qi3",
+                "吃|chi1",
+                "年夜饭|nian2 ye4 fan4"
+              ],
+              "spoken": "yi4 qi3/chi1/nian2 ye4 fan4 .",
+              "de": "Sie essen zusammen ein Neujahrsessen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-pc04-25"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "讲究|jiang3 jiu5",
+            "碎|sui4",
+            "醉|zui4",
+            "年夜饭|nian2 ye4 fan4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }
