@@ -33855,6 +33855,1388 @@
           "after": "h5-st25"
         }
       ]
+    },
+    {
+      "id": "h5-u26",
+      "title": "In den Bergen",
+      "goal": "Du lernst, über freiwillige Arbeit und Schulen auf dem Land zu sprechen, zu sagen, was fehlt, für eine gute Sache zu werben und dich herzlich zu verabschieden.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h5-l121",
+          "title": "Freiwillige gesucht",
+          "goal": "Du kannst einen Aufruf für Freiwillige verstehen, dich anmelden und sagen, was du möglichst und persönlich tun willst.",
+          "scene": "Eine Organisation sucht Freiwillige für eine Bergschule. Lena und Xinyi melden sich.",
+          "kind": "neu",
+          "words": [
+            "志愿者|zhi4 yuan4 zhe3",
+            "组织|zu3 zhi1",
+            "所|suo3",
+            "机构|ji1 gou4",
+            "开展|kai1 zhan3",
+            "设立|she4 li4",
+            "前来|qian2 lai2",
+            "接待|jie1 dai4",
+            "派|pai4",
+            "亲自|qin1 zi4",
+            "制订|zhi4 ding4"
+          ],
+          "grammar": [
+            "h5-g750"
+          ],
+          "sentences": [
+            "h5-l121-s01",
+            "h5-l121-s02",
+            "h5-l121-s03",
+            "h5-l121-s04",
+            "h5-l121-s05",
+            "h5-l121-s06",
+            "h5-l121-s09",
+            "h5-l121-s10",
+            "h5-l121-s11",
+            "h5-l121-s12",
+            "h5-l121-s13",
+            "h5-l121-s14",
+            "h5-l121-s17",
+            "h5-l121-s18",
+            "h5-l121-s19",
+            "h5-l121-s20",
+            "h5-l121-s21",
+            "h5-l121-s22",
+            "h5-l121-s25",
+            "h5-l121-s26",
+            "h5-l121-s27",
+            "h5-l121-s28",
+            "h5-l121-s29",
+            "h5-l121-s30",
+            "h5-l121-s31",
+            "h5-l121-s34",
+            "h5-l121-s35",
+            "h5-l121-s36",
+            "h5-l121-s37",
+            "h5-l121-s38",
+            "h5-l121-s41",
+            "h5-l121-s42",
+            "h5-l121-s43",
+            "h5-l121-s44",
+            "h5-l121-s49",
+            "h5-l121-s50"
+          ],
+          "practice": [
+            "h5-l121-s07",
+            "h5-l121-s08",
+            "h5-l121-s54",
+            "h5-l121-s15",
+            "h5-l121-s16",
+            "h5-l121-s55",
+            "h5-l121-s23",
+            "h5-l121-s24",
+            "h5-l121-s32",
+            "h5-l121-s33",
+            "h5-l121-s39",
+            "h5-l121-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l121-v01",
+            "h5-l121-v02",
+            "h5-l121-v03",
+            "h5-l121-v04",
+            "h5-l121-v05",
+            "h5-l121-v06",
+            "h5-l121-v07",
+            "h5-l121-v08",
+            "h5-l121-v09",
+            "h5-l121-v10",
+            "h5-l121-v11",
+            "h5-l121-v12"
+          ],
+          "drills": [
+            {
+              "s": "h5-l121-s03",
+              "gap": 0,
+              "wrong": [
+                "组织|zu3 zhi1",
+                "所|suo3"
+              ]
+            },
+            {
+              "s": "h5-l121-s19",
+              "gap": 0,
+              "wrong": [
+                "设立|she4 li4",
+                "开展|kai1 zhan3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "志愿者|zhi4 yuan4 zhe3",
+                "组织|zu3 zhi1",
+                "所|suo3"
+              ],
+              "sentences": [
+                "h5-l121-s01",
+                "h5-l121-s02",
+                "h5-l121-s03",
+                "h5-l121-s04",
+                "h5-l121-s05",
+                "h5-l121-s06"
+              ],
+              "practice": [
+                "h5-l121-s07",
+                "h5-l121-s08",
+                "h5-l121-s54"
+              ]
+            },
+            {
+              "words": [
+                "机构|ji1 gou4",
+                "开展|kai1 zhan3",
+                "设立|she4 li4"
+              ],
+              "sentences": [
+                "h5-l121-s09",
+                "h5-l121-s10",
+                "h5-l121-s11",
+                "h5-l121-s12",
+                "h5-l121-s13",
+                "h5-l121-s14"
+              ],
+              "practice": [
+                "h5-l121-s15",
+                "h5-l121-s16",
+                "h5-l121-s55"
+              ]
+            },
+            {
+              "words": [
+                "前来|qian2 lai2",
+                "接待|jie1 dai4",
+                "派|pai4"
+              ],
+              "sentences": [
+                "h5-l121-s17",
+                "h5-l121-s18",
+                "h5-l121-s19",
+                "h5-l121-s20",
+                "h5-l121-s21",
+                "h5-l121-s22"
+              ],
+              "practice": [
+                "h5-l121-s23",
+                "h5-l121-s24"
+              ]
+            },
+            {
+              "words": [
+                "亲自|qin1 zi4"
+              ],
+              "grammar": [
+                "h5-g750"
+              ],
+              "sentences": [
+                "h5-l121-s25",
+                "h5-l121-s26",
+                "h5-l121-s27",
+                "h5-l121-s28",
+                "h5-l121-s29",
+                "h5-l121-s30",
+                "h5-l121-s31"
+              ],
+              "practice": [
+                "h5-l121-s32",
+                "h5-l121-s33"
+              ]
+            },
+            {
+              "words": [
+                "制订|zhi4 ding4"
+              ],
+              "sentences": [
+                "h5-l121-s34",
+                "h5-l121-s35",
+                "h5-l121-s36",
+                "h5-l121-s37",
+                "h5-l121-s38",
+                "h5-l121-s41",
+                "h5-l121-s42"
+              ],
+              "practice": [
+                "h5-l121-s39",
+                "h5-l121-s40"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l121-s43",
+                "h5-l121-s44",
+                "h5-l121-s49",
+                "h5-l121-s50"
+              ],
+              "variants": [
+                "h5-l121-v01",
+                "h5-l121-v02",
+                "h5-l121-v03",
+                "h5-l121-v04",
+                "h5-l121-v05",
+                "h5-l121-v06",
+                "h5-l121-v07",
+                "h5-l121-v08",
+                "h5-l121-v09",
+                "h5-l121-v10",
+                "h5-l121-v11",
+                "h5-l121-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st46",
+          "title": "Freiwillige gesucht",
+          "goal": "Du liest einen Aufruf für Freiwillige und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l122",
+          "title": "Die Schule am Berg",
+          "goal": "Du kannst einfache Lebensbedingungen beschreiben, sagen, was fehlt, und erzählen, was gleich danach geschieht.",
+          "scene": "Die Schule liegt nahe dem Yi-Dorf. Es fehlt an vielem.",
+          "kind": "neu",
+          "words": [
+            "穷|qiong2",
+            "艰苦|jian1 ku3",
+            "缺乏|que1 fa2",
+            "不足|bu4 zu2",
+            "资源|zi1 yuan2",
+            "物质|wu4 zhi4",
+            "有限|you3 xian4",
+            "负担|fu4 dan1",
+            "差距|cha1 ju4",
+            "靠|kao4",
+            "便|bian4"
+          ],
+          "grammar": [
+            "h5-g751",
+            "h5-g752"
+          ],
+          "sentences": [
+            "h5-l122-s01",
+            "h5-l122-s02",
+            "h5-l122-s03",
+            "h5-l122-s04",
+            "h5-l122-s05",
+            "h5-l122-s06",
+            "h5-l122-s09",
+            "h5-l122-s10",
+            "h5-l122-s11",
+            "h5-l122-s12",
+            "h5-l122-s13",
+            "h5-l122-s14",
+            "h5-l122-s17",
+            "h5-l122-s18",
+            "h5-l122-s19",
+            "h5-l122-s20",
+            "h5-l122-s21",
+            "h5-l122-s22",
+            "h5-l122-s23",
+            "h5-l122-s26",
+            "h5-l122-s27",
+            "h5-l122-s28",
+            "h5-l122-s29",
+            "h5-l122-s30",
+            "h5-l122-s31",
+            "h5-l122-s34",
+            "h5-l122-s35",
+            "h5-l122-s36",
+            "h5-l122-s37",
+            "h5-l122-s38",
+            "h5-l122-s39",
+            "h5-l122-s42",
+            "h5-l122-s49",
+            "h5-l122-s50",
+            "h5-l122-s51",
+            "h5-l122-s52"
+          ],
+          "practice": [
+            "h5-l122-s07",
+            "h5-l122-s08",
+            "h5-l122-s54",
+            "h5-l122-s15",
+            "h5-l122-s16",
+            "h5-l122-s55",
+            "h5-l122-s24",
+            "h5-l122-s25",
+            "h5-l122-s32",
+            "h5-l122-s33",
+            "h5-l122-s40",
+            "h5-l122-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l122-v01",
+            "h5-l122-v02",
+            "h5-l122-v03",
+            "h5-l122-v04",
+            "h5-l122-v05",
+            "h5-l122-v06",
+            "h5-l122-v07",
+            "h5-l122-v08",
+            "h5-l122-v09",
+            "h5-l122-v10",
+            "h5-l122-v11",
+            "h5-l122-v12"
+          ],
+          "write": [
+            "艰苦|jian1 ku3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l122-s11",
+              "gap": 4,
+              "wrong": [
+                "派|pai4",
+                "设立|she4 li4"
+              ]
+            },
+            {
+              "s": "h5-l122-s27",
+              "gap": 5,
+              "wrong": [
+                "资源|zi1 yuan2",
+                "负担|fu4 dan1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "穷|qiong2",
+                "艰苦|jian1 ku3"
+              ],
+              "sentences": [
+                "h5-l122-s01",
+                "h5-l122-s02",
+                "h5-l122-s03",
+                "h5-l122-s04",
+                "h5-l122-s05",
+                "h5-l122-s06"
+              ],
+              "practice": [
+                "h5-l122-s07",
+                "h5-l122-s08",
+                "h5-l122-s54"
+              ]
+            },
+            {
+              "words": [
+                "缺乏|que1 fa2",
+                "不足|bu4 zu2",
+                "资源|zi1 yuan2"
+              ],
+              "sentences": [
+                "h5-l122-s09",
+                "h5-l122-s10",
+                "h5-l122-s11",
+                "h5-l122-s12",
+                "h5-l122-s13",
+                "h5-l122-s14"
+              ],
+              "practice": [
+                "h5-l122-s15",
+                "h5-l122-s16",
+                "h5-l122-s55"
+              ]
+            },
+            {
+              "words": [
+                "物质|wu4 zhi4",
+                "有限|you3 xian4",
+                "负担|fu4 dan1"
+              ],
+              "sentences": [
+                "h5-l122-s17",
+                "h5-l122-s18",
+                "h5-l122-s19",
+                "h5-l122-s20",
+                "h5-l122-s21",
+                "h5-l122-s22",
+                "h5-l122-s23"
+              ],
+              "practice": [
+                "h5-l122-s24",
+                "h5-l122-s25"
+              ]
+            },
+            {
+              "words": [
+                "差距|cha1 ju4",
+                "靠|kao4"
+              ],
+              "grammar": [
+                "h5-g751"
+              ],
+              "sentences": [
+                "h5-l122-s26",
+                "h5-l122-s27",
+                "h5-l122-s28",
+                "h5-l122-s29",
+                "h5-l122-s30",
+                "h5-l122-s31"
+              ],
+              "practice": [
+                "h5-l122-s32",
+                "h5-l122-s33"
+              ]
+            },
+            {
+              "words": [
+                "便|bian4"
+              ],
+              "grammar": [
+                "h5-g752"
+              ],
+              "sentences": [
+                "h5-l122-s34",
+                "h5-l122-s35",
+                "h5-l122-s36",
+                "h5-l122-s37",
+                "h5-l122-s38",
+                "h5-l122-s39",
+                "h5-l122-s42"
+              ],
+              "practice": [
+                "h5-l122-s40",
+                "h5-l122-s41"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l122-s49",
+                "h5-l122-s50",
+                "h5-l122-s51",
+                "h5-l122-s52"
+              ],
+              "variants": [
+                "h5-l122-v01",
+                "h5-l122-v02",
+                "h5-l122-v03",
+                "h5-l122-v04",
+                "h5-l122-v05",
+                "h5-l122-v06",
+                "h5-l122-v07",
+                "h5-l122-v08",
+                "h5-l122-v09",
+                "h5-l122-v10",
+                "h5-l122-v11",
+                "h5-l122-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv26",
+          "title": "Was fehlt, und was trotzdem geht",
+          "goal": "Du spielst Lena, fragst die Schulleiterin nach der Schule und besprichst deinen Unterricht.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l123",
+          "title": "Unterricht",
+          "goal": "Du kannst über Unterricht, Lernfortschritte und Zukunftswünsche sprechen und aus einer Beobachtung einen Schluss ziehen.",
+          "scene": "Lena unterrichtet Englisch und Musik. Die Kinder lernen schnell.",
+          "kind": "neu",
+          "words": [
+            "热爱|re4 ai4",
+            "未来|wei4 lai2",
+            "独立|du2 li4",
+            "伙伴|huo3 ban4",
+            "交换|jiao1 huan4",
+            "增强|zeng1 qiang2",
+            "增进|zeng1 jin4",
+            "提升|ti2 sheng1",
+            "促进|cu4 jin4",
+            "前进|qian2 jin4",
+            "可见|ke3 jian4"
+          ],
+          "grammar": [
+            "h5-g753"
+          ],
+          "sentences": [
+            "h5-l123-s01",
+            "h5-l123-s02",
+            "h5-l123-s03",
+            "h5-l123-s04",
+            "h5-l123-s05",
+            "h5-l123-s06",
+            "h5-l123-s09",
+            "h5-l123-s10",
+            "h5-l123-s11",
+            "h5-l123-s12",
+            "h5-l123-s13",
+            "h5-l123-s14",
+            "h5-l123-s17",
+            "h5-l123-s18",
+            "h5-l123-s19",
+            "h5-l123-s20",
+            "h5-l123-s21",
+            "h5-l123-s22",
+            "h5-l123-s25",
+            "h5-l123-s26",
+            "h5-l123-s27",
+            "h5-l123-s28",
+            "h5-l123-s29",
+            "h5-l123-s30",
+            "h5-l123-s34",
+            "h5-l123-s35",
+            "h5-l123-s36",
+            "h5-l123-s37",
+            "h5-l123-s38",
+            "h5-l123-s39",
+            "h5-l123-s42",
+            "h5-l123-s43",
+            "h5-l123-s45",
+            "h5-l123-s51",
+            "h5-l123-s52"
+          ],
+          "practice": [
+            "h5-l123-s07",
+            "h5-l123-s08",
+            "h5-l123-s54",
+            "h5-l123-s15",
+            "h5-l123-s16",
+            "h5-l123-s55",
+            "h5-l123-s23",
+            "h5-l123-s24",
+            "h5-l123-s31",
+            "h5-l123-s32",
+            "h5-l123-s33",
+            "h5-l123-s40",
+            "h5-l123-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l123-v01",
+            "h5-l123-v02",
+            "h5-l123-v03",
+            "h5-l123-v04",
+            "h5-l123-v05",
+            "h5-l123-v06",
+            "h5-l123-v07",
+            "h5-l123-v08",
+            "h5-l123-v09",
+            "h5-l123-v10",
+            "h5-l123-v11",
+            "h5-l123-v12"
+          ],
+          "write": [
+            "伙伴|huo3 ban4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l123-s04",
+              "gap": 11,
+              "wrong": [
+                "负担|fu4 dan1",
+                "有限|you3 xian4"
+              ]
+            },
+            {
+              "s": "h5-l123-s20",
+              "gap": 6,
+              "wrong": [
+                "独立|du2 li4",
+                "增强|zeng1 qiang2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "热爱|re4 ai4",
+                "未来|wei4 lai2"
+              ],
+              "sentences": [
+                "h5-l123-s01",
+                "h5-l123-s02",
+                "h5-l123-s03",
+                "h5-l123-s04",
+                "h5-l123-s05",
+                "h5-l123-s06"
+              ],
+              "practice": [
+                "h5-l123-s07",
+                "h5-l123-s08",
+                "h5-l123-s54"
+              ]
+            },
+            {
+              "words": [
+                "独立|du2 li4",
+                "伙伴|huo3 ban4"
+              ],
+              "sentences": [
+                "h5-l123-s09",
+                "h5-l123-s10",
+                "h5-l123-s11",
+                "h5-l123-s12",
+                "h5-l123-s13",
+                "h5-l123-s14"
+              ],
+              "practice": [
+                "h5-l123-s15",
+                "h5-l123-s16",
+                "h5-l123-s55"
+              ]
+            },
+            {
+              "words": [
+                "交换|jiao1 huan4",
+                "增强|zeng1 qiang2"
+              ],
+              "sentences": [
+                "h5-l123-s17",
+                "h5-l123-s18",
+                "h5-l123-s19",
+                "h5-l123-s20",
+                "h5-l123-s21",
+                "h5-l123-s22"
+              ],
+              "practice": [
+                "h5-l123-s23",
+                "h5-l123-s24"
+              ]
+            },
+            {
+              "words": [
+                "增进|zeng1 jin4",
+                "提升|ti2 sheng1",
+                "促进|cu4 jin4",
+                "前进|qian2 jin4"
+              ],
+              "sentences": [
+                "h5-l123-s25",
+                "h5-l123-s26",
+                "h5-l123-s27",
+                "h5-l123-s28",
+                "h5-l123-s29",
+                "h5-l123-s30"
+              ],
+              "practice": [
+                "h5-l123-s31",
+                "h5-l123-s32",
+                "h5-l123-s33"
+              ]
+            },
+            {
+              "words": [
+                "可见|ke3 jian4"
+              ],
+              "grammar": [
+                "h5-g753"
+              ],
+              "sentences": [
+                "h5-l123-s34",
+                "h5-l123-s35",
+                "h5-l123-s36",
+                "h5-l123-s37",
+                "h5-l123-s38",
+                "h5-l123-s39",
+                "h5-l123-s42"
+              ],
+              "practice": [
+                "h5-l123-s40",
+                "h5-l123-s41"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l123-s43",
+                "h5-l123-s45",
+                "h5-l123-s51",
+                "h5-l123-s52"
+              ],
+              "variants": [
+                "h5-l123-v01",
+                "h5-l123-v02",
+                "h5-l123-v03",
+                "h5-l123-v04",
+                "h5-l123-v05",
+                "h5-l123-v06",
+                "h5-l123-v07",
+                "h5-l123-v08",
+                "h5-l123-v09",
+                "h5-l123-v10",
+                "h5-l123-v11",
+                "h5-l123-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st26",
+          "title": "Das alte Wörterbuch",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l124",
+          "title": "Spenden",
+          "goal": "Du kannst um Spenden bitten, über Einsatz und Beiträge sprechen und sagen, was andere zum Mitmachen bewegt.",
+          "scene": "Xinyi sammelt im Netz Spenden für neue Bücher.",
+          "kind": "neu",
+          "words": [
+            "捐|juan1",
+            "付出|fu4 chu1",
+            "贡献|gong4 xian4",
+            "投入|tou2 ru4",
+            "大力|da4 li4",
+            "带动|dai4 dong4",
+            "促使|cu4 shi3",
+            "富|fu4",
+            "富有|fu4 you3",
+            "妇女|fu4 nv3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l124-s01",
+            "h5-l124-s02",
+            "h5-l124-s03",
+            "h5-l124-s04",
+            "h5-l124-s05",
+            "h5-l124-s06",
+            "h5-l124-s09",
+            "h5-l124-s10",
+            "h5-l124-s11",
+            "h5-l124-s12",
+            "h5-l124-s13",
+            "h5-l124-s14",
+            "h5-l124-s17",
+            "h5-l124-s18",
+            "h5-l124-s19",
+            "h5-l124-s20",
+            "h5-l124-s21",
+            "h5-l124-s22",
+            "h5-l124-s25",
+            "h5-l124-s26",
+            "h5-l124-s27",
+            "h5-l124-s28",
+            "h5-l124-s29",
+            "h5-l124-s30",
+            "h5-l124-s34",
+            "h5-l124-s35",
+            "h5-l124-s36",
+            "h5-l124-s37",
+            "h5-l124-s38",
+            "h5-l124-s39",
+            "h5-l124-s42",
+            "h5-l124-s43",
+            "h5-l124-s44",
+            "h5-l124-s45"
+          ],
+          "practice": [
+            "h5-l124-s07",
+            "h5-l124-s08",
+            "h5-l124-s15",
+            "h5-l124-s16",
+            "h5-l124-s23",
+            "h5-l124-s24",
+            "h5-l124-s31",
+            "h5-l124-s32",
+            "h5-l124-s33",
+            "h5-l124-s40",
+            "h5-l124-s41",
+            "h5-l124-s46",
+            "h5-l124-s47"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l124-v01",
+            "h5-l124-v02",
+            "h5-l124-v03",
+            "h5-l124-v04",
+            "h5-l124-v05",
+            "h5-l124-v06",
+            "h5-l124-v07",
+            "h5-l124-v08",
+            "h5-l124-v09",
+            "h5-l124-v10",
+            "h5-l124-v11",
+            "h5-l124-v12"
+          ],
+          "write": [
+            "贡献|gong4 xian4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l124-s02",
+              "gap": 12,
+              "wrong": [
+                "派|pai4",
+                "接待|jie1 dai4"
+              ]
+            },
+            {
+              "s": "h5-l124-s09",
+              "gap": 21,
+              "wrong": [
+                "负担|fu4 dan1",
+                "差距|cha1 ju4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "捐|juan1",
+                "付出|fu4 chu1"
+              ],
+              "sentences": [
+                "h5-l124-s01",
+                "h5-l124-s02",
+                "h5-l124-s03",
+                "h5-l124-s04",
+                "h5-l124-s05",
+                "h5-l124-s06"
+              ],
+              "practice": [
+                "h5-l124-s07",
+                "h5-l124-s08"
+              ]
+            },
+            {
+              "words": [
+                "贡献|gong4 xian4",
+                "投入|tou2 ru4"
+              ],
+              "sentences": [
+                "h5-l124-s09",
+                "h5-l124-s10",
+                "h5-l124-s11",
+                "h5-l124-s12",
+                "h5-l124-s13",
+                "h5-l124-s14"
+              ],
+              "practice": [
+                "h5-l124-s15",
+                "h5-l124-s16"
+              ]
+            },
+            {
+              "words": [
+                "大力|da4 li4",
+                "带动|dai4 dong4",
+                "促使|cu4 shi3"
+              ],
+              "sentences": [
+                "h5-l124-s17",
+                "h5-l124-s18",
+                "h5-l124-s19",
+                "h5-l124-s20",
+                "h5-l124-s21",
+                "h5-l124-s22"
+              ],
+              "practice": [
+                "h5-l124-s23",
+                "h5-l124-s24"
+              ]
+            },
+            {
+              "words": [
+                "富|fu4",
+                "富有|fu4 you3",
+                "妇女|fu4 nv3"
+              ],
+              "sentences": [
+                "h5-l124-s25",
+                "h5-l124-s26",
+                "h5-l124-s27",
+                "h5-l124-s28",
+                "h5-l124-s29",
+                "h5-l124-s30"
+              ],
+              "practice": [
+                "h5-l124-s31",
+                "h5-l124-s32",
+                "h5-l124-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l124-s34",
+                "h5-l124-s35",
+                "h5-l124-s36",
+                "h5-l124-s37",
+                "h5-l124-s38",
+                "h5-l124-s39"
+              ],
+              "practice": [
+                "h5-l124-s40",
+                "h5-l124-s41"
+              ],
+              "variants": [
+                "h5-l124-v01",
+                "h5-l124-v02",
+                "h5-l124-v03",
+                "h5-l124-v04",
+                "h5-l124-v05",
+                "h5-l124-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l124-s42",
+                "h5-l124-s43",
+                "h5-l124-s44",
+                "h5-l124-s45"
+              ],
+              "practice": [
+                "h5-l124-s46",
+                "h5-l124-s47"
+              ],
+              "variants": [
+                "h5-l124-v07",
+                "h5-l124-v08",
+                "h5-l124-v09",
+                "h5-l124-v10",
+                "h5-l124-v11",
+                "h5-l124-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr26",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Freiwillige gesucht“, „Die Schule am Berg“, „Unterricht“ und „Spenden“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l125",
+          "title": "Abschied",
+          "goal": "Du kannst Spenden in Empfang nehmen, über Rücksicht und Mitgefühl sprechen und dich förmlich und herzlich verabschieden.",
+          "scene": "Nach einer Woche verabschieden sich alle. Die Kinder wollen Briefe schreiben.",
+          "kind": "neu",
+          "words": [
+            "接收|jie1 shou1",
+            "及|ji2",
+            "爱护|ai4 hu4",
+            "对待|dui4 dai4",
+            "同情|tong2 qing2",
+            "满足|man3 zu2",
+            "令|ling4",
+            "因而|yin1 er2",
+            "以|yi3",
+            "握手|wo4 shou3",
+            "访问|fang3 wen4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l125-s01",
+            "h5-l125-s02",
+            "h5-l125-s03",
+            "h5-l125-s04",
+            "h5-l125-s05",
+            "h5-l125-s06",
+            "h5-l125-s09",
+            "h5-l125-s10",
+            "h5-l125-s11",
+            "h5-l125-s12",
+            "h5-l125-s13",
+            "h5-l125-s14",
+            "h5-l125-s17",
+            "h5-l125-s18",
+            "h5-l125-s19",
+            "h5-l125-s20",
+            "h5-l125-s21",
+            "h5-l125-s22",
+            "h5-l125-s23",
+            "h5-l125-s27",
+            "h5-l125-s28",
+            "h5-l125-s29",
+            "h5-l125-s30",
+            "h5-l125-s31",
+            "h5-l125-s32",
+            "h5-l125-s36",
+            "h5-l125-s37",
+            "h5-l125-s38",
+            "h5-l125-s39",
+            "h5-l125-s40",
+            "h5-l125-s43",
+            "h5-l125-s44",
+            "h5-l125-s45",
+            "h5-l125-s46"
+          ],
+          "practice": [
+            "h5-l125-s07",
+            "h5-l125-s08",
+            "h5-l125-s15",
+            "h5-l125-s16",
+            "h5-l125-s24",
+            "h5-l125-s25",
+            "h5-l125-s33",
+            "h5-l125-s34",
+            "h5-l125-s35",
+            "h5-l125-s41",
+            "h5-l125-s42",
+            "h5-l125-s47",
+            "h5-l125-s48"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l125-v01",
+            "h5-l125-v02",
+            "h5-l125-v03",
+            "h5-l125-v04",
+            "h5-l125-v05",
+            "h5-l125-v06",
+            "h5-l125-v07",
+            "h5-l125-v08",
+            "h5-l125-v09",
+            "h5-l125-v10",
+            "h5-l125-v11",
+            "h5-l125-v12"
+          ],
+          "write": [
+            "访问|fang3 wen4",
+            "令|ling4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l125-s10",
+              "gap": 6,
+              "wrong": [
+                "接收|jie1 shou1",
+                "及|ji2"
+              ]
+            },
+            {
+              "s": "h5-l125-s27",
+              "gap": 8,
+              "wrong": [
+                "可见|ke3 jian4",
+                "亲自|qin1 zi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "接收|jie1 shou1",
+                "及|ji2"
+              ],
+              "sentences": [
+                "h5-l125-s01",
+                "h5-l125-s02",
+                "h5-l125-s03",
+                "h5-l125-s04",
+                "h5-l125-s05",
+                "h5-l125-s06"
+              ],
+              "practice": [
+                "h5-l125-s07",
+                "h5-l125-s08"
+              ]
+            },
+            {
+              "words": [
+                "爱护|ai4 hu4",
+                "对待|dui4 dai4"
+              ],
+              "sentences": [
+                "h5-l125-s09",
+                "h5-l125-s10",
+                "h5-l125-s11",
+                "h5-l125-s12",
+                "h5-l125-s13",
+                "h5-l125-s14"
+              ],
+              "practice": [
+                "h5-l125-s15",
+                "h5-l125-s16"
+              ]
+            },
+            {
+              "words": [
+                "同情|tong2 qing2",
+                "满足|man3 zu2",
+                "令|ling4"
+              ],
+              "sentences": [
+                "h5-l125-s17",
+                "h5-l125-s18",
+                "h5-l125-s19",
+                "h5-l125-s20",
+                "h5-l125-s21",
+                "h5-l125-s22",
+                "h5-l125-s23"
+              ],
+              "practice": [
+                "h5-l125-s24",
+                "h5-l125-s25"
+              ]
+            },
+            {
+              "words": [
+                "因而|yin1 er2",
+                "以|yi3",
+                "握手|wo4 shou3",
+                "访问|fang3 wen4"
+              ],
+              "sentences": [
+                "h5-l125-s27",
+                "h5-l125-s28",
+                "h5-l125-s29",
+                "h5-l125-s30",
+                "h5-l125-s31",
+                "h5-l125-s32"
+              ],
+              "practice": [
+                "h5-l125-s33",
+                "h5-l125-s34",
+                "h5-l125-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l125-s36",
+                "h5-l125-s37",
+                "h5-l125-s38",
+                "h5-l125-s39",
+                "h5-l125-s40"
+              ],
+              "practice": [
+                "h5-l125-s41",
+                "h5-l125-s42"
+              ],
+              "variants": [
+                "h5-l125-v01",
+                "h5-l125-v02",
+                "h5-l125-v03",
+                "h5-l125-v04",
+                "h5-l125-v05",
+                "h5-l125-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l125-s43",
+                "h5-l125-s44",
+                "h5-l125-s45",
+                "h5-l125-s46"
+              ],
+              "practice": [
+                "h5-l125-s47",
+                "h5-l125-s48"
+              ],
+              "variants": [
+                "h5-l125-v07",
+                "h5-l125-v08",
+                "h5-l125-v09",
+                "h5-l125-v10",
+                "h5-l125-v11",
+                "h5-l125-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc26",
+          "title": "Was wir mitnehmen",
+          "goal": "Du hörst eine Folge über Spenden, Schulen auf dem Land und eine Woche als Freiwillige und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t26",
+          "title": "Test: In den Bergen",
+          "goal": "Du zeigst, dass du über freiwillige Arbeit, Schulen auf dem Land und Spenden sprechen und 尽量/亲自, …，便… und …，可见… nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l121-s02",
+            "h5-l121-s10",
+            "h5-l121-s19",
+            "h5-l121-s20",
+            "h5-l121-s25",
+            "h5-l121-s27",
+            "h5-l121-s34",
+            "h5-l121-s36",
+            "h5-l121-s44",
+            "h5-l122-s04",
+            "h5-l122-s10",
+            "h5-l122-s12",
+            "h5-l122-s17",
+            "h5-l122-s20",
+            "h5-l122-s27",
+            "h5-l122-s29",
+            "h5-l122-s35",
+            "h5-l122-s31",
+            "h5-l123-s03",
+            "h5-l123-s06",
+            "h5-l123-s09",
+            "h5-l123-s11",
+            "h5-l123-s18",
+            "h5-l123-s21",
+            "h5-l123-s26",
+            "h5-l123-s28",
+            "h5-l123-s34",
+            "h5-l124-s02",
+            "h5-l124-s05",
+            "h5-l124-s09",
+            "h5-l124-s12",
+            "h5-l124-s17",
+            "h5-l124-s19",
+            "h5-l124-s21",
+            "h5-l124-s27",
+            "h5-l124-s35",
+            "h5-l125-s02",
+            "h5-l125-s09",
+            "h5-l125-s12",
+            "h5-l125-s18",
+            "h5-l125-s19",
+            "h5-l125-s21",
+            "h5-l125-s27",
+            "h5-l125-s30",
+            "h5-l125-s46"
+          ],
+          "write": [
+            "艰苦|jian1 ku3",
+            "伙伴|huo3 ban4",
+            "贡献|gong4 xian4",
+            "访问|fang3 wen4",
+            "令|ling4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l121-s02",
+                "h5-l121-s10",
+                "h5-l121-s19",
+                "h5-l121-s20",
+                "h5-l121-s25",
+                "h5-l121-s27",
+                "h5-l121-s34",
+                "h5-l121-s36"
+              ]
+            },
+            {
+              "review": [
+                "h5-l121-s44",
+                "h5-l122-s04",
+                "h5-l122-s10",
+                "h5-l122-s12",
+                "h5-l122-s17",
+                "h5-l122-s20",
+                "h5-l122-s27",
+                "h5-l122-s29"
+              ]
+            },
+            {
+              "review": [
+                "h5-l122-s35",
+                "h5-l122-s31",
+                "h5-l123-s03",
+                "h5-l123-s06",
+                "h5-l123-s09",
+                "h5-l123-s11",
+                "h5-l123-s18",
+                "h5-l123-s21"
+              ]
+            },
+            {
+              "review": [
+                "h5-l123-s26",
+                "h5-l123-s28",
+                "h5-l123-s34",
+                "h5-l124-s02",
+                "h5-l124-s05",
+                "h5-l124-s09",
+                "h5-l124-s12",
+                "h5-l124-s17"
+              ]
+            },
+            {
+              "review": [
+                "h5-l124-s19",
+                "h5-l124-s21",
+                "h5-l124-s27",
+                "h5-l124-s35",
+                "h5-l125-s02",
+                "h5-l125-s09",
+                "h5-l125-s12",
+                "h5-l125-s18"
+              ]
+            },
+            {
+              "review": [
+                "h5-l125-s19",
+                "h5-l125-s21",
+                "h5-l125-s27",
+                "h5-l125-s30",
+                "h5-l125-s46"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-st26-zeichen",
+          "after": "h5-st26"
+        },
+        {
+          "id": "h5-u26-zeichen",
+          "after": "h5-pc26"
+        }
+      ]
     }
   ]
 }

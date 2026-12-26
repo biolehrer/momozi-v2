@@ -24660,6 +24660,1129 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc26",
+      "title": "Was wir mitnehmen",
+      "scene": "Am Tag nach der Rückkehr erzählen Lena und Xinyi von ihrer Woche an der Schule in den Bergen.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc26-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。我昨天刚从云南回来，现在还有点儿累。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "昨天|zuo2 tian1",
+            "刚|gang1",
+            "从|cong2",
+            "云南|yun2 nan2",
+            "回来|hui2 lai2",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "有点儿|you3 dian3 r5",
+            "累|lei4"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 . wo3/zuo2 tian1/gang1/cong2/yun2 nan2/hui2 lai5 , xian4 zai4/hai2/you2 dian3 r5/lei4 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi. Ich bin gestern erst aus Yunnan zurückgekommen und noch etwas müde.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi. Ich bin gestern gerade aus Yunnan zurückgekommen, jetzt bin ich noch ein bisschen müde."
+        },
+        {
+          "id": "h5-pc26-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们请来了丽娜。这个星期，她和欣怡在云南山区的一所小学当了志愿者。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "丽娜|li4 na4",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "她|ta1",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "在|zai4",
+            "云南|yun2 nan2",
+            "山区|shan1 qu1",
+            "的|de5",
+            "一|yi1",
+            "所|suo3",
+            "小学|xiao3 xue2",
+            "当|dang1",
+            "了|le5",
+            "志愿者|zhi4 yuan4 zhe3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/qing3/lai2/le5/li4 na4 . zhe4 ge5/xing1 qi1 , ta1/he2/xin1 yi2/zai4/yun2 nan2/shan1 qu1/de5/yi4/suo2/xiao3 xue2/dang1/le5/zhi4 yuan4 zhe3 .",
+          "de": "Ich bin Haoran. Heute haben wir Lena eingeladen. Diese Woche waren sie und Xinyi Freiwillige an einer Grundschule in den Bergen von Yunnan.",
+          "lit": "Ich bin Haoran. Heute haben wir Lena eingeladen. Diese Woche waren sie und Xinyi an einer Grundschule im Berggebiet von Yunnan Freiwillige."
+        },
+        {
+          "id": "h5-pc26-03",
+          "who": "lena",
+          "zh": "大家好！",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3"
+          ],
+          "spoken": "da4 jia1/hao3 !",
+          "de": "Hallo zusammen!",
+          "lit": "Hallo alle!"
+        },
+        {
+          "id": "h5-pc26-04",
+          "who": "xinyi",
+          "zh": "首先要谢谢大家。我们在网上请大家捐书，目标是两万块钱，没想到第二天早上就超过了三万块，一共有八百多人捐了钱。",
+          "words": [
+            "首先|shou3 xian1",
+            "要|yao4",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "我们|wo3 men5",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "请|qing3",
+            "大家|da4 jia1",
+            "捐|juan1",
+            "书|shu1",
+            "目标|mu4 biao1",
+            "是|shi4",
+            "两|liang3",
+            "万|wan4",
+            "块|kuai4",
+            "钱|qian2",
+            "没|mei2",
+            "想|xiang3",
+            "到|dao4",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "就|jiu4",
+            "超过|chao1 guo4",
+            "了|le5",
+            "三|san1",
+            "万|wan4",
+            "块|kuai4",
+            "一共|yi2 gong4",
+            "有|you3",
+            "八|ba1",
+            "百|bai3",
+            "多|duo1",
+            "人|ren2",
+            "捐|juan1",
+            "了|le5",
+            "钱|qian2"
+          ],
+          "spoken": "shou3 xian1/yao4/xie4 xie5/da4 jia1 . wo3 men5/zai4/wang3 shang5/qing3/da4 jia1/juan1/shu1 , mu4 biao1/shi4/liang3/wan4/kuai4/qian2 , mei2/xiang3/dao4/di4/er4/tian1/zao3 shang5/jiu4/chao1 guo4/le5/san1/wan4/kuai4 , yi2 gong4/you3/ba1/bai3/duo1/ren2/juan1/le5/qian2 .",
+          "de": "Zuerst einmal danke an alle. Wir haben im Netz um Bücherspenden gebeten, das Ziel waren zwanzigtausend Yuan, und unerwartet waren es am nächsten Morgen schon über dreißigtausend, insgesamt haben über achthundert Menschen gespendet.",
+          "lit": "Zuerst wollen wir allen danken. Wir haben im Netz alle gebeten, Bücher zu spenden, das Ziel waren zwanzigtausend Kuai, wir hatten nicht gedacht, dass es am zweiten Tag morgens schon über dreißigtausend Kuai sein würden, insgesamt haben über achthundert Menschen Geld gespendet."
+        },
+        {
+          "id": "h5-pc26-05",
+          "who": "haoran",
+          "zh": "很多都是我们的听众。还有一个人捐了五千块，没有留名字。欣怡到现在还觉得是我。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "都|dou1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "听众|ting1 zhong4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "捐|juan1",
+            "了|le5",
+            "五|wu3",
+            "千|qian1",
+            "块|kuai4",
+            "没有|mei2 you3",
+            "留|liu2",
+            "名字|ming2 zi5",
+            "欣怡|xin1 yi2",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "觉得|jue2 de5",
+            "是|shi4",
+            "我|wo3"
+          ],
+          "spoken": "hen3/duo1/dou1/shi4/wo3 men5/de5/ting1 zhong4 . hai2/you3/yi2/ge5/ren2/juan1/le5/wu3/qian1/kuai4 , mei2 you3/liu2/ming2 zi5 . xin1 yi2/dao4/xian4 zai4/hai2/jue2 de5/shi4/wo3 .",
+          "de": "Viele davon sind unsere Hörer. Und einer hat fünftausend gespendet, ohne einen Namen zu hinterlassen. Xinyi glaubt bis heute, dass ich es war.",
+          "lit": "Viele sind unsere Hörer. Es gibt noch einen Menschen, der fünftausend Kuai gespendet und keinen Namen hinterlassen hat. Xinyi glaubt bis jetzt noch, dass ich es bin."
+        },
+        {
+          "id": "h5-pc26-06",
+          "who": "lena",
+          "zh": "江主任的出版社也送了五百本儿童书。用大家的钱买的一千多本书，下个星期就到，学校的老师会帮忙接收。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "的|de5",
+            "出版社|chu1 ban3 she4",
+            "也|ye3",
+            "送|song4",
+            "了|le5",
+            "五|wu3",
+            "百|bai3",
+            "本|ben3",
+            "儿童|er2 tong2",
+            "书|shu1",
+            "用|yong4",
+            "大家|da4 jia1",
+            "的|de5",
+            "钱|qian2",
+            "买|mai3",
+            "的|de5",
+            "一|yi1",
+            "千|qian1",
+            "多|duo1",
+            "本|ben3",
+            "书|shu1",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "就|jiu4",
+            "到|dao4",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "老师|lao3 shi1",
+            "会|hui4",
+            "帮忙|bang1 mang2",
+            "接收|jie1 shou1"
+          ],
+          "spoken": "jiang1/zhu3 ren4/de5/chu1 ban3 she4/ye3/song4/le5/wu2/bai2/ben3/er2 tong2/shu1 . yong4/da4 jia1/de5/qian2/mai3/de5/yi4/qian1/duo1/ben3/shu1 , xia4/ge5/xing1 qi1/jiu4/dao4 , xue2 xiao4/de5/lao3 shi1/hui4/bang1 mang2/jie1 shou1 .",
+          "de": "Der Verlag von Frau Jiang hat außerdem fünfhundert Kinderbücher geschickt. Und die über tausend Bücher, die von eurem Geld gekauft wurden, kommen nächste Woche an; die Lehrer der Schule nehmen sie entgegen.",
+          "lit": "Der Verlag von Direktorin Jiang hat auch fünfhundert Kinderbücher geschenkt. Die über tausend Bücher, mit dem Geld aller gekauft, kommen nächste Woche an, die Lehrer der Schule werden helfen, sie entgegenzunehmen."
+        },
+        {
+          "id": "h5-pc26-07",
+          "who": "xinyi",
+          "zh": "丽娜，去以前，你觉得山里的学校会是什么样子？",
+          "words": [
+            "丽娜|li4 na4",
+            "去|qu4",
+            "以前|yi3 qian2",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "学校|xue2 xiao4",
+            "会|hui4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "样子|yang4 zi5"
+          ],
+          "spoken": "li4 na4 , qu4/yi3 qian2 , ni3/jue2 de5/shan1/li5/de5/xue2 xiao4/hui4/shi4/shen2 me5/yang4 zi5 ?",
+          "de": "Lena, wie hast du dir die Schule in den Bergen vorher vorgestellt?",
+          "lit": "Lena, bevor ihr hingefahren seid, wie fandest du, ist die Schule in den Bergen?"
+        },
+        {
+          "id": "h5-pc26-08",
+          "who": "lena",
+          "zh": "我以为条件会很艰苦。条件的确艰苦：冬天教室很冷，一百一十二个学生，只有六个老师。",
+          "words": [
+            "我|wo3",
+            "以为|yi3 wei2",
+            "条件|tiao2 jian4",
+            "会|hui4",
+            "很|hen3",
+            "艰苦|jian1 ku3",
+            "条件|tiao2 jian4",
+            "的确|di2 que4",
+            "艰苦|jian1 ku3",
+            "冬天|dong1 tian1",
+            "教室|jiao4 shi4",
+            "很|hen3",
+            "冷|leng3",
+            "一|yi1",
+            "百|bai3",
+            "一|yi1",
+            "十|shi2",
+            "二|er4",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "只有|zhi3 you3",
+            "六|liu4",
+            "个|ge4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "wo2/yi3 wei2/tiao2 jian4/hui4/hen3/jian1 ku3 . tiao2 jian4/di2 que4/jian1 ku3 : dong1 tian1/jiao4 shi4/hen2/leng3 , yi4/bai3/yi1/shi2/er4/ge5/xue2 sheng1 , zhi2 you3/liu4/ge5/lao3 shi1 .",
+          "de": "Ich dachte, die Bedingungen wären sehr hart. Und hart sind sie wirklich: Im Winter sind die Klassenzimmer kalt, und für hundertzwölf Schüler gibt es nur sechs Lehrer.",
+          "lit": "Ich dachte, die Bedingungen würden sehr mühsam sein. Die Bedingungen sind tatsächlich mühsam: Im Winter sind die Klassenzimmer sehr kalt, hundertzwölf Schüler, es gibt nur sechs Lehrer."
+        },
+        {
+          "id": "h5-pc26-09",
+          "who": "haoran",
+          "zh": "国家不管这些学校吗？",
+          "words": [
+            "国家|guo2 jia1",
+            "不管|bu4 guan3",
+            "这些|zhe4 xie1",
+            "学校|xue2 xiao4",
+            "吗|ma5"
+          ],
+          "spoken": "guo2 jia1/bu4 guan3/zhe4 xie1/xue2 xiao4/ma5 ?",
+          "de": "Kümmert sich der Staat nicht um diese Schulen?",
+          "lit": "Kümmert sich der Staat nicht um diese Schulen?"
+        },
+        {
+          "id": "h5-pc26-10",
+          "who": "xinyi",
+          "zh": "国家这几年投入了很多。比如从二零一一年起，山区的孩子在学校吃午饭，国家给钱，现在每个孩子每天五块钱。",
+          "words": [
+            "国家|guo2 jia1",
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "投入|tou2 ru4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "比如|bi3 ru2",
+            "从|cong2",
+            "二|er4",
+            "零|ling2",
+            "一|yi1",
+            "一|yi1",
+            "年|nian2",
+            "起|qi3",
+            "山区|shan1 qu1",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "吃|chi1",
+            "午饭|wu3 fan4",
+            "国家|guo2 jia1",
+            "给|gei3",
+            "钱|qian2",
+            "现在|xian4 zai4",
+            "每|mei3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "每|mei3",
+            "天|tian1",
+            "五|wu3",
+            "块|kuai4",
+            "钱|qian2"
+          ],
+          "spoken": "guo2 jia1/zhe4/ji3/nian2/tou2 ru4/le5/hen3/duo1 . bi3 ru2/cong2/er4/ling2/yi1/yi1/nian2/qi3 , shan1 qu1/de5/hai2 zi5/zai4/xue2 xiao4/chi1/wu3 fan4 , guo2 jia1/gei3/qian2 , xian4 zai4/mei3/ge5/hai2 zi5/mei3/tian1/wu3/kuai4/qian2 .",
+          "de": "Der Staat hat in den letzten Jahren viel investiert. Seit 2011 zum Beispiel essen die Kinder in den Bergen mittags in der Schule, der Staat bezahlt das, heute fünf Yuan pro Kind und Tag.",
+          "lit": "Der Staat hat in diesen Jahren viel hineingesteckt. Zum Beispiel ab 2011 essen die Kinder der Berggebiete in der Schule Mittag, der Staat gibt Geld, jetzt jedes Kind jeden Tag fünf Kuai."
+        },
+        {
+          "id": "h5-pc26-11",
+          "who": "lena",
+          "zh": "前几年就已经有三千八百多万个孩子吃上了这顿饭。",
+          "words": [
+            "前|qian2",
+            "几|ji3",
+            "年|nian2",
+            "就|jiu4",
+            "已经|yi3 jing1",
+            "有|you3",
+            "三|san1",
+            "千|qian1",
+            "八|ba1",
+            "百|bai3",
+            "多|duo1",
+            "万|wan4",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "吃|chi1",
+            "上|shang4",
+            "了|le5",
+            "这|zhe4",
+            "顿|dun4",
+            "饭|fan4"
+          ],
+          "spoken": "qian2/ji3/nian2/jiu4/yi3 jing1/you3/san1/qian1/ba1/bai3/duo1/wan4/ge5/hai2 zi5/chi1/shang4/le5/zhe4/dun4/fan4 .",
+          "de": "Schon vor ein paar Jahren bekamen über achtunddreißig Millionen Kinder dieses Essen.",
+          "lit": "Schon vor einigen Jahren gab es schon über achtunddreißig Millionen Kinder, die diese Mahlzeit zu essen bekamen."
+        },
+        {
+          "id": "h5-pc26-12",
+          "who": "haoran",
+          "zh": "还有希望工程，我小时候就听说过。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "希望|xi1 wang4",
+            "工程|gong1 cheng2",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "就|jiu4",
+            "听说|ting1 shuo1",
+            "过|guo4"
+          ],
+          "spoken": "hai2/you3/xi1 wang4/gong1 cheng2 , wo2/xiao3 shi2 hou5/jiu4/ting1 shuo1/guo4 .",
+          "de": "Und dann gibt es noch das Projekt Hoffnung, davon habe ich schon als Kind gehört.",
+          "lit": "Es gibt noch das Hoffnungsprojekt, als ich klein war, habe ich schon davon gehört."
+        },
+        {
+          "id": "h5-pc26-13",
+          "who": "xinyi",
+          "zh": "对，希望工程是一九八九年开始的，到二零二四年，一共建了两万一千多所学校。",
+          "words": [
+            "对|dui4",
+            "希望|xi1 wang4",
+            "工程|gong1 cheng2",
+            "是|shi4",
+            "一|yi1",
+            "九|jiu3",
+            "八|ba1",
+            "九|jiu3",
+            "年|nian2",
+            "开始|kai1 shi3",
+            "的|de5",
+            "到|dao4",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "四|si4",
+            "年|nian2",
+            "一共|yi2 gong4",
+            "建|jian4",
+            "了|le5",
+            "两|liang3",
+            "万一|wan4 yi1",
+            "千|qian1",
+            "多|duo1",
+            "所|suo3",
+            "学校|xue2 xiao4"
+          ],
+          "spoken": "dui4 , xi1 wang4/gong1 cheng2/shi4/yi4/jiu3/ba1/jiu3/nian2/kai1 shi3/de5 , dao4/er4/ling2/er4/si4/nian2 , yi2 gong4/jian4/le5/liang3/wan4 yi1/qian1/duo1/suo3/xue2 xiao4 .",
+          "de": "Genau, das Projekt Hoffnung hat 1989 angefangen, bis 2024 wurden damit insgesamt über einundzwanzigtausend Schulen gebaut.",
+          "lit": "Richtig, das Hoffnungsprojekt hat 1989 angefangen, bis 2024 wurden insgesamt über einundzwanzigtausend Schulen gebaut."
+        },
+        {
+          "id": "h5-pc26-14",
+          "who": "lena",
+          "zh": "可是我觉得，学校缺乏的不只是钱和书，还有老师。很多年轻老师不想到山里去。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "学校|xue2 xiao4",
+            "缺乏|que1 fa2",
+            "的|de5",
+            "不|bu4",
+            "只是|zhi3 shi4",
+            "钱|qian2",
+            "和|he2",
+            "书|shu1",
+            "还|hai2",
+            "有|you3",
+            "老师|lao3 shi1",
+            "很|hen3",
+            "多|duo1",
+            "年轻|nian2 qing1",
+            "老师|lao3 shi1",
+            "不|bu4",
+            "想|xiang3",
+            "到|dao4",
+            "山|shan1",
+            "里|li3",
+            "去|qu4"
+          ],
+          "spoken": "ke3 shi4/wo3/jue2 de5 , xue2 xiao4/que1 fa2/de5/bu4/zhi3 shi4/qian2/he2/shu1 , hai2/you2/lao3 shi1 . hen3/duo1/nian2 qing1/lao3 shi1/bu4/xiang3/dao4/shan1/li5/qu4 .",
+          "de": "Aber ich finde, den Schulen fehlt es nicht nur an Geld und Büchern, sondern auch an Lehrern. Viele junge Lehrer wollen nicht in die Berge.",
+          "lit": "Aber ich finde, woran es den Schulen mangelt, ist nicht nur Geld und Bücher, es sind noch Lehrer. Viele junge Lehrer wollen nicht in die Berge gehen."
+        },
+        {
+          "id": "h5-pc26-15",
+          "who": "haoran",
+          "zh": "那你们只去了一个星期，有用吗？有人说，志愿者来了又走，孩子们反而更难过。",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "只|zhi3",
+            "去|qu4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "有用|you3 yong4",
+            "吗|ma5",
+            "有|you3",
+            "人|ren2",
+            "说|shuo1",
+            "志愿者|zhi4 yuan4 zhe3",
+            "来|lai2",
+            "了|le5",
+            "又|you4",
+            "走|zou3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "反而|fan3 er2",
+            "更|geng4",
+            "难过|nan2 guo4"
+          ],
+          "spoken": "na4/ni3 men5/zhi3/qu4/le5/yi2/ge5/xing1 qi1 , you3 yong4/ma5 ? you3/ren2/shuo1 , zhi4 yuan4 zhe3/lai2/le5/you4/zou3 , hai2 zi5/men5/fan3 er2/geng4/nan2 guo4 .",
+          "de": "Und ihr wart nur eine Woche dort, bringt das überhaupt etwas? Manche sagen, die Freiwilligen kommen und gehen wieder, und die Kinder sind danach erst recht traurig.",
+          "lit": "Dann seid ihr nur eine Woche hingegangen, hat das Nutzen? Manche sagen, Freiwillige kommen und gehen wieder, die Kinder sind im Gegenteil noch trauriger."
+        },
+        {
+          "id": "h5-pc26-16",
+          "who": "lena",
+          "zh": "我们也想过这个问题。所以我们没有只上课，更多的时间是跟孩子们说话，听他们说话。",
+          "words": [
+            "我们|wo3 men5",
+            "也|ye3",
+            "想|xiang3",
+            "过|guo4",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "没有|mei2 you3",
+            "只|zhi3",
+            "上课|shang4 ke4",
+            "更|geng4",
+            "多|duo1",
+            "的|de5",
+            "时间|shi2 jian1",
+            "是|shi4",
+            "跟|gen1",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "说话|shuo1 hua4",
+            "听|ting1",
+            "他们|ta1 men5",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "wo3 men5/ye2/xiang3/guo4/zhe4 ge5/wen4 ti2 . suo2 yi2/wo3 men5/mei2 you2/zhi3/shang4 ke4 , geng4/duo1/de5/shi2 jian1/shi4/gen1/hai2 zi5/men5/shuo1 hua4 , ting1/ta1 men5/shuo1 hua4 .",
+          "de": "Darüber haben wir auch nachgedacht. Deshalb haben wir nicht nur unterrichtet, sondern die meiste Zeit mit den Kindern geredet und ihnen zugehört.",
+          "lit": "Wir haben auch über diese Frage nachgedacht. Deshalb haben wir nicht nur Unterricht gehalten, mehr Zeit war, mit den Kindern zu sprechen, ihnen zuzuhören."
+        },
+        {
+          "id": "h5-pc26-17",
+          "who": "xinyi",
+          "zh": "而且我们走了以后，也会一直跟他们联系。",
+          "words": [
+            "而且|er2 qie3",
+            "我们|wo3 men5",
+            "走|zou3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "也|ye3",
+            "会|hui4",
+            "一直|yi4 zhi2",
+            "跟|gen1",
+            "他们|ta1 men5",
+            "联系|lian2 xi4"
+          ],
+          "spoken": "er2 qie2/wo3 men5/zou3/le5/yi3 hou4 , ye3/hui4/yi4 zhi2/gen1/ta1 men5/lian2 xi4 .",
+          "de": "Und auch jetzt, wo wir weg sind, bleiben wir mit ihnen in Kontakt.",
+          "lit": "Außerdem, nachdem wir gegangen sind, werden wir auch die ganze Zeit mit ihnen in Kontakt sein."
+        },
+        {
+          "id": "h5-pc26-18",
+          "who": "lena",
+          "zh": "对！昨天在机场，导游给我发了一张照片：那个自学德语的男孩子，已经开始用德语给我写信了。",
+          "words": [
+            "对|dui4",
+            "昨天|zuo2 tian1",
+            "在|zai4",
+            "机场|ji1 chang3",
+            "导游|dao3 you2",
+            "给|gei3",
+            "我|wo3",
+            "发|fa1",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "那个|na4 ge5",
+            "自学|zi4 xue2",
+            "德语|de2 yu3",
+            "的|de5",
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "已经|yi3 jing1",
+            "开始|kai1 shi3",
+            "用|yong4",
+            "德语|de2 yu3",
+            "给|gei3",
+            "我|wo3",
+            "写|xie3",
+            "信|xin4",
+            "了|le5"
+          ],
+          "spoken": "dui4 ! zuo2 tian1/zai4/ji1 chang3 , dao3 you2/gei2/wo3/fa1/le5/yi4/zhang1/zhao4 pian4 : na4 ge5/zi4 xue2/de2 yu3/de5/nan2/hai2 zi5 , yi3 jing1/kai1 shi3/yong4/de2 yu2/gei2/wo2/xie3/xin4/le5 .",
+          "de": "Ja! Gestern am Flughafen hat mir die Reiseführerin ein Foto geschickt: Der Junge, der sich selbst Deutsch beibringt, hat schon angefangen, mir auf Deutsch einen Brief zu schreiben.",
+          "lit": "Richtig! Gestern am Flughafen hat mir die Reiseführerin ein Foto geschickt: Jener Junge, der selbst Deutsch lernt, hat schon angefangen, mir auf Deutsch einen Brief zu schreiben."
+        },
+        {
+          "id": "h5-pc26-19",
+          "who": "haoran",
+          "zh": "信里写了什么？",
+          "words": [
+            "信|xin4",
+            "里|li3",
+            "写|xie3",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "xin4/li2/xie3/le5/shen2 me5 ?",
+          "de": "Was steht in dem Brief?",
+          "lit": "Was hat er in dem Brief geschrieben?"
+        },
+        {
+          "id": "h5-pc26-20",
+          "who": "lena",
+          "zh": "照片上能看到前两句：“早上好，丽娜！我未来想当德语老师。”这次他没有用词典里那个旧词。",
+          "words": [
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "能|neng2",
+            "看|kan4",
+            "到|dao4",
+            "前|qian2",
+            "两|liang3",
+            "句|ju4",
+            "早上|zao3 shang5",
+            "好|hao3",
+            "丽娜|li4 na4",
+            "我|wo3",
+            "未来|wei4 lai2",
+            "想|xiang3",
+            "当|dang1",
+            "德语|de2 yu3",
+            "老师|lao3 shi1",
+            "这|zhe4",
+            "次|ci4",
+            "他|ta1",
+            "没有|mei2 you3",
+            "用|yong4",
+            "词典|ci2 dian3",
+            "里|li3",
+            "那个|na4 ge5",
+            "旧|jiu4",
+            "词|ci2"
+          ],
+          "spoken": "zhao4 pian4/shang4/neng2/kan4/dao4/qian2/liang3/ju4 : zao3 shang5/hao3 , li4 na4 ! wo3/wei4 lai2/xiang3/dang1/de2 yu2/lao3 shi1 . zhe4/ci4/ta1/mei2 you3/yong4/ci2 dian2/li3/na4 ge5/jiu4/ci2 .",
+          "de": "Auf dem Foto sieht man die ersten zwei Sätze: „Guten Morgen, Lena! Ich will später Deutschlehrer werden.“ Diesmal hat er das alte Wort aus dem Wörterbuch nicht benutzt.",
+          "lit": "Auf dem Foto kann man die vorderen zwei Sätze sehen: „Guten Morgen, Lena! Ich will in Zukunft Deutschlehrer werden.“ Diesmal hat er jenes alte Wort im Wörterbuch nicht benutzt."
+        },
+        {
+          "id": "h5-pc26-21",
+          "who": "xinyi",
+          "zh": "他写得这么好，可见他每天都还在学。",
+          "words": [
+            "他|ta1",
+            "写|xie3",
+            "得|de5",
+            "这么|zhe4 me5",
+            "好|hao3",
+            "可见|ke3 jian4",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "还|hai2",
+            "在|zai4",
+            "学|xue2"
+          ],
+          "spoken": "ta1/xie3/de5/zhe4 me5/hao3 , ke3 jian4/ta1/mei3/tian1/dou1/hai2/zai4/xue2 .",
+          "de": "Er schreibt so gut, da sieht man, dass er immer noch jeden Tag lernt.",
+          "lit": "Er schreibt so gut, man sieht, dass er jeden Tag noch lernt."
+        },
+        {
+          "id": "h5-pc26-22",
+          "who": "lena",
+          "zh": "所以明天我就去给他寄一本新的德语词典。",
+          "words": [
+            "所以|suo3 yi3",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "就|jiu4",
+            "去|qu4",
+            "给|gei3",
+            "他|ta1",
+            "寄|ji4",
+            "一|yi1",
+            "本|ben3",
+            "新|xin1",
+            "的|de5",
+            "德语|de2 yu3",
+            "词典|ci2 dian3"
+          ],
+          "spoken": "suo2 yi3/ming2 tian1/wo3/jiu4/qu4/gei3/ta1/ji4/yi4/ben3/xin1/de5/de2 yu3/ci2 dian3 .",
+          "de": "Deshalb schicke ich ihm morgen gleich ein neues Deutsch-Wörterbuch.",
+          "lit": "Deshalb gehe ich morgen gleich und schicke ihm ein neues deutsches Wörterbuch."
+        },
+        {
+          "id": "h5-pc26-23",
+          "who": "haoran",
+          "zh": "你们俩这一个星期学到了什么？",
+          "words": [
+            "你们|ni3 men5",
+            "俩|lia3",
+            "这|zhe4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "学|xue2",
+            "到|dao4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ni3 men5/lia3/zhe4/yi2/ge5/xing1 qi1/xue2/dao4/le5/shen2 me5 ?",
+          "de": "Was habt ihr zwei in dieser Woche gelernt?",
+          "lit": "Was habt ihr beide in dieser einen Woche gelernt?"
+        },
+        {
+          "id": "h5-pc26-24",
+          "who": "xinyi",
+          "zh": "我学到的是，他们不需要同情，他们需要的是机会。",
+          "words": [
+            "我|wo3",
+            "学|xue2",
+            "到|dao4",
+            "的|de5",
+            "是|shi4",
+            "他们|ta1 men5",
+            "不|bu4",
+            "需要|xu1 yao4",
+            "同情|tong2 qing2",
+            "他们|ta1 men5",
+            "需要|xu1 yao4",
+            "的|de5",
+            "是|shi4",
+            "机会|ji1 hui4"
+          ],
+          "spoken": "wo3/xue2/dao4/de5/shi4 , ta1 men5/bu4/xu1 yao4/tong2 qing2 , ta1 men5/xu1 yao4/de5/shi4/ji1 hui4 .",
+          "de": "Ich habe gelernt: Sie brauchen kein Mitleid, sie brauchen Chancen.",
+          "lit": "Was ich gelernt habe, ist: Sie brauchen kein Mitleid, was sie brauchen, sind Chancen."
+        },
+        {
+          "id": "h5-pc26-25",
+          "who": "lena",
+          "zh": "我学到的是，一个人能做的很有限，可是很多人的力量加在一起，便能做一件很大的事。",
+          "words": [
+            "我|wo3",
+            "学|xue2",
+            "到|dao4",
+            "的|de5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "能|neng2",
+            "做|zuo4",
+            "的|de5",
+            "很|hen3",
+            "有限|you3 xian4",
+            "可是|ke3 shi4",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "的|de5",
+            "力量|li4 liang4",
+            "加|jia1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "便|bian4",
+            "能|neng2",
+            "做|zuo4",
+            "一|yi1",
+            "件|jian4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "wo3/xue2/dao4/de5/shi4 , yi2/ge5/ren2/neng2/zuo4/de5/hen2/you3 xian4 , ke3 shi4/hen3/duo1/ren2/de5/li4 liang4/jia1/zai4/yi4 qi3 , bian4/neng2/zuo4/yi2/jian4/hen3/da4/de5/shi4 .",
+          "de": "Und ich: Was einer allein tun kann, ist sehr begrenzt, aber wenn viele ihre Kräfte zusammenlegen, kann daraus etwas Großes werden.",
+          "lit": "Was ich gelernt habe, ist: Was ein Mensch tun kann, ist sehr begrenzt, aber wenn die Kraft vieler Menschen zusammengelegt wird, kann man dann eine große Sache vollbringen."
+        },
+        {
+          "id": "h5-pc26-26",
+          "who": "haoran",
+          "zh": "那你们以后有什么计划？",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "以后|yi3 hou4",
+            "有|you3",
+            "什么|shen2 me5",
+            "计划|ji4 hua4"
+          ],
+          "spoken": "na4/ni3 men5/yi3 hou4/you3/shen2 me5/ji4 hua4 ?",
+          "de": "Und was habt ihr jetzt vor?",
+          "lit": "Dann, was für Pläne habt ihr danach?"
+        },
+        {
+          "id": "h5-pc26-27",
+          "who": "xinyi",
+          "zh": "每个月给孩子们写一封信，明年冬天再去一次那所学校。",
+          "words": [
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "写|xie3",
+            "一|yi1",
+            "封|feng1",
+            "信|xin4",
+            "明年|ming2 nian2",
+            "冬天|dong1 tian1",
+            "再|zai4",
+            "去|qu4",
+            "一|yi1",
+            "次|ci4",
+            "那|na4",
+            "所|suo3",
+            "学校|xue2 xiao4"
+          ],
+          "spoken": "mei3/ge5/yue4/gei3/hai2 zi5/men5/xie3/yi4/feng1/xin4 , ming2 nian2/dong1 tian1/zai4/qu4/yi2/ci4/na4/suo3/xue2 xiao4 .",
+          "de": "Jeden Monat schreiben wir den Kindern einen Brief, und nächsten Winter fahren wir noch einmal an die Schule.",
+          "lit": "Jeden Monat den Kindern einen Brief schreiben, nächsten Winter noch einmal zu jener Schule gehen."
+        },
+        {
+          "id": "h5-pc26-28",
+          "who": "haoran",
+          "zh": "好，今天就到这里。我们下次见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 li5 . wo3 men5/xia4/ci4/jian4 !",
+          "de": "Gut, das war es für heute. Bis zum nächsten Mal!",
+          "lit": "Gut, heute bis hierher. Wir sehen uns nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer ist heute Gast im Podcast?",
+          "options": [
+            "Lena",
+            "die Schulleiterin",
+            "Frau Jiang"
+          ],
+          "answer": 0,
+          "at": "h5-pc26-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc26-04",
+          "q": {
+            "id": "h5-pc26-q1",
+            "zh": "网上大家捐了多少钱？",
+            "words": [
+              "网上|wang3 shang5",
+              "大家|da4 jia1",
+              "捐|juan1",
+              "了|le5",
+              "多少|duo1 shao5",
+              "钱|qian2"
+            ],
+            "spoken": "wang3 shang5/da4 jia1/juan1/le5/duo1 shao5/qian2 ?",
+            "de": "Wie viel haben die Leute im Netz gespendet?"
+          },
+          "options": [
+            {
+              "id": "h5-pc26-q1a",
+              "zh": "第二天早上就超过了三万块。",
+              "words": [
+                "第|di4",
+                "二|er4",
+                "天|tian1",
+                "早上|zao3 shang5",
+                "就|jiu4",
+                "超过|chao1 guo4",
+                "了|le5",
+                "三|san1",
+                "万|wan4",
+                "块|kuai4"
+              ],
+              "spoken": "di4/er4/tian1/zao3 shang5/jiu4/chao1 guo4/le5/san1/wan4/kuai4 .",
+              "de": "Am nächsten Morgen waren es schon über dreißigtausend Yuan."
+            },
+            {
+              "id": "h5-pc26-q1b",
+              "zh": "一共只有两千块。",
+              "words": [
+                "一共|yi2 gong4",
+                "只有|zhi3 you3",
+                "两|liang3",
+                "千|qian1",
+                "块|kuai4"
+              ],
+              "spoken": "yi2 gong4/zhi2 you2/liang3/qian1/kuai4 .",
+              "de": "Insgesamt waren es nur zweitausend Yuan."
+            },
+            {
+              "id": "h5-pc26-q1c",
+              "zh": "没有人捐钱。",
+              "words": [
+                "没有|mei2 you3",
+                "人|ren2",
+                "捐|juan1",
+                "钱|qian2"
+              ],
+              "spoken": "mei2 you3/ren2/juan1/qian2 .",
+              "de": "Niemand hat Geld gespendet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Bücher hat der Verlag geschickt?",
+          "options": [
+            "fünfhundert",
+            "tausend",
+            "zwölf"
+          ],
+          "answer": 0,
+          "at": "h5-pc26-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc26-06",
+          "gap": 33,
+          "wrong": [
+            "同情|tong2 qing2",
+            "握手|wo4 shou3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc26-09",
+          "at": "h5-pc26-11",
+          "q": {
+            "id": "h5-pc26-q2",
+            "zh": "国家怎么帮助山区的孩子？",
+            "words": [
+              "国家|guo2 jia1",
+              "怎么|zen3 me5",
+              "帮助|bang1 zhu4",
+              "山区|shan1 qu1",
+              "的|de5",
+              "孩子|hai2 zi5"
+            ],
+            "spoken": "guo2 jia1/zen3 me5/bang1 zhu4/shan1 qu1/de5/hai2 zi5 ?",
+            "de": "Wie hilft der Staat den Kindern in den Bergen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc26-q2a",
+              "zh": "孩子们在学校吃午饭，国家给钱。",
+              "words": [
+                "孩子|hai2 zi5",
+                "们|men5",
+                "在|zai4",
+                "学校|xue2 xiao4",
+                "吃|chi1",
+                "午饭|wu3 fan4",
+                "国家|guo2 jia1",
+                "给|gei3",
+                "钱|qian2"
+              ],
+              "spoken": "hai2 zi5/men5/zai4/xue2 xiao4/chi1/wu3 fan4 , guo2 jia1/gei3/qian2 .",
+              "de": "Die Kinder essen mittags in der Schule, der Staat bezahlt."
+            },
+            {
+              "id": "h5-pc26-q2b",
+              "zh": "国家给每个孩子一台电脑。",
+              "words": [
+                "国家|guo2 jia1",
+                "给|gei3",
+                "每|mei3",
+                "个|ge4",
+                "孩子|hai2 zi5",
+                "一|yi1",
+                "台|tai2",
+                "电脑|dian4 nao3"
+              ],
+              "spoken": "guo2 jia1/gei2/mei3/ge5/hai2 zi5/yi4/tai2/dian4 nao3 .",
+              "de": "Der Staat gibt jedem Kind einen Computer."
+            },
+            {
+              "id": "h5-pc26-q2c",
+              "zh": "国家给孩子们买衣服。",
+              "words": [
+                "国家|guo2 jia1",
+                "给|gei3",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "买|mai3",
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "guo2 jia1/gei3/hai2 zi5/men5/mai3/yi1 fu5 .",
+              "de": "Der Staat kauft den Kindern Kleidung."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann hat das Projekt Hoffnung angefangen?",
+          "options": [
+            "1989",
+            "2011",
+            "2024"
+          ],
+          "answer": 0,
+          "at": "h5-pc26-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc26-14",
+          "at": "h5-pc26-16",
+          "q": {
+            "id": "h5-pc26-q3",
+            "zh": "有人觉得只去一个星期有什么问题？",
+            "words": [
+              "有|you3",
+              "人|ren2",
+              "觉得|jue2 de5",
+              "只|zhi3",
+              "去|qu4",
+              "一|yi1",
+              "个|ge4",
+              "星期|xing1 qi1",
+              "有|you3",
+              "什么|shen2 me5",
+              "问题|wen4 ti2"
+            ],
+            "spoken": "you3/ren2/jue2 de5/zhi3/qu4/yi2/ge5/xing1 qi1/you3/shen2 me5/wen4 ti2 ?",
+            "de": "Welches Problem sehen manche in einem Einsatz von nur einer Woche?"
+          },
+          "options": [
+            {
+              "id": "h5-pc26-q3a",
+              "zh": "志愿者走了以后，孩子们更难过。",
+              "words": [
+                "志愿者|zhi4 yuan4 zhe3",
+                "走|zou3",
+                "了|le5",
+                "以后|yi3 hou4",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "更|geng4",
+                "难过|nan2 guo4"
+              ],
+              "spoken": "zhi4 yuan4 zhe2/zou3/le5/yi3 hou4 , hai2 zi5/men5/geng4/nan2 guo4 .",
+              "de": "Wenn die Freiwilligen weg sind, sind die Kinder noch trauriger."
+            },
+            {
+              "id": "h5-pc26-q3b",
+              "zh": "一个星期太长了。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "太|tai4",
+                "长|chang2",
+                "了|le5"
+              ],
+              "spoken": "yi2/ge5/xing1 qi1/tai4/chang2/le5 .",
+              "de": "Eine Woche ist zu lang."
+            },
+            {
+              "id": "h5-pc26-q3c",
+              "zh": "志愿者不会说汉语。",
+              "words": [
+                "志愿者|zhi4 yuan4 zhe3",
+                "不|bu4",
+                "会|hui4",
+                "说|shuo1",
+                "汉语|han4 yu3"
+              ],
+              "spoken": "zhi4 yuan4 zhe3/bu2/hui4/shuo1/han4 yu3 .",
+              "de": "Die Freiwilligen sprechen kein Chinesisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will der Junge später werden?",
+          "options": [
+            "Deutschlehrer",
+            "Arzt",
+            "Reiseführer"
+          ],
+          "answer": 0,
+          "at": "h5-pc26-20"
+        },
+        {
+          "q": "Was steht im ersten Satz seines Briefs?",
+          "options": [
+            "„Guten Morgen, Lena!“",
+            "„Guten Tag, Fräulein!“",
+            "„Danke für die Bücher!“"
+          ],
+          "answer": 0,
+          "at": "h5-pc26-20"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc26-08",
+            "h5-pc26-16",
+            "h5-pc26-25"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "捐|juan1",
+            "接收|jie1 shou1",
+            "同情|tong2 qing2",
+            "有限|you3 xian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
