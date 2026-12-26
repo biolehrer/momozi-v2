@@ -1140,11 +1140,18 @@ export function planMastery(set: ReviewSet, ctx: PlanContext, size: number, nWor
 
 /**
  * Übungen ohne neue Inhalte: Wiederholungs- und Testlektionen ohne Teile, freie Wiederholung im Pfad. `extra` sind
- * zusätzlich ausgewählte Elemente (Lernkartei); `size` begrenzt die Zahl der Übungen.
+ * zusätzlich ausgewählte Elemente (Lernkartei); `size` begrenzt die Zahl der Übungen. Ohne `every` wählt die Runde aus
+ * dem Stoff etwa ein Drittel Wörter, sonst kommt jedes Element dran (die freie Wiederholung hat schon ausgewählt).
  */
-export function planPractice(set: ReviewSet, ctx: PlanContext, extra: ReviewSet = NONE, size = 16): Exercise[] {
+export function planPractice(set: ReviewSet, ctx: PlanContext, extra: ReviewSet = NONE, size = 16, every = false): Exercise[] {
   const words = [...new Set([...extra.words, ...set.words])].filter((k) => ctx.word(k) && !ctx.isName(k))
   const sentences = [...new Set([...extra.sentences, ...set.sentences])].filter((id) => ctx.sentence(id))
+  if (every) {
+    const block = reviewBlock({ words, sentences }, ctx)
+    const pairs = pairsOf(shuffle(words, ctx.rng), ctx)
+    if (pairs && words.length >= 4 && block.length < size) block.push(pairs)
+    return mixBlock(block, ctx.rng).slice(0, size)
+  }
   // etwa ein Drittel Wörter, der Rest Sätze; Paare, wenn genug Wörter da sind
   const nWords = Math.min(words.length, Math.max(3, Math.round(size / 3)))
   const chosenWords = words.slice(0, nWords)
