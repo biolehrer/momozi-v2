@@ -31190,6 +31190,1341 @@
           "after": "h5-pc23"
         }
       ]
+    },
+    {
+      "id": "h5-u24",
+      "title": "Pauls Kinder forschen",
+      "goal": "Du lernst, über Forschung und Experimente zu sprechen, Dinge zu ordnen und zu vergleichen und zu erzählen, was schiefgeht.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h5-l112",
+          "title": "Der Wettbewerb",
+          "goal": "Du kannst über Forschung, Erfindungen und Schulfächer sprechen und sagen, was jemand beobachtet und herausfindet.",
+          "scene": "Pauls Kinder wollen beim Forschungswettbewerb der Schule mitmachen.",
+          "kind": "neu",
+          "words": [
+            "好奇|hao4 qi2",
+            "科研|ke1 yan2",
+            "发明|fa1 ming2",
+            "生物|sheng1 wu4",
+            "物理|wu4 li3",
+            "化学|hua4 xue2",
+            "常识|chang2 shi2",
+            "事物|shi4 wu4",
+            "观察|guan1 cha2",
+            "规律|gui1 lv4",
+            "动手|dong4 shou3",
+            "格外|ge2 wai4"
+          ],
+          "extra": [
+            "指南针|zhi3 nan2 zhen1",
+            "火药|huo3 yao4"
+          ],
+          "grammar": [
+            "h5-g690",
+            "h5-g691"
+          ],
+          "sentences": [
+            "h5-l112-s01",
+            "h5-l112-s02",
+            "h5-l112-s03",
+            "h5-l112-s04",
+            "h5-l112-s05",
+            "h5-l112-s06",
+            "h5-l112-s09",
+            "h5-l112-s10",
+            "h5-l112-s11",
+            "h5-l112-s12",
+            "h5-l112-s13",
+            "h5-l112-s14",
+            "h5-l112-s17",
+            "h5-l112-s18",
+            "h5-l112-s19",
+            "h5-l112-s20",
+            "h5-l112-s21",
+            "h5-l112-s22",
+            "h5-l112-s23",
+            "h5-l112-s26",
+            "h5-l112-s27",
+            "h5-l112-s28",
+            "h5-l112-s29",
+            "h5-l112-s30",
+            "h5-l112-s31",
+            "h5-l112-s32",
+            "h5-l112-s35",
+            "h5-l112-s36",
+            "h5-l112-s45",
+            "h5-l112-s37",
+            "h5-l112-s38",
+            "h5-l112-s40",
+            "h5-l112-s41",
+            "h5-l112-s42",
+            "h5-l112-s43",
+            "h5-l112-s46"
+          ],
+          "practice": [
+            "h5-l112-s07",
+            "h5-l112-s08",
+            "h5-l112-s15",
+            "h5-l112-s16",
+            "h5-l112-s24",
+            "h5-l112-s25",
+            "h5-l112-s33",
+            "h5-l112-s34",
+            "h5-l112-s39",
+            "h5-l112-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l112-v01",
+            "h5-l112-v02",
+            "h5-l112-v03",
+            "h5-l112-v04",
+            "h5-l112-v05",
+            "h5-l112-v06",
+            "h5-l112-v07",
+            "h5-l112-v08",
+            "h5-l112-v09",
+            "h5-l112-v10",
+            "h5-l112-v11",
+            "h5-l112-v12",
+            "h5-l112-v13"
+          ],
+          "write": [
+            "有益|you3 yi4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l112-s12",
+              "gap": 9,
+              "wrong": [
+                "生物|sheng1 wu4",
+                "化学|hua4 xue2"
+              ]
+            },
+            {
+              "s": "h5-l112-s20",
+              "gap": 8,
+              "wrong": [
+                "发明|fa1 ming2",
+                "好奇|hao4 qi2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "好奇|hao4 qi2",
+                "科研|ke1 yan2",
+                "发明|fa1 ming2"
+              ],
+              "grammar": [
+                "h5-g690"
+              ],
+              "sentences": [
+                "h5-l112-s01",
+                "h5-l112-s02",
+                "h5-l112-s03",
+                "h5-l112-s04",
+                "h5-l112-s05",
+                "h5-l112-s06"
+              ],
+              "practice": [
+                "h5-l112-s07",
+                "h5-l112-s08"
+              ]
+            },
+            {
+              "words": [
+                "生物|sheng1 wu4",
+                "物理|wu4 li3",
+                "化学|hua4 xue2"
+              ],
+              "sentences": [
+                "h5-l112-s09",
+                "h5-l112-s10",
+                "h5-l112-s11",
+                "h5-l112-s12",
+                "h5-l112-s13",
+                "h5-l112-s14"
+              ],
+              "practice": [
+                "h5-l112-s15",
+                "h5-l112-s16"
+              ]
+            },
+            {
+              "words": [
+                "常识|chang2 shi2",
+                "事物|shi4 wu4",
+                "观察|guan1 cha2",
+                "规律|gui1 lv4"
+              ],
+              "sentences": [
+                "h5-l112-s17",
+                "h5-l112-s18",
+                "h5-l112-s19",
+                "h5-l112-s20",
+                "h5-l112-s21",
+                "h5-l112-s22",
+                "h5-l112-s23"
+              ],
+              "practice": [
+                "h5-l112-s24",
+                "h5-l112-s25"
+              ]
+            },
+            {
+              "words": [
+                "动手|dong4 shou3",
+                "格外|ge2 wai4"
+              ],
+              "grammar": [
+                "h5-g691"
+              ],
+              "sentences": [
+                "h5-l112-s26",
+                "h5-l112-s27",
+                "h5-l112-s28",
+                "h5-l112-s29",
+                "h5-l112-s30",
+                "h5-l112-s31",
+                "h5-l112-s32"
+              ],
+              "practice": [
+                "h5-l112-s33",
+                "h5-l112-s34"
+              ]
+            },
+            {
+              "extra": [
+                "指南针|zhi3 nan2 zhen1",
+                "火药|huo3 yao4"
+              ],
+              "sentences": [
+                "h5-l112-s35",
+                "h5-l112-s36",
+                "h5-l112-s45",
+                "h5-l112-s37",
+                "h5-l112-s38"
+              ],
+              "practice": [
+                "h5-l112-s39"
+              ],
+              "variants": [
+                "h5-l112-v01",
+                "h5-l112-v02",
+                "h5-l112-v03",
+                "h5-l112-v04",
+                "h5-l112-v05",
+                "h5-l112-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l112-s40",
+                "h5-l112-s41",
+                "h5-l112-s42",
+                "h5-l112-s43",
+                "h5-l112-s46"
+              ],
+              "practice": [
+                "h5-l112-s44"
+              ],
+              "variants": [
+                "h5-l112-v07",
+                "h5-l112-v08",
+                "h5-l112-v09",
+                "h5-l112-v10",
+                "h5-l112-v11",
+                "h5-l112-v12",
+                "h5-l112-v13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l113",
+          "title": "Das Experiment",
+          "goal": "Du kannst ein Experiment beschreiben, sagen, was hart, weich, rund oder schief ist, und ausrechnen, was wie viel ergibt.",
+          "scene": "Lena hilft beim Experiment: Wie viel Wasser nimmt der Boden auf?",
+          "kind": "neu",
+          "words": [
+            "实验室|shi2 yan4 shi4",
+            "水分|shui3 fen4",
+            "吸收|xi1 shou1",
+            "硬|ying4",
+            "软|ruan3",
+            "圆|yuan2",
+            "分离|fen1 li2",
+            "化|hua4",
+            "形成|xing2 cheng2",
+            "斜|xie2",
+            "弯|wan1",
+            "等于|deng3 yu2"
+          ],
+          "grammar": [
+            "h5-g692"
+          ],
+          "sentences": [
+            "h5-l113-s01",
+            "h5-l113-s02",
+            "h5-l113-s03",
+            "h5-l113-s04",
+            "h5-l113-s05",
+            "h5-l113-s06",
+            "h5-l113-s09",
+            "h5-l113-s10",
+            "h5-l113-s18",
+            "h5-l113-s19",
+            "h5-l113-s20",
+            "h5-l113-s11",
+            "h5-l113-s12",
+            "h5-l113-s13",
+            "h5-l113-s14",
+            "h5-l113-s15",
+            "h5-l113-s21",
+            "h5-l113-s22",
+            "h5-l113-s26",
+            "h5-l113-s27",
+            "h5-l113-s28",
+            "h5-l113-s29",
+            "h5-l113-s31",
+            "h5-l113-s23",
+            "h5-l113-s30",
+            "h5-l113-s34",
+            "h5-l113-s35",
+            "h5-l113-s36",
+            "h5-l113-s37",
+            "h5-l113-s39",
+            "h5-l113-s40",
+            "h5-l113-s41",
+            "h5-l113-s42"
+          ],
+          "practice": [
+            "h5-l113-s07",
+            "h5-l113-s08",
+            "h5-l113-s24",
+            "h5-l113-s16",
+            "h5-l113-s17",
+            "h5-l113-s25",
+            "h5-l113-s32",
+            "h5-l113-s38",
+            "h5-l113-s43",
+            "h5-l113-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l113-v01",
+            "h5-l113-v02",
+            "h5-l113-v03",
+            "h5-l113-v04",
+            "h5-l113-v05",
+            "h5-l113-v06",
+            "h5-l113-v07",
+            "h5-l113-v08",
+            "h5-l113-v09",
+            "h5-l113-v10",
+            "h5-l113-v11",
+            "h5-l113-v12"
+          ],
+          "write": [
+            "圆|yuan2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l113-s15",
+              "gap": 11,
+              "wrong": [
+                "吸收|xi1 shou1",
+                "水分|shui3 fen4"
+              ]
+            },
+            {
+              "s": "h5-l113-s21",
+              "gap": 5,
+              "wrong": [
+                "硬|ying4",
+                "软|ruan3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "实验室|shi2 yan4 shi4",
+                "水分|shui3 fen4",
+                "吸收|xi1 shou1"
+              ],
+              "sentences": [
+                "h5-l113-s01",
+                "h5-l113-s02",
+                "h5-l113-s03",
+                "h5-l113-s04",
+                "h5-l113-s05",
+                "h5-l113-s06"
+              ],
+              "practice": [
+                "h5-l113-s07",
+                "h5-l113-s08"
+              ]
+            },
+            {
+              "words": [
+                "硬|ying4",
+                "软|ruan3",
+                "圆|yuan2"
+              ],
+              "sentences": [
+                "h5-l113-s09",
+                "h5-l113-s10",
+                "h5-l113-s18",
+                "h5-l113-s19",
+                "h5-l113-s20"
+              ],
+              "practice": [
+                "h5-l113-s24"
+              ]
+            },
+            {
+              "words": [
+                "分离|fen1 li2",
+                "化|hua4",
+                "形成|xing2 cheng2"
+              ],
+              "sentences": [
+                "h5-l113-s11",
+                "h5-l113-s12",
+                "h5-l113-s13",
+                "h5-l113-s14",
+                "h5-l113-s15"
+              ],
+              "practice": [
+                "h5-l113-s16",
+                "h5-l113-s17"
+              ]
+            },
+            {
+              "words": [
+                "斜|xie2",
+                "弯|wan1",
+                "等于|deng3 yu2"
+              ],
+              "grammar": [
+                "h5-g692"
+              ],
+              "sentences": [
+                "h5-l113-s21",
+                "h5-l113-s22",
+                "h5-l113-s26",
+                "h5-l113-s27",
+                "h5-l113-s28",
+                "h5-l113-s29",
+                "h5-l113-s31"
+              ],
+              "practice": [
+                "h5-l113-s25",
+                "h5-l113-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l113-s23",
+                "h5-l113-s30",
+                "h5-l113-s34",
+                "h5-l113-s35",
+                "h5-l113-s36",
+                "h5-l113-s37"
+              ],
+              "practice": [
+                "h5-l113-s38"
+              ],
+              "variants": [
+                "h5-l113-v01",
+                "h5-l113-v02",
+                "h5-l113-v03",
+                "h5-l113-v04",
+                "h5-l113-v05",
+                "h5-l113-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l113-s39",
+                "h5-l113-s40",
+                "h5-l113-s41",
+                "h5-l113-s42"
+              ],
+              "practice": [
+                "h5-l113-s43",
+                "h5-l113-s33"
+              ],
+              "variants": [
+                "h5-l113-v07",
+                "h5-l113-v08",
+                "h5-l113-v09",
+                "h5-l113-v10",
+                "h5-l113-v11",
+                "h5-l113-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv24",
+          "title": "Warum?",
+          "goal": "Du spielst Lena, beantwortest die Fragen von Pauls Tochter und gibst zu, wenn du etwas nicht weißt.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l114",
+          "title": "Tiere ordnen",
+          "goal": "Du kannst Dinge und Tiere in Gruppen einteilen, Arten und Sorten benennen und jemanden ungeduldig bremsen.",
+          "scene": "Pauls Tochter teilt Tiere in Gruppen ein. Wohin gehört der Elefant?",
+          "kind": "neu",
+          "words": [
+            "大象|da4 xiang4",
+            "宠物|chong3 wu4",
+            "种类|zhong3 lei4",
+            "品种|pin3 zhong3",
+            "类型|lei4 xing2",
+            "分类|fen1 lei4",
+            "类|lei4",
+            "人类|ren2 lei4",
+            "生存|sheng1 cun2",
+            "甲|jia3",
+            "乙|yi3",
+            "弱|ruo4"
+          ],
+          "grammar": [
+            "h5-g693"
+          ],
+          "sentences": [
+            "h5-l114-s01",
+            "h5-l114-s02",
+            "h5-l114-s03",
+            "h5-l114-s04",
+            "h5-l114-s05",
+            "h5-l114-s06",
+            "h5-l114-s09",
+            "h5-l114-s10",
+            "h5-l114-s11",
+            "h5-l114-s12",
+            "h5-l114-s13",
+            "h5-l114-s16",
+            "h5-l114-s17",
+            "h5-l114-s18",
+            "h5-l114-s19",
+            "h5-l114-s20",
+            "h5-l114-s21",
+            "h5-l114-s24",
+            "h5-l114-s25",
+            "h5-l114-s26",
+            "h5-l114-s27",
+            "h5-l114-s28",
+            "h5-l114-s29",
+            "h5-l114-s30",
+            "h5-l114-s31",
+            "h5-l114-s34",
+            "h5-l114-s35",
+            "h5-l114-s36",
+            "h5-l114-s37",
+            "h5-l114-s39",
+            "h5-l114-s40",
+            "h5-l114-s41",
+            "h5-l114-s42",
+            "h5-l114-s44",
+            "h5-l114-s45"
+          ],
+          "practice": [
+            "h5-l114-s07",
+            "h5-l114-s08",
+            "h5-l114-s14",
+            "h5-l114-s15",
+            "h5-l114-s22",
+            "h5-l114-s23",
+            "h5-l114-s33",
+            "h5-l114-s32",
+            "h5-l114-s38",
+            "h5-l114-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l114-v01",
+            "h5-l114-v02",
+            "h5-l114-v03",
+            "h5-l114-v04",
+            "h5-l114-v05",
+            "h5-l114-v06",
+            "h5-l114-v07",
+            "h5-l114-v08",
+            "h5-l114-v09",
+            "h5-l114-v10",
+            "h5-l114-v11",
+            "h5-l114-v12"
+          ],
+          "write": [
+            "甲|jia3",
+            "乙|yi3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l114-s06",
+              "gap": 10,
+              "wrong": [
+                "种类|zhong3 lei4",
+                "宠物|chong3 wu4"
+              ]
+            },
+            {
+              "s": "h5-l114-s21",
+              "gap": 11,
+              "wrong": [
+                "人类|ren2 lei4",
+                "分类|fen1 lei4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "大象|da4 xiang4",
+                "宠物|chong3 wu4",
+                "种类|zhong3 lei4"
+              ],
+              "sentences": [
+                "h5-l114-s01",
+                "h5-l114-s02",
+                "h5-l114-s03",
+                "h5-l114-s04",
+                "h5-l114-s05"
+              ],
+              "practice": [
+                "h5-l114-s07",
+                "h5-l114-s08"
+              ]
+            },
+            {
+              "words": [
+                "品种|pin3 zhong3",
+                "类型|lei4 xing2",
+                "分类|fen1 lei4"
+              ],
+              "sentences": [
+                "h5-l114-s06",
+                "h5-l114-s09",
+                "h5-l114-s10",
+                "h5-l114-s11",
+                "h5-l114-s12",
+                "h5-l114-s13"
+              ],
+              "practice": [
+                "h5-l114-s14",
+                "h5-l114-s15"
+              ]
+            },
+            {
+              "words": [
+                "类|lei4",
+                "人类|ren2 lei4",
+                "生存|sheng1 cun2"
+              ],
+              "sentences": [
+                "h5-l114-s16",
+                "h5-l114-s17",
+                "h5-l114-s18",
+                "h5-l114-s19",
+                "h5-l114-s20",
+                "h5-l114-s21"
+              ],
+              "practice": [
+                "h5-l114-s22",
+                "h5-l114-s23"
+              ]
+            },
+            {
+              "words": [
+                "甲|jia3",
+                "乙|yi3",
+                "弱|ruo4"
+              ],
+              "grammar": [
+                "h5-g693"
+              ],
+              "sentences": [
+                "h5-l114-s24",
+                "h5-l114-s25",
+                "h5-l114-s26",
+                "h5-l114-s27",
+                "h5-l114-s28",
+                "h5-l114-s29",
+                "h5-l114-s30",
+                "h5-l114-s31"
+              ],
+              "practice": [
+                "h5-l114-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l114-s34",
+                "h5-l114-s35",
+                "h5-l114-s36",
+                "h5-l114-s37"
+              ],
+              "practice": [
+                "h5-l114-s32",
+                "h5-l114-s38"
+              ],
+              "variants": [
+                "h5-l114-v01",
+                "h5-l114-v02",
+                "h5-l114-v03",
+                "h5-l114-v04",
+                "h5-l114-v05",
+                "h5-l114-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l114-s39",
+                "h5-l114-s40",
+                "h5-l114-s41",
+                "h5-l114-s42",
+                "h5-l114-s44",
+                "h5-l114-s45"
+              ],
+              "practice": [
+                "h5-l114-s43"
+              ],
+              "variants": [
+                "h5-l114-v07",
+                "h5-l114-v08",
+                "h5-l114-v09",
+                "h5-l114-v10",
+                "h5-l114-v11",
+                "h5-l114-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr24",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Der Wettbewerb“, „Das Experiment“ und „Tiere ordnen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l115",
+          "title": "Chaos im Labor",
+          "goal": "Du kannst über den menschlichen Körper und das Erwachsenwerden sprechen, Größen vergleichen und erzählen, was alles umfällt.",
+          "scene": "Haoran soll aufpassen. Danach sieht die Küche aus wie nach einem Erdbeben.",
+          "kind": "neu",
+          "words": [
+            "看|kan1",
+            "特殊|te4 shu1",
+            "人体|ren2 ti3",
+            "大脑|da4 nao3",
+            "成年|cheng2 nian2",
+            "成人|cheng2 ren2",
+            "成熟|cheng2 shu2",
+            "大于|da4 yu2",
+            "小于|xiao3 yu2",
+            "家务|jia1 wu4",
+            "地震|di4 zhen4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l115-s01",
+            "h5-l115-s02",
+            "h5-l115-s03",
+            "h5-l115-s04",
+            "h5-l115-s06",
+            "h5-l115-s05",
+            "h5-l115-s09",
+            "h5-l115-s10",
+            "h5-l115-s11",
+            "h5-l115-s12",
+            "h5-l115-s13",
+            "h5-l115-s14",
+            "h5-l115-s15",
+            "h5-l115-s18",
+            "h5-l115-s19",
+            "h5-l115-s20",
+            "h5-l115-s21",
+            "h5-l115-s22",
+            "h5-l115-s23",
+            "h5-l115-s26",
+            "h5-l115-s27",
+            "h5-l115-s28",
+            "h5-l115-s29",
+            "h5-l115-s30",
+            "h5-l115-s31",
+            "h5-l115-s34",
+            "h5-l115-s35",
+            "h5-l115-s36",
+            "h5-l115-s37",
+            "h5-l115-s39",
+            "h5-l115-s40",
+            "h5-l115-s41",
+            "h5-l115-s43",
+            "h5-l115-s44"
+          ],
+          "practice": [
+            "h5-l115-s07",
+            "h5-l115-s08",
+            "h5-l115-s16",
+            "h5-l115-s17",
+            "h5-l115-s24",
+            "h5-l115-s25",
+            "h5-l115-s32",
+            "h5-l115-s33",
+            "h5-l115-s38",
+            "h5-l115-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l115-v01",
+            "h5-l115-v02",
+            "h5-l115-v03",
+            "h5-l115-v04",
+            "h5-l115-v05",
+            "h5-l115-v06",
+            "h5-l115-v07",
+            "h5-l115-v08",
+            "h5-l115-v09",
+            "h5-l115-v10",
+            "h5-l115-v11",
+            "h5-l115-v12"
+          ],
+          "drills": [
+            {
+              "s": "h5-l115-s20",
+              "gap": 7,
+              "wrong": [
+                "成年|cheng2 nian2",
+                "人体|ren2 ti3"
+              ]
+            },
+            {
+              "s": "h5-l115-s27",
+              "gap": 20,
+              "wrong": [
+                "大于|da4 yu2",
+                "成熟|cheng2 shu2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "看|kan1",
+                "特殊|te4 shu1"
+              ],
+              "sentences": [
+                "h5-l115-s01",
+                "h5-l115-s02",
+                "h5-l115-s03",
+                "h5-l115-s04",
+                "h5-l115-s06"
+              ],
+              "practice": [
+                "h5-l115-s07",
+                "h5-l115-s08"
+              ]
+            },
+            {
+              "words": [
+                "人体|ren2 ti3",
+                "大脑|da4 nao3",
+                "成年|cheng2 nian2",
+                "成人|cheng2 ren2"
+              ],
+              "sentences": [
+                "h5-l115-s05",
+                "h5-l115-s09",
+                "h5-l115-s10",
+                "h5-l115-s11",
+                "h5-l115-s12",
+                "h5-l115-s13",
+                "h5-l115-s14"
+              ],
+              "practice": [
+                "h5-l115-s16",
+                "h5-l115-s17"
+              ]
+            },
+            {
+              "words": [
+                "成熟|cheng2 shu2",
+                "大于|da4 yu2",
+                "小于|xiao3 yu2"
+              ],
+              "sentences": [
+                "h5-l115-s15",
+                "h5-l115-s18",
+                "h5-l115-s19",
+                "h5-l115-s20",
+                "h5-l115-s21",
+                "h5-l115-s22",
+                "h5-l115-s23"
+              ],
+              "practice": [
+                "h5-l115-s24",
+                "h5-l115-s25"
+              ]
+            },
+            {
+              "words": [
+                "家务|jia1 wu4",
+                "地震|di4 zhen4"
+              ],
+              "sentences": [
+                "h5-l115-s26",
+                "h5-l115-s27",
+                "h5-l115-s28",
+                "h5-l115-s29",
+                "h5-l115-s30",
+                "h5-l115-s31"
+              ],
+              "practice": [
+                "h5-l115-s32",
+                "h5-l115-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l115-s34",
+                "h5-l115-s35",
+                "h5-l115-s36",
+                "h5-l115-s37"
+              ],
+              "practice": [
+                "h5-l115-s38"
+              ],
+              "variants": [
+                "h5-l115-v01",
+                "h5-l115-v02",
+                "h5-l115-v03",
+                "h5-l115-v04",
+                "h5-l115-v05",
+                "h5-l115-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l115-s39",
+                "h5-l115-s40",
+                "h5-l115-s41",
+                "h5-l115-s43",
+                "h5-l115-s44"
+              ],
+              "practice": [
+                "h5-l115-s42"
+              ],
+              "variants": [
+                "h5-l115-v07",
+                "h5-l115-v08",
+                "h5-l115-v09",
+                "h5-l115-v10",
+                "h5-l115-v11",
+                "h5-l115-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st24",
+          "title": "Das Erdbeben in der Küche",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc24",
+          "title": "Vier Erfindungen",
+          "goal": "Du hörst eine Folge über die vier großen Erfindungen Chinas und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l115a",
+          "title": "Was seit Juli geschah",
+          "goal": "Du erzählst, was seit Juli passiert ist, und wiederholst die Wörter und Satzmuster der Rollen 17 bis 24.",
+          "scene": "Lenas Schwester schreibt einen Text über ihren Sommer in China. Lena hilft ihr per Video.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h5-l115a-s01",
+            "h5-l115a-s02",
+            "h5-l115a-s03",
+            "h5-l115a-s04",
+            "h5-l115a-s05",
+            "h5-l115a-s06",
+            "h5-l115a-s08",
+            "h5-l115a-s09",
+            "h5-l115a-s10",
+            "h5-l115a-s11",
+            "h5-l115a-s12",
+            "h5-l115a-s14",
+            "h5-l115a-s15",
+            "h5-l115a-s16",
+            "h5-l115a-s17",
+            "h5-l115a-s18",
+            "h5-l115a-s20",
+            "h5-l115a-s21",
+            "h5-l115a-s22",
+            "h5-l115a-s23",
+            "h5-l115a-s24",
+            "h5-l115a-s25",
+            "h5-l115a-s27",
+            "h5-l115a-s28",
+            "h5-l115a-s29",
+            "h5-l115a-s30",
+            "h5-l115a-s31",
+            "h5-l115a-s32",
+            "h5-l115a-s34",
+            "h5-l115a-s35",
+            "h5-l115a-s36",
+            "h5-l115a-s37",
+            "h5-l115a-s38",
+            "h5-l115a-s39"
+          ],
+          "practice": [
+            "h5-l115a-s07",
+            "h5-l115a-s13",
+            "h5-l115a-s19",
+            "h5-l115a-s26",
+            "h5-l115a-s33",
+            "h5-l115a-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l115a-v01",
+            "h5-l115a-v02",
+            "h5-l115a-v13",
+            "h5-l115a-v14",
+            "h5-l115a-v03",
+            "h5-l115a-v04",
+            "h5-l115a-v15",
+            "h5-l115a-v16",
+            "h5-l115a-v05",
+            "h5-l115a-v06",
+            "h5-l115a-v17",
+            "h5-l115a-v18",
+            "h5-l115a-v07",
+            "h5-l115a-v08",
+            "h5-l115a-v19",
+            "h5-l115a-v20",
+            "h5-l115a-v09",
+            "h5-l115a-v10",
+            "h5-l115a-v21",
+            "h5-l115a-v22",
+            "h5-l115a-v11",
+            "h5-l115a-v12"
+          ],
+          "drills": [
+            {
+              "s": "h5-l115a-s05",
+              "gap": 16,
+              "wrong": [
+                "预订|yu4 ding4",
+                "退还|tui4 huan2"
+              ]
+            },
+            {
+              "s": "h5-l115a-s20",
+              "gap": 8,
+              "wrong": [
+                "彻底|che4 di3",
+                "措施|cuo4 shi1"
+              ]
+            },
+            {
+              "s": "h5-l115a-s27",
+              "gap": 10,
+              "wrong": [
+                "协议|xie2 yi4",
+                "建设|jian4 she4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h5-l115a-s01",
+                "h5-l115a-s02",
+                "h5-l115a-s03",
+                "h5-l115a-s04",
+                "h5-l115a-s05",
+                "h5-l115a-s06"
+              ],
+              "practice": [
+                "h5-l115a-s07"
+              ],
+              "variants": [
+                "h5-l115a-v01",
+                "h5-l115a-v02",
+                "h5-l115a-v13",
+                "h5-l115a-v14"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l115a-s08",
+                "h5-l115a-s09",
+                "h5-l115a-s10",
+                "h5-l115a-s11",
+                "h5-l115a-s12"
+              ],
+              "practice": [
+                "h5-l115a-s13"
+              ],
+              "variants": [
+                "h5-l115a-v03",
+                "h5-l115a-v04",
+                "h5-l115a-v15",
+                "h5-l115a-v16"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l115a-s14",
+                "h5-l115a-s15",
+                "h5-l115a-s16",
+                "h5-l115a-s17",
+                "h5-l115a-s18"
+              ],
+              "practice": [
+                "h5-l115a-s19"
+              ],
+              "variants": [
+                "h5-l115a-v05",
+                "h5-l115a-v06",
+                "h5-l115a-v17",
+                "h5-l115a-v18"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l115a-s20",
+                "h5-l115a-s21",
+                "h5-l115a-s22",
+                "h5-l115a-s23",
+                "h5-l115a-s24",
+                "h5-l115a-s25"
+              ],
+              "practice": [
+                "h5-l115a-s26"
+              ],
+              "variants": [
+                "h5-l115a-v07",
+                "h5-l115a-v08",
+                "h5-l115a-v19",
+                "h5-l115a-v20"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l115a-s27",
+                "h5-l115a-s28",
+                "h5-l115a-s29",
+                "h5-l115a-s30",
+                "h5-l115a-s31",
+                "h5-l115a-s32"
+              ],
+              "practice": [
+                "h5-l115a-s33"
+              ],
+              "variants": [
+                "h5-l115a-v09",
+                "h5-l115a-v10",
+                "h5-l115a-v21",
+                "h5-l115a-v22"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l115a-s34",
+                "h5-l115a-s35",
+                "h5-l115a-s36",
+                "h5-l115a-s37",
+                "h5-l115a-s38",
+                "h5-l115a-s39"
+              ],
+              "practice": [
+                "h5-l115a-s40"
+              ],
+              "variants": [
+                "h5-l115a-v11",
+                "h5-l115a-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t24",
+          "title": "Test: Pauls Kinder forschen",
+          "goal": "Du zeigst, dass du über Forschung, Experimente, Tiere und den Körper sprechen und 极其, 格外, 打也打不得 und 哭什么哭 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l112-s02",
+            "h5-l112-s05",
+            "h5-l112-s09",
+            "h5-l112-s17",
+            "h5-l112-s20",
+            "h5-l112-s22",
+            "h5-l112-s26",
+            "h5-l112-s29",
+            "h5-l112-s30",
+            "h5-l113-s04",
+            "h5-l113-s05",
+            "h5-l113-s12",
+            "h5-l113-s15",
+            "h5-l113-s18",
+            "h5-l113-s21",
+            "h5-l113-s27",
+            "h5-l113-s28",
+            "h5-l113-s29",
+            "h5-l114-s03",
+            "h5-l114-s06",
+            "h5-l114-s09",
+            "h5-l114-s17",
+            "h5-l114-s18",
+            "h5-l114-s21",
+            "h5-l114-s24",
+            "h5-l114-s26",
+            "h5-l114-s31",
+            "h5-l115-s02",
+            "h5-l115-s03",
+            "h5-l115-s05",
+            "h5-l115-s11",
+            "h5-l115-s13",
+            "h5-l115-s18",
+            "h5-l115-s20",
+            "h5-l115-s27",
+            "h5-l115-s30"
+          ],
+          "write": [
+            "有益|you3 yi4",
+            "圆|yuan2",
+            "甲|jia3",
+            "乙|yi3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l112-s02",
+                "h5-l112-s05",
+                "h5-l112-s09",
+                "h5-l112-s17",
+                "h5-l112-s20",
+                "h5-l112-s22",
+                "h5-l112-s26",
+                "h5-l112-s29"
+              ]
+            },
+            {
+              "review": [
+                "h5-l112-s30",
+                "h5-l113-s04",
+                "h5-l113-s05",
+                "h5-l113-s12",
+                "h5-l113-s15",
+                "h5-l113-s18",
+                "h5-l113-s21",
+                "h5-l113-s27"
+              ]
+            },
+            {
+              "review": [
+                "h5-l113-s28",
+                "h5-l113-s29",
+                "h5-l114-s03",
+                "h5-l114-s06",
+                "h5-l114-s09",
+                "h5-l114-s17",
+                "h5-l114-s18",
+                "h5-l114-s21"
+              ]
+            },
+            {
+              "review": [
+                "h5-l114-s24",
+                "h5-l114-s26",
+                "h5-l114-s31",
+                "h5-l115-s02",
+                "h5-l115-s03",
+                "h5-l115-s05",
+                "h5-l115-s11",
+                "h5-l115-s13"
+              ]
+            },
+            {
+              "review": [
+                "h5-l115-s18",
+                "h5-l115-s20",
+                "h5-l115-s27",
+                "h5-l115-s30"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv24-zeichen",
+          "after": "h5-cv24"
+        },
+        {
+          "id": "h5-u24-zeichen",
+          "after": "h5-l115a"
+        }
+      ]
     }
   ]
 }
