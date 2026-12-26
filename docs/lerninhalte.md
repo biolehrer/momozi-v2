@@ -796,7 +796,14 @@ Neues soll nach seiner Einführung wiederkommen, und eine Stufe soll sich steige
 - Jede Hälfte der Stufe hat eine Wiederholungslektion ohne neue Wörter (wie h3-l25a und h3-l50a).
 - Geschichten (ohne Alltagstexte), Gespräche und Podcasts sind im letzten Drittel des Pfads im Mittel mindestens 15 % länger als im ersten. Ab HSK 4 sollen die letzten Rollen den oberen Rand des Textbands erreichen.
 
-Eine Stufe in zwei Teilen (ab HSK 5) misst jeden Teil wie eine eigene Stufe, sobald sein Test im Pfad steht: Teil 1 mit dem Zwischentest, auch bevor es Teil 2 gibt. Gezählt werden nur die Lernsätze und Lektionen des Teils; eine Regelkarte aus Teil 1 muss also schon in Teil 1 dreimal wiederkommen, und jeder Teil hat in jeder Hälfte eine Wiederholungslektion. Die Stufe davor ist für Teil 1 die vorige Stufe, für Teil 2 Teil 1.
+Eine Stufe in zwei Teilen (ab HSK 5) misst jeden Teil wie eine eigene Stufe, sobald sein Test im Pfad steht: Teil 1 mit dem Zwischentest, auch bevor es Teil 2 gibt. Gezählt werden nur die Lernsätze und Lektionen des Teils; eine Regelkarte aus Teil 1 muss also schon in Teil 1 dreimal wiederkommen, und jeder Teil hat in jeder Hälfte eine Wiederholungslektion. Die Stufe davor ist für Teil 1 die vorige Stufe, für Teil 2 Teil 1. Nur die Textlängen misst sie über die ganze Stufe: Die 15 % gelten vom ersten Drittel von Teil 1 bis zum letzten Drittel von Teil 2, Teil 2 beginnt nicht mit kürzeren Texten, als Teil 1 endet, und innerhalb eines Teils werden die Texte nicht kürzer. Wüchse jeder Teil für sich um 15 %, begänne Teil 2 wieder kurz, und die Podcasts kämen über den Rand des Textbands.
+
+Ab HSK 5 gilt außerdem eine Regel fürs Register: Jeder Zeitungsartikel und jeder Podcast enthält mindestens zwei verschiedene schriftsprachliche Bindewörter (因此 然而 由于 甚至 于是 对于 此外 尤其 并且 不仅 即使 尽管 否则 无论 随着 偶尔; `CONNECTIVES` ohne 但是, 虽然, 而且 und 使). Die HSK-Prüfung schreibt ab Stufe 5 mit diesen Wörtern, also sollen die geschriebenen Texte der App es auch.
+
+Ebenfalls ab HSK 5 misst sie über die Grenzen hinweg, denn Regel 3 zählt nur, ob ein Wort der Stufe davor überhaupt vorkommt (davor erscheinen diese Regeln als Hinweise):
+
+- Jede Regelkarte der Stufe davor kommt in mindestens drei Lektionen dieser Stufe wieder, gemessen wie oben an Schlüsselwörtern oder Mustern, über die ganze Stufe, sobald alle Teile fertig sind. Jede Regelkarte von Teil 1 kommt in mindestens drei Lektionen von Teil 2 wieder.
+- Jedes Bindewort aus `CONNECTIVES` (die Liste oben mit 但是, 虽然, 而且 und 使) steht in mindestens zehn Lernsätzen der Stufe und in jedem Teil in mindestens fünf.
 
 ## Übungsteile: wie viel Neues ein Teil bringt
 
