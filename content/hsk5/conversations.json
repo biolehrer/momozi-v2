@@ -10084,6 +10084,1124 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv11",
+      "title": "Welches Krankenhaus?",
+      "scene": "Haoran ruft Lena aufgeregt aus dem Laden an: Sein Vater hatte einen Unfall.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv11-01",
+          "who": "haoran",
+          "zh": "丽娜，你在哪儿？我爸爸出车祸了！",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "出|chu1",
+            "车祸|che1 huo4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , ni3/zai4/na3 r5 ? wo3/ba4 ba5/chu1/che1 huo4/le5 !",
+          "de": "Lena, wo bist du? Mein Vater hatte einen Unfall!",
+          "lit": "Lena, wo bist du? Mein Papa hat einen Verkehrsunfall gehabt!"
+        },
+        {
+          "id": "h5-cv11-02",
+          "who": "lena",
+          "zh": "什么？你别急，慢一点儿说。他现在怎么样？",
+          "words": [
+            "什么|shen2 me5",
+            "你|ni3",
+            "别|bie2",
+            "急|ji2",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "说|shuo1",
+            "他|ta1",
+            "现在|xian4 zai4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "shen2 me5 ? ni3/bie2/ji2 , man4/yi4 dian3 r5/shuo1 . ta1/xian4 zai4/zen3 me5 yang4 ?",
+          "de": "Was? Ganz ruhig, erzähl langsam. Wie geht es ihm jetzt?",
+          "lit": "Was? Sei nicht aufgeregt, sprich etwas langsamer. Wie ist er jetzt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你今天还卖包子吗？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "还|hai2",
+                  "卖|mai4",
+                  "包子|bao1 zi5",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/ni3/jin1 tian1/hai2/mai4/bao1 zi5/ma5 ?",
+                "de": "Verkaufst du dann heute noch Baozi?",
+                "why": "Jetzt geht es um den Vater, nicht um den Laden."
+              },
+              {
+                "zh": "你爸爸一定开得太快了。",
+                "words": [
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "一定|yi2 ding4",
+                  "开|kai1",
+                  "得|de5",
+                  "太|tai4",
+                  "快|kuai4",
+                  "了|le5"
+                ],
+                "spoken": "ni3/ba4 ba5/yi2 ding4/kai1/de5/tai4/kuai4/le5 .",
+                "de": "Dein Vater ist bestimmt zu schnell gefahren.",
+                "why": "Das weiß Lena nicht, und es hilft Haoran nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-03",
+          "who": "haoran",
+          "zh": "一个警察用他的手机给我打了电话。另一辆车撞了他的出租车，他的腿受伤了。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "警察|jing3 cha2",
+            "用|yong4",
+            "他|ta1",
+            "的|de5",
+            "手机|shou3 ji1",
+            "给|gei3",
+            "我|wo3",
+            "打|da3",
+            "了|le5",
+            "电话|dian4 hua4",
+            "另|ling4",
+            "一|yi1",
+            "辆|liang4",
+            "车|che1",
+            "撞|zhuang4",
+            "了|le5",
+            "他|ta1",
+            "的|de5",
+            "出租车|chu1 zu1 che1",
+            "他|ta1",
+            "的|de5",
+            "腿|tui3",
+            "受伤|shou4 shang1",
+            "了|le5"
+          ],
+          "spoken": "yi2/ge5/jing3 cha2/yong4/ta1/de5/shou3 ji1/gei2/wo2/da3/le5/dian4 hua4 . ling4/yi2/liang4/che1/zhuang4/le5/ta1/de5/chu1 zu1 che1 , ta1/de5/tui3/shou4 shang1/le5 .",
+          "de": "Ein Polizist hat mich mit seinem Handy angerufen. Ein anderes Auto ist in sein Taxi gefahren, und er hat sich am Bein verletzt.",
+          "lit": "Ein Polizist hat mich mit seinem Handy angerufen. Ein anderes Auto ist auf sein Taxi geprallt, sein Bein ist verletzt."
+        },
+        {
+          "id": "h5-cv11-04",
+          "who": "lena",
+          "zh": "救护车来了吗？",
+          "words": [
+            "救护车|jiu4 hu4 che1",
+            "来|lai2",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "jiu4 hu4 che1/lai2/le5/ma5 ?",
+          "de": "Ist der Krankenwagen gekommen?",
+          "lit": "Ist der Krankenwagen gekommen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你快去报警吧。",
+                "words": [
+                  "你|ni3",
+                  "快|kuai4",
+                  "去|qu4",
+                  "报警|bao4 jing3",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/kuai4/qu4/bao4 jing3/ba5 .",
+                "de": "Ruf schnell die Polizei.",
+                "why": "Die Polizei ist schon da, sie hat ja angerufen."
+              },
+              {
+                "zh": "你爸爸的车贵不贵？",
+                "words": [
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "的|de5",
+                  "车|che1",
+                  "贵|gui4",
+                  "不|bu4",
+                  "贵|gui4"
+                ],
+                "spoken": "ni3/ba4 ba5/de5/che1/gui4/bu5/gui4 ?",
+                "de": "Ist das Auto deines Vaters teuer?",
+                "why": "Das ist jetzt nicht wichtig."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-05",
+          "who": "haoran",
+          "zh": "来了，已经把他送走了。可是送到哪家医院，我忘了问！",
+          "words": [
+            "来|lai2",
+            "了|le5",
+            "已经|yi3 jing1",
+            "把|ba3",
+            "他|ta1",
+            "送|song4",
+            "走|zou3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "送|song4",
+            "到|dao4",
+            "哪|na3",
+            "家|jia1",
+            "医院|yi1 yuan4",
+            "我|wo3",
+            "忘|wang4",
+            "了|le5",
+            "问|wen4"
+          ],
+          "spoken": "lai2/le5 , yi3 jing1/ba3/ta1/song4/zou3/le5 . ke3 shi4/song4/dao4/na3/jia1/yi1 yuan4 , wo3/wang4/le5/wen4 !",
+          "de": "Ja, er wurde schon weggebracht. Aber in welches Krankenhaus, habe ich vergessen zu fragen!",
+          "lit": "Er ist gekommen und hat ihn schon weggebracht. Aber in welches Krankenhaus er gebracht wurde, habe ich vergessen zu fragen!"
+        },
+        {
+          "id": "h5-cv11-06",
+          "who": "lena",
+          "zh": "你再给那个警察打过去问一问。",
+          "words": [
+            "你|ni3",
+            "再|zai4",
+            "给|gei3",
+            "那个|na4 ge5",
+            "警察|jing3 cha2",
+            "打|da3",
+            "过去|guo4 qu4",
+            "问|wen4",
+            "一|yi1",
+            "问|wen4"
+          ],
+          "spoken": "ni3/zai4/gei3/na4 ge5/jing3 cha2/da3/guo4 qu5/wen4/yi2/wen4 .",
+          "de": "Ruf den Polizisten noch einmal an und frag nach.",
+          "lit": "Ruf diesen Polizisten noch einmal zurück und frag einmal.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你就别去医院了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "别|bie2",
+                  "去|qu4",
+                  "医院|yi1 yuan4",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/jiu4/bie2/qu4/yi1 yuan4/le5 .",
+                "de": "Dann geh eben nicht ins Krankenhaus.",
+                "why": "Haoran will natürlich zu seinem Vater."
+              },
+              {
+                "zh": "你今天吃早饭了吗？",
+                "words": [
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "吃|chi1",
+                  "早饭|zao3 fan4",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/jin1 tian1/chi1/zao3 fan4/le5/ma5 ?",
+                "de": "Hast du heute schon gefrühstückt?",
+                "why": "Das passt nicht zu einem Notfall."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-07",
+          "who": "haoran",
+          "zh": "我打了好几次，他都不接。",
+          "words": [
+            "我|wo3",
+            "打|da3",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "次|ci4",
+            "他|ta1",
+            "都|dou1",
+            "不|bu4",
+            "接|jie1"
+          ],
+          "spoken": "wo2/da3/le5/hao2/ji3/ci4 , ta1/dou1/bu4/jie1 .",
+          "de": "Ich habe es mehrmals versucht, er geht nicht ran.",
+          "lit": "Ich habe ziemlich oft angerufen, er nimmt jedes Mal nicht ab."
+        },
+        {
+          "id": "h5-cv11-08",
+          "who": "lena",
+          "zh": "那你还记得，车祸是在哪个路口吗？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "还|hai2",
+            "记得|ji4 de5",
+            "车祸|che1 huo4",
+            "是|shi4",
+            "在|zai4",
+            "哪个|na3 ge5",
+            "路口|lu4 kou3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/ni3/hai2/ji4 de5 , che1 huo4/shi4/zai4/na3 ge5/lu4 kou3/ma5 ?",
+          "de": "Weißt du noch, an welcher Kreuzung der Unfall war?",
+          "lit": "Erinnerst du dich dann noch, an welcher Kreuzung der Unfall war?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你还记得，你爸爸叫什么名字吗？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "还|hai2",
+                  "记得|ji4 de5",
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "叫|jiao4",
+                  "什么|shen2 me5",
+                  "名字|ming2 zi5",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/ni3/hai2/ji4 de5 , ni3/ba4 ba5/jiao4/shen2 me5/ming2 zi5/ma5 ?",
+                "de": "Weißt du noch, wie dein Vater heißt?",
+                "why": "Natürlich weiß Haoran, wie sein Vater heißt."
+              },
+              {
+                "zh": "那你还记得，你把包子放在哪儿了吗？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "还|hai2",
+                  "记得|ji4 de5",
+                  "你|ni3",
+                  "把|ba3",
+                  "包子|bao1 zi5",
+                  "放|fang4",
+                  "在|zai4",
+                  "哪儿|na3 r5",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/ni3/hai2/ji4 de5 , ni2/ba3/bao1 zi5/fang4/zai4/na3 r5/le5/ma5 ?",
+                "de": "Weißt du noch, wo du die Baozi hingelegt hast?",
+                "why": "Wichtig ist, wo der Unfall war."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-09",
+          "who": "haoran",
+          "zh": "记得，在大学东边的路口。可是附近有三家医院！",
+          "words": [
+            "记得|ji4 de5",
+            "在|zai4",
+            "大学|da4 xue2",
+            "东|dong1",
+            "边|bian1",
+            "的|de5",
+            "路口|lu4 kou3",
+            "可是|ke3 shi4",
+            "附近|fu4 jin4",
+            "有|you3",
+            "三|san1",
+            "家|jia1",
+            "医院|yi1 yuan4"
+          ],
+          "spoken": "ji4 de5 , zai4/da4 xue2/dong1/bian1/de5/lu4 kou3 . ke3 shi4/fu4 jin4/you3/san1/jia1/yi1 yuan4 !",
+          "de": "Ja, an der Kreuzung östlich der Uni. Aber in der Nähe gibt es drei Krankenhäuser!",
+          "lit": "Ich erinnere mich, an der Kreuzung östlich der Universität. Aber in der Nähe gibt es drei Krankenhäuser!"
+        },
+        {
+          "id": "h5-cv11-10",
+          "who": "lena",
+          "zh": "别急，我立刻给保罗打电话。他是医生，一定有办法。",
+          "words": [
+            "别|bie2",
+            "急|ji2",
+            "我|wo3",
+            "立刻|li4 ke4",
+            "给|gei3",
+            "保罗|bao3 luo2",
+            "打电话|da3 dian4 hua4",
+            "他|ta1",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "一定|yi2 ding4",
+            "有|you3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "bie2/ji2 , wo3/li4 ke4/gei2/bao3 luo2/da3 dian4 hua4 . ta1/shi4/yi1 sheng1 , yi2 ding4/you3/ban4 fa3 .",
+          "de": "Keine Panik, ich rufe sofort Paul an. Er ist Arzt, er weiß bestimmt Rat.",
+          "lit": "Sei nicht aufgeregt, ich rufe sofort Paul an. Er ist Arzt, er hat bestimmt eine Lösung.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "别急，我们明天一家一家去找。",
+                "words": [
+                  "别|bie2",
+                  "急|ji2",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "一|yi1",
+                  "家|jia1",
+                  "一|yi1",
+                  "家|jia1",
+                  "去|qu4",
+                  "找|zhao3"
+                ],
+                "spoken": "bie2/ji2 , wo3 men5/ming2 tian1/yi4/jia1/yi4/jia1/qu4/zhao3 .",
+                "de": "Keine Panik, wir suchen morgen ein Krankenhaus nach dem anderen ab.",
+                "why": "Bis morgen kann man nicht warten."
+              },
+              {
+                "zh": "别急，我立刻给马师傅打电话。",
+                "words": [
+                  "别|bie2",
+                  "急|ji2",
+                  "我|wo3",
+                  "立刻|li4 ke4",
+                  "给|gei3",
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "打电话|da3 dian4 hua4"
+                ],
+                "spoken": "bie2/ji2 , wo3/li4 ke4/gei2/ma3/shi1 fu5/da3 dian4 hua4 .",
+                "de": "Keine Panik, ich rufe sofort Meister Ma an.",
+                "why": "Meister Ma weiß nichts über Krankenhäuser."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-11",
+          "who": "haoran",
+          "zh": "好，好。我现在就出去叫出租车。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "出去|chu1 qu4",
+            "叫|jiao4",
+            "出租车|chu1 zu1 che1"
+          ],
+          "spoken": "hao3 , hao3 . wo3/xian4 zai4/jiu4/chu1 qu5/jiao4/chu1 zu1 che1 .",
+          "de": "Gut, gut. Ich gehe jetzt raus und halte ein Taxi an.",
+          "lit": "Gut, gut. Ich gehe jetzt gleich hinaus und rufe ein Taxi."
+        },
+        {
+          "id": "h5-cv11-12",
+          "who": "lena",
+          "zh": "你先等两分钟，别乱跑。我马上给你打回来。",
+          "words": [
+            "你|ni3",
+            "先|xian1",
+            "等|deng3",
+            "两|liang3",
+            "分钟|fen1 zhong1",
+            "别|bie2",
+            "乱|luan4",
+            "跑|pao3",
+            "我|wo3",
+            "马上|ma3 shang4",
+            "给|gei3",
+            "你|ni3",
+            "打|da3",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "ni3/xian1/deng2/liang3/fen1 zhong1 , bie2/luan4/pao3 . wo2/ma3 shang4/gei2/ni2/da3/hui2 lai5 .",
+          "de": "Warte zwei Minuten und lauf nicht kopflos los. Ich rufe dich gleich zurück.",
+          "lit": "Warte zuerst zwei Minuten, lauf nicht wild herum. Ich rufe dich sofort zurück.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你先回家睡一会儿吧。",
+                "words": [
+                  "你|ni3",
+                  "先|xian1",
+                  "回|hui2",
+                  "家|jia1",
+                  "睡|shui4",
+                  "一会儿|yi2 hui4 r5",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/xian1/hui2/jia1/shui4/yi2 hui4 r5/ba5 .",
+                "de": "Geh erst mal nach Hause und schlaf ein bisschen.",
+                "why": "Haoran kann jetzt nicht schlafen."
+              },
+              {
+                "zh": "你先去三家医院都看一看吧。",
+                "words": [
+                  "你|ni3",
+                  "先|xian1",
+                  "去|qu4",
+                  "三|san1",
+                  "家|jia1",
+                  "医院|yi1 yuan4",
+                  "都|dou1",
+                  "看一看|kan4 yi5 kan4",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/xian1/qu4/san1/jia1/yi1 yuan4/dou1/kan4 yi5 kan4/ba5 .",
+                "de": "Schau erst mal in allen drei Krankenhäusern nach.",
+                "why": "Lena will ihm genau das ersparen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-13",
+          "who": "haoran",
+          "zh": "喂，丽娜？怎么样了？",
+          "words": [
+            "喂|wei4",
+            "丽娜|li4 na4",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "wei4 , li4 na4 ? zen3 me5 yang4/le5 ?",
+          "de": "Hallo, Lena? Und?",
+          "lit": "Hallo, Lena? Wie ist es geworden?"
+        },
+        {
+          "id": "h5-cv11-14",
+          "who": "lena",
+          "zh": "保罗问到了。你爸爸就在保罗的医院。",
+          "words": [
+            "保罗|bao3 luo2",
+            "问|wen4",
+            "到|dao4",
+            "了|le5",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "就|jiu4",
+            "在|zai4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "医院|yi1 yuan4"
+          ],
+          "spoken": "bao3 luo2/wen4/dao4/le5 . ni3/ba4 ba5/jiu4/zai4/bao3 luo2/de5/yi1 yuan4 .",
+          "de": "Paul hat es herausgefunden. Dein Vater ist in Pauls Krankenhaus.",
+          "lit": "Paul hat es durch Fragen herausbekommen. Dein Papa ist genau in Pauls Krankenhaus.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "保罗也不知道，你自己去找吧。",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "也|ye3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "你|ni3",
+                  "自己|zi4 ji3",
+                  "去|qu4",
+                  "找|zhao3",
+                  "吧|ba5"
+                ],
+                "spoken": "bao3 luo2/ye3/bu4/zhi1 dao4 , ni3/zi4 ji3/qu4/zhao3/ba5 .",
+                "de": "Paul weiß es auch nicht, such selbst.",
+                "why": "Paul hat es schon herausgefunden."
+              },
+              {
+                "zh": "你爸爸已经回家了。",
+                "words": [
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "已经|yi3 jing1",
+                  "回|hui2",
+                  "家|jia1",
+                  "了|le5"
+                ],
+                "spoken": "ni3/ba4 ba5/yi3 jing1/hui2/jia1/le5 .",
+                "de": "Dein Vater ist schon nach Hause gegangen.",
+                "why": "Mit dem verletzten Bein geht das nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-15",
+          "who": "haoran",
+          "zh": "这么快？他是怎么知道的？",
+          "words": [
+            "这么|zhe4 me5",
+            "快|kuai4",
+            "他|ta1",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "的|de5"
+          ],
+          "spoken": "zhe4 me5/kuai4 ? ta1/shi4/zen3 me5/zhi1 dao4/de5 ?",
+          "de": "So schnell? Woher weiß er das?",
+          "lit": "So schnell? Wie hat er es erfahren?"
+        },
+        {
+          "id": "h5-cv11-16",
+          "who": "lena",
+          "zh": "他问了医院里的同事。早上救护车送来了一个出租车司机，腿受伤了。",
+          "words": [
+            "他|ta1",
+            "问|wen4",
+            "了|le5",
+            "医院|yi1 yuan4",
+            "里|li3",
+            "的|de5",
+            "同事|tong2 shi4",
+            "早上|zao3 shang5",
+            "救护车|jiu4 hu4 che1",
+            "送|song4",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "出租车|chu1 zu1 che1",
+            "司机|si1 ji1",
+            "腿|tui3",
+            "受伤|shou4 shang1",
+            "了|le5"
+          ],
+          "spoken": "ta1/wen4/le5/yi1 yuan4/li5/de5/tong2 shi4 . zao3 shang5/jiu4 hu4 che1/song4/lai2/le5/yi2/ge5/chu1 zu1 che1/si1 ji1 , tui3/shou4 shang1/le5 .",
+          "de": "Er hat Kollegen gefragt. Heute Morgen hat ein Krankenwagen einen Taxifahrer mit verletztem Bein gebracht.",
+          "lit": "Er hat die Kollegen im Krankenhaus gefragt. Am Morgen hat der Krankenwagen einen Taxifahrer gebracht, das Bein ist verletzt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他是猜的，你去看看吧。",
+                "words": [
+                  "他|ta1",
+                  "是|shi4",
+                  "猜|cai1",
+                  "的|de5",
+                  "你|ni3",
+                  "去|qu4",
+                  "看看|kan4 kan5",
+                  "吧|ba5"
+                ],
+                "spoken": "ta1/shi4/cai1/de5 , ni3/qu4/kan4 kan5/ba5 .",
+                "de": "Er hat geraten, schau einfach nach.",
+                "why": "Paul hat es nicht geraten, sondern nachgefragt."
+              },
+              {
+                "zh": "他在新闻里看到的。",
+                "words": [
+                  "他|ta1",
+                  "在|zai4",
+                  "新闻|xin1 wen2",
+                  "里|li3",
+                  "看|kan4",
+                  "到|dao4",
+                  "的|de5"
+                ],
+                "spoken": "ta1/zai4/xin1 wen2/li3/kan4/dao4/de5 .",
+                "de": "Er hat es in den Nachrichten gesehen.",
+                "why": "Paul hat Kollegen gefragt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-17",
+          "who": "haoran",
+          "zh": "那一定是我爸爸。严重吗？",
+          "words": [
+            "那|na4",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "严重|yan2 zhong4",
+            "吗|ma5"
+          ],
+          "spoken": "na4/yi2 ding4/shi4/wo3/ba4 ba5 . yan2 zhong4/ma5 ?",
+          "de": "Das ist bestimmt mein Vater. Ist es schlimm?",
+          "lit": "Das ist bestimmt mein Papa. Ist es ernst?"
+        },
+        {
+          "id": "h5-cv11-18",
+          "who": "lena",
+          "zh": "保罗说，他还能自己说话，你别太担心。",
+          "words": [
+            "保罗|bao3 luo2",
+            "说|shuo1",
+            "他|ta1",
+            "还|hai2",
+            "能|neng2",
+            "自己|zi4 ji3",
+            "说话|shuo1 hua4",
+            "你|ni3",
+            "别|bie2",
+            "太|tai4",
+            "担心|dan1 xin1"
+          ],
+          "spoken": "bao3 luo2/shuo1 , ta1/hai2/neng2/zi4 ji3/shuo1 hua4 , ni3/bie2/tai4/dan1 xin1 .",
+          "de": "Paul sagt, er kann noch selbst sprechen, mach dir nicht zu viele Sorgen.",
+          "lit": "Paul sagt, er kann noch selbst sprechen, mach dir nicht zu viele Sorgen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "保罗说，他很危险，你快一点儿。",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "说|shuo1",
+                  "他|ta1",
+                  "很|hen3",
+                  "危险|wei1 xian3",
+                  "你|ni3",
+                  "快|kuai4",
+                  "一点儿|yi4 dian3 r5"
+                ],
+                "spoken": "bao3 luo2/shuo1 , ta1/hen3/wei1 xian3 , ni3/kuai4/yi4 dian3 r5 .",
+                "de": "Paul sagt, er ist in großer Gefahr, beeil dich.",
+                "why": "Das hat Paul nicht gesagt."
+              },
+              {
+                "zh": "保罗说，你不用去医院了。",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "说|shuo1",
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "去|qu4",
+                  "医院|yi1 yuan4",
+                  "了|le5"
+                ],
+                "spoken": "bao3 luo2/shuo1 , ni3/bu2 yong4/qu4/yi1 yuan4/le5 .",
+                "de": "Paul sagt, du musst nicht ins Krankenhaus.",
+                "why": "Haoran soll ja zu seinem Vater."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-19",
+          "who": "haoran",
+          "zh": "太好了……丽娜，谢谢你，还有保罗。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "丽娜|li4 na4",
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "还|hai2",
+            "有|you3",
+            "保罗|bao3 luo2"
+          ],
+          "spoken": "tai4/hao3/le5/li4 na4 , xie4 xie5/ni3 , hai2/you2/bao3 luo2 .",
+          "de": "Gott sei Dank … Lena, danke dir, und Paul auch.",
+          "lit": "Zu gut … Lena, danke dir, und auch Paul."
+        },
+        {
+          "id": "h5-cv11-20",
+          "who": "lena",
+          "zh": "不客气。保罗在医院门口等你，我也马上过去。",
+          "words": [
+            "不客气|bu2 ke4 qi5",
+            "保罗|bao3 luo2",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "门口|men2 kou3",
+            "等|deng3",
+            "你|ni3",
+            "我|wo3",
+            "也|ye3",
+            "马上|ma3 shang4",
+            "过去|guo4 qu4"
+          ],
+          "spoken": "bu2 ke4 qi5 . bao3 luo2/zai4/yi1 yuan4/men2 kou2/deng2/ni3 , wo2/ye2/ma3 shang4/guo4 qu5 .",
+          "de": "Keine Ursache. Paul wartet am Eingang des Krankenhauses auf dich, und ich komme auch gleich.",
+          "lit": "Keine Ursache. Paul wartet am Krankenhauseingang auf dich, ich komme auch sofort hin.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不客气。你先回店里卖包子吧。",
+                "words": [
+                  "不客气|bu2 ke4 qi5",
+                  "你|ni3",
+                  "先|xian1",
+                  "回|hui2",
+                  "店|dian4",
+                  "里|li3",
+                  "卖|mai4",
+                  "包子|bao1 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "bu2 ke4 qi5 . ni3/xian1/hui2/dian4/li5/mai4/bao1 zi5/ba5 .",
+                "de": "Keine Ursache. Geh erst mal zurück in den Laden und verkauf Baozi.",
+                "why": "Haoran will jetzt zu seinem Vater."
+              },
+              {
+                "zh": "不客气。你明天再去吧。",
+                "words": [
+                  "不客气|bu2 ke4 qi5",
+                  "你|ni3",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "去|qu4",
+                  "吧|ba5"
+                ],
+                "spoken": "bu2 ke4 qi5 . ni3/ming2 tian1/zai4/qu4/ba5 .",
+                "de": "Keine Ursache. Geh morgen hin.",
+                "why": "Haoran soll sofort hinfahren."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv11-21",
+          "who": "haoran",
+          "zh": "好，我现在就叫车。哎呀，我手里怎么还拿着包子？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "叫|jiao4",
+            "车|che1",
+            "哎呀|ai1 ya1",
+            "我|wo3",
+            "手|shou3",
+            "里|li3",
+            "怎么|zen3 me5",
+            "还|hai2",
+            "拿|na2",
+            "着|zhe5",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "hao3 , wo3/xian4 zai4/jiu4/jiao4/che1 . ai1 ya1 , wo2/shou3/li5/zen3 me5/hai2/na2/zhe5/bao1 zi5 ?",
+          "de": "Gut, ich nehme jetzt ein Taxi. Oje, warum habe ich denn noch Baozi in der Hand?",
+          "lit": "Gut, ich rufe jetzt ein Auto. Oje, warum halte ich noch Baozi in der Hand?"
+        },
+        {
+          "id": "h5-cv11-22",
+          "who": "lena",
+          "zh": "带上吧，你爸爸也许饿了。",
+          "words": [
+            "带|dai4",
+            "上|shang4",
+            "吧|ba5",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "也许|ye3 xu3",
+            "饿|e4",
+            "了|le5"
+          ],
+          "spoken": "dai4/shang4/ba5 , ni3/ba4 ba5/ye2 xu3/e4/le5 .",
+          "de": "Nimm sie mit, vielleicht hat dein Vater Hunger.",
+          "lit": "Nimm sie doch mit, dein Papa hat vielleicht Hunger.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "给我吧，我也饿了。",
+                "words": [
+                  "给|gei3",
+                  "我|wo3",
+                  "吧|ba5",
+                  "我|wo3",
+                  "也|ye3",
+                  "饿|e4",
+                  "了|le5"
+                ],
+                "spoken": "gei2/wo3/ba5 , wo2/ye3/e4/le5 .",
+                "de": "Gib sie mir, ich habe auch Hunger.",
+                "why": "Lena ist doch gar nicht bei ihm."
+              },
+              {
+                "zh": "你先吃完再去。",
+                "words": [
+                  "你|ni3",
+                  "先|xian1",
+                  "吃|chi1",
+                  "完|wan2",
+                  "再|zai4",
+                  "去|qu4"
+                ],
+                "spoken": "ni3/xian1/chi1/wan2/zai4/qu4 .",
+                "de": "Iss sie erst auf, dann geh.",
+                "why": "Dafür ist jetzt keine Zeit."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer hat Haoran angerufen?",
+          "options": [
+            "ein Polizist mit dem Handy des Vaters",
+            "der Vater selbst",
+            "eine Ärztin"
+          ],
+          "answer": 0,
+          "at": "h5-cv11-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv11-08",
+          "at": "h5-cv11-09",
+          "q": {
+            "id": "h5-cv11-q1",
+            "zh": "车祸是在哪儿发生的？",
+            "words": [
+              "车祸|che1 huo4",
+              "是|shi4",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "发生|fa1 sheng1",
+              "的|de5"
+            ],
+            "spoken": "che1 huo4/shi4/zai4/na3 r5/fa1 sheng1/de5 ?",
+            "de": "Wo ist der Unfall passiert?"
+          },
+          "options": [
+            {
+              "id": "h5-cv11-q1a",
+              "zh": "在大学东边的路口。",
+              "words": [
+                "在|zai4",
+                "大学|da4 xue2",
+                "东|dong1",
+                "边|bian1",
+                "的|de5",
+                "路口|lu4 kou3"
+              ],
+              "spoken": "zai4/da4 xue2/dong1/bian1/de5/lu4 kou3 .",
+              "de": "An der Kreuzung östlich der Uni."
+            },
+            {
+              "id": "h5-cv11-q1b",
+              "zh": "在浩然的店门口。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "店|dian4",
+                "门口|men2 kou3"
+              ],
+              "spoken": "zai4/hao4 ran2/de5/dian4/men2 kou3 .",
+              "de": "Vor Haorans Laden."
+            },
+            {
+              "id": "h5-cv11-q1c",
+              "zh": "在医院门口。",
+              "words": [
+                "在|zai4",
+                "医院|yi1 yuan4",
+                "门口|men2 kou3"
+              ],
+              "spoken": "zai4/yi1 yuan4/men2 kou3 .",
+              "de": "Vor dem Krankenhaus."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv11-10",
+          "gap": 3,
+          "wrong": [
+            "连忙|lian2 mang2",
+            "急忙|ji2 mang2"
+          ]
+        },
+        {
+          "q": "Warum soll Haoran noch warten?",
+          "options": [
+            "Lena ruft ihn in zwei Minuten zurück.",
+            "Der Krankenwagen holt ihn ab.",
+            "Meister Ma bringt ihn hin."
+          ],
+          "answer": 0,
+          "at": "h5-cv11-12"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv11-14",
+          "at": "h5-cv11-16",
+          "q": {
+            "id": "h5-cv11-q2",
+            "zh": "保罗是怎么知道的？",
+            "words": [
+              "保罗|bao3 luo2",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "知道|zhi1 dao4",
+              "的|de5"
+            ],
+            "spoken": "bao3 luo2/shi4/zen3 me5/zhi1 dao4/de5 ?",
+            "de": "Wie hat Paul es herausgefunden?"
+          },
+          "options": [
+            {
+              "id": "h5-cv11-q2a",
+              "zh": "他问了医院里的同事。",
+              "words": [
+                "他|ta1",
+                "问|wen4",
+                "了|le5",
+                "医院|yi1 yuan4",
+                "里|li3",
+                "的|de5",
+                "同事|tong2 shi4"
+              ],
+              "spoken": "ta1/wen4/le5/yi1 yuan4/li5/de5/tong2 shi4 .",
+              "de": "Er hat Kollegen im Krankenhaus gefragt."
+            },
+            {
+              "id": "h5-cv11-q2b",
+              "zh": "他在新闻里看到的。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "新闻|xin1 wen2",
+                "里|li3",
+                "看|kan4",
+                "到|dao4",
+                "的|de5"
+              ],
+              "spoken": "ta1/zai4/xin1 wen2/li3/kan4/dao4/de5 .",
+              "de": "Er hat es in den Nachrichten gesehen."
+            },
+            {
+              "id": "h5-cv11-q2c",
+              "zh": "警察告诉他的。",
+              "words": [
+                "警察|jing3 cha2",
+                "告诉|gao4 su5",
+                "他|ta1",
+                "的|de5"
+              ],
+              "spoken": "jing3 cha2/gao4 su5/ta1/de5 .",
+              "de": "Der Polizist hat es ihm gesagt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Paul über den Zustand des Vaters?",
+          "options": [
+            "Er kann selbst sprechen.",
+            "Er ist in großer Gefahr.",
+            "Er ist schon zu Hause."
+          ],
+          "answer": 0,
+          "at": "h5-cv11-18"
+        },
+        {
+          "type": "who",
+          "line": "h5-cv11-15"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv11-21",
+          "q": {
+            "id": "h5-cv11-q3",
+            "zh": "浩然手里拿着什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "手|shou3",
+              "里|li3",
+              "拿|na2",
+              "着|zhe5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/shou3/li5/na2/zhe5/shen2 me5 ?",
+            "de": "Was hält Haoran in der Hand?"
+          },
+          "options": [
+            {
+              "id": "h5-cv11-q3a",
+              "zh": "包子。",
+              "words": [
+                "包子|bao1 zi5"
+              ],
+              "spoken": "bao1 zi5 .",
+              "de": "Baozi."
+            },
+            {
+              "id": "h5-cv11-q3b",
+              "zh": "手机和钥匙。",
+              "words": [
+                "手机|shou3 ji1",
+                "和|he2",
+                "钥匙|yao4 shi5"
+              ],
+              "spoken": "shou3 ji1/he2/yao4 shi5 .",
+              "de": "Handy und Schlüssel."
+            },
+            {
+              "id": "h5-cv11-q3c",
+              "zh": "一束花。",
+              "words": [
+                "一|yi1",
+                "束|shu4",
+                "花|hua1"
+              ],
+              "spoken": "yi2/shu4/hua1 .",
+              "de": "Einen Blumenstrauß."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv11-03",
+            "h5-cv11-07",
+            "h5-cv11-11",
+            "h5-cv11-19"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "车祸|che1 huo4",
+            "撞|zhuang4",
+            "救护车|jiu4 hu4 che1",
+            "立刻|li4 ke4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

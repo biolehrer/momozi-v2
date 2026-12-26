@@ -9771,6 +9771,934 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc11",
+      "title": "Paul im Podcast",
+      "scene": "Xinyi hat Grippe. Lena und Haoran haben Paul zu Gast und fragen ihn nach chinesischer Medizin.",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc11-01",
+          "who": "lena",
+          "zh": "大家好，我是丽娜。欣怡得了流感，今天在家休息，所以我来了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "欣怡|xin1 yi2",
+            "得|de2",
+            "了|le5",
+            "流感|liu2 gan3",
+            "今天|jin1 tian1",
+            "在|zai4",
+            "家|jia1",
+            "休息|xiu1 xi5",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/li4 na4 . xin1 yi2/de2/le5/liu2 gan3 , jin1 tian1/zai4/jia1/xiu1 xi5 , suo2 yi2/wo3/lai2/le5 .",
+          "de": "Hallo zusammen, ich bin Lena. Xinyi hat Grippe und ruht sich heute zu Hause aus, darum bin ich da.",
+          "lit": "Hallo alle, ich bin Lena. Xinyi hat Grippe bekommen, heute ruht sie sich zu Hause aus, deshalb bin ich gekommen."
+        },
+        {
+          "id": "h5-pc11-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们请来了一位客人：保罗医生！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "客人|ke4 ren2",
+            "保罗|bao3 luo2",
+            "医生|yi1 sheng1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/qing3/lai2/le5/yi2/wei4/ke4 ren2 : bao3 luo2/yi1 sheng1 !",
+          "de": "Ich bin Haoran. Heute haben wir einen Gast: Doktor Paul!",
+          "lit": "Ich bin Haoran. Heute haben wir einen Gast eingeladen: Arzt Paul!"
+        },
+        {
+          "id": "h5-pc11-03",
+          "who": "paul",
+          "zh": "大家好，我是保罗，在北京一家医院当医生。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "保罗|bao3 luo2",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "一|yi1",
+            "家|jia1",
+            "医院|yi1 yuan4",
+            "当|dang1",
+            "医生|yi1 sheng1"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/bao3 luo2 , zai4/bei3 jing1/yi4/jia1/yi1 yuan4/dang1/yi1 sheng1 .",
+          "de": "Hallo, ich bin Paul und arbeite als Arzt in einem Krankenhaus in Peking.",
+          "lit": "Hallo alle, ich bin Paul, in einem Krankenhaus in Peking bin ich Arzt."
+        },
+        {
+          "id": "h5-pc11-04",
+          "who": "lena",
+          "zh": "最近浩然的爸爸出了车祸，现在就住在保罗的医院。",
+          "words": [
+            "最近|zui4 jin4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "出|chu1",
+            "了|le5",
+            "车祸|che1 huo4",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "住|zhu4",
+            "在|zai4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "医院|yi1 yuan4"
+          ],
+          "spoken": "zui4 jin4/hao4 ran2/de5/ba4 ba5/chu1/le5/che1 huo4 , xian4 zai4/jiu4/zhu4/zai4/bao3 luo2/de5/yi1 yuan4 .",
+          "de": "Haorans Vater hatte vor Kurzem einen Unfall und liegt jetzt in Pauls Krankenhaus.",
+          "lit": "Kürzlich hatte Haorans Papa einen Verkehrsunfall, jetzt wohnt er gerade in Pauls Krankenhaus."
+        },
+        {
+          "id": "h5-pc11-05",
+          "who": "haoran",
+          "zh": "对。我妈妈一定要他也去看中医。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "他|ta1",
+            "也|ye3",
+            "去|qu4",
+            "看|kan4",
+            "中医|zhong1 yi1"
+          ],
+          "spoken": "dui4 . wo3/ma1 ma5/yi2 ding4/yao4/ta1/ye3/qu4/kan4/zhong1 yi1 .",
+          "de": "Genau. Meine Mutter besteht darauf, dass er auch zum chinesischen Arzt geht.",
+          "lit": "Richtig. Meine Mama will unbedingt, dass er auch zur chinesischen Medizin geht."
+        },
+        {
+          "id": "h5-pc11-06",
+          "who": "lena",
+          "zh": "保罗，你们医院里也有中医吗？",
+          "words": [
+            "保罗|bao3 luo2",
+            "你们|ni3 men5",
+            "医院|yi1 yuan4",
+            "里|li3",
+            "也|ye3",
+            "有|you3",
+            "中医|zhong1 yi1",
+            "吗|ma5"
+          ],
+          "spoken": "bao3 luo2 , ni3 men5/yi1 yuan4/li5/ye2/you3/zhong1 yi1/ma5 ?",
+          "de": "Paul, gibt es in eurem Krankenhaus auch chinesische Medizin?",
+          "lit": "Paul, gibt es in eurem Krankenhaus auch chinesische Medizin?"
+        },
+        {
+          "id": "h5-pc11-07",
+          "who": "paul",
+          "zh": "有，中医门诊在二楼。北京很多大医院都有中医。",
+          "words": [
+            "有|you3",
+            "中医|zhong1 yi1",
+            "门诊|men2 zhen3",
+            "在|zai4",
+            "二|er4",
+            "楼|lou2",
+            "北京|bei3 jing1",
+            "很|hen3",
+            "多|duo1",
+            "大|da4",
+            "医院|yi1 yuan4",
+            "都|dou1",
+            "有|you3",
+            "中医|zhong1 yi1"
+          ],
+          "spoken": "you3 , zhong1 yi1/men2 zhen3/zai4/er4/lou2 . bei3 jing1/hen3/duo1/da4/yi1 yuan4/dou1/you3/zhong1 yi1 .",
+          "de": "Ja, die Ambulanz für chinesische Medizin ist im zweiten Stock. Viele große Krankenhäuser in Peking haben das.",
+          "lit": "Ja, die Ambulanz der chinesischen Medizin ist im zweiten Stock. Viele große Krankenhäuser in Peking haben chinesische Medizin."
+        },
+        {
+          "id": "h5-pc11-08",
+          "who": "haoran",
+          "zh": "那你们这些医生，跟中医是朋友，还是对手？",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "这些|zhe4 xie1",
+            "医生|yi1 sheng1",
+            "跟|gen1",
+            "中医|zhong1 yi1",
+            "是|shi4",
+            "朋友|peng2 you5",
+            "还是|hai2 shi5",
+            "对手|dui4 shou3"
+          ],
+          "spoken": "na4/ni3 men5/zhe4 xie1/yi1 sheng1 , gen1/zhong1 yi1/shi4/peng2 you5 , hai2 shi5/dui4 shou3 ?",
+          "de": "Und ihr Ärzte, seid ihr mit den chinesischen Ärzten befreundet, oder seid ihr Konkurrenten?",
+          "lit": "Und ihr Ärzte, seid ihr mit der chinesischen Medizin Freunde oder Gegner?"
+        },
+        {
+          "id": "h5-pc11-09",
+          "who": "paul",
+          "zh": "当然是朋友。我们常常一起看病人。",
+          "words": [
+            "当然|dang1 ran2",
+            "是|shi4",
+            "朋友|peng2 you5",
+            "我们|wo3 men5",
+            "常常|chang2 chang2",
+            "一起|yi4 qi3",
+            "看|kan4",
+            "病人|bing4 ren2"
+          ],
+          "spoken": "dang1 ran2/shi4/peng2 you5 . wo3 men5/chang2 chang2/yi4 qi3/kan4/bing4 ren2 .",
+          "de": "Natürlich befreundet. Wir sehen uns Patienten oft gemeinsam an.",
+          "lit": "Natürlich sind wir Freunde. Wir schauen oft zusammen Patienten an."
+        },
+        {
+          "id": "h5-pc11-10",
+          "who": "lena",
+          "zh": "比如浩然的爸爸：腿是保罗的同事做的手术，胃是中医在治疗。",
+          "words": [
+            "比如|bi3 ru2",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "腿|tui3",
+            "是|shi4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "同事|tong2 shi4",
+            "做|zuo4",
+            "的|de5",
+            "手术|shou3 shu4",
+            "胃|wei4",
+            "是|shi4",
+            "中医|zhong1 yi1",
+            "在|zai4",
+            "治疗|zhi4 liao2"
+          ],
+          "spoken": "bi3 ru2/hao4 ran2/de5/ba4 ba5 : tui3/shi4/bao3 luo2/de5/tong2 shi4/zuo4/de5/shou3 shu4 , wei4/shi4/zhong1 yi1/zai4/zhi4 liao2 .",
+          "de": "Zum Beispiel Haorans Vater: Das Bein haben Pauls Kollegen operiert, den Magen behandelt der chinesische Arzt.",
+          "lit": "Zum Beispiel Haorans Papa: Das Bein haben Pauls Kollegen operiert, der Magen wird von der chinesischen Medizin behandelt."
+        },
+        {
+          "id": "h5-pc11-11",
+          "who": "paul",
+          "zh": "对。腿断了，要做手术。胃不好、睡眠不好，中药常常很有帮助。",
+          "words": [
+            "对|dui4",
+            "腿|tui3",
+            "断|duan4",
+            "了|le5",
+            "要|yao4",
+            "做|zuo4",
+            "手术|shou3 shu4",
+            "胃|wei4",
+            "不|bu4",
+            "好|hao3",
+            "睡眠|shui4 mian2",
+            "不|bu4",
+            "好|hao3",
+            "中药|zhong1 yao4",
+            "常常|chang2 chang2",
+            "很|hen3",
+            "有|you3",
+            "帮助|bang1 zhu4"
+          ],
+          "spoken": "dui4 . tui3/duan4/le5 , yao4/zuo4/shou3 shu4 . wei4/bu4/hao3 , shui4 mian2/bu4/hao3 , zhong1 yao4/chang2 chang2/hen2/you3/bang1 zhu4 .",
+          "de": "Genau. Bei einem Bruch muss man operieren. Bei Magen- oder Schlafproblemen hilft Kräuterarznei oft sehr.",
+          "lit": "Richtig. Wenn das Bein gebrochen ist, muss man operieren. Wenn der Magen oder der Schlaf nicht gut ist, ist chinesische Arznei oft sehr hilfreich."
+        },
+        {
+          "id": "h5-pc11-12",
+          "who": "lena",
+          "zh": "两边的药一起吃，没有问题吗？",
+          "words": [
+            "两|liang3",
+            "边|bian1",
+            "的|de5",
+            "药|yao4",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "没有|mei2 you3",
+            "问题|wen4 ti2",
+            "吗|ma5"
+          ],
+          "spoken": "liang3/bian1/de5/yao4/yi4 qi3/chi1 , mei2 you3/wen4 ti2/ma5 ?",
+          "de": "Ist es kein Problem, die Medikamente von beiden Seiten zusammen zu nehmen?",
+          "lit": "Die Medizin beider Seiten zusammen essen, gibt es da kein Problem?"
+        },
+        {
+          "id": "h5-pc11-13",
+          "who": "paul",
+          "zh": "所以我们要互相说清楚。浩然的爸爸对一种药过敏，中医也得知道。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "要|yao4",
+            "互相|hu4 xiang1",
+            "说|shuo1",
+            "清楚|qing1 chu5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "对|dui4",
+            "一|yi1",
+            "种|zhong3",
+            "药|yao4",
+            "过敏|guo4 min3",
+            "中医|zhong1 yi1",
+            "也|ye3",
+            "得|dei3",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/yao4/hu4 xiang1/shuo1/qing1 chu5 . hao4 ran2/de5/ba4 ba5/dui4/yi4/zhong3/yao4/guo4 min3 , zhong1 yi1/ye2/dei3/zhi1 dao4 .",
+          "de": "Darum müssen wir einander genau Bescheid sagen. Haorans Vater verträgt ein Medikament nicht, das muss auch der chinesische Arzt wissen.",
+          "lit": "Deshalb müssen wir es einander klar sagen. Haorans Papa ist gegen eine Art Medizin allergisch, die chinesische Medizin muss es auch wissen."
+        },
+        {
+          "id": "h5-pc11-14",
+          "who": "haoran",
+          "zh": "保罗，你在德国学的是医学。你相信中医吗？",
+          "words": [
+            "保罗|bao3 luo2",
+            "你|ni3",
+            "在|zai4",
+            "德国|de2 guo2",
+            "学|xue2",
+            "的|de5",
+            "是|shi4",
+            "医学|yi1 xue2",
+            "你|ni3",
+            "相信|xiang1 xin4",
+            "中医|zhong1 yi1",
+            "吗|ma5"
+          ],
+          "spoken": "bao3 luo2 , ni3/zai4/de2 guo2/xue2/de5/shi4/yi1 xue2 . ni3/xiang1 xin4/zhong1 yi1/ma5 ?",
+          "de": "Paul, du hast in Deutschland Medizin studiert. Glaubst du an chinesische Medizin?",
+          "lit": "Paul, was du in Deutschland gelernt hast, ist Medizin. Glaubst du an chinesische Medizin?"
+        },
+        {
+          "id": "h5-pc11-15",
+          "who": "paul",
+          "zh": "刚来中国的时候，我不太相信。后来我自己也学了一点儿。",
+          "words": [
+            "刚|gang1",
+            "来|lai2",
+            "中国|zhong1 guo2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "不|bu4",
+            "太|tai4",
+            "相信|xiang1 xin4",
+            "后来|hou4 lai2",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "学|xue2",
+            "了|le5",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "gang1/lai2/zhong1 guo2/de5/shi2 hou5 , wo3/bu2/tai4/xiang1 xin4 . hou4 lai2/wo3/zi4 ji2/ye3/xue2/le5/yi4 dian3 r5 .",
+          "de": "Als ich nach China kam, eher nicht. Später habe ich selbst ein wenig davon gelernt.",
+          "lit": "Als ich gerade nach China gekommen bin, habe ich nicht sehr daran geglaubt. Später habe ich selbst auch ein bisschen gelernt."
+        },
+        {
+          "id": "h5-pc11-16",
+          "who": "lena",
+          "zh": "那现在呢？",
+          "words": [
+            "那|na4",
+            "现在|xian4 zai4",
+            "呢|ne5"
+          ],
+          "spoken": "na4/xian4 zai4/ne5 ?",
+          "de": "Und heute?",
+          "lit": "Und jetzt?"
+        },
+        {
+          "id": "h5-pc11-17",
+          "who": "paul",
+          "zh": "现在我觉得，有的方法很有用，有的还要好好研究。医学就是这样。",
+          "words": [
+            "现在|xian4 zai4",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "有的|you3 de5",
+            "方法|fang1 fa3",
+            "很|hen3",
+            "有用|you3 yong4",
+            "有的|you3 de5",
+            "还|hai2",
+            "要|yao4",
+            "好好|hao3 hao3",
+            "研究|yan2 jiu1",
+            "医学|yi1 xue2",
+            "就是|jiu4 shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "xian4 zai4/wo3/jue2 de5 , you3 de5/fang1 fa2/hen2/you3 yong4 , you3 de5/hai2/yao4/hao2 hao3/yan2 jiu1 . yi1 xue2/jiu4 shi4/zhe4 yang4 .",
+          "de": "Heute finde ich: Manche Methoden sind sehr nützlich, andere muss man noch gründlich erforschen. So ist Medizin eben.",
+          "lit": "Jetzt finde ich, manche Methoden sind sehr nützlich, manche muss man noch gut erforschen. Medizin ist eben so."
+        },
+        {
+          "id": "h5-pc11-18",
+          "who": "haoran",
+          "zh": "好，我还有一个最重要的问题。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "hao3 , wo3/hai2/you3/yi2/ge5/zui4/zhong4 yao4/de5/wen4 ti2 .",
+          "de": "Gut, ich habe noch eine ganz wichtige Frage.",
+          "lit": "Gut, ich habe noch eine wichtigste Frage."
+        },
+        {
+          "id": "h5-pc11-19",
+          "who": "lena",
+          "zh": "我已经知道你要问什么了。",
+          "words": [
+            "我|wo3",
+            "已经|yi3 jing1",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "要|yao4",
+            "问|wen4",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "wo2/yi3 jing1/zhi1 dao4/ni3/yao4/wen4/shen2 me5/le5 .",
+          "de": "Ich weiß schon, was du fragen willst.",
+          "lit": "Ich weiß schon, was du fragen willst."
+        },
+        {
+          "id": "h5-pc11-20",
+          "who": "haoran",
+          "zh": "保罗医生，包子健康吗？",
+          "words": [
+            "保罗|bao3 luo2",
+            "医生|yi1 sheng1",
+            "包子|bao1 zi5",
+            "健康|jian4 kang1",
+            "吗|ma5"
+          ],
+          "spoken": "bao3 luo2/yi1 sheng1 , bao1 zi5/jian4 kang1/ma5 ?",
+          "de": "Doktor Paul, sind Baozi gesund?",
+          "lit": "Arzt Paul, sind Baozi gesund?"
+        },
+        {
+          "id": "h5-pc11-21",
+          "who": "paul",
+          "zh": "一个包子很健康。二十个包子，就不太健康了。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "很|hen3",
+            "健康|jian4 kang1",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "就|jiu4",
+            "不|bu4",
+            "太|tai4",
+            "健康|jian4 kang1",
+            "了|le5"
+          ],
+          "spoken": "yi2/ge5/bao1 zi5/hen3/jian4 kang1 . er4/shi2/ge5/bao1 zi5 , jiu4/bu2/tai4/jian4 kang1/le5 .",
+          "de": "Ein Baozi ist sehr gesund. Zwanzig Baozi sind nicht mehr so gesund.",
+          "lit": "Ein Baozi ist sehr gesund. Zwanzig Baozi, das ist dann nicht sehr gesund."
+        },
+        {
+          "id": "h5-pc11-22",
+          "who": "haoran",
+          "zh": "那中医怎么说？",
+          "words": [
+            "那|na4",
+            "中医|zhong1 yi1",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "na4/zhong1 yi1/zen3 me5/shuo1 ?",
+          "de": "Und was sagt die chinesische Medizin?",
+          "lit": "Und wie sagt die chinesische Medizin?"
+        },
+        {
+          "id": "h5-pc11-23",
+          "who": "paul",
+          "zh": "中医说，吃饭最好吃七分饱，别吃得太饱。",
+          "words": [
+            "中医|zhong1 yi1",
+            "说|shuo1",
+            "吃|chi1",
+            "饭|fan4",
+            "最好|zui4 hao3",
+            "吃|chi1",
+            "七|qi1",
+            "分|fen1",
+            "饱|bao3",
+            "别|bie2",
+            "吃|chi1",
+            "得|de5",
+            "太|tai4",
+            "饱|bao3"
+          ],
+          "spoken": "zhong1 yi1/shuo1 , chi1/fan4/zui4 hao3/chi1/qi1/fen1/bao3 , bie2/chi1/de5/tai4/bao3 .",
+          "de": "Die chinesische Medizin sagt, man solle am besten nur zu sieben Zehnteln satt essen, nicht zu viel.",
+          "lit": "Die chinesische Medizin sagt, beim Essen isst man am besten sieben Teile satt, nicht zu satt essen."
+        },
+        {
+          "id": "h5-pc11-24",
+          "who": "lena",
+          "zh": "七分饱，就是还没有很饱的时候就不吃了。",
+          "words": [
+            "七|qi1",
+            "分|fen1",
+            "饱|bao3",
+            "就是|jiu4 shi4",
+            "还|hai2",
+            "没有|mei2 you3",
+            "很|hen3",
+            "饱|bao3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "不|bu4",
+            "吃|chi1",
+            "了|le5"
+          ],
+          "spoken": "qi1/fen1/bao3 , jiu4 shi4/hai2/mei2 you2/hen2/bao3/de5/shi2 hou5/jiu4/bu4/chi1/le5 .",
+          "de": "Sieben Zehntel satt heißt: aufhören, bevor man ganz satt ist.",
+          "lit": "Sieben Teile satt heißt, wenn man noch nicht sehr satt ist, isst man nicht mehr."
+        },
+        {
+          "id": "h5-pc11-25",
+          "who": "haoran",
+          "zh": "我以前一天吃二十个，现在吃十个……这是几分饱？",
+          "words": [
+            "我|wo3",
+            "以前|yi3 qian2",
+            "一|yi1",
+            "天|tian1",
+            "吃|chi1",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "现在|xian4 zai4",
+            "吃|chi1",
+            "十|shi2",
+            "个|ge4",
+            "这|zhe4",
+            "是|shi4",
+            "几|ji3",
+            "分|fen1",
+            "饱|bao3"
+          ],
+          "spoken": "wo2/yi3 qian2/yi4/tian1/chi1/er4/shi2/ge5 , xian4 zai4/chi1/shi2/ge5/zhe4/shi4/ji3/fen1/bao3 ?",
+          "de": "Früher habe ich zwanzig am Tag gegessen, jetzt zehn … wie viel Zehntel satt ist das?",
+          "lit": "Ich habe früher an einem Tag zwanzig gegessen, jetzt esse ich zehn … wie viele Teile satt ist das?"
+        },
+        {
+          "id": "h5-pc11-26",
+          "who": "paul",
+          "zh": "你问问你的胃吧。",
+          "words": [
+            "你|ni3",
+            "问问|wen4 wen5",
+            "你|ni3",
+            "的|de5",
+            "胃|wei4",
+            "吧|ba5"
+          ],
+          "spoken": "ni3/wen4 wen5/ni3/de5/wei4/ba5 .",
+          "de": "Frag deinen Magen.",
+          "lit": "Frag doch einmal deinen Magen."
+        },
+        {
+          "id": "h5-pc11-27",
+          "who": "lena",
+          "zh": "你的胃说：十个太多了。",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "胃|wei4",
+            "说|shuo1",
+            "十|shi2",
+            "个|ge4",
+            "太|tai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "ni3/de5/wei4/shuo1 : shi2/ge5/tai4/duo1/le5 .",
+          "de": "Dein Magen sagt: Zehn sind zu viel.",
+          "lit": "Dein Magen sagt: Zehn sind zu viele."
+        },
+        {
+          "id": "h5-pc11-28",
+          "who": "haoran",
+          "zh": "好吧，好吧。以后我一天只吃七个。七分饱！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "好|hao3",
+            "吧|ba5",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "一|yi1",
+            "天|tian1",
+            "只|zhi3",
+            "吃|chi1",
+            "七|qi1",
+            "个|ge4",
+            "七|qi1",
+            "分|fen1",
+            "饱|bao3"
+          ],
+          "spoken": "hao3/ba5 , hao3/ba5 . yi3 hou4/wo3/yi4/tian1/zhi3/chi1/qi1/ge5 . qi1/fen1/bao3 !",
+          "de": "Na gut, na gut. Ab jetzt esse ich nur noch sieben am Tag. Sieben Zehntel satt!",
+          "lit": "Na gut, na gut. Künftig esse ich an einem Tag nur sieben. Sieben Teile satt!"
+        },
+        {
+          "id": "h5-pc11-29",
+          "who": "paul",
+          "zh": "这样算也不太对……不过已经比以前好多了。",
+          "words": [
+            "这样|zhe4 yang4",
+            "算|suan4",
+            "也|ye3",
+            "不|bu4",
+            "太|tai4",
+            "对|dui4",
+            "不过|bu2 guo4",
+            "已经|yi3 jing1",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "好多|hao3 duo1",
+            "了|le5"
+          ],
+          "spoken": "zhe4 yang4/suan4/ye3/bu2/tai4/dui4/bu2 guo4/yi3 jing1/bi2/yi3 qian2/hao3 duo1/le5 .",
+          "de": "So rechnet man das eigentlich nicht … aber es ist schon viel besser als früher.",
+          "lit": "So zu rechnen ist auch nicht ganz richtig … aber es ist schon viel besser als früher."
+        },
+        {
+          "id": "h5-pc11-30",
+          "who": "lena",
+          "zh": "谢谢保罗！祝叔叔快一点儿恢复。我们下个星期见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "保罗|bao3 luo2",
+            "祝|zhu4",
+            "叔叔|shu1 shu5",
+            "快|kuai4",
+            "一点儿|yi4 dian3 r5",
+            "恢复|hui1 fu4",
+            "我们|wo3 men5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "见|jian4"
+          ],
+          "spoken": "xie4 xie5/bao3 luo2 ! zhu4/shu1 shu5/kuai4/yi4 dian3 r5/hui1 fu4 . wo3 men5/xia4/ge5/xing1 qi1/jian4 !",
+          "de": "Danke, Paul! Gute Besserung für Haorans Vater. Bis nächste Woche!",
+          "lit": "Danke, Paul! Ich wünsche dem Onkel, sich etwas schneller zu erholen. Bis nächste Woche!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum spricht heute Lena statt Xinyi?",
+          "options": [
+            "Xinyi hat Grippe.",
+            "Xinyi ist in Hamburg.",
+            "Xinyi ist im Krankenhaus bei Haorans Vater."
+          ],
+          "answer": 0,
+          "at": "h5-pc11-01"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc11-05",
+          "at": "h5-pc11-07",
+          "q": {
+            "id": "h5-pc11-q1",
+            "zh": "保罗的医院里，中医门诊在几楼？",
+            "words": [
+              "保罗|bao3 luo2",
+              "的|de5",
+              "医院|yi1 yuan4",
+              "里|li3",
+              "中医|zhong1 yi1",
+              "门诊|men2 zhen3",
+              "在|zai4",
+              "几|ji3",
+              "楼|lou2"
+            ],
+            "spoken": "bao3 luo2/de5/yi1 yuan4/li5 , zhong1 yi1/men2 zhen3/zai4/ji3/lou2 ?",
+            "de": "In welchem Stock ist in Pauls Krankenhaus die Ambulanz für chinesische Medizin?"
+          },
+          "options": [
+            {
+              "id": "h5-pc11-q1a",
+              "zh": "二楼。",
+              "words": [
+                "二|er4",
+                "楼|lou2"
+              ],
+              "spoken": "er4/lou2 .",
+              "de": "Im zweiten Stock."
+            },
+            {
+              "id": "h5-pc11-q1b",
+              "zh": "一楼。",
+              "words": [
+                "一|yi1",
+                "楼|lou2"
+              ],
+              "spoken": "yi4/lou2 .",
+              "de": "Im Erdgeschoss."
+            },
+            {
+              "id": "h5-pc11-q1c",
+              "zh": "三楼。",
+              "words": [
+                "三|san1",
+                "楼|lou2"
+              ],
+              "spoken": "san1/lou2 .",
+              "de": "Im dritten Stock."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie arbeiten Paul und die chinesischen Ärzte zusammen?",
+          "options": [
+            "Sie sehen sich Patienten oft gemeinsam an.",
+            "Sie arbeiten nie zusammen.",
+            "Sie sind Konkurrenten."
+          ],
+          "answer": 0,
+          "at": "h5-pc11-09",
+          "from": "h5-pc11-08"
+        },
+        {
+          "q": "Wer behandelt den Magen von Haorans Vater?",
+          "options": [
+            "der chinesische Arzt",
+            "Paul",
+            "die Pflegerin"
+          ],
+          "answer": 0,
+          "at": "h5-pc11-10"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc11-13",
+          "gap": 13,
+          "wrong": [
+            "消化|xiao1 hua4",
+            "挂号|gua4 hao4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc11-14",
+          "at": "h5-pc11-15",
+          "q": {
+            "id": "h5-pc11-q2",
+            "zh": "保罗刚来中国的时候，相信中医吗？",
+            "words": [
+              "保罗|bao3 luo2",
+              "刚|gang1",
+              "来|lai2",
+              "中国|zhong1 guo2",
+              "的|de5",
+              "时候|shi2 hou5",
+              "相信|xiang1 xin4",
+              "中医|zhong1 yi1",
+              "吗|ma5"
+            ],
+            "spoken": "bao3 luo2/gang1/lai2/zhong1 guo2/de5/shi2 hou5 , xiang1 xin4/zhong1 yi1/ma5 ?",
+            "de": "Hat Paul an chinesische Medizin geglaubt, als er nach China kam?"
+          },
+          "options": [
+            {
+              "id": "h5-pc11-q2a",
+              "zh": "不太相信。",
+              "words": [
+                "不|bu4",
+                "太|tai4",
+                "相信|xiang1 xin4"
+              ],
+              "spoken": "bu2/tai4/xiang1 xin4 .",
+              "de": "Eher nicht."
+            },
+            {
+              "id": "h5-pc11-q2b",
+              "zh": "非常相信。",
+              "words": [
+                "非常|fei1 chang2",
+                "相信|xiang1 xin4"
+              ],
+              "spoken": "fei1 chang2/xiang1 xin4 .",
+              "de": "Sehr."
+            },
+            {
+              "id": "h5-pc11-q2c",
+              "zh": "他没听说过中医。",
+              "words": [
+                "他|ta1",
+                "没|mei2",
+                "听说|ting1 shuo1",
+                "过|guo5",
+                "中医|zhong1 yi1"
+              ],
+              "spoken": "ta1/mei2/ting1 shuo1/guo5/zhong1 yi1 .",
+              "de": "Er hatte noch nie davon gehört."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was denkt Paul heute über chinesische Medizin?",
+          "options": [
+            "Manches hilft, anderes muss man noch erforschen.",
+            "Nichts davon hilft.",
+            "Sie hilft immer besser als andere Medizin."
+          ],
+          "answer": 0,
+          "at": "h5-pc11-17"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc11-19"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc11-23",
+          "q": {
+            "id": "h5-pc11-q3",
+            "zh": "中医说，吃饭最好吃几分饱？",
+            "words": [
+              "中医|zhong1 yi1",
+              "说|shuo1",
+              "吃|chi1",
+              "饭|fan4",
+              "最好|zui4 hao3",
+              "吃|chi1",
+              "几|ji3",
+              "分|fen1",
+              "饱|bao3"
+            ],
+            "spoken": "zhong1 yi1/shuo1 , chi1/fan4/zui4 hao3/chi1/ji3/fen1/bao3 ?",
+            "de": "Wie satt soll man nach der chinesischen Medizin am besten essen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc11-q3a",
+              "zh": "七分饱。",
+              "words": [
+                "七|qi1",
+                "分|fen1",
+                "饱|bao3"
+              ],
+              "spoken": "qi1/fen1/bao3 .",
+              "de": "Zu sieben Zehnteln."
+            },
+            {
+              "id": "h5-pc11-q3b",
+              "zh": "十分饱。",
+              "words": [
+                "十|shi2",
+                "分|fen1",
+                "饱|bao3"
+              ],
+              "spoken": "shi2/fen1/bao3 .",
+              "de": "Ganz satt."
+            },
+            {
+              "id": "h5-pc11-q3c",
+              "zh": "五分饱。",
+              "words": [
+                "五|wu3",
+                "分|fen1",
+                "饱|bao3"
+              ],
+              "spoken": "wu3/fen1/bao3 .",
+              "de": "Zu fünf Zehnteln."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Baozi will Haoran künftig am Tag essen?",
+          "options": [
+            "sieben",
+            "zehn",
+            "zwanzig"
+          ],
+          "answer": 0,
+          "at": "h5-pc11-28"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc11-03",
+            "h5-pc11-11",
+            "h5-pc11-17",
+            "h5-pc11-26"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
