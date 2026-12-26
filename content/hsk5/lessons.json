@@ -13592,6 +13592,1371 @@
           "after": "h5-st10"
         }
       ]
+    },
+    {
+      "id": "h5-u11",
+      "title": "Ein Unfall",
+      "goal": "Du lernst, einen Notfall zu melden, über Verletzungen, Behandlung und Genesung zu sprechen und von chinesischer Medizin zu erzählen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h5-l50",
+          "title": "Der Anruf",
+          "goal": "Du kannst einen Unfall und einen Notfall beschreiben und sagen, wie schnell jemand reagiert.",
+          "scene": "Haorans Vater hatte mit dem Taxi einen Unfall. Haoran ruft Lena an.",
+          "kind": "neu",
+          "words": [
+            "车祸|che1 huo4",
+            "撞|zhuang4",
+            "救护车|jiu4 hu4 che1",
+            "拨打|bo1 da3",
+            "报警|bao4 jing3",
+            "紧急|jin3 ji2",
+            "救|jiu4",
+            "立即|li4 ji2",
+            "立刻|li4 ke4",
+            "连忙|lian2 mang2",
+            "急忙|ji2 mang2"
+          ],
+          "grammar": [
+            "h5-g300"
+          ],
+          "sentences": [
+            "h5-l50-s01",
+            "h5-l50-s02",
+            "h5-l50-s03",
+            "h5-l50-s04",
+            "h5-l50-s05",
+            "h5-l50-s08",
+            "h5-l50-s09",
+            "h5-l50-s10",
+            "h5-l50-s11",
+            "h5-l50-s12",
+            "h5-l50-s15",
+            "h5-l50-s16",
+            "h5-l50-s17",
+            "h5-l50-s18",
+            "h5-l50-s19",
+            "h5-l50-s22",
+            "h5-l50-s23",
+            "h5-l50-s24",
+            "h5-l50-s25",
+            "h5-l50-s26",
+            "h5-l50-s29",
+            "h5-l50-s30",
+            "h5-l50-s31",
+            "h5-l50-s32",
+            "h5-l50-s33",
+            "h5-l50-s35",
+            "h5-l50-s36",
+            "h5-l50-s37",
+            "h5-l50-s38",
+            "h5-l50-s40"
+          ],
+          "practice": [
+            "h5-l50-s06",
+            "h5-l50-s07",
+            "h5-l50-s13",
+            "h5-l50-s14",
+            "h5-l50-s20",
+            "h5-l50-s21",
+            "h5-l50-s27",
+            "h5-l50-s28",
+            "h5-l50-s34",
+            "h5-l50-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l50-v01",
+            "h5-l50-v02",
+            "h5-l50-v03",
+            "h5-l50-v04",
+            "h5-l50-v05",
+            "h5-l50-v06",
+            "h5-l50-v07",
+            "h5-l50-v08",
+            "h5-l50-v09",
+            "h5-l50-v10",
+            "h5-l50-v11",
+            "h5-l50-v12",
+            "h5-l50-v13",
+            "h5-l50-v14",
+            "h5-l50-v15",
+            "h5-l50-v16"
+          ],
+          "write": [
+            "立刻|li4 ke4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l50-s08",
+              "gap": 4,
+              "wrong": [
+                "报警|bao4 jing3",
+                "撞|zhuang4"
+              ]
+            },
+            {
+              "s": "h5-l50-s15",
+              "gap": 0,
+              "wrong": [
+                "车祸|che1 huo4",
+                "乘客|cheng2 ke4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "车祸|che1 huo4",
+                "撞|zhuang4",
+                "救护车|jiu4 hu4 che1"
+              ],
+              "sentences": [
+                "h5-l50-s01",
+                "h5-l50-s02",
+                "h5-l50-s03",
+                "h5-l50-s04",
+                "h5-l50-s05"
+              ],
+              "practice": [
+                "h5-l50-s06",
+                "h5-l50-s07"
+              ],
+              "variants": [
+                "h5-l50-v01",
+                "h5-l50-v02",
+                "h5-l50-v03"
+              ]
+            },
+            {
+              "words": [
+                "拨打|bo1 da3",
+                "报警|bao4 jing3",
+                "紧急|jin3 ji2"
+              ],
+              "sentences": [
+                "h5-l50-s08",
+                "h5-l50-s09",
+                "h5-l50-s10",
+                "h5-l50-s11",
+                "h5-l50-s12"
+              ],
+              "practice": [
+                "h5-l50-s13",
+                "h5-l50-s14"
+              ],
+              "variants": [
+                "h5-l50-v04",
+                "h5-l50-v05",
+                "h5-l50-v06"
+              ]
+            },
+            {
+              "words": [
+                "救|jiu4",
+                "立即|li4 ji2"
+              ],
+              "sentences": [
+                "h5-l50-s15",
+                "h5-l50-s16",
+                "h5-l50-s17",
+                "h5-l50-s18",
+                "h5-l50-s19"
+              ],
+              "practice": [
+                "h5-l50-s20",
+                "h5-l50-s21"
+              ],
+              "variants": [
+                "h5-l50-v07",
+                "h5-l50-v08",
+                "h5-l50-v09"
+              ]
+            },
+            {
+              "words": [
+                "立刻|li4 ke4",
+                "连忙|lian2 mang2",
+                "急忙|ji2 mang2"
+              ],
+              "grammar": [
+                "h5-g300"
+              ],
+              "sentences": [
+                "h5-l50-s22",
+                "h5-l50-s23",
+                "h5-l50-s24",
+                "h5-l50-s25",
+                "h5-l50-s26"
+              ],
+              "practice": [
+                "h5-l50-s27",
+                "h5-l50-s28"
+              ],
+              "variants": [
+                "h5-l50-v10"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l50-s29",
+                "h5-l50-s30",
+                "h5-l50-s31",
+                "h5-l50-s32",
+                "h5-l50-s33"
+              ],
+              "practice": [
+                "h5-l50-s34"
+              ],
+              "variants": [
+                "h5-l50-v11",
+                "h5-l50-v12",
+                "h5-l50-v13"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l50-s35",
+                "h5-l50-s36",
+                "h5-l50-s37",
+                "h5-l50-s38",
+                "h5-l50-s40"
+              ],
+              "practice": [
+                "h5-l50-s39"
+              ],
+              "variants": [
+                "h5-l50-v14",
+                "h5-l50-v15",
+                "h5-l50-v16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv11",
+          "title": "Welches Krankenhaus?",
+          "goal": "Du spielst Lena und hilfst Haoran herauszufinden, wohin sein Vater gebracht wurde.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l51",
+          "title": "In der Notaufnahme",
+          "goal": "Du kannst über Verletzungen, Notfälle und eine Operation sprechen und sagen, dass etwas furchtbar weh tut.",
+          "scene": "In der Notaufnahme wird Haorans Vater sofort behandelt. Paul kommt dazu.",
+          "kind": "neu",
+          "words": [
+            "急诊|ji2 zhen3",
+            "抢救|qiang3 jiu4",
+            "呼吸|hu1 xi1",
+            "伤|shang1",
+            "断|duan4",
+            "摔|shuai1",
+            "腰|yao1",
+            "手指|shou3 zhi3",
+            "肌肉|ji1 rou4",
+            "不得了|bu4 de2 liao3",
+            "手术|shou3 shu4"
+          ],
+          "grammar": [
+            "h5-g301"
+          ],
+          "sentences": [
+            "h5-l51-s01",
+            "h5-l51-s02",
+            "h5-l51-s03",
+            "h5-l51-s04",
+            "h5-l51-s05",
+            "h5-l51-s08",
+            "h5-l51-s09",
+            "h5-l51-s10",
+            "h5-l51-s11",
+            "h5-l51-s12",
+            "h5-l51-s15",
+            "h5-l51-s16",
+            "h5-l51-s17",
+            "h5-l51-s18",
+            "h5-l51-s19",
+            "h5-l51-s22",
+            "h5-l51-s23",
+            "h5-l51-s24",
+            "h5-l51-s25",
+            "h5-l51-s26",
+            "h5-l51-s29",
+            "h5-l51-s30",
+            "h5-l51-s31",
+            "h5-l51-s32",
+            "h5-l51-s33",
+            "h5-l51-s36",
+            "h5-l51-s37",
+            "h5-l51-s38",
+            "h5-l51-s39",
+            "h5-l51-s40"
+          ],
+          "practice": [
+            "h5-l51-s06",
+            "h5-l51-s07",
+            "h5-l51-s13",
+            "h5-l51-s14",
+            "h5-l51-s20",
+            "h5-l51-s21",
+            "h5-l51-s27",
+            "h5-l51-s28",
+            "h5-l51-s34",
+            "h5-l51-s35",
+            "h5-l51-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l51-v01",
+            "h5-l51-v02",
+            "h5-l51-v03",
+            "h5-l51-v04",
+            "h5-l51-v05",
+            "h5-l51-v06",
+            "h5-l51-v07",
+            "h5-l51-v08",
+            "h5-l51-v09",
+            "h5-l51-v10",
+            "h5-l51-v11",
+            "h5-l51-v12",
+            "h5-l51-v13",
+            "h5-l51-v14",
+            "h5-l51-v15",
+            "h5-l51-v16"
+          ],
+          "drills": [
+            {
+              "s": "h5-l51-s03",
+              "gap": 6,
+              "wrong": [
+                "抢救|qiang3 jiu4",
+                "急诊|ji2 zhen3"
+              ]
+            },
+            {
+              "s": "h5-l51-s17",
+              "gap": 5,
+              "wrong": [
+                "手指|shou3 zhi3",
+                "腰|yao1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "急诊|ji2 zhen3",
+                "抢救|qiang3 jiu4",
+                "呼吸|hu1 xi1"
+              ],
+              "sentences": [
+                "h5-l51-s01",
+                "h5-l51-s02",
+                "h5-l51-s03",
+                "h5-l51-s04",
+                "h5-l51-s05"
+              ],
+              "practice": [
+                "h5-l51-s06",
+                "h5-l51-s07"
+              ],
+              "variants": [
+                "h5-l51-v01",
+                "h5-l51-v02",
+                "h5-l51-v03"
+              ]
+            },
+            {
+              "words": [
+                "伤|shang1",
+                "断|duan4",
+                "摔|shuai1"
+              ],
+              "sentences": [
+                "h5-l51-s08",
+                "h5-l51-s09",
+                "h5-l51-s10",
+                "h5-l51-s11",
+                "h5-l51-s12"
+              ],
+              "practice": [
+                "h5-l51-s13",
+                "h5-l51-s14"
+              ],
+              "variants": [
+                "h5-l51-v04",
+                "h5-l51-v05",
+                "h5-l51-v06"
+              ]
+            },
+            {
+              "words": [
+                "腰|yao1",
+                "手指|shou3 zhi3",
+                "肌肉|ji1 rou4"
+              ],
+              "sentences": [
+                "h5-l51-s15",
+                "h5-l51-s16",
+                "h5-l51-s17",
+                "h5-l51-s18",
+                "h5-l51-s19"
+              ],
+              "practice": [
+                "h5-l51-s20",
+                "h5-l51-s21"
+              ],
+              "variants": [
+                "h5-l51-v07",
+                "h5-l51-v08",
+                "h5-l51-v09"
+              ]
+            },
+            {
+              "words": [
+                "不得了|bu4 de2 liao3"
+              ],
+              "grammar": [
+                "h5-g301"
+              ],
+              "sentences": [
+                "h5-l51-s22",
+                "h5-l51-s23",
+                "h5-l51-s24",
+                "h5-l51-s25",
+                "h5-l51-s26"
+              ],
+              "practice": [
+                "h5-l51-s27",
+                "h5-l51-s28"
+              ],
+              "variants": [
+                "h5-l51-v10"
+              ]
+            },
+            {
+              "words": [
+                "手术|shou3 shu4"
+              ],
+              "sentences": [
+                "h5-l51-s29",
+                "h5-l51-s30",
+                "h5-l51-s31",
+                "h5-l51-s32",
+                "h5-l51-s33"
+              ],
+              "practice": [
+                "h5-l51-s34",
+                "h5-l51-s35"
+              ],
+              "variants": [
+                "h5-l51-v11",
+                "h5-l51-v12",
+                "h5-l51-v13"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l51-s36",
+                "h5-l51-s37",
+                "h5-l51-s38",
+                "h5-l51-s39",
+                "h5-l51-s40"
+              ],
+              "practice": [
+                "h5-l51-s41"
+              ],
+              "variants": [
+                "h5-l51-v14",
+                "h5-l51-v15",
+                "h5-l51-v16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l52",
+          "title": "Auf der Station",
+          "goal": "Du kannst über Diagnose, Behandlung und Medikamente sprechen und sagen, wie schnell sich jemand erholt.",
+          "scene": "Nach der Operation geht es dem Vater besser. Paul erklärt die Behandlung.",
+          "kind": "neu",
+          "words": [
+            "病房|bing4 fang2",
+            "病情|bing4 qing2",
+            "诊断|zhen3 duan4",
+            "治疗|zhi4 liao2",
+            "疼痛|teng2 tong4",
+            "恢复|hui1 fu4",
+            "好转|hao3 zhuan3",
+            "药品|yao4 pin3",
+            "药物|yao4 wu4",
+            "伤害|shang1 hai4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l52-s01",
+            "h5-l52-s02",
+            "h5-l52-s04",
+            "h5-l52-s05",
+            "h5-l52-s06",
+            "h5-l52-s09",
+            "h5-l52-s10",
+            "h5-l52-s11",
+            "h5-l52-s12",
+            "h5-l52-s13",
+            "h5-l52-s16",
+            "h5-l52-s17",
+            "h5-l52-s18",
+            "h5-l52-s19",
+            "h5-l52-s20",
+            "h5-l52-s23",
+            "h5-l52-s24",
+            "h5-l52-s25",
+            "h5-l52-s26",
+            "h5-l52-s27",
+            "h5-l52-s30",
+            "h5-l52-s31",
+            "h5-l52-s32",
+            "h5-l52-s33",
+            "h5-l52-s34",
+            "h5-l52-s36",
+            "h5-l52-s37",
+            "h5-l52-s38",
+            "h5-l52-s39",
+            "h5-l52-s41"
+          ],
+          "practice": [
+            "h5-l52-s07",
+            "h5-l52-s08",
+            "h5-l52-s14",
+            "h5-l52-s15",
+            "h5-l52-s21",
+            "h5-l52-s22",
+            "h5-l52-s28",
+            "h5-l52-s29",
+            "h5-l52-s35",
+            "h5-l52-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l52-v01",
+            "h5-l52-v02",
+            "h5-l52-v03",
+            "h5-l52-v04",
+            "h5-l52-v05",
+            "h5-l52-v06",
+            "h5-l52-v07",
+            "h5-l52-v08",
+            "h5-l52-v09",
+            "h5-l52-v10",
+            "h5-l52-v11",
+            "h5-l52-v12",
+            "h5-l52-v13",
+            "h5-l52-v14",
+            "h5-l52-v15",
+            "h5-l52-v16",
+            "h5-l52-v17",
+            "h5-l52-v18"
+          ],
+          "write": [
+            "治疗|zhi4 liao2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l52-s05",
+              "gap": 2,
+              "wrong": [
+                "病情|bing4 qing2",
+                "病房|bing4 fang2"
+              ]
+            },
+            {
+              "s": "h5-l52-s24",
+              "gap": 3,
+              "wrong": [
+                "疼痛|teng2 tong4",
+                "伤害|shang1 hai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "病房|bing4 fang2",
+                "病情|bing4 qing2",
+                "诊断|zhen3 duan4"
+              ],
+              "sentences": [
+                "h5-l52-s01",
+                "h5-l52-s02",
+                "h5-l52-s04",
+                "h5-l52-s05",
+                "h5-l52-s06"
+              ],
+              "practice": [
+                "h5-l52-s07",
+                "h5-l52-s08"
+              ],
+              "variants": [
+                "h5-l52-v01",
+                "h5-l52-v02",
+                "h5-l52-v03"
+              ]
+            },
+            {
+              "words": [
+                "治疗|zhi4 liao2",
+                "疼痛|teng2 tong4"
+              ],
+              "sentences": [
+                "h5-l52-s09",
+                "h5-l52-s10",
+                "h5-l52-s11",
+                "h5-l52-s12",
+                "h5-l52-s13"
+              ],
+              "practice": [
+                "h5-l52-s14",
+                "h5-l52-s15"
+              ],
+              "variants": [
+                "h5-l52-v04",
+                "h5-l52-v05",
+                "h5-l52-v06"
+              ]
+            },
+            {
+              "words": [
+                "恢复|hui1 fu4",
+                "好转|hao3 zhuan3"
+              ],
+              "sentences": [
+                "h5-l52-s16",
+                "h5-l52-s17",
+                "h5-l52-s18",
+                "h5-l52-s19",
+                "h5-l52-s20"
+              ],
+              "practice": [
+                "h5-l52-s21",
+                "h5-l52-s22"
+              ],
+              "variants": [
+                "h5-l52-v07",
+                "h5-l52-v08",
+                "h5-l52-v09"
+              ]
+            },
+            {
+              "words": [
+                "药品|yao4 pin3",
+                "药物|yao4 wu4",
+                "伤害|shang1 hai4"
+              ],
+              "sentences": [
+                "h5-l52-s23",
+                "h5-l52-s24",
+                "h5-l52-s25",
+                "h5-l52-s26",
+                "h5-l52-s27"
+              ],
+              "practice": [
+                "h5-l52-s28",
+                "h5-l52-s29"
+              ],
+              "variants": [
+                "h5-l52-v10",
+                "h5-l52-v11",
+                "h5-l52-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l52-s30",
+                "h5-l52-s31",
+                "h5-l52-s32",
+                "h5-l52-s33",
+                "h5-l52-s34"
+              ],
+              "practice": [
+                "h5-l52-s35"
+              ],
+              "variants": [
+                "h5-l52-v13",
+                "h5-l52-v14",
+                "h5-l52-v15"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l52-s36",
+                "h5-l52-s37",
+                "h5-l52-s38",
+                "h5-l52-s39",
+                "h5-l52-s41"
+              ],
+              "practice": [
+                "h5-l52-s40"
+              ],
+              "variants": [
+                "h5-l52-v16",
+                "h5-l52-v17",
+                "h5-l52-v18"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st11",
+          "title": "Zuerst das Taxi",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr11",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Der Anruf“, „In der Notaufnahme“ und „Auf der Station“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l53",
+          "title": "Chinesische Medizin",
+          "goal": "Du kannst über chinesische Medizin, Arzttermine, Magen und Schlaf sprechen und sagen, wogegen du allergisch bist.",
+          "scene": "Haorans Mutter will, dass ihr Mann auch zu einem Arzt für chinesische Medizin geht.",
+          "kind": "neu",
+          "words": [
+            "中医|zhong1 yi1",
+            "中药|zhong1 yao4",
+            "门诊|men2 zhen3",
+            "挂号|gua4 hao4",
+            "医疗|yi1 liao2",
+            "胃|wei4",
+            "消化|xiao1 hua4",
+            "睡眠|shui4 mian2",
+            "医学|yi1 xue2",
+            "过敏|guo4 min3",
+            "流感|liu2 gan3"
+          ],
+          "grammar": [
+            "h5-g302"
+          ],
+          "sentences": [
+            "h5-l53-s01",
+            "h5-l53-s02",
+            "h5-l53-s03",
+            "h5-l53-s04",
+            "h5-l53-s05",
+            "h5-l53-s08",
+            "h5-l53-s09",
+            "h5-l53-s10",
+            "h5-l53-s11",
+            "h5-l53-s12",
+            "h5-l53-s15",
+            "h5-l53-s16",
+            "h5-l53-s17",
+            "h5-l53-s18",
+            "h5-l53-s19",
+            "h5-l53-s22",
+            "h5-l53-s23",
+            "h5-l53-s24",
+            "h5-l53-s25",
+            "h5-l53-s26",
+            "h5-l53-s29",
+            "h5-l53-s30",
+            "h5-l53-s31",
+            "h5-l53-s32",
+            "h5-l53-s33",
+            "h5-l53-s35",
+            "h5-l53-s36",
+            "h5-l53-s37",
+            "h5-l53-s38",
+            "h5-l53-s40"
+          ],
+          "practice": [
+            "h5-l53-s06",
+            "h5-l53-s07",
+            "h5-l53-s13",
+            "h5-l53-s14",
+            "h5-l53-s20",
+            "h5-l53-s21",
+            "h5-l53-s27",
+            "h5-l53-s28",
+            "h5-l53-s34",
+            "h5-l53-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l53-v01",
+            "h5-l53-v02",
+            "h5-l53-v04",
+            "h5-l53-v05",
+            "h5-l53-v06",
+            "h5-l53-v07",
+            "h5-l53-v08",
+            "h5-l53-v09",
+            "h5-l53-v10",
+            "h5-l53-v11",
+            "h5-l53-v12",
+            "h5-l53-v13",
+            "h5-l53-v14",
+            "h5-l53-v15",
+            "h5-l53-v16",
+            "h5-l53-v17",
+            "h5-l53-v18",
+            "h5-l53-v03"
+          ],
+          "write": [
+            "胃|wei4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l53-s17",
+              "gap": 6,
+              "wrong": [
+                "睡眠|shui4 mian2",
+                "胃|wei4"
+              ]
+            },
+            {
+              "s": "h5-l53-s25",
+              "gap": 3,
+              "wrong": [
+                "过敏|guo4 min3",
+                "医学|yi1 xue2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "中医|zhong1 yi1",
+                "中药|zhong1 yao4"
+              ],
+              "grammar": [
+                "h5-g302"
+              ],
+              "sentences": [
+                "h5-l53-s01",
+                "h5-l53-s02",
+                "h5-l53-s03",
+                "h5-l53-s04",
+                "h5-l53-s05"
+              ],
+              "practice": [
+                "h5-l53-s06",
+                "h5-l53-s07"
+              ],
+              "variants": [
+                "h5-l53-v01",
+                "h5-l53-v02"
+              ]
+            },
+            {
+              "words": [
+                "门诊|men2 zhen3",
+                "挂号|gua4 hao4",
+                "医疗|yi1 liao2"
+              ],
+              "sentences": [
+                "h5-l53-s08",
+                "h5-l53-s09",
+                "h5-l53-s10",
+                "h5-l53-s11",
+                "h5-l53-s12"
+              ],
+              "practice": [
+                "h5-l53-s13",
+                "h5-l53-s14"
+              ],
+              "variants": [
+                "h5-l53-v04",
+                "h5-l53-v05",
+                "h5-l53-v06"
+              ]
+            },
+            {
+              "words": [
+                "胃|wei4",
+                "消化|xiao1 hua4",
+                "睡眠|shui4 mian2"
+              ],
+              "sentences": [
+                "h5-l53-s15",
+                "h5-l53-s16",
+                "h5-l53-s17",
+                "h5-l53-s18",
+                "h5-l53-s19"
+              ],
+              "practice": [
+                "h5-l53-s20",
+                "h5-l53-s21"
+              ],
+              "variants": [
+                "h5-l53-v07",
+                "h5-l53-v08",
+                "h5-l53-v09"
+              ]
+            },
+            {
+              "words": [
+                "医学|yi1 xue2",
+                "过敏|guo4 min3",
+                "流感|liu2 gan3"
+              ],
+              "sentences": [
+                "h5-l53-s22",
+                "h5-l53-s23",
+                "h5-l53-s24",
+                "h5-l53-s25",
+                "h5-l53-s26"
+              ],
+              "practice": [
+                "h5-l53-s27",
+                "h5-l53-s28"
+              ],
+              "variants": [
+                "h5-l53-v10",
+                "h5-l53-v11",
+                "h5-l53-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l53-s29",
+                "h5-l53-s30",
+                "h5-l53-s31",
+                "h5-l53-s32",
+                "h5-l53-s33"
+              ],
+              "practice": [
+                "h5-l53-s34"
+              ],
+              "variants": [
+                "h5-l53-v13",
+                "h5-l53-v14",
+                "h5-l53-v15"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l53-s35",
+                "h5-l53-s36",
+                "h5-l53-s37",
+                "h5-l53-s38",
+                "h5-l53-s40"
+              ],
+              "practice": [
+                "h5-l53-s39"
+              ],
+              "variants": [
+                "h5-l53-v16",
+                "h5-l53-v17",
+                "h5-l53-v18",
+                "h5-l53-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc11",
+          "title": "Paul im Podcast",
+          "goal": "Du hörst, wie in Pauls Krankenhaus westliche und chinesische Ärzte zusammenarbeiten, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l54",
+          "title": "Wieder auf den Beinen",
+          "goal": "Du kannst über Bewegung, Haltung und Stimmung sprechen, sagen, was man lassen sollte, und „und wenn …?“ fragen.",
+          "scene": "Der Vater übt wieder zu gehen und will sofort wieder Taxi fahren.",
+          "kind": "neu",
+          "words": [
+            "伸|shen1",
+            "用力|yong4 li4",
+            "姿势|zi1 shi4",
+            "脚步|jiao3 bu4",
+            "情绪|qing2 xu4",
+            "牙齿|ya2 chi3",
+            "万一|wan4 yi1",
+            "不要紧|bu2 yao4 jin3"
+          ],
+          "grammar": [
+            "h5-g303"
+          ],
+          "sentences": [
+            "h5-l54-s01",
+            "h5-l54-s02",
+            "h5-l54-s03",
+            "h5-l54-s04",
+            "h5-l54-s05",
+            "h5-l54-s08",
+            "h5-l54-s09",
+            "h5-l54-s10",
+            "h5-l54-s11",
+            "h5-l54-s12",
+            "h5-l54-s15",
+            "h5-l54-s16",
+            "h5-l54-s17",
+            "h5-l54-s18",
+            "h5-l54-s19",
+            "h5-l54-s22",
+            "h5-l54-s23",
+            "h5-l54-s24",
+            "h5-l54-s25",
+            "h5-l54-s26",
+            "h5-l54-s29",
+            "h5-l54-s30",
+            "h5-l54-s31",
+            "h5-l54-s32",
+            "h5-l54-s33",
+            "h5-l54-s41",
+            "h5-l54-s35",
+            "h5-l54-s36",
+            "h5-l54-s37",
+            "h5-l54-s38",
+            "h5-l54-s40"
+          ],
+          "practice": [
+            "h5-l54-s06",
+            "h5-l54-s07",
+            "h5-l54-s13",
+            "h5-l54-s14",
+            "h5-l54-s20",
+            "h5-l54-s21",
+            "h5-l54-s27",
+            "h5-l54-s28",
+            "h5-l54-s34",
+            "h5-l54-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l54-v01",
+            "h5-l54-v02",
+            "h5-l54-v03",
+            "h5-l54-v04",
+            "h5-l54-v05",
+            "h5-l54-v06",
+            "h5-l54-v07",
+            "h5-l54-v08",
+            "h5-l54-v09",
+            "h5-l54-v10",
+            "h5-l54-v11",
+            "h5-l54-v12",
+            "h5-l54-v13",
+            "h5-l54-v14",
+            "h5-l54-v15",
+            "h5-l54-v16"
+          ],
+          "write": [
+            "姿势|zi1 shi4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l54-s10",
+              "gap": 2,
+              "wrong": [
+                "姿势|zi1 shi4",
+                "用力|yong4 li4"
+              ]
+            },
+            {
+              "s": "h5-l54-s24",
+              "gap": 2,
+              "wrong": [
+                "不要紧|bu2 yao4 jin3",
+                "牙齿|ya2 chi3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "伸|shen1",
+                "用力|yong4 li4"
+              ],
+              "sentences": [
+                "h5-l54-s01",
+                "h5-l54-s02",
+                "h5-l54-s03",
+                "h5-l54-s04",
+                "h5-l54-s05"
+              ],
+              "practice": [
+                "h5-l54-s06",
+                "h5-l54-s07"
+              ],
+              "variants": [
+                "h5-l54-v01",
+                "h5-l54-v02",
+                "h5-l54-v03"
+              ]
+            },
+            {
+              "words": [
+                "姿势|zi1 shi4",
+                "脚步|jiao3 bu4"
+              ],
+              "sentences": [
+                "h5-l54-s08",
+                "h5-l54-s09",
+                "h5-l54-s10",
+                "h5-l54-s11",
+                "h5-l54-s12"
+              ],
+              "practice": [
+                "h5-l54-s13",
+                "h5-l54-s14"
+              ],
+              "variants": [
+                "h5-l54-v04",
+                "h5-l54-v05",
+                "h5-l54-v06"
+              ]
+            },
+            {
+              "words": [
+                "情绪|qing2 xu4"
+              ],
+              "grammar": [
+                "h5-g303"
+              ],
+              "sentences": [
+                "h5-l54-s15",
+                "h5-l54-s16",
+                "h5-l54-s17",
+                "h5-l54-s18",
+                "h5-l54-s19"
+              ],
+              "practice": [
+                "h5-l54-s20",
+                "h5-l54-s21"
+              ],
+              "variants": [
+                "h5-l54-v07"
+              ]
+            },
+            {
+              "words": [
+                "牙齿|ya2 chi3",
+                "万一|wan4 yi1",
+                "不要紧|bu2 yao4 jin3"
+              ],
+              "sentences": [
+                "h5-l54-s22",
+                "h5-l54-s23",
+                "h5-l54-s24",
+                "h5-l54-s25",
+                "h5-l54-s26"
+              ],
+              "practice": [
+                "h5-l54-s27",
+                "h5-l54-s28"
+              ],
+              "variants": [
+                "h5-l54-v08",
+                "h5-l54-v09",
+                "h5-l54-v10"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l54-s29",
+                "h5-l54-s30",
+                "h5-l54-s31",
+                "h5-l54-s32",
+                "h5-l54-s33",
+                "h5-l54-s41"
+              ],
+              "practice": [
+                "h5-l54-s34"
+              ],
+              "variants": [
+                "h5-l54-v11",
+                "h5-l54-v12",
+                "h5-l54-v13"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l54-s35",
+                "h5-l54-s36",
+                "h5-l54-s37",
+                "h5-l54-s38",
+                "h5-l54-s40"
+              ],
+              "practice": [
+                "h5-l54-s39"
+              ],
+              "variants": [
+                "h5-l54-v14",
+                "h5-l54-v15",
+                "h5-l54-v16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t11",
+          "title": "Test: Ein Unfall",
+          "goal": "Du zeigst, dass du über Unfall, Krankenhaus und Genesung sprechen und 立刻/连忙/急忙, 不得了 und Verb + 不得 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l50-s02",
+            "h5-l50-s08",
+            "h5-l50-s10",
+            "h5-l50-s15",
+            "h5-l50-s16",
+            "h5-l50-s23",
+            "h5-l50-s24",
+            "h5-l51-s02",
+            "h5-l51-s03",
+            "h5-l51-s08",
+            "h5-l51-s15",
+            "h5-l51-s17",
+            "h5-l51-s22",
+            "h5-l51-s32",
+            "h5-l52-s04",
+            "h5-l52-s05",
+            "h5-l52-s10",
+            "h5-l52-s16",
+            "h5-l52-s17",
+            "h5-l52-s24",
+            "h5-l52-s27",
+            "h5-l53-s08",
+            "h5-l53-s09",
+            "h5-l53-s11",
+            "h5-l53-s17",
+            "h5-l53-s18",
+            "h5-l53-s23",
+            "h5-l53-s24",
+            "h5-l54-s03",
+            "h5-l54-s08",
+            "h5-l54-s10",
+            "h5-l54-s15",
+            "h5-l54-s18",
+            "h5-l54-s24",
+            "h5-l54-s25"
+          ],
+          "write": [
+            "立刻|li4 ke4",
+            "治疗|zhi4 liao2",
+            "胃|wei4",
+            "姿势|zi1 shi4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l50-s02",
+                "h5-l50-s08",
+                "h5-l50-s10",
+                "h5-l50-s15",
+                "h5-l50-s16",
+                "h5-l50-s23",
+                "h5-l50-s24"
+              ]
+            },
+            {
+              "review": [
+                "h5-l51-s02",
+                "h5-l51-s03",
+                "h5-l51-s08",
+                "h5-l51-s15",
+                "h5-l51-s17",
+                "h5-l51-s22",
+                "h5-l51-s32"
+              ]
+            },
+            {
+              "review": [
+                "h5-l52-s04",
+                "h5-l52-s05",
+                "h5-l52-s10",
+                "h5-l52-s16",
+                "h5-l52-s17",
+                "h5-l52-s24",
+                "h5-l52-s27"
+              ]
+            },
+            {
+              "review": [
+                "h5-l53-s08",
+                "h5-l53-s09",
+                "h5-l53-s11",
+                "h5-l53-s17",
+                "h5-l53-s18",
+                "h5-l53-s23",
+                "h5-l53-s24"
+              ]
+            },
+            {
+              "review": [
+                "h5-l54-s03",
+                "h5-l54-s08",
+                "h5-l54-s10",
+                "h5-l54-s15",
+                "h5-l54-s18",
+                "h5-l54-s24",
+                "h5-l54-s25"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv11-zeichen",
+          "after": "h5-cv11"
+        },
+        {
+          "id": "h5-u11-zeichen",
+          "after": "h5-l54"
+        }
+      ]
     }
   ]
 }

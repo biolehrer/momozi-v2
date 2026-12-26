@@ -7426,6 +7426,773 @@
       }
     },
     {
+      "id": "h5-st11",
+      "title": "Zuerst das Taxi",
+      "scene": "Am Abend nach der Operation wacht Haorans Vater im Krankenzimmer auf.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st11-01",
+          "zh": "手术做完了，浩然的爸爸被送回了病房。",
+          "words": [
+            "手术|shou3 shu4",
+            "做|zuo4",
+            "完|wan2",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "被|bei4",
+            "送|song4",
+            "回|hui2",
+            "了|le5",
+            "病房|bing4 fang2"
+          ],
+          "spoken": "shou3 shu4/zuo4/wan2/le5 , hao4 ran2/de5/ba4 ba5/bei4/song4/hui2/le5/bing4 fang2 .",
+          "de": "Die Operation ist vorbei, und Haorans Vater wird ins Krankenzimmer zurückgebracht.",
+          "lit": "Die Operation ist fertig gemacht, Haorans Papa ist ins Krankenzimmer zurückgebracht worden."
+        },
+        {
+          "id": "h5-st11-02",
+          "zh": "他睡了两个小时，醒来的时候，妈妈、浩然、丽娜和保罗都在床边。",
+          "words": [
+            "他|ta1",
+            "睡|shui4",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "醒|xing3",
+            "来|lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "妈妈|ma1 ma5",
+            "浩然|hao4 ran2",
+            "丽娜|li4 na4",
+            "和|he2",
+            "保罗|bao3 luo2",
+            "都|dou1",
+            "在|zai4",
+            "床|chuang2",
+            "边|bian1"
+          ],
+          "spoken": "ta1/shui4/le5/liang3/ge5/xiao3 shi2 , xing3/lai2/de5/shi2 hou5 , ma1 ma5 , hao4 ran2 , li4 na4/he2/bao3 luo2/dou1/zai4/chuang2/bian1 .",
+          "de": "Er schläft zwei Stunden; als er aufwacht, sind Mutter, Haoran, Lena und Paul an seinem Bett.",
+          "lit": "Er hat zwei Stunden geschlafen, als er aufgewacht ist, waren Mama, Haoran, Lena und Paul alle am Bett."
+        },
+        {
+          "id": "h5-st11-03",
+          "zh": "大家以为他会先问自己的腿怎么样了，可是他的第一个问题是：我的车呢？",
+          "words": [
+            "大家|da4 jia1",
+            "以为|yi3 wei2",
+            "他|ta1",
+            "会|hui4",
+            "先|xian1",
+            "问|wen4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "腿|tui3",
+            "怎么样|zen3 me5 yang4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "车|che1",
+            "呢|ne5"
+          ],
+          "spoken": "da4 jia1/yi3 wei2/ta1/hui4/xian1/wen4/zi4 ji3/de5/tui2/zen3 me5 yang4/le5 , ke3 shi4/ta1/de5/di4/yi1/ge5/wen4 ti2/shi4 : wo3/de5/che1/ne5 ?",
+          "de": "Alle dachten, er würde zuerst fragen, wie es seinem Bein geht, doch seine erste Frage ist: Wo ist mein Auto?",
+          "lit": "Alle dachten, er würde zuerst fragen, wie es seinem Bein geht, aber seine erste Frage ist: Und mein Auto?"
+        },
+        {
+          "id": "h5-st11-04",
+          "para": true,
+          "zh": "妈妈一听就生气了。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "一|yi1",
+            "听|ting1",
+            "就|jiu4",
+            "生气|sheng1 qi4",
+            "了|le5"
+          ],
+          "spoken": "ma1 ma5/yi4/ting1/jiu4/sheng1 qi4/le5 .",
+          "de": "Die Mutter ärgert sich sofort.",
+          "lit": "Sobald Mama es hört, ist sie wütend geworden."
+        },
+        {
+          "id": "h5-st11-05",
+          "zh": "她说，他的腿都断了，心里却还只有那辆出租车。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "他|ta1",
+            "的|de5",
+            "腿|tui3",
+            "都|dou1",
+            "断|duan4",
+            "了|le5",
+            "心里|xin1 li3",
+            "却|que4",
+            "还|hai2",
+            "只有|zhi3 you3",
+            "那|na4",
+            "辆|liang4",
+            "出租车|chu1 zu1 che1"
+          ],
+          "spoken": "ta1/shuo1 , ta1/de5/tui3/dou1/duan4/le5 , xin1 li3/que4/hai2/zhi2 you3/na4/liang4/chu1 zu1 che1 .",
+          "de": "Sie sagt, sein Bein sei gebrochen, und er denke trotzdem nur an das Taxi.",
+          "lit": "Sie sagt, sein Bein ist sogar gebrochen, aber im Herzen hat er immer noch nur dieses Taxi."
+        },
+        {
+          "id": "h5-st11-06",
+          "zh": "爸爸说，那辆车他开了八年，每天在一起的时间比跟家里人还长，就像一个老朋友。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "那|na4",
+            "辆|liang4",
+            "车|che1",
+            "他|ta1",
+            "开|kai1",
+            "了|le5",
+            "八|ba1",
+            "年|nian2",
+            "每|mei3",
+            "天|tian1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "的|de5",
+            "时间|shi2 jian1",
+            "比|bi3",
+            "跟|gen1",
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "还|hai2",
+            "长|chang2",
+            "就|jiu4",
+            "像|xiang4",
+            "一|yi1",
+            "个|ge4",
+            "老|lao3",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "ba4 ba5/shuo1 , na4/liang4/che1/ta1/kai1/le5/ba1/nian2 , mei3/tian1/zai4/yi4 qi3/de5/shi2 jian1/bi3/gen1/jia1/li5/ren2/hai2/chang2 , jiu4/xiang4/yi2/ge5/lao3/peng2 you5 .",
+          "de": "Der Vater sagt, er fahre das Taxi seit acht Jahren, verbringe mit ihm jeden Tag mehr Zeit als mit der Familie, es sei wie ein alter Freund.",
+          "lit": "Papa sagt, dieses Auto ist er acht Jahre gefahren, die Zeit, die sie jeden Tag zusammen sind, ist noch länger als mit der Familie, es ist wie ein alter Freund."
+        },
+        {
+          "id": "h5-st11-07",
+          "para": true,
+          "zh": "浩然只好告诉他，车的前面撞坏了，已经送去修了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "只好|zhi3 hao3",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "车|che1",
+            "的|de5",
+            "前面|qian2 mian4",
+            "撞|zhuang4",
+            "坏|huai4",
+            "了|le5",
+            "已经|yi3 jing1",
+            "送|song4",
+            "去|qu4",
+            "修|xiu1",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/zhi2 hao3/gao4 su5/ta1 , che1/de5/qian2 mian5/zhuang4/huai4/le5 , yi3 jing1/song4/qu4/xiu1/le5 .",
+          "de": "Haoran erzählt ihm also, dass das Auto vorne eingedrückt und schon in der Werkstatt ist.",
+          "lit": "Haoran bleibt nichts übrig, als ihm zu sagen: Die Vorderseite des Autos ist kaputtgefahren, es ist schon zum Reparieren gebracht worden."
+        },
+        {
+          "id": "h5-st11-08",
+          "zh": "保罗笑着说，修车比治疗腿快多了，过几天就能修好。",
+          "words": [
+            "保罗|bao3 luo2",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "修|xiu1",
+            "车|che1",
+            "比|bi3",
+            "治疗|zhi4 liao2",
+            "腿|tui3",
+            "快|kuai4",
+            "多|duo1",
+            "了|le5",
+            "过|guo5",
+            "几|ji3",
+            "天|tian1",
+            "就|jiu4",
+            "能|neng2",
+            "修|xiu1",
+            "好|hao3"
+          ],
+          "spoken": "bao3 luo2/xiao4/zhe5/shuo1 , xiu1/che1/bi3/zhi4 liao2/tui3/kuai4/duo1/le5 , guo5/ji3/tian1/jiu4/neng2/xiu1/hao3 .",
+          "de": "Paul sagt lachend, ein Auto zu reparieren gehe viel schneller, als ein Bein zu behandeln, in ein paar Tagen sei es fertig.",
+          "lit": "Paul sagt lachend, ein Auto reparieren ist viel schneller als ein Bein behandeln, in ein paar Tagen kann man es fertig reparieren."
+        },
+        {
+          "id": "h5-st11-09",
+          "zh": "爸爸又问修车要多少钱，浩然说，钱的事以后再说。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "又|you4",
+            "问|wen4",
+            "修|xiu1",
+            "车|che1",
+            "要|yao4",
+            "多少|duo1 shao5",
+            "钱|qian2",
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "钱|qian2",
+            "的|de5",
+            "事|shi4",
+            "以后|yi3 hou4",
+            "再说|zai4 shuo1"
+          ],
+          "spoken": "ba4 ba5/you4/wen4/xiu1/che1/yao4/duo1 shao5/qian2 , hao4 ran2/shuo1 , qian2/de5/shi4/yi3 hou4/zai4 shuo1 .",
+          "de": "Dann fragt der Vater, was die Reparatur kostet, und Haoran sagt, übers Geld reden sie später.",
+          "lit": "Papa fragt noch, wie viel Geld das Reparieren kostet, Haoran sagt, die Sache mit dem Geld besprechen wir später."
+        },
+        {
+          "id": "h5-st11-10",
+          "zh": "爸爸听了，这才放心地躺了下来。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "听|ting1",
+            "了|le5",
+            "这|zhe4",
+            "才|cai2",
+            "放心|fang4 xin1",
+            "地|de5",
+            "躺|tang3",
+            "了|le5",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "ba4 ba5/ting1/le5 , zhe4/cai2/fang4 xin1/de5/tang3/le5/xia4 lai5 .",
+          "de": "Erst als der Vater das hört, legt er sich beruhigt zurück.",
+          "lit": "Papa hat es gehört, erst jetzt hat er sich beruhigt hingelegt."
+        },
+        {
+          "id": "h5-st11-11",
+          "para": true,
+          "zh": "过了一会儿，他又问，放在车里的那个杯子怎么样了。",
+          "words": [
+            "过|guo5",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "他|ta1",
+            "又|you4",
+            "问|wen4",
+            "放|fang4",
+            "在|zai4",
+            "车|che1",
+            "里|li3",
+            "的|de5",
+            "那个|na4 ge5",
+            "杯子|bei1 zi5",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "guo5/le5/yi2 hui4 r5 , ta1/you4/wen4 , fang4/zai4/che1/li5/de5/na4 ge5/bei1 zi5/zen3 me5 yang4/le5 .",
+          "de": "Nach einer Weile fragt er, was aus der Tasse geworden ist, die im Auto stand.",
+          "lit": "Nach einer Weile fragt er wieder, wie es dem Becher geht, der im Auto stand."
+        },
+        {
+          "id": "h5-st11-12",
+          "zh": "妈妈说，那个杯子是她二十年前送给他的，他每天都用它喝茶。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "那个|na4 ge5",
+            "杯子|bei1 zi5",
+            "是|shi4",
+            "她|ta1",
+            "二|er4",
+            "十|shi2",
+            "年|nian2",
+            "前|qian2",
+            "送|song4",
+            "给|gei3",
+            "他|ta1",
+            "的|de5",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "用|yong4",
+            "它|ta1",
+            "喝|he1",
+            "茶|cha2"
+          ],
+          "spoken": "ma1 ma5/shuo1 , na4 ge5/bei1 zi5/shi4/ta1/er4/shi2/nian2/qian2/song4/gei3/ta1/de5 , ta1/mei3/tian1/dou1/yong4/ta1/he1/cha2 .",
+          "de": "Die Mutter erzählt, diese Tasse habe sie ihm vor zwanzig Jahren geschenkt, er trinke jeden Tag Tee daraus.",
+          "lit": "Mama sagt, dieser Becher ist einer, den sie ihm vor zwanzig Jahren geschenkt hat, er trinkt jeden Tag Tee damit."
+        },
+        {
+          "id": "h5-st11-13",
+          "zh": "她本来还想生气，可是说着说着，自己先笑了。",
+          "words": [
+            "她|ta1",
+            "本来|ben3 lai2",
+            "还|hai2",
+            "想|xiang3",
+            "生气|sheng1 qi4",
+            "可是|ke3 shi4",
+            "说|shuo1",
+            "着|zhe5",
+            "说|shuo1",
+            "着|zhe5",
+            "自己|zi4 ji3",
+            "先|xian1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "ta1/ben3 lai2/hai2/xiang3/sheng1 qi4 , ke3 shi4/shuo1/zhe5/shuo1/zhe5 , zi4 ji3/xian1/xiao4/le5 .",
+          "de": "Eigentlich wollte sie noch böse sein, aber während sie spricht, muss sie selbst lachen.",
+          "lit": "Eigentlich wollte sie noch wütend sein, aber beim Sprechen hat sie selbst zuerst gelacht."
+        },
+        {
+          "id": "h5-st11-14",
+          "zh": "爸爸也笑了，一笑腰就疼，可是他还是笑个不停。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "也|ye3",
+            "笑|xiao4",
+            "了|le5",
+            "一|yi1",
+            "笑|xiao4",
+            "腰|yao1",
+            "就|jiu4",
+            "疼|teng2",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "还是|hai2 shi5",
+            "笑|xiao4",
+            "个|ge4",
+            "不|bu4",
+            "停|ting2"
+          ],
+          "spoken": "ba4 ba5/ye3/xiao4/le5 , yi2/xiao4/yao1/jiu4/teng2 , ke3 shi4/ta1/hai2 shi5/xiao4/ge4/bu4/ting2 .",
+          "de": "Der Vater lacht auch; beim Lachen tut ihm der Rücken weh, aber er hört trotzdem nicht auf.",
+          "lit": "Papa hat auch gelacht, sobald er lacht, tut die Taille weh, aber er lacht trotzdem ohne Pause."
+        },
+        {
+          "id": "h5-st11-15",
+          "zh": "浩然和丽娜站在旁边，也笑了起来。",
+          "words": [
+            "浩然|hao4 ran2",
+            "和|he2",
+            "丽娜|li4 na4",
+            "站|zhan4",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "也|ye3",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "hao4 ran2/he2/li4 na4/zhan4/zai4/pang2 bian1 , ye3/xiao4/le5/qi3 lai5 .",
+          "de": "Haoran und Lena stehen daneben und lachen mit.",
+          "lit": "Haoran und Lena stehen daneben und haben auch angefangen zu lachen."
+        },
+        {
+          "id": "h5-st11-16",
+          "zh": "浩然这才知道，原来爸爸妈妈也有这么多故事。",
+          "words": [
+            "浩然|hao4 ran2",
+            "这|zhe4",
+            "才|cai2",
+            "知道|zhi1 dao4",
+            "原来|yuan2 lai2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "也|ye3",
+            "有|you3",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "故事|gu4 shi5"
+          ],
+          "spoken": "hao4 ran2/zhe4/cai2/zhi1 dao4 , yuan2 lai2/ba4 ba5/ma1 ma5/ye2/you3/zhe4 me5/duo1/gu4 shi5 .",
+          "de": "Erst jetzt merkt Haoran, dass auch seine Eltern so viele Geschichten haben.",
+          "lit": "Erst jetzt weiß Haoran, dass Papa und Mama eigentlich auch so viele Geschichten haben."
+        },
+        {
+          "id": "h5-st11-17",
+          "para": true,
+          "zh": "这时候，护士走进来说，病人要好好休息，病房里不能大声说话。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "护士|hu4 shi5",
+            "走|zou3",
+            "进来|jin4 lai2",
+            "说|shuo1",
+            "病人|bing4 ren2",
+            "要|yao4",
+            "好好|hao3 hao3",
+            "休息|xiu1 xi5",
+            "病房|bing4 fang2",
+            "里|li3",
+            "不|bu4",
+            "能|neng2",
+            "大|da4",
+            "声|sheng1",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "zhe4/shi2 hou5 , hu4 shi5/zou3/jin4 lai5/shuo1 , bing4 ren2/yao4/hao2 hao3/xiu1 xi5 , bing4 fang2/li3/bu4/neng2/da4/sheng1/shuo1 hua4 .",
+          "de": "Da kommt die Pflegerin herein und sagt, der Patient brauche Ruhe, im Krankenzimmer dürfe man nicht laut sein.",
+          "lit": "In diesem Moment kommt die Krankenschwester herein und sagt, der Patient muss sich gut ausruhen, im Krankenzimmer darf man nicht laut sprechen."
+        },
+        {
+          "id": "h5-st11-18",
+          "zh": "大家连忙安静了下来。",
+          "words": [
+            "大家|da4 jia1",
+            "连忙|lian2 mang2",
+            "安静|an1 jing4",
+            "了|le5",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "da4 jia1/lian2 mang2/an1 jing4/le5/xia4 lai5 .",
+          "de": "Alle werden sofort still.",
+          "lit": "Alle sind sogleich still geworden."
+        },
+        {
+          "id": "h5-st11-19",
+          "zh": "护士一走，爸爸就问浩然，车什么时候能修好。",
+          "words": [
+            "护士|hu4 shi5",
+            "一|yi1",
+            "走|zou3",
+            "爸爸|ba4 ba5",
+            "就|jiu4",
+            "问|wen4",
+            "浩然|hao4 ran2",
+            "车|che1",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "能|neng2",
+            "修|xiu1",
+            "好|hao3"
+          ],
+          "spoken": "hu4 shi5/yi4/zou3 , ba4 ba5/jiu4/wen4/hao4 ran2 , che1/shen2 me5/shi2 hou5/neng2/xiu1/hao3 .",
+          "de": "Kaum ist die Pflegerin weg, fragt der Vater Haoran, wann das Auto fertig ist.",
+          "lit": "Sobald die Krankenschwester gegangen ist, fragt Papa Haoran, wann das Auto fertig repariert sein kann."
+        },
+        {
+          "id": "h5-st11-20",
+          "zh": "妈妈看了他一眼，这一次，谁也没有笑。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "看|kan4",
+            "了|le5",
+            "他|ta1",
+            "一|yi1",
+            "眼|yan3",
+            "这|zhe4",
+            "一|yi1",
+            "次|ci4",
+            "谁|shei2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "笑|xiao4"
+          ],
+          "spoken": "ma1 ma5/kan4/le5/ta1/yi4/yan3 , zhe4/yi2/ci4 , shei2/ye3/mei2 you3/xiao4 .",
+          "de": "Die Mutter wirft ihm einen Blick zu, und diesmal lacht keiner.",
+          "lit": "Mama hat ihm einen Blick zugeworfen, dieses Mal hat niemand gelacht."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange schläft der Vater nach der Operation?",
+          "options": [
+            "zwei Stunden",
+            "den ganzen Tag",
+            "eine halbe Stunde"
+          ],
+          "answer": 0,
+          "at": "h5-st11-02"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st11-01",
+          "at": "h5-st11-03",
+          "q": {
+            "id": "h5-st11-q1",
+            "zh": "爸爸醒来以后，先问了什么？",
+            "words": [
+              "爸爸|ba4 ba5",
+              "醒|xing3",
+              "来|lai2",
+              "以后|yi3 hou4",
+              "先|xian1",
+              "问|wen4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ba4 ba5/xing3/lai2/yi3 hou4 , xian1/wen4/le5/shen2 me5 ?",
+            "de": "Wonach fragt der Vater zuerst, als er aufwacht?"
+          },
+          "options": [
+            {
+              "id": "h5-st11-q1a",
+              "zh": "他问他的车在哪儿。",
+              "words": [
+                "他|ta1",
+                "问|wen4",
+                "他|ta1",
+                "的|de5",
+                "车|che1",
+                "在|zai4",
+                "哪儿|na3 r5"
+              ],
+              "spoken": "ta1/wen4/ta1/de5/che1/zai4/na3 r5 .",
+              "de": "Er fragt, wo sein Auto ist."
+            },
+            {
+              "id": "h5-st11-q1b",
+              "zh": "他问自己的腿怎么样了。",
+              "words": [
+                "他|ta1",
+                "问|wen4",
+                "自己|zi4 ji3",
+                "的|de5",
+                "腿|tui3",
+                "怎么样|zen3 me5 yang4",
+                "了|le5"
+              ],
+              "spoken": "ta1/wen4/zi4 ji3/de5/tui2/zen3 me5 yang4/le5 .",
+              "de": "Er fragt, wie es seinem Bein geht."
+            },
+            {
+              "id": "h5-st11-q1c",
+              "zh": "他问店里的包子卖完了没有。",
+              "words": [
+                "他|ta1",
+                "问|wen4",
+                "店|dian4",
+                "里|li3",
+                "的|de5",
+                "包子|bao1 zi5",
+                "卖|mai4",
+                "完|wan2",
+                "了|le5",
+                "没有|mei2 you3"
+              ],
+              "spoken": "ta1/wen4/dian4/li5/de5/bao1 zi5/mai4/wan2/le5/mei2 you3 .",
+              "de": "Er fragt, ob die Baozi im Laden ausverkauft sind."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist die Mutter wütend?",
+          "options": [
+            "Er denkt nur an das Taxi, obwohl sein Bein gebrochen ist.",
+            "Er will sofort nach Hause.",
+            "Er hat die Operation nicht gewollt."
+          ],
+          "answer": 0,
+          "at": "h5-st11-05",
+          "from": "h5-st11-04"
+        },
+        {
+          "q": "Seit wann fährt der Vater dieses Taxi?",
+          "options": [
+            "seit acht Jahren",
+            "seit zwanzig Jahren",
+            "seit einem Jahr"
+          ],
+          "answer": 0,
+          "at": "h5-st11-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st11-07",
+          "gap": 13,
+          "wrong": [
+            "救|jiu4",
+            "撞|zhuang4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-st11-08",
+          "q": {
+            "id": "h5-st11-q2",
+            "zh": "保罗说了什么？",
+            "words": [
+              "保罗|bao3 luo2",
+              "说|shuo1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bao3 luo2/shuo1/le5/shen2 me5 ?",
+            "de": "Was sagt Paul?"
+          },
+          "options": [
+            {
+              "id": "h5-st11-q2a",
+              "zh": "修车比治疗腿快多了。",
+              "words": [
+                "修|xiu1",
+                "车|che1",
+                "比|bi3",
+                "治疗|zhi4 liao2",
+                "腿|tui3",
+                "快|kuai4",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "xiu1/che1/bi3/zhi4 liao2/tui3/kuai4/duo1/le5 .",
+              "de": "Ein Auto zu reparieren geht viel schneller, als ein Bein zu behandeln."
+            },
+            {
+              "id": "h5-st11-q2b",
+              "zh": "车已经修不好了。",
+              "words": [
+                "车|che1",
+                "已经|yi3 jing1",
+                "修|xiu1",
+                "不|bu4",
+                "好|hao3",
+                "了|le5"
+              ],
+              "spoken": "che1/yi3 jing1/xiu1/bu4/hao3/le5 .",
+              "de": "Das Auto ist nicht mehr zu reparieren."
+            },
+            {
+              "id": "h5-st11-q2c",
+              "zh": "腿过几天就好了。",
+              "words": [
+                "腿|tui3",
+                "过|guo5",
+                "几|ji3",
+                "天|tian1",
+                "就|jiu4",
+                "好|hao3",
+                "了|le5"
+              ],
+              "spoken": "tui3/guo5/ji3/tian1/jiu4/hao3/le5 .",
+              "de": "Das Bein ist in ein paar Tagen wieder gut."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Von wem hat der Vater die Tasse?",
+          "options": [
+            "von seiner Frau",
+            "von Haoran",
+            "von einem Fahrgast"
+          ],
+          "answer": 0,
+          "at": "h5-st11-12",
+          "from": "h5-st11-11"
+        },
+        {
+          "q": "Warum lacht die Mutter am Ende doch?",
+          "options": [
+            "Beim Schimpfen muss sie selbst lachen.",
+            "Paul erzählt einen Witz.",
+            "Das Auto ist schon repariert."
+          ],
+          "answer": 0,
+          "at": "h5-st11-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st11-17",
+          "at": "h5-st11-18",
+          "q": {
+            "id": "h5-st11-q3",
+            "zh": "护士进来以后，大家怎么了？",
+            "words": [
+              "护士|hu4 shi5",
+              "进来|jin4 lai2",
+              "以后|yi3 hou4",
+              "大家|da4 jia1",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "hu4 shi5/jin4 lai5/yi3 hou4 , da4 jia1/zen3 me5/le5 ?",
+            "de": "Was tun alle, als die Pflegerin hereinkommt?"
+          },
+          "options": [
+            {
+              "id": "h5-st11-q3a",
+              "zh": "大家连忙安静了下来。",
+              "words": [
+                "大家|da4 jia1",
+                "连忙|lian2 mang2",
+                "安静|an1 jing4",
+                "了|le5",
+                "下来|xia4 lai2"
+              ],
+              "spoken": "da4 jia1/lian2 mang2/an1 jing4/le5/xia4 lai5 .",
+              "de": "Alle werden sofort still."
+            },
+            {
+              "id": "h5-st11-q3b",
+              "zh": "大家都走了。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "走|zou3",
+                "了|le5"
+              ],
+              "spoken": "da4 jia1/dou1/zou3/le5 .",
+              "de": "Alle gehen weg."
+            },
+            {
+              "id": "h5-st11-q3c",
+              "zh": "大家笑得更大声了。",
+              "words": [
+                "大家|da4 jia1",
+                "笑|xiao4",
+                "得|de5",
+                "更|geng4",
+                "大|da4",
+                "声|sheng1",
+                "了|le5"
+              ],
+              "spoken": "da4 jia1/xiao4/de5/geng4/da4/sheng1/le5 .",
+              "de": "Alle lachen noch lauter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was fragt der Vater, als die Pflegerin weg ist?",
+          "options": [
+            "wann das Auto fertig repariert ist",
+            "wann er nach Hause darf",
+            "ob er Tee trinken darf"
+          ],
+          "answer": 0,
+          "at": "h5-st11-19"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",

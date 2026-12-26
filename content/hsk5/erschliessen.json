@@ -508,6 +508,41 @@
         "报纸|bao4 zhi3",
         "报名|bao4 ming2"
       ]
+    },
+    "中医|zhong1 yi1": {
+      "wrong": [
+        "中学|zhong1 xue2",
+        "医生|yi1 sheng1",
+        "医院|yi1 yuan4"
+      ]
+    },
+    "中药|zhong1 yao4": {
+      "wrong": [
+        "中午|zhong1 wu3",
+        "中间|zhong1 jian1",
+        "中学|zhong1 xue2"
+      ]
+    },
+    "病房|bing4 fang2": {
+      "wrong": [
+        "病人|bing4 ren2",
+        "房间|fang2 jian1",
+        "看病|kan4 bing4"
+      ]
+    },
+    "医学|yi1 xue2": {
+      "wrong": [
+        "医生|yi1 sheng1",
+        "学习|xue2 xi2",
+        "数学|shu4 xue2"
+      ]
+    },
+    "病情|bing4 qing2": {
+      "wrong": [
+        "病人|bing4 ren2",
+        "情况|qing2 kuang4",
+        "感情|gan3 qing2"
+      ]
     }
   }
 }
