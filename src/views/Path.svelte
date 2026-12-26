@@ -77,6 +77,7 @@
   import { unitHue } from '../lib/colors'
   import { sideBounce } from '../lib/edge-bounce'
   import {
+    byTeil,
     isNodeStep,
     lessonRange,
     lessonsOfPart,
@@ -131,6 +132,7 @@
     type RollPlan,
   } from '../lib/path/roll'
   import { pageMoving } from '../lib/page-motion'
+  import { glide } from '../lib/glide'
   import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
   const data = course.data!
@@ -324,6 +326,10 @@
   let headId = $state<string | null>(null)
   const head = $derived((headId && shownUnits.find((u) => u.id === headId)) || view)
   const viewIndex = $derived(head ? shownUnits.indexOf(head) : -1)
+  /** Teile der angezeigten Stufe (ab HSK 5): je Teil seine Rollen; sonst eine Gruppe mit allen */
+  const shownParts = $derived(byTeil(shownUnits))
+  /** Teil der Rolle im Kopf; in einer Stufe ohne Teile die ganze Stufe */
+  const headPart = $derived(shownParts.find((g) => head && g.units.includes(head)))
   const prevUnit = $derived(viewIndex > 0 ? shownUnits[viewIndex - 1] : undefined)
   const nextUnit = $derived(viewIndex >= 0 ? shownUnits[viewIndex + 1] : undefined)
 
@@ -843,6 +849,15 @@
   // ---------- Fenster ----------
 
   let shelf = $state(false)
+  /**
+   * im Fenster „Alle Rollen“ gezeigter Teil einer Stufe mit Teilen (ab HSK 5): Wie zwei eng gekoppelte Stufen steht
+   * immer nur ein Teil da, oben umschaltbar; beim Öffnen der Teil der Rolle im Kopf
+   */
+  let shelfTeil = $state<1 | 2>(1)
+  function openShelf() {
+    shelfTeil = headPart?.teil ?? 1
+    shelf = true
+  }
   /** Einheit im Fenster „Zu Einheit N springen?“ */
   let jumpUnit = $state.raw<PathUnitSteps | null>(null)
   /** Einheit, deren Übersicht offen ist (Tipp auf das Siegel am Ende der Rolle) */
@@ -1265,10 +1280,13 @@
         aria-label={prevLocked ? `Rolle ${viewIndex} ansehen, noch gesperrt` : 'Vorige Rolle'}
         onclick={() => openRoll(prevUnit)}><Icon name="back" size={24} /></button
       >
-      <button class="rtitle" data-flask aria-haspopup="dialog" aria-label="Alle Rollen zeigen" onclick={() => (shelf = true)}>
+      <button class="rtitle" data-flask aria-haspopup="dialog" aria-label="Alle Rollen zeigen" onclick={openShelf}>
         <span class="useal"><RollSeal hanzi={hanziOf(head)} sealed={headSealed} /></span>
         <span class="rtext">
-          <span class="rkicker">Einheit {head.number} · Rolle {viewIndex + 1} von {shownUnits.length}</span>
+          <span class="rkicker"
+            >{#if headPart?.teil}Teil {headPart.teil} · Rolle {headPart.units.indexOf(head) + 1} von {headPart.units.length}{:else}Einheit {head.number}
+              · Rolle {viewIndex + 1} von {shownUnits.length}{/if}</span
+          >
           <span class="rname">{head.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span></span>
         </span>
         <span class="rcount">
@@ -1598,66 +1616,85 @@
   {/if}
 </div>
 
+{#snippet rollRow(u: PathUnitSteps)}
+  {@const t = tally(u)}
+  {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
+  {@const mini = miniLandscape(u.number, ART_W, ART_H, u.level)}
+  {@const won = mastered.has(u.id)}
+  {@const offer = !won && canMaster(u.id, sealed, app.settings.unlockAll)}
+  <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
+       auch am schmalen Handy und mit großer Schrift. Gemeistert ist das Bild farbig; lässt sie sich meistern, steht
+       darunter klein „Meistern“ -->
+  <div class="row-wrap" class:offer>
+  <button
+    class="row {shape} tint {unitHue(u.number, u.level)}"
+    class:mastered={won}
+    class:here={u.id === viewId}
+    aria-current={u.id === viewId ? 'true' : undefined}
+    onclick={() => openRoll(u)}
+    aria-label="Rolle {u.number}, {u.title}, {won ? 'gemeistert' : shape === 'full' ? 'geschafft' : shape === 'part' ? `${t.done} von ${t.total}` : 'noch zusammengerollt'}"
+  >
+    <span class="art" aria-hidden="true">
+      {#if shape === 'full'}
+        <span class="sheet"
+          ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="none">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg>
+          <span class="row-seal"><RollSeal hanzi={hanziOf(u)} sealed={true} /></span></span
+        >
+      {:else if shape === 'part'}
+        <span class="sheet" style:width="{shelfShare(t.done, t.total) * 78}%"
+          ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="xMinYMid slice">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg></span
+        >
+        <span class="row-rod"></span>
+        <span class="row-rest"></span>
+      {:else}
+        <span class="cyl"
+          ><span class="cap-l"></span><span class="silk"
+            ><span class="slip" lang="zh-Hans">{hanziOf(u) ?? u.number}</span></span
+          ><span class="cap-r"></span></span
+        >
+      {/if}
+    </span>
+    <span class="row-text">
+      <span class="row-title">{u.number} · {u.title}</span>
+      <span class="row-sub">
+        {#if won}Gemeistert · {t.total} Schritte
+        {:else if shape === 'full'}Geschafft · {t.total} Schritte
+        {:else if shape === 'part'}<b>{t.done} von {t.total}</b> · noch {t.total - t.done}
+        {:else}{t.total} Schritte{/if}
+      </span>
+    </span>
+  </button>
+  {#if offer}
+    <button class="master-chip tint {unitHue(u.number, u.level)}" aria-label="Rolle {u.number} meistern: Meisterprüfung starten" onclick={() => startMastery(u)}
+      ><Icon name="brush" size={16} />Meistern</button
+    >
+  {/if}
+  </div>
+{/snippet}
+
 {#if shelf}
   <Popup title="Alle Rollen" sheet wide onclose={() => (shelf = false)}>
-    <p class="muted small shelf-sub">HSK {shown} · {shownUnits.filter((u) => sealed.has(u.id)).length} von {shownUnits.length} fertig</p>
-    <div class="rlist">
-      {#each shownUnits as u (u.id)}
-        {@const t = tally(u)}
-        {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
-        {@const mini = miniLandscape(u.number, ART_W, ART_H, u.level)}
-        {@const won = mastered.has(u.id)}
-        {@const offer = !won && canMaster(u.id, sealed, app.settings.unlockAll)}
-        <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
-             auch am schmalen Handy und mit großer Schrift. Gemeistert ist das Bild farbig; lässt sie sich meistern, steht
-             darunter klein „Meistern“ -->
-        <div class="row-wrap" class:offer>
-        <button
-          class="row {shape} tint {unitHue(u.number, u.level)}"
-          class:mastered={won}
-          class:here={u.id === viewId}
-          aria-current={u.id === viewId ? 'true' : undefined}
-          onclick={() => openRoll(u)}
-          aria-label="Rolle {u.number}, {u.title}, {won ? 'gemeistert' : shape === 'full' ? 'geschafft' : shape === 'part' ? `${t.done} von ${t.total}` : 'noch zusammengerollt'}"
-        >
-          <span class="art" aria-hidden="true">
-            {#if shape === 'full'}
-              <span class="sheet"
-                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="none">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg>
-                <span class="row-seal"><RollSeal hanzi={hanziOf(u)} sealed={true} /></span></span
-              >
-            {:else if shape === 'part'}
-              <span class="sheet" style:width="{shelfShare(t.done, t.total) * 78}%"
-                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="xMinYMid slice">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg></span
-              >
-              <span class="row-rod"></span>
-              <span class="row-rest"></span>
-            {:else}
-              <span class="cyl"
-                ><span class="cap-l"></span><span class="silk"
-                  ><span class="slip" lang="zh-Hans">{hanziOf(u) ?? u.number}</span></span
-                ><span class="cap-r"></span></span
-              >
-            {/if}
-          </span>
-          <span class="row-text">
-            <span class="row-title">{u.number} · {u.title}</span>
-            <span class="row-sub">
-              {#if won}Gemeistert · {t.total} Schritte
-              {:else if shape === 'full'}Geschafft · {t.total} Schritte
-              {:else if shape === 'part'}<b>{t.done} von {t.total}</b> · noch {t.total - t.done}
-              {:else}{t.total} Schritte{/if}
-            </span>
-          </span>
-        </button>
-        {#if offer}
-          <button class="master-chip tint {unitHue(u.number, u.level)}" aria-label="Rolle {u.number} meistern: Meisterprüfung starten" onclick={() => startMastery(u)}
-            ><Icon name="brush" size={16} />Meistern</button
+    {@const teile = shownParts.filter((g) => g.teil)}
+    {@const fertig = (us: PathUnitSteps[]) => us.filter((u) => sealed.has(u.id)).length}
+    {#if teile.length}
+      {@const g = teile.find((x) => x.teil === shelfTeil) ?? teile[0]}
+      <div class="segmented part-switch" role="group" {@attach glide} aria-label="Teil von HSK {shown}">
+        {#each teile as x (x.teil)}
+          <button aria-pressed={x.teil === g.teil} onclick={() => (shelfTeil = x.teil!)}
+            >Teil {x.teil}<span class="part-range">Rollen {x.units[0].number}–{x.units[x.units.length - 1].number}</span></button
           >
-        {/if}
-        </div>
-      {/each}
-    </div>
+        {/each}
+      </div>
+      <p class="muted small shelf-sub">HSK {shown} · Teil {g.teil} · {fertig(g.units)} von {g.units.length} fertig</p>
+      <div class="rlist">
+        {#each g.units as u (u.id)}{@render rollRow(u)}{/each}
+      </div>
+    {:else}
+      <p class="muted small shelf-sub">HSK {shown} · {fertig(shownUnits)} von {shownUnits.length} fertig</p>
+      <div class="rlist">
+        {#each shownUnits as u (u.id)}{@render rollRow(u)}{/each}
+      </div>
+    {/if}
     <p class="muted small shelf-note">Je weiter eine Rolle offen ist, desto weiter bist du darin.</p>
     {#if !nextStep}
       <p class="small shelf-note">Alle bisherigen Lektionen geschafft. Weitere folgen. Wiederholen kannst du jederzeit unter „Üben“.</p>
@@ -1674,7 +1711,19 @@
           <span class="lv">HSK {x.level}</span>
           <span class="grow">
             <span class="small muted"><Facts list={[`${x.done} von ${x.lessons} Lektionen`, `${x.xp} von ${x.maxXp} XP`]} /></span>
-            <span class="bar" aria-hidden="true"><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span>
+            {#if x.parts.length}
+              <!-- je Teil ein Stück des Balkens, so lang wie sein Anteil an der Stufe -->
+              <span class="part-bars" aria-hidden="true">
+                {#each x.parts as part (part.teil)}
+                  <span class="part-bar" style:flex-grow={part.maxXp}
+                    ><span class="bar"><span style="width: {part.maxXp ? (100 * part.xp) / part.maxXp : 0}%"></span></span
+                    ><span class="part-label">Teil {part.teil}</span></span
+                  >
+                {/each}
+              </span>
+            {:else}
+              <span class="bar" aria-hidden="true"><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span>
+            {/if}
           </span>
           {#if x.level === shown}<Icon name="check" size={20} stroke={2.5} />{/if}
         </button>
@@ -1690,18 +1739,23 @@
           <h3 id="seals-title">Siegel in HSK {shown}</h3>
           <span class="muted small">{count} von {shownUnits.length} Einheiten</span>
         </div>
-        <ul>
-          {#each shownUnits as u (u.id)}
-            {@const on = sealed.has(u.id)}
-            {@const hanzi = data.recaps.get(u.id)?.hanzi}
-            <li class={unitHue(u.number, u.level)} class:off={!on} aria-label="Einheit {u.number}, {u.title}: {on ? `geschafft${hanzi ? `, Zeichen ${hanzi}` : ''}` : 'noch offen'}">
-              <span class="sq" aria-hidden="true">
-                {#if on}<UnitSeal number={u.number} icon={u.icon} />{:else if isIconName(u.icon)}<Icon name={u.icon} size={22} />{/if}
-              </span>
-              <span class="zc" lang="zh-Hans" aria-hidden="true">{on && hanzi ? hanzi : ''}</span>
-            </li>
-          {/each}
-        </ul>
+        {#each shownParts as g (g.teil ?? 0)}
+          {#if g.teil}
+            <p class="seals-part"><span>Teil {g.teil}</span><span class="muted small seals-count">{g.units.filter((u) => sealed.has(u.id)).length} von {g.units.length}</span></p>
+          {/if}
+          <ul>
+            {#each g.units as u (u.id)}
+              {@const on = sealed.has(u.id)}
+              {@const hanzi = data.recaps.get(u.id)?.hanzi}
+              <li class={unitHue(u.number, u.level)} class:off={!on} aria-label="Einheit {u.number}, {u.title}: {on ? `geschafft${hanzi ? `, Zeichen ${hanzi}` : ''}` : 'noch offen'}">
+                <span class="sq" aria-hidden="true">
+                  {#if on}<UnitSeal number={u.number} icon={u.icon} />{:else if isIconName(u.icon)}<Icon name={u.icon} size={22} />{/if}
+                </span>
+                <span class="zc" lang="zh-Hans" aria-hidden="true">{on && hanzi ? hanzi : ''}</span>
+              </li>
+            {/each}
+          </ul>
+        {/each}
       </section>
     {/if}
   </Popup>
@@ -3346,6 +3400,21 @@
     margin: -4px 0 12px;
     font-weight: 600;
   }
+  /* Umschalter Teil 1 / Teil 2 */
+  .part-switch {
+    margin: 0 0 12px;
+  }
+  .part-switch button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+  }
+  .part-range {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--muted);
+  }
   .rlist {
     display: flex;
     flex-direction: column;
@@ -3786,6 +3855,33 @@
   }
   .later {
     margin: 12px 2px 0;
+  }
+  /* Stufe mit Teilen (ab HSK 5): je Teil ein Stück Balken, darunter sein Name */
+  .part-bars {
+    display: flex;
+    gap: 6px;
+  }
+  .part-bar {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .part-label {
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+  .seals-part {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 14px 0 0;
+    font-weight: 700;
+    font-size: 0.9375rem;
+  }
+  .seals-count {
+    font-weight: 400;
   }
   .seals {
     margin-top: 18px;

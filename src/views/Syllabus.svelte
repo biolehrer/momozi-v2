@@ -120,8 +120,15 @@
         ...(lv.contrast ? [count(lv.contrast, 'Gegenüberstellung', 'Gegenüberstellungen')] : []),
       ]} />
     </p>
+    {#each lv.parts.length ? lv.parts : [undefined] as part (part?.teil ?? 0)}
+    {#if part}
+      <div class="part-head">
+        <h3>Teil {part.teil}<span class="muted small">Einheit {part.from}–{part.to}</span></h3>
+        <p class="muted small"><Facts list={[count(part.lessons, 'Lektion', 'Lektionen'), count(part.words, 'neues Wort', 'neue Wörter')]} /></p>
+      </div>
+    {/if}
     <div class="units" {@attach paintVisible}>
-      {#each lv.units as u (u.id)}
+      {#each part ? lv.units.filter((u) => u.teil === part.teil) : lv.units as u (u.id)}
         <details class="unit {unitHue(u.number, lv.level)}" id="syl-{u.id}" bind:open={unitOpen[u.id]} {@attach disclose}>
           <summary class="unit-head">
             <span class="unit-icon" aria-hidden="true"
@@ -226,6 +233,7 @@
         </details>
       {/each}
     </div>
+    {/each}
   {/each}
 
   {#if openRule}<GrammarPopup id={openRule} onclose={() => (openRule = null)} />{/if}
@@ -243,6 +251,23 @@
   }
   .note {
     margin: 0 4px 8px;
+  }
+  /* Teil einer Stufe (ab HSK 5): Überschrift über seinen Einheiten */
+  .part-head {
+    margin: 16px 4px 8px;
+  }
+  .part-head h3 {
+    margin: 0;
+    font-size: 1.0625rem;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .part-head h3 .muted {
+    font-weight: 600;
+  }
+  .part-head p {
+    margin: 2px 0 0;
   }
   .level-head {
     display: flex;

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  byTeil,
   AUSSPRACHE_ID,
   buildNodes,
   buildPath,
@@ -191,6 +192,17 @@ describe('Einheiten des Pfads', () => {
 
   it('leerer Pfad: keine Einheiten', () => {
     expect(unitsOf([])).toEqual([])
+  })
+
+  it('gruppiert Einheiten nach ihren Teilen, ohne Teile eine Gruppe', () => {
+    const us = [{ id: 'a', teil: 1 as const }, { id: 'b', teil: 1 as const }, { id: 'c', teil: 2 as const }]
+    expect(byTeil(us)).toEqual([
+      { teil: 1, units: [us[0], us[1]] },
+      { teil: 2, units: [us[2]] },
+    ])
+    const plain: { id: string; teil?: 1 | 2 }[] = [{ id: 'x' }, { id: 'y' }]
+    expect(byTeil(plain)).toEqual([{ units: plain }])
+    expect(byTeil([])).toEqual([])
   })
 
   it('Training, Geschichte, Gespräch und Podcast sind keine Lektionen und zählen bei den Nummern nicht mit', () => {
