@@ -844,6 +844,34 @@
         "学期|xue2 qi1",
         "一定|yi2 ding4"
       ]
+    },
+    "毛笔|mao2 bi3": {
+      "wrong": [
+        "毛衣|mao2 yi1",
+        "铅笔|qian1 bi3",
+        "笔记|bi3 ji4"
+      ]
+    },
+    "国画|guo2 hua4": {
+      "wrong": [
+        "国家|guo2 jia1",
+        "画家|hua4 jia1",
+        "中国|zhong1 guo2"
+      ]
+    },
+    "书房|shu1 fang2": {
+      "wrong": [
+        "书店|shu1 dian4",
+        "房子|fang2 zi5",
+        "书包|shu1 bao1"
+      ]
+    },
+    "书架|shu1 jia4": {
+      "wrong": [
+        "书包|shu1 bao1",
+        "书店|shu1 dian4",
+        "架|jia4"
+      ]
     }
   }
 }

@@ -14941,6 +14941,732 @@
       }
     },
     {
+      "id": "h5-st21",
+      "title": "Ein Strich zu viel",
+      "scene": "Ein Buch soll am nächsten Tag weggeschickt werden, und Lena schaut sich zuletzt den Umschlag an.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st21-01",
+          "zh": "星期四早上，丽娜和江主任一起最后检查那本学中文的书。",
+          "words": [
+            "星期|xing1 qi1",
+            "四|si4",
+            "早上|zao3 shang5",
+            "丽娜|li4 na4",
+            "和|he2",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "一起|yi4 qi3",
+            "最后|zui4 hou4",
+            "检查|jian3 cha2",
+            "那|na4",
+            "本|ben3",
+            "学|xue2",
+            "中文|zhong1 wen2",
+            "的|de5",
+            "书|shu1"
+          ],
+          "spoken": "xing1 qi1/si4/zao3 shang5 , li4 na4/he2/jiang1/zhu3 ren4/yi4 qi3/zui4 hou4/jian3 cha2/na4/ben3/xue2/zhong1 wen2/de5/shu1 .",
+          "de": "Am Donnerstagmorgen sahen Lena und Frau Jiang das Buch zum Chinesischlernen ein letztes Mal durch.",
+          "lit": "Donnerstagmorgen kontrollierten Lena und Leiterin Jiang zusammen zum letzten Mal jenes Buch zum Chinesischlernen."
+        },
+        {
+          "id": "h5-st21-02",
+          "zh": "中午，这本书就要送走，准备出版了。",
+          "words": [
+            "中午|zhong1 wu3",
+            "这|zhe4",
+            "本|ben3",
+            "书|shu1",
+            "就|jiu4",
+            "要|yao4",
+            "送|song4",
+            "走|zou3",
+            "准备|zhun3 bei4",
+            "出版|chu1 ban3",
+            "了|le5"
+          ],
+          "spoken": "zhong1 wu3 , zhe4/ben3/shu1/jiu4/yao4/song4/zou3 , zhun3 bei4/chu1 ban3/le5 .",
+          "de": "Am Mittag sollte das Buch weggeschickt werden, damit es erscheinen konnte.",
+          "lit": "Am Mittag sollte dieses Buch weggeschickt und für die Veröffentlichung vorbereitet werden."
+        },
+        {
+          "id": "h5-st21-03",
+          "zh": "她们一页一页地翻，一行一行地看，每个细节都看得很仔细。",
+          "words": [
+            "她们|ta1 men5",
+            "一|yi1",
+            "页|ye4",
+            "一|yi1",
+            "页|ye4",
+            "地|de5",
+            "翻|fan1",
+            "一|yi1",
+            "行|hang2",
+            "一|yi1",
+            "行|hang2",
+            "地|de5",
+            "看|kan4",
+            "每|mei3",
+            "个|ge4",
+            "细节|xi4 jie2",
+            "都|dou1",
+            "看|kan4",
+            "得|de5",
+            "很|hen3",
+            "仔细|zi3 xi4"
+          ],
+          "spoken": "ta1 men5/yi2/ye4/yi2/ye4/de5/fan1 , yi4/hang2/yi4/hang2/de5/kan4 , mei3/ge5/xi4 jie2/dou1/kan4/de5/hen2/zi3 xi4 .",
+          "de": "Sie blätterten Seite für Seite um, lasen Zeile für Zeile und achteten auf jedes Detail.",
+          "lit": "Sie blätterten Seite um Seite, sahen Zeile um Zeile an, jedes Detail sahen sie sehr sorgfältig an."
+        },
+        {
+          "id": "h5-st21-04",
+          "para": true,
+          "zh": "前一天，丽娜在书里找到了十二个小失误：有的拼音不统一，有的翻译跟课文不一致。",
+          "words": [
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "书|shu1",
+            "里|li3",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "十|shi2",
+            "二|er4",
+            "个|ge4",
+            "小|xiao3",
+            "失误|shi1 wu4",
+            "有的|you3 de5",
+            "拼音|pin1 yin1",
+            "不|bu4",
+            "统一|tong3 yi1",
+            "有的|you3 de5",
+            "翻译|fan1 yi4",
+            "跟|gen1",
+            "课文|ke4 wen2",
+            "不|bu4",
+            "一致|yi2 zhi4"
+          ],
+          "spoken": "qian2/yi4/tian1 , li4 na4/zai4/shu1/li5/zhao3/dao4/le5/shi2/er4/ge5/xiao3/shi1 wu4 : you3 de5/pin1 yin1/bu4/tong3 yi1 , you3 de5/fan1 yi4/gen1/ke4 wen2/bu4/yi2 zhi4 .",
+          "de": "Am Tag zuvor hatte Lena im Buch zwölf kleine Fehler gefunden: Mal war das Pinyin uneinheitlich, mal passte die Übersetzung nicht zum Text.",
+          "lit": "Am Tag davor fand Lena im Buch zwölf kleine Fehler: Manches Pinyin war nicht einheitlich, manche Übersetzung stimmte nicht mit dem Text überein."
+        },
+        {
+          "id": "h5-st21-05",
+          "zh": "这些问题早已改好了，现在书里的内容很完整，也很统一。",
+          "words": [
+            "这些|zhe4 xie1",
+            "问题|wen4 ti2",
+            "早已|zao3 yi3",
+            "改|gai3",
+            "好|hao3",
+            "了|le5",
+            "现在|xian4 zai4",
+            "书|shu1",
+            "里|li3",
+            "的|de5",
+            "内容|nei4 rong2",
+            "很|hen3",
+            "完整|wan2 zheng3",
+            "也|ye3",
+            "很|hen3",
+            "统一|tong3 yi1"
+          ],
+          "spoken": "zhe4 xie1/wen4 ti2/zao2 yi2/gai2/hao3/le5 , xian4 zai4/shu1/li5/de5/nei4 rong2/hen3/wan2 zheng3 , ye2/hen2/tong3 yi1 .",
+          "de": "Diese Fehler waren längst behoben, jetzt war der Inhalt vollständig und einheitlich.",
+          "lit": "Diese Probleme waren längst korrigiert, jetzt war der Inhalt im Buch sehr vollständig und auch sehr einheitlich."
+        },
+        {
+          "id": "h5-st21-06",
+          "zh": "江主任戴上眼镜，又看了一遍，觉得没有问题了。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "戴|dai4",
+            "上|shang4",
+            "眼镜|yan3 jing4",
+            "又|you4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "觉得|jue2 de5",
+            "没有|mei2 you3",
+            "问题|wen4 ti2",
+            "了|le5"
+          ],
+          "spoken": "jiang1/zhu3 ren4/dai4/shang4/yan3 jing4 , you4/kan4/le5/yi2/bian4 , jue2 de5/mei2 you3/wen4 ti2/le5 .",
+          "de": "Frau Jiang setzte die Brille auf, las noch einmal alles durch und fand keinen Fehler mehr.",
+          "lit": "Leiterin Jiang setzte die Brille auf, sah es noch einmal durch und fand, es gab keine Probleme mehr."
+        },
+        {
+          "id": "h5-st21-07",
+          "para": true,
+          "zh": "最后，丽娜拿起这本书的封面，看了一眼。",
+          "words": [
+            "最后|zui4 hou4",
+            "丽娜|li4 na4",
+            "拿|na2",
+            "起|qi3",
+            "这|zhe4",
+            "本|ben3",
+            "书|shu1",
+            "的|de5",
+            "封面|feng1 mian4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3"
+          ],
+          "spoken": "zui4 hou4 , li4 na4/na2/qi3/zhe4/ben3/shu1/de5/feng1 mian4 , kan4/le5/yi4/yan3 .",
+          "de": "Zum Schluss nahm Lena den Umschlag des Buches und warf einen Blick darauf.",
+          "lit": "Zuletzt nahm Lena den Umschlag dieses Buches und warf einen Blick darauf."
+        },
+        {
+          "id": "h5-st21-08",
+          "zh": "封面上有几个很大的字，排列得很整齐。",
+          "words": [
+            "封面|feng1 mian4",
+            "上|shang4",
+            "有|you3",
+            "几|ji3",
+            "个|ge4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "字|zi4",
+            "排列|pai2 lie4",
+            "得|de5",
+            "很|hen3",
+            "整齐|zheng3 qi2"
+          ],
+          "spoken": "feng1 mian4/shang4/you2/ji3/ge5/hen3/da4/de5/zi4 , pai2 lie4/de5/hen2/zheng3 qi2 .",
+          "de": "Auf dem Umschlag standen ein paar große Zeichen, sauber nebeneinander.",
+          "lit": "Auf dem Umschlag gab es einige sehr große Zeichen, sie waren sehr ordentlich angeordnet."
+        },
+        {
+          "id": "h5-st21-09",
+          "zh": "可是丽娜觉得，其中的步字有点儿奇怪。",
+          "words": [
+            "可是|ke3 shi4",
+            "丽娜|li4 na4",
+            "觉得|jue2 de5",
+            "其中|qi2 zhong1",
+            "的|de5",
+            "步|bu4",
+            "字|zi4",
+            "有点儿|you3 dian3 r5",
+            "奇怪|qi2 guai4"
+          ],
+          "spoken": "ke3 shi4/li4 na4/jue2 de5 , qi2 zhong1/de5/bu4/zi4/you2 dian3 r5/qi2 guai4 .",
+          "de": "Aber Lena kam das Zeichen 步 darunter etwas seltsam vor.",
+          "lit": "Aber Lena fand, das Zeichen 步 darunter war etwas seltsam."
+        },
+        {
+          "id": "h5-st21-10",
+          "zh": "她仔细看了看，发现步字下面多了一点，写得像少字一样。",
+          "words": [
+            "她|ta1",
+            "仔细|zi3 xi4",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "发现|fa1 xian4",
+            "步|bu4",
+            "字|zi4",
+            "下面|xia4 mian4",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "点|dian3",
+            "写|xie3",
+            "得|de5",
+            "像|xiang4",
+            "少|shao3",
+            "字|zi4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "ta1/zi3 xi4/kan4/le5/kan4 , fa1 xian4/bu4/zi4/xia4 mian5/duo1/le5/yi1/dian3 , xie3/de5/xiang4/shao3/zi4/yi2 yang4 .",
+          "de": "Sie sah genau hin und merkte, dass 步 unten einen Punkt zu viel hatte, wie das Zeichen 少.",
+          "lit": "Sie sah genau hin und entdeckte, unter dem Zeichen 步 war ein Punkt zu viel, es war geschrieben wie das Zeichen 少."
+        },
+        {
+          "id": "h5-st21-11",
+          "zh": "正确的步字下面是没有这一点的。",
+          "words": [
+            "正确|zheng4 que4",
+            "的|de5",
+            "步|bu4",
+            "字|zi4",
+            "下面|xia4 mian4",
+            "是|shi4",
+            "没有|mei2 you3",
+            "这|zhe4",
+            "一|yi1",
+            "点|dian3",
+            "的|de5"
+          ],
+          "spoken": "zheng4 que4/de5/bu4/zi4/xia4 mian5/shi4/mei2 you3/zhe4/yi1/dian3/de5 .",
+          "de": "Im richtigen Zeichen 步 gibt es diesen Punkt unten nicht.",
+          "lit": "Unter dem korrekten Zeichen 步 gibt es diesen Punkt nicht."
+        },
+        {
+          "id": "h5-st21-12",
+          "para": true,
+          "zh": "江主任和小常以前都看过封面，可是谁也没有发现。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "和|he2",
+            "小|xiao3",
+            "常|chang2",
+            "以前|yi3 qian2",
+            "都|dou1",
+            "看|kan4",
+            "过|guo5",
+            "封面|feng1 mian4",
+            "可是|ke3 shi4",
+            "谁|shei2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "发现|fa1 xian4"
+          ],
+          "spoken": "jiang1/zhu3 ren4/he2/xiao3/chang2/yi3 qian2/dou1/kan4/guo5/feng1 mian4 , ke3 shi4/shei2/ye3/mei2 you3/fa1 xian4 .",
+          "de": "Frau Jiang und Xiao Chang hatten den Umschlag schon gesehen, aber keiner hatte es bemerkt.",
+          "lit": "Leiterin Jiang und Xiao Chang hatten den Umschlag früher beide gesehen, aber niemand hatte es entdeckt."
+        },
+        {
+          "id": "h5-st21-13",
+          "zh": "江主任问丽娜，她是怎么发现这个失误的。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "问|wen4",
+            "丽娜|li4 na4",
+            "她|ta1",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "发现|fa1 xian4",
+            "这个|zhe4 ge5",
+            "失误|shi1 wu4",
+            "的|de5"
+          ],
+          "spoken": "jiang1/zhu3 ren4/wen4/li4 na4 , ta1/shi4/zen3 me5/fa1 xian4/zhe4 ge5/shi1 wu4/de5 .",
+          "de": "Frau Jiang fragte Lena, wie sie den Fehler entdeckt habe.",
+          "lit": "Leiterin Jiang fragte Lena, wie sie diesen Fehler entdeckt hatte."
+        },
+        {
+          "id": "h5-st21-14",
+          "zh": "丽娜笑了，说自己刚学中文的时候，也一直这样写，写了好几年。",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "了|le5",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "刚|gang1",
+            "学|xue2",
+            "中文|zhong1 wen2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "一直|yi4 zhi2",
+            "这样|zhe4 yang4",
+            "写|xie3",
+            "写|xie3",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "年|nian2"
+          ],
+          "spoken": "li4 na4/xiao4/le5 , shuo1/zi4 ji3/gang1/xue2/zhong1 wen2/de5/shi2 hou5 , ye3/yi4 zhi2/zhe4 yang4/xie3 , xie3/le5/hao2/ji3/nian2 .",
+          "de": "Lena lachte und erzählte, sie habe es als Anfängerin selbst jahrelang so geschrieben.",
+          "lit": "Lena lachte und sagte, als sie gerade anfing, Chinesisch zu lernen, schrieb sie auch immer so, mehrere Jahre lang."
+        },
+        {
+          "id": "h5-st21-15",
+          "zh": "后来一位老师告诉她，从那以后她再也没写错过这个字。",
+          "words": [
+            "后来|hou4 lai2",
+            "一|yi1",
+            "位|wei4",
+            "老师|lao3 shi1",
+            "告诉|gao4 su5",
+            "她|ta1",
+            "从|cong2",
+            "那|na4",
+            "以后|yi3 hou4",
+            "她|ta1",
+            "再|zai4",
+            "也|ye3",
+            "没|mei2",
+            "写|xie3",
+            "错过|cuo4 guo4",
+            "这个|zhe4 ge5",
+            "字|zi4"
+          ],
+          "spoken": "hou4 lai2/yi2/wei4/lao3 shi1/gao4 su5/ta1 , cong2/na4/yi3 hou4/ta1/zai4/ye3/mei2/xie3/cuo4 guo4/zhe4 ge5/zi4 .",
+          "de": "Dann hatte es ihr eine Lehrerin gesagt, und seitdem hatte sie das Zeichen nie wieder falsch geschrieben.",
+          "lit": "Später sagte es ihr eine Lehrerin, seit damals hatte sie dieses Zeichen nie wieder falsch geschrieben."
+        },
+        {
+          "id": "h5-st21-16",
+          "para": true,
+          "zh": "小常连忙把这个失误告诉了设计封面的同事，中午以前就改好了。",
+          "words": [
+            "小|xiao3",
+            "常|chang2",
+            "连忙|lian2 mang2",
+            "把|ba3",
+            "这个|zhe4 ge5",
+            "失误|shi1 wu4",
+            "告诉|gao4 su5",
+            "了|le5",
+            "设计|she4 ji4",
+            "封面|feng1 mian4",
+            "的|de5",
+            "同事|tong2 shi4",
+            "中午|zhong1 wu3",
+            "以前|yi3 qian2",
+            "就|jiu4",
+            "改|gai3",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "xiao3/chang2/lian2 mang2/ba3/zhe4 ge5/shi1 wu4/gao4 su5/le5/she4 ji4/feng1 mian4/de5/tong2 shi4 , zhong1 wu2/yi3 qian2/jiu4/gai2/hao3/le5 .",
+          "de": "Xiao Chang gab den Fehler sofort an den Kollegen weiter, der den Umschlag gestaltet hatte; noch vor Mittag war er behoben.",
+          "lit": "Xiao Chang teilte diesen Fehler eilig dem Kollegen mit, der den Umschlag entworfen hatte, vor Mittag war er schon korrigiert."
+        },
+        {
+          "id": "h5-st21-17",
+          "zh": "江主任说，丽娜看得这么细，以后最后一遍就请她来看。",
+          "words": [
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "说|shuo1",
+            "丽娜|li4 na4",
+            "看|kan4",
+            "得|de5",
+            "这么|zhe4 me5",
+            "细|xi4",
+            "以后|yi3 hou4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "遍|bian4",
+            "就|jiu4",
+            "请|qing3",
+            "她|ta1",
+            "来|lai2",
+            "看|kan4"
+          ],
+          "spoken": "jiang1/zhu3 ren4/shuo1 , li4 na4/kan4/de5/zhe4 me5/xi4 , yi3 hou4/zui4 hou4/yi2/bian4/jiu4/qing3/ta1/lai2/kan4 .",
+          "de": "Frau Jiang sagte, Lena schaue so genau hin, dass sie künftig die letzte Durchsicht machen solle.",
+          "lit": "Leiterin Jiang sagte, Lena sieht so genau hin, künftig wird man sie bitten, das letzte Mal durchzusehen."
+        },
+        {
+          "id": "h5-st21-18",
+          "zh": "那天晚上，丽娜在自己的本子上写了十遍步字，每一遍都没有那一点。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "写|xie3",
+            "了|le5",
+            "十|shi2",
+            "遍|bian4",
+            "步|bu4",
+            "字|zi4",
+            "每|mei3",
+            "一|yi1",
+            "遍|bian4",
+            "都|dou1",
+            "没有|mei2 you3",
+            "那|na4",
+            "一|yi1",
+            "点|dian3"
+          ],
+          "spoken": "na4/tian1/wan3 shang5 , li4 na4/zai4/zi4 ji3/de5/ben3 zi5/shang5/xie3/le5/shi2/bian4/bu4/zi4 , mei3/yi2/bian4/dou1/mei2 you3/na4/yi1/dian3 .",
+          "de": "An diesem Abend schrieb Lena das Zeichen 步 zehnmal in ihr Heft, jedes Mal ohne den Punkt.",
+          "lit": "An jenem Abend schrieb Lena in ihr eigenes Heft zehnmal das Zeichen 步, jedes Mal ohne jenen Punkt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was sollte am Mittag mit dem Buch geschehen?",
+          "options": [
+            "Es sollte weggeschickt werden.",
+            "Es sollte neu geschrieben werden.",
+            "Es sollte verkauft werden."
+          ],
+          "answer": 0,
+          "at": "h5-st21-02"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st21-03",
+          "gap": 15,
+          "wrong": [
+            "主题|zhu3 ti2",
+            "形式|xing2 shi4"
+          ]
+        },
+        {
+          "q": "Wie stand es jetzt um den Inhalt des Buches?",
+          "options": [
+            "Er war vollständig und korrigiert.",
+            "Es fehlten noch Seiten.",
+            "Die Übersetzung fehlte."
+          ],
+          "answer": 0,
+          "at": "h5-st21-05"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st21-04",
+          "at": "h5-st21-06",
+          "q": {
+            "id": "h5-st21-q1",
+            "zh": "前一天，丽娜在书里发现了什么？",
+            "words": [
+              "前|qian2",
+              "一|yi1",
+              "天|tian1",
+              "丽娜|li4 na4",
+              "在|zai4",
+              "书|shu1",
+              "里|li3",
+              "发现|fa1 xian4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "qian2/yi4/tian1 , li4 na4/zai4/shu1/li5/fa1 xian4/le5/shen2 me5 ?",
+            "de": "Was hatte Lena am Tag zuvor im Buch gefunden?"
+          },
+          "options": [
+            {
+              "id": "h5-st21-q1a",
+              "zh": "十二个小失误。",
+              "words": [
+                "十|shi2",
+                "二|er4",
+                "个|ge4",
+                "小|xiao3",
+                "失误|shi1 wu4"
+              ],
+              "spoken": "shi2/er4/ge5/xiao3/shi1 wu4 .",
+              "de": "Zwölf kleine Fehler."
+            },
+            {
+              "id": "h5-st21-q1b",
+              "zh": "一封信。",
+              "words": [
+                "一|yi1",
+                "封|feng1",
+                "信|xin4"
+              ],
+              "spoken": "yi4/feng1/xin4 .",
+              "de": "Einen Brief."
+            },
+            {
+              "id": "h5-st21-q1c",
+              "zh": "一张照片。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "照片|zhao4 pian4"
+              ],
+              "spoken": "yi4/zhang1/zhao4 pian4 .",
+              "de": "Ein Foto."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was fiel Lena am Umschlag auf?",
+          "options": [
+            "Ein Zeichen hatte einen Punkt zu viel.",
+            "Der Titel war zu klein.",
+            "Die Farbe war falsch."
+          ],
+          "answer": 0,
+          "at": "h5-st21-10"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st21-12",
+          "at": "h5-st21-13",
+          "q": {
+            "id": "h5-st21-q2",
+            "zh": "江主任和小常为什么没发现这个失误？",
+            "words": [
+              "江|jiang1",
+              "主任|zhu3 ren4",
+              "和|he2",
+              "小|xiao3",
+              "常|chang2",
+              "为什么|wei4 shen2 me5",
+              "没|mei2",
+              "发现|fa1 xian4",
+              "这个|zhe4 ge5",
+              "失误|shi1 wu4"
+            ],
+            "spoken": "jiang1/zhu3 ren4/he2/xiao3/chang2/wei4 shen2 me5/mei2/fa1 xian4/zhe4 ge5/shi1 wu4 ?",
+            "de": "Warum hatten Frau Jiang und Xiao Chang den Fehler nicht bemerkt?"
+          },
+          "options": [
+            {
+              "id": "h5-st21-q2a",
+              "zh": "他们看过封面，可是谁也没注意到。",
+              "words": [
+                "他们|ta1 men5",
+                "看|kan4",
+                "过|guo5",
+                "封面|feng1 mian4",
+                "可是|ke3 shi4",
+                "谁|shei2",
+                "也|ye3",
+                "没|mei2",
+                "注意|zhu4 yi4",
+                "到|dao4"
+              ],
+              "spoken": "ta1 men5/kan4/guo5/feng1 mian4 , ke3 shi4/shei2/ye3/mei2/zhu4 yi4/dao4 .",
+              "de": "Sie hatten den Umschlag gesehen, aber keiner hat es bemerkt."
+            },
+            {
+              "id": "h5-st21-q2b",
+              "zh": "他们从来没看过封面。",
+              "words": [
+                "他们|ta1 men5",
+                "从来|cong2 lai2",
+                "没|mei2",
+                "看|kan4",
+                "过|guo5",
+                "封面|feng1 mian4"
+              ],
+              "spoken": "ta1 men5/cong2 lai2/mei2/kan4/guo5/feng1 mian4 .",
+              "de": "Sie hatten den Umschlag nie gesehen."
+            },
+            {
+              "id": "h5-st21-q2c",
+              "zh": "他们觉得多一点也没关系。",
+              "words": [
+                "他们|ta1 men5",
+                "觉得|jue2 de5",
+                "多|duo1",
+                "一|yi1",
+                "点|dian3",
+                "也|ye3",
+                "没关系|mei2 guan1 xi5"
+              ],
+              "spoken": "ta1 men5/jue2 de5/duo1/yi1/dian2/ye3/mei2 guan1 xi5 .",
+              "de": "Sie fanden einen Punkt mehr nicht schlimm."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum erkannte Lena den Fehler?",
+          "options": [
+            "Sie hatte das Zeichen selbst jahrelang so geschrieben.",
+            "Sie hatte den Umschlag selbst gestaltet.",
+            "Xiao Chang hatte es ihr gesagt."
+          ],
+          "answer": 0,
+          "at": "h5-st21-14"
+        },
+        {
+          "q": "Was tat Xiao Chang?",
+          "options": [
+            "Er gab den Fehler sofort an den Gestalter weiter.",
+            "Er ließ den Umschlag so.",
+            "Er schrieb das Zeichen selbst neu."
+          ],
+          "answer": 0,
+          "at": "h5-st21-16"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st21-16",
+          "at": "h5-st21-18",
+          "q": {
+            "id": "h5-st21-q3",
+            "zh": "以后最后一遍请谁来看？",
+            "words": [
+              "以后|yi3 hou4",
+              "最后|zui4 hou4",
+              "一|yi1",
+              "遍|bian4",
+              "请|qing3",
+              "谁|shei2",
+              "来|lai2",
+              "看|kan4"
+            ],
+            "spoken": "yi3 hou4/zui4 hou4/yi2/bian4/qing3/shei2/lai2/kan4 ?",
+            "de": "Wer soll künftig die letzte Durchsicht machen?"
+          },
+          "options": [
+            {
+              "id": "h5-st21-q3a",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h5-st21-q3b",
+              "zh": "小常。",
+              "words": [
+                "小|xiao3",
+                "常|chang2"
+              ],
+              "spoken": "xiao3/chang2 .",
+              "de": "Xiao Chang."
+            },
+            {
+              "id": "h5-st21-q3c",
+              "zh": "设计封面的同事。",
+              "words": [
+                "设计|she4 ji4",
+                "封面|feng1 mian4",
+                "的|de5",
+                "同事|tong2 shi4"
+              ],
+              "spoken": "she4 ji4/feng1 mian4/de5/tong2 shi4 .",
+              "de": "Der Kollege, der den Umschlag gestaltet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was machte Lena am Abend?",
+          "options": [
+            "Sie schrieb 步 zehnmal ins Heft.",
+            "Sie las das ganze Buch noch einmal.",
+            "Sie rief Frau Jiang an."
+          ],
+          "answer": 0,
+          "at": "h5-st21-18"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
