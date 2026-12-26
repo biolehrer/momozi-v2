@@ -850,11 +850,9 @@
 
   let shelf = $state(false)
   /**
-   * Entwurf Gliederung „Alle Rollen“ in Stufen mit Teilen: 'abschnitte' zeigt beide Teile untereinander mit Überschrift,
-   * 'umschalter' nur einen Teil, oben umschaltbar (wie zwei Stufen)
+   * im Fenster „Alle Rollen“ gezeigter Teil einer Stufe mit Teilen (ab HSK 5): Wie zwei eng gekoppelte Stufen steht
+   * immer nur ein Teil da, oben umschaltbar; beim Öffnen der Teil der Rolle im Kopf
    */
-  const SHELF_STYLE = (import.meta.env.VITE_SHELF ?? 'abschnitte') as 'abschnitte' | 'umschalter'
-  /** im Fenster „Alle Rollen“ gezeigter Teil (Umschalter): beim Öffnen der der Rolle im Kopf */
   let shelfTeil = $state<1 | 2>(1)
   function openShelf() {
     shelfTeil = headPart?.teil ?? 1
@@ -1678,7 +1676,7 @@
   <Popup title="Alle Rollen" sheet wide onclose={() => (shelf = false)}>
     {@const teile = shownParts.filter((g) => g.teil)}
     {@const fertig = (us: PathUnitSteps[]) => us.filter((u) => sealed.has(u.id)).length}
-    {#if teile.length && SHELF_STYLE === 'umschalter'}
+    {#if teile.length}
       {@const g = teile.find((x) => x.teil === shelfTeil) ?? teile[0]}
       <div class="segmented part-switch" role="group" {@attach glide} aria-label="Teil von HSK {shown}">
         {#each teile as x (x.teil)}
@@ -1691,17 +1689,6 @@
       <div class="rlist">
         {#each g.units as u (u.id)}{@render rollRow(u)}{/each}
       </div>
-    {:else if teile.length}
-      <p class="muted small shelf-sub">HSK {shown} · {fertig(shownUnits)} von {shownUnits.length} fertig</p>
-      {#each teile as g (g.teil)}
-        <div class="part-head">
-          <h3>Teil {g.teil}<span class="muted small">Rollen {g.units[0].number}–{g.units[g.units.length - 1].number}</span></h3>
-          <span class="muted small">{fertig(g.units)} von {g.units.length} fertig</span>
-        </div>
-        <div class="rlist">
-          {#each g.units as u (u.id)}{@render rollRow(u)}{/each}
-        </div>
-      {/each}
     {:else}
       <p class="muted small shelf-sub">HSK {shown} · {fertig(shownUnits)} von {shownUnits.length} fertig</p>
       <div class="rlist">
@@ -3412,33 +3399,6 @@
   .shelf-sub {
     margin: -4px 0 12px;
     font-weight: 600;
-  }
-  /* Stufe mit Teilen (ab HSK 5): Überschrift je Teil über seinen Rollen */
-  .part-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 10px;
-    margin: 6px 2px 8px;
-    padding-top: 12px;
-    border-top: var(--hair) solid var(--line);
-  }
-  .part-head:first-of-type {
-    border-top: none;
-    padding-top: 0;
-  }
-  .part-head h3 {
-    margin: 0;
-    font-size: 1.0625rem;
-    display: flex;
-    align-items: baseline;
-    gap: 8px;
-  }
-  .part-head h3 .muted {
-    font-weight: 600;
-  }
-  .rlist + .part-head {
-    margin-top: 16px;
   }
   /* Umschalter Teil 1 / Teil 2 */
   .part-switch {

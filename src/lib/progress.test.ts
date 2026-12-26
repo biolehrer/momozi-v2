@@ -101,6 +101,22 @@ describe('XP und Stufen', () => {
     expect(levelSummaries(p, new Map([half]), [1])[0]).toEqual({ level: 1, lessons: 2, done: 0, xp: 20, maxXp: 50, parts: [] })
     expect(levelSummaries(p, new Map([done('h1-l01')]), [1])[0]).toEqual({ level: 1, lessons: 2, done: 1, xp: 30, maxXp: 50, parts: [] })
   })
+  it('Stufe mit Teilen: Stand auch je Teil', () => {
+    const parted: LessonFile[] = [
+      {
+        level: 5,
+        units: [
+          { id: 'p1', title: 'Eins', teil: 1, lessons: [{ ...(FILES[0].units[0].lessons[0] as Lesson), id: 'm1' }] },
+          { id: 'p2', title: 'Zwei', teil: 2, lessons: [{ ...(FILES[0].units[0].lessons[0] as Lesson), id: 'm2' }] },
+        ],
+      },
+    ]
+    const [s] = levelSummaries(buildPath(parted), new Map([done('m1')]), [5])
+    expect(s.parts).toEqual([
+      { teil: 1, lessons: 1, done: 1, xp: 10, maxXp: 10 },
+      { teil: 2, lessons: 1, done: 0, xp: 0, maxXp: 10 },
+    ])
+  })
   it('aktuelle Stufe', () => {
     expect(currentLevel(path, new Set())).toBe(1)
     expect(currentLevel(path, new Set(['h1-l01', 'h1-l02', 'h1-l03']))).toBe(2)
