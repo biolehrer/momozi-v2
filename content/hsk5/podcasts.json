@@ -7848,6 +7848,954 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc10",
+      "title": "Wer hilft wem?",
+      "scene": "Am Abend im Dorf erzählt Haoran im Podcast, wie er mit dem Großonkel gesät hat.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc10-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天的播客是在爷爷的村子里做的。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "播客|bo1 ke4",
+            "是|shi4",
+            "在|zai4",
+            "爷爷|ye2 ye5",
+            "的|de5",
+            "村|cun1",
+            "子|zi5",
+            "里|li3",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/de5/bo1 ke4/shi4/zai4/ye2 ye5/de5/cun1/zi5/li3/zuo4/de5 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Den Podcast machen wir heute im Dorf meines Opas.",
+          "lit": "Hallo alle, ich bin Xinyi. Der Podcast heute wird im Dorf von Opa gemacht."
+        },
+        {
+          "id": "h5-pc10-02",
+          "who": "haoran",
+          "zh": "我是浩然。这里是山区，晚上特别安静，一点儿声音也没有。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这里|zhe4 li3",
+            "是|shi4",
+            "山区|shan1 qu1",
+            "晚上|wan3 shang5",
+            "特别|te4 bie2",
+            "安静|an1 jing4",
+            "一点儿|yi4 dian3 r5",
+            "声音|sheng1 yin1",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zhe4 li5/shi4/shan1 qu1 , wan3 shang5/te4 bie2/an1 jing4 , yi4 dian3 r5/sheng1 yin1/ye3/mei2 you3 .",
+          "de": "Ich bin Haoran. Wir sind hier in den Bergen, abends ist es ganz still, kein einziges Geräusch.",
+          "lit": "Ich bin Haoran. Hier ist ein Berggebiet, abends ist es besonders ruhig, es gibt kein bisschen Geräusch."
+        },
+        {
+          "id": "h5-pc10-03",
+          "who": "xinyi",
+          "zh": "浩然，你不是说要休息两天吗？今天早上怎么六点就下地了？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "说|shuo1",
+            "要|yao4",
+            "休息|xiu1 xi5",
+            "两|liang3",
+            "天|tian1",
+            "吗|ma5",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "怎么|zen3 me5",
+            "六|liu4",
+            "点|dian3",
+            "就|jiu4",
+            "下|xia4",
+            "地|di4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2 , ni3/bu2/shi4/shuo1/yao4/xiu1 xi5/liang3/tian1/ma5 ? jin1 tian1/zao3 shang5/zen3 me5/liu4/dian3/jiu4/xia4/di4/le5 ?",
+          "de": "Haoran, wolltest du nicht zwei Tage ausruhen? Warum warst du heute schon um sechs auf dem Feld?",
+          "lit": "Haoran, hast du nicht gesagt, du willst zwei Tage ausruhen? Wieso bist du heute Morgen schon um sechs aufs Feld gegangen?"
+        },
+        {
+          "id": "h5-pc10-04",
+          "who": "haoran",
+          "zh": "店里有马师傅，我闲着也是闲着，就跟二爷爷去种玉米了。",
+          "words": [
+            "店|dian4",
+            "里|li3",
+            "有|you3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "我|wo3",
+            "闲|xian2",
+            "着|zhe5",
+            "也|ye3",
+            "是|shi4",
+            "闲|xian2",
+            "着|zhe5",
+            "就|jiu4",
+            "跟|gen1",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "去|qu4",
+            "种|zhong4",
+            "玉米|yu4 mi3",
+            "了|le5"
+          ],
+          "spoken": "dian4/li5/you2/ma3/shi1 fu5 , wo3/xian2/zhe5/ye3/shi4/xian2/zhe5 , jiu4/gen1/er4/ye2 ye5/qu4/zhong4/yu4 mi3/le5 .",
+          "de": "Im Laden ist Meister Ma, ich hatte sowieso nichts zu tun, also bin ich mit dem Großonkel Mais säen gegangen.",
+          "lit": "Im Laden gibt es Meister Ma, ich bin müßig und bleibe müßig, also bin ich mit dem Großonkel Mais pflanzen gegangen."
+        },
+        {
+          "id": "h5-pc10-05",
+          "who": "xinyi",
+          "zh": "你以前种过地吗？",
+          "words": [
+            "你|ni3",
+            "以前|yi3 qian2",
+            "种|zhong4",
+            "过|guo5",
+            "地|di4",
+            "吗|ma5"
+          ],
+          "spoken": "ni2/yi3 qian2/zhong4/guo5/di4/ma5 ?",
+          "de": "Hattest du vorher schon einmal ein Feld bestellt?",
+          "lit": "Hast du früher schon Land bepflanzt?"
+        },
+        {
+          "id": "h5-pc10-06",
+          "who": "haoran",
+          "zh": "没有。我是在城市长大的，只在超市里见过玉米。",
+          "words": [
+            "没有|mei2 you3",
+            "我|wo3",
+            "是|shi4",
+            "在|zai4",
+            "城市|cheng2 shi4",
+            "长|zhang3",
+            "大|da4",
+            "的|de5",
+            "只|zhi3",
+            "在|zai4",
+            "超市|chao1 shi4",
+            "里|li3",
+            "见|jian4",
+            "过|guo5",
+            "玉米|yu4 mi3"
+          ],
+          "spoken": "mei2 you3 . wo3/shi4/zai4/cheng2 shi4/zhang3/da4/de5 , zhi3/zai4/chao1 shi4/li5/jian4/guo5/yu4 mi3 .",
+          "de": "Nein. Ich bin in der Stadt aufgewachsen und kannte Mais nur aus dem Supermarkt.",
+          "lit": "Nein. Ich bin in der Stadt groß geworden und habe Mais nur im Supermarkt gesehen."
+        },
+        {
+          "id": "h5-pc10-07",
+          "who": "xinyi",
+          "zh": "那你今天都做了什么？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "都|dou1",
+            "做|zuo4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/ni3/jin1 tian1/dou1/zuo4/le5/shen2 me5 ?",
+          "de": "Und was hast du heute alles gemacht?",
+          "lit": "Was hast du dann heute alles gemacht?"
+        },
+        {
+          "id": "h5-pc10-08",
+          "who": "haoran",
+          "zh": "二爷爷告诉我，种子不能放得太深，一个地方放三个。",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "种子|zhong3 zi5",
+            "不|bu4",
+            "能|neng2",
+            "放|fang4",
+            "得|de5",
+            "太|tai4",
+            "深|shen1",
+            "一|yi1",
+            "个|ge4",
+            "地方|di4 fang5",
+            "放|fang4",
+            "三|san1",
+            "个|ge4"
+          ],
+          "spoken": "er4/ye2 ye5/gao4 su5/wo3 , zhong3 zi5/bu4/neng2/fang4/de5/tai4/shen1 , yi2/ge5/di4 fang5/fang4/san1/ge5 .",
+          "de": "Der Großonkel hat mir erklärt, dass die Samen nicht zu tief dürfen und an jede Stelle drei kommen.",
+          "lit": "Der Großonkel hat mir gesagt, die Samen darf man nicht zu tief legen, an einen Ort legt man drei."
+        },
+        {
+          "id": "h5-pc10-09",
+          "who": "xinyi",
+          "zh": "放完种子呢？",
+          "words": [
+            "放|fang4",
+            "完|wan2",
+            "种子|zhong3 zi5",
+            "呢|ne5"
+          ],
+          "spoken": "fang4/wan2/zhong3 zi5/ne5 ?",
+          "de": "Und nach den Samen?",
+          "lit": "Und wenn die Samen gelegt sind?"
+        },
+        {
+          "id": "h5-pc10-10",
+          "who": "haoran",
+          "zh": "还要给地浇水。我提着两桶水，走了不知道多少次。",
+          "words": [
+            "还|hai2",
+            "要|yao4",
+            "给|gei3",
+            "地|di4",
+            "浇|jiao1",
+            "水|shui3",
+            "我|wo3",
+            "提|ti2",
+            "着|zhe5",
+            "两|liang3",
+            "桶|tong3",
+            "水|shui3",
+            "走|zou3",
+            "了|le5",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "多少|duo1 shao5",
+            "次|ci4"
+          ],
+          "spoken": "hai2/yao4/gei3/di4/jiao1/shui3 . wo3/ti2/zhe5/liang2/tong2/shui3 , zou3/le5/bu4/zhi1 dao4/duo1 shao5/ci4 .",
+          "de": "Dann muss man noch das Feld gießen. Ich bin mit zwei Eimern Wasser wer weiß wie oft hin und her gelaufen.",
+          "lit": "Man muss noch dem Feld Wasser geben. Ich habe zwei Eimer Wasser getragen und bin, ich weiß nicht wie viele Male, gegangen."
+        },
+        {
+          "id": "h5-pc10-11",
+          "who": "xinyi",
+          "zh": "累不累？",
+          "words": [
+            "累|lei4",
+            "不|bu4",
+            "累|lei4"
+          ],
+          "spoken": "lei4/bu5/lei4 ?",
+          "de": "War es anstrengend?",
+          "lit": "Müde oder nicht müde?"
+        },
+        {
+          "id": "h5-pc10-12",
+          "who": "haoran",
+          "zh": "累死了！可是劳动以后，我觉得特别舒服，比在店里算钱轻松多了。",
+          "words": [
+            "累|lei4",
+            "死|si3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "劳动|lao2 dong4",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "特别|te4 bie2",
+            "舒服|shu1 fu5",
+            "比|bi3",
+            "在|zai4",
+            "店|dian4",
+            "里|li3",
+            "算|suan4",
+            "钱|qian2",
+            "轻松|qing1 song1",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "lei4/si3/le5 ! ke3 shi4/lao2 dong4/yi3 hou4 , wo3/jue2 de5/te4 bie2/shu1 fu5 , bi3/zai4/dian4/li5/suan4/qian2/qing1 song1/duo1/le5 .",
+          "de": "Total! Aber nach der Arbeit habe ich mich richtig gut gefühlt, viel entspannter als beim Geldzählen im Laden.",
+          "lit": "Todmüde! Aber nach der Arbeit fühle ich mich besonders wohl, viel lockerer als im Laden Geld rechnen."
+        },
+        {
+          "id": "h5-pc10-13",
+          "who": "xinyi",
+          "zh": "二爷爷说你种得怎么样？",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "你|ni3",
+            "种|zhong4",
+            "得|de5",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "er4/ye2 ye5/shuo1/ni3/zhong4/de5/zen3 me5 yang4 ?",
+          "de": "Und was hat der Großonkel gesagt, wie du gesät hast?",
+          "lit": "Wie sagt der Großonkel, hast du gepflanzt?"
+        },
+        {
+          "id": "h5-pc10-14",
+          "who": "haoran",
+          "zh": "他说我种得不错，比他想的快多了。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "种|zhong4",
+            "得|de5",
+            "不错|bu2 cuo4",
+            "比|bi3",
+            "他|ta1",
+            "想|xiang3",
+            "的|de5",
+            "快|kuai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1/wo3/zhong4/de5/bu2 cuo4 , bi3/ta1/xiang3/de5/kuai4/duo1/le5 .",
+          "de": "Er meinte, ich hätte es nicht schlecht gemacht und sei viel schneller, als er gedacht hätte.",
+          "lit": "Er sagt, ich habe nicht schlecht gepflanzt, viel schneller als er dachte."
+        },
+        {
+          "id": "h5-pc10-15",
+          "who": "xinyi",
+          "zh": "真的吗？可是我下午看见了一件事。",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "下午|xia4 wu3",
+            "看见|kan4 jian4",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "zhen1/de5/ma5 ? ke3 shi4/wo3/xia4 wu3/kan4 jian4/le5/yi2/jian4/shi4 .",
+          "de": "Wirklich? Ich habe aber am Nachmittag etwas gesehen.",
+          "lit": "Wirklich? Aber ich habe am Nachmittag eine Sache gesehen."
+        },
+        {
+          "id": "h5-pc10-16",
+          "who": "haoran",
+          "zh": "什么事？",
+          "words": [
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "shen2 me5/shi4 ?",
+          "de": "Was denn?",
+          "lit": "Was für eine Sache?"
+        },
+        {
+          "id": "h5-pc10-17",
+          "who": "xinyi",
+          "zh": "你去给马师傅打电话的时候，二爷爷一个人回到地里，把你种的地方都重新种了一遍。",
+          "words": [
+            "你|ni3",
+            "去|qu4",
+            "给|gei3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "打电话|da3 dian4 hua4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "回|hui2",
+            "到|dao4",
+            "地|di4",
+            "里|li3",
+            "把|ba3",
+            "你|ni3",
+            "种|zhong4",
+            "的|de5",
+            "地方|di4 fang5",
+            "都|dou1",
+            "重新|chong2 xin1",
+            "种|zhong4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "ni3/qu4/gei2/ma3/shi1 fu5/da3 dian4 hua4/de5/shi2 hou5 , er4/ye2 ye5/yi2/ge5/ren2/hui2/dao4/di4/li3 , ba2/ni3/zhong4/de5/di4 fang5/dou1/chong2 xin1/zhong4/le5/yi2/bian4 .",
+          "de": "Als du Meister Ma anrufen gegangen bist, ist der Großonkel allein zurück aufs Feld und hat alle deine Stellen noch einmal gesät.",
+          "lit": "Als du Meister Ma anrufen gegangen bist, ist der Großonkel allein ins Feld zurückgekehrt und hat die Orte, die du gepflanzt hast, alle noch einmal neu gepflanzt."
+        },
+        {
+          "id": "h5-pc10-18",
+          "who": "haoran",
+          "zh": "什么？为什么？",
+          "words": [
+            "什么|shen2 me5",
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "shen2 me5 ? wei4 shen2 me5 ?",
+          "de": "Was? Warum?"
+        },
+        {
+          "id": "h5-pc10-19",
+          "who": "xinyi",
+          "zh": "他说你的种子放得太深了，有的地方放了五六个，有的一个也没有。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "你|ni3",
+            "的|de5",
+            "种子|zhong3 zi5",
+            "放|fang4",
+            "得|de5",
+            "太|tai4",
+            "深|shen1",
+            "了|le5",
+            "有的|you3 de5",
+            "地方|di4 fang5",
+            "放|fang4",
+            "了|le5",
+            "五|wu3",
+            "六|liu4",
+            "个|ge4",
+            "有的|you3 de5",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "ta1/shuo1/ni3/de5/zhong3 zi5/fang4/de5/tai4/shen1/le5 , you3 de5/di4 fang5/fang4/le5/wu3/liu4/ge5 , you3 de5/yi2/ge5/ye3/mei2 you3 .",
+          "de": "Er sagte, deine Samen lägen zu tief, an manchen Stellen waren fünf, sechs, an anderen kein einziger.",
+          "lit": "Er sagt, deine Samen sind zu tief gelegt, an manchen Orten hast du fünf, sechs gelegt, an manchen gibt es keinen einzigen."
+        },
+        {
+          "id": "h5-pc10-20",
+          "who": "haoran",
+          "zh": "那他为什么跟我说不错？",
+          "words": [
+            "那|na4",
+            "他|ta1",
+            "为什么|wei4 shen2 me5",
+            "跟|gen1",
+            "我|wo3",
+            "说|shuo1",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "na4/ta1/wei4 shen2 me5/gen1/wo3/shuo1/bu2 cuo4 ?",
+          "de": "Warum hat er mir dann gesagt, es sei nicht schlecht?",
+          "lit": "Warum sagt er dann zu mir, nicht schlecht?"
+        },
+        {
+          "id": "h5-pc10-21",
+          "who": "xinyi",
+          "zh": "二爷爷说，城市来的客人愿意下地，就已经很好了。",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "城市|cheng2 shi4",
+            "来|lai2",
+            "的|de5",
+            "客人|ke4 ren2",
+            "愿意|yuan4 yi4",
+            "下|xia4",
+            "地|di4",
+            "就|jiu4",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "er4/ye2 ye5/shuo1 , cheng2 shi4/lai2/de5/ke4 ren2/yuan4 yi4/xia4/di4 , jiu4/yi3 jing1/hen2/hao3/le5 .",
+          "de": "Der Großonkel meint, wenn Gäste aus der Stadt überhaupt aufs Feld gehen wollen, ist das schon viel.",
+          "lit": "Der Großonkel sagt, dass Gäste, die aus der Stadt kommen, bereit sind, aufs Feld zu gehen, ist schon sehr gut."
+        },
+        {
+          "id": "h5-pc10-22",
+          "who": "haoran",
+          "zh": "原来是这样……我还以为自己已经是农民了。",
+          "words": [
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "自己|zi4 ji3",
+            "已经|yi3 jing1",
+            "是|shi4",
+            "农民|nong2 min2",
+            "了|le5"
+          ],
+          "spoken": "yuan2 lai2/shi4/zhe4 yang4/wo3/hai2/yi3 wei2/zi4 ji2/yi3 jing1/shi4/nong2 min2/le5 .",
+          "de": "Ach so ist das … Und ich dachte schon, ich wäre ein Bauer.",
+          "lit": "Ursprünglich ist es so … Ich dachte noch, ich bin schon ein Bauer."
+        },
+        {
+          "id": "h5-pc10-23",
+          "who": "xinyi",
+          "zh": "不过丽娜种的土豆，二爷爷一个也没有动。",
+          "words": [
+            "不过|bu2 guo4",
+            "丽娜|li4 na4",
+            "种|zhong4",
+            "的|de5",
+            "土豆|tu3 dou4",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "动|dong4"
+          ],
+          "spoken": "bu2 guo4/li4 na4/zhong4/de5/tu3 dou4 , er4/ye2 ye5/yi2/ge5/ye3/mei2 you3/dong4 .",
+          "de": "Lenas Kartoffeln aber hat der Großonkel keine einzige angerührt.",
+          "lit": "Aber die Kartoffeln, die Lena gepflanzt hat, hat der Großonkel keine einzige bewegt."
+        },
+        {
+          "id": "h5-pc10-24",
+          "who": "haoran",
+          "zh": "丽娜做什么都认真。她还说，以后想写一篇关于中国农业的文章。",
+          "words": [
+            "丽娜|li4 na4",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "认真|ren4 zhen1",
+            "她|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "以后|yi3 hou4",
+            "想|xiang3",
+            "写|xie3",
+            "一|yi1",
+            "篇|pian1",
+            "关于|guan1 yu2",
+            "中国|zhong1 guo2",
+            "农业|nong2 ye4",
+            "的|de5",
+            "文章|wen2 zhang1"
+          ],
+          "spoken": "li4 na4/zuo4/shen2 me5/dou1/ren4 zhen1 . ta1/hai2/shuo1 , yi3 hou4/xiang2/xie3/yi4/pian1/guan1 yu2/zhong1 guo2/nong2 ye4/de5/wen2 zhang1 .",
+          "de": "Lena macht alles gründlich. Sie hat auch gesagt, sie wolle später einen Artikel über die Landwirtschaft in China schreiben.",
+          "lit": "Lena macht alles ernsthaft. Sie hat noch gesagt, sie will später einen Artikel über Chinas Landwirtschaft schreiben."
+        },
+        {
+          "id": "h5-pc10-25",
+          "who": "xinyi",
+          "zh": "爷爷说，以前村里的人都是农民，一年的粮食都是自己种的。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "以前|yi3 qian2",
+            "村|cun1",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "是|shi4",
+            "农民|nong2 min2",
+            "一|yi1",
+            "年|nian2",
+            "的|de5",
+            "粮食|liang2 shi5",
+            "都|dou1",
+            "是|shi4",
+            "自己|zi4 ji3",
+            "种|zhong4",
+            "的|de5"
+          ],
+          "spoken": "ye2 ye5/shuo1 , yi3 qian2/cun1/li5/de5/ren2/dou1/shi4/nong2 min2 , yi4/nian2/de5/liang2 shi5/dou1/shi4/zi4 ji3/zhong4/de5 .",
+          "de": "Opa sagt, früher waren im Dorf alle Bauern, und das Getreide fürs ganze Jahr haben sie selbst angebaut.",
+          "lit": "Opa sagt, früher waren die Menschen im Dorf alle Bauern, das Getreide eines Jahres haben sie alles selbst gepflanzt."
+        },
+        {
+          "id": "h5-pc10-26",
+          "who": "haoran",
+          "zh": "现在年轻人都去城市了，地里只剩下二爷爷他们这些老人。",
+          "words": [
+            "现在|xian4 zai4",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "都|dou1",
+            "去|qu4",
+            "城市|cheng2 shi4",
+            "了|le5",
+            "地|di4",
+            "里|li3",
+            "只|zhi3",
+            "剩|sheng4",
+            "下|xia4",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "他们|ta1 men5",
+            "这些|zhe4 xie1",
+            "老人|lao3 ren2"
+          ],
+          "spoken": "xian4 zai4/nian2 qing1/ren2/dou1/qu4/cheng2 shi4/le5 , di4/li2/zhi3/sheng4/xia4/er4/ye2 ye5/ta1 men5/zhe4 xie1/lao3 ren2 .",
+          "de": "Heute sind die jungen Leute alle in der Stadt, auf den Feldern bleiben nur noch die Alten wie der Großonkel.",
+          "lit": "Jetzt sind die jungen Leute alle in die Stadt gegangen, im Feld bleiben nur der Großonkel und diese alten Leute übrig."
+        },
+        {
+          "id": "h5-pc10-27",
+          "who": "xinyi",
+          "zh": "所以明天我们还要去帮二爷爷，这次你得听他的。",
+          "words": [
+            "所以|suo3 yi3",
+            "明天|ming2 tian1",
+            "我们|wo3 men5",
+            "还|hai2",
+            "要|yao4",
+            "去|qu4",
+            "帮|bang1",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "这|zhe4",
+            "次|ci4",
+            "你|ni3",
+            "得|dei3",
+            "听|ting1",
+            "他|ta1",
+            "的|de5"
+          ],
+          "spoken": "suo2 yi3/ming2 tian1/wo3 men5/hai2/yao4/qu4/bang1/er4/ye2 ye5 , zhe4/ci4/ni2/dei3/ting1/ta1/de5 .",
+          "de": "Deshalb helfen wir dem Großonkel morgen wieder, und diesmal hörst du auf ihn.",
+          "lit": "Deshalb gehen wir morgen noch dem Großonkel helfen, dieses Mal musst du auf ihn hören."
+        },
+        {
+          "id": "h5-pc10-28",
+          "who": "haoran",
+          "zh": "好，明天他说什么，我就做什么。",
+          "words": [
+            "好|hao3",
+            "明天|ming2 tian1",
+            "他|ta1",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "我|wo3",
+            "就|jiu4",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao3 , ming2 tian1/ta1/shuo1/shen2 me5 , wo3/jiu4/zuo4/shen2 me5 .",
+          "de": "Gut, morgen mache ich genau das, was er sagt.",
+          "lit": "Gut, morgen sagt er was, mache ich was."
+        },
+        {
+          "id": "h5-pc10-29",
+          "who": "xinyi",
+          "zh": "今天就到这里。下次见！",
+          "words": [
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "jin1 tian1/jiu4/dao4/zhe4 li5 . xia4/ci4/jian4 !",
+          "de": "Das war es für heute. Bis zum nächsten Mal!",
+          "lit": "Heute kommen wir bis hier. Nächstes Mal sehen wir uns!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo machen die beiden heute den Podcast?",
+          "options": [
+            "im Dorf von Xinyis Opa",
+            "im Laden in Peking",
+            "im Zug"
+          ],
+          "answer": 0,
+          "at": "h5-pc10-01"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc10-03",
+          "at": "h5-pc10-04",
+          "q": {
+            "id": "h5-pc10-q1",
+            "zh": "浩然为什么去种玉米？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "去|qu4",
+              "种|zhong4",
+              "玉米|yu4 mi3"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/qu4/zhong4/yu4 mi3 ?",
+            "de": "Warum ist Haoran Mais säen gegangen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc10-q1a",
+              "zh": "店里有马师傅，他闲着也是闲着。",
+              "words": [
+                "店|dian4",
+                "里|li3",
+                "有|you3",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "他|ta1",
+                "闲|xian2",
+                "着|zhe5",
+                "也|ye3",
+                "是|shi4",
+                "闲|xian2",
+                "着|zhe5"
+              ],
+              "spoken": "dian4/li5/you2/ma3/shi1 fu5 , ta1/xian2/zhe5/ye3/shi4/xian2/zhe5 .",
+              "de": "Im Laden ist Meister Ma, er hatte sowieso nichts zu tun."
+            },
+            {
+              "id": "h5-pc10-q1b",
+              "zh": "二爷爷让他去的。",
+              "words": [
+                "二|er4",
+                "爷爷|ye2 ye5",
+                "让|rang4",
+                "他|ta1",
+                "去|qu4",
+                "的|de5"
+              ],
+              "spoken": "er4/ye2 ye5/rang4/ta1/qu4/de5 .",
+              "de": "Der Großonkel hat ihn geschickt."
+            },
+            {
+              "id": "h5-pc10-q1c",
+              "zh": "他想当农民。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "当|dang1",
+                "农民|nong2 min2"
+              ],
+              "spoken": "ta1/xiang3/dang1/nong2 min2 .",
+              "de": "Er will Bauer werden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woher kannte Haoran Mais bisher?",
+          "options": [
+            "nur aus dem Supermarkt",
+            "vom Feld seiner Eltern",
+            "aus seinem Laden"
+          ],
+          "answer": 0,
+          "at": "h5-pc10-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc10-10",
+          "gap": 4,
+          "wrong": [
+            "卖|mai4",
+            "喝|he1"
+          ]
+        },
+        {
+          "q": "Was sagt der Großonkel Haoran über seine Arbeit?",
+          "options": [
+            "Es war nicht schlecht und schneller als gedacht.",
+            "Er war viel zu langsam.",
+            "Er soll lieber im Laden bleiben."
+          ],
+          "answer": 0,
+          "at": "h5-pc10-14"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc10-17"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc10-15",
+          "at": "h5-pc10-17",
+          "q": {
+            "id": "h5-pc10-q2",
+            "zh": "二爷爷下午做了什么？",
+            "words": [
+              "二|er4",
+              "爷爷|ye2 ye5",
+              "下午|xia4 wu3",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "er4/ye2 ye5/xia4 wu3/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat der Großonkel am Nachmittag gemacht?"
+          },
+          "options": [
+            {
+              "id": "h5-pc10-q2a",
+              "zh": "他把浩然种的地方重新种了一遍。",
+              "words": [
+                "他|ta1",
+                "把|ba3",
+                "浩然|hao4 ran2",
+                "种|zhong4",
+                "的|de5",
+                "地方|di4 fang5",
+                "重新|chong2 xin1",
+                "种|zhong4",
+                "了|le5",
+                "一|yi1",
+                "遍|bian4"
+              ],
+              "spoken": "ta1/ba3/hao4 ran2/zhong4/de5/di4 fang5/chong2 xin1/zhong4/le5/yi2/bian4 .",
+              "de": "Er hat Haorans Stellen noch einmal gesät."
+            },
+            {
+              "id": "h5-pc10-q2b",
+              "zh": "他给马师傅打了电话。",
+              "words": [
+                "他|ta1",
+                "给|gei3",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "打|da3",
+                "了|le5",
+                "电话|dian4 hua4"
+              ],
+              "spoken": "ta1/gei2/ma3/shi1 fu5/da3/le5/dian4 hua4 .",
+              "de": "Er hat Meister Ma angerufen."
+            },
+            {
+              "id": "h5-pc10-q2c",
+              "zh": "他在家休息。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "家|jia1",
+                "休息|xiu1 xi5"
+              ],
+              "spoken": "ta1/zai4/jia1/xiu1 xi5 .",
+              "de": "Er hat sich zu Hause ausgeruht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was war an Haorans Arbeit falsch?",
+          "options": [
+            "Die Samen lagen zu tief, mal waren es zu viele, mal keiner.",
+            "Er hat Kartoffeln statt Mais gesät.",
+            "Er hat zu viel gegossen."
+          ],
+          "answer": 0,
+          "at": "h5-pc10-19"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc10-23",
+          "q": {
+            "id": "h5-pc10-q3",
+            "zh": "二爷爷没有动谁种的土豆？",
+            "words": [
+              "二|er4",
+              "爷爷|ye2 ye5",
+              "没有|mei2 you3",
+              "动|dong4",
+              "谁|shei2",
+              "种|zhong4",
+              "的|de5",
+              "土豆|tu3 dou4"
+            ],
+            "spoken": "er4/ye2 ye5/mei2 you3/dong4/shei2/zhong4/de5/tu3 dou4 ?",
+            "de": "Wessen Kartoffeln hat der Großonkel nicht angerührt?"
+          },
+          "options": [
+            {
+              "id": "h5-pc10-q3a",
+              "zh": "丽娜的。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5"
+              ],
+              "spoken": "li4 na4/de5 .",
+              "de": "Lenas."
+            },
+            {
+              "id": "h5-pc10-q3b",
+              "zh": "浩然的。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5"
+              ],
+              "spoken": "hao4 ran2/de5 .",
+              "de": "Haorans."
+            },
+            {
+              "id": "h5-pc10-q3c",
+              "zh": "欣怡的。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "的|de5"
+              ],
+              "spoken": "xin1 yi2/de5 .",
+              "de": "Xinyis."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Worüber möchte Lena später schreiben?",
+          "options": [
+            "über die Landwirtschaft in China",
+            "über Peking",
+            "über ihren Großonkel"
+          ],
+          "answer": 0,
+          "at": "h5-pc10-24"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc10-02",
+            "h5-pc10-12",
+            "h5-pc10-21",
+            "h5-pc10-26"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

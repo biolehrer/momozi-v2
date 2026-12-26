@@ -445,6 +445,34 @@
         "工厂|gong1 chang3",
         "参加|can1 jia1"
       ]
+    },
+    "山区|shan1 qu1": {
+      "wrong": [
+        "小区|xiao3 qu1",
+        "景区|jing3 qu1",
+        "山|shan1"
+      ]
+    },
+    "农业|nong2 ye4": {
+      "wrong": [
+        "农村|nong2 cun1",
+        "专业|zhuan1 ye4",
+        "毕业|bi4 ye4"
+      ]
+    },
+    "土豆|tu3 dou4": {
+      "wrong": [
+        "土地|tu3 di4",
+        "豆腐|dou4 fu5",
+        "土|tu3"
+      ]
+    },
+    "预报|yu4 bao4": {
+      "wrong": [
+        "预习|yu4 xi2",
+        "报纸|bao4 zhi3",
+        "报名|bao4 ming2"
+      ]
     }
   }
 }
