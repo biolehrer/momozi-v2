@@ -8193,766 +8193,728 @@
       }
     },
     {
-      "id": "h5-st13",
-      "title": "Eine Stunde",
-      "scene": "Bei der Probefahrt vor der Halle kommt ein Kunde einfach nicht zurück.",
+      "id": "h5-st12",
+      "title": "Kein Gericht",
+      "scene": "Die Versicherung zahlt, und eines Sonntags steht jemand vor der Tür.",
       "speakers": {},
       "lines": [
         {
-          "id": "h5-st13-01",
-          "zh": "下午，大厅外面停着十辆新车，客户们都可以骑一骑。",
+          "id": "h5-st12-01",
+          "zh": "交警的结果出来以后，那个车主一开始觉得不公平，说要去法院。",
           "words": [
-            "下午|xia4 wu3",
-            "大厅|da4 ting1",
-            "外面|wai4 mian4",
-            "停|ting2",
-            "着|zhe5",
-            "十|shi2",
-            "辆|liang4",
-            "新|xin1",
-            "车|che1",
-            "客户|ke4 hu4",
-            "们|men5",
-            "都|dou1",
-            "可以|ke3 yi3",
-            "骑|qi2",
+            "交警|jiao1 jing3",
+            "的|de5",
+            "结果|jie2 guo3",
+            "出来|chu1 lai2",
+            "以后|yi3 hou4",
+            "那个|na4 ge5",
+            "车主|che1 zhu3",
             "一|yi1",
-            "骑|qi2"
-          ],
-          "spoken": "xia4 wu3 , da4 ting1/wai4 mian5/ting2/zhe5/shi2/liang4/xin1/che1 , ke4 hu4/men5/dou1/ke2 yi3/qi2/yi4/qi2 .",
-          "de": "Am Nachmittag stehen vor der Halle zehn neue Räder, und alle Kunden dürfen eine Runde fahren.",
-          "lit": "Am Nachmittag stehen außerhalb der Halle zehn neue Fahrzeuge geparkt, die Kunden können alle ein wenig fahren."
-        },
-        {
-          "id": "h5-st13-02",
-          "zh": "大部分客户在门口骑一会儿，就笑着回来了，有的还说想买。",
-          "words": [
-            "大|da4",
-            "部分|bu4 fen5",
-            "客户|ke4 hu4",
-            "在|zai4",
-            "门口|men2 kou3",
-            "骑|qi2",
-            "一会儿|yi2 hui4 r5",
-            "就|jiu4",
-            "笑|xiao4",
-            "着|zhe5",
-            "回来|hui2 lai2",
-            "了|le5",
-            "有的|you3 de5",
-            "还|hai2",
+            "开始|kai1 shi3",
+            "觉得|jue2 de5",
+            "不|bu4",
+            "公平|gong1 ping2",
             "说|shuo1",
-            "想|xiang3",
-            "买|mai3"
+            "要|yao4",
+            "去|qu4",
+            "法院|fa3 yuan4"
           ],
-          "spoken": "da4/bu4 fen5/ke4 hu4/zai4/men2 kou3/qi2/yi2 hui4 r5 , jiu4/xiao4/zhe5/hui2 lai5/le5 , you3 de5/hai2/shuo1/xiang2/mai3 .",
-          "de": "Die meisten Kunden fahren ein Weilchen vor dem Eingang herum und kommen lächelnd zurück, manche wollen gleich kaufen.",
-          "lit": "Der größte Teil der Kunden fährt einen Moment am Eingang und kommt dann lächelnd zurück, manche sagen sogar, sie wollen kaufen."
+          "spoken": "jiao1 jing3/de5/jie2 guo3/chu1 lai5/yi3 hou4 , na4 ge5/che1 zhu3/yi4/kai1 shi3/jue2 de5/bu4/gong1 ping2 , shuo1/yao4/qu4/fa3 yuan4 .",
+          "de": "Als das Ergebnis der Verkehrspolizei vorlag, fand der Halter es zuerst ungerecht und wollte vor Gericht gehen.",
+          "lit": "Nachdem das Ergebnis der Verkehrspolizei herausgekommen war, fand jener Besitzer es anfangs nicht gerecht und sagte, er wolle zum Gericht gehen."
         },
         {
-          "id": "h5-st13-03",
-          "zh": "那位慕尼黑的客户却不一样。丽娜用手机帮他打开了锁，他骑上车就出了门。",
+          "id": "h5-st12-02",
+          "zh": "浩然的爸爸一听到“法院”两个字，就紧张得好几天都没睡好。",
           "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "一|yi1",
+            "听|ting1",
+            "到|dao4",
+            "法院|fa3 yuan4",
+            "两|liang3",
+            "个|ge4",
+            "字|zi4",
+            "就|jiu4",
+            "紧张|jin3 zhang1",
+            "得|de5",
+            "好|hao3",
+            "几|ji3",
+            "天|tian1",
+            "都|dou1",
+            "没|mei2",
+            "睡|shui4",
+            "好|hao3"
+          ],
+          "spoken": "hao4 ran2/de5/ba4 ba5/yi4/ting1/dao4/fa3 yuan4/liang3/ge5/zi4 , jiu4/jin3 zhang1/de5/hao2/ji3/tian1/dou1/mei2/shui4/hao3 .",
+          "de": "Schon beim Wort „Gericht“ wurde Haorans Vater so nervös, dass er tagelang schlecht schlief.",
+          "lit": "Kaum hörte Haorans Vater die zwei Zeichen „Gericht“, wurde er so nervös, dass er etliche Tage nicht gut geschlafen hat."
+        },
+        {
+          "id": "h5-st12-03",
+          "zh": "他开了二十多年出租车，从来没去过法院。",
+          "words": [
+            "他|ta1",
+            "开|kai1",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "出租车|chu1 zu1 che1",
+            "从来|cong2 lai2",
+            "没|mei2",
+            "去|qu4",
+            "过|guo5",
+            "法院|fa3 yuan4"
+          ],
+          "spoken": "ta1/kai1/le5/er4/shi2/duo1/nian2/chu1 zu1 che1 , cong2 lai2/mei2/qu4/guo5/fa3 yuan4 .",
+          "de": "In über zwanzig Jahren als Taxifahrer war er noch nie bei Gericht gewesen.",
+          "lit": "Er ist über zwanzig Jahre Taxi gefahren und ist noch nie zum Gericht gegangen."
+        },
+        {
+          "id": "h5-st12-04",
+          "para": true,
+          "zh": "保罗的朋友，就是那位律师，又来了一次。",
+          "words": [
+            "保罗|bao3 luo2",
+            "的|de5",
+            "朋友|peng2 you5",
+            "就是|jiu4 shi4",
             "那|na4",
             "位|wei4",
-            "慕尼黑|mu4 ni2 hei1",
+            "律师|lv4 shi1",
+            "又|you4",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "bao3 luo2/de5/peng2 you5 , jiu4 shi4/na4/wei4/lv4 shi1 , you4/lai2/le5/yi2/ci4 .",
+          "de": "Pauls Freund, der Anwalt, kam noch einmal vorbei.",
+          "lit": "Pauls Freund, eben jener Anwalt, ist noch einmal gekommen."
+        },
+        {
+          "id": "h5-st12-05",
+          "zh": "他把视频、照片和那位行人说的都看了一遍，说事实已经很清楚了。",
+          "words": [
+            "他|ta1",
+            "把|ba3",
+            "视频|shi4 pin2",
+            "照片|zhao4 pian4",
+            "和|he2",
+            "那|na4",
+            "位|wei4",
+            "行人|xing2 ren2",
+            "说|shuo1",
             "的|de5",
-            "客户|ke4 hu4",
-            "却|que4",
-            "不|bu4",
-            "一样|yi2 yang4",
-            "丽娜|li4 na4",
+            "都|dou1",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "说|shuo1",
+            "事实|shi4 shi2",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "清楚|qing1 chu5",
+            "了|le5"
+          ],
+          "spoken": "ta1/ba3/shi4 pin2 , zhao4 pian4/he2/na4/wei4/xing2 ren2/shuo1/de5/dou1/kan4/le5/yi2/bian4 , shuo1/shi4 shi2/yi3 jing1/hen3/qing1 chu5/le5 .",
+          "de": "Er sah sich das Video, die Fotos und die Aussage der Fußgängerin an und sagte, die Sache sei längst klar.",
+          "lit": "Er hat das Video, die Fotos und das, was jene Fußgängerin gesagt hat, alles einmal angeschaut und gesagt, die Tatsachen seien schon sehr klar."
+        },
+        {
+          "id": "h5-st12-06",
+          "zh": "依据法律，对方要承担全部责任，这样的事用不着去法院。",
+          "words": [
+            "依据|yi1 ju4",
+            "法律|fa3 lv4",
+            "对方|dui4 fang1",
+            "要|yao4",
+            "承担|cheng2 dan1",
+            "全部|quan2 bu4",
+            "责任|ze2 ren4",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "事|shi4",
             "用|yong4",
-            "手机|shou3 ji1",
-            "帮|bang1",
-            "他|ta1",
-            "打开|da3 kai1",
+            "不|bu4",
+            "着|zhao2",
+            "去|qu4",
+            "法院|fa3 yuan4"
+          ],
+          "spoken": "yi1 ju4/fa3 lv4 , dui4 fang1/yao4/cheng2 dan1/quan2 bu4/ze2 ren4 , zhe4 yang4/de5/shi4/yong4/bu4/zhao2/qu4/fa3 yuan4 .",
+          "de": "Nach dem Gesetz trage die andere Seite die ganze Verantwortung, dafür müsse niemand vor Gericht.",
+          "lit": "Gemäß dem Gesetz muss die Gegenseite die ganze Verantwortung tragen, bei so einer Sache braucht man nicht zum Gericht zu gehen."
+        },
+        {
+          "id": "h5-st12-07",
+          "zh": "律师还说，主观的想法谁都有，可是视频是客观的。",
+          "words": [
+            "律师|lv4 shi1",
+            "还|hai2",
+            "说|shuo1",
+            "主观|zhu3 guan1",
+            "的|de5",
+            "想法|xiang3 fa3",
+            "谁|shei2",
+            "都|dou1",
+            "有|you3",
+            "可是|ke3 shi4",
+            "视频|shi4 pin2",
+            "是|shi4",
+            "客观|ke4 guan1",
+            "的|de5"
+          ],
+          "spoken": "lv4 shi1/hai2/shuo1 , zhu3 guan1/de5/xiang2 fa3/shei2/dou1/you3 , ke3 shi4/shi4 pin2/shi4/ke4 guan1/de5 .",
+          "de": "Der Anwalt sagte auch, eine eigene Sicht habe jeder, aber das Video sei objektiv.",
+          "lit": "Der Anwalt sagte noch, subjektive Gedanken hat jeder, aber das Video ist objektiv."
+        },
+        {
+          "id": "h5-st12-08",
+          "para": true,
+          "zh": "过了几天，对方的保险公司打来电话，说他们会承担全部费用。",
+          "words": [
+            "过|guo4",
             "了|le5",
-            "锁|suo3",
-            "他|ta1",
-            "骑|qi2",
-            "上|shang4",
+            "几|ji3",
+            "天|tian1",
+            "对方|dui4 fang1",
+            "的|de5",
+            "保险|bao3 xian3",
+            "公司|gong1 si1",
+            "打|da3",
+            "来|lai2",
+            "电话|dian4 hua4",
+            "说|shuo1",
+            "他们|ta1 men5",
+            "会|hui4",
+            "承担|cheng2 dan1",
+            "全部|quan2 bu4",
+            "费用|fei4 yong5"
+          ],
+          "spoken": "guo4/le5/ji3/tian1 , dui4 fang1/de5/bao2 xian3/gong1 si1/da3/lai2/dian4 hua4 , shuo1/ta1 men5/hui4/cheng2 dan1/quan2 bu4/fei4 yong5 .",
+          "de": "Ein paar Tage später rief die Versicherung der anderen Seite an und sagte, sie übernehme alle Kosten.",
+          "lit": "Nachdem ein paar Tage vergangen waren, rief die Versicherungsfirma der Gegenseite an und sagte, sie werde alle Kosten tragen."
+        },
+        {
+          "id": "h5-st12-09",
+          "zh": "修车的钱、医院的钱，还有爸爸三个月不能开车少了的收入，都由保险公司来赔。",
+          "words": [
+            "修|xiu1",
             "车|che1",
-            "就|jiu4",
-            "出|chu1",
+            "的|de5",
+            "钱|qian2",
+            "医院|yi1 yuan4",
+            "的|de5",
+            "钱|qian2",
+            "还|hai2",
+            "有|you3",
+            "爸爸|ba4 ba5",
+            "三|san1",
+            "个|ge4",
+            "月|yue4",
+            "不|bu4",
+            "能|neng2",
+            "开车|kai1 che1",
+            "少|shao3",
             "了|le5",
+            "的|de5",
+            "收入|shou1 ru4",
+            "都|dou1",
+            "由|you2",
+            "保险|bao3 xian3",
+            "公司|gong1 si1",
+            "来|lai2",
+            "赔|pei2"
+          ],
+          "spoken": "xiu1/che1/de5/qian2 , yi1 yuan4/de5/qian2 , hai2/you3/ba4 ba5/san1/ge5/yue4/bu4/neng2/kai1 che1/shao3/le5/de5/shou1 ru4 , dou1/you2/bao2 xian3/gong1 si1/lai2/pei2 .",
+          "de": "Die Reparatur, das Krankenhaus und das Einkommen, das Vater in drei Monaten ohne Taxi fehlt, zahlt alles die Versicherung.",
+          "lit": "Das Geld für die Reparatur, das Geld für das Krankenhaus und noch das Einkommen, das fehlt, weil Vater drei Monate nicht Auto fahren kann, wird alles von der Versicherung entschädigt."
+        },
+        {
+          "id": "h5-st12-10",
+          "zh": "从那天起，那个车主再也不说去法院了。",
+          "words": [
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "起|qi3",
+            "那个|na4 ge5",
+            "车主|che1 zhu3",
+            "再|zai4",
+            "也|ye3",
+            "不|bu4",
+            "说|shuo1",
+            "去|qu4",
+            "法院|fa3 yuan4",
+            "了|le5"
+          ],
+          "spoken": "cong2/na4/tian1/qi3 , na4 ge5/che1 zhu3/zai4/ye3/bu4/shuo1/qu4/fa3 yuan4/le5 .",
+          "de": "Von dem Tag an sprach der Halter nicht mehr vom Gericht.",
+          "lit": "Von jenem Tag an sagte jener Besitzer nie mehr, er gehe zum Gericht."
+        },
+        {
+          "id": "h5-st12-11",
+          "para": true,
+          "zh": "一个星期天的下午，有人来敲门。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "的|de5",
+            "下午|xia4 wu3",
+            "有|you3",
+            "人|ren2",
+            "来|lai2",
+            "敲|qiao1",
             "门|men2"
           ],
-          "spoken": "na4/wei4/mu4 ni2 hei1/de5/ke4 hu4/que4/bu4/yi2 yang4 . li4 na4/yong4/shou3 ji1/bang1/ta1/da3 kai1/le5/suo3 , ta1/qi2/shang4/che1/jiu4/chu1/le5/men2 .",
-          "de": "Der Kunde aus München ist anders. Lena öffnet ihm mit dem Handy das Schloss, er steigt aufs Rad und ist zum Tor hinaus.",
-          "lit": "Jener Kunde aus München ist aber anders. Lena hat ihm mit dem Handy das Schloss geöffnet, er steigt aufs Fahrzeug und geht zur Tür hinaus."
+          "spoken": "yi2/ge5/xing1 qi1 tian1/de5/xia4 wu3 , you3/ren2/lai2/qiao1/men2 .",
+          "de": "An einem Sonntagnachmittag klopfte jemand an die Tür.",
+          "lit": "Am Nachmittag eines Sonntags kam jemand und klopfte an die Tür."
         },
         {
-          "id": "h5-st13-04",
-          "zh": "他没有回来，一直往城里的方向骑去了。",
+          "id": "h5-st12-12",
+          "zh": "浩然开门一看，是那个车主，手里提着很多水果。",
           "words": [
-            "他|ta1",
-            "没有|mei2 you3",
-            "回来|hui2 lai2",
-            "一直|yi4 zhi2",
-            "往|wang3",
-            "城|cheng2",
+            "浩然|hao4 ran2",
+            "开|kai1",
+            "门|men2",
+            "一|yi1",
+            "看|kan4",
+            "是|shi4",
+            "那个|na4 ge5",
+            "车主|che1 zhu3",
+            "手|shou3",
             "里|li3",
-            "的|de5",
-            "方向|fang1 xiang4",
-            "骑|qi2",
-            "去|qu4",
+            "提|ti2",
+            "着|zhe5",
+            "很|hen3",
+            "多|duo1",
+            "水果|shui3 guo3"
+          ],
+          "spoken": "hao4 ran2/kai1/men2/yi2/kan4 , shi4/na4 ge5/che1 zhu3 , shou3/li5/ti2/zhe5/hen3/duo1/shui2 guo3 .",
+          "de": "Haoran machte auf: Es war der Halter, mit einer Menge Obst in den Händen.",
+          "lit": "Haoran öffnete die Tür und sah: Es war jener Besitzer, in der Hand trug er sehr viel Obst."
+        },
+        {
+          "id": "h5-st12-13",
+          "zh": "妈妈一看是他，脸马上就变了。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "一|yi1",
+            "看|kan4",
+            "是|shi4",
+            "他|ta1",
+            "脸|lian3",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "变|bian4",
             "了|le5"
           ],
-          "spoken": "ta1/mei2 you3/hui2 lai5 , yi4 zhi2/wang3/cheng2/li3/de5/fang1 xiang4/qi2/qu4/le5 .",
-          "de": "Er kommt nicht zurück, sondern fährt immer weiter in Richtung Stadt.",
-          "lit": "Er ist nicht zurückgekommen, er ist immer weiter in die Richtung der Stadt gefahren."
+          "spoken": "ma1 ma5/yi2/kan4/shi4/ta1 , lian2/ma3 shang4/jiu4/bian4/le5 .",
+          "de": "Als Mutter sah, wer es war, veränderte sich sofort ihr Gesicht.",
+          "lit": "Mutter sah, dass er es war, und ihr Gesicht veränderte sich sofort."
         },
         {
-          "id": "h5-st13-05",
-          "para": true,
-          "zh": "半个小时过去了，他还没回来。",
+          "id": "h5-st12-14",
+          "zh": "爸爸却让他进来坐，还给他倒了一杯茶。",
           "words": [
-            "半|ban4",
-            "个|ge4",
-            "小时|xiao3 shi2",
-            "过去|guo4 qu4",
-            "了|le5",
+            "爸爸|ba4 ba5",
+            "却|que4",
+            "让|rang4",
             "他|ta1",
+            "进来|jin4 lai2",
+            "坐|zuo4",
             "还|hai2",
-            "没|mei2",
-            "回来|hui2 lai2"
-          ],
-          "spoken": "ban4/ge5/xiao3 shi2/guo4 qu5/le5 , ta1/hai2/mei2/hui2 lai5 .",
-          "de": "Eine halbe Stunde vergeht, und er ist immer noch nicht zurück.",
-          "lit": "Eine halbe Stunde ist vergangen, er ist noch nicht zurückgekommen."
-        },
-        {
-          "id": "h5-st13-06",
-          "zh": "丽娜给他打了两次电话，他都没有接。",
-          "words": [
-            "丽娜|li4 na4",
             "给|gei3",
             "他|ta1",
-            "打|da3",
+            "倒|dao4",
             "了|le5",
-            "两|liang3",
-            "次|ci4",
-            "电话|dian4 hua4",
+            "一|yi1",
+            "杯|bei1",
+            "茶|cha2"
+          ],
+          "spoken": "ba4 ba5/que4/rang4/ta1/jin4 lai5/zuo4 , hai2/gei3/ta1/dao4/le5/yi4/bei1/cha2 .",
+          "de": "Vater aber bat ihn herein und schenkte ihm sogar Tee ein.",
+          "lit": "Vater aber ließ ihn hereinkommen und sitzen und hat ihm noch eine Tasse Tee eingeschenkt."
+        },
+        {
+          "id": "h5-st12-15",
+          "zh": "那个车主低着头说，那天是他太着急了，真对不起。",
+          "words": [
+            "那个|na4 ge5",
+            "车主|che1 zhu3",
+            "低|di1",
+            "着|zhe5",
+            "头|tou2",
+            "说|shuo1",
+            "那|na4",
+            "天|tian1",
+            "是|shi4",
             "他|ta1",
-            "都|dou1",
-            "没有|mei2 you3",
-            "接|jie1"
+            "太|tai4",
+            "着急|zhao2 ji2",
+            "了|le5",
+            "真|zhen1",
+            "对不起|dui4 bu5 qi3"
           ],
-          "spoken": "li4 na4/gei3/ta1/da3/le5/liang3/ci4/dian4 hua4 , ta1/dou1/mei2 you3/jie1 .",
-          "de": "Lena ruft ihn zweimal an, aber er geht nicht ran.",
-          "lit": "Lena hat ihn zweimal angerufen, er hat beide Male nicht abgenommen."
+          "spoken": "na4 ge5/che1 zhu3/di1/zhe5/tou2/shuo1 , na4/tian1/shi4/ta1/tai4/zhao2 ji2/le5 , zhen1/dui4 bu5 qi3 .",
+          "de": "Der Halter senkte den Kopf und sagte, er habe es an dem Tag zu eilig gehabt, es tue ihm wirklich leid.",
+          "lit": "Jener Besitzer sagte mit gesenktem Kopf, an dem Tag sei er zu ungeduldig gewesen, wirklich Entschuldigung."
         },
         {
-          "id": "h5-st13-07",
-          "zh": "老李急得一会儿看看手机，一会儿往路上看。",
+          "id": "h5-st12-16",
+          "zh": "爸爸说，人没事就好，以后开车慢一点儿。",
           "words": [
-            "老|lao3",
-            "李|li3",
-            "急|ji2",
-            "得|de5",
-            "一会儿|yi2 hui4 r5",
-            "看看|kan4 kan5",
-            "手机|shou3 ji1",
-            "一会儿|yi2 hui4 r5",
-            "往|wang3",
-            "路上|lu4 shang5",
-            "看|kan4"
-          ],
-          "spoken": "lao2/li3/ji2/de5/yi2 hui4 r5/kan4 kan5/shou3 ji1 , yi2 hui4 r5/wang3/lu4 shang5/kan4 .",
-          "de": "Lao Li ist so nervös, dass er mal aufs Handy schaut, mal auf die Straße.",
-          "lit": "Lao Li ist so ungeduldig, dass er einen Moment aufs Handy schaut und einen Moment zur Straße hin schaut."
-        },
-        {
-          "id": "h5-st13-08",
-          "zh": "经理也有点儿不放心，问小陈，车是不是被人骑走了。",
-          "words": [
-            "经理|jing1 li3",
-            "也|ye3",
-            "有点儿|you3 dian3 r5",
-            "不|bu4",
-            "放心|fang4 xin1",
-            "问|wen4",
-            "小|xiao3",
-            "陈|chen2",
-            "车|che1",
-            "是|shi4",
-            "不|bu4",
-            "是|shi4",
-            "被|bei4",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
             "人|ren2",
-            "骑|qi2",
-            "走|zou3",
-            "了|le5"
+            "没事|mei2 shi4",
+            "就|jiu4",
+            "好|hao3",
+            "以后|yi3 hou4",
+            "开车|kai1 che1",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5"
           ],
-          "spoken": "jing1 li2/ye2/you2 dian3 r5/bu2/fang4 xin1 , wen4/xiao3/chen2 , che1/shi4/bu5/shi4/bei4/ren2/qi2/zou3/le5 .",
-          "de": "Auch der Chef wird etwas unruhig und fragt Xiao Chen, ob jemand mit dem Rad weg ist.",
-          "lit": "Der Chef ist auch etwas unruhig und fragt Xiao Chen, ob das Fahrzeug von jemandem weggefahren worden ist."
+          "spoken": "ba4 ba5/shuo1 , ren2/mei2 shi4/jiu4/hao3 , yi3 hou4/kai1 che1/man4/yi4 dian3 r5 .",
+          "de": "Vater sagte, Hauptsache, niemandem sei etwas Schlimmeres passiert, und künftig solle er langsamer fahren.",
+          "lit": "Vater sagte, wenn dem Menschen nichts ist, ist es gut, künftig solle er etwas langsamer fahren."
         },
         {
-          "id": "h5-st13-09",
-          "zh": "小陈立刻打开电脑上的系统看了一眼：车好好的，正在城里的一条街上，速度是每小时二十五公里。",
+          "id": "h5-st12-17",
+          "para": true,
+          "zh": "车主走了以后，妈妈问爸爸为什么不骂他。",
           "words": [
-            "小|xiao3",
-            "陈|chen2",
-            "立刻|li4 ke4",
-            "打开|da3 kai1",
-            "电脑|dian4 nao3",
-            "上|shang4",
+            "车主|che1 zhu3",
+            "走|zou3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "妈妈|ma1 ma5",
+            "问|wen4",
+            "爸爸|ba4 ba5",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "骂|ma4",
+            "他|ta1"
+          ],
+          "spoken": "che1 zhu2/zou3/le5/yi3 hou4 , ma1 ma5/wen4/ba4 ba5/wei4 shen2 me5/bu2/ma4/ta1 .",
+          "de": "Als der Mann gegangen war, fragte Mutter, warum Vater ihn nicht beschimpft habe.",
+          "lit": "Nachdem der Besitzer gegangen war, fragte Mutter Vater, warum er ihn nicht beschimpft habe."
+        },
+        {
+          "id": "h5-st12-18",
+          "zh": "爸爸说，事实大家都清楚了，骂也没有用，这是他做人的原则。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "事实|shi4 shi2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "清楚|qing1 chu5",
+            "了|le5",
+            "骂|ma4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "用|yong4",
+            "这|zhe4",
+            "是|shi4",
+            "他|ta1",
+            "做|zuo4",
+            "人|ren2",
             "的|de5",
-            "系统|xi4 tong3",
+            "原则|yuan2 ze2"
+          ],
+          "spoken": "ba4 ba5/shuo1 , shi4 shi2/da4 jia1/dou1/qing1 chu5/le5 , ma4/ye3/mei2 you3/yong4 , zhe4/shi4/ta1/zuo4/ren2/de5/yuan2 ze2 .",
+          "de": "Vater sagte, alle kennten jetzt die Wahrheit, Schimpfen nütze nichts; so halte er es eben im Leben.",
+          "lit": "Vater sagte, die Tatsachen seien allen klar, Schimpfen habe keinen Nutzen, das sei sein Prinzip, wie man als Mensch ist."
+        },
+        {
+          "id": "h5-st12-19",
+          "zh": "然后他看了一眼那些水果，笑着说，这么多，三个月也吃不完。",
+          "words": [
+            "然后|ran2 hou4",
+            "他|ta1",
             "看|kan4",
             "了|le5",
             "一|yi1",
             "眼|yan3",
-            "车|che1",
-            "好好|hao3 hao3",
-            "的|de5",
-            "正在|zheng4 zai4",
-            "城|cheng2",
-            "里|li3",
-            "的|de5",
-            "一|yi1",
-            "条|tiao2",
-            "街|jie1",
-            "上|shang4",
-            "速度|su4 du4",
-            "是|shi4",
-            "每|mei3",
-            "小时|xiao3 shi2",
-            "二|er4",
-            "十|shi2",
-            "五|wu3",
-            "公里|gong1 li3"
-          ],
-          "spoken": "xiao3/chen2/li4 ke4/da3 kai1/dian4 nao3/shang5/de5/xi4 tong3/kan4/le5/yi4/yan3 : che1/hao2 hao3/de5 , zheng4 zai4/cheng2/li3/de5/yi4/tiao2/jie1/shang5 , su4 du4/shi4/mei2/xiao3 shi2/er4/shi2/wu3/gong1 li3 .",
-          "de": "Xiao Chen schaut sofort ins System auf dem Computer: Das Rad ist heil, gerade in einer Straße in der Stadt, mit fünfundzwanzig Kilometern pro Stunde.",
-          "lit": "Xiao Chen öffnet sofort das System auf dem Computer und wirft einen Blick: Das Fahrzeug ist gut, es ist gerade auf einer Straße in der Stadt, die Geschwindigkeit ist fünfundzwanzig Kilometer pro Stunde."
-        },
-        {
-          "id": "h5-st13-10",
-          "zh": "闲着也是闲着，丽娜就去给别的客户翻译了。",
-          "words": [
-            "闲|xian2",
+            "那些|na4 xie1",
+            "水果|shui3 guo3",
+            "笑|xiao4",
             "着|zhe5",
-            "也|ye3",
-            "是|shi4",
-            "闲|xian2",
-            "着|zhe5",
-            "丽娜|li4 na4",
-            "就|jiu4",
-            "去|qu4",
-            "给|gei3",
-            "别的|bie2 de5",
-            "客户|ke4 hu4",
-            "翻译|fan1 yi4",
-            "了|le5"
-          ],
-          "spoken": "xian2/zhe5/ye3/shi4/xian2/zhe5 , li4 na4/jiu4/qu4/gei3/bie2 de5/ke4 hu4/fan1 yi4/le5 .",
-          "de": "Herumstehen bringt ja nichts, also übersetzt Lena inzwischen für andere Kunden.",
-          "lit": "Untätig sein ist auch untätig sein, Lena ist dann zu den anderen Kunden übersetzen gegangen."
-        },
-        {
-          "id": "h5-st13-11",
-          "para": true,
-          "zh": "一个小时以后，那位客户终于骑回来了，头上都是汗，脸上却都是笑。",
-          "words": [
-            "一|yi1",
-            "个|ge4",
-            "小时|xiao3 shi2",
-            "以后|yi3 hou4",
-            "那|na4",
-            "位|wei4",
-            "客户|ke4 hu4",
-            "终于|zhong1 yu2",
-            "骑|qi2",
-            "回来|hui2 lai2",
-            "了|le5",
-            "头|tou2",
-            "上|shang4",
-            "都|dou1",
-            "是|shi4",
-            "汗|han4",
-            "脸|lian3",
-            "上|shang4",
-            "却|que4",
-            "都|dou1",
-            "是|shi4",
-            "笑|xiao4"
-          ],
-          "spoken": "yi2/ge5/xiao3 shi2/yi3 hou4 , na4/wei4/ke4 hu4/zhong1 yu2/qi2/hui2 lai5/le5 , tou2/shang4/dou1/shi4/han4 , lian3/shang4/que4/dou1/shi4/xiao4 .",
-          "de": "Nach einer Stunde kommt der Kunde endlich zurückgefahren, die Stirn voller Schweiß, aber das Gesicht voller Lachen.",
-          "lit": "Nach einer Stunde ist jener Kunde endlich zurückgefahren, auf dem Kopf ist überall Schweiß, im Gesicht aber überall Lachen."
-        },
-        {
-          "id": "h5-st13-12",
-          "zh": "他说，城里的风景太好看了，他骑车看风景忘了时间，电话响了也没听见。",
-          "words": [
-            "他|ta1",
             "说|shuo1",
-            "城|cheng2",
-            "里|li3",
-            "的|de5",
-            "风景|feng1 jing3",
-            "太|tai4",
-            "好看|hao3 kan4",
-            "了|le5",
-            "他|ta1",
-            "骑|qi2",
-            "车|che1",
-            "看|kan4",
-            "风景|feng1 jing3",
-            "忘|wang4",
-            "了|le5",
-            "时间|shi2 jian1",
-            "电话|dian4 hua4",
-            "响|xiang3",
-            "了|le5",
-            "也|ye3",
-            "没|mei2",
-            "听见|ting1 jian4"
-          ],
-          "spoken": "ta1/shuo1 , cheng2/li3/de5/feng1 jing3/tai4/hao3 kan4/le5 , ta1/qi2/che1/kan4/feng1 jing3/wang4/le5/shi2 jian1 , dian4 hua4/xiang3/le5/ye3/mei2/ting1 jian4 .",
-          "de": "Er sagt, die Stadt sei so schön gewesen, er sei herumgefahren, habe geschaut und dabei die Zeit vergessen, und das Telefon habe er gar nicht gehört.",
-          "lit": "Er sagt, die Landschaft in der Stadt ist zu schön, er ist Rad gefahren, hat die Landschaft angeschaut und die Zeit vergessen, als das Telefon klingelte, hat er es auch nicht gehört."
-        },
-        {
-          "id": "h5-st13-13",
-          "zh": "骑了这么久，电池还剩一半的电。",
-          "words": [
-            "骑|qi2",
-            "了|le5",
             "这么|zhe4 me5",
-            "久|jiu3",
-            "电池|dian4 chi2",
-            "还|hai2",
-            "剩|sheng4",
-            "一半|yi2 ban4",
-            "的|de5",
-            "电|dian4"
-          ],
-          "spoken": "qi2/le5/zhe4 me5/jiu3 , dian4 chi2/hai2/sheng4/yi2 ban4/de5/dian4 .",
-          "de": "Nach so langer Fahrt hat der Akku noch die Hälfte seines Stroms.",
-          "lit": "Nachdem er so lange gefahren ist, bleibt im Akku noch die Hälfte des Stroms übrig."
-        },
-        {
-          "id": "h5-st13-14",
-          "zh": "他马上订了五十辆绿色的车，因为游客骑车常常一骑就是一天，这样的电池最实用。",
-          "words": [
-            "他|ta1",
-            "马上|ma3 shang4",
-            "订|ding4",
-            "了|le5",
-            "五|wu3",
-            "十|shi2",
-            "辆|liang4",
-            "绿色|lv4 se4",
-            "的|de5",
-            "车|che1",
-            "因为|yin1 wei4",
-            "游客|you2 ke4",
-            "骑|qi2",
-            "车|che1",
-            "常常|chang2 chang2",
-            "一|yi1",
-            "骑|qi2",
-            "就是|jiu4 shi4",
-            "一|yi1",
-            "天|tian1",
-            "这样|zhe4 yang4",
-            "的|de5",
-            "电池|dian4 chi2",
-            "最|zui4",
-            "实用|shi2 yong4"
-          ],
-          "spoken": "ta1/ma3 shang4/ding4/le5/wu3/shi2/liang4/lv4 se4/de5/che1 , yin1 wei4/you2 ke4/qi2/che1/chang2 chang2/yi4/qi2/jiu4 shi4/yi4/tian1 , zhe4 yang4/de5/dian4 chi2/zui4/shi2 yong4 .",
-          "de": "Er bestellt sofort fünfzig grüne Räder, denn Touristen fahren oft gleich einen ganzen Tag, und für sie ist so ein Akku am praktischsten.",
-          "lit": "Er hat sofort fünfzig grüne Fahrzeuge bestellt, weil Touristen beim Radfahren oft, wenn sie fahren, gleich einen Tag fahren, ein solcher Akku ist am praktischsten."
-        },
-        {
-          "id": "h5-st13-15",
-          "para": true,
-          "zh": "不试不知道。经理说，一次试用比一百张广告还有用。",
-          "words": [
-            "不|bu4",
-            "试|shi4",
-            "不|bu4",
-            "知道|zhi1 dao4",
-            "经理|jing1 li3",
-            "说|shuo1",
-            "一|yi1",
-            "次|ci4",
-            "试用|shi4 yong4",
-            "比|bi3",
-            "一|yi1",
-            "百|bai3",
-            "张|zhang1",
-            "广告|guang3 gao4",
-            "还|hai2",
-            "有用|you3 yong4"
-          ],
-          "spoken": "bu2/shi4/bu4/zhi1 dao4 . jing1 li3/shuo1 , yi2/ci4/shi4 yong4/bi3/yi4/bai3/zhang1/guang3 gao4/hai2/you3 yong4 .",
-          "de": "Probieren geht über Studieren. Der Chef sagt, eine Probefahrt bringe mehr als hundert Prospekte.",
-          "lit": "Wenn man es nicht versucht, weiß man es nicht. Der Chef sagt, einmal ausprobieren ist noch nützlicher als hundert Werbezettel."
-        },
-        {
-          "id": "h5-st13-16",
-          "zh": "晚上，经理请大家吃饭。",
-          "words": [
-            "晚上|wan3 shang5",
-            "经理|jing1 li3",
-            "请|qing3",
-            "大家|da4 jia1",
-            "吃|chi1",
-            "饭|fan4"
-          ],
-          "spoken": "wan3 shang5 , jing1 li2/qing3/da4 jia1/chi1/fan4 .",
-          "de": "Am Abend lädt der Chef alle zum Essen ein.",
-          "lit": "Am Abend lädt der Chef alle zum Essen ein."
-        },
-        {
-          "id": "h5-st13-17",
-          "zh": "小陈这几个星期没日没夜地工作，吃了几口饭就睡着了。",
-          "words": [
-            "小|xiao3",
-            "陈|chen2",
-            "这|zhe4",
-            "几|ji3",
+            "多|duo1",
+            "三|san1",
             "个|ge4",
-            "星期|xing1 qi1",
-            "没|mei2",
-            "日|ri4",
-            "没|mei2",
-            "夜|ye4",
-            "地|de5",
-            "工作|gong1 zuo4",
+            "月|yue4",
+            "也|ye3",
             "吃|chi1",
-            "了|le5",
-            "几|ji3",
-            "口|kou3",
-            "饭|fan4",
-            "就|jiu4",
-            "睡|shui4",
-            "着|zhao2",
-            "了|le5"
+            "不|bu4",
+            "完|wan2"
           ],
-          "spoken": "xiao3/chen2/zhe4/ji3/ge5/xing1 qi1/mei2/ri4/mei2/ye4/de5/gong1 zuo4 , chi1/le5/ji2/kou3/fan4/jiu4/shui4/zhao2/le5 .",
-          "de": "Xiao Chen hat in den letzten Wochen Tag und Nacht gearbeitet und schläft nach ein paar Bissen ein.",
-          "lit": "Xiao Chen hat in diesen Wochen ohne Tag und Nacht gearbeitet, nachdem er ein paar Bissen gegessen hat, ist er eingeschlafen."
-        },
-        {
-          "id": "h5-st13-18",
-          "zh": "第二天早上，又有一位客户打来电话，订了二十辆。",
-          "words": [
-            "第|di4",
-            "二|er4",
-            "天|tian1",
-            "早上|zao3 shang5",
-            "又|you4",
-            "有|you3",
-            "一|yi1",
-            "位|wei4",
-            "客户|ke4 hu4",
-            "打|da3",
-            "来|lai2",
-            "电话|dian4 hua4",
-            "订|ding4",
-            "了|le5",
-            "二|er4",
-            "十|shi2",
-            "辆|liang4"
-          ],
-          "spoken": "di4/er4/tian1/zao3 shang5 , you4/you3/yi2/wei4/ke4 hu4/da3/lai2/dian4 hua4 , ding4/le5/er4/shi2/liang4 .",
-          "de": "Am nächsten Morgen ruft noch ein Kunde an und bestellt zwanzig Räder.",
-          "lit": "Am Morgen des zweiten Tages ruft wieder ein Kunde an und hat zwanzig bestellt."
-        },
-        {
-          "id": "h5-st13-19",
-          "zh": "老李拿着电话，高兴得跳了起来。",
-          "words": [
-            "老|lao3",
-            "李|li3",
-            "拿|na2",
-            "着|zhe5",
-            "电话|dian4 hua4",
-            "高兴|gao1 xing4",
-            "得|de5",
-            "跳|tiao4",
-            "了|le5",
-            "起来|qi3 lai2"
-          ],
-          "spoken": "lao2/li3/na2/zhe5/dian4 hua4 , gao1 xing4/de5/tiao4/le5/qi3 lai5 .",
-          "de": "Lao Li hält das Telefon in der Hand und springt vor Freude in die Luft.",
-          "lit": "Lao Li hält das Telefon und ist so froh, dass er aufgesprungen ist."
+          "spoken": "ran2 hou4/ta1/kan4/le5/yi4/yan3/na4 xie1/shui2 guo3 , xiao4/zhe5/shuo1 , zhe4 me5/duo1 , san1/ge5/yue4/ye3/chi1/bu4/wan2 .",
+          "de": "Dann warf er einen Blick auf das Obst und meinte lachend, so viel schafften sie nicht einmal in drei Monaten.",
+          "lit": "Dann warf er einen Blick auf jenes Obst und sagte lachend, so viel, in drei Monaten essen sie es auch nicht auf."
         }
       ],
       "questions": [
         {
-          "q": "Wie lange fahren die meisten Kunden?",
+          "q": "Was wollte der Halter zuerst?",
           "options": [
-            "etwa zehn Minuten",
-            "eine Stunde",
-            "den ganzen Nachmittag"
+            "vor Gericht gehen",
+            "sich entschuldigen",
+            "das Taxi bezahlen"
           ],
           "answer": 0,
-          "at": "h5-st13-02"
+          "at": "h5-st12-01"
+        },
+        {
+          "q": "Wie reagiert Haorans Vater auf das Wort „Gericht“?",
+          "options": [
+            "Er wird so nervös, dass er schlecht schläft.",
+            "Er lacht darüber.",
+            "Er ruft sofort die Polizei an."
+          ],
+          "answer": 0,
+          "at": "h5-st12-02"
         },
         {
           "type": "zh",
-          "at": "h5-st13-03",
+          "from": "h5-st12-04",
+          "at": "h5-st12-07",
           "q": {
-            "id": "h5-st13-q1",
-            "zh": "丽娜帮客户做了什么？",
+            "id": "h5-st12-q1",
+            "zh": "律师觉得这件事要去法院吗？",
             "words": [
-              "丽娜|li4 na4",
-              "帮|bang1",
-              "客户|ke4 hu4",
-              "做|zuo4",
-              "了|le5",
-              "什么|shen2 me5"
+              "律师|lv4 shi1",
+              "觉得|jue2 de5",
+              "这|zhe4",
+              "件|jian4",
+              "事|shi4",
+              "要|yao4",
+              "去|qu4",
+              "法院|fa3 yuan4",
+              "吗|ma5"
             ],
-            "spoken": "li4 na4/bang1/ke4 hu4/zuo4/le5/shen2 me5 ?",
-            "de": "Wobei hilft Lena dem Kunden?"
+            "spoken": "lv4 shi1/jue2 de5/zhe4/jian4/shi4/yao4/qu4/fa3 yuan4/ma5 ?",
+            "de": "Findet der Anwalt, dass die Sache vor Gericht muss?"
           },
           "options": [
             {
-              "id": "h5-st13-q1a",
-              "zh": "用手机打开了锁。",
+              "id": "h5-st12-q1a",
+              "zh": "不用，事实已经很清楚了。",
               "words": [
-                "用|yong4",
-                "手机|shou3 ji1",
-                "打开|da3 kai1",
-                "了|le5",
-                "锁|suo3"
+                "不用|bu2 yong4",
+                "事实|shi4 shi2",
+                "已经|yi3 jing1",
+                "很|hen3",
+                "清楚|qing1 chu5",
+                "了|le5"
               ],
-              "spoken": "yong4/shou3 ji1/da3 kai1/le5/suo3 .",
-              "de": "Sie öffnet mit dem Handy das Schloss."
+              "spoken": "bu2 yong4 , shi4 shi2/yi3 jing1/hen3/qing1 chu5/le5 .",
+              "de": "Nein, die Tatsachen sind schon klar."
             },
             {
-              "id": "h5-st13-q1b",
-              "zh": "给他买了一辆车。",
+              "id": "h5-st12-q1b",
+              "zh": "要，因为对方不承认。",
               "words": [
-                "给|gei3",
-                "他|ta1",
-                "买|mai3",
-                "了|le5",
-                "一|yi1",
-                "辆|liang4",
-                "车|che1"
+                "要|yao4",
+                "因为|yin1 wei4",
+                "对方|dui4 fang1",
+                "不|bu4",
+                "承认|cheng2 ren4"
               ],
-              "spoken": "gei3/ta1/mai3/le5/yi2/liang4/che1 .",
-              "de": "Sie kauft ihm ein Rad."
+              "spoken": "yao4 , yin1 wei4/dui4 fang1/bu4/cheng2 ren4 .",
+              "de": "Ja, weil die andere Seite nichts zugibt."
             },
             {
-              "id": "h5-st13-q1c",
-              "zh": "带他去城里。",
+              "id": "h5-st12-q1c",
+              "zh": "要，因为视频不清楚。",
               "words": [
-                "带|dai4",
-                "他|ta1",
-                "去|qu4",
-                "城|cheng2",
-                "里|li3"
+                "要|yao4",
+                "因为|yin1 wei4",
+                "视频|shi4 pin2",
+                "不|bu4",
+                "清楚|qing1 chu5"
               ],
-              "spoken": "dai4/ta1/qu4/cheng2/li3 .",
-              "de": "Sie bringt ihn in die Stadt."
+              "spoken": "yao4 , yin1 wei4/shi4 pin2/bu4/qing1 chu5 .",
+              "de": "Ja, weil das Video unklar ist."
             }
           ],
           "answer": 0
-        },
-        {
-          "q": "Wohin fährt der Kunde?",
-          "options": [
-            "immer weiter Richtung Stadt",
-            "zurück zur Halle",
-            "zum Flughafen"
-          ],
-          "answer": 0,
-          "at": "h5-st13-04"
         },
         {
           "type": "gap",
-          "line": "h5-st13-09",
-          "gap": 7,
+          "line": "h5-st12-07",
+          "gap": 12,
           "wrong": [
-            "医院|yi1 yuan4",
-            "宾馆|bin1 guan3"
+            "原则|yuan2 ze2",
+            "事件|shi4 jian4"
           ]
         },
         {
-          "q": "Warum ist der Chef unruhig?",
+          "q": "Was zahlt die Versicherung?",
           "options": [
-            "Er fürchtet, jemand ist mit dem Rad weg.",
-            "Der Akku ist leer.",
-            "Lena ist nicht da."
+            "alle Kosten, auch das fehlende Einkommen",
+            "nur die Reparatur",
+            "gar nichts"
           ],
           "answer": 0,
-          "at": "h5-st13-08",
-          "from": "h5-st13-05"
+          "at": "h5-st12-09",
+          "from": "h5-st12-08"
         },
         {
           "type": "zh",
-          "at": "h5-st13-09",
+          "from": "h5-st12-11",
+          "at": "h5-st12-12",
           "q": {
-            "id": "h5-st13-q2",
-            "zh": "小陈在系统上看到了什么？",
+            "id": "h5-st12-q2",
+            "zh": "星期天下午谁来了？",
             "words": [
-              "小|xiao3",
-              "陈|chen2",
-              "在|zai4",
-              "系统|xi4 tong3",
-              "上|shang4",
-              "看|kan4",
-              "到|dao4",
-              "了|le5",
-              "什么|shen2 me5"
+              "星期天|xing1 qi1 tian1",
+              "下午|xia4 wu3",
+              "谁|shei2",
+              "来|lai2",
+              "了|le5"
             ],
-            "spoken": "xiao3/chen2/zai4/xi4 tong3/shang4/kan4/dao4/le5/shen2 me5 ?",
-            "de": "Was sieht Xiao Chen im System?"
+            "spoken": "xing1 qi1 tian1/xia4 wu3/shei2/lai2/le5 ?",
+            "de": "Wer kam am Sonntagnachmittag?"
           },
           "options": [
             {
-              "id": "h5-st13-q2a",
-              "zh": "车好好的，正在城里的一条街上。",
+              "id": "h5-st12-q2a",
+              "zh": "那个车主。",
               "words": [
-                "车|che1",
-                "好好|hao3 hao3",
-                "的|de5",
-                "正在|zheng4 zai4",
-                "城|cheng2",
-                "里|li3",
-                "的|de5",
+                "那个|na4 ge5",
+                "车主|che1 zhu3"
+              ],
+              "spoken": "na4 ge5/che1 zhu3 .",
+              "de": "Der Halter."
+            },
+            {
+              "id": "h5-st12-q2b",
+              "zh": "那位律师。",
+              "words": [
+                "那|na4",
+                "位|wei4",
+                "律师|lv4 shi1"
+              ],
+              "spoken": "na4/wei4/lv4 shi1 .",
+              "de": "Der Anwalt."
+            },
+            {
+              "id": "h5-st12-q2c",
+              "zh": "一位交警。",
+              "words": [
                 "一|yi1",
-                "条|tiao2",
-                "街|jie1",
-                "上|shang4"
+                "位|wei4",
+                "交警|jiao1 jing3"
               ],
-              "spoken": "che1/hao2 hao3/de5 , zheng4 zai4/cheng2/li3/de5/yi4/tiao2/jie1/shang5 .",
-              "de": "Das Rad ist heil und gerade in einer Straße in der Stadt."
-            },
-            {
-              "id": "h5-st13-q2b",
-              "zh": "车坏了，停在路上。",
-              "words": [
-                "车|che1",
-                "坏|huai4",
-                "了|le5",
-                "停|ting2",
-                "在|zai4",
-                "路上|lu4 shang5"
-              ],
-              "spoken": "che1/huai4/le5 , ting2/zai4/lu4 shang5 .",
-              "de": "Das Rad ist kaputt und steht auf der Straße."
-            },
-            {
-              "id": "h5-st13-q2c",
-              "zh": "车已经回到大厅了。",
-              "words": [
-                "车|che1",
-                "已经|yi3 jing1",
-                "回|hui2",
-                "到|dao4",
-                "大厅|da4 ting1",
-                "了|le5"
-              ],
-              "spoken": "che1/yi3 jing1/hui2/dao4/da4 ting1/le5 .",
-              "de": "Das Rad ist schon wieder an der Halle."
+              "spoken": "yi2/wei4/jiao1 jing3 .",
+              "de": "Ein Verkehrspolizist."
             }
           ],
           "answer": 0
         },
         {
-          "q": "Warum kommt der Kunde so spät zurück?",
+          "q": "Wie empfängt Vater den Mann?",
           "options": [
-            "Er ist herumgefahren und hat die Zeit vergessen.",
-            "Er hat sich verfahren.",
-            "Der Akku war leer."
+            "Er bittet ihn herein und schenkt ihm Tee ein.",
+            "Er schickt ihn wieder weg.",
+            "Er beschimpft ihn."
           ],
           "answer": 0,
-          "at": "h5-st13-12"
+          "at": "h5-st12-14"
+        },
+        {
+          "q": "Was sagt der Mann?",
+          "options": [
+            "Er hatte es zu eilig, es tut ihm leid.",
+            "Das Taxi sei schuld gewesen.",
+            "Er gehe doch vor Gericht."
+          ],
+          "answer": 0,
+          "at": "h5-st12-15"
         },
         {
           "type": "zh",
-          "from": "h5-st13-11",
-          "at": "h5-st13-14",
+          "from": "h5-st12-17",
+          "at": "h5-st12-18",
           "q": {
-            "id": "h5-st13-q3",
-            "zh": "客户为什么订了五十辆车？",
+            "id": "h5-st12-q3",
+            "zh": "爸爸为什么不骂那个车主？",
             "words": [
-              "客户|ke4 hu4",
+              "爸爸|ba4 ba5",
               "为什么|wei4 shen2 me5",
-              "订|ding4",
-              "了|le5",
-              "五|wu3",
-              "十|shi2",
-              "辆|liang4",
-              "车|che1"
+              "不|bu4",
+              "骂|ma4",
+              "那个|na4 ge5",
+              "车主|che1 zhu3"
             ],
-            "spoken": "ke4 hu4/wei4 shen2 me5/ding4/le5/wu3/shi2/liang4/che1 ?",
-            "de": "Warum bestellt der Kunde fünfzig Räder?"
+            "spoken": "ba4 ba5/wei4 shen2 me5/bu2/ma4/na4 ge5/che1 zhu3 ?",
+            "de": "Warum beschimpft Vater den Halter nicht?"
           },
           "options": [
             {
-              "id": "h5-st13-q3a",
-              "zh": "游客常常骑一天，这样的电池最实用。",
+              "id": "h5-st12-q3a",
+              "zh": "事实已经清楚了，骂也没有用。",
               "words": [
-                "游客|you2 ke4",
-                "常常|chang2 chang2",
-                "骑|qi2",
-                "一|yi1",
-                "天|tian1",
-                "这样|zhe4 yang4",
-                "的|de5",
-                "电池|dian4 chi2",
-                "最|zui4",
-                "实用|shi2 yong4"
+                "事实|shi4 shi2",
+                "已经|yi3 jing1",
+                "清楚|qing1 chu5",
+                "了|le5",
+                "骂|ma4",
+                "也|ye3",
+                "没有|mei2 you3",
+                "用|yong4"
               ],
-              "spoken": "you2 ke4/chang2 chang2/qi2/yi4/tian1 , zhe4 yang4/de5/dian4 chi2/zui4/shi2 yong4 .",
-              "de": "Touristen fahren oft einen ganzen Tag, so ein Akku ist am praktischsten."
+              "spoken": "shi4 shi2/yi3 jing1/qing1 chu5/le5 , ma4/ye3/mei2 you3/yong4 .",
+              "de": "Die Wahrheit ist klar, Schimpfen nützt nichts."
             },
             {
-              "id": "h5-st13-q3b",
-              "zh": "车很便宜。",
+              "id": "h5-st12-q3b",
+              "zh": "他怕那个车主。",
               "words": [
-                "车|che1",
-                "很|hen3",
-                "便宜|pian2 yi5"
-              ],
-              "spoken": "che1/hen3/pian2 yi5 .",
-              "de": "Die Räder sind billig."
-            },
-            {
-              "id": "h5-st13-q3c",
-              "zh": "经理请他吃饭。",
-              "words": [
-                "经理|jing1 li3",
-                "请|qing3",
                 "他|ta1",
-                "吃|chi1",
-                "饭|fan4"
+                "怕|pa4",
+                "那个|na4 ge5",
+                "车主|che1 zhu3"
               ],
-              "spoken": "jing1 li2/qing3/ta1/chi1/fan4 .",
-              "de": "Der Chef lädt ihn zum Essen ein."
+              "spoken": "ta1/pa4/na4 ge5/che1 zhu3 .",
+              "de": "Er hat Angst vor dem Halter."
+            },
+            {
+              "id": "h5-st12-q3c",
+              "zh": "他不知道那个车主是谁。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "那个|na4 ge5",
+                "车主|che1 zhu3",
+                "是|shi4",
+                "谁|shei2"
+              ],
+              "spoken": "ta1/bu4/zhi1 dao4/na4 ge5/che1 zhu3/shi4/shei2 .",
+              "de": "Er weiß nicht, wer der Halter ist."
             }
           ],
           "answer": 0
-        },
-        {
-          "q": "Was passiert am nächsten Morgen?",
-          "options": [
-            "Ein weiterer Kunde bestellt zwanzig Räder.",
-            "Der Kunde aus München bringt die Räder zurück.",
-            "Xiao Chen kommt nicht zur Arbeit."
-          ],
-          "answer": 0,
-          "at": "h5-st13-18"
         },
         {
           "type": "pairs",
           "words": [
-            "系统|xi4 tong3",
-            "试用|shi4 yong4",
-            "实用|shi2 yong4",
-            "电池|dian4 chi2"
+            "法院|fa3 yuan4",
+            "客观|ke4 guan1",
+            "原则|yuan2 ze2",
+            "依据|yi1 ju4"
           ]
         }
       ],
@@ -11663,577 +11625,516 @@
       }
     },
     {
-      "id": "h5-st39",
-      "title": "Ein neues E-Bike",
-      "scene": "Mitte Mai stellt Lenas Fahrradfirma ihr neues E-Bike im Netz vor.",
+      "id": "h5-st38",
+      "title": "Unfall an der Kreuzung",
+      "scene": "Eine Zeitung meldet den Unfall von Haorans Vater.",
       "speakers": {},
       "form": "artikel",
       "lines": [
         {
-          "id": "h5-st39-01",
+          "id": "h5-st38-01",
           "look": "title",
-          "zh": "全新智能电动自行车六月开始销售",
+          "zh": "路口发生事故，出租车司机受伤",
           "words": [
-            "全新|quan2 xin1",
-            "智能|zhi4 neng2",
-            "电动|dian4 dong4",
-            "自行车|zi4 xing2 che1",
-            "六|liu4",
+            "路口|lu4 kou3",
+            "发生|fa1 sheng1",
+            "事故|shi4 gu4",
+            "出租车|chu1 zu1 che1",
+            "司机|si1 ji1",
+            "受伤|shou4 shang1"
+          ],
+          "spoken": "lu4 kou3/fa1 sheng1/shi4 gu4 , chu1 zu1 che1/si1 ji1/shou4 shang1",
+          "de": "Unfall an der Kreuzung: Taxifahrer verletzt",
+          "lit": "An der Kreuzung geschieht ein Unfall, ein Taxifahrer wird verletzt"
+        },
+        {
+          "id": "h5-st38-02",
+          "zh": "五月六日上午十点左右，大学东边的一个路口发生了交通事故。",
+          "words": [
+            "五|wu3",
             "月|yue4",
-            "开始|kai1 shi3",
-            "销售|xiao1 shou4"
-          ],
-          "spoken": "quan2 xin1/zhi4 neng2/dian4 dong4/zi4 xing2 che1/liu4/yue4/kai1 shi3/xiao1 shou4",
-          "de": "Neues smartes E-Bike ab Juni im Handel",
-          "lit": "Brandneues intelligentes elektrisches Fahrrad beginnt im Juni mit dem Verkauf"
-        },
-        {
-          "id": "h5-st39-02",
-          "zh": "经过两年的研发，我们公司推出了一种全新的电动自行车。",
-          "words": [
-            "经过|jing1 guo4",
-            "两|liang3",
-            "年|nian2",
+            "六|liu4",
+            "日|ri4",
+            "上午|shang4 wu3",
+            "十|shi2",
+            "点|dian3",
+            "左右|zuo3 you4",
+            "大学|da4 xue2",
+            "东|dong1",
+            "边|bian1",
             "的|de5",
-            "研发|yan2 fa1",
-            "我们|wo3 men5",
-            "公司|gong1 si1",
-            "推出|tui1 chu1",
-            "了|le5",
             "一|yi1",
-            "种|zhong3",
-            "全新|quan2 xin1",
-            "的|de5",
-            "电动|dian4 dong4",
-            "自行车|zi4 xing2 che1"
-          ],
-          "spoken": "jing1 guo4/liang3/nian2/de5/yan2 fa1 , wo3 men5/gong1 si1/tui1 chu1/le5/yi4/zhong3/quan2 xin1/de5/dian4 dong4/zi4 xing2 che1 .",
-          "de": "Nach zwei Jahren Entwicklung bringt unsere Firma ein brandneues E-Bike heraus.",
-          "lit": "Nach zwei Jahren Forschung und Entwicklung hat unsere Firma eine Art brandneues elektrisches Fahrrad herausgebracht."
-        },
-        {
-          "id": "h5-st39-03",
-          "zh": "这种车只有二十公斤，比一般的电动自行车轻很多。",
-          "words": [
-            "这|zhe4",
-            "种|zhong3",
-            "车|che1",
-            "只有|zhi3 you3",
-            "二|er4",
-            "十|shi2",
-            "公斤|gong1 jin1",
-            "比|bi3",
-            "一般|yi4 ban1",
-            "的|de5",
-            "电动|dian4 dong4",
-            "自行车|zi4 xing2 che1",
-            "轻|qing1",
-            "很|hen3",
-            "多|duo1"
-          ],
-          "spoken": "zhe4/zhong3/che1/zhi2 you3/er4/shi2/gong1 jin1 , bi3/yi4 ban1/de5/dian4 dong4/zi4 xing2 che1/qing1/hen3/duo1 .",
-          "de": "Es wiegt nur zwanzig Kilo, viel weniger als ein gewöhnliches E-Bike.",
-          "lit": "Diese Art Fahrzeug hat nur zwanzig Kilogramm, es ist viel leichter als gewöhnliche elektrische Fahrräder."
-        },
-        {
-          "id": "h5-st39-04",
-          "para": true,
-          "zh": "车的电池可以拿下来，带回家或者办公室充电。",
-          "words": [
-            "车|che1",
-            "的|de5",
-            "电池|dian4 chi2",
-            "可以|ke3 yi3",
-            "拿|na2",
-            "下来|xia4 lai2",
-            "带|dai4",
-            "回|hui2",
-            "家|jia1",
-            "或者|huo4 zhe3",
-            "办公室|ban4 gong1 shi4",
-            "充电|chong1 dian4"
-          ],
-          "spoken": "che1/de5/dian4 chi2/ke2 yi3/na2/xia4 lai5 , dai4/hui2/jia1/huo4 zhe3/ban4 gong1 shi4/chong1 dian4 .",
-          "de": "Den Akku kann man herausnehmen und zu Hause oder im Büro laden.",
-          "lit": "Den Akku des Fahrzeugs kann man herunternehmen und nach Hause oder ins Büro mitnehmen und aufladen."
-        },
-        {
-          "id": "h5-st39-05",
-          "zh": "充电四个小时，就能骑八十公里。",
-          "words": [
-            "充电|chong1 dian4",
-            "四|si4",
             "个|ge4",
-            "小时|xiao3 shi2",
-            "就|jiu4",
-            "能|neng2",
-            "骑|qi2",
-            "八|ba1",
-            "十|shi2",
-            "公里|gong1 li3"
+            "路口|lu4 kou3",
+            "发生|fa1 sheng1",
+            "了|le5",
+            "交通|jiao1 tong1",
+            "事故|shi4 gu4"
           ],
-          "spoken": "chong1 dian4/si4/ge5/xiao3 shi2 , jiu4/neng2/qi2/ba1/shi2/gong1 li3 .",
-          "de": "Nach vier Stunden Laden kommt man achtzig Kilometer weit.",
-          "lit": "Wenn man vier Stunden auflädt, kann man achtzig Kilometer fahren."
+          "spoken": "wu3/yue4/liu4/ri4/shang4 wu3/shi2/dian2/zuo3 you4 , da4 xue2/dong1/bian1/de5/yi2/ge5/lu4 kou3/fa1 sheng1/le5/jiao1 tong1/shi4 gu4 .",
+          "de": "Am 6. Mai gegen zehn Uhr vormittags ereignete sich an einer Kreuzung östlich der Universität ein Verkehrsunfall.",
+          "lit": "Am 6. Mai gegen zehn Uhr vormittags ist an einer Kreuzung auf der Ostseite der Universität ein Verkehrsunfall geschehen."
         },
         {
-          "id": "h5-st39-06",
-          "zh": "按照国家标准，车速每小时不能超过二十五公里。",
+          "id": "h5-st38-03",
+          "zh": "一辆小汽车从左边开过来，撞上了正在通过路口的一辆出租车。",
           "words": [
-            "按照|an4 zhao4",
-            "国家|guo2 jia1",
-            "标准|biao1 zhun3",
-            "车速|che1 su4",
+            "一|yi1",
+            "辆|liang4",
+            "小|xiao3",
+            "汽车|qi4 che1",
+            "从|cong2",
+            "左边|zuo3 bian5",
+            "开|kai1",
+            "过来|guo4 lai2",
+            "撞|zhuang4",
+            "上|shang4",
+            "了|le5",
+            "正在|zheng4 zai4",
+            "通过|tong1 guo4",
+            "路口|lu4 kou3",
+            "的|de5",
+            "一|yi1",
+            "辆|liang4",
+            "出租车|chu1 zu1 che1"
+          ],
+          "spoken": "yi2/liang4/xiao3/qi4 che1/cong2/zuo3 bian5/kai1/guo4 lai5 , zhuang4/shang4/le5/zheng4 zai4/tong1 guo4/lu4 kou3/de5/yi2/liang4/chu1 zu1 che1 .",
+          "de": "Ein Auto kam von links und prallte gegen ein Taxi, das gerade die Kreuzung überquerte.",
+          "lit": "Ein kleines Auto kam von links gefahren und ist gegen ein Taxi gefahren, das gerade dabei war, die Kreuzung zu überqueren."
+        },
+        {
+          "id": "h5-st38-04",
+          "zh": "据交警了解，事故发生时，路口的红灯已经亮了三秒，小汽车却没有停车。",
+          "words": [
+            "据|ju4",
+            "交警|jiao1 jing3",
+            "了解|liao3 jie3",
+            "事故|shi4 gu4",
+            "发生|fa1 sheng1",
+            "时|shi2",
+            "路口|lu4 kou3",
+            "的|de5",
+            "红|hong2",
+            "灯|deng1",
+            "已经|yi3 jing1",
+            "亮|liang4",
+            "了|le5",
+            "三|san1",
+            "秒|miao3",
+            "小|xiao3",
+            "汽车|qi4 che1",
+            "却|que4",
+            "没有|mei2 you3",
+            "停车|ting2 che1"
+          ],
+          "spoken": "ju4/jiao1 jing2/liao2 jie3 , shi4 gu4/fa1 sheng1/shi2 , lu4 kou3/de5/hong2/deng1/yi3 jing1/liang4/le5/san1/miao3 , xiao3/qi4 che1/que4/mei2 you3/ting2 che1 .",
+          "de": "Nach Erkenntnissen der Verkehrspolizei war die Ampel zum Unfallzeitpunkt schon drei Sekunden rot, doch das Auto hielt nicht an.",
+          "lit": "Nach dem, was die Verkehrspolizei erfahren hat, war zur Zeit des Unfalls das rote Licht an der Kreuzung schon drei Sekunden an, das kleine Auto hielt aber nicht an."
+        },
+        {
+          "id": "h5-st38-05",
+          "zh": "当时这辆车每小时行驶八十公里，超过了这条路六十公里的限制。",
+          "words": [
+            "当时|dang1 shi2",
+            "这|zhe4",
+            "辆|liang4",
+            "车|che1",
             "每|mei3",
             "小时|xiao3 shi2",
-            "不|bu4",
-            "能|neng2",
-            "超过|chao1 guo4",
-            "二|er4",
+            "行驶|xing2 shi3",
+            "八|ba1",
             "十|shi2",
-            "五|wu3",
-            "公里|gong1 li3"
+            "公里|gong1 li3",
+            "超过|chao1 guo4",
+            "了|le5",
+            "这|zhe4",
+            "条|tiao2",
+            "路|lu4",
+            "六|liu4",
+            "十|shi2",
+            "公里|gong1 li3",
+            "的|de5",
+            "限制|xian4 zhi4"
           ],
-          "spoken": "an4 zhao4/guo2 jia1/biao1 zhun3 , che1 su4/mei2/xiao3 shi2/bu4/neng2/chao1 guo4/er4/shi2/wu3/gong1 li3 .",
-          "de": "Nach der staatlichen Norm fährt es höchstens fünfundzwanzig Kilometer pro Stunde.",
-          "lit": "Nach dem staatlichen Standard darf die Fahrgeschwindigkeit pro Stunde fünfundzwanzig Kilometer nicht überschreiten."
+          "spoken": "dang1 shi2/zhe4/liang4/che1/mei2/xiao3 shi2/xing2 shi3/ba1/shi2/gong1 li3 , chao1 guo4/le5/zhe4/tiao2/lu4/liu4/shi2/gong1 li3/de5/xian4 zhi4 .",
+          "de": "Der Wagen fuhr damals achtzig Kilometer pro Stunde und überschritt damit die Höchstgeschwindigkeit von sechzig auf dieser Straße.",
+          "lit": "Damals fuhr dieses Auto pro Stunde achtzig Kilometer und überschritt die Beschränkung dieser Straße von sechzig Kilometern."
         },
         {
-          "id": "h5-st39-07",
+          "id": "h5-st38-06",
           "para": true,
-          "zh": "这种车也是智能的：光线不好的时候，车灯会自动打开；车停下五分钟，就会自动锁上。",
+          "zh": "出租车司机的左腿受了伤，被救护车送到了医院，那天下午做了手术。",
+          "words": [
+            "出租车|chu1 zu1 che1",
+            "司机|si1 ji1",
+            "的|de5",
+            "左|zuo3",
+            "腿|tui3",
+            "受|shou4",
+            "了|le5",
+            "伤|shang1",
+            "被|bei4",
+            "救护车|jiu4 hu4 che1",
+            "送|song4",
+            "到|dao4",
+            "了|le5",
+            "医院|yi1 yuan4",
+            "那|na4",
+            "天|tian1",
+            "下午|xia4 wu3",
+            "做|zuo4",
+            "了|le5",
+            "手术|shou3 shu4"
+          ],
+          "spoken": "chu1 zu1 che1/si1 ji1/de5/zuo2/tui3/shou4/le5/shang1 , bei4/jiu4 hu4 che1/song4/dao4/le5/yi1 yuan4 , na4/tian1/xia4 wu3/zuo4/le5/shou3 shu4 .",
+          "de": "Der Taxifahrer wurde am linken Bein verletzt, mit dem Rettungswagen ins Krankenhaus gebracht und am Nachmittag operiert.",
+          "lit": "Das linke Bein des Taxifahrers wurde verletzt, er wurde vom Rettungswagen ins Krankenhaus gebracht, an dem Nachmittag wurde er operiert."
+        },
+        {
+          "id": "h5-st38-07",
+          "zh": "小汽车的车主没有受伤。",
+          "words": [
+            "小|xiao3",
+            "汽车|qi4 che1",
+            "的|de5",
+            "车主|che1 zhu3",
+            "没有|mei2 you3",
+            "受伤|shou4 shang1"
+          ],
+          "spoken": "xiao3/qi4 che1/de5/che1 zhu3/mei2 you3/shou4 shang1 .",
+          "de": "Der Halter des Autos blieb unverletzt.",
+          "lit": "Der Besitzer des kleinen Autos ist nicht verletzt worden."
+        },
+        {
+          "id": "h5-st38-08",
+          "zh": "这次事故导致路口一个小时不能通行。",
           "words": [
             "这|zhe4",
-            "种|zhong3",
-            "车|che1",
-            "也|ye3",
-            "是|shi4",
-            "智能|zhi4 neng2",
-            "的|de5",
-            "光线|guang1 xian4",
+            "次|ci4",
+            "事故|shi4 gu4",
+            "导致|dao3 zhi4",
+            "路口|lu4 kou3",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
             "不|bu4",
-            "好|hao3",
-            "的|de5",
-            "时候|shi2 hou5",
-            "车|che1",
-            "灯|deng1",
-            "会|hui4",
-            "自动|zi4 dong4",
-            "打开|da3 kai1",
-            "车|che1",
-            "停|ting2",
-            "下|xia4",
-            "五|wu3",
-            "分钟|fen1 zhong1",
-            "就|jiu4",
-            "会|hui4",
-            "自动|zi4 dong4",
-            "锁|suo3",
-            "上|shang4"
+            "能|neng2",
+            "通行|tong1 xing2"
           ],
-          "spoken": "zhe4/zhong3/che1/ye3/shi4/zhi4 neng2/de5 : guang1 xian4/bu4/hao3/de5/shi2 hou5 , che1/deng1/hui4/zi4 dong4/da3 kai1 ; che1/ting2/xia4/wu3/fen1 zhong1 , jiu4/hui4/zi4 dong4/suo3/shang4 .",
-          "de": "Das Rad ist auch smart: Bei schlechtem Licht geht die Lampe von selbst an, und steht es fünf Minuten, schließt es sich von selbst ab.",
-          "lit": "Diese Art Fahrzeug ist auch intelligent: Wenn das Licht nicht gut ist, öffnet sich die Lampe automatisch; wenn das Fahrzeug fünf Minuten anhält, schließt es sich automatisch ab."
+          "spoken": "zhe4/ci4/shi4 gu4/dao3 zhi4/lu4 kou3/yi2/ge5/xiao3 shi2/bu4/neng2/tong1 xing2 .",
+          "de": "Wegen des Unfalls war die Kreuzung eine Stunde lang gesperrt.",
+          "lit": "Dieser Unfall hat dazu geführt, dass man an der Kreuzung eine Stunde lang nicht durchfahren konnte."
         },
         {
-          "id": "h5-st39-08",
-          "zh": "打开手机应用，就能看到电池还有多少电，也能用手机开锁。",
-          "words": [
-            "打开|da3 kai1",
-            "手机|shou3 ji1",
-            "应用|ying4 yong4",
-            "就|jiu4",
-            "能|neng2",
-            "看|kan4",
-            "到|dao4",
-            "电池|dian4 chi2",
-            "还|hai2",
-            "有|you3",
-            "多少|duo1 shao5",
-            "电|dian4",
-            "也|ye3",
-            "能|neng2",
-            "用|yong4",
-            "手机|shou3 ji1",
-            "开|kai1",
-            "锁|suo3"
-          ],
-          "spoken": "da3 kai1/shou3 ji1/ying4 yong4 , jiu4/neng2/kan4/dao4/dian4 chi2/hai2/you3/duo1 shao5/dian4 , ye3/neng2/yong4/shou3 ji1/kai1/suo3 .",
-          "de": "In der App sieht man, wie viel Strom der Akku noch hat, und kann mit dem Handy aufschließen.",
-          "lit": "Öffnet man die Handy-Anwendung, kann man sehen, wie viel Strom der Akku noch hat, und auch mit dem Handy das Schloss öffnen."
-        },
-        {
-          "id": "h5-st39-09",
-          "zh": "没有网络的时候，车也能正常使用。车上的小屏幕会显示速度和还能骑多少公里。",
-          "words": [
-            "没有|mei2 you3",
-            "网络|wang3 luo4",
-            "的|de5",
-            "时候|shi2 hou5",
-            "车|che1",
-            "也|ye3",
-            "能|neng2",
-            "正常|zheng4 chang2",
-            "使用|shi3 yong4",
-            "车|che1",
-            "上|shang4",
-            "的|de5",
-            "小|xiao3",
-            "屏幕|ping2 mu4",
-            "会|hui4",
-            "显示|xian3 shi4",
-            "速度|su4 du4",
-            "和|he2",
-            "还|hai2",
-            "能|neng2",
-            "骑|qi2",
-            "多少|duo1 shao5",
-            "公里|gong1 li3"
-          ],
-          "spoken": "mei2 you2/wang3 luo4/de5/shi2 hou5 , che1/ye3/neng2/zheng4 chang2/shi3 yong4 . che1/shang5/de5/xiao3/ping2 mu4/hui4/xian3 shi4/su4 du4/he2/hai2/neng2/qi2/duo1 shao5/gong1 li3 .",
-          "de": "Auch ohne Netz funktioniert das Rad normal. Der kleine Bildschirm zeigt das Tempo und wie weit man noch fahren kann.",
-          "lit": "Wenn es kein Netz gibt, kann man das Fahrzeug auch normal benutzen. Der kleine Bildschirm auf dem Fahrzeug zeigt die Geschwindigkeit und wie viele Kilometer man noch fahren kann."
-        },
-        {
-          "id": "h5-st39-10",
+          "id": "h5-st38-09",
           "para": true,
-          "zh": "新车有白色和红色两种颜色，价格是三千九百九十九元。",
+          "zh": "交警提醒开车的人，一定要遵守交通规则，不能超速，红灯时必须停车。",
           "words": [
-            "新|xin1",
-            "车|che1",
-            "有|you3",
-            "白色|bai2 se4",
-            "和|he2",
-            "红色|hong2 se4",
-            "两|liang3",
-            "种|zhong3",
-            "颜色|yan2 se4",
-            "价格|jia4 ge2",
-            "是|shi4",
-            "三|san1",
-            "千|qian1",
-            "九|jiu3",
-            "百|bai3",
-            "九|jiu3",
-            "十|shi2",
-            "九|jiu3",
-            "元|yuan2"
-          ],
-          "spoken": "xin1/che1/you3/bai2 se4/he2/hong2 se4/liang2/zhong3/yan2 se4 , jia4 ge2/shi4/san1/qian1/jiu2/bai2/jiu3/shi2/jiu3/yuan2 .",
-          "de": "Das neue Rad gibt es in Weiß und Rot, es kostet 3.999 Yuan.",
-          "lit": "Das neue Fahrzeug hat die zwei Farben Weiß und Rot, der Preis ist dreitausendneunhundertneunundneunzig Yuan."
-        },
-        {
-          "id": "h5-st39-11",
-          "zh": "从六月一日开始，在我们公司的商店和网上都能买到。",
-          "words": [
-            "从|cong2",
-            "六|liu4",
-            "月|yue4",
-            "一|yi1",
-            "日|ri4",
-            "开始|kai1 shi3",
-            "在|zai4",
-            "我们|wo3 men5",
-            "公司|gong1 si1",
+            "交警|jiao1 jing3",
+            "提醒|ti2 xing3",
+            "开车|kai1 che1",
             "的|de5",
-            "商店|shang1 dian4",
-            "和|he2",
-            "网上|wang3 shang5",
-            "都|dou1",
-            "能|neng2",
-            "买|mai3",
-            "到|dao4"
-          ],
-          "spoken": "cong2/liu4/yue4/yi1/ri4/kai1 shi3 , zai4/wo3 men5/gong1 si1/de5/shang1 dian4/he2/wang3 shang5/dou1/neng2/mai3/dao4 .",
-          "de": "Ab dem 1. Juni bekommt man es in den Läden unserer Firma und im Netz.",
-          "lit": "Ab dem ersten Juni kann man es in den Läden unserer Firma und im Netz kaufen."
-        },
-        {
-          "id": "h5-st39-12",
-          "zh": "五月底，我们还要请一些客户来北京骑一骑新车，欢迎大家参加。",
-          "words": [
-            "五|wu3",
-            "月|yue4",
-            "底|di3",
-            "我们|wo3 men5",
-            "还|hai2",
+            "人|ren2",
+            "一定|yi2 ding4",
             "要|yao4",
-            "请|qing3",
-            "一些|yi4 xie1",
-            "客户|ke4 hu4",
-            "来|lai2",
-            "北京|bei3 jing1",
-            "骑|qi2",
-            "一|yi1",
-            "骑|qi2",
-            "新|xin1",
-            "车|che1",
-            "欢迎|huan1 ying2",
-            "大家|da4 jia1",
-            "参加|can1 jia1"
+            "遵守|zun1 shou3",
+            "交通|jiao1 tong1",
+            "规则|gui1 ze2",
+            "不|bu4",
+            "能|neng2",
+            "超速|chao1 su4",
+            "红|hong2",
+            "灯|deng1",
+            "时|shi2",
+            "必须|bi4 xu1",
+            "停车|ting2 che1"
           ],
-          "spoken": "wu3/yue4/di3 , wo3 men5/hai2/yao4/qing3/yi4 xie1/ke4 hu4/lai2/bei3 jing1/qi2/yi4/qi2/xin1/che1 , huan1 ying2/da4 jia1/can1 jia1 .",
-          "de": "Ende Mai laden wir Kunden nach Peking ein, das neue Rad zu fahren. Alle sind willkommen.",
-          "lit": "Ende Mai wollen wir noch Kunden einladen, nach Peking zu kommen und das neue Fahrzeug ein wenig zu fahren, wir heißen alle willkommen mitzumachen."
+          "spoken": "jiao1 jing3/ti2 xing3/kai1 che1/de5/ren2 , yi2 ding4/yao4/zun1 shou3/jiao1 tong1/gui1 ze2 , bu4/neng2/chao1 su4 , hong2/deng1/shi2/bi4 xu1/ting2 che1 .",
+          "de": "Die Verkehrspolizei erinnert Autofahrer daran, sich unbedingt an die Verkehrsregeln zu halten, nicht zu schnell zu fahren und bei Rot anzuhalten.",
+          "lit": "Die Verkehrspolizei erinnert die Menschen, die Auto fahren: Man muss unbedingt die Verkehrsregeln befolgen, darf die Geschwindigkeit nicht überschreiten, beim roten Licht muss man anhalten."
         },
         {
-          "id": "h5-st39-13",
+          "id": "h5-st38-10",
+          "zh": "开车时也不要看手机。",
+          "words": [
+            "开车|kai1 che1",
+            "时|shi2",
+            "也|ye3",
+            "不要|bu2 yao4",
+            "看|kan4",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "kai1 che1/shi2/ye3/bu2 yao4/kan4/shou3 ji1 .",
+          "de": "Auch beim Fahren solle man nicht aufs Handy schauen.",
+          "lit": "Beim Autofahren soll man auch nicht aufs Handy schauen."
+        },
+        {
+          "id": "h5-st38-11",
+          "zh": "另外，出了事故以后，要先保护好现场，并马上报警。",
+          "words": [
+            "另外|ling4 wai4",
+            "出|chu1",
+            "了|le5",
+            "事故|shi4 gu4",
+            "以后|yi3 hou4",
+            "要|yao4",
+            "先|xian1",
+            "保护|bao3 hu4",
+            "好|hao3",
+            "现场|xian4 chang3",
+            "并|bing4",
+            "马上|ma3 shang4",
+            "报警|bao4 jing3"
+          ],
+          "spoken": "ling4 wai4 , chu1/le5/shi4 gu4/yi3 hou4 , yao4/xian1/bao3 hu4/hao3/xian4 chang3 , bing4/ma3 shang4/bao4 jing3 .",
+          "de": "Außerdem solle man nach einem Unfall zuerst den Unfallort sichern und sofort die Polizei rufen.",
+          "lit": "Außerdem muss man, nachdem ein Unfall passiert ist, zuerst den Ort des Geschehens gut schützen und sofort die Polizei rufen."
+        },
+        {
+          "id": "h5-st38-12",
           "look": "sign",
-          "zh": "五月十八日",
+          "zh": "五月八日",
           "words": [
             "五|wu3",
             "月|yue4",
-            "十|shi2",
             "八|ba1",
             "日|ri4"
           ],
-          "spoken": "wu3/yue4/shi2/ba1/ri4",
-          "de": "18. Mai"
+          "spoken": "wu3/yue4/ba1/ri4",
+          "de": "8. Mai"
         }
       ],
       "questions": [
         {
-          "q": "Was teilt die Firma mit?",
+          "q": "Wann passierte der Unfall?",
           "options": [
-            "Sie bringt ein neues E-Bike heraus.",
-            "Sie eröffnet einen neuen Laden.",
-            "Sie sucht neue Mitarbeiter."
+            "am 6. Mai gegen zehn Uhr vormittags",
+            "am 8. Mai abends",
+            "am 6. Mai in der Nacht"
           ],
           "answer": 0,
-          "at": "h5-st39-02"
+          "at": "h5-st38-02"
         },
         {
           "type": "zh",
-          "at": "h5-st39-03",
+          "at": "h5-st38-03",
           "q": {
-            "id": "h5-st39-q1",
-            "zh": "这种车有多重？",
+            "id": "h5-st38-q1",
+            "zh": "什么车撞上了出租车？",
             "words": [
-              "这|zhe4",
-              "种|zhong3",
+              "什么|shen2 me5",
               "车|che1",
-              "有|you3",
-              "多|duo1",
-              "重|zhong4"
+              "撞|zhuang4",
+              "上|shang4",
+              "了|le5",
+              "出租车|chu1 zu1 che1"
             ],
-            "spoken": "zhe4/zhong3/che1/you3/duo1/zhong4 ?",
-            "de": "Wie schwer ist das Rad?"
+            "spoken": "shen2 me5/che1/zhuang4/shang4/le5/chu1 zu1 che1 ?",
+            "de": "Welches Fahrzeug ist in das Taxi gefahren?"
           },
           "options": [
             {
-              "id": "h5-st39-q1a",
-              "zh": "二十公斤。",
+              "id": "h5-st38-q1a",
+              "zh": "一辆小汽车。",
               "words": [
-                "二|er4",
-                "十|shi2",
-                "公斤|gong1 jin1"
+                "一|yi1",
+                "辆|liang4",
+                "小|xiao3",
+                "汽车|qi4 che1"
               ],
-              "spoken": "er4/shi2/gong1 jin1 .",
-              "de": "Zwanzig Kilo."
+              "spoken": "yi2/liang4/xiao3/qi4 che1 .",
+              "de": "Ein Auto."
             },
             {
-              "id": "h5-st39-q1b",
-              "zh": "八十公斤。",
+              "id": "h5-st38-q1b",
+              "zh": "一辆公交车。",
               "words": [
-                "八|ba1",
-                "十|shi2",
-                "公斤|gong1 jin1"
+                "一|yi1",
+                "辆|liang4",
+                "公交车|gong1 jiao1 che1"
               ],
-              "spoken": "ba1/shi2/gong1 jin1 .",
-              "de": "Achtzig Kilo."
+              "spoken": "yi2/liang4/gong1 jiao1 che1 .",
+              "de": "Ein Bus."
             },
             {
-              "id": "h5-st39-q1c",
-              "zh": "二十五公斤。",
+              "id": "h5-st38-q1c",
+              "zh": "一辆自行车。",
               "words": [
-                "二|er4",
-                "十|shi2",
-                "五|wu3",
-                "公斤|gong1 jin1"
+                "一|yi1",
+                "辆|liang4",
+                "自行车|zi4 xing2 che1"
               ],
-              "spoken": "er4/shi2/wu3/gong1 jin1 .",
-              "de": "Fünfundzwanzig Kilo."
+              "spoken": "yi2/liang4/zi4 xing2 che1 .",
+              "de": "Ein Fahrrad."
             }
           ],
           "answer": 0
         },
         {
-          "q": "Wo kann man den Akku laden?",
+          "q": "Wie lange war die Ampel schon rot?",
           "options": [
-            "zu Hause oder im Büro",
-            "nur im Laden der Firma",
-            "nur am Rad"
+            "drei Sekunden",
+            "zehn Sekunden",
+            "eine Minute"
           ],
           "answer": 0,
-          "at": "h5-st39-04"
+          "at": "h5-st38-04"
         },
         {
           "type": "gap",
-          "line": "h5-st39-04",
-          "gap": 11,
+          "line": "h5-st38-05",
+          "gap": 19,
           "wrong": [
-            "开会|kai1 hui4",
-            "加班|jia1 ban1"
+            "义务|yi4 wu4",
+            "权利|quan2 li4"
           ]
         },
         {
-          "q": "Wie weit kommt man nach vier Stunden Laden?",
+          "type": "zh",
+          "at": "h5-st38-06",
+          "q": {
+            "id": "h5-st38-q2",
+            "zh": "出租车司机哪儿受伤了？",
+            "words": [
+              "出租车|chu1 zu1 che1",
+              "司机|si1 ji1",
+              "哪儿|na3 r5",
+              "受伤|shou4 shang1",
+              "了|le5"
+            ],
+            "spoken": "chu1 zu1 che1/si1 ji1/na3 r5/shou4 shang1/le5 ?",
+            "de": "Wo wurde der Taxifahrer verletzt?"
+          },
           "options": [
-            "achtzig Kilometer",
-            "fünfundzwanzig Kilometer",
-            "vierzig Kilometer"
+            {
+              "id": "h5-st38-q2a",
+              "zh": "左腿。",
+              "words": [
+                "左|zuo3",
+                "腿|tui3"
+              ],
+              "spoken": "zuo2/tui3 .",
+              "de": "Am linken Bein."
+            },
+            {
+              "id": "h5-st38-q2b",
+              "zh": "头。",
+              "words": [
+                "头|tou2"
+              ],
+              "spoken": "tou2 .",
+              "de": "Am Kopf."
+            },
+            {
+              "id": "h5-st38-q2c",
+              "zh": "眼睛。",
+              "words": [
+                "眼睛|yan3 jing5"
+              ],
+              "spoken": "yan3 jing5 .",
+              "de": "An den Augen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wurde der Halter des Autos verletzt?",
+          "options": [
+            "Nein.",
+            "Ja, schwer.",
+            "Das steht nicht in der Meldung."
           ],
           "answer": 0,
-          "at": "h5-st39-05"
+          "at": "h5-st38-07"
+        },
+        {
+          "q": "Welche Folge hatte der Unfall für den Verkehr?",
+          "options": [
+            "Die Kreuzung war eine Stunde gesperrt.",
+            "Die Straße wurde neu gebaut.",
+            "Die Busse fuhren nicht mehr."
+          ],
+          "answer": 0,
+          "at": "h5-st38-08"
         },
         {
           "type": "zh",
-          "at": "h5-st39-07",
+          "from": "h5-st38-09",
+          "at": "h5-st38-11",
           "q": {
-            "id": "h5-st39-q2",
-            "zh": "光线不好的时候，车会怎么样？",
+            "id": "h5-st38-q3",
+            "zh": "交警提醒开车的人做什么？",
             "words": [
-              "光线|guang1 xian4",
-              "不|bu4",
-              "好|hao3",
+              "交警|jiao1 jing3",
+              "提醒|ti2 xing3",
+              "开车|kai1 che1",
               "的|de5",
-              "时候|shi2 hou5",
-              "车|che1",
-              "会|hui4",
-              "怎么样|zen3 me5 yang4"
+              "人|ren2",
+              "做|zuo4",
+              "什么|shen2 me5"
             ],
-            "spoken": "guang1 xian4/bu4/hao3/de5/shi2 hou5 , che1/hui4/zen3 me5 yang4 ?",
-            "de": "Was macht das Rad, wenn das Licht schlecht ist?"
+            "spoken": "jiao1 jing3/ti2 xing3/kai1 che1/de5/ren2/zuo4/shen2 me5 ?",
+            "de": "Woran erinnert die Verkehrspolizei die Autofahrer?"
           },
           "options": [
             {
-              "id": "h5-st39-q2a",
-              "zh": "车灯会自动打开。",
+              "id": "h5-st38-q3a",
+              "zh": "遵守交通规则，不要超速。",
               "words": [
-                "车|che1",
-                "灯|deng1",
-                "会|hui4",
-                "自动|zi4 dong4",
-                "打开|da3 kai1"
+                "遵守|zun1 shou3",
+                "交通|jiao1 tong1",
+                "规则|gui1 ze2",
+                "不要|bu2 yao4",
+                "超速|chao1 su4"
               ],
-              "spoken": "che1/deng1/hui4/zi4 dong4/da3 kai1 .",
-              "de": "Die Lampe geht von selbst an."
+              "spoken": "zun1 shou3/jiao1 tong1/gui1 ze2 , bu2 yao4/chao1 su4 .",
+              "de": "Sich an die Verkehrsregeln zu halten und nicht zu schnell zu fahren."
             },
             {
-              "id": "h5-st39-q2b",
-              "zh": "车会自动锁上。",
+              "id": "h5-st38-q3b",
+              "zh": "多买几种保险。",
               "words": [
-                "车|che1",
-                "会|hui4",
-                "自动|zi4 dong4",
-                "锁|suo3",
-                "上|shang4"
+                "多|duo1",
+                "买|mai3",
+                "几|ji3",
+                "种|zhong3",
+                "保险|bao3 xian3"
               ],
-              "spoken": "che1/hui4/zi4 dong4/suo3/shang4 .",
-              "de": "Es schließt sich von selbst ab."
+              "spoken": "duo1/mai2/ji2/zhong2/bao2 xian3 .",
+              "de": "Mehr Versicherungen abzuschließen."
             },
             {
-              "id": "h5-st39-q2c",
-              "zh": "手机会响。",
+              "id": "h5-st38-q3c",
+              "zh": "开车时多打电话。",
               "words": [
-                "手机|shou3 ji1",
-                "会|hui4",
-                "响|xiang3"
+                "开车|kai1 che1",
+                "时|shi2",
+                "多|duo1",
+                "打电话|da3 dian4 hua4"
               ],
-              "spoken": "shou3 ji1/hui4/xiang3 .",
-              "de": "Das Handy klingelt."
+              "spoken": "kai1 che1/shi2/duo1/da3 dian4 hua4 .",
+              "de": "Beim Fahren mehr zu telefonieren."
             }
           ],
           "answer": 0
         },
         {
-          "q": "Was passiert, wenn es kein Netz gibt?",
+          "q": "Was soll man nach einem Unfall zuerst tun?",
           "options": [
-            "Das Rad funktioniert trotzdem normal.",
-            "Das Schloss geht nicht mehr auf.",
-            "Der Bildschirm wird dunkel."
+            "den Unfallort sichern und die Polizei rufen",
+            "sofort weiterfahren",
+            "den anderen Fahrer anrufen"
           ],
           "answer": 0,
-          "at": "h5-st39-09"
-        },
-        {
-          "type": "zh",
-          "from": "h5-st39-10",
-          "at": "h5-st39-12",
-          "q": {
-            "id": "h5-st39-q3",
-            "zh": "新车多少钱？",
-            "words": [
-              "新|xin1",
-              "车|che1",
-              "多少|duo1 shao5",
-              "钱|qian2"
-            ],
-            "spoken": "xin1/che1/duo1 shao5/qian2 ?",
-            "de": "Was kostet das neue Rad?"
-          },
-          "options": [
-            {
-              "id": "h5-st39-q3a",
-              "zh": "三千九百九十九元。",
-              "words": [
-                "三|san1",
-                "千|qian1",
-                "九|jiu3",
-                "百|bai3",
-                "九|jiu3",
-                "十|shi2",
-                "九|jiu3",
-                "元|yuan2"
-              ],
-              "spoken": "san1/qian1/jiu2/bai2/jiu3/shi2/jiu3/yuan2 .",
-              "de": "3.999 Yuan."
-            },
-            {
-              "id": "h5-st39-q3b",
-              "zh": "两千五百元。",
-              "words": [
-                "两|liang3",
-                "千|qian1",
-                "五|wu3",
-                "百|bai3",
-                "元|yuan2"
-              ],
-              "spoken": "liang3/qian1/wu2/bai3/yuan2 .",
-              "de": "2.500 Yuan."
-            },
-            {
-              "id": "h5-st39-q3c",
-              "zh": "八千元。",
-              "words": [
-                "八|ba1",
-                "千|qian1",
-                "元|yuan2"
-              ],
-              "spoken": "ba1/qian1/yuan2 .",
-              "de": "8.000 Yuan."
-            }
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was plant die Firma für Ende Mai?",
-          "options": [
-            "Kunden in Peking das Rad fahren zu lassen",
-            "den Preis zu senken",
-            "ein rotes Rad zu verkaufen"
-          ],
-          "answer": 0,
-          "at": "h5-st39-12"
+          "at": "h5-st38-11"
         },
         {
           "type": "pairs",
           "words": [
-            "研发|yan2 fa1",
-            "电池|dian4 chi2",
-            "自动|zi4 dong4",
-            "显示|xian3 shi4"
+            "事故|shi4 gu4",
+            "超速|chao1 su4",
+            "通行|tong1 xing2",
+            "限制|xian4 zhi4"
           ]
         }
       ],

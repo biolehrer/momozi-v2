@@ -544,32 +544,39 @@
         "感情|gan3 qing2"
       ]
     },
-    "电动|dian4 dong4": {
+    "车主|che1 zhu3": {
       "wrong": [
-        "电视|dian4 shi4",
-        "动物|dong4 wu4",
-        "电脑|dian4 nao3"
+        "主人|zhu3 ren2",
+        "车站|che1 zhan4",
+        "主要|zhu3 yao4"
       ]
     },
-    "全新|quan2 xin1": {
+    "超速|chao1 su4": {
       "wrong": [
-        "全部|quan2 bu4",
-        "新鲜|xin1 xian1",
-        "完全|wan2 quan2"
+        "超市|chao1 shi4",
+        "速度|su4 du4",
+        "快速|kuai4 su4"
       ]
     },
-    "自动|zi4 dong4": {
+    "合法|he2 fa3": {
       "wrong": [
-        "自己|zi4 ji3",
-        "运动|yun4 dong4",
-        "自然|zi4 ran2"
+        "合适|he2 shi4",
+        "方法|fang1 fa3",
+        "法律|fa3 lv4"
       ]
     },
-    "试用|shi4 yong4": {
+    "无效|wu2 xiao4": {
       "wrong": [
-        "使用|shi3 yong4",
-        "考试|kao3 shi4",
-        "有用|you3 yong4"
+        "有效|you3 xiao4",
+        "无聊|wu2 liao2",
+        "效果|xiao4 guo3"
+      ]
+    },
+    "法院|fa3 yuan4": {
+      "wrong": [
+        "医院|yi1 yuan4",
+        "院子|yuan4 zi5",
+        "法律|fa3 lv4"
       ]
     }
   }

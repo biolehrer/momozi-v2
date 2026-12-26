@@ -1442,38 +1442,60 @@
       }
     },
     {
-      "id": "h5-g360",
+      "id": "h5-g330",
       "level": 5,
-      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 392",
-      "title": "Zwei Verben, ein Zusammenhang: 生病住院了",
-      "summary": "Zwei Verbgruppen stehen direkt hintereinander, ohne 因为, 但是 oder 如果 dazwischen. Wie sie zusammenhängen, versteht man aus dem Sinn: Grund und Folge, ein Gegensatz oder eine Bedingung. 她生病住院了。 Sie ist krank geworden und liegt deshalb im Krankenhaus.",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Notrufe 110, 119, 120",
+      "summary": "In China ruft man unter 110 (yāo yāo líng) die Polizei, unter 119 (yāo yāo jiǔ) die Feuerwehr und unter 120 (yāo èr líng) den Rettungswagen, den 救护车 (jiùhùchē). Für Verkehrsunfälle gibt es zusätzlich die 122 (yāo èr èr). Alle vier Nummern kosten nichts.",
       "explain": [
-        "Grund und Folge: Das Erste ist der Grund für das Zweite. 车没电停在了路上 (chē méi diàn tíng zài le lùshang) „das Rad hatte keinen Strom mehr und blieb auf der Straße stehen“.",
-        "Gegensatz: Man tut das Erste, und das Zweite passt nicht dazu. 他去开会忘了带电脑 (tā qù kāihuì wàng le dài diànnǎo) „er ging zur Sitzung und hat den Laptop vergessen“.",
-        "Bedingung: Das Erste nennt den Fall, das Zweite, was man dann tut. 有问题找小陈 (yǒu wèntí zhǎo Xiǎo Chén) „wenn es ein Problem gibt, wende dich an Xiao Chen“. Das ist kürzer als 如果有问题，就找小陈 und im Gespräch sehr häufig.",
-        "Du kennst schon Verbgruppen hintereinander, die sagen, wie oder wozu man etwas tut: 骑车上班 „mit dem Rad zur Arbeit fahren“. Hier geht es dagegen um warum, trotzdem oder wann."
+        "In Telefonnummern liest man die Eins als 幺 (yāo), nicht als 一 (yī), damit man sie nicht mit 七 (qī) verwechselt. Man sagt also 打幺幺零 (dǎ yāo yāo líng) „110 wählen“.",
+        "Die 110 gibt es seit dem 10. Januar 1986: An diesem Tag nahm die Polizei in Guangzhou den ersten Anruf an (Xinhua, 10.01.2026). Seit 2021 ist der 10. Januar in China der Tag der Volkspolizei, 中国人民警察节 (Zhōngguó rénmín jǐngchá jié).",
+        "Am Telefon nennt man zuerst den Ort und dann, was passiert ist und ob jemand verletzt ist. Gibt es bei einem Unfall Verletzte, hält der Fahrer sofort an, lässt den Unfallort, den 现场 (xiànchǎng), so, wie er ist, hilft den Verletzten und ruft die Polizei; so verlangt es das Straßenverkehrsgesetz, Artikel 70."
       ],
       "patterns": [
         {
-          "form": "Verb 1 + Verb 2: Grund und Folge",
-          "de": "weil …, darum …"
+          "form": "打110 (dǎ yāo yāo líng) 报警 (bàojǐng)",
+          "de": "die Polizei rufen"
         },
         {
-          "form": "Verb 1 + Verb 2: Gegensatz",
-          "de": "…, aber …"
+          "form": "打120 (dǎ yāo èr líng)",
+          "de": "den Rettungswagen rufen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g331",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 355",
+      "title": "Laut: 据",
+      "summary": "据 (jù) heißt „laut, nach Angaben von“. Es steht vorn im Satz und nennt, woher man etwas weiß: 据警察说，那辆车超速了。 Laut Polizei war der Wagen zu schnell.",
+      "explain": [
+        "Auf 据 folgt eine Quelle mit 说 oder ein Wort des Erfahrens: 据医生说 „laut Arzt“, 据了解 (jù liǎojiě) „wie man erfahren hat“, 据调查 (jù diàochá) „laut Untersuchung“.",
+        "据 klingt sachlich und passt zu Polizei, Nachrichten und Berichten. Im Gespräch sagt man eher 听 … 说 „ich habe von … gehört“.",
+        "Mit 据 gibt man weiter, was ein anderer sagt oder herausgefunden hat. Man sagt damit nicht, ob man es selbst glaubt."
+      ],
+      "patterns": [
+        {
+          "form": "据 + Person + 说，…",
+          "de": "laut …, nach Aussage von …"
         },
         {
-          "form": "Verb 1 + Verb 2: Bedingung",
-          "de": "wenn …, dann …"
+          "form": "据了解 (jù liǎojiě) / 据调查 (jù diàochá)，…",
+          "de": "wie man erfahren hat / laut Untersuchung"
         }
       ],
       "examples": [
-        "h5-l61-s42",
-        "h5-l61-s43",
-        "h5-l61-s44"
+        "h5-l56-s20",
+        "h5-l56-s21",
+        "h5-l56-s22"
       ],
       "pitfalls": [
-        "Die Reihenfolge folgt dem Geschehen: erst der Grund oder der Fall, dann die Folge. 生病住院 (shēngbìng zhùyuàn), nicht 住院生病 (zhùyuàn shēngbìng)."
+        "Die eigene Meinung leitet 据 nicht ein: nicht 据我说, sondern 我认为 oder 我觉得."
       ],
       "reviewed": {
         "by": "Claude",
@@ -1481,27 +1503,144 @@
       }
     },
     {
-      "id": "h5-g361",
+      "id": "h5-g332",
       "level": 5,
-      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
-      "title": "Kultur: Leihräder und E-Autos",
-      "summary": "In chinesischen Städten stehen an fast jeder U-Bahn-Station Leihräder, 共享单车 (gòngxiǎng dānchē). Man scannt mit dem Handy den QR-Code am Rad, fährt los und stellt es am Ziel wieder ab. Bezahlt wird nach Fahrzeit, ebenfalls mit dem Handy.",
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 354",
+      "title": "Aufgrund, mit: 凭",
+      "summary": "凭 (píng) heißt „aufgrund von, gestützt auf“: Es nennt das, worauf man sich verlässt, oft einen Beleg oder ein Können. 凭路口的视频，交警很快就知道是谁的错。 Anhand des Videos der Kreuzung wusste die Verkehrspolizei schnell, wer schuld war.",
       "explain": [
-        "Laut der Pekinger Verkehrskommission fuhren die Menschen in Peking 2024 über 1,1 Milliarden Mal mit Leihrädern, im Schnitt gut drei Millionen Fahrten am Tag (新京报 (Xīnjīngbào), 3. Juni 2025). Am häufigsten ist der kurze Weg von der U-Bahn nach Hause, der „letzte Kilometer“: 最后一公里 (zuìhòu yì gōnglǐ).",
-        "Abstellen soll man das Rad nur in den markierten Flächen am Straßenrand, damit Gehwege frei bleiben. Viele fahren morgens mit dem Leihrad zur U-Bahn und abends wieder zurück.",
-        "Auch Autos werden elektrisch: Autos mit „neuer Energie“, 新能源汽车 (xīnnéngyuán qìchē), meist Elektroautos, erkennt man am grünen Nummernschild. Laut dem Ministerium für öffentliche Sicherheit gab es Ende 2025 in China fast 44 Millionen davon, gut zwölf Prozent aller Autos; 2025 war fast jedes zweite neu zugelassene Auto eines (新华社 (Xīnhuáshè), 26. Januar 2026)."
+        "Oft steht 凭 vor einem Ausweis oder Beleg, den man vorzeigt: 凭身份证 (píng shēnfènzhèng) 进去 „mit dem Ausweis hineinkommen“, 凭票 (píng piào) „gegen Vorlage der Karte“.",
+        "凭什么 (píng shénme) fragt empört „mit welchem Recht?, wieso eigentlich?“: 你凭什么说是我的错？ Wie kommst du dazu zu sagen, es sei mein Fehler?",
+        "凭 nennt auch das eigene Können: 凭自己的努力 „aus eigener Kraft“. Mit 光 (guāng) davor heißt es „allein aufgrund von“: 光凭他说的不行 „nur auf seine Worte hin geht das nicht“."
       ],
       "patterns": [
         {
-          "form": "共享单车 (gòngxiǎng dānchē)",
-          "de": "Leihrad"
+          "form": "凭 + Beleg / Können，…",
+          "de": "aufgrund von …, mit …"
         },
         {
-          "form": "新能源汽车 (xīnnéngyuán qìchē)",
-          "de": "Auto mit „neuer Energie“, meist Elektroauto"
+          "form": "凭什么 (píng shénme) + …？",
+          "de": "mit welchem Recht …?, wieso …?"
+        }
+      ],
+      "examples": [
+        "h5-l57-s38",
+        "h5-l57-s39",
+        "h5-l57-s40"
+      ],
+      "pitfalls": [
+        "凭什么 klingt hart und vorwurfsvoll. Wer nur freundlich nach dem Grund fragt, sagt 为什么."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g333",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 356",
+      "title": "Gemäß: 依据",
+      "summary": "依据 (yījù) heißt „gemäß, gestützt auf“: Es nennt die Grundlage, nach der man entscheidet oder urteilt, oft ein Gesetz, eine Regel oder einen Beleg. 依据法律，那个车主要承担全部责任。 Nach dem Gesetz muss der Halter die ganze Verantwortung tragen.",
+      "explain": [
+        "依据 klingt förmlich und steht vor allem in Texten von Ämtern, Gerichten und Versicherungen. Im Alltag sagt man meist 根据 (Lektion {lektion:h3-g84}).",
+        "依据 ist auch ein Nomen, „Grundlage, Beleg“: 有什么依据？ „Worauf stützt sich das?“ So fragt man nach, wenn jemand etwas behauptet."
+      ],
+      "patterns": [
+        {
+          "form": "依据 + Gesetz / Regel / Beleg，…",
+          "de": "gemäß …, nach …"
+        },
+        {
+          "form": "有 / 没有 + 依据",
+          "de": "eine / keine Grundlage haben"
+        }
+      ],
+      "examples": [
+        "h5-l59-s35",
+        "h5-l59-s36",
+        "h5-l59-s37"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g334",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 354, 355, 356",
+      "title": "Gegenüberstellung: 根据, 据, 凭, 依据",
+      "summary": "Alle vier nennen, worauf sich etwas stützt. Sie unterscheiden sich darin, was folgt und wie förmlich sie klingen.",
+      "explain": [
+        "根据 (Lektion {lektion:h3-g84}) ist das gewöhnliche „nach, gemäß“, im Alltag wie im Text. 依据 (Lektion {lektion:h5-g333}) sagt dasselbe förmlich, in Gesetzen, Bescheiden und Verträgen.",
+        "据 (Lektion {lektion:h5-g331}) nennt, von wem man etwas weiß: 据 + Person + 说. 凭 (Lektion {lektion:h5-g332}) nennt den Beleg oder das Können, auf das man sich verlässt, und mit 凭什么 fragt man empört nach dem Recht dazu."
+      ],
+      "patterns": [
+        {
+          "form": "根据 / 依据 + Grundlage，…",
+          "de": "nach …, gemäß …"
+        },
+        {
+          "form": "据 + Person + 说，…",
+          "de": "laut …"
+        },
+        {
+          "form": "凭 + Beleg，…",
+          "de": "anhand von …, mit …"
         }
       ],
       "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "根据",
+            "text": "Das gewöhnliche „nach, gemäß“ für eine Grundlage, im Alltag wie im Text.",
+            "sentence": "h5-l59-s41"
+          },
+          {
+            "label": "据",
+            "text": "Nennt, von wem man etwas weiß oder wer etwas herausgefunden hat.",
+            "sentence": "h5-l59-s42"
+          },
+          {
+            "label": "凭",
+            "text": "Nennt den Beleg oder das Können, auf das man sich verlässt.",
+            "sentence": "h5-l59-s43"
+          },
+          {
+            "label": "依据",
+            "text": "Förmlich für Gesetz, Regel oder Beleg, nach dem entschieden wird.",
+            "sentence": "h5-l59-s44"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Lena erzählt Haorans Mutter, was der Anwalt gesagt hat.",
+            "answer": "h5-l59-s42",
+            "wrong": [
+              "h5-l59-s43"
+            ],
+            "why": "Lena nennt, von wem sie es weiß: 据 + Person + 说. 凭 nennt einen Beleg, auf den man sich stützt."
+          },
+          {
+            "situation": "Haoran zeigt auf das Video: Mehr braucht es nicht, um den Schuldigen zu erkennen.",
+            "answer": "h5-l59-s43",
+            "wrong": [
+              "h5-l59-s42"
+            ],
+            "why": "Das Video ist der Beleg, auf den man sich verlässt: Das sagt 凭. 据 gibt nur weiter, was jemand gesagt hat."
+          },
+          {
+            "situation": "In einem amtlichen Text steht, was die Verkehrsregeln vorschreiben.",
+            "answer": "h5-l59-s44",
+            "wrong": [
+              "h5-l59-s42"
+            ],
+            "why": "Ein amtlicher Text nennt die Vorschrift förmlich mit 依据. 据 gibt wieder, was jemand gesagt oder herausgefunden hat."
+          }
+        ]
+      },
       "reviewed": {
         "by": "Claude",
         "date": "2026-12-26"
