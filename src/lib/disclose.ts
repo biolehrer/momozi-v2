@@ -1,6 +1,7 @@
-// Aufklappen wie auf Apples Seiten: Die Höhe gleitet ohne Überschwingen auf, und der Inhalt blendet dabei weich ein,
-// statt auf einen Schlag dazustehen. Beim Zuklappen blendet er zuerst aus, dann schließt sich die Höhe ebenso weich.
-// Beides hängt an einem Fortschritt t (0 zu, 1 offen): Wird mittendrin umgekehrt, läuft es von der Stelle aus zurück.
+// Aufklappen wie auf Apples Seiten: Die Höhe gleitet ohne Überschwingen auf, und der Inhalt erscheint dabei in
+// Lesereihenfolge, Zeile für Zeile von links nach rechts (lib/reveal.ts), statt auf einen Schlag dazustehen. Beim
+// Zuklappen blendet er zuerst aus, dann schließt sich die Höhe ebenso weich. Die Höhe hängt an einem Fortschritt t (0 zu,
+// 1 offen): Wird mittendrin umgekehrt, läuft sie von der Stelle aus zurück.
 //   <details {@attach disclose}>   ein <details> (Optionen, Lehrplan, Grammatik, Kultur, Abschlusstest …)
 //   {#if open}<p transition:unfold>   ein Bereich, der per Knopf erscheint („Weitere Bedeutungen“, „Mehr dazu“ …)
 // Ohne Web Animations oder bei „Bewegung reduzieren“ klappt es sofort bzw. blendet nur kurz über.
@@ -8,6 +9,7 @@
 // CSS, dass es schon zugeht, etwa damit ein Pfeil gleich zurückdreht: `details[open]:not([data-closing])`.
 import type { EasingFunction, TransitionConfig } from 'svelte/transition'
 import { FADE_MS, still } from './motion'
+import { reveal } from './reveal'
 
 /** Kurve wie CSS cubic-bezier(x1, y1, x2, y2): Weg über der Zeit, beide 0…1 */
 export function bezier(x1: number, y1: number, x2: number, y2: number): EasingFunction {
@@ -45,10 +47,13 @@ export function bezier(x1: number, y1: number, x2: number, y2: number): EasingFu
 export const FOLD_EASE = bezier(0.4, 0, 0.2, 1)
 export const FOLD_CSS = 'cubic-bezier(0.4, 0, 0.2, 1)'
 
-/** ab diesem Anteil der Höhe wird der Inhalt sichtbar; beim Zuklappen ist er hier schon fort */
+/** Inhalt beginnt so viel später als die Höhe (ms): die erste Zeile braucht etwas Platz */
+const REVEAL_DELAY = 40
+
+/** beim Zuklappen ist der Inhalt ab diesem Anteil der Höhe schon fort */
 const FADE_FROM = 0.3
 
-/** Deckkraft des Inhalts beim Fortschritt t: erst wenn etwas Platz da ist, weich bis zum Ende */
+/** Deckkraft des Inhalts beim Zuklappen über dem Fortschritt t: weich aus, bevor die Höhe ganz zu ist */
 export function foldFade(t: number): number {
   const u = Math.min(1, Math.max(0, (t - FADE_FROM) / (1 - FADE_FROM)))
   return u * u * (3 - 2 * u)
@@ -75,6 +80,7 @@ export function disclose(details: HTMLDetailsElement) {
   const summary = details.querySelector(':scope > summary')
   if (!summary) return
   let anims: Animation[] = []
+  let shows: ReturnType<typeof reveal>[] = []
   /** Fortschritt gerade jetzt (läuft mit der Animation) */
   let now: () => number = () => (details.open ? 1 : 0)
   /** gerade am Zuklappen (details.open ist dabei noch an) */
@@ -89,6 +95,9 @@ export function disclose(details: HTMLDetailsElement) {
     const from = anims.length ? now() : opening ? 0 : 1
     for (const a of anims) a.cancel()
     anims = []
+    // Zuklappen hält das Aufziehen an und blendet von dort aus; Aufklappen beginnt es neu
+    for (const r of shows) opening ? r.clear() : r.stop()
+    if (opening) shows = []
     closing = !opening
     details.toggleAttribute('data-closing', closing)
     if (opening) details.open = true
@@ -108,20 +117,28 @@ export function disclose(details: HTMLDetailsElement) {
         steps.map((t) => ({ height: `${closed + (full - closed) * t}px` })),
         timing,
       ),
-      ...body(details).map((el) =>
-        el.animate(
-          steps.map((t) => ({ opacity: foldFade(t) })),
-          timing,
-        ),
-      ),
+      // zu: von dort aus ausblenden, wo das Aufziehen gerade steht
+      ...(opening
+        ? []
+        : body(details).map((el) =>
+            el.animate(
+              steps.map((t) => ({ opacity: foldFade(t) })),
+              timing,
+            ),
+          )),
     ]
+    if (opening) shows = body(details).map((el) => reveal(el, REVEAL_DELAY))
     const main = anims[0]
     now = () => {
       const p = Math.min(1, Number(main.currentTime ?? 0) / Math.max(1, ms))
       return from + (to - from) * FOLD_EASE(p)
     }
     main.onfinish = () => {
-      if (closing) details.open = false
+      if (closing) {
+        details.open = false
+        for (const r of shows) r.clear()
+        shows = []
+      }
       closing = false
       details.removeAttribute('data-closing')
       details.style.overflow = ''
@@ -141,14 +158,21 @@ export function disclose(details: HTMLDetailsElement) {
 export function unfold(node: Element): (o?: { direction?: 'in' | 'out' | 'both' }) => TransitionConfig {
   // einmal messen: Kehrt der Übergang mittendrin um, trägt das Element schon die Zwischenwerte
   let size: ReturnType<typeof measure> | null = null
+  let show: ReturnType<typeof reveal> | null = null
   return (o) => {
     if (still()) return { duration: FADE_MS, css: (t) => `opacity: ${t}` }
-    const { h, box, from, to } = (size ??= measure(node as HTMLElement))
+    const el = node as HTMLElement
+    const { h, box, from, to } = (size ??= measure(el))
+    const opening = o?.direction !== 'out'
+    // herein: Zeile für Zeile aufziehen; hinaus: dort anhalten und ausblenden
+    show?.[opening ? 'clear' : 'stop']()
+    if (opening) show = reveal(el, REVEAL_DELAY)
     return {
-      duration: foldMs(h + box['padding-top'] + box['padding-bottom'], o?.direction !== 'out'),
+      duration: foldMs(h + box['padding-top'] + box['padding-bottom'], opening),
       easing: FOLD_EASE,
       css: (t) =>
-        `overflow: hidden; box-sizing: content-box; min-height: 0; height: ${t * h}px; opacity: ${foldFade(t)}; ` +
+        `overflow: hidden; box-sizing: content-box; min-height: 0; height: ${t * h}px; ` +
+        (opening ? '' : `opacity: ${foldFade(t)}; `) +
         Object.entries(box)
           .map(([k, v]) => `${k}: ${t * v}px; `)
           .join('') +
