@@ -21,7 +21,7 @@ import {
   type VariantRef,
 } from '../content.ts'
 import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
-import { pickForReview, sentenceItem, SPEAK_FORM, wasShaky, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
+import { isDue, pickForReview, sentenceItem, SPEAK_FORM, wasShaky, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
 import { MASTERY_SIZE, MASTERY_WORDS } from '../path/mastery.ts'
 import { tasksPerUnit, type SkippedUnit } from '../path/placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
@@ -75,14 +75,17 @@ export interface AudioCheck {
 /** Aus der Lernkartei in eine neue Lektion: höchstens so viele fällige Wörter und Sätze */
 const LESSON_REVIEW_WORDS = 3
 const LESSON_REVIEW_SENTENCES = 3
-/** freie Wiederholung im Pfad */
-export const REVIEW_ITEMS = 12
-export const REVIEW_SIZE = 16
 /**
  * so viele Wörter, die zuletzt beim Nachsprechen schwerfielen (Schwäche mindestens SPEAK_WEAK, also zweimal nicht
  * geschafft), nimmt eine Wiederholung zusätzlich mit; ihre Sprechübung kommt dann bevorzugt (addSpeaking)
  */
 export const REVIEW_SPEAK_WORDS = 2
+/**
+ * freie Wiederholung („Wiederholen“ unter „Üben“): höchstens so viele Wörter und Sätze, so viele wie eine Portion in
+ * „Zeichen üben“ (PORTION in lib/zeichen/order.ts); Platz für Paare und Wörter, die beim Nachsprechen schwerfielen
+ */
+export const REVIEW_ITEMS = 20
+export const REVIEW_SIZE = REVIEW_ITEMS + REVIEW_SPEAK_WORDS + 1
 export const SPEAK_WEAK = 1
 const PRACTICE_LESSON_SIZE = 24
 /** gemischte Runde einer geschafften Lektion mit Teilen: so viele Sätze daraus */
@@ -399,15 +402,16 @@ export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], 
 }
 
 /**
- * Freie Wiederholung: die fälligsten und schwächsten Wörter und Sätze aus der Lernkartei (aufgefüllt mit den
- * schwächsten, wenn wenig fällig ist), jedes in der Form, in der es zuletzt schwerfiel (Hören, Lesen, Bauen …), dazu bis
- * zu REVIEW_SPEAK_WORDS Wörter, die beim Nachsprechen schwerfielen. `reached`: Pfad-Stelle der nächsten offenen Lektion
+ * Freie Wiederholung: die fälligen Wörter und Sätze aus der Lernkartei, schwächste zuerst, höchstens REVIEW_ITEMS, und
+ * jedes davon kommt dran. Ist wenig fällig, bleibt die Runde kurz; nur wenn gar nichts fällig ist, übt sie freiwillig die
+ * schwächsten. Jedes Element in der Form, in der es zuletzt schwerfiel (Hören, Lesen, Bauen …), dazu bis zu
+ * REVIEW_SPEAK_WORDS Wörter, die beim Nachsprechen schwerfielen. `reached`: Pfad-Stelle der nächsten offenen Lektion
  * (alles davor gilt als gelernt).
  */
 export function planForReview(c: CourseIndex, reached: number, items: readonly MemoryItem[], now: number, audio: AudioCheck, seed: number): Exercise[] {
   const rng = makeRng(seed)
   const usable = items.filter((i) => (isWord(i.id) ? c.words.has(i.id.slice(2)) : c.sentences.has(i.id.slice(2))))
-  const set = splitItems(pickForReview(usable, REVIEW_ITEMS, now), () => true)
+  const set = splitItems(pickForReview(usable, REVIEW_ITEMS, now, !usable.some((i) => isDue(i, now))), () => true)
   const known = new Set([...knownBefore(c.path, reached), ...usable.filter((i) => isWord(i.id)).map((i) => i.id.slice(2))])
   const sentences = [...new Set([...sentencesBefore(c.path, reached), ...usable.filter((i) => isSentence(i.id)).map((i) => i.id.slice(2))])]
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
@@ -420,7 +424,7 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
     .sort((a, b) => (b.weak?.[SPEAK_FORM] ?? 0) - (a.weak?.[SPEAK_FORM] ?? 0) || a.last - b.last)
     .slice(0, REVIEW_SPEAK_WORDS)
     .map((i) => i.id.slice(2))
-  return withSilent(planPractice(set, ctx, { words: speakWeak, sentences: [] }, REVIEW_SIZE), ctx)
+  return withSilent(planPractice(set, ctx, { words: speakWeak, sentences: [] }, REVIEW_SIZE, true), ctx)
 }
 
 /**

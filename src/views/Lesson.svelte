@@ -58,7 +58,7 @@
   import { course } from '../lib/course.svelte'
   import { insertKind, lessonRange, partCount, trainingLessons, type LessonKind } from '../lib/content'
   import { autoplayOn, hearing } from '../lib/audio/hearing.svelte'
-  import { dueOf, isListening, shownExercise, type Exercise } from '../lib/lesson/exercises'
+  import { dueOf, shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, noteSpoken, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { sentenceItem, SPEAK_FORM, wordItem } from '../lib/memory'
   import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
@@ -860,24 +860,15 @@
       {#key `${step}:${swap}`}
         {@const ex = current}
         {@const due = dueOf(ex)}
-        <!-- Hörübung mit stiller Fassung: „Gerade nicht hören“ gleich hier, nicht nur im Zahnrad (wie „Gerade nicht“ beim Sprechen) -->
-        {@const hearOff = !feedback && isListening(ex) && !!shown && shownExercise(shown.ex, true) !== shown.ex}
         <div class="card-in" in:taskIn out:taskOut>
-          {#if due || hearOff}
+          {#if due}
             <div class="task-tags">
               <!-- Fälliges aus der Lernkartei (planLesson): als Wiederholung gekennzeichnet, mit dem Grund -->
-              {#if due}
-                <p class="due-tag">
-                  <Icon name="replay" size={15} stroke={2.25} /><span
-                    ><strong>Wiederholung</strong> · {due === 'shaky' ? 'hat zuletzt gewackelt' : 'von früher'}</span
-                  >
-                </p>
-              {/if}
-              {#if hearOff}
-                <button class="hear-off" onclick={() => setHearingPaused(true)} aria-label="Gerade nicht hören: Hörübungen in dieser Runde lesen">
-                  <Icon name="speakerOff" size={15} stroke={2.25} /><span>Gerade nicht hören</span>
-                </button>
-              {/if}
+              <p class="due-tag">
+                <Icon name="replay" size={15} stroke={2.25} /><span
+                  ><strong>Wiederholung</strong> · {due === 'shaky' ? 'hat zuletzt gewackelt' : 'von früher'}</span
+                >
+              </p>
             </div>
           {/if}
           {#if ex.kind === 'word-intro'}
@@ -1248,22 +1239,6 @@
     color: var(--accent);
     font-size: 0.82rem;
     line-height: 1.3;
-  }
-  /* zurückhaltend grau wie „Gerade nicht“ beim Sprechen, rechts neben dem Schild „Wiederholung“ */
-  .hear-off {
-    margin-left: auto;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 3px 10px 3px 8px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: transparent;
-    color: var(--muted);
-    font: inherit;
-    font-size: 0.82rem;
-    line-height: 1.3;
-    cursor: pointer;
   }
   .loading {
     padding-top: 30vh;

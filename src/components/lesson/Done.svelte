@@ -21,7 +21,7 @@
   import { isIconName } from '../../lib/icons'
   import type { UnitDone } from '../../lib/progress'
   import { streak, streakStep } from '../../lib/streak.svelte'
-  import { taskIn } from '../../lib/lesson/task-slide'
+  import { screenIn, taskIn } from '../../lib/lesson/task-slide'
 
   let {
     title,
@@ -101,8 +101,8 @@
     <UnitRecap {unit} {recap} />
   </div>
 {:else}
-  <!-- kommt wie eine neue Aufgabe von rechts (lib/lesson/task-slide.ts), auch direkt nach der letzten Aufgabe -->
-  <div class="done done-screen" class:with-brush={!!(unit && recap)} in:taskIn|global>
+  <!-- blendet nur ein, ohne zu gleiten (lib/lesson/task-slide.ts, screenIn): das Ende der Runde, keine weitere Aufgabe -->
+  <div class="done done-screen" class:with-brush={!!(unit && recap)} in:screenIn|global>
     {#if unit && recap}
       <div class="brush-box">
         <UnitBrush hanzi={recap.hanzi} pinyin={recap.pinyin} meaning={recap.meaning} number={unit.number} icon={unit.icon} />

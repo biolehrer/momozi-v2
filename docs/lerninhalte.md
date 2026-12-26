@@ -848,7 +848,7 @@ In jeder Stufe zeigen die Vorstellung neuer Wörter und die Lösung nach einer A
 
 ### Gedächtnis
 
-`src/lib/memory.ts` ist eine Lernkartei für Wörter und Sätze. Nach jeder Runde zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ im Tab „Üben“ holt fällige und schwache Elemente zuerst. Ein Tagesziel gibt es bewusst nicht.
+`src/lib/memory.ts` ist eine Lernkartei für Wörter und Sätze. Nach jeder Runde zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ im Tab „Üben“ fragt die fälligen Elemente ab, schwächste zuerst, höchstens 20 je Runde (wie eine Portion in „Zeichen üben“); ist wenig fällig, bleibt die Runde kurz. Nur wenn nichts fällig ist, übt sie freiwillig die schwächsten. Ein Tagesziel gibt es bewusst nicht.
 
 Schwächen je Übungsform (`weak` in `MemoryItem`): Die Kartei merkt sich je Wort und Satz, in welcher Form der erste Versuch danebenging (Wörter: Lesen `zh-de`, Hören `audio-zh`, ins Chinesische `de-zh`; Sätze: R, H, B, D; Nachsprechen `speak`, zählt halb). Wiederholungen fragen ein Element dann in seiner schwächsten Form ab (`PlanContext.weakForm`), neue Wörter und Sätze nicht. „Wiederholen“ nennt den Bereich, der gerade am schwersten fällt (`weakestAreas` in `src/lib/weak-areas.ts`); Sprechen zählt dabei nicht mit, weil die Prüfung ohne KI auch richtig Gesprochenes manchmal ablehnt.
 
