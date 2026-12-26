@@ -13,8 +13,9 @@
   // Feder nach dem Weg: glideResponse); die übrigen rücken weich nach, nur verschoben, nie gestreckt (`shift`), und
   // Satzzeichen blenden erst ein, wenn der Baustein angekommen ist. Im Antwortfeld lassen sich Bausteine ziehen: Der
   // gezogene hebt sich an, und die anderen machen schon beim Ziehen Platz an der Stelle, wo er landet
-  // (lib/lesson/reorder.ts). Aus dem Feld heraus gezogen, ist er wieder in der Auswahl. Ziehen gibt es nur im
-  // Antwortfeld: In der Auswahl soll Wischen weiter die Seite bewegen.
+  // (lib/lesson/reorder.ts). Aus dem Feld heraus gezogen, ist er wieder in der Auswahl. Ebenso lässt sich ein Baustein
+  // aus der Auswahl ins Feld ziehen: Über dem Feld bekommt er dort seinen Platz, daneben folgt er dem Finger in der
+  // Auswahl und gleitet beim Loslassen zurück. Darum bewegt Wischen auf Bausteinen nie die Seite.
   import { onDestroy, onMount, tick, type Snippet } from 'svelte'
   import type { AnimationConfig } from 'svelte/animate'
   import Hanzi from '../Hanzi.svelte'
@@ -66,8 +67,9 @@
    * Ziehen im Antwortfeld: Erst ab 8 px Bewegung wird aus dem Antippen ein Ziehen. Der Baustein folgt dem Finger
    * (tx, ty: Verschiebung gegenüber seinem Platz in der Reihe), die anderen rücken dabei schon so, wie die Reihe nach
    * dem Loslassen aussähe (order). out: außerhalb des Felds, dann geht er beim Loslassen zurück in die Auswahl.
+   * bank: aus der Auswahl gepackt; außerhalb des Felds steht er dann nicht in order und folgt dem Finger in der Auswahl.
    */
-  let drag = $state<{ id: number; tx: number; ty: number; order: number[]; out: boolean } | null>(null)
+  let drag = $state<{ id: number; tx: number; ty: number; order: number[]; out: boolean; bank: boolean } | null>(null)
   /** wo der Finger den Baustein gepackt hat (Abstand zu seiner linken oberen Ecke) */
   let press: { id: number; x: number; y: number; pointer: number; gx: number; gy: number } | null = null
   /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */
@@ -146,8 +148,8 @@
    * Platz eines Bausteins in der Reihe, ohne laufende Bewegungen (offsetLeft/offsetTop sehen keine Transforms): Daran
    * misst sich die Stelle, an der der gezogene landet, ohne dass die gerade rückenden Nachbarn ihn zappeln lassen.
    */
-  function slot(id: number, box: DOMRect) {
-    const el = tileEl('line', id)
+  function slot(id: number, box: DOMRect, where: 'line' | 'bank' = 'line') {
+    const el = tileEl(where, id)
     return el ? { left: box.left + el.offsetLeft, top: box.top + el.offsetTop, width: el.offsetWidth, height: el.offsetHeight } : null
   }
 
@@ -161,14 +163,21 @@
     const box = line.getBoundingClientRect()
     // etwas Spielraum über und unter dem Feld, damit man es mit dem Finger nicht knapp verfehlt
     const inside = e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top - 24 && e.clientY <= box.bottom + 24
+    const fromBank = drag?.bank ?? !chosen.includes(p.id)
     const order = drag?.order ?? chosen
     const rest = order.filter((x) => x !== p.id)
-    const next = inside ? moved([...rest, p.id], rest.length, dropIndex(rest.flatMap((x) => slot(x, box) ?? []), e.clientX, e.clientY)) : order
-    drag = { id: p.id, tx: drag?.tx ?? 0, ty: drag?.ty ?? 0, order: next, out: !inside }
-    // die Reihe steht neu: dann den Baustein unter den Finger setzen, gemessen an seinem neuen Platz
+    // außerhalb des Felds: aus dem Feld gepackt behält er dort seinen Platz, aus der Auswahl gepackt gehört er nicht hinein
+    const next = inside
+      ? moved([...rest, p.id], rest.length, dropIndex(rest.flatMap((x) => slot(x, box) ?? []), e.clientX, e.clientY))
+      : fromBank
+        ? rest
+        : order
+    drag = { id: p.id, tx: drag?.tx ?? 0, ty: drag?.ty ?? 0, order: next, out: !inside, bank: fromBank }
+    // die Reihe steht neu: dann den Baustein unter den Finger setzen, gemessen an seinem neuen Platz (im Feld oder in
+    // der Auswahl)
     await tick()
     if (!drag || lastMove !== e) return
-    const at = slot(p.id, line.getBoundingClientRect())
+    const at = next.includes(p.id) ? slot(p.id, line.getBoundingClientRect()) : bank && slot(p.id, bank.getBoundingClientRect(), 'bank')
     if (at) drag = { ...drag, tx: e.clientX - p.gx - at.left, ty: e.clientY - p.gy - at.top }
   }
 
@@ -180,7 +189,18 @@
     if (!d) return
     draggedAt = performance.now()
     // wo der Baustein gerade zu sehen ist (mit Verschiebung), damit er von dort an seinen Platz gleitet
-    const from = tileEl('line', d.id)?.getBoundingClientRect()
+    const from = tileEl(d.order.includes(d.id) ? 'line' : 'bank', d.id)?.getBoundingClientRect()
+    if (d.bank) {
+      if (!d.out) {
+        haptic('tap')
+        chosen = d.order
+      }
+      drag = null
+      await tick()
+      glide(tileEl(d.out ? 'bank' : 'line', d.id), from)
+      if (!d.out && tapSounds()) playKey(tiles[d.id].key)
+      return
+    }
     if (!chosen.includes(d.id)) return (drag = null)
     haptic('tap')
     chosen = d.out ? chosen.filter((x) => x !== d.id) : d.order
@@ -266,16 +286,20 @@
         {#if part.marks}<span class="punct" lang="zh-Hans" aria-hidden="true">{part.marks}</span>{/if}
       </span>
     {/each}
-    {#if !chosen.length}<span class="placeholder">Tippe die Wörter in der richtigen Reihenfolge an.</span>{/if}
+    {#if !shownOrder.length}<span class="placeholder">Tippe die Wörter in der richtigen Reihenfolge an.</span>{/if}
   </div>
 
   <div class="bank" bind:this={bank}>
     {#each tiles as t (t.id)}
+      {@const held = drag?.id === t.id && !shownOrder.includes(t.id)}
       <button
         class="tile"
-        class:used={chosen.includes(t.id)}
+        class:used={shownOrder.includes(t.id)}
+        class:dragging={held}
+        style:translate={held && drag ? `${drag.tx}px ${drag.ty}px` : undefined}
         data-tile={t.id}
         disabled={chosen.includes(t.id) || checked !== null}
+        onpointerdown={(e) => down(e, t.id)}
         onclick={() => tap(t.id)}
       >
         {#if showsPinyin(pinyin, t.key)}<span class="t-py"><Pinyin s={t.w.s} n={t.w.n} /></span>{/if}
@@ -296,9 +320,22 @@
   .answer-line {
     position: relative;
   }
-  /* im Antwortfeld lassen sich Bausteine ziehen: Der Finger bewegt dort nicht die Seite */
-  .answer-line .tile {
+  /* Bausteine lassen sich ziehen (im Feld und aus der Auswahl): Der Finger bewegt dort nicht die Seite */
+  .answer-line .tile,
+  .bank .tile {
     touch-action: none;
+  }
+  /* Maß für den Platz eines Bausteins in der Auswahl beim Ziehen (offsetLeft/offsetTop) */
+  .bank {
+    position: relative;
+  }
+  .bank .tile {
+    transition:
+      transform var(--dur-release) var(--spring-snappy),
+      scale var(--dur-snappy) var(--spring-snappy),
+      box-shadow var(--dur-snappy) ease-out,
+      background-color 0.15s,
+      border-color 0.15s;
   }
   /* Anheben und Absetzen federn (scale), das Folgen am Finger (translate) nicht */
   .answer-line .tile {
