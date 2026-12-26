@@ -948,10 +948,10 @@ function geeseLike(W: number, H: number, r: () => number): string {
   return d
 }
 
-type Q = [number, number, number?]
+export type Q = [number, number, number?]
 
 /** Glatter Umriss durch Bildpunkte (Catmull-Rom); ein Punkt mit drittem Wert 1 bleibt eine Ecke */
-function smooth(ps: Q[], closed = true): string {
+export function smooth(ps: Q[], closed = true): string {
   const n = ps.length
   const at = (i: number) => ps[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))]
   let d = `M${f(ps[0][0])} ${f(ps[0][1])}`
@@ -968,7 +968,7 @@ function smooth(ps: Q[], closed = true): string {
 }
 
 /** Schlauch um eine Mittellinie aus Bildpunkten mit Breite w, an beiden Enden rund */
-function tube(js: { x: number; y: number; w: number }[]): string {
+export function tube(js: { x: number; y: number; w: number }[]): string {
   const m = js.length
   const L: Q[] = []
   const R: Q[] = []
@@ -2760,7 +2760,10 @@ export function miniHsk5_1(kind: string, k: MiniKit): boolean {
   switch (kind as Scene) {
     case 'bahnhof': {
       hills2(0.72, 'sanft', 0.46, [50, 70], [-8, 6])
-      scaled(k, 64, (c) => station(c, 50, y, 76))
+      scaled(k, 64, (c) => {
+        station(c, 50, y, 76)
+        laneHouse(c, 86, y, 12, 'tor', true, true)
+      })
       const lt = lanternTree(6, y, 22, r)
       add(out, 'ink', lt.wood)
       add(out, 'accent', lt.red)
@@ -2773,9 +2776,9 @@ export function miniHsk5_1(kind: string, k: MiniKit): boolean {
       add(out, 'star', circle(28, 6, 0.7) + circle(84, 9, 0.6))
       hills2(0.7, 'sanft', 0.44, [50, 70], [-8, 6])
       scaled(k, 60, (c) => {
-        dorm(c, 26, y, 34, 22, false)
-        dorm(c, 62, y, 22, 16, true)
-        boilerHouse(c, 4, y, 16)
+        dorm(c, 40, y, 30, 20, false)
+        dorm(c, 72, y, 18, 15, true)
+        campusGate(c, 20, y, 34)
       })
       ground(0.84)
       break
@@ -2783,10 +2786,13 @@ export function miniHsk5_1(kind: string, k: MiniKit): boolean {
     case 'hofhaus': {
       hills2(0.72, 'sanft', 0.46, [50, 70], [-8, 6])
       scaled(k, 80, (c) => {
+        laneHouse(c, 0, y, 13, 'lou', true)
+        laneHouse(c, 82, y, 12, 'tor', true)
         hall(c, 50, y - 5, 40, 10, 5, true)
         yardWall(c, 20, 80, y, 6)
         flowerGate(c, 50, y, 18)
       })
+      add(out, 'ink', bareTree(28, y - 5, 12, r, 1) + bareTree(73, y - 5, 10, r, -1))
       ground(0.84)
       break
     }
@@ -2836,7 +2842,10 @@ export function miniHsk5_1(kind: string, k: MiniKit): boolean {
     }
     case 'flieder': {
       hills2(0.72, 'sanft', 0.46, [50, 70], [-8, 6])
-      scaled(k, 80, (c) => templeHall(c, 42, y - 2, 34, 9, false))
+      scaled(k, 80, (c) => {
+        templeHall(c, 42, y - 2, 34, 9, false)
+        laneHouse(c, 70, y, 10, 'laden', false)
+      })
       for (const x of [10, 30, 56]) {
         const l = lilac(x, y, 16, r)
         add(out, 'ink', l.wood)

@@ -12,7 +12,6 @@ import {
   cloudStroke,
   coatPerson,
   columnCypress,
-  crescent,
   type Ctx,
   f,
   bankHall,
@@ -41,6 +40,7 @@ import {
   sky,
   willow,
 } from './ink'
+import { type Q, smooth, tube } from './scenery-hsk5-1'
 import { drawTown, edgeTrees, facade, type FacadeStyle, house, type MiniKit, newTown, pick, type TopKind, type Town } from './scenery-hsk4'
 
 export const SCENES_HSK5_4 = ['theaterbuehne', 'leitern', 'raureif', 'westsee', 'taishan', 'wunschbaum', 'himmelsaltar', 'glocke'] as const
@@ -1494,112 +1494,291 @@ function heavenGate(cx: number, y: number, w: number): { red: string; hole: stri
  */
 function taishan(c: Ctx) {
   const { W, H, r, out } = c
-  sky(c, W * 0.85 + r() * 60, 0.08)
-  mountains(c, 'far2', 'steil', { base: 0.44, top: 0.22, vary: 0.06, wide: [0.9, 1.4], gap: [-0.3, 0.1], shoulders: 2 })
   const y0 = H * 0.48
   const gx = between(c, W * (0.42 + r() * 0.08))
-  const sy = H * 0.22
-  // der Berg: links ein Gipfel, im Sattel das Tor, rechts der höchste Gipfel mit dem Tempel
-  const L = gx - H * 1.15
-  const R = gx + H * 1.25
-  const pl = { x: gx - H * 0.3, y: H * 0.12 }
-  const pr = { x: gx + H * 0.42, y: H * 0.1 }
+  // Sonnenaufgang (泰山日出): rote Sonne mit weitem Hof über dem Wolkenmeer, Wolkenstreifen davor
+  const sunX = gx + H * 1.5 < W - H * 0.25 ? gx + H * 1.5 : gx - H * 1.5
+  const sunY = H * 0.17
+  sky(c, null, 0.05)
+  add(out, 'halo', circle(sunX, sunY, H * 0.24) + circle(sunX, sunY, H * 0.16) + circle(sunX, sunY, H * 0.1))
+  add(out, 'sun', circle(sunX, sunY, H * 0.055))
   add(
     out,
-    'far',
-    `M${f(L)} ${f(y0 + H * 0.02)} C${f(gx - H * 0.8)} ${f(y0 - H * 0.08)} ${f(gx - H * 0.45)} ${f(pl.y + H * 0.06)} ${f(pl.x)} ${f(pl.y)}` +
-      ` Q${f(gx - H * 0.2)} ${f(pl.y - H * 0.01)} ${f(gx - H * 0.12)} ${f(sy - H * 0.01)} Q${f(gx)} ${f(sy + H * 0.015)} ${f(gx + H * 0.14)} ${f(sy - H * 0.02)}` +
-      ` Q${f(gx + H * 0.28)} ${f(pr.y + H * 0.01)} ${f(pr.x)} ${f(pr.y)} C${f(gx + H * 0.62)} ${f(pr.y + H * 0.02)} ${f(gx + H * 0.85)} ${f(y0 - H * 0.1)} ${f(R)} ${f(y0 + H * 0.02)} Z`,
+    'cloud',
+    `M${f(sunX - H * 0.36)} ${f(sunY + H * 0.04)} q${f(H * 0.22)} ${f(-H * 0.025)} ${f(H * 0.48)} ${f(-H * 0.006)} M${f(sunX - H * 0.12)} ${f(sunY + H * 0.07)} q${f(H * 0.2)} ${f(-H * 0.018)} ${f(H * 0.4)} 0`,
   )
-  // Felsrippen, Schnee auf den Gipfeln
-  add(
-    out,
-    'farline',
-    `M${f(pl.x)} ${f(pl.y + H * 0.02)} q${f(-H * 0.05)} ${f(H * 0.12)} ${f(-H * 0.2)} ${f(H * 0.24)} M${f(pl.x + H * 0.08)} ${f(pl.y + H * 0.04)} q${f(-H * 0.02)} ${f(H * 0.12)} ${f(-H * 0.1)} ${f(H * 0.22)}` +
-      ` M${f(pr.x)} ${f(pr.y + H * 0.02)} q${f(H * 0.04)} ${f(H * 0.14)} ${f(H * 0.22)} ${f(H * 0.26)} M${f(pr.x - H * 0.12)} ${f(pr.y + H * 0.04)} q${f(H * 0.02)} ${f(H * 0.12)} ${f(H * 0.1)} ${f(H * 0.24)}` +
-      ` M${f(gx - H * 0.2)} ${f(sy + H * 0.02)} q${f(H * 0.02)} ${f(H * 0.1)} ${f(-H * 0.02)} ${f(H * 0.2)} M${f(gx + H * 0.16)} ${f(sy + H * 0.01)} q${f(-H * 0.02)} ${f(H * 0.1)} ${f(H * 0.03)} ${f(H * 0.2)}`,
-  )
-  const cap = (p: { x: number; y: number }, w: number) =>
-    `M${f(p.x - w)} ${f(p.y + w * 0.32)} Q${f(p.x - w * 0.4)} ${f(p.y - H * 0.004)} ${f(p.x)} ${f(p.y - H * 0.002)} Q${f(p.x + w * 0.5)} ${f(p.y)} ${f(p.x + w)} ${f(p.y + w * 0.3)}` +
-    ` L${f(p.x + w * 0.7)} ${f(p.y + w * 0.4)} L${f(p.x + w * 0.4)} ${f(p.y + w * 0.25)} L${f(p.x + w * 0.1)} ${f(p.y + w * 0.45)} L${f(p.x - w * 0.25)} ${f(p.y + w * 0.3)} L${f(p.x - w * 0.6)} ${f(p.y + w * 0.48)} Z`
-  add(out, 'snow', cap(pl, H * 0.1) + cap(pr, H * 0.13))
-  // Pinselstriche (皴) auf den Flanken
-  {
-    const prof: [number, number][] = [
-      [L, y0],
-      [pl.x, pl.y],
-      [gx, sy],
-      [pr.x, pr.y],
-      [R, y0],
-    ]
-    const ridge = (x: number) => {
-      for (let k = 0; k < prof.length - 1; k++) {
-        const [x0, y1] = prof[k]
-        const [x1, y2] = prof[k + 1]
-        if (x >= x0 && x <= x1) return y1 + ((y2 - y1) * (x - x0)) / (x1 - x0)
-      }
-      return y0
+  mountains(c, 'far2', 'steil', { base: 0.4, top: 0.16, vary: 0.06, wide: [0.8, 1.3], gap: [-0.3, 0.1], shoulders: 2 })
+  // Wolkenmeer: Ballen mit Schwüngen, darunter ein geschlossenes Band, aus dem die fernen Gipfel ragen
+  const cloudSea = (x0: number, x1: number, y: number, s: number, band: number) => {
+    let body = ''
+    let line = ''
+    for (let x = x0; x < x1; ) {
+      const w = s * (1.4 + r() * 1.4)
+      const h = s * (0.35 + r() * 0.3)
+      body += `M${f(x)} ${f(y)} Q${f(x + w * 0.04)} ${f(y - h * 0.9)} ${f(x + w * 0.3)} ${f(y - h * 0.8)} Q${f(x + w * 0.45)} ${f(y - h * 1.45)} ${f(x + w * 0.66)} ${f(y - h * 0.95)} Q${f(x + w * 0.92)} ${f(y - h * 1.0)} ${f(x + w)} ${f(y)}${band > 0 ? '' : ` Q${f(x + w * 0.75)} ${f(y + h * 0.35)} ${f(x + w * 0.5)} ${f(y + h * 0.2)} Q${f(x + w * 0.25)} ${f(y + h * 0.4)} ${f(x)} ${f(y)}`} Z`
+      line += `M${f(x + w * 0.04)} ${f(y - h * 0.3)} Q${f(x + w * 0.06)} ${f(y - h * 0.85)} ${f(x + w * 0.3)} ${f(y - h * 0.8)} q${f(w * 0.05)} ${f(h * 0.3)} ${f(w * 0.16)} ${f(h * 0.15)}`
+      line += `M${f(x + w * 0.3)} ${f(y - h * 0.8)} Q${f(x + w * 0.45)} ${f(y - h * 1.45)} ${f(x + w * 0.66)} ${f(y - h * 0.95)} q${f(-w * 0.04)} ${f(h * 0.3)} ${f(w * 0.1)} ${f(h * 0.3)}`
+      x += w * (0.55 + r() * 0.2)
     }
-    let cun = ''
-    for (let k = 0; k < 70; k++) {
-      const x = L + H * 0.2 + r() * (R - L - H * 0.4)
-      if (Math.abs(x - gx) < H * 0.1) continue
-      const top = ridge(x) + H * 0.05
-      if (top > y0 - H * 0.06) continue
-      const y = top + r() * (y0 - H * 0.04 - top)
-      const len = H * (0.03 + r() * 0.04)
-      const d = x < gx ? -1 : 1
-      cun += `M${f(x)} ${f(y)} l${f(d * len * 0.4)} ${f(len)}`
-    }
-    add(out, 'farline', cun)
+    if (band > 0) body += rect(x0, y - 1, x1 - x0, band)
+    add(out, 'snow', body)
+    add(out, 'farline', line)
   }
-  // die Treppe: ein heller Streifen durch die Schlucht, unten breit, oben schmal, Stufen quer
-  {
-    const x0 = gx - H * 0.1
-    const n = 40
-    let left = ''
-    let right = ''
-    let steps = ''
-    const P = (t: number) => ({ x: x0 + (gx - x0) * t + Math.sin(t * Math.PI * 2) * H * 0.03, y: y0 - (y0 - sy) * t })
-    for (let k = 0; k <= n; k++) {
-      const t = k / n
-      const p = P(t)
-      const hw = H * (0.022 - t * 0.012)
-      left += `${k ? 'L' : 'M'}${f(p.x - hw)} ${f(p.y)}`
-      right = `L${f(p.x + hw)} ${f(p.y)}` + right
-      steps += `M${f(p.x - hw)} ${f(p.y)} H${f(p.x + hw)}`
+  cloudSea(-40, W + 20, H * 0.37, H * 0.13, H * 0.1)
+  // das Bergmassiv: links ein Gipfel, im Sattel das Südliche Himmelstor, rechts der höchste Gipfel (玉皇顶).
+  // Umriss als Linienzug mit kleinen Felsstufen, damit alles auf dem Kamm genau auf dem Fels steht
+  // Höhen über der Grundlinie gestaucht, damit Gipfeltempel und Tor unter dem Rand bleiben
+  const Z = (y: number) => y0 - (y0 - y) * 0.84
+  const sy = Z(H * 0.21)
+  const pl = { x: gx - H * 0.34, y: Z(H * 0.1) }
+  const pr = { x: gx + H * 0.44, y: Z(H * 0.065) }
+  const L = gx - H * 1.25
+  const R = gx + H * 1.35
+  const key: [number, number][] = [
+    [L, y0 + H * 0.02],
+    [gx - H * 1.0, Z(H * 0.36)],
+    [gx - H * 0.78, Z(H * 0.26)],
+    [gx - H * 0.58, Z(H * 0.2)],
+    [pl.x - H * 0.08, pl.y + H * 0.025],
+    [pl.x, pl.y],
+    [gx - H * 0.2, Z(H * 0.15)],
+    [gx - H * 0.08, sy - H * 0.004],
+    [gx, sy],
+    [gx + H * 0.1, sy - H * 0.012],
+    [gx + H * 0.24, Z(H * 0.13)],
+    [pr.x - H * 0.07, pr.y + H * 0.02],
+    [pr.x, pr.y],
+    [gx + H * 0.62, Z(H * 0.1)],
+    [gx + H * 0.84, Z(H * 0.19)],
+    [gx + H * 1.04, Z(H * 0.3)],
+    [gx + H * 1.18, Z(H * 0.38)],
+    [R, y0 + H * 0.02],
+  ]
+  const pts: [number, number][] = []
+  for (let k = 0; k < key.length - 1; k++) {
+    const [ax, ay] = key[k]
+    const [bx, by] = key[k + 1]
+    const n = Math.max(1, Math.round((bx - ax) / (H * 0.035)))
+    for (let q = 0; q < n; q++) {
+      const t = q / n
+      const j = q === 0 ? 0 : (r() - 0.5) * H * 0.014
+      pts.push([ax + (bx - ax) * t, ay + (by - ay) * t + j])
     }
-    add(out, 'wall', left + right + 'Z')
-    add(out, 'midline', steps)
-    // Wanderer auf der Treppe, oben kleiner
+  }
+  pts.push(key[key.length - 1])
+  const ridge = (x: number) => {
+    for (let k = 0; k < pts.length - 1; k++) {
+      const [ax, ay] = pts[k]
+      const [bx, by] = pts[k + 1]
+      if (x >= ax && x <= bx) return ay + ((by - ay) * (x - ax)) / (bx - ax || 1)
+    }
+    return y0
+  }
+  add(out, 'far', 'M' + pts.map(([x, y]) => `${f(x)} ${f(y)}`).join(' L') + ` L${f(R)} ${f(y0 + H * 0.04)} L${f(L)} ${f(y0 + H * 0.04)} Z`)
+  // Schattenwände: unter dem Kamm auf der abgewandten Seite jedes Gipfels eine dunklere Felsfläche
+  const face = (x0: number, x1: number, depth: number) => {
+    const seg = pts.filter(([x]) => x >= x0 && x <= x1)
+    if (seg.length < 2) return ''
+    const [ax, ay] = seg[0]
+    const [bx, by] = seg[seg.length - 1]
+    let d = 'M' + seg.map(([x, y]) => `${f(x)} ${f(y)}`).join(' L')
+    d += ` L${f(bx - H * 0.01)} ${f(by + depth * 0.5)} Q${f((ax + bx) / 2 + H * 0.04)} ${f(Math.max(ay, by) + depth * 1.1)} ${f(ax + H * 0.015)} ${f(ay + depth)} Z`
+    return d
+  }
+  add(out, 'arch-far', face(pl.x, gx - H * 0.1, H * 0.16) + face(pr.x, gx + H * 0.95, H * 0.2) + face(gx - H * 0.78, gx - H * 0.52, H * 0.1))
+  // Felsfalten von den Gipfeln abwärts und kurze Pinselstriche (皴)
+  let folds = ''
+  let cun = ''
+  for (let k = 0; k < 26; k++) {
+    const x = L + H * 0.2 + r() * (R - L - H * 0.4)
+    if (Math.abs(x - gx) < H * 0.12) continue
+    const top = ridge(x) + H * 0.012
+    const len = H * (0.06 + r() * 0.1)
+    if (top + len > y0 - H * 0.04) continue
+    const d = x < gx ? -1 : 1
+    folds += `M${f(x)} ${f(top)} q${f(d * H * 0.01)} ${f(len * 0.5)} ${f(d * H * 0.004)} ${f(len)}`
+  }
+  for (let k = 0; k < 90; k++) {
+    const x = L + H * 0.2 + r() * (R - L - H * 0.4)
+    if (Math.abs(x - gx) < H * 0.1) continue
+    const top = ridge(x) + H * 0.03
+    if (top > y0 - H * 0.08) continue
+    const y = top + r() * (y0 - H * 0.06 - top)
+    const len = H * (0.02 + r() * 0.03)
+    cun += `M${f(x)} ${f(y)} l${f((x < gx ? -1 : 1) * len * 0.45)} ${f(len)}`
+  }
+  add(out, 'farline', cun)
+  add(out, 'twig', folds)
+  // Schnee auf den Gipfeln, als gezackte Kappe dem Kamm entlang
+  const cap = (x0: number, x1: number, depth: number) => {
+    const seg = pts.filter(([x]) => x >= x0 && x <= x1)
+    if (seg.length < 2) return ''
+    let d = 'M' + seg.map(([x, y]) => `${f(x)} ${f(y - 0.5)}`).join(' L')
+    for (let k = seg.length - 1; k >= 0; k--) {
+      const [x, y] = seg[k]
+      d += ` L${f(x)} ${f(y + depth * (k % 2 ? 1 : 0.45) * Math.sin(((k + 0.5) / seg.length) * Math.PI))}`
+    }
+    return d + ' Z'
+  }
+  add(out, 'snow', cap(pl.x - H * 0.16, pl.x + H * 0.12, H * 0.05) + cap(pr.x - H * 0.14, pr.x + H * 0.18, H * 0.06) + cap(gx - H * 0.8, gx - H * 0.62, H * 0.03))
+  // Kiefern, die sich an den Kamm klammern: Fuß genau auf dem Umriss, nach außen geneigt
+  {
+    let trunks = ''
+    let pads = ''
+    let snow = ''
+    for (const dx of [-0.9, -0.66, -0.48, -0.2, 0.26, 0.64, 0.78, 0.98]) {
+      const x = gx + H * dx
+      const p = snowPine(x, ridge(x) + H * 0.008, H * (0.06 + r() * 0.03), r, dx < 0 ? -1 : 1)
+      trunks += p.trunk
+      pads += p.pads
+      snow += p.snow
+    }
+    add(out, 'ink', trunks)
+    add(out, 'inkfill', pads)
+    add(out, 'snow', snow)
+  }
+  // Wolkenfetzen an den Flanken, die Schlucht mit der Treppe bleibt frei
+  cloudSea(gx - H * 1.15, gx - H * 0.42, H * 0.37, H * 0.09, 0)
+  cloudSea(gx + H * 0.36, gx + H * 1.25, H * 0.36, H * 0.09, 0)
+  // die achtzehn Kehren (十八盘): drei lange, steile Treppenläufe durch die Schlucht bis zum Tor, unten breit, oben
+  // schmal, zwischen den Läufen Absätze; Stufen als feine Querstriche, Brüstung an beiden Seiten
+  {
+    const top = { x: gx, y: sy + H * 0.004 }
+    const turns: Pt[] = [
+      { x: gx - H * 0.05, y: y0 - H * 0.005 },
+      { x: gx + H * 0.03, y: y0 - (y0 - top.y) * 0.42 },
+      { x: gx - H * 0.025, y: y0 - (y0 - top.y) * 0.74 },
+      top,
+    ]
+    let flights = ''
+    let steps = ''
+    let rails = ''
+    let landings = ''
     let bodies = ''
     let heads = ''
-    for (const t of [0.12, 0.2, 0.33, 0.46, 0.58, 0.7, 0.82]) {
-      const p = P(t + (r() - 0.5) * 0.03)
-      const fg = figure(p.x + (r() - 0.5) * H * 0.01, p.y, H * (0.05 - t * 0.025), 1, 'geh')
-      bodies += fg.body
-      heads += fg.head
+    const hwAt = (y: number) => H * (0.012 + 0.02 * ((y - top.y) / (y0 - top.y)))
+    for (let k = 0; k < 3; k++) {
+      const a = turns[k]
+      const b = turns[k + 1]
+      const ha = hwAt(a.y)
+      const hb = hwAt(b.y)
+      flights += `M${f(a.x - ha)} ${f(a.y)} L${f(b.x - hb)} ${f(b.y)} L${f(b.x + hb)} ${f(b.y)} L${f(a.x + ha)} ${f(a.y)} Z`
+      rails += `M${f(a.x - ha)} ${f(a.y)} L${f(b.x - hb)} ${f(b.y)} M${f(a.x + ha)} ${f(a.y)} L${f(b.x + hb)} ${f(b.y)}`
+      const n = Math.max(4, Math.round((a.y - b.y) / (H * 0.007)))
+      for (let q = 1; q < n; q++) {
+        const u = q / n
+        const sx = a.x + (b.x - a.x) * u
+        const sy2 = a.y + (b.y - a.y) * u
+        const w = ha + (hb - ha) * u
+        steps += `M${f(sx - w)} ${f(sy2)} H${f(sx + w)}`
+      }
+      if (k > 0) landings += rect(a.x - ha * 1.6, a.y - H * 0.006, ha * 3.2, H * 0.01)
+      for (const u of k === 2 ? [0.4] : [0.3, 0.7]) {
+        const m = { x: a.x + (b.x - a.x) * u, y: a.y + (b.y - a.y) * u }
+        const fg = figure(m.x + (r() - 0.5) * ha, m.y, H * (0.02 + 0.026 * ((m.y - top.y) / (y0 - top.y))), 1, 'geh')
+        bodies += fg.body
+        heads += fg.head
+      }
     }
+    add(out, 'snow', flights + landings)
+    add(out, 'midline', steps)
+    add(out, 'twig', rails)
     add(out, 'ink', bodies)
     add(out, 'inkfill', heads)
-    // Steintor auf halber Höhe (升仙坊)
-    const q = P(0.52)
-    add(out, 'arch', paifang(q.x, q.y, H * 0.08))
+    // Steintor am Fuß (中天门) und auf dem zweiten Absatz (升仙坊), ein Pavillon neben dem ersten Absatz
+    add(out, 'arch', paifang(turns[0].x, turns[0].y + H * 0.002, H * 0.1) + paifang(turns[2].x, turns[2].y, H * 0.06))
+    const pv = turns[1]
+    const px = pv.x + H * 0.075
+    add(out, 'arch-far', `M${f(px - H * 0.05)} ${f(pv.y + H * 0.014)} L${f(px - H * 0.035)} ${f(pv.y - H * 0.002)} H${f(px + H * 0.035)} L${f(px + H * 0.05)} ${f(pv.y + H * 0.014)} Z`)
+    add(out, 'roof', pavilion(px, pv.y - H * 0.002, H * 0.075))
   }
-  const hg = heavenGate(gx, sy + H * 0.005, H * 0.2)
+  // Seilbahn (索道) vom Fuß links zur Bergstation unter dem linken Gipfel, drei rote Kabinen am Seil
+  {
+    const ax = gx - H * 1.32
+    const ay = y0 - H * 0.03
+    const bx = gx - H * 0.62
+    const by = ridge(bx) + H * 0.01
+    if (ax > H * 0.2) {
+      add(out, 'arch', rect(ax - H * 0.04, ay - H * 0.035, H * 0.08, H * 0.04) + rect(bx - H * 0.035, by - H * 0.03, H * 0.07, H * 0.04))
+      add(out, 'roof', `M${f(ax - H * 0.05)} ${f(ay - H * 0.035)} L${f(ax + H * 0.05)} ${f(ay - H * 0.045)} V${f(ay - H * 0.035)} Z M${f(bx - H * 0.045)} ${f(by - H * 0.03)} L${f(bx + H * 0.045)} ${f(by - H * 0.04)} V${f(by - H * 0.03)} Z`)
+      const sag = (t: number) => ({ x: ax + (bx - ax) * t, y: ay - H * 0.03 + (by - ay) * t + Math.sin(t * Math.PI) * H * 0.03 })
+      let cable = `M${f(ax)} ${f(ay - H * 0.03)}`
+      for (let k = 1; k <= 12; k++) {
+        const p = sag(k / 12)
+        cable += ` L${f(p.x)} ${f(p.y)}`
+      }
+      // ein Stützmast auf halber Strecke, auf dem Fels
+      const mx = ax + (bx - ax) * 0.5
+      const my = Math.min(ridge(mx), y0 - H * 0.02)
+      const mt = sag(0.5)
+      cable += ` M${f(mx)} ${f(my)} L${f(mt.x)} ${f(mt.y - H * 0.004)}`
+      let cars = ''
+      for (const t of [0.22, 0.42, 0.72]) {
+        const p = sag(t)
+        cable += ` M${f(p.x)} ${f(p.y)} v${f(H * 0.012)}`
+        cars += rect(p.x - H * 0.011, p.y + H * 0.012, H * 0.022, H * 0.018)
+      }
+      add(out, 'ink', cable)
+      add(out, 'accent', cars)
+    }
+  }
+  // rechts aus dem Wolkenmeer ein Felsturm mit Plattform (日观峰): Leute in Mänteln schauen in die Sonne, daneben ein Pavillon
+  {
+    const vx = between(c, gx + H * 1.75)
+    if (vx < W - H * 0.3 && vx > gx + H * 1.45) {
+      const top = H * 0.3
+      const w = H * 0.26
+      const rock = `M${f(vx - w * 0.75)} ${f(y0 + H * 0.02)} L${f(vx - w * 0.6)} ${f(top + H * 0.08)} L${f(vx - w * 0.5)} ${f(top + H * 0.012)} L${f(vx + w * 0.5)} ${f(top)} L${f(vx + w * 0.58)} ${f(top + H * 0.06)} L${f(vx + w * 0.7)} ${f(top + H * 0.1)} L${f(vx + w * 0.8)} ${f(y0 + H * 0.02)} Z`
+      add(out, 'arch-far', rock)
+      let lines = ''
+      for (let k = 0; k < 7; k++) {
+        const xx = vx - w * 0.45 + k * w * 0.16
+        lines += `M${f(xx)} ${f(top + H * 0.02)} l${f(-H * 0.01)} ${f(H * (0.05 + r() * 0.06))}`
+      }
+      add(out, 'farline', lines)
+      add(out, 'snow', `M${f(vx - w * 0.5)} ${f(top + H * 0.012)} L${f(vx + w * 0.5)} ${f(top)} L${f(vx + w * 0.52)} ${f(top + H * 0.012)} L${f(vx - w * 0.5)} ${f(top + H * 0.022)} Z`)
+      add(out, 'ink', `M${f(vx - w * 0.48)} ${f(top - H * 0.022)} L${f(vx + w * 0.48)} ${f(top - H * 0.032)} M${f(vx - w * 0.48)} ${f(top + H * 0.012)} V${f(top - H * 0.024)} M${f(vx + w * 0.48)} ${f(top)} V${f(top - H * 0.034)}`)
+      add(out, 'roof', pavilion(vx + w * 0.3, top + H * 0.003, H * 0.08))
+      let bodies = ''
+      let heads = ''
+      for (const [dx, sc] of [
+        [-0.32, 1],
+        [-0.18, 0.9],
+        [-0.04, 1.05],
+      ] as const) {
+        const fg = figure(vx + w * dx, top + H * 0.008 - dx * H * 0.012, H * 0.055 * sc, sunX > vx ? 1 : -1, 'steh')
+        bodies += fg.body
+        heads += fg.head
+      }
+      add(out, 'ink', bodies)
+      add(out, 'inkfill', heads)
+    }
+  }
+  // Südliches Himmelstor, groß im Sattel
+  const hg = heavenGate(gx, sy + H * 0.006, H * 0.24)
   add(out, 'accent', hg.red + hg.hall)
   add(out, 'wall', hg.hole)
   add(out, 'roof', hg.roofs)
   add(out, 'glow', hg.plaque)
+  // auf dem Kamm zum Gipfel: Hallen des Bixia-Tempels mit gelb glasierten Dächern, Sockel bis auf den Fels
+  for (const dx of [0.17, 0.3]) {
+    const x = gx + H * dx
+    const by = ridge(x)
+    const w = H * 0.08
+    add(out, 'wall', rect(x - w * 0.6, by - H * 0.012, w * 1.2, H * 0.02))
+    add(out, 'accent', rect(x - w / 2, by - H * 0.04, w, H * 0.028))
+    add(out, 'glow', roof(x, by - H * 0.038, w * 1.35, H * 0.03))
+  }
   // Tempel auf dem höchsten Gipfel (玉皇顶)
   {
     const tx = pr.x
-    const ty = pr.y + H * 0.004
-    add(out, 'accent', rect(tx - H * 0.08, ty - H * 0.03, H * 0.16, H * 0.03) + rect(tx - H * 0.04, ty - H * 0.06, H * 0.08, H * 0.035))
-    const hd = hallDetail(tx - H * 0.04, ty - H * 0.06, H * 0.08, ty - H * 0.025, H)
+    const ty = pr.y + H * 0.006
+    add(out, 'wall', rect(tx - H * 0.11, ty - H * 0.01, H * 0.22, H * 0.02))
+    add(out, 'accent', rect(tx - H * 0.1, ty - H * 0.035, H * 0.2, H * 0.028) + rect(tx - H * 0.05, ty - H * 0.07, H * 0.1, H * 0.04))
+    const hd = hallDetail(tx - H * 0.05, ty - H * 0.07, H * 0.1, ty - H * 0.032, H)
     add(out, 'twig', hd.lattice)
     add(out, 'glow', hd.plaque)
-    add(out, 'roof', roof(tx, ty - H * 0.058, H * 0.12, H * 0.035) + roof(tx - H * 0.06, ty - H * 0.028, H * 0.08, H * 0.025) + roof(tx + H * 0.06, ty - H * 0.028, H * 0.08, H * 0.025))
+    add(out, 'roof', roof(tx, ty - H * 0.068, H * 0.15, H * 0.04) + roof(tx - H * 0.075, ty - H * 0.033, H * 0.1, H * 0.028) + roof(tx + H * 0.075, ty - H * 0.033, H * 0.1, H * 0.028))
   }
   // vor dem Berg und daneben: Kiefern mit Schnee in Gruppen, Felsen mit roten Inschriften
   let trunks = ''
@@ -1614,9 +1793,9 @@ function taishan(c: Ctx) {
   let gi = 0
   let rockN = 0
   for (let x = 20 + r() * 60; x < W - 10; gi++) {
-    const nearStairs = x > gx - H * 0.22 && x < gx + H * 0.12
+    const nearStairs = x > gx - H * 0.24 && x < gx + H * 0.16
     if (nearStairs) {
-      x = gx + H * 0.14
+      x = gx + H * 0.18
       continue
     }
     if (gi % 4 === 2 && rockN < 2) {
@@ -1725,55 +1904,128 @@ function taishan(c: Ctx) {
 }
 
 /**
- * Alter Wunschbaum (许愿树): dicker, hohler Stamm, weit ausgreifende kahle Äste; an den Ästen hängen viele rote Bänder.
- * Boden bei y, Höhe h; gibt Holz (Fläche), Zweige (Striche) und Bänder zurück
+ * Liebesbaum (连理树): zwei alte Stämme, die sich umeinander winden und zu einer gemeinsamen, weit ausladenden Krone
+ * zusammenwachsen, wie die verwachsenen Zypressen in alten Tempelgärten. Die Krone aus Schichten dichter Nadelpolster mit
+ * Schnee auf den Oberkanten, darin Lichterketten, rote Laternen, rote Bänder und Glücksknoten (同心结).
+ * Boden bei y, Höhe h
  */
-function wishTree(x: number, y: number, h: number, r: () => number): { trunk: string; twigs: string; ribbons: string; tags: string } {
-  const tw = h * 0.07
-  const fork = y - h * 0.42
-  let trunk =
-    `M${f(x - tw * 1.6)} ${f(y)} Q${f(x - tw)} ${f(y - h * 0.15)} ${f(x - tw)} ${f(y - h * 0.3)} Q${f(x - tw * 1.1)} ${f(fork)} ${f(x - tw * 2.2)} ${f(fork - h * 0.08)}` +
-    ` L${f(x - tw * 1.6)} ${f(fork - h * 0.1)} Q${f(x - tw * 0.3)} ${f(fork - h * 0.02)} ${f(x)} ${f(fork - h * 0.12)} Q${f(x + tw * 0.4)} ${f(fork - h * 0.02)} ${f(x + tw * 1.8)} ${f(fork - h * 0.09)}` +
-    ` L${f(x + tw * 2.3)} ${f(fork - h * 0.06)} Q${f(x + tw * 1.1)} ${f(fork)} ${f(x + tw)} ${f(y - h * 0.28)} Q${f(x + tw)} ${f(y - h * 0.12)} ${f(x + tw * 1.7)} ${f(y)} Z`
-  // Höhlung im Stamm
-  trunk += `M${f(x - tw * 0.3)} ${f(y - h * 0.08)} q${f(tw * 0.3)} ${f(-h * 0.12)} ${f(tw * 0.6)} 0 Z`
-  let twigs = ''
-  let ribbons = ''
-  let tags = ''
-  const hang: Pt[] = []
-  const limbs: [number, number, number, number][] = [
-    [x - tw * 2, fork - h * 0.09, -1, 0.5],
-    [x - tw * 0.5, fork - h * 0.11, -0.4, 0.55],
-    [x + tw * 0.4, fork - h * 0.11, 0.3, 0.55],
-    [x + tw * 2, fork - h * 0.08, 1, 0.5],
+function loveTree(x: number, y: number, h: number, r: () => number) {
+  const J = (dx: number, dy: number, w: number) => ({ x: x + dx * h, y: y - dy * h, w: w * h })
+  // ein mächtiger Doppelstamm: unten verwachsen, darüber in zwei Hauptäste und einen Mittelast geteilt
+  const base = [J(0, 0.06, 0.22), J(0.01, 0.14, 0.17), J(-0.01, 0.24, 0.15), J(0, 0.34, 0.13)]
+  const limbs = [
+    [J(-0.02, 0.32, 0.085), J(-0.15, 0.45, 0.064), J(-0.4, 0.55, 0.042), J(-0.72, 0.6, 0.022)],
+    [J(0.02, 0.32, 0.085), J(0.17, 0.46, 0.062), J(0.42, 0.55, 0.04), J(0.74, 0.6, 0.022)],
+    [J(0, 0.34, 0.07), J(-0.03, 0.52, 0.05), J(0.01, 0.72, 0.03)],
+    [J(-0.2, 0.5, 0.034), J(-0.34, 0.68, 0.02)],
+    [J(0.22, 0.5, 0.032), J(0.36, 0.67, 0.02)],
   ]
-  for (const [sx, sy, dir, len0] of limbs) {
-    const len = h * len0 * (0.85 + r() * 0.3)
-    const ex = sx + dir * len * 0.85
-    const ey = sy - len * (0.62 - Math.abs(dir) * 0.32)
-    twigs += `M${f(sx)} ${f(sy)} Q${f(sx + dir * len * 0.3)} ${f(sy - len * 0.55)} ${f(ex)} ${f(ey)}`
-    for (let k = 1; k <= 4; k++) {
-      const t = 0.3 + k * 0.16
-      const bx = sx + (ex - sx) * t + dir * len * 0.04
-      const by = sy + (ey - sy) * t - len * 0.12 * Math.sin(t * Math.PI)
-      const side = k % 2 ? 1 : -1
-      const lx = bx + (dir + side * 0.6) * len * 0.22
-      const ly = by - len * (0.2 + r() * 0.12)
-      twigs += `M${f(bx)} ${f(by)} Q${f((bx + lx) / 2 + side * len * 0.03)} ${f((by + ly) / 2)} ${f(lx)} ${f(ly)}`
-      twigs += `M${f((bx + lx) / 2)} ${f((by + ly) / 2)} l${f(side * len * 0.08)} ${f(-len * 0.1)}`
-      hang.push({ x: bx, y: by }, { x: (bx + lx) / 2, y: (by + ly) / 2 }, { x: lx, y: ly + len * 0.02 })
+  let wood = tube(base)
+  for (const l of limbs) wood += tube(l)
+  // Rinde: gedrehte Furchen schräg um den Stamm (die zwei Stämme winden sich umeinander), Wurzelanläufe
+  let bark = ''
+  for (let k = 0; k < 6; k++) {
+    const yy = y - h * (0.03 + k * 0.055)
+    const hw = h * (0.12 - k * 0.009)
+    bark += `M${f(x - hw)} ${f(yy)} C${f(x - hw * 0.3)} ${f(yy - h * 0.01)} ${f(x + hw * 0.2)} ${f(yy - h * 0.05)} ${f(x + hw)} ${f(yy - h * 0.07)}`
+  }
+  bark += `M${f(x)} ${f(y - h * 0.28)} Q${f(x - h * 0.01)} ${f(y - h * 0.33)} ${f(x - h * 0.03)} ${f(y - h * 0.38)} M${f(x + h * 0.01)} ${f(y - h * 0.3)} Q${f(x + h * 0.03)} ${f(y - h * 0.35)} ${f(x + h * 0.07)} ${f(y - h * 0.4)}`
+  const roots = `M${f(x - h * 0.36)} ${f(y + 1)} Q${f(x - h * 0.2)} ${f(y - h * 0.03)} ${f(x - h * 0.11)} ${f(y - h * 0.13)} L${f(x + h * 0.11)} ${f(y - h * 0.13)} Q${f(x + h * 0.2)} ${f(y - h * 0.03)} ${f(x + h * 0.37)} ${f(y + 1)} Z`
+  // geschlossene Kronenmasse: breiter Schirm mit gewellter Oberkante und leicht gebuchteter Unterseite
+  const cy = y - h * 0.62
+  const ring: Q[] = []
+  const nr = 22
+  for (let k = 0; k < nr; k++) {
+    const t = (k / nr) * Math.PI * 2
+    const up = Math.sin(t) < 0
+    const rx = h * 1.0
+    const ry = up ? h * 0.27 : h * 0.1
+    const wob = up ? (k % 2 ? 1 : 0.9) : k % 2 ? 1 : 0.85
+    ring.push([x + Math.cos(t) * rx * wob, cy + Math.sin(t) * ry * wob])
+  }
+  const mass = smooth(ring)
+  // die Krone: Polster in vier Lagen, unten weit, oben schmal; jedes Polster mit welliger Oberkante und flacher Unterseite
+  let pads = ''
+  let snow = ''
+  let lights = ''
+  let halos = ''
+  let ribbons = ''
+  let knots = ''
+  const lanternAt: Pt[] = []
+  const tiers = [
+    { dy: 0.56, spread: 0.84, n: 7, w: 0.3 },
+    { dy: 0.66, spread: 0.64, n: 6, w: 0.3 },
+    { dy: 0.76, spread: 0.4, n: 4, w: 0.27 },
+    { dy: 0.86, spread: 0.12, n: 2, w: 0.24 },
+  ]
+  tiers.forEach((tr, ti) => {
+    for (let k = 0; k < tr.n; k++) {
+      const u = tr.n === 1 ? 0 : (k / (tr.n - 1)) * 2 - 1
+      const px = x + u * tr.spread * h + (r() - 0.5) * h * 0.03
+      const py = y - h * (tr.dy - Math.abs(u) * u * 0 - Math.abs(u) * 0.04) + (r() - 0.5) * h * 0.015
+      const pw = h * tr.w * (0.9 + r() * 0.2)
+      const ph = pw * 0.36
+      const lobes = 4
+      const ps: Q[] = [[px - pw / 2, py, 1]]
+      for (let q = 0; q <= lobes; q++) {
+        const t = q / lobes
+        const bx = px - pw / 2 + pw * t
+        const bump = Math.sin(t * Math.PI) * ph * (0.75 + (q % 2) * 0.25)
+        ps.push([bx, py - ph * 0.3 - bump])
+      }
+      ps.push([px + pw / 2, py, 1])
+      ps.push([px + pw * 0.2, py + ph * 0.18])
+      ps.push([px - pw * 0.2, py + ph * 0.18])
+      pads += smooth(ps)
+      // Schnee als schmale Kappe auf der Oberkante
+      const top: Q[] = []
+      for (let q = 0; q <= lobes; q++) {
+        const t = 0.08 + (q / lobes) * 0.84
+        const bx = px - pw / 2 + pw * t
+        const bump = Math.sin(t * Math.PI) * ph * (0.75 + (q % 2) * 0.25)
+        top.push([bx, py - ph * 0.3 - bump])
+      }
+      const under = top.map(([a, b]) => [a, b + ph * 0.22] as Q).reverse()
+      snow += smooth([...top, ...under])
+      // Lichter im Polster
+      for (let q = 0; q < 9; q++) {
+        const lx = px - pw * 0.42 + r() * pw * 0.84
+        const ly = py - r() * ph * 0.9
+        lights += circle(lx, ly, h * 0.0055)
+        if (q % 3 === 0) halos += circle(lx, ly, h * 0.018)
+      }
+      // unter den unteren Lagen: Bänder, Knoten, Laternen
+      if (ti < 2) {
+        for (let q = 0; q < 5; q++) {
+          const bx = px - pw * 0.4 + (q / 4) * pw * 0.8 + (r() - 0.5) * h * 0.01
+          const len = h * (0.05 + r() * 0.07)
+          ribbons += `M${f(bx - h * 0.003)} ${f(py + ph * 0.1)} h${f(h * 0.006)} l${f(h * 0.005)} ${f(len)} h${f(-h * 0.006)} Z`
+          if (q === 2) {
+            const ky = py + ph * 0.1 + len * 0.45
+            knots += `M${f(bx)} ${f(ky - h * 0.012)} l${f(h * 0.011)} ${f(h * 0.012)} l${f(-h * 0.011)} ${f(h * 0.012)} l${f(-h * 0.011)} ${f(-h * 0.012)} Z`
+          }
+        }
+        if (k % 2 === ti % 2) lanternAt.push({ x: px + (r() - 0.5) * pw * 0.3, y: py + ph * 0.12 })
+      }
+    }
+  })
+  // Lichterketten in Bögen quer durch die Krone
+  for (const [dy, spread] of [
+    [0.55, 0.86],
+    [0.66, 0.66],
+    [0.77, 0.42],
+  ]) {
+    const x0 = x - spread * h
+    const x1 = x + spread * h
+    const n = Math.round((x1 - x0) / (h * 0.03))
+    for (let q = 0; q <= n; q++) {
+      const t = q / n
+      const lx = x0 + (x1 - x0) * t
+      const ly = y - dy * h + Math.sin(t * Math.PI * 3) * h * 0.025 + Math.abs(t - 0.5) * h * 0.06
+      lights += circle(lx, ly, h * 0.0045)
     }
   }
-  for (const p of hang) {
-    const n = 2 + Math.floor(r() * 3)
-    for (let k = 0; k < n; k++) {
-      const rx = p.x + (k - n / 2) * h * 0.014
-      const len = h * (0.05 + r() * 0.07)
-      ribbons += `M${f(rx - h * 0.003)} ${f(p.y)} h${f(h * 0.006)} l${f(h * 0.004)} ${f(len)} h${f(-h * 0.006)} Z`
-      if (r() < 0.3) tags += rect(rx - h * 0.006, p.y + len, h * 0.012, h * 0.016)
-    }
-  }
-  return { trunk, twigs, ribbons, tags }
+  return { wood, bark, roots, mass, pads, snow, lights, halos, ribbons, knots, lanternAt }
 }
 
 /** Kniende Figur (Heiratsantrag), Blick nach `dir`, Knie auf y; gibt die vorgestreckte Hand zurück */
@@ -1802,7 +2054,9 @@ function wunschbaum(c: Ctx) {
   let stars = ''
   for (let k = 0; k < W / 40; k++) stars += circle(r() * W, H * (0.03 + r() * 0.2), 0.5 + r() * 0.6)
   add(out, 'star', stars)
-  add(out, 'moon', crescent(W * (0.12 + r() * 0.1), H * 0.12, H * 0.035))
+  const mx = W * (0.1 + r() * 0.08)
+  add(out, 'halo', circle(mx, H * 0.13, H * 0.08))
+  add(out, 'moon', circle(mx, H * 0.13, H * 0.04))
   const y0 = H * 0.48
   const tx = between(c, W * (0.32 + r() * 0.06))
   // die Stadt im Tal: Hochhäuser mit hellen Fenstern, davor ein Band aus Lichtern (die Ringstraße)
@@ -1849,7 +2103,7 @@ function wunschbaum(c: Ctx) {
   // der kleine Tempel links vom Baum: Halle mit roten Wänden, Licht in den Gittertüren, Laternen an der Traufe
   const gy = y0 - H * 0.065
   {
-    const hx = tx - H * 0.62
+    const hx = tx - H * 0.78
     const hw = H * 0.3
     add(out, 'accent', rect(hx - hw / 2, gy - H * 0.08, hw, H * 0.08) + rect(hx - hw * 1.2, gy - H * 0.035, hw * 0.55, H * 0.035))
     add(out, 'glow', rect(hx - hw * 0.4, gy - H * 0.056, hw * 0.8, H * 0.052))
@@ -1872,7 +2126,7 @@ function wunschbaum(c: Ctx) {
     let bells = ''
     let tassels = ''
     const step = H * 0.07
-    for (let x = tx - H * 0.3; x < tx + H * 0.95; x += step) {
+    for (let x = tx + H * 0.12; x < tx + H * 0.95; x += step) {
       const py = y0 - H * 0.07 + Math.max(0, x - tx - H * 0.3) * 0.05
       posts += rect(x - H * 0.004, py - H * 0.03, H * 0.008, H * 0.032)
       const nx = x + step
@@ -1890,21 +2144,34 @@ function wunschbaum(c: Ctx) {
     add(out, 'glow', bells)
     add(out, 'accent', tassels)
   }
-  // der Wunschbaum
-  const wt = wishTree(tx, y0 - H * 0.065, H * 0.42, r)
-  add(out, 'roof', wt.trunk)
-  add(out, 'ink', wt.twigs)
-  add(out, 'accent', wt.ribbons)
-  add(out, 'glow', wt.tags)
+  // der Liebesbaum mit warmem Schein dahinter
+  const th = H * 0.41
+  const ty = y0 - H * 0.065
+  const gcy = ty - th * 0.64
+  add(out, 'halo', `M${f(tx - th * 1.22)} ${f(gcy)} a${f(th * 1.22)} ${f(th * 0.42)} 0 1 0 ${f(th * 2.44)} 0 a${f(th * 1.22)} ${f(th * 0.42)} 0 1 0 ${f(-th * 2.44)} 0 Z`)
+  const lt = loveTree(tx, ty, th, r)
+  add(out, 'roof', lt.wood + lt.roots)
+  add(out, 'twig', lt.bark)
+  add(out, 'inkfill', lt.mass)
+  add(out, 'inkfill', lt.pads)
+  add(out, 'snow', lt.snow)
+  add(out, 'halo', lt.halos)
+  add(out, 'glow', lt.lights)
+  add(out, 'accent', lt.ribbons + lt.knots)
+  for (const p of lt.lanternAt) {
+    const l = hangLantern(p.x, p.y, H * 0.03)
+    add(out, 'accent', l.red)
+    add(out, 'glow', l.gold)
+  }
   // kahle Bäume und Kiefern auf dem Hügel links, weiter rechts nur noch Stadt
   let bare = ''
   let pinePads = ''
   let cyp = ''
   let ti = Math.floor(r() * 3)
-  for (let x = 20 + r() * 40; x < tx - H * 0.9; x += H * (0.14 + r() * 0.2)) {
-    if (Math.abs(x - (tx - H * 0.62)) < H * 0.28) continue
+  for (let x = 20 + r() * 40; x < tx - H * 1.05; x += H * (0.14 + r() * 0.2)) {
+    if (Math.abs(x - (tx - H * 0.78)) < H * 0.28) continue
     const kind = ti++ % 3
-    if (kind === 0) bare += bareTree(x, y0 - H * 0.05, H * (0.12 + r() * 0.06), r)
+    if (kind === 0) cyp += columnCypress(x, y0 - H * 0.05, H * (0.15 + r() * 0.05), r)
     else if (kind === 1) {
       cyp += columnCypress(x, y0 - H * 0.05, H * (0.14 + r() * 0.06), r)
       if (r() < 0.6) cyp += columnCypress(x + H * 0.035, y0 - H * 0.05, H * (0.1 + r() * 0.04), r)
@@ -1976,7 +2243,11 @@ function wunschbaum(c: Ctx) {
       add(out, 'halo', `M${f(hand.x)} ${f(hand.y)} L${f(hand.x + H * 0.1)} ${f(Y - H * 0.01)} L${f(hand.x + H * 0.04)} ${f(Y)} Z`)
     }
   })
-  edgeTrees(c, (x, h, d) => add(out, 'ink', bareTree(x + 6, H * 0.975, h * 0.75, r, d)))
+  edgeTrees(c, (x, h, d) => {
+    const p = pine(x + 6, H * 0.975, h * 0.75, r, d)
+    add(out, 'ink', p.trunk)
+    add(out, 'inkfill', p.pads)
+  })
 }
 
 /**
@@ -2643,24 +2914,44 @@ export function miniHsk5_4(kind: string, k: MiniKit): boolean {
       return true
     }
     case 'taishan': {
-      add(out, 'far', `M-2 ${f(H * 0.9)} Q20 ${f(H * 0.3)} 34 ${f(H * 0.16)} Q44 ${f(H * 0.3)} 52 ${f(H * 0.34)} Q66 ${f(H * 0.16)} 80 ${f(H * 0.12)} Q96 ${f(H * 0.4)} ${f(W + 2)} ${f(H * 0.9)} Z`)
-      add(out, 'snow', `M28 ${f(H * 0.24)} Q34 ${f(H * 0.14)} 40 ${f(H * 0.22)} L36 ${f(H * 0.26)} Z M72 ${f(H * 0.18)} Q80 ${f(H * 0.1)} 88 ${f(H * 0.18)} L82 ${f(H * 0.22)} L78 ${f(H * 0.18)} Z`)
-      add(out, 'wall', `M44 ${f(H * 0.86)} L49 ${f(H * 0.36)} L53 ${f(H * 0.36)} L52 ${f(H * 0.86)} Z`)
-      const hg = heavenGate(52, H * 0.36, 12)
+      // Sonnenaufgang über dem Wolkenmeer, das Massiv mit dem Südlichen Himmelstor, die Treppe durch die Schlucht
+      add(out, 'halo', circle(96, H * 0.3, 11))
+      add(out, 'sun', circle(96, H * 0.3, 4.5))
+      add(out, 'far', `M-2 ${f(H * 0.62)} L8 ${f(H * 0.42)} L18 ${f(H * 0.5)} L26 ${f(H * 0.62)} Z M84 ${f(H * 0.62)} L100 ${f(H * 0.44)} L114 ${f(H * 0.62)} Z`)
+      let puffs = ''
+      for (let x = -4; x < W + 4; x += 9) puffs += `M${f(x)} ${f(H * 0.62)} q2 -4 5 -3 q2 -3 5 0 q2 0 2 3 Z`
+      add(out, 'snow', puffs + rect(-2, H * 0.6, W + 4, 5))
+      add(out, 'far', `M18 ${f(H * 0.9)} L26 ${f(H * 0.56)} L34 ${f(H * 0.4)} L40 ${f(H * 0.26)} L46 ${f(H * 0.34)} L52 ${f(H * 0.42)} L60 ${f(H * 0.3)} L68 ${f(H * 0.18)} L76 ${f(H * 0.34)} L84 ${f(H * 0.5)} L92 ${f(H * 0.9)} Z`)
+      add(out, 'arch', `M40 ${f(H * 0.26)} L46 ${f(H * 0.34)} L44 ${f(H * 0.5)} L38 ${f(H * 0.42)} Z M68 ${f(H * 0.18)} L76 ${f(H * 0.34)} L84 ${f(H * 0.5)} L72 ${f(H * 0.44)} Z`)
+      add(out, 'snow', `M37 ${f(H * 0.3)} L40 ${f(H * 0.26)} L44 ${f(H * 0.31)} L41 ${f(H * 0.32)} Z M64 ${f(H * 0.24)} L68 ${f(H * 0.18)} L73 ${f(H * 0.26)} L69 ${f(H * 0.27)} Z`)
+      add(out, 'snow', `M47 ${f(H * 0.86)} L50.5 ${f(H * 0.44)} L53.5 ${f(H * 0.44)} L57 ${f(H * 0.86)} Z`)
+      let st = ''
+      for (let y = H * 0.48; y < H * 0.84; y += 1.6) st += rect(48 + (y - H * 0.44) * 0.12 - 0.6, y, 8 - (H * 0.86 - y) * 0.18, 0.5)
+      add(out, 'roof', st)
+      const hg = heavenGate(52, H * 0.44, 13)
       add(out, 'accent', hg.red + hg.hall)
+      add(out, 'wall', hg.hole)
       add(out, 'roof', hg.roofs)
+      add(out, 'accent', rect(65, H * 0.16, 7, 2.6))
+      add(out, 'roof', roof(68.5, H * 0.16, 10, 2.4))
       ground(0.86)
       return true
     }
     case 'wunschbaum': {
-      add(out, 'moon', crescent(14, 8, 3.4))
-      add(out, 'star', circle(30, 5, 0.9) + circle(66, 8, 0.9) + circle(90, 4, 0.9))
+      add(out, 'halo', circle(12, 9, 6))
+      add(out, 'moon', circle(12, 9, 3.4))
+      add(out, 'star', circle(30, 5, 0.9) + circle(84, 6, 0.9) + circle(102, 4, 0.9))
       hills2(0.7, 'sanft', 0.5, [50, 70], [-8, 6])
-      const wt = wishTree(40, H * 0.86, 32, half)
-      add(out, 'roof', wt.trunk)
-      add(out, 'ink', wt.twigs)
-      add(out, 'accent', wt.ribbons)
-      add(out, 'glow', rect(70, H * 0.7, 1.2, 1.2) + rect(76, H * 0.66, 1.2, 1.2) + rect(84, H * 0.72, 1.2, 1.2) + rect(92, H * 0.68, 1.2, 1.2))
+      add(out, 'glow', rect(80, H * 0.7, 1.2, 1.2) + rect(88, H * 0.66, 1.2, 1.2) + rect(95, H * 0.72, 1.2, 1.2) + rect(102, H * 0.68, 1.2, 1.2))
+      add(out, 'halo', circle(46, H * 0.36, 20))
+      const lt = loveTree(46, H * 0.86, 36, half)
+      add(out, 'roof', lt.wood)
+      add(out, 'inkfill', lt.mass)
+      add(out, 'inkfill', lt.pads)
+      add(out, 'snow', lt.snow)
+      add(out, 'glow', lt.lights)
+      add(out, 'accent', lt.ribbons)
+      for (const p of lt.lanternAt.slice(0, 4)) add(out, 'accent', circle(p.x, p.y + 1.6, 1.4))
       ground(0.86)
       return true
     }
