@@ -71,6 +71,7 @@
   import { preloadStrokes } from '../../lib/zeichen/strokes'
   import type { Session, SessionItem } from '../../lib/zeichen/types'
   import { wordKey, type Word } from '../../lib/types'
+  import { taskIn, taskOut } from '../../lib/lesson/task-slide'
 
   /** Zeichen-Knoten im Lernpfad (#/zeichen/pfad?id=…), sonst eine Runde unter „Zeichen üben“ */
   const pathMode = route.path === '/zeichen/pfad'
@@ -537,6 +538,9 @@
       </div>
     {:else}
       {#key session.index}
+        <!-- Aufgabenwechsel wie in der Lektion: die alte gleitet hinaus, die neue herein, die Tasten unten bleiben, teilen
+             sich oder gehen mit (lib/lesson/task-slide.ts, lib/lesson/dock-handoff.ts) -->
+        <div class="card-in" in:taskIn out:taskOut>
         {#if item.kind === 'learn'}
           <LearnCard word={item.word} ondone={learned} onchar={(ch) => (learnChar = ch)} wordLink={!pathMode} />
         {:else if item.type === 'write'}
@@ -555,6 +559,7 @@
         {:else}
           <RevealQuiz word={item.word} type={item.type} repeat={!schedules(item)} {comebacks} onrate={rate} />
         {/if}
+        </div>
       {/key}
     {/if}
   </main>
@@ -569,6 +574,17 @@
 <style>
   /* Rahmen und Abfrage-Layout (.practice, .bar, .body, .q-*, Kürzel-Übersicht) stehen in app.css, gemeinsam mit dem
      freien Zeichnen (Sketch.svelte) */
+  /* Hülle für den Aufgabenwechsel: so hoch wie die Fläche, damit die Karte darin wie vorher bis unten reichen kann
+     (zweispaltig min-height: 100 %); die Karte selbst wächst nicht mit, die Zeichenfläche misst an ihr den freien Platz */
+  .body:has(> .card-in) {
+    display: flex;
+    flex-direction: column;
+  }
+  .card-in {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+  }
   .progress {
     flex: 1;
     height: 12px;

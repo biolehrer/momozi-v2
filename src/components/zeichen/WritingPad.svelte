@@ -16,6 +16,7 @@
   // die bleibt auch im Querformat einspaltig.
   import HanziWriter from 'hanzi-writer'
   import { onMount } from 'svelte'
+  import { settled } from '../../lib/page-motion'
   import { isTablet, isWidePractice } from '../../lib/zeichen/layout'
   import { loadStrokes } from '../../lib/zeichen/strokes'
 
@@ -219,9 +220,12 @@
   }
 
   /** Strichfolge vorführen, danach mit Umriss nachzeichnen */
-  function demoThenTrace() {
+  async function demoThenTrace() {
     if (!writer) return
     writer.showOutline()
+    // die Strichfolge beginnt erst, wenn die Aufgabe nach dem Hereingleiten steht (lib/page-motion.ts)
+    await settled()
+    if (destroyed || !writer) return
     writer.animateCharacter({
       onComplete: () => {
         setTimeout(() => {
@@ -239,7 +243,7 @@
     hinted = true
     quizzing = false
     writer.cancelQuiz()
-    demoThenTrace()
+    void demoThenTrace()
   }
 
   /** Nur Animation abspielen (Ansicht-Modus) – erfüllt sich, wenn sie fertig ist (true) oder abgebrochen wurde */
@@ -354,7 +358,7 @@
         onerror?.()
       },
     })
-    if (mode === 'learn') demoThenTrace()
+    if (mode === 'learn') void demoThenTrace()
     else if (mode === 'test') startQuiz(outline)
     // vor Hanzi Writer an die Berührungen kommen: Erfassungsphase am Fenster (nur, wo gezeichnet wird)
     const touchOpts: AddEventListenerOptions = { capture: true, passive: false }
