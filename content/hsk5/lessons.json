@@ -9160,6 +9160,1600 @@
           "after": "h5-pc07"
         }
       ]
+    },
+    {
+      "id": "h5-u08",
+      "title": "Der Laden läuft",
+      "goal": "Du lernst, Kosten und Gewinn auszurechnen, über Bestellungen und Kunden zu sprechen, ein Team einzuteilen und über Konkurrenz und zu viel Arbeit zu reden.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h5-l35",
+          "title": "Kosten und Gewinn",
+          "goal": "Du kannst Kosten, Gewinn und Durchschnitt ausrechnen und sagen, was man spart und wem man etwas schuldet.",
+          "scene": "Lena rechnet mit Haoran den ersten Monat durch.",
+          "kind": "neu",
+          "words": [
+            "计算|ji4 suan4",
+            "总共|zong3 gong4",
+            "总数|zong3 shu4",
+            "成本|cheng2 ben3",
+            "利润|li4 run4",
+            "平均|ping2 jun1",
+            "比例|bi3 li4",
+            "花费|hua1 fei4",
+            "节省|jie2 sheng3",
+            "欠|qian4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l35-s01",
+            "h5-l35-s02",
+            "h5-l35-s03",
+            "h5-l35-s04",
+            "h5-l35-s05",
+            "h5-l35-s08",
+            "h5-l35-s09",
+            "h5-l35-s10",
+            "h5-l35-s11",
+            "h5-l35-s12",
+            "h5-l35-s15",
+            "h5-l35-s16",
+            "h5-l35-s17",
+            "h5-l35-s18",
+            "h5-l35-s19",
+            "h5-l35-s22",
+            "h5-l35-s23",
+            "h5-l35-s24",
+            "h5-l35-s25",
+            "h5-l35-s26",
+            "h5-l35-s27",
+            "h5-l35-s30",
+            "h5-l35-s31",
+            "h5-l35-s32",
+            "h5-l35-s33",
+            "h5-l35-s34",
+            "h5-l35-s35",
+            "h5-l35-s36",
+            "h5-l35-s37"
+          ],
+          "practice": [
+            "h5-l35-s06",
+            "h5-l35-s07",
+            "h5-l35-s13",
+            "h5-l35-s14",
+            "h5-l35-s20",
+            "h5-l35-s21",
+            "h5-l35-s28",
+            "h5-l35-s29",
+            "h5-l35-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l35-v01",
+            "h5-l35-v02",
+            "h5-l35-v03",
+            "h5-l35-v04",
+            "h5-l35-v05",
+            "h5-l35-v06",
+            "h5-l35-v07",
+            "h5-l35-v08",
+            "h5-l35-v09",
+            "h5-l35-v10",
+            "h5-l35-v11",
+            "h5-l35-v13",
+            "h5-l35-v14",
+            "h5-l35-v15",
+            "h5-l35-v16",
+            "h5-l35-v12"
+          ],
+          "write": [
+            "平均|ping2 jun1",
+            "欠|qian4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l35-s11",
+              "gap": 5,
+              "wrong": [
+                "成本|cheng2 ben3",
+                "总数|zong3 shu4"
+              ]
+            },
+            {
+              "s": "h5-l35-s24",
+              "gap": 7,
+              "wrong": [
+                "计算|ji4 suan4",
+                "花费|hua1 fei4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "计算|ji4 suan4",
+                "总共|zong3 gong4",
+                "总数|zong3 shu4"
+              ],
+              "sentences": [
+                "h5-l35-s01",
+                "h5-l35-s02",
+                "h5-l35-s03",
+                "h5-l35-s04",
+                "h5-l35-s05"
+              ],
+              "practice": [
+                "h5-l35-s06",
+                "h5-l35-s07"
+              ],
+              "variants": [
+                "h5-l35-v01",
+                "h5-l35-v02",
+                "h5-l35-v03"
+              ]
+            },
+            {
+              "words": [
+                "成本|cheng2 ben3",
+                "利润|li4 run4"
+              ],
+              "sentences": [
+                "h5-l35-s08",
+                "h5-l35-s09",
+                "h5-l35-s10",
+                "h5-l35-s11",
+                "h5-l35-s12"
+              ],
+              "practice": [
+                "h5-l35-s13",
+                "h5-l35-s14"
+              ],
+              "variants": [
+                "h5-l35-v04",
+                "h5-l35-v05",
+                "h5-l35-v06"
+              ]
+            },
+            {
+              "words": [
+                "平均|ping2 jun1",
+                "比例|bi3 li4"
+              ],
+              "sentences": [
+                "h5-l35-s15",
+                "h5-l35-s16",
+                "h5-l35-s17",
+                "h5-l35-s18",
+                "h5-l35-s19"
+              ],
+              "practice": [
+                "h5-l35-s20",
+                "h5-l35-s21"
+              ],
+              "variants": [
+                "h5-l35-v07",
+                "h5-l35-v08",
+                "h5-l35-v09"
+              ]
+            },
+            {
+              "words": [
+                "花费|hua1 fei4",
+                "节省|jie2 sheng3",
+                "欠|qian4"
+              ],
+              "sentences": [
+                "h5-l35-s22",
+                "h5-l35-s23",
+                "h5-l35-s24",
+                "h5-l35-s25",
+                "h5-l35-s26",
+                "h5-l35-s27"
+              ],
+              "practice": [
+                "h5-l35-s28",
+                "h5-l35-s29"
+              ],
+              "variants": [
+                "h5-l35-v10",
+                "h5-l35-v11"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l35-s30",
+                "h5-l35-s31",
+                "h5-l35-s32",
+                "h5-l35-s33",
+                "h5-l35-s34"
+              ],
+              "variants": [
+                "h5-l35-v13",
+                "h5-l35-v14",
+                "h5-l35-v15"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l35-s35",
+                "h5-l35-s36",
+                "h5-l35-s37"
+              ],
+              "practice": [
+                "h5-l35-s38"
+              ],
+              "variants": [
+                "h5-l35-v16",
+                "h5-l35-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv08",
+          "title": "Was bleibt übrig?",
+          "goal": "Du spielst Lena und rechnest mit Haoran aus, was der Laden im ersten Monat verdient hat.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l36",
+          "title": "Viele Bestellungen",
+          "goal": "Du kannst über Kunden, Nachfrage und steigende Verkaufszahlen sprechen und sagen, wie schwer etwas ist.",
+          "scene": "Eine Firma bestellt jeden Tag viele Baozi, und die Verkaufszahlen steigen.",
+          "kind": "neu",
+          "words": [
+            "客户|ke4 hu4",
+            "大批|da4 pi1",
+            "销量|xiao1 liang4",
+            "上升|shang4 sheng1",
+            "增|zeng1",
+            "销售|xiao1 shou4",
+            "出售|chu1 shou4",
+            "用户|yong4 hu4",
+            "需求|xu1 qiu2",
+            "重量|zhong4 liang4"
+          ],
+          "grammar": [
+            "h5-g210"
+          ],
+          "sentences": [
+            "h5-l36-s01",
+            "h5-l36-s02",
+            "h5-l36-s03",
+            "h5-l36-s04",
+            "h5-l36-s05",
+            "h5-l36-s08",
+            "h5-l36-s09",
+            "h5-l36-s10",
+            "h5-l36-s11",
+            "h5-l36-s12",
+            "h5-l36-s15",
+            "h5-l36-s16",
+            "h5-l36-s17",
+            "h5-l36-s18",
+            "h5-l36-s19",
+            "h5-l36-s22",
+            "h5-l36-s23",
+            "h5-l36-s24",
+            "h5-l36-s25",
+            "h5-l36-s26",
+            "h5-l36-s29",
+            "h5-l36-s30",
+            "h5-l36-s31",
+            "h5-l36-s32",
+            "h5-l36-s35",
+            "h5-l36-s36",
+            "h5-l36-s37",
+            "h5-l36-s38",
+            "h5-l36-s39",
+            "h5-l36-s40"
+          ],
+          "practice": [
+            "h5-l36-s06",
+            "h5-l36-s07",
+            "h5-l36-s13",
+            "h5-l36-s14",
+            "h5-l36-s20",
+            "h5-l36-s21",
+            "h5-l36-s27",
+            "h5-l36-s28",
+            "h5-l36-s33",
+            "h5-l36-s34",
+            "h5-l36-s41",
+            "h5-l36-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l36-v01",
+            "h5-l36-v02",
+            "h5-l36-v03",
+            "h5-l36-v04",
+            "h5-l36-v05",
+            "h5-l36-v06",
+            "h5-l36-v07",
+            "h5-l36-v08",
+            "h5-l36-v09",
+            "h5-l36-v10",
+            "h5-l36-v11",
+            "h5-l36-v13",
+            "h5-l36-v14",
+            "h5-l36-v15",
+            "h5-l36-v16",
+            "h5-l36-v17",
+            "h5-l36-v12"
+          ],
+          "drills": [
+            {
+              "s": "h5-l36-s09",
+              "gap": 4,
+              "wrong": [
+                "客户|ke4 hu4",
+                "大批|da4 pi1"
+              ]
+            },
+            {
+              "s": "h5-l36-s25",
+              "gap": 5,
+              "wrong": [
+                "用户|yong4 hu4",
+                "客户|ke4 hu4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "客户|ke4 hu4",
+                "大批|da4 pi1"
+              ],
+              "sentences": [
+                "h5-l36-s01",
+                "h5-l36-s02",
+                "h5-l36-s03",
+                "h5-l36-s04",
+                "h5-l36-s05"
+              ],
+              "practice": [
+                "h5-l36-s06",
+                "h5-l36-s07"
+              ],
+              "variants": [
+                "h5-l36-v01",
+                "h5-l36-v02",
+                "h5-l36-v03"
+              ]
+            },
+            {
+              "words": [
+                "销量|xiao1 liang4",
+                "上升|shang4 sheng1",
+                "增|zeng1"
+              ],
+              "sentences": [
+                "h5-l36-s08",
+                "h5-l36-s09",
+                "h5-l36-s10",
+                "h5-l36-s11",
+                "h5-l36-s12"
+              ],
+              "practice": [
+                "h5-l36-s13",
+                "h5-l36-s14"
+              ],
+              "variants": [
+                "h5-l36-v04",
+                "h5-l36-v05",
+                "h5-l36-v06"
+              ]
+            },
+            {
+              "words": [
+                "销售|xiao1 shou4",
+                "出售|chu1 shou4"
+              ],
+              "sentences": [
+                "h5-l36-s15",
+                "h5-l36-s16",
+                "h5-l36-s17",
+                "h5-l36-s18",
+                "h5-l36-s19"
+              ],
+              "practice": [
+                "h5-l36-s20",
+                "h5-l36-s21"
+              ],
+              "variants": [
+                "h5-l36-v07",
+                "h5-l36-v08",
+                "h5-l36-v09"
+              ]
+            },
+            {
+              "words": [
+                "用户|yong4 hu4",
+                "需求|xu1 qiu2"
+              ],
+              "grammar": [
+                "h5-g210"
+              ],
+              "sentences": [
+                "h5-l36-s22",
+                "h5-l36-s23",
+                "h5-l36-s24",
+                "h5-l36-s25",
+                "h5-l36-s26"
+              ],
+              "practice": [
+                "h5-l36-s27",
+                "h5-l36-s28"
+              ],
+              "variants": [
+                "h5-l36-v10",
+                "h5-l36-v11"
+              ]
+            },
+            {
+              "words": [
+                "重量|zhong4 liang4"
+              ],
+              "sentences": [
+                "h5-l36-s29",
+                "h5-l36-s30",
+                "h5-l36-s31",
+                "h5-l36-s32"
+              ],
+              "practice": [
+                "h5-l36-s33",
+                "h5-l36-s34"
+              ],
+              "variants": [
+                "h5-l36-v13",
+                "h5-l36-v14"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l36-s35",
+                "h5-l36-s36",
+                "h5-l36-s37",
+                "h5-l36-s38",
+                "h5-l36-s39",
+                "h5-l36-s40"
+              ],
+              "practice": [
+                "h5-l36-s41",
+                "h5-l36-s42"
+              ],
+              "variants": [
+                "h5-l36-v15",
+                "h5-l36-v16",
+                "h5-l36-v17",
+                "h5-l36-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l37",
+          "title": "Eine Aushilfe",
+          "goal": "Du kannst über Personal, Schulungen und Teamarbeit sprechen und eine kurze, schnelle Bewegung mit 把 … 一 beschreiben.",
+          "scene": "Haoran stellt die Studentin Xiao Zhou ein, und Meister Ma zeigt ihr alles.",
+          "kind": "neu",
+          "words": [
+            "人力|ren2 li4",
+            "聘请|pin4 qing3",
+            "培训|pei2 xun4",
+            "分配|fen1 pei4",
+            "配合|pei4 he2",
+            "团队|tuan2 dui4",
+            "效率|xiao4 lv4",
+            "高效|gao1 xiao4",
+            "记录|ji4 lu4"
+          ],
+          "grammar": [
+            "h5-g211"
+          ],
+          "sentences": [
+            "h5-l37-s01",
+            "h5-l37-s02",
+            "h5-l37-s03",
+            "h5-l37-s04",
+            "h5-l37-s05",
+            "h5-l37-s08",
+            "h5-l37-s09",
+            "h5-l37-s10",
+            "h5-l37-s11",
+            "h5-l37-s12",
+            "h5-l37-s14",
+            "h5-l37-s15",
+            "h5-l37-s16",
+            "h5-l37-s17",
+            "h5-l37-s18",
+            "h5-l37-s19",
+            "h5-l37-s22",
+            "h5-l37-s23",
+            "h5-l37-s24",
+            "h5-l37-s25",
+            "h5-l37-s26",
+            "h5-l37-s29",
+            "h5-l37-s30",
+            "h5-l37-s31",
+            "h5-l37-s32",
+            "h5-l37-s35",
+            "h5-l37-s36",
+            "h5-l37-s37",
+            "h5-l37-s38",
+            "h5-l37-s39",
+            "h5-l37-s40",
+            "h5-l37-s41"
+          ],
+          "practice": [
+            "h5-l37-s06",
+            "h5-l37-s07",
+            "h5-l37-s13",
+            "h5-l37-s20",
+            "h5-l37-s21",
+            "h5-l37-s27",
+            "h5-l37-s28",
+            "h5-l37-s33",
+            "h5-l37-s34",
+            "h5-l37-s42",
+            "h5-l37-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l37-v01",
+            "h5-l37-v02",
+            "h5-l37-v03",
+            "h5-l37-v04",
+            "h5-l37-v05",
+            "h5-l37-v06",
+            "h5-l37-v07",
+            "h5-l37-v08",
+            "h5-l37-v09",
+            "h5-l37-v10",
+            "h5-l37-v11",
+            "h5-l37-v12",
+            "h5-l37-v13",
+            "h5-l37-v14",
+            "h5-l37-v15",
+            "h5-l37-v16",
+            "h5-l37-v17"
+          ],
+          "write": [
+            "团队|tuan2 dui4",
+            "记录|ji4 lu4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l37-s15",
+              "gap": 5,
+              "wrong": [
+                "配合|pei4 he2",
+                "培训|pei2 xun4"
+              ]
+            },
+            {
+              "s": "h5-l37-s24",
+              "gap": 7,
+              "wrong": [
+                "团队|tuan2 dui4",
+                "培训|pei2 xun4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "人力|ren2 li4",
+                "聘请|pin4 qing3"
+              ],
+              "sentences": [
+                "h5-l37-s01",
+                "h5-l37-s02",
+                "h5-l37-s03",
+                "h5-l37-s04",
+                "h5-l37-s05"
+              ],
+              "practice": [
+                "h5-l37-s06",
+                "h5-l37-s07"
+              ],
+              "variants": [
+                "h5-l37-v01",
+                "h5-l37-v02",
+                "h5-l37-v03"
+              ]
+            },
+            {
+              "words": [
+                "培训|pei2 xun4"
+              ],
+              "grammar": [
+                "h5-g211"
+              ],
+              "sentences": [
+                "h5-l37-s08",
+                "h5-l37-s09",
+                "h5-l37-s10",
+                "h5-l37-s11",
+                "h5-l37-s12",
+                "h5-l37-s14"
+              ],
+              "practice": [
+                "h5-l37-s13"
+              ],
+              "variants": [
+                "h5-l37-v04",
+                "h5-l37-v05",
+                "h5-l37-v06"
+              ]
+            },
+            {
+              "words": [
+                "分配|fen1 pei4",
+                "配合|pei4 he2"
+              ],
+              "sentences": [
+                "h5-l37-s15",
+                "h5-l37-s16",
+                "h5-l37-s17",
+                "h5-l37-s18",
+                "h5-l37-s19"
+              ],
+              "practice": [
+                "h5-l37-s20",
+                "h5-l37-s21"
+              ],
+              "variants": [
+                "h5-l37-v07",
+                "h5-l37-v08",
+                "h5-l37-v09"
+              ]
+            },
+            {
+              "words": [
+                "团队|tuan2 dui4",
+                "效率|xiao4 lv4",
+                "高效|gao1 xiao4"
+              ],
+              "sentences": [
+                "h5-l37-s22",
+                "h5-l37-s23",
+                "h5-l37-s24",
+                "h5-l37-s25",
+                "h5-l37-s26"
+              ],
+              "practice": [
+                "h5-l37-s27",
+                "h5-l37-s28"
+              ],
+              "variants": [
+                "h5-l37-v10",
+                "h5-l37-v11",
+                "h5-l37-v12"
+              ]
+            },
+            {
+              "words": [
+                "记录|ji4 lu4"
+              ],
+              "sentences": [
+                "h5-l37-s29",
+                "h5-l37-s30",
+                "h5-l37-s31",
+                "h5-l37-s32"
+              ],
+              "practice": [
+                "h5-l37-s33",
+                "h5-l37-s34"
+              ],
+              "variants": [
+                "h5-l37-v13",
+                "h5-l37-v14"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l37-s35",
+                "h5-l37-s36",
+                "h5-l37-s37",
+                "h5-l37-s38",
+                "h5-l37-s39",
+                "h5-l37-s40",
+                "h5-l37-s41"
+              ],
+              "practice": [
+                "h5-l37-s42",
+                "h5-l37-s43"
+              ],
+              "variants": [
+                "h5-l37-v15",
+                "h5-l37-v16",
+                "h5-l37-v17"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc08",
+          "title": "Die Aushilfe",
+          "goal": "Du hörst, wie Xiao Zhous erste Tage im Laden waren, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr08",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Kosten und Gewinn“, „Viele Bestellungen“ und „Eine Aushilfe“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l38",
+          "title": "Die Konkurrenz",
+          "goal": "Du kannst über Konkurrenz, Handel und Kunden sprechen und sagen, wann ein Laden geöffnet hat.",
+          "scene": "Gegenüber öffnet ein zweiter Baozi-Laden, und der hat Rabatte.",
+          "kind": "neu",
+          "words": [
+            "对手|dui4 shou3",
+            "商家|shang1 jia1",
+            "商人|shang1 ren2",
+            "买卖|mai3 mai5",
+            "商业|shang1 ye4",
+            "商务|shang1 wu4",
+            "交易|jiao1 yi4",
+            "经营|jing1 ying2",
+            "营业|ying2 ye4",
+            "消费|xiao1 fei4",
+            "消费者|xiao1 fei4 zhe3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l38-s01",
+            "h5-l38-s02",
+            "h5-l38-s03",
+            "h5-l38-s04",
+            "h5-l38-s05",
+            "h5-l38-s08",
+            "h5-l38-s09",
+            "h5-l38-s10",
+            "h5-l38-s11",
+            "h5-l38-s12",
+            "h5-l38-s15",
+            "h5-l38-s16",
+            "h5-l38-s17",
+            "h5-l38-s18",
+            "h5-l38-s19",
+            "h5-l38-s22",
+            "h5-l38-s23",
+            "h5-l38-s24",
+            "h5-l38-s25",
+            "h5-l38-s26",
+            "h5-l38-s29",
+            "h5-l38-s30",
+            "h5-l38-s31",
+            "h5-l38-s32",
+            "h5-l38-s33",
+            "h5-l38-s36",
+            "h5-l38-s37",
+            "h5-l38-s38",
+            "h5-l38-s39",
+            "h5-l38-s40",
+            "h5-l38-s41",
+            "h5-l38-s42"
+          ],
+          "practice": [
+            "h5-l38-s06",
+            "h5-l38-s07",
+            "h5-l38-s13",
+            "h5-l38-s14",
+            "h5-l38-s20",
+            "h5-l38-s21",
+            "h5-l38-s27",
+            "h5-l38-s28",
+            "h5-l38-s34",
+            "h5-l38-s35",
+            "h5-l38-s43",
+            "h5-l38-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l38-v01",
+            "h5-l38-v02",
+            "h5-l38-v03",
+            "h5-l38-v04",
+            "h5-l38-v05",
+            "h5-l38-v06",
+            "h5-l38-v07",
+            "h5-l38-v08",
+            "h5-l38-v09",
+            "h5-l38-v10",
+            "h5-l38-v11",
+            "h5-l38-v12",
+            "h5-l38-v13",
+            "h5-l38-v14",
+            "h5-l38-v15",
+            "h5-l38-v16",
+            "h5-l38-v17",
+            "h5-l38-v18"
+          ],
+          "drills": [
+            {
+              "s": "h5-l38-s02",
+              "gap": 16,
+              "wrong": [
+                "商家|shang1 jia1",
+                "客户|ke4 hu4"
+              ]
+            },
+            {
+              "s": "h5-l38-s22",
+              "gap": 7,
+              "wrong": [
+                "经营|jing1 ying2",
+                "交易|jiao1 yi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "对手|dui4 shou3",
+                "商家|shang1 jia1"
+              ],
+              "sentences": [
+                "h5-l38-s01",
+                "h5-l38-s02",
+                "h5-l38-s03",
+                "h5-l38-s04",
+                "h5-l38-s05"
+              ],
+              "practice": [
+                "h5-l38-s06",
+                "h5-l38-s07"
+              ],
+              "variants": [
+                "h5-l38-v01",
+                "h5-l38-v02",
+                "h5-l38-v03"
+              ]
+            },
+            {
+              "words": [
+                "商人|shang1 ren2",
+                "买卖|mai3 mai5"
+              ],
+              "sentences": [
+                "h5-l38-s08",
+                "h5-l38-s09",
+                "h5-l38-s10",
+                "h5-l38-s11",
+                "h5-l38-s12"
+              ],
+              "practice": [
+                "h5-l38-s13",
+                "h5-l38-s14"
+              ],
+              "variants": [
+                "h5-l38-v04",
+                "h5-l38-v05",
+                "h5-l38-v06"
+              ]
+            },
+            {
+              "words": [
+                "商业|shang1 ye4",
+                "商务|shang1 wu4"
+              ],
+              "sentences": [
+                "h5-l38-s15",
+                "h5-l38-s16",
+                "h5-l38-s17",
+                "h5-l38-s18",
+                "h5-l38-s19"
+              ],
+              "practice": [
+                "h5-l38-s20",
+                "h5-l38-s21"
+              ],
+              "variants": [
+                "h5-l38-v07",
+                "h5-l38-v08",
+                "h5-l38-v09"
+              ]
+            },
+            {
+              "words": [
+                "交易|jiao1 yi4",
+                "经营|jing1 ying2",
+                "营业|ying2 ye4"
+              ],
+              "sentences": [
+                "h5-l38-s22",
+                "h5-l38-s23",
+                "h5-l38-s24",
+                "h5-l38-s25",
+                "h5-l38-s26"
+              ],
+              "practice": [
+                "h5-l38-s27",
+                "h5-l38-s28"
+              ],
+              "variants": [
+                "h5-l38-v10",
+                "h5-l38-v11",
+                "h5-l38-v12"
+              ]
+            },
+            {
+              "words": [
+                "消费|xiao1 fei4",
+                "消费者|xiao1 fei4 zhe3"
+              ],
+              "sentences": [
+                "h5-l38-s29",
+                "h5-l38-s30",
+                "h5-l38-s31",
+                "h5-l38-s32",
+                "h5-l38-s33"
+              ],
+              "practice": [
+                "h5-l38-s34",
+                "h5-l38-s35"
+              ],
+              "variants": [
+                "h5-l38-v13",
+                "h5-l38-v14",
+                "h5-l38-v15"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l38-s36",
+                "h5-l38-s37",
+                "h5-l38-s38",
+                "h5-l38-s39",
+                "h5-l38-s40",
+                "h5-l38-s41",
+                "h5-l38-s42"
+              ],
+              "practice": [
+                "h5-l38-s43",
+                "h5-l38-s44"
+              ],
+              "variants": [
+                "h5-l38-v16",
+                "h5-l38-v17",
+                "h5-l38-v18"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st36",
+          "title": "Kleine Läden, große Ketten",
+          "goal": "Du liest einen Zeitungsartikel über zwei Baozi-Läden und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l39",
+          "title": "Tag und Nacht",
+          "goal": "Du kannst über Herstellung, Kosten im Griff und vernünftige Arbeitszeiten sprechen und sagen, dass jemand ohne Pause arbeitet.",
+          "scene": "Haoran arbeitet ohne Pause. Xiaoyu und Lena machen sich Sorgen.",
+          "kind": "neu",
+          "words": [
+            "状况|zhuang4 kuang4",
+            "制作|zhi4 zuo4",
+            "加工|jia1 gong1",
+            "食用|shi2 yong4",
+            "维持|wei2 chi2",
+            "控制|kong4 zhi4",
+            "合理|he2 li3",
+            "足够|zu2 gou4",
+            "充足|chong1 zu2",
+            "季度|ji4 du4"
+          ],
+          "grammar": [
+            "h5-g212"
+          ],
+          "sentences": [
+            "h5-l39-s01",
+            "h5-l39-s02",
+            "h5-l39-s03",
+            "h5-l39-s04",
+            "h5-l39-s05",
+            "h5-l39-s07",
+            "h5-l39-s08",
+            "h5-l39-s09",
+            "h5-l39-s10",
+            "h5-l39-s11",
+            "h5-l39-s12",
+            "h5-l39-s15",
+            "h5-l39-s16",
+            "h5-l39-s17",
+            "h5-l39-s18",
+            "h5-l39-s19",
+            "h5-l39-s22",
+            "h5-l39-s23",
+            "h5-l39-s24",
+            "h5-l39-s25",
+            "h5-l39-s26",
+            "h5-l39-s29",
+            "h5-l39-s30",
+            "h5-l39-s31",
+            "h5-l39-s32",
+            "h5-l39-s33",
+            "h5-l39-s36",
+            "h5-l39-s37",
+            "h5-l39-s38",
+            "h5-l39-s39",
+            "h5-l39-s40",
+            "h5-l39-s41",
+            "h5-l39-s42"
+          ],
+          "practice": [
+            "h5-l39-s06",
+            "h5-l39-s13",
+            "h5-l39-s14",
+            "h5-l39-s20",
+            "h5-l39-s21",
+            "h5-l39-s27",
+            "h5-l39-s28",
+            "h5-l39-s34",
+            "h5-l39-s35",
+            "h5-l39-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l39-v01",
+            "h5-l39-v02",
+            "h5-l39-v03",
+            "h5-l39-v04",
+            "h5-l39-v05",
+            "h5-l39-v06",
+            "h5-l39-v07",
+            "h5-l39-v08",
+            "h5-l39-v09",
+            "h5-l39-v10",
+            "h5-l39-v11",
+            "h5-l39-v12",
+            "h5-l39-v13",
+            "h5-l39-v14",
+            "h5-l39-v15",
+            "h5-l39-v16",
+            "h5-l39-v17",
+            "h5-l39-v18",
+            "h5-l39-v19"
+          ],
+          "write": [
+            "制作|zhi4 zuo4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l39-s17",
+              "gap": 6,
+              "wrong": [
+                "制作|zhi4 zuo4",
+                "加工|jia1 gong1"
+              ]
+            },
+            {
+              "s": "h5-l39-s26",
+              "gap": 9,
+              "wrong": [
+                "状况|zhuang4 kuang4",
+                "加工|jia1 gong1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "状况|zhuang4 kuang4"
+              ],
+              "grammar": [
+                "h5-g212"
+              ],
+              "sentences": [
+                "h5-l39-s01",
+                "h5-l39-s02",
+                "h5-l39-s03",
+                "h5-l39-s04",
+                "h5-l39-s05",
+                "h5-l39-s07"
+              ],
+              "practice": [
+                "h5-l39-s06"
+              ],
+              "variants": [
+                "h5-l39-v01",
+                "h5-l39-v02",
+                "h5-l39-v03"
+              ]
+            },
+            {
+              "words": [
+                "制作|zhi4 zuo4",
+                "加工|jia1 gong1"
+              ],
+              "sentences": [
+                "h5-l39-s08",
+                "h5-l39-s09",
+                "h5-l39-s10",
+                "h5-l39-s11",
+                "h5-l39-s12"
+              ],
+              "practice": [
+                "h5-l39-s13",
+                "h5-l39-s14"
+              ],
+              "variants": [
+                "h5-l39-v04",
+                "h5-l39-v05",
+                "h5-l39-v06"
+              ]
+            },
+            {
+              "words": [
+                "食用|shi2 yong4",
+                "维持|wei2 chi2"
+              ],
+              "sentences": [
+                "h5-l39-s15",
+                "h5-l39-s16",
+                "h5-l39-s17",
+                "h5-l39-s18",
+                "h5-l39-s19"
+              ],
+              "practice": [
+                "h5-l39-s20",
+                "h5-l39-s21"
+              ],
+              "variants": [
+                "h5-l39-v07",
+                "h5-l39-v08",
+                "h5-l39-v09"
+              ]
+            },
+            {
+              "words": [
+                "控制|kong4 zhi4",
+                "合理|he2 li3"
+              ],
+              "sentences": [
+                "h5-l39-s22",
+                "h5-l39-s23",
+                "h5-l39-s24",
+                "h5-l39-s25",
+                "h5-l39-s26"
+              ],
+              "practice": [
+                "h5-l39-s27",
+                "h5-l39-s28"
+              ],
+              "variants": [
+                "h5-l39-v10",
+                "h5-l39-v11",
+                "h5-l39-v12"
+              ]
+            },
+            {
+              "words": [
+                "足够|zu2 gou4",
+                "充足|chong1 zu2",
+                "季度|ji4 du4"
+              ],
+              "sentences": [
+                "h5-l39-s29",
+                "h5-l39-s30",
+                "h5-l39-s31",
+                "h5-l39-s32",
+                "h5-l39-s33"
+              ],
+              "practice": [
+                "h5-l39-s34",
+                "h5-l39-s35"
+              ],
+              "variants": [
+                "h5-l39-v13",
+                "h5-l39-v14",
+                "h5-l39-v15"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l39-s36",
+                "h5-l39-s37",
+                "h5-l39-s38",
+                "h5-l39-s39",
+                "h5-l39-s40",
+                "h5-l39-s41",
+                "h5-l39-s42"
+              ],
+              "practice": [
+                "h5-l39-s43"
+              ],
+              "variants": [
+                "h5-l39-v16",
+                "h5-l39-v17",
+                "h5-l39-v18",
+                "h5-l39-v19"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st08",
+          "title": "Im Stehen eingeschlafen",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l39a",
+          "title": "Ein Brief nach Hamburg",
+          "goal": "Du erzählst, was von Januar bis April passiert ist, und wiederholst die Wörter und Satzmuster der ersten acht Rollen.",
+          "scene": "Ende April schreibt Lena ihrer Mutter in Hamburg einen langen Brief.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h5-l39a-s01",
+            "h5-l39a-s02",
+            "h5-l39a-s03",
+            "h5-l39a-s04",
+            "h5-l39a-s05",
+            "h5-l39a-s06",
+            "h5-l39a-s08",
+            "h5-l39a-s09",
+            "h5-l39a-s10",
+            "h5-l39a-s11",
+            "h5-l39a-s12",
+            "h5-l39a-s13",
+            "h5-l39a-s14",
+            "h5-l39a-s16",
+            "h5-l39a-s17",
+            "h5-l39a-s18",
+            "h5-l39a-s19",
+            "h5-l39a-s20",
+            "h5-l39a-s21",
+            "h5-l39a-s22",
+            "h5-l39a-s23",
+            "h5-l39a-s25",
+            "h5-l39a-s26",
+            "h5-l39a-s27",
+            "h5-l39a-s28",
+            "h5-l39a-s29",
+            "h5-l39a-s30",
+            "h5-l39a-s31",
+            "h5-l39a-s33",
+            "h5-l39a-s34",
+            "h5-l39a-s35",
+            "h5-l39a-s36",
+            "h5-l39a-s37",
+            "h5-l39a-s38",
+            "h5-l39a-s39"
+          ],
+          "practice": [
+            "h5-l39a-s07",
+            "h5-l39a-s15",
+            "h5-l39a-s24",
+            "h5-l39a-s32",
+            "h5-l39a-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l39a-v01",
+            "h5-l39a-v02",
+            "h5-l39a-v03",
+            "h5-l39a-v04",
+            "h5-l39a-v05",
+            "h5-l39a-v06",
+            "h5-l39a-v07",
+            "h5-l39a-v08",
+            "h5-l39a-v09",
+            "h5-l39a-v10",
+            "h5-l39a-v11",
+            "h5-l39a-v12",
+            "h5-l39a-v13",
+            "h5-l39a-v14",
+            "h5-l39a-v15",
+            "h5-l39a-v16"
+          ],
+          "drills": [
+            {
+              "s": "h5-l39a-s05",
+              "gap": 9,
+              "wrong": [
+                "中介|zhong1 jie4",
+                "物业|wu4 ye4"
+              ]
+            },
+            {
+              "s": "h5-l39a-s23",
+              "gap": 3,
+              "wrong": [
+                "一旦|yi2 dan4",
+                "自从|zi4 cong2"
+              ]
+            },
+            {
+              "s": "h5-l39a-s28",
+              "gap": 9,
+              "wrong": [
+                "漏|lou4",
+                "拆|chai1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h5-l39a-s01",
+                "h5-l39a-s02",
+                "h5-l39a-s03",
+                "h5-l39a-s04",
+                "h5-l39a-s05",
+                "h5-l39a-s06"
+              ],
+              "practice": [
+                "h5-l39a-s07"
+              ],
+              "variants": [
+                "h5-l39a-v01",
+                "h5-l39a-v02",
+                "h5-l39a-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l39a-s08",
+                "h5-l39a-s09",
+                "h5-l39a-s10",
+                "h5-l39a-s11",
+                "h5-l39a-s12",
+                "h5-l39a-s13",
+                "h5-l39a-s14"
+              ],
+              "practice": [
+                "h5-l39a-s15"
+              ],
+              "variants": [
+                "h5-l39a-v04",
+                "h5-l39a-v05",
+                "h5-l39a-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l39a-s16",
+                "h5-l39a-s17",
+                "h5-l39a-s18",
+                "h5-l39a-s19",
+                "h5-l39a-s20",
+                "h5-l39a-s21",
+                "h5-l39a-s22",
+                "h5-l39a-s23"
+              ],
+              "practice": [
+                "h5-l39a-s24"
+              ],
+              "variants": [
+                "h5-l39a-v07",
+                "h5-l39a-v08",
+                "h5-l39a-v09"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l39a-s25",
+                "h5-l39a-s26",
+                "h5-l39a-s27",
+                "h5-l39a-s28",
+                "h5-l39a-s29",
+                "h5-l39a-s30",
+                "h5-l39a-s31"
+              ],
+              "practice": [
+                "h5-l39a-s32"
+              ],
+              "variants": [
+                "h5-l39a-v10",
+                "h5-l39a-v11",
+                "h5-l39a-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l39a-s33",
+                "h5-l39a-s34",
+                "h5-l39a-s35",
+                "h5-l39a-s36",
+                "h5-l39a-s37",
+                "h5-l39a-s38",
+                "h5-l39a-s39"
+              ],
+              "practice": [
+                "h5-l39a-s40"
+              ],
+              "variants": [
+                "h5-l39a-v13",
+                "h5-l39a-v14",
+                "h5-l39a-v15",
+                "h5-l39a-v16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t08",
+          "title": "Test: Der Laden läuft",
+          "goal": "Du zeigst, dass du über Kosten, Kunden, Personal und Konkurrenz sprechen und 把 … 一 + Verb sowie 没日没夜 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l35-s03",
+            "h5-l35-s09",
+            "h5-l35-s11",
+            "h5-l35-s15",
+            "h5-l35-s17",
+            "h5-l35-s24",
+            "h5-l35-s25",
+            "h5-l36-s01",
+            "h5-l36-s05",
+            "h5-l36-s09",
+            "h5-l36-s10",
+            "h5-l36-s16",
+            "h5-l36-s24",
+            "h5-l36-s29",
+            "h5-l37-s02",
+            "h5-l37-s08",
+            "h5-l37-s15",
+            "h5-l37-s18",
+            "h5-l37-s22",
+            "h5-l37-s24",
+            "h5-l37-s29",
+            "h5-l38-s02",
+            "h5-l38-s08",
+            "h5-l38-s11",
+            "h5-l38-s22",
+            "h5-l38-s24",
+            "h5-l38-s30",
+            "h5-l38-s32",
+            "h5-l39-s01",
+            "h5-l39-s03",
+            "h5-l39-s10",
+            "h5-l39-s15",
+            "h5-l39-s17",
+            "h5-l39-s25",
+            "h5-l39-s30"
+          ],
+          "write": [
+            "平均|ping2 jun1",
+            "欠|qian4",
+            "团队|tuan2 dui4",
+            "记录|ji4 lu4",
+            "制作|zhi4 zuo4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l35-s03",
+                "h5-l35-s09",
+                "h5-l35-s11",
+                "h5-l35-s15",
+                "h5-l35-s17",
+                "h5-l35-s24",
+                "h5-l35-s25"
+              ]
+            },
+            {
+              "review": [
+                "h5-l36-s01",
+                "h5-l36-s05",
+                "h5-l36-s09",
+                "h5-l36-s10",
+                "h5-l36-s16",
+                "h5-l36-s24",
+                "h5-l36-s29"
+              ]
+            },
+            {
+              "review": [
+                "h5-l37-s02",
+                "h5-l37-s08",
+                "h5-l37-s15",
+                "h5-l37-s18",
+                "h5-l37-s22",
+                "h5-l37-s24",
+                "h5-l37-s29"
+              ]
+            },
+            {
+              "review": [
+                "h5-l38-s02",
+                "h5-l38-s08",
+                "h5-l38-s11",
+                "h5-l38-s22",
+                "h5-l38-s24",
+                "h5-l38-s30",
+                "h5-l38-s32"
+              ]
+            },
+            {
+              "review": [
+                "h5-l39-s01",
+                "h5-l39-s03",
+                "h5-l39-s10",
+                "h5-l39-s15",
+                "h5-l39-s17",
+                "h5-l39-s25",
+                "h5-l39-s30"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv08-zeichen",
+          "after": "h5-cv08"
+        },
+        {
+          "id": "h5-u08-zeichen",
+          "after": "h5-l39a"
+        }
+      ]
     }
   ]
 }

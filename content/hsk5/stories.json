@@ -5219,6 +5219,753 @@
       }
     },
     {
+      "id": "h5-st08",
+      "title": "Im Stehen eingeschlafen",
+      "scene": "Spät am Abend kommt Xiaoyu mit Blumen in den Laden und findet Haoran an der Fensterbank.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st08-01",
+          "zh": "自从对面开了大福包子，浩然就没日没夜地工作，一天也没有休息过。",
+          "words": [
+            "自从|zi4 cong2",
+            "对面|dui4 mian4",
+            "开|kai1",
+            "了|le5",
+            "大|da4",
+            "福|fu2",
+            "包子|bao1 zi5",
+            "浩然|hao4 ran2",
+            "就|jiu4",
+            "没|mei2",
+            "日|ri4",
+            "没|mei2",
+            "夜|ye4",
+            "地|de5",
+            "工作|gong1 zuo4",
+            "一|yi1",
+            "天|tian1",
+            "也|ye3",
+            "没有|mei2 you3",
+            "休息|xiu1 xi5",
+            "过|guo5"
+          ],
+          "spoken": "zi4 cong2/dui4 mian4/kai1/le5/da4/fu2/bao1 zi5 , hao4 ran2/jiu4/mei2/ri4/mei2/ye4/de5/gong1 zuo4 , yi4/tian1/ye3/mei2 you3/xiu1 xi5/guo5 .",
+          "de": "Seit gegenüber 大福包子 aufgemacht hat, arbeitet Haoran Tag und Nacht und hat keinen einzigen Tag frei gehabt.",
+          "lit": "Seit gegenüber Dafu-Baozi eröffnet hat, arbeitet Haoran ohne Tag und ohne Nacht, auch nicht einen Tag hat er sich ausgeruht."
+        },
+        {
+          "id": "h5-st08-02",
+          "zh": "他每天四点就到店里，晚上十点才回家，一天只睡五个小时。",
+          "words": [
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "到|dao4",
+            "店|dian4",
+            "里|li3",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "才|cai2",
+            "回|hui2",
+            "家|jia1",
+            "一|yi1",
+            "天|tian1",
+            "只|zhi3",
+            "睡|shui4",
+            "五|wu3",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "ta1/mei3/tian1/si4/dian3/jiu4/dao4/dian4/li5 , wan3 shang5/shi2/dian3/cai2/hui2/jia1 , yi4/tian1/zhi3/shui4/wu3/ge5/xiao3 shi2 .",
+          "de": "Er ist jeden Tag schon um vier im Laden, kommt erst um zehn Uhr abends heim und schläft nur fünf Stunden.",
+          "lit": "Er kommt jeden Tag schon um vier Uhr in den Laden, abends um zehn Uhr erst geht er nach Hause, an einem Tag schläft er nur fünf Stunden."
+        },
+        {
+          "id": "h5-st08-03",
+          "zh": "晓雨劝了他好几次，可是他总是说：毕竟这是我自己的店。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "劝|quan4",
+            "了|le5",
+            "他|ta1",
+            "好|hao3",
+            "几|ji3",
+            "次|ci4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "总是|zong3 shi4",
+            "说|shuo1",
+            "毕竟|bi4 jing4",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "店|dian4"
+          ],
+          "spoken": "xiao2 yu3/quan4/le5/ta1/hao2/ji3/ci4 , ke3 shi4/ta1/zong3 shi4/shuo1 : bi4 jing4/zhe4/shi4/wo3/zi4 ji3/de5/dian4 .",
+          "de": "Xiaoyu hat ihm schon oft zugeredet, aber er sagt immer: Es ist schließlich mein eigener Laden.",
+          "lit": "Xiaoyu hat ihn ziemlich oft überreden wollen, aber er sagt immer: Schließlich ist das mein eigener Laden."
+        },
+        {
+          "id": "h5-st08-04",
+          "para": true,
+          "zh": "星期四晚上九点，晓雨下了班，买了一束花，想送到店里去。",
+          "words": [
+            "星期|xing1 qi1",
+            "四|si4",
+            "晚上|wan3 shang5",
+            "九|jiu3",
+            "点|dian3",
+            "晓雨|xiao3 yu3",
+            "下|xia4",
+            "了|le5",
+            "班|ban1",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "束|shu4",
+            "花|hua1",
+            "想|xiang3",
+            "送|song4",
+            "到|dao4",
+            "店|dian4",
+            "里|li3",
+            "去|qu4"
+          ],
+          "spoken": "xing1 qi1/si4/wan3 shang5/jiu2/dian3 , xiao2 yu3/xia4/le5/ban1 , mai3/le5/yi2/shu4/hua1 , xiang3/song4/dao4/dian4/li5/qu4 .",
+          "de": "Am Donnerstag um neun Uhr abends kauft Xiaoyu nach der Arbeit einen Blumenstrauß und will ihn in den Laden bringen.",
+          "lit": "Donnerstagabend um neun Uhr hat Xiaoyu Feierabend gemacht, einen Strauß Blumen gekauft und will ihn in den Laden bringen."
+        },
+        {
+          "id": "h5-st08-05",
+          "zh": "店里的灯还亮着，可是窗台后面一点儿声音也没有。",
+          "words": [
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "灯|deng1",
+            "还|hai2",
+            "亮|liang4",
+            "着|zhe5",
+            "可是|ke3 shi4",
+            "窗台|chuang1 tai2",
+            "后面|hou4 mian4",
+            "一点儿|yi4 dian3 r5",
+            "声音|sheng1 yin1",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "dian4/li5/de5/deng1/hai2/liang4/zhe5 , ke3 shi4/chuang1 tai2/hou4 mian5/yi4 dian3 r5/sheng1 yin1/ye3/mei2 you3 .",
+          "de": "Im Laden brennt noch Licht, aber hinter der Fensterbank ist kein Laut zu hören.",
+          "lit": "Das Licht im Laden ist noch an, aber hinter der Fensterbank gibt es überhaupt kein Geräusch."
+        },
+        {
+          "id": "h5-st08-06",
+          "zh": "她走进去一看，浩然站在窗台旁边，手里还拿着本子。",
+          "words": [
+            "她|ta1",
+            "走|zou3",
+            "进去|jin4 qu4",
+            "一|yi1",
+            "看|kan4",
+            "浩然|hao4 ran2",
+            "站|zhan4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "旁边|pang2 bian1",
+            "手|shou3",
+            "里|li3",
+            "还|hai2",
+            "拿|na2",
+            "着|zhe5",
+            "本子|ben3 zi5"
+          ],
+          "spoken": "ta1/zou3/jin4 qu5/yi2/kan4 , hao4 ran2/zhan4/zai4/chuang1 tai2/pang2 bian1 , shou3/li5/hai2/na2/zhe5/ben3 zi5 .",
+          "de": "Sie geht hinein: Haoran steht neben der Fensterbank, das Heft noch in der Hand.",
+          "lit": "Sie geht hinein und schaut: Haoran steht neben der Fensterbank, in der Hand hält er noch das Heft."
+        },
+        {
+          "id": "h5-st08-07",
+          "zh": "原来，他站在那儿，已经睡着了。",
+          "words": [
+            "原来|yuan2 lai2",
+            "他|ta1",
+            "站|zhan4",
+            "在|zai4",
+            "那儿|na4 r5",
+            "已经|yi3 jing1",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5"
+          ],
+          "spoken": "yuan2 lai2 , ta1/zhan4/zai4/na4 r5 , yi3 jing1/shui4/zhao2/le5 .",
+          "de": "Er ist im Stehen eingeschlafen.",
+          "lit": "Es stellt sich heraus, er steht dort und ist schon eingeschlafen."
+        },
+        {
+          "id": "h5-st08-08",
+          "para": true,
+          "zh": "晓雨把花一放，叫了他一声：浩然！",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "把|ba3",
+            "花|hua1",
+            "一|yi1",
+            "放|fang4",
+            "叫|jiao4",
+            "了|le5",
+            "他|ta1",
+            "一|yi1",
+            "声|sheng1",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "xiao2 yu2/ba3/hua1/yi2/fang4 , jiao4/le5/ta1/yi4/sheng1 : hao4 ran2 !",
+          "de": "Xiaoyu legt die Blumen hin und ruft: Haoran!",
+          "lit": "Xiaoyu legt die Blumen hin und ruft ihn einmal: Haoran!"
+        },
+        {
+          "id": "h5-st08-09",
+          "zh": "浩然醒了，看了看本子说：我在算明天要做多少个包子。",
+          "words": [
+            "浩然|hao4 ran2",
+            "醒|xing3",
+            "了|le5",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "本子|ben3 zi5",
+            "说|shuo1",
+            "我|wo3",
+            "在|zai4",
+            "算|suan4",
+            "明天|ming2 tian1",
+            "要|yao4",
+            "做|zuo4",
+            "多少|duo1 shao5",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "hao4 ran2/xing3/le5 , kan4/le5/kan4/ben3 zi5/shuo1 : wo3/zai4/suan4/ming2 tian1/yao4/zuo4/duo1 shao5/ge5/bao1 zi5 .",
+          "de": "Haoran wacht auf, schaut ins Heft und sagt: Ich rechne gerade aus, wie viele Baozi wir morgen machen müssen.",
+          "lit": "Haoran ist aufgewacht, hat ins Heft geschaut und sagt: Ich rechne, wie viele Baozi man morgen machen muss."
+        },
+        {
+          "id": "h5-st08-10",
+          "zh": "晓雨说：你累得在窗台旁边就睡着了，明天不能开门了。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "你|ni3",
+            "累|lei4",
+            "得|de5",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "旁边|pang2 bian1",
+            "就|jiu4",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5",
+            "明天|ming2 tian1",
+            "不|bu4",
+            "能|neng2",
+            "开|kai1",
+            "门|men2",
+            "了|le5"
+          ],
+          "spoken": "xiao2 yu3/shuo1 : ni3/lei4/de5/zai4/chuang1 tai2/pang2 bian1/jiu4/shui4/zhao2/le5 , ming2 tian1/bu4/neng2/kai1/men2/le5 .",
+          "de": "Xiaoyu sagt: Du bist so müde, dass du an der Fensterbank einschläfst. Morgen machst du nicht auf.",
+          "lit": "Xiaoyu sagt: Du bist so müde, dass du neben der Fensterbank einfach eingeschlafen bist, morgen kannst du nicht öffnen."
+        },
+        {
+          "id": "h5-st08-11",
+          "zh": "浩然说不行，明天早上公司还要两百个包子呢。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "不行|bu4 xing2",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "公司|gong1 si1",
+            "还|hai2",
+            "要|yao4",
+            "两|liang3",
+            "百|bai3",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "呢|ne5"
+          ],
+          "spoken": "hao4 ran2/shuo1/bu4 xing2 , ming2 tian1/zao3 shang5/gong1 si1/hai2/yao4/liang2/bai3/ge5/bao1 zi5/ne5 .",
+          "de": "Haoran sagt, das gehe nicht, morgen früh wolle die Firma doch zweihundert Baozi.",
+          "lit": "Haoran sagt, das geht nicht, morgen früh will die Firma noch zweihundert Baozi."
+        },
+        {
+          "id": "h5-st08-12",
+          "zh": "晓雨说：反正你的身体比两百个包子重要。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "反正|fan3 zheng4",
+            "你|ni3",
+            "的|de5",
+            "身体|shen1 ti3",
+            "比|bi3",
+            "两|liang3",
+            "百|bai3",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "xiao2 yu3/shuo1 : fan3 zheng4/ni3/de5/shen1 ti2/bi2/liang2/bai3/ge5/bao1 zi5/zhong4 yao4 .",
+          "de": "Xiaoyu sagt: Deine Gesundheit ist jedenfalls wichtiger als zweihundert Baozi.",
+          "lit": "Xiaoyu sagt: Sowieso ist dein Körper wichtiger als zweihundert Baozi."
+        },
+        {
+          "id": "h5-st08-13",
+          "para": true,
+          "zh": "她没有再说什么，找了一个牌子，在上面写了四个字：明天休息。",
+          "words": [
+            "她|ta1",
+            "没有|mei2 you3",
+            "再说|zai4 shuo1",
+            "什么|shen2 me5",
+            "找|zhao3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "牌子|pai2 zi5",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "了|le5",
+            "四|si4",
+            "个|ge4",
+            "字|zi4",
+            "明天|ming2 tian1",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "ta1/mei2 you3/zai4 shuo1/shen2 me5 , zhao3/le5/yi2/ge5/pai2 zi5 , zai4/shang4 mian5/xie3/le5/si4/ge5/zi4 : ming2 tian1/xiu1 xi5 .",
+          "de": "Mehr sagt sie nicht. Sie holt ein Schild und schreibt vier Zeichen darauf: Morgen Ruhetag.",
+          "lit": "Sie hat nichts mehr gesagt, hat ein Schild gesucht und darauf vier Zeichen geschrieben: Morgen Pause."
+        },
+        {
+          "id": "h5-st08-14",
+          "zh": "她把牌子挂在门上，又把店门锁上了，然后把钥匙放进了自己的包里。",
+          "words": [
+            "她|ta1",
+            "把|ba3",
+            "牌子|pai2 zi5",
+            "挂|gua4",
+            "在|zai4",
+            "门|men2",
+            "上|shang4",
+            "又|you4",
+            "把|ba3",
+            "店|dian4",
+            "门|men2",
+            "锁|suo3",
+            "上|shang4",
+            "了|le5",
+            "然后|ran2 hou4",
+            "把|ba3",
+            "钥匙|yao4 shi5",
+            "放|fang4",
+            "进|jin4",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "包|bao1",
+            "里|li3"
+          ],
+          "spoken": "ta1/ba3/pai2 zi5/gua4/zai4/men2/shang5 , you4/ba3/dian4/men2/suo3/shang4/le5 , ran2 hou4/ba3/yao4 shi5/fang4/jin4/le5/zi4 ji3/de5/bao1/li5 .",
+          "de": "Sie hängt das Schild an die Tür, schließt den Laden ab und steckt den Schlüssel in ihre eigene Tasche.",
+          "lit": "Sie hat das Schild an die Tür gehängt, dann die Ladentür abgeschlossen und danach den Schlüssel in ihre eigene Tasche gesteckt."
+        },
+        {
+          "id": "h5-st08-15",
+          "zh": "她说，公司那边，丽娜会帮他打电话的。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "公司|gong1 si1",
+            "那边|na4 bian1",
+            "丽娜|li4 na4",
+            "会|hui4",
+            "帮|bang1",
+            "他|ta1",
+            "打电话|da3 dian4 hua4",
+            "的|de5"
+          ],
+          "spoken": "ta1/shuo1 , gong1 si1/na4 bian1 , li4 na4/hui4/bang1/ta1/da3 dian4 hua4/de5 .",
+          "de": "Bei der Firma, sagt sie, ruft Lena für ihn an.",
+          "lit": "Sie sagt, bei der Firma dort wird Lena ihm helfen anzurufen."
+        },
+        {
+          "id": "h5-st08-16",
+          "zh": "浩然又问马师傅怎么办，晓雨说，马师傅看了牌子就会明白的。",
+          "words": [
+            "浩然|hao4 ran2",
+            "又|you4",
+            "问|wen4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "怎么办|zen3 me5 ban4",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "看|kan4",
+            "了|le5",
+            "牌子|pai2 zi5",
+            "就|jiu4",
+            "会|hui4",
+            "明白|ming2 bai5",
+            "的|de5"
+          ],
+          "spoken": "hao4 ran2/you4/wen4/ma3/shi1 fu5/zen3 me5 ban4 , xiao2 yu3/shuo1 , ma3/shi1 fu5/kan4/le5/pai2 zi5/jiu4/hui4/ming2 bai5/de5 .",
+          "de": "Haoran fragt noch, was mit Meister Ma ist. Xiaoyu sagt, Meister Ma werde es verstehen, wenn er das Schild sieht.",
+          "lit": "Haoran fragt noch, was Meister Ma machen soll, Xiaoyu sagt, Meister Ma wird es verstehen, sobald er das Schild gesehen hat."
+        },
+        {
+          "id": "h5-st08-17",
+          "zh": "浩然还想说什么，晓雨已经叫了一辆出租车。",
+          "words": [
+            "浩然|hao4 ran2",
+            "还|hai2",
+            "想|xiang3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "晓雨|xiao3 yu3",
+            "已经|yi3 jing1",
+            "叫|jiao4",
+            "了|le5",
+            "一|yi1",
+            "辆|liang4",
+            "出租车|chu1 zu1 che1"
+          ],
+          "spoken": "hao4 ran2/hai2/xiang3/shuo1/shen2 me5 , xiao2 yu2/yi3 jing1/jiao4/le5/yi2/liang4/chu1 zu1 che1 .",
+          "de": "Haoran will noch etwas sagen, doch Xiaoyu hat schon ein Taxi gerufen.",
+          "lit": "Haoran will noch etwas sagen, Xiaoyu hat schon ein Taxi gerufen."
+        },
+        {
+          "id": "h5-st08-18",
+          "para": true,
+          "zh": "在车上，浩然又睡着了。",
+          "words": [
+            "在|zai4",
+            "车|che1",
+            "上|shang4",
+            "浩然|hao4 ran2",
+            "又|you4",
+            "睡|shui4",
+            "着|zhao2",
+            "了|le5"
+          ],
+          "spoken": "zai4/che1/shang5 , hao4 ran2/you4/shui4/zhao2/le5 .",
+          "de": "Im Taxi schläft Haoran wieder ein.",
+          "lit": "Im Auto ist Haoran wieder eingeschlafen."
+        },
+        {
+          "id": "h5-st08-19",
+          "zh": "第二天早上四点，马师傅来到店门口，看见牌子上的字，笑了笑，也回家睡觉去了。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "来|lai2",
+            "到|dao4",
+            "店|dian4",
+            "门口|men2 kou3",
+            "看见|kan4 jian4",
+            "牌子|pai2 zi5",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "笑|xiao4",
+            "了|le5",
+            "笑|xiao4",
+            "也|ye3",
+            "回|hui2",
+            "家|jia1",
+            "睡觉|shui4 jiao4",
+            "去|qu4",
+            "了|le5"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5/si4/dian3 , ma3/shi1 fu5/lai2/dao4/dian4/men2 kou3 , kan4 jian4/pai2 zi5/shang5/de5/zi4 , xiao4/le5/xiao4 , ye3/hui2/jia1/shui4 jiao4/qu4/le5 .",
+          "de": "Am nächsten Morgen um vier kommt Meister Ma zum Laden, liest das Schild, lächelt und geht auch wieder schlafen.",
+          "lit": "Am nächsten Tag morgens um vier Uhr ist Meister Ma zum Ladeneingang gekommen, hat die Zeichen auf dem Schild gesehen, hat gelächelt und ist auch nach Hause schlafen gegangen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Stunden schläft Haoran zurzeit?",
+          "options": [
+            "nur fünf am Tag",
+            "acht am Tag",
+            "gar nicht"
+          ],
+          "answer": 0,
+          "at": "h5-st08-02",
+          "from": "h5-st08-01"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st08-01",
+          "at": "h5-st08-03",
+          "q": {
+            "id": "h5-st08-q1",
+            "zh": "浩然为什么不休息？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "休息|xiu1 xi5"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/bu4/xiu1 xi5 ?",
+            "de": "Warum macht Haoran keine Pause?"
+          },
+          "options": [
+            {
+              "id": "h5-st08-q1a",
+              "zh": "他说，毕竟这是他自己的店。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "毕竟|bi4 jing4",
+                "这|zhe4",
+                "是|shi4",
+                "他|ta1",
+                "自己|zi4 ji3",
+                "的|de5",
+                "店|dian4"
+              ],
+              "spoken": "ta1/shuo1 , bi4 jing4/zhe4/shi4/ta1/zi4 ji3/de5/dian4 .",
+              "de": "Er sagt, es sei schließlich sein eigener Laden."
+            },
+            {
+              "id": "h5-st08-q1b",
+              "zh": "因为马师傅病了。",
+              "words": [
+                "因为|yin1 wei4",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "病|bing4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ma3/shi1 fu5/bing4/le5 .",
+              "de": "Weil Meister Ma krank ist."
+            },
+            {
+              "id": "h5-st08-q1c",
+              "zh": "因为晓雨不让他休息。",
+              "words": [
+                "因为|yin1 wei4",
+                "晓雨|xiao3 yu3",
+                "不|bu4",
+                "让|rang4",
+                "他|ta1",
+                "休息|xiu1 xi5"
+              ],
+              "spoken": "yin1 wei4/xiao2 yu3/bu2/rang4/ta1/xiu1 xi5 .",
+              "de": "Weil Xiaoyu ihn nicht ausruhen lässt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bringt Xiaoyu in den Laden mit?",
+          "options": [
+            "einen Blumenstrauß",
+            "Baozi",
+            "einen Schlüssel"
+          ],
+          "answer": 0,
+          "at": "h5-st08-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st08-04",
+          "gap": 12,
+          "wrong": [
+            "本|ben3",
+            "辆|liang4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st08-05",
+          "at": "h5-st08-07",
+          "q": {
+            "id": "h5-st08-q2",
+            "zh": "晓雨进去的时候，浩然在做什么？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "进去|jin4 qu4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "浩然|hao4 ran2",
+              "在|zai4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao2 yu3/jin4 qu5/de5/shi2 hou5 , hao4 ran2/zai4/zuo4/shen2 me5 ?",
+            "de": "Was macht Haoran, als Xiaoyu hereinkommt?"
+          },
+          "options": [
+            {
+              "id": "h5-st08-q2a",
+              "zh": "他站着睡着了。",
+              "words": [
+                "他|ta1",
+                "站|zhan4",
+                "着|zhe5",
+                "睡|shui4",
+                "着|zhe5",
+                "了|le5"
+              ],
+              "spoken": "ta1/zhan4/zhe5/shui4/zhe5/le5 .",
+              "de": "Er ist im Stehen eingeschlafen."
+            },
+            {
+              "id": "h5-st08-q2b",
+              "zh": "他在包包子。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "包|bao1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/zai4/bao1/bao1 zi5 .",
+              "de": "Er faltet Baozi."
+            },
+            {
+              "id": "h5-st08-q2c",
+              "zh": "他在打电话。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "ta1/zai4/da3 dian4 hua4 .",
+              "de": "Er telefoniert."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum will Haoran morgen trotzdem öffnen?",
+          "options": [
+            "Die Firma will morgen früh zweihundert Baozi.",
+            "Morgen kommt die Zeitung.",
+            "大福包子 hat morgen zu."
+          ],
+          "answer": 0,
+          "at": "h5-st08-11"
+        },
+        {
+          "q": "Was steht auf dem Schild?",
+          "options": [
+            "Morgen Ruhetag.",
+            "Heute geschlossen.",
+            "Baozi für zwei Yuan."
+          ],
+          "answer": 0,
+          "at": "h5-st08-13"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st08-14",
+          "q": {
+            "id": "h5-st08-q3",
+            "zh": "钥匙最后在哪儿？",
+            "words": [
+              "钥匙|yao4 shi5",
+              "最后|zui4 hou4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "yao4 shi5/zui4 hou4/zai4/na3 r5 ?",
+            "de": "Wo ist der Schlüssel am Ende?"
+          },
+          "options": [
+            {
+              "id": "h5-st08-q3a",
+              "zh": "在晓雨的包里。",
+              "words": [
+                "在|zai4",
+                "晓雨|xiao3 yu3",
+                "的|de5",
+                "包|bao1",
+                "里|li3"
+              ],
+              "spoken": "zai4/xiao2 yu3/de5/bao1/li5 .",
+              "de": "In Xiaoyus Tasche."
+            },
+            {
+              "id": "h5-st08-q3b",
+              "zh": "在浩然的手里。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "手|shou3",
+                "里|li3"
+              ],
+              "spoken": "zai4/hao4 ran2/de5/shou3/li5 .",
+              "de": "In Haorans Hand."
+            },
+            {
+              "id": "h5-st08-q3c",
+              "zh": "在马师傅那儿。",
+              "words": [
+                "在|zai4",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "那儿|na4 r5"
+              ],
+              "spoken": "zai4/ma3/shi1 fu5/na4 r5 .",
+              "de": "Bei Meister Ma."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer ruft bei der Firma an?",
+          "options": [
+            "Lena",
+            "Xiaoyu",
+            "Haoran"
+          ],
+          "answer": 0,
+          "at": "h5-st08-15"
+        },
+        {
+          "q": "Was macht Meister Ma am nächsten Morgen?",
+          "options": [
+            "Er liest das Schild und geht wieder schlafen.",
+            "Er öffnet den Laden allein.",
+            "Er ruft Haoran an."
+          ],
+          "answer": 0,
+          "at": "h5-st08-19"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -6763,6 +7510,610 @@
             "剪刀|jian3 dao1",
             "嘉宾|jia1 bin1",
             "开业|kai1 ye4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st36",
+      "title": "Kleine Läden, große Ketten",
+      "scene": "Ende April schreibt eine Zeitung über die Baozi-Läden in der alten Straße.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h5-st36-01",
+          "look": "title",
+          "zh": "老街上的小店与大商家",
+          "words": [
+            "老|lao3",
+            "街|jie1",
+            "上|shang4",
+            "的|de5",
+            "小|xiao3",
+            "店|dian4",
+            "与|yu3",
+            "大|da4",
+            "商家|shang1 jia1"
+          ],
+          "spoken": "lao3/jie1/shang4/de5/xiao3/dian4/yu3/da4/shang1 jia1",
+          "de": "Kleine Läden und große Ketten in der alten Straße",
+          "lit": "Die kleinen Läden und großen Händler in der alten Straße"
+        },
+        {
+          "id": "h5-st36-02",
+          "zh": "四月，大福包子在老街开了一家新店，就在一家小包子店的对面。",
+          "words": [
+            "四|si4",
+            "月|yue4",
+            "大|da4",
+            "福|fu2",
+            "包子|bao1 zi5",
+            "在|zai4",
+            "老|lao3",
+            "街|jie1",
+            "开|kai1",
+            "了|le5",
+            "一|yi1",
+            "家|jia1",
+            "新|xin1",
+            "店|dian4",
+            "就|jiu4",
+            "在|zai4",
+            "一|yi1",
+            "家|jia1",
+            "小|xiao3",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "的|de5",
+            "对面|dui4 mian4"
+          ],
+          "spoken": "si4/yue4 , da4/fu2/bao1 zi5/zai4/lao3/jie1/kai1/le5/yi4/jia1/xin1/dian4 , jiu4/zai4/yi4/jia1/xiao3/bao1 zi5/dian4/de5/dui4 mian4 .",
+          "de": "Im April hat 大福包子 in der alten Straße einen neuen Laden eröffnet, direkt gegenüber einem kleinen Baozi-Laden.",
+          "lit": "Im April hat Dafu-Baozi in der alten Straße einen neuen Laden eröffnet, genau gegenüber einem kleinen Baozi-Laden."
+        },
+        {
+          "id": "h5-st36-03",
+          "zh": "大福包子是一个很大的商家，在北京有三十家店，并且有自己的工厂。",
+          "words": [
+            "大|da4",
+            "福|fu2",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "商家|shang1 jia1",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "有|you3",
+            "三|san1",
+            "十|shi2",
+            "家|jia1",
+            "店|dian4",
+            "并且|bing4 qie3",
+            "有|you3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "工厂|gong1 chang3"
+          ],
+          "spoken": "da4/fu2/bao1 zi5/shi4/yi2/ge5/hen3/da4/de5/shang1 jia1 , zai4/bei3 jing1/you3/san1/shi2/jia1/dian4 , bing4 qie2/you3/zi4 ji3/de5/gong1 chang3 .",
+          "de": "大福包子 ist eine große Kette mit dreißig Läden in Peking und einer eigenen Fabrik.",
+          "lit": "Dafu-Baozi ist ein sehr großer Händler, hat in Peking dreißig Läden und außerdem eine eigene Fabrik."
+        },
+        {
+          "id": "h5-st36-04",
+          "zh": "它的店二十四小时营业，一个包子只卖两块钱。",
+          "words": [
+            "它|ta1",
+            "的|de5",
+            "店|dian4",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "小时|xiao3 shi2",
+            "营业|ying2 ye4",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "只|zhi3",
+            "卖|mai4",
+            "两|liang3",
+            "块|kuai4",
+            "钱|qian2"
+          ],
+          "spoken": "ta1/de5/dian4/er4/shi2/si4/xiao3 shi2/ying2 ye4 , yi2/ge5/bao1 zi5/zhi3/mai4/liang3/kuai4/qian2 .",
+          "de": "Ihre Läden haben rund um die Uhr geöffnet, ein Baozi kostet nur zwei Yuan.",
+          "lit": "Ihre Läden sind vierundzwanzig Stunden geöffnet, ein Baozi wird nur für zwei Kuai verkauft."
+        },
+        {
+          "id": "h5-st36-05",
+          "para": true,
+          "zh": "对面的小店叫窗台包子，三月才开业，经营的是一个年轻人。",
+          "words": [
+            "对面|dui4 mian4",
+            "的|de5",
+            "小|xiao3",
+            "店|dian4",
+            "叫|jiao4",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "三|san1",
+            "月|yue4",
+            "才|cai2",
+            "开业|kai1 ye4",
+            "经营|jing1 ying2",
+            "的|de5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "年轻|nian2 qing1",
+            "人|ren2"
+          ],
+          "spoken": "dui4 mian4/de5/xiao3/dian4/jiao4/chuang1 tai2/bao1 zi5 , san1/yue4/cai2/kai1 ye4 , jing1 ying2/de5/shi4/yi2/ge5/nian2 qing1/ren2 .",
+          "de": "Der kleine Laden gegenüber heißt „Fensterbank-Baozi“, hat erst im März eröffnet und wird von einem jungen Mann geführt.",
+          "lit": "Der kleine Laden gegenüber heißt Fensterbank-Baozi, hat erst im März eröffnet, der ihn führt, ist ein junger Mensch."
+        },
+        {
+          "id": "h5-st36-06",
+          "zh": "店里的包子是一位做了三十年包子的师傅做的。他每天早上四点就开始做，一个卖三块钱。",
+          "words": [
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "做|zuo4",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "年|nian2",
+            "包子|bao1 zi5",
+            "的|de5",
+            "师傅|shi1 fu5",
+            "做|zuo4",
+            "的|de5",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "开始|kai1 shi3",
+            "做|zuo4",
+            "一|yi1",
+            "个|ge4",
+            "卖|mai4",
+            "三|san1",
+            "块|kuai4",
+            "钱|qian2"
+          ],
+          "spoken": "dian4/li5/de5/bao1 zi5/shi4/yi2/wei4/zuo4/le5/san1/shi2/nian2/bao1 zi5/de5/shi1 fu5/zuo4/de5 . ta1/mei3/tian1/zao3 shang5/si4/dian3/jiu4/kai1 shi3/zuo4 , yi2/ge5/mai4/san1/kuai4/qian2 .",
+          "de": "Die Baozi macht dort ein Meister, der seit dreißig Jahren Baozi macht. Er fängt jeden Morgen um vier an, einer kostet drei Yuan.",
+          "lit": "Die Baozi im Laden sind von einem Meister gemacht, der dreißig Jahre Baozi gemacht hat. Er fängt jeden Morgen schon um vier Uhr an, einer wird für drei Kuai verkauft."
+        },
+        {
+          "id": "h5-st36-07",
+          "zh": "面对这样的对手，小店并没有降价。",
+          "words": [
+            "面对|mian4 dui4",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "对手|dui4 shou3",
+            "小|xiao3",
+            "店|dian4",
+            "并|bing4",
+            "没有|mei2 you3",
+            "降价|jiang4 jia4"
+          ],
+          "spoken": "mian4 dui4/zhe4 yang4/de5/dui4 shou3 , xiao3/dian4/bing4/mei2 you3/jiang4 jia4 .",
+          "de": "Trotz dieser Konkurrenz hat der kleine Laden seine Preise nicht gesenkt.",
+          "lit": "Einem solchen Gegner gegenüber hat der kleine Laden keineswegs den Preis gesenkt."
+        },
+        {
+          "id": "h5-st36-08",
+          "para": true,
+          "zh": "一位上班的消费者说，大福包子便宜，二十四小时都能买到，对他很方便。",
+          "words": [
+            "一|yi1",
+            "位|wei4",
+            "上班|shang4 ban1",
+            "的|de5",
+            "消费者|xiao1 fei4 zhe3",
+            "说|shuo1",
+            "大|da4",
+            "福|fu2",
+            "包子|bao1 zi5",
+            "便宜|pian2 yi5",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "小时|xiao3 shi2",
+            "都|dou1",
+            "能|neng2",
+            "买|mai3",
+            "到|dao4",
+            "对|dui4",
+            "他|ta1",
+            "很|hen3",
+            "方便|fang1 bian4"
+          ],
+          "spoken": "yi2/wei4/shang4 ban1/de5/xiao1 fei4 zhe3/shuo1 , da4/fu2/bao1 zi5/pian2 yi5 , er4/shi2/si4/xiao3 shi2/dou1/neng2/mai3/dao4 , dui4/ta1/hen3/fang1 bian4 .",
+          "de": "Ein Kunde, der zur Arbeit geht, sagt, 大福包子 sei günstig und rund um die Uhr zu haben, das sei für ihn praktisch.",
+          "lit": "Ein Konsument, der zur Arbeit geht, sagt, Dafu-Baozi ist billig, man kann sie vierundzwanzig Stunden kaufen, das ist für ihn sehr bequem."
+        },
+        {
+          "id": "h5-st36-09",
+          "zh": "而另一位老人认为，大福的包子是从工厂送来的冻包子，小店的包子更新鲜，多花一块钱也值得。",
+          "words": [
+            "而|er2",
+            "另|ling4",
+            "一|yi1",
+            "位|wei4",
+            "老人|lao3 ren2",
+            "认为|ren4 wei2",
+            "大|da4",
+            "福|fu2",
+            "的|de5",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "从|cong2",
+            "工厂|gong1 chang3",
+            "送|song4",
+            "来|lai2",
+            "的|de5",
+            "冻|dong4",
+            "包子|bao1 zi5",
+            "小|xiao3",
+            "店|dian4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "更|geng4",
+            "新鲜|xin1 xian1",
+            "多|duo1",
+            "花|hua1",
+            "一|yi1",
+            "块|kuai4",
+            "钱|qian2",
+            "也|ye3",
+            "值得|zhi2 de2"
+          ],
+          "spoken": "er2/ling4/yi2/wei4/lao3 ren2/ren4 wei2 , da4/fu2/de5/bao1 zi5/shi4/cong2/gong1 chang3/song4/lai2/de5/dong4/bao1 zi5 , xiao3/dian4/de5/bao1 zi5/geng4/xin1 xian1 , duo1/hua1/yi2/kuai4/qian2/ye3/zhi2 de2 .",
+          "de": "Eine ältere Frau dagegen findet, die Baozi von 大福 seien eingefroren aus der Fabrik, die des kleinen Ladens frischer; dafür lohne sich ein Yuan mehr.",
+          "lit": "Eine andere alte Person dagegen meint, die Baozi von Dafu sind gefrorene Baozi, die aus der Fabrik geschickt werden, die Baozi des kleinen Ladens sind frischer, einen Kuai mehr auszugeben lohnt sich auch."
+        },
+        {
+          "id": "h5-st36-10",
+          "para": true,
+          "zh": "由于消费者的需求不同，因此大商家与小店都有自己的客户。",
+          "words": [
+            "由于|you2 yu2",
+            "消费者|xiao1 fei4 zhe3",
+            "的|de5",
+            "需求|xu1 qiu2",
+            "不同|bu4 tong2",
+            "因此|yin1 ci3",
+            "大|da4",
+            "商家|shang1 jia1",
+            "与|yu3",
+            "小|xiao3",
+            "店|dian4",
+            "都|dou1",
+            "有|you3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "客户|ke4 hu4"
+          ],
+          "spoken": "you2 yu2/xiao1 fei4 zhe3/de5/xu1 qiu2/bu4 tong2 , yin1 ci3/da4/shang1 jia1/yu2/xiao3/dian4/dou1/you3/zi4 ji3/de5/ke4 hu4 .",
+          "de": "Weil Kunden Verschiedenes wollen, haben große Ketten und kleine Läden jeweils ihre eigene Kundschaft.",
+          "lit": "Weil die Bedürfnisse der Konsumenten verschieden sind, haben deshalb große Händler und kleine Läden alle ihre eigenen Kunden."
+        },
+        {
+          "id": "h5-st36-11",
+          "zh": "现在，老街的买卖比以前热闹多了。",
+          "words": [
+            "现在|xian4 zai4",
+            "老|lao3",
+            "街|jie1",
+            "的|de5",
+            "买卖|mai3 mai5",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "热闹|re4 nao5",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "xian4 zai4 , lao3/jie1/de5/mai3 mai5/bi2/yi3 qian2/re4 nao5/duo1/le5 .",
+          "de": "In der alten Straße ist jetzt viel mehr los als früher.",
+          "lit": "Jetzt ist das Geschäft in der alten Straße viel lebhafter als früher."
+        },
+        {
+          "id": "h5-st36-12",
+          "look": "sign",
+          "zh": "四月二十八日",
+          "words": [
+            "四|si4",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "日|ri4"
+          ],
+          "spoken": "si4/yue4/er4/shi2/ba1/ri4",
+          "de": "28. April"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist im April in der alten Straße passiert?",
+          "options": [
+            "大福包子 hat einen neuen Laden eröffnet.",
+            "Der kleine Baozi-Laden hat zugemacht.",
+            "Eine Fabrik wurde gebaut."
+          ],
+          "answer": 0,
+          "at": "h5-st36-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st36-03",
+          "q": {
+            "id": "h5-st36-q1",
+            "zh": "大福包子在北京有多少家店？",
+            "words": [
+              "大|da4",
+              "福|fu2",
+              "包子|bao1 zi5",
+              "在|zai4",
+              "北京|bei3 jing1",
+              "有|you3",
+              "多少|duo1 shao5",
+              "家|jia1",
+              "店|dian4"
+            ],
+            "spoken": "da4/fu2/bao1 zi5/zai4/bei3 jing1/you3/duo1 shao5/jia1/dian4 ?",
+            "de": "Wie viele Läden hat 大福包子 in Peking?"
+          },
+          "options": [
+            {
+              "id": "h5-st36-q1a",
+              "zh": "三十家。",
+              "words": [
+                "三|san1",
+                "十|shi2",
+                "家|jia1"
+              ],
+              "spoken": "san1/shi2/jia1 .",
+              "de": "Dreißig."
+            },
+            {
+              "id": "h5-st36-q1b",
+              "zh": "三家。",
+              "words": [
+                "三|san1",
+                "家|jia1"
+              ],
+              "spoken": "san1/jia1 .",
+              "de": "Drei."
+            },
+            {
+              "id": "h5-st36-q1c",
+              "zh": "十三家。",
+              "words": [
+                "十|shi2",
+                "三|san1",
+                "家|jia1"
+              ],
+              "spoken": "shi2/san1/jia1 .",
+              "de": "Dreizehn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel kostet ein Baozi bei 大福包子?",
+          "options": [
+            "zwei Yuan",
+            "drei Yuan",
+            "einen Yuan"
+          ],
+          "answer": 0,
+          "at": "h5-st36-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st36-04",
+          "gap": 7,
+          "wrong": [
+            "消费|xiao1 fei4",
+            "交易|jiao1 yi4"
+          ]
+        },
+        {
+          "q": "Wann fängt der Meister mit den Baozi an?",
+          "options": [
+            "jeden Morgen um vier",
+            "jeden Abend um zehn",
+            "rund um die Uhr"
+          ],
+          "answer": 0,
+          "at": "h5-st36-06"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st36-05",
+          "at": "h5-st36-07",
+          "q": {
+            "id": "h5-st36-q2",
+            "zh": "面对大福包子，小店做了什么？",
+            "words": [
+              "面对|mian4 dui4",
+              "大|da4",
+              "福|fu2",
+              "包子|bao1 zi5",
+              "小|xiao3",
+              "店|dian4",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "mian4 dui4/da4/fu2/bao1 zi5 , xiao3/dian4/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat der kleine Laden angesichts von 大福包子 getan?"
+          },
+          "options": [
+            {
+              "id": "h5-st36-q2a",
+              "zh": "小店没有降价。",
+              "words": [
+                "小|xiao3",
+                "店|dian4",
+                "没有|mei2 you3",
+                "降价|jiang4 jia4"
+              ],
+              "spoken": "xiao3/dian4/mei2 you3/jiang4 jia4 .",
+              "de": "Er hat die Preise nicht gesenkt."
+            },
+            {
+              "id": "h5-st36-q2b",
+              "zh": "小店也卖两块钱。",
+              "words": [
+                "小|xiao3",
+                "店|dian4",
+                "也|ye3",
+                "卖|mai4",
+                "两|liang3",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "xiao3/dian4/ye3/mai4/liang3/kuai4/qian2 .",
+              "de": "Er verkauft auch für zwei Yuan."
+            },
+            {
+              "id": "h5-st36-q2c",
+              "zh": "小店也二十四小时营业。",
+              "words": [
+                "小|xiao3",
+                "店|dian4",
+                "也|ye3",
+                "二|er4",
+                "十|shi2",
+                "四|si4",
+                "小时|xiao3 shi2",
+                "营业|ying2 ye4"
+              ],
+              "spoken": "xiao3/dian4/ye3/er4/shi2/si4/xiao3 shi2/ying2 ye4 .",
+              "de": "Er hat auch rund um die Uhr geöffnet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kauft der Kunde, der zur Arbeit geht, bei 大福包子?",
+          "options": [
+            "Es ist günstig und immer offen.",
+            "Die Baozi sind frischer.",
+            "Er kennt den Chef."
+          ],
+          "answer": 0,
+          "at": "h5-st36-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st36-08",
+          "at": "h5-st36-09",
+          "q": {
+            "id": "h5-st36-q3",
+            "zh": "那位老人为什么愿意多花一块钱？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "老人|lao3 ren2",
+              "为什么|wei4 shen2 me5",
+              "愿意|yuan4 yi4",
+              "多|duo1",
+              "花|hua1",
+              "一|yi1",
+              "块|kuai4",
+              "钱|qian2"
+            ],
+            "spoken": "na4/wei4/lao3 ren2/wei4 shen2 me5/yuan4 yi4/duo1/hua1/yi2/kuai4/qian2 ?",
+            "de": "Warum gibt die ältere Frau gern einen Yuan mehr aus?"
+          },
+          "options": [
+            {
+              "id": "h5-st36-q3a",
+              "zh": "因为小店的包子更新鲜。",
+              "words": [
+                "因为|yin1 wei4",
+                "小|xiao3",
+                "店|dian4",
+                "的|de5",
+                "包子|bao1 zi5",
+                "更|geng4",
+                "新鲜|xin1 xian1"
+              ],
+              "spoken": "yin1 wei4/xiao3/dian4/de5/bao1 zi5/geng4/xin1 xian1 .",
+              "de": "Weil die Baozi des kleinen Ladens frischer sind."
+            },
+            {
+              "id": "h5-st36-q3b",
+              "zh": "因为小店离她家近。",
+              "words": [
+                "因为|yin1 wei4",
+                "小|xiao3",
+                "店|dian4",
+                "离|li2",
+                "她|ta1",
+                "家|jia1",
+                "近|jin4"
+              ],
+              "spoken": "yin1 wei4/xiao3/dian4/li2/ta1/jia1/jin4 .",
+              "de": "Weil der kleine Laden nah bei ihr ist."
+            },
+            {
+              "id": "h5-st36-q3c",
+              "zh": "因为大福的包子太小。",
+              "words": [
+                "因为|yin1 wei4",
+                "大|da4",
+                "福|fu2",
+                "的|de5",
+                "包子|bao1 zi5",
+                "太|tai4",
+                "小|xiao3"
+              ],
+              "spoken": "yin1 wei4/da4/fu2/de5/bao1 zi5/tai4/xiao3 .",
+              "de": "Weil die Baozi von 大福 zu klein sind."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist die Schlussfolgerung des Artikels?",
+          "options": [
+            "Beide Läden haben ihre eigenen Kunden.",
+            "Der kleine Laden wird bald schließen.",
+            "Alle Kunden gehen zu 大福包子."
+          ],
+          "answer": 0,
+          "at": "h5-st36-10"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "商家|shang1 jia1",
+            "营业|ying2 ye4",
+            "消费者|xiao1 fei4 zhe3",
+            "对手|dui4 shou3"
           ]
         }
       ],

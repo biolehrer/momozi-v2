@@ -965,6 +965,97 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g210",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Lieferdienste und Bezahlen per Handy",
+      "summary": "In China bezahlt man fast überall mit dem Handy: Man scannt einen QR-Code, 二维码 (èrwéimǎ), oder lässt den eigenen scannen. Das heißt 扫码 (sǎomǎ). Auch Essen bestellt man oft im Netz und lässt es sich bringen: 外卖 (wàimài).",
+      "explain": [
+        "Laut dem 55. Bericht des chinesischen Netzinformationszentrums CNNIC (Januar 2025) bezahlten Ende 2024 gut eine Milliarde Menschen in China im Netz, 92,8 Prozent aller Internetnutzer. Essen über Lieferdienste bestellten 592 Millionen, gut die Hälfte.",
+        "Selbst kleine Läden und Marktstände haben einen QR-Code an der Kasse oder am Fenster. Bargeld, 现金 (xiànjīn), gibt es weiter, aber viele junge Leute tragen kaum noch welches bei sich.",
+        "Das Essen bringen Fahrer auf E-Rollern, 电动车 (diàndòngchē), oft in einer halben Stunde bis an die Tür oder ins Büro. Für einen kleinen Laden heißt das: Er verkauft auch an Kunden, die nie vorbeikommen, und gibt der Plattform dafür einen Teil jedes Verkaufs ab."
+      ],
+      "patterns": [
+        {
+          "form": "扫码 (sǎomǎ)",
+          "de": "einen QR-Code scannen, per Handy bezahlen"
+        },
+        {
+          "form": "点外卖 (diǎn wàimài)",
+          "de": "Essen zum Liefern bestellen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g211",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 390",
+      "title": "Kurz und schnell: 把书包一放",
+      "summary": "把 + Ding + 一 + Verb beschreibt eine kurze, schnelle Bewegung, auf die gleich etwas folgt. Das einsilbige Verb steht direkt hinter 一. 小周把书包一放，就开始工作了。 Xiao Zhou stellt die Schultasche ab und fängt sofort an zu arbeiten.",
+      "explain": [
+        "Danach kommt fast immer ein zweiter Satzteil mit 就: was gleich darauf geschieht. 他把门一关，就睡了。 Er macht die Tür zu und schläft sofort.",
+        "Oft ist es eine kleine, kräftige Geste: 把手一挥 (bǎ shǒu yì huī) „mit der Hand abwinken“, 把头一低 (bǎ tóu yì dī) „den Kopf senken“. Das klingt lebendig, wie ein Augenblick in einer Erzählung.",
+        "Ohne 把 sagt 一 … 就 nur „sobald“: 包子一出来，就卖完了 „kaum sind die Baozi fertig, sind sie verkauft“. Mit 把 + 一 + Verb steht die Bewegung selbst im Bild."
+      ],
+      "patterns": [
+        {
+          "form": "把 + Ding + 一 + Verb，就 …",
+          "de": "kurz etwas tun, und gleich darauf …"
+        }
+      ],
+      "examples": [
+        "h5-l37-s08",
+        "h5-l37-s11",
+        "h5-l37-s14"
+      ],
+      "pitfalls": [
+        "Hinter 一 steht nur das einsilbige Verb, ohne 了 und ohne Ergänzung: 把书包一放 (bǎ shūbāo yí fàng)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g212",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 362",
+      "title": "Ohne Pause: 没日没夜",
+      "summary": "没 + A + 没 + B steht in festen Wendungen aus zwei einsilbigen Wörtern, die zusammen ein Ganzes bilden: Etwas geschieht ohne Grenze und ohne Pause. 浩然没日没夜地工作 (Hàorán méi rì méi yè de gōngzuò)。 Haoran arbeitet Tag und Nacht.",
+      "explain": [
+        "没日没夜 (méi rì méi yè) „Tag und Nacht, ohne Pause“ steht meist vor dem Verb, oft mit 地 (de): 没日没夜地学习 (méi rì méi yè de xuéxí). Es klingt nach zu viel: Jemand übertreibt mit der Arbeit.",
+        "没完没了 (méi wán méi liǎo) heißt „endlos, ohne aufzuhören“: 他一说起来就没完没了 (tā yì shuō qǐlái jiù méi wán méi liǎo) „wenn er einmal anfängt, hört er nicht mehr auf“. Das klingt genervt.",
+        "没大没小 (méi dà méi xiǎo) sagt man über Kinder und Jüngere, die Älteren keinen Respekt zeigen: 这孩子没大没小的 (zhè háizi méi dà méi xiǎo de)."
+      ],
+      "patterns": [
+        {
+          "form": "没日没夜 (méi rì méi yè) + 地 (de) + Verb",
+          "de": "Tag und Nacht …"
+        },
+        {
+          "form": "没完没了 (méi wán méi liǎo)",
+          "de": "endlos, ohne aufzuhören"
+        }
+      ],
+      "examples": [
+        "h5-l39-s01",
+        "h5-l39-s05",
+        "h5-l39-s07"
+      ],
+      "pitfalls": [
+        "Die Wendungen sind fest, man setzt keine beliebigen Wörter ein. 没日没夜 heißt nicht „weder Tag noch Nacht“, sondern „Tag und Nacht ohne Pause“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
