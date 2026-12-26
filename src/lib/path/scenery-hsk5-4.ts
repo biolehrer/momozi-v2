@@ -1931,63 +1931,138 @@ function loveTree(x: number, y: number, h: number, r: () => number) {
   }
   bark += `M${f(x)} ${f(y - h * 0.28)} Q${f(x - h * 0.01)} ${f(y - h * 0.33)} ${f(x - h * 0.03)} ${f(y - h * 0.38)} M${f(x + h * 0.01)} ${f(y - h * 0.3)} Q${f(x + h * 0.03)} ${f(y - h * 0.35)} ${f(x + h * 0.07)} ${f(y - h * 0.4)}`
   const roots = `M${f(x - h * 0.36)} ${f(y + 1)} Q${f(x - h * 0.2)} ${f(y - h * 0.03)} ${f(x - h * 0.11)} ${f(y - h * 0.13)} L${f(x + h * 0.11)} ${f(y - h * 0.13)} Q${f(x + h * 0.2)} ${f(y - h * 0.03)} ${f(x + h * 0.37)} ${f(y + 1)} Z`
-  // die Krone: ein dichter, gewölbter Schirm aus Blütenballen, unten ein dunklerer Rand als Schatten
-  const cy = y - h * 0.63
-  const rx = h * 1.15
-  const ry = h * 0.22
-  const balls: { x: number; y: number; r: number }[] = []
-  // Rand: Ballen der Oberkante entlang, unten flacher gebuchtet
-  const nb = 26
-  for (let k = 0; k < nb; k++) {
-    const t = Math.PI + (k / (nb - 1)) * Math.PI
-    balls.push({ x: x + Math.cos(t) * rx * 0.92, y: cy + Math.sin(t) * ry, r: h * (0.085 + r() * 0.04) })
+  // die Krone wächst aus einem Astgerüst: Zwischenäste von den Hauptästen zu Knoten in der Krone, von dort feine Zweige
+  // zu den Spitzen; an Spitzen und Zweigen sitzen kleine Blütenbüschel. So bleibt der Umriss unregelmäßig, und zwischen
+  // den Blüten sieht man Holz
+  const cy = y - h * 0.6
+  const rx = h * 1.1
+  const ryUp = h * 0.31
+  const ryDown = h * 0.13
+  // Umriss in Lappen: der Rand ist kein glattes Oval, sondern wölbt sich in mehreren Ballen
+  const ph1 = r() * 6.28
+  const ph2 = r() * 6.28
+  const inside = (px: number, py: number) => {
+    const dx = (px - x) / rx
+    const dy = (py - cy) / (py < cy ? ryUp : ryDown)
+    const a = Math.atan2(dy, dx)
+    const lobe = 1 + 0.1 * Math.sin(a * 4 + ph1) + 0.06 * Math.sin(a * 7 + ph2)
+    return (dx * dx + dy * dy) / (lobe * lobe)
   }
-  for (let k = 0; k < 16; k++) {
-    const u = (k / 15) * 2 - 1
-    balls.push({ x: x + u * rx * 0.86, y: cy + h * 0.1 - Math.abs(u) * h * 0.03 + (r() - 0.5) * h * 0.02, r: h * (0.07 + r() * 0.03) })
-  }
-  // Füllung innen
-  for (let k = 0; k < 34; k++) {
-    const a2 = r() * Math.PI * 2
-    const d = Math.sqrt(r()) * 0.8
-    balls.push({ x: x + Math.cos(a2) * rx * d * 0.92, y: cy + Math.sin(a2) * ry * d * 0.9, r: h * (0.08 + r() * 0.05) })
-  }
-  const ball = (b: { x: number; y: number; r: number }, dy = 0, k = 1) => {
-    const ps: Q[] = []
-    for (let q = 0; q < 7; q++) {
-      const t = (q / 7) * Math.PI * 2
-      const rr = b.r * k * (q % 2 ? 1 : 0.9)
-      ps.push([b.x + Math.cos(t) * rr, b.y + dy + Math.sin(t) * rr * 0.82])
+  const sample = (edge: boolean): Pt => {
+    for (let k = 0; k < 40; k++) {
+      const px = x + (r() * 2 - 1) * rx
+      const py = cy - ryUp + r() * (ryUp + ryDown)
+      const d = inside(px, py)
+      if (d <= 1 && (!edge || d > 0.55)) return { x: px, y: py }
     }
-    return smooth(ps)
+    return { x, y: cy }
   }
-  let shade = ''
+  const anchors: Pt[] = []
+  for (const l of limbs) for (let i = 1; i < l.length; i++) anchors.push({ x: l[i].x, y: l[i].y })
+  const nearest = (p: Pt, list: Pt[]) => {
+    let best = list[0]
+    let bd = Infinity
+    for (const q of list) {
+      const d = Math.hypot(q.x - p.x, (q.y - p.y) * 1.6)
+      if (d < bd) {
+        bd = d
+        best = q
+      }
+    }
+    return best
+  }
+  // Knoten: halb am Rand, halb innen
+  const nodes: Pt[] = []
+  for (let k = 0; k < 26; k++) nodes.push(sample(k % 2 === 0))
+  let branches = ''
+  let twigs = ''
+  for (const n of nodes) {
+    const a0 = nearest(n, anchors)
+    const mx = (a0.x + n.x) / 2 + (r() - 0.5) * h * 0.06
+    const my = (a0.y + n.y) / 2 - h * 0.02
+    branches += tube([
+      { x: a0.x, y: a0.y, w: h * 0.022 },
+      { x: mx, y: my, w: h * 0.014 },
+      { x: n.x, y: n.y, w: h * 0.007 },
+    ])
+  }
+  // Spitzen, dichter am Rand; von innen nach außen hängt jede an der nächsten schon gewachsenen Stelle, so verzweigt
+  // sich das Holz wie bei einem echten Baum statt sternförmig aus den Knoten
+  const tips: Pt[] = []
+  for (let k = 0; k < 340; k++) tips.push(sample(k % 3 !== 0))
+  tips.sort((p1, p2) => inside(p1.x, p1.y) - inside(p2.x, p2.y))
+  const grown: Pt[] = [...nodes]
+  const mids: Pt[] = []
+  for (const t of tips) {
+    const n = nearest(t, grown)
+    const kx = (n.x + t.x) / 2 + (r() - 0.5) * h * 0.015
+    const ky = (n.y + t.y) / 2 - h * 0.006
+    twigs += `M${f(n.x)} ${f(n.y)} Q${f(kx)} ${f(ky)} ${f(t.x)} ${f(t.y)}`
+    mids.push({ x: kx, y: ky })
+    grown.push(t)
+  }
+  // Blütenbüschel: tiefrote Unterseite, rosa Hauptteil, weiße Lichter oben; dazu einzelne fünfblättrige Blüten am Rand
+  let deep = ''
   let crown = ''
-  for (const b of balls) {
-    shade += ball(b, h * 0.02)
-    crown += ball(b)
-  }
-  // Blüten als helle und rote Tupfen, oben dichter; ein paar Ballen als Lichtseite heller
   let petals = ''
-  let red = ''
+  let hearts = ''
+  const clump = (cx0: number, cy0: number, sz: number) => {
+    const n = 6 + Math.floor(r() * 4)
+    for (let q = 0; q < n; q++) {
+      const ox = cx0 + (r() - 0.5) * sz * 1.3
+      const oy = cy0 + (r() - 0.5) * sz * 0.8
+      const rr = sz * (0.22 + r() * 0.22)
+      crown += circle(ox, oy, rr)
+      if (q < 2) deep += circle(ox + sz * 0.08, oy + sz * 0.22, rr * 0.9)
+    }
+    if (r() < 0.8) petals += circle(cx0 - sz * 0.15, cy0 - sz * 0.25, sz * 0.12) + circle(cx0 + sz * 0.2, cy0 - sz * 0.1, sz * 0.08)
+  }
+  const flower = (fx: number, fy: number, fs: number, white: boolean) => {
+    let d = ''
+    for (let q = 0; q < 5; q++) {
+      const t = (q / 5) * Math.PI * 2 - Math.PI / 2
+      d += circle(fx + Math.cos(t) * fs * 0.55, fy + Math.sin(t) * fs * 0.55, fs * 0.45)
+    }
+    if (white) petals += d
+    else crown += d
+    hearts += circle(fx, fy, fs * 0.22)
+  }
+  for (const t of tips) {
+    const d = inside(t.x, t.y)
+    clump(t.x, t.y, h * (0.04 + r() * 0.025) * (d > 0.7 ? 0.85 : 1.1))
+    if (d > 0.6 && r() < 0.7) {
+      const ang = Math.atan2((t.y - cy) * 2.5, t.x - x)
+      flower(t.x + Math.cos(ang) * h * 0.03, t.y + Math.sin(ang) * h * 0.02, h * (0.011 + r() * 0.005), r() < 0.4)
+    }
+  }
+  // entlang der Zweige und Zwischenäste weitere Büschel, damit die Krone innen dicht ist
+  for (const m of mids) if (r() < 0.6) clump(m.x, m.y, h * (0.026 + r() * 0.016))
+  for (const n of nodes) {
+    const a0 = nearest(n, anchors)
+    for (const u of [0.45, 0.75]) clump(a0.x + (n.x - a0.x) * u, a0.y + (n.y - a0.y) * u - h * 0.01, h * (0.032 + r() * 0.018))
+  }
+  // an den Rand-Spitzen ragen kahle Zweigenden mit Knospen über die Blüten hinaus: der Umriss franst fein aus
+  let ends = ''
+  let buds = ''
+  for (const t of tips) {
+    if (inside(t.x, t.y) < 0.75 || r() > 0.45) continue
+    const ang = Math.atan2((t.y - cy) * 2.2, t.x - x) + (r() - 0.5) * 0.7
+    const len = h * (0.04 + r() * 0.05)
+    const ex = t.x + Math.cos(ang) * len
+    const ey = t.y + Math.sin(ang) * len * 0.8
+    const bx = t.x + Math.cos(ang + 0.5) * len * 0.55
+    const by = t.y + Math.sin(ang + 0.5) * len * 0.45
+    ends += `M${f(t.x)} ${f(t.y)} Q${f((t.x + ex) / 2 + (r() - 0.5) * len * 0.3)} ${f((t.y + ey) / 2)} ${f(ex)} ${f(ey)}`
+    ends += `M${f(t.x + (ex - t.x) * 0.45)} ${f(t.y + (ey - t.y) * 0.45)} L${f(bx)} ${f(by)}`
+    buds += circle(ex, ey, h * 0.006) + circle(bx, by, h * 0.005)
+    if (r() < 0.5) buds += circle(t.x + (ex - t.x) * 0.7, t.y + (ey - t.y) * 0.7, h * 0.005)
+  }
   let lights = ''
   let halos = ''
-  for (const b of balls) {
-    for (let q = 0; q < 3; q++) {
-      const a2 = r() * Math.PI * 2
-      const d = r() * b.r * 0.8
-      const px = b.x + Math.cos(a2) * d
-      const py = b.y + Math.sin(a2) * d * 0.8
-      if (py > b.y + b.r * 0.3) continue
-      petals += circle(px, py, h * (0.004 + r() * 0.005))
-    }
-    if (r() < 0.6) red += circle(b.x + (r() - 0.5) * b.r, b.y + (r() - 0.2) * b.r * 0.6, h * 0.007)
-    if (r() < 0.5) {
-      const lx = b.x + (r() - 0.5) * b.r
-      const ly = b.y + (r() - 0.3) * b.r * 0.6
-      lights += circle(lx, ly, h * 0.005)
-      if (r() < 0.4) halos += circle(lx, ly, h * 0.016)
-    }
+  for (let k = 0; k < 30; k++) {
+    const p = sample(false)
+    lights += circle(p.x, p.y, h * 0.005)
+    if (k % 3 === 0) halos += circle(p.x, p.y, h * 0.016)
   }
   // fallende Blütenblätter unter der Krone
   let fall = ''
@@ -2018,7 +2093,7 @@ function loveTree(x: number, y: number, h: number, r: () => number) {
       }
     }
   }
-  return { wood, bark, roots, shade, crown, petals, red, fall, lights, halos, ribbons, knots, lanternAt }
+  return { wood, bark, roots, branches, twigs, ends, buds, deep, crown, petals, hearts, fall, lights, halos, ribbons, knots, lanternAt }
 }
 
 /** Kniende Figur (Heiratsantrag), Blick nach `dir`, Knie auf y; gibt die vorgestreckte Hand zurück */
@@ -2146,10 +2221,13 @@ function wunschbaum(c: Ctx) {
   add(out, 'roof', lt.roots)
   add(out, 'roof', lt.wood)
   add(out, 'twig', lt.bark)
-  add(out, 'arch', lt.shade)
+  add(out, 'roof', lt.branches)
+  add(out, 'accent', lt.deep)
   add(out, 'blossom', lt.crown)
+  add(out, 'twig', lt.twigs + lt.ends)
+  add(out, 'blossom', lt.buds)
   add(out, 'snow', lt.petals)
-  add(out, 'accent', lt.red)
+  add(out, 'glow', lt.hearts)
   add(out, 'halo', lt.halos)
   add(out, 'glow', lt.lights)
   add(out, 'blossom', lt.fall)
@@ -2939,33 +3017,16 @@ export function miniHsk5_4(kind: string, k: MiniKit): boolean {
       add(out, 'star', circle(30, 5, 0.9) + circle(84, 6, 0.9) + circle(102, 4, 0.9))
       hills2(0.7, 'sanft', 0.5, [50, 70], [-8, 6])
       add(out, 'glow', rect(80, H * 0.7, 1.2, 1.2) + rect(88, H * 0.66, 1.2, 1.2) + rect(95, H * 0.72, 1.2, 1.2) + rect(102, H * 0.68, 1.2, 1.2))
-      add(out, 'halo', circle(46, H * 0.36, 20))
-      const lt = loveTree(46, H * 0.86, 36, half)
+      add(out, 'halo', circle(44, H * 0.44, 17))
+      // fester Zufall statt half: sonst fallen alle Zweige und Blüten der Krone auf einen Punkt
+      let seed = 7
+      const lt = loveTree(44, H * 0.86, 30, () => (seed = (seed * 9301 + 49297) % 233280) / 233280)
       add(out, 'roof', lt.wood)
-      // im kleinen Bild einzelne Ballen als eigene Flächen: überlappend werden sie dunkler statt sich auszustanzen
-      const cy = 13
-      let petals = ''
-      for (const [bx, by, br] of [
-        [36, -7, 5],
-        [52, -7, 5],
-        [18, -2, 6],
-        [30, -3, 6.5],
-        [44, -3, 6.5],
-        [58, -3, 6.5],
-        [72, -2, 6],
-        [9, 3, 5],
-        [22, 3, 5.5],
-        [35, 3, 5.5],
-        [48, 3, 5.5],
-        [61, 3, 5.5],
-        [74, 3, 5.5],
-        [84, 4, 4.5],
-      ]) {
-        add(out, 'blossom', circle(bx, cy + by, br + 1.2))
-        for (let q = 0; q < 3; q++) petals += circle(bx + Math.cos(q * 2.1 + bx) * br * 0.5, cy + by + Math.sin(q * 2.1 + bx) * br * 0.45, 0.6)
-      }
-      add(out, 'snow', petals)
-      add(out, 'accent', lt.red + lt.ribbons)
+      add(out, 'roof', lt.branches)
+      add(out, 'accent', lt.deep)
+      add(out, 'blossom', lt.crown)
+      add(out, 'snow', lt.petals)
+      add(out, 'accent', lt.ribbons)
       for (const p of lt.lanternAt.slice(0, 4)) add(out, 'accent', circle(p.x, p.y + 1.6, 1.4))
       ground(0.86)
       return true
