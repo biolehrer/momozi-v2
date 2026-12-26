@@ -23589,6 +23589,1077 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc25",
+      "title": "Wushu im Park",
+      "scene": "Am Freitag sprechen Xinyi und Haoran über Wushu und Taiji. Haoran hat mit den Alten im Park geübt.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc25-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！今天是星期五，我们的节目比平时早一天。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "我们|wo3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "比|bi3",
+            "平时|ping2 shi2",
+            "早|zao3",
+            "一|yi1",
+            "天|tian1"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! jin1 tian1/shi4/xing1 qi1/wu3 , wo3 men5/de5/jie2 mu4/bi3/ping2 shi2/zao3/yi4/tian1 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Heute ist Freitag, wir sind einen Tag früher dran als sonst.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Heute ist Freitag, unsere Sendung ist einen Tag früher als sonst."
+        },
+        {
+          "id": "h5-pc25-02",
+          "who": "haoran",
+          "zh": "因为明天晚上欣怡要演戏。她这几天紧张得饭都吃不下。",
+          "words": [
+            "因为|yin1 wei4",
+            "明天|ming2 tian1",
+            "晚上|wan3 shang5",
+            "欣怡|xin1 yi2",
+            "要|yao4",
+            "演|yan3",
+            "戏|xi4",
+            "她|ta1",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "紧张|jin3 zhang1",
+            "得|de5",
+            "饭|fan4",
+            "都|dou1",
+            "吃|chi1",
+            "不|bu4",
+            "下|xia4"
+          ],
+          "spoken": "yin1 wei4/ming2 tian1/wan3 shang5/xin1 yi2/yao4/yan3/xi4 . ta1/zhe4/ji3/tian1/jin3 zhang1/de5/fan4/dou1/chi1/bu2/xia4 .",
+          "de": "Weil Xinyi morgen Abend Theater spielt. Sie ist diese Tage so nervös, dass sie kaum etwas essen kann.",
+          "lit": "Weil Xinyi morgen Abend Theater spielen muss. Sie ist diese Tage so nervös, dass sie nicht einmal Essen hinunterbekommt."
+        },
+        {
+          "id": "h5-pc25-03",
+          "who": "xinyi",
+          "zh": "别说我了。今天我们说武术。浩然，听说你这个星期每天早上都去公园？",
+          "words": [
+            "别|bie2",
+            "说|shuo1",
+            "我|wo3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "武术|wu3 shu4",
+            "浩然|hao4 ran2",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "去|qu4",
+            "公园|gong1 yuan2"
+          ],
+          "spoken": "bie2/shuo1/wo3/le5 . jin1 tian1/wo3 men5/shuo1/wu3 shu4 . hao4 ran2 , ting1 shuo1/ni3/zhe4 ge5/xing1 qi1/mei3/tian1/zao3 shang5/dou1/qu4/gong1 yuan2 ?",
+          "de": "Rede nicht von mir. Heute geht es um Wushu. Haoran, ich habe gehört, du gehst diese Woche jeden Morgen in den Park?",
+          "lit": "Sprich nicht mehr von mir. Heute sprechen wir über Kampfkunst. Haoran, ich habe gehört, du gehst diese Woche jeden Morgen in den Park?"
+        },
+        {
+          "id": "h5-pc25-04",
+          "who": "haoran",
+          "zh": "对。早上六点半，公园里有一群大爷大妈打太极拳，我跟他们一起练。",
+          "words": [
+            "对|dui4",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "公园|gong1 yuan2",
+            "里|li3",
+            "有|you3",
+            "一|yi1",
+            "群|qun2",
+            "大爷|da4 ye5",
+            "大妈|da4 ma1",
+            "打|da3",
+            "太极拳|tai4 ji2 quan2",
+            "我|wo3",
+            "跟|gen1",
+            "他们|ta1 men5",
+            "一起|yi4 qi3",
+            "练|lian4"
+          ],
+          "spoken": "dui4 . zao3 shang5/liu4/dian3/ban4 , gong1 yuan2/li5/you3/yi4/qun2/da4 ye5/da4 ma1/da3/tai4 ji2 quan2 , wo3/gen1/ta1 men5/yi4 qi3/lian4 .",
+          "de": "Ja. Morgens um halb sieben macht im Park eine Gruppe älterer Leute Taiji, und ich übe mit ihnen.",
+          "lit": "Richtig. Morgens um halb sieben gibt es im Park eine Gruppe von Opas und Omas, die Taiji schlagen, ich übe mit ihnen zusammen."
+        },
+        {
+          "id": "h5-pc25-05",
+          "who": "xinyi",
+          "zh": "先给大家介绍一下。武术在外国常常叫功夫，其实功夫本来的意思是花很多时间练出来的能力。",
+          "words": [
+            "先|xian1",
+            "给|gei3",
+            "大家|da4 jia1",
+            "介绍|jie4 shao4",
+            "一下|yi2 xia4",
+            "武术|wu3 shu4",
+            "在|zai4",
+            "外国|wai4 guo2",
+            "常常|chang2 chang2",
+            "叫|jiao4",
+            "功夫|gong1 fu5",
+            "其实|qi2 shi2",
+            "功夫|gong1 fu5",
+            "本来|ben3 lai2",
+            "的|de5",
+            "意思|yi4 si5",
+            "是|shi4",
+            "花|hua1",
+            "很|hen3",
+            "多|duo1",
+            "时间|shi2 jian1",
+            "练|lian4",
+            "出来|chu1 lai2",
+            "的|de5",
+            "能力|neng2 li4"
+          ],
+          "spoken": "xian1/gei3/da4 jia1/jie4 shao4/yi2 xia4 . wu3 shu4/zai4/wai4 guo2/chang2 chang2/jiao4/gong1 fu5 , qi2 shi2/gong1 fu5/ben3 lai2/de5/yi4 si5/shi4/hua1/hen3/duo1/shi2 jian1/lian4/chu1 lai5/de5/neng2 li4 .",
+          "de": "Erst einmal zur Einführung: Wushu heißt im Ausland oft Kung-Fu, aber 功夫 bedeutet eigentlich ein Können, das man sich mit viel Zeit erarbeitet.",
+          "lit": "Zuerst stelle ich es allen vor. Kampfkunst wird im Ausland oft Kung-Fu genannt, eigentlich ist die ursprüngliche Bedeutung von 功夫 eine Fähigkeit, die man mit viel Zeit herausgeübt hat."
+        },
+        {
+          "id": "h5-pc25-06",
+          "who": "haoran",
+          "zh": "武术有几百种，有的用刀，有的什么也不用。太极拳是最慢的一种。",
+          "words": [
+            "武术|wu3 shu4",
+            "有|you3",
+            "几|ji3",
+            "百|bai3",
+            "种|zhong3",
+            "有的|you3 de5",
+            "用|yong4",
+            "刀|dao1",
+            "有的|you3 de5",
+            "什么|shen2 me5",
+            "也|ye3",
+            "不用|bu2 yong4",
+            "太极拳|tai4 ji2 quan2",
+            "是|shi4",
+            "最|zui4",
+            "慢|man4",
+            "的|de5",
+            "一|yi1",
+            "种|zhong3"
+          ],
+          "spoken": "wu3 shu4/you2/ji2/bai2/zhong3 , you3 de5/yong4/dao1 , you3 de5/shen2 me5/ye3/bu2 yong4 . tai4 ji2 quan2/shi4/zui4/man4/de5/yi4/zhong3 .",
+          "de": "Es gibt Hunderte Wushu-Stile, manche mit Säbel, manche ganz ohne. Taiji ist der langsamste.",
+          "lit": "Kampfkunst gibt es einige hundert Arten, manche benutzen Säbel, manche benutzen gar nichts. Taiji ist die langsamste Art."
+        },
+        {
+          "id": "h5-pc25-07",
+          "who": "xinyi",
+          "zh": "二零二零年，太极拳还被放进了一个很重要的世界文化名单。",
+          "words": [
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "零|ling2",
+            "年|nian2",
+            "太极拳|tai4 ji2 quan2",
+            "还|hai2",
+            "被|bei4",
+            "放|fang4",
+            "进|jin4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "世界|shi4 jie4",
+            "文化|wen2 hua4",
+            "名单|ming2 dan1"
+          ],
+          "spoken": "er4/ling2/er4/ling2/nian2 , tai4 ji2 quan2/hai2/bei4/fang4/jin4/le5/yi2/ge5/hen3/zhong4 yao4/de5/shi4 jie4/wen2 hua4/ming2 dan1 .",
+          "de": "Im Jahr 2020 kam Taiji sogar auf eine wichtige Liste des Weltkulturerbes.",
+          "lit": "Im Jahr 2020 ist Taiji auch in eine sehr wichtige Namensliste der Weltkultur gesetzt worden."
+        },
+        {
+          "id": "h5-pc25-08",
+          "who": "haoran",
+          "zh": "我本来以为太极拳很容易，那么慢，谁都能打。",
+          "words": [
+            "我|wo3",
+            "本来|ben3 lai2",
+            "以为|yi3 wei2",
+            "太极拳|tai4 ji2 quan2",
+            "很|hen3",
+            "容易|rong2 yi4",
+            "那么|na4 me5",
+            "慢|man4",
+            "谁|shei2",
+            "都|dou1",
+            "能|neng2",
+            "打|da3"
+          ],
+          "spoken": "wo2/ben3 lai2/yi3 wei2/tai4 ji2 quan2/hen3/rong2 yi4 , na4 me5/man4 , shei2/dou1/neng2/da3 .",
+          "de": "Ich dachte zuerst, Taiji ist leicht, so langsam, das kann doch jeder.",
+          "lit": "Ich habe ursprünglich gedacht, Taiji ist sehr leicht, so langsam, jeder kann es schlagen."
+        },
+        {
+          "id": "h5-pc25-09",
+          "who": "xinyi",
+          "zh": "结果呢？",
+          "words": [
+            "结果|jie2 guo3",
+            "呢|ne5"
+          ],
+          "spoken": "jie2 guo3/ne5 ?",
+          "de": "Und dann?",
+          "lit": "Das Ergebnis?"
+        },
+        {
+          "id": "h5-pc25-10",
+          "who": "haoran",
+          "zh": "结果练了半个小时，我的腿就酸得站不住了。",
+          "words": [
+            "结果|jie2 guo3",
+            "练|lian4",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我|wo3",
+            "的|de5",
+            "腿|tui3",
+            "就|jiu4",
+            "酸|suan1",
+            "得|de5",
+            "站|zhan4",
+            "不|bu4",
+            "住|zhu4",
+            "了|le5"
+          ],
+          "spoken": "jie2 guo3/lian4/le5/ban4/ge5/xiao3 shi2 , wo3/de5/tui3/jiu4/suan1/de5/zhan4/bu2/zhu4/le5 .",
+          "de": "Und dann taten mir nach einer halben Stunde die Beine so weh, dass ich kaum noch stehen konnte.",
+          "lit": "Im Ergebnis, nachdem ich eine halbe Stunde geübt hatte, waren meine Beine so sauer, dass ich nicht mehr stehen konnte."
+        },
+        {
+          "id": "h5-pc25-11",
+          "who": "xinyi",
+          "zh": "可是你一个多月以前刚跑完马拉松啊！",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "月|yue4",
+            "以前|yi3 qian2",
+            "刚|gang1",
+            "跑|pao3",
+            "完|wan2",
+            "马拉松|ma3 la1 song1",
+            "啊|a5"
+          ],
+          "spoken": "ke3 shi4/ni3/yi2/ge5/duo1/yue4/yi3 qian2/gang1/pao3/wan2/ma3 la1 song1/a5 !",
+          "de": "Aber du bist doch vor gut einem Monat erst einen Marathon gelaufen!",
+          "lit": "Aber du hast doch vor über einem Monat gerade einen Marathon zu Ende gelaufen!"
+        },
+        {
+          "id": "h5-pc25-12",
+          "who": "haoran",
+          "zh": "是啊。带我们练的大爷已经八十二岁了，他一点儿也不累，我却满头大汗。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "带|dai4",
+            "我们|wo3 men5",
+            "练|lian4",
+            "的|de5",
+            "大爷|da4 ye5",
+            "已经|yi3 jing1",
+            "八|ba1",
+            "十|shi2",
+            "二|er4",
+            "岁|sui4",
+            "了|le5",
+            "他|ta1",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "累|lei4",
+            "我|wo3",
+            "却|que4",
+            "满|man3",
+            "头|tou2",
+            "大|da4",
+            "汗|han4"
+          ],
+          "spoken": "shi4/a5 . dai4/wo3 men5/lian4/de5/da4 ye5/yi3 jing1/ba1/shi2/er4/sui4/le5 , ta1/yi4 dian2 r5/ye3/bu2/lei4 , wo3/que4/man3/tou2/da4/han4 .",
+          "de": "Eben. Der alte Mann, der uns anleitet, ist schon zweiundachtzig, er ist überhaupt nicht müde, und ich bin schweißgebadet.",
+          "lit": "Ja. Der Opa, der uns üben führt, ist schon zweiundachtzig Jahre alt, er ist kein bisschen müde, ich dagegen habe den ganzen Kopf voll Schweiß."
+        },
+        {
+          "id": "h5-pc25-13",
+          "who": "xinyi",
+          "zh": "他说了什么？",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/shuo1/le5/shen2 me5 ?",
+          "de": "Was hat er gesagt?",
+          "lit": "Was hat er gesagt?"
+        },
+        {
+          "id": "h5-pc25-14",
+          "who": "haoran",
+          "zh": "他看了我一眼，说：年轻人，跑得快不难，慢下来才难。",
+          "words": [
+            "他|ta1",
+            "看|kan4",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "眼|yan3",
+            "说|shuo1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "跑|pao3",
+            "得|de5",
+            "快|kuai4",
+            "不|bu4",
+            "难|nan2",
+            "慢|man4",
+            "下来|xia4 lai2",
+            "才|cai2",
+            "难|nan2"
+          ],
+          "spoken": "ta1/kan4/le5/wo3/yi4/yan3 , shuo1 : nian2 qing1/ren2 , pao3/de5/kuai4/bu4/nan2 , man4/xia4 lai5/cai2/nan2 .",
+          "de": "Er hat mich angesehen und gesagt: Junger Mann, schnell laufen ist nicht schwer, schwer ist es, langsam zu werden.",
+          "lit": "Er hat mich einmal angesehen und gesagt: Junger Mensch, schnell laufen ist nicht schwer, langsam werden ist erst schwer."
+        },
+        {
+          "id": "h5-pc25-15",
+          "who": "xinyi",
+          "zh": "这句说得真好。太极拳的魅力，就是让人慢下来。",
+          "words": [
+            "这|zhe4",
+            "句|ju4",
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3",
+            "太极拳|tai4 ji2 quan2",
+            "的|de5",
+            "魅力|mei4 li4",
+            "就是|jiu4 shi4",
+            "让|rang4",
+            "人|ren2",
+            "慢|man4",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "zhe4/ju4/shuo1/de5/zhen1/hao3 . tai4 ji2 quan2/de5/mei4 li4 , jiu4 shi4/rang4/ren2/man4/xia4 lai5 .",
+          "de": "Das ist wirklich gut gesagt. Der Reiz von Taiji ist genau, dass es einen langsamer werden lässt.",
+          "lit": "Dieser Satz ist wirklich gut gesagt. Der Reiz von Taiji ist eben, Menschen langsam werden zu lassen."
+        },
+        {
+          "id": "h5-pc25-16",
+          "who": "haoran",
+          "zh": "大爷还说，打太极拳的时候要慢慢地呼吸，姿势比速度重要。",
+          "words": [
+            "大爷|da4 ye5",
+            "还|hai2",
+            "说|shuo1",
+            "打|da3",
+            "太极拳|tai4 ji2 quan2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "要|yao4",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "呼吸|hu1 xi1",
+            "姿势|zi1 shi4",
+            "比|bi3",
+            "速度|su4 du4",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "da4 ye5/hai2/shuo1 , da3/tai4 ji2 quan2/de5/shi2 hou5/yao4/man4/man4/de5/hu1 xi1 , zi1 shi4/bi3/su4 du4/zhong4 yao4 .",
+          "de": "Der Alte hat auch gesagt, beim Taiji muss man langsam atmen, die Haltung ist wichtiger als das Tempo.",
+          "lit": "Der Opa hat auch gesagt, beim Taiji schlagen muss man langsam atmen, die Haltung ist wichtiger als die Geschwindigkeit."
+        },
+        {
+          "id": "h5-pc25-17",
+          "who": "xinyi",
+          "zh": "我们学校的武术队也很厉害。昨天他们在广场上表演，浩然也上去了。",
+          "words": [
+            "我们|wo3 men5",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "武术|wu3 shu4",
+            "队|dui4",
+            "也|ye3",
+            "很|hen3",
+            "厉害|li4 hai5",
+            "昨天|zuo2 tian1",
+            "他们|ta1 men5",
+            "在|zai4",
+            "广场|guang3 chang3",
+            "上|shang4",
+            "表演|biao3 yan3",
+            "浩然|hao4 ran2",
+            "也|ye3",
+            "上去|shang4 qu4",
+            "了|le5"
+          ],
+          "spoken": "wo3 men5/xue2 xiao4/de5/wu3 shu4/dui4/ye2/hen3/li4 hai5 . zuo2 tian1/ta1 men5/zai4/guang2 chang3/shang5/biao2 yan3 , hao4 ran2/ye3/shang4 qu5/le5 .",
+          "de": "Die Wushu-Mannschaft unserer Uni ist auch richtig gut. Gestern sind sie auf dem Platz aufgetreten, und Haoran ist auch nach vorn gegangen.",
+          "lit": "Die Kampfkunst-Mannschaft unserer Schule ist auch sehr toll. Gestern sind sie auf dem Platz aufgetreten, Haoran ist auch hinaufgegangen."
+        },
+        {
+          "id": "h5-pc25-18",
+          "who": "haoran",
+          "zh": "你也上去了！你只练了两分钟就笑得停不下来。",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "上去|shang4 qu4",
+            "了|le5",
+            "你|ni3",
+            "只|zhi3",
+            "练|lian4",
+            "了|le5",
+            "两|liang3",
+            "分钟|fen1 zhong1",
+            "就|jiu4",
+            "笑|xiao4",
+            "得|de5",
+            "停|ting2",
+            "不|bu4",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "ni2/ye3/shang4 qu5/le5 ! ni2/zhi3/lian4/le5/liang3/fen1 zhong1/jiu4/xiao4/de5/ting2/bu2/xia4 lai5 .",
+          "de": "Du doch auch! Du hast nur zwei Minuten geübt und dann vor Lachen nicht mehr aufhören können.",
+          "lit": "Du bist auch hinaufgegangen! Du hast nur zwei Minuten geübt, dann hast du so gelacht, dass du nicht anhalten konntest."
+        },
+        {
+          "id": "h5-pc25-19",
+          "who": "xinyi",
+          "zh": "因为你的动作太认真了，跟公园里的大爷一样。",
+          "words": [
+            "因为|yin1 wei4",
+            "你|ni3",
+            "的|de5",
+            "动作|dong4 zuo4",
+            "太|tai4",
+            "认真|ren4 zhen1",
+            "了|le5",
+            "跟|gen1",
+            "公园|gong1 yuan2",
+            "里|li3",
+            "的|de5",
+            "大爷|da4 ye5",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "yin1 wei4/ni3/de5/dong4 zuo4/tai4/ren4 zhen1/le5 , gen1/gong1 yuan2/li5/de5/da4 ye5/yi2 yang4 .",
+          "de": "Weil deine Bewegungen so ernst waren, genau wie bei dem Alten im Park.",
+          "lit": "Weil deine Bewegungen zu ernsthaft waren, genauso wie der Opa im Park."
+        },
+        {
+          "id": "h5-pc25-20",
+          "who": "haoran",
+          "zh": "那是因为我每天早上都练！武术队的老师说我的动作不错。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "练|lian4",
+            "武术|wu3 shu4",
+            "队|dui4",
+            "的|de5",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "动作|dong4 zuo4",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "na4/shi4/yin1 wei4/wo2/mei3/tian1/zao3 shang5/dou1/lian4 ! wu3 shu4/dui4/de5/lao3 shi1/shuo1/wo3/de5/dong4 zuo4/bu2 cuo4 .",
+          "de": "Das liegt daran, dass ich jeden Morgen übe! Der Lehrer der Wushu-Mannschaft hat gesagt, meine Bewegungen sind nicht schlecht.",
+          "lit": "Das ist, weil ich jeden Morgen übe! Der Lehrer der Kampfkunst-Mannschaft sagt, meine Bewegungen seien nicht schlecht."
+        },
+        {
+          "id": "h5-pc25-21",
+          "who": "xinyi",
+          "zh": "武术现在也是比赛的项目。一九九零年北京的亚洲运动会上，就有武术比赛。",
+          "words": [
+            "武术|wu3 shu4",
+            "现在|xian4 zai4",
+            "也|ye3",
+            "是|shi4",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "项目|xiang4 mu4",
+            "一|yi1",
+            "九|jiu3",
+            "九|jiu3",
+            "零|ling2",
+            "年|nian2",
+            "北京|bei3 jing1",
+            "的|de5",
+            "亚洲|ya4 zhou1",
+            "运动会|yun4 dong4 hui4",
+            "上|shang4",
+            "就|jiu4",
+            "有|you3",
+            "武术|wu3 shu4",
+            "比赛|bi3 sai4"
+          ],
+          "spoken": "wu3 shu4/xian4 zai4/ye3/shi4/bi3 sai4/de5/xiang4 mu4 . yi4/jiu2/jiu3/ling2/nian2/bei3 jing1/de5/ya4 zhou1/yun4 dong4 hui4/shang4 , jiu4/you2/wu3 shu4/bi3 sai4 .",
+          "de": "Wushu ist heute auch eine Wettkampfdisziplin. Schon bei den Asienspielen 1990 in Peking gab es Wushu-Wettbewerbe.",
+          "lit": "Kampfkunst ist jetzt auch ein Wettkampfprojekt. Bei den Asiatischen Sportspielen 1990 in Peking gab es schon Kampfkunst-Wettkämpfe."
+        },
+        {
+          "id": "h5-pc25-22",
+          "who": "haoran",
+          "zh": "去年的青年运动会上，武术还是第一次给奖牌。",
+          "words": [
+            "去年|qu4 nian2",
+            "的|de5",
+            "青年|qing1 nian2",
+            "运动会|yun4 dong4 hui4",
+            "上|shang4",
+            "武术|wu3 shu4",
+            "还是|hai2 shi5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "给|gei3",
+            "奖牌|jiang3 pai2"
+          ],
+          "spoken": "qu4 nian2/de5/qing1 nian2/yun4 dong4 hui4/shang4 , wu3 shu4/hai2 shi5/di4/yi1/ci4/gei2/jiang3 pai2 .",
+          "de": "Und bei den Jugendspielen letztes Jahr gab es im Wushu zum ersten Mal Medaillen.",
+          "lit": "Bei den Jugend-Sportspielen letztes Jahr hat Kampfkunst noch zum ersten Mal Medaillen gegeben."
+        },
+        {
+          "id": "h5-pc25-23",
+          "who": "xinyi",
+          "zh": "有一位听众在网上问：我三十岁了，现在开始学武术，是不是太晚了？",
+          "words": [
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "问|wen4",
+            "我|wo3",
+            "三|san1",
+            "十|shi2",
+            "岁|sui4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "开始|kai1 shi3",
+            "学|xue2",
+            "武术|wu3 shu4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "太|tai4",
+            "晚|wan3",
+            "了|le5"
+          ],
+          "spoken": "you3/yi2/wei4/ting1 zhong4/zai4/wang3 shang5/wen4 : wo3/san1/shi2/sui4/le5 , xian4 zai4/kai1 shi3/xue2/wu3 shu4 , shi4/bu5/shi4/tai4/wan3/le5 ?",
+          "de": "Eine Hörerin fragt im Netz: Ich bin dreißig, ist es zu spät, jetzt noch mit Wushu anzufangen?",
+          "lit": "Es gibt eine Hörerin, die im Internet fragt: Ich bin dreißig Jahre alt geworden, jetzt anfangen, Kampfkunst zu lernen, ist das zu spät?"
+        },
+        {
+          "id": "h5-pc25-24",
+          "who": "haoran",
+          "zh": "一点儿也不晚！公园里的大妈有的七十岁才开始。哪怕每天只练十五分钟，也比不练好。",
+          "words": [
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "晚|wan3",
+            "公园|gong1 yuan2",
+            "里|li3",
+            "的|de5",
+            "大妈|da4 ma1",
+            "有的|you3 de5",
+            "七|qi1",
+            "十|shi2",
+            "岁|sui4",
+            "才|cai2",
+            "开始|kai1 shi3",
+            "哪怕|na3 pa4",
+            "每|mei3",
+            "天|tian1",
+            "只|zhi3",
+            "练|lian4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "也|ye3",
+            "比|bi3",
+            "不|bu4",
+            "练|lian4",
+            "好|hao3"
+          ],
+          "spoken": "yi4 dian2 r5/ye3/bu4/wan3 ! gong1 yuan2/li5/de5/da4 ma1/you3 de5/qi1/shi2/sui4/cai2/kai1 shi3 . na3 pa4/mei3/tian1/zhi3/lian4/shi2/wu3/fen1 zhong1 , ye2/bi3/bu2/lian4/hao3 .",
+          "de": "Auf keinen Fall! Manche Frauen im Park haben erst mit siebzig angefangen. Selbst nur fünfzehn Minuten am Tag sind besser als gar nichts.",
+          "lit": "Kein bisschen spät! Von den Omas im Park haben manche erst mit siebzig angefangen. Selbst wenn man jeden Tag nur fünfzehn Minuten übt, ist es besser als nicht üben."
+        },
+        {
+          "id": "h5-pc25-25",
+          "who": "xinyi",
+          "zh": "总之，武术不只是年轻人的运动，要一代一代传下去。",
+          "words": [
+            "总之|zong3 zhi1",
+            "武术|wu3 shu4",
+            "不|bu4",
+            "只是|zhi3 shi4",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "的|de5",
+            "运动|yun4 dong4",
+            "要|yao4",
+            "一代|yi2 dai4",
+            "一代|yi2 dai4",
+            "传|chuan2",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "zong3 zhi1 , wu3 shu4/bu4/zhi3 shi4/nian2 qing1/ren2/de5/yun4 dong4 , yao4/yi2 dai4/yi2 dai4/chuan2/xia4 qu5 .",
+          "de": "Kurz gesagt, Wushu ist nicht nur ein Sport für junge Leute, es soll von Generation zu Generation weitergegeben werden.",
+          "lit": "Kurz, Kampfkunst ist nicht nur der Sport junger Menschen, man muss es eine Generation nach der anderen weitergeben."
+        },
+        {
+          "id": "h5-pc25-26",
+          "who": "haoran",
+          "zh": "我已经决定了，以后每天早上都去公园。等我八十二岁的时候，我来带年轻人练。",
+          "words": [
+            "我|wo3",
+            "已经|yi3 jing1",
+            "决定|jue2 ding4",
+            "了|le5",
+            "以后|yi3 hou4",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "去|qu4",
+            "公园|gong1 yuan2",
+            "等|deng3",
+            "我|wo3",
+            "八|ba1",
+            "十|shi2",
+            "二|er4",
+            "岁|sui4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "来|lai2",
+            "带|dai4",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "练|lian4"
+          ],
+          "spoken": "wo2/yi3 jing1/jue2 ding4/le5 , yi3 hou4/mei3/tian1/zao3 shang5/dou1/qu4/gong1 yuan2 . deng2/wo3/ba1/shi2/er4/sui4/de5/shi2 hou5 , wo3/lai2/dai4/nian2 qing1/ren2/lian4 .",
+          "de": "Ich habe mich schon entschieden: Ich gehe ab jetzt jeden Morgen in den Park. Wenn ich zweiundachtzig bin, leite ich die Jungen an.",
+          "lit": "Ich habe schon entschieden, künftig gehe ich jeden Morgen in den Park. Wenn ich zweiundachtzig Jahre alt bin, führe ich junge Menschen beim Üben."
+        },
+        {
+          "id": "h5-pc25-27",
+          "who": "xinyi",
+          "zh": "好，我们五十年以后再做一期节目。",
+          "words": [
+            "好|hao3",
+            "我们|wo3 men5",
+            "五|wu3",
+            "十|shi2",
+            "年|nian2",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "做|zuo4",
+            "一|yi1",
+            "期|qi1",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "hao3 , wo3 men5/wu3/shi2/nian2/yi3 hou4/zai4/zuo4/yi4/qi1/jie2 mu4 .",
+          "de": "Gut, dann machen wir in fünfzig Jahren noch eine Folge.",
+          "lit": "Gut, wir machen nach fünfzig Jahren noch einmal eine Folge."
+        },
+        {
+          "id": "h5-pc25-28",
+          "who": "haoran",
+          "zh": "最后告诉大家：明天晚上七点半，学校的剧场，欢迎大家来看欣怡演戏！",
+          "words": [
+            "最后|zui4 hou4",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "明天|ming2 tian1",
+            "晚上|wan3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "半|ban4",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "剧场|ju4 chang3",
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "来|lai2",
+            "看|kan4",
+            "欣怡|xin1 yi2",
+            "演|yan3",
+            "戏|xi4"
+          ],
+          "spoken": "zui4 hou4/gao4 su5/da4 jia1 : ming2 tian1/wan3 shang5/qi1/dian3/ban4 , xue2 xiao4/de5/ju4 chang3 , huan1 ying2/da4 jia1/lai2/kan4/xin1 yi2/yan3/xi4 !",
+          "de": "Und zum Schluss: Morgen Abend um halb acht, im Theatersaal der Uni, seid alle herzlich eingeladen zu Xinyis Stück!",
+          "lit": "Zuletzt sage ich allen: Morgen Abend um halb acht, das Theater der Schule, willkommen alle, Xinyi Theater spielen anzuschauen!"
+        },
+        {
+          "id": "h5-pc25-29",
+          "who": "xinyi",
+          "zh": "别说了，我现在又紧张了。谢谢大家收听，下个星期见！",
+          "words": [
+            "别|bie2",
+            "说|shuo1",
+            "了|le5",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "又|you4",
+            "紧张|jin3 zhang1",
+            "了|le5",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "收听|shou1 ting1",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "见|jian4"
+          ],
+          "spoken": "bie2/shuo1/le5 , wo3/xian4 zai4/you4/jin3 zhang1/le5 . xie4 xie5/da4 jia1/shou1 ting1 , xia4/ge5/xing1 qi1/jian4 !",
+          "de": "Hör auf, jetzt bin ich wieder nervös. Danke fürs Zuhören, bis nächste Woche!",
+          "lit": "Sprich nicht mehr, ich bin jetzt wieder nervös geworden. Danke allen fürs Hören, nächste Woche sehen wir uns!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum kommt die Folge diesmal am Freitag?",
+          "options": [
+            "Am Samstag spielt Xinyi Theater.",
+            "Haoran muss am Samstag arbeiten.",
+            "Am Samstag ist der Park geschlossen."
+          ],
+          "answer": 0,
+          "at": "h5-pc25-02"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc25-03",
+          "at": "h5-pc25-04",
+          "q": {
+            "id": "h5-pc25-q1",
+            "zh": "浩然这个星期早上去哪儿了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "这个|zhe4 ge5",
+              "星期|xing1 qi1",
+              "早上|zao3 shang5",
+              "去|qu4",
+              "哪儿|na3 r5",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/zhe4 ge5/xing1 qi1/zao3 shang5/qu4/na3 r5/le5 ?",
+            "de": "Wohin ist Haoran diese Woche morgens gegangen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc25-q1a",
+              "zh": "去公园跟大爷大妈练太极拳。",
+              "words": [
+                "去|qu4",
+                "公园|gong1 yuan2",
+                "跟|gen1",
+                "大爷|da4 ye5",
+                "大妈|da4 ma1",
+                "练|lian4",
+                "太极拳|tai4 ji2 quan2"
+              ],
+              "spoken": "qu4/gong1 yuan2/gen1/da4 ye5/da4 ma1/lian4/tai4 ji2 quan2 .",
+              "de": "In den Park, um mit den Alten Taiji zu üben."
+            },
+            {
+              "id": "h5-pc25-q1b",
+              "zh": "去学校的武术队。",
+              "words": [
+                "去|qu4",
+                "学校|xue2 xiao4",
+                "的|de5",
+                "武术|wu3 shu4",
+                "队|dui4"
+              ],
+              "spoken": "qu4/xue2 xiao4/de5/wu3 shu4/dui4 .",
+              "de": "Zur Wushu-Mannschaft der Uni."
+            },
+            {
+              "id": "h5-pc25-q1c",
+              "zh": "去跑马拉松。",
+              "words": [
+                "去|qu4",
+                "跑|pao3",
+                "马拉松|ma3 la1 song1"
+              ],
+              "spoken": "qu4/pao2/ma3 la1 song1 .",
+              "de": "Einen Marathon laufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bedeutet 功夫 eigentlich?",
+          "options": [
+            "ein Können, für das man lange übt",
+            "ein Kampf mit dem Säbel",
+            "ein Sport für alte Leute"
+          ],
+          "answer": 0,
+          "at": "h5-pc25-05"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc25-15",
+          "gap": 8,
+          "wrong": [
+            "情景|qing2 jing3",
+            "色彩|se4 cai3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc25-10",
+          "at": "h5-pc25-12",
+          "q": {
+            "id": "h5-pc25-q2",
+            "zh": "带大家练太极拳的大爷多大了？",
+            "words": [
+              "带|dai4",
+              "大家|da4 jia1",
+              "练|lian4",
+              "太极拳|tai4 ji2 quan2",
+              "的|de5",
+              "大爷|da4 ye5",
+              "多|duo1",
+              "大|da4",
+              "了|le5"
+            ],
+            "spoken": "dai4/da4 jia1/lian4/tai4 ji2 quan2/de5/da4 ye5/duo1/da4/le5 ?",
+            "de": "Wie alt ist der Mann, der das Taiji anleitet?"
+          },
+          "options": [
+            {
+              "id": "h5-pc25-q2a",
+              "zh": "八十二岁。",
+              "words": [
+                "八|ba1",
+                "十|shi2",
+                "二|er4",
+                "岁|sui4"
+              ],
+              "spoken": "ba1/shi2/er4/sui4 .",
+              "de": "Zweiundachtzig."
+            },
+            {
+              "id": "h5-pc25-q2b",
+              "zh": "七十岁。",
+              "words": [
+                "七|qi1",
+                "十|shi2",
+                "岁|sui4"
+              ],
+              "spoken": "qi1/shi2/sui4 .",
+              "de": "Siebzig."
+            },
+            {
+              "id": "h5-pc25-q2c",
+              "zh": "三十岁。",
+              "words": [
+                "三|san1",
+                "十|shi2",
+                "岁|sui4"
+              ],
+              "spoken": "san1/shi2/sui4 .",
+              "de": "Dreißig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-pc25-18"
+        },
+        {
+          "q": "Was ist laut dem alten Mann beim Taiji wichtiger als das Tempo?",
+          "options": [
+            "die Haltung",
+            "die Musik",
+            "die Kleidung"
+          ],
+          "answer": 0,
+          "at": "h5-pc25-16"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc25-23",
+          "at": "h5-pc25-24",
+          "q": {
+            "id": "h5-pc25-q3",
+            "zh": "浩然觉得三十岁开始学武术晚不晚？",
+            "words": [
+              "浩然|hao4 ran2",
+              "觉得|jue2 de5",
+              "三|san1",
+              "十|shi2",
+              "岁|sui4",
+              "开始|kai1 shi3",
+              "学|xue2",
+              "武术|wu3 shu4",
+              "晚|wan3",
+              "不|bu4",
+              "晚|wan3"
+            ],
+            "spoken": "hao4 ran2/jue2 de5/san1/shi2/sui4/kai1 shi3/xue2/wu3 shu4/wan3/bu5/wan3 ?",
+            "de": "Findet Haoran, dass es mit dreißig zu spät ist, mit Wushu anzufangen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc25-q3a",
+              "zh": "不晚，每天练十五分钟也比不练好。",
+              "words": [
+                "不|bu4",
+                "晚|wan3",
+                "每|mei3",
+                "天|tian1",
+                "练|lian4",
+                "十|shi2",
+                "五|wu3",
+                "分钟|fen1 zhong1",
+                "也|ye3",
+                "比|bi3",
+                "不|bu4",
+                "练|lian4",
+                "好|hao3"
+              ],
+              "spoken": "bu4/wan3 , mei3/tian1/lian4/shi2/wu3/fen1 zhong1/ye2/bi3/bu2/lian4/hao3 .",
+              "de": "Nein, fünfzehn Minuten am Tag sind besser als nichts."
+            },
+            {
+              "id": "h5-pc25-q3b",
+              "zh": "太晚了，最好别学。",
+              "words": [
+                "太|tai4",
+                "晚|wan3",
+                "了|le5",
+                "最好|zui4 hao3",
+                "别|bie2",
+                "学|xue2"
+              ],
+              "spoken": "tai4/wan3/le5 , zui4 hao3/bie2/xue2 .",
+              "de": "Zu spät, lieber nicht."
+            },
+            {
+              "id": "h5-pc25-q3c",
+              "zh": "不晚，可是每天要练三个小时。",
+              "words": [
+                "不|bu4",
+                "晚|wan3",
+                "可是|ke3 shi4",
+                "每|mei3",
+                "天|tian1",
+                "要|yao4",
+                "练|lian4",
+                "三|san1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "bu4/wan3 , ke3 shi4/mei3/tian1/yao4/lian4/san1/ge5/xiao3 shi2 .",
+              "de": "Nein, aber man muss täglich drei Stunden üben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will Haoran mit zweiundachtzig tun?",
+          "options": [
+            "die jungen Leute im Park anleiten",
+            "einen Marathon laufen",
+            "einen Baozi-Laden eröffnen"
+          ],
+          "answer": 0,
+          "at": "h5-pc25-26"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc25-04",
+            "h5-pc25-14",
+            "h5-pc25-25"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "魅力|mei4 li4",
+            "武术|wu3 shu4",
+            "呼吸|hu1 xi1",
+            "姿势|zi1 shi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
