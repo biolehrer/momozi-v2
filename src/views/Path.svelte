@@ -74,6 +74,8 @@
   import Momo from '../components/momo/Momo.svelte'
   import LiveMomo from '../components/momo/LiveMomo.svelte'
   import UnitSeal from '../components/momo/UnitSeal.svelte'
+  import LevelPicker from '../components/LevelPicker.svelte'
+  const pickerDraft = (localStorage.getItem('entwurf-hsk') ?? '') as '' | 'a' | 'b' | 'c'
   import { unitHue } from '../lib/colors'
   import { sideBounce } from '../lib/edge-bounce'
   import {
@@ -1705,6 +1707,10 @@
 
 {#if picker}
   <Popup title="HSK-Stufe" sheet onclose={() => (picker = false)}>
+    {#if pickerDraft}
+    <LevelPicker variant={pickerDraft} {summaries} {shown} {later} onpick={pick}
+      seals={shownUnits.some((u) => data.recaps.has(u.id)) ? shownParts.map((g) => ({ teil: g.teil, units: g.units.map((u) => ({ id: u.id, number: u.number, title: u.title, icon: u.icon, level: u.level, on: sealed.has(u.id), hanzi: data.recaps.get(u.id)?.hanzi })) })) : []} />
+    {:else}
     <div class="levels">
       {#each summaries.filter((x) => x.lessons) as x (x.level)}
         <button class="level-row" class:on={x.level === shown} aria-pressed={x.level === shown} onclick={() => pick(x.level)}>
@@ -1757,6 +1763,7 @@
           </ul>
         {/each}
       </section>
+    {/if}
     {/if}
   </Popup>
 {/if}
