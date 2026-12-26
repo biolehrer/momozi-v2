@@ -160,6 +160,215 @@
   "distinct": [
     {
       "words": [
+        "显示|xian3 shi4",
+        "表示|biao3 shi4",
+        "表明|biao3 ming2",
+        "表现|biao3 xian4"
+      ],
+      "why": "显示 heißt „anzeigen“, was ein Bildschirm oder Gerät zeigt (屏幕显示速度). 表示 drückt eine Meinung aus (表示感谢), 表明 macht etwas deutlich, 表现 zeigt Leistung oder Verhalten."
+    },
+    {
+      "words": [
+        "显示|xian3 shi4",
+        "指|zhi3",
+        "表|biao3"
+      ],
+      "why": "指 heißt „zeigen“ mit dem Finger (指着地图). 表 ist im Alltag die Uhr oder die Tabelle, „zeigen“ nur in Wörtern wie 表示. 显示 heißt „anzeigen“, was ein Gerät zeigt."
+    },
+    {
+      "words": [
+        "强度|qiang2 du4",
+        "实力|shi2 li4",
+        "长处|chang2 chu4",
+        "优点|you1 dian3"
+      ],
+      "why": "强度 ist die Stärke eines Materials, wie viel es aushält (锁的强度). 实力 ist die Stärke einer Firma oder Mannschaft; 长处 und 优点 sind Stärken eines Menschen oder einer Sache, ihre Vorzüge."
+    },
+    {
+      "words": [
+        "外观|wai4 guan1",
+        "外形|wai4 xing2",
+        "样子|yang4 zi5",
+        "形象|xing2 xiang4"
+      ],
+      "why": "外观 ist das Aussehen eines Produkts von außen, 外形 seine Form (外形简单). 样子 ist im Alltag, wie etwas oder jemand aussieht; 形象 das Bild, das andere von jemandem haben."
+    },
+    {
+      "words": [
+        "外观|wai4 guan1",
+        "长|zhang3"
+      ],
+      "why": "长 (zhǎng) heißt „aussehen“ bei Menschen und Tieren (长得很高); 外观 ist das Aussehen eines Gegenstands, etwa eines Produkts (外观好看)."
+    },
+    {
+      "words": [
+        "样式|yang4 shi4",
+        "外形|wai4 xing2",
+        "模式|mo2 shi4"
+      ],
+      "why": "样式 ist die Ausführung eines Produkts in Farbe und Form (新的样式); 外形 nur seine äußere Form. 模式 ist ein Muster im Sinn von Verfahren oder Modus (工作模式)."
+    },
+    {
+      "words": [
+        "实用|shi2 yong4",
+        "有用|you3 yong4",
+        "有益|you3 yi4"
+      ],
+      "why": "有用 heißt „nützlich“ ganz allgemein (这本书很有用). 实用 heißt „praktisch“, gut für den Alltag gemacht (实用的车). 有益 heißt „förderlich“, gut für etwas (对身体有益)."
+    },
+    {
+      "words": [
+        "实用|shi2 yong4",
+        "实际|shi2 ji4",
+        "便利|bian4 li4"
+      ],
+      "why": "实际 heißt „praktisch“ im Sinn von „in Wirklichkeit, realistisch“ (实际上). 实用 ist gut zu gebrauchen (很实用), 便利 bequem und ohne Umstände (交通便利)."
+    },
+    {
+      "words": [
+        "实用|shi2 yong4",
+        "便利|bian4 li4",
+        "方便|fang1 bian4"
+      ],
+      "why": "方便 heißt „praktisch, bequem“ im Alltag (很方便); 便利 ist dasselbe gehobener, oft bei Verkehr und Einkauf (交通便利). 实用 heißt „praktisch“ im Sinn von gut zu gebrauchen."
+    },
+    {
+      "words": [
+        "便利|bian4 li4",
+        "舒服|shu1 fu5"
+      ],
+      "why": "舒服 heißt „bequem“ für den Körper, angenehm (椅子很舒服); 便利 heißt „bequem“ im Sinn von einfach zu erledigen, ohne Umstände (买东西很便利)."
+    },
+    {
+      "words": [
+        "用途|yong4 tu2",
+        "用法|yong4 fa3",
+        "目的|mu4 di4"
+      ],
+      "why": "用途 ist, wofür man etwas gebraucht (车的用途); 用法, wie man es benutzt (药的用法). 目的 ist der Zweck einer Handlung, das Ziel, das ein Mensch verfolgt (学习的目的)."
+    },
+    {
+      "words": [
+        "开发|kai1 fa1",
+        "研制|yan2 zhi4",
+        "发展|fa1 zhan3",
+        "养成|yang3 cheng2"
+      ],
+      "why": "开发 heißt „entwickeln“ bei Produkten und Software (开发软件), 研制 bei Geräten mit Forschung und Bau (研制新车). 发展 heißt „sich entwickeln“, 养成 eine Gewohnheit entwickeln."
+    },
+    {
+      "words": [
+        "创新|chuang4 xin1",
+        "更新|geng1 xin1"
+      ],
+      "why": "更新 heißt „aktualisieren“, Software oder Wissen auf den neuen Stand bringen (软件更新); 创新 heißt „Neues schaffen“, die Innovation (技术创新)."
+    },
+    {
+      "words": [
+        "创造|chuang4 zao4",
+        "了|liao3"
+      ],
+      "why": "创造 heißt „schaffen“ im Sinn von erschaffen, etwas Neues hervorbringen (创造新东西). 了 (liǎo) heißt „schaffen“ im Sinn von bewältigen können, nach 得 oder 不 (做不了)."
+    },
+    {
+      "words": [
+        "智能|zhi4 neng2",
+        "聪明|cong1 ming2"
+      ],
+      "why": "聪明 heißt „klug“ bei Menschen und Tieren (聪明的孩子); 智能 heißt „intelligent, smart“ bei Geräten, die selbst etwas können (智能手机)."
+    },
+    {
+      "words": [
+        "程序|cheng2 xu4",
+        "节目|jie2 mu4"
+      ],
+      "why": "节目 ist das Programm im Fernsehen, Radio oder auf einer Feier (电视节目); 程序 ist ein Computerprogramm und ein fester Ablauf, wie etwas der Reihe nach geht."
+    },
+    {
+      "words": [
+        "系统|xi4 tong3",
+        "制度|zhi4 du4"
+      ],
+      "why": "制度 ist ein System von Regeln, eine Ordnung in Staat oder Firma (工作制度); 系统 ist ein technisches System aus Teilen, die zusammenarbeiten, auch Software (车的系统)."
+    },
+    {
+      "words": [
+        "网络|wang3 luo4",
+        "互联网|hu4 lian2 wang3"
+      ],
+      "why": "互联网 ist das Internet als weltweites Netz; 网络 ist jedes Netz, auch das Handynetz, und im Alltag oft einfach das Internet (没有网络)."
+    },
+    {
+      "words": [
+        "测试|ce4 shi4",
+        "测|ce4",
+        "试验|shi4 yan4"
+      ],
+      "why": "测 heißt kurz „messen, testen“ (测速度); 测试 ist ein Test nach festem Ablauf (产品测试). 试验 probiert aus, ob etwas hält oder funktioniert (做试验)."
+    },
+    {
+      "words": [
+        "测试|ce4 shi4",
+        "考试|kao3 shi4"
+      ],
+      "why": "考试 ist eine Prüfung in Schule oder Uni (明天考试); 测试 ist ein Test von Geräten oder Fähigkeiten nach festem Ablauf (测试新车)."
+    },
+    {
+      "words": [
+        "测|ce4",
+        "量|liang2"
+      ],
+      "why": "量 (liáng) heißt „messen“ mit einem Maß, etwa Länge oder Fieber (量体温); 测 misst oder testet mit Geräten, oft Technisches (测速度)."
+    },
+    {
+      "words": [
+        "品质|pin3 zhi4",
+        "质量|zhi4 liang4",
+        "性格|xing4 ge2"
+      ],
+      "why": "质量 ist die Qualität eines Produkts (质量很好); 品质 ist dasselbe gehobener, oft in der Werbung, und auch der Charakter eines Menschen; 性格 ist sein Wesen."
+    },
+    {
+      "words": [
+        "更换|geng1 huan4",
+        "换|huan4",
+        "交流|jiao1 liu2"
+      ],
+      "why": "换 heißt „wechseln, tauschen“ im Alltag (换衣服); 更换 ist das sachliche „austauschen“ von Teilen (更换电池). 交流 heißt „sich austauschen“ mit Menschen."
+    },
+    {
+      "words": [
+        "功能|gong1 neng2",
+        "作用|zuo4 yong4"
+      ],
+      "why": "功能 ist die Funktion eines Geräts, was es kann (手机的功能); 作用 ist die Wirkung, die etwas hat (药的作用), und die Rolle, die jemand spielt."
+    },
+    {
+      "words": [
+        "适用|shi4 yong4",
+        "合适|he2 shi4",
+        "适合|shi4 he2"
+      ],
+      "why": "适合 heißt „passen zu“ (适合你), 合适 „passend“ als Eigenschaft (很合适). 适用 heißt „anwendbar, gültig“ für einen Bereich, etwa eine Regel oder ein Teil."
+    },
+    {
+      "words": [
+        "强大|qiang2 da4",
+        "强|qiang2",
+        "大大|da4 da4"
+      ],
+      "why": "强 heißt „stark“ allgemein (他很强); 强大 heißt „stark, mächtig“ als Ganzes, bei Ländern, Firmen, Geräten (强大的电池). 大大 heißt „erheblich“ (大大提高)."
+    },
+    {
+      "words": [
+        "移动|yi2 dong4",
+        "动|dong4",
+        "感动|gan3 dong4"
+      ],
+      "why": "动 heißt „sich bewegen“ (别动); 移动 heißt „an einen anderen Ort bewegen, verschieben“ und „mobil“ (移动网络). 感动 heißt „bewegen“ im Herzen, rühren."
+    },
+    {
+      "words": [
         "元旦|yuan2 dan4",
         "新年|xin1 nian2"
       ],
@@ -2090,212 +2299,306 @@
     },
     {
       "words": [
-        "显示|xian3 shi4",
-        "表示|biao3 shi4",
-        "表明|biao3 ming2",
-        "表现|biao3 xian4"
+        "报告|bao4 gao4",
+        "反映|fan3 ying4"
       ],
-      "why": "显示 heißt „anzeigen“, was ein Bildschirm oder Gerät zeigt (屏幕显示速度). 表示 drückt eine Meinung aus (表示感谢), 表明 macht etwas deutlich, 表现 zeigt Leistung oder Verhalten."
+      "why": "报告 ist ein Bericht oder Vortrag, den man ausarbeitet und vorlegt (写报告). 反映 heißt „melden“, ein Problem an eine Stelle weitergeben (向老师反映), und „widerspiegeln“."
     },
     {
       "words": [
-        "显示|xian3 shi4",
-        "指|zhi3",
-        "表|biao3"
+        "观念|guan1 nian4",
+        "思维|si1 wei2"
       ],
-      "why": "指 heißt „zeigen“ mit dem Finger (指着地图). 表 ist im Alltag die Uhr oder die Tabelle, „zeigen“ nur in Wörtern wie 表示. 显示 heißt „anzeigen“, was ein Gerät zeigt."
+      "why": "观念 ist eine Vorstellung oder Haltung, die man hat (改变观念). 思维 ist das Denken selbst, die Art, wie man denkt und Schlüsse zieht (思维方式)."
     },
     {
       "words": [
-        "强度|qiang2 du4",
-        "实力|shi2 li4",
-        "长处|chang2 chu4",
-        "优点|you1 dian3"
+        "概念|gai4 nian4",
+        "方案|fang1 an4"
       ],
-      "why": "强度 ist die Stärke eines Materials, wie viel es aushält (锁的强度). 实力 ist die Stärke einer Firma oder Mannschaft; 长处 und 优点 sind Stärken eines Menschen oder einer Sache, ihre Vorzüge."
+      "why": "概念 ist ein Begriff, die Vorstellung davon, was etwas ist (这个概念). 方案 ist ein Konzept im Sinn von Plan, wie man etwas umsetzen will (工作方案)."
     },
     {
       "words": [
-        "外观|wai4 guan1",
-        "外形|wai4 xing2",
-        "样子|yang4 zi5",
-        "形象|xing2 xiang4"
+        "疑问|yi2 wen4",
+        "提问|ti2 wen4",
+        "问题|wen4 ti2",
+        "题|ti2"
       ],
-      "why": "外观 ist das Aussehen eines Produkts von außen, 外形 seine Form (外形简单). 样子 ist im Alltag, wie etwas oder jemand aussieht; 形象 das Bild, das andere von jemandem haben."
+      "why": "问题 ist jede Frage und jedes Problem, 题 eine Aufgabe oder Prüfungsfrage. 提问 heißt „Fragen stellen“ (举手提问). 疑问 ist eine Frage aus Zweifel (有疑问)."
     },
     {
       "words": [
-        "外观|wai4 guan1",
-        "长|zhang3"
+        "召开|zhao4 kai1",
+        "举行|ju3 xing2",
+        "挡|dang3"
       ],
-      "why": "长 (zhǎng) heißt „aussehen“ bei Menschen und Tieren (长得很高); 外观 ist das Aussehen eines Gegenstands, etwa eines Produkts (外观好看)."
+      "why": "召开 heißt „abhalten“ bei Sitzungen und Tagungen, die man einberuft (召开大会); 举行 bei allen Veranstaltungen (举行比赛). 挡 heißt „abhalten“ im Sinn von abwehren (挡风)."
     },
     {
       "words": [
-        "样式|yang4 shi4",
-        "外形|wai4 xing2",
-        "模式|mo2 shi4"
+        "道理|dao4 li3",
+        "理由|li3 you2",
+        "原则|yuan2 ze2",
+        "原因|yuan2 yin1"
       ],
-      "why": "样式 ist die Ausführung eines Produkts in Farbe und Form (新的样式); 外形 nur seine äußere Form. 模式 ist ein Muster im Sinn von Verfahren oder Modus (工作模式)."
+      "why": "道理 ist das, was vernünftig und richtig ist (很有道理). 原因 ist die Ursache, 理由 der Grund, den man angibt (什么理由). 原则 ist ein Grundsatz, an den man sich hält."
     },
     {
       "words": [
-        "实用|shi2 yong4",
-        "有用|you3 yong4",
-        "有益|you3 yi4"
+        "发表|fa1 biao3",
+        "发布|fa1 bu4"
       ],
-      "why": "有用 heißt „nützlich“ ganz allgemein (这本书很有用). 实用 heißt „praktisch“, gut für den Alltag gemacht (实用的车). 有益 heißt „förderlich“, gut für etwas (对身体有益)."
+      "why": "发表 heißt „veröffentlichen“ bei Texten und Meinungen (发表文章). 发布 heißt „bekanntgeben“ bei Nachrichten, Regeln und neuen Produkten (发布新产品)."
     },
     {
       "words": [
-        "实用|shi2 yong4",
-        "实际|shi2 ji4",
-        "便利|bian4 li4"
+        "大会|da4 hui4",
+        "会议|hui4 yi4",
+        "会|hui4"
       ],
-      "why": "实际 heißt „praktisch“ im Sinn von „in Wirklichkeit, realistisch“ (实际上). 实用 ist gut zu gebrauchen (很实用), 便利 bequem und ohne Umstände (交通便利)."
+      "why": "会 und 会议 sind jede Sitzung (开会). 大会 ist eine große Versammlung oder Tagung mit vielen Teilnehmern, oft über mehrere Tage (研究大会)."
     },
     {
       "words": [
-        "实用|shi2 yong4",
-        "便利|bian4 li4",
-        "方便|fang1 bian4"
+        "出席|chu1 xi2",
+        "参与|can1 yu4",
+        "参加|can1 jia1"
       ],
-      "why": "方便 heißt „praktisch, bequem“ im Alltag (很方便); 便利 ist dasselbe gehobener, oft bei Verkehr und Einkauf (交通便利). 实用 heißt „praktisch“ im Sinn von gut zu gebrauchen."
+      "why": "参加 heißt „teilnehmen“ ganz allgemein (参加比赛). 出席 ist förmlich „anwesend sein“ bei Sitzungen und Feiern (出席大会). 参与 heißt „sich beteiligen, mitwirken“ (参与调查)."
     },
     {
       "words": [
-        "便利|bian4 li4",
-        "舒服|shu1 fu5"
+        "某|mou3",
+        "任何|ren4 he2"
       ],
-      "why": "舒服 heißt „bequem“ für den Körper, angenehm (椅子很舒服); 便利 heißt „bequem“ im Sinn von einfach zu erledigen, ohne Umstände (买东西很便利)."
+      "why": "任何 heißt „jeder beliebige“, oft mit 都 (任何人都可以). 某 heißt „ein gewisser“, den man nicht nennt oder nicht kennt (某个地方, 某些人)."
     },
     {
       "words": [
-        "用途|yong4 tu2",
-        "用法|yong4 fa3",
-        "目的|mu4 di4"
+        "此前|ci3 qian2",
+        "以前|yi3 qian2",
+        "之前|zhi1 qian2",
+        "先|xian1"
       ],
-      "why": "用途 ist, wofür man etwas gebraucht (车的用途); 用法, wie man es benutzt (药的用法). 目的 ist der Zweck einer Handlung, das Ziel, das ein Mensch verfolgt (学习的目的)."
+      "why": "先 heißt „zuerst“ (先吃饭). 以前 und 之前 heißen „vorher, früher“, oft hinter einer Zeit (三年以前). 此前 ist schriftlich „bis dahin“ und steht allein (此前没有人讲过)."
     },
     {
       "words": [
-        "开发|kai1 fa1",
-        "研制|yan2 zhi4",
-        "发展|fa1 zhan3",
-        "养成|yang3 cheng2"
+        "演讲|yan3 jiang3",
+        "讲话|jiang3 hua4",
+        "发言|fa1 yan2"
       ],
-      "why": "开发 heißt „entwickeln“ bei Produkten und Software (开发软件), 研制 bei Geräten mit Forschung und Bau (研制新车). 发展 heißt „sich entwickeln“, 养成 eine Gewohnheit entwickeln."
+      "why": "演讲 ist ein vorbereiteter Vortrag vor Publikum (做演讲). 讲话 ist eine Rede, oft von jemand Wichtigem (王教授的讲话). 发言 ist ein Redebeitrag, wenn man an der Reihe ist."
     },
     {
       "words": [
-        "创新|chuang4 xin1",
-        "更新|geng1 xin1"
+        "讲话|jiang3 hua4",
+        "发言|fa1 yan2",
+        "说|shuo1",
+        "说话|shuo1 hua4"
       ],
-      "why": "更新 heißt „aktualisieren“, Software oder Wissen auf den neuen Stand bringen (软件更新); 创新 heißt „Neues schaffen“, die Innovation (技术创新)."
+      "why": "说 und 说话 heißen „sprechen, sagen“ im Alltag (说中文, 别说话). 讲话 und 发言 heißen, vor anderen auf einer Sitzung oder Tagung zu sprechen, als Rede oder Beitrag."
     },
     {
       "words": [
-        "创造|chuang4 zao4",
-        "了|liao3"
+        "讲话|jiang3 hua4",
+        "发言|fa1 yan2",
+        "讲|jiang3",
+        "谈|tan2"
       ],
-      "why": "创造 heißt „schaffen“ im Sinn von erschaffen, etwas Neues hervorbringen (创造新东西). 了 (liǎo) heißt „schaffen“ im Sinn von bewältigen können, nach 得 oder 不 (做不了)."
+      "why": "讲 heißt „sprechen, erklären“ (讲故事), 谈 „sich unterhalten, besprechen“ (谈一谈). 讲话 und 发言 sprechen förmlich vor Publikum, als Rede oder als Beitrag."
     },
     {
       "words": [
-        "智能|zhi4 neng2",
-        "聪明|cong1 ming2"
+        "名称|ming2 cheng1",
+        "名字|ming2 zi5",
+        "名|ming2"
       ],
-      "why": "聪明 heißt „klug“ bei Menschen und Tieren (聪明的孩子); 智能 heißt „intelligent, smart“ bei Geräten, die selbst etwas können (智能手机)."
+      "why": "名字 ist der Name eines Menschen oder Tieres (你叫什么名字), 名 dasselbe kurz und schriftlich (名叫). 名称 ist die Bezeichnung einer Sache oder eines Begriffs."
     },
     {
       "words": [
-        "程序|cheng2 xu4",
-        "节目|jie2 mu4"
+        "范围|fan4 wei2",
+        "领域|ling3 yu4",
+        "区|qu1"
       ],
-      "why": "节目 ist das Programm im Fernsehen, Radio oder auf einer Feier (电视节目); 程序 ist ein Computerprogramm und ein fester Ablauf, wie etwas der Reihe nach geht."
+      "why": "范围 ist der Umfang, wie weit etwas reicht (调查的范围). 领域 ist ein Fachgebiet (研究领域). 区 ist ein Gebiet auf der Karte, etwa ein Stadtbezirk."
     },
     {
       "words": [
-        "系统|xi4 tong3",
-        "制度|zhi4 du4"
+        "范围|fan4 wei2",
+        "周|zhou1"
       ],
-      "why": "制度 ist ein System von Regeln, eine Ordnung in Staat oder Firma (工作制度); 系统 ist ein technisches System aus Teilen, die zusammenarbeiten, auch Software (车的系统)."
+      "why": "周 ist vor allem die Woche und der Umfang als Umkreis, ringsherum (四周). 范围 ist der Umfang, den eine Sache abdeckt (范围很大)."
     },
     {
       "words": [
-        "网络|wang3 luo4",
-        "互联网|hu4 lian2 wang3"
+        "以及|yi3 ji2",
+        "和|he2",
+        "跟|gen1",
+        "与|yu3"
       ],
-      "why": "互联网 ist das Internet als weltweites Netz; 网络 ist jedes Netz, auch das Handynetz, und im Alltag oft einfach das Internet (没有网络)."
+      "why": "和, 跟 und 与 verbinden Wörter mit „und, mit“ (我和你). 以及 heißt „sowie“ und hängt am Ende einer Aufzählung noch etwas an, eher schriftlich (数据以及方法)."
     },
     {
       "words": [
-        "测试|ce4 shi4",
-        "测|ce4",
-        "试验|shi4 yan4"
+        "以及|yi3 ji2",
+        "并|bing4",
+        "而|er2"
       ],
-      "why": "测 heißt kurz „messen, testen“ (测速度); 测试 ist ein Test nach festem Ablauf (产品测试). 试验 probiert aus, ob etwas hält oder funktioniert (做试验)."
+      "why": "并 und 而 verbinden Verben und Sätze (并且, 而是). 以及 verbindet nur Nomen und Wortgruppen in einer Aufzählung, im Sinn von „sowie“."
     },
     {
       "words": [
-        "测试|ce4 shi4",
-        "考试|kao3 shi4"
+        "描述|miao2 shu4",
+        "形容|xing2 rong2"
       ],
-      "why": "考试 ist eine Prüfung in Schule oder Uni (明天考试); 测试 ist ein Test von Geräten oder Fähigkeiten nach festem Ablauf (测试新车)."
+      "why": "描述 beschreibt ausführlich, wie etwas war oder aussieht (描述一下). 形容 beschreibt mit einem treffenden Wort oder Bild, wie etwas ist (很难形容)."
     },
     {
       "words": [
-        "测|ce4",
-        "量|liang2"
+        "表达|biao3 da2",
+        "表示|biao3 shi4"
       ],
-      "why": "量 (liáng) heißt „messen“ mit einem Maß, etwa Länge oder Fieber (量体温); 测 misst oder testet mit Geräten, oft Technisches (测速度)."
+      "why": "表达 heißt „ausdrücken“, Gedanken und Gefühle in Worte fassen (表达感情). 表示 zeigt eine Haltung oder Absicht (表示感谢) und heißt auch „bedeuten“."
     },
     {
       "words": [
-        "品质|pin3 zhi4",
-        "质量|zhi4 liang4",
-        "性格|xing4 ge2"
+        "比喻|bi3 yu4",
+        "比|bi3",
+        "比较|bi3 jiao4",
+        "相比|xiang1 bi3"
       ],
-      "why": "质量 ist die Qualität eines Produkts (质量很好); 品质 ist dasselbe gehobener, oft in der Werbung, und auch der Charakter eines Menschen; 性格 ist sein Wesen."
+      "why": "比, 比较 und 相比 vergleichen zwei Dinge miteinander (比他高). 比喻 ist ein Vergleich als Bild, eine Metapher (学说话就像学包包子)."
     },
     {
       "words": [
-        "更换|geng1 huan4",
-        "换|huan4",
-        "交流|jiao1 liu2"
+        "讲述|jiang3 shu4",
+        "告诉|gao4 su5"
       ],
-      "why": "换 heißt „wechseln, tauschen“ im Alltag (换衣服); 更换 ist das sachliche „austauschen“ von Teilen (更换电池). 交流 heißt „sich austauschen“ mit Menschen."
+      "why": "告诉 heißt „sagen, mitteilen“ und braucht den, dem man es sagt (告诉我). 讲述 heißt „erzählen“, ausführlich und der Reihe nach (讲述一个故事)."
     },
     {
       "words": [
-        "功能|gong1 neng2",
-        "作用|zuo4 yong4"
+        "称为|cheng1 wei2",
+        "叫作|jiao4 zuo4"
       ],
-      "why": "功能 ist die Funktion eines Geräts, was es kann (手机的功能); 作用 ist die Wirkung, die etwas hat (药的作用), und die Rolle, die jemand spielt."
+      "why": "叫作 heißt „heißen, genannt werden“ im Alltag. 称为 ist schriftlich, oft mit 把 oder 被: Man gibt einer Sache einen Namen (把这种现象称为开口难)."
     },
     {
       "words": [
-        "适用|shi4 yong4",
-        "合适|he2 shi4",
-        "适合|shi4 he2"
+        "看作|kan4 zuo4",
+        "视为|shi4 wei2",
+        "当作|dang4 zuo4",
+        "当成|dang4 cheng2"
       ],
-      "why": "适合 heißt „passen zu“ (适合你), 合适 „passend“ als Eigenschaft (很合适). 适用 heißt „anwendbar, gültig“ für einen Bereich, etwa eine Regel oder ein Teil."
+      "why": "Alle heißen „betrachten als“. 看作 und 视为 nennen eine Ansicht, 视为 schriftlich, oft mit 被. 当作 und 当成 sind mündlicher, 当成 oft „irrtümlich halten für“."
     },
     {
       "words": [
-        "强大|qiang2 da4",
-        "强|qiang2",
-        "大大|da4 da4"
+        "主持|zhu3 chi2",
+        "管理|guan3 li3"
       ],
-      "why": "强 heißt „stark“ allgemein (他很强); 强大 heißt „stark, mächtig“ als Ganzes, bei Ländern, Firmen, Geräten (强大的电池). 大大 heißt „erheblich“ (大大提高)."
+      "why": "管理 heißt „leiten, verwalten“ auf Dauer, etwa eine Firma oder einen Laden. 主持 leitet eine Veranstaltung und moderiert sie (主持大会)."
     },
     {
       "words": [
-        "移动|yi2 dong4",
-        "动|dong4",
-        "感动|gan3 dong4"
+        "随后|sui2 hou4",
+        "此后|ci3 hou4",
+        "然后|ran2 hou4",
+        "接着|jie1 zhe5"
       ],
-      "why": "动 heißt „sich bewegen“ (别动); 移动 heißt „an einen anderen Ort bewegen, verschieben“ und „mobil“ (移动网络). 感动 heißt „bewegen“ im Herzen, rühren."
+      "why": "然后 und 接着 heißen „dann, danach“ in einer Reihe von Schritten. 随后 heißt „gleich darauf“, schriftlich. 此后 heißt „von da an“, für die ganze Zeit danach."
+    },
+    {
+      "words": [
+        "随后|sui2 hou4",
+        "此后|ci3 hou4",
+        "以后|yi3 hou4",
+        "之后|zhi1 hou4"
+      ],
+      "why": "以后 und 之后 heißen „danach, später“ und stehen meist hinter einer Zeit oder Handlung (吃饭以后). 随后 „gleich darauf“ und 此后 „von da an“ stehen allein."
+    },
+    {
+      "words": [
+        "此后|ci3 hou4",
+        "从此|cong2 ci3",
+        "后来|hou4 lai2",
+        "随后|sui2 hou4"
+      ],
+      "why": "后来 erzählt, was später geschah (后来他走了). 此后 und 从此 heißen „von da an, seitdem“. 随后 heißt „gleich darauf“, wenig später."
+    },
+    {
+      "words": [
+        "其|qi2",
+        "她|ta1",
+        "你们|ni3 men5",
+        "贵|gui4"
+      ],
+      "why": "她 und 你们 sind „sie“ und „ihr“ als Personen; 贵 heißt höflich „Ihr“ (贵公司). 其 ist schriftlich „sein, ihr, dessen“ und weist auf etwas schon Genanntes zurück."
+    },
+    {
+      "words": [
+        "其|qi2",
+        "是|shi4",
+        "在|zai4",
+        "做|zuo4"
+      ],
+      "why": "是 heißt „sein“ (他是老师), 在 „sein“ an einem Ort, 做 „sein, arbeiten als“. 其 ist kein Verb, sondern das schriftliche „sein, ihr“ im Sinn von „dessen“ (其中)."
+    },
+    {
+      "words": [
+        "其|qi2",
+        "为|wei2"
+      ],
+      "why": "为 (wéi) heißt „sein, als … dienen“ (称为, 视为). 其 heißt „sein, ihr“ als Fürwort für etwas schon Genanntes, schriftlich (其中两本)."
+    },
+    {
+      "words": [
+        "从而|cong2 er2",
+        "由此|you2 ci3",
+        "因此|yin1 ci3"
+      ],
+      "why": "因此 heißt „deshalb“ und nennt eine Folge. 从而 heißt „dadurch“: Eine Handlung führt zu einem Ergebnis. 由此 heißt „daraus“, oft in 由此可见 „daraus sieht man“."
+    },
+    {
+      "words": [
+        "本质|ben3 zhi4",
+        "性质|xing4 zhi4",
+        "性|xing4"
+      ],
+      "why": "本质 ist das Wesen, der Kern einer Sache (本质上). 性质 ist ihre Art, welche Eigenschaften sie hat (性质不同). 性 heißt Geschlecht und steht als Nachsilbe „-keit“."
+    },
+    {
+      "words": [
+        "本质|ben3 zhi4",
+        "性质|xing4 zhi4",
+        "自然|zi4 ran2",
+        "大自然|da4 zi4 ran2"
+      ],
+      "why": "自然 und 大自然 sind die Natur mit Bergen, Wäldern und Tieren. 本质 ist das Wesen einer Sache, ihr Kern (问题的本质); 性质 ist ihre Art und Eigenschaft (性质不同)."
+    },
+    {
+      "words": [
+        "特征|te4 zheng1",
+        "特点|te4 dian3"
+      ],
+      "why": "特点 ist eine Besonderheit, das, was eine Sache oder einen Menschen ausmacht (他的特点). 特征 ist ein Merkmal, an dem man etwas erkennt, eher sachlich."
+    },
+    {
+      "words": [
+        "程度|cheng2 du4",
+        "水平|shui3 ping2"
+      ],
+      "why": "水平 ist ein Niveau, wie gut man etwas kann (汉语水平). 程度 ist der Grad, wie stark oder wie weit etwas ist (紧张的程度)."
+    },
+    {
+      "words": [
+        "观念|guan1 nian4",
+        "表演|biao3 yan3"
+      ],
+      "why": "表演 ist eine Vorstellung auf der Bühne, eine Aufführung (看表演). 观念 ist eine Vorstellung im Kopf, eine Ansicht oder Haltung (改变观念)."
     }
   ],
   "examples": {

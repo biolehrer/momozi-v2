@@ -12670,6 +12670,979 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc14",
+      "title": "Lampenfieber",
+      "scene": "Eine Woche nach der Tagung erzählt Lena im Podcast, wie nervös sie vor und bei ihrem Vortrag war.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc14-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天的播客，我们又请来了丽娜。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我们|wo3 men5",
+            "又|you4",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/de5/bo1 ke4 , wo3 men5/you4/qing3/lai2/le5/li4 na4 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute ist wieder Lena bei uns zu Gast.",
+          "lit": "Hallo alle, ich bin Xinyi. Für den heutigen Podcast haben wir wieder Lena eingeladen."
+        },
+        {
+          "id": "h5-pc14-02",
+          "who": "haoran",
+          "zh": "我是浩然。上个星期六，丽娜在大会上发言了，我和欣怡都在下面听。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "大会|da4 hui4",
+            "上|shang4",
+            "发言|fa1 yan2",
+            "了|le5",
+            "我|wo3",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "都|dou1",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "听|ting1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . shang4/ge5/xing1 qi1/liu4 , li4 na4/zai4/da4 hui4/shang4/fa1 yan2/le5 , wo3/he2/xin1 yi2/dou1/zai4/xia4 mian5/ting1 .",
+          "de": "Ich bin Haoran. Letzten Samstag hat Lena auf der Tagung einen Vortrag gehalten, Xinyi und ich saßen im Publikum.",
+          "lit": "Ich bin Haoran. Letzten Samstag hat Lena auf der Konferenz gesprochen, Xinyi und ich haben beide unten zugehört."
+        },
+        {
+          "id": "h5-pc14-03",
+          "who": "lena",
+          "zh": "大家好。说真的，那天我紧张极了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "说|shuo1",
+            "真|zhen1",
+            "的|de5",
+            "那|na4",
+            "天|tian1",
+            "我|wo3",
+            "紧张|jin3 zhang1",
+            "极|ji2",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 . shuo1/zhen1/de5 , na4/tian1/wo2/jin3 zhang1/ji2/le5 .",
+          "de": "Hallo zusammen. Ehrlich gesagt war ich an dem Tag furchtbar nervös.",
+          "lit": "Hallo alle. Ehrlich gesagt, an dem Tag war ich äußerst nervös."
+        },
+        {
+          "id": "h5-pc14-04",
+          "who": "xinyi",
+          "zh": "有多紧张？给我们描述一下吧。",
+          "words": [
+            "有|you3",
+            "多|duo1",
+            "紧张|jin3 zhang1",
+            "给|gei3",
+            "我们|wo3 men5",
+            "描述|miao2 shu4",
+            "一下|yi2 xia4",
+            "吧|ba5"
+          ],
+          "spoken": "you3/duo1/jin3 zhang1 ? gei2/wo3 men5/miao2 shu4/yi2 xia4/ba5 .",
+          "de": "Wie nervös denn? Beschreib es uns doch mal.",
+          "lit": "Wie nervös? Beschreib es uns doch einmal."
+        },
+        {
+          "id": "h5-pc14-05",
+          "who": "lena",
+          "zh": "前一天晚上我几乎没睡觉，第二天早上什么都吃不下。",
+          "words": [
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "几乎|ji1 hu1",
+            "没|mei2",
+            "睡觉|shui4 jiao4",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "什么|shen2 me5",
+            "都|dou1",
+            "吃|chi1",
+            "不|bu4",
+            "下|xia4"
+          ],
+          "spoken": "qian2/yi4/tian1/wan3 shang5/wo3/ji1 hu1/mei2/shui4 jiao4 , di4/er4/tian1/zao3 shang5/shen2 me5/dou1/chi1/bu2/xia4 .",
+          "de": "In der Nacht davor habe ich fast nicht geschlafen, und am Morgen brachte ich nichts herunter.",
+          "lit": "Am Abend davor habe ich fast nicht geschlafen, am nächsten Morgen konnte ich nichts essen."
+        },
+        {
+          "id": "h5-pc14-06",
+          "who": "haoran",
+          "zh": "连我送的包子她都没吃！这是从来没有过的事。",
+          "words": [
+            "连|lian2",
+            "我|wo3",
+            "送|song4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "她|ta1",
+            "都|dou1",
+            "没|mei2",
+            "吃|chi1",
+            "这|zhe4",
+            "是|shi4",
+            "从来|cong2 lai2",
+            "没有|mei2 you3",
+            "过|guo5",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "lian2/wo3/song4/de5/bao1 zi5/ta1/dou1/mei2/chi1 ! zhe4/shi4/cong2 lai2/mei2 you3/guo5/de5/shi4 .",
+          "de": "Nicht einmal meine Baozi hat sie gegessen! Das gab es noch nie.",
+          "lit": "Sogar die Baozi, die ich geschenkt habe, hat sie nicht gegessen! Das ist eine Sache, die es noch nie gegeben hat."
+        },
+        {
+          "id": "h5-pc14-07",
+          "who": "lena",
+          "zh": "上午的讲座，我一个字也没听进去，一直在心里练习。",
+          "words": [
+            "上午|shang4 wu3",
+            "的|de5",
+            "讲座|jiang3 zuo4",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "没|mei2",
+            "听|ting1",
+            "进去|jin4 qu4",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "心里|xin1 li3",
+            "练习|lian4 xi2"
+          ],
+          "spoken": "shang4 wu3/de5/jiang3 zuo4 , wo3/yi2/ge5/zi4/ye3/mei2/ting1/jin4 qu5 , yi4 zhi2/zai4/xin1 li3/lian4 xi2 .",
+          "de": "Von den Vorträgen am Vormittag habe ich kein Wort mitbekommen, ich habe die ganze Zeit im Kopf geübt.",
+          "lit": "Von den Vorträgen am Vormittag habe ich kein Zeichen aufgenommen, ich habe die ganze Zeit im Herzen geübt."
+        },
+        {
+          "id": "h5-pc14-08",
+          "who": "xinyi",
+          "zh": "那到你发言的时候呢？",
+          "words": [
+            "那|na4",
+            "到|dao4",
+            "你|ni3",
+            "发言|fa1 yan2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "呢|ne5"
+          ],
+          "spoken": "na4/dao4/ni3/fa1 yan2/de5/shi2 hou5/ne5 ?",
+          "de": "Und als du dran warst?",
+          "lit": "Und als es zu deinem Vortrag kam?"
+        },
+        {
+          "id": "h5-pc14-09",
+          "who": "lena",
+          "zh": "我的手凉得像冰一样，手里的纸都在动。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "手|shou3",
+            "凉|liang2",
+            "得|de5",
+            "像|xiang4",
+            "冰|bing1",
+            "一样|yi2 yang4",
+            "手|shou3",
+            "里|li3",
+            "的|de5",
+            "纸|zhi3",
+            "都|dou1",
+            "在|zai4",
+            "动|dong4"
+          ],
+          "spoken": "wo3/de5/shou3/liang2/de5/xiang4/bing1/yi2 yang4 , shou3/li5/de5/zhi3/dou1/zai4/dong4 .",
+          "de": "Meine Hände waren eiskalt, und das Blatt in meiner Hand zitterte.",
+          "lit": "Meine Hände waren so kalt wie Eis, sogar das Papier in der Hand bewegte sich."
+        },
+        {
+          "id": "h5-pc14-10",
+          "who": "haoran",
+          "zh": "我坐在最后一排都看见了，那张纸动个不停。",
+          "words": [
+            "我|wo3",
+            "坐|zuo4",
+            "在|zai4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "排|pai2",
+            "都|dou1",
+            "看见|kan4 jian4",
+            "了|le5",
+            "那|na4",
+            "张|zhang1",
+            "纸|zhi3",
+            "动|dong4",
+            "个|ge4",
+            "不|bu4",
+            "停|ting2"
+          ],
+          "spoken": "wo3/zuo4/zai4/zui4 hou4/yi4/pai2/dou1/kan4 jian4/le5 , na4/zhang1/zhi3/dong4/ge4/bu4/ting2 .",
+          "de": "Das habe ich sogar aus der letzten Reihe gesehen, das Blatt hörte gar nicht auf zu zittern.",
+          "lit": "Ich saß in der letzten Reihe und habe es trotzdem gesehen, das Blatt bewegte sich ohne Pause."
+        },
+        {
+          "id": "h5-pc14-11",
+          "who": "lena",
+          "zh": "后来我想，反正已经站在这儿了，就讲下去吧。说着说着，我就不紧张了。",
+          "words": [
+            "后来|hou4 lai2",
+            "我|wo3",
+            "想|xiang3",
+            "反正|fan3 zheng4",
+            "已经|yi3 jing1",
+            "站|zhan4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "了|le5",
+            "就|jiu4",
+            "讲|jiang3",
+            "下去|xia4 qu4",
+            "吧|ba5",
+            "说|shuo1",
+            "着|zhe5",
+            "说|shuo1",
+            "着|zhe5",
+            "我|wo3",
+            "就|jiu4",
+            "不|bu4",
+            "紧张|jin3 zhang1",
+            "了|le5"
+          ],
+          "spoken": "hou4 lai2/wo2/xiang3 , fan3 zheng4/yi3 jing1/zhan4/zai4/zhe4 r5/le5 , jiu4/jiang3/xia4 qu5/ba5 . shuo1/zhe5/shuo1/zhe5 , wo3/jiu4/bu4/jin3 zhang1/le5 .",
+          "de": "Dann dachte ich: Ich stehe ja nun schon hier, also weiter. Und beim Reden war die Nervosität auf einmal weg.",
+          "lit": "Danach dachte ich: Jedenfalls stehe ich schon hier, also sprich weiter. Während ich sprach und sprach, war ich nicht mehr nervös."
+        },
+        {
+          "id": "h5-pc14-12",
+          "who": "xinyi",
+          "zh": "我觉得，你讲包子的比喻那一段最好，大家都笑了起来。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "你|ni3",
+            "讲|jiang3",
+            "包子|bao1 zi5",
+            "的|de5",
+            "比喻|bi3 yu4",
+            "那|na4",
+            "一|yi1",
+            "段|duan4",
+            "最好|zui4 hao3",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "wo3/jue2 de5 , ni2/jiang3/bao1 zi5/de5/bi3 yu4/na4/yi2/duan4/zui4 hao3 , da4 jia1/dou1/xiao4/le5/qi3 lai5 .",
+          "de": "Am besten fand ich den Teil mit dem Baozi-Vergleich, da haben alle gelacht.",
+          "lit": "Ich finde, der Abschnitt, in dem du den Baozi-Vergleich erzählt hast, war am besten, alle fingen an zu lachen."
+        },
+        {
+          "id": "h5-pc14-13",
+          "who": "lena",
+          "zh": "是吗？我自己都不记得讲了什么，十五分钟仿佛只有一分钟。",
+          "words": [
+            "是|shi4",
+            "吗|ma5",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "都|dou1",
+            "不|bu4",
+            "记得|ji4 de5",
+            "讲|jiang3",
+            "了|le5",
+            "什么|shen2 me5",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "仿佛|fang3 fu2",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "shi4/ma5 ? wo3/zi4 ji3/dou1/bu2/ji4 de5/jiang3/le5/shen2 me5 , shi2/wu3/fen1 zhong1/fang3 fu2/zhi2 you3/yi4/fen1 zhong1 .",
+          "de": "Echt? Ich weiß selbst nicht mehr, was ich gesagt habe, die fünfzehn Minuten kamen mir wie eine vor.",
+          "lit": "Ja? Ich erinnere mich selbst nicht, was ich gesprochen habe, fünfzehn Minuten waren, als ob es nur eine Minute wäre."
+        },
+        {
+          "id": "h5-pc14-14",
+          "who": "haoran",
+          "zh": "最紧张的应该是回答王教授的问题吧？",
+          "words": [
+            "最|zui4",
+            "紧张|jin3 zhang1",
+            "的|de5",
+            "应该|ying1 gai1",
+            "是|shi4",
+            "回答|hui2 da2",
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "的|de5",
+            "问题|wen4 ti2",
+            "吧|ba5"
+          ],
+          "spoken": "zui4/jin3 zhang1/de5/ying1 gai1/shi4/hui2 da2/wang2/jiao4 shou4/de5/wen4 ti2/ba5 ?",
+          "de": "Am schlimmsten war bestimmt die Frage von Professor Wang, oder?",
+          "lit": "Am nervösesten war bestimmt das Beantworten von Professor Wangs Frage, oder?"
+        },
+        {
+          "id": "h5-pc14-15",
+          "who": "lena",
+          "zh": "对。他一举手，我的心就跳得特别快。",
+          "words": [
+            "对|dui4",
+            "他|ta1",
+            "一|yi1",
+            "举|ju3",
+            "手|shou3",
+            "我|wo3",
+            "的|de5",
+            "心|xin1",
+            "就|jiu4",
+            "跳|tiao4",
+            "得|de5",
+            "特别|te4 bie2",
+            "快|kuai4"
+          ],
+          "spoken": "dui4 . ta1/yi4/ju2/shou3 , wo3/de5/xin1/jiu4/tiao4/de5/te4 bie2/kuai4 .",
+          "de": "Ja. Kaum hob er die Hand, schlug mein Herz wie verrückt.",
+          "lit": "Ja. Sobald er die Hand hob, schlug mein Herz besonders schnell."
+        },
+        {
+          "id": "h5-pc14-16",
+          "who": "lena",
+          "zh": "可是我往后看了一眼，浩然正举着一个包子，我一下就笑了。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "往|wang3",
+            "后|hou4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "浩然|hao4 ran2",
+            "正|zheng4",
+            "举|ju3",
+            "着|zhe5",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "我|wo3",
+            "一下|yi2 xia4",
+            "就|jiu4",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/wo2/wang3/hou4/kan4/le5/yi4/yan3 , hao4 ran2/zheng4/ju3/zhe5/yi2/ge5/bao1 zi5 , wo3/yi2 xia4/jiu4/xiao4/le5 .",
+          "de": "Aber dann sah ich nach hinten: Haoran hielt ein Baozi hoch, und ich musste sofort lachen.",
+          "lit": "Aber ich warf einen Blick nach hinten, Haoran hielt gerade ein Baozi hoch, ich lachte sofort."
+        },
+        {
+          "id": "h5-pc14-17",
+          "who": "haoran",
+          "zh": "那是我的办法！我早就说过，包子能让人安静下来。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "办法|ban4 fa3",
+            "我|wo3",
+            "早|zao3",
+            "就|jiu4",
+            "说|shuo1",
+            "过|guo5",
+            "包子|bao1 zi5",
+            "能|neng2",
+            "让|rang4",
+            "人|ren2",
+            "安静|an1 jing4",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "na4/shi4/wo3/de5/ban4 fa3 ! wo2/zao3/jiu4/shuo1/guo5 , bao1 zi5/neng2/rang4/ren2/an1 jing4/xia4 lai5 .",
+          "de": "Das war mein Trick! Ich habe ja immer gesagt: Baozi machen ruhig.",
+          "lit": "Das ist meine Methode! Ich habe schon längst gesagt, Baozi können Menschen ruhig werden lassen."
+        },
+        {
+          "id": "h5-pc14-18",
+          "who": "xinyi",
+          "zh": "说到紧张，我要告诉大家一件事。",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "紧张|jin3 zhang1",
+            "我|wo3",
+            "要|yao4",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "shuo1/dao4/jin3 zhang1 , wo3/yao4/gao4 su5/da4 jia1/yi2/jian4/shi4 .",
+          "de": "Apropos Nervosität: Ich muss euch etwas verraten.",
+          "lit": "Wenn wir von Nervosität sprechen, will ich allen eine Sache sagen."
+        },
+        {
+          "id": "h5-pc14-19",
+          "who": "lena",
+          "zh": "什么事？",
+          "words": [
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "shen2 me5/shi4 ?",
+          "de": "Was denn?",
+          "lit": "Was für eine Sache?"
+        },
+        {
+          "id": "h5-pc14-20",
+          "who": "xinyi",
+          "zh": "你回答学生问题的时候，我在外面遇到了高老师。",
+          "words": [
+            "你|ni3",
+            "回答|hui2 da2",
+            "学生|xue2 sheng1",
+            "问题|wen4 ti2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "遇到|yu4 dao4",
+            "了|le5",
+            "高|gao1",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "ni3/hui2 da2/xue2 sheng1/wen4 ti2/de5/shi2 hou5 , wo3/zai4/wai4 mian5/yu4 dao4/le5/gao1/lao3 shi1 .",
+          "de": "Während du die Fragen der Studierenden beantwortet hast, habe ich draußen Frau Gao getroffen.",
+          "lit": "Als du die Fragen der Studierenden beantwortet hast, bin ich draußen Frau Gao begegnet."
+        },
+        {
+          "id": "h5-pc14-21",
+          "who": "xinyi",
+          "zh": "她说，二十多年前她第一次在大会上发言，前一天晚上也几乎没睡。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "她|ta1",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "在|zai4",
+            "大会|da4 hui4",
+            "上|shang4",
+            "发言|fa1 yan2",
+            "前|qian2",
+            "一|yi1",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "也|ye3",
+            "几乎|ji1 hu1",
+            "没|mei2",
+            "睡|shui4"
+          ],
+          "spoken": "ta1/shuo1 , er4/shi2/duo1/nian2/qian2/ta1/di4/yi1/ci4/zai4/da4 hui4/shang4/fa1 yan2 , qian2/yi4/tian1/wan3 shang5/ye3/ji1 hu1/mei2/shui4 .",
+          "de": "Sie hat erzählt, dass sie vor über zwanzig Jahren vor ihrem ersten Vortrag auf der Tagung auch fast nicht geschlafen hat.",
+          "lit": "Sie sagte, vor über zwanzig Jahren hat sie zum ersten Mal auf der Konferenz gesprochen und am Abend davor auch fast nicht geschlafen."
+        },
+        {
+          "id": "h5-pc14-22",
+          "who": "xinyi",
+          "zh": "她还说，这件事可以在我们的播客里讲。",
+          "words": [
+            "她|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "可以|ke3 yi3",
+            "在|zai4",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "里|li3",
+            "讲|jiang3"
+          ],
+          "spoken": "ta1/hai2/shuo1 , zhe4/jian4/shi4/ke2 yi3/zai4/wo3 men5/de5/bo1 ke4/li2/jiang3 .",
+          "de": "Und sie hat gesagt, dass wir das im Podcast erzählen dürfen.",
+          "lit": "Sie sagte auch, diese Sache kann man in unserem Podcast erzählen."
+        },
+        {
+          "id": "h5-pc14-23",
+          "who": "lena",
+          "zh": "真的？高老师那么冷静的人，也会紧张？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "高|gao1",
+            "老师|lao3 shi1",
+            "那么|na4 me5",
+            "冷静|leng3 jing4",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "会|hui4",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "zhen1/de5 ? gao1/lao3 shi1/na4 me5/leng3 jing4/de5/ren2 , ye3/hui4/jin3 zhang1 ?",
+          "de": "Wirklich? Frau Gao, die immer so ruhig ist, war auch nervös?",
+          "lit": "Wirklich? Ein so ruhiger Mensch wie Frau Gao wird auch nervös?"
+        },
+        {
+          "id": "h5-pc14-24",
+          "who": "xinyi",
+          "zh": "她说，紧张说明你重视这件事。一点儿都不紧张的人，往往讲得不好。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "紧张|jin3 zhang1",
+            "说明|shuo1 ming2",
+            "你|ni3",
+            "重视|zhong4 shi4",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "一点儿|yi4 dian3 r5",
+            "都|dou1",
+            "不|bu4",
+            "紧张|jin3 zhang1",
+            "的|de5",
+            "人|ren2",
+            "往往|wang3 wang3",
+            "讲|jiang3",
+            "得|de5",
+            "不|bu4",
+            "好|hao3"
+          ],
+          "spoken": "ta1/shuo1 , jin3 zhang1/shuo1 ming2/ni3/zhong4 shi4/zhe4/jian4/shi4 . yi4 dian3 r5/dou1/bu4/jin3 zhang1/de5/ren2 , wang2 wang2/jiang3/de5/bu4/hao3 .",
+          "de": "Sie sagt, Nervosität zeigt, dass einem die Sache wichtig ist. Wer gar nicht nervös ist, spricht oft nicht gut.",
+          "lit": "Sie sagte, Nervosität zeigt, dass du diese Sache wichtig nimmst. Menschen, die überhaupt nicht nervös sind, sprechen oft nicht gut."
+        },
+        {
+          "id": "h5-pc14-25",
+          "who": "haoran",
+          "zh": "那我卖包子从来不紧张，是不是说明我不重视包子？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "卖|mai4",
+            "包子|bao1 zi5",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "紧张|jin3 zhang1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "说明|shuo1 ming2",
+            "我|wo3",
+            "不|bu4",
+            "重视|zhong4 shi4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "na4/wo3/mai4/bao1 zi5/cong2 lai2/bu4/jin3 zhang1 , shi4/bu5/shi4/shuo1 ming2/wo3/bu2/zhong4 shi4/bao1 zi5 ?",
+          "de": "Ich bin beim Baozi-Verkaufen nie nervös. Heißt das, dass mir Baozi nicht wichtig sind?",
+          "lit": "Ich bin beim Baozi-Verkaufen nie nervös, zeigt das, dass ich Baozi nicht wichtig nehme?"
+        },
+        {
+          "id": "h5-pc14-26",
+          "who": "xinyi",
+          "zh": "不是，是你对包子太熟悉了。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "是|shi4",
+            "你|ni3",
+            "对|dui4",
+            "包子|bao1 zi5",
+            "太|tai4",
+            "熟悉|shu2 xi5",
+            "了|le5"
+          ],
+          "spoken": "bu2/shi4 , shi4/ni3/dui4/bao1 zi5/tai4/shu2 xi5/le5 .",
+          "de": "Nein, du kennst Baozi einfach zu gut.",
+          "lit": "Nein, es ist, weil du mit Baozi zu vertraut bist."
+        },
+        {
+          "id": "h5-pc14-27",
+          "who": "lena",
+          "zh": "下次再有人请我发言，我就不那么怕了。",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "再|zai4",
+            "有|you3",
+            "人|ren2",
+            "请|qing3",
+            "我|wo3",
+            "发言|fa1 yan2",
+            "我|wo3",
+            "就|jiu4",
+            "不|bu4",
+            "那么|na4 me5",
+            "怕|pa4",
+            "了|le5"
+          ],
+          "spoken": "xia4/ci4/zai4/you3/ren2/qing2/wo3/fa1 yan2 , wo3/jiu4/bu2/na4 me5/pa4/le5 .",
+          "de": "Wenn mich das nächste Mal jemand um einen Vortrag bittet, habe ich nicht mehr so viel Angst.",
+          "lit": "Wenn mich das nächste Mal wieder jemand bittet zu sprechen, habe ich dann nicht mehr so viel Angst."
+        },
+        {
+          "id": "h5-pc14-28",
+          "who": "haoran",
+          "zh": "对，你只要记住：最后一排有一个包子。",
+          "words": [
+            "对|dui4",
+            "你|ni3",
+            "只要|zhi3 yao4",
+            "记|ji4",
+            "住|zhu4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "排|pai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "dui4 , ni2/zhi3 yao4/ji4/zhu4 : zui4 hou4/yi4/pai2/you3/yi2/ge5/bao1 zi5 .",
+          "de": "Genau, merk dir einfach: In der letzten Reihe gibt es ein Baozi.",
+          "lit": "Richtig, du musst dir nur merken: In der letzten Reihe gibt es ein Baozi."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Worüber spricht Lena heute im Podcast?",
+          "options": [
+            "über ihr Lampenfieber beim Vortrag",
+            "über ein neues Fahrrad",
+            "über Haorans Laden"
+          ],
+          "answer": 0,
+          "at": "h5-pc14-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc14-05",
+          "at": "h5-pc14-06",
+          "q": {
+            "id": "h5-pc14-q1",
+            "zh": "大会前一天晚上，丽娜怎么样？",
+            "words": [
+              "大会|da4 hui4",
+              "前|qian2",
+              "一|yi1",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "丽娜|li4 na4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "da4 hui4/qian2/yi4/tian1/wan3 shang5 , li4 na4/zen3 me5 yang4 ?",
+            "de": "Wie ging es Lena in der Nacht vor der Tagung?"
+          },
+          "options": [
+            {
+              "id": "h5-pc14-q1a",
+              "zh": "她几乎没睡觉。",
+              "words": [
+                "她|ta1",
+                "几乎|ji1 hu1",
+                "没|mei2",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "ta1/ji1 hu1/mei2/shui4 jiao4 .",
+              "de": "Sie hat fast nicht geschlafen."
+            },
+            {
+              "id": "h5-pc14-q1b",
+              "zh": "她睡得特别好。",
+              "words": [
+                "她|ta1",
+                "睡|shui4",
+                "得|de5",
+                "特别|te4 bie2",
+                "好|hao3"
+              ],
+              "spoken": "ta1/shui4/de5/te4 bie2/hao3 .",
+              "de": "Sie hat besonders gut geschlafen."
+            },
+            {
+              "id": "h5-pc14-q1c",
+              "zh": "她一直在吃包子。",
+              "words": [
+                "她|ta1",
+                "一直|yi4 zhi2",
+                "在|zai4",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/yi4 zhi2/zai4/chi1/bao1 zi5 .",
+              "de": "Sie hat die ganze Zeit Baozi gegessen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat Lena während der Vorträge am Vormittag?",
+          "options": [
+            "Sie übte im Kopf ihren Vortrag.",
+            "Sie schrieb alles mit.",
+            "Sie stellte viele Fragen."
+          ],
+          "answer": 0,
+          "at": "h5-pc14-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc14-04",
+          "gap": 5,
+          "wrong": [
+            "称为|cheng1 wei2",
+            "视为|shi4 wei2"
+          ]
+        },
+        {
+          "q": "Woran sah Haoran, dass Lena nervös war?",
+          "options": [
+            "Das Blatt in ihrer Hand zitterte.",
+            "Sie sprach sehr laut.",
+            "Sie lief hin und her."
+          ],
+          "answer": 0,
+          "at": "h5-pc14-10"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc14-11",
+          "q": {
+            "id": "h5-pc14-q2",
+            "zh": "丽娜后来为什么不紧张了？",
+            "words": [
+              "丽娜|li4 na4",
+              "后来|hou4 lai2",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "紧张|jin3 zhang1",
+              "了|le5"
+            ],
+            "spoken": "li4 na4/hou4 lai2/wei4 shen2 me5/bu4/jin3 zhang1/le5 ?",
+            "de": "Warum war Lena später nicht mehr nervös?"
+          },
+          "options": [
+            {
+              "id": "h5-pc14-q2a",
+              "zh": "她讲着讲着就忘了紧张。",
+              "words": [
+                "她|ta1",
+                "讲|jiang3",
+                "着|zhe5",
+                "讲|jiang3",
+                "着|zhe5",
+                "就|jiu4",
+                "忘|wang4",
+                "了|le5",
+                "紧张|jin3 zhang1"
+              ],
+              "spoken": "ta1/jiang3/zhe5/jiang3/zhe5/jiu4/wang4/le5/jin3 zhang1 .",
+              "de": "Beim Sprechen vergaß sie die Nervosität."
+            },
+            {
+              "id": "h5-pc14-q2b",
+              "zh": "王教授让她坐下。",
+              "words": [
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "让|rang4",
+                "她|ta1",
+                "坐|zuo4",
+                "下|xia4"
+              ],
+              "spoken": "wang2/jiao4 shou4/rang4/ta1/zuo4/xia4 .",
+              "de": "Professor Wang ließ sie sich setzen."
+            },
+            {
+              "id": "h5-pc14-q2c",
+              "zh": "她吃了一个包子。",
+              "words": [
+                "她|ta1",
+                "吃|chi1",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/chi1/le5/yi2/ge5/bao1 zi5 .",
+              "de": "Sie aß ein Baozi."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-pc14-17"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc14-20",
+          "at": "h5-pc14-22",
+          "q": {
+            "id": "h5-pc14-q3",
+            "zh": "欣怡告诉了大家什么事？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "告诉|gao4 su5",
+              "了|le5",
+              "大家|da4 jia1",
+              "什么|shen2 me5",
+              "事|shi4"
+            ],
+            "spoken": "xin1 yi2/gao4 su5/le5/da4 jia1/shen2 me5/shi4 ?",
+            "de": "Was verrät Xinyi?"
+          },
+          "options": [
+            {
+              "id": "h5-pc14-q3a",
+              "zh": "高老师第一次发言前也几乎没睡。",
+              "words": [
+                "高|gao1",
+                "老师|lao3 shi1",
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "发言|fa1 yan2",
+                "前|qian2",
+                "也|ye3",
+                "几乎|ji1 hu1",
+                "没|mei2",
+                "睡|shui4"
+              ],
+              "spoken": "gao1/lao3 shi1/di4/yi1/ci4/fa1 yan2/qian2/ye3/ji1 hu1/mei2/shui4 .",
+              "de": "Auch Frau Gao hat vor ihrem ersten Vortrag fast nicht geschlafen."
+            },
+            {
+              "id": "h5-pc14-q3b",
+              "zh": "高老师从来不紧张。",
+              "words": [
+                "高|gao1",
+                "老师|lao3 shi1",
+                "从来|cong2 lai2",
+                "不|bu4",
+                "紧张|jin3 zhang1"
+              ],
+              "spoken": "gao1/lao3 shi1/cong2 lai2/bu4/jin3 zhang1 .",
+              "de": "Frau Gao ist nie nervös."
+            },
+            {
+              "id": "h5-pc14-q3c",
+              "zh": "王教授也怕说错。",
+              "words": [
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "也|ye3",
+                "怕|pa4",
+                "说|shuo1",
+                "错|cuo4"
+              ],
+              "spoken": "wang2/jiao4 shou4/ye3/pa4/shuo1/cuo4 .",
+              "de": "Auch Professor Wang hat Angst vor Fehlern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was zeigt Nervosität laut Frau Gao?",
+          "options": [
+            "dass einem die Sache wichtig ist",
+            "dass man schlecht vorbereitet ist",
+            "dass man krank ist"
+          ],
+          "answer": 0,
+          "at": "h5-pc14-24"
+        },
+        {
+          "q": "Warum ist Haoran beim Baozi-Verkaufen nie nervös?",
+          "options": [
+            "Er kennt Baozi zu gut.",
+            "Ihm sind Baozi egal.",
+            "Er verkauft nur selten."
+          ],
+          "answer": 0,
+          "at": "h5-pc14-26"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc14-05",
+            "h5-pc14-09",
+            "h5-pc14-16",
+            "h5-pc14-24"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

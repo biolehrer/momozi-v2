@@ -9693,6 +9693,758 @@
       }
     },
     {
+      "id": "h5-st14",
+      "title": "Die schwere Frage",
+      "scene": "Nach Lenas Vortrag meldet sich Professor Wang mit einer Frage, vor der sie sich gefürchtet hat.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st14-01",
+          "zh": "丽娜讲完以后，大厅里安静了几秒，随后响起了掌声。",
+          "words": [
+            "丽娜|li4 na4",
+            "讲|jiang3",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "大厅|da4 ting1",
+            "里|li3",
+            "安静|an1 jing4",
+            "了|le5",
+            "几|ji3",
+            "秒|miao3",
+            "随后|sui2 hou4",
+            "响|xiang3",
+            "起|qi3",
+            "了|le5",
+            "掌声|zhang3 sheng1"
+          ],
+          "spoken": "li4 na4/jiang3/wan2/yi3 hou4 , da4 ting1/li5/an1 jing4/le5/ji2/miao3 , sui2 hou4/xiang2/qi3/le5/zhang3 sheng1 .",
+          "de": "Als Lena fertig war, war es in der Halle ein paar Sekunden still, dann kam Beifall.",
+          "lit": "Nachdem Lena fertig gesprochen hatte, war es in der großen Halle einige Sekunden still, danach erklang Beifall."
+        },
+        {
+          "id": "h5-st14-02",
+          "zh": "高老师问大家有没有疑问，王教授第一个举起了手。",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "问|wen4",
+            "大家|da4 jia1",
+            "有|you3",
+            "没有|mei2 you3",
+            "疑问|yi2 wen4",
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "举|ju3",
+            "起|qi3",
+            "了|le5",
+            "手|shou3"
+          ],
+          "spoken": "gao1/lao3 shi1/wen4/da4 jia1/you3/mei2 you3/yi2 wen4 , wang2/jiao4 shou4/di4/yi1/ge5/ju2/qi3/le5/shou3 .",
+          "de": "Frau Gao fragte, ob jemand Fragen habe, und Professor Wang hob als Erster die Hand.",
+          "lit": "Frau Gao fragte alle, ob sie Fragen hätten, Professor Wang hob als Erster die Hand."
+        },
+        {
+          "id": "h5-st14-03",
+          "zh": "丽娜的心马上跳得很快。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "心|xin1",
+            "马上|ma3 shang4",
+            "跳|tiao4",
+            "得|de5",
+            "很|hen3",
+            "快|kuai4"
+          ],
+          "spoken": "li4 na4/de5/xin1/ma3 shang4/tiao4/de5/hen3/kuai4 .",
+          "de": "Lenas Herz schlug sofort schneller.",
+          "lit": "Lenas Herz schlug sofort sehr schnell."
+        },
+        {
+          "id": "h5-st14-04",
+          "zh": "她本来想：谁问都可以，只要不是王教授就好。",
+          "words": [
+            "她|ta1",
+            "本来|ben3 lai2",
+            "想|xiang3",
+            "谁|shei2",
+            "问|wen4",
+            "都|dou1",
+            "可以|ke3 yi3",
+            "只要|zhi3 yao4",
+            "不|bu4",
+            "是|shi4",
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "就|jiu4",
+            "好|hao3"
+          ],
+          "spoken": "ta1/ben3 lai2/xiang3 : shei2/wen4/dou1/ke2 yi3 , zhi3 yao4/bu2/shi4/wang2/jiao4 shou4/jiu4/hao3 .",
+          "de": "Sie hatte gedacht: Jeder darf fragen, nur bitte nicht Professor Wang.",
+          "lit": "Sie hatte ursprünglich gedacht: Wer auch immer fragt, ist in Ordnung, solange es nicht Professor Wang ist."
+        },
+        {
+          "id": "h5-st14-05",
+          "para": true,
+          "zh": "王教授慢慢站起来，说：你的调查很有意思，可是我有一个疑问。",
+          "words": [
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "慢|man4",
+            "慢|man4",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "说|shuo1",
+            "你|ni3",
+            "的|de5",
+            "调查|diao4 cha2",
+            "很|hen3",
+            "有意思|you3 yi4 si5",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "疑问|yi2 wen4"
+          ],
+          "spoken": "wang2/jiao4 shou4/man4/man4/zhan4/qi3 lai5 , shuo1 : ni3/de5/diao4 cha2/hen2/you3 yi4 si5 , ke3 shi4/wo2/you3/yi2/ge5/yi2 wen4 .",
+          "de": "Professor Wang stand langsam auf und sagte: Deine Umfrage ist sehr interessant, aber ich habe eine Frage.",
+          "lit": "Professor Wang stand langsam auf und sagte: Deine Untersuchung ist sehr interessant, aber ich habe einen Zweifel."
+        },
+        {
+          "id": "h5-st14-06",
+          "zh": "学生和朋友在一起说得更多，本质上是因为朋友，还是因为他们不再怕说错了？",
+          "words": [
+            "学生|xue2 sheng1",
+            "和|he2",
+            "朋友|peng2 you5",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "说|shuo1",
+            "得|de5",
+            "更|geng4",
+            "多|duo1",
+            "本质|ben3 zhi4",
+            "上|shang4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "朋友|peng2 you5",
+            "还是|hai2 shi5",
+            "因为|yin1 wei4",
+            "他们|ta1 men5",
+            "不|bu4",
+            "再|zai4",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5"
+          ],
+          "spoken": "xue2 sheng1/he2/peng2 you5/zai4/yi4 qi3/shuo1/de5/geng4/duo1 , ben3 zhi4/shang4/shi4/yin1 wei4/peng2 you5 , hai2 shi5/yin1 wei4/ta1 men5/bu2/zai4/pa4/shuo1/cuo4/le5 ?",
+          "de": "Studierende sprechen mit Freunden mehr. Liegt das im Kern an den Freunden, oder daran, dass sie keine Angst mehr vor Fehlern haben?",
+          "lit": "Studierende sprechen mit Freunden zusammen mehr; ist das im Wesen wegen der Freunde, oder weil sie nicht mehr Angst haben, falsch zu sprechen?"
+        },
+        {
+          "id": "h5-st14-07",
+          "zh": "大厅里又安静了下来，大家都在等丽娜回答。",
+          "words": [
+            "大厅|da4 ting1",
+            "里|li3",
+            "又|you4",
+            "安静|an1 jing4",
+            "了|le5",
+            "下来|xia4 lai2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "等|deng3",
+            "丽娜|li4 na4",
+            "回答|hui2 da2"
+          ],
+          "spoken": "da4 ting1/li5/you4/an1 jing4/le5/xia4 lai5 , da4 jia1/dou1/zai4/deng3/li4 na4/hui2 da2 .",
+          "de": "In der Halle wurde es wieder still, alle warteten auf Lenas Antwort.",
+          "lit": "In der großen Halle wurde es wieder still, alle warteten darauf, dass Lena antwortet."
+        },
+        {
+          "id": "h5-st14-08",
+          "para": true,
+          "zh": "丽娜往最后一排看了一眼，浩然正举着一个包子。",
+          "words": [
+            "丽娜|li4 na4",
+            "往|wang3",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "排|pai2",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "浩然|hao4 ran2",
+            "正|zheng4",
+            "举|ju3",
+            "着|zhe5",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "li4 na4/wang3/zui4 hou4/yi4/pai2/kan4/le5/yi4/yan3 , hao4 ran2/zheng4/ju3/zhe5/yi2/ge5/bao1 zi5 .",
+          "de": "Lena warf einen Blick in die letzte Reihe: Haoran hielt gerade ein Baozi hoch.",
+          "lit": "Lena warf einen Blick in Richtung der letzten Reihe, Haoran hielt gerade ein Baozi hoch."
+        },
+        {
+          "id": "h5-st14-09",
+          "zh": "她笑了，心里一下就安静了。",
+          "words": [
+            "她|ta1",
+            "笑|xiao4",
+            "了|le5",
+            "心里|xin1 li3",
+            "一下|yi2 xia4",
+            "就|jiu4",
+            "安静|an1 jing4",
+            "了|le5"
+          ],
+          "spoken": "ta1/xiao4/le5 , xin1 li3/yi2 xia4/jiu4/an1 jing4/le5 .",
+          "de": "Sie musste lachen, und innerlich wurde sie auf einmal ruhig.",
+          "lit": "Sie lachte, im Herzen wurde es auf einmal ruhig."
+        },
+        {
+          "id": "h5-st14-10",
+          "zh": "她说：您问到了本质。我的调查只能看到一个现象：和朋友一起学的人说得多。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "您|nin2",
+            "问|wen4",
+            "到|dao4",
+            "了|le5",
+            "本质|ben3 zhi4",
+            "我|wo3",
+            "的|de5",
+            "调查|diao4 cha2",
+            "只能|zhi3 neng2",
+            "看|kan4",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "现象|xian4 xiang4",
+            "和|he2",
+            "朋友|peng2 you5",
+            "一起|yi4 qi3",
+            "学|xue2",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "得|de5",
+            "多|duo1"
+          ],
+          "spoken": "ta1/shuo1 : nin2/wen4/dao4/le5/ben3 zhi4 . wo3/de5/diao4 cha2/zhi3 neng2/kan4/dao4/yi2/ge5/xian4 xiang4 : he2/peng2 you5/yi4 qi3/xue2/de5/ren2/shuo1/de5/duo1 .",
+          "de": "Sie sagte: Ihre Frage trifft den Kern. Meine Umfrage zeigt nur ein Phänomen: Wer mit Freunden lernt, spricht mehr.",
+          "lit": "Sie sagte: Sie haben bis zum Wesen gefragt. Meine Untersuchung kann nur ein Phänomen sehen: Menschen, die mit Freunden zusammen lernen, sprechen viel."
+        },
+        {
+          "id": "h5-st14-11",
+          "zh": "可是为什么会这样，我的数据还没有那么深入。",
+          "words": [
+            "可是|ke3 shi4",
+            "为什么|wei4 shen2 me5",
+            "会|hui4",
+            "这样|zhe4 yang4",
+            "我|wo3",
+            "的|de5",
+            "数据|shu4 ju4",
+            "还|hai2",
+            "没有|mei2 you3",
+            "那么|na4 me5",
+            "深入|shen1 ru4"
+          ],
+          "spoken": "ke3 shi4/wei4 shen2 me5/hui4/zhe4 yang4 , wo3/de5/shu4 ju4/hai2/mei2 you3/na4 me5/shen1 ru4 .",
+          "de": "Aber warum das so ist, dafür gehen meine Daten noch nicht tief genug.",
+          "lit": "Aber warum es so ist, so tief gehen meine Daten noch nicht."
+        },
+        {
+          "id": "h5-st14-12",
+          "zh": "知道就是知道，不知道就是不知道，这是孔子的话。",
+          "words": [
+            "知道|zhi1 dao4",
+            "就是|jiu4 shi4",
+            "知道|zhi1 dao4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "就是|jiu4 shi4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "这|zhe4",
+            "是|shi4",
+            "孔子|kong3 zi3",
+            "的话|de5 hua4"
+          ],
+          "spoken": "zhi1 dao4/jiu4 shi4/zhi1 dao4 , bu4/zhi1 dao4/jiu4 shi4/bu4/zhi1 dao4 , zhe4/shi4/kong2 zi3/de5 hua4 .",
+          "de": "Was man weiß, weiß man, und was man nicht weiß, weiß man nicht: Das hat Konfuzius gesagt.",
+          "lit": "Wissen ist wissen, nicht wissen ist nicht wissen, das sind die Worte von Konfuzius."
+        },
+        {
+          "id": "h5-st14-13",
+          "para": true,
+          "zh": "王教授听了，大笑起来，说：说得好！你让我改变了一个观念：老师也可以向学生学习。",
+          "words": [
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "听|ting1",
+            "了|le5",
+            "大|da4",
+            "笑|xiao4",
+            "起来|qi3 lai2",
+            "说|shuo1",
+            "说|shuo1",
+            "得|de5",
+            "好|hao3",
+            "你|ni3",
+            "让|rang4",
+            "我|wo3",
+            "改变|gai3 bian4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "观念|guan1 nian4",
+            "老师|lao3 shi1",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "向|xiang4",
+            "学生|xue2 sheng1",
+            "学习|xue2 xi2"
+          ],
+          "spoken": "wang2/jiao4 shou4/ting1/le5 , da4/xiao4/qi3 lai5 , shuo1 : shuo1/de5/hao3 ! ni3/rang4/wo2/gai3 bian4/le5/yi2/ge5/guan1 nian4 : lao3 shi1/ye2/ke2 yi3/xiang4/xue2 sheng1/xue2 xi2 .",
+          "de": "Professor Wang lachte laut und sagte: Gut gesagt! Du hast eine meiner Ansichten geändert: Auch Lehrer können von Studierenden lernen.",
+          "lit": "Professor Wang hörte es, lachte laut los und sagte: Gut gesprochen! Du hast mich eine Vorstellung ändern lassen: Lehrer können auch von Studierenden lernen."
+        },
+        {
+          "id": "h5-st14-14",
+          "zh": "会开完以后，他走到丽娜面前，问她想不想跟他一起深入研究这个问题。",
+          "words": [
+            "会|hui4",
+            "开|kai1",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "走|zou3",
+            "到|dao4",
+            "丽娜|li4 na4",
+            "面前|mian4 qian2",
+            "问|wen4",
+            "她|ta1",
+            "想|xiang3",
+            "不|bu4",
+            "想|xiang3",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "深入|shen1 ru4",
+            "研究|yan2 jiu1",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "hui4/kai1/wan2/yi3 hou4 , ta1/zou3/dao4/li4 na4/mian4 qian2 , wen4/ta1/xiang3/bu5/xiang3/gen1/ta1/yi4 qi3/shen1 ru4/yan2 jiu1/zhe4 ge5/wen4 ti2 .",
+          "de": "Nach der Sitzung kam er zu Lena und fragte, ob sie mit ihm zusammen dieser Frage genauer nachgehen wolle.",
+          "lit": "Nachdem die Sitzung zu Ende war, ging er vor Lena und fragte sie, ob sie mit ihm zusammen dieses Problem tief erforschen wolle."
+        },
+        {
+          "id": "h5-st14-15",
+          "zh": "丽娜不敢相信自己的耳朵，看了看高老师。",
+          "words": [
+            "丽娜|li4 na4",
+            "不|bu4",
+            "敢|gan3",
+            "相信|xiang1 xin4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "耳朵|er3 duo5",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "高|gao1",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "li4 na4/bu4/gan3/xiang1 xin4/zi4 ji3/de5/er3 duo5 , kan4/le5/kan4/gao1/lao3 shi1 .",
+          "de": "Lena traute ihren Ohren nicht und sah Frau Gao an.",
+          "lit": "Lena wagte nicht, ihren eigenen Ohren zu glauben, und schaute Frau Gao an."
+        },
+        {
+          "id": "h5-st14-16",
+          "zh": "高老师笑着说：二十多年前，王教授也问过我同样的问题。",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "也|ye3",
+            "问|wen4",
+            "过|guo5",
+            "我|wo3",
+            "同样|tong2 yang4",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "gao1/lao3 shi1/xiao4/zhe5/shuo1 : er4/shi2/duo1/nian2/qian2 , wang2/jiao4 shou4/ye3/wen4/guo5/wo3/tong2 yang4/de5/wen4 ti2 .",
+          "de": "Frau Gao lächelte: Vor über zwanzig Jahren hat Professor Wang mir dieselbe Frage gestellt.",
+          "lit": "Frau Gao sagte lächelnd: Vor über zwanzig Jahren hat Professor Wang auch mich dieselbe Frage gefragt."
+        },
+        {
+          "id": "h5-st14-17",
+          "para": true,
+          "zh": "丽娜说：我很想，可是我得先读完硕士。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "我|wo3",
+            "很|hen3",
+            "想|xiang3",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "得|dei3",
+            "先|xian1",
+            "读|du2",
+            "完|wan2",
+            "硕士|shuo4 shi4"
+          ],
+          "spoken": "li4 na4/shuo1 : wo2/hen2/xiang3 , ke3 shi4/wo2/dei3/xian1/du2/wan2/shuo4 shi4 .",
+          "de": "Lena sagte: Sehr gern, aber zuerst muss ich meinen Master abschließen.",
+          "lit": "Lena sagte: Ich möchte sehr, aber ich muss zuerst den Master zu Ende studieren."
+        },
+        {
+          "id": "h5-st14-18",
+          "zh": "王教授说：研究急不得，我等你。",
+          "words": [
+            "王|wang2",
+            "教授|jiao4 shou4",
+            "说|shuo1",
+            "研究|yan2 jiu1",
+            "急|ji2",
+            "不|bu4",
+            "得|de5",
+            "我|wo3",
+            "等|deng3",
+            "你|ni3"
+          ],
+          "spoken": "wang2/jiao4 shou4/shuo1 : yan2 jiu1/ji2/bu4/de5 , wo2/deng2/ni3 .",
+          "de": "Professor Wang sagte: Forschung lässt sich nicht hetzen. Ich warte auf dich.",
+          "lit": "Professor Wang sagte: Forschung verträgt keine Eile, ich warte auf dich."
+        },
+        {
+          "id": "h5-st14-19",
+          "zh": "回家的路上，浩然问她：那个包子有没有用？丽娜说：比什么都有用。",
+          "words": [
+            "回|hui2",
+            "家|jia1",
+            "的|de5",
+            "路上|lu4 shang5",
+            "浩然|hao4 ran2",
+            "问|wen4",
+            "她|ta1",
+            "那个|na4 ge5",
+            "包子|bao1 zi5",
+            "有|you3",
+            "没有|mei2 you3",
+            "用|yong4",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "比|bi3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "有用|you3 yong4"
+          ],
+          "spoken": "hui2/jia1/de5/lu4 shang5 , hao4 ran2/wen4/ta1 : na4 ge5/bao1 zi5/you3/mei2 you3/yong4 ? li4 na4/shuo1 : bi3/shen2 me5/dou1/you3 yong4 .",
+          "de": "Auf dem Heimweg fragte Haoran sie: Hat das Baozi etwas gebracht? Lena sagte: Mehr als alles andere.",
+          "lit": "Auf dem Weg nach Hause fragte Haoran sie: Hat das Baozi einen Nutzen gehabt? Lena sagte: Es war nützlicher als alles."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was geschah, als Lena fertig war?",
+          "options": [
+            "Erst war es still, dann klatschten alle.",
+            "Alle gingen sofort essen.",
+            "Professor Wang verließ die Halle."
+          ],
+          "answer": 0,
+          "at": "h5-st14-01"
+        },
+        {
+          "q": "Wovor hatte Lena Angst?",
+          "options": [
+            "dass ausgerechnet Professor Wang eine Frage stellt",
+            "dass niemand eine Frage stellt",
+            "dass Haoran zu spät kommt"
+          ],
+          "answer": 0,
+          "at": "h5-st14-04"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st14-05",
+          "at": "h5-st14-07",
+          "q": {
+            "id": "h5-st14-q1",
+            "zh": "王教授的疑问是什么？",
+            "words": [
+              "王|wang2",
+              "教授|jiao4 shou4",
+              "的|de5",
+              "疑问|yi2 wen4",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wang2/jiao4 shou4/de5/yi2 wen4/shi4/shen2 me5 ?",
+            "de": "Was wollte Professor Wang wissen?"
+          },
+          "options": [
+            {
+              "id": "h5-st14-q1a",
+              "zh": "学生说得更多，本质上是不是因为朋友。",
+              "words": [
+                "学生|xue2 sheng1",
+                "说|shuo1",
+                "得|de5",
+                "更|geng4",
+                "多|duo1",
+                "本质|ben3 zhi4",
+                "上|shang4",
+                "是|shi4",
+                "不|bu4",
+                "是|shi4",
+                "因为|yin1 wei4",
+                "朋友|peng2 you5"
+              ],
+              "spoken": "xue2 sheng1/shuo1/de5/geng4/duo1 , ben3 zhi4/shang4/shi4/bu5/shi4/yin1 wei4/peng2 you5 .",
+              "de": "Ob Studierende im Kern wegen der Freunde mehr sprechen."
+            },
+            {
+              "id": "h5-st14-q1b",
+              "zh": "丽娜的数据是从哪儿来的。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "数据|shu4 ju4",
+                "是|shi4",
+                "从|cong2",
+                "哪儿|na3 r5",
+                "来|lai2",
+                "的|de5"
+              ],
+              "spoken": "li4 na4/de5/shu4 ju4/shi4/cong2/na3 r5/lai2/de5 .",
+              "de": "Woher Lenas Daten kommen."
+            },
+            {
+              "id": "h5-st14-q1c",
+              "zh": "留学生为什么不喜欢北京。",
+              "words": [
+                "留学生|liu2 xue2 sheng1",
+                "为什么|wei4 shen2 me5",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "liu2 xue2 sheng1/wei4 shen2 me5/bu4/xi3 huan5/bei3 jing1 .",
+              "de": "Warum ausländische Studierende Peking nicht mögen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sah Lena in der letzten Reihe?",
+          "options": [
+            "Haoran, der ein Baozi hochhielt",
+            "Xinyi mit einem Blumenstrauß",
+            "Frau Gao, die schlief"
+          ],
+          "answer": 0,
+          "at": "h5-st14-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st14-10",
+          "gap": 6,
+          "wrong": [
+            "特征|te4 zheng1",
+            "程度|cheng2 du4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st14-09",
+          "at": "h5-st14-12",
+          "q": {
+            "id": "h5-st14-q2",
+            "zh": "丽娜怎么回答王教授？",
+            "words": [
+              "丽娜|li4 na4",
+              "怎么|zen3 me5",
+              "回答|hui2 da2",
+              "王|wang2",
+              "教授|jiao4 shou4"
+            ],
+            "spoken": "li4 na4/zen3 me5/hui2 da2/wang2/jiao4 shou4 ?",
+            "de": "Wie antwortete Lena Professor Wang?"
+          },
+          "options": [
+            {
+              "id": "h5-st14-q2a",
+              "zh": "她的数据还没有那么深入。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "数据|shu4 ju4",
+                "还|hai2",
+                "没有|mei2 you3",
+                "那么|na4 me5",
+                "深入|shen1 ru4"
+              ],
+              "spoken": "ta1/de5/shu4 ju4/hai2/mei2 you3/na4 me5/shen1 ru4 .",
+              "de": "Ihre Daten gehen noch nicht so tief."
+            },
+            {
+              "id": "h5-st14-q2b",
+              "zh": "原因只是朋友，没有别的。",
+              "words": [
+                "原因|yuan2 yin1",
+                "只是|zhi3 shi4",
+                "朋友|peng2 you5",
+                "没有|mei2 you3",
+                "别的|bie2 de5"
+              ],
+              "spoken": "yuan2 yin1/zhi3 shi4/peng2 you5 , mei2 you3/bie2 de5 .",
+              "de": "Der Grund sind nur die Freunde, sonst nichts."
+            },
+            {
+              "id": "h5-st14-q2c",
+              "zh": "她不想回答这个问题。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "回答|hui2 da2",
+                "这个|zhe4 ge5",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "ta1/bu4/xiang3/hui2 da2/zhe4 ge5/wen4 ti2 .",
+              "de": "Sie will die Frage nicht beantworten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Ansicht hat Professor Wang geändert?",
+          "options": [
+            "Auch Lehrer können von Studierenden lernen.",
+            "Studierende brauchen keine Lehrer.",
+            "Konfuzius hat sich geirrt."
+          ],
+          "answer": 0,
+          "at": "h5-st14-13"
+        },
+        {
+          "q": "Was fragte Professor Wang Lena nach der Sitzung?",
+          "options": [
+            "ob sie mit ihm weiter forschen will",
+            "ob sie bei ihm Chinesisch unterrichten will",
+            "ob sie Haoran kennt"
+          ],
+          "answer": 0,
+          "at": "h5-st14-14"
+        },
+        {
+          "q": "Was erzählt Frau Gao?",
+          "options": [
+            "Professor Wang hat ihr vor über zwanzig Jahren dieselbe Frage gestellt.",
+            "Sie hat nie bei Professor Wang studiert.",
+            "Sie hält Lenas Antwort für falsch."
+          ],
+          "answer": 0,
+          "at": "h5-st14-16"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st14-18",
+          "q": {
+            "id": "h5-st14-q3",
+            "zh": "王教授最后说了什么？",
+            "words": [
+              "王|wang2",
+              "教授|jiao4 shou4",
+              "最后|zui4 hou4",
+              "说|shuo1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wang2/jiao4 shou4/zui4 hou4/shuo1/le5/shen2 me5 ?",
+            "de": "Was sagte Professor Wang zum Schluss?"
+          },
+          "options": [
+            {
+              "id": "h5-st14-q3a",
+              "zh": "研究急不得，他可以等丽娜。",
+              "words": [
+                "研究|yan2 jiu1",
+                "急|ji2",
+                "不|bu4",
+                "得|de5",
+                "他|ta1",
+                "可以|ke3 yi3",
+                "等|deng3",
+                "丽娜|li4 na4"
+              ],
+              "spoken": "yan2 jiu1/ji2/bu4/de5 , ta1/ke2 yi2/deng3/li4 na4 .",
+              "de": "Forschung lässt sich nicht hetzen, er kann auf Lena warten."
+            },
+            {
+              "id": "h5-st14-q3b",
+              "zh": "丽娜明天就要开始研究。",
+              "words": [
+                "丽娜|li4 na4",
+                "明天|ming2 tian1",
+                "就|jiu4",
+                "要|yao4",
+                "开始|kai1 shi3",
+                "研究|yan2 jiu1"
+              ],
+              "spoken": "li4 na4/ming2 tian1/jiu4/yao4/kai1 shi3/yan2 jiu1 .",
+              "de": "Lena muss morgen mit der Forschung anfangen."
+            },
+            {
+              "id": "h5-st14-q3c",
+              "zh": "他不想再等了。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "再|zai4",
+                "等|deng3",
+                "了|le5"
+              ],
+              "spoken": "ta1/bu4/xiang3/zai4/deng3/le5 .",
+              "de": "Er will nicht mehr warten."
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -13484,6 +14236,572 @@
             "电池|dian4 chi2",
             "自动|zi4 dong4",
             "显示|xian3 shi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st40",
+      "title": "Einladung zur Tagung",
+      "scene": "Einen Tag nach dem Gespräch mit Frau Gao bekommt Lena eine Nachricht vom Tagungsbüro.",
+      "speakers": {},
+      "form": "nachricht",
+      "sender": {
+        "name": "汉语学习研究大会",
+        "de": "Tagung zum Chinesischlernen"
+      },
+      "lines": [
+        {
+          "id": "h5-st40-01",
+          "zh": "丽娜同学，你好！",
+          "words": [
+            "丽娜|li4 na4",
+            "同学|tong2 xue2",
+            "你好|ni3 hao3"
+          ],
+          "spoken": "li4 na4/tong2 xue2 , ni2 hao3 !",
+          "de": "Liebe Lena, guten Tag!",
+          "lit": "Mitstudierende Lena, hallo!"
+        },
+        {
+          "id": "h5-st40-02",
+          "zh": "我们很高兴地邀请你出席今年的汉语学习研究大会，并在大会上介绍你的调查。",
+          "words": [
+            "我们|wo3 men5",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "地|de5",
+            "邀请|yao1 qing3",
+            "你|ni3",
+            "出席|chu1 xi2",
+            "今年|jin1 nian2",
+            "的|de5",
+            "汉语|han4 yu3",
+            "学习|xue2 xi2",
+            "研究|yan2 jiu1",
+            "大会|da4 hui4",
+            "并|bing4",
+            "在|zai4",
+            "大会|da4 hui4",
+            "上|shang4",
+            "介绍|jie4 shao4",
+            "你|ni3",
+            "的|de5",
+            "调查|diao4 cha2"
+          ],
+          "spoken": "wo3 men5/hen3/gao1 xing4/de5/yao1 qing2/ni3/chu1 xi2/jin1 nian2/de5/han4 yu3/xue2 xi2/yan2 jiu1/da4 hui4 , bing4/zai4/da4 hui4/shang4/jie4 shao4/ni3/de5/diao4 cha2 .",
+          "de": "Wir laden dich herzlich ein, an der diesjährigen Tagung zum Chinesischlernen teilzunehmen und dort deine Umfrage vorzustellen.",
+          "lit": "Wir laden dich sehr froh ein, an der diesjährigen Konferenz zur Chinesischlern-Forschung teilzunehmen und auf der Konferenz deine Untersuchung vorzustellen."
+        },
+        {
+          "id": "h5-st40-03",
+          "zh": "大会六月十二日和十三日在北京召开，地点是我们学校的大厅。",
+          "words": [
+            "大会|da4 hui4",
+            "六|liu4",
+            "月|yue4",
+            "十|shi2",
+            "二|er4",
+            "日|ri4",
+            "和|he2",
+            "十|shi2",
+            "三|san1",
+            "日|ri4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "召开|zhao4 kai1",
+            "地点|di4 dian3",
+            "是|shi4",
+            "我们|wo3 men5",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "大厅|da4 ting1"
+          ],
+          "spoken": "da4 hui4/liu4/yue4/shi2/er4/ri4/he2/shi2/san1/ri4/zai4/bei3 jing1/zhao4 kai1 , di4 dian3/shi4/wo3 men5/xue2 xiao4/de5/da4 ting1 .",
+          "de": "Die Tagung findet am 12. und 13. Juni in Peking statt, und zwar in der großen Halle unserer Uni.",
+          "lit": "Die Konferenz wird am 12. und 13. Juni in Peking abgehalten, der Ort ist die große Halle unserer Schule."
+        },
+        {
+          "id": "h5-st40-04",
+          "para": true,
+          "zh": "这次大会主要讨论一个问题：留学生怎样才能学好汉语？",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "大会|da4 hui4",
+            "主要|zhu3 yao4",
+            "讨论|tao3 lun4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "留学生|liu2 xue2 sheng1",
+            "怎样|zen3 yang4",
+            "才|cai2",
+            "能|neng2",
+            "学|xue2",
+            "好|hao3",
+            "汉语|han4 yu3"
+          ],
+          "spoken": "zhe4/ci4/da4 hui4/zhu3 yao4/tao3 lun4/yi2/ge5/wen4 ti2 : liu2 xue2 sheng1/zen3 yang4/cai2/neng2/xue2/hao3/han4 yu3 ?",
+          "de": "Die Tagung beschäftigt sich vor allem mit einer Frage: Wie können ausländische Studierende gut Chinesisch lernen?",
+          "lit": "Diese Konferenz diskutiert hauptsächlich eine Frage: Wie können Auslandsstudierende erst gut Chinesisch lernen?"
+        },
+        {
+          "id": "h5-st40-05",
+          "zh": "出席大会的有来自十几个国家的两百多位学者和专家，大会主席是王教授。",
+          "words": [
+            "出席|chu1 xi2",
+            "大会|da4 hui4",
+            "的|de5",
+            "有|you3",
+            "来自|lai2 zi4",
+            "十|shi2",
+            "几|ji3",
+            "个|ge4",
+            "国家|guo2 jia1",
+            "的|de5",
+            "两|liang3",
+            "百|bai3",
+            "多|duo1",
+            "位|wei4",
+            "学者|xue2 zhe3",
+            "和|he2",
+            "专家|zhuan1 jia1",
+            "大会|da4 hui4",
+            "主席|zhu3 xi2",
+            "是|shi4",
+            "王|wang2",
+            "教授|jiao4 shou4"
+          ],
+          "spoken": "chu1 xi2/da4 hui4/de5/you3/lai2 zi4/shi2/ji3/ge5/guo2 jia1/de5/liang2/bai3/duo1/wei4/xue2 zhe3/he2/zhuan1 jia1 , da4 hui4/zhu3 xi2/shi4/wang2/jiao4 shou4 .",
+          "de": "Teilnehmen werden über zweihundert Wissenschaftler und Experten aus gut zehn Ländern; Vorsitzender ist Professor Wang.",
+          "lit": "Die an der Konferenz teilnehmen, sind über zweihundert Gelehrte und Experten aus über zehn Ländern, der Vorsitzende der Konferenz ist Professor Wang."
+        },
+        {
+          "id": "h5-st40-06",
+          "zh": "我们也很想听听学生自己的想法，所以今年大会第一次请了学生来讲。",
+          "words": [
+            "我们|wo3 men5",
+            "也|ye3",
+            "很|hen3",
+            "想|xiang3",
+            "听听|ting1 ting5",
+            "学生|xue2 sheng1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "想法|xiang3 fa3",
+            "所以|suo3 yi3",
+            "今年|jin1 nian2",
+            "大会|da4 hui4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "请|qing3",
+            "了|le5",
+            "学生|xue2 sheng1",
+            "来|lai2",
+            "讲|jiang3"
+          ],
+          "spoken": "wo3 men5/ye2/hen2/xiang3/ting1 ting5/xue2 sheng1/zi4 ji3/de5/xiang2 fa3 , suo2 yi3/jin1 nian2/da4 hui4/di4/yi1/ci4/qing3/le5/xue2 sheng1/lai2/jiang3 .",
+          "de": "Wir möchten auch hören, was Studierende selbst denken, darum lädt die Tagung dieses Jahr zum ersten Mal Studierende als Vortragende ein.",
+          "lit": "Wir wollen auch sehr gern die eigenen Gedanken von Studierenden hören, deshalb hat die Konferenz dieses Jahr zum ersten Mal Studierende zum Sprechen eingeladen."
+        },
+        {
+          "id": "h5-st40-07",
+          "para": true,
+          "zh": "你的时间是十二日下午三点：先讲十五分钟，然后回答五分钟问题。",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "时间|shi2 jian1",
+            "是|shi4",
+            "十|shi2",
+            "二|er4",
+            "日|ri4",
+            "下午|xia4 wu3",
+            "三|san1",
+            "点|dian3",
+            "先|xian1",
+            "讲|jiang3",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "然后|ran2 hou4",
+            "回答|hui2 da2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "ni3/de5/shi2 jian1/shi4/shi2/er4/ri4/xia4 wu3/san1/dian3 : xian1/jiang3/shi2/wu3/fen1 zhong1 , ran2 hou4/hui2 da2/wu3/fen1 zhong1/wen4 ti2 .",
+          "de": "Deine Zeit ist am 12. um drei Uhr nachmittags: erst fünfzehn Minuten Vortrag, dann fünf Minuten Fragen.",
+          "lit": "Deine Zeit ist am 12. um drei Uhr nachmittags: zuerst fünfzehn Minuten sprechen, dann fünf Minuten Fragen beantworten."
+        },
+        {
+          "id": "h5-st40-08",
+          "zh": "请在六月六日以前，用三百字以内介绍一下你要讲的主要内容，发给我们。",
+          "words": [
+            "请|qing3",
+            "在|zai4",
+            "六|liu4",
+            "月|yue4",
+            "六|liu4",
+            "日|ri4",
+            "以前|yi3 qian2",
+            "用|yong4",
+            "三|san1",
+            "百|bai3",
+            "字|zi4",
+            "以内|yi3 nei4",
+            "介绍|jie4 shao4",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "要|yao4",
+            "讲|jiang3",
+            "的|de5",
+            "主要|zhu3 yao4",
+            "内容|nei4 rong2",
+            "发|fa1",
+            "给|gei3",
+            "我们|wo3 men5"
+          ],
+          "spoken": "qing3/zai4/liu4/yue4/liu4/ri4/yi3 qian2 , yong4/san1/bai3/zi4/yi3 nei4/jie4 shao4/yi2 xia4/ni3/yao4/jiang3/de5/zhu3 yao4/nei4 rong2 , fa1/gei2/wo3 men5 .",
+          "de": "Bitte schick uns bis zum 6. Juni eine kurze Beschreibung deines Vortrags mit höchstens dreihundert Zeichen.",
+          "lit": "Bitte stelle vor dem 6. Juni mit höchstens dreihundert Zeichen kurz die Hauptinhalte vor, über die du sprechen willst, und schick sie uns."
+        },
+        {
+          "id": "h5-st40-09",
+          "zh": "如果你需要用电脑，也请提前告诉我们。",
+          "words": [
+            "如果|ru2 guo3",
+            "你|ni3",
+            "需要|xu1 yao4",
+            "用|yong4",
+            "电脑|dian4 nao3",
+            "也|ye3",
+            "请|qing3",
+            "提前|ti2 qian2",
+            "告诉|gao4 su5",
+            "我们|wo3 men5"
+          ],
+          "spoken": "ru2 guo2/ni3/xu1 yao4/yong4/dian4 nao3 , ye2/qing3/ti2 qian2/gao4 su5/wo3 men5 .",
+          "de": "Wenn du einen Computer brauchst, sag uns bitte auch vorher Bescheid.",
+          "lit": "Wenn du einen Computer benutzen musst, sag es uns bitte auch vorher."
+        },
+        {
+          "id": "h5-st40-10",
+          "para": true,
+          "zh": "两天的午饭都在学校食堂，由大会请客。",
+          "words": [
+            "两|liang3",
+            "天|tian1",
+            "的|de5",
+            "午饭|wu3 fan4",
+            "都|dou1",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "食堂|shi2 tang2",
+            "由|you2",
+            "大会|da4 hui4",
+            "请客|qing3 ke4"
+          ],
+          "spoken": "liang3/tian1/de5/wu3 fan4/dou1/zai4/xue2 xiao4/shi2 tang2 , you2/da4 hui4/qing3 ke4 .",
+          "de": "Das Mittagessen an beiden Tagen gibt es in der Mensa der Uni, die Tagung lädt ein.",
+          "lit": "Das Mittagessen der zwei Tage ist in der Schulmensa, die Konferenz lädt ein."
+        },
+        {
+          "id": "h5-st40-11",
+          "zh": "有问题的话，请给我们发消息。",
+          "words": [
+            "有|you3",
+            "问题|wen4 ti2",
+            "的话|de5 hua4",
+            "请|qing3",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "消息|xiao1 xi5"
+          ],
+          "spoken": "you3/wen4 ti2/de5 hua4 , qing2/gei2/wo3 men5/fa1/xiao1 xi5 .",
+          "de": "Wenn du Fragen hast, schreib uns einfach eine Nachricht.",
+          "lit": "Wenn es Fragen gibt, schick uns bitte eine Nachricht."
+        },
+        {
+          "id": "h5-st40-12",
+          "zh": "希望六月十二日在大会上见到你！",
+          "words": [
+            "希望|xi1 wang4",
+            "六|liu4",
+            "月|yue4",
+            "十|shi2",
+            "二|er4",
+            "日|ri4",
+            "在|zai4",
+            "大会|da4 hui4",
+            "上|shang4",
+            "见|jian4",
+            "到|dao4",
+            "你|ni3"
+          ],
+          "spoken": "xi1 wang4/liu4/yue4/shi2/er4/ri4/zai4/da4 hui4/shang4/jian4/dao4/ni3 !",
+          "de": "Wir freuen uns, dich am 12. Juni auf der Tagung zu sehen!",
+          "lit": "Wir hoffen, dich am 12. Juni auf der Konferenz zu sehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wozu wird Lena eingeladen?",
+          "options": [
+            "an der Tagung teilzunehmen und ihre Umfrage vorzustellen",
+            "die Tagung zu leiten",
+            "Professor Wang ein Interview zu geben"
+          ],
+          "answer": 0,
+          "at": "h5-st40-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st40-03",
+          "q": {
+            "id": "h5-st40-q1",
+            "zh": "大会在哪儿召开？",
+            "words": [
+              "大会|da4 hui4",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "召开|zhao4 kai1"
+            ],
+            "spoken": "da4 hui4/zai4/na3 r5/zhao4 kai1 ?",
+            "de": "Wo findet die Tagung statt?"
+          },
+          "options": [
+            {
+              "id": "h5-st40-q1a",
+              "zh": "在学校的大厅。",
+              "words": [
+                "在|zai4",
+                "学校|xue2 xiao4",
+                "的|de5",
+                "大厅|da4 ting1"
+              ],
+              "spoken": "zai4/xue2 xiao4/de5/da4 ting1 .",
+              "de": "In der großen Halle der Uni."
+            },
+            {
+              "id": "h5-st40-q1b",
+              "zh": "在王教授的办公室。",
+              "words": [
+                "在|zai4",
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "的|de5",
+                "办公室|ban4 gong1 shi4"
+              ],
+              "spoken": "zai4/wang2/jiao4 shou4/de5/ban4 gong1 shi4 .",
+              "de": "Im Büro von Professor Wang."
+            },
+            {
+              "id": "h5-st40-q1c",
+              "zh": "在学校的食堂。",
+              "words": [
+                "在|zai4",
+                "学校|xue2 xiao4",
+                "的|de5",
+                "食堂|shi2 tang2"
+              ],
+              "spoken": "zai4/xue2 xiao4/de5/shi2 tang2 .",
+              "de": "In der Mensa der Uni."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Mit welcher Frage beschäftigt sich die Tagung vor allem?",
+          "options": [
+            "wie ausländische Studierende gut Chinesisch lernen",
+            "wie man in Peking eine Wohnung findet",
+            "wie Lehrer ihre Bücher schreiben"
+          ],
+          "answer": 0,
+          "at": "h5-st40-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st40-05",
+          "gap": 0,
+          "wrong": [
+            "召开|zhao4 kai1",
+            "代表|dai4 biao3"
+          ]
+        },
+        {
+          "q": "Warum lädt die Tagung dieses Jahr zum ersten Mal Studierende als Vortragende ein?",
+          "options": [
+            "Sie möchte hören, was Studierende selbst denken.",
+            "Es sind zu wenige Experten gekommen.",
+            "Die Studierenden sollen das Essen bezahlen."
+          ],
+          "answer": 0,
+          "at": "h5-st40-06"
+        },
+        {
+          "q": "Wie lange soll Lena sprechen, bevor Fragen kommen?",
+          "options": [
+            "fünfzehn Minuten",
+            "fünf Minuten",
+            "eine halbe Stunde"
+          ],
+          "answer": 0,
+          "at": "h5-st40-07"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st40-07",
+          "at": "h5-st40-09",
+          "q": {
+            "id": "h5-st40-q2",
+            "zh": "关于丽娜要讲的内容，下面哪个说法对？",
+            "words": [
+              "关于|guan1 yu2",
+              "丽娜|li4 na4",
+              "要|yao4",
+              "讲|jiang3",
+              "的|de5",
+              "内容|nei4 rong2",
+              "下面|xia4 mian4",
+              "哪个|na3 ge5",
+              "说法|shuo1 fa3",
+              "对|dui4"
+            ],
+            "spoken": "guan1 yu2/li4 na4/yao4/jiang3/de5/nei4 rong2 , xia4 mian5/na3 ge5/shuo1 fa3/dui4 ?",
+            "de": "Was stimmt über Lenas Vortrag?"
+          },
+          "options": [
+            {
+              "id": "h5-st40-q2a",
+              "zh": "她要先用三百字以内介绍一下。",
+              "words": [
+                "她|ta1",
+                "要|yao4",
+                "先|xian1",
+                "用|yong4",
+                "三|san1",
+                "百|bai3",
+                "字|zi4",
+                "以内|yi3 nei4",
+                "介绍|jie4 shao4",
+                "一下|yi2 xia4"
+              ],
+              "spoken": "ta1/yao4/xian1/yong4/san1/bai3/zi4/yi3 nei4/jie4 shao4/yi2 xia4 .",
+              "de": "Sie soll vorher eine kurze Beschreibung mit höchstens dreihundert Zeichen schicken."
+            },
+            {
+              "id": "h5-st40-q2b",
+              "zh": "她要讲一个小时。",
+              "words": [
+                "她|ta1",
+                "要|yao4",
+                "讲|jiang3",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "ta1/yao4/jiang3/yi2/ge5/xiao3 shi2 .",
+              "de": "Sie soll eine Stunde sprechen."
+            },
+            {
+              "id": "h5-st40-q2c",
+              "zh": "她不用回答问题。",
+              "words": [
+                "她|ta1",
+                "不用|bu2 yong4",
+                "回答|hui2 da2",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "ta1/bu2 yong4/hui2 da2/wen4 ti2 .",
+              "de": "Sie muss keine Fragen beantworten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll Lena vorher sagen?",
+          "options": [
+            "ob sie einen Computer braucht",
+            "ob sie ein Zimmer im Hotel braucht",
+            "wann sie mit dem Taxi kommt"
+          ],
+          "answer": 0,
+          "at": "h5-st40-09"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st40-10",
+          "q": {
+            "id": "h5-st40-q3",
+            "zh": "两天的午饭在哪儿吃？",
+            "words": [
+              "两|liang3",
+              "天|tian1",
+              "的|de5",
+              "午饭|wu3 fan4",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "吃|chi1"
+            ],
+            "spoken": "liang3/tian1/de5/wu3 fan4/zai4/na3 r5/chi1 ?",
+            "de": "Wo isst man an den beiden Tagen zu Mittag?"
+          },
+          "options": [
+            {
+              "id": "h5-st40-q3a",
+              "zh": "在学校食堂。",
+              "words": [
+                "在|zai4",
+                "学校|xue2 xiao4",
+                "食堂|shi2 tang2"
+              ],
+              "spoken": "zai4/xue2 xiao4/shi2 tang2 .",
+              "de": "In der Mensa der Uni."
+            },
+            {
+              "id": "h5-st40-q3b",
+              "zh": "在王教授家。",
+              "words": [
+                "在|zai4",
+                "王|wang2",
+                "教授|jiao4 shou4",
+                "家|jia1"
+              ],
+              "spoken": "zai4/wang2/jiao4 shou4/jia1 .",
+              "de": "Bei Professor Wang zu Hause."
+            },
+            {
+              "id": "h5-st40-q3c",
+              "zh": "午饭要自己花钱。",
+              "words": [
+                "午饭|wu3 fan4",
+                "要|yao4",
+                "自己|zi4 ji3",
+                "花|hua1",
+                "钱|qian2"
+              ],
+              "spoken": "wu3 fan4/yao4/zi4 ji3/hua1/qian2 .",
+              "de": "Das Mittagessen muss man selbst bezahlen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "出席|chu1 xi2",
+            "召开|zhao4 kai1",
+            "主席|zhu3 xi2",
+            "专家|zhuan1 jia1"
           ]
         }
       ],

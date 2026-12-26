@@ -1711,6 +1711,139 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g390",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 357",
+      "title": "Sowie: 以及",
+      "summary": "以及 (yǐjí) heißt „sowie, und auch“. Es verbindet Wörter und Wortgruppen, vor allem in geschriebener und förmlicher Sprache, und steht vor dem letzten Glied einer Aufzählung: 丽娜会讲调查的范围、数据以及结论。 Lena spricht über den Umfang der Umfrage, die Daten sowie die Ergebnisse.",
+      "explain": [
+        "Anders als 和 (hé) verbindet 以及 oft Glieder, die nicht ganz gleich sind: Was dahinter kommt, ist häufig ein Zusatz oder etwas anderer Art. 学者、专家以及很多研究生 „Wissenschaftler, Experten und dazu viele Studierende“.",
+        "Ganze Sätze verbindet 以及 nicht. Dafür nimmt man 而且 (érqiě) oder 并且 (bìngqiě): 报告太长，而且概念太多 (bàogào tài cháng érqiě gàiniàn tài duō) „Der Text ist zu lang, und außerdem hat er zu viele Begriffe“.",
+        "In geschriebener Sprache heißt auch 同 (tóng) „und, mit“, so wie 和 und 跟: 你同新同事一起去吧 (nǐ tóng xīn tóngshì yìqǐ qù ba) „Geh zusammen mit dem neuen Kollegen“."
+      ],
+      "patterns": [
+        {
+          "form": "A、B 以及 C",
+          "de": "A, B sowie C"
+        },
+        {
+          "form": "A 同 B（一起）…",
+          "de": "A und B, A mit B (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h5-l66-s25",
+        "h5-l66-s26",
+        "h5-l66-s27"
+      ],
+      "pitfalls": [
+        "Nicht: 我很累，以及很饿 (wǒ hěn lèi, yǐjí hěn è). Zwei Aussagen verbindet man mit 而且: 我很累，而且很饿。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g391",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 384",
+      "title": "Richtung als Zustand: 安静下来, 说下去",
+      "summary": "Richtungswörter hinter einem Verb oder Adjektiv beschreiben auch, wie sich ein Zustand ändert. 下来 (xiàlai) heißt dann: Etwas kommt zur Ruhe oder hört auf. 下去 (xiàqu) heißt: Etwas läuft weiter. 丽娜慢慢冷静下来了。 Lena beruhigt sich langsam. 别停，说下去！ Hör nicht auf, sprich weiter!",
+      "explain": [
+        "下来 steht oft nach Adjektiven wie 安静 (ānjìng) „still“, 冷静 (lěngjìng) „ruhig“ oder 慢 (màn) „langsam“: aus Lärm und Eile wird Ruhe. Nach 停 (tíng) heißt es „anhalten“: 她突然停了下来 „sie hält plötzlich inne“.",
+        "下去 steht nach Verben: Man macht weiter, was schon läuft. 讲下去 „weiterreden“, 坚持下去 „durchhalten“. Verneint steht 不 in der Mitte: 我讲不下去了 „ich kann nicht weiterreden“.",
+        "起来 (qǐlai) heißt in diesem Sinn: Etwas fängt an und dauert an. 大家笑了起来 „alle fangen an zu lachen“, 她紧张起来 „sie wird nervös“."
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv / 停 + 下来 (xiàlai)",
+          "de": "zur Ruhe kommen, aufhören"
+        },
+        {
+          "form": "Verb + 下去 (xiàqu)",
+          "de": "weitermachen"
+        },
+        {
+          "form": "Verb / Adjektiv + 起来 (qǐlai)",
+          "de": "anfangen und andauern"
+        }
+      ],
+      "examples": [
+        "h5-l67-s25",
+        "h5-l67-s26",
+        "h5-l67-s28"
+      ],
+      "pitfalls": [
+        "安静下来 (ānjìng xiàlai) sagt, dass jemand ruhig wird; 很安静 (hěn ānjìng) sagt nur, dass er ruhig ist."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g392",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 358",
+      "title": "Dadurch: 从而",
+      "summary": "从而 (cóng'ér) heißt „dadurch, und so“. Es leitet den zweiten Teil eines Satzes ein und nennt, was durch den ersten Teil erreicht wird. Es klingt geschrieben und förmlich. 丽娜删了很多概念，从而让演讲简单了很多。 Lena hat viele Fachbegriffe gestrichen und den Vortrag dadurch viel einfacher gemacht.",
+      "explain": [
+        "Vor 从而 steht ein Komma, danach meist gleich ein Verb, denn wer handelt, ist derselbe wie im ersten Teil: 王教授改变了上课的方法，从而让学生多说了很多 „Professor Wang hat seine Unterrichtsmethode geändert und so erreicht, dass die Studierenden viel mehr sprechen“.",
+        "所以 (suǒyǐ) nennt einfach die Folge eines Grundes. 从而 betont, dass man das Ergebnis durch das Tun im ersten Teil erreicht. Im Gespräch sagt man dafür oft 这样 (zhèyàng) …",
+        "Ähnlich geschrieben ist 由此 (yóucǐ) „daraus, von hier aus“: 由此可以看出 (yóucǐ kěyǐ kànchū) … „daraus sieht man …“."
+      ],
+      "patterns": [
+        {
+          "form": "…，从而 + Verb …",
+          "de": "…, und dadurch …"
+        },
+        {
+          "form": "由此 (yóucǐ) + Verb …",
+          "de": "daraus, von hier aus …"
+        }
+      ],
+      "examples": [
+        "h5-l68-s23",
+        "h5-l68-s24",
+        "h5-l68-s25"
+      ],
+      "pitfalls": [
+        "从而 braucht immer den ersten Teil davor: Ohne die Handlung, durch die etwas erreicht wird, steht es nicht."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g393",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Konfuzius und das Lernen",
+      "summary": "Konfuzius, auf Chinesisch 孔子 (Kǒngzǐ), lebte vor etwa zweieinhalbtausend Jahren und gilt in China als der große Lehrer. Seine Gespräche mit Schülern sind im 论语 (Lúnyǔ) gesammelt, den „Gesprächen“; viele Sätze daraus lernen Kinder bis heute auswendig.",
+      "explain": [
+        "Das Buch beginnt mit dem Lernen: 学而时习之 (xué ér shí xí zhī) „Lernen und es immer wieder üben“, ist das nicht eine Freude?",
+        "Über das Wissen sagt Konfuzius: 知之为知之，不知为不知，是知也 (zhī zhī wéi zhī zhī bù zhī wéi bù zhī shì zhī yě) „Was man weiß, als Wissen gelten lassen, was man nicht weiß, als Nichtwissen: Das ist Wissen.“ Wer offen sagt, was er nicht weiß, zeigt also gerade, dass er etwas versteht. Lernen kann man auch von jedem anderen: 三人行，必有我师焉 (sān rén xíng bì yǒu wǒ shī yān) „Gehen drei zusammen, ist bestimmt einer darunter, von dem ich lernen kann.“",
+        "Später lernte man in Akademien, 书院 (shūyuàn), oft am Fuß eines Berges. Eine der bekanntesten ist die Yuelu-Akademie in Changsha, 岳麓书院 (Yuèlù Shūyuàn), am Yuelu-Berg; heute gehört sie zur Hunan-Universität."
+      ],
+      "patterns": [
+        {
+          "form": "孔子说 (Kǒngzǐ shuō) …",
+          "de": "Konfuzius sagt …"
+        },
+        {
+          "form": "正如孔子说的 (zhèngrú Kǒngzǐ shuō de) …",
+          "de": "wie schon Konfuzius sagte …"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

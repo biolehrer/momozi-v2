@@ -606,6 +606,34 @@
         "考试|kao3 shi4",
         "有用|you3 yong4"
       ]
+    },
+    "大会|da4 hui4": {
+      "wrong": [
+        "大家|da4 jia1",
+        "大学|da4 xue2",
+        "机会|ji1 hui4"
+      ]
+    },
+    "学者|xue2 zhe3": {
+      "wrong": [
+        "学生|xue2 sheng1",
+        "作者|zuo4 zhe3",
+        "学习|xue2 xi2"
+      ]
+    },
+    "专家|zhuan1 jia1": {
+      "wrong": [
+        "专业|zhuan1 ye4",
+        "作家|zuo4 jia1",
+        "大家|da4 jia1"
+      ]
+    },
+    "深入|shen1 ru4": {
+      "wrong": [
+        "收入|shou1 ru4",
+        "进入|jin4 ru4",
+        "加入|jia1 ru4"
+      ]
     }
   }
 }
