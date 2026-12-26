@@ -28338,7 +28338,7 @@
         {
           "id": "h5-cv28-02",
           "who": "haoran",
-          "zh": "好，开始吧。回答问题我最快了。",
+          "zh": "好，开始吧。回答问题我最快了，上学的时候老师都这么说。",
           "words": [
             "好|hao3",
             "开始|kai1 shi3",
@@ -28348,11 +28348,18 @@
             "我|wo3",
             "最|zui4",
             "快|kuai4",
-            "了|le5"
+            "了|le5",
+            "上学|shang4 xue2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "老师|lao3 shi1",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "说|shuo1"
           ],
-          "spoken": "hao3 , kai1 shi3/ba5 . hui2 da2/wen4 ti2/wo3/zui4/kuai4/le5 .",
-          "de": "Gut, fang an. Im Antworten bin ich der Schnellste.",
-          "lit": "Gut, fang an. Fragen beantworten bin ich am schnellsten."
+          "spoken": "hao3 , kai1 shi3/ba5 . hui2 da2/wen4 ti2/wo3/zui4/kuai4/le5 , shang4 xue2/de5/shi2 hou5/lao3 shi1/dou1/zhe4 me5/shuo1 .",
+          "de": "Gut, fang an. Im Antworten bin ich der Schnellste, das haben schon in der Schule alle Lehrer gesagt.",
+          "lit": "Gut, fang an. Fragen beantworten bin ich am schnellsten, als ich zur Schule ging, haben die Lehrer alle so gesagt."
         },
         {
           "id": "h5-cv28-03",
@@ -28506,7 +28513,7 @@
         {
           "id": "h5-cv28-06",
           "who": "haoran",
-          "zh": "少了，少多了。我现在特别会省钱。",
+          "zh": "少了，少多了。我现在特别会省钱，连奶茶都少喝了。",
           "words": [
             "少|shao3",
             "了|le5",
@@ -28518,11 +28525,17 @@
             "特别|te4 bie2",
             "会|hui4",
             "省|sheng3",
-            "钱|qian2"
+            "钱|qian2",
+            "连|lian2",
+            "奶茶|nai3 cha2",
+            "都|dou1",
+            "少|shao3",
+            "喝|he1",
+            "了|le5"
           ],
-          "spoken": "shao3/le5 , shao3/duo1/le5 . wo3/xian4 zai4/te4 bie2/hui4/sheng3/qian2 .",
-          "de": "Weniger, viel weniger. Ich kann jetzt besonders gut sparen.",
-          "lit": "Weniger geworden, viel weniger. Ich kann jetzt besonders gut Geld sparen."
+          "spoken": "shao3/le5 , shao3/duo1/le5 . wo3/xian4 zai4/te4 bie2/hui4/sheng3/qian2 , lian2/nai3 cha2/dou1/shao3/he1/le5 .",
+          "de": "Weniger, viel weniger. Ich kann jetzt besonders gut sparen, sogar Milchtee trinke ich weniger.",
+          "lit": "Weniger geworden, viel weniger. Ich kann jetzt besonders gut Geld sparen, sogar Milchtee trinke ich weniger."
         },
         {
           "id": "h5-cv28-07",
@@ -28547,7 +28560,7 @@
         {
           "id": "h5-cv28-08",
           "who": "haoran",
-          "zh": "当然是真的。去年我在公司上班，天天跟同事出去吃饭。",
+          "zh": "当然是真的。去年我在公司上班，天天跟同事出去吃饭，一顿饭就要一百多块。",
           "words": [
             "当然|dang1 ran2",
             "是|shi4",
@@ -28564,11 +28577,20 @@
             "同事|tong2 shi4",
             "出去|chu1 qu4",
             "吃|chi1",
-            "饭|fan4"
+            "饭|fan4",
+            "一|yi1",
+            "顿|dun4",
+            "饭|fan4",
+            "就|jiu4",
+            "要|yao4",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "块|kuai4"
           ],
-          "spoken": "dang1 ran2/shi4/zhen1/de5 . qu4 nian2/wo3/zai4/gong1 si1/shang4 ban1 , tian1/tian1/gen1/tong2 shi4/chu1 qu5/chi1/fan4 .",
-          "de": "Natürlich. Letztes Jahr war ich in der Firma und bin jeden Tag mit Kollegen essen gegangen.",
-          "lit": "Natürlich ist es wahr. Letztes Jahr habe ich in der Firma gearbeitet, jeden Tag bin ich mit Kollegen essen gegangen."
+          "spoken": "dang1 ran2/shi4/zhen1/de5 . qu4 nian2/wo3/zai4/gong1 si1/shang4 ban1 , tian1/tian1/gen1/tong2 shi4/chu1 qu5/chi1/fan4 , yi2/dun4/fan4/jiu4/yao4/yi4/bai3/duo1/kuai4 .",
+          "de": "Natürlich. Letztes Jahr war ich in der Firma und bin jeden Tag mit Kollegen essen gegangen, ein Essen kostete gleich über hundert Yuan.",
+          "lit": "Natürlich ist es wahr. Letztes Jahr habe ich in der Firma gearbeitet, jeden Tag bin ich mit Kollegen essen gegangen, eine Mahlzeit kostete schon über hundert Kuai."
         },
         {
           "id": "h5-cv28-09",
@@ -28692,7 +28714,7 @@
         {
           "id": "h5-cv28-12",
           "who": "haoran",
-          "zh": "奶茶是工作需要！鞋是因为旧的坏了。",
+          "zh": "奶茶是工作需要！鞋是因为旧的坏了，我已经穿了两年。",
           "words": [
             "奶茶|nai3 cha2",
             "是|shi4",
@@ -28704,11 +28726,17 @@
             "旧|jiu4",
             "的|de5",
             "坏|huai4",
-            "了|le5"
+            "了|le5",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "穿|chuan1",
+            "了|le5",
+            "两|liang3",
+            "年|nian2"
           ],
-          "spoken": "nai3 cha2/shi4/gong1 zuo4/xu1 yao4 ! xie2/shi4/yin1 wei4/jiu4/de5/huai4/le5 .",
-          "de": "Der Milchtee gehört zur Arbeit! Und die Schuhe, weil die alten kaputt waren.",
-          "lit": "Milchtee ist ein Bedürfnis der Arbeit! Die Schuhe, weil die alten kaputt waren."
+          "spoken": "nai3 cha2/shi4/gong1 zuo4/xu1 yao4 ! xie2/shi4/yin1 wei4/jiu4/de5/huai4/le5 , wo2/yi3 jing1/chuan1/le5/liang3/nian2 .",
+          "de": "Der Milchtee gehört zur Arbeit! Und die Schuhe, weil die alten kaputt waren, die hatte ich schon zwei Jahre.",
+          "lit": "Milchtee ist ein Bedürfnis der Arbeit! Die Schuhe, weil die alten kaputt waren, ich habe sie schon zwei Jahre getragen."
         },
         {
           "id": "h5-cv28-13",
@@ -28780,18 +28808,25 @@
         {
           "id": "h5-cv28-14",
           "who": "haoran",
-          "zh": "一两次吧，不多。",
+          "zh": "一两次吧，不多。我很少在网上买东西。",
           "words": [
             "一|yi1",
             "两|liang3",
             "次|ci4",
             "吧|ba5",
             "不|bu4",
-            "多|duo1"
+            "多|duo1",
+            "我|wo3",
+            "很|hen3",
+            "少|shao3",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "东西|dong1 xi5"
           ],
-          "spoken": "yi4/liang3/ci4/ba5 , bu4/duo1 .",
-          "de": "Ein-, zweimal, nicht oft.",
-          "lit": "Ein-, zweimal wohl, nicht viel."
+          "spoken": "yi4/liang3/ci4/ba5 , bu4/duo1 . wo2/hen2/shao3/zai4/wang3 shang5/mai3/dong1 xi5 .",
+          "de": "Ein-, zweimal, nicht oft. Ich kaufe selten im Netz ein.",
+          "lit": "Ein-, zweimal wohl, nicht viel. Ich kaufe sehr selten im Netz Sachen."
         },
         {
           "id": "h5-cv28-15",
@@ -29590,7 +29625,7 @@
         {
           "id": "h5-cv29-08",
           "who": "jj",
-          "zh": "自由？你的自由就是每天四点起床。",
+          "zh": "自由？你的自由就是每天四点起床，晚上十点还在店里。",
           "words": [
             "自由|zi4 you2",
             "你|ni3",
@@ -29601,11 +29636,18 @@
             "天|tian1",
             "四|si4",
             "点|dian3",
-            "起床|qi3 chuang2"
+            "起床|qi3 chuang2",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "还|hai2",
+            "在|zai4",
+            "店|dian4",
+            "里|li3"
           ],
-          "spoken": "zi4 you2 ? ni3/de5/zi4 you2/jiu4 shi4/mei3/tian1/si4/dian2/qi3 chuang2 .",
-          "de": "Freiheit? Deine Freiheit heißt, jeden Tag um vier aufzustehen.",
-          "lit": "Freiheit? Deine Freiheit ist eben jeden Tag um vier Uhr aufstehen."
+          "spoken": "zi4 you2 ? ni3/de5/zi4 you2/jiu4 shi4/mei3/tian1/si4/dian2/qi3 chuang2 , wan3 shang5/shi2/dian3/hai2/zai4/dian4/li5 .",
+          "de": "Freiheit? Deine Freiheit heißt, jeden Tag um vier aufzustehen und abends um zehn noch im Laden zu stehen.",
+          "lit": "Freiheit? Deine Freiheit ist eben jeden Tag um vier Uhr aufstehen, abends um zehn bist du noch im Laden."
         },
         {
           "id": "h5-cv29-09",
@@ -29698,17 +29740,30 @@
         {
           "id": "h5-cv29-11",
           "who": "jj",
-          "zh": "我……我也不知道。",
+          "zh": "我……我也不知道。每天做的事都差不多，有的时候我也觉得没意思。",
           "words": [
             "我|wo3",
             "我|wo3",
             "也|ye3",
             "不|bu4",
-            "知道|zhi1 dao4"
+            "知道|zhi1 dao4",
+            "每|mei3",
+            "天|tian1",
+            "做|zuo4",
+            "的|de5",
+            "事|shi4",
+            "都|dou1",
+            "差不多|cha4 bu5 duo1",
+            "有的|you3 de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "也|ye3",
+            "觉得|jue2 de5",
+            "没意思|mei2 yi4 si5"
           ],
-          "spoken": "wo2/wo2/ye3/bu4/zhi1 dao4 .",
-          "de": "Ich … ich weiß es selbst nicht.",
-          "lit": "Ich … ich weiß es auch nicht."
+          "spoken": "wo2/wo2/ye3/bu4/zhi1 dao4 . mei3/tian1/zuo4/de5/shi4/dou1/cha4 bu5 duo1 , you3 de5/shi2 hou5/wo2/ye3/jue2 de5/mei2 yi4 si5 .",
+          "de": "Ich … ich weiß es selbst nicht. Jeden Tag mache ich ungefähr dasselbe, manchmal finde ich es auch langweilig.",
+          "lit": "Ich … ich weiß es auch nicht. Die Sachen, die ich jeden Tag mache, sind fast gleich, manchmal finde ich es auch uninteressant."
         },
         {
           "id": "h5-cv29-12",
@@ -29989,7 +30044,7 @@
         {
           "id": "h5-cv29-19",
           "who": "jj",
-          "zh": "那你下个星期能不能来帮我看看地方？",
+          "zh": "那你下个星期能不能来帮我看看地方？我已经找到了两家，都在我们家附近。",
           "words": [
             "那|na4",
             "你|ni3",
@@ -30003,11 +30058,23 @@
             "帮|bang1",
             "我|wo3",
             "看看|kan4 kan5",
-            "地方|di4 fang5"
+            "地方|di4 fang5",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "两|liang3",
+            "家|jia1",
+            "都|dou1",
+            "在|zai4",
+            "我们|wo3 men5",
+            "家|jia1",
+            "附近|fu4 jin4"
           ],
-          "spoken": "na4/ni3/xia4/ge5/xing1 qi1/neng2/bu5/neng2/lai2/bang1/wo3/kan4 kan5/di4 fang5 ?",
-          "de": "Kannst du mir dann nächste Woche helfen, einen Laden anzusehen?",
-          "lit": "Dann kannst du nächste Woche kommen und mir helfen, Orte anzusehen?"
+          "spoken": "na4/ni3/xia4/ge5/xing1 qi1/neng2/bu5/neng2/lai2/bang1/wo3/kan4 kan5/di4 fang5 ? wo2/yi3 jing1/zhao3/dao4/le5/liang3/jia1 , dou1/zai4/wo3 men5/jia1/fu4 jin4 .",
+          "de": "Kannst du mir dann nächste Woche helfen, einen Laden anzusehen? Zwei habe ich schon gefunden, beide hier in der Nähe.",
+          "lit": "Dann kannst du nächste Woche kommen und mir helfen, Orte anzusehen? Ich habe schon zwei gefunden, beide sind in der Nähe unseres Hauses."
         },
         {
           "id": "h5-cv29-20",
@@ -30477,7 +30544,7 @@
         {
           "id": "h5-cv30-04",
           "who": "ayi",
-          "zh": "没关系，我们这儿戒指很多，你们随意挑选。",
+          "zh": "没关系，我们这儿戒指很多，你们随意挑选，慢慢看。",
           "words": [
             "没关系|mei2 guan1 xi5",
             "我们|wo3 men5",
@@ -30487,16 +30554,19 @@
             "多|duo1",
             "你们|ni3 men5",
             "随意|sui2 yi4",
-            "挑选|tiao1 xuan3"
+            "挑选|tiao1 xuan3",
+            "慢|man4",
+            "慢|man4",
+            "看|kan4"
           ],
-          "spoken": "mei2 guan1 xi5 , wo3 men5/zhe4 r5/jie4 zhi5/hen3/duo1 , ni3 men5/sui2 yi4/tiao1 xuan3 .",
-          "de": "Kein Problem, wir haben viele Ringe, suchen Sie ganz in Ruhe aus.",
-          "lit": "Macht nichts, bei uns gibt es viele Ringe, wählt ihr nach Belieben aus."
+          "spoken": "mei2 guan1 xi5 , wo3 men5/zhe4 r5/jie4 zhi5/hen3/duo1 , ni3 men5/sui2 yi4/tiao1 xuan3 , man4/man4/kan4 .",
+          "de": "Kein Problem, wir haben viele Ringe, suchen Sie ganz in Ruhe aus, lassen Sie sich Zeit.",
+          "lit": "Macht nichts, bei uns gibt es viele Ringe, wählt ihr nach Belieben aus, schaut langsam."
         },
         {
           "id": "h5-cv30-05",
           "who": "haoran",
-          "zh": "这么多，我都不知道看哪个好了。",
+          "zh": "这么多，我都不知道看哪个好了。每一个都很漂亮。",
           "words": [
             "这么|zhe4 me5",
             "多|duo1",
@@ -30507,11 +30577,17 @@
             "看|kan4",
             "哪个|na3 ge5",
             "好|hao3",
-            "了|le5"
+            "了|le5",
+            "每|mei3",
+            "一|yi1",
+            "个|ge4",
+            "都|dou1",
+            "很|hen3",
+            "漂亮|piao4 liang5"
           ],
-          "spoken": "zhe4 me5/duo1 , wo3/dou1/bu4/zhi1 dao4/kan4/na3 ge5/hao3/le5 .",
-          "de": "So viele, ich weiß gar nicht, welchen ich anschauen soll.",
-          "lit": "So viele, ich weiß schon nicht mehr, welchen anzusehen gut ist."
+          "spoken": "zhe4 me5/duo1 , wo3/dou1/bu4/zhi1 dao4/kan4/na3 ge5/hao3/le5 . mei3/yi2/ge5/dou1/hen3/piao4 liang5 .",
+          "de": "So viele, ich weiß gar nicht, welchen ich anschauen soll. Jeder ist schön.",
+          "lit": "So viele, ich weiß schon nicht mehr, welchen anzusehen gut ist. Jeder ist sehr schön."
         },
         {
           "id": "h5-cv30-06",
@@ -31000,7 +31076,7 @@
         {
           "id": "h5-cv30-20",
           "who": "ayi",
-          "zh": "没问题。红色的结代表两颗心永远在一起。",
+          "zh": "没问题。红色的结代表两颗心永远在一起，很多老人结婚的时候都这样做。",
           "words": [
             "没|mei2",
             "问题|wen4 ti2",
@@ -31013,11 +31089,20 @@
             "心|xin1",
             "永远|yong3 yuan3",
             "在|zai4",
-            "一起|yi4 qi3"
+            "一起|yi4 qi3",
+            "很|hen3",
+            "多|duo1",
+            "老人|lao3 ren2",
+            "结婚|jie2 hun1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "都|dou1",
+            "这样|zhe4 yang4",
+            "做|zuo4"
           ],
-          "spoken": "mei2/wen4 ti2 . hong2 se4/de5/jie2/dai4 biao2/liang3/ke1/xin1/yong2 yuan3/zai4/yi4 qi3 .",
-          "de": "Gern. Ein roter Knoten steht dafür, dass zwei Herzen für immer zusammengehören.",
-          "lit": "Kein Problem. Ein roter Knoten steht dafür, dass zwei Herzen für immer zusammen sind."
+          "spoken": "mei2/wen4 ti2 . hong2 se4/de5/jie2/dai4 biao2/liang3/ke1/xin1/yong2 yuan3/zai4/yi4 qi3 , hen3/duo1/lao3 ren2/jie2 hun1/de5/shi2 hou5/dou1/zhe4 yang4/zuo4 .",
+          "de": "Gern. Ein roter Knoten steht dafür, dass zwei Herzen für immer zusammengehören; früher haben das viele so gemacht, wenn sie geheiratet haben.",
+          "lit": "Kein Problem. Ein roter Knoten steht dafür, dass zwei Herzen für immer zusammen sind, viele alte Leute haben es so gemacht, als sie geheiratet haben."
         },
         {
           "id": "h5-cv30-21",
@@ -31083,7 +31168,7 @@
         {
           "id": "h5-cv30-22",
           "who": "haoran",
-          "zh": "放心，我把它藏在店里，谁也找不到。",
+          "zh": "放心，我把它藏在店里，谁也找不到，连我自己都快忘了放在哪儿了。",
           "words": [
             "放心|fang4 xin1",
             "我|wo3",
@@ -31097,11 +31182,22 @@
             "也|ye3",
             "找|zhao3",
             "不|bu4",
-            "到|dao4"
+            "到|dao4",
+            "连|lian2",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "都|dou1",
+            "快|kuai4",
+            "忘|wang4",
+            "了|le5",
+            "放|fang4",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "了|le5"
           ],
-          "spoken": "fang4 xin1 , wo2/ba3/ta1/cang2/zai4/dian4/li5 , shei2/ye2/zhao3/bu2/dao4 .",
-          "de": "Keine Sorge, ich verstecke ihn im Laden, da findet ihn niemand.",
-          "lit": "Sei beruhigt, ich verstecke ihn im Laden, niemand kann ihn finden."
+          "spoken": "fang4 xin1 , wo2/ba3/ta1/cang2/zai4/dian4/li5 , shei2/ye2/zhao3/bu2/dao4 , lian2/wo3/zi4 ji3/dou1/kuai4/wang4/le5/fang4/zai4/na3 r5/le5 .",
+          "de": "Keine Sorge, ich verstecke ihn im Laden, da findet ihn niemand, ich selbst vergesse ja fast, wo er liegt.",
+          "lit": "Sei beruhigt, ich verstecke ihn im Laden, niemand kann ihn finden, sogar ich selbst habe fast vergessen, wohin ich ihn gelegt habe."
         }
       ],
       "questions": [
@@ -31490,18 +31586,22 @@
         {
           "id": "h5-cv31-04",
           "who": "waipo",
-          "zh": "你猜猜，她是谁？",
+          "zh": "你猜猜，她是谁？她你也认识。",
           "words": [
             "你|ni3",
             "猜|cai1",
             "猜|cai1",
             "她|ta1",
             "是|shi4",
-            "谁|shei2"
+            "谁|shei2",
+            "她|ta1",
+            "你|ni3",
+            "也|ye3",
+            "认识|ren4 shi5"
           ],
-          "spoken": "ni3/cai1/cai1 , ta1/shi4/shei2 ?",
-          "de": "Rate mal, wer sie ist.",
-          "lit": "Rate einmal, wer ist sie?"
+          "spoken": "ni3/cai1/cai1 , ta1/shi4/shei2 ? ta1/ni2/ye3/ren4 shi5 .",
+          "de": "Rate mal, wer sie ist. Du kennst sie auch.",
+          "lit": "Rate einmal, wer ist sie? Sie kennst du auch."
         },
         {
           "id": "h5-cv31-05",
@@ -31670,7 +31770,7 @@
         {
           "id": "h5-cv31-09",
           "who": "mama",
-          "zh": "那天我从车上掉下来，牙也掉了一颗。",
+          "zh": "那天我从车上掉下来，牙也掉了一颗，哭了整整一个下午。",
           "words": [
             "那|na4",
             "天|tian1",
@@ -31685,11 +31785,17 @@
             "掉|diao4",
             "了|le5",
             "一|yi1",
-            "颗|ke1"
+            "颗|ke1",
+            "哭|ku1",
+            "了|le5",
+            "整整|zheng3 zheng3",
+            "一|yi1",
+            "个|ge4",
+            "下午|xia4 wu3"
           ],
-          "spoken": "na4/tian1/wo3/cong2/che1/shang5/diao4/xia4 lai5 , ya2/ye3/diao4/le5/yi4/ke1 .",
-          "de": "An dem Tag bin ich vom Rad gefallen und habe dabei einen Zahn verloren.",
-          "lit": "An jenem Tag bin ich vom Rad heruntergefallen, ein Zahn ist auch herausgefallen."
+          "spoken": "na4/tian1/wo3/cong2/che1/shang5/diao4/xia4 lai5 , ya2/ye3/diao4/le5/yi4/ke1 , ku1/le5/zheng2 zheng3/yi2/ge5/xia4 wu3 .",
+          "de": "An dem Tag bin ich vom Rad gefallen und habe dabei einen Zahn verloren; ich habe den ganzen Nachmittag geweint.",
+          "lit": "An jenem Tag bin ich vom Rad heruntergefallen, ein Zahn ist auch herausgefallen, ich habe einen ganzen Nachmittag geweint."
         },
         {
           "id": "h5-cv31-10",
@@ -31862,7 +31968,7 @@
         {
           "id": "h5-cv31-14",
           "who": "waipo",
-          "zh": "是一个相机。你外公最喜欢拍照，什么都要拍下来。",
+          "zh": "是一个相机。你外公最喜欢拍照，什么都要拍下来，连我做饭他都要拍。",
           "words": [
             "是|shi4",
             "一|yi1",
@@ -31877,11 +31983,18 @@
             "都|dou1",
             "要|yao4",
             "拍|pai1",
-            "下来|xia4 lai2"
+            "下来|xia4 lai2",
+            "连|lian2",
+            "我|wo3",
+            "做饭|zuo4 fan4",
+            "他|ta1",
+            "都|dou1",
+            "要|yao4",
+            "拍|pai1"
           ],
-          "spoken": "shi4/yi2/ge5/xiang4 ji1 . ni3/wai4 gong1/zui4/xi3 huan5/pai1 zhao4 , shen2 me5/dou1/yao4/pai1/xia4 lai5 .",
-          "de": "Eine Kamera. Dein Opa hat am liebsten fotografiert, alles wollte er festhalten.",
-          "lit": "Es ist eine Kamera. Dein Opa fotografierte am liebsten, alles wollte er abfotografieren."
+          "spoken": "shi4/yi2/ge5/xiang4 ji1 . ni3/wai4 gong1/zui4/xi3 huan5/pai1 zhao4 , shen2 me5/dou1/yao4/pai1/xia4 lai5 , lian2/wo3/zuo4 fan4/ta1/dou1/yao4/pai1 .",
+          "de": "Eine Kamera. Dein Opa hat am liebsten fotografiert, alles wollte er festhalten, sogar mich beim Kochen.",
+          "lit": "Es ist eine Kamera. Dein Opa fotografierte am liebsten, alles wollte er abfotografieren, sogar wenn ich gekocht habe, wollte er fotografieren."
         },
         {
           "id": "h5-cv31-15",
@@ -31971,7 +32084,7 @@
         {
           "id": "h5-cv31-17",
           "who": "waipo",
-          "zh": "好啊，可是你得先回汉堡。",
+          "zh": "好啊，可是你得先回汉堡。外婆很想你。",
           "words": [
             "好|hao3",
             "啊|a5",
@@ -31980,11 +32093,15 @@
             "得|dei3",
             "先|xian1",
             "回|hui2",
-            "汉堡|han4 bao3"
+            "汉堡|han4 bao3",
+            "外婆|wai4 po2",
+            "很|hen3",
+            "想|xiang3",
+            "你|ni3"
           ],
-          "spoken": "hao3/a5 , ke3 shi4/ni2/dei3/xian1/hui2/han4 bao3 .",
-          "de": "Gern, aber dafür musst du erst nach Hamburg kommen.",
-          "lit": "Gut, aber du musst zuerst nach Hamburg zurückkommen."
+          "spoken": "hao3/a5 , ke3 shi4/ni2/dei3/xian1/hui2/han4 bao3 . wai4 po2/hen2/xiang2/ni3 .",
+          "de": "Gern, aber dafür musst du erst nach Hamburg kommen. Oma vermisst dich sehr.",
+          "lit": "Gut, aber du musst zuerst nach Hamburg zurückkommen. Oma denkt sehr an dich."
         },
         {
           "id": "h5-cv31-18",
@@ -32054,6 +32171,51 @@
           "spoken": "zhe4/zhang1/zhao4 pian4/wo3/ti4/ni3/pai1/xia4 lai5 , wan3 shang5/fa1/gei2/ni3 .",
           "de": "Dieses Foto fotografiere ich für dich ab und schicke es dir heute Abend.",
           "lit": "Dieses Foto fotografiere ich an deiner Stelle ab und schicke es dir abends."
+        },
+        {
+          "id": "h5-cv31-20",
+          "who": "waipo",
+          "zh": "回来的时候，也带几张你和中国朋友的照片给我看看。",
+          "words": [
+            "回来|hui2 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "带|dai4",
+            "几|ji3",
+            "张|zhang1",
+            "你|ni3",
+            "和|he2",
+            "中国|zhong1 guo2",
+            "朋友|peng2 you5",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "给|gei3",
+            "我|wo3",
+            "看看|kan4 kan5"
+          ],
+          "spoken": "hui2 lai5/de5/shi2 hou5 , ye3/dai4/ji3/zhang1/ni3/he2/zhong1 guo2/peng2 you5/de5/zhao4 pian4/gei2/wo3/kan4 kan5 .",
+          "de": "Und wenn du kommst, bring ein paar Fotos von dir und deinen chinesischen Freunden mit.",
+          "lit": "Wenn du zurückkommst, bring auch ein paar Fotos von dir und den chinesischen Freunden mit und zeig sie mir."
+        },
+        {
+          "id": "h5-cv31-21",
+          "who": "mama",
+          "zh": "对，特别是浩然和晓雨结婚的照片！",
+          "words": [
+            "对|dui4",
+            "特别|te4 bie2",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "结婚|jie2 hun1",
+            "的|de5",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "dui4 , te4 bie2/shi4/hao4 ran2/he2/xiao2 yu3/jie2 hun1/de5/zhao4 pian4 !",
+          "de": "Genau, vor allem Fotos von Haorans und Xiaoyus Hochzeit!",
+          "lit": "Richtig, besonders die Fotos davon, wie Haoran und Xiaoyu heiraten!"
         }
       ],
       "questions": [
@@ -32590,9 +32752,15 @@
         {
           "id": "h5-cv32-09",
           "who": "xinyi",
-          "zh": "这么多！你一定很累吧？",
+          "zh": "这么多！平均一天八个多，你一定很累吧？",
           "words": [
             "这么|zhe4 me5",
+            "多|duo1",
+            "平均|ping2 jun1",
+            "一|yi1",
+            "天|tian1",
+            "八|ba1",
+            "个|ge4",
             "多|duo1",
             "你|ni3",
             "一定|yi2 ding4",
@@ -32600,9 +32768,9 @@
             "累|lei4",
             "吧|ba5"
           ],
-          "spoken": "zhe4 me5/duo1 ! ni3/yi2 ding4/hen3/lei4/ba5 ?",
-          "de": "So viele! Du bist bestimmt müde, oder?",
-          "lit": "So viele! Du bist bestimmt sehr müde?"
+          "spoken": "zhe4 me5/duo1 ! ping2 jun1/yi4/tian1/ba1/ge5/duo1 , ni3/yi2 ding4/hen3/lei4/ba5 ?",
+          "de": "So viele! Das sind im Schnitt über acht am Tag, du bist bestimmt müde, oder?",
+          "lit": "So viele! Im Durchschnitt über acht pro Tag, du bist bestimmt sehr müde?"
         },
         {
           "id": "h5-cv32-10",
@@ -33086,6 +33254,26 @@
               }
             ]
           }
+        },
+        {
+          "id": "h5-cv32-22",
+          "who": "haoran",
+          "zh": "干杯！明年我的数字一定是二十万！",
+          "words": [
+            "干杯|gan1 bei1",
+            "明年|ming2 nian2",
+            "我|wo3",
+            "的|de5",
+            "数字|shu4 zi4",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "二|er4",
+            "十|shi2",
+            "万|wan4"
+          ],
+          "spoken": "gan1 bei1 ! ming2 nian2/wo3/de5/shu4 zi4/yi2 ding4/shi4/er4/shi2/wan4 !",
+          "de": "Prost! Nächstes Jahr ist meine Zahl bestimmt zweihunderttausend!",
+          "lit": "Prost! Nächstes Jahr ist meine Zahl bestimmt zweihunderttausend!"
         }
       ],
       "questions": [

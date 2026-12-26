@@ -21530,7 +21530,7 @@
       "lines": [
         {
           "id": "h5-st29-01",
-          "zh": "星期一早上六点，天还没亮，丽娜已经坐在桌子前面了。",
+          "zh": "星期一早上六点，天还没亮，丽娜已经坐在桌子前面了，屋子里很安静。",
           "words": [
             "星期|xing1 qi1",
             "一|yi1",
@@ -21547,11 +21547,15 @@
             "在|zai4",
             "桌子|zhuo1 zi5",
             "前面|qian2 mian4",
-            "了|le5"
+            "了|le5",
+            "屋子|wu1 zi5",
+            "里|li3",
+            "很|hen3",
+            "安静|an1 jing4"
           ],
-          "spoken": "xing1 qi1/yi1/zao3 shang5/liu4/dian3 , tian1/hai2/mei2/liang4 , li4 na4/yi3 jing1/zuo4/zai4/zhuo1 zi5/qian2 mian5/le5 .",
-          "de": "Am Montag um sechs Uhr früh war es noch dunkel, doch Lena saß schon am Tisch.",
-          "lit": "Montagmorgen um sechs Uhr war der Himmel noch nicht hell, Lena saß schon vor dem Tisch."
+          "spoken": "xing1 qi1/yi1/zao3 shang5/liu4/dian3 , tian1/hai2/mei2/liang4 , li4 na4/yi3 jing1/zuo4/zai4/zhuo1 zi5/qian2 mian5/le5 , wu1 zi5/li5/hen3/an1 jing4 .",
+          "de": "Am Montag um sechs Uhr früh war es noch dunkel, doch Lena saß schon am Tisch, und im Zimmer war es ganz still.",
+          "lit": "Montagmorgen um sechs Uhr war der Himmel noch nicht hell, Lena saß schon vor dem Tisch, im Zimmer war es sehr still."
         },
         {
           "id": "h5-st29-02",
@@ -21655,7 +21659,7 @@
         },
         {
           "id": "h5-st29-06",
-          "zh": "第二条是：能把难的东西讲得简单。",
+          "zh": "第二条是：能把难的东西讲得简单，让孩子们也听得懂。",
           "words": [
             "第|di4",
             "二|er4",
@@ -21668,11 +21672,18 @@
             "东西|dong1 xi5",
             "讲|jiang3",
             "得|de5",
-            "简单|jian3 dan1"
+            "简单|jian3 dan1",
+            "让|rang4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "也|ye3",
+            "听|ting1",
+            "得|de5",
+            "懂|dong3"
           ],
-          "spoken": "di4/er4/tiao2/shi4 : neng2/ba3/nan2/de5/dong1 xi5/jiang3/de5/jian3 dan1 .",
-          "de": "Der zweite: kann Schwieriges einfach erklären.",
-          "lit": "Der zweite Punkt ist: kann schwierige Sachen einfach erklären."
+          "spoken": "di4/er4/tiao2/shi4 : neng2/ba3/nan2/de5/dong1 xi5/jiang3/de5/jian3 dan1 , rang4/hai2 zi5/men5/ye3/ting1/de5/dong3 .",
+          "de": "Der zweite: kann Schwieriges so einfach erklären, dass es auch Kinder verstehen.",
+          "lit": "Der zweite Punkt ist: kann schwierige Sachen einfach erklären, sodass auch Kinder sie verstehen können."
         },
         {
           "id": "h5-st29-07",
@@ -21734,7 +21745,7 @@
         },
         {
           "id": "h5-st29-09",
-          "zh": "她意识到，那一个星期是她今年最开心的时候。",
+          "zh": "她意识到，那一个星期是她今年最开心的时候，比拿到好成绩还开心。",
           "words": [
             "她|ta1",
             "意识|yi4 shi2",
@@ -21749,15 +21760,22 @@
             "最|zui4",
             "开心|kai1 xin1",
             "的|de5",
-            "时候|shi2 hou5"
+            "时候|shi2 hou5",
+            "比|bi3",
+            "拿|na2",
+            "到|dao4",
+            "好|hao3",
+            "成绩|cheng2 ji4",
+            "还|hai2",
+            "开心|kai1 xin1"
           ],
-          "spoken": "ta1/yi4 shi2/dao4 , na4/yi2/ge5/xing1 qi1/shi4/ta1/jin1 nian2/zui4/kai1 xin1/de5/shi2 hou5 .",
-          "de": "Ihr wurde klar, dass jene Woche die schönste Zeit ihres Jahres gewesen war.",
-          "lit": "Sie wurde sich bewusst, jene eine Woche war ihre glücklichste Zeit dieses Jahr."
+          "spoken": "ta1/yi4 shi2/dao4 , na4/yi2/ge5/xing1 qi1/shi4/ta1/jin1 nian2/zui4/kai1 xin1/de5/shi2 hou5 , bi3/na2/dao4/hao3/cheng2 ji4/hai2/kai1 xin1 .",
+          "de": "Ihr wurde klar, dass jene Woche die schönste Zeit ihres Jahres gewesen war, schöner noch als jede gute Note.",
+          "lit": "Sie wurde sich bewusst, jene eine Woche war ihre glücklichste Zeit dieses Jahr, noch glücklicher, als gute Noten zu bekommen."
         },
         {
           "id": "h5-st29-10",
-          "zh": "于是她写下：喜欢给孩子上课。",
+          "zh": "于是她写下：喜欢给孩子上课，也喜欢看他们慢慢地进步。",
           "words": [
             "于是|yu2 shi4",
             "她|ta1",
@@ -21766,11 +21784,19 @@
             "喜欢|xi3 huan5",
             "给|gei3",
             "孩子|hai2 zi5",
-            "上课|shang4 ke4"
+            "上课|shang4 ke4",
+            "也|ye3",
+            "喜欢|xi3 huan5",
+            "看|kan4",
+            "他们|ta1 men5",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "进步|jin4 bu4"
           ],
-          "spoken": "yu2 shi4/ta1/xie3/xia4 : xi3 huan5/gei3/hai2 zi5/shang4 ke4 .",
-          "de": "Also schrieb sie: unterrichtet gern Kinder.",
-          "lit": "Daraufhin schrieb sie hin: mag es, Kindern Unterricht zu geben."
+          "spoken": "yu2 shi4/ta1/xie3/xia4 : xi3 huan5/gei3/hai2 zi5/shang4 ke4 , ye2/xi3 huan5/kan4/ta1 men5/man4/man4/de5/jin4 bu4 .",
+          "de": "Also schrieb sie: unterrichtet gern Kinder und sieht gern, wie sie Schritt für Schritt besser werden.",
+          "lit": "Daraufhin schrieb sie hin: mag es, Kindern Unterricht zu geben, mag es auch zu sehen, wie sie nach und nach Fortschritte machen."
         },
         {
           "id": "h5-st29-11",
@@ -21964,25 +21990,33 @@
         },
         {
           "id": "h5-st29-18",
-          "zh": "挂了电话，丽娜把那张纸放进了包里。",
+          "zh": "挂了电话，丽娜又把那张纸认真地看了一遍，然后放进了包里。",
           "words": [
             "挂|gua4",
             "了|le5",
             "电话|dian4 hua4",
             "丽娜|li4 na4",
+            "又|you4",
             "把|ba3",
             "那|na4",
             "张|zhang1",
             "纸|zhi3",
+            "认真|ren4 zhen1",
+            "地|de5",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
+            "然后|ran2 hou4",
             "放|fang4",
             "进|jin4",
             "了|le5",
             "包|bao1",
             "里|li3"
           ],
-          "spoken": "gua4/le5/dian4 hua4 , li4 na4/ba3/na4/zhang1/zhi3/fang4/jin4/le5/bao1/li5 .",
-          "de": "Nach dem Anruf steckte Lena das Blatt in ihre Tasche.",
-          "lit": "Nachdem sie aufgelegt hatte, legte Lena jenes Papier in die Tasche."
+          "spoken": "gua4/le5/dian4 hua4 , li4 na4/you4/ba3/na4/zhang1/zhi3/ren4 zhen1/de5/kan4/le5/yi2/bian4 , ran2 hou4/fang4/jin4/le5/bao1/li5 .",
+          "de": "Nach dem Anruf las Lena das Blatt noch einmal genau durch und steckte es dann in ihre Tasche.",
+          "lit": "Nachdem sie aufgelegt hatte, schaute Lena jenes Papier noch einmal aufmerksam an, dann legte sie es in die Tasche."
         },
         {
           "id": "h5-st29-19",
@@ -23105,7 +23139,7 @@
         },
         {
           "id": "h5-st31-02",
-          "zh": "信纸已经很旧了，可是保存得很好。",
+          "zh": "信纸已经很旧了，可是保存得很好，上面的字还看得很清楚。",
           "words": [
             "信|xin4",
             "纸|zhi3",
@@ -23117,11 +23151,19 @@
             "保存|bao3 cun2",
             "得|de5",
             "很|hen3",
-            "好|hao3"
+            "好|hao3",
+            "上面|shang4 mian4",
+            "的|de5",
+            "字|zi4",
+            "还|hai2",
+            "看|kan4",
+            "得|de5",
+            "很|hen3",
+            "清楚|qing1 chu5"
           ],
-          "spoken": "xin4/zhi2/yi3 jing1/hen3/jiu4/le5 , ke3 shi4/bao3 cun2/de5/hen2/hao3 .",
-          "de": "Das Briefpapier war schon sehr alt, aber gut erhalten.",
-          "lit": "Das Briefpapier war schon sehr alt, aber es war sehr gut aufbewahrt."
+          "spoken": "xin4/zhi2/yi3 jing1/hen3/jiu4/le5 , ke3 shi4/bao3 cun2/de5/hen2/hao3 , shang4 mian5/de5/zi4/hai2/kan4/de5/hen3/qing1 chu5 .",
+          "de": "Das Briefpapier war schon sehr alt, aber gut erhalten, und die Schrift war noch gut zu lesen.",
+          "lit": "Das Briefpapier war schon sehr alt, aber es war sehr gut aufbewahrt, die Zeichen darauf konnte man noch sehr klar sehen."
         },
         {
           "id": "h5-st31-03",
@@ -23442,7 +23484,7 @@
         },
         {
           "id": "h5-st31-15",
-          "zh": "丽娜问外婆，能不能把这封信也拍下来。",
+          "zh": "丽娜问外婆，能不能把这封信也拍下来，她想以后再慢慢读。",
           "words": [
             "丽娜|li4 na4",
             "问|wen4",
@@ -23456,11 +23498,18 @@
             "信|xin4",
             "也|ye3",
             "拍|pai1",
-            "下来|xia4 lai2"
+            "下来|xia4 lai2",
+            "她|ta1",
+            "想|xiang3",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "慢|man4",
+            "慢|man4",
+            "读|du2"
           ],
-          "spoken": "li4 na4/wen4/wai4 po2 , neng2/bu5/neng2/ba3/zhe4/feng1/xin4/ye3/pai1/xia4 lai5 .",
-          "de": "Lena fragte Oma, ob sie den Brief auch abfotografieren dürfe.",
-          "lit": "Lena fragte Oma, ob sie diesen Brief auch abfotografieren kann."
+          "spoken": "li4 na4/wen4/wai4 po2 , neng2/bu5/neng2/ba3/zhe4/feng1/xin4/ye3/pai1/xia4 lai5 , ta1/xiang2/yi3 hou4/zai4/man4/man4/du2 .",
+          "de": "Lena fragte Oma, ob sie den Brief auch abfotografieren dürfe; sie wolle ihn später in Ruhe lesen.",
+          "lit": "Lena fragte Oma, ob sie diesen Brief auch abfotografieren kann, sie möchte ihn später noch langsam lesen."
         },
         {
           "id": "h5-st31-16",
@@ -23542,6 +23591,41 @@
           "spoken": "gua4/le5/dian4 hua4 , li4 na4/zai4/ben3 zi5/shang5/xie3 : wo3/de5/gen1 , ye3/zai4/han4 bao3 .",
           "de": "Nach dem Anruf schrieb Lena in ihr Heft: Meine Wurzeln sind auch in Hamburg.",
           "lit": "Nachdem sie aufgelegt hatte, schrieb Lena auf das Heft: Meine Wurzeln sind auch in Hamburg."
+        },
+        {
+          "id": "h5-st31-19",
+          "zh": "她想，明年夏天回汉堡，她要请外婆再做一次面包，就像外公吃了五十年的那种。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "明年|ming2 nian2",
+            "夏天|xia4 tian1",
+            "回|hui2",
+            "汉堡|han4 bao3",
+            "她|ta1",
+            "要|yao4",
+            "请|qing3",
+            "外婆|wai4 po2",
+            "再|zai4",
+            "做|zuo4",
+            "一|yi1",
+            "次|ci4",
+            "面包|mian4 bao1",
+            "就|jiu4",
+            "像|xiang4",
+            "外公|wai4 gong1",
+            "吃|chi1",
+            "了|le5",
+            "五|wu3",
+            "十|shi2",
+            "年|nian2",
+            "的|de5",
+            "那|na4",
+            "种|zhong3"
+          ],
+          "spoken": "ta1/xiang3 , ming2 nian2/xia4 tian1/hui2/han4 bao3 , ta1/yao4/qing3/wai4 po2/zai4/zuo4/yi2/ci4/mian4 bao1 , jiu4/xiang4/wai4 gong1/chi1/le5/wu3/shi2/nian2/de5/na4/zhong3 .",
+          "de": "Sie dachte: Wenn sie nächsten Sommer nach Hamburg kommt, will sie Oma bitten, noch einmal Brot zu backen, genau so eines, wie Opa es fünfzig Jahre lang gegessen hat.",
+          "lit": "Sie dachte, wenn sie nächsten Sommer nach Hamburg zurückgeht, will sie Oma bitten, noch einmal Brot zu machen, genau wie jenes, das Opa fünfzig Jahre gegessen hat."
         }
       ],
       "questions": [
@@ -23803,7 +23887,7 @@
       "lines": [
         {
           "id": "h5-st32-01",
-          "zh": "晚上十点，保罗从丽娜家出来，开车回家。",
+          "zh": "晚上十点，保罗从丽娜家出来，开车回家。路上的车很少，很快就到了。",
           "words": [
             "晚上|wan3 shang5",
             "十|shi2",
@@ -23815,11 +23899,21 @@
             "出来|chu1 lai2",
             "开车|kai1 che1",
             "回|hui2",
-            "家|jia1"
+            "家|jia1",
+            "路上|lu4 shang5",
+            "的|de5",
+            "车|che1",
+            "很|hen3",
+            "少|shao3",
+            "很|hen3",
+            "快|kuai4",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5"
           ],
-          "spoken": "wan3 shang5/shi2/dian3 , bao3 luo2/cong2/li4 na4/jia1/chu1 lai5 , kai1 che1/hui2/jia1 .",
-          "de": "Um zehn Uhr abends verließ Paul Lenas Wohnung und fuhr nach Hause.",
-          "lit": "Abends um zehn kam Paul aus Lenas Wohnung heraus und fuhr mit dem Auto nach Hause."
+          "spoken": "wan3 shang5/shi2/dian3 , bao3 luo2/cong2/li4 na4/jia1/chu1 lai5 , kai1 che1/hui2/jia1 . lu4 shang5/de5/che1/hen2/shao3 , hen3/kuai4/jiu4/dao4/le5 .",
+          "de": "Um zehn Uhr abends verließ Paul Lenas Wohnung und fuhr nach Hause. Auf den Straßen war wenig los, und er war schnell da.",
+          "lit": "Abends um zehn kam Paul aus Lenas Wohnung heraus und fuhr mit dem Auto nach Hause. Auf dem Weg waren sehr wenige Autos, sehr schnell war er angekommen."
         },
         {
           "id": "h5-st32-02",
@@ -24301,6 +24395,29 @@
           "spoken": "bao3 luo2/ba2/nv3 er2/bao4/hui2/le5/fang2 jian1 , ba3/zui4 hou4/na4/zhang1/ri4 li4/fang4/zai4/le5/ta1/de5/zhuo1 zi5/shang5 .",
           "de": "Paul trug seine Tochter in ihr Zimmer und legte das letzte Kalenderblatt auf ihren Schreibtisch.",
           "lit": "Paul trug die Tochter zurück ins Zimmer und legte das letzte Kalenderblatt auf ihren Tisch."
+        },
+        {
+          "id": "h5-st32-20",
+          "zh": "然后他给丽娜回了一条消息：“新年快乐，也祝贺欣怡！”",
+          "words": [
+            "然后|ran2 hou4",
+            "他|ta1",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "回|hui2",
+            "了|le5",
+            "一|yi1",
+            "条|tiao2",
+            "消息|xiao1 xi5",
+            "新年|xin1 nian2",
+            "快乐|kuai4 le4",
+            "也|ye3",
+            "祝贺|zhu4 he4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "ran2 hou4/ta1/gei3/li4 na4/hui2/le5/yi4/tiao2/xiao1 xi5 : xin1 nian2/kuai4 le4 , ye3/zhu4 he4/xin1 yi2 !",
+          "de": "Dann schrieb er Lena zurück: „Frohes neues Jahr, und herzlichen Glückwunsch an Xinyi!“",
+          "lit": "Dann antwortete er Lena mit einer Nachricht: „Frohes neues Jahr, auch Glückwunsch an Xinyi!“"
         }
       ],
       "questions": [
