@@ -14527,6 +14527,1117 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv15",
+      "title": "Hört ihr mich?",
+      "scene": "Mitten in der ersten Live-Sendung sieht Lena am Laptop, dass niemand Haoran hören kann.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv15-01",
+          "who": "xinyi",
+          "zh": "下面请浩然给大家讲讲，三年前我们的第一期节目是怎么做的。",
+          "words": [
+            "下面|xia4 mian4",
+            "请|qing3",
+            "浩然|hao4 ran2",
+            "给|gei3",
+            "大家|da4 jia1",
+            "讲|jiang3",
+            "讲|jiang3",
+            "三|san1",
+            "年|nian2",
+            "前|qian2",
+            "我们|wo3 men5",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "期|qi1",
+            "节目|jie2 mu4",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "xia4 mian5/qing3/hao4 ran2/gei3/da4 jia1/jiang2/jiang3 , san1/nian2/qian2/wo3 men5/de5/di4/yi1/qi1/jie2 mu4/shi4/zen3 me5/zuo4/de5 .",
+          "de": "Jetzt erzählt euch Haoran, wie wir vor drei Jahren unsere erste Folge gemacht haben.",
+          "lit": "Als Nächstes bitten wir Haoran, allen zu erzählen, wie unsere erste Folge vor drei Jahren gemacht wurde."
+        },
+        {
+          "id": "h5-cv15-02",
+          "who": "haoran",
+          "zh": "好！那天晚上我特别紧张，第一句就说了五遍……",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "特别|te4 bie2",
+            "紧张|jin3 zhang1",
+            "第|di4",
+            "一|yi1",
+            "句|ju4",
+            "就|jiu4",
+            "说|shuo1",
+            "了|le5",
+            "五|wu3",
+            "遍|bian4"
+          ],
+          "spoken": "hao3 ! na4/tian1/wan3 shang5/wo3/te4 bie2/jin3 zhang1 , di4/yi1/ju4/jiu4/shuo1/le5/wu3/bian4",
+          "de": "Gern! An dem Abend war ich furchtbar nervös, schon den ersten Satz habe ich fünfmal gesagt …",
+          "lit": "Gut! An dem Abend war ich besonders nervös, den ersten Satz habe ich gleich fünfmal gesagt …"
+        },
+        {
+          "id": "h5-cv15-03",
+          "who": "lena",
+          "zh": "欣怡，你快看电脑！大家都在写：没声音了！",
+          "words": [
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "快|kuai4",
+            "看|kan4",
+            "电脑|dian4 nao3",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "写|xie3",
+            "没|mei2",
+            "声音|sheng1 yin1",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2 , ni3/kuai4/kan4/dian4 nao3 ! da4 jia1/dou1/zai4/xie3 : mei2/sheng1 yin1/le5 !",
+          "de": "Xinyi, schau schnell auf den Laptop! Alle schreiben: Kein Ton mehr!",
+          "lit": "Xinyi, schau schnell auf den Computer! Alle schreiben gerade: Es gibt keinen Ton mehr!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "欣怡，你快看电脑！大家都说浩然讲得太好了！",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "你|ni3",
+                  "快|kuai4",
+                  "看|kan4",
+                  "电脑|dian4 nao3",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "说|shuo1",
+                  "浩然|hao4 ran2",
+                  "讲|jiang3",
+                  "得|de5",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5"
+                ],
+                "spoken": "xin1 yi2 , ni3/kuai4/kan4/dian4 nao3 ! da4 jia1/dou1/shuo1/hao4 ran2/jiang3/de5/tai4/hao3/le5 !",
+                "de": "Xinyi, schau schnell auf den Laptop! Alle finden Haoran großartig!",
+                "why": "Die Zuschauer hören Haoran gar nicht."
+              },
+              {
+                "zh": "欣怡，你去给浩然买杯咖啡吧。",
+                "words": [
+                  "欣怡|xin1 yi2",
+                  "你|ni3",
+                  "去|qu4",
+                  "给|gei3",
+                  "浩然|hao4 ran2",
+                  "买|mai3",
+                  "杯|bei1",
+                  "咖啡|ka1 fei1",
+                  "吧|ba5"
+                ],
+                "spoken": "xin1 yi2 , ni3/qu4/gei3/hao4 ran2/mai3/bei1/ka1 fei1/ba5 .",
+                "de": "Xinyi, hol Haoran doch einen Kaffee.",
+                "why": "Gerade gibt es ein ganz anderes Problem."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-04",
+          "who": "xinyi",
+          "zh": "没声音？可是我听得见他啊。",
+          "words": [
+            "没|mei2",
+            "声音|sheng1 yin1",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "听|ting1",
+            "得|de5",
+            "见|jian4",
+            "他|ta1",
+            "啊|a5"
+          ],
+          "spoken": "mei2/sheng1 yin1 ? ke3 shi4/wo3/ting1/de5/jian4/ta1/a5 .",
+          "de": "Kein Ton? Aber ich höre ihn doch.",
+          "lit": "Kein Ton? Aber ich kann ihn doch hören."
+        },
+        {
+          "id": "h5-cv15-05",
+          "who": "lena",
+          "zh": "我们在店里当然听得见，可是直播里没有他的声音。",
+          "words": [
+            "我们|wo3 men5",
+            "在|zai4",
+            "店|dian4",
+            "里|li3",
+            "当然|dang1 ran2",
+            "听|ting1",
+            "得|de5",
+            "见|jian4",
+            "可是|ke3 shi4",
+            "直播|zhi2 bo1",
+            "里|li3",
+            "没有|mei2 you3",
+            "他|ta1",
+            "的|de5",
+            "声音|sheng1 yin1"
+          ],
+          "spoken": "wo3 men5/zai4/dian4/li5/dang1 ran2/ting1/de5/jian4 , ke3 shi4/zhi2 bo1/li3/mei2 you3/ta1/de5/sheng1 yin1 .",
+          "de": "Hier im Laden hören wir ihn natürlich, aber im Livestream ist seine Stimme weg.",
+          "lit": "Wir im Laden können ihn natürlich hören, aber im Livestream gibt es seine Stimme nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我们在店里也听不见，浩然没有在说话。",
+                "words": [
+                  "我们|wo3 men5",
+                  "在|zai4",
+                  "店|dian4",
+                  "里|li3",
+                  "也|ye3",
+                  "听|ting1",
+                  "不见|bu2 jian4",
+                  "浩然|hao4 ran2",
+                  "没有|mei2 you3",
+                  "在|zai4",
+                  "说话|shuo1 hua4"
+                ],
+                "spoken": "wo3 men5/zai4/dian4/li5/ye3/ting1/bu2 jian4 , hao4 ran2/mei2 you3/zai4/shuo1 hua4 .",
+                "de": "Hier im Laden hören wir ihn auch nicht, Haoran sagt gar nichts.",
+                "why": "Haoran redet ja, man hört ihn im Laden gut."
+              },
+              {
+                "zh": "直播里的声音太大了，大家的耳朵受不了。",
+                "words": [
+                  "直播|zhi2 bo1",
+                  "里|li3",
+                  "的|de5",
+                  "声音|sheng1 yin1",
+                  "太|tai4",
+                  "大|da4",
+                  "了|le5",
+                  "大家|da4 jia1",
+                  "的|de5",
+                  "耳朵|er3 duo5",
+                  "受不了|shou4 bu5 liao3"
+                ],
+                "spoken": "zhi2 bo1/li3/de5/sheng1 yin1/tai4/da4/le5 , da4 jia1/de5/er3 duo5/shou4 bu5 liao3 .",
+                "de": "Der Ton im Livestream ist zu laut, das halten die Ohren nicht aus.",
+                "why": "Die Zuschauer hören gar nichts."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-06",
+          "who": "xinyi",
+          "zh": "那怎么办？现在就告诉他吗？",
+          "words": [
+            "那|na4",
+            "怎么办|zen3 me5 ban4",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "吗|ma5"
+          ],
+          "spoken": "na4/zen3 me5 ban4 ? xian4 zai4/jiu4/gao4 su5/ta1/ma5 ?",
+          "de": "Was machen wir jetzt? Sagen wir es ihm gleich?",
+          "lit": "Was macht man dann? Sagen wir es ihm jetzt sofort?"
+        },
+        {
+          "id": "h5-cv15-07",
+          "who": "lena",
+          "zh": "先别打断他，我看一下是哪儿出了问题。",
+          "words": [
+            "先|xian1",
+            "别|bie2",
+            "打断|da3 duan4",
+            "他|ta1",
+            "我|wo3",
+            "看|kan4",
+            "一下|yi2 xia4",
+            "是|shi4",
+            "哪儿|na3 r5",
+            "出|chu1",
+            "了|le5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "xian1/bie2/da3 duan4/ta1 , wo3/kan4/yi2 xia4/shi4/na3 r5/chu1/le5/wen4 ti2 .",
+          "de": "Unterbrich ihn erst mal nicht, ich schaue nach, wo der Fehler liegt.",
+          "lit": "Unterbrich ihn zuerst nicht, ich schaue einmal, wo das Problem aufgetreten ist.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我们马上关闭直播吧。",
+                "words": [
+                  "我们|wo3 men5",
+                  "马上|ma3 shang4",
+                  "关闭|guan1 bi4",
+                  "直播|zhi2 bo1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3 men5/ma3 shang4/guan1 bi4/zhi2 bo1/ba5 .",
+                "de": "Lass uns den Livestream sofort beenden.",
+                "why": "So schnell gibt Lena nicht auf."
+              },
+              {
+                "zh": "你去把店门关上吧。",
+                "words": [
+                  "你|ni3",
+                  "去|qu4",
+                  "把|ba3",
+                  "店|dian4",
+                  "门|men2",
+                  "关|guan1",
+                  "上|shang4",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/qu4/ba3/dian4/men2/guan1/shang4/ba5 .",
+                "de": "Mach du die Ladentür zu.",
+                "why": "Die Tür hat mit dem Ton nichts zu tun."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-08",
+          "who": "haoran",
+          "zh": "……那时候我们什么都不懂，每一句都要录好几遍，一直录到半夜……",
+          "words": [
+            "那|na4",
+            "时候|shi2 hou5",
+            "我们|wo3 men5",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不|bu4",
+            "懂|dong3",
+            "每|mei3",
+            "一|yi1",
+            "句|ju4",
+            "都|dou1",
+            "要|yao4",
+            "录|lu4",
+            "好|hao3",
+            "几|ji3",
+            "遍|bian4",
+            "一直|yi4 zhi2",
+            "录|lu4",
+            "到|dao4",
+            "半夜|ban4 ye4"
+          ],
+          "spoken": "na4/shi2 hou5/wo3 men5/shen2 me5/dou1/bu4/dong3 , mei3/yi2/ju4/dou1/yao4/lu4/hao2/ji3/bian4 , yi4 zhi2/lu4/dao4/ban4 ye4",
+          "de": "… Damals hatten wir keine Ahnung, jeden Satz haben wir mehrmals aufgenommen, bis Mitternacht …",
+          "lit": "… Damals verstanden wir gar nichts, einen Satz mussten wir mehrmals aufnehmen, wir haben bis Mitternacht aufgenommen …"
+        },
+        {
+          "id": "h5-cv15-09",
+          "who": "lena",
+          "zh": "我知道了！我们用浩然的手机录他的声音，可是他的手机不能上网了。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "了|le5",
+            "我们|wo3 men5",
+            "用|yong4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "手机|shou3 ji1",
+            "录|lu4",
+            "他|ta1",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "的|de5",
+            "手机|shou3 ji1",
+            "不|bu4",
+            "能|neng2",
+            "上网|shang4 wang3",
+            "了|le5"
+          ],
+          "spoken": "wo3/zhi1 dao4/le5 ! wo3 men5/yong4/hao4 ran2/de5/shou3 ji1/lu4/ta1/de5/sheng1 yin1 , ke3 shi4/ta1/de5/shou3 ji1/bu4/neng2/shang4 wang3/le5 .",
+          "de": "Ich hab’s! Wir nehmen Haorans Stimme mit seinem Handy auf, und sein Handy hat kein Netz mehr.",
+          "lit": "Ich weiß es! Wir benutzen Haorans Handy, um seine Stimme aufzunehmen, aber sein Handy kann nicht mehr ins Internet.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我知道了！浩然的声音本来就很小。",
+                "words": [
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "了|le5",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "声音|sheng1 yin1",
+                  "本来|ben3 lai2",
+                  "就|jiu4",
+                  "很|hen3",
+                  "小|xiao3"
+                ],
+                "spoken": "wo3/zhi1 dao4/le5 ! hao4 ran2/de5/sheng1 yin1/ben3 lai2/jiu4/hen2/xiao3 .",
+                "de": "Ich hab’s! Haorans Stimme ist eben von Natur aus leise.",
+                "why": "Leise ist nicht dasselbe wie gar kein Ton."
+              },
+              {
+                "zh": "我知道了！我的电脑太旧了。",
+                "words": [
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "了|le5",
+                  "我|wo3",
+                  "的|de5",
+                  "电脑|dian4 nao3",
+                  "太|tai4",
+                  "旧|jiu4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/zhi1 dao4/le5 ! wo3/de5/dian4 nao3/tai4/jiu4/le5 .",
+                "de": "Ich hab’s! Mein Laptop ist zu alt.",
+                "why": "Am Laptop liegt es nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-10",
+          "who": "xinyi",
+          "zh": "他的手机怎么会不能上网？",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "手机|shou3 ji1",
+            "怎么|zen3 me5",
+            "会|hui4",
+            "不|bu4",
+            "能|neng2",
+            "上网|shang4 wang3"
+          ],
+          "spoken": "ta1/de5/shou3 ji1/zen3 me5/hui4/bu4/neng2/shang4 wang3 ?",
+          "de": "Wieso hat sein Handy kein Netz?",
+          "lit": "Wie kann es sein, dass sein Handy nicht ins Internet kann?"
+        },
+        {
+          "id": "h5-cv15-11",
+          "who": "lena",
+          "zh": "显然是没有话费了。我马上用我的手机给他充值。",
+          "words": [
+            "显然|xian3 ran2",
+            "是|shi4",
+            "没有|mei2 you3",
+            "话费|hua4 fei4",
+            "了|le5",
+            "我|wo3",
+            "马上|ma3 shang4",
+            "用|yong4",
+            "我|wo3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "给|gei3",
+            "他|ta1",
+            "充值|chong1 zhi2"
+          ],
+          "spoken": "xian3 ran2/shi4/mei2 you3/hua4 fei4/le5 . wo2/ma3 shang4/yong4/wo3/de5/shou3 ji1/gei3/ta1/chong1 zhi2 .",
+          "de": "Offenbar ist sein Guthaben leer. Ich lade es sofort mit meinem Handy auf.",
+          "lit": "Offensichtlich gibt es keine Telefongebühren mehr. Ich lade sofort mit meinem Handy für ihn auf.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "显然是他的手机太便宜了。我们再买一个吧。",
+                "words": [
+                  "显然|xian3 ran2",
+                  "是|shi4",
+                  "他|ta1",
+                  "的|de5",
+                  "手机|shou3 ji1",
+                  "太|tai4",
+                  "便宜|pian2 yi5",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "再|zai4",
+                  "买|mai3",
+                  "一|yi1",
+                  "个|ge4",
+                  "吧|ba5"
+                ],
+                "spoken": "xian3 ran2/shi4/ta1/de5/shou3 ji1/tai4/pian2 yi5/le5 . wo3 men5/zai4/mai3/yi2/ge5/ba5 .",
+                "de": "Offenbar ist sein Handy zu billig. Kaufen wir ein neues.",
+                "why": "Ein neues Handy braucht es nicht."
+              },
+              {
+                "zh": "显然是他不想讲了。",
+                "words": [
+                  "显然|xian3 ran2",
+                  "是|shi4",
+                  "他|ta1",
+                  "不|bu4",
+                  "想|xiang3",
+                  "讲|jiang3",
+                  "了|le5"
+                ],
+                "spoken": "xian3 ran2/shi4/ta1/bu4/xiang2/jiang3/le5 .",
+                "de": "Offenbar hat er keine Lust mehr zu reden.",
+                "why": "Haoran redet ja die ganze Zeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-12",
+          "who": "xinyi",
+          "zh": "快一点儿！他已经讲了快两分钟了。",
+          "words": [
+            "快|kuai4",
+            "一点儿|yi4 dian3 r5",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "讲|jiang3",
+            "了|le5",
+            "快|kuai4",
+            "两|liang3",
+            "分钟|fen1 zhong1",
+            "了|le5"
+          ],
+          "spoken": "kuai4/yi4 dian3 r5 ! ta1/yi3 jing1/jiang3/le5/kuai4/liang3/fen1 zhong1/le5 .",
+          "de": "Schnell! Er redet schon fast zwei Minuten.",
+          "lit": "Schneller! Er hat schon fast zwei Minuten gesprochen."
+        },
+        {
+          "id": "h5-cv15-13",
+          "who": "haoran",
+          "zh": "……所以说，第一期节目，我们整整录了一个晚上！",
+          "words": [
+            "所以|suo3 yi3",
+            "说|shuo1",
+            "第|di4",
+            "一|yi1",
+            "期|qi1",
+            "节目|jie2 mu4",
+            "我们|wo3 men5",
+            "整整|zheng3 zheng3",
+            "录|lu4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5"
+          ],
+          "spoken": "suo2 yi3/shuo1 , di4/yi1/qi1/jie2 mu4 , wo3 men5/zheng2 zheng3/lu4/le5/yi2/ge5/wan3 shang5 !",
+          "de": "… Kurz gesagt: Für die erste Folge haben wir einen ganzen Abend gebraucht!",
+          "lit": "… Deshalb sage ich: Die erste Folge haben wir einen ganzen Abend lang aufgenommen!"
+        },
+        {
+          "id": "h5-cv15-14",
+          "who": "lena",
+          "zh": "充值好了！浩然，你再讲一句，大家听听。",
+          "words": [
+            "充值|chong1 zhi2",
+            "好|hao3",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "再|zai4",
+            "讲|jiang3",
+            "一|yi1",
+            "句|ju4",
+            "大家|da4 jia1",
+            "听听|ting1 ting5"
+          ],
+          "spoken": "chong1 zhi2/hao3/le5 ! hao4 ran2 , ni3/zai4/jiang3/yi2/ju4 , da4 jia1/ting1 ting5 .",
+          "de": "Aufgeladen! Haoran, sag noch einen Satz, damit alle es hören.",
+          "lit": "Das Aufladen ist fertig! Haoran, sag noch einen Satz, alle sollen mal hören.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "充值好了！浩然，你别说话了。",
+                "words": [
+                  "充值|chong1 zhi2",
+                  "好|hao3",
+                  "了|le5",
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "别|bie2",
+                  "说话|shuo1 hua4",
+                  "了|le5"
+                ],
+                "spoken": "chong1 zhi2/hao3/le5 ! hao4 ran2 , ni3/bie2/shuo1 hua4/le5 .",
+                "de": "Aufgeladen! Haoran, hör auf zu reden.",
+                "why": "Jetzt soll man ihn ja wieder hören."
+              },
+              {
+                "zh": "充值好了！我们下个星期再直播吧。",
+                "words": [
+                  "充值|chong1 zhi2",
+                  "好|hao3",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "下|xia4",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "再|zai4",
+                  "直播|zhi2 bo1",
+                  "吧|ba5"
+                ],
+                "spoken": "chong1 zhi2/hao3/le5 ! wo3 men5/xia4/ge5/xing1 qi1/zai4/zhi2 bo1/ba5 .",
+                "de": "Aufgeladen! Senden wir nächste Woche weiter.",
+                "why": "Die Sendung läuft doch noch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-15",
+          "who": "haoran",
+          "zh": "喂？喂？你们怎么都这样看着我？",
+          "words": [
+            "喂|wei4",
+            "喂|wei4",
+            "你们|ni3 men5",
+            "怎么|zen3 me5",
+            "都|dou1",
+            "这样|zhe4 yang4",
+            "看|kan4",
+            "着|zhe5",
+            "我|wo3"
+          ],
+          "spoken": "wei4 ? wei4 ? ni3 men5/zen3 me5/dou1/zhe4 yang4/kan4/zhe5/wo3 ?",
+          "de": "Hallo? Hallo? Warum schaut ihr mich alle so an?",
+          "lit": "Hallo? Hallo? Warum seht ihr mich alle so an?"
+        },
+        {
+          "id": "h5-cv15-16",
+          "who": "xinyi",
+          "zh": "浩然，你刚才讲的，大家一句都没听见。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "刚才|gang1 cai2",
+            "讲|jiang3",
+            "的|de5",
+            "大家|da4 jia1",
+            "一|yi1",
+            "句|ju4",
+            "都|dou1",
+            "没|mei2",
+            "听见|ting1 jian4"
+          ],
+          "spoken": "hao4 ran2 , ni3/gang1 cai2/jiang3/de5 , da4 jia1/yi2/ju4/dou1/mei2/ting1 jian4 .",
+          "de": "Haoran, von dem, was du gerade erzählt hast, hat niemand einen Satz gehört.",
+          "lit": "Haoran, was du gerade erzählt hast, hat niemand auch nur einen Satz gehört."
+        },
+        {
+          "id": "h5-cv15-17",
+          "who": "haoran",
+          "zh": "什么？我讲了那么久！那我再讲一遍吧。",
+          "words": [
+            "什么|shen2 me5",
+            "我|wo3",
+            "讲|jiang3",
+            "了|le5",
+            "那么|na4 me5",
+            "久|jiu3",
+            "那|na4",
+            "我|wo3",
+            "再|zai4",
+            "讲|jiang3",
+            "一|yi1",
+            "遍|bian4",
+            "吧|ba5"
+          ],
+          "spoken": "shen2 me5 ? wo2/jiang3/le5/na4 me5/jiu3 ! na4/wo3/zai4/jiang3/yi2/bian4/ba5 .",
+          "de": "Was? Ich habe so lange geredet! Dann erzähle ich es eben noch einmal.",
+          "lit": "Was? Ich habe so lange gesprochen! Dann erzähle ich es noch einmal."
+        },
+        {
+          "id": "h5-cv15-18",
+          "who": "lena",
+          "zh": "等一下，你看大家写的：刚才那两分钟是今天最有意思的！",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "看|kan4",
+            "大家|da4 jia1",
+            "写|xie3",
+            "的|de5",
+            "刚才|gang1 cai2",
+            "那|na4",
+            "两|liang3",
+            "分钟|fen1 zhong1",
+            "是|shi4",
+            "今天|jin1 tian1",
+            "最|zui4",
+            "有意思|you3 yi4 si5",
+            "的|de5"
+          ],
+          "spoken": "deng3/yi2 xia4 , ni3/kan4/da4 jia1/xie3/de5 : gang1 cai2/na4/liang3/fen1 zhong1/shi4/jin1 tian1/zui4/you3 yi4 si5/de5 !",
+          "de": "Warte, schau, was alle schreiben: Die zwei Minuten eben waren das Beste heute!",
+          "lit": "Warte einen Moment, schau, was alle geschrieben haben: Die zwei Minuten gerade waren heute am interessantesten!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "等一下，你看大家写的：快一点儿讲完吧！",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "你|ni3",
+                  "看|kan4",
+                  "大家|da4 jia1",
+                  "写|xie3",
+                  "的|de5",
+                  "快|kuai4",
+                  "一点儿|yi4 dian3 r5",
+                  "讲|jiang3",
+                  "完|wan2",
+                  "吧|ba5"
+                ],
+                "spoken": "deng3/yi2 xia4 , ni3/kan4/da4 jia1/xie3/de5 : kuai4/yi4 dian2 r5/jiang3/wan2/ba5 !",
+                "de": "Warte, schau, was alle schreiben: Mach schnell fertig!",
+                "why": "Die Zuschauer sind begeistert, nicht ungeduldig."
+              },
+              {
+                "zh": "等一下，大家都已经走了。",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "已经|yi3 jing1",
+                  "走|zou3",
+                  "了|le5"
+                ],
+                "spoken": "deng3/yi2 xia4 , da4 jia1/dou1/yi3 jing1/zou3/le5 .",
+                "de": "Warte, es sind schon alle weg.",
+                "why": "Gerade jetzt schauen besonders viele zu."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-19",
+          "who": "haoran",
+          "zh": "为什么？没有声音，有什么好看的？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "没有|mei2 you3",
+            "声音|sheng1 yin1",
+            "有|you3",
+            "什么|shen2 me5",
+            "好看|hao3 kan4",
+            "的|de5"
+          ],
+          "spoken": "wei4 shen2 me5 ? mei2 you3/sheng1 yin1 , you3/shen2 me5/hao3 kan4/de5 ?",
+          "de": "Wieso das denn? Ohne Ton, was gibt es da zu sehen?",
+          "lit": "Warum? Ohne Ton, was gibt es Schönes zu sehen?"
+        },
+        {
+          "id": "h5-cv15-20",
+          "who": "lena",
+          "zh": "因为你一边说一边笑，手也一直在动，像在演电影一样。大家都在猜你说什么。",
+          "words": [
+            "因为|yin1 wei4",
+            "你|ni3",
+            "一边|yi4 bian1",
+            "说|shuo1",
+            "一边|yi4 bian1",
+            "笑|xiao4",
+            "手|shou3",
+            "也|ye3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "动|dong4",
+            "像|xiang4",
+            "在|zai4",
+            "演|yan3",
+            "电影|dian4 ying3",
+            "一样|yi2 yang4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "猜|cai1",
+            "你|ni3",
+            "说|shuo1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "yin1 wei4/ni3/yi4 bian1/shuo1/yi4 bian1/xiao4 , shou2/ye3/yi4 zhi2/zai4/dong4 , xiang4/zai4/yan3/dian4 ying3/yi2 yang4 . da4 jia1/dou1/zai4/cai1/ni3/shuo1/shen2 me5 .",
+          "de": "Weil du beim Reden gelacht und die ganze Zeit mit den Händen geredet hast, wie in einem Film. Alle haben geraten, was du sagst.",
+          "lit": "Weil du gleichzeitig gesprochen und gelacht hast, auch die Hände haben sich die ganze Zeit bewegt, als ob du einen Film spielst. Alle raten gerade, was du sagst.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为你一直坐着不动，大家都以为你睡着了。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "你|ni3",
+                  "一直|yi4 zhi2",
+                  "坐|zuo4",
+                  "着|zhe5",
+                  "不|bu4",
+                  "动|dong4",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "以为|yi3 wei2",
+                  "你|ni3",
+                  "睡|shui4",
+                  "着|zhe5",
+                  "了|le5"
+                ],
+                "spoken": "yin1 wei4/ni3/yi4 zhi2/zuo4/zhe5/bu2/dong4 , da4 jia1/dou1/yi3 wei2/ni3/shui4/zhe5/le5 .",
+                "de": "Weil du ganz still dagesessen hast und alle dachten, du schläfst.",
+                "why": "Haoran war alles andere als still."
+              },
+              {
+                "zh": "因为你的手机比你好看。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "你|ni3",
+                  "的|de5",
+                  "手机|shou3 ji1",
+                  "比|bi3",
+                  "你好|ni3 hao3",
+                  "看|kan4"
+                ],
+                "spoken": "yin1 wei4/ni3/de5/shou3 ji1/bi2/ni2 hao3/kan4 .",
+                "de": "Weil dein Handy hübscher ist als du.",
+                "why": "Es ging um Haoran, nicht ums Handy."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv15-21",
+          "who": "xinyi",
+          "zh": "好吧，浩然，那你就别讲了，让大家猜吧！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "浩然|hao4 ran2",
+            "那|na4",
+            "你|ni3",
+            "就|jiu4",
+            "别|bie2",
+            "讲|jiang3",
+            "了|le5",
+            "让|rang4",
+            "大家|da4 jia1",
+            "猜|cai1",
+            "吧|ba5"
+          ],
+          "spoken": "hao3/ba5 , hao4 ran2 , na4/ni3/jiu4/bie2/jiang3/le5 , rang4/da4 jia1/cai1/ba5 !",
+          "de": "Na gut, Haoran, dann erzähl es eben nicht, lass sie raten!",
+          "lit": "Na gut, Haoran, dann erzähl nicht mehr, lass alle raten!"
+        },
+        {
+          "id": "h5-cv15-22",
+          "who": "haoran",
+          "zh": "不行！这个故事我一定要讲完。",
+          "words": [
+            "不行|bu4 xing2",
+            "这个|zhe4 ge5",
+            "故事|gu4 shi5",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "讲|jiang3",
+            "完|wan2"
+          ],
+          "spoken": "bu4 xing2 ! zhe4 ge5/gu4 shi5/wo3/yi2 ding4/yao4/jiang3/wan2 .",
+          "de": "Kommt nicht in Frage! Diese Geschichte erzähle ich zu Ende.",
+          "lit": "Geht nicht! Diese Geschichte will ich unbedingt zu Ende erzählen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wovon erzählt Haoran in der Sendung?",
+          "options": [
+            "wie sie vor drei Jahren die erste Folge gemacht haben",
+            "wie man Baozi faltet",
+            "wie Lena nach Peking kam"
+          ],
+          "answer": 0,
+          "at": "h5-cv15-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv15-03",
+          "q": {
+            "id": "h5-cv15-q1",
+            "zh": "丽娜在电脑上看到了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "在|zai4",
+              "电脑|dian4 nao3",
+              "上|shang4",
+              "看|kan4",
+              "到|dao4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/zai4/dian4 nao3/shang5/kan4/dao4/le5/shen2 me5 ?",
+            "de": "Was sieht Lena auf dem Laptop?"
+          },
+          "options": [
+            {
+              "id": "h5-cv15-q1a",
+              "zh": "大家都在写：没声音了。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "在|zai4",
+                "写|xie3",
+                "没|mei2",
+                "声音|sheng1 yin1",
+                "了|le5"
+              ],
+              "spoken": "da4 jia1/dou1/zai4/xie3 : mei2/sheng1 yin1/le5 .",
+              "de": "Alle schreiben: Kein Ton mehr."
+            },
+            {
+              "id": "h5-cv15-q1b",
+              "zh": "大家都在写：浩然讲得太快了。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "在|zai4",
+                "写|xie3",
+                "浩然|hao4 ran2",
+                "讲|jiang3",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "da4 jia1/dou1/zai4/xie3 : hao4 ran2/jiang3/de5/tai4/kuai4/le5 .",
+              "de": "Alle schreiben: Haoran redet zu schnell."
+            },
+            {
+              "id": "h5-cv15-q1c",
+              "zh": "电脑上什么也没有。",
+              "words": [
+                "电脑|dian4 nao3",
+                "上|shang4",
+                "什么|shen2 me5",
+                "也|ye3",
+                "没有|mei2 you3"
+              ],
+              "spoken": "dian4 nao3/shang5/shen2 me5/ye3/mei2 you3 .",
+              "de": "Auf dem Laptop ist nichts zu sehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hört Xinyi Haoran trotzdem?",
+          "options": [
+            "Sie sitzt mit ihm im Laden.",
+            "Sie hat bessere Ohren.",
+            "Sie schaut den Livestream auf dem Handy."
+          ],
+          "answer": 0,
+          "at": "h5-cv15-05"
+        },
+        {
+          "q": "Was macht Lena, statt Haoran zu unterbrechen?",
+          "options": [
+            "Sie sucht nach dem Fehler.",
+            "Sie beendet die Sendung.",
+            "Sie ruft Haorans Mutter an."
+          ],
+          "answer": 0,
+          "at": "h5-cv15-07"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv15-09",
+          "at": "h5-cv15-11",
+          "q": {
+            "id": "h5-cv15-q2",
+            "zh": "浩然的声音为什么没有了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "声音|sheng1 yin1",
+              "为什么|wei4 shen2 me5",
+              "没有|mei2 you3",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/de5/sheng1 yin1/wei4 shen2 me5/mei2 you3/le5 ?",
+            "de": "Warum ist Haorans Stimme weg?"
+          },
+          "options": [
+            {
+              "id": "h5-cv15-q2a",
+              "zh": "他的手机没有话费了，不能上网。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "手机|shou3 ji1",
+                "没有|mei2 you3",
+                "话费|hua4 fei4",
+                "了|le5",
+                "不|bu4",
+                "能|neng2",
+                "上网|shang4 wang3"
+              ],
+              "spoken": "ta1/de5/shou3 ji1/mei2 you3/hua4 fei4/le5 , bu4/neng2/shang4 wang3 .",
+              "de": "Sein Handy hat kein Guthaben mehr und kein Netz."
+            },
+            {
+              "id": "h5-cv15-q2b",
+              "zh": "丽娜的电脑坏了。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "电脑|dian4 nao3",
+                "坏|huai4",
+                "了|le5"
+              ],
+              "spoken": "li4 na4/de5/dian4 nao3/huai4/le5 .",
+              "de": "Lenas Laptop ist kaputt."
+            },
+            {
+              "id": "h5-cv15-q2c",
+              "zh": "浩然说话的声音太小了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "说话|shuo1 hua4",
+                "的|de5",
+                "声音|sheng1 yin1",
+                "太|tai4",
+                "小|xiao3",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/shuo1 hua4/de5/sheng1 yin1/tai4/xiao3/le5 .",
+              "de": "Haoran spricht zu leise."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv15-11",
+          "gap": 13,
+          "wrong": [
+            "上传|shang4 chuan2",
+            "下载|xia4 zai4"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv15-15"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv15-18",
+          "at": "h5-cv15-20",
+          "q": {
+            "id": "h5-cv15-q3",
+            "zh": "大家觉得刚才那两分钟怎么样？",
+            "words": [
+              "大家|da4 jia1",
+              "觉得|jue2 de5",
+              "刚才|gang1 cai2",
+              "那|na4",
+              "两|liang3",
+              "分钟|fen1 zhong1",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "da4 jia1/jue2 de5/gang1 cai2/na4/liang3/fen1 zhong1/zen3 me5 yang4 ?",
+            "de": "Was halten die Zuschauer von den zwei Minuten eben?"
+          },
+          "options": [
+            {
+              "id": "h5-cv15-q3a",
+              "zh": "是今天最有意思的。",
+              "words": [
+                "是|shi4",
+                "今天|jin1 tian1",
+                "最|zui4",
+                "有意思|you3 yi4 si5",
+                "的|de5"
+              ],
+              "spoken": "shi4/jin1 tian1/zui4/you3 yi4 si5/de5 .",
+              "de": "Das waren die besten heute."
+            },
+            {
+              "id": "h5-cv15-q3b",
+              "zh": "太长了，没意思。",
+              "words": [
+                "太|tai4",
+                "长|chang2",
+                "了|le5",
+                "没意思|mei2 yi4 si5"
+              ],
+              "spoken": "tai4/chang2/le5 , mei2 yi4 si5 .",
+              "de": "Zu lang und langweilig."
+            },
+            {
+              "id": "h5-cv15-q3c",
+              "zh": "他们什么也没看见。",
+              "words": [
+                "他们|ta1 men5",
+                "什么|shen2 me5",
+                "也|ye3",
+                "没|mei2",
+                "看见|kan4 jian4"
+              ],
+              "spoken": "ta1 men5/shen2 me5/ye3/mei2/kan4 jian4 .",
+              "de": "Sie haben nichts gesehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv15-03",
+            "h5-cv15-09",
+            "h5-cv15-11",
+            "h5-cv15-20"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "话费|hua4 fei4",
+            "充值|chong1 zhi2",
+            "录|lu4",
+            "显然|xian3 ran2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

@@ -634,6 +634,48 @@
         "进入|jin4 ru4",
         "加入|jia1 ru4"
       ]
+    },
+    "纪念日|ji4 nian4 ri4": {
+      "wrong": [
+        "节日|jie2 ri4",
+        "生日|sheng1 ri4",
+        "日记|ri4 ji4"
+      ]
+    },
+    "电视台|dian4 shi4 tai2": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "平台|ping2 tai2",
+        "电脑|dian4 nao3"
+      ]
+    },
+    "音量|yin1 liang4": {
+      "wrong": [
+        "声音|sheng1 yin1",
+        "数量|shu4 liang4",
+        "音乐|yin1 yue4"
+      ]
+    },
+    "话费|hua4 fei4": {
+      "wrong": [
+        "电话|dian4 hua4",
+        "费用|fei4 yong5",
+        "说话|shuo1 hua4"
+      ]
+    },
+    "近日|jin4 ri4": {
+      "wrong": [
+        "附近|fu4 jin4",
+        "日期|ri4 qi1",
+        "节日|jie2 ri4"
+      ]
+    },
+    "今日|jin1 ri4": {
+      "wrong": [
+        "今年|jin1 nian2",
+        "日子|ri4 zi5",
+        "生日|sheng1 ri4"
+      ]
     }
   }
 }

@@ -13643,6 +13643,1005 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc15",
+      "title": "Die erste Live-Sendung",
+      "scene": "Nach der Panne begrüßen Xinyi und Haoran ihre Gäste, und Lena liest Fragen der Zuschauer vor.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "jizhe": {
+          "name": "记者",
+          "de": "die Journalistin",
+          "voice": "f"
+        },
+        "laoshi": {
+          "name": "老师",
+          "de": "der Dokumentarfilmer",
+          "voice": "m"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc15-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收看我们的第一次直播！今天是我们播客的三周年。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收看|shou1 kan4",
+            "我们|wo3 men5",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "直播|zhi2 bo1",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "播客|bo1 ke4",
+            "的|de5",
+            "三|san1",
+            "周年|zhou1 nian2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 kan4/wo3 men5/de5/di4/yi1/ci4/zhi2 bo1 ! jin1 tian1/shi4/wo3 men5/bo1 ke4/de5/san1/zhou1 nian2 .",
+          "de": "Hallo zusammen und willkommen zu unserer ersten Live-Sendung! Heute wird unser Podcast drei Jahre alt.",
+          "lit": "Hallo alle, willkommen beim Anschauen unseres ersten Livestreams! Heute ist der dritte Jahrestag unseres Podcasts."
+        },
+        {
+          "id": "h5-pc15-02",
+          "who": "haoran",
+          "zh": "我是浩然。刚才我们的声音出了一点儿问题，对不起大家。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "刚才|gang1 cai2",
+            "我们|wo3 men5",
+            "的|de5",
+            "声音|sheng1 yin1",
+            "出|chu1",
+            "了|le5",
+            "一点儿|yi4 dian3 r5",
+            "问题|wen4 ti2",
+            "对不起|dui4 bu5 qi3",
+            "大家|da4 jia1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . gang1 cai2/wo3 men5/de5/sheng1 yin1/chu1/le5/yi4 dian3 r5/wen4 ti2 , dui4 bu5 qi3/da4 jia1 .",
+          "de": "Ich bin Haoran. Eben hatten wir ein kleines Problem mit dem Ton, entschuldigt bitte.",
+          "lit": "Ich bin Haoran. Gerade ist bei unserem Ton ein kleines Problem aufgetreten, Entschuldigung an alle."
+        },
+        {
+          "id": "h5-pc15-03",
+          "who": "xinyi",
+          "zh": "今天我们请来了两位嘉宾。第一位是记者，去年她写过一篇关于我们的报道。",
+          "words": [
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "两|liang3",
+            "位|wei4",
+            "嘉宾|jia1 bin1",
+            "第|di4",
+            "一|yi1",
+            "位|wei4",
+            "是|shi4",
+            "记者|ji4 zhe3",
+            "去年|qu4 nian2",
+            "她|ta1",
+            "写|xie3",
+            "过|guo5",
+            "一|yi1",
+            "篇|pian1",
+            "关于|guan1 yu2",
+            "我们|wo3 men5",
+            "的|de5",
+            "报道|bao4 dao4"
+          ],
+          "spoken": "jin1 tian1/wo3 men5/qing3/lai2/le5/liang3/wei4/jia1 bin1 . di4/yi1/wei4/shi4/ji4 zhe3 , qu4 nian2/ta1/xie3/guo5/yi4/pian1/guan1 yu2/wo3 men5/de5/bao4 dao4 .",
+          "de": "Heute haben wir zwei Gäste. Die erste ist Journalistin, sie hat letztes Jahr einen Bericht über uns geschrieben.",
+          "lit": "Heute haben wir zwei Gäste eingeladen. Die erste ist Journalistin, letztes Jahr hat sie einen Bericht über uns geschrieben."
+        },
+        {
+          "id": "h5-pc15-04",
+          "who": "jizhe",
+          "zh": "大家好！那次采访以后，我每个星期都听你们的播客。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "那|na4",
+            "次|ci4",
+            "采访|cai3 fang3",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "听|ting1",
+            "你们|ni3 men5",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "da4 jia1/hao3 ! na4/ci4/cai2 fang2/yi3 hou4 , wo2/mei3/ge5/xing1 qi1/dou1/ting1/ni3 men5/de5/bo1 ke4 .",
+          "de": "Hallo zusammen! Seit dem Interview höre ich euren Podcast jede Woche.",
+          "lit": "Hallo alle! Nach dem Interview damals höre ich jede Woche euren Podcast."
+        },
+        {
+          "id": "h5-pc15-05",
+          "who": "xinyi",
+          "zh": "第二位嘉宾是一位拍纪录片的老师。这两个月，他一直在浩然的店里拍摄。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "位|wei4",
+            "嘉宾|jia1 bin1",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "拍|pai1",
+            "纪录片|ji4 lu4 pian4",
+            "的|de5",
+            "老师|lao3 shi1",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "月|yue4",
+            "他|ta1",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "拍摄|pai1 she4"
+          ],
+          "spoken": "di4/er4/wei4/jia1 bin1/shi4/yi2/wei4/pai1/ji4 lu4 pian4/de5/lao3 shi1 . zhe4/liang3/ge5/yue4 , ta1/yi4 zhi2/zai4/hao4 ran2/de5/dian4/li5/pai1 she4 .",
+          "de": "Unser zweiter Gast dreht Dokumentarfilme. Seit zwei Monaten filmt er in Haorans Laden.",
+          "lit": "Der zweite Gast ist ein Lehrer, der Dokumentarfilme dreht. In diesen zwei Monaten hat er die ganze Zeit in Haorans Laden gefilmt."
+        },
+        {
+          "id": "h5-pc15-06",
+          "who": "laoshi",
+          "zh": "大家好。我只会拍，不会说，今天是浩然请了三次我才来的。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "只|zhi3",
+            "会|hui4",
+            "拍|pai1",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "请|qing3",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "我|wo3",
+            "才|cai2",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "da4 jia1/hao3 . wo2/zhi3/hui4/pai1 , bu2/hui4/shuo1 , jin1 tian1/shi4/hao4 ran2/qing3/le5/san1/ci4/wo3/cai2/lai2/de5 .",
+          "de": "Hallo zusammen. Ich kann nur filmen, nicht reden. Haoran musste mich dreimal fragen, bis ich gekommen bin.",
+          "lit": "Hallo alle. Ich kann nur filmen, nicht sprechen, heute bin ich erst gekommen, nachdem Haoran mich dreimal eingeladen hat."
+        },
+        {
+          "id": "h5-pc15-07",
+          "who": "lena",
+          "zh": "欣怡，问题太多了，我一个人浏览不完，先选几个吧。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "问题|wen4 ti2",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "浏览|liu2 lan3",
+            "不|bu4",
+            "完|wan2",
+            "先|xian1",
+            "选|xuan3",
+            "几|ji3",
+            "个|ge4",
+            "吧|ba5"
+          ],
+          "spoken": "xin1 yi2 , wen4 ti2/tai4/duo1/le5 , wo3/yi2/ge5/ren2/liu2 lan3/bu4/wan2 , xian1/xuan2/ji3/ge5/ba5 .",
+          "de": "Xinyi, es sind so viele Fragen, ich komme mit dem Lesen nicht hinterher. Ich suche ein paar aus.",
+          "lit": "Xinyi, die Fragen sind zu viele, allein werde ich mit dem Durchsehen nicht fertig, ich wähle zuerst ein paar aus."
+        },
+        {
+          "id": "h5-pc15-08",
+          "who": "lena",
+          "zh": "第一个问题是给记者的：现在的年轻人为什么喜欢听播客？",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "是|shi4",
+            "给|gei3",
+            "记者|ji4 zhe3",
+            "的|de5",
+            "现在|xian4 zai4",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "为什么|wei4 shen2 me5",
+            "喜欢|xi3 huan5",
+            "听|ting1",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "di4/yi1/ge5/wen4 ti2/shi4/gei3/ji4 zhe3/de5 : xian4 zai4/de5/nian2 qing1/ren2/wei4 shen2 me5/xi3 huan5/ting1/bo1 ke4 ?",
+          "de": "Die erste Frage geht an die Journalistin: Warum hören junge Leute heute so gern Podcasts?",
+          "lit": "Die erste Frage ist für die Journalistin: Warum hören die jungen Leute heute gern Podcasts?"
+        },
+        {
+          "id": "h5-pc15-09",
+          "who": "jizhe",
+          "zh": "我觉得播客又是学习，又是娱乐。你可以一边做饭，一边听别人分享自己的生活。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "播客|bo1 ke4",
+            "又|you4",
+            "是|shi4",
+            "学习|xue2 xi2",
+            "又|you4",
+            "是|shi4",
+            "娱乐|yu2 le4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "一边|yi4 bian1",
+            "做饭|zuo4 fan4",
+            "一边|yi4 bian1",
+            "听|ting1",
+            "别人|bie2 ren2",
+            "分享|fen1 xiang3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "生活|sheng1 huo2"
+          ],
+          "spoken": "wo3/jue2 de5/bo1 ke4/you4/shi4/xue2 xi2 , you4/shi4/yu2 le4 . ni2/ke2 yi3/yi4 bian1/zuo4 fan4 , yi4 bian1/ting1/bie2 ren2/fen1 xiang3/zi4 ji3/de5/sheng1 huo2 .",
+          "de": "Ich finde, Podcasts sind Lernen und Unterhaltung zugleich. Man kann beim Kochen zuhören, wie andere von ihrem Leben erzählen.",
+          "lit": "Ich finde, Podcasts sind sowohl Lernen als auch Unterhaltung. Du kannst gleichzeitig kochen und hören, wie andere ihr eigenes Leben teilen."
+        },
+        {
+          "id": "h5-pc15-10",
+          "who": "jizhe",
+          "zh": "这几年，播客在中国越来越普及，好的节目传播得很快。",
+          "words": [
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "播客|bo1 ke4",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "普及|pu3 ji2",
+            "好|hao3",
+            "的|de5",
+            "节目|jie2 mu4",
+            "传播|chuan2 bo1",
+            "得|de5",
+            "很|hen3",
+            "快|kuai4"
+          ],
+          "spoken": "zhe4/ji3/nian2 , bo1 ke4/zai4/zhong1 guo2/yue4/lai2/yue4/pu3 ji2 , hao3/de5/jie2 mu4/chuan2 bo1/de5/hen3/kuai4 .",
+          "de": "In den letzten Jahren werden Podcasts in China immer verbreiteter, und gute Sendungen sprechen sich schnell herum.",
+          "lit": "In diesen Jahren werden Podcasts in China immer verbreiteter, gute Sendungen verbreiten sich sehr schnell."
+        },
+        {
+          "id": "h5-pc15-11",
+          "who": "lena",
+          "zh": "第二个问题是给老师的：您为什么要拍老街上的小店？",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "是|shi4",
+            "给|gei3",
+            "老师|lao3 shi1",
+            "的|de5",
+            "您|nin2",
+            "为什么|wei4 shen2 me5",
+            "要|yao4",
+            "拍|pai1",
+            "老|lao3",
+            "街|jie1",
+            "上|shang4",
+            "的|de5",
+            "小|xiao3",
+            "店|dian4"
+          ],
+          "spoken": "di4/er4/ge5/wen4 ti2/shi4/gei2/lao3 shi1/de5 : nin2/wei4 shen2 me5/yao4/pai1/lao3/jie1/shang5/de5/xiao3/dian4 ?",
+          "de": "Die zweite Frage geht an unseren Filmemacher: Warum filmen Sie die kleinen Läden in den alten Straßen?",
+          "lit": "Die zweite Frage ist für den Lehrer: Warum wollen Sie die kleinen Läden in den alten Straßen filmen?"
+        },
+        {
+          "id": "h5-pc15-12",
+          "who": "laoshi",
+          "zh": "因为老街上的小店越来越少了。我想用纪录片把它们的故事传递下去。",
+          "words": [
+            "因为|yin1 wei4",
+            "老|lao3",
+            "街|jie1",
+            "上|shang4",
+            "的|de5",
+            "小|xiao3",
+            "店|dian4",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "少|shao3",
+            "了|le5",
+            "我|wo3",
+            "想|xiang3",
+            "用|yong4",
+            "纪录片|ji4 lu4 pian4",
+            "把|ba3",
+            "它们|ta1 men5",
+            "的|de5",
+            "故事|gu4 shi5",
+            "传递|chuan2 di4",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "yin1 wei4/lao3/jie1/shang5/de5/xiao3/dian4/yue4/lai2/yue4/shao3/le5 . wo2/xiang3/yong4/ji4 lu4 pian4/ba3/ta1 men5/de5/gu4 shi5/chuan2 di4/xia4 qu5 .",
+          "de": "Weil es in den alten Straßen immer weniger kleine Läden gibt. Mit dem Film möchte ich ihre Geschichten weitergeben.",
+          "lit": "Weil die kleinen Läden in den alten Straßen immer weniger werden. Ich will mit dem Dokumentarfilm ihre Geschichten weitergeben."
+        },
+        {
+          "id": "h5-pc15-13",
+          "who": "laoshi",
+          "zh": "浩然的店就是一个好例子：每天早上，很多老人在窗台前买包子，跟他说几句，问问家里的事。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "店|dian4",
+            "就是|jiu4 shi4",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "例子|li4 zi5",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "很|hen3",
+            "多|duo1",
+            "老人|lao3 ren2",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "前|qian2",
+            "买|mai3",
+            "包子|bao1 zi5",
+            "跟|gen1",
+            "他|ta1",
+            "说|shuo1",
+            "几|ji3",
+            "句|ju4",
+            "问问|wen4 wen5",
+            "家|jia1",
+            "里|li3",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "hao4 ran2/de5/dian4/jiu4 shi4/yi2/ge5/hao3/li4 zi5 : mei3/tian1/zao3 shang5 , hen3/duo1/lao3 ren2/zai4/chuang1 tai2/qian2/mai3/bao1 zi5 , gen1/ta1/shuo1/ji3/ju4 , wen4 wen5/jia1/li5/de5/shi4 .",
+          "de": "Haorans Laden ist ein gutes Beispiel: Jeden Morgen kaufen viele alte Leute an der Fensterbank Baozi, plaudern ein bisschen mit ihm und fragen nach der Familie.",
+          "lit": "Haorans Laden ist genau ein gutes Beispiel: Jeden Morgen kaufen viele alte Leute vor der Fensterbank Baozi, sagen ein paar Sätze zu ihm und fragen nach den Dingen zu Hause."
+        },
+        {
+          "id": "h5-pc15-14",
+          "who": "xinyi",
+          "zh": "浩然，有人留言称赞你，说你今天发挥得特别好。",
+          "words": [
+            "浩然|hao4 ran2",
+            "有|you3",
+            "人|ren2",
+            "留言|liu2 yan2",
+            "称赞|cheng1 zan4",
+            "你|ni3",
+            "说|shuo1",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "发挥|fa1 hui1",
+            "得|de5",
+            "特别|te4 bie2",
+            "好|hao3"
+          ],
+          "spoken": "hao4 ran2 , you3/ren2/liu2 yan2/cheng1 zan4/ni3 , shuo1/ni3/jin1 tian1/fa1 hui1/de5/te4 bie2/hao3 .",
+          "de": "Haoran, jemand lobt dich und schreibt, du warst heute besonders gut.",
+          "lit": "Haoran, jemand hat eine Nachricht hinterlassen und dich gelobt, er sagt, du hast heute besonders gut abgeschnitten."
+        },
+        {
+          "id": "h5-pc15-15",
+          "who": "haoran",
+          "zh": "谢谢！今天大家说什么就是什么。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "今天|jin1 tian1",
+            "大家|da4 jia1",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "就是|jiu4 shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "xie4 xie5 ! jin1 tian1/da4 jia1/shuo1/shen2 me5/jiu4 shi4/shen2 me5 .",
+          "de": "Danke! Heute gilt, was ihr sagt.",
+          "lit": "Danke! Heute ist, was alle sagen, das, was gilt."
+        },
+        {
+          "id": "h5-pc15-16",
+          "who": "lena",
+          "zh": "那我读下一个问题：浩然，你的女朋友是谁？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "读|du2",
+            "下|xia4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "na4/wo3/du2/xia4/yi2/ge5/wen4 ti2 : hao4 ran2 , ni3/de5/nv3 peng2 you5/shi4/shei2 ?",
+          "de": "Dann lese ich die nächste Frage vor: Haoran, wer ist deine Freundin?",
+          "lit": "Dann lese ich die nächste Frage: Haoran, wer ist deine Freundin?"
+        },
+        {
+          "id": "h5-pc15-17",
+          "who": "haoran",
+          "zh": "这个……这个问题……我们下一次再说吧。",
+          "words": [
+            "这个|zhe4 ge5",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我们|wo3 men5",
+            "下|xia4",
+            "一|yi1",
+            "次|ci4",
+            "再说|zai4 shuo1",
+            "吧|ba5"
+          ],
+          "spoken": "zhe4 ge5/zhe4 ge5/wen4 ti2/wo3 men5/xia4/yi2/ci4/zai4 shuo1/ba5 .",
+          "de": "Also … diese Frage … die heben wir uns fürs nächste Mal auf.",
+          "lit": "Das … diese Frage … sprechen wir doch nächstes Mal darüber."
+        },
+        {
+          "id": "h5-pc15-18",
+          "who": "xinyi",
+          "zh": "不行！你刚才说了，今天大家说什么就是什么。",
+          "words": [
+            "不行|bu4 xing2",
+            "你|ni3",
+            "刚才|gang1 cai2",
+            "说|shuo1",
+            "了|le5",
+            "今天|jin1 tian1",
+            "大家|da4 jia1",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "就是|jiu4 shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "bu4 xing2 ! ni3/gang1 cai2/shuo1/le5 , jin1 tian1/da4 jia1/shuo1/shen2 me5/jiu4 shi4/shen2 me5 .",
+          "de": "Nichts da! Du hast eben gesagt, heute gilt, was alle sagen.",
+          "lit": "Geht nicht! Du hast gerade gesagt, heute ist, was alle sagen, das, was gilt."
+        },
+        {
+          "id": "h5-pc15-19",
+          "who": "xiaoyu",
+          "zh": "他不说，那我来说吧。是我。",
+          "words": [
+            "他|ta1",
+            "不|bu4",
+            "说|shuo1",
+            "那|na4",
+            "我|wo3",
+            "来|lai2",
+            "说|shuo1",
+            "吧|ba5",
+            "是|shi4",
+            "我|wo3"
+          ],
+          "spoken": "ta1/bu4/shuo1 , na4/wo3/lai2/shuo1/ba5 . shi4/wo3 .",
+          "de": "Wenn er es nicht sagt, sage ich es eben. Ich bin es.",
+          "lit": "Er sagt es nicht, dann sage ich es. Ich bin es."
+        },
+        {
+          "id": "h5-pc15-20",
+          "who": "lena",
+          "zh": "晓雨走进画面了！留言多得我看不完了。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "走|zou3",
+            "进|jin4",
+            "画面|hua4 mian4",
+            "了|le5",
+            "留言|liu2 yan2",
+            "多|duo1",
+            "得|de5",
+            "我|wo3",
+            "看|kan4",
+            "不|bu4",
+            "完|wan2",
+            "了|le5"
+          ],
+          "spoken": "xiao2 yu2/zou3/jin4/hua4 mian4/le5 ! liu2 yan2/duo1/de5/wo3/kan4/bu4/wan2/le5 .",
+          "de": "Xiaoyu ist im Bild! Jetzt kommen so viele Nachrichten, dass ich nicht mehr mitkomme.",
+          "lit": "Xiaoyu ist ins Bild gekommen! Die Nachrichten sind so viele, dass ich mit dem Lesen nicht fertig werde."
+        },
+        {
+          "id": "h5-pc15-21",
+          "who": "xiaoyu",
+          "zh": "大家好，我是晓雨。我很少来播客，可是今天是三周年，我一定要来。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "晓雨|xiao3 yu3",
+            "我|wo3",
+            "很|hen3",
+            "少|shao3",
+            "来|lai2",
+            "播客|bo1 ke4",
+            "可是|ke3 shi4",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "三|san1",
+            "周年|zhou1 nian2",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "来|lai2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xiao2 yu3 . wo2/hen2/shao3/lai2/bo1 ke4 , ke3 shi4/jin1 tian1/shi4/san1/zhou1 nian2 , wo3/yi2 ding4/yao4/lai2 .",
+          "de": "Hallo zusammen, ich bin Xiaoyu. Ich bin selten im Podcast, aber heute ist der dritte Jahrestag, da musste ich kommen.",
+          "lit": "Hallo alle, ich bin Xiaoyu. Ich komme selten in den Podcast, aber heute ist der dritte Jahrestag, ich wollte unbedingt kommen."
+        },
+        {
+          "id": "h5-pc15-22",
+          "who": "haoran",
+          "zh": "好吧，以后晓雨说什么就是什么！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "以后|yi3 hou4",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "就是|jiu4 shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao3/ba5 , yi3 hou4/xiao2 yu3/shuo1/shen2 me5/jiu4 shi4/shen2 me5 !",
+          "de": "Na gut, ab jetzt gilt, was Xiaoyu sagt!",
+          "lit": "Na gut, in Zukunft ist, was Xiaoyu sagt, das, was gilt!"
+        },
+        {
+          "id": "h5-pc15-23",
+          "who": "xinyi",
+          "zh": "时间差不多了。感谢两位嘉宾，感谢丽娜，也感谢所有收看直播的朋友。",
+          "words": [
+            "时间|shi2 jian1",
+            "差不多|cha4 bu5 duo1",
+            "了|le5",
+            "感谢|gan3 xie4",
+            "两|liang3",
+            "位|wei4",
+            "嘉宾|jia1 bin1",
+            "感谢|gan3 xie4",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "感谢|gan3 xie4",
+            "所有|suo3 you3",
+            "收看|shou1 kan4",
+            "直播|zhi2 bo1",
+            "的|de5",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "shi2 jian1/cha4 bu5 duo1/le5 . gan3 xie4/liang3/wei4/jia1 bin1 , gan3 xie4/li4 na4 , ye2/gan3 xie4/suo2 you3/shou1 kan4/zhi2 bo1/de5/peng2 you5 .",
+          "de": "Unsere Zeit ist fast um. Danke an unsere zwei Gäste, danke an Lena und an alle, die zugeschaut haben.",
+          "lit": "Die Zeit ist ungefähr um. Wir danken den zwei Gästen, wir danken Lena, und wir danken auch allen Freunden, die den Livestream angeschaut haben."
+        },
+        {
+          "id": "h5-pc15-24",
+          "who": "jizhe",
+          "zh": "谢谢你们！下一次我再来采访你们。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你们|ni3 men5",
+            "下|xia4",
+            "一|yi1",
+            "次|ci4",
+            "我|wo3",
+            "再|zai4",
+            "来|lai2",
+            "采访|cai3 fang3",
+            "你们|ni3 men5"
+          ],
+          "spoken": "xie4 xie5/ni3 men5 ! xia4/yi2/ci4/wo3/zai4/lai2/cai2 fang2/ni3 men5 .",
+          "de": "Danke euch! Nächstes Mal komme ich wieder zum Interview.",
+          "lit": "Danke euch! Nächstes Mal komme ich wieder, um euch zu interviewen."
+        },
+        {
+          "id": "h5-pc15-25",
+          "who": "laoshi",
+          "zh": "今天的画面，我也都拍下来了，以后会放在纪录片里。",
+          "words": [
+            "今天|jin1 tian1",
+            "的|de5",
+            "画面|hua4 mian4",
+            "我|wo3",
+            "也|ye3",
+            "都|dou1",
+            "拍|pai1",
+            "下来|xia4 lai2",
+            "了|le5",
+            "以后|yi3 hou4",
+            "会|hui4",
+            "放|fang4",
+            "在|zai4",
+            "纪录片|ji4 lu4 pian4",
+            "里|li3"
+          ],
+          "spoken": "jin1 tian1/de5/hua4 mian4 , wo2/ye3/dou1/pai1/xia4 lai5/le5 , yi3 hou4/hui4/fang4/zai4/ji4 lu4 pian4/li3 .",
+          "de": "Ich habe heute übrigens alles mitgefilmt, das kommt später in den Dokumentarfilm.",
+          "lit": "Die Bilder von heute habe ich auch alle aufgenommen, später kommen sie in den Dokumentarfilm."
+        },
+        {
+          "id": "h5-pc15-26",
+          "who": "haoran",
+          "zh": "真的？那我以后要穿得更干净一点儿！",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "那|na4",
+            "我|wo3",
+            "以后|yi3 hou4",
+            "要|yao4",
+            "穿|chuan1",
+            "得|de5",
+            "更|geng4",
+            "干净|gan1 jing4",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "zhen1/de5 ? na4/wo2/yi3 hou4/yao4/chuan1/de5/geng4/gan1 jing4/yi4 dian3 r5 !",
+          "de": "Echt? Dann muss ich mich ab jetzt noch ordentlicher anziehen!",
+          "lit": "Wirklich? Dann will ich mich in Zukunft noch etwas sauberer anziehen!"
+        },
+        {
+          "id": "h5-pc15-27",
+          "who": "xinyi",
+          "zh": "今日的直播就到这里。我们下个星期六晚上八点见！",
+          "words": [
+            "今日|jin1 ri4",
+            "的|de5",
+            "直播|zhi2 bo1",
+            "就|jiu4",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "我们|wo3 men5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "晚上|wan3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "见|jian4"
+          ],
+          "spoken": "jin1 ri4/de5/zhi2 bo1/jiu4/dao4/zhe4 li5 . wo3 men5/xia4/ge5/xing1 qi1/liu4/wan3 shang5/ba1/dian3/jian4 !",
+          "de": "Das war unsere Sendung für heute. Bis nächsten Samstag um acht Uhr abends!",
+          "lit": "Der heutige Livestream geht bis hierher. Wir sehen uns nächsten Samstag um acht Uhr abends!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was feiern Xinyi und Haoran heute?",
+          "options": [
+            "den dritten Jahrestag ihres Podcasts",
+            "die Eröffnung von Haorans Laden",
+            "Lenas Geburtstag"
+          ],
+          "answer": 0,
+          "at": "h5-pc15-01"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc15-03",
+          "at": "h5-pc15-04",
+          "q": {
+            "id": "h5-pc15-q1",
+            "zh": "第一位嘉宾是谁？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "位|wei4",
+              "嘉宾|jia1 bin1",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "di4/yi1/wei4/jia1 bin1/shi4/shei2 ?",
+            "de": "Wer ist der erste Gast?"
+          },
+          "options": [
+            {
+              "id": "h5-pc15-q1a",
+              "zh": "去年写过他们的报道的记者。",
+              "words": [
+                "去年|qu4 nian2",
+                "写|xie3",
+                "过|guo5",
+                "他们|ta1 men5",
+                "的|de5",
+                "报道|bao4 dao4",
+                "的|de5",
+                "记者|ji4 zhe3"
+              ],
+              "spoken": "qu4 nian2/xie3/guo5/ta1 men5/de5/bao4 dao4/de5/ji4 zhe3 .",
+              "de": "Die Journalistin, die letztes Jahr über sie berichtet hat."
+            },
+            {
+              "id": "h5-pc15-q1b",
+              "zh": "浩然店里的马师傅。",
+              "words": [
+                "浩然|hao4 ran2",
+                "店|dian4",
+                "里|li3",
+                "的|de5",
+                "马|ma3",
+                "师傅|shi1 fu5"
+              ],
+              "spoken": "hao4 ran2/dian4/li5/de5/ma3/shi1 fu5 .",
+              "de": "Meister Ma aus Haorans Laden."
+            },
+            {
+              "id": "h5-pc15-q1c",
+              "zh": "丽娜的老师。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "li4 na4/de5/lao3 shi1 .",
+              "de": "Lenas Lehrerin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist der Dokumentarfilmer gekommen?",
+          "options": [
+            "Haoran hat ihn dreimal eingeladen.",
+            "Er wollte Baozi kaufen.",
+            "Er moderiert die Sendung."
+          ],
+          "answer": 0,
+          "at": "h5-pc15-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc15-07",
+          "gap": 9,
+          "wrong": [
+            "传播|chuan2 bo1",
+            "称赞|cheng1 zan4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc15-08",
+          "at": "h5-pc15-09",
+          "q": {
+            "id": "h5-pc15-q2",
+            "zh": "记者为什么觉得年轻人喜欢听播客？",
+            "words": [
+              "记者|ji4 zhe3",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "年轻|nian2 qing1",
+              "人|ren2",
+              "喜欢|xi3 huan5",
+              "听|ting1",
+              "播客|bo1 ke4"
+            ],
+            "spoken": "ji4 zhe3/wei4 shen2 me5/jue2 de5/nian2 qing1/ren2/xi3 huan5/ting1/bo1 ke4 ?",
+            "de": "Warum hören junge Leute laut der Journalistin gern Podcasts?"
+          },
+          "options": [
+            {
+              "id": "h5-pc15-q2a",
+              "zh": "播客又是学习，又是娱乐。",
+              "words": [
+                "播客|bo1 ke4",
+                "又|you4",
+                "是|shi4",
+                "学习|xue2 xi2",
+                "又|you4",
+                "是|shi4",
+                "娱乐|yu2 le4"
+              ],
+              "spoken": "bo1 ke4/you4/shi4/xue2 xi2 , you4/shi4/yu2 le4 .",
+              "de": "Podcasts sind Lernen und Unterhaltung zugleich."
+            },
+            {
+              "id": "h5-pc15-q2b",
+              "zh": "播客不用花钱。",
+              "words": [
+                "播客|bo1 ke4",
+                "不用|bu2 yong4",
+                "花|hua1",
+                "钱|qian2"
+              ],
+              "spoken": "bo1 ke4/bu2 yong4/hua1/qian2 .",
+              "de": "Podcasts kosten nichts."
+            },
+            {
+              "id": "h5-pc15-q2c",
+              "zh": "年轻人不喜欢看书。",
+              "words": [
+                "年轻|nian2 qing1",
+                "人|ren2",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "看|kan4",
+                "书|shu1"
+              ],
+              "spoken": "nian2 qing1/ren2/bu4/xi3 huan5/kan4/shu1 .",
+              "de": "Junge Leute lesen nicht gern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum filmt er die kleinen Läden in den alten Straßen?",
+          "options": [
+            "Es gibt immer weniger davon.",
+            "Sie sind besonders billig.",
+            "Er wohnt dort."
+          ],
+          "answer": 0,
+          "at": "h5-pc15-12"
+        },
+        {
+          "q": "Was tun die alten Leute morgens an Haorans Fensterbank?",
+          "options": [
+            "Sie kaufen Baozi und plaudern mit ihm.",
+            "Sie filmen den Laden.",
+            "Sie helfen beim Falten."
+          ],
+          "answer": 0,
+          "at": "h5-pc15-13"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc15-18"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc15-16",
+          "at": "h5-pc15-19",
+          "q": {
+            "id": "h5-pc15-q3",
+            "zh": "浩然的女朋友是谁？谁回答了这个问题？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "女朋友|nv3 peng2 you5",
+              "是|shi4",
+              "谁|shei2",
+              "谁|shei2",
+              "回答|hui2 da2",
+              "了|le5",
+              "这个|zhe4 ge5",
+              "问题|wen4 ti2"
+            ],
+            "spoken": "hao4 ran2/de5/nv3 peng2 you5/shi4/shei2 ? shei2/hui2 da2/le5/zhe4 ge5/wen4 ti2 ?",
+            "de": "Wer ist Haorans Freundin, und wer hat die Frage beantwortet?"
+          },
+          "options": [
+            {
+              "id": "h5-pc15-q3a",
+              "zh": "是晓雨，她自己回答的。",
+              "words": [
+                "是|shi4",
+                "晓雨|xiao3 yu3",
+                "她|ta1",
+                "自己|zi4 ji3",
+                "回答|hui2 da2",
+                "的|de5"
+              ],
+              "spoken": "shi4/xiao2 yu3 , ta1/zi4 ji3/hui2 da2/de5 .",
+              "de": "Xiaoyu, sie hat selbst geantwortet."
+            },
+            {
+              "id": "h5-pc15-q3b",
+              "zh": "是丽娜，浩然回答的。",
+              "words": [
+                "是|shi4",
+                "丽娜|li4 na4",
+                "浩然|hao4 ran2",
+                "回答|hui2 da2",
+                "的|de5"
+              ],
+              "spoken": "shi4/li4 na4 , hao4 ran2/hui2 da2/de5 .",
+              "de": "Lena, Haoran hat geantwortet."
+            },
+            {
+              "id": "h5-pc15-q3c",
+              "zh": "浩然没有女朋友。",
+              "words": [
+                "浩然|hao4 ran2",
+                "没有|mei2 you3",
+                "女朋友|nv3 peng2 you5"
+              ],
+              "spoken": "hao4 ran2/mei2 you2/nv3 peng2 you5 .",
+              "de": "Haoran hat keine Freundin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht der Dokumentarfilmer mit den Bildern von heute?",
+          "options": [
+            "Sie kommen in seinen Dokumentarfilm.",
+            "Er löscht sie.",
+            "Er schenkt sie Xiaoyu."
+          ],
+          "answer": 0,
+          "at": "h5-pc15-25"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc15-04",
+            "h5-pc15-09",
+            "h5-pc15-12",
+            "h5-pc15-21"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
