@@ -11224,6 +11224,796 @@
       }
     },
     {
+      "id": "h5-st16",
+      "title": "Der letzte Abend",
+      "scene": "Am letzten Abend des Semesters treffen sich alle in Haorans Laden, und Xinyi ist auffällig still.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st16-01",
+          "zh": "学期的最后一个晚上，窗台包子七点就关了门，可是店里比白天还热闹。",
+          "words": [
+            "学期|xue2 qi1",
+            "的|de5",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "七|qi1",
+            "点|dian3",
+            "就|jiu4",
+            "关|guan1",
+            "了|le5",
+            "门|men2",
+            "可是|ke3 shi4",
+            "店|dian4",
+            "里|li3",
+            "比|bi3",
+            "白天|bai2 tian1",
+            "还|hai2",
+            "热闹|re4 nao5"
+          ],
+          "spoken": "xue2 qi1/de5/zui4 hou4/yi2/ge5/wan3 shang5 , chuang1 tai2/bao1 zi5/qi1/dian3/jiu4/guan1/le5/men2 , ke3 shi4/dian4/li5/bi3/bai2 tian1/hai2/re4 nao5 .",
+          "de": "Am letzten Abend des Semesters schloss 窗台包子 schon um sieben, aber im Laden war mehr los als tagsüber.",
+          "lit": "Am letzten Abend des Semesters schloss Fensterbank-Baozi schon um sieben die Tür, aber im Laden war es noch lebhafter als am Tag."
+        },
+        {
+          "id": "h5-st16-02",
+          "zh": "浩然说今天的包子不卖，只请朋友吃，马师傅整整包了一个下午。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "不|bu4",
+            "卖|mai4",
+            "只|zhi3",
+            "请|qing3",
+            "朋友|peng2 you5",
+            "吃|chi1",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "整整|zheng3 zheng3",
+            "包|bao1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "下午|xia4 wu3"
+          ],
+          "spoken": "hao4 ran2/shuo1/jin1 tian1/de5/bao1 zi5/bu2/mai4 , zhi2/qing3/peng2 you5/chi1 , ma3/shi1 fu5/zheng2 zheng3/bao1/le5/yi2/ge5/xia4 wu3 .",
+          "de": "Haoran sagte, heute würden keine Baozi verkauft, es gebe sie nur für Freunde; Meister Ma hatte den ganzen Nachmittag gefaltet.",
+          "lit": "Haoran sagte, die heutigen Baozi werden nicht verkauft, er lädt nur Freunde zum Essen ein; Meister Ma hat ganze einen Nachmittag lang gefaltet."
+        },
+        {
+          "id": "h5-st16-03",
+          "zh": "很多明天就要离开北京的毕业生也来告别，浩然给每个人送了十个包子。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "明天|ming2 tian1",
+            "就|jiu4",
+            "要|yao4",
+            "离开|li2 kai1",
+            "北京|bei3 jing1",
+            "的|de5",
+            "毕业生|bi4 ye4 sheng1",
+            "也|ye3",
+            "来|lai2",
+            "告别|gao4 bie2",
+            "浩然|hao4 ran2",
+            "给|gei3",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "送|song4",
+            "了|le5",
+            "十|shi2",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "hen3/duo1/ming2 tian1/jiu4/yao4/li2 kai1/bei3 jing1/de5/bi4 ye4 sheng1/ye3/lai2/gao4 bie2 , hao4 ran2/gei2/mei3/ge5/ren2/song4/le5/shi2/ge5/bao1 zi5 .",
+          "de": "Viele Absolventen, die am nächsten Tag Peking verließen, kamen auch, um sich zu verabschieden, und Haoran schenkte jedem zehn Baozi.",
+          "lit": "Viele Absolventen, die morgen Peking verlassen, kamen auch, um sich zu verabschieden, Haoran schenkte jedem Menschen zehn Baozi."
+        },
+        {
+          "id": "h5-st16-04",
+          "para": true,
+          "zh": "后来，大家坐在窗台前面，一个一个说这半年最深的记忆。",
+          "words": [
+            "后来|hou4 lai2",
+            "大家|da4 jia1",
+            "坐|zuo4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "前面|qian2 mian4",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "说|shuo1",
+            "这|zhe4",
+            "半|ban4",
+            "年|nian2",
+            "最|zui4",
+            "深|shen1",
+            "的|de5",
+            "记忆|ji4 yi4"
+          ],
+          "spoken": "hou4 lai2 , da4 jia1/zuo4/zai4/chuang1 tai2/qian2 mian5 , yi2/ge5/yi2/ge5/shuo1/zhe4/ban4/nian2/zui4/shen1/de5/ji4 yi4 .",
+          "de": "Später saßen alle am Fenster und erzählten nacheinander ihre stärkste Erinnerung an das halbe Jahr.",
+          "lit": "Später saßen alle vor der Fensterbank und sagten einer nach dem anderen die tiefste Erinnerung dieses halben Jahres."
+        },
+        {
+          "id": "h5-st16-05",
+          "zh": "保罗提起了老刘的车祸，晓雨提起了直播时她说的那两个字，大家都笑了。",
+          "words": [
+            "保罗|bao3 luo2",
+            "提起|ti2 qi3",
+            "了|le5",
+            "老|lao3",
+            "刘|liu2",
+            "的|de5",
+            "车祸|che1 huo4",
+            "晓雨|xiao3 yu3",
+            "提起|ti2 qi3",
+            "了|le5",
+            "直播|zhi2 bo1",
+            "时|shi2",
+            "她|ta1",
+            "说|shuo1",
+            "的|de5",
+            "那|na4",
+            "两|liang3",
+            "个|ge4",
+            "字|zi4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "bao3 luo2/ti2 qi3/le5/lao3/liu2/de5/che1 huo4 , xiao2 yu3/ti2 qi3/le5/zhi2 bo1/shi2/ta1/shuo1/de5/na4/liang3/ge5/zi4 , da4 jia1/dou1/xiao4/le5 .",
+          "de": "Paul sprach vom Unfall des alten Liu, Xiaoyu von den zwei Wörtern, die sie im Livestream gesagt hatte, und alle lachten.",
+          "lit": "Paul erwähnte den Autounfall des alten Liu, Xiaoyu erwähnte jene zwei Zeichen, die sie beim Livestream gesagt hatte, alle lachten."
+        },
+        {
+          "id": "h5-st16-06",
+          "zh": "最后是丽娜。她说着说着，眼里有了泪，店里慢慢安静了下来。",
+          "words": [
+            "最后|zui4 hou4",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "她|ta1",
+            "说|shuo1",
+            "着|zhe5",
+            "说|shuo1",
+            "着|zhe5",
+            "眼|yan3",
+            "里|li3",
+            "有|you3",
+            "了|le5",
+            "泪|lei4",
+            "店|dian4",
+            "里|li3",
+            "慢|man4",
+            "慢|man4",
+            "安静|an1 jing4",
+            "了|le5",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "zui4 hou4/shi4/li4 na4 . ta1/shuo1/zhe5/shuo1/zhe5 , yan2/li2/you3/le5/lei4 , dian4/li5/man4/man4/an1 jing4/le5/xia4 lai5 .",
+          "de": "Zuletzt war Lena dran. Während sie erzählte, kamen ihr die Tränen, und im Laden wurde es allmählich still.",
+          "lit": "Zuletzt war es Lena. Sie sprach und sprach, in den Augen hatte sie Tränen, im Laden wurde es langsam still."
+        },
+        {
+          "id": "h5-st16-07",
+          "zh": "浩然没有让她停，请她一定要说下去。",
+          "words": [
+            "浩然|hao4 ran2",
+            "没有|mei2 you3",
+            "让|rang4",
+            "她|ta1",
+            "停|ting2",
+            "请|qing3",
+            "她|ta1",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "说|shuo1",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "hao4 ran2/mei2 you3/rang4/ta1/ting2 , qing3/ta1/yi2 ding4/yao4/shuo1/xia4 qu5 .",
+          "de": "Haoran ließ sie nicht aufhören und bat sie, unbedingt weiterzusprechen.",
+          "lit": "Haoran ließ sie nicht anhalten, er bat sie, unbedingt weiterzusprechen."
+        },
+        {
+          "id": "h5-st16-08",
+          "para": true,
+          "zh": "整个晚上，欣怡都很安静，一直在看手机。",
+          "words": [
+            "整个|zheng3 ge4",
+            "晚上|wan3 shang5",
+            "欣怡|xin1 yi2",
+            "都|dou1",
+            "很|hen3",
+            "安静|an1 jing4",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "看|kan4",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "zheng3 ge4/wan3 shang5 , xin1 yi2/dou1/hen3/an1 jing4 , yi4 zhi2/zai4/kan4/shou3 ji1 .",
+          "de": "Den ganzen Abend war Xinyi sehr still und schaute ständig auf ihr Handy.",
+          "lit": "Den ganzen Abend war Xinyi sehr ruhig, sie schaute die ganze Zeit aufs Handy."
+        },
+        {
+          "id": "h5-st16-09",
+          "zh": "有一次手机响了，她马上站起来，走到门外去看，回来的时候脸上有了笑。",
+          "words": [
+            "有|you3",
+            "一|yi1",
+            "次|ci4",
+            "手机|shou3 ji1",
+            "响|xiang3",
+            "了|le5",
+            "她|ta1",
+            "马上|ma3 shang4",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "走|zou3",
+            "到|dao4",
+            "门|men2",
+            "外|wai4",
+            "去|qu4",
+            "看|kan4",
+            "回来|hui2 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "脸|lian3",
+            "上|shang4",
+            "有|you3",
+            "了|le5",
+            "笑|xiao4"
+          ],
+          "spoken": "you3/yi2/ci4/shou3 ji1/xiang3/le5 , ta1/ma3 shang4/zhan4/qi3 lai5 , zou3/dao4/men2/wai4/qu4/kan4 , hui2 lai5/de5/shi2 hou5/lian3/shang4/you3/le5/xiao4 .",
+          "de": "Einmal klingelte ihr Handy; sie stand sofort auf, ging vor die Tür, um nachzusehen, und kam mit einem Lächeln zurück.",
+          "lit": "Einmal klingelte das Handy, sie stand sofort auf, ging vor die Tür, um zu schauen, als sie zurückkam, hatte sie ein Lächeln im Gesicht."
+        },
+        {
+          "id": "h5-st16-10",
+          "zh": "丽娜注意到了，可是什么都没问。她想起来，今天是汉堡申请的最后一天。",
+          "words": [
+            "丽娜|li4 na4",
+            "注意|zhu4 yi4",
+            "到|dao4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没|mei2",
+            "问|wen4",
+            "她|ta1",
+            "想|xiang3",
+            "起来|qi3 lai2",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "汉堡|han4 bao3",
+            "申请|shen1 qing3",
+            "的|de5",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "天|tian1"
+          ],
+          "spoken": "li4 na4/zhu4 yi4/dao4/le5 , ke3 shi4/shen2 me5/dou1/mei2/wen4 . ta1/xiang2/qi3 lai5 , jin1 tian1/shi4/han4 bao3/shen1 qing3/de5/zui4 hou4/yi4/tian1 .",
+          "de": "Lena bemerkte es, fragte aber nichts. Ihr fiel ein, dass heute der letzte Tag für die Bewerbung in Hamburg war.",
+          "lit": "Lena bemerkte es, aber sie fragte nichts. Ihr fiel ein, heute ist der letzte Tag der Bewerbung für Hamburg."
+        },
+        {
+          "id": "h5-st16-11",
+          "para": true,
+          "zh": "十一点，两个人走路回家，晚上的风逐渐凉了。",
+          "words": [
+            "十|shi2",
+            "一|yi1",
+            "点|dian3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "走路|zou3 lu4",
+            "回|hui2",
+            "家|jia1",
+            "晚上|wan3 shang5",
+            "的|de5",
+            "风|feng1",
+            "逐渐|zhu2 jian4",
+            "凉|liang2",
+            "了|le5"
+          ],
+          "spoken": "shi2/yi1/dian3 , liang3/ge5/ren2/zou3 lu4/hui2/jia1 , wan3 shang5/de5/feng1/zhu2 jian4/liang2/le5 .",
+          "de": "Um elf gingen die beiden zu Fuß nach Hause, und der Abendwind wurde allmählich kühl.",
+          "lit": "Um elf gingen die zwei Menschen zu Fuß nach Hause, der Wind am Abend wurde allmählich kühl."
+        },
+        {
+          "id": "h5-st16-12",
+          "zh": "路上，欣怡终于拿出手机给丽娜看。汉堡大学发来的邮件说，她的申请材料已经收到了。",
+          "words": [
+            "路上|lu4 shang5",
+            "欣怡|xin1 yi2",
+            "终于|zhong1 yu2",
+            "拿|na2",
+            "出|chu1",
+            "手机|shou3 ji1",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "看|kan4",
+            "汉堡|han4 bao3",
+            "大学|da4 xue2",
+            "发|fa1",
+            "来|lai2",
+            "的|de5",
+            "邮件|you2 jian4",
+            "说|shuo1",
+            "她|ta1",
+            "的|de5",
+            "申请|shen1 qing3",
+            "材料|cai2 liao4",
+            "已经|yi3 jing1",
+            "收到|shou1 dao4",
+            "了|le5"
+          ],
+          "spoken": "lu4 shang5 , xin1 yi2/zhong1 yu2/na2/chu1/shou3 ji1/gei3/li4 na4/kan4 . han4 bao3/da4 xue2/fa1/lai2/de5/you2 jian4/shuo1 , ta1/de5/shen1 qing3/cai2 liao4/yi3 jing1/shou1 dao4/le5 .",
+          "de": "Unterwegs holte Xinyi endlich ihr Handy heraus und zeigte es Lena. In der Mail der Universität Hamburg stand, dass ihre Unterlagen angekommen waren.",
+          "lit": "Unterwegs nahm Xinyi endlich das Handy heraus und ließ Lena schauen. Die von der Universität Hamburg geschickte E-Mail sagte, ihre Bewerbungsunterlagen sind schon angekommen."
+        },
+        {
+          "id": "h5-st16-13",
+          "zh": "原来她下午就把申请交了，可是谁都没告诉。",
+          "words": [
+            "原来|yuan2 lai2",
+            "她|ta1",
+            "下午|xia4 wu3",
+            "就|jiu4",
+            "把|ba3",
+            "申请|shen1 qing3",
+            "交|jiao1",
+            "了|le5",
+            "可是|ke3 shi4",
+            "谁|shei2",
+            "都|dou1",
+            "没|mei2",
+            "告诉|gao4 su5"
+          ],
+          "spoken": "yuan2 lai2/ta1/xia4 wu3/jiu4/ba3/shen1 qing3/jiao1/le5 , ke3 shi4/shei2/dou1/mei2/gao4 su5 .",
+          "de": "Sie hatte die Bewerbung also schon am Nachmittag abgeschickt, aber niemandem etwas gesagt.",
+          "lit": "Es stellte sich heraus, dass sie schon am Nachmittag die Bewerbung abgegeben hatte, aber sie hatte es niemandem gesagt."
+        },
+        {
+          "id": "h5-st16-14",
+          "zh": "她怕大家一直问她，因为结果要等到冬天才出来。",
+          "words": [
+            "她|ta1",
+            "怕|pa4",
+            "大家|da4 jia1",
+            "一直|yi4 zhi2",
+            "问|wen4",
+            "她|ta1",
+            "因为|yin1 wei4",
+            "结果|jie2 guo3",
+            "要|yao4",
+            "等到|deng3 dao4",
+            "冬天|dong1 tian1",
+            "才|cai2",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "ta1/pa4/da4 jia1/yi4 zhi2/wen4/ta1 , yin1 wei4/jie2 guo3/yao4/deng3 dao4/dong1 tian1/cai2/chu1 lai5 .",
+          "de": "Sie wollte nicht, dass alle sie ständig fragen, denn das Ergebnis kommt erst im Winter.",
+          "lit": "Sie hatte Angst, dass alle sie die ganze Zeit fragen, weil man auf das Ergebnis bis zum Winter warten muss, bis es herauskommt."
+        },
+        {
+          "id": "h5-st16-15",
+          "zh": "丽娜笑着说，她早就看出来了。",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "她|ta1",
+            "早|zao3",
+            "就|jiu4",
+            "看|kan4",
+            "出来|chu1 lai2",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/xiao4/zhe5/shuo1 , ta1/zao3/jiu4/kan4/chu1 lai5/le5 .",
+          "de": "Lena sagte lachend, das habe sie längst gemerkt.",
+          "lit": "Lena sagte lachend, sie habe es längst herausgesehen."
+        },
+        {
+          "id": "h5-st16-16",
+          "zh": "欣怡请她先别告诉浩然，因为浩然什么事都会在播客里说出来。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "请|qing3",
+            "她|ta1",
+            "先|xian1",
+            "别|bie2",
+            "告诉|gao4 su5",
+            "浩然|hao4 ran2",
+            "因为|yin1 wei4",
+            "浩然|hao4 ran2",
+            "什么|shen2 me5",
+            "事|shi4",
+            "都|dou1",
+            "会|hui4",
+            "在|zai4",
+            "播客|bo1 ke4",
+            "里|li3",
+            "说|shuo1",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "xin1 yi2/qing3/ta1/xian1/bie2/gao4 su5/hao4 ran2 , yin1 wei4/hao4 ran2/shen2 me5/shi4/dou1/hui4/zai4/bo1 ke4/li3/shuo1/chu1 lai5 .",
+          "de": "Xinyi bat sie, Haoran vorerst nichts zu sagen, denn Haoran erzählt alles im Podcast.",
+          "lit": "Xinyi bat sie, Haoran erst einmal nichts zu sagen, weil Haoran jede Sache im Podcast aussprechen wird."
+        },
+        {
+          "id": "h5-st16-17",
+          "para": true,
+          "zh": "到了楼下，丽娜从包里拿出最后一个包子，分了一半给欣怡。",
+          "words": [
+            "到|dao4",
+            "了|le5",
+            "楼|lou2",
+            "下|xia4",
+            "丽娜|li4 na4",
+            "从|cong2",
+            "包|bao1",
+            "里|li3",
+            "拿|na2",
+            "出|chu1",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "分|fen1",
+            "了|le5",
+            "一半|yi2 ban4",
+            "给|gei3",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "dao4/le5/lou2/xia4 , li4 na4/cong2/bao1/li5/na2/chu1/zui4 hou4/yi2/ge5/bao1 zi5 , fen1/le5/yi2 ban4/gei3/xin1 yi2 .",
+          "de": "Vor dem Haus holte Lena den letzten Baozi aus ihrer Tasche und gab Xinyi die Hälfte.",
+          "lit": "Unten am Haus angekommen, nahm Lena aus der Tasche den letzten Baozi heraus und teilte eine Hälfte Xinyi zu."
+        },
+        {
+          "id": "h5-st16-18",
+          "zh": "两个人站在楼下吃完了包子，谁都没说话。可是她们都知道，这样的晚上要珍惜。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "站|zhan4",
+            "在|zai4",
+            "楼|lou2",
+            "下|xia4",
+            "吃|chi1",
+            "完|wan2",
+            "了|le5",
+            "包子|bao1 zi5",
+            "谁|shei2",
+            "都|dou1",
+            "没|mei2",
+            "说话|shuo1 hua4",
+            "可是|ke3 shi4",
+            "她们|ta1 men5",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "晚上|wan3 shang5",
+            "要|yao4",
+            "珍惜|zhen1 xi1"
+          ],
+          "spoken": "liang3/ge5/ren2/zhan4/zai4/lou2/xia4/chi1/wan2/le5/bao1 zi5 , shei2/dou1/mei2/shuo1 hua4 . ke3 shi4/ta1 men5/dou1/zhi1 dao4 , zhe4 yang4/de5/wan3 shang5/yao4/zhen1 xi1 .",
+          "de": "Die beiden standen vor dem Haus und aßen den Baozi auf, ohne ein Wort zu sagen. Aber beide wussten: Solche Abende muss man festhalten.",
+          "lit": "Die zwei standen unten am Haus und aßen den Baozi auf, keiner sprach. Aber sie wussten beide, solche Abende muss man schätzen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was war an diesem Abend im Laden anders als sonst?",
+          "options": [
+            "Die Baozi wurden nicht verkauft, nur an Freunde verschenkt.",
+            "Der Laden blieb bis Mitternacht offen.",
+            "Es gab gar keine Baozi."
+          ],
+          "answer": 0,
+          "at": "h5-st16-02"
+        },
+        {
+          "q": "Was bekamen die Absolventen von Haoran?",
+          "options": [
+            "zehn Baozi",
+            "ein Foto vom Laden",
+            "ein Wörterbuch"
+          ],
+          "answer": 0,
+          "at": "h5-st16-03"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st16-04",
+          "gap": 17,
+          "wrong": [
+            "告别|gao4 bie2",
+            "珍惜|zhen1 xi1"
+          ]
+        },
+        {
+          "q": "Was geschah, als Lena erzählte?",
+          "options": [
+            "Ihr kamen die Tränen, und es wurde still.",
+            "Sie lachte so laut, dass alle mitlachten.",
+            "Sie vergaß, was sie sagen wollte."
+          ],
+          "answer": 0,
+          "at": "h5-st16-06"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st16-04",
+          "at": "h5-st16-07",
+          "q": {
+            "id": "h5-st16-q1",
+            "zh": "大家坐在窗台前面的时候，发生了什么？",
+            "words": [
+              "大家|da4 jia1",
+              "坐|zuo4",
+              "在|zai4",
+              "窗台|chuang1 tai2",
+              "前面|qian2 mian4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "发生|fa1 sheng1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "da4 jia1/zuo4/zai4/chuang1 tai2/qian2 mian5/de5/shi2 hou5 , fa1 sheng1/le5/shen2 me5 ?",
+            "de": "Was geschah, als alle am Fenster saßen?"
+          },
+          "options": [
+            {
+              "id": "h5-st16-q1a",
+              "zh": "大家说了这半年的记忆，丽娜说着说着哭了。",
+              "words": [
+                "大家|da4 jia1",
+                "说|shuo1",
+                "了|le5",
+                "这|zhe4",
+                "半|ban4",
+                "年|nian2",
+                "的|de5",
+                "记忆|ji4 yi4",
+                "丽娜|li4 na4",
+                "说|shuo1",
+                "着|zhe5",
+                "说|shuo1",
+                "着|zhe5",
+                "哭|ku1",
+                "了|le5"
+              ],
+              "spoken": "da4 jia1/shuo1/le5/zhe4/ban4/nian2/de5/ji4 yi4 , li4 na4/shuo1/zhe5/shuo1/zhe5/ku1/le5 .",
+              "de": "Alle erzählten von ihren Erinnerungen, und Lena kamen beim Erzählen die Tränen."
+            },
+            {
+              "id": "h5-st16-q1b",
+              "zh": "大家一起包了一个晚上的包子。",
+              "words": [
+                "大家|da4 jia1",
+                "一起|yi4 qi3",
+                "包|bao1",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "晚上|wan3 shang5",
+                "的|de5",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "da4 jia1/yi4 qi3/bao1/le5/yi2/ge5/wan3 shang5/de5/bao1 zi5 .",
+              "de": "Alle falteten den ganzen Abend Baozi."
+            },
+            {
+              "id": "h5-st16-q1c",
+              "zh": "大家一起看了一场直播。",
+              "words": [
+                "大家|da4 jia1",
+                "一起|yi4 qi3",
+                "看|kan4",
+                "了|le5",
+                "一|yi1",
+                "场|chang3",
+                "直播|zhi2 bo1"
+              ],
+              "spoken": "da4 jia1/yi4 qi3/kan4/le5/yi4/chang3/zhi2 bo1 .",
+              "de": "Alle schauten zusammen einen Livestream."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat Xinyi den ganzen Abend?",
+          "options": [
+            "Sie schaute ständig auf ihr Handy.",
+            "Sie machte Fotos von allen.",
+            "Sie half Meister Ma in der Küche."
+          ],
+          "answer": 0,
+          "at": "h5-st16-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st16-12",
+          "at": "h5-st16-13",
+          "q": {
+            "id": "h5-st16-q2",
+            "zh": "欣怡下午做了什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "下午|xia4 wu3",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/xia4 wu3/zuo4/le5/shen2 me5 ?",
+            "de": "Was hatte Xinyi am Nachmittag gemacht?"
+          },
+          "options": [
+            {
+              "id": "h5-st16-q2a",
+              "zh": "她把汉堡的申请交了。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "汉堡|han4 bao3",
+                "的|de5",
+                "申请|shen1 qing3",
+                "交|jiao1",
+                "了|le5"
+              ],
+              "spoken": "ta1/ba3/han4 bao3/de5/shen1 qing3/jiao1/le5 .",
+              "de": "Sie hatte die Bewerbung für Hamburg abgeschickt."
+            },
+            {
+              "id": "h5-st16-q2b",
+              "zh": "她去机场接了一个朋友。",
+              "words": [
+                "她|ta1",
+                "去|qu4",
+                "机场|ji1 chang3",
+                "接|jie1",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "朋友|peng2 you5"
+              ],
+              "spoken": "ta1/qu4/ji1 chang3/jie1/le5/yi2/ge5/peng2 you5 .",
+              "de": "Sie hatte am Flughafen eine Freundin abgeholt."
+            },
+            {
+              "id": "h5-st16-q2c",
+              "zh": "她在店里包了一个下午包子。",
+              "words": [
+                "她|ta1",
+                "在|zai4",
+                "店|dian4",
+                "里|li3",
+                "包|bao1",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "下午|xia4 wu3",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/zai4/dian4/li5/bao1/le5/yi2/ge5/xia4 wu3/bao1 zi5 .",
+              "de": "Sie hatte den ganzen Nachmittag im Laden Baozi gefaltet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hatte Xinyi niemandem davon erzählt?",
+          "options": [
+            "Sie wollte nicht ständig nach dem Ergebnis gefragt werden.",
+            "Sie hatte die Bewerbung vergessen.",
+            "Haoran hatte es ihr verboten."
+          ],
+          "answer": 0,
+          "at": "h5-st16-14"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st16-16",
+          "q": {
+            "id": "h5-st16-q3",
+            "zh": "欣怡为什么请丽娜先别告诉浩然？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "请|qing3",
+              "丽娜|li4 na4",
+              "先|xian1",
+              "别|bie2",
+              "告诉|gao4 su5",
+              "浩然|hao4 ran2"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/qing3/li4 na4/xian1/bie2/gao4 su5/hao4 ran2 ?",
+            "de": "Warum soll Lena es Haoran vorerst nicht sagen?"
+          },
+          "options": [
+            {
+              "id": "h5-st16-q3a",
+              "zh": "浩然什么事都会在播客里说出来。",
+              "words": [
+                "浩然|hao4 ran2",
+                "什么|shen2 me5",
+                "事|shi4",
+                "都|dou1",
+                "会|hui4",
+                "在|zai4",
+                "播客|bo1 ke4",
+                "里|li3",
+                "说|shuo1",
+                "出来|chu1 lai2"
+              ],
+              "spoken": "hao4 ran2/shen2 me5/shi4/dou1/hui4/zai4/bo1 ke4/li3/shuo1/chu1 lai5 .",
+              "de": "Haoran erzählt alles im Podcast."
+            },
+            {
+              "id": "h5-st16-q3b",
+              "zh": "浩然不喜欢汉堡。",
+              "words": [
+                "浩然|hao4 ran2",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "hao4 ran2/bu4/xi3 huan5/han4 bao3 .",
+              "de": "Haoran mag Hamburg nicht."
+            },
+            {
+              "id": "h5-st16-q3c",
+              "zh": "浩然明天就要离开北京。",
+              "words": [
+                "浩然|hao4 ran2",
+                "明天|ming2 tian1",
+                "就|jiu4",
+                "要|yao4",
+                "离开|li2 kai1",
+                "北京|bei3 jing1"
+              ],
+              "spoken": "hao4 ran2/ming2 tian1/jiu4/yao4/li2 kai1/bei3 jing1 .",
+              "de": "Haoran verlässt morgen Peking."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was teilten Lena und Xinyi vor dem Haus?",
+          "options": [
+            "den letzten Baozi",
+            "eine Flasche Wasser",
+            "ein Taxi"
+          ],
+          "answer": 0,
+          "at": "h5-st16-17"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",

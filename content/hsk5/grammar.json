@@ -1905,6 +1905,138 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g450",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Abschlusszeit an der Uni",
+      "summary": "Im Juni ist an chinesischen Unis 毕业季 (bìyèjì), die Zeit der Abschlüsse. Wer fertig ist, macht im Talar mit Hut, 学位服 (xuéwèifú), Fotos auf dem ganzen Campus, oft mit der ganzen Gruppe vor dem Tor der Uni.",
+      "explain": [
+        "Die Form der Talare, die heute die meisten Unis in China tragen, empfahl 1994 das Büro des Ausschusses für akademische Grade beim Staatsrat (so die Tsinghua-Universität). Bei der Feier, auf der die Abschlüsse verliehen werden, schiebt die Leitung der Uni jedem die Quaste am Hut von rechts nach links: 拨穗 (bōsuì). So berichtete es etwa die Zeitung Fenghuang im Juni 2018 von einer Feier an der Uni Dezhou.",
+        "Vor dem Auszug aus dem Wohnheim verkaufen viele ihre Sachen billig auf einem Flohmarkt auf dem Campus: Bücher, Fahrräder, Ventilatoren. Zum Schluss isst jede Gruppe noch einmal zusammen, das 散伙饭 (sànhuǒfàn), das Essen vor dem Auseinandergehen."
+      ],
+      "patterns": [
+        {
+          "form": "毕业季 (bìyèjì)",
+          "de": "Zeit der Abschlüsse"
+        },
+        {
+          "form": "学位服 (xuéwèifú)",
+          "de": "Talar mit Hut"
+        },
+        {
+          "form": "散伙饭 (sànhuǒfàn)",
+          "de": "letztes gemeinsames Essen einer Gruppe"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g451",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 403",
+      "title": "Selbst wenn: 哪怕 …, 也 …",
+      "summary": "哪怕 (nǎpà) heißt „selbst wenn, auch wenn“. Es nennt einen Fall, der eintreten könnte, meist einen ungünstigen; 也 im zweiten Teil sagt, dass das Ergebnis trotzdem gilt: 哪怕希望不大，我也要试一试。 Selbst wenn die Chance klein ist, will ich es versuchen.",
+      "explain": [
+        "Oft steht 再 „noch so“ dabei: 哪怕再忙 (nǎpà zài máng) „und wenn ich noch so viel zu tun habe“. Statt 也 kann im zweiten Teil auch 都 stehen.",
+        "哪怕 ist mündlicher als 即使 (jíshǐ), das dasselbe heißt. 虽然 (suīrán) „obwohl“ nennt dagegen etwas, das wirklich so ist: 虽然很忙 „obwohl ich viel zu tun habe“, aber 哪怕很忙 „selbst wenn ich viel zu tun habe“."
+      ],
+      "patterns": [
+        {
+          "form": "哪怕 A，也 B",
+          "de": "selbst wenn A, trotzdem B"
+        },
+        {
+          "form": "哪怕再 + Adjektiv，也 …",
+          "de": "und wenn es noch so … ist, …"
+        }
+      ],
+      "examples": [
+        "h5-l74-s04",
+        "h5-l74-s05",
+        "h5-l74-s06"
+      ],
+      "pitfalls": [
+        "Nicht: 哪怕下雨，我们去 (nǎpà xiàyǔ wǒmen qù). Der zweite Teil braucht 也 oder 都: 哪怕下雨，我们也去。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g452",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 358",
+      "title": "Kurz gesagt: 总之",
+      "summary": "总之 (zǒngzhī) heißt „kurz gesagt, alles in allem“. Es steht vor dem letzten Satz und fasst zusammen, was davor aufgezählt oder erklärt wurde: 简历、证书、推荐信，总之都很重要。 Lebenslauf, Zeugnisse, Empfehlungen: Kurz, alles ist wichtig.",
+      "explain": [
+        "总之 heißt auch „jedenfalls, wie auch immer“, wenn man eine lange Erklärung abbricht: 我也说不清楚，总之你去了就知道了 (wǒ yě shuō bu qīngchu zǒngzhī nǐ qù le jiù zhīdào le) „Ich kann es nicht genau erklären, jedenfalls wirst du es sehen, wenn du hingehst“.",
+        "Geschrieben und förmlich sagt man auch 总而言之 (zǒng ér yán zhī) „um es zusammenzufassen“."
+      ],
+      "patterns": [
+        {
+          "form": "…，总之 …",
+          "de": "kurz gesagt, alles in allem"
+        },
+        {
+          "form": "总而言之 (zǒng ér yán zhī)",
+          "de": "um es zusammenzufassen (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h5-l74-s20",
+        "h5-l74-s21"
+      ],
+      "pitfalls": [
+        "Nicht am Anfang eines Gesprächs: 总之 fasst etwas zusammen, das schon gesagt wurde."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g453",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 345",
+      "title": "Bald und allmählich: 即将, 渐渐, 尽快",
+      "summary": "Drei Zeitwörter, die vor dem Verb stehen: 即将 (jíjiāng) „bald, demnächst“ sagt, dass etwas kurz bevorsteht. 渐渐 (jiànjiàn) „allmählich“ sagt, dass sich etwas langsam verändert. 尽快 (jǐnkuài) „so schnell wie möglich“ sagt, dass man etwas bald tun will oder soll.",
+      "explain": [
+        "即将 ist eher schriftlich und förmlich: 暑假即将开始 (shǔjià jíjiāng kāishǐ) „Die Sommerferien beginnen bald“. Mündlich sagt man meist 快要 … 了.",
+        "渐渐 beschreibt eine Veränderung, die man erst nach einer Weile bemerkt; am Ende steht oft 了 oder 起来: 天渐渐热起来了 (tiān jiànjiàn rè qǐlái le) „Es wird allmählich heiß“. 尽快 steht oft in Bitten und Plänen: 请尽快回复 (qǐng jǐnkuài huífù) „Bitte antworten Sie bald“."
+      ],
+      "patterns": [
+        {
+          "form": "即将 + Verb",
+          "de": "bald, demnächst (eher geschrieben)"
+        },
+        {
+          "form": "渐渐 + Verb / Adjektiv + 了",
+          "de": "allmählich"
+        },
+        {
+          "form": "尽快 + Verb",
+          "de": "so schnell wie möglich"
+        }
+      ],
+      "examples": [
+        "h5-l75-s16",
+        "h5-l75-s17",
+        "h5-l75-s19"
+      ],
+      "pitfalls": [
+        "Nicht: 我渐渐回复你 (wǒ jiànjiàn huífù nǐ) für „Ich antworte dir bald“. 渐渐 heißt „allmählich“; für „bald“ steht 尽快: 我尽快回复你。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
