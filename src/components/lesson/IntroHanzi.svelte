@@ -4,10 +4,10 @@
   // Druckschrift über, die man überall sonst sieht. Das geschriebene Zeichen liegt dabei genau auf dem gedruckten
   // (Tintenrahmen beider Fassungen gemessen, lib/ink-fit.ts), damit nichts springt. Ein Tipp auf ein Zeichen schreibt
   // es ruhig noch einmal (REPLAY), replayAll() (Pinsel-Taste in WordIntro) das ganze Wort. Mit „Töne farbig“ schreibt
-  // jedes Zeichen in der Farbe seines Tons. Bis es sich schreibt, bleibt sein Feld leer: Die Druckschrift erscheint erst
-  // am Ende, sonst sähe man das Zeichen schon, bevor es geschrieben wird. Ist in den Optionen „Strichfolge bei neuen
-  // Wörtern“ aus oder „Bewegung reduzieren“ an, steht gleich die Druckschrift da; die Strichfolge kommt dann nur auf Tipp
-  // oder über die Pinsel-Taste.
+  // jedes Zeichen in der Farbe seines Tons. Bis es sich schreibt, steht nur sein grauer Umriss da, den die Striche dann
+  // füllen; die Druckschrift erscheint erst am Ende. Ist in den Optionen „Strichfolge bei neuen Wörtern“ aus oder
+  // „Bewegung reduzieren“ an, steht gleich die Druckschrift da; die Strichfolge kommt dann nur auf Tipp oder über die
+  // Pinsel-Taste.
   // Hanzi Writer lädt erst hier (eigener Teil des Codes), die Strichdaten wie unter „Zeichen üben“ (lib/zeichen/strokes.ts,
   // offline aus dem Zwischenspeicher, Lesson.svelte lädt sie für die nächsten Karten vor). Dauert das zu lange oder
   // fehlen sie, steht gleich die Druckschrift da.
@@ -169,12 +169,15 @@
     })())
   }
 
-  /** Zeichen `order` nacheinander schreiben (die übrigen stehen gedruckt), danach weich zur Druckschrift */
-  async function write(order: number[], paceOf: (i: number) => StrokePace) {
+  /**
+   * Zeichen `order` nacheinander schreiben (die übrigen stehen gedruckt), danach weich zur Druckschrift. `ready`: schon
+   * angelegte Zeichen (beim Erscheinen steht der Umriss, bevor sie sich schreiben)
+   */
+  async function write(order: number[], paceOf: (i: number) => StrokePace, ready?: (HanziWriter | null)[]) {
     const mine = ++run
     writing = true
     inked = chars.map((_, i) => order.includes(i) && usable[i])
-    const ws = order.map((i) => (usable[i] ? create(i, paceOf(i)) : null))
+    const ws = ready ?? order.map((i) => (usable[i] ? create(i, paceOf(i)) : null))
     for (const w of ws) {
       if (destroyed || mine !== run) return
       if (w) await w.animateCharacter()
@@ -197,13 +200,18 @@
       clearTimeout(timer)
       if (destroyed || !animate || run > 0) return
       if (!ok) return void (inked = chars.map(() => false))
-      // erst schreiben, wenn das Wort im Bild steht (nicht, während die Seite oder Aufgabe noch hereingleitet)
+      // der graue Umriss steht gleich da; schreiben erst, wenn das Wort im Bild steht (nicht, während die Seite oder
+      // Aufgabe noch hereingleitet)
+      const budget = charBudget(chars.length)
+      const pace = (i: number) => strokePace(((datas[i] as { strokes?: unknown[] }).strokes ?? []).length, budget)
+      const outlined = chars.map((_, i) => (usable[i] ? create(i, pace(i)) : null))
+      inked = chars.map((_, i) => usable[i])
       await settled()
       if (destroyed || run > 0) return
-      const budget = charBudget(chars.length)
       await write(
         chars.map((_, i) => i),
-        (i) => strokePace(((datas[i] as { strokes?: unknown[] }).strokes ?? []).length, budget),
+        pace,
+        outlined,
       )
     })()
     return () => clearTimeout(timer)
