@@ -29,7 +29,15 @@
   import { haptic } from '../../lib/haptics'
   import { addressCheck, answerLayout, checkBuild, differingParts, unsolvedOrder, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
-  import { dropIndex, glideResponse, moved } from '../../lib/lesson/reorder'
+  import {
+    dropIndex,
+    flungToward,
+    glideResponse,
+    isTap,
+    moved,
+    releaseVelocity,
+    type Sample,
+  } from '../../lib/lesson/reorder'
   import { CALM, cssEase, spring } from '../../lib/motion'
   import { isTimeOrder } from '../../lib/lesson/time-order'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin/pinyin-mode'
@@ -64,14 +72,29 @@
   /** Personennamen (Zeichen): Subjekt, vor oder nach dem die Zeitangabe stehen darf (isTimeOrder) */
   const nameHanzi = new Set([...(data.names ?? [])].map((k) => k.split('|')[0]))
   /**
-   * Ziehen im Antwortfeld: Erst ab 8 px Bewegung wird aus dem Antippen ein Ziehen. Der Baustein folgt dem Finger
+   * Ziehen im Antwortfeld: Erst ab 8 px Bewegung (Finger 10 px) wird aus dem Antippen ein Ziehen; wer beim Tippen nur
+   * wackelt oder kurz rutscht, hat beim Loslassen trotzdem getippt (isTap). Schnipsen genügt: Losgelassen mit Schwung
+   * auf das Feld oder die Auswahl zu, gleitet der Baustein allein hinüber (flungToward). Der Baustein folgt dem Finger
    * (tx, ty: Verschiebung gegenüber seinem Platz in der Reihe), die anderen rücken dabei schon so, wie die Reihe nach
    * dem Loslassen aussähe (order). out: außerhalb des Felds, dann geht er beim Loslassen zurück in die Auswahl.
    * bank: aus der Auswahl gepackt; außerhalb des Felds steht er dann nicht in order und folgt dem Finger in der Auswahl.
    */
   let drag = $state<{ id: number; tx: number; ty: number; order: number[]; out: boolean; bank: boolean } | null>(null)
   /** wo der Finger den Baustein gepackt hat (Abstand zu seiner linken oberen Ecke) */
-  let press: { id: number; x: number; y: number; pointer: number; gx: number; gy: number; w: number; h: number } | null = null
+  let press: {
+    id: number
+    x: number
+    y: number
+    t: number
+    pointer: number
+    gx: number
+    gy: number
+    w: number
+    h: number
+    slop: number
+  } | null = null
+  /** die letzten Punkte der Fingerbahn, für den Schwung beim Loslassen */
+  let samples: Sample[] = []
   /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */
   const layout = $derived(answerLayout(s.zh, (drag?.order ?? chosen).map((id) => tiles[id].w.s)))
   /** Reihe im Antwortfeld, wie sie gerade zu sehen ist (beim Ziehen mit dem gezogenen an seiner neuen Stelle) */
@@ -112,11 +135,16 @@
     return { duration: CALM.ms, easing: CALM.ease, css: (_t, u) => `transform: translate(${u * dx}px, ${u * dy}px)` }
   }
 
-  async function tap(id: number) {
+  function tap(id: number) {
     if (checked !== null || performance.now() - draggedAt < 400) return
+    const inLine = chosen.includes(id)
+    toggle(id, tileEl(inLine ? 'line' : 'bank', id)?.getBoundingClientRect())
+  }
+
+  /** Baustein aus der Auswahl ans Ende der Reihe oder aus der Reihe zurück; er gleitet von `from` an seinen Platz */
+  async function toggle(id: number, from: DOMRect | undefined) {
     haptic('tap')
     const inLine = chosen.includes(id)
-    const from = tileEl(inLine ? 'line' : 'bank', id)?.getBoundingClientRect()
     if (inLine) chosen = chosen.filter((x) => x !== id)
     else chosen = [...chosen, id]
     await tick()
@@ -131,7 +159,20 @@
   function down(e: PointerEvent, id: number) {
     if (checked !== null || (e.pointerType === 'mouse' && e.button !== 0)) return
     const r = (e.currentTarget as HTMLElement).getBoundingClientRect()
-    press = { id, x: e.clientX, y: e.clientY, pointer: e.pointerId, gx: e.clientX - r.left, gy: e.clientY - r.top, w: r.width, h: r.height }
+    const slop = e.pointerType === 'mouse' ? 8 : 10
+    press = {
+      id,
+      x: e.clientX,
+      y: e.clientY,
+      t: e.timeStamp,
+      pointer: e.pointerId,
+      gx: e.clientX - r.left,
+      gy: e.clientY - r.top,
+      w: r.width,
+      h: r.height,
+      slop,
+    }
+    samples = [{ t: e.timeStamp, x: e.clientX, y: e.clientY }]
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerup', up)
     window.addEventListener('pointercancel', cancel)
@@ -156,7 +197,9 @@
   let lastMove: PointerEvent | null = null
   async function move(e: PointerEvent) {
     if (!press || e.pointerId !== press.pointer || !line) return
-    if (!drag && Math.hypot(e.clientX - press.x, e.clientY - press.y) < 8) return
+    samples.push({ t: e.timeStamp, x: e.clientX, y: e.clientY })
+    if (samples.length > 12) samples.shift()
+    if (!drag && Math.hypot(e.clientX - press.x, e.clientY - press.y) < press.slop) return
     e.preventDefault()
     lastMove = e
     const p = press
@@ -188,29 +231,37 @@
   async function up(e: PointerEvent) {
     if (!press || e.pointerId !== press.pointer) return
     stopListening()
+    const p = press
     const d = drag
     press = null
     if (!d) return
     draggedAt = performance.now()
+    samples.push({ t: e.timeStamp, x: e.clientX, y: e.clientY })
     // wo der Baustein gerade zu sehen ist (mit Verschiebung), damit er von dort an seinen Platz gleitet
     const from = tileEl(d.order.includes(d.id) ? 'line' : 'bank', d.id)?.getBoundingClientRect()
-    if (d.bank) {
-      if (!d.out) {
-        haptic('tap')
-        chosen = d.order
-      }
+    const wasIn = chosen.includes(d.id)
+    if (!d.bank && !wasIn) return (drag = null)
+    // nur gewackelt: ein Tipp, solange die Reihe dabei nicht schon umgestellt zu sehen war
+    const unchanged = d.bank || (d.order.length === chosen.length && d.order.every((x, i) => x === chosen[i]))
+    if (unchanged && isTap(Math.hypot(e.clientX - p.x, e.clientY - p.y), e.timeStamp - p.t)) {
       drag = null
       await tick()
-      glide(tileEl(d.out ? 'bank' : 'line', d.id), from)
-      if (!d.out && tapSounds()) playKey(tiles[d.id].key)
-      return
+      return toggle(d.id, from)
     }
-    if (!chosen.includes(d.id)) return (drag = null)
-    haptic('tap')
-    chosen = d.out ? chosen.filter((x) => x !== d.id) : d.order
+    let into = !d.out
+    if (from) {
+      // geschnipst: aus der Auswahl aufs Feld zu ans Ende der Reihe, aus dem Feld auf die Auswahl zu zurück
+      const v = releaseVelocity(samples)
+      const c = { x: from.left + from.width / 2, y: from.top + from.height / 2 }
+      if (d.bank && d.out && line && flungToward(v, c, line.getBoundingClientRect())) into = true
+      else if (!d.bank && !d.out && bank && flungToward(v, c, bank.getBoundingClientRect())) into = false
+    }
+    if (into || wasIn) haptic('tap')
+    chosen = into ? (d.out ? [...chosen.filter((x) => x !== d.id), d.id] : d.order) : chosen.filter((x) => x !== d.id)
     drag = null
     await tick()
-    glide(tileEl(d.out ? 'bank' : 'line', d.id), from)
+    glide(tileEl(into ? 'line' : 'bank', d.id), from)
+    if (into && !wasIn && tapSounds()) playKey(tiles[d.id].key)
   }
 
   function cancel(e: PointerEvent) {

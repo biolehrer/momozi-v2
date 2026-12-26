@@ -44,3 +44,49 @@ export function moved<T>(items: readonly T[], from: number, to: number): T[] {
 export function glideResponse(distance: number): number {
   return Math.round(Math.min(0.42, Math.max(0.3, 0.28 + distance * 0.0003)) * 1000) / 1000
 }
+
+/** Punkt der Fingerbahn beim Ziehen (t in ms) */
+export interface Sample {
+  t: number
+  x: number
+  y: number
+}
+
+/**
+ * Wer beim Antippen wackelt oder ein Stück rutscht, hat trotzdem getippt: Bis zu diesem Abstand zwischen Aufsetzen
+ * und Loslassen (px) und dieser Dauer (ms) zählt es als Tipp, auch wenn der Baustein schon kurz mitgezogen wurde.
+ */
+export const TAP_SLOP = 24
+export const TAP_MS = 500
+
+export function isTap(distance: number, ms: number): boolean {
+  return distance < TAP_SLOP && ms < TAP_MS
+}
+
+/** Geschwindigkeit (px/ms) beim Loslassen, gemessen über die letzten `span` ms der Fingerbahn */
+export function releaseVelocity(samples: readonly Sample[], span = 80): { vx: number; vy: number } {
+  const last = samples[samples.length - 1]
+  const first = samples.find((s) => s.t >= last?.t - span)
+  if (!last || !first || last.t - first.t <= 0) return { vx: 0, vy: 0 }
+  const dt = last.t - first.t
+  return { vx: (last.x - first.x) / dt, vy: (last.y - first.y) / dt }
+}
+
+/** ab dieser Geschwindigkeit (px/ms, also 300 px/s) ist Loslassen ein Schnipsen */
+export const FLING_SPEED = 0.3
+/** so weit (Grad) darf die Richtung vom Weg zum Ziel abweichen */
+const FLING_ANGLE = 50
+
+/**
+ * Schnipst der Finger den Baustein von `from` aus auf das Feld `target` zu? Gemessen wird die Richtung zum nächsten
+ * Punkt des Felds, nicht zu seiner Mitte: Nach oben geschnipst trifft man ein breites Feld darüber auch vom Rand aus.
+ */
+export function flungToward(v: { vx: number; vy: number }, from: { x: number; y: number }, target: Box): boolean {
+  const speed = Math.hypot(v.vx, v.vy)
+  if (speed < FLING_SPEED) return false
+  const nx = Math.min(Math.max(from.x, target.left), target.left + target.width) - from.x
+  const ny = Math.min(Math.max(from.y, target.top), target.top + target.height) - from.y
+  const d = Math.hypot(nx, ny)
+  if (d < 1) return false
+  return (v.vx * nx + v.vy * ny) / (speed * d) >= Math.cos((FLING_ANGLE * Math.PI) / 180)
+}
