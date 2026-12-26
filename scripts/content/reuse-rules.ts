@@ -1,7 +1,9 @@
 // Wiederholen und Steigern innerhalb einer Stufe (Lehren aus HSK 3, docs/lerninhalte.md „Was eine Stufe wiederholt“):
 // Neues kommt nach seiner Einführung wieder, die Stufe davor bleibt im Gebrauch, und die Texte werden zum Ende hin länger.
 // Gemessen wird erst an einer fertigen Stufe (mit Abschlusstest im Pfad), weil spätere Lektionen beim Bau noch fehlen.
-// Pflicht ab REUSE_FROM_LEVEL; ältere Stufen entstanden vor diesen Regeln und bekommen nur Hinweise.
+// Pflicht ab REUSE_FROM_LEVEL; ältere Stufen entstanden vor diesen Regeln und bekommen nur Hinweise. Eine Stufe in zwei
+// Teilen (ab HSK 5, Unit.teil) misst jeden Teil wie eine eigene Stufe, sobald sein Test im Pfad steht (Teil 1: der
+// Zwischentest), damit Teil 1 fertig sein kann, bevor es Teil 2 gibt; die Stufe davor von Teil 2 ist Teil 1.
 //
 // 1. Jedes neue Wort steht in mindestens MIN_SENTENCES Lernsätzen der Stufe.
 // 2. Jede Regelkarte kommt in mindestens MIN_LATER_LESSONS späteren Lektionen wieder. Erkannt an ihren Schlüsselwörtern:
@@ -43,7 +45,7 @@ interface Text {
 }
 export interface ReuseLevel {
   level: number
-  units: { id: string; lessons: Item[] }[]
+  units: { id: string; teil?: number; lessons: Item[] }[]
   sentences: { id: string; words: string[]; zh?: string }[]
   grammar: Card[]
   stories?: Text[]
@@ -87,22 +89,40 @@ export function followsPattern(zh: string, pieces: readonly string[][]): boolean
 /** Lektion eines Satzes: h3-l14-s29 → h3-l14 (Abwandlungen h3-l14-v03 ebenso) */
 const lessonOfSentence = (id: string) => id.slice(0, id.lastIndexOf('-'))
 
+/** Was eine Regel misst: eine Stufe oder einer ihrer Teile, mit den Lernsätzen seiner Lektionen */
+interface Stage extends ReuseLevel {
+  name: string
+  teil?: number
+}
+
+/** eine Stufe, oder bei einer Stufe in zwei Teilen jeder Teil für sich */
+export function stagesOf(lv: ReuseLevel): Stage[] {
+  const teile = [...new Set(lv.units.map((u) => u.teil).filter((t): t is number => t !== undefined))].sort()
+  if (!teile.length) return [{ ...lv, name: `HSK ${lv.level}` }]
+  return teile.map((teil) => {
+    const units = lv.units.filter((u) => u.teil === teil)
+    const ids = new Set(units.flatMap((u) => u.lessons.map((l) => l.id)))
+    return { ...lv, name: `HSK ${lv.level}, Teil ${teil}`, teil, units, sentences: lv.sentences.filter((x) => ids.has(lessonOfSentence(x.id))) }
+  })
+}
+
 export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; problems: Problems; notes: string[] } {
   const problems: Problems = []
   const notes: string[] = []
   const sorted = [...levels].sort((a, b) => a.level - b.level)
   const newWordsOf = (lv: ReuseLevel) => lv.units.flatMap((u) => u.lessons.filter((l) => l.kind === 'neu').flatMap((l) => l.words ?? []))
+  const stages = sorted.flatMap(stagesOf)
   let judged = 0
 
-  for (const lv of sorted) {
+  for (const lv of stages) {
     const path = lv.units.flatMap((u) => u.lessons)
     if (!path.some((l) => l.kind === 'test')) continue // Stufe noch im Bau
     judged++
     const strict = lv.level >= REUSE_FROM_LEVEL
     const report = (rule: string, bad: string[]) => {
       if (!bad.length) return
-      if (strict) problems.push(...bad.map((b) => `HSK ${lv.level}, ${rule}: ${b}`))
-      else notes.push(`HSK ${lv.level} (vor diesen Regeln gebaut), ${rule}: ${list(bad)}`)
+      if (strict) problems.push(...bad.map((b) => `${lv.name}, ${rule}: ${b}`))
+      else notes.push(`${lv.name} (vor diesen Regeln gebaut), ${rule}: ${list(bad)}`)
     }
     const lessons = path.filter((l) => l.kind === 'neu')
     const order = lessons.map((l) => l.id)
@@ -155,17 +175,23 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
       }
     }
     report(`Regelkarte in weniger als ${MIN_LATER_LESSONS} späteren Lektionen`, fewLater)
-    if (unmeasured) notes.push(`HSK ${lv.level}: ${unmeasured} Regelkarten ohne chinesisches Muster, Wiederkehr nicht gemessen`)
+    if (unmeasured) notes.push(`${lv.name}: ${unmeasured} Regelkarten ohne chinesisches Muster, Wiederkehr nicht gemessen`)
 
-    // 3. Wortschatz der Stufe davor im Gebrauch
-    const prev = sorted.find((x) => x.level === lv.level - 1)
+    // 3. Wortschatz der Stufe davor im Gebrauch (bei Teil 2 einer Stufe in zwei Teilen: Teil 1)
+    const prev =
+      lv.teil === 2
+        ? stages.find((x) => x.level === lv.level && x.teil === 1)
+        : (() => {
+            const p = sorted.find((x) => x.level === lv.level - 1)
+            return p && { ...p, name: `HSK ${p.level}` }
+          })()
     if (prev) {
       const prevWords = [...new Set(newWordsOf(prev))]
       const unused = prevWords.filter((k) => !sentenceCount.has(k))
       const share = 1 - unused.length / prevWords.length
       if (share < MIN_PREV_SHARE)
         report(
-          `nur ${Math.round(share * 100)} % der Wörter von HSK ${prev.level} in Lernsätzen (mindestens ${Math.round(MIN_PREV_SHARE * 100)} %), fehlen etwa`,
+          `nur ${Math.round(share * 100)} % der Wörter von ${prev.name} in Lernsätzen (mindestens ${Math.round(MIN_PREV_SHARE * 100)} %), fehlen etwa`,
           [list(unused.map(surface))],
         )
     }
@@ -199,5 +225,5 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
         ])
     }
   }
-  return { summary: `${judged} fertige Stufen gemessen, Pflicht ab HSK ${REUSE_FROM_LEVEL}`, problems, notes }
+  return { summary: `${judged} fertige Stufen oder Teile gemessen, Pflicht ab HSK ${REUSE_FROM_LEVEL}`, problems, notes }
 }

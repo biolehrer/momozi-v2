@@ -7,6 +7,30 @@ import { DERIVED_STROKES, radicalStrokes } from './src/lib/zeichen/derived-strok
 
 const STROKE_DIR = path.resolve('node_modules/hanzi-writer-data')
 
+/**
+ * Größte Datei, die der Service Worker fest speichert. Die Lernsätze einer Stufe sind je ein Stück (HSK 4 gut 2 MB,
+ * HSK 5 voraussichtlich 3,5 bis 4 MB; übertragen gepackt nur ein Bruchteil) und müssen offline da sein.
+ */
+const PRECACHE_MAX = 8 * 1024 * 1024
+
+/**
+ * Bricht den Build ab, wenn ein Stück Code oder Inhalt über PRECACHE_MAX wächst: Workbox ließe es sonst nur mit einer
+ * Warnung aus dem Speicher für offline weg, und die App fände die Inhalte ohne Netz nicht.
+ */
+function precacheLimit(): Plugin {
+  return {
+    name: 'momozi-precache-limit',
+    apply: 'build',
+    generateBundle(_, bundle) {
+      for (const [name, out] of Object.entries(bundle)) {
+        const size = Buffer.byteLength(out.type === 'chunk' ? out.code : out.source)
+        if (size > PRECACHE_MAX)
+          this.error(`${name}: ${(size / 1024 / 1024).toFixed(1)} MiB, mehr als ${PRECACHE_MAX / 1024 / 1024} MiB (PRECACHE_MAX): offline nicht gespeichert. Datei teilen oder Grenze anheben.`)
+      }
+    },
+  }
+}
+
 /** Dateiname einer Strichdaten-Datei: Unicode-Codepunkt in Hex, z. B. 我 -> 6211.json (wie in src/lib/zeichen/strokes.ts) */
 function strokeFileName(ch: string): string {
   return ch.codePointAt(0)!.toString(16) + '.json'
@@ -79,6 +103,7 @@ export default defineConfig({
   plugins: [
     svelte(),
     strokes(),
+    precacheLimit(),
     // Offline-Modus: Service Worker (Workbox), gleiche Aufteilung wie in Momozi
     VitePWA({
       registerType: 'prompt', // Updates erst nach Tippen auf „Aktualisieren“
@@ -87,9 +112,8 @@ export default defineConfig({
       workbox: {
         // fest gespeichert: App und HSK-Wortlisten (klein)
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'data/words/*.json', 'data/sources.json'],
-        // Lernsätze einer Stufe sind je ein Stück (HSK 4 gut 2 MB, übertragen gepackt nur ein Bruchteil); sie müssen
-        // offline da sein, darum über der Workbox-Grenze von 2 MiB fest speichern
-        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
+        // über der Workbox-Grenze von 2 MiB (Lernsätze je Stufe, siehe PRECACHE_MAX)
+        maximumFileSizeToCacheInBytes: PRECACHE_MAX,
         // große Symbole und Startbilder braucht nur das System beim Installieren; Wörterbuch, Audio und Strichdaten kommen bei Bedarf
         globIgnores: ['splash/**', 'audio/**', 'strokes/**', 'data/dict.json', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
         navigateFallback: 'index.html',

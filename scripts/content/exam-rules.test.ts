@@ -283,7 +283,7 @@ describe('Abschlusstest HSK 2: Prüfregeln', () => {
     expect(changed2((d) => Object.assign(d, { hearReply: [] }))).toContain('Form „hearReply“ gehört nicht zum Abschlusstest von HSK 2')
     expect(changed2((d) => d.hearTalk.pop()).some((p) => p.startsWith('hearTalk: mindestens 2 Sätze'))).toBe(true)
     expect(checkExamFile({ ...valid(), writeChar: [] }, 1, ctx).problems).toContain('Form „writeChar“ gehört nicht zum Abschlusstest von HSK 1')
-    expect(checkExamFile(valid2(), 5, ctx).problems[0]).toContain('HSK 5 hat noch keinen Aufbau')
+    expect(checkExamFile(valid2(), 6, ctx).problems[0]).toContain('HSK 6 hat noch keinen Aufbau')
   })
 
   it('Gespräch und Frage: zwei Stimmen, Frage mit „问：“, drei Antworten', () => {
@@ -465,5 +465,167 @@ describe('Abschlusstest HSK 4: neue Formen', () => {
       expect(problems(text((it) => delete it.topic))).toContain('writeText h4-pt-wt1 items[0]: topic fehlt (das Thema, deutsch)')
       expect(problems(text((it) => (it.lines[1].alt = [['我|wo3', '在|zai4', '呢|ne5', '好|hao3']])))[0]).toContain('wiederholt den Satz')
     })
+  })
+})
+
+describe('Abschlusstest HSK 5: neue Formen', () => {
+  const four = (id: string) => ['a', 'b', 'c', 'd'].map((c) => line(`${id}${c}`))
+  const only = (form: string, d: unknown, extra: Partial<ExamRulesContext> = {}) =>
+    checkExamFile(d, 5, { ...ctx, ...extra }).problems.filter((p) => p.startsWith(form))
+
+  describe('Hören 1: kurze Gespräche, dann längere mit zwei oder drei Fragen', () => {
+    const talk = (id: string, n: number) => Array.from({ length: n }, (_, k) => heard(`${id}l${k}`, k % 2 ? 'm' : 'f'))
+    const q = (id: string, lines: number) => ({
+      ...(lines ? { lines: talk(id, lines) } : {}),
+      ask: heard(`${id}q`, 'm', '问：好吗？'),
+      options: four(id),
+      answer: 1,
+    })
+    // zweiter Block: 3 + 2 + 2 + 2 Fragen
+    const OWN = [true, false, false, true, false, true, false, true, false]
+    const sets = (edit: (b2: { items: Record<string, unknown>[] }) => void = () => {}) => {
+      const b1 = { id: 'h5-pt-ht1', example: q('h5-pt-ht1-0', 4), items: Array.from({ length: 10 }, (_, i) => q(`h5-pt-ht1-${i + 1}`, 4)), reviewed: R }
+      const b2 = {
+        id: 'h5-pt-ht2',
+        block: 2,
+        example: q('h5-pt-ht2-0', 6),
+        items: OWN.map((own, i) => q(`h5-pt-ht2-${i + 1}`, own ? 6 : 0)) as Record<string, unknown>[],
+        reviewed: R,
+      }
+      edit(b2)
+      return { level: 5, hearTalk: [b1, b2] }
+    }
+
+    it('gültig: Gruppen aus zwei oder drei Fragen, weitere ohne eigenes Gespräch', () => {
+      expect(only('hearTalk', sets())).toEqual([])
+    })
+
+    it('höchstens drei Fragen je Gespräch, das längere Gespräch fünf bis zehn Zeilen', () => {
+      expect(only('hearTalk', sets((b) => delete b.items[3].lines))).toContain(
+        'hearTalk h5-pt-ht2 items[0]: zu diesem Text 5 Fragen, erlaubt sind 2 bis 3 (weitere Fragen ohne eigenen lines)',
+      )
+      expect(only('hearTalk', sets((b) => ((b.items[0] as { lines: unknown[] }).lines = talk('h5-pt-ht2-1x', 4)))).join('\n')).toContain(
+        'ein Gespräch hat 5 bis 10 Zeilen (lines), nicht 4',
+      )
+    })
+  })
+
+  describe('Lesen 1: Lückentext mit eigenen Wahlen je Lücke', () => {
+    const cloze = (edit: (s: Record<string, any>) => void = () => {}) => {
+      const s: Record<string, any> = {
+        id: 'h5-pt-lc1',
+        text: [line('h5-pt-lc1-t1'), line('h5-pt-lc1-t2'), line('h5-pt-lc1-t3')],
+        items: [1, 2, 3].map((at, j) => ({ at, options: four(`h5-pt-lc1-${at}`), answer: j })),
+        reviewed: R,
+      }
+      edit(s)
+      return { level: 5, readCloze: [s] }
+    }
+    const problems = (d: unknown) => only('readCloze', d).filter((p) => !p.startsWith('readCloze: mindestens'))
+
+    it('gültig: drei Lücken mit je vier Wahlen, kein Beispiel', () => {
+      expect(problems(cloze())).toEqual([])
+    })
+
+    it('vier verschiedene Wahlen je Lücke, gemischte Lösungen, Lücken in Reihenfolge', () => {
+      expect(problems(cloze((s) => s.items[0].options.pop()))).toContain('readCloze h5-pt-lc1 items[0]: genau 4 Antworten (options), nicht 3')
+      expect(problems(cloze((s) => s.items.forEach((it: { answer: number }) => (it.answer = 2))))).toContain(
+        'readCloze h5-pt-lc1: Alle Lücken haben denselben Lösungsbuchstaben; die Wahlen mischen',
+      )
+      expect(problems(cloze((s) => (s.items[2].at = 2)))).toContain('readCloze h5-pt-lc1 items[2]: Die Lücken stehen in Reihenfolge, mit Text dazwischen (at steigt)')
+    })
+  })
+
+  describe('Lesen 2: Absätze ordnen', () => {
+    const order = (edit: (s: Record<string, any>) => void = () => {}) => {
+      const s: Record<string, any> = {
+        id: 'h5-pt-lo1',
+        paras: [0, 1, 2, 3, 4].map((j) => [line(`h5-pt-lo1-${j}a`), line(`h5-pt-lo1-${j}b`)]),
+        items: [1, 0, 4, 3, 2].map((answer) => ({ answer })),
+        reviewed: R,
+      }
+      edit(s)
+      return { level: 5, readOrder: [s, { ...s, id: 'h5-pt-lo2', paras: s.paras.map((p: { id: string }[]) => p.map((l) => ({ ...l, id: l.id.replace('lo1', 'lo2') }))) }] }
+    }
+    const problems = (d: unknown) => only('readOrder', d).filter((p) => p.includes('lo1'))
+
+    it('gültig: fünf Absätze, jeder an genau einer Stelle', () => {
+      expect(only('readOrder', order())).toEqual([])
+    })
+
+    it('jeder Absatz genau einmal, nicht schon geordnet, fünf Absätze', () => {
+      expect(problems(order((s) => (s.items[1].answer = 1)))).toContain('readOrder h5-pt-lo1: Jede der 5 Wahlen (A–E) passt zu genau einer Aufgabe')
+      expect(problems(order((s) => s.items.forEach((it: { answer: number }, j: number) => (it.answer = j))))).toContain(
+        'readOrder h5-pt-lo1: Die Absätze stehen schon in der richtigen Reihenfolge da; sie mischen',
+      )
+      expect(problems(order((s) => s.paras[0].push(...[1, 2, 3].map((k) => line(`h5-pt-lo1-0x${k}`))))).join('\n')).toContain('paras[0]: 1 bis 4 Zeilen, nicht 5')
+    })
+  })
+
+  describe('Lesen 3: lange Texte mit drei oder vier Fragen', () => {
+    const q = (id: string, text: boolean) => ({ ...(text ? { text: [line(`${id}t1`), line(`${id}t2`)] } : {}), ask: line(`${id}q`), options: four(id), answer: 0 })
+    const set = (id: string, own: boolean[], block?: number) => ({
+      id,
+      ...(block ? { block } : {}),
+      example: q(`${id}-0`, true),
+      items: own.map((o, i) => q(`${id}-${i + 1}`, o)),
+      reviewed: R,
+    })
+    it('Gruppen aus drei oder vier Fragen; zwei Fragen sind zu wenig', () => {
+      const ok = { level: 5, readText: [set('h5-pt-lt1', [true, false, false, true, false, false, false]), set('h5-pt-lt2', [true, false, false, false, true, false, false, false])] }
+      expect(only('readText', ok)).toEqual([])
+      const bad = { level: 5, readText: [set('h5-pt-lt1', [true, false, true, false, false, false, false])] }
+      expect(only('readText', bad)).toContain('readText h5-pt-lt1 items[0]: zu diesem Text 2 Fragen, erlaubt sind 3 bis 4 (weitere Fragen ohne eigenen text)')
+    })
+  })
+
+  describe('Schreiben: Geschichte und Aufsatz in zwei Blöcken', () => {
+    // zwanzig Zeichen je Satz
+    const long = (id: string) => ({ line: line(id, '我在呢好我在呢好我在呢好我在呢好我在呢好', ['我|wo3', '在|zai4', '呢|ne5', '好|hao3']) })
+    const text = (id: string, n: number, block: number) => ({
+      id,
+      block,
+      items: [{ topic: 'Ein Ausflug', lines: Array.from({ length: n }, (_, k) => long(`${id}-${k + 1}`)) }],
+      reviewed: R,
+    })
+    const problems = (d: unknown) => only('writeText', d, { typeable: (k) => k !== '王|wang2' })
+
+    it('Block 1 sechs bis acht Sätze (100 Zeichen), Block 2 zehn bis vierzehn (200 Zeichen)', () => {
+      expect(problems({ level: 5, writeText: [text('h5-pt-wt1', 6, 1), text('h5-pt-wt2', 10, 2)] })).toEqual([])
+      expect(problems({ level: 5, writeText: [text('h5-pt-wt1', 5, 1), text('h5-pt-wt2', 9, 2)] })).toEqual([
+        'writeText h5-pt-wt1 items[0]: 6 bis 8 Sätze (lines), nicht 5',
+        'writeText h5-pt-wt2 items[0]: 10 bis 14 Sätze (lines), nicht 9',
+        'writeText h5-pt-wt2 items[0]: zusammen 180 Zeichen, mindestens 200 wie der Aufsatz der Prüfung',
+      ])
+    })
+  })
+})
+
+describe('Zwischentest nach Teil 1 (Sätze mit teil 1)', () => {
+  /** gültiger Test, alle Sätze für den Zwischentest */
+  const mid = () => {
+    const d = valid() as Record<string, unknown>
+    for (const v of Object.values(d)) if (Array.isArray(v)) for (const s of v) s.teil = 1
+    return d
+  }
+
+  it('prüft die Sätze mit teil 1 als eigenen Test, der Abschlusstest nimmt sie nicht', () => {
+    expect(checkExamFile(mid(), 1, { ...ctx, teil: 1 }).problems).toEqual([])
+    expect(checkExamFile(mid(), 1, ctx).problems).toContain('hearWord: mindestens ein Satz (Beispiel und 5 Aufgaben)')
+    expect(check(valid()).problems).toEqual([])
+    expect(checkExamFile(valid(), 1, { ...ctx, teil: 1 }).problems).toContain('Zwischentest: hearWord: mindestens ein Satz (Beispiel und 5 Aufgaben)')
+  })
+
+  it('kennzeichnet Befunde des Zwischentests und kennt nur teil 1', () => {
+    const d = mid()
+    ;(d.hearWord as Record<string, unknown>[])[0].items = []
+    expect(checkExamFile(d, 1, { ...ctx, teil: 1 }).problems).toContain('Zwischentest: hearWord h1-pt-hb1: genau 5 Aufgaben (items), nicht 0')
+    const e = valid() as Record<string, unknown>
+    ;(e.hearWord as Record<string, unknown>[])[0].teil = 2
+    expect(check(e).problems).toContain('hearWord h1-pt-hb1: teil ist 1 (Satz des Zwischentests nach Teil 1) oder fehlt (Abschlusstest)')
+  })
+
+  it('fileOnly prüft nur die Datei, keine Sätze', () => {
+    expect(checkExamFile({ ...mid(), level: 2 }, 1, { ...ctx, fileOnly: true }).problems).toEqual(['level 2 passt nicht zum Ordner (HSK 1)'])
   })
 })

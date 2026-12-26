@@ -29,10 +29,10 @@
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
-  import Popup from '../components/Popup.svelte'
   import { taskIn, taskOut } from '../lib/lesson/task-slide'
   import { EXIT_MS } from '../lib/motion'
   import QuickMenu from '../components/QuickMenu.svelte'
+  import ExitMenu from '../components/ExitMenu.svelte'
   import RichText from '../components/RichText.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
@@ -583,7 +583,6 @@
 
   /** „Verlassen“ in der Rückfrage: erst geht die Rückfrage, dann die Lektion */
   function leaveAsked() {
-    confirmExit = false
     stopAudio()
     setTimeout(leave, EXIT_MS)
   }
@@ -727,9 +726,9 @@
 <div class={tint} style:display="contents">
 <div class="lesson ex-page">
   <div class="top">
-    <button
-      class="icon-btn"
-      aria-label={training || unitTraining
+    <ExitMenu
+      bind:open={confirmExit}
+      label={training || unitTraining
         ? 'Training schließen'
         : isReview
           ? 'Wiederholung schließen'
@@ -740,8 +739,24 @@
             : isGrammar
               ? 'Übung schließen'
               : 'Lektion schließen'}
-      onclick={close}><Icon name="close" /></button
-    >
+      title={training || unitTraining
+        ? 'Training verlassen?'
+        : isReview
+          ? 'Wiederholung verlassen?'
+          : isPlacement
+            ? 'Test abbrechen?'
+            : isGrammar
+              ? 'Übung verlassen?'
+              : 'Lektion verlassen?'}
+      text={isPlacement
+        ? 'Der Test wird nicht gewertet, und du bleibst im Lernpfad, wo du bist.'
+        : lesson && totalParts > 1
+          ? 'Dein Fortschritt in dieser Runde geht verloren. Bereits geschaffte Teile bleiben erhalten.'
+          : 'Dein Fortschritt in dieser Runde geht verloren. Was du vorher geschafft hast, bleibt erhalten.'}
+      stay={isPlacement ? 'Test fortsetzen' : 'Weiterlernen'}
+      onclick={close}
+      onleave={leaveAsked}
+    />
     {#if finished || placed || masteryEnd || (isMastery && !masteryStarted) || unavailable}
       <div class="grow"></div>
     {:else}
@@ -1115,32 +1130,6 @@
   {/if}
 </div>
 
-{#if confirmExit}
-  <Popup
-    title={training || unitTraining
-      ? 'Training verlassen?'
-      : isReview
-        ? 'Wiederholung verlassen?'
-        : isPlacement
-          ? 'Test abbrechen?'
-          : isGrammar
-            ? 'Übung verlassen?'
-            : 'Lektion verlassen?'}
-    onclose={() => (confirmExit = false)}
-  >
-    <p>
-      {isPlacement
-        ? 'Der Test wird nicht gewertet, und du bleibst im Lernpfad, wo du bist.'
-        : lesson && totalParts > 1
-          ? 'Dein Fortschritt in dieser Runde geht verloren. Bereits geschaffte Teile bleiben erhalten.'
-          : 'Dein Fortschritt in dieser Runde geht verloren. Was du vorher geschafft hast, bleibt erhalten.'}
-    </p>
-    <div class="actions">
-      <button class="btn" onclick={leaveAsked}>Verlassen</button>
-      <button class="btn primary" onclick={() => (confirmExit = false)}>{isPlacement ? 'Test fortsetzen' : 'Weiterlernen'}</button>
-    </div>
-  </Popup>
-{/if}
 </div>
 
 <style>
@@ -1398,13 +1387,5 @@
     .body:has(> .card-in :global(.ex-side)) {
       padding-bottom: calc(20px + var(--safe-bottom));
     }
-  }
-  .actions {
-    display: flex;
-    gap: 10px;
-    margin-top: 16px;
-  }
-  .actions > * {
-    flex: 1;
   }
 </style>

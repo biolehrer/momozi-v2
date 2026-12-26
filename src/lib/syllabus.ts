@@ -3,6 +3,7 @@
 // nicht veraltet. Sie zeigt nur, was die App auch sonst zeigt: geprüfte Lektionen (buildPath), geprüfte Grammatikpunkte und Wörter aus den geprüften Listen.
 // Dazu die Kurzübersicht einer Einheit (unitOverview) für das kleine Fenster beim Tipp auf ihren Kopf im Lernpfad.
 // Reine Rechenlogik ohne Svelte-Zustand.
+import { isMidTest, testName } from './exam.ts'
 import { insertKind, isNodeStep, newWordsOf, partCount, unitsOf, type GrammarPoint, type PathLesson, type PathStep } from './content.ts'
 
 export interface SyllabusLesson {
@@ -72,7 +73,7 @@ function lessonEntry(l: PathLesson, words: ReadonlyMap<string, unknown>, grammar
   if (l.kind === 'neu') {
     if (ws.length) facts.push(count(ws.length, 'neues Wort', 'neue Wörter'))
     facts.push(...cardFacts(gs, grammar))
-  } else facts.push(l.kind === 'test' ? 'Abschlusstest' : 'Test')
+  } else facts.push(l.kind === 'test' ? testName(l) : 'Test')
   const parts = partCount(l)
   if (parts > 1) facts.push(count(parts, 'Teil', 'Teile'))
   return { lesson: l, words: ws, grammar: gs, facts }
@@ -152,15 +153,18 @@ export interface UnitOverview {
 }
 
 /** weitere Schritte einer Einheit in dieser Reihenfolge, mit Einzahl und Mehrzahl */
-const EXTRAS: readonly [PathStep['kind'], string, string][] = [
+/** Zählweise der weiteren Schritte; der Zwischentest (ab HSK 5) ist eine Lektion der Art „test“, zählt aber eigens */
+const EXTRAS: readonly [PathStep['kind'] | 'zwischentest', string, string][] = [
   ['training', 'Training', 'Trainings'],
   ['zeichen', 'Zeichenübung', 'Zeichenübungen'],
   ['geschichte', 'Geschichte', 'Geschichten'],
   ['gespraech', 'Gespräch', 'Gespräche'],
   ['podcast', 'Podcast', 'Podcasts'],
   ['wiederholung', 'Test', 'Tests'],
+  ['zwischentest', 'Zwischentest', 'Zwischentests'],
   ['test', 'Abschlusstest', 'Abschlusstests'],
 ]
+const extraKind = (s: PathStep): string => (isMidTest(s) ? 'zwischentest' : s.kind)
 
 /**
  * Kurzübersicht einer Einheit aus ihren Schritten im Pfad (unitStepsOf). Gezählt wird nur, was die App kennt (wie im
@@ -179,7 +183,7 @@ export function unitOverview(
     grammar,
   )
   const extras = EXTRAS.flatMap(([kind, one, many]) => {
-    const n = real.filter((s) => s.kind === kind).length
+    const n = real.filter((s) => extraKind(s) === kind).length
     return n ? [count(n, one, many)] : []
   })
   return {

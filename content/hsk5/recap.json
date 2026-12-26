@@ -1,0 +1,684 @@
+{
+  "level": 5,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-26"
+  },
+  "units": [
+    {
+      "unit": "h5-u01",
+      "hanzi": "迎",
+      "pinyin": "ying2",
+      "meaning": "empfangen",
+      "from": "迎接|ying2 jie1",
+      "can": [
+        {
+          "text": "sagen, was längst geschehen ist",
+          "sentence": "h5-l01-s25"
+        },
+        {
+          "text": "jemanden vor einer Erkältung warnen",
+          "sentence": "h5-l02-s30"
+        },
+        {
+          "text": "jemandem eine gute Reise wünschen",
+          "sentence": "h5-l03-s21"
+        },
+        {
+          "text": "sagen, was mitten in etwas geschieht",
+          "sentence": "h5-l04-s26"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u02",
+      "hanzi": "论",
+      "pinyin": "lun4",
+      "meaning": "erörtern",
+      "from": "论文|lun4 wen2",
+      "can": [
+        {
+          "text": "sagen, worauf sich eine Aussage stützt",
+          "sentence": "h5-l07-s08"
+        },
+        {
+          "text": "den Aufbau einer Arbeit beschreiben",
+          "sentence": "h5-l08-s02"
+        },
+        {
+          "text": "sagen, wann, wo und wie du arbeitest",
+          "sentence": "h5-l09-s16"
+        },
+        {
+          "text": "erzählen, dass du etwas eingereicht hast",
+          "sentence": "h5-l10-s31"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u03",
+      "hanzi": "敬",
+      "pinyin": "jing4",
+      "meaning": "Respekt",
+      "from": "尊敬|zun1 jing4",
+      "can": [
+        {
+          "text": "jemanden höflich um Rat fragen",
+          "sentence": "h5-l12-s22"
+        },
+        {
+          "text": "einem Gastgeber etwas überreichen",
+          "sentence": "h5-l13-s10"
+        },
+        {
+          "text": "vorsichtig sagen, welchen Eindruck du hast",
+          "sentence": "h5-l14-s22"
+        },
+        {
+          "text": "sagen, was ohne jemanden geschehen wäre",
+          "sentence": "h5-l15-s16"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u04",
+      "hanzi": "福",
+      "pinyin": "fu2",
+      "meaning": "Glück",
+      "from": "福|fu2",
+      "can": [
+        {
+          "text": "sagen, worauf man bei einem Fest Wert legt",
+          "sentence": "h5-l16-s13"
+        },
+        {
+          "text": "sagen, wie man ein Gericht zubereitet",
+          "sentence": "h5-l17-s06"
+        },
+        {
+          "text": "Dank herzlich abwehren",
+          "sentence": "h5-l19-s18"
+        },
+        {
+          "text": "sagen, seit wann etwas so ist",
+          "sentence": "h5-l20-s24"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u05",
+      "hanzi": "辞",
+      "pinyin": "ci2",
+      "meaning": "kündigen",
+      "from": "辞职|ci2 zhi2",
+      "can": [
+        {
+          "text": "über Träume und Mut sprechen",
+          "sentence": "h5-l21-s16"
+        },
+        {
+          "text": "durchspielen, was passiert, wenn etwas schiefgeht",
+          "sentence": "h5-l22-s18"
+        },
+        {
+          "text": "einen Grund nennen, den man nicht vergessen darf",
+          "sentence": "h5-l23-s23"
+        },
+        {
+          "text": "sagen, dass du kündigen willst",
+          "sentence": "h5-l24-s01"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u06",
+      "hanzi": "装",
+      "pinyin": "zhuang1",
+      "meaning": "einrichten",
+      "from": "装修|zhuang1 xiu1",
+      "can": [
+        {
+          "text": "über Miete, Kaution und Lage eines Ladens sprechen",
+          "sentence": "h5-l26-s04"
+        },
+        {
+          "text": "einen Vertrag lesen und unterschreiben",
+          "sentence": "h5-l27-s09"
+        },
+        {
+          "text": "sagen, wie lang, breit und dick etwas ist",
+          "sentence": "h5-l28-s09"
+        },
+        {
+          "text": "sagen, was kaputt ist und repariert werden muss",
+          "sentence": "h5-l30-s20"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u07",
+      "hanzi": "业",
+      "pinyin": "ye4",
+      "meaning": "Geschäft",
+      "from": "开业|kai1 ye4",
+      "can": [
+        {
+          "text": "für einen Laden werben",
+          "sentence": "h5-l31-s01"
+        },
+        {
+          "text": "Gäste herzlich begrüßen",
+          "sentence": "h5-l32-s25"
+        },
+        {
+          "text": "sagen, wie sehr dich etwas mitnimmt",
+          "sentence": "h5-l33-s28"
+        },
+        {
+          "text": "Bewertungen im Netz lesen und schreiben",
+          "sentence": "h5-l34-s17"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u08",
+      "hanzi": "利",
+      "pinyin": "li4",
+      "meaning": "Gewinn",
+      "from": "利润|li4 run4",
+      "can": [
+        {
+          "text": "Kosten und Gewinn ausrechnen",
+          "sentence": "h5-l35-s11"
+        },
+        {
+          "text": "über Kunden und Nachfrage sprechen",
+          "sentence": "h5-l36-s24"
+        },
+        {
+          "text": "eine kurze, schnelle Bewegung beschreiben",
+          "sentence": "h5-l37-s08"
+        },
+        {
+          "text": "sagen, dass jemand Tag und Nacht arbeitet",
+          "sentence": "h5-l39-s01"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u09",
+      "hanzi": "教",
+      "pinyin": "jiao4",
+      "meaning": "lehren",
+      "from": "教材|jiao4 cai2",
+      "can": [
+        {
+          "text": "über Lehrbücher und den Aufbau eines Kurses sprechen",
+          "sentence": "h5-l40-s01"
+        },
+        {
+          "text": "Buchstaben und Laute vergleichen",
+          "sentence": "h5-l41-s01"
+        },
+        {
+          "text": "über Stärken und Schwächen sprechen",
+          "sentence": "h5-l43-s02"
+        },
+        {
+          "text": "Eltern beim Lernen beraten",
+          "sentence": "h5-l44-s10"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u10",
+      "hanzi": "种",
+      "pinyin": "zhong4",
+      "meaning": "anbauen",
+      "from": "种植|zhong4 zhi2",
+      "can": [
+        {
+          "text": "ein Dorf und seine Landschaft beschreiben",
+          "sentence": "h5-l45-s05"
+        },
+        {
+          "text": "erzählen, was auf dem Feld gepflanzt wird",
+          "sentence": "h5-l46-s20"
+        },
+        {
+          "text": "Tiere auf dem Hof zählen und beschreiben",
+          "sentence": "h5-l48-s01"
+        },
+        {
+          "text": "den Wetterbericht verstehen",
+          "sentence": "h5-l49-s01"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u11",
+      "hanzi": "救",
+      "pinyin": "jiu4",
+      "meaning": "retten",
+      "from": "抢救|qiang3 jiu4",
+      "can": [
+        {
+          "text": "einen Unfall melden und Hilfe rufen",
+          "sentence": "h5-l50-s08"
+        },
+        {
+          "text": "sagen, was verletzt ist und wie es heilt",
+          "sentence": "h5-l51-s11"
+        },
+        {
+          "text": "von chinesischer Medizin erzählen",
+          "sentence": "h5-l53-s02"
+        },
+        {
+          "text": "sagen, dass man etwas nicht überstürzen darf",
+          "sentence": "h5-l54-s15"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u12",
+      "hanzi": "法",
+      "pinyin": "fa3",
+      "meaning": "Gesetz",
+      "from": "法院|fa3 yuan4",
+      "can": [
+        {
+          "text": "einen Verkehrsunfall schildern",
+          "sentence": "h5-l55-s30"
+        },
+        {
+          "text": "sagen, woher man etwas weiß",
+          "sentence": "h5-l56-s20"
+        },
+        {
+          "text": "über Versicherung und Kosten sprechen",
+          "sentence": "h5-l57-s11"
+        },
+        {
+          "text": "Rechte und Pflichten nennen",
+          "sentence": "h5-l58-s37"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u13",
+      "hanzi": "智",
+      "pinyin": "zhi4",
+      "meaning": "klug",
+      "from": "智能|zhi4 neng2",
+      "can": [
+        {
+          "text": "ein neues Produkt ankündigen",
+          "sentence": "h5-l60-s03"
+        },
+        {
+          "text": "erklären, was ein Gerät kann",
+          "sentence": "h5-l61-s05"
+        },
+        {
+          "text": "von einem Test berichten",
+          "sentence": "h5-l62-s04"
+        },
+        {
+          "text": "sagen, wofür etwas praktisch ist",
+          "sentence": "h5-l64-s05"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u14",
+      "hanzi": "讲",
+      "pinyin": "jiang3",
+      "meaning": "vortragen",
+      "from": "讲座|jiang3 zuo4",
+      "can": [
+        {
+          "text": "eine Einladung zu einer Tagung verstehen",
+          "sentence": "h5-l65-s01"
+        },
+        {
+          "text": "einen Vortrag gliedern",
+          "sentence": "h5-l66-s42"
+        },
+        {
+          "text": "etwas mit einem Vergleich einfach erklären",
+          "sentence": "h5-l67-s11"
+        },
+        {
+          "text": "ehrlich auf eine schwere Frage antworten",
+          "sentence": "h5-l69-s10"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u15",
+      "hanzi": "媒",
+      "pinyin": "mei2",
+      "meaning": "Medien",
+      "from": "媒体|mei2 ti3",
+      "can": [
+        {
+          "text": "über Livestreams und Plattformen sprechen",
+          "sentence": "h5-l70-s17"
+        },
+        {
+          "text": "Gäste und ihre Arbeit vorstellen",
+          "sentence": "h5-l71-s10"
+        },
+        {
+          "text": "von technischen Pannen erzählen",
+          "sentence": "h5-l72-s19"
+        },
+        {
+          "text": "auf Fragen von Zuschauern eingehen",
+          "sentence": "h5-l73-s20"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u16",
+      "hanzi": "珍",
+      "pinyin": "zhen1",
+      "meaning": "wertschätzen",
+      "from": "珍惜|zhen1 xi1",
+      "can": [
+        {
+          "text": "über eine Bewerbung und ihre Unterlagen sprechen",
+          "sentence": "h5-l74-s12"
+        },
+        {
+          "text": "Pläne für kurze und lange Zeit machen",
+          "sentence": "h5-l75-s03"
+        },
+        {
+          "text": "über Noten, Fortschritte und Erfolge sprechen",
+          "sentence": "h5-l76-s13"
+        },
+        {
+          "text": "sich am Ende eines Semesters verabschieden",
+          "sentence": "h5-l77-s06"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u17",
+      "hanzi": "夜",
+      "pinyin": "ye4",
+      "meaning": "Nacht",
+      "from": "夜市|ye4 shi4",
+      "can": [
+        {
+          "text": "über eine Zugreise und eine Unterkunft sprechen",
+          "sentence": "h5-l79-s10"
+        },
+        {
+          "text": "einen Weg beschreiben und erzählen, wie man sich verläuft",
+          "sentence": "h5-l80-s15"
+        },
+        {
+          "text": "das Essen auf einem Nachtmarkt beschreiben",
+          "sentence": "h5-l81-s08"
+        },
+        {
+          "text": "zwei Städte miteinander vergleichen",
+          "sentence": "h5-l82-s10"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u18",
+      "hanzi": "古",
+      "pinyin": "gu3",
+      "meaning": "alt",
+      "from": "古代|gu3 dai4",
+      "can": [
+        {
+          "text": "über eine alte Stadt und ihre Bauwerke sprechen",
+          "sentence": "h5-l83-s21"
+        },
+        {
+          "text": "sagen, wie wertvoll etwas ist und welche Bedeutung es hat",
+          "sentence": "h5-l84-s11"
+        },
+        {
+          "text": "Bewunderung ausdrücken und beschreiben, wie groß etwas ist",
+          "sentence": "h5-l85-s06"
+        },
+        {
+          "text": "eine Legende aus alter Zeit nacherzählen",
+          "sentence": "h5-l86-s37"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u19",
+      "hanzi": "沙",
+      "pinyin": "sha1",
+      "meaning": "Sand",
+      "from": "沙漠|sha1 mo4",
+      "can": [
+        {
+          "text": "Hitze in der Wüste beschreiben",
+          "sentence": "h5-l88-s17"
+        },
+        {
+          "text": "Farben am Himmel beschreiben",
+          "sentence": "h5-l89-s24"
+        },
+        {
+          "text": "eine stille Nacht beschreiben",
+          "sentence": "h5-l90-s09"
+        },
+        {
+          "text": "alte Wandbilder beschreiben",
+          "sentence": "h5-l91-s18"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u20",
+      "hanzi": "改",
+      "pinyin": "gai3",
+      "meaning": "verbessern",
+      "from": "改善|gai3 shan4",
+      "can": [
+        {
+          "text": "über eine Beschwerde sprechen",
+          "sentence": "h5-l92-s02"
+        },
+        {
+          "text": "eine Kontrolle beschreiben",
+          "sentence": "h5-l93-s06"
+        },
+        {
+          "text": "Maßnahmen besprechen",
+          "sentence": "h5-l95-s08"
+        },
+        {
+          "text": "Verbesserungen beschreiben",
+          "sentence": "h5-l96-s10"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u21",
+      "hanzi": "印",
+      "pinyin": "yin4",
+      "meaning": "drucken",
+      "from": "印刷|yin4 shua1",
+      "can": [
+        {
+          "text": "sagen, wie ein Buch aufgebaut ist und was dazugehört",
+          "sentence": "h5-l98-s12"
+        },
+        {
+          "text": "Korrektur lesen und sagen, ob etwas einheitlich ist",
+          "sentence": "h5-l99-s22"
+        },
+        {
+          "text": "über chinesische Malerei und Kalligrafie sprechen",
+          "sentence": "h5-l100-s04"
+        },
+        {
+          "text": "gedruckte Bücher und E-Books vergleichen",
+          "sentence": "h5-l101-s13"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u22",
+      "hanzi": "居",
+      "pinyin": "ju1",
+      "meaning": "wohnen",
+      "from": "居民|ju1 min2",
+      "can": [
+        {
+          "text": "einen Aushang im Wohnviertel verstehen",
+          "sentence": "h5-l102-s25"
+        },
+        {
+          "text": "auf einer Versammlung mitreden",
+          "sentence": "h5-l103-s19"
+        },
+        {
+          "text": "Baupläne für ein altes Viertel beschreiben",
+          "sentence": "h5-l104-s17"
+        },
+        {
+          "text": "über Streit und Einigung sprechen",
+          "sentence": "h5-l106-s43"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u23",
+      "hanzi": "坚",
+      "pinyin": "jian1",
+      "meaning": "standhaft",
+      "from": "坚强|jian1 qiang2",
+      "can": [
+        {
+          "text": "über Training, Ernährung und Kondition sprechen",
+          "sentence": "h5-l107-s18"
+        },
+        {
+          "text": "einen Wettkampf und seine Teilnehmer beschreiben",
+          "sentence": "h5-l109-s17"
+        },
+        {
+          "text": "jemanden anfeuern und loben",
+          "sentence": "h5-l110-s26"
+        },
+        {
+          "text": "Rekorde und Ergebnisse verstehen",
+          "sentence": "h5-l111-s03"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u24",
+      "hanzi": "验",
+      "pinyin": "yan4",
+      "meaning": "prüfen",
+      "from": "实验|shi2 yan4",
+      "can": [
+        {
+          "text": "über Forschung und Schulfächer sprechen",
+          "sentence": "h5-l112-s17"
+        },
+        {
+          "text": "ein Experiment beschreiben und Ergebnisse vergleichen",
+          "sentence": "h5-l113-s36"
+        },
+        {
+          "text": "Tiere und Dinge in Gruppen einteilen",
+          "sentence": "h5-l114-s09"
+        },
+        {
+          "text": "erzählen, was schiefgegangen ist",
+          "sentence": "h5-l115-s27"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u25",
+      "hanzi": "戏",
+      "pinyin": "xi4",
+      "meaning": "Theater",
+      "from": "戏剧|xi4 ju4",
+      "can": [
+        {
+          "text": "eine Ausstellung und Handwerk beschreiben",
+          "sentence": "h5-l116-s26"
+        },
+        {
+          "text": "über Gedichte und Lieder sprechen",
+          "sentence": "h5-l117-s19"
+        },
+        {
+          "text": "ein Theaterstück und seine Rollen beschreiben",
+          "sentence": "h5-l118-s17"
+        },
+        {
+          "text": "sagen, wie etwas auf dich wirkt",
+          "sentence": "h5-l120-s27"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u26",
+      "hanzi": "志",
+      "pinyin": "zhi4",
+      "meaning": "Wille",
+      "from": "志愿者|zhi4 yuan4 zhe3",
+      "can": [
+        {
+          "text": "sich für freiwillige Arbeit melden",
+          "sentence": "h5-l121-s20"
+        },
+        {
+          "text": "sagen, was einer Schule fehlt",
+          "sentence": "h5-l122-s10"
+        },
+        {
+          "text": "für eine Spende werben",
+          "sentence": "h5-l124-s02"
+        },
+        {
+          "text": "sich herzlich verabschieden",
+          "sentence": "h5-l125-s30"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u27",
+      "hanzi": "防",
+      "pinyin": "fang2",
+      "meaning": "sich schützen",
+      "from": "防|fang2",
+      "can": [
+        {
+          "text": "über Bank, Konto und Ersparnisse sprechen",
+          "sentence": "h5-l126-s17"
+        },
+        {
+          "text": "erzählen, wie jemand unter Druck gesetzt wird",
+          "sentence": "h5-l127-s09"
+        },
+        {
+          "text": "sich erkundigen und um Rat fragen",
+          "sentence": "h5-l128-s09"
+        },
+        {
+          "text": "sagen, wie man sich vor Betrug schützt",
+          "sentence": "h5-l129-s19"
+        }
+      ]
+    }
+  ]
+}

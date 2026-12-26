@@ -1,0 +1,96 @@
+{
+  "level": 5,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-26"
+  },
+  "bausteine": [
+    {
+      "part": "冫",
+      "de": "Eis",
+      "unit": "h5-u01",
+      "chars": [
+        "冻"
+      ],
+      "known": [
+        "冰"
+      ]
+    },
+    {
+      "part": "扌",
+      "de": "Hand",
+      "unit": "h5-u01",
+      "chars": [
+        "挥"
+      ],
+      "known": [
+        "把",
+        "打",
+        "抱"
+      ]
+    },
+    {
+      "part": "亻",
+      "de": "Mensch",
+      "unit": "h5-u03",
+      "chars": [
+        "代",
+        "佛"
+      ],
+      "known": [
+        "他",
+        "们",
+        "你"
+      ]
+    },
+    {
+      "part": "女",
+      "de": "Frau",
+      "unit": "h5-u03",
+      "chars": [
+        "妇"
+      ],
+      "known": [
+        "妈",
+        "她",
+        "好"
+      ]
+    },
+    {
+      "part": "木",
+      "de": "Holz",
+      "unit": "h5-u06",
+      "chars": [
+        "柜"
+      ],
+      "known": [
+        "树",
+        "机"
+      ]
+    },
+    {
+      "part": "宀",
+      "de": "Dach",
+      "unit": "h5-u06",
+      "chars": [
+        "宽"
+      ],
+      "known": [
+        "家",
+        "字"
+      ]
+    },
+    {
+      "part": "讠",
+      "de": "Sprache",
+      "unit": "h5-u06",
+      "chars": [
+        "设"
+      ],
+      "known": [
+        "说",
+        "语"
+      ]
+    }
+  ]
+}

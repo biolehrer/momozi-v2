@@ -7,6 +7,8 @@
 //   - Aufbau: genau die Formen der Stufe (EXAM_LAYOUTS in src/lib/exam.ts), jede mit mindestens einem Satz je Block
 //     (Teile mit zehn Aufgaben: zwei); ein Satz hat eine id „h<N>-pt-…“, ein Beispiel und genau EXAM_ITEMS Aufgaben;
 //     Prüfvermerk (fehlt er, ein Hinweis: der Satz erscheint nicht)
+//   - Zwischentest (ab HSK 5, Stufe in zwei Teilen): Sätze mit `teil: 1` sind ein eigener Test im selben Aufbau, geprüft
+//     mit den Wörtern bis zum Ende von Teil 1 (`ctx.teil`); der Abschlusstest nimmt die Sätze ohne `teil`
 //   - Zeilen: Form wie ein Satz; nur erlaubte Wörter (`allowed`: bis zum Test gelernt, dazu Namen, Orte und Sprachen);
 //     IDs eindeutig, auch gegenüber Sätzen und Texten
 //   - Hören: jede Zeile zum Hören hat eine Stimme (voice f oder m), sonst keine; in Teil 4 beginnt die Frage mit „问：“
@@ -40,7 +42,18 @@
 //     so viele Satzteile wie Lücken, jeder passt in genau eine, und die Lösungen stehen nicht der Reihe nach (A, B, C)
 //   - Text schreiben (writeText, HSK 4 Schreiben 2, ohne Beispiel): eine Aufgabe mit Thema und EXAM_TEXT_SENTENCES
 //     Sätzen, jeder geprüft wie beim Satz schreiben (bis EXAM_TEXT_SENTENCE_WORDS Wörter), zusammen mindestens
-//     EXAM_TEXT_HAN Zeichen wie der Aufsatz der Prüfung
+//     EXAM_TEXT_HAN Zeichen wie der Aufsatz der Prüfung; wo der Teil eigene Grenzen je Block hat (ExamPart.texts, HSK 5:
+//     Geschichte und Aufsatz), gelten diese
+//   - Fragen in Gruppen (ExamPart.groups: HSK 4 und 5 Hören, Lesen 3 in HSK 5): Die erste Frage einer Gruppe hat den Text
+//     (say, text, lines), die weiteren nicht, und jede Gruppe hat so viele Fragen, wie der Block erlaubt
+//   - HSK 5 Hören 1: Gespräche im ersten Block drei oder vier Zeilen, im zweiten EXAM_LONG_TALK_LINES; Lesen 3: Texte bis
+//     EXAM_TEXT_LINES_HSK5 Zeilen
+//   - Lückentext (readCloze, HSK 5 Lesen 1, ohne Beispiel): wie readFill, aber jede Lücke hat ihre eigenen vier Wahlen
+//     (options) mit verschiedenen Zeichen und ihre Lösung (`answer`); die Lösungen der Lücken sind nicht alle derselbe
+//     Buchstabe
+//   - Absätze ordnen (readOrder, HSK 5 Lesen 2, ohne Beispiel): fünf Absätze (`paras`, je eine bis
+//     EXAM_ORDER_PARA_LINES Zeilen); die fünf Aufgaben nennen der Reihe nach den Absatz an Stelle 1 bis 5, jeder kommt
+//     genau einmal vor, und die Absätze stehen nicht schon in der richtigen Reihenfolge da
 import type { Word } from '../../src/lib/types.ts'
 import { VARIANTS } from './zerlegung.ts'
 import { blockSize, EXAM_FORMS, examLayout, hasExample, partSize, type ExamForm, type ExamPart } from '../../src/lib/exam.ts'
@@ -73,6 +86,13 @@ export interface ExamRulesContext {
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
   today: string
+  /**
+   * 1: die Sätze des Zwischentests am Ende von Teil 1 (ab HSK 5, Feld `teil`) prüfen, mit den Wörtern bis dorthin; ohne:
+   * die Sätze des Abschlusstests (alle ohne `teil`) und die Datei selbst
+   */
+  teil?: 1
+  /** nur die Datei prüfen (Formen, Stufe), keine Sätze: eine Stufe in zwei Teilen, die erst Teil 1 hat */
+  fileOnly?: boolean
 }
 
 export interface ExamReport {
@@ -98,6 +118,14 @@ export const EXAM_TEXT_SENTENCE_WORDS = { min: 3, max: 16 } as const
 export const EXAM_TEXT_HAN = 80
 /** Gespräch in HSK 4 Hören 1: zwei bis vier Zeilen */
 export const EXAM_DIALOG_LINES_HSK4 = { min: 2, max: 4 } as const
+/** HSK 5 Hören 1: kurze Gespräche (erster Block) drei oder vier Zeilen, die längeren (zweiter Block) fünf bis zehn */
+export const EXAM_DIALOG_LINES_HSK5 = { min: 3, max: 4 } as const
+export const EXAM_LONG_TALK_LINES = { min: 5, max: 10 } as const
+/** Zeilen je Text in HSK 5 Lesen 3 (lange Texte in Absätzen) */
+export const EXAM_TEXT_LINES_HSK5 = 12
+/** HSK 5 Lesen 2: Absätze je Satz und Zeilen je Absatz */
+export const EXAM_ORDER_PARAS = 5
+export const EXAM_ORDER_PARA_LINES = 4
 
 const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['id', 'example', 'items', 'reviewed'],
@@ -114,6 +142,8 @@ const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   writeSentence: ['id', 'example', 'items', 'reviewed'],
   readFill: ['id', 'text', 'options', 'items', 'reviewed'],
   writeText: ['id', 'items', 'reviewed'],
+  readCloze: ['id', 'text', 'items', 'reviewed'],
+  readOrder: ['id', 'paras', 'items', 'reviewed'],
 }
 const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['ask', 'options', 'answer'],
@@ -130,6 +160,8 @@ const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   writeSentence: ['line', 'word', 'alt'],
   readFill: ['at', 'answer'],
   writeText: ['topic', 'lines'],
+  readCloze: ['at', 'options', 'answer'],
+  readOrder: ['answer'],
 }
 
 const PLACES = ['left', 'right', 'top', 'bottom']
@@ -158,11 +190,17 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   if (!layout)
     return { problems: [`HSK ${level} hat noch keinen Aufbau für den Abschlusstest (EXAM_LAYOUTS in src/lib/exam.ts)`], notes, lineIds, words: [], sets }
   const forms = layout.parts.map((p) => p.form)
-  if (!isObj(data)) return { problems: [`erwartet { level, ${forms.join(', ')} }`], notes, lineIds, words: [], sets }
-  for (const k of Object.keys(data))
-    if (k !== 'level' && !forms.includes(k as ExamForm))
-      problems.push(EXAM_FORMS.includes(k as ExamForm) ? `Form „${k}“ gehört nicht zum Abschlusstest von HSK ${level}` : `unbekanntes Feld „${k}“`)
-  if (data.level !== level) problems.push(`level ${String(data.level)} passt nicht zum Ordner (HSK ${level})`)
+  if (!isObj(data)) return { problems: ctx.teil ? [] : [`erwartet { level, ${forms.join(', ')} }`], notes, lineIds, words: [], sets }
+  const mid = ctx.teil === 1
+  if (!mid) {
+    for (const k of Object.keys(data))
+      if (k !== 'level' && !forms.includes(k as ExamForm))
+        problems.push(EXAM_FORMS.includes(k as ExamForm) ? `Form „${k}“ gehört nicht zum Abschlusstest von HSK ${level}` : `unbekanntes Feld „${k}“`)
+    if (data.level !== level) problems.push(`level ${String(data.level)} passt nicht zum Ordner (HSK ${level})`)
+  }
+  if (ctx.fileOnly) return { problems, notes, lineIds, words: [], sets }
+  /** die Sätze dieses Tests: mit `teil: 1` die des Zwischentests, sonst die des Abschlusstests */
+  const ofTest = (list: unknown) => (Array.isArray(list) ? list.filter((s) => (isObj(s) && s.teil === 1) === mid) : list)
   const prefix = `h${level}-pt-`
 
   /** eine Zeile: Form, erlaubte Wörter, Stimme, eindeutige ID */
@@ -186,7 +224,7 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     for (const k of Array.isArray(o.words) ? o.words : []) {
       if (typeof k === 'string') used.add(k)
       if (typeof k === 'string' && ctx.words.has(k) && !ctx.allowed(k))
-        problems.push(`${w}: Wort „${k}“ ist bis zum Abschlusstest nicht gelernt (erlaubt sind dazu nur Namen, Orte und Sprachen)`)
+        problems.push(`${w}: Wort „${k}“ ist bis zum ${mid ? 'Zwischentest' : 'Abschlusstest'} nicht gelernt (erlaubt sind dazu nur Namen, Orte und Sprachen)`)
     }
     return o
   }
@@ -283,17 +321,33 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   }
 
   /**
-   * HSK 4, zweiter Block von Hören 2 und Lesen 2: zu jedem Text genau zwei Fragen; die zweite hat keinen eigenen Text
-   * (Feld `own`: say oder text). Das Beispiel steht für sich und hat einen Text
+   * Fragen in Gruppen (ExamPart.groups; HSK 4, zweiter Block von Hören 2 und Lesen 2: genau zwei je Text): Die erste
+   * Frage hat den Text (Feld `own`: say, text oder lines), die weiteren nicht, und jede Gruppe hat `min` bis `max`
+   * Fragen. Das Beispiel steht für sich und hat einen Text
    */
-  function pairs(items: unknown[], own: string, where: string) {
-    items.forEach((it, j) => {
-      const has = isObj(it) && it[own] !== undefined
-      if (j % 2 === 0 && !has) problems.push(`${where} items[${j}]: ${own} fehlt (zu jedem Text genau zwei Fragen, die erste mit dem Text)`)
-      if (j % 2 === 1 && has) problems.push(`${where} items[${j}]: zweite Frage zum Text davor, ohne eigenen ${own}`)
-    })
-    if (items.length % 2) problems.push(`${where}: zu jedem Text genau zwei Fragen (gerade Zahl von Aufgaben)`)
+  function groups(items: unknown[], own: string, [min, max]: readonly [number, number], where: string) {
+    const has = (j: number) => isObj(items[j]) && (items[j] as Obj)[own] !== undefined
+    if (min === 2 && max === 2) {
+      // genau zwei: Text an jeder geraden Stelle, keiner an den ungeraden
+      items.forEach((_, j) => {
+        if (j % 2 === 0 && !has(j)) problems.push(`${where} items[${j}]: ${own} fehlt (zu jedem Text genau zwei Fragen, die erste mit dem Text)`)
+        if (j % 2 === 1 && has(j)) problems.push(`${where} items[${j}]: zweite Frage zum Text davor, ohne eigenen ${own}`)
+      })
+      if (items.length % 2) problems.push(`${where}: zu jedem Text genau zwei Fragen (gerade Zahl von Aufgaben)`)
+      return
+    }
+    if (items.length && !has(0)) problems.push(`${where} items[0]: ${own} fehlt (die erste Frage hat den Text)`)
+    let start = 0
+    for (let j = 1; j <= items.length; j++) {
+      if (j < items.length && !has(j)) continue
+      const n = j - start
+      if (n < min || n > max)
+        problems.push(`${where} items[${start}]: zu diesem Text ${n} ${n === 1 ? 'Frage' : 'Fragen'}, erlaubt sind ${min} bis ${max} (weitere Fragen ohne eigenen ${own})`)
+      start = j
+    }
   }
+  /** Fragen je Text im Block `block` (ab 1), wo der Teil Gruppen hat */
+  const groupOf = (part: ExamPart, block: number) => part.groups?.[block - 1]
 
   function item(form: ExamForm, it: unknown, where: string, block: number, part: ExamPart, prev?: unknown): number | undefined {
     if (!isObj(it)) {
@@ -311,8 +365,8 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         dialog(it, where)
         return Number.isInteger(it.answer) ? (it.answer as number) : -1
       case 'hearQuestion': {
-        // zweite Frage zum selben Text: nur in HSK 4 im zweiten Block (die Abfolge prüft pairs)
-        const second = it.say === undefined && level >= 4 && block === 2 && isObj(prev)
+        // weitere Frage zum selben Text: nur in Blöcken mit Gruppen (die Abfolge prüft groups)
+        const second = it.say === undefined && !!groupOf(part, block) && isObj(prev)
         const say = second ? (isObj(prev) && isObj(prev.say) ? prev.say : undefined) : line(it.say, `${where} say`, true)
         const ask = question(it.ask, where)
         if (say && ask && say.voice && say.voice === ask.voice) problems.push(`${where}: Aussage und Frage sprechen wie in der Prüfung verschiedene Stimmen`)
@@ -320,7 +374,12 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         return undefined
       }
       case 'hearTalk':
-        if (level >= 4) dialog(it, where, EXAM_DIALOG_LINES_HSK4.min, EXAM_DIALOG_LINES_HSK4.max)
+        // weitere Frage zum selben Gespräch (HSK 5, zweiter Block; die Abfolge prüft groups)
+        if (it.lines === undefined && groupOf(part, block) && isObj(prev)) {
+          // nichts zu hören außer der Frage
+        } else if (level >= 5 && block === 2) dialog(it, where, EXAM_LONG_TALK_LINES.min, EXAM_LONG_TALK_LINES.max)
+        else if (level >= 5) dialog(it, where, EXAM_DIALOG_LINES_HSK5.min, EXAM_DIALOG_LINES_HSK5.max)
+        else if (level >= 4) dialog(it, where, EXAM_DIALOG_LINES_HSK4.min, EXAM_DIALOG_LINES_HSK4.max)
         else dialog(it, where, level >= 3 && block === 2 ? EXAM_LONG_DIALOG_LINES : EXAM_DIALOG_LINES)
         question(it.ask, where)
         ownOptions(it, where, part.choices)
@@ -364,8 +423,10 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       case 'writeText': {
         if (typeof it.topic !== 'string' || !it.topic.trim()) problems.push(`${where}: topic fehlt (das Thema, deutsch)`)
         const lines = Array.isArray(it.lines) ? it.lines : []
-        if (lines.length < EXAM_TEXT_SENTENCES.min || lines.length > EXAM_TEXT_SENTENCES.max)
-          problems.push(`${where}: ${EXAM_TEXT_SENTENCES.min} bis ${EXAM_TEXT_SENTENCES.max} Sätze (lines), nicht ${lines.length}`)
+        const own = part.texts?.[block - 1]
+        const [smin, smax] = own?.sentences ?? [EXAM_TEXT_SENTENCES.min, EXAM_TEXT_SENTENCES.max]
+        const minHan = own?.han ?? EXAM_TEXT_HAN
+        if (lines.length < smin || lines.length > smax) problems.push(`${where}: ${smin} bis ${smax} Sätze (lines), nicht ${lines.length}`)
         let han = 0
         lines.forEach((x, j) => {
           const w = `${where} lines[${j}]`
@@ -375,10 +436,14 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
           typedLine(l, x.alt, w, EXAM_TEXT_SENTENCE_WORDS)
           if (l && typeof l.zh === 'string') han += [...l.zh].filter(isHan).length
         })
-        if (han < EXAM_TEXT_HAN) problems.push(`${where}: zusammen ${han} Zeichen, mindestens ${EXAM_TEXT_HAN} wie der Aufsatz der Prüfung`)
+        if (han < minHan) problems.push(`${where}: zusammen ${han} Zeichen, mindestens ${minHan} wie der Aufsatz der Prüfung`)
         return undefined
       }
       case 'readFill':
+      case 'readOrder':
+        return Number.isInteger(it.answer) ? (it.answer as number) : -1
+      case 'readCloze':
+        ownOptions(it, where, part.choices)
         return Number.isInteger(it.answer) ? (it.answer as number) : -1
       case 'readMatch':
       case 'readReply':
@@ -400,13 +465,14 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         return undefined
       }
       case 'readText': {
-        // zweite Frage zum selben Text: nur direkt nach einer Aufgabe mit eigenem Text, und nur ab HSK 3 im zweiten Block
+        // weitere Frage zum selben Text: nur direkt nach einer Aufgabe mit eigenem Text, und nur ab HSK 3 im zweiten Block
+        // oder wo der Teil Gruppen hat (HSK 5)
         if (it.text === undefined) {
-          if (!(level >= 3 && block === 2)) problems.push(`${where}: text fehlt`)
-          else if (!isObj(prev) || prev.text === undefined) problems.push(`${where}: Ohne text gilt der Text der Aufgabe davor; die muss einen haben (zwei Fragen je Text)`)
+          if (!((level >= 3 && block === 2) || groupOf(part, block))) problems.push(`${where}: text fehlt`)
+          else if (!groupOf(part, block) && (!isObj(prev) || prev.text === undefined)) problems.push(`${where}: Ohne text gilt der Text der Aufgabe davor; die muss einen haben (zwei Fragen je Text)`)
         } else {
           const text = Array.isArray(it.text) ? it.text : []
-          const max = level >= 4 ? EXAM_TEXT_LINES_LONG : EXAM_TEXT_LINES
+          const max = level >= 5 ? EXAM_TEXT_LINES_HSK5 : level >= 4 ? EXAM_TEXT_LINES_LONG : EXAM_TEXT_LINES
           if (text.length < 1 || text.length > max) problems.push(`${where}: text hat 1 bis ${max} Zeilen, nicht ${text.length}`)
           text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
         }
@@ -426,6 +492,13 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     if (opts.length !== size) problems.push(`${where}: genau ${size} Satzteile (options), so viele wie Lücken, nicht ${opts.length}`)
     const zh = opts.map((o, j) => line(o, `${where} options[${j}]`, false)?.zh)
     if (new Set(zh).size !== zh.length) problems.push(`${where}: zwei Satzteile lauten gleich`)
+    gapsInOrder(text, items, where)
+    eachOnce(picks, opts.length, where, 'des passenden Satzteils in options')
+    if (picks.length > 1 && picks.every((a, j) => a === j)) problems.push(`${where}: Die Lösungen stehen der Reihe nach (A, B, C …); die Satzteile mischen`)
+  }
+
+  /** Lücken in Reihenfolge, mit Text dazwischen (readFill, readCloze) */
+  function gapsInOrder(text: unknown[], items: unknown[], where: string) {
     let last = -1
     items.forEach((it, j) => {
       if (!isObj(it)) return
@@ -435,13 +508,34 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       if ((at as number) <= last) problems.push(`${where} items[${j}]: Die Lücken stehen in Reihenfolge, mit Text dazwischen (at steigt)`)
       last = at as number
     })
-    eachOnce(picks, opts.length, where, 'des passenden Satzteils in options')
-    if (picks.length > 1 && picks.every((a, j) => a === j)) problems.push(`${where}: Die Lösungen stehen der Reihe nach (A, B, C …); die Satzteile mischen`)
+  }
+
+  /** Lesen 1 in HSK 5: Text in Stücken, Lücken an aufsteigenden Stellen, jede mit eigenen Wahlen */
+  function checkCloze(s: Obj, items: unknown[], picks: (number | undefined)[], where: string) {
+    const text = Array.isArray(s.text) ? s.text : []
+    if (!text.length) problems.push(`${where}: text fehlt (die Stücke des Texts ohne die Lücken)`)
+    text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
+    gapsInOrder(text, items, where)
+    if (picks.length > 1 && new Set(picks).size === 1) problems.push(`${where}: Alle Lücken haben denselben Lösungsbuchstaben; die Wahlen mischen`)
+  }
+
+  /** Lesen 2 in HSK 5: fünf Absätze, die Aufgaben nennen sie in der richtigen Reihenfolge, jeden genau einmal */
+  function checkOrder(s: Obj, picks: (number | undefined)[], size: number, where: string) {
+    const paras = Array.isArray(s.paras) ? s.paras : []
+    if (paras.length !== EXAM_ORDER_PARAS) problems.push(`${where}: genau ${EXAM_ORDER_PARAS} Absätze (paras, A–E), nicht ${paras.length}`)
+    if (size !== paras.length) problems.push(`${where}: so viele Aufgaben wie Absätze`)
+    paras.forEach((p, j) => {
+      const lines = Array.isArray(p) ? p : []
+      if (lines.length < 1 || lines.length > EXAM_ORDER_PARA_LINES) problems.push(`${where} paras[${j}]: 1 bis ${EXAM_ORDER_PARA_LINES} Zeilen, nicht ${lines.length}`)
+      lines.forEach((l, k) => line(l, `${where} paras[${j}][${k}]`, false))
+    })
+    eachOnce(picks, paras.length, where, 'des Absatzes in paras')
+    if (picks.length > 1 && picks.every((a, j) => a === j)) problems.push(`${where}: Die Absätze stehen schon in der richtigen Reihenfolge da; sie mischen`)
   }
 
   for (const part of layout.parts) {
     const form = part.form
-    const list = data[form]
+    const list = ofTest(data[form])
     // Teile mit eigenen Sätzen je Block: Die Blöcke prüft die Schleife darunter
     if (!Array.isArray(list) || (!part.byBlock && list.length < part.blocks)) {
       const ex = hasExample(form) ? 'Beispiel und ' : ''
@@ -454,16 +548,30 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       )
       if (!Array.isArray(list)) continue
     }
-    if (part.byBlock)
+    if (part.byBlock) {
       for (let b = 1; b <= part.blocks; b++)
         if (!list.some((s: unknown) => isObj(s) && (s.block ?? 1) === b)) problems.push(`${form}: Block ${b} hat keinen Satz (Feld block)`)
+    } else {
+      // Blöcke verschiedener Größe ohne eigene Sätze: je Größe so viele Sätze, wie Blöcke sie haben (examReady)
+      const sizes = Array.from({ length: part.blocks }, (_, b) => blockSize(part, b))
+      if (new Set(sizes).size > 1)
+        for (const n of new Set(sizes)) {
+          const need = sizes.filter((x) => x === n).length
+          const have = list.filter((s: unknown) => isObj(s) && Array.isArray(s.items) && s.items.length === n).length
+          if (have < need) problems.push(`${form}: mindestens ${need} ${need === 1 ? 'Satz' : 'Sätze'} mit ${n} Aufgaben, nicht ${have}`)
+        }
+    }
     const ids = new Set<string>()
     list.forEach((s: unknown, i: number) => {
       const where = `${form} ${isObj(s) && typeof s.id === 'string' ? s.id : `#${i + 1}`}`
       if (!isObj(s)) return problems.push(`${where}: kein Satz`)
       sets++
-      problems.push(...unknownFields(s, part.byBlock ? [...SET_FIELDS[form], 'block'] : SET_FIELDS[form]).map((x) => `${where}: ${x}`))
-      const block = part.byBlock ? (s.block ?? 1) : 1
+      problems.push(...unknownFields(s, [...SET_FIELDS[form], ...(part.byBlock ? ['block'] : []), 'teil']).map((x) => `${where}: ${x}`))
+      if (s.teil !== undefined && s.teil !== 1) problems.push(`${where}: teil ist 1 (Satz des Zwischentests nach Teil 1) oder fehlt (Abschlusstest)`)
+      const items = Array.isArray(s.items) ? s.items : []
+      // ohne eigene Sätze je Block passt ein Satz in jeden Block seiner Größe (HSK 5 Lesen 1: drei, drei und vier Lücken)
+      const sizes = Array.from({ length: part.blocks }, (_, b) => blockSize(part, b))
+      const block = part.byBlock ? (s.block ?? 1) : 1 + Math.max(0, sizes.indexOf(items.length))
       if (!Number.isInteger(block) || (block as number) < 1 || (block as number) > part.blocks) problems.push(`${where}: block ist 1 bis ${part.blocks}`)
       const size = blockSize(part, (block as number) - 1)
       if (typeof s.id !== 'string' || !s.id.startsWith(prefix)) problems.push(`${where}: id fehlt oder beginnt nicht mit „${prefix}“`)
@@ -471,16 +579,19 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       else ids.add(s.id)
       if (s.reviewed === undefined) notes.push(`${where}: ohne Prüfvermerk, erscheint nicht in der App`)
       else problems.push(...checkReviewed(s.reviewed, ctx.today).map((x) => `${where}: ${x}`))
-      const items = Array.isArray(s.items) ? s.items : []
-      if (items.length !== size) problems.push(`${where}: genau ${size} Aufgaben (items), nicht ${items.length}`)
+      if (items.length !== size)
+        problems.push(`${where}: genau ${part.byBlock ? size : [...new Set(sizes)].join(' oder ')} Aufgaben (items), nicht ${items.length}`)
       // ohne Beispiel (HSK 4 Lesen 3 und Schreiben 2) nur die Aufgaben
       const ex = hasExample(form) ? 1 : 0
       const all = ex ? [s.example, ...items] : items
       const label = (j: number) => (j < ex ? 'example' : `items[${j - ex}]`)
       // das Beispiel steht für sich: Eine Aufgabe ohne eigenen Text (zweite Frage) folgt nur auf eine Aufgabe
       const picks = all.map((it, j) => item(form, it, `${where} ${label(j)}`, block as number, part, j > ex ? all[j - 1] : undefined))
-      if (level >= 4 && block === 2 && (form === 'hearQuestion' || form === 'readText')) pairs(items, form === 'hearQuestion' ? 'say' : 'text', where)
+      const grouped = groupOf(part, block as number)
+      if (grouped) groups(items, form === 'hearQuestion' ? 'say' : form === 'hearTalk' ? 'lines' : 'text', grouped, where)
       if (form === 'readFill') checkFill(s, items, picks, size, where)
+      if (form === 'readCloze') checkCloze(s, items, picks, where)
+      if (form === 'readOrder') checkOrder(s, picks, size, where)
 
       if (form === 'hearMatch' || form === 'readMatch') {
         sixOptions(s, where, 'Wörter')
@@ -547,7 +658,9 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       }
     })
   }
-  return { problems, notes, lineIds, words: [...used], sets }
+  // Befunde zu den Sätzen des Zwischentests als solche kenntlich (beide Tests stehen in derselben Datei)
+  const tag = (x: string) => (mid ? `Zwischentest: ${x}` : x)
+  return { problems: problems.map(tag), notes: notes.map(tag), lineIds, words: [...used], sets }
 }
 
 /**

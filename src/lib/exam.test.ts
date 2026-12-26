@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import type { HeardLine, ExamFile, TextLine } from './content'
 import {
+  examOfLesson,
+  isMidTest,
+  testName,
   canVisit,
   choicesOf,
   clock,
@@ -40,6 +43,9 @@ import {
   joinTyped,
   hasExample,
   EXAM_TEXT_WRONG_MAX,
+  groupAt,
+  talkOf,
+  textWrongMax,
 } from './exam'
 import { makeRng } from './rng'
 
@@ -725,5 +731,169 @@ describe('Abschlusstest HSK 4', () => {
     expect(resumeExam({ ...typed, typed: { 60: '好' } }, 'h4-l88', file, L4)).toBeNull()
     const right = tasks.map((t) => solutionOf(file, sets, t))
     expect(examResult(file, L4, { sets, answers: right })).toMatchObject({ correct: 70, passed: true })
+  })
+})
+
+describe('Abschlusstest HSK 5', () => {
+  const L5 = EXAM_LAYOUTS[5]
+  const n = (k: number) => Array.from({ length: k }, (_, i) => i)
+  const four = (id: string) => 'abcd'.split('').map((c) => line(`${id}${c}`))
+  /** Satz ohne Beispiel-Besonderheiten; `own(i)`: Aufgabe i hat ihren eigenen Text */
+  const set = <T>(id: string, make: (i: number) => T, size: number, block?: number) => ({
+    id,
+    ...(block ? { block } : {}),
+    example: make(0),
+    items: n(size).map((i) => make(i + 1)),
+  })
+  const typing = (id: string) => ({ line: { id, zh: '你好。', words: ['你|ni3', '好|hao3'], spoken: '', de: 'x' } })
+  const text = (id: string, k: number) => ({ topic: 'Ein Ausflug', lines: n(k).map((i) => typing(`${id}-${i}`)) })
+  // je Block drei Sätze, wie ab HSK 5 vorgesehen
+  const three = <T>(make: (k: number) => T) => [1, 2, 3].map(make)
+  // Hören 1, zweiter Block: Gespräche mit 3, 2, 2, 2 Fragen
+  const TALK_OWN = new Set([1, 4, 6, 8])
+  // Hören 2: Texte mit 3, 3, 2 Fragen; Lesen 3: 3 + 4 und 4 + 4
+  const HQ_OWN = new Set([1, 4, 7])
+  const file: ExamFile = {
+    level: 5,
+    hearWord: [],
+    hearReply: [],
+    hearMatch: [],
+    readMatch: [],
+    readReply: [],
+    readGap: [],
+    hearTalk: [
+      ...three((k) =>
+        set(`h5-pt-ht1${k}`, (i) => ({ lines: [heard(`ht1${k}-${i}a`), heard(`ht1${k}-${i}b`, 'm')], ask: heard(`ht1${k}-${i}q`), options: four(`ht1${k}-${i}`), answer: 3 }), 10),
+      ),
+      ...three((k) =>
+        set(
+          `h5-pt-ht2${k}`,
+          (i) => ({
+            ...(i === 0 || TALK_OWN.has(i) ? { lines: [heard(`ht2${k}-${i}a`), heard(`ht2${k}-${i}b`, 'm')] } : {}),
+            ask: heard(`ht2${k}-${i}q`),
+            options: four(`ht2${k}-${i}`),
+            answer: 0,
+          }),
+          9,
+          2,
+        ),
+      ),
+    ],
+    hearQuestion: n(6).map((k) =>
+      set(`h5-pt-hq${k}`, (i) => ({ ...(i === 0 || HQ_OWN.has(i) ? { say: heard(`hq${k}-${i}s`) } : {}), ask: heard(`hq${k}-${i}q`, 'm'), options: four(`hq${k}-${i}`), answer: 1 }), 8),
+    ),
+    readCloze: [3, 3, 3, 3, 3, 3, 4, 4, 4].map((gaps, k) => ({
+      id: `h5-pt-lc${k}`,
+      text: n(gaps).map((i) => line(`lc${k}-t${i}`)),
+      items: n(gaps).map((i) => ({ at: i + 1, options: four(`lc${k}-${i}`), answer: i % 4 })),
+    })),
+    readOrder: n(6).map((k) => ({
+      id: `h5-pt-lo${k}`,
+      paras: n(5).map((j) => [line(`lo${k}-${j}`)]),
+      items: [2, 0, 4, 1, 3].map((answer) => ({ answer })),
+    })),
+    readText: [7, 7, 7, 8, 8, 8].map((size, k) =>
+      set(
+        `h5-pt-lt${k}`,
+        (i) => ({ ...(i === 0 || i === 1 || i === (size === 7 ? 4 : 5) ? { text: [line(`lt${k}-${i}t`)] } : {}), ask: line(`lt${k}-${i}q`), options: four(`lt${k}-${i}`), answer: 2 }),
+        size,
+      ),
+    ),
+    writeText: [
+      ...three((k) => ({ id: `h5-pt-wt1${k}`, block: 1, items: [text(`wt1${k}`, 6)] })),
+      ...three((k) => ({ id: `h5-pt-wt2${k}`, block: 2, items: [text(`wt2${k}`, 10)] })),
+    ],
+  }
+  const tasks = examTasks(L5)
+
+  it('sechs Teile wie im Musterheft: 72 Aufgaben, Hören 35, Lesen 35, Schreiben 2', () => {
+    expect(L5.parts.map((p) => `${p.form} ${partSize(p)}`)).toEqual(['hearTalk 19', 'hearQuestion 16', 'readCloze 10', 'readOrder 10', 'readText 15', 'writeText 2'])
+    expect(tasks).toHaveLength(72)
+    expect(sectionRange(L5, 'hoeren')).toEqual({ start: 0, end: 35 })
+    expect(sectionRange(L5, 'lesen')).toEqual({ start: 35, end: 70 })
+    expect(sectionRange(L5, 'schreiben')).toEqual({ start: 70, end: 72 })
+    expect(readTime(L5)).toBe(75 * 60_000)
+    expect(examNeeded(72)).toBe(58)
+    expect(hasExample('readCloze')).toBe(false)
+    expect(hasExample('readOrder')).toBe(false)
+  })
+
+  it('Lückentext: drei Blöcke teilen sich die Sätze ihrer Größe; ohne genug Vierer geht es nicht', () => {
+    expect(examReady(file, L5)).toBe(true)
+    const sets = pickSets(file, L5, undefined, makeRng(7))!
+    expect(sets.readCloze).not.toBe(sets.readCloze2)
+    expect(file.readCloze!.find((s) => s.id === sets.readCloze3)!.items).toHaveLength(4)
+    expect(examReady({ ...file, readCloze: file.readCloze!.slice(0, 6) }, L5)).toBe(false)
+    expect(examReady({ ...file, readCloze: [file.readCloze![0], file.readCloze![8]] }, L5)).toBe(false)
+  })
+
+  it('drei Sätze je Block: drei Versuche hintereinander bringen jedes Mal andere', () => {
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const rng = makeRng(seed)
+      const a = pickSets(file, L5, undefined, rng)!
+      const b = pickSets(file, L5, [a], rng)!
+      const c = pickSets(file, L5, [b, a], rng)!
+      for (const slot of ['hearTalk', 'hearTalk2', 'writeText', 'writeText2']) expect(new Set([a[slot], b[slot], c[slot]]).size).toBe(3)
+      // ein vierter Versuch meidet wenigstens den letzten
+      const d = pickSets(file, L5, [c, b], rng)!
+      expect(d.hearTalk).not.toBe(c.hearTalk)
+    }
+  })
+
+  it('weitere Fragen: Gruppe und Gespräch der Frage davor', () => {
+    const items = file.hearTalk![3].items
+    expect(groupAt(items, 0)).toEqual({ index: 0, size: 3 })
+    expect(groupAt(items, 2)).toEqual({ index: 2, size: 3 })
+    expect(groupAt(items, 3)).toEqual({ index: 0, size: 2 })
+    expect(groupAt(items, 8)).toEqual({ index: 1, size: 2 })
+    expect(talkOf(items, 2).map((l) => l.id)).toEqual(['ht21-1a', 'ht21-1b'])
+  })
+
+  it('Lesen 2: Absätze A–E gemeinsam, jede Stelle nennt ihren Absatz', () => {
+    const sets = pickSets(file, L5, undefined, makeRng(2))!
+    const t = { form: 'readOrder' as const, item: 2, block: 0, slot: 'readOrder' }
+    expect(choicesOf(file, sets, t)).toHaveLength(5)
+    expect(solutionOf(file, sets, t)).toBe(4)
+    const starts = tasks.flatMap((_, i) => (startsPart(L5, i) ? [i] : []))
+    // Teile, zweite Blöcke mit eigenem Fenster (Hören 1, Absätze, Aufsatz); Lückentext und Hören 2 laufen weiter
+    expect(starts).toEqual([0, 10, 19, 35, 45, 50, 55, 70, 71])
+    const cloze = { form: 'readCloze' as const, item: 1, block: 0, slot: 'readCloze' }
+    expect(choicesOf(file, sets, cloze)).toHaveLength(4)
+    expect(solutionOf(file, sets, cloze)).toBe(1)
+  })
+
+  it('Texte schreiben: je fünf Sätze darf einer falsch sein', () => {
+    expect([4, 5, 8, 9, 10, 14].map(textWrongMax)).toEqual([1, 1, 1, 1, 2, 2])
+    const essay = text('x', 10)
+    const typed = (wrong: number) => n(10).map((i) => (i < wrong ? '' : '你好')).join('\n')
+    expect(textResult(essay, typed(2)).ok).toBe(true)
+    expect(textResult(essay, typed(3)).ok).toBe(false)
+  })
+})
+
+describe('Zwischentest nach Teil 1 (ab HSK 5)', () => {
+  const file = {
+    level: 5,
+    readCloze: [{ id: 'a', teil: 1 }, { id: 'b' }],
+    readOrder: [{ id: 'c' }],
+  } as unknown as ExamFile
+
+  it('erkennt den Test in Teil 1 als Zwischentest', () => {
+    expect(isMidTest({ kind: 'test', teil: 1 })).toBe(true)
+    expect(isMidTest({ kind: 'test', teil: 2 })).toBe(false)
+    expect(isMidTest({ kind: 'test' })).toBe(false)
+    expect(isMidTest({ kind: 'wiederholung', teil: 1 })).toBe(false)
+    expect(testName({ kind: 'test', teil: 1 })).toBe('Zwischentest')
+    expect(testName({ kind: 'test', teil: 2 })).toBe('Abschlusstest')
+  })
+
+  it('gibt jedem Test seine Sätze: Zwischentest die mit teil 1, Abschlusstest die übrigen', () => {
+    const mid = examOfLesson(file, { kind: 'test', teil: 1 })
+    expect(mid.readCloze!.map((s) => s.id)).toEqual(['a'])
+    expect(mid.readOrder).toEqual([])
+    const end = examOfLesson(file, { kind: 'test', teil: 2 })
+    expect(end.readCloze!.map((s) => s.id)).toEqual(['b'])
+    expect(end.readOrder!.map((s) => s.id)).toEqual(['c'])
+    expect(end.level).toBe(5)
   })
 })

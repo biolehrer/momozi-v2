@@ -134,6 +134,49 @@ describe('checkReuse', () => {
     expect(checkReuse([lv]).problems).toEqual([])
   })
 
+  describe('Stufe in zwei Teilen (ab HSK 5)', () => {
+    /** HSK 5 aus zwei Teilen wie level(5): Teil 1 endet mit dem Zwischentest, Teil 2 (ids h5-z…) mit dem Abschlusstest */
+    function split(opts: { later?: number; teil2?: boolean; test2?: boolean } = {}): ReuseLevel {
+      const a = level(5, { later: opts.later })
+      const b = JSON.parse(JSON.stringify(level(5, { test: opts.test2 })).replaceAll('h5-', 'h5-z')) as ReuseLevel
+      const t2 = opts.teil2 === false ? [] : b.units.map((u) => ({ ...u, teil: 2 }))
+      return {
+        ...a,
+        units: [...a.units.map((u) => ({ ...u, teil: 1 })), ...t2],
+        sentences: [...a.sentences, ...(t2.length ? b.sentences : [])],
+        grammar: [...a.grammar, ...b.grammar],
+        podcasts: [...a.podcasts!, ...(t2.length ? b.podcasts! : [])],
+        conversations: [],
+      }
+    }
+
+    it('misst Teil 1 für sich, sobald sein Zwischentest im Pfad steht, auch ohne Teil 2', () => {
+      expect(checkReuse([split({ teil2: false })]).problems).toEqual([])
+      expect(checkReuse([split({ teil2: false, later: 2 })]).problems).toEqual([
+        'HSK 5, Teil 1, Regelkarte in weniger als 3 späteren Lektionen: h5-g1 Der 把-Satz (把: 2)',
+      ])
+    })
+
+    it('zählt für Teil 1 nur seine eigenen Lektionen', () => {
+      // Teil 2 bringt 把 noch oft, das hilft der Karte aus Teil 1 nicht
+      expect(checkReuse([split({ later: 2 })]).problems).toEqual([
+        'HSK 5, Teil 1, Regelkarte in weniger als 3 späteren Lektionen: h5-g1 Der 把-Satz (把: 2)',
+      ])
+    })
+
+    it('misst Teil 2 erst mit dem Abschlusstest und nimmt Teil 1 als Stufe davor', () => {
+      const lv = split({ test2: false })
+      lv.units[0].lessons[1].words = ['新', '甲', '乙', '丙', '丁'].map(W)
+      lv.sentences.push(S('h5-l2', 7, '甲'), S('h5-l2', 8, '甲', '乙', '丙', '丁'), S('h5-l2', 9, '甲', '乙', '丙', '丁'))
+      lv.sentences.push(S('h5-l2', 10, '乙', '丙', '丁'))
+      expect(checkReuse([lv]).problems).toEqual([])
+      lv.units[3].lessons.push({ id: 'h5-zl5', kind: 'test' })
+      expect(checkReuse([lv]).problems).toEqual([
+        'HSK 5, Teil 2, nur 50 % der Wörter von HSK 5, Teil 1 in Lernsätzen (mindestens 80 %), fehlen etwa: 甲, 乙, 丙, 丁',
+      ])
+    })
+  })
+
   it('zerlegt Muster in chinesische Stücke und findet sie in Reihenfolge', () => {
     expect(patternPieces('重新 / 再次 + Verb')).toEqual([['重新', '再次']])
     expect(patternPieces('不是 …，而是 … (bú shì)')).toEqual([['不是'], ['而是']])

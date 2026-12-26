@@ -26,6 +26,20 @@
 //     tippt man einen kurzen deutschen Text aus vier oder fünf Sätzen (writeText), jeder Satz wird wie in Schreiben 1
 //     gewertet, und die Aufgabe zählt, wenn höchstens EXAM_TEXT_WRONG_MAX Satz falsch ist. Ein freier Aufsatz ließe
 //     sich ohne Lehrkraft nicht werten.
+//   - HSK 5: 72 Aufgaben, Hören (35, etwa 25 Minuten), Lesen (35 in 35 Minuten) und Schreiben (2 in 40 Minuten), A–D.
+//     Hören 1: zehn Gespräche aus drei oder vier Zeilen mit je einer Frage, dann längere Gespräche mit je zwei oder drei
+//     Fragen (neun Aufgaben). Hören 2: Erzählungen und Berichte mit je zwei oder drei Fragen (zwei Blöcke zu acht). Wie
+//     viele Fragen genau zu welchem Text gehören, zeigt das Musterheft nur an Beispielen; die Gruppen hier sind so
+//     gewählt, dass die Zahlen der Teile stimmen. Neu sind Lesen 1 (readCloze): Lückentexte, in denen jede Lücke ihre
+//     eigenen vier Wahlen hat, Wörter oder Satzteile (drei Texte mit drei, drei und vier Lücken), und Lesen 2
+//     (readOrder): fünf Absätze A–E in die richtige Reihenfolge bringen, zwei Texte. Lesen 3: lange Texte mit je drei
+//     oder vier Fragen. Schreiben ist in der Prüfung eine Geschichte zu vier Bildern (mindestens 100 Zeichen) und ein
+//     Aufsatz (mindestens 200 Zeichen); hier sind es zwei längere deutsche Texte zum Tippen wie in HSK 4 (writeText in
+//     zwei Blöcken), je länger der Text, desto mehr Sätze dürfen falsch sein (textWrongMax).
+//   Ab HSK 5 hat jeder Block drei Aufgabensätze, und ein Versuch nimmt nach Möglichkeit keinen der letzten zwei
+//   Versuche (pickSets): So bringt auch der dritte Versuch Neues.
+//   Eine Stufe in zwei Teilen (ab HSK 5, Unit.teil) hat am Ende von Teil 1 einen Zwischentest: derselbe Aufbau, aber
+//   eigene Sätze nur mit den Wörtern von Teil 1 (`teil: 1`, examOfLesson). Der Abschlusstest am Ende nimmt die übrigen.
 // Pinyin steht in HSK 1 und 2 über allen Zeichen, in HSK 3 nur über der Lücke in Schreiben 1, ab HSK 4 nirgends. Wo die
 // Prüfung Fotos zeigt, wählt man hier Wörter in Zeichen.
 //
@@ -43,7 +57,7 @@
 // keine Hinweise und gibt einen Strich erst nach drei Fehlversuchen vor; ist das nötig, ist die Aufgabe falsch
 // (writtenRight). Hanzi Writer verlangt die richtige Strichfolge, die Prüfung auf Papier nicht.
 // Reine Rechenlogik ohne Svelte-Zustand.
-import type { ExamFile, ExamHearQuestion, ExamReadText, ExamWriteSentence, ExamWriteText, HeardLine, TextLine } from './content.ts'
+import type { ExamFile, ExamHearQuestion, ExamHearTalk, ExamReadText, ExamWriteSentence, ExamWriteText, HeardLine, TextLine } from './content.ts'
 import { leadingTime, subjectAt, timeOrders } from './lesson/time-order.ts'
 import type { Rng } from './rng.ts'
 
@@ -62,6 +76,8 @@ export type ExamForm =
   | 'writeChar'
   | 'writeSentence'
   | 'writeText'
+  | 'readCloze'
+  | 'readOrder'
 export type ExamSection = 'hoeren' | 'lesen' | 'schreiben'
 
 /** alle Formen, in der Reihenfolge der Felder von exam.json */
@@ -80,6 +96,8 @@ export const EXAM_FORMS: readonly ExamForm[] = [
   'writeChar',
   'writeSentence',
   'writeText',
+  'readCloze',
+  'readOrder',
 ]
 
 export interface ExamPart {
@@ -92,17 +110,25 @@ export interface ExamPart {
   info: string
   /**
    * Zahl der Wahlmöglichkeiten: drei (A–C) oder vier (A–D, ab HSK 4) je Aufgabe, sechs gemeinsame für einen Block (A–F)
-   * oder keine (Zeichen schreiben). HSK 4 Lesen 3 hat gemeinsame Satzteile, so viele wie Lücken (höchstens vier)
+   * oder keine (Zeichen schreiben). HSK 4 Lesen 3 hat gemeinsame Satzteile, so viele wie Lücken (höchstens vier), HSK 5
+   * Lesen 2 fünf gemeinsame Absätze (A–E)
    */
-  choices: 3 | 4 | 6 | 0
-  /** Blöcke, jeder ein eigener Satz der Form (zehn Aufgaben in der Prüfung: zwei) */
-  blocks: 1 | 2
+  choices: 3 | 4 | 5 | 6 | 0
+  /** Blöcke, jeder ein eigener Satz der Form (zehn Aufgaben in der Prüfung: zwei; HSK 5 Lesen 1: drei Texte) */
+  blocks: 1 | 2 | 3
   /** Aufgaben je Block, wenn nicht EXAM_ITEMS (HSK 3 Lesen 3: sechs und vier) */
   sizes?: readonly number[]
   /** die Blöcke haben eigene Sätze: Ein Satz gehört zu dem Block, den sein Feld `block` nennt (ohne: Block 1) */
   byBlock?: boolean
   /** Text für das Fenster vor einem weiteren Block (Stelle = Block); mit Text kommt das Fenster auch ohne neue A–F */
   blockInfo?: readonly (string | undefined)[]
+  /**
+   * Fragen je Text oder Gespräch, je Block (Stelle = Block): [mindestens, höchstens]. Die erste Frage hat den Text, die
+   * weiteren nicht (`say`, `text` oder `lines` fehlen). Ohne Angabe hat jede Aufgabe ihren eigenen Text
+   */
+  groups?: readonly (readonly [min: number, max: number] | undefined)[]
+  /** Text schreiben, je Block: so viele Sätze und mindestens so viele Zeichen wie der Aufsatz der Prüfung */
+  texts?: readonly { sentences: readonly [min: number, max: number]; han: number }[]
 }
 
 export interface ExamLayout {
@@ -334,6 +360,7 @@ export const EXAM_LAYOUTS: Readonly<Record<number, ExamLayout>> = {
         blocks: 2,
         sizes: [10, 8],
         byBlock: true,
+        groups: [undefined, [2, 2]],
         blockInfo: [
           undefined,
           'Jetzt werden die Texte länger, und zu jedem kommen zwei Fragen nacheinander. Die Antworten zur zweiten Frage siehst du schon, während du den Text hörst.',
@@ -354,6 +381,7 @@ export const EXAM_LAYOUTS: Readonly<Record<number, ExamLayout>> = {
         blocks: 2,
         sizes: [9, 6],
         byBlock: true,
+        groups: [undefined, [2, 2]],
         blockInfo: [undefined, 'Jetzt kommen drei längere Texte, zu jedem gibt es zwei Fragen.'],
       },
       {
@@ -382,6 +410,95 @@ export const EXAM_LAYOUTS: Readonly<Record<number, ExamLayout>> = {
         choices: 0,
         blocks: 1,
         sizes: [1],
+        texts: [{ sentences: [4, 5], han: 80 }],
+      },
+    ],
+  },
+  5: {
+    level: 5,
+    minutes: 105,
+    timedMinutes: 75,
+    parts: [
+      {
+        form: 'hearTalk',
+        section: 'hoeren',
+        number: 1,
+        name: 'Gespräche und Fragen',
+        info: 'Du hörst ein kurzes Gespräch und danach eine Frage dazu. Wähle die richtige Antwort von A bis D.',
+        choices: 4,
+        blocks: 2,
+        sizes: [10, 9],
+        byBlock: true,
+        groups: [undefined, [2, 3]],
+        blockInfo: [
+          undefined,
+          'Jetzt werden die Gespräche länger, und zu jedem kommen zwei oder drei Fragen nacheinander. Die Antworten zu den weiteren Fragen siehst du schon, während du das Gespräch hörst.',
+        ],
+      },
+      {
+        ...PARTS.hearQuestion,
+        number: 2,
+        name: 'Längere Texte',
+        info: 'Eine Person erzählt oder berichtet etwas, danach hörst du zwei oder drei Fragen dazu. Wähle jeweils von A bis D. Die Antworten zu den weiteren Fragen siehst du schon, während du den Text hörst.',
+        choices: 4,
+        blocks: 2,
+        sizes: [8, 8],
+        groups: [
+          [2, 3],
+          [2, 3],
+        ],
+      },
+      {
+        form: 'readCloze',
+        section: 'lesen',
+        number: 1,
+        name: 'Lückentext',
+        info: 'In einem Text fehlen Wörter oder Satzteile. Wähle für jede Lücke von A bis D, was hineingehört.',
+        choices: 4,
+        blocks: 3,
+        sizes: [3, 3, 4],
+      },
+      {
+        form: 'readOrder',
+        section: 'lesen',
+        number: 2,
+        name: 'Absätze ordnen',
+        info: 'Die fünf Absätze A bis E einer Geschichte sind durcheinandergeraten. Welcher steht an erster Stelle, welcher an zweiter …? Jeder Absatz kommt genau einmal vor.',
+        choices: 5,
+        blocks: 2,
+        blockInfo: [undefined, 'Jetzt kommt ein zweiter Text mit fünf Absätzen.'],
+      },
+      {
+        ...PARTS.readText,
+        number: 3,
+        name: 'Lange Texte',
+        info: 'Du liest einen längeren Text und beantwortest drei oder vier Fragen mit ★ dazu. Wähle von A bis D.',
+        choices: 4,
+        blocks: 2,
+        sizes: [7, 8],
+        groups: [
+          [3, 4],
+          [3, 4],
+        ],
+      },
+      {
+        form: 'writeText',
+        section: 'schreiben',
+        number: 1,
+        name: 'Texte schreiben',
+        info: 'Schreib die deutsche Geschichte auf Chinesisch, Satz für Satz mit der Pinyin-Tastatur. Sie zählt als richtig, wenn höchstens ein Satz nicht stimmt. In der Prüfung schreibst du hier eine Geschichte zu vier Bildern mit mindestens 100 Zeichen.',
+        choices: 0,
+        blocks: 2,
+        sizes: [1, 1],
+        byBlock: true,
+        texts: [
+          { sentences: [6, 8], han: 100 },
+          { sentences: [10, 14], han: 200 },
+        ],
+        blockInfo: [
+          undefined,
+          'Jetzt kommt ein längerer Text zu einem Thema. Er zählt als richtig, wenn höchstens zwei Sätze nicht stimmen. In der Prüfung schreibst du hier einen Aufsatz mit mindestens 200 Zeichen.',
+        ],
       },
     ],
   },
@@ -436,19 +553,37 @@ interface AnySet {
   items: readonly unknown[]
 }
 
+/** Ist die Lektion der Zwischentest am Ende von Teil 1 einer Stufe in zwei Teilen (statt des Abschlusstests)? */
+export const isMidTest = (l: { kind: string; teil?: number }): boolean => l.kind === 'test' && l.teil === 1
+
+/** Name des Tests im Pfad, im Lehrplan und auf seiner Seite */
+export const testName = (l: { kind: string; teil?: number }): string => (isMidTest(l) ? 'Zwischentest' : 'Abschlusstest')
+
+/**
+ * Die Sätze, die der Test einer Lektion nimmt: der Zwischentest die mit `teil: 1`, der Abschlusstest alle übrigen. So
+ * kann Teil 1 einer Stufe mit seinem Test fertig sein, bevor es Teil 2 gibt.
+ */
+export function examOfLesson(file: ExamFile, lesson: { kind: string; teil?: number }): ExamFile {
+  const mid = isMidTest(lesson)
+  const out: Record<string, unknown> = { level: file.level }
+  for (const [k, v] of Object.entries(file))
+    if (Array.isArray(v)) out[k] = (v as { teil?: number }[]).filter((s) => (s.teil === 1) === mid)
+  return out as unknown as ExamFile
+}
+
 /** die Sätze einer Form (nur geprüfte; das filtert das Laden der Inhalte) */
 export function setsOf(file: ExamFile, form: ExamForm): readonly AnySet[] {
   return file[form] ?? []
 }
 
-/** Formen ohne Beispiel vor den Aufgaben (wie in der Prüfung: Lesen 3 und Schreiben 2 in HSK 4) */
-export const hasExample = (form: ExamForm): boolean => form !== 'readFill' && form !== 'writeText'
+/** Formen ohne Beispiel vor den Aufgaben (wie in der Prüfung: Lesen 3 und Schreiben 2 in HSK 4, Lesen 1 und 2 und Schreiben in HSK 5) */
+export const hasExample = (form: ExamForm): boolean => !(['readFill', 'writeText', 'readCloze', 'readOrder'] as ExamForm[]).includes(form)
 
 /**
- * Teile mit gemeinsamen Wahlen je Block, von denen jede nur einmal passt: die sechs Wörter oder Antworten (A–F) und die
- * Satzteile in HSK 4 Lesen 3
+ * Teile mit gemeinsamen Wahlen je Block, von denen jede nur einmal passt: die sechs Wörter oder Antworten (A–F), die
+ * Satzteile in HSK 4 Lesen 3 und die Absätze in HSK 5 Lesen 2
  */
-export const sharesChoices = (p: ExamPart): boolean => p.choices === 6 || p.form === 'readFill'
+export const sharesChoices = (p: ExamPart): boolean => p.choices === 6 || p.form === 'readFill' || p.form === 'readOrder'
 
 /** Aufgaben im Block `block` (ab 0) eines Teils */
 export const blockSize = (p: ExamPart, block: number): number => p.sizes?.[block] ?? EXAM_ITEMS
@@ -467,13 +602,18 @@ function usableSets(file: ExamFile, p: ExamPart, block: number) {
   return setsOf(file, p.form).filter((s) => s.items.length === blockSize(p, block) && (ownBlock(p, s) ?? block) === block)
 }
 
-/** gibt es zu jedem Block jedes Teils einen eigenen Satz? Erst dann lässt sich der Abschlusstest starten */
+/**
+ * gibt es zu jedem Block jedes Teils einen eigenen Satz? Erst dann lässt sich der Abschlusstest starten. Blöcke ohne
+ * eigene Sätze teilen sich die Sätze ihrer Größe, also braucht es so viele verschiedene, wie Blöcke diese Größe haben
+ */
 export function examReady(file: ExamFile | undefined, layout: ExamLayout | undefined): file is ExamFile {
   if (!file || !layout) return false
-  return layout.parts.every((p) => {
-    if (p.byBlock) return Array.from({ length: p.blocks }, (_, b) => usableSets(file, p, b).length > 0).every(Boolean)
-    return Array.from({ length: p.blocks }, (_, b) => usableSets(file, p, b).length >= p.blocks).every(Boolean)
-  })
+  return layout.parts.every((p) =>
+    Array.from({ length: p.blocks }, (_, b) => {
+      const need = p.byBlock ? 1 : Array.from({ length: p.blocks }, (_, o) => blockSize(p, o)).filter((n) => n === blockSize(p, b)).length
+      return usableSets(file, p, b).length >= need
+    }).every(Boolean),
+  )
 }
 
 /**
@@ -487,18 +627,28 @@ export type ExamSets = Record<string, string>
 
 /**
  * Je Block ein Satz für einen Versuch: zufällig, verschiedene in den Blöcken eines Teils, und nach Möglichkeit keiner
- * vom letzten Versuch (`last`). Ohne genug Sätze für einen Teil: undefined.
+ * aus den letzten Versuchen (`recent`, der letzte zuerst): erst keiner aus allen, sonst keiner aus dem letzten. Bei drei
+ * Sätzen je Block bringt so jeder der ersten drei Versuche andere. Ohne genug Sätze für einen Teil: undefined.
  */
-export function pickSets(file: ExamFile, layout: ExamLayout, last: Partial<ExamSets> | undefined, rng: Rng): ExamSets | undefined {
+export function pickSets(
+  file: ExamFile,
+  layout: ExamLayout,
+  recent: Partial<ExamSets> | readonly (Partial<ExamSets> | undefined)[] | undefined,
+  rng: Rng,
+): ExamSets | undefined {
+  const tries = (Array.isArray(recent) ? recent : [recent]) as readonly (Partial<ExamSets> | undefined)[]
   const out: ExamSets = {}
   for (const p of layout.parts) {
     const taken = new Set<string>()
-    const before = new Set(Array.from({ length: p.blocks }, (_, b) => last?.[slotOf(p.form, b)]))
+    const usedIn = (t: Partial<ExamSets> | undefined) => new Set(Array.from({ length: p.blocks }, (_, b) => t?.[slotOf(p.form, b)]))
+    const lastOnes = usedIn(tries[0])
+    const allOnes = new Set(tries.flatMap((t) => [...usedIn(t)]))
     for (let b = 0; b < p.blocks; b++) {
       const usable = usableSets(file, p, b).filter((s) => !taken.has(s.id))
       if (!usable.length) return undefined
-      const fresh = usable.filter((s) => !before.has(s.id))
-      const from = fresh.length ? fresh : usable
+      const unseen = usable.filter((s) => !allOnes.has(s.id))
+      const fresh = usable.filter((s) => !lastOnes.has(s.id))
+      const from = unseen.length ? unseen : fresh.length ? fresh : usable
       const pick = from[Math.floor(rng() * from.length)]
       out[slotOf(p.form, b)] = pick.id
       taken.add(pick.id)
@@ -594,6 +744,11 @@ export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoi
       return setById(file, 'readText', id)?.items[t.item]?.options ?? []
     case 'readFill':
       return setById(file, 'readFill', id)?.options ?? []
+    case 'readCloze':
+      return setById(file, 'readCloze', id)?.items[t.item]?.options ?? []
+    case 'readOrder':
+      // die Absätze A–E, je mit ihrer ersten Zeile (für die Auswertung; die Aufgabe zeigt sie ganz)
+      return (setById(file, 'readOrder', id)?.paras ?? []).map((p) => p[0]).filter(Boolean)
     case 'writePart':
       return (setById(file, 'writePart', id)?.options ?? []).map((part) => ({ part }))
     case 'writeChar':
@@ -630,8 +785,11 @@ export function typedRight(it: Pick<ExamWriteSentence, 'line' | 'alt'>, typed: s
   return !!t && sentenceForms(it).some((ws) => hanziOf(ws.map((k) => k.split('|')[0]).join('')) === t)
 }
 
-/** Text schreiben: so viele Sätze dürfen falsch sein, und die Aufgabe zählt noch */
+/** Text schreiben: so viele Sätze dürfen falsch sein, und die Aufgabe zählt noch (bei bis zu neun Sätzen; textWrongMax) */
 export const EXAM_TEXT_WRONG_MAX = 1
+
+/** Text schreiben: so viele der `n` Sätze dürfen falsch sein, einer je angefangene fünf, mindestens EXAM_TEXT_WRONG_MAX */
+export const textWrongMax = (n: number): number => Math.max(EXAM_TEXT_WRONG_MAX, Math.floor(n / 5))
 
 /** Text schreiben: Die getippten Sätze stehen in ExamState.typed in einer Zeichenkette, je Satz eine Zeile */
 export function typedLines(typed: string | undefined, n: number): string[] {
@@ -690,7 +848,7 @@ export function textResult(
   isName?: (hanzi: string) => boolean,
 ): { right: boolean[]; ok: boolean } {
   const right = typedLines(typed, it.lines.length).map((t, i) => textLineRight(it.lines[i], t, isName))
-  return { right, ok: right.filter((r) => !r).length <= EXAM_TEXT_WRONG_MAX }
+  return { right, ok: right.filter((r) => !r).length <= textWrongMax(it.lines.length) }
 }
 
 /** Satz eines Texts als Aufgabe zum Tippen (ohne vorgegebenes Wort) */
@@ -729,6 +887,10 @@ export function solutionOf(file: ExamFile, sets: ExamSets, t: ExamTask): number 
       return setById(file, 'readText', id)?.items[t.item]?.answer ?? -1
     case 'readFill':
       return setById(file, 'readFill', id)?.items[t.item]?.answer ?? -1
+    case 'readCloze':
+      return setById(file, 'readCloze', id)?.items[t.item]?.answer ?? -1
+    case 'readOrder':
+      return setById(file, 'readOrder', id)?.items[t.item]?.answer ?? -1
     case 'writePart':
       return setById(file, 'writePart', id)?.items[t.item]?.answer ?? -1
     case 'writeChar':
@@ -744,10 +906,29 @@ export function textOf(items: readonly ExamReadText[], i: number): TextLine[] {
   return []
 }
 
-/** Hören 2 in HSK 4: Text einer Aufgabe; eine zweite Frage ohne eigenen Text nimmt den der Aufgabe davor */
+/** Hören 2 in HSK 4 und 5: Text einer Aufgabe; eine weitere Frage ohne eigenen Text nimmt den der Aufgabe davor */
 export function sayOf(items: readonly ExamHearQuestion[], i: number): HeardLine | undefined {
   for (let k = i; k >= 0; k--) if (items[k]?.say) return items[k].say
   return undefined
+}
+
+/** Hören 1 in HSK 5: Gespräch einer Aufgabe; eine weitere Frage ohne eigenes Gespräch nimmt das der Aufgabe davor */
+export function talkOf(items: readonly ExamHearTalk[], i: number): HeardLine[] {
+  for (let k = i; k >= 0; k--) if (items[k]?.lines) return items[k].lines!
+  return []
+}
+
+/**
+ * Stelle einer Frage in ihrer Gruppe (ab 0: die Frage mit dem Text) und die Zahl der Fragen der Gruppe: Hören mit
+ * mehreren Fragen je Text (HSK 4 und 5) und lange Lesetexte. Ohne Gruppen ist jede Aufgabe eine eigene
+ */
+export function groupAt(items: readonly { say?: unknown; text?: unknown; lines?: unknown }[], i: number): { index: number; size: number } {
+  const own = (k: number) => items[k]?.say !== undefined || items[k]?.text !== undefined || items[k]?.lines !== undefined
+  let start = i
+  while (start > 0 && !own(start)) start--
+  let end = i + 1
+  while (end < items.length && !own(end)) end++
+  return { index: i - start, size: end - start }
 }
 
 /**
@@ -782,6 +963,8 @@ export function exampleSolution(file: ExamFile, sets: ExamSets, form: ExamForm, 
     case 'writeSentence':
     case 'writeText':
     case 'readFill':
+    case 'readCloze':
+    case 'readOrder':
       return -1
     default: {
       const set = setById(file, form, id) as { example?: { answer: number } } | undefined

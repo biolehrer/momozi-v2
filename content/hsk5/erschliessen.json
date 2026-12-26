@@ -1,0 +1,1143 @@
+{
+  "level": 5,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-26"
+  },
+  "words": {
+    "运费|yun4 fei4": {
+      "wrong": [
+        "运动|yun4 dong4",
+        "学费|xue2 fei4",
+        "邮寄|you2 ji4"
+      ]
+    },
+    "床单|chuang2 dan1": {
+      "wrong": [
+        "床|chuang2",
+        "菜单|cai4 dan1",
+        "简单|jian3 dan1"
+      ]
+    },
+    "阳台|yang2 tai2": {
+      "wrong": [
+        "太阳|tai4 yang2",
+        "阳光|yang2 guang1",
+        "台|tai2"
+      ]
+    },
+    "海关|hai3 guan1": {
+      "wrong": [
+        "关心|guan1 xin1",
+        "海洋|hai3 yang2",
+        "关系|guan1 xi4"
+      ]
+    },
+    "时差|shi2 cha1": {
+      "wrong": [
+        "时间|shi2 jian1",
+        "差不多|cha4 bu5 duo1",
+        "小时|xiao3 shi2"
+      ]
+    },
+    "一路顺风|yi2 lu4 shun4 feng1": {
+      "wrong": [
+        "顺利|shun4 li4",
+        "风景|feng1 jing3",
+        "路口|lu4 kou3"
+      ]
+    },
+    "行程|xing2 cheng2": {
+      "wrong": [
+        "课程|ke4 cheng2",
+        "旅行|lv3 xing2",
+        "自行车|zi4 xing2 che1"
+      ]
+    },
+    "往返|wang3 fan3": {
+      "wrong": [
+        "前往|qian2 wang3",
+        "往|wang3",
+        "返回|fan3 hui2"
+      ]
+    },
+    "学分|xue2 fen1": {
+      "wrong": [
+        "学期|xue2 qi1",
+        "分钟|fen1 zhong1",
+        "学费|xue2 fei4"
+      ]
+    },
+    "学年|xue2 nian2": {
+      "wrong": [
+        "学期|xue2 qi1",
+        "今年|jin1 nian2",
+        "年轻|nian2 qing1"
+      ]
+    },
+    "数据|shu4 ju4": {
+      "wrong": [
+        "数学|shu4 xue2",
+        "根据|gen1 ju4",
+        "成绩|cheng2 ji4"
+      ]
+    },
+    "观点|guan1 dian3": {
+      "wrong": [
+        "参观|can1 guan1",
+        "特点|te4 dian3",
+        "观众|guan1 zhong4"
+      ]
+    },
+    "标题|biao1 ti2": {
+      "wrong": [
+        "目标|mu4 biao1",
+        "问题|wen4 ti2",
+        "标准|biao1 zhun3"
+      ]
+    },
+    "半夜|ban4 ye4": {
+      "wrong": [
+        "半天|ban4 tian1",
+        "一半|yi2 ban4",
+        "早上|zao3 shang5"
+      ]
+    },
+    "计算机|ji4 suan4 ji1": {
+      "wrong": [
+        "计划|ji4 hua4",
+        "打算|da3 suan4",
+        "机场|ji1 chang3"
+      ]
+    },
+    "键盘|jian4 pan2": {
+      "wrong": [
+        "关键|guan1 jian4",
+        "盘子|pan2 zi5",
+        "屏幕|ping2 mu4"
+      ]
+    },
+    "难度|nan2 du4": {
+      "wrong": [
+        "难过|nan2 guo4",
+        "温度|wen1 du4",
+        "速度|su4 du4"
+      ]
+    },
+    "打断|da3 duan4": {
+      "wrong": [
+        "打开|da3 kai1",
+        "判断|pan4 duan4",
+        "打扫|da3 sao3"
+      ]
+    },
+    "提交|ti2 jiao1": {
+      "wrong": [
+        "提高|ti2 gao1",
+        "交通|jiao1 tong1",
+        "提醒|ti2 xing3"
+      ]
+    },
+    "西装|xi1 zhuang1": {
+      "wrong": [
+        "西方|xi1 fang1",
+        "外套|wai4 tao4",
+        "衣服|yi1 fu5"
+      ]
+    },
+    "手套|shou3 tao4": {
+      "wrong": [
+        "手表|shou3 biao3",
+        "外套|wai4 tao4",
+        "手机|shou3 ji1"
+      ]
+    },
+    "围巾|wei2 jin1": {
+      "wrong": [
+        "毛巾|mao2 jin1",
+        "周围|zhou1 wei2",
+        "纸巾|zhi3 jin1"
+      ]
+    },
+    "低头|di1 tou2": {
+      "wrong": [
+        "抬头|tai2 tou2",
+        "点头|dian3 tou2",
+        "降低|jiang4 di1"
+      ]
+    },
+    "目光|mu4 guang1": {
+      "wrong": [
+        "阳光|yang2 guang1",
+        "节目|jie2 mu4",
+        "目的|mu4 di4"
+      ]
+    },
+    "脸色|lian3 se4": {
+      "wrong": [
+        "颜色|yan2 se4",
+        "景色|jing3 se4",
+        "心情|xin1 qing2"
+      ]
+    },
+    "请教|qing3 jiao4": {
+      "wrong": [
+        "请问|qing3 wen4",
+        "教育|jiao4 yu4",
+        "请客|qing3 ke4"
+      ]
+    },
+    "话题|hua4 ti2": {
+      "wrong": [
+        "问题|wen4 ti2",
+        "对话|dui4 hua4",
+        "笑话|xiao4 hua5"
+      ]
+    },
+    "本人|ben3 ren2": {
+      "wrong": [
+        "别人|bie2 ren2",
+        "课本|ke4 ben3",
+        "名人|ming2 ren2"
+      ]
+    },
+    "儿女|er2 nv3": {
+      "wrong": [
+        "女儿|nv3 er2",
+        "儿子|er2 zi5",
+        "女士|nv3 shi4"
+      ]
+    },
+    "难得|nan2 de2": {
+      "wrong": [
+        "难过|nan2 guo4",
+        "值得|zhi2 de2",
+        "难看|nan2 kan4"
+      ]
+    },
+    "开水|kai1 shui3": {
+      "wrong": [
+        "开心|kai1 xin1",
+        "水果|shui3 guo3",
+        "开车|kai1 che1"
+      ]
+    },
+    "加热|jia1 re4": {
+      "wrong": [
+        "加班|jia1 ban1",
+        "热情|re4 qing2",
+        "加油|jia1 you2"
+      ]
+    },
+    "年夜饭|nian2 ye4 fan4": {
+      "wrong": [
+        "晚饭|wan3 fan4",
+        "新年|xin1 nian2",
+        "半夜|ban4 ye4"
+      ]
+    },
+    "主食|zhu3 shi2": {
+      "wrong": [
+        "主意|zhu3 yi5",
+        "食品|shi2 pin3",
+        "主要|zhu3 yao4"
+      ]
+    },
+    "甜品|tian2 pin3": {
+      "wrong": [
+        "商品|shang1 pin3",
+        "作品|zuo4 pin3",
+        "味道|wei4 dao4"
+      ]
+    },
+    "亲人|qin1 ren2": {
+      "wrong": [
+        "客人|ke4 ren2",
+        "亲切|qin1 qie4",
+        "父亲|fu4 qin1"
+      ]
+    },
+    "压岁钱|ya1 sui4 qian2": {
+      "wrong": [
+        "压力|ya1 li4",
+        "价钱|jia4 qian2",
+        "年龄|nian2 ling2"
+      ]
+    },
+    "至今|zhi4 jin1": {
+      "wrong": [
+        "至少|zhi4 shao3",
+        "今后|jin1 hou4",
+        "今天|jin1 tian1"
+      ]
+    },
+    "资金|zi1 jin1": {
+      "wrong": [
+        "工资|gong1 zi1",
+        "奖金|jiang3 jin1",
+        "资料|zi1 liao4"
+      ]
+    },
+    "后果|hou4 guo3": {
+      "wrong": [
+        "结果|jie2 guo3",
+        "水果|shui3 guo3",
+        "后来|hou4 lai2"
+      ]
+    },
+    "员工|yuan2 gong1": {
+      "wrong": [
+        "服务|fu2 wu4",
+        "工人|gong1 ren2",
+        "演员|yan3 yuan2"
+      ]
+    },
+    "离职|li2 zhi2": {
+      "wrong": [
+        "离开|li2 kai1",
+        "职业|zhi2 ye4",
+        "距离|ju4 li2"
+      ]
+    },
+    "全力|quan2 li4": {
+      "wrong": [
+        "全部|quan2 bu4",
+        "力气|li4 qi5",
+        "安全|an1 quan2"
+      ]
+    },
+    "实力|shi2 li4": {
+      "wrong": [
+        "实际|shi2 ji4",
+        "力气|li4 qi5",
+        "其实|qi2 shi2"
+      ]
+    },
+    "风险|feng1 xian3": {
+      "wrong": [
+        "危险|wei1 xian3",
+        "风景|feng1 jing3",
+        "保险|bao3 xian3"
+      ]
+    },
+    "必然|bi4 ran2": {
+      "wrong": [
+        "必须|bi4 xu1",
+        "当然|dang1 ran2",
+        "虽然|sui1 ran2"
+      ]
+    },
+    "租金|zu1 jin1": {
+      "wrong": [
+        "奖金|jiang3 jin1",
+        "出租|chu1 zu1",
+        "现金|xian4 jin1"
+      ]
+    },
+    "家电|jia1 dian4": {
+      "wrong": [
+        "家具|jia1 ju4",
+        "电视|dian4 shi4",
+        "电脑|dian4 nao3"
+      ]
+    },
+    "长度|chang2 du4": {
+      "wrong": [
+        "温度|wen1 du4",
+        "速度|su4 du4",
+        "态度|tai4 du4"
+      ]
+    },
+    "签名|qian1 ming2": {
+      "wrong": [
+        "名字|ming2 zi5",
+        "签证|qian1 zheng4",
+        "有名|you3 ming2"
+      ]
+    },
+    "工具|gong1 ju4": {
+      "wrong": [
+        "工作|gong1 zuo4",
+        "家具|jia1 ju4",
+        "工人|gong1 ren2"
+      ]
+    },
+    "气球|qi4 qiu2": {
+      "wrong": [
+        "空气|kong1 qi4",
+        "足球|zu2 qiu2",
+        "生气|sheng1 qi4"
+      ]
+    },
+    "路人|lu4 ren2": {
+      "wrong": [
+        "路口|lu4 kou3",
+        "客人|ke4 ren2",
+        "一路|yi2 lu4"
+      ]
+    },
+    "盒饭|he2 fan4": {
+      "wrong": [
+        "盒子|he2 zi5",
+        "米饭|mi3 fan4",
+        "饭店|fan4 dian4"
+      ]
+    },
+    "剪刀|jian3 dao1": {
+      "wrong": [
+        "刀|dao1",
+        "剪|jian3",
+        "理发|li3 fa4"
+      ]
+    },
+    "售价|shou4 jia4": {
+      "wrong": [
+        "价格|jia4 ge2",
+        "物价|wu4 jia4",
+        "降价|jiang4 jia4"
+      ]
+    },
+    "包装|bao1 zhuang1": {
+      "wrong": [
+        "包子|bao1 zi5",
+        "服装|fu2 zhuang1",
+        "装|zhuang1"
+      ]
+    },
+    "点赞|dian3 zan4": {
+      "wrong": [
+        "赞成|zan4 cheng2",
+        "点心|dian3 xin5",
+        "优点|you1 dian3"
+      ]
+    },
+    "总数|zong3 shu4": {
+      "wrong": [
+        "总是|zong3 shi4",
+        "数学|shu4 xue2",
+        "岁数|sui4 shu5"
+      ]
+    },
+    "重量|zhong4 liang4": {
+      "wrong": [
+        "重要|zhong4 yao4",
+        "数量|shu4 liang4",
+        "力量|li4 liang4"
+      ]
+    },
+    "商人|shang1 ren2": {
+      "wrong": [
+        "商店|shang1 dian4",
+        "客人|ke4 ren2",
+        "商量|shang1 liang5"
+      ]
+    },
+    "高效|gao1 xiao4": {
+      "wrong": [
+        "效果|xiao4 guo3",
+        "高兴|gao1 xing4",
+        "提高|ti2 gao1"
+      ]
+    },
+    "加工|jia1 gong1": {
+      "wrong": [
+        "加班|jia1 ban1",
+        "工厂|gong1 chang3",
+        "参加|can1 jia1"
+      ]
+    },
+    "读音|du2 yin1": {
+      "wrong": [
+        "读书|du2 shu1",
+        "声音|sheng1 yin1",
+        "音乐|yin1 yue4"
+      ]
+    },
+    "用法|yong4 fa3": {
+      "wrong": [
+        "办法|ban4 fa3",
+        "有用|you3 yong4",
+        "使用|shi3 yong4"
+      ]
+    },
+    "玩具|wan2 ju4": {
+      "wrong": [
+        "工具|gong1 ju4",
+        "家具|jia1 ju4",
+        "开玩笑|kai1 wan2 xiao4"
+      ]
+    },
+    "短处|duan3 chu4": {
+      "wrong": [
+        "短|duan3",
+        "好处|hao3 chu4",
+        "到处|dao4 chu4"
+      ]
+    },
+    "改正|gai3 zheng4": {
+      "wrong": [
+        "改变|gai3 bian4",
+        "正在|zheng4 zai4",
+        "真正|zhen1 zheng4"
+      ]
+    },
+    "山区|shan1 qu1": {
+      "wrong": [
+        "小区|xiao3 qu1",
+        "景区|jing3 qu1",
+        "山|shan1"
+      ]
+    },
+    "农业|nong2 ye4": {
+      "wrong": [
+        "农村|nong2 cun1",
+        "专业|zhuan1 ye4",
+        "毕业|bi4 ye4"
+      ]
+    },
+    "土豆|tu3 dou4": {
+      "wrong": [
+        "土地|tu3 di4",
+        "豆腐|dou4 fu5",
+        "土|tu3"
+      ]
+    },
+    "预报|yu4 bao4": {
+      "wrong": [
+        "预习|yu4 xi2",
+        "报纸|bao4 zhi3",
+        "报名|bao4 ming2"
+      ]
+    },
+    "中医|zhong1 yi1": {
+      "wrong": [
+        "中学|zhong1 xue2",
+        "医生|yi1 sheng1",
+        "医院|yi1 yuan4"
+      ]
+    },
+    "中药|zhong1 yao4": {
+      "wrong": [
+        "中午|zhong1 wu3",
+        "中间|zhong1 jian1",
+        "中学|zhong1 xue2"
+      ]
+    },
+    "病房|bing4 fang2": {
+      "wrong": [
+        "病人|bing4 ren2",
+        "房间|fang2 jian1",
+        "看病|kan4 bing4"
+      ]
+    },
+    "医学|yi1 xue2": {
+      "wrong": [
+        "医生|yi1 sheng1",
+        "学习|xue2 xi2",
+        "数学|shu4 xue2"
+      ]
+    },
+    "病情|bing4 qing2": {
+      "wrong": [
+        "病人|bing4 ren2",
+        "情况|qing2 kuang4",
+        "感情|gan3 qing2"
+      ]
+    },
+    "车主|che1 zhu3": {
+      "wrong": [
+        "主人|zhu3 ren2",
+        "车站|che1 zhan4",
+        "主要|zhu3 yao4"
+      ]
+    },
+    "超速|chao1 su4": {
+      "wrong": [
+        "超市|chao1 shi4",
+        "速度|su4 du4",
+        "快速|kuai4 su4"
+      ]
+    },
+    "合法|he2 fa3": {
+      "wrong": [
+        "合适|he2 shi4",
+        "方法|fang1 fa3",
+        "法律|fa3 lv4"
+      ]
+    },
+    "无效|wu2 xiao4": {
+      "wrong": [
+        "有效|you3 xiao4",
+        "无聊|wu2 liao2",
+        "效果|xiao4 guo3"
+      ]
+    },
+    "法院|fa3 yuan4": {
+      "wrong": [
+        "医院|yi1 yuan4",
+        "院子|yuan4 zi5",
+        "法律|fa3 lv4"
+      ]
+    },
+    "电动|dian4 dong4": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "动物|dong4 wu4",
+        "电脑|dian4 nao3"
+      ]
+    },
+    "全新|quan2 xin1": {
+      "wrong": [
+        "全部|quan2 bu4",
+        "新鲜|xin1 xian1",
+        "完全|wan2 quan2"
+      ]
+    },
+    "自动|zi4 dong4": {
+      "wrong": [
+        "自己|zi4 ji3",
+        "运动|yun4 dong4",
+        "自然|zi4 ran2"
+      ]
+    },
+    "试用|shi4 yong4": {
+      "wrong": [
+        "使用|shi3 yong4",
+        "考试|kao3 shi4",
+        "有用|you3 yong4"
+      ]
+    },
+    "大会|da4 hui4": {
+      "wrong": [
+        "大家|da4 jia1",
+        "大学|da4 xue2",
+        "机会|ji1 hui4"
+      ]
+    },
+    "学者|xue2 zhe3": {
+      "wrong": [
+        "学生|xue2 sheng1",
+        "作者|zuo4 zhe3",
+        "学习|xue2 xi2"
+      ]
+    },
+    "专家|zhuan1 jia1": {
+      "wrong": [
+        "专业|zhuan1 ye4",
+        "作家|zuo4 jia1",
+        "大家|da4 jia1"
+      ]
+    },
+    "深入|shen1 ru4": {
+      "wrong": [
+        "收入|shou1 ru4",
+        "进入|jin4 ru4",
+        "加入|jia1 ru4"
+      ]
+    },
+    "纪念日|ji4 nian4 ri4": {
+      "wrong": [
+        "节日|jie2 ri4",
+        "生日|sheng1 ri4",
+        "日记|ri4 ji4"
+      ]
+    },
+    "电视台|dian4 shi4 tai2": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "平台|ping2 tai2",
+        "电脑|dian4 nao3"
+      ]
+    },
+    "音量|yin1 liang4": {
+      "wrong": [
+        "声音|sheng1 yin1",
+        "数量|shu4 liang4",
+        "音乐|yin1 yue4"
+      ]
+    },
+    "话费|hua4 fei4": {
+      "wrong": [
+        "电话|dian4 hua4",
+        "费用|fei4 yong5",
+        "说话|shuo1 hua4"
+      ]
+    },
+    "近日|jin4 ri4": {
+      "wrong": [
+        "附近|fu4 jin4",
+        "日期|ri4 qi1",
+        "节日|jie2 ri4"
+      ]
+    },
+    "今日|jin1 ri4": {
+      "wrong": [
+        "今年|jin1 nian2",
+        "日子|ri4 zi5",
+        "生日|sheng1 ri4"
+      ]
+    },
+    "短期|duan3 qi1": {
+      "wrong": [
+        "学期|xue2 qi1",
+        "星期|xing1 qi1",
+        "日期|ri4 qi1"
+      ]
+    },
+    "学历|xue2 li4": {
+      "wrong": [
+        "学习|xue2 xi2",
+        "学生|xue2 sheng1",
+        "历史|li4 shi3"
+      ]
+    },
+    "告别|gao4 bie2": {
+      "wrong": [
+        "告诉|gao4 su5",
+        "特别|te4 bie2",
+        "别人|bie2 ren2"
+      ]
+    },
+    "进一步|jin4 yi2 bu4": {
+      "wrong": [
+        "进来|jin4 lai2",
+        "一起|yi4 qi3",
+        "跑步|pao3 bu4"
+      ]
+    },
+    "夜市|ye4 shi4": {
+      "wrong": [
+        "夜晚|ye4 wan3",
+        "市场|shi4 chang3",
+        "城市|cheng2 shi4"
+      ]
+    },
+    "海外|hai3 wai4": {
+      "wrong": [
+        "海洋|hai3 yang2",
+        "外边|wai4 bian5",
+        "外面|wai4 mian4"
+      ]
+    },
+    "二手|er4 shou3": {
+      "wrong": [
+        "手机|shou3 ji1",
+        "手表|shou3 biao3",
+        "二|er4"
+      ]
+    },
+    "步行|bu4 xing2": {
+      "wrong": [
+        "跑步|pao3 bu4",
+        "进行|jin4 xing2",
+        "自行车|zi4 xing2 che1"
+      ]
+    },
+    "海鲜|hai3 xian1": {
+      "wrong": [
+        "海洋|hai3 yang2",
+        "新鲜|xin1 xian1",
+        "鲜花|xian1 hua1"
+      ]
+    },
+    "西餐|xi1 can1": {
+      "wrong": [
+        "西方|xi1 fang1",
+        "餐厅|can1 ting1",
+        "西瓜|xi1 gua1"
+      ]
+    },
+    "中外|zhong1 wai4": {
+      "wrong": [
+        "中间|zhong1 jian1",
+        "外边|wai4 bian5",
+        "外国|wai4 guo2"
+      ]
+    },
+    "省会|sheng3 hui4": {
+      "wrong": [
+        "开会|kai1 hui4",
+        "机会|ji1 hui4",
+        "省|sheng3"
+      ]
+    },
+    "近代|jin4 dai4": {
+      "wrong": [
+        "最近|zui4 jin4",
+        "附近|fu4 jin4",
+        "代表|dai4 biao3"
+      ]
+    },
+    "建立|jian4 li4": {
+      "wrong": [
+        "建筑|jian4 zhu4",
+        "立刻|li4 ke4",
+        "建议|jian4 yi4"
+      ]
+    },
+    "飞行员|fei1 xing2 yuan2": {
+      "wrong": [
+        "飞机|fei1 ji1",
+        "运动员|yun4 dong4 yuan2",
+        "银行|yin2 hang2"
+      ]
+    },
+    "地面|di4 mian4": {
+      "wrong": [
+        "地图|di4 tu2",
+        "见面|jian4 mian4",
+        "地铁|di4 tie3"
+      ]
+    },
+    "乘务员|cheng2 wu4 yuan2": {
+      "wrong": [
+        "乘客|cheng2 ke4",
+        "任务|ren4 wu5",
+        "运动员|yun4 dong4 yuan2"
+      ]
+    },
+    "跑道|pao3 dao4": {
+      "wrong": [
+        "跑步|pao3 bu4",
+        "知道|zhi1 dao4",
+        "道理|dao4 li3"
+      ]
+    },
+    "吸管|xi1 guan3": {
+      "wrong": [
+        "吸引|xi1 yin3",
+        "管理|guan3 li3",
+        "呼吸|hu1 xi1"
+      ]
+    },
+    "保质期|bao3 zhi4 qi1": {
+      "wrong": [
+        "质量|zhi4 liang4",
+        "保护|bao3 hu4",
+        "学期|xue2 qi1"
+      ]
+    },
+    "过期|guo4 qi1": {
+      "wrong": [
+        "过年|guo4 nian2",
+        "星期|xing1 qi1",
+        "难过|nan2 guo4"
+      ]
+    },
+    "回收|hui2 shou1": {
+      "wrong": [
+        "回答|hui2 da2",
+        "收到|shou1 dao4",
+        "收入|shou1 ru4"
+      ]
+    },
+    "有害|you3 hai4": {
+      "wrong": [
+        "有名|you3 ming2",
+        "害怕|hai4 pa4",
+        "有用|you3 yong4"
+      ]
+    },
+    "定期|ding4 qi1": {
+      "wrong": [
+        "决定|jue2 ding4",
+        "学期|xue2 qi1",
+        "一定|yi2 ding4"
+      ]
+    },
+    "毛笔|mao2 bi3": {
+      "wrong": [
+        "毛衣|mao2 yi1",
+        "铅笔|qian1 bi3",
+        "笔记|bi3 ji4"
+      ]
+    },
+    "国画|guo2 hua4": {
+      "wrong": [
+        "国家|guo2 jia1",
+        "画家|hua4 jia1",
+        "中国|zhong1 guo2"
+      ]
+    },
+    "书房|shu1 fang2": {
+      "wrong": [
+        "书店|shu1 dian4",
+        "房子|fang2 zi5",
+        "书包|shu1 bao1"
+      ]
+    },
+    "书架|shu1 jia4": {
+      "wrong": [
+        "书包|shu1 bao1",
+        "书店|shu1 dian4",
+        "架|jia4"
+      ]
+    },
+    "工程师|gong1 cheng2 shi1": {
+      "wrong": [
+        "律师|lv4 shi1",
+        "厨师|chu2 shi1",
+        "工人|gong1 ren2"
+      ]
+    },
+    "地下|di4 xia4": {
+      "wrong": [
+        "地铁|di4 tie3",
+        "下午|xia4 wu3",
+        "地图|di4 tu2"
+      ]
+    },
+    "市民|shi4 min2": {
+      "wrong": [
+        "城市|cheng2 shi4",
+        "人民|ren2 min2",
+        "市场|shi4 chang3"
+      ]
+    },
+    "人口|ren2 kou3": {
+      "wrong": [
+        "门口|men2 kou3",
+        "口语|kou3 yu3",
+        "工人|gong1 ren2"
+      ]
+    },
+    "住房|zhu4 fang2": {
+      "wrong": [
+        "住院|zhu4 yuan4",
+        "厨房|chu2 fang2",
+        "书房|shu1 fang2"
+      ]
+    },
+    "推进|tui1 jin4": {
+      "wrong": [
+        "推迟|tui1 chi2",
+        "进行|jin4 xing2",
+        "推出|tui1 chu1"
+      ]
+    },
+    "双方|shuang1 fang1": {
+      "wrong": [
+        "方便|fang1 bian4",
+        "方法|fang1 fa3",
+        "方向|fang1 xiang4"
+      ]
+    },
+    "体力|ti3 li4": {
+      "wrong": [
+        "体育|ti3 yu4",
+        "身体|shen1 ti3",
+        "努力|nu3 li4"
+      ]
+    },
+    "加速|jia1 su4": {
+      "wrong": [
+        "参加|can1 jia1",
+        "加班|jia1 ban1",
+        "速度|su4 du4"
+      ]
+    },
+    "全体|quan2 ti3": {
+      "wrong": [
+        "安全|an1 quan2",
+        "体育|ti3 yu4",
+        "完全|wan2 quan2"
+      ]
+    },
+    "跳高|tiao4 gao1": {
+      "wrong": [
+        "跳舞|tiao4 wu3",
+        "高兴|gao1 xing4",
+        "提高|ti2 gao1"
+      ]
+    },
+    "跳远|tiao4 yuan3": {
+      "wrong": [
+        "跳舞|tiao4 wu3",
+        "永远|yong3 yuan3",
+        "远|yuan3"
+      ]
+    },
+    "赛场|sai4 chang3": {
+      "wrong": [
+        "比赛|bi3 sai4",
+        "广场|guang3 chang3",
+        "机场|ji1 chang3"
+      ]
+    },
+    "决赛|jue2 sai4": {
+      "wrong": [
+        "决定|jue2 ding4",
+        "比赛|bi3 sai4",
+        "解决|jie3 jue2"
+      ]
+    },
+    "实验室|shi2 yan4 shi4": {
+      "wrong": [
+        "教室|jiao4 shi4",
+        "办公室|ban4 gong1 shi4",
+        "实际|shi2 ji4"
+      ]
+    },
+    "动手|dong4 shou3": {
+      "wrong": [
+        "手机|shou3 ji1",
+        "动物|dong4 wu4",
+        "活动|huo2 dong4"
+      ]
+    },
+    "水分|shui3 fen4": {
+      "wrong": [
+        "分钟|fen1 zhong1",
+        "水果|shui3 guo3",
+        "部分|bu4 fen5"
+      ]
+    },
+    "成年|cheng2 nian2": {
+      "wrong": [
+        "成功|cheng2 gong1",
+        "年轻|nian2 qing1",
+        "今年|jin1 nian2"
+      ]
+    },
+    "家务|jia1 wu4": {
+      "wrong": [
+        "服务|fu2 wu4",
+        "家具|jia1 ju4",
+        "国家|guo2 jia1"
+      ]
+    },
+    "人体|ren2 ti3": {
+      "wrong": [
+        "身体|shen1 ti3",
+        "人口|ren2 kou3",
+        "体育|ti3 yu4"
+      ]
+    },
+    "国庆|guo2 qing4": {
+      "wrong": [
+        "国家|guo2 jia1",
+        "庆祝|qing4 zhu4",
+        "中国|zhong1 guo2"
+      ]
+    },
+    "手工|shou3 gong1": {
+      "wrong": [
+        "手机|shou3 ji1",
+        "工作|gong1 zuo4",
+        "工人|gong1 ren2"
+      ]
+    },
+    "歌词|ge1 ci2": {
+      "wrong": [
+        "歌手|ge1 shou3",
+        "词典|ci2 dian3",
+        "词语|ci2 yu3"
+      ]
+    },
+    "剧场|ju4 chang3": {
+      "wrong": [
+        "京剧|jing1 ju4",
+        "机场|ji1 chang3",
+        "市场|shi4 chang3"
+      ]
+    },
+    "诗人|shi1 ren2": {
+      "wrong": [
+        "诗|shi1",
+        "工人|gong1 ren2",
+        "客人|ke4 ren2"
+      ]
+    },
+    "知名|zhi1 ming2": {
+      "wrong": [
+        "知识|zhi1 shi5",
+        "名字|ming2 zi5",
+        "报名|bao4 ming2"
+      ]
+    },
+    "前进|qian2 jin4": {
+      "wrong": [
+        "前面|qian2 mian4",
+        "进行|jin4 xing2",
+        "以前|yi3 qian2"
+      ]
+    },
+    "交换|jiao1 huan4": {
+      "wrong": [
+        "交通|jiao1 tong1",
+        "换乘|huan4 cheng2",
+        "交往|jiao1 wang3"
+      ]
+    },
+    "增强|zeng1 qiang2": {
+      "wrong": [
+        "增加|zeng1 jia1",
+        "强调|qiang2 diao4",
+        "坚强|jian1 qiang2"
+      ]
+    },
+    "不足|bu4 zu2": {
+      "wrong": [
+        "足球|zu2 qiu2",
+        "不管|bu4 guan3",
+        "满意|man3 yi4"
+      ]
+    },
+    "提升|ti2 sheng1": {
+      "wrong": [
+        "提前|ti2 qian2",
+        "升级|sheng1 ji2",
+        "提醒|ti2 xing3"
+      ]
+    },
+    "接待|jie1 dai4": {
+      "wrong": [
+        "接受|jie1 shou4",
+        "等待|deng3 dai4",
+        "接着|jie1 zhe5"
+      ]
+    },
+    "他人|ta1 ren2": {
+      "wrong": [
+        "他们|ta1 men5",
+        "人口|ren2 kou3",
+        "客人|ke4 ren2"
+      ]
+    },
+    "无关|wu2 guan1": {
+      "wrong": [
+        "关心|guan1 xin1",
+        "无论|wu2 lun4",
+        "关系|guan1 xi4"
+      ]
+    },
+    "轻重|qing1 zhong4": {
+      "wrong": [
+        "轻松|qing1 song1",
+        "重要|zhong4 yao4",
+        "年轻|nian2 qing1"
+      ]
+    },
+    "可怕|ke3 pa4": {
+      "wrong": [
+        "可爱|ke3 ai4",
+        "害怕|hai4 pa4",
+        "可能|ke3 neng2"
+      ]
+    },
+    "转告|zhuan3 gao4": {
+      "wrong": [
+        "告诉|gao4 su5",
+        "广告|guang3 gao4",
+        "转变|zhuan3 bian4"
+      ]
+    },
+    "邮票|you2 piao4": {
+      "wrong": [
+        "门票|men2 piao4",
+        "邮件|you2 jian4",
+        "机票|ji1 piao4"
+      ]
+    }
+  }
+}

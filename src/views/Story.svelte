@@ -46,7 +46,7 @@
   import { onDestroy, onMount, tick } from 'svelte'
   import { SNAPPY, enter, leave as leaveMove } from '../lib/motion'
   import Icon from '../components/Icon.svelte'
-  import Popup from '../components/Popup.svelte'
+  import ExitMenu from '../components/ExitMenu.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
   import RichText from '../components/RichText.svelte'
   import Hanzi from '../components/Hanzi.svelte'
@@ -859,7 +859,15 @@
 <div class={tint} style:display="contents">
 <div class="story" class:ex-page={wideScreen} class:beside={besideText}>
   <div class="top">
-    <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
+    <ExitMenu
+      bind:open={confirmExit}
+      label="{kindName} schließen"
+      title="{kindName} verlassen?"
+      text="Beim nächsten Mal fängst du wieder von vorn an."
+      stay="Weiterlesen"
+      onclick={close}
+      onleave={leave}
+    />
     {#if finished}
       <div class="grow"></div>
       {#if reviewing}<QuickMenu bind:open={menuOpen} {...hearingMenu} level={node?.level} />{/if}
@@ -1304,15 +1312,6 @@
   </div>
 {/if}
 
-{#if confirmExit}
-  <Popup title="{kindName} verlassen?" onclose={() => (confirmExit = false)}>
-    <p>Beim nächsten Mal fängst du wieder von vorn an.</p>
-    <div class="actions">
-      <button class="btn" onclick={leave}>Verlassen</button>
-      <button class="btn primary" onclick={() => (confirmExit = false)}>Weiterlesen</button>
-    </div>
-  </Popup>
-{/if}
 </div>
 
 <!-- Name über der ersten Sprechblase einer Person; die vier festen Figuren (lib/momo/people.ts) mit kleinem Kopf daneben,
@@ -2294,14 +2293,6 @@
   }
   .missed :global(.sentence) {
     justify-content: flex-start;
-  }
-  .actions {
-    display: flex;
-    gap: 10px;
-    margin-top: 16px;
-  }
-  .actions > * {
-    flex: 1;
   }
   /* Podcast: nur hören. Jeder Sprecher hat eine Farbe: wer links steht, die der Einheit, der andere ein warmes Grau */
   .left {

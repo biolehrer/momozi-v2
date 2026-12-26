@@ -90,12 +90,16 @@ export const CUE_SEP = ' · '
 
 /**
  * Kurzhinweis zum Gebrauch eines Wortes für die Übungskarten: die Hinweise seiner Zeilen in allen Gruppen, ohne
- * Wiederholung; '' für Wörter ohne Gruppe.
+ * Wiederholung; '' für Wörter ohne Gruppe. Mit `known` nur aus Gruppen, in denen man ein Wort einer anderen Zeile schon
+ * kennt: Erst dann gibt es etwas zu verwechseln, sonst wiederholt der Hinweis nur die Bedeutung (叫 in HSK 1, wo man
+ * weder 让 noch 喊 kennt).
  */
-export function usageCue(key: string, index: UsageIndex): string {
+export function usageCue(key: string, index: UsageIndex, known?: (k: string) => boolean): string {
   const cues: string[] = []
-  for (const g of index.groupsOf.get(key) ?? [])
+  for (const g of index.groupsOf.get(key) ?? []) {
+    if (known && !g.lines.some((l) => !l.words.includes(key) && l.words.some((w) => w !== key && known(w)))) continue
     for (const l of g.lines) if (l.cue && l.words.includes(key) && !cues.includes(l.cue)) cues.push(l.cue)
+  }
   return cues.join(CUE_SEP)
 }
 
