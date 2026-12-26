@@ -10,6 +10,8 @@
   // steht, was der erste Durchgang gemessen hat („fehlerfrei“, „1 Fehler“, „1 Tipp“). Im Lernpfad (simple) gibt es nur
   // „Nochmal“ und „Gewusst“; Gewusst ist als gemessene Wahl kräftig grün und zählt fehlerfrei als Gut, sonst als
   // Schwer.
+  // Unter „Zeichen üben“ (info) öffnet nach dem Schreiben „Beispiel ›“ den Beispielsatz und den Gebrauch
+  // (WordInfoButton.svelte); in den Übungen einer Lektion nicht, dort kommt das Wort ohnehin in Sätzen.
   import { onDestroy } from 'svelte'
   import Icon from '../Icon.svelte'
   import GradeButtons from './GradeButtons.svelte'
@@ -19,6 +21,7 @@
   import Pinyin from '../Pinyin.svelte'
   import WritingPad from './WritingPad.svelte'
   import UsageCue from '../UsageCue.svelte'
+  import WordInfoButton from './WordInfoButton.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { replayWord } from '../../lib/zeichen/speech'
   import type { Comeback } from '../../lib/zeichen/comeback'
@@ -34,6 +37,8 @@
     simple = false,
     repeat = false,
     comebacks,
+    info = false,
+    wordLink = true,
     onrate,
     onnext,
     onfinish,
@@ -53,6 +58,10 @@
     repeat?: boolean
     /** wann die Karte nach jeder Bewertung wiederkommt (Practice.svelte; im Lernpfad keine Zeile) */
     comebacks?: Partial<Record<Grade4, Comeback>>
+    /** nach dem Schreiben „Beispiel ›“ zum Fenster mit Beispielsatz und Gebrauch (unter „Zeichen üben“) */
+    info?: boolean
+    /** darin der Verweis auf die Wortseite (aus im Zeichen-Knoten des Lernpfads) */
+    wordLink?: boolean
     /** `flawless`: erster Durchgang ohne Fehler, Tipp und Lösung (ohne Strichdaten nicht messbar: true) */
     onrate?: (grade: Grade4, flawless: boolean) => void
     onnext?: () => void
@@ -255,6 +264,7 @@
             <Icon name="replay" size={18} /> Neu zeichnen <kbd class="key">N</kbd>
           </button>
         {/if}
+        {#if info}<WordInfoButton {word} {wordLink} />{/if}
       </div>
     {:else if free && !noData}
       <div class="result">

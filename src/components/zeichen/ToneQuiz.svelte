@@ -8,6 +8,7 @@
   import WordSpeak from './WordSpeak.svelte'
   import Pinyin from '../Pinyin.svelte'
   import UsageCue from '../UsageCue.svelte'
+  import WordInfoButton from './WordInfoButton.svelte'
   import { app } from '../../lib/state.svelte'
   import { consume, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin, markedSyllables, splitNumeric, tonesOf } from '../../lib/pinyin/pinyin'
@@ -20,9 +21,12 @@
   let {
     word,
     comebacks,
+    wordLink = true,
     onrate,
   }: {
     word: Word
+    /** Verweis auf die Wortseite im Fenster zum Wort (aus im Zeichen-Knoten des Lernpfads) */
+    wordLink?: boolean
     /** wann die Karte nach jeder Bewertung wiederkommt (Practice.svelte) */
     comebacks?: Partial<Record<Grade4, Comeback>>
     onrate: (grade: Grade4) => void
@@ -129,6 +133,7 @@
         <div class="verdict" class:ok={wrongCount === 0}>
           {wrongCount === 0 ? 'Alle Töne richtig' : `${wrongCount} von ${order.length} falsch`}
         </div>
+        <WordInfoButton {word} {wordLink} />
       </div>
     {:else}
       <p class="muted small hint">

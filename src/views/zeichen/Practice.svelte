@@ -551,13 +551,15 @@
             simple={pathMode}
             repeat={!schedules(item)}
             {comebacks}
+            info
+            wordLink={!pathMode}
             onrate={rate}
             onprogress={charProgress}
           />
         {:else if item.type === 'tone'}
-          <ToneQuiz word={item.word} {comebacks} onrate={rate} />
+          <ToneQuiz word={item.word} {comebacks} wordLink={!pathMode} onrate={rate} />
         {:else}
-          <RevealQuiz word={item.word} type={item.type} repeat={!schedules(item)} {comebacks} onrate={rate} />
+          <RevealQuiz word={item.word} type={item.type} repeat={!schedules(item)} {comebacks} wordLink={!pathMode} onrate={rate} />
         {/if}
         </div>
       {/key}
