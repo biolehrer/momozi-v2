@@ -10699,6 +10699,991 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc12",
+      "title": "Recht haben",
+      "scene": "Haoran erzählt im Podcast, was er beim Anwalt gelernt hat.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc12-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。我的流感刚好，声音还不太好听，请大家原谅。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "的|de5",
+            "流感|liu2 gan3",
+            "刚|gang1",
+            "好|hao3",
+            "声音|sheng1 yin1",
+            "还|hai2",
+            "不|bu4",
+            "太|tai4",
+            "好听|hao3 ting1",
+            "请|qing3",
+            "大家|da4 jia1",
+            "原谅|yuan2 liang4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . wo3/de5/liu2 gan3/gang1/hao3 , sheng1 yin1/hai2/bu2/tai4/hao3 ting1 , qing3/da4 jia1/yuan2 liang4 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Meine Grippe ist gerade vorbei, meine Stimme klingt noch nicht so schön, entschuldigt bitte.",
+          "lit": "Hallo alle, ich bin Xinyi. Meine Grippe ist gerade gut geworden, die Stimme klingt noch nicht sehr schön, bitte verzeiht mir."
+        },
+        {
+          "id": "h5-pc12-02",
+          "who": "haoran",
+          "zh": "我是浩然。这两个星期，我们家出了一件大事。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "家|jia1",
+            "出|chu1",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "大|da4",
+            "事|shi4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zhe4/liang3/ge5/xing1 qi1 , wo3 men5/jia1/chu1/le5/yi2/jian4/da4/shi4 .",
+          "de": "Ich bin Haoran. In den letzten zwei Wochen ist in meiner Familie etwas Schlimmes passiert.",
+          "lit": "Ich bin Haoran. In diesen zwei Wochen ist bei uns zu Hause eine große Sache passiert."
+        },
+        {
+          "id": "h5-pc12-03",
+          "who": "xinyi",
+          "zh": "浩然的爸爸开出租车的时候出了事故。他现在怎么样了？",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "开|kai1",
+            "出租车|chu1 zu1 che1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "出|chu1",
+            "了|le5",
+            "事故|shi4 gu4",
+            "他|ta1",
+            "现在|xian4 zai4",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/de5/ba4 ba5/kai1/chu1 zu1 che1/de5/shi2 hou5/chu1/le5/shi4 gu4 . ta1/xian4 zai4/zen3 me5 yang4/le5 ?",
+          "de": "Haorans Vater hatte mit dem Taxi einen Unfall. Wie geht es ihm jetzt?",
+          "lit": "Als Haorans Vater Taxi fuhr, ist ein Unfall passiert. Wie geht es ihm jetzt?"
+        },
+        {
+          "id": "h5-pc12-04",
+          "who": "haoran",
+          "zh": "他的腿做了手术，现在恢复得不错，已经回家了。谢谢大家的关心。",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "腿|tui3",
+            "做|zuo4",
+            "了|le5",
+            "手术|shou3 shu4",
+            "现在|xian4 zai4",
+            "恢复|hui1 fu4",
+            "得|de5",
+            "不错|bu2 cuo4",
+            "已经|yi3 jing1",
+            "回|hui2",
+            "家|jia1",
+            "了|le5",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "的|de5",
+            "关心|guan1 xin1"
+          ],
+          "spoken": "ta1/de5/tui3/zuo4/le5/shou3 shu4 , xian4 zai4/hui1 fu4/de5/bu2 cuo4 , yi3 jing1/hui2/jia1/le5 . xie4 xie5/da4 jia1/de5/guan1 xin1 .",
+          "de": "Sein Bein wurde operiert, er erholt sich gut und ist schon wieder zu Hause. Danke für eure Anteilnahme.",
+          "lit": "Sein Bein ist operiert worden, jetzt erholt es sich nicht schlecht, er ist schon nach Hause gekommen. Danke für die Sorge aller."
+        },
+        {
+          "id": "h5-pc12-05",
+          "who": "xinyi",
+          "zh": "我听说，一开始那个车主说是你爸爸的错？",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "一|yi1",
+            "开始|kai1 shi3",
+            "那个|na4 ge5",
+            "车主|che1 zhu3",
+            "说|shuo1",
+            "是|shi4",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "的|de5",
+            "错|cuo4"
+          ],
+          "spoken": "wo3/ting1 shuo1 , yi4/kai1 shi3/na4 ge5/che1 zhu3/shuo1/shi4/ni3/ba4 ba5/de5/cuo4 ?",
+          "de": "Ich habe gehört, der andere Fahrer hat anfangs behauptet, dein Vater sei schuld?",
+          "lit": "Ich habe gehört, am Anfang hat jener Besitzer gesagt, es sei der Fehler deines Vaters?"
+        },
+        {
+          "id": "h5-pc12-06",
+          "who": "haoran",
+          "zh": "对。他说我爸爸红灯的时候往前开。我当时气得不得了。",
+          "words": [
+            "对|dui4",
+            "他|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "红|hong2",
+            "灯|deng1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "往|wang3",
+            "前|qian2",
+            "开|kai1",
+            "我|wo3",
+            "当时|dang1 shi2",
+            "气|qi4",
+            "得|de5",
+            "不得了|bu4 de2 liao3"
+          ],
+          "spoken": "dui4 . ta1/shuo1/wo3/ba4 ba5/hong2/deng1/de5/shi2 hou5/wang3/qian2/kai1 . wo3/dang1 shi2/qi4/de5/bu4 de2 liao3 .",
+          "de": "Ja. Er hat gesagt, mein Vater sei bei Rot gefahren. Ich war damals furchtbar wütend.",
+          "lit": "Ja. Er sagte, mein Vater sei beim roten Licht nach vorn gefahren. Ich war damals so wütend, dass es schlimm war."
+        },
+        {
+          "id": "h5-pc12-07",
+          "who": "xinyi",
+          "zh": "你爸爸开了二十多年车，大家都知道他很遵守规则。",
+          "words": [
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "开|kai1",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "车|che1",
+            "大家|da4 jia1",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "他|ta1",
+            "很|hen3",
+            "遵守|zun1 shou3",
+            "规则|gui1 ze2"
+          ],
+          "spoken": "ni3/ba4 ba5/kai1/le5/er4/shi2/duo1/nian2/che1 , da4 jia1/dou1/zhi1 dao4/ta1/hen3/zun1 shou3/gui1 ze2 .",
+          "de": "Dein Vater fährt seit über zwanzig Jahren, alle wissen, dass er sich an die Regeln hält.",
+          "lit": "Dein Vater ist über zwanzig Jahre Auto gefahren, alle wissen, dass er die Regeln sehr befolgt."
+        },
+        {
+          "id": "h5-pc12-08",
+          "who": "haoran",
+          "zh": "我也是这么想的。可是保罗的朋友，就是那位律师，跟我说了一些我以前没想过的事。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "这么|zhe4 me5",
+            "想|xiang3",
+            "的|de5",
+            "可是|ke3 shi4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "朋友|peng2 you5",
+            "就是|jiu4 shi4",
+            "那|na4",
+            "位|wei4",
+            "律师|lv4 shi1",
+            "跟|gen1",
+            "我|wo3",
+            "说|shuo1",
+            "了|le5",
+            "一些|yi4 xie1",
+            "我|wo3",
+            "以前|yi3 qian2",
+            "没|mei2",
+            "想|xiang3",
+            "过|guo5",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "wo2/ye3/shi4/zhe4 me5/xiang3/de5 . ke3 shi4/bao3 luo2/de5/peng2 you5 , jiu4 shi4/na4/wei4/lv4 shi1 , gen1/wo3/shuo1/le5/yi4 xie1/wo2/yi3 qian2/mei2/xiang3/guo5/de5/shi4 .",
+          "de": "Das dachte ich auch. Aber Pauls Freund, der Anwalt, hat mir etwas gesagt, woran ich vorher nie gedacht hatte.",
+          "lit": "Ich habe auch so gedacht. Aber Pauls Freund, eben jener Anwalt, hat mir einige Dinge gesagt, an die ich früher nicht gedacht habe."
+        },
+        {
+          "id": "h5-pc12-09",
+          "who": "xinyi",
+          "zh": "他说了什么？",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/shuo1/le5/shen2 me5 ?",
+          "de": "Was hat er gesagt?",
+          "lit": "Was hat er gesagt?"
+        },
+        {
+          "id": "h5-pc12-10",
+          "who": "haoran",
+          "zh": "他说，自己对，跟能证明自己对，是两回事。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "对|dui4",
+            "跟|gen1",
+            "能|neng2",
+            "证明|zheng4 ming2",
+            "自己|zi4 ji3",
+            "对|dui4",
+            "是|shi4",
+            "两|liang3",
+            "回|hui2",
+            "事|shi4"
+          ],
+          "spoken": "ta1/shuo1 , zi4 ji3/dui4 , gen1/neng2/zheng4 ming2/zi4 ji3/dui4 , shi4/liang3/hui2/shi4 .",
+          "de": "Er sagte: Recht haben und beweisen können, dass man recht hat, sind zwei verschiedene Dinge.",
+          "lit": "Er sagte, selbst richtig liegen und beweisen können, dass man richtig liegt, sind zwei Sachen."
+        },
+        {
+          "id": "h5-pc12-11",
+          "who": "xinyi",
+          "zh": "这个说法很有意思。",
+          "words": [
+            "这个|zhe4 ge5",
+            "说法|shuo1 fa3",
+            "很|hen3",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "zhe4 ge5/shuo1 fa2/hen2/you3 yi4 si5 .",
+          "de": "Das ist ein interessanter Gedanke.",
+          "lit": "Diese Aussage ist sehr interessant."
+        },
+        {
+          "id": "h5-pc12-12",
+          "who": "haoran",
+          "zh": "律师说，交警和保险公司只看证据，不看你是不是好人。",
+          "words": [
+            "律师|lv4 shi1",
+            "说|shuo1",
+            "交警|jiao1 jing3",
+            "和|he2",
+            "保险|bao3 xian3",
+            "公司|gong1 si1",
+            "只|zhi3",
+            "看|kan4",
+            "证据|zheng4 ju4",
+            "不|bu4",
+            "看|kan4",
+            "你|ni3",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "好|hao3",
+            "人|ren2"
+          ],
+          "spoken": "lv4 shi1/shuo1 , jiao1 jing3/he2/bao2 xian3/gong1 si1/zhi3/kan4/zheng4 ju4 , bu2/kan4/ni3/shi4/bu5/shi4/hao3/ren2 .",
+          "de": "Der Anwalt sagt, Polizei und Versicherung schauen nur auf Beweise, nicht darauf, ob man ein guter Mensch ist.",
+          "lit": "Der Anwalt sagt, Verkehrspolizei und Versicherungsfirma schauen nur Beweise an, nicht ob du ein guter Mensch bist."
+        },
+        {
+          "id": "h5-pc12-13",
+          "who": "xinyi",
+          "zh": "所以那个路口的视频特别重要。",
+          "words": [
+            "所以|suo3 yi3",
+            "那个|na4 ge5",
+            "路口|lu4 kou3",
+            "的|de5",
+            "视频|shi4 pin2",
+            "特别|te4 bie2",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "suo2 yi3/na4 ge5/lu4 kou3/de5/shi4 pin2/te4 bie2/zhong4 yao4 .",
+          "de": "Darum war das Video von der Kreuzung so wichtig.",
+          "lit": "Deshalb ist das Video jener Kreuzung besonders wichtig."
+        },
+        {
+          "id": "h5-pc12-14",
+          "who": "haoran",
+          "zh": "是啊。凭这个视频，交警马上就知道是谁违反了交通规则。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "凭|ping2",
+            "这个|zhe4 ge5",
+            "视频|shi4 pin2",
+            "交警|jiao1 jing3",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "是|shi4",
+            "谁|shei2",
+            "违反|wei2 fan3",
+            "了|le5",
+            "交通|jiao1 tong1",
+            "规则|gui1 ze2"
+          ],
+          "spoken": "shi4/a5 . ping2/zhe4 ge5/shi4 pin2 , jiao1 jing2/ma3 shang4/jiu4/zhi1 dao4/shi4/shei2/wei2 fan3/le5/jiao1 tong1/gui1 ze2 .",
+          "de": "Genau. Anhand des Videos wusste die Polizei sofort, wer gegen die Verkehrsregeln verstoßen hatte.",
+          "lit": "Ja. Gestützt auf dieses Video wusste die Verkehrspolizei sofort, wer die Verkehrsregeln verletzt hatte."
+        },
+        {
+          "id": "h5-pc12-15",
+          "who": "xinyi",
+          "zh": "假如没有视频呢？",
+          "words": [
+            "假如|jia3 ru2",
+            "没有|mei2 you3",
+            "视频|shi4 pin2",
+            "呢|ne5"
+          ],
+          "spoken": "jia3 ru2/mei2 you3/shi4 pin2/ne5 ?",
+          "de": "Und wenn es kein Video gegeben hätte?",
+          "lit": "Angenommen, es gäbe kein Video?"
+        },
+        {
+          "id": "h5-pc12-16",
+          "who": "haoran",
+          "zh": "那就麻烦了。只有我爸爸和那个车主两个人的说法，而且两个人说的不符。",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "麻烦|ma2 fan5",
+            "了|le5",
+            "只有|zhi3 you3",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "和|he2",
+            "那个|na4 ge5",
+            "车主|che1 zhu3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "的|de5",
+            "说法|shuo1 fa3",
+            "而且|er2 qie3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "说|shuo1",
+            "的|de5",
+            "不符|bu4 fu2"
+          ],
+          "spoken": "na4/jiu4/ma2 fan5/le5 . zhi2 you2/wo3/ba4 ba5/he2/na4 ge5/che1 zhu2/liang3/ge5/ren2/de5/shuo1 fa3 , er2 qie2/liang3/ge5/ren2/shuo1/de5/bu4 fu2 .",
+          "de": "Dann wäre es schwierig gewesen. Es gäbe nur die Aussagen von meinem Vater und dem anderen, und die stimmen nicht überein.",
+          "lit": "Dann wäre es mühsam. Es gibt nur die Darstellungen von meinem Vater und jenem Besitzer, zwei Menschen, und was die zwei sagen, stimmt nicht überein."
+        },
+        {
+          "id": "h5-pc12-17",
+          "who": "xinyi",
+          "zh": "我想起来了，好像还有一位行人看见了。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "起来|qi3 lai2",
+            "了|le5",
+            "好像|hao3 xiang4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "行人|xing2 ren2",
+            "看见|kan4 jian4",
+            "了|le5"
+          ],
+          "spoken": "wo2/xiang2/qi3 lai5/le5 , hao3 xiang4/hai2/you3/yi2/wei4/xing2 ren2/kan4 jian4/le5 .",
+          "de": "Jetzt fällt es mir ein, es hat doch noch eine Fußgängerin alles gesehen.",
+          "lit": "Mir ist es eingefallen, anscheinend hat noch eine Fußgängerin es gesehen."
+        },
+        {
+          "id": "h5-pc12-18",
+          "who": "haoran",
+          "zh": "对，那位阿姨那天正好在过马路。她说的跟视频一样。",
+          "words": [
+            "对|dui4",
+            "那|na4",
+            "位|wei4",
+            "阿姨|a1 yi2",
+            "那|na4",
+            "天|tian1",
+            "正好|zheng4 hao3",
+            "在|zai4",
+            "过|guo4",
+            "马路|ma3 lu4",
+            "她|ta1",
+            "说|shuo1",
+            "的|de5",
+            "跟|gen1",
+            "视频|shi4 pin2",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "dui4 , na4/wei4/a1 yi2/na4/tian1/zheng4 hao3/zai4/guo4/ma3 lu4 . ta1/shuo1/de5/gen1/shi4 pin2/yi2 yang4 .",
+          "de": "Ja, die Frau ging an dem Tag gerade über die Straße. Ihre Aussage stimmt mit dem Video überein.",
+          "lit": "Ja, jene Tante war an dem Tag gerade dabei, die Straße zu überqueren. Was sie sagt, ist wie das Video."
+        },
+        {
+          "id": "h5-pc12-19",
+          "who": "xinyi",
+          "zh": "律师还说了什么？",
+          "words": [
+            "律师|lv4 shi1",
+            "还|hai2",
+            "说|shuo1",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "lv4 shi1/hai2/shuo1/le5/shen2 me5 ?",
+          "de": "Was hat der Anwalt noch gesagt?",
+          "lit": "Was hat der Anwalt noch gesagt?"
+        },
+        {
+          "id": "h5-pc12-20",
+          "who": "haoran",
+          "zh": "他说，开车的人有义务遵守规则，受了伤的人也有权利要求对方赔钱。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "开车|kai1 che1",
+            "的|de5",
+            "人|ren2",
+            "有|you3",
+            "义务|yi4 wu4",
+            "遵守|zun1 shou3",
+            "规则|gui1 ze2",
+            "受|shou4",
+            "了|le5",
+            "伤|shang1",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "有|you3",
+            "权利|quan2 li4",
+            "要求|yao1 qiu2",
+            "对方|dui4 fang1",
+            "赔|pei2",
+            "钱|qian2"
+          ],
+          "spoken": "ta1/shuo1 , kai1 che1/de5/ren2/you3/yi4 wu4/zun1 shou3/gui1 ze2 , shou4/le5/shang1/de5/ren2/ye2/you3/quan2 li4/yao1 qiu2/dui4 fang1/pei2/qian2 .",
+          "de": "Er sagte, wer fährt, ist verpflichtet, sich an die Regeln zu halten, und wer verletzt wird, hat das Recht, Schadenersatz zu verlangen.",
+          "lit": "Er sagte, Menschen, die Auto fahren, haben die Pflicht, die Regeln zu befolgen, und Menschen, die verletzt worden sind, haben auch das Recht, von der Gegenseite zu verlangen, Geld zu entschädigen."
+        },
+        {
+          "id": "h5-pc12-21",
+          "who": "xinyi",
+          "zh": "那保险公司呢？",
+          "words": [
+            "那|na4",
+            "保险|bao3 xian3",
+            "公司|gong1 si1",
+            "呢|ne5"
+          ],
+          "spoken": "na4/bao2 xian3/gong1 si1/ne5 ?",
+          "de": "Und die Versicherung?",
+          "lit": "Und die Versicherungsfirma?"
+        },
+        {
+          "id": "h5-pc12-22",
+          "who": "haoran",
+          "zh": "一开始他们不想赔，理由就是两个人说的不一样。现在交警的结果出来了，费用都由对方的保险承担。",
+          "words": [
+            "一|yi1",
+            "开始|kai1 shi3",
+            "他们|ta1 men5",
+            "不|bu4",
+            "想|xiang3",
+            "赔|pei2",
+            "理由|li3 you2",
+            "就是|jiu4 shi4",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "说|shuo1",
+            "的|de5",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "现在|xian4 zai4",
+            "交警|jiao1 jing3",
+            "的|de5",
+            "结果|jie2 guo3",
+            "出来|chu1 lai2",
+            "了|le5",
+            "费用|fei4 yong5",
+            "都|dou1",
+            "由|you2",
+            "对方|dui4 fang1",
+            "的|de5",
+            "保险|bao3 xian3",
+            "承担|cheng2 dan1"
+          ],
+          "spoken": "yi4/kai1 shi3/ta1 men5/bu4/xiang3/pei2 , li3 you2/jiu4 shi4/liang3/ge5/ren2/shuo1/de5/bu4/yi2 yang4 . xian4 zai4/jiao1 jing3/de5/jie2 guo3/chu1 lai5/le5 , fei4 yong5/dou1/you2/dui4 fang1/de5/bao2 xian3/cheng2 dan1 .",
+          "de": "Anfangs wollte sie nicht zahlen, eben weil die zwei Verschiedenes sagten. Jetzt liegt das Ergebnis der Polizei vor, und die Versicherung der anderen Seite übernimmt alle Kosten.",
+          "lit": "Am Anfang wollten sie nicht entschädigen, der Grund war eben, dass die zwei Menschen Verschiedenes sagten. Jetzt ist das Ergebnis der Verkehrspolizei herausgekommen, die Kosten werden alle von der Versicherung der Gegenseite getragen."
+        },
+        {
+          "id": "h5-pc12-23",
+          "who": "xinyi",
+          "zh": "浩然，你从这件事里学到了什么？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "从|cong2",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "里|li3",
+            "学|xue2",
+            "到|dao4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao4 ran2 , ni3/cong2/zhe4/jian4/shi4/li3/xue2/dao4/le5/shen2 me5 ?",
+          "de": "Haoran, was hast du aus dieser Sache gelernt?",
+          "lit": "Haoran, was hast du aus dieser Sache gelernt?"
+        },
+        {
+          "id": "h5-pc12-24",
+          "who": "haoran",
+          "zh": "第一，出了事故，一定要先保护好现场，再报警、拍照。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "出|chu1",
+            "了|le5",
+            "事故|shi4 gu4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "先|xian1",
+            "保护|bao3 hu4",
+            "好|hao3",
+            "现场|xian4 chang3",
+            "再|zai4",
+            "报警|bao4 jing3",
+            "拍照|pai1 zhao4"
+          ],
+          "spoken": "di4/yi1 , chu1/le5/shi4 gu4 , yi2 ding4/yao4/xian1/bao3 hu4/hao3/xian4 chang3 , zai4/bao4 jing3 , pai1 zhao4 .",
+          "de": "Erstens: Nach einem Unfall muss man zuerst alles am Unfallort lassen, wie es ist, dann die Polizei rufen und Fotos machen.",
+          "lit": "Erstens, ist ein Unfall passiert, muss man unbedingt zuerst den Ort des Geschehens gut schützen, dann die Polizei rufen und fotografieren."
+        },
+        {
+          "id": "h5-pc12-25",
+          "who": "haoran",
+          "zh": "第二，买保险的时候，要看清楚上面的每一条。第三……",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "买|mai3",
+            "保险|bao3 xian3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "要|yao4",
+            "看|kan4",
+            "清楚|qing1 chu5",
+            "上面|shang4 mian4",
+            "的|de5",
+            "每|mei3",
+            "一|yi1",
+            "条|tiao2",
+            "第|di4",
+            "三|san1"
+          ],
+          "spoken": "di4/er4 , mai2/bao2 xian3/de5/shi2 hou5 , yao4/kan4/qing1 chu5/shang4 mian5/de5/mei3/yi4/tiao2 . di4/san1",
+          "de": "Zweitens: Beim Abschluss einer Versicherung jeden Punkt genau lesen. Drittens …",
+          "lit": "Zweitens, wenn man eine Versicherung kauft, muss man jeden Punkt darauf klar sehen. Drittens …"
+        },
+        {
+          "id": "h5-pc12-26",
+          "who": "xinyi",
+          "zh": "第三是什么？",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "di4/san1/shi4/shen2 me5 ?",
+          "de": "Was ist drittens?",
+          "lit": "Was ist das Dritte?"
+        },
+        {
+          "id": "h5-pc12-27",
+          "who": "haoran",
+          "zh": "第三，开车的时候别着急。那个车主为了一个会开得那么快，结果那天的会他也没去。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "开车|kai1 che1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "那个|na4 ge5",
+            "车主|che1 zhu3",
+            "为了|wei4 le5",
+            "一|yi1",
+            "个|ge4",
+            "会|hui4",
+            "开|kai1",
+            "得|de5",
+            "那么|na4 me5",
+            "快|kuai4",
+            "结果|jie2 guo3",
+            "那|na4",
+            "天|tian1",
+            "的|de5",
+            "会|hui4",
+            "他|ta1",
+            "也|ye3",
+            "没|mei2",
+            "去|qu4"
+          ],
+          "spoken": "di4/san1 , kai1 che1/de5/shi2 hou5/bie2/zhao2 ji2 . na4 ge5/che1 zhu3/wei4 le5/yi2/ge5/hui4/kai1/de5/na4 me5/kuai4 , jie2 guo3/na4/tian1/de5/hui4/ta1/ye3/mei2/qu4 .",
+          "de": "Drittens: Beim Fahren nicht hetzen. Der andere Fahrer ist wegen einer Besprechung so gerast, und am Ende ist er an dem Tag gar nicht hingekommen.",
+          "lit": "Drittens, beim Autofahren nicht ungeduldig sein. Jener Besitzer ist für eine Sitzung so schnell gefahren, und am Ende ist er zur Sitzung jenes Tages auch nicht gegangen."
+        },
+        {
+          "id": "h5-pc12-28",
+          "who": "xinyi",
+          "zh": "说得对。朋友们，开车的时候慢一点儿，安全最重要。下次见！",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "朋友|peng2 you5",
+            "们|men5",
+            "开车|kai1 che1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "安全|an1 quan2",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "shuo1/de5/dui4 . peng2 you5/men5 , kai1 che1/de5/shi2 hou5/man4/yi4 dian3 r5 , an1 quan2/zui4/zhong4 yao4 . xia4/ci4/jian4 !",
+          "de": "Richtig. Liebe Freunde, fahrt langsam, Sicherheit geht vor. Bis zum nächsten Mal!",
+          "lit": "Richtig gesagt. Freunde, beim Autofahren etwas langsamer, Sicherheit ist am wichtigsten. Bis zum nächsten Mal!"
+        },
+        {
+          "id": "h5-pc12-29",
+          "who": "haoran",
+          "zh": "下次见！希望我爸爸早一点儿站起来，回到他的出租车上！",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "见|jian4",
+            "希望|xi1 wang4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "回|hui2",
+            "到|dao4",
+            "他|ta1",
+            "的|de5",
+            "出租车|chu1 zu1 che1",
+            "上|shang4"
+          ],
+          "spoken": "xia4/ci4/jian4 ! xi1 wang4/wo3/ba4 ba5/zao3/yi4 dian3 r5/zhan4/qi3 lai5 , hui2/dao4/ta1/de5/chu1 zu1 che1/shang5 !",
+          "de": "Bis zum nächsten Mal! Ich hoffe, mein Vater steht bald wieder auf den Beinen und sitzt wieder in seinem Taxi!",
+          "lit": "Bis zum nächsten Mal! Ich hoffe, mein Vater steht etwas früher auf und kehrt in sein Taxi zurück!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum klingt Xinyis Stimme nicht gut?",
+          "options": [
+            "Sie hatte gerade Grippe.",
+            "Sie hat zu viel gesungen.",
+            "Sie ist müde vom Laufen."
+          ],
+          "answer": 0,
+          "at": "h5-pc12-01"
+        },
+        {
+          "q": "Wie geht es Haorans Vater jetzt?",
+          "options": [
+            "Er erholt sich gut und ist wieder zu Hause.",
+            "Er liegt noch auf der Intensivstation.",
+            "Er fährt schon wieder Taxi."
+          ],
+          "answer": 0,
+          "at": "h5-pc12-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc12-07",
+          "gap": 14,
+          "wrong": [
+            "执行|zhi2 xing2",
+            "阻止|zu3 zhi3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc12-10",
+          "at": "h5-pc12-12",
+          "q": {
+            "id": "h5-pc12-q1",
+            "zh": "律师认为，交警和保险公司看什么？",
+            "words": [
+              "律师|lv4 shi1",
+              "认为|ren4 wei2",
+              "交警|jiao1 jing3",
+              "和|he2",
+              "保险|bao3 xian3",
+              "公司|gong1 si1",
+              "看|kan4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "lv4 shi1/ren4 wei2 , jiao1 jing3/he2/bao2 xian3/gong1 si1/kan4/shen2 me5 ?",
+            "de": "Worauf schauen laut Anwalt Polizei und Versicherung?"
+          },
+          "options": [
+            {
+              "id": "h5-pc12-q1a",
+              "zh": "只看证据。",
+              "words": [
+                "只|zhi3",
+                "看|kan4",
+                "证据|zheng4 ju4"
+              ],
+              "spoken": "zhi3/kan4/zheng4 ju4 .",
+              "de": "Nur auf Beweise."
+            },
+            {
+              "id": "h5-pc12-q1b",
+              "zh": "看谁是好人。",
+              "words": [
+                "看|kan4",
+                "谁|shei2",
+                "是|shi4",
+                "好|hao3",
+                "人|ren2"
+              ],
+              "spoken": "kan4/shei2/shi4/hao3/ren2 .",
+              "de": "Darauf, wer ein guter Mensch ist."
+            },
+            {
+              "id": "h5-pc12-q1c",
+              "zh": "看谁开车的时间长。",
+              "words": [
+                "看|kan4",
+                "谁|shei2",
+                "开车|kai1 che1",
+                "的|de5",
+                "时间|shi2 jian1",
+                "长|chang2"
+              ],
+              "spoken": "kan4/shei2/kai1 che1/de5/shi2 jian1/chang2 .",
+              "de": "Darauf, wer länger Auto fährt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was wäre ohne Video schwierig gewesen?",
+          "options": [
+            "Es gäbe nur zwei Aussagen, die nicht übereinstimmen.",
+            "Die Versicherung hätte sofort gezahlt.",
+            "Die Fußgängerin hätte nichts gesagt."
+          ],
+          "answer": 0,
+          "at": "h5-pc12-16",
+          "from": "h5-pc12-15"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc12-18",
+          "q": {
+            "id": "h5-pc12-q2",
+            "zh": "那位行人说的怎么样？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "行人|xing2 ren2",
+              "说|shuo1",
+              "的|de5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "na4/wei4/xing2 ren2/shuo1/de5/zen3 me5 yang4 ?",
+            "de": "Wie war die Aussage der Fußgängerin?"
+          },
+          "options": [
+            {
+              "id": "h5-pc12-q2a",
+              "zh": "跟视频一样。",
+              "words": [
+                "跟|gen1",
+                "视频|shi4 pin2",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "gen1/shi4 pin2/yi2 yang4 .",
+              "de": "Sie stimmte mit dem Video überein."
+            },
+            {
+              "id": "h5-pc12-q2b",
+              "zh": "跟车主说的一样。",
+              "words": [
+                "跟|gen1",
+                "车主|che1 zhu3",
+                "说|shuo1",
+                "的|de5",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "gen1/che1 zhu3/shuo1/de5/yi2 yang4 .",
+              "de": "Sie stimmte mit dem überein, was der Halter sagte."
+            },
+            {
+              "id": "h5-pc12-q2c",
+              "zh": "她什么都没看见。",
+              "words": [
+                "她|ta1",
+                "什么|shen2 me5",
+                "都|dou1",
+                "没|mei2",
+                "看见|kan4 jian4"
+              ],
+              "spoken": "ta1/shen2 me5/dou1/mei2/kan4 jian4 .",
+              "de": "Sie hatte nichts gesehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welches Recht hat ein Verletzter laut Anwalt?",
+          "options": [
+            "Er darf Schadenersatz verlangen.",
+            "Er darf schneller fahren.",
+            "Er muss keine Versicherung haben."
+          ],
+          "answer": 0,
+          "at": "h5-pc12-20"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc12-06",
+            "h5-pc12-14",
+            "h5-pc12-22",
+            "h5-pc12-27"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-pc12-24"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc12-23",
+          "at": "h5-pc12-27",
+          "q": {
+            "id": "h5-pc12-q3",
+            "zh": "浩然学到的第三点是什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "学|xue2",
+              "到|dao4",
+              "的|de5",
+              "第|di4",
+              "三|san1",
+              "点|dian3",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/xue2/dao4/de5/di4/san1/dian3/shi4/shen2 me5 ?",
+            "de": "Was ist Haorans dritte Lehre?"
+          },
+          "options": [
+            {
+              "id": "h5-pc12-q3a",
+              "zh": "开车的时候别着急。",
+              "words": [
+                "开车|kai1 che1",
+                "的|de5",
+                "时候|shi2 hou5",
+                "别|bie2",
+                "着急|zhao2 ji2"
+              ],
+              "spoken": "kai1 che1/de5/shi2 hou5/bie2/zhao2 ji2 .",
+              "de": "Beim Fahren nicht hetzen."
+            },
+            {
+              "id": "h5-pc12-q3b",
+              "zh": "买保险的时候要看清楚。",
+              "words": [
+                "买|mai3",
+                "保险|bao3 xian3",
+                "的|de5",
+                "时候|shi2 hou5",
+                "要|yao4",
+                "看|kan4",
+                "清楚|qing1 chu5"
+              ],
+              "spoken": "mai2/bao2 xian3/de5/shi2 hou5/yao4/kan4/qing1 chu5 .",
+              "de": "Beim Versichern genau lesen."
+            },
+            {
+              "id": "h5-pc12-q3c",
+              "zh": "出了事故要先拍照。",
+              "words": [
+                "出|chu1",
+                "了|le5",
+                "事故|shi4 gu4",
+                "要|yao4",
+                "先|xian1",
+                "拍照|pai1 zhao4"
+              ],
+              "spoken": "chu1/le5/shi4 gu4/yao4/xian1/pai1 zhao4 .",
+              "de": "Nach einem Unfall zuerst fotografieren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "规则|gui1 ze2",
+            "义务|yi4 wu4",
+            "权利|quan2 li4",
+            "证据|zheng4 ju4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

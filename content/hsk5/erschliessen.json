@@ -543,6 +543,41 @@
         "情况|qing2 kuang4",
         "感情|gan3 qing2"
       ]
+    },
+    "车主|che1 zhu3": {
+      "wrong": [
+        "主人|zhu3 ren2",
+        "车站|che1 zhan4",
+        "主要|zhu3 yao4"
+      ]
+    },
+    "超速|chao1 su4": {
+      "wrong": [
+        "超市|chao1 shi4",
+        "速度|su4 du4",
+        "快速|kuai4 su4"
+      ]
+    },
+    "合法|he2 fa3": {
+      "wrong": [
+        "合适|he2 shi4",
+        "方法|fang1 fa3",
+        "法律|fa3 lv4"
+      ]
+    },
+    "无效|wu2 xiao4": {
+      "wrong": [
+        "有效|you3 xiao4",
+        "无聊|wu2 liao2",
+        "效果|xiao4 guo3"
+      ]
+    },
+    "法院|fa3 yuan4": {
+      "wrong": [
+        "医院|yi1 yuan4",
+        "院子|yuan4 zi5",
+        "法律|fa3 lv4"
+      ]
     }
   }
 }
