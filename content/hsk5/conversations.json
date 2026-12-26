@@ -3210,6 +3210,921 @@
       }
     },
     {
+      "id": "h5-cv04",
+      "title": "Welches Tier bist du?",
+      "scene": "Nach dem Neujahrsessen fragt Haorans Oma Lena nach ihrem Tierkreiszeichen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "laolao": {
+          "name": "姥姥",
+          "de": "Haorans Oma",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv04-01",
+          "who": "laolao",
+          "zh": "丽娜，你是哪年出生的？你属什么？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "是|shi4",
+            "哪|na3",
+            "年|nian2",
+            "出生|chu1 sheng1",
+            "的|de5",
+            "你|ni3",
+            "属|shu3",
+            "什么|shen2 me5"
+          ],
+          "spoken": "li4 na4 , ni3/shi4/na3/nian2/chu1 sheng1/de5 ? ni2/shu3/shen2 me5 ?",
+          "de": "Lena, in welchem Jahr bist du geboren? Welches Tierzeichen hast du?",
+          "lit": "Lena, in welchem Jahr bist du geboren? Wozu gehörst du?"
+        },
+        {
+          "id": "h5-cv04-02",
+          "who": "lena",
+          "zh": "我是春天出生的，今年二十四岁，我属马。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "春天|chun1 tian1",
+            "出生|chu1 sheng1",
+            "的|de5",
+            "今年|jin1 nian2",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "岁|sui4",
+            "我|wo3",
+            "属|shu3",
+            "马|ma3"
+          ],
+          "spoken": "wo3/shi4/chun1 tian1/chu1 sheng1/de5 , jin1 nian2/er4/shi2/si4/sui4 , wo2/shu2/ma3 .",
+          "de": "Ich bin im Frühling geboren und jetzt vierundzwanzig, ich bin ein Pferd.",
+          "lit": "Ich bin im Frühling geboren, dieses Jahr bin ich vierundzwanzig Jahre alt, ich gehöre zum Pferd.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我属龙，我是龙年出生的。",
+                "words": [
+                  "我|wo3",
+                  "属|shu3",
+                  "龙|long2",
+                  "我|wo3",
+                  "是|shi4",
+                  "龙|long2",
+                  "年|nian2",
+                  "出生|chu1 sheng1",
+                  "的|de5"
+                ],
+                "spoken": "wo2/shu3/long2 , wo3/shi4/long2/nian2/chu1 sheng1/de5 .",
+                "de": "Ich bin ein Drache, ich bin im Drachenjahr geboren.",
+                "why": "Im Drachenjahr bist du nach Peking gekommen, geboren bist du im Pferdejahr."
+              },
+              {
+                "zh": "我属猪，因为我最喜欢吃饺子。",
+                "words": [
+                  "我|wo3",
+                  "属|shu3",
+                  "猪|zhu1",
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "最|zui4",
+                  "喜欢|xi3 huan5",
+                  "吃|chi1",
+                  "饺子|jiao3 zi5"
+                ],
+                "spoken": "wo2/shu3/zhu1 , yin1 wei4/wo3/zui4/xi3 huan5/chi1/jiao3 zi5 .",
+                "de": "Ich bin ein Schwein, weil ich am liebsten Jiaozi esse.",
+                "why": "Das Tierzeichen hängt vom Geburtsjahr ab, und du bist im Pferdejahr geboren."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv04-03",
+          "who": "laolao",
+          "zh": "属马好啊！属马的人喜欢跑，所以你从德国跑到中国来了。",
+          "words": [
+            "属|shu3",
+            "马|ma3",
+            "好|hao3",
+            "啊|a5",
+            "属|shu3",
+            "马|ma3",
+            "的|de5",
+            "人|ren2",
+            "喜欢|xi3 huan5",
+            "跑|pao3",
+            "所以|suo3 yi3",
+            "你|ni3",
+            "从|cong2",
+            "德国|de2 guo2",
+            "跑|pao3",
+            "到|dao4",
+            "中国|zhong1 guo2",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "shu2/ma2/hao3/a5 ! shu2/ma3/de5/ren2/xi3 huan5/pao3 , suo2 yi2/ni3/cong2/de2 guo2/pao3/dao4/zhong1 guo2/lai2/le5 .",
+          "de": "Pferd ist gut! Pferde laufen gern, darum bist du von Deutschland bis nach China gelaufen.",
+          "lit": "Zum Pferd gehören ist gut! Menschen, die zum Pferd gehören, laufen gern, deshalb bist du von Deutschland nach China gelaufen."
+        },
+        {
+          "id": "h5-cv04-04",
+          "who": "lena",
+          "zh": "去年是马年，可是我在汉堡，没在中国过年。",
+          "words": [
+            "去年|qu4 nian2",
+            "是|shi4",
+            "马|ma3",
+            "年|nian2",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "没|mei2",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "过年|guo4 nian2"
+          ],
+          "spoken": "qu4 nian2/shi4/ma3/nian2 , ke3 shi4/wo3/zai4/han4 bao3 , mei2/zai4/zhong1 guo2/guo4 nian2 .",
+          "de": "Letztes Jahr war Pferdejahr, aber da war ich in Hamburg und habe nicht in China gefeiert.",
+          "lit": "Letztes Jahr war Pferdejahr, aber ich war in Hamburg und habe nicht in China Neujahr gefeiert.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "去年是羊年，我在北京过年。",
+                "words": [
+                  "去年|qu4 nian2",
+                  "是|shi4",
+                  "羊|yang2",
+                  "年|nian2",
+                  "我|wo3",
+                  "在|zai4",
+                  "北京|bei3 jing1",
+                  "过年|guo4 nian2"
+                ],
+                "spoken": "qu4 nian2/shi4/yang2/nian2 , wo3/zai4/bei3 jing1/guo4 nian2 .",
+                "de": "Letztes Jahr war Schafsjahr, da habe ich in Peking gefeiert.",
+                "why": "Das Schafsjahr beginnt erst morgen, letztes Jahr war Pferdejahr."
+              },
+              {
+                "zh": "马年的时候，我还没来过中国。",
+                "words": [
+                  "马|ma3",
+                  "年|nian2",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "我|wo3",
+                  "还|hai2",
+                  "没|mei2",
+                  "来|lai2",
+                  "过|guo5",
+                  "中国|zhong1 guo2"
+                ],
+                "spoken": "ma3/nian2/de5/shi2 hou5 , wo3/hai2/mei2/lai2/guo5/zhong1 guo2 .",
+                "de": "Im Pferdejahr war ich noch nie in China gewesen.",
+                "why": "Du bist im Drachenjahr nach Peking gekommen, vor dem Pferdejahr."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv04-05",
+          "who": "laolao",
+          "zh": "今年你来了，就是一家人了。浩然，你知道你属什么吗？",
+          "words": [
+            "今年|jin1 nian2",
+            "你|ni3",
+            "来|lai2",
+            "了|le5",
+            "就是|jiu4 shi4",
+            "一|yi1",
+            "家人|jia1 ren2",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "属|shu3",
+            "什么|shen2 me5",
+            "吗|ma5"
+          ],
+          "spoken": "jin1 nian2/ni3/lai2/le5 , jiu4 shi4/yi4/jia1 ren2/le5 . hao4 ran2 , ni3/zhi1 dao4/ni2/shu3/shen2 me5/ma5 ?",
+          "de": "Dieses Jahr bist du da, jetzt gehörst du zur Familie. Haoran, weißt du, welches Tierzeichen du hast?",
+          "lit": "Dieses Jahr bist du gekommen, dann bist du eine Familie. Haoran, weißt du, wozu du gehörst?"
+        },
+        {
+          "id": "h5-cv04-06",
+          "who": "haoran",
+          "zh": "我应该属猪，因为我最爱吃。",
+          "words": [
+            "我|wo3",
+            "应该|ying1 gai1",
+            "属|shu3",
+            "猪|zhu1",
+            "因为|yin1 wei4",
+            "我|wo3",
+            "最|zui4",
+            "爱|ai4",
+            "吃|chi1"
+          ],
+          "spoken": "wo3/ying1 gai1/shu3/zhu1 , yin1 wei4/wo3/zui4/ai4/chi1 .",
+          "de": "Eigentlich müsste ich ein Schwein sein, weil ich am liebsten esse.",
+          "lit": "Ich sollte zum Schwein gehören, weil ich am liebsten esse."
+        },
+        {
+          "id": "h5-cv04-07",
+          "who": "laolao",
+          "zh": "什么猪不猪的！你不是猪，你是猴子。",
+          "words": [
+            "什么|shen2 me5",
+            "猪|zhu1",
+            "不|bu4",
+            "猪|zhu1",
+            "的|de5",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "猪|zhu1",
+            "你|ni3",
+            "是|shi4",
+            "猴子|hou2 zi5"
+          ],
+          "spoken": "shen2 me5/zhu1/bu5/zhu1/de5 ! ni3/bu2/shi4/zhu1 , ni3/shi4/hou2 zi5 .",
+          "de": "Ach was, Schwein! Du bist kein Schwein, du bist ein Affe.",
+          "lit": "Was Schwein oder nicht Schwein! Du bist kein Schwein, du bist ein Affe."
+        },
+        {
+          "id": "h5-cv04-08",
+          "who": "lena",
+          "zh": "猴子？为什么是猴子？",
+          "words": [
+            "猴子|hou2 zi5",
+            "为什么|wei4 shen2 me5",
+            "是|shi4",
+            "猴子|hou2 zi5"
+          ],
+          "spoken": "hou2 zi5 ? wei4 shen2 me5/shi4/hou2 zi5 ?",
+          "de": "Ein Affe? Warum denn ein Affe?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "猴子？那浩然跟我一样，也属马吗？",
+                "words": [
+                  "猴子|hou2 zi5",
+                  "那|na4",
+                  "浩然|hao4 ran2",
+                  "跟|gen1",
+                  "我|wo3",
+                  "一样|yi2 yang4",
+                  "也|ye3",
+                  "属|shu3",
+                  "马|ma3",
+                  "吗|ma5"
+                ],
+                "spoken": "hou2 zi5 ? na4/hao4 ran2/gen1/wo3/yi2 yang4 , ye2/shu2/ma3/ma5 ?",
+                "de": "Ein Affe? Ist Haoran dann auch ein Pferd wie ich?",
+                "why": "Die Oma spricht nicht von Haorans Geburtsjahr, sondern davon, wie er ist."
+              },
+              {
+                "zh": "猴子？我不喜欢猴子，我怕猴子。",
+                "words": [
+                  "猴子|hou2 zi5",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "猴子|hou2 zi5",
+                  "我|wo3",
+                  "怕|pa4",
+                  "猴子|hou2 zi5"
+                ],
+                "spoken": "hou2 zi5 ? wo3/bu4/xi3 huan5/hou2 zi5 , wo3/pa4/hou2 zi5 .",
+                "de": "Ein Affe? Ich mag keine Affen, ich habe Angst vor Affen.",
+                "why": "Vor Affen hast du keine Angst, nur vor Schlangen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv04-09",
+          "who": "laolao",
+          "zh": "他从小就调皮，像猴子似的，一分钟也不安静。",
+          "words": [
+            "他|ta1",
+            "从小|cong2 xiao3",
+            "就|jiu4",
+            "调皮|tiao2 pi2",
+            "像|xiang4",
+            "猴子|hou2 zi5",
+            "似的|shi4 de5",
+            "一|yi1",
+            "分钟|fen1 zhong1",
+            "也|ye3",
+            "不|bu4",
+            "安静|an1 jing4"
+          ],
+          "spoken": "ta1/cong2 xiao3/jiu4/tiao2 pi2 , xiang4/hou2 zi5/shi4 de5 , yi4/fen1 zhong1/ye3/bu4/an1 jing4 .",
+          "de": "Er war schon als kleiner Junge frech, wie ein Affe, keine Minute war er ruhig.",
+          "lit": "Er ist von klein auf frech, wie ein Affe, nicht einmal eine Minute ist er still."
+        },
+        {
+          "id": "h5-cv04-10",
+          "who": "laolao",
+          "zh": "五岁那年，他爬到院子里的树上，站在上面不敢动。",
+          "words": [
+            "五|wu3",
+            "岁|sui4",
+            "那|na4",
+            "年|nian2",
+            "他|ta1",
+            "爬|pa2",
+            "到|dao4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "的|de5",
+            "树|shu4",
+            "上|shang4",
+            "站|zhan4",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "不|bu4",
+            "敢|gan3",
+            "动|dong4"
+          ],
+          "spoken": "wu3/sui4/na4/nian2 , ta1/pa2/dao4/yuan4 zi5/li3/de5/shu4/shang4 , zhan4/zai4/shang4 mian5/bu4/gan3/dong4 .",
+          "de": "Mit fünf ist er auf den Baum im Hof geklettert und stand dann oben und traute sich nicht, sich zu rühren.",
+          "lit": "In jenem Jahr, als er fünf war, ist er auf den Baum im Hof geklettert, er stand oben und wagte nicht, sich zu bewegen."
+        },
+        {
+          "id": "h5-cv04-11",
+          "who": "haoran",
+          "zh": "姥姥，这件事您每年都讲一次。",
+          "words": [
+            "姥姥|lao3 lao5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "您|nin2",
+            "每|mei3",
+            "年|nian2",
+            "都|dou1",
+            "讲|jiang3",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "lao3 lao5 , zhe4/jian4/shi4/nin2/mei3/nian2/dou1/jiang3/yi2/ci4 .",
+          "de": "Oma, diese Geschichte erzählst du jedes Jahr.",
+          "lit": "Oma, diese Sache erzählen Sie jedes Jahr einmal."
+        },
+        {
+          "id": "h5-cv04-12",
+          "who": "lena",
+          "zh": "我还没听过！后来呢？",
+          "words": [
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "听|ting1",
+            "过|guo5",
+            "后来|hou4 lai2",
+            "呢|ne5"
+          ],
+          "spoken": "wo3/hai2/mei2/ting1/guo5 ! hou4 lai2/ne5 ?",
+          "de": "Ich habe sie noch nie gehört! Und dann?",
+          "lit": "Ich habe sie noch nicht gehört! Und später?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我不想听，这件事没有意思。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "听|ting1",
+                  "这|zhe4",
+                  "件|jian4",
+                  "事|shi4",
+                  "没有|mei2 you3",
+                  "意思|yi4 si5"
+                ],
+                "spoken": "wo3/bu4/xiang3/ting1 , zhe4/jian4/shi4/mei2 you3/yi4 si5 .",
+                "de": "Ich will das nicht hören, das ist langweilig.",
+                "why": "Das wäre unhöflich, und du bist neugierig."
+              },
+              {
+                "zh": "后来姥爷也爬到树上去了吗？",
+                "words": [
+                  "后来|hou4 lai2",
+                  "姥爷|lao3 ye5",
+                  "也|ye3",
+                  "爬|pa2",
+                  "到|dao4",
+                  "树|shu4",
+                  "上去|shang4 qu4",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "hou4 lai2/lao3 ye5/ye3/pa2/dao4/shu4/shang4 qu5/le5/ma5 ?",
+                "de": "Ist der Opa dann auch auf den Baum geklettert?",
+                "why": "Davon hat die Oma nichts gesagt, du willst wissen, wie es weiterging."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv04-13",
+          "who": "laolao",
+          "zh": "后来他姥爷站在下面，把他抱了下来。一到下面，他又笑了。",
+          "words": [
+            "后来|hou4 lai2",
+            "他|ta1",
+            "姥爷|lao3 ye5",
+            "站|zhan4",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "把|ba3",
+            "他|ta1",
+            "抱|bao4",
+            "了|le5",
+            "下来|xia4 lai2",
+            "一|yi1",
+            "到|dao4",
+            "下面|xia4 mian4",
+            "他|ta1",
+            "又|you4",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "hou4 lai2/ta1/lao3 ye5/zhan4/zai4/xia4 mian5 , ba3/ta1/bao4/le5/xia4 lai5 . yi2/dao4/xia4 mian5 , ta1/you4/xiao4/le5 .",
+          "de": "Dann hat sein Opa sich unten hingestellt und ihn heruntergehoben. Kaum war er unten, hat er schon wieder gelacht.",
+          "lit": "Später stand sein Opa unten und hat ihn heruntergehoben. Sobald er unten war, hat er wieder gelacht."
+        },
+        {
+          "id": "h5-cv04-14",
+          "who": "haoran",
+          "zh": "那时候我觉得，自己就是一只猴子。",
+          "words": [
+            "那|na4",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "就是|jiu4 shi4",
+            "一|yi1",
+            "只|zhi1",
+            "猴子|hou2 zi5"
+          ],
+          "spoken": "na4/shi2 hou5/wo3/jue2 de5 , zi4 ji3/jiu4 shi4/yi4/zhi1/hou2 zi5 .",
+          "de": "Damals dachte ich, ich sei wirklich ein Affe.",
+          "lit": "Zu der Zeit fand ich, ich selbst bin eben ein Affe."
+        },
+        {
+          "id": "h5-cv04-15",
+          "who": "lena",
+          "zh": "姥姥，那您的生肖是什么？",
+          "words": [
+            "姥姥|lao3 lao5",
+            "那|na4",
+            "您|nin2",
+            "的|de5",
+            "生肖|sheng1 xiao4",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "lao3 lao5 , na4/nin2/de5/sheng1 xiao4/shi4/shen2 me5 ?",
+          "de": "Oma, und welches Tierzeichen haben Sie?",
+          "lit": "Oma, was ist dann Ihr Tierkreiszeichen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "姥姥，您多大了？",
+                "words": [
+                  "姥姥|lao3 lao5",
+                  "您|nin2",
+                  "多|duo1",
+                  "大|da4",
+                  "了|le5"
+                ],
+                "spoken": "lao3 lao5 , nin2/duo1/da4/le5 ?",
+                "de": "Oma, wie alt sind Sie?",
+                "why": "Nach dem Alter einer älteren Frau fragt man nicht so direkt, und es geht um die Tierzeichen."
+              },
+              {
+                "zh": "姥姥，您也是猴子吗？",
+                "words": [
+                  "姥姥|lao3 lao5",
+                  "您|nin2",
+                  "也|ye3",
+                  "是|shi4",
+                  "猴子|hou2 zi5",
+                  "吗|ma5"
+                ],
+                "spoken": "lao3 lao5 , nin2/ye3/shi4/hou2 zi5/ma5 ?",
+                "de": "Oma, sind Sie auch ein Affe?",
+                "why": "Das klänge, als wäre die Oma auch so frech."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv04-16",
+          "who": "laolao",
+          "zh": "我呢，不告诉你。你猜！",
+          "words": [
+            "我|wo3",
+            "呢|ne5",
+            "不|bu4",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "你|ni3",
+            "猜|cai1"
+          ],
+          "spoken": "wo3/ne5 , bu2/gao4 su5/ni3 . ni3/cai1 !",
+          "de": "Ich? Das verrate ich dir nicht. Rate mal!",
+          "lit": "Ich, ich sage es dir nicht. Rate!"
+        },
+        {
+          "id": "h5-cv04-17",
+          "who": "lena",
+          "zh": "我猜您属龙，因为您是家里最厉害的人。",
+          "words": [
+            "我|wo3",
+            "猜|cai1",
+            "您|nin2",
+            "属|shu3",
+            "龙|long2",
+            "因为|yin1 wei4",
+            "您|nin2",
+            "是|shi4",
+            "家|jia1",
+            "里|li3",
+            "最|zui4",
+            "厉害|li4 hai5",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "wo3/cai1/nin2/shu3/long2 , yin1 wei4/nin2/shi4/jia1/li5/zui4/li4 hai5/de5/ren2 .",
+          "de": "Ich tippe auf Drache, weil Sie die Stärkste in der Familie sind.",
+          "lit": "Ich rate, Sie gehören zum Drachen, weil Sie der stärkste Mensch der Familie sind.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我猜您属猪，因为您也最爱吃。",
+                "words": [
+                  "我|wo3",
+                  "猜|cai1",
+                  "您|nin2",
+                  "属|shu3",
+                  "猪|zhu1",
+                  "因为|yin1 wei4",
+                  "您|nin2",
+                  "也|ye3",
+                  "最|zui4",
+                  "爱|ai4",
+                  "吃|chi1"
+                ],
+                "spoken": "wo3/cai1/nin2/shu3/zhu1 , yin1 wei4/nin2/ye3/zui4/ai4/chi1 .",
+                "de": "Ich tippe auf Schwein, weil Sie auch am liebsten essen.",
+                "why": "Eine ältere Frau mit Schwein zu vergleichen ist nicht nett."
+              },
+              {
+                "zh": "我不猜，我对生肖没有兴趣。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "猜|cai1",
+                  "我|wo3",
+                  "对|dui4",
+                  "生肖|sheng1 xiao4",
+                  "没有|mei2 you3",
+                  "兴趣|xing4 qu4"
+                ],
+                "spoken": "wo3/bu4/cai1 , wo3/dui4/sheng1 xiao4/mei2 you3/xing4 qu4 .",
+                "de": "Ich rate nicht, Tierzeichen interessieren mich nicht.",
+                "why": "Das wäre unhöflich, und die Tierzeichen interessieren dich ja."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv04-18",
+          "who": "laolao",
+          "zh": "这孩子真会说话！",
+          "words": [
+            "这|zhe4",
+            "孩子|hai2 zi5",
+            "真|zhen1",
+            "会|hui4",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "zhe4/hai2 zi5/zhen1/hui4/shuo1 hua4 !",
+          "de": "Das Kind weiß, was man sagt!",
+          "lit": "Dieses Kind kann wirklich gut reden!"
+        },
+        {
+          "id": "h5-cv04-19",
+          "who": "haoran",
+          "zh": "姥姥，丽娜猜对了吗？",
+          "words": [
+            "姥姥|lao3 lao5",
+            "丽娜|li4 na4",
+            "猜|cai1",
+            "对|dui4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "lao3 lao5 , li4 na4/cai1/dui4/le5/ma5 ?",
+          "de": "Oma, hat Lena richtig geraten?",
+          "lit": "Oma, hat Lena richtig geraten?"
+        },
+        {
+          "id": "h5-cv04-20",
+          "who": "laolao",
+          "zh": "什么对不对的！来，吃块糖。",
+          "words": [
+            "什么|shen2 me5",
+            "对|dui4",
+            "不|bu4",
+            "对|dui4",
+            "的|de5",
+            "来|lai2",
+            "吃|chi1",
+            "块|kuai4",
+            "糖|tang2"
+          ],
+          "spoken": "shen2 me5/dui4/bu5/dui4/de5 ! lai2 , chi1/kuai4/tang2 .",
+          "de": "Ach was, richtig! Komm, nimm ein Bonbon.",
+          "lit": "Was richtig oder nicht richtig! Komm, iss ein Stück Bonbon."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann ist Lena geboren?",
+          "options": [
+            "im Frühling, im Jahr des Pferdes",
+            "im Winter, im Jahr des Drachen",
+            "im Sommer, im Jahr des Schafs"
+          ],
+          "answer": 0,
+          "at": "h5-cv04-02"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv04-01",
+          "at": "h5-cv04-03",
+          "q": {
+            "id": "h5-cv04-q1",
+            "zh": "姥姥说，丽娜为什么从德国跑到中国来了？",
+            "words": [
+              "姥姥|lao3 lao5",
+              "说|shuo1",
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "从|cong2",
+              "德国|de2 guo2",
+              "跑|pao3",
+              "到|dao4",
+              "中国|zhong1 guo2",
+              "来|lai2",
+              "了|le5"
+            ],
+            "spoken": "lao3 lao5/shuo1 , li4 na4/wei4 shen2 me5/cong2/de2 guo2/pao3/dao4/zhong1 guo2/lai2/le5 ?",
+            "de": "Warum ist Lena nach den Worten der Oma von Deutschland nach China gekommen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv04-q1a",
+              "zh": "因为属马的人喜欢跑。",
+              "words": [
+                "因为|yin1 wei4",
+                "属|shu3",
+                "马|ma3",
+                "的|de5",
+                "人|ren2",
+                "喜欢|xi3 huan5",
+                "跑|pao3"
+              ],
+              "spoken": "yin1 wei4/shu2/ma3/de5/ren2/xi3 huan5/pao3 .",
+              "de": "Weil Pferde gern laufen."
+            },
+            {
+              "id": "h5-cv04-q1b",
+              "zh": "因为她喜欢吃饺子。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "yin1 wei4/ta1/xi3 huan5/chi1/jiao3 zi5 .",
+              "de": "Weil sie gern Jiaozi isst."
+            },
+            {
+              "id": "h5-cv04-q1c",
+              "zh": "因为她属龙。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "属|shu3",
+                "龙|long2"
+              ],
+              "spoken": "yin1 wei4/ta1/shu3/long2 .",
+              "de": "Weil sie ein Drache ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo war Lena letztes Jahr zu Neujahr?",
+          "options": [
+            "in Hamburg",
+            "bei Haorans Familie",
+            "bei Xinyis Familie"
+          ],
+          "answer": 0,
+          "at": "h5-cv04-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv04-09",
+          "gap": 3,
+          "wrong": [
+            "安静|an1 jing4",
+            "聪明|cong1 ming2"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv04-10",
+          "q": {
+            "id": "h5-cv04-q2",
+            "zh": "浩然五岁的时候做了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "五|wu3",
+              "岁|sui4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/wu3/sui4/de5/shi2 hou5/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat Haoran mit fünf Jahren getan?"
+          },
+          "options": [
+            {
+              "id": "h5-cv04-q2a",
+              "zh": "他爬到了院子里的树上。",
+              "words": [
+                "他|ta1",
+                "爬|pa2",
+                "到|dao4",
+                "了|le5",
+                "院子|yuan4 zi5",
+                "里|li3",
+                "的|de5",
+                "树|shu4",
+                "上|shang4"
+              ],
+              "spoken": "ta1/pa2/dao4/le5/yuan4 zi5/li3/de5/shu4/shang4 .",
+              "de": "Er ist auf den Baum im Hof geklettert."
+            },
+            {
+              "id": "h5-cv04-q2b",
+              "zh": "他吃了很多糖。",
+              "words": [
+                "他|ta1",
+                "吃|chi1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "糖|tang2"
+              ],
+              "spoken": "ta1/chi1/le5/hen3/duo1/tang2 .",
+              "de": "Er hat viele Bonbons gegessen."
+            },
+            {
+              "id": "h5-cv04-q2c",
+              "zh": "他在院子里养了一只猴子。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "院子|yuan4 zi5",
+                "里|li3",
+                "养|yang3",
+                "了|le5",
+                "一|yi1",
+                "只|zhi1",
+                "猴子|hou2 zi5"
+              ],
+              "spoken": "ta1/zai4/yuan4 zi5/li2/yang3/le5/yi4/zhi1/hou2 zi5 .",
+              "de": "Er hat im Hof einen Affen gehalten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie kam Haoran wieder vom Baum herunter?",
+          "options": [
+            "Sein Opa hat ihn heruntergehoben.",
+            "Er ist allein gesprungen.",
+            "Die Oma hat eine Leiter geholt."
+          ],
+          "answer": 0,
+          "at": "h5-cv04-13"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv04-06",
+            "h5-cv04-11",
+            "h5-cv04-14",
+            "h5-cv04-19"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv04-07"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv04-17",
+          "q": {
+            "id": "h5-cv04-q3",
+            "zh": "丽娜猜姥姥属什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "猜|cai1",
+              "姥姥|lao3 lao5",
+              "属|shu3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/cai1/lao3 lao5/shu3/shen2 me5 ?",
+            "de": "Auf welches Tierzeichen tippt Lena bei der Oma?"
+          },
+          "options": [
+            {
+              "id": "h5-cv04-q3a",
+              "zh": "龙。",
+              "words": [
+                "龙|long2"
+              ],
+              "spoken": "long2 .",
+              "de": "Drache."
+            },
+            {
+              "id": "h5-cv04-q3b",
+              "zh": "猪。",
+              "words": [
+                "猪|zhu1"
+              ],
+              "spoken": "zhu1 .",
+              "de": "Schwein."
+            },
+            {
+              "id": "h5-cv04-q3c",
+              "zh": "马。",
+              "words": [
+                "马|ma3"
+              ],
+              "spoken": "ma3 .",
+              "de": "Pferd."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "生肖|sheng1 xiao4",
+            "猴子|hou2 zi5",
+            "猪|zhu1",
+            "龙|long2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
       "id": "h5-cv05",
       "title": "An alles gedacht",
       "scene": "Haoran zeigt Lena und Xinyi, was er für seinen Laden ausgerechnet hat.",

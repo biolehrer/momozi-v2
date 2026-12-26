@@ -406,6 +406,101 @@
       }
     },
     {
+      "id": "h5-g090",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die zwölf Tierkreiszeichen",
+      "summary": "In China gehört jedes Jahr zu einem Tier, seinem 生肖. Es gibt zwölf Tiere, nach zwölf Jahren beginnt die Reihe von vorn. Wer in einem Jahr geboren ist, hat dessen Tier: 我属马 (wǒ shǔ mǎ) heißt „ich bin im Jahr des Pferdes geboren“.",
+      "explain": [
+        "Die Reihenfolge ist: Ratte 鼠 (shǔ), Rind 牛, Tiger 虎 (hǔ), Hase 兔 (tù), Drache 龙, Schlange 蛇, Pferd 马, Schaf 羊, Affe 猴 (hóu), Hahn 鸡, Hund 狗, Schwein 猪.",
+        "Das neue Tier beginnt nicht am 1. Januar, sondern mit dem Frühlingsfest. Nach dem Kalender des Hong Kong Observatory beginnt das Jahr des Schafs am 6. Februar 2027, der Neujahrsabend 除夕 ist der 5. Februar.",
+        "Kommt das eigene Tier nach zwölf Jahren wieder, ist das 本命年 (běnmìngnián). Viele tragen in diesem Jahr etwas Rotes, das soll Glück bringen."
+      ],
+      "patterns": [
+        {
+          "form": "你属什么？ (Nǐ shǔ shénme?)",
+          "de": "In welchem Tierjahr bist du geboren?"
+        },
+        {
+          "form": "今年是羊年。 (Jīnnián shì yáng nián.)",
+          "de": "Dieses Jahr ist das Jahr des Schafs."
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g091",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 377",
+      "title": "Ach was: 什么 X 不 X 的",
+      "summary": "什么 + X + 不 + X + 的 wehrt herzlich ab: Man nimmt das Wort des anderen auf und sagt, dass es darauf nicht ankommt. 浩然说：姥姥，您太客气了！姥姥说：什么客气不客气的，拿着！ Haoran sagt: Oma, das ist zu viel! Die Oma sagt: Ach was, zu viel, nimm schon!",
+      "explain": [
+        "Für X setzt man das Wort ein, das der andere gerade gesagt hat: aus 客气 wird 什么客气不客气的, aus 麻烦 什么麻烦不麻烦的. Bedankt sich jemand, sagt man 什么谢不谢的 (shénme xiè bu xiè de).",
+        "Danach folgt meist der Grund oder eine Aufforderung: 都是一家人 „wir sind doch eine Familie“, 拿着 (ná zhe) „nimm schon“.",
+        "Es klingt warm und locker und passt in die Familie und unter Freunden. Zu Fremden oder Vorgesetzten sagt man es nicht."
+      ],
+      "patterns": [
+        {
+          "form": "什么 + X + 不 + X + 的，…",
+          "de": "ach was, von wegen X …"
+        }
+      ],
+      "examples": [
+        "h5-l19-s15",
+        "h5-l19-s16",
+        "h5-l19-s18"
+      ],
+      "pitfalls": [
+        "Das 的 am Ende gehört dazu: 什么客气不客气的, nicht 什么客气不客气."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g092",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 351, 368",
+      "title": "Seit: 自从 …, 自从 … 以来",
+      "summary": "自从 (zìcóng) nennt einen Zeitpunkt oder ein Ereignis in der Vergangenheit, von dem an etwas gilt: 自从有了晓雨，浩然就不怕妈妈问了。 Seit es Xiaoyu gibt, hat Haoran keine Angst mehr vor Mamas Fragen.",
+      "explain": [
+        "Mit 以来 (yǐlái) am Ende betont man, dass es von da an bis heute so ist: 自从结婚以来 „seit der Hochzeit (bis heute)“. 以来 steht auch allein hinter einer Zeitangabe: 几千年以来 „seit Jahrtausenden“.",
+        "Im Hauptsatz steht oft 就, 一直 oder 都: 自从结婚以来，姥姥和姥爷每年都一起守岁。 Seit ihrer Hochzeit bleiben Oma und Opa jedes Jahr zusammen bis Mitternacht auf.",
+        "自从 blickt immer zurück. Für die Zukunft sagt man 从 … 开始: 从明天开始 (cóng míngtiān kāishǐ) „ab morgen“."
+      ],
+      "patterns": [
+        {
+          "form": "自从 + Ereignis oder Zeitpunkt，…",
+          "de": "seit …"
+        },
+        {
+          "form": "自从 + Ereignis + 以来，…",
+          "de": "seit … (bis heute)"
+        },
+        {
+          "form": "Zeitspanne + 以来",
+          "de": "seit …, in den letzten …"
+        }
+      ],
+      "examples": [
+        "h5-l20-s22",
+        "h5-l20-s23",
+        "h5-l20-s24"
+      ],
+      "pitfalls": [
+        "Nicht für die Zukunft: nicht 自从明天, sondern 从明天开始."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
       "id": "h5-g120",
       "level": 5,
       "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 348, 397",
