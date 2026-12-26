@@ -24,14 +24,13 @@ describe('Aufklappen', () => {
     expect(FOLD_EASE(0.5)).toBeGreaterThan(0.5)
   })
 
-  it('Inhalt blendet erst ein, wenn etwas Platz da ist, und ist beim Zuklappen vor der Höhe fort', () => {
-    expect(foldFade(0)).toBe(0)
-    expect(foldFade(0.3)).toBe(0)
+  it('Zuklappen: Inhalt ist zügig ganz fort, lange bevor die Höhe zu ist', () => {
     expect(foldFade(1)).toBe(1)
-    expect(foldFade(0.65)).toBeCloseTo(0.5, 5)
-    // zu: t läuft von 1 nach 0; bei halbem Weg der Zeit ist der Inhalt schon fast ganz fort
+    expect(foldFade(0.55)).toBe(0)
+    expect(foldFade(0)).toBe(0)
+    // t läuft von 1 nach 0; nach 40 % der Zeit ist nichts mehr zu sehen
     const back = foldSteps(1, 0, 400)
-    expect(foldFade(back[Math.round(back.length / 2)])).toBeLessThan(0.15)
+    expect(foldFade(back[Math.round(back.length * 0.4)])).toBe(0)
   })
 
   it('Dauer: kleine Bereiche zügig, große länger, nie träge; Zuklappen kürzer', () => {

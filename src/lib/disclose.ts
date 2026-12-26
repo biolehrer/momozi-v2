@@ -1,44 +1,17 @@
 // Aufklappen wie auf Apples Seiten: Die Höhe gleitet ohne Überschwingen auf, und der Inhalt erscheint dabei in
-// Lesereihenfolge, Zeile für Zeile von links nach rechts (lib/reveal.ts), statt auf einen Schlag dazustehen. Beim
-// Zuklappen blendet er zuerst aus, dann schließt sich die Höhe ebenso weich. Die Höhe hängt an einem Fortschritt t (0 zu,
+// Lesereihenfolge, Zeile für Zeile (lib/reveal.ts), statt auf einen Schlag dazustehen. Beim Zuklappen blendet er
+// zuerst ganz und zügig aus, dann schließt sich die Höhe ebenso weich. Die Höhe hängt an einem Fortschritt t (0 zu,
 // 1 offen): Wird mittendrin umgekehrt, läuft sie von der Stelle aus zurück.
 //   <details {@attach disclose}>   ein <details> (Optionen, Lehrplan, Grammatik, Kultur, Abschlusstest …)
 //   {#if open}<p transition:unfold>   ein Bereich, der per Knopf erscheint („Weitere Bedeutungen“, „Mehr dazu“ …)
 // Ohne Web Animations oder bei „Bewegung reduzieren“ klappt es sofort bzw. blendet nur kurz über.
 // Während des Zuklappens ist `open` am <details> noch gesetzt (sonst wäre der Inhalt sofort fort); `data-closing` sagt
 // CSS, dass es schon zugeht, etwa damit ein Pfeil gleich zurückdreht: `details[open]:not([data-closing])`.
-import type { EasingFunction, TransitionConfig } from 'svelte/transition'
-import { FADE_MS, still } from './motion'
+import type { TransitionConfig } from 'svelte/transition'
+import { FADE_MS, bezier, still } from './motion'
 import { reveal } from './reveal'
 
-/** Kurve wie CSS cubic-bezier(x1, y1, x2, y2): Weg über der Zeit, beide 0…1 */
-export function bezier(x1: number, y1: number, x2: number, y2: number): EasingFunction {
-  const at = (a: number, b: number, s: number) => 3 * a * s * (1 - s) ** 2 + 3 * b * s * s * (1 - s) + s ** 3
-  const slope = (a: number, b: number, s: number) =>
-    3 * a * (1 - s) ** 2 + 6 * (b - a) * s * (1 - s) + 3 * (1 - b) * s * s
-  return (p) => {
-    if (p <= 0) return 0
-    if (p >= 1) return 1
-    let s = p
-    for (let i = 0; i < 8; i++) {
-      const d = slope(x1, x2, s)
-      if (Math.abs(d) < 1e-6) break
-      s -= (at(x1, x2, s) - p) / d
-    }
-    // Newton kann an flachen Stellen danebenliegen: dann halbieren
-    if (!(s >= 0 && s <= 1) || Math.abs(at(x1, x2, s) - p) > 1e-5) {
-      let lo = 0
-      let hi = 1
-      s = p
-      for (let i = 0; i < 40; i++) {
-        if (at(x1, x2, s) < p) lo = s
-        else hi = s
-        s = (lo + hi) / 2
-      }
-    }
-    return at(y1, y2, s)
-  }
-}
+export { bezier }
 
 /**
  * Weg der Höhe, auf und zu gleich: beginnt sanft (kein Ruck, wenn der Bereich erscheint) und kommt lang ausrollend
@@ -51,7 +24,7 @@ export const FOLD_CSS = 'cubic-bezier(0.4, 0, 0.2, 1)'
 const REVEAL_DELAY = 40
 
 /** beim Zuklappen ist der Inhalt ab diesem Anteil der Höhe schon fort */
-const FADE_FROM = 0.3
+const FADE_FROM = 0.55
 
 /** Deckkraft des Inhalts beim Zuklappen über dem Fortschritt t: weich aus, bevor die Höhe ganz zu ist */
 export function foldFade(t: number): number {

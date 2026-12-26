@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { SOFT_PX, SWEEP_MS, maskAt, revealMs, rowsOf, type Piece } from './reveal'
+import { FADE_IN_MS, maskAt, revealMs, rowAlpha, rowsOf, type Piece } from './reveal'
 
 const line = (y: number, x = 0, w = 200): Piece => ({ x, y, w, h: 20 })
 
@@ -26,22 +26,22 @@ describe('Inhalt in Lesereihenfolge', () => {
     expect(rows[1].pieces).toContain(card)
   })
 
-  it('viele Zeilen ziehen nicht: die letzte beginnt spätestens nach gut einer halben Sekunde', () => {
+  it('viele Zeilen ziehen nicht: die letzte beginnt spätestens nach gut einer Drittelsekunde', () => {
     const rows = rowsOf(Array.from({ length: 40 }, (_, i) => line(i * 22)))
-    expect(rows.at(-1)!.at).toBeLessThanOrEqual(520)
-    expect(revealMs(rows)).toBeLessThanOrEqual(520 + SWEEP_MS)
+    expect(rows.at(-1)!.at).toBeLessThanOrEqual(360)
+    expect(revealMs(rows)).toBeLessThanOrEqual(360 + FADE_IN_MS)
   })
 
-  it('Maske: erst alles verborgen, dann zieht die Kante von links auf, am Ende alles deckend', () => {
+  it('Maske: erst alles verborgen, dann blendet jede Zeile als Ganzes ein, die obere vor der unteren', () => {
     const rows = rowsOf([line(0, 0, 300), line(20, 0, 300)])
-    expect(maskAt(rows, -10, 300)).toBe('linear-gradient(transparent, transparent)')
-    const mid = maskAt(rows, SWEEP_MS / 2, 300)
-    expect(mid).toMatch(/^linear-gradient\(to right, #000 [\d.]+px, transparent [\d.]+px\) 0px 0px/)
-    const edge = Number(mid.match(/#000 ([\d.]+)px/)![1])
-    expect(edge).toBeGreaterThan(0)
-    expect(edge).toBeLessThan(300)
-    expect(Number(mid.match(/transparent ([\d.]+)px/)![1]) - edge).toBeCloseTo(SOFT_PX, 0)
-    const end = maskAt(rows, revealMs(rows), 300)
+    expect(maskAt(rows, -10)).toBe('linear-gradient(transparent, transparent)')
+    const t = rows[1].at + FADE_IN_MS / 3
+    expect(rowAlpha(rows[0], t)).toBeGreaterThan(rowAlpha(rows[1], t))
+    expect(rowAlpha(rows[1], t)).toBeGreaterThan(0)
+    expect(maskAt(rows, t)).toMatch(
+      /^linear-gradient\(rgb\(0 0 0 \/ 0\.\d+\), rgb\(0 0 0 \/ 0\.\d+\)\) 0px 0px \/ 300px 20px/,
+    )
+    const end = maskAt(rows, revealMs(rows))
     expect(end.split('linear-gradient(#000, #000)').length - 1).toBe(2)
   })
 })
@@ -51,7 +51,7 @@ describe('Zeilen außerhalb des Bildschirms', () => {
     const many = Array.from({ length: 60 }, (_, i) => line(i * 22))
     const rows = rowsOf(many, 5 * 22)
     // die ersten fünf laufen im vollen Abstand, der Rest kommt mit der letzten sichtbaren
-    expect(rows[1].at).toBe(55)
+    expect(rows[1].at).toBe(28)
     expect(rows.at(-1)!.at).toBe(rows[4].at)
   })
 })

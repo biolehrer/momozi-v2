@@ -1,8 +1,11 @@
-// Inhalt in Lesereihenfolge zeigen: Zeile für Zeile von oben nach unten, jede von links nach rechts mit weicher Kante,
-// die nächste Zeile beginnt, während die vorige noch läuft. Gebraucht beim Aufklappen (lib/disclose.ts).
-// Umgesetzt als CSS-Maske über dem Element: je Textzeile ein Verlauf, der von links aufzieht; Flächen mit Hintergrund
-// (Karten, Kreise, Symbole) blenden mit ihrer ersten Zeile ein, Trennlinien ziehen wie Text auf. Was in keinem Stück
-// liegt, bleibt bis zum Ende verborgen, danach fällt die Maske ganz weg.
+// Inhalt in Lesereihenfolge zeigen, wie die Menüs auf Apples Seiten: Zeile für Zeile von oben nach unten blendet jede
+// als Ganzes weich ein, die nächste beginnt kurz nach der vorigen; dabei sinkt der Inhalt ein paar Pixel an seinen Platz.
+// Gebraucht beim Aufklappen (lib/disclose.ts).
+// Umgesetzt als CSS-Maske über dem Element: je Textzeile eine Ebene mit wachsender Deckkraft; Flächen mit eigener Farbe
+// (Kreise, Symbole) kommen mit ihrer Zeile, Trennlinien wie Text. Was in keinem Stück liegt, bleibt bis zum Ende
+// verborgen, danach fällt die Maske ganz weg.
+
+import { bezier } from './motion'
 
 /** Ein sichtbares Stück, in px relativ zur linken oberen Ecke des Elements */
 export interface Piece {
@@ -10,7 +13,7 @@ export interface Piece {
   y: number
   w: number
   h: number
-  /** Fläche (Hintergrund, Bild): blendet als Ganzes ein statt aufzuziehen */
+  /** Fläche (Hintergrund, Bild): gehört zur Zeile, in der ihr oberer Rand liegt */
   block?: boolean
 }
 
@@ -21,15 +24,15 @@ export interface Row {
 }
 
 /** Abstand, mit dem die nächste Zeile beginnt (ms); bei vielen Zeilen kürzer, damit es nicht zieht */
-const STAGGER_MS = 55
-/** so lange braucht die Kante über die ganze Breite (ms) */
-export const SWEEP_MS = 260
-/** weiche Kante (px) */
-export const SOFT_PX = 48
-/** Flächen blenden so lange ein (ms) */
-const BLOCK_MS = 240
-/** spätestens dann beginnt die letzte Zeile (ms) */
-const LAST_ROW_MS = 520
+const STAGGER_MS = 28
+/** so lange blendet eine Zeile ein (ms) */
+export const FADE_IN_MS = 260
+/** spätestens dann beginnt die letzte sichtbare Zeile (ms) */
+const LAST_ROW_MS = 360
+/** so weit sinkt der Inhalt an seinen Platz (px) */
+const SETTLE_PX = 4
+/** Verlauf einer Zeile (wie Apples Menüs: sanft an, sanft aus) */
+const ease = bezier(0.4, 0, 0.6, 1)
 
 /**
  * Stücke zu Zeilen ordnen, von oben nach unten: Ein Stück gehört zur Zeile, mit der es sich in der Höhe deutlich
@@ -63,31 +66,23 @@ export function rowsOf(pieces: readonly Piece[], seen = Infinity): Row[] {
 
 /** Wann alles steht (ms) */
 export function revealMs(rows: readonly Row[]): number {
-  return rows.length ? Math.max(rows.at(-1)!.at + SWEEP_MS, rows.at(-1)!.at + BLOCK_MS) : 0
+  return rows.length ? rows.at(-1)!.at + FADE_IN_MS : 0
 }
 
-/**
- * Maske zum Zeitpunkt `t` (ms): je Stück eine Ebene. Die Kante einer Zeile wandert über die Breite `width`; ein Stück
- * ist bis `edge` deckend, danach läuft es über SOFT_PX aus.
- */
-export function maskAt(rows: readonly Row[], t: number, width: number): string {
+/** Deckkraft einer Zeile zum Zeitpunkt `t` (ms) */
+export function rowAlpha(row: Row, t: number): number {
+  return ease(Math.min(1, Math.max(0, (t - row.at) / FADE_IN_MS)))
+}
+
+/** Maske zum Zeitpunkt `t` (ms): je Stück eine Ebene in der Deckkraft seiner Zeile */
+export function maskAt(rows: readonly Row[], t: number): string {
   const layers: string[] = []
   for (const row of rows) {
-    const local = t - row.at
-    // Kante in px vom linken Rand des Elements, beginnt links außerhalb der weichen Zone
-    const front = (local / SWEEP_MS) * (width + SOFT_PX) - SOFT_PX
-    for (const p of row.pieces) {
-      const pos = `${r(p.x)}px ${r(p.y)}px / ${r(p.w)}px ${r(p.h)}px no-repeat`
-      if (p.block) {
-        const a = Math.min(1, Math.max(0, local / BLOCK_MS))
-        if (a > 0) layers.push(`linear-gradient(rgb(0 0 0 / ${a.toFixed(3)}), rgb(0 0 0 / ${a.toFixed(3)})) ${pos}`)
-        continue
-      }
-      const edge = front - p.x
-      if (edge <= -SOFT_PX) continue
-      if (edge >= p.w) layers.push(`linear-gradient(#000, #000) ${pos}`)
-      else layers.push(`linear-gradient(to right, #000 ${r(edge)}px, transparent ${r(edge + SOFT_PX)}px) ${pos}`)
-    }
+    const a = rowAlpha(row, t)
+    if (a <= 0) continue
+    const color = a >= 1 ? '#000' : `rgb(0 0 0 / ${a.toFixed(3)})`
+    for (const p of row.pieces)
+      layers.push(`linear-gradient(${color}, ${color}) ${r(p.x)}px ${r(p.y)}px / ${r(p.w)}px ${r(p.h)}px no-repeat`)
   }
   // ohne Ebene wäre die Maske „none“ und alles sichtbar: eine leere Ebene hält alles verborgen
   return layers.length ? layers.join(', ') : 'linear-gradient(transparent, transparent)'
@@ -180,22 +175,38 @@ function setMask(el: HTMLElement, mask: string) {
 export function reveal(el: HTMLElement, delay = 0): { stop(): void; clear(): void } {
   const top = el.getBoundingClientRect().top
   const rows = rowsOf(piecesOf(el), innerHeight - top)
-  const width = el.getBoundingClientRect().width
   const end = revealMs(rows)
   const start = performance.now() + delay
   let frame = 0
+  // ein paar Pixel von oben an den Platz sinken, so lange wie die Zeilen kommen
+  const settle =
+    typeof el.animate === 'function'
+      ? el.animate([{ translate: `0 ${-SETTLE_PX}px` }, { translate: '0 0' }], {
+          duration: end,
+          delay,
+          easing: 'cubic-bezier(0.2, 0, 0.2, 1)',
+          fill: 'backwards',
+        })
+      : null
   const clear = () => {
     cancelAnimationFrame(frame)
+    settle?.cancel()
     el.style.removeProperty('-webkit-mask')
     el.style.removeProperty('mask')
   }
   const draw = () => {
     const t = performance.now() - start
     if (t >= end) return clear()
-    setMask(el, maskAt(rows, t, width))
+    setMask(el, maskAt(rows, t))
     frame = requestAnimationFrame(draw)
   }
-  setMask(el, maskAt(rows, -delay, width))
+  setMask(el, maskAt(rows, -delay))
   frame = requestAnimationFrame(draw)
-  return { stop: () => cancelAnimationFrame(frame), clear }
+  return {
+    stop: () => {
+      cancelAnimationFrame(frame)
+      settle?.pause()
+    },
+    clear,
+  }
 }

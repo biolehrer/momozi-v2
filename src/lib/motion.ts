@@ -69,6 +69,35 @@ export const EXIT_MORPH = spring(0.3, 0)
 export const EXIT_MS = 180
 export const exitEase: EasingFunction = (p) => 0.4 * p + 0.6 * p * p
 
+/** Kurve wie CSS cubic-bezier(x1, y1, x2, y2): Weg über der Zeit, beide 0…1 */
+export function bezier(x1: number, y1: number, x2: number, y2: number): EasingFunction {
+  const at = (a: number, b: number, s: number) => 3 * a * s * (1 - s) ** 2 + 3 * b * s * s * (1 - s) + s ** 3
+  const slope = (a: number, b: number, s: number) =>
+    3 * a * (1 - s) ** 2 + 6 * (b - a) * s * (1 - s) + 3 * (1 - b) * s * s
+  return (p) => {
+    if (p <= 0) return 0
+    if (p >= 1) return 1
+    let s = p
+    for (let i = 0; i < 8; i++) {
+      const d = slope(x1, x2, s)
+      if (Math.abs(d) < 1e-6) break
+      s -= (at(x1, x2, s) - p) / d
+    }
+    // Newton kann an flachen Stellen danebenliegen: dann halbieren
+    if (!(s >= 0 && s <= 1) || Math.abs(at(x1, x2, s) - p) > 1e-5) {
+      let lo = 0
+      let hi = 1
+      s = p
+      for (let i = 0; i < 40; i++) {
+        if (at(x1, x2, s) < p) lo = s
+        else hi = s
+        s = (lo + hi) / 2
+      }
+    }
+    return at(y1, y2, s)
+  }
+}
+
 /** Überblenden bei „Bewegung reduzieren“ */
 export const FADE_MS = 150
 
@@ -144,12 +173,19 @@ export function leave(node: Element, p: MoveParams = {}): TransitionConfig {
 
 /** Abdunkelung hinter Fenstern: weich herein, zügig hinaus */
 export function veil(_node: Element, { out = false }: { out?: boolean } = {}): TransitionConfig {
-  return { duration: out ? EXIT_MS : 220, easing: out ? outEase(exitEase) : (p) => 1 - (1 - p) * (1 - p), css: (t) => `opacity: ${t}` }
+  return {
+    duration: out ? EXIT_MS : 220,
+    easing: out ? outEase(exitEase) : (p) => 1 - (1 - p) * (1 - p),
+    css: (t) => `opacity: ${t}`,
+  }
 }
 
 /** Die Feder als CSS-Kurve für Web Animations: linear() mit Stützpunkten, wo der Browser es kennt, sonst eine Annäherung */
 export function cssEase(s: Spring, points = 24): string {
-  const lin = typeof CSS !== 'undefined' && typeof CSS.supports === 'function' && CSS.supports('transition-timing-function', 'linear(0, 1)')
+  const lin =
+    typeof CSS !== 'undefined' &&
+    typeof CSS.supports === 'function' &&
+    CSS.supports('transition-timing-function', 'linear(0, 1)')
   if (!lin) return s === CALM ? 'cubic-bezier(0.2, 0.8, 0.2, 1)' : 'cubic-bezier(0.2, 0.9, 0.3, 1.1)'
   return `linear(${Array.from({ length: points + 1 }, (_, i) => +s.ease(i / points).toFixed(3)).join(', ')})`
 }
