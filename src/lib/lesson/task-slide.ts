@@ -63,6 +63,26 @@ export function taskIn(node: HTMLElement): TransitionConfig {
   return { duration: IN_DELAY + CALM.ms }
 }
 
+/**
+ * Abschluss einer Runde (components/lesson/Done.svelte): blendet nur ein, mit demselben Takt wie eine neue Aufgabe,
+ * gleitet aber nicht. So sieht er nicht aus wie die nächste Aufgabe, sondern wie das Ende der Runde.
+ */
+export function screenIn(node: HTMLElement): TransitionConfig {
+  const els = [...movers(node), ...node.querySelectorAll<HTMLElement>('.dock-inner')]
+  if (still()) {
+    animateAll(els, [{ opacity: 0 }, { opacity: 1 }], { duration: FADE_MS })
+    return { duration: FADE_MS }
+  }
+  holdFor(IN_DELAY + SETTLE_MS)
+  animateAll(els, [{ opacity: 0 }, { opacity: 1, offset: 0.35 }, { opacity: 1 }], {
+    duration: CALM.ms,
+    delay: IN_DELAY,
+    easing: cssEase(CALM),
+  })
+  setTimeout(() => els.forEach((el) => el.getAnimations().forEach((a) => a.cancel())), IN_DELAY + CALM.ms + 20)
+  return { duration: IN_DELAY + CALM.ms }
+}
+
 /** Kurve des Hinausgleitens: beschleunigt (Aufgabe und Rückmeldung gleich) */
 export const OUT_EASE = 'cubic-bezier(0.4, 0, 0.9, 0.5)'
 
