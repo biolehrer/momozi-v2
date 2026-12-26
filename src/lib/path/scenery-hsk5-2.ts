@@ -11,6 +11,7 @@ import {
   circle,
   crestAt,
   type Ctx,
+  type InkShape,
   f,
   figure,
   flagpole,
@@ -2044,109 +2045,278 @@ export const DRAW_HSK5_2: Record<Scene, (c: Ctx) => void> = {
   flohmarkt,
 }
 
-/** Kleines Bild der Rollen 9–16 für „Alle Rollen“; false, wenn `kind` nicht hierher gehört */
+/** Bäume im kleinen Bild: Kronen und Blätter auf Klassen, die es dort gibt */
+function miniTrees(out: InkShape[], t: Trees) {
+  add(out, 'arch', t.under + t.crown)
+  add(out, 'ink', t.trunk)
+  add(out, 'inkfill', t.pads)
+  add(out, 'snow', t.white)
+  add(out, 'blossom', t.pink)
+}
+
+/** Häuserreihe im kleinen Bild: Dächer dunkel, Fenster hell */
+function miniTown(out: InkShape[], t: Town) {
+  add(out, 'arch', t.body)
+  add(out, 'snow', t.win)
+  add(out, 'glow', t.lit)
+  add(out, 'inkfill', t.roof + t.trim)
+  add(out, 'accent', t.red)
+  add(out, 'arch', t.leaf)
+}
+
+/** Fensterraster für kleine Bilder */
+function miniWindows(x0: number, x1: number, y0: number, y1: number, dx: number, dy: number, w = 1.5, h = 1.5): string {
+  let d = ''
+  for (let y = y0; y <= y1; y += dy) for (let x = x0; x <= x1; x += dx) d += rect(x, y, w, h)
+  return d
+}
+
+/** Kleines Bild der Rollen 9–16 für „Alle Rollen“: das Hauptmotiv links und in der Mitte, rechts sitzt das Siegel */
 export function miniHsk5_2(kind: string, k: MiniKit): boolean {
   const { out, H, hills2, ground } = k
   const one = () => 0.5
   switch (kind as Scene) {
     case 'morgengymnastik': {
-      hills2(0.66, 'sanft', 0.4, [50, 70], [-8, 6])
-      add(out, 'arch', rect(4, H * 0.7 - 14, 30, 14) + rect(36, H * 0.7 - 10, 26, 10))
-      let wins = ''
-      for (let x = 7; x < 31; x += 4) wins += rect(x, H * 0.7 - 11, 2, 2) + rect(x, H * 0.7 - 6, 2, 2)
-      for (let x = 39; x < 59; x += 4) wins += rect(x, H * 0.7 - 7, 2, 2)
-      add(out, 'snow', wins)
-      add(out, 'ground', `M-2 ${f(H * 0.7)} H${f(k.W + 2)} V${f(H + 2)} H-2 Z`)
-      add(out, 'accent', rect(-2, H * 0.84, k.W + 4, 2.5) + `M66 ${f(H * 0.4)} q4 -1 8 0 v4 q-4 -1 -8 0 Z`)
-      add(out, 'ink', `M66 ${f(H * 0.86)} V${f(H * 0.38)}`)
-      let b = ''
-      for (let x = 10; x < 60; x += 6) b += figure(x, H * 0.82, 7, 1, 'jubel').body
-      add(out, 'ink', b)
+      hills2(0.6, 'sanft', 0.3, [50, 70], [-8, 6])
+      const yb = H * 0.6
+      ground(0.6)
+      // Lehrgebäude: zwei Flügel, Mittelbau mit Uhr, oben rote Schriftzeichen auf Stützen
+      add(out, 'arch', rect(3, yb - 11, 21, 11) + rect(44, yb - 11, 21, 11) + rect(24, yb - 16, 20, 16))
+      add(out, 'snow', miniWindows(5, 21, yb - 9, yb - 3, 3.2, 3.2) + miniWindows(46, 62, yb - 9, yb - 3, 3.2, 3.2) + rect(26, yb - 8, 16, 1.4) + rect(26, yb - 4.5, 16, 1.4) + circle(34, yb - 12.4, 2))
+      add(out, 'inkfill', rect(2.5, yb - 11.7, 22, 0.8) + rect(43.5, yb - 11.7, 22, 0.8) + rect(23.5, yb - 16.7, 21, 0.8))
+      add(out, 'ink', `M34 ${f(yb - 12.4)} v-1.4 M34 ${f(yb - 12.4)} h1.1 M27 ${f(yb - 16.5)} v-1.4 M41 ${f(yb - 16.5)} v-1.4`)
+      let chars = ''
+      for (let q = 0; q < 5; q++) chars += rect(26 + q * 3.3, yb - 20.6, 2.5, 2.5)
+      add(out, 'accent', chars)
+      // Fahnenmast mit roter Fahne, Tribüne vor dem Mittelbau
+      add(out, 'ink', `M70 ${f(yb + 2)} V5`)
+      add(out, 'accent', `M70 5 q4 -1 8 0 v4.5 q-4 -1 -8 0 Z`)
+      add(out, 'inkfill', roof(34, yb - 3.6, 15, 2.6))
+      add(out, 'ink', `M28.5 ${f(yb)} v-3.4 M39.5 ${f(yb)} v-3.4`)
+      // Sportplatz: rote Bahn, Schüler in zwei Reihen mit weißen Hemden
+      add(out, 'accent', rect(-2, yb + 1, k.W + 4, 1.2) + rect(-2, H - 3, k.W + 4, 1.8))
+      // Schüler: Kopf, weißes Hemd mit Rand, Arme hoch, Beine
+      let limbs = ''
+      let shirt = ''
+      let head = ''
+      for (const [y, s, x0, dx] of [[yb + 9.5, 8, 7, 9], [yb + 16.5, 9.5, 3, 10.5]] as const)
+        for (let x = x0; x < 82; x += dx) {
+          const n = y - s * 0.8
+          head += circle(x, n - s * 0.13, s * 0.13)
+          shirt += `M${f(x - s * 0.13)} ${f(n)} H${f(x + s * 0.13)} L${f(x + s * 0.11)} ${f(y - s * 0.42)} H${f(x - s * 0.11)} Z`
+          limbs += `M${f(x - s * 0.12)} ${f(n + s * 0.04)} L${f(x - s * 0.3)} ${f(n - s * 0.26)} M${f(x + s * 0.12)} ${f(n + s * 0.04)} L${f(x + s * 0.3)} ${f(n - s * 0.26)} M${f(x - s * 0.06)} ${f(y - s * 0.42)} L${f(x - s * 0.12)} ${f(y)} M${f(x + s * 0.06)} ${f(y - s * 0.42)} L${f(x + s * 0.12)} ${f(y)}`
+        }
+      add(out, 'ink', limbs)
+      add(out, 'snow', shirt)
+      add(out, 'ink', shirt)
+      add(out, 'inkfill', head)
       return true
     }
     case 'birnbluete': {
-      hills2(0.7, 'sanft', 0.36, [50, 70], [-8, 6])
-      ground(0.84)
-      const t = newTrees()
-      for (const x of [10, 24, 38]) pearTree(t, x, H * 0.84, 18, one)
-      add(out, 'arch', t.under)
-      add(out, 'ink', t.trunk)
-      add(out, 'snow', t.white)
-      const tn = tunnel(50, H * 0.84, 24, 6)
+      hills2(0.66, 'sanft', 0.34, [50, 70], [-8, 6])
+      const y = H * 0.78
+      ground(0.78)
+      // Opas Hof: Mauer mit Kappe, Haupthaus mit Ziegeldach, Gitterfenstern und roter Tür, Tor mit Dach links
+      const t = newTown()
+      t.body += rect(16, y - 4, 56, 4) + rect(30, y - 12, 30, 8)
+      t.trim += rect(15.5, y - 4.7, 57, 0.7)
+      t.roof += roof(45, y - 11.6, 36, 5.5)
+      for (const x of [32.5, 37.5, 50, 55]) {
+        t.win += rect(x, y - 10.2, 3.2, 3.2)
+        t.trim += rect(x + 1.4, y - 10.2, 0.4, 3.2) + rect(x, y - 8.8, 3.2, 0.4)
+      }
+      t.red += rect(43.4, y - 10.4, 3.2, 6.4) + rect(42.2, y - 10.4, 0.7, 5.6) + rect(47.1, y - 10.4, 0.7, 5.6)
+      t.body += rect(18, y - 9, 7, 9)
+      t.roof += roof(21.5, y - 8.6, 10, 2.8)
+      t.red += rect(19.6, y - 6.6, 3.8, 6.6)
+      t.body += rect(66, y - 8, 9, 4)
+      t.roof += roof(70.5, y - 7.7, 11, 2.4)
+      miniTown(out, t)
+      // zwei große blühende Birnbäume im Hof, Pappel, Folientunnel
+      const tr = newTrees()
+      pearTree(tr, 33, y - 1, 20, one)
+      pearTree(tr, 59, y - 1, 17, one)
+      miniTrees(out, tr)
+      add(out, 'arch', `M80 ${f(y - 3)} Q78 ${f(y - 14)} 80 ${f(y - 22)} Q82 ${f(y - 14)} 80 ${f(y - 3)} Z`)
+      add(out, 'ink', `M80 ${f(y)} V${f(y - 20)}`)
+      const tn = tunnel(86, y, 24, 6)
       add(out, 'wall', tn.skin)
-      add(out, 'arch', rect(82, H * 0.84 - 7, 18, 7))
-      add(out, 'roof', `M80 ${f(H * 0.84 - 7)} L83 ${f(H * 0.84 - 11)} H99 L102 ${f(H * 0.84 - 7)} Z`)
-      add(out, 'accent', rect(89.5, H * 0.84 - 5, 3, 5))
-      add(out, 'snow', rect(84, H * 0.84 - 5, 3, 2.5) + rect(95, H * 0.84 - 5, 3, 2.5))
+      add(out, 'ink', tn.ribs)
+      // vorn der Esel am Pflug
+      const d = donkey(6, H - 1, 9)
+      add(out, 'inkfill', d.body)
+      add(out, 'snow', d.light)
+      add(out, 'accent', d.collar)
+      add(out, 'ink', d.line + `M11.6 ${f(H - 6.6)} L2 ${f(H - 3)}`)
       return true
     }
     case 'heilkunde': {
-      hills2(0.72, 'sanft', 0.42, [50, 70], [-8, 6])
-      add(out, 'arch', rect(12, H * 0.82 - 20, 26, 20) + rect(2, H * 0.82 - 12, 10, 12) + rect(38, H * 0.82 - 12, 10, 12))
-      add(out, 'roof', roof(25, H * 0.82 - 19, 32, 6) + roof(25, H * 0.82 - 25, 20, 5))
-      add(out, 'accent', rect(54, H * 0.82 - 6, 16, 2))
-      add(out, 'wall', rect(54, H * 0.82 - 9, 16, 8))
-      add(out, 'accent', rect(60.5, H * 0.82 - 8, 3, 6) + rect(59, H * 0.82 - 6.5, 6, 3))
+      hills2(0.66, 'sanft', 0.36, [50, 70], [-8, 6])
+      const y = H * 0.82
       ground(0.82)
-      add(out, 'ink', 'M8 4 l-2 7 M30 2 l-2 7 M52 6 l-2 7 M70 3 l-2 7')
+      // Turm der Klinik für Chinesische Medizin: Doppeldach, rote Tafel, Flügel mit Dächern, Säulen am Eingang
+      add(out, 'arch', rect(33, y - 25, 18, 25) + rect(36.5, y - 30, 11, 5) + rect(15, y - 13, 18, 13) + rect(51, y - 13, 18, 13))
+      add(out, 'snow', miniWindows(35, 47, y - 20, y - 7, 3.1, 3.4, 1.5, 2) + miniWindows(17, 29, y - 10, y - 4, 3.2, 3.2) + miniWindows(53, 65, y - 10, y - 4, 3.2, 3.2))
+      add(out, 'inkfill', roof(42, y - 24.6, 26, 4.4) + roof(42, y - 29.6, 17, 3.6) + roof(24, y - 12.6, 22, 3.4) + roof(60, y - 12.6, 22, 3.4))
+      add(out, 'accent', rect(37.5, y - 23.2, 9, 2.4) + rect(36, y - 3.6, 0.9, 3.6) + rect(40, y - 3.6, 0.9, 3.6) + rect(43.1, y - 3.6, 0.9, 3.6) + rect(47.1, y - 3.6, 0.9, 3.6))
+      add(out, 'glow', rect(38.6, y - 22.5, 1.2, 1) + rect(41.4, y - 22.5, 1.2, 1) + rect(44.2, y - 22.5, 1.2, 1) + rect(40.6, y - 3.4, 2.8, 3.4))
+      // Krankenwagen mit rotem Kreuz und Blaulicht
+      const v = van(70, y + 1, 13, true)
+      add(out, 'wall', v.body)
+      add(out, 'arch', v.win)
+      add(out, 'accent', v.stripe + rect(74.4, y - 7, 1.2, 4) + rect(73, y - 5.6, 4, 1.2))
+      add(out, 'glow', v.light)
+      add(out, 'inkfill', v.wheels)
+      // Ginkgos links, Regen
+      add(out, 'ink', `M8 ${f(y)} V${f(y - 15)} M8 ${f(y - 9)} l-3 -3 M8 ${f(y - 11)} l3 -3`)
+      add(out, 'arch', `M8 ${f(y - 21)} C2 ${f(y - 16)} 1 ${f(y - 7)} 8 ${f(y - 6)} C15 ${f(y - 7)} 14 ${f(y - 16)} 8 ${f(y - 21)} Z`)
+      add(out, 'ink', 'M8 3 l-1.5 5 M24 2 l-1.5 5 M58 4 l-1.5 5 M70 2 l-1.5 5 M90 5 l-1.5 5')
       return true
     }
     case 'yamen': {
-      hills2(0.7, 'sanft', 0.4, [50, 70], [-8, 6])
-      add(out, 'arch', rect(20, H * 0.82 - 10, 30, 10))
-      add(out, 'roof', roof(35, H * 0.82 - 9, 40, 9))
-      add(out, 'accent', rect(26, H * 0.82 - 8, 5, 8) + rect(33, H * 0.82 - 8, 5, 8) + rect(40, H * 0.82 - 8, 5, 8))
-      add(out, 'accent', `M58 ${f(H * 0.82 - 10)} q5 -3 10 0 v7 q-5 3 -10 0 Z`)
-      add(out, 'ink', `M56 ${f(H * 0.82)} V${f(H * 0.82 - 14)} M70 ${f(H * 0.82)} V${f(H * 0.82 - 14)} M55 ${f(H * 0.82 - 14)} H71`)
+      hills2(0.64, 'sanft', 0.36, [50, 70], [-8, 6])
+      const y = H * 0.82
       ground(0.82)
+      // Gerichtshalle auf der Terrasse: rote Säulen, großes geschwungenes Dach, goldene Tafel
+      add(out, 'arch', rect(18, y - 4, 52, 4) + rect(24, y - 14, 40, 10))
+      add(out, 'inkfill', rect(17.5, y - 4.7, 53, 0.7) + roof(44, y - 13.6, 50, 7.4))
+      let cols = ''
+      for (let q = 0; q < 8; q++) cols += rect(25.4 + q * 5.2, y - 13.4, 1, 9.4)
+      add(out, 'accent', cols)
+      add(out, 'snow', rect(41.5, y - 11, 5, 7))
+      add(out, 'glow', rect(40, y - 19.6, 8, 2) + circle(42.5, y - 8, 0.4) + circle(45.5, y - 8, 0.4))
+      // Fahnenmasten mit roten Fahnen, Steinlöwen, Klagetrommel im Gestell
+      add(out, 'ink', `M11 ${f(y)} V3 M78 ${f(y)} V3`)
+      add(out, 'accent', `M11 3 q4 -1 8 0 v4.5 q-4 -1 -8 0 Z M78 3 q-4 -1 -8 0 v4.5 q4 -1 8 0 Z`)
+      add(out, 'inkfill', stoneLion(19, y - 4, 4.5, 1) + stoneLion(69, y - 4, 4.5, -1))
+      const dr = standDrum(5, y, 9)
+      add(out, 'ink', dr.frame)
+      add(out, 'accent', dr.drum)
+      add(out, 'inkfill', dr.rim)
       return true
     }
     case 'olympiapark': {
-      hills2(0.72, 'sanft', 0.42, [50, 70], [-8, 6])
-      const ll = linglong(16, H * 0.84, 34)
-      add(out, 'arch', ll.shaft)
-      add(out, 'roof', ll.plates)
-      const cg = congress(30, H * 0.84, 40, 8)
-      add(out, 'arch', cg.body)
-      add(out, 'roof', cg.wave)
-      add(out, 'arch', `M76 ${f(H * 0.84)} Q76 ${f(H * 0.84 - 12)} 91 ${f(H * 0.84 - 12)} Q106 ${f(H * 0.84 - 12)} 106 ${f(H * 0.84)} Z`)
-      add(out, 'ink', `M80 ${f(H * 0.84 - 2)} L88 ${f(H * 0.84 - 11)} M86 ${f(H * 0.84)} L96 ${f(H * 0.84 - 11)} M94 ${f(H * 0.84)} L103 ${f(H * 0.84 - 8)} M80 ${f(H * 0.84 - 8)} L88 ${f(H * 0.84)} M88 ${f(H * 0.84 - 11)} L98 ${f(H * 0.84)}`)
+      hills2(0.7, 'sanft', 0.42, [50, 70], [-8, 6])
+      const y = H * 0.84
       ground(0.84)
+      // Linglong-Turm, daneben Vogelnest mit Stahlgeflecht und Wasserwürfel, Fahnen
+      const ll = linglong(12, y, 36)
+      add(out, 'arch', ll.shaft + ll.glass)
+      add(out, 'inkfill', ll.plates)
+      const bn = birdsNest(37, y, 30, 15)
+      add(out, 'far', bn.shell)
+      add(out, 'arch', bn.shell)
+      let lat = ''
+      for (let bx = 24; bx < 52; bx += 3.6) lat += `M${f(bx)} ${f(y - 1)} L${f(Math.min(50, bx + 5))} ${f(y - 13.5)} M${f(bx + 5)} ${f(y - 1)} L${f(Math.max(24, bx))} ${f(y - 13.5)}`
+      add(out, 'ink', lat)
+      add(out, 'snow', `M28 ${f(y - 15)} Q37 ${f(y - 12.6)} 46 ${f(y - 15)} Z`)
+      const wc = waterCube(55, y, 18, 10, one)
+      add(out, 'wall', wc.box)
+      let bub = ''
+      for (const [bx, by, rr] of [[58, 3, 1.4], [62, 6, 1.1], [66, 3.4, 1.6], [70, 6.6, 1.2], [59.6, 7.4, 0.9], [64, 8.4, 1], [68.4, 8.6, 0.8]] as const) bub += circle(bx, y - by, rr)
+      add(out, 'water', bub)
+      add(out, 'arch', bub)
+      let fl = ''
+      for (const x of [74, 78, 82]) fl += `M${x} ${f(y)} V${f(y - 12)}`
+      add(out, 'ink', fl)
+      add(out, 'accent', `M74 ${f(y - 12)} h3 v2 h-3 Z M82 ${f(y - 12)} h3 v2 h-3 Z`)
+      add(out, 'glow', `M78 ${f(y - 12)} h3 v2 h-3 Z`)
       return true
     }
     case 'akademie': {
-      hills2(0.72, 'sanft', 0.26, [40, 60], [-8, 6])
-      const fw = fireWall(4, H * 0.78, 22, 8, 20)
+      hills2(0.72, 'sanft', 0.24, [40, 60], [-8, 6])
+      add(out, 'accent', pavilion(64, H * 0.4, 9))
+      const y = H * 0.74
+      add(out, 'water', `M-2 ${f(y)} H${f(k.W + 2)} V${f(H + 2)} H-2 Z`)
+      // Vortragshalle mit roten Säulen und großem Dach, Tor links, weiße Brandmauer rechts, Kampferbaum
+      add(out, 'arch', rect(28, y - 10, 32, 10) + rect(6, y - 8, 14, 8))
+      let cols = ''
+      for (let q = 0; q < 6; q++) cols += rect(29.4 + q * 5.8, y - 9.6, 1, 9.6)
+      add(out, 'accent', cols + rect(10.6, y - 6, 4.8, 6))
+      add(out, 'snow', rect(42, y - 6, 4, 6))
+      add(out, 'inkfill', roof(44, y - 9.6, 42, 6.4) + roof(13, y - 7.6, 18, 3.6))
+      add(out, 'glow', rect(40.5, y - 14.2, 7, 1.6) + rect(10.2, y - 7.4, 5.6, 1))
+      const fw = fireWall(63, y, 17, 8, 22)
+      add(out, 'inkfill', roof(71.5, y - 9.4, 12, 3))
       add(out, 'wall', fw.wall)
-      add(out, 'roof', fw.caps + roof(42, H * 0.78 - 8, 30, 8))
-      add(out, 'arch', rect(30, H * 0.78 - 8, 24, 8))
-      add(out, 'accent', pavilion(60, H * 0.42, 9))
-      ground(0.78, true)
-      add(out, 'arch', `M10 ${f(H * 0.92)} Q40 ${f(H * 0.84)} 70 ${f(H * 0.92)} Z`)
+      add(out, 'inkfill', fw.caps)
+      add(out, 'ink', `M${f(71.5)} ${f(y - 4)} m-2 0 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0`)
+      const tr = newTrees()
+      const cp = camphor(23.5, y, 14, one)
+      tr.trunk += cp.trunk
+      tr.under += cp.crown
+      miniTrees(out, tr)
+      // die Orangeninsel im Fluss
+      add(out, 'arch', `M12 ${f(H * 0.92)} Q44 ${f(H * 0.84)} 78 ${f(H * 0.92)} Z`)
       return true
     }
     case 'drachenboot': {
-      hills2(0.6, 'sanft', 0.36, [50, 70], [-8, 6])
-      ground(0.64, true)
-      const b = dragonBoat(6, H * 0.86, 58, 12, 1, one)
-      add(out, 'arch', b.hull)
-      add(out, 'accent', b.red)
-      add(out, 'ink', b.crew)
-      add(out, 'arch', b.heads)
+      hills2(0.48, 'sanft', 0.28, [50, 70], [-8, 6])
+      const yb = H * 0.5
+      ground(0.5, true)
+      // am anderen Ufer: Häuser mit Ziegeldächern und Fenstern, ein Teehaus, eine Weide
+      const t = newTown()
+      for (const [x, w, h] of [[1, 13, 7], [15, 12, 10], [35, 14, 7], [50, 11, 8], [62, 13, 10]] as const) {
+        t.body += rect(x, yb - h, w, h)
+        t.roof += roof(x + w / 2, yb - h + 0.4, w + 3, 3)
+        if (h > 9) t.trim += rect(x - 0.6, yb - h * 0.5, w + 1.2, 0.7)
+        t.win += rect(x + 2, yb - h + 2, 2.2, 1.8) + rect(x + w - 4.2, yb - h + 2, 2.2, 1.8)
+        t.red += rect(x + w / 2 - 1, yb - 3.6, 2, 3.6)
+      }
+      miniTown(out, t)
+      add(out, 'ink', `M30 ${f(yb)} V${f(yb - 13)} M30 ${f(yb - 12)} q-3 3 -4 9 M30 ${f(yb - 12)} q3 3 4 9 M30 ${f(yb - 10)} q-1.5 3 -2 8 M30 ${f(yb - 10)} q1.5 3 2 8`)
+      add(out, 'ink', `M-2 ${f(yb + 0.6)} H${f(k.W + 2)}`)
+      // zwei Boote: hinten klein, vorn groß mit Trommler, Drachenkopf und Ruderern
+      for (const [x, y, len, s, cls] of [[30, H * 0.68, 46, 8, 'arch'], [4, H * 0.95, 66, 12, 'glow']] as const) {
+        const b = dragonBoat(x, y, len, s, 1, one)
+        add(out, cls, b.hull)
+        add(out, 'accent', b.red + b.drum)
+        add(out, 'ink', b.crew)
+        add(out, 'arch', b.heads)
+      }
+      let buoys = ''
+      for (let x = 2; x < 110; x += 5) buoys += circle(x, H * 0.76, 0.6)
+      add(out, 'accent', buoys)
       return true
     }
     case 'flohmarkt': {
-      hills2(0.66, 'sanft', 0.4, [50, 70], [-8, 6])
-      add(out, 'arch', rect(4, H * 0.7 - 16, 26, 16) + rect(32, H * 0.7 - 12, 24, 12))
-      add(out, 'accent', rect(7, H * 0.7 - 10, 20, 2.4) + rect(35, H * 0.7 - 8, 18, 2.4))
-      let wins = ''
-      for (let x = 7; x < 27; x += 4) wins += rect(x, H * 0.7 - 14, 2, 2) + rect(x, H * 0.7 - 6, 2, 2)
-      for (let x = 35; x < 53; x += 4) wins += rect(x, H * 0.7 - 4.5, 2, 2)
-      add(out, 'snow', wins)
-      ground(0.7)
-      add(out, 'glow', `M8 ${f(H * 0.9)} l3 -3 h16 l-3 3 Z`)
-      add(out, 'roof', `M34 ${f(H * 0.9)} l3 -3 h16 l-3 3 Z`)
-      add(out, 'ink', bicycle(12, H * 0.87, 4))
+      hills2(0.6, 'sanft', 0.4, [50, 70], [-8, 6])
+      const yb = H * 0.6
+      ground(0.6)
+      // Wohnheim mit Balkonen und roten Spruchbändern, links die Bibliothek mit Säulen und Kuppel
+      add(out, 'arch', rect(28, yb - 23, 34, 23) + rect(3, yb - 12, 22, 12) + `M10 ${f(yb - 12)} Q14 ${f(yb - 17)} 18 ${f(yb - 12)} Z`)
+      add(out, 'snow', miniWindows(30, 59, yb - 21, yb - 3, 3, 3.6, 1.5, 1.8))
+      let rails = ''
+      for (let q = 0; q < 5; q++) rails += rect(29, yb - 18.6 + q * 3.6, 32, 0.5)
+      add(out, 'inkfill', rails + rect(27.5, yb - 23.7, 35, 0.8) + rect(2.5, yb - 12.7, 23, 0.8))
+      let cols = ''
+      for (let q = 0; q < 6; q++) cols += rect(4.6 + q * 3.6, yb - 10.4, 1.2, 9)
+      add(out, 'snow', cols)
+      add(out, 'accent', rect(30, yb - 17.8, 14, 2.6) + rect(46, yb - 10.6, 13, 2.6))
+      // Laternenmasten mit Spruchband, Sonnenschirme, Decken mit Waren, Händler und Käufer
+      add(out, 'ink', `M20 ${f(H - 4)} V${f(yb - 2)} M70 ${f(H - 4)} V${f(yb - 2)} M20 ${f(yb)} Q45 ${f(yb + 4)} 70 ${f(yb)}`)
+      add(out, 'accent', rect(36, yb + 2.2, 18, 2.6))
+      add(out, 'glow', rect(18.8, yb - 3, 2.4, 1.6) + rect(68.8, yb - 3, 2.4, 1.6))
+      const u1 = umbrella(30, H * 0.8, 11)
+      const u2 = umbrella(62, H * 0.82, 10)
+      add(out, 'ink', u1.stick + u2.stick)
+      add(out, 'accent', u1.canopy)
+      add(out, 'glow', u2.canopy)
+      add(out, 'accent', `M6 ${f(H - 2)} l3 -3.4 h16 l-3 3.4 Z`)
+      add(out, 'glow', `M40 ${f(H - 2)} l3 -3.4 h16 l-3 3.4 Z`)
+      add(out, 'arch', `M74 ${f(H - 2)} l3 -3.4 h14 l-3 3.4 Z`)
+      const w1 = ware(2, 13, H - 4, 6)
+      const w2 = ware(4, 47, H - 4, 6)
+      add(out, 'wall', w1.wall)
+      add(out, 'arch', w2.roof)
+      add(out, 'ink', bicycle(20, H - 4.4, 2.6) + w2.ink)
+      let ppl = ''
+      for (const [x, pose, dir] of [[35, 'sitz', 1], [57, 'steh', -1], [66, 'geh', 1], [84, 'steh', -1]] as const) {
+        const p = figure(x, H - 3, 9, dir, pose)
+        ppl += p.body
+        add(out, 'inkfill', p.head)
+      }
+      add(out, 'ink', ppl)
       return true
     }
   }
