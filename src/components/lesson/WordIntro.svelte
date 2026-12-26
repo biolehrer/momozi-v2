@@ -18,6 +18,7 @@
   // fällt dort weg (listedMeanings).
   // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
   // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
+  import { unfold } from '../../lib/disclose'
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import Popup from '../Popup.svelte'
@@ -93,11 +94,13 @@
         </button>
       </div>
       {#if alsoOpen}
-        {#each ex.more as e, i (i)}<div class="sense">
-            <p class="sense-head">{e.sense}</p>
-            {@render example(e)}
-          </div>{/each}
-        {#if also}<p class="also-line">{also}</p>{/if}
+        <div class="more-open" transition:unfold>
+          {#each ex.more as e, i (i)}<div class="sense">
+              <p class="sense-head">{e.sense}</p>
+              {@render example(e)}
+            </div>{/each}
+          {#if also}<p class="also-line">{also}</p>{/if}
+        </div>
       {/if}
     {/if}
     {#if view.own.length || ex.top}
@@ -175,6 +178,22 @@
   }
   .also-line {
     margin-top: -6px !important;
+  }
+  /* Hülle zum Aufklappen (lib/disclose.ts, unfold): steht wie ihre Kinder direkt in der Spalte, der Abstand des ersten
+     sitzt an ihr */
+  .more-open {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    align-items: inherit;
+    gap: 12px;
+    margin-top: -4px;
+  }
+  .more-open:has(> .also-line:first-child) {
+    margin-top: -6px;
+  }
+  .more-open > :first-child {
+    margin-top: 0 !important;
   }
   /* Beispielsatz zu einer weiteren Bedeutung: die Bedeutung klein darüber, der Satz wie im Kasten */
   .sense {

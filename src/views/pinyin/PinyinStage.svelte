@@ -12,6 +12,7 @@
   // Vergleichen mit den Hilfen der beiden Laute (contrastSounds).
   // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab. Der Abschluss bleibt ruhig, mit einem
   // Häkchen statt Siegel oder Stempel (hier wirkt das eher ablenkend).
+  import { unfold } from '../../lib/disclose'
   import { onDestroy, onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
   import { taskIn, taskOut } from '../../lib/lesson/task-slide'
@@ -298,7 +299,7 @@
                   <span class="hint"><SoundHint text={s.text} /></span>
                 {/if}
               </div>
-              {#if s.more && isOpen}<p class="more"><SoundHint text={s.more} /></p>{/if}
+              {#if s.more && isOpen}<p class="more" transition:unfold><SoundHint text={s.more} /></p>{/if}
               <div class="chips">
                 {#each s.examples as k (k)}<SyllableChip key={k} />{/each}
               </div>
@@ -314,7 +315,7 @@
               <span class="grow">Selbst sprechen <span class="muted small">freiwillig</span></span>
               <span class="chev" class:up={mimicOpen} aria-hidden="true"><Icon name="chevron" size={16} /></span>
             </button>
-            {#if mimicOpen}<SyllableMimic items={mimic} heading={false} />{/if}
+            {#if mimicOpen}<div class="mimic-body" transition:unfold><SyllableMimic items={mimic} heading={false} /></div>{/if}
           </div>
         {/if}
         {#if tooFew}

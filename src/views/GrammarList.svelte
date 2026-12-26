@@ -12,6 +12,7 @@
   // Gegenüberstellungen (ab HSK 3: 把 oder 被? …) stehen obenauf in einer eigenen Liste (splitContrasts), weil man
   // gerade die schwersten Unterschiede gezielt wiederholen will; geübt werden sie mit „Welcher Satz passt?“ und
   // „Umformen“ (lib/lesson/contrast.ts).
+  import { disclose } from '../lib/disclose'
   import { untrack } from 'svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
   import AreaHeader from '../components/AreaHeader.svelte'
@@ -72,7 +73,7 @@
 {#snippet unitCards(list: readonly RuleUnit[])}
   <div class="units">
     {#each list as u (unitKey(u))}
-      <details class="unit {unitHue(u.number, u.level)}" bind:open={unitOpen[unitKey(u)]}>
+      <details class="unit {unitHue(u.number, u.level)}" bind:open={unitOpen[unitKey(u)]} {@attach disclose}>
         <summary class="unit-head">
           <span class="unit-icon" aria-hidden="true">{#if u.icon && isIconName(u.icon)}<Icon name={u.icon} size={22} />{:else}{u.number}{/if}</span>
           <span class="grow">
@@ -138,7 +139,7 @@
     {#if multi}
       <div class="levels">
         {#each levels as lv (lv.level)}
-          <details class="level" bind:open={levelOpen[lv.level]}>
+          <details class="level" bind:open={levelOpen[lv.level]} {@attach disclose}>
             <summary class="level-head">
               <span class="grow">
                 <span class="level-title">HSK {lv.level}</span>
@@ -299,7 +300,7 @@
     color: var(--muted);
     transition: transform 0.15s ease;
   }
-  details[open] > summary > .chev {
+  details[open]:not([data-closing]) > summary > .chev {
     transform: rotate(90deg);
   }
   /* Regeln der Einheit: Zeilen mit Trennlinie unter ihrem Kopf */
