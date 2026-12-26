@@ -6,16 +6,17 @@
 // jede Rolle immer gleich aussieht und sich testen lässt.
 
 import { rollRng, type Pt, type RollLayout } from './roll'
-import { add, archBridge, archMirror, archRail, auditorium, badmintonNet, bankHall, banquetHall, barePoplar, bareTree, bareWillow, beachUmbrella, bench, between, bicycle, bigDrum, birdcage, boats, busStop, cedar, chessGroup, circle, cityGate, cloudStroke, coastRock, coatPerson, columnCypress, commuter, controlTower, cornerTower, couple, courtyard, crapeMyrtle, crescent, crestAt, type Ctx, cumulus, cyclist, dagoba, dancer, donkeyCart, dryingRack, estateGate, f, fan, farmyard, festiveDoor, firecrackers, firework, flagpole, flakes, floodlight, folds, fountainJets, free, fruitStand, fullMoon, gableHouse, gardenPavilion, geese, ginkgo, glassTower, gourd, grandstand, greatWall, gull, hangLantern, herbRack, highrises, hiker, hills, hospital, hutongHouse, iceCart, iceSled, type InkShape, inscriptionStone, jasmine, jianbingCart, junk, kite, lampAt, lantern, lanternString, library, lightString, longPier, loopTower, lotus, lowOrder, lowSpots, magpie, mainBuilding, mandarinDuck, marketHall, massifs, melonCart, metroEntrance, mist, moonTable, mountains, movingTruck, multiArchBridge, nest, osmanthus, pagoda, paifang, parasolTree, pavilion, peachTree, type Peak, type PeakStyle, pennants, persimmonTree, person, plane, planeTree, planter, plumBranch, podium, pomegranate, poplar, potatoStove, rect, redArch, reeds, roof, roseFence, scholarTree, shophouse, shopper, shoreTemple, shoulderPole, signGantry, skater, sky, skyline, slabBlock, slabBridge, snowCaps, snowman, sofaCarry, sportsHall, stall, steam, streetBuilding, summerWillow, swallow, taihuRock, tanghulu, teahouse, teaPicker, terraces, tileHouse, tourBoat, tower, towerCrane, trafficLight, train, traveller, tree, viaduct, water, waterBand, weddingCar, welcomeTent, wheelchair, youngTree, zebra } from './ink'
+import { add, archBridge, foreBank, archMirror, archRail, auditorium, badmintonNet, bankHall, banquetHall, barePoplar, bareTree, bareWillow, beachUmbrella, bench, between, bicycle, bigDrum, birdcage, boats, busStop, cedar, chessGroup, circle, cityGate, cloudStroke, coastRock, coatPerson, columnCypress, commuter, controlTower, cornerTower, couple, courtyard, crapeMyrtle, crescent, crestAt, type Ctx, cumulus, cyclist, dagoba, dancer, donkeyCart, dryingRack, estateGate, f, fan, farmyard, festiveDoor, firecrackers, firework, flagpole, flakes, floodlight, folds, fountainJets, free, fruitStand, fullMoon, gableHouse, gardenPavilion, geese, ginkgo, glassTower, gourd, grandstand, greatWall, gull, hangLantern, herbRack, highrises, hiker, hills, hospital, hutongHouse, iceCart, iceSled, type InkShape, inscriptionStone, jasmine, jianbingCart, junk, kite, lampAt, lantern, lanternString, library, lightString, longPier, loopTower, lotus, lowOrder, lowSpots, magpie, mainBuilding, mandarinDuck, marketHall, massifs, melonCart, metroEntrance, mist, moonTable, mountains, movingTruck, multiArchBridge, nest, osmanthus, pagoda, paifang, parasolTree, pavilion, peachTree, type Peak, type PeakStyle, pennants, persimmonTree, person, plane, planeTree, planter, plumBranch, podium, pomegranate, poplar, potatoStove, rect, redArch, reeds, roof, roseFence, scholarTree, shophouse, shopper, shoreTemple, shoulderPole, signGantry, skater, sky, skyline, slabBlock, slabBridge, snowCaps, snowman, sofaCarry, sportsHall, stall, steam, streetBuilding, summerWillow, swallow, taihuRock, tanghulu, teahouse, teaPicker, terraces, tileHouse, tourBoat, tower, towerCrane, trafficLight, train, traveller, tree, viaduct, water, waterBand, weddingCar, welcomeTent, wheelchair, youngTree, zebra } from './ink'
 
 import { DRAW_HSK4, miniHsk4, SCENES_HSK4, type Hsk4Scene } from './scenery-hsk4'
+import { DRAW_HSK5, isHsk5Scene, miniHsk5, SCENES_HSK5 } from './scenery-hsk5'
 
 export type { InkClass, InkShape } from './ink'
 
 /**
  * Thema einer Rolle: HSK 1 erzählt Lenas erste Wochen (Frühling bis Herbst), HSK 2 ihren Winter und Frühling in Peking
  * (je acht Rollen), HSK 3 ihr zweites Jahr von Mai bis Dezember (zwölf Rollen), HSK 4 ihr drittes Jahr (zwanzig Rollen,
- * gezeichnet in scenery-hsk4.ts). Keine Stufe wiederholt ein Motiv einer früheren. Stufen ohne eigene Bilder nehmen die
+ * gezeichnet in scenery-hsk4.ts), HSK 5 ihr viertes Jahr (32 Rollen in zwei Teilen, scenery-hsk5.ts). Keine Stufe wiederholt ein Motiv einer früheren. Stufen ohne eigene Bilder nehmen die
  * von HSK 1 mit anderem Startwert
  */
 export const SCENES_BY_LEVEL = {
@@ -36,6 +37,7 @@ export const SCENES_BY_LEVEL = {
     'jahresende',
   ],
   4: SCENES_HSK4,
+  5: SCENES_HSK5,
 } as const
 export type SceneKind = (typeof SCENES_BY_LEVEL)[keyof typeof SCENES_BY_LEVEL][number]
 /** die Themen von HSK 1 */
@@ -1647,8 +1649,7 @@ function mondfest(c: Ctx) {
   add(out, 'glow', flowers)
   add(out, 'wall', holes)
   mist(c, 0.48, 0.15)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.02, 220, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.008, 220, H))
+  foreBank(c, 'wiese')
   // unten: die Familie am runden Tisch mit Mondkuchen, Kinder schauen zum Mond, Zierfelsen
   lowSpots(c, 180 + r() * 60, 190, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [2, 4])
@@ -2186,8 +2187,7 @@ function herbstberge(c: Ctx) {
   const br = slabBridge(bx, H * 0.575, H * 0.4, H * 0.05)
   add(out, 'arch', br.piers)
   add(out, 'roof', br.deck)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.02, 220, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.008, 220, H))
+  foreBank(c, 'feld')
   lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4, 5], [1, 4, 0, 2])
     if (k === 0) {
@@ -2434,6 +2434,7 @@ const DRAW: Record<SceneKind, (c: Ctx) => void> = {
   herbstberge,
   jahresende,
   ...DRAW_HSK4,
+  ...DRAW_HSK5,
 }
 
 /** alle Formen der Landschaft einer Rolle, von hinten nach vorn */
@@ -2842,7 +2843,8 @@ export function miniLandscape(unit: number, W: number, H: number, level = 1): In
       break
     }
     default:
-      miniHsk4(kind as Hsk4Scene, { out, W, H, hills2, ground })
+      if (isHsk5Scene(kind)) miniHsk5(kind, { out, W, H, hills2, ground })
+      else miniHsk4(kind as Hsk4Scene, { out, W, H, hills2, ground })
   }
   return out
 }

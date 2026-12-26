@@ -2915,3 +2915,244 @@ export function lowSpots(c: Ctx, from: number, every: number, margin = 40): numb
 export function lowOrder<T>(i: number, once: T[], again: T[]): T {
   return i < once.length ? once[i] : again[(i - once.length) % again.length]
 }
+
+export type Q = [number, number, number?]
+
+/** Glatter Umriss durch Bildpunkte (Catmull-Rom); ein Punkt mit drittem Wert 1 bleibt eine Ecke */
+export function smooth(ps: Q[], closed = true): string {
+  const n = ps.length
+  const at = (i: number) => ps[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))]
+  let d = `M${f(ps[0][0])} ${f(ps[0][1])}`
+  for (let i = 0; i < (closed ? n : n - 1); i++) {
+    const p0 = at(i - 1)
+    const p1 = at(i)
+    const p2 = at(i + 1)
+    const p3 = at(i + 2)
+    const k1 = p1[2] ? 0 : 1 / 6
+    const k2 = p2[2] ? 0 : 1 / 6
+    d += ` C${f(p1[0] + (p2[0] - p0[0]) * k1)} ${f(p1[1] + (p2[1] - p0[1]) * k1)} ${f(p2[0] - (p3[0] - p1[0]) * k2)} ${f(p2[1] - (p3[1] - p1[1]) * k2)} ${f(p2[0])} ${f(p2[1])}`
+  }
+  return closed ? d + ' Z' : d
+}
+
+/** Art des Vordergrunds unter den Stationen */
+export type ForeKind = 'wiese' | 'ufer' | 'feld' | 'hang' | 'sand'
+
+/**
+ * Vordergrund unten statt eines flachen Bandes mit gerader Kante: eine hintere Ebene mit unruhigem Rand in langen,
+ * ungleichen Wellen und eine flachere vordere, auf der die Leute bei 0,975 H stehen. Je nach Art eine Wiese mit
+ * Gras, Büschen und Steinen, ein Ufer mit Sandbänken, Schilf und Wellen, Felder mit Furchen, ein Hang mit Felsen
+ * oder Dünen mit Licht- und Schattenseite. Oben bleibt Platz für die Beschriftungen der Stationen (ab etwa 0,77 H)
+ */
+export function foreBank(c: Ctx, kind: ForeKind) {
+  const { W, H, r, out } = c
+  const wave = (lo: number, hi: number, dip: number, step = [0.22, 0.5]) => {
+    const ps: Q[] = []
+    for (let x = -40; x < W + 40; x += H * (step[0] + r() * step[1])) ps.push([x, H * (lo + r() * (hi - lo) + (r() < 0.22 ? dip : 0))])
+    ps.push([W + 40, H * (lo + r() * (hi - lo))])
+    return ps
+  }
+  const fill = (ps: Q[]) => `${smooth(ps, false)} L${f(ps[ps.length - 1][0])} ${f(H + 2)} L${f(ps[0][0])} ${f(H + 2)} Z`
+  const yAt = (ps: Q[], x: number) => {
+    for (let i = 1; i < ps.length; i++) {
+      if (x <= ps[i][0]) {
+        const t = (x - ps[i - 1][0]) / (ps[i][0] - ps[i - 1][0])
+        return ps[i - 1][1] + (ps[i][1] - ps[i - 1][1]) * (0.5 - Math.cos(t * Math.PI) / 2)
+      }
+    }
+    return ps[ps.length - 1][1]
+  }
+  const tuft = (x: number, y: number, s: number, blades = 4) => {
+    let d = ''
+    for (let k = 0; k < blades + Math.floor(r() * 3); k++) {
+      const a = -Math.PI / 2 + (r() - 0.5) * 1.3
+      const l = s * (0.6 + r() * 0.6)
+      d += `M${f(x + (r() - 0.5) * s * 0.6)} ${f(y)} q${f(Math.cos(a) * l * 0.3)} ${f(Math.sin(a) * l * 0.6)} ${f(Math.cos(a) * l)} ${f(Math.sin(a) * l)}`
+    }
+    return d
+  }
+  const stone = (x: number, y: number, w: number) => {
+    const h = w * (0.4 + r() * 0.25)
+    return smooth([[x - w / 2, y, 1], [x - w * 0.42, y - h * 0.6], [x - w * 0.1, y - h], [x + w * 0.3, y - h * 0.85], [x + w / 2, y, 1]])
+  }
+  const reeds = (x: number, y: number, s: number) => {
+    let d = ''
+    for (let k = 0; k < 5 + Math.floor(r() * 4); k++) {
+      const bx = x + (r() - 0.5) * s * 0.8
+      const l = s * (0.7 + r() * 0.6)
+      const lean = (r() - 0.4) * s * 0.25
+      d += `M${f(bx)} ${f(y)} q${f(lean * 0.3)} ${f(-l * 0.5)} ${f(lean)} ${f(-l)}`
+    }
+    return d
+  }
+  // Pinselstriche am Hang, schräg der Böschung nach
+  const cun = (ps: Q[], every: number, depth: number) => {
+    let d = ''
+    for (let x = r() * every; x < W; x += every * (0.5 + r())) {
+      const y = yAt(ps, x) + H * (0.012 + r() * depth)
+      const l = H * (0.025 + r() * 0.035)
+      d += `M${f(x)} ${f(y)} q${f(l * 0.4)} ${f(l * 0.12)} ${f(l)} ${f(l * 0.3)}`
+    }
+    return d
+  }
+  let grass = ''
+  let stones = ''
+  if (kind === 'ufer') {
+    // Wasser über die ganze Breite, hinten ein fernes Ufer mit Lücken, davor Sandbänke mit Schilf
+    add(out, 'water', `M-40 ${f(H * 0.795)} H${f(W + 40)} V${f(H + 2)} H-40 Z`)
+    let far = ''
+    let banks = ''
+    let mirror = ''
+    // fernes Ufer mit kleinen Bäumen, darunter ihr Spiegelbild als waagrechte Striche
+    let farTrees = ''
+    for (let x = -40 + r() * 60; x < W + 40; ) {
+      const w = H * (0.8 + r() * 1.6)
+      const y = H * (0.805 + r() * 0.01)
+      far += smooth([[x, y + H * 0.01, 1], [x + w * 0.12, y - H * 0.002], [x + w * 0.55, y - H * (0.008 + r() * 0.01)], [x + w * 0.9, y], [x + w, y + H * 0.01, 1]])
+      for (let tx = x + w * 0.15; tx < x + w * 0.85; tx += H * (0.05 + r() * 0.12)) {
+        const s = H * (0.008 + r() * 0.008)
+        farTrees += circle(tx, y - s * 0.6, s) + circle(tx + s * 0.8, y - s * 0.3, s * 0.7)
+        mirror += `M${f(tx - s)} ${f(y + H * 0.018)} h${f(s * 2.4)}`
+      }
+      mirror += `M${f(x + w * 0.1)} ${f(y + H * 0.016)} h${f(w * 0.8)} M${f(x + w * 0.25)} ${f(y + H * 0.024)} h${f(w * 0.45)}`
+      x += w + H * (0.15 + r() * 0.5)
+    }
+    add(out, 'inkfill', farTrees)
+    for (let x = r() * H * 0.8; x < W + 40; ) {
+      const w = H * (0.35 + r() * 0.8)
+      const y = H * (0.85 + r() * 0.03)
+      const top = H * (0.012 + r() * 0.012)
+      banks += smooth([[x, y, 1], [x + w * 0.2, y - top * 0.7], [x + w * 0.55, y - top], [x + w * 0.85, y - top * 0.5], [x + w, y, 1]])
+      mirror += `M${f(x + w * 0.15)} ${f(y + H * 0.008)} h${f(w * 0.6)} M${f(x + w * 0.3)} ${f(y + H * 0.016)} h${f(w * 0.35)}`
+      if (r() < 0.75) grass += reeds(x + w * (r() < 0.5 ? 0.1 : 0.85), y - top * 0.3, H * (0.04 + r() * 0.03))
+      x += w + H * (0.4 + r() * 1.1)
+    }
+    add(out, 'far', far)
+    add(out, 'mid', banks)
+    add(out, 'farline', banks + mirror)
+    let rip = ''
+    let swell = ''
+    for (let x = r() * 30; x < W; x += 22 + r() * 46) rip += `M${f(x)} ${f(H * (0.81 + r() * 0.1))} h${f(H * (0.02 + r() * 0.05))}`
+    for (let x = r() * 80; x < W; x += 70 + r() * 120) {
+      const y = H * (0.83 + r() * 0.08)
+      const l = H * (0.08 + r() * 0.12)
+      swell += `M${f(x)} ${f(y)} q${f(l * 0.25)} ${f(-H * 0.004)} ${f(l * 0.5)} 0 t${f(l * 0.5)} 0`
+    }
+    add(out, 'ripple', rip)
+    add(out, 'farline', swell)
+    const front = wave(0.915, 0.94, 0)
+    add(out, 'ground', fill(front))
+    add(out, 'farline', smooth(front, false))
+    for (let x = r() * 80; x < W; x += 110 + r() * 200) grass += reeds(x, yAt(front, x) + 1, H * (0.035 + r() * 0.025))
+    for (let k = 0; k < W / 400; k++) {
+      const x = r() * W
+      stones += stone(x, yAt(front, x) + H * 0.01, H * (0.025 + r() * 0.03))
+    }
+  } else if (kind === 'sand') {
+    // Dünen: flache Luvseite, scharfer Kamm, steile Leeseite im Schatten; Rippeln auf der Lichtseite
+    for (const [yb, hMin, hVar, cls] of [[0.83, 0.035, 0.035, 'mid'], [0.925, 0.025, 0.025, 'ground']] as const) {
+      const ps: Q[] = [[-40, H * yb + 2]]
+      let shade = ''
+      let ripples = ''
+      for (let x = -40 + r() * H * 0.2; x < W + 40; ) {
+        const w = H * (0.35 + r() * 0.45)
+        const hg = H * (hMin + r() * hVar)
+        const y0 = H * yb
+        const cx = x + w * (0.6 + r() * 0.12)
+        const cy = y0 - hg
+        const lee: Q = [cx + w * 0.12, y0 - hg * 0.45]
+        ps.push([x + w * 0.3, y0 - hg * 0.4], [cx - w * 0.06, cy + hg * 0.06], [cx, cy, 1], lee, [x + w, y0 + 1])
+        shade += smooth([[cx, cy, 1], lee, [x + w, y0 + 1, 1], [x + w * 0.88, y0 + hg * 0.15], [cx + w * 0.03, cy + hg * 0.55]])
+        for (let k = 1; k <= 3; k++) {
+          const t = k / 4
+          const rx = cx - (cx - x) * t
+          const ry = cy + hg * t * 0.8 + H * 0.006
+          ripples += `M${f(rx - w * 0.08)} ${f(ry + H * 0.004)} q${f(w * 0.06)} ${f(-H * 0.006)} ${f(w * 0.14)} ${f(-H * 0.003)}`
+        }
+        x += w * (0.85 + r() * 0.3)
+      }
+      ps.push([W + 40, H * yb + 2])
+      add(out, cls, fill(ps))
+      add(out, 'inkfill', shade)
+      add(out, 'farline', ripples)
+    }
+  } else {
+    // Wiese, Feld oder Hang: hintere Böschung mit Senken
+    const back = kind === 'hang' ? wave(0.78, 0.84, 0.02, [0.3, 0.6]) : wave(0.775, 0.83, kind === 'feld' ? 0.02 : 0.05)
+    add(out, 'mid', fill(back))
+    add(out, 'farline', smooth(back, false))
+    if (kind === 'feld') {
+      // Felder nebeneinander, Grenzen schräg in die Tiefe, in jedem Furchen oder Reihen junger Pflanzen
+      let furrows = ''
+      let bounds = ''
+      let crops = ''
+      for (let x = -20 + r() * 40, k = 0; x < W + 20; k++) {
+        const w = H * (0.5 + r() * 0.9)
+        const lean = (r() - 0.5) * H * 0.2
+        bounds += `M${f(x)} ${f(yAt(back, x) + 2)} Q${f(x + lean * 0.4)} ${f(H * 0.88)} ${f(x + lean)} ${f(H * 0.93)}`
+        for (let y = 0.014; y < 0.15; y += 0.014) {
+          const x0 = x + lean * (y / 0.15) + H * 0.01
+          const x1 = x + w + lean * (y / 0.15) - H * 0.01
+          const yy0 = yAt(back, x0) + H * y
+          const yy1 = yAt(back, x1) + H * y
+          if (Math.max(yy0, yy1) > H * 0.925) break
+          if (k % 3 === 1) {
+            for (let px = x0; px < x1; px += H * 0.03) crops += `M${f(px)} ${f(yy0 + (yy1 - yy0) * ((px - x0) / (x1 - x0)))} v${f(-H * 0.008)}`
+          } else furrows += `M${f(x0)} ${f(yy0)} L${f(x1)} ${f(yy1)}`
+        }
+        x += w
+      }
+      add(out, 'farline', furrows + bounds)
+      add(out, 'twig', crops)
+    } else {
+      add(out, 'farline', cun(back, kind === 'hang' ? 70 : 90, 0.02))
+      // Büsche auf der Wiese, Felsbrocken am Hang
+      let bush = ''
+      let rock = ''
+      let top = ''
+      let dark = ''
+      let rockCun = ''
+      for (let x = r() * 200; x < W; x += (kind === 'hang' ? 160 : 260) + r() * 260) {
+        const y = yAt(back, x) + H * 0.01
+        if (kind === 'hang') {
+          // kantiger Felsblock: Körper, helle Deckfläche, Schattenseite rechts, ein paar Risse
+          const w = H * (0.14 + r() * 0.16)
+          const h = H * (0.045 + r() * 0.035)
+          const b = y + H * 0.012
+          const p1: Q = [x - w * 0.5, b, 1]
+          const p2: Q = [x - w * 0.42, b - h * 0.55, 1]
+          const p3: Q = [x - w * 0.18, b - h, 1]
+          const p4: Q = [x + w * 0.16, b - h * 0.92, 1]
+          const p5: Q = [x + w * 0.36, b - h * 0.6, 1]
+          const p6: Q = [x + w * 0.5, b, 1]
+          rock += smooth([p1, p2, p3, p4, p5, p6])
+          top += smooth([p2, p3, p4, [x + w * 0.1, b - h * 0.7, 1], [x - w * 0.3, b - h * 0.5, 1]])
+          dark += smooth([p4, p5, p6, [x + w * 0.12, b, 1], [x + w * 0.08, b - h * 0.55, 1]])
+          rockCun += `M${f(x - w * 0.22)} ${f(b - h * 0.45)} l${f(w * 0.05)} ${f(h * 0.4)} M${f(x - w * 0.02)} ${f(b - h * 0.62)} l${f(w * 0.03)} ${f(h * 0.3)} l${f(-w * 0.02)} ${f(h * 0.25)}`
+          if (r() < 0.6) grass += tuft(x + w * (r() < 0.5 ? -0.48 : 0.48), b, H * 0.03)
+        } else {
+          const s = H * (0.025 + r() * 0.02)
+          bush += circle(x, y - s * 0.5, s) + circle(x + s * 0.9, y - s * 0.3, s * 0.75) + circle(x - s * 0.8, y - s * 0.25, s * 0.65)
+        }
+      }
+      add(out, 'arch', rock)
+      add(out, 'ground', top)
+      add(out, 'inkfill', dark)
+      add(out, 'farline', rock + rockCun)
+      add(out, 'inkfill', bush)
+    }
+    for (let x = r() * 50; x < W; x += (kind === 'feld' ? 160 : 60) + r() * 110) grass += tuft(x, yAt(back, x) + 1, H * (0.022 + r() * 0.02))
+    const front = wave(0.9, 0.935, 0.015)
+    add(out, 'ground', fill(front))
+    add(out, 'farline', smooth(front, false))
+    for (let x = r() * 80; x < W; x += 90 + r() * 160) grass += tuft(x, yAt(front, x) + 1, H * (0.028 + r() * 0.02))
+    const nStones = kind === 'hang' ? W / 160 : W / 360
+    for (let k = 0; k < nStones; k++) {
+      const x = r() * W
+      const ps = r() < 0.5 ? back : front
+      stones += stone(x, yAt(ps, x) + H * 0.012, H * (0.03 + r() * 0.05))
+    }
+  }
+  add(out, 'arch', stones)
+  add(out, 'twig', grass)
+}
