@@ -792,6 +792,11 @@ Eine Stufe in zwei Teilen (ab HSK 5) misst jeden Teil wie eine eigene Stufe, sob
 
 Ab HSK 5 gilt außerdem eine Regel fürs Register: Jeder Zeitungsartikel und jeder Podcast enthält mindestens zwei verschiedene schriftsprachliche Bindewörter (因此 然而 由于 甚至 于是 对于 此外 尤其 并且 不仅 即使 尽管 否则 无论 随着 偶尔; `CONNECTIVES` ohne 但是, 虽然, 而且 und 使). Die HSK-Prüfung schreibt ab Stufe 5 mit diesen Wörtern, also sollen die geschriebenen Texte der App es auch.
 
+Ebenfalls ab HSK 5 misst sie über die Grenzen hinweg, denn Regel 3 zählt nur, ob ein Wort der Stufe davor überhaupt vorkommt (davor erscheinen diese Regeln als Hinweise):
+
+- Jede Regelkarte der Stufe davor kommt in mindestens drei Lektionen dieser Stufe wieder, gemessen wie oben an Schlüsselwörtern oder Mustern, über die ganze Stufe, sobald alle Teile fertig sind. Jede Regelkarte von Teil 1 kommt in mindestens drei Lektionen von Teil 2 wieder.
+- Jedes Bindewort aus `CONNECTIVES` (die Liste oben mit 但是, 虽然, 而且 und 使) steht in mindestens zehn Lernsätzen der Stufe und in jedem Teil in mindestens fünf.
+
 ## Übungsteile: wie viel Neues ein Teil bringt
 
 Jede neue Lektion ist in Teile gegliedert (`parts`), ein Teil dauert etwa 5 bis 7 Minuten. Für die Gliederung gelten feste Grenzen; die Inhaltsprüfung kontrolliert sie (`scripts/content/part-rules.ts`):
