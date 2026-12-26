@@ -5,6 +5,8 @@
 //   1. Pinyin in Klammern direkt dahinter, etwa „关系 (guānxi)“: Die Lesung steht schon im Text. Mit Pinyin über den
 //      Zeichen blendet die App die Klammer aus, sonst stünde dasselbe zweimal da.
 //   2. Die Stelle ist ein Satz des Kurses: Pinyin wie beim Satz selbst (mit den gesprochenen Tönen von 一 und 不).
+//      Beispielsätze der Karte „Neues Wort“ (content/hskN/word-examples.json) haben kein gesprochenes Pinyin, nur ihre
+//      Wörter: Die Silben kommen aus den Wortschlüsseln, die Töne von 一, 不 und 个 und der 3.-Ton-Sandhi wie bei 3.
 //   3. Zerlegung in Wörter aus den geprüften Listen: möglichst wenige Wörter, bei Gleichstand möglichst viele aus dem
 //      Kurs (HSK-Listen bis zur Stufe des Texts und Zusatzwörter). Für Zeichenfolgen, die es im Kurs nicht gibt,
 //      zählen die übrigen HSK-Listen. Ergeben gleich gute Zerlegungen verschiedenes Pinyin (ein Wort mit mehreren
@@ -43,7 +45,8 @@ export type TextPart =
 export interface SentenceLike {
   zh: string
   words: readonly string[]
-  spoken: string
+  /** gesprochenes Pinyin wie bei den Lernsätzen; fehlt es (Beispielsätze), gelten die Lesungen der Wörter */
+  spoken?: string
 }
 
 /** Nachschlagen für chinesische Stellen einer HSK-Stufe */
@@ -301,11 +304,57 @@ function fromWords(run: readonly string[], reader: ZhReader): Reading | { proble
   return problem ? { problem } : { ...spokenReading(run, cited, syls), lens }
 }
 
+/**
+ * Silben einer Stelle aus festen Wörtern (Schlüssel wie "还|hai2"): wie fromWords, nur ohne Suche nach der Zerlegung.
+ * Die Lesung kommt aus der Liste (Namen groß: Lìnà), bei Formen ("帮|bang1|帮忙", "看看|kan4 kan5") aus dem Schlüssel.
+ */
+function fromKeys(run: readonly string[], keys: readonly string[], reader: ZhReader): Reading | { problem: string } {
+  const cited: string[] = []
+  const syls: string[] = []
+  const lens: number[] = []
+  let k = 0
+  let segs: string[] = []
+  let clause: string[] = []
+  const flush = (): string | undefined => {
+    if (!segs.length) return
+    const spoken = spokenTones(segs, clause)
+    if ('problem' in spoken) return spoken.problem
+    cited.push(...clause)
+    syls.push(...spoken.syls)
+    lens.push(...segs.map((seg) => [...seg].length))
+    segs = []
+    clause = []
+  }
+  for (let i = 0; i < run.length; ) {
+    if (!isHanChar(run[i])) {
+      const problem = flush()
+      if (problem) return { problem }
+      cited.push('')
+      syls.push('')
+      i++
+      continue
+    }
+    const key = keys[k++] ?? ''
+    const [hanzi = '', pinyin = ''] = key.split('|')
+    const chars = [...hanzi]
+    const read = splitNumeric(reader.word(key)?.n ?? pinyin)
+    if (!chars.length || read.length !== chars.length || run.slice(i, i + chars.length).join('') !== hanzi)
+      return { problem: `Wort ${k} („${hanzi}“) passt nicht zu den Zeichen` }
+    segs.push(hanzi)
+    clause.push(...read)
+    i += chars.length
+  }
+  if (k !== keys.length) return { problem: 'mehr Wörter als Zeichen' }
+  const problem = flush()
+  return problem ? { problem } : { ...spokenReading(run, cited, syls), lens }
+}
+
 /** Silben einer Stelle, die ein Satz des Kurses ist (Satzzeichen dürfen fehlen oder anders sein) */
-function fromSentence(run: readonly string[], reader: ZhReader): Reading | null {
+function fromSentence(run: readonly string[], reader: ZhReader): Reading | { problem: string } | null {
   const s = reader.sentenceOf(plainHanzi(run.join('')))
   if (!s) return null
-  const words = sentenceParts(s, reader.word).flatMap((p) => (p.kind === 'word' ? [p.chars] : []))
+  if (s.spoken === undefined) return fromKeys(run, s.words, reader)
+  const words = sentenceParts({ ...s, spoken: s.spoken }, reader.word).flatMap((p) => (p.kind === 'word' ? [p.chars] : []))
   const said = words.flat()
   let k = 0
   const at = run.map((ch) => (isHanChar(ch) ? said[k++] : undefined))
