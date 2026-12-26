@@ -12014,6 +12014,747 @@
       }
     },
     {
+      "id": "h5-st17",
+      "title": "Immer geradeaus",
+      "scene": "Lenas Schwester geht allein in die Hutongs und verlässt sich ganz auf ihr Handy.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st17-01",
+          "zh": "星期一，丽娜下午去上班了，妹妹决定一个人去看胡同。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "丽娜|li4 na4",
+            "下午|xia4 wu3",
+            "去|qu4",
+            "上班|shang4 ban1",
+            "了|le5",
+            "妹妹|mei4 mei5",
+            "决定|jue2 ding4",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "去|qu4",
+            "看|kan4",
+            "胡同|hu2 tong4"
+          ],
+          "spoken": "xing1 qi1/yi1 , li4 na4/xia4 wu3/qu4/shang4 ban1/le5 , mei4 mei5/jue2 ding4/yi2/ge5/ren2/qu4/kan4/hu2 tong4 .",
+          "de": "Am Montagnachmittag war Lena bei der Arbeit, und ihre Schwester beschloss, allein die Hutongs anzuschauen.",
+          "lit": "Am Montag ging Lena nachmittags arbeiten, die jüngere Schwester beschloss, allein die Gassen anzuschauen."
+        },
+        {
+          "id": "h5-st17-02",
+          "zh": "她在手机上找好了路线：先坐地铁，再步行过去。",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "找|zhao3",
+            "好|hao3",
+            "了|le5",
+            "路线|lu4 xian4",
+            "先|xian1",
+            "坐|zuo4",
+            "地铁|di4 tie3",
+            "再|zai4",
+            "步行|bu4 xing2",
+            "过去|guo4 qu4"
+          ],
+          "spoken": "ta1/zai4/shou3 ji1/shang5/zhao2/hao3/le5/lu4 xian4 : xian1/zuo4/di4 tie3 , zai4/bu4 xing2/guo4 qu5 .",
+          "de": "Im Handy suchte sie sich eine Route heraus: erst mit der U-Bahn, dann zu Fuß weiter.",
+          "lit": "Sie hatte auf dem Handy die Route gut gefunden: zuerst U-Bahn fahren, dann zu Fuß hingehen."
+        },
+        {
+          "id": "h5-st17-03",
+          "zh": "丽娜说过，胡同里的路很复杂，不认识路的时候最好问问别人。可是妹妹觉得有手机就够了，用不着问。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "过|guo5",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "的|de5",
+            "路|lu4",
+            "很|hen3",
+            "复杂|fu4 za2",
+            "不|bu4",
+            "认识|ren4 shi5",
+            "路|lu4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "最好|zui4 hao3",
+            "问问|wen4 wen5",
+            "别人|bie2 ren2",
+            "可是|ke3 shi4",
+            "妹妹|mei4 mei5",
+            "觉得|jue2 de5",
+            "有|you3",
+            "手机|shou3 ji1",
+            "就|jiu4",
+            "够|gou4",
+            "了|le5",
+            "用|yong4",
+            "不|bu4",
+            "着|zhao2",
+            "问|wen4"
+          ],
+          "spoken": "li4 na4/shuo1/guo5 , hu2 tong4/li3/de5/lu4/hen3/fu4 za2 , bu2/ren4 shi5/lu4/de5/shi2 hou5/zui4 hao3/wen4 wen5/bie2 ren2 . ke3 shi4/mei4 mei5/jue2 de5/you2/shou3 ji1/jiu4/gou4/le5 , yong4/bu4/zhao2/wen4 .",
+          "de": "Lena hatte gesagt, die Wege in den Hutongs seien verwickelt, und wenn man sich nicht auskenne, solle man lieber fragen. Aber die Schwester fand, das Handy reiche, Fragen sei unnötig.",
+          "lit": "Lena hatte gesagt, die Wege in den Gassen seien kompliziert, wenn man den Weg nicht kenne, frage man am besten andere. Aber die jüngere Schwester fand, ein Handy genüge, Fragen sei nicht nötig."
+        },
+        {
+          "id": "h5-st17-04",
+          "para": true,
+          "zh": "手机上说，先朝东走，再沿着一条小胡同一直往前走。",
+          "words": [
+            "手机|shou3 ji1",
+            "上|shang4",
+            "说|shuo1",
+            "先|xian1",
+            "朝|chao2",
+            "东|dong1",
+            "走|zou3",
+            "再|zai4",
+            "沿|yan2",
+            "着|zhe5",
+            "一|yi1",
+            "条|tiao2",
+            "小|xiao3",
+            "胡同|hu2 tong4",
+            "一直|yi4 zhi2",
+            "往|wang3",
+            "前|qian2",
+            "走|zou3"
+          ],
+          "spoken": "shou3 ji1/shang5/shuo1 , xian1/chao2/dong1/zou3 , zai4/yan2/zhe5/yi4/tiao2/xiao3/hu2 tong4/yi4 zhi2/wang3/qian2/zou3 .",
+          "de": "Das Handy sagte: erst nach Osten, dann immer eine kleine Gasse entlang.",
+          "lit": "Auf dem Handy stand, zuerst nach Osten gehen, dann entlang einer kleinen Gasse immer geradeaus gehen."
+        },
+        {
+          "id": "h5-st17-05",
+          "zh": "她跟着手机走了半个小时，四周的房子看起来都一样。",
+          "words": [
+            "她|ta1",
+            "跟|gen1",
+            "着|zhe5",
+            "手机|shou3 ji1",
+            "走|zou3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "四周|si4 zhou1",
+            "的|de5",
+            "房子|fang2 zi5",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "都|dou1",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "ta1/gen1/zhe5/shou3 ji1/zou3/le5/ban4/ge5/xiao3 shi2 , si4 zhou1/de5/fang2 zi5/kan4/qi3 lai5/dou1/yi2 yang4 .",
+          "de": "Eine halbe Stunde folgte sie dem Handy, und ringsum sahen alle Häuser gleich aus.",
+          "lit": "Sie folgte dem Handy eine halbe Stunde, die Häuser ringsum sahen alle gleich aus."
+        },
+        {
+          "id": "h5-st17-06",
+          "zh": "走着走着，手机突然没电了，地图也打不开了。",
+          "words": [
+            "走|zou3",
+            "着|zhe5",
+            "走|zou3",
+            "着|zhe5",
+            "手机|shou3 ji1",
+            "突然|tu1 ran2",
+            "没|mei2",
+            "电|dian4",
+            "了|le5",
+            "地图|di4 tu2",
+            "也|ye3",
+            "打|da3",
+            "不|bu4",
+            "开|kai1",
+            "了|le5"
+          ],
+          "spoken": "zou3/zhe5/zou3/zhe5 , shou3 ji1/tu1 ran2/mei2/dian4/le5 , di4 tu2/ye2/da3/bu4/kai1/le5 .",
+          "de": "Mitten im Gehen war plötzlich der Akku leer, und die Karte ging auch nicht mehr auf.",
+          "lit": "Beim Gehen und Gehen hatte das Handy plötzlich keinen Strom mehr, die Karte ließ sich auch nicht mehr öffnen."
+        },
+        {
+          "id": "h5-st17-07",
+          "zh": "她这才发现，自己已经迷路了。",
+          "words": [
+            "她|ta1",
+            "这|zhe4",
+            "才|cai2",
+            "发现|fa1 xian4",
+            "自己|zi4 ji3",
+            "已经|yi3 jing1",
+            "迷路|mi2 lu4",
+            "了|le5"
+          ],
+          "spoken": "ta1/zhe4/cai2/fa1 xian4 , zi4 ji2/yi3 jing1/mi2 lu4/le5 .",
+          "de": "Erst jetzt merkte sie, dass sie sich verlaufen hatte.",
+          "lit": "Erst da entdeckte sie, dass sie sich schon verlaufen hatte."
+        },
+        {
+          "id": "h5-st17-08",
+          "para": true,
+          "zh": "她四处看了看，胡同里一个人也没有。",
+          "words": [
+            "她|ta1",
+            "四处|si4 chu4",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "ta1/si4 chu4/kan4/le5/kan4 , hu2 tong4/li3/yi2/ge5/ren2/ye3/mei2 you3 .",
+          "de": "Sie schaute sich nach allen Seiten um, in der Gasse war kein Mensch.",
+          "lit": "Sie sah sich überall um, in der Gasse war kein einziger Mensch."
+        },
+        {
+          "id": "h5-st17-09",
+          "zh": "她想顺着来的路走回去，可是胡同不是直的，绕来绕去，她又回到了刚才的地方。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "顺|shun4",
+            "着|zhe5",
+            "来|lai2",
+            "的|de5",
+            "路|lu4",
+            "走|zou3",
+            "回去|hui2 qu4",
+            "可是|ke3 shi4",
+            "胡同|hu2 tong4",
+            "不|bu4",
+            "是|shi4",
+            "直|zhi2",
+            "的|de5",
+            "绕|rao4",
+            "来|lai2",
+            "绕|rao4",
+            "去|qu4",
+            "她|ta1",
+            "又|you4",
+            "回|hui2",
+            "到|dao4",
+            "了|le5",
+            "刚才|gang1 cai2",
+            "的|de5",
+            "地方|di4 fang5"
+          ],
+          "spoken": "ta1/xiang3/shun4/zhe5/lai2/de5/lu4/zou3/hui2 qu5 , ke3 shi4/hu2 tong4/bu2/shi4/zhi2/de5 , rao4/lai2/rao4/qu4 , ta1/you4/hui2/dao4/le5/gang1 cai2/de5/di4 fang5 .",
+          "de": "Sie wollte den Weg zurückgehen, den sie gekommen war, aber die Gassen waren nicht gerade, und nach vielem Hin und Her stand sie wieder an derselben Stelle.",
+          "lit": "Sie wollte den Weg, den sie gekommen war, entlang zurückgehen, aber die Gassen waren nicht gerade, sie ging herum und herum und kam wieder an den Ort von eben zurück."
+        },
+        {
+          "id": "h5-st17-10",
+          "zh": "这时候，一位拿着扇子的老人慢慢地朝她走了过来。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "一|yi1",
+            "位|wei4",
+            "拿|na2",
+            "着|zhe5",
+            "扇子|shan4 zi5",
+            "的|de5",
+            "老人|lao3 ren2",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "朝|chao2",
+            "她|ta1",
+            "走|zou3",
+            "了|le5",
+            "过来|guo4 lai2"
+          ],
+          "spoken": "zhe4/shi2 hou5 , yi2/wei4/na2/zhe5/shan4 zi5/de5/lao3 ren2/man4/man4/de5/chao2/ta1/zou3/le5/guo4 lai5 .",
+          "de": "Da kam ein alter Mann mit einem Fächer langsam auf sie zu.",
+          "lit": "In diesem Moment kam ein alter Mann, der einen Fächer hielt, langsam auf sie zugegangen."
+        },
+        {
+          "id": "h5-st17-11",
+          "para": true,
+          "zh": "老人的腿受过伤，行走还有点儿慢，可是他一定要送她出去。",
+          "words": [
+            "老人|lao3 ren2",
+            "的|de5",
+            "腿|tui3",
+            "受|shou4",
+            "过|guo5",
+            "伤|shang1",
+            "行走|xing2 zou3",
+            "还|hai2",
+            "有点儿|you3 dian3 r5",
+            "慢|man4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "送|song4",
+            "她|ta1",
+            "出去|chu1 qu4"
+          ],
+          "spoken": "lao3 ren2/de5/tui3/shou4/guo5/shang1 , xing2 zou3/hai2/you2 dian3 r5/man4 , ke3 shi4/ta1/yi2 ding4/yao4/song4/ta1/chu1 qu5 .",
+          "de": "Der alte Mann hatte sich am Bein verletzt und ging noch etwas langsam, aber er bestand darauf, sie hinauszubringen.",
+          "lit": "Das Bein des alten Mannes war verletzt worden, das Gehen war noch etwas langsam, aber er wollte sie unbedingt hinausbringen."
+        },
+        {
+          "id": "h5-st17-12",
+          "zh": "他们沿着胡同走了很久，老人一边扇扇子，一边给她介绍哪个院子有多少年了。",
+          "words": [
+            "他们|ta1 men5",
+            "沿|yan2",
+            "着|zhe5",
+            "胡同|hu2 tong4",
+            "走|zou3",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "老人|lao3 ren2",
+            "一边|yi4 bian1",
+            "扇|shan1",
+            "扇子|shan4 zi5",
+            "一边|yi4 bian1",
+            "给|gei3",
+            "她|ta1",
+            "介绍|jie4 shao4",
+            "哪个|na3 ge5",
+            "院子|yuan4 zi5",
+            "有|you3",
+            "多少|duo1 shao5",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "ta1 men5/yan2/zhe5/hu2 tong4/zou3/le5/hen2/jiu3 , lao3 ren2/yi4 bian1/shan1/shan4 zi5 , yi4 bian1/gei3/ta1/jie4 shao4/na3 ge5/yuan4 zi5/you3/duo1 shao5/nian2/le5 .",
+          "de": "Lange gingen sie die Gassen entlang. Der alte Mann fächelte sich zu und erzählte ihr dabei, wie alt jeder Hof war.",
+          "lit": "Sie gingen lange entlang der Gassen, der alte Mann fächelte mit dem Fächer und stellte ihr dabei vor, wie viele Jahre welcher Hof hatte."
+        },
+        {
+          "id": "h5-st17-13",
+          "zh": "最后，他们走到了一条大街上，老人在一家包子店门口停了下来。这家店的名字，妹妹在播客里听过很多次。",
+          "words": [
+            "最后|zui4 hou4",
+            "他们|ta1 men5",
+            "走|zou3",
+            "到|dao4",
+            "了|le5",
+            "一|yi1",
+            "条|tiao2",
+            "大|da4",
+            "街|jie1",
+            "上|shang4",
+            "老人|lao3 ren2",
+            "在|zai4",
+            "一|yi1",
+            "家|jia1",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "门口|men2 kou3",
+            "停|ting2",
+            "了|le5",
+            "下来|xia4 lai2",
+            "这|zhe4",
+            "家|jia1",
+            "店|dian4",
+            "的|de5",
+            "名字|ming2 zi5",
+            "妹妹|mei4 mei5",
+            "在|zai4",
+            "播客|bo1 ke4",
+            "里|li3",
+            "听|ting1",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "次|ci4"
+          ],
+          "spoken": "zui4 hou4 , ta1 men5/zou3/dao4/le5/yi4/tiao2/da4/jie1/shang5 , lao3 ren2/zai4/yi4/jia1/bao1 zi5/dian4/men2 kou3/ting2/le5/xia4 lai5 . zhe4/jia1/dian4/de5/ming2 zi5 , mei4 mei5/zai4/bo1 ke4/li3/ting1/guo5/hen3/duo1/ci4 .",
+          "de": "Schließlich kamen sie auf eine große Straße, und vor einem Baozi-Laden blieb der alte Mann stehen. Den Namen des Ladens hatte die Schwester im Podcast schon oft gehört.",
+          "lit": "Zuletzt gingen sie bis auf eine große Straße, der alte Mann hielt vor der Tür eines Baozi-Ladens an. Den Namen dieses Ladens hatte die jüngere Schwester im Podcast viele Male gehört."
+        },
+        {
+          "id": "h5-st17-14",
+          "para": true,
+          "zh": "店里的人一看见他们，就跑了出来。妹妹认出来了，是浩然！",
+          "words": [
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "一|yi1",
+            "看见|kan4 jian4",
+            "他们|ta1 men5",
+            "就|jiu4",
+            "跑|pao3",
+            "了|le5",
+            "出来|chu1 lai2",
+            "妹妹|mei4 mei5",
+            "认|ren4",
+            "出来|chu1 lai2",
+            "了|le5",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "dian4/li5/de5/ren2/yi2/kan4 jian4/ta1 men5 , jiu4/pao3/le5/chu1 lai5 . mei4 mei5/ren4/chu1 lai5/le5 , shi4/hao4 ran2 !",
+          "de": "Kaum sah man sie im Laden, kam jemand herausgelaufen. Die Schwester erkannte ihn: Haoran!",
+          "lit": "Sobald die Person im Laden sie sah, lief sie heraus. Die jüngere Schwester erkannte es: Es war Haoran!"
+        },
+        {
+          "id": "h5-st17-15",
+          "zh": "原来，老人是浩然的爸爸。过年的时候，丽娜给他看过妹妹的照片，所以他一眼就认出了她。",
+          "words": [
+            "原来|yuan2 lai2",
+            "老人|lao3 ren2",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "丽娜|li4 na4",
+            "给|gei3",
+            "他|ta1",
+            "看|kan4",
+            "过|guo5",
+            "妹妹|mei4 mei5",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "所以|suo3 yi3",
+            "他|ta1",
+            "一|yi1",
+            "眼|yan3",
+            "就|jiu4",
+            "认|ren4",
+            "出|chu1",
+            "了|le5",
+            "她|ta1"
+          ],
+          "spoken": "yuan2 lai2 , lao3 ren2/shi4/hao4 ran2/de5/ba4 ba5 . guo4 nian2/de5/shi2 hou5 , li4 na4/gei3/ta1/kan4/guo5/mei4 mei5/de5/zhao4 pian4 , suo2 yi3/ta1/yi4/yan3/jiu4/ren4/chu1/le5/ta1 .",
+          "de": "Der alte Mann war nämlich Haorans Vater. Zum Frühlingsfest hatte Lena ihm Fotos ihrer Schwester gezeigt, darum hatte er sie auf den ersten Blick erkannt.",
+          "lit": "Es stellte sich heraus, der alte Mann war Haorans Vater. Zum Neujahr hatte Lena ihm Fotos der jüngeren Schwester gezeigt, deshalb hatte er sie mit einem Blick erkannt."
+        },
+        {
+          "id": "h5-st17-16",
+          "zh": "那天晚上，妹妹告诉丽娜，以后在胡同里，她不再只跟着手机走了。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "妹妹|mei4 mei5",
+            "告诉|gao4 su5",
+            "丽娜|li4 na4",
+            "以后|yi3 hou4",
+            "在|zai4",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "她|ta1",
+            "不|bu4",
+            "再|zai4",
+            "只|zhi3",
+            "跟|gen1",
+            "着|zhe5",
+            "手机|shou3 ji1",
+            "走|zou3",
+            "了|le5"
+          ],
+          "spoken": "na4/tian1/wan3 shang5 , mei4 mei5/gao4 su5/li4 na4 , yi3 hou4/zai4/hu2 tong4/li3 , ta1/bu2/zai4/zhi3/gen1/zhe5/shou3 ji1/zou3/le5 .",
+          "de": "An dem Abend sagte die Schwester zu Lena, in den Hutongs werde sie künftig nicht mehr nur dem Handy folgen.",
+          "lit": "An jenem Abend sagte die jüngere Schwester Lena, künftig in den Gassen gehe sie nicht mehr nur dem Handy nach."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie wollte die Schwester in die Hutongs kommen?",
+          "options": [
+            "mit der U-Bahn und dann zu Fuß",
+            "mit dem Taxi",
+            "mit dem Rad"
+          ],
+          "answer": 0,
+          "at": "h5-st17-02"
+        },
+        {
+          "q": "Was riet Lena?",
+          "options": [
+            "Wenn man den Weg nicht kennt, soll man fragen.",
+            "Man soll nur dem Handy folgen.",
+            "Man soll nicht allein gehen."
+          ],
+          "answer": 0,
+          "at": "h5-st17-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st17-04",
+          "at": "h5-st17-07",
+          "q": {
+            "id": "h5-st17-q1",
+            "zh": "妹妹为什么迷路了？",
+            "words": [
+              "妹妹|mei4 mei5",
+              "为什么|wei4 shen2 me5",
+              "迷路|mi2 lu4",
+              "了|le5"
+            ],
+            "spoken": "mei4 mei5/wei4 shen2 me5/mi2 lu4/le5 ?",
+            "de": "Warum hat sich die Schwester verlaufen?"
+          },
+          "options": [
+            {
+              "id": "h5-st17-q1a",
+              "zh": "手机没电了，四周的房子又都一样。",
+              "words": [
+                "手机|shou3 ji1",
+                "没|mei2",
+                "电|dian4",
+                "了|le5",
+                "四周|si4 zhou1",
+                "的|de5",
+                "房子|fang2 zi5",
+                "又|you4",
+                "都|dou1",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "shou3 ji1/mei2/dian4/le5 , si4 zhou1/de5/fang2 zi5/you4/dou1/yi2 yang4 .",
+              "de": "Der Akku war leer, und ringsum sahen alle Häuser gleich aus."
+            },
+            {
+              "id": "h5-st17-q1b",
+              "zh": "她没有找路线。",
+              "words": [
+                "她|ta1",
+                "没有|mei2 you3",
+                "找|zhao3",
+                "路线|lu4 xian4"
+              ],
+              "spoken": "ta1/mei2 you2/zhao3/lu4 xian4 .",
+              "de": "Sie hatte keine Route gesucht."
+            },
+            {
+              "id": "h5-st17-q1c",
+              "zh": "她一直在问别人。",
+              "words": [
+                "她|ta1",
+                "一直|yi4 zhi2",
+                "在|zai4",
+                "问|wen4",
+                "别人|bie2 ren2"
+              ],
+              "spoken": "ta1/yi4 zhi2/zai4/wen4/bie2 ren2 .",
+              "de": "Sie hat die ganze Zeit andere gefragt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kam sie nicht zurück?",
+          "options": [
+            "Die Gassen waren nicht gerade.",
+            "Eine Katze lief ihr nach.",
+            "Es regnete stark."
+          ],
+          "answer": 0,
+          "at": "h5-st17-09"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st17-10",
+          "gap": 12,
+          "wrong": [
+            "沿|yan2",
+            "顺|shun4"
+          ]
+        },
+        {
+          "q": "Warum ging der alte Mann langsam?",
+          "options": [
+            "Sein Bein war verletzt.",
+            "Er war sehr müde.",
+            "Er suchte selbst den Weg."
+          ],
+          "answer": 0,
+          "at": "h5-st17-11"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st17-11",
+          "at": "h5-st17-13",
+          "q": {
+            "id": "h5-st17-q2",
+            "zh": "老人怎么帮妹妹？",
+            "words": [
+              "老人|lao3 ren2",
+              "怎么|zen3 me5",
+              "帮|bang1",
+              "妹妹|mei4 mei5"
+            ],
+            "spoken": "lao3 ren2/zen3 me5/bang1/mei4 mei5 ?",
+            "de": "Wie hilft der alte Mann der Schwester?"
+          },
+          "options": [
+            {
+              "id": "h5-st17-q2a",
+              "zh": "他慢慢地送她走到了大街上。",
+              "words": [
+                "他|ta1",
+                "慢|man4",
+                "慢|man4",
+                "地|de5",
+                "送|song4",
+                "她|ta1",
+                "走|zou3",
+                "到|dao4",
+                "了|le5",
+                "大|da4",
+                "街|jie1",
+                "上|shang4"
+              ],
+              "spoken": "ta1/man4/man4/de5/song4/ta1/zou3/dao4/le5/da4/jie1/shang5 .",
+              "de": "Er brachte sie langsam bis zur großen Straße."
+            },
+            {
+              "id": "h5-st17-q2b",
+              "zh": "他给她买了一个新手机。",
+              "words": [
+                "他|ta1",
+                "给|gei3",
+                "她|ta1",
+                "买|mai3",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "新|xin1",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "ta1/gei3/ta1/mai3/le5/yi2/ge5/xin1/shou3 ji1 .",
+              "de": "Er kaufte ihr ein neues Handy."
+            },
+            {
+              "id": "h5-st17-q2c",
+              "zh": "他让她坐出租车回家。",
+              "words": [
+                "他|ta1",
+                "让|rang4",
+                "她|ta1",
+                "坐|zuo4",
+                "出租车|chu1 zu1 che1",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "ta1/rang4/ta1/zuo4/chu1 zu1 che1/hui2/jia1 .",
+              "de": "Er ließ sie mit dem Taxi nach Hause fahren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer kam aus dem Laden?",
+          "options": [
+            "Haoran",
+            "Lena",
+            "Xinyi"
+          ],
+          "answer": 0,
+          "at": "h5-st17-14"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st17-14",
+          "at": "h5-st17-16",
+          "q": {
+            "id": "h5-st17-q3",
+            "zh": "浩然的爸爸怎么认出了妹妹？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "爸爸|ba4 ba5",
+              "怎么|zen3 me5",
+              "认|ren4",
+              "出|chu1",
+              "了|le5",
+              "妹妹|mei4 mei5"
+            ],
+            "spoken": "hao4 ran2/de5/ba4 ba5/zen3 me5/ren4/chu1/le5/mei4 mei5 ?",
+            "de": "Wie hat Haorans Vater die Schwester erkannt?"
+          },
+          "options": [
+            {
+              "id": "h5-st17-q3a",
+              "zh": "他看过丽娜给他的照片。",
+              "words": [
+                "他|ta1",
+                "看|kan4",
+                "过|guo5",
+                "丽娜|li4 na4",
+                "给|gei3",
+                "他|ta1",
+                "的|de5",
+                "照片|zhao4 pian4"
+              ],
+              "spoken": "ta1/kan4/guo5/li4 na4/gei3/ta1/de5/zhao4 pian4 .",
+              "de": "Er hatte die Fotos gesehen, die Lena ihm gezeigt hatte."
+            },
+            {
+              "id": "h5-st17-q3b",
+              "zh": "妹妹告诉了他自己的名字。",
+              "words": [
+                "妹妹|mei4 mei5",
+                "告诉|gao4 su5",
+                "了|le5",
+                "他|ta1",
+                "自己|zi4 ji3",
+                "的|de5",
+                "名字|ming2 zi5"
+              ],
+              "spoken": "mei4 mei5/gao4 su5/le5/ta1/zi4 ji3/de5/ming2 zi5 .",
+              "de": "Die Schwester hatte ihm ihren Namen gesagt."
+            },
+            {
+              "id": "h5-st17-q3c",
+              "zh": "浩然给他打了电话。",
+              "words": [
+                "浩然|hao4 ran2",
+                "给|gei3",
+                "他|ta1",
+                "打|da3",
+                "了|le5",
+                "电话|dian4 hua4"
+              ],
+              "spoken": "hao4 ran2/gei3/ta1/da3/le5/dian4 hua4 .",
+              "de": "Haoran hatte ihn angerufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was nimmt sich die Schwester vor?",
+          "options": [
+            "Sie folgt in den Hutongs nicht mehr nur dem Handy.",
+            "Sie geht nie wieder in die Hutongs.",
+            "Sie kauft sich ein neues Handy."
+          ],
+          "answer": 0,
+          "at": "h5-st17-16"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
