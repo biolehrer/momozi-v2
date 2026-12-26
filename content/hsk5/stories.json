@@ -6709,6 +6709,723 @@
       }
     },
     {
+      "id": "h5-st10",
+      "title": "Vor dem Regen",
+      "scene": "Am Sonntag kommt ein Unwetter, und im Hof liegt noch der Mais.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st10-01",
+          "zh": "星期天早上，天气预报说，下午三点以后有暴雨。",
+          "words": [
+            "星期天|xing1 qi1 tian1",
+            "早上|zao3 shang5",
+            "天气|tian1 qi4",
+            "预报|yu4 bao4",
+            "说|shuo1",
+            "下午|xia4 wu3",
+            "三|san1",
+            "点|dian3",
+            "以后|yi3 hou4",
+            "有|you3",
+            "暴雨|bao4 yu3"
+          ],
+          "spoken": "xing1 qi1 tian1/zao3 shang5 , tian1 qi4/yu4 bao4/shuo1 , xia4 wu3/san1/dian2/yi3 hou4/you3/bao4 yu3 .",
+          "de": "Am Sonntagmorgen meldet der Wetterbericht Starkregen ab drei Uhr nachmittags.",
+          "lit": "Sonntagmorgen sagt die Wettervorhersage, nach drei Uhr nachmittags gibt es Starkregen."
+        },
+        {
+          "id": "h5-st10-02",
+          "zh": "院子里还晒着很多玉米，是二爷爷去年秋天收的。",
+          "words": [
+            "院子|yuan4 zi5",
+            "里|li3",
+            "还|hai2",
+            "晒|shai4",
+            "着|zhe5",
+            "很|hen3",
+            "多|duo1",
+            "玉米|yu4 mi3",
+            "是|shi4",
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "去年|qu4 nian2",
+            "秋天|qiu1 tian1",
+            "收|shou1",
+            "的|de5"
+          ],
+          "spoken": "yuan4 zi5/li5/hai2/shai4/zhe5/hen3/duo1/yu4 mi3 , shi4/er4/ye2 ye5/qu4 nian2/qiu1 tian1/shou1/de5 .",
+          "de": "Im Hof trocknet noch viel Mais, den der Großonkel letzten Herbst geerntet hat.",
+          "lit": "Im Hof wird noch viel Mais in der Sonne getrocknet, den der Großonkel letzten Herbst geerntet hat."
+        },
+        {
+          "id": "h5-st10-03",
+          "zh": "二爷爷看了看天，说不用着急。可是吃完午饭，他也开始不放心了。",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "天|tian1",
+            "说|shuo1",
+            "不用|bu2 yong4",
+            "着急|zhao2 ji2",
+            "可是|ke3 shi4",
+            "吃|chi1",
+            "完|wan2",
+            "午饭|wu3 fan4",
+            "他|ta1",
+            "也|ye3",
+            "开始|kai1 shi3",
+            "不|bu4",
+            "放心|fang4 xin1",
+            "了|le5"
+          ],
+          "spoken": "er4/ye2 ye5/kan4/le5/kan4/tian1 , shuo1/bu2 yong4/zhao2 ji2 . ke3 shi4/chi1/wan2/wu3 fan4 , ta1/ye3/kai1 shi3/bu2/fang4 xin1/le5 .",
+          "de": "Der Großonkel schaut zum Himmel und sagt, es eile nicht. Aber nach dem Mittagessen wird auch er unruhig.",
+          "lit": "Der Großonkel schaut ein wenig in den Himmel und sagt, man muss sich nicht beeilen. Aber nachdem das Mittagessen aufgegessen ist, fängt auch er an, sich Sorgen zu machen."
+        },
+        {
+          "id": "h5-st10-04",
+          "para": true,
+          "zh": "快三点的时候，外面的光线一下变得很差，风也越来越大。",
+          "words": [
+            "快|kuai4",
+            "三|san1",
+            "点|dian3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "外面|wai4 mian4",
+            "的|de5",
+            "光线|guang1 xian4",
+            "一下|yi2 xia4",
+            "变|bian4",
+            "得|de5",
+            "很|hen3",
+            "差|cha4",
+            "风|feng1",
+            "也|ye3",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "大|da4"
+          ],
+          "spoken": "kuai4/san1/dian3/de5/shi2 hou5 , wai4 mian5/de5/guang1 xian4/yi2 xia4/bian4/de5/hen3/cha4 , feng1/ye3/yue4/lai2/yue4/da4 .",
+          "de": "Kurz vor drei wird das Licht draußen auf einmal ganz schlecht, und der Wind wird immer stärker.",
+          "lit": "Als es fast drei Uhr ist, wird das Licht draußen auf einmal sehr schlecht, der Wind wird auch immer größer."
+        },
+        {
+          "id": "h5-st10-05",
+          "zh": "大家马上放下手里的事，跑到院子里去搬玉米。",
+          "words": [
+            "大家|da4 jia1",
+            "马上|ma3 shang4",
+            "放|fang4",
+            "下|xia4",
+            "手|shou3",
+            "里|li3",
+            "的|de5",
+            "事|shi4",
+            "跑|pao3",
+            "到|dao4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "去|qu4",
+            "搬|ban1",
+            "玉米|yu4 mi3"
+          ],
+          "spoken": "da4 jia1/ma3 shang4/fang4/xia4/shou3/li5/de5/shi4 , pao3/dao4/yuan4 zi5/li5/qu4/ban1/yu4 mi3 .",
+          "de": "Alle lassen sofort liegen, was sie gerade tun, und laufen in den Hof, um den Mais hereinzutragen.",
+          "lit": "Alle legen sofort die Sache in ihrer Hand ab und laufen in den Hof, um den Mais zu tragen."
+        },
+        {
+          "id": "h5-st10-06",
+          "zh": "浩然一次抱得最多，可是走得太快，路上掉了好几个。",
+          "words": [
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "次|ci4",
+            "抱|bao4",
+            "得|de5",
+            "最|zui4",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "走|zou3",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "路上|lu4 shang5",
+            "掉|diao4",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "个|ge4"
+          ],
+          "spoken": "hao4 ran2/yi2/ci4/bao4/de5/zui4/duo1 , ke3 shi4/zou3/de5/tai4/kuai4 , lu4 shang5/diao4/le5/hao2/ji3/ge5 .",
+          "de": "Haoran trägt auf einmal am meisten, läuft aber so schnell, dass er unterwegs etliche verliert.",
+          "lit": "Haoran trägt auf einmal am meisten im Arm, aber er geht zu schnell, unterwegs fallen ihm etliche herunter."
+        },
+        {
+          "id": "h5-st10-07",
+          "zh": "丽娜跟在他后面，把掉在地上的玉米一个一个捡起来。",
+          "words": [
+            "丽娜|li4 na4",
+            "跟|gen1",
+            "在|zai4",
+            "他|ta1",
+            "后面|hou4 mian4",
+            "把|ba3",
+            "掉|diao4",
+            "在|zai4",
+            "地|di4",
+            "上|shang4",
+            "的|de5",
+            "玉米|yu4 mi3",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "捡|jian3",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "li4 na4/gen1/zai4/ta1/hou4 mian5 , ba3/diao4/zai4/di4/shang4/de5/yu4 mi3/yi2/ge5/yi2/ge5/jian2/qi3 lai5 .",
+          "de": "Lena geht hinter ihm her und hebt die heruntergefallenen Kolben einen nach dem anderen auf.",
+          "lit": "Lena folgt hinter ihm und hebt den Mais, der auf den Boden gefallen ist, einen nach dem anderen auf."
+        },
+        {
+          "id": "h5-st10-08",
+          "zh": "欣怡和二奶奶两个人一起抬一个大箱子，走得很慢。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "二|er4",
+            "奶奶|nai3 nai5",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "一起|yi4 qi3",
+            "抬|tai2",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "箱子|xiang1 zi5",
+            "走|zou3",
+            "得|de5",
+            "很|hen3",
+            "慢|man4"
+          ],
+          "spoken": "xin1 yi2/he2/er4/nai3 nai5/liang3/ge5/ren2/yi4 qi3/tai2/yi2/ge5/da4/xiang1 zi5 , zou3/de5/hen3/man4 .",
+          "de": "Xinyi und die Großtante tragen zu zweit eine große Kiste und kommen nur langsam voran.",
+          "lit": "Xinyi und die Großtante, zwei Menschen, tragen zusammen eine große Kiste und gehen sehr langsam."
+        },
+        {
+          "id": "h5-st10-09",
+          "para": true,
+          "zh": "爷爷也要帮忙。大家都说他年纪大了，让他在屋子里坐着，他不听。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "也|ye3",
+            "要|yao4",
+            "帮忙|bang1 mang2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "说|shuo1",
+            "他|ta1",
+            "年纪|nian2 ji4",
+            "大|da4",
+            "了|le5",
+            "让|rang4",
+            "他|ta1",
+            "在|zai4",
+            "屋子|wu1 zi5",
+            "里|li3",
+            "坐|zuo4",
+            "着|zhe5",
+            "他|ta1",
+            "不|bu4",
+            "听|ting1"
+          ],
+          "spoken": "ye2 ye5/ye3/yao4/bang1 mang2 . da4 jia1/dou1/shuo1/ta1/nian2 ji4/da4/le5 , rang4/ta1/zai4/wu1 zi5/li5/zuo4/zhe5 , ta1/bu4/ting1 .",
+          "de": "Auch Opa will helfen. Alle sagen, er sei zu alt, er solle drinnen sitzen bleiben, aber er hört nicht.",
+          "lit": "Opa will auch helfen. Alle sagen, er ist alt geworden, und lassen ihn im Zimmer sitzen, er hört nicht."
+        },
+        {
+          "id": "h5-st10-10",
+          "zh": "最后丽娜只好扶着他，让他拿最上面的几个。",
+          "words": [
+            "最后|zui4 hou4",
+            "丽娜|li4 na4",
+            "只好|zhi3 hao3",
+            "扶|fu2",
+            "着|zhe5",
+            "他|ta1",
+            "让|rang4",
+            "他|ta1",
+            "拿|na2",
+            "最|zui4",
+            "上面|shang4 mian4",
+            "的|de5",
+            "几|ji3",
+            "个|ge4"
+          ],
+          "spoken": "zui4 hou4/li4 na4/zhi2 hao3/fu2/zhe5/ta1 , rang4/ta1/na2/zui4/shang4 mian5/de5/ji3/ge5 .",
+          "de": "Am Ende stützt Lena ihn eben und lässt ihn die obersten paar Kolben tragen.",
+          "lit": "Am Ende kann Lena nur ihn stützen und ihn die obersten paar nehmen lassen."
+        },
+        {
+          "id": "h5-st10-11",
+          "zh": "爷爷一边走一边笑，说他小时候，每年秋天都是这样。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "一边|yi4 bian1",
+            "走|zou3",
+            "一边|yi4 bian1",
+            "笑|xiao4",
+            "说|shuo1",
+            "他|ta1",
+            "小时候|xiao3 shi2 hou5",
+            "每|mei3",
+            "年|nian2",
+            "秋天|qiu1 tian1",
+            "都|dou1",
+            "是|shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "ye2 ye5/yi4 bian1/zou3/yi4 bian1/xiao4 , shuo1/ta1/xiao3 shi2 hou5 , mei3/nian2/qiu1 tian1/dou1/shi4/zhe4 yang4 .",
+          "de": "Opa lacht im Gehen und erzählt, als er klein war, sei es jeden Herbst so gewesen.",
+          "lit": "Opa geht und lacht zugleich, sagt, als er klein war, war es jeden Herbst so."
+        },
+        {
+          "id": "h5-st10-12",
+          "zh": "三点半，最后的玉米也进了厨房，暴雨就来了。",
+          "words": [
+            "三|san1",
+            "点|dian3",
+            "半|ban4",
+            "最后|zui4 hou4",
+            "的|de5",
+            "玉米|yu4 mi3",
+            "也|ye3",
+            "进|jin4",
+            "了|le5",
+            "厨房|chu2 fang2",
+            "暴雨|bao4 yu3",
+            "就|jiu4",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "san1/dian3/ban4 , zui4 hou4/de5/yu4 mi2/ye3/jin4/le5/chu2 fang2 , bao4 yu3/jiu4/lai2/le5 .",
+          "de": "Um halb vier ist auch der letzte Mais in der Küche, da kommt schon der Starkregen.",
+          "lit": "Um halb vier ist auch der letzte Mais in die Küche gekommen, da ist der Starkregen gekommen."
+        },
+        {
+          "id": "h5-st10-13",
+          "para": true,
+          "zh": "雨大得窗外什么也看不见，院子里的梨树被风吹得一直在摇。",
+          "words": [
+            "雨|yu3",
+            "大|da4",
+            "得|de5",
+            "窗|chuang1",
+            "外|wai4",
+            "什么|shen2 me5",
+            "也|ye3",
+            "看|kan4",
+            "不见|bu2 jian4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "的|de5",
+            "梨|li2",
+            "树|shu4",
+            "被|bei4",
+            "风|feng1",
+            "吹|chui1",
+            "得|de5",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "摇|yao2"
+          ],
+          "spoken": "yu3/da4/de5/chuang1/wai4/shen2 me5/ye3/kan4/bu2 jian4 , yuan4 zi5/li5/de5/li2/shu4/bei4/feng1/chui1/de5/yi4 zhi2/zai4/yao2 .",
+          "de": "Der Regen ist so dicht, dass man vor dem Fenster nichts mehr sieht, und der Wind schüttelt die Birnbäume im Hof.",
+          "lit": "Der Regen ist so groß, dass man außerhalb des Fensters nichts sieht, die Birnbäume im Hof werden vom Wind so geblasen, dass sie die ganze Zeit schwanken."
+        },
+        {
+          "id": "h5-st10-14",
+          "zh": "大家坐在厨房里，衣服上都是水，头发也乱了。",
+          "words": [
+            "大家|da4 jia1",
+            "坐|zuo4",
+            "在|zai4",
+            "厨房|chu2 fang2",
+            "里|li3",
+            "衣服|yi1 fu5",
+            "上|shang4",
+            "都|dou1",
+            "是|shi4",
+            "水|shui3",
+            "头发|tou2 fa5",
+            "也|ye3",
+            "乱|luan4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/zuo4/zai4/chu2 fang2/li5 , yi1 fu5/shang5/dou1/shi4/shui3 , tou2 fa5/ye3/luan4/le5 .",
+          "de": "Alle sitzen in der Küche, die Kleider voller Wasser, die Haare zerzaust.",
+          "lit": "Alle sitzen in der Küche, auf der Kleidung ist überall Wasser, die Haare sind auch durcheinander."
+        },
+        {
+          "id": "h5-st10-15",
+          "zh": "浩然看看丽娜，丽娜看看欣怡，大家都笑了起来。",
+          "words": [
+            "浩然|hao4 ran2",
+            "看看|kan4 kan5",
+            "丽娜|li4 na4",
+            "丽娜|li4 na4",
+            "看看|kan4 kan5",
+            "欣怡|xin1 yi2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "hao4 ran2/kan4 kan5/li4 na4 , li4 na4/kan4 kan5/xin1 yi2 , da4 jia1/dou1/xiao4/le5/qi3 lai5 .",
+          "de": "Haoran schaut Lena an, Lena schaut Xinyi an, und alle fangen an zu lachen.",
+          "lit": "Haoran schaut Lena an, Lena schaut Xinyi an, alle haben angefangen zu lachen."
+        },
+        {
+          "id": "h5-st10-16",
+          "zh": "二爷爷说，这些玉米是他一年的劳动，没有大家，就都白晒了。",
+          "words": [
+            "二|er4",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "这些|zhe4 xie1",
+            "玉米|yu4 mi3",
+            "是|shi4",
+            "他|ta1",
+            "一|yi1",
+            "年|nian2",
+            "的|de5",
+            "劳动|lao2 dong4",
+            "没有|mei2 you3",
+            "大家|da4 jia1",
+            "就|jiu4",
+            "都|dou1",
+            "白|bai2",
+            "晒|shai4",
+            "了|le5"
+          ],
+          "spoken": "er4/ye2 ye5/shuo1 , zhe4 xie1/yu4 mi3/shi4/ta1/yi4/nian2/de5/lao2 dong4 , mei2 you3/da4 jia1 , jiu4/dou1/bai2/shai4/le5 .",
+          "de": "Der Großonkel sagt, in diesem Mais stecke seine Arbeit eines ganzen Jahres, ohne alle wäre er umsonst getrocknet.",
+          "lit": "Der Großonkel sagt, dieser Mais ist seine Arbeit eines Jahres, ohne alle wäre er umsonst in der Sonne getrocknet worden."
+        },
+        {
+          "id": "h5-st10-17",
+          "para": true,
+          "zh": "四点多，雨停了，院子外面的水池满了。",
+          "words": [
+            "四|si4",
+            "点|dian3",
+            "多|duo1",
+            "雨|yu3",
+            "停|ting2",
+            "了|le5",
+            "院子|yuan4 zi5",
+            "外面|wai4 mian4",
+            "的|de5",
+            "水|shui3",
+            "池|chi2",
+            "满|man3",
+            "了|le5"
+          ],
+          "spoken": "si4/dian3/duo1 , yu3/ting2/le5 , yuan4 zi5/wai4 mian5/de5/shui3/chi2/man3/le5 .",
+          "de": "Kurz nach vier hört der Regen auf, der Teich vor dem Hof ist voll.",
+          "lit": "Nach vier Uhr hat der Regen aufgehört, das Wasserbecken außerhalb des Hofes ist voll geworden."
+        },
+        {
+          "id": "h5-st10-18",
+          "zh": "二奶奶给每个人倒了一杯热茶。",
+          "words": [
+            "二|er4",
+            "奶奶|nai3 nai5",
+            "给|gei3",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "倒|dao4",
+            "了|le5",
+            "一|yi1",
+            "杯|bei1",
+            "热|re4",
+            "茶|cha2"
+          ],
+          "spoken": "er4/nai3 nai5/gei2/mei3/ge5/ren2/dao4/le5/yi4/bei1/re4/cha2 .",
+          "de": "Die Großtante schenkt jedem eine Tasse heißen Tee ein.",
+          "lit": "Die Großtante hat jedem Menschen eine Tasse heißen Tee eingegossen."
+        },
+        {
+          "id": "h5-st10-19",
+          "zh": "浩然说，他今天才知道，粮食是怎么来的。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "他|ta1",
+            "今天|jin1 tian1",
+            "才|cai2",
+            "知道|zhi1 dao4",
+            "粮食|liang2 shi5",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "hao4 ran2/shuo1 , ta1/jin1 tian1/cai2/zhi1 dao4 , liang2 shi5/shi4/zen3 me5/lai2/de5 .",
+          "de": "Haoran sagt, erst heute habe er verstanden, woher das Getreide kommt.",
+          "lit": "Haoran sagt, er weiß erst heute, wie Getreide gekommen ist."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was meldet der Wetterbericht?",
+          "options": [
+            "Starkregen ab drei Uhr",
+            "Sonne den ganzen Tag",
+            "Schnee am Abend"
+          ],
+          "answer": 0,
+          "at": "h5-st10-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st10-02",
+          "q": {
+            "id": "h5-st10-q1",
+            "zh": "院子里晒着什么？",
+            "words": [
+              "院子|yuan4 zi5",
+              "里|li3",
+              "晒|shai4",
+              "着|zhe5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "yuan4 zi5/li5/shai4/zhe5/shen2 me5 ?",
+            "de": "Was trocknet im Hof?"
+          },
+          "options": [
+            {
+              "id": "h5-st10-q1a",
+              "zh": "去年秋天的玉米。",
+              "words": [
+                "去年|qu4 nian2",
+                "秋天|qiu1 tian1",
+                "的|de5",
+                "玉米|yu4 mi3"
+              ],
+              "spoken": "qu4 nian2/qiu1 tian1/de5/yu4 mi3 .",
+              "de": "Der Mais vom letzten Herbst."
+            },
+            {
+              "id": "h5-st10-q1b",
+              "zh": "衣服。",
+              "words": [
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "yi1 fu5 .",
+              "de": "Kleidung."
+            },
+            {
+              "id": "h5-st10-q1c",
+              "zh": "番茄。",
+              "words": [
+                "番茄|fan1 qie2"
+              ],
+              "spoken": "fan1 qie2 .",
+              "de": "Tomaten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passiert kurz vor drei Uhr?",
+          "options": [
+            "Das Licht wird schlecht, und der Wind wird stärker.",
+            "Es fängt an zu regnen.",
+            "Der Großonkel geht aufs Feld."
+          ],
+          "answer": 0,
+          "at": "h5-st10-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st10-07",
+          "gap": 16,
+          "wrong": [
+            "晒|shai4",
+            "追|zhui1"
+          ]
+        },
+        {
+          "q": "Warum muss Lena Mais aufheben?",
+          "options": [
+            "Haoran läuft so schnell, dass er unterwegs welche verliert.",
+            "Der Wind hat ihn umgeweht.",
+            "Die Enten haben ihn verstreut."
+          ],
+          "answer": 0,
+          "at": "h5-st10-07",
+          "from": "h5-st10-06"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st10-10",
+          "q": {
+            "id": "h5-st10-q2",
+            "zh": "谁扶着爷爷？",
+            "words": [
+              "谁|shei2",
+              "扶|fu2",
+              "着|zhe5",
+              "爷爷|ye2 ye5"
+            ],
+            "spoken": "shei2/fu2/zhe5/ye2 ye5 ?",
+            "de": "Wer stützt Opa?"
+          },
+          "options": [
+            {
+              "id": "h5-st10-q2a",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h5-st10-q2b",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            },
+            {
+              "id": "h5-st10-q2c",
+              "zh": "二奶奶。",
+              "words": [
+                "二|er4",
+                "奶奶|nai3 nai5"
+              ],
+              "spoken": "er4/nai3 nai5 .",
+              "de": "Die Großtante."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum lacht Opa beim Tragen?",
+          "options": [
+            "Als er klein war, war es jeden Herbst so.",
+            "Haoran ist hingefallen.",
+            "Er findet den Mais schön."
+          ],
+          "answer": 0,
+          "at": "h5-st10-11"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st10-13",
+          "at": "h5-st10-16",
+          "q": {
+            "id": "h5-st10-q3",
+            "zh": "大家坐在厨房里的时候，怎么样了？",
+            "words": [
+              "大家|da4 jia1",
+              "坐|zuo4",
+              "在|zai4",
+              "厨房|chu2 fang2",
+              "里|li3",
+              "的|de5",
+              "时候|shi2 hou5",
+              "怎么样|zen3 me5 yang4",
+              "了|le5"
+            ],
+            "spoken": "da4 jia1/zuo4/zai4/chu2 fang2/li5/de5/shi2 hou5 , zen3 me5 yang4/le5 ?",
+            "de": "Wie geht es allen, als sie in der Küche sitzen?"
+          },
+          "options": [
+            {
+              "id": "h5-st10-q3a",
+              "zh": "衣服上都是水，大家都笑了。",
+              "words": [
+                "衣服|yi1 fu5",
+                "上|shang4",
+                "都|dou1",
+                "是|shi4",
+                "水|shui3",
+                "大家|da4 jia1",
+                "都|dou1",
+                "笑|xiao4",
+                "了|le5"
+              ],
+              "spoken": "yi1 fu5/shang5/dou1/shi4/shui3 , da4 jia1/dou1/xiao4/le5 .",
+              "de": "Die Kleider sind voller Wasser, und alle lachen."
+            },
+            {
+              "id": "h5-st10-q3b",
+              "zh": "大家都很生气。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "很|hen3",
+                "生气|sheng1 qi4"
+              ],
+              "spoken": "da4 jia1/dou1/hen3/sheng1 qi4 .",
+              "de": "Alle sind wütend."
+            },
+            {
+              "id": "h5-st10-q3c",
+              "zh": "大家都睡着了。",
+              "words": [
+                "大家|da4 jia1",
+                "都|dou1",
+                "睡|shui4",
+                "着|zhao2",
+                "了|le5"
+              ],
+              "spoken": "da4 jia1/dou1/shui4/zhao2/le5 .",
+              "de": "Alle sind eingeschlafen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt der Großonkel über den Mais?",
+          "options": [
+            "Ohne alle wäre er umsonst getrocknet.",
+            "Er ist nicht mehr gut.",
+            "Er will ihn verkaufen."
+          ],
+          "answer": 0,
+          "at": "h5-st10-16"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "预报|yu4 bao4",
+            "暴雨|bao4 yu3",
+            "光线|guang1 xian4",
+            "扶|fu2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
