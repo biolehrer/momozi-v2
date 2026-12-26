@@ -2267,6 +2267,748 @@
       }
     },
     {
+      "id": "h5-st05",
+      "title": "Die Kündigung",
+      "scene": "Am Montagmorgen bringt Haoran seinem Chef die Kündigung.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st05-01",
+          "zh": "星期一早上，浩然比经理还早到了办公室。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "早上|zao3 shang5",
+            "浩然|hao4 ran2",
+            "比|bi3",
+            "经理|jing1 li3",
+            "还|hai2",
+            "早|zao3",
+            "到|dao4",
+            "了|le5",
+            "办公室|ban4 gong1 shi4"
+          ],
+          "spoken": "xing1 qi1/yi1/zao3 shang5 , hao4 ran2/bi3/jing1 li3/hai2/zao3/dao4/le5/ban4 gong1 shi4 .",
+          "de": "Am Montagmorgen ist Haoran noch vor dem Chef im Büro.",
+          "lit": "Am Montagmorgen kommt Haoran noch früher als der Manager im Büro an."
+        },
+        {
+          "id": "h5-st05-02",
+          "zh": "那天他六点就起床了，在路上一直在想见到经理以后说什么。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "他|ta1",
+            "六|liu4",
+            "点|dian3",
+            "就|jiu4",
+            "起床|qi3 chuang2",
+            "了|le5",
+            "在|zai4",
+            "路上|lu4 shang5",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "想|xiang3",
+            "见|jian4",
+            "到|dao4",
+            "经理|jing1 li3",
+            "以后|yi3 hou4",
+            "说|shuo1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/tian1/ta1/liu4/dian3/jiu4/qi3 chuang2/le5 , zai4/lu4 shang5/yi4 zhi2/zai4/xiang3/jian4/dao4/jing1 li2/yi3 hou4/shuo1/shen2 me5 .",
+          "de": "An dem Tag ist er schon um sechs aufgestanden und hat sich unterwegs die ganze Zeit überlegt, was er dem Chef sagen soll.",
+          "lit": "An dem Tag ist er schon um sechs aufgestanden und hat auf dem Weg die ganze Zeit überlegt, was er sagt, nachdem er den Manager gesehen hat."
+        },
+        {
+          "id": "h5-st05-03",
+          "zh": "他手里拿着一封信，这封辞职信他改了五次。",
+          "words": [
+            "他|ta1",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "一|yi1",
+            "封|feng1",
+            "信|xin4",
+            "这|zhe4",
+            "封|feng1",
+            "辞职|ci2 zhi2",
+            "信|xin4",
+            "他|ta1",
+            "改|gai3",
+            "了|le5",
+            "五|wu3",
+            "次|ci4"
+          ],
+          "spoken": "ta1/shou3/li5/na2/zhe5/yi4/feng1/xin4 , zhe4/feng1/ci2 zhi2/xin4/ta1/gai3/le5/wu3/ci4 .",
+          "de": "In der Hand hält er einen Brief; dieses Kündigungsschreiben hat er fünfmal überarbeitet.",
+          "lit": "In seiner Hand hält er einen Brief, diesen Kündigungsbrief hat er fünfmal geändert."
+        },
+        {
+          "id": "h5-st05-04",
+          "zh": "经理来了以后，浩然把信放在他的桌子上。",
+          "words": [
+            "经理|jing1 li3",
+            "来|lai2",
+            "了|le5",
+            "以后|yi3 hou4",
+            "浩然|hao4 ran2",
+            "把|ba3",
+            "信|xin4",
+            "放|fang4",
+            "在|zai4",
+            "他|ta1",
+            "的|de5",
+            "桌子|zhuo1 zi5",
+            "上|shang4"
+          ],
+          "spoken": "jing1 li3/lai2/le5/yi3 hou4 , hao4 ran2/ba3/xin4/fang4/zai4/ta1/de5/zhuo1 zi5/shang5 .",
+          "de": "Als der Chef kommt, legt Haoran ihm den Brief auf den Schreibtisch.",
+          "lit": "Nachdem der Manager gekommen ist, legt Haoran den Brief auf seinen Tisch."
+        },
+        {
+          "id": "h5-st05-05",
+          "para": true,
+          "zh": "经理看了一眼浩然，又看了看信，半天没说话。",
+          "words": [
+            "经理|jing1 li3",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "浩然|hao4 ran2",
+            "又|you4",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "信|xin4",
+            "半天|ban4 tian1",
+            "没|mei2",
+            "说话|shuo1 hua4"
+          ],
+          "spoken": "jing1 li3/kan4/le5/yi4/yan3/hao4 ran2 , you4/kan4/le5/kan4/xin4 , ban4 tian1/mei2/shuo1 hua4 .",
+          "de": "Der Chef wirft Haoran einen Blick zu, schaut auf den Brief und sagt lange nichts.",
+          "lit": "Der Manager sieht Haoran mit einem Blick an, sieht dann den Brief an und spricht lange nicht."
+        },
+        {
+          "id": "h5-st05-06",
+          "zh": "最后他说，浩然这几年做得很好，德国的业务都是他负责的。",
+          "words": [
+            "最后|zui4 hou4",
+            "他|ta1",
+            "说|shuo1",
+            "浩然|hao4 ran2",
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "做|zuo4",
+            "得|de5",
+            "很|hen3",
+            "好|hao3",
+            "德国|de2 guo2",
+            "的|de5",
+            "业务|ye4 wu4",
+            "都|dou1",
+            "是|shi4",
+            "他|ta1",
+            "负责|fu4 ze2",
+            "的|de5"
+          ],
+          "spoken": "zui4 hou4/ta1/shuo1 , hao4 ran2/zhe4/ji3/nian2/zuo4/de5/hen2/hao3 , de2 guo2/de5/ye4 wu4/dou1/shi4/ta1/fu4 ze2/de5 .",
+          "de": "Schließlich sagt er, Haoran habe in den letzten Jahren sehr gute Arbeit geleistet, die deutschen Geschäfte habe er ganz allein betreut.",
+          "lit": "Zuletzt sagt er, Haoran habe es diese Jahre sehr gut gemacht, für die deutschen Geschäfte sei ganz er verantwortlich gewesen."
+        },
+        {
+          "id": "h5-st05-07",
+          "zh": "他问浩然，假如每个月多给他三千块，他还走不走。",
+          "words": [
+            "他|ta1",
+            "问|wen4",
+            "浩然|hao4 ran2",
+            "假如|jia3 ru2",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "多|duo1",
+            "给|gei3",
+            "他|ta1",
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "他|ta1",
+            "还|hai2",
+            "走|zou3",
+            "不|bu4",
+            "走|zou3"
+          ],
+          "spoken": "ta1/wen4/hao4 ran2 , jia3 ru2/mei3/ge5/yue4/duo1/gei3/ta1/san1/qian1/kuai4 , ta1/hai2/zou3/bu5/zou3 .",
+          "de": "Er fragt Haoran, ob er auch dann geht, wenn er jeden Monat dreitausend mehr bekommt.",
+          "lit": "Er fragt Haoran: Angenommen, man gibt ihm jeden Monat dreitausend mehr, geht er dann noch oder nicht?"
+        },
+        {
+          "id": "h5-st05-08",
+          "para": true,
+          "zh": "浩然犹豫了一下。",
+          "words": [
+            "浩然|hao4 ran2",
+            "犹豫|you2 yu4",
+            "了|le5",
+            "一下|yi2 xia4"
+          ],
+          "spoken": "hao4 ran2/you2 yu4/le5/yi2 xia4 .",
+          "de": "Haoran zögert kurz."
+        },
+        {
+          "id": "h5-st05-09",
+          "zh": "他想起了欣怡算的数字，想起了妈妈的信息，也想起了自己的梦想。",
+          "words": [
+            "他|ta1",
+            "想|xiang3",
+            "起|qi3",
+            "了|le5",
+            "欣怡|xin1 yi2",
+            "算|suan4",
+            "的|de5",
+            "数字|shu4 zi4",
+            "想|xiang3",
+            "起|qi3",
+            "了|le5",
+            "妈妈|ma1 ma5",
+            "的|de5",
+            "信息|xin4 xi1",
+            "也|ye3",
+            "想|xiang3",
+            "起|qi3",
+            "了|le5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "梦想|meng4 xiang3"
+          ],
+          "spoken": "ta1/xiang2/qi3/le5/xin1 yi2/suan4/de5/shu4 zi4 , xiang2/qi3/le5/ma1 ma5/de5/xin4 xi1 , ye2/xiang2/qi3/le5/zi4 ji3/de5/meng4 xiang3 .",
+          "de": "Er denkt an Xinyis Zahlen, an die Nachricht seiner Mutter und an seinen Traum.",
+          "lit": "Er erinnert sich an die Zahlen, die Xinyi gerechnet hat, an die Nachricht der Mutter und auch an seinen eigenen Traum."
+        },
+        {
+          "id": "h5-st05-10",
+          "zh": "要是留下，他的生活会一直很稳定；可是一旦留下，他可能再也不会去开自己的店了。",
+          "words": [
+            "要是|yao4 shi5",
+            "留下|liu2 xia5",
+            "他|ta1",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "会|hui4",
+            "一直|yi4 zhi2",
+            "很|hen3",
+            "稳定|wen3 ding4",
+            "可是|ke3 shi4",
+            "一旦|yi2 dan4",
+            "留下|liu2 xia5",
+            "他|ta1",
+            "可能|ke3 neng2",
+            "再|zai4",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "去|qu4",
+            "开|kai1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "店|dian4",
+            "了|le5"
+          ],
+          "spoken": "yao4 shi5/liu2 xia5 , ta1/de5/sheng1 huo2/hui4/yi4 zhi2/hen2/wen3 ding4 ; ke3 shi4/yi2 dan4/liu2 xia5 , ta1/ke3 neng2/zai4/ye3/bu2/hui4/qu4/kai1/zi4 ji3/de5/dian4/le5 .",
+          "de": "Bleibt er, ist sein Leben immer sicher; aber bleibt er erst einmal, macht er seinen eigenen Laden vielleicht nie mehr auf.",
+          "lit": "Wenn er bleibt, wird sein Leben immer sehr stabil sein; aber sobald er bleibt, wird er vielleicht nie wieder hingehen und seinen eigenen Laden eröffnen."
+        },
+        {
+          "id": "h5-st05-11",
+          "zh": "三千块不少，可是他已经下了决心。",
+          "words": [
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "不|bu4",
+            "少|shao3",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "下|xia4",
+            "了|le5",
+            "决心|jue2 xin1"
+          ],
+          "spoken": "san1/qian1/kuai4/bu4/shao3 , ke3 shi4/ta1/yi3 jing1/xia4/le5/jue2 xin1 .",
+          "de": "Dreitausend sind nicht wenig, aber er hat sich schon entschieden.",
+          "lit": "Dreitausend Yuan sind nicht wenig, aber er hat schon den Entschluss gefasst."
+        },
+        {
+          "id": "h5-st05-12",
+          "zh": "他对经理说，谢谢，他还是想走。",
+          "words": [
+            "他|ta1",
+            "对|dui4",
+            "经理|jing1 li3",
+            "说|shuo1",
+            "谢谢|xie4 xie5",
+            "他|ta1",
+            "还是|hai2 shi5",
+            "想|xiang3",
+            "走|zou3"
+          ],
+          "spoken": "ta1/dui4/jing1 li3/shuo1 , xie4 xie5 , ta1/hai2 shi5/xiang2/zou3 .",
+          "de": "Er sagt dem Chef: Danke, aber er möchte trotzdem gehen.",
+          "lit": "Er sagt zum Manager: danke, er will doch gehen."
+        },
+        {
+          "id": "h5-st05-13",
+          "para": true,
+          "zh": "经理说，这很遗憾，可是他能理解。",
+          "words": [
+            "经理|jing1 li3",
+            "说|shuo1",
+            "这|zhe4",
+            "很|hen3",
+            "遗憾|yi2 han4",
+            "可是|ke3 shi4",
+            "他|ta1",
+            "能|neng2",
+            "理解|li3 jie3"
+          ],
+          "spoken": "jing1 li3/shuo1 , zhe4/hen3/yi2 han4 , ke3 shi4/ta1/neng2/li2 jie3 .",
+          "de": "Der Chef sagt, das sei sehr schade, aber er könne es verstehen.",
+          "lit": "Der Manager sagt, das sei sehr bedauerlich, aber er könne es verstehen."
+        },
+        {
+          "id": "h5-st05-14",
+          "zh": "他让浩然先把业务交给老李，两个星期以后再离开。",
+          "words": [
+            "他|ta1",
+            "让|rang4",
+            "浩然|hao4 ran2",
+            "先|xian1",
+            "把|ba3",
+            "业务|ye4 wu4",
+            "交|jiao1",
+            "给|gei3",
+            "老|lao3",
+            "李|li3",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "离开|li2 kai1"
+          ],
+          "spoken": "ta1/rang4/hao4 ran2/xian1/ba3/ye4 wu4/jiao1/gei2/lao2/li3 , liang3/ge5/xing1 qi1/yi3 hou4/zai4/li2 kai1 .",
+          "de": "Haoran soll zuerst seine Aufgaben an Lao Li übergeben und in zwei Wochen gehen.",
+          "lit": "Er lässt Haoran zuerst die Geschäfte Lao Li übergeben und nach zwei Wochen dann weggehen."
+        },
+        {
+          "id": "h5-st05-15",
+          "zh": "从经理的办公室出来，浩然觉得轻松了很多。",
+          "words": [
+            "从|cong2",
+            "经理|jing1 li3",
+            "的|de5",
+            "办公室|ban4 gong1 shi4",
+            "出来|chu1 lai2",
+            "浩然|hao4 ran2",
+            "觉得|jue2 de5",
+            "轻松|qing1 song1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "cong2/jing1 li3/de5/ban4 gong1 shi4/chu1 lai5 , hao4 ran2/jue2 de5/qing1 song1/le5/hen3/duo1 .",
+          "de": "Als Haoran aus dem Büro des Chefs kommt, fühlt er sich viel leichter.",
+          "lit": "Aus dem Büro des Managers herausgekommen, fühlt sich Haoran viel entspannter."
+        },
+        {
+          "id": "h5-st05-16",
+          "zh": "中午吃饭的时候，老李说，以后打篮球的时候，没有人跟他一起输了。不过浩然的店开了以后，他每天早上都去买包子。",
+          "words": [
+            "中午|zhong1 wu3",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "老|lao3",
+            "李|li3",
+            "说|shuo1",
+            "以后|yi3 hou4",
+            "打|da3",
+            "篮球|lan2 qiu2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "没有|mei2 you3",
+            "人|ren2",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "输|shu1",
+            "了|le5",
+            "不过|bu2 guo4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "店|dian4",
+            "开|kai1",
+            "了|le5",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "去|qu4",
+            "买|mai3",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "zhong1 wu3/chi1/fan4/de5/shi2 hou5 , lao2/li3/shuo1 , yi3 hou4/da3/lan2 qiu2/de5/shi2 hou5 , mei2 you3/ren2/gen1/ta1/yi4 qi3/shu1/le5 . bu2 guo4/hao4 ran2/de5/dian4/kai1/le5/yi3 hou4 , ta1/mei3/tian1/zao3 shang5/dou1/qu4/mai3/bao1 zi5 .",
+          "de": "Beim Mittagessen sagt Lao Li, künftig verliere beim Basketball niemand mehr mit ihm zusammen. Aber wenn Haorans Laden offen ist, kauft er jeden Morgen dort Baozi.",
+          "lit": "Beim Mittagessen sagt Lao Li: Wenn man später Basketball spielt, gibt es niemanden, der mit ihm zusammen verliert. Aber nachdem Haorans Laden eröffnet hat, geht er jeden Morgen Baozi kaufen."
+        },
+        {
+          "id": "h5-st05-17",
+          "para": true,
+          "zh": "两个星期以后，浩然离开了公司。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以后|yi3 hou4",
+            "浩然|hao4 ran2",
+            "离开|li2 kai1",
+            "了|le5",
+            "公司|gong1 si1"
+          ],
+          "spoken": "liang3/ge5/xing1 qi1/yi3 hou4 , hao4 ran2/li2 kai1/le5/gong1 si1 .",
+          "de": "Zwei Wochen später verlässt Haoran die Firma."
+        },
+        {
+          "id": "h5-st05-18",
+          "zh": "同事们送了他一张大卡片，上面写着：祝你成功！",
+          "words": [
+            "同事|tong2 shi4",
+            "们|men5",
+            "送|song4",
+            "了|le5",
+            "他|ta1",
+            "一|yi1",
+            "张|zhang1",
+            "大|da4",
+            "卡|ka3",
+            "片|pian4",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "着|zhe5",
+            "祝|zhu4",
+            "你|ni3",
+            "成功|cheng2 gong1"
+          ],
+          "spoken": "tong2 shi4/men5/song4/le5/ta1/yi4/zhang1/da4/ka3/pian4 , shang4 mian5/xie3/zhe5 : zhu4/ni3/cheng2 gong1 !",
+          "de": "Die Kollegen schenken ihm eine große Karte, darauf steht: Viel Erfolg!",
+          "lit": "Die Kollegen schenken ihm eine große Karte, oben steht geschrieben: Ich wünsche dir Erfolg!"
+        },
+        {
+          "id": "h5-st05-19",
+          "zh": "走的那天，经理说，他要做浩然的第一个客人，给全公司买一百个包子。",
+          "words": [
+            "走|zou3",
+            "的|de5",
+            "那|na4",
+            "天|tian1",
+            "经理|jing1 li3",
+            "说|shuo1",
+            "他|ta1",
+            "要|yao4",
+            "做|zuo4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "客人|ke4 ren2",
+            "给|gei3",
+            "全|quan2",
+            "公司|gong1 si1",
+            "买|mai3",
+            "一|yi1",
+            "百|bai3",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "zou3/de5/na4/tian1 , jing1 li3/shuo1 , ta1/yao4/zuo4/hao4 ran2/de5/di4/yi1/ge5/ke4 ren2 , gei3/quan2/gong1 si1/mai3/yi4/bai3/ge5/bao1 zi5 .",
+          "de": "An seinem letzten Tag sagt der Chef, er wolle Haorans erster Kunde sein und hundert Baozi für die ganze Firma kaufen.",
+          "lit": "Am Tag, an dem er geht, sagt der Manager, er wolle Haorans erster Gast sein und für die ganze Firma hundert Baozi kaufen."
+        },
+        {
+          "id": "h5-st05-20",
+          "zh": "浩然还没有店，可是已经有了第一个客人。",
+          "words": [
+            "浩然|hao4 ran2",
+            "还|hai2",
+            "没有|mei2 you3",
+            "店|dian4",
+            "可是|ke3 shi4",
+            "已经|yi3 jing1",
+            "有|you3",
+            "了|le5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "hao4 ran2/hai2/mei2 you3/dian4 , ke3 shi4/yi3 jing1/you3/le5/di4/yi1/ge5/ke4 ren2 .",
+          "de": "Haoran hat noch keinen Laden, aber schon seinen ersten Kunden.",
+          "lit": "Haoran hat noch keinen Laden, aber er hat schon den ersten Gast."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann kommt Haoran am Montag ins Büro?",
+          "options": [
+            "noch vor dem Chef",
+            "erst am Nachmittag",
+            "zusammen mit Lao Li"
+          ],
+          "answer": 0,
+          "at": "h5-st05-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st05-03",
+          "q": {
+            "id": "h5-st05-q1",
+            "zh": "浩然的辞职信改了几次？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "辞职|ci2 zhi2",
+              "信|xin4",
+              "改|gai3",
+              "了|le5",
+              "几|ji3",
+              "次|ci4"
+            ],
+            "spoken": "hao4 ran2/de5/ci2 zhi2/xin4/gai3/le5/ji3/ci4 ?",
+            "de": "Wie oft hat Haoran sein Kündigungsschreiben überarbeitet?"
+          },
+          "options": [
+            {
+              "id": "h5-st05-q1a",
+              "zh": "五次。",
+              "words": [
+                "五|wu3",
+                "次|ci4"
+              ],
+              "spoken": "wu3/ci4 .",
+              "de": "Fünfmal."
+            },
+            {
+              "id": "h5-st05-q1b",
+              "zh": "两次。",
+              "words": [
+                "两|liang3",
+                "次|ci4"
+              ],
+              "spoken": "liang3/ci4 .",
+              "de": "Zweimal."
+            },
+            {
+              "id": "h5-st05-q1c",
+              "zh": "一次也没改。",
+              "words": [
+                "一|yi1",
+                "次|ci4",
+                "也|ye3",
+                "没|mei2",
+                "改|gai3"
+              ],
+              "spoken": "yi2/ci4/ye3/mei2/gai3 .",
+              "de": "Kein einziges Mal."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bietet der Chef Haoran an?",
+          "options": [
+            "jeden Monat dreitausend mehr",
+            "eine Woche Urlaub",
+            "eine Stelle in Deutschland"
+          ],
+          "answer": 0,
+          "at": "h5-st05-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st05-08",
+          "gap": 1,
+          "wrong": [
+            "决定|jue2 ding4",
+            "放心|fang4 xin1"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-st05-09",
+          "q": {
+            "id": "h5-st05-q2",
+            "zh": "浩然想起了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "想|xiang3",
+              "起|qi3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/xiang2/qi3/le5/shen2 me5 ?",
+            "de": "Woran denkt Haoran?"
+          },
+          "options": [
+            {
+              "id": "h5-st05-q2a",
+              "zh": "欣怡算的数字和妈妈的信息。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "算|suan4",
+                "的|de5",
+                "数字|shu4 zi4",
+                "和|he2",
+                "妈妈|ma1 ma5",
+                "的|de5",
+                "信息|xin4 xi1"
+              ],
+              "spoken": "xin1 yi2/suan4/de5/shu4 zi4/he2/ma1 ma5/de5/xin4 xi1 .",
+              "de": "An Xinyis Zahlen und die Nachricht seiner Mutter."
+            },
+            {
+              "id": "h5-st05-q2b",
+              "zh": "老李的篮球。",
+              "words": [
+                "老|lao3",
+                "李|li3",
+                "的|de5",
+                "篮球|lan2 qiu2"
+              ],
+              "spoken": "lao2/li3/de5/lan2 qiu2 .",
+              "de": "An Lao Lis Basketball."
+            },
+            {
+              "id": "h5-st05-q2c",
+              "zh": "德国的天气。",
+              "words": [
+                "德国|de2 guo2",
+                "的|de5",
+                "天气|tian1 qi4"
+              ],
+              "spoken": "de2 guo2/de5/tian1 qi4 .",
+              "de": "An das Wetter in Deutschland."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie reagiert der Chef auf Haorans Entscheidung?",
+          "options": [
+            "Er findet es schade, versteht es aber.",
+            "Er wird sehr wütend.",
+            "Er freut sich."
+          ],
+          "answer": 0,
+          "at": "h5-st05-13"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h5-st05-13",
+            "h5-st05-14",
+            "h5-st05-15"
+          ]
+        },
+        {
+          "q": "Was sagt Lao Li beim Mittagessen?",
+          "options": [
+            "Beim Basketball verliert künftig niemand mehr mit ihm.",
+            "Er will auch kündigen.",
+            "Er mag keine Baozi."
+          ],
+          "answer": 0,
+          "at": "h5-st05-16"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st05-17",
+          "at": "h5-st05-20",
+          "q": {
+            "id": "h5-st05-q3",
+            "zh": "经理要买多少个包子？",
+            "words": [
+              "经理|jing1 li3",
+              "要|yao4",
+              "买|mai3",
+              "多少|duo1 shao5",
+              "个|ge4",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "jing1 li3/yao4/mai3/duo1 shao5/ge5/bao1 zi5 ?",
+            "de": "Wie viele Baozi will der Chef kaufen?"
+          },
+          "options": [
+            {
+              "id": "h5-st05-q3a",
+              "zh": "一百个。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "个|ge4"
+              ],
+              "spoken": "yi4/bai3/ge5 .",
+              "de": "Hundert."
+            },
+            {
+              "id": "h5-st05-q3b",
+              "zh": "二十个。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "er4/shi2/ge5 .",
+              "de": "Zwanzig."
+            },
+            {
+              "id": "h5-st05-q3c",
+              "zh": "三千个。",
+              "words": [
+                "三|san1",
+                "千|qian1",
+                "个|ge4"
+              ],
+              "spoken": "san1/qian1/ge5 .",
+              "de": "Dreitausend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "辞职|ci2 zhi2",
+            "遗憾|yi2 han4",
+            "业务|ye4 wu4",
+            "犹豫|you2 yu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",

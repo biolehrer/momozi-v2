@@ -2923,6 +2923,947 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-pc05",
+      "title": "Für einen Freund",
+      "scene": "Haoran fragt die Hörer um Rat, angeblich für einen Freund.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc05-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, ich bin Xinyi.",
+          "lit": "Hallo alle, ich bin Xinyi."
+        },
+        {
+          "id": "h5-pc05-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天的题目是我想的：稳定的工作和自己的梦想，你选哪个？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "题目|ti2 mu4",
+            "是|shi4",
+            "我|wo3",
+            "想|xiang3",
+            "的|de5",
+            "稳定|wen3 ding4",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "和|he2",
+            "自己|zi4 ji3",
+            "的|de5",
+            "梦想|meng4 xiang3",
+            "你|ni3",
+            "选|xuan3",
+            "哪个|na3 ge5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/de5/ti2 mu4/shi4/wo2/xiang3/de5 : wen3 ding4/de5/gong1 zuo4/he2/zi4 ji3/de5/meng4 xiang3 , ni2/xuan2/na3 ge5 ?",
+          "de": "Ich bin Haoran. Das Thema heute habe ich mir ausgedacht: eine sichere Stelle oder der eigene Traum, was wählst du?",
+          "lit": "Ich bin Haoran. Das Thema heute habe ich gedacht: eine stabile Arbeit und der eigene Traum, welches wählst du?"
+        },
+        {
+          "id": "h5-pc05-03",
+          "who": "xinyi",
+          "zh": "为什么想到这个题目？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "想|xiang3",
+            "到|dao4",
+            "这个|zhe4 ge5",
+            "题目|ti2 mu4"
+          ],
+          "spoken": "wei4 shen2 me5/xiang3/dao4/zhe4 ge5/ti2 mu4 ?",
+          "de": "Wie kommst du auf dieses Thema?",
+          "lit": "Warum bist du auf dieses Thema gekommen?"
+        },
+        {
+          "id": "h5-pc05-04",
+          "who": "haoran",
+          "zh": "我有一个朋友，他在一家大公司工作，工作很稳定，待遇也不错。",
+          "words": [
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "朋友|peng2 you5",
+            "他|ta1",
+            "在|zai4",
+            "一|yi1",
+            "家|jia1",
+            "大|da4",
+            "公司|gong1 si1",
+            "工作|gong1 zuo4",
+            "工作|gong1 zuo4",
+            "很|hen3",
+            "稳定|wen3 ding4",
+            "待遇|dai4 yu4",
+            "也|ye3",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "wo2/you3/yi2/ge5/peng2 you5 , ta1/zai4/yi4/jia1/da4/gong1 si1/gong1 zuo4 , gong1 zuo4/hen2/wen3 ding4 , dai4 yu4/ye3/bu2 cuo4 .",
+          "de": "Ich habe einen Freund, der in einer großen Firma arbeitet. Die Stelle ist sicher, und die Bedingungen sind gut.",
+          "lit": "Ich habe einen Freund, er arbeitet in einer großen Firma, die Arbeit ist sehr stabil, die Bedingungen sind auch nicht schlecht."
+        },
+        {
+          "id": "h5-pc05-05",
+          "who": "haoran",
+          "zh": "可是他一直想开一个卖早饭的小店。他应该放弃现在的工作吗？",
+          "words": [
+            "可是|ke3 shi4",
+            "他|ta1",
+            "一直|yi4 zhi2",
+            "想|xiang3",
+            "开|kai1",
+            "一|yi1",
+            "个|ge4",
+            "卖|mai4",
+            "早饭|zao3 fan4",
+            "的|de5",
+            "小|xiao3",
+            "店|dian4",
+            "他|ta1",
+            "应该|ying1 gai1",
+            "放弃|fang4 qi4",
+            "现在|xian4 zai4",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "吗|ma5"
+          ],
+          "spoken": "ke3 shi4/ta1/yi4 zhi2/xiang3/kai1/yi2/ge5/mai4/zao3 fan4/de5/xiao3/dian4 . ta1/ying1 gai1/fang4 qi4/xian4 zai4/de5/gong1 zuo4/ma5 ?",
+          "de": "Aber er will schon lange einen kleinen Frühstücksladen aufmachen. Soll er seine jetzige Stelle aufgeben?",
+          "lit": "Aber er will die ganze Zeit einen kleinen Laden eröffnen, der Frühstück verkauft. Soll er die jetzige Arbeit aufgeben?"
+        },
+        {
+          "id": "h5-pc05-06",
+          "who": "xinyi",
+          "zh": "我们先看看听众的信息。第一条：“你的朋友是不是很喜欢吃包子？”",
+          "words": [
+            "我们|wo3 men5",
+            "先|xian1",
+            "看看|kan4 kan5",
+            "听众|ting1 zhong4",
+            "的|de5",
+            "信息|xin4 xi1",
+            "第|di4",
+            "一|yi1",
+            "条|tiao2",
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo3 men5/xian1/kan4 kan5/ting1 zhong4/de5/xin4 xi1 . di4/yi1/tiao2 : ni3/de5/peng2 you5/shi4/bu5/shi4/hen2/xi3 huan5/chi1/bao1 zi5 ?",
+          "de": "Schauen wir uns zuerst die Nachrichten der Hörer an. Die erste: „Isst dein Freund vielleicht sehr gern Baozi?“",
+          "lit": "Wir sehen zuerst die Nachrichten der Zuhörer an. Die erste: „Isst dein Freund sehr gern Baozi oder nicht?“"
+        },
+        {
+          "id": "h5-pc05-07",
+          "who": "haoran",
+          "zh": "……是，很喜欢。",
+          "words": [
+            "是|shi4",
+            "很|hen3",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "shi4 , hen2/xi3 huan5 .",
+          "de": "… Ja, sehr gern.",
+          "lit": "… Ja, sehr gern."
+        },
+        {
+          "id": "h5-pc05-08",
+          "who": "xinyi",
+          "zh": "你怎么知道？",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "ni2/zen3 me5/zhi1 dao4 ?",
+          "de": "Woher weißt du das?"
+        },
+        {
+          "id": "h5-pc05-09",
+          "who": "haoran",
+          "zh": "我们……我们常常一起吃早饭。",
+          "words": [
+            "我们|wo3 men5",
+            "我们|wo3 men5",
+            "常常|chang2 chang2",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "早饭|zao3 fan4"
+          ],
+          "spoken": "wo3 men5/wo3 men5/chang2 chang2/yi4 qi3/chi1/zao3 fan4 .",
+          "de": "Wir … wir frühstücken oft zusammen.",
+          "lit": "Wir … wir essen oft zusammen Frühstück."
+        },
+        {
+          "id": "h5-pc05-10",
+          "who": "xinyi",
+          "zh": "第二条：“你的朋友是不是叫浩然？”",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "条|tiao2",
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "叫|jiao4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "di4/er4/tiao2 : ni3/de5/peng2 you5/shi4/bu5/shi4/jiao4/hao4 ran2 ?",
+          "de": "Die zweite: „Heißt dein Freund vielleicht Haoran?“",
+          "lit": "Die zweite: „Heißt dein Freund Haoran oder nicht?“"
+        },
+        {
+          "id": "h5-pc05-11",
+          "who": "haoran",
+          "zh": "不是不是！我们今天说的是我朋友的事。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "今天|jin1 tian1",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "我|wo3",
+            "朋友|peng2 you5",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "bu2/shi4/bu5/shi4 ! wo3 men5/jin1 tian1/shuo1/de5/shi4/wo3/peng2 you5/de5/shi4 .",
+          "de": "Nein, nein! Heute geht es um meinen Freund.",
+          "lit": "Nein, nein! Worüber wir heute sprechen, ist die Sache meines Freundes."
+        },
+        {
+          "id": "h5-pc05-12",
+          "who": "xinyi",
+          "zh": "好吧。从大家的信息来看，六十个人赞成他去开店，二十个人不赞成。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "从|cong2",
+            "大家|da4 jia1",
+            "的|de5",
+            "信息|xin4 xi1",
+            "来|lai2",
+            "看|kan4",
+            "六|liu4",
+            "十|shi2",
+            "个|ge4",
+            "人|ren2",
+            "赞成|zan4 cheng2",
+            "他|ta1",
+            "去|qu4",
+            "开|kai1",
+            "店|dian4",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "人|ren2",
+            "不|bu4",
+            "赞成|zan4 cheng2"
+          ],
+          "spoken": "hao3/ba5 . cong2/da4 jia1/de5/xin4 xi1/lai2/kan4 , liu4/shi2/ge5/ren2/zan4 cheng2/ta1/qu4/kai1/dian4 , er4/shi2/ge5/ren2/bu2/zan4 cheng2 .",
+          "de": "Na gut. Nach den Nachrichten zu urteilen sind sechzig dafür, dass er den Laden aufmacht, und zwanzig dagegen.",
+          "lit": "Gut. Von den Nachrichten aller aus gesehen sind sechzig Menschen dafür, dass er den Laden eröffnet, zwanzig Menschen sind nicht dafür."
+        },
+        {
+          "id": "h5-pc05-13",
+          "who": "haoran",
+          "zh": "六十个！太好了！我是说……我朋友一定很高兴。",
+          "words": [
+            "六|liu4",
+            "十|shi2",
+            "个|ge4",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "是|shi4",
+            "说|shuo1",
+            "我|wo3",
+            "朋友|peng2 you5",
+            "一定|yi2 ding4",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "liu4/shi2/ge5 ! tai4/hao3/le5 ! wo3/shi4/shuo1/wo3/peng2 you5/yi2 ding4/hen3/gao1 xing4 .",
+          "de": "Sechzig! Super! Ich meine … mein Freund freut sich bestimmt.",
+          "lit": "Sechzig! Zu gut! Ich meine … mein Freund ist bestimmt sehr froh."
+        },
+        {
+          "id": "h5-pc05-14",
+          "who": "xinyi",
+          "zh": "赞成的人说：年轻的时候就应该大胆一点儿，有了失败的经验也是好事。",
+          "words": [
+            "赞成|zan4 cheng2",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "应该|ying1 gai1",
+            "大胆|da4 dan3",
+            "一点儿|yi4 dian3 r5",
+            "有|you3",
+            "了|le5",
+            "失败|shi1 bai4",
+            "的|de5",
+            "经验|jing1 yan4",
+            "也|ye3",
+            "是|shi4",
+            "好|hao3",
+            "事|shi4"
+          ],
+          "spoken": "zan4 cheng2/de5/ren2/shuo1 : nian2 qing1/de5/shi2 hou5/jiu4/ying1 gai1/da4 dan3/yi4 dian3 r5 , you3/le5/shi1 bai4/de5/jing1 yan4/ye3/shi4/hao3/shi4 .",
+          "de": "Die Befürworter sagen: Solange man jung ist, sollte man mutig sein, und auch die Erfahrung des Scheiterns ist etwas Gutes.",
+          "lit": "Die Zustimmenden sagen: Wenn man jung ist, soll man ein bisschen mutiger sein; die Erfahrung des Scheiterns zu haben ist auch eine gute Sache."
+        },
+        {
+          "id": "h5-pc05-15",
+          "who": "haoran",
+          "zh": "说得好。不赞成的人呢？",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "好|hao3",
+            "不|bu4",
+            "赞成|zan4 cheng2",
+            "的|de5",
+            "人|ren2",
+            "呢|ne5"
+          ],
+          "spoken": "shuo1/de5/hao3 . bu2/zan4 cheng2/de5/ren2/ne5 ?",
+          "de": "Gut gesagt. Und die Gegner?",
+          "lit": "Gut gesprochen. Und die nicht Zustimmenden?"
+        },
+        {
+          "id": "h5-pc05-16",
+          "who": "xinyi",
+          "zh": "他们说，一旦放弃了稳定的工作，就很难再回去了。开店的风险也很大。",
+          "words": [
+            "他们|ta1 men5",
+            "说|shuo1",
+            "一旦|yi2 dan4",
+            "放弃|fang4 qi4",
+            "了|le5",
+            "稳定|wen3 ding4",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "就|jiu4",
+            "很|hen3",
+            "难|nan2",
+            "再|zai4",
+            "回去|hui2 qu4",
+            "了|le5",
+            "开|kai1",
+            "店|dian4",
+            "的|de5",
+            "风险|feng1 xian3",
+            "也|ye3",
+            "很|hen3",
+            "大|da4"
+          ],
+          "spoken": "ta1 men5/shuo1 , yi2 dan4/fang4 qi4/le5/wen3 ding4/de5/gong1 zuo4 , jiu4/hen3/nan2/zai4/hui2 qu5/le5 . kai1/dian4/de5/feng1 xian2/ye2/hen3/da4 .",
+          "de": "Sie sagen: Hat man eine sichere Stelle erst aufgegeben, kommt man kaum zurück. Und ein Laden ist ein großes Risiko.",
+          "lit": "Sie sagen: Sobald man eine stabile Arbeit aufgegeben hat, ist es schwer, wieder zurückzugehen. Das Risiko, einen Laden zu eröffnen, ist auch groß."
+        },
+        {
+          "id": "h5-pc05-17",
+          "who": "haoran",
+          "zh": "他们说的也对。",
+          "words": [
+            "他们|ta1 men5",
+            "说|shuo1",
+            "的|de5",
+            "也|ye3",
+            "对|dui4"
+          ],
+          "spoken": "ta1 men5/shuo1/de5/ye3/dui4 .",
+          "de": "Da haben sie auch recht.",
+          "lit": "Was sie sagen, ist auch richtig."
+        },
+        {
+          "id": "h5-pc05-18",
+          "who": "xinyi",
+          "zh": "还有一个听众问：你的朋友开店的资金够不够？",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "听众|ting1 zhong4",
+            "问|wen4",
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "开|kai1",
+            "店|dian4",
+            "的|de5",
+            "资金|zi1 jin1",
+            "够|gou4",
+            "不够|bu2 gou4"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/ting1 zhong4/wen4 : ni3/de5/peng2 you5/kai1/dian4/de5/zi1 jin1/gou4/bu2 gou4 ?",
+          "de": "Ein Hörer fragt noch: Hat dein Freund genug Kapital für den Laden?",
+          "lit": "Noch ein Zuhörer fragt: Reicht das Kapital deines Freundes für die Ladeneröffnung oder nicht?"
+        },
+        {
+          "id": "h5-pc05-19",
+          "who": "haoran",
+          "zh": "够，他已经存了二十万。",
+          "words": [
+            "够|gou4",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "存|cun2",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "万|wan4"
+          ],
+          "spoken": "gou4 , ta1/yi3 jing1/cun2/le5/er4/shi2/wan4 .",
+          "de": "Ja, er hat schon zweihunderttausend gespart.",
+          "lit": "Es reicht, er hat schon zweihunderttausend gespart."
+        },
+        {
+          "id": "h5-pc05-20",
+          "who": "xinyi",
+          "zh": "你怎么知道得这么清楚？",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "得|de5",
+            "这么|zhe4 me5",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "ni2/zen3 me5/zhi1 dao4/de5/zhe4 me5/qing1 chu5 ?",
+          "de": "Woher weißt du das so genau?",
+          "lit": "Wie weißt du es so klar?"
+        },
+        {
+          "id": "h5-pc05-21",
+          "who": "haoran",
+          "zh": "……他跟我说过。",
+          "words": [
+            "他|ta1",
+            "跟|gen1",
+            "我|wo3",
+            "说|shuo1",
+            "过|guo5"
+          ],
+          "spoken": "ta1/gen1/wo3/shuo1/guo5 .",
+          "de": "… Er hat es mir erzählt.",
+          "lit": "… Er hat es mir gesagt."
+        },
+        {
+          "id": "h5-pc05-22",
+          "who": "xinyi",
+          "zh": "最后还有一条很长的信息，是一位阿姨写的。",
+          "words": [
+            "最后|zui4 hou4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "很|hen3",
+            "长|chang2",
+            "的|de5",
+            "信息|xin4 xi1",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "阿姨|a1 yi2",
+            "写|xie3",
+            "的|de5"
+          ],
+          "spoken": "zui4 hou4/hai2/you3/yi4/tiao2/hen3/chang2/de5/xin4 xi1 , shi4/yi2/wei4/a1 yi2/xie3/de5 .",
+          "de": "Zum Schluss gibt es noch eine lange Nachricht, von einer Tante.",
+          "lit": "Zuletzt gibt es noch eine sehr lange Nachricht, eine Tante hat sie geschrieben."
+        },
+        {
+          "id": "h5-pc05-23",
+          "who": "xinyi",
+          "zh": "“你们好，我就是浩然朋友的妈妈。”",
+          "words": [
+            "你们|ni3 men5",
+            "好|hao3",
+            "我|wo3",
+            "就是|jiu4 shi4",
+            "浩然|hao4 ran2",
+            "朋友|peng2 you5",
+            "的|de5",
+            "妈妈|ma1 ma5"
+          ],
+          "spoken": "ni3 men5/hao3 , wo3/jiu4 shi4/hao4 ran2/peng2 you5/de5/ma1 ma5 .",
+          "de": "„Hallo, ich bin die Mutter von Haorans Freund.“",
+          "lit": "„Hallo, ich bin genau die Mutter von Haorans Freund.“"
+        },
+        {
+          "id": "h5-pc05-24",
+          "who": "haoran",
+          "zh": "什么？",
+          "words": [
+            "什么|shen2 me5"
+          ],
+          "spoken": "shen2 me5 ?",
+          "de": "Was?"
+        },
+        {
+          "id": "h5-pc05-25",
+          "who": "xinyi",
+          "zh": "“上个星期天，我劝了他一个晚上，也没有说服他。我舍不得他的好工作。”",
+          "words": [
+            "上|shang4",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "我|wo3",
+            "劝|quan4",
+            "了|le5",
+            "他|ta1",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "说服|shuo1 fu2",
+            "他|ta1",
+            "我|wo3",
+            "舍不得|she3 bu5 de5",
+            "他|ta1",
+            "的|de5",
+            "好|hao3",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "shang4/ge5/xing1 qi1 tian1 , wo3/quan4/le5/ta1/yi2/ge5/wan3 shang5 , ye3/mei2 you3/shuo1 fu2/ta1 . wo2/she3 bu5 de5/ta1/de5/hao3/gong1 zuo4 .",
+          "de": "„Letzten Sonntag habe ich ihm einen ganzen Abend zugeredet, ohne ihn zu überzeugen. Mir tut es um seine gute Stelle leid.“",
+          "lit": "„Letzten Sonntag habe ich ihm einen Abend zugeredet und ihn auch nicht überzeugt. Ich bringe es nicht übers Herz wegen seiner guten Arbeit.“"
+        },
+        {
+          "id": "h5-pc05-26",
+          "who": "xinyi",
+          "zh": "“可是毕竟是他自己的事，反正他也不听我的。他爸爸也说，让他去试一试吧。”",
+          "words": [
+            "可是|ke3 shi4",
+            "毕竟|bi4 jing4",
+            "是|shi4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "事|shi4",
+            "反正|fan3 zheng4",
+            "他|ta1",
+            "也|ye3",
+            "不|bu4",
+            "听|ting1",
+            "我|wo3",
+            "的|de5",
+            "他|ta1",
+            "爸爸|ba4 ba5",
+            "也|ye3",
+            "说|shuo1",
+            "让|rang4",
+            "他|ta1",
+            "去|qu4",
+            "试|shi4",
+            "一|yi1",
+            "试|shi4",
+            "吧|ba5"
+          ],
+          "spoken": "ke3 shi4/bi4 jing4/shi4/ta1/zi4 ji3/de5/shi4 , fan3 zheng4/ta1/ye3/bu4/ting1/wo3/de5 . ta1/ba4 ba5/ye3/shuo1 , rang4/ta1/qu4/shi4/yi2/shi4/ba5 .",
+          "de": "„Aber es ist schließlich seine Sache, und auf mich hört er sowieso nicht. Auch sein Vater sagt: Lass ihn es versuchen.“",
+          "lit": "„Aber schließlich ist es seine eigene Sache, sowieso hört er auch nicht auf mich. Sein Vater sagt auch: Lass ihn hingehen und es versuchen.“"
+        },
+        {
+          "id": "h5-pc05-27",
+          "who": "haoran",
+          "zh": "我……我是说，谢谢这位阿姨。",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "是|shi4",
+            "说|shuo1",
+            "谢谢|xie4 xie5",
+            "这|zhe4",
+            "位|wei4",
+            "阿姨|a1 yi2"
+          ],
+          "spoken": "wo2/wo3/shi4/shuo1 , xie4 xie5/zhe4/wei4/a1 yi2 .",
+          "de": "Ich … ich meine, danke an diese Tante.",
+          "lit": "Ich … ich meine, danke dieser Tante."
+        },
+        {
+          "id": "h5-pc05-28",
+          "who": "xinyi",
+          "zh": "还有最后一句：“包子要是不好吃，就别回家吃饭了。”",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "句|ju4",
+            "包子|bao1 zi5",
+            "要是|yao4 shi5",
+            "不|bu4",
+            "好吃|hao3 chi1",
+            "就|jiu4",
+            "别|bie2",
+            "回|hui2",
+            "家|jia1",
+            "吃|chi1",
+            "饭|fan4",
+            "了|le5"
+          ],
+          "spoken": "hai2/you3/zui4 hou4/yi2/ju4 : bao1 zi5/yao4 shi5/bu4/hao3 chi1 , jiu4/bie2/hui2/jia1/chi1/fan4/le5 .",
+          "de": "Und noch ein letzter Satz: „Sind die Baozi nicht gut, braucht er zum Essen nicht mehr heimzukommen.“",
+          "lit": "Es gibt noch einen letzten Satz: „Wenn die Baozi nicht gut schmecken, dann komm nicht mehr nach Hause zum Essen.“"
+        },
+        {
+          "id": "h5-pc05-29",
+          "who": "haoran",
+          "zh": "好，我会告诉我朋友的。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "会|hui4",
+            "告诉|gao4 su5",
+            "我|wo3",
+            "朋友|peng2 you5",
+            "的|de5"
+          ],
+          "spoken": "hao3 , wo3/hui4/gao4 su5/wo3/peng2 you5/de5 .",
+          "de": "Gut, ich sage es meinem Freund.",
+          "lit": "Gut, ich werde es meinem Freund sagen."
+        },
+        {
+          "id": "h5-pc05-30",
+          "who": "xinyi",
+          "zh": "今天就到这儿。下次请你的朋友带包子来。",
+          "words": [
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "下|xia4",
+            "次|ci4",
+            "请|qing3",
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "带|dai4",
+            "包子|bao1 zi5",
+            "来|lai2"
+          ],
+          "spoken": "jin1 tian1/jiu4/dao4/zhe4 r5 . xia4/ci4/qing2/ni3/de5/peng2 you5/dai4/bao1 zi5/lai2 .",
+          "de": "Das war es für heute. Nächstes Mal soll dein Freund Baozi mitbringen.",
+          "lit": "Heute bis hierher. Nächstes Mal bitte deinen Freund, Baozi mitzubringen."
+        },
+        {
+          "id": "h5-pc05-31",
+          "who": "haoran",
+          "zh": "我朋友一定会带来的！",
+          "words": [
+            "我|wo3",
+            "朋友|peng2 you5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "带|dai4",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "wo3/peng2 you5/yi2 ding4/hui4/dai4/lai2/de5 !",
+          "de": "Mein Freund bringt bestimmt welche mit!",
+          "lit": "Mein Freund wird sie bestimmt mitbringen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was für eine Stelle hat Haorans „Freund“?",
+          "options": [
+            "eine sichere Stelle mit guten Bedingungen",
+            "eine Stelle in einem kleinen Laden",
+            "gar keine Stelle"
+          ],
+          "answer": 0,
+          "at": "h5-pc05-04"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc05-05",
+          "q": {
+            "id": "h5-pc05-q1",
+            "zh": "浩然的朋友想做什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "朋友|peng2 you5",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/de5/peng2 you5/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was will Haorans Freund machen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc05-q1a",
+              "zh": "开一个卖早饭的小店。",
+              "words": [
+                "开|kai1",
+                "一|yi1",
+                "个|ge4",
+                "卖|mai4",
+                "早饭|zao3 fan4",
+                "的|de5",
+                "小|xiao3",
+                "店|dian4"
+              ],
+              "spoken": "kai1/yi2/ge5/mai4/zao3 fan4/de5/xiao3/dian4 .",
+              "de": "Einen kleinen Frühstücksladen aufmachen."
+            },
+            {
+              "id": "h5-pc05-q1b",
+              "zh": "去另一家大公司。",
+              "words": [
+                "去|qu4",
+                "另|ling4",
+                "一|yi1",
+                "家|jia1",
+                "大|da4",
+                "公司|gong1 si1"
+              ],
+              "spoken": "qu4/ling4/yi4/jia1/da4/gong1 si1 .",
+              "de": "Zu einer anderen großen Firma gehen."
+            },
+            {
+              "id": "h5-pc05-q1c",
+              "zh": "出国读书。",
+              "words": [
+                "出国|chu1 guo2",
+                "读书|du2 shu1"
+              ],
+              "spoken": "chu1 guo2/du2 shu1 .",
+              "de": "Im Ausland studieren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was fragt der zweite Hörer?",
+          "options": [
+            "ob der Freund Haoran heißt",
+            "ob der Freund Baozi mag",
+            "wo der Laden sein soll"
+          ],
+          "answer": 0,
+          "at": "h5-pc05-10"
+        },
+        {
+          "q": "Was sagen die Gegner?",
+          "options": [
+            "Wer eine sichere Stelle aufgibt, kommt kaum zurück.",
+            "Baozi verkaufen sich nicht.",
+            "Man sollte erst heiraten."
+          ],
+          "answer": 0,
+          "at": "h5-pc05-16"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc05-16",
+          "gap": 17,
+          "wrong": [
+            "资金|zi1 jin1",
+            "梦想|meng4 xiang3"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-pc05-19"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc05-18",
+          "at": "h5-pc05-21",
+          "q": {
+            "id": "h5-pc05-q2",
+            "zh": "浩然的朋友存了多少钱？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "朋友|peng2 you5",
+              "存|cun2",
+              "了|le5",
+              "多少|duo1 shao5",
+              "钱|qian2"
+            ],
+            "spoken": "hao4 ran2/de5/peng2 you5/cun2/le5/duo1 shao5/qian2 ?",
+            "de": "Wie viel Geld hat Haorans Freund gespart?"
+          },
+          "options": [
+            {
+              "id": "h5-pc05-q2a",
+              "zh": "二十万。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "万|wan4"
+              ],
+              "spoken": "er4/shi2/wan4 .",
+              "de": "Zweihunderttausend."
+            },
+            {
+              "id": "h5-pc05-q2b",
+              "zh": "三千块。",
+              "words": [
+                "三|san1",
+                "千|qian1",
+                "块|kuai4"
+              ],
+              "spoken": "san1/qian1/kuai4 .",
+              "de": "Dreitausend."
+            },
+            {
+              "id": "h5-pc05-q2c",
+              "zh": "一万多。",
+              "words": [
+                "一|yi1",
+                "万|wan4",
+                "多|duo1"
+              ],
+              "spoken": "yi2/wan4/duo1 .",
+              "de": "Etwas über zehntausend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer hat die lange Nachricht geschrieben?",
+          "options": [
+            "die Mutter des „Freundes“",
+            "Haorans Chef",
+            "Lena"
+          ],
+          "answer": 0,
+          "at": "h5-pc05-23",
+          "from": "h5-pc05-22"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc05-25",
+          "q": {
+            "id": "h5-pc05-q3",
+            "zh": "妈妈说服他了吗？",
+            "words": [
+              "妈妈|ma1 ma5",
+              "说服|shuo1 fu2",
+              "他|ta1",
+              "了|le5",
+              "吗|ma5"
+            ],
+            "spoken": "ma1 ma5/shuo1 fu2/ta1/le5/ma5 ?",
+            "de": "Hat die Mutter ihn überzeugt?"
+          },
+          "options": [
+            {
+              "id": "h5-pc05-q3a",
+              "zh": "没有。",
+              "words": [
+                "没有|mei2 you3"
+              ],
+              "spoken": "mei2 you3 .",
+              "de": "Nein."
+            },
+            {
+              "id": "h5-pc05-q3b",
+              "zh": "说服了。",
+              "words": [
+                "说服|shuo1 fu2",
+                "了|le5"
+              ],
+              "spoken": "shuo1 fu2/le5 .",
+              "de": "Ja."
+            },
+            {
+              "id": "h5-pc05-q3c",
+              "zh": "她没有劝他。",
+              "words": [
+                "她|ta1",
+                "没有|mei2 you3",
+                "劝|quan4",
+                "他|ta1"
+              ],
+              "spoken": "ta1/mei2 you3/quan4/ta1 .",
+              "de": "Sie hat ihm gar nicht zugeredet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc05-03",
+            "h5-pc05-13",
+            "h5-pc05-27",
+            "h5-pc05-31"
+          ]
+        },
+        {
+          "q": "Was soll der Freund nächstes Mal mitbringen?",
+          "options": [
+            "Baozi",
+            "seine Mutter",
+            "seinen Vertrag"
+          ],
+          "answer": 0,
+          "at": "h5-pc05-30"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }
