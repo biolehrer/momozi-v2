@@ -705,6 +705,141 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-g150",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Kleine Läden in den Hutongs",
+      "summary": "In Pekings Altstadt liegen zwischen den Hofhäusern schmale Gassen, die 胡同 (hútòng). An ihren Eingängen und an den alten Straßen gibt es viele kleine Läden: Frühstück, Obst, ein Friseur, ein kleiner Supermarkt.",
+      "explain": [
+        "Früher machten viele Bewohner aus der Wand ihres Hauses ein Ladenfenster oder eine Tür zur Gasse. Das nennt man 开墙打洞 (kāi qiáng dǎ dòng), „die Wand öffnen, ein Loch schlagen“. So entstanden viele Läden, oft ohne Erlaubnis.",
+        "2017 ließ die Stadt solche Öffnungen wieder schließen: von Januar bis Juli 2017 in ganz Peking 23.390 Stellen (Beijing Daily, 25.08.2017). Die Gassen wurden ruhiger und sauberer. Eine Umfrage der Tsinghua-Universität zeigte aber auch: Viele Läden für den Alltag fehlten, und vor allem ältere Bewohner mussten weiter laufen (The Paper, 31.05.2018).",
+        "Wer heute einen kleinen Laden aufmachen will, mietet einen richtigen Ladenraum, oft über einen Makler (中介), unterschreibt einen Mietvertrag und meldet das Geschäft an. Wer Essen verkauft, braucht außerdem eine Erlaubnis für die Hygiene."
+      ],
+      "patterns": [
+        {
+          "form": "胡同 (hútòng)",
+          "de": "Gasse in Pekings Altstadt"
+        },
+        {
+          "form": "开墙打洞 (kāi qiáng dǎ dòng)",
+          "de": "eine Öffnung in die Hauswand brechen, um daraus einen Laden zu machen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g151",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 360, 379",
+      "title": "Hin und her: 想来想去 (xiǎng lái xiǎng qù)",
+      "summary": "Verb + 来 + dasselbe Verb + 去 heißt „hin und her, immer wieder“: Man tut etwas lange und oft. 浩然想来想去，还是觉得第三家最好。 Haoran überlegt hin und her und findet doch den dritten Laden am besten.",
+      "explain": [
+        "So geht es mit vielen Verben: 想来想去 „hin und her überlegen“, 找来找去 „überall suchen“, 走来走去 „auf und ab gehen“. Zwischen die Teile kommt kein 了.",
+        "Oft folgt ein Ergebnis mit 还是, 最后 oder 都是 und 就是: Nach all dem Hin und Her ist es am Ende so. 找来找去，都是这个价钱 „Wo man auch sucht, überall dieser Preis“.",
+        "Bei Bewegungen heißt es wörtlich „hin und her“: 他在房间里走来走去. Beim Denken, Suchen und Rechnen heißt es eher „lange, immer wieder“."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 来 + Verb + 去",
+          "de": "hin und her …, immer wieder …"
+        },
+        {
+          "form": "Verb + 来 + Verb + 去，还是 / 最后 …",
+          "de": "nach langem Hin und Her … doch, am Ende …"
+        },
+        {
+          "form": "Verb + 来 + Verb + 去，都是 / 就是 …",
+          "de": "so oft man auch …, es ist immer …"
+        }
+      ],
+      "examples": [
+        "h5-l26-s28",
+        "h5-l26-s29",
+        "h5-l26-s31"
+      ],
+      "pitfalls": [
+        "Nicht mit 看来 (kànlái) „wie es aussieht“ verwechseln: Das Paar braucht 来 und 去 mit demselben Verb davor.",
+        "Beide Male steht dasselbe Verb: 想来想去, nicht 想来找去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g152",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 340",
+      "title": "Nachsilbe 头 (tou): 木头, 里头",
+      "summary": "头 (tou) ohne Ton ist in manchen Wörtern nur eine Nachsilbe und heißt nicht „Kopf“. 木 (mù) heißt „Holz, Baum“, 木头 (mùtou) ist Holz als Stoff: 木头柜子 ein Holzschrank.",
+      "explain": [
+        "Hinter Ortswörtern macht 头 (tou) aus einer Richtung einen Ort, wie 边 und 面: 里头 (lǐtou) „drinnen“, 外头 (wàitou) „draußen“. 里头 und 里面 bedeuten dasselbe; 里头 hört man vor allem im Gespräch und im Norden.",
+        "Auch hinter manchen Dingen steht es: 木头 „Holz“, 石头 (shítou) „Stein“.",
+        "Als Nachsilbe ist 头 (tou) tonlos. Mit Ton ist 头 (tóu) der Kopf: 低头 (dītóu) „den Kopf senken“."
+      ],
+      "patterns": [
+        {
+          "form": "木头 (mùtou), 石头 (shítou)",
+          "de": "Nomen mit der Nachsilbe 头 (tou)"
+        },
+        {
+          "form": "里头 (lǐtou), 外头 (wàitou)",
+          "de": "drinnen, draußen (wie 里面, 外面)"
+        }
+      ],
+      "examples": [
+        "h5-l29-s10",
+        "h5-l29-s11",
+        "h5-l29-s13"
+      ],
+      "pitfalls": [
+        "Der Ton fällt weg: mùtou, lǐtou, nicht mùtóu.",
+        "Im Geschriebenen steht öfter 里面 und 外面, 里头 (lǐtou) und 外头 (wàitou) klingen nach Gespräch."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g153",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 400",
+      "title": "Sonst: 要不然, 不然",
+      "summary": "要不然 und 不然 heißen „sonst, andernfalls“: Vorne steht, was man tun soll, hinten, was sonst passiert. 快给师傅打电话吧，不然开店那天就麻烦了。 Ruf schnell den Handwerker an, sonst gibt es am Eröffnungstag Ärger.",
+      "explain": [
+        "要不然 ist etwas länger und klingt mehr nach Gespräch, 不然 ist kürzer; die Bedeutung ist gleich. Hinten steht oft 就 oder 会: 要不然又会漏.",
+        "不然 steht am Anfang des zweiten Satzteils, nach einem Komma. Davor steht meist eine Bitte oder ein Muss, etwa mit 得 (děi), 要, 最好 oder 快.",
+        "要 (yào) 不 allein heißt auch „sonst“; am Satzanfang schlägt es aber oft etwas vor: 要不我们明天再来？ Mit 要不然 und 不然 sagt man meist, was sonst passiert."
+      ],
+      "patterns": [
+        {
+          "form": "Bitte oder Muss，要不然 + Folge",
+          "de": "tu …, sonst …"
+        },
+        {
+          "form": "…，不然 + Folge",
+          "de": "…, sonst …"
+        }
+      ],
+      "examples": [
+        "h5-l30-s27",
+        "h5-l30-s28",
+        "h5-l30-s29"
+      ],
+      "pitfalls": [
+        "Erst kommt, was man tun soll, dann 不然 mit der Folge, nicht umgekehrt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

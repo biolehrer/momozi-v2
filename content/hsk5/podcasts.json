@@ -4917,6 +4917,1003 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-pc06",
+      "title": "Wie breit ist ein Baozi?",
+      "scene": "Haoran rechnet im Podcast vor, wie viele Baozi auf seine Fensterbank passen.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc06-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天我们来说一个有点儿特别的问题：一个包子有多宽？",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "来|lai2",
+            "说|shuo1",
+            "一|yi1",
+            "个|ge4",
+            "有点儿|you3 dian3 r5",
+            "特别|te4 bie2",
+            "的|de5",
+            "问题|wen4 ti2",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "有|you3",
+            "多|duo1",
+            "宽|kuan1"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/wo3 men5/lai2/shuo1/yi2/ge5/you2 dian3 r5/te4 bie2/de5/wen4 ti2 : yi2/ge5/bao1 zi5/you3/duo1/kuan1 ?",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute geht es um eine etwas besondere Frage: Wie breit ist ein Baozi?",
+          "lit": "Hallo alle, ich bin Xinyi. Heute sprechen wir über eine etwas besondere Frage: Wie breit ist ein Baozi?"
+        },
+        {
+          "id": "h5-pc06-02",
+          "who": "haoran",
+          "zh": "我是浩然。这个问题，我昨天量了一个晚上。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "昨天|zuo2 tian1",
+            "量|liang2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zhe4 ge5/wen4 ti2 , wo3/zuo2 tian1/liang2/le5/yi2/ge5/wan3 shang5 .",
+          "de": "Ich bin Haoran. Diese Frage habe ich gestern einen ganzen Abend lang gemessen.",
+          "lit": "Ich bin Haoran. Diese Frage, ich habe gestern einen Abend lang gemessen."
+        },
+        {
+          "id": "h5-pc06-03",
+          "who": "xinyi",
+          "zh": "大家可能还不知道：浩然辞职了，他要开一家包子店。",
+          "words": [
+            "大家|da4 jia1",
+            "可能|ke3 neng2",
+            "还|hai2",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "浩然|hao4 ran2",
+            "辞职|ci2 zhi2",
+            "了|le5",
+            "他|ta1",
+            "要|yao4",
+            "开|kai1",
+            "一|yi1",
+            "家|jia1",
+            "包子|bao1 zi5",
+            "店|dian4"
+          ],
+          "spoken": "da4 jia1/ke3 neng2/hai2/bu4/zhi1 dao4 : hao4 ran2/ci2 zhi2/le5 , ta1/yao4/kai1/yi4/jia1/bao1 zi5/dian4 .",
+          "de": "Vielleicht wisst ihr es noch nicht: Haoran hat gekündigt und macht einen Baozi-Laden auf.",
+          "lit": "Alle wissen es vielleicht noch nicht: Haoran hat gekündigt, er will einen Baozi-Laden eröffnen."
+        },
+        {
+          "id": "h5-pc06-04",
+          "who": "haoran",
+          "zh": "店已经租好了，就在老街的路口，距地铁站只有两百米。",
+          "words": [
+            "店|dian4",
+            "已经|yi3 jing1",
+            "租|zu1",
+            "好|hao3",
+            "了|le5",
+            "就|jiu4",
+            "在|zai4",
+            "老|lao3",
+            "街|jie1",
+            "的|de5",
+            "路口|lu4 kou3",
+            "距|ju4",
+            "地铁|di4 tie3",
+            "站|zhan4",
+            "只有|zhi3 you3",
+            "两|liang3",
+            "百|bai3",
+            "米|mi3"
+          ],
+          "spoken": "dian4/yi3 jing1/zu1/hao3/le5 , jiu4/zai4/lao3/jie1/de5/lu4 kou3 , ju4/di4 tie3/zhan4/zhi2 you2/liang2/bai2/mi3 .",
+          "de": "Der Laden ist schon gemietet, direkt an der Kreuzung der alten Straße, nur zweihundert Meter von der U-Bahn.",
+          "lit": "Der Laden ist schon fertig gemietet, direkt an der Kreuzung der alten Straße, von der U-Bahn-Station nur zweihundert Meter entfernt."
+        },
+        {
+          "id": "h5-pc06-05",
+          "who": "xinyi",
+          "zh": "上个星期六，他和丽娜带着尺子去店里，把每个地方都量了一遍。",
+          "words": [
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "他|ta1",
+            "和|he2",
+            "丽娜|li4 na4",
+            "带|dai4",
+            "着|zhe5",
+            "尺子|chi3 zi5",
+            "去|qu4",
+            "店|dian4",
+            "里|li3",
+            "把|ba3",
+            "每|mei3",
+            "个|ge4",
+            "地方|di4 fang5",
+            "都|dou1",
+            "量|liang2",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "shang4/ge5/xing1 qi1/liu4 , ta1/he2/li4 na4/dai4/zhe5/chi3 zi5/qu4/dian4/li5 , ba2/mei3/ge5/di4 fang5/dou1/liang2/le5/yi2/bian4 .",
+          "de": "Letzten Samstag sind er und Lena mit einem Lineal in den Laden gegangen und haben jede Stelle ausgemessen.",
+          "lit": "Letzten Samstag sind er und Lena mit einem Lineal in den Laden gegangen und haben jeden Ort einmal gemessen."
+        },
+        {
+          "id": "h5-pc06-06",
+          "who": "haoran",
+          "zh": "店有五米二长，四米宽。墙很厚，有四十厘米。",
+          "words": [
+            "店|dian4",
+            "有|you3",
+            "五|wu3",
+            "米|mi3",
+            "二|er4",
+            "长|chang2",
+            "四|si4",
+            "米|mi3",
+            "宽|kuan1",
+            "墙|qiang2",
+            "很|hen3",
+            "厚|hou4",
+            "有|you3",
+            "四|si4",
+            "十|shi2",
+            "厘米|li2 mi3"
+          ],
+          "spoken": "dian4/you2/wu2/mi3/er4/chang2 , si4/mi3/kuan1 . qiang2/hen3/hou4 , you3/si4/shi2/li2 mi3 .",
+          "de": "Der Laden ist fünf Meter zwanzig lang und vier Meter breit. Die Wände sind dick, vierzig Zentimeter.",
+          "lit": "Der Laden hat fünf Meter zwei Länge, vier Meter Breite. Die Wand ist sehr dick, sie hat vierzig Zentimeter."
+        },
+        {
+          "id": "h5-pc06-07",
+          "who": "xinyi",
+          "zh": "我听丽娜说，你还量了窗台？",
+          "words": [
+            "我|wo3",
+            "听|ting1",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "你|ni3",
+            "还|hai2",
+            "量|liang2",
+            "了|le5",
+            "窗台|chuang1 tai2"
+          ],
+          "spoken": "wo3/ting1/li4 na4/shuo1 , ni3/hai2/liang2/le5/chuang1 tai2 ?",
+          "de": "Lena hat mir erzählt, du hast auch die Fensterbank gemessen?",
+          "lit": "Ich habe Lena sagen hören, du hast noch die Fensterbank gemessen?"
+        },
+        {
+          "id": "h5-pc06-08",
+          "who": "haoran",
+          "zh": "当然！窗台是最重要的地方，以后客人就在窗台外面买包子。",
+          "words": [
+            "当然|dang1 ran2",
+            "窗台|chuang1 tai2",
+            "是|shi4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "地方|di4 fang5",
+            "以后|yi3 hou4",
+            "客人|ke4 ren2",
+            "就|jiu4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "外面|wai4 mian4",
+            "买|mai3",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "dang1 ran2 ! chuang1 tai2/shi4/zui4/zhong4 yao4/de5/di4 fang5 , yi3 hou4/ke4 ren2/jiu4/zai4/chuang1 tai2/wai4 mian5/mai3/bao1 zi5 .",
+          "de": "Natürlich! Die Fensterbank ist das Wichtigste, dort kaufen die Gäste später von draußen ihre Baozi.",
+          "lit": "Natürlich! Die Fensterbank ist der wichtigste Ort, später kaufen die Gäste außerhalb der Fensterbank Baozi."
+        },
+        {
+          "id": "h5-pc06-09",
+          "who": "xinyi",
+          "zh": "那窗台有多长？",
+          "words": [
+            "那|na4",
+            "窗台|chuang1 tai2",
+            "有|you3",
+            "多|duo1",
+            "长|chang2"
+          ],
+          "spoken": "na4/chuang1 tai2/you3/duo1/chang2 ?",
+          "de": "Und wie lang ist die Fensterbank?",
+          "lit": "Wie lang ist die Fensterbank dann?"
+        },
+        {
+          "id": "h5-pc06-10",
+          "who": "haoran",
+          "zh": "一米六长，五十厘米宽。一个包子的宽度是八厘米。",
+          "words": [
+            "一|yi1",
+            "米|mi3",
+            "六|liu4",
+            "长|chang2",
+            "五|wu3",
+            "十|shi2",
+            "厘米|li2 mi3",
+            "宽|kuan1",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "宽度|kuan1 du4",
+            "是|shi4",
+            "八|ba1",
+            "厘米|li2 mi3"
+          ],
+          "spoken": "yi4/mi3/liu4/chang2 , wu3/shi2/li2 mi3/kuan1 . yi2/ge5/bao1 zi5/de5/kuan1 du4/shi4/ba1/li2 mi3 .",
+          "de": "Einen Meter sechzig lang, fünfzig Zentimeter breit. Ein Baozi ist acht Zentimeter breit.",
+          "lit": "Ein Meter sechs lang, fünfzig Zentimeter breit. Die Breite eines Baozi ist acht Zentimeter."
+        },
+        {
+          "id": "h5-pc06-11",
+          "who": "xinyi",
+          "zh": "等一下，你量了包子？",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "量|liang2",
+            "了|le5",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "deng3/yi2 xia4 , ni3/liang2/le5/bao1 zi5 ?",
+          "de": "Moment mal, du hast Baozi ausgemessen?",
+          "lit": "Warte einen Moment, du hast Baozi gemessen?"
+        },
+        {
+          "id": "h5-pc06-12",
+          "who": "haoran",
+          "zh": "量了。我买了十个，一个一个地量。最大的九厘米，最小的七厘米。",
+          "words": [
+            "量|liang2",
+            "了|le5",
+            "我|wo3",
+            "买|mai3",
+            "了|le5",
+            "十|shi2",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "地|de5",
+            "量|liang2",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "九|jiu3",
+            "厘米|li2 mi3",
+            "最|zui4",
+            "小|xiao3",
+            "的|de5",
+            "七|qi1",
+            "厘米|li2 mi3"
+          ],
+          "spoken": "liang2/le5 . wo2/mai3/le5/shi2/ge5 , yi2/ge5/yi2/ge5/de5/liang2 . zui4/da4/de5/jiu3/li2 mi3 , zui4/xiao3/de5/qi1/li2 mi3 .",
+          "de": "Ja. Ich habe zehn gekauft und einen nach dem anderen gemessen. Der größte hat neun Zentimeter, der kleinste sieben.",
+          "lit": "Gemessen. Ich habe zehn gekauft und einen nach dem anderen gemessen. Der größte neun Zentimeter, der kleinste sieben Zentimeter."
+        },
+        {
+          "id": "h5-pc06-13",
+          "who": "xinyi",
+          "zh": "量完以后呢？",
+          "words": [
+            "量|liang2",
+            "完|wan2",
+            "以后|yi3 hou4",
+            "呢|ne5"
+          ],
+          "spoken": "liang2/wan2/yi3 hou4/ne5 ?",
+          "de": "Und nach dem Messen?",
+          "lit": "Und nachdem das Messen fertig war?"
+        },
+        {
+          "id": "h5-pc06-14",
+          "who": "haoran",
+          "zh": "吃了。",
+          "words": [
+            "吃|chi1",
+            "了|le5"
+          ],
+          "spoken": "chi1/le5 .",
+          "de": "Habe ich sie gegessen.",
+          "lit": "Gegessen."
+        },
+        {
+          "id": "h5-pc06-15",
+          "who": "xinyi",
+          "zh": "我就知道。那一个窗台上能放多少个包子？",
+          "words": [
+            "我|wo3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "那|na4",
+            "一|yi1",
+            "个|ge4",
+            "窗台|chuang1 tai2",
+            "上|shang4",
+            "能|neng2",
+            "放|fang4",
+            "多少|duo1 shao5",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo3/jiu4/zhi1 dao4 . na4/yi2/ge5/chuang1 tai2/shang4/neng2/fang4/duo1 shao5/ge5/bao1 zi5 ?",
+          "de": "Wusste ich es doch. Und wie viele Baozi passen auf so eine Fensterbank?",
+          "lit": "Ich wusste es. Wie viele Baozi kann man dann auf eine Fensterbank legen?"
+        },
+        {
+          "id": "h5-pc06-16",
+          "who": "haoran",
+          "zh": "我算来算去：从左到右放二十个，从前到后放六个，一共一百二十个。",
+          "words": [
+            "我|wo3",
+            "算|suan4",
+            "来|lai2",
+            "算|suan4",
+            "去|qu4",
+            "从|cong2",
+            "左|zuo3",
+            "到|dao4",
+            "右|you4",
+            "放|fang4",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "从|cong2",
+            "前|qian2",
+            "到|dao4",
+            "后|hou4",
+            "放|fang4",
+            "六|liu4",
+            "个|ge4",
+            "一共|yi2 gong4",
+            "一|yi1",
+            "百|bai3",
+            "二|er4",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "wo3/suan4/lai2/suan4/qu4 : cong2/zuo3/dao4/you4/fang4/er4/shi2/ge5 , cong2/qian2/dao4/hou4/fang4/liu4/ge5 , yi2 gong4/yi4/bai3/er4/shi2/ge5 .",
+          "de": "Ich habe hin und her gerechnet: zwanzig von links nach rechts, sechs von vorne nach hinten, zusammen hundertzwanzig.",
+          "lit": "Ich habe hin und her gerechnet: von links nach rechts zwanzig hinlegen, von vorne nach hinten sechs hinlegen, insgesamt hundertzwanzig."
+        },
+        {
+          "id": "h5-pc06-17",
+          "who": "xinyi",
+          "zh": "你一天能卖一百二十个包子吗？",
+          "words": [
+            "你|ni3",
+            "一|yi1",
+            "天|tian1",
+            "能|neng2",
+            "卖|mai4",
+            "一|yi1",
+            "百|bai3",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/yi4/tian1/neng2/mai4/yi4/bai3/er4/shi2/ge5/bao1 zi5/ma5 ?",
+          "de": "Verkaufst du an einem Tag hundertzwanzig Baozi?",
+          "lit": "Kannst du an einem Tag hundertzwanzig Baozi verkaufen?"
+        },
+        {
+          "id": "h5-pc06-18",
+          "who": "haoran",
+          "zh": "我希望能卖更多！",
+          "words": [
+            "我|wo3",
+            "希望|xi1 wang4",
+            "能|neng2",
+            "卖|mai4",
+            "更|geng4",
+            "多|duo1"
+          ],
+          "spoken": "wo3/xi1 wang4/neng2/mai4/geng4/duo1 !",
+          "de": "Ich hoffe, sogar mehr!",
+          "lit": "Ich hoffe, mehr verkaufen zu können!"
+        },
+        {
+          "id": "h5-pc06-19",
+          "who": "xinyi",
+          "zh": "一百二十个包子放在窗台上，客人站在哪儿呢？",
+          "words": [
+            "一|yi1",
+            "百|bai3",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "放|fang4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "上|shang4",
+            "客人|ke4 ren2",
+            "站|zhan4",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "呢|ne5"
+          ],
+          "spoken": "yi4/bai3/er4/shi2/ge5/bao1 zi5/fang4/zai4/chuang1 tai2/shang4 , ke4 ren2/zhan4/zai4/na3 r5/ne5 ?",
+          "de": "Hundertzwanzig Baozi auf der Fensterbank, und wo stehen die Gäste?",
+          "lit": "Hundertzwanzig Baozi auf die Fensterbank gelegt, wo stehen die Gäste denn?"
+        },
+        {
+          "id": "h5-pc06-20",
+          "who": "haoran",
+          "zh": "站在外面啊。门口有一个台阶，客人可以站在台阶下面。",
+          "words": [
+            "站|zhan4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "啊|a5",
+            "门口|men2 kou3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "台阶|tai2 jie1",
+            "客人|ke4 ren2",
+            "可以|ke3 yi3",
+            "站|zhan4",
+            "在|zai4",
+            "台阶|tai2 jie1",
+            "下面|xia4 mian4"
+          ],
+          "spoken": "zhan4/zai4/wai4 mian5/a5 . men2 kou2/you3/yi2/ge5/tai2 jie1 , ke4 ren2/ke2 yi3/zhan4/zai4/tai2 jie1/xia4 mian5 .",
+          "de": "Draußen natürlich. An der Tür ist eine Stufe, die Gäste können unten an der Stufe stehen.",
+          "lit": "Draußen stehen. Am Eingang gibt es eine Stufe, die Gäste können unter der Stufe stehen."
+        },
+        {
+          "id": "h5-pc06-21",
+          "who": "xinyi",
+          "zh": "要是下雨呢？客人站在雨里买包子？",
+          "words": [
+            "要是|yao4 shi5",
+            "下雨|xia4 yu3",
+            "呢|ne5",
+            "客人|ke4 ren2",
+            "站|zhan4",
+            "在|zai4",
+            "雨|yu3",
+            "里|li3",
+            "买|mai3",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "yao4 shi5/xia4 yu3/ne5 ? ke4 ren2/zhan4/zai4/yu2/li2/mai3/bao1 zi5 ?",
+          "de": "Und wenn es regnet? Stehen die Gäste dann im Regen und kaufen Baozi?",
+          "lit": "Wenn es regnet? Die Gäste stehen im Regen und kaufen Baozi?"
+        },
+        {
+          "id": "h5-pc06-22",
+          "who": "haoran",
+          "zh": "这个……我还没想过。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "想|xiang3",
+            "过|guo5"
+          ],
+          "spoken": "zhe4 ge5/wo3/hai2/mei2/xiang3/guo5 .",
+          "de": "Hm … darüber habe ich noch nicht nachgedacht.",
+          "lit": "Dies … habe ich noch nicht bedacht."
+        },
+        {
+          "id": "h5-pc06-23",
+          "who": "xinyi",
+          "zh": "还有，店里的地平不平？",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "地|di4",
+            "平|ping2",
+            "不|bu4",
+            "平|ping2"
+          ],
+          "spoken": "hai2/you3 , dian4/li5/de5/di4/ping2/bu5/ping2 ?",
+          "de": "Und ist der Boden im Laden eben?",
+          "lit": "Außerdem, ist der Boden im Laden eben oder nicht?"
+        },
+        {
+          "id": "h5-pc06-24",
+          "who": "haoran",
+          "zh": "不太平。丽娜在地上放了一个乒乓球，球一下就到门口了。",
+          "words": [
+            "不|bu4",
+            "太|tai4",
+            "平|ping2",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "地|di4",
+            "上|shang4",
+            "放|fang4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "乒乓球|ping1 pang1 qiu2",
+            "球|qiu2",
+            "一下|yi2 xia4",
+            "就|jiu4",
+            "到|dao4",
+            "门口|men2 kou3",
+            "了|le5"
+          ],
+          "spoken": "bu2/tai4/ping2 . li4 na4/zai4/di4/shang4/fang4/le5/yi2/ge5/ping1 pang1 qiu2 , qiu2/yi2 xia4/jiu4/dao4/men2 kou3/le5 .",
+          "de": "Nicht ganz. Lena hat einen Tischtennisball auf den Boden gelegt, und der war sofort an der Tür.",
+          "lit": "Nicht sehr eben. Lena hat auf den Boden einen Tischtennisball gelegt, der Ball war mit einem Mal am Eingang."
+        },
+        {
+          "id": "h5-pc06-25",
+          "who": "xinyi",
+          "zh": "那你的包子会不会也跑到门口去？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "也|ye3",
+            "跑|pao3",
+            "到|dao4",
+            "门口|men2 kou3",
+            "去|qu4"
+          ],
+          "spoken": "na4/ni3/de5/bao1 zi5/hui4/bu5/hui4/ye2/pao3/dao4/men2 kou3/qu4 ?",
+          "de": "Laufen deine Baozi dann auch zur Tür?",
+          "lit": "Werden deine Baozi dann auch zum Eingang laufen?"
+        },
+        {
+          "id": "h5-pc06-26",
+          "who": "haoran",
+          "zh": "不会，我的包子很重。",
+          "words": [
+            "不|bu4",
+            "会|hui4",
+            "我|wo3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "很|hen3",
+            "重|zhong4"
+          ],
+          "spoken": "bu2/hui4 , wo3/de5/bao1 zi5/hen3/zhong4 .",
+          "de": "Nein, meine Baozi sind schwer.",
+          "lit": "Nein, meine Baozi sind sehr schwer."
+        },
+        {
+          "id": "h5-pc06-27",
+          "who": "xinyi",
+          "zh": "那地怎么办？",
+          "words": [
+            "那|na4",
+            "地|di4",
+            "怎么办|zen3 me5 ban4"
+          ],
+          "spoken": "na4/di4/zen3 me5 ban4 ?",
+          "de": "Und was machst du mit dem Boden?",
+          "lit": "Wie macht man es dann mit dem Boden?"
+        },
+        {
+          "id": "h5-pc06-28",
+          "who": "haoran",
+          "zh": "师傅说可以修平，不过要多花两千块钱。",
+          "words": [
+            "师傅|shi1 fu5",
+            "说|shuo1",
+            "可以|ke3 yi3",
+            "修|xiu1",
+            "平|ping2",
+            "不过|bu2 guo4",
+            "要|yao4",
+            "多|duo1",
+            "花|hua1",
+            "两|liang3",
+            "千|qian1",
+            "块|kuai4",
+            "钱|qian2"
+          ],
+          "spoken": "shi1 fu5/shuo1/ke2 yi3/xiu1/ping2 , bu2 guo4/yao4/duo1/hua1/liang3/qian1/kuai4/qian2 .",
+          "de": "Der Handwerker sagt, man kann ihn eben machen, aber das kostet zweitausend Yuan mehr.",
+          "lit": "Der Meister sagt, man kann ihn eben reparieren, aber man muss zweitausend Kuai mehr ausgeben."
+        },
+        {
+          "id": "h5-pc06-29",
+          "who": "xinyi",
+          "zh": "朋友们，你们觉得一家包子店最重要的是什么？是窗台的长度，还是包子的味道？",
+          "words": [
+            "朋友|peng2 you5",
+            "们|men5",
+            "你们|ni3 men5",
+            "觉得|jue2 de5",
+            "一|yi1",
+            "家|jia1",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5",
+            "是|shi4",
+            "窗台|chuang1 tai2",
+            "的|de5",
+            "长度|chang2 du4",
+            "还是|hai2 shi5",
+            "包子|bao1 zi5",
+            "的|de5",
+            "味道|wei4 dao4"
+          ],
+          "spoken": "peng2 you5/men5 , ni3 men5/jue2 de5/yi4/jia1/bao1 zi5/dian4/zui4/zhong4 yao4/de5/shi4/shen2 me5 ? shi4/chuang1 tai2/de5/chang2 du4 , hai2 shi5/bao1 zi5/de5/wei4 dao4 ?",
+          "de": "Was meint ihr, Leute: Was ist bei einem Baozi-Laden am wichtigsten? Die Länge der Fensterbank oder der Geschmack der Baozi?",
+          "lit": "Freunde, was findet ihr, ist bei einem Baozi-Laden das Wichtigste? Ist es die Länge der Fensterbank oder der Geschmack der Baozi?"
+        },
+        {
+          "id": "h5-pc06-30",
+          "who": "haoran",
+          "zh": "当然是味道！不过窗台也很重要。",
+          "words": [
+            "当然|dang1 ran2",
+            "是|shi4",
+            "味道|wei4 dao4",
+            "不过|bu2 guo4",
+            "窗台|chuang1 tai2",
+            "也|ye3",
+            "很|hen3",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "dang1 ran2/shi4/wei4 dao4 ! bu2 guo4/chuang1 tai2/ye2/hen3/zhong4 yao4 .",
+          "de": "Natürlich der Geschmack! Aber die Fensterbank ist auch wichtig.",
+          "lit": "Natürlich der Geschmack! Aber die Fensterbank ist auch sehr wichtig."
+        },
+        {
+          "id": "h5-pc06-31",
+          "who": "haoran",
+          "zh": "开店那天，第一个客人可以免费吃一个包子。",
+          "words": [
+            "开|kai1",
+            "店|dian4",
+            "那|na4",
+            "天|tian1",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "客人|ke4 ren2",
+            "可以|ke3 yi3",
+            "免费|mian3 fei4",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "kai1/dian4/na4/tian1 , di4/yi1/ge5/ke4 ren2/ke2 yi2/mian3 fei4/chi1/yi2/ge5/bao1 zi5 .",
+          "de": "Am Eröffnungstag bekommt der erste Gast einen Baozi umsonst.",
+          "lit": "Am Tag der Ladenöffnung kann der erste Gast kostenlos einen Baozi essen."
+        },
+        {
+          "id": "h5-pc06-32",
+          "who": "xinyi",
+          "zh": "好，下个星期我们去浩然的店里看看。再见！",
+          "words": [
+            "好|hao3",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "去|qu4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "看看|kan4 kan5",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3 , xia4/ge5/xing1 qi1/wo3 men5/qu4/hao4 ran2/de5/dian4/li5/kan4 kan5 . zai4 jian4 !",
+          "de": "Gut, nächste Woche schauen wir uns Haorans Laden an. Tschüss!",
+          "lit": "Gut, nächste Woche gehen wir in Haorans Laden schauen. Auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist heute das Thema?",
+          "options": [
+            "wie breit ein Baozi ist",
+            "wie man Baozi macht",
+            "wo es die besten Baozi gibt"
+          ],
+          "answer": 0,
+          "at": "h5-pc06-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc06-04",
+          "q": {
+            "id": "h5-pc06-q1",
+            "zh": "浩然的店在哪儿？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "店|dian4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "hao4 ran2/de5/dian4/zai4/na3 r5 ?",
+            "de": "Wo liegt Haorans Laden?"
+          },
+          "options": [
+            {
+              "id": "h5-pc06-q1a",
+              "zh": "在老街的路口。",
+              "words": [
+                "在|zai4",
+                "老|lao3",
+                "街|jie1",
+                "的|de5",
+                "路口|lu4 kou3"
+              ],
+              "spoken": "zai4/lao3/jie1/de5/lu4 kou3 .",
+              "de": "An der Kreuzung der alten Straße."
+            },
+            {
+              "id": "h5-pc06-q1b",
+              "zh": "在地铁站里面。",
+              "words": [
+                "在|zai4",
+                "地铁|di4 tie3",
+                "站|zhan4",
+                "里面|li3 mian4"
+              ],
+              "spoken": "zai4/di4 tie3/zhan4/li3 mian5 .",
+              "de": "In der U-Bahn-Station."
+            },
+            {
+              "id": "h5-pc06-q1c",
+              "zh": "在欣怡家旁边。",
+              "words": [
+                "在|zai4",
+                "欣怡|xin1 yi2",
+                "家|jia1",
+                "旁边|pang2 bian1"
+              ],
+              "spoken": "zai4/xin1 yi2/jia1/pang2 bian1 .",
+              "de": "Neben Xinyis Wohnung."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie dick sind die Wände?",
+          "options": [
+            "vierzig Zentimeter",
+            "vier Meter",
+            "acht Zentimeter"
+          ],
+          "answer": 0,
+          "at": "h5-pc06-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc06-10",
+          "gap": 12,
+          "wrong": [
+            "租金|zu1 jin1",
+            "押金|ya1 jin1"
+          ]
+        },
+        {
+          "q": "Was hat Haoran nach dem Messen mit den Baozi gemacht?",
+          "options": [
+            "Er hat sie gegessen.",
+            "Er hat sie verkauft.",
+            "Er hat sie Lena geschenkt."
+          ],
+          "answer": 0,
+          "at": "h5-pc06-14"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc06-16",
+          "q": {
+            "id": "h5-pc06-q2",
+            "zh": "窗台上一共能放多少个包子？",
+            "words": [
+              "窗台|chuang1 tai2",
+              "上|shang4",
+              "一共|yi2 gong4",
+              "能|neng2",
+              "放|fang4",
+              "多少|duo1 shao5",
+              "个|ge4",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "chuang1 tai2/shang4/yi2 gong4/neng2/fang4/duo1 shao5/ge5/bao1 zi5 ?",
+            "de": "Wie viele Baozi passen insgesamt auf die Fensterbank?"
+          },
+          "options": [
+            {
+              "id": "h5-pc06-q2a",
+              "zh": "一百二十个。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "二|er4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "yi4/bai3/er4/shi2/ge5 .",
+              "de": "Hundertzwanzig."
+            },
+            {
+              "id": "h5-pc06-q2b",
+              "zh": "二十个。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "er4/shi2/ge5 .",
+              "de": "Zwanzig."
+            },
+            {
+              "id": "h5-pc06-q2c",
+              "zh": "十个。",
+              "words": [
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "shi2/ge5 .",
+              "de": "Zehn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc06-02",
+            "h5-pc06-08",
+            "h5-pc06-21",
+            "h5-pc06-26"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-pc06-22"
+        },
+        {
+          "q": "Wo sollen die Gäste nach Haoran stehen?",
+          "options": [
+            "draußen unten an der Stufe",
+            "im Laden",
+            "auf der Fensterbank"
+          ],
+          "answer": 0,
+          "at": "h5-pc06-20"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc06-19",
+          "at": "h5-pc06-22",
+          "q": {
+            "id": "h5-pc06-q3",
+            "zh": "欣怡问下雨怎么办，浩然怎么说？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "问|wen4",
+              "下雨|xia4 yu3",
+              "怎么办|zen3 me5 ban4",
+              "浩然|hao4 ran2",
+              "怎么|zen3 me5",
+              "说|shuo1"
+            ],
+            "spoken": "xin1 yi2/wen4/xia4 yu2/zen3 me5 ban4 , hao4 ran2/zen3 me5/shuo1 ?",
+            "de": "Xinyi fragt, was bei Regen ist. Was sagt Haoran?"
+          },
+          "options": [
+            {
+              "id": "h5-pc06-q3a",
+              "zh": "他还没想过。",
+              "words": [
+                "他|ta1",
+                "还|hai2",
+                "没|mei2",
+                "想|xiang3",
+                "过|guo5"
+              ],
+              "spoken": "ta1/hai2/mei2/xiang3/guo5 .",
+              "de": "Darüber hat er noch nicht nachgedacht."
+            },
+            {
+              "id": "h5-pc06-q3b",
+              "zh": "客人可以进店里。",
+              "words": [
+                "客人|ke4 ren2",
+                "可以|ke3 yi3",
+                "进|jin4",
+                "店|dian4",
+                "里|li3"
+              ],
+              "spoken": "ke4 ren2/ke2 yi3/jin4/dian4/li5 .",
+              "de": "Die Gäste können in den Laden kommen."
+            },
+            {
+              "id": "h5-pc06-q3c",
+              "zh": "他会给客人买伞。",
+              "words": [
+                "他|ta1",
+                "会|hui4",
+                "给|gei3",
+                "客人|ke4 ren2",
+                "买|mai3",
+                "伞|san3"
+              ],
+              "spoken": "ta1/hui4/gei3/ke4 ren2/mai2/san3 .",
+              "de": "Er kauft den Gästen Schirme."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "长度|chang2 du4",
+            "厘米|li2 mi3",
+            "窗台|chuang1 tai2",
+            "台阶|tai2 jie1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

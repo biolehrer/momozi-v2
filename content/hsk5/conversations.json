@@ -5042,6 +5042,1044 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-cv06",
+      "title": "Das Kleingedruckte",
+      "scene": "Beim Makler liegt der Mietvertrag für den Laden bereit. Haoran will sofort unterschreiben.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "zhang": {
+          "name": "小张",
+          "de": "Xiao Zhang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv06-01",
+          "who": "zhang",
+          "zh": "合同都在这儿了，一共十页。浩然，你看一下，没问题就签字吧。",
+          "words": [
+            "合同|he2 tong2",
+            "都|dou1",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "了|le5",
+            "一共|yi2 gong4",
+            "十|shi2",
+            "页|ye4",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "看|kan4",
+            "一下|yi2 xia4",
+            "没|mei2",
+            "问题|wen4 ti2",
+            "就|jiu4",
+            "签字|qian1 zi4",
+            "吧|ba5"
+          ],
+          "spoken": "he2 tong2/dou1/zai4/zhe4 r5/le5 , yi2 gong4/shi2/ye4 . hao4 ran2 , ni3/kan4/yi2 xia4 , mei2/wen4 ti2/jiu4/qian1 zi4/ba5 .",
+          "de": "Hier ist der ganze Vertrag, zehn Seiten. Haoran, schau ihn dir an, und wenn alles passt, unterschreib.",
+          "lit": "Der Vertrag ist ganz hier, insgesamt zehn Seiten. Haoran, schau einmal, wenn es kein Problem gibt, unterschreib."
+        },
+        {
+          "id": "h5-cv06-02",
+          "who": "haoran",
+          "zh": "好！笔在哪儿？我现在就签。",
+          "words": [
+            "好|hao3",
+            "笔|bi3",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "就|jiu4",
+            "签|qian1"
+          ],
+          "spoken": "hao3 ! bi3/zai4/na3 r5 ? wo3/xian4 zai4/jiu4/qian1 .",
+          "de": "Super! Wo ist ein Stift? Ich unterschreibe sofort.",
+          "lit": "Gut! Wo ist der Stift? Ich unterschreibe jetzt gleich."
+        },
+        {
+          "id": "h5-cv06-03",
+          "who": "lena",
+          "zh": "等一下，签字以前，我们得一句一句地看。",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "签字|qian1 zi4",
+            "以前|yi3 qian2",
+            "我们|wo3 men5",
+            "得|dei3",
+            "一|yi1",
+            "句|ju4",
+            "一|yi1",
+            "句|ju4",
+            "地|de5",
+            "看|kan4"
+          ],
+          "spoken": "deng3/yi2 xia4 , qian1 zi4/yi3 qian2 , wo3 men5/dei3/yi2/ju4/yi2/ju4/de5/kan4 .",
+          "de": "Moment, bevor du unterschreibst, lesen wir Satz für Satz.",
+          "lit": "Warte einen Moment, vor dem Unterschreiben müssen wir Satz für Satz lesen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，你快签吧，我们还要去吃饭。",
+                "words": [
+                  "好|hao3",
+                  "你|ni3",
+                  "快|kuai4",
+                  "签|qian1",
+                  "吧|ba5",
+                  "我们|wo3 men5",
+                  "还|hai2",
+                  "要|yao4",
+                  "去|qu4",
+                  "吃|chi1",
+                  "饭|fan4"
+                ],
+                "spoken": "hao3 , ni3/kuai4/qian1/ba5 , wo3 men5/hai2/yao4/qu4/chi1/fan4 .",
+                "de": "Gut, unterschreib schnell, wir wollen noch essen gehen.",
+                "why": "Lena will den Vertrag erst lesen; Haoran soll nicht ungelesen unterschreiben."
+              },
+              {
+                "zh": "合同不用看，小张是中介。",
+                "words": [
+                  "合同|he2 tong2",
+                  "不用|bu2 yong4",
+                  "看|kan4",
+                  "小|xiao3",
+                  "张|zhang1",
+                  "是|shi4",
+                  "中介|zhong1 jie4"
+                ],
+                "spoken": "he2 tong2/bu2 yong4/kan4 , xiao3/zhang1/shi4/zhong1 jie4 .",
+                "de": "Den Vertrag muss man nicht lesen, Xiao Zhang ist doch Makler.",
+                "why": "Unterschreiben muss Haoran selbst; darum liest man den Vertrag vorher."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv06-04",
+          "who": "zhang",
+          "zh": "没问题，你们好好看。这是房东跟浩然签订的合同，我只是中介。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "你们|ni3 men5",
+            "好好|hao3 hao3",
+            "看|kan4",
+            "这|zhe4",
+            "是|shi4",
+            "房东|fang2 dong1",
+            "跟|gen1",
+            "浩然|hao4 ran2",
+            "签订|qian1 ding4",
+            "的|de5",
+            "合同|he2 tong2",
+            "我|wo3",
+            "只是|zhi3 shi4",
+            "中介|zhong1 jie4"
+          ],
+          "spoken": "mei2/wen4 ti2 , ni3 men5/hao2 hao3/kan4 . zhe4/shi4/fang2 dong1/gen1/hao4 ran2/qian1 ding4/de5/he2 tong2 , wo2/zhi3 shi4/zhong1 jie4 .",
+          "de": "Kein Problem, lest in Ruhe. Den Vertrag schließt der Vermieter mit Haoran, ich bin nur der Makler.",
+          "lit": "Kein Problem, ihr lest gründlich. Das ist der Vertrag, den der Vermieter mit Haoran unterzeichnet, ich bin nur Makler."
+        },
+        {
+          "id": "h5-cv06-05",
+          "who": "haoran",
+          "zh": "丽娜，字这么小，十页要看多长时间啊？",
+          "words": [
+            "丽娜|li4 na4",
+            "字|zi4",
+            "这么|zhe4 me5",
+            "小|xiao3",
+            "十|shi2",
+            "页|ye4",
+            "要|yao4",
+            "看|kan4",
+            "多|duo1",
+            "长|chang2",
+            "时间|shi2 jian1",
+            "啊|a5"
+          ],
+          "spoken": "li4 na4 , zi4/zhe4 me5/xiao3 , shi2/ye4/yao4/kan4/duo1/chang2/shi2 jian1/a5 ?",
+          "de": "Lena, bei so kleiner Schrift, wie lange brauchen wir für zehn Seiten?",
+          "lit": "Lena, die Schriftzeichen sind so klein, wie lange muss man zehn Seiten lesen?"
+        },
+        {
+          "id": "h5-cv06-06",
+          "who": "lena",
+          "zh": "半个小时就够了。你先看看第一页：租金每个月九千，押金两个月。",
+          "words": [
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "就|jiu4",
+            "够|gou4",
+            "了|le5",
+            "你|ni3",
+            "先|xian1",
+            "看看|kan4 kan5",
+            "第|di4",
+            "一|yi1",
+            "页|ye4",
+            "租金|zu1 jin1",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "九|jiu3",
+            "千|qian1",
+            "押金|ya1 jin1",
+            "两|liang3",
+            "个|ge4",
+            "月|yue4"
+          ],
+          "spoken": "ban4/ge5/xiao3 shi2/jiu4/gou4/le5 . ni3/xian1/kan4 kan5/di4/yi1/ye4 : zu1 jin1/mei3/ge5/yue4/jiu3/qian1 , ya1 jin1/liang3/ge5/yue4 .",
+          "de": "Eine halbe Stunde reicht. Schau dir zuerst die erste Seite an: Miete neuntausend im Monat, Kaution zwei Monatsmieten.",
+          "lit": "Eine halbe Stunde reicht. Schau zuerst die erste Seite an: Die Miete ist jeden Monat neuntausend, die Kaution zwei Monate.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "十页太多了，我们只看最后一页吧。",
+                "words": [
+                  "十|shi2",
+                  "页|ye4",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "只|zhi3",
+                  "看|kan4",
+                  "最后|zui4 hou4",
+                  "一|yi1",
+                  "页|ye4",
+                  "吧|ba5"
+                ],
+                "spoken": "shi2/ye4/tai4/duo1/le5 , wo3 men5/zhi3/kan4/zui4 hou4/yi2/ye4/ba5 .",
+                "de": "Zehn Seiten sind zu viel, wir lesen nur die letzte.",
+                "why": "Lena will gerade alles lesen, Satz für Satz."
+              },
+              {
+                "zh": "租金每个月九百，押金不用交。",
+                "words": [
+                  "租金|zu1 jin1",
+                  "每|mei3",
+                  "个|ge4",
+                  "月|yue4",
+                  "九|jiu3",
+                  "百|bai3",
+                  "押金|ya1 jin1",
+                  "不用|bu2 yong4",
+                  "交|jiao1"
+                ],
+                "spoken": "zu1 jin1/mei3/ge5/yue4/jiu2/bai3 , ya1 jin1/bu2 yong4/jiao1 .",
+                "de": "Die Miete ist neunhundert im Monat, eine Kaution gibt es nicht.",
+                "why": "In der Anzeige stehen neuntausend Yuan Miete und zwei Monatsmieten Kaution."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv06-07",
+          "who": "haoran",
+          "zh": "对，跟小张说的一样。合同两年，到期以后还可以再租。",
+          "words": [
+            "对|dui4",
+            "跟|gen1",
+            "小|xiao3",
+            "张|zhang1",
+            "说|shuo1",
+            "的|de5",
+            "一样|yi2 yang4",
+            "合同|he2 tong2",
+            "两|liang3",
+            "年|nian2",
+            "到期|dao4 qi1",
+            "以后|yi3 hou4",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "再|zai4",
+            "租|zu1"
+          ],
+          "spoken": "dui4 , gen1/xiao3/zhang1/shuo1/de5/yi2 yang4 . he2 tong2/liang3/nian2 , dao4 qi1/yi3 hou4/hai2/ke2 yi3/zai4/zu1 .",
+          "de": "Stimmt, wie Xiao Zhang gesagt hat. Der Vertrag läuft zwei Jahre, danach kann man weiter mieten.",
+          "lit": "Richtig, gleich wie Xiao Zhang gesagt hat. Der Vertrag zwei Jahre, nach dem Ablauf kann man noch wieder mieten."
+        },
+        {
+          "id": "h5-cv06-08",
+          "who": "zhang",
+          "zh": "对。还有，店在一座老楼里，楼里有问题的话，可以找物业。",
+          "words": [
+            "对|dui4",
+            "还|hai2",
+            "有|you3",
+            "店|dian4",
+            "在|zai4",
+            "一|yi1",
+            "座|zuo4",
+            "老|lao3",
+            "楼|lou2",
+            "里|li3",
+            "楼|lou2",
+            "里|li3",
+            "有|you3",
+            "问题|wen4 ti2",
+            "的话|de5 hua4",
+            "可以|ke3 yi3",
+            "找|zhao3",
+            "物业|wu4 ye4"
+          ],
+          "spoken": "dui4 . hai2/you3 , dian4/zai4/yi2/zuo4/lao3/lou2/li5 , lou2/li5/you3/wen4 ti2/de5 hua4 , ke2 yi2/zhao3/wu4 ye4 .",
+          "de": "Genau. Außerdem: Der Laden liegt in einem alten Haus, bei Problemen im Haus geht man zur Hausverwaltung.",
+          "lit": "Richtig. Außerdem, der Laden ist in einem alten Gebäude, wenn es im Gebäude Probleme gibt, kann man die Hausverwaltung suchen."
+        },
+        {
+          "id": "h5-cv06-09",
+          "who": "lena",
+          "zh": "第八条是什么意思？“要是合同没到期就搬走，押金不还。”",
+          "words": [
+            "第|di4",
+            "八|ba1",
+            "条|tiao2",
+            "是|shi4",
+            "什么|shen2 me5",
+            "意思|yi4 si5",
+            "要是|yao4 shi5",
+            "合同|he2 tong2",
+            "没|mei2",
+            "到期|dao4 qi1",
+            "就|jiu4",
+            "搬|ban1",
+            "走|zou3",
+            "押金|ya1 jin1",
+            "不|bu4",
+            "还|huan2"
+          ],
+          "spoken": "di4/ba1/tiao2/shi4/shen2 me5/yi4 si5 ? yao4 shi5/he2 tong2/mei2/dao4 qi1/jiu4/ban1/zou3 , ya1 jin1/bu4/huan2 .",
+          "de": "Was heißt Punkt acht? „Wer vor Ablauf des Vertrags auszieht, bekommt die Kaution nicht zurück.“",
+          "lit": "Was ist die Bedeutung von Punkt acht? „Wenn man vor Ablauf des Vertrags wegzieht, wird die Kaution nicht zurückgegeben.“",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第八条写得很清楚，没有问题。",
+                "words": [
+                  "第|di4",
+                  "八|ba1",
+                  "条|tiao2",
+                  "写|xie3",
+                  "得|de5",
+                  "很|hen3",
+                  "清楚|qing1 chu5",
+                  "没有|mei2 you3",
+                  "问题|wen4 ti2"
+                ],
+                "spoken": "di4/ba1/tiao2/xie3/de5/hen3/qing1 chu5 , mei2 you3/wen4 ti2 .",
+                "de": "Punkt acht ist ganz klar, kein Problem.",
+                "why": "Lena hat in Punkt acht gerade ein Problem gefunden: Die Kaution wäre weg."
+              },
+              {
+                "zh": "第八条说，楼前面可以停车。",
+                "words": [
+                  "第|di4",
+                  "八|ba1",
+                  "条|tiao2",
+                  "说|shuo1",
+                  "楼|lou2",
+                  "前面|qian2 mian4",
+                  "可以|ke3 yi3",
+                  "停车|ting2 che1"
+                ],
+                "spoken": "di4/ba1/tiao2/shuo1 , lou2/qian2 mian5/ke2 yi3/ting2 che1 .",
+                "de": "In Punkt acht steht, dass man vor dem Haus parken darf.",
+                "why": "In Punkt acht geht es um die Kaution, nicht ums Parken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv06-10",
+          "who": "zhang",
+          "zh": "这是一般的合同，大家都这么写。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "一般|yi4 ban1",
+            "的|de5",
+            "合同|he2 tong2",
+            "大家|da4 jia1",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "写|xie3"
+          ],
+          "spoken": "zhe4/shi4/yi4 ban1/de5/he2 tong2 , da4 jia1/dou1/zhe4 me5/xie3 .",
+          "de": "Das ist ein ganz normaler Vertrag, so schreiben das alle.",
+          "lit": "Das ist ein gewöhnlicher Vertrag, alle schreiben so."
+        },
+        {
+          "id": "h5-cv06-11",
+          "who": "haoran",
+          "zh": "那要是我的包子卖得不好，一年就要搬走呢？",
+          "words": [
+            "那|na4",
+            "要是|yao4 shi5",
+            "我|wo3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "卖|mai4",
+            "得|de5",
+            "不|bu4",
+            "好|hao3",
+            "一|yi1",
+            "年|nian2",
+            "就|jiu4",
+            "要|yao4",
+            "搬|ban1",
+            "走|zou3",
+            "呢|ne5"
+          ],
+          "spoken": "na4/yao4 shi5/wo3/de5/bao1 zi5/mai4/de5/bu4/hao3 , yi4/nian2/jiu4/yao4/ban1/zou3/ne5 ?",
+          "de": "Und wenn meine Baozi nicht gut laufen und ich nach einem Jahr ausziehen muss?",
+          "lit": "Und wenn meine Baozi sich nicht gut verkaufen und ich nach einem Jahr wegziehen muss?"
+        },
+        {
+          "id": "h5-cv06-12",
+          "who": "lena",
+          "zh": "那押金就没有了，一万八千块。",
+          "words": [
+            "那|na4",
+            "押金|ya1 jin1",
+            "就|jiu4",
+            "没有|mei2 you3",
+            "了|le5",
+            "一|yi1",
+            "万|wan4",
+            "八|ba1",
+            "千|qian1",
+            "块|kuai4"
+          ],
+          "spoken": "na4/ya1 jin1/jiu4/mei2 you3/le5 , yi2/wan4/ba1/qian1/kuai4 .",
+          "de": "Dann ist die Kaution weg, achtzehntausend Yuan.",
+          "lit": "Dann gibt es die Kaution nicht mehr, achtzehntausend Kuai.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你就再租两年。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "再|zai4",
+                  "租|zu1",
+                  "两|liang3",
+                  "年|nian2"
+                ],
+                "spoken": "na4/ni3/jiu4/zai4/zu1/liang3/nian2 .",
+                "de": "Dann mietest du eben noch zwei Jahre.",
+                "why": "Haoran fragt, was passiert, wenn er früher ausziehen muss, nicht länger bleibt."
+              },
+              {
+                "zh": "没关系，押金一定会还给你。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "押金|ya1 jin1",
+                  "一定|yi2 ding4",
+                  "会|hui4",
+                  "还|huan2",
+                  "给|gei3",
+                  "你|ni3"
+                ],
+                "spoken": "mei2 guan1 xi5 , ya1 jin1/yi2 ding4/hui4/huan2/gei2/ni3 .",
+                "de": "Macht nichts, die Kaution bekommst du bestimmt zurück.",
+                "why": "Nach Punkt acht ist die Kaution dann gerade weg."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv06-13",
+          "who": "haoran",
+          "zh": "一万八？那是一万八千个包子！",
+          "words": [
+            "一|yi1",
+            "万|wan4",
+            "八|ba1",
+            "那|na4",
+            "是|shi4",
+            "一|yi1",
+            "万|wan4",
+            "八|ba1",
+            "千|qian1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "yi2/wan4/ba1 ? na4/shi4/yi2/wan4/ba1/qian1/ge5/bao1 zi5 !",
+          "de": "Achtzehntausend? Das sind achtzehntausend Baozi!"
+        },
+        {
+          "id": "h5-cv06-14",
+          "who": "lena",
+          "zh": "小张，这条能不能改一改？比如提前一个月告诉房东，押金就还给他。",
+          "words": [
+            "小|xiao3",
+            "张|zhang1",
+            "这|zhe4",
+            "条|tiao2",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "改|gai3",
+            "一|yi1",
+            "改|gai3",
+            "比如|bi3 ru2",
+            "提前|ti2 qian2",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "告诉|gao4 su5",
+            "房东|fang2 dong1",
+            "押金|ya1 jin1",
+            "就|jiu4",
+            "还|huan2",
+            "给|gei3",
+            "他|ta1"
+          ],
+          "spoken": "xiao3/zhang1 , zhe4/tiao2/neng2/bu5/neng2/gai3/yi4/gai3 ? bi3 ru2/ti2 qian2/yi2/ge5/yue4/gao4 su5/fang2 dong1 , ya1 jin1/jiu4/huan2/gei3/ta1 .",
+          "de": "Xiao Zhang, kann man diesen Punkt ändern? Zum Beispiel: Wer einen Monat vorher Bescheid gibt, bekommt die Kaution zurück.",
+          "lit": "Xiao Zhang, kann man diesen Punkt ein wenig ändern? Zum Beispiel, einen Monat im Voraus dem Vermieter sagen, dann gibt man ihm die Kaution zurück.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "小张，我们不租了，再见。",
+                "words": [
+                  "小|xiao3",
+                  "张|zhang1",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "租|zu1",
+                  "了|le5",
+                  "再见|zai4 jian4"
+                ],
+                "spoken": "xiao3/zhang1 , wo3 men5/bu4/zu1/le5 , zai4 jian4 .",
+                "de": "Xiao Zhang, wir mieten nicht, auf Wiedersehen.",
+                "why": "Der Laden gefällt ihnen; nur ein Punkt im Vertrag soll anders werden."
+              },
+              {
+                "zh": "小张，第八条我们不看了，直接签字吧。",
+                "words": [
+                  "小|xiao3",
+                  "张|zhang1",
+                  "第|di4",
+                  "八|ba1",
+                  "条|tiao2",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "看|kan4",
+                  "了|le5",
+                  "直接|zhi2 jie1",
+                  "签字|qian1 zi4",
+                  "吧|ba5"
+                ],
+                "spoken": "xiao3/zhang1 , di4/ba1/tiao2/wo3 men5/bu2/kan4/le5 , zhi2 jie1/qian1 zi4/ba5 .",
+                "de": "Xiao Zhang, Punkt acht lassen wir weg, wir unterschreiben gleich.",
+                "why": "Gerade Punkt acht ist das Problem, das Lena gefunden hat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv06-15",
+          "who": "zhang",
+          "zh": "我得问一下房东，你们等我一会儿。",
+          "words": [
+            "我|wo3",
+            "得|dei3",
+            "问|wen4",
+            "一下|yi2 xia4",
+            "房东|fang2 dong1",
+            "你们|ni3 men5",
+            "等|deng3",
+            "我|wo3",
+            "一会儿|yi2 hui4 r5"
+          ],
+          "spoken": "wo2/dei3/wen4/yi2 xia4/fang2 dong1 , ni3 men5/deng2/wo3/yi2 hui4 r5 .",
+          "de": "Ich muss den Vermieter fragen, wartet einen Moment.",
+          "lit": "Ich muss den Vermieter einmal fragen, ihr wartet eine Weile auf mich."
+        },
+        {
+          "id": "h5-cv06-16",
+          "who": "haoran",
+          "zh": "丽娜，你比中介还厉害。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "比|bi3",
+            "中介|zhong1 jie4",
+            "还|hai2",
+            "厉害|li4 hai5"
+          ],
+          "spoken": "li4 na4 , ni2/bi3/zhong1 jie4/hai2/li4 hai5 .",
+          "de": "Lena, du bist ja noch schlauer als der Makler.",
+          "lit": "Lena, du bist noch tüchtiger als der Makler."
+        },
+        {
+          "id": "h5-cv06-17",
+          "who": "zhang",
+          "zh": "房东说可以：提前一个月告诉他，押金就能拿回来。",
+          "words": [
+            "房东|fang2 dong1",
+            "说|shuo1",
+            "可以|ke3 yi3",
+            "提前|ti2 qian2",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "押金|ya1 jin1",
+            "就|jiu4",
+            "能|neng2",
+            "拿|na2",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "fang2 dong1/shuo1/ke2 yi3 : ti2 qian2/yi2/ge5/yue4/gao4 su5/ta1 , ya1 jin1/jiu4/neng2/na2/hui2 lai5 .",
+          "de": "Der Vermieter ist einverstanden: Wer ihm einen Monat vorher Bescheid gibt, bekommt die Kaution zurück.",
+          "lit": "Der Vermieter sagt, es geht: Einen Monat im Voraus ihm sagen, dann kann man die Kaution zurückbekommen."
+        },
+        {
+          "id": "h5-cv06-18",
+          "who": "lena",
+          "zh": "好，那我们把这条改了，再签字。",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我们|wo3 men5",
+            "把|ba3",
+            "这|zhe4",
+            "条|tiao2",
+            "改|gai3",
+            "了|le5",
+            "再|zai4",
+            "签字|qian1 zi4"
+          ],
+          "spoken": "hao3 , na4/wo3 men5/ba3/zhe4/tiao2/gai3/le5 , zai4/qian1 zi4 .",
+          "de": "Gut, dann ändern wir den Punkt und unterschreiben danach.",
+          "lit": "Gut, dann ändern wir diesen Punkt und unterschreiben dann.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那我们就不用签字了。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "不用|bu2 yong4",
+                  "签字|qian1 zi4",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , na4/wo3 men5/jiu4/bu2 yong4/qian1 zi4/le5 .",
+                "de": "Gut, dann müssen wir gar nicht unterschreiben.",
+                "why": "Ohne Unterschrift gibt es keinen Mietvertrag."
+              },
+              {
+                "zh": "好，那押金我们就不交了。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "押金|ya1 jin1",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "不|bu4",
+                  "交|jiao1",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , na4/ya1 jin1/wo3 men5/jiu4/bu4/jiao1/le5 .",
+                "de": "Gut, dann zahlen wir die Kaution eben nicht.",
+                "why": "Die Kaution zahlt man trotzdem; nur das Zurückbekommen ist jetzt geregelt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv06-19",
+          "who": "haoran",
+          "zh": "签好了！你们看，我的签名写得多大！",
+          "words": [
+            "签|qian1",
+            "好|hao3",
+            "了|le5",
+            "你们|ni3 men5",
+            "看|kan4",
+            "我|wo3",
+            "的|de5",
+            "签名|qian1 ming2",
+            "写|xie3",
+            "得|de5",
+            "多|duo1",
+            "大|da4"
+          ],
+          "spoken": "qian1/hao3/le5 ! ni3 men5/kan4 , wo3/de5/qian1 ming2/xie3/de5/duo1/da4 !",
+          "de": "Unterschrieben! Schaut mal, wie groß meine Unterschrift ist!",
+          "lit": "Fertig unterschrieben! Schaut, wie groß meine Unterschrift geschrieben ist!"
+        },
+        {
+          "id": "h5-cv06-20",
+          "who": "zhang",
+          "zh": "恭喜你！从今天开始，你就是这家店的主人了。",
+          "words": [
+            "恭喜|gong1 xi3",
+            "你|ni3",
+            "从|cong2",
+            "今天|jin1 tian1",
+            "开始|kai1 shi3",
+            "你|ni3",
+            "就是|jiu4 shi4",
+            "这|zhe4",
+            "家|jia1",
+            "店|dian4",
+            "的|de5",
+            "主人|zhu3 ren2",
+            "了|le5"
+          ],
+          "spoken": "gong1 xi2/ni3 ! cong2/jin1 tian1/kai1 shi3 , ni3/jiu4 shi4/zhe4/jia1/dian4/de5/zhu3 ren2/le5 .",
+          "de": "Glückwunsch! Ab heute gehört der Laden dir.",
+          "lit": "Ich gratuliere dir! Von heute an bist du der Herr dieses Ladens."
+        },
+        {
+          "id": "h5-cv06-21",
+          "who": "lena",
+          "zh": "别高兴得太早，还有很多手续要办呢。",
+          "words": [
+            "别|bie2",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "太|tai4",
+            "早|zao3",
+            "还|hai2",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "手续|shou3 xu4",
+            "要|yao4",
+            "办|ban4",
+            "呢|ne5"
+          ],
+          "spoken": "bie2/gao1 xing4/de5/tai4/zao3 , hai2/you2/hen3/duo1/shou3 xu4/yao4/ban4/ne5 .",
+          "de": "Freu dich nicht zu früh, es gibt noch viele Formalitäten zu erledigen.",
+          "lit": "Freu dich nicht zu früh, es gibt noch viele Formalitäten zu erledigen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了，明天就可以卖包子了。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "可以|ke3 yi3",
+                  "卖|mai4",
+                  "包子|bao1 zi5",
+                  "了|le5"
+                ],
+                "spoken": "tai4/hao3/le5 , ming2 tian1/jiu4/ke2 yi3/mai4/bao1 zi5/le5 .",
+                "de": "Super, morgen kannst du schon Baozi verkaufen.",
+                "why": "Erst kommen noch Anmeldung und Genehmigung, das dauert etwa einen Monat."
+              },
+              {
+                "zh": "好，现在我们去找一家新的店吧。",
+                "words": [
+                  "好|hao3",
+                  "现在|xian4 zai4",
+                  "我们|wo3 men5",
+                  "去|qu4",
+                  "找|zhao3",
+                  "一|yi1",
+                  "家|jia1",
+                  "新|xin1",
+                  "的|de5",
+                  "店|dian4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , xian4 zai4/wo3 men5/qu4/zhao3/yi4/jia1/xin1/de5/dian4/ba5 .",
+                "de": "Gut, jetzt suchen wir einen neuen Laden.",
+                "why": "Den Laden hat Haoran gerade gemietet."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Seiten hat der Vertrag?",
+          "options": [
+            "zehn",
+            "zwei",
+            "acht"
+          ],
+          "answer": 0,
+          "at": "h5-cv06-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv06-06",
+          "q": {
+            "id": "h5-cv06-q1",
+            "zh": "押金是多少？",
+            "words": [
+              "押金|ya1 jin1",
+              "是|shi4",
+              "多少|duo1 shao5"
+            ],
+            "spoken": "ya1 jin1/shi4/duo1 shao5 ?",
+            "de": "Wie hoch ist die Kaution?"
+          },
+          "options": [
+            {
+              "id": "h5-cv06-q1a",
+              "zh": "两个月的租金。",
+              "words": [
+                "两|liang3",
+                "个|ge4",
+                "月|yue4",
+                "的|de5",
+                "租金|zu1 jin1"
+              ],
+              "spoken": "liang3/ge5/yue4/de5/zu1 jin1 .",
+              "de": "Zwei Monatsmieten."
+            },
+            {
+              "id": "h5-cv06-q1b",
+              "zh": "一个月的租金。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "月|yue4",
+                "的|de5",
+                "租金|zu1 jin1"
+              ],
+              "spoken": "yi2/ge5/yue4/de5/zu1 jin1 .",
+              "de": "Eine Monatsmiete."
+            },
+            {
+              "id": "h5-cv06-q1c",
+              "zh": "九百块。",
+              "words": [
+                "九|jiu3",
+                "百|bai3",
+                "块|kuai4"
+              ],
+              "spoken": "jiu2/bai3/kuai4 .",
+              "de": "Neunhundert Yuan."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was steht in Punkt acht?",
+          "options": [
+            "Wer vor Ablauf auszieht, bekommt die Kaution nicht zurück.",
+            "Vor dem Haus darf man parken.",
+            "Die Miete wird jedes Jahr teurer."
+          ],
+          "answer": 0,
+          "at": "h5-cv06-09"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv06-12",
+          "gap": 1,
+          "wrong": [
+            "签名|qian1 ming2",
+            "手续|shou3 xu4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv06-09",
+          "at": "h5-cv06-11",
+          "q": {
+            "id": "h5-cv06-q2",
+            "zh": "浩然为什么担心第八条？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "担心|dan1 xin1",
+              "第|di4",
+              "八|ba1",
+              "条|tiao2"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/dan1 xin1/di4/ba1/tiao2 ?",
+            "de": "Warum macht sich Haoran wegen Punkt acht Sorgen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv06-q2a",
+              "zh": "他怕包子卖得不好，要早搬走。",
+              "words": [
+                "他|ta1",
+                "怕|pa4",
+                "包子|bao1 zi5",
+                "卖|mai4",
+                "得|de5",
+                "不|bu4",
+                "好|hao3",
+                "要|yao4",
+                "早|zao3",
+                "搬|ban1",
+                "走|zou3"
+              ],
+              "spoken": "ta1/pa4/bao1 zi5/mai4/de5/bu4/hao3 , yao4/zao3/ban1/zou3 .",
+              "de": "Er fürchtet, dass die Baozi nicht laufen und er früher ausziehen muss."
+            },
+            {
+              "id": "h5-cv06-q2b",
+              "zh": "他觉得租金太贵了。",
+              "words": [
+                "他|ta1",
+                "觉得|jue2 de5",
+                "租金|zu1 jin1",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "ta1/jue2 de5/zu1 jin1/tai4/gui4/le5 .",
+              "de": "Er findet die Miete zu teuer."
+            },
+            {
+              "id": "h5-cv06-q2c",
+              "zh": "他不喜欢店的位置。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "店|dian4",
+                "的|de5",
+                "位置|wei4 zhi4"
+              ],
+              "spoken": "ta1/bu4/xi3 huan5/dian4/de5/wei4 zhi4 .",
+              "de": "Ihm gefällt die Lage des Ladens nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv06-01",
+            "h5-cv06-07",
+            "h5-cv06-13",
+            "h5-cv06-16"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv06-17"
+        },
+        {
+          "q": "Was ändert der Vermieter?",
+          "options": [
+            "Wer einen Monat vorher Bescheid gibt, bekommt die Kaution zurück.",
+            "Die Miete wird billiger.",
+            "Der Vertrag läuft nur ein Jahr."
+          ],
+          "answer": 0,
+          "at": "h5-cv06-17"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv06-21",
+          "q": {
+            "id": "h5-cv06-q3",
+            "zh": "签完字以后，丽娜说还有什么？",
+            "words": [
+              "签|qian1",
+              "完|wan2",
+              "字|zi4",
+              "以后|yi3 hou4",
+              "丽娜|li4 na4",
+              "说|shuo1",
+              "还|hai2",
+              "有|you3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "qian1/wan2/zi4/yi3 hou4 , li4 na4/shuo1/hai2/you3/shen2 me5 ?",
+            "de": "Was kommt nach der Unterschrift noch, sagt Lena?"
+          },
+          "options": [
+            {
+              "id": "h5-cv06-q3a",
+              "zh": "还有很多手续要办。",
+              "words": [
+                "还|hai2",
+                "有|you3",
+                "很|hen3",
+                "多|duo1",
+                "手续|shou3 xu4",
+                "要|yao4",
+                "办|ban4"
+              ],
+              "spoken": "hai2/you2/hen3/duo1/shou3 xu4/yao4/ban4 .",
+              "de": "Noch viele Formalitäten."
+            },
+            {
+              "id": "h5-cv06-q3b",
+              "zh": "明天就可以卖包子。",
+              "words": [
+                "明天|ming2 tian1",
+                "就|jiu4",
+                "可以|ke3 yi3",
+                "卖|mai4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ming2 tian1/jiu4/ke2 yi3/mai4/bao1 zi5 .",
+              "de": "Morgen kann er Baozi verkaufen."
+            },
+            {
+              "id": "h5-cv06-q3c",
+              "zh": "还要再找一家店。",
+              "words": [
+                "还|hai2",
+                "要|yao4",
+                "再|zai4",
+                "找|zhao3",
+                "一|yi1",
+                "家|jia1",
+                "店|dian4"
+              ],
+              "spoken": "hai2/yao4/zai4/zhao3/yi4/jia1/dian4 .",
+              "de": "Er muss noch einen anderen Laden suchen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "合同|he2 tong2",
+            "签字|qian1 zi4",
+            "到期|dao4 qi1",
+            "中介|zhong1 jie4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

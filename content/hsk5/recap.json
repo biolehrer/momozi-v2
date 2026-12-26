@@ -2,7 +2,7 @@
   "level": 5,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "units": [
     {
@@ -127,6 +127,31 @@
         {
           "text": "sagen, dass du kündigen willst",
           "sentence": "h5-l24-s01"
+        }
+      ]
+    },
+    {
+      "unit": "h5-u06",
+      "hanzi": "装",
+      "pinyin": "zhuang1",
+      "meaning": "einrichten",
+      "from": "装修|zhuang1 xiu1",
+      "can": [
+        {
+          "text": "über Miete, Kaution und Lage eines Ladens sprechen",
+          "sentence": "h5-l26-s04"
+        },
+        {
+          "text": "einen Vertrag lesen und unterschreiben",
+          "sentence": "h5-l27-s09"
+        },
+        {
+          "text": "sagen, wie lang, breit und dick etwas ist",
+          "sentence": "h5-l28-s09"
+        },
+        {
+          "text": "sagen, was kaputt ist und repariert werden muss",
+          "sentence": "h5-l30-s20"
         }
       ]
     }
