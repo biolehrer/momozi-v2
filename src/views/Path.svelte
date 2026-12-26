@@ -38,7 +38,7 @@
   // hüpft zur nächsten Station, und das Fenster geht mit. Von einer geschafften Lektion geht es deshalb nicht mehr
   // direkt in die nächste (nur von Teil zu Teil derselben Lektion), sondern immer erst hierher zurück. Die Seite steht
   // fest wie eine App: Nur die Rolle lässt sich verschieben, am Rechner auch mit Mausrad und Ziehen. Oben in der
-  // Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe und den Siegeln), die
+  // Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, components/LevelPicker.svelte), die
   // Tagesserie (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe
   // die der nächsten Lektion (#/?hsk=2).
   // Gesperrte Rollen: Sie lassen sich frei aufrollen und ansehen, in voller Farbe, mit Landschaft, Stationen und
@@ -73,7 +73,7 @@
   import Popup from '../components/Popup.svelte'
   import Momo from '../components/momo/Momo.svelte'
   import LiveMomo from '../components/momo/LiveMomo.svelte'
-  import UnitSeal from '../components/momo/UnitSeal.svelte'
+  import LevelPicker from '../components/LevelPicker.svelte'
   import { unitHue } from '../lib/colors'
   import { sideBounce } from '../lib/edge-bounce'
   import {
@@ -94,7 +94,7 @@
   import { course } from '../lib/course.svelte'
   import { examFacts, isMidTest, testName } from '../lib/exam'
   import { canMaster } from '../lib/path/mastery'
-  import { isIconName, type IconName } from '../lib/icons'
+  import type { IconName } from '../lib/icons'
   import { storyKind } from '../lib/story'
   import { beginnerPhase, currentLevel, frontIndex, levelSummaries, momoIndex, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
   import { placementMinutes, skippedRange, skippedUnits, skippedWords, tasksPerUnit, unitLabel, unitStart } from '../lib/path/placement'
@@ -1705,59 +1705,18 @@
 
 {#if picker}
   <Popup title="HSK-Stufe" sheet onclose={() => (picker = false)}>
-    <div class="levels">
-      {#each summaries.filter((x) => x.lessons) as x (x.level)}
-        <button class="level-row" class:on={x.level === shown} aria-pressed={x.level === shown} onclick={() => pick(x.level)}>
-          <span class="lv">HSK {x.level}</span>
-          <span class="grow">
-            <span class="small muted"><Facts list={[`${x.done} von ${x.lessons} Lektionen`, `${x.xp} von ${x.maxXp} XP`]} /></span>
-            {#if x.parts.length}
-              <!-- je Teil ein Stück des Balkens, so lang wie sein Anteil an der Stufe -->
-              <span class="part-bars" aria-hidden="true">
-                {#each x.parts as part (part.teil)}
-                  <span class="part-bar" style:flex-grow={part.maxXp}
-                    ><span class="bar"><span style="width: {part.maxXp ? (100 * part.xp) / part.maxXp : 0}%"></span></span
-                    ><span class="part-label">Teil {part.teil}</span></span
-                  >
-                {/each}
-              </span>
-            {:else}
-              <span class="bar" aria-hidden="true"><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span>
-            {/if}
-          </span>
-          {#if x.level === shown}<Icon name="check" size={20} stroke={2.5} />{/if}
-        </button>
-      {/each}
-    </div>
-    {#if later.length}
-      <p class="muted small later">HSK {later[0]}{#if later.length > 1}&nbsp;bis {later[later.length - 1]}{/if}: Lektionen folgen.</p>
-    {/if}
-    {#if shownUnits.some((u) => data.recaps.has(u.id))}
-      {@const count = shownUnits.filter((u) => sealed.has(u.id)).length}
-      <section class="seals" aria-labelledby="seals-title">
-        <div class="seals-head">
-          <h3 id="seals-title">Siegel in HSK {shown}</h3>
-          <span class="muted small">{count} von {shownUnits.length} Einheiten</span>
-        </div>
-        {#each shownParts as g (g.teil ?? 0)}
-          {#if g.teil}
-            <p class="seals-part"><span>Teil {g.teil}</span><span class="muted small seals-count">{g.units.filter((u) => sealed.has(u.id)).length} von {g.units.length}</span></p>
-          {/if}
-          <ul>
-            {#each g.units as u (u.id)}
-              {@const on = sealed.has(u.id)}
-              {@const hanzi = data.recaps.get(u.id)?.hanzi}
-              <li class={unitHue(u.number, u.level)} class:off={!on} aria-label="Einheit {u.number}, {u.title}: {on ? `geschafft${hanzi ? `, Zeichen ${hanzi}` : ''}` : 'noch offen'}">
-                <span class="sq" aria-hidden="true">
-                  {#if on}<UnitSeal number={u.number} icon={u.icon} />{:else if isIconName(u.icon)}<Icon name={u.icon} size={22} />{/if}
-                </span>
-                <span class="zc" lang="zh-Hans" aria-hidden="true">{on && hanzi ? hanzi : ''}</span>
-              </li>
-            {/each}
-          </ul>
-        {/each}
-      </section>
-    {/if}
+    <LevelPicker
+      {summaries}
+      {shown}
+      {later}
+      onpick={pick}
+      seals={shownUnits.some((u) => data.recaps.has(u.id))
+        ? shownParts.map((g) => ({
+            teil: g.teil,
+            units: g.units.map((u) => ({ id: u.id, number: u.number, title: u.title, icon: u.icon, level: u.level, on: sealed.has(u.id), hanzi: data.recaps.get(u.id)?.hanzi })),
+          }))
+        : []}
+    />
   </Popup>
 {/if}
 
@@ -1880,8 +1839,7 @@
   .pill:global(.pressed) {
     background: var(--press-tint);
   }
-  .pill:focus-visible,
-  .level-row:focus-visible {
+  .pill:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
   }
@@ -3802,44 +3760,7 @@
     }
   }
 
-  /* ---------- Stufe, Siegel, Tagesserie, XP ---------- */
-  .levels {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .level-row {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    width: 100%;
-    padding: 12px 14px;
-    border-radius: 14px;
-    border: 1px solid var(--line);
-    background: var(--surface);
-    color: inherit;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-  }
-  .level-row.on {
-    border-color: var(--accent);
-  }
-  .level-row :global(svg) {
-    color: var(--accent);
-    flex-shrink: 0;
-  }
-  .lv {
-    font-weight: 800;
-    white-space: nowrap;
-  }
-  .level-row .grow {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
+  /* ---------- Tagesserie, XP ---------- */
   .bar {
     display: block;
     height: 8px;
@@ -3852,84 +3773,6 @@
     height: 100%;
     background: var(--xp);
     border-radius: 4px;
-  }
-  .later {
-    margin: 12px 2px 0;
-  }
-  /* Stufe mit Teilen (ab HSK 5): je Teil ein Stück Balken, darunter sein Name */
-  .part-bars {
-    display: flex;
-    gap: 6px;
-  }
-  .part-bar {
-    flex: 1 1 0;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-  }
-  .part-label {
-    font-size: 0.75rem;
-    color: var(--muted);
-  }
-  .seals-part {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    margin: 14px 0 0;
-    font-weight: 700;
-    font-size: 0.9375rem;
-  }
-  .seals-count {
-    font-weight: 400;
-  }
-  .seals {
-    margin-top: 18px;
-    padding-top: 14px;
-    border-top: var(--hair) solid var(--line);
-  }
-  .seals-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 10px;
-  }
-  .seals h3 {
-    margin: 0;
-    font-size: 1rem;
-  }
-  .seals ul {
-    list-style: none;
-    margin: 12px 0 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 12px 10px;
-  }
-  .seals li {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
-  }
-  .sq {
-    width: 52px;
-    height: 52px;
-    display: grid;
-    place-items: center;
-    transform: rotate(-4deg);
-  }
-  .off .sq {
-    transform: none;
-    border-radius: 12px;
-    border: 2px dashed var(--line);
-    color: var(--outline);
-  }
-  .zc {
-    font-family: var(--font-zh);
-    font-size: 1.15rem;
-    line-height: 1;
-    min-height: 1em;
   }
   .big {
     display: flex;
