@@ -1922,15 +1922,46 @@ function loveTree(x: number, y: number, h: number, r: () => number) {
   ]
   let wood = tube(base)
   for (const l of limbs) wood += tube(l)
-  // Rinde: gedrehte Furchen schräg um den Stamm (die zwei Stämme winden sich umeinander), Wurzelanläufe
-  let bark = ''
-  for (let k = 0; k < 6; k++) {
-    const yy = y - h * (0.03 + k * 0.055)
-    const hw = h * (0.12 - k * 0.009)
-    bark += `M${f(x - hw)} ${f(yy)} C${f(x - hw * 0.3)} ${f(yy - h * 0.01)} ${f(x + hw * 0.2)} ${f(yy - h * 0.05)} ${f(x + hw)} ${f(yy - h * 0.07)}`
+  // Stamm wie mit dem Pinsel: Licht von links, rechts ein Schatten als Sichel vom Wurzelanlauf bis in die Gabel, an
+  // den Rändern ein paar abgesetzte Striche, die dem Umriss folgen, und in der Gabel die Kerbe, wo die zwei verwachsenen
+  // Stämme (连理) auseinandergehen
+  const hwAt = (v: number) => {
+    if (v < 0.13) return h * (0.11 + 0.25 * (1 - v / 0.13) ** 2)
+    const ks: [number, number][] = [[0.13, 0.105], [0.18, 0.08], [0.26, 0.07], [0.36, 0.06]]
+    for (let i = 1; i < ks.length; i++) {
+      if (v <= ks[i][0]) return h * (ks[i - 1][1] + ((v - ks[i - 1][0]) / (ks[i][0] - ks[i - 1][0])) * (ks[i][1] - ks[i - 1][1]))
+    }
+    return h * 0.06
   }
-  bark += `M${f(x)} ${f(y - h * 0.28)} Q${f(x - h * 0.01)} ${f(y - h * 0.33)} ${f(x - h * 0.03)} ${f(y - h * 0.38)} M${f(x + h * 0.01)} ${f(y - h * 0.3)} Q${f(x + h * 0.03)} ${f(y - h * 0.35)} ${f(x + h * 0.07)} ${f(y - h * 0.4)}`
-  const roots = `M${f(x - h * 0.36)} ${f(y + 1)} Q${f(x - h * 0.2)} ${f(y - h * 0.03)} ${f(x - h * 0.11)} ${f(y - h * 0.13)} L${f(x + h * 0.11)} ${f(y - h * 0.13)} Q${f(x + h * 0.2)} ${f(y - h * 0.03)} ${f(x + h * 0.37)} ${f(y + 1)} Z`
+  // zwei Schattenbänder übereinander geben einen weichen Übergang; oben laufen sie zum Rand hin aus
+  const shadeBand = (from: number) => {
+    const M = 24
+    const inner: Q[] = []
+    const outer: Q[] = []
+    for (let i = 0; i <= M; i++) {
+      const v = 0.005 + (0.355 * i) / M
+      const k = i / M
+      const fade = k < 0.75 ? 0 : ((k - 0.75) / 0.25) ** 2
+      inner.push([x + hwAt(v) * (from + (0.97 - from) * fade), y - h * v])
+      outer.unshift([x + hwAt(v) * 0.98, y - h * v])
+    }
+    inner[0] = [inner[0][0], inner[0][1], 1]
+    outer[outer.length - 1] = [outer[outer.length - 1][0], outer[outer.length - 1][1], 1]
+    return smooth([...inner, ...outer.slice(1)])
+  }
+  const trunkShade = [shadeBand(0.28), shadeBand(0.66)]
+  const along = (side: number, off: number, v0: number, v1: number) => {
+    const ps: Q[] = []
+    for (let i = 0; i <= 8; i++) {
+      const v = v0 + ((v1 - v0) * i) / 8
+      ps.push([x + side * hwAt(v) * off, y - h * v])
+    }
+    return smooth(ps, false)
+  }
+  let bark = along(-1, 0.86, 0.04, 0.12) + along(-1, 0.84, 0.17, 0.3) + along(1, 0.8, 0.07, 0.2) + along(1, 0.82, 0.25, 0.33)
+  bark += along(-1, 0.6, 0.0, 0.05) + along(1, 0.55, 0.0, 0.04)
+  const seam = `M${f(x - h * 0.004)} ${f(y - h * 0.37)} Q${f(x + h * 0.012)} ${f(y - h * 0.32)} ${f(x + h * 0.004)} ${f(y - h * 0.27)}`
+  const roots = `M${f(x + h * 0.37)} ${f(y + 1)} Q${f(x + h * 0.2)} ${f(y - h * 0.03)} ${f(x + h * 0.11)} ${f(y - h * 0.13)} L${f(x - h * 0.11)} ${f(y - h * 0.13)} Q${f(x - h * 0.2)} ${f(y - h * 0.03)} ${f(x - h * 0.36)} ${f(y + 1)} Z`
   // die Krone wächst aus einem Astgerüst: Zwischenäste von den Hauptästen zu Knoten in der Krone, von dort feine Zweige
   // zu den Spitzen; an Spitzen und Zweigen sitzen kleine Blütenbüschel. So bleibt der Umriss unregelmäßig, und zwischen
   // den Blüten sieht man Holz
@@ -2093,7 +2124,7 @@ function loveTree(x: number, y: number, h: number, r: () => number) {
       }
     }
   }
-  return { wood, bark, roots, branches, twigs, ends, buds, deep, crown, petals, hearts, fall, lights, halos, ribbons, knots, lanternAt }
+  return { wood, trunkShade, seam, bark, roots, branches, twigs, ends, buds, deep, crown, petals, hearts, fall, lights, halos, ribbons, knots, lanternAt }
 }
 
 /** Kniende Figur (Heiratsantrag), Blick nach `dir`, Knie auf y; gibt die vorgestreckte Hand zurück */
@@ -2218,9 +2249,10 @@ function wunschbaum(c: Ctx) {
   const gcy = ty - th * 0.64
   add(out, 'halo', `M${f(tx - th * 1.42)} ${f(gcy)} a${f(th * 1.42)} ${f(th * 0.42)} 0 1 0 ${f(th * 2.84)} 0 a${f(th * 1.42)} ${f(th * 0.42)} 0 1 0 ${f(-th * 2.84)} 0 Z`)
   const lt = loveTree(tx, ty, th, r)
-  add(out, 'roof', lt.roots)
-  add(out, 'roof', lt.wood)
-  add(out, 'twig', lt.bark)
+  // Wurzelanlauf und Stamm in einem Pfad mit gleichem Umlauf: keine dunklere Überlappung
+  add(out, 'roof', lt.roots + lt.wood)
+  for (const band of lt.trunkShade) add(out, 'inkfill', band)
+  add(out, 'twig', lt.bark + lt.seam)
   add(out, 'roof', lt.branches)
   add(out, 'accent', lt.deep)
   add(out, 'blossom', lt.crown)
@@ -3021,7 +3053,8 @@ export function miniHsk5_4(kind: string, k: MiniKit): boolean {
       // fester Zufall statt half: sonst fallen alle Zweige und Blüten der Krone auf einen Punkt
       let seed = 7
       const lt = loveTree(44, H * 0.86, 30, () => (seed = (seed * 9301 + 49297) % 233280) / 233280)
-      add(out, 'roof', lt.wood)
+      add(out, 'roof', lt.roots + lt.wood)
+      add(out, 'inkfill', lt.trunkShade[0])
       add(out, 'roof', lt.branches)
       add(out, 'accent', lt.deep)
       add(out, 'blossom', lt.crown)
