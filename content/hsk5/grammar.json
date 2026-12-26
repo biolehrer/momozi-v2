@@ -1905,6 +1905,134 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g480",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 393",
+      "title": "Um so viel größer: 她高我一头 (tā gāo wǒ yì tóu)",
+      "summary": "Nach einem kurzen Adjektiv wie 高 (gāo), 大 (dà) oder 小 (xiǎo) kann direkt die verglichene Person stehen und danach der Unterschied, ganz ohne 比 (bǐ): 妹妹高丽娜半个头 (mèimei gāo Lìnà bàn ge tóu) „die Schwester ist einen halben Kopf größer als Lena“.",
+      "explain": [
+        "Mit 比 sagt man dasselbe: 妹妹比丽娜高半个头 (mèimei bǐ Lìnà gāo bàn ge tóu). Die kurze Form ohne 比 ist mündlich und knapp; hinter der Person muss aber immer der Unterschied stehen, eine Zahl oder Menge.",
+        "So gehen vor allem kurze Adjektive für Größe und Alter: 高 „größer“, 大 „älter“, 小 „jünger“. 她大我两岁 (tā dà wǒ liǎng suì) „sie ist zwei Jahre älter als ich“, 我小他三岁 (wǒ xiǎo tā sān suì) „ich bin drei Jahre jünger als er“."
+      ],
+      "patterns": [
+        {
+          "form": "A + 高 / 大 / 小 + B + Menge",
+          "de": "A ist um … größer / älter / jünger als B"
+        },
+        {
+          "form": "A + 比 + B + 高 / 大 / 小 + Menge",
+          "de": "dasselbe mit 比"
+        }
+      ],
+      "examples": [
+        "h5-l78-s25",
+        "h5-l78-s26",
+        "h5-l78-s27"
+      ],
+      "pitfalls": [
+        "Nicht ohne Menge: 妹妹高丽娜 (mèimei gāo Lìnà) geht nicht. Ohne Unterschied sagt man 妹妹比丽娜高。",
+        "Nicht mit langen Adjektiven: 她漂亮我 (tā piàoliang wǒ) geht nicht, nur 她比我漂亮。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g481",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 363",
+      "title": "Gesagt, getan: 说走就走",
+      "summary": "说 (shuō) + Verb + 就 (jiù) + dasselbe Verb heißt: Kaum hat man es gesagt, tut man es schon. Das Muster beschreibt Menschen, die nicht lange überlegen, oft mit einem kleinen Staunen: 妹妹说来就来。 Die Schwester hat es gesagt und ist einfach gekommen.",
+      "explain": [
+        "Beliebt sind 说走就走 (shuō zǒu jiù zǒu) „einfach losfahren“ und 说做就做 (shuō zuò jiù zuò) „gesagt, getan“. Bei Dingen heißt das Muster „im Nu“: 北京的天气说变就变 (Běijīng de tiānqì shuō biàn jiù biàn) „in Peking schlägt das Wetter im Nu um“.",
+        "Mit 想 (xiǎng) statt 说 heißt es: tun, wann immer man Lust hat. 想吃就吃 (xiǎng chī jiù chī) „essen, wann man will“, 你想来就来 (nǐ xiǎng lái jiù lái) „komm, wann du willst“."
+      ],
+      "patterns": [
+        {
+          "form": "说 + Verb + 就 + Verb",
+          "de": "kaum gesagt, schon getan; im Nu"
+        },
+        {
+          "form": "想 + Verb + 就 + Verb",
+          "de": "tun, wann immer man will"
+        }
+      ],
+      "examples": [
+        "h5-l79-s30",
+        "h5-l79-s31",
+        "h5-l79-s32"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g482",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 352",
+      "title": "Richtung und Weg: 朝东走, 沿着这条路 (yánzhe zhè tiáo lù)",
+      "summary": "朝 (cháo) nennt die Richtung, in die jemand geht oder schaut: 朝东走 „nach Osten gehen“. 沿 (yán) oder 沿着 (yánzhe) nennt den Weg, an dem man entlanggeht: 沿着这条胡同一直走 (yánzhe zhè tiáo hútòng yìzhí zǒu) „immer diese Gasse entlanggehen“.",
+      "explain": [
+        "朝 ist ähnlich wie 向 (xiàng) und 往 (wǎng). Mit 朝 und 向 wendet man sich auch einem Menschen zu: 她朝我笑了笑 (tā cháo wǒ xiào le xiào) „sie lächelte mir zu“. 往 steht dagegen nur bei einer Bewegung: 往前走 „nach vorn gehen“. Ohne zweites Verb heißt 朝 „liegen nach“: 窗户朝南 (chuānghu cháo nán) „das Fenster geht nach Süden“.",
+        "Ähnlich wie 沿着 (yánzhe) ist 顺着 (shùnzhe) „einer Sache folgen“: 顺着这条河走 (shùnzhe zhè tiáo hé zǒu) „dem Fluss folgen“. Was danach kommt, ist immer der Weg selbst: eine Straße, eine Gasse, ein Fluss."
+      ],
+      "patterns": [
+        {
+          "form": "朝 + Richtung / Person + Verb",
+          "de": "in Richtung …, jemandem zu"
+        },
+        {
+          "form": "沿 / 沿着 (yánzhe) + Weg + Verb",
+          "de": "… entlang"
+        },
+        {
+          "form": "顺着 (shùnzhe) + Weg + Verb",
+          "de": "einer Sache folgen"
+        }
+      ],
+      "examples": [
+        "h5-l80-s08",
+        "h5-l80-s09",
+        "h5-l80-s10"
+      ],
+      "pitfalls": [
+        "Nur 朝 und 向 gehen zu einem Menschen hin: 他朝我笑了 (tā cháo wǒ xiào le), nicht 他往我笑了 (tā wǎng wǒ xiào le)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g483",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Nachtmärkte (夜市)",
+      "summary": "Ein 夜市 (yèshì) ist ein Markt am Abend: Stände mit Gegrilltem, Fladen, Obst und Eis, dazu Kleinigkeiten zum Kaufen. Viele gehen nach dem Abendessen hin, im Sommer oft bis spät in die Nacht. Man isst im Gehen und teilt, damit man von vielem ein bisschen probieren kann.",
+      "explain": [
+        "In der Tang-Zeit, 唐朝 (Tángcháo), war das anders: In der Hauptstadt Chang’an schlossen die Märkte am Abend, und nachts durfte man nicht auf die Straße. Erst in der Song-Zeit, 宋朝 (Sòngcháo), fiel diese Regel weg.",
+        "Ein Buch über die Song-Hauptstadt Kaifeng, das 东京梦华录 (Dōngjīng Mènghuá Lù), beschreibt den Nachtmarkt an der Zhou-Brücke: Gebratenes, Süßes und Kaltes für den Sommer gab es dort bis zur dritten Nachtwache, also bis gegen Mitternacht.",
+        "Auch Peking will heute mehr Leben am Abend. 2019 gab die Stadt dreizehn Maßnahmen für die Wirtschaft in der Nacht bekannt, darunter Straßen mit Spätküchen wie die 簋街 (Guǐ Jiē), wo viele Restaurants bis tief in die Nacht offen haben."
+      ],
+      "patterns": [
+        {
+          "form": "逛夜市 (guàng yèshì)",
+          "de": "über den Nachtmarkt bummeln"
+        },
+        {
+          "form": "夜市上什么都有 (yèshì shang shénme dōu yǒu)",
+          "de": "auf dem Nachtmarkt gibt es alles"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

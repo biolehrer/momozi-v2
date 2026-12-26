@@ -20282,6 +20282,1417 @@
           "after": "h5-st15"
         }
       ]
+    },
+    {
+      "id": "h5-u17",
+      "title": "Besuch aus Hamburg",
+      "goal": "Du lernst, über eine Zugreise, eine Unterkunft und den Weg zu sprechen, einen Nachtmarkt zu beschreiben und zwei Städte zu vergleichen.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h5-l78",
+          "title": "Am Bahnsteig",
+          "goal": "Du kannst über eine lange Zugfahrt und eine Ankunft sprechen und sagen, um wie viel jemand größer oder älter ist.",
+          "scene": "Lenas Schwester kommt mit dem Zug aus Shanghai. Sie ist größer als Lena.",
+          "kind": "neu",
+          "words": [
+            "列车|lie4 che1",
+            "铁路|tie3 lu4",
+            "长途|chang2 tu2",
+            "车厢|che1 xiang1",
+            "站台|zhan4 tai2",
+            "口袋|kou3 dai5",
+            "牛仔裤|niu2 zai3 ku4",
+            "陌生|mo4 sheng1",
+            "海外|hai3 wai4",
+            "哦|o4",
+            "随时|sui2 shi2"
+          ],
+          "grammar": [
+            "h5-g480"
+          ],
+          "sentences": [
+            "h5-l78-s01",
+            "h5-l78-s02",
+            "h5-l78-s03",
+            "h5-l78-s04",
+            "h5-l78-s05",
+            "h5-l78-s08",
+            "h5-l78-s09",
+            "h5-l78-s10",
+            "h5-l78-s11",
+            "h5-l78-s12",
+            "h5-l78-s16",
+            "h5-l78-s17",
+            "h5-l78-s18",
+            "h5-l78-s19",
+            "h5-l78-s20",
+            "h5-l78-s21",
+            "h5-l78-s22",
+            "h5-l78-s25",
+            "h5-l78-s26",
+            "h5-l78-s27",
+            "h5-l78-s28",
+            "h5-l78-s31",
+            "h5-l78-s32",
+            "h5-l78-s33",
+            "h5-l78-s34",
+            "h5-l78-s35",
+            "h5-l78-s36",
+            "h5-l78-s37",
+            "h5-l78-s38",
+            "h5-l78-s39",
+            "h5-l78-s40",
+            "h5-l78-s41",
+            "h5-l78-s42",
+            "h5-l78-s43",
+            "h5-l78-s44",
+            "h5-l78-s45"
+          ],
+          "practice": [
+            "h5-l78-s06",
+            "h5-l78-s07",
+            "h5-l78-s13",
+            "h5-l78-s14",
+            "h5-l78-s15",
+            "h5-l78-s23",
+            "h5-l78-s24",
+            "h5-l78-s29",
+            "h5-l78-s30",
+            "h5-l78-s46",
+            "h5-l78-s47"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l78-v01",
+            "h5-l78-v02",
+            "h5-l78-v03",
+            "h5-l78-v04",
+            "h5-l78-v05",
+            "h5-l78-v11",
+            "h5-l78-v12",
+            "h5-l78-v13",
+            "h5-l78-v14",
+            "h5-l78-v07",
+            "h5-l78-v09",
+            "h5-l78-v15",
+            "h5-l78-v16",
+            "h5-l78-v17",
+            "h5-l78-v18",
+            "h5-l78-v06",
+            "h5-l78-v08"
+          ],
+          "drills": [
+            {
+              "s": "h5-l78-s09",
+              "gap": 2,
+              "wrong": [
+                "列车|lie4 che1",
+                "铁路|tie3 lu4"
+              ]
+            },
+            {
+              "s": "h5-l78-s21",
+              "gap": 7,
+              "wrong": [
+                "长途|chang2 tu2",
+                "口袋|kou3 dai5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "列车|lie4 che1",
+                "铁路|tie3 lu4",
+                "长途|chang2 tu2"
+              ],
+              "sentences": [
+                "h5-l78-s01",
+                "h5-l78-s02",
+                "h5-l78-s03",
+                "h5-l78-s04",
+                "h5-l78-s05"
+              ],
+              "practice": [
+                "h5-l78-s06",
+                "h5-l78-s07"
+              ],
+              "variants": [
+                "h5-l78-v01",
+                "h5-l78-v02",
+                "h5-l78-v03"
+              ]
+            },
+            {
+              "words": [
+                "车厢|che1 xiang1",
+                "站台|zhan4 tai2",
+                "口袋|kou3 dai5"
+              ],
+              "sentences": [
+                "h5-l78-s08",
+                "h5-l78-s09",
+                "h5-l78-s10",
+                "h5-l78-s11",
+                "h5-l78-s12"
+              ],
+              "practice": [
+                "h5-l78-s13",
+                "h5-l78-s14",
+                "h5-l78-s15"
+              ],
+              "variants": [
+                "h5-l78-v04",
+                "h5-l78-v05"
+              ]
+            },
+            {
+              "words": [
+                "牛仔裤|niu2 zai3 ku4",
+                "陌生|mo4 sheng1",
+                "海外|hai3 wai4",
+                "哦|o4"
+              ],
+              "sentences": [
+                "h5-l78-s16",
+                "h5-l78-s17",
+                "h5-l78-s18",
+                "h5-l78-s19",
+                "h5-l78-s20",
+                "h5-l78-s21",
+                "h5-l78-s22"
+              ],
+              "practice": [
+                "h5-l78-s23",
+                "h5-l78-s24"
+              ]
+            },
+            {
+              "words": [
+                "随时|sui2 shi2"
+              ],
+              "grammar": [
+                "h5-g480"
+              ],
+              "sentences": [
+                "h5-l78-s25",
+                "h5-l78-s26",
+                "h5-l78-s27",
+                "h5-l78-s28",
+                "h5-l78-s31",
+                "h5-l78-s32",
+                "h5-l78-s33"
+              ],
+              "practice": [
+                "h5-l78-s29",
+                "h5-l78-s30"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l78-s34",
+                "h5-l78-s35",
+                "h5-l78-s36",
+                "h5-l78-s37",
+                "h5-l78-s38",
+                "h5-l78-s39",
+                "h5-l78-s40"
+              ],
+              "variants": [
+                "h5-l78-v11",
+                "h5-l78-v12",
+                "h5-l78-v13",
+                "h5-l78-v14",
+                "h5-l78-v07",
+                "h5-l78-v09"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l78-s41",
+                "h5-l78-s42",
+                "h5-l78-s43",
+                "h5-l78-s44",
+                "h5-l78-s45"
+              ],
+              "practice": [
+                "h5-l78-s46",
+                "h5-l78-s47"
+              ],
+              "variants": [
+                "h5-l78-v15",
+                "h5-l78-v16",
+                "h5-l78-v17",
+                "h5-l78-v18",
+                "h5-l78-v06",
+                "h5-l78-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l79",
+          "title": "Die Unterkunft",
+          "goal": "Du kannst über Buchung, Unterkunft und Reservierung sprechen und sagen, dass jemand etwas ohne Zögern tut.",
+          "scene": "Die Schwester hat ein kleines Hotel gebucht. Es ist heiß, sie kauft einen Fächer.",
+          "kind": "neu",
+          "words": [
+            "预订|yu4 ding4",
+            "住宿|zhu4 su4",
+            "小型|xiao3 xing2",
+            "旅行社|lv3 xing2 she4",
+            "预约|yu4 yue1",
+            "退还|tui4 huan2",
+            "便利店|bian4 li4 dian4",
+            "日用品|ri4 yong4 pin3",
+            "用品|yong4 pin3",
+            "扇子|shan4 zi5",
+            "扇|shan1"
+          ],
+          "grammar": [
+            "h5-g481"
+          ],
+          "sentences": [
+            "h5-l79-s01",
+            "h5-l79-s02",
+            "h5-l79-s03",
+            "h5-l79-s04",
+            "h5-l79-s05",
+            "h5-l79-s06",
+            "h5-l79-s10",
+            "h5-l79-s11",
+            "h5-l79-s12",
+            "h5-l79-s13",
+            "h5-l79-s16",
+            "h5-l79-s17",
+            "h5-l79-s18",
+            "h5-l79-s19",
+            "h5-l79-s20",
+            "h5-l79-s23",
+            "h5-l79-s24",
+            "h5-l79-s25",
+            "h5-l79-s26",
+            "h5-l79-s27",
+            "h5-l79-s30",
+            "h5-l79-s31",
+            "h5-l79-s32",
+            "h5-l79-s33",
+            "h5-l79-s36",
+            "h5-l79-s37",
+            "h5-l79-s38",
+            "h5-l79-s39",
+            "h5-l79-s40",
+            "h5-l79-s41",
+            "h5-l79-s42",
+            "h5-l79-s43",
+            "h5-l79-s44",
+            "h5-l79-s45"
+          ],
+          "practice": [
+            "h5-l79-s07",
+            "h5-l79-s08",
+            "h5-l79-s09",
+            "h5-l79-s14",
+            "h5-l79-s15",
+            "h5-l79-s21",
+            "h5-l79-s22",
+            "h5-l79-s28",
+            "h5-l79-s29",
+            "h5-l79-s34",
+            "h5-l79-s35",
+            "h5-l79-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l79-v04",
+            "h5-l79-v05",
+            "h5-l79-v01",
+            "h5-l79-v06",
+            "h5-l79-v07",
+            "h5-l79-v08",
+            "h5-l79-v09",
+            "h5-l79-v10",
+            "h5-l79-v02",
+            "h5-l79-v11",
+            "h5-l79-v15",
+            "h5-l79-v16",
+            "h5-l79-v17",
+            "h5-l79-v18",
+            "h5-l79-v03",
+            "h5-l79-v12"
+          ],
+          "write": [
+            "退还|tui4 huan2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l79-s11",
+              "gap": 5,
+              "wrong": [
+                "预订|yu4 ding4",
+                "住宿|zhu4 su4"
+              ]
+            },
+            {
+              "s": "h5-l79-s24",
+              "gap": 10,
+              "wrong": [
+                "日用品|ri4 yong4 pin3",
+                "便利店|bian4 li4 dian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "预订|yu4 ding4",
+                "住宿|zhu4 su4",
+                "小型|xiao3 xing2",
+                "旅行社|lv3 xing2 she4"
+              ],
+              "sentences": [
+                "h5-l79-s01",
+                "h5-l79-s02",
+                "h5-l79-s03",
+                "h5-l79-s04",
+                "h5-l79-s05",
+                "h5-l79-s06"
+              ],
+              "practice": [
+                "h5-l79-s07",
+                "h5-l79-s08",
+                "h5-l79-s09"
+              ]
+            },
+            {
+              "words": [
+                "预约|yu4 yue1",
+                "退还|tui4 huan2"
+              ],
+              "sentences": [
+                "h5-l79-s10",
+                "h5-l79-s11",
+                "h5-l79-s12",
+                "h5-l79-s13"
+              ],
+              "practice": [
+                "h5-l79-s14",
+                "h5-l79-s15"
+              ],
+              "variants": [
+                "h5-l79-v04",
+                "h5-l79-v05",
+                "h5-l79-v01"
+              ]
+            },
+            {
+              "words": [
+                "便利店|bian4 li4 dian4",
+                "日用品|ri4 yong4 pin3",
+                "用品|yong4 pin3"
+              ],
+              "sentences": [
+                "h5-l79-s16",
+                "h5-l79-s17",
+                "h5-l79-s18",
+                "h5-l79-s19",
+                "h5-l79-s20"
+              ],
+              "practice": [
+                "h5-l79-s21",
+                "h5-l79-s22"
+              ],
+              "variants": [
+                "h5-l79-v06",
+                "h5-l79-v07",
+                "h5-l79-v08"
+              ]
+            },
+            {
+              "words": [
+                "扇子|shan4 zi5",
+                "扇|shan1"
+              ],
+              "sentences": [
+                "h5-l79-s23",
+                "h5-l79-s24",
+                "h5-l79-s25",
+                "h5-l79-s26",
+                "h5-l79-s27"
+              ],
+              "practice": [
+                "h5-l79-s28",
+                "h5-l79-s29"
+              ],
+              "variants": [
+                "h5-l79-v09",
+                "h5-l79-v10",
+                "h5-l79-v02"
+              ]
+            },
+            {
+              "grammar": [
+                "h5-g481"
+              ],
+              "sentences": [
+                "h5-l79-s30",
+                "h5-l79-s31",
+                "h5-l79-s32",
+                "h5-l79-s33",
+                "h5-l79-s36",
+                "h5-l79-s37",
+                "h5-l79-s38"
+              ],
+              "practice": [
+                "h5-l79-s34",
+                "h5-l79-s35"
+              ],
+              "variants": [
+                "h5-l79-v11"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l79-s39",
+                "h5-l79-s40",
+                "h5-l79-s41",
+                "h5-l79-s42",
+                "h5-l79-s43",
+                "h5-l79-s44",
+                "h5-l79-s45"
+              ],
+              "practice": [
+                "h5-l79-s46"
+              ],
+              "variants": [
+                "h5-l79-v15",
+                "h5-l79-v16",
+                "h5-l79-v17",
+                "h5-l79-v18",
+                "h5-l79-v03",
+                "h5-l79-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv17",
+          "title": "Wo schläfst du heute?",
+          "goal": "Du spielst Lena, klärst am Telefon mit dem Reisebüro, was passiert ist, und findest eine Lösung für die Nacht.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l80",
+          "title": "Verlaufen im Hutong",
+          "goal": "Du kannst einen Weg beschreiben, sagen, in welche Richtung und an was entlang man geht, und erzählen, wie man sich verläuft.",
+          "scene": "Die Schwester will allein los und verläuft sich in den Gassen.",
+          "kind": "neu",
+          "words": [
+            "胡同|hu2 tong4",
+            "步行|bu4 xing2",
+            "路线|lu4 xian4",
+            "朝|chao2",
+            "沿|yan2",
+            "四周|si4 zhou1",
+            "四处|si4 chu4",
+            "迷路|mi2 lu4",
+            "顺|shun4",
+            "直|zhi2",
+            "绕|rao4",
+            "行走|xing2 zou3"
+          ],
+          "grammar": [
+            "h5-g482"
+          ],
+          "sentences": [
+            "h5-l80-s01",
+            "h5-l80-s02",
+            "h5-l80-s03",
+            "h5-l80-s04",
+            "h5-l80-s05",
+            "h5-l80-s08",
+            "h5-l80-s09",
+            "h5-l80-s10",
+            "h5-l80-s11",
+            "h5-l80-s14",
+            "h5-l80-s15",
+            "h5-l80-s16",
+            "h5-l80-s17",
+            "h5-l80-s18",
+            "h5-l80-s21",
+            "h5-l80-s22",
+            "h5-l80-s23",
+            "h5-l80-s24",
+            "h5-l80-s25",
+            "h5-l80-s28",
+            "h5-l80-s29",
+            "h5-l80-s30",
+            "h5-l80-s31",
+            "h5-l80-s33",
+            "h5-l80-s34",
+            "h5-l80-s35",
+            "h5-l80-s36",
+            "h5-l80-s37",
+            "h5-l80-s38",
+            "h5-l80-s39",
+            "h5-l80-s40",
+            "h5-l80-s41",
+            "h5-l80-s42"
+          ],
+          "practice": [
+            "h5-l80-s06",
+            "h5-l80-s07",
+            "h5-l80-s12",
+            "h5-l80-s13",
+            "h5-l80-s19",
+            "h5-l80-s20",
+            "h5-l80-s26",
+            "h5-l80-s27",
+            "h5-l80-s32",
+            "h5-l80-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l80-v01",
+            "h5-l80-v02",
+            "h5-l80-v03",
+            "h5-l80-v04",
+            "h5-l80-v05",
+            "h5-l80-v06",
+            "h5-l80-v07",
+            "h5-l80-v11",
+            "h5-l80-v12",
+            "h5-l80-v13",
+            "h5-l80-v14",
+            "h5-l80-v10",
+            "h5-l80-v15",
+            "h5-l80-v16",
+            "h5-l80-v17",
+            "h5-l80-v08",
+            "h5-l80-v09"
+          ],
+          "write": [
+            "胡同|hu2 tong4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l80-s15",
+              "gap": 5,
+              "wrong": [
+                "步行|bu4 xing2",
+                "胡同|hu2 tong4"
+              ]
+            },
+            {
+              "s": "h5-l80-s23",
+              "gap": 9,
+              "wrong": [
+                "朝|chao2",
+                "沿|yan2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "胡同|hu2 tong4",
+                "步行|bu4 xing2",
+                "路线|lu4 xian4"
+              ],
+              "sentences": [
+                "h5-l80-s01",
+                "h5-l80-s02",
+                "h5-l80-s03",
+                "h5-l80-s04",
+                "h5-l80-s05"
+              ],
+              "practice": [
+                "h5-l80-s06",
+                "h5-l80-s07"
+              ],
+              "variants": [
+                "h5-l80-v01",
+                "h5-l80-v02"
+              ]
+            },
+            {
+              "words": [
+                "朝|chao2",
+                "沿|yan2"
+              ],
+              "grammar": [
+                "h5-g482"
+              ],
+              "sentences": [
+                "h5-l80-s08",
+                "h5-l80-s09",
+                "h5-l80-s10",
+                "h5-l80-s11"
+              ],
+              "practice": [
+                "h5-l80-s12",
+                "h5-l80-s13"
+              ],
+              "variants": [
+                "h5-l80-v03",
+                "h5-l80-v04"
+              ]
+            },
+            {
+              "words": [
+                "四周|si4 zhou1",
+                "四处|si4 chu4",
+                "迷路|mi2 lu4"
+              ],
+              "sentences": [
+                "h5-l80-s14",
+                "h5-l80-s15",
+                "h5-l80-s16",
+                "h5-l80-s17",
+                "h5-l80-s18"
+              ],
+              "practice": [
+                "h5-l80-s19",
+                "h5-l80-s20"
+              ],
+              "variants": [
+                "h5-l80-v05",
+                "h5-l80-v06",
+                "h5-l80-v07"
+              ]
+            },
+            {
+              "words": [
+                "顺|shun4",
+                "直|zhi2",
+                "绕|rao4",
+                "行走|xing2 zou3"
+              ],
+              "sentences": [
+                "h5-l80-s21",
+                "h5-l80-s22",
+                "h5-l80-s23",
+                "h5-l80-s24",
+                "h5-l80-s25",
+                "h5-l80-s28",
+                "h5-l80-s29"
+              ],
+              "practice": [
+                "h5-l80-s26",
+                "h5-l80-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l80-s30",
+                "h5-l80-s31",
+                "h5-l80-s33",
+                "h5-l80-s34",
+                "h5-l80-s35",
+                "h5-l80-s36",
+                "h5-l80-s37"
+              ],
+              "practice": [
+                "h5-l80-s32"
+              ],
+              "variants": [
+                "h5-l80-v11",
+                "h5-l80-v12",
+                "h5-l80-v13",
+                "h5-l80-v14",
+                "h5-l80-v10"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l80-s38",
+                "h5-l80-s39",
+                "h5-l80-s40",
+                "h5-l80-s41",
+                "h5-l80-s42"
+              ],
+              "practice": [
+                "h5-l80-s43"
+              ],
+              "variants": [
+                "h5-l80-v15",
+                "h5-l80-v16",
+                "h5-l80-v17",
+                "h5-l80-v08",
+                "h5-l80-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st17",
+          "title": "Immer geradeaus",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l81",
+          "title": "Auf dem Nachtmarkt",
+          "goal": "Du kannst über Essen auf einem Nachtmarkt sprechen und sagen, wie etwas schmeckt und was man gern isst.",
+          "scene": "Abends probieren die Schwestern alles, was der Nachtmarkt hat.",
+          "kind": "neu",
+          "words": [
+            "夜市|ye4 shi4",
+            "烧烤|shao1 kao3",
+            "海鲜|hai3 xian1",
+            "火锅|huo3 guo1",
+            "西餐|xi1 can1",
+            "饼|bing3",
+            "豆浆|dou4 jiang1",
+            "雪糕|xue3 gao1",
+            "叉子|cha1 zi5",
+            "酸甜苦辣|suan1 tian2 ku3 la4"
+          ],
+          "grammar": [
+            "h5-g483"
+          ],
+          "sentences": [
+            "h5-l81-s01",
+            "h5-l81-s02",
+            "h5-l81-s03",
+            "h5-l81-s04",
+            "h5-l81-s05",
+            "h5-l81-s08",
+            "h5-l81-s09",
+            "h5-l81-s10",
+            "h5-l81-s11",
+            "h5-l81-s12",
+            "h5-l81-s16",
+            "h5-l81-s17",
+            "h5-l81-s18",
+            "h5-l81-s19",
+            "h5-l81-s20",
+            "h5-l81-s23",
+            "h5-l81-s24",
+            "h5-l81-s25",
+            "h5-l81-s26",
+            "h5-l81-s27",
+            "h5-l81-s30",
+            "h5-l81-s31",
+            "h5-l81-s32",
+            "h5-l81-s33",
+            "h5-l81-s35",
+            "h5-l81-s36",
+            "h5-l81-s37",
+            "h5-l81-s38",
+            "h5-l81-s39",
+            "h5-l81-s40",
+            "h5-l81-s41",
+            "h5-l81-s42",
+            "h5-l81-s43",
+            "h5-l81-s44"
+          ],
+          "practice": [
+            "h5-l81-s06",
+            "h5-l81-s07",
+            "h5-l81-s13",
+            "h5-l81-s14",
+            "h5-l81-s15",
+            "h5-l81-s21",
+            "h5-l81-s22",
+            "h5-l81-s28",
+            "h5-l81-s29",
+            "h5-l81-s34",
+            "h5-l81-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l81-v01",
+            "h5-l81-v02",
+            "h5-l81-v03",
+            "h5-l81-v04",
+            "h5-l81-v05",
+            "h5-l81-v06",
+            "h5-l81-v07",
+            "h5-l81-v08",
+            "h5-l81-v09",
+            "h5-l81-v10",
+            "h5-l81-v11",
+            "h5-l81-v12",
+            "h5-l81-v13",
+            "h5-l81-v14",
+            "h5-l81-v15",
+            "h5-l81-v16"
+          ],
+          "write": [
+            "叉子|cha1 zi5"
+          ],
+          "drills": [
+            {
+              "s": "h5-l81-s16",
+              "gap": 6,
+              "wrong": [
+                "海鲜|hai3 xian1",
+                "火锅|huo3 guo1"
+              ]
+            },
+            {
+              "s": "h5-l81-s24",
+              "gap": 11,
+              "wrong": [
+                "豆浆|dou4 jiang1",
+                "饼|bing3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "夜市|ye4 shi4",
+                "烧烤|shao1 kao3"
+              ],
+              "sentences": [
+                "h5-l81-s01",
+                "h5-l81-s02",
+                "h5-l81-s03",
+                "h5-l81-s04",
+                "h5-l81-s05"
+              ],
+              "practice": [
+                "h5-l81-s06",
+                "h5-l81-s07"
+              ],
+              "variants": [
+                "h5-l81-v01",
+                "h5-l81-v02",
+                "h5-l81-v03"
+              ]
+            },
+            {
+              "words": [
+                "海鲜|hai3 xian1",
+                "火锅|huo3 guo1",
+                "西餐|xi1 can1"
+              ],
+              "sentences": [
+                "h5-l81-s08",
+                "h5-l81-s09",
+                "h5-l81-s10",
+                "h5-l81-s11",
+                "h5-l81-s12"
+              ],
+              "practice": [
+                "h5-l81-s13",
+                "h5-l81-s14",
+                "h5-l81-s15"
+              ],
+              "variants": [
+                "h5-l81-v04",
+                "h5-l81-v05"
+              ]
+            },
+            {
+              "words": [
+                "饼|bing3",
+                "豆浆|dou4 jiang1"
+              ],
+              "sentences": [
+                "h5-l81-s16",
+                "h5-l81-s17",
+                "h5-l81-s18",
+                "h5-l81-s19",
+                "h5-l81-s20"
+              ],
+              "practice": [
+                "h5-l81-s21",
+                "h5-l81-s22"
+              ],
+              "variants": [
+                "h5-l81-v06",
+                "h5-l81-v07",
+                "h5-l81-v08"
+              ]
+            },
+            {
+              "words": [
+                "雪糕|xue3 gao1",
+                "叉子|cha1 zi5"
+              ],
+              "sentences": [
+                "h5-l81-s23",
+                "h5-l81-s24",
+                "h5-l81-s25",
+                "h5-l81-s26",
+                "h5-l81-s27"
+              ],
+              "practice": [
+                "h5-l81-s28",
+                "h5-l81-s29"
+              ],
+              "variants": [
+                "h5-l81-v09",
+                "h5-l81-v10"
+              ]
+            },
+            {
+              "words": [
+                "酸甜苦辣|suan1 tian2 ku3 la4"
+              ],
+              "grammar": [
+                "h5-g483"
+              ],
+              "sentences": [
+                "h5-l81-s30",
+                "h5-l81-s31",
+                "h5-l81-s32",
+                "h5-l81-s33",
+                "h5-l81-s35",
+                "h5-l81-s36",
+                "h5-l81-s37"
+              ],
+              "practice": [
+                "h5-l81-s34"
+              ],
+              "variants": [
+                "h5-l81-v11",
+                "h5-l81-v12",
+                "h5-l81-v13"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l81-s38",
+                "h5-l81-s39",
+                "h5-l81-s40",
+                "h5-l81-s41",
+                "h5-l81-s42",
+                "h5-l81-s43",
+                "h5-l81-s44"
+              ],
+              "practice": [
+                "h5-l81-s45"
+              ],
+              "variants": [
+                "h5-l81-v14",
+                "h5-l81-v15",
+                "h5-l81-v16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr17",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Am Bahnsteig“, „Die Unterkunft“, „Verlaufen im Hutong“ und „Auf dem Nachtmarkt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l82",
+          "title": "Peking und Hamburg",
+          "goal": "Du kannst zwei Städte vergleichen, Ähnliches und Unterschiede benennen und über Gebrauchtes und Freizeit sprechen.",
+          "scene": "Auf einem Flohmarkt vergleicht die Schwester Peking mit Hamburg.",
+          "kind": "neu",
+          "words": [
+            "二手|er4 shou3",
+            "物品|wu4 pin3",
+            "对比|dui4 bi3",
+            "差别|cha1 bie2",
+            "相似|xiang1 si4",
+            "类似|lei4 si4",
+            "本地|ben3 di4",
+            "当地|dang1 di4",
+            "中外|zhong1 wai4",
+            "休闲|xiu1 xian2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l82-s01",
+            "h5-l82-s02",
+            "h5-l82-s03",
+            "h5-l82-s04",
+            "h5-l82-s05",
+            "h5-l82-s09",
+            "h5-l82-s10",
+            "h5-l82-s11",
+            "h5-l82-s12",
+            "h5-l82-s13",
+            "h5-l82-s16",
+            "h5-l82-s17",
+            "h5-l82-s18",
+            "h5-l82-s19",
+            "h5-l82-s20",
+            "h5-l82-s23",
+            "h5-l82-s24",
+            "h5-l82-s25",
+            "h5-l82-s26",
+            "h5-l82-s27",
+            "h5-l82-s29",
+            "h5-l82-s30",
+            "h5-l82-s31",
+            "h5-l82-s32",
+            "h5-l82-s34",
+            "h5-l82-s35",
+            "h5-l82-s36",
+            "h5-l82-s37",
+            "h5-l82-s38",
+            "h5-l82-s39",
+            "h5-l82-s40",
+            "h5-l82-s41",
+            "h5-l82-s42",
+            "h5-l82-s43"
+          ],
+          "practice": [
+            "h5-l82-s06",
+            "h5-l82-s07",
+            "h5-l82-s08",
+            "h5-l82-s14",
+            "h5-l82-s15",
+            "h5-l82-s21",
+            "h5-l82-s22",
+            "h5-l82-s28",
+            "h5-l82-s33",
+            "h5-l82-s44",
+            "h5-l82-s45",
+            "h5-l82-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l82-v01",
+            "h5-l82-v02",
+            "h5-l82-v03",
+            "h5-l82-v04",
+            "h5-l82-v05",
+            "h5-l82-v06",
+            "h5-l82-v07",
+            "h5-l82-v08",
+            "h5-l82-v12",
+            "h5-l82-v13",
+            "h5-l82-v14",
+            "h5-l82-v15",
+            "h5-l82-v16",
+            "h5-l82-v17",
+            "h5-l82-v18",
+            "h5-l82-v09",
+            "h5-l82-v10",
+            "h5-l82-v11"
+          ],
+          "write": [
+            "相似|xiang1 si4",
+            "类似|lei4 si4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l82-s10",
+              "gap": 6,
+              "wrong": [
+                "二手|er4 shou3",
+                "物品|wu4 pin3"
+              ]
+            },
+            {
+              "s": "h5-l82-s17",
+              "gap": 9,
+              "wrong": [
+                "对比|dui4 bi3",
+                "差别|cha1 bie2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "二手|er4 shou3",
+                "物品|wu4 pin3"
+              ],
+              "sentences": [
+                "h5-l82-s01",
+                "h5-l82-s02",
+                "h5-l82-s03",
+                "h5-l82-s04",
+                "h5-l82-s05"
+              ],
+              "practice": [
+                "h5-l82-s06",
+                "h5-l82-s07",
+                "h5-l82-s08"
+              ],
+              "variants": [
+                "h5-l82-v01",
+                "h5-l82-v02",
+                "h5-l82-v03"
+              ]
+            },
+            {
+              "words": [
+                "对比|dui4 bi3",
+                "差别|cha1 bie2"
+              ],
+              "sentences": [
+                "h5-l82-s09",
+                "h5-l82-s10",
+                "h5-l82-s11",
+                "h5-l82-s12",
+                "h5-l82-s13"
+              ],
+              "practice": [
+                "h5-l82-s14",
+                "h5-l82-s15"
+              ],
+              "variants": [
+                "h5-l82-v04",
+                "h5-l82-v05"
+              ]
+            },
+            {
+              "words": [
+                "相似|xiang1 si4",
+                "类似|lei4 si4"
+              ],
+              "sentences": [
+                "h5-l82-s16",
+                "h5-l82-s17",
+                "h5-l82-s18",
+                "h5-l82-s19",
+                "h5-l82-s20"
+              ],
+              "practice": [
+                "h5-l82-s21",
+                "h5-l82-s22"
+              ],
+              "variants": [
+                "h5-l82-v06",
+                "h5-l82-v07",
+                "h5-l82-v08"
+              ]
+            },
+            {
+              "words": [
+                "本地|ben3 di4",
+                "当地|dang1 di4",
+                "中外|zhong1 wai4",
+                "休闲|xiu1 xian2"
+              ],
+              "sentences": [
+                "h5-l82-s23",
+                "h5-l82-s24",
+                "h5-l82-s25",
+                "h5-l82-s26",
+                "h5-l82-s27",
+                "h5-l82-s29",
+                "h5-l82-s30",
+                "h5-l82-s31"
+              ],
+              "practice": [
+                "h5-l82-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l82-s32",
+                "h5-l82-s34",
+                "h5-l82-s35",
+                "h5-l82-s36",
+                "h5-l82-s37",
+                "h5-l82-s38",
+                "h5-l82-s39"
+              ],
+              "practice": [
+                "h5-l82-s33"
+              ],
+              "variants": [
+                "h5-l82-v12",
+                "h5-l82-v13",
+                "h5-l82-v14",
+                "h5-l82-v15",
+                "h5-l82-v16"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l82-s40",
+                "h5-l82-s41",
+                "h5-l82-s42",
+                "h5-l82-s43"
+              ],
+              "practice": [
+                "h5-l82-s44",
+                "h5-l82-s45",
+                "h5-l82-s46"
+              ],
+              "variants": [
+                "h5-l82-v17",
+                "h5-l82-v18",
+                "h5-l82-v09",
+                "h5-l82-v10",
+                "h5-l82-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc17",
+          "title": "Mit fremden Augen",
+          "goal": "Du hörst, was Lenas Schwester in Peking fremd und vertraut ist, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t17",
+          "title": "Test: Besuch aus Hamburg",
+          "goal": "Du zeigst, dass du über Reise, Unterkunft, Wege, Essen und zwei Städte sprechen und 她高我一头, 说走就走 sowie 朝 und 沿着 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l78-s01",
+            "h5-l78-s09",
+            "h5-l78-s12",
+            "h5-l78-s16",
+            "h5-l78-s21",
+            "h5-l78-s27",
+            "h5-l78-s31",
+            "h5-l79-s01",
+            "h5-l79-s03",
+            "h5-l79-s10",
+            "h5-l79-s12",
+            "h5-l79-s17",
+            "h5-l79-s24",
+            "h5-l79-s30",
+            "h5-l80-s03",
+            "h5-l80-s09",
+            "h5-l80-s15",
+            "h5-l80-s16",
+            "h5-l80-s22",
+            "h5-l80-s25",
+            "h5-l80-s29",
+            "h5-l81-s03",
+            "h5-l81-s08",
+            "h5-l81-s10",
+            "h5-l81-s17",
+            "h5-l81-s20",
+            "h5-l81-s25",
+            "h5-l81-s31",
+            "h5-l82-s01",
+            "h5-l82-s10",
+            "h5-l82-s12",
+            "h5-l82-s17",
+            "h5-l82-s19",
+            "h5-l82-s24",
+            "h5-l82-s29"
+          ],
+          "write": [
+            "退还|tui4 huan2",
+            "胡同|hu2 tong4",
+            "叉子|cha1 zi5",
+            "相似|xiang1 si4",
+            "类似|lei4 si4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l78-s01",
+                "h5-l78-s09",
+                "h5-l78-s12",
+                "h5-l78-s16",
+                "h5-l78-s21",
+                "h5-l78-s27",
+                "h5-l78-s31"
+              ]
+            },
+            {
+              "review": [
+                "h5-l79-s01",
+                "h5-l79-s03",
+                "h5-l79-s10",
+                "h5-l79-s12",
+                "h5-l79-s17",
+                "h5-l79-s24",
+                "h5-l79-s30"
+              ]
+            },
+            {
+              "review": [
+                "h5-l80-s03",
+                "h5-l80-s09",
+                "h5-l80-s15",
+                "h5-l80-s16",
+                "h5-l80-s22",
+                "h5-l80-s25",
+                "h5-l80-s29"
+              ]
+            },
+            {
+              "review": [
+                "h5-l81-s03",
+                "h5-l81-s08",
+                "h5-l81-s10",
+                "h5-l81-s17",
+                "h5-l81-s20",
+                "h5-l81-s25",
+                "h5-l81-s31"
+              ]
+            },
+            {
+              "review": [
+                "h5-l82-s01",
+                "h5-l82-s10",
+                "h5-l82-s12",
+                "h5-l82-s17",
+                "h5-l82-s19",
+                "h5-l82-s24",
+                "h5-l82-s29"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-l80-zeichen",
+          "after": "h5-st17"
+        },
+        {
+          "id": "h5-u17-zeichen",
+          "after": "h5-pc17"
+        }
+      ]
     }
   ]
 }

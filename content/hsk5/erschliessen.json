@@ -676,6 +676,55 @@
         "日子|ri4 zi5",
         "生日|sheng1 ri4"
       ]
+    },
+    "夜市|ye4 shi4": {
+      "wrong": [
+        "夜晚|ye4 wan3",
+        "市场|shi4 chang3",
+        "城市|cheng2 shi4"
+      ]
+    },
+    "海外|hai3 wai4": {
+      "wrong": [
+        "海洋|hai3 yang2",
+        "外边|wai4 bian5",
+        "外面|wai4 mian4"
+      ]
+    },
+    "二手|er4 shou3": {
+      "wrong": [
+        "手机|shou3 ji1",
+        "手表|shou3 biao3",
+        "二|er4"
+      ]
+    },
+    "步行|bu4 xing2": {
+      "wrong": [
+        "跑步|pao3 bu4",
+        "进行|jin4 xing2",
+        "自行车|zi4 xing2 che1"
+      ]
+    },
+    "海鲜|hai3 xian1": {
+      "wrong": [
+        "海洋|hai3 yang2",
+        "新鲜|xin1 xian1",
+        "鲜花|xian1 hua1"
+      ]
+    },
+    "西餐|xi1 can1": {
+      "wrong": [
+        "西方|xi1 fang1",
+        "餐厅|can1 ting1",
+        "西瓜|xi1 gua1"
+      ]
+    },
+    "中外|zhong1 wai4": {
+      "wrong": [
+        "中间|zhong1 jian1",
+        "外边|wai4 bian5",
+        "外国|wai4 guo2"
+      ]
     }
   }
 }

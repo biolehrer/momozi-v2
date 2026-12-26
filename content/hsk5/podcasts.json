@@ -14642,6 +14642,942 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc17",
+      "title": "Mit fremden Augen",
+      "scene": "Lenas Schwester ist zu Gast im Podcast und vergleicht Peking mit Hamburg.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "meimei": {
+          "name": "妹妹",
+          "de": "Lenas Schwester",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc17-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎来到我们的播客！今天我们请来了一位从汉堡来的客人。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "来|lai2",
+            "到|dao4",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "从|cong2",
+            "汉堡|han4 bao3",
+            "来|lai2",
+            "的|de5",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/lai2/dao4/wo3 men5/de5/bo1 ke4 ! jin1 tian1/wo3 men5/qing3/lai2/le5/yi2/wei4/cong2/han4 bao3/lai2/de5/ke4 ren2 .",
+          "de": "Hallo zusammen, willkommen in unserem Podcast! Heute haben wir einen Gast aus Hamburg.",
+          "lit": "Hallo alle, willkommen bei unserem Podcast! Heute haben wir eine Besucherin eingeladen, die aus Hamburg kommt."
+        },
+        {
+          "id": "h5-pc17-02",
+          "who": "haoran",
+          "zh": "她是丽娜的妹妹，每个星期都听我们的播客。",
+          "words": [
+            "她|ta1",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "妹妹|mei4 mei5",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "听|ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "ta1/shi4/li4 na4/de5/mei4 mei5 , mei3/ge5/xing1 qi1/dou1/ting1/wo3 men5/de5/bo1 ke4 .",
+          "de": "Sie ist Lenas Schwester und hört jede Woche unseren Podcast.",
+          "lit": "Sie ist Lenas jüngere Schwester, jede Woche hört sie unseren Podcast."
+        },
+        {
+          "id": "h5-pc17-03",
+          "who": "meimei",
+          "zh": "大家好！我听你们的播客已经一年多了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "听|ting1",
+            "你们|ni3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "已经|yi3 jing1",
+            "一|yi1",
+            "年|nian2",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/ting1/ni3 men5/de5/bo1 ke4/yi3 jing1/yi4/nian2/duo1/le5 .",
+          "de": "Hallo zusammen! Ich höre euren Podcast schon über ein Jahr.",
+          "lit": "Hallo alle! Ich höre euren Podcast schon mehr als ein Jahr."
+        },
+        {
+          "id": "h5-pc17-04",
+          "who": "meimei",
+          "zh": "浩然，今天你说得慢一点儿，好吗？在汉堡的时候，我常常听不懂你。",
+          "words": [
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "你|ni3",
+            "说|shuo1",
+            "得|de5",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "好|hao3",
+            "吗|ma5",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "常常|chang2 chang2",
+            "听|ting1",
+            "不|bu4",
+            "懂|dong3",
+            "你|ni3"
+          ],
+          "spoken": "hao4 ran2 , jin1 tian1/ni3/shuo1/de5/man4/yi4 dian3 r5 , hao3/ma5 ? zai4/han4 bao3/de5/shi2 hou5 , wo3/chang2 chang2/ting1/bu4/dong2/ni3 .",
+          "de": "Haoran, sprich heute bitte etwas langsamer, ja? In Hamburg verstehe ich dich oft nicht.",
+          "lit": "Haoran, sprich heute etwas langsamer, gut? Wenn ich in Hamburg bin, verstehe ich dich oft nicht."
+        },
+        {
+          "id": "h5-pc17-05",
+          "who": "haoran",
+          "zh": "好，我今天说得特别慢。欣怡，你来问吧。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "今天|jin1 tian1",
+            "说|shuo1",
+            "得|de5",
+            "特别|te4 bie2",
+            "慢|man4",
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "来|lai2",
+            "问|wen4",
+            "吧|ba5"
+          ],
+          "spoken": "hao3 , wo3/jin1 tian1/shuo1/de5/te4 bie2/man4 . xin1 yi2 , ni3/lai2/wen4/ba5 .",
+          "de": "Gut, heute spreche ich ganz langsam. Xinyi, frag du.",
+          "lit": "Gut, heute spreche ich besonders langsam. Xinyi, stell du die Fragen."
+        },
+        {
+          "id": "h5-pc17-06",
+          "who": "xinyi",
+          "zh": "你来北京一个星期了。你觉得北京和汉堡的差别大吗？",
+          "words": [
+            "你|ni3",
+            "来|lai2",
+            "北京|bei3 jing1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "了|le5",
+            "你|ni3",
+            "觉得|jue2 de5",
+            "北京|bei3 jing1",
+            "和|he2",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "差别|cha1 bie2",
+            "大|da4",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/lai2/bei3 jing1/yi2/ge5/xing1 qi1/le5 . ni3/jue2 de5/bei3 jing1/he2/han4 bao3/de5/cha1 bie2/da4/ma5 ?",
+          "de": "Du bist seit einer Woche in Peking. Findest du, Peking und Hamburg unterscheiden sich sehr?",
+          "lit": "Du bist seit einer Woche in Peking. Findest du den Unterschied zwischen Peking und Hamburg groß?"
+        },
+        {
+          "id": "h5-pc17-07",
+          "who": "meimei",
+          "zh": "差别很大。北京比汉堡大多了，人也多多了。",
+          "words": [
+            "差别|cha1 bie2",
+            "很|hen3",
+            "大|da4",
+            "北京|bei3 jing1",
+            "比|bi3",
+            "汉堡|han4 bao3",
+            "大|da4",
+            "多|duo1",
+            "了|le5",
+            "人|ren2",
+            "也|ye3",
+            "多|duo1",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "cha1 bie2/hen3/da4 . bei3 jing1/bi3/han4 bao3/da4/duo1/le5 , ren2/ye3/duo1/duo1/le5 .",
+          "de": "Sehr. Peking ist viel größer als Hamburg, und es gibt viel mehr Menschen.",
+          "lit": "Der Unterschied ist groß. Peking ist viel größer als Hamburg, Menschen gibt es auch viel mehr."
+        },
+        {
+          "id": "h5-pc17-08",
+          "who": "meimei",
+          "zh": "可是我发现，两个城市也有很多相似的地方。比如二手市场，周末去的人都特别多。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "发现|fa1 xian4",
+            "两|liang3",
+            "个|ge4",
+            "城市|cheng2 shi4",
+            "也|ye3",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "相似|xiang1 si4",
+            "的|de5",
+            "地方|di4 fang5",
+            "比如|bi3 ru2",
+            "二手|er4 shou3",
+            "市场|shi4 chang3",
+            "周末|zhou1 mo4",
+            "去|qu4",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "特别|te4 bie2",
+            "多|duo1"
+          ],
+          "spoken": "ke3 shi4/wo3/fa1 xian4 , liang3/ge5/cheng2 shi4/ye2/you2/hen3/duo1/xiang1 si4/de5/di4 fang5 . bi3 ru2/er4 shou3/shi4 chang3 , zhou1 mo4/qu4/de5/ren2/dou1/te4 bie2/duo1 .",
+          "de": "Aber ich habe gemerkt, dass sich die beiden Städte auch in vielem ähneln. Auf die Flohmärkte zum Beispiel gehen am Wochenende überall sehr viele.",
+          "lit": "Aber ich habe entdeckt, dass die zwei Städte auch viele ähnliche Seiten haben. Zum Beispiel Flohmärkte, am Wochenende gehen sehr viele Leute hin."
+        },
+        {
+          "id": "h5-pc17-09",
+          "who": "haoran",
+          "zh": "那最大的差别是什么？",
+          "words": [
+            "那|na4",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "差别|cha1 bie2",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/zui4/da4/de5/cha1 bie2/shi4/shen2 me5 ?",
+          "de": "Und was ist der größte Unterschied?",
+          "lit": "Was ist dann der größte Unterschied?"
+        },
+        {
+          "id": "h5-pc17-10",
+          "who": "meimei",
+          "zh": "我觉得是喝水。北京人夏天也喝热水，我第一次看见的时候，以为他们病了。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "是|shi4",
+            "喝|he1",
+            "水|shui3",
+            "北京|bei3 jing1",
+            "人|ren2",
+            "夏天|xia4 tian1",
+            "也|ye3",
+            "喝|he1",
+            "热|re4",
+            "水|shui3",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "看见|kan4 jian4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "以为|yi3 wei2",
+            "他们|ta1 men5",
+            "病|bing4",
+            "了|le5"
+          ],
+          "spoken": "wo3/jue2 de5/shi4/he1/shui3 . bei3 jing1/ren2/xia4 tian1/ye3/he1/re4/shui3 , wo3/di4/yi1/ci4/kan4 jian4/de5/shi2 hou5 , yi3 wei2/ta1 men5/bing4/le5 .",
+          "de": "Ich finde, das Trinken. Die Leute in Peking trinken auch im Sommer heißes Wasser. Als ich das zum ersten Mal sah, dachte ich, sie sind krank.",
+          "lit": "Ich finde, es ist das Wassertrinken. Pekinger trinken auch im Sommer heißes Wasser, als ich es zum ersten Mal sah, dachte ich, sie sind krank."
+        },
+        {
+          "id": "h5-pc17-11",
+          "who": "xinyi",
+          "zh": "很多中国人觉得，喝热水对身体好。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "觉得|jue2 de5",
+            "喝|he1",
+            "热|re4",
+            "水|shui3",
+            "对|dui4",
+            "身体|shen1 ti3",
+            "好|hao3"
+          ],
+          "spoken": "hen3/duo1/zhong1 guo2/ren2/jue2 de5 , he1/re4/shui3/dui4/shen1 ti2/hao3 .",
+          "de": "Viele Chinesen finden, heißes Wasser tut dem Körper gut.",
+          "lit": "Viele Chinesen finden, heißes Wasser zu trinken ist gut für den Körper."
+        },
+        {
+          "id": "h5-pc17-12",
+          "who": "meimei",
+          "zh": "可是七月这么热，还喝热水，我真受不了。",
+          "words": [
+            "可是|ke3 shi4",
+            "七|qi1",
+            "月|yue4",
+            "这么|zhe4 me5",
+            "热|re4",
+            "还|hai2",
+            "喝|he1",
+            "热|re4",
+            "水|shui3",
+            "我|wo3",
+            "真|zhen1",
+            "受不了|shou4 bu5 liao3"
+          ],
+          "spoken": "ke3 shi4/qi1/yue4/zhe4 me5/re4 , hai2/he1/re4/shui3 , wo3/zhen1/shou4 bu5 liao3 .",
+          "de": "Aber bei der Hitze im Juli noch heißes Wasser trinken, das halte ich nicht aus.",
+          "lit": "Aber im Juli ist es so heiß, und dann noch heißes Wasser trinken, das ertrage ich wirklich nicht."
+        },
+        {
+          "id": "h5-pc17-13",
+          "who": "xinyi",
+          "zh": "我在汉堡的时候，也有类似的感觉。冬天那么冷，大家还在外面吃冰激凌。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "有|you3",
+            "类似|lei4 si4",
+            "的|de5",
+            "感觉|gan3 jue2",
+            "冬天|dong1 tian1",
+            "那么|na4 me5",
+            "冷|leng3",
+            "大家|da4 jia1",
+            "还|hai2",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "吃|chi1",
+            "冰激凌|bing1 ji1 ling2"
+          ],
+          "spoken": "wo3/zai4/han4 bao3/de5/shi2 hou5 , ye2/you3/lei4 si4/de5/gan3 jue2 . dong1 tian1/na4 me5/leng3 , da4 jia1/hai2/zai4/wai4 mian5/chi1/bing1 ji1 ling2 .",
+          "de": "Als ich in Hamburg war, ging es mir ähnlich. Im Winter ist es so kalt, und alle essen draußen Eis.",
+          "lit": "Als ich in Hamburg war, hatte ich auch ein ähnliches Gefühl. Im Winter ist es so kalt, alle essen noch draußen Eiscreme."
+        },
+        {
+          "id": "h5-pc17-14",
+          "who": "meimei",
+          "zh": "对，我冬天也常常吃。我们觉得这很正常。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "冬天|dong1 tian1",
+            "也|ye3",
+            "常常|chang2 chang2",
+            "吃|chi1",
+            "我们|wo3 men5",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "很|hen3",
+            "正常|zheng4 chang2"
+          ],
+          "spoken": "dui4 , wo3/dong1 tian1/ye3/chang2 chang2/chi1 . wo3 men5/jue2 de5/zhe4/hen3/zheng4 chang2 .",
+          "de": "Stimmt, ich esse auch im Winter oft Eis. Für uns ist das ganz normal.",
+          "lit": "Richtig, im Winter esse ich auch oft. Wir finden das sehr normal."
+        },
+        {
+          "id": "h5-pc17-15",
+          "who": "haoran",
+          "zh": "冬天吃冰激凌？我看你们才是病了！",
+          "words": [
+            "冬天|dong1 tian1",
+            "吃|chi1",
+            "冰激凌|bing1 ji1 ling2",
+            "我|wo3",
+            "看|kan4",
+            "你们|ni3 men5",
+            "才|cai2",
+            "是|shi4",
+            "病|bing4",
+            "了|le5"
+          ],
+          "spoken": "dong1 tian1/chi1/bing1 ji1 ling2 ? wo3/kan4/ni3 men5/cai2/shi4/bing4/le5 !",
+          "de": "Im Winter Eis essen? Ich glaube, ihr seid die Kranken!",
+          "lit": "Im Winter Eiscreme essen? Wie ich es sehe, seid ihr erst krank!"
+        },
+        {
+          "id": "h5-pc17-16",
+          "who": "xinyi",
+          "zh": "所以说，用别人的眼睛看自己的城市，真有意思。",
+          "words": [
+            "所以|suo3 yi3",
+            "说|shuo1",
+            "用|yong4",
+            "别人|bie2 ren2",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "看|kan4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "城市|cheng2 shi4",
+            "真|zhen1",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "suo2 yi3/shuo1 , yong4/bie2 ren2/de5/yan3 jing5/kan4/zi4 ji3/de5/cheng2 shi4 , zhen1/you3 yi4 si5 .",
+          "de": "Darum ist es so spannend, die eigene Stadt mit den Augen anderer zu sehen.",
+          "lit": "Deshalb sage ich: Mit den Augen anderer die eigene Stadt anzuschauen, ist wirklich interessant."
+        },
+        {
+          "id": "h5-pc17-17",
+          "who": "haoran",
+          "zh": "那你在北京还发现了什么？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "还|hai2",
+            "发现|fa1 xian4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/ni3/zai4/bei3 jing1/hai2/fa1 xian4/le5/shen2 me5 ?",
+          "de": "Und was hast du in Peking noch entdeckt?",
+          "lit": "Was hast du dann in Peking noch entdeckt?"
+        },
+        {
+          "id": "h5-pc17-18",
+          "who": "meimei",
+          "zh": "夜市！我在汉堡从来没有吃过那么多好吃的东西。",
+          "words": [
+            "夜市|ye4 shi4",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "从来|cong2 lai2",
+            "没有|mei2 you3",
+            "吃|chi1",
+            "过|guo5",
+            "那么|na4 me5",
+            "多|duo1",
+            "好吃|hao3 chi1",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "ye4 shi4 ! wo3/zai4/han4 bao3/cong2 lai2/mei2 you3/chi1/guo5/na4 me5/duo1/hao3 chi1/de5/dong1 xi5 .",
+          "de": "Den Nachtmarkt! In Hamburg habe ich noch nie so viel Leckeres gegessen.",
+          "lit": "Den Nachtmarkt! In Hamburg habe ich noch nie so viele leckere Sachen gegessen."
+        },
+        {
+          "id": "h5-pc17-19",
+          "who": "meimei",
+          "zh": "还有，本地人都特别热情。我在胡同里迷路了，一位老人送我走到了大街上。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "本地|ben3 di4",
+            "人|ren2",
+            "都|dou1",
+            "特别|te4 bie2",
+            "热情|re4 qing2",
+            "我|wo3",
+            "在|zai4",
+            "胡同|hu2 tong4",
+            "里|li3",
+            "迷路|mi2 lu4",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "老人|lao3 ren2",
+            "送|song4",
+            "我|wo3",
+            "走|zou3",
+            "到|dao4",
+            "了|le5",
+            "大|da4",
+            "街|jie1",
+            "上|shang4"
+          ],
+          "spoken": "hai2/you3 , ben3 di4/ren2/dou1/te4 bie2/re4 qing2 . wo3/zai4/hu2 tong4/li3/mi2 lu4/le5 , yi2/wei4/lao3 ren2/song4/wo2/zou3/dao4/le5/da4/jie1/shang5 .",
+          "de": "Und die Leute hier sind sehr herzlich. Als ich mich im Hutong verlaufen hatte, hat mich ein alter Mann bis zur großen Straße gebracht.",
+          "lit": "Außerdem sind die Einheimischen alle besonders herzlich. Ich habe mich in den Gassen verlaufen, ein alter Mann hat mich bis auf die große Straße begleitet."
+        },
+        {
+          "id": "h5-pc17-20",
+          "who": "haoran",
+          "zh": "那位老人就是我爸爸！他平时不爱说话，可是那天回家以后，一直在说你。",
+          "words": [
+            "那|na4",
+            "位|wei4",
+            "老人|lao3 ren2",
+            "就是|jiu4 shi4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "他|ta1",
+            "平时|ping2 shi2",
+            "不|bu4",
+            "爱|ai4",
+            "说话|shuo1 hua4",
+            "可是|ke3 shi4",
+            "那|na4",
+            "天|tian1",
+            "回|hui2",
+            "家|jia1",
+            "以后|yi3 hou4",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "说|shuo1",
+            "你|ni3"
+          ],
+          "spoken": "na4/wei4/lao3 ren2/jiu4 shi4/wo3/ba4 ba5 ! ta1/ping2 shi2/bu2/ai4/shuo1 hua4 , ke3 shi4/na4/tian1/hui2/jia1/yi3 hou4 , yi4 zhi2/zai4/shuo1/ni3 .",
+          "de": "Der alte Mann war mein Vater! Sonst redet er kaum, aber an dem Tag hat er zu Hause nur von dir erzählt.",
+          "lit": "Dieser alte Mann ist mein Vater! Normalerweise spricht er nicht gern, aber an dem Tag, nachdem er nach Hause kam, hat er die ganze Zeit von dir gesprochen."
+        },
+        {
+          "id": "h5-pc17-21",
+          "who": "meimei",
+          "zh": "请帮我再谢谢他！走以前，我一定再去看他。",
+          "words": [
+            "请|qing3",
+            "帮|bang1",
+            "我|wo3",
+            "再|zai4",
+            "谢谢|xie4 xie5",
+            "他|ta1",
+            "走|zou3",
+            "以前|yi3 qian2",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "再|zai4",
+            "去|qu4",
+            "看|kan4",
+            "他|ta1"
+          ],
+          "spoken": "qing3/bang1/wo3/zai4/xie4 xie5/ta1 ! zou2/yi3 qian2 , wo3/yi2 ding4/zai4/qu4/kan4/ta1 .",
+          "de": "Bitte sag ihm noch einmal danke von mir! Bevor ich fahre, besuche ich ihn unbedingt noch einmal.",
+          "lit": "Bitte hilf mir, ihm noch einmal zu danken! Bevor ich gehe, besuche ich ihn bestimmt noch einmal."
+        },
+        {
+          "id": "h5-pc17-22",
+          "who": "xinyi",
+          "zh": "最后一个问题：北京对你来说，是一个怎么样的城市？",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "北京|bei3 jing1",
+            "对|dui4",
+            "你|ni3",
+            "来|lai2",
+            "说|shuo1",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "怎么样|zen3 me5 yang4",
+            "的|de5",
+            "城市|cheng2 shi4"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/wen4 ti2 : bei3 jing1/dui4/ni3/lai2/shuo1 , shi4/yi2/ge5/zen3 me5 yang4/de5/cheng2 shi4 ?",
+          "de": "Letzte Frage: Was für eine Stadt ist Peking für dich?",
+          "lit": "Letzte Frage: Was für eine Stadt ist Peking für dich?"
+        },
+        {
+          "id": "h5-pc17-23",
+          "who": "meimei",
+          "zh": "北京就像一个很大的夜市，酸甜苦辣什么都有，每天都不一样。",
+          "words": [
+            "北京|bei3 jing1",
+            "就|jiu4",
+            "像|xiang4",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "夜市|ye4 shi4",
+            "酸甜苦辣|suan1 tian2 ku3 la4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "有|you3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "不|bu4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "bei3 jing1/jiu4/xiang4/yi2/ge5/hen3/da4/de5/ye4 shi4 , suan1 tian2 ku3 la4/shen2 me5/dou1/you3 , mei3/tian1/dou1/bu4/yi2 yang4 .",
+          "de": "Peking ist wie ein riesiger Nachtmarkt: Süßes und Bitteres, alles ist da, und jeder Tag ist anders.",
+          "lit": "Peking ist wie ein sehr großer Nachtmarkt, sauer, süß, bitter, scharf, alles gibt es, jeden Tag ist es anders."
+        },
+        {
+          "id": "h5-pc17-24",
+          "who": "haoran",
+          "zh": "说得好！那明年夏天，你还来吗？",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "好|hao3",
+            "那|na4",
+            "明年|ming2 nian2",
+            "夏天|xia4 tian1",
+            "你|ni3",
+            "还|hai2",
+            "来|lai2",
+            "吗|ma5"
+          ],
+          "spoken": "shuo1/de5/hao3 ! na4/ming2 nian2/xia4 tian1 , ni3/hai2/lai2/ma5 ?",
+          "de": "Schön gesagt! Kommst du nächsten Sommer wieder?",
+          "lit": "Gut gesagt! Kommst du dann nächstes Jahr im Sommer noch?"
+        },
+        {
+          "id": "h5-pc17-25",
+          "who": "meimei",
+          "zh": "当然来！下次我要在北京住一个月。",
+          "words": [
+            "当然|dang1 ran2",
+            "来|lai2",
+            "下|xia4",
+            "次|ci4",
+            "我|wo3",
+            "要|yao4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "住|zhu4",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4"
+          ],
+          "spoken": "dang1 ran2/lai2 ! xia4/ci4/wo3/yao4/zai4/bei3 jing1/zhu4/yi2/ge5/yue4 .",
+          "de": "Natürlich! Nächstes Mal bleibe ich einen Monat in Peking.",
+          "lit": "Natürlich komme ich! Nächstes Mal will ich einen Monat in Peking wohnen."
+        },
+        {
+          "id": "h5-pc17-26",
+          "who": "xinyi",
+          "zh": "好，那明年我们再请你来我们的播客。谢谢大家，下个星期六见！",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "明年|ming2 nian2",
+            "我们|wo3 men5",
+            "再|zai4",
+            "请|qing3",
+            "你|ni3",
+            "来|lai2",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , na4/ming2 nian2/wo3 men5/zai4/qing2/ni3/lai2/wo3 men5/de5/bo1 ke4 . xie4 xie5/da4 jia1 , xia4/ge5/xing1 qi1/liu4/jian4 !",
+          "de": "Gut, dann laden wir dich nächstes Jahr wieder in unseren Podcast ein. Danke euch allen, bis nächsten Samstag!",
+          "lit": "Gut, dann laden wir dich nächstes Jahr wieder in unseren Podcast ein. Danke allen, bis nächsten Samstag!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Worum bittet die Schwester Haoran?",
+          "options": [
+            "langsamer zu sprechen",
+            "lauter zu sprechen",
+            "mehr Fragen zu stellen"
+          ],
+          "answer": 0,
+          "at": "h5-pc17-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc17-06",
+          "gap": 13,
+          "wrong": [
+            "物品|wu4 pin3",
+            "二手|er4 shou3"
+          ]
+        },
+        {
+          "q": "Was ist in beiden Städten ähnlich?",
+          "options": [
+            "Am Wochenende gehen viele auf den Flohmarkt.",
+            "Beide Städte sind gleich groß.",
+            "Das Wetter ist gleich."
+          ],
+          "answer": 0,
+          "at": "h5-pc17-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc17-09",
+          "at": "h5-pc17-12",
+          "q": {
+            "id": "h5-pc17-q1",
+            "zh": "妹妹觉得最大的差别是什么？",
+            "words": [
+              "妹妹|mei4 mei5",
+              "觉得|jue2 de5",
+              "最|zui4",
+              "大|da4",
+              "的|de5",
+              "差别|cha1 bie2",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "mei4 mei5/jue2 de5/zui4/da4/de5/cha1 bie2/shi4/shen2 me5 ?",
+            "de": "Was ist für die Schwester der größte Unterschied?"
+          },
+          "options": [
+            {
+              "id": "h5-pc17-q1a",
+              "zh": "北京人夏天也喝热水。",
+              "words": [
+                "北京|bei3 jing1",
+                "人|ren2",
+                "夏天|xia4 tian1",
+                "也|ye3",
+                "喝|he1",
+                "热|re4",
+                "水|shui3"
+              ],
+              "spoken": "bei3 jing1/ren2/xia4 tian1/ye3/he1/re4/shui3 .",
+              "de": "Pekinger trinken auch im Sommer heißes Wasser."
+            },
+            {
+              "id": "h5-pc17-q1b",
+              "zh": "北京的夜市很大。",
+              "words": [
+                "北京|bei3 jing1",
+                "的|de5",
+                "夜市|ye4 shi4",
+                "很|hen3",
+                "大|da4"
+              ],
+              "spoken": "bei3 jing1/de5/ye4 shi4/hen3/da4 .",
+              "de": "Der Nachtmarkt in Peking ist groß."
+            },
+            {
+              "id": "h5-pc17-q1c",
+              "zh": "北京人不吃冰激凌。",
+              "words": [
+                "北京|bei3 jing1",
+                "人|ren2",
+                "不|bu4",
+                "吃|chi1",
+                "冰激凌|bing1 ji1 ling2"
+              ],
+              "spoken": "bei3 jing1/ren2/bu4/chi1/bing1 ji1 ling2 .",
+              "de": "Pekinger essen kein Eis."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hält Haoran davon, im Winter Eis zu essen?",
+          "options": [
+            "Er findet es so seltsam, als wären die Leute krank.",
+            "Er findet es ganz normal.",
+            "Er macht es selbst oft."
+          ],
+          "answer": 0,
+          "at": "h5-pc17-15"
+        },
+        {
+          "q": "Was findet Xinyi spannend?",
+          "options": [
+            "die eigene Stadt mit den Augen anderer zu sehen",
+            "im Winter Eis zu essen",
+            "heißes Wasser zu trinken"
+          ],
+          "answer": 0,
+          "at": "h5-pc17-16"
+        },
+        {
+          "q": "Was war an Haorans Vater an dem Abend anders als sonst?",
+          "options": [
+            "Er hat die ganze Zeit von ihr erzählt.",
+            "Er ist früh schlafen gegangen.",
+            "Er hat gesungen."
+          ],
+          "answer": 0,
+          "at": "h5-pc17-20"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc17-19",
+          "at": "h5-pc17-21",
+          "q": {
+            "id": "h5-pc17-q2",
+            "zh": "妹妹在胡同里迷路的时候，谁帮了她？",
+            "words": [
+              "妹妹|mei4 mei5",
+              "在|zai4",
+              "胡同|hu2 tong4",
+              "里|li3",
+              "迷路|mi2 lu4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "谁|shei2",
+              "帮|bang1",
+              "了|le5",
+              "她|ta1"
+            ],
+            "spoken": "mei4 mei5/zai4/hu2 tong4/li3/mi2 lu4/de5/shi2 hou5 , shei2/bang1/le5/ta1 ?",
+            "de": "Wer hat der Schwester geholfen, als sie sich im Hutong verlaufen hatte?"
+          },
+          "options": [
+            {
+              "id": "h5-pc17-q2a",
+              "zh": "浩然的爸爸。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "hao4 ran2/de5/ba4 ba5 .",
+              "de": "Haorans Vater."
+            },
+            {
+              "id": "h5-pc17-q2b",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h5-pc17-q2c",
+              "zh": "一位警察。",
+              "words": [
+                "一|yi1",
+                "位|wei4",
+                "警察|jing3 cha2"
+              ],
+              "spoken": "yi2/wei4/jing3 cha2 .",
+              "de": "Ein Polizist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc17-22",
+          "at": "h5-pc17-23",
+          "q": {
+            "id": "h5-pc17-q3",
+            "zh": "妹妹觉得北京像什么？",
+            "words": [
+              "妹妹|mei4 mei5",
+              "觉得|jue2 de5",
+              "北京|bei3 jing1",
+              "像|xiang4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "mei4 mei5/jue2 de5/bei3 jing1/xiang4/shen2 me5 ?",
+            "de": "Womit vergleicht die Schwester Peking?"
+          },
+          "options": [
+            {
+              "id": "h5-pc17-q3a",
+              "zh": "像一个很大的夜市。",
+              "words": [
+                "像|xiang4",
+                "一|yi1",
+                "个|ge4",
+                "很|hen3",
+                "大|da4",
+                "的|de5",
+                "夜市|ye4 shi4"
+              ],
+              "spoken": "xiang4/yi2/ge5/hen3/da4/de5/ye4 shi4 .",
+              "de": "Mit einem riesigen Nachtmarkt."
+            },
+            {
+              "id": "h5-pc17-q3b",
+              "zh": "像汉堡。",
+              "words": [
+                "像|xiang4",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "xiang4/han4 bao3 .",
+              "de": "Mit Hamburg."
+            },
+            {
+              "id": "h5-pc17-q3c",
+              "zh": "像一个二手市场。",
+              "words": [
+                "像|xiang4",
+                "一|yi1",
+                "个|ge4",
+                "二手|er4 shou3",
+                "市场|shi4 chang3"
+              ],
+              "spoken": "xiang4/yi2/ge5/er4 shou3/shi4 chang3 .",
+              "de": "Mit einem Flohmarkt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc17-07",
+            "h5-pc17-10",
+            "h5-pc17-19",
+            "h5-pc17-23"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "差别|cha1 bie2",
+            "二手|er4 shou3",
+            "本地|ben3 di4",
+            "酸甜苦辣|suan1 tian2 ku3 la4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
