@@ -23,6 +23,16 @@ describe('dropIndex', () => {
     expect(dropIndex(BOXES, 200, 55)).toBe(3)
   })
 
+  it('über oder unter dem Feld: die nächste Zeile zählt, nicht Anfang oder Ende', () => {
+    // knapp über der ersten Zeile, zwischen dem ersten und zweiten Baustein
+    expect(dropIndex(BOXES, 50, -20)).toBe(1)
+    // aus der Auswahl von unten kommend, eine Zeile mit drei Bausteinen
+    const one = [box(0, 0), box(60, 0), box(120, 0)]
+    expect(dropIndex(one, 100, 90)).toBe(2)
+    expect(dropIndex(one, 20, 90)).toBe(0)
+    expect(dropIndex(one, 400, 90)).toBe(3)
+  })
+
   it('leeres Antwortfeld: an den Anfang', () => {
     expect(dropIndex([], 10, 10)).toBe(0)
   })

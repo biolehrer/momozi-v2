@@ -28242,6 +28242,2109 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv28",
+      "title": "Ehrlich?",
+      "scene": "Haoran füllt im Laden den Fragebogen aus. Lena liest vor, Xiaoyu liest mit.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xiaoyu": {
+          "name": "小雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv28-01",
+          "who": "lena",
+          "zh": "浩然，你说今天一定填问卷。现在店里没人了，我念问题，你回答，好吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "一定|yi2 ding4",
+            "填|tian2",
+            "问卷|wen4 juan4",
+            "现在|xian4 zai4",
+            "店|dian4",
+            "里|li3",
+            "没|mei2",
+            "人|ren2",
+            "了|le5",
+            "我|wo3",
+            "念|nian4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "回答|hui2 da2",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 , ni3/shuo1/jin1 tian1/yi2 ding4/tian2/wen4 juan4 . xian4 zai4/dian4/li5/mei2/ren2/le5 , wo3/nian4/wen4 ti2 , ni3/hui2 da2 , hao3/ma5 ?",
+          "de": "Haoran, du hast gesagt, du füllst heute bestimmt den Fragebogen aus. Jetzt ist keiner mehr im Laden, ich lese vor, und du antwortest, ja?",
+          "lit": "Haoran, du hast gesagt, heute füllst du bestimmt den Fragebogen aus. Jetzt ist im Laden niemand, ich lese die Fragen vor, du antwortest, gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你今天又吃了多少个包子？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "又|you4",
+                  "吃|chi1",
+                  "了|le5",
+                  "多少|duo1 shao5",
+                  "个|ge4",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "hao4 ran2 , ni3/jin1 tian1/you4/chi1/le5/duo1 shao5/ge5/bao1 zi5 ?",
+                "de": "Haoran, wie viele Baozi hast du heute wieder gegessen?",
+                "why": "Lena ist wegen des Fragebogens gekommen."
+              },
+              {
+                "zh": "浩然，问卷你不用填了，我们已经够了。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "问卷|wen4 juan4",
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "填|tian2",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "已经|yi3 jing1",
+                  "够|gou4",
+                  "了|le5"
+                ],
+                "spoken": "hao4 ran2 , wen4 juan4/ni3/bu2 yong4/tian2/le5 , wo3 men5/yi3 jing1/gou4/le5 .",
+                "de": "Haoran, du musst den Bogen nicht ausfüllen, wir haben genug.",
+                "why": "Die Gruppe braucht so viele Antworten wie möglich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv28-02",
+          "who": "haoran",
+          "zh": "好，开始吧。回答问题我最快了。",
+          "words": [
+            "好|hao3",
+            "开始|kai1 shi3",
+            "吧|ba5",
+            "回答|hui2 da2",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "最|zui4",
+            "快|kuai4",
+            "了|le5"
+          ],
+          "spoken": "hao3 , kai1 shi3/ba5 . hui2 da2/wen4 ti2/wo3/zui4/kuai4/le5 .",
+          "de": "Gut, fang an. Im Antworten bin ich der Schnellste.",
+          "lit": "Gut, fang an. Fragen beantworten bin ich am schnellsten."
+        },
+        {
+          "id": "h5-cv28-03",
+          "who": "lena",
+          "zh": "第一个问题：您在哪个行业工作？",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "您|nin2",
+            "在|zai4",
+            "哪个|na3 ge5",
+            "行业|hang2 ye4",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "di4/yi1/ge5/wen4 ti2 : nin2/zai4/na3 ge5/hang2 ye4/gong1 zuo4 ?",
+          "de": "Erste Frage: In welcher Branche arbeiten Sie?",
+          "lit": "Die erste Frage: In welcher Branche arbeiten Sie?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第一个问题：您一个月挣多少钱？",
+                "words": [
+                  "第|di4",
+                  "一|yi1",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "一|yi1",
+                  "个|ge4",
+                  "月|yue4",
+                  "挣|zheng4",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "di4/yi1/ge5/wen4 ti2 : nin2/yi2/ge5/yue4/zheng4/duo1 shao5/qian2 ?",
+                "de": "Erste Frage: Wie viel verdienen Sie im Monat?",
+                "why": "Nach Beträgen fragt der Bogen absichtlich nicht."
+              },
+              {
+                "zh": "第一个问题：您喜欢吃包子吗？",
+                "words": [
+                  "第|di4",
+                  "一|yi1",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "喜欢|xi3 huan5",
+                  "吃|chi1",
+                  "包子|bao1 zi5",
+                  "吗|ma5"
+                ],
+                "spoken": "di4/yi1/ge5/wen4 ti2 : nin2/xi3 huan5/chi1/bao1 zi5/ma5 ?",
+                "de": "Erste Frage: Essen Sie gern Baozi?",
+                "why": "Diese Frage steht nicht im Fragebogen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv28-04",
+          "who": "haoran",
+          "zh": "这个简单：开包子店的，算是饮食行业吧。",
+          "words": [
+            "这个|zhe4 ge5",
+            "简单|jian3 dan1",
+            "开|kai1",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "的|de5",
+            "算|suan4",
+            "是|shi4",
+            "饮食|yin3 shi2",
+            "行业|hang2 ye4",
+            "吧|ba5"
+          ],
+          "spoken": "zhe4 ge5/jian3 dan1 : kai1/bao1 zi5/dian4/de5 , suan4/shi4/yin3 shi2/hang2 ye4/ba5 .",
+          "de": "Das ist einfach: Ich habe einen Baozi-Laden, das zählt wohl zur Gastronomie.",
+          "lit": "Das ist einfach: einer, der einen Baozi-Laden betreibt, das zählt wohl als Ernährungsbranche."
+        },
+        {
+          "id": "h5-cv28-05",
+          "who": "lena",
+          "zh": "第二个问题：跟去年比，您花的钱是多了还是少了？",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "跟|gen1",
+            "去年|qu4 nian2",
+            "比|bi3",
+            "您|nin2",
+            "花|hua1",
+            "的|de5",
+            "钱|qian2",
+            "是|shi4",
+            "多|duo1",
+            "了|le5",
+            "还是|hai2 shi5",
+            "少|shao3",
+            "了|le5"
+          ],
+          "spoken": "di4/er4/ge5/wen4 ti2 : gen1/qu4 nian2/bi3 , nin2/hua1/de5/qian2/shi4/duo1/le5/hai2 shi5/shao3/le5 ?",
+          "de": "Zweite Frage: Geben Sie im Vergleich zum letzten Jahr mehr oder weniger Geld aus?",
+          "lit": "Die zweite Frage: Im Vergleich mit letztem Jahr, ist das Geld, das Sie ausgeben, mehr oder weniger geworden?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第二个问题：您去年在哪儿过的新年？",
+                "words": [
+                  "第|di4",
+                  "二|er4",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "去年|qu4 nian2",
+                  "在|zai4",
+                  "哪儿|na3 r5",
+                  "过|guo5",
+                  "的|de5",
+                  "新年|xin1 nian2"
+                ],
+                "spoken": "di4/er4/ge5/wen4 ti2 : nin2/qu4 nian2/zai4/na3 r5/guo5/de5/xin1 nian2 ?",
+                "de": "Zweite Frage: Wo haben Sie letztes Jahr Neujahr gefeiert?",
+                "why": "Der Bogen fragt nach Geld, nicht nach Festen."
+              },
+              {
+                "zh": "第二个问题：您明年想开几家店？",
+                "words": [
+                  "第|di4",
+                  "二|er4",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "明年|ming2 nian2",
+                  "想|xiang3",
+                  "开|kai1",
+                  "几|ji3",
+                  "家|jia1",
+                  "店|dian4"
+                ],
+                "spoken": "di4/er4/ge5/wen4 ti2 : nin2/ming2 nian2/xiang3/kai1/ji3/jia1/dian4 ?",
+                "de": "Zweite Frage: Wie viele Läden wollen Sie nächstes Jahr eröffnen?",
+                "why": "Diese Frage steht nicht im Fragebogen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv28-06",
+          "who": "haoran",
+          "zh": "少了，少多了。我现在特别会省钱。",
+          "words": [
+            "少|shao3",
+            "了|le5",
+            "少|shao3",
+            "多|duo1",
+            "了|le5",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "特别|te4 bie2",
+            "会|hui4",
+            "省|sheng3",
+            "钱|qian2"
+          ],
+          "spoken": "shao3/le5 , shao3/duo1/le5 . wo3/xian4 zai4/te4 bie2/hui4/sheng3/qian2 .",
+          "de": "Weniger, viel weniger. Ich kann jetzt besonders gut sparen.",
+          "lit": "Weniger geworden, viel weniger. Ich kann jetzt besonders gut Geld sparen."
+        },
+        {
+          "id": "h5-cv28-07",
+          "who": "xiaoyu",
+          "zh": "少了？浩然，你说的是真的吗？",
+          "words": [
+            "少|shao3",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "shao3/le5 ? hao4 ran2 , ni3/shuo1/de5/shi4/zhen1/de5/ma5 ?",
+          "de": "Weniger? Haoran, ist das wirklich wahr?",
+          "lit": "Weniger geworden? Haoran, ist das, was du sagst, wahr?"
+        },
+        {
+          "id": "h5-cv28-08",
+          "who": "haoran",
+          "zh": "当然是真的。去年我在公司上班，天天跟同事出去吃饭。",
+          "words": [
+            "当然|dang1 ran2",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "去年|qu4 nian2",
+            "我|wo3",
+            "在|zai4",
+            "公司|gong1 si1",
+            "上班|shang4 ban1",
+            "天|tian1",
+            "天|tian1",
+            "跟|gen1",
+            "同事|tong2 shi4",
+            "出去|chu1 qu4",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "dang1 ran2/shi4/zhen1/de5 . qu4 nian2/wo3/zai4/gong1 si1/shang4 ban1 , tian1/tian1/gen1/tong2 shi4/chu1 qu5/chi1/fan4 .",
+          "de": "Natürlich. Letztes Jahr war ich in der Firma und bin jeden Tag mit Kollegen essen gegangen.",
+          "lit": "Natürlich ist es wahr. Letztes Jahr habe ich in der Firma gearbeitet, jeden Tag bin ich mit Kollegen essen gegangen."
+        },
+        {
+          "id": "h5-cv28-09",
+          "who": "lena",
+          "zh": "第三个问题：您的钱大多花在哪儿？可以选三个。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "您|nin2",
+            "的|de5",
+            "钱|qian2",
+            "大多|da4 duo1",
+            "花|hua1",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "可以|ke3 yi3",
+            "选|xuan3",
+            "三|san1",
+            "个|ge4"
+          ],
+          "spoken": "di4/san1/ge5/wen4 ti2 : nin2/de5/qian2/da4 duo1/hua1/zai4/na3 r5 ? ke2 yi2/xuan3/san1/ge5 .",
+          "de": "Dritte Frage: Wofür geben Sie Ihr Geld größtenteils aus? Sie dürfen drei Antworten wählen.",
+          "lit": "Die dritte Frage: Wo ist Ihr Geld meist ausgegeben? Man kann drei wählen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第三个问题：您的钱都存在哪家银行？",
+                "words": [
+                  "第|di4",
+                  "三|san1",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "的|de5",
+                  "钱|qian2",
+                  "都|dou1",
+                  "存|cun2",
+                  "在|zai4",
+                  "哪|na3",
+                  "家|jia1",
+                  "银行|yin2 hang2"
+                ],
+                "spoken": "di4/san1/ge5/wen4 ti2 : nin2/de5/qian2/dou1/cun2/zai4/na3/jia1/yin2 hang2 ?",
+                "de": "Dritte Frage: Bei welcher Bank liegt Ihr Geld?",
+                "why": "Der Bogen fragt, wofür man Geld ausgibt, nicht wo es liegt."
+              },
+              {
+                "zh": "第三个问题：您是不是很少花钱？",
+                "words": [
+                  "第|di4",
+                  "三|san1",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "很|hen3",
+                  "少|shao3",
+                  "花|hua1",
+                  "钱|qian2"
+                ],
+                "spoken": "di4/san1/ge5/wen4 ti2 : nin2/shi4/bu5/shi4/hen2/shao3/hua1/qian2 ?",
+                "de": "Dritte Frage: Geben Sie wenig Geld aus, oder?",
+                "why": "So eine Frage gibt die Antwort schon vor."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv28-10",
+          "who": "haoran",
+          "zh": "吃饭、房租……还有，嗯，给店里买东西。",
+          "words": [
+            "吃|chi1",
+            "饭|fan4",
+            "房租|fang2 zu1",
+            "还|hai2",
+            "有|you3",
+            "嗯|ng4",
+            "给|gei3",
+            "店|dian4",
+            "里|li3",
+            "买|mai3",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "chi1/fan4 , fang2 zu1/hai2/you3 , ng4 , gei3/dian4/li5/mai3/dong1 xi5 .",
+          "de": "Essen, Miete … und, äh, Einkäufe für den Laden.",
+          "lit": "Essen, Miete … noch, äh, für den Laden Sachen kaufen."
+        },
+        {
+          "id": "h5-cv28-11",
+          "who": "xiaoyu",
+          "zh": "那你每天的两杯奶茶呢？还有上个星期那双新鞋？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "每|mei3",
+            "天|tian1",
+            "的|de5",
+            "两|liang3",
+            "杯|bei1",
+            "奶茶|nai3 cha2",
+            "呢|ne5",
+            "还|hai2",
+            "有|you3",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "那|na4",
+            "双|shuang1",
+            "新|xin1",
+            "鞋|xie2"
+          ],
+          "spoken": "na4/ni2/mei3/tian1/de5/liang3/bei1/nai3 cha2/ne5 ? hai2/you3/shang4/ge5/xing1 qi1/na4/shuang1/xin1/xie2 ?",
+          "de": "Und deine zwei Milchtees jeden Tag? Und die neuen Schuhe von letzter Woche?",
+          "lit": "Und deine täglichen zwei Tassen Milchtee? Und noch jenes Paar neue Schuhe von letzter Woche?"
+        },
+        {
+          "id": "h5-cv28-12",
+          "who": "haoran",
+          "zh": "奶茶是工作需要！鞋是因为旧的坏了。",
+          "words": [
+            "奶茶|nai3 cha2",
+            "是|shi4",
+            "工作|gong1 zuo4",
+            "需要|xu1 yao4",
+            "鞋|xie2",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "旧|jiu4",
+            "的|de5",
+            "坏|huai4",
+            "了|le5"
+          ],
+          "spoken": "nai3 cha2/shi4/gong1 zuo4/xu1 yao4 ! xie2/shi4/yin1 wei4/jiu4/de5/huai4/le5 .",
+          "de": "Der Milchtee gehört zur Arbeit! Und die Schuhe, weil die alten kaputt waren.",
+          "lit": "Milchtee ist ein Bedürfnis der Arbeit! Die Schuhe, weil die alten kaputt waren."
+        },
+        {
+          "id": "h5-cv28-13",
+          "who": "lena",
+          "zh": "第四个问题：您一个星期在网上买几次东西？",
+          "words": [
+            "第|di4",
+            "四|si4",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "您|nin2",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "几|ji3",
+            "次|ci4",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "di4/si4/ge5/wen4 ti2 : nin2/yi2/ge5/xing1 qi1/zai4/wang3 shang5/mai2/ji3/ci4/dong1 xi5 ?",
+          "de": "Vierte Frage: Wie oft kaufen Sie pro Woche im Netz ein?",
+          "lit": "Die vierte Frage: Wie viele Male kaufen Sie in einer Woche im Netz Sachen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "第四个问题：您一个星期去几次商场？",
+                "words": [
+                  "第|di4",
+                  "四|si4",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "一|yi1",
+                  "个|ge4",
+                  "星期|xing1 qi1",
+                  "去|qu4",
+                  "几|ji3",
+                  "次|ci4",
+                  "商场|shang1 chang3"
+                ],
+                "spoken": "di4/si4/ge5/wen4 ti2 : nin2/yi2/ge5/xing1 qi1/qu4/ji3/ci4/shang1 chang3 ?",
+                "de": "Vierte Frage: Wie oft gehen Sie pro Woche ins Einkaufszentrum?",
+                "why": "Lena fragt hier nach Einkäufen im Netz."
+              },
+              {
+                "zh": "第四个问题：您为什么不在网上买东西？",
+                "words": [
+                  "第|di4",
+                  "四|si4",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "您|nin2",
+                  "为什么|wei4 shen2 me5",
+                  "不|bu4",
+                  "在|zai4",
+                  "网上|wang3 shang5",
+                  "买|mai3",
+                  "东西|dong1 xi5"
+                ],
+                "spoken": "di4/si4/ge5/wen4 ti2 : nin2/wei4 shen2 me5/bu2/zai4/wang3 shang5/mai3/dong1 xi5 ?",
+                "de": "Vierte Frage: Warum kaufen Sie nicht im Netz ein?",
+                "why": "Die Frage setzt voraus, dass Haoran nicht online kauft, das stimmt nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv28-14",
+          "who": "haoran",
+          "zh": "一两次吧，不多。",
+          "words": [
+            "一|yi1",
+            "两|liang3",
+            "次|ci4",
+            "吧|ba5",
+            "不|bu4",
+            "多|duo1"
+          ],
+          "spoken": "yi4/liang3/ci4/ba5 , bu4/duo1 .",
+          "de": "Ein-, zweimal, nicht oft.",
+          "lit": "Ein-, zweimal wohl, nicht viel."
+        },
+        {
+          "id": "h5-cv28-15",
+          "who": "xiaoyu",
+          "zh": "我看见你的手机了，你今天一天就买了三次！",
+          "words": [
+            "我|wo3",
+            "看见|kan4 jian4",
+            "你|ni3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "了|le5",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "一|yi1",
+            "天|tian1",
+            "就|jiu4",
+            "买|mai3",
+            "了|le5",
+            "三|san1",
+            "次|ci4"
+          ],
+          "spoken": "wo3/kan4 jian4/ni3/de5/shou3 ji1/le5 , ni3/jin1 tian1/yi4/tian1/jiu4/mai3/le5/san1/ci4 !",
+          "de": "Ich habe dein Handy gesehen, allein heute hast du dreimal gekauft!",
+          "lit": "Ich habe dein Handy gesehen, du hast heute an einem Tag schon dreimal gekauft!"
+        },
+        {
+          "id": "h5-cv28-16",
+          "who": "haoran",
+          "zh": "今天是特别的情况。东西越来越贵，我要先买好。",
+          "words": [
+            "今天|jin1 tian1",
+            "是|shi4",
+            "特别|te4 bie2",
+            "的|de5",
+            "情况|qing2 kuang4",
+            "东西|dong1 xi5",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "贵|gui4",
+            "我|wo3",
+            "要|yao4",
+            "先|xian1",
+            "买|mai3",
+            "好|hao3"
+          ],
+          "spoken": "jin1 tian1/shi4/te4 bie2/de5/qing2 kuang4 . dong1 xi5/yue4/lai2/yue4/gui4 , wo3/yao4/xian1/mai2/hao3 .",
+          "de": "Heute ist eine Ausnahme. Alles wird immer teurer, da will ich vorher einkaufen.",
+          "lit": "Heute ist eine besondere Lage. Die Sachen werden immer teurer, ich will zuerst fertig kaufen."
+        },
+        {
+          "id": "h5-cv28-17",
+          "who": "lena",
+          "zh": "浩然，问卷不是考试。你写真实的情况就好，不用写得好看。",
+          "words": [
+            "浩然|hao4 ran2",
+            "问卷|wen4 juan4",
+            "不|bu4",
+            "是|shi4",
+            "考试|kao3 shi4",
+            "你|ni3",
+            "写|xie3",
+            "真实|zhen1 shi2",
+            "的|de5",
+            "情况|qing2 kuang4",
+            "就|jiu4",
+            "好|hao3",
+            "不用|bu2 yong4",
+            "写|xie3",
+            "得|de5",
+            "好看|hao3 kan4"
+          ],
+          "spoken": "hao4 ran2 , wen4 juan4/bu2/shi4/kao3 shi4 . ni2/xie3/zhen1 shi2/de5/qing2 kuang4/jiu4/hao3 , bu2 yong4/xie3/de5/hao3 kan4 .",
+          "de": "Haoran, der Fragebogen ist keine Prüfung. Schreib einfach, wie es wirklich ist, es muss nicht gut aussehen.",
+          "lit": "Haoran, der Fragebogen ist keine Prüfung. Schreib die wahre Lage, das ist gut, man muss es nicht schön schreiben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你写得太好了，就这样吧。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "写|xie3",
+                  "得|de5",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "就|jiu4",
+                  "这样|zhe4 yang4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 , ni2/xie3/de5/tai4/hao3/le5 , jiu4/zhe4 yang4/ba5 .",
+                "de": "Haoran, das hast du toll geschrieben, lass es so.",
+                "why": "Lena merkt doch, dass Haorans Antworten nicht stimmen."
+              },
+              {
+                "zh": "那我帮你写吧，你回答得太慢了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "帮|bang1",
+                  "你|ni3",
+                  "写|xie3",
+                  "吧|ba5",
+                  "你|ni3",
+                  "回答|hui2 da2",
+                  "得|de5",
+                  "太|tai4",
+                  "慢|man4",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3/bang1/ni2/xie3/ba5 , ni3/hui2 da2/de5/tai4/man4/le5 .",
+                "de": "Dann schreibe ich es für dich, du antwortest zu langsam.",
+                "why": "Haoran soll selbst und ehrlich antworten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv28-18",
+          "who": "haoran",
+          "zh": "好吧，好吧。那第二个问题我改一下：花的钱……多了一点儿。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "好|hao3",
+            "吧|ba5",
+            "那|na4",
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "改|gai3",
+            "一下|yi2 xia4",
+            "花|hua1",
+            "的|de5",
+            "钱|qian2",
+            "多|duo1",
+            "了|le5",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "hao3/ba5 , hao3/ba5 . na4/di4/er4/ge5/wen4 ti2/wo2/gai3/yi2 xia4 : hua1/de5/qian2/duo1/le5/yi4 dian3 r5 .",
+          "de": "Na gut, na gut. Dann ändere ich die zweite Antwort: Ich gebe … ein bisschen mehr aus.",
+          "lit": "Gut, gut. Dann ändere ich die zweite Frage einmal: Das ausgegebene Geld … ist ein bisschen mehr geworden."
+        },
+        {
+          "id": "h5-cv28-19",
+          "who": "xiaoyu",
+          "zh": "一点儿？",
+          "words": [
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "yi4 dian3 r5 ?",
+          "de": "Ein bisschen?",
+          "lit": "Ein bisschen?"
+        },
+        {
+          "id": "h5-cv28-20",
+          "who": "haoran",
+          "zh": "多了很多。我承认，我不会省钱，都是网上买东西太方便了！",
+          "words": [
+            "多|duo1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "我|wo3",
+            "承认|cheng2 ren4",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "省|sheng3",
+            "钱|qian2",
+            "都|dou1",
+            "是|shi4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "太|tai4",
+            "方便|fang1 bian4",
+            "了|le5"
+          ],
+          "spoken": "duo1/le5/hen3/duo1 . wo3/cheng2 ren4 , wo3/bu2/hui4/sheng3/qian2 , dou1/shi4/wang3 shang5/mai3/dong1 xi5/tai4/fang1 bian4/le5 !",
+          "de": "Viel mehr. Ich gebe es zu, ich kann nicht sparen, im Netz einkaufen ist einfach zu bequem!",
+          "lit": "Viel mehr geworden. Ich gebe zu, ich kann nicht Geld sparen, alles nur, weil im Netz Sachen kaufen zu bequem ist!"
+        },
+        {
+          "id": "h5-cv28-21",
+          "who": "lena",
+          "zh": "谢谢你回答得这么认真，这样我们统计的结果才真实。你可以拿一个包子了。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "回答|hui2 da2",
+            "得|de5",
+            "这么|zhe4 me5",
+            "认真|ren4 zhen1",
+            "这样|zhe4 yang4",
+            "我们|wo3 men5",
+            "统计|tong3 ji4",
+            "的|de5",
+            "结果|jie2 guo3",
+            "才|cai2",
+            "真实|zhen1 shi2",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "拿|na2",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "了|le5"
+          ],
+          "spoken": "xie4 xie5/ni3/hui2 da2/de5/zhe4 me5/ren4 zhen1 , zhe4 yang4/wo3 men5/tong3 ji4/de5/jie2 guo3/cai2/zhen1 shi2 . ni2/ke2 yi3/na2/yi2/ge5/bao1 zi5/le5 .",
+          "de": "Danke, dass du so ehrlich geantwortet hast, nur so stimmt am Ende unsere Auswertung. Jetzt darfst du dir einen Baozi nehmen.",
+          "lit": "Danke, dass du so ernsthaft geantwortet hast, so ist das Ergebnis, das wir auswerten, erst wahr. Du kannst einen Baozi nehmen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你写得不对，明天再填一次吧。",
+                "words": [
+                  "你|ni3",
+                  "写|xie3",
+                  "得|de5",
+                  "不|bu4",
+                  "对|dui4",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "填|tian2",
+                  "一|yi1",
+                  "次|ci4",
+                  "吧|ba5"
+                ],
+                "spoken": "ni2/xie3/de5/bu2/dui4 , ming2 tian1/zai4/tian2/yi2/ci4/ba5 .",
+                "de": "Das stimmt nicht, füll ihn morgen noch einmal aus.",
+                "why": "Haoran hat am Ende ehrlich geantwortet."
+              },
+              {
+                "zh": "你花钱太多了，以后别买东西了。",
+                "words": [
+                  "你|ni3",
+                  "花|hua1",
+                  "钱|qian2",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5",
+                  "以后|yi3 hou4",
+                  "别|bie2",
+                  "买|mai3",
+                  "东西|dong1 xi5",
+                  "了|le5"
+                ],
+                "spoken": "ni3/hua1/qian2/tai4/duo1/le5 , yi3 hou4/bie2/mai3/dong1 xi5/le5 .",
+                "de": "Du gibst zu viel aus, kauf ab jetzt nichts mehr.",
+                "why": "Lena will Antworten sammeln, nicht Haoran erziehen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv28-22",
+          "who": "xiaoyu",
+          "zh": "他今天已经吃了二十个了！包子就送给下一个填问卷的人吧。",
+          "words": [
+            "他|ta1",
+            "今天|jin1 tian1",
+            "已经|yi3 jing1",
+            "吃|chi1",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "了|le5",
+            "包子|bao1 zi5",
+            "就|jiu4",
+            "送|song4",
+            "给|gei3",
+            "下|xia4",
+            "一|yi1",
+            "个|ge4",
+            "填|tian2",
+            "问卷|wen4 juan4",
+            "的|de5",
+            "人|ren2",
+            "吧|ba5"
+          ],
+          "spoken": "ta1/jin1 tian1/yi3 jing1/chi1/le5/er4/shi2/ge5/le5 ! bao1 zi5/jiu4/song4/gei3/xia4/yi2/ge5/tian2/wen4 juan4/de5/ren2/ba5 .",
+          "de": "Er hat heute schon zwanzig gegessen! Den Baozi bekommt der Nächste, der den Bogen ausfüllt.",
+          "lit": "Er hat heute schon zwanzig gegessen! Den Baozi schenken wir doch dem nächsten Menschen, der den Fragebogen ausfüllt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo füllt Haoran den Fragebogen aus?",
+          "options": [
+            "im Laden, als keine Kunden mehr da sind",
+            "in der Bibliothek der Uni",
+            "zu Hause bei Xiaoyu"
+          ],
+          "answer": 0,
+          "at": "h5-cv28-01"
+        },
+        {
+          "q": "In welcher Branche arbeitet Haoran nach seiner Antwort?",
+          "options": [
+            "in der Gastronomie",
+            "bei einer Bank",
+            "im Onlinehandel"
+          ],
+          "answer": 0,
+          "at": "h5-cv28-04"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv28-06",
+          "at": "h5-cv28-08",
+          "q": {
+            "id": "h5-cv28-q1",
+            "zh": "浩然为什么说他花的钱少了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "说|shuo1",
+              "他|ta1",
+              "花|hua1",
+              "的|de5",
+              "钱|qian2",
+              "少|shao3",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/shuo1/ta1/hua1/de5/qian2/shao3/le5 ?",
+            "de": "Warum sagt Haoran, er gebe weniger aus?"
+          },
+          "options": [
+            {
+              "id": "h5-cv28-q1a",
+              "zh": "他说去年在公司上班，天天出去吃饭。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "去年|qu4 nian2",
+                "在|zai4",
+                "公司|gong1 si1",
+                "上班|shang4 ban1",
+                "天|tian1",
+                "天|tian1",
+                "出去|chu1 qu4",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "ta1/shuo1/qu4 nian2/zai4/gong1 si1/shang4 ban1 , tian1/tian1/chu1 qu5/chi1/fan4 .",
+              "de": "Er sagt, letztes Jahr sei er in der Firma gewesen und jeden Tag essen gegangen."
+            },
+            {
+              "id": "h5-cv28-q1b",
+              "zh": "他说他现在不喝奶茶了。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "他|ta1",
+                "现在|xian4 zai4",
+                "不|bu4",
+                "喝|he1",
+                "奶茶|nai3 cha2",
+                "了|le5"
+              ],
+              "spoken": "ta1/shuo1/ta1/xian4 zai4/bu4/he1/nai3 cha2/le5 .",
+              "de": "Er sagt, er trinke keinen Milchtee mehr."
+            },
+            {
+              "id": "h5-cv28-q1c",
+              "zh": "他说他的店不赚钱。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "他|ta1",
+                "的|de5",
+                "店|dian4",
+                "不|bu4",
+                "赚|zhuan4",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/shuo1/ta1/de5/dian4/bu2/zhuan4/qian2 .",
+              "de": "Er sagt, sein Laden verdiene nichts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hält Xiaoyu ihm vor?",
+          "options": [
+            "zwei Milchtees jeden Tag und neue Schuhe",
+            "zu viele Baozi im Laden",
+            "eine teure Reise"
+          ],
+          "answer": 0,
+          "at": "h5-cv28-11"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv28-16",
+          "gap": 4,
+          "wrong": [
+            "现状|xian4 zhuang4",
+            "趋势|qu1 shi4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv28-15",
+          "q": {
+            "id": "h5-cv28-q2",
+            "zh": "浩然今天在网上买了几次东西？",
+            "words": [
+              "浩然|hao4 ran2",
+              "今天|jin1 tian1",
+              "在|zai4",
+              "网上|wang3 shang5",
+              "买|mai3",
+              "了|le5",
+              "几|ji3",
+              "次|ci4",
+              "东西|dong1 xi5"
+            ],
+            "spoken": "hao4 ran2/jin1 tian1/zai4/wang3 shang5/mai3/le5/ji3/ci4/dong1 xi5 ?",
+            "de": "Wie oft hat Haoran heute im Netz gekauft?"
+          },
+          "options": [
+            {
+              "id": "h5-cv28-q2a",
+              "zh": "三次。",
+              "words": [
+                "三|san1",
+                "次|ci4"
+              ],
+              "spoken": "san1/ci4 .",
+              "de": "Dreimal."
+            },
+            {
+              "id": "h5-cv28-q2b",
+              "zh": "一两次。",
+              "words": [
+                "一|yi1",
+                "两|liang3",
+                "次|ci4"
+              ],
+              "spoken": "yi4/liang3/ci4 .",
+              "de": "Ein- oder zweimal."
+            },
+            {
+              "id": "h5-cv28-q2c",
+              "zh": "一次也没有。",
+              "words": [
+                "一|yi1",
+                "次|ci4",
+                "也|ye3",
+                "没有|mei2 you3"
+              ],
+              "spoken": "yi2/ci4/ye3/mei2 you3 .",
+              "de": "Kein einziges Mal."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Lena über den Fragebogen?",
+          "options": [
+            "Er ist keine Prüfung, Haoran soll ehrlich antworten.",
+            "Er ist zu lang.",
+            "Haoran muss ihn morgen noch einmal ausfüllen."
+          ],
+          "answer": 0,
+          "at": "h5-cv28-17"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv28-18",
+          "at": "h5-cv28-20",
+          "q": {
+            "id": "h5-cv28-q3",
+            "zh": "最后，浩然承认了什么？",
+            "words": [
+              "最后|zui4 hou4",
+              "浩然|hao4 ran2",
+              "承认|cheng2 ren4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zui4 hou4 , hao4 ran2/cheng2 ren4/le5/shen2 me5 ?",
+            "de": "Was gibt Haoran am Ende zu?"
+          },
+          "options": [
+            {
+              "id": "h5-cv28-q3a",
+              "zh": "他花的钱多了很多。",
+              "words": [
+                "他|ta1",
+                "花|hua1",
+                "的|de5",
+                "钱|qian2",
+                "多|duo1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1"
+              ],
+              "spoken": "ta1/hua1/de5/qian2/duo1/le5/hen3/duo1 .",
+              "de": "Dass er viel mehr ausgibt."
+            },
+            {
+              "id": "h5-cv28-q3b",
+              "zh": "他没有填问卷。",
+              "words": [
+                "他|ta1",
+                "没有|mei2 you3",
+                "填|tian2",
+                "问卷|wen4 juan4"
+              ],
+              "spoken": "ta1/mei2 you3/tian2/wen4 juan4 .",
+              "de": "Dass er den Bogen nicht ausgefüllt hat."
+            },
+            {
+              "id": "h5-cv28-q3c",
+              "zh": "他不喜欢吃包子。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/bu4/xi3 huan5/chi1/bao1 zi5 .",
+              "de": "Dass er keine Baozi mag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer bekommt den Baozi?",
+          "options": [
+            "der Nächste, der den Fragebogen ausfüllt",
+            "Haoran",
+            "Lena"
+          ],
+          "answer": 0,
+          "at": "h5-cv28-22"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "问卷|wen4 juan4",
+            "行业|hang2 ye4",
+            "大多|da4 duo1",
+            "统计|tong3 ji4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-cv29",
+      "title": "Der sichere Weg",
+      "scene": "Nach dem Essen rät Haorans Schwester ihm wieder zur Beamtenprüfung. Lena sitzt dabei.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "jj": {
+          "name": "姐姐",
+          "de": "Haorans Schwester",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv29-01",
+          "who": "jj",
+          "zh": "浩然，你每天四点起床做包子，累不累？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "每|mei3",
+            "天|tian1",
+            "四|si4",
+            "点|dian3",
+            "起床|qi3 chuang2",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "累|lei4",
+            "不|bu4",
+            "累|lei4"
+          ],
+          "spoken": "hao4 ran2 , ni2/mei3/tian1/si4/dian2/qi3 chuang2/zuo4/bao1 zi5 , lei4/bu5/lei4 ?",
+          "de": "Haoran, du stehst jeden Tag um vier auf und machst Baozi, bist du nicht müde?",
+          "lit": "Haoran, du stehst jeden Tag um vier Uhr auf und machst Baozi, bist du müde oder nicht?"
+        },
+        {
+          "id": "h5-cv29-02",
+          "who": "haoran",
+          "zh": "累是累，可是我喜欢。我的店，累是它，开心也是它。",
+          "words": [
+            "累|lei4",
+            "是|shi4",
+            "累|lei4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "我|wo3",
+            "的|de5",
+            "店|dian4",
+            "累|lei4",
+            "是|shi4",
+            "它|ta1",
+            "开心|kai1 xin1",
+            "也|ye3",
+            "是|shi4",
+            "它|ta1"
+          ],
+          "spoken": "lei4/shi4/lei4 , ke3 shi4/wo2/xi3 huan5 . wo3/de5/dian4 , lei4/shi4/ta1 , kai1 xin1/ye3/shi4/ta1 .",
+          "de": "Müde schon, aber ich mag es. Mein Laden macht mich müde, und er macht mich glücklich.",
+          "lit": "Müde ist müde, aber ich mag es. Mein Laden, das Müde ist er, das Fröhliche ist auch er."
+        },
+        {
+          "id": "h5-cv29-03",
+          "who": "jj",
+          "zh": "我还是觉得，你应该去考公务员。明年的考试，现在准备还来得及。",
+          "words": [
+            "我|wo3",
+            "还是|hai2 shi5",
+            "觉得|jue2 de5",
+            "你|ni3",
+            "应该|ying1 gai1",
+            "去|qu4",
+            "考|kao3",
+            "公务员|gong1 wu4 yuan2",
+            "明年|ming2 nian2",
+            "的|de5",
+            "考试|kao3 shi4",
+            "现在|xian4 zai4",
+            "准备|zhun3 bei4",
+            "还|hai2",
+            "来得及|lai2 de5 ji2"
+          ],
+          "spoken": "wo3/hai2 shi5/jue2 de5 , ni3/ying1 gai1/qu4/kao3/gong1 wu4 yuan2 . ming2 nian2/de5/kao3 shi4 , xian4 zai4/zhun3 bei4/hai2/lai2 de5 ji2 .",
+          "de": "Ich finde trotzdem, du solltest die Beamtenprüfung machen. Für die Prüfung nächstes Jahr ist es noch nicht zu spät, mit dem Lernen anzufangen.",
+          "lit": "Ich finde immer noch, du solltest die Beamtenprüfung machen. Die Prüfung nächstes Jahr, jetzt vorbereiten schafft man noch rechtzeitig."
+        },
+        {
+          "id": "h5-cv29-04",
+          "who": "haoran",
+          "zh": "姐姐，我说过多少次了，我不想每天坐在办公室里。",
+          "words": [
+            "姐姐|jie3 jie5",
+            "我|wo3",
+            "说|shuo1",
+            "过|guo5",
+            "多少|duo1 shao5",
+            "次|ci4",
+            "了|le5",
+            "我|wo3",
+            "不|bu4",
+            "想|xiang3",
+            "每|mei3",
+            "天|tian1",
+            "坐|zuo4",
+            "在|zai4",
+            "办公室|ban4 gong1 shi4",
+            "里|li3"
+          ],
+          "spoken": "jie3 jie5 , wo3/shuo1/guo5/duo1 shao5/ci4/le5 , wo3/bu4/xiang2/mei3/tian1/zuo4/zai4/ban4 gong1 shi4/li3 .",
+          "de": "Schwesterherz, wie oft habe ich es schon gesagt: Ich will nicht jeden Tag im Büro sitzen.",
+          "lit": "Ältere Schwester, wie viele Male habe ich es gesagt, ich will nicht jeden Tag im Büro sitzen."
+        },
+        {
+          "id": "h5-cv29-05",
+          "who": "lena",
+          "zh": "姐姐，浩然的店生意很好，每天早上都有人排队。",
+          "words": [
+            "姐姐|jie3 jie5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "店|dian4",
+            "生意|sheng1 yi5",
+            "很|hen3",
+            "好|hao3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "有|you3",
+            "人|ren2",
+            "排队|pai2 dui4"
+          ],
+          "spoken": "jie3 jie5 , hao4 ran2/de5/dian4/sheng1 yi5/hen2/hao3 , mei3/tian1/zao3 shang5/dou1/you3/ren2/pai2 dui4 .",
+          "de": "Haorans Laden läuft sehr gut, jeden Morgen stehen die Leute Schlange.",
+          "lit": "Ältere Schwester, Haorans Laden hat sehr gutes Geschäft, jeden Morgen gibt es Leute, die Schlange stehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "姐姐，浩然的店不太好，他应该去考公务员。",
+                "words": [
+                  "姐姐|jie3 jie5",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "店|dian4",
+                  "不|bu4",
+                  "太|tai4",
+                  "好|hao3",
+                  "他|ta1",
+                  "应该|ying1 gai1",
+                  "去|qu4",
+                  "考|kao3",
+                  "公务员|gong1 wu4 yuan2"
+                ],
+                "spoken": "jie3 jie5 , hao4 ran2/de5/dian4/bu2/tai4/hao3 , ta1/ying1 gai1/qu4/kao3/gong1 wu4 yuan2 .",
+                "de": "Haorans Laden läuft nicht gut, er sollte die Prüfung machen.",
+                "why": "Lena will Haoran unterstützen, und der Laden läuft gut."
+              },
+              {
+                "zh": "姐姐，我也想考公务员。",
+                "words": [
+                  "姐姐|jie3 jie5",
+                  "我|wo3",
+                  "也|ye3",
+                  "想|xiang3",
+                  "考|kao3",
+                  "公务员|gong1 wu4 yuan2"
+                ],
+                "spoken": "jie3 jie5 , wo2/ye2/xiang2/kao3/gong1 wu4 yuan2 .",
+                "de": "Ich will auch die Beamtenprüfung machen.",
+                "why": "Als Deutsche kann Lena in China keine Beamtin werden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv29-06",
+          "who": "jj",
+          "zh": "现在好，以后呢？当公务员意味着工作稳定，什么都不用担心。",
+          "words": [
+            "现在|xian4 zai4",
+            "好|hao3",
+            "以后|yi3 hou4",
+            "呢|ne5",
+            "当|dang1",
+            "公务员|gong1 wu4 yuan2",
+            "意味着|yi4 wei4 zhe5",
+            "工作|gong1 zuo4",
+            "稳定|wen3 ding4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "不用|bu2 yong4",
+            "担心|dan1 xin1"
+          ],
+          "spoken": "xian4 zai4/hao3 , yi3 hou4/ne5 ? dang1/gong1 wu4 yuan2/yi4 wei4 zhe5/gong1 zuo4/wen3 ding4 , shen2 me5/dou1/bu2 yong4/dan1 xin1 .",
+          "de": "Jetzt ja, aber später? Beamtin zu sein heißt, eine sichere Stelle zu haben und sich um nichts sorgen zu müssen.",
+          "lit": "Jetzt ist es gut, und später? Beamter sein bedeutet, die Arbeit ist stabil, man braucht sich um nichts Sorgen zu machen."
+        },
+        {
+          "id": "h5-cv29-07",
+          "who": "haoran",
+          "zh": "可是对我来说，它意味着每天都过一样的日子。我需要自由。",
+          "words": [
+            "可是|ke3 shi4",
+            "对|dui4",
+            "我|wo3",
+            "来|lai2",
+            "说|shuo1",
+            "它|ta1",
+            "意味着|yi4 wei4 zhe5",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "过|guo4",
+            "一样|yi2 yang4",
+            "的|de5",
+            "日子|ri4 zi5",
+            "我|wo3",
+            "需要|xu1 yao4",
+            "自由|zi4 you2"
+          ],
+          "spoken": "ke3 shi4/dui4/wo3/lai2/shuo1 , ta1/yi4 wei4 zhe5/mei3/tian1/dou1/guo4/yi2 yang4/de5/ri4 zi5 . wo3/xu1 yao4/zi4 you2 .",
+          "de": "Aber für mich heißt es, jeden Tag dasselbe zu leben. Ich brauche Freiheit.",
+          "lit": "Aber für mich bedeutet es, jeden Tag die gleichen Tage zu verbringen. Ich brauche Freiheit."
+        },
+        {
+          "id": "h5-cv29-08",
+          "who": "jj",
+          "zh": "自由？你的自由就是每天四点起床。",
+          "words": [
+            "自由|zi4 you2",
+            "你|ni3",
+            "的|de5",
+            "自由|zi4 you2",
+            "就是|jiu4 shi4",
+            "每|mei3",
+            "天|tian1",
+            "四|si4",
+            "点|dian3",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "zi4 you2 ? ni3/de5/zi4 you2/jiu4 shi4/mei3/tian1/si4/dian2/qi3 chuang2 .",
+          "de": "Freiheit? Deine Freiheit heißt, jeden Tag um vier aufzustehen.",
+          "lit": "Freiheit? Deine Freiheit ist eben jeden Tag um vier Uhr aufstehen."
+        },
+        {
+          "id": "h5-cv29-09",
+          "who": "lena",
+          "zh": "我个人觉得，问题不在于工作稳定不稳定，而在于自己喜欢不喜欢。",
+          "words": [
+            "我|wo3",
+            "个人|ge4 ren2",
+            "觉得|jue2 de5",
+            "问题|wen4 ti2",
+            "不|bu4",
+            "在于|zai4 yu2",
+            "工作|gong1 zuo4",
+            "稳定|wen3 ding4",
+            "不|bu4",
+            "稳定|wen3 ding4",
+            "而|er2",
+            "在于|zai4 yu2",
+            "自己|zi4 ji3",
+            "喜欢|xi3 huan5",
+            "不|bu4",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "wo3/ge4 ren2/jue2 de5 , wen4 ti2/bu2/zai4 yu2/gong1 zuo4/wen3 ding4/bu5/wen3 ding4 , er2/zai4 yu2/zi4 ji2/xi3 huan5/bu5/xi3 huan5 .",
+          "de": "Ich persönlich finde, es kommt nicht darauf an, ob eine Stelle sicher ist, sondern ob man sie mag.",
+          "lit": "Ich persönlich finde, das Problem liegt nicht darin, ob die Arbeit stabil ist, sondern darin, ob man selbst sie mag.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我个人觉得，钱最重要，别的都不重要。",
+                "words": [
+                  "我|wo3",
+                  "个人|ge4 ren2",
+                  "觉得|jue2 de5",
+                  "钱|qian2",
+                  "最|zui4",
+                  "重要|zhong4 yao4",
+                  "别的|bie2 de5",
+                  "都|dou1",
+                  "不|bu4",
+                  "重要|zhong4 yao4"
+                ],
+                "spoken": "wo3/ge4 ren2/jue2 de5 , qian2/zui4/zhong4 yao4 , bie2 de5/dou1/bu2/zhong4 yao4 .",
+                "de": "Ich persönlich finde, Geld ist das Wichtigste, alles andere zählt nicht.",
+                "why": "Darum geht es im Streit nicht, und Lena denkt anders."
+              },
+              {
+                "zh": "我个人觉得，你们别吃饭了。",
+                "words": [
+                  "我|wo3",
+                  "个人|ge4 ren2",
+                  "觉得|jue2 de5",
+                  "你们|ni3 men5",
+                  "别|bie2",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/ge4 ren2/jue2 de5 , ni3 men5/bie2/chi1/fan4/le5 .",
+                "de": "Ich persönlich finde, ihr solltet nicht mehr essen.",
+                "why": "Das passt nicht zum Gespräch über Arbeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv29-10",
+          "who": "haoran",
+          "zh": "对！姐姐，那你呢？你当了六年公务员，你喜欢吗？",
+          "words": [
+            "对|dui4",
+            "姐姐|jie3 jie5",
+            "那|na4",
+            "你|ni3",
+            "呢|ne5",
+            "你|ni3",
+            "当|dang1",
+            "了|le5",
+            "六|liu4",
+            "年|nian2",
+            "公务员|gong1 wu4 yuan2",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "吗|ma5"
+          ],
+          "spoken": "dui4 ! jie3 jie5 , na4/ni3/ne5 ? ni3/dang1/le5/liu4/nian2/gong1 wu4 yuan2 , ni2/xi3 huan5/ma5 ?",
+          "de": "Genau! Und du, Schwester? Du bist seit sechs Jahren Beamtin, magst du es?",
+          "lit": "Richtig! Ältere Schwester, und du? Du bist sechs Jahre Beamtin gewesen, magst du es?"
+        },
+        {
+          "id": "h5-cv29-11",
+          "who": "jj",
+          "zh": "我……我也不知道。",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "wo2/wo2/ye3/bu4/zhi1 dao4 .",
+          "de": "Ich … ich weiß es selbst nicht.",
+          "lit": "Ich … ich weiß es auch nicht."
+        },
+        {
+          "id": "h5-cv29-12",
+          "who": "lena",
+          "zh": "姐姐，您是不是有别的想法？",
+          "words": [
+            "姐姐|jie3 jie5",
+            "您|nin2",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "有|you3",
+            "别的|bie2 de5",
+            "想法|xiang3 fa3"
+          ],
+          "spoken": "jie3 jie5 , nin2/shi4/bu5/shi4/you3/bie2 de5/xiang2 fa3 ?",
+          "de": "Haben Sie vielleicht ganz andere Pläne?",
+          "lit": "Ältere Schwester, haben Sie vielleicht andere Gedanken?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "姐姐，您是不是想考第四次？",
+                "words": [
+                  "姐姐|jie3 jie5",
+                  "您|nin2",
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "想|xiang3",
+                  "考|kao3",
+                  "第|di4",
+                  "四|si4",
+                  "次|ci4"
+                ],
+                "spoken": "jie3 jie5 , nin2/shi4/bu5/shi4/xiang2/kao3/di4/si4/ci4 ?",
+                "de": "Wollen Sie die Prüfung ein viertes Mal machen?",
+                "why": "Sie hat die Prüfung schon bestanden."
+              },
+              {
+                "zh": "姐姐，您是不是累了？我们回家吧。",
+                "words": [
+                  "姐姐|jie3 jie5",
+                  "您|nin2",
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "累|lei4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "jie3 jie5 , nin2/shi4/bu5/shi4/lei4/le5 ? wo3 men5/hui2/jia1/ba5 .",
+                "de": "Sind Sie müde? Dann gehen wir nach Hause.",
+                "why": "Lena merkt, dass die Schwester etwas sagen will."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv29-13",
+          "who": "jj",
+          "zh": "其实我想开一家小咖啡店，把我爱人的画挂在墙上。",
+          "words": [
+            "其实|qi2 shi2",
+            "我|wo3",
+            "想|xiang3",
+            "开|kai1",
+            "一|yi1",
+            "家|jia1",
+            "小|xiao3",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "把|ba3",
+            "我|wo3",
+            "爱人|ai4 ren5",
+            "的|de5",
+            "画|hua4",
+            "挂|gua4",
+            "在|zai4",
+            "墙|qiang2",
+            "上|shang4"
+          ],
+          "spoken": "qi2 shi2/wo2/xiang3/kai1/yi4/jia1/xiao3/ka1 fei1/dian4 , ba2/wo3/ai4 ren5/de5/hua4/gua4/zai4/qiang2/shang5 .",
+          "de": "Eigentlich möchte ich ein kleines Café aufmachen und die Bilder meines Mannes an die Wände hängen.",
+          "lit": "Eigentlich will ich ein kleines Café eröffnen und die Bilder meines Mannes an die Wand hängen."
+        },
+        {
+          "id": "h5-cv29-14",
+          "who": "haoran",
+          "zh": "什么？你劝了我一个晚上考公务员，自己想开店？",
+          "words": [
+            "什么|shen2 me5",
+            "你|ni3",
+            "劝|quan4",
+            "了|le5",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "晚上|wan3 shang5",
+            "考|kao3",
+            "公务员|gong1 wu4 yuan2",
+            "自己|zi4 ji3",
+            "想|xiang3",
+            "开|kai1",
+            "店|dian4"
+          ],
+          "spoken": "shen2 me5 ? ni3/quan4/le5/wo3/yi2/ge5/wan3 shang5/kao3/gong1 wu4 yuan2 , zi4 ji2/xiang3/kai1/dian4 ?",
+          "de": "Was? Du redest den ganzen Abend auf mich ein, ich soll Beamter werden, und willst selbst einen Laden aufmachen?",
+          "lit": "Was? Du hast mich einen Abend lang überredet, die Beamtenprüfung zu machen, und willst selbst einen Laden eröffnen?"
+        },
+        {
+          "id": "h5-cv29-15",
+          "who": "lena",
+          "zh": "浩然，你先别急，听姐姐说完吧。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "先|xian1",
+            "别|bie2",
+            "急|ji2",
+            "听|ting1",
+            "姐姐|jie3 jie5",
+            "说|shuo1",
+            "完|wan2",
+            "吧|ba5"
+          ],
+          "spoken": "hao4 ran2 , ni3/xian1/bie2/ji2 , ting1/jie3 jie5/shuo1/wan2/ba5 .",
+          "de": "Haoran, reg dich nicht auf, lass deine Schwester erst ausreden.",
+          "lit": "Haoran, sei erst nicht eilig, hör der älteren Schwester zu, bis sie fertig gesprochen hat.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你说得对，姐姐别说了。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "姐姐|jie3 jie5",
+                  "别|bie2",
+                  "说|shuo1",
+                  "了|le5"
+                ],
+                "spoken": "hao4 ran2 , ni3/shuo1/de5/dui4 , jie3 jie5/bie2/shuo1/le5 .",
+                "de": "Haoran hat recht, Sie sollten nicht weiterreden.",
+                "why": "Lena will, dass die Schwester ihren Plan erzählen kann."
+              },
+              {
+                "zh": "浩然，我们回家吧。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 , wo3 men5/hui2/jia1/ba5 .",
+                "de": "Haoran, lass uns nach Hause gehen.",
+                "why": "Gerade jetzt wird das Gespräch spannend."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv29-16",
+          "who": "jj",
+          "zh": "所以我想问问你：开店最难的是什么？",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "想|xiang3",
+            "问问|wen4 wen5",
+            "你|ni3",
+            "开|kai1",
+            "店|dian4",
+            "最|zui4",
+            "难|nan2",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "suo2 yi2/wo2/xiang3/wen4 wen5/ni3 : kai1/dian4/zui4/nan2/de5/shi4/shen2 me5 ?",
+          "de": "Genau deshalb will ich dich fragen: Was ist das Schwierigste an einem eigenen Laden?",
+          "lit": "Darum will ich dich fragen: Was ist das Schwierigste am Eröffnen eines Ladens?"
+        },
+        {
+          "id": "h5-cv29-17",
+          "who": "lena",
+          "zh": "这个想法太好了！浩然开店的经验正好可以帮您。",
+          "words": [
+            "这个|zhe4 ge5",
+            "想法|xiang3 fa3",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "开|kai1",
+            "店|dian4",
+            "的|de5",
+            "经验|jing1 yan4",
+            "正好|zheng4 hao3",
+            "可以|ke3 yi3",
+            "帮|bang1",
+            "您|nin2"
+          ],
+          "spoken": "zhe4 ge5/xiang2 fa3/tai4/hao3/le5 ! hao4 ran2/kai1/dian4/de5/jing1 yan4/zheng4 hao2/ke2 yi3/bang1/nin2 .",
+          "de": "Das ist eine tolle Idee! Haorans Erfahrung mit seinem Laden kann Ihnen genau dabei helfen.",
+          "lit": "Diese Idee ist zu gut! Haorans Erfahrung mit dem Ladeneröffnen kann Ihnen gerade helfen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个想法不好，咖啡没有包子好吃。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "想法|xiang3 fa3",
+                  "不|bu4",
+                  "好|hao3",
+                  "咖啡|ka1 fei1",
+                  "没有|mei2 you3",
+                  "包子|bao1 zi5",
+                  "好吃|hao3 chi1"
+                ],
+                "spoken": "zhe4 ge5/xiang2 fa3/bu4/hao3 , ka1 fei1/mei2 you3/bao1 zi5/hao3 chi1 .",
+                "de": "Die Idee ist schlecht, Kaffee schmeckt nicht so gut wie Baozi.",
+                "why": "Lena macht der Schwester Mut, statt sie auszulachen."
+              },
+              {
+                "zh": "您还是当公务员吧，开店太累了。",
+                "words": [
+                  "您|nin2",
+                  "还是|hai2 shi5",
+                  "当|dang1",
+                  "公务员|gong1 wu4 yuan2",
+                  "吧|ba5",
+                  "开|kai1",
+                  "店|dian4",
+                  "太|tai4",
+                  "累|lei4",
+                  "了|le5"
+                ],
+                "spoken": "nin2/hai2 shi5/dang1/gong1 wu4 yuan2/ba5 , kai1/dian4/tai4/lei4/le5 .",
+                "de": "Bleiben Sie lieber Beamtin, ein Laden ist zu anstrengend.",
+                "why": "Gerade hat Lena gesagt, es komme darauf an, was man mag."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv29-18",
+          "who": "haoran",
+          "zh": "最难的是开始。你得先把钱算好，房租、工资，一样一样来。",
+          "words": [
+            "最|zui4",
+            "难|nan2",
+            "的|de5",
+            "是|shi4",
+            "开始|kai1 shi3",
+            "你|ni3",
+            "得|dei3",
+            "先|xian1",
+            "把|ba3",
+            "钱|qian2",
+            "算|suan4",
+            "好|hao3",
+            "房租|fang2 zu1",
+            "工资|gong1 zi1",
+            "一样|yi2 yang4",
+            "一样|yi2 yang4",
+            "来|lai2"
+          ],
+          "spoken": "zui4/nan2/de5/shi4/kai1 shi3 . ni2/dei3/xian1/ba3/qian2/suan4/hao3 , fang2 zu1 , gong1 zi1 , yi2 yang4/yi2 yang4/lai2 .",
+          "de": "Das Schwierigste ist der Anfang. Du musst erst das Geld durchrechnen, Miete, Löhne, eins nach dem anderen.",
+          "lit": "Das Schwierigste ist der Anfang. Du musst zuerst das Geld gut berechnen, Miete, Löhne, eins nach dem anderen."
+        },
+        {
+          "id": "h5-cv29-19",
+          "who": "jj",
+          "zh": "那你下个星期能不能来帮我看看地方？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "来|lai2",
+            "帮|bang1",
+            "我|wo3",
+            "看看|kan4 kan5",
+            "地方|di4 fang5"
+          ],
+          "spoken": "na4/ni3/xia4/ge5/xing1 qi1/neng2/bu5/neng2/lai2/bang1/wo3/kan4 kan5/di4 fang5 ?",
+          "de": "Kannst du mir dann nächste Woche helfen, einen Laden anzusehen?",
+          "lit": "Dann kannst du nächste Woche kommen und mir helfen, Orte anzusehen?"
+        },
+        {
+          "id": "h5-cv29-20",
+          "who": "haoran",
+          "zh": "好啊。不过有一个条件：以后别再劝我考公务员了！",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "不过|bu2 guo4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "条件|tiao2 jian4",
+            "以后|yi3 hou4",
+            "别|bie2",
+            "再|zai4",
+            "劝|quan4",
+            "我|wo3",
+            "考|kao3",
+            "公务员|gong1 wu4 yuan2",
+            "了|le5"
+          ],
+          "spoken": "hao3/a5 . bu2 guo4/you3/yi2/ge5/tiao2 jian4 : yi3 hou4/bie2/zai4/quan4/wo2/kao3/gong1 wu4 yuan2/le5 !",
+          "de": "Gern. Aber unter einer Bedingung: Hör auf, mich zur Beamtenprüfung zu überreden!",
+          "lit": "Gut. Aber es gibt eine Bedingung: Später überrede mich nicht wieder, die Beamtenprüfung zu machen!"
+        },
+        {
+          "id": "h5-cv29-21",
+          "who": "lena",
+          "zh": "那咖啡店开门的那天，我第一个来喝咖啡！",
+          "words": [
+            "那|na4",
+            "咖啡|ka1 fei1",
+            "店|dian4",
+            "开|kai1",
+            "门|men2",
+            "的|de5",
+            "那|na4",
+            "天|tian1",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "来|lai2",
+            "喝|he1",
+            "咖啡|ka1 fei1"
+          ],
+          "spoken": "na4/ka1 fei1/dian4/kai1/men2/de5/na4/tian1 , wo3/di4/yi1/ge5/lai2/he1/ka1 fei1 !",
+          "de": "Dann bin ich am Eröffnungstag Ihres Cafés die erste Kundin!",
+          "lit": "Dann komme ich an dem Tag, an dem das Café öffnet, als Erste Kaffee trinken!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那咖啡店开门的那天，我就不来了。",
+                "words": [
+                  "那|na4",
+                  "咖啡|ka1 fei1",
+                  "店|dian4",
+                  "开|kai1",
+                  "门|men2",
+                  "的|de5",
+                  "那|na4",
+                  "天|tian1",
+                  "我|wo3",
+                  "就|jiu4",
+                  "不|bu4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "na4/ka1 fei1/dian4/kai1/men2/de5/na4/tian1 , wo3/jiu4/bu4/lai2/le5 .",
+                "de": "Dann komme ich am Eröffnungstag nicht.",
+                "why": "Lena freut sich für die Schwester."
+              },
+              {
+                "zh": "那我明天就去考公务员。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "去|qu4",
+                  "考|kao3",
+                  "公务员|gong1 wu4 yuan2"
+                ],
+                "spoken": "na4/wo3/ming2 tian1/jiu4/qu4/kao3/gong1 wu4 yuan2 .",
+                "de": "Dann mache ich morgen die Beamtenprüfung.",
+                "why": "Lena kann in China keine Beamtin werden."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h5-cv29-01",
+          "q": {
+            "id": "h5-cv29-q1",
+            "zh": "浩然每天几点起床？",
+            "words": [
+              "浩然|hao4 ran2",
+              "每|mei3",
+              "天|tian1",
+              "几|ji3",
+              "点|dian3",
+              "起床|qi3 chuang2"
+            ],
+            "spoken": "hao4 ran2/mei3/tian1/ji2/dian2/qi3 chuang2 ?",
+            "de": "Um wie viel Uhr steht Haoran jeden Tag auf?"
+          },
+          "options": [
+            {
+              "id": "h5-cv29-q1a",
+              "zh": "四点。",
+              "words": [
+                "四|si4",
+                "点|dian3"
+              ],
+              "spoken": "si4/dian3 .",
+              "de": "Um vier."
+            },
+            {
+              "id": "h5-cv29-q1b",
+              "zh": "七点。",
+              "words": [
+                "七|qi1",
+                "点|dian3"
+              ],
+              "spoken": "qi1/dian3 .",
+              "de": "Um sieben."
+            },
+            {
+              "id": "h5-cv29-q1c",
+              "zh": "十点。",
+              "words": [
+                "十|shi2",
+                "点|dian3"
+              ],
+              "spoken": "shi2/dian3 .",
+              "de": "Um zehn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wozu rät die Schwester Haoran?",
+          "options": [
+            "zur Beamtenprüfung",
+            "zu einem zweiten Laden",
+            "zu einem Studium in Deutschland"
+          ],
+          "answer": 0,
+          "at": "h5-cv29-03"
+        },
+        {
+          "type": "who",
+          "line": "h5-cv29-04"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv29-06",
+          "q": {
+            "id": "h5-cv29-q2",
+            "zh": "姐姐觉得当公务员有什么好处？",
+            "words": [
+              "姐姐|jie3 jie5",
+              "觉得|jue2 de5",
+              "当|dang1",
+              "公务员|gong1 wu4 yuan2",
+              "有|you3",
+              "什么|shen2 me5",
+              "好处|hao3 chu4"
+            ],
+            "spoken": "jie3 jie5/jue2 de5/dang1/gong1 wu4 yuan2/you3/shen2 me5/hao3 chu4 ?",
+            "de": "Welchen Vorteil hat es nach Meinung der Schwester, Beamtin zu sein?"
+          },
+          "options": [
+            {
+              "id": "h5-cv29-q2a",
+              "zh": "工作稳定，什么都不用担心。",
+              "words": [
+                "工作|gong1 zuo4",
+                "稳定|wen3 ding4",
+                "什么|shen2 me5",
+                "都|dou1",
+                "不用|bu2 yong4",
+                "担心|dan1 xin1"
+              ],
+              "spoken": "gong1 zuo4/wen3 ding4 , shen2 me5/dou1/bu2 yong4/dan1 xin1 .",
+              "de": "Die Stelle ist sicher, man muss sich um nichts sorgen."
+            },
+            {
+              "id": "h5-cv29-q2b",
+              "zh": "工资最高。",
+              "words": [
+                "工资|gong1 zi1",
+                "最|zui4",
+                "高|gao1"
+              ],
+              "spoken": "gong1 zi1/zui4/gao1 .",
+              "de": "Das Gehalt ist am höchsten."
+            },
+            {
+              "id": "h5-cv29-q2c",
+              "zh": "每天可以很晚起床。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "可以|ke3 yi3",
+                "很|hen3",
+                "晚|wan3",
+                "起床|qi3 chuang2"
+              ],
+              "spoken": "mei3/tian1/ke2 yi2/hen2/wan2/qi3 chuang2 .",
+              "de": "Man kann jeden Tag spät aufstehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv29-07",
+          "gap": 6,
+          "wrong": [
+            "在于|zai4 yu2",
+            "奋斗|fen4 dou4"
+          ]
+        },
+        {
+          "q": "Was braucht Haoran nach eigenen Worten?",
+          "options": [
+            "Freiheit",
+            "mehr Geld",
+            "einen ruhigen Bürojob"
+          ],
+          "answer": 0,
+          "at": "h5-cv29-07"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv29-11",
+          "at": "h5-cv29-13",
+          "q": {
+            "id": "h5-cv29-q3",
+            "zh": "姐姐其实想做什么？",
+            "words": [
+              "姐姐|jie3 jie5",
+              "其实|qi2 shi2",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "jie3 jie5/qi2 shi2/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was möchte die Schwester eigentlich tun?"
+          },
+          "options": [
+            {
+              "id": "h5-cv29-q3a",
+              "zh": "开一家小咖啡店，把爱人的画挂在墙上。",
+              "words": [
+                "开|kai1",
+                "一|yi1",
+                "家|jia1",
+                "小|xiao3",
+                "咖啡|ka1 fei1",
+                "店|dian4",
+                "把|ba3",
+                "爱人|ai4 ren5",
+                "的|de5",
+                "画|hua4",
+                "挂|gua4",
+                "在|zai4",
+                "墙|qiang2",
+                "上|shang4"
+              ],
+              "spoken": "kai1/yi4/jia1/xiao3/ka1 fei1/dian4 , ba3/ai4 ren5/de5/hua4/gua4/zai4/qiang2/shang5 .",
+              "de": "Ein kleines Café aufmachen und die Bilder ihres Mannes aufhängen."
+            },
+            {
+              "id": "h5-cv29-q3b",
+              "zh": "再考一次公务员。",
+              "words": [
+                "再|zai4",
+                "考|kao3",
+                "一|yi1",
+                "次|ci4",
+                "公务员|gong1 wu4 yuan2"
+              ],
+              "spoken": "zai4/kao3/yi2/ci4/gong1 wu4 yuan2 .",
+              "de": "Noch einmal die Beamtenprüfung machen."
+            },
+            {
+              "id": "h5-cv29-q3c",
+              "zh": "去德国读书。",
+              "words": [
+                "去|qu4",
+                "德国|de2 guo2",
+                "读书|du2 shu1"
+              ],
+              "spoken": "qu4/de2 guo2/du2 shu1 .",
+              "de": "In Deutschland studieren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist laut Haoran das Schwierigste an einem eigenen Laden?",
+          "options": [
+            "der Anfang",
+            "das Backen",
+            "die Kunden"
+          ],
+          "answer": 0,
+          "at": "h5-cv29-18"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv29-06",
+            "h5-cv29-09",
+            "h5-cv29-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "公务员|gong1 wu4 yuan2",
+            "自由|zi4 you2",
+            "稳定|wen3 ding4",
+            "条件|tiao2 jian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

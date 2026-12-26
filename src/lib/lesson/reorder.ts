@@ -9,17 +9,24 @@ export interface Box {
 }
 
 /**
- * Stelle, an der ein Baustein landet, wenn er bei (x, y) losgelassen wird: vor dem ersten Baustein, der nach dieser
- * Stelle kommt. Die Bausteine stehen zeilenweise von links nach rechts (`boxes` in dieser Reihenfolge, ohne den
- * gezogenen). Liegt der Punkt über einer Zeile, zählt die Mitte jedes Bausteins; liegt er darüber, kommt er davor.
+ * Stelle, an der ein Baustein landet, wenn seine Mitte bei (x, y) steht: Die Bausteine stehen zeilenweise von links
+ * nach rechts (`boxes` in dieser Reihenfolge, ohne den gezogenen). Es zählt die Zeile, deren Mitte am nächsten liegt,
+ * auch wenn der Punkt über oder unter dem Feld ist; in ihr landet er vor dem ersten Baustein, dessen Mitte rechts vom
+ * Punkt liegt, sonst hinter ihrem letzten. So muss man beim Dazwischenschieben nicht genau die Höhe der Zeile treffen.
  */
 export function dropIndex(boxes: readonly Box[], x: number, y: number): number {
-  for (let i = 0; i < boxes.length; i++) {
-    const b = boxes[i]
-    if (y < b.top) return i
-    if (y <= b.top + b.height && x < b.left + b.width / 2) return i
-  }
-  return boxes.length
+  if (!boxes.length) return 0
+  // Zeilen: aufeinanderfolgende Bausteine, deren Oberkanten nah beieinander liegen
+  const rows: { from: number; to: number; mid: number }[] = []
+  boxes.forEach((b, i) => {
+    const row = rows[rows.length - 1]
+    if (row && Math.abs(b.top - boxes[row.from].top) < b.height / 2) row.to = i
+    else rows.push({ from: i, to: i, mid: b.top + b.height / 2 })
+  })
+  let row = rows[0]
+  for (const r of rows) if (Math.abs(y - r.mid) < Math.abs(y - row.mid)) row = r
+  for (let i = row.from; i <= row.to; i++) if (x < boxes[i].left + boxes[i].width / 2) return i
+  return row.to + 1
 }
 
 /** Reihe, in der das Element an Stelle `from` an Stelle `to` steht (`to` gezählt in der Reihe ohne das Element) */

@@ -3342,6 +3342,311 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g810",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Der Renminbi (人民币)",
+      "summary": "Das Geld Chinas heißt 人民币 (rénmínbì) „Volksgeld“. Es wird seit dem 1. Dezember 1948 von der chinesischen Zentralbank, der 中国人民银行 (Zhōngguó Rénmín Yínháng), ausgegeben. Die Einheit ist der 元 (yuán), im Gespräch 块 (kuài). Ein Yuan hat zehn 角 (jiǎo), mündlich 毛 (máo), und ein 角 hat zehn 分 (fēn).",
+      "explain": [
+        "Heute gilt die fünfte Serie, die es seit 1999 gibt. Vorn ist auf allen Scheinen Mao Zedong zu sehen, hinten jeweils ein berühmter Ort: auf dem 1-Yuan-Schein drei kleine Steintürme im Westsee von Hangzhou, 三潭印月 (Sān tán yìn yuè), auf dem 100-Yuan-Schein die Große Halle des Volkes in Peking.",
+        "Seit dem 1. Oktober 2016 gehört der Renminbi zu den fünf Währungen, aus denen der Internationale Währungsfonds seine Sonderziehungsrechte berechnet, neben Dollar, Euro, Yen und Pfund. Im Alltag zahlen die meisten Menschen in China heute mit dem Handy; Scheine sieht man vor allem bei Älteren und in roten Umschlägen."
+      ],
+      "patterns": [
+        {
+          "form": "人民币 (rénmínbì)",
+          "de": "Renminbi, das Geld Chinas"
+        },
+        {
+          "form": "一块钱 (yí kuài qián)",
+          "de": "ein Yuan (im Gespräch)"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g811",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 401",
+      "title": "Daher: …，因而 …",
+      "summary": "因而 (yīn’ér) heißt „daher, folglich“. Zuerst steht der Grund, nach dem Komma folgt mit 因而 das Ergebnis. 房租太贵 (fángzū tài guì)，因而很多人住得很远 (yīn’ér hěn duō rén zhù de hěn yuǎn)。 Die Mieten sind zu teuer, daher wohnen viele weit draußen.",
+      "explain": [
+        "因而 klingt schriftlicher als 所以 (suǒyǐ). Man findet es in Berichten, Zeitungen und Vorträgen; im Gespräch sagt man meist 所以.",
+        "Oft steht vorn 由于 (yóuyú) „weil, da“: 由于下雨 (yóuyú xiàyǔ)，因而比赛改到了星期天 (yīn’ér bǐsài gǎi dào le xīngqītiān). 因为 (yīnwèi) … 因而 sagt man dagegen nicht; zu 因为 gehört 所以."
+      ],
+      "patterns": [
+        {
+          "form": "Grund，因而 (yīn’ér) + Ergebnis",
+          "de": "…, daher …"
+        },
+        {
+          "form": "由于 + Grund，因而 + Ergebnis",
+          "de": "da …, daher …"
+        }
+      ],
+      "examples": [
+        "h5-l132-s35",
+        "h5-l132-s36",
+        "h5-l132-s37"
+      ],
+      "pitfalls": [
+        "因而 steht vor dem Ergebnis, nicht vor dem Grund: nicht 因而房租太贵 (yīn’ér fángzū tài guì)，很多人住得很远 (hěn duō rén zhù de hěn yuǎn)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g812",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 350",
+      "title": "Wirklich und gar nicht: 的确, 简直, 绝对, 根本",
+      "summary": "Vier Wörter verstärken eine Aussage. 的确 (díquè) bestätigt: „tatsächlich, in der Tat“. 简直 (jiǎnzhí) übertreibt: „geradezu, einfach“. 绝对 (juéduì) heißt „absolut, ganz bestimmt“. 根本 (gēnběn) steht meist vor 不 oder 没: „überhaupt nicht, gar nicht“. 我根本没买 (wǒ gēnběn méi mǎi)。 Ich habe überhaupt nichts gekauft.",
+      "explain": [
+        "的确 gibt zu, was jemand anderes sagt oder was man sieht: 我的确买了很多 (wǒ díquè mǎi le hěn duō) „ich habe tatsächlich viel gekauft“. 简直 steht oft vor 太 … 了 oder einem Vergleich mit 像 (xiàng): 这简直是在抢钱 (zhè jiǎnzhí shì zài qiǎng qián) „das ist ja geradezu Raub“.",
+        "绝对 sagt, dass es keine Ausnahme gibt, oft mit 不: 我绝对不买 (wǒ juéduì bù mǎi) „ich kaufe es ganz bestimmt nicht“. 根本 sagt, dass schon die Grundlage fehlt: 你根本不需要 (nǐ gēnběn bù xūyào) „du brauchst es überhaupt nicht“."
+      ],
+      "patterns": [
+        {
+          "form": "的确 + Verb/Adjektiv",
+          "de": "tatsächlich, wirklich"
+        },
+        {
+          "form": "简直 + Übertreibung",
+          "de": "geradezu, einfach"
+        },
+        {
+          "form": "绝对 (不) + Verb",
+          "de": "absolut, ganz bestimmt (nicht)"
+        },
+        {
+          "form": "根本 + 不/没 + Verb",
+          "de": "überhaupt nicht, gar nicht"
+        }
+      ],
+      "examples": [
+        "h5-l133-s28",
+        "h5-l133-s31",
+        "h5-l133-s33"
+      ],
+      "pitfalls": [
+        "根本 ohne Verneinung klingt meist falsch: nicht 我根本喜欢 (wǒ gēnběn xǐhuan), sondern 我根本不喜欢 (wǒ gēnběn bù xǐhuan)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g813",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 358, 401, 402",
+      "title": "Gegenüberstellung: 所以, 因而, 从而, 可见",
+      "summary": "Alle vier stehen im zweiten Teil eines Satzes und verbinden ihn mit dem ersten. Sie unterscheiden sich darin, was folgt: eine Folge, das Ergebnis einer Handlung oder ein Schluss.",
+      "explain": [
+        "所以 (Lektion {lektion:h2-g32}) nennt die Folge eines Grundes, im Alltag wie im Text. 因而 (Lektion {lektion:h5-g811}) sagt dasselbe schriftlich, in Berichten und Vorträgen.",
+        "从而 (Lektion {lektion:h5-g392}) nennt, was man durch die Handlung im ersten Teil erreicht; danach folgt meist gleich ein Verb. 可见 (Lektion {lektion:h5-g753}) zieht aus einer Tatsache einen Schluss: Daran sieht man, dass …"
+      ],
+      "patterns": [
+        {
+          "form": "Grund，所以 / 因而 + Folge",
+          "de": "…, deshalb / daher …"
+        },
+        {
+          "form": "Handlung，从而 + Verb",
+          "de": "…, und dadurch …"
+        },
+        {
+          "form": "Tatsache，可见 + Schluss",
+          "de": "…, daran sieht man, dass …"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "所以",
+            "text": "Die Folge eines Grundes, das gewöhnliche „deshalb“.",
+            "sentence": "h5-l134-s38"
+          },
+          {
+            "label": "因而",
+            "text": "Dieselbe Folge, schriftlich, in Berichten und Vorträgen.",
+            "sentence": "h5-l134-s39"
+          },
+          {
+            "label": "从而",
+            "text": "Was man durch die Handlung davor erreicht.",
+            "sentence": "h5-l134-s40"
+          },
+          {
+            "label": "可见",
+            "text": "Ein Schluss aus einer Tatsache: Daran sieht man es.",
+            "sentence": "h5-l134-s41"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Die Leiterin erklärt im Gespräch ganz einfach, warum es dieses Jahr weniger Kaffee gibt.",
+            "answer": "h5-l134-s38",
+            "wrong": [
+              "h5-l134-s41"
+            ],
+            "why": "Ein Grund und seine Folge, im Gespräch gesagt: Das ist 所以. 可见 zieht einen Schluss aus einer Tatsache."
+          },
+          {
+            "situation": "In ihrem Bericht schreibt Lena, was die Firma für die Bauern getan und damit erreicht hat.",
+            "answer": "h5-l134-s40",
+            "wrong": [
+              "h5-l134-s39"
+            ],
+            "why": "Die Firma handelt und erreicht dadurch etwas: Das sagt 从而. 因而 nennt nur die Folge eines Grundes."
+          },
+          {
+            "situation": "Die Leiterin zeigt die Zahlen der letzten Jahre und schließt daraus, dass der Kaffee immer beliebter wird.",
+            "answer": "h5-l134-s41",
+            "wrong": [
+              "h5-l134-s40"
+            ],
+            "why": "Aus den Zahlen zieht sie einen Schluss: Das ist 可见. 从而 nennt, was man durch eine Handlung erreicht."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g840",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 396",
+      "title": "Entweder, oder: 或是 …，或是 …",
+      "summary": "或是 (huòshì) heißt „oder“. Doppelt gesetzt, vor zwei Möglichkeiten, heißt es „entweder … oder …“: Eine von beiden trifft zu. 毕业以后，我或是留在北京，或是回德国。 Nach dem Abschluss bleibe ich entweder in Peking oder gehe zurück nach Deutschland.",
+      "explain": [
+        "或是 steht jeweils vor dem Verb oder vor der ganzen Möglichkeit, das Subjekt steht davor: 他或是去，或是不去 (tā huòshì qù, huòshì bú qù) „er geht entweder hin oder nicht“. Es klingt etwas schriftlicher als 或者 (huòzhě), bedeutet aber dasselbe.",
+        "Auch einmal gesetzt verbindet 或是 zwei Wörter: 周末或是晚上 (zhōumò huòshì wǎnshang) „am Wochenende oder abends“. In Fragen nach „A oder B?“ steht dagegen 还是 (háishi): 你去还是我去？"
+      ],
+      "patterns": [
+        {
+          "form": "A 或是 V1，或是 V2",
+          "de": "A tut entweder V1 oder V2"
+        },
+        {
+          "form": "X 或是 Y",
+          "de": "X oder Y (eins von beiden)"
+        }
+      ],
+      "examples": [
+        "h5-l137-s33",
+        "h5-l137-s35",
+        "h5-l137-s36"
+      ],
+      "pitfalls": [
+        "In einer Frage „A oder B?“ steht 还是, nicht 或是: 你喝茶还是喝咖啡？"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g841",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die Beamtenprüfung (考公)",
+      "summary": "Eine Stelle im Staatsdienst gilt in China als besonders sicher. Wer Beamter oder Beamtin werden will, ein 公务员 (gōngwùyuán), muss eine schriftliche Prüfung bestehen. Das Lernen und Antreten dafür heißt kurz 考公 (kǎo gōng).",
+      "explain": [
+        "Die Prüfung für die Behörden des Staates heißt 国考 (guókǎo) und findet jedes Jahr Ende November statt. Für die Stellen des Jahres 2026 wurden 3,718 Millionen Bewerbungen zugelassen, auf 38.100 Stellen, im Schnitt etwa 98 auf eine Stelle. Seit dieser Runde darf man bis 38 Jahre alt sein, vorher galt 35. Dazu kommen die Prüfungen der Provinzen, 省考 (shěngkǎo).",
+        "Geprüft wird an einem Tag: vormittags allgemeine Fähigkeiten wie Rechnen, Lesen und Logik, kurz 行测 (xíngcè), nachmittags ein Aufsatz zu Fragen aus Politik und Gesellschaft, kurz 申论 (shēnlùn). Eine sichere Stelle nennt man im Alltag 铁饭碗 (tiě fànwǎn), „eiserne Reisschüssel“, weil sie nicht zerbricht."
+      ],
+      "patterns": [
+        {
+          "form": "考公务员 (kǎo gōngwùyuán)",
+          "de": "die Beamtenprüfung machen"
+        },
+        {
+          "form": "铁饭碗 (tiě fànwǎn)",
+          "de": "eine sichere Stelle, „eiserne Reisschüssel“"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g842",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 372",
+      "title": "So oder so: X是它，Y也是它",
+      "summary": "Mit X是它，Y也是它 sagt man, dass Gutes und Schweres von derselben Sache kommen: Man bekommt beides zusammen. 好是它 (hǎo shì tā)，坏也是它，你没有别的选择。 Das Gute kommt davon und das Schlechte auch, du hast keine andere Wahl.",
+      "explain": [
+        "X und Y sind meist Gegensätze aus einem Wort: 好 (hǎo) und 坏 (huài), 苦 (kǔ) und 甜 (tián), 累 (lèi) und 开心 (kāixīn). 它 (tā) steht für die Sache, über die man gerade spricht, etwa eine Stelle, einen Laden oder eine Entscheidung; sie wird meist vorher genannt.",
+        "Der Satz klingt fest, fast wie ein Spruch. Oft folgt ein Schluss: 你没有别的选择 (nǐ méiyǒu biéde xuǎnzé) „du hast keine andere Wahl“ oder 我不后悔 (wǒ bú hòuhuǐ) „ich bereue es nicht“."
+      ],
+      "patterns": [
+        {
+          "form": "X 是它，Y 也是它",
+          "de": "X und Y kommen beide von dieser Sache"
+        }
+      ],
+      "examples": [
+        "h5-l138-s20",
+        "h5-l138-s21",
+        "h5-l138-s22"
+      ],
+      "pitfalls": [
+        "Beide Hälften brauchen 是它: nicht 好是它 (hǎo shì tā)，坏也, sondern 好是它 (hǎo shì tā)，坏也是它."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g843",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 353",
+      "title": "Für, mit, als: 替, 同, 较",
+      "summary": "Drei Wörter, die vor einer Person oder Sache stehen wie eine Präposition. 替 (tì) heißt „für, an Stelle von“: 同事替我照顾狗。 Eine Kollegin kümmert sich für mich um den Hund. 同 (tóng) heißt „mit“ und „wie“: 我得同父母谈谈。 (wǒ děi tóng fùmǔ tántan) Ich muss mit meinen Eltern reden. 较 (jiào) heißt „im Vergleich zu“: 今年的学生较去年多。 Dieses Jahr gibt es mehr Studierende als letztes Jahr.",
+      "explain": [
+        "替 sagt, dass man etwas an Stelle eines anderen oder ihm zuliebe tut: 替我问好 (tì wǒ wènhǎo) „grüß von mir“, 我替你高兴 (wǒ tì nǐ gāoxìng) „ich freue mich für dich“. 同 bedeutet dasselbe wie 跟 (gēn) und 和 (hé), klingt aber schriftlicher: 同朋友商量 (tóng péngyou shāngliang) „mit Freunden besprechen“, 同德语一样 (tóng Déyǔ yíyàng) „genauso wie Deutsch“.",
+        "较 vor einem Vergleichspunkt bedeutet dasselbe wie 比 (bǐ), steht aber vor allem in Berichten und Zeitungen: 较去年增加了 (jiào qùnián zēngjiā le) „ist gegenüber dem Vorjahr gestiegen“. Danach folgt ein Adjektiv oder ein Verb wie 增加 (zēngjiā) oder 减少 (jiǎnshǎo)."
+      ],
+      "patterns": [
+        {
+          "form": "替 + Person + Verb",
+          "de": "für jemanden, an seiner Stelle etwas tun"
+        },
+        {
+          "form": "同 + Person + Verb",
+          "de": "mit jemandem etwas tun"
+        },
+        {
+          "form": "A 较 B + Adjektiv",
+          "de": "A ist im Vergleich zu B …"
+        }
+      ],
+      "examples": [
+        "h5-l139-s34",
+        "h5-l139-s32",
+        "h5-l139-s35"
+      ],
+      "pitfalls": [
+        "替 heißt „für“ nur im Sinn von „an Stelle von, jemandem zuliebe“. Für einen Zweck steht 为 (wèi): 为考试学习 (wèi kǎoshì xuéxí) „für die Prüfung lernen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
