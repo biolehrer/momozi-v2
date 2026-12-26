@@ -35,7 +35,6 @@ import {
   reeds,
   roof,
   scholarTree,
-  shophouse,
   sky,
   stall,
   steam,
@@ -125,6 +124,103 @@ function marketGate(cx: number, y: number, w: number, h: number): { red: string;
 }
 
 /**
+ * Lokal an der Nachtmarktstraße, nachts beleuchtet. `kind` 0 zweistöckiges Gasthaus mit Vordach, Laternenreihe, Gitterfenstern
+ * und senkrechtem Leuchtschild; 1 dreistöckiges Haus mit breitem Leuchtschild, Markise und Klimakästen, auf dem Dach ein
+ * Schild auf Stelzen; 2 niedrige Garküche mit offener Front, Laternentrauben und Menütafeln; 3 schmaler Turm mit Galerien
+ * auf jedem Stock und einer Laternenkette an der Ecke
+ */
+function nightShop(b: Bag, x: number, y: number, w: number, h: number, kind: number, H: number, r: () => number) {
+  const lanterns = (x0: number, x1: number, yy: number, s: number) => {
+    for (let lx = x0; lx <= x1 + 0.1; lx += Math.max(s * 1.3, (x1 - x0) / Math.max(1, Math.round((x1 - x0) / (s * 1.6))))) {
+      const l = hangLantern(lx, yy, s)
+      put(b, 'accent', l.red)
+      put(b, 'glow', l.gold)
+    }
+  }
+  const lattice = (wx: number, wy: number, ww: number, wh: number, lit: boolean) => {
+    put(b, lit ? 'glow' : 'arch', rect(wx, wy, ww, wh))
+    let d = ''
+    for (let q = 1; q < 4; q++) d += `M${f(wx + (q * ww) / 4)} ${f(wy)} v${f(wh)}`
+    d += `M${f(wx)} ${f(wy + wh / 2)} h${f(ww)}`
+    put(b, 'twig', d)
+  }
+  if (kind === 0) {
+    const g = h * 0.46
+    put(b, 'arch-far', rect(x, y - h, w, h))
+    put(b, 'glow', rect(x + w * 0.06, y - g * 0.86, w * 0.88, g * 0.86))
+    let d = ''
+    for (let q = 1; q < 6; q++) d += `M${f(x + w * 0.06 + (q * w * 0.88) / 6)} ${f(y - g * 0.86)} v${f(g * 0.5)}`
+    put(b, 'twig', d + `M${f(x + w * 0.06)} ${f(y - g * 0.36)} h${f(w * 0.88)}`)
+    put(b, 'roof', `M${f(x - H * 0.012)} ${f(y - g + H * 0.004)} L${f(x + w * 0.04)} ${f(y - g - H * 0.02)} H${f(x + w * 0.96)} L${f(x + w + H * 0.012)} ${f(y - g + H * 0.004)} Z`)
+    lanterns(x + w * 0.12, x + w * 0.88, y - g + H * 0.01, H * 0.022)
+    const n = Math.max(2, Math.round(w / (H * 0.06)))
+    for (let q = 0; q < n; q++) lattice(x + (w * (q + 0.2)) / n, y - h + (h - g) * 0.32, (w / n) * 0.6, (h - g) * 0.42, (q + Math.floor(x)) % 3 !== 1)
+    put(b, 'roof', roof(x + w / 2, y - h + 1, w * 1.18, H * 0.05))
+    put(b, 'inkfill', rect(x + w * 0.1, y - h - H * 0.052, w * 0.8, H * 0.007))
+    put(b, 'accent', rect(x + w * 0.83, y - h * 0.92, w * 0.12, h * 0.4))
+    put(b, 'glow', [0.2, 0.45, 0.7].map((u) => rect(x + w * 0.855, y - h * 0.92 + h * 0.4 * u - H * 0.007, w * 0.07, H * 0.012)).join(''))
+  } else if (kind === 1) {
+    put(b, 'arch-far', rect(x, y - h, w, h))
+    const fl = (h - H * 0.06) / 3
+    for (let k = 0; k < 2; k++) {
+      const fy = y - H * 0.06 - (k + 1) * fl
+      const n = Math.max(2, Math.round(w / (H * 0.035)))
+      for (let q = 0; q < n; q++) put(b, r() < 0.55 ? 'glow' : 'arch', rect(x + (w * (q + 0.22)) / n, fy + fl * 0.25, (w / n) * 0.56, fl * 0.5))
+      put(b, 'wall', rect(x + w * (k ? 0.08 : 0.78), fy + fl * 0.7, H * 0.018, H * 0.012))
+    }
+    put(b, 'accent', rect(x + w * 0.02, y - H * 0.06 - fl * 0.2, w * 0.96, H * 0.034))
+    const m = Math.max(2, Math.round(w / (H * 0.03)))
+    for (let q = 0; q < m; q++) put(b, 'glow', rect(x + w * 0.06 + (q * w * 0.88) / m, y - H * 0.06 - fl * 0.2 + H * 0.008, (w * 0.88) / m - H * 0.008, H * 0.018))
+    put(b, 'glow', rect(x + w * 0.05, y - H * 0.042, w * 0.9, H * 0.042))
+    let aw = ''
+    for (let q = 0; q < 6; q += 2) aw += rect(x + (q * w) / 6, y - H * 0.06, w / 6, H * 0.014)
+    put(b, 'accent', aw)
+    put(b, 'wall', rect(x, y - H * 0.06, w, H * 0.014))
+    put(b, 'roof', rect(x - H * 0.004, y - h - H * 0.006, w + H * 0.008, H * 0.008))
+    put(b, 'ink', `M${f(x + w * 0.25)} ${f(y - h)} v${f(-H * 0.018)} M${f(x + w * 0.75)} ${f(y - h)} v${f(-H * 0.018)}`)
+    put(b, 'halo', rect(x + w * 0.12, y - h - H * 0.06, w * 0.76, H * 0.05))
+    put(b, 'glow', rect(x + w * 0.18, y - h - H * 0.045, w * 0.64, H * 0.026))
+  } else if (kind === 2) {
+    const hh = h * 0.6
+    put(b, 'arch-far', rect(x, y - hh, w, hh))
+    put(b, 'roof', roof(x + w / 2, y - hh + 1, w * 1.2, H * 0.045))
+    put(b, 'glow', rect(x + w * 0.08, y - hh * 0.78, w * 0.84, hh * 0.78))
+    put(b, 'arch', rect(x + w * 0.08, y - hh * 0.3, w * 0.84, hh * 0.3))
+    put(b, 'wall', rect(x + w * 0.14, y - hh * 0.7, w * 0.2, hh * 0.28) + rect(x + w * 0.4, y - hh * 0.7, w * 0.2, hh * 0.28))
+    put(b, 'twig', `M${f(x + w * 0.17)} ${f(y - hh * 0.62)} h${f(w * 0.14)} M${f(x + w * 0.17)} ${f(y - hh * 0.54)} h${f(w * 0.12)} M${f(x + w * 0.43)} ${f(y - hh * 0.62)} h${f(w * 0.14)} M${f(x + w * 0.43)} ${f(y - hh * 0.54)} h${f(w * 0.1)}`)
+    const fg = figure(x + w * 0.75, y - hh * 0.3, H * 0.06, -1, 'steh')
+    put(b, 'ink', fg.body)
+    put(b, 'inkfill', fg.head)
+    put(b, 'twig', steam(x + w * 0.7, y - hh - H * 0.03, H * 0.08))
+    for (const sx of [x + w * 0.02, x + w * 0.98]) for (let q = 0; q < 3; q++) {
+      const l = hangLantern(sx + (q - 1) * H * 0.014, y - hh * 0.92 + q * H * 0.026, H * 0.022)
+      put(b, 'accent', l.red)
+      put(b, 'glow', l.gold)
+    }
+  } else {
+    put(b, 'arch-far', rect(x, y - h, w, h))
+    const fl = h / 3
+    for (let k = 0; k < 3; k++) {
+      const fy = y - (k + 1) * fl
+      lattice(x + w * 0.12, fy + fl * 0.22, w * 0.76, fl * 0.5, k !== 1 || r() < 0.5)
+      if (k > 0) {
+        let rail = `M${f(x - H * 0.008)} ${f(fy + fl - H * 0.004)} h${f(w + H * 0.016)} M${f(x - H * 0.008)} ${f(fy + fl - H * 0.02)} h${f(w + H * 0.016)}`
+        for (let q = 0; q <= 8; q++) rail += `M${f(x - H * 0.008 + (q * (w + H * 0.016)) / 8)} ${f(fy + fl - H * 0.02)} v${f(H * 0.016)}`
+        put(b, 'twig', rail)
+        put(b, 'roof', `M${f(x - H * 0.014)} ${f(fy + fl - H * 0.02)} L${f(x + w * 0.1)} ${f(fy + fl - H * 0.034)} H${f(x + w * 0.9)} L${f(x + w + H * 0.014)} ${f(fy + fl - H * 0.02)} Z`)
+      }
+    }
+    put(b, 'roof', roof(x + w / 2, y - h + 1, w * 1.25, H * 0.06))
+    put(b, 'ink', `M${f(x + w * 0.5)} ${f(y - h - H * 0.06)} v${f(-H * 0.02)}`)
+    for (let q = 0; q < 5; q++) {
+      const l = hangLantern(x + w + H * 0.006, y - h * 0.92 + q * h * 0.18, H * 0.02)
+      put(b, 'accent', l.red)
+      put(b, 'glow', l.gold)
+    }
+  }
+}
+
+/**
  * HSK 5, Rolle 17, Lenas Schwester in Peking: Sommernacht auf dem Nachtmarkt. Hinter dem Tor eine Gasse mit
  * Ladenhäusern, roten Laternen an den Traufen und Ständen unter gestreiften Dächern; Lichterketten an Stangen, Rauch vom
  * Grill; dahinter blass die Hochhäuser. Unten Zuckerbilder am Strohpfosten, Spieße, Fächer und Gedränge
@@ -144,27 +240,21 @@ function nachtmarkt(c: Ctx) {
   add(out, 'far', far.body)
   add(out, 'halo', far.lit)
   const gx = between(c, W * 0.5)
-  const t = newTown()
   const b: Bag = {}
-  const styles: FacadeStyle[] = ['paar', 'raster', 'bogen', 'hoch', 'band']
-  const tops: TopKind[] = ['ziegel', 'schwung', 'flach', 'schild', 'ziegel', 'pult']
-  let si = Math.floor(r() * 5)
-  let ti = Math.floor(r() * 6)
+  const sb: Bag = {}
   let g = 0
   // eine Gruppe Ladenhäuser: zwei, drei Stockwerke, unten helle Läden, rote Laternen an der Traufe des Ladens
+  // eine Gruppe Lokale, nie dieselbe Art nebeneinander; vor manchen stehen Stände (sie werden später gezeichnet)
+  const order = [0, 1, 3, 2, 1, 0, 2, 3, 1, 2]
+  let oi = Math.floor(r() * order.length)
   const shops = (x0: number, n: number) => {
     let x = x0
     for (let k = 0; k < n; k++) {
-      const w = H * (0.09 + r() * 0.06)
-      const h = H * (0.1 + r() * 0.07)
-      house(t, x, y0, w, h, H, r, styles[si++ % styles.length], tops[ti++ % tops.length], true, 0.35)
-      const ey = y0 - H * 0.04
-      for (let lx = x + w * 0.2; lx < x + w * 0.85; lx += w * 0.32) {
-        const l = hangLantern(lx, ey - H * 0.012, H * 0.026)
-        put(b, 'accent', l.red)
-        put(b, 'glow', l.gold)
-      }
-      x += w + H * 0.004
+      const kind = order[oi++ % order.length]
+      const w = H * (kind === 3 ? 0.09 + r() * 0.02 : kind === 2 ? 0.12 + r() * 0.03 : 0.13 + r() * 0.05)
+      const h = H * (kind === 3 ? 0.27 + r() * 0.04 : kind === 1 ? 0.2 + r() * 0.05 : 0.17 + r() * 0.04)
+      nightShop(sb, x, y0, w, h, kind, H, r)
+      x += w + H * (kind === 3 ? 0.02 : 0.006)
     }
     return x
   }
@@ -215,7 +305,10 @@ function nachtmarkt(c: Ctx) {
       x = gx + H * 0.34 + 2
       continue
     }
-    x = g % 2 ? stalls(x, 3 + Math.floor(r() * 3)) : shops(x, 2 + Math.floor(r() * 2))
+    // Lokale, vor jedem zweiten Abschnitt eine Reihe Stände unter Lichterketten
+    const x0 = x
+    x = shops(x, 2 + (g % 2))
+    if (g % 2 === 0 && x - x0 > H * 0.25) stalls(x0 + H * 0.03, Math.max(2, Math.floor((x - x0 - H * 0.06) / (H * 0.095))))
     // ab und zu ein Baum in der Lücke, nachts nur als Schatten
     if (g % 3 === 2) {
       gapTrees(b, x + H * 0.03, y0, 1 + Math.floor(r() * 2), H, r, (k) => (k % 2 ? 'sophora' : 'platane'))
@@ -281,7 +374,7 @@ function nachtmarkt(c: Ctx) {
   const ven = figure(kx + H * 0.08, y0 + H * 0.004, H * 0.07, -1, 'steh')
   put(inner, 'ink', ven.body)
   put(inner, 'inkfill', ven.head)
-  drawTown(c, t)
+  flush(c, sb, ['halo', 'arch-far', 'arch', 'glow', 'wall', 'twig', 'roof', 'inkfill', 'ink', 'accent'])
   flush(c, b, ['ink', 'leaf', 'twig', 'inkfill', 'wall', 'accent', 'glow'])
   flush(c, inner, ['halo', 'ink', 'leaf', 'accent', 'wall', 'glow', 'inkfill'])
   add(out, 'accent', gt.red + lanR)
@@ -424,6 +517,82 @@ function pomTree(b: Bag, x: number, y: number, h: number, r: () => number) {
 }
 
 /**
+ * Haus in Guanzhong mit halbem Dach (房子半边盖): hohe Lehmwand nach außen, das Pultdach fällt zum Hof; Holztür mit
+ * Spruchbändern und 福-Raute, Gitterfenster mit Papier, Firstziegel, Chilischnüre und Maiskolben an der Wand
+ */
+function guanzhongHouse(b: Bag, x: number, y: number, w: number, h: number, left: boolean, k: number, H: number) {
+  put(b, 'arch-far', rect(x, y - h, w, h))
+  put(b, 'roof', rect(x, y - h * 0.14, w, h * 0.14))
+  const hi = y - h - H * 0.045
+  const lo = y - h + H * 0.006
+  put(b, 'roof', left ? `M${f(x - H * 0.008)} ${f(hi)} L${f(x + w + H * 0.012)} ${f(lo)} V${f(y - h)} H${f(x - H * 0.008)} Z` : `M${f(x + w + H * 0.008)} ${f(hi)} L${f(x - H * 0.012)} ${f(lo)} V${f(y - h)} H${f(x + w + H * 0.008)} Z`)
+  let tiles = ''
+  for (let q = 1; q < 9; q++) {
+    const tx = x + (w * q) / 9
+    const u = left ? (tx - x) / w : (x + w - tx) / w
+    tiles += `M${f(tx)} ${f(hi + u * (lo - hi) + H * 0.002)} V${f(y - h)}`
+  }
+  put(b, 'twig', tiles)
+  put(b, 'inkfill', left ? rect(x - H * 0.01, hi - H * 0.006, H * 0.016, H * 0.012) : rect(x + w - H * 0.006, hi - H * 0.006, H * 0.016, H * 0.012))
+  if (k % 2 === 0) {
+    // Tür mit Spruchbändern, Querband und 福-Raute
+    const dx = x + w * 0.38
+    const dw = w * 0.24
+    put(b, 'roof', rect(dx, y - h * 0.72, dw, h * 0.72))
+    put(b, 'twig', `M${f(dx + dw / 2)} ${f(y - h * 0.72)} V${f(y)}`)
+    put(b, 'accent', rect(dx - w * 0.07, y - h * 0.72, w * 0.05, h * 0.62) + rect(dx + dw + w * 0.02, y - h * 0.72, w * 0.05, h * 0.62) + rect(dx - w * 0.04, y - h * 0.82, dw + w * 0.08, h * 0.07))
+    put(b, 'accent', `M${f(dx + dw / 2)} ${f(y - h * 0.6)} l${f(h * 0.07)} ${f(h * 0.07)} l${f(-h * 0.07)} ${f(h * 0.07)} l${f(-h * 0.07)} ${f(-h * 0.07)} Z`)
+    put(b, 'wall', rect(x + w * 0.08, y - h * 0.68, w * 0.2, h * 0.3) + rect(x + w * 0.72, y - h * 0.68, w * 0.2, h * 0.3))
+    put(b, 'twig', [x + w * 0.08, x + w * 0.72].map((wx) => `M${f(wx + w * 0.1)} ${f(y - h * 0.68)} v${f(h * 0.3)} M${f(wx)} ${f(y - h * 0.53)} h${f(w * 0.2)}`).join(''))
+  } else {
+    // Hofmauerseite: kleines hohes Fenster, Chilischnur und Mais an der Wand
+    put(b, 'wall', rect(x + w * 0.6, y - h * 0.78, w * 0.18, h * 0.2))
+    let chili = ''
+    for (let q = 0; q < 7; q++) chili += circle(x + w * 0.2, y - h * 0.82 + q * h * 0.08, h * 0.035)
+    put(b, 'accent', chili)
+    put(b, 'ink', `M${f(x + w * 0.2)} ${f(y - h * 0.88)} v${f(h * 0.06)}`)
+    let corn = ''
+    for (let q = 0; q < 5; q++) corn += `M${f(x + w * (0.32 + q * 0.05))} ${f(y - h * 0.86)} l${f(H * 0.005)} ${f(H * 0.03)} l${f(H * 0.005)} ${f(-H * 0.03)} Z`
+    put(b, 'glow', corn)
+  }
+}
+
+/** neues Dorfhaus mit zwei Stockwerken: weiße Fliesen, Balkon mit Geländer, rotes Eisentor, flaches Dach mit Brüstung */
+function villageVilla(b: Bag, x: number, y: number, w: number, h: number, H: number) {
+  put(b, 'wall', rect(x, y - h, w, h))
+  put(b, 'roof', rect(x - H * 0.006, y - h - H * 0.01, w + H * 0.012, H * 0.012) + rect(x, y - h * 0.5, w, H * 0.008))
+  const n = Math.max(2, Math.round(w / (H * 0.045)))
+  for (let q = 0; q < n; q++) {
+    const wx = x + (w * (q + 0.25)) / n
+    put(b, 'arch', rect(wx, y - h * 0.86, (w / n) * 0.5, h * 0.22))
+    put(b, 'twig', `M${f(wx + (w / n) * 0.25)} ${f(y - h * 0.86)} v${f(h * 0.22)}`)
+  }
+  let rail = `M${f(x)} ${f(y - h * 0.58)} H${f(x + w)}`
+  for (let q = 0; q <= 10; q++) rail += `M${f(x + (q * w) / 10)} ${f(y - h * 0.58)} V${f(y - h * 0.5)}`
+  put(b, 'twig', rail)
+  put(b, 'accent', rect(x + w * 0.3, y - h * 0.42, w * 0.4, h * 0.42))
+  put(b, 'twig', `M${f(x + w * 0.5)} ${f(y - h * 0.42)} V${f(y)}`)
+  put(b, 'glow', rect(x + w * 0.42, y - h * 0.46, w * 0.16, h * 0.03))
+  put(b, 'arch', rect(x + w * 0.06, y - h * 0.38, w * 0.18, h * 0.2) + rect(x + w * 0.76, y - h * 0.38, w * 0.18, h * 0.2))
+}
+
+/** Granatapfelstand am Straßenrand (临潼石榴): Schirm, Tisch mit roten Haufen, Körbe, die Verkäuferin auf dem Hocker */
+function pomStand(b: Bag, x: number, y: number, H: number) {
+  put(b, 'ink', `M${f(x)} ${f(y)} V${f(y - H * 0.11)}` + table(x, y, H * 0.12, H * 0.04))
+  put(b, 'accent', `M${f(x - H * 0.09)} ${f(y - H * 0.1)} Q${f(x)} ${f(y - H * 0.15)} ${f(x + H * 0.09)} ${f(y - H * 0.1)} Z`)
+  put(b, 'snow', `M${f(x - H * 0.09)} ${f(y - H * 0.1)} Q${f(x - H * 0.045)} ${f(y - H * 0.13)} ${f(x)} ${f(y - H * 0.132)} V${f(y - H * 0.1)} Z`)
+  put(b, 'arch', rect(x - H * 0.06, y - H * 0.044, H * 0.12, H * 0.006))
+  let fruit = ''
+  for (let q = 0; q < 9; q++) fruit += circle(x - H * 0.045 + (q % 5) * H * 0.022 + (q > 4 ? H * 0.011 : 0), y - H * 0.052 - (q > 4 ? H * 0.014 : 0), H * 0.01)
+  for (const bx of [x + H * 0.08, x + H * 0.11]) fruit += circle(bx, y - H * 0.022, H * 0.009) + circle(bx + H * 0.012, y - H * 0.024, H * 0.009)
+  put(b, 'accent', fruit)
+  put(b, 'arch', rect(x + H * 0.07, y - H * 0.02, H * 0.06, H * 0.02))
+  const fg = figure(x - H * 0.1, y, H * 0.08, 1, 'sitz')
+  put(b, 'ink', fg.body + stool(x - H * 0.1, y, H * 0.07))
+  put(b, 'inkfill', fg.head)
+}
+
+/**
  * HSK 5, Rolle 18, Die Tonkrieger in Xi’an: die große Bogenhalle über Grube 1, aufgeschnitten, darin Reihen von Kriegern
  * zwischen Erdwällen und vorn ein Gespann; dahinter der Li-Berg, Lössterrassen mit Höhlenwohnungen und Granatäpfeln.
  * Unten eine Reisegruppe mit Fähnchen, ein Granatapfelverkäufer, eine Werkstatt für kleine Krieger
@@ -452,69 +621,70 @@ function tonkrieger(c: Ctx) {
   add(out, 'farline', edge)
   const b: Bag = {}
   let g = 0
+  const seq = [0, 3, 1, 2, 4, 0, 2, 1, 3, 4, 2]
+  let si = Math.floor(r() * seq.length)
   for (let x = 20 + r() * 40; x < W; g++) {
     if (Math.abs(x - hx) < hw * 0.62) {
       x = hx + hw * 0.62 + 2
       continue
     }
-    const kind = g % 3
+    const kind = seq[si++ % seq.length]
     if (kind === 0) {
-      // Dorf in Guanzhong: Häuser mit halbem Dach (房子半边盖), hohe Lehmwand nach außen, das Dach fällt zum Hof;
-      // rote Spruchbänder an der Tür, ein Torhaus, dazwischen eine Pappel
-      const n = 3 + Math.floor(r() * 2)
+      // Dorf in Guanzhong: Häuser mit halbem Dach, abwechselnd Tür- und Wandseite, am Ende eine Pappel
+      const n = 2 + (g % 2)
       for (let k = 0; k < n; k++) {
-        const w = H * (0.08 + r() * 0.04)
-        const h = H * (0.06 + r() * 0.03)
-        const left = (k + g) % 2 === 0
-        put(b, 'arch-far', rect(x, y0 - h, w, h))
-        const hi = y0 - h - H * 0.035
-        put(b, 'roof', left ? `M${f(x - H * 0.006)} ${f(hi)} L${f(x + w + H * 0.008)} ${f(y0 - h + H * 0.004)} V${f(y0 - h)} H${f(x - H * 0.006)} Z` : `M${f(x + w + H * 0.006)} ${f(hi)} L${f(x - H * 0.008)} ${f(y0 - h + H * 0.004)} V${f(y0 - h)} H${f(x + w + H * 0.006)} Z`)
-        let tiles = ''
-        for (let q = 1; q < 6; q++) {
-          const tx = x + (w * q) / 6
-          const ty = left ? hi + ((tx - x) / w) * (y0 - h - hi) : hi + ((x + w - tx) / w) * (y0 - h - hi)
-          tiles += `M${f(tx)} ${f(ty)} V${f(y0 - h)}`
-        }
-        put(b, 'twig', tiles)
-        if (k === 1) {
-          put(b, 'roof', rect(x + w * 0.35, y0 - h * 0.7, w * 0.3, h * 0.7))
-          put(b, 'accent', rect(x + w * 0.27, y0 - h * 0.7, w * 0.05, h * 0.6) + rect(x + w * 0.68, y0 - h * 0.7, w * 0.05, h * 0.6) + rect(x + w * 0.32, y0 - h * 0.8, w * 0.36, h * 0.07))
-        } else put(b, 'wall', rect(x + w * 0.3, y0 - h * 0.7, w * 0.4, h * 0.3))
-        if (k === n - 1 && r() < 0.6) {
-          // Maiskolben zum Trocknen an der Wand
-          let corn = ''
-          for (let q = 0; q < 4; q++) corn += `M${f(x + w * (0.12 + q * 0.06))} ${f(y0 - h * 0.9)} l${f(H * 0.004)} ${f(H * 0.02)} l${f(H * 0.004)} ${f(-H * 0.02)} Z`
-          put(b, 'glow', corn)
-        }
-        x += w + H * 0.004
+        const w = H * (0.12 + r() * 0.04)
+        guanzhongHouse(b, x, y0, w, H * (0.09 + r() * 0.03), (k + g) % 2 === 0, k + g, H)
+        x += w + H * 0.006
       }
       gapTrees(b, x + H * 0.03, y0, 1, H, r, () => 'pappel')
       x += H * 0.06
     } else if (kind === 1) {
-      // Höhlenwohnungen in der Wand der oberen Stufe, davor eine Lehmmauer mit Tor und ein Kaki-Baum
-      const n = 2 + Math.floor(r() * 2)
-      const cw = H * 0.075
+      // Höhlenwohnungen in der Wand der oberen Stufe: Bögen mit Gitterfenstern und Scherenschnitten, Tür, davor die
+      // Lehmmauer des Hofs mit Torhaus und ein Granatapfelbaum
+      const n = 2 + (g % 2)
+      const cw = H * 0.1
       for (let k = 0; k < n; k++) {
-        const cv = cave(x + k * cw * 1.35, ty2 + H * 0.004, cw, H * 0.065)
+        const cx = x + k * cw * 1.3
+        const cv = cave(cx, ty2 + H * 0.004, cw, H * 0.085)
         put(b, 'arch', cv.hole)
+        put(b, 'snow', `M${f(cx + cw * 0.1)} ${f(ty2 - H * 0.03)} V${f(ty2 - H * 0.05)} A${f(cw * 0.4)} ${f(H * 0.032)} 0 0 1 ${f(cx + cw * 0.9)} ${f(ty2 - H * 0.05)} V${f(ty2 - H * 0.03)} Z`)
         put(b, 'roof', cv.lattice + cv.cap)
-        put(b, 'accent', rect(x + k * cw * 1.35 + cw * 0.28, ty2 - H * 0.026, cw * 0.06, H * 0.02) + rect(x + k * cw * 1.35 + cw * 0.66, ty2 - H * 0.026, cw * 0.06, H * 0.02))
+        put(b, 'accent', circle(cx + cw * 0.3, ty2 - H * 0.055, H * 0.006) + circle(cx + cw * 0.7, ty2 - H * 0.055, H * 0.006))
+        put(b, 'accent', rect(cx + cw * 0.28, ty2 - H * 0.03, cw * 0.06, H * 0.026) + rect(cx + cw * 0.66, ty2 - H * 0.03, cw * 0.06, H * 0.026))
       }
-      const ww = n * cw * 1.35 + H * 0.04
-      put(b, 'arch-far', rect(x - H * 0.02, y0 - H * 0.03, ww, H * 0.03))
-      put(b, 'roof', rect(x - H * 0.024, y0 - H * 0.036, ww + H * 0.008, H * 0.008) + rect(x + ww * 0.45, y0 - H * 0.028, H * 0.02, H * 0.028))
-      pomTree(b, x + ww * 0.8, y0 - H * 0.004, H * 0.11, r)
+      const ww = n * cw * 1.3 + H * 0.04
+      put(b, 'arch-far', rect(x - H * 0.02, y0 - H * 0.04, ww, H * 0.04))
+      put(b, 'roof', rect(x - H * 0.024, y0 - H * 0.046, ww + H * 0.008, H * 0.008))
+      put(b, 'arch-far', rect(x + ww * 0.42, y0 - H * 0.06, H * 0.05, H * 0.06))
+      put(b, 'roof', roof(x + ww * 0.42 + H * 0.025, y0 - H * 0.06 + 1, H * 0.08, H * 0.025) + rect(x + ww * 0.42 + H * 0.012, y0 - H * 0.045, H * 0.026, H * 0.045))
+      put(b, 'accent', rect(x + ww * 0.42 + H * 0.004, y0 - H * 0.045, H * 0.006, H * 0.04) + rect(x + ww * 0.42 + H * 0.04, y0 - H * 0.045, H * 0.006, H * 0.04))
+      pomTree(b, x + ww * 0.84, y0 - H * 0.004, H * 0.15, r)
       x += ww
+    } else if (kind === 2) {
+      // Granatapfelgarten (临潼石榴) hinter einer niedrigen Mauer, am Rand eine Zypresse
+      const n = 2 + (g % 3)
+      put(b, 'arch-far', rect(x - H * 0.03, y0 - H * 0.025, n * H * 0.1 + H * 0.02, H * 0.025))
+      for (let k = 0; k < n; k++) pomTree(b, x + k * H * 0.1, y0 - H * 0.02 - (k % 2) * H * 0.008, H * (0.15 + r() * 0.04), r)
+      gapTrees(b, x + n * H * 0.1, y0, 1, H, r, () => 'zypresse')
+      x += n * H * 0.1 + H * 0.06
+    } else if (kind === 3) {
+      // neues Dorfhaus mit Balkon, daneben ein Guanzhong-Haus
+      const w = H * (0.14 + r() * 0.03)
+      villageVilla(b, x, y0, w, H * (0.14 + r() * 0.03), H)
+      x += w + H * 0.008
+      const w2 = H * 0.12
+      guanzhongHouse(b, x, y0, w2, H * 0.1, false, 0, H)
+      x += w2
     } else {
-      // Granatapfelgarten (临潼石榴): runde Kronen voller Früchte, am Rand eine Zypresse
-      const n = 2 + Math.floor(r() * 3)
-      for (let k = 0; k < n; k++) pomTree(b, x + k * H * 0.085, y0 + H * 0.004 - (k % 2) * H * 0.008, H * (0.11 + r() * 0.03), r)
-      gapTrees(b, x + n * H * 0.085, y0, 1, H, r, () => 'zypresse')
-      x += n * H * 0.085 + H * 0.06
+      // Granatäpfel am Straßenrand unter einem Schirm, dahinter Pappeln
+      gapTrees(b, x, y0, 2, H, r, () => 'pappel')
+      pomStand(b, x + H * 0.2, y0, H)
+      x += H * 0.34
     }
-    x += H * (0.06 + r() * 0.1)
+    x += H * (0.06 + r() * 0.08)
   }
-  flush(c, b, ['arch-far', 'arch', 'roof', 'twig', 'wall', 'ink', 'leaf', 'accent', 'glow'])
+  flush(c, b, ['arch-far', 'wall', 'arch', 'snow', 'roof', 'twig', 'ink', 'leaf', 'accent', 'glow'])
   // die Halle über Grube 1 von innen: ein flaches Stahlgewölbe auf Seitenwänden, darunter die Grube mit Erdwällen und
   // Reihen von Kriegern, vorn ein Gespann und die Galerie mit Besuchern
   const x0 = hx - hw / 2
@@ -680,6 +850,101 @@ function camel(x: number, y: number, s: number, dir = 1): { body: string; legs: 
   return { body, legs }
 }
 
+/** Reiter auf dem Kamel (Sattel zwischen den Höckern): Rumpf, Kopf und Kopftuch als Fläche, sitzt auf dem Körper auf */
+function camelRider(x: number, y: number, s: number, dir: number): string {
+  const sx = x - dir * s * 0.14
+  const sy = y - s * 0.62
+  const top = sy - s * 0.3
+  const body = `M${f(sx - s * 0.07)} ${f(sy)} L${f(sx - s * 0.05)} ${f(top)} L${f(sx + s * 0.06)} ${f(top)} L${f(sx + s * 0.08)} ${f(sy)} Z`
+  const leg = `M${f(sx - s * 0.02)} ${f(sy)} l${f(dir * s * 0.1)} ${f(s * 0.14)} l${f(dir * s * 0.03)} 0 l${f(-dir * s * 0.07)} ${f(-s * 0.16)} Z`
+  return body + leg + circle(sx, top - s * 0.08, s * 0.085) + `M${f(sx - s * 0.1)} ${f(top - s * 0.1)} h${f(s * 0.2)} l${f(-s * 0.04)} ${f(-s * 0.05)} h${f(-s * 0.12)} Z`
+}
+
+/**
+ * Wüstencamp am Fuß der Dünen: weiße Rundzelte und Spitzzelte mit erleuchteten Eingängen, ein offenes Teppichzelt mit
+ * Kissen, Lichterketten zwischen Fahnenmasten, das Lagerfeuer mit Gästen; Kamele ruhen liegend daneben
+ */
+function desertCamp(b: Bag, x: number, y: number, H: number, r: () => number): number {
+  let cx = x
+  const kinds = [0, 1, 2, 0, 1]
+  const poles: number[] = [cx - H * 0.02]
+  for (let k = 0; k < kinds.length; k++) {
+    const kind = kinds[k]
+    if (kind === 0) {
+      // Rundzelt: Wand, Kuppel, Zierband, Tür mit Licht
+      const w = H * (0.1 + r() * 0.02)
+      const h = H * 0.05
+      put(b, 'wall', rect(cx, y - h, w, h) + `M${f(cx - H * 0.004)} ${f(y - h)} Q${f(cx + w / 2)} ${f(y - h - H * 0.06)} ${f(cx + w + H * 0.004)} ${f(y - h)} Z`)
+      put(b, 'accent', rect(cx, y - h, w, H * 0.007) + rect(cx + w / 2 - H * 0.004, y - h - H * 0.052, H * 0.008, H * 0.01))
+      put(b, 'glow', rect(cx + w * 0.38, y - h * 0.8, w * 0.24, h * 0.8))
+      put(b, 'twig', `M${f(cx + w * 0.15)} ${f(y - h * 0.15)} v${f(-h * 0.5)} M${f(cx + w * 0.85)} ${f(y - h * 0.15)} v${f(-h * 0.5)}`)
+      put(b, 'halo', circle(cx + w / 2, y - h * 0.3, H * 0.05))
+      cx += w + H * 0.03
+    } else if (kind === 1) {
+      // Spitzzelt mit Abspannleinen
+      const w = H * 0.08
+      const h = H * 0.075
+      put(b, 'wall', `M${f(cx)} ${f(y)} L${f(cx + w / 2)} ${f(y - h)} L${f(cx + w)} ${f(y)} Z`)
+      put(b, 'glow', `M${f(cx + w * 0.36)} ${f(y)} L${f(cx + w / 2)} ${f(y - h * 0.5)} L${f(cx + w * 0.64)} ${f(y)} Z`)
+      put(b, 'twig', `M${f(cx + w / 2)} ${f(y - h)} L${f(cx - w * 0.2)} ${f(y)} M${f(cx + w / 2)} ${f(y - h)} L${f(cx + w * 1.2)} ${f(y)} M${f(cx + w / 2)} ${f(y - h)} v${f(-H * 0.012)}`)
+      cx += w + H * 0.04
+    } else {
+      // offenes Teppichzelt: Dach auf vier Stangen, Teppich, Kissen, Teetisch, zwei Gäste
+      const w = H * 0.2
+      const h = H * 0.07
+      put(b, 'roof', `M${f(cx - H * 0.01)} ${f(y - h)} Q${f(cx + w / 2)} ${f(y - h - H * 0.03)} ${f(cx + w + H * 0.01)} ${f(y - h)} L${f(cx + w)} ${f(y - h + H * 0.012)} H${f(cx)} Z`)
+      let scal = ''
+      for (let q = 0; q < 8; q++) scal += `M${f(cx + (q * w) / 8)} ${f(y - h + H * 0.012)} q${f(w / 16)} ${f(H * 0.01)} ${f(w / 8)} 0`
+      put(b, 'twig', scal + [0, 0.33, 0.66, 1].map((q) => `M${f(cx + q * w)} ${f(y - h + H * 0.012)} V${f(y)}`).join(''))
+      put(b, 'accent', rect(cx + w * 0.04, y - H * 0.006, w * 0.92, H * 0.006) + rect(cx + w * 0.1, y - H * 0.016, H * 0.02, H * 0.01) + rect(cx + w * 0.78, y - H * 0.016, H * 0.02, H * 0.01))
+      put(b, 'arch', rect(cx + w * 0.42, y - H * 0.02, w * 0.16, H * 0.006))
+      put(b, 'glow', circle(cx + w * 0.5, y - h + H * 0.03, H * 0.008))
+      put(b, 'halo', circle(cx + w * 0.5, y - h * 0.5, H * 0.07))
+      for (const [dx, d] of [
+        [0.28, 1],
+        [0.72, -1],
+      ]) {
+        const fg = figure(cx + w * dx, y - H * 0.006, H * 0.06, d, 'sitz')
+        put(b, 'ink', fg.body)
+        put(b, 'inkfill', fg.head)
+      }
+      cx += w + H * 0.03
+    }
+    poles.push(cx - H * 0.015)
+  }
+  // Fahnenmasten mit Lichterketten dazwischen
+  for (let k = 0; k < poles.length; k++) {
+    const px = poles[k]
+    put(b, 'ink', `M${f(px)} ${f(y)} V${f(y - H * 0.14)}`)
+    if (k % 2 === 0) put(b, 'accent', `M${f(px)} ${f(y - H * 0.14)} l${f(H * 0.03)} ${f(H * 0.008)} l${f(-H * 0.03)} ${f(H * 0.01)} Z`)
+    if (k > 0) {
+      const ls = lightString(poles[k - 1], y - H * 0.12, px, y - H * 0.12, H * 0.025, 6)
+      put(b, 'twig', ls.line)
+      put(b, 'glow', ls.lights)
+    }
+  }
+  // Lagerfeuer mit Gästen
+  const fx = cx + H * 0.06
+  put(b, 'halo', circle(fx, y - H * 0.02, H * 0.08))
+  put(b, 'glow', `M${f(fx - H * 0.015)} ${f(y)} Q${f(fx - H * 0.012)} ${f(y - H * 0.03)} ${f(fx)} ${f(y - H * 0.045)} Q${f(fx + H * 0.012)} ${f(y - H * 0.03)} ${f(fx + H * 0.015)} ${f(y)} Z`)
+  put(b, 'accent', `M${f(fx - H * 0.008)} ${f(y)} Q${f(fx)} ${f(y - H * 0.025)} ${f(fx + H * 0.008)} ${f(y)} Z`)
+  put(b, 'ink', `M${f(fx - H * 0.025)} ${f(y)} l${f(H * 0.05)} ${f(-H * 0.008)} M${f(fx + H * 0.025)} ${f(y)} l${f(-H * 0.05)} ${f(-H * 0.008)}`)
+  for (const [dx, d] of [
+    [-0.06, 1],
+    [0.06, -1],
+  ]) {
+    const fg = figure(fx + H * dx, y, H * 0.065, d, 'sitz')
+    put(b, 'ink', fg.body)
+    put(b, 'inkfill', fg.head)
+  }
+  // zwei liegende Kamele
+  for (const dx of [0.14, 0.25]) {
+    const kx = fx + H * dx
+    put(b, 'inkfill', `M${f(kx - H * 0.04)} ${f(y)} Q${f(kx - H * 0.035)} ${f(y - H * 0.04)} ${f(kx - H * 0.015)} ${f(y - H * 0.03)} Q${f(kx)} ${f(y - H * 0.045)} ${f(kx + H * 0.018)} ${f(y - H * 0.028)} Q${f(kx + H * 0.03)} ${f(y - H * 0.03)} ${f(kx + H * 0.036)} ${f(y - H * 0.05)} l${f(H * 0.014)} 0 l0 ${f(H * 0.008)} l${f(-H * 0.008)} 0 Q${f(kx + H * 0.04)} ${f(y - H * 0.01)} ${f(kx + H * 0.03)} ${f(y)} Z`)
+  }
+  return fx + H * 0.3
+}
+
 /** Düne: flache Luvseite, steile Leeseite, scharfer Kamm; gibt auch einen Punkt auf der Luvseite (für die Karawane) */
 function dune(x: number, y: number, w: number, h: number, dir: number): { body: string; crest: string; at: (t: number) => { x: number; y: number } } {
   const cx = x + dir * w * 0.12
@@ -736,8 +1001,7 @@ function dunhuang(c: Ctx) {
   // nahe Dünen mit Kamm, nicht vor der Felswand; auf der höchsten die Karawane
   let near = ''
   let crests = ''
-  let best: ReturnType<typeof dune> | null = null
-  let bestH = -Infinity
+  const cand: { d: ReturnType<typeof dune>; score: number; x: number; h: number }[] = []
   for (let x = -H * 0.2 + r() * 40; x < W + H * 0.3; x += H * (0.55 + r() * 0.4)) {
     if (Math.abs(x - mx) < H * 0.95 || Math.abs(x - lx) < H * 0.25) continue
     const h = H * (0.15 + r() * 0.12)
@@ -745,27 +1009,57 @@ function dunhuang(c: Ctx) {
     near += d.body
     crests += d.crest
     const score = h - Math.abs(x - W * 0.72) * 0.05
-    if (score > bestH && Math.abs(x - lx) > H * 0.5 && x < W - H * 0.9) {
-      bestH = score
-      best = d
-    }
+    cand.push({ d, score, x, h })
   }
+  const ok = cand.filter((q) => Math.abs(q.x - lx) > H * 0.5 && q.x < W - H * 0.9 && q.x > H * 0.6).sort((a, b) => b.score - a.score)
+  const best = ok[0]?.d ?? null
+  const ladder = cand.filter((q) => (!ok[0] || Math.abs(q.x - ok[0].x) > H * 0.9) && Math.abs(q.x - lx) > H * 0.4 && q.x > H * 0.3 && q.x < W - H * 0.6).sort((a, b) => b.h - a.h)[0]?.d ?? null
   add(out, 'arch-far', near)
   add(out, 'farline', crests)
   if (best) {
     let cb = ''
     let cl = ''
-    let men = ''
+    const dir = best.at(0.9).x > best.at(0.1).x ? 1 : -1
     for (let k = 0; k < 5; k++) {
-      const p = best.at(0.35 + k * 0.1)
-      const dir = best.at(0.9).x > best.at(0.1).x ? 1 : -1
-      const cm = camel(p.x, p.y + H * 0.002, H * 0.075, dir)
+      const p = best.at(0.3 + k * 0.11)
+      const s = H * 0.09
+      const cm = camel(p.x, p.y + H * 0.002, s, dir)
       cb += cm.body
       cl += cm.legs
-      if (k % 2 === 0) men += circle(p.x - dir * H * 0.005, p.y - H * 0.079, H * 0.01) + `M${f(p.x - dir * H * 0.005)} ${f(p.y - H * 0.07)} v${f(H * 0.022)}`
+      if (k % 2 === 0) cb += camelRider(p.x, p.y + H * 0.002, s, dir)
+      if (k > 0) {
+        const q = best.at(0.3 + (k - 1) * 0.11)
+        cl += `M${f(q.x - dir * s * 0.4)} ${f(q.y - s * 0.5)} Q${f((p.x + q.x) / 2)} ${f((p.y + q.y) / 2 - s * 0.45)} ${f(p.x + dir * s * 0.62)} ${f(p.y - s * 0.8)}`
+      }
     }
-    add(out, 'inkfill', cb + men)
-    add(out, 'ink', cl)
+    // der Führer vorn
+    const lead = best.at(0.3 + 5 * 0.11)
+    const fg = figure(lead.x, lead.y + H * 0.002, H * 0.065, dir, 'geh')
+    add(out, 'inkfill', cb + fg.head)
+    add(out, 'ink', cl + fg.body)
+  }
+  // die Holzleiter auf eine zweite Düne, mit Lampen, kleine Gestalten steigen hinauf
+  if (ladder) {
+    let rails = ''
+    let rungs = ''
+    let lamps = ''
+    let climbers = ''
+    for (let k = 0; k <= 24; k++) {
+      const p = ladder.at(0.12 + k * 0.035)
+      const q = ladder.at(0.12 + (k + 1) * 0.035)
+      if (k < 24) rails += `M${f(p.x)} ${f(p.y + H * 0.006)} L${f(q.x)} ${f(q.y + H * 0.006)}`
+      rungs += `M${f(p.x - H * 0.006)} ${f(p.y + H * 0.008)} h${f(H * 0.012)}`
+      if (k % 4 === 0) lamps += circle(p.x, p.y - H * 0.004, H * 0.006)
+      if (k === 7 || k === 15) {
+        const fg = figure(p.x, p.y + H * 0.004, H * 0.05, ladder.at(0.9).x > ladder.at(0.1).x ? 1 : -1, 'geh')
+        climbers += fg.head
+        rails += fg.body
+      }
+    }
+    add(out, 'ink', rails)
+    add(out, 'roof', rungs)
+    add(out, 'glow', lamps)
+    add(out, 'inkfill', climbers)
   }
   // der Mondsichelsee mit Schilf und dem Pavillon am Südufer
   const lw = H * 0.8
@@ -830,6 +1124,23 @@ function dunhuang(c: Ctx) {
   add(out, 'roof', roofs)
   // Pappeln vor der Wand, in kleinen Gruppen
   for (const dx of [-0.42, -0.25, 0.2, 0.38]) gapTrees(b, mx + dx * cw, y0, 2 + Math.floor(r() * 2), H, r, () => 'pappel')
+  // das Wüstencamp: dort, wo weder Felswand noch See sind, möglichst weit rechts
+  const camp: Bag = {}
+  const campW = H * 1.15
+  let cx0 = -1
+  for (let x = H * 0.1; x + campW < W - H * 0.6; x += H * 0.05) {
+    const free = x > mx + cw / 2 + H * 0.05 || x + campW < mx - cw / 2 - H * 0.05
+    const lake = x > lx + lw * 0.75 || x + campW < lx - lw * 0.75
+    if (free && lake) cx0 = x
+  }
+  if (cx0 >= 0) {
+    // auf einer flachen Sandstufe, damit es über dem Bodennebel steht
+    const py = y0 - H * 0.07
+    add(out, 'arch-far', `M${f(cx0 - H * 0.12)} ${f(y0)} Q${f(cx0 - H * 0.06)} ${f(py)} ${f(cx0 + H * 0.05)} ${f(py)} H${f(cx0 + campW - H * 0.05)} Q${f(cx0 + campW + H * 0.06)} ${f(py)} ${f(cx0 + campW + H * 0.12)} ${f(y0)} Z`)
+    add(out, 'farline', `M${f(cx0 - H * 0.06)} ${f(py + H * 0.012)} Q${f(cx0)} ${f(py)} ${f(cx0 + H * 0.05)} ${f(py)} H${f(cx0 + campW - H * 0.05)}`)
+    desertCamp(camp, cx0, py, H, r)
+  }
+  flush(c, camp, ['halo', 'wall', 'roof', 'arch', 'twig', 'glow', 'accent', 'ink', 'inkfill'])
   flush(c, b, ['ink', 'leaf'])
   lowLand(c)
   const Y = H * 0.975
@@ -1010,6 +1321,138 @@ function baoziShop(b: Bag, cx: number, y: number, H: number): { door: number; le
   return { door, left: x, right: x + w }
 }
 
+/** Fenster mit Gitter: Papierfläche, Kreuzsprosse */
+function latticeWin(b: Bag, x: number, y: number, w: number, h: number) {
+  put(b, 'wall', rect(x, y, w, h))
+  put(b, 'twig', `M${f(x + w / 2)} ${f(y)} v${f(h)} M${f(x)} ${f(y + h / 2)} h${f(w)}`)
+}
+/** Laterne unter der Traufe: Schnur, rote Kugel, Quaste */
+function eaveLantern(b: Bag, x: number, y: number, s: number) {
+  put(b, 'twig', `M${f(x)} ${f(y)} v${f(s * 0.8)} M${f(x)} ${f(y + s * 2.2)} v${f(s * 0.7)}`)
+  put(b, 'accent', `M${f(x - s * 0.7)} ${f(y + s * 1.5)} a${f(s * 0.7)} ${f(s * 0.7)} 0 1 0 ${f(s * 1.4)} 0 a${f(s * 0.7)} ${f(s * 0.7)} 0 1 0 ${f(-s * 1.4)} 0 Z`)
+}
+
+/**
+ * Häuser der Gasse um den Baozi-Laden. `kind` 0 zweistöckiges Lokal mit Balkon, Wäsche und Markise, 1 dreistöckiges
+ * Wohnhaus über einem Laden mit Rollgitter, Klimageräten, senkrechtem Schild und Wassertank, 2 niedrige Nudelküche mit
+ * tiefer Traufe, Laternen und Türvorhang, 3 Obstladen mit Stufengiebel, Bogenfenstern und Kisten, 4 Torhaus mit Hofmauer
+ */
+function laneShop(b: Bag, x: number, y: number, w: number, h: number, kind: number, H: number) {
+  put(b, 'arch-far', kind === 4 ? rect(x, y - h * 0.62, w, h * 0.62) : rect(x, y - h, w, h))
+  if (kind === 0) {
+    const h1 = h * 0.46
+    put(b, 'glow', rect(x + w * 0.06, y - h1 * 0.82, w * 0.56, h1 * 0.82))
+    let doors = ''
+    for (let q = 1; q < 4; q++) doors += `M${f(x + w * 0.06 + (q * w * 0.56) / 4)} ${f(y - h1 * 0.82)} v${f(h1 * 0.82)}`
+    put(b, 'twig', doors)
+    put(b, 'arch', rect(x + w * 0.1, y - h1 * 0.34, w * 0.48, h1 * 0.34))
+    latticeWin(b, x + w * 0.7, y - h1 * 0.78, w * 0.22, h1 * 0.42)
+    put(b, 'accent', `M${f(x - w * 0.03)} ${f(y - h1)} H${f(x + w * 1.03)} L${f(x + w * 1.0)} ${f(y - h1 + H * 0.022)} H${f(x)} Z`)
+    let st = ''
+    for (let q = 0; q < 8; q += 2) st += rect(x - w * 0.03 + (q * w * 1.06) / 8, y - h1, (w * 1.06) / 8, H * 0.022)
+    put(b, 'snow', st)
+    put(b, 'roof', rect(x + w * 0.18, y - h1 - H * 0.032, w * 0.64, H * 0.026))
+    let ch = ''
+    for (let q = 0; q < 4; q++) ch += rect(x + w * (0.24 + q * 0.14), y - h1 - H * 0.027, w * 0.08, H * 0.016)
+    put(b, 'glow', ch)
+    // Balkon oben: Platte, Geländer, zwei Fenster, eine Wäschestange
+    const by = y - h * 0.58
+    put(b, 'roof', rect(x - H * 0.006, by, w + H * 0.012, H * 0.007))
+    let rail = `M${f(x - H * 0.006)} ${f(by - H * 0.026)} H${f(x + w + H * 0.006)}`
+    for (let q = 0; q <= 12; q++) rail += `M${f(x - H * 0.006 + (q * (w + H * 0.012)) / 12)} ${f(by - H * 0.026)} V${f(by)}`
+    latticeWin(b, x + w * 0.12, y - h * 0.86, w * 0.26, h * 0.2)
+    latticeWin(b, x + w * 0.6, y - h * 0.86, w * 0.26, h * 0.2)
+    put(b, 'twig', rail)
+    put(b, 'ink', `M${f(x + w * 0.05)} ${f(by - H * 0.05)} H${f(x + w * 0.95)}`)
+    put(b, 'snow', rect(x + w * 0.12, by - H * 0.05, w * 0.1, H * 0.025) + rect(x + w * 0.5, by - H * 0.05, w * 0.08, H * 0.02))
+    put(b, 'accent', rect(x + w * 0.3, by - H * 0.05, w * 0.12, H * 0.03) + rect(x + w * 0.68, by - H * 0.05, w * 0.1, H * 0.022))
+    put(b, 'roof', roof(x + w / 2, y - h + 1, w * 1.14, H * 0.048))
+  } else if (kind === 1) {
+    const h1 = h * 0.3
+    put(b, 'wall', rect(x + w * 0.06, y - h1 * 0.85, w * 0.88, h1 * 0.4))
+    let sh = ''
+    for (let q = 1; q < 5; q++) sh += `M${f(x + w * 0.06)} ${f(y - h1 * 0.85 + q * h1 * 0.08)} h${f(w * 0.88)}`
+    put(b, 'twig', sh)
+    put(b, 'glow', rect(x + w * 0.06, y - h1 * 0.45, w * 0.88, h1 * 0.45))
+    put(b, 'roof', rect(x, y - h1, w, H * 0.01))
+    for (let row = 0; row < 2; row++) {
+      const wy = y - h1 - (row + 1) * h * 0.3 + h * 0.06
+      for (let q = 0; q < 3; q++) {
+        latticeWin(b, x + w * (0.08 + q * 0.3), wy, w * 0.22, h * 0.16)
+        if ((q + row) % 2 === 0) {
+          put(b, 'arch', rect(x + w * (0.1 + q * 0.3), wy + h * 0.18, w * 0.16, h * 0.06))
+          put(b, 'twig', `M${f(x + w * (0.12 + q * 0.3))} ${f(wy + h * 0.21)} h${f(w * 0.12)}`)
+        }
+      }
+      put(b, 'roof', rect(x, wy - h * 0.04, w, H * 0.005))
+    }
+    put(b, 'roof', rect(x + w - H * 0.022, y - h * 0.9, H * 0.02, h * 0.5))
+    let sq = ''
+    for (let q = 0; q < 4; q++) sq += rect(x + w - H * 0.018, y - h * 0.87 + q * h * 0.11, H * 0.012, h * 0.07)
+    put(b, 'glow', sq)
+    put(b, 'roof', rect(x - H * 0.004, y - h - H * 0.01, w + H * 0.008, H * 0.012))
+    put(b, 'arch', rect(x + w * 0.62, y - h - H * 0.045, w * 0.24, H * 0.03))
+    put(b, 'ink', `M${f(x + w * 0.65)} ${f(y - h - H * 0.015)} v${f(-H * 0.004)} M${f(x + w * 0.83)} ${f(y - h - H * 0.015)} v${f(-H * 0.004)}`)
+  } else if (kind === 2) {
+    put(b, 'glow', rect(x + w * 0.1, y - h * 0.82, w * 0.8, h * 0.82))
+    put(b, 'accent', rect(x + w * 0.36, y - h * 0.82, w * 0.13, h * 0.38) + rect(x + w * 0.51, y - h * 0.82, w * 0.13, h * 0.38))
+    put(b, 'wall', rect(x + w * 0.14, y - h * 0.7, w * 0.16, h * 0.3) + rect(x + w * 0.7, y - h * 0.7, w * 0.16, h * 0.3))
+    let menu = ''
+    for (let q = 1; q < 4; q++) menu += `M${f(x + w * 0.16)} ${f(y - h * 0.7 + q * h * 0.075)} h${f(w * 0.12)} M${f(x + w * 0.72)} ${f(y - h * 0.7 + q * h * 0.075)} h${f(w * 0.12)}`
+    put(b, 'twig', menu)
+    put(b, 'arch', rect(x + w * 0.1, y - h * 0.22, w * 0.8, h * 0.22))
+    const sb = steamers(x + w * 0.16, y - h * 0.22, H * 0.04, 3)
+    put(b, 'wall', sb.baskets)
+    put(b, 'twig', sb.bands)
+    put(b, 'roof', roof(x + w / 2, y - h + 1, w * 1.3, H * 0.06) + rect(x - w * 0.1, y - h, w * 1.2, H * 0.008))
+    let raf = ''
+    for (let q = 0; q <= 10; q++) raf += `M${f(x - w * 0.1 + (q * w * 1.2) / 10)} ${f(y - h + H * 0.008)} v${f(H * 0.006)}`
+    put(b, 'twig', raf)
+    eaveLantern(b, x + w * 0.05, y - h + H * 0.012, H * 0.011)
+    eaveLantern(b, x + w * 0.95, y - h + H * 0.012, H * 0.011)
+    put(b, 'twig', steam(x + w * 0.22, y - h * 0.4, H * 0.05))
+  } else if (kind === 3) {
+    const h1 = h * 0.45
+    put(b, 'wall', rect(x + w * 0.06, y - h1 * 0.85, w * 0.6, h1 * 0.6))
+    let shelf = ''
+    for (let q = 1; q < 3; q++) shelf += rect(x + w * 0.06, y - h1 * 0.85 + (q * h1 * 0.6) / 3, w * 0.6, H * 0.003)
+    put(b, 'arch', shelf)
+    put(b, 'roof', rect(x + w * 0.74, y - h1 * 0.85, w * 0.18, h1 * 0.85))
+    put(b, 'roof', `M${f(x - w * 0.02)} ${f(y - h1)} H${f(x + w * 1.02)} L${f(x + w * 0.98)} ${f(y - h1 + H * 0.02)} H${f(x + w * 0.02)} Z`)
+    // Kisten mit Obst vor dem Laden
+    for (let q = 0; q < 3; q++) {
+      const kx = x + w * (0.04 + q * 0.2)
+      put(b, 'arch', rect(kx, y - H * 0.022, w * 0.17, H * 0.022))
+      put(b, 'accent', circle(kx + w * 0.04, y - H * 0.025, H * 0.007) + circle(kx + w * 0.09, y - H * 0.027, H * 0.007) + circle(kx + w * 0.135, y - H * 0.025, H * 0.007))
+    }
+    for (let q = 0; q < 3; q++) {
+      const wx = x + w * (0.1 + q * 0.29)
+      const ww = w * 0.2
+      const wy = y - h * 0.62
+      put(b, 'wall', `M${f(wx)} ${f(wy + h * 0.2)} V${f(wy)} A${f(ww / 2)} ${f(ww / 2)} 0 0 1 ${f(wx + ww)} ${f(wy)} V${f(wy + h * 0.2)} Z`)
+      put(b, 'twig', `M${f(wx + ww / 2)} ${f(wy - ww / 2)} V${f(wy + h * 0.2)} M${f(wx)} ${f(wy + h * 0.06)} h${f(ww)}`)
+    }
+    put(b, 'roof', rect(x - H * 0.004, y - h - H * 0.006, w + H * 0.008, H * 0.01) + rect(x + w * 0.2, y - h - H * 0.04, w * 0.6, H * 0.036) + rect(x + w * 0.35, y - h - H * 0.055, w * 0.3, H * 0.02))
+    put(b, 'accent', rect(x + w * 0.24, y - h - H * 0.034, w * 0.52, H * 0.022))
+  } else {
+    // Hofmauer mit Abdeckziegeln und Zierfenster, in der Mitte das Torhaus
+    put(b, 'roof', rect(x - H * 0.004, y - h * 0.62 - H * 0.01, w + H * 0.008, H * 0.012))
+    latticeWin(b, x + w * 0.08, y - h * 0.48, w * 0.14, w * 0.14)
+    latticeWin(b, x + w * 0.78, y - h * 0.48, w * 0.14, w * 0.14)
+    const gx = x + w * 0.32
+    const gw = w * 0.36
+    put(b, 'arch-far', rect(gx, y - h, gw, h))
+    put(b, 'roof', roof(gx + gw / 2, y - h + 1, gw * 1.5, H * 0.05))
+    put(b, 'accent', rect(gx + gw * 0.18, y - h * 0.72, gw * 0.64, h * 0.72))
+    put(b, 'twig', `M${f(gx + gw / 2)} ${f(y - h * 0.72)} V${f(y)}`)
+    put(b, 'ink', circle(gx + gw * 0.4, y - h * 0.36, H * 0.004) + circle(gx + gw * 0.6, y - h * 0.36, H * 0.004))
+    put(b, 'roof', rect(gx + gw * 0.12, y - h * 0.84, gw * 0.76, h * 0.1))
+    put(b, 'arch', rect(gx - gw * 0.1, y - H * 0.01, gw * 1.2, H * 0.01))
+    eaveLantern(b, gx - gw * 0.05, y - h + H * 0.004, H * 0.012)
+    eaveLantern(b, gx + gw * 1.05, y - h + H * 0.004, H * 0.012)
+  }
+}
+
 /**
  * HSK 5, Rolle 20, Kontrolle im Baozi-Laden: Augustnachmittag vor dem Gewitter. In der Mitte Haorans Laden, vor der Tür
  * der Herd mit dem hohen Turm aus Dampfkörben, Haoran in weißer Schürze und die Prüferin mit Mappe; links im Hof
@@ -1071,9 +1514,11 @@ function dampfkoerbe(c: Ctx) {
   put(fr, 'ink', pr.body)
   put(fr, 'inkfill', pr.head)
   put(fr, 'wall', rect(pr.hand.x - H * 0.014, pr.hand.y - H * 0.008, H * 0.024, H * 0.03))
-  // die Gasse links und rechts: Ladenhäuser in Gruppen, nie zwei gleiche nebeneinander, Bäume in den Lücken
-  const t = newTown()
-  const kinds = [0, 3, 1, 4, 2, 3, 0, 4, 1, 2]
+  // die Gasse links und rechts: Ladenhäuser in Gruppen aus fünf Bauarten, nie zwei gleiche nebeneinander, Bäume in den Lücken
+  const lane: Bag = {}
+  const kinds = [0, 2, 1, 4, 3, 0, 1, 2, 3, 4, 1, 3]
+  const hs = [0.19, 0.25, 0.12, 0.18, 0.12]
+  const ws = [0.15, 0.13, 0.15, 0.14, 0.22]
   const trees: ('platane' | 'weide' | 'sophora' | 'pappel')[] = ['platane', 'weide', 'sophora', 'platane', 'pappel', 'weide']
   let ki = Math.floor(r() * kinds.length)
   let g = 0
@@ -1087,34 +1532,15 @@ function dampfkoerbe(c: Ctx) {
     const n = 2 + (g % 2)
     for (let k = 0; k < n && x < W + 20; k++) {
       const kind = kinds[ki++ % kinds.length]
-      const w = H * (0.12 + r() * 0.05)
+      const w = H * (ws[kind] + r() * 0.03)
       if (x + w > keepL - H * 0.1 && x < keepR) break
-      if (kind <= 2) {
-        const h = H * (kind === 2 ? 0.2 : 0.15 + r() * 0.03)
-        const s = shophouse(x, y0, w, h, r, kind)
-        put(b, 'arch-far', s.wall)
-        put(b, 'roof', s.roof)
-        put(b, 'wall', s.glow)
-        put(b, 'accent', s.sign)
-        put(b, 'twig', s.rail)
-      } else if (kind === 3) {
-        house(t, x, y0, w, H * (0.13 + r() * 0.04), H, r, pick(r, ['paar', 'raster', 'balkon'] as FacadeStyle[]), pick(r, ['ziegel', 'schild', 'flach'] as TopKind[]), true, 0.04)
-      } else {
-        // einstöckiger Laden mit Ziegeldach und Vordach, davor ein kleiner Korbstapel
-        put(b, 'arch-far', rect(x, y0 - H * 0.085, w, H * 0.085))
-        put(b, 'roof', roof(x + w / 2, y0 - H * 0.083, w * 1.12, H * 0.045))
-        put(b, 'wall', rect(x + w * 0.1, y0 - H * 0.06, w * 0.5, H * 0.045))
-        put(b, 'accent', rect(x + w * 0.66, y0 - H * 0.075, w * 0.22, H * 0.016))
-        const st = steamers(x + w * 0.68, y0, H * 0.035, 3)
-        put(fr, 'wall', st.baskets)
-        put(fr, 'twig', st.bands)
-      }
-      x += w + H * 0.004
+      laneShop(lane, x, y0, w, H * (hs[kind] + r() * 0.03), kind, H)
+      x += w + H * (kind === 2 || kind === 4 ? 0.02 : 0.006)
     }
     gapTrees(b, x + H * 0.05, y0, 1 + (g % 2), H, r, (k) => trees[(g + k) % trees.length])
     x += H * (0.2 + r() * 0.1)
   }
-  drawTown(c, t)
+  flush(c, lane, ['arch-far', 'roof', 'glow', 'wall', 'arch', 'inkfill', 'twig', 'accent', 'snow', 'ink'])
   flush(c, b, ['arch-far', 'roof', 'wall', 'arch', 'inkfill', 'twig', 'accent', 'glow', 'snow', 'ink', 'leaf'])
   flush(c, fr, ['ink', 'arch', 'inkfill', 'glow', 'wall', 'water', 'twig', 'snow'])
   lowLand(c)
@@ -1180,6 +1606,7 @@ function dampfkoerbe(c: Ctx) {
  * mit doppeltem Dach
  */
 function oldShop(b: Bag, x: number, y: number, w: number, h: number, kind: number) {
+  if (kind >= 3) return oldShopMore(b, x, y, w, h, kind)
   const lower = kind === 1 ? h : h * 0.52
   put(b, 'arch-far', rect(x, y - h, w, h))
   // Gittertüren unten
@@ -1236,6 +1663,97 @@ function oldShop(b: Bag, x: number, y: number, w: number, h: number, kind: numbe
   }
 }
 
+/** schwarzes Schild mit goldenen Zeichen */
+function shopSign(b: Bag, cx: number, y: number, w: number, h: number, n = 3) {
+  put(b, 'inkfill', rect(cx - w / 2, y, w, h))
+  let ch = ''
+  for (let k = 0; k < n; k++) ch += rect(cx - w / 2 + w * ((k + 0.5) / n) - w * 0.06, y + h * 0.25, w * 0.12, h * 0.5)
+  put(b, 'glow', ch)
+}
+/** bemalter Balken: grünes Band mit roten und goldenen Punkten */
+function paintedBeam(b: Bag, x: number, y: number, w: number, h: number) {
+  put(b, 'leaf', rect(x, y, w, h))
+  let dots = ''
+  let gold = ''
+  for (let dx = x + h, k = 0; dx < x + w - h * 0.5; dx += h * 1.4, k++) {
+    if (k % 2) gold += circle(dx, y + h / 2, h * 0.26)
+    else dots += circle(dx, y + h / 2, h * 0.26)
+  }
+  put(b, 'accent', dots)
+  put(b, 'glow', gold)
+}
+
+/**
+ * Weitere Läden der Liulichang: 3 Steinfront aus der Republikzeit mit Torbogen, Mondfenstern und Brüstung, 4 offene
+ * Veranda mit roten Säulen, an der Rückwand hängen Rollbilder, 5 zweistöckiger Eckpavillon mit spitzem Zeltdach
+ */
+function oldShopMore(b: Bag, x: number, y: number, w: number, h: number, kind: number) {
+  put(b, 'arch-far', rect(x, y - h, w, h))
+  if (kind === 3) {
+    const aw = w * 0.34
+    const ax = x + (w - aw) / 2
+    const ah = h * 0.62
+    put(b, 'roof', `M${f(ax)} ${f(y)} V${f(y - ah + aw / 2)} A${f(aw / 2)} ${f(aw / 2)} 0 0 1 ${f(ax + aw)} ${f(y - ah + aw / 2)} V${f(y)} Z`)
+    put(b, 'glow', rect(ax + aw * 0.12, y - ah * 0.62, aw * 0.34, ah * 0.62) + rect(ax + aw * 0.54, y - ah * 0.62, aw * 0.34, ah * 0.62))
+    put(b, 'arch', rect(ax - w * 0.04, y - h, w * 0.04, h) + rect(ax + aw, y - h, w * 0.04, h) + rect(x, y - h * 0.08, w, h * 0.08))
+    for (const mx of [x + w * 0.16, x + w * 0.84]) {
+      put(b, 'wall', circle(mx, y - h * 0.5, w * 0.09))
+      put(b, 'arch', rect(mx - 0.6, y - h * 0.5 - w * 0.09, 1.2, w * 0.18) + rect(mx - w * 0.09, y - h * 0.5 - 0.6, w * 0.18, 1.2))
+    }
+    // Gesims mit Zahnschnitt, Brüstung, Schild über dem Bogen
+    put(b, 'arch', rect(x - w * 0.03, y - h - h * 0.05, w * 1.06, h * 0.05))
+    let dent = ''
+    for (let dx = x; dx < x + w; dx += w / 14) dent += rect(dx, y - h, w / 28, h * 0.035)
+    put(b, 'roof', dent + rect(x + w * 0.04, y - h - h * 0.17, w * 0.92, h * 0.12))
+    put(b, 'arch', rect(x + w * 0.3, y - h - h * 0.26, w * 0.4, h * 0.1))
+    shopSign(b, x + w / 2, y - h * 0.86, w * 0.56, h * 0.12, 4)
+  } else if (kind === 4) {
+    put(b, 'wall', rect(x + w * 0.04, y - h * 0.82, w * 0.92, h * 0.6))
+    // Rollbilder an der Rückwand: Stäbe, Bildfläche, ein paar Pinselstriche
+    let bars = ''
+    let ink = ''
+    const n = Math.max(3, Math.round(w / (h * 0.28)))
+    for (let k = 0; k < n; k++) {
+      const sx = x + w * 0.08 + (k * w * 0.84) / n
+      const sw = (w * 0.84) / n - h * 0.06
+      bars += rect(sx - 1, y - h * 0.78, sw + 2, h * 0.025) + rect(sx - 1, y - h * 0.32, sw + 2, h * 0.025)
+      ink += k % 2 ? `M${f(sx + sw * 0.2)} ${f(y - h * 0.4)} q${f(sw * 0.3)} ${f(-h * 0.2)} ${f(sw * 0.6)} ${f(-h * 0.1)} l0 ${f(h * 0.1)} Z` : rect(sx + sw * 0.42, y - h * 0.7, sw * 0.16, h * 0.32)
+    }
+    put(b, 'roof', bars)
+    put(b, 'inkfill', ink)
+    put(b, 'roof', rect(x, y - h * 0.2, w, h * 0.06))
+    let cols = ''
+    for (let k = 0; k <= 4; k++) cols += rect(x + (k * w) / 4 - 1.3 + (k === 0 ? 1.3 : k === 4 ? -1.3 : 0), y - h * 0.9, 2.6, h * 0.9)
+    put(b, 'accent', cols)
+    paintedBeam(b, x - 1, y - h * 0.97, w + 2, h * 0.07)
+    put(b, 'roof', roof(x + w / 2, y - h + 1, w * 1.22, h * 0.36))
+    shopSign(b, x + w / 2, y - h * 1.22, w * 0.4, h * 0.11)
+    put(b, 'ink', `M${f(x + w * 0.3)} ${f(y - h * 1.11)} V${f(y - h * 0.98)} M${f(x + w * 0.7)} ${f(y - h * 1.11)} V${f(y - h * 0.98)}`)
+  } else {
+    // unten Gittertüren, eine Traufe mit Balken, oben ein schmaleres Geschoss mit Fenstern, darauf das Zeltdach
+    let lat = ''
+    for (let k = 0; k < 3; k++) {
+      const dx = x + w * 0.08 + (k * w * 0.84) / 3
+      const dw = (w * 0.84) / 3
+      lat += rect(dx + 1, y - h * 0.4, dw - 2, h * 0.4) + `M${f(dx + dw / 2)} ${f(y - h * 0.4)} V${f(y - h * 0.15)}`
+    }
+    put(b, 'roof', lat)
+    paintedBeam(b, x - 1, y - h * 0.5, w + 2, h * 0.05)
+    shopSign(b, x + w / 2, y - h * 0.47, w * 0.5, h * 0.07)
+    put(b, 'roof', roof(x + w / 2, y - h * 0.5 + 1, w * 1.3, h * 0.14))
+    put(b, 'arch-far', rect(x + w * 0.14, y - h * 1.02, w * 0.72, h * 0.42))
+    put(b, 'wall', rect(x + w * 0.2, y - h * 0.94, w * 0.6, h * 0.26))
+    put(b, 'arch', rect(x + w * 0.2, y - h * 0.81, w * 0.6, 1.2) + rect(x + w * 0.4 - 0.6, y - h * 0.94, 1.2, h * 0.26) + rect(x + w * 0.6 - 0.6, y - h * 0.94, 1.2, h * 0.26))
+    put(b, 'roof', rect(x + w * 0.1, y - h * 0.64, w * 0.8, h * 0.03))
+    let rail = ''
+    for (let dx = x + w * 0.12; dx <= x + w * 0.88; dx += h * 0.04) rail += `M${f(dx)} ${f(y - h * 0.64)} v${f(-h * 0.06)}`
+    put(b, 'ink', rail)
+    const top = y - h * 1.02
+    put(b, 'roof', `M${f(x - w * 0.12)} ${f(top + h * 0.04)} Q${f(x + w * 0.2)} ${f(top)} ${f(x + w / 2)} ${f(top - h * 0.3)} Q${f(x + w * 0.8)} ${f(top)} ${f(x + w * 1.12)} ${f(top + h * 0.04)} Q${f(x + w / 2)} ${f(top + h * 0.01)} ${f(x - w * 0.12)} ${f(top + h * 0.04)} Z`)
+    put(b, 'glow', circle(x + w / 2, top - h * 0.33, h * 0.03))
+  }
+}
+
 /**
  * HSK 5, Rolle 21, Praktikum im Verlag: September in der Liulichang. Alte Läden für Bücher, Papier, Pinsel und Bilder
  * mit bemalten Balken und schwarzen Schildern, in der Mitte der Steg über die Straße; Schnurbäume und Wildgänse.
@@ -1256,7 +1774,7 @@ function liulichang(c: Ctx) {
   add(out, 'far', farR)
   const bx = between(c, W * 0.5)
   const b: Bag = {}
-  const kinds = [0, 2, 1, 0, 1, 2, 0]
+  const kinds = [0, 3, 2, 4, 1, 5, 0, 4, 2, 3, 5, 1]
   let ki = Math.floor(r() * kinds.length)
   let g = 0
   for (let x = -H * 0.05 + r() * 20; x < W + 20; g++) {
@@ -1267,8 +1785,8 @@ function liulichang(c: Ctx) {
     const n = 2 + Math.floor(r() * 3)
     for (let k = 0; k < n; k++) {
       const kind = kinds[ki++ % kinds.length]
-      const w = H * (kind === 1 ? 0.15 + r() * 0.04 : 0.12 + r() * 0.05)
-      const h = H * (kind === 1 ? 0.12 + r() * 0.02 : 0.15 + r() * 0.03)
+      const w = H * ([0.13, 0.15, 0.13, 0.15, 0.2, 0.1][kind] + r() * 0.04)
+      const h = H * ([0.15, 0.12, 0.15, 0.16, 0.11, 0.2][kind] + r() * 0.03)
       oldShop(b, x, y0, w, h, kind)
       // vor manchen Läden ein Ständer mit senkrechten Fahnen (幌子)
       if ((g + k) % 3 === 1) {
@@ -1437,21 +1955,27 @@ function tileRoofHouse(b: Bag, x: number, y: number, w: number, h: number, r: ()
   put(b, 'twig', rows)
   const e = h * 0.07
   put(b, 'inkfill', rect(x + w * 0.03, top - rh - e, w * 0.94, e) + `M${f(x + w * 0.03)} ${f(top - rh - e)} l${f(-e * 0.7)} ${f(-e * 1.2)} l${f(e * 1.2)} ${f(e * 1.2)} Z` + `M${f(x + w * 0.97)} ${f(top - rh - e)} l${f(e * 0.7)} ${f(-e * 1.2)} l${f(-e * 1.2)} ${f(e * 1.2)} Z`)
+  // Sparrenköpfe unter der Traufe
+  let raf = ''
+  for (let tx = x + w * 0.04; tx < x + w * 0.97; tx += h * 0.08) raf += `M${f(tx)} ${f(top + h * 0.03)} v${f(h * 0.05)}`
+  put(b, 'twig', raf)
   const n = Math.max(1, Math.floor(w / (h * 0.75)))
-  let win = ''
-  let grid = ''
+  const door = kind === 0 || kind === 2
   for (let fl = 0; fl < (kind === 1 ? 2 : kind === 3 ? 0 : 1); fl++) {
     const fy = y - h * 0.78 - fl * h * 0.8
     for (let k = 0; k < n; k++) {
+      if (door && fl === 0 && n > 1 && k === Math.floor(n / 2)) continue
       const wx = x + (w * (k + 0.5)) / n - h * 0.2
-      put(b, 'accent', rect(wx - h * 0.04, fy - h * 0.04, h * 0.48, h * 0.44))
-      win += rect(wx, fy, h * 0.4, h * 0.36)
-      grid += `M${f(wx + h * 0.2)} ${f(fy)} v${f(h * 0.36)} M${f(wx)} ${f(fy + h * 0.18)} h${f(h * 0.4)}`
+      latticePane(b, wx, fy, h * 0.4, h * 0.36)
     }
   }
-  put(b, 'wall', win)
-  put(b, 'twig', grid)
-  if (kind === 0 && w > h * 1.9) put(b, 'accent', rect(x + w / 2 - h * 0.13, y - h * 0.62, h * 0.26, h * 0.62))
+  if (door) {
+    // Holztür mit Rahmen, Spruchbändern, Querband und Türklopfern
+    const dx = n > 1 ? x + (w * (Math.floor(n / 2) + 0.5)) / n : x + w * 0.8
+    put(b, 'roof', rect(dx - h * 0.2, y - h * 0.7, h * 0.4, h * 0.7))
+    put(b, 'accent', rect(dx - h * 0.13, y - h * 0.62, h * 0.26, h * 0.62) + rect(dx - h * 0.19, y - h * 0.68, h * 0.05, h * 0.58) + rect(dx + h * 0.14, y - h * 0.68, h * 0.05, h * 0.58))
+    put(b, 'glow', circle(dx - h * 0.04, y - h * 0.34, h * 0.022) + circle(dx + h * 0.04, y - h * 0.34, h * 0.022))
+  }
   if (kind === 3) {
     // Rückwand zur Gasse: nur kleine hohe Fenster, ein Fallrohr, unten ein Sockel aus Stein
     put(b, 'wall', rect(x + w * 0.2, y - h * 0.82, h * 0.2, h * 0.16) + rect(x + w * 0.7, y - h * 0.82, h * 0.2, h * 0.16))
@@ -1466,14 +1990,54 @@ function tileRoofHouse(b: Bag, x: number, y: number, w: number, h: number, r: ()
   }
 }
 
+/** Fenster mit Holzrahmen, Papierfläche und feinem Gitter (Klassen arch, wall, twig) */
+function latticePane(b: Bag, x: number, y: number, w: number, h: number) {
+  const e = Math.min(w, h) * 0.1
+  put(b, 'arch', rect(x - e, y - e, w + e * 2, h + e * 2))
+  put(b, 'wall', rect(x, y, w, h))
+  let l = `M${f(x)} ${f(y + h * 0.36)} h${f(w)} M${f(x)} ${f(y + h * 0.68)} h${f(w)}`
+  for (let q = 1; q < 4; q++) l += `M${f(x + (q * w) / 4)} ${f(y)} v${f(h)}`
+  put(b, 'twig', l)
+}
+
+/** älteres Backsteinwohnhaus (筒子楼) am Rand der Gasse: drei Geschosse, Laubengang mit Geländer, Wäsche, Wassertank */
+function brickBlock(b: Bag, x: number, y: number, w: number, h: number, H: number) {
+  put(b, 'arch-far', rect(x, y - h, w, h))
+  const fh = h / 3
+  for (let fl = 0; fl < 3; fl++) {
+    const fy = y - (fl + 1) * fh
+    put(b, 'roof', rect(x - H * 0.004, fy, w + H * 0.008, H * 0.006))
+    const n = Math.max(2, Math.round(w / (H * 0.045)))
+    for (let k = 0; k < n; k++) latticePane(b, x + (w * (k + 0.3)) / n, fy + fh * 0.25, (w / n) * 0.42, fh * 0.42)
+    if (fl > 0) {
+      let rail = `M${f(x)} ${f(fy + fh)} H${f(x + w)}`
+      for (let q = 0; q <= 12; q++) rail += `M${f(x + (q * w) / 12)} ${f(fy + fh)} v${f(-fh * 0.22)}`
+      rail += `M${f(x)} ${f(fy + fh * 0.78)} H${f(x + w)}`
+      put(b, 'twig', rail)
+    }
+  }
+  put(b, 'ink', `M${f(x + w * 0.1)} ${f(y - fh * 1.6)} H${f(x + w * 0.9)}`)
+  put(b, 'wall', rect(x + w * 0.2, y - fh * 1.6, w * 0.1, fh * 0.22) + rect(x + w * 0.6, y - fh * 1.6, w * 0.08, fh * 0.18))
+  put(b, 'accent', rect(x + w * 0.36, y - fh * 1.6, w * 0.1, fh * 0.26) + rect(x + w * 0.74, y - fh * 1.6, w * 0.08, fh * 0.2))
+  put(b, 'roof', rect(x - H * 0.006, y - h - H * 0.01, w + H * 0.012, H * 0.012))
+  put(b, 'arch', rect(x + w * 0.65, y - h - H * 0.04, w * 0.22, H * 0.03))
+  put(b, 'accent', rect(x + w * 0.42, y - fh * 0.85, w * 0.16, fh * 0.85))
+}
+
 /** Hoftor (如意门) mit roter Tür, Torsteinen und kleinem Dach */
 function gateway(b: Bag, cx: number, y: number, h: number) {
   const w = h * 0.9
+  // Hofmauer links und rechts mit Ziegelkappe
+  put(b, 'arch-far', rect(cx - w * 1.1, y - h * 0.6, w * 2.2, h * 0.6))
+  put(b, 'inkfill', rect(cx - w * 1.12, y - h * 0.64, w * 2.24, h * 0.05))
   put(b, 'arch-far', rect(cx - w / 2, y - h, w, h))
-  put(b, 'accent', rect(cx - w * 0.22, y - h * 0.7, w * 0.44, h * 0.7))
+  put(b, 'roof', rect(cx - w * 0.3, y - h * 0.76, w * 0.6, h * 0.76))
+  put(b, 'accent', rect(cx - w * 0.22, y - h * 0.7, w * 0.44, h * 0.7) + rect(cx - w * 0.42, y - h * 0.72, w * 0.08, h * 0.6) + rect(cx + w * 0.34, y - h * 0.72, w * 0.08, h * 0.6) + rect(cx - w * 0.3, y - h * 0.86, w * 0.6, h * 0.08))
   put(b, 'roof', roof(cx, y - h + 1, w * 1.35, h * 0.4) + `M${f(cx)} ${f(y - h * 0.7)} V${f(y)}`)
   put(b, 'wall', circle(cx - w * 0.3, y - h * 0.1, h * 0.1) + circle(cx + w * 0.3, y - h * 0.1, h * 0.1))
   put(b, 'glow', circle(cx - w * 0.06, y - h * 0.38, h * 0.025) + circle(cx + w * 0.06, y - h * 0.38, h * 0.025))
+  put(b, 'ink', `M${f(cx - w * 0.6)} ${f(y - h * 0.92)} v${f(h * 0.1)} M${f(cx + w * 0.6)} ${f(y - h * 0.92)} v${f(h * 0.1)}`)
+  put(b, 'accent', circle(cx - w * 0.6, y - h * 0.74, h * 0.07) + circle(cx + w * 0.6, y - h * 0.74, h * 0.07))
 }
 
 /** Jujube (枣树) mit roten Früchten im September */
@@ -1502,6 +2066,7 @@ function gableEnd(b: Bag, x: number, y: number, w: number, h: number) {
   put(b, 'inkfill', `M${f(x - e)} ${f(y - h + e * 0.4)} L${f(x + w / 2)} ${f(y - h - gh - e)} L${f(x + w + e)} ${f(y - h + e * 0.4)} L${f(x + w + e * 0.4)} ${f(y - h + e * 1.2)} L${f(x + w / 2)} ${f(y - h - gh + e * 0.2)} L${f(x - e * 0.4)} ${f(y - h + e * 1.2)} Z`)
   put(b, 'roof', rect(x, y - h * 0.2, w, h * 0.2))
   put(b, 'wall', circle(x + w / 2, y - h - gh * 0.35, h * 0.06))
+  latticePane(b, x + w * 0.3, y - h * 0.82, w * 0.4, h * 0.3)
 }
 
 /**
@@ -1642,7 +2207,7 @@ function tauben(c: Ctx) {
   // das Hauptmotiv: der Hof der Eltern mit Taubenschlag und Baustelle
   const yard = parentsYard(b, tr, mx, y0, H, r)
   // die Gasse zu beiden Seiten: Häuser in Gruppen aus verschiedenen Bauarten, nie zwei gleiche nebeneinander
-  const kinds = [0, 4, 1, 5, 3, 6, 2, 4, 0, 6, 5, 1]
+  const kinds = [0, 4, 1, 7, 5, 3, 6, 2, 4, 0, 7, 6, 5, 1]
   let ki = Math.floor(r() * kinds.length)
   let g = 0
   for (let x = -H * 0.05 + r() * 20; x < W + 20; g++) {
@@ -1656,28 +2221,39 @@ function tauben(c: Ctx) {
       const kind = kinds[ki++ % kinds.length]
       if (x > yard.left - H * 0.45 && x < yard.right) break
       if (kind <= 3) {
-        const w = H * (0.13 + r() * 0.08)
-        tileRoofHouse(b, x, y0, w, H * (0.07 + r() * 0.025), r, kind)
+        const w = H * (0.16 + r() * 0.08)
+        tileRoofHouse(b, x, y0, w, H * (kind === 1 ? 0.085 + r() * 0.015 : 0.1 + r() * 0.025), r, kind)
         x += w + H * 0.016
       } else if (kind === 4) {
         // Hofmauer mit kleinem Tor (随墙门) und Ziegelkappe
-        gateway(b, x + H * 0.05, y0, H * (0.08 + r() * 0.025))
-        x += H * 0.11
+        const gh = H * (0.11 + r() * 0.02)
+        gateway(b, x + gh, y0, gh)
+        x += gh * 2 + H * 0.01
       } else if (kind === 5) {
         // Giebelseite eines Hauses zur Gasse
-        const w = H * (0.1 + r() * 0.03)
-        gableEnd(b, x, y0, w, H * (0.08 + r() * 0.02))
+        const w = H * (0.12 + r() * 0.03)
+        gableEnd(b, x, y0, w, H * (0.1 + r() * 0.02))
         x += w + H * 0.012
+      } else if (kind === 6) {
+        // kleiner Laden an der Ecke (小卖部): Ziegeldach, Schild mit Zeichen, Kühlschrank, Vordach, Getränkekisten
+        const w = H * 0.15
+        const h = H * 0.1
+        put(b, 'arch-far', rect(x, y0 - h, w, h))
+        put(b, 'roof', roof(x + w / 2, y0 - h + 1, w * 1.15, H * 0.035))
+        put(b, 'accent', rect(x + w * 0.08, y0 - h * 0.92, w * 0.84, h * 0.2))
+        let ch = ''
+        for (let q = 0; q < 4; q++) ch += rect(x + w * (0.16 + q * 0.19), y0 - h * 0.87, w * 0.1, h * 0.1)
+        put(b, 'glow', ch + rect(x + w * 0.08, y0 - h * 0.55, w * 0.42, h * 0.55))
+        put(b, 'arch', rect(x + w * 0.56, y0 - h * 0.6, w * 0.22, h * 0.6))
+        put(b, 'wall', rect(x + w * 0.58, y0 - h * 0.56, w * 0.18, h * 0.5))
+        put(b, 'twig', `M${f(x + w * 0.58)} ${f(y0 - h * 0.4)} h${f(w * 0.18)} M${f(x + w * 0.58)} ${f(y0 - h * 0.24)} h${f(w * 0.18)}`)
+        put(b, 'arch', `M${f(x + w * 0.02)} ${f(y0 - h * 0.66)} H${f(x + w * 1.04)} l${f(H * 0.01)} ${f(H * 0.014)} H${f(x + w * 0.02)} Z`)
+        put(b, 'accent', rect(x + w * 0.82, y0 - H * 0.03, w * 0.16, H * 0.015) + rect(x + w * 0.82, y0 - H * 0.014, w * 0.16, H * 0.014))
+        x += w + H * 0.016
       } else {
-        // kleiner Laden an der Ecke (小卖部): Vordach, Schild, Getränkekisten
-        const w = H * 0.12
-        put(b, 'arch-far', rect(x, y0 - H * 0.075, w, H * 0.075))
-        put(b, 'roof', rect(x - H * 0.006, y0 - H * 0.082, w + H * 0.012, H * 0.01))
-        put(b, 'accent', rect(x + w * 0.1, y0 - H * 0.07, w * 0.8, H * 0.016))
-        put(b, 'glow', rect(x + w * 0.1, y0 - H * 0.045, w * 0.5, H * 0.03))
-        put(b, 'arch', `M${f(x + w * 0.05)} ${f(y0 - H * 0.05)} H${f(x + w * 1.02)} l${f(H * 0.008)} ${f(H * 0.012)} H${f(x + w * 0.05)} Z`)
-        put(b, 'wall', rect(x + w * 0.68, y0 - H * 0.024, w * 0.26, H * 0.024))
-        x += w + H * 0.012
+        const w = H * (0.17 + r() * 0.04)
+        brickBlock(b, x, y0, w, H * (0.17 + r() * 0.03), H)
+        x += w + H * 0.016
       }
     }
     // in der Lücke Bäume aus den Höfen: Jujube, Schnurbaum, Kaki, im Wechsel
@@ -1810,6 +2386,12 @@ function avenueHall(b: Bag, x: number, y: number, w: number, h: number, H: numbe
   put(b, 'ink', `M${f(fp)} ${f(y - h - H * 0.025)} V${f(y - h - H * 0.08)}`)
   put(b, 'accent', `M${f(fp)} ${f(y - h - H * 0.08)} q${f(H * 0.015)} ${f(-H * 0.004)} ${f(H * 0.03)} 0 v${f(H * 0.02)} q${f(-H * 0.015)} ${f(-H * 0.004)} ${f(-H * 0.03)} 0 Z`)
   if (r() < 0.5) put(b, 'glow', rect(x + w * 0.4, y - h * 0.95, w * 0.2, H * 0.01))
+  // Freitreppe, Schild mit dem Hoheitszeichen über dem Säulengang, Gesims mit Zahnschnitt
+  put(b, 'roof', rect(x + w * 0.33, y - H * 0.006, w * 0.34, H * 0.006) + rect(x + w * 0.31, y - H * 0.002, w * 0.38, H * 0.004))
+  put(b, 'accent', rect(x + w * 0.42, y - h * 0.97, w * 0.16, H * 0.006))
+  let dent = ''
+  for (let dx = x; dx < x + w; dx += H * 0.012) dent += rect(dx, y - h + H * 0.003, H * 0.006, H * 0.004)
+  put(b, 'roof', dent)
 }
 
 /**
@@ -1827,6 +2409,73 @@ function bigRoofHall(b: Bag, x: number, y: number, w: number, h: number, H: numb
   put(b, 'roof', roof(tx + tw / 2, y - h - th + 1, tw * 1.3, H * 0.05) + roof(x + w * 0.08, y - h + 1, w * 0.2, H * 0.03) + roof(x + w * 0.92, y - h + 1, w * 0.2, H * 0.03))
   put(b, 'roof', rect(x - H * 0.004, y - h - H * 0.004, w + H * 0.008, H * 0.006))
   put(b, 'inkfill', rect(tx + tw * 0.3, y - H * 0.04, tw * 0.4, H * 0.04))
+  let cols = ''
+  for (let k = 0; k < 4; k++) cols += rect(tx + tw * (0.2 + k * 0.2) - 1, y - H * 0.055, 2, H * 0.055)
+  put(b, 'roof', cols + rect(tx + tw * 0.12, y - H * 0.062, tw * 0.76, H * 0.008))
+  put(b, 'accent', rect(tx + tw * 0.06, y - h - th + H * 0.002, tw * 0.88, H * 0.006))
+  put(b, 'glow', circle(tx + tw / 2, y - h - th + H * 0.02, H * 0.008))
+}
+
+/**
+ * Kaufhaus der Achtziger an der Allee (百货大楼): vier Geschosse mit Fensterbändern, oben das große rote Schild mit goldenen
+ * Zeichen und Fahnen, an der Ecke ein Uhrturm, unten das Vordach über den Eingängen
+ */
+function departmentStore(b: Bag, x: number, y: number, w: number, h: number, H: number) {
+  put(b, 'arch-far', rect(x, y - h, w, h))
+  const fh = h / 4.4
+  let mull = ''
+  for (let fl = 1; fl < 4; fl++) {
+    const fy = y - h * 0.2 - fl * fh
+    put(b, 'wall', rect(x + w * 0.04, fy + fh * 0.2, w * 0.92, fh * 0.55))
+    for (let dx = x + w * 0.04; dx < x + w * 0.96; dx += H * 0.03) mull += rect(dx, fy + fh * 0.2, 1, fh * 0.55)
+    mull += rect(x, fy, w, H * 0.004)
+  }
+  put(b, 'roof', mull + rect(x - H * 0.01, y - h * 0.2, w + H * 0.02, H * 0.012) + rect(x - H * 0.004, y - h - H * 0.006, w + H * 0.008, H * 0.008))
+  put(b, 'glow', rect(x + w * 0.1, y - h * 0.18, w * 0.3, h * 0.18) + rect(x + w * 0.6, y - h * 0.18, w * 0.3, h * 0.18))
+  // Schild auf dem Dach
+  put(b, 'accent', rect(x + w * 0.18, y - h - H * 0.04, w * 0.64, H * 0.034))
+  let ch = ''
+  for (let q = 0; q < 4; q++) ch += rect(x + w * (0.24 + q * 0.14), y - h - H * 0.034, w * 0.08, H * 0.022)
+  put(b, 'glow', ch)
+  // Uhrturm an der Ecke
+  const tx = x + w * 0.86
+  put(b, 'arch-far', rect(tx, y - h - H * 0.08, w * 0.12, H * 0.08))
+  put(b, 'roof', roof(tx + w * 0.06, y - h - H * 0.08 + 1, w * 0.17, H * 0.025))
+  put(b, 'wall', circle(tx + w * 0.06, y - h - H * 0.045, H * 0.016))
+  put(b, 'ink', `M${f(tx + w * 0.06)} ${f(y - h - H * 0.045)} v${f(-H * 0.011)} M${f(tx + w * 0.06)} ${f(y - h - H * 0.045)} l${f(H * 0.008)} ${f(H * 0.004)}`)
+  for (const fx of [x + w * 0.06, x + w * 0.12]) {
+    put(b, 'ink', `M${f(fx)} ${f(y - h)} V${f(y - h - H * 0.05)}`)
+    put(b, 'accent', `M${f(fx)} ${f(y - h - H * 0.05)} h${f(H * 0.024)} v${f(H * 0.014)} h${f(-H * 0.024)} Z`)
+  }
+}
+
+/**
+ * Hotel an der Allee: Sockel mit Glasband und beleuchtetem Eingang, darüber ein Turm in drei Stufen mit Fensterreihen und
+ * einzelnen hellen Fenstern, oben ein Dachgarten mit Pavillon und Antenne
+ */
+function hotelTower(b: Bag, x: number, y: number, w: number, h: number, H: number, r: () => number) {
+  const ph = H * 0.06
+  put(b, 'arch-far', rect(x, y - ph, w, ph))
+  put(b, 'wall', rect(x + w * 0.04, y - ph * 0.86, w * 0.92, ph * 0.36))
+  put(b, 'glow', rect(x + w * 0.4, y - ph * 0.45, w * 0.2, ph * 0.45))
+  put(b, 'roof', rect(x - H * 0.006, y - ph - H * 0.006, w + H * 0.012, H * 0.008) + rect(x + w * 0.34, y - ph * 0.5, w * 0.32, H * 0.008))
+  let yy = y - ph
+  let tw = w * 0.62
+  const steps = [0.55, 0.3, 0.15]
+  let lit = ''
+  for (const s of steps) {
+    const sh = (h - ph) * s
+    const sx = x + (w - tw) / 2
+    put(b, 'arch-far', rect(sx, yy - sh, tw, sh))
+    put(b, 'wall', windowRows(sx + H * 0.008, yy - sh + H * 0.008, tw - H * 0.016, sh - H * 0.012, H))
+    for (let q = 0; q < 3; q++) if (r() < 0.6) lit += rect(sx + H * 0.01 + r() * (tw - H * 0.03), yy - sh + H * 0.01 + r() * (sh - H * 0.03), H * 0.012, H * 0.008)
+    put(b, 'roof', rect(sx - H * 0.004, yy - sh - H * 0.005, tw + H * 0.008, H * 0.007))
+    yy -= sh
+    tw *= 0.78
+  }
+  put(b, 'glow', lit)
+  put(b, 'roof', roof(x + w / 2, yy + 1, tw * 0.9, H * 0.025))
+  put(b, 'ink', `M${f(x + w / 2)} ${f(yy - H * 0.024)} V${f(yy - H * 0.06)}`)
 }
 
 /** Laternenmast mit roter Fahne zum Nationalfeiertag */
@@ -1865,7 +2514,7 @@ function marathon(c: Ctx) {
   const keepL = mx - H * 0.55
   const keepR = mx + H * 0.55
   // die Bauten hinter der Allee, in Gruppen aus verschiedenen Arten
-  const kinds = [0, 2, 1, 2, 0, 1, 2]
+  const kinds = [0, 3, 1, 2, 4, 0, 3, 2, 1, 4]
   let ki = Math.floor(r() * kinds.length)
   for (let x = -H * 0.05 + r() * 20; x < W + 20; ) {
     if (x > keepL - H * 0.3 && x < keepR) {
@@ -1881,8 +2530,16 @@ function marathon(c: Ctx) {
       const w = H * (0.4 + r() * 0.1)
       avenueHall(b, x, y0 - H * 0.02, w, H * (0.12 + r() * 0.03), H, r)
       x += w
+    } else if (kind === 3) {
+      const w = H * (0.34 + r() * 0.08)
+      departmentStore(b, x, y0 - H * 0.02, w, H * (0.15 + r() * 0.03), H)
+      x += w
+    } else if (kind === 4) {
+      const w = H * (0.22 + r() * 0.04)
+      hotelTower(b, x, y0 - H * 0.02, w, H * (0.3 + r() * 0.04), H, r)
+      x += w
     } else {
-      const n = 2 + Math.floor(r() * 2)
+      const n = 2
       for (let k = 0; k < n; k++) {
         const w = H * (0.09 + r() * 0.05)
         house(t, x, y0 - H * 0.02, w, H * (0.13 + r() * 0.08), H, r, (['raster', 'band', 'balkon', 'hoch'] as FacadeStyle[])[(ki + k) % 4], (['flach', 'haus', 'staffel', 'schild'] as TopKind[])[(ki + k * 3) % 4], k === 1)
@@ -2144,6 +2801,55 @@ function sextant(x: number, y: number, s: number): { bronze: string; lines: stri
   return { bronze, lines, base: rect(x - s * 0.26, y - s * 0.06, s * 0.52, s * 0.06) }
 }
 
+/** Pfeilturm an der Südostecke der Stadtmauer (东南角楼): Ziegelkörper mit Reihen kleiner Schießscharten, doppeltes Dach */
+function arrowTower(b: Bag, cx: number, y: number, w: number, H: number) {
+  const h = w * 0.36
+  const x = cx - w / 2
+  put(b, 'arch-far', rect(x, y - h, w, h))
+  let slits = ''
+  for (let row = 0; row < 4; row++)
+    for (let k = 0; k < 12; k++) slits += rect(x + w * (0.05 + k * 0.08), y - h + h * (0.12 + row * 0.22), w * 0.025, h * 0.1)
+  put(b, 'wall', slits)
+  put(b, 'roof', rect(x - w * 0.02, y - h - H * 0.006, w * 1.04, H * 0.008))
+  put(b, 'roof', roof(cx, y - h + 1, w * 1.12, w * 0.12))
+  put(b, 'arch-far', rect(cx - w * 0.36, y - h - w * 0.2, w * 0.72, w * 0.1))
+  put(b, 'accent', rect(cx - w * 0.36, y - h - w * 0.2, w * 0.72, w * 0.012))
+  put(b, 'roof', roof(cx, y - h - w * 0.2 + 1, w * 0.9, w * 0.13))
+}
+
+/** Planetarium: flacher Bau mit Säulengang, darüber die weiße Kuppel mit Rippen und kleiner Laterne */
+function domeHall(b: Bag, cx: number, y: number, w: number, H: number) {
+  const x = cx - w / 2
+  const bh = H * 0.05
+  put(b, 'arch-far', rect(x, y - bh, w, bh))
+  let cols = ''
+  for (let k = 0; k <= 8; k++) cols += rect(x + w * 0.05 + (k * w * 0.9) / 8 - 1, y - bh * 0.85, 2, bh * 0.85)
+  put(b, 'roof', cols + rect(x - H * 0.004, y - bh - H * 0.006, w + H * 0.008, H * 0.008))
+  put(b, 'glow', rect(cx - w * 0.08, y - bh * 0.7, w * 0.16, bh * 0.7))
+  const R = w * 0.34
+  const dy = y - bh - H * 0.006
+  put(b, 'wall', `M${f(cx - R)} ${f(dy)} A${f(R)} ${f(R * 0.9)} 0 0 1 ${f(cx + R)} ${f(dy)} Z`)
+  let ribs = ''
+  for (const k of [-0.6, -0.25, 0.25, 0.6]) ribs += `M${f(cx + k * R)} ${f(dy)} Q${f(cx + k * R * 0.6)} ${f(dy - R * 0.85)} ${f(cx)} ${f(dy - R * 0.9)}`
+  put(b, 'twig', ribs + `M${f(cx - R * 0.9)} ${f(dy - R * 0.4)} Q${f(cx)} ${f(dy - R * 0.55)} ${f(cx + R * 0.9)} ${f(dy - R * 0.4)}`)
+  put(b, 'roof', rect(cx - R * 0.12, dy - R * 1.02, R * 0.24, R * 0.12) + roof(cx, dy - R * 1.02 + 1, R * 0.36, R * 0.12))
+}
+
+/** Institutsbau mit Fensterreihen, einzelnen hellen Fenstern, Schild am Dach und einer Radioantenne (Parabolschüssel) */
+function instituteBlock(b: Bag, x: number, y: number, w: number, h: number, H: number, r: () => number) {
+  put(b, 'arch-far', rect(x, y - h, w, h))
+  put(b, 'wall', windowRows(x + H * 0.008, y - h + H * 0.01, w - H * 0.016, h - H * 0.04, H))
+  let lit = ''
+  for (let q = 0; q < 3; q++) if (r() < 0.7) lit += rect(x + H * 0.01 + r() * (w - H * 0.03), y - h + H * 0.012 + r() * (h - H * 0.06), H * 0.012, H * 0.008)
+  put(b, 'glow', lit + rect(x + w * 0.38, y - H * 0.03, w * 0.24, H * 0.03))
+  put(b, 'roof', rect(x - H * 0.004, y - h - H * 0.006, w + H * 0.008, H * 0.008) + rect(x + w * 0.34, y - H * 0.036, w * 0.32, H * 0.006))
+  put(b, 'accent', rect(x + w * 0.15, y - h - H * 0.024, w * 0.4, H * 0.018))
+  const dx = x + w * 0.78
+  const dy2 = y - h - H * 0.03
+  put(b, 'ink', `M${f(dx)} ${f(y - h)} V${f(dy2)} M${f(dx - H * 0.012)} ${f(y - h)} L${f(dx)} ${f(dy2 + H * 0.01)} L${f(dx + H * 0.012)} ${f(y - h)}`)
+  put(b, 'wall', `M${f(dx - H * 0.028)} ${f(dy2 - H * 0.016)} Q${f(dx)} ${f(dy2 + H * 0.016)} ${f(dx + H * 0.03)} ${f(dy2 - H * 0.03)} Z`)
+}
+
 /**
  * Halle im Garten der Sternwarte: rote Säulen, Gitterfenster, Walmdach mit Rinnenziegeln, Stufen davor; mit `tiers` ein
  * zweites, kleineres Dach darüber (重檐), damit nebeneinander nie dieselbe Halle steht
@@ -2253,36 +2959,48 @@ function sternwarte(c: Ctx) {
   const b: Bag = {}
   const bk: Bag = {}
   const obs = observatory(b, ox, y0, H, r)
-  // hinter der Mauer im Wechsel: Hallen des Gartens, Bürohäuser, Baumgruppen
+  // der Pfeilturm auf der Mauer, auf der Seite mit mehr Platz
   const mh = H * 0.07
-  const t = newTown()
-  let gi = 0
+  const tw = H * 0.4
+  let tx = between(c, ox > W / 2 ? W * 0.16 : W * 0.84)
+  if (Math.abs(tx - ox) < H * 1.1 || tx < tw * 0.6 || tx > W - tw * 0.6) tx = -1e6
+  // hinter der Mauer im Wechsel: Hallen des Gartens, Planetarium, Institute mit Antennen, Baumgruppen
+  const kinds = [0, 1, 2, 3, 0, 2, 1, 3, 2]
+  let gi = Math.floor(r() * kinds.length)
+  let halls = 0
+  let domes = 0
   for (let x = 10 + r() * 30; x < W; gi++) {
     if (x > obs.left - H * 0.3 && x < obs.right + H * 0.05) {
       x = obs.right + H * 0.05 + 1
       continue
     }
-    const kind = gi % 3
+    if (x > tx - tw * 0.75 && x < tx + tw * 0.6) {
+      x = tx + tw * 0.6 + 1
+      continue
+    }
+    let kind = kinds[gi % kinds.length]
+    // das Planetarium nur einmal
+    if (kind === 1 && domes++ > 0) kind = kinds[(gi + 1) % kinds.length] === 3 ? 0 : 3
     if (kind === 0) {
-      const tiers = Math.floor(gi / 3) % 2 === 1
-      const w = H * (tiers ? 0.17 + r() * 0.04 : 0.24 + r() * 0.06)
-      gardenHall(bk, x + w / 2, y0 - mh * 0.6, w, H * (tiers ? 0.065 : 0.075), tiers)
+      const tiers = halls++ % 2 === 1
+      const w = H * (tiers ? 0.2 + r() * 0.04 : 0.26 + r() * 0.06)
+      gardenHall(bk, x + w / 2, y0 - mh * 0.6, w, H * (tiers ? 0.075 : 0.085), tiers)
       x += w + H * 0.04
     } else if (kind === 1) {
-      const n = 2 + Math.floor(r() * 2)
-      for (let k = 0; k < n; k++) {
-        const w = H * (0.08 + r() * 0.04)
-        house(t, x, y0 - mh, w, H * (0.1 + r() * 0.08), H, r, (['band', 'raster', 'hoch'] as FacadeStyle[])[(gi + k) % 3], (['flach', 'staffel', 'haus'] as TopKind[])[(gi + k) % 3], false, 0.04)
-        x += w + H * 0.01
-      }
+      const w = H * (0.3 + r() * 0.04)
+      domeHall(bk, x + w / 2, y0 - mh, w, H)
+      x += w + H * 0.02
+    } else if (kind === 3) {
+      const w = H * (0.14 + r() * 0.04)
+      instituteBlock(bk, x, y0 - mh, w, H * (0.16 + r() * 0.06), H, r)
+      x += w + H * 0.02
     } else {
       gapTrees(bk, x + H * 0.03, y0 - mh, 2, H, r, (k) => (k === 0 ? 'sophora' : 'kiefer'))
       x += H * 0.16
     }
-    x += H * (0.1 + r() * 0.1)
+    x += H * (0.08 + r() * 0.08)
   }
-  drawTown(c, t)
-  flush(c, bk, ['arch', 'arch-far', 'accent', 'wall', 'twig', 'roof', 'inkfill', 'ink', 'leaf'])
+  flush(c, bk, ['arch', 'arch-far', 'accent', 'wall', 'twig', 'roof', 'inkfill', 'glow', 'ink', 'leaf'])
   // die Stadtmauer nach beiden Seiten, mit Zinnen und Ziegellagen
   const wall: Bag = {}
   let merl = ''
@@ -2292,6 +3010,11 @@ function sternwarte(c: Ctx) {
   for (let yy = y0 - mh + H * 0.015; yy < y0; yy += H * 0.015) courses += `M-20 ${f(yy)} H${f(W + 20)}`
   put(wall, 'farline', courses)
   flush(c, wall, ['arch-far', 'farline'])
+  if (tx > -1e5) {
+    const at: Bag = {}
+    arrowTower(at, tx, y0 - mh - H * 0.012, tw, H)
+    flush(c, at, ['arch-far', 'wall', 'accent', 'roof'])
+  }
   // vor der Mauer Bäume in Gruppen, nie zweimal dieselbe Folge
   const seq: ('kiefer' | 'zypresse' | 'sophora' | 'platane')[] = ['kiefer', 'zypresse', 'sophora', 'kiefer', 'platane', 'zypresse']
   const fr: Bag = {}
@@ -2299,6 +3022,10 @@ function sternwarte(c: Ctx) {
   for (let x = 30 + r() * 40; x < W; ti++) {
     if (x > obs.left - H * 0.1 && x < obs.right) {
       x = obs.right + 1
+      continue
+    }
+    if (x > tx - tw * 0.6 && x < tx + tw * 0.5) {
+      x = tx + tw * 0.5 + 1
       continue
     }
     const n = 1 + (ti % 3)
