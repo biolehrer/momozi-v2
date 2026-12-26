@@ -1054,6 +1054,48 @@
         "名字|ming2 zi5",
         "报名|bao4 ming2"
       ]
+    },
+    "前进|qian2 jin4": {
+      "wrong": [
+        "前面|qian2 mian4",
+        "进行|jin4 xing2",
+        "以前|yi3 qian2"
+      ]
+    },
+    "交换|jiao1 huan4": {
+      "wrong": [
+        "交通|jiao1 tong1",
+        "换乘|huan4 cheng2",
+        "交往|jiao1 wang3"
+      ]
+    },
+    "增强|zeng1 qiang2": {
+      "wrong": [
+        "增加|zeng1 jia1",
+        "强调|qiang2 diao4",
+        "坚强|jian1 qiang2"
+      ]
+    },
+    "不足|bu4 zu2": {
+      "wrong": [
+        "足球|zu2 qiu2",
+        "不管|bu4 guan3",
+        "满意|man3 yi4"
+      ]
+    },
+    "提升|ti2 sheng1": {
+      "wrong": [
+        "提前|ti2 qian2",
+        "升级|sheng1 ji2",
+        "提醒|ti2 xing3"
+      ]
+    },
+    "接待|jie1 dai4": {
+      "wrong": [
+        "接受|jie1 shou4",
+        "等待|deng3 dai4",
+        "接着|jie1 zhe5"
+      ]
     }
   }
 }

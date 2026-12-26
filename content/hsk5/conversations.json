@@ -25977,6 +25977,1056 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv26",
+      "title": "Was fehlt, und was trotzdem geht",
+      "scene": "Gleich nach der Ankunft fragen Lena und Xinyi die Schulleiterin, was die Schule braucht.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "xz": {
+          "name": "校长",
+          "de": "die Schulleiterin",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv26-01",
+          "who": "xz",
+          "zh": "来，先喝杯热茶。山里晚上冷，你们一定要多穿一点儿。",
+          "words": [
+            "来|lai2",
+            "先|xian1",
+            "喝|he1",
+            "杯|bei1",
+            "热|re4",
+            "茶|cha2",
+            "山|shan1",
+            "里|li3",
+            "晚上|wan3 shang5",
+            "冷|leng3",
+            "你们|ni3 men5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "多|duo1",
+            "穿|chuan1",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "lai2 , xian1/he1/bei1/re4/cha2 . shan1/li5/wan3 shang5/leng3 , ni3 men5/yi2 ding4/yao4/duo1/chuan1/yi4 dian3 r5 .",
+          "de": "Kommt, trinkt erst mal einen heißen Tee. Nachts ist es in den Bergen kalt, zieht euch unbedingt warm an.",
+          "lit": "Kommt, trinkt zuerst eine Tasse heißen Tee. In den Bergen ist es abends kalt, ihr müsst unbedingt etwas mehr anziehen."
+        },
+        {
+          "id": "h5-cv26-02",
+          "who": "lena",
+          "zh": "谢谢校长！您这么忙，还亲自去机场接我们，真不好意思。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "校长|xiao4 zhang3",
+            "您|nin2",
+            "这么|zhe4 me5",
+            "忙|mang2",
+            "还|hai2",
+            "亲自|qin1 zi4",
+            "去|qu4",
+            "机场|ji1 chang3",
+            "接|jie1",
+            "我们|wo3 men5",
+            "真|zhen1",
+            "不好意思|bu4 hao3 yi4 si5"
+          ],
+          "spoken": "xie4 xie5/xiao4 zhang3 ! nin2/zhe4 me5/mang2 , hai2/qin1 zi4/qu4/ji1 chang3/jie1/wo3 men5 , zhen1/bu4 hao3 yi4 si5 .",
+          "de": "Danke, Frau Schulleiterin! Sie haben so viel zu tun und holen uns trotzdem selbst am Flughafen ab, das ist uns fast peinlich.",
+          "lit": "Danke, Schulleiterin! Sie sind so beschäftigt und sind trotzdem persönlich zum Flughafen gefahren, um uns abzuholen, wirklich peinlich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢校长！可是机场太远了，下次我们自己来吧。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "校长|xiao4 zhang3",
+                  "可是|ke3 shi4",
+                  "机场|ji1 chang3",
+                  "太|tai4",
+                  "远|yuan3",
+                  "了|le5",
+                  "下|xia4",
+                  "次|ci4",
+                  "我们|wo3 men5",
+                  "自己|zi4 ji3",
+                  "来|lai2",
+                  "吧|ba5"
+                ],
+                "spoken": "xie4 xie5/xiao4 zhang3 ! ke3 shi4/ji1 chang3/tai4/yuan3/le5 , xia4/ci4/wo3 men5/zi4 ji3/lai2/ba5 .",
+                "de": "Danke! Aber der Flughafen ist zu weit, nächstes Mal kommen wir allein.",
+                "why": "Lena will sich bedanken, nicht über den Weg klagen."
+              },
+              {
+                "zh": "校长，这里的茶太苦了，有咖啡吗？",
+                "words": [
+                  "校长|xiao4 zhang3",
+                  "这里|zhe4 li3",
+                  "的|de5",
+                  "茶|cha2",
+                  "太|tai4",
+                  "苦|ku3",
+                  "了|le5",
+                  "有|you3",
+                  "咖啡|ka1 fei1",
+                  "吗|ma5"
+                ],
+                "spoken": "xiao4 zhang3 , zhe4 li5/de5/cha2/tai4/ku3/le5 , you3/ka1 fei1/ma5 ?",
+                "de": "Frau Schulleiterin, der Tee ist zu bitter, gibt es Kaffee?",
+                "why": "Das wäre unhöflich, der Tee ist ein Willkommensgruß."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv26-03",
+          "who": "xz",
+          "zh": "你们从北京来，为了我们的孩子，应该的。",
+          "words": [
+            "你们|ni3 men5",
+            "从|cong2",
+            "北京|bei3 jing1",
+            "来|lai2",
+            "为了|wei4 le5",
+            "我们|wo3 men5",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "应该|ying1 gai1",
+            "的|de5"
+          ],
+          "spoken": "ni3 men5/cong2/bei3 jing1/lai2 , wei4 le5/wo3 men5/de5/hai2 zi5 , ying1 gai1/de5 .",
+          "de": "Ihr kommt extra aus Peking, für unsere Kinder, das ist doch selbstverständlich.",
+          "lit": "Ihr kommt aus Peking, für unsere Kinder, das ist, wie es sein soll."
+        },
+        {
+          "id": "h5-cv26-04",
+          "who": "xinyi",
+          "zh": "校长，我们想知道，学校现在最缺乏什么？",
+          "words": [
+            "校长|xiao4 zhang3",
+            "我们|wo3 men5",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "学校|xue2 xiao4",
+            "现在|xian4 zai4",
+            "最|zui4",
+            "缺乏|que1 fa2",
+            "什么|shen2 me5"
+          ],
+          "spoken": "xiao4 zhang3 , wo3 men5/xiang3/zhi1 dao4 , xue2 xiao4/xian4 zai4/zui4/que1 fa2/shen2 me5 ?",
+          "de": "Frau Schulleiterin, wir würden gern wissen: Was fehlt der Schule im Moment am meisten?",
+          "lit": "Schulleiterin, wir möchten wissen, woran es der Schule jetzt am meisten mangelt?"
+        },
+        {
+          "id": "h5-cv26-05",
+          "who": "xz",
+          "zh": "最缺乏的是老师。一百一十二个学生，只有六个老师，英语和音乐都没有人教。",
+          "words": [
+            "最|zui4",
+            "缺乏|que1 fa2",
+            "的|de5",
+            "是|shi4",
+            "老师|lao3 shi1",
+            "一|yi1",
+            "百|bai3",
+            "一|yi1",
+            "十|shi2",
+            "二|er4",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "只有|zhi3 you3",
+            "六|liu4",
+            "个|ge4",
+            "老师|lao3 shi1",
+            "英语|ying1 yu3",
+            "和|he2",
+            "音乐|yin1 yue4",
+            "都|dou1",
+            "没有|mei2 you3",
+            "人|ren2",
+            "教|jiao1"
+          ],
+          "spoken": "zui4/que1 fa2/de5/shi4/lao3 shi1 . yi4/bai3/yi1/shi2/er4/ge5/xue2 sheng1 , zhi2 you3/liu4/ge5/lao3 shi1 , ying1 yu3/he2/yin1 yue4/dou1/mei2 you3/ren2/jiao1 .",
+          "de": "Am meisten fehlen Lehrer. Hundertzwölf Schüler, nur sechs Lehrer, und für Englisch und Musik gibt es niemanden.",
+          "lit": "Woran es am meisten mangelt, sind Lehrer. Hundertzwölf Schüler, es gibt nur sechs Lehrer, Englisch und Musik unterrichtet niemand."
+        },
+        {
+          "id": "h5-cv26-06",
+          "who": "lena",
+          "zh": "那这个星期，我来教英语和音乐吧。我们可以先从唱歌开始。",
+          "words": [
+            "那|na4",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "来|lai2",
+            "教|jiao1",
+            "英语|ying1 yu3",
+            "和|he2",
+            "音乐|yin1 yue4",
+            "吧|ba5",
+            "我们|wo3 men5",
+            "可以|ke3 yi3",
+            "先|xian1",
+            "从|cong2",
+            "唱|chang4",
+            "歌|ge1",
+            "开始|kai1 shi3"
+          ],
+          "spoken": "na4/zhe4 ge5/xing1 qi1 , wo3/lai2/jiao1/ying1 yu3/he2/yin1 yue4/ba5 . wo3 men5/ke2 yi3/xian1/cong2/chang4/ge1/kai1 shi3 .",
+          "de": "Dann übernehme ich diese Woche Englisch und Musik. Wir können erst mal mit Singen anfangen.",
+          "lit": "Dann unterrichte ich diese Woche Englisch und Musik. Wir können zuerst mit Singen anfangen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那这个星期，我来教数学吧，英语太难了。",
+                "words": [
+                  "那|na4",
+                  "这个|zhe4 ge5",
+                  "星期|xing1 qi1",
+                  "我|wo3",
+                  "来|lai2",
+                  "教|jiao1",
+                  "数学|shu4 xue2",
+                  "吧|ba5",
+                  "英语|ying1 yu3",
+                  "太|tai4",
+                  "难|nan2",
+                  "了|le5"
+                ],
+                "spoken": "na4/zhe4 ge5/xing1 qi1 , wo3/lai2/jiao1/shu4 xue2/ba5 , ying1 yu3/tai4/nan2/le5 .",
+                "de": "Dann unterrichte ich diese Woche Mathe, Englisch ist zu schwer.",
+                "why": "Gerade für Englisch und Musik fehlen Lehrer."
+              },
+              {
+                "zh": "那我们就不上课了，跟孩子们玩吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "不|bu4",
+                  "上课|shang4 ke4",
+                  "了|le5",
+                  "跟|gen1",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "玩|wan2",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/jiu4/bu2/shang4 ke4/le5 , gen1/hai2 zi5/men5/wan2/ba5 .",
+                "de": "Dann geben wir keinen Unterricht und spielen nur mit den Kindern.",
+                "why": "Lena ist zum Unterrichten gekommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv26-07",
+          "who": "xz",
+          "zh": "太好了！孩子们一听说有音乐课，便都高兴得不得了。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "一|yi1",
+            "听说|ting1 shuo1",
+            "有|you3",
+            "音乐|yin1 yue4",
+            "课|ke4",
+            "便|bian4",
+            "都|dou1",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "不得了|bu4 de2 liao3"
+          ],
+          "spoken": "tai4/hao3/le5 ! hai2 zi5/men5/yi4/ting1 shuo1/you3/yin1 yue4/ke4 , bian4/dou1/gao1 xing4/de5/bu4 de2 liao3 .",
+          "de": "Wunderbar! Als die Kinder hörten, dass es Musikunterricht gibt, haben sie sich riesig gefreut.",
+          "lit": "Zu gut! Sobald die Kinder gehört haben, dass es Musikstunde gibt, sind sie dann unglaublich froh."
+        },
+        {
+          "id": "h5-cv26-08",
+          "who": "xinyi",
+          "zh": "除了老师，还缺什么？我们看图书馆里的书不太多。",
+          "words": [
+            "除了|chu2 le5",
+            "老师|lao3 shi1",
+            "还|hai2",
+            "缺|que1",
+            "什么|shen2 me5",
+            "我们|wo3 men5",
+            "看|kan4",
+            "图书馆|tu2 shu1 guan3",
+            "里|li3",
+            "的|de5",
+            "书|shu1",
+            "不|bu4",
+            "太|tai4",
+            "多|duo1"
+          ],
+          "spoken": "chu2 le5/lao3 shi1 , hai2/que1/shen2 me5 ? wo3 men5/kan4/tu2 shu1 guan2/li3/de5/shu1/bu2/tai4/duo1 .",
+          "de": "Was fehlt außer Lehrern noch? In der Bibliothek stehen, wie wir gesehen haben, nicht sehr viele Bücher.",
+          "lit": "Außer Lehrern, was fehlt noch? Wir sehen, die Bücher in der Bibliothek sind nicht sehr viele."
+        },
+        {
+          "id": "h5-cv26-09",
+          "who": "xz",
+          "zh": "对，书严重不足，只有三百多本，很多都看旧了。冬天教室也很冷，孩子们的衣服太薄。",
+          "words": [
+            "对|dui4",
+            "书|shu1",
+            "严重|yan2 zhong4",
+            "不足|bu4 zu2",
+            "只有|zhi3 you3",
+            "三|san1",
+            "百|bai3",
+            "多|duo1",
+            "本|ben3",
+            "很|hen3",
+            "多|duo1",
+            "都|dou1",
+            "看|kan4",
+            "旧|jiu4",
+            "了|le5",
+            "冬天|dong1 tian1",
+            "教室|jiao4 shi4",
+            "也|ye3",
+            "很|hen3",
+            "冷|leng3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "的|de5",
+            "衣服|yi1 fu5",
+            "太|tai4",
+            "薄|bao2"
+          ],
+          "spoken": "dui4 , shu1/yan2 zhong4/bu4 zu2 , zhi2 you3/san1/bai3/duo1/ben3 , hen3/duo1/dou1/kan4/jiu4/le5 . dong1 tian1/jiao4 shi4/ye2/hen2/leng3 , hai2 zi5/men5/de5/yi1 fu5/tai4/bao2 .",
+          "de": "Ja, Bücher gibt es viel zu wenige, nur gut dreihundert, viele sind abgegriffen. Und im Winter sind die Klassenzimmer kalt, die Kleidung der Kinder ist zu dünn.",
+          "lit": "Richtig, die Bücher sind sehr unzureichend, es gibt nur über dreihundert, viele sind alt gelesen. Im Winter sind die Klassenzimmer auch sehr kalt, die Kleidung der Kinder ist zu dünn."
+        },
+        {
+          "id": "h5-cv26-10",
+          "who": "lena",
+          "zh": "条件这么艰苦，孩子们一定很不容易吧？",
+          "words": [
+            "条件|tiao2 jian4",
+            "这么|zhe4 me5",
+            "艰苦|jian1 ku3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "一定|yi2 ding4",
+            "很|hen3",
+            "不|bu4",
+            "容易|rong2 yi4",
+            "吧|ba5"
+          ],
+          "spoken": "tiao2 jian4/zhe4 me5/jian1 ku3 , hai2 zi5/men5/yi2 ding4/hen3/bu4/rong2 yi4/ba5 ?",
+          "de": "Bei so harten Bedingungen haben es die Kinder bestimmt nicht leicht, oder?",
+          "lit": "Die Bedingungen sind so mühsam, die Kinder haben es bestimmt sehr nicht leicht, oder?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "条件这么好，孩子们一定很高兴吧？",
+                "words": [
+                  "条件|tiao2 jian4",
+                  "这么|zhe4 me5",
+                  "好|hao3",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "高兴|gao1 xing4",
+                  "吧|ba5"
+                ],
+                "spoken": "tiao2 jian4/zhe4 me5/hao3 , hai2 zi5/men5/yi2 ding4/hen3/gao1 xing4/ba5 ?",
+                "de": "Bei so guten Bedingungen sind die Kinder bestimmt froh, oder?",
+                "why": "Die Schulleiterin hat gerade von kalten Räumen und zu wenigen Büchern erzählt."
+              },
+              {
+                "zh": "书这么多，孩子们一定看不完吧？",
+                "words": [
+                  "书|shu1",
+                  "这么|zhe4 me5",
+                  "多|duo1",
+                  "孩子|hai2 zi5",
+                  "们|men5",
+                  "一定|yi2 ding4",
+                  "看|kan4",
+                  "不|bu4",
+                  "完|wan2",
+                  "吧|ba5"
+                ],
+                "spoken": "shu1/zhe4 me5/duo1 , hai2 zi5/men5/yi2 ding4/kan4/bu4/wan2/ba5 ?",
+                "de": "So viele Bücher, die schaffen die Kinder bestimmt nie, oder?",
+                "why": "Es gibt zu wenige Bücher, nicht zu viele."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv26-11",
+          "who": "xz",
+          "zh": "不容易，可是他们比你想的还能干。去年我们学校的孩子去县里唱歌，得了第二。",
+          "words": [
+            "不|bu4",
+            "容易|rong2 yi4",
+            "可是|ke3 shi4",
+            "他们|ta1 men5",
+            "比|bi3",
+            "你|ni3",
+            "想|xiang3",
+            "的|de5",
+            "还|hai2",
+            "能干|neng2 gan4",
+            "去年|qu4 nian2",
+            "我们|wo3 men5",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "去|qu4",
+            "县|xian4",
+            "里|li3",
+            "唱|chang4",
+            "歌|ge1",
+            "得|de2",
+            "了|le5",
+            "第|di4",
+            "二|er4"
+          ],
+          "spoken": "bu4/rong2 yi4 , ke3 shi4/ta1 men5/bi2/ni2/xiang3/de5/hai2/neng2 gan4 . qu4 nian2/wo3 men5/xue2 xiao4/de5/hai2 zi5/qu4/xian4/li3/chang4/ge1 , de2/le5/di4/er4 .",
+          "de": "Leicht ist es nicht, aber sie können mehr, als ihr denkt. Letztes Jahr haben unsere Kinder im Kreis beim Singen den zweiten Platz gemacht.",
+          "lit": "Nicht leicht, aber sie sind noch tüchtiger, als du denkst. Letztes Jahr sind die Kinder unserer Schule in den Kreis gegangen, um zu singen, und haben den Zweiten bekommen."
+        },
+        {
+          "id": "h5-cv26-12",
+          "who": "xinyi",
+          "zh": "没有钢琴，也没有音乐老师，还能得第二？",
+          "words": [
+            "没有|mei2 you3",
+            "钢琴|gang1 qin2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "音乐|yin1 yue4",
+            "老师|lao3 shi1",
+            "还|hai2",
+            "能|neng2",
+            "得|de2",
+            "第|di4",
+            "二|er4"
+          ],
+          "spoken": "mei2 you3/gang1 qin2 , ye3/mei2 you3/yin1 yue4/lao3 shi1 , hai2/neng2/de2/di4/er4 ?",
+          "de": "Ohne Klavier und ohne Musiklehrer, und trotzdem Zweite?",
+          "lit": "Es gibt kein Klavier, es gibt auch keinen Musiklehrer, und man kann trotzdem den Zweiten bekommen?"
+        },
+        {
+          "id": "h5-cv26-13",
+          "who": "xz",
+          "zh": "的确没有。他们是跟着奶奶和妈妈学的，彝族的孩子从小就会唱。",
+          "words": [
+            "的确|di2 que4",
+            "没有|mei2 you3",
+            "他们|ta1 men5",
+            "是|shi4",
+            "跟|gen1",
+            "着|zhe5",
+            "奶奶|nai3 nai5",
+            "和|he2",
+            "妈妈|ma1 ma5",
+            "学|xue2",
+            "的|de5",
+            "彝族|yi2 zu2",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "从小|cong2 xiao3",
+            "就|jiu4",
+            "会|hui4",
+            "唱|chang4"
+          ],
+          "spoken": "di2 que4/mei2 you3 . ta1 men5/shi4/gen1/zhe5/nai3 nai5/he2/ma1 ma5/xue2/de5 , yi2 zu2/de5/hai2 zi5/cong2 xiao3/jiu4/hui4/chang4 .",
+          "de": "Wirklich nicht. Sie haben es von Großmüttern und Müttern gelernt, Yi-Kinder singen von klein auf.",
+          "lit": "Tatsächlich gibt es keins. Sie haben es, Oma und Mama folgend, gelernt, die Kinder der Yi können von klein auf singen."
+        },
+        {
+          "id": "h5-cv26-14",
+          "who": "lena",
+          "zh": "那我上音乐课的时候，也请他们教我一支彝族的歌。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "上|shang4",
+            "音乐|yin1 yue4",
+            "课|ke4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "请|qing3",
+            "他们|ta1 men5",
+            "教|jiao1",
+            "我|wo3",
+            "一|yi1",
+            "支|zhi1",
+            "彝族|yi2 zu2",
+            "的|de5",
+            "歌|ge1"
+          ],
+          "spoken": "na4/wo3/shang4/yin1 yue4/ke4/de5/shi2 hou5 , ye2/qing3/ta1 men5/jiao1/wo3/yi4/zhi1/yi2 zu2/de5/ge1 .",
+          "de": "Dann bitte ich sie in meiner Musikstunde, mir auch ein Lied der Yi beizubringen.",
+          "lit": "Dann, wenn ich die Musikstunde halte, bitte ich sie auch, mir ein Lied der Yi beizubringen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我上音乐课的时候，只教德国的歌。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "上|shang4",
+                  "音乐|yin1 yue4",
+                  "课|ke4",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "只|zhi3",
+                  "教|jiao1",
+                  "德国|de2 guo2",
+                  "的|de5",
+                  "歌|ge1"
+                ],
+                "spoken": "na4/wo3/shang4/yin1 yue4/ke4/de5/shi2 hou5 , zhi3/jiao1/de2 guo2/de5/ge1 .",
+                "de": "Dann bringe ich in meiner Musikstunde nur deutsche Lieder bei.",
+                "why": "Lena will von den Kindern auch lernen."
+              },
+              {
+                "zh": "那我就不上音乐课了，他们已经会了。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "就|jiu4",
+                  "不|bu4",
+                  "上|shang4",
+                  "音乐|yin1 yue4",
+                  "课|ke4",
+                  "了|le5",
+                  "他们|ta1 men5",
+                  "已经|yi3 jing1",
+                  "会|hui4",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3/jiu4/bu2/shang4/yin1 yue4/ke4/le5 , ta1 men5/yi3 jing1/hui4/le5 .",
+                "de": "Dann gebe ich keinen Musikunterricht, sie können es ja schon.",
+                "why": "Die Kinder freuen sich auf die Musikstunde."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv26-15",
+          "who": "xz",
+          "zh": "好啊！还有，学校后面有一块地，孩子们自己种土豆和菜，中午我们就吃。",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "还|hai2",
+            "有|you3",
+            "学校|xue2 xiao4",
+            "后面|hou4 mian4",
+            "有|you3",
+            "一|yi1",
+            "块|kuai4",
+            "地|di4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "自己|zi4 ji3",
+            "种|zhong4",
+            "土豆|tu3 dou4",
+            "和|he2",
+            "菜|cai4",
+            "中午|zhong1 wu3",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "吃|chi1"
+          ],
+          "spoken": "hao3/a5 ! hai2/you3 , xue2 xiao4/hou4 mian5/you3/yi2/kuai4/di4 , hai2 zi5/men5/zi4 ji3/zhong4/tu3 dou4/he2/cai4 , zhong1 wu2/wo3 men5/jiu4/chi1 .",
+          "de": "Gern! Und hinter der Schule ist ein Stück Land, dort bauen die Kinder selbst Kartoffeln und Gemüse an, das essen wir mittags.",
+          "lit": "Gut! Außerdem gibt es hinter der Schule ein Stück Feld, die Kinder bauen selbst Kartoffeln und Gemüse an, mittags essen wir es."
+        },
+        {
+          "id": "h5-cv26-16",
+          "who": "xinyi",
+          "zh": "他们自己种菜？我小时候连菜都不会洗。",
+          "words": [
+            "他们|ta1 men5",
+            "自己|zi4 ji3",
+            "种|zhong4",
+            "菜|cai4",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "连|lian2",
+            "菜|cai4",
+            "都|dou1",
+            "不|bu4",
+            "会|hui4",
+            "洗|xi3"
+          ],
+          "spoken": "ta1 men5/zi4 ji3/zhong4/cai4 ? wo2/xiao3 shi2 hou5/lian2/cai4/dou1/bu2/hui4/xi3 .",
+          "de": "Sie bauen selbst Gemüse an? Ich konnte als Kind nicht mal Gemüse waschen.",
+          "lit": "Sie bauen selbst Gemüse an? Als ich klein war, konnte ich nicht einmal Gemüse waschen."
+        },
+        {
+          "id": "h5-cv26-17",
+          "who": "xz",
+          "zh": "山里的孩子，很多事情都要靠自己。父母在外地打工，一年回来一次。",
+          "words": [
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "很|hen3",
+            "多|duo1",
+            "事情|shi4 qing5",
+            "都|dou1",
+            "要|yao4",
+            "靠|kao4",
+            "自己|zi4 ji3",
+            "父母|fu4 mu3",
+            "在|zai4",
+            "外地|wai4 di4",
+            "打工|da3 gong1",
+            "一|yi1",
+            "年|nian2",
+            "回来|hui2 lai2",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "shan1/li5/de5/hai2 zi5 , hen3/duo1/shi4 qing5/dou1/yao4/kao4/zi4 ji3 . fu4 mu3/zai4/wai4 di4/da3 gong1 , yi4/nian2/hui2 lai5/yi2/ci4 .",
+          "de": "Kinder in den Bergen müssen vieles allein schaffen. Die Eltern arbeiten auswärts und kommen einmal im Jahr nach Hause.",
+          "lit": "Die Kinder in den Bergen müssen bei vielen Dingen sich auf sich selbst verlassen. Die Eltern arbeiten auswärts, sie kommen einmal im Jahr zurück."
+        },
+        {
+          "id": "h5-cv26-18",
+          "who": "lena",
+          "zh": "校长，我们只待一个星期，能做的事很有限，您觉得我们最应该做什么？",
+          "words": [
+            "校长|xiao4 zhang3",
+            "我们|wo3 men5",
+            "只|zhi3",
+            "待|dai1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "能|neng2",
+            "做|zuo4",
+            "的|de5",
+            "事|shi4",
+            "很|hen3",
+            "有限|you3 xian4",
+            "您|nin2",
+            "觉得|jue2 de5",
+            "我们|wo3 men5",
+            "最|zui4",
+            "应该|ying1 gai1",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "xiao4 zhang3 , wo3 men5/zhi3/dai1/yi2/ge5/xing1 qi1 , neng2/zuo4/de5/shi4/hen2/you3 xian4 , nin2/jue2 de5/wo3 men5/zui4/ying1 gai1/zuo4/shen2 me5 ?",
+          "de": "Frau Schulleiterin, wir bleiben nur eine Woche und können nur wenig ausrichten. Was sollten wir Ihrer Meinung nach am ehesten tun?",
+          "lit": "Schulleiterin, wir bleiben nur eine Woche, die Dinge, die wir tun können, sind sehr begrenzt, was finden Sie, sollten wir am meisten tun?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "校长，我们待一年，您慢慢告诉我们吧。",
+                "words": [
+                  "校长|xiao4 zhang3",
+                  "我们|wo3 men5",
+                  "待|dai1",
+                  "一|yi1",
+                  "年|nian2",
+                  "您|nin2",
+                  "慢|man4",
+                  "慢|man4",
+                  "告诉|gao4 su5",
+                  "我们|wo3 men5",
+                  "吧|ba5"
+                ],
+                "spoken": "xiao4 zhang3 , wo3 men5/dai1/yi4/nian2 , nin2/man4/man4/gao4 su5/wo3 men5/ba5 .",
+                "de": "Frau Schulleiterin, wir bleiben ein Jahr, erzählen Sie es uns in Ruhe.",
+                "why": "Sie bleiben nur eine Woche."
+              },
+              {
+                "zh": "校长，我们明天就回北京了。",
+                "words": [
+                  "校长|xiao4 zhang3",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "回|hui2",
+                  "北京|bei3 jing1",
+                  "了|le5"
+                ],
+                "spoken": "xiao4 zhang3 , wo3 men5/ming2 tian1/jiu4/hui2/bei3 jing1/le5 .",
+                "de": "Frau Schulleiterin, wir fliegen morgen schon zurück nach Peking.",
+                "why": "Der Unterricht beginnt erst morgen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv26-19",
+          "who": "xz",
+          "zh": "跟他们说话，听他们说话。让他们知道，山外面的人也关心他们。",
+          "words": [
+            "跟|gen1",
+            "他们|ta1 men5",
+            "说话|shuo1 hua4",
+            "听|ting1",
+            "他们|ta1 men5",
+            "说话|shuo1 hua4",
+            "让|rang4",
+            "他们|ta1 men5",
+            "知道|zhi1 dao4",
+            "山|shan1",
+            "外面|wai4 mian4",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "关心|guan1 xin1",
+            "他们|ta1 men5"
+          ],
+          "spoken": "gen1/ta1 men5/shuo1 hua4 , ting1/ta1 men5/shuo1 hua4 . rang4/ta1 men5/zhi1 dao4 , shan1/wai4 mian5/de5/ren2/ye3/guan1 xin1/ta1 men5 .",
+          "de": "Redet mit ihnen und hört ihnen zu. Sie sollen wissen, dass sich auch die Menschen hinter den Bergen um sie kümmern.",
+          "lit": "Mit ihnen sprechen, ihnen zuhören. Sie wissen lassen, dass die Menschen außerhalb der Berge sich auch um sie kümmern."
+        },
+        {
+          "id": "h5-cv26-20",
+          "who": "xinyi",
+          "zh": "这个我们一定能做到。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我们|wo3 men5",
+            "一定|yi2 ding4",
+            "能|neng2",
+            "做|zuo4",
+            "到|dao4"
+          ],
+          "spoken": "zhe4 ge5/wo3 men5/yi2 ding4/neng2/zuo4/dao4 .",
+          "de": "Das schaffen wir ganz bestimmt.",
+          "lit": "Dies können wir bestimmt erreichen."
+        },
+        {
+          "id": "h5-cv26-21",
+          "who": "lena",
+          "zh": "那明天早上七点，我们在教室见！",
+          "words": [
+            "那|na4",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "我们|wo3 men5",
+            "在|zai4",
+            "教室|jiao4 shi4",
+            "见|jian4"
+          ],
+          "spoken": "na4/ming2 tian1/zao3 shang5/qi1/dian3 , wo3 men5/zai4/jiao4 shi4/jian4 !",
+          "de": "Dann bis morgen früh um sieben im Klassenzimmer!",
+          "lit": "Dann sehen wir uns morgen früh um sieben Uhr im Klassenzimmer!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那明天中午，我们在机场见！",
+                "words": [
+                  "那|na4",
+                  "明天|ming2 tian1",
+                  "中午|zhong1 wu3",
+                  "我们|wo3 men5",
+                  "在|zai4",
+                  "机场|ji1 chang3",
+                  "见|jian4"
+                ],
+                "spoken": "na4/ming2 tian1/zhong1 wu3 , wo3 men5/zai4/ji1 chang3/jian4 !",
+                "de": "Dann bis morgen Mittag am Flughafen!",
+                "why": "Morgen beginnt der Unterricht in der Schule."
+              },
+              {
+                "zh": "那明天我们睡到十点吧。",
+                "words": [
+                  "那|na4",
+                  "明天|ming2 tian1",
+                  "我们|wo3 men5",
+                  "睡|shui4",
+                  "到|dao4",
+                  "十|shi2",
+                  "点|dian3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ming2 tian1/wo3 men5/shui4/dao4/shi2/dian3/ba5 .",
+                "de": "Dann schlafen wir morgen bis zehn.",
+                "why": "Die Kinder lesen schon um sieben im Klassenzimmer."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h5-cv26-05",
+          "q": {
+            "id": "h5-cv26-q1",
+            "zh": "学校最缺乏什么？",
+            "words": [
+              "学校|xue2 xiao4",
+              "最|zui4",
+              "缺乏|que1 fa2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xue2 xiao4/zui4/que1 fa2/shen2 me5 ?",
+            "de": "Was fehlt der Schule am meisten?"
+          },
+          "options": [
+            {
+              "id": "h5-cv26-q1a",
+              "zh": "老师。",
+              "words": [
+                "老师|lao3 shi1"
+              ],
+              "spoken": "lao3 shi1 .",
+              "de": "Lehrer."
+            },
+            {
+              "id": "h5-cv26-q1b",
+              "zh": "学生。",
+              "words": [
+                "学生|xue2 sheng1"
+              ],
+              "spoken": "xue2 sheng1 .",
+              "de": "Schüler."
+            },
+            {
+              "id": "h5-cv26-q1c",
+              "zh": "电脑。",
+              "words": [
+                "电脑|dian4 nao3"
+              ],
+              "spoken": "dian4 nao3 .",
+              "de": "Computer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv26-05",
+          "gap": 1,
+          "wrong": [
+            "负担|fu4 dan1",
+            "差距|cha1 ju4"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv26-06"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv26-08",
+          "at": "h5-cv26-09",
+          "q": {
+            "id": "h5-cv26-q2",
+            "zh": "除了老师，学校还缺什么？",
+            "words": [
+              "除了|chu2 le5",
+              "老师|lao3 shi1",
+              "学校|xue2 xiao4",
+              "还|hai2",
+              "缺|que1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "chu2 le5/lao3 shi1 , xue2 xiao4/hai2/que1/shen2 me5 ?",
+            "de": "Was fehlt der Schule außer Lehrern noch?"
+          },
+          "options": [
+            {
+              "id": "h5-cv26-q2a",
+              "zh": "书不够，教室很冷，孩子们的衣服太薄。",
+              "words": [
+                "书|shu1",
+                "不够|bu2 gou4",
+                "教室|jiao4 shi4",
+                "很|hen3",
+                "冷|leng3",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "的|de5",
+                "衣服|yi1 fu5",
+                "太|tai4",
+                "薄|bao2"
+              ],
+              "spoken": "shu1/bu2 gou4 , jiao4 shi4/hen2/leng3 , hai2 zi5/men5/de5/yi1 fu5/tai4/bao2 .",
+              "de": "Es gibt zu wenige Bücher, die Räume sind kalt, die Kleidung ist zu dünn."
+            },
+            {
+              "id": "h5-cv26-q2b",
+              "zh": "学校没有学生，也没有书。",
+              "words": [
+                "学校|xue2 xiao4",
+                "没有|mei2 you3",
+                "学生|xue2 sheng1",
+                "也|ye3",
+                "没有|mei2 you3",
+                "书|shu1"
+              ],
+              "spoken": "xue2 xiao4/mei2 you3/xue2 sheng1 , ye3/mei2 you3/shu1 .",
+              "de": "Die Schule hat keine Schüler und keine Bücher."
+            },
+            {
+              "id": "h5-cv26-q2c",
+              "zh": "学校什么都不缺。",
+              "words": [
+                "学校|xue2 xiao4",
+                "什么|shen2 me5",
+                "都|dou1",
+                "不|bu4",
+                "缺|que1"
+              ],
+              "spoken": "xue2 xiao4/shen2 me5/dou1/bu4/que1 .",
+              "de": "Der Schule fehlt nichts."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was haben die Kinder letztes Jahr im Kreis geschafft?",
+          "options": [
+            "den zweiten Platz beim Singen",
+            "den ersten Platz im Laufen",
+            "einen Preis im Malen"
+          ],
+          "answer": 0,
+          "at": "h5-cv26-11"
+        },
+        {
+          "q": "Von wem haben die Kinder das Singen gelernt?",
+          "options": [
+            "von Großmüttern und Müttern",
+            "von einem Musiklehrer",
+            "aus dem Fernsehen"
+          ],
+          "answer": 0,
+          "at": "h5-cv26-13"
+        },
+        {
+          "q": "Was bauen die Kinder hinter der Schule an?",
+          "options": [
+            "Kartoffeln und Gemüse",
+            "Tee",
+            "Blumen für den Unterricht"
+          ],
+          "answer": 0,
+          "at": "h5-cv26-15"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv26-17",
+          "at": "h5-cv26-19",
+          "q": {
+            "id": "h5-cv26-q3",
+            "zh": "校长觉得志愿者最应该做什么？",
+            "words": [
+              "校长|xiao4 zhang3",
+              "觉得|jue2 de5",
+              "志愿者|zhi4 yuan4 zhe3",
+              "最|zui4",
+              "应该|ying1 gai1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao4 zhang3/jue2 de5/zhi4 yuan4 zhe3/zui4/ying1 gai1/zuo4/shen2 me5 ?",
+            "de": "Was sollten die Freiwilligen nach Meinung der Schulleiterin am ehesten tun?"
+          },
+          "options": [
+            {
+              "id": "h5-cv26-q3a",
+              "zh": "跟孩子们说话，听他们说话。",
+              "words": [
+                "跟|gen1",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "说话|shuo1 hua4",
+                "听|ting1",
+                "他们|ta1 men5",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "gen1/hai2 zi5/men5/shuo1 hua4 , ting1/ta1 men5/shuo1 hua4 .",
+              "de": "Mit den Kindern reden und ihnen zuhören."
+            },
+            {
+              "id": "h5-cv26-q3b",
+              "zh": "给孩子们买很多衣服。",
+              "words": [
+                "给|gei3",
+                "孩子|hai2 zi5",
+                "们|men5",
+                "买|mai3",
+                "很|hen3",
+                "多|duo1",
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "gei3/hai2 zi5/men5/mai2/hen3/duo1/yi1 fu5 .",
+              "de": "Den Kindern viel Kleidung kaufen."
+            },
+            {
+              "id": "h5-cv26-q3c",
+              "zh": "每天上八节课。",
+              "words": [
+                "每|mei3",
+                "天上|tian1 shang4",
+                "八|ba1",
+                "节|jie2",
+                "课|ke4"
+              ],
+              "spoken": "mei3/tian1 shang4/ba1/jie2/ke4 .",
+              "de": "Jeden Tag acht Stunden unterrichten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv26-05",
+            "h5-cv26-13",
+            "h5-cv26-17"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "缺乏|que1 fa2",
+            "艰苦|jian1 ku3",
+            "亲自|qin1 zi4",
+            "有限|you3 xian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

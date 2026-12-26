@@ -3121,6 +3121,131 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g750",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 347",
+      "title": "Möglichst und selbst: 尽量, 亲自",
+      "summary": "尽量 (jǐnliàng) heißt „so gut es geht, möglichst“ und steht vor dem Verb: 尽量多带衣服 „möglichst viel Kleidung mitnehmen“. 亲自 (qīnzì) heißt „selbst, persönlich“: Jemand tut etwas selbst, statt es anderen zu überlassen, oft eine wichtige Person. 校长亲自来接我们。 Die Schulleiterin holt uns persönlich ab.",
+      "explain": [
+        "尽量 sagt, dass man sich bemüht, aber nicht alles verspricht: 我尽量早点儿来 (wǒ jǐnliàng zǎo diǎnr lái) „ich komme möglichst früh“. Verneint steht 不 dahinter: 尽量不迟到 (jǐnliàng bù chídào) „möglichst nicht zu spät kommen“.",
+        "亲自 steht vor dem Verb und betont, dass es gerade diese Person tut: 他亲自打电话 (tā qīnzì dǎdiànhuà) „er ruft selbst an“. Mit 自己 (zìjǐ) „selbst“ sagt man, dass niemand hilft; mit 亲自 sagt man, dass jemand es für wichtig hält.",
+        "Beide passen gut zusammen: 我们尽量亲自去看看 (wǒmen jǐnliàng qīnzì qù kànkan) „wir gehen möglichst selbst hin und sehen nach“."
+      ],
+      "patterns": [
+        {
+          "form": "尽量 (jǐnliàng) + Verb",
+          "de": "möglichst …, so gut es geht"
+        },
+        {
+          "form": "亲自 (qīnzì) + Verb",
+          "de": "selbst, persönlich …"
+        }
+      ],
+      "examples": [
+        "h5-l121-s25",
+        "h5-l121-s27",
+        "h5-l121-s29"
+      ],
+      "pitfalls": [
+        "亲自 sagt man nicht über Dinge, die man ohnehin nur selbst tun kann: nicht 我亲自睡觉 (wǒ qīnzì shuìjiào), sondern 我自己睡觉。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g751",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Schulen auf dem Land",
+      "summary": "In den Bergen Chinas liegen viele Dörfer weit auseinander. Die Grundschule ist oft eine kleine Schule für mehrere Dörfer, und manche Kinder gehen jeden Tag lange zu Fuß. Wer zu weit weg wohnt, bleibt von Montag bis Freitag in der Schule und schläft dort.",
+      "explain": [
+        "Seit 1989 sammelt das „Projekt Hoffnung“, 希望工程 (Xīwàng gōngchéng), Spenden für Kinder auf dem Land. Bis Oktober 2024 hat es nach Angaben der Nachrichtenagentur Xinhua 21.141 Grundschulen bauen lassen, die „Schulen der Hoffnung“, und über 7,5 Millionen Schülerinnen und Schüler aus armen Familien unterstützt.",
+        "Seit November 2011 bezahlt der Staat in armen Gegenden einen Teil des Schulessens. Am Anfang waren es drei Yuan je Kind und Tag, drei Jahre später vier, seit Herbst 2021 fünf Yuan. Im Schuljahr 2021/22 bekamen so fast 38 Millionen Kinder in 28 Provinzen ein besseres Mittagessen.",
+        "Viele Studierende gehen für eine Woche oder ein ganzes Jahr als Freiwillige an solche Schulen. Das heißt 支教 (zhījiào), wörtlich „den Unterricht stützen“."
+      ],
+      "patterns": [
+        {
+          "form": "希望工程 (Xīwàng gōngchéng)",
+          "de": "„Projekt Hoffnung“"
+        },
+        {
+          "form": "支教 (zhījiào)",
+          "de": "als Freiwillige(r) auf dem Land unterrichten"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g752",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 348, 395",
+      "title": "Und gleich: …，便 …",
+      "summary": "便 (biàn) heißt dasselbe wie 就 (jiù): „dann, gleich, schon“. Es steht vor dem Verb des zweiten Satzteils und sagt, dass etwas sofort folgt oder schon reicht. 便 klingt schriftlicher als 就 und steht oft in Erzählungen. 下了飞机，校长便带她们上了车。 Kaum waren sie aus dem Flugzeug, nahm die Schulleiterin sie mit zum Auto.",
+      "explain": [
+        "Oft steht davor 一 (yī) oder ein Verb mit 了 (le): 一到学校便 (yí dào xuéxiào biàn) „kaum in der Schule, schon …“, 吃了早饭便 (chī le zǎofàn biàn) „nach dem Frühstück gleich …“.",
+        "便 kann auch eine Bedingung abschließen: 只要努力 (zhǐyào nǔlì)，便能学好 (biàn néng xuéhǎo) „wenn man sich nur anstrengt, lernt man es“. Im Gespräch sagt man hier meist 就.",
+        "便 steht wie 就 hinter dem Subjekt: 她便走了 (tā biàn zǒu le), nicht 便她走了 (biàn tā zǒu le)."
+      ],
+      "patterns": [
+        {
+          "form": "…，(Subjekt +) 便 (biàn) + Verb",
+          "de": "…, dann/gleich …"
+        },
+        {
+          "form": "一 (yī) + Verb …，便 (biàn) …",
+          "de": "kaum …, schon …"
+        }
+      ],
+      "examples": [
+        "h5-l122-s34",
+        "h5-l122-s35",
+        "h5-l122-s37"
+      ],
+      "pitfalls": [
+        "便 (biàn) „dann“ nicht mit 便宜 (piányi) „billig“ verwechseln: Dort liest man 便 als pián."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g753",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 358, 402",
+      "title": "Daran sieht man: …，可见 …",
+      "summary": "可见 (kějiàn) heißt „daraus sieht man, also“. Zuerst steht eine Tatsache, nach dem Komma folgt mit 可见 der Schluss, den man daraus zieht. 一节课就学会了十个词 (yì jié kè jiù xuéhuì le shí ge cí)，可见他们学得很快 (kějiàn tāmen xué de hěn kuài)。 In einer Stunde haben sie zehn Wörter gelernt: Sie lernen also schnell.",
+      "explain": [
+        "可见 steht am Anfang des zweiten Satzteils, oft folgt ein ganzer Satz: …，可见大家都很喜欢她 (kějiàn dàjiā dōu hěn xǐhuan tā) „man sieht also, dass alle sie mögen“.",
+        "Anders als 所以 (suǒyǐ) nennt 可见 keine Folge, sondern einen Beweis: 所以 sagt „deshalb passiert das“, 可见 sagt „daran erkennt man das“. 下雨了 (xiàyǔ le)，所以地湿了 (suǒyǐ dì shī le): Es hat geregnet, deshalb ist der Boden nass. 地湿了 (dì shī le)，可见下过雨 (kějiàn xià guo yǔ): Der Boden ist nass, also hat es geregnet.",
+        "Man kann den Schluss mit 由此 (yóucǐ) „daraus“ verstärken: 由此可见 (yóucǐ kějiàn) „daraus ersieht man“. Das ist schriftlich."
+      ],
+      "patterns": [
+        {
+          "form": "Tatsache，可见 (kějiàn) + Schluss",
+          "de": "…, daran sieht man, dass …"
+        }
+      ],
+      "examples": [
+        "h5-l123-s34",
+        "h5-l123-s36",
+        "h5-l123-s37"
+      ],
+      "pitfalls": [
+        "可见 steht nicht vor der Tatsache, sondern vor dem Schluss: nicht 可见他们学会了十个词 (kějiàn tāmen xuéhuì le shí ge cí)，他们学得很快 (tāmen xué de hěn kuài)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

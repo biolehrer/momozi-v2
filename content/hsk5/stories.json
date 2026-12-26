@@ -18827,6 +18827,840 @@
       }
     },
     {
+      "id": "h5-st26",
+      "title": "Das alte Wörterbuch",
+      "scene": "Nach dem Unterricht wartet ein Junge mit einem alten Wörterbuch und grüßt Lena auf Deutsch.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st26-01",
+          "zh": "星期一那天，最后一节课结束以后，学生们都回家了，只有一个五年级的男孩子还站在教室门口。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "那|na4",
+            "天|tian1",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "节|jie2",
+            "课|ke4",
+            "结束|jie2 shu4",
+            "以后|yi3 hou4",
+            "学生|xue2 sheng1",
+            "们|men5",
+            "都|dou1",
+            "回|hui2",
+            "家|jia1",
+            "了|le5",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "个|ge4",
+            "五|wu3",
+            "年级|nian2 ji2",
+            "的|de5",
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "还|hai2",
+            "站|zhan4",
+            "在|zai4",
+            "教室|jiao4 shi4",
+            "门口|men2 kou3"
+          ],
+          "spoken": "xing1 qi1/yi1/na4/tian1 , zui4 hou4/yi4/jie2/ke4/jie2 shu4/yi3 hou4 , xue2 sheng1/men5/dou1/hui2/jia1/le5 , zhi2 you3/yi2/ge5/wu3/nian2 ji2/de5/nan2/hai2 zi5/hai2/zhan4/zai4/jiao4 shi4/men2 kou3 .",
+          "de": "Am Montag waren nach der letzten Stunde alle Schüler nach Hause gegangen, nur ein Junge aus der fünften Klasse stand noch an der Tür des Klassenzimmers.",
+          "lit": "An jenem Montag, nachdem die letzte Stunde zu Ende war, waren die Schüler alle nach Hause gegangen, nur ein Junge der fünften Klasse stand noch an der Tür des Klassenzimmers."
+        },
+        {
+          "id": "h5-st26-02",
+          "zh": "他就是音乐课上在大家面前唱歌的那个男孩子，手里拿着一本很厚的旧词典。",
+          "words": [
+            "他|ta1",
+            "就是|jiu4 shi4",
+            "音乐|yin1 yue4",
+            "课|ke4",
+            "上|shang4",
+            "在|zai4",
+            "大家|da4 jia1",
+            "面前|mian4 qian2",
+            "唱|chang4",
+            "歌|ge1",
+            "的|de5",
+            "那个|na4 ge5",
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "一|yi1",
+            "本|ben3",
+            "很|hen3",
+            "厚|hou4",
+            "的|de5",
+            "旧|jiu4",
+            "词典|ci2 dian3"
+          ],
+          "spoken": "ta1/jiu4 shi4/yin1 yue4/ke4/shang4/zai4/da4 jia1/mian4 qian2/chang4/ge1/de5/na4 ge5/nan2/hai2 zi5 , shou3/li5/na2/zhe5/yi4/ben2/hen3/hou4/de5/jiu4/ci2 dian3 .",
+          "de": "Es war der Junge, der in der Musikstunde vor allen gesungen hatte, und er hielt ein dickes altes Wörterbuch in der Hand.",
+          "lit": "Er war genau jener Junge, der in der Musikstunde vor allen gesungen hatte, in der Hand hielt er ein sehr dickes altes Wörterbuch."
+        },
+        {
+          "id": "h5-st26-03",
+          "zh": "丽娜走过去一看，原来是一本德语词典。封面已经破了，里面的纸也很旧了。",
+          "words": [
+            "丽娜|li4 na4",
+            "走|zou3",
+            "过去|guo4 qu4",
+            "一|yi1",
+            "看|kan4",
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "一|yi1",
+            "本|ben3",
+            "德语|de2 yu3",
+            "词典|ci2 dian3",
+            "封面|feng1 mian4",
+            "已经|yi3 jing1",
+            "破|po4",
+            "了|le5",
+            "里面|li3 mian4",
+            "的|de5",
+            "纸|zhi3",
+            "也|ye3",
+            "很|hen3",
+            "旧|jiu4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/zou3/guo4 qu5/yi2/kan4 , yuan2 lai2/shi4/yi4/ben3/de2 yu3/ci2 dian3 . feng1 mian4/yi3 jing1/po4/le5 , li3 mian5/de5/zhi2/ye2/hen3/jiu4/le5 .",
+          "de": "Lena ging hin und sah: Es war ein Deutsch-Wörterbuch. Der Umschlag war schon kaputt, und die Seiten darin waren ganz vergilbt.",
+          "lit": "Lena ging hin und schaute: Es war ein deutsches Wörterbuch. Der Umschlag war schon kaputt, das Papier darin war auch sehr alt."
+        },
+        {
+          "id": "h5-st26-04",
+          "zh": "男孩子说，这本词典是很多年前一位志愿者留在学校的。他用它自学德语已经一年多了，每天晚上学十个词。",
+          "words": [
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "说|shuo1",
+            "这|zhe4",
+            "本|ben3",
+            "词典|ci2 dian3",
+            "是|shi4",
+            "很|hen3",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "一|yi1",
+            "位|wei4",
+            "志愿者|zhi4 yuan4 zhe3",
+            "留|liu2",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "他|ta1",
+            "用|yong4",
+            "它|ta1",
+            "自学|zi4 xue2",
+            "德语|de2 yu3",
+            "已经|yi3 jing1",
+            "一|yi1",
+            "年|nian2",
+            "多|duo1",
+            "了|le5",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "学|xue2",
+            "十|shi2",
+            "个|ge4",
+            "词|ci2"
+          ],
+          "spoken": "nan2/hai2 zi5/shuo1 , zhe4/ben3/ci2 dian3/shi4/hen3/duo1/nian2/qian2/yi2/wei4/zhi4 yuan4 zhe3/liu2/zai4/xue2 xiao4/de5 . ta1/yong4/ta1/zi4 xue2/de2 yu2/yi3 jing1/yi4/nian2/duo1/le5 , mei3/tian1/wan3 shang5/xue2/shi2/ge5/ci2 .",
+          "de": "Der Junge erzählte, das Wörterbuch habe vor vielen Jahren eine Freiwillige in der Schule zurückgelassen. Damit lerne er schon seit über einem Jahr allein Deutsch, jeden Abend zehn Wörter.",
+          "lit": "Der Junge sagte, dieses Wörterbuch habe vor vielen Jahren eine Freiwillige in der Schule zurückgelassen. Er lerne damit schon über ein Jahr selbst Deutsch, jeden Abend lerne er zehn Wörter."
+        },
+        {
+          "id": "h5-st26-05",
+          "para": true,
+          "zh": "他有点儿紧张，看着丽娜，用德语跟她打招呼。",
+          "words": [
+            "他|ta1",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1",
+            "看|kan4",
+            "着|zhe5",
+            "丽娜|li4 na4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "跟|gen1",
+            "她|ta1",
+            "打招呼|da3 zhao1 hu5"
+          ],
+          "spoken": "ta1/you2 dian2 r5/jin3 zhang1 , kan4/zhe5/li4 na4 , yong4/de2 yu3/gen1/ta1/da3 zhao1 hu5 .",
+          "de": "Etwas nervös sah er Lena an und begrüßte sie auf Deutsch: „Guten Tag, Fräulein!“",
+          "lit": "Er war ein bisschen nervös, sah Lena an und begrüßte sie auf Deutsch."
+        },
+        {
+          "id": "h5-st26-06",
+          "zh": "他用的那个词，词典上的意思是“没有结婚的年轻女人”。",
+          "words": [
+            "他|ta1",
+            "用|yong4",
+            "的|de5",
+            "那个|na4 ge5",
+            "词|ci2",
+            "词典|ci2 dian3",
+            "上|shang4",
+            "的|de5",
+            "意思|yi4 si5",
+            "是|shi4",
+            "没有|mei2 you3",
+            "结婚|jie2 hun1",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "女人|nv3 ren2"
+          ],
+          "spoken": "ta1/yong4/de5/na4 ge5/ci2 , ci2 dian3/shang4/de5/yi4 si5/shi4/mei2 you3/jie2 hun1/de5/nian2 qing1/nv3 ren2 .",
+          "de": "Das Wort, das er benutzte, bedeutete laut Wörterbuch „unverheiratete junge Frau“.",
+          "lit": "Jenes Wort, das er benutzte, seine Bedeutung im Wörterbuch war „junge Frau, die nicht verheiratet ist“."
+        },
+        {
+          "id": "h5-st26-07",
+          "zh": "丽娜听了，笑了起来。男孩子的脸马上红了：“老师，我说错了吗？词典上说，见到年轻的女老师，就应该这么叫。”",
+          "words": [
+            "丽娜|li4 na4",
+            "听|ting1",
+            "了|le5",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2",
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "脸|lian3",
+            "马上|ma3 shang4",
+            "红|hong2",
+            "了|le5",
+            "老师|lao3 shi1",
+            "我|wo3",
+            "说|shuo1",
+            "错|cuo4",
+            "了|le5",
+            "吗|ma5",
+            "词典|ci2 dian3",
+            "上|shang4",
+            "说|shuo1",
+            "见|jian4",
+            "到|dao4",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "女|nv3",
+            "老师|lao3 shi1",
+            "就|jiu4",
+            "应该|ying1 gai1",
+            "这么|zhe4 me5",
+            "叫|jiao4"
+          ],
+          "spoken": "li4 na4/ting1/le5 , xiao4/le5/qi3 lai5 . nan2/hai2 zi5/de5/lian2/ma3 shang4/hong2/le5 : lao3 shi1 , wo3/shuo1/cuo4/le5/ma5 ? ci2 dian3/shang4/shuo1 , jian4/dao4/nian2 qing1/de5/nv2/lao3 shi1 , jiu4/ying1 gai1/zhe4 me5/jiao4 .",
+          "de": "Lena musste lachen. Der Junge wurde sofort rot: „Lehrerin, habe ich etwas falsch gesagt? Im Wörterbuch steht, so soll man eine junge Lehrerin ansprechen.“",
+          "lit": "Lena hörte es und fing an zu lachen. Das Gesicht des Jungen wurde sofort rot: „Lehrerin, habe ich falsch gesprochen? Das Wörterbuch sagt, wenn man eine junge Lehrerin trifft, soll man sie so nennen.“"
+        },
+        {
+          "id": "h5-st26-08",
+          "para": true,
+          "zh": "丽娜连忙说：“你的发音很好，一点儿也没错。只是这个词现在差不多没有人用了。”",
+          "words": [
+            "丽娜|li4 na4",
+            "连忙|lian2 mang2",
+            "说|shuo1",
+            "你|ni3",
+            "的|de5",
+            "发音|fa1 yin1",
+            "很|hen3",
+            "好|hao3",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "没|mei2",
+            "错|cuo4",
+            "只是|zhi3 shi4",
+            "这个|zhe4 ge5",
+            "词|ci2",
+            "现在|xian4 zai4",
+            "差不多|cha4 bu5 duo1",
+            "没有|mei2 you3",
+            "人|ren2",
+            "用|yong4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/lian2 mang2/shuo1 : ni3/de5/fa1 yin1/hen2/hao3 , yi4 dian2 r5/ye3/mei2/cuo4 . zhi3 shi4/zhe4 ge5/ci2/xian4 zai4/cha4 bu5 duo1/mei2 you3/ren2/yong4/le5 .",
+          "de": "Lena sagte schnell: „Deine Aussprache ist sehr gut, das ist überhaupt nicht falsch. Nur benutzt dieses Wort heute fast niemand mehr.“",
+          "lit": "Lena sagte eilig: „Deine Aussprache ist sehr gut, überhaupt nicht falsch. Nur benutzt dieses Wort jetzt fast niemand mehr.“"
+        },
+        {
+          "id": "h5-st26-09",
+          "zh": "她告诉他，以前在德国，人们的确常常这么叫年轻的女人。",
+          "words": [
+            "她|ta1",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "以前|yi3 qian2",
+            "在|zai4",
+            "德国|de2 guo2",
+            "人|ren2",
+            "们|men5",
+            "的确|di2 que4",
+            "常常|chang2 chang2",
+            "这么|zhe4 me5",
+            "叫|jiao4",
+            "年轻|nian2 qing1",
+            "的|de5",
+            "女人|nv3 ren2"
+          ],
+          "spoken": "ta1/gao4 su5/ta1 , yi3 qian2/zai4/de2 guo2 , ren2/men5/di2 que4/chang2 chang2/zhe4 me5/jiao4/nian2 qing1/de5/nv3 ren2 .",
+          "de": "Sie erklärte ihm, früher habe man in Deutschland junge Frauen tatsächlich oft so genannt.",
+          "lit": "Sie sagte ihm, früher in Deutschland hätten die Leute junge Frauen tatsächlich oft so genannt."
+        },
+        {
+          "id": "h5-st26-10",
+          "zh": "可是五十多年前，很多女人开始问：男人结婚以前和结婚以后都叫“先生”，为什么女人要不一样？",
+          "words": [
+            "可是|ke3 shi4",
+            "五|wu3",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "很|hen3",
+            "多|duo1",
+            "女人|nv3 ren2",
+            "开始|kai1 shi3",
+            "问|wen4",
+            "男人|nan2 ren2",
+            "结婚|jie2 hun1",
+            "以前|yi3 qian2",
+            "和|he2",
+            "结婚|jie2 hun1",
+            "以后|yi3 hou4",
+            "都|dou1",
+            "叫|jiao4",
+            "先生|xian1 sheng5",
+            "为什么|wei4 shen2 me5",
+            "女人|nv3 ren2",
+            "要不|yao4 bu4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "ke3 shi4/wu3/shi2/duo1/nian2/qian2 , hen3/duo1/nv3 ren2/kai1 shi3/wen4 : nan2 ren2/jie2 hun1/yi3 qian2/he2/jie2 hun1/yi3 hou4/dou1/jiao4/xian1 sheng5 , wei4 shen2 me5/nv3 ren2/yao4 bu4/yi2 yang4 ?",
+          "de": "Aber vor gut fünfzig Jahren fingen viele Frauen an zu fragen: Männer heißen „Herr“, ob verheiratet oder nicht, warum soll es bei Frauen anders sein?",
+          "lit": "Aber vor über fünfzig Jahren fingen viele Frauen an zu fragen: Männer heißen vor der Hochzeit und nach der Hochzeit „Herr“, warum sollen Frauen anders sein?"
+        },
+        {
+          "id": "h5-st26-11",
+          "zh": "从那时候起，这个词用得越来越少。今天要是有人这么叫，别人会觉得很奇怪，甚至觉得不太礼貌。",
+          "words": [
+            "从|cong2",
+            "那|na4",
+            "时候|shi2 hou5",
+            "起|qi3",
+            "这个|zhe4 ge5",
+            "词|ci2",
+            "用|yong4",
+            "得|de5",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "少|shao3",
+            "今天|jin1 tian1",
+            "要是|yao4 shi5",
+            "有|you3",
+            "人|ren2",
+            "这么|zhe4 me5",
+            "叫|jiao4",
+            "别人|bie2 ren2",
+            "会|hui4",
+            "觉得|jue2 de5",
+            "很|hen3",
+            "奇怪|qi2 guai4",
+            "甚至|shen4 zhi4",
+            "觉得|jue2 de5",
+            "不|bu4",
+            "太|tai4",
+            "礼貌|li3 mao4"
+          ],
+          "spoken": "cong2/na4/shi2 hou5/qi3 , zhe4 ge5/ci2/yong4/de5/yue4/lai2/yue4/shao3 . jin1 tian1/yao4 shi5/you3/ren2/zhe4 me5/jiao4 , bie2 ren2/hui4/jue2 de5/hen3/qi2 guai4 , shen4 zhi4/jue2 de5/bu2/tai4/li3 mao4 .",
+          "de": "Seitdem wurde das Wort immer seltener. Wer es heute noch sagt, wirkt seltsam, manche finden es sogar unhöflich.",
+          "lit": "Seit jener Zeit wurde dieses Wort immer weniger benutzt. Wenn heute jemand so ruft, finden die anderen es sehr seltsam, finden es sogar nicht sehr höflich."
+        },
+        {
+          "id": "h5-st26-12",
+          "para": true,
+          "zh": "男孩子低头看着词典，有点儿失望：“那我学的这些词，都没有用了吗？”",
+          "words": [
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "低头|di1 tou2",
+            "看|kan4",
+            "着|zhe5",
+            "词典|ci2 dian3",
+            "有点儿|you3 dian3 r5",
+            "失望|shi1 wang4",
+            "那|na4",
+            "我|wo3",
+            "学|xue2",
+            "的|de5",
+            "这些|zhe4 xie1",
+            "词|ci2",
+            "都|dou1",
+            "没有|mei2 you3",
+            "用|yong4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "nan2/hai2 zi5/di1 tou2/kan4/zhe5/ci2 dian3 , you2 dian3 r5/shi1 wang4 : na4/wo3/xue2/de5/zhe4 xie1/ci2 , dou1/mei2 you3/yong4/le5/ma5 ?",
+          "de": "Der Junge sah auf das Wörterbuch hinunter und war ein wenig enttäuscht: „Sind dann alle Wörter, die ich gelernt habe, nutzlos?“",
+          "lit": "Der Junge senkte den Kopf, sah das Wörterbuch an und war ein bisschen enttäuscht: „Dann sind diese Wörter, die ich gelernt habe, alle nutzlos?“"
+        },
+        {
+          "id": "h5-st26-13",
+          "zh": "丽娜翻了翻词典，说：“当然不是。这里面多数的词，现在还在用。可见，你这一年的努力一点儿也没有浪费。”",
+          "words": [
+            "丽娜|li4 na4",
+            "翻|fan1",
+            "了|le5",
+            "翻|fan1",
+            "词典|ci2 dian3",
+            "说|shuo1",
+            "当然|dang1 ran2",
+            "不|bu4",
+            "是|shi4",
+            "这里|zhe4 li3",
+            "面|mian4",
+            "多数|duo1 shu4",
+            "的|de5",
+            "词|ci2",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "在|zai4",
+            "用|yong4",
+            "可见|ke3 jian4",
+            "你|ni3",
+            "这|zhe4",
+            "一|yi1",
+            "年|nian2",
+            "的|de5",
+            "努力|nu3 li4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "浪费|lang4 fei4"
+          ],
+          "spoken": "li4 na4/fan1/le5/fan1/ci2 dian3 , shuo1 : dang1 ran2/bu2/shi4 . zhe4 li5/mian4/duo1 shu4/de5/ci2 , xian4 zai4/hai2/zai4/yong4 . ke3 jian4 , ni3/zhe4/yi4/nian2/de5/nu3 li4/yi4 dian2 r5/ye3/mei2 you3/lang4 fei4 .",
+          "de": "Lena blätterte im Wörterbuch und sagte: „Natürlich nicht. Die meisten Wörter darin benutzt man heute noch. Deine Mühe in diesem Jahr war also überhaupt nicht umsonst.“",
+          "lit": "Lena blätterte das Wörterbuch durch und sagte: „Natürlich nicht. Die meisten Wörter hierin werden jetzt noch benutzt. Man sieht, deine Anstrengung dieses Jahres ist kein bisschen verschwendet.“"
+        },
+        {
+          "id": "h5-st26-14",
+          "zh": "她又说：“语言跟人一样，也会变。这本词典是四十多年前出版的，有些词变了，可是词典不知道。”",
+          "words": [
+            "她|ta1",
+            "又|you4",
+            "说|shuo1",
+            "语言|yu3 yan2",
+            "跟|gen1",
+            "人|ren2",
+            "一样|yi2 yang4",
+            "也|ye3",
+            "会|hui4",
+            "变|bian4",
+            "这|zhe4",
+            "本|ben3",
+            "词典|ci2 dian3",
+            "是|shi4",
+            "四|si4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "出版|chu1 ban3",
+            "的|de5",
+            "有些|you3 xie1",
+            "词|ci2",
+            "变|bian4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "词典|ci2 dian3",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "ta1/you4/shuo1 : yu3 yan2/gen1/ren2/yi2 yang4 , ye3/hui4/bian4 . zhe4/ben3/ci2 dian3/shi4/si4/shi2/duo1/nian2/qian2/chu1 ban3/de5 , you3 xie1/ci2/bian4/le5 , ke3 shi4/ci2 dian3/bu4/zhi1 dao4 .",
+          "de": "Dann sagte sie noch: „Sprache ist wie ein Mensch, sie verändert sich auch. Dieses Wörterbuch ist vor über vierzig Jahren erschienen; manche Wörter haben sich verändert, aber das Wörterbuch weiß es nicht.“",
+          "lit": "Sie sagte noch: „Sprache ist wie Menschen, sie verändert sich auch. Dieses Wörterbuch wurde vor über vierzig Jahren veröffentlicht, manche Wörter haben sich verändert, aber das Wörterbuch weiß es nicht.“"
+        },
+        {
+          "id": "h5-st26-15",
+          "para": true,
+          "zh": "第二天早上，丽娜一进教室，那个男孩子就站起来，用德语大声说：“早上好，丽娜！”",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "丽娜|li4 na4",
+            "一|yi1",
+            "进|jin4",
+            "教室|jiao4 shi4",
+            "那个|na4 ge5",
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "就|jiu4",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "用|yong4",
+            "德语|de2 yu3",
+            "大|da4",
+            "声|sheng1",
+            "说|shuo1",
+            "早上|zao3 shang5",
+            "好|hao3",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , li4 na4/yi2/jin4/jiao4 shi4 , na4 ge5/nan2/hai2 zi5/jiu4/zhan4/qi3 lai5 , yong4/de2 yu3/da4/sheng1/shuo1 : zao3 shang5/hao3 , li4 na4 !",
+          "de": "Am nächsten Morgen, kaum war Lena im Klassenzimmer, stand der Junge auf und sagte laut auf Deutsch: „Guten Morgen, Lena!“",
+          "lit": "Am zweiten Tag morgens, sobald Lena ins Klassenzimmer kam, stand jener Junge auf und sagte laut auf Deutsch: „Guten Morgen, Lena!“"
+        },
+        {
+          "id": "h5-st26-16",
+          "zh": "丽娜笑着说：“这次完全对了！”",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "这|zhe4",
+            "次|ci4",
+            "完全|wan2 quan2",
+            "对|dui4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/xiao4/zhe5/shuo1 : zhe4/ci4/wan2 quan2/dui4/le5 !",
+          "de": "Lena lachte: „Diesmal ist es ganz richtig!“",
+          "lit": "Lena sagte lachend: „Diesmal ist es vollkommen richtig!“"
+        },
+        {
+          "id": "h5-st26-17",
+          "zh": "她心里决定，回北京以后，要给他寄一本新的德语词典。",
+          "words": [
+            "她|ta1",
+            "心里|xin1 li3",
+            "决定|jue2 ding4",
+            "回|hui2",
+            "北京|bei3 jing1",
+            "以后|yi3 hou4",
+            "要|yao4",
+            "给|gei3",
+            "他|ta1",
+            "寄|ji4",
+            "一|yi1",
+            "本|ben3",
+            "新|xin1",
+            "的|de5",
+            "德语|de2 yu3",
+            "词典|ci2 dian3"
+          ],
+          "spoken": "ta1/xin1 li3/jue2 ding4 , hui2/bei3 jing1/yi3 hou4 , yao4/gei3/ta1/ji4/yi4/ben3/xin1/de5/de2 yu3/ci2 dian3 .",
+          "de": "Insgeheim beschloss sie, ihm nach ihrer Rückkehr nach Peking ein neues Deutsch-Wörterbuch zu schicken.",
+          "lit": "Sie beschloss im Herzen, nach der Rückkehr nach Peking ihm ein neues deutsches Wörterbuch zu schicken."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann wartet der Junge auf Lena?",
+          "options": [
+            "nach der letzten Stunde am Montag",
+            "vor der ersten Stunde am Montag",
+            "am Sonntagabend"
+          ],
+          "answer": 0,
+          "at": "h5-st26-01"
+        },
+        {
+          "q": "Woher hat der Junge das Wörterbuch?",
+          "options": [
+            "Eine Freiwillige hat es vor vielen Jahren in der Schule gelassen.",
+            "Lena hat es ihm aus Peking mitgebracht.",
+            "Er hat es in der Stadt gekauft."
+          ],
+          "answer": 0,
+          "at": "h5-st26-04"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st26-01",
+          "at": "h5-st26-04",
+          "q": {
+            "id": "h5-st26-q1",
+            "zh": "男孩子怎么学德语？",
+            "words": [
+              "男|nan2",
+              "孩子|hai2 zi5",
+              "怎么|zen3 me5",
+              "学|xue2",
+              "德语|de2 yu3"
+            ],
+            "spoken": "nan2/hai2 zi5/zen3 me5/xue2/de2 yu3 ?",
+            "de": "Wie lernt der Junge Deutsch?"
+          },
+          "options": [
+            {
+              "id": "h5-st26-q1a",
+              "zh": "他用一本旧词典自学，每天晚上学十个词。",
+              "words": [
+                "他|ta1",
+                "用|yong4",
+                "一|yi1",
+                "本|ben3",
+                "旧|jiu4",
+                "词典|ci2 dian3",
+                "自学|zi4 xue2",
+                "每|mei3",
+                "天|tian1",
+                "晚上|wan3 shang5",
+                "学|xue2",
+                "十|shi2",
+                "个|ge4",
+                "词|ci2"
+              ],
+              "spoken": "ta1/yong4/yi4/ben3/jiu4/ci2 dian3/zi4 xue2 , mei3/tian1/wan3 shang5/xue2/shi2/ge5/ci2 .",
+              "de": "Er lernt allein mit einem alten Wörterbuch, jeden Abend zehn Wörter."
+            },
+            {
+              "id": "h5-st26-q1b",
+              "zh": "他每天跟一位志愿者上德语课。",
+              "words": [
+                "他|ta1",
+                "每|mei3",
+                "天|tian1",
+                "跟|gen1",
+                "一|yi1",
+                "位|wei4",
+                "志愿者|zhi4 yuan4 zhe3",
+                "上|shang4",
+                "德语|de2 yu3",
+                "课|ke4"
+              ],
+              "spoken": "ta1/mei3/tian1/gen1/yi2/wei4/zhi4 yuan4 zhe3/shang4/de2 yu3/ke4 .",
+              "de": "Er hat jeden Tag Deutschunterricht bei einer Freiwilligen."
+            },
+            {
+              "id": "h5-st26-q1c",
+              "zh": "他在电视上学德语。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "电视|dian4 shi4",
+                "上学|shang4 xue2",
+                "德语|de2 yu3"
+              ],
+              "spoken": "ta1/zai4/dian4 shi4/shang4 xue2/de2 yu3 .",
+              "de": "Er lernt Deutsch aus dem Fernsehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bedeutet das Wort, mit dem er Lena begrüßt, laut Wörterbuch?",
+          "options": [
+            "unverheiratete junge Frau",
+            "Lehrerin",
+            "ältere Dame"
+          ],
+          "answer": 0,
+          "at": "h5-st26-06"
+        },
+        {
+          "q": "Warum lacht Lena?",
+          "options": [
+            "Das Wort benutzt heute fast niemand mehr.",
+            "Seine Aussprache ist sehr schlecht.",
+            "Er hat sie mit einem Männerwort begrüßt."
+          ],
+          "answer": 0,
+          "at": "h5-st26-08"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st26-10",
+          "q": {
+            "id": "h5-st26-q2",
+            "zh": "为什么这个词越来越少用了？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "这个|zhe4 ge5",
+              "词|ci2",
+              "越|yue4",
+              "来|lai2",
+              "越|yue4",
+              "少|shao3",
+              "用|yong4",
+              "了|le5"
+            ],
+            "spoken": "wei4 shen2 me5/zhe4 ge5/ci2/yue4/lai2/yue4/shao3/yong4/le5 ?",
+            "de": "Warum wurde dieses Wort immer seltener benutzt?"
+          },
+          "options": [
+            {
+              "id": "h5-st26-q2a",
+              "zh": "很多女人觉得，男人和女人应该一样。",
+              "words": [
+                "很|hen3",
+                "多|duo1",
+                "女人|nv3 ren2",
+                "觉得|jue2 de5",
+                "男人|nan2 ren2",
+                "和|he2",
+                "女人|nv3 ren2",
+                "应该|ying1 gai1",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "hen3/duo1/nv3 ren2/jue2 de5 , nan2 ren2/he2/nv3 ren2/ying1 gai1/yi2 yang4 .",
+              "de": "Viele Frauen fanden, dass Männer und Frauen gleich behandelt werden sollten."
+            },
+            {
+              "id": "h5-st26-q2b",
+              "zh": "这个词太难念了。",
+              "words": [
+                "这个|zhe4 ge5",
+                "词|ci2",
+                "太|tai4",
+                "难|nan2",
+                "念|nian4",
+                "了|le5"
+              ],
+              "spoken": "zhe4 ge5/ci2/tai4/nan2/nian4/le5 .",
+              "de": "Das Wort war zu schwer auszusprechen."
+            },
+            {
+              "id": "h5-st26-q2c",
+              "zh": "词典里没有这个词。",
+              "words": [
+                "词典|ci2 dian3",
+                "里|li3",
+                "没有|mei2 you3",
+                "这个|zhe4 ge5",
+                "词|ci2"
+              ],
+              "spoken": "ci2 dian2/li3/mei2 you3/zhe4 ge5/ci2 .",
+              "de": "Das Wort stand in keinem Wörterbuch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-st26-13",
+          "gap": 18,
+          "wrong": [
+            "亲自|qin1 zi4",
+            "尽量|jin3 liang4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st26-12",
+          "at": "h5-st26-14",
+          "q": {
+            "id": "h5-st26-q3",
+            "zh": "丽娜觉得这本词典还有用吗？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "这|zhe4",
+              "本|ben3",
+              "词典|ci2 dian3",
+              "还|hai2",
+              "有用|you3 yong4",
+              "吗|ma5"
+            ],
+            "spoken": "li4 na4/jue2 de5/zhe4/ben3/ci2 dian3/hai2/you3 yong4/ma5 ?",
+            "de": "Findet Lena, dass das Wörterbuch noch nützlich ist?"
+          },
+          "options": [
+            {
+              "id": "h5-st26-q3a",
+              "zh": "有用，里面多数的词现在还在用。",
+              "words": [
+                "有用|you3 yong4",
+                "里面|li3 mian4",
+                "多数|duo1 shu4",
+                "的|de5",
+                "词|ci2",
+                "现在|xian4 zai4",
+                "还|hai2",
+                "在|zai4",
+                "用|yong4"
+              ],
+              "spoken": "you3 yong4 , li3 mian5/duo1 shu4/de5/ci2/xian4 zai4/hai2/zai4/yong4 .",
+              "de": "Ja, die meisten Wörter darin werden heute noch benutzt."
+            },
+            {
+              "id": "h5-st26-q3b",
+              "zh": "没有用，里面的词都变了。",
+              "words": [
+                "没有|mei2 you3",
+                "用|yong4",
+                "里面|li3 mian4",
+                "的|de5",
+                "词|ci2",
+                "都|dou1",
+                "变|bian4",
+                "了|le5"
+              ],
+              "spoken": "mei2 you3/yong4 , li3 mian5/de5/ci2/dou1/bian4/le5 .",
+              "de": "Nein, alle Wörter darin haben sich verändert."
+            },
+            {
+              "id": "h5-st26-q3c",
+              "zh": "没有用，因为封面破了。",
+              "words": [
+                "没有|mei2 you3",
+                "用|yong4",
+                "因为|yin1 wei4",
+                "封面|feng1 mian4",
+                "破|po4",
+                "了|le5"
+              ],
+              "spoken": "mei2 you3/yong4 , yin1 wei4/feng1 mian4/po4/le5 .",
+              "de": "Nein, weil der Umschlag kaputt ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie grüßt der Junge am nächsten Morgen?",
+          "options": [
+            "„Guten Morgen, Lena!“",
+            "„Guten Tag, Fräulein!“",
+            "Er grüßt auf Chinesisch."
+          ],
+          "answer": 0,
+          "at": "h5-st26-15"
+        },
+        {
+          "q": "Was beschließt Lena?",
+          "options": [
+            "ihm aus Peking ein neues Wörterbuch zu schicken",
+            "ihm ihr eigenes Handy zu schenken",
+            "das alte Wörterbuch mitzunehmen"
+          ],
+          "answer": 0,
+          "at": "h5-st26-17"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -26272,6 +27106,624 @@
             "选手|xuan3 shou3",
             "报名|bao4 ming2",
             "禁止|jin4 zhi3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st46",
+      "title": "Freiwillige gesucht",
+      "scene": "Am Eingang der Mensa hängt ein Aufruf: Freiwillige für eine Schule in den Bergen gesucht.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h5-st46-01",
+          "look": "title",
+          "zh": "寒假以前，到山里去当一个星期的老师！",
+          "words": [
+            "寒假|han2 jia4",
+            "以前|yi3 qian2",
+            "到|dao4",
+            "山|shan1",
+            "里|li3",
+            "去|qu4",
+            "当|dang1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "的|de5",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "han2 jia4/yi3 qian2 , dao4/shan1/li5/qu4/dang1/yi2/ge5/xing1 qi1/de5/lao3 shi1 !",
+          "de": "Vor den Winterferien: eine Woche lang Lehrerin oder Lehrer in den Bergen!",
+          "lit": "Vor den Winterferien in die Berge gehen und eine Woche Lehrer sein!"
+        },
+        {
+          "id": "h5-st46-02",
+          "zh": "各位同学：大家好！",
+          "words": [
+            "各位|ge4 wei4",
+            "同学|tong2 xue2",
+            "大家|da4 jia1",
+            "好|hao3"
+          ],
+          "spoken": "ge4 wei4/tong2 xue2 : da4 jia1/hao3 !",
+          "de": "Liebe Studentinnen und Studenten, guten Tag!",
+          "lit": "Alle Mitstudenten: Hallo alle!"
+        },
+        {
+          "id": "h5-st46-03",
+          "zh": "我们是一个帮助山区孩子的机构，在北京设立已经十一年了。",
+          "words": [
+            "我们|wo3 men5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "帮助|bang1 zhu4",
+            "山区|shan1 qu1",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "机构|ji1 gou4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "设立|she4 li4",
+            "已经|yi3 jing1",
+            "十|shi2",
+            "一|yi1",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "wo3 men5/shi4/yi2/ge5/bang1 zhu4/shan1 qu1/hai2 zi5/de5/ji1 gou4 , zai4/bei3 jing1/she4 li4/yi3 jing1/shi2/yi1/nian2/le5 .",
+          "de": "Wir sind eine Organisation, die Kindern in den Bergen hilft, und wurden vor elf Jahren in Peking gegründet.",
+          "lit": "Wir sind eine Institution, die Kindern in Berggebieten hilft, in Peking gegründet sind es schon elf Jahre."
+        },
+        {
+          "id": "h5-st46-04",
+          "zh": "这些年，我们在云南的十八所小学开展了读书活动，也设立了小图书馆。",
+          "words": [
+            "这些|zhe4 xie1",
+            "年|nian2",
+            "我们|wo3 men5",
+            "在|zai4",
+            "云南|yun2 nan2",
+            "的|de5",
+            "十|shi2",
+            "八|ba1",
+            "所|suo3",
+            "小学|xiao3 xue2",
+            "开展|kai1 zhan3",
+            "了|le5",
+            "读书|du2 shu1",
+            "活动|huo2 dong4",
+            "也|ye3",
+            "设立|she4 li4",
+            "了|le5",
+            "小|xiao3",
+            "图书馆|tu2 shu1 guan3"
+          ],
+          "spoken": "zhe4 xie1/nian2 , wo3 men5/zai4/yun2 nan2/de5/shi2/ba1/suo2/xiao3 xue2/kai1 zhan3/le5/du2 shu1/huo2 dong4 , ye3/she4 li4/le5/xiao3/tu2 shu1 guan3 .",
+          "de": "In den letzten Jahren haben wir an achtzehn Grundschulen in Yunnan Leseaktionen durchgeführt und kleine Bibliotheken eingerichtet.",
+          "lit": "In diesen Jahren haben wir an achtzehn Grundschulen in Yunnan Lese-Aktivitäten durchgeführt und auch kleine Bibliotheken eingerichtet."
+        },
+        {
+          "id": "h5-st46-05",
+          "para": true,
+          "zh": "今年冬天，我们要派八个志愿者去云南山里的一所小学。",
+          "words": [
+            "今年|jin1 nian2",
+            "冬天|dong1 tian1",
+            "我们|wo3 men5",
+            "要|yao4",
+            "派|pai4",
+            "八|ba1",
+            "个|ge4",
+            "志愿者|zhi4 yuan4 zhe3",
+            "去|qu4",
+            "云南|yun2 nan2",
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "一|yi1",
+            "所|suo3",
+            "小学|xiao3 xue2"
+          ],
+          "spoken": "jin1 nian2/dong1 tian1 , wo3 men5/yao4/pai4/ba1/ge5/zhi4 yuan4 zhe3/qu4/yun2 nan2/shan1/li5/de5/yi4/suo2/xiao3 xue2 .",
+          "de": "Diesen Winter schicken wir acht Freiwillige an eine Grundschule in den Bergen von Yunnan.",
+          "lit": "Diesen Winter wollen wir acht Freiwillige an eine Grundschule in den Bergen von Yunnan schicken."
+        },
+        {
+          "id": "h5-st46-06",
+          "zh": "学校在两千多米高的山上，有一百多个学生，老师只有六位。",
+          "words": [
+            "学校|xue2 xiao4",
+            "在|zai4",
+            "两|liang3",
+            "千|qian1",
+            "多|duo1",
+            "米|mi3",
+            "高|gao1",
+            "的|de5",
+            "山|shan1",
+            "上|shang4",
+            "有|you3",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "个|ge4",
+            "学生|xue2 sheng1",
+            "老师|lao3 shi1",
+            "只有|zhi3 you3",
+            "六|liu4",
+            "位|wei4"
+          ],
+          "spoken": "xue2 xiao4/zai4/liang3/qian1/duo1/mi3/gao1/de5/shan1/shang5 , you3/yi4/bai3/duo1/ge5/xue2 sheng1 , lao3 shi1/zhi2 you3/liu4/wei4 .",
+          "de": "Die Schule liegt auf über zweitausend Metern Höhe, hat über hundert Schüler und nur sechs Lehrer.",
+          "lit": "Die Schule ist auf einem über zweitausend Meter hohen Berg, sie hat über hundert Schüler, Lehrer gibt es nur sechs."
+        },
+        {
+          "id": "h5-st46-07",
+          "zh": "时间是十二月十三日到十七日，一共五天。",
+          "words": [
+            "时间|shi2 jian1",
+            "是|shi4",
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "十|shi2",
+            "三|san1",
+            "日|ri4",
+            "到|dao4",
+            "十|shi2",
+            "七|qi1",
+            "日|ri4",
+            "一共|yi2 gong4",
+            "五|wu3",
+            "天|tian1"
+          ],
+          "spoken": "shi2 jian1/shi4/shi2/er4/yue4/shi2/san1/ri4/dao4/shi2/qi1/ri4 , yi2 gong4/wu3/tian1 .",
+          "de": "Zeitraum: 13. bis 17. Dezember, insgesamt fünf Tage.",
+          "lit": "Die Zeit ist vom 13. bis 17. Dezember, insgesamt fünf Tage."
+        },
+        {
+          "id": "h5-st46-08",
+          "zh": "志愿者可以教英语、音乐、画画或者体育，上课的计划我们会跟学校一起制订。",
+          "words": [
+            "志愿者|zhi4 yuan4 zhe3",
+            "可以|ke3 yi3",
+            "教|jiao1",
+            "英语|ying1 yu3",
+            "音乐|yin1 yue4",
+            "画|hua4",
+            "画|hua4",
+            "或者|huo4 zhe3",
+            "体育|ti3 yu4",
+            "上课|shang4 ke4",
+            "的|de5",
+            "计划|ji4 hua4",
+            "我们|wo3 men5",
+            "会|hui4",
+            "跟|gen1",
+            "学校|xue2 xiao4",
+            "一起|yi4 qi3",
+            "制订|zhi4 ding4"
+          ],
+          "spoken": "zhi4 yuan4 zhe2/ke2 yi3/jiao1/ying1 yu3 , yin1 yue4 , hua4/hua4/huo4 zhe2/ti3 yu4 , shang4 ke4/de5/ji4 hua4/wo3 men5/hui4/gen1/xue2 xiao4/yi4 qi3/zhi4 ding4 .",
+          "de": "Freiwillige können Englisch, Musik, Malen oder Sport unterrichten; den Unterrichtsplan machen wir zusammen mit der Schule.",
+          "lit": "Freiwillige können Englisch, Musik, Malen oder Sport unterrichten, den Plan fürs Unterrichten werden wir zusammen mit der Schule ausarbeiten."
+        },
+        {
+          "id": "h5-st46-09",
+          "para": true,
+          "zh": "机票、住和吃的费用都由机构负责，学校的校长会亲自来机场接大家。",
+          "words": [
+            "机票|ji1 piao4",
+            "住|zhu4",
+            "和|he2",
+            "吃|chi1",
+            "的|de5",
+            "费用|fei4 yong5",
+            "都|dou1",
+            "由|you2",
+            "机构|ji1 gou4",
+            "负责|fu4 ze2",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "校长|xiao4 zhang3",
+            "会|hui4",
+            "亲自|qin1 zi4",
+            "来|lai2",
+            "机场|ji1 chang3",
+            "接|jie1",
+            "大家|da4 jia1"
+          ],
+          "spoken": "ji1 piao4 , zhu4/he2/chi1/de5/fei4 yong5/dou1/you2/ji1 gou4/fu4 ze2 , xue2 xiao4/de5/xiao4 zhang3/hui4/qin1 zi4/lai2/ji1 chang3/jie1/da4 jia1 .",
+          "de": "Flug, Unterkunft und Essen übernimmt die Organisation; die Schulleiterin holt alle persönlich am Flughafen ab.",
+          "lit": "Die Kosten für Flugticket, Wohnen und Essen trägt die Institution, die Schulleiterin der Schule wird persönlich zum Flughafen kommen, um alle abzuholen."
+        },
+        {
+          "id": "h5-st46-10",
+          "zh": "山里的冬天很冷，请尽量多带一些厚衣服。",
+          "words": [
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "冬天|dong1 tian1",
+            "很|hen3",
+            "冷|leng3",
+            "请|qing3",
+            "尽量|jin3 liang4",
+            "多|duo1",
+            "带|dai4",
+            "一些|yi4 xie1",
+            "厚|hou4",
+            "衣服|yi1 fu5"
+          ],
+          "spoken": "shan1/li5/de5/dong1 tian1/hen2/leng3 , qing2/jin3 liang4/duo1/dai4/yi4 xie1/hou4/yi1 fu5 .",
+          "de": "Der Winter in den Bergen ist sehr kalt, bitte bringt möglichst viel warme Kleidung mit.",
+          "lit": "Der Winter in den Bergen ist sehr kalt, bitte bringt möglichst etwas mehr dicke Kleidung mit."
+        },
+        {
+          "id": "h5-st46-11",
+          "zh": "如果你愿意，也可以给孩子们带几本书，他们最喜欢故事书。",
+          "words": [
+            "如果|ru2 guo3",
+            "你|ni3",
+            "愿意|yuan4 yi4",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "带|dai4",
+            "几|ji3",
+            "本|ben3",
+            "书|shu1",
+            "他们|ta1 men5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "故事|gu4 shi5",
+            "书|shu1"
+          ],
+          "spoken": "ru2 guo2/ni3/yuan4 yi4 , ye2/ke2 yi2/gei3/hai2 zi5/men5/dai4/ji2/ben3/shu1 , ta1 men5/zui4/xi3 huan5/gu4 shi5/shu1 .",
+          "de": "Wer möchte, kann den Kindern auch ein paar Bücher mitbringen, am liebsten mögen sie Geschichtenbücher.",
+          "lit": "Wenn du willst, kannst du den Kindern auch ein paar Bücher mitbringen, am liebsten mögen sie Geschichtenbücher."
+        },
+        {
+          "id": "h5-st46-12",
+          "para": true,
+          "zh": "欢迎大家十二月八日以前前来报名！我们的办公室在学校东门旁边的二号楼三层。",
+          "words": [
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "八|ba1",
+            "日|ri4",
+            "以前|yi3 qian2",
+            "前来|qian2 lai2",
+            "报名|bao4 ming2",
+            "我们|wo3 men5",
+            "的|de5",
+            "办公室|ban4 gong1 shi4",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "东|dong1",
+            "门|men2",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "二|er4",
+            "号|hao4",
+            "楼|lou2",
+            "三|san1",
+            "层|ceng2"
+          ],
+          "spoken": "huan1 ying2/da4 jia1/shi2/er4/yue4/ba1/ri4/yi3 qian2/qian2 lai2/bao4 ming2 ! wo3 men5/de5/ban4 gong1 shi4/zai4/xue2 xiao4/dong1/men2/pang2 bian1/de5/er4/hao4/lou2/san1/ceng2 .",
+          "de": "Anmeldungen bis zum 8. Dezember sind willkommen! Unser Büro ist im dritten Stock von Haus 2 neben dem Osttor der Uni.",
+          "lit": "Willkommen, dass alle vor dem 8. Dezember herkommen und sich anmelden! Unser Büro ist im dritten Stock von Gebäude Nummer zwei neben dem Osttor der Schule."
+        },
+        {
+          "id": "h5-st46-13",
+          "zh": "星期六和星期天也有人接待。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "和|he2",
+            "星期天|xing1 qi1 tian1",
+            "也|ye3",
+            "有|you3",
+            "人|ren2",
+            "接待|jie1 dai4"
+          ],
+          "spoken": "xing1 qi1/liu4/he2/xing1 qi1 tian1/ye2/you3/ren2/jie1 dai4 .",
+          "de": "Auch samstags und sonntags ist jemand da.",
+          "lit": "Samstags und sonntags gibt es auch jemanden, der empfängt."
+        },
+        {
+          "id": "h5-st46-14",
+          "look": "sign",
+          "zh": "山里的志愿者机构，十二月一日",
+          "words": [
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "志愿者|zhi4 yuan4 zhe3",
+            "机构|ji1 gou4",
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "一|yi1",
+            "日|ri4"
+          ],
+          "spoken": "shan1/li5/de5/zhi4 yuan4 zhe3/ji1 gou4 , shi2/er4/yue4/yi1/ri4",
+          "de": "Freiwilligen-Organisation für die Berge, 1. Dezember",
+          "lit": "Freiwilligen-Institution der Berge, 1. Dezember"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wen spricht der Aushang an?",
+          "options": [
+            "Studierende",
+            "Eltern von Schulkindern",
+            "Lehrer aus Yunnan"
+          ],
+          "answer": 0,
+          "at": "h5-st46-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st46-03",
+          "q": {
+            "id": "h5-st46-q1",
+            "zh": "这个机构设立多少年了？",
+            "words": [
+              "这个|zhe4 ge5",
+              "机构|ji1 gou4",
+              "设立|she4 li4",
+              "多少|duo1 shao5",
+              "年|nian2",
+              "了|le5"
+            ],
+            "spoken": "zhe4 ge5/ji1 gou4/she4 li4/duo1 shao5/nian2/le5 ?",
+            "de": "Seit wie vielen Jahren gibt es die Organisation?"
+          },
+          "options": [
+            {
+              "id": "h5-st46-q1a",
+              "zh": "十一年。",
+              "words": [
+                "十|shi2",
+                "一|yi1",
+                "年|nian2"
+              ],
+              "spoken": "shi2/yi1/nian2 .",
+              "de": "Seit elf Jahren."
+            },
+            {
+              "id": "h5-st46-q1b",
+              "zh": "十八年。",
+              "words": [
+                "十|shi2",
+                "八|ba1",
+                "年|nian2"
+              ],
+              "spoken": "shi2/ba1/nian2 .",
+              "de": "Seit achtzehn Jahren."
+            },
+            {
+              "id": "h5-st46-q1c",
+              "zh": "八年。",
+              "words": [
+                "八|ba1",
+                "年|nian2"
+              ],
+              "spoken": "ba1/nian2 .",
+              "de": "Seit acht Jahren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-st46-04",
+          "gap": 15,
+          "wrong": [
+            "接待|jie1 dai4",
+            "派|pai4"
+          ]
+        },
+        {
+          "q": "Wie viele Freiwillige werden gesucht?",
+          "options": [
+            "acht",
+            "achtzehn",
+            "sechs"
+          ],
+          "answer": 0,
+          "at": "h5-st46-05"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st46-05",
+          "at": "h5-st46-06",
+          "q": {
+            "id": "h5-st46-q2",
+            "zh": "那所学校怎么样？",
+            "words": [
+              "那|na4",
+              "所|suo3",
+              "学校|xue2 xiao4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "na4/suo3/xue2 xiao4/zen3 me5 yang4 ?",
+            "de": "Wie ist die Schule?"
+          },
+          "options": [
+            {
+              "id": "h5-st46-q2a",
+              "zh": "在很高的山上，学生多，老师少。",
+              "words": [
+                "在|zai4",
+                "很|hen3",
+                "高|gao1",
+                "的|de5",
+                "山|shan1",
+                "上|shang4",
+                "学生|xue2 sheng1",
+                "多|duo1",
+                "老师|lao3 shi1",
+                "少|shao3"
+              ],
+              "spoken": "zai4/hen3/gao1/de5/shan1/shang5 , xue2 sheng1/duo1 , lao3 shi1/shao3 .",
+              "de": "Sie liegt hoch am Berg, hat viele Schüler und wenige Lehrer."
+            },
+            {
+              "id": "h5-st46-q2b",
+              "zh": "在城里，有很多老师。",
+              "words": [
+                "在|zai4",
+                "城|cheng2",
+                "里|li3",
+                "有|you3",
+                "很|hen3",
+                "多|duo1",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "zai4/cheng2/li3 , you2/hen3/duo1/lao3 shi1 .",
+              "de": "Sie liegt in der Stadt und hat viele Lehrer."
+            },
+            {
+              "id": "h5-st46-q2c",
+              "zh": "学校很新，学生不到十个。",
+              "words": [
+                "学校|xue2 xiao4",
+                "很|hen3",
+                "新|xin1",
+                "学生|xue2 sheng1",
+                "不|bu4",
+                "到|dao4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "xue2 xiao4/hen3/xin1 , xue2 sheng1/bu2/dao4/shi2/ge5 .",
+              "de": "Sie ist ganz neu und hat keine zehn Schüler."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h5-st46-05",
+          "at": "h5-st46-08",
+          "q": {
+            "id": "h5-st46-q3",
+            "zh": "志愿者要做什么？",
+            "words": [
+              "志愿者|zhi4 yuan4 zhe3",
+              "要|yao4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zhi4 yuan4 zhe3/yao4/zuo4/shen2 me5 ?",
+            "de": "Was sollen die Freiwilligen tun?"
+          },
+          "options": [
+            {
+              "id": "h5-st46-q3a",
+              "zh": "在山里的小学上五天课，教英语、音乐、画画或者体育。",
+              "words": [
+                "在|zai4",
+                "山|shan1",
+                "里|li3",
+                "的|de5",
+                "小学|xiao3 xue2",
+                "上|shang4",
+                "五|wu3",
+                "天|tian1",
+                "课|ke4",
+                "教|jiao1",
+                "英语|ying1 yu3",
+                "音乐|yin1 yue4",
+                "画|hua4",
+                "画|hua4",
+                "或者|huo4 zhe3",
+                "体育|ti3 yu4"
+              ],
+              "spoken": "zai4/shan1/li5/de5/xiao3 xue2/shang5/wu3/tian1/ke4 , jiao1/ying1 yu3 , yin1 yue4 , hua4/hua4/huo4 zhe2/ti3 yu4 .",
+              "de": "Fünf Tage an der Schule in den Bergen Englisch, Musik, Malen oder Sport unterrichten."
+            },
+            {
+              "id": "h5-st46-q3b",
+              "zh": "在北京的大学教英语。",
+              "words": [
+                "在|zai4",
+                "北京|bei3 jing1",
+                "的|de5",
+                "大学|da4 xue2",
+                "教|jiao1",
+                "英语|ying1 yu3"
+              ],
+              "spoken": "zai4/bei3 jing1/de5/da4 xue2/jiao1/ying1 yu3 .",
+              "de": "An einer Universität in Peking Englisch unterrichten."
+            },
+            {
+              "id": "h5-st46-q3c",
+              "zh": "给学校买电脑。",
+              "words": [
+                "给|gei3",
+                "学校|xue2 xiao4",
+                "买|mai3",
+                "电脑|dian4 nao3"
+              ],
+              "spoken": "gei3/xue2 xiao4/mai3/dian4 nao3 .",
+              "de": "Für die Schule Computer kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer zahlt Flug, Unterkunft und Essen?",
+          "options": [
+            "die Organisation",
+            "die Freiwilligen selbst",
+            "die Universität"
+          ],
+          "answer": 0,
+          "at": "h5-st46-09"
+        },
+        {
+          "q": "Was sollen die Freiwilligen möglichst mitbringen?",
+          "options": [
+            "viel warme Kleidung",
+            "einen Computer",
+            "Essen für die Kinder"
+          ],
+          "answer": 0,
+          "at": "h5-st46-10"
+        },
+        {
+          "q": "Bis wann kann man sich anmelden?",
+          "options": [
+            "bis zum 8. Dezember",
+            "bis zum 1. Dezember",
+            "bis zum 17. Dezember"
+          ],
+          "answer": 0,
+          "at": "h5-st46-12"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "志愿者|zhi4 yuan4 zhe3",
+            "机构|ji1 gou4",
+            "报名|bao4 ming2",
+            "费用|fei4 yong5"
           ]
         }
       ],
