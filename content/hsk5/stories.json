@@ -21967,6 +21967,820 @@
       }
     },
     {
+      "id": "h5-st30",
+      "title": "Der Ring im Baozi",
+      "scene": "Der Mittwochabend aus Xiaoyus Sicht: Lena führt sie in ein bekanntes Restaurant.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st30-01",
+          "zh": "星期三是小雨最忙的一天。中午浩然又没来送包子，她心里很不舒服。",
+          "words": [
+            "星期|xing1 qi1",
+            "三|san1",
+            "是|shi4",
+            "小|xiao3",
+            "雨|yu3",
+            "最|zui4",
+            "忙|mang2",
+            "的|de5",
+            "一|yi1",
+            "天|tian1",
+            "中午|zhong1 wu3",
+            "浩然|hao4 ran2",
+            "又|you4",
+            "没|mei2",
+            "来|lai2",
+            "送|song4",
+            "包子|bao1 zi5",
+            "她|ta1",
+            "心里|xin1 li3",
+            "很|hen3",
+            "不|bu4",
+            "舒服|shu1 fu5"
+          ],
+          "spoken": "xing1 qi1/san1/shi4/xiao2/yu3/zui4/mang2/de5/yi4/tian1 . zhong1 wu3/hao4 ran2/you4/mei2/lai2/song4/bao1 zi5 , ta1/xin1 li2/hen3/bu4/shu1 fu5 .",
+          "de": "Mittwoch war Xiaoyus anstrengendster Tag. Mittags brachte Haoran wieder keine Baozi vorbei, und ihr war gar nicht wohl dabei.",
+          "lit": "Mittwoch ist Xiaoyus geschäftigster Tag. Mittags kam Haoran wieder nicht, um Baozi zu bringen, in ihrem Herzen war es sehr unbequem."
+        },
+        {
+          "id": "h5-st30-02",
+          "zh": "昨天他们在电话里吵了一次。虽然晚上他们都说了对不起，可是她还是觉得有点儿奇怪。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "他们|ta1 men5",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "吵|chao3",
+            "了|le5",
+            "一|yi1",
+            "次|ci4",
+            "虽然|sui1 ran2",
+            "晚上|wan3 shang5",
+            "他们|ta1 men5",
+            "都|dou1",
+            "说|shuo1",
+            "了|le5",
+            "对不起|dui4 bu5 qi3",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "还是|hai2 shi5",
+            "觉得|jue2 de5",
+            "有点儿|you3 dian3 r5",
+            "奇怪|qi2 guai4"
+          ],
+          "spoken": "zuo2 tian1/ta1 men5/zai4/dian4 hua4/li2/chao3/le5/yi2/ci4 . sui1 ran2/wan3 shang5/ta1 men5/dou1/shuo1/le5/dui4 bu5 qi3 , ke3 shi4/ta1/hai2 shi5/jue2 de5/you2 dian3 r5/qi2 guai4 .",
+          "de": "Gestern hatten sie am Telefon gestritten. Abends hatten sich zwar beide entschuldigt, aber ihr kam alles noch etwas seltsam vor.",
+          "lit": "Gestern haben sie am Telefon einmal gestritten. Obwohl abends beide Entschuldigung gesagt haben, fand sie es doch ein bisschen seltsam."
+        },
+        {
+          "id": "h5-st30-03",
+          "zh": "浩然从不骗她，可是这几天他总是说也不是，不说也不是。",
+          "words": [
+            "浩然|hao4 ran2",
+            "从不|cong2 bu4",
+            "骗|pian4",
+            "她|ta1",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "他|ta1",
+            "总是|zong3 shi4",
+            "说|shuo1",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "说|shuo1",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4"
+          ],
+          "spoken": "hao4 ran2/cong2 bu4/pian4/ta1 , ke3 shi4/zhe4/ji3/tian1/ta1/zong3 shi4/shuo1/ye3/bu2/shi4 , bu4/shuo1/ye3/bu2/shi4 .",
+          "de": "Haoran belog sie nie, aber in diesen Tagen schien er nie zu wissen, ob er reden oder schweigen sollte.",
+          "lit": "Haoran belügt sie nie, aber diese Tage war es bei ihm immer: Sagen ist es nicht, nicht sagen ist es auch nicht."
+        },
+        {
+          "id": "h5-st30-04",
+          "para": true,
+          "zh": "六点下班，丽娜已经在银行门口等她了。",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "下班|xia4 ban1",
+            "丽娜|li4 na4",
+            "已经|yi3 jing1",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "门口|men2 kou3",
+            "等|deng3",
+            "她|ta1",
+            "了|le5"
+          ],
+          "spoken": "liu4/dian3/xia4 ban1 , li4 na4/yi3 jing1/zai4/yin2 hang2/men2 kou2/deng3/ta1/le5 .",
+          "de": "Als sie um sechs Feierabend hatte, wartete Lena schon vor der Bank.",
+          "lit": "Um sechs Uhr Feierabend, Lena wartete schon am Eingang der Bank auf sie."
+        },
+        {
+          "id": "h5-st30-05",
+          "zh": "丽娜说要带她去一家好饭馆，路上却走得特别慢，还一直看手机。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "要|yao4",
+            "带|dai4",
+            "她|ta1",
+            "去|qu4",
+            "一|yi1",
+            "家|jia1",
+            "好|hao3",
+            "饭馆|fan4 guan3",
+            "路上|lu4 shang5",
+            "却|que4",
+            "走|zou3",
+            "得|de5",
+            "特别|te4 bie2",
+            "慢|man4",
+            "还|hai2",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "li4 na4/shuo1/yao4/dai4/ta1/qu4/yi4/jia1/hao3/fan4 guan3 , lu4 shang5/que4/zou3/de5/te4 bie2/man4 , hai2/yi4 zhi2/kan4/shou3 ji1 .",
+          "de": "Lena sagte, sie gehe mit ihr in ein gutes Restaurant, lief unterwegs aber auffällig langsam und sah ständig aufs Handy.",
+          "lit": "Lena sagte, sie wolle sie in ein gutes Restaurant mitnehmen, unterwegs aber ging sie besonders langsam und sah immerzu aufs Handy."
+        },
+        {
+          "id": "h5-st30-06",
+          "zh": "小雨问她是不是有约会，丽娜笑着说：今天晚上我只陪你。",
+          "words": [
+            "小|xiao3",
+            "雨|yu3",
+            "问|wen4",
+            "她|ta1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "有|you3",
+            "约会|yue1 hui4",
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "只|zhi3",
+            "陪|pei2",
+            "你|ni3"
+          ],
+          "spoken": "xiao2/yu3/wen4/ta1/shi4/bu5/shi4/you3/yue1 hui4 , li4 na4/xiao4/zhe5/shuo1 : jin1 tian1/wan3 shang5/wo2/zhi3/pei2/ni3 .",
+          "de": "Xiaoyu fragte, ob sie noch verabredet sei. Lena lachte: Heute Abend bin ich nur für dich da.",
+          "lit": "Xiaoyu fragte sie, ob sie eine Verabredung habe, Lena sagte lachend: Heute Abend begleite ich nur dich."
+        },
+        {
+          "id": "h5-st30-07",
+          "zh": "六点半，她们到了。小雨抬头一看：这不是她和浩然第一次吃饭的那家饭馆吗？",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "她们|ta1 men5",
+            "到|dao4",
+            "了|le5",
+            "小|xiao3",
+            "雨|yu3",
+            "抬头|tai2 tou2",
+            "一|yi1",
+            "看|kan4",
+            "这|zhe4",
+            "不|bu4",
+            "是|shi4",
+            "她|ta1",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "那|na4",
+            "家|jia1",
+            "饭馆|fan4 guan3",
+            "吗|ma5"
+          ],
+          "spoken": "liu4/dian3/ban4 , ta1 men5/dao4/le5 . xiao2/yu3/tai2 tou2/yi2/kan4 : zhe4/bu2/shi4/ta1/he2/hao4 ran2/di4/yi1/ci4/chi1/fan4/de5/na4/jia1/fan4 guan3/ma5 ?",
+          "de": "Um halb sieben waren sie da. Xiaoyu sah auf: War das nicht das Restaurant, in dem sie und Haoran zum ersten Mal gegessen hatten?",
+          "lit": "Halb sieben kamen sie an. Xiaoyu hob den Kopf und sah: Ist das nicht jenes Restaurant, wo sie und Haoran das erste Mal gegessen haben?"
+        },
+        {
+          "id": "h5-st30-08",
+          "para": true,
+          "zh": "她一进门就看见了浩然。他自己坐在窗户旁边，系着他唯一的那条领带。",
+          "words": [
+            "她|ta1",
+            "一|yi1",
+            "进|jin4",
+            "门|men2",
+            "就|jiu4",
+            "看见|kan4 jian4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "坐|zuo4",
+            "在|zai4",
+            "窗户|chuang1 hu5",
+            "旁边|pang2 bian1",
+            "系|ji4",
+            "着|zhe5",
+            "他|ta1",
+            "唯一|wei2 yi1",
+            "的|de5",
+            "那|na4",
+            "条|tiao2",
+            "领带|ling3 dai4"
+          ],
+          "spoken": "ta1/yi2/jin4/men2/jiu4/kan4 jian4/le5/hao4 ran2 . ta1/zi4 ji3/zuo4/zai4/chuang1 hu5/pang2 bian1 , ji4/zhe5/ta1/wei2 yi1/de5/na4/tiao2/ling3 dai4 .",
+          "de": "Kaum war sie drin, sah sie Haoran. Er saß allein am Fenster und trug seine einzige Krawatte.",
+          "lit": "Sobald sie eintrat, sah sie Haoran. Er saß allein neben dem Fenster und hatte seine einzige Krawatte umgebunden."
+        },
+        {
+          "id": "h5-st30-09",
+          "zh": "小雨站在门口，走也不是，留也不是。",
+          "words": [
+            "小|xiao3",
+            "雨|yu3",
+            "站|zhan4",
+            "在|zai4",
+            "门口|men2 kou3",
+            "走|zou3",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4",
+            "留|liu2",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4"
+          ],
+          "spoken": "xiao2/yu3/zhan4/zai4/men2 kou3 , zou2/ye3/bu2/shi4 , liu2/ye3/bu2/shi4 .",
+          "de": "Xiaoyu stand in der Tür und wusste nicht, ob sie gehen oder bleiben sollte.",
+          "lit": "Xiaoyu stand an der Tür, gehen ging nicht, bleiben ging auch nicht."
+        },
+        {
+          "id": "h5-st30-10",
+          "zh": "浩然站起来，对她微笑。他说得不多，可是每一句都很真诚。",
+          "words": [
+            "浩然|hao4 ran2",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "对|dui4",
+            "她|ta1",
+            "微笑|wei1 xiao4",
+            "他|ta1",
+            "说|shuo1",
+            "得|de5",
+            "不|bu4",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "一|yi1",
+            "句|ju4",
+            "都|dou1",
+            "很|hen3",
+            "真诚|zhen1 cheng2"
+          ],
+          "spoken": "hao4 ran2/zhan4/qi3 lai5 , dui4/ta1/wei1 xiao4 . ta1/shuo1/de5/bu4/duo1 , ke3 shi4/mei3/yi2/ju4/dou1/hen3/zhen1 cheng2 .",
+          "de": "Haoran stand auf und lächelte sie an. Er sagte nicht viel, aber jeder Satz kam von Herzen.",
+          "lit": "Haoran stand auf und lächelte sie an. Er sprach nicht viel, aber jeder Satz war sehr aufrichtig."
+        },
+        {
+          "id": "h5-st30-11",
+          "zh": "然后服务员拿来一个玉米包子，那是她最喜欢的。",
+          "words": [
+            "然后|ran2 hou4",
+            "服务|fu2 wu4",
+            "员|yuan2",
+            "拿|na2",
+            "来|lai2",
+            "一|yi1",
+            "个|ge4",
+            "玉米|yu4 mi3",
+            "包子|bao1 zi5",
+            "那|na4",
+            "是|shi4",
+            "她|ta1",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "的|de5"
+          ],
+          "spoken": "ran2 hou4/fu2 wu4/yuan2/na2/lai2/yi2/ge5/yu4 mi3/bao1 zi5 , na4/shi4/ta1/zui4/xi3 huan5/de5 .",
+          "de": "Dann brachte ein Kellner einen Maisbaozi, ihre Lieblingssorte.",
+          "lit": "Dann brachte ein Kellner einen Mais-Baozi, das ist der, den sie am liebsten mag."
+        },
+        {
+          "id": "h5-st30-12",
+          "zh": "她用筷子把包子分开，里面是一个很细的戒指。",
+          "words": [
+            "她|ta1",
+            "用|yong4",
+            "筷子|kuai4 zi5",
+            "把|ba3",
+            "包子|bao1 zi5",
+            "分开|fen1 kai1",
+            "里面|li3 mian4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "细|xi4",
+            "的|de5",
+            "戒指|jie4 zhi5"
+          ],
+          "spoken": "ta1/yong4/kuai4 zi5/ba3/bao1 zi5/fen1 kai1 , li3 mian5/shi4/yi2/ge5/hen3/xi4/de5/jie4 zhi5 .",
+          "de": "Sie teilte den Baozi mit den Stäbchen, und darin lag ein ganz schmaler Ring.",
+          "lit": "Sie trennte den Baozi mit Stäbchen, drinnen war ein sehr dünner Ring."
+        },
+        {
+          "id": "h5-st30-13",
+          "zh": "她的眼睛里充满了泪水，连“我愿意”都说了三次才说清楚。",
+          "words": [
+            "她|ta1",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "里|li3",
+            "充满|chong1 man3",
+            "了|le5",
+            "泪水|lei4 shui3",
+            "连|lian2",
+            "我|wo3",
+            "愿意|yuan4 yi4",
+            "都|dou1",
+            "说|shuo1",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "才|cai2",
+            "说|shuo1",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "ta1/de5/yan3 jing5/li3/chong1 man3/le5/lei4 shui3 , lian2/wo3/yuan4 yi4/dou1/shuo1/le5/san1/ci4/cai2/shuo1/qing1 chu5 .",
+          "de": "Ihre Augen füllten sich mit Tränen, und selbst das „Ja, ich will“ kam erst beim dritten Mal deutlich heraus.",
+          "lit": "Ihre Augen waren voller Tränen, sogar „Ich will“ sagte sie dreimal, bis sie es deutlich gesagt hatte."
+        },
+        {
+          "id": "h5-st30-14",
+          "para": true,
+          "zh": "这时候，旁边的桌子后面突然站起来一群人：欣怡、保罗、马师傅，还有浩然的家人。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "桌子|zhuo1 zi5",
+            "后面|hou4 mian4",
+            "突然|tu1 ran2",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "一|yi1",
+            "群|qun2",
+            "人|ren2",
+            "欣怡|xin1 yi2",
+            "保罗|bao3 luo2",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "还|hai2",
+            "有|you3",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "家人|jia1 ren2"
+          ],
+          "spoken": "zhe4/shi2 hou5 , pang2 bian1/de5/zhuo1 zi5/hou4 mian5/tu1 ran2/zhan4/qi3 lai5/yi4/qun2/ren2 : xin1 yi2 , bao3 luo2 , ma3/shi1 fu5 , hai2/you3/hao4 ran2/de5/jia1 ren2 .",
+          "de": "In diesem Moment standen hinter den Nachbartischen plötzlich eine Menge Leute auf: Xinyi, Paul, Meister Ma und Haorans Familie.",
+          "lit": "Zu dieser Zeit standen hinter dem Tisch daneben plötzlich eine Gruppe Leute auf: Xinyi, Paul, Meister Ma und außerdem Haorans Familie."
+        },
+        {
+          "id": "h5-st30-15",
+          "zh": "原来在场的人都知道这个秘密，只有她不知道。",
+          "words": [
+            "原来|yuan2 lai2",
+            "在场|zai4 chang3",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "这个|zhe4 ge5",
+            "秘密|mi4 mi4",
+            "只有|zhi3 you3",
+            "她|ta1",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "yuan2 lai2/zai4 chang3/de5/ren2/dou1/zhi1 dao4/zhe4 ge5/mi4 mi4 , zhi2 you3/ta1/bu4/zhi1 dao4 .",
+          "de": "Alle Anwesenden hatten das Geheimnis gekannt, nur sie nicht.",
+          "lit": "Eigentlich wussten alle Anwesenden von diesem Geheimnis, nur sie wusste es nicht."
+        },
+        {
+          "id": "h5-st30-16",
+          "zh": "她看着丽娜说：你也骗我！丽娜说：这是我今年骗得最开心的一次。",
+          "words": [
+            "她|ta1",
+            "看|kan4",
+            "着|zhe5",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "你|ni3",
+            "也|ye3",
+            "骗|pian4",
+            "我|wo3",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "今年|jin1 nian2",
+            "骗|pian4",
+            "得|de5",
+            "最|zui4",
+            "开心|kai1 xin1",
+            "的|de5",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "ta1/kan4/zhe5/li4 na4/shuo1 : ni2/ye3/pian4/wo3 ! li4 na4/shuo1 : zhe4/shi4/wo3/jin1 nian2/pian4/de5/zui4/kai1 xin1/de5/yi2/ci4 .",
+          "de": "Sie sah Lena an: Du hast mich also auch reingelegt! Lena sagte: So gern habe ich dieses Jahr noch niemanden reingelegt.",
+          "lit": "Sie sah Lena an und sagte: Du belügst mich auch! Lena sagte: Das ist das Mal dieses Jahr, bei dem ich am fröhlichsten gelogen habe."
+        },
+        {
+          "id": "h5-st30-17",
+          "zh": "拍合影的时候，浩然的爸爸站在最旁边，笑得比谁都开心。",
+          "words": [
+            "拍|pai1",
+            "合影|he2 ying3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "站|zhan4",
+            "在|zai4",
+            "最|zui4",
+            "旁边|pang2 bian1",
+            "笑|xiao4",
+            "得|de5",
+            "比|bi3",
+            "谁|shei2",
+            "都|dou1",
+            "开心|kai1 xin1"
+          ],
+          "spoken": "pai1/he2 ying3/de5/shi2 hou5 , hao4 ran2/de5/ba4 ba5/zhan4/zai4/zui4/pang2 bian1 , xiao4/de5/bi3/shei2/dou1/kai1 xin1 .",
+          "de": "Beim Gruppenfoto stand Haorans Vater ganz am Rand und strahlte mehr als alle anderen.",
+          "lit": "Beim Gruppenfoto stand Haorans Vater ganz außen und lachte fröhlicher als jeder andere."
+        },
+        {
+          "id": "h5-st30-18",
+          "para": true,
+          "zh": "那天晚上，小雨很晚才睡。她一次一次地摸着手上的戒指。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "小|xiao3",
+            "雨|yu3",
+            "很|hen3",
+            "晚|wan3",
+            "才|cai2",
+            "睡|shui4",
+            "她|ta1",
+            "一|yi1",
+            "次|ci4",
+            "一|yi1",
+            "次|ci4",
+            "地|de5",
+            "摸|mo1",
+            "着|zhe5",
+            "手|shou3",
+            "上|shang4",
+            "的|de5",
+            "戒指|jie4 zhi5"
+          ],
+          "spoken": "na4/tian1/wan3 shang5 , xiao2/yu2/hen2/wan3/cai2/shui4 . ta1/yi2/ci4/yi2/ci4/de5/mo1/zhe5/shou3/shang5/de5/jie4 zhi5 .",
+          "de": "In jener Nacht schlief Xiaoyu erst spät ein. Immer wieder strich sie über den Ring an ihrem Finger.",
+          "lit": "An jenem Abend schlief Xiaoyu erst sehr spät. Sie berührte Mal um Mal den Ring an ihrer Hand."
+        },
+        {
+          "id": "h5-st30-19",
+          "zh": "她想：认识浩然是偶然的，可是爱上他一点儿也不偶然。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "认识|ren4 shi5",
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "偶然|ou3 ran2",
+            "的|de5",
+            "可是|ke3 shi4",
+            "爱|ai4",
+            "上|shang4",
+            "他|ta1",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "偶然|ou3 ran2"
+          ],
+          "spoken": "ta1/xiang3 : ren4 shi5/hao4 ran2/shi4/ou3 ran2/de5 , ke3 shi4/ai4/shang4/ta1/yi4 dian2 r5/ye3/bu4/ou3 ran2 .",
+          "de": "Sie dachte: Dass sie Haoran kennengelernt hatte, war Zufall, aber dass sie sich in ihn verliebt hatte, ganz und gar nicht.",
+          "lit": "Sie dachte: Haoran kennenzulernen war zufällig, aber sich in ihn zu verlieben war kein bisschen zufällig."
+        },
+        {
+          "id": "h5-st30-20",
+          "zh": "她甚至觉得，昨天在电话里吵的那几句也没有白吵：没有它们，今天的惊喜就不会这么大。",
+          "words": [
+            "她|ta1",
+            "甚至|shen4 zhi4",
+            "觉得|jue2 de5",
+            "昨天|zuo2 tian1",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "吵|chao3",
+            "的|de5",
+            "那|na4",
+            "几|ji3",
+            "句|ju4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "白|bai2",
+            "吵|chao3",
+            "没有|mei2 you3",
+            "它们|ta1 men5",
+            "今天|jin1 tian1",
+            "的|de5",
+            "惊喜|jing1 xi3",
+            "就|jiu4",
+            "不|bu4",
+            "会|hui4",
+            "这么|zhe4 me5",
+            "大|da4"
+          ],
+          "spoken": "ta1/shen4 zhi4/jue2 de5 , zuo2 tian1/zai4/dian4 hua4/li2/chao3/de5/na4/ji3/ju4/ye3/mei2 you3/bai2/chao3 : mei2 you3/ta1 men5 , jin1 tian1/de5/jing1 xi3/jiu4/bu2/hui4/zhe4 me5/da4 .",
+          "de": "Sie fand sogar, dass der Streit am Telefon gestern nicht umsonst gewesen war: Ohne ihn wäre die Überraschung heute nicht so groß gewesen.",
+          "lit": "Sie fand sogar, die paar Sätze, die gestern am Telefon gestritten wurden, waren nicht umsonst gestritten: Ohne sie wäre die heutige Überraschung nicht so groß."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum war Xiaoyu am Mittwochmittag nicht wohl?",
+          "options": [
+            "Haoran brachte wieder keine Baozi.",
+            "Sie hatte keine Zeit zum Essen.",
+            "Lena hatte abgesagt."
+          ],
+          "answer": 0,
+          "at": "h5-st30-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st30-05",
+          "q": {
+            "id": "h5-st30-q1",
+            "zh": "丽娜在路上怎么了？",
+            "words": [
+              "丽娜|li4 na4",
+              "在|zai4",
+              "路上|lu4 shang5",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "li4 na4/zai4/lu4 shang5/zen3 me5/le5 ?",
+            "de": "Wie verhielt sich Lena unterwegs?"
+          },
+          "options": [
+            {
+              "id": "h5-st30-q1a",
+              "zh": "走得特别慢，一直看手机。",
+              "words": [
+                "走|zou3",
+                "得|de5",
+                "特别|te4 bie2",
+                "慢|man4",
+                "一直|yi4 zhi2",
+                "看|kan4",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "zou3/de5/te4 bie2/man4 , yi4 zhi2/kan4/shou3 ji1 .",
+              "de": "Sie lief auffällig langsam und sah ständig aufs Handy."
+            },
+            {
+              "id": "h5-st30-q1b",
+              "zh": "走得特别快，一句也不说。",
+              "words": [
+                "走|zou3",
+                "得|de5",
+                "特别|te4 bie2",
+                "快|kuai4",
+                "一|yi1",
+                "句|ju4",
+                "也|ye3",
+                "不|bu4",
+                "说|shuo1"
+              ],
+              "spoken": "zou3/de5/te4 bie2/kuai4 , yi2/ju4/ye3/bu4/shuo1 .",
+              "de": "Sie lief auffällig schnell und sagte kein Wort."
+            },
+            {
+              "id": "h5-st30-q1c",
+              "zh": "一直在打电话。",
+              "words": [
+                "一直|yi4 zhi2",
+                "在|zai4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "yi4 zhi2/zai4/da3 dian4 hua4 .",
+              "de": "Sie telefonierte die ganze Zeit."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was antwortete Lena auf die Frage, ob sie verabredet sei?",
+          "options": [
+            "Heute Abend sei sie nur für Xiaoyu da.",
+            "Sie treffe später Paul.",
+            "Sie müsse noch arbeiten."
+          ],
+          "answer": 0,
+          "at": "h5-st30-06"
+        },
+        {
+          "q": "Woher kannte Xiaoyu das Restaurant?",
+          "options": [
+            "Dort hatte sie mit Haoran zum ersten Mal gegessen.",
+            "Dort arbeitet Lena.",
+            "Dort hatte sie Geburtstag gefeiert."
+          ],
+          "answer": 0,
+          "at": "h5-st30-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st30-10",
+          "gap": 17,
+          "wrong": [
+            "合影|he2 ying3",
+            "在场|zai4 chang3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st30-11",
+          "at": "h5-st30-12",
+          "q": {
+            "id": "h5-st30-q2",
+            "zh": "戒指在哪儿？",
+            "words": [
+              "戒指|jie4 zhi5",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "jie4 zhi5/zai4/na3 r5 ?",
+            "de": "Wo war der Ring?"
+          },
+          "options": [
+            {
+              "id": "h5-st30-q2a",
+              "zh": "在玉米包子里。",
+              "words": [
+                "在|zai4",
+                "玉米|yu4 mi3",
+                "包子|bao1 zi5",
+                "里|li3"
+              ],
+              "spoken": "zai4/yu4 mi3/bao1 zi5/li5 .",
+              "de": "Im Maisbaozi."
+            },
+            {
+              "id": "h5-st30-q2b",
+              "zh": "在浩然的口袋里。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "口袋|kou3 dai5",
+                "里|li3"
+              ],
+              "spoken": "zai4/hao4 ran2/de5/kou3 dai5/li3 .",
+              "de": "In Haorans Tasche."
+            },
+            {
+              "id": "h5-st30-q2c",
+              "zh": "在丽娜手里。",
+              "words": [
+                "在|zai4",
+                "丽娜|li4 na4",
+                "手|shou3",
+                "里|li3"
+              ],
+              "spoken": "zai4/li4 na4/shou3/li5 .",
+              "de": "In Lenas Hand."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer stand plötzlich hinter den Nachbartischen auf?",
+          "options": [
+            "Xinyi, Paul, Meister Ma und Haorans Familie",
+            "Xiaoyus Eltern",
+            "Kollegen aus der Bank"
+          ],
+          "answer": 0,
+          "at": "h5-st30-14"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st30-14",
+          "at": "h5-st30-17",
+          "q": {
+            "id": "h5-st30-q3",
+            "zh": "拍合影的时候，谁笑得最开心？",
+            "words": [
+              "拍|pai1",
+              "合影|he2 ying3",
+              "的|de5",
+              "时候|shi2 hou5",
+              "谁|shei2",
+              "笑|xiao4",
+              "得|de5",
+              "最|zui4",
+              "开心|kai1 xin1"
+            ],
+            "spoken": "pai1/he2 ying3/de5/shi2 hou5 , shei2/xiao4/de5/zui4/kai1 xin1 ?",
+            "de": "Wer strahlte beim Gruppenfoto am meisten?"
+          },
+          "options": [
+            {
+              "id": "h5-st30-q3a",
+              "zh": "浩然的爸爸。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "hao4 ran2/de5/ba4 ba5 .",
+              "de": "Haorans Vater."
+            },
+            {
+              "id": "h5-st30-q3b",
+              "zh": "马师傅。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5"
+              ],
+              "spoken": "ma3/shi1 fu5 .",
+              "de": "Meister Ma."
+            },
+            {
+              "id": "h5-st30-q3c",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was dachte Xiaoyu nachts über Haoran?",
+          "options": [
+            "Das Kennenlernen war Zufall, das Verlieben nicht.",
+            "Sie hätte lieber einen Goldring gehabt.",
+            "Der Streit war ein schlechtes Zeichen."
+          ],
+          "answer": 0,
+          "at": "h5-st30-19"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "偶然|ou3 ran2",
+            "真诚|zhen1 cheng2",
+            "泪水|lei4 shui3",
+            "充满|chong1 man3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",

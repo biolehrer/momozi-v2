@@ -3647,6 +3647,143 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g870",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 350",
+      "title": "Im Gegenteil, umsonst, genau richtig: 反而, 白, 刚好",
+      "summary": "Drei Wörter, die vor dem Verb stehen und sagen, wie etwas ausgeht. 反而 (fǎn’ér) heißt „im Gegenteil, stattdessen“: Es kommt anders, als man denkt. 白 (bái) heißt „umsonst, vergeblich“. 刚好 (gānghǎo) heißt „genau richtig, gerade passend“. 我白来了 (wǒ bái lái le)。 Ich bin umsonst gekommen.",
+      "explain": [
+        "反而 steht im zweiten Teil des Satzes, oft nach 不但没有 (búdàn méiyǒu) oder 不但不: 他不但没生气，反而笑了 (tā búdàn méi shēngqì, fǎn’ér xiào le) „er hat sich nicht geärgert, im Gegenteil, er hat gelacht“. Es geht auch allein: 吃了药反而更累了 (chī le yào fǎn’ér gèng lèi le) „nach der Tablette war ich sogar noch müder“.",
+        "白 vor einem Verb heißt nicht „weiß“, sondern „umsonst“: 白等 (bái děng) „umsonst warten“, 白跑一趟 (bái pǎo yí tàng) „den Weg umsonst machen“. 刚好 bedeutet dasselbe wie 正好 (zhènghǎo): 你来得刚好 (nǐ lái de gānghǎo) „du kommst genau richtig“, 刚好一样大 (gānghǎo yíyàng dà) „genau gleich groß“."
+      ],
+      "patterns": [
+        {
+          "form": "…，反而 + Verb/Adjektiv",
+          "de": "im Gegenteil, stattdessen"
+        },
+        {
+          "form": "白 + Verb",
+          "de": "etwas umsonst tun"
+        },
+        {
+          "form": "刚好 + Verb/Adjektiv",
+          "de": "genau richtig, gerade passend"
+        }
+      ],
+      "examples": [
+        "h5-l142-s20",
+        "h5-l142-s24",
+        "h5-l142-s25"
+      ],
+      "pitfalls": [
+        "反而 braucht einen Gegensatz zu dem, was man erwartet hat. Ohne ihn steht 却 (què) oder 但是: nicht 我很累，反而去跑步 (wǒ hěn lèi, fǎn’ér qù pǎobù), sondern 我很累，却还是去跑步了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g871",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 341",
+      "title": "Einander und so sehr: 彼此, 如此",
+      "summary": "Zwei Wörter aus der Schriftsprache, die auch im Gespräch oft vorkommen. 彼此 (bǐcǐ) heißt „einander, gegenseitig“: Beide tun dasselbe füreinander. 如此 (rúcǐ) heißt „so, derart“. 我们彼此很了解 (wǒmen bǐcǐ hěn liǎojiě)。 Wir kennen einander gut.",
+      "explain": [
+        "彼此 kann vor dem Verb stehen wie 互相 (hùxiāng): 彼此帮助 (bǐcǐ bāngzhù) „einander helfen“. Anders als 互相 steht es auch als Objekt oder nach 对: 信任彼此 (xìnrèn bǐcǐ) „einander vertrauen“, 对彼此的了解 (duì bǐcǐ de liǎojiě) „was man voneinander weiß“.",
+        "如此 steht vor einem Adjektiv wie 这么 (zhème): 如此重要 (rúcǐ zhòngyào) „so wichtig“. Es kann auch allein am Satzende stehen: 年年如此 (niánnián rúcǐ) „jedes Jahr ist es so“, 事情就是如此 (shìqing jiùshì rúcǐ) „so ist es nun einmal“."
+      ],
+      "patterns": [
+        {
+          "form": "彼此 + Verb",
+          "de": "einander, gegenseitig etwas tun"
+        },
+        {
+          "form": "对彼此 …",
+          "de": "füreinander, voneinander"
+        },
+        {
+          "form": "如此 + Adjektiv",
+          "de": "so, derart"
+        },
+        {
+          "form": "…，年年如此",
+          "de": "jedes Jahr ist es so"
+        }
+      ],
+      "examples": [
+        "h5-l143-s20",
+        "h5-l143-s21",
+        "h5-l143-s22"
+      ],
+      "pitfalls": [
+        "彼此 meint immer zwei oder mehr, die füreinander handeln. Für „sich selbst“ steht 自己 (zìjǐ): nicht 他彼此照顾 (tā bǐcǐ zhàogù), sondern 他照顾自己."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g872",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 370",
+      "title": "Weder sitzen noch stehen: X也不是，Y也不是",
+      "summary": "Mit X也不是，Y也不是 sagt man, dass weder das eine noch das andere geht: Man weiß nicht, was man tun soll, meist vor Aufregung oder Verlegenheit. 他紧张得 (tā jǐnzhāng de) 坐也不是，站也不是。 Er ist so nervös, dass er weder sitzen noch stehen kann.",
+      "explain": [
+        "X und Y sind zwei Verben, die Gegensätze bilden: 坐 (zuò) und 站 (zhàn), 走 (zǒu) und 留 (liú), 哭 (kū) und 笑 (xiào), 说 (shuō) und 不说. Davor steht oft ein Gefühl mit 得 (de): 急得 (jí de), 紧张得 (jǐnzhāng de).",
+        "Der Satz beschreibt, wie es jemandem geht, nicht, was er tut. Man nutzt ihn für andere und für sich selbst: 我哭也不是，笑也不是 (wǒ kū yě bú shì, xiào yě bú shì) „ich wusste nicht, ob ich weinen oder lachen sollte“."
+      ],
+      "patterns": [
+        {
+          "form": "X 也不是，Y 也不是",
+          "de": "weder X noch Y geht, man weiß nicht, was man tun soll"
+        },
+        {
+          "form": "… 得 (de) X 也不是，Y 也不是",
+          "de": "so …, dass weder X noch Y geht"
+        }
+      ],
+      "examples": [
+        "h5-l144-s19",
+        "h5-l144-s20",
+        "h5-l144-s21"
+      ],
+      "pitfalls": [
+        "Beide Hälften brauchen 也不是: nicht 坐也不是，站 (zuò yě bú shì, zhàn), sondern 坐也不是，站也不是."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g873",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: 领证 und Hochzeitsfeier",
+      "summary": "In China heiratet man in zwei Schritten. Rechtlich verheiratet ist ein Paar, sobald es sich beim Standesamt eintragen lässt und die Heiratsurkunde bekommt, das 结婚证 (jiéhūnzhèng). Das nennt man kurz 领证 (lǐng zhèng) „die Urkunde abholen“. Die große Feier mit Familie und Gästen, das 婚礼 (hūnlǐ), ist ein eigener Tag, oft Wochen oder Monate später.",
+      "explain": [
+        "Zum Standesamt, dem 婚姻登记处 (hūnyīn dēngjìchù), gehen beide zusammen; Männer dürfen ab 22, Frauen ab 20 Jahren heiraten. Seit dem 10. Mai 2025 geht das an jedem Standesamt in ganz China, und man braucht nur noch den Personalausweis (身份证, shēnfènzhèng) und eine unterschriebene Erklärung, nicht mehr das Familienregister (户口本, hùkǒuběn). Jeder der beiden bekommt ein rotes Heft. Viele wählen ein Datum mit schönem Klang, etwa den 20. Mai: 五二零 (wǔ èr líng) klingt ähnlich wie 我爱你 (wǒ ài nǐ).",
+        "Zum 婚礼 laden Braut und Bräutigam, 新娘 (xīnniáng) und 新郎 (xīnláng), zu einem großen Essen ein. Hingehen heißt 喝喜酒 (hē xǐjiǔ) „den Freudenwein trinken“. Die Gäste bringen einen roten Umschlag mit Geld, das Paar verteilt Hochzeitsbonbons, 喜糖 (xǐtáng), und überall hängt das doppelte Glückszeichen 囍 (xǐ)."
+      ],
+      "patterns": [
+        {
+          "form": "领证 (lǐng zhèng)",
+          "de": "standesamtlich heiraten, die Heiratsurkunde abholen"
+        },
+        {
+          "form": "办婚礼 (bàn hūnlǐ)",
+          "de": "eine Hochzeitsfeier ausrichten"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
