@@ -28905,6 +28905,1041 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc30",
+      "title": "Heiraten heute",
+      "scene": "Am Tag nach dem Antrag ist Haoran zu Gast. Xinyi und Lena fragen ihn, wie man in China heiratet.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc30-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi."
+        },
+        {
+          "id": "h5-pc30-02",
+          "who": "lena",
+          "zh": "我是丽娜。今天这期有点儿特别，因为我们的客人是浩然，他昨天晚上求婚了！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "今天|jin1 tian1",
+            "这|zhe4",
+            "期|qi1",
+            "有点儿|you3 dian3 r5",
+            "特别|te4 bie2",
+            "因为|yin1 wei4",
+            "我们|wo3 men5",
+            "的|de5",
+            "客人|ke4 ren2",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "他|ta1",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "求婚|qiu2 hun1",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/li4 na4 . jin1 tian1/zhe4/qi1/you2 dian3 r5/te4 bie2 , yin1 wei4/wo3 men5/de5/ke4 ren2/shi4/hao4 ran2 , ta1/zuo2 tian1/wan3 shang5/qiu2 hun1/le5 !",
+          "de": "Ich bin Lena. Die heutige Folge ist etwas Besonderes, denn unser Gast ist Haoran, und er hat gestern Abend einen Antrag gemacht!",
+          "lit": "Ich bin Lena. Diese Folge heute ist ein bisschen besonders, weil unser Gast Haoran ist, er hat gestern Abend einen Heiratsantrag gemacht!"
+        },
+        {
+          "id": "h5-pc30-03",
+          "who": "haoran",
+          "zh": "大家好。我现在比上次来播客的时候还紧张。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "比|bi3",
+            "上|shang4",
+            "次|ci4",
+            "来|lai2",
+            "播客|bo1 ke4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "还|hai2",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "da4 jia1/hao3 . wo3/xian4 zai4/bi3/shang4/ci4/lai2/bo1 ke4/de5/shi2 hou5/hai2/jin3 zhang1 .",
+          "de": "Hallo zusammen. Ich bin jetzt noch nervöser als beim letzten Mal im Podcast.",
+          "lit": "Hallo alle. Ich bin jetzt noch nervöser als das letzte Mal, als ich zum Podcast kam."
+        },
+        {
+          "id": "h5-pc30-04",
+          "who": "xinyi",
+          "zh": "先说最重要的：小雨答应了吗？",
+          "words": [
+            "先|xian1",
+            "说|shuo1",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "小|xiao3",
+            "雨|yu3",
+            "答应|da1 ying5",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "xian1/shuo1/zui4/zhong4 yao4/de5 : xiao2/yu3/da1 ying5/le5/ma5 ?",
+          "de": "Erst das Wichtigste: Hat Xiaoyu Ja gesagt?",
+          "lit": "Zuerst das Wichtigste: Hat Xiaoyu zugestimmt?"
+        },
+        {
+          "id": "h5-pc30-05",
+          "who": "haoran",
+          "zh": "答应了！她说了“我愿意”，还说了三次。",
+          "words": [
+            "答应|da1 ying5",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "了|le5",
+            "我|wo3",
+            "愿意|yuan4 yi4",
+            "还|hai2",
+            "说|shuo1",
+            "了|le5",
+            "三|san1",
+            "次|ci4"
+          ],
+          "spoken": "da1 ying5/le5 ! ta1/shuo1/le5/wo3/yuan4 yi4 , hai2/shuo1/le5/san1/ci4 .",
+          "de": "Ja! Sie hat „Ich will“ gesagt, sogar dreimal.",
+          "lit": "Sie hat zugestimmt! Sie hat „Ich will“ gesagt, und zwar dreimal."
+        },
+        {
+          "id": "h5-pc30-06",
+          "who": "lena",
+          "zh": "我在场，我可以证明。我们都哭了，浩然的爸爸是第一个鼓掌的。",
+          "words": [
+            "我|wo3",
+            "在场|zai4 chang3",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "证明|zheng4 ming2",
+            "我们|wo3 men5",
+            "都|dou1",
+            "哭|ku1",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "鼓掌|gu3 zhang3",
+            "的|de5"
+          ],
+          "spoken": "wo3/zai4 chang3 , wo2/ke2 yi3/zheng4 ming2 . wo3 men5/dou1/ku1/le5 , hao4 ran2/de5/ba4 ba5/shi4/di4/yi1/ge5/gu2 zhang3/de5 .",
+          "de": "Ich war dabei, ich kann es bezeugen. Wir haben alle geweint, und Haorans Vater hat als Erster geklatscht.",
+          "lit": "Ich war anwesend, ich kann es beweisen. Wir haben alle geweint, Haorans Vater war der Erste, der klatschte."
+        },
+        {
+          "id": "h5-pc30-07",
+          "who": "xinyi",
+          "zh": "所以今天我们的话题就是：在今天的中国，怎么结婚？",
+          "words": [
+            "所以|suo3 yi3",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "的话|de5 hua4",
+            "题|ti2",
+            "就是|jiu4 shi4",
+            "在|zai4",
+            "今天|jin1 tian1",
+            "的|de5",
+            "中国|zhong1 guo2",
+            "怎么|zen3 me5",
+            "结婚|jie2 hun1"
+          ],
+          "spoken": "suo2 yi3/jin1 tian1/wo3 men5/de5 hua4/ti2/jiu4 shi4 : zai4/jin1 tian1/de5/zhong1 guo2 , zen3 me5/jie2 hun1 ?",
+          "de": "Darum ist unser Thema heute: Wie heiratet man im heutigen China?",
+          "lit": "Darum ist unser heutiges Thema eben: Im heutigen China, wie heiratet man?"
+        },
+        {
+          "id": "h5-pc30-08",
+          "who": "haoran",
+          "zh": "我以前也不太清楚。原来在中国，结婚分两步：先领证，再办婚礼。",
+          "words": [
+            "我|wo3",
+            "以前|yi3 qian2",
+            "也|ye3",
+            "不|bu4",
+            "太|tai4",
+            "清楚|qing1 chu5",
+            "原来|yuan2 lai2",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "结婚|jie2 hun1",
+            "分|fen1",
+            "两|liang3",
+            "步|bu4",
+            "先|xian1",
+            "领|ling3",
+            "证|zheng4",
+            "再|zai4",
+            "办|ban4",
+            "婚礼|hun1 li3"
+          ],
+          "spoken": "wo2/yi3 qian2/ye3/bu2/tai4/qing1 chu5 . yuan2 lai2/zai4/zhong1 guo2 , jie2 hun1/fen1/liang3/bu4 : xian1/ling3/zheng4 , zai4/ban4/hun1 li3 .",
+          "de": "Ich wusste es früher auch nicht so genau. In China heiratet man in zwei Schritten: erst aufs Standesamt, dann die Feier.",
+          "lit": "Ich war mir früher auch nicht so klar. Eigentlich teilt sich Heiraten in China in zwei Schritte: zuerst die Urkunde abholen, dann die Hochzeit ausrichten."
+        },
+        {
+          "id": "h5-pc30-09",
+          "who": "lena",
+          "zh": "领证就是去登记，拿到结婚证。从法律上说，领了证才算正式结婚。",
+          "words": [
+            "领|ling3",
+            "证|zheng4",
+            "就是|jiu4 shi4",
+            "去|qu4",
+            "登记|deng1 ji4",
+            "拿|na2",
+            "到|dao4",
+            "结婚|jie2 hun1",
+            "证|zheng4",
+            "从|cong2",
+            "法律|fa3 lv4",
+            "上|shang4",
+            "说|shuo1",
+            "领|ling3",
+            "了|le5",
+            "证|zheng4",
+            "才|cai2",
+            "算|suan4",
+            "正式|zheng4 shi4",
+            "结婚|jie2 hun1"
+          ],
+          "spoken": "ling3/zheng4/jiu4 shi4/qu4/deng1 ji4 , na2/dao4/jie2 hun1/zheng4 . cong2/fa3 lv4/shang4/shuo1 , ling3/le5/zheng4/cai2/suan4/zheng4 shi4/jie2 hun1 .",
+          "de": "Beim 领证 lässt man sich eintragen und bekommt die Heiratsurkunde. Rechtlich ist man erst dann richtig verheiratet.",
+          "lit": "Urkunde abholen heißt sich eintragen lassen und die Heiratsurkunde bekommen. Vom Gesetz her gilt man erst nach dem Abholen der Urkunde als offiziell verheiratet."
+        },
+        {
+          "id": "h5-pc30-10",
+          "who": "xinyi",
+          "zh": "我听说，从前年开始，领证比以前简单多了。",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "从|cong2",
+            "前年|qian2 nian2",
+            "开始|kai1 shi3",
+            "领|ling3",
+            "证|zheng4",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "简单|jian3 dan1",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "wo3/ting1 shuo1 , cong2/qian2 nian2/kai1 shi3 , ling3/zheng4/bi2/yi3 qian2/jian3 dan1/duo1/le5 .",
+          "de": "Ich habe gehört, dass der Gang zum Standesamt seit vorletztem Jahr viel einfacher geworden ist.",
+          "lit": "Ich habe gehört, seit vorletztem Jahr ist das Urkundeabholen viel einfacher als früher."
+        },
+        {
+          "id": "h5-pc30-11",
+          "who": "lena",
+          "zh": "对。以前常常要回老家办，现在全国哪儿都能办，只要带身份证就行。",
+          "words": [
+            "对|dui4",
+            "以前|yi3 qian2",
+            "常常|chang2 chang2",
+            "要|yao4",
+            "回|hui2",
+            "老家|lao3 jia1",
+            "办|ban4",
+            "现在|xian4 zai4",
+            "全|quan2",
+            "国|guo2",
+            "哪儿|na3 r5",
+            "都|dou1",
+            "能|neng2",
+            "办|ban4",
+            "只要|zhi3 yao4",
+            "带|dai4",
+            "身份证|shen1 fen4 zheng4",
+            "就|jiu4",
+            "行|xing2"
+          ],
+          "spoken": "dui4 . yi3 qian2/chang2 chang2/yao4/hui2/lao3 jia1/ban4 , xian4 zai4/quan2/guo2/na3 r5/dou1/neng2/ban4 , zhi3 yao4/dai4/shen1 fen4 zheng4/jiu4/xing2 .",
+          "de": "Genau. Früher musste man oft in die Heimat zurück, heute geht es überall im Land, man braucht nur den Personalausweis.",
+          "lit": "Richtig. Früher musste man oft in die Heimat zurück, um es zu erledigen, jetzt kann man es überall im ganzen Land, es reicht, den Ausweis mitzubringen."
+        },
+        {
+          "id": "h5-pc30-12",
+          "who": "haoran",
+          "zh": "这样方便多了，不用浪费时间。",
+          "words": [
+            "这样|zhe4 yang4",
+            "方便|fang1 bian4",
+            "多|duo1",
+            "了|le5",
+            "不用|bu2 yong4",
+            "浪费|lang4 fei4",
+            "时间|shi2 jian1"
+          ],
+          "spoken": "zhe4 yang4/fang1 bian4/duo1/le5 , bu2 yong4/lang4 fei4/shi2 jian1 .",
+          "de": "Das ist viel praktischer, man verliert keine Zeit.",
+          "lit": "So ist es viel bequemer, man braucht keine Zeit zu verschwenden."
+        },
+        {
+          "id": "h5-pc30-13",
+          "who": "xinyi",
+          "zh": "那你们打算什么时候去领证？",
+          "words": [
+            "那|na4",
+            "你们|ni3 men5",
+            "打算|da3 suan4",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "去|qu4",
+            "领|ling3",
+            "证|zheng4"
+          ],
+          "spoken": "na4/ni3 men5/da3 suan4/shen2 me5/shi2 hou5/qu4/ling3/zheng4 ?",
+          "de": "Und wann wollt ihr zum Standesamt?",
+          "lit": "Und wann habt ihr vor, die Urkunde abzuholen?"
+        },
+        {
+          "id": "h5-pc30-14",
+          "who": "haoran",
+          "zh": "这个是秘密。日子我们已经想好了，可是小雨说，我要是在播客里说出来，她就真的生气了。",
+          "words": [
+            "这个|zhe4 ge5",
+            "是|shi4",
+            "秘密|mi4 mi4",
+            "日子|ri4 zi5",
+            "我们|wo3 men5",
+            "已经|yi3 jing1",
+            "想|xiang3",
+            "好|hao3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "小|xiao3",
+            "雨|yu3",
+            "说|shuo1",
+            "我|wo3",
+            "要是|yao4 shi5",
+            "在|zai4",
+            "播客|bo1 ke4",
+            "里|li3",
+            "说|shuo1",
+            "出来|chu1 lai2",
+            "她|ta1",
+            "就|jiu4",
+            "真|zhen1",
+            "的|de5",
+            "生气|sheng1 qi4",
+            "了|le5"
+          ],
+          "spoken": "zhe4 ge5/shi4/mi4 mi4 . ri4 zi5/wo3 men5/yi3 jing1/xiang2/hao3/le5 , ke3 shi4/xiao2/yu3/shuo1 , wo3/yao4 shi5/zai4/bo1 ke4/li3/shuo1/chu1 lai5 , ta1/jiu4/zhen1/de5/sheng1 qi4/le5 .",
+          "de": "Das ist ein Geheimnis. Den Tag haben wir schon ausgesucht, aber Xiaoyu sagt, wenn ich ihn im Podcast verrate, wird sie richtig sauer.",
+          "lit": "Das ist ein Geheimnis. Den Tag haben wir uns schon überlegt, aber Xiaoyu sagt, wenn ich es im Podcast ausspreche, ist sie wirklich wütend."
+        },
+        {
+          "id": "h5-pc30-15",
+          "who": "lena",
+          "zh": "那我们换个问题。你们想要多大的婚礼？",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "换|huan4",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你们|ni3 men5",
+            "想|xiang3",
+            "要|yao4",
+            "多|duo1",
+            "大|da4",
+            "的|de5",
+            "婚礼|hun1 li3"
+          ],
+          "spoken": "na4/wo3 men5/huan4/ge4/wen4 ti2 . ni3 men5/xiang3/yao4/duo1/da4/de5/hun1 li3 ?",
+          "de": "Dann eine andere Frage: Wie groß soll eure Hochzeitsfeier werden?",
+          "lit": "Dann wechseln wir die Frage. Wie große Hochzeit wollt ihr?"
+        },
+        {
+          "id": "h5-pc30-16",
+          "who": "haoran",
+          "zh": "我妈妈想在胡同的院子里办，请很多很多客人。",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "想|xiang3",
+            "在|zai4",
+            "胡同|hu2 tong4",
+            "的|de5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "办|ban4",
+            "请|qing3",
+            "很|hen3",
+            "多|duo1",
+            "很|hen3",
+            "多|duo1",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "wo3/ma1 ma5/xiang3/zai4/hu2 tong4/de5/yuan4 zi5/li5/ban4 , qing2/hen3/duo1/hen3/duo1/ke4 ren2 .",
+          "de": "Meine Mutter will im Hof in unserem Hutong feiern und ganz viele Gäste einladen.",
+          "lit": "Meine Mutter will sie im Hof im Hutong ausrichten und sehr, sehr viele Gäste einladen."
+        },
+        {
+          "id": "h5-pc30-17",
+          "who": "xinyi",
+          "zh": "有一位听众给我们发短信说，他家的婚礼请了三百多位客人。",
+          "words": [
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "发|fa1",
+            "短信|duan3 xin4",
+            "说|shuo1",
+            "他|ta1",
+            "家|jia1",
+            "的|de5",
+            "婚礼|hun1 li3",
+            "请|qing3",
+            "了|le5",
+            "三|san1",
+            "百|bai3",
+            "多|duo1",
+            "位|wei4",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "you3/yi2/wei4/ting1 zhong4/gei2/wo3 men5/fa1/duan3 xin4/shuo1 , ta1/jia1/de5/hun1 li2/qing3/le5/san1/bai3/duo1/wei4/ke4 ren2 .",
+          "de": "Ein Hörer hat uns per SMS geschrieben, dass bei der Hochzeit in seiner Familie über dreihundert Leute eingeladen waren.",
+          "lit": "Ein Hörer hat uns eine SMS geschickt und gesagt, die Hochzeit seiner Familie hat über dreihundert Gäste eingeladen."
+        },
+        {
+          "id": "h5-pc30-18",
+          "who": "haoran",
+          "zh": "三百多个？那也太过分了！小雨只想请家人和好朋友。",
+          "words": [
+            "三|san1",
+            "百|bai3",
+            "多|duo1",
+            "个|ge4",
+            "那|na4",
+            "也|ye3",
+            "太|tai4",
+            "过分|guo4 fen4",
+            "了|le5",
+            "小|xiao3",
+            "雨|yu3",
+            "只|zhi3",
+            "想|xiang3",
+            "请|qing3",
+            "家人|jia1 ren2",
+            "和|he2",
+            "好|hao3",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "san1/bai3/duo1/ge5 ? na4/ye3/tai4/guo4 fen4/le5 ! xiao2/yu2/zhi2/xiang2/qing3/jia1 ren2/he2/hao3/peng2 you5 .",
+          "de": "Über dreihundert? Das ist doch übertrieben! Xiaoyu will nur Familie und gute Freunde einladen.",
+          "lit": "Über dreihundert? Das ist auch zu übertrieben! Xiaoyu will nur Familie und gute Freunde einladen."
+        },
+        {
+          "id": "h5-pc30-19",
+          "who": "lena",
+          "zh": "现在很多年轻人都跟小雨一样，觉得婚礼不用那么大，真诚最重要。",
+          "words": [
+            "现在|xian4 zai4",
+            "很|hen3",
+            "多|duo1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "都|dou1",
+            "跟|gen1",
+            "小|xiao3",
+            "雨|yu3",
+            "一样|yi2 yang4",
+            "觉得|jue2 de5",
+            "婚礼|hun1 li3",
+            "不用|bu2 yong4",
+            "那么|na4 me5",
+            "大|da4",
+            "真诚|zhen1 cheng2",
+            "最|zui4",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "xian4 zai4/hen3/duo1/nian2 qing1/ren2/dou1/gen1/xiao2/yu3/yi2 yang4 , jue2 de5/hun1 li3/bu2 yong4/na4 me5/da4 , zhen1 cheng2/zui4/zhong4 yao4 .",
+          "de": "Heute sehen es viele junge Leute wie Xiaoyu: Eine Hochzeit muss nicht so groß sein, Hauptsache, sie kommt von Herzen.",
+          "lit": "Jetzt sind viele junge Leute wie Xiaoyu und finden, eine Hochzeit braucht nicht so groß zu sein, Aufrichtigkeit ist das Wichtigste."
+        },
+        {
+          "id": "h5-pc30-20",
+          "who": "xinyi",
+          "zh": "可是父母那一代人常常觉得，婚礼越大越好，客人越多越热闹。",
+          "words": [
+            "可是|ke3 shi4",
+            "父母|fu4 mu3",
+            "那|na4",
+            "一代|yi2 dai4",
+            "人|ren2",
+            "常常|chang2 chang2",
+            "觉得|jue2 de5",
+            "婚礼|hun1 li3",
+            "越|yue4",
+            "大|da4",
+            "越|yue4",
+            "好|hao3",
+            "客人|ke4 ren2",
+            "越|yue4",
+            "多|duo1",
+            "越|yue4",
+            "热闹|re4 nao5"
+          ],
+          "spoken": "ke3 shi4/fu4 mu3/na4/yi2 dai4/ren2/chang2 chang2/jue2 de5 , hun1 li3/yue4/da4/yue4/hao3 , ke4 ren2/yue4/duo1/yue4/re4 nao5 .",
+          "de": "Aber die Generation der Eltern findet oft: Je größer die Hochzeit, desto besser, und je mehr Gäste, desto fröhlicher.",
+          "lit": "Aber die Generation der Eltern findet oft, je größer die Hochzeit, desto besser, je mehr Gäste, desto lebhafter."
+        },
+        {
+          "id": "h5-pc30-21",
+          "who": "haoran",
+          "zh": "所以我们还在商量。我们要找到父母和我们之间的平衡。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "还|hai2",
+            "在|zai4",
+            "商量|shang1 liang5",
+            "我们|wo3 men5",
+            "要|yao4",
+            "找|zhao3",
+            "到|dao4",
+            "父母|fu4 mu3",
+            "和|he2",
+            "我们|wo3 men5",
+            "之间|zhi1 jian1",
+            "的|de5",
+            "平衡|ping2 heng2"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/hai2/zai4/shang1 liang5 . wo3 men5/yao4/zhao3/dao4/fu4 mu3/he2/wo3 men5/zhi1 jian1/de5/ping2 heng2 .",
+          "de": "Darum beraten wir noch. Wir müssen einen Mittelweg zwischen den Eltern und uns finden.",
+          "lit": "Darum besprechen wir uns noch. Wir müssen das Gleichgewicht zwischen den Eltern und uns finden."
+        },
+        {
+          "id": "h5-pc30-22",
+          "who": "lena",
+          "zh": "我在德国参加过婚礼。在德国，领证那天常常就是婚礼那天，大家一起吃饭、跳舞。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "德国|de2 guo2",
+            "参加|can1 jia1",
+            "过|guo5",
+            "婚礼|hun1 li3",
+            "在|zai4",
+            "德国|de2 guo2",
+            "领|ling3",
+            "证|zheng4",
+            "那|na4",
+            "天|tian1",
+            "常常|chang2 chang2",
+            "就是|jiu4 shi4",
+            "婚礼|hun1 li3",
+            "那|na4",
+            "天|tian1",
+            "大家|da4 jia1",
+            "一起|yi4 qi3",
+            "吃|chi1",
+            "饭|fan4",
+            "跳舞|tiao4 wu3"
+          ],
+          "spoken": "wo3/zai4/de2 guo2/can1 jia1/guo5/hun1 li3 . zai4/de2 guo2 , ling3/zheng4/na4/tian1/chang2 chang2/jiu4 shi4/hun1 li3/na4/tian1 , da4 jia1/yi4 qi3/chi1/fan4 , tiao4 wu3 .",
+          "de": "Ich war in Deutschland auf Hochzeiten. Dort wird oft am Tag des Standesamts auch gefeiert, alle essen und tanzen zusammen.",
+          "lit": "Ich habe in Deutschland an Hochzeiten teilgenommen. In Deutschland ist der Tag der Urkunde oft eben der Tag der Hochzeit, alle essen und tanzen zusammen."
+        },
+        {
+          "id": "h5-pc30-23",
+          "who": "xinyi",
+          "zh": "浩然，结婚以后，你的生活会有什么变化？",
+          "words": [
+            "浩然|hao4 ran2",
+            "结婚|jie2 hun1",
+            "以后|yi3 hou4",
+            "你|ni3",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "会|hui4",
+            "有|you3",
+            "什么|shen2 me5",
+            "变化|bian4 hua4"
+          ],
+          "spoken": "hao4 ran2 , jie2 hun1/yi3 hou4 , ni3/de5/sheng1 huo2/hui4/you3/shen2 me5/bian4 hua4 ?",
+          "de": "Haoran, was wird sich in deinem Leben nach der Hochzeit ändern?",
+          "lit": "Haoran, nach dem Heiraten, was für Veränderungen wird dein Leben haben?"
+        },
+        {
+          "id": "h5-pc30-24",
+          "who": "haoran",
+          "zh": "我们刚看了一套公寓，在银行和店中间，阳台很亮。以后周末我们想在阳台上喝茶，享受生活。",
+          "words": [
+            "我们|wo3 men5",
+            "刚|gang1",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "套|tao4",
+            "公寓|gong1 yu4",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "和|he2",
+            "店|dian4",
+            "中间|zhong1 jian1",
+            "阳台|yang2 tai2",
+            "很|hen3",
+            "亮|liang4",
+            "以后|yi3 hou4",
+            "周末|zhou1 mo4",
+            "我们|wo3 men5",
+            "想|xiang3",
+            "在|zai4",
+            "阳台|yang2 tai2",
+            "上|shang4",
+            "喝|he1",
+            "茶|cha2",
+            "享受|xiang3 shou4",
+            "生活|sheng1 huo2"
+          ],
+          "spoken": "wo3 men5/gang1/kan4/le5/yi2/tao4/gong1 yu4 , zai4/yin2 hang2/he2/dian4/zhong1 jian1 , yang2 tai2/hen3/liang4 . yi3 hou4/zhou1 mo4/wo3 men5/xiang3/zai4/yang2 tai2/shang5/he1/cha2 , xiang3 shou4/sheng1 huo2 .",
+          "de": "Wir haben gerade eine Wohnung angesehen, zwischen der Bank und dem Laden, mit hellem Balkon. Am Wochenende wollen wir dort Tee trinken und das Leben genießen.",
+          "lit": "Wir haben gerade eine Wohnung angesehen, zwischen Bank und Laden, der Balkon ist sehr hell. Künftig wollen wir am Wochenende auf dem Balkon Tee trinken und das Leben genießen."
+        },
+        {
+          "id": "h5-pc30-25",
+          "who": "lena",
+          "zh": "可是你每天四点起床，到了周末才可以休息一下吧？",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "每|mei3",
+            "天|tian1",
+            "四|si4",
+            "点|dian3",
+            "起床|qi3 chuang2",
+            "到|dao4",
+            "了|le5",
+            "周末|zhou1 mo4",
+            "才|cai2",
+            "可以|ke3 yi3",
+            "休息|xiu1 xi5",
+            "一下|yi2 xia4",
+            "吧|ba5"
+          ],
+          "spoken": "ke3 shi4/ni2/mei3/tian1/si4/dian2/qi3 chuang2 , dao4/le5/zhou1 mo4/cai2/ke2 yi3/xiu1 xi5/yi2 xia4/ba5 ?",
+          "de": "Aber du stehst jeden Tag um vier auf, da kommst du doch erst am Wochenende zum Ausruhen, oder?",
+          "lit": "Aber du stehst jeden Tag um vier Uhr auf, erst wenn das Wochenende kommt, kannst du dich ein wenig ausruhen, nicht wahr?"
+        },
+        {
+          "id": "h5-pc30-26",
+          "who": "haoran",
+          "zh": "对，所以我打算以后每个星期多休息一天。这是小雨的第一个条件。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "我|wo3",
+            "打算|da3 suan4",
+            "以后|yi3 hou4",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "多|duo1",
+            "休息|xiu1 xi5",
+            "一|yi1",
+            "天|tian1",
+            "这|zhe4",
+            "是|shi4",
+            "小|xiao3",
+            "雨|yu3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "条件|tiao2 jian4"
+          ],
+          "spoken": "dui4 , suo2 yi2/wo2/da3 suan4/yi3 hou4/mei3/ge5/xing1 qi1/duo1/xiu1 xi5/yi4/tian1 . zhe4/shi4/xiao2/yu3/de5/di4/yi1/ge5/tiao2 jian4 .",
+          "de": "Stimmt, darum will ich künftig jede Woche einen Tag mehr freinehmen. Das ist Xiaoyus erste Bedingung.",
+          "lit": "Richtig, darum habe ich vor, künftig jede Woche einen Tag mehr auszuruhen. Das ist Xiaoyus erste Bedingung."
+        },
+        {
+          "id": "h5-pc30-27",
+          "who": "xinyi",
+          "zh": "最后，你想对小雨说什么？",
+          "words": [
+            "最后|zui4 hou4",
+            "你|ni3",
+            "想|xiang3",
+            "对|dui4",
+            "小|xiao3",
+            "雨|yu3",
+            "说|shuo1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "zui4 hou4 , ni2/xiang3/dui4/xiao2/yu3/shuo1/shen2 me5 ?",
+          "de": "Zum Schluss: Was möchtest du Xiaoyu sagen?",
+          "lit": "Zuletzt, was willst du zu Xiaoyu sagen?"
+        },
+        {
+          "id": "h5-pc30-28",
+          "who": "haoran",
+          "zh": "小雨，谢谢你愿意跟我一起过日子。我会每天给你做最好吃的包子。",
+          "words": [
+            "小|xiao3",
+            "雨|yu3",
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "愿意|yuan4 yi4",
+            "跟|gen1",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "过|guo4",
+            "日子|ri4 zi5",
+            "我|wo3",
+            "会|hui4",
+            "每|mei3",
+            "天|tian1",
+            "给|gei3",
+            "你|ni3",
+            "做|zuo4",
+            "最好|zui4 hao3",
+            "吃|chi1",
+            "的|de5",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "xiao2/yu3 , xie4 xie5/ni3/yuan4 yi4/gen1/wo3/yi4 qi3/guo4/ri4 zi5 . wo3/hui4/mei3/tian1/gei2/ni3/zuo4/zui4 hao3/chi1/de5/bao1 zi5 .",
+          "de": "Xiaoyu, danke, dass du dein Leben mit mir teilen willst. Ich mache dir jeden Tag die besten Baozi.",
+          "lit": "Xiaoyu, danke, dass du bereit bist, mit mir zusammen die Tage zu verbringen. Ich werde dir jeden Tag die leckersten Baozi machen."
+        },
+        {
+          "id": "h5-pc30-29",
+          "who": "lena",
+          "zh": "好了，今天的播客就到这儿。我们下次见！",
+          "words": [
+            "好|hao3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "的|de5",
+            "播客|bo1 ke4",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "hao3/le5 , jin1 tian1/de5/bo1 ke4/jiu4/dao4/zhe4 r5 . wo3 men5/xia4/ci4/jian4 !",
+          "de": "Das war es für heute. Bis zum nächsten Mal!",
+          "lit": "Gut, der heutige Podcast geht bis hierher. Wir sehen uns nächstes Mal!"
+        },
+        {
+          "id": "h5-pc30-30",
+          "who": "xinyi",
+          "zh": "对了，浩然，婚礼那天可别忘了请我们两个！",
+          "words": [
+            "对|dui4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "婚礼|hun1 li3",
+            "那|na4",
+            "天|tian1",
+            "可|ke3",
+            "别|bie2",
+            "忘|wang4",
+            "了|le5",
+            "请|qing3",
+            "我们|wo3 men5",
+            "两|liang3",
+            "个|ge4"
+          ],
+          "spoken": "dui4/le5 , hao4 ran2 , hun1 li3/na4/tian1/ke3/bie2/wang4/le5/qing2/wo3 men5/liang3/ge5 !",
+          "de": "Ach ja, Haoran, vergiss bloß nicht, uns beide zur Hochzeit einzuladen!",
+          "lit": "Ach richtig, Haoran, am Tag der Hochzeit vergiss bloß nicht, uns zwei einzuladen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist die heutige Folge besonders?",
+          "options": [
+            "Der Gast Haoran hat gestern einen Antrag gemacht.",
+            "Es ist die letzte Folge des Jahres.",
+            "Xiaoyu ist zum ersten Mal dabei."
+          ],
+          "answer": 0,
+          "at": "h5-pc30-02"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc30-03"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc30-05",
+          "q": {
+            "id": "h5-pc30-q1",
+            "zh": "小雨说了几次“我愿意”？",
+            "words": [
+              "小|xiao3",
+              "雨|yu3",
+              "说|shuo1",
+              "了|le5",
+              "几|ji3",
+              "次|ci4",
+              "我|wo3",
+              "愿意|yuan4 yi4"
+            ],
+            "spoken": "xiao2/yu3/shuo1/le5/ji3/ci4/wo3/yuan4 yi4 ?",
+            "de": "Wie oft hat Xiaoyu „Ich will“ gesagt?"
+          },
+          "options": [
+            {
+              "id": "h5-pc30-q1a",
+              "zh": "三次。",
+              "words": [
+                "三|san1",
+                "次|ci4"
+              ],
+              "spoken": "san1/ci4 .",
+              "de": "Dreimal."
+            },
+            {
+              "id": "h5-pc30-q1b",
+              "zh": "一次。",
+              "words": [
+                "一|yi1",
+                "次|ci4"
+              ],
+              "spoken": "yi2/ci4 .",
+              "de": "Einmal."
+            },
+            {
+              "id": "h5-pc30-q1c",
+              "zh": "两次。",
+              "words": [
+                "两|liang3",
+                "次|ci4"
+              ],
+              "spoken": "liang3/ci4 .",
+              "de": "Zweimal."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "In welchen zwei Schritten heiratet man in China?",
+          "options": [
+            "erst aufs Standesamt, dann die Feier",
+            "erst die Feier, dann aufs Standesamt",
+            "beides immer am selben Tag"
+          ],
+          "answer": 0,
+          "at": "h5-pc30-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc30-09",
+          "at": "h5-pc30-11",
+          "q": {
+            "id": "h5-pc30-q2",
+            "zh": "现在领证要带什么？",
+            "words": [
+              "现在|xian4 zai4",
+              "领|ling3",
+              "证|zheng4",
+              "要|yao4",
+              "带|dai4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xian4 zai4/ling3/zheng4/yao4/dai4/shen2 me5 ?",
+            "de": "Was muss man heute zum Standesamt mitbringen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc30-q2a",
+              "zh": "身份证。",
+              "words": [
+                "身份证|shen1 fen4 zheng4"
+              ],
+              "spoken": "shen1 fen4 zheng4 .",
+              "de": "Den Personalausweis."
+            },
+            {
+              "id": "h5-pc30-q2b",
+              "zh": "红包。",
+              "words": [
+                "红包|hong2 bao1"
+              ],
+              "spoken": "hong2 bao1 .",
+              "de": "Einen roten Umschlag."
+            },
+            {
+              "id": "h5-pc30-q2c",
+              "zh": "父母的信。",
+              "words": [
+                "父母|fu4 mu3",
+                "的|de5",
+                "信|xin4"
+              ],
+              "spoken": "fu4 mu3/de5/xin4 .",
+              "de": "Einen Brief der Eltern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sagt Haoran den Tag nicht?",
+          "options": [
+            "Xiaoyu wäre sonst richtig sauer.",
+            "Sie haben noch keinen Tag.",
+            "Seine Mutter will es selbst verkünden."
+          ],
+          "answer": 0,
+          "at": "h5-pc30-14"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc30-18",
+          "gap": 7,
+          "wrong": [
+            "舒适|shu1 shi4",
+            "密切|mi4 qie4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc30-20",
+          "q": {
+            "id": "h5-pc30-q3",
+            "zh": "父母那一代人常常觉得婚礼怎么样好？",
+            "words": [
+              "父母|fu4 mu3",
+              "那|na4",
+              "一代|yi2 dai4",
+              "人|ren2",
+              "常常|chang2 chang2",
+              "觉得|jue2 de5",
+              "婚礼|hun1 li3",
+              "怎么样|zen3 me5 yang4",
+              "好|hao3"
+            ],
+            "spoken": "fu4 mu3/na4/yi2 dai4/ren2/chang2 chang2/jue2 de5/hun1 li2/zen3 me5 yang4/hao3 ?",
+            "de": "Wie finden Eltern eine Hochzeit oft am besten?"
+          },
+          "options": [
+            {
+              "id": "h5-pc30-q3a",
+              "zh": "越大越好。",
+              "words": [
+                "越|yue4",
+                "大|da4",
+                "越|yue4",
+                "好|hao3"
+              ],
+              "spoken": "yue4/da4/yue4/hao3 .",
+              "de": "Je größer, desto besser."
+            },
+            {
+              "id": "h5-pc30-q3b",
+              "zh": "越小越好。",
+              "words": [
+                "越|yue4",
+                "小|xiao3",
+                "越|yue4",
+                "好|hao3"
+              ],
+              "spoken": "yue4/xiao3/yue4/hao3 .",
+              "de": "Je kleiner, desto besser."
+            },
+            {
+              "id": "h5-pc30-q3c",
+              "zh": "越早越好。",
+              "words": [
+                "越|yue4",
+                "早|zao3",
+                "越|yue4",
+                "好|hao3"
+              ],
+              "spoken": "yue4/zao3/yue4/hao3 .",
+              "de": "Je früher, desto besser."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist Xiaoyus erste Bedingung?",
+          "options": [
+            "Haoran nimmt jede Woche einen Tag mehr frei.",
+            "Haoran macht keine Baozi mehr.",
+            "Sie feiern im Hutong-Hof."
+          ],
+          "answer": 0,
+          "at": "h5-pc30-26",
+          "from": "h5-pc30-25"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc30-09",
+            "h5-pc30-19",
+            "h5-pc30-21",
+            "h5-pc30-24"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "婚礼|hun1 li3",
+            "享受|xiang3 shou4",
+            "平衡|ping2 heng2",
+            "过分|guo4 fen4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
