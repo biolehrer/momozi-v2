@@ -2504,67 +2504,142 @@ export function miniHsk5_4(kind: string, k: MiniKit): boolean {
   switch (kind as Scene) {
     case 'theaterbuehne': {
       hills2(0.7, 'sanft', 0.42, [50, 70], [-8, 6])
-      const st = operaStage(34, H * 0.84, 40, 34)
+      // Bühne mit Säulen, Türen, Tafel, Laternen und einer Spielerin im roten Gewand
+      const st = operaStage(30, H * 0.86, 44, 38)
       add(out, 'wall', st.stone + st.back)
-      add(out, 'arch', st.wings)
+      add(out, 'arch', st.wings + st.doors)
       add(out, 'accent', st.cols + st.beam)
+      add(out, 'glow', st.couplets + st.plaque)
       add(out, 'roof', st.roofs + st.wingRoofs)
-      const mp = maple(78, H * 0.84, 18, half)
-      add(out, 'arch', mp.trunk)
-      add(out, 'far', mp.crown)
-      add(out, 'accent', mp.red)
-      add(out, 'glow', mp.gold)
-      ground(0.84)
+      for (const ex of st.eaves) {
+        const l = hangLantern(ex, st.eaveY, 4)
+        add(out, 'accent', l.red)
+        add(out, 'glow', l.gold)
+      }
+      add(out, 'accent', `M${f(32)} ${f(st.top - 9)} h2 l1.6 9 h-5.2 Z`)
+      add(out, 'inkfill', circle(33, st.top - 10.2, 1.3))
+      // zwei Stände der Kulturwoche unter Wimpeln
+      const kinds = ['laternen', 'schrift'] as const
+      kinds.forEach((kd, i) => {
+        const cs = cultureStall(56 + i * 13, H * 0.88, 11, 15, kd)
+        add(out, 'arch', cs.back)
+        add(out, 'wall', cs.paper)
+        add(out, 'roof', cs.posts + cs.roofs + cs.signText)
+        add(out, 'accent', cs.cloth + cs.red)
+        add(out, 'glow', cs.sign + cs.gold)
+      })
+      const pa = pennants(54, H * 0.36, 82, H * 0.36, 6)
+      add(out, 'ink', pa.line)
+      add(out, 'accent', pa.flags[0])
+      add(out, 'glow', pa.flags[1])
+      ground(0.88)
       return true
     }
     case 'leitern': {
       hills2(0.62, 'steil', 0.2, [30, 46], [-6, 6])
-      const cl = cliff(40, H * 0.86, H * 0.3, 34, half)
+      // Felswand mit Kante, Stahlleiter mit Absätzen, oben Schule mit Fahne, rechts der Wasserfall
+      const cl = cliff(40, H * 0.88, H * 0.3, 36, half)
       add(out, 'far', cl.body)
-      const ld = ladders(32, H * 0.84, H * 0.34, 24, half)
-      add(out, 'roof', ld.rails + ld.rungs)
-      add(out, 'wall', rect(44, H * 0.3 - 5, 10, 5))
-      add(out, 'ink', `M56 ${f(H * 0.3)} V${f(H * 0.3 - 11)}`)
-      add(out, 'accent', `M56 ${f(H * 0.3 - 11)} h4 v2.4 h-4 Z`)
-      ground(0.86)
+      add(out, 'arch', cl.rim + cl.tufts)
+      let rails = ''
+      let rungs = ''
+      let ledges = ''
+      let px = 30
+      for (let k = 0, y = H * 0.86; y > H * 0.36; k++) {
+        const ny = Math.max(H * 0.34, y - 6)
+        const nx = px + (k % 2 ? -1.2 : 1.2)
+        rails += `M${f(px - 1.1)} ${f(y)} L${f(nx - 1.1)} ${f(ny)} L${f(nx - 0.4)} ${f(ny)} L${f(px - 0.4)} ${f(y)} Z M${f(px + 0.4)} ${f(y)} L${f(nx + 0.4)} ${f(ny)} L${f(nx + 1.1)} ${f(ny)} L${f(px + 1.1)} ${f(y)} Z`
+        for (let q = 1; q < 4; q++) rungs += rect(px + ((nx - px) * q) / 4 - 1, y + ((ny - y) * q) / 4 - 0.25, 2, 0.5)
+        ledges += rect(Math.min(nx, nx + (k % 2 ? -3 : 3)) - 1, ny - 0.3, 5, 0.8)
+        px = nx + (k % 2 ? -3 : 3)
+        y = ny
+      }
+      add(out, 'roof', rails + rungs + ledges)
+      add(out, 'inkfill', circle(31.5, H * 0.62, 1.1) + `M30.8 ${f(H * 0.64)} h1.6 v2.6 h-1.6 Z`)
+      add(out, 'accent', rect(29.6, H * 0.64, 1.1, 1.6))
+      add(out, 'wall', rect(40, H * 0.3 - 6, 14, 6) + `M54 ${f(H * 0.3 + 1)} q1 8 0 ${f(H * 0.58 - 1)} h3 q-1 -8 0 ${f(-H * 0.58 + 1)} Z`)
+      let wins = ''
+      for (let k = 0; k < 4; k++) wins += rect(41.3 + k * 3.2, H * 0.3 - 4.6, 1.8, 1.6)
+      add(out, 'inkfill', wins)
+      add(out, 'roof', rect(39.4, H * 0.3 - 7, 15.2, 1))
+      add(out, 'accent', rect(44, H * 0.3 - 8.6, 6, 1.6))
+      add(out, 'ink', `M36 ${f(H * 0.3)} V${f(H * 0.3 - 12)}`)
+      add(out, 'accent', `M36 ${f(H * 0.3 - 12)} h4.5 v2.6 h-4.5 Z`)
+      // Weiler am Fuß
+      for (const x of [66, 74]) {
+        add(out, 'arch', rect(x, H * 0.88 - 5, 6, 5))
+        add(out, 'roof', `M${f(x - 1)} ${f(H * 0.88 - 5)} L${f(x + 3)} ${f(H * 0.88 - 8)} L${f(x + 7)} ${f(H * 0.88 - 5)} Z`)
+        add(out, 'inkfill', rect(x + 2.4, H * 0.88 - 3.4, 1.4, 3.4))
+      }
+      ground(0.88)
       return true
     }
     case 'raureif': {
-      hills2(0.7, 'sanft', 0.42, [50, 70], [-8, 6])
+      hills2(0.66, 'sanft', 0.42, [50, 70], [-8, 6])
+      // blasse Stadt dahinter, das Postamt mit Uhrturm in der Mitte, vorn der Fluss und Bäume im Raureif
+      let town = ''
+      for (const [x, w, h] of [
+        [4, 8, 9],
+        [14, 7, 6],
+        [64, 8, 8],
+        [74, 6, 11],
+        [82, 9, 7],
+      ])
+        town += rect(x, H * 0.8 - h, w, h)
+      add(out, 'far', town)
       const t = newTown()
-      telecomHall(t, 70, H * 0.84, 40, half)
+      const th = telecomHall(t, 44, H * 0.8, 50, half)
       add(out, 'arch', t.body)
-      add(out, 'wall', t.win)
-      add(out, 'roof', t.roof)
-      add(out, 'water', rect(-2, H * 0.84, W + 4, H * 0.1))
+      add(out, 'snow', t.win + th.snow)
+      add(out, 'glow', t.lit)
+      add(out, 'roof', t.roof + t.trim)
+      add(out, 'wall', th.clock)
+      add(out, 'ink', th.hands + th.pole)
+      add(out, 'accent', th.flag + th.green + th.box)
+      add(out, 'water', rect(-2, H * 0.8, W + 4, H * 0.12))
+      add(out, 'snow', rect(-2, H * 0.8 - 0.6, W + 4, 1))
       for (const [x, h, kind] of [
-        [18, 30, 'weide'],
-        [38, 24, 'ulme'],
-        [100, 26, 'pappel'],
+        [12, 24, 'weide'],
+        [24, 18, 'ulme'],
+        [70, 22, 'pappel'],
+        [80, 17, 'ulme'],
       ] as const) {
-        const tr = rimeTree(x, H * 0.88, h, half, kind)
+        // Schatten des Reifs leicht versetzt darunter, damit die weiße Krone auf hellem Grund steht
+        add(out, 'arch', rimeTree(x + 0.7, H * 0.9 + 0.7, h, half, kind).frost)
+        const tr = rimeTree(x, H * 0.9, h, half, kind)
+        add(out, 'inkfill', tr.trunk)
         add(out, 'snow', tr.frost)
-        add(out, 'ink', tr.edge)
-        add(out, 'arch', tr.trunk)
       }
-      ground(0.9, true)
+      ground(0.92, true)
       return true
     }
     case 'westsee': {
       hills2(0.6, 'sanft', 0.36, [50, 70], [-8, 6])
-      const lf = leifeng(82, H * 0.6, 10, 22)
+      // Pagodenhügel, Damm mit Bogenbrücke, Insel mit Pavillon, die drei Steinlaternen im See
+      add(out, 'far', `M46 ${f(H * 0.62)} Q60 ${f(H * 0.4)} 80 ${f(H * 0.46)} L90 ${f(H * 0.62)} Z`)
+      const lf = leifeng(64, H * 0.5, 10, 20)
       add(out, 'arch', lf.body)
+      add(out, 'wall', lf.rails)
       add(out, 'roof', lf.eaves + lf.top)
-      ground(0.62, true)
+      add(out, 'water', rect(-2, H * 0.6, W + 4, H * 0.42))
+      add(out, 'roof', rect(-2, H * 0.6, 30, 1.2) + rect(44, H * 0.6, 62, 1.2))
+      add(out, 'wall', archBridge(36, H * 0.62, 16))
+      add(out, 'ink', `M5 ${f(H * 0.6)} V${f(H * 0.5)} M12 ${f(H * 0.6)} V${f(H * 0.48)} M50 ${f(H * 0.6)} V${f(H * 0.52)}`)
+      add(out, 'arch', circle(5, H * 0.48, 2.8) + circle(12, H * 0.45, 3.2) + circle(50, H * 0.5, 2.4))
+      // Insel mit Pavillon
+      add(out, 'far', `M14 ${f(H * 0.72)} Q24 ${f(H * 0.62)} 36 ${f(H * 0.72)} Z`)
+      add(out, 'roof', pavilion(25, H * 0.68, 9))
       for (const [x, y, s] of [
-        [14, 0.86, 12],
-        [30, 0.9, 14],
-        [46, 0.84, 11],
+        [10, 0.94, 13],
+        [42, 0.98, 15],
+        [62, 0.92, 12],
       ]) {
         const sl = stoneLantern(x, H * y, s)
         add(out, 'wall', sl.stone)
         add(out, 'glow', sl.holes)
       }
+      add(out, 'inkfill', `M84 ${f(H * 0.84)} h10 l-1.6 1.6 h-6.8 Z`)
+      add(out, 'roof', `M86 ${f(H * 0.84)} q3 -2.6 6 0 Z`)
       return true
     }
     case 'taishan': {
@@ -2590,36 +2665,64 @@ export function miniHsk5_4(kind: string, k: MiniKit): boolean {
       return true
     }
     case 'himmelsaltar': {
-      add(out, 'halo', circle(14, H * 0.4, 9))
-      add(out, 'sun', circle(14, H * 0.4, 4.5))
+      add(out, 'halo', circle(10, H * 0.34, 8))
+      add(out, 'sun', circle(10, H * 0.34, 4))
       hills2(0.7, 'sanft', 0.5, [50, 70], [-8, 6])
-      const cm = circularMound(44, H * 0.86, 46, 16)
+      // Zypressen, rote Mauer, Steintor, der Altar mit drei Terrassen, rechts das Gewölbe in der Echomauer
+      add(out, 'inkfill', columnCypress(3, H * 0.86, 14, half) + columnCypress(58, H * 0.82, 12, half) + columnCypress(96, H * 0.86, 12, half))
+      add(out, 'accent', rect(0, H * 0.82, 60, 2.4))
+      add(out, 'roof', rect(0, H * 0.82 - 0.8, 60, 0.8))
+      const cm = circularMound(32, H * 0.9, 46, 18)
       for (const l of cm.levels) {
         add(out, 'arch', l.face)
         add(out, 'snow', l.top)
       }
-      add(out, 'ink', cm.rails)
-      const vh = vaultHall(88, H * 0.84, 18)
+      add(out, 'wall', cm.stairs)
+      add(out, 'glow', cm.stone)
+      const g = lingxingGate(8, H * 0.92, 7)
+      add(out, 'wall', g.stone)
+      add(out, 'accent', `M60 ${f(H * 0.86)} V${f(H * 0.74)} Q73 ${f(H * 0.66)} 86 ${f(H * 0.74)} V${f(H * 0.86)} Z`)
+      const vh = vaultHall(73, H * 0.8, 18)
+      add(out, 'wall', vh.base)
       add(out, 'accent', vh.body)
-      add(out, 'roof', vh.roofD)
+      add(out, 'roof', vh.roofD + vh.cols)
       add(out, 'glow', vh.knob)
-      ground(0.86)
+      ground(0.88)
       return true
     }
     case 'glocke': {
-      add(out, 'star', circle(8, 6, 0.9) + circle(22, 12, 0.9) + circle(70, 5, 0.9) + circle(96, 10, 0.9))
+      add(out, 'star', circle(8, 6, 0.9) + circle(22, 12, 0.9) + circle(62, 4, 0.9) + circle(96, 10, 0.9) + circle(84, 3, 0.7) + circle(34, 3, 0.7))
       hills2(0.7, 'sanft', 0.46, [50, 70], [-8, 6])
-      const bt = bellTower(40, H * 0.86, 26)
-      add(out, 'halo', circle(40, H * 0.6, 16))
+      // Hallen links und rechts mit Licht in den Türen, Laternenketten zum Glockenhaus mit der leuchtenden Glocke
+      for (const [x, w] of [
+        [2, 18],
+        [66, 18],
+      ]) {
+        add(out, 'accent', rect(x, H * 0.88 - 8, w, 8))
+        add(out, 'glow', rect(x + w * 0.15, H * 0.88 - 6, w * 0.7, 5))
+        let lat = ''
+        for (let k = 1; k < 4; k++) lat += rect(x + w * 0.15 + (k * w * 0.7) / 4 - 0.25, H * 0.88 - 6, 0.5, 5)
+        add(out, 'accent', lat)
+        add(out, 'roof', roof(x + w / 2, H * 0.88 - 8, w * 1.2, 5))
+      }
+      add(out, 'halo', circle(42, H * 0.56, 17))
+      const bt = bellTower(42, H * 0.9, 28)
       add(out, 'accent', bt.red + bt.upper)
       add(out, 'arch', bt.open)
-      add(out, 'roof', bt.roofs)
-      const bb = bigBell(bt.bellAt.x, bt.bellAt.y, 11)
+      add(out, 'glow', bt.wins + bt.knob)
+      add(out, 'roof', bt.roofs + bt.beam)
+      const bb = bigBell(bt.bellAt.x, bt.bellAt.y, 12)
       add(out, 'glow', bb.body)
-      const l = hangLantern(72, H * 0.5, 6)
-      add(out, 'accent', l.red)
-      add(out, 'glow', l.gold)
-      ground(0.86)
+      add(out, 'roof', bb.bands)
+      for (const [x0, x1] of [
+        [10, 28],
+        [56, 76],
+      ]) {
+        const ls = lanternString(x0, x1, H * 0.46, 1.2, 4, 1.6)
+        add(out, 'ink', ls.line)
+        add(out, 'accent', ls.bodies)
+      }
+      ground(0.9)
       return true
     }
   }
