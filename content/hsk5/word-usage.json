@@ -155,6 +155,4069 @@
           ]
         }
       ]
+    },
+    {
+      "id": "warm-herzlich",
+      "de": "warm",
+      "lines": [
+        {
+          "words": [
+            "暖和|nuan3 huo5"
+          ],
+          "text": "Angenehm warm: Wetter, Räume, Kleidung: 今天很暖和。",
+          "cue": "angenehm warm, Wetter, Kleidung"
+        },
+        {
+          "words": [
+            "温暖|wen1 nuan3"
+          ],
+          "text": "Warm auch im übertragenen Sinn, eher geschrieben, und „Wärme“: 温暖的家, 家的温暖",
+          "cue": "warm, auch herzlich; Wärme"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In einem Brief dankt Lena der Familie für die Wärme, die sie dort gespürt hat.",
+          "answer": "温暖|wen1 nuan3",
+          "wrong": [
+            "暖和|nuan3 huo5"
+          ]
+        },
+        {
+          "text": "Haoran fragt im Laden: Ist diese Daunenjacke warm genug?",
+          "answer": "暖和|nuan3 huo5",
+          "wrong": [
+            "温暖|wen1 nuan3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erkaelten",
+      "de": "sich erkälten",
+      "lines": [
+        {
+          "words": [
+            "感冒|gan3 mao4"
+          ],
+          "text": "Die Erkältung selbst und „erkältet sein“: 感冒了",
+          "cue": "Erkältung, erkältet sein"
+        },
+        {
+          "words": [
+            "着凉|zhao2 liang2"
+          ],
+          "text": "Sich verkühlen, die Ursache: Man hat gefroren: 别着凉",
+          "cue": "sich verkühlen, frieren"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi kann nicht kommen, sie hat seit drei Tagen eine Erkältung mit Fieber.",
+          "answer": "感冒|gan3 mao4",
+          "wrong": [
+            "着凉|zhao2 liang2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bestehen-pruefung",
+      "de": "bestehen (Prüfung)",
+      "lines": [
+        {
+          "words": [
+            "通过|tong1 guo4"
+          ],
+          "text": "Eine Prüfung oder Kontrolle bestehen, auch „durch“: 通过考试",
+          "cue": "bestehen, durchkommen"
+        },
+        {
+          "words": [
+            "及格|ji2 ge2"
+          ],
+          "text": "Die Mindestnote erreichen, gerade so bestanden: 考试及格了, 六十分及格",
+          "cue": "die Mindestnote erreichen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Antrag geht durch die Kontrolle im Amt.",
+          "answer": "通过|tong1 guo4",
+          "wrong": [
+            "及格|ji2 ge2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daten-unterlagen",
+      "de": "Daten, Unterlagen",
+      "lines": [
+        {
+          "words": [
+            "资料|zi1 liao4"
+          ],
+          "text": "Material und Unterlagen, die man sammelt und liest: 查资料",
+          "cue": "Material, Unterlagen"
+        },
+        {
+          "words": [
+            "数据|shu4 ju4"
+          ],
+          "text": "Zahlen und Messwerte: 数据很多, 用数据说话",
+          "cue": "Daten, Zahlen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena sucht in der Bibliothek Texte für ihre Hausarbeit.",
+          "answer": "资料|zi1 liao4",
+          "wrong": [
+            "数据|shu4 ju4"
+          ]
+        },
+        {
+          "text": "Die Zahlen zeigen: Mehr junge Leute bestellen Essen im Netz.",
+          "answer": "数据|shu4 ju4",
+          "wrong": [
+            "资料|zi1 liao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ansicht-standpunkt",
+      "de": "Ansicht",
+      "lines": [
+        {
+          "words": [
+            "看法|kan4 fa3"
+          ],
+          "text": "Die Meinung im Gespräch: 你的看法",
+          "cue": "Meinung, im Gespräch"
+        },
+        {
+          "words": [
+            "观点|guan1 dian3"
+          ],
+          "text": "Ein Standpunkt, den man begründet, in Texten und Diskussionen: 文章的观点",
+          "cue": "Standpunkt, begründet"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran fragt beim Essen: Was hältst du davon?",
+          "answer": "看法|kan4 fa3",
+          "wrong": [
+            "观点|guan1 dian3"
+          ]
+        },
+        {
+          "text": "Im Aufsatz soll man den Standpunkt des Autors nennen.",
+          "answer": "观点|guan1 dian3",
+          "wrong": [
+            "看法|kan4 fa3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "klar-eindeutig",
+      "de": "klar",
+      "lines": [
+        {
+          "words": [
+            "清楚|qing1 chu5"
+          ],
+          "text": "Klar und deutlich zu sehen, zu hören oder zu verstehen: 说清楚, 写清楚",
+          "cue": "deutlich, gut zu erkennen"
+        },
+        {
+          "words": [
+            "明确|ming2 que4"
+          ],
+          "text": "Eindeutig festgelegt, ohne Zweifel: 明确的目标, 明确规定",
+          "cue": "eindeutig, festgelegt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Firma hat ein eindeutiges Ziel für das neue Jahr.",
+          "answer": "明确|ming2 que4",
+          "wrong": [
+            "清楚|qing1 chu5"
+          ]
+        },
+        {
+          "text": "Hinten im Raum kann Lena die Tafel nicht gut lesen.",
+          "answer": "清楚|qing1 chu5",
+          "wrong": [
+            "明确|ming2 que4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zusammenfassen",
+      "de": "zusammenfassen",
+      "lines": [
+        {
+          "words": [
+            "总结|zong3 jie2"
+          ],
+          "text": "Rückblickend Bilanz ziehen, was man gelernt hat: 总结一下",
+          "cue": "Bilanz ziehen, rückblickend"
+        },
+        {
+          "words": [
+            "概括|gai4 kuo4"
+          ],
+          "text": "Den Inhalt kurz wiedergeben: 概括文章的主要内容",
+          "cue": "Inhalt kurz wiedergeben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Jahresende schreibt jeder in der Firma auf, was gut lief und was nicht.",
+          "answer": "总结|zong3 jie2",
+          "wrong": [
+            "概括|gai4 kuo4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeigen-ausdruecken",
+      "de": "zeigen",
+      "lines": [
+        {
+          "words": [
+            "表示|biao3 shi4"
+          ],
+          "text": "Etwas ausdrücken oder sagen: 表示感谢, 表示同意",
+          "cue": "ausdrücken, sagen"
+        },
+        {
+          "words": [
+            "表明|biao3 ming2"
+          ],
+          "text": "Deutlich machen, belegen, oft mit Fakten: 这表明",
+          "cue": "deutlich machen, belegen"
+        },
+        {
+          "words": [
+            "显示|xian3 shi4"
+          ],
+          "text": "Anzeigen, auf Bildschirmen und in Zahlen: 手机上显示",
+          "cue": "anzeigen, Bildschirm, Zahlen"
+        },
+        {
+          "words": [
+            "体现|ti3 xian4"
+          ],
+          "text": "Etwas Inneres sichtbar machen: 体现了中国文化",
+          "cue": "verkörpern, sichtbar machen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf dem Handy erscheint: kein Netz.",
+          "answer": "显示|xian3 shi4",
+          "wrong": [
+            "表示|biao3 shi4",
+            "体现|ti3 xian4"
+          ]
+        },
+        {
+          "text": "Der Laden schenkt jedem Gast Tee, um sich zu bedanken.",
+          "answer": "表示|biao3 shi4",
+          "wrong": [
+            "显示|xian3 shi4",
+            "体现|ti3 xian4"
+          ]
+        },
+        {
+          "text": "Die alten Häuser spiegeln die Kultur der Stadt wider.",
+          "answer": "体现|ti3 xian4",
+          "wrong": [
+            "显示|xian3 shi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraft-energie",
+      "de": "Kraft",
+      "lines": [
+        {
+          "words": [
+            "力气|li4 qi5"
+          ],
+          "text": "Körperkraft: 没有力气, 力气很大",
+          "cue": "Körperkraft"
+        },
+        {
+          "words": [
+            "力量|li4 liang4"
+          ],
+          "text": "Stärke, auch einer Gruppe oder einer Idee: 大家的力量",
+          "cue": "Stärke, auch übertragen"
+        },
+        {
+          "words": [
+            "精力|jing1 li4"
+          ],
+          "text": "Energie für Arbeit und Lernen: 没有精力, 有精力",
+          "cue": "Energie für Arbeit"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Nach dem Marathon hat Lena keine Kraft mehr, die Tasche zu tragen.",
+          "answer": "力气|li4 qi5",
+          "wrong": [
+            "精力|jing1 li4",
+            "力量|li4 liang4"
+          ]
+        },
+        {
+          "text": "Haoran arbeitet tagsüber und hat abends keine Energie mehr zum Lernen.",
+          "answer": "精力|jing1 li4",
+          "wrong": [
+            "力量|li4 liang4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kopieren",
+      "de": "kopieren",
+      "lines": [
+        {
+          "words": [
+            "复印|fu4 yin4"
+          ],
+          "text": "Auf Papier kopieren, mit dem Kopierer: 复印一下",
+          "cue": "auf Papier, mit dem Kopierer"
+        },
+        {
+          "words": [
+            "复制|fu4 zhi4"
+          ],
+          "text": "Am Computer kopieren oder nachbilden: 复制文件",
+          "cue": "am Computer; nachbilden"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena braucht den Ausweis zweimal auf Papier für das Amt.",
+          "answer": "复印|fu4 yin4",
+          "wrong": [
+            "复制|fu4 zhi4"
+          ]
+        },
+        {
+          "text": "Xinyi kopiert den Link und schickt ihn in die Gruppe.",
+          "answer": "复制|fu4 zhi4",
+          "wrong": [
+            "复印|fu4 yin4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ehemann",
+      "de": "Ehemann",
+      "lines": [
+        {
+          "words": [
+            "丈夫|zhang4 fu5"
+          ],
+          "text": "Neutral und schriftlich: 她的丈夫",
+          "cue": "Ehemann, neutral"
+        },
+        {
+          "words": [
+            "老公|lao3 gong1"
+          ],
+          "text": "Umgangssprachlich, unter Paaren und Freunden: 我老公",
+          "cue": "Ehemann, umgangssprachlich"
+        },
+        {
+          "words": [
+            "先生|xian1 sheng5"
+          ],
+          "text": "Höflich, über den Mann einer anderen und auch den eigenen: 您先生, 我先生",
+          "cue": "Ehemann, höflich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Eine junge Frau ruft ihren Mann zum Essen und spricht ihn dabei liebevoll an.",
+          "answer": "老公|lao3 gong1",
+          "wrong": [
+            "丈夫|zhang4 fu5",
+            "先生|xian1 sheng5"
+          ]
+        },
+        {
+          "text": "Im Formular des Amts steht: Name des Ehemanns.",
+          "answer": "丈夫|zhang4 fu5",
+          "wrong": [
+            "老公|lao3 gong1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ehefrau",
+      "de": "Ehefrau",
+      "lines": [
+        {
+          "words": [
+            "妻子|qi1 zi5"
+          ],
+          "text": "Neutral und schriftlich: 他的妻子",
+          "cue": "Ehefrau, neutral"
+        },
+        {
+          "words": [
+            "老婆|lao3 po5"
+          ],
+          "text": "Umgangssprachlich: 我老婆",
+          "cue": "Ehefrau, umgangssprachlich"
+        },
+        {
+          "words": [
+            "太太|tai4 tai5"
+          ],
+          "text": "Höflich, auch als Anrede mit Familienname: 王太太",
+          "cue": "Ehefrau, höflich; Anrede"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Mann ruft seine Frau liebevoll beim Kosenamen: Wo bist du?",
+          "answer": "老婆|lao3 po5",
+          "wrong": [
+            "妻子|qi1 zi5",
+            "太太|tai4 tai5"
+          ]
+        },
+        {
+          "text": "Der Hotelangestellte begrüßt Frau Wang mit ihrem Namen.",
+          "answer": "太太|tai4 tai5",
+          "wrong": [
+            "老婆|lao3 po5",
+            "妻子|qi1 zi5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "respektieren",
+      "de": "respektieren",
+      "lines": [
+        {
+          "words": [
+            "尊重|zun1 zhong4"
+          ],
+          "text": "Gelten lassen: Menschen, Meinungen, Entscheidungen: 尊重别人的看法",
+          "cue": "gelten lassen, achten"
+        },
+        {
+          "words": [
+            "尊敬|zun1 jing4"
+          ],
+          "text": "Verehren, zu jemandem aufsehen: 尊敬老师, 尊敬的各位",
+          "cue": "verehren, aufsehen zu"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haorans Vater sagt: Wir lassen deine Entscheidung gelten.",
+          "answer": "尊重|zun1 zhong4",
+          "wrong": [
+            "尊敬|zun1 jing4"
+          ]
+        },
+        {
+          "text": "Eine Rede beginnt mit: Verehrte Gäste!",
+          "answer": "尊敬|zun1 jing4",
+          "wrong": [
+            "尊重|zun1 zhong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alter",
+      "de": "Alter",
+      "lines": [
+        {
+          "words": [
+            "年龄|nian2 ling2"
+          ],
+          "text": "Sachlich, in Formularen und Regeln: 年龄不同",
+          "cue": "Alter, sachlich"
+        },
+        {
+          "words": [
+            "年纪|nian2 ji4"
+          ],
+          "text": "Das Alter eines Menschen im Gespräch, oft älterer: 您多大年纪",
+          "cue": "Alter, im Gespräch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Für die Beamtenprüfung gibt es eine Altersgrenze von 38 Jahren.",
+          "answer": "年龄|nian2 ling2",
+          "wrong": [
+            "年纪|nian2 ji4"
+          ]
+        },
+        {
+          "text": "Lena fragt Opa höflich, wie alt er ist.",
+          "answer": "年纪|nian2 ji4",
+          "wrong": [
+            "年龄|nian2 ling2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gratulieren",
+      "de": "gratulieren",
+      "lines": [
+        {
+          "words": [
+            "祝贺|zhu4 he4"
+          ],
+          "text": "Gratulieren, auch förmlich und geschrieben: 祝贺你",
+          "cue": "gratulieren, auch förmlich"
+        },
+        {
+          "words": [
+            "恭喜|gong1 xi3"
+          ],
+          "text": "Der mündliche Glückwunsch, oft doppelt: 恭喜恭喜",
+          "cue": "Glückwunsch!, mündlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Zum Neujahr ruft man sich auf der Straße fröhlich zu: Glückwunsch, Glückwunsch!",
+          "answer": "恭喜|gong1 xi3",
+          "wrong": [
+            "祝贺|zhu4 he4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herzlich",
+      "de": "herzlich",
+      "lines": [
+        {
+          "words": [
+            "热情|re4 qing2"
+          ],
+          "text": "Herzlich und eifrig zu anderen: 很热情, 热情的人",
+          "cue": "herzlich, eifrig"
+        },
+        {
+          "words": [
+            "热烈|re4 lie4"
+          ],
+          "text": "Begeistert, mit viel Stimmung: 热烈欢迎, 热烈的掌声",
+          "cue": "begeistert, laut"
+        },
+        {
+          "words": [
+            "亲切|qin1 qie4"
+          ],
+          "text": "Vertraut und freundlich, wie in der Familie: 亲切的笑",
+          "cue": "vertraut, freundlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Nach dem Vortrag klatscht der ganze Saal lange und begeistert.",
+          "answer": "热烈|re4 lie4",
+          "wrong": [
+            "亲切|qin1 qie4"
+          ]
+        },
+        {
+          "text": "Die alte Nachbarin lächelt Lena so vertraut an wie eine Oma.",
+          "answer": "亲切|qin1 qie4",
+          "wrong": [
+            "热烈|re4 lie4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kontakt",
+      "de": "Kontakt",
+      "lines": [
+        {
+          "words": [
+            "联系|lian2 xi4"
+          ],
+          "text": "In Verbindung bleiben, sich melden: 跟我联系",
+          "cue": "sich melden, in Verbindung"
+        },
+        {
+          "words": [
+            "交往|jiao1 wang3"
+          ],
+          "text": "Umgang miteinander, Freundschaft oder Beziehung: 和他交往",
+          "cue": "Umgang, Beziehung"
+        },
+        {
+          "words": [
+            "接触|jie1 chu4"
+          ],
+          "text": "In Berührung kommen, auch mit Dingen: 接触新东西",
+          "cue": "in Berührung kommen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Ende der Mail steht: Melden Sie sich bei Fragen.",
+          "answer": "联系|lian2 xi4",
+          "wrong": [
+            "交往|jiao1 wang3",
+            "接触|jie1 chu4"
+          ]
+        },
+        {
+          "text": "In der Bergschule kommen die Kinder zum ersten Mal mit Computern in Berührung.",
+          "answer": "接触|jie1 chu4",
+          "wrong": [
+            "联系|lian2 xi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wert-legen",
+      "de": "Wert legen auf",
+      "lines": [
+        {
+          "words": [
+            "重视|zhong4 shi4"
+          ],
+          "text": "Ernst nehmen, wichtig finden: 重视学习",
+          "cue": "ernst nehmen"
+        },
+        {
+          "words": [
+            "注重|zhu4 zhong4"
+          ],
+          "text": "Besonders auf etwas achten: 注重健康",
+          "cue": "besonders achten auf"
+        },
+        {
+          "words": [
+            "讲究|jiang3 jiu5"
+          ],
+          "text": "Anspruchsvoll sein, es genau nehmen: 讲究吃, 很讲究",
+          "cue": "anspruchsvoll, genau"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Opa trinkt Tee nur aus einer bestimmten Gegend und nur aus der richtigen Tasse.",
+          "answer": "讲究|jiang3 jiu5",
+          "wrong": [
+            "重视|zhong4 shi4"
+          ]
+        },
+        {
+          "text": "Die Regierung nimmt das Problem ernst.",
+          "answer": "重视|zhong4 shi4",
+          "wrong": [
+            "讲究|jiang3 jiu5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mutig",
+      "de": "mutig",
+      "lines": [
+        {
+          "words": [
+            "勇敢|yong3 gan3"
+          ],
+          "text": "Mutig in Gefahr: 勇敢的人",
+          "cue": "mutig in Gefahr"
+        },
+        {
+          "words": [
+            "大胆|da4 dan3"
+          ],
+          "text": "Kühn, sich etwas trauen: 大胆说, 大胆的想法",
+          "cue": "kühn, sich trauen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Architekt hat eine sehr kühne, ungewöhnliche Idee für das Haus.",
+          "answer": "大胆|da4 dan3",
+          "wrong": [
+            "勇敢|yong3 gan3"
+          ]
+        },
+        {
+          "text": "Ein Mann springt ins Wasser und rettet ein Kind.",
+          "answer": "勇敢|yong3 gan3",
+          "wrong": [
+            "大胆|da4 dan3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verdienen",
+      "de": "verdienen",
+      "lines": [
+        {
+          "words": [
+            "赚|zhuan4"
+          ],
+          "text": "Gewinn machen, auch mit Handel: 赚钱, 赚了不少",
+          "cue": "Gewinn machen"
+        },
+        {
+          "words": [
+            "挣|zheng4"
+          ],
+          "text": "Mit eigener Arbeit verdienen, eher mündlich: 挣工资, 挣钱养家",
+          "cue": "mit Arbeit verdienen"
+        }
+      ]
+    },
+    {
+      "id": "lohn-leistungen",
+      "de": "Gehalt",
+      "lines": [
+        {
+          "words": [
+            "工资|gong1 zi1"
+          ],
+          "text": "Der Lohn, den man jeden Monat bekommt: 发工资",
+          "cue": "Lohn, monatlich"
+        },
+        {
+          "words": [
+            "待遇|dai4 yu4"
+          ],
+          "text": "Alles, was eine Stelle bietet, und die Behandlung: 待遇不错",
+          "cue": "Leistungen der Stelle"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lohn, Urlaub, Versicherung: alles zusammen ist bei der neuen Firma besser.",
+          "answer": "待遇|dai4 yu4",
+          "wrong": [
+            "工资|gong1 zi1"
+          ]
+        },
+        {
+          "text": "Am Fünften des Monats kommt das Geld aufs Konto.",
+          "answer": "工资|gong1 zi1",
+          "wrong": [
+            "待遇|dai4 yu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zukunft",
+      "de": "Zukunft",
+      "lines": [
+        {
+          "words": [
+            "将来|jiang1 lai2"
+          ],
+          "text": "Die Zeit, die kommt, im Alltag: 将来想去中国",
+          "cue": "die Zeit, die kommt"
+        },
+        {
+          "words": [
+            "未来|wei4 lai2"
+          ],
+          "text": "Die Zukunft allgemein, eher gehoben: 未来的城市",
+          "cue": "Zukunft, allgemein"
+        },
+        {
+          "words": [
+            "前途|qian2 tu2"
+          ],
+          "text": "Die Aussichten eines Menschen: 有前途",
+          "cue": "Aussichten"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Chef sagt über die junge Kollegin: Sie hat gute Aussichten.",
+          "answer": "前途|qian2 tu2",
+          "wrong": [
+            "将来|jiang1 lai2",
+            "未来|wei4 lai2"
+          ]
+        },
+        {
+          "text": "Ein Artikel beschreibt, wie die Städte der Zukunft aussehen.",
+          "answer": "未来|wei4 lai2",
+          "wrong": [
+            "前途|qian2 tu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zustimmen",
+      "de": "zustimmen",
+      "lines": [
+        {
+          "words": [
+            "同意|tong2 yi4"
+          ],
+          "text": "Einverstanden sein, erlauben: 我同意",
+          "cue": "einverstanden sein"
+        },
+        {
+          "words": [
+            "赞成|zan4 cheng2"
+          ],
+          "text": "Für einen Vorschlag sein: 赞成这个计划",
+          "cue": "dafür sein"
+        }
+      ]
+    },
+    {
+      "id": "schade-bedauern",
+      "de": "schade",
+      "lines": [
+        {
+          "words": [
+            "可惜|ke3 xi1"
+          ],
+          "text": "Schade, im Alltag: 太可惜了",
+          "cue": "schade, im Alltag"
+        },
+        {
+          "words": [
+            "遗憾|yi2 han4"
+          ],
+          "text": "Bedauern, förmlicher, auch in Absagen: 很遗憾",
+          "cue": "bedauern, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ein Brief der Firma beginnt: Wir bedauern, Ihnen mitteilen zu müssen …",
+          "answer": "遗憾|yi2 han4",
+          "wrong": [
+            "可惜|ke3 xi1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leicht-leichtfertig",
+      "de": "leicht",
+      "lines": [
+        {
+          "words": [
+            "容易|rong2 yi4"
+          ],
+          "text": "Leicht zu tun, nicht schwer: 很容易",
+          "cue": "nicht schwer"
+        },
+        {
+          "words": [
+            "轻易|qing1 yi4"
+          ],
+          "text": "Einfach so, leichtfertig, meist verneint: 不轻易放弃",
+          "cue": "einfach so, leichtfertig"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Trainer sagt: Gib nicht einfach so auf!",
+          "answer": "轻易|qing1 yi4",
+          "wrong": [
+            "容易|rong2 yi4"
+          ]
+        },
+        {
+          "text": "Die Aufgabe war gar nicht schwer.",
+          "answer": "容易|rong2 yi4",
+          "wrong": [
+            "轻易|qing1 yi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voruebergehend",
+      "de": "vorübergehend",
+      "lines": [
+        {
+          "words": [
+            "暂时|zan4 shi2"
+          ],
+          "text": "Für den Moment, später ändert es sich: 暂时不去",
+          "cue": "vorerst, für den Moment"
+        },
+        {
+          "words": [
+            "临时|lin2 shi2"
+          ],
+          "text": "Kurzfristig, nur für diesen Fall: 临时工作, 临时决定",
+          "cue": "kurzfristig, aus der Lage"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Kurz vor der Sitzung entscheidet der Chef spontan, sie zu verlegen.",
+          "answer": "临时|lin2 shi2",
+          "wrong": [
+            "暂时|zan4 shi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reparieren-wartung",
+      "de": "reparieren",
+      "lines": [
+        {
+          "words": [
+            "修理|xiu1 li3"
+          ],
+          "text": "Ein kaputtes Ding wieder heil machen: 修理自行车",
+          "cue": "heil machen"
+        },
+        {
+          "words": [
+            "维修|wei2 xiu1"
+          ],
+          "text": "Reparatur und Wartung, oft als Dienst: 维修工人, 正在维修",
+          "cue": "warten, als Dienst"
+        }
+      ]
+    },
+    {
+      "id": "hervorragend",
+      "de": "hervorragend",
+      "lines": [
+        {
+          "words": [
+            "优秀|you1 xiu4"
+          ],
+          "text": "Ausgezeichnet, über Menschen und ihre Leistung: 优秀学生",
+          "cue": "ausgezeichnet, Menschen"
+        },
+        {
+          "words": [
+            "出色|chu1 se4"
+          ],
+          "text": "Glänzend gemacht, über eine Leistung: 表现出色",
+          "cue": "glänzend, Leistung"
+        },
+        {
+          "words": [
+            "突出|tu1 chu1"
+          ],
+          "text": "Herausragend, und „hervorheben“: 突出重点",
+          "cue": "herausragend; hervorheben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena soll im Vortrag das Wichtigste hervorheben.",
+          "answer": "突出|tu1 chu1",
+          "wrong": [
+            "优秀|you1 xiu4",
+            "出色|chu1 se4"
+          ]
+        },
+        {
+          "text": "Die Uni zeichnet die besten Studierenden des Jahres aus.",
+          "answer": "优秀|you1 xiu4",
+          "wrong": [
+            "突出|tu1 chu1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rabatt",
+      "de": "Rabatt",
+      "lines": [
+        {
+          "words": [
+            "折扣|zhe2 kou4"
+          ],
+          "text": "Der Preisnachlass in Prozent: 打折, 有折扣",
+          "cue": "Preisnachlass in Prozent"
+        },
+        {
+          "words": [
+            "优惠|you1 hui4"
+          ],
+          "text": "Jede Vergünstigung, auch Geschenke und Gutscheine: 优惠活动",
+          "cue": "Vergünstigung, Aktion"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Laden schreibt: Diese Woche Aktionen mit Geschenken und Gutscheinen.",
+          "answer": "优惠|you1 hui4",
+          "wrong": [
+            "折扣|zhe2 kou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geschaeft-handel",
+      "de": "Geschäft, Handel",
+      "lines": [
+        {
+          "words": [
+            "生意|sheng1 yi5"
+          ],
+          "text": "Das Geschäft, das man betreibt, im Alltag: 做生意, 生意不错",
+          "cue": "Geschäft, im Alltag"
+        },
+        {
+          "words": [
+            "买卖|mai3 mai5"
+          ],
+          "text": "Kaufen und Verkaufen, ein kleines Geschäft, mündlich: 做买卖",
+          "cue": "Kaufen und Verkaufen, mündlich"
+        },
+        {
+          "words": [
+            "交易|jiao1 yi4"
+          ],
+          "text": "Ein einzelner Handel, sachlich, auch an der Börse: 一笔交易",
+          "cue": "ein einzelner Handel, sachlich"
+        },
+        {
+          "words": [
+            "业务|ye4 wu4"
+          ],
+          "text": "Die Aufgaben einer Firma oder Stelle: 公司的业务",
+          "cue": "Aufgaben einer Firma"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Zwei Firmen schließen einen großen Handel über eine Million Yuan ab.",
+          "answer": "交易|jiao1 yi4",
+          "wrong": [
+            "业务|ye4 wu4"
+          ]
+        },
+        {
+          "text": "Die Bank bietet jetzt auch Geschäfte für Studierende an, etwa ein Konto ohne Gebühren.",
+          "answer": "业务|ye4 wu4",
+          "wrong": [
+            "买卖|mai3 mai5",
+            "交易|jiao1 yi4"
+          ]
+        },
+        {
+          "text": "Haorans Onkel erzählt: Ich habe früher auf dem Markt mit Obst gehandelt.",
+          "answer": "买卖|mai3 mai5",
+          "wrong": [
+            "业务|ye4 wu4",
+            "交易|jiao1 yi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kosten",
+      "de": "Kosten",
+      "lines": [
+        {
+          "words": [
+            "费用|fei4 yong5"
+          ],
+          "text": "Was man für etwas zahlen muss: 学习费用, 费用不高",
+          "cue": "Kosten, die man zahlt"
+        },
+        {
+          "words": [
+            "成本|cheng2 ben3"
+          ],
+          "text": "Was ein Produkt den Hersteller kostet: 成本太高, 降低成本",
+          "cue": "Herstellungskosten"
+        },
+        {
+          "words": [
+            "花费|hua1 fei4"
+          ],
+          "text": "Ausgeben, Geld oder Zeit: 花费时间",
+          "cue": "ausgeben, Geld oder Zeit"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran rechnet: Mehl, Fleisch und Miete kosten für einen Baozi 1,2 Yuan.",
+          "answer": "成本|cheng2 ben3",
+          "wrong": [
+            "费用|fei4 yong5",
+            "花费|hua1 fei4"
+          ]
+        },
+        {
+          "text": "Für die Fahrt nach Xi’an hat Lena viel Zeit aufgewendet.",
+          "answer": "花费|hua1 fei4",
+          "wrong": [
+            "成本|cheng2 ben3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparen",
+      "de": "sparen",
+      "lines": [
+        {
+          "words": [
+            "节约|jie2 yue1"
+          ],
+          "text": "Sparsam mit etwas umgehen, auch als Haltung: 节约用水",
+          "cue": "sparsam umgehen"
+        },
+        {
+          "words": [
+            "节省|jie2 sheng3"
+          ],
+          "text": "Bei einer Sache Geld oder Zeit sparen: 节省时间",
+          "cue": "bei einer Sache sparen"
+        },
+        {
+          "words": [
+            "省|sheng3"
+          ],
+          "text": "Kurz und mündlich: 省钱, 省时间",
+          "cue": "sparen, mündlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf einem Schild im Bad steht: Geht sparsam mit Wasser um!",
+          "answer": "节约|jie2 yue1",
+          "wrong": [
+            "省|sheng3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fehlen-mangel",
+      "de": "fehlen",
+      "lines": [
+        {
+          "words": [
+            "缺少|que1 shao3"
+          ],
+          "text": "Etwas fehlt, man hat zu wenig davon: 缺少时间",
+          "cue": "zu wenig haben"
+        },
+        {
+          "words": [
+            "缺乏|que1 fa2"
+          ],
+          "text": "Gehobener, oft Abstraktes: 缺乏经验",
+          "cue": "fehlen, gehoben"
+        },
+        {
+          "words": [
+            "欠|qian4"
+          ],
+          "text": "Schulden, man ist etwas schuldig: 欠钱",
+          "cue": "schulden"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran hat sich vom Freund 500 Yuan geliehen und noch nicht zurückgegeben.",
+          "answer": "欠|qian4",
+          "wrong": [
+            "缺少|que1 shao3",
+            "缺乏|que1 fa2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kunde",
+      "de": "Kunde, Kundin",
+      "lines": [
+        {
+          "words": [
+            "顾客|gu4 ke4"
+          ],
+          "text": "Wer im Laden oder Restaurant kauft: 店里顾客很多",
+          "cue": "im Laden"
+        },
+        {
+          "words": [
+            "客户|ke4 hu4"
+          ],
+          "text": "Fester Geschäftskunde einer Firma: 老客户",
+          "cue": "Geschäftskunde"
+        },
+        {
+          "words": [
+            "用户|yong4 hu4"
+          ],
+          "text": "Wer ein Produkt oder einen Dienst nutzt: 手机用户",
+          "cue": "Nutzer"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Eine App hat jetzt zehn Millionen Nutzer.",
+          "answer": "用户|yong4 hu4",
+          "wrong": [
+            "顾客|gu4 ke4"
+          ]
+        },
+        {
+          "text": "Am Wochenende stehen viele Leute vor Haorans Baozi-Laden.",
+          "answer": "顾客|gu4 ke4",
+          "wrong": [
+            "用户|yong4 hu4"
+          ]
+        },
+        {
+          "text": "Die Firma besucht ihre wichtigsten Geschäftspartner zum Jahresende.",
+          "answer": "客户|ke4 hu4",
+          "wrong": [
+            "顾客|gu4 ke4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steigen",
+      "de": "steigen",
+      "lines": [
+        {
+          "words": [
+            "增加|zeng1 jia1"
+          ],
+          "text": "Mehr werden, an Zahl oder Menge: 增加了很多",
+          "cue": "mehr werden"
+        },
+        {
+          "words": [
+            "上升|shang4 sheng1"
+          ],
+          "text": "Nach oben gehen, Zahlen und Kurven: 温度上升",
+          "cue": "nach oben gehen"
+        },
+        {
+          "words": [
+            "上涨|shang4 zhang3"
+          ],
+          "text": "Preise und Wasser steigen: 价格上涨",
+          "cue": "Preise steigen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In den Nachrichten heißt es: Die Mieten in Peking sind wieder gestiegen.",
+          "answer": "上涨|shang4 zhang3",
+          "wrong": [
+            "增加|zeng1 jia1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "einstellen",
+      "de": "einstellen",
+      "lines": [
+        {
+          "words": [
+            "招聘|zhao1 pin4"
+          ],
+          "text": "Stellen ausschreiben und Leute suchen: 招聘老师",
+          "cue": "Stellen ausschreiben"
+        },
+        {
+          "words": [
+            "聘请|pin4 qing3"
+          ],
+          "text": "Jemand Bestimmten anstellen, oft eine Fachkraft: 聘请老师",
+          "cue": "jemand Bestimmten anstellen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "An der Tür des Ladens hängt: Wir suchen Verkäufer.",
+          "answer": "招聘|zhao1 pin4",
+          "wrong": [
+            "聘请|pin4 qing3"
+          ]
+        },
+        {
+          "text": "Die Schule stellt einen bekannten Musiker als Lehrer ein.",
+          "answer": "聘请|pin4 qing3",
+          "wrong": [
+            "招聘|zhao1 pin4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lage-zustand",
+      "de": "Lage, Zustand",
+      "lines": [
+        {
+          "words": [
+            "情况|qing2 kuang4"
+          ],
+          "text": "Die Lage allgemein, was los ist: 情况怎么样",
+          "cue": "was los ist"
+        },
+        {
+          "words": [
+            "状况|zhuang4 kuang4"
+          ],
+          "text": "Der Zustand einer Sache, gehoben: 身体状况, 经济状况",
+          "cue": "Zustand einer Sache"
+        },
+        {
+          "words": [
+            "形势|xing2 shi4"
+          ],
+          "text": "Die große Lage, Politik und Wirtschaft: 经济形势",
+          "cue": "die große Lage"
+        },
+        {
+          "words": [
+            "状态|zhuang4 tai4"
+          ],
+          "text": "Die Verfassung, in der man ist: 状态不错",
+          "cue": "Verfassung, Form"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Vor dem Marathon sagt Lena: Ich bin heute richtig gut in Form.",
+          "answer": "状态|zhuang4 tai4",
+          "wrong": [
+            "形势|xing2 shi4",
+            "情况|qing2 kuang4"
+          ]
+        },
+        {
+          "text": "Die Zeitung schreibt über die Lage der Weltwirtschaft.",
+          "answer": "形势|xing2 shi4",
+          "wrong": [
+            "状态|zhuang4 tai4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ausreichend",
+      "de": "ausreichend",
+      "lines": [
+        {
+          "words": [
+            "足够|zu2 gou4"
+          ],
+          "text": "Genug, um etwas zu tun: 时间足够, 足够的钱",
+          "cue": "genug"
+        },
+        {
+          "words": [
+            "充足|chong1 zu2"
+          ],
+          "text": "Reichlich vorhanden, bei Dingen wie Licht und Wasser: 阳光充足",
+          "cue": "reichlich vorhanden"
+        },
+        {
+          "words": [
+            "充分|chong1 fen4"
+          ],
+          "text": "Voll und ganz, bei Gründen und Vorbereitung: 充分准备",
+          "cue": "voll und ganz"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Wohnung hat große Fenster, es gibt viel Sonne.",
+          "answer": "充足|chong1 zu2",
+          "wrong": [
+            "充分|chong1 fen4"
+          ]
+        },
+        {
+          "text": "Lena hat sich gründlich auf die Prüfung vorbereitet.",
+          "answer": "充分|chong1 fen4",
+          "wrong": [
+            "充足|chong1 zu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vorteil-staerke",
+      "de": "Vorteil, Stärke",
+      "lines": [
+        {
+          "words": [
+            "优点|you1 dian3"
+          ],
+          "text": "Gute Seite eines Menschen oder Dings: 他的优点",
+          "cue": "gute Seite"
+        },
+        {
+          "words": [
+            "长处|chang2 chu4"
+          ],
+          "text": "Stärke eines Menschen, was er gut kann: 发挥长处",
+          "cue": "was jemand gut kann"
+        },
+        {
+          "words": [
+            "优势|you1 shi4"
+          ],
+          "text": "Vorteil im Vergleich mit anderen: 有优势",
+          "cue": "Vorteil gegenüber anderen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Im Spiel ist die Mannschaft größer und stärker als der Gegner.",
+          "answer": "优势|you1 shi4",
+          "wrong": [
+            "优点|you1 dian3",
+            "长处|chang2 chu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ausbilden",
+      "de": "ausbilden",
+      "lines": [
+        {
+          "words": [
+            "培训|pei2 xun4"
+          ],
+          "text": "Kurze Schulung für eine Arbeit: 员工培训",
+          "cue": "kurze Schulung"
+        },
+        {
+          "words": [
+            "培养|pei2 yang3"
+          ],
+          "text": "Lange fördern und heranziehen: 培养孩子, 培养兴趣",
+          "cue": "lange fördern"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Neue Mitarbeiter haben zwei Tage Schulung für die Kasse.",
+          "answer": "培训|pei2 xun4",
+          "wrong": [
+            "培养|pei2 yang3"
+          ]
+        },
+        {
+          "text": "Eltern wollen, dass ihr Kind Freude am Lesen entwickelt.",
+          "answer": "培养|pei2 yang3",
+          "wrong": [
+            "培训|pei2 xun4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuetzlich",
+      "de": "nützlich",
+      "lines": [
+        {
+          "words": [
+            "有用|you3 yong4"
+          ],
+          "text": "Zu etwas gut: 这本书很有用",
+          "cue": "zu etwas gut"
+        },
+        {
+          "words": [
+            "实用|shi2 yong4"
+          ],
+          "text": "Praktisch im Gebrauch: 实用的礼物",
+          "cue": "praktisch im Gebrauch"
+        },
+        {
+          "words": [
+            "有益|you3 yi4"
+          ],
+          "text": "Gut für jemanden, gehoben: 对身体有益",
+          "cue": "förderlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena sucht ein praktisches Geschenk, das Opa jeden Tag braucht.",
+          "answer": "实用|shi2 yong4",
+          "wrong": [
+            "有益|you3 yi4"
+          ]
+        },
+        {
+          "text": "Auf der Packung steht: Gut für die Gesundheit.",
+          "answer": "有益|you3 yi4",
+          "wrong": [
+            "实用|shi2 yong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aktiv-von-sich-aus",
+      "de": "aktiv",
+      "lines": [
+        {
+          "words": [
+            "积极|ji1 ji2"
+          ],
+          "text": "Eifrig, mit positiver Haltung: 积极参加",
+          "cue": "eifrig, positiv"
+        },
+        {
+          "words": [
+            "主动|zhu3 dong4"
+          ],
+          "text": "Von sich aus, ohne dass man gefragt wird: 主动帮忙",
+          "cue": "von sich aus"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran entschuldigt sich zuerst, bevor Xiaoyu etwas sagt.",
+          "answer": "主动|zhu3 dong4",
+          "wrong": [
+            "积极|ji1 ji2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fehler-macke",
+      "de": "Fehler",
+      "lines": [
+        {
+          "words": [
+            "错误|cuo4 wu4"
+          ],
+          "text": "Ein Fehler oder falsch, allgemein: 有错误",
+          "cue": "Fehler, allgemein"
+        },
+        {
+          "words": [
+            "毛病|mao2 bing4"
+          ],
+          "text": "Macke, Schwachstelle, auch bei Geräten: 车有毛病",
+          "cue": "Macke, Defekt"
+        },
+        {
+          "words": [
+            "失误|shi1 wu4"
+          ],
+          "text": "Ein Versehen im Moment, im Spiel oder bei der Arbeit: 一个失误",
+          "cue": "Versehen im Moment"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Torwart lässt den Ball durch die Hände, ein Versehen.",
+          "answer": "失误|shi1 wu4",
+          "wrong": [
+            "毛病|mao2 bing4"
+          ]
+        },
+        {
+          "text": "Der Kühlschrank macht seit gestern komische Geräusche.",
+          "answer": "毛病|mao2 bing4",
+          "wrong": [
+            "失误|shi1 wu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fleissig",
+      "de": "fleißig",
+      "lines": [
+        {
+          "words": [
+            "努力|nu3 li4"
+          ],
+          "text": "Sich anstrengen, bei einer Aufgabe: 努力学习",
+          "cue": "sich anstrengen"
+        },
+        {
+          "words": [
+            "勤奋|qin2 fen4"
+          ],
+          "text": "Fleißig als Eigenschaft, lange Zeit: 勤奋的学生",
+          "cue": "fleißig als Eigenschaft"
+        }
+      ]
+    },
+    {
+      "id": "wachsen",
+      "de": "wachsen",
+      "lines": [
+        {
+          "words": [
+            "增长|zeng1 zhang3"
+          ],
+          "text": "Zunehmen, bei Zahlen und Mengen: 收入增长",
+          "cue": "zunehmen, Zahlen"
+        },
+        {
+          "words": [
+            "成长|cheng2 zhang3"
+          ],
+          "text": "Aufwachsen und reifer werden, bei Menschen: 孩子的成长",
+          "cue": "aufwachsen, Menschen"
+        },
+        {
+          "words": [
+            "生长|sheng1 zhang3"
+          ],
+          "text": "Wachsen bei Pflanzen und Tieren: 植物生长",
+          "cue": "wachsen, Pflanzen und Tiere"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Zeitung meldet: Der Umsatz ist um zehn Prozent gestiegen.",
+          "answer": "增长|zeng1 zhang3",
+          "wrong": [
+            "成长|cheng2 zhang3",
+            "生长|sheng1 zhang3"
+          ]
+        },
+        {
+          "text": "Im Frühling wachsen die Pflanzen auf dem Feld schnell.",
+          "answer": "生长|sheng1 zhang3",
+          "wrong": [
+            "成长|cheng2 zhang3",
+            "增长|zeng1 zhang3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schmerz",
+      "de": "Schmerz",
+      "lines": [
+        {
+          "words": [
+            "疼|teng2"
+          ],
+          "text": "Wehtun, im Alltag: 很疼, 这儿疼",
+          "cue": "wehtun, im Alltag"
+        },
+        {
+          "words": [
+            "痛|tong4"
+          ],
+          "text": "Wehtun, eher geschrieben, auch seelisch: 头痛, 心痛",
+          "cue": "wehtun, geschrieben, seelisch"
+        },
+        {
+          "words": [
+            "疼痛|teng2 tong4"
+          ],
+          "text": "Der Schmerz als Sache, beim Arzt und in Texten: 疼痛的感觉",
+          "cue": "Schmerz, sachlich"
+        }
+      ]
+    },
+    {
+      "id": "medikament",
+      "de": "Medikament",
+      "lines": [
+        {
+          "words": [
+            "药|yao4"
+          ],
+          "text": "Das Medikament im Alltag: 吃药",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "药品|yao4 pin3"
+          ],
+          "text": "Arzneimittel als Ware, in Läden und Regeln: 药品店",
+          "cue": "Arzneimittel als Ware"
+        },
+        {
+          "words": [
+            "药物|yao4 wu4"
+          ],
+          "text": "Arzneistoff, fachlich und in Texten: 药物治疗",
+          "cue": "Arzneistoff, fachlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Mutter sagt: Nimm deine Tabletten nach dem Essen!",
+          "answer": "药|yao4",
+          "wrong": [
+            "药品|yao4 pin3",
+            "药物|yao4 wu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stimmung-gefuehle",
+      "de": "Stimmung, Gefühle",
+      "lines": [
+        {
+          "words": [
+            "心情|xin1 qing2"
+          ],
+          "text": "Die Laune im Moment: 心情不错",
+          "cue": "Laune im Moment"
+        },
+        {
+          "words": [
+            "情绪|qing2 xu4"
+          ],
+          "text": "Gefühle, die man zeigt oder steuert, auch schlechte: 控制情绪",
+          "cue": "Gefühle, die man zeigt"
+        },
+        {
+          "words": [
+            "感情|gan3 qing2"
+          ],
+          "text": "Gefühle für jemanden, Zuneigung: 有感情",
+          "cue": "Zuneigung"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Großeltern sind seit sechzig Jahren verheiratet und lieben sich sehr.",
+          "answer": "感情|gan3 qing2",
+          "wrong": [
+            "心情|xin1 qing2",
+            "情绪|qing2 xu4"
+          ]
+        },
+        {
+          "text": "Vor der Prüfung ist Lena nervös und gereizt, sie kann sich schwer beruhigen.",
+          "answer": "情绪|qing2 xu4",
+          "wrong": [
+            "感情|gan3 qing2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "einhalten",
+      "de": "einhalten",
+      "lines": [
+        {
+          "words": [
+            "遵守|zun1 shou3"
+          ],
+          "text": "Regeln und Gesetze befolgen: 遵守交通规则",
+          "cue": "Regeln befolgen"
+        },
+        {
+          "words": [
+            "守|shou3"
+          ],
+          "text": "Kurz und mündlich; auch „bewachen“: 守门",
+          "cue": "kurz; bewachen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Beim Fußball steht Haoran im Tor und passt auf.",
+          "answer": "守|shou3",
+          "wrong": [
+            "遵守|zun1 shou3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verursachen",
+      "de": "verursachen",
+      "lines": [
+        {
+          "words": [
+            "引起|yin3 qi3"
+          ],
+          "text": "Etwas auslösen, auch Aufmerksamkeit: 引起注意",
+          "cue": "auslösen"
+        },
+        {
+          "words": [
+            "造成|zao4 cheng2"
+          ],
+          "text": "Etwas Schlechtes verursachen, meist mit Folgen: 造成影响",
+          "cue": "Schaden verursachen"
+        },
+        {
+          "words": [
+            "导致|dao3 zhi4"
+          ],
+          "text": "Zu einem Ergebnis führen, sachlich und schriftlich: 导致失败",
+          "cue": "führen zu, sachlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Fehler im Plan führte am Ende dazu, dass das Projekt scheiterte.",
+          "answer": "导致|dao3 zhi4",
+          "wrong": [
+            "引起|yin3 qi3"
+          ]
+        },
+        {
+          "text": "Das neue Video zieht die Aufmerksamkeit vieler junger Leute auf sich.",
+          "answer": "引起|yin3 qi3",
+          "wrong": [
+            "造成|zao4 cheng2",
+            "导致|dao3 zhi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grund",
+      "de": "Grund",
+      "lines": [
+        {
+          "words": [
+            "原因|yuan2 yin1"
+          ],
+          "text": "Die Ursache, warum etwas passiert: 原因很多",
+          "cue": "Ursache"
+        },
+        {
+          "words": [
+            "理由|li3 you2"
+          ],
+          "text": "Der Grund, den man nennt, um etwas zu begründen: 没有理由",
+          "cue": "Begründung"
+        },
+        {
+          "words": [
+            "道理|dao4 li3"
+          ],
+          "text": "Was vernünftig ist, eine Wahrheit: 有道理",
+          "cue": "Vernunft, Wahrheit"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran sagt nach dem Gespräch: Du hast recht, das ist vernünftig.",
+          "answer": "道理|dao4 li3",
+          "wrong": [
+            "原因|yuan2 yin1",
+            "理由|li3 you2"
+          ]
+        },
+        {
+          "text": "Lena muss dem Chef begründen, warum sie früher gehen will.",
+          "answer": "理由|li3 you2",
+          "wrong": [
+            "道理|dao4 li3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "durchfuehren",
+      "de": "durchführen",
+      "lines": [
+        {
+          "words": [
+            "进行|jin4 xing2"
+          ],
+          "text": "Etwas läuft, steht vor einem längeren Verb: 进行比赛",
+          "cue": "stattfinden, läuft"
+        },
+        {
+          "words": [
+            "实行|shi2 xing2"
+          ],
+          "text": "Eine Regel oder Methode in Kraft setzen: 实行新规定",
+          "cue": "in Kraft setzen"
+        },
+        {
+          "words": [
+            "实施|shi2 shi1"
+          ],
+          "text": "Einen Plan umsetzen, amtlich: 计划开始实施",
+          "cue": "umsetzen, amtlich"
+        },
+        {
+          "words": [
+            "执行|zhi2 xing2"
+          ],
+          "text": "Einen Auftrag oder eine Anordnung ausführen: 执行任务",
+          "cue": "Auftrag ausführen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Soldat führt den Befehl sofort aus.",
+          "answer": "执行|zhi2 xing2",
+          "wrong": [
+            "进行|jin4 xing2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pflicht",
+      "de": "Pflicht",
+      "lines": [
+        {
+          "words": [
+            "责任|ze2 ren4"
+          ],
+          "text": "Verantwortung, für die man geradesteht: 有责任",
+          "cue": "Verantwortung"
+        },
+        {
+          "words": [
+            "义务|yi4 wu4"
+          ],
+          "text": "Pflicht, die das Gesetz oder die Rolle vorgibt; auch ehrenamtlich: 义务教育",
+          "cue": "Pflicht; ehrenamtlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In China gehen alle Kinder neun Jahre zur Schule, das ist Pflicht und kostenlos.",
+          "answer": "义务|yi4 wu4",
+          "wrong": [
+            "责任|ze2 ren4"
+          ]
+        },
+        {
+          "text": "Wer hat den Unfall verursacht? Wer trägt die Verantwortung?",
+          "answer": "责任|ze2 ren4",
+          "wrong": [
+            "义务|yi4 wu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praktisch-bequem",
+      "de": "praktisch, bequem",
+      "lines": [
+        {
+          "words": [
+            "方便|fang1 bian4"
+          ],
+          "text": "Bequem, im Alltag; auch „passt es dir?“: 很方便",
+          "cue": "bequem, im Alltag"
+        },
+        {
+          "words": [
+            "便利|bian4 li4"
+          ],
+          "text": "Gehoben, über Einrichtungen und Leben: 便利店, 交通便利",
+          "cue": "gehoben; Einrichtungen"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "de": "Test",
+      "lines": [
+        {
+          "words": [
+            "考试|kao3 shi4"
+          ],
+          "text": "Prüfung in Schule und Uni: 有考试",
+          "cue": "Prüfung, Schule"
+        },
+        {
+          "words": [
+            "测试|ce4 shi4"
+          ],
+          "text": "Ein Test, um Können oder Geräte zu messen: 测试一下",
+          "cue": "Test, Messung"
+        },
+        {
+          "words": [
+            "试验|shi4 yan4"
+          ],
+          "text": "Versuch, um etwas auszuprobieren: 做试验",
+          "cue": "Versuch"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Firma testet, ob das neue E-Bike 25 km/h fährt.",
+          "answer": "测试|ce4 shi4",
+          "wrong": [
+            "考试|kao3 shi4"
+          ]
+        },
+        {
+          "text": "Im Labor macht Xinyi einen Versuch mit zwei Sorten Reis.",
+          "answer": "试验|shi4 yan4",
+          "wrong": [
+            "考试|kao3 shi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualitaet",
+      "de": "Qualität",
+      "lines": [
+        {
+          "words": [
+            "质量|zhi4 liang4"
+          ],
+          "text": "Qualität einer Ware: 质量不错",
+          "cue": "Qualität einer Ware"
+        },
+        {
+          "words": [
+            "品质|pin3 zhi4"
+          ],
+          "text": "Gehoben, auch Charakter eines Menschen: 他的品质",
+          "cue": "gehoben; Charakter"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Opa sagt über Haoran: Ehrlich und fleißig, er hat einen guten Charakter.",
+          "answer": "品质|pin3 zhi4",
+          "wrong": [
+            "质量|zhi4 liang4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "austauschen",
+      "de": "austauschen",
+      "lines": [
+        {
+          "words": [
+            "换|huan4"
+          ],
+          "text": "Wechseln, tauschen, im Alltag: 换衣服",
+          "cue": "wechseln, im Alltag"
+        },
+        {
+          "words": [
+            "更换|geng1 huan4"
+          ],
+          "text": "Ein Teil durch ein neues ersetzen, sachlich: 更换零件",
+          "cue": "ersetzen, sachlich"
+        },
+        {
+          "words": [
+            "交换|jiao1 huan4"
+          ],
+          "text": "Miteinander tauschen: 交换礼物",
+          "cue": "miteinander tauschen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In der Deutschgruppe tauschen alle zu Weihnachten kleine Geschenke.",
+          "answer": "交换|jiao1 huan4",
+          "wrong": [
+            "更换|geng1 huan4"
+          ]
+        },
+        {
+          "text": "Auf dem Zettel steht: Batterie bitte alle zwei Jahre ersetzen.",
+          "answer": "更换|geng1 huan4",
+          "wrong": [
+            "交换|jiao1 huan4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "funktion",
+      "de": "Funktion",
+      "lines": [
+        {
+          "words": [
+            "作用|zuo4 yong4"
+          ],
+          "text": "Wirkung, was etwas bewirkt: 起作用",
+          "cue": "Wirkung"
+        },
+        {
+          "words": [
+            "功能|gong1 neng2"
+          ],
+          "text": "Was ein Gerät kann: 手机的功能",
+          "cue": "was ein Gerät kann"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Medikament wirkt schon nach zehn Minuten.",
+          "answer": "作用|zuo4 yong4",
+          "wrong": [
+            "功能|gong1 neng2"
+          ]
+        },
+        {
+          "text": "Das neue Handy kann auch übersetzen.",
+          "answer": "功能|gong1 neng2",
+          "wrong": [
+            "作用|zuo4 yong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denken-denkweise",
+      "de": "Denken, Vorstellung",
+      "lines": [
+        {
+          "words": [
+            "思维|si1 wei2"
+          ],
+          "text": "Die Art zu denken, als Vorgang: 思维方式",
+          "cue": "Art zu denken"
+        },
+        {
+          "words": [
+            "观念|guan1 nian4"
+          ],
+          "text": "Vorstellungen, die eine Gesellschaft teilt: 传统观念, 新观念",
+          "cue": "Vorstellung, Werte"
+        },
+        {
+          "words": [
+            "思想|si1 xiang3"
+          ],
+          "text": "Gedanken und Ideen eines Menschen, auch eine Lehre: 他的思想",
+          "cue": "Gedanken, Lehre"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Früher dachten viele: Ein Sohn muss bei den Eltern wohnen. Diese Vorstellung ändert sich.",
+          "answer": "观念|guan1 nian4",
+          "wrong": [
+            "思维|si1 wei2"
+          ]
+        },
+        {
+          "text": "Im Museum lernt Lena etwas über die Gedanken des Konfuzius.",
+          "answer": "思想|si1 xiang3",
+          "wrong": [
+            "思维|si1 wei2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "veroeffentlichen",
+      "de": "veröffentlichen",
+      "lines": [
+        {
+          "words": [
+            "发布|fa1 bu4"
+          ],
+          "text": "Neuigkeiten und Produkte bekanntgeben, auch im Netz: 发布新手机",
+          "cue": "bekanntgeben, Neues"
+        },
+        {
+          "words": [
+            "发表|fa1 biao3"
+          ],
+          "text": "Einen Text veröffentlichen oder eine Meinung äußern: 发表文章, 发表看法",
+          "cue": "Text; Meinung äußern"
+        },
+        {
+          "words": [
+            "公布|gong1 bu4"
+          ],
+          "text": "Öffentlich machen, was alle wissen sollen: 公布成绩",
+          "cue": "öffentlich machen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Schule hängt die Ergebnisse der Prüfung aus.",
+          "answer": "公布|gong1 bu4",
+          "wrong": [
+            "发表|fa1 biao3"
+          ]
+        },
+        {
+          "text": "Lena schreibt einen Artikel, der in einer Zeitschrift erscheint.",
+          "answer": "发表|fa1 biao3",
+          "wrong": [
+            "公布|gong1 bu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teilnehmen",
+      "de": "teilnehmen",
+      "lines": [
+        {
+          "words": [
+            "参加|can1 jia1"
+          ],
+          "text": "Bei etwas mitmachen, im Alltag: 也去参加",
+          "cue": "mitmachen"
+        },
+        {
+          "words": [
+            "出席|chu1 xi2"
+          ],
+          "text": "Bei einer Sitzung oder Feier anwesend sein, förmlich: 出席会议",
+          "cue": "anwesend sein, förmlich"
+        },
+        {
+          "words": [
+            "参与|can1 yu4"
+          ],
+          "text": "Sich an etwas beteiligen und mitgestalten: 参与讨论",
+          "cue": "sich beteiligen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In der Zeitung steht: Zur Eröffnung kamen auch der Bürgermeister und zwei Minister.",
+          "answer": "出席|chu1 xi2",
+          "wrong": [
+            "参与|can1 yu4"
+          ]
+        },
+        {
+          "text": "Viele Bürger haben sich an der Planung des neuen Parks beteiligt.",
+          "answer": "参与|can1 yu4",
+          "wrong": [
+            "出席|chu1 xi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rede-vortrag",
+      "de": "Rede, sprechen",
+      "lines": [
+        {
+          "words": [
+            "讲话|jiang3 hua4"
+          ],
+          "text": "Eine Ansprache vor Leuten halten: 校长讲话",
+          "cue": "Ansprache"
+        },
+        {
+          "words": [
+            "发言|fa1 yan2"
+          ],
+          "text": "Sich in einer Sitzung zu Wort melden: 在会上发言",
+          "cue": "Wortbeitrag"
+        },
+        {
+          "words": [
+            "演讲|yan3 jiang3"
+          ],
+          "text": "Ein vorbereiteter Vortrag vor Publikum: 演讲比赛",
+          "cue": "vorbereiteter Vortrag"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In der Sitzung meldet sich Lena als Erste zu Wort.",
+          "answer": "发言|fa1 yan2",
+          "wrong": [
+            "演讲|yan3 jiang3"
+          ]
+        },
+        {
+          "text": "Für den Wettbewerb hat Lena einen Vortrag von fünf Minuten vorbereitet.",
+          "answer": "演讲|yan3 jiang3",
+          "wrong": [
+            "发言|fa1 yan2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "danach-seitdem",
+      "de": "danach",
+      "lines": [
+        {
+          "words": [
+            "然后|ran2 hou4"
+          ],
+          "text": "Danach als nächster Schritt, im Alltag: 先吃饭，然后去",
+          "cue": "als nächster Schritt"
+        },
+        {
+          "words": [
+            "后来|hou4 lai2"
+          ],
+          "text": "Später, nur über Vergangenes: 后来他走了",
+          "cue": "später, Vergangenes"
+        },
+        {
+          "words": [
+            "随后|sui2 hou4"
+          ],
+          "text": "Gleich darauf, eher geschrieben: 随后就到",
+          "cue": "gleich darauf"
+        },
+        {
+          "words": [
+            "此后|ci3 hou4"
+          ],
+          "text": "Von da an, seitdem, geschrieben: 此后他再也没来",
+          "cue": "von da an"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In der Meldung steht: Kurz darauf traf auch die Polizei ein.",
+          "answer": "随后|sui2 hou4",
+          "wrong": [
+            "此后|ci3 hou4"
+          ]
+        },
+        {
+          "text": "Er zog 2010 nach Hamburg. Von da an sah man ihn nie wieder im Dorf.",
+          "answer": "此后|ci3 hou4",
+          "wrong": [
+            "随后|sui2 hou4",
+            "然后|ran2 hou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wesen-natur",
+      "de": "Wesen, Natur",
+      "lines": [
+        {
+          "words": [
+            "性质|xing4 zhi4"
+          ],
+          "text": "Die Art einer Sache, wozu sie gehört: 问题的性质",
+          "cue": "Art einer Sache"
+        },
+        {
+          "words": [
+            "本质|ben3 zhi4"
+          ],
+          "text": "Der innerste Kern, das Eigentliche: 本质上",
+          "cue": "innerster Kern"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena sagt: Im Kern geht es nicht um Geld, sondern um Vertrauen.",
+          "answer": "本质|ben3 zhi4",
+          "wrong": [
+            "性质|xing4 zhi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merkmal-besonderheit",
+      "de": "Merkmal, Besonderheit",
+      "lines": [
+        {
+          "words": [
+            "特点|te4 dian3"
+          ],
+          "text": "Kennzeichen, neutral: 他的特点",
+          "cue": "Kennzeichen, neutral"
+        },
+        {
+          "words": [
+            "特色|te4 se4"
+          ],
+          "text": "Besonderheit, die positiv auffällt: 地方特色, 特色菜",
+          "cue": "positiv besonders"
+        },
+        {
+          "words": [
+            "特征|te4 zheng1"
+          ],
+          "text": "Äußeres Merkmal, an dem man etwas erkennt, sachlich: 主要特征",
+          "cue": "Erkennungsmerkmal"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Restaurant wirbt mit seinen typischen Gerichten aus Yunnan.",
+          "answer": "特色|te4 se4",
+          "wrong": [
+            "特征|te4 zheng1"
+          ]
+        },
+        {
+          "text": "Die Polizei fragt nach äußeren Merkmalen des Diebes.",
+          "answer": "特征|te4 zheng1",
+          "wrong": [
+            "特色|te4 se4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuerzlich",
+      "de": "kürzlich",
+      "lines": [
+        {
+          "words": [
+            "最近|zui4 jin4"
+          ],
+          "text": "In letzter Zeit, im Alltag: 最近很忙",
+          "cue": "in letzter Zeit"
+        },
+        {
+          "words": [
+            "近日|jin4 ri4"
+          ],
+          "text": "In den letzten Tagen, in Nachrichten: 近日，……",
+          "cue": "in den letzten Tagen, Presse"
+        },
+        {
+          "words": [
+            "近期|jin4 qi1"
+          ],
+          "text": "In nächster Zeit oder kürzlich, sachlich: 近期计划",
+          "cue": "in nächster Zeit"
+        }
+      ]
+    },
+    {
+      "id": "angeblich",
+      "de": "angeblich",
+      "lines": [
+        {
+          "words": [
+            "听说|ting1 shuo1"
+          ],
+          "text": "Ich habe gehört, im Alltag: 听说他结婚了",
+          "cue": "ich habe gehört"
+        },
+        {
+          "words": [
+            "据说|ju4 shuo1"
+          ],
+          "text": "Es heißt, man sagt, ohne Quelle: 据说这里以前是一条河",
+          "cue": "es heißt"
+        }
+      ]
+    },
+    {
+      "id": "bericht",
+      "de": "Bericht",
+      "lines": [
+        {
+          "words": [
+            "报告|bao4 gao4"
+          ],
+          "text": "Ein Bericht, den man vorlegt oder vorträgt: 写报告",
+          "cue": "Bericht, vorgelegt"
+        },
+        {
+          "words": [
+            "报道|bao4 dao4"
+          ],
+          "text": "Ein Bericht in den Medien: 新闻报道",
+          "cue": "Bericht in den Medien"
+        },
+        {
+          "words": [
+            "反映|fan3 ying4"
+          ],
+          "text": "Etwas widerspiegeln, oder ein Problem melden: 反映问题",
+          "cue": "widerspiegeln; melden"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Zeitung berichtet über den Marathon.",
+          "answer": "报道|bao4 dao4",
+          "wrong": [
+            "报告|bao4 gao4"
+          ]
+        },
+        {
+          "text": "Die Mieter melden dem Hausmeister, dass das Wasser kalt ist.",
+          "answer": "反映|fan3 ying4",
+          "wrong": [
+            "报道|bao4 dao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loben",
+      "de": "loben",
+      "lines": [
+        {
+          "words": [
+            "表扬|biao3 yang2"
+          ],
+          "text": "Ein Lehrer oder Chef lobt: 老师表扬了他",
+          "cue": "von oben loben"
+        },
+        {
+          "words": [
+            "称赞|cheng1 zan4"
+          ],
+          "text": "Bewundernd loben, auch unter Gleichen: 大家都称赞他",
+          "cue": "bewundernd loben"
+        }
+      ]
+    },
+    {
+      "id": "ergebnis-erfolg",
+      "de": "Ergebnis, Erfolg",
+      "lines": [
+        {
+          "words": [
+            "成绩|cheng2 ji4"
+          ],
+          "text": "Noten und Leistung in Schule und Sport: 考试成绩",
+          "cue": "Noten, Leistung"
+        },
+        {
+          "words": [
+            "成果|cheng2 guo3"
+          ],
+          "text": "Das Ergebnis einer Arbeit oder Forschung: 研究成果",
+          "cue": "Ergebnis einer Arbeit"
+        },
+        {
+          "words": [
+            "成就|cheng2 jiu4"
+          ],
+          "text": "Eine große Errungenschaft im Leben: 很大的成就",
+          "cue": "große Errungenschaft"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Tu Youyous Medikament gegen Malaria war die größte Errungenschaft ihres Lebens.",
+          "answer": "成就|cheng2 jiu4",
+          "wrong": [
+            "成绩|cheng2 ji4"
+          ]
+        },
+        {
+          "text": "Die Forschungsgruppe zeigt die Ergebnisse von drei Jahren Arbeit.",
+          "answer": "成果|cheng2 guo3",
+          "wrong": [
+            "成绩|cheng2 ji4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sicher-bestaetigen",
+      "de": "sicher, bestätigen",
+      "lines": [
+        {
+          "words": [
+            "肯定|ken3 ding4"
+          ],
+          "text": "Sicher, bestimmt, im Alltag: 他肯定来",
+          "cue": "bestimmt"
+        },
+        {
+          "words": [
+            "确定|que4 ding4"
+          ],
+          "text": "Festlegen und sich sicher sein: 确定时间",
+          "cue": "festlegen"
+        },
+        {
+          "words": [
+            "确认|que4 ren4"
+          ],
+          "text": "Etwas noch einmal bestätigen: 确认一下",
+          "cue": "bestätigen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Hotel schickt eine Mail, um die Buchung zu bestätigen.",
+          "answer": "确认|que4 ren4",
+          "wrong": [
+            "肯定|ken3 ding4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festlegen-regeln",
+      "de": "festlegen",
+      "lines": [
+        {
+          "words": [
+            "规定|gui1 ding4"
+          ],
+          "text": "Vorschrift, was man darf und muss: 学校规定",
+          "cue": "Vorschrift"
+        },
+        {
+          "words": [
+            "制定|zhi4 ding4"
+          ],
+          "text": "Regeln, Gesetze, Pläne ausarbeiten: 制定法律",
+          "cue": "Regeln ausarbeiten"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Parlament arbeitet ein neues Gesetz aus.",
+          "answer": "制定|zhi4 ding4",
+          "wrong": [
+            "规定|gui1 ding4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "allmaehlich",
+      "de": "allmählich",
+      "lines": [
+        {
+          "words": [
+            "渐渐|jian4 jian4"
+          ],
+          "text": "Langsam von selbst, beim Erzählen: 天气渐渐变冷了",
+          "cue": "beim Erzählen"
+        },
+        {
+          "words": [
+            "逐渐|zhu2 jian4"
+          ],
+          "text": "Allmählich, sachlicher: 逐渐增加",
+          "cue": "allmählich, sachlich"
+        },
+        {
+          "words": [
+            "逐步|zhu2 bu4"
+          ],
+          "text": "Schritt für Schritt, mit Plan: 逐步解决",
+          "cue": "Schritt für Schritt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Stadt will das Problem nach einem Plan Schritt für Schritt lösen.",
+          "answer": "逐步|zhu2 bu4",
+          "wrong": [
+            "渐渐|jian4 jian4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erreichen",
+      "de": "erreichen",
+      "lines": [
+        {
+          "words": [
+            "达到|da2 dao4"
+          ],
+          "text": "Ein Ziel oder einen Wert erreichen: 达到目标",
+          "cue": "Ziel, Wert"
+        },
+        {
+          "words": [
+            "取得|qu3 de2"
+          ],
+          "text": "Einen Erfolg erzielen: 取得成绩",
+          "cue": "Erfolg erzielen"
+        },
+        {
+          "words": [
+            "达成|da2 cheng2"
+          ],
+          "text": "Eine Einigung oder Vereinbarung erreichen, sachlich",
+          "cue": "Einigung"
+        }
+      ]
+    },
+    {
+      "id": "erinnerung",
+      "de": "Erinnerung",
+      "lines": [
+        {
+          "words": [
+            "回忆|hui2 yi4"
+          ],
+          "text": "An Vergangenes zurückdenken: 美好的回忆",
+          "cue": "zurückdenken"
+        },
+        {
+          "words": [
+            "记忆|ji4 yi4"
+          ],
+          "text": "Gedächtnis, was man im Kopf behält: 我的记忆",
+          "cue": "Gedächtnis"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Opa ist achtzig und hat noch ein sehr gutes Gedächtnis.",
+          "answer": "记忆|ji4 yi4",
+          "wrong": [
+            "回忆|hui2 yi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vergleichen",
+      "de": "vergleichen",
+      "lines": [
+        {
+          "words": [
+            "比较|bi3 jiao4"
+          ],
+          "text": "Vergleichen, im Alltag: 比较一下",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "对比|dui4 bi3"
+          ],
+          "text": "Gegenüberstellen, um Unterschiede zu zeigen: 前后对比",
+          "cue": "gegenüberstellen"
+        }
+      ]
+    },
+    {
+      "id": "unterschied",
+      "de": "Unterschied",
+      "lines": [
+        {
+          "words": [
+            "区别|qu1 bie2"
+          ],
+          "text": "Unterschied, und „unterscheiden“: 有区别",
+          "cue": "Unterschied; unterscheiden"
+        },
+        {
+          "words": [
+            "差别|cha1 bie2"
+          ],
+          "text": "Wie groß der Unterschied ist: 差别不大",
+          "cue": "Größe des Unterschieds"
+        },
+        {
+          "words": [
+            "差距|cha1 ju4"
+          ],
+          "text": "Abstand, wie weit jemand zurückliegt: 有差距",
+          "cue": "Abstand, Rückstand"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Zwischen Stadt und Land gibt es beim Einkommen noch einen großen Abstand.",
+          "answer": "差距|cha1 ju4",
+          "wrong": [
+            "区别|qu1 bie2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aufbewahren-behalten",
+      "de": "behalten",
+      "lines": [
+        {
+          "words": [
+            "留|liu2"
+          ],
+          "text": "Bleiben oder zurücklassen, im Alltag: 留在北京, 留个电话",
+          "cue": "bleiben, zurücklassen"
+        },
+        {
+          "words": [
+            "保留|bao3 liu2"
+          ],
+          "text": "Etwas Altes erhalten, nicht ändern: 保留传统",
+          "cue": "erhalten, nicht ändern"
+        },
+        {
+          "words": [
+            "保存|bao3 cun2"
+          ],
+          "text": "Sicher aufbewahren, auch speichern: 保存文件",
+          "cue": "aufbewahren, speichern"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Vor dem Schließen des Programms speichert Lena die Datei.",
+          "answer": "保存|bao3 cun2",
+          "wrong": [
+            "保留|bao3 liu2",
+            "留|liu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bedeutung-wert",
+      "de": "Bedeutung, Wert",
+      "lines": [
+        {
+          "words": [
+            "意义|yi4 yi4"
+          ],
+          "text": "Sinn und Bedeutung für Menschen: 很有意义",
+          "cue": "Sinn"
+        },
+        {
+          "words": [
+            "价值|jia4 zhi2"
+          ],
+          "text": "Wert, auch in Geld: 有价值, 价值一百万",
+          "cue": "Wert"
+        }
+      ]
+    },
+    {
+      "id": "besichtigen",
+      "de": "besichtigen",
+      "lines": [
+        {
+          "words": [
+            "参观|can1 guan1"
+          ],
+          "text": "Gezielt ansehen: Museum, Firma, Schule: 参观学校",
+          "cue": "Museum, Firma"
+        },
+        {
+          "words": [
+            "游览|you2 lan3"
+          ],
+          "text": "Eine Landschaft oder Stadt bereisen: 游览长城",
+          "cue": "Landschaft bereisen"
+        },
+        {
+          "words": [
+            "游玩|you2 wan2"
+          ],
+          "text": "Sich vergnügen, Ausflug zum Spaß: 去公园游玩",
+          "cue": "Ausflug zum Spaß"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Gruppe besucht die Fabrik und sieht sich die Maschinen an.",
+          "answer": "参观|can1 guan1",
+          "wrong": [
+            "游玩|you2 wan2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruhig",
+      "de": "ruhig",
+      "lines": [
+        {
+          "words": [
+            "安静|an1 jing4"
+          ],
+          "text": "Still, ohne Lärm: 这里很安静",
+          "cue": "still, ohne Lärm"
+        },
+        {
+          "words": [
+            "平静|ping2 jing4"
+          ],
+          "text": "Innerlich ruhig, ohne Aufregung; auch das Meer: 心情平静",
+          "cue": "innerlich ruhig"
+        },
+        {
+          "words": [
+            "冷静|leng3 jing4"
+          ],
+          "text": "Einen kühlen Kopf behalten, besonnen: 冷静一下",
+          "cue": "besonnen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Nach dem Streit sagt Xinyi: Lass uns erst einmal einen kühlen Kopf bekommen.",
+          "answer": "冷静|leng3 jing4",
+          "wrong": [
+            "安静|an1 jing4"
+          ]
+        },
+        {
+          "text": "Im Lesesaal darf man nicht laut sprechen.",
+          "answer": "安静|an1 jing4",
+          "wrong": [
+            "冷静|leng3 jing4",
+            "平静|ping2 jing4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schaden",
+      "de": "schaden",
+      "lines": [
+        {
+          "words": [
+            "伤害|shang1 hai4"
+          ],
+          "text": "Verletzen, Menschen an Körper oder Gefühl: 伤害别人",
+          "cue": "verletzen, Menschen"
+        },
+        {
+          "words": [
+            "损害|sun3 hai4"
+          ],
+          "text": "Schaden an Sachen, Rechten, Gesundheit: 损害健康",
+          "cue": "Schaden an Sachen, Rechten"
+        },
+        {
+          "words": [
+            "危害|wei1 hai4"
+          ],
+          "text": "Große Gefahr und Schaden für viele: 危害环境",
+          "cue": "große Gefahr für viele"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Mit seinen harten Worten hat Haoran Xiaoyu sehr verletzt.",
+          "answer": "伤害|shang1 hai4",
+          "wrong": [
+            "损害|sun3 hai4",
+            "危害|wei1 hai4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verhindern",
+      "de": "verhindern",
+      "lines": [
+        {
+          "words": [
+            "阻止|zu3 zhi3"
+          ],
+          "text": "Jemanden direkt aufhalten: 阻止他",
+          "cue": "direkt aufhalten"
+        },
+        {
+          "words": [
+            "防止|fang2 zhi3"
+          ],
+          "text": "Verhindern, dass Schlechtes passiert: 防止发生",
+          "cue": "verhindern, dass"
+        },
+        {
+          "words": [
+            "预防|yu4 fang2"
+          ],
+          "text": "Vorbeugen, vor allem bei Krankheiten: 预防感冒",
+          "cue": "vorbeugen, Krankheit"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Polizist hält den Mann auf, der bei Rot über die Straße will.",
+          "answer": "阻止|zu3 zhi3",
+          "wrong": [
+            "预防|yu4 fang2"
+          ]
+        },
+        {
+          "text": "Ärzte raten: Zur Vorbeugung gegen Grippe hilft Impfen.",
+          "answer": "预防|yu4 fang2",
+          "wrong": [
+            "阻止|zu3 zhi3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voellig-gruendlich",
+      "de": "völlig",
+      "lines": [
+        {
+          "words": [
+            "完全|wan2 quan2"
+          ],
+          "text": "Ganz und gar, im Alltag: 完全不同",
+          "cue": "ganz und gar"
+        },
+        {
+          "words": [
+            "彻底|che4 di3"
+          ],
+          "text": "Gründlich bis zum Ende: 彻底解决",
+          "cue": "gründlich bis zum Ende"
+        }
+      ]
+    },
+    {
+      "id": "wichtig",
+      "de": "wichtig",
+      "lines": [
+        {
+          "words": [
+            "重要|zhong4 yao4"
+          ],
+          "text": "Wichtig, im Alltag: 很重要",
+          "cue": "wichtig, im Alltag"
+        },
+        {
+          "words": [
+            "重大|zhong4 da4"
+          ],
+          "text": "Groß und folgenreich, bei Ereignissen: 重大变化",
+          "cue": "folgenreich"
+        }
+      ]
+    },
+    {
+      "id": "oft-geschrieben",
+      "de": "oft",
+      "lines": [
+        {
+          "words": [
+            "经常|jing1 chang2"
+          ],
+          "text": "Oft, im Alltag: 经常去",
+          "cue": "oft, im Alltag"
+        },
+        {
+          "words": [
+            "时常|shi2 chang2"
+          ],
+          "text": "Immer wieder, eher geschrieben: 时常想起",
+          "cue": "immer wieder, geschrieben"
+        }
+      ]
+    },
+    {
+      "id": "streng-ernst",
+      "de": "streng, ernst",
+      "lines": [
+        {
+          "words": [
+            "严格|yan2 ge2"
+          ],
+          "text": "Streng mit Regeln: 严格的老师",
+          "cue": "streng mit Regeln"
+        },
+        {
+          "words": [
+            "严肃|yan2 su4"
+          ],
+          "text": "Ernst im Gesicht und in der Haltung: 他很严肃",
+          "cue": "ernst im Auftreten"
+        },
+        {
+          "words": [
+            "严重|yan2 zhong4"
+          ],
+          "text": "Ernst und schlimm, bei Problemen: 问题很严重",
+          "cue": "schlimm, bei Problemen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Nach dem Unfall sagt der Arzt: Die Verletzung ist schlimm.",
+          "answer": "严重|yan2 zhong4",
+          "wrong": [
+            "严格|yan2 ge2",
+            "严肃|yan2 su4"
+          ]
+        },
+        {
+          "text": "Der Lehrer lässt niemanden zu spät kommen.",
+          "answer": "严格|yan2 ge2",
+          "wrong": [
+            "严重|yan2 zhong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "notwendig",
+      "de": "notwendig",
+      "lines": [
+        {
+          "words": [
+            "必要|bi4 yao4"
+          ],
+          "text": "Nötig, es muss sein: 没有必要",
+          "cue": "es muss sein"
+        },
+        {
+          "words": [
+            "必需|bi4 xu1"
+          ],
+          "text": "Etwas, das man unbedingt braucht: 生活必需品",
+          "cue": "braucht man unbedingt"
+        }
+      ]
+    },
+    {
+      "id": "verbessern",
+      "de": "verbessern",
+      "lines": [
+        {
+          "words": [
+            "改善|gai3 shan4"
+          ],
+          "text": "Lebens- und Arbeitsbedingungen besser machen: 改善生活",
+          "cue": "Bedingungen besser machen"
+        },
+        {
+          "words": [
+            "改进|gai3 jin4"
+          ],
+          "text": "Methoden und Technik verbessern: 改进方法",
+          "cue": "Methode, Technik"
+        },
+        {
+          "words": [
+            "提升|ti2 sheng1"
+          ],
+          "text": "Ein Niveau heben, auch befördern: 提升水平",
+          "cue": "Niveau heben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Firma ändert die Maschine, damit sie weniger Strom braucht.",
+          "answer": "改进|gai3 jin4",
+          "wrong": [
+            "改善|gai3 shan4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thema",
+      "de": "Thema",
+      "lines": [
+        {
+          "words": [
+            "话题|hua4 ti2"
+          ],
+          "text": "Das Thema eines Gesprächs: 换个话题",
+          "cue": "Thema im Gespräch"
+        },
+        {
+          "words": [
+            "主题|zhu3 ti2"
+          ],
+          "text": "Das Leitthema, das Motto: 晚会的主题",
+          "cue": "Leitthema, Motto"
+        },
+        {
+          "words": [
+            "题目|ti2 mu4"
+          ],
+          "text": "Titel eines Textes und Aufgabe: 作文的题目",
+          "cue": "Titel; Aufgabe"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Feier steht unter dem Motto „Heimat“.",
+          "answer": "主题|zhu3 ti2",
+          "wrong": [
+            "话题|hua4 ti2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verwenden",
+      "de": "verwenden",
+      "lines": [
+        {
+          "words": [
+            "使用|shi3 yong4"
+          ],
+          "text": "Benutzen, förmlich: 使用手机",
+          "cue": "benutzen"
+        },
+        {
+          "words": [
+            "采用|cai3 yong4"
+          ],
+          "text": "Eine Methode übernehmen: 采用新技术",
+          "cue": "Methode übernehmen"
+        },
+        {
+          "words": [
+            "运用|yun4 yong4"
+          ],
+          "text": "Wissen geschickt anwenden: 运用知识",
+          "cue": "Wissen anwenden"
+        },
+        {
+          "words": [
+            "利用|li4 yong4"
+          ],
+          "text": "Etwas nutzen, auch ausnutzen: 利用时间",
+          "cue": "nutzen, ausnutzen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena nutzt die Fahrt im Zug, um Wörter zu lernen.",
+          "answer": "利用|li4 yong4",
+          "wrong": [
+            "采用|cai3 yong4"
+          ]
+        },
+        {
+          "text": "Die Fabrik übernimmt ein neues Verfahren aus Deutschland.",
+          "answer": "采用|cai3 yong4",
+          "wrong": [
+            "利用|li4 yong4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bilden",
+      "de": "bilden",
+      "lines": [
+        {
+          "words": [
+            "组成|zu3 cheng2"
+          ],
+          "text": "Aus Teilen bestehen: 由五个人组成",
+          "cue": "bestehen aus"
+        },
+        {
+          "words": [
+            "构成|gou4 cheng2"
+          ],
+          "text": "Ausmachen, etwas darstellen, sachlich und geschrieben",
+          "cue": "ausmachen"
+        },
+        {
+          "words": [
+            "形成|xing2 cheng2"
+          ],
+          "text": "Entstehen, sich langsam bilden: 形成习惯",
+          "cue": "entstehen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Mit der Zeit hat Lena die Gewohnheit entwickelt, früh aufzustehen.",
+          "answer": "形成|xing2 cheng2",
+          "wrong": [
+            "组成|zu3 cheng2"
+          ]
+        },
+        {
+          "text": "Die Mannschaft besteht aus elf Spielern.",
+          "answer": "组成|zu3 cheng2",
+          "wrong": [
+            "形成|xing2 cheng2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trainieren",
+      "de": "trainieren, üben",
+      "lines": [
+        {
+          "words": [
+            "锻炼|duan4 lian4"
+          ],
+          "text": "Sich körperlich fit halten: 锻炼身体",
+          "cue": "sich fit halten"
+        },
+        {
+          "words": [
+            "练习|lian4 xi2"
+          ],
+          "text": "Eine Fähigkeit üben: 练习写字",
+          "cue": "eine Fähigkeit üben"
+        },
+        {
+          "words": [
+            "训练|xun4 lian4"
+          ],
+          "text": "Planmäßiges Training, Sport und Ausbildung: 每天训练",
+          "cue": "planmäßiges Training"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Mannschaft trainiert vor dem Turnier jeden Tag drei Stunden mit dem Trainer.",
+          "answer": "训练|xun4 lian4",
+          "wrong": [
+            "锻炼|duan4 lian4"
+          ]
+        },
+        {
+          "text": "Opa geht jeden Morgen in den Park, um sich fit zu halten.",
+          "answer": "锻炼|duan4 lian4",
+          "wrong": [
+            "训练|xun4 lian4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heftig",
+      "de": "heftig",
+      "lines": [
+        {
+          "words": [
+            "强烈|qiang2 lie4"
+          ],
+          "text": "Stark, bei Gefühlen, Wünschen, Licht: 强烈的感觉",
+          "cue": "stark, Gefühl, Wunsch"
+        },
+        {
+          "words": [
+            "激烈|ji1 lie4"
+          ],
+          "text": "Heftig, bei Kampf, Streit, Wettbewerb: 比赛很激烈",
+          "cue": "heftig, Wettkampf"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Das Finale ist sehr umkämpft.",
+          "answer": "激烈|ji1 lie4",
+          "wrong": [
+            "强烈|qiang2 lie4"
+          ]
+        },
+        {
+          "text": "Lena hat den starken Wunsch, in China zu arbeiten.",
+          "answer": "强烈|qiang2 lie4",
+          "wrong": [
+            "激烈|ji1 lie4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nacheinander",
+      "de": "nacheinander",
+      "lines": [
+        {
+          "words": [
+            "陆续|lu4 xu4"
+          ],
+          "text": "Einer nach dem anderen, mit Abständen: 客人陆续来了",
+          "cue": "einer nach dem anderen"
+        },
+        {
+          "words": [
+            "连续|lian2 xu4"
+          ],
+          "text": "Ohne Pause hintereinander: 连续三天",
+          "cue": "ohne Pause"
+        },
+        {
+          "words": [
+            "先后|xian1 hou4"
+          ],
+          "text": "In zeitlicher Folge, oft bei mehreren Orten: 先后去了上海和西安",
+          "cue": "in zeitlicher Folge"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Es regnet schon fünf Tage ohne Pause.",
+          "answer": "连续|lian2 xu4",
+          "wrong": [
+            "陆续|lu4 xu4"
+          ]
+        },
+        {
+          "text": "Ab sieben Uhr kommen die Gäste nach und nach.",
+          "answer": "陆续|lu4 xu4",
+          "wrong": [
+            "连续|lian2 xu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alle-gesamt",
+      "de": "alle",
+      "lines": [
+        {
+          "words": [
+            "大家|da4 jia1"
+          ],
+          "text": "Alle Leute hier, im Gespräch: 大家好",
+          "cue": "alle Leute hier"
+        },
+        {
+          "words": [
+            "所有|suo3 you3"
+          ],
+          "text": "Alle von etwas, vor einem Nomen: 所有的人",
+          "cue": "alle von etwas"
+        },
+        {
+          "words": [
+            "全体|quan2 ti3"
+          ],
+          "text": "Die ganze Gruppe, förmlich: 全体员工",
+          "cue": "die ganze Gruppe, förmlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Auf der Einladung steht: An alle Mitarbeiterinnen und Mitarbeiter der Firma.",
+          "answer": "全体|quan2 ti3",
+          "wrong": [
+            "大家|da4 jia1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-sorte",
+      "de": "Art, Sorte",
+      "lines": [
+        {
+          "words": [
+            "种类|zhong3 lei4"
+          ],
+          "text": "Wie viele Arten es gibt: 种类很多",
+          "cue": "Arten, Vielfalt"
+        },
+        {
+          "words": [
+            "品种|pin3 zhong3"
+          ],
+          "text": "Sorte bei Pflanzen und Tieren, auch Waren: 新品种",
+          "cue": "Sorte, Rasse"
+        },
+        {
+          "words": [
+            "类型|lei4 xing2"
+          ],
+          "text": "Typ, nach Merkmalen eingeteilt: 不同类型的人",
+          "cue": "Typ"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Bauer pflanzt eine neue Reissorte, die mehr Ertrag bringt.",
+          "answer": "品种|pin3 zhong3",
+          "wrong": [
+            "类型|lei4 xing2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "besonders",
+      "de": "besonders",
+      "lines": [
+        {
+          "words": [
+            "尤其|you2 qi2"
+          ],
+          "text": "Vor allem, unter mehreren: 我喜欢水果，尤其是苹果",
+          "cue": "vor allem, unter mehreren"
+        },
+        {
+          "words": [
+            "格外|ge2 wai4"
+          ],
+          "text": "Mehr als sonst, geschrieben: 格外高兴",
+          "cue": "mehr als sonst"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena mag alle Jahreszeiten in Peking, vor allem den Herbst.",
+          "answer": "尤其|you2 qi2",
+          "wrong": [
+            "格外|ge2 wai4"
+          ]
+        },
+        {
+          "text": "Nach dem Regen ist die Luft heute klarer als sonst.",
+          "answer": "格外|ge2 wai4",
+          "wrong": [
+            "尤其|you2 qi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schaffen-erschaffen",
+      "de": "schaffen",
+      "lines": [
+        {
+          "words": [
+            "创造|chuang4 zao4"
+          ],
+          "text": "Etwas Neues schaffen, auch Bedingungen: 创造条件",
+          "cue": "Neues schaffen"
+        },
+        {
+          "words": [
+            "创作|chuang4 zuo4"
+          ],
+          "text": "Kunst schaffen: Musik, Bilder, Texte: 创作歌曲",
+          "cue": "Kunst schaffen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Musiker schreibt jedes Jahr zehn neue Lieder.",
+          "answer": "创作|chuang4 zuo4",
+          "wrong": [
+            "创造|chuang4 zao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "annehmen-empfangen",
+      "de": "annehmen, empfangen",
+      "lines": [
+        {
+          "words": [
+            "接受|jie1 shou4"
+          ],
+          "text": "Annehmen, akzeptieren: 接受意见",
+          "cue": "akzeptieren"
+        },
+        {
+          "words": [
+            "接收|jie1 shou1"
+          ],
+          "text": "Etwas Geschicktes empfangen, Signal, Post: 接收信息",
+          "cue": "empfangen, Signal, Post"
+        },
+        {
+          "words": [
+            "接待|jie1 dai4"
+          ],
+          "text": "Gäste empfangen und bewirten: 接待客人",
+          "cue": "Gäste empfangen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Bahnhof wartet ein Kollege, um die Gäste aus Hamburg zu empfangen.",
+          "answer": "接待|jie1 dai4",
+          "wrong": [
+            "接收|jie1 shou1"
+          ]
+        },
+        {
+          "text": "In den Bergen kann das Handy kein Signal empfangen.",
+          "answer": "接收|jie1 shou1",
+          "wrong": [
+            "接待|jie1 dai4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foerdern",
+      "de": "fördern",
+      "lines": [
+        {
+          "words": [
+            "促进|cu4 jin4"
+          ],
+          "text": "Eine Entwicklung voranbringen: 促进经济发展",
+          "cue": "voranbringen"
+        },
+        {
+          "words": [
+            "增进|zeng1 jin4"
+          ],
+          "text": "Freundschaft und Verständnis vertiefen: 增进友谊",
+          "cue": "vertiefen"
+        }
+      ]
+    },
+    {
+      "id": "veranlassen",
+      "de": "veranlassen",
+      "lines": [
+        {
+          "words": [
+            "使|shi3"
+          ],
+          "text": "Bewirken, geschrieben: 这使我很高兴",
+          "cue": "bewirken, geschrieben"
+        },
+        {
+          "words": [
+            "令|ling4"
+          ],
+          "text": "Gehoben vor Gefühlen: 令人吃惊",
+          "cue": "vor Gefühlen, gehoben"
+        },
+        {
+          "words": [
+            "促使|cu4 shi3"
+          ],
+          "text": "Jemanden zu einer Handlung bringen: 促使他做决定",
+          "cue": "zu einer Handlung bringen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Unfall bringt Haorans Vater dazu, mit dem Rauchen aufzuhören.",
+          "answer": "促使|cu4 shi3",
+          "wrong": [
+            "令|ling4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verlieren",
+      "de": "verlieren",
+      "lines": [
+        {
+          "words": [
+            "失去|shi1 qu4"
+          ],
+          "text": "Verlieren, oft für immer: 失去机会",
+          "cue": "verlieren, für immer"
+        },
+        {
+          "words": [
+            "丢失|diu1 shi1"
+          ],
+          "text": "Eine Sache geht verloren, geschrieben: 丢失的东西",
+          "cue": "Sache geht verloren"
+        },
+        {
+          "words": [
+            "损失|sun3 shi1"
+          ],
+          "text": "Verlust, vor allem an Geld: 损失很大",
+          "cue": "Verlust, Geld"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Bahnhof gibt es einen Schalter für verlorene Sachen.",
+          "answer": "丢失|diu1 shi1",
+          "wrong": [
+            "损失|sun3 shi1"
+          ]
+        },
+        {
+          "text": "Durch das Hochwasser hat der Laden 20.000 Yuan Verlust.",
+          "answer": "损失|sun3 shi1",
+          "wrong": [
+            "丢失|diu1 shi1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schnell-rasch",
+      "de": "schnell",
+      "lines": [
+        {
+          "words": [
+            "快速|kuai4 su4"
+          ],
+          "text": "Schnell, vor Verben und Nomen, sachlich: 快速发展",
+          "cue": "schnell, sachlich"
+        },
+        {
+          "words": [
+            "迅速|xun4 su4"
+          ],
+          "text": "Rasch, sofort, gehoben: 迅速作出决定",
+          "cue": "rasch, sofort"
+        },
+        {
+          "words": [
+            "赶快|gan3 kuai4"
+          ],
+          "text": "Beeil dich, mach schnell: 赶快走",
+          "cue": "beeil dich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran ruft: Beeil dich, der Bus fährt gleich!",
+          "answer": "赶快|gan3 kuai4",
+          "wrong": [
+            "快速|kuai4 su4",
+            "迅速|xun4 su4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methode-mittel",
+      "de": "Methode",
+      "lines": [
+        {
+          "words": [
+            "方法|fang1 fa3"
+          ],
+          "text": "Wie man es macht, im Alltag: 学习方法",
+          "cue": "wie man es macht"
+        },
+        {
+          "words": [
+            "方式|fang1 shi4"
+          ],
+          "text": "Art und Weise: 生活方式",
+          "cue": "Art und Weise"
+        },
+        {
+          "words": [
+            "手段|shou3 duan4"
+          ],
+          "text": "Mittel, um ein Ziel zu erreichen, oft negativ: 用各种手段",
+          "cue": "Mittel zum Zweck"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Betrüger nutzt jedes Mittel, um an das Geld der Alten zu kommen.",
+          "answer": "手段|shou3 duan4",
+          "wrong": [
+            "方式|fang1 shi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gruenden",
+      "de": "gründen",
+      "lines": [
+        {
+          "words": [
+            "建立|jian4 li4"
+          ],
+          "text": "Aufbauen: Beziehungen, Systeme: 建立关系",
+          "cue": "aufbauen"
+        },
+        {
+          "words": [
+            "成立|cheng2 li4"
+          ],
+          "text": "Gegründet werden: Firmen, Vereine, Staaten: 公司成立了",
+          "cue": "gegründet werden"
+        },
+        {
+          "words": [
+            "设立|she4 li4"
+          ],
+          "text": "Eine Stelle oder einen Preis einrichten: 设立奖学金",
+          "cue": "einrichten"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Universität richtet einen neuen Preis für gute Studierende ein.",
+          "answer": "设立|she4 li4",
+          "wrong": [
+            "成立|cheng2 li4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "besitzen",
+      "de": "besitzen",
+      "lines": [
+        {
+          "words": [
+            "拥有|yong1 you3"
+          ],
+          "text": "Besitzen: Dinge, Land, viel: 拥有一家公司",
+          "cue": "besitzen"
+        },
+        {
+          "words": [
+            "具有|ju4 you3"
+          ],
+          "text": "Haben: Eigenschaften, Bedeutung: 具有特色",
+          "cue": "Eigenschaft haben"
+        },
+        {
+          "words": [
+            "具备|ju4 bei4"
+          ],
+          "text": "Die nötigen Voraussetzungen haben: 具备条件",
+          "cue": "Voraussetzungen haben"
+        }
+      ]
+    },
+    {
+      "id": "gemeinsam",
+      "de": "gemeinsam",
+      "lines": [
+        {
+          "words": [
+            "共同|gong4 tong2"
+          ],
+          "text": "Gemeinsam, was alle teilen: 共同的爱好",
+          "cue": "was alle teilen"
+        },
+        {
+          "words": [
+            "联合|lian2 he2"
+          ],
+          "text": "Sich zusammentun, verbünden: 两家公司联合",
+          "cue": "sich zusammentun"
+        },
+        {
+          "words": [
+            "统一|tong3 yi1"
+          ],
+          "text": "Vereinheitlichen, einheitlich: 统一时间",
+          "cue": "einheitlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena und Xinyi haben ein gemeinsames Hobby: Kochen.",
+          "answer": "共同|gong4 tong2",
+          "wrong": [
+            "统一|tong3 yi1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ablehnen",
+      "de": "ablehnen",
+      "lines": [
+        {
+          "words": [
+            "反对|fan3 dui4"
+          ],
+          "text": "Dagegen sein: 我反对",
+          "cue": "dagegen sein"
+        },
+        {
+          "words": [
+            "拒绝|ju4 jue2"
+          ],
+          "text": "Eine Bitte oder ein Angebot ablehnen: 拒绝邀请",
+          "cue": "Bitte ablehnen"
+        },
+        {
+          "words": [
+            "否定|fou3 ding4"
+          ],
+          "text": "Verneinen, für falsch erklären: 否定他的看法",
+          "cue": "verneinen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Xinyi lehnt die Einladung zum Essen höflich ab.",
+          "answer": "拒绝|ju4 jue2",
+          "wrong": [
+            "否定|fou3 ding4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glueck",
+      "de": "Glück",
+      "lines": [
+        {
+          "words": [
+            "幸福|xing4 fu2"
+          ],
+          "text": "Glück im Leben, das lange dauert: 幸福的家",
+          "cue": "Lebensglück"
+        },
+        {
+          "words": [
+            "幸运|xing4 yun4"
+          ],
+          "text": "Glück gehabt, Zufall: 很幸运",
+          "cue": "Glück gehabt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Der Zug hatte Verspätung, und Lena hat ihn gerade noch erreicht. Glück gehabt!",
+          "answer": "幸运|xing4 yun4",
+          "wrong": [
+            "幸福|xing4 fu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vielleicht",
+      "de": "vielleicht",
+      "lines": [
+        {
+          "words": [
+            "也许|ye3 xu3"
+          ],
+          "text": "Vielleicht, im Alltag: 也许他忘了",
+          "cue": "im Alltag"
+        },
+        {
+          "words": [
+            "说不定|shuo1 bu5 ding4"
+          ],
+          "text": "Wer weiß, kann gut sein, mündlich: 说不定他会来",
+          "cue": "wer weiß, mündlich"
+        },
+        {
+          "words": [
+            "或许|huo4 xu3"
+          ],
+          "text": "Vielleicht, gehoben und geschrieben: 或许",
+          "cue": "gehoben"
+        }
+      ]
+    },
+    {
+      "id": "heimat",
+      "de": "Heimat",
+      "lines": [
+        {
+          "words": [
+            "家乡|jia1 xiang1"
+          ],
+          "text": "Der Ort, aus dem man kommt: 我的家乡",
+          "cue": "Herkunftsort"
+        },
+        {
+          "words": [
+            "老家|lao3 jia1"
+          ],
+          "text": "Wo die Familie herkommt, mündlich: 回老家过年",
+          "cue": "Familienort, mündlich"
+        },
+        {
+          "words": [
+            "故乡|gu4 xiang1"
+          ],
+          "text": "Heimat, gefühlvoll und geschrieben: 我的故乡",
+          "cue": "Heimat, gefühlvoll"
+        }
+      ]
+    },
+    {
+      "id": "erfahrung",
+      "de": "Erfahrung",
+      "lines": [
+        {
+          "words": [
+            "经验|jing1 yan4"
+          ],
+          "text": "Wissen aus Erfahrung: 有经验",
+          "cue": "Wissen aus Erfahrung"
+        },
+        {
+          "words": [
+            "经历|jing1 li4"
+          ],
+          "text": "Was man erlebt hat: 难忘的经历",
+          "cue": "Erlebtes"
+        },
+        {
+          "words": [
+            "体验|ti3 yan4"
+          ],
+          "text": "Selbst erleben, ausprobieren: 体验生活",
+          "cue": "selbst ausprobieren"
+        },
+        {
+          "words": [
+            "体会|ti3 hui4"
+          ],
+          "text": "Erkennen, was man daraus gelernt hat: 我的体会",
+          "cue": "was man daraus lernt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Firma sucht jemanden mit drei Jahren Erfahrung im Verkauf.",
+          "answer": "经验|jing1 yan4",
+          "wrong": [
+            "经历|jing1 li4",
+            "体验|ti3 yan4"
+          ]
+        },
+        {
+          "text": "In den Ferien probiert Lena das Leben auf dem Bauernhof selbst aus.",
+          "answer": "体验|ti3 yan4",
+          "wrong": [
+            "经验|jing1 yan4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -237,20 +4300,6 @@
     },
     {
       "words": [
-        "温暖|wen1 nuan3",
-        "暖和|nuan3 huo5"
-      ],
-      "why": "暖和 sagt man im Alltag von Wetter und Kleidung (今天很暖和); 温暖 klingt geschriebener und meint auch Gefühle (温暖的家)."
-    },
-    {
-      "words": [
-        "着凉|zhao2 liang2",
-        "感冒|gan3 mao4"
-      ],
-      "why": "感冒 ist die Erkältung selbst, auch als Nomen; 着凉 heißt „sich verkühlen“, oft als Warnung (别着凉)."
-    },
-    {
-      "words": [
         "迎|ying2",
         "收到|shou1 dao4"
       ],
@@ -309,13 +4358,6 @@
     },
     {
       "words": [
-        "及格|ji2 ge2",
-        "通过|tong1 guo4"
-      ],
-      "why": "及格 heißt „die Mindestnote schaffen“ (六十分及格); 通过 heißt „durchkommen“ allgemein, bei Prüfungen, Anträgen und Gesetzen."
-    },
-    {
-      "words": [
         "学术|xue2 shu4",
         "科学|ke1 xue2"
       ],
@@ -330,24 +4372,10 @@
     },
     {
       "words": [
-        "数据|shu4 ju4",
-        "资料|zi1 liao4"
-      ],
-      "why": "数据 sind Zahlen und Messwerte (调查数据); 资料 sind Unterlagen und Material aller Art, etwa Bücher und Texte, die man sammelt."
-    },
-    {
-      "words": [
         "角度|jiao3 du4",
         "角|jiao3"
       ],
       "why": "角 ist die Ecke oder ein Winkel, auch ein Zehntel Yuan; 角度 ist der Winkel, meist übertragen als Blickwinkel (从学生的角度)."
-    },
-    {
-      "words": [
-        "观点|guan1 dian3",
-        "看法|kan4 fa3"
-      ],
-      "why": "观点 ist ein durchdachter Standpunkt, oft in Texten und Diskussionen; 看法 ist die Meinung, die man im Gespräch äußert (你的看法呢？)."
     },
     {
       "words": [
@@ -365,13 +4393,6 @@
         "查找|cha2 zhao3"
       ],
       "why": "参考 heißt „zurate ziehen, sich stützen auf“ (参考资料); 查 heißt „nachschlagen, prüfen“ (查词典); 查找 heißt „heraussuchen, suchen“."
-    },
-    {
-      "words": [
-        "概括|gai4 kuo4",
-        "总结|zong3 jie2"
-      ],
-      "why": "概括 heißt „knapp zusammenfassen, auf den Punkt bringen“; 总结 heißt „Bilanz ziehen“, etwa am Ende eines Jahres oder Projekts, auch als Bericht."
     },
     {
       "words": [
@@ -399,24 +4420,10 @@
     },
     {
       "words": [
-        "精力|jing1 li4",
-        "力气|li4 qi5"
-      ],
-      "why": "精力 ist Energie und Konzentration für Arbeit und Lernen (集中精力); 力气 ist Körperkraft (没有力气)."
-    },
-    {
-      "words": [
         "输入|shu1 ru4",
         "输|shu1"
       ],
       "why": "输入 heißt „eingeben“ am Computer oder Handy (输入密码); 输 allein heißt meist „verlieren“ (输了比赛)."
-    },
-    {
-      "words": [
-        "复制|fu4 zhi4",
-        "复印|fu4 yin4"
-      ],
-      "why": "复制 heißt „kopieren“ am Computer, auch „nachbilden“; 复印 heißt „fotokopieren“ auf Papier."
     },
     {
       "words": [
@@ -472,21 +4479,6 @@
     },
     {
       "words": [
-        "老公|lao3 gong1",
-        "丈夫|zhang4 fu5",
-        "先生|xian1 sheng5"
-      ],
-      "why": "丈夫 ist das neutrale „Ehemann“; 先生 heißt „Herr“ und höflich auch „Ehemann“ (她先生); 老公 ist locker, so nennt man den eigenen Mann."
-    },
-    {
-      "words": [
-        "老婆|lao3 po5",
-        "妻子|qi1 zi5"
-      ],
-      "why": "妻子 ist das neutrale „Ehefrau“ (他的妻子); 老婆 ist locker, so nennt man die eigene Frau im Gespräch."
-    },
-    {
-      "words": [
         "夫妇|fu1 fu4",
         "夫妻|fu1 qi1"
       ],
@@ -511,24 +4503,10 @@
     },
     {
       "words": [
-        "尊敬|zun1 jing4",
-        "尊重|zun1 zhong4"
-      ],
-      "why": "尊敬 ist Achtung vor Älteren und Lehrern (尊敬老人); 尊重 heißt „respektieren“, auch Meinungen und Entscheidungen (尊重你的决定)."
-    },
-    {
-      "words": [
         "服装|fu2 zhuang1",
         "衣服|yi1 fu5"
       ],
       "why": "衣服 ist Kleidung im Alltag, auch ein einzelnes Stück (一件衣服); 服装 ist Kleidung als Ware oder Mode (服装店)."
-    },
-    {
-      "words": [
-        "年纪|nian2 ji4",
-        "年龄|nian2 ling2"
-      ],
-      "why": "年龄 ist das Alter als Angabe, auch im Formular; 年纪 sagt man von Menschen, vor allem von älteren (年纪大了)."
     },
     {
       "words": [
@@ -574,13 +4552,6 @@
     },
     {
       "words": [
-        "恭喜|gong1 xi3",
-        "祝贺|zhu4 he4"
-      ],
-      "why": "祝贺 heißt „gratulieren“, auch förmlich (祝贺你); 恭喜 ist der herzliche Glückwunsch im Gespräch, oft doppelt (恭喜恭喜)."
-    },
-    {
-      "words": [
         "亲切|qin1 qie4",
         "热情|re4 qing2",
         "友好|you3 hao3"
@@ -594,13 +4565,6 @@
         "够|gou4"
       ],
       "why": "递 heißt „mit der Hand reichen“ (把茶递给他); 交 heißt „abgeben, übergeben“ (交作业); 够 heißt „reichen“ im Sinn von „genügen“ (钱够了)."
-    },
-    {
-      "words": [
-        "交往|jiao1 wang3",
-        "联系|lian2 xi4"
-      ],
-      "why": "联系 heißt „Kontakt aufnehmen, sich melden“ (跟我联系); 交往 heißt „Umgang haben“, auch „miteinander gehen“ (他们交往一年了)."
     },
     {
       "words": [
@@ -671,13 +4635,6 @@
         "一代|yi2 dai4"
       ],
       "why": "一代 ist „eine Generation“ als Ganzes (这一代人); 代 zählt Generationen (三代人) und heißt auch „an Stelle von“ (代我问好)."
-    },
-    {
-      "words": [
-        "讲究|jiang3 jiu5",
-        "重视|zhong4 shi4"
-      ],
-      "why": "重视 heißt „ernst nehmen, wichtig finden“ (重视学习); 讲究 heißt „auf das Richtige achten“, oft bei Essen, Kleidung und Bräuchen (过年很讲究)."
     },
     {
       "words": [
@@ -830,24 +4787,10 @@
     },
     {
       "words": [
-        "大胆|da4 dan3",
-        "勇敢|yong3 gan3"
-      ],
-      "why": "勇敢 heißt „tapfer, mutig“ als Eigenschaft (勇敢的人); 大胆 heißt „kühn, wagemutig“, oft vor dem Verb (大胆去试) und von Ideen (大胆的想法)."
-    },
-    {
-      "words": [
         "资金|zi1 jin1",
         "办法|ban4 fa3"
       ],
       "why": "办法 ist ein Mittel im Sinn von „Weg, Lösung“ (没有办法); 资金 sind Geldmittel, das Kapital für eine Firma oder einen Laden."
-    },
-    {
-      "words": [
-        "挣|zheng4",
-        "赚|zhuan4"
-      ],
-      "why": "赚 betont den Gewinn, vor allem beim Handel (赚钱的生意); 挣 das Geld, das man mit Arbeit verdient (挣工资). Im Alltag sagt man oft beides."
     },
     {
       "words": [
@@ -876,31 +4819,10 @@
     },
     {
       "words": [
-        "待遇|dai4 yu4",
-        "工资|gong1 zi1"
-      ],
-      "why": "工资 ist der Lohn, den man jeden Monat bekommt; 待遇 sind alle Bedingungen einer Stelle: Lohn, Urlaub, Zuschläge (待遇不错)."
-    },
-    {
-      "words": [
-        "前途|qian2 tu2",
-        "将来|jiang1 lai2"
-      ],
-      "why": "将来 ist die Zukunft als Zeit („später, künftig“); 前途 sind die Aussichten eines Menschen oder einer Sache (有前途 „mit Zukunft“)."
-    },
-    {
-      "words": [
         "劝|quan4",
         "猜|cai1"
       ],
       "why": "猜 heißt „raten“ im Sinn von „erraten“ (你猜); 劝 heißt „raten“ im Sinn von „jemandem zureden“ (劝他别去)."
-    },
-    {
-      "words": [
-        "赞成|zan4 cheng2",
-        "同意|tong2 yi4"
-      ],
-      "why": "同意 heißt „einverstanden sein“, auch mit einer Bitte (我同意); 赞成 heißt „dafür sein“, eine Meinung oder einen Plan gutheißen (赞成你的看法)."
     },
     {
       "words": [
@@ -943,13 +4865,6 @@
         "店|dian4"
       ],
       "why": "店 und 商店 sind Läden; 生意 ist das Geschäft als Handel (做生意); 业务 sind die beruflichen Aufgaben und Geschäfte einer Firma (德国的业务)."
-    },
-    {
-      "words": [
-        "遗憾|yi2 han4",
-        "可惜|ke3 xi1"
-      ],
-      "why": "可惜 heißt „schade“ im Alltag (太可惜了); 遗憾 heißt „bedauern“, ernster und höflicher (很遗憾，我不能参加)."
     },
     {
       "words": [
@@ -1061,13 +4976,6 @@
     },
     {
       "words": [
-        "临时|lin2 shi2",
-        "暂时|zan4 shi2"
-      ],
-      "why": "暂时 heißt „vorläufig, für den Moment“ und steht vor dem Verb (暂时不去); 临时 heißt „vorübergehend, kurzfristig“, auch vor Nomen (临时的办法)."
-    },
-    {
-      "words": [
         "玻璃|bo1 li5",
         "杯子|bei1 zi5"
       ],
@@ -1137,20 +5045,6 @@
         "图片|tu2 pian4"
       ],
       "why": "画, 图 und 图片 sind Bilder zum Ansehen: Gemälde, Zeichnung, Foto. 形象 ist das Bild, das andere von einem Menschen oder Laden haben, das Image (店的形象)."
-    },
-    {
-      "words": [
-        "突出|tu1 chu1",
-        "优秀|you1 xiu4"
-      ],
-      "why": "优秀 heißt „hervorragend“ als Lob für Leistung (优秀的学生); 突出 heißt „herausragend, auffallend“ und auch „hervorheben“ (要突出这一点)."
-    },
-    {
-      "words": [
-        "优惠|you1 hui4",
-        "折扣|zhe2 kou4"
-      ],
-      "why": "折扣 ist ein Preisnachlass um einen Anteil (打八折); 优惠 ist jede Vergünstigung für Kunden, auch ein Geschenk oder ein Sonderpreis (学生有优惠)."
     },
     {
       "words": [
@@ -1225,15 +5119,6 @@
     },
     {
       "words": [
-        "买卖|mai3 mai5",
-        "生意|sheng1 yi5",
-        "交易|jiao1 yi4",
-        "业务|ye4 wu4"
-      ],
-      "why": "生意 und 买卖 sind das Geschäft, das man betreibt (做买卖); 交易 ist ein einzelner Handel zwischen zwei Seiten (网上交易); 业务 ist die berufliche Tätigkeit einer Firma."
-    },
-    {
-      "words": [
         "商业|shang1 ye4",
         "买卖|mai3 mai5",
         "交易|jiao1 yi4",
@@ -1294,28 +5179,12 @@
     },
     {
       "words": [
-        "节省|jie2 sheng3",
-        "节约|jie2 yue1",
-        "省|sheng3"
-      ],
-      "why": "省 ist das kurze „sparen“ im Alltag (省钱); 节约 heißt sparsam umgehen, oft mit Wasser und Strom; 节省 heißt etwas einsparen, oft Zeit oder Geld."
-    },
-    {
-      "words": [
         "欠|qian4",
         "缺|que1",
         "缺少|que1 shao3",
         "差|cha4"
       ],
       "why": "缺 und 缺少 heißen „fehlen, mangeln“ (缺人); 差 heißt „fehlen“ bei Zahlen (差五分钟). 欠 heißt „schulden“: Man muss es jemandem zurückgeben (欠钱)."
-    },
-    {
-      "words": [
-        "客户|ke4 hu4",
-        "顾客|gu4 ke4",
-        "用户|yong4 hu4"
-      ],
-      "why": "顾客 ist ein Kunde in einem Laden; 客户 ist ein fester Kunde, oft eine Firma, mit dem man Geschäfte macht; 用户 ist der Nutzer eines Dienstes oder einer App."
     },
     {
       "words": [
@@ -1357,13 +5226,6 @@
     },
     {
       "words": [
-        "聘请|pin4 qing3",
-        "招聘|zhao1 pin4"
-      ],
-      "why": "招聘 heißt Stellen ausschreiben und Bewerber suchen; 聘请 heißt jemanden einstellen oder für eine Aufgabe gewinnen (聘请一位老师)."
-    },
-    {
-      "words": [
         "分配|fen1 pei4",
         "发|fa1"
       ],
@@ -1386,13 +5248,6 @@
     },
     {
       "words": [
-        "状况|zhuang4 kuang4",
-        "情况|qing2 kuang4"
-      ],
-      "why": "情况 ist die Lage ganz allgemein; 状况 ist der Zustand von etwas Bestimmtem, etwa der Gesundheit (身体状况)."
-    },
-    {
-      "words": [
         "食用|shi2 yong4",
         "吃|chi1",
         "食物|shi2 wu4",
@@ -1409,13 +5264,6 @@
     },
     {
       "words": [
-        "足够|zu2 gou4",
-        "充足|chong1 zu2"
-      ],
-      "why": "足够 heißt „genug“, so viel wie nötig (足够的时间); 充足 heißt „reichlich vorhanden“, oft bei Licht und Vorräten (阳光充足)."
-    },
-    {
-      "words": [
         "念|nian4",
         "读|du2",
         "读书|du2 shu1",
@@ -1425,14 +5273,6 @@
         "想念|xiang3 nian4"
       ],
       "why": "读/读书 heißen „lesen“, 念 „laut lesen“ (念课文). 学/学习 heißen „lernen“; 念 so nur in 念书 „zur Schule gehen“. 想/想念 heißen „vermissen“; 念 allein so nur schriftlich."
-    },
-    {
-      "words": [
-        "注重|zhu4 zhong4",
-        "重视|zhong4 shi4",
-        "讲究|jiang3 jiu5"
-      ],
-      "why": "注重 heißt „Wert legen auf“ (注重服务); 重视 „ernst nehmen, für wichtig halten“ (重视这个问题); 讲究 „auf Feinheiten achten, anspruchsvoll sein“ (吃饭很讲究)."
     },
     {
       "words": [
@@ -1475,13 +5315,6 @@
     },
     {
       "words": [
-        "有益|you3 yi4",
-        "有用|you3 yong4"
-      ],
-      "why": "有用 heißt „nützlich, brauchbar“ (这本书很有用); 有益 heißt „förderlich, gut für“, meist für Gesundheit oder Entwicklung (对身体有益), eher schriftlich."
-    },
-    {
-      "words": [
         "语文|yu3 wen2",
         "中文|zhong1 wen2",
         "汉语|han4 yu3"
@@ -1502,13 +5335,6 @@
         "重|chong2"
       ],
       "why": "复习 heißt „wiederholen“ zum Lernen (复习生词); 重复 „noch einmal sagen oder tun“ (请重复一遍); 重 (chóng) allein heißt „noch einmal“ vor dem Verb (重写)."
-    },
-    {
-      "words": [
-        "主动|zhu3 dong4",
-        "积极|ji1 ji2"
-      ],
-      "why": "积极 heißt „aktiv, eifrig, positiv“ (积极参加); 主动 heißt „von sich aus, aus eigenem Antrieb“ (主动帮忙)."
     },
     {
       "words": [
@@ -1542,25 +5368,11 @@
     },
     {
       "words": [
-        "勤奋|qin2 fen4",
-        "努力|nu3 li4"
-      ],
-      "why": "努力 heißt „sich anstrengen“, auch als Verb (努力学习); 勤奋 heißt „fleißig“ als dauernde Eigenschaft (他很勤奋)."
-    },
-    {
-      "words": [
         "提问|ti2 wen4",
         "问题|wen4 ti2",
         "题|ti2"
       ],
       "why": "问题 ist eine Frage oder ein Problem, 题 eine Aufgabe (考试题); 提问 heißt „eine Frage stellen“, besonders im Unterricht (老师提问)."
-    },
-    {
-      "words": [
-        "成长|cheng2 zhang3",
-        "增长|zeng1 zhang3"
-      ],
-      "why": "增长 heißt „zunehmen, wachsen“ bei Zahlen und Mengen (收入增长); 成长 heißt „heranwachsen“ bei Menschen (孩子的成长)."
     },
     {
       "words": [
@@ -1848,22 +5660,6 @@
     },
     {
       "words": [
-        "疼|teng2",
-        "痛|tong4",
-        "疼痛|teng2 tong4"
-      ],
-      "why": "疼 ist das alltägliche „wehtun“ (头疼); 痛 heißt dasselbe, auch im übertragenen Sinn; 疼痛 ist „Schmerz“ als Nomen, eher in der Sprache der Ärzte (疼痛很厉害)."
-    },
-    {
-      "words": [
-        "药|yao4",
-        "药品|yao4 pin3",
-        "药物|yao4 wu4"
-      ],
-      "why": "药 ist das alltägliche Medikament (吃药); 药品 sind Arzneimittel als Ware, in Apotheke und auf Packungen; 药物 sind Arzneistoffe, eher in der Fachsprache (药物过敏)."
-    },
-    {
-      "words": [
         "药|yao4",
         "医学|yi1 xue2"
       ],
@@ -1899,14 +5695,6 @@
     },
     {
       "words": [
-        "心情|xin1 qing2",
-        "情绪|qing2 xu4",
-        "感情|gan3 qing2"
-      ],
-      "why": "心情 ist die Laune im Moment (心情很好); 情绪 ist die Stimmung, oft wie sie sich zeigt und wechselt (情绪不好); 感情 sind Gefühle zwischen Menschen."
-    },
-    {
-      "words": [
         "牙|ya2",
         "牙齿|ya2 chi3"
       ],
@@ -1918,13 +5706,6 @@
         "不要紧|bu2 yao4 jin3"
       ],
       "why": "没事 heißt „nichts passiert, alles gut“ und auch „nichts zu tun haben“; 不要紧 heißt „nicht schlimm, macht nichts“, oft beruhigend (伤不要紧)."
-    },
-    {
-      "words": [
-        "守|shou3",
-        "遵守|zun1 shou3"
-      ],
-      "why": "遵守 heißt „einhalten, befolgen“ bei Regeln und Gesetzen (遵守交通规则); 守 allein heißt meist „bewachen“ (守门), „einhalten“ nur in festen Wendungen (守时)."
     },
     {
       "words": [
@@ -2032,39 +5813,10 @@
     },
     {
       "words": [
-        "造成|zao4 cheng2",
-        "导致|dao3 zhi4",
-        "引起|yin3 qi3"
-      ],
-      "why": "造成 betont das Ergebnis, oft einen Schaden (造成损害); 导致 führt zu einer Folge (导致事故); 引起 löst etwas aus, auch Aufmerksamkeit oder Gefühle (引起注意)."
-    },
-    {
-      "words": [
-        "理由|li3 you2",
-        "原因|yuan2 yin1"
-      ],
-      "why": "原因 ist die Ursache, warum etwas geschah (事故的原因); 理由 ist die Begründung, die jemand für sein Handeln nennt (他不来的理由)."
-    },
-    {
-      "words": [
         "凭|ping2",
         "由于|you2 yu2"
       ],
       "why": "由于 nennt eine Ursache (由于下雨); 凭 nennt, worauf man sich stützt oder was als Nachweis dient (凭证据, 凭票进入)."
-    },
-    {
-      "words": [
-        "执行|zhi2 xing2",
-        "进行|jin4 xing2"
-      ],
-      "why": "进行 heißt „durchführen“ allgemein bei Tätigkeiten (进行检查); 执行 heißt, einen Plan, eine Regel oder einen Beschluss umsetzen (执行计划)."
-    },
-    {
-      "words": [
-        "义务|yi4 wu4",
-        "责任|ze2 ren4"
-      ],
-      "why": "责任 ist die Verantwortung, für etwas einzustehen (承担责任); 义务 ist eine Pflicht, die Gesetz oder Moral vorschreiben, auch „ehrenamtlich“ (义务劳动)."
     },
     {
       "words": [
@@ -2137,14 +5889,6 @@
         "模式|mo2 shi4"
       ],
       "why": "样式 ist die Ausführung eines Produkts in Farbe und Form (新的样式); 外形 nur seine äußere Form. 模式 ist ein Muster im Sinn von Verfahren oder Modus (工作模式)."
-    },
-    {
-      "words": [
-        "实用|shi2 yong4",
-        "有用|you3 yong4",
-        "有益|you3 yi4"
-      ],
-      "why": "有用 heißt „nützlich“ ganz allgemein (这本书很有用). 实用 heißt „praktisch“, gut für den Alltag gemacht (实用的车). 有益 heißt „förderlich“, gut für etwas (对身体有益)."
     },
     {
       "words": [
@@ -2238,13 +5982,6 @@
     },
     {
       "words": [
-        "测试|ce4 shi4",
-        "考试|kao3 shi4"
-      ],
-      "why": "考试 ist eine Prüfung in Schule oder Uni (明天考试); 测试 ist ein Test von Geräten oder Fähigkeiten nach festem Ablauf (测试新车)."
-    },
-    {
-      "words": [
         "测|ce4",
         "量|liang2"
       ],
@@ -2265,13 +6002,6 @@
         "交流|jiao1 liu2"
       ],
       "why": "换 heißt „wechseln, tauschen“ im Alltag (换衣服); 更换 ist das sachliche „austauschen“ von Teilen (更换电池). 交流 heißt „sich austauschen“ mit Menschen."
-    },
-    {
-      "words": [
-        "功能|gong1 neng2",
-        "作用|zuo4 yong4"
-      ],
-      "why": "功能 ist die Funktion eines Geräts, was es kann (手机的功能); 作用 ist die Wirkung, die etwas hat (药的作用), und die Rolle, die jemand spielt."
     },
     {
       "words": [
@@ -2296,20 +6026,6 @@
         "感动|gan3 dong4"
       ],
       "why": "动 heißt „sich bewegen“ (别动); 移动 heißt „an einen anderen Ort bewegen, verschieben“ und „mobil“ (移动网络). 感动 heißt „bewegen“ im Herzen, rühren."
-    },
-    {
-      "words": [
-        "报告|bao4 gao4",
-        "反映|fan3 ying4"
-      ],
-      "why": "报告 ist ein Bericht oder Vortrag, den man ausarbeitet und vorlegt (写报告). 反映 heißt „melden“, ein Problem an eine Stelle weitergeben (向老师反映), und „widerspiegeln“."
-    },
-    {
-      "words": [
-        "观念|guan1 nian4",
-        "思维|si1 wei2"
-      ],
-      "why": "观念 ist eine Vorstellung oder Haltung, die man hat (改变观念). 思维 ist das Denken selbst, die Art, wie man denkt und Schlüsse zieht (思维方式)."
     },
     {
       "words": [
@@ -2346,26 +6062,11 @@
     },
     {
       "words": [
-        "发表|fa1 biao3",
-        "发布|fa1 bu4"
-      ],
-      "why": "发表 heißt „veröffentlichen“ bei Texten und Meinungen (发表文章). 发布 heißt „bekanntgeben“ bei Nachrichten, Regeln und neuen Produkten (发布新产品)."
-    },
-    {
-      "words": [
         "大会|da4 hui4",
         "会议|hui4 yi4",
         "会|hui4"
       ],
       "why": "会 und 会议 sind jede Sitzung (开会). 大会 ist eine große Versammlung oder Tagung mit vielen Teilnehmern, oft über mehrere Tage (研究大会)."
-    },
-    {
-      "words": [
-        "出席|chu1 xi2",
-        "参与|can1 yu4",
-        "参加|can1 jia1"
-      ],
-      "why": "参加 heißt „teilnehmen“ ganz allgemein (参加比赛). 出席 ist förmlich „anwesend sein“ bei Sitzungen und Feiern (出席大会). 参与 heißt „sich beteiligen, mitwirken“ (参与调查)."
     },
     {
       "words": [
@@ -2382,14 +6083,6 @@
         "先|xian1"
       ],
       "why": "先 heißt „zuerst“ (先吃饭). 以前 und 之前 heißen „vorher, früher“, oft hinter einer Zeit (三年以前). 此前 ist schriftlich „bis dahin“ und steht allein (此前没有人讲过)."
-    },
-    {
-      "words": [
-        "演讲|yan3 jiang3",
-        "讲话|jiang3 hua4",
-        "发言|fa1 yan2"
-      ],
-      "why": "演讲 ist ein vorbereiteter Vortrag vor Publikum (做演讲). 讲话 ist eine Rede, oft von jemand Wichtigem (王教授的讲话). 发言 ist ein Redebeitrag, wenn man an der Reihe ist."
     },
     {
       "words": [
@@ -2581,13 +6274,6 @@
     },
     {
       "words": [
-        "特征|te4 zheng1",
-        "特点|te4 dian3"
-      ],
-      "why": "特点 ist eine Besonderheit, das, was eine Sache oder einen Menschen ausmacht (他的特点). 特征 ist ein Merkmal, an dem man etwas erkennt, eher sachlich."
-    },
-    {
-      "words": [
         "程度|cheng2 du4",
         "水平|shui3 ping2"
       ],
@@ -2614,28 +6300,6 @@
         "登记|deng1 ji4"
       ],
       "why": "注册 legt ein neues Konto an (注册账号). 登录 meldet sich mit Konto und Passwort an (登录平台). 登记 trägt Namen und Angaben in eine Liste ein, etwa im Hotel."
-    },
-    {
-      "words": [
-        "近日|jin4 ri4",
-        "最近|zui4 jin4"
-      ],
-      "why": "最近 heißt „in letzter Zeit“ und ist mündlich (最近很忙). 近日 heißt „in den letzten Tagen“ und steht vor allem in Nachrichten und Mitteilungen."
-    },
-    {
-      "words": [
-        "据说|ju4 shuo1",
-        "听说|ting1 shuo1"
-      ],
-      "why": "听说 heißt „ich habe gehört“, mündlich, auch mit dem, der es gehört hat (我听说). 据说 heißt „es heißt, angeblich“, ohne Person, eher schriftlich."
-    },
-    {
-      "words": [
-        "报道|bao4 dao4",
-        "报告|bao4 gao4",
-        "反映|fan3 ying4"
-      ],
-      "why": "报道 ist ein Bericht der Medien über ein Ereignis (报纸报道了这件事). 报告 arbeitet man aus und legt ihn vor (写报告). 反映 meldet ein Problem an eine Stelle."
     },
     {
       "words": [
@@ -2720,13 +6384,6 @@
         "推广|tui1 guang3"
       ],
       "why": "传播 heißt, dass sich Nachrichten oder Wissen verbreiten (传播得很快). 普及 macht etwas allgemein üblich, sodass es fast alle haben. 推广 fördert etwas aktiv, damit es mehr nutzen."
-    },
-    {
-      "words": [
-        "称赞|cheng1 zan4",
-        "表扬|biao3 yang2"
-      ],
-      "why": "表扬 lobt jemanden für eine Leistung, oft der Lehrer oder Chef (老师表扬了他). 称赞 lobt etwas oder jemanden, das man gut findet, auch unter Freunden und Fremden."
     },
     {
       "words": [
@@ -2844,28 +6501,12 @@
     },
     {
       "words": [
-        "确认|que4 ren4",
-        "确定|que4 ding4",
-        "肯定|ken3 ding4"
-      ],
-      "why": "肯定 heißt „bestimmt, sicher“ als Vermutung (他肯定来). 确定 heißt „festlegen, feststehen“ (日期确定了). 确认 heißt „bestätigen“, etwa per Mail (请确认)."
-    },
-    {
-      "words": [
         "制定|zhi4 ding4",
         "确定|que4 ding4",
         "规定|gui1 ding4",
         "定|ding4"
       ],
       "why": "定 heißt „festlegen“ ganz allgemein (定时间). 确定 legt fest, was noch offen war. 规定 ist eine Vorschrift. 制定 arbeitet Pläne und Regeln aus (制定计划)."
-    },
-    {
-      "words": [
-        "公布|gong1 bu4",
-        "发布|fa1 bu4",
-        "发表|fa1 biao3"
-      ],
-      "why": "公布 macht etwas für alle bekannt, etwa Noten oder Ergebnisse (公布成绩). 发布 gibt Nachrichten oder neue Produkte bekannt. 发表 veröffentlicht Texte und Meinungen."
     },
     {
       "words": [
@@ -2911,14 +6552,6 @@
     },
     {
       "words": [
-        "渐渐|jian4 jian4",
-        "逐步|zhu2 bu4",
-        "逐渐|zhu2 jian4"
-      ],
-      "why": "渐渐 und 逐渐 heißen „allmählich“, wie von selbst (天渐渐热了); 渐渐 ist mündlicher. 逐步 heißt „Schritt für Schritt“, geplant und mit Absicht (逐步把店做大)."
-    },
-    {
-      "words": [
         "达成|da2 cheng2",
         "达到|da2 dao4",
         "取得|qu3 de2",
@@ -2949,13 +6582,6 @@
         "估计|gu1 ji4"
       ],
       "why": "猜 und 估计 heißen „schätzen“ im Sinn von raten und vermuten. 珍惜 heißt „schätzen“ im Sinn von wertschätzen: Etwas Kostbares nicht vergeuden (珍惜时间)."
-    },
-    {
-      "words": [
-        "记忆|ji4 yi4",
-        "回忆|hui2 yi4"
-      ],
-      "why": "回忆 heißt „sich erinnern“ und ist die Erinnerung, an die man zurückdenkt. 记忆 ist das Gedächtnis und eine Erinnerung, die man im Kopf trägt (最深的记忆)."
     },
     {
       "words": [
@@ -3165,13 +6791,6 @@
     },
     {
       "words": [
-        "差别|cha1 bie2",
-        "区别|qu1 bie2"
-      ],
-      "why": "区别 ist der Unterschied und heißt auch „unterscheiden“ (区别A和B). 差别 ist nur der Unterschied, oft im Abstand oder in der Menge (差别很大)."
-    },
-    {
-      "words": [
         "相似|xiang1 si4",
         "类似|lei4 si4"
       ],
@@ -3193,14 +6812,6 @@
         "贵|gui4"
       ],
       "why": "宝 und 宝贝 sind der Schatz selbst (这里的宝); 宝贝 heißt auch „Liebling“. 宝贵 ist das Adjektiv „kostbar“ (宝贵的时间). 贵 heißt „teuer“, im Preis."
-    },
-    {
-      "words": [
-        "力量|li4 liang4",
-        "力气|li4 qi5",
-        "精力|jing1 li4"
-      ],
-      "why": "力气 ist die Kraft des Körpers (没有力气). 精力 ist die Energie, die man für Arbeit hat. 力量 ist Kraft auch im übertragenen Sinn (人民的力量, 皇帝的力量)."
     },
     {
       "words": [
@@ -3329,13 +6940,6 @@
     },
     {
       "words": [
-        "保留|bao3 liu2",
-        "留|liu2"
-      ],
-      "why": "留 heißt „bleiben, behalten, hinterlassen“ (留下来, 留有名字). 保留 bewahrt etwas Altes, damit es bleibt (保留老城墙), und heißt auch „vorbehalten“."
-    },
-    {
-      "words": [
         "原有|yuan2 you3",
         "原|yuan2",
         "本来|ben3 lai2",
@@ -3386,14 +6990,6 @@
         "棒|bang4"
       ],
       "why": "伟大 ist feierlich für große Werke und Menschen (伟大的作品). 了不起 drückt Bewunderung aus, 厉害 und 棒 sind umgangssprachlich. 精彩 ist „spannend“, 重要 „wichtig“."
-    },
-    {
-      "words": [
-        "游览|you2 lan3",
-        "参观|can1 guan1",
-        "游玩|you2 wan2"
-      ],
-      "why": "参观 besichtigt Museen, Firmen, Schulen. 游览 besucht Sehenswürdigkeiten und Landschaften (游览长城). 游玩 heißt „sich vergnügen, Ausflüge machen“."
     },
     {
       "words": [
@@ -3710,27 +7306,11 @@
     },
     {
       "words": [
-        "防止|fang2 zhi3",
-        "预防|yu4 fang2",
-        "阻止|zu3 zhi3"
-      ],
-      "why": "预防 beugt vor, bevor etwas entsteht (预防感冒). 防止 verhindert, dass etwas passiert (防止忘记). 阻止 hält jemanden oder etwas auf, das schon im Gang ist."
-    },
-    {
-      "words": [
         "彻底|che4 di3",
         "深入|shen1 ru4",
         "完全|wan2 quan2"
       ],
       "why": "完全 heißt „völlig, ganz“ (完全对). 彻底 heißt „gründlich, von Grund auf“ (彻底打扫). 深入 heißt „tiefgehend“ (深入了解)."
-    },
-    {
-      "words": [
-        "近期|jin4 qi1",
-        "近日|jin4 ri4",
-        "最近|zui4 jin4"
-      ],
-      "why": "最近 heißt „in letzter Zeit, neulich“. 近日 heißt „in diesen Tagen“, schriftlich (近日发现). 近期 ist ein Zeitraum, oft die nächste Zeit (近期不会再来)."
     },
     {
       "words": [
@@ -3790,14 +7370,6 @@
     },
     {
       "words": [
-        "严肃|yan2 su4",
-        "严格|yan2 ge2",
-        "严重|yan2 zhong4"
-      ],
-      "why": "严格 heißt „streng“ bei Regeln (要求严格). 严肃 heißt „ernst, streng“ bei Haltung und Miene (很严肃地说). 严重 heißt „schwer, ernst“ bei Problemen und Krankheiten."
-    },
-    {
-      "words": [
         "行为|xing2 wei2",
         "表现|biao3 xian4",
         "动作|dong4 zuo4"
@@ -3832,13 +7404,6 @@
         "了|liao3"
       ],
       "why": "了 (liǎo) heißt „bewältigen“ nur nach 得 oder 不 (受不了). 应对 heißt „reagieren auf, bewältigen“ als eigenes Verb (很客气地应对)."
-    },
-    {
-      "words": [
-        "必需|bi4 xu1",
-        "必要|bi4 yao4"
-      ],
-      "why": "必要 heißt „notwendig“ als Eigenschaft (没有必要). 必需 heißt „unbedingt gebraucht“, bei Dingen (必需的东西)."
     },
     {
       "words": [
@@ -3993,14 +7558,6 @@
         "形象|xing2 xiang4"
       ],
       "why": "图画 ist ein gemaltes Bild, besonders im Buch. 画 ist ein Gemälde oder „malen“. 图 ist ein Bild oder Plan (地图), 图片 ein Bild, Foto. 画面 ist das Bild auf dem Schirm."
-    },
-    {
-      "words": [
-        "出色|chu1 se4",
-        "优秀|you1 xiu4",
-        "突出|tu1 chu1"
-      ],
-      "why": "出色 heißt „hervorragend“ bei einer Leistung (画得很出色). 优秀 ist sehr gut, auch bei Menschen (优秀的学生). 突出 heißt „herausragend, auffallend“."
     },
     {
       "words": [
@@ -4312,13 +7869,6 @@
     },
     {
       "words": [
-        "特色|te4 se4",
-        "特点|te4 dian3"
-      ],
-      "why": "特点 ist ein Merkmal, gut oder schlecht (他的特点). 特色 ist eine typische Eigenart, die etwas auszeichnet (胡同是北京的特色, 特色菜)."
-    },
-    {
-      "words": [
         "变动|bian4 dong4",
         "变化|bian4 hua4",
         "改变|gai3 bian4",
@@ -4460,13 +8010,6 @@
         "厉害|li4 hai5"
       ],
       "why": "激烈 ist heftig bei Kampf, Wettkampf und Streit (比赛很激烈). 强烈 ist heftig bei Gefühl, Wunsch und Licht (强烈的阳光). 厉害 heißt „heftig, schlimm“ und „toll“ (疼得厉害)."
-    },
-    {
-      "words": [
-        "连续|lian2 xu4",
-        "陆续|lu4 xu4"
-      ],
-      "why": "连续 heißt „nacheinander, am Stück“ ohne Lücke (连续十天). 陆续 heißt „nach und nach“, einer nach dem anderen mit Abstand (客人陆续来了)."
     },
     {
       "words": [
@@ -5151,14 +8694,6 @@
         "寄|ji4"
       ],
       "why": "派 schickt jemanden mit einem Auftrag (公司派他去上海). 送 bringt oder schickt Dinge hin. 发 schickt Nachrichten (发短信). 寄 schickt mit der Post (寄信)."
-    },
-    {
-      "words": [
-        "未来|wei4 lai2",
-        "将来|jiang1 lai2",
-        "前途|qian2 tu2"
-      ],
-      "why": "将来 heißt „Zukunft, künftig“ im Alltag (将来我想当老师). 未来 ist die Zukunft, oft schriftlich und vor Nomen (未来的生活). 前途 sind die Aussichten eines Menschen (很有前途)."
     },
     {
       "words": [
@@ -5998,13 +9533,6 @@
     },
     {
       "words": [
-        "状态|zhuang4 tai4",
-        "状况|zhuang4 kuang4"
-      ],
-      "why": "状态 ist die Verfassung von Mensch oder Gerät im Moment (状态不好). 状况 ist die Lage, der Stand einer Sache (身体状况, 经济状况)."
-    },
-    {
-      "words": [
         "必|bi4",
         "必须|bi4 xu1",
         "要|yao4",
@@ -6139,14 +9667,6 @@
         "可|ke3"
       ],
       "why": "本领 ist erlerntes Können, eine Fertigkeit (学本领). 能力 ist Fähigkeit allgemein. 会, 能, 能够, 可以 und 可 stehen als „können“ vor einem Verb."
-    },
-    {
-      "words": [
-        "否定|fou3 ding4",
-        "反对|fan3 dui4",
-        "拒绝|ju4 jue2"
-      ],
-      "why": "否定 heißt „verneinen, schlechtreden“: etwas für falsch erklären (否定自己). 反对 heißt „dagegen sein“, 拒绝 „ablehnen“ bei Bitten und Angeboten."
     },
     {
       "words": [
@@ -6932,6 +10452,7 @@
     "他马上迎了上去。": "Er geht sofort auf sie zu.",
     "我送你一本书。": "Ich schenke dir ein Buch.",
     "买两个，赠送一个。": "Kauf zwei, eins gibt es gratis dazu.",
-    "赠亲爱的欣怡。": "Für die liebe Xinyi."
+    "赠亲爱的欣怡。": "Für die liebe Xinyi.",
+    "今天很暖和。": "Heute ist es angenehm warm."
   }
 }
