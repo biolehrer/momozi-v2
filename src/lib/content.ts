@@ -1315,6 +1315,8 @@ export interface PathUnitSteps {
   number: number
   icon?: string
   goal?: string
+  /** Teil der Stufe (Unit.teil) */
+  teil?: 1 | 2
   steps: PathStep[]
 }
 
@@ -1332,10 +1334,25 @@ export function unitStepsOf(steps: readonly PathStep[]): PathUnitSteps[] {
         number: s.unitNumber,
         ...(s.unitIcon ? { icon: s.unitIcon } : {}),
         ...(s.unitGoal ? { goal: s.unitGoal } : {}),
+        ...(s.teil ? { teil: s.teil } : {}),
         steps: [s],
       })
   }
   return units
+}
+
+/**
+ * Einheiten einer Stufe nach ihren Teilen (ab HSK 5, Unit.teil), in Pfad-Reihenfolge: je Teil seine Einheiten. Eine Stufe
+ * ohne Teile ergibt eine Gruppe ohne `teil`.
+ */
+export function byTeil<T extends { teil?: 1 | 2 }>(units: readonly T[]): { teil?: 1 | 2; units: T[] }[] {
+  const groups: { teil?: 1 | 2; units: T[] }[] = []
+  for (const u of units) {
+    const last = groups[groups.length - 1]
+    if (last && last.teil === u.teil) last.units.push(u)
+    else groups.push({ ...(u.teil ? { teil: u.teil } : {}), units: [u] })
+  }
+  return groups
 }
 
 /** Die Einheiten des Pfads in Pfad-Reihenfolge, je mit ihren Lektionen */

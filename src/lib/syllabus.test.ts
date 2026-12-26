@@ -43,12 +43,30 @@ const grammar = new Map([
 describe('Lehrplan', () => {
   const [hsk1, hsk2] = syllabus(path, [1, 2], words, grammar)
 
+  it('Stufe mit Teilen: Einheiten, Lektionen und neue Wörter je Teil', () => {
+    const parted: LessonFile[] = [
+      {
+        level: 5,
+        units: [
+          { id: 'p1', title: 'Eins', teil: 1, lessons: [lesson('m1', { words: ['你|ni3'] }), lesson('m2', { words: ['好|hao3'] })] },
+          { id: 'p2', title: 'Zwei', teil: 2, lessons: [lesson('m3', { words: ['是|shi4'] })] },
+        ],
+      },
+    ]
+    const [lv] = syllabus(buildPath(parted), [5], new Map([['你|ni3', {}], ['好|hao3', {}], ['是|shi4', {}]]), new Map())
+    expect(lv.units.map((u) => u.teil)).toEqual([1, 2])
+    expect(lv.parts).toEqual([
+      { teil: 1, from: 1, to: 1, lessons: 2, words: 2 },
+      { teil: 2, from: 2, to: 2, lessons: 1, words: 1 },
+    ])
+  })
+
   it('Einheiten mit ihren Lektionen in Pfad-Reihenfolge, Stufen ohne Lektionen bleiben leer', () => {
     expect(hsk1.units.map((u) => [u.number, u.title, u.lessons.map((l) => l.lesson.id)])).toEqual([
       [1, 'Begrüßen', ['l1', 'l2']],
       [2, 'Zahlen', ['l3', 'l4']],
     ])
-    expect(hsk2).toEqual({ level: 2, units: [], lessons: 0, words: 0, grammar: 0, culture: 0, contrast: 0 })
+    expect(hsk2).toEqual({ level: 2, units: [], lessons: 0, words: 0, grammar: 0, culture: 0, contrast: 0, parts: [] })
   })
 
   it('neue Wörter mit Zusatzwörtern, Grammatik und Kultur getrennt gezählt, Teile ab zwei', () => {
