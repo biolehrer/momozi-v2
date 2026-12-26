@@ -11,8 +11,14 @@
   // weitere Zeilen öffnet „Mehr zum Gebrauch“ in einem kleinen Fenster. So bleibt die Karte bei jedem Wort kurz und man
   // sieht, wohin man schauen soll. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
   // ein Einschub „Unterschied“ (UsageCompare.svelte).
+  // Jedes Wort bringt dazu einen kurzen Beispielsatz zur obersten Bedeutung mit (content/hskN/word-examples.json,
+  // lib/word-examples.ts): im selben Kasten, der dann „Beispiel“ heißt, oder unter der Gebrauchszeile, wenn diese keinen
+  // eigenen Satz hat. Sätze zu weiteren Bedeutungen (爱 „gern tun“) stehen mit ihrer Bedeutung beim Aufklappen von
+  // „Weitere Bedeutungen“, vor den übrigen Bedeutungen aus der Liste; eine Bedeutung der Liste, zu der ein Satz dasteht,
+  // fällt dort weg (listedMeanings).
   // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
   // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
+  import { unfold } from '../../lib/disclose'
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import Popup from '../Popup.svelte'
@@ -24,6 +30,7 @@
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { app } from '../../lib/state.svelte'
   import { usageParts, usageView } from '../../lib/word-usage'
+  import { cardExamples, listedMeanings, type WordExample } from '../../lib/word-examples'
   import { readingHint } from '../../lib/pinyin/new-reading'
   import { newReadingsOf } from '../../lib/pinyin/pinyin-mode.svelte'
   import type { PinyinShow } from '../../lib/pinyin/pinyin-mode'
@@ -34,10 +41,12 @@
   const data = course.data!
   const w = $derived(data.words.get(key)!)
   const level = $derived(data.wordLevel.get(key))
-  const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
+  const view = $derived(usageView(key, data.usage, data.wordOrder))
+  const ex = $derived(cardExamples(key, data.examples))
+  /** weitere Bedeutungen der Liste, ohne die, zu denen ein Satz dasteht */
+  const also = $derived(listedMeanings(w.x, ex.more).join(' · '))
   let alsoOpen = $state(false)
   let usageOpen = $state(false)
-  const view = $derived(usageView(key, data.usage, data.wordOrder))
   const readings = $derived(newReadingsOf(key).map(readingHint))
   const reader = $derived(zhReaderFor(level ?? lessonLevel ?? 1))
   // Pinyin über chinesischen Stellen wie auf den Grammatikkarten: bis HSK 2 außer bei „Aus“ überall, ab HSK 3 nach der
@@ -77,23 +86,32 @@
   <div class="ex-stage">
   <div class="prompt intro-more">
     <p class="de-big">{w.m}</p>
-    <!-- weitere Bedeutungen klappen hier auf; der Gebrauch steht abgesetzt im Kasten darunter -->
-    {#if also}
+    <!-- weitere Bedeutungen klappen hier auf, mit Beispielsätzen; der Gebrauch steht abgesetzt im Kasten darunter -->
+    {#if also || ex.more.length}
       <div class="more-row">
         <button class="chip" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
           Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
         </button>
       </div>
-      {#if alsoOpen}<p class="also-line">{also}</p>{/if}
+      {#if alsoOpen}
+        <div class="more-open" transition:unfold>
+          {#each ex.more as e, i (i)}<div class="sense">
+              <p class="sense-head">{e.sense}</p>
+              {@render example(e)}
+            </div>{/each}
+          {#if also}<p class="also-line">{also}</p>{/if}
+        </div>
+      {/if}
     {/if}
-    {#if view.own.length}
+    {#if view.own.length || ex.top}
       <section class="usage-box">
-        <p class="usage-head">Gebrauch</p>
+        <p class="usage-head">{view.own.length ? 'Gebrauch' : 'Beispiel'}</p>
         {#each view.own.slice(0, 1) as text, i (i)}<p class="usage">
             {#each usageParts(text, data.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
                   ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
                 >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
           </p>{/each}
+        {#if ex.top}{@render example(ex.top)}{/if}
         {#if view.own.length > 1}<button class="chip more" onclick={() => (usageOpen = true)}>Mehr zum Gebrauch ›</button>{/if}
       </section>
     {/if}
@@ -101,6 +119,11 @@
   </div>
   </div>
 </div>
+
+<!-- Beispielsatz: Satz in eigener Zeile mit Pinyin, die Übersetzung leise darunter, wie die Sätze der Gebrauchszeilen -->
+{#snippet example(e: WordExample)}<p class="usage">
+    <span class="usage-ex"><RichText text={e.zh} {reader} {pinyin} /><span class="usage-de">{e.de}</span></span>
+  </p>{/snippet}
 
 {#if usageOpen}
   <Popup title={w.s} sheet onclose={() => (usageOpen = false)}>
@@ -155,6 +178,38 @@
   }
   .also-line {
     margin-top: -6px !important;
+  }
+  /* Hülle zum Aufklappen (lib/disclose.ts, unfold): steht wie ihre Kinder direkt in der Spalte, der Abstand des ersten
+     sitzt an ihr */
+  .more-open {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    align-items: inherit;
+    gap: 12px;
+    margin-top: -4px;
+  }
+  .more-open:has(> .also-line:first-child) {
+    margin-top: -6px;
+  }
+  .more-open > :first-child {
+    margin-top: 0 !important;
+  }
+  /* Beispielsatz zu einer weiteren Bedeutung: die Bedeutung klein darüber, der Satz wie im Kasten */
+  .sense {
+    width: 100%;
+    max-width: 30em;
+    margin-top: -4px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .sense-head {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent);
   }
   .buttons {
     display: flex;

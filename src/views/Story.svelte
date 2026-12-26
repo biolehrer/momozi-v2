@@ -43,6 +43,7 @@
   // ausgesprochen (ohne Ton nach einem Moment), geht das Gespräch von selbst weiter, ohne „Weiter“ (carryOn). Eine, die
   // nicht passt, erklärt das Fenster von unten (Übersetzung und warum), dann wählt man noch einmal. Jede Zeile mit Wahl
   // zählt wie eine Aufgabe (erster Versuch). „Alles zeigen“ gibt es dann nicht.
+  import { unfold } from '../lib/disclose'
   import { onDestroy, onMount, tick } from 'svelte'
   import { SNAPPY, enter, leave as leaveMove } from '../lib/motion'
   import Icon from '../components/Icon.svelte'
@@ -1373,7 +1374,7 @@
               <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
             </button>
             {#if h === 'übersetzung'}
-              <div class="de">
+              <div class="de" transition:unfold>
                 <p>{line.de}</p>
                 {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
                 {#if line.note}<p class="small muted">{line.note}</p>{/if}

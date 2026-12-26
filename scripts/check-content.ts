@@ -20,6 +20,8 @@ import { checkWordParts } from './content/parts-rules.ts'
 import { checkInfer } from './content/infer-rules.ts'
 import { checkUsageAcrossLevels, checkWordUsage } from './content/usage-rules.ts'
 import { checkWordSenses } from './content/sense-rules.ts'
+import { checkWordExamples, examplesReader } from './content/example-rules.ts'
+import { usageIndex, type WordUsageFile } from '../src/lib/word-usage.ts'
 import { checkWordMeanings } from './content/meaning-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkParenPinyinIn } from './content/paren-pinyin-rules.ts'
@@ -291,7 +293,7 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/grammar-practice\.json$/.
   })
 
 /** Wörter der HSK-Listen und Zusatzwörter mit ihren Formen (Verdopplungen, Stücke getrennter Wörter); ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad */
-function courseWords(): Map<string, Word> {
+function courseWords(): WordsWithForms {
   const words = new WordsWithForms()
   for (const [k, { word }] of hsk) words.set(k, word)
   if (files.includes(EXTRA)) {
@@ -371,6 +373,30 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f
     const problems = checkWordSenses(f, readJson(f), { words, levelOf: (k) => first.get(k), sentences: new Map(sentences.map((s) => [s.id, s])), rules, readerFor })
     const n = Object.keys(readJson<{ senses?: object }>(f).senses ?? {}).length
     return { summary: `${n} Wörter mit Bedeutungen`, problems }
+  })
+
+// Beispielsätze von Hand zu jedem Wort für die Karte „Neues Wort“ (Typen und Anzeige: src/lib/word-examples.ts, Regeln:
+// scripts/content/example-rules.ts), gegen den Lernpfad und die Gebrauchszeilen, wie die App sie lädt
+for (const f of files.filter((f) => /^content\/hsk\d+\/word-examples\.json$/.test(f)))
+  section(`Beispielsätze ${f.split('/')[1].toUpperCase()}`, () => {
+    const level = Number(f.match(/hsk(\d+)/)![1])
+    const words = courseWords()
+    const lessons = files.filter((x) => /^content\/hsk\d+\/lessons\.json$/.test(x)).map((x) => readJson<LessonFile>(x))
+    const sentences = files
+      .filter((x) => /^content\/hsk\d+\/sentences\.json$/.test(x))
+      .flatMap((x) => readJson<{ sentences?: Sentence[] }>(x).sentences ?? [])
+    const extra = files.includes(EXTRA) ? (readJson<{ words?: (Word & { k?: string })[] }>(EXTRA).words ?? []) : []
+    const extraKeys = new Set(extra.map((w) => wordKey(w)))
+    const usage = usageIndex(files.filter((x) => /^content\/hsk\d+\/word-usage\.json$/.test(x)).map((x) => readJson<WordUsageFile>(x)))
+    return checkWordExamples(f, readJson(f), {
+      words,
+      names: new Set(extra.filter((w) => w.k === 'name').map((w) => wordKey(w))),
+      path: buildPath(lessons),
+      sentences: new Map(sentences.map((s) => [s.id, s])),
+      usage,
+      readerFor: examplesReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences, (k) => extraKeys.has(k)),
+      today,
+    })
   })
 
 // Dieselben Dateien über alle Stufen: Gruppen-IDs und Gebrauchszeilen nur einmal (die App legt sie zusammen)
@@ -520,7 +546,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|word-meanings|recap|bausteine|ergaenzen|erschliessen)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|word-examples|word-meanings|recap|bausteine|ergaenzen|erschliessen)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,

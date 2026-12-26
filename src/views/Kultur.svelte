@@ -5,6 +5,7 @@
   // auch mit vielen Stufen kurz bleibt. Die aktuelle Stufe (die höchste mit Karten) ist anfangs offen, und die Seite
   // steht so, dass sie oben beginnt; die früheren Stufen liegen zugeklappt darüber. Ein Tipp öffnet die Karte wie in der
   // Lektion (GrammarPopup). Abgefragt wird nichts.
+  import { disclose } from '../lib/disclose'
   import { onMount, untrack } from 'svelte'
   import AreaHeader from '../components/AreaHeader.svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
@@ -64,7 +65,7 @@
   {#if shown}
     <div class="levels">
       {#each levels as lv (lv.level)}
-        <details class="level" id="kultur-hsk{lv.level}" bind:open={levelOpen[lv.level]}>
+        <details class="level" id="kultur-hsk{lv.level}" bind:open={levelOpen[lv.level]} {@attach disclose}>
           <summary class="level-head">
             <span class="grow">
               <span class="level-title">HSK {lv.level}</span>
@@ -145,7 +146,7 @@
     color: var(--muted);
     transition: transform 0.15s ease;
   }
-  details[open] > summary > .chev {
+  details[open]:not([data-closing]) > summary > .chev {
     transform: rotate(90deg);
   }
   .level[open] > .entries {

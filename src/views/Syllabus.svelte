@@ -38,6 +38,7 @@
   import { isIconName } from '../lib/icons'
   import { levelBadge } from '../lib/words'
   import { disclose } from '../lib/disclose'
+  import { paintVisible } from '../lib/paint-visible'
 
   const data = course.data!
   const levels = syllabus(data.path, data.levels, data.words, data.grammar)
@@ -119,7 +120,7 @@
         ...(lv.contrast ? [count(lv.contrast, 'Gegenüberstellung', 'Gegenüberstellungen')] : []),
       ]} />
     </p>
-    <div class="units">
+    <div class="units" {@attach paintVisible}>
       {#each lv.units as u (u.id)}
         <details class="unit {unitHue(u.number, lv.level)}" id="syl-{u.id}" bind:open={unitOpen[u.id]} {@attach disclose}>
           <summary class="unit-head">

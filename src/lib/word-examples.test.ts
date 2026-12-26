@@ -1,6 +1,19 @@
 import { describe, expect, it } from 'vitest'
 import type { Sentence } from './content'
-import { hasMore, pickVaried, wordExamples, type ExampleSource, type WordSense, PAGE, WINDOW } from './word-examples'
+import {
+  hasMore,
+  inlineHanzi,
+  listedMeanings,
+  meaningLabel,
+  pickVaried,
+  sameMeaning,
+  wordExamples,
+  type ExampleSource,
+  type WordExample,
+  type WordSense,
+  PAGE,
+  WINDOW,
+} from './word-examples'
 
 const ZAI = '在|zai4'
 const s = (id: string, zh: string, words: string[]): Sentence => ({ id, zh, words, spoken: '', de: id })
@@ -107,5 +120,29 @@ describe('hasMore', () => {
     expect(hasMore(ZAI, source())).toBe(true)
     expect(hasMore(ZAI, source({}, SENSES))).toBe(false)
     expect(hasMore('家|jia1', source())).toBe(false)
+  })
+})
+
+describe('listedMeanings', () => {
+  const X = 'frei haben (我今天休息 = ich habe heute frei) / gut (Film, Buch: 这本书很好看 = das Buch ist gut) / abfahren (Zug, Bus)'
+  const ex = (sense: string): WordExample => ({ sense, zh: '我今天休息。', de: 'Ich habe heute frei.', words: [] })
+
+  it('kennt eine weitere Bedeutung mit und ohne Kurzbeispiel', () => {
+    expect(meaningLabel('frei haben (我今天休息 = ich habe heute frei)')).toBe('frei haben')
+    expect(meaningLabel('gut (Film, Buch: 这本书很好看 = das Buch ist gut)')).toBe('gut (Film, Buch)')
+    expect(meaningLabel('abfahren (Zug, Bus)')).toBe('abfahren (Zug, Bus)')
+    expect(inlineHanzi('frei haben (我今天休息 = ich habe heute frei)')).toBe('我今天休息')
+    expect(inlineHanzi('Handschrift (他的字很好看)')).toBe('他的字很好看')
+    expect(inlineHanzi('abfahren (Zug, Bus)')).toBe('')
+    expect(sameMeaning('Frei haben', 'frei haben (我今天休息 = ich habe heute frei)')).toBe(true)
+    expect(sameMeaning('abfahren', 'abfahren (Zug, Bus)')).toBe(true)
+    expect(sameMeaning('abfahren (Zug)', 'abfahren (Zug, Bus)')).toBe(false)
+  })
+
+  it('nennt die ersten zwei, ohne die, zu denen ein Satz dasteht', () => {
+    expect(listedMeanings(X, [])).toEqual(['frei haben (我今天休息 = ich habe heute frei)', 'gut (Film, Buch: 这本书很好看 = das Buch ist gut)'])
+    expect(listedMeanings(X, [ex('frei haben')])).toEqual(['gut (Film, Buch: 这本书很好看 = das Buch ist gut)'])
+    expect(listedMeanings(X, [ex('frei haben'), ex('gut (Film, Buch)')])).toEqual([])
+    expect(listedMeanings(undefined, [ex('frei haben')])).toEqual([])
   })
 })
