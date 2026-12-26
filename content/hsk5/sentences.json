@@ -60575,7 +60575,7 @@
         "很|hen3",
         "大|da4"
       ],
-      "spoken": "bing4 fang2/li2/you3/san1/zhang1/chuang2 , ling4 wai4/liang3/ge5/bing4 ren2/nian2 ji4/dou1/hen3/da4 .",
+      "spoken": "bing4 fang2/li5/you3/san1/zhang1/chuang2 , ling4 wai4/liang3/ge5/bing4 ren2/nian2 ji4/dou1/hen3/da4 .",
       "de": "Im Zimmer stehen drei Betten, die beiden anderen Patienten sind schon alt.",
       "lit": "Im Krankenzimmer gibt es drei Betten, die anderen zwei Patienten sind beide sehr alt."
     },
@@ -60652,7 +60652,7 @@
         "声|sheng1",
         "说话|shuo1 hua4"
       ],
-      "spoken": "bing4 fang2/li3/bu4/neng2/da4/sheng1/shuo1 hua4 .",
+      "spoken": "bing4 fang2/li5/bu4/neng2/da4/sheng1/shuo1 hua4 .",
       "de": "Im Krankenzimmer darf man nicht laut sprechen.",
       "lit": "Im Krankenzimmer darf man nicht mit lauter Stimme sprechen."
     },
@@ -61507,7 +61507,7 @@
         "照顾|zhao4 gu4",
         "爸爸|ba4 ba5"
       ],
-      "spoken": "hao4 ran2/mei2/ri4/mei2/ye4/de5/zai4/bing4 fang2/li3/zhao4 gu4/ba4 ba5 .",
+      "spoken": "hao4 ran2/mei2/ri4/mei2/ye4/de5/zai4/bing4 fang2/li5/zhao4 gu4/ba4 ba5 .",
       "de": "Haoran kümmert sich Tag und Nacht im Krankenzimmer um seinen Vater.",
       "lit": "Haoran kümmert sich ohne Tag und ohne Nacht im Krankenzimmer um Papa."
     },
@@ -64035,6 +64035,5675 @@
       "de": "Meister Ma macht schließlich seit dreißig Jahren Baozi, ein Tag ohne ist für ihn eine Qual.",
       "lit": "Schließlich hat Meister Ma dreißig Jahre Baozi gemacht, wenn er einen Tag nicht macht, fühlt er sich schlecht.",
       "of": "h5-l54-s36"
+    },
+    {
+      "id": "h5-l55-s01",
+      "zh": "浩然的爸爸开了二十多年出租车，这是他第一次出事故。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "开|kai1",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "年|nian2",
+        "出租车|chu1 zu1 che1",
+        "这|zhe4",
+        "是|shi4",
+        "他|ta1",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "出|chu1",
+        "事故|shi4 gu4"
+      ],
+      "spoken": "hao4 ran2/de5/ba4 ba5/kai1/le5/er4/shi2/duo1/nian2/chu1 zu1 che1 , zhe4/shi4/ta1/di4/yi1/ci4/chu1/shi4 gu4 .",
+      "de": "Haorans Vater fährt seit über zwanzig Jahren Taxi, und das war sein erster Unfall.",
+      "lit": "Haorans Vater hat über zwanzig Jahre Taxi gefahren, das ist das erste Mal, dass er einen Unfall hat."
+    },
+    {
+      "id": "h5-l55-s02",
+      "zh": "事故发生在大学东边的一个路口。",
+      "words": [
+        "事故|shi4 gu4",
+        "发生|fa1 sheng1",
+        "在|zai4",
+        "大学|da4 xue2",
+        "东|dong1",
+        "边|bian1",
+        "的|de5",
+        "一|yi1",
+        "个|ge4",
+        "路口|lu4 kou3"
+      ],
+      "spoken": "shi4 gu4/fa1 sheng1/zai4/da4 xue2/dong1/bian1/de5/yi2/ge5/lu4 kou3 .",
+      "de": "Der Unfall passierte an einer Kreuzung östlich der Universität.",
+      "lit": "Der Unfall geschah an einer Kreuzung auf der Ostseite der Universität."
+    },
+    {
+      "id": "h5-l55-s03",
+      "zh": "警察很快就到了现场。",
+      "words": [
+        "警察|jing3 cha2",
+        "很|hen3",
+        "快|kuai4",
+        "就|jiu4",
+        "到|dao4",
+        "了|le5",
+        "现场|xian4 chang3"
+      ],
+      "spoken": "jing3 cha2/hen3/kuai4/jiu4/dao4/le5/xian4 chang3 .",
+      "de": "Die Polizei war schnell am Unfallort.",
+      "lit": "Die Polizei ist sehr schnell am Ort des Geschehens angekommen."
+    },
+    {
+      "id": "h5-l55-s04",
+      "zh": "在现场，警察给两辆车都拍了照片。",
+      "words": [
+        "在|zai4",
+        "现场|xian4 chang3",
+        "警察|jing3 cha2",
+        "给|gei3",
+        "两|liang3",
+        "辆|liang4",
+        "车|che1",
+        "都|dou1",
+        "拍|pai1",
+        "了|le5",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "zai4/xian4 chang3 , jing3 cha2/gei2/liang3/liang4/che1/dou1/pai1/le5/zhao4 pian4 .",
+      "de": "Am Unfallort hat die Polizei beide Autos fotografiert.",
+      "lit": "Am Ort des Geschehens hat die Polizei von beiden Autos Fotos gemacht."
+    },
+    {
+      "id": "h5-l55-s05",
+      "zh": "出了事故，要先保护好现场，再打电话报警。",
+      "words": [
+        "出|chu1",
+        "了|le5",
+        "事故|shi4 gu4",
+        "要|yao4",
+        "先|xian1",
+        "保护|bao3 hu4",
+        "好|hao3",
+        "现场|xian4 chang3",
+        "再|zai4",
+        "打电话|da3 dian4 hua4",
+        "报警|bao4 jing3"
+      ],
+      "spoken": "chu1/le5/shi4 gu4 , yao4/xian1/bao3 hu4/hao3/xian4 chang3 , zai4/da3 dian4 hua4/bao4 jing3 .",
+      "de": "Nach einem Unfall lässt man zuerst alles am Unfallort, wie es ist, und ruft dann die Polizei.",
+      "lit": "Ist ein Unfall passiert, muss man zuerst den Ort des Geschehens gut schützen und dann anrufen und die Polizei rufen."
+    },
+    {
+      "id": "h5-l55-s06",
+      "zh": "这次事故虽然不小，可是没有人有生命危险。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "事故|shi4 gu4",
+        "虽然|sui1 ran2",
+        "不|bu4",
+        "小|xiao3",
+        "可是|ke3 shi4",
+        "没有|mei2 you3",
+        "人|ren2",
+        "有|you3",
+        "生命|sheng1 ming4",
+        "危险|wei1 xian3"
+      ],
+      "spoken": "zhe4/ci4/shi4 gu4/sui1 ran2/bu4/xiao3 , ke3 shi4/mei2 you3/ren2/you3/sheng1 ming4/wei1 xian3 .",
+      "de": "Der Unfall war zwar nicht klein, aber niemand ist in Lebensgefahr.",
+      "lit": "Dieser Unfall war zwar nicht klein, aber niemand hat Lebensgefahr."
+    },
+    {
+      "id": "h5-l55-s07",
+      "zh": "爸爸说，事故发生得太快了，他什么都来不及做。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "说|shuo1",
+        "事故|shi4 gu4",
+        "发生|fa1 sheng1",
+        "得|de5",
+        "太|tai4",
+        "快|kuai4",
+        "了|le5",
+        "他|ta1",
+        "什么|shen2 me5",
+        "都|dou1",
+        "来不及|lai2 bu5 ji2",
+        "做|zuo4"
+      ],
+      "spoken": "ba4 ba5/shuo1 , shi4 gu4/fa1 sheng1/de5/tai4/kuai4/le5 , ta1/shen2 me5/dou1/lai2 bu5 ji2/zuo4 .",
+      "de": "Vater sagt, der Unfall ging so schnell, dass er nichts mehr tun konnte.",
+      "lit": "Vater sagt, der Unfall geschah zu schnell, er kam nicht mehr dazu, irgendetwas zu tun."
+    },
+    {
+      "id": "h5-l55-s08",
+      "zh": "这条路上经常发生事故。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "路上|lu4 shang5",
+        "经常|jing1 chang2",
+        "发生|fa1 sheng1",
+        "事故|shi4 gu4"
+      ],
+      "spoken": "zhe4/tiao2/lu4 shang5/jing1 chang2/fa1 sheng1/shi4 gu4 .",
+      "de": "Auf dieser Straße passieren oft Unfälle.",
+      "lit": "Auf dieser Straße geschehen oft Unfälle."
+    },
+    {
+      "id": "h5-l55-s09",
+      "zh": "记者也来到了现场。",
+      "words": [
+        "记者|ji4 zhe3",
+        "也|ye3",
+        "来|lai2",
+        "到|dao4",
+        "了|le5",
+        "现场|xian4 chang3"
+      ],
+      "spoken": "ji4 zhe2/ye3/lai2/dao4/le5/xian4 chang3 .",
+      "de": "Auch Reporter kamen an den Unfallort.",
+      "lit": "Reporter sind auch zum Ort des Geschehens gekommen."
+    },
+    {
+      "id": "h5-l55-s10",
+      "zh": "路口的车辆很多，警察只好让车辆从旁边走。",
+      "words": [
+        "路口|lu4 kou3",
+        "的|de5",
+        "车辆|che1 liang4",
+        "很|hen3",
+        "多|duo1",
+        "警察|jing3 cha2",
+        "只好|zhi3 hao3",
+        "让|rang4",
+        "车辆|che1 liang4",
+        "从|cong2",
+        "旁边|pang2 bian1",
+        "走|zou3"
+      ],
+      "spoken": "lu4 kou3/de5/che1 liang4/hen3/duo1 , jing3 cha2/zhi2 hao3/rang4/che1 liang4/cong2/pang2 bian1/zou3 .",
+      "de": "An der Kreuzung standen viele Fahrzeuge, die Polizei leitete sie an der Seite vorbei.",
+      "lit": "Die Fahrzeuge an der Kreuzung waren viele, die Polizei musste die Fahrzeuge an der Seite vorbeifahren lassen."
+    },
+    {
+      "id": "h5-l55-s11",
+      "zh": "撞爸爸的那辆车的车主，是一个三十多岁的男人。",
+      "words": [
+        "撞|zhuang4",
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "的|de5",
+        "车主|che1 zhu3",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "三|san1",
+        "十|shi2",
+        "多|duo1",
+        "岁|sui4",
+        "的|de5",
+        "男人|nan2 ren2"
+      ],
+      "spoken": "zhuang4/ba4 ba5/de5/na4/liang4/che1/de5/che1 zhu3 , shi4/yi2/ge5/san1/shi2/duo1/sui4/de5/nan2 ren2 .",
+      "de": "Der Halter des Wagens, der in Vaters Taxi gefahren ist, ist ein Mann um die dreißig.",
+      "lit": "Der Besitzer jenes Autos, das Vater gerammt hat, ist ein Mann von über dreißig Jahren."
+    },
+    {
+      "id": "h5-l55-s12",
+      "zh": "车主说他赶着去开会，所以开得快了一点儿。",
+      "words": [
+        "车主|che1 zhu3",
+        "说|shuo1",
+        "他|ta1",
+        "赶|gan3",
+        "着|zhe5",
+        "去|qu4",
+        "开会|kai1 hui4",
+        "所以|suo3 yi3",
+        "开|kai1",
+        "得|de5",
+        "快|kuai4",
+        "了|le5",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "che1 zhu3/shuo1/ta1/gan3/zhe5/qu4/kai1 hui4 , suo2 yi3/kai1/de5/kuai4/le5/yi4 dian3 r5 .",
+      "de": "Der Halter sagt, er sei auf dem Weg zu einer Besprechung gewesen und darum etwas schneller gefahren.",
+      "lit": "Der Besitzer sagt, er habe es eilig gehabt, zu einer Sitzung zu gehen, deshalb sei er ein bisschen schneller gefahren."
+    },
+    {
+      "id": "h5-l55-s13",
+      "zh": "警察让两位车主把车辆停到路边。",
+      "words": [
+        "警察|jing3 cha2",
+        "让|rang4",
+        "两|liang3",
+        "位|wei4",
+        "车主|che1 zhu3",
+        "把|ba3",
+        "车辆|che1 liang4",
+        "停|ting2",
+        "到|dao4",
+        "路边|lu4 bian1"
+      ],
+      "spoken": "jing3 cha2/rang4/liang3/wei4/che1 zhu2/ba3/che1 liang4/ting2/dao4/lu4 bian1 .",
+      "de": "Die Polizei forderte beide Halter auf, ihre Fahrzeuge an den Straßenrand zu stellen.",
+      "lit": "Die Polizei ließ die beiden Besitzer die Fahrzeuge an den Straßenrand stellen."
+    },
+    {
+      "id": "h5-l55-s14",
+      "zh": "这个车主态度很不好，一下车就说是出租车的错。",
+      "words": [
+        "这个|zhe4 ge5",
+        "车主|che1 zhu3",
+        "态度|tai4 du4",
+        "很|hen3",
+        "不|bu4",
+        "好|hao3",
+        "一下|yi2 xia4",
+        "车|che1",
+        "就|jiu4",
+        "说|shuo1",
+        "是|shi4",
+        "出租车|chu1 zu1 che1",
+        "的|de5",
+        "错|cuo4"
+      ],
+      "spoken": "zhe4 ge5/che1 zhu3/tai4 du4/hen3/bu4/hao3 , yi2 xia4/che1/jiu4/shuo1/shi4/chu1 zu1 che1/de5/cuo4 .",
+      "de": "Der Halter war sehr unfreundlich und behauptete gleich beim Aussteigen, das Taxi sei schuld.",
+      "lit": "Die Haltung dieses Besitzers war sehr schlecht, kaum war er ausgestiegen, sagte er, es sei der Fehler des Taxis."
+    },
+    {
+      "id": "h5-l55-s15",
+      "zh": "路上的车辆越来越多，开车的时候更要小心。",
+      "words": [
+        "路上|lu4 shang5",
+        "的|de5",
+        "车辆|che1 liang4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1",
+        "开车|kai1 che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "更|geng4",
+        "要|yao4",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "lu4 shang5/de5/che1 liang4/yue4/lai2/yue4/duo1 , kai1 che1/de5/shi2 hou5/geng4/yao4/xiao3 xin1 .",
+      "de": "Auf den Straßen sind immer mehr Fahrzeuge unterwegs, beim Fahren muss man noch vorsichtiger sein.",
+      "lit": "Die Fahrzeuge auf den Straßen werden immer mehr, beim Autofahren muss man noch mehr aufpassen."
+    },
+    {
+      "id": "h5-l55-s16",
+      "zh": "晚上这条路上的车辆比白天少多了。",
+      "words": [
+        "晚上|wan3 shang5",
+        "这|zhe4",
+        "条|tiao2",
+        "路上|lu4 shang5",
+        "的|de5",
+        "车辆|che1 liang4",
+        "比|bi3",
+        "白天|bai2 tian1",
+        "少|shao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "wan3 shang5/zhe4/tiao2/lu4 shang5/de5/che1 liang4/bi3/bai2 tian1/shao3/duo1/le5 .",
+      "de": "Abends sind auf dieser Straße viel weniger Fahrzeuge als tagsüber.",
+      "lit": "Abends sind die Fahrzeuge auf dieser Straße viel weniger als am Tag.",
+      "alt": [
+        "这条路上的车辆晚上比白天少多了。"
+      ]
+    },
+    {
+      "id": "h5-l55-s17",
+      "zh": "这辆车的车主是我的邻居。",
+      "words": [
+        "这|zhe4",
+        "辆|liang4",
+        "车|che1",
+        "的|de5",
+        "车主|che1 zhu3",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "邻居|lin2 ju1"
+      ],
+      "spoken": "zhe4/liang4/che1/de5/che1 zhu3/shi4/wo3/de5/lin2 ju1 .",
+      "de": "Der Halter dieses Autos ist mein Nachbar.",
+      "lit": "Der Besitzer dieses Autos ist mein Nachbar."
+    },
+    {
+      "id": "h5-l55-v03",
+      "zh": "那辆车的车主是一个年轻的女人。",
+      "words": [
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "的|de5",
+        "车主|che1 zhu3",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "年轻|nian2 qing1",
+        "的|de5",
+        "女人|nv3 ren2"
+      ],
+      "spoken": "na4/liang4/che1/de5/che1 zhu3/shi4/yi2/ge5/nian2 qing1/de5/nv3 ren2 .",
+      "de": "Die Halterin des Wagens ist eine junge Frau.",
+      "lit": "Der Besitzer jenes Autos ist eine junge Frau.",
+      "of": "h5-l55-s11"
+    },
+    {
+      "id": "h5-l55-v04",
+      "zh": "城市里的车辆越来越多，路也越来越堵。",
+      "words": [
+        "城市|cheng2 shi4",
+        "里|li3",
+        "的|de5",
+        "车辆|che1 liang4",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "多|duo1",
+        "路|lu4",
+        "也|ye3",
+        "越|yue4",
+        "来|lai2",
+        "越|yue4",
+        "堵|du3"
+      ],
+      "spoken": "cheng2 shi4/li3/de5/che1 liang4/yue4/lai2/yue4/duo1 , lu4/ye3/yue4/lai2/yue4/du3 .",
+      "de": "In der Stadt gibt es immer mehr Fahrzeuge, und die Straßen sind immer verstopfter.",
+      "lit": "Die Fahrzeuge in der Stadt werden immer mehr, die Straßen werden auch immer verstopfter.",
+      "of": "h5-l55-s15"
+    },
+    {
+      "id": "h5-l55-s18",
+      "zh": "事故发生的时候，路口有几个行人正在过马路。",
+      "words": [
+        "事故|shi4 gu4",
+        "发生|fa1 sheng1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "路口|lu4 kou3",
+        "有|you3",
+        "几|ji3",
+        "个|ge4",
+        "行人|xing2 ren2",
+        "正在|zheng4 zai4",
+        "过|guo4",
+        "马路|ma3 lu4"
+      ],
+      "spoken": "shi4 gu4/fa1 sheng1/de5/shi2 hou5 , lu4 kou2/you2/ji3/ge5/xing2 ren2/zheng4 zai4/guo4/ma3 lu4 .",
+      "de": "Als der Unfall passierte, gingen an der Kreuzung gerade ein paar Fußgänger über die Straße.",
+      "lit": "Als der Unfall geschah, waren an der Kreuzung ein paar Fußgänger gerade dabei, die Straße zu überqueren."
+    },
+    {
+      "id": "h5-l55-s19",
+      "zh": "一位行人看见了事故的全部过程。",
+      "words": [
+        "一|yi1",
+        "位|wei4",
+        "行人|xing2 ren2",
+        "看见|kan4 jian4",
+        "了|le5",
+        "事故|shi4 gu4",
+        "的|de5",
+        "全部|quan2 bu4",
+        "过程|guo4 cheng2"
+      ],
+      "spoken": "yi2/wei4/xing2 ren2/kan4 jian4/le5/shi4 gu4/de5/quan2 bu4/guo4 cheng2 .",
+      "de": "Eine Fußgängerin hat den ganzen Hergang gesehen.",
+      "lit": "Eine Fußgängerin hat den ganzen Ablauf des Unfalls gesehen."
+    },
+    {
+      "id": "h5-l55-s20",
+      "zh": "红灯的时候，车辆不能通行。",
+      "words": [
+        "红|hong2",
+        "灯|deng1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "车辆|che1 liang4",
+        "不|bu4",
+        "能|neng2",
+        "通行|tong1 xing2"
+      ],
+      "spoken": "hong2/deng1/de5/shi2 hou5 , che1 liang4/bu4/neng2/tong1 xing2 .",
+      "de": "Bei Rot dürfen Fahrzeuge nicht fahren.",
+      "lit": "Zur Zeit des roten Lichts können Fahrzeuge nicht durchfahren."
+    },
+    {
+      "id": "h5-l55-s21",
+      "zh": "这条路正在修，暂时不能通行。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "路|lu4",
+        "正在|zheng4 zai4",
+        "修|xiu1",
+        "暂时|zan4 shi2",
+        "不|bu4",
+        "能|neng2",
+        "通行|tong1 xing2"
+      ],
+      "spoken": "zhe4/tiao2/lu4/zheng4 zai4/xiu1 , zan4 shi2/bu4/neng2/tong1 xing2 .",
+      "de": "Die Straße wird gerade repariert und ist vorübergehend gesperrt.",
+      "lit": "Diese Straße wird gerade repariert, vorübergehend kann man nicht durchfahren."
+    },
+    {
+      "id": "h5-l55-s22",
+      "zh": "出了事故以后，路口一个小时没办法通行。",
+      "words": [
+        "出|chu1",
+        "了|le5",
+        "事故|shi4 gu4",
+        "以后|yi3 hou4",
+        "路口|lu4 kou3",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "没|mei2",
+        "办法|ban4 fa3",
+        "通行|tong1 xing2"
+      ],
+      "spoken": "chu1/le5/shi4 gu4/yi3 hou4 , lu4 kou3/yi2/ge5/xiao3 shi2/mei2/ban4 fa3/tong1 xing2 .",
+      "de": "Nach dem Unfall war die Kreuzung eine Stunde lang gesperrt.",
+      "lit": "Nachdem der Unfall passiert war, konnte man an der Kreuzung eine Stunde lang nicht durchfahren."
+    },
+    {
+      "id": "h5-l55-s23",
+      "zh": "一辆公交车停在车站，挡住了爸爸左边的路。",
+      "words": [
+        "一|yi1",
+        "辆|liang4",
+        "公交车|gong1 jiao1 che1",
+        "停|ting2",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "挡|dang3",
+        "住|zhu4",
+        "了|le5",
+        "爸爸|ba4 ba5",
+        "左边|zuo3 bian5",
+        "的|de5",
+        "路|lu4"
+      ],
+      "spoken": "yi2/liang4/gong1 jiao1 che1/ting2/zai4/che1 zhan4 , dang3/zhu4/le5/ba4 ba5/zuo3 bian5/de5/lu4 .",
+      "de": "Ein Bus stand an der Haltestelle und verdeckte Vater die Straße links.",
+      "lit": "Ein Bus hielt an der Haltestelle und hat die Straße links von Vater verdeckt."
+    },
+    {
+      "id": "h5-l55-s24",
+      "zh": "公交车挡着，爸爸看不见左边过来的车。",
+      "words": [
+        "公交车|gong1 jiao1 che1",
+        "挡|dang3",
+        "着|zhe5",
+        "爸爸|ba4 ba5",
+        "看|kan4",
+        "不见|bu2 jian4",
+        "左边|zuo3 bian5",
+        "过来|guo4 lai2",
+        "的|de5",
+        "车|che1"
+      ],
+      "spoken": "gong1 jiao1 che1/dang3/zhe5 , ba4 ba5/kan4/bu2 jian4/zuo3 bian5/guo4 lai5/de5/che1 .",
+      "de": "Weil der Bus im Weg stand, konnte Vater die Autos von links nicht sehen.",
+      "lit": "Der Bus verdeckte, Vater konnte die Autos, die von links kamen, nicht sehen."
+    },
+    {
+      "id": "h5-l55-s25",
+      "zh": "一个人站在门口，把路都挡住了。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "站|zhan4",
+        "在|zai4",
+        "门口|men2 kou3",
+        "把|ba3",
+        "路|lu4",
+        "都|dou1",
+        "挡|dang3",
+        "住|zhu4",
+        "了|le5"
+      ],
+      "spoken": "yi2/ge5/ren2/zhan4/zai4/men2 kou3 , ba3/lu4/dou1/dang3/zhu4/le5 .",
+      "de": "Jemand stand in der Tür und versperrte den ganzen Weg.",
+      "lit": "Ein Mensch stand am Eingang und hat den Weg ganz versperrt."
+    },
+    {
+      "id": "h5-l55-s26",
+      "zh": "请让一下，你挡着我了。",
+      "words": [
+        "请|qing3",
+        "让|rang4",
+        "一下|yi2 xia4",
+        "你|ni3",
+        "挡|dang3",
+        "着|zhe5",
+        "我|wo3",
+        "了|le5"
+      ],
+      "spoken": "qing3/rang4/yi2 xia4 , ni2/dang3/zhe5/wo3/le5 .",
+      "de": "Lassen Sie mich bitte vorbei, Sie stehen mir im Weg.",
+      "lit": "Bitte weich kurz aus, du versperrst mich."
+    },
+    {
+      "id": "h5-l55-s29",
+      "zh": "这条路上，车辆每小时最多只能行驶六十公里。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "路上|lu4 shang5",
+        "车辆|che1 liang4",
+        "每|mei3",
+        "小时|xiao3 shi2",
+        "最|zui4",
+        "多|duo1",
+        "只|zhi3",
+        "能|neng2",
+        "行驶|xing2 shi3",
+        "六|liu4",
+        "十|shi2",
+        "公里|gong1 li3"
+      ],
+      "spoken": "zhe4/tiao2/lu4 shang5 , che1 liang4/mei2/xiao3 shi2/zui4/duo1/zhi3/neng2/xing2 shi3/liu4/shi2/gong1 li3 .",
+      "de": "Auf dieser Straße dürfen Fahrzeuge höchstens sechzig Kilometer pro Stunde fahren.",
+      "lit": "Auf dieser Straße können Fahrzeuge pro Stunde höchstens nur sechzig Kilometer fahren."
+    },
+    {
+      "id": "h5-l55-s30",
+      "zh": "那辆车当时开到了八十公里，超速了。",
+      "words": [
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "当时|dang1 shi2",
+        "开|kai1",
+        "到|dao4",
+        "了|le5",
+        "八|ba1",
+        "十|shi2",
+        "公里|gong1 li3",
+        "超速|chao1 su4",
+        "了|le5"
+      ],
+      "spoken": "na4/liang4/che1/dang1 shi2/kai1/dao4/le5/ba1/shi2/gong1 li3 , chao1 su4/le5 .",
+      "de": "Der Wagen fuhr damals achtzig, er war zu schnell.",
+      "lit": "Jenes Auto war damals auf achtzig Kilometer gekommen, es hat die Geschwindigkeit überschritten."
+    },
+    {
+      "id": "h5-l55-s31",
+      "zh": "他不但超速，而且红灯的时候也没有停。",
+      "words": [
+        "他|ta1",
+        "不但|bu2 dan4",
+        "超速|chao1 su4",
+        "而且|er2 qie3",
+        "红|hong2",
+        "灯|deng1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "也|ye3",
+        "没有|mei2 you3",
+        "停|ting2"
+      ],
+      "spoken": "ta1/bu2 dan4/chao1 su4 , er2 qie3/hong2/deng1/de5/shi2 hou5/ye3/mei2 you3/ting2 .",
+      "de": "Er fuhr nicht nur zu schnell, sondern hielt auch bei Rot nicht an.",
+      "lit": "Er hat nicht nur die Geschwindigkeit überschritten, sondern beim roten Licht auch nicht angehalten."
+    },
+    {
+      "id": "h5-l55-s32",
+      "zh": "超速很危险，一旦出了事故，后果很严重。",
+      "words": [
+        "超速|chao1 su4",
+        "很|hen3",
+        "危险|wei1 xian3",
+        "一旦|yi2 dan4",
+        "出|chu1",
+        "了|le5",
+        "事故|shi4 gu4",
+        "后果|hou4 guo3",
+        "很|hen3",
+        "严重|yan2 zhong4"
+      ],
+      "spoken": "chao1 su4/hen3/wei1 xian3 , yi2 dan4/chu1/le5/shi4 gu4 , hou4 guo2/hen3/yan2 zhong4 .",
+      "de": "Zu schnell fahren ist gefährlich: Kommt es einmal zum Unfall, sind die Folgen schwer.",
+      "lit": "Zu schnell fahren ist sehr gefährlich, sobald ein Unfall passiert, sind die Folgen sehr ernst."
+    },
+    {
+      "id": "h5-l55-s33",
+      "zh": "爸爸驾驶出租车二十多年，从来没有超速过。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "驾驶|jia4 shi3",
+        "出租车|chu1 zu1 che1",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "年|nian2",
+        "从来|cong2 lai2",
+        "没有|mei2 you3",
+        "超速|chao1 su4",
+        "过|guo5"
+      ],
+      "spoken": "ba4 ba5/jia4 shi3/chu1 zu1 che1/er4/shi2/duo1/nian2 , cong2 lai2/mei2 you3/chao1 su4/guo5 .",
+      "de": "Vater fährt seit über zwanzig Jahren Taxi und ist noch nie zu schnell gefahren.",
+      "lit": "Vater fährt über zwanzig Jahre Taxi, er hat noch nie die Geschwindigkeit überschritten."
+    },
+    {
+      "id": "h5-l55-s34",
+      "zh": "驾驶的时候不能看手机，也不能打电话。",
+      "words": [
+        "驾驶|jia4 shi3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "不|bu4",
+        "能|neng2",
+        "看|kan4",
+        "手机|shou3 ji1",
+        "也|ye3",
+        "不|bu4",
+        "能|neng2",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "jia4 shi3/de5/shi2 hou5/bu4/neng2/kan4/shou3 ji1 , ye3/bu4/neng2/da3 dian4 hua4 .",
+      "de": "Beim Fahren darf man nicht aufs Handy schauen und auch nicht telefonieren.",
+      "lit": "Beim Fahren darf man nicht aufs Handy schauen und auch nicht telefonieren."
+    },
+    {
+      "id": "h5-l55-s35",
+      "zh": "出租车一直在路的右边慢慢地行驶。",
+      "words": [
+        "出租车|chu1 zu1 che1",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "路|lu4",
+        "的|de5",
+        "右边|you4 bian5",
+        "慢|man4",
+        "慢|man4",
+        "地|de5",
+        "行驶|xing2 shi3"
+      ],
+      "spoken": "chu1 zu1 che1/yi4 zhi2/zai4/lu4/de5/you4 bian5/man4/man4/de5/xing2 shi3 .",
+      "de": "Das Taxi fuhr die ganze Zeit langsam auf der rechten Straßenseite.",
+      "lit": "Das Taxi fuhr die ganze Zeit auf der rechten Seite der Straße langsam."
+    },
+    {
+      "id": "h5-l55-s36",
+      "zh": "喝了酒的人千万不能驾驶。",
+      "words": [
+        "喝|he1",
+        "了|le5",
+        "酒|jiu3",
+        "的|de5",
+        "人|ren2",
+        "千万|qian1 wan4",
+        "不|bu4",
+        "能|neng2",
+        "驾驶|jia4 shi3"
+      ],
+      "spoken": "he1/le5/jiu3/de5/ren2/qian1 wan4/bu4/neng2/jia4 shi3 .",
+      "de": "Wer getrunken hat, darf auf keinen Fall fahren.",
+      "lit": "Menschen, die Alkohol getrunken haben, dürfen auf keinen Fall fahren."
+    },
+    {
+      "id": "h5-l55-s37",
+      "zh": "火车在山里行驶，外边什么也看不见。",
+      "words": [
+        "火车|huo3 che1",
+        "在|zai4",
+        "山|shan1",
+        "里|li3",
+        "行驶|xing2 shi3",
+        "外边|wai4 bian5",
+        "什么|shen2 me5",
+        "也|ye3",
+        "看|kan4",
+        "不见|bu2 jian4"
+      ],
+      "spoken": "huo3 che1/zai4/shan1/li5/xing2 shi3 , wai4 bian5/shen2 me5/ye3/kan4/bu2 jian4 .",
+      "de": "Der Zug fährt durch die Berge, draußen sieht man nichts.",
+      "lit": "Der Zug fährt in den Bergen, draußen kann man nichts sehen."
+    },
+    {
+      "id": "h5-l55-s39",
+      "zh": "浩然一接到电话，就立刻跑到了医院。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一|yi1",
+        "接|jie1",
+        "到|dao4",
+        "电话|dian4 hua4",
+        "就|jiu4",
+        "立刻|li4 ke4",
+        "跑|pao3",
+        "到|dao4",
+        "了|le5",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "hao4 ran2/yi4/jie1/dao4/dian4 hua4 , jiu4/li4 ke4/pao3/dao4/le5/yi1 yuan4 .",
+      "de": "Kaum hatte Haoran den Anruf bekommen, rannte er sofort ins Krankenhaus.",
+      "lit": "Haoran, kaum hatte er den Anruf bekommen, ist er sofort ins Krankenhaus gelaufen."
+    },
+    {
+      "id": "h5-l55-s40",
+      "zh": "爸爸说，他看见那辆车的时候，早已来不及了。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "说|shuo1",
+        "他|ta1",
+        "看见|kan4 jian4",
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "早已|zao3 yi3",
+        "来不及|lai2 bu5 ji2",
+        "了|le5"
+      ],
+      "spoken": "ba4 ba5/shuo1 , ta1/kan4 jian4/na4/liang4/che1/de5/shi2 hou5 , zao2 yi3/lai2 bu5 ji2/le5 .",
+      "de": "Vater sagt, als er den Wagen sah, war es längst zu spät.",
+      "lit": "Vater sagt, als er jenes Auto sah, kam er längst nicht mehr dazu."
+    },
+    {
+      "id": "h5-l55-s41",
+      "zh": "说着说着，爸爸的腰又疼了起来。",
+      "words": [
+        "说|shuo1",
+        "着|zhe5",
+        "说|shuo1",
+        "着|zhe5",
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "腰|yao1",
+        "又|you4",
+        "疼|teng2",
+        "了|le5",
+        "起来|qi3 lai2"
+      ],
+      "spoken": "shuo1/zhe5/shuo1/zhe5 , ba4 ba5/de5/yao1/you4/teng2/le5/qi3 lai5 .",
+      "de": "Während er erzählt, fängt Vaters Rücken wieder an wehzutun.",
+      "lit": "Sprechend und sprechend hat Vaters Kreuz wieder angefangen wehzutun."
+    },
+    {
+      "id": "h5-l55-s42",
+      "zh": "妈妈说：什么车不车的，人没事就好！",
+      "words": [
+        "妈妈|ma1 ma5",
+        "说|shuo1",
+        "什么|shen2 me5",
+        "车|che1",
+        "不|bu4",
+        "车|che1",
+        "的|de5",
+        "人|ren2",
+        "没事|mei2 shi4",
+        "就|jiu4",
+        "好|hao3"
+      ],
+      "spoken": "ma1 ma5/shuo1 : shen2 me5/che1/bu5/che1/de5 , ren2/mei2 shi4/jiu4/hao3 !",
+      "de": "Mutter sagt: Ach was, das Auto! Hauptsache, dir ist nichts passiert!",
+      "lit": "Mutter sagt: Was Auto, nicht Auto, wenn dem Menschen nichts ist, ist es gut!"
+    },
+    {
+      "id": "h5-l55-s43",
+      "zh": "爸爸看了一眼自己的腿，说三个月不能开车了。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "看|kan4",
+        "了|le5",
+        "一|yi1",
+        "眼|yan3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "腿|tui3",
+        "说|shuo1",
+        "三|san1",
+        "个|ge4",
+        "月|yue4",
+        "不|bu4",
+        "能|neng2",
+        "开车|kai1 che1",
+        "了|le5"
+      ],
+      "spoken": "ba4 ba5/kan4/le5/yi4/yan3/zi4 ji3/de5/tui3 , shuo1/san1/ge5/yue4/bu4/neng2/kai1 che1/le5 .",
+      "de": "Vater wirft einen Blick auf sein Bein und sagt, drei Monate könne er nicht mehr fahren.",
+      "lit": "Vater hat einen Blick auf sein eigenes Bein geworfen und gesagt, drei Monate könne er nicht Auto fahren."
+    },
+    {
+      "id": "h5-l55-s44",
+      "zh": "假如那天没有公交车挡着，爸爸也许能早一点儿看见那辆车。",
+      "words": [
+        "假如|jia3 ru2",
+        "那|na4",
+        "天|tian1",
+        "没有|mei2 you3",
+        "公交车|gong1 jiao1 che1",
+        "挡|dang3",
+        "着|zhe5",
+        "爸爸|ba4 ba5",
+        "也许|ye3 xu3",
+        "能|neng2",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "看见|kan4 jian4",
+        "那|na4",
+        "辆|liang4",
+        "车|che1"
+      ],
+      "spoken": "jia3 ru2/na4/tian1/mei2 you3/gong1 jiao1 che1/dang3/zhe5 , ba4 ba5/ye2 xu3/neng2/zao3/yi4 dian3 r5/kan4 jian4/na4/liang4/che1 .",
+      "de": "Hätte der Bus an dem Tag nicht im Weg gestanden, hätte Vater den Wagen vielleicht etwas früher gesehen.",
+      "lit": "Angenommen, an jenem Tag hätte kein Bus verdeckt, hätte Vater vielleicht jenes Auto etwas früher sehen können."
+    },
+    {
+      "id": "h5-l55-s38",
+      "zh": "他在德国学过驾驶。",
+      "words": [
+        "他|ta1",
+        "在|zai4",
+        "德国|de2 guo2",
+        "学|xue2",
+        "过|guo5",
+        "驾驶|jia4 shi3"
+      ],
+      "spoken": "ta1/zai4/de2 guo2/xue2/guo5/jia4 shi3 .",
+      "de": "Er hat in Deutschland Autofahren gelernt.",
+      "lit": "Er hat in Deutschland Fahren gelernt."
+    },
+    {
+      "id": "h5-l55-v11",
+      "zh": "护士一看见爸爸，就连忙把他扶到了床上。",
+      "words": [
+        "护士|hu4 shi5",
+        "一|yi1",
+        "看见|kan4 jian4",
+        "爸爸|ba4 ba5",
+        "就|jiu4",
+        "连忙|lian2 mang2",
+        "把|ba3",
+        "他|ta1",
+        "扶|fu2",
+        "到|dao4",
+        "了|le5",
+        "床|chuang2",
+        "上|shang4"
+      ],
+      "spoken": "hu4 shi5/yi2/kan4 jian4/ba4 ba5 , jiu4/lian2 mang2/ba3/ta1/fu2/dao4/le5/chuang2/shang5 .",
+      "de": "Kaum sieht die Krankenschwester Vater, hilft sie ihm schnell ins Bett.",
+      "lit": "Die Krankenschwester, kaum hat sie Vater gesehen, hat ihn eilig ins Bett gestützt.",
+      "of": "h5-l55-s39"
+    },
+    {
+      "id": "h5-l55-v12",
+      "zh": "奶奶说：什么钱不钱的，身体最重要！",
+      "words": [
+        "奶奶|nai3 nai5",
+        "说|shuo1",
+        "什么|shen2 me5",
+        "钱|qian2",
+        "不|bu4",
+        "钱|qian2",
+        "的|de5",
+        "身体|shen1 ti3",
+        "最|zui4",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "nai3 nai5/shuo1 : shen2 me5/qian2/bu5/qian2/de5 , shen1 ti3/zui4/zhong4 yao4 !",
+      "de": "Oma sagt: Ach was, Geld! Die Gesundheit ist das Wichtigste!",
+      "lit": "Oma sagt: Was Geld, nicht Geld, der Körper ist am wichtigsten!",
+      "of": "h5-l55-s42"
+    },
+    {
+      "id": "h5-l55-v01",
+      "zh": "救护车十分钟就到了现场。",
+      "words": [
+        "救护车|jiu4 hu4 che1",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "就|jiu4",
+        "到|dao4",
+        "了|le5",
+        "现场|xian4 chang3"
+      ],
+      "spoken": "jiu4 hu4 che1/shi2/fen1 zhong1/jiu4/dao4/le5/xian4 chang3 .",
+      "de": "Der Rettungswagen war nach zehn Minuten am Unfallort.",
+      "lit": "Der Rettungswagen ist in zehn Minuten schon am Ort des Geschehens angekommen.",
+      "of": "h5-l55-s03"
+    },
+    {
+      "id": "h5-l55-v02",
+      "zh": "事故发生在一个很大的路口，那儿的车特别多。",
+      "words": [
+        "事故|shi4 gu4",
+        "发生|fa1 sheng1",
+        "在|zai4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "路口|lu4 kou3",
+        "那儿|na4 r5",
+        "的|de5",
+        "车|che1",
+        "特别|te4 bie2",
+        "多|duo1"
+      ],
+      "spoken": "shi4 gu4/fa1 sheng1/zai4/yi2/ge5/hen3/da4/de5/lu4 kou3 , na4 r5/de5/che1/te4 bie2/duo1 .",
+      "de": "Der Unfall passierte an einer großen Kreuzung, dort ist besonders viel Verkehr.",
+      "lit": "Der Unfall geschah an einer sehr großen Kreuzung, die Autos dort sind besonders viele.",
+      "of": "h5-l55-s02"
+    },
+    {
+      "id": "h5-l55-v05",
+      "zh": "一位行人马上帮爸爸打了电话。",
+      "words": [
+        "一|yi1",
+        "位|wei4",
+        "行人|xing2 ren2",
+        "马上|ma3 shang4",
+        "帮|bang1",
+        "爸爸|ba4 ba5",
+        "打|da3",
+        "了|le5",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "yi2/wei4/xing2 ren2/ma3 shang4/bang1/ba4 ba5/da3/le5/dian4 hua4 .",
+      "de": "Ein Fußgänger rief sofort für Vater an.",
+      "lit": "Ein Fußgänger hat sofort für Vater telefoniert.",
+      "of": "h5-l55-s19"
+    },
+    {
+      "id": "h5-l55-v06",
+      "zh": "一棵大树挡住了路口的灯。",
+      "words": [
+        "一|yi1",
+        "棵|ke1",
+        "大|da4",
+        "树|shu4",
+        "挡|dang3",
+        "住|zhu4",
+        "了|le5",
+        "路口|lu4 kou3",
+        "的|de5",
+        "灯|deng1"
+      ],
+      "spoken": "yi4/ke1/da4/shu4/dang3/zhu4/le5/lu4 kou3/de5/deng1 .",
+      "de": "Ein großer Baum verdeckt die Ampel an der Kreuzung.",
+      "lit": "Ein großer Baum hat das Licht an der Kreuzung verdeckt.",
+      "of": "h5-l55-s23"
+    },
+    {
+      "id": "h5-l55-s45",
+      "zh": "自从出了事故，浩然每天一关店就去医院看爸爸。",
+      "words": [
+        "自从|zi4 cong2",
+        "出|chu1",
+        "了|le5",
+        "事故|shi4 gu4",
+        "浩然|hao4 ran2",
+        "每|mei3",
+        "天|tian1",
+        "一|yi1",
+        "关|guan1",
+        "店|dian4",
+        "就|jiu4",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "看|kan4",
+        "爸爸|ba4 ba5"
+      ],
+      "spoken": "zi4 cong2/chu1/le5/shi4 gu4 , hao4 ran2/mei3/tian1/yi4/guan1/dian4/jiu4/qu4/yi1 yuan4/kan4/ba4 ba5 .",
+      "de": "Seit dem Unfall geht Haoran jeden Tag gleich nach Ladenschluss ins Krankenhaus zu seinem Vater.",
+      "lit": "Seit der Unfall passiert ist, geht Haoran jeden Tag, kaum hat er den Laden geschlossen, ins Krankenhaus, um Vater zu sehen.",
+      "alt": [
+        "自从出了事故，每天浩然一关店就去医院看爸爸。"
+      ]
+    },
+    {
+      "id": "h5-l55-s46",
+      "zh": "晓雨说，毕竟是那辆车超速了，不然爸爸不会出事故。",
+      "words": [
+        "晓雨|xiao3 yu3",
+        "说|shuo1",
+        "毕竟|bi4 jing4",
+        "是|shi4",
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "超速|chao1 su4",
+        "了|le5",
+        "不然|bu4 ran2",
+        "爸爸|ba4 ba5",
+        "不|bu4",
+        "会|hui4",
+        "出|chu1",
+        "事故|shi4 gu4"
+      ],
+      "spoken": "xiao2 yu3/shuo1 , bi4 jing4/shi4/na4/liang4/che1/chao1 su4/le5 , bu4 ran2/ba4 ba5/bu2/hui4/chu1/shi4 gu4 .",
+      "de": "Xiaoyu sagt, schließlich war der andere zu schnell, sonst hätte Vater keinen Unfall gehabt.",
+      "lit": "Xiaoyu sagt, schließlich hat jenes Auto die Geschwindigkeit überschritten, sonst hätte Vater keinen Unfall gehabt."
+    },
+    {
+      "id": "h5-l55-s47",
+      "zh": "反正爸爸现在也开不了车，就好好休息吧。",
+      "words": [
+        "反正|fan3 zheng4",
+        "爸爸|ba4 ba5",
+        "现在|xian4 zai4",
+        "也|ye3",
+        "开|kai1",
+        "不|bu4",
+        "了|liao3",
+        "车|che1",
+        "就|jiu4",
+        "好好|hao3 hao3",
+        "休息|xiu1 xi5",
+        "吧|ba5"
+      ],
+      "spoken": "fan3 zheng4/ba4 ba5/xian4 zai4/ye3/kai1/bu4/liao3/che1 , jiu4/hao2 hao3/xiu1 xi5/ba5 .",
+      "de": "Fahren kann Vater jetzt ohnehin nicht, also soll er sich gut ausruhen.",
+      "lit": "Sowieso kann Vater jetzt nicht Auto fahren, dann soll er sich gut ausruhen."
+    },
+    {
+      "id": "h5-l55-s48",
+      "zh": "事故以后，路口很快就围了一群人。",
+      "words": [
+        "事故|shi4 gu4",
+        "以后|yi3 hou4",
+        "路口|lu4 kou3",
+        "很|hen3",
+        "快|kuai4",
+        "就|jiu4",
+        "围|wei2",
+        "了|le5",
+        "一|yi1",
+        "群|qun2",
+        "人|ren2"
+      ],
+      "spoken": "shi4 gu4/yi3 hou4 , lu4 kou2/hen3/kuai4/jiu4/wei2/le5/yi4/qun2/ren2 .",
+      "de": "Nach dem Unfall stand an der Kreuzung schnell eine Menschentraube.",
+      "lit": "Nach dem Unfall hat sich an der Kreuzung sehr schnell eine Schar Menschen herum versammelt."
+    },
+    {
+      "id": "h5-l55-s27",
+      "zh": "开车的时候，要让行人先走。",
+      "words": [
+        "开车|kai1 che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "让|rang4",
+        "行人|xing2 ren2",
+        "先|xian1",
+        "走|zou3"
+      ],
+      "spoken": "kai1 che1/de5/shi2 hou5 , yao4/rang4/xing2 ren2/xian1/zou3 .",
+      "de": "Beim Autofahren muss man Fußgänger zuerst gehen lassen.",
+      "lit": "Wenn man Auto fährt, muss man die Fußgänger zuerst gehen lassen."
+    },
+    {
+      "id": "h5-l55-s28",
+      "zh": "前面的大巴挡住了灯，后面的司机看不见。",
+      "words": [
+        "前面|qian2 mian4",
+        "的|de5",
+        "大巴|da4 ba1",
+        "挡|dang3",
+        "住|zhu4",
+        "了|le5",
+        "灯|deng1",
+        "后面|hou4 mian4",
+        "的|de5",
+        "司机|si1 ji1",
+        "看|kan4",
+        "不见|bu2 jian4"
+      ],
+      "spoken": "qian2 mian5/de5/da4 ba1/dang3/zhu4/le5/deng1 , hou4 mian5/de5/si1 ji1/kan4/bu2 jian4 .",
+      "de": "Der Reisebus vorn verdeckte die Ampel, die Fahrer dahinter konnten sie nicht sehen.",
+      "lit": "Der große Bus vorn hat die Ampel verdeckt, die Fahrer hinten konnten sie nicht sehen."
+    },
+    {
+      "id": "h5-l55-v13",
+      "zh": "自从那天以后，浩然开车的时候特别小心。",
+      "words": [
+        "自从|zi4 cong2",
+        "那|na4",
+        "天|tian1",
+        "以后|yi3 hou4",
+        "浩然|hao4 ran2",
+        "开车|kai1 che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "特别|te4 bie2",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "zi4 cong2/na4/tian1/yi3 hou4 , hao4 ran2/kai1 che1/de5/shi2 hou5/te4 bie2/xiao3 xin1 .",
+      "de": "Seit jenem Tag fährt Haoran besonders vorsichtig.",
+      "lit": "Seit jenem Tag ist Haoran beim Autofahren besonders vorsichtig.",
+      "of": "h5-l55-s45"
+    },
+    {
+      "id": "h5-l55-v14",
+      "zh": "反正店里有马师傅，你就在医院多陪陪爸爸吧。",
+      "words": [
+        "反正|fan3 zheng4",
+        "店|dian4",
+        "里|li3",
+        "有|you3",
+        "马|ma3",
+        "师傅|shi1 fu5",
+        "你|ni3",
+        "就|jiu4",
+        "在|zai4",
+        "医院|yi1 yuan4",
+        "多|duo1",
+        "陪|pei2",
+        "陪|pei2",
+        "爸爸|ba4 ba5",
+        "吧|ba5"
+      ],
+      "spoken": "fan3 zheng4/dian4/li5/you2/ma3/shi1 fu5 , ni3/jiu4/zai4/yi1 yuan4/duo1/pei2/pei2/ba4 ba5/ba5 .",
+      "de": "Im Laden ist ja Meister Ma, bleib du ruhig mehr bei Vater im Krankenhaus.",
+      "lit": "Sowieso gibt es im Laden Meister Ma, du begleite im Krankenhaus Vater mehr.",
+      "of": "h5-l55-s47"
+    },
+    {
+      "id": "h5-l55-v15",
+      "zh": "一群行人站在路边，都在看那两辆车。",
+      "words": [
+        "一|yi1",
+        "群|qun2",
+        "行人|xing2 ren2",
+        "站|zhan4",
+        "在|zai4",
+        "路边|lu4 bian1",
+        "都|dou1",
+        "在|zai4",
+        "看|kan4",
+        "那|na4",
+        "两|liang3",
+        "辆|liang4",
+        "车|che1"
+      ],
+      "spoken": "yi4/qun2/xing2 ren2/zhan4/zai4/lu4 bian1 , dou1/zai4/kan4/na4/liang3/liang4/che1 .",
+      "de": "Eine Gruppe Fußgänger stand am Straßenrand und schaute auf die beiden Autos.",
+      "lit": "Eine Schar Fußgänger stand am Straßenrand, alle schauten auf jene zwei Autos.",
+      "of": "h5-l55-s48"
+    },
+    {
+      "id": "h5-l55-v07",
+      "zh": "下大雪的时候，山里的路常常不能通行。",
+      "words": [
+        "下|xia4",
+        "大|da4",
+        "雪|xue3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "山|shan1",
+        "里|li3",
+        "的|de5",
+        "路|lu4",
+        "常常|chang2 chang2",
+        "不|bu4",
+        "能|neng2",
+        "通行|tong1 xing2"
+      ],
+      "spoken": "xia4/da4/xue3/de5/shi2 hou5 , shan1/li5/de5/lu4/chang2 chang2/bu4/neng2/tong1 xing2 .",
+      "de": "Bei starkem Schnee sind die Straßen in den Bergen oft gesperrt.",
+      "lit": "Wenn starker Schnee fällt, kann man auf den Wegen in den Bergen oft nicht durchfahren.",
+      "of": "h5-l55-s21"
+    },
+    {
+      "id": "h5-l55-v08",
+      "zh": "那辆车开得太快了，一看就是超速了。",
+      "words": [
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "开|kai1",
+        "得|de5",
+        "太|tai4",
+        "快|kuai4",
+        "了|le5",
+        "一|yi1",
+        "看|kan4",
+        "就是|jiu4 shi4",
+        "超速|chao1 su4",
+        "了|le5"
+      ],
+      "spoken": "na4/liang4/che1/kai1/de5/tai4/kuai4/le5 , yi2/kan4/jiu4 shi4/chao1 su4/le5 .",
+      "de": "Der Wagen war viel zu schnell, man sah sofort, dass er die Geschwindigkeit überschritt.",
+      "lit": "Jenes Auto fuhr zu schnell, auf einen Blick hat es die Geschwindigkeit überschritten.",
+      "of": "h5-l55-s30"
+    },
+    {
+      "id": "h5-l55-v09",
+      "zh": "驾驶的时候，一定要注意前面的行人。",
+      "words": [
+        "驾驶|jia4 shi3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "一定|yi2 ding4",
+        "要|yao4",
+        "注意|zhu4 yi4",
+        "前面|qian2 mian4",
+        "的|de5",
+        "行人|xing2 ren2"
+      ],
+      "spoken": "jia4 shi3/de5/shi2 hou5 , yi2 ding4/yao4/zhu4 yi4/qian2 mian5/de5/xing2 ren2 .",
+      "de": "Beim Fahren muss man unbedingt auf die Fußgänger vorn achten.",
+      "lit": "Beim Fahren muss man unbedingt auf die Fußgänger vorn achten.",
+      "of": "h5-l55-s34"
+    },
+    {
+      "id": "h5-l55-v10",
+      "zh": "公交车在城里行驶得很慢。",
+      "words": [
+        "公交车|gong1 jiao1 che1",
+        "在|zai4",
+        "城|cheng2",
+        "里|li3",
+        "行驶|xing2 shi3",
+        "得|de5",
+        "很|hen3",
+        "慢|man4"
+      ],
+      "spoken": "gong1 jiao1 che1/zai4/cheng2/li3/xing2 shi3/de5/hen3/man4 .",
+      "de": "Busse fahren in der Stadt sehr langsam.",
+      "lit": "Der Bus fährt in der Stadt sehr langsam.",
+      "of": "h5-l55-s29"
+    },
+    {
+      "id": "h5-l56-s01",
+      "zh": "我们小区旁边就有一个派出所。",
+      "words": [
+        "我们|wo3 men5",
+        "小区|xiao3 qu1",
+        "旁边|pang2 bian1",
+        "就|jiu4",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "派出所|pai4 chu1 suo3"
+      ],
+      "spoken": "wo3 men5/xiao3 qu1/pang2 bian1/jiu4/you3/yi2/ge5/pai4 chu1 suo3 .",
+      "de": "Gleich neben unserer Wohnanlage ist eine Polizeiwache.",
+      "lit": "Neben unserer Wohnanlage gibt es eine Polizeiwache."
+    },
+    {
+      "id": "h5-l56-s02",
+      "zh": "身份证丢了，要去派出所办新的。",
+      "words": [
+        "身份证|shen1 fen4 zheng4",
+        "丢|diu1",
+        "了|le5",
+        "要|yao4",
+        "去|qu4",
+        "派出所|pai4 chu1 suo3",
+        "办|ban4",
+        "新|xin1",
+        "的|de5"
+      ],
+      "spoken": "shen1 fen4 zheng4/diu1/le5 , yao4/qu4/pai4 chu1 suo3/ban4/xin1/de5 .",
+      "de": "Wer seinen Personalausweis verloren hat, beantragt bei der Polizeiwache einen neuen.",
+      "lit": "Ist der Personalausweis verloren, muss man zur Polizeiwache gehen und einen neuen machen lassen."
+    },
+    {
+      "id": "h5-l56-s03",
+      "zh": "有什么事，可以去派出所找警察帮忙。",
+      "words": [
+        "有|you3",
+        "什么|shen2 me5",
+        "事|shi4",
+        "可以|ke3 yi3",
+        "去|qu4",
+        "派出所|pai4 chu1 suo3",
+        "找|zhao3",
+        "警察|jing3 cha2",
+        "帮忙|bang1 mang2"
+      ],
+      "spoken": "you3/shen2 me5/shi4 , ke2 yi3/qu4/pai4 chu1 suo2/zhao2/jing3 cha2/bang1 mang2 .",
+      "de": "Wenn etwas ist, kann man auf der Polizeiwache um Hilfe bitten.",
+      "lit": "Wenn es irgendeine Sache gibt, kann man zur Polizeiwache gehen und die Polizei um Hilfe bitten."
+    },
+    {
+      "id": "h5-l56-s04",
+      "zh": "交通事故不是派出所管的，是交警管的。",
+      "words": [
+        "交通|jiao1 tong1",
+        "事故|shi4 gu4",
+        "不|bu4",
+        "是|shi4",
+        "派出所|pai4 chu1 suo3",
+        "管|guan3",
+        "的|de5",
+        "是|shi4",
+        "交警|jiao1 jing3",
+        "管|guan3",
+        "的|de5"
+      ],
+      "spoken": "jiao1 tong1/shi4 gu4/bu2/shi4/pai4 chu1 suo2/guan3/de5 , shi4/jiao1 jing2/guan3/de5 .",
+      "de": "Verkehrsunfälle sind nicht Sache der Polizeiwache, sondern der Verkehrspolizei.",
+      "lit": "Verkehrsunfälle sind nicht das, was die Polizeiwache verwaltet, es ist das, was die Verkehrspolizei verwaltet."
+    },
+    {
+      "id": "h5-l56-s05",
+      "zh": "警察让那个车主拿出驾照。",
+      "words": [
+        "警察|jing3 cha2",
+        "让|rang4",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "拿|na2",
+        "出|chu1",
+        "驾照|jia4 zhao4"
+      ],
+      "spoken": "jing3 cha2/rang4/na4 ge5/che1 zhu3/na2/chu1/jia4 zhao4 .",
+      "de": "Der Polizist bat den Halter, seinen Führerschein zu zeigen.",
+      "lit": "Der Polizist ließ jenen Besitzer den Führerschein herausnehmen."
+    },
+    {
+      "id": "h5-l56-s06",
+      "zh": "浩然的爸爸二十岁就拿到了驾照。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "二|er4",
+        "十|shi2",
+        "岁|sui4",
+        "就|jiu4",
+        "拿|na2",
+        "到|dao4",
+        "了|le5",
+        "驾照|jia4 zhao4"
+      ],
+      "spoken": "hao4 ran2/de5/ba4 ba5/er4/shi2/sui4/jiu4/na2/dao4/le5/jia4 zhao4 .",
+      "de": "Haorans Vater hat schon mit zwanzig den Führerschein bekommen.",
+      "lit": "Haorans Vater hat mit zwanzig Jahren schon den Führerschein bekommen."
+    },
+    {
+      "id": "h5-l56-s07",
+      "zh": "丽娜在德国有驾照，可是在中国不能用。",
+      "words": [
+        "丽娜|li4 na4",
+        "在|zai4",
+        "德国|de2 guo2",
+        "有|you3",
+        "驾照|jia4 zhao4",
+        "可是|ke3 shi4",
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "不|bu4",
+        "能|neng2",
+        "用|yong4"
+      ],
+      "spoken": "li4 na4/zai4/de2 guo2/you3/jia4 zhao4 , ke3 shi4/zai4/zhong1 guo2/bu4/neng2/yong4 .",
+      "de": "Lena hat in Deutschland einen Führerschein, aber in China gilt er nicht.",
+      "lit": "Lena hat in Deutschland einen Führerschein, aber in China kann sie ihn nicht benutzen."
+    },
+    {
+      "id": "h5-l56-s08",
+      "zh": "没有驾照的人不能开车。",
+      "words": [
+        "没有|mei2 you3",
+        "驾照|jia4 zhao4",
+        "的|de5",
+        "人|ren2",
+        "不|bu4",
+        "能|neng2",
+        "开车|kai1 che1"
+      ],
+      "spoken": "mei2 you3/jia4 zhao4/de5/ren2/bu4/neng2/kai1 che1 .",
+      "de": "Wer keinen Führerschein hat, darf nicht fahren.",
+      "lit": "Menschen ohne Führerschein dürfen nicht Auto fahren."
+    },
+    {
+      "id": "h5-l56-s09",
+      "zh": "派出所的警察对我们很热情。",
+      "words": [
+        "派出所|pai4 chu1 suo3",
+        "的|de5",
+        "警察|jing3 cha2",
+        "对|dui4",
+        "我们|wo3 men5",
+        "很|hen3",
+        "热情|re4 qing2"
+      ],
+      "spoken": "pai4 chu1 suo3/de5/jing3 cha2/dui4/wo3 men5/hen3/re4 qing2 .",
+      "de": "Die Polizisten auf der Wache waren sehr freundlich zu uns.",
+      "lit": "Die Polizisten der Polizeiwache waren zu uns sehr herzlich."
+    },
+    {
+      "id": "h5-l56-s11",
+      "zh": "爸爸开车的时候一直使用安全带。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "开车|kai1 che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "一直|yi4 zhi2",
+        "使用|shi3 yong4",
+        "安全带|an1 quan2 dai4"
+      ],
+      "spoken": "ba4 ba5/kai1 che1/de5/shi2 hou5/yi4 zhi2/shi3 yong4/an1 quan2 dai4 .",
+      "de": "Vater ist beim Fahren immer angeschnallt.",
+      "lit": "Vater benutzt beim Autofahren immer den Sicherheitsgurt."
+    },
+    {
+      "id": "h5-l56-s12",
+      "zh": "医生说，是安全带救了爸爸。",
+      "words": [
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "是|shi4",
+        "安全带|an1 quan2 dai4",
+        "救|jiu4",
+        "了|le5",
+        "爸爸|ba4 ba5"
+      ],
+      "spoken": "yi1 sheng1/shuo1 , shi4/an1 quan2 dai4/jiu4/le5/ba4 ba5 .",
+      "de": "Der Arzt sagt, der Gurt hat Vater gerettet.",
+      "lit": "Der Arzt sagt, es war der Sicherheitsgurt, der Vater gerettet hat."
+    },
+    {
+      "id": "h5-l56-s13",
+      "zh": "坐在后面的人也要使用安全带。",
+      "words": [
+        "坐|zuo4",
+        "在|zai4",
+        "后面|hou4 mian4",
+        "的|de5",
+        "人|ren2",
+        "也|ye3",
+        "要|yao4",
+        "使用|shi3 yong4",
+        "安全带|an1 quan2 dai4"
+      ],
+      "spoken": "zuo4/zai4/hou4 mian5/de5/ren2/ye3/yao4/shi3 yong4/an1 quan2 dai4 .",
+      "de": "Auch wer hinten sitzt, muss sich anschnallen.",
+      "lit": "Menschen, die hinten sitzen, müssen auch den Sicherheitsgurt benutzen."
+    },
+    {
+      "id": "h5-l56-s14",
+      "zh": "警察说，现场的照片都是证据。",
+      "words": [
+        "警察|jing3 cha2",
+        "说|shuo1",
+        "现场|xian4 chang3",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "都|dou1",
+        "是|shi4",
+        "证据|zheng4 ju4"
+      ],
+      "spoken": "jing3 cha2/shuo1 , xian4 chang3/de5/zhao4 pian4/dou1/shi4/zheng4 ju4 .",
+      "de": "Die Polizei sagt, die Fotos vom Unfallort sind alle Beweise.",
+      "lit": "Die Polizei sagt, die Fotos des Ortes des Geschehens sind alle Beweise."
+    },
+    {
+      "id": "h5-l56-s15",
+      "zh": "没有证据，就不能说是谁的错。",
+      "words": [
+        "没有|mei2 you3",
+        "证据|zheng4 ju4",
+        "就|jiu4",
+        "不|bu4",
+        "能|neng2",
+        "说|shuo1",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5",
+        "错|cuo4"
+      ],
+      "spoken": "mei2 you3/zheng4 ju4 , jiu4/bu4/neng2/shuo1/shi4/shei2/de5/cuo4 .",
+      "de": "Ohne Beweise kann man nicht sagen, wer schuld ist.",
+      "lit": "Gibt es keine Beweise, kann man nicht sagen, wessen Fehler es ist."
+    },
+    {
+      "id": "h5-l56-s16",
+      "zh": "路口的视频是最好的证据。",
+      "words": [
+        "路口|lu4 kou3",
+        "的|de5",
+        "视频|shi4 pin2",
+        "是|shi4",
+        "最好|zui4 hao3",
+        "的|de5",
+        "证据|zheng4 ju4"
+      ],
+      "spoken": "lu4 kou3/de5/shi4 pin2/shi4/zui4 hao3/de5/zheng4 ju4 .",
+      "de": "Das Video der Kreuzung ist der beste Beweis.",
+      "lit": "Das Video der Kreuzung ist der beste Beweis."
+    },
+    {
+      "id": "h5-l56-s17",
+      "zh": "你说他超速了，有证据吗？",
+      "words": [
+        "你|ni3",
+        "说|shuo1",
+        "他|ta1",
+        "超速|chao1 su4",
+        "了|le5",
+        "有|you3",
+        "证据|zheng4 ju4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shuo1/ta1/chao1 su4/le5 , you3/zheng4 ju4/ma5 ?",
+      "de": "Du sagst, er war zu schnell. Hast du Beweise?",
+      "lit": "Du sagst, er hat die Geschwindigkeit überschritten, gibt es Beweise?"
+    },
+    {
+      "id": "h5-l56-s18",
+      "zh": "这辆车的安全带坏了，不能开。",
+      "words": [
+        "这|zhe4",
+        "辆|liang4",
+        "车|che1",
+        "的|de5",
+        "安全带|an1 quan2 dai4",
+        "坏|huai4",
+        "了|le5",
+        "不|bu4",
+        "能|neng2",
+        "开|kai1"
+      ],
+      "spoken": "zhe4/liang4/che1/de5/an1 quan2 dai4/huai4/le5 , bu4/neng2/kai1 .",
+      "de": "Der Gurt in diesem Auto ist kaputt, damit darf man nicht fahren.",
+      "lit": "Der Sicherheitsgurt dieses Autos ist kaputt, man kann es nicht fahren."
+    },
+    {
+      "id": "h5-l56-s19",
+      "zh": "警察正在找这件事的证据。",
+      "words": [
+        "警察|jing3 cha2",
+        "正在|zheng4 zai4",
+        "找|zhao3",
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "的|de5",
+        "证据|zheng4 ju4"
+      ],
+      "spoken": "jing3 cha2/zheng4 zai4/zhao3/zhe4/jian4/shi4/de5/zheng4 ju4 .",
+      "de": "Die Polizei sucht gerade Beweise in dieser Sache.",
+      "lit": "Die Polizei ist dabei, die Beweise dieser Sache zu suchen."
+    },
+    {
+      "id": "h5-l56-s20",
+      "zh": "据警察说，那辆车当时开得很快。",
+      "words": [
+        "据|ju4",
+        "警察|jing3 cha2",
+        "说|shuo1",
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "当时|dang1 shi2",
+        "开|kai1",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "ju4/jing3 cha2/shuo1 , na4/liang4/che1/dang1 shi2/kai1/de5/hen3/kuai4 .",
+      "de": "Laut Polizei war der Wagen damals sehr schnell.",
+      "lit": "Nach dem, was die Polizei sagt, fuhr jenes Auto damals sehr schnell."
+    },
+    {
+      "id": "h5-l56-s21",
+      "zh": "据了解，那个车主那天早上要去开一个很重要的会。",
+      "words": [
+        "据|ju4",
+        "了解|liao3 jie3",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "那|na4",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "要|yao4",
+        "去|qu4",
+        "开|kai1",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "重要|zhong4 yao4",
+        "的|de5",
+        "会|hui4"
+      ],
+      "spoken": "ju4/liao2 jie3 , na4 ge5/che1 zhu3/na4/tian1/zao3 shang5/yao4/qu4/kai1/yi2/ge5/hen3/zhong4 yao4/de5/hui4 .",
+      "de": "Wie man erfahren hat, wollte der Halter an dem Morgen zu einer sehr wichtigen Besprechung.",
+      "lit": "Nach dem, was man erfahren hat, wollte jener Besitzer an dem Morgen zu einer sehr wichtigen Sitzung gehen."
+    },
+    {
+      "id": "h5-l56-s22",
+      "zh": "据医生说，爸爸的腿要三个月才能好。",
+      "words": [
+        "据|ju4",
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "腿|tui3",
+        "要|yao4",
+        "三|san1",
+        "个|ge4",
+        "月|yue4",
+        "才|cai2",
+        "能|neng2",
+        "好|hao3"
+      ],
+      "spoken": "ju4/yi1 sheng1/shuo1 , ba4 ba5/de5/tui3/yao4/san1/ge5/yue4/cai2/neng2/hao3 .",
+      "de": "Laut Arzt braucht Vaters Bein drei Monate, bis es wieder gut ist.",
+      "lit": "Nach dem, was der Arzt sagt, braucht Vaters Bein drei Monate, erst dann kann es gut werden."
+    },
+    {
+      "id": "h5-l56-s23",
+      "zh": "据调查，这个路口去年发生过好几次事故。",
+      "words": [
+        "据|ju4",
+        "调查|diao4 cha2",
+        "这个|zhe4 ge5",
+        "路口|lu4 kou3",
+        "去年|qu4 nian2",
+        "发生|fa1 sheng1",
+        "过|guo4",
+        "好|hao3",
+        "几|ji3",
+        "次|ci4",
+        "事故|shi4 gu4"
+      ],
+      "spoken": "ju4/diao4 cha2 , zhe4 ge5/lu4 kou3/qu4 nian2/fa1 sheng1/guo4/hao2/ji3/ci4/shi4 gu4 .",
+      "de": "Laut Untersuchung hat es an dieser Kreuzung letztes Jahr mehrere Unfälle gegeben.",
+      "lit": "Nach der Untersuchung sind an dieser Kreuzung letztes Jahr ziemlich viele Male Unfälle passiert."
+    },
+    {
+      "id": "h5-l56-s24",
+      "zh": "据那位行人说，红灯已经亮了好几秒了。",
+      "words": [
+        "据|ju4",
+        "那|na4",
+        "位|wei4",
+        "行人|xing2 ren2",
+        "说|shuo1",
+        "红|hong2",
+        "灯|deng1",
+        "已经|yi3 jing1",
+        "亮|liang4",
+        "了|le5",
+        "好|hao3",
+        "几|ji3",
+        "秒|miao3",
+        "了|le5"
+      ],
+      "spoken": "ju4/na4/wei4/xing2 ren2/shuo1 , hong2/deng1/yi3 jing1/liang4/le5/hao2/ji2/miao3/le5 .",
+      "de": "Nach Aussage der Fußgängerin war die Ampel schon einige Sekunden rot.",
+      "lit": "Nach dem, was jene Fußgängerin sagt, war das rote Licht schon etliche Sekunden an."
+    },
+    {
+      "id": "h5-l56-s25",
+      "zh": "据新闻说，明天会下大雨。",
+      "words": [
+        "据|ju4",
+        "新闻|xin1 wen2",
+        "说|shuo1",
+        "明天|ming2 tian1",
+        "会|hui4",
+        "下|xia4",
+        "大|da4",
+        "雨|yu3"
+      ],
+      "spoken": "ju4/xin1 wen2/shuo1 , ming2 tian1/hui4/xia4/da4/yu3 .",
+      "de": "Laut Nachrichten regnet es morgen stark.",
+      "lit": "Nach dem, was die Nachrichten sagen, wird es morgen stark regnen."
+    },
+    {
+      "id": "h5-l56-v05",
+      "zh": "据交警说，路口的视频看得很清楚。",
+      "words": [
+        "据|ju4",
+        "交警|jiao1 jing3",
+        "说|shuo1",
+        "路口|lu4 kou3",
+        "的|de5",
+        "视频|shi4 pin2",
+        "看|kan4",
+        "得|de5",
+        "很|hen3",
+        "清楚|qing1 chu5"
+      ],
+      "spoken": "ju4/jiao1 jing3/shuo1 , lu4 kou3/de5/shi4 pin2/kan4/de5/hen3/qing1 chu5 .",
+      "de": "Laut Verkehrspolizei ist auf dem Video der Kreuzung alles gut zu sehen.",
+      "lit": "Nach dem, was die Verkehrspolizei sagt, sieht man das Video der Kreuzung sehr klar.",
+      "of": "h5-l56-s20"
+    },
+    {
+      "id": "h5-l56-v06",
+      "zh": "据护士说，爸爸昨天晚上睡得不错。",
+      "words": [
+        "据|ju4",
+        "护士|hu4 shi5",
+        "说|shuo1",
+        "爸爸|ba4 ba5",
+        "昨天|zuo2 tian1",
+        "晚上|wan3 shang5",
+        "睡|shui4",
+        "得|de5",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "ju4/hu4 shi5/shuo1 , ba4 ba5/zuo2 tian1/wan3 shang5/shui4/de5/bu2 cuo4 .",
+      "de": "Laut Krankenschwester hat Vater letzte Nacht ganz gut geschlafen.",
+      "lit": "Nach dem, was die Krankenschwester sagt, hat Vater gestern Abend nicht schlecht geschlafen.",
+      "alt": [
+        "据护士说，昨天爸爸晚上睡得不错。",
+        "据护士说，昨天晚上爸爸睡得不错。"
+      ],
+      "of": "h5-l56-s22"
+    },
+    {
+      "id": "h5-l56-s26",
+      "zh": "事实是，红灯的时候那辆车没有停。",
+      "words": [
+        "事实|shi4 shi2",
+        "是|shi4",
+        "红|hong2",
+        "灯|deng1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "没有|mei2 you3",
+        "停|ting2"
+      ],
+      "spoken": "shi4 shi2/shi4 , hong2/deng1/de5/shi2 hou5/na4/liang4/che1/mei2 you3/ting2 .",
+      "de": "Tatsache ist: Der Wagen hielt bei Rot nicht an.",
+      "lit": "Die Tatsache ist, beim roten Licht hat jenes Auto nicht angehalten."
+    },
+    {
+      "id": "h5-l56-s27",
+      "zh": "他说的跟事实完全不一样。",
+      "words": [
+        "他|ta1",
+        "说|shuo1",
+        "的|de5",
+        "跟|gen1",
+        "事实|shi4 shi2",
+        "完全|wan2 quan2",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "ta1/shuo1/de5/gen1/shi4 shi2/wan2 quan2/bu4/yi2 yang4 .",
+      "de": "Was er sagt, stimmt überhaupt nicht mit den Tatsachen überein.",
+      "lit": "Was er sagt, ist mit den Tatsachen völlig nicht gleich."
+    },
+    {
+      "id": "h5-l56-s28",
+      "zh": "警察只相信事实。",
+      "words": [
+        "警察|jing3 cha2",
+        "只|zhi3",
+        "相信|xiang1 xin4",
+        "事实|shi4 shi2"
+      ],
+      "spoken": "jing3 cha2/zhi3/xiang1 xin4/shi4 shi2 .",
+      "de": "Die Polizei glaubt nur an Tatsachen.",
+      "lit": "Die Polizei glaubt nur den Tatsachen."
+    },
+    {
+      "id": "h5-l56-s29",
+      "zh": "那位行人说的都是真实的情况。",
+      "words": [
+        "那|na4",
+        "位|wei4",
+        "行人|xing2 ren2",
+        "说|shuo1",
+        "的|de5",
+        "都|dou1",
+        "是|shi4",
+        "真实|zhen1 shi2",
+        "的|de5",
+        "情况|qing2 kuang4"
+      ],
+      "spoken": "na4/wei4/xing2 ren2/shuo1/de5/dou1/shi4/zhen1 shi2/de5/qing2 kuang4 .",
+      "de": "Was die Fußgängerin erzählt, ist alles wirklich so gewesen.",
+      "lit": "Was jene Fußgängerin sagt, ist alles die wahre Lage."
+    },
+    {
+      "id": "h5-l56-s30",
+      "zh": "这个视频是真实的，谁也改不了。",
+      "words": [
+        "这个|zhe4 ge5",
+        "视频|shi4 pin2",
+        "是|shi4",
+        "真实|zhen1 shi2",
+        "的|de5",
+        "谁|shei2",
+        "也|ye3",
+        "改|gai3",
+        "不|bu4",
+        "了|liao3"
+      ],
+      "spoken": "zhe4 ge5/shi4 pin2/shi4/zhen1 shi2/de5 , shei2/ye2/gai3/bu4/liao3 .",
+      "de": "Das Video ist echt, niemand kann es verändern.",
+      "lit": "Dieses Video ist echt, niemand kann es ändern."
+    },
+    {
+      "id": "h5-l56-s31",
+      "zh": "请你把真实的想法告诉我。",
+      "words": [
+        "请|qing3",
+        "你|ni3",
+        "把|ba3",
+        "真实|zhen1 shi2",
+        "的|de5",
+        "想法|xiang3 fa3",
+        "告诉|gao4 su5",
+        "我|wo3"
+      ],
+      "spoken": "qing2/ni2/ba3/zhen1 shi2/de5/xiang2 fa3/gao4 su5/wo3 .",
+      "de": "Sag mir bitte, was du wirklich denkst.",
+      "lit": "Bitte sag mir deine wahren Gedanken."
+    },
+    {
+      "id": "h5-l56-s32",
+      "zh": "这本书写的是一个真实的故事。",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "写|xie3",
+        "的|de5",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "真实|zhen1 shi2",
+        "的|de5",
+        "故事|gu4 shi5"
+      ],
+      "spoken": "zhe4/ben3/shu1/xie3/de5/shi4/yi2/ge5/zhen1 shi2/de5/gu4 shi5 .",
+      "de": "Dieses Buch erzählt eine wahre Geschichte.",
+      "lit": "Was dieses Buch schreibt, ist eine wahre Geschichte."
+    },
+    {
+      "id": "h5-l56-s33",
+      "zh": "事实上，他那天要去的会并不重要。",
+      "words": [
+        "事实|shi4 shi2",
+        "上|shang4",
+        "他|ta1",
+        "那|na4",
+        "天|tian1",
+        "要|yao4",
+        "去|qu4",
+        "的|de5",
+        "会|hui4",
+        "并|bing4",
+        "不|bu4",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "shi4 shi2/shang4 , ta1/na4/tian1/yao4/qu4/de5/hui4/bing4/bu2/zhong4 yao4 .",
+      "de": "In Wahrheit war die Besprechung an dem Tag gar nicht so wichtig.",
+      "lit": "Tatsächlich war die Sitzung, zu der er an dem Tag gehen wollte, keineswegs wichtig."
+    },
+    {
+      "id": "h5-l56-v07",
+      "zh": "事实是，爸爸那天开得很慢。",
+      "words": [
+        "事实|shi4 shi2",
+        "是|shi4",
+        "爸爸|ba4 ba5",
+        "那|na4",
+        "天|tian1",
+        "开|kai1",
+        "得|de5",
+        "很|hen3",
+        "慢|man4"
+      ],
+      "spoken": "shi4 shi2/shi4 , ba4 ba5/na4/tian1/kai1/de5/hen3/man4 .",
+      "de": "Tatsache ist: Vater fuhr an dem Tag sehr langsam.",
+      "lit": "Die Tatsache ist, Vater fuhr an dem Tag sehr langsam.",
+      "of": "h5-l56-s26"
+    },
+    {
+      "id": "h5-l56-v08",
+      "zh": "他讲的事情都是真实的吗？",
+      "words": [
+        "他|ta1",
+        "讲|jiang3",
+        "的|de5",
+        "事情|shi4 qing5",
+        "都|dou1",
+        "是|shi4",
+        "真实|zhen1 shi2",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "ta1/jiang3/de5/shi4 qing5/dou1/shi4/zhen1 shi2/de5/ma5 ?",
+      "de": "Ist das alles wirklich so passiert, was er erzählt?",
+      "lit": "Sind die Dinge, die er erzählt, alle wahr?",
+      "of": "h5-l56-s29"
+    },
+    {
+      "id": "h5-l56-s34",
+      "zh": "那个车主否认自己超速了。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "否认|fou3 ren4",
+        "自己|zi4 ji3",
+        "超速|chao1 su4",
+        "了|le5"
+      ],
+      "spoken": "na4 ge5/che1 zhu2/fou3 ren4/zi4 ji3/chao1 su4/le5 .",
+      "de": "Der Halter bestreitet, zu schnell gefahren zu sein.",
+      "lit": "Jener Besitzer bestreitet, dass er selbst die Geschwindigkeit überschritten hat."
+    },
+    {
+      "id": "h5-l56-s35",
+      "zh": "一开始，他什么都否认。",
+      "words": [
+        "一|yi1",
+        "开始|kai1 shi3",
+        "他|ta1",
+        "什么|shen2 me5",
+        "都|dou1",
+        "否认|fou3 ren4"
+      ],
+      "spoken": "yi4/kai1 shi3 , ta1/shen2 me5/dou1/fou3 ren4 .",
+      "de": "Anfangs bestritt er alles.",
+      "lit": "Am Anfang hat er alles bestritten."
+    },
+    {
+      "id": "h5-l56-s36",
+      "zh": "他说是出租车开得太快，可是浩然的爸爸否认了。",
+      "words": [
+        "他|ta1",
+        "说|shuo1",
+        "是|shi4",
+        "出租车|chu1 zu1 che1",
+        "开|kai1",
+        "得|de5",
+        "太|tai4",
+        "快|kuai4",
+        "可是|ke3 shi4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "否认|fou3 ren4",
+        "了|le5"
+      ],
+      "spoken": "ta1/shuo1/shi4/chu1 zu1 che1/kai1/de5/tai4/kuai4 , ke3 shi4/hao4 ran2/de5/ba4 ba5/fou3 ren4/le5 .",
+      "de": "Er sagte, das Taxi sei zu schnell gewesen, aber Haorans Vater bestritt das.",
+      "lit": "Er sagte, es sei das Taxi gewesen, das zu schnell fuhr, aber Haorans Vater hat es bestritten."
+    },
+    {
+      "id": "h5-l56-s37",
+      "zh": "看了视频以后，他终于承认是自己的错。",
+      "words": [
+        "看|kan4",
+        "了|le5",
+        "视频|shi4 pin2",
+        "以后|yi3 hou4",
+        "他|ta1",
+        "终于|zhong1 yu2",
+        "承认|cheng2 ren4",
+        "是|shi4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "错|cuo4"
+      ],
+      "spoken": "kan4/le5/shi4 pin2/yi3 hou4 , ta1/zhong1 yu2/cheng2 ren4/shi4/zi4 ji3/de5/cuo4 .",
+      "de": "Nachdem er das Video gesehen hatte, gab er endlich zu, dass es sein Fehler war.",
+      "lit": "Nachdem er das Video gesehen hatte, gab er endlich zu, dass es sein eigener Fehler war."
+    },
+    {
+      "id": "h5-l56-s38",
+      "zh": "承认错误不容易，可是很重要。",
+      "words": [
+        "承认|cheng2 ren4",
+        "错误|cuo4 wu4",
+        "不|bu4",
+        "容易|rong2 yi4",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "cheng2 ren4/cuo4 wu4/bu4/rong2 yi4 , ke3 shi4/hen3/zhong4 yao4 .",
+      "de": "Einen Fehler zuzugeben ist nicht leicht, aber wichtig.",
+      "lit": "Einen Fehler zuzugeben ist nicht leicht, aber sehr wichtig."
+    },
+    {
+      "id": "h5-l56-s39",
+      "zh": "他承认自己那天太着急了。",
+      "words": [
+        "他|ta1",
+        "承认|cheng2 ren4",
+        "自己|zi4 ji3",
+        "那|na4",
+        "天|tian1",
+        "太|tai4",
+        "着急|zhao2 ji2",
+        "了|le5"
+      ],
+      "spoken": "ta1/cheng2 ren4/zi4 ji3/na4/tian1/tai4/zhao2 ji2/le5 .",
+      "de": "Er gibt zu, dass er an dem Tag zu sehr in Eile war.",
+      "lit": "Er gibt zu, dass er selbst an dem Tag zu ungeduldig war."
+    },
+    {
+      "id": "h5-l56-s40",
+      "zh": "孩子承认自己没做作业。",
+      "words": [
+        "孩子|hai2 zi5",
+        "承认|cheng2 ren4",
+        "自己|zi4 ji3",
+        "没|mei2",
+        "做|zuo4",
+        "作业|zuo4 ye4"
+      ],
+      "spoken": "hai2 zi5/cheng2 ren4/zi4 ji3/mei2/zuo4/zuo4 ye4 .",
+      "de": "Das Kind gibt zu, dass es seine Hausaufgaben nicht gemacht hat.",
+      "lit": "Das Kind gibt zu, dass es selbst die Hausaufgaben nicht gemacht hat."
+    },
+    {
+      "id": "h5-l56-s41",
+      "zh": "她否认自己说过这些。",
+      "words": [
+        "她|ta1",
+        "否认|fou3 ren4",
+        "自己|zi4 ji3",
+        "说|shuo1",
+        "过|guo5",
+        "这些|zhe4 xie1"
+      ],
+      "spoken": "ta1/fou3 ren4/zi4 ji3/shuo1/guo5/zhe4 xie1 .",
+      "de": "Sie bestreitet, das gesagt zu haben.",
+      "lit": "Sie bestreitet, dies gesagt zu haben."
+    },
+    {
+      "id": "h5-l56-v09",
+      "zh": "最后，那个车主承认自己超速了。",
+      "words": [
+        "最后|zui4 hou4",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "承认|cheng2 ren4",
+        "自己|zi4 ji3",
+        "超速|chao1 su4",
+        "了|le5"
+      ],
+      "spoken": "zui4 hou4 , na4 ge5/che1 zhu3/cheng2 ren4/zi4 ji3/chao1 su4/le5 .",
+      "de": "Am Ende gab der Halter zu, zu schnell gefahren zu sein.",
+      "lit": "Am Ende gab jener Besitzer zu, dass er die Geschwindigkeit überschritten hatte.",
+      "of": "h5-l56-s37"
+    },
+    {
+      "id": "h5-l56-v10",
+      "zh": "他否认自己开车的时候看了手机。",
+      "words": [
+        "他|ta1",
+        "否认|fou3 ren4",
+        "自己|zi4 ji3",
+        "开车|kai1 che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "看|kan4",
+        "了|le5",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "ta1/fou3 ren4/zi4 ji3/kai1 che1/de5/shi2 hou5/kan4/le5/shou3 ji1 .",
+      "de": "Er bestreitet, beim Fahren aufs Handy geschaut zu haben.",
+      "lit": "Er bestreitet, dass er beim Autofahren aufs Handy geschaut hat.",
+      "of": "h5-l56-s34"
+    },
+    {
+      "id": "h5-l56-v01",
+      "zh": "警察看了看他的驾照，又看了看他。",
+      "words": [
+        "警察|jing3 cha2",
+        "看|kan4",
+        "了|le5",
+        "看|kan4",
+        "他|ta1",
+        "的|de5",
+        "驾照|jia4 zhao4",
+        "又|you4",
+        "看|kan4",
+        "了|le5",
+        "看|kan4",
+        "他|ta1"
+      ],
+      "spoken": "jing3 cha2/kan4/le5/kan4/ta1/de5/jia4 zhao4 , you4/kan4/le5/kan4/ta1 .",
+      "de": "Der Polizist sah sich seinen Führerschein an und dann ihn.",
+      "lit": "Der Polizist hat seinen Führerschein angeschaut und dann ihn angeschaut.",
+      "of": "h5-l56-s05"
+    },
+    {
+      "id": "h5-l56-s42",
+      "zh": "浩然和丽娜急忙赶到交警那儿。",
+      "words": [
+        "浩然|hao4 ran2",
+        "和|he2",
+        "丽娜|li4 na4",
+        "急忙|ji2 mang2",
+        "赶|gan3",
+        "到|dao4",
+        "交警|jiao1 jing3",
+        "那儿|na4 r5"
+      ],
+      "spoken": "hao4 ran2/he2/li4 na4/ji2 mang2/gan3/dao4/jiao1 jing3/na4 r5 .",
+      "de": "Haoran und Lena eilen zur Verkehrspolizei.",
+      "lit": "Haoran und Lena sind eilig zur Verkehrspolizei geeilt."
+    },
+    {
+      "id": "h5-l56-s43",
+      "zh": "那个车主急得不得了，一直在看手机。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "急|ji2",
+        "得|de5",
+        "不得了|bu4 de2 liao3",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "看|kan4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "na4 ge5/che1 zhu3/ji2/de5/bu4 de2 liao3 , yi4 zhi2/zai4/kan4/shou3 ji1 .",
+      "de": "Der Halter war furchtbar ungeduldig und schaute ständig aufs Handy.",
+      "lit": "Jener Besitzer war so ungeduldig, dass es schlimm war, er schaute ununterbrochen aufs Handy."
+    },
+    {
+      "id": "h5-l56-s44",
+      "zh": "浩然看了一眼那个车主，什么都没说。",
+      "words": [
+        "浩然|hao4 ran2",
+        "看|kan4",
+        "了|le5",
+        "一|yi1",
+        "眼|yan3",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "什么|shen2 me5",
+        "都|dou1",
+        "没|mei2",
+        "说|shuo1"
+      ],
+      "spoken": "hao4 ran2/kan4/le5/yi4/yan3/na4 ge5/che1 zhu3 , shen2 me5/dou1/mei2/shuo1 .",
+      "de": "Haoran wirft dem Halter einen Blick zu und sagt nichts.",
+      "lit": "Haoran hat jenem Besitzer einen Blick zugeworfen und nichts gesagt."
+    },
+    {
+      "id": "h5-l56-s45",
+      "zh": "视频里，那辆车仿佛没看见红灯似的，一直往前开。",
+      "words": [
+        "视频|shi4 pin2",
+        "里|li3",
+        "那|na4",
+        "辆|liang4",
+        "车|che1",
+        "仿佛|fang3 fu2",
+        "没|mei2",
+        "看见|kan4 jian4",
+        "红|hong2",
+        "灯|deng1",
+        "似的|shi4 de5",
+        "一直|yi4 zhi2",
+        "往|wang3",
+        "前|qian2",
+        "开|kai1"
+      ],
+      "spoken": "shi4 pin2/li3 , na4/liang4/che1/fang3 fu2/mei2/kan4 jian4/hong2/deng1/shi4 de5 , yi4 zhi2/wang3/qian2/kai1 .",
+      "de": "Im Video fährt der Wagen einfach weiter, als hätte er die rote Ampel nicht gesehen.",
+      "lit": "Im Video fährt jenes Auto, als ob es das rote Licht nicht gesehen hätte, die ganze Zeit weiter nach vorn."
+    },
+    {
+      "id": "h5-l56-s46",
+      "zh": "丽娜想来想去，觉得还是先别生气。",
+      "words": [
+        "丽娜|li4 na4",
+        "想|xiang3",
+        "来|lai2",
+        "想|xiang3",
+        "去|qu4",
+        "觉得|jue2 de5",
+        "还|hai2",
+        "是|shi4",
+        "先|xian1",
+        "别|bie2",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "li4 na4/xiang3/lai2/xiang3/qu4 , jue2 de5/hai2/shi4/xian1/bie2/sheng1 qi4 .",
+      "de": "Lena überlegt hin und her und findet, es ist besser, sich erst einmal nicht aufzuregen.",
+      "lit": "Lena denkt hin und her und findet, es ist doch besser, zuerst nicht wütend zu werden."
+    },
+    {
+      "id": "h5-l56-s47",
+      "zh": "用不着多说，看了视频就都清楚了。",
+      "words": [
+        "用|yong4",
+        "不|bu4",
+        "着|zhao2",
+        "多|duo1",
+        "说|shuo1",
+        "看|kan4",
+        "了|le5",
+        "视频|shi4 pin2",
+        "就|jiu4",
+        "都|dou1",
+        "清楚|qing1 chu5",
+        "了|le5"
+      ],
+      "spoken": "yong4/bu4/zhao2/duo1/shuo1 , kan4/le5/shi4 pin2/jiu4/dou1/qing1 chu5/le5 .",
+      "de": "Man muss nicht viel reden, das Video macht alles klar.",
+      "lit": "Man braucht nicht viel zu sagen, wenn man das Video gesehen hat, ist alles klar."
+    },
+    {
+      "id": "h5-l56-s48",
+      "zh": "警察让两个人都坐下来，为的是让大家冷静一点儿。",
+      "words": [
+        "警察|jing3 cha2",
+        "让|rang4",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "坐|zuo4",
+        "下来|xia4 lai2",
+        "为|wei4",
+        "的|de5",
+        "是|shi4",
+        "让|rang4",
+        "大家|da4 jia1",
+        "冷静|leng3 jing4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "jing3 cha2/rang4/liang3/ge5/ren2/dou1/zuo4/xia4 lai5 , wei4/de5/shi4/rang4/da4 jia1/leng3 jing4/yi4 dian3 r5 .",
+      "de": "Der Polizist ließ beide Platz nehmen, damit sich alle etwas beruhigen.",
+      "lit": "Der Polizist ließ beide sich hinsetzen, der Zweck war, alle ein bisschen ruhiger werden zu lassen."
+    },
+    {
+      "id": "h5-l56-s10",
+      "zh": "他的驾照是去年拿的。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "驾照|jia4 zhao4",
+        "是|shi4",
+        "去年|qu4 nian2",
+        "拿|na2",
+        "的|de5"
+      ],
+      "spoken": "ta1/de5/jia4 zhao4/shi4/qu4 nian2/na2/de5 .",
+      "de": "Seinen Führerschein hat er letztes Jahr gemacht.",
+      "lit": "Sein Führerschein ist letztes Jahr bekommen worden."
+    },
+    {
+      "id": "h5-l56-v11",
+      "zh": "护士连忙跑过来帮忙。",
+      "words": [
+        "护士|hu4 shi5",
+        "连忙|lian2 mang2",
+        "跑|pao3",
+        "过来|guo4 lai2",
+        "帮忙|bang1 mang2"
+      ],
+      "spoken": "hu4 shi5/lian2 mang2/pao3/guo4 lai5/bang1 mang2 .",
+      "de": "Die Krankenschwester kommt eilig herbeigelaufen, um zu helfen.",
+      "lit": "Die Krankenschwester ist eilig hergelaufen, um zu helfen.",
+      "of": "h5-l56-s42"
+    },
+    {
+      "id": "h5-l56-v12",
+      "zh": "这么小的事，用不着去派出所。",
+      "words": [
+        "这么|zhe4 me5",
+        "小|xiao3",
+        "的|de5",
+        "事|shi4",
+        "用|yong4",
+        "不|bu4",
+        "着|zhao2",
+        "去|qu4",
+        "派出所|pai4 chu1 suo3"
+      ],
+      "spoken": "zhe4 me5/xiao3/de5/shi4 , yong4/bu4/zhao2/qu4/pai4 chu1 suo3 .",
+      "de": "Wegen so einer Kleinigkeit muss man nicht zur Polizeiwache.",
+      "lit": "So eine kleine Sache, man braucht nicht zur Polizeiwache zu gehen.",
+      "of": "h5-l56-s47"
+    },
+    {
+      "id": "h5-l56-v13",
+      "zh": "那个车主坐在那儿，仿佛什么都没发生似的。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "坐|zuo4",
+        "在|zai4",
+        "那儿|na4 r5",
+        "仿佛|fang3 fu2",
+        "什么|shen2 me5",
+        "都|dou1",
+        "没|mei2",
+        "发生|fa1 sheng1",
+        "似的|shi4 de5"
+      ],
+      "spoken": "na4 ge5/che1 zhu3/zuo4/zai4/na4 r5 , fang3 fu2/shen2 me5/dou1/mei2/fa1 sheng1/shi4 de5 .",
+      "de": "Der Halter saß da, als wäre nichts geschehen.",
+      "lit": "Jener Besitzer saß dort, als ob nichts geschehen wäre.",
+      "of": "h5-l56-s45"
+    },
+    {
+      "id": "h5-l56-v03",
+      "zh": "那位行人说的也是证据。",
+      "words": [
+        "那|na4",
+        "位|wei4",
+        "行人|xing2 ren2",
+        "说|shuo1",
+        "的|de5",
+        "也|ye3",
+        "是|shi4",
+        "证据|zheng4 ju4"
+      ],
+      "spoken": "na4/wei4/xing2 ren2/shuo1/de5/ye3/shi4/zheng4 ju4 .",
+      "de": "Auch was die Fußgängerin gesagt hat, ist ein Beweis.",
+      "lit": "Was jene Fußgängerin gesagt hat, ist auch ein Beweis.",
+      "of": "h5-l56-s14"
+    },
+    {
+      "id": "h5-l57-s01",
+      "zh": "那个车主给自己的车买了保险。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "给|gei3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "车|che1",
+        "买|mai3",
+        "了|le5",
+        "保险|bao3 xian3"
+      ],
+      "spoken": "na4 ge5/che1 zhu2/gei3/zi4 ji3/de5/che1/mai3/le5/bao2 xian3 .",
+      "de": "Der Halter hat für sein Auto eine Versicherung abgeschlossen.",
+      "lit": "Jener Besitzer hat für sein eigenes Auto eine Versicherung gekauft."
+    },
+    {
+      "id": "h5-l57-s02",
+      "zh": "在中国，每辆车都必须买保险。",
+      "words": [
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "每|mei3",
+        "辆|liang4",
+        "车|che1",
+        "都|dou1",
+        "必须|bi4 xu1",
+        "买|mai3",
+        "保险|bao3 xian3"
+      ],
+      "spoken": "zai4/zhong1 guo2 , mei3/liang4/che1/dou1/bi4 xu1/mai2/bao2 xian3 .",
+      "de": "In China muss jedes Auto versichert sein.",
+      "lit": "In China muss jedes Auto eine Versicherung kaufen."
+    },
+    {
+      "id": "h5-l57-s03",
+      "zh": "他的保险公司打电话来，问事故是怎么发生的。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "打电话|da3 dian4 hua4",
+        "来|lai2",
+        "问|wen4",
+        "事故|shi4 gu4",
+        "是|shi4",
+        "怎么|zen3 me5",
+        "发生|fa1 sheng1",
+        "的|de5"
+      ],
+      "spoken": "ta1/de5/bao2 xian3/gong1 si1/da3 dian4 hua4/lai2 , wen4/shi4 gu4/shi4/zen3 me5/fa1 sheng1/de5 .",
+      "de": "Seine Versicherung ruft an und fragt, wie der Unfall passiert ist.",
+      "lit": "Seine Versicherungsfirma hat angerufen und gefragt, wie der Unfall geschehen ist."
+    },
+    {
+      "id": "h5-l57-s04",
+      "zh": "爸爸的出租车也有保险，可是这次应该由对方的保险来赔。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "出租车|chu1 zu1 che1",
+        "也|ye3",
+        "有|you3",
+        "保险|bao3 xian3",
+        "可是|ke3 shi4",
+        "这|zhe4",
+        "次|ci4",
+        "应该|ying1 gai1",
+        "由|you2",
+        "对方|dui4 fang1",
+        "的|de5",
+        "保险|bao3 xian3",
+        "来|lai2",
+        "赔|pei2"
+      ],
+      "spoken": "ba4 ba5/de5/chu1 zu1 che1/ye2/you2/bao2 xian3 , ke3 shi4/zhe4/ci4/ying1 gai1/you2/dui4 fang1/de5/bao2 xian3/lai2/pei2 .",
+      "de": "Vaters Taxi ist auch versichert, aber diesmal muss die Versicherung der anderen Seite zahlen.",
+      "lit": "Vaters Taxi hat auch eine Versicherung, aber diesmal sollte die Versicherung der Gegenseite entschädigen."
+    },
+    {
+      "id": "h5-l57-s05",
+      "zh": "那个车主的车撞坏了，一直放在他家的车库里。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "的|de5",
+        "车|che1",
+        "撞|zhuang4",
+        "坏|huai4",
+        "了|le5",
+        "一直|yi4 zhi2",
+        "放|fang4",
+        "在|zai4",
+        "他|ta1",
+        "家|jia1",
+        "的|de5",
+        "车库|che1 ku4",
+        "里|li3"
+      ],
+      "spoken": "na4 ge5/che1 zhu3/de5/che1/zhuang4/huai4/le5 , yi4 zhi2/fang4/zai4/ta1/jia1/de5/che1 ku4/li5 .",
+      "de": "Der Wagen des Halters ist beschädigt und steht seitdem in seiner Garage.",
+      "lit": "Das Auto jenes Besitzers ist kaputt gefahren und steht die ganze Zeit in der Garage seines Hauses."
+    },
+    {
+      "id": "h5-l57-s06",
+      "zh": "车库里停满了车，一辆也停不进去了。",
+      "words": [
+        "车库|che1 ku4",
+        "里|li3",
+        "停|ting2",
+        "满|man3",
+        "了|le5",
+        "车|che1",
+        "一|yi1",
+        "辆|liang4",
+        "也|ye3",
+        "停|ting2",
+        "不|bu4",
+        "进去|jin4 qu4",
+        "了|le5"
+      ],
+      "spoken": "che1 ku4/li5/ting2/man3/le5/che1 , yi2/liang4/ye3/ting2/bu2/jin4 qu5/le5 .",
+      "de": "Die Garage ist voll, es passt kein Auto mehr hinein.",
+      "lit": "In der Garage sind lauter Autos geparkt, kein einziges kann mehr hinein geparkt werden."
+    },
+    {
+      "id": "h5-l57-s07",
+      "zh": "买保险的时候，要看清楚上面写的每一条。",
+      "words": [
+        "买|mai3",
+        "保险|bao3 xian3",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "看|kan4",
+        "清楚|qing1 chu5",
+        "上面|shang4 mian4",
+        "写|xie3",
+        "的|de5",
+        "每|mei3",
+        "一|yi1",
+        "条|tiao2"
+      ],
+      "spoken": "mai2/bao2 xian3/de5/shi2 hou5 , yao4/kan4/qing1 chu5/shang4 mian5/xie3/de5/mei3/yi4/tiao2 .",
+      "de": "Beim Abschließen einer Versicherung sollte man jeden Punkt genau lesen.",
+      "lit": "Wenn man eine Versicherung kauft, muss man jeden Punkt, der darauf steht, klar sehen."
+    },
+    {
+      "id": "h5-l57-s08",
+      "zh": "我们楼下有一个很大的车库。",
+      "words": [
+        "我们|wo3 men5",
+        "楼|lou2",
+        "下|xia4",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "大|da4",
+        "的|de5",
+        "车库|che1 ku4"
+      ],
+      "spoken": "wo3 men5/lou2/xia4/you3/yi2/ge5/hen3/da4/de5/che1 ku4 .",
+      "de": "Unter unserem Haus gibt es eine große Garage.",
+      "lit": "Unter unserem Gebäude gibt es eine sehr große Garage."
+    },
+    {
+      "id": "h5-l57-s09",
+      "zh": "他每天早上从车库里把车开出来。",
+      "words": [
+        "他|ta1",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "从|cong2",
+        "车库|che1 ku4",
+        "里|li3",
+        "把|ba3",
+        "车|che1",
+        "开|kai1",
+        "出来|chu1 lai2"
+      ],
+      "spoken": "ta1/mei3/tian1/zao3 shang5/cong2/che1 ku4/li5/ba3/che1/kai1/chu1 lai5 .",
+      "de": "Jeden Morgen fährt er das Auto aus der Garage.",
+      "lit": "Er fährt jeden Morgen das Auto aus der Garage heraus.",
+      "alt": [
+        "每天他早上从车库里把车开出来。",
+        "每天早上他从车库里把车开出来。"
+      ]
+    },
+    {
+      "id": "h5-l57-s10",
+      "zh": "警察说，那个车主要承担全部责任。",
+      "words": [
+        "警察|jing3 cha2",
+        "说|shuo1",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "要|yao4",
+        "承担|cheng2 dan1",
+        "全部|quan2 bu4",
+        "责任|ze2 ren4"
+      ],
+      "spoken": "jing3 cha2/shuo1 , na4 ge5/che1 zhu3/yao4/cheng2 dan1/quan2 bu4/ze2 ren4 .",
+      "de": "Die Polizei sagt, der Halter muss die ganze Verantwortung tragen.",
+      "lit": "Die Polizei sagt, jener Besitzer muss die ganze Verantwortung tragen."
+    },
+    {
+      "id": "h5-l57-s11",
+      "zh": "事故的费用都由他的保险来承担。",
+      "words": [
+        "事故|shi4 gu4",
+        "的|de5",
+        "费用|fei4 yong5",
+        "都|dou1",
+        "由|you2",
+        "他|ta1",
+        "的|de5",
+        "保险|bao3 xian3",
+        "来|lai2",
+        "承担|cheng2 dan1"
+      ],
+      "spoken": "shi4 gu4/de5/fei4 yong5/dou1/you2/ta1/de5/bao2 xian3/lai2/cheng2 dan1 .",
+      "de": "Die Kosten des Unfalls übernimmt seine Versicherung.",
+      "lit": "Die Kosten des Unfalls werden alle von seiner Versicherung getragen."
+    },
+    {
+      "id": "h5-l57-s12",
+      "zh": "爸爸三个月不能开车，少了的收入谁来承担？",
+      "words": [
+        "爸爸|ba4 ba5",
+        "三|san1",
+        "个|ge4",
+        "月|yue4",
+        "不|bu4",
+        "能|neng2",
+        "开车|kai1 che1",
+        "少|shao3",
+        "了|le5",
+        "的|de5",
+        "收入|shou1 ru4",
+        "谁|shei2",
+        "来|lai2",
+        "承担|cheng2 dan1"
+      ],
+      "spoken": "ba4 ba5/san1/ge5/yue4/bu4/neng2/kai1 che1 , shao3/le5/de5/shou1 ru4/shei2/lai2/cheng2 dan1 ?",
+      "de": "Vater kann drei Monate nicht fahren. Wer kommt für das fehlende Einkommen auf?",
+      "lit": "Vater kann drei Monate nicht Auto fahren, wer trägt das Einkommen, das fehlt?"
+    },
+    {
+      "id": "h5-l57-s13",
+      "zh": "自己做错了事，就要自己承担。",
+      "words": [
+        "自己|zi4 ji3",
+        "做|zuo4",
+        "错|cuo4",
+        "了|le5",
+        "事|shi4",
+        "就|jiu4",
+        "要|yao4",
+        "自己|zi4 ji3",
+        "承担|cheng2 dan1"
+      ],
+      "spoken": "zi4 ji3/zuo4/cuo4/le5/shi4 , jiu4/yao4/zi4 ji3/cheng2 dan1 .",
+      "de": "Wer etwas falsch gemacht hat, muss selbst dafür einstehen.",
+      "lit": "Hat man selbst etwas falsch gemacht, muss man es selbst tragen."
+    },
+    {
+      "id": "h5-l57-s14",
+      "zh": "这次事故给爸爸的身体带来了不小的损害。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "事故|shi4 gu4",
+        "给|gei3",
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "身体|shen1 ti3",
+        "带|dai4",
+        "来|lai2",
+        "了|le5",
+        "不|bu4",
+        "小|xiao3",
+        "的|de5",
+        "损害|sun3 hai4"
+      ],
+      "spoken": "zhe4/ci4/shi4 gu4/gei3/ba4 ba5/de5/shen1 ti3/dai4/lai2/le5/bu4/xiao3/de5/sun3 hai4 .",
+      "de": "Der Unfall hat Vaters Körper erheblich geschadet.",
+      "lit": "Dieser Unfall hat Vaters Körper keinen kleinen Schaden gebracht."
+    },
+    {
+      "id": "h5-l57-s15",
+      "zh": "经常不睡觉会损害身体。",
+      "words": [
+        "经常|jing1 chang2",
+        "不|bu4",
+        "睡觉|shui4 jiao4",
+        "会|hui4",
+        "损害|sun3 hai4",
+        "身体|shen1 ti3"
+      ],
+      "spoken": "jing1 chang2/bu2/shui4 jiao4/hui4/sun3 hai4/shen1 ti3 .",
+      "de": "Wer oft nicht schläft, schadet seinem Körper.",
+      "lit": "Oft nicht schlafen schädigt den Körper."
+    },
+    {
+      "id": "h5-l57-s16",
+      "zh": "看手机太久，会损害眼睛。",
+      "words": [
+        "看|kan4",
+        "手机|shou3 ji1",
+        "太|tai4",
+        "久|jiu3",
+        "会|hui4",
+        "损害|sun3 hai4",
+        "眼睛|yan3 jing5"
+      ],
+      "spoken": "kan4/shou3 ji1/tai4/jiu3 , hui4/sun3 hai4/yan3 jing5 .",
+      "de": "Zu lange aufs Handy schauen schadet den Augen.",
+      "lit": "Zu lange aufs Handy schauen schädigt die Augen."
+    },
+    {
+      "id": "h5-l57-s17",
+      "zh": "这件事由我来承担。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "由|you2",
+        "我|wo3",
+        "来|lai2",
+        "承担|cheng2 dan1"
+      ],
+      "spoken": "zhe4/jian4/shi4/you2/wo3/lai2/cheng2 dan1 .",
+      "de": "Dafür übernehme ich die Verantwortung.",
+      "lit": "Diese Sache wird von mir getragen."
+    },
+    {
+      "id": "h5-l57-s18",
+      "zh": "喝太多酒，对身体的损害很大。",
+      "words": [
+        "喝|he1",
+        "太|tai4",
+        "多|duo1",
+        "酒|jiu3",
+        "对|dui4",
+        "身体|shen1 ti3",
+        "的|de5",
+        "损害|sun3 hai4",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "he1/tai4/duo1/jiu3 , dui4/shen1 ti3/de5/sun3 hai4/hen3/da4 .",
+      "de": "Zu viel Alkohol schadet dem Körper sehr.",
+      "lit": "Zu viel Alkohol trinken, der Schaden für den Körper ist sehr groß."
+    },
+    {
+      "id": "h5-l57-s19",
+      "zh": "这次事故是超速造成的。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "事故|shi4 gu4",
+        "是|shi4",
+        "超速|chao1 su4",
+        "造成|zao4 cheng2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ci4/shi4 gu4/shi4/chao1 su4/zao4 cheng2/de5 .",
+      "de": "Der Unfall wurde durch zu schnelles Fahren verursacht.",
+      "lit": "Dieser Unfall ist von der Geschwindigkeitsüberschreitung verursacht."
+    },
+    {
+      "id": "h5-l57-s20",
+      "zh": "事故造成一个人受伤。",
+      "words": [
+        "事故|shi4 gu4",
+        "造成|zao4 cheng2",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "受伤|shou4 shang1"
+      ],
+      "spoken": "shi4 gu4/zao4 cheng2/yi2/ge5/ren2/shou4 shang1 .",
+      "de": "Bei dem Unfall wurde ein Mensch verletzt.",
+      "lit": "Der Unfall hat verursacht, dass ein Mensch verletzt wurde."
+    },
+    {
+      "id": "h5-l57-s21",
+      "zh": "开车看手机，很容易导致事故。",
+      "words": [
+        "开车|kai1 che1",
+        "看|kan4",
+        "手机|shou3 ji1",
+        "很|hen3",
+        "容易|rong2 yi4",
+        "导致|dao3 zhi4",
+        "事故|shi4 gu4"
+      ],
+      "spoken": "kai1 che1/kan4/shou3 ji1 , hen3/rong2 yi4/dao3 zhi4/shi4 gu4 .",
+      "de": "Wer beim Fahren aufs Handy schaut, verursacht leicht einen Unfall.",
+      "lit": "Beim Autofahren aufs Handy schauen führt sehr leicht zu einem Unfall."
+    },
+    {
+      "id": "h5-l57-s22",
+      "zh": "那天的事故导致路口堵了一个小时。",
+      "words": [
+        "那|na4",
+        "天|tian1",
+        "的|de5",
+        "事故|shi4 gu4",
+        "导致|dao3 zhi4",
+        "路口|lu4 kou3",
+        "堵|du3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "na4/tian1/de5/shi4 gu4/dao3 zhi4/lu4 kou2/du3/le5/yi2/ge5/xiao3 shi2 .",
+      "de": "Der Unfall an dem Tag führte dazu, dass die Kreuzung eine Stunde lang verstopft war.",
+      "lit": "Der Unfall jenes Tages hat dazu geführt, dass die Kreuzung eine Stunde verstopft war."
+    },
+    {
+      "id": "h5-l57-s23",
+      "zh": "因为超速和红灯不停车，那个车主被罚款了。",
+      "words": [
+        "因为|yin1 wei4",
+        "超速|chao1 su4",
+        "和|he2",
+        "红|hong2",
+        "灯|deng1",
+        "不|bu4",
+        "停车|ting2 che1",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "被|bei4",
+        "罚款|fa2 kuan3",
+        "了|le5"
+      ],
+      "spoken": "yin1 wei4/chao1 su4/he2/hong2/deng1/bu4/ting2 che1 , na4 ge5/che1 zhu3/bei4/fa2 kuan3/le5 .",
+      "de": "Weil er zu schnell war und bei Rot nicht hielt, bekam der Halter eine Geldstrafe.",
+      "lit": "Weil er die Geschwindigkeit überschritt und beim roten Licht nicht anhielt, wurde jener Besitzer mit einer Geldstrafe belegt."
+    },
+    {
+      "id": "h5-l57-s24",
+      "zh": "他交了罚款，心里很不舒服。",
+      "words": [
+        "他|ta1",
+        "交|jiao1",
+        "了|le5",
+        "罚款|fa2 kuan3",
+        "心里|xin1 li3",
+        "很|hen3",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "ta1/jiao1/le5/fa2 kuan3 , xin1 li2/hen3/bu4/shu1 fu5 .",
+      "de": "Er hat die Strafe bezahlt und fühlt sich gar nicht gut dabei.",
+      "lit": "Er hat die Geldstrafe bezahlt, im Herzen ist ihm sehr unwohl."
+    },
+    {
+      "id": "h5-l57-s25",
+      "zh": "在这儿停车会被罚款的。",
+      "words": [
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "停车|ting2 che1",
+        "会|hui4",
+        "被|bei4",
+        "罚款|fa2 kuan3",
+        "的|de5"
+      ],
+      "spoken": "zai4/zhe4 r5/ting2 che1/hui4/bei4/fa2 kuan3/de5 .",
+      "de": "Wer hier parkt, bekommt ein Bußgeld.",
+      "lit": "Hier zu parken wird mit einer Geldstrafe belegt."
+    },
+    {
+      "id": "h5-l57-s26",
+      "zh": "睡得太少会导致很多问题。",
+      "words": [
+        "睡|shui4",
+        "得|de5",
+        "太|tai4",
+        "少|shao3",
+        "会|hui4",
+        "导致|dao3 zhi4",
+        "很|hen3",
+        "多|duo1",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "shui4/de5/tai4/shao3/hui4/dao3 zhi4/hen3/duo1/wen4 ti2 .",
+      "de": "Zu wenig Schlaf führt zu vielen Problemen.",
+      "lit": "Zu wenig schlafen führt zu sehr vielen Problemen."
+    },
+    {
+      "id": "h5-l57-s27",
+      "zh": "这场大雨造成了很多麻烦。",
+      "words": [
+        "这|zhe4",
+        "场|chang3",
+        "大|da4",
+        "雨|yu3",
+        "造成|zao4 cheng2",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "麻烦|ma2 fan5"
+      ],
+      "spoken": "zhe4/chang3/da4/yu3/zao4 cheng2/le5/hen3/duo1/ma2 fan5 .",
+      "de": "Der starke Regen hat viel Ärger verursacht.",
+      "lit": "Dieser große Regen hat sehr viele Schwierigkeiten verursacht."
+    },
+    {
+      "id": "h5-l57-s28",
+      "zh": "保险公司不想赔，理由是两个人说的情况不符。",
+      "words": [
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "不|bu4",
+        "想|xiang3",
+        "赔|pei2",
+        "理由|li3 you2",
+        "是|shi4",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2",
+        "说|shuo1",
+        "的|de5",
+        "情况|qing2 kuang4",
+        "不符|bu4 fu2"
+      ],
+      "spoken": "bao2 xian3/gong1 si1/bu4/xiang3/pei2 , li3 you2/shi4/liang3/ge5/ren2/shuo1/de5/qing2 kuang4/bu4 fu2 .",
+      "de": "Die Versicherung will nicht zahlen, mit der Begründung, dass die Angaben der beiden nicht übereinstimmen.",
+      "lit": "Die Versicherungsfirma will nicht entschädigen, der Grund ist, dass die Lage, die die zwei Menschen schildern, nicht übereinstimmt."
+    },
+    {
+      "id": "h5-l57-s29",
+      "zh": "车主说的跟交警的记录不符。",
+      "words": [
+        "车主|che1 zhu3",
+        "说|shuo1",
+        "的|de5",
+        "跟|gen1",
+        "交警|jiao1 jing3",
+        "的|de5",
+        "记录|ji4 lu4",
+        "不符|bu4 fu2"
+      ],
+      "spoken": "che1 zhu3/shuo1/de5/gen1/jiao1 jing3/de5/ji4 lu4/bu4 fu2 .",
+      "de": "Was der Halter sagt, stimmt nicht mit dem Protokoll der Verkehrspolizei überein.",
+      "lit": "Was der Besitzer sagt, stimmt mit dem Protokoll der Verkehrspolizei nicht überein."
+    },
+    {
+      "id": "h5-l57-s30",
+      "zh": "这张照片跟事实不符。",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "照片|zhao4 pian4",
+        "跟|gen1",
+        "事实|shi4 shi2",
+        "不符|bu4 fu2"
+      ],
+      "spoken": "zhe4/zhang1/zhao4 pian4/gen1/shi4 shi2/bu4 fu2 .",
+      "de": "Dieses Foto entspricht nicht den Tatsachen.",
+      "lit": "Dieses Foto stimmt mit den Tatsachen nicht überein."
+    },
+    {
+      "id": "h5-l57-s31",
+      "zh": "他说他没超速，可是这个说法跟视频不符。",
+      "words": [
+        "他|ta1",
+        "说|shuo1",
+        "他|ta1",
+        "没|mei2",
+        "超速|chao1 su4",
+        "可是|ke3 shi4",
+        "这个|zhe4 ge5",
+        "说法|shuo1 fa3",
+        "跟|gen1",
+        "视频|shi4 pin2",
+        "不符|bu4 fu2"
+      ],
+      "spoken": "ta1/shuo1/ta1/mei2/chao1 su4 , ke3 shi4/zhe4 ge5/shuo1 fa3/gen1/shi4 pin2/bu4 fu2 .",
+      "de": "Er sagt, er sei nicht zu schnell gefahren, aber das passt nicht zum Video.",
+      "lit": "Er sagt, er habe die Geschwindigkeit nicht überschritten, aber diese Darstellung stimmt mit dem Video nicht überein."
+    },
+    {
+      "id": "h5-l57-s32",
+      "zh": "他交给保险公司的材料没有签字，所以无效。",
+      "words": [
+        "他|ta1",
+        "交|jiao1",
+        "给|gei3",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "的|de5",
+        "材料|cai2 liao4",
+        "没有|mei2 you3",
+        "签字|qian1 zi4",
+        "所以|suo3 yi3",
+        "无效|wu2 xiao4"
+      ],
+      "spoken": "ta1/jiao1/gei2/bao2 xian3/gong1 si1/de5/cai2 liao4/mei2 you3/qian1 zi4 , suo2 yi3/wu2 xiao4 .",
+      "de": "Die Unterlagen, die er der Versicherung gegeben hat, sind nicht unterschrieben und deshalb ungültig.",
+      "lit": "Die Materialien, die er der Versicherungsfirma übergeben hat, haben keine Unterschrift, deshalb sind sie unwirksam."
+    },
+    {
+      "id": "h5-l57-s33",
+      "zh": "这张票是昨天的，今天无效。",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "票|piao4",
+        "是|shi4",
+        "昨天|zuo2 tian1",
+        "的|de5",
+        "今天|jin1 tian1",
+        "无效|wu2 xiao4"
+      ],
+      "spoken": "zhe4/zhang1/piao4/shi4/zuo2 tian1/de5 , jin1 tian1/wu2 xiao4 .",
+      "de": "Diese Fahrkarte ist von gestern und gilt heute nicht.",
+      "lit": "Diese Karte ist von gestern, heute ist sie ungültig."
+    },
+    {
+      "id": "h5-l57-s34",
+      "zh": "你有什么理由说是我爸爸的错？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "什么|shen2 me5",
+        "理由|li3 you2",
+        "说|shuo1",
+        "是|shi4",
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "错|cuo4"
+      ],
+      "spoken": "ni2/you3/shen2 me5/li3 you2/shuo1/shi4/wo3/ba4 ba5/de5/cuo4 ?",
+      "de": "Mit welcher Begründung sagst du, mein Vater sei schuld?",
+      "lit": "Was für einen Grund hast du zu sagen, es sei der Fehler meines Vaters?"
+    },
+    {
+      "id": "h5-l57-s35",
+      "zh": "他迟到的理由很简单：路上堵车。",
+      "words": [
+        "他|ta1",
+        "迟到|chi2 dao4",
+        "的|de5",
+        "理由|li3 you2",
+        "很|hen3",
+        "简单|jian3 dan1",
+        "路上|lu4 shang5",
+        "堵车|du3 che1"
+      ],
+      "spoken": "ta1/chi2 dao4/de5/li3 you2/hen2/jian3 dan1 : lu4 shang5/du3 che1 .",
+      "de": "Der Grund für seine Verspätung ist einfach: Stau.",
+      "lit": "Der Grund, warum er zu spät kam, ist sehr einfach: Auf dem Weg war Stau."
+    },
+    {
+      "id": "h5-l57-s36",
+      "zh": "没有签字的合同是无效的。",
+      "words": [
+        "没有|mei2 you3",
+        "签字|qian1 zi4",
+        "的|de5",
+        "合同|he2 tong2",
+        "是|shi4",
+        "无效|wu2 xiao4",
+        "的|de5"
+      ],
+      "spoken": "mei2 you3/qian1 zi4/de5/he2 tong2/shi4/wu2 xiao4/de5 .",
+      "de": "Ein Vertrag ohne Unterschrift ist ungültig.",
+      "lit": "Ein Vertrag ohne Unterschrift ist unwirksam."
+    },
+    {
+      "id": "h5-l57-s38",
+      "zh": "凭路口的视频，交警很快就知道是谁的错。",
+      "words": [
+        "凭|ping2",
+        "路口|lu4 kou3",
+        "的|de5",
+        "视频|shi4 pin2",
+        "交警|jiao1 jing3",
+        "很|hen3",
+        "快|kuai4",
+        "就|jiu4",
+        "知道|zhi1 dao4",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5",
+        "错|cuo4"
+      ],
+      "spoken": "ping2/lu4 kou3/de5/shi4 pin2 , jiao1 jing2/hen3/kuai4/jiu4/zhi1 dao4/shi4/shei2/de5/cuo4 .",
+      "de": "Anhand des Videos der Kreuzung wusste die Verkehrspolizei schnell, wer schuld war.",
+      "lit": "Gestützt auf das Video der Kreuzung wusste die Verkehrspolizei sehr schnell, wessen Fehler es war."
+    },
+    {
+      "id": "h5-l57-s39",
+      "zh": "你凭什么说是出租车的错？",
+      "words": [
+        "你|ni3",
+        "凭|ping2",
+        "什么|shen2 me5",
+        "说|shuo1",
+        "是|shi4",
+        "出租车|chu1 zu1 che1",
+        "的|de5",
+        "错|cuo4"
+      ],
+      "spoken": "ni3/ping2/shen2 me5/shuo1/shi4/chu1 zu1 che1/de5/cuo4 ?",
+      "de": "Wie kommen Sie dazu zu sagen, das Taxi sei schuld?",
+      "lit": "Mit welchem Recht sagst du, es sei der Fehler des Taxis?"
+    },
+    {
+      "id": "h5-l57-s40",
+      "zh": "凭身份证可以进去。",
+      "words": [
+        "凭|ping2",
+        "身份证|shen1 fen4 zheng4",
+        "可以|ke3 yi3",
+        "进去|jin4 qu4"
+      ],
+      "spoken": "ping2/shen1 fen4 zheng4/ke2 yi3/jin4 qu5 .",
+      "de": "Mit dem Personalausweis kommt man hinein.",
+      "lit": "Mit dem Personalausweis kann man hineingehen."
+    },
+    {
+      "id": "h5-l57-s41",
+      "zh": "爸爸凭自己的努力开了二十多年出租车，养大了浩然和姐姐。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "凭|ping2",
+        "自己|zi4 ji3",
+        "的|de5",
+        "努力|nu3 li4",
+        "开|kai1",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "年|nian2",
+        "出租车|chu1 zu1 che1",
+        "养|yang3",
+        "大|da4",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "和|he2",
+        "姐姐|jie3 jie5"
+      ],
+      "spoken": "ba4 ba5/ping2/zi4 ji3/de5/nu3 li4/kai1/le5/er4/shi2/duo1/nian2/chu1 zu1 che1 , yang3/da4/le5/hao4 ran2/he2/jie3 jie5 .",
+      "de": "Aus eigener Kraft fuhr Vater über zwanzig Jahre Taxi und zog Haoran und seine Schwester groß.",
+      "lit": "Vater hat gestützt auf seinen eigenen Fleiß über zwanzig Jahre Taxi gefahren und Haoran und die ältere Schwester großgezogen."
+    },
+    {
+      "id": "h5-l57-s42",
+      "zh": "光凭他一个人说的，保险公司不会赔。",
+      "words": [
+        "光|guang1",
+        "凭|ping2",
+        "他|ta1",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "说|shuo1",
+        "的|de5",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "不|bu4",
+        "会|hui4",
+        "赔|pei2"
+      ],
+      "spoken": "guang1/ping2/ta1/yi2/ge5/ren2/shuo1/de5 , bao2 xian3/gong1 si1/bu2/hui4/pei2 .",
+      "de": "Allein auf seine Aussage hin zahlt die Versicherung nicht.",
+      "lit": "Nur gestützt auf das, was er allein sagt, wird die Versicherungsfirma nicht entschädigen."
+    },
+    {
+      "id": "h5-l57-s43",
+      "zh": "凭这张票可以免费坐车。",
+      "words": [
+        "凭|ping2",
+        "这|zhe4",
+        "张|zhang1",
+        "票|piao4",
+        "可以|ke3 yi3",
+        "免费|mian3 fei4",
+        "坐|zuo4",
+        "车|che1"
+      ],
+      "spoken": "ping2/zhe4/zhang1/piao4/ke2 yi2/mian3 fei4/zuo4/che1 .",
+      "de": "Mit dieser Karte fährt man kostenlos.",
+      "lit": "Mit dieser Karte kann man kostenlos fahren."
+    },
+    {
+      "id": "h5-l57-v11",
+      "zh": "你凭什么不让我进去？",
+      "words": [
+        "你|ni3",
+        "凭|ping2",
+        "什么|shen2 me5",
+        "不|bu4",
+        "让|rang4",
+        "我|wo3",
+        "进去|jin4 qu4"
+      ],
+      "spoken": "ni3/ping2/shen2 me5/bu2/rang4/wo3/jin4 qu5 ?",
+      "de": "Mit welchem Recht lassen Sie mich nicht hinein?",
+      "lit": "Mit welchem Recht lässt du mich nicht hineingehen?",
+      "of": "h5-l57-s39"
+    },
+    {
+      "id": "h5-l57-v12",
+      "zh": "她凭自己的努力考上了大学。",
+      "words": [
+        "她|ta1",
+        "凭|ping2",
+        "自己|zi4 ji3",
+        "的|de5",
+        "努力|nu3 li4",
+        "考|kao3",
+        "上|shang4",
+        "了|le5",
+        "大学|da4 xue2"
+      ],
+      "spoken": "ta1/ping2/zi4 ji3/de5/nu3 li4/kao3/shang4/le5/da4 xue2 .",
+      "de": "Aus eigener Kraft hat sie die Aufnahmeprüfung für die Uni geschafft.",
+      "lit": "Sie hat gestützt auf ihren eigenen Fleiß die Universität bestanden.",
+      "of": "h5-l57-s41"
+    },
+    {
+      "id": "h5-l57-v13",
+      "zh": "凭这些照片，警察就能看出来当时的情况。",
+      "words": [
+        "凭|ping2",
+        "这些|zhe4 xie1",
+        "照片|zhao4 pian4",
+        "警察|jing3 cha2",
+        "就|jiu4",
+        "能|neng2",
+        "看|kan4",
+        "出来|chu1 lai2",
+        "当时|dang1 shi2",
+        "的|de5",
+        "情况|qing2 kuang4"
+      ],
+      "spoken": "ping2/zhe4 xie1/zhao4 pian4 , jing3 cha2/jiu4/neng2/kan4/chu1 lai5/dang1 shi2/de5/qing2 kuang4 .",
+      "de": "Anhand dieser Fotos kann die Polizei erkennen, wie es damals war.",
+      "lit": "Gestützt auf diese Fotos kann die Polizei die damalige Lage erkennen.",
+      "of": "h5-l57-s38"
+    },
+    {
+      "id": "h5-l57-v01",
+      "zh": "浩然也给店里的东西买了保险。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "给|gei3",
+        "店|dian4",
+        "里|li3",
+        "的|de5",
+        "东西|dong1 xi5",
+        "买|mai3",
+        "了|le5",
+        "保险|bao3 xian3"
+      ],
+      "spoken": "hao4 ran2/ye2/gei3/dian4/li5/de5/dong1 xi5/mai3/le5/bao2 xian3 .",
+      "de": "Haoran hat auch die Sachen im Laden versichert.",
+      "lit": "Haoran hat auch für die Dinge im Laden eine Versicherung gekauft.",
+      "of": "h5-l57-s01"
+    },
+    {
+      "id": "h5-l57-v03",
+      "zh": "保险公司说，他们会承担修车的费用。",
+      "words": [
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "说|shuo1",
+        "他们|ta1 men5",
+        "会|hui4",
+        "承担|cheng2 dan1",
+        "修|xiu1",
+        "车|che1",
+        "的|de5",
+        "费用|fei4 yong5"
+      ],
+      "spoken": "bao2 xian3/gong1 si1/shuo1 , ta1 men5/hui4/cheng2 dan1/xiu1/che1/de5/fei4 yong5 .",
+      "de": "Die Versicherung sagt, sie übernehme die Reparaturkosten.",
+      "lit": "Die Versicherungsfirma sagt, sie werden die Kosten für die Reparatur des Autos tragen.",
+      "of": "h5-l57-s10"
+    },
+    {
+      "id": "h5-l57-v05",
+      "zh": "这次事故不是爸爸造成的。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "事故|shi4 gu4",
+        "不|bu4",
+        "是|shi4",
+        "爸爸|ba4 ba5",
+        "造成|zao4 cheng2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ci4/shi4 gu4/bu2/shi4/ba4 ba5/zao4 cheng2/de5 .",
+      "de": "Diesen Unfall hat nicht Vater verursacht.",
+      "lit": "Dieser Unfall ist nicht von Vater verursacht.",
+      "of": "h5-l57-s19"
+    },
+    {
+      "id": "h5-l57-s44",
+      "zh": "保险公司一听说有视频，就连忙说要再看一看。",
+      "words": [
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "一|yi1",
+        "听说|ting1 shuo1",
+        "有|you3",
+        "视频|shi4 pin2",
+        "就|jiu4",
+        "连忙|lian2 mang2",
+        "说|shuo1",
+        "要|yao4",
+        "再|zai4",
+        "看|kan4",
+        "一|yi1",
+        "看|kan4"
+      ],
+      "spoken": "bao2 xian3/gong1 si1/yi4/ting1 shuo1/you3/shi4 pin2 , jiu4/lian2 mang2/shuo1/yao4/zai4/kan4/yi2/kan4 .",
+      "de": "Kaum hört die Versicherung von dem Video, sagt sie eilig, sie wolle es sich noch einmal ansehen.",
+      "lit": "Die Versicherungsfirma, kaum hat sie gehört, dass es ein Video gibt, sagt sie eilig, sie wolle es noch einmal ansehen."
+    },
+    {
+      "id": "h5-l57-s45",
+      "zh": "一旦交警的结果出来，保险公司就得赔钱。",
+      "words": [
+        "一旦|yi2 dan4",
+        "交警|jiao1 jing3",
+        "的|de5",
+        "结果|jie2 guo3",
+        "出来|chu1 lai2",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "就|jiu4",
+        "得|dei3",
+        "赔|pei2",
+        "钱|qian2"
+      ],
+      "spoken": "yi2 dan4/jiao1 jing3/de5/jie2 guo3/chu1 lai5 , bao2 xian3/gong1 si1/jiu4/dei3/pei2/qian2 .",
+      "de": "Sobald das Ergebnis der Verkehrspolizei vorliegt, muss die Versicherung zahlen.",
+      "lit": "Sobald das Ergebnis der Verkehrspolizei herauskommt, muss die Versicherungsfirma Geld entschädigen."
+    },
+    {
+      "id": "h5-l57-s46",
+      "zh": "妈妈急得一晚上没睡好。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "急|ji2",
+        "得|de5",
+        "一|yi1",
+        "晚上|wan3 shang5",
+        "没|mei2",
+        "睡|shui4",
+        "好|hao3"
+      ],
+      "spoken": "ma1 ma5/ji2/de5/yi4/wan3 shang5/mei2/shui4/hao3 .",
+      "de": "Mutter war so besorgt, dass sie die ganze Nacht schlecht schlief.",
+      "lit": "Mutter war so beunruhigt, dass sie einen ganzen Abend nicht gut geschlafen hat."
+    },
+    {
+      "id": "h5-l57-s47",
+      "zh": "浩然把那些材料一看，就明白了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "那些|na4 xie1",
+        "材料|cai2 liao4",
+        "一|yi1",
+        "看|kan4",
+        "就|jiu4",
+        "明白|ming2 bai5",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/na4 xie1/cai2 liao4/yi2/kan4 , jiu4/ming2 bai5/le5 .",
+      "de": "Haoran wirft einen Blick auf die Unterlagen und versteht sofort.",
+      "lit": "Haoran schaut die Materialien einmal an und versteht sofort."
+    },
+    {
+      "id": "h5-l57-s48",
+      "zh": "保险公司的人白说了半天，最后还是要赔。",
+      "words": [
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "的|de5",
+        "人|ren2",
+        "白|bai2",
+        "说|shuo1",
+        "了|le5",
+        "半天|ban4 tian1",
+        "最后|zui4 hou4",
+        "还|hai2",
+        "是|shi4",
+        "要|yao4",
+        "赔|pei2"
+      ],
+      "spoken": "bao2 xian3/gong1 si1/de5/ren2/bai2/shuo1/le5/ban4 tian1 , zui4 hou4/hai2/shi4/yao4/pei2 .",
+      "de": "Der Mann von der Versicherung hat lange umsonst geredet, am Ende muss sie doch zahlen.",
+      "lit": "Der Mensch der Versicherungsfirma hat einen halben Tag umsonst geredet, am Ende muss sie doch entschädigen."
+    },
+    {
+      "id": "h5-l57-s49",
+      "zh": "不试不知道，丽娜一问，保险公司就把材料寄来了。",
+      "words": [
+        "不|bu4",
+        "试|shi4",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "丽娜|li4 na4",
+        "一|yi1",
+        "问|wen4",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "就|jiu4",
+        "把|ba3",
+        "材料|cai2 liao4",
+        "寄|ji4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "bu2/shi4/bu4/zhi1 dao4 , li4 na4/yi2/wen4 , bao2 xian3/gong1 si1/jiu4/ba3/cai2 liao4/ji4/lai2/le5 .",
+      "de": "Fragen lohnt sich: Kaum hat Lena nachgefragt, schickt die Versicherung die Unterlagen.",
+      "lit": "Ohne Versuch weiß man nicht: Kaum fragt Lena, hat die Versicherungsfirma die Materialien hergeschickt."
+    },
+    {
+      "id": "h5-l57-s50",
+      "zh": "据保险公司说，修车要两个星期。",
+      "words": [
+        "据|ju4",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "说|shuo1",
+        "修|xiu1",
+        "车|che1",
+        "要|yao4",
+        "两|liang3",
+        "个|ge4",
+        "星期|xing1 qi1"
+      ],
+      "spoken": "ju4/bao2 xian3/gong1 si1/shuo1 , xiu1/che1/yao4/liang3/ge5/xing1 qi1 .",
+      "de": "Laut Versicherung dauert die Reparatur zwei Wochen.",
+      "lit": "Nach dem, was die Versicherungsfirma sagt, braucht die Reparatur des Autos zwei Wochen."
+    },
+    {
+      "id": "h5-l57-s37",
+      "zh": "我没有理由不相信他。",
+      "words": [
+        "我|wo3",
+        "没有|mei2 you3",
+        "理由|li3 you2",
+        "不|bu4",
+        "相信|xiang1 xin4",
+        "他|ta1"
+      ],
+      "spoken": "wo3/mei2 you2/li3 you2/bu4/xiang1 xin4/ta1 .",
+      "de": "Ich habe keinen Grund, ihm nicht zu glauben.",
+      "lit": "Ich habe keinen Grund, ihm nicht zu glauben."
+    },
+    {
+      "id": "h5-l57-v14",
+      "zh": "一旦有了证据，事情就好办多了。",
+      "words": [
+        "一旦|yi2 dan4",
+        "有|you3",
+        "了|le5",
+        "证据|zheng4 ju4",
+        "事情|shi4 qing5",
+        "就|jiu4",
+        "好|hao3",
+        "办|ban4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "yi2 dan4/you3/le5/zheng4 ju4 , shi4 qing5/jiu4/hao3/ban4/duo1/le5 .",
+      "de": "Sobald es Beweise gibt, ist alles viel einfacher.",
+      "lit": "Sobald es Beweise gibt, ist die Sache viel leichter zu erledigen.",
+      "of": "h5-l57-s45"
+    },
+    {
+      "id": "h5-l57-v15",
+      "zh": "浩然累得在病房里睡着了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "累|lei4",
+        "得|de5",
+        "在|zai4",
+        "病房|bing4 fang2",
+        "里|li3",
+        "睡|shui4",
+        "着|zhao2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/lei4/de5/zai4/bing4 fang2/li5/shui4/zhao2/le5 .",
+      "de": "Haoran war so müde, dass er im Krankenzimmer eingeschlafen ist.",
+      "lit": "Haoran war so müde, dass er im Krankenzimmer eingeschlafen ist.",
+      "of": "h5-l57-s46"
+    },
+    {
+      "id": "h5-l57-v06",
+      "zh": "他开车的时候看手机，被罚款了。",
+      "words": [
+        "他|ta1",
+        "开车|kai1 che1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "看|kan4",
+        "手机|shou3 ji1",
+        "被|bei4",
+        "罚款|fa2 kuan3",
+        "了|le5"
+      ],
+      "spoken": "ta1/kai1 che1/de5/shi2 hou5/kan4/shou3 ji1 , bei4/fa2 kuan3/le5 .",
+      "de": "Er hat beim Fahren aufs Handy geschaut und eine Geldstrafe bekommen.",
+      "lit": "Als er Auto fuhr, schaute er aufs Handy, er wurde mit einer Geldstrafe belegt.",
+      "of": "h5-l57-s23"
+    },
+    {
+      "id": "h5-l57-v07",
+      "zh": "太着急，也容易导致事故。",
+      "words": [
+        "太|tai4",
+        "着急|zhao2 ji2",
+        "也|ye3",
+        "容易|rong2 yi4",
+        "导致|dao3 zhi4",
+        "事故|shi4 gu4"
+      ],
+      "spoken": "tai4/zhao2 ji2 , ye3/rong2 yi4/dao3 zhi4/shi4 gu4 .",
+      "de": "Auch wer es zu eilig hat, verursacht leicht einen Unfall.",
+      "lit": "Zu ungeduldig sein führt auch leicht zu einem Unfall.",
+      "of": "h5-l57-s21"
+    },
+    {
+      "id": "h5-l57-v08",
+      "zh": "他不想来的理由是太忙了。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "想|xiang3",
+        "来|lai2",
+        "的|de5",
+        "理由|li3 you2",
+        "是|shi4",
+        "太|tai4",
+        "忙|mang2",
+        "了|le5"
+      ],
+      "spoken": "ta1/bu4/xiang3/lai2/de5/li3 you2/shi4/tai4/mang2/le5 .",
+      "de": "Sein Grund, nicht zu kommen: Er hat zu viel zu tun.",
+      "lit": "Der Grund, warum er nicht kommen will, ist, dass er zu beschäftigt ist.",
+      "of": "h5-l57-s35"
+    },
+    {
+      "id": "h5-l57-v09",
+      "zh": "这个合同没有两个人的签字，无效。",
+      "words": [
+        "这个|zhe4 ge5",
+        "合同|he2 tong2",
+        "没有|mei2 you3",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2",
+        "的|de5",
+        "签字|qian1 zi4",
+        "无效|wu2 xiao4"
+      ],
+      "spoken": "zhe4 ge5/he2 tong2/mei2 you2/liang3/ge5/ren2/de5/qian1 zi4 , wu2 xiao4 .",
+      "de": "Der Vertrag trägt nicht die Unterschriften beider und ist ungültig.",
+      "lit": "Dieser Vertrag hat nicht die Unterschrift der zwei Menschen, er ist unwirksam.",
+      "of": "h5-l57-s32"
+    },
+    {
+      "id": "h5-l58-s01",
+      "zh": "律师说，那个车主超速，违反了法律。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "超速|chao1 su4",
+        "违反|wei2 fan3",
+        "了|le5",
+        "法律|fa3 lv4"
+      ],
+      "spoken": "lv4 shi1/shuo1 , na4 ge5/che1 zhu3/chao1 su4 , wei2 fan3/le5/fa3 lv4 .",
+      "de": "Der Anwalt sagt, der Halter sei zu schnell gefahren und habe damit gegen das Gesetz verstoßen.",
+      "lit": "Der Anwalt sagt, jener Besitzer hat die Geschwindigkeit überschritten und das Gesetz verletzt."
+    },
+    {
+      "id": "h5-l58-s02",
+      "zh": "开车看手机也是违法的。",
+      "words": [
+        "开车|kai1 che1",
+        "看|kan4",
+        "手机|shou3 ji1",
+        "也|ye3",
+        "是|shi4",
+        "违法|wei2 fa3",
+        "的|de5"
+      ],
+      "spoken": "kai1 che1/kan4/shou3 ji1/ye3/shi4/wei2 fa3/de5 .",
+      "de": "Auch beim Fahren aufs Handy zu schauen ist verboten.",
+      "lit": "Beim Autofahren aufs Handy schauen ist auch gesetzwidrig."
+    },
+    {
+      "id": "h5-l58-s03",
+      "zh": "违反法律的事，我们不能做。",
+      "words": [
+        "违反|wei2 fan3",
+        "法律|fa3 lv4",
+        "的|de5",
+        "事|shi4",
+        "我们|wo3 men5",
+        "不|bu4",
+        "能|neng2",
+        "做|zuo4"
+      ],
+      "spoken": "wei2 fan2/fa3 lv4/de5/shi4 , wo3 men5/bu4/neng2/zuo4 .",
+      "de": "Was gegen das Gesetz verstößt, dürfen wir nicht tun.",
+      "lit": "Dinge, die das Gesetz verletzen, können wir nicht tun."
+    },
+    {
+      "id": "h5-l58-s04",
+      "zh": "喝了酒开车是违法的，会被罚款。",
+      "words": [
+        "喝|he1",
+        "了|le5",
+        "酒|jiu3",
+        "开车|kai1 che1",
+        "是|shi4",
+        "违法|wei2 fa3",
+        "的|de5",
+        "会|hui4",
+        "被|bei4",
+        "罚款|fa2 kuan3"
+      ],
+      "spoken": "he1/le5/jiu3/kai1 che1/shi4/wei2 fa3/de5 , hui4/bei4/fa2 kuan3 .",
+      "de": "Nach dem Trinken zu fahren ist verboten und wird bestraft.",
+      "lit": "Nachdem man Alkohol getrunken hat, Auto zu fahren, ist gesetzwidrig, man wird mit einer Geldstrafe belegt."
+    },
+    {
+      "id": "h5-l58-s05",
+      "zh": "律师说，爸爸提出的要求都是合法的。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "爸爸|ba4 ba5",
+        "提出|ti2 chu1",
+        "的|de5",
+        "要求|yao1 qiu2",
+        "都|dou1",
+        "是|shi4",
+        "合法|he2 fa3",
+        "的|de5"
+      ],
+      "spoken": "lv4 shi1/shuo1 , ba4 ba5/ti2 chu1/de5/yao1 qiu2/dou1/shi4/he2 fa3/de5 .",
+      "de": "Der Anwalt sagt, alle Forderungen von Vater sind rechtmäßig.",
+      "lit": "Der Anwalt sagt, die Forderungen, die Vater vorgebracht hat, sind alle rechtmäßig."
+    },
+    {
+      "id": "h5-l58-s06",
+      "zh": "合法的东西才能在网上卖。",
+      "words": [
+        "合法|he2 fa3",
+        "的|de5",
+        "东西|dong1 xi5",
+        "才|cai2",
+        "能|neng2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "卖|mai4"
+      ],
+      "spoken": "he2 fa3/de5/dong1 xi5/cai2/neng2/zai4/wang3 shang5/mai4 .",
+      "de": "Im Netz darf man nur verkaufen, was erlaubt ist.",
+      "lit": "Nur rechtmäßige Dinge können im Netz verkauft werden."
+    },
+    {
+      "id": "h5-l58-s07",
+      "zh": "浩然的店是合法经营的。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "店|dian4",
+        "是|shi4",
+        "合法|he2 fa3",
+        "经营|jing1 ying2",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/de5/dian4/shi4/he2 fa3/jing1 ying2/de5 .",
+      "de": "Haorans Laden ist ordnungsgemäß angemeldet.",
+      "lit": "Haorans Laden wird rechtmäßig geführt."
+    },
+    {
+      "id": "h5-l58-s08",
+      "zh": "他做的事一点儿也不违法。",
+      "words": [
+        "他|ta1",
+        "做|zuo4",
+        "的|de5",
+        "事|shi4",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "违法|wei2 fa3"
+      ],
+      "spoken": "ta1/zuo4/de5/shi4/yi4 dian2 r5/ye3/bu4/wei2 fa3 .",
+      "de": "Was er getan hat, ist überhaupt nicht verboten.",
+      "lit": "Die Sache, die er getan hat, ist kein bisschen gesetzwidrig."
+    },
+    {
+      "id": "h5-l58-s09",
+      "zh": "违反了合同，就要承担后果。",
+      "words": [
+        "违反|wei2 fan3",
+        "了|le5",
+        "合同|he2 tong2",
+        "就|jiu4",
+        "要|yao4",
+        "承担|cheng2 dan1",
+        "后果|hou4 guo3"
+      ],
+      "spoken": "wei2 fan3/le5/he2 tong2 , jiu4/yao4/cheng2 dan1/hou4 guo3 .",
+      "de": "Wer gegen den Vertrag verstößt, muss die Folgen tragen.",
+      "lit": "Hat man den Vertrag verletzt, muss man die Folgen tragen."
+    },
+    {
+      "id": "h5-l58-s10",
+      "zh": "开车的人都要遵守交通规则。",
+      "words": [
+        "开车|kai1 che1",
+        "的|de5",
+        "人|ren2",
+        "都|dou1",
+        "要|yao4",
+        "遵守|zun1 shou3",
+        "交通|jiao1 tong1",
+        "规则|gui1 ze2"
+      ],
+      "spoken": "kai1 che1/de5/ren2/dou1/yao4/zun1 shou3/jiao1 tong1/gui1 ze2 .",
+      "de": "Alle, die fahren, müssen sich an die Verkehrsregeln halten.",
+      "lit": "Menschen, die Auto fahren, müssen alle die Verkehrsregeln befolgen."
+    },
+    {
+      "id": "h5-l58-s11",
+      "zh": "爸爸开了二十多年车，一直很遵守规则。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "开|kai1",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "年|nian2",
+        "车|che1",
+        "一直|yi4 zhi2",
+        "很|hen3",
+        "遵守|zun1 shou3",
+        "规则|gui1 ze2"
+      ],
+      "spoken": "ba4 ba5/kai1/le5/er4/shi2/duo1/nian2/che1 , yi4 zhi2/hen3/zun1 shou3/gui1 ze2 .",
+      "de": "Vater fährt seit über zwanzig Jahren und hält sich immer an die Regeln.",
+      "lit": "Vater ist über zwanzig Jahre Auto gefahren und hat die Regeln immer sehr befolgt."
+    },
+    {
+      "id": "h5-l58-s12",
+      "zh": "红灯的时候要停车，这是最简单的规则。",
+      "words": [
+        "红|hong2",
+        "灯|deng1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "要|yao4",
+        "停车|ting2 che1",
+        "这|zhe4",
+        "是|shi4",
+        "最|zui4",
+        "简单|jian3 dan1",
+        "的|de5",
+        "规则|gui1 ze2"
+      ],
+      "spoken": "hong2/deng1/de5/shi2 hou5/yao4/ting2 che1 , zhe4/shi4/zui4/jian3 dan1/de5/gui1 ze2 .",
+      "de": "Bei Rot hält man an, das ist die einfachste Regel.",
+      "lit": "Beim roten Licht muss man anhalten, das ist die einfachste Regel."
+    },
+    {
+      "id": "h5-l58-s13",
+      "zh": "每个游戏都有自己的规则。",
+      "words": [
+        "每|mei3",
+        "个|ge4",
+        "游戏|you2 xi4",
+        "都|dou1",
+        "有|you3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "规则|gui1 ze2"
+      ],
+      "spoken": "mei3/ge5/you2 xi4/dou1/you3/zi4 ji3/de5/gui1 ze2 .",
+      "de": "Jedes Spiel hat seine eigenen Regeln.",
+      "lit": "Jedes Spiel hat seine eigenen Regeln."
+    },
+    {
+      "id": "h5-l58-s14",
+      "zh": "律师说，大家都遵守规则，事故就会少很多。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "大家|da4 jia1",
+        "都|dou1",
+        "遵守|zun1 shou3",
+        "规则|gui1 ze2",
+        "事故|shi4 gu4",
+        "就|jiu4",
+        "会|hui4",
+        "少|shao3",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "lv4 shi1/shuo1 , da4 jia1/dou1/zun1 shou3/gui1 ze2 , shi4 gu4/jiu4/hui4/shao2/hen3/duo1 .",
+      "de": "Der Anwalt sagt, wenn sich alle an die Regeln halten, gibt es viel weniger Unfälle.",
+      "lit": "Der Anwalt sagt, wenn alle die Regeln befolgen, werden die Unfälle viel weniger sein."
+    },
+    {
+      "id": "h5-l58-s15",
+      "zh": "遵守时间也是一种礼貌。",
+      "words": [
+        "遵守|zun1 shou3",
+        "时间|shi2 jian1",
+        "也|ye3",
+        "是|shi4",
+        "一|yi1",
+        "种|zhong3",
+        "礼貌|li3 mao4"
+      ],
+      "spoken": "zun1 shou3/shi2 jian1/ye3/shi4/yi4/zhong2/li3 mao4 .",
+      "de": "Pünktlich zu sein ist auch eine Frage der Höflichkeit.",
+      "lit": "Die Zeit einzuhalten ist auch eine Art Höflichkeit."
+    },
+    {
+      "id": "h5-l58-s16",
+      "zh": "新来的人要先了解这里的规则。",
+      "words": [
+        "新|xin1",
+        "来|lai2",
+        "的|de5",
+        "人|ren2",
+        "要|yao4",
+        "先|xian1",
+        "了解|liao3 jie3",
+        "这里|zhe4 li3",
+        "的|de5",
+        "规则|gui1 ze2"
+      ],
+      "spoken": "xin1/lai2/de5/ren2/yao4/xian1/liao2 jie3/zhe4 li5/de5/gui1 ze2 .",
+      "de": "Wer neu ist, muss zuerst die Regeln hier kennenlernen.",
+      "lit": "Neu gekommene Menschen müssen zuerst die Regeln hier verstehen."
+    },
+    {
+      "id": "h5-l58-s17",
+      "zh": "学生要遵守学校的规定。",
+      "words": [
+        "学生|xue2 sheng1",
+        "要|yao4",
+        "遵守|zun1 shou3",
+        "学校|xue2 xiao4",
+        "的|de5",
+        "规定|gui1 ding4"
+      ],
+      "spoken": "xue2 sheng1/yao4/zun1 shou3/xue2 xiao4/de5/gui1 ding4 .",
+      "de": "Schüler müssen sich an die Vorschriften der Schule halten.",
+      "lit": "Schüler müssen die Bestimmungen der Schule befolgen."
+    },
+    {
+      "id": "h5-l58-s18",
+      "zh": "这个规则对谁都一样。",
+      "words": [
+        "这个|zhe4 ge5",
+        "规则|gui1 ze2",
+        "对|dui4",
+        "谁|shei2",
+        "都|dou1",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "zhe4 ge5/gui1 ze2/dui4/shei2/dou1/yi2 yang4 .",
+      "de": "Diese Regel gilt für alle gleich.",
+      "lit": "Diese Regel ist für jeden gleich."
+    },
+    {
+      "id": "h5-l58-s19",
+      "zh": "中国的保险制度跟德国不太一样。",
+      "words": [
+        "中国|zhong1 guo2",
+        "的|de5",
+        "保险|bao3 xian3",
+        "制度|zhi4 du4",
+        "跟|gen1",
+        "德国|de2 guo2",
+        "不|bu4",
+        "太|tai4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "zhong1 guo2/de5/bao2 xian3/zhi4 du4/gen1/de2 guo2/bu2/tai4/yi2 yang4 .",
+      "de": "Das Versicherungssystem in China ist etwas anders als in Deutschland.",
+      "lit": "Das Versicherungssystem Chinas ist mit Deutschland nicht ganz gleich."
+    },
+    {
+      "id": "h5-l58-s20",
+      "zh": "有了这个制度，出了事故就有人赔。",
+      "words": [
+        "有|you3",
+        "了|le5",
+        "这个|zhe4 ge5",
+        "制度|zhi4 du4",
+        "出|chu1",
+        "了|le5",
+        "事故|shi4 gu4",
+        "就|jiu4",
+        "有|you3",
+        "人|ren2",
+        "赔|pei2"
+      ],
+      "spoken": "you3/le5/zhe4 ge5/zhi4 du4 , chu1/le5/shi4 gu4/jiu4/you3/ren2/pei2 .",
+      "de": "Dank dieses Systems zahlt jemand, wenn ein Unfall passiert.",
+      "lit": "Wenn es dieses System gibt, gibt es jemanden, der entschädigt, wenn ein Unfall passiert."
+    },
+    {
+      "id": "h5-l58-s21",
+      "zh": "律师说，制度再好，也要有人执行。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "制度|zhi4 du4",
+        "再|zai4",
+        "好|hao3",
+        "也|ye3",
+        "要|yao4",
+        "有|you3",
+        "人|ren2",
+        "执行|zhi2 xing2"
+      ],
+      "spoken": "lv4 shi1/shuo1 , zhi4 du4/zai4/hao3 , ye3/yao4/you3/ren2/zhi2 xing2 .",
+      "de": "Der Anwalt sagt, auch das beste System braucht jemanden, der es umsetzt.",
+      "lit": "Der Anwalt sagt, wie gut das System auch ist, es muss auch jemanden geben, der es ausführt."
+    },
+    {
+      "id": "h5-l58-s22",
+      "zh": "交警执行任务的时候非常认真。",
+      "words": [
+        "交警|jiao1 jing3",
+        "执行|zhi2 xing2",
+        "任务|ren4 wu5",
+        "的|de5",
+        "时候|shi2 hou5",
+        "非常|fei1 chang2",
+        "认真|ren4 zhen1"
+      ],
+      "spoken": "jiao1 jing3/zhi2 xing2/ren4 wu5/de5/shi2 hou5/fei1 chang2/ren4 zhen1 .",
+      "de": "Die Verkehrspolizei ist bei ihren Einsätzen sehr gewissenhaft.",
+      "lit": "Wenn die Verkehrspolizei Aufgaben ausführt, ist sie sehr ernsthaft."
+    },
+    {
+      "id": "h5-l58-s23",
+      "zh": "这个规定从下个月开始执行。",
+      "words": [
+        "这个|zhe4 ge5",
+        "规定|gui1 ding4",
+        "从|cong2",
+        "下|xia4",
+        "个|ge4",
+        "月|yue4",
+        "开始|kai1 shi3",
+        "执行|zhi2 xing2"
+      ],
+      "spoken": "zhe4 ge5/gui1 ding4/cong2/xia4/ge5/yue4/kai1 shi3/zhi2 xing2 .",
+      "de": "Die Vorschrift gilt ab nächstem Monat.",
+      "lit": "Diese Bestimmung beginnt ab nächstem Monat, ausgeführt zu werden."
+    },
+    {
+      "id": "h5-l58-s24",
+      "zh": "医院有很严格的制度，晚上八点以后不能看病人。",
+      "words": [
+        "医院|yi1 yuan4",
+        "有|you3",
+        "很|hen3",
+        "严格|yan2 ge2",
+        "的|de5",
+        "制度|zhi4 du4",
+        "晚上|wan3 shang5",
+        "八|ba1",
+        "点|dian3",
+        "以后|yi3 hou4",
+        "不|bu4",
+        "能|neng2",
+        "看病|kan4 bing4",
+        "人|ren2"
+      ],
+      "spoken": "yi1 yuan4/you2/hen3/yan2 ge2/de5/zhi4 du4 , wan3 shang5/ba1/dian2/yi3 hou4/bu4/neng2/kan4 bing4/ren2 .",
+      "de": "Das Krankenhaus hat strenge Regeln: Nach acht Uhr abends darf man keine Patienten mehr besuchen.",
+      "lit": "Das Krankenhaus hat ein sehr strenges System, nach acht Uhr abends kann man Patienten nicht besuchen."
+    },
+    {
+      "id": "h5-l58-s25",
+      "zh": "公司的新制度大家都同意。",
+      "words": [
+        "公司|gong1 si1",
+        "的|de5",
+        "新|xin1",
+        "制度|zhi4 du4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "同意|tong2 yi4"
+      ],
+      "spoken": "gong1 si1/de5/xin1/zhi4 du4/da4 jia1/dou1/tong2 yi4 .",
+      "de": "Mit der neuen Regelung der Firma sind alle einverstanden.",
+      "lit": "Mit dem neuen System der Firma sind alle einverstanden."
+    },
+    {
+      "id": "h5-l58-s26",
+      "zh": "这个计划已经开始执行了。",
+      "words": [
+        "这个|zhe4 ge5",
+        "计划|ji4 hua4",
+        "已经|yi3 jing1",
+        "开始|kai1 shi3",
+        "执行|zhi2 xing2",
+        "了|le5"
+      ],
+      "spoken": "zhe4 ge5/ji4 hua4/yi3 jing1/kai1 shi3/zhi2 xing2/le5 .",
+      "de": "Der Plan wird schon umgesetzt.",
+      "lit": "Dieser Plan hat schon begonnen, ausgeführt zu werden."
+    },
+    {
+      "id": "h5-l58-v05",
+      "zh": "决定了的事，就要好好执行。",
+      "words": [
+        "决定|jue2 ding4",
+        "了|le5",
+        "的|de5",
+        "事|shi4",
+        "就|jiu4",
+        "要|yao4",
+        "好好|hao3 hao3",
+        "执行|zhi2 xing2"
+      ],
+      "spoken": "jue2 ding4/le5/de5/shi4 , jiu4/yao4/hao2 hao3/zhi2 xing2 .",
+      "de": "Was beschlossen ist, muss man auch ordentlich umsetzen.",
+      "lit": "Eine beschlossene Sache muss man gut ausführen.",
+      "of": "h5-l58-s21"
+    },
+    {
+      "id": "h5-l58-v06",
+      "zh": "这家公司的休假制度很好。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "公司|gong1 si1",
+        "的|de5",
+        "休假|xiu1 jia4",
+        "制度|zhi4 du4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "zhe4/jia1/gong1 si1/de5/xiu1 jia4/zhi4 du4/hen2/hao3 .",
+      "de": "Die Urlaubsregelung dieser Firma ist sehr gut.",
+      "lit": "Das Urlaubssystem dieser Firma ist sehr gut.",
+      "of": "h5-l58-s24"
+    },
+    {
+      "id": "h5-l58-s27",
+      "zh": "城里的车速有限制，最多六十公里。",
+      "words": [
+        "城|cheng2",
+        "里|li3",
+        "的|de5",
+        "车速|che1 su4",
+        "有|you3",
+        "限制|xian4 zhi4",
+        "最|zui4",
+        "多|duo1",
+        "六|liu4",
+        "十|shi2",
+        "公里|gong1 li3"
+      ],
+      "spoken": "cheng2/li3/de5/che1 su4/you3/xian4 zhi4 , zui4/duo1/liu4/shi2/gong1 li3 .",
+      "de": "In der Stadt gibt es eine Höchstgeschwindigkeit: höchstens sechzig Kilometer.",
+      "lit": "Die Geschwindigkeit in der Stadt hat eine Beschränkung, höchstens sechzig Kilometer."
+    },
+    {
+      "id": "h5-l58-s28",
+      "zh": "北京为了减少堵车，限制每天能上路的车辆。",
+      "words": [
+        "北京|bei3 jing1",
+        "为了|wei4 le5",
+        "减少|jian3 shao3",
+        "堵车|du3 che1",
+        "限制|xian4 zhi4",
+        "每|mei3",
+        "天|tian1",
+        "能|neng2",
+        "上|shang4",
+        "路|lu4",
+        "的|de5",
+        "车辆|che1 liang4"
+      ],
+      "spoken": "bei3 jing1/wei4 le5/jian2 shao2/du3 che1 , xian4 zhi4/mei3/tian1/neng2/shang4/lu4/de5/che1 liang4 .",
+      "de": "Um Staus zu verringern, beschränkt Peking, welche Autos an einem Tag fahren dürfen.",
+      "lit": "Peking beschränkt, um Staus zu verringern, die Fahrzeuge, die jeden Tag auf die Straße dürfen."
+    },
+    {
+      "id": "h5-l58-s29",
+      "zh": "医生限制爸爸，每天只能下床走一会儿。",
+      "words": [
+        "医生|yi1 sheng1",
+        "限制|xian4 zhi4",
+        "爸爸|ba4 ba5",
+        "每|mei3",
+        "天|tian1",
+        "只|zhi3",
+        "能|neng2",
+        "下|xia4",
+        "床|chuang2",
+        "走|zou3",
+        "一会儿|yi2 hui4 r5"
+      ],
+      "spoken": "yi1 sheng1/xian4 zhi4/ba4 ba5 , mei3/tian1/zhi3/neng2/xia4/chuang2/zou3/yi2 hui4 r5 .",
+      "de": "Der Arzt erlaubt Vater nur, jeden Tag kurz aufzustehen und ein wenig zu gehen.",
+      "lit": "Der Arzt beschränkt Vater, jeden Tag darf er nur aus dem Bett steigen und eine Weile gehen."
+    },
+    {
+      "id": "h5-l58-s30",
+      "zh": "那个车主想走，警察阻止了他。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "想|xiang3",
+        "走|zou3",
+        "警察|jing3 cha2",
+        "阻止|zu3 zhi3",
+        "了|le5",
+        "他|ta1"
+      ],
+      "spoken": "na4 ge5/che1 zhu2/xiang2/zou3 , jing3 cha2/zu2 zhi3/le5/ta1 .",
+      "de": "Der Halter wollte gehen, aber die Polizei hielt ihn auf.",
+      "lit": "Jener Besitzer wollte gehen, die Polizei hat ihn daran gehindert."
+    },
+    {
+      "id": "h5-l58-s31",
+      "zh": "爸爸想马上去开车，妈妈连忙阻止了他。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "想|xiang3",
+        "马上|ma3 shang4",
+        "去|qu4",
+        "开车|kai1 che1",
+        "妈妈|ma1 ma5",
+        "连忙|lian2 mang2",
+        "阻止|zu3 zhi3",
+        "了|le5",
+        "他|ta1"
+      ],
+      "spoken": "ba4 ba5/xiang2/ma3 shang4/qu4/kai1 che1 , ma1 ma5/lian2 mang2/zu2 zhi3/le5/ta1 .",
+      "de": "Vater will sofort wieder fahren, Mutter hält ihn schnell davon ab.",
+      "lit": "Vater will sofort Auto fahren gehen, Mutter hat ihn eilig daran gehindert."
+    },
+    {
+      "id": "h5-l58-s32",
+      "zh": "他想做的事，谁也阻止不了。",
+      "words": [
+        "他|ta1",
+        "想|xiang3",
+        "做|zuo4",
+        "的|de5",
+        "事|shi4",
+        "谁|shei2",
+        "也|ye3",
+        "阻止|zu3 zhi3",
+        "不|bu4",
+        "了|liao3"
+      ],
+      "spoken": "ta1/xiang3/zuo4/de5/shi4 , shei2/ye2/zu2 zhi3/bu4/liao3 .",
+      "de": "Was er sich vorgenommen hat, kann niemand verhindern.",
+      "lit": "Die Sache, die er tun will, kann niemand verhindern."
+    },
+    {
+      "id": "h5-l58-s33",
+      "zh": "为了阻止事故发生，路口装了新的灯。",
+      "words": [
+        "为了|wei4 le5",
+        "阻止|zu3 zhi3",
+        "事故|shi4 gu4",
+        "发生|fa1 sheng1",
+        "路口|lu4 kou3",
+        "装|zhuang1",
+        "了|le5",
+        "新|xin1",
+        "的|de5",
+        "灯|deng1"
+      ],
+      "spoken": "wei4 le5/zu2 zhi3/shi4 gu4/fa1 sheng1 , lu4 kou3/zhuang1/le5/xin1/de5/deng1 .",
+      "de": "Damit keine Unfälle mehr passieren, hat man an der Kreuzung neue Ampeln aufgestellt.",
+      "lit": "Um zu verhindern, dass Unfälle geschehen, hat man an der Kreuzung neue Lichter installiert."
+    },
+    {
+      "id": "h5-l58-s34",
+      "zh": "这个比赛没有年龄限制。",
+      "words": [
+        "这个|zhe4 ge5",
+        "比赛|bi3 sai4",
+        "没有|mei2 you3",
+        "年龄|nian2 ling2",
+        "限制|xian4 zhi4"
+      ],
+      "spoken": "zhe4 ge5/bi3 sai4/mei2 you3/nian2 ling2/xian4 zhi4 .",
+      "de": "Dieser Wettbewerb hat keine Altersgrenze.",
+      "lit": "Dieser Wettkampf hat keine Altersbeschränkung."
+    },
+    {
+      "id": "h5-l58-s35",
+      "zh": "这个规定的限制太多了。",
+      "words": [
+        "这个|zhe4 ge5",
+        "规定|gui1 ding4",
+        "的|de5",
+        "限制|xian4 zhi4",
+        "太|tai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "zhe4 ge5/gui1 ding4/de5/xian4 zhi4/tai4/duo1/le5 .",
+      "de": "Diese Vorschrift schränkt zu viel ein.",
+      "lit": "Die Beschränkungen dieser Bestimmung sind zu viele."
+    },
+    {
+      "id": "h5-l58-s36",
+      "zh": "律师说，开车的人有义务保护行人。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "开车|kai1 che1",
+        "的|de5",
+        "人|ren2",
+        "有|you3",
+        "义务|yi4 wu4",
+        "保护|bao3 hu4",
+        "行人|xing2 ren2"
+      ],
+      "spoken": "lv4 shi1/shuo1 , kai1 che1/de5/ren2/you3/yi4 wu4/bao3 hu4/xing2 ren2 .",
+      "de": "Der Anwalt sagt, Autofahrer sind verpflichtet, Fußgänger zu schützen.",
+      "lit": "Der Anwalt sagt, Menschen, die Auto fahren, haben die Pflicht, Fußgänger zu schützen."
+    },
+    {
+      "id": "h5-l58-s37",
+      "zh": "每个人都有自己的权利和义务。",
+      "words": [
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "有|you3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "权利|quan2 li4",
+        "和|he2",
+        "义务|yi4 wu4"
+      ],
+      "spoken": "mei3/ge5/ren2/dou1/you3/zi4 ji3/de5/quan2 li4/he2/yi4 wu4 .",
+      "de": "Jeder Mensch hat seine Rechte und Pflichten.",
+      "lit": "Jeder Mensch hat seine eigenen Rechte und Pflichten."
+    },
+    {
+      "id": "h5-l58-s38",
+      "zh": "爸爸受了伤，有权利要求对方赔钱。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "受|shou4",
+        "了|le5",
+        "伤|shang1",
+        "有|you3",
+        "权利|quan2 li4",
+        "要求|yao1 qiu2",
+        "对方|dui4 fang1",
+        "赔|pei2",
+        "钱|qian2"
+      ],
+      "spoken": "ba4 ba5/shou4/le5/shang1 , you3/quan2 li4/yao1 qiu2/dui4 fang1/pei2/qian2 .",
+      "de": "Vater wurde verletzt und hat das Recht, von der anderen Seite Schadenersatz zu verlangen.",
+      "lit": "Vater ist verletzt worden, er hat das Recht, von der Gegenseite zu verlangen, Geld zu entschädigen."
+    },
+    {
+      "id": "h5-l58-s39",
+      "zh": "保护好自己的权利很重要。",
+      "words": [
+        "保护|bao3 hu4",
+        "好|hao3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "权利|quan2 li4",
+        "很|hen3",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "bao3 hu4/hao3/zi4 ji3/de5/quan2 li4/hen3/zhong4 yao4 .",
+      "de": "Es ist wichtig, die eigenen Rechte zu schützen.",
+      "lit": "Die eigenen Rechte gut zu schützen ist sehr wichtig."
+    },
+    {
+      "id": "h5-l58-s40",
+      "zh": "你没有权看我的手机。",
+      "words": [
+        "你|ni3",
+        "没有|mei2 you3",
+        "权|quan2",
+        "看|kan4",
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "ni3/mei2 you3/quan2/kan4/wo3/de5/shou3 ji1 .",
+      "de": "Du hast kein Recht, in mein Handy zu schauen.",
+      "lit": "Du hast kein Recht, mein Handy anzuschauen."
+    },
+    {
+      "id": "h5-l58-s41",
+      "zh": "每个人都有权说出自己的想法。",
+      "words": [
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "有|you3",
+        "权|quan2",
+        "说|shuo1",
+        "出|chu1",
+        "自己|zi4 ji3",
+        "的|de5",
+        "想法|xiang3 fa3"
+      ],
+      "spoken": "mei3/ge5/ren2/dou1/you3/quan2/shuo1/chu1/zi4 ji3/de5/xiang2 fa3 .",
+      "de": "Jeder hat das Recht, seine Meinung zu sagen.",
+      "lit": "Jeder Mensch hat das Recht, seine eigenen Gedanken auszusprechen."
+    },
+    {
+      "id": "h5-l58-s42",
+      "zh": "这件事浩然没有决定权，要听爸爸的。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "浩然|hao4 ran2",
+        "没有|mei2 you3",
+        "决定|jue2 ding4",
+        "权|quan2",
+        "要|yao4",
+        "听|ting1",
+        "爸爸|ba4 ba5",
+        "的|de5"
+      ],
+      "spoken": "zhe4/jian4/shi4/hao4 ran2/mei2 you3/jue2 ding4/quan2 , yao4/ting1/ba4 ba5/de5 .",
+      "de": "Darüber entscheidet nicht Haoran, er muss auf seinen Vater hören.",
+      "lit": "Bei dieser Sache hat Haoran kein Entscheidungsrecht, er muss auf Vater hören."
+    },
+    {
+      "id": "h5-l58-s43",
+      "zh": "照顾父母是孩子的义务。",
+      "words": [
+        "照顾|zhao4 gu4",
+        "父母|fu4 mu3",
+        "是|shi4",
+        "孩子|hai2 zi5",
+        "的|de5",
+        "义务|yi4 wu4"
+      ],
+      "spoken": "zhao4 gu4/fu4 mu3/shi4/hai2 zi5/de5/yi4 wu4 .",
+      "de": "Sich um die Eltern zu kümmern ist die Pflicht der Kinder.",
+      "lit": "Sich um die Eltern zu kümmern ist die Pflicht der Kinder."
+    },
+    {
+      "id": "h5-l58-s44",
+      "zh": "病人有权利知道自己的病情。",
+      "words": [
+        "病人|bing4 ren2",
+        "有|you3",
+        "权利|quan2 li4",
+        "知道|zhi1 dao4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "病情|bing4 qing2"
+      ],
+      "spoken": "bing4 ren2/you3/quan2 li4/zhi1 dao4/zi4 ji3/de5/bing4 qing2 .",
+      "de": "Patienten haben das Recht, ihren Befund zu erfahren.",
+      "lit": "Patienten haben das Recht, ihren eigenen Krankheitszustand zu wissen."
+    },
+    {
+      "id": "h5-l58-s45",
+      "zh": "律师说着说着，爸爸就睡着了。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "着|zhe5",
+        "说|shuo1",
+        "着|zhe5",
+        "爸爸|ba4 ba5",
+        "就|jiu4",
+        "睡|shui4",
+        "着|zhao2",
+        "了|le5"
+      ],
+      "spoken": "lv4 shi1/shuo1/zhe5/shuo1/zhe5 , ba4 ba5/jiu4/shui4/zhao2/le5 .",
+      "de": "Während der Anwalt redet und redet, schläft Vater ein.",
+      "lit": "Der Anwalt spricht und spricht, da ist Vater eingeschlafen."
+    },
+    {
+      "id": "h5-l58-s46",
+      "zh": "律师早已把这些规定看了好几遍。",
+      "words": [
+        "律师|lv4 shi1",
+        "早已|zao3 yi3",
+        "把|ba3",
+        "这些|zhe4 xie1",
+        "规定|gui1 ding4",
+        "看|kan4",
+        "了|le5",
+        "好|hao3",
+        "几|ji3",
+        "遍|bian4"
+      ],
+      "spoken": "lv4 shi1/zao2 yi2/ba3/zhe4 xie1/gui1 ding4/kan4/le5/hao2/ji3/bian4 .",
+      "de": "Der Anwalt hat diese Vorschriften längst mehrmals gelesen.",
+      "lit": "Der Anwalt hat diese Bestimmungen längst ziemlich viele Male angeschaut."
+    },
+    {
+      "id": "h5-l58-s47",
+      "zh": "闲着也是闲着，律师就给大家讲讲法律吧。",
+      "words": [
+        "闲|xian2",
+        "着|zhe5",
+        "也|ye3",
+        "是|shi4",
+        "闲|xian2",
+        "着|zhe5",
+        "律师|lv4 shi1",
+        "就|jiu4",
+        "给|gei3",
+        "大家|da4 jia1",
+        "讲|jiang3",
+        "讲|jiang3",
+        "法律|fa3 lv4",
+        "吧|ba5"
+      ],
+      "spoken": "xian2/zhe5/ye3/shi4/xian2/zhe5 , lv4 shi1/jiu4/gei3/da4 jia1/jiang2/jiang2/fa3 lv4/ba5 .",
+      "de": "Wir haben ja sowieso Zeit, also erzählt uns der Anwalt etwas über das Recht.",
+      "lit": "Untätig sein ist sowieso untätig sein, dann soll der Anwalt allen ein bisschen das Gesetz erklären."
+    },
+    {
+      "id": "h5-l58-s48",
+      "zh": "病房里的人听的听，问的问，非常热闹。",
+      "words": [
+        "病房|bing4 fang2",
+        "里|li3",
+        "的|de5",
+        "人|ren2",
+        "听|ting1",
+        "的|de5",
+        "听|ting1",
+        "问|wen4",
+        "的|de5",
+        "问|wen4",
+        "非常|fei1 chang2",
+        "热闹|re4 nao5"
+      ],
+      "spoken": "bing4 fang2/li5/de5/ren2/ting1/de5/ting1 , wen4/de5/wen4 , fei1 chang2/re4 nao5 .",
+      "de": "Im Krankenzimmer hören die einen zu, die anderen fragen, es ist sehr lebhaft.",
+      "lit": "Die Menschen im Krankenzimmer, die einen hören, die anderen fragen, es ist sehr lebhaft."
+    },
+    {
+      "id": "h5-l58-s49",
+      "zh": "一旦违反了规则，就要承担后果。",
+      "words": [
+        "一旦|yi2 dan4",
+        "违反|wei2 fan3",
+        "了|le5",
+        "规则|gui1 ze2",
+        "就|jiu4",
+        "要|yao4",
+        "承担|cheng2 dan1",
+        "后果|hou4 guo3"
+      ],
+      "spoken": "yi2 dan4/wei2 fan3/le5/gui1 ze2 , jiu4/yao4/cheng2 dan1/hou4 guo3 .",
+      "de": "Wer einmal gegen die Regeln verstößt, muss die Folgen tragen.",
+      "lit": "Sobald man die Regeln verletzt hat, muss man die Folgen tragen."
+    },
+    {
+      "id": "h5-l58-s50",
+      "zh": "律师说的这些，丽娜似乎在哪儿听过。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "的|de5",
+        "这些|zhe4 xie1",
+        "丽娜|li4 na4",
+        "似乎|si4 hu1",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "听|ting1",
+        "过|guo5"
+      ],
+      "spoken": "lv4 shi1/shuo1/de5/zhe4 xie1 , li4 na4/si4 hu1/zai4/na3 r5/ting1/guo5 .",
+      "de": "Was der Anwalt da sagt, hat Lena anscheinend schon irgendwo gehört.",
+      "lit": "Diese Dinge, die der Anwalt sagt, hat Lena anscheinend irgendwo gehört."
+    },
+    {
+      "id": "h5-l58-s51",
+      "zh": "据律师了解，这个路口以前也发生过这样的事故。",
+      "words": [
+        "据|ju4",
+        "律师|lv4 shi1",
+        "了解|liao3 jie3",
+        "这个|zhe4 ge5",
+        "路口|lu4 kou3",
+        "以前|yi3 qian2",
+        "也|ye3",
+        "发生|fa1 sheng1",
+        "过|guo4",
+        "这样|zhe4 yang4",
+        "的|de5",
+        "事故|shi4 gu4"
+      ],
+      "spoken": "ju4/lv4 shi1/liao2 jie3 , zhe4 ge5/lu4 kou2/yi3 qian2/ye3/fa1 sheng1/guo4/zhe4 yang4/de5/shi4 gu4 .",
+      "de": "Wie der Anwalt erfahren hat, gab es an dieser Kreuzung schon früher solche Unfälle.",
+      "lit": "Nach dem, was der Anwalt erfahren hat, sind an dieser Kreuzung früher auch solche Unfälle geschehen."
+    },
+    {
+      "id": "h5-l58-s52",
+      "zh": "凭这些证据，爸爸完全有权利要求对方赔钱。",
+      "words": [
+        "凭|ping2",
+        "这些|zhe4 xie1",
+        "证据|zheng4 ju4",
+        "爸爸|ba4 ba5",
+        "完全|wan2 quan2",
+        "有|you3",
+        "权利|quan2 li4",
+        "要求|yao1 qiu2",
+        "对方|dui4 fang1",
+        "赔|pei2",
+        "钱|qian2"
+      ],
+      "spoken": "ping2/zhe4 xie1/zheng4 ju4 , ba4 ba5/wan2 quan2/you3/quan2 li4/yao1 qiu2/dui4 fang1/pei2/qian2 .",
+      "de": "Mit diesen Beweisen hat Vater jedes Recht, von der anderen Seite Schadenersatz zu verlangen.",
+      "lit": "Gestützt auf diese Beweise hat Vater völlig das Recht, von der Gegenseite zu verlangen, Geld zu entschädigen."
+    },
+    {
+      "id": "h5-l58-v11",
+      "zh": "一旦签了字，就要遵守合同。",
+      "words": [
+        "一旦|yi2 dan4",
+        "签|qian1",
+        "了|le5",
+        "字|zi4",
+        "就|jiu4",
+        "要|yao4",
+        "遵守|zun1 shou3",
+        "合同|he2 tong2"
+      ],
+      "spoken": "yi2 dan4/qian1/le5/zi4 , jiu4/yao4/zun1 shou3/he2 tong2 .",
+      "de": "Wer einmal unterschrieben hat, muss sich an den Vertrag halten.",
+      "lit": "Sobald man unterschrieben hat, muss man den Vertrag befolgen.",
+      "of": "h5-l58-s49"
+    },
+    {
+      "id": "h5-l58-v12",
+      "zh": "说着说着，妈妈也笑了。",
+      "words": [
+        "说|shuo1",
+        "着|zhe5",
+        "说|shuo1",
+        "着|zhe5",
+        "妈妈|ma1 ma5",
+        "也|ye3",
+        "笑|xiao4",
+        "了|le5"
+      ],
+      "spoken": "shuo1/zhe5/shuo1/zhe5 , ma1 ma5/ye3/xiao4/le5 .",
+      "de": "Beim Reden muss auch Mutter lachen.",
+      "lit": "Sprechend und sprechend hat Mutter auch gelacht.",
+      "of": "h5-l58-s45"
+    },
+    {
+      "id": "h5-l58-v13",
+      "zh": "孩子们跑的跑，跳的跳，玩得很高兴。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "跑|pao3",
+        "的|de5",
+        "跑|pao3",
+        "跳|tiao4",
+        "的|de5",
+        "跳|tiao4",
+        "玩|wan2",
+        "得|de5",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "hai2 zi5/men5/pao3/de5/pao3 , tiao4/de5/tiao4 , wan2/de5/hen3/gao1 xing4 .",
+      "de": "Die Kinder rennen und springen und haben viel Spaß.",
+      "lit": "Die Kinder, die einen laufen, die anderen springen, sie spielen sehr fröhlich.",
+      "of": "h5-l58-s48"
+    },
+    {
+      "id": "h5-l58-v01",
+      "zh": "在路边乱停车也是违法的。",
+      "words": [
+        "在|zai4",
+        "路边|lu4 bian1",
+        "乱|luan4",
+        "停车|ting2 che1",
+        "也|ye3",
+        "是|shi4",
+        "违法|wei2 fa3",
+        "的|de5"
+      ],
+      "spoken": "zai4/lu4 bian1/luan4/ting2 che1/ye3/shi4/wei2 fa3/de5 .",
+      "de": "Auch wildes Parken am Straßenrand ist verboten.",
+      "lit": "Am Straßenrand wild zu parken ist auch gesetzwidrig.",
+      "of": "h5-l58-s02"
+    },
+    {
+      "id": "h5-l58-v02",
+      "zh": "这些都是合法的要求，保险公司不能不管。",
+      "words": [
+        "这些|zhe4 xie1",
+        "都|dou1",
+        "是|shi4",
+        "合法|he2 fa3",
+        "的|de5",
+        "要求|yao1 qiu2",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "不|bu4",
+        "能|neng2",
+        "不管|bu4 guan3"
+      ],
+      "spoken": "zhe4 xie1/dou1/shi4/he2 fa3/de5/yao1 qiu2 , bao2 xian3/gong1 si1/bu4/neng2/bu4 guan3 .",
+      "de": "Das sind alles rechtmäßige Forderungen, die Versicherung kann sie nicht übergehen.",
+      "lit": "Das sind alles rechtmäßige Forderungen, die Versicherungsfirma kann sich nicht nicht darum kümmern.",
+      "of": "h5-l58-s05"
+    },
+    {
+      "id": "h5-l58-v03",
+      "zh": "行人也要遵守交通规则。",
+      "words": [
+        "行人|xing2 ren2",
+        "也|ye3",
+        "要|yao4",
+        "遵守|zun1 shou3",
+        "交通|jiao1 tong1",
+        "规则|gui1 ze2"
+      ],
+      "spoken": "xing2 ren2/ye3/yao4/zun1 shou3/jiao1 tong1/gui1 ze2 .",
+      "de": "Auch Fußgänger müssen sich an die Verkehrsregeln halten.",
+      "lit": "Fußgänger müssen auch die Verkehrsregeln befolgen.",
+      "of": "h5-l58-s10"
+    },
+    {
+      "id": "h5-l59-s01",
+      "zh": "那个车主一开始说，他要去法院。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "一|yi1",
+        "开始|kai1 shi3",
+        "说|shuo1",
+        "他|ta1",
+        "要|yao4",
+        "去|qu4",
+        "法院|fa3 yuan4"
+      ],
+      "spoken": "na4 ge5/che1 zhu3/yi4/kai1 shi3/shuo1 , ta1/yao4/qu4/fa3 yuan4 .",
+      "de": "Anfangs sagte der Halter, er wolle vor Gericht gehen.",
+      "lit": "Jener Besitzer sagte am Anfang, er wolle zum Gericht gehen."
+    },
+    {
+      "id": "h5-l59-s02",
+      "zh": "爸爸从来没去过法院，一听就紧张了。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "从来|cong2 lai2",
+        "没|mei2",
+        "去|qu4",
+        "过|guo5",
+        "法院|fa3 yuan4",
+        "一|yi1",
+        "听|ting1",
+        "就|jiu4",
+        "紧张|jin3 zhang1",
+        "了|le5"
+      ],
+      "spoken": "ba4 ba5/cong2 lai2/mei2/qu4/guo5/fa3 yuan4 , yi4/ting1/jiu4/jin3 zhang1/le5 .",
+      "de": "Vater war noch nie bei Gericht und wurde schon beim Gedanken daran nervös.",
+      "lit": "Vater ist noch nie zum Gericht gegangen, kaum hörte er es, wurde er nervös."
+    },
+    {
+      "id": "h5-l59-s03",
+      "zh": "律师说，这样的事很少要去法院。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "这样|zhe4 yang4",
+        "的|de5",
+        "事|shi4",
+        "很|hen3",
+        "少|shao3",
+        "要|yao4",
+        "去|qu4",
+        "法院|fa3 yuan4"
+      ],
+      "spoken": "lv4 shi1/shuo1 , zhe4 yang4/de5/shi4/hen2/shao3/yao4/qu4/fa3 yuan4 .",
+      "de": "Der Anwalt sagt, wegen so etwas muss man selten vor Gericht.",
+      "lit": "Der Anwalt sagt, bei solchen Sachen muss man selten zum Gericht gehen."
+    },
+    {
+      "id": "h5-l59-s04",
+      "zh": "法院离我们家不远，就在派出所的对面。",
+      "words": [
+        "法院|fa3 yuan4",
+        "离|li2",
+        "我们|wo3 men5",
+        "家|jia1",
+        "不|bu4",
+        "远|yuan3",
+        "就|jiu4",
+        "在|zai4",
+        "派出所|pai4 chu1 suo3",
+        "的|de5",
+        "对面|dui4 mian4"
+      ],
+      "spoken": "fa3 yuan4/li2/wo3 men5/jia1/bu4/yuan3 , jiu4/zai4/pai4 chu1 suo3/de5/dui4 mian4 .",
+      "de": "Das Gericht ist nicht weit von uns, direkt gegenüber der Polizeiwache.",
+      "lit": "Das Gericht ist nicht weit von unserem Zuhause, genau gegenüber der Polizeiwache."
+    },
+    {
+      "id": "h5-l59-s05",
+      "zh": "这次事件以后，大家开车都更小心了。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "事件|shi4 jian4",
+        "以后|yi3 hou4",
+        "大家|da4 jia1",
+        "开车|kai1 che1",
+        "都|dou1",
+        "更|geng4",
+        "小心|xiao3 xin1",
+        "了|le5"
+      ],
+      "spoken": "zhe4/ci4/shi4 jian4/yi3 hou4 , da4 jia1/kai1 che1/dou1/geng4/xiao3 xin1/le5 .",
+      "de": "Seit diesem Vorfall fahren alle vorsichtiger.",
+      "lit": "Nach diesem Vorfall sind alle beim Autofahren noch vorsichtiger geworden."
+    },
+    {
+      "id": "h5-l59-s06",
+      "zh": "报纸上也写了这个事件。",
+      "words": [
+        "报纸|bao4 zhi3",
+        "上|shang4",
+        "也|ye3",
+        "写|xie3",
+        "了|le5",
+        "这个|zhe4 ge5",
+        "事件|shi4 jian4"
+      ],
+      "spoken": "bao4 zhi3/shang4/ye2/xie3/le5/zhe4 ge5/shi4 jian4 .",
+      "de": "Auch die Zeitung hat über den Vorfall geschrieben.",
+      "lit": "In der Zeitung hat man auch über diesen Vorfall geschrieben."
+    },
+    {
+      "id": "h5-l59-s07",
+      "zh": "浩然说，这个事件让他学了很多。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "这个|zhe4 ge5",
+        "事件|shi4 jian4",
+        "让|rang4",
+        "他|ta1",
+        "学|xue2",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "hao4 ran2/shuo1 , zhe4 ge5/shi4 jian4/rang4/ta1/xue2/le5/hen3/duo1 .",
+      "de": "Haoran sagt, der Vorfall habe ihn viel gelehrt.",
+      "lit": "Haoran sagt, dieser Vorfall habe ihn viel lernen lassen."
+    },
+    {
+      "id": "h5-l59-s08",
+      "zh": "法院的人每天都很忙。",
+      "words": [
+        "法院|fa3 yuan4",
+        "的|de5",
+        "人|ren2",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "很|hen3",
+        "忙|mang2"
+      ],
+      "spoken": "fa3 yuan4/de5/ren2/mei3/tian1/dou1/hen3/mang2 .",
+      "de": "Die Leute am Gericht haben jeden Tag viel zu tun.",
+      "lit": "Die Menschen des Gerichts sind jeden Tag sehr beschäftigt."
+    },
+    {
+      "id": "h5-l59-s09",
+      "zh": "这是一个很小的事件，用不着担心。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "小|xiao3",
+        "的|de5",
+        "事件|shi4 jian4",
+        "用|yong4",
+        "不|bu4",
+        "着|zhao2",
+        "担心|dan1 xin1"
+      ],
+      "spoken": "zhe4/shi4/yi2/ge5/hen2/xiao3/de5/shi4 jian4 , yong4/bu4/zhao2/dan1 xin1 .",
+      "de": "Das ist nur ein kleiner Vorfall, kein Grund zur Sorge.",
+      "lit": "Das ist ein sehr kleiner Vorfall, man braucht sich keine Sorgen zu machen."
+    },
+    {
+      "id": "h5-l59-s10",
+      "zh": "那个车主觉得交警的结果不公平。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "觉得|jue2 de5",
+        "交警|jiao1 jing3",
+        "的|de5",
+        "结果|jie2 guo3",
+        "不|bu4",
+        "公平|gong1 ping2"
+      ],
+      "spoken": "na4 ge5/che1 zhu3/jue2 de5/jiao1 jing3/de5/jie2 guo3/bu4/gong1 ping2 .",
+      "de": "Der Halter fand das Ergebnis der Verkehrspolizei ungerecht.",
+      "lit": "Jener Besitzer fand das Ergebnis der Verkehrspolizei nicht gerecht."
+    },
+    {
+      "id": "h5-l59-s11",
+      "zh": "律师说，法律对每个人都是公平的。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "法律|fa3 lv4",
+        "对|dui4",
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "是|shi4",
+        "公平|gong1 ping2",
+        "的|de5"
+      ],
+      "spoken": "lv4 shi1/shuo1 , fa3 lv4/dui4/mei3/ge5/ren2/dou1/shi4/gong1 ping2/de5 .",
+      "de": "Der Anwalt sagt, das Gesetz ist für alle gleich gerecht.",
+      "lit": "Der Anwalt sagt, das Gesetz ist für jeden Menschen gerecht."
+    },
+    {
+      "id": "h5-l59-s12",
+      "zh": "爸爸的原则是：自己的错自己承担。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "原则|yuan2 ze2",
+        "是|shi4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "错|cuo4",
+        "自己|zi4 ji3",
+        "承担|cheng2 dan1"
+      ],
+      "spoken": "ba4 ba5/de5/yuan2 ze2/shi4 : zi4 ji3/de5/cuo4/zi4 ji3/cheng2 dan1 .",
+      "de": "Vaters Grundsatz lautet: Für seine Fehler steht man selbst ein.",
+      "lit": "Vaters Prinzip ist: Den eigenen Fehler trägt man selbst."
+    },
+    {
+      "id": "h5-l59-s13",
+      "zh": "对谁都一样，这就是公平。",
+      "words": [
+        "对|dui4",
+        "谁|shei2",
+        "都|dou1",
+        "一样|yi2 yang4",
+        "这|zhe4",
+        "就是|jiu4 shi4",
+        "公平|gong1 ping2"
+      ],
+      "spoken": "dui4/shei2/dou1/yi2 yang4 , zhe4/jiu4 shi4/gong1 ping2 .",
+      "de": "Für alle gleich, das ist gerecht.",
+      "lit": "Für jeden gleich, das ist eben Gerechtigkeit."
+    },
+    {
+      "id": "h5-l59-s14",
+      "zh": "遵守规则是开车最基本的原则。",
+      "words": [
+        "遵守|zun1 shou3",
+        "规则|gui1 ze2",
+        "是|shi4",
+        "开车|kai1 che1",
+        "最|zui4",
+        "基本|ji1 ben3",
+        "的|de5",
+        "原则|yuan2 ze2"
+      ],
+      "spoken": "zun1 shou3/gui1 ze2/shi4/kai1 che1/zui4/ji1 ben3/de5/yuan2 ze2 .",
+      "de": "Sich an die Regeln zu halten ist der wichtigste Grundsatz beim Fahren.",
+      "lit": "Die Regeln zu befolgen ist das grundlegendste Prinzip des Autofahrens."
+    },
+    {
+      "id": "h5-l59-s15",
+      "zh": "原则上，保险公司要赔全部费用。",
+      "words": [
+        "原则|yuan2 ze2",
+        "上|shang4",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "要|yao4",
+        "赔|pei2",
+        "全部|quan2 bu4",
+        "费用|fei4 yong5"
+      ],
+      "spoken": "yuan2 ze2/shang4 , bao2 xian3/gong1 si1/yao4/pei2/quan2 bu4/fei4 yong5 .",
+      "de": "Grundsätzlich muss die Versicherung alle Kosten übernehmen.",
+      "lit": "Im Prinzip muss die Versicherungsfirma alle Kosten entschädigen."
+    },
+    {
+      "id": "h5-l59-s16",
+      "zh": "这样分不太公平，你多拿了一个。",
+      "words": [
+        "这样|zhe4 yang4",
+        "分|fen1",
+        "不|bu4",
+        "太|tai4",
+        "公平|gong1 ping2",
+        "你|ni3",
+        "多|duo1",
+        "拿|na2",
+        "了|le5",
+        "一|yi1",
+        "个|ge4"
+      ],
+      "spoken": "zhe4 yang4/fen1/bu2/tai4/gong1 ping2 , ni3/duo1/na2/le5/yi2/ge5 .",
+      "de": "So zu teilen ist nicht ganz gerecht, du hast einen mehr genommen.",
+      "lit": "So zu teilen ist nicht sehr gerecht, du hast einen mehr genommen."
+    },
+    {
+      "id": "h5-l59-s17",
+      "zh": "比赛一定要公平。",
+      "words": [
+        "比赛|bi3 sai4",
+        "一定|yi2 ding4",
+        "要|yao4",
+        "公平|gong1 ping2"
+      ],
+      "spoken": "bi3 sai4/yi2 ding4/yao4/gong1 ping2 .",
+      "de": "Ein Wettkampf muss fair sein.",
+      "lit": "Ein Wettkampf muss unbedingt gerecht sein."
+    },
+    {
+      "id": "h5-l59-s18",
+      "zh": "这是原则问题，不能随便改。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "原则|yuan2 ze2",
+        "问题|wen4 ti2",
+        "不|bu4",
+        "能|neng2",
+        "随便|sui2 bian4",
+        "改|gai3"
+      ],
+      "spoken": "zhe4/shi4/yuan2 ze2/wen4 ti2 , bu4/neng2/sui2 bian4/gai3 .",
+      "de": "Das ist eine Grundsatzfrage, daran kann man nicht einfach etwas ändern.",
+      "lit": "Das ist eine Prinzipfrage, man kann sie nicht beliebig ändern."
+    },
+    {
+      "id": "h5-l59-s19",
+      "zh": "视频是客观的，人说的常常很主观。",
+      "words": [
+        "视频|shi4 pin2",
+        "是|shi4",
+        "客观|ke4 guan1",
+        "的|de5",
+        "人|ren2",
+        "说|shuo1",
+        "的|de5",
+        "常常|chang2 chang2",
+        "很|hen3",
+        "主观|zhu3 guan1"
+      ],
+      "spoken": "shi4 pin2/shi4/ke4 guan1/de5 , ren2/shuo1/de5/chang2 chang2/hen2/zhu3 guan1 .",
+      "de": "Ein Video ist sachlich, was Menschen erzählen, ist oft persönlich gefärbt.",
+      "lit": "Das Video ist objektiv, was Menschen sagen, ist oft sehr subjektiv."
+    },
+    {
+      "id": "h5-l59-s20",
+      "zh": "律师说，我们要客观地看这件事。",
+      "words": [
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "我们|wo3 men5",
+        "要|yao4",
+        "客观|ke4 guan1",
+        "地|de5",
+        "看|kan4",
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4"
+      ],
+      "spoken": "lv4 shi1/shuo1 , wo3 men5/yao4/ke4 guan1/de5/kan4/zhe4/jian4/shi4 .",
+      "de": "Der Anwalt sagt, wir müssen die Sache sachlich betrachten.",
+      "lit": "Der Anwalt sagt, wir müssen diese Sache objektiv betrachten."
+    },
+    {
+      "id": "h5-l59-s21",
+      "zh": "那个车主的说法太主观了。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "的|de5",
+        "说法|shuo1 fa3",
+        "太|tai4",
+        "主观|zhu3 guan1",
+        "了|le5"
+      ],
+      "spoken": "na4 ge5/che1 zhu3/de5/shuo1 fa3/tai4/zhu3 guan1/le5 .",
+      "de": "Die Darstellung des Halters ist zu einseitig.",
+      "lit": "Die Darstellung jenes Besitzers ist zu subjektiv."
+    },
+    {
+      "id": "h5-l59-s22",
+      "zh": "你说他不好，这只是你的主观想法。",
+      "words": [
+        "你|ni3",
+        "说|shuo1",
+        "他|ta1",
+        "不|bu4",
+        "好|hao3",
+        "这|zhe4",
+        "只|zhi3",
+        "是|shi4",
+        "你|ni3",
+        "的|de5",
+        "主观|zhu3 guan1",
+        "想法|xiang3 fa3"
+      ],
+      "spoken": "ni3/shuo1/ta1/bu4/hao3 , zhe4/zhi3/shi4/ni3/de5/zhu3 guan1/xiang2 fa3 .",
+      "de": "Du sagst, er sei schlecht, das ist nur deine persönliche Meinung.",
+      "lit": "Du sagst, er ist nicht gut, das ist nur dein subjektiver Gedanke."
+    },
+    {
+      "id": "h5-l59-s23",
+      "zh": "交警的记录很客观，一点儿也不乱。",
+      "words": [
+        "交警|jiao1 jing3",
+        "的|de5",
+        "记录|ji4 lu4",
+        "很|hen3",
+        "客观|ke4 guan1",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "乱|luan4"
+      ],
+      "spoken": "jiao1 jing3/de5/ji4 lu4/hen3/ke4 guan1 , yi4 dian2 r5/ye3/bu2/luan4 .",
+      "de": "Das Protokoll der Verkehrspolizei ist sachlich und ganz ordentlich.",
+      "lit": "Das Protokoll der Verkehrspolizei ist sehr objektiv, kein bisschen durcheinander."
+    },
+    {
+      "id": "h5-l59-s24",
+      "zh": "我们要客观地看自己的错误。",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "客观|ke4 guan1",
+        "地|de5",
+        "看|kan4",
+        "自己|zi4 ji3",
+        "的|de5",
+        "错误|cuo4 wu4"
+      ],
+      "spoken": "wo3 men5/yao4/ke4 guan1/de5/kan4/zi4 ji3/de5/cuo4 wu4 .",
+      "de": "Wir sollten unsere eigenen Fehler nüchtern betrachten.",
+      "lit": "Wir müssen die eigenen Fehler objektiv betrachten."
+    },
+    {
+      "id": "h5-l59-s25",
+      "zh": "这本书写得很客观。",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "写|xie3",
+        "得|de5",
+        "很|hen3",
+        "客观|ke4 guan1"
+      ],
+      "spoken": "zhe4/ben3/shu1/xie3/de5/hen3/ke4 guan1 .",
+      "de": "Dieses Buch ist sehr sachlich geschrieben.",
+      "lit": "Dieses Buch ist sehr objektiv geschrieben."
+    },
+    {
+      "id": "h5-l59-s26",
+      "zh": "每个人的看法都有一点儿主观。",
+      "words": [
+        "每|mei3",
+        "个|ge4",
+        "人|ren2",
+        "的|de5",
+        "看法|kan4 fa3",
+        "都|dou1",
+        "有|you3",
+        "一点儿|yi4 dian3 r5",
+        "主观|zhu3 guan1"
+      ],
+      "spoken": "mei3/ge5/ren2/de5/kan4 fa3/dou1/you3/yi4 dian2 r5/zhu3 guan1 .",
+      "de": "Jede Meinung ist ein bisschen subjektiv.",
+      "lit": "Die Ansicht jedes Menschen ist ein bisschen subjektiv."
+    },
+    {
+      "id": "h5-l59-v05",
+      "zh": "照片是客观的，可是拍照的人可以选。",
+      "words": [
+        "照片|zhao4 pian4",
+        "是|shi4",
+        "客观|ke4 guan1",
+        "的|de5",
+        "可是|ke3 shi4",
+        "拍照|pai1 zhao4",
+        "的|de5",
+        "人|ren2",
+        "可以|ke3 yi3",
+        "选|xuan3"
+      ],
+      "spoken": "zhao4 pian4/shi4/ke4 guan1/de5 , ke3 shi4/pai1 zhao4/de5/ren2/ke2 yi2/xuan3 .",
+      "de": "Ein Foto ist sachlich, aber wer fotografiert, kann auswählen.",
+      "lit": "Das Foto ist objektiv, aber der Mensch, der fotografiert, kann auswählen.",
+      "of": "h5-l59-s19"
+    },
+    {
+      "id": "h5-l59-v06",
+      "zh": "这只是我的主观看法，你别太相信。",
+      "words": [
+        "这|zhe4",
+        "只|zhi3",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "主观|zhu3 guan1",
+        "看法|kan4 fa3",
+        "你|ni3",
+        "别|bie2",
+        "太|tai4",
+        "相信|xiang1 xin4"
+      ],
+      "spoken": "zhe4/zhi3/shi4/wo3/de5/zhu3 guan1/kan4 fa3 , ni3/bie2/tai4/xiang1 xin4 .",
+      "de": "Das ist nur meine persönliche Meinung, glaub ihr nicht zu sehr.",
+      "lit": "Das ist nur meine subjektive Ansicht, glaub ihr nicht zu sehr.",
+      "of": "h5-l59-s22"
+    },
+    {
+      "id": "h5-l59-s27",
+      "zh": "这个视频对爸爸很有利。",
+      "words": [
+        "这个|zhe4 ge5",
+        "视频|shi4 pin2",
+        "对|dui4",
+        "爸爸|ba4 ba5",
+        "很|hen3",
+        "有利|you3 li4"
+      ],
+      "spoken": "zhe4 ge5/shi4 pin2/dui4/ba4 ba5/hen2/you3 li4 .",
+      "de": "Das Video spricht für Vater.",
+      "lit": "Dieses Video ist für Vater sehr vorteilhaft."
+    },
+    {
+      "id": "h5-l59-s28",
+      "zh": "那位行人说的，对那个车主很不利。",
+      "words": [
+        "那|na4",
+        "位|wei4",
+        "行人|xing2 ren2",
+        "说|shuo1",
+        "的|de5",
+        "对|dui4",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "很|hen3",
+        "不利|bu2 li4"
+      ],
+      "spoken": "na4/wei4/xing2 ren2/shuo1/de5 , dui4/na4 ge5/che1 zhu2/hen3/bu2 li4 .",
+      "de": "Was die Fußgängerin sagt, spricht gegen den Halter.",
+      "lit": "Was jene Fußgängerin sagt, ist für jenen Besitzer sehr nachteilig."
+    },
+    {
+      "id": "h5-l59-s29",
+      "zh": "证据越多，对我们越有利。",
+      "words": [
+        "证据|zheng4 ju4",
+        "越|yue4",
+        "多|duo1",
+        "对|dui4",
+        "我们|wo3 men5",
+        "越|yue4",
+        "有利|you3 li4"
+      ],
+      "spoken": "zheng4 ju4/yue4/duo1 , dui4/wo3 men5/yue4/you3 li4 .",
+      "de": "Je mehr Beweise, desto besser für uns.",
+      "lit": "Je mehr Beweise, desto vorteilhafter für uns."
+    },
+    {
+      "id": "h5-l59-s30",
+      "zh": "天气不好，对开车不利。",
+      "words": [
+        "天气|tian1 qi4",
+        "不|bu4",
+        "好|hao3",
+        "对|dui4",
+        "开车|kai1 che1",
+        "不利|bu2 li4"
+      ],
+      "spoken": "tian1 qi4/bu4/hao3 , dui4/kai1 che1/bu2 li4 .",
+      "de": "Schlechtes Wetter ist ungünstig fürs Autofahren.",
+      "lit": "Das Wetter ist nicht gut, für das Autofahren ist es nachteilig."
+    },
+    {
+      "id": "h5-l59-s31",
+      "zh": "对大家都有利的办法，才是最好的办法。",
+      "words": [
+        "对|dui4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "有利|you3 li4",
+        "的|de5",
+        "办法|ban4 fa3",
+        "才|cai2",
+        "是|shi4",
+        "最好|zui4 hao3",
+        "的|de5",
+        "办法|ban4 fa3"
+      ],
+      "spoken": "dui4/da4 jia1/dou1/you3 li4/de5/ban4 fa3 , cai2/shi4/zui4 hao3/de5/ban4 fa3 .",
+      "de": "Eine Lösung, die allen nützt, ist die beste.",
+      "lit": "Nur eine Lösung, die für alle vorteilhaft ist, ist die beste Lösung."
+    },
+    {
+      "id": "h5-l59-s32",
+      "zh": "早一点儿下床走走，对恢复有利。",
+      "words": [
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "下|xia4",
+        "床|chuang2",
+        "走|zou3",
+        "走|zou3",
+        "对|dui4",
+        "恢复|hui1 fu4",
+        "有利|you3 li4"
+      ],
+      "spoken": "zao3/yi4 dian3 r5/xia4/chuang2/zou2/zou3 , dui4/hui1 fu4/you3 li4 .",
+      "de": "Früh aufzustehen und ein wenig zu gehen hilft bei der Genesung.",
+      "lit": "Etwas früher aus dem Bett zu steigen und ein bisschen zu gehen ist für die Erholung vorteilhaft."
+    },
+    {
+      "id": "h5-l59-s33",
+      "zh": "这件事对你不利，你要小心。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "对|dui4",
+        "你|ni3",
+        "不利|bu2 li4",
+        "你|ni3",
+        "要|yao4",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "zhe4/jian4/shi4/dui4/ni3/bu2 li4 , ni3/yao4/xiao3 xin1 .",
+      "de": "Das spricht gegen dich, sei vorsichtig.",
+      "lit": "Diese Sache ist für dich nachteilig, du musst aufpassen."
+    },
+    {
+      "id": "h5-l59-s34",
+      "zh": "多运动对身体有利。",
+      "words": [
+        "多|duo1",
+        "运动|yun4 dong4",
+        "对|dui4",
+        "身体|shen1 ti3",
+        "有利|you3 li4"
+      ],
+      "spoken": "duo1/yun4 dong4/dui4/shen1 ti2/you3 li4 .",
+      "de": "Viel Bewegung ist gut für den Körper.",
+      "lit": "Viel Sport ist für den Körper vorteilhaft."
+    },
+    {
+      "id": "h5-l59-v07",
+      "zh": "这些照片对我们很有利。",
+      "words": [
+        "这些|zhe4 xie1",
+        "照片|zhao4 pian4",
+        "对|dui4",
+        "我们|wo3 men5",
+        "很|hen3",
+        "有利|you3 li4"
+      ],
+      "spoken": "zhe4 xie1/zhao4 pian4/dui4/wo3 men5/hen2/you3 li4 .",
+      "de": "Diese Fotos sprechen für uns.",
+      "lit": "Diese Fotos sind für uns sehr vorteilhaft.",
+      "of": "h5-l59-s27"
+    },
+    {
+      "id": "h5-l59-v08",
+      "zh": "下大雪对行驶非常不利。",
+      "words": [
+        "下|xia4",
+        "大|da4",
+        "雪|xue3",
+        "对|dui4",
+        "行驶|xing2 shi3",
+        "非常|fei1 chang2",
+        "不利|bu2 li4"
+      ],
+      "spoken": "xia4/da4/xue3/dui4/xing2 shi3/fei1 chang2/bu2 li4 .",
+      "de": "Starker Schnee ist sehr ungünstig fürs Fahren.",
+      "lit": "Starker Schneefall ist für das Fahren sehr nachteilig.",
+      "of": "h5-l59-s30"
+    },
+    {
+      "id": "h5-l59-s35",
+      "zh": "依据法律，那个车主要承担全部责任。",
+      "words": [
+        "依据|yi1 ju4",
+        "法律|fa3 lv4",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "要|yao4",
+        "承担|cheng2 dan1",
+        "全部|quan2 bu4",
+        "责任|ze2 ren4"
+      ],
+      "spoken": "yi1 ju4/fa3 lv4 , na4 ge5/che1 zhu3/yao4/cheng2 dan1/quan2 bu4/ze2 ren4 .",
+      "de": "Nach dem Gesetz muss der Halter die ganze Verantwortung tragen.",
+      "lit": "Gemäß dem Gesetz muss jener Besitzer die ganze Verantwortung tragen."
+    },
+    {
+      "id": "h5-l59-s36",
+      "zh": "交警是依据视频做的决定。",
+      "words": [
+        "交警|jiao1 jing3",
+        "是|shi4",
+        "依据|yi1 ju4",
+        "视频|shi4 pin2",
+        "做|zuo4",
+        "的|de5",
+        "决定|jue2 ding4"
+      ],
+      "spoken": "jiao1 jing3/shi4/yi1 ju4/shi4 pin2/zuo4/de5/jue2 ding4 .",
+      "de": "Die Verkehrspolizei hat ihre Entscheidung auf das Video gestützt.",
+      "lit": "Die Verkehrspolizei hat die Entscheidung gestützt auf das Video getroffen."
+    },
+    {
+      "id": "h5-l59-s37",
+      "zh": "你说他超速了，有什么依据？",
+      "words": [
+        "你|ni3",
+        "说|shuo1",
+        "他|ta1",
+        "超速|chao1 su4",
+        "了|le5",
+        "有|you3",
+        "什么|shen2 me5",
+        "依据|yi1 ju4"
+      ],
+      "spoken": "ni3/shuo1/ta1/chao1 su4/le5 , you3/shen2 me5/yi1 ju4 ?",
+      "de": "Du sagst, er war zu schnell. Worauf stützt du das?",
+      "lit": "Du sagst, er hat die Geschwindigkeit überschritten, was für eine Grundlage gibt es?"
+    },
+    {
+      "id": "h5-l59-s38",
+      "zh": "保险公司依据交警的记录，赔了全部费用。",
+      "words": [
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "依据|yi1 ju4",
+        "交警|jiao1 jing3",
+        "的|de5",
+        "记录|ji4 lu4",
+        "赔|pei2",
+        "了|le5",
+        "全部|quan2 bu4",
+        "费用|fei4 yong5"
+      ],
+      "spoken": "bao2 xian3/gong1 si1/yi1 ju4/jiao1 jing3/de5/ji4 lu4 , pei2/le5/quan2 bu4/fei4 yong5 .",
+      "de": "Gestützt auf das Protokoll der Verkehrspolizei hat die Versicherung alle Kosten erstattet.",
+      "lit": "Die Versicherungsfirma hat gemäß dem Protokoll der Verkehrspolizei alle Kosten entschädigt."
+    },
+    {
+      "id": "h5-l59-s39",
+      "zh": "没有依据的话，不要随便说。",
+      "words": [
+        "没有|mei2 you3",
+        "依据|yi1 ju4",
+        "的话|de5 hua4",
+        "不要|bu2 yao4",
+        "随便|sui2 bian4",
+        "说|shuo1"
+      ],
+      "spoken": "mei2 you3/yi1 ju4/de5 hua4 , bu2 yao4/sui2 bian4/shuo1 .",
+      "de": "Ohne Belege sollte man so etwas nicht einfach sagen.",
+      "lit": "Wenn es keine Grundlage gibt, sag es nicht einfach so."
+    },
+    {
+      "id": "h5-l59-s40",
+      "zh": "这就是我们的依据。",
+      "words": [
+        "这|zhe4",
+        "就是|jiu4 shi4",
+        "我们|wo3 men5",
+        "的|de5",
+        "依据|yi1 ju4"
+      ],
+      "spoken": "zhe4/jiu4 shi4/wo3 men5/de5/yi1 ju4 .",
+      "de": "Darauf stützen wir uns.",
+      "lit": "Das ist eben unsere Grundlage."
+    },
+    {
+      "id": "h5-l59-v09",
+      "zh": "依据合同，他要赔钱。",
+      "words": [
+        "依据|yi1 ju4",
+        "合同|he2 tong2",
+        "他|ta1",
+        "要|yao4",
+        "赔|pei2",
+        "钱|qian2"
+      ],
+      "spoken": "yi1 ju4/he2 tong2 , ta1/yao4/pei2/qian2 .",
+      "de": "Laut Vertrag muss er Schadenersatz zahlen.",
+      "lit": "Gemäß dem Vertrag muss er Geld entschädigen.",
+      "of": "h5-l59-s35"
+    },
+    {
+      "id": "h5-l59-v10",
+      "zh": "你这么说，有依据吗？",
+      "words": [
+        "你|ni3",
+        "这么|zhe4 me5",
+        "说|shuo1",
+        "有|you3",
+        "依据|yi1 ju4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/zhe4 me5/shuo1 , you3/yi1 ju4/ma5 ?",
+      "de": "Kannst du das belegen?",
+      "lit": "Du sagst das so, gibt es eine Grundlage?",
+      "of": "h5-l59-s37"
+    },
+    {
+      "id": "h5-l59-v01",
+      "zh": "对方说要去法院，爸爸一点儿也不怕。",
+      "words": [
+        "对方|dui4 fang1",
+        "说|shuo1",
+        "要|yao4",
+        "去|qu4",
+        "法院|fa3 yuan4",
+        "爸爸|ba4 ba5",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "怕|pa4"
+      ],
+      "spoken": "dui4 fang1/shuo1/yao4/qu4/fa3 yuan4 , ba4 ba5/yi4 dian2 r5/ye3/bu2/pa4 .",
+      "de": "Die andere Seite will vor Gericht, aber Vater hat keine Angst.",
+      "lit": "Die Gegenseite sagt, sie wolle zum Gericht gehen, Vater fürchtet sich kein bisschen.",
+      "of": "h5-l59-s01"
+    },
+    {
+      "id": "h5-l59-v03",
+      "zh": "他觉得这样太不公平了。",
+      "words": [
+        "他|ta1",
+        "觉得|jue2 de5",
+        "这样|zhe4 yang4",
+        "太|tai4",
+        "不|bu4",
+        "公平|gong1 ping2",
+        "了|le5"
+      ],
+      "spoken": "ta1/jue2 de5/zhe4 yang4/tai4/bu4/gong1 ping2/le5 .",
+      "de": "Er findet das sehr ungerecht.",
+      "lit": "Er findet, so ist es zu ungerecht.",
+      "of": "h5-l59-s10"
+    },
+    {
+      "id": "h5-l59-s41",
+      "zh": "根据交警的结果，保险公司赔了全部费用。",
+      "words": [
+        "根据|gen1 ju4",
+        "交警|jiao1 jing3",
+        "的|de5",
+        "结果|jie2 guo3",
+        "保险|bao3 xian3",
+        "公司|gong1 si1",
+        "赔|pei2",
+        "了|le5",
+        "全部|quan2 bu4",
+        "费用|fei4 yong5"
+      ],
+      "spoken": "gen1 ju4/jiao1 jing3/de5/jie2 guo3 , bao2 xian3/gong1 si1/pei2/le5/quan2 bu4/fei4 yong5 .",
+      "de": "Nach dem Ergebnis der Verkehrspolizei hat die Versicherung alle Kosten erstattet.",
+      "lit": "Nach dem Ergebnis der Verkehrspolizei hat die Versicherungsfirma alle Kosten entschädigt."
+    },
+    {
+      "id": "h5-l59-s42",
+      "zh": "据律师说，这种事情一般不用去法院。",
+      "words": [
+        "据|ju4",
+        "律师|lv4 shi1",
+        "说|shuo1",
+        "这|zhe4",
+        "种|zhong3",
+        "事情|shi4 qing5",
+        "一般|yi4 ban1",
+        "不用|bu2 yong4",
+        "去|qu4",
+        "法院|fa3 yuan4"
+      ],
+      "spoken": "ju4/lv4 shi1/shuo1 , zhe4/zhong3/shi4 qing5/yi4 ban1/bu2 yong4/qu4/fa3 yuan4 .",
+      "de": "Laut Anwalt muss man wegen so etwas normalerweise nicht vor Gericht.",
+      "lit": "Nach dem, was der Anwalt sagt, braucht man bei solchen Sachen im Allgemeinen nicht zum Gericht zu gehen."
+    },
+    {
+      "id": "h5-l59-s43",
+      "zh": "凭这个视频，谁都能看出来是谁的错。",
+      "words": [
+        "凭|ping2",
+        "这个|zhe4 ge5",
+        "视频|shi4 pin2",
+        "谁|shei2",
+        "都|dou1",
+        "能|neng2",
+        "看|kan4",
+        "出来|chu1 lai2",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5",
+        "错|cuo4"
+      ],
+      "spoken": "ping2/zhe4 ge5/shi4 pin2 , shei2/dou1/neng2/kan4/chu1 lai5/shi4/shei2/de5/cuo4 .",
+      "de": "Anhand dieses Videos sieht jeder, wer schuld ist.",
+      "lit": "Gestützt auf dieses Video kann jeder erkennen, wessen Fehler es ist."
+    },
+    {
+      "id": "h5-l59-s44",
+      "zh": "依据交通法，红灯的时候车辆不能通行。",
+      "words": [
+        "依据|yi1 ju4",
+        "交通|jiao1 tong1",
+        "法|fa3",
+        "红|hong2",
+        "灯|deng1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "车辆|che1 liang4",
+        "不|bu4",
+        "能|neng2",
+        "通行|tong1 xing2"
+      ],
+      "spoken": "yi1 ju4/jiao1 tong1/fa3 , hong2/deng1/de5/shi2 hou5/che1 liang4/bu4/neng2/tong1 xing2 .",
+      "de": "Nach dem Straßenverkehrsgesetz dürfen Fahrzeuge bei Rot nicht fahren.",
+      "lit": "Gemäß dem Verkehrsgesetz dürfen Fahrzeuge beim roten Licht nicht durchfahren."
+    },
+    {
+      "id": "h5-l59-s45",
+      "zh": "一听说不用去法院，爸爸高兴得不得了。",
+      "words": [
+        "一|yi1",
+        "听说|ting1 shuo1",
+        "不用|bu2 yong4",
+        "去|qu4",
+        "法院|fa3 yuan4",
+        "爸爸|ba4 ba5",
+        "高兴|gao1 xing4",
+        "得|de5",
+        "不得了|bu4 de2 liao3"
+      ],
+      "spoken": "yi4/ting1 shuo1/bu2 yong4/qu4/fa3 yuan4 , ba4 ba5/gao1 xing4/de5/bu4 de2 liao3 .",
+      "de": "Als Vater hört, dass er nicht vor Gericht muss, freut er sich riesig.",
+      "lit": "Kaum hat er gehört, dass er nicht zum Gericht muss, ist Vater so froh, dass es nicht zu sagen ist."
+    },
+    {
+      "id": "h5-l59-s46",
+      "zh": "自从出了这件事，那个车主开车慢多了。",
+      "words": [
+        "自从|zi4 cong2",
+        "出|chu1",
+        "了|le5",
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "开车|kai1 che1",
+        "慢|man4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "zi4 cong2/chu1/le5/zhe4/jian4/shi4 , na4 ge5/che1 zhu3/kai1 che1/man4/duo1/le5 .",
+      "de": "Seit dieser Sache fährt der Halter viel langsamer.",
+      "lit": "Seit diese Sache passiert ist, fährt jener Besitzer viel langsamer."
+    },
+    {
+      "id": "h5-l59-s47",
+      "zh": "毕竟他也承认了，爸爸就不想再说什么了。",
+      "words": [
+        "毕竟|bi4 jing4",
+        "他|ta1",
+        "也|ye3",
+        "承认|cheng2 ren4",
+        "了|le5",
+        "爸爸|ba4 ba5",
+        "就|jiu4",
+        "不|bu4",
+        "想|xiang3",
+        "再说|zai4 shuo1",
+        "什么|shen2 me5",
+        "了|le5"
+      ],
+      "spoken": "bi4 jing4/ta1/ye3/cheng2 ren4/le5 , ba4 ba5/jiu4/bu4/xiang3/zai4 shuo1/shen2 me5/le5 .",
+      "de": "Schließlich hat er es zugegeben, und Vater will nichts mehr dazu sagen.",
+      "lit": "Schließlich hat er es auch zugegeben, Vater will nichts mehr sagen."
+    },
+    {
+      "id": "h5-l59-s48",
+      "zh": "那个车主仿佛变了一个人。",
+      "words": [
+        "那个|na4 ge5",
+        "车主|che1 zhu3",
+        "仿佛|fang3 fu2",
+        "变|bian4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2"
+      ],
+      "spoken": "na4 ge5/che1 zhu2/fang3 fu2/bian4/le5/yi2/ge5/ren2 .",
+      "de": "Der Halter wirkt wie ausgewechselt.",
+      "lit": "Jener Besitzer ist, als wäre er ein anderer Mensch geworden."
     }
   ]
 }

@@ -14957,6 +14957,1403 @@
           "after": "h5-l54"
         }
       ]
+    },
+    {
+      "id": "h5-u12",
+      "title": "Wer ist schuld?",
+      "goal": "Du lernst, einen Unfall zu schildern, mit Polizei und Versicherung zu sprechen, Rechte und Pflichten zu erklären und zu sagen, worauf sich ein Urteil stützt.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h5-l55",
+          "title": "Was ist passiert?",
+          "goal": "Du kannst einen Verkehrsunfall schildern: wer wie gefahren ist, wer im Weg stand und was am Unfallort geschah.",
+          "scene": "Haorans Vater erzählt im Krankenzimmer, was an der Kreuzung passiert ist.",
+          "kind": "neu",
+          "words": [
+            "事故|shi4 gu4",
+            "现场|xian4 chang3",
+            "车辆|che1 liang4",
+            "车主|che1 zhu3",
+            "行人|xing2 ren2",
+            "通行|tong1 xing2",
+            "挡|dang3",
+            "行驶|xing2 shi3",
+            "驾驶|jia4 shi3",
+            "超速|chao1 su4"
+          ],
+          "grammar": [
+            "h5-g330"
+          ],
+          "sentences": [
+            "h5-l55-s01",
+            "h5-l55-s02",
+            "h5-l55-s03",
+            "h5-l55-s04",
+            "h5-l55-s05",
+            "h5-l55-s06",
+            "h5-l55-s07",
+            "h5-l55-s10",
+            "h5-l55-s11",
+            "h5-l55-s12",
+            "h5-l55-s13",
+            "h5-l55-s14",
+            "h5-l55-s15",
+            "h5-l55-s18",
+            "h5-l55-s19",
+            "h5-l55-s20",
+            "h5-l55-s21",
+            "h5-l55-s22",
+            "h5-l55-s23",
+            "h5-l55-s24",
+            "h5-l55-s25",
+            "h5-l55-s26",
+            "h5-l55-s29",
+            "h5-l55-s30",
+            "h5-l55-s31",
+            "h5-l55-s32",
+            "h5-l55-s33",
+            "h5-l55-s34",
+            "h5-l55-s35",
+            "h5-l55-s36",
+            "h5-l55-s39",
+            "h5-l55-s40",
+            "h5-l55-s41",
+            "h5-l55-s42",
+            "h5-l55-s43",
+            "h5-l55-s45",
+            "h5-l55-s46",
+            "h5-l55-s47",
+            "h5-l55-s48"
+          ],
+          "practice": [
+            "h5-l55-s08",
+            "h5-l55-s09",
+            "h5-l55-s16",
+            "h5-l55-s17",
+            "h5-l55-s37",
+            "h5-l55-s44",
+            "h5-l55-s38",
+            "h5-l55-s27",
+            "h5-l55-s28"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l55-v03",
+            "h5-l55-v04",
+            "h5-l55-v11",
+            "h5-l55-v12",
+            "h5-l55-v01",
+            "h5-l55-v02",
+            "h5-l55-v05",
+            "h5-l55-v06",
+            "h5-l55-v13",
+            "h5-l55-v14",
+            "h5-l55-v15",
+            "h5-l55-v07",
+            "h5-l55-v08",
+            "h5-l55-v09",
+            "h5-l55-v10"
+          ],
+          "write": [
+            "挡|dang3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l55-s30",
+              "gap": 10,
+              "wrong": [
+                "通行|tong1 xing2",
+                "车主|che1 zhu3"
+              ]
+            },
+            {
+              "s": "h5-l55-s23",
+              "gap": 6,
+              "wrong": [
+                "撞|zhuang4",
+                "救|jiu4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "事故|shi4 gu4",
+                "现场|xian4 chang3"
+              ],
+              "grammar": [
+                "h5-g330"
+              ],
+              "sentences": [
+                "h5-l55-s01",
+                "h5-l55-s02",
+                "h5-l55-s03",
+                "h5-l55-s04",
+                "h5-l55-s05",
+                "h5-l55-s06",
+                "h5-l55-s07"
+              ],
+              "practice": [
+                "h5-l55-s08",
+                "h5-l55-s09"
+              ]
+            },
+            {
+              "words": [
+                "车辆|che1 liang4",
+                "车主|che1 zhu3"
+              ],
+              "sentences": [
+                "h5-l55-s10",
+                "h5-l55-s11",
+                "h5-l55-s12",
+                "h5-l55-s13",
+                "h5-l55-s14",
+                "h5-l55-s15"
+              ],
+              "practice": [
+                "h5-l55-s16",
+                "h5-l55-s17"
+              ],
+              "variants": [
+                "h5-l55-v03",
+                "h5-l55-v04"
+              ]
+            },
+            {
+              "words": [
+                "行人|xing2 ren2",
+                "通行|tong1 xing2",
+                "挡|dang3"
+              ],
+              "sentences": [
+                "h5-l55-s18",
+                "h5-l55-s19",
+                "h5-l55-s20",
+                "h5-l55-s21",
+                "h5-l55-s22",
+                "h5-l55-s23",
+                "h5-l55-s24",
+                "h5-l55-s25",
+                "h5-l55-s26"
+              ]
+            },
+            {
+              "words": [
+                "行驶|xing2 shi3",
+                "驾驶|jia4 shi3",
+                "超速|chao1 su4"
+              ],
+              "sentences": [
+                "h5-l55-s29",
+                "h5-l55-s30",
+                "h5-l55-s31",
+                "h5-l55-s32",
+                "h5-l55-s33",
+                "h5-l55-s34",
+                "h5-l55-s35",
+                "h5-l55-s36"
+              ],
+              "practice": [
+                "h5-l55-s37"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l55-s39",
+                "h5-l55-s40",
+                "h5-l55-s41",
+                "h5-l55-s42",
+                "h5-l55-s43"
+              ],
+              "practice": [
+                "h5-l55-s44",
+                "h5-l55-s38"
+              ],
+              "variants": [
+                "h5-l55-v11",
+                "h5-l55-v12",
+                "h5-l55-v01",
+                "h5-l55-v02",
+                "h5-l55-v05",
+                "h5-l55-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l55-s45",
+                "h5-l55-s46",
+                "h5-l55-s47",
+                "h5-l55-s48"
+              ],
+              "practice": [
+                "h5-l55-s27",
+                "h5-l55-s28"
+              ],
+              "variants": [
+                "h5-l55-v13",
+                "h5-l55-v14",
+                "h5-l55-v15",
+                "h5-l55-v07",
+                "h5-l55-v08",
+                "h5-l55-v09",
+                "h5-l55-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l56",
+          "title": "Bei der Verkehrspolizei",
+          "goal": "Du kannst bei der Polizei Papiere zeigen, nach Beweisen fragen, Zugeben und Bestreiten ausdrücken und mit 据 eine Quelle nennen.",
+          "scene": "Bei der Verkehrspolizei bestreitet der andere Fahrer alles. Dann zeigt die Polizei das Video.",
+          "kind": "neu",
+          "words": [
+            "派出所|pai4 chu1 suo3",
+            "驾照|jia4 zhao4",
+            "安全带|an1 quan2 dai4",
+            "证据|zheng4 ju4",
+            "据|ju4",
+            "事实|shi4 shi2",
+            "真实|zhen1 shi2",
+            "承认|cheng2 ren4",
+            "否认|fou3 ren4"
+          ],
+          "grammar": [
+            "h5-g331"
+          ],
+          "sentences": [
+            "h5-l56-s01",
+            "h5-l56-s02",
+            "h5-l56-s03",
+            "h5-l56-s04",
+            "h5-l56-s05",
+            "h5-l56-s06",
+            "h5-l56-s07",
+            "h5-l56-s08",
+            "h5-l56-s11",
+            "h5-l56-s12",
+            "h5-l56-s13",
+            "h5-l56-s14",
+            "h5-l56-s15",
+            "h5-l56-s16",
+            "h5-l56-s17",
+            "h5-l56-s20",
+            "h5-l56-s21",
+            "h5-l56-s22",
+            "h5-l56-s23",
+            "h5-l56-s24",
+            "h5-l56-s26",
+            "h5-l56-s27",
+            "h5-l56-s28",
+            "h5-l56-s29",
+            "h5-l56-s30",
+            "h5-l56-s31",
+            "h5-l56-s34",
+            "h5-l56-s35",
+            "h5-l56-s36",
+            "h5-l56-s37",
+            "h5-l56-s38",
+            "h5-l56-s39",
+            "h5-l56-s42",
+            "h5-l56-s43",
+            "h5-l56-s44",
+            "h5-l56-s45",
+            "h5-l56-s46",
+            "h5-l56-s47",
+            "h5-l56-s48"
+          ],
+          "practice": [
+            "h5-l56-s09",
+            "h5-l56-s18",
+            "h5-l56-s19",
+            "h5-l56-s25",
+            "h5-l56-s32",
+            "h5-l56-s33",
+            "h5-l56-s40",
+            "h5-l56-s41",
+            "h5-l56-s10"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l56-v05",
+            "h5-l56-v06",
+            "h5-l56-v07",
+            "h5-l56-v08",
+            "h5-l56-v09",
+            "h5-l56-v10",
+            "h5-l56-v01",
+            "h5-l56-v11",
+            "h5-l56-v12",
+            "h5-l56-v13",
+            "h5-l56-v03"
+          ],
+          "write": [
+            "派出所|pai4 chu1 suo3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l56-s14",
+              "gap": 7,
+              "wrong": [
+                "驾照|jia4 zhao4",
+                "派出所|pai4 chu1 suo3"
+              ]
+            },
+            {
+              "s": "h5-l56-s37",
+              "gap": 6,
+              "wrong": [
+                "证据|zheng4 ju4",
+                "安全带|an1 quan2 dai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "派出所|pai4 chu1 suo3",
+                "驾照|jia4 zhao4"
+              ],
+              "sentences": [
+                "h5-l56-s01",
+                "h5-l56-s02",
+                "h5-l56-s03",
+                "h5-l56-s04",
+                "h5-l56-s05",
+                "h5-l56-s06",
+                "h5-l56-s07",
+                "h5-l56-s08"
+              ],
+              "practice": [
+                "h5-l56-s09"
+              ]
+            },
+            {
+              "words": [
+                "安全带|an1 quan2 dai4",
+                "证据|zheng4 ju4"
+              ],
+              "sentences": [
+                "h5-l56-s11",
+                "h5-l56-s12",
+                "h5-l56-s13",
+                "h5-l56-s14",
+                "h5-l56-s15",
+                "h5-l56-s16",
+                "h5-l56-s17"
+              ],
+              "practice": [
+                "h5-l56-s18",
+                "h5-l56-s19"
+              ]
+            },
+            {
+              "words": [
+                "据|ju4"
+              ],
+              "grammar": [
+                "h5-g331"
+              ],
+              "sentences": [
+                "h5-l56-s20",
+                "h5-l56-s21",
+                "h5-l56-s22",
+                "h5-l56-s23",
+                "h5-l56-s24"
+              ],
+              "practice": [
+                "h5-l56-s25"
+              ],
+              "variants": [
+                "h5-l56-v05",
+                "h5-l56-v06"
+              ]
+            },
+            {
+              "words": [
+                "事实|shi4 shi2",
+                "真实|zhen1 shi2"
+              ],
+              "sentences": [
+                "h5-l56-s26",
+                "h5-l56-s27",
+                "h5-l56-s28",
+                "h5-l56-s29",
+                "h5-l56-s30",
+                "h5-l56-s31"
+              ],
+              "practice": [
+                "h5-l56-s32",
+                "h5-l56-s33"
+              ],
+              "variants": [
+                "h5-l56-v07",
+                "h5-l56-v08"
+              ]
+            },
+            {
+              "words": [
+                "承认|cheng2 ren4",
+                "否认|fou3 ren4"
+              ],
+              "sentences": [
+                "h5-l56-s34",
+                "h5-l56-s35",
+                "h5-l56-s36",
+                "h5-l56-s37",
+                "h5-l56-s38",
+                "h5-l56-s39"
+              ],
+              "practice": [
+                "h5-l56-s40",
+                "h5-l56-s41"
+              ],
+              "variants": [
+                "h5-l56-v09",
+                "h5-l56-v10",
+                "h5-l56-v01"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l56-s42",
+                "h5-l56-s43",
+                "h5-l56-s44",
+                "h5-l56-s45",
+                "h5-l56-s46",
+                "h5-l56-s47",
+                "h5-l56-s48"
+              ],
+              "practice": [
+                "h5-l56-s10"
+              ],
+              "variants": [
+                "h5-l56-v11",
+                "h5-l56-v12",
+                "h5-l56-v13",
+                "h5-l56-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv12",
+          "title": "Das Video",
+          "goal": "Du spielst Lena und begleitest Haoran zur Verkehrspolizei, wo ein Video zeigt, wer schuld ist.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l57",
+          "title": "Die Versicherung",
+          "goal": "Du kannst über Versicherung, Kosten und Strafen sprechen, Ursachen nennen und mit 凭 sagen, worauf sich etwas stützt.",
+          "scene": "Die Versicherung will zuerst nicht zahlen, weil die Angaben nicht übereinstimmen.",
+          "kind": "neu",
+          "words": [
+            "保险|bao3 xian3",
+            "车库|che1 ku4",
+            "承担|cheng2 dan1",
+            "损害|sun3 hai4",
+            "造成|zao4 cheng2",
+            "导致|dao3 zhi4",
+            "罚款|fa2 kuan3",
+            "理由|li3 you2",
+            "不符|bu4 fu2",
+            "无效|wu2 xiao4",
+            "凭|ping2"
+          ],
+          "grammar": [
+            "h5-g332"
+          ],
+          "sentences": [
+            "h5-l57-s01",
+            "h5-l57-s02",
+            "h5-l57-s03",
+            "h5-l57-s04",
+            "h5-l57-s05",
+            "h5-l57-s06",
+            "h5-l57-s07",
+            "h5-l57-s10",
+            "h5-l57-s11",
+            "h5-l57-s12",
+            "h5-l57-s13",
+            "h5-l57-s14",
+            "h5-l57-s15",
+            "h5-l57-s16",
+            "h5-l57-s19",
+            "h5-l57-s20",
+            "h5-l57-s21",
+            "h5-l57-s22",
+            "h5-l57-s23",
+            "h5-l57-s24",
+            "h5-l57-s25",
+            "h5-l57-s28",
+            "h5-l57-s29",
+            "h5-l57-s30",
+            "h5-l57-s31",
+            "h5-l57-s32",
+            "h5-l57-s33",
+            "h5-l57-s34",
+            "h5-l57-s35",
+            "h5-l57-s38",
+            "h5-l57-s39",
+            "h5-l57-s40",
+            "h5-l57-s41",
+            "h5-l57-s42",
+            "h5-l57-s44",
+            "h5-l57-s45",
+            "h5-l57-s46",
+            "h5-l57-s47",
+            "h5-l57-s48",
+            "h5-l57-s49",
+            "h5-l57-s50"
+          ],
+          "practice": [
+            "h5-l57-s08",
+            "h5-l57-s09",
+            "h5-l57-s17",
+            "h5-l57-s18",
+            "h5-l57-s26",
+            "h5-l57-s27",
+            "h5-l57-s36",
+            "h5-l57-s43",
+            "h5-l57-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l57-v11",
+            "h5-l57-v12",
+            "h5-l57-v13",
+            "h5-l57-v01",
+            "h5-l57-v03",
+            "h5-l57-v05",
+            "h5-l57-v14",
+            "h5-l57-v15",
+            "h5-l57-v06",
+            "h5-l57-v07",
+            "h5-l57-v08",
+            "h5-l57-v09"
+          ],
+          "write": [
+            "承担|cheng2 dan1"
+          ],
+          "drills": [
+            {
+              "s": "h5-l57-s28",
+              "gap": 5,
+              "wrong": [
+                "保险|bao3 xian3",
+                "车库|che1 ku4"
+              ]
+            },
+            {
+              "s": "h5-l57-s19",
+              "gap": 5,
+              "wrong": [
+                "承担|cheng2 dan1",
+                "损害|sun3 hai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "保险|bao3 xian3",
+                "车库|che1 ku4"
+              ],
+              "sentences": [
+                "h5-l57-s01",
+                "h5-l57-s02",
+                "h5-l57-s03",
+                "h5-l57-s04",
+                "h5-l57-s05",
+                "h5-l57-s06",
+                "h5-l57-s07"
+              ],
+              "practice": [
+                "h5-l57-s08",
+                "h5-l57-s09"
+              ]
+            },
+            {
+              "words": [
+                "承担|cheng2 dan1",
+                "损害|sun3 hai4"
+              ],
+              "sentences": [
+                "h5-l57-s10",
+                "h5-l57-s11",
+                "h5-l57-s12",
+                "h5-l57-s13",
+                "h5-l57-s14",
+                "h5-l57-s15",
+                "h5-l57-s16"
+              ],
+              "practice": [
+                "h5-l57-s17",
+                "h5-l57-s18"
+              ]
+            },
+            {
+              "words": [
+                "造成|zao4 cheng2",
+                "导致|dao3 zhi4",
+                "罚款|fa2 kuan3"
+              ],
+              "sentences": [
+                "h5-l57-s19",
+                "h5-l57-s20",
+                "h5-l57-s21",
+                "h5-l57-s22",
+                "h5-l57-s23",
+                "h5-l57-s24",
+                "h5-l57-s25"
+              ],
+              "practice": [
+                "h5-l57-s26",
+                "h5-l57-s27"
+              ]
+            },
+            {
+              "words": [
+                "理由|li3 you2",
+                "不符|bu4 fu2",
+                "无效|wu2 xiao4"
+              ],
+              "sentences": [
+                "h5-l57-s28",
+                "h5-l57-s29",
+                "h5-l57-s30",
+                "h5-l57-s31",
+                "h5-l57-s32",
+                "h5-l57-s33",
+                "h5-l57-s34",
+                "h5-l57-s35"
+              ],
+              "practice": [
+                "h5-l57-s36"
+              ]
+            },
+            {
+              "words": [
+                "凭|ping2"
+              ],
+              "grammar": [
+                "h5-g332"
+              ],
+              "sentences": [
+                "h5-l57-s38",
+                "h5-l57-s39",
+                "h5-l57-s40",
+                "h5-l57-s41",
+                "h5-l57-s42"
+              ],
+              "practice": [
+                "h5-l57-s43"
+              ],
+              "variants": [
+                "h5-l57-v11",
+                "h5-l57-v12",
+                "h5-l57-v13",
+                "h5-l57-v01",
+                "h5-l57-v03",
+                "h5-l57-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l57-s44",
+                "h5-l57-s45",
+                "h5-l57-s46",
+                "h5-l57-s47",
+                "h5-l57-s48",
+                "h5-l57-s49",
+                "h5-l57-s50"
+              ],
+              "practice": [
+                "h5-l57-s37"
+              ],
+              "variants": [
+                "h5-l57-v14",
+                "h5-l57-v15",
+                "h5-l57-v06",
+                "h5-l57-v07",
+                "h5-l57-v08",
+                "h5-l57-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr12",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Was ist passiert?“, „Bei der Verkehrspolizei“ und „Die Versicherung“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l58",
+          "title": "Recht und Regeln",
+          "goal": "Du kannst über Gesetze, Regeln und Vorschriften sprechen, sagen, was erlaubt und verboten ist, und Rechte und Pflichten nennen.",
+          "scene": "Pauls Freund, der Anwalt, erklärt Haoran und seinem Vater die Regeln.",
+          "kind": "neu",
+          "words": [
+            "违反|wei2 fan3",
+            "违法|wei2 fa3",
+            "合法|he2 fa3",
+            "规则|gui1 ze2",
+            "遵守|zun1 shou3",
+            "制度|zhi4 du4",
+            "执行|zhi2 xing2",
+            "限制|xian4 zhi4",
+            "阻止|zu3 zhi3",
+            "义务|yi4 wu4",
+            "权利|quan2 li4",
+            "权|quan2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l58-s01",
+            "h5-l58-s02",
+            "h5-l58-s03",
+            "h5-l58-s04",
+            "h5-l58-s05",
+            "h5-l58-s06",
+            "h5-l58-s07",
+            "h5-l58-s10",
+            "h5-l58-s11",
+            "h5-l58-s12",
+            "h5-l58-s13",
+            "h5-l58-s14",
+            "h5-l58-s15",
+            "h5-l58-s16",
+            "h5-l58-s19",
+            "h5-l58-s20",
+            "h5-l58-s21",
+            "h5-l58-s22",
+            "h5-l58-s23",
+            "h5-l58-s24",
+            "h5-l58-s27",
+            "h5-l58-s28",
+            "h5-l58-s29",
+            "h5-l58-s30",
+            "h5-l58-s31",
+            "h5-l58-s32",
+            "h5-l58-s33",
+            "h5-l58-s36",
+            "h5-l58-s37",
+            "h5-l58-s38",
+            "h5-l58-s39",
+            "h5-l58-s40",
+            "h5-l58-s41",
+            "h5-l58-s42",
+            "h5-l58-s45",
+            "h5-l58-s46",
+            "h5-l58-s47",
+            "h5-l58-s48",
+            "h5-l58-s49",
+            "h5-l58-s50",
+            "h5-l58-s51",
+            "h5-l58-s52"
+          ],
+          "practice": [
+            "h5-l58-s08",
+            "h5-l58-s09",
+            "h5-l58-s17",
+            "h5-l58-s18",
+            "h5-l58-s25",
+            "h5-l58-s26",
+            "h5-l58-s34",
+            "h5-l58-s35",
+            "h5-l58-s43",
+            "h5-l58-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l58-v05",
+            "h5-l58-v06",
+            "h5-l58-v11",
+            "h5-l58-v12",
+            "h5-l58-v13",
+            "h5-l58-v01",
+            "h5-l58-v02",
+            "h5-l58-v03"
+          ],
+          "write": [
+            "遵守|zun1 shou3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l58-s10",
+              "gap": 5,
+              "wrong": [
+                "违反|wei2 fan3",
+                "合法|he2 fa3"
+              ]
+            },
+            {
+              "s": "h5-l58-s30",
+              "gap": 5,
+              "wrong": [
+                "遵守|zun1 shou3",
+                "执行|zhi2 xing2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "违反|wei2 fan3",
+                "违法|wei2 fa3",
+                "合法|he2 fa3"
+              ],
+              "sentences": [
+                "h5-l58-s01",
+                "h5-l58-s02",
+                "h5-l58-s03",
+                "h5-l58-s04",
+                "h5-l58-s05",
+                "h5-l58-s06",
+                "h5-l58-s07"
+              ],
+              "practice": [
+                "h5-l58-s08",
+                "h5-l58-s09"
+              ]
+            },
+            {
+              "words": [
+                "规则|gui1 ze2",
+                "遵守|zun1 shou3"
+              ],
+              "sentences": [
+                "h5-l58-s10",
+                "h5-l58-s11",
+                "h5-l58-s12",
+                "h5-l58-s13",
+                "h5-l58-s14",
+                "h5-l58-s15",
+                "h5-l58-s16"
+              ],
+              "practice": [
+                "h5-l58-s17",
+                "h5-l58-s18"
+              ]
+            },
+            {
+              "words": [
+                "制度|zhi4 du4",
+                "执行|zhi2 xing2"
+              ],
+              "sentences": [
+                "h5-l58-s19",
+                "h5-l58-s20",
+                "h5-l58-s21",
+                "h5-l58-s22",
+                "h5-l58-s23",
+                "h5-l58-s24"
+              ],
+              "practice": [
+                "h5-l58-s25",
+                "h5-l58-s26"
+              ],
+              "variants": [
+                "h5-l58-v05",
+                "h5-l58-v06"
+              ]
+            },
+            {
+              "words": [
+                "限制|xian4 zhi4",
+                "阻止|zu3 zhi3"
+              ],
+              "sentences": [
+                "h5-l58-s27",
+                "h5-l58-s28",
+                "h5-l58-s29",
+                "h5-l58-s30",
+                "h5-l58-s31",
+                "h5-l58-s32",
+                "h5-l58-s33"
+              ],
+              "practice": [
+                "h5-l58-s34",
+                "h5-l58-s35"
+              ]
+            },
+            {
+              "words": [
+                "义务|yi4 wu4",
+                "权利|quan2 li4",
+                "权|quan2"
+              ],
+              "sentences": [
+                "h5-l58-s36",
+                "h5-l58-s37",
+                "h5-l58-s38",
+                "h5-l58-s39",
+                "h5-l58-s40",
+                "h5-l58-s41",
+                "h5-l58-s42"
+              ],
+              "practice": [
+                "h5-l58-s43",
+                "h5-l58-s44"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l58-s45",
+                "h5-l58-s46",
+                "h5-l58-s47",
+                "h5-l58-s48",
+                "h5-l58-s49",
+                "h5-l58-s50",
+                "h5-l58-s51",
+                "h5-l58-s52"
+              ],
+              "variants": [
+                "h5-l58-v11",
+                "h5-l58-v12",
+                "h5-l58-v13",
+                "h5-l58-v01",
+                "h5-l58-v02",
+                "h5-l58-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st38",
+          "title": "Unfall an der Kreuzung",
+          "goal": "Du liest eine Zeitungsmeldung über einen Verkehrsunfall und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc12",
+          "title": "Recht haben",
+          "goal": "Du hörst, was Haoran nach dem Unfall seines Vaters gelernt hat, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l59",
+          "title": "Kein Gericht",
+          "goal": "Du kannst sagen, ob etwas gerecht ist, sachlich urteilen, sagen, was für wen spricht, und 根据, 据, 凭 und 依据 unterscheiden.",
+          "scene": "Die Videos zeigen, wer schuld war. Haorans Vater muss nicht vor Gericht.",
+          "kind": "neu",
+          "words": [
+            "法院|fa3 yuan4",
+            "事件|shi4 jian4",
+            "公平|gong1 ping2",
+            "原则|yuan2 ze2",
+            "客观|ke4 guan1",
+            "主观|zhu3 guan1",
+            "有利|you3 li4",
+            "不利|bu2 li4",
+            "依据|yi1 ju4"
+          ],
+          "grammar": [
+            "h5-g333",
+            "h5-g334"
+          ],
+          "sentences": [
+            "h5-l59-s01",
+            "h5-l59-s02",
+            "h5-l59-s03",
+            "h5-l59-s04",
+            "h5-l59-s05",
+            "h5-l59-s06",
+            "h5-l59-s07",
+            "h5-l59-s10",
+            "h5-l59-s11",
+            "h5-l59-s12",
+            "h5-l59-s13",
+            "h5-l59-s14",
+            "h5-l59-s15",
+            "h5-l59-s16",
+            "h5-l59-s19",
+            "h5-l59-s20",
+            "h5-l59-s21",
+            "h5-l59-s22",
+            "h5-l59-s23",
+            "h5-l59-s24",
+            "h5-l59-s27",
+            "h5-l59-s28",
+            "h5-l59-s29",
+            "h5-l59-s30",
+            "h5-l59-s31",
+            "h5-l59-s32",
+            "h5-l59-s35",
+            "h5-l59-s36",
+            "h5-l59-s37",
+            "h5-l59-s38",
+            "h5-l59-s39",
+            "h5-l59-s41",
+            "h5-l59-s42",
+            "h5-l59-s43",
+            "h5-l59-s44",
+            "h5-l59-s45",
+            "h5-l59-s46",
+            "h5-l59-s47",
+            "h5-l59-s48"
+          ],
+          "practice": [
+            "h5-l59-s08",
+            "h5-l59-s09",
+            "h5-l59-s17",
+            "h5-l59-s18",
+            "h5-l59-s25",
+            "h5-l59-s26",
+            "h5-l59-s33",
+            "h5-l59-s34",
+            "h5-l59-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l59-v05",
+            "h5-l59-v06",
+            "h5-l59-v07",
+            "h5-l59-v08",
+            "h5-l59-v09",
+            "h5-l59-v10",
+            "h5-l59-v01",
+            "h5-l59-v03"
+          ],
+          "drills": [
+            {
+              "s": "h5-l59-s27",
+              "gap": 5,
+              "wrong": [
+                "公平|gong1 ping2",
+                "主观|zhu3 guan1"
+              ]
+            },
+            {
+              "s": "h5-l59-s19",
+              "gap": 2,
+              "wrong": [
+                "原则|yuan2 ze2",
+                "事件|shi4 jian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "法院|fa3 yuan4",
+                "事件|shi4 jian4"
+              ],
+              "sentences": [
+                "h5-l59-s01",
+                "h5-l59-s02",
+                "h5-l59-s03",
+                "h5-l59-s04",
+                "h5-l59-s05",
+                "h5-l59-s06",
+                "h5-l59-s07"
+              ],
+              "practice": [
+                "h5-l59-s08",
+                "h5-l59-s09"
+              ]
+            },
+            {
+              "words": [
+                "公平|gong1 ping2",
+                "原则|yuan2 ze2"
+              ],
+              "sentences": [
+                "h5-l59-s10",
+                "h5-l59-s11",
+                "h5-l59-s12",
+                "h5-l59-s13",
+                "h5-l59-s14",
+                "h5-l59-s15",
+                "h5-l59-s16"
+              ],
+              "practice": [
+                "h5-l59-s17",
+                "h5-l59-s18"
+              ]
+            },
+            {
+              "words": [
+                "客观|ke4 guan1",
+                "主观|zhu3 guan1"
+              ],
+              "sentences": [
+                "h5-l59-s19",
+                "h5-l59-s20",
+                "h5-l59-s21",
+                "h5-l59-s22",
+                "h5-l59-s23",
+                "h5-l59-s24"
+              ],
+              "practice": [
+                "h5-l59-s25",
+                "h5-l59-s26"
+              ],
+              "variants": [
+                "h5-l59-v05",
+                "h5-l59-v06"
+              ]
+            },
+            {
+              "words": [
+                "有利|you3 li4",
+                "不利|bu2 li4"
+              ],
+              "sentences": [
+                "h5-l59-s27",
+                "h5-l59-s28",
+                "h5-l59-s29",
+                "h5-l59-s30",
+                "h5-l59-s31",
+                "h5-l59-s32"
+              ],
+              "practice": [
+                "h5-l59-s33",
+                "h5-l59-s34"
+              ],
+              "variants": [
+                "h5-l59-v07",
+                "h5-l59-v08"
+              ]
+            },
+            {
+              "words": [
+                "依据|yi1 ju4"
+              ],
+              "grammar": [
+                "h5-g333"
+              ],
+              "sentences": [
+                "h5-l59-s35",
+                "h5-l59-s36",
+                "h5-l59-s37",
+                "h5-l59-s38",
+                "h5-l59-s39"
+              ],
+              "practice": [
+                "h5-l59-s40"
+              ],
+              "variants": [
+                "h5-l59-v09",
+                "h5-l59-v10",
+                "h5-l59-v01",
+                "h5-l59-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h5-g334"
+              ],
+              "sentences": [
+                "h5-l59-s41",
+                "h5-l59-s42",
+                "h5-l59-s43",
+                "h5-l59-s44",
+                "h5-l59-s45",
+                "h5-l59-s46",
+                "h5-l59-s47",
+                "h5-l59-s48"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st12",
+          "title": "Kein Gericht",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t12",
+          "title": "Test: Wer ist schuld?",
+          "goal": "Du zeigst, dass du einen Unfall schildern, über Polizei, Versicherung, Regeln und Rechte sprechen und 据, 凭 und 依据 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l55-s02",
+            "h5-l55-s05",
+            "h5-l55-s11",
+            "h5-l55-s14",
+            "h5-l55-s19",
+            "h5-l55-s23",
+            "h5-l55-s30",
+            "h5-l55-s34",
+            "h5-l56-s02",
+            "h5-l56-s07",
+            "h5-l56-s12",
+            "h5-l56-s16",
+            "h5-l56-s21",
+            "h5-l56-s24",
+            "h5-l56-s27",
+            "h5-l56-s29",
+            "h5-l56-s35",
+            "h5-l56-s37",
+            "h5-l57-s02",
+            "h5-l57-s05",
+            "h5-l57-s11",
+            "h5-l57-s14",
+            "h5-l57-s21",
+            "h5-l57-s23",
+            "h5-l57-s28",
+            "h5-l57-s32",
+            "h5-l57-s38",
+            "h5-l57-s39",
+            "h5-l58-s02",
+            "h5-l58-s05",
+            "h5-l58-s10",
+            "h5-l58-s15",
+            "h5-l58-s21",
+            "h5-l58-s28",
+            "h5-l58-s31",
+            "h5-l58-s36",
+            "h5-l58-s40",
+            "h5-l59-s01",
+            "h5-l59-s10",
+            "h5-l59-s12",
+            "h5-l59-s19",
+            "h5-l59-s27",
+            "h5-l59-s35",
+            "h5-l59-s37"
+          ],
+          "write": [
+            "挡|dang3",
+            "派出所|pai4 chu1 suo3",
+            "承担|cheng2 dan1",
+            "遵守|zun1 shou3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l55-s02",
+                "h5-l55-s05",
+                "h5-l55-s11",
+                "h5-l55-s14",
+                "h5-l55-s19",
+                "h5-l55-s23",
+                "h5-l55-s30",
+                "h5-l55-s34"
+              ]
+            },
+            {
+              "review": [
+                "h5-l56-s02",
+                "h5-l56-s07",
+                "h5-l56-s12",
+                "h5-l56-s16",
+                "h5-l56-s21",
+                "h5-l56-s24",
+                "h5-l56-s27",
+                "h5-l56-s29"
+              ]
+            },
+            {
+              "review": [
+                "h5-l56-s35",
+                "h5-l56-s37",
+                "h5-l57-s02",
+                "h5-l57-s05",
+                "h5-l57-s11",
+                "h5-l57-s14",
+                "h5-l57-s21",
+                "h5-l57-s23"
+              ]
+            },
+            {
+              "review": [
+                "h5-l57-s28",
+                "h5-l57-s32",
+                "h5-l57-s38",
+                "h5-l57-s39",
+                "h5-l58-s02",
+                "h5-l58-s05",
+                "h5-l58-s10",
+                "h5-l58-s15"
+              ]
+            },
+            {
+              "review": [
+                "h5-l58-s21",
+                "h5-l58-s28",
+                "h5-l58-s31",
+                "h5-l58-s36",
+                "h5-l58-s40",
+                "h5-l59-s01",
+                "h5-l59-s10",
+                "h5-l59-s12"
+              ]
+            },
+            {
+              "review": [
+                "h5-l59-s19",
+                "h5-l59-s27",
+                "h5-l59-s35",
+                "h5-l59-s37"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv12-zeichen",
+          "after": "h5-cv12"
+        },
+        {
+          "id": "h5-u12-zeichen",
+          "after": "h5-pc12"
+        }
+      ]
     }
   ]
 }
