@@ -92081,7 +92081,7 @@
         "来|lai2",
         "了|le5"
       ],
-      "spoken": "lu4 shang5/de5/ren2/li4 ke4/da3/le5/yi2/er4/ling2 , jiu4 hu4 che1/hen3/kuai4/jiu4/lai2/le5 .",
+      "spoken": "lu4 shang5/de5/ren2/li4 ke4/da3/le5/yi1/er4/ling2 , jiu4 hu4 che1/hen3/kuai4/jiu4/lai2/le5 .",
       "de": "Passanten haben sofort die 120 angerufen, und der Krankenwagen kam schnell.",
       "lit": "Die Menschen auf der Straße haben sofort die Eins-Zwei-Null angerufen, der Krankenwagen ist sehr schnell gekommen."
     },
@@ -92214,7 +92214,7 @@
         "到|dao4",
         "了|le5"
       ],
-      "spoken": "dian4/li5/de5/ren2/li4 ke4/da3/le5/yi2/er4/ling2 , jiu4 hu4 che1/shi2/fen1 zhong1/jiu4/dao4/le5 .",
+      "spoken": "dian4/li5/de5/ren2/li4 ke4/da3/le5/yi1/er4/ling2 , jiu4 hu4 che1/shi2/fen1 zhong1/jiu4/dao4/le5 .",
       "de": "Die Leute im Laden haben sofort die 120 angerufen, und der Krankenwagen war in zehn Minuten da.",
       "lit": "Die Menschen im Laden haben sofort die Eins-Zwei-Null angerufen, der Krankenwagen ist in zehn Minuten angekommen.",
       "of": "h5-l77a-s16"
@@ -134302,7 +134302,7 @@
         "个|ge4",
         "选手|xuan3 shou3"
       ],
-      "spoken": "bei3 jing1/ma3 la1 song1/cong2/yi4/jiu3/ba1/yi1/nian2/kai1 shi3 , na4/nian2/zhi2/you3/ba1/shi2/duo1/ge5/xuan2 shou3 .",
+      "spoken": "bei3 jing1/ma3 la1 song1/cong2/yi1/jiu3/ba1/yi1/nian2/kai1 shi3 , na4/nian2/zhi2/you3/ba1/shi2/duo1/ge5/xuan2 shou3 .",
       "de": "Den Peking-Marathon gibt es seit 1981, damals waren nur gut achtzig Läufer gemeldet.",
       "lit": "Der Peking-Marathon hat 1981 begonnen, in jenem Jahr gab es nur über achtzig Teilnehmer."
     },
@@ -136344,7 +136344,7 @@
         "届|jie4",
         "了|le5"
       ],
-      "spoken": "li4 na4/zai4/wang3 shang5/cha2/le5/cha2 : cong2/yi4/jiu3/ba1/yi1/nian2/dao4/xian4 zai4 , yi3 jing1/you3/si4/shi2/duo1/jie4/le5 .",
+      "spoken": "li4 na4/zai4/wang3 shang5/cha2/le5/cha2 : cong2/yi1/jiu3/ba1/yi1/nian2/dao4/xian4 zai4 , yi3 jing1/you3/si4/shi2/duo1/jie4/le5 .",
       "de": "Lena schaut im Netz nach: Seit 1981 gab es schon über vierzig.",
       "lit": "Lena hat im Netz nachgeschaut: Von 1981 bis jetzt gab es schon über vierzig Austragungen."
     },
@@ -157401,10 +157401,9 @@
     },
     {
       "id": "h5-l126-v03",
-      "zh": "小雨说，有人用她朋友的身份证办了一张银行卡。",
+      "zh": "晓雨说，有人用她朋友的身份证办了一张银行卡。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "有|you3",
         "人|ren2",
@@ -157419,7 +157418,7 @@
         "张|zhang1",
         "银行卡|yin2 hang2 ka3"
       ],
-      "spoken": "xiao2/yu3/shuo1 , you3/ren2/yong4/ta1/peng2 you5/de5/shen1 fen4 zheng4/ban4/le5/yi4/zhang1/yin2 hang2 ka3 .",
+      "spoken": "xiao2 yu3/shuo1 , you3/ren2/yong4/ta1/peng2 you5/de5/shen1 fen4 zheng4/ban4/le5/yi4/zhang1/yin2 hang2 ka3 .",
       "de": "Xiaoyu sagt, jemand habe mit dem Ausweis ihrer Freundin eine Bankkarte beantragt.",
       "lit": "Xiaoyu sagt, jemand hat mit dem Personalausweis ihrer Freundin eine Bankkarte gemacht.",
       "of": "h5-l126-s09"
@@ -157676,10 +157675,9 @@
     },
     {
       "id": "h5-l126-v08",
-      "zh": "小雨平时很少接陌生号码的电话。",
+      "zh": "晓雨平时很少接陌生号码的电话。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "平时|ping2 shi2",
         "很|hen3",
         "少|shao3",
@@ -157689,9 +157687,12 @@
         "的|de5",
         "电话|dian4 hua4"
       ],
-      "spoken": "xiao2/yu3/ping2 shi2/hen2/shao3/jie1/mo4 sheng1/hao4 ma3/de5/dian4 hua4 .",
+      "spoken": "xiao2 yu3/ping2 shi2/hen2/shao3/jie1/mo4 sheng1/hao4 ma3/de5/dian4 hua4 .",
       "de": "Normalerweise nimmt Xiaoyu kaum Anrufe von fremden Nummern an.",
       "lit": "Xiaoyu nimmt gewöhnlich sehr selten Anrufe von fremden Nummern an.",
+      "alt": [
+        "平时晓雨很少接陌生号码的电话。"
+      ],
       "of": "h5-l126-s32"
     },
     {
@@ -157740,10 +157741,9 @@
     },
     {
       "id": "h5-l126-v11",
-      "zh": "小雨常说，浩然什么都好，就是太爱吃包子。",
+      "zh": "晓雨常说，浩然什么都好，就是太爱吃包子。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "常|chang2",
         "说|shuo1",
         "浩然|hao4 ran2",
@@ -157756,7 +157756,7 @@
         "吃|chi1",
         "包子|bao1 zi5"
       ],
-      "spoken": "xiao2/yu3/chang2/shuo1 , hao4 ran2/shen2 me5/dou1/hao3 , jiu4 shi4/tai4/ai4/chi1/bao1 zi5 .",
+      "spoken": "xiao2 yu3/chang2/shuo1 , hao4 ran2/shen2 me5/dou1/hao3 , jiu4 shi4/tai4/ai4/chi1/bao1 zi5 .",
       "de": "Xiaoyu sagt oft, Haoran sei in allem gut, nur esse er zu gern Baozi.",
       "lit": "Xiaoyu sagt oft, Haoran ist in allem gut, nur liebt er es zu sehr, Baozi zu essen.",
       "of": "h5-l126-s36"
@@ -158551,13 +158551,12 @@
     },
     {
       "id": "h5-l127-s44",
-      "zh": "请你转告小雨，明天的会改到下午了。",
+      "zh": "请你转告晓雨，明天的会改到下午了。",
       "words": [
         "请|qing3",
         "你|ni3",
         "转告|zhuan3 gao4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "明天|ming2 tian1",
         "的|de5",
         "会|hui4",
@@ -158566,7 +158565,7 @@
         "下午|xia4 wu3",
         "了|le5"
       ],
-      "spoken": "qing2/ni2/zhuan3 gao4/xiao2/yu3 , ming2 tian1/de5/hui4/gai3/dao4/xia4 wu3/le5 .",
+      "spoken": "qing2/ni2/zhuan3 gao4/xiao2 yu3 , ming2 tian1/de5/hui4/gai3/dao4/xia4 wu3/le5 .",
       "de": "Richte Xiaoyu bitte aus, dass das Treffen morgen auf den Nachmittag verlegt ist.",
       "lit": "Bitte richte Xiaoyu aus, das Treffen von morgen ist auf den Nachmittag geändert."
     },
@@ -158632,10 +158631,9 @@
     },
     {
       "id": "h5-l127-v02",
-      "zh": "小雨说：要是不马上处理，店里会有很大的损失。",
+      "zh": "晓雨说：要是不马上处理，店里会有很大的损失。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "要是|yao4 shi5",
         "不|bu4",
@@ -158650,7 +158648,7 @@
         "的|de5",
         "损失|sun3 shi1"
       ],
-      "spoken": "xiao2/yu3/shuo1 : yao4 shi5/bu4/ma3 shang4/chu2 li3 , dian4/li5/hui4/you2/hen3/da4/de5/sun3 shi1 .",
+      "spoken": "xiao2 yu3/shuo1 : yao4 shi5/bu4/ma3 shang4/chu2 li3 , dian4/li5/hui4/you2/hen3/da4/de5/sun3 shi1 .",
       "de": "Xiaoyu sagt: Wenn das nicht sofort geklärt wird, verliert der Laden viel Geld.",
       "lit": "Xiaoyu sagt: Wenn man es nicht sofort bearbeitet, wird der Laden einen großen Verlust haben.",
       "of": "h5-l127-s09"
@@ -159221,10 +159219,9 @@
     },
     {
       "id": "h5-l128-s09",
-      "zh": "小雨在银行工作，妈妈就打电话向她咨询。",
+      "zh": "晓雨在银行工作，妈妈就打电话向她咨询。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "在|zai4",
         "银行|yin2 hang2",
         "工作|gong1 zuo4",
@@ -159235,16 +159232,15 @@
         "她|ta1",
         "咨询|zi1 xun2"
       ],
-      "spoken": "xiao2/yu3/zai4/yin2 hang2/gong1 zuo4 , ma1 ma5/jiu4/da3 dian4 hua4/xiang4/ta1/zi1 xun2 .",
+      "spoken": "xiao2 yu3/zai4/yin2 hang2/gong1 zuo4 , ma1 ma5/jiu4/da3 dian4 hua4/xiang4/ta1/zi1 xun2 .",
       "de": "Xiaoyu arbeitet bei einer Bank, also ruft die Mutter sie an und fragt sie um Rat.",
       "lit": "Xiaoyu arbeitet bei der Bank, darum ruft die Mutter an und lässt sich von ihr beraten."
     },
     {
       "id": "h5-l128-s10",
-      "zh": "小雨说：银行从来不会打电话让客户转钱，这里面一定有问题。",
+      "zh": "晓雨说：银行从来不会打电话让客户转钱，这里面一定有问题。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "银行|yin2 hang2",
         "从来|cong2 lai2",
@@ -159261,7 +159257,7 @@
         "有|you3",
         "问题|wen4 ti2"
       ],
-      "spoken": "xiao2/yu3/shuo1 : yin2 hang2/cong2 lai2/bu2/hui4/da3 dian4 hua4/rang4/ke4 hu4/zhuan3/qian2 , zhe4 li5/mian4/yi2 ding4/you3/wen4 ti2 .",
+      "spoken": "xiao2 yu3/shuo1 : yin2 hang2/cong2 lai2/bu2/hui4/da3 dian4 hua4/rang4/ke4 hu4/zhuan3/qian2 , zhe4 li5/mian4/yi2 ding4/you3/wen4 ti2 .",
       "de": "Xiaoyu sagt: Eine Bank ruft nie an, damit Kunden Geld überweisen, da stimmt etwas nicht.",
       "lit": "Xiaoyu sagt: Die Bank ruft nie an und lässt Kunden Geld überweisen, darin gibt es bestimmt ein Problem."
     },
@@ -159878,7 +159874,7 @@
     },
     {
       "id": "h5-l128-v02",
-      "zh": "丽娜看不懂合同，就打电话向小雨咨询。",
+      "zh": "丽娜看不懂合同，就打电话向晓雨咨询。",
       "words": [
         "丽娜|li4 na4",
         "看|kan4",
@@ -159888,11 +159884,10 @@
         "就|jiu4",
         "打电话|da3 dian4 hua4",
         "向|xiang4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "咨询|zi1 xun2"
       ],
-      "spoken": "li4 na4/kan4/bu4/dong3/he2 tong2 , jiu4/da3 dian4 hua4/xiang4/xiao2/yu3/zi1 xun2 .",
+      "spoken": "li4 na4/kan4/bu4/dong3/he2 tong2 , jiu4/da3 dian4 hua4/xiang4/xiao2 yu3/zi1 xun2 .",
       "de": "Lena versteht den Vertrag nicht, also ruft sie Xiaoyu an und fragt sie um Rat.",
       "lit": "Lena kann den Vertrag nicht verstehen, darum ruft sie an und lässt sich von Xiaoyu beraten.",
       "of": "h5-l128-s09"
@@ -160099,10 +160094,9 @@
     },
     {
       "id": "h5-l128-s43",
-      "zh": "小雨在电话里说：千万别让爷爷把银行卡的密码告诉别人。",
+      "zh": "晓雨在电话里说：千万别让爷爷把银行卡的密码告诉别人。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "在|zai4",
         "电话|dian4 hua4",
         "里|li3",
@@ -160118,7 +160112,7 @@
         "告诉|gao4 su5",
         "别人|bie2 ren2"
       ],
-      "spoken": "xiao2/yu3/zai4/dian4 hua4/li3/shuo1 : qian1 wan4/bie2/rang4/ye2 ye5/ba3/yin2 hang2 ka3/de5/mi4 ma3/gao4 su5/bie2 ren2 .",
+      "spoken": "xiao2 yu3/zai4/dian4 hua4/li3/shuo1 : qian1 wan4/bie2/rang4/ye2 ye5/ba3/yin2 hang2 ka3/de5/mi4 ma3/gao4 su5/bie2 ren2 .",
       "de": "Xiaoyu sagt am Telefon: Opa darf auf keinen Fall jemandem die PIN seiner Bankkarte verraten.",
       "lit": "Xiaoyu sagt im Telefon: Lasst Opa auf keinen Fall das Passwort der Bankkarte anderen sagen."
     },
@@ -161170,10 +161164,9 @@
     },
     {
       "id": "h5-l129-v03",
-      "zh": "小雨说：很多年轻人也会上当，不只是老人。",
+      "zh": "晓雨说：很多年轻人也会上当，不只是老人。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "很|hen3",
         "多|duo1",
@@ -161188,7 +161181,7 @@
         "是|shi4",
         "老人|lao3 ren2"
       ],
-      "spoken": "xiao2/yu3/shuo1 : hen3/duo1/nian2 qing1/ren2/ye3/hui4/shang4/dang4 , bu4/zhi3/shi4/lao3 ren2 .",
+      "spoken": "xiao2 yu3/shuo1 : hen3/duo1/nian2 qing1/ren2/ye3/hui4/shang4/dang4 , bu4/zhi3/shi4/lao3 ren2 .",
       "de": "Xiaoyu sagt: Auch viele junge Leute fallen darauf herein, nicht nur alte.",
       "lit": "Xiaoyu sagt: Viele junge Menschen fallen auch herein, nicht nur alte Menschen.",
       "of": "h5-l129-s10"
@@ -161328,10 +161321,9 @@
     },
     {
       "id": "h5-l129-s41",
-      "zh": "小雨说：这样的事每天都有，可见大家都得小心。",
+      "zh": "晓雨说：这样的事每天都有，可见大家都得小心。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "这样|zhe4 yang4",
         "的|de5",
@@ -161346,7 +161338,7 @@
         "得|dei3",
         "小心|xiao3 xin1"
       ],
-      "spoken": "xiao2/yu3/shuo1 : zhe4 yang4/de5/shi4/mei3/tian1/dou1/you3 , ke3 jian4/da4 jia1/dou1/dei2/xiao3 xin1 .",
+      "spoken": "xiao2 yu3/shuo1 : zhe4 yang4/de5/shi4/mei3/tian1/dou1/you3 , ke3 jian4/da4 jia1/dou1/dei2/xiao3 xin1 .",
       "de": "Xiaoyu sagt: So etwas passiert jeden Tag, man sieht also, dass alle aufpassen müssen.",
       "lit": "Xiaoyu sagt: Solche Sachen gibt es jeden Tag, daraus sieht man, alle müssen vorsichtig sein."
     },
@@ -161462,10 +161454,9 @@
     },
     {
       "id": "h5-l129-v08",
-      "zh": "小雨笑着说：你藏到哪儿我都找得到。",
+      "zh": "晓雨笑着说：你藏到哪儿我都找得到。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "笑|xiao4",
         "着|zhe5",
         "说|shuo1",
@@ -161479,7 +161470,7 @@
         "得|de5",
         "到|dao4"
       ],
-      "spoken": "xiao2/yu3/xiao4/zhe5/shuo1 : ni3/cang2/dao4/na2 r5/wo3/dou1/zhao3/de5/dao4 .",
+      "spoken": "xiao2 yu3/xiao4/zhe5/shuo1 : ni3/cang2/dao4/na2 r5/wo3/dou1/zhao3/de5/dao4 .",
       "de": "Xiaoyu sagt lachend: Wo du es auch versteckst, ich finde es.",
       "lit": "Xiaoyu sagt lachend: Wohin du es auch versteckst, ich kann es finden.",
       "of": "h5-l129-s30"
@@ -162168,10 +162159,9 @@
     },
     {
       "id": "h5-l130-s29",
-      "zh": "小雨说：这种信较少，可是更难看出来。",
+      "zh": "晓雨说：这种信较少，可是更难看出来。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "这|zhe4",
         "种|zhong3",
@@ -162183,7 +162173,7 @@
         "难看|nan2 kan4",
         "出来|chu1 lai2"
       ],
-      "spoken": "xiao2/yu3/shuo1 : zhe4/zhong3/xin4/jiao4/shao3 , ke3 shi4/geng4/nan2 kan4/chu1 lai5 .",
+      "spoken": "xiao2 yu3/shuo1 : zhe4/zhong3/xin4/jiao4/shao3 , ke3 shi4/geng4/nan2 kan4/chu1 lai5 .",
       "de": "Xiaoyu sagt: Solche Briefe sind eher selten, aber schwerer zu durchschauen.",
       "lit": "Xiaoyu sagt: Diese Art Brief ist vergleichsweise selten, aber schwerer zu erkennen."
     },
@@ -163452,10 +163442,9 @@
     },
     {
       "id": "h5-l131-s30",
-      "zh": "小雨在银行工作，她也答应帮他们发给同事。",
+      "zh": "晓雨在银行工作，她也答应帮他们发给同事。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "在|zai4",
         "银行|yin2 hang2",
         "工作|gong1 zuo4",
@@ -163468,7 +163457,7 @@
         "给|gei3",
         "同事|tong2 shi4"
       ],
-      "spoken": "xiao2/yu3/zai4/yin2 hang2/gong1 zuo4 , ta1/ye3/da1 ying5/bang1/ta1 men5/fa1/gei3/tong2 shi4 .",
+      "spoken": "xiao2 yu3/zai4/yin2 hang2/gong1 zuo4 , ta1/ye3/da1 ying5/bang1/ta1 men5/fa1/gei3/tong2 shi4 .",
       "de": "Xiaoyu arbeitet bei einer Bank und verspricht, ihn auch an ihre Kollegen zu schicken.",
       "lit": "Xiaoyu arbeitet bei der Bank, sie hat auch zugesagt, ihnen zu helfen, ihn den Kollegen zu schicken."
     },
@@ -164641,10 +164630,9 @@
     },
     {
       "id": "h5-l132-s23",
-      "zh": "小雨在银行工作，每天早上第一件事就是看汇率。",
+      "zh": "晓雨在银行工作，每天早上第一件事就是看汇率。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "在|zai4",
         "银行|yin2 hang2",
         "工作|gong1 zuo4",
@@ -164659,7 +164647,7 @@
         "看|kan4",
         "汇率|hui4 lv4"
       ],
-      "spoken": "xiao2/yu3/zai4/yin2 hang2/gong1 zuo4 , mei3/tian1/zao3 shang5/di4/yi1/jian4/shi4/jiu4 shi4/kan4/hui4 lv4 .",
+      "spoken": "xiao2 yu3/zai4/yin2 hang2/gong1 zuo4 , mei3/tian1/zao3 shang5/di4/yi1/jian4/shi4/jiu4 shi4/kan4/hui4 lv4 .",
       "de": "Xiaoyu arbeitet bei der Bank, und morgens schaut sie als Erstes auf den Wechselkurs.",
       "lit": "Xiaoyu arbeitet bei der Bank, jeden Morgen ist die erste Sache, den Wechselkurs anzusehen."
     },
@@ -165625,10 +165613,9 @@
     },
     {
       "id": "h5-l133-s03",
-      "zh": "小雨说：你每次都这么说，最后都买了。",
+      "zh": "晓雨说：你每次都这么说，最后都买了。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "你|ni3",
         "每|mei3",
@@ -165641,7 +165628,7 @@
         "买|mai3",
         "了|le5"
       ],
-      "spoken": "xiao2/yu3/shuo1 : ni2/mei3/ci4/dou1/zhe4 me5/shuo1 , zui4 hou4/dou1/mai3/le5 .",
+      "spoken": "xiao2 yu3/shuo1 : ni2/mei3/ci4/dou1/zhe4 me5/shuo1 , zui4 hou4/dou1/mai3/le5 .",
       "de": "Xiaoyu sagt: Das sagst du jedes Mal, und am Ende kaufst du doch.",
       "lit": "Xiaoyu sagt: Du sagst jedes Mal so, am Ende hast du immer gekauft."
     },
@@ -165778,10 +165765,9 @@
     },
     {
       "id": "h5-l133-s10",
-      "zh": "小雨说：你买的东西，都要从很远的地方运输过来。",
+      "zh": "晓雨说：你买的东西，都要从很远的地方运输过来。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "你|ni3",
         "买|mai3",
@@ -165797,7 +165783,7 @@
         "运输|yun4 shu1",
         "过来|guo4 lai2"
       ],
-      "spoken": "xiao2/yu3/shuo1 : ni2/mai3/de5/dong1 xi5 , dou1/yao4/cong2/hen2/yuan3/de5/di4 fang5/yun4 shu1/guo4 lai5 .",
+      "spoken": "xiao2 yu3/shuo1 : ni2/mai3/de5/dong1 xi5 , dou1/yao4/cong2/hen2/yuan3/de5/di4 fang5/yun4 shu1/guo4 lai5 .",
       "de": "Xiaoyu sagt: Alles, was du kaufst, muss von weit her transportiert werden.",
       "lit": "Xiaoyu sagt: Die Sachen, die du kaufst, müssen alle von sehr fernen Orten hergebracht werden."
     },
@@ -165825,10 +165811,9 @@
     },
     {
       "id": "h5-l133-s12",
-      "zh": "小雨在新闻里看到，有的地方一天要运输几千吨货物。",
+      "zh": "晓雨在新闻里看到，有的地方一天要运输几千吨货物。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "在|zai4",
         "新闻|xin1 wen2",
         "里|li3",
@@ -165845,13 +165830,13 @@
         "吨|dun1",
         "货物|huo4 wu4"
       ],
-      "spoken": "xiao2/yu3/zai4/xin1 wen2/li3/kan4/dao4 , you3 de5/di4 fang5/yi4/tian1/yao4/yun4 shu1/ji3/qian1/dun1/huo4 wu4 .",
+      "spoken": "xiao2 yu3/zai4/xin1 wen2/li3/kan4/dao4 , you3 de5/di4 fang5/yi4/tian1/yao4/yun4 shu1/ji3/qian1/dun1/huo4 wu4 .",
       "de": "Xiaoyu hat in den Nachrichten gesehen, dass manche Orte täglich mehrere tausend Tonnen Waren befördern.",
       "lit": "Xiaoyu hat in den Nachrichten gesehen, manche Orte müssen an einem Tag einige tausend Tonnen Waren transportieren."
     },
     {
       "id": "h5-l133-s13",
-      "zh": "浩然问：一吨是多少？小雨说：一千公斤。",
+      "zh": "浩然问：一吨是多少？晓雨说：一千公斤。",
       "words": [
         "浩然|hao4 ran2",
         "问|wen4",
@@ -165859,14 +165844,13 @@
         "吨|dun1",
         "是|shi4",
         "多少|duo1 shao5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "一|yi1",
         "千|qian1",
         "公斤|gong1 jin1"
       ],
-      "spoken": "hao4 ran2/wen4 : yi4/dun1/shi4/duo1 shao5 ? xiao2/yu3/shuo1 : yi4/qian1/gong1 jin1 .",
+      "spoken": "hao4 ran2/wen4 : yi4/dun1/shi4/duo1 shao5 ? xiao2 yu3/shuo1 : yi4/qian1/gong1 jin1 .",
       "de": "Haoran fragt: Wie viel ist eine Tonne? Xiaoyu sagt: tausend Kilo.",
       "lit": "Haoran fragt: Eine Tonne ist wie viel? Xiaoyu sagt: tausend Kilogramm."
     },
@@ -165979,10 +165963,9 @@
     },
     {
       "id": "h5-l133-s19",
-      "zh": "小雨说：你应该利用这些时间多休息。",
+      "zh": "晓雨说：你应该利用这些时间多休息。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "你|ni3",
         "应该|ying1 gai1",
@@ -165992,7 +165975,7 @@
         "多|duo1",
         "休息|xiu1 xi5"
       ],
-      "spoken": "xiao2/yu3/shuo1 : ni3/ying1 gai1/li4 yong4/zhe4 xie1/shi2 jian1/duo1/xiu1 xi5 .",
+      "spoken": "xiao2 yu3/shuo1 : ni3/ying1 gai1/li4 yong4/zhe4 xie1/shi2 jian1/duo1/xiu1 xi5 .",
       "de": "Xiaoyu sagt: Du solltest die Zeit lieber nutzen, um dich auszuruhen.",
       "lit": "Xiaoyu sagt: Du solltest diese Zeit nutzen, um mehr auszuruhen."
     },
@@ -166043,10 +166026,9 @@
     },
     {
       "id": "h5-l133-s22",
-      "zh": "小雨说：你拥有的东西已经够多了。",
+      "zh": "晓雨说：你拥有的东西已经够多了。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "你|ni3",
         "拥有|yong1 you3",
@@ -166057,7 +166039,7 @@
         "多|duo1",
         "了|le5"
       ],
-      "spoken": "xiao2/yu3/shuo1 : ni3/yong1 you3/de5/dong1 xi5/yi3 jing1/gou4/duo1/le5 .",
+      "spoken": "xiao2 yu3/shuo1 : ni3/yong1 you3/de5/dong1 xi5/yi3 jing1/gou4/duo1/le5 .",
       "de": "Xiaoyu sagt: Du besitzt schon genug.",
       "lit": "Xiaoyu sagt: Die Sachen, die du besitzt, sind schon genug viele."
     },
@@ -166081,10 +166063,9 @@
     },
     {
       "id": "h5-l133-s48",
-      "zh": "小雨说：我们定一个规定吧，每个星期最多在网上买三次。",
+      "zh": "晓雨说：我们定一个规定吧，每个星期最多在网上买三次。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "我们|wo3 men5",
         "定|ding4",
@@ -166103,7 +166084,7 @@
         "三|san1",
         "次|ci4"
       ],
-      "spoken": "xiao2/yu3/shuo1 : wo3 men5/ding4/yi2/ge5/gui1 ding4/ba5 , mei3/ge5/xing1 qi1/zui4/duo1/zai4/wang3 shang5/mai3/san1/ci4 .",
+      "spoken": "xiao2 yu3/shuo1 : wo3 men5/ding4/yi2/ge5/gui1 ding4/ba5 , mei3/ge5/xing1 qi1/zui4/duo1/zai4/wang3 shang5/mai3/san1/ci4 .",
       "de": "Xiaoyu sagt: Lass uns eine Regel machen: höchstens dreimal die Woche im Netz einkaufen.",
       "lit": "Xiaoyu sagt: Legen wir doch eine Regel fest, jede Woche höchstens dreimal im Netz kaufen."
     },
@@ -166149,12 +166130,11 @@
     },
     {
       "id": "h5-l133-s26",
-      "zh": "浩然给小雨看一个锅，说它具有很多功能，可以煮面，也可以做包子。",
+      "zh": "浩然给晓雨看一个锅，说它具有很多功能，可以煮面，也可以做包子。",
       "words": [
         "浩然|hao4 ran2",
         "给|gei3",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "看|kan4",
         "一|yi1",
         "个|ge4",
@@ -166173,7 +166153,7 @@
         "做|zuo4",
         "包子|bao1 zi5"
       ],
-      "spoken": "hao4 ran2/gei2/xiao2/yu3/kan4/yi2/ge5/guo1 , shuo1/ta1/ju4 you2/hen3/duo1/gong1 neng2 , ke2 yi2/zhu3/mian4 , ye2/ke2 yi3/zuo4/bao1 zi5 .",
+      "spoken": "hao4 ran2/gei2/xiao2 yu3/kan4/yi2/ge5/guo1 , shuo1/ta1/ju4 you2/hen3/duo1/gong1 neng2 , ke2 yi2/zhu3/mian4 , ye2/ke2 yi3/zuo4/bao1 zi5 .",
       "de": "Haoran zeigt Xiaoyu einen Topf mit vielen Funktionen: Man kann darin Nudeln kochen und auch Baozi machen.",
       "lit": "Haoran zeigt Xiaoyu einen Topf und sagt, er hat viele Funktionen, man kann Nudeln kochen und auch Baozi machen."
     },
@@ -166204,10 +166184,9 @@
     },
     {
       "id": "h5-l133-s28",
-      "zh": "小雨说：可是你根本不需要这么多功能。",
+      "zh": "晓雨说：可是你根本不需要这么多功能。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "可是|ke3 shi4",
         "你|ni3",
@@ -166218,7 +166197,7 @@
         "多|duo1",
         "功能|gong1 neng2"
       ],
-      "spoken": "xiao2/yu3/shuo1 : ke3 shi4/ni3/gen1 ben3/bu4/xu1 yao4/zhe4 me5/duo1/gong1 neng2 .",
+      "spoken": "xiao2 yu3/shuo1 : ke3 shi4/ni3/gen1 ben3/bu4/xu1 yao4/zhe4 me5/duo1/gong1 neng2 .",
       "de": "Xiaoyu sagt: Aber so viele Funktionen brauchst du überhaupt nicht.",
       "lit": "Xiaoyu sagt: Aber du brauchst überhaupt nicht so viele Funktionen."
     },
@@ -166251,10 +166230,9 @@
     },
     {
       "id": "h5-l133-s31",
-      "zh": "小雨看了看机器人的价格，说：这简直是在抢钱！",
+      "zh": "晓雨看了看机器人的价格，说：这简直是在抢钱！",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "看|kan4",
         "了|le5",
         "看|kan4",
@@ -166269,7 +166247,7 @@
         "抢|qiang3",
         "钱|qian2"
       ],
-      "spoken": "xiao2/yu3/kan4/le5/kan4/ji1 qi4 ren2/de5/jia4 ge2 , shuo1 : zhe4/jian3 zhi2/shi4/zai4/qiang3/qian2 !",
+      "spoken": "xiao2 yu3/kan4/le5/kan4/ji1 qi4 ren2/de5/jia4 ge2 , shuo1 : zhe4/jian3 zhi2/shi4/zai4/qiang3/qian2 !",
       "de": "Xiaoyu sieht sich den Preis des Roboters an und sagt: Das ist ja geradezu Raub!",
       "lit": "Xiaoyu hat den Preis des Roboters angesehen und sagt: Das ist geradezu Geldrauben!"
     },
@@ -166403,10 +166381,9 @@
     },
     {
       "id": "h5-l133-s38",
-      "zh": "小雨说：面临这么大的压力，你更应该把钱用在店里。",
+      "zh": "晓雨说：面临这么大的压力，你更应该把钱用在店里。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "面临|mian4 lin2",
         "这么|zhe4 me5",
@@ -166423,7 +166400,7 @@
         "店|dian4",
         "里|li3"
       ],
-      "spoken": "xiao2/yu3/shuo1 : mian4 lin2/zhe4 me5/da4/de5/ya1 li4 , ni3/geng4/ying1 gai1/ba3/qian2/yong4/zai4/dian4/li5 .",
+      "spoken": "xiao2 yu3/shuo1 : mian4 lin2/zhe4 me5/da4/de5/ya1 li4 , ni3/geng4/ying1 gai1/ba3/qian2/yong4/zai4/dian4/li5 .",
       "de": "Xiaoyu sagt: Gerade bei so viel Druck solltest du dein Geld lieber in den Laden stecken.",
       "lit": "Xiaoyu sagt: Mit so großem Druck konfrontiert, solltest du noch mehr das Geld im Laden verwenden."
     },
@@ -166452,10 +166429,9 @@
     },
     {
       "id": "h5-l133-s40",
-      "zh": "小雨说：你的钱包也处于一个很危险的阶段。",
+      "zh": "晓雨说：你的钱包也处于一个很危险的阶段。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "你|ni3",
         "的|de5",
@@ -166470,7 +166446,7 @@
         "的|de5",
         "阶段|jie1 duan4"
       ],
-      "spoken": "xiao2/yu3/shuo1 : ni3/de5/qian2/bao1/ye2/chu3 yu2/yi2/ge5/hen3/wei1 xian3/de5/jie1 duan4 .",
+      "spoken": "xiao2 yu3/shuo1 : ni3/de5/qian2/bao1/ye2/chu3 yu2/yi2/ge5/hen3/wei1 xian3/de5/jie1 duan4 .",
       "de": "Xiaoyu sagt: Dein Geldbeutel auch, in einer sehr gefährlichen.",
       "lit": "Xiaoyu sagt: Dein Geldbeutel befindet sich auch in einer sehr gefährlichen Phase."
     },
@@ -166499,16 +166475,15 @@
     },
     {
       "id": "h5-l133-s52",
-      "zh": "小雨说：这还差不多。",
+      "zh": "晓雨说：这还差不多。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "这|zhe4",
         "还|hai2",
         "差不多|cha4 bu5 duo1"
       ],
-      "spoken": "xiao2/yu3/shuo1 : zhe4/hai2/cha4 bu5 duo1 .",
+      "spoken": "xiao2 yu3/shuo1 : zhe4/hai2/cha4 bu5 duo1 .",
       "de": "Xiaoyu sagt: So ist es schon besser.",
       "lit": "Xiaoyu sagt: Das ist noch ungefähr richtig."
     },
@@ -166626,10 +166601,9 @@
     },
     {
       "id": "h5-l133-s46",
-      "zh": "小雨问：那双新鞋也是给店里买的？",
+      "zh": "晓雨问：那双新鞋也是给店里买的？",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "问|wen4",
         "那|na4",
         "双|shuang1",
@@ -166643,7 +166617,7 @@
         "买|mai3",
         "的|de5"
       ],
-      "spoken": "xiao2/yu3/wen4 : na4/shuang1/xin1/xie2/ye3/shi4/gei3/dian4/li5/mai3/de5 ?",
+      "spoken": "xiao2 yu3/wen4 : na4/shuang1/xin1/xie2/ye3/shi4/gei3/dian4/li5/mai3/de5 ?",
       "de": "Xiaoyu fragt: Und die neuen Schuhe sind auch für den Laden?",
       "lit": "Xiaoyu fragt: Jenes Paar neue Schuhe ist auch für den Laden gekauft?"
     },
@@ -167064,15 +167038,14 @@
     },
     {
       "id": "h5-l134-s07",
-      "zh": "介绍他们来的是小雨，这家企业在她的银行开了账户。",
+      "zh": "介绍他们来的是晓雨，这家企业在她的银行开了账户。",
       "words": [
         "介绍|jie4 shao4",
         "他们|ta1 men5",
         "来|lai2",
         "的|de5",
         "是|shi4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "这|zhe4",
         "家|jia1",
         "企业|qi3 ye4",
@@ -167084,7 +167057,7 @@
         "了|le5",
         "账户|zhang4 hu4"
       ],
-      "spoken": "jie4 shao4/ta1 men5/lai2/de5/shi4/xiao2/yu3 , zhe4/jia1/qi3 ye4/zai4/ta1/de5/yin2 hang2/kai1/le5/zhang4 hu4 .",
+      "spoken": "jie4 shao4/ta1 men5/lai2/de5/shi4/xiao2 yu3 , zhe4/jia1/qi3 ye4/zai4/ta1/de5/yin2 hang2/kai1/le5/zhang4 hu4 .",
       "de": "Den Kontakt hat Xiaoyu vermittelt, das Unternehmen hat ein Konto bei ihrer Bank.",
       "lit": "Die sie vorgestellt hat, ist Xiaoyu, dieses Unternehmen hat bei ihrer Bank ein Konto eröffnet."
     },
@@ -169356,10 +169329,9 @@
     },
     {
       "id": "h5-l135-v03",
-      "zh": "小雨说：去大型商场太累，还是在家里休息好。",
+      "zh": "晓雨说：去大型商场太累，还是在家里休息好。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "去|qu4",
         "大型|da4 xing2",
@@ -169374,7 +169346,7 @@
         "休息|xiu1 xi5",
         "好|hao3"
       ],
-      "spoken": "xiao2/yu3/shuo1 : qu4/da4 xing2/shang1 chang3/tai4/lei4 , hai2/shi4/zai4/jia1/li5/xiu1 xi5/hao3 .",
+      "spoken": "xiao2 yu3/shuo1 : qu4/da4 xing2/shang1 chang3/tai4/lei4 , hai2/shi4/zai4/jia1/li5/xiu1 xi5/hao3 .",
       "de": "Xiaoyu sagt: Große Einkaufszentren sind zu anstrengend, lieber erholt man sich zu Hause.",
       "lit": "Xiaoyu sagt: In große Einkaufszentren zu gehen ist zu anstrengend, lieber zu Hause ausruhen ist gut.",
       "of": "h5-l135-s18"
@@ -170529,10 +170501,9 @@
     },
     {
       "id": "h5-l136-v05",
-      "zh": "小雨平时是一个很乐观的人，什么事都不怕。",
+      "zh": "晓雨平时是一个很乐观的人，什么事都不怕。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "平时|ping2 shi2",
         "是|shi4",
         "一|yi1",
@@ -170547,9 +170518,12 @@
         "不|bu4",
         "怕|pa4"
       ],
-      "spoken": "xiao2/yu3/ping2 shi2/shi4/yi2/ge5/hen3/le4 guan1/de5/ren2 , shen2 me5/shi4/dou1/bu2/pa4 .",
+      "spoken": "xiao2 yu3/ping2 shi2/shi4/yi2/ge5/hen3/le4 guan1/de5/ren2 , shen2 me5/shi4/dou1/bu2/pa4 .",
       "de": "Normalerweise ist Xiaoyu ein sehr optimistischer Mensch, der vor nichts Angst hat.",
       "lit": "Xiaoyu ist gewöhnlich ein sehr optimistischer Mensch, vor keiner Sache hat sie Angst.",
+      "alt": [
+        "平时晓雨是一个很乐观的人，什么事都不怕。"
+      ],
       "of": "h5-l136-s18"
     },
     {
@@ -170840,10 +170814,9 @@
     },
     {
       "id": "h5-l136-v12",
-      "zh": "小雨说：你对这件事过于担心了。",
+      "zh": "晓雨说：你对这件事过于担心了。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "你|ni3",
         "对|dui4",
@@ -170854,7 +170827,7 @@
         "担心|dan1 xin1",
         "了|le5"
       ],
-      "spoken": "xiao2/yu3/shuo1 : ni3/dui4/zhe4/jian4/shi4/guo4 yu2/dan1 xin1/le5 .",
+      "spoken": "xiao2 yu3/shuo1 : ni3/dui4/zhe4/jian4/shi4/guo4 yu2/dan1 xin1/le5 .",
       "de": "Xiaoyu sagt: Du machst dir viel zu viele Sorgen um die Sache.",
       "lit": "Xiaoyu sagt: Du machst dir über diese Sache übermäßig Sorgen.",
       "of": "h5-l136-s40"
@@ -171890,10 +171863,9 @@
     },
     {
       "id": "h5-l137-v02",
-      "zh": "小雨说：很多年轻人怕失业，所以不敢多花钱。",
+      "zh": "晓雨说：很多年轻人怕失业，所以不敢多花钱。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "很|hen3",
         "多|duo1",
@@ -171908,7 +171880,7 @@
         "花|hua1",
         "钱|qian2"
       ],
-      "spoken": "xiao2/yu3/shuo1 : hen3/duo1/nian2 qing1/ren2/pa4/shi1 ye4 , suo2 yi3/bu4/gan3/duo1/hua1/qian2 .",
+      "spoken": "xiao2 yu3/shuo1 : hen3/duo1/nian2 qing1/ren2/pa4/shi1 ye4 , suo2 yi3/bu4/gan3/duo1/hua1/qian2 .",
       "de": "Xiaoyu sagt: Viele junge Leute haben Angst vor Arbeitslosigkeit und trauen sich deshalb nicht, viel Geld auszugeben.",
       "lit": "Xiaoyu sagt: Viele junge Menschen fürchten Arbeitslosigkeit, darum wagen sie nicht, viel Geld auszugeben.",
       "of": "h5-l137-s05"
@@ -172042,15 +172014,14 @@
     },
     {
       "id": "h5-l137-v09",
-      "zh": "凭借在银行的经验，小雨给爷爷出了很多好主意。",
+      "zh": "凭借在银行的经验，晓雨给爷爷出了很多好主意。",
       "words": [
         "凭借|ping2 jie4",
         "在|zai4",
         "银行|yin2 hang2",
         "的|de5",
         "经验|jing1 yan4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "给|gei3",
         "爷爷|ye2 ye5",
         "出|chu1",
@@ -172060,7 +172031,7 @@
         "好|hao3",
         "主意|zhu3 yi5"
       ],
-      "spoken": "ping2 jie4/zai4/yin2 hang2/de5/jing1 yan4 , xiao2/yu2/gei3/ye2 ye5/chu1/le5/hen3/duo1/hao2/zhu3 yi5 .",
+      "spoken": "ping2 jie4/zai4/yin2 hang2/de5/jing1 yan4 , xiao2 yu2/gei3/ye2 ye5/chu1/le5/hen3/duo1/hao2/zhu3 yi5 .",
       "de": "Mit ihrer Erfahrung bei der Bank gibt Xiaoyu Opa viele gute Ratschläge.",
       "lit": "Gestützt auf die Erfahrung bei der Bank hat Xiaoyu Opa viele gute Ideen gegeben.",
       "of": "h5-l137-s29"
@@ -173180,13 +173151,12 @@
     },
     {
       "id": "h5-l138-v01",
-      "zh": "星期六晚上，小雨请丽娜去她家吃饭。",
+      "zh": "星期六晚上，晓雨请丽娜去她家吃饭。",
       "words": [
         "星期|xing1 qi1",
         "六|liu4",
         "晚上|wan3 shang5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "请|qing3",
         "丽娜|li4 na4",
         "去|qu4",
@@ -173195,7 +173165,7 @@
         "吃|chi1",
         "饭|fan4"
       ],
-      "spoken": "xing1 qi1/liu4/wan3 shang5 , xiao2/yu2/qing3/li4 na4/qu4/ta1/jia1/chi1/fan4 .",
+      "spoken": "xing1 qi1/liu4/wan3 shang5 , xiao2 yu2/qing3/li4 na4/qu4/ta1/jia1/chi1/fan4 .",
       "de": "Am Samstagabend lädt Xiaoyu Lena zum Essen zu sich ein.",
       "lit": "Samstagabend lädt Xiaoyu Lena ein, zu ihr nach Hause zu gehen und zu essen.",
       "of": "h5-l138-s01"
@@ -173231,10 +173201,9 @@
     },
     {
       "id": "h5-l138-v03",
-      "zh": "小雨说：我不想开店，我喜欢稳定。",
+      "zh": "晓雨说：我不想开店，我喜欢稳定。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "我|wo3",
         "不|bu4",
@@ -173245,7 +173214,7 @@
         "喜欢|xi3 huan5",
         "稳定|wen3 ding4"
       ],
-      "spoken": "xiao2/yu3/shuo1 : wo3/bu4/xiang3/kai1/dian4 , wo2/xi3 huan5/wen3 ding4 .",
+      "spoken": "xiao2 yu3/shuo1 : wo3/bu4/xiang3/kai1/dian4 , wo2/xi3 huan5/wen3 ding4 .",
       "de": "Xiaoyu sagt: Ich will keinen Laden aufmachen, ich mag es sicher.",
       "lit": "Xiaoyu sagt: Ich will keinen Laden eröffnen, ich mag Stabilität.",
       "of": "h5-l138-s09"
@@ -173272,10 +173241,9 @@
     },
     {
       "id": "h5-l138-v05",
-      "zh": "小雨说：在银行工作意味着每天都要很仔细。",
+      "zh": "晓雨说：在银行工作意味着每天都要很仔细。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "在|zai4",
         "银行|yin2 hang2",
@@ -173288,7 +173256,7 @@
         "很|hen3",
         "仔细|zi3 xi4"
       ],
-      "spoken": "xiao2/yu3/shuo1 : zai4/yin2 hang2/gong1 zuo4/yi4 wei4 zhe5/mei3/tian1/dou1/yao4/hen2/zi3 xi4 .",
+      "spoken": "xiao2 yu3/shuo1 : zai4/yin2 hang2/gong1 zuo4/yi4 wei4 zhe5/mei3/tian1/dou1/yao4/hen2/zi3 xi4 .",
       "de": "Xiaoyu sagt: In einer Bank zu arbeiten bedeutet, jeden Tag sehr sorgfältig sein zu müssen.",
       "lit": "Xiaoyu sagt: Bei der Bank arbeiten bedeutet, jeden Tag sehr sorgfältig sein zu müssen.",
       "of": "h5-l138-s17"
@@ -173351,10 +173319,9 @@
     },
     {
       "id": "h5-l138-v09",
-      "zh": "小雨说，浩然从小就好动，坐不住。",
+      "zh": "晓雨说，浩然从小就好动，坐不住。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "浩然|hao4 ran2",
         "从小|cong2 xiao3",
@@ -173365,7 +173332,7 @@
         "不|bu4",
         "住|zhu4"
       ],
-      "spoken": "xiao2/yu3/shuo1 , hao4 ran2/cong2 xiao3/jiu4/hao4/dong4 , zuo4/bu2/zhu4 .",
+      "spoken": "xiao2 yu3/shuo1 , hao4 ran2/cong2 xiao3/jiu4/hao4/dong4 , zuo4/bu2/zhu4 .",
       "de": "Xiaoyu sagt, Haoran sei schon als Kind zappelig gewesen und habe nicht stillsitzen können.",
       "lit": "Xiaoyu sagt, Haoran neigte von klein auf zur Bewegung, konnte nicht sitzen bleiben.",
       "of": "h5-l138-s29"
@@ -174490,10 +174457,9 @@
     },
     {
       "id": "h5-l139-v04",
-      "zh": "小雨最喜欢运用银行的知识帮助家里人。",
+      "zh": "晓雨最喜欢运用银行的知识帮助家里人。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "最|zui4",
         "喜欢|xi3 huan5",
         "运用|yun4 yong4",
@@ -174505,7 +174471,7 @@
         "里|li3",
         "人|ren2"
       ],
-      "spoken": "xiao2/yu3/zui4/xi3 huan5/yun4 yong4/yin2 hang2/de5/zhi1 shi5/bang1 zhu4/jia1/li5/ren2 .",
+      "spoken": "xiao2 yu3/zui4/xi3 huan5/yun4 yong4/yin2 hang2/de5/zhi1 shi5/bang1 zhu4/jia1/li5/ren2 .",
       "de": "Am liebsten nutzt Xiaoyu ihr Bankwissen, um der Familie zu helfen.",
       "lit": "Xiaoyu wendet am liebsten das Wissen der Bank an, um den Familienmitgliedern zu helfen.",
       "of": "h5-l139-s11"
@@ -174576,10 +174542,9 @@
     },
     {
       "id": "h5-l139-v08",
-      "zh": "小雨觉得浩然的人际关系很好，邻居们都愿意帮他。",
+      "zh": "晓雨觉得浩然的人际关系很好，邻居们都愿意帮他。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "觉得|jue2 de5",
         "浩然|hao4 ran2",
         "的|de5",
@@ -174594,7 +174559,7 @@
         "帮|bang1",
         "他|ta1"
       ],
-      "spoken": "xiao2/yu3/jue2 de5/hao4 ran2/de5/ren2 ji4/guan1 xi4/hen2/hao3 , lin2 ju1/men5/dou1/yuan4 yi4/bang1/ta1 .",
+      "spoken": "xiao2 yu3/jue2 de5/hao4 ran2/de5/ren2 ji4/guan1 xi4/hen2/hao3 , lin2 ju1/men5/dou1/yuan4 yi4/bang1/ta1 .",
       "de": "Xiaoyu findet, dass Haoran gut mit Menschen kann; die Nachbarn helfen ihm gern.",
       "lit": "Xiaoyu findet, Haorans zwischenmenschliche Beziehungen sind sehr gut, die Nachbarn sind alle bereit, ihm zu helfen.",
       "of": "h5-l139-s27"
@@ -175803,10 +175768,9 @@
     },
     {
       "id": "h5-l140-v04",
-      "zh": "小雨笑着说：你只有一个不良习惯，就是吃得太多。",
+      "zh": "晓雨笑着说：你只有一个不良习惯，就是吃得太多。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "笑|xiao4",
         "着|zhe5",
         "说|shuo1",
@@ -175823,7 +175787,7 @@
         "太|tai4",
         "多|duo1"
       ],
-      "spoken": "xiao2/yu3/xiao4/zhe5/shuo1 : ni2/zhi2/you3/yi2/ge5/bu4 liang2/xi2 guan4 , jiu4 shi4/chi1/de5/tai4/duo1 .",
+      "spoken": "xiao2 yu3/xiao4/zhe5/shuo1 : ni2/zhi2/you3/yi2/ge5/bu4 liang2/xi2 guan4 , jiu4 shi4/chi1/de5/tai4/duo1 .",
       "de": "Xiaoyu lacht: Du hast nur eine schlechte Angewohnheit, du isst zu viel.",
       "lit": "Xiaoyu sagt lachend: Du hast nur eine schlechte Gewohnheit, nämlich zu viel zu essen.",
       "of": "h5-l140-s11"
@@ -176087,16 +176051,15 @@
     },
     {
       "id": "h5-l141-s04",
-      "zh": "我想向小雨求婚。",
+      "zh": "我想向晓雨求婚。",
       "words": [
         "我|wo3",
         "想|xiang3",
         "向|xiang4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "求婚|qiu2 hun1"
       ],
-      "spoken": "wo2/xiang3/xiang4/xiao2/yu3/qiu2 hun1 .",
+      "spoken": "wo2/xiang3/xiang4/xiao2 yu3/qiu2 hun1 .",
       "de": "Ich will Xiaoyu einen Heiratsantrag machen.",
       "lit": "Ich will Xiaoyu einen Heiratsantrag machen."
     },
@@ -176197,18 +176160,17 @@
     },
     {
       "id": "h5-l141-s10",
-      "zh": "丽娜悄悄地问：小雨知道吗？",
+      "zh": "丽娜悄悄地问：晓雨知道吗？",
       "words": [
         "丽娜|li4 na4",
         "悄悄|qiao1 qiao1",
         "地|de5",
         "问|wen4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "知道|zhi1 dao4",
         "吗|ma5"
       ],
-      "spoken": "li4 na4/qiao1 qiao1/de5/wen4 : xiao2/yu3/zhi1 dao4/ma5 ?",
+      "spoken": "li4 na4/qiao1 qiao1/de5/wen4 : xiao2 yu3/zhi1 dao4/ma5 ?",
       "de": "Lena fragt leise: Weiß Xiaoyu davon?",
       "lit": "Lena fragt leise: Weiß Xiaoyu es?"
     },
@@ -176238,20 +176200,19 @@
     },
     {
       "id": "h5-l141-s12",
-      "zh": "去年春天，浩然追求小雨的时候非常害羞。",
+      "zh": "去年春天，浩然追求晓雨的时候非常害羞。",
       "words": [
         "去年|qu4 nian2",
         "春天|chun1 tian1",
         "浩然|hao4 ran2",
         "追求|zhui1 qiu2",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "的|de5",
         "时候|shi2 hou5",
         "非常|fei1 chang2",
         "害羞|hai4 xiu1"
       ],
-      "spoken": "qu4 nian2/chun1 tian1 , hao4 ran2/zhui1 qiu2/xiao2/yu3/de5/shi2 hou5/fei1 chang2/hai4 xiu1 .",
+      "spoken": "qu4 nian2/chun1 tian1 , hao4 ran2/zhui1 qiu2/xiao2 yu3/de5/shi2 hou5/fei1 chang2/hai4 xiu1 .",
       "de": "Als Haoran im Frühling letzten Jahres um Xiaoyu warb, war er sehr schüchtern.",
       "lit": "Im Frühling letzten Jahres, als Haoran um Xiaoyu warb, war er äußerst schüchtern."
     },
@@ -176277,13 +176238,12 @@
     },
     {
       "id": "h5-l141-s14",
-      "zh": "浩然说：跟小雨谈恋爱以后，我才知道什么是幸福。",
+      "zh": "浩然说：跟晓雨谈恋爱以后，我才知道什么是幸福。",
       "words": [
         "浩然|hao4 ran2",
         "说|shuo1",
         "跟|gen1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "谈|tan2",
         "恋爱|lian4 ai4",
         "以后|yi3 hou4",
@@ -176294,21 +176254,20 @@
         "是|shi4",
         "幸福|xing4 fu2"
       ],
-      "spoken": "hao4 ran2/shuo1 : gen1/xiao2/yu3/tan2/lian4 ai4/yi3 hou4 , wo3/cai2/zhi1 dao4/shen2 me5/shi4/xing4 fu2 .",
+      "spoken": "hao4 ran2/shuo1 : gen1/xiao2 yu3/tan2/lian4 ai4/yi3 hou4 , wo3/cai2/zhi1 dao4/shen2 me5/shi4/xing4 fu2 .",
       "de": "Haoran sagt: Erst seit ich mit Xiaoyu zusammen bin, weiß ich, was Glück ist.",
       "lit": "Haoran sagt: Erst nachdem ich mit Xiaoyu eine Liebesbeziehung geführt habe, weiß ich, was Glück ist."
     },
     {
       "id": "h5-l141-s15",
-      "zh": "他笑着说：追求小雨的时候，我紧张得不会说话。",
+      "zh": "他笑着说：追求晓雨的时候，我紧张得不会说话。",
       "words": [
         "他|ta1",
         "笑|xiao4",
         "着|zhe5",
         "说|shuo1",
         "追求|zhui1 qiu2",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "的|de5",
         "时候|shi2 hou5",
         "我|wo3",
@@ -176318,7 +176277,7 @@
         "会|hui4",
         "说话|shuo1 hua4"
       ],
-      "spoken": "ta1/xiao4/zhe5/shuo1 : zhui1 qiu2/xiao2/yu3/de5/shi2 hou5 , wo2/jin3 zhang1/de5/bu2/hui4/shuo1 hua4 .",
+      "spoken": "ta1/xiao4/zhe5/shuo1 : zhui1 qiu2/xiao2 yu3/de5/shi2 hou5 , wo2/jin3 zhang1/de5/bu2/hui4/shuo1 hua4 .",
       "de": "Er lacht: Als ich um Xiaoyu geworben habe, war ich so nervös, dass ich kein Wort herausbrachte.",
       "lit": "Er sagt lachend: Als ich um Xiaoyu warb, war ich so nervös, dass ich nicht sprechen konnte."
     },
@@ -176370,12 +176329,11 @@
     },
     {
       "id": "h5-l141-s19",
-      "zh": "浩然说：小雨是我唯一想结婚的人。",
+      "zh": "浩然说：晓雨是我唯一想结婚的人。",
       "words": [
         "浩然|hao4 ran2",
         "说|shuo1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "是|shi4",
         "我|wo3",
         "唯一|wei2 yi1",
@@ -176384,7 +176342,7 @@
         "的|de5",
         "人|ren2"
       ],
-      "spoken": "hao4 ran2/shuo1 : xiao2/yu3/shi4/wo3/wei2 yi1/xiang3/jie2 hun1/de5/ren2 .",
+      "spoken": "hao4 ran2/shuo1 : xiao2 yu3/shi4/wo3/wei2 yi1/xiang3/jie2 hun1/de5/ren2 .",
       "de": "Haoran sagt: Xiaoyu ist die Einzige, die ich heiraten will.",
       "lit": "Haoran sagt: Xiaoyu ist der einzige Mensch, den ich heiraten will."
     },
@@ -176409,14 +176367,13 @@
     },
     {
       "id": "h5-l141-s21",
-      "zh": "丽娜想象了一下小雨听到这个消息时的样子，笑了。",
+      "zh": "丽娜想象了一下晓雨听到这个消息时的样子，笑了。",
       "words": [
         "丽娜|li4 na4",
         "想象|xiang3 xiang4",
         "了|le5",
         "一下|yi2 xia4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "听|ting1",
         "到|dao4",
         "这个|zhe4 ge5",
@@ -176427,7 +176384,7 @@
         "笑|xiao4",
         "了|le5"
       ],
-      "spoken": "li4 na4/xiang3 xiang4/le5/yi2 xia4/xiao2/yu3/ting1/dao4/zhe4 ge5/xiao1 xi5/shi2/de5/yang4 zi5 , xiao4/le5 .",
+      "spoken": "li4 na4/xiang3 xiang4/le5/yi2 xia4/xiao2 yu3/ting1/dao4/zhe4 ge5/xiao1 xi5/shi2/de5/yang4 zi5 , xiao4/le5 .",
       "de": "Lena stellt sich vor, wie Xiaoyu schaut, wenn sie davon hört, und lacht.",
       "lit": "Lena hat sich ein wenig vorgestellt, wie Xiaoyu aussieht, wenn sie diese Nachricht hört, und hat gelacht."
     },
@@ -176562,10 +176519,9 @@
     },
     {
       "id": "h5-l141-s29",
-      "zh": "小雨说，以后跟她见面不能再迟到，这是他们的约定。",
+      "zh": "晓雨说，以后跟她见面不能再迟到，这是他们的约定。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "以后|yi3 hou4",
         "跟|gen1",
@@ -176581,26 +176537,25 @@
         "的|de5",
         "约定|yue1 ding4"
       ],
-      "spoken": "xiao2/yu3/shuo1 , yi3 hou4/gen1/ta1/jian4 mian4/bu4/neng2/zai4/chi2 dao4 , zhe4/shi4/ta1 men5/de5/yue1 ding4 .",
+      "spoken": "xiao2 yu3/shuo1 , yi3 hou4/gen1/ta1/jian4 mian4/bu4/neng2/zai4/chi2 dao4 , zhe4/shi4/ta1 men5/de5/yue1 ding4 .",
       "de": "Xiaoyu sagte, er dürfe nie wieder zu spät zu ihr kommen; das ist ihre Abmachung.",
       "lit": "Xiaoyu sagte, künftig dürfe er sich beim Treffen mit ihr nicht wieder verspäten, das ist ihre Vereinbarung."
     },
     {
       "id": "h5-l141-s30",
-      "zh": "从那以后，浩然跟小雨见面从不迟到。",
+      "zh": "从那以后，浩然跟晓雨见面从不迟到。",
       "words": [
         "从|cong2",
         "那|na4",
         "以后|yi3 hou4",
         "浩然|hao4 ran2",
         "跟|gen1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "见面|jian4 mian4",
         "从不|cong2 bu4",
         "迟到|chi2 dao4"
       ],
-      "spoken": "cong2/na4/yi3 hou4 , hao4 ran2/gen1/xiao2/yu3/jian4 mian4/cong2 bu4/chi2 dao4 .",
+      "spoken": "cong2/na4/yi3 hou4 , hao4 ran2/gen1/xiao2 yu3/jian4 mian4/cong2 bu4/chi2 dao4 .",
       "de": "Seitdem kommt Haoran nie zu spät, wenn er Xiaoyu trifft.",
       "lit": "Seit damals verspätet sich Haoran nie, wenn er Xiaoyu trifft."
     },
@@ -176702,7 +176657,7 @@
     },
     {
       "id": "h5-l141-v11",
-      "zh": "他们第一次一起吃饭那天，小雨等了十五分钟。",
+      "zh": "他们第一次一起吃饭那天，晓雨等了十五分钟。",
       "words": [
         "他们|ta1 men5",
         "第|di4",
@@ -176713,15 +176668,14 @@
         "饭|fan4",
         "那|na4",
         "天|tian1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "等|deng3",
         "了|le5",
         "十|shi2",
         "五|wu3",
         "分钟|fen1 zhong1"
       ],
-      "spoken": "ta1 men5/di4/yi1/ci4/yi4 qi3/chi1/fan4/na4/tian1 , xiao2/yu2/deng3/le5/shi2/wu3/fen1 zhong1 .",
+      "spoken": "ta1 men5/di4/yi1/ci4/yi4 qi3/chi1/fan4/na4/tian1 , xiao2 yu2/deng3/le5/shi2/wu3/fen1 zhong1 .",
       "de": "An dem Tag, als sie zum ersten Mal zusammen essen gingen, wartete Xiaoyu fünfzehn Minuten.",
       "lit": "An jenem Tag, als sie das erste Mal zusammen gegessen haben, hat Xiaoyu fünfzehn Minuten gewartet.",
       "of": "h5-l141-s28"
@@ -176794,14 +176748,13 @@
     },
     {
       "id": "h5-l141-s39",
-      "zh": "姥姥对浩然说：小雨是个好姑娘，你要好好对她。",
+      "zh": "姥姥对浩然说：晓雨是个好姑娘，你要好好对她。",
       "words": [
         "姥姥|lao3 lao5",
         "对|dui4",
         "浩然|hao4 ran2",
         "说|shuo1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "是|shi4",
         "个|ge4",
         "好|hao3",
@@ -176812,7 +176765,7 @@
         "对|dui4",
         "她|ta1"
       ],
-      "spoken": "lao3 lao5/dui4/hao4 ran2/shuo1 : xiao2/yu3/shi4/ge4/hao3/gu1 niang5 , ni3/yao4/hao2 hao3/dui4/ta1 .",
+      "spoken": "lao3 lao5/dui4/hao4 ran2/shuo1 : xiao2 yu3/shi4/ge4/hao3/gu1 niang5 , ni3/yao4/hao2 hao3/dui4/ta1 .",
       "de": "Oma hat zu Haoran gesagt: Xiaoyu ist ein gutes Mädchen, sei gut zu ihr.",
       "lit": "Oma sagt zu Haoran: Xiaoyu ist ein gutes Mädchen, du musst sie gut behandeln."
     },
@@ -177218,12 +177171,11 @@
     },
     {
       "id": "h5-l142-s04",
-      "zh": "丽娜说：小雨从来不戴黄金，她喜欢简单的东西。",
+      "zh": "丽娜说：晓雨从来不戴黄金，她喜欢简单的东西。",
       "words": [
         "丽娜|li4 na4",
         "说|shuo1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "从来|cong2 lai2",
         "不|bu4",
         "戴|dai4",
@@ -177234,7 +177186,7 @@
         "的|de5",
         "东西|dong1 xi5"
       ],
-      "spoken": "li4 na4/shuo1 : xiao2/yu3/cong2 lai2/bu2/dai4/huang2 jin1 , ta1/xi3 huan5/jian3 dan1/de5/dong1 xi5 .",
+      "spoken": "li4 na4/shuo1 : xiao2 yu3/cong2 lai2/bu2/dai4/huang2 jin1 , ta1/xi3 huan5/jian3 dan1/de5/dong1 xi5 .",
       "de": "Lena sagt: Xiaoyu trägt nie Gold, sie mag schlichte Sachen.",
       "lit": "Lena sagt: Xiaoyu trägt nie Gold, sie mag einfache Sachen."
     },
@@ -177498,15 +177450,14 @@
     },
     {
       "id": "h5-l142-s19",
-      "zh": "浩然说：我不知道小雨戴多大的，今天是不是白来了？",
+      "zh": "浩然说：我不知道晓雨戴多大的，今天是不是白来了？",
       "words": [
         "浩然|hao4 ran2",
         "说|shuo1",
         "我|wo3",
         "不|bu4",
         "知道|zhi1 dao4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "戴|dai4",
         "多|duo1",
         "大|da4",
@@ -177519,13 +177470,13 @@
         "来|lai2",
         "了|le5"
       ],
-      "spoken": "hao4 ran2/shuo1 : wo3/bu4/zhi1 dao4/xiao2/yu3/dai4/duo1/da4/de5 , jin1 tian1/shi4/bu5/shi4/bai2/lai2/le5 ?",
+      "spoken": "hao4 ran2/shuo1 : wo3/bu4/zhi1 dao4/xiao2 yu3/dai4/duo1/da4/de5 , jin1 tian1/shi4/bu5/shi4/bai2/lai2/le5 ?",
       "de": "Haoran sagt: Ich weiß nicht, welche Größe Xiaoyu trägt. Bin ich heute umsonst hergekommen?",
       "lit": "Haoran sagt: Ich weiß nicht, wie groß Xiaoyu trägt, bin ich heute umsonst gekommen?"
     },
     {
       "id": "h5-l142-s20",
-      "zh": "丽娜说：你没白来。小雨的手指跟我的刚好一样大。",
+      "zh": "丽娜说：你没白来。晓雨的手指跟我的刚好一样大。",
       "words": [
         "丽娜|li4 na4",
         "说|shuo1",
@@ -177533,8 +177484,7 @@
         "没|mei2",
         "白|bai2",
         "来|lai2",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "的|de5",
         "手指|shou3 zhi3",
         "跟|gen1",
@@ -177544,7 +177494,7 @@
         "一样|yi2 yang4",
         "大|da4"
       ],
-      "spoken": "li4 na4/shuo1 : ni3/mei2/bai2/lai2 . xiao2/yu3/de5/shou2 zhi3/gen1/wo3/de5/gang1 hao3/yi2 yang4/da4 .",
+      "spoken": "li4 na4/shuo1 : ni3/mei2/bai2/lai2 . xiao2 yu3/de5/shou2 zhi3/gen1/wo3/de5/gang1 hao3/yi2 yang4/da4 .",
       "de": "Lena sagt: Du bist nicht umsonst gekommen. Xiaoyus Finger ist genau so dick wie meiner.",
       "lit": "Lena sagt: Du bist nicht umsonst gekommen. Xiaoyus Finger und meiner sind gerade gleich groß."
     },
@@ -177705,7 +177655,7 @@
     },
     {
       "id": "h5-l142-s29",
-      "zh": "丽娜说：这也太过分了，小雨要的不是钱。",
+      "zh": "丽娜说：这也太过分了，晓雨要的不是钱。",
       "words": [
         "丽娜|li4 na4",
         "说|shuo1",
@@ -177714,24 +177664,22 @@
         "太|tai4",
         "过分|guo4 fen4",
         "了|le5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "要|yao4",
         "的|de5",
         "不|bu4",
         "是|shi4",
         "钱|qian2"
       ],
-      "spoken": "li4 na4/shuo1 : zhe4/ye3/tai4/guo4 fen4/le5 , xiao2/yu3/yao4/de5/bu2/shi4/qian2 .",
+      "spoken": "li4 na4/shuo1 : zhe4/ye3/tai4/guo4 fen4/le5 , xiao2 yu3/yao4/de5/bu2/shi4/qian2 .",
       "de": "Lena sagt: Das ist doch übertrieben, Xiaoyu geht es nicht ums Geld.",
       "lit": "Lena sagt: Das ist auch zu übertrieben, was Xiaoyu will, ist nicht Geld."
     },
     {
       "id": "h5-l142-s30",
-      "zh": "小雨很敏感，一点儿小事都能看出来，你这几天要小心。",
+      "zh": "晓雨很敏感，一点儿小事都能看出来，你这几天要小心。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "很|hen3",
         "敏感|min3 gan3",
         "一点儿|yi4 dian3 r5",
@@ -177748,7 +177696,7 @@
         "要|yao4",
         "小心|xiao3 xin1"
       ],
-      "spoken": "xiao2/yu2/hen2/min2 gan3 , yi4 dian2 r5/xiao3/shi4/dou1/neng2/kan4/chu1 lai5 , ni3/zhe4/ji3/tian1/yao4/xiao3 xin1 .",
+      "spoken": "xiao2 yu2/hen2/min2 gan3 , yi4 dian2 r5/xiao3/shi4/dou1/neng2/kan4/chu1 lai5 , ni3/zhe4/ji3/tian1/yao4/xiao3 xin1 .",
       "de": "Xiaoyu hat feine Antennen und bemerkt jede Kleinigkeit, sei also in den nächsten Tagen vorsichtig.",
       "lit": "Xiaoyu ist sehr sensibel, selbst eine kleine Sache kann sie erkennen, diese paar Tage musst du vorsichtig sein."
     },
@@ -177889,14 +177837,13 @@
     },
     {
       "id": "h5-l142-s38",
-      "zh": "浩然说：我替小雨谢谢你，你比我还懂她。",
+      "zh": "浩然说：我替晓雨谢谢你，你比我还懂她。",
       "words": [
         "浩然|hao4 ran2",
         "说|shuo1",
         "我|wo3",
         "替|ti4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "谢谢|xie4 xie5",
         "你|ni3",
         "你|ni3",
@@ -177906,13 +177853,13 @@
         "懂|dong3",
         "她|ta1"
       ],
-      "spoken": "hao4 ran2/shuo1 : wo3/ti4/xiao2/yu3/xie4 xie5/ni3 , ni2/bi2/wo3/hai2/dong3/ta1 .",
+      "spoken": "hao4 ran2/shuo1 : wo3/ti4/xiao2 yu3/xie4 xie5/ni3 , ni2/bi2/wo3/hai2/dong3/ta1 .",
       "de": "Haoran sagt: Ich danke dir in Xiaoyus Namen, du verstehst sie noch besser als ich.",
       "lit": "Haoran sagt: Ich danke dir an Xiaoyus Stelle, du verstehst sie noch mehr als ich."
     },
     {
       "id": "h5-l142-s39",
-      "zh": "丽娜说：不客气，以后你要同小雨好好过日子。",
+      "zh": "丽娜说：不客气，以后你要同晓雨好好过日子。",
       "words": [
         "丽娜|li4 na4",
         "说|shuo1",
@@ -177921,17 +177868,16 @@
         "你|ni3",
         "要|yao4",
         "同|tong2",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "好好|hao3 hao3",
         "过|guo4",
         "日子|ri4 zi5"
       ],
-      "spoken": "li4 na4/shuo1 : bu2 ke4 qi5 , yi3 hou4/ni3/yao4/tong2/xiao2/yu2/hao2 hao3/guo4/ri4 zi5 .",
+      "spoken": "li4 na4/shuo1 : bu2 ke4 qi5 , yi3 hou4/ni3/yao4/tong2/xiao2 yu2/hao2 hao3/guo4/ri4 zi5 .",
       "de": "Lena sagt: Gern geschehen, sieh nur zu, dass du mit Xiaoyu ein gutes Leben führst.",
       "lit": "Lena sagt: Sei nicht höflich, künftig musst du mit Xiaoyu gut die Tage verbringen.",
       "alt": [
-        "丽娜说：不客气，你以后要同小雨好好过日子。"
+        "丽娜说：不客气，你以后要同晓雨好好过日子。"
       ]
     },
     {
@@ -178100,11 +178046,10 @@
     },
     {
       "id": "h5-l142-s41",
-      "zh": "晚上小雨给浩然打电话，问他在哪儿，他说在店里。",
+      "zh": "晚上晓雨给浩然打电话，问他在哪儿，他说在店里。",
       "words": [
         "晚上|wan3 shang5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "给|gei3",
         "浩然|hao4 ran2",
         "打电话|da3 dian4 hua4",
@@ -178118,16 +178063,18 @@
         "店|dian4",
         "里|li3"
       ],
-      "spoken": "wan3 shang5/xiao2/yu2/gei3/hao4 ran2/da3 dian4 hua4 , wen4/ta1/zai4/na3 r5 , ta1/shuo1/zai4/dian4/li5 .",
+      "spoken": "wan3 shang5/xiao2 yu2/gei3/hao4 ran2/da3 dian4 hua4 , wen4/ta1/zai4/na3 r5 , ta1/shuo1/zai4/dian4/li5 .",
       "de": "Abends ruft Xiaoyu Haoran an und fragt, wo er ist; er sagt, im Laden.",
-      "lit": "Abends ruft Xiaoyu Haoran an, fragt, wo er ist, er sagt, im Laden."
+      "lit": "Abends ruft Xiaoyu Haoran an, fragt, wo er ist, er sagt, im Laden.",
+      "alt": [
+        "晓雨晚上给浩然打电话，问他在哪儿，他说在店里。"
+      ]
     },
     {
       "id": "h5-l142-s42",
-      "zh": "小雨很敏感，她觉得浩然说话的声音跟平时不一样。",
+      "zh": "晓雨很敏感，她觉得浩然说话的声音跟平时不一样。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "很|hen3",
         "敏感|min3 gan3",
         "她|ta1",
@@ -178141,13 +178088,13 @@
         "不|bu4",
         "一样|yi2 yang4"
       ],
-      "spoken": "xiao2/yu2/hen2/min2 gan3 , ta1/jue2 de5/hao4 ran2/shuo1 hua4/de5/sheng1 yin1/gen1/ping2 shi2/bu4/yi2 yang4 .",
+      "spoken": "xiao2 yu2/hen2/min2 gan3 , ta1/jue2 de5/hao4 ran2/shuo1 hua4/de5/sheng1 yin1/gen1/ping2 shi2/bu4/yi2 yang4 .",
       "de": "Xiaoyu hat ein feines Gespür; sie merkt, dass Haoran anders klingt als sonst.",
       "lit": "Xiaoyu ist sehr sensibel, sie findet, die Stimme, mit der Haoran spricht, ist anders als gewöhnlich."
     },
     {
       "id": "h5-l142-s43",
-      "zh": "浩然把戒指藏在店里，因为小雨从来不去后面的厨房。",
+      "zh": "浩然把戒指藏在店里，因为晓雨从来不去后面的厨房。",
       "words": [
         "浩然|hao4 ran2",
         "把|ba3",
@@ -178157,8 +178104,7 @@
         "店|dian4",
         "里|li3",
         "因为|yin1 wei4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "从来|cong2 lai2",
         "不|bu4",
         "去|qu4",
@@ -178166,13 +178112,13 @@
         "的|de5",
         "厨房|chu2 fang2"
       ],
-      "spoken": "hao4 ran2/ba3/jie4 zhi5/cang2/zai4/dian4/li5 , yin1 wei4/xiao2/yu3/cong2 lai2/bu2/qu4/hou4 mian5/de5/chu2 fang2 .",
+      "spoken": "hao4 ran2/ba3/jie4 zhi5/cang2/zai4/dian4/li5 , yin1 wei4/xiao2 yu3/cong2 lai2/bu2/qu4/hou4 mian5/de5/chu2 fang2 .",
       "de": "Haoran versteckt den Ring im Laden, denn Xiaoyu geht nie in die Küche hinten.",
       "lit": "Haoran versteckt den Ring im Laden, weil Xiaoyu nie in die hintere Küche geht."
     },
     {
       "id": "h5-l142-s44",
-      "zh": "丽娜回家以后想：这个戒指不是黄金的，可是小雨一定会喜欢。",
+      "zh": "丽娜回家以后想：这个戒指不是黄金的，可是晓雨一定会喜欢。",
       "words": [
         "丽娜|li4 na4",
         "回|hui2",
@@ -178186,13 +178132,12 @@
         "黄金|huang2 jin1",
         "的|de5",
         "可是|ke3 shi4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "一定|yi2 ding4",
         "会|hui4",
         "喜欢|xi3 huan5"
       ],
-      "spoken": "li4 na4/hui2/jia1/yi3 hou4/xiang3 : zhe4 ge5/jie4 zhi5/bu2/shi4/huang2 jin1/de5 , ke3 shi4/xiao2/yu3/yi2 ding4/hui4/xi3 huan5 .",
+      "spoken": "li4 na4/hui2/jia1/yi3 hou4/xiang3 : zhe4 ge5/jie4 zhi5/bu2/shi4/huang2 jin1/de5 , ke3 shi4/xiao2 yu3/yi2 ding4/hui4/xi3 huan5 .",
       "de": "Zu Hause denkt Lena: Der Ring ist nicht aus Gold, aber Xiaoyu wird ihn bestimmt mögen.",
       "lit": "Nachdem Lena nach Hause gekommen ist, denkt sie: Dieser Ring ist nicht golden, aber Xiaoyu wird ihn bestimmt mögen."
     },
@@ -178332,7 +178277,7 @@
     },
     {
       "id": "h5-l143-s01",
-      "zh": "星期二中午，浩然没有像平时一样去银行给小雨送包子。",
+      "zh": "星期二中午，浩然没有像平时一样去银行给晓雨送包子。",
       "words": [
         "星期|xing1 qi1",
         "二|er4",
@@ -178345,21 +178290,19 @@
         "去|qu4",
         "银行|yin2 hang2",
         "给|gei3",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "送|song4",
         "包子|bao1 zi5"
       ],
-      "spoken": "xing1 qi1/er4/zhong1 wu3 , hao4 ran2/mei2 you3/xiang4/ping2 shi2/yi2 yang4/qu4/yin2 hang2/gei2/xiao2/yu3/song4/bao1 zi5 .",
+      "spoken": "xing1 qi1/er4/zhong1 wu3 , hao4 ran2/mei2 you3/xiang4/ping2 shi2/yi2 yang4/qu4/yin2 hang2/gei2/xiao2 yu3/song4/bao1 zi5 .",
       "de": "Am Dienstagmittag bringt Haoran Xiaoyu nicht wie sonst Baozi in die Bank.",
       "lit": "Dienstagmittag ist Haoran nicht wie gewöhnlich zur Bank gegangen, um Xiaoyu Baozi zu bringen."
     },
     {
       "id": "h5-l143-s02",
-      "zh": "小雨给他打电话，他说店里太忙，还说星期三晚上也没空。",
+      "zh": "晓雨给他打电话，他说店里太忙，还说星期三晚上也没空。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "给|gei3",
         "他|ta1",
         "打电话|da3 dian4 hua4",
@@ -178378,16 +178321,15 @@
         "没|mei2",
         "空|kong4"
       ],
-      "spoken": "xiao2/yu2/gei3/ta1/da3 dian4 hua4 , ta1/shuo1/dian4/li5/tai4/mang2 , hai2/shuo1/xing1 qi1/san1/wan3 shang5/ye3/mei2/kong4 .",
+      "spoken": "xiao2 yu2/gei3/ta1/da3 dian4 hua4 , ta1/shuo1/dian4/li5/tai4/mang2 , hai2/shuo1/xing1 qi1/san1/wan3 shang5/ye3/mei2/kong4 .",
       "de": "Xiaoyu ruft ihn an; er sagt, im Laden sei zu viel los, und am Mittwochabend habe er auch keine Zeit.",
       "lit": "Xiaoyu ruft ihn an, er sagt, im Laden ist es zu beschäftigt, und sagt noch, Mittwochabend hat er auch keine freie Zeit."
     },
     {
       "id": "h5-l143-s03",
-      "zh": "小雨问：你这几天怎么了？是不是有什么事不想让我知道？",
+      "zh": "晓雨问：你这几天怎么了？是不是有什么事不想让我知道？",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "问|wen4",
         "你|ni3",
         "这|zhe4",
@@ -178407,7 +178349,7 @@
         "我|wo3",
         "知道|zhi1 dao4"
       ],
-      "spoken": "xiao2/yu3/wen4 : ni3/zhe4/ji3/tian1/zen3 me5/le5 ? shi4/bu5/shi4/you3/shen2 me5/shi4/bu4/xiang3/rang4/wo3/zhi1 dao4 ?",
+      "spoken": "xiao2 yu3/wen4 : ni3/zhe4/ji3/tian1/zen3 me5/le5 ? shi4/bu5/shi4/you3/shen2 me5/shi4/bu4/xiang3/rang4/wo3/zhi1 dao4 ?",
       "de": "Xiaoyu fragt: Was ist los mit dir in den letzten Tagen? Gibt es etwas, das ich nicht wissen soll?",
       "lit": "Xiaoyu fragt: Was ist mit dir diese paar Tage? Gibt es irgendeine Sache, von der du nicht willst, dass ich sie weiß?"
     },
@@ -178461,10 +178403,9 @@
     },
     {
       "id": "h5-l143-s06",
-      "zh": "小雨也忍不住了：你要是不想说，就别说了！",
+      "zh": "晓雨也忍不住了：你要是不想说，就别说了！",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "也|ye3",
         "忍|ren3",
         "不|bu4",
@@ -178480,13 +178421,13 @@
         "说|shuo1",
         "了|le5"
       ],
-      "spoken": "xiao2/yu2/ye2/ren3/bu2/zhu4/le5 : ni3/yao4 shi5/bu4/xiang3/shuo1 , jiu4/bie2/shuo1/le5 !",
+      "spoken": "xiao2 yu2/ye2/ren3/bu2/zhu4/le5 : ni3/yao4 shi5/bu4/xiang3/shuo1 , jiu4/bie2/shuo1/le5 !",
       "de": "Auch Xiaoyu kann nicht mehr an sich halten: Wenn du es nicht sagen willst, dann lass es!",
       "lit": "Xiaoyu kann sich auch nicht mehr zurückhalten: Wenn du nicht sagen willst, dann sag eben nichts!"
     },
     {
       "id": "h5-l143-s07",
-      "zh": "浩然心里很矛盾：说，惊喜就没有了；不说，小雨会更生气。",
+      "zh": "浩然心里很矛盾：说，惊喜就没有了；不说，晓雨会更生气。",
       "words": [
         "浩然|hao4 ran2",
         "心里|xin1 li3",
@@ -178499,13 +178440,12 @@
         "了|le5",
         "不|bu4",
         "说|shuo1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "会|hui4",
         "更|geng4",
         "生气|sheng1 qi4"
       ],
-      "spoken": "hao4 ran2/xin1 li2/hen3/mao2 dun4 : shuo1 , jing1 xi3/jiu4/mei2 you3/le5 ; bu4/shuo1 , xiao2/yu3/hui4/geng4/sheng1 qi4 .",
+      "spoken": "hao4 ran2/xin1 li2/hen3/mao2 dun4 : shuo1 , jing1 xi3/jiu4/mei2 you3/le5 ; bu4/shuo1 , xiao2 yu3/hui4/geng4/sheng1 qi4 .",
       "de": "Haoran ist hin- und hergerissen: Sagt er es, ist die Überraschung weg; schweigt er, wird Xiaoyu noch wütender.",
       "lit": "In Haorans Herzen ist ein Widerspruch: Sagt er es, gibt es keine Überraschung mehr; sagt er es nicht, wird Xiaoyu sich noch mehr ärgern."
     },
@@ -178540,10 +178480,9 @@
     },
     {
       "id": "h5-l143-s10",
-      "zh": "小雨挂了电话，浩然拿着手机站了半天，觉得自己很傻。",
+      "zh": "晓雨挂了电话，浩然拿着手机站了半天，觉得自己很傻。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "挂|gua4",
         "了|le5",
         "电话|dian4 hua4",
@@ -178559,26 +178498,25 @@
         "很|hen3",
         "傻|sha3"
       ],
-      "spoken": "xiao2/yu3/gua4/le5/dian4 hua4 , hao4 ran2/na2/zhe5/shou3 ji1/zhan4/le5/ban4 tian1 , jue2 de5/zi4 ji2/hen2/sha3 .",
+      "spoken": "xiao2 yu3/gua4/le5/dian4 hua4 , hao4 ran2/na2/zhe5/shou3 ji1/zhan4/le5/ban4 tian1 , jue2 de5/zi4 ji2/hen2/sha3 .",
       "de": "Xiaoyu legt auf; Haoran steht lange mit dem Handy in der Hand da und kommt sich dumm vor.",
       "lit": "Xiaoyu hat aufgelegt, Haoran hält das Handy und hat lange gestanden, er findet sich selbst sehr dumm."
     },
     {
       "id": "h5-l143-s11",
-      "zh": "他想：要是小雨跟我分手，那怎么办？",
+      "zh": "他想：要是晓雨跟我分手，那怎么办？",
       "words": [
         "他|ta1",
         "想|xiang3",
         "要是|yao4 shi5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "跟|gen1",
         "我|wo3",
         "分手|fen1 shou3",
         "那|na4",
         "怎么办|zen3 me5 ban4"
       ],
-      "spoken": "ta1/xiang3 : yao4 shi5/xiao2/yu3/gen1/wo3/fen1 shou3 , na4/zen3 me5 ban4 ?",
+      "spoken": "ta1/xiang3 : yao4 shi5/xiao2 yu3/gen1/wo3/fen1 shou3 , na4/zen3 me5 ban4 ?",
       "de": "Er denkt: Was, wenn Xiaoyu mit mir Schluss macht?",
       "lit": "Er denkt: Wenn Xiaoyu sich von mir trennt, was mache ich dann?"
     },
@@ -179145,7 +179083,7 @@
     },
     {
       "id": "h5-l143-s36",
-      "zh": "回家的路上，浩然给小雨发了一条短信：对不起，是我不好。",
+      "zh": "回家的路上，浩然给晓雨发了一条短信：对不起，是我不好。",
       "words": [
         "回|hui2",
         "家|jia1",
@@ -179153,8 +179091,7 @@
         "路上|lu4 shang5",
         "浩然|hao4 ran2",
         "给|gei3",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "发|fa1",
         "了|le5",
         "一|yi1",
@@ -179166,16 +179103,15 @@
         "不|bu4",
         "好|hao3"
       ],
-      "spoken": "hui2/jia1/de5/lu4 shang5 , hao4 ran2/gei2/xiao2/yu3/fa1/le5/yi4/tiao2/duan3 xin4 : dui4 bu5 qi3 , shi4/wo3/bu4/hao3 .",
+      "spoken": "hui2/jia1/de5/lu4 shang5 , hao4 ran2/gei2/xiao2 yu3/fa1/le5/yi4/tiao2/duan3 xin4 : dui4 bu5 qi3 , shi4/wo3/bu4/hao3 .",
       "de": "Auf dem Heimweg schickt Haoran Xiaoyu eine Nachricht: Es tut mir leid, es war meine Schuld.",
       "lit": "Auf dem Weg nach Hause hat Haoran Xiaoyu eine Kurznachricht geschickt: Entschuldigung, ich bin nicht gut gewesen."
     },
     {
       "id": "h5-l143-s37",
-      "zh": "小雨很快回了：我也不好，不该在电话里吵。",
+      "zh": "晓雨很快回了：我也不好，不该在电话里吵。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "很|hen3",
         "快|kuai4",
         "回|hui2",
@@ -179191,7 +179127,7 @@
         "里|li3",
         "吵|chao3"
       ],
-      "spoken": "xiao2/yu2/hen3/kuai4/hui2/le5 : wo2/ye3/bu4/hao3 , bu4/gai1/zai4/dian4 hua4/li2/chao3 .",
+      "spoken": "xiao2 yu2/hen3/kuai4/hui2/le5 : wo2/ye3/bu4/hao3 , bu4/gai1/zai4/dian4 hua4/li2/chao3 .",
       "de": "Xiaoyu antwortet schnell: Ich war auch nicht fair, ich hätte am Telefon nicht streiten sollen.",
       "lit": "Xiaoyu hat schnell geantwortet: Ich bin auch nicht gut gewesen, ich hätte am Telefon nicht streiten sollen."
     },
@@ -179219,12 +179155,11 @@
     },
     {
       "id": "h5-l143-s39",
-      "zh": "丽娜给小雨打电话：星期三晚上我请你吃饭，就我们两个人。",
+      "zh": "丽娜给晓雨打电话：星期三晚上我请你吃饭，就我们两个人。",
       "words": [
         "丽娜|li4 na4",
         "给|gei3",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "打电话|da3 dian4 hua4",
         "星期|xing1 qi1",
         "三|san1",
@@ -179240,12 +179175,12 @@
         "个|ge4",
         "人|ren2"
       ],
-      "spoken": "li4 na4/gei2/xiao2/yu2/da3 dian4 hua4 : xing1 qi1/san1/wan3 shang5/wo2/qing2/ni3/chi1/fan4 , jiu4/wo3 men5/liang3/ge5/ren2 .",
+      "spoken": "li4 na4/gei2/xiao2 yu2/da3 dian4 hua4 : xing1 qi1/san1/wan3 shang5/wo2/qing2/ni3/chi1/fan4 , jiu4/wo3 men5/liang3/ge5/ren2 .",
       "de": "Lena ruft Xiaoyu an: Am Mittwochabend lade ich dich zum Essen ein, nur wir beide.",
       "lit": "Lena ruft Xiaoyu an: Mittwochabend lade ich dich zum Essen ein, nur wir zwei Menschen.",
       "alt": [
-        "丽娜给小雨打电话：我星期三晚上请你吃饭，就我们两个人。",
-        "丽娜给小雨打电话：星期三我晚上请你吃饭，就我们两个人。"
+        "丽娜给晓雨打电话：我星期三晚上请你吃饭，就我们两个人。",
+        "丽娜给晓雨打电话：星期三我晚上请你吃饭，就我们两个人。"
       ]
     },
     {
@@ -179369,10 +179304,9 @@
     },
     {
       "id": "h5-l143-s40",
-      "zh": "小雨说：太好了，我正想同你说说浩然的事。",
+      "zh": "晓雨说：太好了，我正想同你说说浩然的事。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "太|tai4",
         "好|hao3",
@@ -179388,7 +179322,7 @@
         "的|de5",
         "事|shi4"
       ],
-      "spoken": "xiao2/yu3/shuo1 : tai4/hao3/le5 , wo3/zheng4/xiang3/tong2/ni3/shuo1/shuo1/hao4 ran2/de5/shi4 .",
+      "spoken": "xiao2 yu3/shuo1 : tai4/hao3/le5 , wo3/zheng4/xiang3/tong2/ni3/shuo1/shuo1/hao4 ran2/de5/shi4 .",
       "de": "Xiaoyu sagt: Sehr gern, ich wollte sowieso mit dir über Haoran reden.",
       "lit": "Xiaoyu sagt: Zu gut, ich will gerade mit dir über Haorans Sache sprechen."
     },
@@ -179460,7 +179394,7 @@
     },
     {
       "id": "h5-l143-v02",
-      "zh": "丽娜很想把秘密告诉小雨，可是她忍住了。",
+      "zh": "丽娜很想把秘密告诉晓雨，可是她忍住了。",
       "words": [
         "丽娜|li4 na4",
         "很|hen3",
@@ -179468,15 +179402,14 @@
         "把|ba3",
         "秘密|mi4 mi4",
         "告诉|gao4 su5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "可是|ke3 shi4",
         "她|ta1",
         "忍|ren3",
         "住|zhu4",
         "了|le5"
       ],
-      "spoken": "li4 na4/hen2/xiang2/ba3/mi4 mi4/gao4 su5/xiao2/yu3 , ke3 shi4/ta1/ren3/zhu4/le5 .",
+      "spoken": "li4 na4/hen2/xiang2/ba3/mi4 mi4/gao4 su5/xiao2 yu3 , ke3 shi4/ta1/ren3/zhu4/le5 .",
       "de": "Lena würde Xiaoyu das Geheimnis am liebsten erzählen, aber sie hält sich zurück.",
       "lit": "Lena will das Geheimnis sehr Xiaoyu sagen, aber sie hat sich zurückgehalten.",
       "of": "h5-l143-s05"
@@ -179662,33 +179595,31 @@
     },
     {
       "id": "h5-l144-s04",
-      "zh": "浩然想：认识小雨完全是偶然的。",
+      "zh": "浩然想：认识晓雨完全是偶然的。",
       "words": [
         "浩然|hao4 ran2",
         "想|xiang3",
         "认识|ren4 shi5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "完全|wan2 quan2",
         "是|shi4",
         "偶然|ou3 ran2",
         "的|de5"
       ],
-      "spoken": "hao4 ran2/xiang3 : ren4 shi5/xiao2/yu3/wan2 quan2/shi4/ou3 ran2/de5 .",
+      "spoken": "hao4 ran2/xiang3 : ren4 shi5/xiao2 yu3/wan2 quan2/shi4/ou3 ran2/de5 .",
       "de": "Haoran denkt: Dass er Xiaoyu kennengelernt hat, war reiner Zufall.",
       "lit": "Haoran denkt: Xiaoyu kennenzulernen war völlig zufällig."
     },
     {
       "id": "h5-l144-s05",
-      "zh": "那天丽娜偶然带小雨来跟大家见面，他一看见她就紧张得不会说话了。",
+      "zh": "那天丽娜偶然带晓雨来跟大家见面，他一看见她就紧张得不会说话了。",
       "words": [
         "那|na4",
         "天|tian1",
         "丽娜|li4 na4",
         "偶然|ou3 ran2",
         "带|dai4",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "来|lai2",
         "跟|gen1",
         "大家|da4 jia1",
@@ -179705,7 +179636,7 @@
         "说话|shuo1 hua4",
         "了|le5"
       ],
-      "spoken": "na4/tian1/li4 na4/ou3 ran2/dai4/xiao2/yu3/lai2/gen1/da4 jia1/jian4 mian4 , ta1/yi2/kan4 jian4/ta1/jiu4/jin3 zhang1/de5/bu2/hui4/shuo1 hua4/le5 .",
+      "spoken": "na4/tian1/li4 na4/ou3 ran2/dai4/xiao2 yu3/lai2/gen1/da4 jia1/jian4 mian4 , ta1/yi2/kan4 jian4/ta1/jiu4/jin3 zhang1/de5/bu2/hui4/shuo1 hua4/le5 .",
       "de": "Damals hat Lena Xiaoyu zufällig mitgebracht, und als er sie sah, war er so nervös, dass er kein Wort herausbrachte.",
       "lit": "An jenem Tag hat Lena Xiaoyu zufällig mitgebracht, um alle zu treffen, sobald er sie sah, war er so nervös, dass er nicht mehr sprechen konnte."
     },
@@ -179769,7 +179700,7 @@
     },
     {
       "id": "h5-l144-s10",
-      "zh": "六点半，丽娜带着小雨走进了饭馆。",
+      "zh": "六点半，丽娜带着晓雨走进了饭馆。",
       "words": [
         "六|liu4",
         "点|dian3",
@@ -179777,23 +179708,21 @@
         "丽娜|li4 na4",
         "带|dai4",
         "着|zhe5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "走|zou3",
         "进|jin4",
         "了|le5",
         "饭馆|fan4 guan3"
       ],
-      "spoken": "liu4/dian3/ban4 , li4 na4/dai4/zhe5/xiao2/yu2/zou3/jin4/le5/fan4 guan3 .",
+      "spoken": "liu4/dian3/ban4 , li4 na4/dai4/zhe5/xiao2 yu2/zou3/jin4/le5/fan4 guan3 .",
       "de": "Um halb sieben kommt Lena mit Xiaoyu ins Restaurant.",
       "lit": "Um halb sieben ist Lena mit Xiaoyu ins Restaurant hineingegangen."
     },
     {
       "id": "h5-l144-s11",
-      "zh": "小雨看见浩然一个人坐在窗户旁边，马上不笑了。",
+      "zh": "晓雨看见浩然一个人坐在窗户旁边，马上不笑了。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "看见|kan4 jian4",
         "浩然|hao4 ran2",
         "一|yi1",
@@ -179808,7 +179737,7 @@
         "笑|xiao4",
         "了|le5"
       ],
-      "spoken": "xiao2/yu3/kan4 jian4/hao4 ran2/yi2/ge5/ren2/zuo4/zai4/chuang1 hu5/pang2 bian1 , ma3 shang4/bu2/xiao4/le5 .",
+      "spoken": "xiao2 yu3/kan4 jian4/hao4 ran2/yi2/ge5/ren2/zuo4/zai4/chuang1 hu5/pang2 bian1 , ma3 shang4/bu2/xiao4/le5 .",
       "de": "Xiaoyu sieht Haoran allein am Fenster sitzen und hört sofort auf zu lächeln.",
       "lit": "Xiaoyu sieht Haoran allein am Fenster sitzen, sofort lacht sie nicht mehr."
     },
@@ -179883,10 +179812,9 @@
     },
     {
       "id": "h5-l144-s15",
-      "zh": "小雨的眼睛里慢慢有了泪水。",
+      "zh": "晓雨的眼睛里慢慢有了泪水。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "的|de5",
         "眼睛|yan3 jing5",
         "里|li3",
@@ -179896,7 +179824,7 @@
         "了|le5",
         "泪水|lei4 shui3"
       ],
-      "spoken": "xiao2/yu3/de5/yan3 jing5/li3/man4/man4/you3/le5/lei4 shui3 .",
+      "spoken": "xiao2 yu3/de5/yan3 jing5/li3/man4/man4/you3/le5/lei4 shui3 .",
       "de": "In Xiaoyus Augen stehen langsam Tränen.",
       "lit": "In Xiaoyus Augen gibt es langsam Tränen."
     },
@@ -179955,10 +179883,9 @@
     },
     {
       "id": "h5-l144-s19",
-      "zh": "小雨来以前，浩然紧张得坐也不是，站也不是。",
+      "zh": "晓雨来以前，浩然紧张得坐也不是，站也不是。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "来|lai2",
         "以前|yi3 qian2",
         "浩然|hao4 ran2",
@@ -179973,17 +179900,16 @@
         "不|bu4",
         "是|shi4"
       ],
-      "spoken": "xiao2/yu3/lai2/yi3 qian2 , hao4 ran2/jin3 zhang1/de5/zuo4/ye3/bu2/shi4 , zhan4/ye3/bu2/shi4 .",
+      "spoken": "xiao2 yu3/lai2/yi3 qian2 , hao4 ran2/jin3 zhang1/de5/zuo4/ye3/bu2/shi4 , zhan4/ye3/bu2/shi4 .",
       "de": "Bevor Xiaoyu kam, war Haoran so nervös, dass er weder sitzen noch stehen konnte.",
       "lit": "Bevor Xiaoyu kam, war Haoran so nervös, dass Sitzen nicht ging und Stehen auch nicht."
     },
     {
       "id": "h5-l144-s20",
-      "zh": "昨天小雨问他星期三有什么事，他说也不是，不说也不是。",
+      "zh": "昨天晓雨问他星期三有什么事，他说也不是，不说也不是。",
       "words": [
         "昨天|zuo2 tian1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "问|wen4",
         "他|ta1",
         "星期|xing1 qi1",
@@ -180002,9 +179928,12 @@
         "不|bu4",
         "是|shi4"
       ],
-      "spoken": "zuo2 tian1/xiao2/yu3/wen4/ta1/xing1 qi1/san1/you3/shen2 me5/shi4 , ta1/shuo1/ye3/bu2/shi4 , bu4/shuo1/ye3/bu2/shi4 .",
+      "spoken": "zuo2 tian1/xiao2 yu3/wen4/ta1/xing1 qi1/san1/you3/shen2 me5/shi4 , ta1/shuo1/ye3/bu2/shi4 , bu4/shuo1/ye3/bu2/shi4 .",
       "de": "Als Xiaoyu ihn gestern fragte, was am Mittwoch sei, wusste er nicht, ob er es sagen sollte oder nicht.",
-      "lit": "Gestern hat Xiaoyu ihn gefragt, was am Mittwoch für eine Sache ist, Sagen ging nicht, Nichtsagen ging auch nicht."
+      "lit": "Gestern hat Xiaoyu ihn gefragt, was am Mittwoch für eine Sache ist, Sagen ging nicht, Nichtsagen ging auch nicht.",
+      "alt": [
+        "晓雨昨天问他星期三有什么事，他说也不是，不说也不是。"
+      ]
     },
     {
       "id": "h5-l144-s21",
@@ -180152,7 +180081,7 @@
     },
     {
       "id": "h5-l144-s28",
-      "zh": "那是一个玉米包子，小雨最喜欢的。",
+      "zh": "那是一个玉米包子，晓雨最喜欢的。",
       "words": [
         "那|na4",
         "是|shi4",
@@ -180160,19 +180089,18 @@
         "个|ge4",
         "玉米|yu4 mi3",
         "包子|bao1 zi5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "最|zui4",
         "喜欢|xi3 huan5",
         "的|de5"
       ],
-      "spoken": "na4/shi4/yi2/ge5/yu4 mi3/bao1 zi5 , xiao2/yu3/zui4/xi3 huan5/de5 .",
+      "spoken": "na4/shi4/yi2/ge5/yu4 mi3/bao1 zi5 , xiao2 yu3/zui4/xi3 huan5/de5 .",
       "de": "Es ist ein Baozi mit Mais, Xiaoyus liebste Sorte.",
       "lit": "Das ist ein Mais-Baozi, der, den Xiaoyu am liebsten mag."
     },
     {
       "id": "h5-l144-s29",
-      "zh": "包子里面有一个戒指，小雨的嘴半天合不上。",
+      "zh": "包子里面有一个戒指，晓雨的嘴半天合不上。",
       "words": [
         "包子|bao1 zi5",
         "里面|li3 mian4",
@@ -180180,8 +180108,7 @@
         "一|yi1",
         "个|ge4",
         "戒指|jie4 zhi5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "的|de5",
         "嘴|zui3",
         "半天|ban4 tian1",
@@ -180189,13 +180116,13 @@
         "不|bu4",
         "上|shang4"
       ],
-      "spoken": "bao1 zi5/li3 mian5/you3/yi2/ge5/jie4 zhi5 , xiao2/yu3/de5/zui3/ban4 tian1/he2/bu2/shang4 .",
+      "spoken": "bao1 zi5/li3 mian5/you3/yi2/ge5/jie4 zhi5 , xiao2 yu3/de5/zui3/ban4 tian1/he2/bu2/shang4 .",
       "de": "Im Baozi steckt ein Ring, und Xiaoyu bleibt der Mund offen stehen.",
       "lit": "Im Baozi ist ein Ring, Xiaoyus Mund geht lange nicht zu."
     },
     {
       "id": "h5-l144-s30",
-      "zh": "浩然问她是不是愿意跟他结婚，小雨笑着说：我愿意。以后吃什么包子，都随你。",
+      "zh": "浩然问她是不是愿意跟他结婚，晓雨笑着说：我愿意。以后吃什么包子，都随你。",
       "words": [
         "浩然|hao4 ran2",
         "问|wen4",
@@ -180207,8 +180134,7 @@
         "跟|gen1",
         "他|ta1",
         "结婚|jie2 hun1",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "笑|xiao4",
         "着|zhe5",
         "说|shuo1",
@@ -180222,7 +180148,7 @@
         "随|sui2",
         "你|ni3"
       ],
-      "spoken": "hao4 ran2/wen4/ta1/shi4/bu5/shi4/yuan4 yi4/gen1/ta1/jie2 hun1 , xiao2/yu3/xiao4/zhe5/shuo1 : wo3/yuan4 yi4 . yi3 hou4/chi1/shen2 me5/bao1 zi5 , dou1/sui2/ni3 .",
+      "spoken": "hao4 ran2/wen4/ta1/shi4/bu5/shi4/yuan4 yi4/gen1/ta1/jie2 hun1 , xiao2 yu3/xiao4/zhe5/shuo1 : wo3/yuan4 yi4 . yi3 hou4/chi1/shen2 me5/bao1 zi5 , dou1/sui2/ni3 .",
       "de": "Haoran fragt, ob sie ihn heiraten will. Xiaoyu lacht: Ja, ich will. Welche Baozi wir künftig essen, entscheidest du.",
       "lit": "Haoran fragt sie, ob sie bereit ist, ihn zu heiraten, Xiaoyu sagt lachend: Ich will. Welche Baozi wir künftig essen, alles folgt dir."
     },
@@ -180250,13 +180176,12 @@
     },
     {
       "id": "h5-l144-s32",
-      "zh": "合影的时候，小雨把戴着戒指的手放在最前面。",
+      "zh": "合影的时候，晓雨把戴着戒指的手放在最前面。",
       "words": [
         "合影|he2 ying3",
         "的|de5",
         "时候|shi2 hou5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "把|ba3",
         "戴|dai4",
         "着|zhe5",
@@ -180268,7 +180193,7 @@
         "最|zui4",
         "前面|qian2 mian4"
       ],
-      "spoken": "he2 ying3/de5/shi2 hou5 , xiao2/yu2/ba3/dai4/zhe5/jie4 zhi5/de5/shou3/fang4/zai4/zui4/qian2 mian5 .",
+      "spoken": "he2 ying3/de5/shi2 hou5 , xiao2 yu2/ba3/dai4/zhe5/jie4 zhi5/de5/shou3/fang4/zai4/zui4/qian2 mian5 .",
       "de": "Beim Gruppenfoto hält Xiaoyu die Hand mit dem Ring ganz nach vorn.",
       "lit": "Beim Gruppenfoto legt Xiaoyu die Hand, an der sie den Ring trägt, ganz nach vorn."
     },
@@ -180365,10 +180290,9 @@
     },
     {
       "id": "h5-l144-s38",
-      "zh": "小雨给她父母打了视频电话，她妈妈在那边也哭了。",
+      "zh": "晓雨给她父母打了视频电话，她妈妈在那边也哭了。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "给|gei3",
         "她|ta1",
         "父母|fu4 mu3",
@@ -180384,7 +180308,7 @@
         "哭|ku1",
         "了|le5"
       ],
-      "spoken": "xiao2/yu2/gei3/ta1/fu4 mu2/da3/le5/shi4 pin2/dian4 hua4 , ta1/ma1 ma5/zai4/na4 bian1/ye3/ku1/le5 .",
+      "spoken": "xiao2 yu2/gei3/ta1/fu4 mu2/da3/le5/shi4 pin2/dian4 hua4 , ta1/ma1 ma5/zai4/na4 bian1/ye3/ku1/le5 .",
       "de": "Xiaoyu ruft ihre Eltern per Video an, und auch ihre Mutter weint am anderen Ende.",
       "lit": "Xiaoyu hat ihren Eltern einen Videoanruf gemacht, ihre Mama hat dort auch geweint."
     },
@@ -180624,14 +180548,13 @@
     },
     {
       "id": "h5-l144-s43",
-      "zh": "回家的路上，小雨一直握着浩然的手。",
+      "zh": "回家的路上，晓雨一直握着浩然的手。",
       "words": [
         "回|hui2",
         "家|jia1",
         "的|de5",
         "路上|lu4 shang5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "一直|yi4 zhi2",
         "握|wo4",
         "着|zhe5",
@@ -180639,7 +180562,7 @@
         "的|de5",
         "手|shou3"
       ],
-      "spoken": "hui2/jia1/de5/lu4 shang5 , xiao2/yu3/yi4 zhi2/wo4/zhe5/hao4 ran2/de5/shou3 .",
+      "spoken": "hui2/jia1/de5/lu4 shang5 , xiao2 yu3/yi4 zhi2/wo4/zhe5/hao4 ran2/de5/shou3 .",
       "de": "Auf dem Heimweg hält Xiaoyu die ganze Zeit Haorans Hand.",
       "lit": "Auf dem Heimweg hält Xiaoyu ununterbrochen Haorans Hand."
     },
@@ -180793,13 +180716,12 @@
     },
     {
       "id": "h5-l145-s01",
-      "zh": "星期四早上，小雨和浩然很早就来到了店里。",
+      "zh": "星期四早上，晓雨和浩然很早就来到了店里。",
       "words": [
         "星期|xing1 qi1",
         "四|si4",
         "早上|zao3 shang5",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "和|he2",
         "浩然|hao4 ran2",
         "很|hen3",
@@ -180811,7 +180733,7 @@
         "店|dian4",
         "里|li3"
       ],
-      "spoken": "xing1 qi1/si4/zao3 shang5 , xiao2/yu3/he2/hao4 ran2/hen2/zao3/jiu4/lai2/dao4/le5/dian4/li5 .",
+      "spoken": "xing1 qi1/si4/zao3 shang5 , xiao2 yu3/he2/hao4 ran2/hen2/zao3/jiu4/lai2/dao4/le5/dian4/li5 .",
       "de": "Am Donnerstagmorgen kommen Xiaoyu und Haoran ganz früh in den Laden.",
       "lit": "Donnerstagmorgen sind Xiaoyu und Haoran sehr früh in den Laden gekommen."
     },
@@ -180842,10 +180764,9 @@
     },
     {
       "id": "h5-l145-s03",
-      "zh": "小雨说：在中国，领了结婚证才算结婚，婚礼可以晚一点儿办。",
+      "zh": "晓雨说：在中国，领了结婚证才算结婚，婚礼可以晚一点儿办。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "在|zai4",
         "中国|zhong1 guo2",
@@ -180862,7 +180783,7 @@
         "一点儿|yi4 dian3 r5",
         "办|ban4"
       ],
-      "spoken": "xiao2/yu3/shuo1 : zai4/zhong1 guo2 , ling3/le5/jie2 hun1/zheng4/cai2/suan4/jie2 hun1 , hun1 li2/ke2 yi2/wan3/yi4 dian3 r5/ban4 .",
+      "spoken": "xiao2 yu3/shuo1 : zai4/zhong1 guo2 , ling3/le5/jie2 hun1/zheng4/cai2/suan4/jie2 hun1 , hun1 li2/ke2 yi2/wan3/yi4 dian3 r5/ban4 .",
       "de": "Xiaoyu sagt: In China ist man erst mit der Urkunde verheiratet, die Feier kann man später machen.",
       "lit": "Xiaoyu sagt: In China zählt man erst als verheiratet, wenn man die Heiratsurkunde abgeholt hat, die Hochzeitsfeier kann man etwas später ausrichten."
     },
@@ -180892,10 +180813,9 @@
     },
     {
       "id": "h5-l145-s05",
-      "zh": "小雨说：我想要一个不大的婚礼，只请家人和好朋友。",
+      "zh": "晓雨说：我想要一个不大的婚礼，只请家人和好朋友。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "我|wo3",
         "想|xiang3",
@@ -180913,7 +180833,7 @@
         "好|hao3",
         "朋友|peng2 you5"
       ],
-      "spoken": "xiao2/yu3/shuo1 : wo2/xiang3/yao4/yi2/ge5/bu2/da4/de5/hun1 li3 , zhi2/qing3/jia1 ren2/he2/hao3/peng2 you5 .",
+      "spoken": "xiao2 yu3/shuo1 : wo2/xiang3/yao4/yi2/ge5/bu2/da4/de5/hun1 li3 , zhi2/qing3/jia1 ren2/he2/hao3/peng2 you5 .",
       "de": "Xiaoyu sagt: Ich möchte eine kleine Feier, nur mit der Familie und guten Freunden.",
       "lit": "Xiaoyu sagt: Ich will eine Hochzeitsfeier, die nicht groß ist, nur Familie und gute Freunde einladen."
     },
@@ -180999,10 +180919,9 @@
     },
     {
       "id": "h5-l145-s10",
-      "zh": "小雨说：新娘才不那么早起床，新郎把包子做好送过来就行。",
+      "zh": "晓雨说：新娘才不那么早起床，新郎把包子做好送过来就行。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "新娘|xin1 niang2",
         "才|cai2",
@@ -181020,7 +180939,7 @@
         "就|jiu4",
         "行|xing2"
       ],
-      "spoken": "xiao2/yu3/shuo1 : xin1 niang2/cai2/bu2/na4 me5/zao2/qi3 chuang2 , xin1 lang2/ba3/bao1 zi5/zuo4/hao3/song4/guo4 lai5/jiu4/xing2 .",
+      "spoken": "xiao2 yu3/shuo1 : xin1 niang2/cai2/bu2/na4 me5/zao2/qi3 chuang2 , xin1 lang2/ba3/bao1 zi5/zuo4/hao3/song4/guo4 lai5/jiu4/xing2 .",
       "de": "Xiaoyu sagt: Die Braut steht bestimmt nicht früh auf; der Bräutigam bringt einfach die fertigen Baozi vorbei.",
       "lit": "Xiaoyu sagt: Die Braut steht gar nicht früh auf, wenn der Bräutigam die Baozi fertig macht und herbringt, genügt es."
     },
@@ -181146,10 +181065,9 @@
     },
     {
       "id": "h5-l145-v12",
-      "zh": "小雨说：婚礼那天，我想请丽娜站在我旁边。",
+      "zh": "晓雨说：婚礼那天，我想请丽娜站在我旁边。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "婚礼|hun1 li3",
         "那|na4",
@@ -181163,14 +181081,14 @@
         "我|wo3",
         "旁边|pang2 bian1"
       ],
-      "spoken": "xiao2/yu3/shuo1 : hun1 li3/na4/tian1 , wo2/xiang2/qing3/li4 na4/zhan4/zai4/wo3/pang2 bian1 .",
+      "spoken": "xiao2 yu3/shuo1 : hun1 li3/na4/tian1 , wo2/xiang2/qing3/li4 na4/zhan4/zai4/wo3/pang2 bian1 .",
       "de": "Xiaoyu sagt: Am Hochzeitstag möchte ich Lena an meiner Seite haben.",
       "lit": "Xiaoyu sagt: An jenem Tag der Hochzeit will ich Lena bitten, neben mir zu stehen.",
       "of": "h5-l145-s13"
     },
     {
       "id": "h5-l145-s17",
-      "zh": "浩然现在住的公寓太小，离小雨的银行也太远。",
+      "zh": "浩然现在住的公寓太小，离晓雨的银行也太远。",
       "words": [
         "浩然|hao4 ran2",
         "现在|xian4 zai4",
@@ -181180,19 +181098,18 @@
         "太|tai4",
         "小|xiao3",
         "离|li2",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "的|de5",
         "银行|yin2 hang2",
         "也|ye3",
         "太|tai4",
         "远|yuan3"
       ],
-      "spoken": "hao4 ran2/xian4 zai4/zhu4/de5/gong1 yu4/tai4/xiao3 , li2/xiao2/yu3/de5/yin2 hang2/ye3/tai4/yuan3 .",
+      "spoken": "hao4 ran2/xian4 zai4/zhu4/de5/gong1 yu4/tai4/xiao3 , li2/xiao2 yu3/de5/yin2 hang2/ye3/tai4/yuan3 .",
       "de": "Haorans jetzige Wohnung ist zu klein und auch zu weit von Xiaoyus Bank entfernt.",
       "lit": "Die Wohnung, in der Haoran jetzt wohnt, ist zu klein, von Xiaoyus Bank ist sie auch zu weit.",
       "alt": [
-        "现在浩然住的公寓太小，离小雨的银行也太远。"
+        "现在浩然住的公寓太小，离晓雨的银行也太远。"
       ]
     },
     {
@@ -181246,10 +181163,9 @@
     },
     {
       "id": "h5-l145-s20",
-      "zh": "小雨坐在阳台上说：以后周末我们就在这儿喝茶，享受生活。",
+      "zh": "晓雨坐在阳台上说：以后周末我们就在这儿喝茶，享受生活。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "坐|zuo4",
         "在|zai4",
         "阳台|yang2 tai2",
@@ -181266,12 +181182,12 @@
         "享受|xiang3 shou4",
         "生活|sheng1 huo2"
       ],
-      "spoken": "xiao2/yu3/zuo4/zai4/yang2 tai2/shang5/shuo1 : yi3 hou4/zhou1 mo4/wo3 men5/jiu4/zai4/zhe4 r5/he1/cha2 , xiang3 shou4/sheng1 huo2 .",
+      "spoken": "xiao2 yu3/zuo4/zai4/yang2 tai2/shang5/shuo1 : yi3 hou4/zhou1 mo4/wo3 men5/jiu4/zai4/zhe4 r5/he1/cha2 , xiang3 shou4/sheng1 huo2 .",
       "de": "Xiaoyu setzt sich auf den Balkon: Am Wochenende trinken wir hier Tee und genießen das Leben.",
       "lit": "Xiaoyu sitzt auf dem Balkon und sagt: Künftig am Wochenende trinken wir eben hier Tee und genießen das Leben.",
       "alt": [
-        "小雨坐在阳台上说：我们以后周末就在这儿喝茶，享受生活。",
-        "小雨坐在阳台上说：以后我们周末就在这儿喝茶，享受生活。"
+        "晓雨坐在阳台上说：我们以后周末就在这儿喝茶，享受生活。",
+        "晓雨坐在阳台上说：以后我们周末就在这儿喝茶，享受生活。"
       ]
     },
     {
@@ -181399,14 +181315,13 @@
     },
     {
       "id": "h5-l145-s27",
-      "zh": "浩然的父母和小雨的父母通了很长时间的电话，两家的关系很快就密切了。",
+      "zh": "浩然的父母和晓雨的父母通了很长时间的电话，两家的关系很快就密切了。",
       "words": [
         "浩然|hao4 ran2",
         "的|de5",
         "父母|fu4 mu3",
         "和|he2",
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "的|de5",
         "父母|fu4 mu3",
         "通|tong1",
@@ -181426,7 +181341,7 @@
         "密切|mi4 qie4",
         "了|le5"
       ],
-      "spoken": "hao4 ran2/de5/fu4 mu3/he2/xiao2/yu3/de5/fu4 mu3/tong1/le5/hen3/chang2/shi2 jian1/de5/dian4 hua4 , liang3/jia1/de5/guan1 xi4/hen3/kuai4/jiu4/mi4 qie4/le5 .",
+      "spoken": "hao4 ran2/de5/fu4 mu3/he2/xiao2 yu3/de5/fu4 mu3/tong1/le5/hen3/chang2/shi2 jian1/de5/dian4 hua4 , liang3/jia1/de5/guan1 xi4/hen3/kuai4/jiu4/mi4 qie4/le5 .",
       "de": "Haorans und Xiaoyus Eltern telefonieren lange miteinander, und die beiden Familien kommen sich gleich näher.",
       "lit": "Haorans Eltern und Xiaoyus Eltern haben sehr lange telefoniert, die Beziehung der zwei Familien ist schnell eng geworden."
     },
@@ -181455,10 +181370,9 @@
     },
     {
       "id": "h5-l145-s29",
-      "zh": "小雨说：这几天的事让我们加深了对彼此的了解。",
+      "zh": "晓雨说：这几天的事让我们加深了对彼此的了解。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "这|zhe4",
         "几|ji3",
@@ -181474,7 +181388,7 @@
         "的|de5",
         "了解|liao3 jie3"
       ],
-      "spoken": "xiao2/yu3/shuo1 : zhe4/ji3/tian1/de5/shi4/rang4/wo3 men5/jia1 shen1/le5/dui4/bi2 ci3/de5/liao2 jie3 .",
+      "spoken": "xiao2 yu3/shuo1 : zhe4/ji3/tian1/de5/shi4/rang4/wo3 men5/jia1 shen1/le5/dui4/bi2 ci3/de5/liao2 jie3 .",
       "de": "Xiaoyu sagt: Durch die letzten Tage verstehen wir einander noch besser.",
       "lit": "Xiaoyu sagt: Die Sachen dieser paar Tage haben uns das Verständnis voneinander vertiefen lassen."
     },
@@ -181547,10 +181461,9 @@
     },
     {
       "id": "h5-l145-s34",
-      "zh": "小雨说：结婚以后，我还是我，我有权利说不。",
+      "zh": "晓雨说：结婚以后，我还是我，我有权利说不。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "结婚|jie2 hun1",
         "以后|yi3 hou4",
@@ -181564,7 +181477,7 @@
         "说|shuo1",
         "不|bu4"
       ],
-      "spoken": "xiao2/yu3/shuo1 : jie2 hun1/yi3 hou4 , wo3/hai2/shi4/wo3 , wo2/you3/quan2 li4/shuo1/bu4 .",
+      "spoken": "xiao2 yu3/shuo1 : jie2 hun1/yi3 hou4 , wo3/hai2/shi4/wo3 , wo2/you3/quan2 li4/shuo1/bu4 .",
       "de": "Xiaoyu sagt: Auch nach der Hochzeit bleibe ich ich, ich habe das Recht, Nein zu sagen.",
       "lit": "Xiaoyu sagt: Nach dem Heiraten bin ich immer noch ich, ich habe das Recht, nein zu sagen."
     },
@@ -181817,10 +181730,9 @@
     },
     {
       "id": "h5-l145-s40",
-      "zh": "小雨说：这次你要是说出来，我就真的生气了。",
+      "zh": "晓雨说：这次你要是说出来，我就真的生气了。",
       "words": [
-        "小|xiao3",
-        "雨|yu3",
+        "晓雨|xiao3 yu3",
         "说|shuo1",
         "这|zhe4",
         "次|ci4",
@@ -181835,7 +181747,7 @@
         "生气|sheng1 qi4",
         "了|le5"
       ],
-      "spoken": "xiao2/yu3/shuo1 : zhe4/ci4/ni3/yao4 shi5/shuo1/chu1 lai5 , wo3/jiu4/zhen1/de5/sheng1 qi4/le5 .",
+      "spoken": "xiao2 yu3/shuo1 : zhe4/ci4/ni3/yao4 shi5/shuo1/chu1 lai5 , wo3/jiu4/zhen1/de5/sheng1 qi4/le5 .",
       "de": "Xiaoyu sagt: Wenn du es diesmal verrätst, werde ich wirklich wütend.",
       "lit": "Xiaoyu sagt: Wenn du es diesmal aussprichst, ärgere ich mich wirklich."
     },

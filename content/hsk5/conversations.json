@@ -28260,7 +28260,7 @@
           "voice": "m"
         },
         "xiaoyu": {
-          "name": "小雨",
+          "name": "晓雨",
           "de": "Xiaoyu",
           "voice": "f"
         }
@@ -30415,13 +30415,12 @@
         {
           "id": "h5-cv30-03",
           "who": "lena",
-          "zh": "等一下，浩然。小雨从来不戴黄金的东西，你忘了吗？",
+          "zh": "等一下，浩然。晓雨从来不戴黄金的东西，你忘了吗？",
           "words": [
             "等|deng3",
             "一下|yi2 xia4",
             "浩然|hao4 ran2",
-            "小|xiao3",
-            "雨|yu3",
+            "晓雨|xiao3 yu3",
             "从来|cong2 lai2",
             "不|bu4",
             "戴|dai4",
@@ -30433,13 +30432,13 @@
             "了|le5",
             "吗|ma5"
           ],
-          "spoken": "deng3/yi2 xia4 , hao4 ran2 . xiao2/yu3/cong2 lai2/bu2/dai4/huang2 jin1/de5/dong1 xi5 , ni3/wang4/le5/ma5 ?",
+          "spoken": "deng3/yi2 xia4 , hao4 ran2 . xiao2 yu3/cong2 lai2/bu2/dai4/huang2 jin1/de5/dong1 xi5 , ni3/wang4/le5/ma5 ?",
           "de": "Moment, Haoran. Xiaoyu trägt nie etwas aus Gold, hast du das vergessen?",
           "lit": "Warte kurz, Haoran. Xiaoyu trägt nie goldene Sachen, hast du es vergessen?",
           "choice": {
             "wrong": [
               {
-                "zh": "好啊，越大越好，小雨一定喜欢。",
+                "zh": "好啊，越大越好，晓雨一定喜欢。",
                 "words": [
                   "好|hao3",
                   "啊|a5",
@@ -30447,12 +30446,11 @@
                   "大|da4",
                   "越|yue4",
                   "好|hao3",
-                  "小|xiao3",
-                  "雨|yu3",
+                  "晓雨|xiao3 yu3",
                   "一定|yi2 ding4",
                   "喜欢|xi3 huan5"
                 ],
-                "spoken": "hao3/a5 , yue4/da4/yue4/hao3 , xiao2/yu3/yi2 ding4/xi3 huan5 .",
+                "spoken": "hao3/a5 , yue4/da4/yue4/hao3 , xiao2 yu3/yi2 ding4/xi3 huan5 .",
                 "de": "Gut, je größer, desto besser, Xiaoyu mag das bestimmt.",
                 "why": "Lena weiß, dass Xiaoyu kein Gold trägt."
               },
@@ -30518,19 +30516,18 @@
         {
           "id": "h5-cv30-06",
           "who": "lena",
-          "zh": "你先想想，小雨平时喜欢什么东西？",
+          "zh": "你先想想，晓雨平时喜欢什么东西？",
           "words": [
             "你|ni3",
             "先|xian1",
             "想想|xiang3 xiang5",
-            "小|xiao3",
-            "雨|yu3",
+            "晓雨|xiao3 yu3",
             "平时|ping2 shi2",
             "喜欢|xi3 huan5",
             "什么|shen2 me5",
             "东西|dong1 xi5"
           ],
-          "spoken": "ni3/xian1/xiang3 xiang5 , xiao2/yu3/ping2 shi2/xi3 huan5/shen2 me5/dong1 xi5 ?",
+          "spoken": "ni3/xian1/xiang3 xiang5 , xiao2 yu3/ping2 shi2/xi3 huan5/shen2 me5/dong1 xi5 ?",
           "de": "Überleg erst mal: Was für Sachen mag Xiaoyu sonst?",
           "lit": "Denk zuerst nach, was für Sachen mag Xiaoyu gewöhnlich?",
           "choice": {
@@ -30686,7 +30683,7 @@
         {
           "id": "h5-cv30-12",
           "who": "lena",
-          "zh": "你没白来，我戴给你看。我的手指跟小雨的刚好一样大。",
+          "zh": "你没白来，我戴给你看。我的手指跟晓雨的刚好一样大。",
           "words": [
             "你|ni3",
             "没|mei2",
@@ -30701,14 +30698,13 @@
             "的|de5",
             "手指|shou3 zhi3",
             "跟|gen1",
-            "小|xiao3",
-            "雨|yu3",
+            "晓雨|xiao3 yu3",
             "的|de5",
             "刚好|gang1 hao3",
             "一样|yi2 yang4",
             "大|da4"
           ],
-          "spoken": "ni3/mei2/bai2/lai2 , wo3/dai4/gei2/ni3/kan4 . wo3/de5/shou2 zhi3/gen1/xiao2/yu3/de5/gang1 hao3/yi2 yang4/da4 .",
+          "spoken": "ni3/mei2/bai2/lai2 , wo3/dai4/gei2/ni3/kan4 . wo3/de5/shou2 zhi3/gen1/xiao2 yu3/de5/gang1 hao3/yi2 yang4/da4 .",
           "de": "Du bist nicht umsonst hier, ich probiere ihn für dich an. Mein Finger ist genau so groß wie Xiaoyus.",
           "lit": "Du bist nicht umsonst gekommen, ich trage ihn dir vor. Mein Finger ist genau so groß wie Xiaoyus.",
           "choice": {
@@ -30728,16 +30724,15 @@
                 "why": "Lena kennt die Größe, sie hat dieselbe wie Xiaoyu."
               },
               {
-                "zh": "你应该先问问小雨。",
+                "zh": "你应该先问问晓雨。",
                 "words": [
                   "你|ni3",
                   "应该|ying1 gai1",
                   "先|xian1",
                   "问问|wen4 wen5",
-                  "小|xiao3",
-                  "雨|yu3"
+                  "晓雨|xiao3 yu3"
                 ],
-                "spoken": "ni3/ying1 gai1/xian1/wen4 wen5/xiao2/yu3 .",
+                "spoken": "ni3/ying1 gai1/xian1/wen4 wen5/xiao2 yu3 .",
                 "de": "Du solltest erst Xiaoyu fragen.",
                 "why": "Dann wäre die Überraschung weg."
               }
@@ -30877,7 +30872,7 @@
         {
           "id": "h5-cv30-17",
           "who": "lena",
-          "zh": "这种说法太过分了。小雨要的不是贵的东西，是你的心。",
+          "zh": "这种说法太过分了。晓雨要的不是贵的东西，是你的心。",
           "words": [
             "这|zhe4",
             "种|zhong3",
@@ -30885,8 +30880,7 @@
             "太|tai4",
             "过分|guo4 fen4",
             "了|le5",
-            "小|xiao3",
-            "雨|yu3",
+            "晓雨|xiao3 yu3",
             "要|yao4",
             "的|de5",
             "不|bu4",
@@ -30899,7 +30893,7 @@
             "的|de5",
             "心|xin1"
           ],
-          "spoken": "zhe4/zhong3/shuo1 fa3/tai4/guo4 fen4/le5 . xiao2/yu3/yao4/de5/bu2/shi4/gui4/de5/dong1 xi5 , shi4/ni3/de5/xin1 .",
+          "spoken": "zhe4/zhong3/shuo1 fa3/tai4/guo4 fen4/le5 . xiao2 yu3/yao4/de5/bu2/shi4/gui4/de5/dong1 xi5 , shi4/ni3/de5/xin1 .",
           "de": "Das ist doch übertrieben. Xiaoyu will nichts Teures, sie will dein Herz.",
           "lit": "Diese Behauptung ist zu übertrieben. Was Xiaoyu will, sind nicht teure Sachen, sondern dein Herz.",
           "choice": {
@@ -31028,11 +31022,10 @@
         {
           "id": "h5-cv30-21",
           "who": "lena",
-          "zh": "浩然，小雨很敏感，这几天你千万别让她看出来。",
+          "zh": "浩然，晓雨很敏感，这几天你千万别让她看出来。",
           "words": [
             "浩然|hao4 ran2",
-            "小|xiao3",
-            "雨|yu3",
+            "晓雨|xiao3 yu3",
             "很|hen3",
             "敏感|min3 gan3",
             "这|zhe4",
@@ -31046,13 +31039,13 @@
             "看|kan4",
             "出来|chu1 lai2"
           ],
-          "spoken": "hao4 ran2 , xiao2/yu2/hen2/min2 gan3 , zhe4/ji3/tian1/ni3/qian1 wan4/bie2/rang4/ta1/kan4/chu1 lai5 .",
+          "spoken": "hao4 ran2 , xiao2 yu2/hen2/min2 gan3 , zhe4/ji3/tian1/ni3/qian1 wan4/bie2/rang4/ta1/kan4/chu1 lai5 .",
           "de": "Haoran, Xiaoyu merkt alles, lass sie in den nächsten Tagen bloß nichts ahnen.",
           "lit": "Haoran, Xiaoyu ist sehr empfindsam, lass sie diese Tage auf keinen Fall etwas merken.",
           "choice": {
             "wrong": [
               {
-                "zh": "浩然，你今天晚上就把戒指给小雨看吧。",
+                "zh": "浩然，你今天晚上就把戒指给晓雨看吧。",
                 "words": [
                   "浩然|hao4 ran2",
                   "你|ni3",
@@ -31062,12 +31055,11 @@
                   "把|ba3",
                   "戒指|jie4 zhi5",
                   "给|gei3",
-                  "小|xiao3",
-                  "雨|yu3",
+                  "晓雨|xiao3 yu3",
                   "看|kan4",
                   "吧|ba5"
                 ],
-                "spoken": "hao4 ran2 , ni3/jin1 tian1/wan3 shang5/jiu4/ba3/jie4 zhi5/gei2/xiao2/yu3/kan4/ba5 .",
+                "spoken": "hao4 ran2 , ni3/jin1 tian1/wan3 shang5/jiu4/ba3/jie4 zhi5/gei2/xiao2 yu3/kan4/ba5 .",
                 "de": "Haoran, zeig Xiaoyu den Ring doch heute Abend.",
                 "why": "Der Antrag soll eine Überraschung bleiben."
               },
@@ -31251,7 +31243,7 @@
         {
           "type": "gap",
           "line": "h5-cv30-12",
-          "gap": 16,
+          "gap": 15,
           "wrong": [
             "随意|sui2 yi4",
             "过分|guo4 fen4"
