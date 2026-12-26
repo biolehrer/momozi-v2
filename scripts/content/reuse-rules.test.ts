@@ -4,7 +4,8 @@ import { checkReuse, followsPattern, patternPieces, type ReuseLevel } from './re
 
 const W = (s: string) => `${s}|x1`
 const S = (lesson: string, n: number, ...words: string[]) => ({ id: `${lesson}-s${n}`, words: words.map(W) })
-const text = (id: string, chars: number) => ({ id, lines: [{ zh: '好'.repeat(chars) }] })
+/** Text mit so vielen Schriftzeichen; seine zwei schriftsprachlichen Bindewörter stehen nur unter words, damit die Länge stimmt */
+const text = (id: string, chars: number, words = ['因此', '此外']) => ({ id, lines: [{ zh: '好'.repeat(chars), words: words.map(W) }] })
 
 /** Stufe mit Lektionen in 2 Einheiten; l1 führt 把 mit Karte g1 ein, l2b und l4 bringen keine neuen Wörter */
 function level(n: number, opts: { later?: number; test?: boolean; podcasts?: number[]; conversations?: number[] } = {}): ReuseLevel {
@@ -136,9 +137,9 @@ describe('checkReuse', () => {
 
   describe('Stufe in zwei Teilen (ab HSK 5)', () => {
     /** HSK 5 aus zwei Teilen wie level(5): Teil 1 endet mit dem Zwischentest, Teil 2 (ids h5-z…) mit dem Abschlusstest */
-    function split(opts: { later?: number; teil2?: boolean; test2?: boolean } = {}): ReuseLevel {
-      const a = level(5, { later: opts.later })
-      const b = JSON.parse(JSON.stringify(level(5, { test: opts.test2 })).replaceAll('h5-', 'h5-z')) as ReuseLevel
+    function split(opts: { later?: number; teil2?: boolean; test2?: boolean; podcasts1?: number[]; podcasts2?: number[] } = {}): ReuseLevel {
+      const a = level(5, { later: opts.later, podcasts: opts.podcasts1 })
+      const b = JSON.parse(JSON.stringify(level(5, { test: opts.test2, podcasts: opts.podcasts2 ?? [20, 20, 20, 30, 30, 30] })).replaceAll('h5-', 'h5-z')) as ReuseLevel
       const t2 = opts.teil2 === false ? [] : b.units.map((u) => ({ ...u, teil: 2 }))
       return {
         ...a,
@@ -174,6 +175,41 @@ describe('checkReuse', () => {
       expect(checkReuse([lv]).problems).toEqual([
         'HSK 5, Teil 2, nur 50 % der Wörter von HSK 5, Teil 1 in Lernsätzen (mindestens 80 %), fehlen etwa: 甲, 乙, 丙, 丁',
       ])
+    })
+
+    it('verlangt das Wachstum über die ganze Stufe und je Teil nur, dass die Texte nicht kürzer werden', () => {
+      expect(checkReuse([split({ teil2: false, podcasts1: [10, 10, 10, 10, 10, 10] })]).problems).toEqual([])
+      expect(checkReuse([split({ podcasts1: [20, 20, 20, 20, 20, 20], podcasts2: [20, 20, 20, 22, 22, 22] })]).problems).toEqual([
+        'HSK 5, Texte werden über die Stufe nicht um 15 % länger: Podcasts: im letzten Drittel von Teil 2 22 Schriftzeichen, im ersten von Teil 1 20',
+      ])
+      expect(checkReuse([split({ podcasts2: [30, 30, 30, 25, 25, 25] })]).problems).toEqual([
+        'HSK 5, Teil 2, Texte werden zum Ende des Teils kürzer: Podcasts: im letzten Drittel 25 Schriftzeichen, im ersten 30',
+      ])
+    })
+
+    it('verlangt, dass Teil 2 nicht kürzer beginnt, als Teil 1 endet', () => {
+      expect(checkReuse([split({ podcasts2: [15, 15, 15, 30, 30, 30] })]).problems).toEqual([
+        'HSK 5, Teil 2 beginnt mit kürzeren Texten, als Teil 1 endet: Podcasts: im ersten Drittel von Teil 2 15 Schriftzeichen, im letzten von Teil 1 20',
+      ])
+    })
+  })
+
+  describe('Register ab HSK 5', () => {
+    it('verlangt in Podcasts und Zeitungsartikeln zwei verschiedene schriftsprachliche Bindewörter', () => {
+      const lv = level(5)
+      lv.podcasts![0] = text('h5-pc1', 10, ['因此', '因此', '但是', '虽然', '而且', '使'])
+      lv.stories = [{ ...text('h5-ar1', 10, ['然而']), form: 'artikel' }, { ...text('h5-st1', 10, []) }]
+      lv.units[0].lessons.push({ id: 'h5-ar1', kind: 'geschichte' }, { id: 'h5-st1', kind: 'geschichte' })
+      expect(checkReuse([lv]).problems).toEqual([
+        'HSK 5, Zeitungsartikel oder Podcast mit weniger als 2 schriftsprachlichen Bindewörtern: h5-ar1 (然而)',
+        'HSK 5, Zeitungsartikel oder Podcast mit weniger als 2 schriftsprachlichen Bindewörtern: h5-pc1 (因此)',
+      ])
+    })
+
+    it('misst das Register vor HSK 5 nicht', () => {
+      const lv = level(4)
+      lv.podcasts![0] = text('h4-pc1', 10, [])
+      expect(checkReuse([lv]).problems).toEqual([])
     })
   })
 
