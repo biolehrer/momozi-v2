@@ -197,7 +197,7 @@
       ],
       "spoken": "xi2 shou3 jian1/zai4/zuo3 bian5 .",
       "de": "Die Toilette ist links.",
-      "of": "h2-l01-s08"
+      "of": "h2-l01-s10"
     },
     {
       "id": "h2-l01-v05",
@@ -299,7 +299,7 @@
       ],
       "spoken": "you4 bian5/you3/yi4/jia1/shu1 dian4 .",
       "de": "Rechts gibt es eine Buchhandlung.",
-      "of": "h2-l01-s16"
+      "of": "h2-l01-s08"
     },
     {
       "id": "h2-l01-v08",
@@ -492,7 +492,7 @@
       ],
       "spoken": "wo3 men5/qu4/you4 bian5/ba5 .",
       "de": "Lass uns nach rechts gehen.",
-      "of": "h2-l01-s24"
+      "of": "h2-l01-s08"
     },
     {
       "id": "h2-l01-v12",
@@ -1167,33 +1167,6 @@
       "de": "Der Bus steht vor der Station."
     },
     {
-      "id": "h2-l03-v04",
-      "zh": "地铁来了！",
-      "words": [
-        "地铁|di4 tie3",
-        "来|lai2",
-        "了|le5"
-      ],
-      "spoken": "di4 tie3/lai2/le5 !",
-      "de": "Die U-Bahn kommt!",
-      "of": "h2-l03-s08"
-    },
-    {
-      "id": "h2-l03-v05",
-      "zh": "我坐地铁去保罗家。",
-      "words": [
-        "我|wo3",
-        "坐|zuo4",
-        "地铁|di4 tie3",
-        "去|qu4",
-        "保罗|bao3 luo2",
-        "家|jia1"
-      ],
-      "spoken": "wo3/zuo4/di4 tie3/qu4/bao3 luo2/jia1 .",
-      "de": "Ich fahre mit der U-Bahn zu Paul.",
-      "of": "h2-l03-s07"
-    },
-    {
       "id": "h2-l03-v06",
       "zh": "坐地铁要十五分钟。",
       "words": [
@@ -1205,8 +1178,7 @@
         "分钟|fen1 zhong1"
       ],
       "spoken": "zuo4/di4 tie3/yao4/shi2/wu3/fen1 zhong1 .",
-      "de": "Mit der U-Bahn braucht man fünfzehn Minuten.",
-      "of": "h2-l03-s09"
+      "de": "Mit der U-Bahn braucht man fünfzehn Minuten."
     },
     {
       "id": "h2-l03-s13",
@@ -1529,21 +1501,6 @@
       "spoken": "ba4 ba5 , gei3/li4 na4/kai1/men2 !",
       "de": "Papa, mach Lena die Tür auf!",
       "of": "h2-l04-s01"
-    },
-    {
-      "id": "h2-l04-v02",
-      "zh": "到了车站给我打电话。",
-      "words": [
-        "到|dao4",
-        "了|le5",
-        "车站|che1 zhan4",
-        "给|gei3",
-        "我|wo3",
-        "打电话|da3 dian4 hua4"
-      ],
-      "spoken": "dao4/le5/che1 zhan4/gei2/wo2/da3 dian4 hua4 .",
-      "de": "Ruf mich an, wenn du an der Haltestelle bist.",
-      "of": "h2-l04-s02"
     },
     {
       "id": "h2-l04-v03",
@@ -2110,7 +2067,7 @@
       ],
       "spoken": "wo3/yao4/hei1 se4/de5 .",
       "de": "Ich nehme die schwarze.",
-      "of": "h2-l05-s08"
+      "of": "h2-l05-s13"
     },
     {
       "id": "h2-l05-s15",
@@ -2200,7 +2157,7 @@
       "spoken": "you3/bai2 se4/de5/ma5 ?",
       "de": "Gibt es die auch in Weiß?",
       "lit": "Gibt es weiße?",
-      "of": "h2-l05-s16"
+      "of": "h2-l05-s12"
     },
     {
       "id": "h2-l05-v07",
@@ -2214,7 +2171,7 @@
       ],
       "spoken": "wo3/bu2/yao4/hong2 se4/de5 .",
       "de": "Die rote möchte ich nicht.",
-      "of": "h2-l05-s10"
+      "of": "h2-l05-s08"
     },
     {
       "id": "h2-l05-s20",
@@ -2436,7 +2393,7 @@
       ],
       "spoken": "bai2 se4/de5/tai4/gui4/le5 .",
       "de": "Die weiße ist zu teuer.",
-      "of": "h2-l05-s30"
+      "of": "h2-l05-s12"
     },
     {
       "id": "h2-l05-v12",
@@ -2449,7 +2406,7 @@
       ],
       "spoken": "hong2 se4/de5/duo1 shao5/qian2 ?",
       "de": "Was kostet die rote?",
-      "of": "h2-l05-s12"
+      "of": "h2-l05-s30"
     },
     {
       "id": "h2-l06-s01",
@@ -3031,21 +2988,6 @@
       "of": "h2-l06-s26"
     },
     {
-      "id": "h2-l06-v12",
-      "zh": "我们去商场看一下吧。",
-      "words": [
-        "我们|wo3 men5",
-        "去|qu4",
-        "商场|shang1 chang3",
-        "看|kan4",
-        "一下|yi2 xia4",
-        "吧|ba5"
-      ],
-      "spoken": "wo3 men5/qu4/shang1 chang3/kan4/yi2 xia4/ba5 .",
-      "de": "Lass uns kurz im Kaufhaus nachsehen.",
-      "of": "h2-l06-s28"
-    },
-    {
       "id": "h2-l07-s01",
       "zh": "我想买一条裤子。",
       "words": [
@@ -3385,7 +3327,7 @@
       ],
       "spoken": "zhe4/tiao2/ku4 zi5/bi3/na4/tiao2/gui4/yi4 dian3 r5 .",
       "de": "Diese Hose ist etwas teurer als die da.",
-      "of": "h2-l07-s12"
+      "of": "h2-l07-s13"
     },
     {
       "id": "h2-l07-v07",
@@ -3617,7 +3559,7 @@
       ],
       "spoken": "zhe4/tiao2/ku4 zi5/mei2 you3/na4/tiao2/gui4 .",
       "de": "Diese Hose ist nicht so teuer wie die da.",
-      "of": "h2-l07-s23"
+      "of": "h2-l07-s02"
     },
     {
       "id": "h2-l07-v12",
@@ -3727,7 +3669,7 @@
       ],
       "spoken": "wo2/gei3/ge1 ge5/mai3/le5/yi4/tiao2/ku4 zi5 .",
       "de": "Ich habe meinem Bruder eine Hose gekauft.",
-      "of": "h2-l07-s29"
+      "of": "h2-l07-s01"
     },
     {
       "id": "h2-l07-v14",
@@ -4892,7 +4834,7 @@
       ],
       "spoken": "ni3/hui4/da3/lan2 qiu2/ma5 ?",
       "de": "Kannst du Basketball spielen?",
-      "of": "h2-l09-s12"
+      "of": "h2-l09-s08"
     },
     {
       "id": "h2-l09-v10",
@@ -5998,20 +5940,6 @@
       ],
       "spoken": "wo3/bu2/hui4/tiao4 wu3 .",
       "de": "Ich kann nicht tanzen."
-    },
-    {
-      "id": "h2-l12-v01",
-      "zh": "你会唱歌吗？",
-      "words": [
-        "你|ni3",
-        "会|hui4",
-        "唱|chang4",
-        "歌|ge1",
-        "吗|ma5"
-      ],
-      "spoken": "ni3/hui4/chang4/ge1/ma5 ?",
-      "de": "Kannst du singen?",
-      "of": "h2-l12-s02"
     },
     {
       "id": "h2-l12-v02",
@@ -7962,7 +7890,7 @@
       ],
       "spoken": "wo2/xi3 huan5/he1/hong2 cha2 .",
       "de": "Ich trinke gern Schwarztee.",
-      "of": "h2-l16-s08"
+      "of": "h2-l16-s10"
     },
     {
       "id": "h2-l16-v04",
@@ -8065,7 +7993,7 @@
       ],
       "spoken": "wo3/hai2 shi5/he1/hong2 cha2/ba5 .",
       "de": "Ich nehme doch lieber Schwarztee.",
-      "of": "h2-l16-s15"
+      "of": "h2-l16-s10"
     },
     {
       "id": "h2-l16-v06",
@@ -8151,7 +8079,7 @@
       ],
       "spoken": "li4 na4/gei3/hao4 ran2/mai3/le5/yi4 xie1/lv4 cha2 .",
       "de": "Lena hat Haoran etwas grünen Tee gekauft.",
-      "of": "h2-l16-s20"
+      "of": "h2-l16-s08"
     },
     {
       "id": "h2-l16-s23",
@@ -8933,7 +8861,7 @@
       ],
       "spoken": "ni2/you2/ben3 zi5/ma5 ?",
       "de": "Hast du ein Heft?",
-      "of": "h2-l18-s03"
+      "of": "h2-l18-s02"
     },
     {
       "id": "h2-l18-v02",
@@ -9654,8 +9582,7 @@
         "记得|ji4 de5"
       ],
       "spoken": "zhe4 xie1/ci2/wo3/dou1/ji4 de5 .",
-      "de": "Diese Wörter kenne ich alle noch.",
-      "of": "h2-l19-s12"
+      "de": "Diese Wörter kenne ich alle noch."
     },
     {
       "id": "h2-l19-v05",
@@ -10017,8 +9944,7 @@
         "中学|zhong1 xue2"
       ],
       "spoken": "bao3 luo2/de5/er2 zi5/zai4/shang4/zhong1 xue2 .",
-      "de": "Pauls Sohn geht in die Mittelschule.",
-      "of": "h2-l20-s01"
+      "de": "Pauls Sohn geht in die Mittelschule."
     },
     {
       "id": "h2-l20-s06",
@@ -10425,7 +10351,7 @@
       ],
       "spoken": "ye2 ye5/zai4/jia1/deng2/wo3 men5 .",
       "de": "Opa wartet zu Hause auf uns.",
-      "of": "h2-l21-s04"
+      "of": "h2-l21-s03"
     },
     {
       "id": "h2-l21-s08",
@@ -10620,7 +10546,7 @@
       ],
       "spoken": "nai3 nai5/qi1/shi2/duo1/sui4/le5 .",
       "de": "Oma ist über siebzig.",
-      "of": "h2-l21-s09"
+      "of": "h2-l21-s04"
     },
     {
       "id": "h2-l21-v04",
@@ -10634,7 +10560,7 @@
       ],
       "spoken": "na4 ge5/nv3 hai2 r5/wu3/sui4/duo1 .",
       "de": "Das Mädchen da ist gut fünf Jahre alt.",
-      "of": "h2-l21-s10"
+      "of": "h2-l21-s13"
     },
     {
       "id": "h2-l21-v05",
@@ -10845,7 +10771,7 @@
       ],
       "spoken": "ta1/zhang4 fu5/shi4/lao3 shi1 .",
       "de": "Ihr Mann ist Lehrer.",
-      "of": "h2-l22-s02"
+      "of": "h2-l22-s04"
     },
     {
       "id": "h2-l22-v02",
@@ -10859,7 +10785,7 @@
       ],
       "spoken": "ni3/qi1 zi5/zuo4/shen2 me5/gong1 zuo4 ?",
       "de": "Was macht deine Frau beruflich?",
-      "of": "h2-l22-s03"
+      "of": "h2-l22-s02"
     },
     {
       "id": "h2-l22-s08",
@@ -11344,7 +11270,7 @@
       ],
       "spoken": "wai4 mian5/you2/hen3/duo1/xiao3 hai2 r5 .",
       "de": "Draußen sind viele Kinder.",
-      "of": "h2-l23-s02"
+      "of": "h2-l23-s01"
     },
     {
       "id": "h2-l23-v02",
@@ -12213,7 +12139,7 @@
       ],
       "spoken": "hui2 lai5/de5/shi2 hou5 , yi3 jing1/shi2/yi1/dian3/duo1/le5 .",
       "de": "Als wir zurückkamen, war es schon nach elf.",
-      "of": "h2-l24-s23"
+      "of": "h2-l24-s04"
     },
     {
       "id": "h2-l25-s01",
@@ -13050,21 +12976,6 @@
       "of": "h2-l26-s08"
     },
     {
-      "id": "h2-l26-v04",
-      "zh": "我们是坐地铁来的。",
-      "words": [
-        "我们|wo3 men5",
-        "是|shi4",
-        "坐|zuo4",
-        "地铁|di4 tie3",
-        "来|lai2",
-        "的|de5"
-      ],
-      "spoken": "wo3 men5/shi4/zuo4/di4 tie3/lai2/de5 .",
-      "de": "Wir sind mit der U-Bahn gekommen.",
-      "of": "h2-l26-s10"
-    },
-    {
       "id": "h2-l26-s15",
       "zh": "请写一下您的姓名。",
       "words": [
@@ -13438,21 +13349,6 @@
       "spoken": "zhe4/liang3/wei4/shi4/wo3/de5/lao3 shi1 .",
       "de": "Die beiden hier sind meine Lehrer.",
       "of": "h2-l26-s28"
-    },
-    {
-      "id": "h2-l26-v09",
-      "zh": "你们是怎么来机场的？",
-      "words": [
-        "你们|ni3 men5",
-        "是|shi4",
-        "怎么|zen3 me5",
-        "来|lai2",
-        "机场|ji1 chang3",
-        "的|de5"
-      ],
-      "spoken": "ni3 men5/shi4/zen3 me5/lai2/ji1 chang3/de5 ?",
-      "de": "Wie seid ihr zum Flughafen gekommen?",
-      "of": "h2-l26-s30"
     },
     {
       "id": "h2-l27-s01",
@@ -15092,21 +14988,6 @@
       "of": "h2-l28-s17"
     },
     {
-      "id": "h2-l28-v04",
-      "zh": "这是我买的书。",
-      "words": [
-        "这|zhe4",
-        "是|shi4",
-        "我|wo3",
-        "买|mai3",
-        "的|de5",
-        "书|shu1"
-      ],
-      "spoken": "zhe4/shi4/wo2/mai3/de5/shu1 .",
-      "de": "Das ist das Buch, das ich gekauft habe.",
-      "of": "h2-l28-s16"
-    },
-    {
       "id": "h2-l28-s23",
       "zh": "星期六我们在保罗家给丽娜过生日。",
       "words": [
@@ -16161,23 +16042,6 @@
       "spoken": "wo3 men5/zai4/gong1 yuan2/li5/zou3/le5/liang3/ge5/xiao3 shi2 .",
       "de": "Wir sind zwei Stunden im Park spazieren gegangen.",
       "lit": "Wir sind im Park zwei Stunden gegangen."
-    },
-    {
-      "id": "h2-l30-v05",
-      "zh": "学校里的花都开了。",
-      "words": [
-        "学校|xue2 xiao4",
-        "里|li3",
-        "的|de5",
-        "花|hua1",
-        "都|dou1",
-        "开|kai1",
-        "了|le5"
-      ],
-      "spoken": "xue2 xiao4/li5/de5/hua1/dou1/kai1/le5 .",
-      "de": "An der Uni blühen alle Blumen.",
-      "lit": "Die Blumen in der Uni sind alle aufgegangen.",
-      "of": "h2-l30-s14"
     },
     {
       "id": "h2-l30a-s01",

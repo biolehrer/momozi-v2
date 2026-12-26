@@ -65,6 +65,13 @@ export interface Lesson {
    * geübt wird; danach wechseln sie sich beim Wiederholen mit ihrem Satz ab (variantIndex). Optional, fehlt: keine.
    */
   variants?: string[]
+  /**
+   * Bunte Sätze (ohne `of`): frei gemischt aus allem, was man bis zum Ende ihres Teils gelernt hat, mit anderen Figuren,
+   * Orten und Situationen. Sie brauchen keinen Platz im Teil (kommen dort nur, wenn Zeit bleibt) und haben keine eigene
+   * Karte in der Lernkartei: Wird ein Satz wiederholt, treten sie und andere gelernte Sätze mit seinem Lernwort an seine
+   * Stelle (kinIndex), damit Wiederholen bunt bleibt. Optional, fehlt: keine.
+   */
+  fresh?: string[]
   /** Wörter, deren Zeichen in dieser Lektion geschrieben werden (Schreibübung folgt) */
   write?: string[]
   /** Lückenübungen; jede gehört zum Teil, der ihren Satz enthält */
@@ -87,10 +94,11 @@ export interface LessonPart {
   practice?: string[]
   review?: string[]
   variants?: string[]
+  fresh?: string[]
 }
 
 /** Listen, die die Teile einer Lektion unter sich aufteilen (in dieser Reihenfolge geprüft und angezeigt) */
-export const PART_LISTS = ['words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'variants'] as const
+export const PART_LISTS = ['words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'variants', 'fresh'] as const
 
 /** Teil einer Lektion mit allen Listen und seinen Lückenübungen */
 export type Part = Required<LessonPart> & { drills: Drill[] }
@@ -1434,6 +1442,7 @@ export function partsOf(lesson: Pick<Lesson, (typeof PART_LISTS)[number] | 'dril
     practice: p.practice ?? [],
     review: p.review ?? [],
     variants: p.variants ?? [],
+    fresh: p.fresh ?? [],
     drills: [],
   }))
   for (const d of lesson.drills ?? []) {
@@ -1473,6 +1482,68 @@ export function variantIndex(path: readonly PathLesson[], sentence: (id: string)
 /** Abwandlungen, die man bis zum Teil `part` der Lektion an Stelle `lesson` erreicht hat (einschließlich) */
 export function variantsReached(refs: readonly VariantRef[] | undefined, lesson: number, part = Infinity): string[] {
   return (refs ?? []).filter((r) => r.lesson < lesson || (r.lesson === lesson && r.part <= part)).map((r) => r.id)
+}
+
+/** So viele Stellvertreter merkt sich kinIndex je Satz höchstens (bunte Sätze zuerst, dann nach Stelle im Pfad) */
+export const KIN_MAX = 24
+
+/**
+ * Stellvertreter je Lern- und Übungssatz, in Pfad-Reihenfolge: andere gelernte Sätze, die beim Wiederholen an seine
+ * Stelle treten können und dann für ihn zählen (setup.ts, variantRotation). So kommt beim Wiederholen nicht immer
+ * derselbe Satz, sondern dasselbe Lernziel in anderen Sätzen. Steht der Satz für eine Grammatikregel (sentencesByGrammar),
+ * sind es die anderen Sätze dieser Regel (ihre Lern- und Beispielsätze, `practiceOf`); sonst die Lern-, Übungs- und
+ * bunten Sätze (`fresh`), die eines seiner Lernwörter enthalten (neue Wörter seiner Lektion, ohne Namen). Abwandlungen
+ * gehören nicht dazu (variantIndex), Sätze ohne Lernwort haben keine.
+ */
+export function kinIndex(
+  path: readonly PathLesson[],
+  sentence: (id: string) => Sentence | undefined,
+  examplesOf: (grammarId: string) => readonly string[] | undefined,
+  practiceOf: (grammarId: string) => readonly string[] | undefined = () => undefined,
+  isName: (key: string) => boolean = () => false,
+): Map<string, VariantRef[]> {
+  /** wo ein Lern-, Übungs- oder bunter Satz zuerst steht */
+  const at = new Map<string, VariantRef>()
+  const fresh = new Set<string>()
+  for (const lesson of path)
+    partsOf(lesson).forEach((p, part) => {
+      for (const id of [...p.sentences, ...p.practice, ...p.fresh]) if (!at.has(id)) at.set(id, { id, lesson: lesson.index, part })
+      p.fresh.forEach((id) => fresh.add(id))
+    })
+  const byWord = new Map<string, string[]>()
+  for (const id of at.keys()) for (const k of new Set(sentence(id)?.words ?? [])) byWord.set(k, [...(byWord.get(k) ?? []), id])
+  /** Regel je Satz und Sätze je Regel */
+  const ruleOf = new Map<string, string>()
+  const members = new Map<string, Set<string>>()
+  for (const lesson of path) {
+    if (lesson.kind !== 'neu') continue
+    for (const g of sentencesByGrammar(lesson, examplesOf).groups) {
+      const set = members.get(g.grammar) ?? new Set<string>()
+      for (const id of [...g.sentences, ...(examplesOf(g.grammar) ?? []), ...(practiceOf(g.grammar) ?? [])]) set.add(id)
+      members.set(g.grammar, set)
+      for (const id of g.sentences) ruleOf.set(id, g.grammar)
+    }
+  }
+  const out = new Map<string, VariantRef[]>()
+  for (const lesson of path) {
+    if (lesson.kind !== 'neu') continue
+    const learnWords = new Set(newWordsOf(lesson).filter((k) => !isName(k)))
+    for (const id of introducedSentencesOf(lesson)) {
+      const rule = ruleOf.get(id)
+      let ids: Iterable<string>
+      if (rule) ids = members.get(rule) ?? []
+      else {
+        const learn = (sentence(id)?.words ?? []).filter((k) => learnWords.has(k))
+        ids = new Set(learn.flatMap((k) => byWord.get(k) ?? []))
+      }
+      const refs = [...ids].filter((x) => x !== id && at.has(x) && !sentence(x)?.of).map((x) => at.get(x)!)
+      const order = (r: VariantRef) => r.lesson * 1000 + r.part
+      refs.sort((a, b) => Number(fresh.has(b.id)) - Number(fresh.has(a.id)) || order(a) - order(b))
+      const kept = refs.slice(0, KIN_MAX).sort((a, b) => order(a) - order(b))
+      if (kept.length) out.set(id, kept)
+    }
+  }
+  return out
 }
 
 /** Mindestzahl eigener Lernsätze je Grammatikpunkt einer Lektion (geprüft in scripts/content/course-rules.ts) */

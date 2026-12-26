@@ -88,11 +88,11 @@ export function checkWordExamples(file: string, data: unknown, ctx: ExampleConte
   /** Lektion, die ein Wort einführt */
   const lessonOf = new Map<string, PathLesson>()
   for (const lesson of ctx.path) for (const part of partsOf(lesson)) for (const k of [...part.words, ...part.extra]) if (!lessonOf.has(k)) lessonOf.set(k, lesson)
-  /** Sätze einer Lektion (Lern-, Übungssätze, Abwandlungen) ohne Satzzeichen */
+  /** Sätze einer Lektion (Lern-, Übungssätze, Abwandlungen, bunte Sätze) ohne Satzzeichen */
   const lessonSentences = (lesson: PathLesson) =>
     new Set(
       partsOf(lesson)
-        .flatMap((x) => [...x.sentences, ...x.practice, ...x.variants])
+        .flatMap((x) => [...x.sentences, ...x.practice, ...x.variants, ...x.fresh])
         .map((id) => ctx.sentences.get(id)?.zh)
         .filter((zh): zh is string => !!zh)
         .map(plainHanzi),

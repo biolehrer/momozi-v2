@@ -75,11 +75,11 @@ export const LONG = 18
 /** Fürwörter zählen nicht als neuer Partner: 我在医院工作 und 他在医院工作 zeigen dasselbe */
 const PRONOUNS = new Set(['我', '你', '他', '她', '它', '您', '我们', '你们', '他们', '她们', '它们', '咱们'])
 
-/** Reihenfolge, in der der Pfad die Sätze einführt: Lektion für Lektion, Teil für Teil (Lern-, Übungssätze, Abwandlungen) */
+/** Reihenfolge, in der der Pfad die Sätze einführt: Lektion für Lektion, Teil für Teil (Lern-, Übungssätze, Abwandlungen, bunte Sätze) */
 export function sentenceOrder(path: readonly PathLesson[]): Map<string, number> {
   const order = new Map<string, number>()
   for (const lesson of path)
-    for (const p of partsOf(lesson)) for (const id of [...p.sentences, ...p.practice, ...p.variants]) if (!order.has(id)) order.set(id, order.size)
+    for (const p of partsOf(lesson)) for (const id of [...p.sentences, ...p.practice, ...p.variants, ...p.fresh]) if (!order.has(id)) order.set(id, order.size)
   return order
 }
 

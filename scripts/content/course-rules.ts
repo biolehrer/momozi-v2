@@ -65,6 +65,7 @@ import { wordKey, type Word } from '../../src/lib/types.ts'
 import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkLessonSize, checkParts } from './part-rules.ts'
+import { checkFresh, checkVariantKeepsWord } from './fresh-rules.ts'
 import { checkExamFile, EXAM_SET_CHOICES } from './exam-rules.ts'
 import { checkTextSize, checkZhQuestions } from './text-shape-rules.ts'
 import type { TextKind } from '../../src/lib/text-shape.ts'
@@ -474,7 +475,7 @@ const SCENE_MAX = 100
 const GOAL_MAX = 130
 /** Lernziel einer Einheit (Unit.goal): ein, zwei Sätze */
 const UNIT_GOAL_MAX = 160
-const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'variants', 'write', 'drills', 'parts', 'reviewed']
+const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'variants', 'fresh', 'write', 'drills', 'parts', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
 const NODE_FIELDS = ['id', 'title', 'goal', 'kind', 'reviewed']
@@ -597,7 +598,7 @@ function checkLessonForm(o: Obj, today: string): Problems {
   if (typeof o.scene === 'string' && [...o.scene].length > SCENE_MAX) p.push(`scene ist länger als ${SCENE_MAX} Zeichen`)
   if (!KINDS.includes(o.kind as string)) p.push(`kind muss neu, wiederholung, test, ${NODE_KINDS.join(', ')} sein`)
   for (const key of ['words', 'grammar', 'sentences', 'practice', 'review']) p.push(...stringList(o, key, true).problems)
-  for (const key of ['extra', 'variants', 'write']) p.push(...stringList(o, key, false).problems)
+  for (const key of ['extra', 'variants', 'fresh', 'write']) p.push(...stringList(o, key, false).problems)
   if (o.drills !== undefined) {
     if (!Array.isArray(o.drills)) p.push('drills ist keine Liste')
     else
@@ -1413,6 +1414,8 @@ export function checkCourse(input: CourseInput): CourseReport {
   const sentenceIntro = new Map<string, number>()
   /** Abwandlungen (variants): in welcher Lektion sie stehen */
   const variantIntro = new Map<string, number>()
+  /** bunte Sätze (fresh): in welcher Lektion sie stehen */
+  const freshIntro = new Map<string, number>()
   const grammarIntro = new Map<string, number>()
   let unreviewed = 0
   let firstUnreviewed = ''
@@ -1689,7 +1692,29 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (Array.isArray(entry.s.words)) {
         c.add(vw, checkOnlyKnownWords(entry.s.words, known, formBase))
         if (entry.s.words.length < BUILD_WORDS_MIN) c.one(vw, `Abwandlung hat weniger als ${BUILD_WORDS_MIN} Wörter – beim Satzbau gäbe es nichts zu bauen`)
+        const baseWords = typeof base === 'string' ? sentences.get(base)?.s.words : undefined
+        if (typeof base === 'string' && Array.isArray(baseWords))
+          c.add(vw, checkVariantKeepsWord({ id, words: entry.s.words.map(formBase) }, { id: base, words: baseWords.map(formBase) }, new Set(newWordsOf(L).map(formBase))))
       }
+    }
+    // Bunte Sätze (fresh): frei gemischt aus allem, was man bis zu ihrem Teil gelernt hat. Sie kommen im Teil, wenn Zeit
+    // bleibt, und später beim Wiederholen an Stelle anderer Sätze mit ihren Wörtern (kinIndex in src/lib/content.ts);
+    // eine eigene Karte haben sie nicht. Darum: nur gelernte Wörter, kein of, nirgends sonst eingetragen; dass sie echte
+    // neue Sätze sind, prüft checkFresh am Ende über den ganzen Kurs
+    for (const id of L.fresh ?? []) {
+      const entry = sentences.get(id)
+      if (!entry) {
+        c.one(where, `bunter Satz „${id}“ gibt es nicht`)
+        continue
+      }
+      const fw = `${where} ${id}`
+      if (own.has(id) || L.review.includes(id) || (L.variants ?? []).includes(id)) c.one(where, `„${id}“ steht unter fresh und zugleich unter sentences, practice, review oder variants`)
+      const before = freshIntro.get(id) ?? variantIntro.get(id) ?? sentenceIntro.get(id)
+      if (before !== undefined) c.one(where, `bunter Satz „${id}“ steht schon in ${path[before].lesson.id}`)
+      else freshIntro.set(id, idx)
+      if (entry.s.of !== undefined) c.one(fw, `bunte Sätze haben kein of („${String(entry.s.of)}“): sie zählen für keinen Satz`)
+      if (Array.isArray(entry.s.words)) c.add(fw, checkOnlyKnownWords(entry.s.words, known, formBase))
+      if (L.kind !== 'neu') c.one(where, `${L.kind}: bunte Sätze nur in neuen Lektionen`)
     }
     // Grammatik
     for (const g of L.grammar) {
@@ -1769,6 +1794,12 @@ export function checkCourse(input: CourseInput): CourseReport {
         }
         for (const d of part.drills)
           for (const k of d.wrong) if (later(k)) c.one(pw, `Lücke in „${d.s}“: Ablenker „${k}“ wird erst in Teil ${wordPart.get(formBase(k))! + 1} eingeführt`)
+        // bunte Sätze: nur Wörter bis zu ihrem Teil
+        for (const id of part.fresh) {
+          const sw = sentences.get(id)?.s.words
+          for (const k of new Set(Array.isArray(sw) ? sw : []))
+            if (later(k)) c.one(pw, `bunter Satz „${id}“ nutzt „${k}“, das erst in Teil ${wordPart.get(formBase(k))! + 1} eingeführt wird`)
+        }
         // Abwandlungen: nur Wörter bis zu ihrem Teil, und erst ab dem Teil ihres Satzes (sie wandeln ihn ab)
         for (const id of part.variants) {
           const s = sentences.get(id)?.s
@@ -1782,6 +1813,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     // Wiederholung: nur früher Eingeführtes
     for (const id of L.review) {
       if (!sentences.has(id)) c.one(where, `review: Satz „${id}“ gibt es nicht`)
+      else if (freshIntro.has(id)) c.one(where, `review: „${id}“ ist ein bunter Satz – er hat keine Karte und kommt beim Wiederholen von selbst`)
       else if (sentences.get(id)!.s.of !== undefined)
         c.one(where, `review: „${id}“ ist eine Abwandlung – sie kommt mit ihrem Satz „${String(sentences.get(id)!.s.of)}“ von selbst wieder, review nennt den Satz`)
       else {
@@ -1889,8 +1921,17 @@ export function checkCourse(input: CourseInput): CourseReport {
     bausteinCount += report.count
   }
 
+  // bunte Sätze: echte neue Sätze, kein bekannter Satz mit ein, zwei anderen Wörtern (fresh-rules.ts)
+  const withWords = [...sentences.values()].flatMap(({ s }) => (typeof s.id === 'string' && Array.isArray(s.words) ? [{ id: s.id, words: s.words.map(String) }] : []))
+  c.add(
+    'bunte Sätze',
+    checkFresh(
+      withWords.filter((s) => freshIntro.has(s.id)),
+      withWords,
+    ),
+  )
   for (const [id, { file, s }] of sentences) {
-    if (sentenceIntro.has(id) || variantIntro.has(id)) continue
+    if (sentenceIntro.has(id) || variantIntro.has(id) || freshIntro.has(id)) continue
     if (s.of !== undefined) c.one(`${file} ${id}`, `Abwandlung steht in keiner Lektion unter variants (in der Lektion von „${String(s.of)}“ eintragen)`)
     else c.one(`${file} ${id}`, 'Satz wird in keiner Lektion eingeführt (sentences oder practice)')
   }

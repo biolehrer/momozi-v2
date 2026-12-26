@@ -79,6 +79,7 @@ export function addTyping(
         id: b.id,
         seed: Math.floor(rng() * 2 ** 31),
         ...(b.of ? { of: b.of } : {}),
+        ...(b.free ? { free: b.free } : {}),
         ...(b.due ? { due: b.due } : {}),
       }
       words--
