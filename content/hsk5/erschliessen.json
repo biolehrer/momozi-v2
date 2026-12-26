@@ -1138,6 +1138,48 @@
         "邮件|you2 jian4",
         "机票|ji1 piao4"
       ]
+    },
+    "物价|wu4 jia4": {
+      "wrong": [
+        "动物|dong4 wu4",
+        "礼物|li3 wu4",
+        "食物|shi2 wu4"
+      ]
+    },
+    "进口|jin4 kou3": {
+      "wrong": [
+        "出口|chu1 kou3",
+        "入口|ru4 kou3",
+        "进步|jin4 bu4"
+      ]
+    },
+    "总部|zong3 bu4": {
+      "wrong": [
+        "总是|zong3 shi4",
+        "部分|bu4 fen5",
+        "全部|quan2 bu4"
+      ]
+    },
+    "工业|gong1 ye4": {
+      "wrong": [
+        "工作|gong1 zuo4",
+        "作业|zuo4 ye4",
+        "毕业|bi4 ye4"
+      ]
+    },
+    "总统|zong3 tong3": {
+      "wrong": [
+        "总是|zong3 shi4",
+        "传统|chuan2 tong3",
+        "总结|zong3 jie2"
+      ]
+    },
+    "电商|dian4 shang1": {
+      "wrong": [
+        "电脑|dian4 nao3",
+        "商店|shang1 dian4",
+        "商量|shang1 liang5"
+      ]
     }
   }
 }

@@ -20431,6 +20431,801 @@
       }
     },
     {
+      "id": "h5-st28",
+      "title": "Hundert Pakete",
+      "scene": "Vor Haorans Wohnungstür stapeln sich die Pakete. Was hat er da nur alles bestellt?",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st28-01",
+          "zh": "星期四晚上九点，浩然关了店，回到家。",
+          "words": [
+            "星期|xing1 qi1",
+            "四|si4",
+            "晚上|wan3 shang5",
+            "九|jiu3",
+            "点|dian3",
+            "浩然|hao4 ran2",
+            "关|guan1",
+            "了|le5",
+            "店|dian4",
+            "回|hui2",
+            "到|dao4",
+            "家|jia1"
+          ],
+          "spoken": "xing1 qi1/si4/wan3 shang5/jiu2/dian3 , hao4 ran2/guan1/le5/dian4 , hui2/dao4/jia1 .",
+          "de": "Am Donnerstagabend um neun schloss Haoran den Laden und kam nach Hause.",
+          "lit": "Donnerstagabend um neun Uhr schloss Haoran den Laden und kehrte nach Hause zurück."
+        },
+        {
+          "id": "h5-st28-02",
+          "zh": "电梯门一开，他就站住了：自己家门口全是包裹，大大小小，像一座小山。",
+          "words": [
+            "电梯|dian4 ti1",
+            "门|men2",
+            "一|yi1",
+            "开|kai1",
+            "他|ta1",
+            "就|jiu4",
+            "站|zhan4",
+            "住|zhu4",
+            "了|le5",
+            "自己|zi4 ji3",
+            "家|jia1",
+            "门口|men2 kou3",
+            "全|quan2",
+            "是|shi4",
+            "包裹|bao1 guo3",
+            "大大|da4 da4",
+            "小|xiao3",
+            "小|xiao3",
+            "像|xiang4",
+            "一|yi1",
+            "座|zuo4",
+            "小|xiao3",
+            "山|shan1"
+          ],
+          "spoken": "dian4 ti1/men2/yi4/kai1 , ta1/jiu4/zhan4/zhu4/le5 : zi4 ji3/jia1/men2 kou3/quan2/shi4/bao1 guo3 , da4 da4/xiao2/xiao3 , xiang4/yi2/zuo4/xiao3/shan1 .",
+          "de": "Als die Aufzugtür aufging, blieb er stehen: Vor seiner Tür lagen lauter Pakete, große und kleine, wie ein kleiner Berg.",
+          "lit": "Kaum öffnete sich die Aufzugtür, blieb er stehen: Vor der eigenen Haustür waren lauter Pakete, groß und klein, wie ein kleiner Berg."
+        },
+        {
+          "id": "h5-st28-03",
+          "zh": "住在对面的阿姨开门出来说：送快递的人下午来了三次，每次都送来一大车。",
+          "words": [
+            "住|zhu4",
+            "在|zai4",
+            "对面|dui4 mian4",
+            "的|de5",
+            "阿姨|a1 yi2",
+            "开|kai1",
+            "门|men2",
+            "出来|chu1 lai2",
+            "说|shuo1",
+            "送|song4",
+            "快递|kuai4 di4",
+            "的|de5",
+            "人|ren2",
+            "下午|xia4 wu3",
+            "来|lai2",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "送|song4",
+            "来|lai2",
+            "一|yi1",
+            "大|da4",
+            "车|che1"
+          ],
+          "spoken": "zhu4/zai4/dui4 mian4/de5/a1 yi2/kai1/men2/chu1 lai5/shuo1 : song4/kuai4 di4/de5/ren2/xia4 wu3/lai2/le5/san1/ci4 , mei3/ci4/dou1/song4/lai2/yi2/da4/che1 .",
+          "de": "Die Nachbarin von gegenüber kam heraus und sagte: Der Paketbote war heute Nachmittag dreimal da und hat jedes Mal einen ganzen Wagen gebracht.",
+          "lit": "Die Tante, die gegenüber wohnt, öffnete die Tür, kam heraus und sagte: Der Mensch, der Pakete bringt, ist am Nachmittag dreimal gekommen, jedes Mal hat er einen großen Wagen gebracht."
+        },
+        {
+          "id": "h5-st28-04",
+          "zh": "你的东西太多了，他只好都放在门口。我怕别人拿走，帮你把几个小的拿到了我家。",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "他|ta1",
+            "只好|zhi3 hao3",
+            "都|dou1",
+            "放|fang4",
+            "在|zai4",
+            "门口|men2 kou3",
+            "我|wo3",
+            "怕|pa4",
+            "别人|bie2 ren2",
+            "拿|na2",
+            "走|zou3",
+            "帮|bang1",
+            "你|ni3",
+            "把|ba3",
+            "几|ji3",
+            "个|ge4",
+            "小|xiao3",
+            "的|de5",
+            "拿|na2",
+            "到|dao4",
+            "了|le5",
+            "我|wo3",
+            "家|jia1"
+          ],
+          "spoken": "ni3/de5/dong1 xi5/tai4/duo1/le5 , ta1/zhi2 hao3/dou1/fang4/zai4/men2 kou3 . wo3/pa4/bie2 ren2/na2/zou3 , bang1/ni2/ba2/ji3/ge5/xiao3/de5/na2/dao4/le5/wo3/jia1 .",
+          "de": "Deine Sachen sind zu viele, da hat er alles vor die Tür gestellt. Ich hatte Angst, dass jemand sie mitnimmt, und habe ein paar kleine zu mir geholt.",
+          "lit": "Deine Sachen waren zu viele, er konnte sie nur alle vor die Tür stellen. Ich fürchtete, andere nehmen sie weg, und habe dir ein paar kleine in meine Wohnung gebracht."
+        },
+        {
+          "id": "h5-st28-05",
+          "para": true,
+          "zh": "浩然说：谢谢阿姨！然后他把包裹一个一个搬进房间，一共十九个。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "谢谢|xie4 xie5",
+            "阿姨|a1 yi2",
+            "然后|ran2 hou4",
+            "他|ta1",
+            "把|ba3",
+            "包裹|bao1 guo3",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "搬|ban1",
+            "进|jin4",
+            "房间|fang2 jian1",
+            "一共|yi2 gong4",
+            "十|shi2",
+            "九|jiu3",
+            "个|ge4"
+          ],
+          "spoken": "hao4 ran2/shuo1 : xie4 xie5/a1 yi2 ! ran2 hou4/ta1/ba3/bao1 guo3/yi2/ge5/yi2/ge5/ban1/jin4/fang2 jian1 , yi2 gong4/shi2/jiu3/ge5 .",
+          "de": "Haoran sagte: Danke! Dann trug er die Pakete eins nach dem anderen hinein, neunzehn Stück.",
+          "lit": "Haoran sagte: Danke, Tante! Danach trug er die Pakete eines nach dem anderen ins Zimmer, insgesamt neunzehn."
+        },
+        {
+          "id": "h5-st28-06",
+          "zh": "他坐下来，一个一个打开。",
+          "words": [
+            "他|ta1",
+            "坐|zuo4",
+            "下来|xia4 lai2",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "打开|da3 kai1"
+          ],
+          "spoken": "ta1/zuo4/xia4 lai5 , yi2/ge5/yi2/ge5/da3 kai1 .",
+          "de": "Er setzte sich und machte eins nach dem anderen auf.",
+          "lit": "Er setzte sich hin und öffnete eines nach dem anderen."
+        },
+        {
+          "id": "h5-st28-07",
+          "zh": "里面有围巾、手套、袜子、毛巾，还有一大包零食和一个高档的杯子。",
+          "words": [
+            "里面|li3 mian4",
+            "有|you3",
+            "围巾|wei2 jin1",
+            "手套|shou3 tao4",
+            "袜子|wa4 zi5",
+            "毛巾|mao2 jin1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "大|da4",
+            "包|bao1",
+            "零食|ling2 shi2",
+            "和|he2",
+            "一|yi1",
+            "个|ge4",
+            "高档|gao1 dang4",
+            "的|de5",
+            "杯子|bei1 zi5"
+          ],
+          "spoken": "li3 mian5/you3/wei2 jin1 , shou3 tao4 , wa4 zi5 , mao2 jin1 , hai2/you3/yi2/da4/bao1/ling2 shi2/he2/yi2/ge5/gao1 dang4/de5/bei1 zi5 .",
+          "de": "Darin waren Schals, Handschuhe, Socken, Handtücher, dazu eine große Tüte Süßigkeiten und ein edler Becher.",
+          "lit": "Drinnen gab es Schals, Handschuhe, Socken, Handtücher, außerdem eine große Packung Knabbereien und einen hochwertigen Becher."
+        },
+        {
+          "id": "h5-st28-08",
+          "zh": "最奇怪的是，同样的毛巾他竟然买了两次。",
+          "words": [
+            "最|zui4",
+            "奇怪|qi2 guai4",
+            "的|de5",
+            "是|shi4",
+            "同样|tong2 yang4",
+            "的|de5",
+            "毛巾|mao2 jin1",
+            "他|ta1",
+            "竟然|jing4 ran2",
+            "买|mai3",
+            "了|le5",
+            "两|liang3",
+            "次|ci4"
+          ],
+          "spoken": "zui4/qi2 guai4/de5/shi4 , tong2 yang4/de5/mao2 jin1/ta1/jing4 ran2/mai3/le5/liang3/ci4 .",
+          "de": "Das Seltsamste war: Dieselben Handtücher hatte er doch tatsächlich zweimal gekauft.",
+          "lit": "Das Seltsamste war, die gleichen Handtücher hatte er unerwartet zweimal gekauft."
+        },
+        {
+          "id": "h5-st28-09",
+          "zh": "浩然根本不记得自己买过这么多东西。",
+          "words": [
+            "浩然|hao4 ran2",
+            "根本|gen1 ben3",
+            "不|bu4",
+            "记得|ji4 de5",
+            "自己|zi4 ji3",
+            "买|mai3",
+            "过|guo5",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "hao4 ran2/gen1 ben3/bu2/ji4 de5/zi4 ji2/mai3/guo5/zhe4 me5/duo1/dong1 xi5 .",
+          "de": "Haoran konnte sich überhaupt nicht erinnern, so viel gekauft zu haben.",
+          "lit": "Haoran erinnerte sich überhaupt nicht, dass er selbst so viele Sachen gekauft hatte."
+        },
+        {
+          "id": "h5-st28-10",
+          "para": true,
+          "zh": "这时候，小雨来了。她看着这些包裹，说：这简直是一家商店！",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "小|xiao3",
+            "雨|yu3",
+            "来|lai2",
+            "了|le5",
+            "她|ta1",
+            "看|kan4",
+            "着|zhe5",
+            "这些|zhe4 xie1",
+            "包裹|bao1 guo3",
+            "说|shuo1",
+            "这|zhe4",
+            "简直|jian3 zhi2",
+            "是|shi4",
+            "一|yi1",
+            "家|jia1",
+            "商店|shang1 dian4"
+          ],
+          "spoken": "zhe4/shi2 hou5 , xiao2/yu3/lai2/le5 . ta1/kan4/zhe5/zhe4 xie1/bao1 guo3 , shuo1 : zhe4/jian3 zhi2/shi4/yi4/jia1/shang1 dian4 !",
+          "de": "Da kam Xiaoyu. Sie sah sich die Pakete an und sagte: Das ist ja geradezu ein ganzer Laden!",
+          "lit": "In diesem Moment kam Xiaoyu. Sie schaute diese Pakete an und sagte: Das ist geradezu ein Geschäft!"
+        },
+        {
+          "id": "h5-st28-11",
+          "zh": "浩然说：我的确在电商平台上买了一些，可是绝对没有这么多。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "我|wo3",
+            "的确|di2 que4",
+            "在|zai4",
+            "电商|dian4 shang1",
+            "平台|ping2 tai2",
+            "上|shang4",
+            "买|mai3",
+            "了|le5",
+            "一些|yi4 xie1",
+            "可是|ke3 shi4",
+            "绝对|jue2 dui4",
+            "没有|mei2 you3",
+            "这么|zhe4 me5",
+            "多|duo1"
+          ],
+          "spoken": "hao4 ran2/shuo1 : wo3/di2 que4/zai4/dian4 shang1/ping2 tai2/shang5/mai3/le5/yi4 xie1 , ke3 shi4/jue2 dui4/mei2 you3/zhe4 me5/duo1 .",
+          "de": "Haoran sagte: Ich habe tatsächlich einiges auf der Plattform gekauft, aber ganz bestimmt nicht so viel.",
+          "lit": "Haoran sagte: Ich habe auf der Onlinehandelsplattform tatsächlich einiges gekauft, aber absolut nicht so viel."
+        },
+        {
+          "id": "h5-st28-12",
+          "zh": "小雨帮他统计了一下：三次一共买了二十七件东西，是从十几个地方运输过来的。",
+          "words": [
+            "小|xiao3",
+            "雨|yu3",
+            "帮|bang1",
+            "他|ta1",
+            "统计|tong3 ji4",
+            "了|le5",
+            "一下|yi2 xia4",
+            "三|san1",
+            "次|ci4",
+            "一共|yi2 gong4",
+            "买|mai3",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "七|qi1",
+            "件|jian4",
+            "东西|dong1 xi5",
+            "是|shi4",
+            "从|cong2",
+            "十|shi2",
+            "几|ji3",
+            "个|ge4",
+            "地方|di4 fang5",
+            "运输|yun4 shu1",
+            "过来|guo4 lai2",
+            "的|de5"
+          ],
+          "spoken": "xiao2/yu3/bang1/ta1/tong3 ji4/le5/yi2 xia4 : san1/ci4/yi2 gong4/mai3/le5/er4/shi2/qi1/jian4/dong1 xi5 , shi4/cong2/shi2/ji3/ge5/di4 fang5/yun4 shu1/guo4 lai5/de5 .",
+          "de": "Xiaoyu zählte für ihn nach: Bei drei Bestellungen waren es siebenundzwanzig Sachen, die aus über zehn verschiedenen Orten hergebracht worden waren.",
+          "lit": "Xiaoyu half ihm, es einmal auszuzählen: In drei Malen hatte er insgesamt siebenundzwanzig Stück gekauft, die von über zehn Orten herbefördert worden waren."
+        },
+        {
+          "id": "h5-st28-13",
+          "zh": "浩然说：当时每一件都在打折，不买，过几天就涨价了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "当时|dang1 shi2",
+            "每|mei3",
+            "一|yi1",
+            "件|jian4",
+            "都|dou1",
+            "在|zai4",
+            "打折|da3 zhe2",
+            "不|bu4",
+            "买|mai3",
+            "过|guo4",
+            "几|ji3",
+            "天|tian1",
+            "就|jiu4",
+            "涨价|zhang3 jia4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/shuo1 : dang1 shi2/mei3/yi2/jian4/dou1/zai4/da3 zhe2 , bu4/mai3 , guo4/ji3/tian1/jiu4/zhang3 jia4/le5 .",
+          "de": "Haoran sagte: Da war alles im Angebot, und wenn man nicht kauft, wird es in ein paar Tagen teurer.",
+          "lit": "Haoran sagte: Damals war jedes Stück im Rabatt; kauft man nicht, steigt in ein paar Tagen der Preis."
+        },
+        {
+          "id": "h5-st28-14",
+          "zh": "小雨笑了：便宜的东西加在一起，也会变成很多钱。",
+          "words": [
+            "小|xiao3",
+            "雨|yu3",
+            "笑|xiao4",
+            "了|le5",
+            "便宜|pian2 yi5",
+            "的|de5",
+            "东西|dong1 xi5",
+            "加|jia1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "也|ye3",
+            "会|hui4",
+            "变成|bian4 cheng2",
+            "很|hen3",
+            "多|duo1",
+            "钱|qian2"
+          ],
+          "spoken": "xiao2/yu3/xiao4/le5 : pian2 yi5/de5/dong1 xi5/jia1/zai4/yi4 qi3 , ye3/hui4/bian4 cheng2/hen3/duo1/qian2 .",
+          "de": "Xiaoyu lachte: Auch billige Sachen werden zusammen zu viel Geld.",
+          "lit": "Xiaoyu lachte: Billige Sachen zusammengezählt werden auch zu viel Geld."
+        },
+        {
+          "id": "h5-st28-15",
+          "para": true,
+          "zh": "这么多东西，浩然一个人的确用不完。",
+          "words": [
+            "这么|zhe4 me5",
+            "多|duo1",
+            "东西|dong1 xi5",
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "的确|di2 que4",
+            "用|yong4",
+            "不|bu4",
+            "完|wan2"
+          ],
+          "spoken": "zhe4 me5/duo1/dong1 xi5 , hao4 ran2/yi2/ge5/ren2/di2 que4/yong4/bu4/wan2 .",
+          "de": "So viele Sachen konnte Haoran allein wirklich nicht aufbrauchen.",
+          "lit": "So viele Sachen, Haoran allein kann sie tatsächlich nicht zu Ende benutzen."
+        },
+        {
+          "id": "h5-st28-16",
+          "zh": "两个人商量了一下，决定利用这个机会，认识一下邻居。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "商量|shang1 liang5",
+            "了|le5",
+            "一下|yi2 xia4",
+            "决定|jue2 ding4",
+            "利用|li4 yong4",
+            "这个|zhe4 ge5",
+            "机会|ji1 hui4",
+            "认识|ren4 shi5",
+            "一下|yi2 xia4",
+            "邻居|lin2 ju1"
+          ],
+          "spoken": "liang3/ge5/ren2/shang1 liang5/le5/yi2 xia4 , jue2 ding4/li4 yong4/zhe4 ge5/ji1 hui4 , ren4 shi5/yi2 xia4/lin2 ju1 .",
+          "de": "Die beiden überlegten kurz und beschlossen, die Gelegenheit zu nutzen und die Nachbarn kennenzulernen.",
+          "lit": "Die zwei berieten sich kurz und beschlossen, diese Gelegenheit zu nutzen, um die Nachbarn kennenzulernen."
+        },
+        {
+          "id": "h5-st28-17",
+          "zh": "他们把一半的东西分好，一家一家去送。",
+          "words": [
+            "他们|ta1 men5",
+            "把|ba3",
+            "一半|yi2 ban4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "分|fen1",
+            "好|hao3",
+            "一|yi1",
+            "家|jia1",
+            "一|yi1",
+            "家|jia1",
+            "去|qu4",
+            "送|song4"
+          ],
+          "spoken": "ta1 men5/ba3/yi2 ban4/de5/dong1 xi5/fen1/hao3 , yi4/jia1/yi4/jia1/qu4/song4 .",
+          "de": "Sie teilten die Hälfte der Sachen auf und brachten sie von Tür zu Tür.",
+          "lit": "Sie teilten die Hälfte der Sachen gut auf und brachten sie eine Familie nach der anderen hin."
+        },
+        {
+          "id": "h5-st28-18",
+          "zh": "对面的阿姨拿到了围巾，楼里的一个小学生拿到了零食，一位老人拿到了手套。",
+          "words": [
+            "对面|dui4 mian4",
+            "的|de5",
+            "阿姨|a1 yi2",
+            "拿|na2",
+            "到|dao4",
+            "了|le5",
+            "围巾|wei2 jin1",
+            "楼|lou2",
+            "里|li3",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "小学生|xiao3 xue2 sheng1",
+            "拿|na2",
+            "到|dao4",
+            "了|le5",
+            "零食|ling2 shi2",
+            "一|yi1",
+            "位|wei4",
+            "老人|lao3 ren2",
+            "拿|na2",
+            "到|dao4",
+            "了|le5",
+            "手套|shou3 tao4"
+          ],
+          "spoken": "dui4 mian4/de5/a1 yi2/na2/dao4/le5/wei2 jin1 , lou2/li5/de5/yi2/ge5/xiao3 xue2 sheng1/na2/dao4/le5/ling2 shi2 , yi2/wei4/lao3 ren2/na2/dao4/le5/shou3 tao4 .",
+          "de": "Die Nachbarin von gegenüber bekam einen Schal, ein Grundschüler aus dem Haus die Süßigkeiten und ein alter Mann die Handschuhe.",
+          "lit": "Die Tante von gegenüber bekam den Schal, ein Grundschüler im Gebäude bekam die Knabbereien, ein alter Mensch bekam die Handschuhe."
+        },
+        {
+          "id": "h5-st28-19",
+          "zh": "大家都很高兴，阿姨还给他们送来了一大碗饺子。",
+          "words": [
+            "大家|da4 jia1",
+            "都|dou1",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "阿姨|a1 yi2",
+            "还|hai2",
+            "给|gei3",
+            "他们|ta1 men5",
+            "送|song4",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "大|da4",
+            "碗|wan3",
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "da4 jia1/dou1/hen3/gao1 xing4 , a1 yi2/hai2/gei3/ta1 men5/song4/lai2/le5/yi2/da4/wan2/jiao3 zi5 .",
+          "de": "Alle freuten sich, und die Nachbarin brachte ihnen sogar noch eine große Schüssel Jiaozi.",
+          "lit": "Alle waren sehr froh, die Tante brachte ihnen außerdem eine große Schüssel Jiaozi."
+        },
+        {
+          "id": "h5-st28-20",
+          "para": true,
+          "zh": "睡觉前，浩然把买东西的软件放到了手机的最后一页。他说：这样我就找不到了。",
+          "words": [
+            "睡觉|shui4 jiao4",
+            "前|qian2",
+            "浩然|hao4 ran2",
+            "把|ba3",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "的|de5",
+            "软件|ruan3 jian4",
+            "放|fang4",
+            "到|dao4",
+            "了|le5",
+            "手机|shou3 ji1",
+            "的|de5",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "页|ye4",
+            "他|ta1",
+            "说|shuo1",
+            "这样|zhe4 yang4",
+            "我|wo3",
+            "就|jiu4",
+            "找|zhao3",
+            "不|bu4",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "shui4 jiao4/qian2 , hao4 ran2/ba2/mai3/dong1 xi5/de5/ruan3 jian4/fang4/dao4/le5/shou3 ji1/de5/zui4 hou4/yi2/ye4 . ta1/shuo1 : zhe4 yang4/wo3/jiu4/zhao3/bu2/dao4/le5 .",
+          "de": "Vor dem Schlafen schob Haoran die Einkaufs-App auf die letzte Seite seines Handys. Er sagte: So finde ich sie nicht mehr.",
+          "lit": "Vor dem Schlafen legte Haoran die Software zum Einkaufen auf die letzte Seite des Handys. Er sagte: So kann ich sie nicht finden."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was fand Haoran vor seiner Tür?",
+          "options": [
+            "einen Berg Pakete",
+            "einen Zettel der Nachbarin",
+            "eine Schüssel Jiaozi"
+          ],
+          "answer": 0,
+          "at": "h5-st28-02"
+        },
+        {
+          "q": "Was hatte die Nachbarin getan?",
+          "options": [
+            "ein paar kleine Pakete zu sich genommen",
+            "alle Pakete zurückgeschickt",
+            "Xiaoyu angerufen"
+          ],
+          "answer": 0,
+          "at": "h5-st28-04",
+          "from": "h5-st28-03"
+        },
+        {
+          "q": "Was hatte Haoran zweimal gekauft?",
+          "options": [
+            "dieselben Handtücher",
+            "denselben Becher",
+            "dieselben Handschuhe"
+          ],
+          "answer": 0,
+          "at": "h5-st28-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st28-05",
+          "at": "h5-st28-09",
+          "q": {
+            "id": "h5-st28-q1",
+            "zh": "浩然记得自己买过这么多东西吗？",
+            "words": [
+              "浩然|hao4 ran2",
+              "记得|ji4 de5",
+              "自己|zi4 ji3",
+              "买|mai3",
+              "过|guo5",
+              "这么|zhe4 me5",
+              "多|duo1",
+              "东西|dong1 xi5",
+              "吗|ma5"
+            ],
+            "spoken": "hao4 ran2/ji4 de5/zi4 ji2/mai3/guo5/zhe4 me5/duo1/dong1 xi5/ma5 ?",
+            "de": "Erinnerte sich Haoran, so viel gekauft zu haben?"
+          },
+          "options": [
+            {
+              "id": "h5-st28-q1a",
+              "zh": "不记得。",
+              "words": [
+                "不|bu4",
+                "记得|ji4 de5"
+              ],
+              "spoken": "bu2/ji4 de5 .",
+              "de": "Nein."
+            },
+            {
+              "id": "h5-st28-q1b",
+              "zh": "记得，每一件都记得。",
+              "words": [
+                "记得|ji4 de5",
+                "每|mei3",
+                "一|yi1",
+                "件|jian4",
+                "都|dou1",
+                "记得|ji4 de5"
+              ],
+              "spoken": "ji4 de5 , mei3/yi2/jian4/dou1/ji4 de5 .",
+              "de": "Ja, an jedes einzelne Stück."
+            },
+            {
+              "id": "h5-st28-q1c",
+              "zh": "这些东西是小雨买的。",
+              "words": [
+                "这些|zhe4 xie1",
+                "东西|dong1 xi5",
+                "是|shi4",
+                "小|xiao3",
+                "雨|yu3",
+                "买|mai3",
+                "的|de5"
+              ],
+              "spoken": "zhe4 xie1/dong1 xi5/shi4/xiao2/yu2/mai3/de5 .",
+              "de": "Die Sachen hatte Xiaoyu gekauft."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h5-st28-12",
+          "q": {
+            "id": "h5-st28-q2",
+            "zh": "浩然在网上一共买了几次？",
+            "words": [
+              "浩然|hao4 ran2",
+              "在|zai4",
+              "网上|wang3 shang5",
+              "一共|yi2 gong4",
+              "买|mai3",
+              "了|le5",
+              "几|ji3",
+              "次|ci4"
+            ],
+            "spoken": "hao4 ran2/zai4/wang3 shang5/yi2 gong4/mai3/le5/ji3/ci4 ?",
+            "de": "Wie oft hatte Haoran im Netz bestellt?"
+          },
+          "options": [
+            {
+              "id": "h5-st28-q2a",
+              "zh": "三次。",
+              "words": [
+                "三|san1",
+                "次|ci4"
+              ],
+              "spoken": "san1/ci4 .",
+              "de": "Dreimal."
+            },
+            {
+              "id": "h5-st28-q2b",
+              "zh": "十九次。",
+              "words": [
+                "十|shi2",
+                "九|jiu3",
+                "次|ci4"
+              ],
+              "spoken": "shi2/jiu3/ci4 .",
+              "de": "Neunzehnmal."
+            },
+            {
+              "id": "h5-st28-q2c",
+              "zh": "二十七次。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "七|qi1",
+                "次|ci4"
+              ],
+              "spoken": "er4/shi2/qi1/ci4 .",
+              "de": "Siebenundzwanzigmal."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hatte Haoran so viel gekauft?",
+          "options": [
+            "Alles war im Angebot, und er dachte, die Preise steigen bald.",
+            "Er brauchte Geschenke für seine Kunden.",
+            "Xiaoyu hatte es ihm geraten."
+          ],
+          "answer": 0,
+          "at": "h5-st28-13"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st28-16",
+          "gap": 7,
+          "wrong": [
+            "具备|ju4 bei4",
+            "处于|chu3 yu2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st28-17",
+          "at": "h5-st28-18",
+          "q": {
+            "id": "h5-st28-q3",
+            "zh": "对面的阿姨拿到了什么？",
+            "words": [
+              "对面|dui4 mian4",
+              "的|de5",
+              "阿姨|a1 yi2",
+              "拿|na2",
+              "到|dao4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "dui4 mian4/de5/a1 yi2/na2/dao4/le5/shen2 me5 ?",
+            "de": "Was bekam die Nachbarin von gegenüber?"
+          },
+          "options": [
+            {
+              "id": "h5-st28-q3a",
+              "zh": "一条围巾。",
+              "words": [
+                "一|yi1",
+                "条|tiao2",
+                "围巾|wei2 jin1"
+              ],
+              "spoken": "yi4/tiao2/wei2 jin1 .",
+              "de": "Einen Schal."
+            },
+            {
+              "id": "h5-st28-q3b",
+              "zh": "一包零食。",
+              "words": [
+                "一|yi1",
+                "包|bao1",
+                "零食|ling2 shi2"
+              ],
+              "spoken": "yi4/bao1/ling2 shi2 .",
+              "de": "Eine Tüte Süßigkeiten."
+            },
+            {
+              "id": "h5-st28-q3c",
+              "zh": "一双手套。",
+              "words": [
+                "一|yi1",
+                "双|shuang1",
+                "手套|shou3 tao4"
+              ],
+              "spoken": "yi4/shuang1/shou3 tao4 .",
+              "de": "Ein Paar Handschuhe."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat Haoran vor dem Schlafen?",
+          "options": [
+            "Er schob die Einkaufs-App auf die letzte Seite seines Handys.",
+            "Er bestellte neue Handtücher.",
+            "Er rief die Nachbarn an."
+          ],
+          "answer": 0,
+          "at": "h5-st28-20"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "电商|dian4 shang1",
+            "统计|tong3 ji4",
+            "运输|yun4 shu1",
+            "利用|li4 yong4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -29026,6 +29821,654 @@
             "存款|cun2 kuan3",
             "信用|xin4 yong4",
             "相关|xiang1 guan1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st48",
+      "title": "Junge Leute und ihr Geld",
+      "scene": "Lena hat im Netz einen Bericht über eine ähnliche Umfrage gefunden.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h5-st48-01",
+          "look": "title",
+          "zh": "年轻人的钱花在哪儿了？",
+          "words": [
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "的|de5",
+            "钱|qian2",
+            "花|hua1",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "了|le5"
+          ],
+          "spoken": "nian2 qing1/ren2/de5/qian2/hua1/zai4/na3 r5/le5 ?",
+          "de": "Wofür geben junge Leute ihr Geld aus?",
+          "lit": "Wo ist das Geld der jungen Leute ausgegeben worden?"
+        },
+        {
+          "id": "h5-st48-02",
+          "zh": "最近，一家调研公司在网上做了一份问卷，一共有三千多名十八到三十岁的年轻人参加。",
+          "words": [
+            "最近|zui4 jin4",
+            "一|yi1",
+            "家|jia1",
+            "调研|diao4 yan2",
+            "公司|gong1 si1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "份|fen4",
+            "问卷|wen4 juan4",
+            "一共|yi2 gong4",
+            "有|you3",
+            "三|san1",
+            "千|qian1",
+            "多|duo1",
+            "名|ming2",
+            "十|shi2",
+            "八|ba1",
+            "到|dao4",
+            "三|san1",
+            "十|shi2",
+            "岁|sui4",
+            "的|de5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "参加|can1 jia1"
+          ],
+          "spoken": "zui4 jin4 , yi4/jia1/diao4 yan2/gong1 si1/zai4/wang3 shang5/zuo4/le5/yi2/fen4/wen4 juan4 , yi2 gong4/you3/san1/qian1/duo1/ming2/shi2/ba1/dao4/san1/shi2/sui4/de5/nian2 qing1/ren2/can1 jia1 .",
+          "de": "Vor Kurzem hat eine Marktforschungsfirma im Netz eine Umfrage gemacht, an der insgesamt über dreitausend junge Leute zwischen achtzehn und dreißig teilnahmen.",
+          "lit": "Kürzlich machte eine Untersuchungsfirma im Netz einen Fragebogen, insgesamt nahmen über dreitausend junge Leute von achtzehn bis dreißig Jahren teil."
+        },
+        {
+          "id": "h5-st48-03",
+          "zh": "统计结果显示，他们的钱大多花在吃饭、房租和交通上。",
+          "words": [
+            "统计|tong3 ji4",
+            "结果|jie2 guo3",
+            "显示|xian3 shi4",
+            "他们|ta1 men5",
+            "的|de5",
+            "钱|qian2",
+            "大多|da4 duo1",
+            "花|hua1",
+            "在|zai4",
+            "吃|chi1",
+            "饭|fan4",
+            "房租|fang2 zu1",
+            "和|he2",
+            "交通|jiao1 tong1",
+            "上|shang4"
+          ],
+          "spoken": "tong3 ji4/jie2 guo2/xian3 shi4 , ta1 men5/de5/qian2/da4 duo1/hua1/zai4/chi1/fan4 , fang2 zu1/he2/jiao1 tong1/shang4 .",
+          "de": "Die Auswertung zeigt, dass sie ihr Geld größtenteils für Essen, Miete und Verkehrsmittel ausgeben.",
+          "lit": "Das Ergebnis der Statistik zeigt, ihr Geld wird meist für Essen, Miete und Verkehr ausgegeben."
+        },
+        {
+          "id": "h5-st48-04",
+          "zh": "跟三年前比，花在旅游和运动上的钱上升了不少。",
+          "words": [
+            "跟|gen1",
+            "三|san1",
+            "年|nian2",
+            "前|qian2",
+            "比|bi3",
+            "花|hua1",
+            "在|zai4",
+            "旅游|lv3 you2",
+            "和|he2",
+            "运动|yun4 dong4",
+            "上|shang4",
+            "的|de5",
+            "钱|qian2",
+            "上升|shang4 sheng1",
+            "了|le5",
+            "不|bu4",
+            "少|shao3"
+          ],
+          "spoken": "gen1/san1/nian2/qian2/bi3 , hua1/zai4/lv3 you2/he2/yun4 dong4/shang4/de5/qian2/shang4 sheng1/le5/bu4/shao3 .",
+          "de": "Im Vergleich zu vor drei Jahren ist das Geld für Reisen und Sport deutlich gestiegen.",
+          "lit": "Verglichen mit vor drei Jahren ist das für Reisen und Sport ausgegebene Geld nicht wenig gestiegen."
+        },
+        {
+          "id": "h5-st48-05",
+          "para": true,
+          "zh": "当前物价上涨，使得很多年轻人花钱比以前小心。",
+          "words": [
+            "当前|dang1 qian2",
+            "物价|wu4 jia4",
+            "上涨|shang4 zhang3",
+            "使得|shi3 de5",
+            "很|hen3",
+            "多|duo1",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "花|hua1",
+            "钱|qian2",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "小心|xiao3 xin1"
+          ],
+          "spoken": "dang1 qian2/wu4 jia4/shang4 zhang3 , shi3 de5/hen3/duo1/nian2 qing1/ren2/hua1/qian2/bi2/yi3 qian2/xiao3 xin1 .",
+          "de": "Weil die Preise derzeit steigen, geben viele junge Leute ihr Geld vorsichtiger aus als früher.",
+          "lit": "Die gegenwärtig steigenden Preise bewirken, dass viele junge Leute vorsichtiger als früher Geld ausgeben."
+        },
+        {
+          "id": "h5-st48-06",
+          "zh": "一半以上的人说，他们每个月都会存一点儿钱。",
+          "words": [
+            "一半|yi2 ban4",
+            "以上|yi3 shang4",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "他们|ta1 men5",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "都|dou1",
+            "会|hui4",
+            "存|cun2",
+            "一点儿|yi4 dian3 r5",
+            "钱|qian2"
+          ],
+          "spoken": "yi2 ban4/yi3 shang4/de5/ren2/shuo1 , ta1 men5/mei3/ge5/yue4/dou1/hui4/cun2/yi4 dian3 r5/qian2 .",
+          "de": "Mehr als die Hälfte sagt, dass sie jeden Monat ein bisschen Geld zurücklegt.",
+          "lit": "Über die Hälfte der Menschen sagt, sie legen jeden Monat ein bisschen Geld zur Bank."
+        },
+        {
+          "id": "h5-st48-07",
+          "zh": "他们大多在电商平台上买东西，平均一个星期买三次，买得最多的是衣服和零食。",
+          "words": [
+            "他们|ta1 men5",
+            "大多|da4 duo1",
+            "在|zai4",
+            "电商|dian4 shang1",
+            "平台|ping2 tai2",
+            "上|shang4",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "平均|ping2 jun1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "买|mai3",
+            "三|san1",
+            "次|ci4",
+            "买|mai3",
+            "得|de5",
+            "最|zui4",
+            "多|duo1",
+            "的|de5",
+            "是|shi4",
+            "衣服|yi1 fu5",
+            "和|he2",
+            "零食|ling2 shi2"
+          ],
+          "spoken": "ta1 men5/da4 duo1/zai4/dian4 shang1/ping2 tai2/shang5/mai3/dong1 xi5 , ping2 jun1/yi2/ge5/xing1 qi1/mai3/san1/ci4 , mai3/de5/zui4/duo1/de5/shi4/yi1 fu5/he2/ling2 shi2 .",
+          "de": "Sie kaufen meist auf Onlineplattformen ein, im Schnitt dreimal pro Woche, am häufigsten Kleidung und Süßigkeiten.",
+          "lit": "Sie kaufen meist auf Onlinehandelsplattformen, im Durchschnitt kaufen sie in einer Woche dreimal, am meisten kaufen sie Kleidung und Knabbereien."
+        },
+        {
+          "id": "h5-st48-08",
+          "zh": "高档的东西，他们很少买。",
+          "words": [
+            "高档|gao1 dang4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "他们|ta1 men5",
+            "很|hen3",
+            "少|shao3",
+            "买|mai3"
+          ],
+          "spoken": "gao1 dang4/de5/dong1 xi5 , ta1 men5/hen2/shao2/mai3 .",
+          "de": "Teure Markenware kaufen sie selten.",
+          "lit": "Hochwertige Sachen kaufen sie selten."
+        },
+        {
+          "id": "h5-st48-09",
+          "para": true,
+          "zh": "调研也发现，大城市和小城市的情况不太一样。",
+          "words": [
+            "调研|diao4 yan2",
+            "也|ye3",
+            "发现|fa1 xian4",
+            "大|da4",
+            "城市|cheng2 shi4",
+            "和|he2",
+            "小|xiao3",
+            "城市|cheng2 shi4",
+            "的|de5",
+            "情况|qing2 kuang4",
+            "不|bu4",
+            "太|tai4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "diao4 yan2/ye3/fa1 xian4 , da4/cheng2 shi4/he2/xiao3/cheng2 shi4/de5/qing2 kuang4/bu2/tai4/yi2 yang4 .",
+          "de": "Die Untersuchung zeigt auch, dass es in großen und kleinen Städten unterschiedlich aussieht.",
+          "lit": "Die Untersuchung hat auch entdeckt, dass die Lage in großen Städten und kleinen Städten nicht ganz gleich ist."
+        },
+        {
+          "id": "h5-st48-10",
+          "zh": "在经济发达的城市，房租很贵，因而年轻人能存下来的钱反而更少。",
+          "words": [
+            "在|zai4",
+            "经济|jing1 ji4",
+            "发达|fa1 da2",
+            "的|de5",
+            "城市|cheng2 shi4",
+            "房租|fang2 zu1",
+            "很|hen3",
+            "贵|gui4",
+            "因而|yin1 er2",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "能|neng2",
+            "存|cun2",
+            "下来|xia4 lai2",
+            "的|de5",
+            "钱|qian2",
+            "反而|fan3 er2",
+            "更|geng4",
+            "少|shao3"
+          ],
+          "spoken": "zai4/jing1 ji4/fa1 da2/de5/cheng2 shi4 , fang2 zu1/hen3/gui4 , yin1 er2/nian2 qing1/ren2/neng2/cun2/xia4 lai5/de5/qian2/fan3 er2/geng4/shao3 .",
+          "de": "In wirtschaftlich starken Städten sind die Mieten hoch, daher können junge Leute dort sogar weniger sparen.",
+          "lit": "In Städten mit entwickelter Wirtschaft ist die Miete sehr teuer, daher ist das Geld, das junge Leute zurücklegen können, im Gegenteil noch weniger."
+        },
+        {
+          "id": "h5-st48-11",
+          "zh": "在小城市，生活压力小一些，很多人更愿意为家人花钱。",
+          "words": [
+            "在|zai4",
+            "小|xiao3",
+            "城市|cheng2 shi4",
+            "生活|sheng1 huo2",
+            "压力|ya1 li4",
+            "小|xiao3",
+            "一些|yi4 xie1",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "更|geng4",
+            "愿意|yuan4 yi4",
+            "为|wei4",
+            "家人|jia1 ren2",
+            "花|hua1",
+            "钱|qian2"
+          ],
+          "spoken": "zai4/xiao3/cheng2 shi4 , sheng1 huo2/ya1 li4/xiao3/yi4 xie1 , hen3/duo1/ren2/geng4/yuan4 yi4/wei4/jia1 ren2/hua1/qian2 .",
+          "de": "In kleinen Städten ist der Druck im Alltag etwas geringer, und viele geben ihr Geld lieber für die Familie aus.",
+          "lit": "In kleinen Städten ist der Lebensdruck etwas kleiner, viele Menschen sind eher bereit, für die Familie Geld auszugeben."
+        },
+        {
+          "id": "h5-st48-12",
+          "para": true,
+          "zh": "负责这次调研的专家预计，明年年轻人花在网上的钱还会增加。",
+          "words": [
+            "负责|fu4 ze2",
+            "这|zhe4",
+            "次|ci4",
+            "调研|diao4 yan2",
+            "的|de5",
+            "专家|zhuan1 jia1",
+            "预计|yu4 ji4",
+            "明年|ming2 nian2",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "花|hua1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "的|de5",
+            "钱|qian2",
+            "还|hai2",
+            "会|hui4",
+            "增加|zeng1 jia1"
+          ],
+          "spoken": "fu4 ze2/zhe4/ci4/diao4 yan2/de5/zhuan1 jia1/yu4 ji4 , ming2 nian2/nian2 qing1/ren2/hua1/zai4/wang3 shang5/de5/qian2/hai2/hui4/zeng1 jia1 .",
+          "de": "Der Fachmann, der die Untersuchung geleitet hat, erwartet, dass junge Leute nächstes Jahr im Netz noch mehr ausgeben.",
+          "lit": "Der Experte, der für diese Untersuchung verantwortlich ist, rechnet damit, dass das Geld, das junge Leute im Netz ausgeben, nächstes Jahr noch zunimmt."
+        },
+        {
+          "id": "h5-st48-13",
+          "zh": "他认为，现在的经济形势不太稳定，年轻人不是不想花钱，而是不敢花钱。",
+          "words": [
+            "他|ta1",
+            "认为|ren4 wei2",
+            "现在|xian4 zai4",
+            "的|de5",
+            "经济|jing1 ji4",
+            "形势|xing2 shi4",
+            "不|bu4",
+            "太|tai4",
+            "稳定|wen3 ding4",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "想|xiang3",
+            "花|hua1",
+            "钱|qian2",
+            "而|er2",
+            "是|shi4",
+            "不|bu4",
+            "敢|gan3",
+            "花|hua1",
+            "钱|qian2"
+          ],
+          "spoken": "ta1/ren4 wei2 , xian4 zai4/de5/jing1 ji4/xing2 shi4/bu2/tai4/wen3 ding4 , nian2 qing1/ren2/bu2/shi4/bu4/xiang3/hua1/qian2 , er2/shi4/bu4/gan3/hua1/qian2 .",
+          "de": "Er meint, die wirtschaftliche Lage sei zurzeit nicht sehr stabil: Junge Leute wollen nicht etwa kein Geld ausgeben, sie trauen sich nur nicht.",
+          "lit": "Er ist der Ansicht, die jetzige Wirtschaftslage ist nicht sehr stabil, junge Leute wollen nicht kein Geld ausgeben, sondern wagen nicht, Geld auszugeben."
+        },
+        {
+          "id": "h5-st48-14",
+          "zh": "要是形势好起来，他们的消费也会跟着增加。",
+          "words": [
+            "要是|yao4 shi5",
+            "形势|xing2 shi4",
+            "好|hao3",
+            "起来|qi3 lai2",
+            "他们|ta1 men5",
+            "的|de5",
+            "消费|xiao1 fei4",
+            "也|ye3",
+            "会|hui4",
+            "跟|gen1",
+            "着|zhe5",
+            "增加|zeng1 jia1"
+          ],
+          "spoken": "yao4 shi5/xing2 shi4/hao2/qi3 lai5 , ta1 men5/de5/xiao1 fei4/ye3/hui4/gen1/zhe5/zeng1 jia1 .",
+          "de": "Wird die Lage besser, steigen auch ihre Ausgaben.",
+          "lit": "Wenn die Lage besser wird, nehmen ihre Konsumausgaben auch mit zu."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer hat die Umfrage gemacht?",
+          "options": [
+            "eine Marktforschungsfirma",
+            "Lenas Uni",
+            "eine Bank"
+          ],
+          "answer": 0,
+          "at": "h5-st48-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st48-02",
+          "q": {
+            "id": "h5-st48-q1",
+            "zh": "参加问卷的是什么人？",
+            "words": [
+              "参加|can1 jia1",
+              "问卷|wen4 juan4",
+              "的|de5",
+              "是|shi4",
+              "什么|shen2 me5",
+              "人|ren2"
+            ],
+            "spoken": "can1 jia1/wen4 juan4/de5/shi4/shen2 me5/ren2 ?",
+            "de": "Wer hat an der Umfrage teilgenommen?"
+          },
+          "options": [
+            {
+              "id": "h5-st48-q1a",
+              "zh": "三千多名十八到三十岁的年轻人。",
+              "words": [
+                "三|san1",
+                "千|qian1",
+                "多|duo1",
+                "名|ming2",
+                "十|shi2",
+                "八|ba1",
+                "到|dao4",
+                "三|san1",
+                "十|shi2",
+                "岁|sui4",
+                "的|de5",
+                "年轻|nian2 qing1",
+                "人|ren2"
+              ],
+              "spoken": "san1/qian1/duo1/ming2/shi2/ba1/dao4/san1/shi2/sui4/de5/nian2 qing1/ren2 .",
+              "de": "Über dreitausend junge Leute zwischen achtzehn und dreißig."
+            },
+            {
+              "id": "h5-st48-q1b",
+              "zh": "三百名大学老师。",
+              "words": [
+                "三|san1",
+                "百|bai3",
+                "名|ming2",
+                "大学|da4 xue2",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "san1/bai3/ming2/da4 xue2/lao3 shi1 .",
+              "de": "Dreihundert Hochschullehrer."
+            },
+            {
+              "id": "h5-st48-q1c",
+              "zh": "三千多家公司。",
+              "words": [
+                "三|san1",
+                "千|qian1",
+                "多|duo1",
+                "家|jia1",
+                "公司|gong1 si1"
+              ],
+              "spoken": "san1/qian1/duo1/jia1/gong1 si1 .",
+              "de": "Über dreitausend Firmen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür geben junge Leute ihr Geld größtenteils aus?",
+          "options": [
+            "für Essen, Miete und Verkehrsmittel",
+            "für Reisen und Sport",
+            "für teure Markenware"
+          ],
+          "answer": 0,
+          "at": "h5-st48-03"
+        },
+        {
+          "q": "Was bewirken die steigenden Preise?",
+          "options": [
+            "Viele geben ihr Geld vorsichtiger aus.",
+            "Viele kaufen mehr teure Sachen.",
+            "Niemand legt mehr Geld zurück."
+          ],
+          "answer": 0,
+          "at": "h5-st48-05"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st48-07",
+          "gap": 8,
+          "wrong": [
+            "全面|quan2 mian4",
+            "大型|da4 xing2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st48-09",
+          "at": "h5-st48-10",
+          "q": {
+            "id": "h5-st48-q2",
+            "zh": "在经济发达的城市，年轻人为什么存的钱更少？",
+            "words": [
+              "在|zai4",
+              "经济|jing1 ji4",
+              "发达|fa1 da2",
+              "的|de5",
+              "城市|cheng2 shi4",
+              "年轻|nian2 qing1",
+              "人|ren2",
+              "为什么|wei4 shen2 me5",
+              "存|cun2",
+              "的|de5",
+              "钱|qian2",
+              "更|geng4",
+              "少|shao3"
+            ],
+            "spoken": "zai4/jing1 ji4/fa1 da2/de5/cheng2 shi4 , nian2 qing1/ren2/wei4 shen2 me5/cun2/de5/qian2/geng4/shao3 ?",
+            "de": "Warum legen junge Leute in wirtschaftlich starken Städten weniger zurück?"
+          },
+          "options": [
+            {
+              "id": "h5-st48-q2a",
+              "zh": "因为房租很贵。",
+              "words": [
+                "因为|yin1 wei4",
+                "房租|fang2 zu1",
+                "很|hen3",
+                "贵|gui4"
+              ],
+              "spoken": "yin1 wei4/fang2 zu1/hen3/gui4 .",
+              "de": "Weil die Miete sehr hoch ist."
+            },
+            {
+              "id": "h5-st48-q2b",
+              "zh": "因为他们不喜欢存钱。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "存|cun2",
+                "钱|qian2"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/bu4/xi3 huan5/cun2/qian2 .",
+              "de": "Weil sie nicht gern sparen."
+            },
+            {
+              "id": "h5-st48-q2c",
+              "zh": "因为那里没有电商平台。",
+              "words": [
+                "因为|yin1 wei4",
+                "那里|na4 li3",
+                "没有|mei2 you3",
+                "电商|dian4 shang1",
+                "平台|ping2 tai2"
+              ],
+              "spoken": "yin1 wei4/na4 li5/mei2 you3/dian4 shang1/ping2 tai2 .",
+              "de": "Weil es dort keine Onlineplattformen gibt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür geben viele in kleinen Städten ihr Geld lieber aus?",
+          "options": [
+            "für die Familie",
+            "für Reisen ins Ausland",
+            "für Kleidung"
+          ],
+          "answer": 0,
+          "at": "h5-st48-11"
+        },
+        {
+          "q": "Was erwartet der Fachmann für nächstes Jahr?",
+          "options": [
+            "Junge Leute geben im Netz noch mehr aus.",
+            "Die Mieten werden billiger.",
+            "Junge Leute kaufen weniger im Netz."
+          ],
+          "answer": 0,
+          "at": "h5-st48-12"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st48-12",
+          "at": "h5-st48-14",
+          "q": {
+            "id": "h5-st48-q3",
+            "zh": "专家认为年轻人为什么花钱小心？",
+            "words": [
+              "专家|zhuan1 jia1",
+              "认为|ren4 wei2",
+              "年轻|nian2 qing1",
+              "人|ren2",
+              "为什么|wei4 shen2 me5",
+              "花|hua1",
+              "钱|qian2",
+              "小心|xiao3 xin1"
+            ],
+            "spoken": "zhuan1 jia1/ren4 wei2/nian2 qing1/ren2/wei4 shen2 me5/hua1/qian2/xiao3 xin1 ?",
+            "de": "Warum geben junge Leute laut dem Fachmann vorsichtig Geld aus?"
+          },
+          "options": [
+            {
+              "id": "h5-st48-q3a",
+              "zh": "因为经济形势不太稳定，他们不敢花钱。",
+              "words": [
+                "因为|yin1 wei4",
+                "经济|jing1 ji4",
+                "形势|xing2 shi4",
+                "不|bu4",
+                "太|tai4",
+                "稳定|wen3 ding4",
+                "他们|ta1 men5",
+                "不|bu4",
+                "敢|gan3",
+                "花|hua1",
+                "钱|qian2"
+              ],
+              "spoken": "yin1 wei4/jing1 ji4/xing2 shi4/bu2/tai4/wen3 ding4 , ta1 men5/bu4/gan3/hua1/qian2 .",
+              "de": "Weil die Wirtschaftslage unsicher ist und sie sich nicht trauen."
+            },
+            {
+              "id": "h5-st48-q3b",
+              "zh": "因为他们根本不想买东西。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "根本|gen1 ben3",
+                "不|bu4",
+                "想|xiang3",
+                "买|mai3",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/gen1 ben3/bu4/xiang2/mai3/dong1 xi5 .",
+              "de": "Weil sie überhaupt nichts kaufen wollen."
+            },
+            {
+              "id": "h5-st48-q3c",
+              "zh": "因为东西都太便宜了。",
+              "words": [
+                "因为|yin1 wei4",
+                "东西|dong1 xi5",
+                "都|dou1",
+                "太|tai4",
+                "便宜|pian2 yi5",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/dong1 xi5/dou1/tai4/pian2 yi5/le5 .",
+              "de": "Weil alles zu billig ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "发达|fa1 da2",
+            "预计|yu4 ji4",
+            "形势|xing2 shi4",
+            "统计|tong3 ji4"
           ]
         }
       ],
