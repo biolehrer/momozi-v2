@@ -204,6 +204,11 @@ export interface WordExample {
   de: string
   /** Wortschlüssel in Satzfolge, ohne Satzzeichen, wie bei den Lernsätzen: Sie legen Zerlegung und Pinyin fest */
   words: string[]
+  /**
+   * nur für die Inhaltsprüfung: das Wort der nächsten Karte, ohne das sich dieses Wort nicht zeigen lässt (哪 ohne 国);
+   * sonst nutzt ein Satz nur Wörter, die man an der Karte schon kennt
+   */
+  ahead?: string[]
 }
 
 export interface WordExampleFile {
