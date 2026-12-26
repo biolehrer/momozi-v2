@@ -4123,6 +4123,925 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-cv05",
+      "title": "An alles gedacht",
+      "scene": "Haoran zeigt Lena und Xinyi, was er für seinen Laden ausgerechnet hat.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv05-01",
+          "who": "haoran",
+          "zh": "你们看，我都算好了。这是我的本子。",
+          "words": [
+            "你们|ni3 men5",
+            "看|kan4",
+            "我|wo3",
+            "都|dou1",
+            "算|suan4",
+            "好|hao3",
+            "了|le5",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "本子|ben3 zi5"
+          ],
+          "spoken": "ni3 men5/kan4 , wo3/dou1/suan4/hao3/le5 . zhe4/shi4/wo3/de5/ben3 zi5 .",
+          "de": "Schaut her, ich habe alles ausgerechnet. Hier ist mein Heft.",
+          "lit": "Schaut, ich habe alles fertig gerechnet. Das ist mein Heft."
+        },
+        {
+          "id": "h5-cv05-02",
+          "who": "lena",
+          "zh": "这么多数字！你都算了什么？",
+          "words": [
+            "这么|zhe4 me5",
+            "多数|duo1 shu4",
+            "字|zi4",
+            "你|ni3",
+            "都|dou1",
+            "算|suan4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "zhe4 me5/duo1 shu4/zi4 ! ni3/dou1/suan4/le5/shen2 me5 ?",
+          "de": "So viele Zahlen! Was hast du alles ausgerechnet?",
+          "lit": "So viele Zahlen! Was hast du alles gerechnet?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你又写新年计划了？",
+                "words": [
+                  "你|ni3",
+                  "又|you4",
+                  "写|xie3",
+                  "新年|xin1 nian2",
+                  "计划|ji4 hua4",
+                  "了|le5"
+                ],
+                "spoken": "ni3/you4/xie3/xin1 nian2/ji4 hua4/le5 ?",
+                "de": "Hast du wieder Pläne fürs neue Jahr geschrieben?",
+                "why": "Haoran zeigt euch seine Rechnung für den Laden, nicht seine Pläne fürs Jahr."
+              },
+              {
+                "zh": "我不想看数字。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "看|kan4",
+                  "数字|shu4 zi4"
+                ],
+                "spoken": "wo3/bu4/xiang3/kan4/shu4 zi4 .",
+                "de": "Ich will keine Zahlen sehen.",
+                "why": "Du willst Haoran ja helfen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv05-03",
+          "who": "haoran",
+          "zh": "面、肉、菜，每天要多少，一个月要多少，都在这儿。",
+          "words": [
+            "面|mian4",
+            "肉|rou4",
+            "菜|cai4",
+            "每|mei3",
+            "天|tian1",
+            "要|yao4",
+            "多少|duo1 shao5",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "要|yao4",
+            "多少|duo1 shao5",
+            "都|dou1",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "mian4 , rou4 , cai4 , mei3/tian1/yao4/duo1 shao5 , yi2/ge5/yue4/yao4/duo1 shao5 , dou1/zai4/zhe4 r5 .",
+          "de": "Mehl, Fleisch, Gemüse: wie viel am Tag, wie viel im Monat, alles steht hier.",
+          "lit": "Mehl, Fleisch, Gemüse, wie viel man jeden Tag braucht, wie viel man in einem Monat braucht, alles ist hier."
+        },
+        {
+          "id": "h5-cv05-04",
+          "who": "xinyi",
+          "zh": "人呢？你自己又不会做包子。",
+          "words": [
+            "人|ren2",
+            "呢|ne5",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "又|you4",
+            "不|bu4",
+            "会|hui4",
+            "做|zuo4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ren2/ne5 ? ni3/zi4 ji3/you4/bu2/hui4/zuo4/bao1 zi5 .",
+          "de": "Und das Personal? Du kannst ja selbst keine Baozi machen.",
+          "lit": "Und die Menschen? Du selbst kannst doch keine Baozi machen."
+        },
+        {
+          "id": "h5-cv05-05",
+          "who": "haoran",
+          "zh": "我请一位做包子的师傅，再请一个人帮忙卖。他们的工资我也算了。",
+          "words": [
+            "我|wo3",
+            "请|qing3",
+            "一|yi1",
+            "位|wei4",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "师傅|shi1 fu5",
+            "再|zai4",
+            "请|qing3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "帮忙|bang1 mang2",
+            "卖|mai4",
+            "他们|ta1 men5",
+            "的|de5",
+            "工资|gong1 zi1",
+            "我|wo3",
+            "也|ye3",
+            "算|suan4",
+            "了|le5"
+          ],
+          "spoken": "wo2/qing3/yi2/wei4/zuo4/bao1 zi5/de5/shi1 fu5 , zai4/qing3/yi2/ge5/ren2/bang1 mang2/mai4 . ta1 men5/de5/gong1 zi1/wo2/ye3/suan4/le5 .",
+          "de": "Ich stelle einen Meister für die Baozi ein und noch jemanden, der beim Verkauf hilft. Ihre Löhne habe ich auch gerechnet.",
+          "lit": "Ich stelle einen Meister ein, der Baozi macht, und dann noch einen Menschen, der beim Verkaufen hilft. Ihre Löhne habe ich auch gerechnet."
+        },
+        {
+          "id": "h5-cv05-06",
+          "who": "lena",
+          "zh": "不错啊，你想得很清楚。那一个月能挣多少？",
+          "words": [
+            "不错|bu2 cuo4",
+            "啊|a5",
+            "你|ni3",
+            "想|xiang3",
+            "得|de5",
+            "很|hen3",
+            "清楚|qing1 chu5",
+            "那|na4",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "能|neng2",
+            "挣|zheng4",
+            "多少|duo1 shao5"
+          ],
+          "spoken": "bu2 cuo4/a5 , ni2/xiang3/de5/hen3/qing1 chu5 . na4/yi2/ge5/yue4/neng2/zheng4/duo1 shao5 ?",
+          "de": "Nicht schlecht, du hast gründlich nachgedacht. Und wie viel verdienst du dann im Monat?",
+          "lit": "Nicht schlecht, du hast sehr klar gedacht. Wie viel kann man dann in einem Monat verdienen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不错啊，那你一天吃几个包子？",
+                "words": [
+                  "不错|bu2 cuo4",
+                  "啊|a5",
+                  "那|na4",
+                  "你|ni3",
+                  "一|yi1",
+                  "天|tian1",
+                  "吃|chi1",
+                  "几|ji3",
+                  "个|ge4",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "bu2 cuo4/a5 , na4/ni3/yi4/tian1/chi1/ji3/ge5/bao1 zi5 ?",
+                "de": "Nicht schlecht. Und wie viele Baozi isst du am Tag?",
+                "why": "Erst einmal geht es um sein Geld, nicht um sein Frühstück."
+              },
+              {
+                "zh": "你会自己做包子吗？",
+                "words": [
+                  "你|ni3",
+                  "会|hui4",
+                  "自己|zi4 ji3",
+                  "做|zuo4",
+                  "包子|bao1 zi5",
+                  "吗|ma5"
+                ],
+                "spoken": "ni3/hui4/zi4 ji3/zuo4/bao1 zi5/ma5 ?",
+                "de": "Machst du die Baozi selbst?",
+                "why": "Er hat gerade gesagt, dass er dafür einen Meister einstellt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv05-07",
+          "who": "haoran",
+          "zh": "假如每天卖五百个，一个月就能挣一万多。",
+          "words": [
+            "假如|jia3 ru2",
+            "每|mei3",
+            "天|tian1",
+            "卖|mai4",
+            "五|wu3",
+            "百|bai3",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "就|jiu4",
+            "能|neng2",
+            "挣|zheng4",
+            "一|yi1",
+            "万|wan4",
+            "多|duo1"
+          ],
+          "spoken": "jia3 ru2/mei3/tian1/mai4/wu2/bai3/ge5 , yi2/ge5/yue4/jiu4/neng2/zheng4/yi2/wan4/duo1 .",
+          "de": "Wenn ich jeden Tag fünfhundert verkaufe, verdiene ich über zehntausend im Monat.",
+          "lit": "Angenommen, ich verkaufe jeden Tag fünfhundert, dann kann ich in einem Monat über zehntausend verdienen."
+        },
+        {
+          "id": "h5-cv05-08",
+          "who": "xinyi",
+          "zh": "听起来不错。",
+          "words": [
+            "听|ting1",
+            "起来|qi3 lai2",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "ting1/qi3 lai5/bu2 cuo4 .",
+          "de": "Klingt gut.",
+          "lit": "Hört sich nicht schlecht an."
+        },
+        {
+          "id": "h5-cv05-09",
+          "who": "lena",
+          "zh": "等一下，房租呢？你算了房租吗？",
+          "words": [
+            "等|deng3",
+            "一下|yi2 xia4",
+            "房租|fang2 zu1",
+            "呢|ne5",
+            "你|ni3",
+            "算|suan4",
+            "了|le5",
+            "房租|fang2 zu1",
+            "吗|ma5"
+          ],
+          "spoken": "deng3/yi2 xia4 , fang2 zu1/ne5 ? ni3/suan4/le5/fang2 zu1/ma5 ?",
+          "de": "Moment, und die Miete? Hast du die Miete eingerechnet?",
+          "lit": "Warte kurz, und die Miete? Hast du die Miete gerechnet?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "等一下，你最喜欢吃什么包子？",
+                "words": [
+                  "等|deng3",
+                  "一下|yi2 xia4",
+                  "你|ni3",
+                  "最|zui4",
+                  "喜欢|xi3 huan5",
+                  "吃|chi1",
+                  "什么|shen2 me5",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "deng3/yi2 xia4 , ni3/zui4/xi3 huan5/chi1/shen2 me5/bao1 zi5 ?",
+                "de": "Moment, welche Baozi isst du am liebsten?",
+                "why": "Das wissen alle, und es gehört nicht in die Rechnung."
+              },
+              {
+                "zh": "太好了，你一定会成功的！",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "你|ni3",
+                  "一定|yi2 ding4",
+                  "会|hui4",
+                  "成功|cheng2 gong1",
+                  "的|de5"
+                ],
+                "spoken": "tai4/hao3/le5 , ni3/yi2 ding4/hui4/cheng2 gong1/de5 !",
+                "de": "Super, du wirst bestimmt Erfolg haben!",
+                "why": "In seiner Rechnung fehlt noch etwas Wichtiges."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv05-10",
+          "who": "haoran",
+          "zh": "房租？……我忘了。",
+          "words": [
+            "房租|fang2 zu1",
+            "我|wo3",
+            "忘|wang4",
+            "了|le5"
+          ],
+          "spoken": "fang2 zu1 ? wo3/wang4/le5 .",
+          "de": "Die Miete? … Die habe ich vergessen.",
+          "lit": "Die Miete? … Ich habe es vergessen."
+        },
+        {
+          "id": "h5-cv05-11",
+          "who": "xinyi",
+          "zh": "你连每天用多少面都算了，就是没算房租？",
+          "words": [
+            "你|ni3",
+            "连|lian2",
+            "每|mei3",
+            "天|tian1",
+            "用|yong4",
+            "多少|duo1 shao5",
+            "面|mian4",
+            "都|dou1",
+            "算|suan4",
+            "了|le5",
+            "就是|jiu4 shi4",
+            "没|mei2",
+            "算|suan4",
+            "房租|fang2 zu1"
+          ],
+          "spoken": "ni3/lian2/mei3/tian1/yong4/duo1 shao5/mian4/dou1/suan4/le5 , jiu4 shi4/mei2/suan4/fang2 zu1 ?",
+          "de": "Du hast sogar ausgerechnet, wie viel Mehl du jeden Tag brauchst, nur die Miete nicht?",
+          "lit": "Du hast sogar gerechnet, wie viel Mehl du jeden Tag verwendest, nur die Miete hast du nicht gerechnet?"
+        },
+        {
+          "id": "h5-cv05-12",
+          "who": "haoran",
+          "zh": "我一直在想包子的事，房子的事一点儿也没想。",
+          "words": [
+            "我|wo3",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "想|xiang3",
+            "包子|bao1 zi5",
+            "的|de5",
+            "事|shi4",
+            "房子|fang2 zi5",
+            "的|de5",
+            "事|shi4",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "没|mei2",
+            "想|xiang3"
+          ],
+          "spoken": "wo3/yi4 zhi2/zai4/xiang3/bao1 zi5/de5/shi4 , fang2 zi5/de5/shi4/yi4 dian2 r5/ye3/mei2/xiang3 .",
+          "de": "Ich habe die ganze Zeit an die Baozi gedacht und an die Räume überhaupt nicht.",
+          "lit": "Ich habe die ganze Zeit an die Sache mit den Baozi gedacht, an die Sache mit dem Haus kein bisschen."
+        },
+        {
+          "id": "h5-cv05-13",
+          "who": "lena",
+          "zh": "在北京，一个小店一个月的房租可能要一万多。",
+          "words": [
+            "在|zai4",
+            "北京|bei3 jing1",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "店|dian4",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "的|de5",
+            "房租|fang2 zu1",
+            "可能|ke3 neng2",
+            "要|yao4",
+            "一|yi1",
+            "万|wan4",
+            "多|duo1"
+          ],
+          "spoken": "zai4/bei3 jing1 , yi2/ge5/xiao3/dian4/yi2/ge5/yue4/de5/fang2 zu1/ke3 neng2/yao4/yi2/wan4/duo1 .",
+          "de": "In Peking kostet ein kleiner Laden vielleicht über zehntausend Miete im Monat.",
+          "lit": "In Peking braucht die Miete eines kleinen Ladens für einen Monat vielleicht über zehntausend.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "房租很便宜，一个月几百块。",
+                "words": [
+                  "房租|fang2 zu1",
+                  "很|hen3",
+                  "便宜|pian2 yi5",
+                  "一|yi1",
+                  "个|ge4",
+                  "月|yue4",
+                  "几|ji3",
+                  "百|bai3",
+                  "块|kuai4"
+                ],
+                "spoken": "fang2 zu1/hen3/pian2 yi5 , yi2/ge5/yue4/ji2/bai3/kuai4 .",
+                "de": "Die Miete ist billig, ein paar hundert im Monat.",
+                "why": "In Peking ist ein Laden viel teurer."
+              },
+              {
+                "zh": "房租不用算，店都是送的。",
+                "words": [
+                  "房租|fang2 zu1",
+                  "不用|bu2 yong4",
+                  "算|suan4",
+                  "店|dian4",
+                  "都|dou1",
+                  "是|shi4",
+                  "送|song4",
+                  "的|de5"
+                ],
+                "spoken": "fang2 zu1/bu2 yong4/suan4 , dian4/dou1/shi4/song4/de5 .",
+                "de": "Die Miete muss man nicht rechnen, Läden bekommt man geschenkt.",
+                "why": "Niemand schenkt ihm einen Laden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv05-14",
+          "who": "haoran",
+          "zh": "一万多？那我挣的钱都给房租了！",
+          "words": [
+            "一|yi1",
+            "万|wan4",
+            "多|duo1",
+            "那|na4",
+            "我|wo3",
+            "挣|zheng4",
+            "的|de5",
+            "钱|qian2",
+            "都|dou1",
+            "给|gei3",
+            "房租|fang2 zu1",
+            "了|le5"
+          ],
+          "spoken": "yi2/wan4/duo1 ? na4/wo3/zheng4/de5/qian2/dou1/gei3/fang2 zu1/le5 !",
+          "de": "Über zehntausend? Dann geht mein ganzer Gewinn für die Miete drauf!",
+          "lit": "Über zehntausend? Dann habe ich das verdiente Geld ganz der Miete gegeben!"
+        },
+        {
+          "id": "h5-cv05-15",
+          "who": "lena",
+          "zh": "也不一定。你可以先找一个小一点儿的地方。",
+          "words": [
+            "也|ye3",
+            "不|bu4",
+            "一定|yi2 ding4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "先|xian1",
+            "找|zhao3",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "一点儿|yi4 dian3 r5",
+            "的|de5",
+            "地方|di4 fang5"
+          ],
+          "spoken": "ye3/bu4/yi2 ding4 . ni2/ke2 yi3/xian1/zhao3/yi2/ge5/xiao3/yi4 dian3 r5/de5/di4 fang5 .",
+          "de": "Nicht unbedingt. Du kannst dir erst einmal einen kleineren Raum suchen.",
+          "lit": "Auch nicht sicher. Du kannst zuerst einen etwas kleineren Ort suchen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你别开店了，太危险了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "别|bie2",
+                  "开|kai1",
+                  "店|dian4",
+                  "了|le5",
+                  "太|tai4",
+                  "危险|wei1 xian3",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/bie2/kai1/dian4/le5 , tai4/wei1 xian3/le5 .",
+                "de": "Dann lass das mit dem Laden, das ist zu gefährlich.",
+                "why": "Du willst ihm Mut machen, nicht den Traum ausreden."
+              },
+              {
+                "zh": "房租不重要，包子好吃就行。",
+                "words": [
+                  "房租|fang2 zu1",
+                  "不|bu4",
+                  "重要|zhong4 yao4",
+                  "包子|bao1 zi5",
+                  "好吃|hao3 chi1",
+                  "就|jiu4",
+                  "行|xing2"
+                ],
+                "spoken": "fang2 zu1/bu2/zhong4 yao4 , bao1 zi5/hao3 chi1/jiu4/xing2 .",
+                "de": "Die Miete ist egal, Hauptsache die Baozi schmecken.",
+                "why": "Die Miete ist gerade das Problem."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv05-16",
+          "who": "xinyi",
+          "zh": "对，别急。一旦开了店才发现算错了，后果会很严重。现在发现，正好。",
+          "words": [
+            "对|dui4",
+            "别|bie2",
+            "急|ji2",
+            "一旦|yi2 dan4",
+            "开|kai1",
+            "了|le5",
+            "店|dian4",
+            "才|cai2",
+            "发现|fa1 xian4",
+            "算|suan4",
+            "错|cuo4",
+            "了|le5",
+            "后果|hou4 guo3",
+            "会|hui4",
+            "很|hen3",
+            "严重|yan2 zhong4",
+            "现在|xian4 zai4",
+            "发现|fa1 xian4",
+            "正好|zheng4 hao3"
+          ],
+          "spoken": "dui4 , bie2/ji2 . yi2 dan4/kai1/le5/dian4/cai2/fa1 xian4/suan4/cuo4/le5 , hou4 guo3/hui4/hen3/yan2 zhong4 . xian4 zai4/fa1 xian4 , zheng4 hao3 .",
+          "de": "Genau, keine Panik. Merkt man erst nach der Eröffnung, dass man sich verrechnet hat, sind die Folgen ernst. Jetzt ist genau richtig.",
+          "lit": "Richtig, sei nicht ungeduldig. Sobald man den Laden eröffnet hat und erst dann entdeckt, dass man sich verrechnet hat, werden die Folgen sehr ernst sein. Jetzt entdeckt, gerade richtig."
+        },
+        {
+          "id": "h5-cv05-17",
+          "who": "haoran",
+          "zh": "那我每天卖一千个！",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "卖|mai4",
+            "一|yi1",
+            "千|qian1",
+            "个|ge4"
+          ],
+          "spoken": "na4/wo2/mei3/tian1/mai4/yi4/qian1/ge5 !",
+          "de": "Dann verkaufe ich eben tausend am Tag!",
+          "lit": "Dann verkaufe ich jeden Tag tausend!"
+        },
+        {
+          "id": "h5-cv05-18",
+          "who": "lena",
+          "zh": "那你得先少吃一点儿。从你的本子来看，你自己每天要吃二十个。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "得|dei3",
+            "先|xian1",
+            "少|shao3",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "从|cong2",
+            "你|ni3",
+            "的|de5",
+            "本子|ben3 zi5",
+            "来|lai2",
+            "看|kan4",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "每|mei3",
+            "天|tian1",
+            "要|yao4",
+            "吃|chi1",
+            "二|er4",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "na4/ni2/dei3/xian1/shao3/chi1/yi4 dian3 r5 . cong2/ni3/de5/ben3 zi5/lai2/kan4 , ni3/zi4 ji2/mei3/tian1/yao4/chi1/er4/shi2/ge5 .",
+          "de": "Dann musst du erst einmal weniger essen. Nach deinem Heft isst du selbst zwanzig am Tag.",
+          "lit": "Dann musst du zuerst ein bisschen weniger essen. Von deinem Heft aus gesehen willst du selbst jeden Tag zwanzig essen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一千个太少了，卖两千个吧。",
+                "words": [
+                  "一|yi1",
+                  "千|qian1",
+                  "个|ge4",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "卖|mai4",
+                  "两|liang3",
+                  "千|qian1",
+                  "个|ge4",
+                  "吧|ba5"
+                ],
+                "spoken": "yi4/qian1/ge5/tai4/shao3/le5 , mai4/liang3/qian1/ge5/ba5 .",
+                "de": "Tausend sind zu wenig, verkauf zweitausend.",
+                "why": "Schon fünfhundert am Tag sind viel."
+              },
+              {
+                "zh": "好，我每天帮你吃二十个。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "帮|bang1",
+                  "你|ni3",
+                  "吃|chi1",
+                  "二|er4",
+                  "十|shi2",
+                  "个|ge4"
+                ],
+                "spoken": "hao3 , wo2/mei3/tian1/bang1/ni3/chi1/er4/shi2/ge5 .",
+                "de": "Gut, ich helfe dir jeden Tag, zwanzig zu essen.",
+                "why": "Dann würde er noch weniger verdienen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv05-19",
+          "who": "haoran",
+          "zh": "这二十个不能少，这是我的工资！",
+          "words": [
+            "这|zhe4",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "不|bu4",
+            "能|neng2",
+            "少|shao3",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "工资|gong1 zi1"
+          ],
+          "spoken": "zhe4/er4/shi2/ge5/bu4/neng2/shao3 , zhe4/shi4/wo3/de5/gong1 zi1 !",
+          "de": "An den zwanzig wird nicht gespart, die sind mein Lohn!",
+          "lit": "Diese zwanzig dürfen nicht weniger werden, das ist mein Lohn!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was steht in Haorans Heft?",
+          "options": [
+            "wie viel Mehl, Fleisch und Gemüse er braucht",
+            "seine Pläne fürs neue Jahr",
+            "die Telefonnummern seiner Kunden"
+          ],
+          "answer": 0,
+          "at": "h5-cv05-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv05-04",
+          "at": "h5-cv05-05",
+          "q": {
+            "id": "h5-cv05-q1",
+            "zh": "浩然自己会做包子吗？",
+            "words": [
+              "浩然|hao4 ran2",
+              "自己|zi4 ji3",
+              "会|hui4",
+              "做|zuo4",
+              "包子|bao1 zi5",
+              "吗|ma5"
+            ],
+            "spoken": "hao4 ran2/zi4 ji3/hui4/zuo4/bao1 zi5/ma5 ?",
+            "de": "Kann Haoran selbst Baozi machen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv05-q1a",
+              "zh": "不会，他要请一位师傅。",
+              "words": [
+                "不|bu4",
+                "会|hui4",
+                "他|ta1",
+                "要|yao4",
+                "请|qing3",
+                "一|yi1",
+                "位|wei4",
+                "师傅|shi1 fu5"
+              ],
+              "spoken": "bu2/hui4 , ta1/yao4/qing3/yi2/wei4/shi1 fu5 .",
+              "de": "Nein, er will einen Meister einstellen."
+            },
+            {
+              "id": "h5-cv05-q1b",
+              "zh": "会，他每天自己做。",
+              "words": [
+                "会|hui4",
+                "他|ta1",
+                "每|mei3",
+                "天|tian1",
+                "自己|zi4 ji3",
+                "做|zuo4"
+              ],
+              "spoken": "hui4 , ta1/mei3/tian1/zi4 ji3/zuo4 .",
+              "de": "Ja, er macht sie jeden Tag selbst."
+            },
+            {
+              "id": "h5-cv05-q1c",
+              "zh": "会，他学了很多年。",
+              "words": [
+                "会|hui4",
+                "他|ta1",
+                "学|xue2",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "年|nian2"
+              ],
+              "spoken": "hui4 , ta1/xue2/le5/hen3/duo1/nian2 .",
+              "de": "Ja, er hat es viele Jahre gelernt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel will Haoran im Monat verdienen?",
+          "options": [
+            "über zehntausend Yuan",
+            "fünfhundert Yuan",
+            "zwanzigtausend Yuan"
+          ],
+          "answer": 0,
+          "at": "h5-cv05-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv05-07",
+          "gap": 0,
+          "wrong": [
+            "所以|suo3 yi3",
+            "因为|yin1 wei4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv05-09",
+          "at": "h5-cv05-10",
+          "q": {
+            "id": "h5-cv05-q2",
+            "zh": "浩然忘了算什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "忘|wang4",
+              "了|le5",
+              "算|suan4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/wang4/le5/suan4/shen2 me5 ?",
+            "de": "Was hat Haoran vergessen einzurechnen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv05-q2a",
+              "zh": "房租。",
+              "words": [
+                "房租|fang2 zu1"
+              ],
+              "spoken": "fang2 zu1 .",
+              "de": "Die Miete."
+            },
+            {
+              "id": "h5-cv05-q2b",
+              "zh": "工资。",
+              "words": [
+                "工资|gong1 zi1"
+              ],
+              "spoken": "gong1 zi1 .",
+              "de": "Die Löhne."
+            },
+            {
+              "id": "h5-cv05-q2c",
+              "zh": "肉。",
+              "words": [
+                "肉|rou4"
+              ],
+              "spoken": "rou4 .",
+              "de": "Das Fleisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist es gut, dass sie den Fehler jetzt finden?",
+          "options": [
+            "Nach der Eröffnung wären die Folgen ernst.",
+            "Die Miete ist jetzt billiger.",
+            "Haoran hat jetzt mehr Zeit."
+          ],
+          "answer": 0,
+          "at": "h5-cv05-16"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv05-04",
+            "h5-cv05-08",
+            "h5-cv05-11",
+            "h5-cv05-17"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv05-16"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv05-17",
+          "at": "h5-cv05-19",
+          "q": {
+            "id": "h5-cv05-q3",
+            "zh": "从浩然的本子来看，他自己每天吃几个包子？",
+            "words": [
+              "从|cong2",
+              "浩然|hao4 ran2",
+              "的|de5",
+              "本子|ben3 zi5",
+              "来|lai2",
+              "看|kan4",
+              "他|ta1",
+              "自己|zi4 ji3",
+              "每|mei3",
+              "天|tian1",
+              "吃|chi1",
+              "几|ji3",
+              "个|ge4",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "cong2/hao4 ran2/de5/ben3 zi5/lai2/kan4 , ta1/zi4 ji2/mei3/tian1/chi1/ji3/ge5/bao1 zi5 ?",
+            "de": "Wie viele Baozi isst Haoran laut seinem Heft selbst am Tag?"
+          },
+          "options": [
+            {
+              "id": "h5-cv05-q3a",
+              "zh": "二十个。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "er4/shi2/ge5 .",
+              "de": "Zwanzig."
+            },
+            {
+              "id": "h5-cv05-q3b",
+              "zh": "五百个。",
+              "words": [
+                "五|wu3",
+                "百|bai3",
+                "个|ge4"
+              ],
+              "spoken": "wu2/bai3/ge5 .",
+              "de": "Fünfhundert."
+            },
+            {
+              "id": "h5-cv05-q3c",
+              "zh": "一千个。",
+              "words": [
+                "一|yi1",
+                "千|qian1",
+                "个|ge4"
+              ],
+              "spoken": "yi4/qian1/ge5 .",
+              "de": "Tausend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "挣|zheng4",
+            "假如|jia3 ru2",
+            "后果|hou4 guo3",
+            "工资|gong1 zi1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }

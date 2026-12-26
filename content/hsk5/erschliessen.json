@@ -270,6 +270,62 @@
         "今后|jin1 hou4",
         "今天|jin1 tian1"
       ]
+    },
+    "资金|zi1 jin1": {
+      "wrong": [
+        "工资|gong1 zi1",
+        "奖金|jiang3 jin1",
+        "资料|zi1 liao4"
+      ]
+    },
+    "后果|hou4 guo3": {
+      "wrong": [
+        "结果|jie2 guo3",
+        "水果|shui3 guo3",
+        "后来|hou4 lai2"
+      ]
+    },
+    "员工|yuan2 gong1": {
+      "wrong": [
+        "服务|fu2 wu4",
+        "工人|gong1 ren2",
+        "演员|yan3 yuan2"
+      ]
+    },
+    "离职|li2 zhi2": {
+      "wrong": [
+        "离开|li2 kai1",
+        "职业|zhi2 ye4",
+        "距离|ju4 li2"
+      ]
+    },
+    "全力|quan2 li4": {
+      "wrong": [
+        "全部|quan2 bu4",
+        "力气|li4 qi5",
+        "安全|an1 quan2"
+      ]
+    },
+    "实力|shi2 li4": {
+      "wrong": [
+        "实际|shi2 ji4",
+        "力气|li4 qi5",
+        "其实|qi2 shi2"
+      ]
+    },
+    "风险|feng1 xian3": {
+      "wrong": [
+        "危险|wei1 xian3",
+        "风景|feng1 jing3",
+        "保险|bao3 xian3"
+      ]
+    },
+    "必然|bi4 ran2": {
+      "wrong": [
+        "必须|bi4 xu1",
+        "当然|dang1 ran2",
+        "虽然|sui1 ran2"
+      ]
     }
   }
 }

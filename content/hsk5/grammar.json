@@ -499,6 +499,212 @@
         "by": "Claude",
         "date": "2026-12-25"
       }
+    },
+    {
+      "id": "h5-g120",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 348, 397",
+      "title": "Sobald einmal: 一旦 …, 就 …",
+      "summary": "一旦 (yídàn) heißt „sobald einmal, wenn erst einmal“: Es nennt etwas, das noch nicht geschehen ist, aber geschehen kann, und dahinter mit 就, was dann sicher folgt. 一旦开了店，就不能随便关门。 Wenn der Laden erst einmal offen ist, kann man ihn nicht einfach wieder schließen.",
+      "explain": [
+        "Was folgt, ist meist ernst und schwer rückgängig zu machen: 一旦资金不够，就会有很大的麻烦。 Wenn das Geld einmal nicht reicht, gibt es große Probleme.",
+        "一旦 steht vor oder hinter dem Subjekt: 一旦你决定了 (yídàn nǐ juédìng le) oder 你一旦决定了 (nǐ yídàn juédìng le)，就别后悔。",
+        "Anders als 如果 ist 一旦 keine bloße Annahme: Es rechnet damit, dass der Fall eintreten kann, und sagt, was ab diesem Zeitpunkt gilt."
+      ],
+      "patterns": [
+        {
+          "form": "一旦 + Ereignis，就 + Folge",
+          "de": "sobald einmal …, dann …"
+        },
+        {
+          "form": "Subjekt + 一旦 + Verb …，就 …",
+          "de": "wenn jemand erst einmal …, dann …"
+        }
+      ],
+      "examples": [
+        "h5-l22-s15",
+        "h5-l22-s16",
+        "h5-l22-s18"
+      ],
+      "pitfalls": [
+        "一旦 passt nicht zu dem, was regelmäßig geschieht: Für „immer wenn“ sagt man 每次 … 都 (měi cì … dōu)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g121",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 358, 398",
+      "title": "Angenommen: 假如 …, 就 …",
+      "summary": "假如 (jiǎrú) heißt „angenommen, falls“: Es nennt eine Annahme, und dahinter steht, oft mit 就, was dann folgt. 假如生意不好，他就再找一份工作。 Falls das Geschäft schlecht läuft, sucht er sich eben wieder eine Stelle.",
+      "explain": [
+        "假如 klingt überlegter und etwas schriftlicher als 如果 und 要是. Man spielt damit einen Fall durch, der vielleicht nie eintritt.",
+        "Es passt auch zu Unwirklichem: 假如你是浩然 (jiǎrú nǐ shì Hàorán)，你会怎么做？ Was würdest du an Haorans Stelle tun?",
+        "就 darf fehlen, vor allem bei einer Frage. Am Ende des ersten Teilsatzes kann 的话 stehen: 假如 (jiǎrú) …… 的话 (dehuà)，…."
+      ],
+      "patterns": [
+        {
+          "form": "假如 + Annahme，(Subjekt +) 就 + Folge",
+          "de": "angenommen …, dann …"
+        },
+        {
+          "form": "假如 + Annahme，Frage？",
+          "de": "angenommen …, was …?"
+        }
+      ],
+      "examples": [
+        "h5-l22-s29",
+        "h5-l22-s30",
+        "h5-l22-s32"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g122",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die „eiserne Reisschüssel“",
+      "summary": "Eine Stelle, die man sicher bis zur Rente behält, heißt in China 铁饭碗 (tiěfànwǎn), „eiserne Reisschüssel“: Eine Schüssel aus Eisen zerbricht nicht, und man hat immer zu essen.",
+      "explain": [
+        "Früher verteilte in den Städten der Staat die Arbeit, und viele behielten ihre Stelle ein Leben lang. Heute nennt man vor allem Stellen beim Staat so, etwa als Beamter (公务员 gōngwùyuán), oder an staatlichen Schulen und Krankenhäusern.",
+        "Viele Eltern wünschen sich für ihre Kinder ein 铁饭碗 (tiěfànwǎn): Das Geld ist vielleicht nicht viel, aber es kommt jeden Monat. 稳定 ist dabei das wichtigste Wort.",
+        "Wer eine sichere Stelle aufgibt und etwas Eigenes beginnt, „springt ins Meer“ (下海 xiàhǎi). So sagte man, als in China immer mehr private Geschäfte entstanden, und man sagt es bis heute."
+      ],
+      "patterns": [
+        {
+          "form": "铁饭碗 (tiěfànwǎn)",
+          "de": "eine sichere Stelle fürs Leben"
+        },
+        {
+          "form": "下海 (xiàhǎi)",
+          "de": "die sichere Stelle aufgeben und ein eigenes Geschäft beginnen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g123",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 350",
+      "title": "Schließlich und sowieso: 毕竟, 反正",
+      "summary": "毕竟 (bìjìng) heißt „schließlich, immerhin“: Es nennt eine Tatsache, die man nicht vergessen darf und die alles erklärt. 反正 (fǎnzhèng) heißt „sowieso, jedenfalls“: Wie es auch kommt, am Ergebnis ändert sich nichts. 毕竟是你自己的事，你自己决定吧。 Es ist schließlich deine Sache, entscheide selbst.",
+      "explain": [
+        "毕竟 steht oft im zweiten Teilsatz, vor dem Grund: Sei ihm nicht böse, 他毕竟还年轻 (tā bìjìng hái niánqīng) „er ist schließlich noch jung“.",
+        "反正 steht meist ganz vorn im Satz, oft nach mehreren Möglichkeiten: Ob du einverstanden bist oder nicht, 反正我已经想好了 (fǎnzhèng wǒ yǐjīng xiǎng hǎo le) „ich habe es mir jedenfalls überlegt“.",
+        "Mit 反正 klingt man im Gespräch oft etwas trotzig oder gelassen: Es kommt nicht mehr darauf an."
+      ],
+      "patterns": [
+        {
+          "form": "…，Subjekt + 毕竟 + Grund",
+          "de": "…, schließlich …"
+        },
+        {
+          "form": "反正 + Subjekt + …",
+          "de": "sowieso, jedenfalls …"
+        }
+      ],
+      "examples": [
+        "h5-l23-s23",
+        "h5-l23-s24",
+        "h5-l23-s25"
+      ],
+      "pitfalls": [
+        "毕竟 sagt „das darf man nicht vergessen“, 反正 sagt „das ändert nichts“: 他毕竟是你儿子 (tā bìjìng shì nǐ érzi) heißt „er ist doch dein Sohn“, nicht „er ist sowieso dein Sohn“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "h5-g124",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 397, 398",
+      "title": "Gegenüberstellung: 如果, 要是, 假如, 一旦",
+      "summary": "Alle vier leiten einen Fall ein, „wenn“ oder „falls“, und oft folgt 就. Sie unterscheiden sich darin, wie man über den Fall denkt und wo man sie sagt.",
+      "explain": [
+        "如果 (Lektion {lektion:h3-g33}) ist das gewöhnliche „wenn“, im Gespräch wie im Text. 要是 (Lektion {lektion:h4-g123}) klingt locker und passt vor allem ins Gespräch; beide kennst du schon aus der Gegenüberstellung in Lektion {lektion:h4-g396}.",
+        "假如 (Lektion {lektion:h5-g121}) spielt einen Fall überlegt durch, auch einen, der nicht wirklich ist: 假如我是你 heißt „an deiner Stelle“. 一旦 (Lektion {lektion:h5-g120}) rechnet damit, dass der Fall eintreten kann, und sagt, was ab dann sicher gilt, oft etwas Ernstes."
+      ],
+      "patterns": [
+        {
+          "form": "如果 / 要是 + Fall，就 …",
+          "de": "wenn …, dann …"
+        },
+        {
+          "form": "假如 + Annahme，…",
+          "de": "angenommen …"
+        },
+        {
+          "form": "一旦 + Ereignis，就 …",
+          "de": "sobald einmal …, dann …"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "如果",
+            "text": "Das gewöhnliche „wenn“, im Gespräch wie im Text.",
+            "sentence": "h5-l25-s22"
+          },
+          {
+            "label": "要是",
+            "text": "Locker und freundlich, vor allem im Gespräch.",
+            "sentence": "h5-l25-s23"
+          },
+          {
+            "label": "假如",
+            "text": "Ein Fall, den man überlegt durchspielt, auch einer, der nicht wirklich ist.",
+            "sentence": "h5-l25-s24"
+          },
+          {
+            "label": "一旦",
+            "text": "Sobald es einmal so weit ist, gilt sicher, was folgt.",
+            "sentence": "h5-l25-s25"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Lena bietet Haoran ganz locker an, am Wochenende im Laden auszuhelfen.",
+            "answer": "h5-l25-s23",
+            "wrong": [
+              "h5-l25-s24"
+            ],
+            "why": "Ein lockeres Angebot unter Freunden: 要是 passt ins Gespräch. 假如 spielt einen Fall überlegt durch."
+          },
+          {
+            "situation": "Paul stellt sich vor, er wäre an Haorans Stelle.",
+            "answer": "h5-l25-s24",
+            "wrong": [
+              "h5-l25-s22"
+            ],
+            "why": "Paul ist nicht Haoran, der Fall ist nicht wirklich: 假如我是你 heißt „an deiner Stelle“."
+          },
+          {
+            "situation": "Xinyi sagt, was ab dem ersten Tag sicher auf Haoran zukommt.",
+            "answer": "h5-l25-s25",
+            "wrong": [
+              "h5-l25-s23"
+            ],
+            "why": "Sobald der Laden offen ist, gilt es jeden Tag: Das sagt 一旦."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-25"
+      }
     }
   ]
 }
