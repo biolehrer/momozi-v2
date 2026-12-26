@@ -921,6 +921,55 @@
         "方法|fang1 fa3",
         "方向|fang1 xiang4"
       ]
+    },
+    "体力|ti3 li4": {
+      "wrong": [
+        "体育|ti3 yu4",
+        "身体|shen1 ti3",
+        "努力|nu3 li4"
+      ]
+    },
+    "加速|jia1 su4": {
+      "wrong": [
+        "参加|can1 jia1",
+        "加班|jia1 ban1",
+        "速度|su4 du4"
+      ]
+    },
+    "全体|quan2 ti3": {
+      "wrong": [
+        "安全|an1 quan2",
+        "体育|ti3 yu4",
+        "完全|wan2 quan2"
+      ]
+    },
+    "跳高|tiao4 gao1": {
+      "wrong": [
+        "跳舞|tiao4 wu3",
+        "高兴|gao1 xing4",
+        "提高|ti2 gao1"
+      ]
+    },
+    "跳远|tiao4 yuan3": {
+      "wrong": [
+        "跳舞|tiao4 wu3",
+        "永远|yong3 yuan3",
+        "远|yuan3"
+      ]
+    },
+    "赛场|sai4 chang3": {
+      "wrong": [
+        "比赛|bi3 sai4",
+        "广场|guang3 chang3",
+        "机场|ji1 chang3"
+      ]
+    },
+    "决赛|jue2 sai4": {
+      "wrong": [
+        "决定|jue2 ding4",
+        "比赛|bi3 sai4",
+        "解决|jie3 jue2"
+      ]
     }
   }
 }

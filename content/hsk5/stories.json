@@ -16438,6 +16438,783 @@
       }
     },
     {
+      "id": "h5-st23",
+      "title": "Kilometer dreißig",
+      "scene": "Bei Kilometer dreißig setzt sich Haoran an den Straßenrand und will aufgeben.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st23-01",
+          "zh": "跑到三十公里的时候，浩然觉得两条腿越来越重，好像已经不是自己的了。",
+          "words": [
+            "跑|pao3",
+            "到|dao4",
+            "三|san1",
+            "十|shi2",
+            "公里|gong1 li3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "浩然|hao4 ran2",
+            "觉得|jue2 de5",
+            "两|liang3",
+            "条|tiao2",
+            "腿|tui3",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "重|zhong4",
+            "好像|hao3 xiang4",
+            "已经|yi3 jing1",
+            "不|bu4",
+            "是|shi4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "了|le5"
+          ],
+          "spoken": "pao3/dao4/san1/shi2/gong1 li3/de5/shi2 hou5 , hao4 ran2/jue2 de5/liang3/tiao2/tui3/yue4/lai2/yue4/zhong4 , hao3 xiang4/yi3 jing1/bu2/shi4/zi4 ji3/de5/le5 .",
+          "de": "Bei Kilometer dreißig wurden Haorans Beine immer schwerer; sie fühlten sich an, als gehörten sie nicht mehr ihm.",
+          "lit": "Als er bis dreißig Kilometer gelaufen war, fand Haoran, dass die zwei Beine immer schwerer wurden, als wären sie schon nicht mehr seine eigenen."
+        },
+        {
+          "id": "h5-st23-02",
+          "zh": "他看了一眼手表：已经跑了四个多小时，后面还有十二公里。",
+          "words": [
+            "他|ta1",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "手表|shou3 biao3",
+            "已经|yi3 jing1",
+            "跑|pao3",
+            "了|le5",
+            "四|si4",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2",
+            "后面|hou4 mian4",
+            "还|hai2",
+            "有|you3",
+            "十|shi2",
+            "二|er4",
+            "公里|gong1 li3"
+          ],
+          "spoken": "ta1/kan4/le5/yi4/yan2/shou2 biao3 : yi3 jing1/pao3/le5/si4/ge5/duo1/xiao3 shi2 , hou4 mian5/hai2/you3/shi2/er4/gong1 li3 .",
+          "de": "Er warf einen Blick auf die Uhr: Er war schon über vier Stunden gelaufen, und es lagen noch zwölf Kilometer vor ihm.",
+          "lit": "Er sah einmal auf die Armbanduhr: Er war schon über vier Stunden gelaufen, hinten gab es noch zwölf Kilometer."
+        },
+        {
+          "id": "h5-st23-03",
+          "zh": "他慢慢停了下来，坐在路边。他想：放弃吧，明年再来。",
+          "words": [
+            "他|ta1",
+            "慢|man4",
+            "慢|man4",
+            "停|ting2",
+            "了|le5",
+            "下来|xia4 lai2",
+            "坐|zuo4",
+            "在|zai4",
+            "路边|lu4 bian1",
+            "他|ta1",
+            "想|xiang3",
+            "放弃|fang4 qi4",
+            "吧|ba5",
+            "明年|ming2 nian2",
+            "再|zai4",
+            "来|lai2"
+          ],
+          "spoken": "ta1/man4/man4/ting2/le5/xia4 lai5 , zuo4/zai4/lu4 bian1 . ta1/xiang3 : fang4 qi4/ba5 , ming2 nian2/zai4/lai2 .",
+          "de": "Langsam blieb er stehen und setzte sich an den Straßenrand. Er dachte: Ich gebe auf, nächstes Jahr versuche ich es wieder.",
+          "lit": "Er hielt langsam an und setzte sich an den Straßenrand. Er dachte: Gib auf, komm nächstes Jahr wieder."
+        },
+        {
+          "id": "h5-st23-04",
+          "para": true,
+          "zh": "就在这时候，他听见有人大声喊：“浩然，加油！”",
+          "words": [
+            "就|jiu4",
+            "在|zai4",
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "他|ta1",
+            "听见|ting1 jian4",
+            "有|you3",
+            "人|ren2",
+            "大|da4",
+            "声|sheng1",
+            "喊|han3",
+            "浩然|hao4 ran2",
+            "加油|jia1 you2"
+          ],
+          "spoken": "jiu4/zai4/zhe4/shi2 hou5 , ta1/ting1 jian4/you3/ren2/da4/sheng1/han3 : hao4 ran2 , jia1 you2 !",
+          "de": "Genau in diesem Moment hörte er jemanden laut rufen: „Haoran, gib Gas!“",
+          "lit": "Gerade in diesem Moment hörte er jemanden laut rufen: „Haoran, gib Öl!“"
+        },
+        {
+          "id": "h5-st23-05",
+          "zh": "他抬头一看，是丽娜和晓雨。她们手里举着一个大牌子，上面写着“浩然加油，胜利就在前面！”",
+          "words": [
+            "他|ta1",
+            "抬头|tai2 tou2",
+            "一|yi1",
+            "看|kan4",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "她们|ta1 men5",
+            "手|shou3",
+            "里|li3",
+            "举|ju3",
+            "着|zhe5",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "牌子|pai2 zi5",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "着|zhe5",
+            "浩然|hao4 ran2",
+            "加油|jia1 you2",
+            "胜利|sheng4 li4",
+            "就|jiu4",
+            "在|zai4",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "ta1/tai2 tou2/yi2/kan4 , shi4/li4 na4/he2/xiao2 yu3 . ta1 men5/shou3/li5/ju3/zhe5/yi2/ge5/da4/pai2 zi5 , shang4 mian5/xie3/zhe5/hao4 ran2/jia1 you2 , sheng4 li4/jiu4/zai4/qian2 mian5 !",
+          "de": "Er sah auf: Es waren Lena und Xiaoyu. Sie hielten ein großes Schild hoch: „Haoran, gib Gas, der Sieg ist nicht mehr weit!“",
+          "lit": "Er hob den Kopf und schaute: Es waren Lena und Xiaoyu. Sie hielten in den Händen ein großes Schild hoch, darauf stand „Haoran, gib Gas, der Sieg ist gleich vorne!“"
+        },
+        {
+          "id": "h5-st23-06",
+          "zh": "晓雨跑过来问他：“怎么了？哪儿疼？”",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "跑|pao3",
+            "过来|guo4 lai2",
+            "问|wen4",
+            "他|ta1",
+            "怎么|zen3 me5",
+            "了|le5",
+            "哪儿|na3 r5",
+            "疼|teng2"
+          ],
+          "spoken": "xiao2 yu2/pao3/guo4 lai5/wen4/ta1 : zen3 me5/le5 ? na3 r5/teng2 ?",
+          "de": "Xiaoyu lief zu ihm und fragte: „Was ist los? Wo tut es weh?“",
+          "lit": "Xiaoyu lief herüber und fragte ihn: „Was ist? Wo tut es weh?“"
+        },
+        {
+          "id": "h5-st23-07",
+          "zh": "浩然说：“全身都疼。我恐怕跑不完了。”",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "全身|quan2 shen1",
+            "都|dou1",
+            "疼|teng2",
+            "我|wo3",
+            "恐怕|kong3 pa4",
+            "跑|pao3",
+            "不|bu4",
+            "完|wan2",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/shuo1 : quan2 shen1/dou1/teng2 . wo2/kong3 pa4/pao3/bu4/wan2/le5 .",
+          "de": "Haoran sagte: „Mir tut alles weh. Ich fürchte, ich schaffe es nicht bis ins Ziel.“",
+          "lit": "Haoran sagte: „Der ganze Körper tut weh. Ich fürchte, ich kann nicht zu Ende laufen.“"
+        },
+        {
+          "id": "h5-st23-08",
+          "para": true,
+          "zh": "晓雨笑了：“我从来没有训练过，可是我估计我跑得都比你快。不信你看！”",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "笑|xiao4",
+            "了|le5",
+            "我|wo3",
+            "从来|cong2 lai2",
+            "没有|mei2 you3",
+            "训练|xun4 lian4",
+            "过|guo4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "估计|gu1 ji4",
+            "我|wo3",
+            "跑|pao3",
+            "得|de5",
+            "都|dou1",
+            "比|bi3",
+            "你|ni3",
+            "快|kuai4",
+            "不|bu4",
+            "信|xin4",
+            "你|ni3",
+            "看|kan4"
+          ],
+          "spoken": "xiao2 yu3/xiao4/le5 : wo3/cong2 lai2/mei2 you3/xun4 lian4/guo4 , ke3 shi4/wo3/gu1 ji4/wo2/pao3/de5/dou1/bi2/ni3/kuai4 . bu2/xin4/ni3/kan4 !",
+          "de": "Xiaoyu lachte: „Ich habe nie trainiert, aber ich wette, selbst ich laufe schneller als du. Glaubst du nicht? Pass auf!“",
+          "lit": "Xiaoyu lachte: „Ich habe noch nie trainiert, aber ich schätze, sogar ich laufe schneller als du. Glaubst du es nicht, schau!“"
+        },
+        {
+          "id": "h5-st23-09",
+          "zh": "说完，她就在路边往前跑。",
+          "words": [
+            "说|shuo1",
+            "完|wan2",
+            "她|ta1",
+            "就|jiu4",
+            "在|zai4",
+            "路边|lu4 bian1",
+            "往|wang3",
+            "前|qian2",
+            "跑|pao3"
+          ],
+          "spoken": "shuo1/wan2 , ta1/jiu4/zai4/lu4 bian1/wang3/qian2/pao3 .",
+          "de": "Kaum hatte sie das gesagt, lief sie am Straßenrand los.",
+          "lit": "Als sie fertig gesprochen hatte, lief sie am Straßenrand nach vorn."
+        },
+        {
+          "id": "h5-st23-10",
+          "zh": "浩然站起来跟在后面，可是没跑多远，晓雨已经在他前面二十多米了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "跟|gen1",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "可是|ke3 shi4",
+            "没|mei2",
+            "跑|pao3",
+            "多|duo1",
+            "远|yuan3",
+            "晓雨|xiao3 yu3",
+            "已经|yi3 jing1",
+            "在|zai4",
+            "他|ta1",
+            "前面|qian2 mian4",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "米|mi3",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/zhan4/qi3 lai5/gen1/zai4/hou4 mian5 , ke3 shi4/mei2/pao3/duo1/yuan3 , xiao2 yu2/yi3 jing1/zai4/ta1/qian2 mian5/er4/shi2/duo1/mi3/le5 .",
+          "de": "Haoran stand auf und lief hinterher, aber nach kurzer Strecke war Xiaoyu schon über zwanzig Meter vor ihm.",
+          "lit": "Haoran stand auf und folgte hinten, aber er war nicht weit gelaufen, da war Xiaoyu schon über zwanzig Meter vor ihm."
+        },
+        {
+          "id": "h5-st23-11",
+          "zh": "丽娜在后面喊：“浩然，那位超了你的爷爷就在前面！他已经七十多岁了！”",
+          "words": [
+            "丽娜|li4 na4",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "喊|han3",
+            "浩然|hao4 ran2",
+            "那|na4",
+            "位|wei4",
+            "超|chao1",
+            "了|le5",
+            "你|ni3",
+            "的|de5",
+            "爷爷|ye2 ye5",
+            "就|jiu4",
+            "在|zai4",
+            "前面|qian2 mian4",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "七|qi1",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/zai4/hou4 mian5/han3 : hao4 ran2 , na4/wei4/chao1/le5/ni3/de5/ye2 ye5/jiu4/zai4/qian2 mian5 ! ta1/yi3 jing1/qi1/shi2/duo1/sui4/le5 !",
+          "de": "Lena rief von hinten: „Haoran, der Opa, der dich überholt hat, ist gleich da vorn! Er ist schon über siebzig!“",
+          "lit": "Lena rief hinten: „Haoran, jener Opa, der dich überholt hat, ist gleich vorne! Er ist schon über siebzig Jahre alt!“"
+        },
+        {
+          "id": "h5-st23-12",
+          "zh": "在二十五公里的地方，他竟然被一位七十多岁的老人超了；现在晓雨也跑得比他快。这个他怎么也不能接受。",
+          "words": [
+            "在|zai4",
+            "二|er4",
+            "十|shi2",
+            "五|wu3",
+            "公里|gong1 li3",
+            "的|de5",
+            "地方|di4 fang5",
+            "他|ta1",
+            "竟然|jing4 ran2",
+            "被|bei4",
+            "一|yi1",
+            "位|wei4",
+            "七|qi1",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "的|de5",
+            "老人|lao3 ren2",
+            "超|chao1",
+            "了|le5",
+            "现在|xian4 zai4",
+            "晓雨|xiao3 yu3",
+            "也|ye3",
+            "跑|pao3",
+            "得|de5",
+            "比|bi3",
+            "他|ta1",
+            "快|kuai4",
+            "这个|zhe4 ge5",
+            "他|ta1",
+            "怎么|zen3 me5",
+            "也|ye3",
+            "不|bu4",
+            "能|neng2",
+            "接受|jie1 shou4"
+          ],
+          "spoken": "zai4/er4/shi2/wu3/gong1 li3/de5/di4 fang5 , ta1/jing4 ran2/bei4/yi2/wei4/qi1/shi2/duo1/sui4/de5/lao3 ren2/chao1/le5 ; xian4 zai4/xiao2 yu2/ye2/pao3/de5/bi3/ta1/kuai4 . zhe4 ge5/ta1/zen3 me5/ye3/bu4/neng2/jie1 shou4 .",
+          "de": "Bei Kilometer fünfundzwanzig hatte ihn ausgerechnet ein Siebzigjähriger überholt, und jetzt war auch Xiaoyu schneller als er. Das konnte er auf keinen Fall hinnehmen.",
+          "lit": "An der Stelle bei fünfundzwanzig Kilometern war er unerwartet von einem über siebzigjährigen Alten überholt worden; jetzt lief auch Xiaoyu schneller als er. Dies konnte er wie auch immer nicht akzeptieren."
+        },
+        {
+          "id": "h5-st23-13",
+          "para": true,
+          "zh": "他咬着牙，开始加速。",
+          "words": [
+            "他|ta1",
+            "咬|yao3",
+            "着|zhe5",
+            "牙|ya2",
+            "开始|kai1 shi3",
+            "加速|jia1 su4"
+          ],
+          "spoken": "ta1/yao3/zhe5/ya2 , kai1 shi3/jia1 su4 .",
+          "de": "Er biss die Zähne zusammen und zog das Tempo an.",
+          "lit": "Er biss auf die Zähne und begann zu beschleunigen."
+        },
+        {
+          "id": "h5-st23-14",
+          "zh": "他先追上了晓雨，后来又追上了那位头发全白的老人。",
+          "words": [
+            "他|ta1",
+            "先|xian1",
+            "追|zhui1",
+            "上|shang4",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "后来|hou4 lai2",
+            "又|you4",
+            "追|zhui1",
+            "上|shang4",
+            "了|le5",
+            "那|na4",
+            "位|wei4",
+            "头发|tou2 fa5",
+            "全|quan2",
+            "白|bai2",
+            "的|de5",
+            "老人|lao3 ren2"
+          ],
+          "spoken": "ta1/xian1/zhui1/shang4/le5/xiao2 yu3 , hou4 lai2/you4/zhui1/shang4/le5/na4/wei4/tou2 fa5/quan2/bai2/de5/lao3 ren2 .",
+          "de": "Erst holte er Xiaoyu ein, dann auch den alten Mann mit dem schneeweißen Haar.",
+          "lit": "Er holte zuerst Xiaoyu ein, später holte er noch jenen Alten mit ganz weißen Haaren ein."
+        },
+        {
+          "id": "h5-st23-15",
+          "zh": "晓雨不能进比赛的路，跑了两公里就停了下来。她在后面喊：“别停，继续跑！终点见！”",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "不|bu4",
+            "能|neng2",
+            "进|jin4",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "路|lu4",
+            "跑|pao3",
+            "了|le5",
+            "两|liang3",
+            "公里|gong1 li3",
+            "就|jiu4",
+            "停|ting2",
+            "了|le5",
+            "下来|xia4 lai2",
+            "她|ta1",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "喊|han3",
+            "别|bie2",
+            "停|ting2",
+            "继续|ji4 xu4",
+            "跑|pao3",
+            "终点|zhong1 dian3",
+            "见|jian4"
+          ],
+          "spoken": "xiao2 yu3/bu4/neng2/jin4/bi3 sai4/de5/lu4 , pao3/le5/liang3/gong1 li3/jiu4/ting2/le5/xia4 lai5 . ta1/zai4/hou4 mian5/han3 : bie2/ting2 , ji4 xu4/pao3 ! zhong1 dian3/jian4 !",
+          "de": "Xiaoyu durfte nicht auf die Strecke und blieb nach zwei Kilometern stehen. Sie rief ihm nach: „Nicht anhalten, lauf weiter! Wir sehen uns im Ziel!“",
+          "lit": "Xiaoyu durfte nicht auf den Weg des Wettkampfs, nach zwei Kilometern hielt sie an. Sie rief hinten: „Halt nicht an, lauf weiter! Am Ziel sehen wir uns!“"
+        },
+        {
+          "id": "h5-st23-16",
+          "zh": "浩然没有停。他知道，最难的时候已经过去了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "没有|mei2 you3",
+            "停|ting2",
+            "他|ta1",
+            "知道|zhi1 dao4",
+            "最|zui4",
+            "难|nan2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "已经|yi3 jing1",
+            "过去|guo4 qu4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/mei2 you3/ting2 . ta1/zhi1 dao4 , zui4/nan2/de5/shi2 hou5/yi3 jing1/guo4 qu5/le5 .",
+          "de": "Haoran hielt nicht an. Er wusste, dass das Schwerste hinter ihm lag.",
+          "lit": "Haoran hielt nicht an. Er wusste, die schwierigste Zeit war schon vorbei."
+        },
+        {
+          "id": "h5-st23-17",
+          "para": true,
+          "zh": "后来浩然常常说，那天要是没有晓雨，他一定会在三十公里的地方放弃。",
+          "words": [
+            "后来|hou4 lai2",
+            "浩然|hao4 ran2",
+            "常常|chang2 chang2",
+            "说|shuo1",
+            "那|na4",
+            "天|tian1",
+            "要是|yao4 shi5",
+            "没有|mei2 you3",
+            "晓雨|xiao3 yu3",
+            "他|ta1",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "在|zai4",
+            "三|san1",
+            "十|shi2",
+            "公里|gong1 li3",
+            "的|de5",
+            "地方|di4 fang5",
+            "放弃|fang4 qi4"
+          ],
+          "spoken": "hou4 lai2/hao4 ran2/chang2 chang2/shuo1 , na4/tian1/yao4 shi5/mei2 you2/xiao2 yu3 , ta1/yi2 ding4/hui4/zai4/san1/shi2/gong1 li3/de5/di4 fang5/fang4 qi4 .",
+          "de": "Später sagte Haoran oft, ohne Xiaoyu hätte er an diesem Tag bei Kilometer dreißig bestimmt aufgegeben.",
+          "lit": "Später sagte Haoran oft, wenn es an jenem Tag Xiaoyu nicht gegeben hätte, hätte er bestimmt an der Stelle bei dreißig Kilometern aufgegeben."
+        },
+        {
+          "id": "h5-st23-18",
+          "zh": "晓雨每次都说：“我没有帮你，我只是让你生气了。”",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "说|shuo1",
+            "我|wo3",
+            "没有|mei2 you3",
+            "帮|bang1",
+            "你|ni3",
+            "我|wo3",
+            "只是|zhi3 shi4",
+            "让|rang4",
+            "你|ni3",
+            "生气|sheng1 qi4",
+            "了|le5"
+          ],
+          "spoken": "xiao2 yu2/mei3/ci4/dou1/shuo1 : wo3/mei2 you3/bang1/ni3 , wo2/zhi3 shi4/rang4/ni3/sheng1 qi4/le5 .",
+          "de": "Xiaoyu sagt dann jedes Mal: „Ich habe dir nicht geholfen, ich habe dich nur wütend gemacht.“",
+          "lit": "Xiaoyu sagt jedes Mal: „Ich habe dir nicht geholfen, ich habe dich nur wütend gemacht.“"
+        },
+        {
+          "id": "h5-st23-19",
+          "zh": "丽娜说：“有的时候，生气也能给人力量。”",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "有的|you3 de5",
+            "时候|shi2 hou5",
+            "生气|sheng1 qi4",
+            "也|ye3",
+            "能|neng2",
+            "给|gei3",
+            "人力|ren2 li4",
+            "量|liang2"
+          ],
+          "spoken": "li4 na4/shuo1 : you3 de5/shi2 hou5 , sheng1 qi4/ye3/neng2/gei3/ren2 li4/liang2 .",
+          "de": "Lena sagt: „Manchmal kann einem auch Wut Kraft geben.“",
+          "lit": "Lena sagt: „Manchmal kann auch Wütendsein Menschen Kraft geben.“"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange war Haoran bei Kilometer dreißig schon unterwegs?",
+          "options": [
+            "über vier Stunden",
+            "über zwei Stunden",
+            "über sechs Stunden"
+          ],
+          "answer": 0,
+          "at": "h5-st23-02"
+        },
+        {
+          "q": "Was wollte Haoran, als er sich an den Rand setzte?",
+          "options": [
+            "aufgeben und nächstes Jahr wiederkommen",
+            "etwas essen und dann schneller laufen",
+            "auf Paul warten"
+          ],
+          "answer": 0,
+          "at": "h5-st23-03"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st23-04",
+          "at": "h5-st23-05",
+          "q": {
+            "id": "h5-st23-q1",
+            "zh": "丽娜和晓雨手里拿着什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "和|he2",
+              "晓雨|xiao3 yu3",
+              "手|shou3",
+              "里|li3",
+              "拿|na2",
+              "着|zhe5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/he2/xiao2 yu2/shou3/li5/na2/zhe5/shen2 me5 ?",
+            "de": "Was hielten Lena und Xiaoyu in den Händen?"
+          },
+          "options": [
+            {
+              "id": "h5-st23-q1a",
+              "zh": "一个写着“浩然加油”的大牌子。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "写|xie3",
+                "着|zhe5",
+                "浩然|hao4 ran2",
+                "加油|jia1 you2",
+                "的|de5",
+                "大|da4",
+                "牌子|pai2 zi5"
+              ],
+              "spoken": "yi2/ge5/xie3/zhe5/hao4 ran2/jia1 you2/de5/da4/pai2 zi5 .",
+              "de": "Ein großes Schild mit „Haoran, gib Gas“."
+            },
+            {
+              "id": "h5-st23-q1b",
+              "zh": "一瓶水和一个香蕉。",
+              "words": [
+                "一|yi1",
+                "瓶|ping2",
+                "水|shui3",
+                "和|he2",
+                "一|yi1",
+                "个|ge4",
+                "香蕉|xiang1 jiao1"
+              ],
+              "spoken": "yi4/ping2/shui3/he2/yi2/ge5/xiang1 jiao1 .",
+              "de": "Eine Flasche Wasser und eine Banane."
+            },
+            {
+              "id": "h5-st23-q1c",
+              "zh": "浩然的奖牌。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "奖牌|jiang3 pai2"
+              ],
+              "spoken": "hao4 ran2/de5/jiang3 pai2 .",
+              "de": "Haorans Medaille."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo hatte Haoran Schmerzen?",
+          "options": [
+            "überall",
+            "nur im Knie",
+            "im Kopf"
+          ],
+          "answer": 0,
+          "at": "h5-st23-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st23-08",
+          "gap": 10,
+          "wrong": [
+            "承受|cheng2 shou4",
+            "克服|ke4 fu2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st23-08",
+          "at": "h5-st23-12",
+          "q": {
+            "id": "h5-st23-q2",
+            "zh": "浩然为什么又开始加速了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "又|you4",
+              "开始|kai1 shi3",
+              "加速|jia1 su4",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/you4/kai1 shi3/jia1 su4/le5 ?",
+            "de": "Warum zog Haoran das Tempo wieder an?"
+          },
+          "options": [
+            {
+              "id": "h5-st23-q2a",
+              "zh": "晓雨和一位老人都比他快，他不能接受。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "和|he2",
+                "一|yi1",
+                "位|wei4",
+                "老人|lao3 ren2",
+                "都|dou1",
+                "比|bi3",
+                "他|ta1",
+                "快|kuai4",
+                "他|ta1",
+                "不|bu4",
+                "能|neng2",
+                "接受|jie1 shou4"
+              ],
+              "spoken": "xiao2 yu3/he2/yi2/wei4/lao3 ren2/dou1/bi3/ta1/kuai4 , ta1/bu4/neng2/jie1 shou4 .",
+              "de": "Xiaoyu und ein alter Mann waren schneller als er, das konnte er nicht hinnehmen."
+            },
+            {
+              "id": "h5-st23-q2b",
+              "zh": "保罗在后面叫他。",
+              "words": [
+                "保罗|bao3 luo2",
+                "在|zai4",
+                "后面|hou4 mian4",
+                "叫|jiao4",
+                "他|ta1"
+              ],
+              "spoken": "bao3 luo2/zai4/hou4 mian5/jiao4/ta1 .",
+              "de": "Paul rief ihn von hinten."
+            },
+            {
+              "id": "h5-st23-q2c",
+              "zh": "他喝了水，不累了。",
+              "words": [
+                "他|ta1",
+                "喝|he1",
+                "了|le5",
+                "水|shui3",
+                "不|bu4",
+                "累|lei4",
+                "了|le5"
+              ],
+              "spoken": "ta1/he1/le5/shui3 , bu2/lei4/le5 .",
+              "de": "Er hatte Wasser getrunken und war nicht mehr müde."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer hatte Haoran bei Kilometer fünfundzwanzig überholt?",
+          "options": [
+            "ein Mann über siebzig",
+            "Paul",
+            "ein Kind"
+          ],
+          "answer": 0,
+          "at": "h5-st23-12"
+        },
+        {
+          "q": "Warum blieb Xiaoyu nach zwei Kilometern stehen?",
+          "options": [
+            "Sie durfte nicht auf die Strecke.",
+            "Sie war zu müde.",
+            "Sie musste zur Arbeit."
+          ],
+          "answer": 0,
+          "at": "h5-st23-15"
+        },
+        {
+          "q": "Was sagt Xiaoyu später jedes Mal?",
+          "options": [
+            "Sie habe ihn nur wütend gemacht.",
+            "Sie sei die bessere Läuferin.",
+            "Sie laufe nächstes Jahr mit."
+          ],
+          "answer": 0,
+          "at": "h5-st23-18"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st23-17",
+          "at": "h5-st23-19",
+          "q": {
+            "id": "h5-st23-q3",
+            "zh": "丽娜觉得生气能给人什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "生气|sheng1 qi4",
+              "能|neng2",
+              "给|gei3",
+              "人|ren2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/jue2 de5/sheng1 qi4/neng2/gei3/ren2/shen2 me5 ?",
+            "de": "Was kann Wut laut Lena geben?"
+          },
+          "options": [
+            {
+              "id": "h5-st23-q3a",
+              "zh": "力量。",
+              "words": [
+                "力量|li4 liang4"
+              ],
+              "spoken": "li4 liang4 .",
+              "de": "Kraft."
+            },
+            {
+              "id": "h5-st23-q3b",
+              "zh": "麻烦。",
+              "words": [
+                "麻烦|ma2 fan5"
+              ],
+              "spoken": "ma2 fan5 .",
+              "de": "Ärger."
+            },
+            {
+              "id": "h5-st23-q3c",
+              "zh": "信心。",
+              "words": [
+                "信心|xin4 xin1"
+              ],
+              "spoken": "xin4 xin1 .",
+              "de": "Selbstvertrauen."
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -23177,6 +23954,712 @@
             "政府|zheng4 fu3",
             "人口|ren2 kou3",
             "房屋|fang2 wu1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st45",
+      "title": "Er lief für einen anderen",
+      "scene": "Kurz vor seinem Rennen liest Haoran im Netz eine Meldung über einen anderen Marathon.",
+      "speakers": {},
+      "form": "artikel",
+      "lines": [
+        {
+          "id": "h5-st45-01",
+          "look": "title",
+          "zh": "他替老板跑了马拉松",
+          "words": [
+            "他|ta1",
+            "替|ti4",
+            "老板|lao3 ban3",
+            "跑|pao3",
+            "了|le5",
+            "马拉松|ma3 la1 song1"
+          ],
+          "spoken": "ta1/ti4/lao2 ban2/pao3/le5/ma3 la1 song1",
+          "de": "Er lief den Marathon für seinen Chef",
+          "lit": "Er lief anstelle des Chefs einen Marathon"
+        },
+        {
+          "id": "h5-st45-02",
+          "zh": "上个星期天，南方一个城市举办了一场马拉松比赛，一共有两万多名选手参加。",
+          "words": [
+            "上|shang4",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "南方|nan2 fang1",
+            "一|yi1",
+            "个|ge4",
+            "城市|cheng2 shi4",
+            "举办|ju3 ban4",
+            "了|le5",
+            "一|yi1",
+            "场|chang3",
+            "马拉松|ma3 la1 song1",
+            "比赛|bi3 sai4",
+            "一共|yi2 gong4",
+            "有|you3",
+            "两|liang3",
+            "万|wan4",
+            "多|duo1",
+            "名|ming2",
+            "选手|xuan3 shou3",
+            "参加|can1 jia1"
+          ],
+          "spoken": "shang4/ge5/xing1 qi1 tian1 , nan2 fang1/yi2/ge5/cheng2 shi4/ju3 ban4/le5/yi4/chang2/ma3 la1 song1/bi3 sai4 , yi2 gong4/you2/liang3/wan4/duo1/ming2/xuan2 shou3/can1 jia1 .",
+          "de": "Am vergangenen Sonntag fand in einer Stadt im Süden ein Marathon statt, an dem insgesamt über zwanzigtausend Läuferinnen und Läufer teilnahmen.",
+          "lit": "Letzten Sonntag veranstaltete eine Stadt im Süden einen Marathonwettkampf, insgesamt nahmen über zwanzigtausend Teilnehmer teil."
+        },
+        {
+          "id": "h5-st45-03",
+          "zh": "比赛结束以后，有网友发现了一件奇怪的事：一位选手的照片上是一个年轻人，可是报名的却是一位五十多岁的男子。",
+          "words": [
+            "比赛|bi3 sai4",
+            "结束|jie2 shu4",
+            "以后|yi3 hou4",
+            "有|you3",
+            "网友|wang3 you3",
+            "发现|fa1 xian4",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "奇怪|qi2 guai4",
+            "的|de5",
+            "事|shi4",
+            "一|yi1",
+            "位|wei4",
+            "选手|xuan3 shou3",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "可是|ke3 shi4",
+            "报名|bao4 ming2",
+            "的|de5",
+            "却|que4",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "五|wu3",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "的|de5",
+            "男子|nan2 zi3"
+          ],
+          "spoken": "bi3 sai4/jie2 shu4/yi3 hou4 , you2/wang2 you3/fa1 xian4/le5/yi2/jian4/qi2 guai4/de5/shi4 : yi2/wei4/xuan2 shou3/de5/zhao4 pian4/shang4/shi4/yi2/ge5/nian2 qing1/ren2 , ke3 shi4/bao4 ming2/de5/que4/shi4/yi2/wei4/wu3/shi2/duo1/sui4/de5/nan2 zi3 .",
+          "de": "Nach dem Rennen bemerkten Internetnutzer etwas Seltsames: Auf dem Foto eines Läufers war ein junger Mann zu sehen, angemeldet hatte sich aber ein Mann über fünfzig.",
+          "lit": "Nachdem der Wettkampf zu Ende war, entdeckten Netzfreunde eine seltsame Sache: Auf dem Foto eines Teilnehmers war ein junger Mensch, aber der sich angemeldet hatte, war ein Mann von über fünfzig Jahren."
+        },
+        {
+          "id": "h5-st45-04",
+          "para": true,
+          "zh": "经过调查，负责比赛的人弄明白了：这位男子是一家公司的老板，那个年轻人是他公司的员工。",
+          "words": [
+            "经过|jing1 guo4",
+            "调查|diao4 cha2",
+            "负责|fu4 ze2",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "人|ren2",
+            "弄|nong4",
+            "明白|ming2 bai5",
+            "了|le5",
+            "这|zhe4",
+            "位|wei4",
+            "男子|nan2 zi3",
+            "是|shi4",
+            "一|yi1",
+            "家|jia1",
+            "公司|gong1 si1",
+            "的|de5",
+            "老板|lao3 ban3",
+            "那个|na4 ge5",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "是|shi4",
+            "他|ta1",
+            "公司|gong1 si1",
+            "的|de5",
+            "员工|yuan2 gong1"
+          ],
+          "spoken": "jing1 guo4/diao4 cha2 , fu4 ze2/bi3 sai4/de5/ren2/nong4/ming2 bai5/le5 : zhe4/wei4/nan2 zi3/shi4/yi4/jia1/gong1 si1/de5/lao2 ban3 , na4 ge5/nian2 qing1/ren2/shi4/ta1/gong1 si1/de5/yuan2 gong1 .",
+          "de": "Die Veranstalter gingen der Sache nach und fanden heraus: Der Mann ist Chef einer Firma, der junge Mann arbeitet bei ihm.",
+          "lit": "Nach einer Untersuchung verstanden die für den Wettkampf Verantwortlichen: Dieser Mann ist der Chef einer Firma, jener junge Mensch ist ein Angestellter seiner Firma."
+        },
+        {
+          "id": "h5-st45-05",
+          "zh": "老板报名以后拿到了号码，可是比赛前几天，他的腿受伤，不能跑。",
+          "words": [
+            "老板|lao3 ban3",
+            "报名|bao4 ming2",
+            "以后|yi3 hou4",
+            "拿|na2",
+            "到|dao4",
+            "了|le5",
+            "号码|hao4 ma3",
+            "可是|ke3 shi4",
+            "比赛|bi3 sai4",
+            "前|qian2",
+            "几|ji3",
+            "天|tian1",
+            "他|ta1",
+            "的|de5",
+            "腿|tui3",
+            "受伤|shou4 shang1",
+            "不|bu4",
+            "能|neng2",
+            "跑|pao3"
+          ],
+          "spoken": "lao2 ban3/bao4 ming2/yi3 hou4/na2/dao4/le5/hao4 ma3 , ke3 shi4/bi3 sai4/qian2/ji3/tian1 , ta1/de5/tui3/shou4 shang1 , bu4/neng2/pao3 .",
+          "de": "Der Chef hatte sich angemeldet und eine Startnummer bekommen, doch ein paar Tage vor dem Rennen verletzte er sich am Bein und konnte nicht laufen.",
+          "lit": "Nachdem der Chef sich angemeldet hatte, bekam er eine Nummer, aber einige Tage vor dem Wettkampf verletzte sich sein Bein, er konnte nicht laufen."
+        },
+        {
+          "id": "h5-st45-06",
+          "zh": "他舍不得这个号码，就让员工替他跑。",
+          "words": [
+            "他|ta1",
+            "舍不得|she3 bu5 de5",
+            "这个|zhe4 ge5",
+            "号码|hao4 ma3",
+            "就|jiu4",
+            "让|rang4",
+            "员工|yuan2 gong1",
+            "替|ti4",
+            "他|ta1",
+            "跑|pao3"
+          ],
+          "spoken": "ta1/she3 bu5 de5/zhe4 ge5/hao4 ma3 , jiu4/rang4/yuan2 gong1/ti4/ta1/pao3 .",
+          "de": "Er wollte die Startnummer nicht verfallen lassen und ließ deshalb seinen Angestellten für sich laufen.",
+          "lit": "Er brachte es nicht übers Herz, diese Nummer aufzugeben, also ließ er den Angestellten an seiner Stelle laufen."
+        },
+        {
+          "id": "h5-st45-07",
+          "zh": "这位员工戴着老板的号码跑完了四十二公里，成绩不到三个半小时。",
+          "words": [
+            "这|zhe4",
+            "位|wei4",
+            "员工|yuan2 gong1",
+            "戴|dai4",
+            "着|zhe5",
+            "老板|lao3 ban3",
+            "的|de5",
+            "号码|hao4 ma3",
+            "跑|pao3",
+            "完|wan2",
+            "了|le5",
+            "四|si4",
+            "十|shi2",
+            "二|er4",
+            "公里|gong1 li3",
+            "成绩|cheng2 ji4",
+            "不|bu4",
+            "到|dao4",
+            "三|san1",
+            "个|ge4",
+            "半|ban4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "zhe4/wei4/yuan2 gong1/dai4/zhe5/lao2 ban3/de5/hao4 ma2/pao3/wan2/le5/si4/shi2/er4/gong1 li3 , cheng2 ji4/bu2/dao4/san1/ge5/ban4/xiao3 shi2 .",
+          "de": "Der Angestellte lief mit der Nummer des Chefs die zweiundvierzig Kilometer und blieb unter dreieinhalb Stunden.",
+          "lit": "Dieser Angestellte trug die Nummer des Chefs und lief zweiundvierzig Kilometer zu Ende, das Ergebnis war unter dreieinhalb Stunden."
+        },
+        {
+          "id": "h5-st45-08",
+          "para": true,
+          "zh": "按照比赛的规定，号码只能本人用，不能给别人。",
+          "words": [
+            "按照|an4 zhao4",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "规定|gui1 ding4",
+            "号码|hao4 ma3",
+            "只能|zhi3 neng2",
+            "本人|ben3 ren2",
+            "用|yong4",
+            "不|bu4",
+            "能|neng2",
+            "给|gei3",
+            "别人|bie2 ren2"
+          ],
+          "spoken": "an4 zhao4/bi3 sai4/de5/gui1 ding4 , hao4 ma2/zhi3 neng2/ben3 ren2/yong4 , bu4/neng2/gei3/bie2 ren2 .",
+          "de": "Nach den Regeln des Rennens darf eine Startnummer nur von der angemeldeten Person benutzt und nicht weitergegeben werden.",
+          "lit": "Gemäß den Bestimmungen des Wettkampfs darf die Nummer nur die Person selbst benutzen, man darf sie nicht anderen geben."
+        },
+        {
+          "id": "h5-st45-09",
+          "zh": "如果选手在路上身体出了问题，医生看到的却是另一个人的信息，这是很危险的。",
+          "words": [
+            "如果|ru2 guo3",
+            "选手|xuan3 shou3",
+            "在|zai4",
+            "路上|lu4 shang5",
+            "身体|shen1 ti3",
+            "出|chu1",
+            "了|le5",
+            "问题|wen4 ti2",
+            "医生|yi1 sheng1",
+            "看|kan4",
+            "到|dao4",
+            "的|de5",
+            "却|que4",
+            "是|shi4",
+            "另|ling4",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "的|de5",
+            "信息|xin4 xi1",
+            "这|zhe4",
+            "是|shi4",
+            "很|hen3",
+            "危险|wei1 xian3",
+            "的|de5"
+          ],
+          "spoken": "ru2 guo2/xuan2 shou3/zai4/lu4 shang5/shen1 ti3/chu1/le5/wen4 ti2 , yi1 sheng1/kan4/dao4/de5/que4/shi4/ling4/yi2/ge5/ren2/de5/xin4 xi1 , zhe4/shi4/hen3/wei1 xian3/de5 .",
+          "de": "Bekommt ein Läufer unterwegs gesundheitliche Probleme, finden die Ärzte die Angaben eines anderen Menschen vor, und das ist sehr gefährlich.",
+          "lit": "Wenn beim Teilnehmer unterwegs mit dem Körper ein Problem auftritt, sehen die Ärzte aber die Informationen eines anderen Menschen, das ist sehr gefährlich."
+        },
+        {
+          "id": "h5-st45-10",
+          "zh": "最后，负责比赛的人取消了这位员工的成绩，三年以内禁止两个人参加这个比赛。",
+          "words": [
+            "最后|zui4 hou4",
+            "负责|fu4 ze2",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "人|ren2",
+            "取消|qu3 xiao1",
+            "了|le5",
+            "这|zhe4",
+            "位|wei4",
+            "员工|yuan2 gong1",
+            "的|de5",
+            "成绩|cheng2 ji4",
+            "三|san1",
+            "年|nian2",
+            "以内|yi3 nei4",
+            "禁止|jin4 zhi3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "参加|can1 jia1",
+            "这个|zhe4 ge5",
+            "比赛|bi3 sai4"
+          ],
+          "spoken": "zui4 hou4 , fu4 ze2/bi3 sai4/de5/ren2/qu3 xiao1/le5/zhe4/wei4/yuan2 gong1/de5/cheng2 ji4 , san1/nian2/yi3 nei4/jin4 zhi2/liang3/ge5/ren2/can1 jia1/zhe4 ge5/bi3 sai4 .",
+          "de": "Am Ende strichen die Veranstalter das Ergebnis des Angestellten und sperrten beide für drei Jahre für dieses Rennen.",
+          "lit": "Schließlich hoben die für den Wettkampf Verantwortlichen das Ergebnis dieses Angestellten auf, innerhalb von drei Jahren ist es beiden verboten, an diesem Wettkampf teilzunehmen."
+        },
+        {
+          "id": "h5-st45-11",
+          "para": true,
+          "zh": "老板在网上向大家道歉：“我以为这只是一件小事，没想到这么严重。”",
+          "words": [
+            "老板|lao3 ban3",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "向|xiang4",
+            "大家|da4 jia1",
+            "道歉|dao4 qian4",
+            "我|wo3",
+            "以为|yi3 wei2",
+            "这|zhe4",
+            "只是|zhi3 shi4",
+            "一|yi1",
+            "件|jian4",
+            "小|xiao3",
+            "事|shi4",
+            "没|mei2",
+            "想|xiang3",
+            "到|dao4",
+            "这么|zhe4 me5",
+            "严重|yan2 zhong4"
+          ],
+          "spoken": "lao2 ban3/zai4/wang3 shang5/xiang4/da4 jia1/dao4 qian4 : wo2/yi3 wei2/zhe4/zhi3 shi4/yi2/jian4/xiao3/shi4 , mei2/xiang3/dao4/zhe4 me5/yan2 zhong4 .",
+          "de": "Der Chef entschuldigte sich im Netz bei allen: „Ich dachte, das sei nur eine Kleinigkeit, ich hätte nicht gedacht, dass es so ernst ist.“",
+          "lit": "Der Chef entschuldigte sich im Netz bei allen: „Ich dachte, das sei nur eine kleine Sache, ich habe nicht gedacht, dass es so ernst ist.“"
+        },
+        {
+          "id": "h5-st45-12",
+          "zh": "那位员工说，他本来只是想帮老板，没想到给自己也带来了麻烦。",
+          "words": [
+            "那|na4",
+            "位|wei4",
+            "员工|yuan2 gong1",
+            "说|shuo1",
+            "他|ta1",
+            "本来|ben3 lai2",
+            "只是|zhi3 shi4",
+            "想|xiang3",
+            "帮|bang1",
+            "老板|lao3 ban3",
+            "没|mei2",
+            "想|xiang3",
+            "到|dao4",
+            "给|gei3",
+            "自己|zi4 ji3",
+            "也|ye3",
+            "带|dai4",
+            "来|lai2",
+            "了|le5",
+            "麻烦|ma2 fan5"
+          ],
+          "spoken": "na4/wei4/yuan2 gong1/shuo1 , ta1/ben3 lai2/zhi3 shi4/xiang3/bang1/lao2 ban3 , mei2/xiang3/dao4/gei3/zi4 ji2/ye3/dai4/lai2/le5/ma2 fan5 .",
+          "de": "Der Angestellte sagte, eigentlich habe er nur seinem Chef helfen wollen und nicht gedacht, dass er sich damit selbst Ärger einhandelt.",
+          "lit": "Jener Angestellte sagte, er habe ursprünglich nur dem Chef helfen wollen, er habe nicht gedacht, dass er auch sich selbst Ärger bringt."
+        },
+        {
+          "id": "h5-st45-13",
+          "zh": "这几年，跑马拉松的人越来越多，报名的人比号码多得多，有的人连续几年都拿不到号码。",
+          "words": [
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "跑|pao3",
+            "马拉松|ma3 la1 song1",
+            "的|de5",
+            "人|ren2",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1",
+            "报名|bao4 ming2",
+            "的|de5",
+            "人|ren2",
+            "比|bi3",
+            "号码|hao4 ma3",
+            "多|duo1",
+            "得|de5",
+            "多|duo1",
+            "有的|you3 de5",
+            "人|ren2",
+            "连续|lian2 xu4",
+            "几|ji3",
+            "年|nian2",
+            "都|dou1",
+            "拿|na2",
+            "不|bu4",
+            "到|dao4",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "zhe4/ji3/nian2 , pao2/ma3 la1 song1/de5/ren2/yue4/lai2/yue4/duo1 , bao4 ming2/de5/ren2/bi3/hao4 ma3/duo1/de5/duo1 , you3 de5/ren2/lian2 xu4/ji3/nian2/dou1/na2/bu2/dao4/hao4 ma3 .",
+          "de": "In den letzten Jahren laufen immer mehr Menschen Marathon; es melden sich viel mehr an, als es Startnummern gibt, und manche bekommen jahrelang keine.",
+          "lit": "In diesen Jahren werden die Menschen, die Marathon laufen, immer mehr; die sich Anmeldenden sind viel mehr als die Nummern, manche bekommen mehrere Jahre hintereinander keine Nummer."
+        },
+        {
+          "id": "h5-st45-14",
+          "zh": "负责比赛的人提醒大家：号码一旦给了别人，两个人都会受到影响。",
+          "words": [
+            "负责|fu4 ze2",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "人|ren2",
+            "提醒|ti2 xing3",
+            "大家|da4 jia1",
+            "号码|hao4 ma3",
+            "一旦|yi2 dan4",
+            "给|gei3",
+            "了|le5",
+            "别人|bie2 ren2",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "都|dou1",
+            "会|hui4",
+            "受到|shou4 dao4",
+            "影响|ying3 xiang3"
+          ],
+          "spoken": "fu4 ze2/bi3 sai4/de5/ren2/ti2 xing3/da4 jia1 : hao4 ma3/yi2 dan4/gei3/le5/bie2 ren2 , liang3/ge5/ren2/dou1/hui4/shou4 dao4/ying2 xiang3 .",
+          "de": "Die Veranstalter erinnern alle daran: Wer seine Startnummer einem anderen gibt, bekommt die Folgen zu spüren, und der andere auch.",
+          "lit": "Die für den Wettkampf Verantwortlichen erinnern alle: Sobald man die Nummer einem anderen gegeben hat, sind beide davon betroffen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Menschen liefen bei dem Marathon mit?",
+          "options": [
+            "über zwanzigtausend",
+            "über zweitausend",
+            "über zweihunderttausend"
+          ],
+          "answer": 0,
+          "at": "h5-st45-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st45-03",
+          "q": {
+            "id": "h5-st45-q1",
+            "zh": "网友发现了什么奇怪的事？",
+            "words": [
+              "网友|wang3 you3",
+              "发现|fa1 xian4",
+              "了|le5",
+              "什么|shen2 me5",
+              "奇怪|qi2 guai4",
+              "的|de5",
+              "事|shi4"
+            ],
+            "spoken": "wang2 you3/fa1 xian4/le5/shen2 me5/qi2 guai4/de5/shi4 ?",
+            "de": "Was fanden die Internetnutzer seltsam?"
+          },
+          "options": [
+            {
+              "id": "h5-st45-q1a",
+              "zh": "照片上的人跟报名的人不一样。",
+              "words": [
+                "照片|zhao4 pian4",
+                "上|shang4",
+                "的|de5",
+                "人|ren2",
+                "跟|gen1",
+                "报名|bao4 ming2",
+                "的|de5",
+                "人|ren2",
+                "不|bu4",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "zhao4 pian4/shang4/de5/ren2/gen1/bao4 ming2/de5/ren2/bu4/yi2 yang4 .",
+              "de": "Der Mensch auf dem Foto war ein anderer als der Angemeldete."
+            },
+            {
+              "id": "h5-st45-q1b",
+              "zh": "一位选手没有跑完。",
+              "words": [
+                "一|yi1",
+                "位|wei4",
+                "选手|xuan3 shou3",
+                "没有|mei2 you3",
+                "跑|pao3",
+                "完|wan2"
+              ],
+              "spoken": "yi2/wei4/xuan2 shou3/mei2 you2/pao3/wan2 .",
+              "de": "Ein Läufer kam nicht ins Ziel."
+            },
+            {
+              "id": "h5-st45-q1c",
+              "zh": "比赛的时间写错了。",
+              "words": [
+                "比赛|bi3 sai4",
+                "的|de5",
+                "时间|shi2 jian1",
+                "写|xie3",
+                "错|cuo4",
+                "了|le5"
+              ],
+              "spoken": "bi3 sai4/de5/shi2 jian1/xie3/cuo4/le5 .",
+              "de": "Die Zeit des Rennens war falsch angegeben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer ist der junge Mann?",
+          "options": [
+            "ein Angestellter des Chefs",
+            "der Sohn des Chefs",
+            "ein Arzt beim Rennen"
+          ],
+          "answer": 0,
+          "at": "h5-st45-04"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st45-04",
+          "at": "h5-st45-06",
+          "q": {
+            "id": "h5-st45-q2",
+            "zh": "老板为什么让员工替他跑？",
+            "words": [
+              "老板|lao3 ban3",
+              "为什么|wei4 shen2 me5",
+              "让|rang4",
+              "员工|yuan2 gong1",
+              "替|ti4",
+              "他|ta1",
+              "跑|pao3"
+            ],
+            "spoken": "lao2 ban3/wei4 shen2 me5/rang4/yuan2 gong1/ti4/ta1/pao3 ?",
+            "de": "Warum ließ der Chef seinen Angestellten für sich laufen?"
+          },
+          "options": [
+            {
+              "id": "h5-st45-q2a",
+              "zh": "他的腿受伤了，可是舍不得号码。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "腿|tui3",
+                "受伤|shou4 shang1",
+                "了|le5",
+                "可是|ke3 shi4",
+                "舍不得|she3 bu5 de5",
+                "号码|hao4 ma3"
+              ],
+              "spoken": "ta1/de5/tui3/shou4 shang1/le5 , ke3 shi4/she3 bu5 de5/hao4 ma3 .",
+              "de": "Er hatte sich am Bein verletzt, wollte die Nummer aber nicht verfallen lassen."
+            },
+            {
+              "id": "h5-st45-q2b",
+              "zh": "他想知道员工跑得快不快。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "知道|zhi1 dao4",
+                "员工|yuan2 gong1",
+                "跑|pao3",
+                "得|de5",
+                "快|kuai4",
+                "不|bu4",
+                "快|kuai4"
+              ],
+              "spoken": "ta1/xiang3/zhi1 dao4/yuan2 gong1/pao3/de5/kuai4/bu5/kuai4 .",
+              "de": "Er wollte wissen, ob sein Angestellter schnell läuft."
+            },
+            {
+              "id": "h5-st45-q2c",
+              "zh": "他那天得去开会。",
+              "words": [
+                "他|ta1",
+                "那|na4",
+                "天|tian1",
+                "得|dei3",
+                "去|qu4",
+                "开会|kai1 hui4"
+              ],
+              "spoken": "ta1/na4/tian1/dei3/qu4/kai1 hui4 .",
+              "de": "Er musste an dem Tag zu einer Sitzung."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-st45-06",
+          "gap": 7,
+          "wrong": [
+            "争|zheng1",
+            "集合|ji2 he2"
+          ]
+        },
+        {
+          "q": "Warum ist es gefährlich, mit fremder Nummer zu laufen?",
+          "options": [
+            "Die Ärzte haben im Notfall die falschen Angaben.",
+            "Man läuft dann zu schnell.",
+            "Man bekommt kein Wasser unterwegs."
+          ],
+          "answer": 0,
+          "at": "h5-st45-09"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st45-08",
+          "at": "h5-st45-10",
+          "q": {
+            "id": "h5-st45-q3",
+            "zh": "负责比赛的人最后怎么做？",
+            "words": [
+              "负责|fu4 ze2",
+              "比赛|bi3 sai4",
+              "的|de5",
+              "人|ren2",
+              "最后|zui4 hou4",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "fu4 ze2/bi3 sai4/de5/ren2/zui4 hou4/zen3 me5/zuo4 ?",
+            "de": "Was taten die Veranstalter am Ende?"
+          },
+          "options": [
+            {
+              "id": "h5-st45-q3a",
+              "zh": "取消了成绩，三年里不让两个人参加。",
+              "words": [
+                "取消|qu3 xiao1",
+                "了|le5",
+                "成绩|cheng2 ji4",
+                "三|san1",
+                "年|nian2",
+                "里|li3",
+                "不|bu4",
+                "让|rang4",
+                "两|liang3",
+                "个|ge4",
+                "人|ren2",
+                "参加|can1 jia1"
+              ],
+              "spoken": "qu3 xiao1/le5/cheng2 ji4 , san1/nian2/li3/bu2/rang4/liang3/ge5/ren2/can1 jia1 .",
+              "de": "Sie strichen das Ergebnis und ließen beide drei Jahre nicht starten."
+            },
+            {
+              "id": "h5-st45-q3b",
+              "zh": "给员工发了一个奖。",
+              "words": [
+                "给|gei3",
+                "员工|yuan2 gong1",
+                "发|fa1",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "奖|jiang3"
+              ],
+              "spoken": "gei3/yuan2 gong1/fa1/le5/yi2/ge5/jiang3 .",
+              "de": "Sie gaben dem Angestellten einen Preis."
+            },
+            {
+              "id": "h5-st45-q3c",
+              "zh": "只批评了老板。",
+              "words": [
+                "只|zhi3",
+                "批评|pi1 ping2",
+                "了|le5",
+                "老板|lao3 ban3"
+              ],
+              "spoken": "zhi3/pi1 ping2/le5/lao2 ban3 .",
+              "de": "Sie kritisierten nur den Chef."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagte der Chef im Netz?",
+          "options": [
+            "Er hielt es für eine Kleinigkeit und entschuldigte sich.",
+            "Er fand die Strafe ungerecht.",
+            "Er will nie wieder Marathon laufen."
+          ],
+          "answer": 0,
+          "at": "h5-st45-11"
+        },
+        {
+          "q": "Warum geben manche ihre Nummer an andere?",
+          "options": [
+            "Es gibt viel weniger Nummern als Anmeldungen.",
+            "Die Nummern sind sehr teuer.",
+            "Die Rennen sind zu lang."
+          ],
+          "answer": 0,
+          "at": "h5-st45-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "替|ti4",
+            "选手|xuan3 shou3",
+            "报名|bao4 ming2",
+            "禁止|jin4 zhi3"
           ]
         }
       ],
