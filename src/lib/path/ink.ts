@@ -3015,13 +3015,13 @@ export function smooth(ps: Q[], closed = true): string {
 }
 
 /** Art des Vordergrunds unter den Stationen */
-export type ForeKind = 'wiese' | 'ufer' | 'feld' | 'hang' | 'sand'
+export type ForeKind = 'wiese' | 'ufer' | 'feld' | 'hang' | 'sand' | 'schnee'
 
 /**
  * Vordergrund unten statt eines flachen Bandes mit gerader Kante: eine hintere Ebene mit unruhigem Rand in langen,
  * ungleichen Wellen und eine flachere vordere, auf der die Leute bei 0,975 H stehen. Je nach Art eine Wiese mit
  * Gras, Büschen und Steinen, ein Ufer mit Sandbänken, Schilf und Wellen, Felder mit Furchen, ein Hang mit Felsen
- * oder Dünen mit Licht- und Schattenseite. Oben bleibt Platz für die Beschriftungen der Stationen (ab etwa 0,77 H)
+ * Dünen mit Licht- und Schattenseite oder eine verschneite Wiese. Oben bleibt Platz für die Beschriftungen der Stationen (ab etwa 0,77 H)
  */
 export function foreBank(c: Ctx, kind: ForeKind) {
   const { W, H, r, out } = c
@@ -3160,6 +3160,12 @@ export function foreBank(c: Ctx, kind: ForeKind) {
     const back = kind === 'hang' ? wave(0.78, 0.84, 0.02, [0.3, 0.6]) : wave(0.775, 0.83, kind === 'feld' ? 0.02 : 0.05)
     add(out, 'mid', fill(back))
     add(out, 'farline', smooth(back, false))
+    // Schnee: ein heller Saum auf der hinteren Kante, die vordere Ebene ganz weiß
+    const band = (ps: Q[], depth: number) => {
+      const lo = ps.map(([x, y], i) => [x, y + H * depth * (0.6 + ((i * 7) % 5) * 0.12)] as Q).reverse()
+      return `${smooth(ps, false)} L${f(lo[0][0])} ${f(lo[0][1])}${smooth(lo, false).replace(/^M[^C]*/, ' ')} Z`
+    }
+    if (kind === 'schnee') add(out, 'snow', band(back, 0.02))
     if (kind === 'feld') {
       // Felder nebeneinander, Grenzen schräg in die Tiefe, in jedem Furchen oder Reihen junger Pflanzen
       let furrows = ''
@@ -3191,6 +3197,7 @@ export function foreBank(c: Ctx, kind: ForeKind) {
       let top = ''
       let dark = ''
       let rockCun = ''
+      let caps = ''
       for (let x = r() * 200; x < W; x += (kind === 'hang' ? 160 : 260) + r() * 260) {
         const y = yAt(back, x) + H * 0.01
         if (kind === 'hang') {
@@ -3212,6 +3219,7 @@ export function foreBank(c: Ctx, kind: ForeKind) {
         } else {
           const s = H * (0.025 + r() * 0.02)
           bush += circle(x, y - s * 0.5, s) + circle(x + s * 0.9, y - s * 0.3, s * 0.75) + circle(x - s * 0.8, y - s * 0.25, s * 0.65)
+          if (kind === 'schnee') caps += `M${f(x - s * 1.4)} ${f(y - s * 0.45)} Q${f(x - s * 0.6)} ${f(y - s * 1.75)} ${f(x + s * 0.2)} ${f(y - s * 1.45)} Q${f(x + s * 1.2)} ${f(y - s * 1.3)} ${f(x + s * 1.6)} ${f(y - s * 0.55)} Q${f(x)} ${f(y - s * 0.9)} ${f(x - s * 1.4)} ${f(y - s * 0.45)} Z`
         }
       }
       add(out, 'arch', rock)
@@ -3219,10 +3227,22 @@ export function foreBank(c: Ctx, kind: ForeKind) {
       add(out, 'inkfill', dark)
       add(out, 'farline', rock + rockCun)
       add(out, 'inkfill', bush)
+      add(out, 'snow', caps)
     }
     for (let x = r() * 50; x < W; x += (kind === 'feld' ? 160 : 60) + r() * 110) grass += tuft(x, yAt(back, x) + 1, H * (0.022 + r() * 0.02))
     const front = wave(0.9, 0.935, 0.015)
     add(out, 'ground', fill(front))
+    if (kind === 'schnee') {
+      add(out, 'snow', fill(front))
+      // Schneewehen: lange flache Schattenbögen
+      let drift = ''
+      for (let x = r() * 120; x < W; x += 120 + r() * 220) {
+        const y = yAt(front, x) + H * (0.02 + r() * 0.04)
+        const l = H * (0.1 + r() * 0.15)
+        drift += `M${f(x)} ${f(y)} q${f(l * 0.5)} ${f(-H * 0.008)} ${f(l)} ${f(H * 0.002)}`
+      }
+      add(out, 'farline', drift)
+    }
     add(out, 'farline', smooth(front, false))
     for (let x = r() * 80; x < W; x += 90 + r() * 160) grass += tuft(x, yAt(front, x) + 1, H * (0.028 + r() * 0.02))
     const nStones = kind === 'hang' ? W / 160 : W / 360

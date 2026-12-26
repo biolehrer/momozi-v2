@@ -41,17 +41,17 @@ type Scene = (typeof SCENES_HSK1)[number]
 /* --------------------------------------------------------------- Werkzeug --------------------------------------------------------------- */
 
 /** Sammelbeutel: Formen je Klasse, am Ende in fester Folge gezeichnet (ein Pfad je Klasse statt Hunderter) */
-type Bag = Partial<Record<InkClass, string>>
-const put = (b: Bag, c: InkClass, d: string) => {
+export type Bag = Partial<Record<InkClass, string>>
+export const put = (b: Bag, c: InkClass, d: string) => {
   if (d) b[c] = (b[c] ?? '') + d
 }
-const BACK: InkClass[] = ['water', 'ripple', 'arch-far', 'roof', 'wall', 'arch', 'ground', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'blossom', 'accent', 'glow', 'snow']
-function emit(c: Ctx, b: Bag, order: InkClass[] = BACK) {
+export const BACK: InkClass[] = ['water', 'ripple', 'arch-far', 'roof', 'wall', 'arch', 'ground', 'leaf', 'inkfill', 'farline', 'twig', 'ink', 'blossom', 'accent', 'glow', 'snow']
+export function emit(c: Ctx, b: Bag, order: InkClass[] = BACK) {
   for (const k of order) add(c.out, k, b[k] ?? '')
 }
 
 /** Nebelschleier um eine Stelle: weich auslaufendes Band (der Verlauf der Klasse `mist` blendet oben und unten aus) */
-function wisp(c: Ctx, x: number, y: number, w: number, h: number) {
+export function wisp(c: Ctx, x: number, y: number, w: number, h: number) {
   const ps: Q[] = [
     [x - w / 2, y],
     [x - w * 0.3, y - h * 0.5],
@@ -65,7 +65,7 @@ function wisp(c: Ctx, x: number, y: number, w: number, h: number) {
 }
 
 /** Stamm als Schlauch: von (x, y) nach oben, leicht gekrümmt, unten breit */
-function trunk(x: number, y: number, h: number, w: number, lean: number, r: () => number, bend = 0.12): { d: string; top: { x: number; y: number }; at: (t: number) => { x: number; y: number } } {
+export function trunk(x: number, y: number, h: number, w: number, lean: number, r: () => number, bend = 0.12): { d: string; top: { x: number; y: number }; at: (t: number) => { x: number; y: number } } {
   const pts: { x: number; y: number; w: number }[] = []
   const wob = (r() - 0.5) * h * bend
   for (let i = 0; i <= 5; i++) {
@@ -85,7 +85,7 @@ function trunk(x: number, y: number, h: number, w: number, lean: number, r: () =
  * Kiefer (松) wie in der Tuschmalerei: krummer Stamm mit Rindenschuppen, waagrechte Äste, an deren Enden flache Nadelpolster
  * mit Fächern aus Nadelstrichen. `far` zeichnet sie blass für die Ferne
  */
-function pine(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1, far = false) {
+export function pine(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1, far = false, snow = false) {
   const t = trunk(x, y, h, Math.max(2.2, h * 0.07), lean * 0.6, r, 0.3)
   put(b, far ? 'arch' : 'inkfill', t.d)
   if (!far) {
@@ -120,6 +120,16 @@ function pine(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1
       [cx + pw * 0.3, ey + ph * 0.45],
       [cx - pw * 0.5, ey + ph * 0.42],
     ])
+    if (snow)
+      put(b, 'snow', smooth([
+        [cx - pw * 0.95, ey - ph * 0.2],
+        [cx - pw * 0.55, ey - ph * 0.95],
+        [cx, ey - ph * 1.2],
+        [cx + pw * 0.55, ey - ph * 0.95],
+        [cx + pw * 0.95, ey - ph * 0.15],
+        [cx + pw * 0.3, ey - ph * 0.5],
+        [cx - pw * 0.4, ey - ph * 0.55],
+      ]))
     if (!far) {
       // Nadelfächer: kurze Striche strahlen von drei Punkten auf dem Polster aus
       for (let k = 0; k < 3; k++) {
@@ -139,7 +149,7 @@ function pine(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1
 }
 
 /** Laubbaum aus Tupfen (点叶): Stamm mit zwei, drei Ästen, Krone aus Ballen, darüber Blatttupfen in Gruppen, Schatten rechts unten */
-function dotTree(b: Bag, x: number, y: number, h: number, r: () => number, far = false, tint: InkClass = 'leaf') {
+export function dotTree(b: Bag, x: number, y: number, h: number, r: () => number, far = false, tint: InkClass = 'leaf') {
   const t = trunk(x, y, h * 0.55, Math.max(1.8, h * 0.06), (r() - 0.5) * 0.6, r)
   put(b, far ? 'arch' : 'inkfill', t.d)
   const cx = t.top.x
@@ -183,7 +193,7 @@ function dotTree(b: Bag, x: number, y: number, h: number, r: () => number, far =
 }
 
 /** Blühender Baum (Pflaume, Pfirsich): knorriger Stamm, kantige Zweige, Blüten in Büscheln entlang der Zweige */
-function blossomTree(b: Bag, x: number, y: number, h: number, r: () => number, white = false) {
+export function blossomTree(b: Bag, x: number, y: number, h: number, r: () => number, white = false) {
   const t = trunk(x, y, h * 0.45, Math.max(2, h * 0.07), (r() - 0.5) * 0.8, r, 0.4)
   put(b, 'inkfill', t.d)
   let wood = ''
@@ -222,7 +232,7 @@ function blossomTree(b: Bag, x: number, y: number, h: number, r: () => number, w
 }
 
 /** Weide: schräger Stamm, ein paar Hauptäste, viele hängende Ruten bis weit nach unten */
-function willowTree(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1) {
+export function willowTree(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1) {
   const t = trunk(x, y, h * 0.5, Math.max(2, h * 0.06), lean * 0.5, r, 0.3)
   put(b, 'inkfill', t.d)
   let limbs = ''
@@ -255,7 +265,7 @@ function willowTree(b: Bag, x: number, y: number, h: number, r: () => number, le
 }
 
 /** Bambushain: Halme mit Knoten, Blätter in Gruppen wie das Zeichen 个 */
-function bambooGrove(b: Bag, x: number, y: number, h: number, r: () => number, n = 5) {
+export function bambooGrove(b: Bag, x: number, y: number, h: number, r: () => number, n = 5) {
   let stems = ''
   let nodes = ''
   let leaves = ''
@@ -297,7 +307,7 @@ function bambooGrove(b: Bag, x: number, y: number, h: number, r: () => number, n
  * Dorfhaus: weiße Wand, Ziegeldach mit geschwungener Traufe und Firstlinie, Ziegelreihen, Tür und Gitterfenster. `far`
  * zeichnet nur Körper und Dach blass. Gibt die Traufhöhe zurück
  */
-function house(b: Bag, x: number, y: number, w: number, h: number, r: () => number, far = false, kind = 0): number {
+export function house(b: Bag, x: number, y: number, w: number, h: number, r: () => number, far = false, kind = 0): number {
   const eave = y - h
   const rh = h * (0.45 + r() * 0.15)
   put(b, far ? 'arch-far' : 'wall', rect(x, eave, w, h))
@@ -326,7 +336,7 @@ function house(b: Bag, x: number, y: number, w: number, h: number, r: () => numb
 }
 
 /** Dorf aus drei bis sechs Häusern verschiedener Größe, versetzt, mit Bäumen dazwischen; y ist die Grundlinie */
-function village(b: Bag, cx: number, y: number, w: number, r: () => number, H: number, far = false, trees: 'laub' | 'bluete' | 'bambus' | 'none' = 'laub') {
+export function village(b: Bag, cx: number, y: number, w: number, r: () => number, H: number, far = false, trees: 'laub' | 'bluete' | 'bambus' | 'none' = 'laub') {
   let x = cx - w / 2
   let k = 0
   while (x < cx + w / 2 - H * 0.04) {
@@ -347,7 +357,7 @@ function village(b: Bag, cx: number, y: number, w: number, r: () => number, H: n
 }
 
 /** Uferfelsen mit heller Deckfläche, dunkler Seite und Pinselspuren; dazu Moospunkte */
-function rock(b: Bag, x: number, y: number, w: number, r: () => number) {
+export function rock(b: Bag, x: number, y: number, w: number, r: () => number) {
   const h = w * (0.45 + r() * 0.3)
   const p: Q[] = [
     [x - w / 2, y, 1],
@@ -367,7 +377,7 @@ function rock(b: Bag, x: number, y: number, w: number, r: () => number) {
 }
 
 /** Boot mit Bambusverdeck (乌篷船) und stehendem Bootsmann mit Hut und langer Stange; y ist die Wasserlinie */
-function canopyBoat(b: Bag, x: number, y: number, s: number, dir: number) {
+export function canopyBoat(b: Bag, x: number, y: number, s: number, dir: number) {
   const a = s / 2
   put(
     b,
@@ -393,7 +403,7 @@ function canopyBoat(b: Bag, x: number, y: number, s: number, dir: number) {
 }
 
 /** Tempelanlage am Hang: Mauer mit Ziegelkappe, Haupthalle mit Doppeldach, seitliche Hallen, Kiefern; y ist der Boden */
-function temple(b: Bag, cx: number, y: number, w: number, r: () => number) {
+export function temple(b: Bag, cx: number, y: number, w: number, r: () => number) {
   const wh = w * 0.06
   put(b, 'arch-far', rect(cx - w / 2, y - wh, w, wh))
   put(b, 'roof', rect(cx - w / 2 - 1, y - wh - 2, w + 2, 2.5))
@@ -464,7 +474,7 @@ function ankunft(c: Ctx) {
 }
 
 /** Pflaumenzweig von oben links ins Bild: kantige Äste in drei Ordnungen, Blüten und Knospen */
-function plumBough(b: Bag, x: number, y: number, len: number, r: () => number) {
+export function plumBough(b: Bag, x: number, y: number, len: number, r: () => number) {
   let wood = ''
   let twigs = ''
   let bloom = ''
@@ -501,7 +511,7 @@ function plumBough(b: Bag, x: number, y: number, len: number, r: () => number) {
 }
 
 /** Ehrentor (牌坊) mit Steinsockeln, drei Dächern mit Firstzier und einer Tafel */
-function paifangFine(cx: number, y: number, w: number): string {
+export function paifangFine(cx: number, y: number, w: number): string {
   const h = w * 0.62
   let d = ''
   for (const k of [-0.46, -0.18, 0.18, 0.46]) d += rect(cx + k * w - 1.8, y - h, 3.6, h) + rect(cx + k * w - 3.5, y - h * 0.12, 7, h * 0.12)
@@ -515,7 +525,7 @@ function paifangFine(cx: number, y: number, w: number): string {
 }
 
 /** Pagode mit `n` Stockwerken, schlanker und mit aufgebogenen Traufen */
-function pagodaFine(cx: number, y: number, w: number, n: number): string {
+export function pagodaFine(cx: number, y: number, w: number, n: number): string {
   let d = rect(cx - w * 0.36, y - w * 0.12, w * 0.72, w * 0.12)
   let top = y - w * 0.12
   for (let i = 0; i < n; i++) {
@@ -532,7 +542,7 @@ function pagodaFine(cx: number, y: number, w: number, n: number): string {
 }
 
 /** Linie der mittleren Hügel als Bildpunkte (sanft, lange Wellen) */
-function midHills(c: Ctx, base: number, amp: number): Q[] {
+export function midHills(c: Ctx, base: number, amp: number): Q[] {
   const { W, H, r } = c
   const ps: Q[] = []
   for (let x = -40; x < W + 40; x += H * (0.6 + r() * 0.6)) ps.push([x, H * (base + (r() - 0.5) * 2 * amp)])
@@ -541,7 +551,7 @@ function midHills(c: Ctx, base: number, amp: number): Q[] {
 }
 
 /** drei verschiedene Höfe für Einheit 2: Hof mit Tor, Laternen und Hallen dahinter */
-function gateHome(b: Bag, c: Ctx, cx: number, w: number, y: number) {
+export function gateHome(b: Bag, c: Ctx, cx: number, w: number, y: number) {
   const { H, r } = c
   const x = cx - w / 2
   const wh = H * 0.065
@@ -680,7 +690,7 @@ function zuhause(c: Ctx) {
 }
 
 /** Pfeilturm (箭楼) auf der Stadtmauer: mächtiger Sockel mit Torbogen, hoher Körper mit Reihen kleiner Fenster, Doppeldach */
-function arrowTower(b: Bag, cx: number, y: number, w: number) {
+export function arrowTower(b: Bag, cx: number, y: number, w: number) {
   const bh = w * 0.3
   const a = w * 0.08
   put(b, 'arch-far', `M${f(cx - w * 0.6)} ${f(y)} L${f(cx - w * 0.55)} ${f(y - bh)} H${f(cx + w * 0.55)} L${f(cx + w * 0.6)} ${f(y)} H${f(cx + a)} V${f(y - bh * 0.45)} A${f(a)} ${f(a)} 0 0 0 ${f(cx - a)} ${f(y - bh * 0.45)} V${f(y)} Z`)
@@ -773,7 +783,7 @@ function peking(c: Ctx) {
 }
 
 /** Radfahrer auf einem alten Fahrrad (Räder als Kreise, Rahmen als Striche) */
-function bikeRider(c: Ctx, x: number, s: number, dir: number) {
+export function bikeRider(c: Ctx, x: number, s: number, dir: number) {
   const y = c.H * 0.975
   const R = s * 0.22
   const w1 = x - dir * s * 0.35
@@ -860,7 +870,7 @@ function raft(b: Bag, c: Ctx, x: number, y: number, s: number, dir: number) {
 }
 
 /** Glocken- oder Trommelturm mit Säulen, Balustrade, Doppeldach; beim Trommelturm Trommeln zwischen den Säulen */
-function bellTower(b: Bag, cx: number, y: number, w: number, drum: boolean, lit: boolean) {
+export function bellTower(b: Bag, cx: number, y: number, w: number, drum: boolean, lit: boolean) {
   const bh = w * 0.55
   const a = w * 0.1
   put(b, 'arch-far', `M${f(cx - w * 0.5)} ${f(y)} L${f(cx - w * 0.45)} ${f(y - bh)} H${f(cx + w * 0.45)} L${f(cx + w * 0.5)} ${f(y)} H${f(cx + a)} V${f(y - bh * 0.35)} A${f(a)} ${f(a)} 0 0 0 ${f(cx - a)} ${f(y - bh * 0.35)} V${f(y)} Z`)
@@ -1002,7 +1012,7 @@ function wasserstadt(c: Ctx) {
 }
 
 /** Haus mit Pferdekopfgiebeln an einem Kanal: weiße Wand, Stufengiebel, Fenster mit Läden, Tür, Laterne, manchmal Wäsche */
-function gableFine(b: Bag, x: number, y: number, w: number, h: number, r: () => number) {
+export function gableFine(b: Bag, x: number, y: number, w: number, h: number, r: () => number) {
   const top = y - h
   const step = h * 0.13
   put(b, 'wall', `M${f(x)} ${f(y)} V${f(top + step)} H${f(x + w * 0.18)} V${f(top)} H${f(x + w * 0.82)} V${f(top + step)} H${f(x + w)} V${f(y)} Z`)
@@ -1115,7 +1125,7 @@ function park(c: Ctx) {
 }
 
 /** Pavillon (亭) mit Säulen, Geländer, Doppeldach mit aufgebogenen Ecken und Knauf */
-function pavilionFine(cx: number, y: number, w: number): string {
+export function pavilionFine(cx: number, y: number, w: number): string {
   const h = w * 0.5
   let d = ''
   for (const k of [-0.36, -0.12, 0.12, 0.36]) d += rect(cx + k * w - w * 0.025, y - h, w * 0.05, h)
@@ -1126,7 +1136,7 @@ function pavilionFine(cx: number, y: number, w: number): string {
 }
 
 /** Taihu-Stein mit Löchern auf einem Sockel */
-function taihu(b: Bag, x: number, y: number, h: number, r: () => number) {
+export function taihu(b: Bag, x: number, y: number, h: number, r: () => number) {
   const w = h * 0.5
   const p: Q[] = [
     [x - w * 0.3, y],
@@ -1201,7 +1211,7 @@ function mauer(c: Ctx) {
 }
 
 /** Große Mauer auf dem Kamm: Mauerband mit Zinnen auf beiden Seiten, Wachtürme mit Fenstern und Dach; Linien für die Steinlagen */
-function greatWallFine(peaks: Peak[], base: number, style: 'steil', from: number, to: number, drop: number, every: number, size: number) {
+export function greatWallFine(peaks: Peak[], base: number, style: 'steil', from: number, to: number, drop: number, every: number, size: number) {
   const pts: { x: number; y: number }[] = []
   for (let x = from; x <= to; x += 5) pts.push({ x, y: crestAt(peaks, base, x, style) + drop })
   const th = 4.5 * size
