@@ -171,6 +171,8 @@ export interface LevelSummary {
   xp: number
   /** XP, wenn alle Teile aller Lektionen und alle Knoten der Stufe geschafft sind */
   maxXp: number
+  /** derselbe Stand je Teil der Stufe (ab HSK 5, Unit.teil); ohne Teile leer */
+  parts: ({ teil: 1 | 2 } & Omit<LevelSummary, 'level' | 'parts'>)[]
 }
 
 /**
@@ -183,18 +185,28 @@ export function levelSummaries(
   levels: readonly number[],
   nodes: readonly PathNodeEntry[] = [],
 ): LevelSummary[] {
-  return levels.map((level) => {
-    const inLevel = path.filter((l) => l.level === level)
-    const done = (l: PathLesson) => partsDone(records.get(l.id), partCount(l))
-    const nodesIn = nodes.filter((n) => n.level === level && !n.optional)
-    const nodeDone = (n: PathNodeEntry) => records.get(n.id)?.doneAt !== undefined
-    const neu = inLevel.filter((l) => l.kind === 'neu')
+  const done = (l: PathLesson) => partsDone(records.get(l.id), partCount(l))
+  const nodeDone = (n: PathNodeEntry) => records.get(n.id)?.doneAt !== undefined
+  /** Stand eines Ausschnitts der Stufe: neue Lektionen, davon geschaffte, XP */
+  const tally = (ls: readonly PathLesson[], ns: readonly PathNodeEntry[]) => {
+    const neu = ls.filter((l) => l.kind === 'neu')
     return {
-      level,
       lessons: neu.length,
       done: neu.filter((l) => done(l) >= partCount(l)).length,
-      xp: inLevel.reduce((n, l) => n + done(l) * LESSON_XP[l.kind], 0) + nodesIn.reduce((n, x) => n + (nodeDone(x) ? LESSON_XP[x.kind] : 0), 0),
-      maxXp: inLevel.reduce((n, l) => n + partCount(l) * LESSON_XP[l.kind], 0) + nodesIn.reduce((n, x) => n + LESSON_XP[x.kind], 0),
+      xp: ls.reduce((n, l) => n + done(l) * LESSON_XP[l.kind], 0) + ns.reduce((n, x) => n + (nodeDone(x) ? LESSON_XP[x.kind] : 0), 0),
+      maxXp: ls.reduce((n, l) => n + partCount(l) * LESSON_XP[l.kind], 0) + ns.reduce((n, x) => n + LESSON_XP[x.kind], 0),
+    }
+  }
+  return levels.map((level) => {
+    const inLevel = path.filter((l) => l.level === level)
+    const nodesIn = nodes.filter((n) => n.level === level && !n.optional)
+    return {
+      level,
+      ...tally(inLevel, nodesIn),
+      parts: ([1, 2] as const).flatMap((teil) => {
+        const own = inLevel.filter((l) => l.teil === teil)
+        return own.length ? [{ teil, ...tally(own, nodesIn.filter((n) => n.teil === teil)) }] : []
+      }),
     }
   })
 }

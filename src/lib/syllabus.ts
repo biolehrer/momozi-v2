@@ -4,7 +4,7 @@
 // Dazu die Kurzübersicht einer Einheit (unitOverview) für das kleine Fenster beim Tipp auf ihren Kopf im Lernpfad.
 // Reine Rechenlogik ohne Svelte-Zustand.
 import { isMidTest, testName } from './exam.ts'
-import { insertKind, isNodeStep, newWordsOf, partCount, unitsOf, type GrammarPoint, type PathLesson, type PathStep } from './content.ts'
+import { byTeil, insertKind, isNodeStep, newWordsOf, partCount, unitsOf, type GrammarPoint, type PathLesson, type PathStep } from './content.ts'
 
 export interface SyllabusLesson {
   lesson: PathLesson
@@ -27,7 +27,20 @@ export interface SyllabusUnit {
   goal?: string
   /** Umfang für die zugeklappte Einheit, wie im Lernpfad: „5 Lektionen“, „41 neue Wörter“, „4 Grammatikpunkte“ */
   facts: string[]
+  /** Teil der Stufe (Unit.teil) */
+  teil?: 1 | 2
   lessons: SyllabusLesson[]
+}
+
+/** Teil einer Stufe (ab HSK 5) im Lehrplan: welche Einheiten, wie viel Stoff */
+export interface SyllabusPart {
+  teil: 1 | 2
+  /** Nummer der ersten und letzten Einheit */
+  from: number
+  to: number
+  /** neue Lektionen und neue Wörter des Teils */
+  lessons: number
+  words: number
 }
 
 export interface SyllabusLevel {
@@ -42,6 +55,8 @@ export interface SyllabusLevel {
   culture: number
   /** Gegenüberstellungen (ab HSK 3) */
   contrast: number
+  /** die Teile der Stufe (ab HSK 5), sonst leer */
+  parts: SyllabusPart[]
 }
 
 type GrammarTitles = ReadonlyMap<string, Pick<GrammarPoint, 'title'>>
@@ -117,6 +132,7 @@ export function syllabus(
           ...(icon ? { icon } : {}),
           ...(goal ? { goal } : {}),
           facts: scopeOf(entries, grammar),
+          ...(u.teil ? { teil: u.teil } : {}),
           lessons: entries,
         }
       })
@@ -132,6 +148,11 @@ export function syllabus(
       grammar: ids.length - culture - contrast,
       culture,
       contrast,
+      parts: byTeil(own).flatMap(({ teil, units: us }) => {
+        if (!teil) return []
+        const ls = us.flatMap((u) => u.lessons).filter((l) => l.lesson.kind === 'neu')
+        return [{ teil, from: us[0].number, to: us[us.length - 1].number, lessons: ls.length, words: new Set(ls.flatMap((l) => l.words)).size }]
+      }),
     }
   })
 }
