@@ -2557,6 +2557,137 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g600",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 405",
+      "title": "Nicht nur, auch noch: 不是 …，还 (hái) …",
+      "summary": "不是 A，还 (hái) B sagt: A allein genügt nicht, es braucht auch noch B. Oft steht 光 (guāng) „nur, allein“ und 就可以 (jiù kěyǐ) „dann reicht es“ dabei.",
+      "explain": [
+        "Im zweiten Teil steht 还 (hái) oder 还要 (hái yào) „muss auch noch“. Steht dort 还是 (háishi), heißt es „doch, am Ende“: 这件事不是我一个人能决定的，还是要大家一起商量。 Das kann ich nicht allein entscheiden, wir müssen es doch gemeinsam besprechen.",
+        "Anders als 不但 …，而且 … (bùdàn …, érqiě …) „nicht nur …, sondern auch …“ zählt 不是 …，还 (hái) … nicht einfach zwei Dinge auf: Der erste Teil sagt, dass etwas nicht genügt."
+      ],
+      "patterns": [
+        {
+          "form": "不是 + (光) A + 就可以 … 还要 (hái yào) + B",
+          "de": "A allein genügt nicht, es braucht auch B"
+        },
+        {
+          "form": "不是 A 就能 …，还是要 B",
+          "de": "mit A allein geht es nicht, es braucht doch B"
+        }
+      ],
+      "examples": [
+        "h5-l98-s19",
+        "h5-l98-s20",
+        "h5-l98-s21"
+      ],
+      "pitfalls": [
+        "不是 heißt hier nicht „ist nicht“: 不是光有课文就可以 heißt „es genügt nicht, nur Texte zu haben“, nicht „es gibt keine Texte“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g601",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 342",
+      "title": "Zählwörter: 册, 行 (háng) und 副",
+      "summary": "册 (cè) zählt Bände einer Reihe: 这套书一共有四册。 Die Reihe hat vier Bände. 行 (háng) zählt Zeilen: 一行字 (yì háng zì) eine Zeile Text. 副 (fù) zählt Dinge, die als Paar oder Satz zusammengehören: 一副眼镜 (yí fù yǎnjìng) eine Brille.",
+      "explain": [
+        "册 ist schriftlicher als 本 (běn): 一本书 ist irgendein Buch, 第一册 (dì-yī cè) der erste Band einer Reihe. Mit dem Ton háng zählt 行 (háng) Zeilen und Reihen; mit xíng heißt es „in Ordnung“: 这样行 (zhèyàng xíng) 吗？",
+        "副 zählt auch Handschuhe, 一副手套 (yí fù shǒutào), und Spielkarten, 一副牌 (yí fù pái). Auf Deutsch sagt man „eine Brille“, auf Chinesisch zählt man sie wie ein Paar."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 册 (+ 书)",
+          "de": "Bände einer Reihe"
+        },
+        {
+          "form": "Zahl + 行 (háng) + 字",
+          "de": "Zeilen"
+        },
+        {
+          "form": "Zahl + 副 + 眼镜 / 手套",
+          "de": "Paare, Sätze"
+        }
+      ],
+      "examples": [
+        "h5-l99-s10",
+        "h5-l99-s11",
+        "h5-l99-s12"
+      ],
+      "pitfalls": [
+        "Nicht: 一个眼镜 (yí ge yǎnjìng). Eine Brille ist 一副眼镜."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g602",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 409",
+      "title": "Egal wie sehr: 再难也要坚持",
+      "summary": "再 (zài) + Adjektiv oder Verb, danach 也 (yě), heißt „noch so …, trotzdem …“: 再难也要坚持。 Und wenn es noch so schwer ist, man muss durchhalten. Der erste Teil hat oft kein eigenes Subjekt, der Satz wirkt knapp.",
+      "explain": [
+        "再 steht direkt vor dem Adjektiv oder Verb: 再忙 (zài máng) „noch so beschäftigt“, 再贵 (zài guì) „noch so teuer“. Beim Verb steht oft eine Menge dabei: 再画十遍 (zài huà shí biàn) „auch wenn man es noch zehnmal malt“.",
+        "Mit 哪怕 (nǎpà) davor sagt man dasselbe: 哪怕再难，也要坚持。 Ohne 哪怕 ist es kürzer und mündlicher."
+      ],
+      "patterns": [
+        {
+          "form": "再 + Adjektiv，也 + …",
+          "de": "noch so …, trotzdem …"
+        },
+        {
+          "form": "再 + Verb + Menge，也 + …",
+          "de": "auch wenn man noch so oft …"
+        }
+      ],
+      "examples": [
+        "h5-l100-s19",
+        "h5-l100-s20",
+        "h5-l100-s21"
+      ],
+      "pitfalls": [
+        "再 heißt hier nicht „noch einmal“: 再难也要坚持 heißt „so schwer es auch ist“.",
+        "Der zweite Teil braucht 也: Nicht 再难要坚持。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g603",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Kurzzeichen und Langzeichen",
+      "summary": "Auf dem chinesischen Festland schreibt man Kurzzeichen, 简体字 (jiǎntǐzì): vereinfachte Formen mit weniger Strichen. Die alten, vollen Formen heißen Langzeichen, 繁体字 (fántǐzì). Aus 書 (shū) wurde 书, aus 馬 (mǎ) wurde 马.",
+      "explain": [
+        "Die Volksrepublik China beschloss die Vereinfachung 1956. Eine Gesamtliste erschien 1964, die Neufassung von 1986 umfasst 2.235 Kurzzeichen. Viele Kurzformen gab es schon lange vorher in der Handschrift.",
+        "In Taiwan, Hongkong und Macau schreibt man bis heute Langzeichen. Singapur hat die Kurzzeichen des Festlands bis 1976 übernommen.",
+        "Wer Kurzzeichen kann, liest Langzeichen oft schon zur Hälfte: Viele Zeichen sind gleich geblieben, etwa 人, 山 und 中. In der Kalligrafie schreibt man bis heute gern Langzeichen."
+      ],
+      "patterns": [
+        {
+          "form": "简体字 (jiǎntǐzì)",
+          "de": "Kurzzeichen, vereinfachte Zeichen"
+        },
+        {
+          "form": "繁体字 (fántǐzì)",
+          "de": "Langzeichen, traditionelle Zeichen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

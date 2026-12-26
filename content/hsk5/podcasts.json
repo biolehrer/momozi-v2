@@ -19375,6 +19375,1003 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc21",
+      "title": "Papier oder Bildschirm?",
+      "scene": "Abends in der Wohnung sprechen Xinyi und Lena im Podcast über Bücher und E-Books, Haoran ist dabei.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc21-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎来到我们的播客！今天的话题是：纸上的书和电子版，你喜欢哪个？",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "来|lai2",
+            "到|dao4",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "今天|jin1 tian1",
+            "的话|de5 hua4",
+            "题|ti2",
+            "是|shi4",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5",
+            "书|shu1",
+            "和|he2",
+            "电子版|dian4 zi3 ban3",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "哪个|na3 ge5"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/lai2/dao4/wo3 men5/de5/bo1 ke4 ! jin1 tian1/de5 hua4/ti2/shi4 : zhi3/shang4/de5/shu1/he2/dian4 zi2 ban3 , ni2/xi3 huan5/na3 ge5 ?",
+          "de": "Hallo zusammen, willkommen bei unserem Podcast! Heute geht es um die Frage: Buch auf Papier oder E-Book, was ist dir lieber?",
+          "lit": "Hallo alle, willkommen bei unserem Podcast! Das heutige Thema ist: Bücher auf Papier und elektronische Ausgaben, welches magst du?"
+        },
+        {
+          "id": "h5-pc21-02",
+          "who": "lena",
+          "zh": "大家好！这个星期出版社正好开了一个会，讨论的就是这个问题。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "出版社|chu1 ban3 she4",
+            "正好|zheng4 hao3",
+            "开|kai1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "会|hui4",
+            "讨论|tao3 lun4",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "da4 jia1/hao3 ! zhe4 ge5/xing1 qi1/chu1 ban3 she4/zheng4 hao3/kai1/le5/yi2/ge5/hui4 , tao3 lun4/de5/jiu4 shi4/zhe4 ge5/wen4 ti2 .",
+          "de": "Hallo! Diese Woche gab es im Verlag gerade eine Sitzung, und genau darum ging es.",
+          "lit": "Hallo alle! Diese Woche hatte der Verlag gerade eine Sitzung, besprochen wurde genau diese Frage."
+        },
+        {
+          "id": "h5-pc21-03",
+          "who": "xinyi",
+          "zh": "丽娜现在每个星期在出版社工作三天。会上大家是怎么说的？",
+          "words": [
+            "丽娜|li4 na4",
+            "现在|xian4 zai4",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "在|zai4",
+            "出版社|chu1 ban3 she4",
+            "工作|gong1 zuo4",
+            "三|san1",
+            "天|tian1",
+            "会|hui4",
+            "上|shang4",
+            "大家|da4 jia1",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "的|de5"
+          ],
+          "spoken": "li4 na4/xian4 zai4/mei3/ge5/xing1 qi1/zai4/chu1 ban3 she4/gong1 zuo4/san1/tian1 . hui4/shang4/da4 jia1/shi4/zen3 me5/shuo1/de5 ?",
+          "de": "Lena arbeitet jetzt drei Tage die Woche im Verlag. Was wurde in der Sitzung gesagt?",
+          "lit": "Lena arbeitet jetzt jede Woche drei Tage im Verlag. Wie haben alle in der Sitzung gesprochen?"
+        },
+        {
+          "id": "h5-pc21-04",
+          "who": "lena",
+          "zh": "有的同事说，电子版不用印刷，成本低，读者随时可以下载。",
+          "words": [
+            "有的|you3 de5",
+            "同事|tong2 shi4",
+            "说|shuo1",
+            "电子版|dian4 zi3 ban3",
+            "不用|bu2 yong4",
+            "印刷|yin4 shua1",
+            "成本|cheng2 ben3",
+            "低|di1",
+            "读者|du2 zhe3",
+            "随时|sui2 shi2",
+            "可以|ke3 yi3",
+            "下载|xia4 zai4"
+          ],
+          "spoken": "you3 de5/tong2 shi4/shuo1 , dian4 zi2 ban3/bu2 yong4/yin4 shua1 , cheng2 ben3/di1 , du2 zhe3/sui2 shi2/ke2 yi3/xia4 zai4 .",
+          "de": "Manche Kollegen sagten, ein E-Book muss nicht gedruckt werden, es ist billiger, und Leser können es jederzeit herunterladen.",
+          "lit": "Manche Kollegen sagten, die elektronische Ausgabe muss nicht gedruckt werden, die Kosten sind niedrig, Leser können sie jederzeit herunterladen."
+        },
+        {
+          "id": "h5-pc21-05",
+          "who": "lena",
+          "zh": "也有人说，印刷的书拿在手上，感觉不一样，电子版代替不了。",
+          "words": [
+            "也|ye3",
+            "有|you3",
+            "人|ren2",
+            "说|shuo1",
+            "印刷|yin4 shua1",
+            "的|de5",
+            "书|shu1",
+            "拿|na2",
+            "在|zai4",
+            "手|shou3",
+            "上|shang4",
+            "感觉|gan3 jue2",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "电子版|dian4 zi3 ban3",
+            "代替|dai4 ti4",
+            "不|bu4",
+            "了|le5"
+          ],
+          "spoken": "ye2/you3/ren2/shuo1 , yin4 shua1/de5/shu1/na2/zai4/shou3/shang5 , gan3 jue2/bu4/yi2 yang4 , dian4 zi2 ban3/dai4 ti4/bu4/le5 .",
+          "de": "Andere sagten, ein gedrucktes Buch in der Hand fühlt sich anders an, das kann ein E-Book nicht ersetzen.",
+          "lit": "Manche sagten auch, ein gedrucktes Buch in der Hand, das Gefühl ist anders, die elektronische Ausgabe kann es nicht ersetzen."
+        },
+        {
+          "id": "h5-pc21-06",
+          "who": "xinyi",
+          "zh": "我觉得两边都有道理。我看小说喜欢用手机，看学习的书喜欢用纸上的。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "两|liang3",
+            "边|bian1",
+            "都|dou1",
+            "有|you3",
+            "道理|dao4 li3",
+            "我|wo3",
+            "看|kan4",
+            "小说|xiao3 shuo1",
+            "喜欢|xi3 huan5",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "看|kan4",
+            "学习|xue2 xi2",
+            "的|de5",
+            "书|shu1",
+            "喜欢|xi3 huan5",
+            "用|yong4",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5"
+          ],
+          "spoken": "wo3/jue2 de5/liang3/bian1/dou1/you3/dao4 li3 . wo3/kan4/xiao3 shuo1/xi3 huan5/yong4/shou3 ji1 , kan4/xue2 xi2/de5/shu1/xi3 huan5/yong4/zhi3/shang4/de5 .",
+          "de": "Ich finde, beide haben recht. Romane lese ich gern auf dem Handy, Bücher zum Lernen lieber auf Papier.",
+          "lit": "Ich finde, beide Seiten haben recht. Romane lese ich gern mit dem Handy, Lernbücher mag ich auf Papier."
+        },
+        {
+          "id": "h5-pc21-07",
+          "who": "lena",
+          "zh": "为什么学习的时候要用纸上的？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "学习|xue2 xi2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "要|yao4",
+            "用|yong4",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5"
+          ],
+          "spoken": "wei4 shen2 me5/xue2 xi2/de5/shi2 hou5/yao4/yong4/zhi3/shang4/de5 ?",
+          "de": "Warum beim Lernen auf Papier?",
+          "lit": "Warum muss man beim Lernen die auf Papier nehmen?"
+        },
+        {
+          "id": "h5-pc21-08",
+          "who": "xinyi",
+          "zh": "在纸上可以写字。用手机的时候，我总是一会儿看消息，一会儿看视频。",
+          "words": [
+            "在|zai4",
+            "纸|zhi3",
+            "上|shang4",
+            "可以|ke3 yi3",
+            "写|xie3",
+            "字|zi4",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "总是|zong3 shi4",
+            "一会儿|yi2 hui4 r5",
+            "看|kan4",
+            "消息|xiao1 xi5",
+            "一会儿|yi2 hui4 r5",
+            "看|kan4",
+            "视频|shi4 pin2"
+          ],
+          "spoken": "zai4/zhi3/shang4/ke2 yi2/xie3/zi4 . yong4/shou3 ji1/de5/shi2 hou5 , wo2/zong3 shi4/yi2 hui4 r5/kan4/xiao1 xi5 , yi2 hui4 r5/kan4/shi4 pin2 .",
+          "de": "Auf Papier kann ich hineinschreiben. Mit dem Handy schaue ich ständig mal auf Nachrichten, mal auf Videos.",
+          "lit": "Auf Papier kann man schreiben. Wenn ich das Handy benutze, sehe ich immer mal Nachrichten, mal Videos an."
+        },
+        {
+          "id": "h5-pc21-09",
+          "who": "lena",
+          "zh": "我也是！看着看着，就不知道自己在看什么了。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "看|kan4",
+            "着|zhe5",
+            "看|kan4",
+            "着|zhe5",
+            "就|jiu4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "自己|zi4 ji3",
+            "在|zai4",
+            "看|kan4",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "wo2/ye3/shi4 ! kan4/zhe5/kan4/zhe5 , jiu4/bu4/zhi1 dao4/zi4 ji3/zai4/kan4/shen2 me5/le5 .",
+          "de": "Ich auch! Irgendwann weiß ich gar nicht mehr, was ich eigentlich lese.",
+          "lit": "Ich auch! Beim Lesen und Lesen weiß ich dann nicht mehr, was ich lese."
+        },
+        {
+          "id": "h5-pc21-10",
+          "who": "xinyi",
+          "zh": "我爷爷就不一样。他只看纸上的书和报纸，每天早上都去楼下买报纸。",
+          "words": [
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "就|jiu4",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "他|ta1",
+            "只|zhi3",
+            "看|kan4",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5",
+            "书|shu1",
+            "和|he2",
+            "报纸|bao4 zhi3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "去|qu4",
+            "楼|lou2",
+            "下|xia4",
+            "买|mai3",
+            "报纸|bao4 zhi3"
+          ],
+          "spoken": "wo3/ye2 ye5/jiu4/bu4/yi2 yang4 . ta1/zhi3/kan4/zhi3/shang4/de5/shu1/he2/bao4 zhi3 , mei3/tian1/zao3 shang5/dou1/qu4/lou2/xia4/mai3/bao4 zhi3 .",
+          "de": "Mein Opa ist da anders. Er liest nur Bücher und Zeitungen auf Papier und kauft jeden Morgen unten die Zeitung.",
+          "lit": "Mein Opa ist anders. Er liest nur Bücher und Zeitungen auf Papier, jeden Morgen geht er nach unten Zeitung kaufen."
+        },
+        {
+          "id": "h5-pc21-11",
+          "who": "lena",
+          "zh": "他不用手机看新闻吗？",
+          "words": [
+            "他|ta1",
+            "不用|bu2 yong4",
+            "手机|shou3 ji1",
+            "看|kan4",
+            "新闻|xin1 wen2",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/bu2 yong4/shou3 ji1/kan4/xin1 wen2/ma5 ?",
+          "de": "Liest er keine Nachrichten auf dem Handy?",
+          "lit": "Benutzt er nicht das Handy, um Nachrichten zu lesen?"
+        },
+        {
+          "id": "h5-pc21-12",
+          "who": "xinyi",
+          "zh": "他说手机上的字太小了，按来按去也找不到想看的。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "太|tai4",
+            "小|xiao3",
+            "了|le5",
+            "按|an4",
+            "来|lai2",
+            "按|an4",
+            "去|qu4",
+            "也|ye3",
+            "找|zhao3",
+            "不|bu4",
+            "到|dao4",
+            "想|xiang3",
+            "看|kan4",
+            "的|de5"
+          ],
+          "spoken": "ta1/shuo1/shou3 ji1/shang5/de5/zi4/tai4/xiao3/le5 , an4/lai2/an4/qu4/ye2/zhao3/bu2/dao4/xiang3/kan4/de5 .",
+          "de": "Er sagt, die Zeichen auf dem Handy sind zu klein, und er drückt hin und her und findet nicht, was er lesen will.",
+          "lit": "Er sagt, die Zeichen auf dem Handy sind zu klein, er drückt hin und her und findet trotzdem nicht, was er lesen will."
+        },
+        {
+          "id": "h5-pc21-13",
+          "who": "xinyi",
+          "zh": "我说可以把字变大，他说：不用，纸上的字又不会跑。",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "可以|ke3 yi3",
+            "把|ba3",
+            "字|zi4",
+            "变|bian4",
+            "大|da4",
+            "他|ta1",
+            "说|shuo1",
+            "不用|bu2 yong4",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "又|you4",
+            "不|bu4",
+            "会|hui4",
+            "跑|pao3"
+          ],
+          "spoken": "wo3/shuo1/ke2 yi2/ba3/zi4/bian4/da4 , ta1/shuo1 : bu2 yong4 , zhi3/shang4/de5/zi4/you4/bu2/hui4/pao3 .",
+          "de": "Ich habe gesagt, man kann die Schrift größer machen. Er sagt: Nicht nötig, die Zeichen auf Papier laufen ja nicht weg.",
+          "lit": "Ich sagte, man kann die Zeichen größer machen, er sagte: Nicht nötig, die Zeichen auf Papier laufen ja nicht weg."
+        },
+        {
+          "id": "h5-pc21-14",
+          "who": "lena",
+          "zh": "你爷爷说得真有意思！",
+          "words": [
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "ni3/ye2 ye5/shuo1/de5/zhen1/you3 yi4 si5 !",
+          "de": "Dein Opa sagt so lustige Sachen!",
+          "lit": "Dein Opa spricht wirklich interessant!"
+        },
+        {
+          "id": "h5-pc21-15",
+          "who": "xinyi",
+          "zh": "浩然正好相反，他家里一本书也没有，什么都在手机上看。浩然，你说是不是？",
+          "words": [
+            "浩然|hao4 ran2",
+            "正好|zheng4 hao3",
+            "相反|xiang1 fan3",
+            "他|ta1",
+            "家|jia1",
+            "里|li3",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1",
+            "也|ye3",
+            "没有|mei2 you3",
+            "什么|shen2 me5",
+            "都|dou1",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "看|kan4",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "说|shuo1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4"
+          ],
+          "spoken": "hao4 ran2/zheng4 hao3/xiang1 fan3 , ta1/jia1/li5/yi4/ben3/shu1/ye3/mei2 you3 , shen2 me5/dou1/zai4/shou3 ji1/shang5/kan4 . hao4 ran2 , ni3/shuo1/shi4/bu5/shi4 ?",
+          "de": "Haoran ist genau das Gegenteil: Er hat zu Hause kein einziges Buch und liest alles auf dem Handy. Haoran, stimmt’s?",
+          "lit": "Haoran ist genau das Gegenteil, bei ihm zu Hause gibt es kein einziges Buch, alles liest er auf dem Handy. Haoran, sag, ist es nicht so?"
+        },
+        {
+          "id": "h5-pc21-16",
+          "who": "haoran",
+          "zh": "是啊！我的书都在手机里，又轻又方便，去哪儿都能带。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "我|wo3",
+            "的|de5",
+            "书|shu1",
+            "都|dou1",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "里|li3",
+            "又|you4",
+            "轻|qing1",
+            "又|you4",
+            "方便|fang1 bian4",
+            "去|qu4",
+            "哪儿|na3 r5",
+            "都|dou1",
+            "能|neng2",
+            "带|dai4"
+          ],
+          "spoken": "shi4/a5 ! wo3/de5/shu1/dou1/zai4/shou3 ji1/li5 , you4/qing1/you4/fang1 bian4 , qu4/na3 r5/dou1/neng2/dai4 .",
+          "de": "Genau! Meine Bücher sind alle im Handy, leicht und praktisch, ich kann sie überallhin mitnehmen.",
+          "lit": "Ja! Meine Bücher sind alle im Handy, leicht und praktisch, wohin ich auch gehe, kann ich sie mitnehmen."
+        },
+        {
+          "id": "h5-pc21-17",
+          "who": "lena",
+          "zh": "可是你上次在地铁上，手机没电了，什么也不能看。",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "上|shang4",
+            "次|ci4",
+            "在|zai4",
+            "地铁|di4 tie3",
+            "上|shang4",
+            "手机|shou3 ji1",
+            "没|mei2",
+            "电|dian4",
+            "了|le5",
+            "什么|shen2 me5",
+            "也|ye3",
+            "不|bu4",
+            "能|neng2",
+            "看|kan4"
+          ],
+          "spoken": "ke3 shi4/ni3/shang4/ci4/zai4/di4 tie3/shang5 , shou3 ji1/mei2/dian4/le5 , shen2 me5/ye3/bu4/neng2/kan4 .",
+          "de": "Aber neulich in der U-Bahn war dein Akku leer, und du konntest gar nichts lesen.",
+          "lit": "Aber du warst letztes Mal in der U-Bahn, das Handy hatte keinen Strom mehr, du konntest nichts lesen."
+        },
+        {
+          "id": "h5-pc21-18",
+          "who": "haoran",
+          "zh": "那是一次失误！以后出门以前，我一定先充电。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "一|yi1",
+            "次|ci4",
+            "失误|shi1 wu4",
+            "以后|yi3 hou4",
+            "出门|chu1 men2",
+            "以前|yi3 qian2",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "先|xian1",
+            "充电|chong1 dian4"
+          ],
+          "spoken": "na4/shi4/yi2/ci4/shi1 wu4 ! yi3 hou4/chu1 men2/yi3 qian2 , wo3/yi2 ding4/xian1/chong1 dian4 .",
+          "de": "Das war ein einmaliger Fehler! In Zukunft lade ich das Handy immer auf, bevor ich losgehe.",
+          "lit": "Das war ein Fehler! Künftig lade ich vor dem Aus-dem-Haus-Gehen bestimmt zuerst auf."
+        },
+        {
+          "id": "h5-pc21-19",
+          "who": "xinyi",
+          "zh": "那你为什么不带一本书呢？书不用充电。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "带|dai4",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1",
+            "呢|ne5",
+            "书|shu1",
+            "不用|bu2 yong4",
+            "充电|chong1 dian4"
+          ],
+          "spoken": "na4/ni3/wei4 shen2 me5/bu2/dai4/yi4/ben3/shu1/ne5 ? shu1/bu2 yong4/chong1 dian4 .",
+          "de": "Warum nimmst du dann kein Buch mit? Ein Buch muss man nicht aufladen.",
+          "lit": "Warum nimmst du dann nicht ein Buch mit? Bücher muss man nicht aufladen."
+        },
+        {
+          "id": "h5-pc21-20",
+          "who": "haoran",
+          "zh": "好吧，也许下次我可以带一本。要是丽娜出版社的书，我就带。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "也许|ye3 xu3",
+            "下|xia4",
+            "次|ci4",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "带|dai4",
+            "一|yi1",
+            "本|ben3",
+            "要是|yao4 shi5",
+            "丽娜|li4 na4",
+            "出版社|chu1 ban3 she4",
+            "的|de5",
+            "书|shu1",
+            "我|wo3",
+            "就|jiu4",
+            "带|dai4"
+          ],
+          "spoken": "hao3/ba5 , ye2 xu3/xia4/ci4/wo2/ke2 yi3/dai4/yi4/ben3 . yao4 shi5/li4 na4/chu1 ban3 she4/de5/shu1 , wo3/jiu4/dai4 .",
+          "de": "Na gut, vielleicht nehme ich nächstes Mal eins mit. Wenn es ein Buch aus Lenas Verlag ist, dann schon.",
+          "lit": "Na gut, vielleicht kann ich nächstes Mal eins mitnehmen. Wenn es ein Buch von Lenas Verlag ist, nehme ich es mit."
+        },
+        {
+          "id": "h5-pc21-21",
+          "who": "lena",
+          "zh": "没问题！我们的新书会有印刷的，也有电子版，用的是同一个内容。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "我们|wo3 men5",
+            "的|de5",
+            "新|xin1",
+            "书|shu1",
+            "会|hui4",
+            "有|you3",
+            "印刷|yin4 shua1",
+            "的|de5",
+            "也|ye3",
+            "有|you3",
+            "电子版|dian4 zi3 ban3",
+            "用|yong4",
+            "的|de5",
+            "是|shi4",
+            "同一|tong2 yi1",
+            "个|ge4",
+            "内容|nei4 rong2"
+          ],
+          "spoken": "mei2/wen4 ti2 ! wo3 men5/de5/xin1/shu1/hui4/you3/yin4 shua1/de5 , ye2/you3/dian4 zi2 ban3 , yong4/de5/shi4/tong2 yi1/ge4/nei4 rong2 .",
+          "de": "Kein Problem! Unsere neuen Bücher gibt es gedruckt und als E-Book, mit demselben Inhalt.",
+          "lit": "Kein Problem! Unsere neuen Bücher wird es gedruckt geben und auch als elektronische Ausgabe, verwendet wird derselbe Inhalt."
+        },
+        {
+          "id": "h5-pc21-22",
+          "who": "lena",
+          "zh": "电子版里还有一个键，按一下就能听到课文。",
+          "words": [
+            "电子版|dian4 zi3 ban3",
+            "里|li3",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "键|jian4",
+            "按|an4",
+            "一下|yi2 xia4",
+            "就|jiu4",
+            "能|neng2",
+            "听|ting1",
+            "到|dao4",
+            "课文|ke4 wen2"
+          ],
+          "spoken": "dian4 zi2 ban2/li3/hai2/you3/yi2/ge5/jian4 , an4/yi2 xia4/jiu4/neng2/ting1/dao4/ke4 wen2 .",
+          "de": "Im E-Book gibt es außerdem eine Taste; drückt man darauf, hört man den Text.",
+          "lit": "In der elektronischen Ausgabe gibt es auch eine Taste, einmal drücken und man kann den Lektionstext hören."
+        },
+        {
+          "id": "h5-pc21-23",
+          "who": "haoran",
+          "zh": "那太好了，我可以一边做包子一边听！",
+          "words": [
+            "那|na4",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "一边|yi4 bian1",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "一边|yi4 bian1",
+            "听|ting1"
+          ],
+          "spoken": "na4/tai4/hao3/le5 , wo2/ke2 yi3/yi4 bian1/zuo4/bao1 zi5/yi4 bian1/ting1 !",
+          "de": "Super, dann kann ich beim Baozi-Machen zuhören!",
+          "lit": "Das ist toll, ich kann gleichzeitig Baozi machen und zuhören!"
+        },
+        {
+          "id": "h5-pc21-24",
+          "who": "xinyi",
+          "zh": "你看，不是只有一种办法最好，还要看是谁、在什么时候用。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "不|bu4",
+            "是|shi4",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "种|zhong3",
+            "办法|ban4 fa3",
+            "最好|zui4 hao3",
+            "还|hai2",
+            "要|yao4",
+            "看|kan4",
+            "是|shi4",
+            "谁|shei2",
+            "在|zai4",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "用|yong4"
+          ],
+          "spoken": "ni3/kan4 , bu2/shi4/zhi2 you3/yi4/zhong3/ban4 fa3/zui4 hao3 , hai2/yao4/kan4/shi4/shei2 , zai4/shen2 me5/shi2 hou5/yong4 .",
+          "de": "Siehst du: Es gibt nicht nur den einen besten Weg, es kommt auch darauf an, wer es wann nutzt.",
+          "lit": "Sieh, es ist nicht so, dass nur eine Methode die beste ist, man muss auch schauen, wer es wann benutzt."
+        },
+        {
+          "id": "h5-pc21-25",
+          "who": "lena",
+          "zh": "对。不过手机再方便，也代替不了书架上的书。",
+          "words": [
+            "对|dui4",
+            "不过|bu2 guo4",
+            "手机|shou3 ji1",
+            "再|zai4",
+            "方便|fang1 bian4",
+            "也|ye3",
+            "代替|dai4 ti4",
+            "不|bu4",
+            "了|le5",
+            "书架|shu1 jia4",
+            "上|shang4",
+            "的|de5",
+            "书|shu1"
+          ],
+          "spoken": "dui4 . bu2 guo4/shou3 ji1/zai4/fang1 bian4 , ye3/dai4 ti4/bu4/le5/shu1 jia4/shang4/de5/shu1 .",
+          "de": "Genau. Aber so praktisch das Handy auch ist, die Bücher im Regal ersetzt es nicht.",
+          "lit": "Richtig. Aber wie praktisch das Handy auch ist, es kann die Bücher im Regal nicht ersetzen."
+        },
+        {
+          "id": "h5-pc21-26",
+          "who": "xinyi",
+          "zh": "今天就聊到这里。你喜欢纸上的书，还是电子版？欢迎给我们留言！",
+          "words": [
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "聊|liao2",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5",
+            "书|shu1",
+            "还是|hai2 shi5",
+            "电子版|dian4 zi3 ban3",
+            "欢迎|huan1 ying2",
+            "给|gei3",
+            "我们|wo3 men5",
+            "留言|liu2 yan2"
+          ],
+          "spoken": "jin1 tian1/jiu4/liao2/dao4/zhe4 li5 . ni2/xi3 huan5/zhi3/shang4/de5/shu1 , hai2 shi5/dian4 zi2 ban3 ? huan1 ying2/gei2/wo3 men5/liu2 yan2 !",
+          "de": "Das war’s für heute. Was ist dir lieber, Papier oder E-Book? Hinterlass uns gern einen Kommentar!",
+          "lit": "Heute plaudern wir bis hierhin. Magst du Bücher auf Papier oder elektronische Ausgaben? Ihr seid willkommen, uns eine Nachricht zu hinterlassen!"
+        },
+        {
+          "id": "h5-pc21-27",
+          "who": "haoran",
+          "zh": "我先留一个：我用手机留言！",
+          "words": [
+            "我|wo3",
+            "先|xian1",
+            "留|liu2",
+            "一|yi1",
+            "个|ge4",
+            "我|wo3",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "留言|liu2 yan2"
+          ],
+          "spoken": "wo3/xian1/liu2/yi2/ge5 : wo3/yong4/shou3 ji1/liu2 yan2 !",
+          "de": "Ich fange an: Ich hinterlasse meinen Kommentar mit dem Handy!",
+          "lit": "Ich hinterlasse zuerst eine: Ich hinterlasse die Nachricht mit dem Handy!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum passt das Thema gerade gut?",
+          "options": [
+            "Im Verlag gab es dazu eine Sitzung.",
+            "Xinyi hat ein Buch geschrieben.",
+            "Haoran hat sein Handy verloren."
+          ],
+          "answer": 0,
+          "at": "h5-pc21-02"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc21-04",
+          "gap": 11,
+          "wrong": [
+            "印刷|yin4 shua1",
+            "寄|ji4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc21-03",
+          "at": "h5-pc21-05",
+          "q": {
+            "id": "h5-pc21-q1",
+            "zh": "有的同事为什么觉得电子版代替不了印刷的书？",
+            "words": [
+              "有的|you3 de5",
+              "同事|tong2 shi4",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "电子版|dian4 zi3 ban3",
+              "代替|dai4 ti4",
+              "不|bu4",
+              "了|le5",
+              "印刷|yin4 shua1",
+              "的|de5",
+              "书|shu1"
+            ],
+            "spoken": "you3 de5/tong2 shi4/wei4 shen2 me5/jue2 de5/dian4 zi2 ban3/dai4 ti4/bu4/le5/yin4 shua1/de5/shu1 ?",
+            "de": "Warum kann das E-Book laut manchen Kollegen das gedruckte Buch nicht ersetzen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc21-q1a",
+              "zh": "因为印刷的书拿在手上，感觉不一样。",
+              "words": [
+                "因为|yin1 wei4",
+                "印刷|yin4 shua1",
+                "的|de5",
+                "书|shu1",
+                "拿|na2",
+                "在|zai4",
+                "手|shou3",
+                "上|shang4",
+                "感觉|gan3 jue2",
+                "不|bu4",
+                "一样|yi2 yang4"
+              ],
+              "spoken": "yin1 wei4/yin4 shua1/de5/shu1/na2/zai4/shou3/shang5 , gan3 jue2/bu4/yi2 yang4 .",
+              "de": "Weil sich ein gedrucktes Buch in der Hand anders anfühlt."
+            },
+            {
+              "id": "h5-pc21-q1b",
+              "zh": "因为电子版成本太高。",
+              "words": [
+                "因为|yin1 wei4",
+                "电子版|dian4 zi3 ban3",
+                "成本|cheng2 ben3",
+                "太|tai4",
+                "高|gao1"
+              ],
+              "spoken": "yin1 wei4/dian4 zi2 ban3/cheng2 ben3/tai4/gao1 .",
+              "de": "Weil das E-Book zu teuer ist."
+            },
+            {
+              "id": "h5-pc21-q1c",
+              "zh": "因为电子版不能下载。",
+              "words": [
+                "因为|yin1 wei4",
+                "电子版|dian4 zi3 ban3",
+                "不|bu4",
+                "能|neng2",
+                "下载|xia4 zai4"
+              ],
+              "spoken": "yin1 wei4/dian4 zi2 ban3/bu4/neng2/xia4 zai4 .",
+              "de": "Weil man das E-Book nicht herunterladen kann."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür nimmt Xinyi lieber Papier?",
+          "options": [
+            "für Bücher zum Lernen",
+            "für Romane",
+            "für Nachrichten"
+          ],
+          "answer": 0,
+          "at": "h5-pc21-06"
+        },
+        {
+          "q": "Was passiert Xinyi, wenn sie mit dem Handy lernt?",
+          "options": [
+            "Sie schaut ständig auf Nachrichten und Videos.",
+            "Die Augen tun ihr weh.",
+            "Der Akku ist schnell leer."
+          ],
+          "answer": 0,
+          "at": "h5-pc21-08"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc21-10",
+          "at": "h5-pc21-11",
+          "q": {
+            "id": "h5-pc21-q2",
+            "zh": "欣怡的爷爷每天早上做什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "爷爷|ye2 ye5",
+              "每|mei3",
+              "天|tian1",
+              "早上|zao3 shang5",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/de5/ye2 ye5/mei3/tian1/zao3 shang5/zuo4/shen2 me5 ?",
+            "de": "Was macht Xinyis Opa jeden Morgen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc21-q2a",
+              "zh": "去楼下买报纸。",
+              "words": [
+                "去|qu4",
+                "楼|lou2",
+                "下|xia4",
+                "买|mai3",
+                "报纸|bao4 zhi3"
+              ],
+              "spoken": "qu4/lou2/xia4/mai3/bao4 zhi3 .",
+              "de": "Er kauft unten die Zeitung."
+            },
+            {
+              "id": "h5-pc21-q2b",
+              "zh": "在手机上看新闻。",
+              "words": [
+                "在|zai4",
+                "手机|shou3 ji1",
+                "上|shang4",
+                "看|kan4",
+                "新闻|xin1 wen2"
+              ],
+              "spoken": "zai4/shou3 ji1/shang5/kan4/xin1 wen2 .",
+              "de": "Er liest Nachrichten auf dem Handy."
+            },
+            {
+              "id": "h5-pc21-q2c",
+              "zh": "去出版社买书。",
+              "words": [
+                "去|qu4",
+                "出版社|chu1 ban3 she4",
+                "买|mai3",
+                "书|shu1"
+              ],
+              "spoken": "qu4/chu1 ban3 she4/mai3/shu1 .",
+              "de": "Er kauft Bücher im Verlag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum braucht Opa keine größere Schrift auf dem Handy?",
+          "options": [
+            "Die Zeichen auf Papier laufen nicht weg, sagt er.",
+            "Er sieht sehr gut.",
+            "Er hat kein Handy."
+          ],
+          "answer": 0,
+          "at": "h5-pc21-13"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc21-16"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc21-17",
+          "at": "h5-pc21-18",
+          "q": {
+            "id": "h5-pc21-q3",
+            "zh": "浩然上次在地铁上为什么不能看书？",
+            "words": [
+              "浩然|hao4 ran2",
+              "上|shang4",
+              "次|ci4",
+              "在|zai4",
+              "地铁|di4 tie3",
+              "上|shang4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "能|neng2",
+              "看|kan4",
+              "书|shu1"
+            ],
+            "spoken": "hao4 ran2/shang4/ci4/zai4/di4 tie3/shang5/wei4 shen2 me5/bu4/neng2/kan4/shu1 ?",
+            "de": "Warum konnte Haoran neulich in der U-Bahn nicht lesen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc21-q3a",
+              "zh": "因为他的手机没电了。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "的|de5",
+                "手机|shou3 ji1",
+                "没|mei2",
+                "电|dian4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/de5/shou3 ji1/mei2/dian4/le5 .",
+              "de": "Weil sein Handy leer war."
+            },
+            {
+              "id": "h5-pc21-q3b",
+              "zh": "因为他没带眼镜。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "没|mei2",
+                "带|dai4",
+                "眼镜|yan3 jing4"
+              ],
+              "spoken": "yin1 wei4/ta1/mei2/dai4/yan3 jing4 .",
+              "de": "Weil er die Brille nicht dabeihatte."
+            },
+            {
+              "id": "h5-pc21-q3c",
+              "zh": "因为地铁里人太多了。",
+              "words": [
+                "因为|yin1 wei4",
+                "地铁|di4 tie3",
+                "里|li3",
+                "人|ren2",
+                "太|tai4",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/di4 tie3/li5/ren2/tai4/duo1/le5 .",
+              "de": "Weil die U-Bahn zu voll war."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat das E-Book der neuen Reihe zusätzlich?",
+          "options": [
+            "eine Taste zum Anhören des Textes",
+            "mehr Bilder",
+            "ein Spiel für Erwachsene"
+          ],
+          "answer": 0,
+          "at": "h5-pc21-22"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc21-04",
+            "h5-pc21-09",
+            "h5-pc21-18",
+            "h5-pc21-25"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

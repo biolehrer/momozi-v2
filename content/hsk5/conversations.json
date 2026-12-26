@@ -20926,6 +20926,986 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv21",
+      "title": "Wer ist hier der Chef?",
+      "scene": "Am ersten Morgen im Verlag empfängt Lena ein junger Mann im Anzug, dann kommt eine Frau mit Kaffee.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "jiang": {
+          "name": "江主任",
+          "de": "Frau Jiang",
+          "voice": "f"
+        },
+        "chang": {
+          "name": "小常",
+          "de": "Xiao Chang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv21-01",
+          "who": "chang",
+          "zh": "早上好！您是今天来报到的丽娜吧？",
+          "words": [
+            "早上|zao3 shang5",
+            "好|hao3",
+            "您|nin2",
+            "是|shi4",
+            "今天|jin1 tian1",
+            "来|lai2",
+            "报到|bao4 dao4",
+            "的|de5",
+            "丽娜|li4 na4",
+            "吧|ba5"
+          ],
+          "spoken": "zao3 shang5/hao3 ! nin2/shi4/jin1 tian1/lai2/bao4 dao4/de5/li4 na4/ba5 ?",
+          "de": "Guten Morgen! Sie sind Lena und fangen heute an, oder?",
+          "lit": "Guten Morgen! Sie sind Lena, die heute kommt, um sich anzumelden, oder?"
+        },
+        {
+          "id": "h5-cv21-02",
+          "who": "lena",
+          "zh": "对，我是丽娜。您好，您就是江主任吧？",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "您|nin2",
+            "好|hao3",
+            "您|nin2",
+            "就是|jiu4 shi4",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "吧|ba5"
+          ],
+          "spoken": "dui4 , wo3/shi4/li4 na4 . nin2/hao3 , nin2/jiu4 shi4/jiang1/zhu3 ren4/ba5 ?",
+          "de": "Ja, ich bin Lena. Guten Tag, dann sind Sie sicher der Leiter, Herr Jiang?",
+          "lit": "Ja, ich bin Lena. Guten Tag, Sie sind bestimmt Leiter Jiang?",
+          "note": "Lena kennt nur den Namen 江主任 und hält ihn für einen Mann.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，我是丽娜。我是来买书的。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "是|shi4",
+                  "丽娜|li4 na4",
+                  "我|wo3",
+                  "是|shi4",
+                  "来|lai2",
+                  "买|mai3",
+                  "书|shu1",
+                  "的|de5"
+                ],
+                "spoken": "dui4 , wo3/shi4/li4 na4 . wo3/shi4/lai2/mai3/shu1/de5 .",
+                "de": "Ja, ich bin Lena. Ich möchte Bücher kaufen.",
+                "why": "Lena kommt heute zum Arbeiten, nicht zum Einkaufen."
+              },
+              {
+                "zh": "不对，我不是丽娜。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "我|wo3",
+                  "不|bu4",
+                  "是|shi4",
+                  "丽娜|li4 na4"
+                ],
+                "spoken": "bu2/dui4 , wo3/bu2/shi4/li4 na4 .",
+                "de": "Nein, ich bin nicht Lena.",
+                "why": "Sie ist ja Lena."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv21-03",
+          "who": "chang",
+          "zh": "不是，不是！我叫小常，是江主任的秘书。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "叫|jiao4",
+            "小|xiao3",
+            "常|chang2",
+            "是|shi4",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "的|de5",
+            "秘书|mi4 shu1"
+          ],
+          "spoken": "bu2/shi4 , bu2/shi4 ! wo3/jiao4/xiao3/chang2 , shi4/jiang1/zhu3 ren4/de5/mi4 shu1 .",
+          "de": "Nein, nein! Ich heiße Xiao Chang, ich bin der Sekretär von Frau Jiang.",
+          "lit": "Nein, nein! Ich heiße Xiao Chang, ich bin der Sekretär von Leiterin Jiang."
+        },
+        {
+          "id": "h5-cv21-04",
+          "who": "lena",
+          "zh": "不好意思！您穿着西装，打着领带，我还以为您是主任呢。",
+          "words": [
+            "不好意思|bu4 hao3 yi4 si5",
+            "您|nin2",
+            "穿|chuan1",
+            "着|zhe5",
+            "西装|xi1 zhuang1",
+            "打|da3",
+            "着|zhe5",
+            "领带|ling3 dai4",
+            "我|wo3",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "您|nin2",
+            "是|shi4",
+            "主任|zhu3 ren4",
+            "呢|ne5"
+          ],
+          "spoken": "bu4 hao3 yi4 si5 ! nin2/chuan1/zhe5/xi1 zhuang1 , da3/zhe5/ling3 dai4 , wo3/hai2/yi3 wei2/nin2/shi4/zhu3 ren4/ne5 .",
+          "de": "Entschuldigung! Sie tragen Anzug und Krawatte, da dachte ich, Sie wären der Chef.",
+          "lit": "Entschuldigung! Sie tragen einen Anzug und eine Krawatte, ich dachte doch, Sie sind der Leiter.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不好意思！我觉得秘书不应该穿西装。",
+                "words": [
+                  "不好意思|bu4 hao3 yi4 si5",
+                  "我|wo3",
+                  "觉得|jue2 de5",
+                  "秘书|mi4 shu1",
+                  "不|bu4",
+                  "应该|ying1 gai1",
+                  "穿|chuan1",
+                  "西装|xi1 zhuang1"
+                ],
+                "spoken": "bu4 hao3 yi4 si5 ! wo3/jue2 de5/mi4 shu1/bu4/ying1 gai1/chuan1/xi1 zhuang1 .",
+                "de": "Entschuldigung! Ich finde, ein Sekretär sollte keinen Anzug tragen.",
+                "why": "Das wäre unhöflich und erklärt den Irrtum nicht."
+              },
+              {
+                "zh": "太好了！那我们今天不用工作了。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "今天|jin1 tian1",
+                  "不用|bu2 yong4",
+                  "工作|gong1 zuo4",
+                  "了|le5"
+                ],
+                "spoken": "tai4/hao3/le5 ! na4/wo3 men5/jin1 tian1/bu2 yong4/gong1 zuo4/le5 .",
+                "de": "Super! Dann müssen wir heute nicht arbeiten.",
+                "why": "Der Irrtum hat mit der Arbeit nichts zu tun."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv21-05",
+          "who": "chang",
+          "zh": "没关系，很多人都这么想。我两个月前才从销售部门调过来。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "想|xiang3",
+            "我|wo3",
+            "两|liang3",
+            "个|ge4",
+            "月|yue4",
+            "前|qian2",
+            "才|cai2",
+            "从|cong2",
+            "销售|xiao1 shou4",
+            "部门|bu4 men2",
+            "调|diao4",
+            "过来|guo4 lai2"
+          ],
+          "spoken": "mei2 guan1 xi5 , hen3/duo1/ren2/dou1/zhe4 me5/xiang3 . wo2/liang3/ge5/yue4/qian2/cai2/cong2/xiao1 shou4/bu4 men2/diao4/guo4 lai5 .",
+          "de": "Kein Problem, das denken viele. Ich bin erst vor zwei Monaten aus dem Vertrieb hierher gewechselt.",
+          "lit": "Macht nichts, viele Leute denken so. Ich bin erst vor zwei Monaten aus der Verkaufsabteilung hierher versetzt worden."
+        },
+        {
+          "id": "h5-cv21-06",
+          "who": "jiang",
+          "zh": "你就是丽娜吧？早！给你一杯咖啡，第一天别紧张。",
+          "words": [
+            "你|ni3",
+            "就是|jiu4 shi4",
+            "丽娜|li4 na4",
+            "吧|ba5",
+            "早|zao3",
+            "给|gei3",
+            "你|ni3",
+            "一|yi1",
+            "杯|bei1",
+            "咖啡|ka1 fei1",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "别|bie2",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "ni3/jiu4 shi4/li4 na4/ba5 ? zao3 ! gei2/ni3/yi4/bei1/ka1 fei1 , di4/yi1/tian1/bie2/jin3 zhang1 .",
+          "de": "Du bist sicher Lena? Guten Morgen! Hier ist ein Kaffee für dich, sei am ersten Tag nicht nervös.",
+          "lit": "Du bist sicher Lena? Morgen! Ich gebe dir eine Tasse Kaffee, sei am ersten Tag nicht nervös."
+        },
+        {
+          "id": "h5-cv21-07",
+          "who": "lena",
+          "zh": "谢谢您！请问，您也在儿童图书部门工作吗？",
+          "words": [
+            "谢谢|xie4 xie5",
+            "您|nin2",
+            "请问|qing3 wen4",
+            "您|nin2",
+            "也|ye3",
+            "在|zai4",
+            "儿童|er2 tong2",
+            "图书|tu2 shu1",
+            "部门|bu4 men2",
+            "工作|gong1 zuo4",
+            "吗|ma5"
+          ],
+          "spoken": "xie4 xie5/nin2 ! qing3 wen4 , nin2/ye3/zai4/er2 tong2/tu2 shu1/bu4 men2/gong1 zuo4/ma5 ?",
+          "de": "Vielen Dank! Darf ich fragen, arbeiten Sie auch in der Kinderbuchabteilung?",
+          "lit": "Danke Ihnen! Darf ich fragen, arbeiten Sie auch in der Abteilung für Kinderbücher?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢，我不喝咖啡，您自己喝吧。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "我|wo3",
+                  "不|bu4",
+                  "喝|he1",
+                  "咖啡|ka1 fei1",
+                  "您|nin2",
+                  "自己|zi4 ji3",
+                  "喝|he1",
+                  "吧|ba5"
+                ],
+                "spoken": "xie4 xie5 , wo3/bu4/he1/ka1 fei1 , nin2/zi4 ji3/he1/ba5 .",
+                "de": "Danke, ich trinke keinen Kaffee, trinken Sie ihn selbst.",
+                "why": "Das klingt unfreundlich, und Lena nimmt den Kaffee gern."
+              },
+              {
+                "zh": "谢谢，咖啡多少钱？",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "咖啡|ka1 fei1",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "xie4 xie5 , ka1 fei1/duo1 shao5/qian2 ?",
+                "de": "Danke, was kostet der Kaffee?",
+                "why": "Der Kaffee ist ein Geschenk zur Begrüßung."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv21-08",
+          "who": "chang",
+          "zh": "丽娜，这位就是江主任！",
+          "words": [
+            "丽娜|li4 na4",
+            "这|zhe4",
+            "位|wei4",
+            "就是|jiu4 shi4",
+            "江|jiang1",
+            "主任|zhu3 ren4"
+          ],
+          "spoken": "li4 na4 , zhe4/wei4/jiu4 shi4/jiang1/zhu3 ren4 !",
+          "de": "Lena, das ist Frau Jiang!",
+          "lit": "Lena, diese Person ist Leiterin Jiang!"
+        },
+        {
+          "id": "h5-cv21-09",
+          "who": "lena",
+          "zh": "啊？对不起，我刚才还以为小常是主任。",
+          "words": [
+            "啊|a5",
+            "对不起|dui4 bu5 qi3",
+            "我|wo3",
+            "刚才|gang1 cai2",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "小|xiao3",
+            "常|chang2",
+            "是|shi4",
+            "主任|zhu3 ren4"
+          ],
+          "spoken": "a5 ? dui4 bu5 qi3 , wo3/gang1 cai2/hai2/yi3 wei2/xiao3/chang2/shi4/zhu3 ren4 .",
+          "de": "Oh? Entschuldigung, ich habe eben noch gedacht, Xiao Chang sei der Leiter.",
+          "lit": "Ah? Entschuldigung, ich dachte gerade eben noch, Xiao Chang ist der Leiter.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "啊？不可能，主任一定是小常。",
+                "words": [
+                  "啊|a5",
+                  "不|bu4",
+                  "可能|ke3 neng2",
+                  "主任|zhu3 ren4",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "小|xiao3",
+                  "常|chang2"
+                ],
+                "spoken": "a5 ? bu4/ke3 neng2 , zhu3 ren4/yi2 ding4/shi4/xiao3/chang2 .",
+                "de": "Oh? Unmöglich, der Leiter ist bestimmt Xiao Chang.",
+                "why": "Xiao Chang hat ihr gerade gesagt, wer die Leiterin ist."
+              },
+              {
+                "zh": "啊？那小常是谁的秘书？",
+                "words": [
+                  "啊|a5",
+                  "那|na4",
+                  "小|xiao3",
+                  "常|chang2",
+                  "是|shi4",
+                  "谁|shei2",
+                  "的|de5",
+                  "秘书|mi4 shu1"
+                ],
+                "spoken": "a5 ? na4/xiao3/chang2/shi4/shei2/de5/mi4 shu1 ?",
+                "de": "Oh? Und wessen Sekretär ist Xiao Chang?",
+                "why": "Das hat Xiao Chang schon gesagt: der von Frau Jiang."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv21-10",
+          "who": "jiang",
+          "zh": "没事。我穿得比较随便，小常每天都穿得很正式，所以大家常常以为他是主任。",
+          "words": [
+            "没事|mei2 shi4",
+            "我|wo3",
+            "穿|chuan1",
+            "得|de5",
+            "比较|bi3 jiao4",
+            "随便|sui2 bian4",
+            "小|xiao3",
+            "常|chang2",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "穿|chuan1",
+            "得|de5",
+            "很|hen3",
+            "正式|zheng4 shi4",
+            "所以|suo3 yi3",
+            "大家|da4 jia1",
+            "常常|chang2 chang2",
+            "以为|yi3 wei2",
+            "他|ta1",
+            "是|shi4",
+            "主任|zhu3 ren4"
+          ],
+          "spoken": "mei2 shi4 . wo3/chuan1/de5/bi3 jiao4/sui2 bian4 , xiao3/chang2/mei3/tian1/dou1/chuan1/de5/hen3/zheng4 shi4 , suo2 yi3/da4 jia1/chang2 chang2/yi3 wei2/ta1/shi4/zhu3 ren4 .",
+          "de": "Keine Sorge. Ich ziehe mich ziemlich lässig an, Xiao Chang jeden Tag sehr förmlich, darum halten ihn viele für den Leiter.",
+          "lit": "Macht nichts. Ich ziehe mich ziemlich beliebig an, Xiao Chang zieht sich jeden Tag sehr förmlich an, deshalb denken alle oft, er ist der Leiter."
+        },
+        {
+          "id": "h5-cv21-11",
+          "who": "jiang",
+          "zh": "高老师在电话里说，你特别有精神。今天一看，真是这样。",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "说|shuo1",
+            "你|ni3",
+            "特别|te4 bie2",
+            "有|you3",
+            "精神|jing1 shen5",
+            "今天|jin1 tian1",
+            "一|yi1",
+            "看|kan4",
+            "真|zhen1",
+            "是|shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "gao1/lao3 shi1/zai4/dian4 hua4/li3/shuo1 , ni3/te4 bie2/you3/jing1 shen5 . jin1 tian1/yi2/kan4 , zhen1/shi4/zhe4 yang4 .",
+          "de": "Frau Gao hat am Telefon gesagt, du steckst voller Energie. Heute sehe ich: Das stimmt.",
+          "lit": "Lehrerin Gao sagte am Telefon, du bist besonders voller Energie. Heute sehe ich einmal hin, und es ist wirklich so."
+        },
+        {
+          "id": "h5-cv21-12",
+          "who": "lena",
+          "zh": "高老师常常跟我们说起您。听说您跟她以前是同学？",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "常常|chang2 chang2",
+            "跟|gen1",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "起|qi3",
+            "您|nin2",
+            "听说|ting1 shuo1",
+            "您|nin2",
+            "跟|gen1",
+            "她|ta1",
+            "以前|yi3 qian2",
+            "是|shi4",
+            "同学|tong2 xue2"
+          ],
+          "spoken": "gao1/lao3 shi1/chang2 chang2/gen1/wo3 men5/shuo1/qi3/nin2 . ting1 shuo1/nin2/gen1/ta1/yi3 qian2/shi4/tong2 xue2 ?",
+          "de": "Frau Gao erzählt uns oft von Ihnen. Stimmt es, dass Sie früher mit ihr studiert haben?",
+          "lit": "Lehrerin Gao spricht oft mit uns über Sie. Ich habe gehört, Sie und sie waren früher Kommilitoninnen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "高老师是谁？我不认识她。",
+                "words": [
+                  "高|gao1",
+                  "老师|lao3 shi1",
+                  "是|shi4",
+                  "谁|shei2",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "她|ta1"
+                ],
+                "spoken": "gao1/lao3 shi1/shi4/shei2 ? wo3/bu2/ren4 shi5/ta1 .",
+                "de": "Wer ist Frau Gao? Ich kenne sie nicht.",
+                "why": "Frau Gao hat Lena den Platz im Verlag vermittelt."
+              },
+              {
+                "zh": "高老师说，您是她的妈妈？",
+                "words": [
+                  "高|gao1",
+                  "老师|lao3 shi1",
+                  "说|shuo1",
+                  "您|nin2",
+                  "是|shi4",
+                  "她|ta1",
+                  "的|de5",
+                  "妈妈|ma1 ma5"
+                ],
+                "spoken": "gao1/lao3 shi1/shuo1 , nin2/shi4/ta1/de5/ma1 ma5 ?",
+                "de": "Frau Gao sagt, Sie seien ihre Mutter?",
+                "why": "Die beiden sind etwa gleich alt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv21-13",
+          "who": "jiang",
+          "zh": "对，我们以前在一个系里学习，后来她当了老师，我来了出版社。",
+          "words": [
+            "对|dui4",
+            "我们|wo3 men5",
+            "以前|yi3 qian2",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "系|xi4",
+            "里|li3",
+            "学习|xue2 xi2",
+            "后来|hou4 lai2",
+            "她|ta1",
+            "当|dang1",
+            "了|le5",
+            "老师|lao3 shi1",
+            "我|wo3",
+            "来|lai2",
+            "了|le5",
+            "出版社|chu1 ban3 she4"
+          ],
+          "spoken": "dui4 , wo3 men5/yi3 qian2/zai4/yi2/ge5/xi4/li3/xue2 xi2 , hou4 lai2/ta1/dang1/le5/lao3 shi1 , wo3/lai2/le5/chu1 ban3 she4 .",
+          "de": "Ja, wir haben früher im selben Fachbereich studiert. Dann ist sie Lehrerin geworden und ich bin zum Verlag gegangen.",
+          "lit": "Ja, wir haben früher in einem Fachbereich studiert, später wurde sie Lehrerin, ich kam zum Verlag."
+        },
+        {
+          "id": "h5-cv21-14",
+          "who": "jiang",
+          "zh": "走吧，我先带你去领电脑和钥匙，再去看看每一层楼。",
+          "words": [
+            "走|zou3",
+            "吧|ba5",
+            "我|wo3",
+            "先|xian1",
+            "带|dai4",
+            "你|ni3",
+            "去|qu4",
+            "领|ling3",
+            "电脑|dian4 nao3",
+            "和|he2",
+            "钥匙|yao4 shi5",
+            "再|zai4",
+            "去|qu4",
+            "看看|kan4 kan5",
+            "每|mei3",
+            "一|yi1",
+            "层|ceng2",
+            "楼|lou2"
+          ],
+          "spoken": "zou3/ba5 , wo3/xian1/dai4/ni3/qu4/ling3/dian4 nao3/he2/yao4 shi5 , zai4/qu4/kan4 kan5/mei3/yi4/ceng2/lou2 .",
+          "de": "Komm, ich bringe dich erst Computer und Schlüssel abholen, dann schauen wir uns jedes Stockwerk an.",
+          "lit": "Gehen wir, ich bringe dich zuerst Computer und Schlüssel abholen, dann sehen wir uns jedes Stockwerk an."
+        },
+        {
+          "id": "h5-cv21-15",
+          "who": "lena",
+          "zh": "好的！小常，以后有不懂的，我可以问你吗？",
+          "words": [
+            "好|hao3",
+            "的|de5",
+            "小|xiao3",
+            "常|chang2",
+            "以后|yi3 hou4",
+            "有|you3",
+            "不|bu4",
+            "懂|dong3",
+            "的|de5",
+            "我|wo3",
+            "可以|ke3 yi3",
+            "问|wen4",
+            "你|ni3",
+            "吗|ma5"
+          ],
+          "spoken": "hao3/de5 ! xiao3/chang2 , yi3 hou4/you3/bu4/dong3/de5 , wo2/ke2 yi3/wen4/ni3/ma5 ?",
+          "de": "Gern! Xiao Chang, wenn ich später etwas nicht verstehe, darf ich dich fragen?",
+          "lit": "Gut! Xiao Chang, wenn es später etwas gibt, das ich nicht verstehe, kann ich dich fragen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好的！小常，以后你就是我的主任了。",
+                "words": [
+                  "好|hao3",
+                  "的|de5",
+                  "小|xiao3",
+                  "常|chang2",
+                  "以后|yi3 hou4",
+                  "你|ni3",
+                  "就是|jiu4 shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "主任|zhu3 ren4",
+                  "了|le5"
+                ],
+                "spoken": "hao3/de5 ! xiao3/chang2 , yi3 hou4/ni3/jiu4 shi4/wo3/de5/zhu3 ren4/le5 .",
+                "de": "Gut! Xiao Chang, ab jetzt bist du mein Chef.",
+                "why": "Die Leiterin ist Frau Jiang."
+              },
+              {
+                "zh": "不用了，我自己去领吧。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "我|wo3",
+                  "自己|zi4 ji3",
+                  "去|qu4",
+                  "领|ling3",
+                  "吧|ba5"
+                ],
+                "spoken": "bu2 yong4/le5 , wo3/zi4 ji3/qu4/ling3/ba5 .",
+                "de": "Nicht nötig, ich hole die Sachen selbst ab.",
+                "why": "Lena kennt sich im Haus noch nicht aus."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv21-16",
+          "who": "chang",
+          "zh": "当然可以！不过，别再叫我主任了。",
+          "words": [
+            "当然|dang1 ran2",
+            "可以|ke3 yi3",
+            "不过|bu2 guo4",
+            "别|bie2",
+            "再|zai4",
+            "叫|jiao4",
+            "我|wo3",
+            "主任|zhu3 ren4",
+            "了|le5"
+          ],
+          "spoken": "dang1 ran2/ke2 yi3 ! bu2 guo4 , bie2/zai4/jiao4/wo2/zhu3 ren4/le5 .",
+          "de": "Natürlich! Aber nenn mich nicht noch einmal Chef.",
+          "lit": "Natürlich geht das! Aber nenn mich nicht wieder Leiter."
+        },
+        {
+          "id": "h5-cv21-17",
+          "who": "lena",
+          "zh": "放心吧，我记住了：您是江主任，你是小常！",
+          "words": [
+            "放心|fang4 xin1",
+            "吧|ba5",
+            "我|wo3",
+            "记|ji4",
+            "住|zhu4",
+            "了|le5",
+            "您|nin2",
+            "是|shi4",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "你|ni3",
+            "是|shi4",
+            "小|xiao3",
+            "常|chang2"
+          ],
+          "spoken": "fang4 xin1/ba5 , wo3/ji4/zhu4/le5 : nin2/shi4/jiang1/zhu3 ren4 , ni3/shi4/xiao3/chang2 !",
+          "de": "Keine Sorge, ich hab es mir gemerkt: Sie sind Frau Jiang, und du bist Xiao Chang!",
+          "lit": "Sei beruhigt, ich habe es mir gemerkt: Sie sind Leiterin Jiang, du bist Xiao Chang!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "放心吧，我记住了：你是江主任！",
+                "words": [
+                  "放心|fang4 xin1",
+                  "吧|ba5",
+                  "我|wo3",
+                  "记|ji4",
+                  "住|zhu4",
+                  "了|le5",
+                  "你|ni3",
+                  "是|shi4",
+                  "江|jiang1",
+                  "主任|zhu3 ren4"
+                ],
+                "spoken": "fang4 xin1/ba5 , wo3/ji4/zhu4/le5 : ni3/shi4/jiang1/zhu3 ren4 !",
+                "de": "Keine Sorge, ich hab es mir gemerkt: Du bist Frau Jiang!",
+                "why": "Das ist wieder verwechselt."
+              },
+              {
+                "zh": "放心吧，明天我就不来了。",
+                "words": [
+                  "放心|fang4 xin1",
+                  "吧|ba5",
+                  "明天|ming2 tian1",
+                  "我|wo3",
+                  "就|jiu4",
+                  "不|bu4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "fang4 xin1/ba5 , ming2 tian1/wo3/jiu4/bu4/lai2/le5 .",
+                "de": "Keine Sorge, morgen komme ich nicht mehr.",
+                "why": "Lena arbeitet ja gerade erst an."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv21-18",
+          "who": "jiang",
+          "zh": "很好，你的第一天开始得不错！",
+          "words": [
+            "很|hen3",
+            "好|hao3",
+            "你|ni3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "开始|kai1 shi3",
+            "得|de5",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "hen2/hao3 , ni3/de5/di4/yi1/tian1/kai1 shi3/de5/bu2 cuo4 !",
+          "de": "Sehr gut, dein erster Tag fängt gut an!",
+          "lit": "Sehr gut, dein erster Tag hat nicht schlecht angefangen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Für wen hält Lena den jungen Mann zuerst?",
+          "options": [
+            "für den Leiter der Abteilung",
+            "für einen anderen Praktikanten",
+            "für einen Kunden"
+          ],
+          "answer": 0,
+          "at": "h5-cv21-02"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv21-03",
+          "gap": 12,
+          "wrong": [
+            "司机|si1 ji1",
+            "老板|lao3 ban3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv21-02",
+          "at": "h5-cv21-04",
+          "q": {
+            "id": "h5-cv21-q1",
+            "zh": "丽娜为什么以为小常是主任？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "以为|yi3 wei2",
+              "小|xiao3",
+              "常|chang2",
+              "是|shi4",
+              "主任|zhu3 ren4"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/yi3 wei2/xiao3/chang2/shi4/zhu3 ren4 ?",
+            "de": "Warum hält Lena Xiao Chang für den Leiter?"
+          },
+          "options": [
+            {
+              "id": "h5-cv21-q1a",
+              "zh": "因为他穿着西装，打着领带。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "穿|chuan1",
+                "着|zhe5",
+                "西装|xi1 zhuang1",
+                "打|da3",
+                "着|zhe5",
+                "领带|ling3 dai4"
+              ],
+              "spoken": "yin1 wei4/ta1/chuan1/zhe5/xi1 zhuang1 , da3/zhe5/ling3 dai4 .",
+              "de": "Weil er Anzug und Krawatte trägt."
+            },
+            {
+              "id": "h5-cv21-q1b",
+              "zh": "因为他年纪最大。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "年纪|nian2 ji4",
+                "最|zui4",
+                "大|da4"
+              ],
+              "spoken": "yin1 wei4/ta1/nian2 ji4/zui4/da4 .",
+              "de": "Weil er der Älteste ist."
+            },
+            {
+              "id": "h5-cv21-q1c",
+              "zh": "因为他坐在主任的办公室里。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "坐|zuo4",
+                "在|zai4",
+                "主任|zhu3 ren4",
+                "的|de5",
+                "办公室|ban4 gong1 shi4",
+                "里|li3"
+              ],
+              "spoken": "yin1 wei4/ta1/zuo4/zai4/zhu3 ren4/de5/ban4 gong1 shi4/li3 .",
+              "de": "Weil er im Büro der Leiterin sitzt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-cv21-06"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv21-08",
+          "at": "h5-cv21-10",
+          "q": {
+            "id": "h5-cv21-q2",
+            "zh": "为什么大家常常以为小常是主任？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "大家|da4 jia1",
+              "常常|chang2 chang2",
+              "以为|yi3 wei2",
+              "小|xiao3",
+              "常|chang2",
+              "是|shi4",
+              "主任|zhu3 ren4"
+            ],
+            "spoken": "wei4 shen2 me5/da4 jia1/chang2 chang2/yi3 wei2/xiao3/chang2/shi4/zhu3 ren4 ?",
+            "de": "Warum halten viele Xiao Chang für den Leiter?"
+          },
+          "options": [
+            {
+              "id": "h5-cv21-q2a",
+              "zh": "因为江主任穿得比较随便，小常穿得很正式。",
+              "words": [
+                "因为|yin1 wei4",
+                "江|jiang1",
+                "主任|zhu3 ren4",
+                "穿|chuan1",
+                "得|de5",
+                "比较|bi3 jiao4",
+                "随便|sui2 bian4",
+                "小|xiao3",
+                "常|chang2",
+                "穿|chuan1",
+                "得|de5",
+                "很|hen3",
+                "正式|zheng4 shi4"
+              ],
+              "spoken": "yin1 wei4/jiang1/zhu3 ren4/chuan1/de5/bi3 jiao4/sui2 bian4 , xiao3/chang2/chuan1/de5/hen3/zheng4 shi4 .",
+              "de": "Weil Frau Jiang sich lässig anzieht und Xiao Chang förmlich."
+            },
+            {
+              "id": "h5-cv21-q2b",
+              "zh": "因为小常每天来得最早。",
+              "words": [
+                "因为|yin1 wei4",
+                "小|xiao3",
+                "常|chang2",
+                "每|mei3",
+                "天|tian1",
+                "来|lai2",
+                "得|de5",
+                "最|zui4",
+                "早|zao3"
+              ],
+              "spoken": "yin1 wei4/xiao3/chang2/mei3/tian1/lai2/de5/zui4/zao3 .",
+              "de": "Weil Xiao Chang jeden Tag als Erster kommt."
+            },
+            {
+              "id": "h5-cv21-q2c",
+              "zh": "因为小常说话的声音很大。",
+              "words": [
+                "因为|yin1 wei4",
+                "小|xiao3",
+                "常|chang2",
+                "说话|shuo1 hua4",
+                "的|de5",
+                "声音|sheng1 yin1",
+                "很|hen3",
+                "大|da4"
+              ],
+              "spoken": "yin1 wei4/xiao3/chang2/shuo1 hua4/de5/sheng1 yin1/hen3/da4 .",
+              "de": "Weil Xiao Chang sehr laut spricht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woher kennen sich Frau Jiang und Frau Gao?",
+          "options": [
+            "Sie haben früher zusammen studiert.",
+            "Sie sind Schwestern.",
+            "Sie wohnen im selben Haus."
+          ],
+          "answer": 0,
+          "at": "h5-cv21-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv21-13",
+          "at": "h5-cv21-14",
+          "q": {
+            "id": "h5-cv21-q3",
+            "zh": "江主任先带丽娜去做什么？",
+            "words": [
+              "江|jiang1",
+              "主任|zhu3 ren4",
+              "先|xian1",
+              "带|dai4",
+              "丽娜|li4 na4",
+              "去|qu4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "jiang1/zhu3 ren4/xian1/dai4/li4 na4/qu4/zuo4/shen2 me5 ?",
+            "de": "Wohin bringt Frau Jiang Lena zuerst?"
+          },
+          "options": [
+            {
+              "id": "h5-cv21-q3a",
+              "zh": "去领电脑和钥匙。",
+              "words": [
+                "去|qu4",
+                "领|ling3",
+                "电脑|dian4 nao3",
+                "和|he2",
+                "钥匙|yao4 shi5"
+              ],
+              "spoken": "qu4/ling3/dian4 nao3/he2/yao4 shi5 .",
+              "de": "Computer und Schlüssel abholen."
+            },
+            {
+              "id": "h5-cv21-q3b",
+              "zh": "去楼下吃饭。",
+              "words": [
+                "去|qu4",
+                "楼|lou2",
+                "下|xia4",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "qu4/lou2/xia4/chi1/fan4 .",
+              "de": "Unten zum Essen."
+            },
+            {
+              "id": "h5-cv21-q3c",
+              "zh": "去书店买书。",
+              "words": [
+                "去|qu4",
+                "书店|shu1 dian4",
+                "买|mai3",
+                "书|shu1"
+              ],
+              "spoken": "qu4/shu1 dian4/mai3/shu1 .",
+              "de": "In die Buchhandlung, Bücher kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Worum bittet Xiao Chang Lena?",
+          "options": [
+            "ihn nicht wieder Chef zu nennen",
+            "ihm einen Kaffee zu bringen",
+            "morgen früher zu kommen"
+          ],
+          "answer": 0,
+          "at": "h5-cv21-16"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv21-03",
+            "h5-cv21-07",
+            "h5-cv21-10",
+            "h5-cv21-14"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "秘书|mi4 shu1",
+            "报到|bao4 dao4",
+            "正式|zheng4 shi4",
+            "钥匙|yao4 shi5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
