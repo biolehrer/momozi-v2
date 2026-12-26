@@ -9,6 +9,7 @@ import {
   bicycle,
   circle,
   columnCypress,
+  crescent,
   type Ctx,
   cumulus,
   cyclist,
@@ -29,7 +30,6 @@ import {
   persimmonTree,
   pine,
   planeTree,
-  pomegranate,
   poplar,
   rect,
   reeds,
@@ -3095,136 +3095,357 @@ export const DRAW_HSK5_3: Record<Scene, (c: Ctx) => void> = {
   sternwarte,
 }
 
-/** Kleines Bild der Rollen 17–24 für „Alle Rollen“; false, wenn `kind` nicht hierher gehört */
+/* -------------------------------------------------------------- kleine Bilder -------------------------------------------------------------- */
+
+/** Klassen der großen Landschaft ohne Regel im kleinen Bild: umgesetzt, oder (leer) weggelassen, weil feine Linien dort zu dick werden */
+const MINI_OF: Partial<Record<InkClass, InkClass | ''>> = {
+  'arch-far': 'arch',
+  far2: 'far',
+  mid: 'far',
+  leaf: 'far',
+  cloud: 'mist',
+  bird: 'ink',
+  dusk: 'glow',
+  flake: 'snow',
+  farline: '',
+  twig: '',
+  ripple: '',
+  rain: '',
+}
+
+/** fester Zufall fürs kleine Bild: immer dieselbe Folge, damit Kronen aus vielen Blättern nicht auf einen Punkt fallen */
+function miniRng(seed: number): () => number {
+  let s = seed
+  return () => (s = (s * 9301 + 49297) % 233280) / 233280
+}
+
+/** zeichnet einen Sammeltopf der großen Helfer ins kleine Bild */
+function toMini(k: MiniKit, b: Bag, order: InkClass[]) {
+  for (const c of order) {
+    const d = b[c]
+    const m = MINI_OF[c] ?? c
+    if (d && m) add(k.out, m, d)
+  }
+}
+
+/** Kleines Bild der Rollen 17–24 für „Alle Rollen“: das Hauptmotiv der großen Landschaft mit seinen Nachbarn; false, wenn `kind` nicht hierher gehört */
 export function miniHsk5_3(kind: string, k: MiniKit): boolean {
   const { out, H, hills2, ground } = k
   const one = () => 0.5
+  const y = H * 0.84
   switch (kind as Scene) {
     case 'nachtmarkt': {
-      add(out, 'moon', circle(96, H * 0.22, 3.5))
-      add(out, 'far', rect(54, H * 0.3, 8, H * 0.5) + rect(66, H * 0.4, 7, H * 0.4) + rect(100, H * 0.36, 8, H * 0.44))
-      const g = marketGate(20, H * 0.84, 22, 24)
-      add(out, 'accent', g.red)
-      add(out, 'roof', g.roofD)
-      add(out, 'glow', g.sign)
-      const s = stall(40, H * 0.84, 12)
-      const s2 = stall(76, H * 0.84, 12)
-      add(out, 'ink', s.frame + s2.frame)
-      add(out, 'accent', s.stripes + s2.stripes)
-      const ls = lightString(36, H * 0.38, 92, H * 0.38, 2, 8)
-      add(out, 'ink', ls.line)
-      add(out, 'glow', ls.lights)
+      // das Tor der Marktstraße mit Laternen, darin die leuchtende Gasse; links und rechts Läden mit Laternen
+      add(out, 'moon', circle(105, 5.5, 2.6))
+      add(out, 'star', circle(8, 4, 0.6) + circle(44, 3, 0.5) + circle(72, 4.5, 0.6) + circle(90, 2.5, 0.5))
+      const b: Bag = {}
+      nightShop(b, 1, y, 9, 26, 3, 72, one)
+      nightShop(b, 11.5, y, 15, 17, 0, 72, one)
+      nightShop(b, 84, y, 13, 22, 1, 72, one)
+      nightShop(b, 98.5, y, 14, 14, 2, 72, one)
+      toMini(k, b, ['halo', 'arch-far', 'arch', 'glow', 'wall', 'roof', 'inkfill', 'accent'])
+      const gx = 55
+      const gw = 36
+      const gh = 27
+      add(out, 'halo', `M${f(gx - gw * 0.43)} ${f(y)} V${f(y - gh * 0.4)} Q${f(gx - gw * 0.43)} ${f(y - gh * 0.78)} ${f(gx)} ${f(y - gh * 0.78)} Q${f(gx + gw * 0.43)} ${f(y - gh * 0.78)} ${f(gx + gw * 0.43)} ${f(y - gh * 0.4)} V${f(y)} Z`)
+      const g: Bag = {}
+      for (let q = 0; q < 3; q++) {
+        const s = stall(gx - 14 + q * 10, y - 0.5, 8)
+        put(g, 'ink', s.frame)
+        put(g, q % 2 ? 'glow' : 'accent', s.stripes)
+      }
+      for (let q = 0; q < 6; q++) {
+        const fg = figure(gx - 12 + q * 4.8, y + 0.4, 6.5, q % 3 ? 1 : -1, q % 2 ? 'geh' : 'steh')
+        put(g, 'ink', fg.body)
+        put(g, 'inkfill', fg.head)
+      }
+      const gt = marketGate(gx, y, gw, gh)
+      put(g, 'accent', gt.red)
+      put(g, 'roof', gt.roofD)
+      put(g, 'inkfill', gt.base)
+      put(g, 'glow', gt.sign)
+      for (let q = 0; q < 5; q++) {
+        const l = hangLantern(gx - gw * 0.32 + q * gw * 0.16, y - gh * 0.77, 1.8)
+        put(g, 'accent', l.red)
+        put(g, 'glow', l.gold)
+      }
+      toMini(k, g, ['ink', 'inkfill', 'roof', 'accent', 'glow'])
       ground(0.84)
       return true
     }
     case 'tonkrieger': {
+      // die Halle über Grube 1: Stahlgewölbe, darunter drei Reihen Krieger; rechts ein Haus mit halbem Dach und ein Granatapfelbaum
       hills2(0.62, 'sanft', 0.3, [50, 70], [-8, 6])
-      add(out, 'arch', `M4 ${f(H * 0.84)} V${f(H * 0.6)} Q34 ${f(H * 0.1)} 64 ${f(H * 0.6)} V${f(H * 0.84)} Z`)
-      add(out, 'wall', `M8 ${f(H * 0.84)} V${f(H * 0.62)} Q34 ${f(H * 0.18)} 60 ${f(H * 0.62)} V${f(H * 0.84)} Z`)
-      let wb = ''
-      for (let x = 13; x < 58; x += 6) wb += warrior(x, H * 0.84, 12).body
-      add(out, 'arch', wb)
-      const p = pomegranate(90, H * 0.84, 18, one)
-      add(out, 'ink', p.stems)
-      add(out, 'accent', p.flowers)
+      const x0 = 2
+      const x1 = 66
+      const hx = (x0 + x1) / 2
+      const wallH = 9
+      const crown = y - 31
+      const arcY = (x: number) => {
+        const u = (x - hx) / ((x1 - x0) / 2)
+        return y - wallH - (1 - u * u) * (y - wallH - crown)
+      }
+      let inside = `M${f(x0)} ${f(y)}`
+      let band = `M${f(x0 - 0.8)} ${f(arcY(x0))}`
+      for (let q = 0; q <= 32; q++) {
+        const x = x0 + (q / 32) * (x1 - x0)
+        inside += ` L${f(x)} ${f(arcY(x))}`
+        band += ` L${f(x)} ${f(arcY(x) - 2.2)}`
+      }
+      inside += ` L${f(x1)} ${f(y)} Z`
+      band += ` L${f(x1 + 0.8)} ${f(arcY(x1))}`
+      for (let q = 32; q >= 0; q--) {
+        const x = x0 + (q / 32) * (x1 - x0)
+        band += ` L${f(x)} ${f(arcY(x))}`
+      }
+      add(out, 'far', inside)
+      add(out, 'arch', band + ' Z' + rect(x0 - 0.8, y - wallH, 2, wallH) + rect(x1 - 1.2, y - wallH, 2, wallH))
+      let lamps = ''
+      for (const u of [0.2, 0.4, 0.6, 0.8]) lamps += circle(x0 + u * (x1 - x0), arcY(x0 + u * (x1 - x0)) + 4.5, 0.8)
+      add(out, 'glow', lamps)
+      let bodies = ''
+      let heads = ''
+      let ridges = ''
+      for (const [row, s] of [
+        [2, 7.5],
+        [1, 9],
+        [0, 10.5],
+      ] as [number, number][]) {
+        const ry = y - 1 - row * 4.2
+        ridges += rect(x0 + 2, ry - s * 0.45, x1 - x0 - 4, s * 0.45)
+        for (let wx = x0 + 4.5 + (row % 2) * s * 0.2; wx < x1 - 3; wx += s * 0.42) {
+          const w = warrior(wx, ry, s)
+          bodies += w.body
+          heads += w.head
+        }
+      }
+      add(out, 'ground', ridges)
+      add(out, 'arch', bodies)
+      add(out, 'inkfill', heads)
+      const b: Bag = {}
+      guanzhongHouse(b, 70, y, 18, 12, true, 0, 64)
+      pomTree(b, 100, y, 26, one)
+      toMini(k, b, ['arch-far', 'wall', 'arch', 'roof', 'inkfill', 'ink', 'leaf', 'accent', 'glow'])
       ground(0.84)
       return true
     }
     case 'dunhuang': {
+      // Milchstraße, links die Düne mit der Karawane und das Camp, rechts die Felswand von Mogao mit dem neunstöckigen Bau
       let st = ''
-      for (let q = 0; q < 14; q++) st += circle(6 + q * 7.5, H * (0.12 + 0.1 * Math.sin(q * 0.8)), 0.7)
+      for (let q = 0; q < 46; q++) {
+        const x = (q * 37) % 112
+        st += circle(x + (q % 3), 4 + 5 * Math.sin(x * 0.05) + ((q * 7) % 5) - 2, 0.35 + (q % 3) * 0.12)
+      }
       add(out, 'star', st)
-      const d = dune(28, H * 0.8, 50, 18, 1)
-      add(out, 'far', d.body)
-      const cm = camel(18, H * 0.8 - 5, 7, 1)
-      add(out, 'inkfill', cm.body)
-      add(out, 'arch', rect(60, H * 0.84 - 18, 50, 18))
+      add(out, 'moon', crescent(10, 6, 2.6))
+      const d = dune(24, y, 50, 21, 1)
+      add(out, 'arch', d.body)
+      let cb = ''
+      let cl = ''
+      for (let q = 0; q < 3; q++) {
+        const p = d.at(0.42 + q * 0.17)
+        const cm = camel(p.x, p.y + 0.3, 8, 1)
+        cb += cm.body + (q !== 1 ? camelRider(p.x, p.y + 0.3, 8, 1) : '')
+        cl += cm.legs
+      }
+      add(out, 'inkfill', cb)
+      add(out, 'ink', cl)
+      // zwei leuchtende Zelte am Fuß der Düne
+      add(out, 'wall', `M2 ${f(y)} V${f(y - 3.4)} Q6 ${f(y - 7.6)} 10 ${f(y - 3.4)} V${f(y)} Z M12 ${f(y)} L16 ${f(y - 6.5)} L20 ${f(y)} Z`)
+      add(out, 'glow', rect(5, y - 2.6, 2, 2.6) + `M15 ${f(y)} L16 ${f(y - 3)} L17 ${f(y)} Z`)
+      add(out, 'halo', circle(11, y - 2, 6))
+      // die Felswand mit Grottenreihen und Stegen
+      const mx = 80
+      const cw = 60
+      const top = y - 21
+      add(out, 'arch', `M${f(mx - cw / 2)} ${f(y)} L${f(mx - cw / 2 + 2)} ${f(top + 1)} L${f(mx + cw / 2 - 2)} ${f(top)} L${f(mx + cw / 2)} ${f(y)} Z`)
       let holes = ''
-      for (let q = 0; q < 8; q++) holes += rect(63 + q * 5.6 + (q > 3 ? 8 : 0), H * 0.84 - 13 + (q % 2) * 6, 2, 2.6)
+      let lit = ''
+      let walks = ''
+      for (let row = 0; row < 4; row++) {
+        const yy = y - 3 - row * 4.6
+        walks += rect(mx - cw / 2 + 3 + row, yy + 0.2, cw - 6 - row * 2, 0.5)
+        let q = 0
+        for (let x = mx - cw / 2 + 4 + row + (row % 2) * 1.6; x < mx + cw / 2 - 4 - row; x += 3.4, q++) {
+          if (Math.abs(x - mx) < 8) continue
+          const hole = `M${f(x - 1)} ${f(yy)} V${f(yy - 1.6)} A1 1 0 0 1 ${f(x + 1)} ${f(yy - 1.6)} V${f(yy)} Z`
+          if ((q * 3 + row) % 11 === 4) lit += hole
+          else holes += hole
+        }
+      }
       add(out, 'inkfill', holes)
+      add(out, 'glow', lit)
+      add(out, 'roof', walks)
       let red = ''
-      for (let q = 0; q < 6; q++) red += rect(80 - 6 + q * 0.6, H * 0.84 - (q + 1) * 4, 12 - q * 1.2, 4)
+      let roofs = ''
+      let win = ''
+      let yy = y
+      for (let q = 0; q < 7; q++) {
+        const ww = 15 - q * 1.2
+        const fh = q === 0 ? 4 : 2.9
+        red += rect(mx - ww * 0.38, yy - fh, ww * 0.76, fh)
+        roofs += roof(mx, yy - fh + 0.6, ww, 1.6)
+        win += rect(mx - 0.6, yy - fh * 0.66, 1.2, fh * 0.36)
+        yy -= fh
+      }
+      roofs += `M${f(mx - 4)} ${f(yy + 0.3)} L${f(mx)} ${f(yy - 4)} L${f(mx + 4)} ${f(yy + 0.3)} Z`
       add(out, 'accent', red)
-      add(out, 'roof', `M78 ${f(H * 0.84 - 24)} L86 ${f(H * 0.84 - 31)} L94 ${f(H * 0.84 - 24)} Z`)
+      add(out, 'glow', win)
+      add(out, 'roof', roofs)
       ground(0.84)
       return true
     }
     case 'dampfkoerbe': {
-      add(out, 'far', cumulus(56, H * 0.6, 54, 22, one))
-      // Gestell mit Dampfkörben auf der Kante, daneben der Laden mit dem hohen Korbturm
-      let rim = ''
-      for (let row = 0; row < 3; row++) for (let q = 0; q < 4; q++) rim += circle(9 + q * 6.4, H * 0.84 - 3.4 - row * 7.2, 3)
-      add(out, 'ink', `M5 ${f(H * 0.84)} V${f(H * 0.84 - 23)} M33 ${f(H * 0.84)} V${f(H * 0.84 - 23)} M5 ${f(H * 0.84 - 7)} H33 M5 ${f(H * 0.84 - 14.2)} H33 M4 ${f(H * 0.84 - 23)} H34`)
-      add(out, 'wall', rim)
-      add(out, 'wall', rect(40, H * 0.84 - 18, 30, 18))
-      const st = steamers(60, H * 0.84, 7, 6)
-      add(out, 'wall', st.baskets)
-      add(out, 'accent', rect(43, H * 0.84 - 16, 24, 4))
-      add(out, 'glow', rect(43, H * 0.84 - 9, 14, 9))
-      const w = summerWillow(92, H * 0.84, 26, one)
+      // der Baozi-Laden mit dem hohen Korbturm vor der Tür, links das Gestell voller Körbe, rechts eine Nudelküche und die Weide
+      add(out, 'far', cumulus(98, H * 0.5, 40, 18, one))
+      const b: Bag = {}
+      const fr: Bag = {}
+      const shop = baoziShop(b, 52, y, 84)
+      dryingFrame(fr, 3, y, 22, 24, 0)
+      steamerTower(fr, shop.door - 7, y, 6, 8, 84)
+      toMini(k, b, ['arch-far', 'roof', 'wall', 'arch', 'inkfill', 'accent', 'glow', 'snow', 'ink'])
+      toMini(k, fr, ['ink', 'arch', 'inkfill', 'glow', 'wall'])
+      const ln: Bag = {}
+      laneShop(ln, 82, y, 15, 11, 2, 70)
+      toMini(k, ln, ['arch-far', 'roof', 'glow', 'wall', 'arch', 'inkfill', 'accent', 'snow'])
+      const w = summerWillow(105, y, 24, one)
       add(out, 'ink', w.trunk)
-      add(out, 'roof', w.crown)
+      add(out, 'far', w.crown)
       ground(0.84)
       return true
     }
     case 'liulichang': {
+      // der Steg über die Straße mit Laternen und Namensband, links und rechts alte Läden mit bemalten Balken
       hills2(0.7, 'sanft', 0.42, [50, 70], [-8, 6])
       const b: Bag = {}
-      oldShop(b, 4, H * 0.84, 22, 22, 0)
-      oldShop(b, 28, H * 0.84, 22, 18, 1)
-      add(out, 'arch', b['arch-far'] ?? '')
-      add(out, 'roof', (b.roof ?? '') + (b.leaf ?? ''))
-      add(out, 'inkfill', b.inkfill ?? '')
-      add(out, 'arch', rect(60, H * 0.84 - 14, 44, 2.5) + `M54 ${f(H * 0.84)} L60 ${f(H * 0.84 - 14)} h2 L57 ${f(H * 0.84)} Z M110 ${f(H * 0.84)} L104 ${f(H * 0.84 - 14)} h-2 L107 ${f(H * 0.84)} Z`)
+      oldShop(b, 1, y, 20, 16, 2)
+      oldShop(b, 90, y, 21, 17, 0)
+      toMini(k, b, ['arch-far', 'leaf', 'wall', 'roof', 'arch', 'inkfill', 'accent', 'glow'])
+      const sx0 = 38
+      const sx1 = 74
+      const dy = y - 14
+      add(out, 'arch', rect(sx0, dy, sx1 - sx0, 2) + `M${f(sx0 - 14)} ${f(y)} L${f(sx0)} ${f(dy)} H${f(sx0 + 1.6)} L${f(sx0 - 12.5)} ${f(y)} Z` + `M${f(sx1 + 14)} ${f(y)} L${f(sx1)} ${f(dy)} H${f(sx1 - 1.6)} L${f(sx1 + 12.5)} ${f(y)} Z` + rect(sx0 + 1.5, dy, 1.4, y - dy) + rect(sx1 - 2.9, dy, 1.4, y - dy))
+      let knobs = ''
+      for (let x = sx0; x <= sx1 + 0.1; x += (sx1 - sx0) / 6) knobs += rect(x - 0.5, dy - 3, 1, 3) + circle(x, dy - 3.3, 0.7)
+      add(out, 'roof', knobs)
+      add(out, 'ink', `M${f(sx0 - 14)} ${f(y - 3)} L${f(sx0)} ${f(dy - 3)} H${f(sx1)} L${f(sx1 + 14)} ${f(y - 3)}`)
+      add(out, 'accent', rect(50, dy + 0.3, 12, 1.6))
+      add(out, 'glow', rect(51.5, dy + 0.7, 2.2, 0.9) + rect(55, dy + 0.7, 2.2, 0.9) + rect(58.5, dy + 0.7, 2.2, 0.9))
+      let lr = ''
+      let lg = ''
+      for (const u of [0.12, 0.3, 0.7, 0.88]) {
+        const l = hangLantern(sx0 + (sx1 - sx0) * u, dy + 3.2, 1.8)
+        lr += l.red
+        lg += l.gold
+      }
+      add(out, 'accent', lr)
+      add(out, 'glow', lg)
+      let wk = ''
+      let wh = ''
+      for (const [u, d] of [
+        [0.22, 1],
+        [0.5, -1],
+        [0.76, 1],
+      ] as const) {
+        const fg = figure(sx0 + (sx1 - sx0) * u, dy, 6, d, 'geh')
+        wk += fg.body
+        wh += fg.head
+      }
+      add(out, 'ink', wk)
+      add(out, 'inkfill', wh)
+      add(out, 'arch', `M44 ${f(y)} v-2 l1.6 -1.6 h4.6 l1.4 1.6 h1 v2 Z M62 ${f(y)} v-2 l1.6 -1.6 h4.6 l1.4 1.6 h1 v2 Z`)
       ground(0.84)
       return true
     }
     case 'tauben': {
+      // der Hof der Eltern mit Tor, Haupthaus und Taubenschlag, der Schwarm kreist um die Fahne; links ein Hofhaus, rechts Tor und Backsteinhaus
       const b: Bag = {}
-      tileRoofHouse(b, 4, H * 0.84, 24, 10, one)
-      tileRoofHouse(b, 40, H * 0.84, 22, 9, one)
-      gateway(b, 34, H * 0.84, 10)
-      add(out, 'arch', b['arch-far'] ?? '')
-      add(out, 'roof', b.roof ?? '')
-      add(out, 'accent', b.accent ?? '')
+      const tr: Bag = {}
+      const yard = parentsYard(b, tr, 50, y, 58, one)
+      tileRoofHouse(b, 1, y, 20, 10, one, 0)
+      brickBlock(b, 94, y, 17, 16, 58)
+      // die Bäume im Hof als runde Kronen mit Früchten (Jujube, Kaki); die feinen Äste der großen Bäume wären hier nur Gekritzel
+      const rt = miniRng(5)
+      let crowns = ''
+      let fruit = ''
+      let trunks = ''
+      for (const [x, h] of [
+        [yard.left + 6, 22],
+        [yard.right - 10, 19],
+      ] as const) {
+        trunks += `M${f(x)} ${f(y - 6)} V${f(y - h * 0.5)}`
+        for (let q = 0; q < 7; q++) {
+          const a = Math.PI * (q / 6)
+          crowns += circle(x - Math.cos(a) * h * 0.24, y - h * 0.62 - Math.sin(a) * h * 0.18, h * (0.13 + rt() * 0.04))
+          fruit += circle(x - Math.cos(a) * h * 0.24 + (rt() - 0.5) * 2, y - h * 0.56 - Math.sin(a) * h * 0.18, 0.7)
+        }
+        crowns += circle(x, y - h * 0.7, h * 0.2)
+      }
+      add(out, 'ink', trunks)
+      add(out, 'far', crowns)
+      add(out, 'accent', fruit)
+      toMini(k, b, ['arch-far', 'arch', 'wall', 'roof', 'inkfill', 'accent', 'glow', 'ink'])
       let dv = ''
-      for (let q = 0; q < 9; q++) {
-        const a = (q / 9) * Math.PI * 1.4
-        dv += dove(40 + Math.cos(a) * 26, H * 0.24 + Math.sin(a) * 5, 2.4, a)
+      for (let q = 0; q < 10; q++) {
+        const a = (q / 10) * Math.PI * 1.6
+        dv += dove(yard.flag.x + Math.cos(a) * 22, 7 + Math.sin(a) * 4, 2.2, a)
       }
       add(out, 'ink', dv)
-      // die Baustelle: neue Mauer halb hoch, Gerüst
-      add(out, 'arch', `M72 ${f(H * 0.84)} V${f(H * 0.84 - 10)} H84 V${f(H * 0.84 - 7)} H98 V${f(H * 0.84)} Z`)
-      add(out, 'ink', `M72 ${f(H * 0.84)} V${f(H * 0.84 - 16)} M85 ${f(H * 0.84)} V${f(H * 0.84 - 16)} M98 ${f(H * 0.84)} V${f(H * 0.84 - 16)} M71 ${f(H * 0.84 - 13)} H99`)
       ground(0.84)
       return true
     }
     case 'marathon': {
-      hills2(0.7, 'sanft', 0.42, [50, 70], [-8, 6])
-      let gk = ''
-      let tr = ''
-      for (const x of [8, 22, 36]) {
-        gk += circle(x, H * 0.5, 6)
-        tr += `M${x} ${f(H * 0.84)} V${f(H * 0.5)}`
+      // der rote Zielbogen mit der Uhr, Läufer laufen durch; links das Kaufhaus mit Uhrturm, rechts der Bau mit dem großen Dach, Ginkgos
+      hills2(0.72, 'sanft', 0.46, [50, 70], [-8, 6])
+      const b: Bag = {}
+      departmentStore(b, 1, y - 1, 30, 13, 60)
+      bigRoofHall(b, 80, y - 1, 31, 9, 60)
+      toMini(k, b, ['arch-far', 'wall', 'roof', 'inkfill', 'ink', 'accent', 'glow'])
+      const tr: Bag = {}
+      const rg = miniRng(11)
+      for (const x of [8, 26, 84, 103]) {
+        const gk = ginkgo(x, y, 21, rg)
+        put(tr, 'ink', gk.trunk)
+        put(tr, 'glow', gk.crown)
       }
-      add(out, 'ink', tr)
-      add(out, 'glow', gk)
-      let rn = ''
-      for (let x = 4; x < 62; x += 5) rn += runner(x, H * 0.84, 9, Math.round(x)).body
-      add(out, 'ink', rn)
-      add(out, 'accent', `M70 ${f(H * 0.84)} V${f(H * 0.5)} Q70 ${f(H * 0.3)} 86 ${f(H * 0.3)} Q102 ${f(H * 0.3)} 102 ${f(H * 0.5)} V${f(H * 0.84)} H98 V${f(H * 0.5)} Q98 ${f(H * 0.38)} 86 ${f(H * 0.38)} Q74 ${f(H * 0.38)} 74 ${f(H * 0.5)} V${f(H * 0.84)} Z`)
+      flagLamp(tr, 33, y, 16)
+      flagLamp(tr, 78, y, 16)
+      toMini(k, tr, ['ink', 'glow', 'wall', 'accent'])
+      const mx = 56
+      const aw = 30
+      const ah = 27
+      const th = 3.6
+      add(out, 'accent', `M${f(mx - aw / 2)} ${f(y)} V${f(y - ah * 0.6)} Q${f(mx - aw / 2)} ${f(y - ah)} ${f(mx)} ${f(y - ah)} Q${f(mx + aw / 2)} ${f(y - ah)} ${f(mx + aw / 2)} ${f(y - ah * 0.6)} V${f(y)} H${f(mx + aw / 2 - th)} V${f(y - ah * 0.6)} Q${f(mx + aw / 2 - th)} ${f(y - ah + th)} ${f(mx)} ${f(y - ah + th)} Q${f(mx - aw / 2 + th)} ${f(y - ah + th)} ${f(mx - aw / 2 + th)} ${f(y - ah * 0.6)} V${f(y)} Z`)
+      add(out, 'inkfill', rect(mx - 7, y - ah - 4.6, 14, 4.4))
+      add(out, 'glow', rect(mx - 5.8, y - ah - 3.8, 2, 2.8) + rect(mx - 3.4, y - ah - 3.8, 2, 2.8) + rect(mx + 1.4, y - ah - 3.8, 2, 2.8) + rect(mx + 3.8, y - ah - 3.8, 2, 2.8))
+      add(out, 'wall', rect(mx - 8, y - ah * 0.8, 16, 2.6))
+      let rb = ''
+      let rh = ''
+      for (let x = 36, q = 0; x < 76; x += 4.2, q++) {
+        const rn = runner(x, y + 0.5, q % 2 ? 7.5 : 8.5, q)
+        rb += rn.body
+        rh += rn.head
+      }
+      add(out, 'ink', rb)
+      add(out, 'inkfill', rh)
       ground(0.84)
       return true
     }
     case 'sternwarte': {
-      add(out, 'arch', rect(10, H * 0.84 - 16, 44, 16) + rect(-2, H * 0.84 - 8, 116, 8))
-      const a = armillary(21, H * 0.84 - 16, 18)
-      const z = azimuth(43, H * 0.84 - 16, 16)
-      add(out, 'roof', a.bronze + z.bronze)
-      add(out, 'far', rect(70, H * 0.5, 14, H * 0.34) + rect(86, H * 0.42, 9, H * 0.42) + rect(97, H * 0.55, 13, H * 0.29))
-      const rk = bottleRocket(66, H * 0.4, 9, -1.2)
-      add(out, 'wall', rk.body)
-      add(out, 'accent', rk.tip)
+      // die Plattform auf der Stadtmauer mit den Bronzeinstrumenten, rechts der Pfeilturm, links das Planetarium
+      const mh = 4.4
+      const b: Bag = {}
+      domeHall(b, 10, y - mh, 19, 62)
+      toMini(k, b, ['arch', 'arch-far', 'accent', 'wall', 'roof', 'inkfill', 'glow'])
+      let merl = ''
+      for (let x = -1; x < 113; x += 2) merl += rect(x, y - mh - 0.8, 1.2, 0.8)
+      add(out, 'arch', rect(-2, y - mh, 116, mh) + merl)
+      const at: Bag = {}
+      arrowTower(at, 92, y - mh - 0.8, 34, 62)
+      toMini(k, at, ['arch-far', 'wall', 'accent', 'roof'])
+      const ob: Bag = {}
+      observatory(ob, 44, y, 64, one)
+      toMini(k, ob, ['arch-far', 'arch', 'roof', 'inkfill', 'ink', 'glow'])
       ground(0.84)
       return true
     }
