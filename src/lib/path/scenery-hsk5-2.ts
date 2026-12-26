@@ -33,7 +33,7 @@ import {
   wheelchair,
   youngTree,
 } from './ink'
-import { drawTown, type FacadeStyle, house, type MiniKit, newTown, pick, type TopKind, type Town } from './scenery-hsk4'
+import { drawTown, facade, house, type MiniKit, newTown, type Town } from './scenery-hsk4'
 
 export const SCENES_HSK5_2 = ['morgengymnastik', 'birnbluete', 'heilkunde', 'yamen', 'olympiapark', 'akademie', 'drachenboot', 'flohmarkt'] as const
 type Scene = (typeof SCENES_HSK5_2)[number]
@@ -218,6 +218,280 @@ function hall(x: number, y: number, w: number, h: number, H: number, r: () => nu
 
 /* ---------------------------------------------------------------- Rollen ---------------------------------------------------------------- */
 
+/** Gitterfenster: Fläche mit Sprossenkreuz */
+function lattice(t: Town, x: number, y: number, w: number, h: number) {
+  t.win += rect(x, y, w, h)
+  t.trim += rect(x + w / 2 - 0.4, y, 0.8, h) + rect(x, y + h / 2 - 0.4, w, 0.8)
+}
+
+/** Eingang: Glastür mit Mittelpfosten, Vordach, Stufe */
+function porch(t: Town, cx: number, y: number, w: number, H: number) {
+  t.lit += rect(cx - w * 0.32, y - H * 0.032, w * 0.64, H * 0.032)
+  t.trim += rect(cx - 0.6, y - H * 0.032, 1.2, H * 0.032) + rect(cx - w / 2, y - H * 0.04, w, H * 0.007)
+  t.body += rect(cx - w * 0.6, y - H * 0.005, w * 1.2, H * 0.005)
+}
+
+/** rotes Schild mit hellen Schriftzeichen, auf Wunsch auf zwei Stützen */
+function signBoard(t: Town, cx: number, y: number, w: number, H: number, n: number, posts = false) {
+  t.red += rect(cx - w / 2, y - H * 0.02, w, H * 0.02)
+  const cw = (w * 0.84) / n
+  for (let q = 0; q < n; q++) t.lit += rect(cx - w * 0.42 + q * cw + cw * 0.2, y - H * 0.015, cw * 0.6, H * 0.01)
+  if (posts) t.trim += rect(cx - w * 0.3, y, 1, H * 0.01) + rect(cx + w * 0.3 - 1, y, 1, H * 0.01)
+}
+
+/** Klimageräte an der Wand, neben Fenstern */
+function acUnits(t: Town, xs: number[], ys: number[], H: number) {
+  for (let q = 0; q < xs.length; q++) t.win += rect(xs[q], ys[q], H * 0.014, H * 0.01) + rect(xs[q] + H * 0.003, ys[q] + H * 0.003, H * 0.004, H * 0.004)
+}
+
+/** Ziegeldach mit Traufe und aufgebogenen Firstenden über der Breite w */
+function tileRoof(t: Town, x: number, top: number, w: number, H: number, rh = H * 0.03) {
+  const e = H * 0.01
+  t.roof += `M${f(x - e)} ${f(top)} Q${f(x + w * 0.06)} ${f(top - rh * 0.3)} ${f(x + w * 0.1)} ${f(top - rh)} H${f(x + w * 0.9)} Q${f(x + w * 0.94)} ${f(top - rh * 0.3)} ${f(x + w + e)} ${f(top)} Z`
+  t.trim += rect(x + w * 0.08, top - rh - H * 0.006, w * 0.84, H * 0.006)
+  t.trim += `M${f(x + w * 0.08)} ${f(top - rh - H * 0.006)} l${f(-H * 0.008)} ${f(-H * 0.008)} l${f(H * 0.004)} ${f(H * 0.008)} Z M${f(x + w * 0.92)} ${f(top - rh - H * 0.006)} l${f(H * 0.008)} ${f(-H * 0.008)} l${f(-H * 0.004)} ${f(H * 0.008)} Z`
+}
+
+/** neuere Bauten in Stadt und Hochschule, jeder mit eigenen Kleinteilen */
+type Bau = 'lehr' | 'wohnheim' | 'kantine' | 'turnhalle' | 'altbau' | 'labor' | 'laden' | 'kolonnade' | 'hoch'
+
+/** zeichnet einen Bau der Breite w auf die Grundlinie y */
+function bau(t: Town, k: Bau, x: number, y: number, w: number, H: number, r: () => number) {
+  if (k === 'lehr') {
+    // Lehrgebäude: Fensterraster, Treppenhausrisalit mit schmalen Fenstern, Vordach, Schild auf dem Dach
+    const h = H * (0.15 + r() * 0.03)
+    const bw = H * 0.06
+    const bx = x + w * (0.3 + r() * 0.3) - bw / 2
+    t.body += rect(x, y - h, w, h)
+    facade(t, x, y - h, bx - x, h - H * 0.04, H, r, 'raster', 0.05)
+    facade(t, bx + bw, y - h, x + w - bx - bw, h - H * 0.04, H, r, 'raster', 0.05)
+    for (let q = x + H * 0.012; q < x + w - H * 0.03; q += H * 0.04) if (q + H * 0.03 < bx || q > bx + bw) t.win += rect(q, y - H * 0.032, H * 0.024, H * 0.022)
+    t.body += rect(bx, y - h - H * 0.03, bw, h + H * 0.03)
+    for (let fy = y - h - H * 0.02; fy < y - H * 0.06; fy += H * 0.03) t.win += rect(bx + bw * 0.32, fy, bw * 0.36, H * 0.018)
+    t.trim += rect(x - H * 0.003, y - h - H * 0.004, w + H * 0.006, H * 0.004) + rect(bx - H * 0.003, y - h - H * 0.034, bw + H * 0.006, H * 0.004)
+    porch(t, bx + bw / 2, y, bw * 1.3, H)
+    signBoard(t, x + w * (bx - x > w / 2 ? 0.25 : 0.75), y - h - H * 0.012, w * 0.3, H, 4, true)
+  } else if (k === 'wohnheim') {
+    // Wohnheim: Balkone je Stockwerk, Wäsche, Klimageräte, Treppenhaus mit Aufbau
+    const fh = H * 0.032
+    const floors = 5 + Math.floor(r() * 2)
+    const h = floors * fh + H * 0.01
+    t.body += rect(x, y - h, w, h)
+    const cols = Math.max(2, Math.floor(w / (H * 0.045)))
+    const cw = w / cols
+    const ax: number[] = []
+    const ay: number[] = []
+    for (let i = 0; i < floors; i++) {
+      const fy = y - h + H * 0.008 + i * fh
+      t.trim += rect(x + w * 0.02, fy + fh * 0.62, w * 0.96, fh * 0.12)
+      for (let q = 0; q < cols; q++) {
+        const wx = x + q * cw + cw * 0.22
+        if (r() < 0.12) t.lit += rect(wx, fy + fh * 0.1, cw * 0.56, fh * 0.48)
+        else t.win += rect(wx, fy + fh * 0.1, cw * 0.56, fh * 0.48)
+        if (r() < 0.22) (r() < 0.5 ? (t.red += rect(wx + cw * 0.1, fy + fh * 0.74, cw * 0.12, fh * 0.22)) : (t.lit += rect(wx + cw * 0.3, fy + fh * 0.74, cw * 0.14, fh * 0.2)))
+        if (r() < 0.14) {
+          ax.push(wx + cw * 0.6)
+          ay.push(fy + fh * 0.2)
+        }
+      }
+    }
+    acUnits(t, ax, ay, H)
+    const sx = x + w * (0.2 + r() * 0.6)
+    t.body += rect(sx - H * 0.02, y - h - H * 0.026, H * 0.04, H * 0.026)
+    t.trim += rect(sx - H * 0.023, y - h - H * 0.029, H * 0.046, H * 0.004) + rect(x - H * 0.003, y - h - H * 0.004, w + H * 0.006, H * 0.004)
+    porch(t, sx, y, H * 0.05, H)
+  } else if (k === 'kantine') {
+    // Kantine: Glasband unten, Fenster oben, flaches Ziegeldach, großes Schild, Lüfter
+    const h = H * 0.09
+    t.body += rect(x, y - h, w, h)
+    t.lit += rect(x + w * 0.05, y - H * 0.036, w * 0.9, H * 0.03)
+    for (let q = x + w * 0.05; q <= x + w * 0.951; q += w * 0.075) t.trim += rect(q - 0.5, y - H * 0.036, 1, H * 0.03)
+    for (let q = x + w * 0.08; q < x + w * 0.9; q += w * 0.1) lattice(t, q, y - h + H * 0.014, w * 0.06, H * 0.026)
+    t.trim += rect(x - H * 0.004, y - H * 0.044, w + H * 0.008, H * 0.006)
+    tileRoof(t, x, y - h, w, H, H * 0.026)
+    signBoard(t, x + w / 2, y - H * 0.048, Math.min(w * 0.5, H * 0.12), H, 3)
+    t.body += rect(x + w * 0.18, y - h - H * 0.04, H * 0.012, H * 0.016) + rect(x + w * 0.74, y - h - H * 0.04, H * 0.012, H * 0.016)
+  } else if (k === 'turnhalle') {
+    // Turnhalle: Tonnendach mit Rippen, Oberlichtband, großes Tor
+    const h = H * 0.07
+    const rh = H * 0.045
+    t.body += `M${f(x)} ${f(y)} V${f(y - h)} Q${f(x + w / 2)} ${f(y - h - rh * 2)} ${f(x + w)} ${f(y - h)} V${f(y)} Z`
+    for (let q = 1; q < 6; q++) {
+      const qx = x + (q * w) / 6
+      const tt = q / 6
+      t.trim += rect(qx - 0.5, y - h - rh * 4 * tt * (1 - tt), 1, rh * 4 * tt * (1 - tt))
+    }
+    t.win += rect(x + w * 0.06, y - h + H * 0.008, w * 0.88, H * 0.014)
+    for (let q = x + w * 0.06; q < x + w * 0.94; q += w * 0.08) t.trim += rect(q, y - h + H * 0.008, 1, H * 0.014)
+    t.trim += rect(x + w * 0.38, y - H * 0.04, w * 0.24, H * 0.04)
+    for (let q = 0; q < 4; q++) t.win += rect(x + w * 0.39, y - H * 0.037 + q * H * 0.009, w * 0.22, H * 0.004)
+    signBoard(t, x + w * 0.5, y - H * 0.044, w * 0.22, H, 3)
+  } else if (k === 'altbau') {
+    // älterer Backsteinbau: drei Geschosse, hohe Fenster mit Stürzen, Walmdach, Schornsteine, Giebel über dem Eingang
+    const h = H * 0.13
+    t.body += rect(x, y - h, w, h)
+    const cols = Math.max(3, Math.floor(w / (H * 0.036)))
+    const cw = w / cols
+    for (let i = 0; i < 3; i++) {
+      const fy = y - h + H * 0.012 + i * H * 0.038
+      for (let q = 0; q < cols; q++) {
+        if (i === 2 && Math.abs(x + q * cw + cw / 2 - x - w / 2) < cw * 0.8) continue
+        t.win += rect(x + q * cw + cw * 0.3, fy, cw * 0.4, H * 0.024)
+        t.trim += rect(x + q * cw + cw * 0.26, fy - H * 0.004, cw * 0.48, H * 0.004)
+      }
+    }
+    t.trim += rect(x - H * 0.003, y - h + H * 0.044, w + H * 0.006, H * 0.003) + rect(x - H * 0.003, y - h + H * 0.082, w + H * 0.006, H * 0.003)
+    t.roof += `M${f(x - H * 0.008)} ${f(y - h)} L${f(x + w * 0.12)} ${f(y - h - H * 0.04)} H${f(x + w * 0.88)} L${f(x + w + H * 0.008)} ${f(y - h)} Z`
+    t.body += rect(x + w * 0.22, y - h - H * 0.055, H * 0.014, H * 0.03) + rect(x + w * 0.72, y - h - H * 0.055, H * 0.014, H * 0.03)
+    t.body += `M${f(x + w / 2 - H * 0.04)} ${f(y - H * 0.045)} L${f(x + w / 2)} ${f(y - H * 0.065)} L${f(x + w / 2 + H * 0.04)} ${f(y - H * 0.045)} Z`
+    t.red += circle(x + w / 2, y - H * 0.052, H * 0.005)
+    porch(t, x + w / 2, y, H * 0.05, H)
+  } else if (k === 'labor') {
+    // Laborbau: Fensterbänder, Staffelgeschoss mit Schüssel, runder Treppenturm
+    const h = H * 0.13
+    t.body += rect(x, y - h, w, h)
+    for (let fy = y - h + H * 0.014; fy < y - H * 0.03; fy += H * 0.032) {
+      t.win += rect(x + w * 0.06, fy, w * 0.62, H * 0.014)
+      for (let q = x + w * 0.06; q < x + w * 0.68; q += H * 0.03) t.trim += rect(q, fy, 0.8, H * 0.014)
+    }
+    const tx = x + w * 0.84
+    t.body += rect(tx - H * 0.022, y - h - H * 0.02, H * 0.044, h + H * 0.02) + circle(tx, y - h - H * 0.02, H * 0.022)
+    for (let fy = y - h + H * 0.006; fy < y - H * 0.04; fy += H * 0.024) t.win += rect(tx - H * 0.004, fy, H * 0.008, H * 0.014)
+    t.body += rect(x + w * 0.1, y - h - H * 0.024, w * 0.4, H * 0.024)
+    t.trim += rect(x + w * 0.1 - H * 0.003, y - h - H * 0.027, w * 0.4 + H * 0.006, H * 0.004) + `M${f(x + w * 0.32)} ${f(y - h - H * 0.024)} l${f(H * 0.006)} ${f(-H * 0.016)}`
+    t.win += `M${f(x + w * 0.32 - H * 0.012)} ${f(y - h - H * 0.046)} a${f(H * 0.014)} ${f(H * 0.008)} -30 0 0 ${f(H * 0.028)} ${f(-H * 0.004)} Z`
+    porch(t, x + w * 0.4, y, H * 0.06, H)
+  } else if (k === 'laden') {
+    // Ladenzeile: zwei Geschosse, unten Schaufenster mit Markisen und Schildern, oben Fenster mit Klimageräten
+    const h = H * 0.09
+    t.body += rect(x, y - h, w, h)
+    const n = Math.max(2, Math.round(w / (H * 0.07)))
+    const sw = w / n
+    const ax: number[] = []
+    const ay: number[] = []
+    for (let q = 0; q < n; q++) {
+      const sx = x + q * sw
+      t.lit += rect(sx + sw * 0.1, y - H * 0.03, sw * 0.8, H * 0.03)
+      const red = (q + Math.floor(r() * 2)) % 2 === 0
+      const aw = `M${f(sx + sw * 0.06)} ${f(y - H * 0.04)} H${f(sx + sw * 0.94)} L${f(sx + sw)} ${f(y - H * 0.028)} H${f(sx)} Z`
+      if (red) t.red += aw
+      else t.trim += aw
+      t.red += rect(sx + sw * 0.16, y - H * 0.054, sw * 0.68, H * 0.01)
+      lattice(t, sx + sw * 0.25, y - h + H * 0.012, sw * 0.5, H * 0.024)
+      if (r() < 0.6) {
+        ax.push(sx + sw * 0.78)
+        ay.push(y - h + H * 0.02)
+      }
+    }
+    acUnits(t, ax, ay, H)
+    t.trim += rect(x - H * 0.003, y - h - H * 0.006, w + H * 0.006, H * 0.006)
+  } else if (k === 'kolonnade') {
+    // Bibliothek: Säulenhalle über Freitreppe, Attika mit Inschrift, flache Kuppel
+    const h = H * 0.12
+    t.body += rect(x, y - h, w, h) + rect(x - H * 0.01, y - H * 0.012, w + H * 0.02, H * 0.012)
+    const n = Math.max(4, Math.floor(w / (H * 0.03)))
+    for (let q = 0; q < n; q++) t.win += rect(x + w * 0.06 + (q * w * 0.88) / n + H * 0.006, y - h + H * 0.03, H * 0.012, h - H * 0.045)
+    t.trim += rect(x - H * 0.004, y - h + H * 0.022, w + H * 0.008, H * 0.006) + rect(x - H * 0.004, y - h - H * 0.004, w + H * 0.008, H * 0.004)
+    t.lit += rect(x + w * 0.3, y - h + H * 0.008, w * 0.4, H * 0.01)
+    t.body += `M${f(x + w * 0.35)} ${f(y - h)} Q${f(x + w / 2)} ${f(y - h - H * 0.05)} ${f(x + w * 0.65)} ${f(y - h)} Z`
+    t.trim += rect(x + w / 2 - 0.6, y - h - H * 0.05, 1.2, H * 0.014)
+  } else {
+    // Hochhaus: schmal, hohe Fenster, Krone mit Antenne
+    const h = H * (0.24 + r() * 0.06)
+    t.body += rect(x, y - h, w, h)
+    facade(t, x, y - h + H * 0.02, w, h - H * 0.04, H, r, 'hoch', 0.1)
+    t.body += rect(x + w * 0.15, y - h - H * 0.02, w * 0.7, H * 0.02)
+    t.trim += rect(x + w / 2 - 0.6, y - h - H * 0.06, 1.2, H * 0.04) + rect(x - H * 0.003, y - h - H * 0.003, w + H * 0.006, H * 0.003)
+    porch(t, x + w / 2, y, w * 0.4, H)
+  }
+}
+
+/** alte Bauten (Dorf, Altstadt, Ufer), jeder mit eigenen Kleinteilen */
+type Alt = 'hof' | 'holzladen' | 'wohn' | 'tempel' | 'teehaus' | 'speicher' | 'torhaus'
+
+function altBau(t: Town, k: Alt, x: number, y: number, w: number, H: number, r: () => number) {
+  if (k === 'hof') {
+    // Hof: Mauer mit Ziegelkappe, Tor mit eigenem Dach und roten Flügeln, dahinter das Dach der Haupthalle und ein Baum
+    const mh = H * 0.05
+    t.body += rect(x, y - mh, w, mh)
+    t.trim += rect(x - H * 0.003, y - mh - H * 0.006, w + H * 0.006, H * 0.006)
+    t.roof += roof(x + w * 0.55, y - mh - H * 0.005, w * 0.8, H * 0.04)
+    const gx = x + w * (0.15 + r() * 0.15)
+    const gw = H * 0.05
+    t.body += rect(gx, y - H * 0.07, gw, H * 0.07)
+    tileRoof(t, gx, y - H * 0.07, gw, H, H * 0.016)
+    t.red += rect(gx + gw * 0.18, y - H * 0.05, gw * 0.64, H * 0.05)
+    t.trim += rect(gx + gw / 2 - 0.4, y - H * 0.05, 0.8, H * 0.05)
+    t.lit += circle(gx + gw * 0.4, y - H * 0.026, H * 0.0025) + circle(gx + gw * 0.6, y - H * 0.026, H * 0.0025)
+    for (let q = gx + gw + H * 0.03; q < x + w - H * 0.04; q += H * 0.05) t.win += rect(q, y - mh * 0.7, H * 0.016, H * 0.016)
+  } else if (k === 'holzladen') {
+    // zweistöckiges Holzhaus mit Laden: unten Klappläden, oben Galerie mit Geländer, Gitterfenster, Laterne, Schild
+    const h = H * 0.11
+    t.body += rect(x, y - h, w, h)
+    for (let q = x + w * 0.06; q < x + w * 0.94; q += H * 0.012) t.trim += rect(q, y - H * 0.04, 0.8, H * 0.04)
+    t.lit += rect(x + w * 0.35, y - H * 0.04, w * 0.3, H * 0.04)
+    t.roof += roof(x + w / 2, y - H * 0.046, w * 1.1, H * 0.018)
+    t.trim += rect(x, y - H * 0.066, w, H * 0.003)
+    for (let q = x + H * 0.004; q < x + w; q += H * 0.008) t.trim += rect(q, y - H * 0.066, 0.7, H * 0.012)
+    for (let q = x + w * 0.08; q < x + w * 0.85; q += w * 0.22) lattice(t, q, y - h + H * 0.01, w * 0.14, H * 0.03)
+    tileRoof(t, x, y - h, w, H, H * 0.028)
+    t.red += rect(x + w * 0.04, y - H * 0.095, H * 0.012, H * 0.04)
+    t.red += circle(x + w * 0.9, y - H * 0.03, H * 0.007)
+  } else if (k === 'wohn') {
+    // Wohnhaus: graue Ziegelwand, Gitterfenster, Tür mit Spruchbändern, Satteldach mit Firstenden, Schornstein
+    const h = H * (0.07 + r() * 0.015)
+    t.body += rect(x, y - h, w, h)
+    lattice(t, x + w * 0.1, y - h * 0.75, w * 0.24, h * 0.4)
+    lattice(t, x + w * 0.66, y - h * 0.75, w * 0.24, h * 0.4)
+    t.trim += rect(x + w * 0.44, y - h * 0.72, w * 0.14, h * 0.72)
+    t.red += rect(x + w * 0.4, y - h * 0.74, w * 0.03, h * 0.6) + rect(x + w * 0.59, y - h * 0.74, w * 0.03, h * 0.6) + rect(x + w * 0.42, y - h * 0.8, w * 0.18, h * 0.05)
+    tileRoof(t, x, y - h, w, H, H * 0.03)
+    t.body += rect(x + w * 0.76, y - h - H * 0.045, H * 0.012, H * 0.03)
+  } else if (k === 'tempel') {
+    // kleiner Tempel: rote Wand, gelbe Tafel, zwei Dächer übereinander, Weihrauchkessel davor
+    const h = H * 0.08
+    t.red += rect(x + w * 0.1, y - h, w * 0.8, h)
+    t.body += rect(x, y - H * 0.008, w, H * 0.008)
+    t.trim += rect(x + w * 0.4, y - h * 0.62, w * 0.2, h * 0.62)
+    lattice(t, x + w * 0.16, y - h * 0.62, w * 0.16, h * 0.34)
+    lattice(t, x + w * 0.68, y - h * 0.62, w * 0.16, h * 0.34)
+    t.roof += roof(x + w / 2, y - h + H * 0.004, w * 1.16, H * 0.03) + roof(x + w / 2, y - h - H * 0.024, w * 0.7, H * 0.026)
+    t.lit += rect(x + w * 0.42, y - h - H * 0.02, w * 0.16, H * 0.012)
+    t.trim += `M${f(x + w * 0.5 - H * 0.012)} ${f(y)} l${f(H * 0.004)} ${f(-H * 0.016)} h${f(H * 0.016)} l${f(H * 0.004)} ${f(H * 0.016)} Z`
+  } else if (k === 'teehaus') {
+    // Teehaus: zwei Geschosse, oben umlaufender Balkon mit Geländer, Laternen unter der Traufe, Wimpel
+    const h = H * 0.12
+    t.body += rect(x + w * 0.06, y - h, w * 0.88, h)
+    t.roof += roof(x + w / 2, y - H * 0.055, w * 1.14, H * 0.022)
+    t.trim += rect(x, y - H * 0.074, w, H * 0.003)
+    for (let q = x + H * 0.003; q < x + w; q += H * 0.007) t.trim += rect(q, y - H * 0.074, 0.7, H * 0.012)
+    for (let q = x + w * 0.14; q < x + w * 0.86; q += w * 0.18) t.win += rect(q, y - h + H * 0.012, w * 0.1, H * 0.034)
+    for (let q = x + w * 0.12; q < x + w * 0.86; q += w * 0.25) t.lit += rect(q, y - H * 0.04, w * 0.16, H * 0.03)
+    t.roof += roof(x + w / 2, y - h + H * 0.004, w * 1.2, H * 0.036)
+    for (const lx of [x + w * 0.08, x + w * 0.92]) {
+      t.trim += rect(lx - 0.4, y - H * 0.052, 0.8, H * 0.006)
+      t.red += circle(lx, y - H * 0.041, H * 0.006)
+    }
+  } else if (k === 'speicher') {
+    // Speicher auf Steinsockel mit kleinen hohen Luken und Lüftungsreiter auf dem First
+    const h = H * 0.1
+    t.body += rect(x, y - h, w, h)
+    t.trim += rect(x, y - H * 0.02, w, H * 0.003)
+    for (let q = x + w * 0.15; q < x + w * 0.85; q += w * 0.24) t.win += rect(q, y - h + H * 0.02, H * 0.012, H * 0.02)
+    t.trim += rect(x + w * 0.42, y - H * 0.05, w * 0.16, H * 0.05)
+    tileRoof(t, x, y - h, w, H, H * 0.03)
+    t.body += rect(x + w * 0.4, y - h - H * 0.05, w * 0.2, H * 0.014)
+    t.roof += roof(x + w / 2, y - h - H * 0.05 + H * 0.002, w * 0.3, H * 0.012)
+  } else {
+    // Torhaus über der Gasse: Bogen, darüber ein Stockwerk mit Fenstern und Dach, Tafel
+    const h = H * 0.12
+    t.body += `M${f(x)} ${f(y)} V${f(y - h)} H${f(x + w)} V${f(y)} H${f(x + w * 0.68)} V${f(y - H * 0.04)} A${f(w * 0.18)} ${f(w * 0.18)} 0 0 0 ${f(x + w * 0.32)} ${f(y - H * 0.04)} V${f(y)} Z`
+    for (let q = x + w * 0.15; q < x + w * 0.85; q += w * 0.25) lattice(t, q, y - h + H * 0.014, w * 0.14, H * 0.026)
+    t.lit += rect(x + w * 0.36, y - H * 0.07, w * 0.28, H * 0.012)
+    tileRoof(t, x, y - h, w, H, H * 0.032)
+  }
+}
+
 /**
  * HSK 5, Rolle 9, Lenas frecher Schüler: Aprilmorgen an der Mittelschule. In der Mitte das große Lehrgebäude mit Uhr und
  * rotem Schriftband, davor die überdachte Tribüne mit Spruchband, auf der die Lehrerin vorturnt, daneben der Fahnenmast;
@@ -252,23 +526,18 @@ function morgengymnastik(c: Ctx) {
   // rechts: Klassenhaus mit Balkonen, Fahrradschuppen, Wohnheim mit Treppenhaus; nie zweimal dieselbe Form
   const left = cx - mw / 2 - H * 0.08
   const right = cx + mw / 2 + H * 0.08
-  const kinds = ['kantine', 'halle', 'block', 'schuppen', 'wohnheim', 'tor'] as const
+  const kinds = ['kantine', 'halle', 'block', 'schuppen', 'wohnheim', 'altbau', 'tor'] as const
   let ki = Math.floor(r() * kinds.length)
   let tk = 0
   const place = (x: number, dir: 1 | -1): number => {
     const k = kinds[ki++ % kinds.length]
-    const w = H * (k === 'tor' ? 0.36 : k === 'schuppen' ? 0.26 : 0.2 + r() * 0.1)
+    const w = H * (k === 'tor' ? 0.36 : k === 'schuppen' ? 0.26 : k === 'block' ? 0.32 + r() * 0.08 : 0.22 + r() * 0.1)
     const x0 = dir > 0 ? x : x - w
-    if (k === 'kantine') {
-      t.body += rect(x0, yb - H * 0.08, w, H * 0.08)
-      t.roof += `M${f(x0 - H * 0.008)} ${f(yb - H * 0.08)} L${f(x0 + w * 0.08)} ${f(yb - H * 0.115)} H${f(x0 + w * 0.92)} L${f(x0 + w + H * 0.008)} ${f(yb - H * 0.08)} Z`
-      for (let q = x0 + w * 0.08; q < x0 + w * 0.88; q += w * 0.12) t.win += rect(q, yb - H * 0.06, w * 0.07, H * 0.035)
-      t.red += rect(x0 + w * 0.3, yb - H * 0.078, w * 0.4, H * 0.012)
-    } else if (k === 'halle') {
-      t.body += `M${f(x0)} ${f(yb)} V${f(yb - H * 0.07)} L${f(x0 + w)} ${f(yb - H * 0.11)} V${f(yb)} Z`
-      for (let q = x0 + w * 0.08; q < x0 + w * 0.9; q += w * 0.16) t.win += rect(q, yb - H * 0.06, w * 0.1, H * 0.04)
-    } else if (k === 'block') house(t, x0, yb, w, H * 0.15, H, r, 'paar', 'schild', false, 0.05)
-    else if (k === 'wohnheim') house(t, x0, yb, w, H * 0.19, H, r, 'treppe', 'haus', false, 0.08)
+    if (k === 'kantine') bau(t, 'kantine', x0, yb, w, H, r)
+    else if (k === 'halle') bau(t, 'turnhalle', x0, yb, w, H, r)
+    else if (k === 'block') bau(t, 'lehr', x0, yb, w, H, r)
+    else if (k === 'wohnheim') bau(t, 'wohnheim', x0, yb, w, H, r)
+    else if (k === 'altbau') bau(t, 'altbau', x0, yb, w, H, r)
     else if (k === 'schuppen') {
       // Fahrradschuppen: Pultdach auf Stützen, darunter Räder
       t.roof += `M${f(x0)} ${f(yb - H * 0.05)} L${f(x0 + w)} ${f(yb - H * 0.042)} V${f(yb - H * 0.036)} L${f(x0)} ${f(yb - H * 0.044)} Z`
@@ -392,6 +661,20 @@ function gymnast(x: number, y: number, s: number): { body: string; head: string;
   return { body, head: circle(x, neck - s * 0.1, s * 0.12), shirt }
 }
 
+/** Esel nach rechts: Rumpf mit Beinen und langen Ohren, helles Maul und Bauch, rotes Kumt, Mähne und Schwanz als Linie */
+function donkey(x: number, y: number, s: number): { body: string; light: string; collar: string; line: string } {
+  const P = (dx: number, dy: number) => `${f(x + dx * s)} ${f(y - dy * s)}`
+  let body = `M${P(0.02, 0.66)} C${P(0.2, 0.74)} ${P(0.42, 0.68)} ${P(0.6, 0.7)} C${P(0.66, 0.78)} ${P(0.74, 0.9)} ${P(0.8, 0.96)} C${P(0.86, 0.96)} ${P(0.96, 0.86)} ${P(1.0, 0.8)} C${P(1.02, 0.76)} ${P(0.98, 0.73)} ${P(0.94, 0.73)} C${P(0.88, 0.74)} ${P(0.82, 0.76)} ${P(0.78, 0.74)} C${P(0.74, 0.66)} ${P(0.7, 0.56)} ${P(0.64, 0.5)} C${P(0.5, 0.44)} ${P(0.3, 0.44)} ${P(0.14, 0.48)} C${P(0.04, 0.5)} ${P(-0.02, 0.58)} ${P(0.02, 0.66)} Z`
+  for (const lx of [0.52, 0.6]) body += ` M${P(lx, 0.52)} L${P(lx + 0.045, 0.52)} L${P(lx + 0.035, 0.05)} L${P(lx + 0.05, 0)} L${P(lx + 0.005, 0)} L${P(lx + 0.01, 0.05)} Z`
+  for (const lx of [0.06, 0.15]) body += ` M${P(lx, 0.52)} L${P(lx + 0.09, 0.5)} L${P(lx + 0.07, 0.28)} L${P(lx + 0.05, 0.05)} L${P(lx + 0.065, 0)} L${P(lx + 0.02, 0)} L${P(lx + 0.025, 0.05)} L${P(lx + 0.03, 0.28)} Z`
+  body += ` M${P(0.77, 0.94)} L${P(0.71, 1.2)} L${P(0.795, 0.96)} Z M${P(0.815, 0.95)} L${P(0.84, 1.22)} L${P(0.855, 0.95)} Z`
+  body += ` M${P(-0.06, 0.36)} q${f(s * 0.02)} ${f(-s * 0.08)} ${f(s * 0.05)} 0 Z`
+  const light = `M${P(0.93, 0.74)} C${P(0.98, 0.73)} ${P(1.01, 0.76)} ${P(0.99, 0.8)} C${P(0.96, 0.8)} ${P(0.92, 0.78)} ${P(0.93, 0.74)} Z M${P(0.28, 0.47)} C${P(0.38, 0.45)} ${P(0.5, 0.46)} ${P(0.56, 0.5)} C${P(0.46, 0.52)} ${P(0.36, 0.51)} ${P(0.28, 0.47)} Z`
+  const collar = `M${P(0.65, 0.8)} L${P(0.71, 0.82)} L${P(0.66, 0.5)} L${P(0.61, 0.52)} Z`
+  const line = `M${P(0.6, 0.72)} C${P(0.67, 0.82)} ${P(0.74, 0.92)} ${P(0.79, 0.97)} M${P(0.02, 0.64)} Q${P(-0.07, 0.52)} ${P(-0.04, 0.36)} M${P(0.9, 0.86)} h${f(s * 0.01)}`
+  return { body, light, collar, line }
+}
+
 /** Folientunnel (大棚): langer flacher Bogen aus Folie über Spriegeln; Boden bei y */
 function tunnel(x: number, y: number, w: number, h: number): { skin: string; ribs: string } {
   const skin = `M${f(x)} ${f(y)} C${f(x)} ${f(y - h * 1.3)} ${f(x + w)} ${f(y - h * 1.3)} ${f(x + w)} ${f(y)} Z`
@@ -408,31 +691,54 @@ function tunnel(x: number, y: number, w: number, h: number): { skin: string; rib
 /** Bauernhaus im Norden: helle Lehmmauer, flaches graues Ziegeldach, Gitterfenster, rote Spruchbänder am Tor */
 function northHouse(t: Town, x: number, y: number, w: number, h: number, H: number, r: () => number, kind: number) {
   if (kind === 0) {
-    // Satteldach mit Firstenden, zwei Gitterfenster, Tür mit roten Spruchbändern
+    // Ziegelhaus mit Satteldach und Firstenden, Gitterfenster, Tür mit Spruchbändern, Maiskolben an der Wand, Schornstein
     t.body += rect(x, y - h, w, h)
-    t.roof += `M${f(x - H * 0.008)} ${f(y - h)} L${f(x + w * 0.1)} ${f(y - h - H * 0.026)} H${f(x + w * 0.9)} L${f(x + w + H * 0.008)} ${f(y - h)} Z`
-    t.trim += rect(x + w * 0.06, y - h - H * 0.032, H * 0.01, H * 0.008) + rect(x + w * 0.94 - H * 0.01, y - h - H * 0.032, H * 0.01, H * 0.008)
-    t.win += rect(x + w * 0.12, y - h * 0.72, w * 0.22, h * 0.36) + rect(x + w * 0.66, y - h * 0.72, w * 0.22, h * 0.36)
-    t.trim += rect(x + w * 0.45, y - h * 0.8, w * 0.12, h * 0.8)
-    t.red += rect(x + w * 0.41, y - h * 0.8, w * 0.03, h * 0.7) + rect(x + w * 0.58, y - h * 0.8, w * 0.03, h * 0.7)
+    tileRoof(t, x, y - h, w, H, H * 0.028)
+    t.body += rect(x + w * 0.8, y - h - H * 0.045, H * 0.014, H * 0.03)
+    lattice(t, x + w * 0.1, y - h * 0.74, w * 0.22, h * 0.38)
+    lattice(t, x + w * 0.68, y - h * 0.74, w * 0.22, h * 0.38)
+    t.trim += rect(x + w * 0.45, y - h * 0.78, w * 0.12, h * 0.78)
+    t.red += rect(x + w * 0.41, y - h * 0.78, w * 0.03, h * 0.68) + rect(x + w * 0.58, y - h * 0.78, w * 0.03, h * 0.68) + rect(x + w * 0.43, y - h * 0.86, w * 0.16, h * 0.06)
+    for (let q = 0; q < 4; q++) t.lit += `M${f(x + w * 0.36)} ${f(y - h * 0.8 + q * h * 0.13)} a${f(H * 0.005)} ${f(h * 0.065)} 0 1 0 0.1 0 Z`
   } else if (kind === 1) {
-    // Flachdachhaus (平顶房) mit Brüstung, auf dem Dach eine Leiter und Säcke
+    // Flachdachhaus (平顶房) mit Brüstung, Gitterfenster, Türvorhang; auf dem Dach Leiter, Säcke und trocknende Chilis
     t.body += rect(x, y - h, w, h) + rect(x - 1, y - h - H * 0.008, w + 2, H * 0.008)
-    t.win += rect(x + w * 0.1, y - h * 0.7, w * 0.25, h * 0.34) + rect(x + w * 0.62, y - h * 0.7, w * 0.25, h * 0.34)
+    for (let q = x; q < x + w; q += H * 0.012) t.win += rect(q, y - h - H * 0.006, H * 0.006, H * 0.004)
+    lattice(t, x + w * 0.1, y - h * 0.7, w * 0.25, h * 0.36)
+    lattice(t, x + w * 0.62, y - h * 0.7, w * 0.25, h * 0.36)
+    t.red += rect(x + w * 0.42, y - h * 0.66, w * 0.12, h * 0.66)
+    t.trim += rect(x + w * 0.4, y - h * 0.7, w * 0.16, h * 0.04)
     t.trim += `M${f(x + w * 0.9)} ${f(y)} L${f(x + w * 0.8)} ${f(y - h - H * 0.02)} M${f(x + w * 0.96)} ${f(y)} L${f(x + w * 0.86)} ${f(y - h - H * 0.02)}`
+    for (let q = 0; q < 4; q++) t.trim += `M${f(x + w * (0.885 - q * 0.022))} ${f(y - (q + 1) * h * 0.22)} h${f(w * 0.06)}`
     t.roof += rect(x + w * 0.2, y - h - H * 0.02, H * 0.02, H * 0.012) + rect(x + w * 0.2 + H * 0.022, y - h - H * 0.018, H * 0.018, H * 0.01)
+    for (let q = 0; q < 6; q++) t.red += circle(x + w * (0.4 + q * 0.05), y - h - H * 0.011, H * 0.003)
   } else if (kind === 2) {
-    // Hoftor mit Dach in der Hofmauer
+    // Hoftor mit eigenem Ziegeldach in der Hofmauer, rote Flügel mit Nägeln, Spruchbänder
     t.body += rect(x, y - h * 0.5, w, h * 0.5)
-    t.roof += rect(x - 1, y - h * 0.5 - H * 0.006, w + 2, H * 0.006)
+    t.trim += rect(x - 1, y - h * 0.5 - H * 0.006, w + 2, H * 0.006)
     const gx = x + w * 0.4
     t.body += rect(gx, y - h * 0.85, w * 0.22, h * 0.85)
-    t.roof += roof(gx + w * 0.11, y - h * 0.85 + H * 0.004, w * 0.34, H * 0.024)
-    t.red += rect(gx + w * 0.05, y - h * 0.6, w * 0.12, h * 0.6)
-    t.lit += rect(gx + w * 0.07, y - h * 0.82, w * 0.08, H * 0.008)
+    tileRoof(t, gx, y - h * 0.85, w * 0.22, H, H * 0.02)
+    t.red += rect(gx + w * 0.04, y - h * 0.62, w * 0.14, h * 0.62)
+    t.trim += rect(gx + w * 0.11 - 0.4, y - h * 0.62, 0.8, h * 0.62)
+    t.lit += rect(gx + w * 0.05, y - h * 0.8, w * 0.12, H * 0.008) + circle(gx + w * 0.09, y - h * 0.32, H * 0.0025) + circle(gx + w * 0.13, y - h * 0.32, H * 0.0025)
+    t.red += rect(gx - w * 0.04, y - h * 0.7, w * 0.03, h * 0.6) + rect(gx + w * 0.23, y - h * 0.7, w * 0.03, h * 0.6)
+  } else if (kind === 3) {
+    // neues zweistöckiges Haus mit Fliesen, rotem Ziegeldach, Balkon und Hoftor aus Metall
+    house(t, x, y, w * 0.8, h * 1.5, H, r, 'balkon', 'ziegel', false, 0.04)
+    t.body += rect(x + w * 0.8, y - h * 0.45, w * 0.2, h * 0.45)
+    for (let q = x + w * 0.82; q < x + w * 0.98; q += H * 0.008) t.trim += rect(q, y - h * 0.4, 0.8, h * 0.4)
   } else {
-    // neues zweistöckiges Haus mit Fliesen, rotem Ziegeldach und Balkon
-    house(t, x, y, w, h * 1.5, H, r, 'balkon', 'ziegel', false, 0.04)
+    // Maisspeicher (苞米楼子): Gitterkasten auf Pfählen voller gelber Kolben, Schutzdach
+    const cw = w * 0.5
+    const cx = x + w * 0.25
+    for (const px of [cx, cx + cw - H * 0.006]) t.trim += rect(px, y - h * 0.3, H * 0.006, h * 0.3)
+    t.lit += rect(cx, y - h * 1.05, cw, h * 0.75)
+    for (let q = cx; q <= cx + cw; q += H * 0.009) t.trim += rect(q, y - h * 1.05, 0.7, h * 0.75)
+    for (let q = y - h * 1.05; q <= y - h * 0.3; q += H * 0.009) t.trim += rect(cx, q, cw, 0.7)
+    t.roof += `M${f(cx - H * 0.008)} ${f(y - h * 1.05)} L${f(cx + cw / 2)} ${f(y - h * 1.3)} L${f(cx + cw + H * 0.008)} ${f(y - h * 1.05)} Z`
+    // daneben ein Holzstapel
+    for (let q = 0; q < 3; q++) for (let k = 0; k < 4 - q; k++) t.body += circle(x + w * 0.82 + k * H * 0.014 + q * H * 0.007, y - H * 0.007 - q * H * 0.012, H * 0.0068)
   }
 }
 
@@ -453,19 +759,29 @@ function birnbluete(c: Ctx) {
   let ribs = ''
   let furrows = ''
   // Abschnitte im Wechsel: Dorf, Obstgarten, Folientunnel, Obstgarten …, nie zwei gleiche hintereinander
-  const order = ['dorf', 'obst', 'tunnel', 'obst', 'dorf', 'tunnel', 'obst'] as const
+  const order = ['dorf', 'obst', 'tunnel', 'obst', 'dorf', 'obst', 'dorf', 'tunnel', 'obst'] as const
   let oi = Math.floor(r() * 3)
   let hk = Math.floor(r() * 4)
   // in der Mitte Opas Hof: Hauptgebäude erhöht hinter der Hofmauer, Tor mit Spruchbändern, Seitenflügel, zwei alte
   // Birnbäume im Hof, vor dem Tor der Brunnen mit Winde
   const cx = between(c, W * 0.5)
-  const hw = H * 0.62
+  const hw = H * 0.62 * 1.3
+  {
+  // der Hof ist größer gezeichnet als die Dorfhäuser
+  const H = c.H * 1.3
   const yh = y0 - H * 0.03
-  t.body += rect(cx - H * 0.3, yh - H * 0.11, H * 0.6, H * 0.11)
-  t.roof += `M${f(cx - H * 0.32)} ${f(yh - H * 0.11)} L${f(cx - H * 0.27)} ${f(yh - H * 0.155)} H${f(cx + H * 0.27)} L${f(cx + H * 0.32)} ${f(yh - H * 0.11)} Z`
-  t.trim += rect(cx - H * 0.285, yh - H * 0.165, H * 0.02, H * 0.012) + rect(cx + H * 0.265, yh - H * 0.165, H * 0.02, H * 0.012)
-  for (const dx of [-0.24, -0.12, 0.06, 0.18]) t.win += rect(cx + H * dx, yh - H * 0.085, H * 0.07, H * 0.045)
-  t.red += rect(cx - H * 0.035, yh - H * 0.095, H * 0.07, H * 0.095)
+  t.body += rect(cx - H * 0.3, yh - H * 0.11, H * 0.6, H * 0.11) + rect(cx - H * 0.32, yh - H * 0.012, H * 0.64, H * 0.012)
+  tileRoof(t, cx - H * 0.3, yh - H * 0.11, H * 0.6, H, H * 0.045)
+  t.body += rect(cx - H * 0.22, yh - H * 0.18, H * 0.016, H * 0.03) + rect(cx + H * 0.2, yh - H * 0.18, H * 0.016, H * 0.03)
+  for (const dx of [-0.25, -0.15, 0.06, 0.16]) lattice(t, cx + H * dx, yh - H * 0.088, H * 0.08, H * 0.05)
+  t.trim += rect(cx - H * 0.3, yh - H * 0.03, H * 0.6, H * 0.004)
+  t.trim += rect(cx - H * 0.035, yh - H * 0.095, H * 0.07, H * 0.083) + rect(cx - 0.4, yh - H * 0.095, 0.8, H * 0.083)
+  t.red += rect(cx - H * 0.055, yh - H * 0.1, H * 0.014, H * 0.088) + rect(cx + H * 0.041, yh - H * 0.1, H * 0.014, H * 0.088) + rect(cx - H * 0.04, yh - H * 0.108, H * 0.08, H * 0.008)
+  for (const dx of [-0.075, 0.075]) {
+    t.trim += rect(cx + H * dx - 0.4, yh - H * 0.11, 0.8, H * 0.01)
+    t.red += `M${f(cx + H * dx - H * 0.009)} ${f(yh - H * 0.092)} a${f(H * 0.009)} ${f(H * 0.0085)} 0 1 0 ${f(H * 0.018)} 0 a${f(H * 0.009)} ${f(H * 0.0085)} 0 1 0 ${f(-H * 0.018)} 0 Z`
+  }
+  for (let q = 0; q < 5; q++) t.lit += `M${f(cx + H * 0.265)} ${f(yh - H * 0.1 + q * H * 0.016)} a${f(H * 0.005)} ${f(H * 0.008)} 0 1 0 0.1 0 Z`
   northHouse(t, cx + H * 0.34, y0, H * 0.22, H * 0.09, H, r, 0)
   t.body += rect(cx - hw + H * 0.04, y0 - H * 0.045, hw * 2 - H * 0.08, H * 0.045)
   t.roof += rect(cx - hw + H * 0.035, y0 - H * 0.052, hw * 2 - H * 0.07, H * 0.008)
@@ -476,6 +792,7 @@ function birnbluete(c: Ctx) {
   t.body += rect(cx - H * 0.64, y0 - H * 0.025, H * 0.06, H * 0.025)
   t.trim += `M${f(cx - H * 0.64)} ${f(y0 - H * 0.025)} V${f(y0 - H * 0.07)} H${f(cx - H * 0.58)} V${f(y0 - H * 0.025)} M${f(cx - H * 0.61)} ${f(y0 - H * 0.07)} v${f(H * 0.02)}`
   t.roof += `M${f(cx - H * 0.66)} ${f(y0 - H * 0.07)} L${f(cx - H * 0.61)} ${f(y0 - H * 0.09)} L${f(cx - H * 0.56)} ${f(y0 - H * 0.07)} Z`
+  }
   for (let x = -H * 0.05 + r() * 20; x < W + 20; oi++) {
     if (x + H * 0.2 > cx - hw - H * 0.06 && x < cx + hw) {
       x = cx + hw + H * 0.06
@@ -485,21 +802,22 @@ function birnbluete(c: Ctx) {
     if (part === 'dorf') {
       const n = 2 + Math.floor(r() * 3)
       for (let k = 0; k < n && !(x + H * 0.26 > cx - hw - H * 0.06 && x < cx + hw); k++) {
-        const kind = hk++ % 4
-        const w = H * (kind === 2 ? 0.24 : 0.16 + r() * 0.08)
-        northHouse(t, x, y0, w, H * (0.08 + r() * 0.025), H, r, kind)
+        const kind = hk++ % 5
+        const w = H * (kind === 2 ? 0.28 : kind === 4 ? 0.16 : 0.2 + r() * 0.08)
+        northHouse(t, x, y0, w, H * (0.1 + r() * 0.03), H, r, kind)
         x += w + H * (0.004 + r() * 0.02)
       }
-      plant(trees, 'pappel', x + H * 0.04, y0, H * (0.26 + r() * 0.06), r)
-      x += H * 0.09
+      if (r() < 0.5) plant(trees, 'pappel', x + H * 0.04, y0, H * (0.26 + r() * 0.06), r)
+      else plant(trees, 'birne', x + H * 0.08, y0, H * (0.2 + r() * 0.05), r)
+      x += H * 0.12
     } else if (part === 'obst') {
       const n = Math.max(1, Math.min(3 + Math.floor(r() * 3), x < cx ? Math.floor((cx - hw - H * 0.08 - x) / (H * 0.15)) : 9))
       const x1 = x + n * H * 0.15
       furrows += `M${f(x)} ${f(y0 - H * 0.004)} H${f(x1)} M${f(x + H * 0.02)} ${f(y0 - H * 0.012)} H${f(x1 - H * 0.02)}`
-      for (let k = 0; k < n; k++) plant(trees, 'birne', x + H * 0.08 + k * H * 0.15 + (r() - 0.5) * H * 0.03, y0, H * (0.15 + r() * 0.05), r)
+      for (let k = 0; k < n; k++) plant(trees, 'birne', x + H * 0.08 + k * H * 0.15 + (r() - 0.5) * H * 0.03, y0, H * (0.14 + r() * 0.09), r)
       x = x1 + H * 0.03
     } else {
-      const n = 2 + Math.floor(r() * 3)
+      const n = 1 + Math.floor(r() * 3)
       for (let k = 0; k < n && !(x + H * 0.3 > cx - hw && x < cx + hw); k++) {
         const w = H * (0.26 + r() * 0.1)
         const tt = tunnel(x, y0 - (k % 2) * H * 0.01, w, H * 0.075)
@@ -523,11 +841,16 @@ function birnbluete(c: Ctx) {
     const y = H * 0.975
     if (k === 0) {
       // Esel am Pflug, der Bauer dahinter
-      const s = H * 0.12
-      add(out, 'inkfill', `M${f(x)} ${f(y - s * 0.62)} Q${f(x + s * 0.3)} ${f(y - s * 0.78)} ${f(x + s * 0.62)} ${f(y - s * 0.62)} L${f(x + s * 0.8)} ${f(y - s * 0.92)} l${f(s * 0.16)} ${f(s * 0.1)} L${f(x + s * 0.72)} ${f(y - s * 0.5)} Q${f(x + s * 0.3)} ${f(y - s * 0.38)} ${f(x)} ${f(y - s * 0.46)} Z`)
-      add(out, 'ink', `M${f(x + s * 0.06)} ${f(y - s * 0.45)} V${f(y)} M${f(x + s * 0.16)} ${f(y - s * 0.43)} l${f(s * 0.04)} ${f(s * 0.43)} M${f(x + s * 0.5)} ${f(y - s * 0.45)} V${f(y)} M${f(x + s * 0.6)} ${f(y - s * 0.48)} l${f(s * 0.03)} ${f(s * 0.48)} M${f(x + s * 0.84)} ${f(y - s * 0.94)} l${f(-s * 0.02)} ${f(-s * 0.16)} M${f(x + s * 0.88)} ${f(y - s * 0.92)} l${f(s * 0.03)} ${f(-s * 0.15)} M${f(x)} ${f(y - s * 0.56)} l${f(-s * 0.08)} ${f(s * 0.12)}`)
-      add(out, 'ink', `M${f(x + s * 0.2)} ${f(y - s * 0.6)} L${f(x - s * 0.5)} ${f(y - s * 0.3)} M${f(x - s * 0.38)} ${f(y)} L${f(x - s * 0.52)} ${f(y - s * 0.42)} M${f(x - s * 0.44)} ${f(y - s * 0.02)} l${f(-s * 0.2)} ${f(-s * 0.06)}`)
-      person(c, x - s * 0.72, s, 1, 'schieb')
+      const s = H * 0.13
+      const d = donkey(x, y, s)
+      add(out, 'inkfill', d.body)
+      add(out, 'snow', d.light)
+      add(out, 'accent', d.collar)
+      add(out, 'ink', d.line)
+      const P = (dx: number, dy: number) => `${f(x + dx * s)} ${f(y - dy * s)}`
+      add(out, 'ink', `M${P(0.62, 0.62)} L${P(-0.32, 0.3)} Q${P(-0.45, 0.25)} ${P(-0.5, 0.06)} L${P(-0.36, 0)} M${P(-0.5, 0.06)} L${P(-0.64, 0.44)} M${P(-0.68, 0.42)} L${P(-0.6, 0.46)}`)
+      add(out, 'roof', circle(x - 0.3 * s, y - 0.02 * s, s * 0.025) + circle(x - 0.24 * s, y - 0.015 * s, s * 0.018))
+      person(c, x - s * 0.78, s * 0.95, 1, 'schieb')
     } else if (k === 1) {
       // Aussaat aus dem Beutel, Körner fliegen
       const hand = person(c, x, H * 0.12, 1, 'geh')
@@ -627,21 +950,26 @@ function heilkunde(c: Ctx) {
   const gx = cx - tw / 2 - ww - H * 0.42
   const zones: [number, number][] = [[cx, tw / 2 + ww + H * 0.04], [ex + ew / 2 + H * 0.12, ew / 2 + H * 0.2], [gx, H * 0.42]]
   // außen: Apothekengasse, Siebgestell, Bettenhaus mit Laubengang, Wohnblock; Bäume wechseln
-  const kinds = ['apotheke', 'betten', 'siebe', 'wohnen', 'apotheke2'] as const
+  const kinds = ['apotheke', 'betten', 'siebe', 'laden', 'apotheke2', 'altbau', 'wohnen'] as const
   let ki = Math.floor(r() * kinds.length)
   let tki = Math.floor(r() * 3)
   const place = (x: number, dir: 1 | -1): number => {
     const k = kinds[ki++ % kinds.length]
-    const w = H * (k === 'siebe' ? 0.16 : k === 'betten' ? 0.34 : 0.2 + r() * 0.08)
+    const w = H * (k === 'siebe' ? 0.16 : k === 'betten' ? 0.34 : k === 'laden' ? 0.28 : 0.2 + r() * 0.08)
     const x0 = dir > 0 ? x : x - w
     if (inZone(x0 + w / 2, zones) || inZone(x0, zones) || inZone(x0 + w, zones)) return x + dir * H * 0.05
-    if (k === 'apotheke' || k === 'apotheke2') {
+    if (k === 'laden' || k === 'altbau') bau(t, k, x0, y0, w, H, r)
+    else if (k === 'apotheke' || k === 'apotheke2') {
       // zweistöckiges Ladenhaus, Galerie, hängende Schilder am Arm, Kürbis an der Traufe
       const h = H * (0.12 + r() * 0.02)
       t.body += rect(x0, y0 - h, w, h)
-      t.roof += roof(x0 + w / 2, y0 - h + H * 0.005, w * 1.14, H * 0.036) + rect(x0 - H * 0.006, y0 - h * 0.52, w + H * 0.012, H * 0.006)
-      for (let q = x0 + w * 0.08; q < x0 + w * 0.86; q += w * 0.15) t.win += rect(q, y0 - h * 0.88, w * 0.09, h * 0.24)
-      t.lit += rect(x0 + w * 0.08, y0 - h * 0.4, w * 0.84, h * 0.3)
+      tileRoof(t, x0, y0 - h, w, H, H * 0.032)
+      t.roof += rect(x0 - H * 0.006, y0 - h * 0.52, w + H * 0.012, H * 0.006)
+      for (let q = x0 + w * 0.08; q < x0 + w * 0.86; q += w * 0.2) lattice(t, q, y0 - h * 0.88, w * 0.12, h * 0.26)
+      for (let q = x0 + H * 0.003; q < x0 + w; q += H * 0.008) t.trim += rect(q, y0 - h * 0.6, 0.7, h * 0.08)
+      t.lit += rect(x0 + w * 0.3, y0 - h * 0.4, w * 0.4, h * 0.4)
+      for (let q = x0 + w * 0.06; q < x0 + w * 0.94; q += H * 0.011) if (q < x0 + w * 0.29 || q > x0 + w * 0.7) t.trim += rect(q, y0 - h * 0.4, 0.8, h * 0.4)
+      t.red += rect(x0 + w * 0.32, y0 - h * 0.48, w * 0.36, H * 0.014)
       const sx = k === 'apotheke' ? x0 + w * 0.15 : x0 + w * 0.8
       t.trim += rect(sx - H * 0.002, y0 - h * 0.5, H * 0.03, 1.2) + rect(sx + H * 0.02, y0 - h * 0.5, 1, H * 0.008)
       t.red += rect(sx + H * 0.012, y0 - h * 0.5 + H * 0.008, H * 0.018, H * 0.05)
@@ -662,7 +990,7 @@ function heilkunde(c: Ctx) {
         t.trim += rect(x0, sy, w, 1)
         for (let k2 = 0; k2 < 3; k2++) t.leaf += `M${f(x0 + w * (0.06 + k2 * 0.31))} ${f(sy)} q${f(w * 0.13)} ${f(-H * 0.012)} ${f(w * 0.26)} 0 Z`
       }
-    } else house(t, x0, y0, w, H * (0.16 + r() * 0.06), H, r, pick(r, ['raster', 'band'] as const), 'staffel', false, 0.06)
+    } else bau(t, 'hoch', x0, y0, w * 0.8, H, r)
     const kind: TreeKind = (['ginkgo', 'weide', 'kampfer'] as const)[tki++ % 3]
     const gap = H * (0.08 + r() * 0.06)
     const tx = dir > 0 ? x0 + w + gap / 2 : x0 - gap / 2
@@ -839,21 +1167,19 @@ function yamen(c: Ctx) {
     }
     const n = 2 + Math.floor(r() * 3)
     for (let k = 0; k < n && !inZone(x + H * 0.2, zones); k++) {
-      const w = H * (0.14 + r() * 0.1)
-      kind = (kind + 1 + Math.floor(r() * 2)) % 4
+      kind = (kind + 1 + Math.floor(r() * 2)) % 6
+      const w = H * (kind === 1 ? 0.26 : kind === 3 ? 0.16 : 0.16 + r() * 0.08)
       if (kind === 0) {
         const h = hall(x, y0, w, H * 0.07, H, r)
         t.body += h.body
         t.win += h.win
         t.roof += h.roofs
-      } else if (kind === 1) house(t, x, y0, w, H * 0.1, H, r, 'paar', 'ziegel', true, 0.1)
-      else if (kind === 2) {
-        // zweistöckiges Ladenhaus mit Galerie
-        t.body += rect(x, y0 - H * 0.12, w, H * 0.12)
-        t.roof += roof(x + w / 2, y0 - H * 0.12 + H * 0.005, w * 1.16, H * 0.036) + rect(x - H * 0.006, y0 - H * 0.065, w + H * 0.012, H * 0.006)
-        for (let q = x + w * 0.1; q < x + w * 0.85; q += w * 0.14) t.win += rect(q, y0 - H * 0.105, w * 0.08, H * 0.028)
-        t.lit += rect(x + w * 0.1, y0 - H * 0.045, w * 0.8, H * 0.03)
-      } else house(t, x, y0, w, H * 0.16, H, r, 'balkon', 'flach', false, 0.06)
+        t.red += h.cols
+      } else if (kind === 1) altBau(t, 'hof', x, y0, w, H, r)
+      else if (kind === 2) bau(t, 'laden', x, y0, w, H, r)
+      else if (kind === 3) altBau(t, 'torhaus', x, y0, w, H, r)
+      else if (kind === 4) bau(t, 'altbau', x, y0, w, H, r)
+      else altBau(t, 'wohn', x, y0, w, H, r)
       x += w + H * 0.006
     }
     const tk = (['kiefer', 'jung', 'schnur', 'pappel'] as const)[ti++ % 4]
@@ -1050,11 +1376,13 @@ function olympiapark(c: Ctx) {
   }
   const t = newTown()
   const lx = nx - H * 0.45
-  const styles: FacadeStyle[] = ['band', 'hoch', 'raster']
-  let si = 0
+  // Hotels und Bürobauten am Parkrand, verschieden in Form und Fenstern
+  const sides: Bau[] = ['hoch', 'labor', 'wohnheim', 'laden']
+  let si = Math.floor(r() * sides.length)
   for (let x = lx; x > -H * 0.3; ) {
-    const w = H * (0.1 + r() * 0.08)
-    house(t, x - w, y0, w, H * (0.12 + r() * 0.1), H, r, styles[si++ % 3], si % 2 ? 'staffel' : 'flach', false, 0.06)
+    const k = sides[si++ % sides.length]
+    const w = H * (k === 'hoch' ? 0.14 + r() * 0.04 : k === 'laden' ? 0.26 : 0.22 + r() * 0.06)
+    bau(t, k, x - w, y0, w, H, r)
     plant(trees, si % 2 ? 'weide' : 'jung', x - w - H * 0.04, y0, H * 0.13, r)
     x -= w + H * 0.08
   }
@@ -1190,16 +1518,50 @@ function akademie(c: Ctx) {
   const tk: TreeKind[] = ['kampfer', 'bambus', 'kiefer', 'jung', 'kampfer', 'pappel']
   let k = Math.floor(r() * tk.length)
   // Nebengebäude im Wechsel: Höfe hinter Brandmauern, Wandelgang, zweistöckiger Pavillon, Lehrhaus mit Walmdach
-  let kind = Math.floor(r() * 4)
+  let kind = Math.floor(r() * 7)
   let last = -1
+  let pav = -W
   for (let x = -H * 0.05 + r() * 30; x < W + 20; ) {
     if (inZone(x, zones) || inZone(x + H * 0.12, zones)) {
       x += H * 0.04
       continue
     }
-    if (kind === last) kind = (kind + 1) % 4
+    if (kind === last) kind = (kind + 1) % 7
+    if (kind === 2 && x - pav < W * 0.4) kind = 4
+    if (kind === 2) pav = x
     last = kind
-    if (kind === 0) {
+    if (kind === 4 && !inZone(x + H * 0.22, zones)) {
+      // steinerner Ehrenbogen (牌坊): vier Pfeiler, drei Dächer, die Mitte höher, goldene Tafel
+      const w = H * 0.22
+      for (const q of [0, 0.3, 0.7, 1]) a.body += rect(x + q * w - H * 0.006, y0 - H * (q === 0 || q === 1 ? 0.09 : 0.12), H * 0.012, H * (q === 0 || q === 1 ? 0.09 : 0.12))
+      a.body += rect(x, y0 - H * 0.085, w, H * 0.012) + rect(x + w * 0.3, y0 - H * 0.115, w * 0.4, H * 0.014)
+      a.gold += rect(x + w * 0.36, y0 - H * 0.112, w * 0.28, H * 0.009)
+      a.roofs += roof(x + w / 2, y0 - H * 0.12, w * 0.5, H * 0.03) + roof(x + w * 0.15, y0 - H * 0.09, w * 0.4, H * 0.022) + roof(x + w * 0.85, y0 - H * 0.09, w * 0.4, H * 0.022)
+      a.caps += rect(x - H * 0.01, y0 - H * 0.008, H * 0.02, H * 0.008) + rect(x + w - H * 0.01, y0 - H * 0.008, H * 0.02, H * 0.008)
+      x += w
+    } else if (kind === 5) {
+      // Stelenpavillon: vier Säulen, Dach, darin eine Stele auf dem Schildkrötensockel
+      const w = H * 0.1
+      a.body += rect(x - H * 0.006, y0 - H * 0.01, w + H * 0.012, H * 0.01)
+      for (const q of [0.04, 0.86]) a.cols += rect(x + q * w, y0 - H * 0.08, H * 0.008, H * 0.07)
+      a.win += rect(x + w * 0.36, y0 - H * 0.062, w * 0.28, H * 0.046)
+      a.caps += `M${f(x + w * 0.28)} ${f(y0 - H * 0.01)} q${f(w * 0.22)} ${f(-H * 0.014)} ${f(w * 0.44)} 0 Z` + rect(x + w * 0.42, y0 - H * 0.055, w * 0.16, H * 0.002) + rect(x + w * 0.42, y0 - H * 0.048, w * 0.16, H * 0.002)
+      a.roofs += roof(x + w / 2, y0 - H * 0.078, w * 1.5, H * 0.04)
+      x += w
+    } else if (kind === 6 && !inZone(x + H * 0.3, zones)) {
+      // Teich mit Buckelbrücke aus Stein und Lotosblättern
+      const w = H * 0.3
+      add(out, 'water', `M${f(x)} ${f(y0)} Q${f(x + w / 2)} ${f(y0 - H * 0.03)} ${f(x + w)} ${f(y0)} Z`)
+      a.body += `M${f(x + w * 0.2)} ${f(y0)} Q${f(x + w / 2)} ${f(y0 - H * 0.07)} ${f(x + w * 0.8)} ${f(y0)} H${f(x + w * 0.64)} A${f(w * 0.14)} ${f(w * 0.12)} 0 0 0 ${f(x + w * 0.36)} ${f(y0)} Z`
+      for (let q = 0.24; q < 0.78; q += 0.04) {
+        const tt = (q - 0.2) / 0.6
+        a.caps += rect(x + w * q, y0 - H * 0.07 * 2 * tt * (1 - tt) * 2 - H * 0.008, 0.7, H * 0.008)
+      }
+      let lotus = ''
+      for (const q of [0.06, 0.12, 0.86, 0.92]) lotus += `M${f(x + w * q - H * 0.01)} ${f(y0 - H * 0.004)} a${f(H * 0.01)} ${f(H * 0.004)} 0 1 0 ${f(H * 0.02)} 0 Z`
+      add(out, 'leaf', lotus)
+      x += w
+    } else if (kind === 0) {
       // ein bis zwei Höfe hinter weißen Brandmauern, verschieden gestuft
       const n = 1 + Math.floor(r() * 2)
       for (let q = 0; q < n && !inZone(x + H * 0.22, zones); q++) {
@@ -1209,8 +1571,22 @@ function akademie(c: Ctx) {
         a.wall += fw.wall
         a.caps += fw.caps
         a.roofs += roof(x + w / 2, y0 - h - H * 0.03, w * 0.7, H * 0.04)
-        if (q % 2 === 0) a.win += circle(x + w / 2, y0 - h * 0.45, h * 0.2)
-        else a.win += rect(x + w * 0.3, y0 - h * 0.65, w * 0.4, h * 0.22)
+        // Mauerfuß aus Stein, Tor mit eigenem Dach und Tafel, daneben ein Mondtor oder ein Gitterfenster
+        a.caps += rect(x, y0 - H * 0.012, w, H * 0.003)
+        const gx = x + w * (q % 2 ? 0.62 : 0.2)
+        a.caps += rect(gx, y0 - h * 0.62, w * 0.18, h * 0.62)
+        a.roofs += roof(gx + w * 0.09, y0 - h * 0.62 + H * 0.003, w * 0.3, H * 0.016)
+        a.gold += rect(gx + w * 0.03, y0 - h * 0.58, w * 0.12, H * 0.008)
+        a.cols += rect(gx + w * 0.02, y0 - h * 0.48, w * 0.14, h * 0.48)
+        a.caps += rect(gx + w * 0.09 - 0.4, y0 - h * 0.48, 0.8, h * 0.48)
+        if (q % 2 === 0) {
+          a.win += circle(x + w * 0.68, y0 - h * 0.45, h * 0.2)
+          a.caps += `M${f(x + w * 0.68 - h * 0.2)} ${f(y0 - h * 0.45)} h${f(h * 0.4)} M${f(x + w * 0.68)} ${f(y0 - h * 0.65)} v${f(h * 0.4)}`
+        } else {
+          a.win += rect(x + w * 0.12, y0 - h * 0.7, w * 0.3, h * 0.24)
+          for (let k = 1; k < 4; k++) a.caps += rect(x + w * (0.12 + k * 0.075) - 0.4, y0 - h * 0.7, 0.8, h * 0.24)
+          a.caps += rect(x + w * 0.12, y0 - h * 0.58 - 0.4, w * 0.3, 0.8)
+        }
         x += w + H * 0.008
       }
     } else if (kind === 1) {
@@ -1223,6 +1599,14 @@ function akademie(c: Ctx) {
       const h = H * 0.065
       for (let q = 0; q <= 6; q++) a.cols += rect(x + (q * (w - H * 0.01)) / 6, y0 - h, H * 0.01, h)
       a.body += rect(x, y0 - H * 0.016, w, H * 0.016)
+      // Sitzbank mit geschwungener Lehne (美人靠), Gitterfries unter der Traufe, Laternen
+      for (let q = x + H * 0.004; q < x + w; q += H * 0.007) a.caps += rect(q, y0 - H * 0.03, 0.7, H * 0.014)
+      a.caps += `M${f(x)} ${f(y0 - H * 0.03)} Q${f(x + w / 2)} ${f(y0 - H * 0.036)} ${f(x + w)} ${f(y0 - H * 0.03)}`
+      for (let q = 0; q < 6; q++) {
+        const fx = x + (q * (w - H * 0.01)) / 6 + H * 0.01
+        a.caps += rect(fx, y0 - h + H * 0.002, (w - H * 0.01) / 6 - H * 0.01, H * 0.004)
+        if (q % 2) a.red += circle(fx + (w - H * 0.01) / 12 - H * 0.005, y0 - h + H * 0.016, H * 0.006)
+      }
       a.roofs += roof(x + w / 2, y0 - h + H * 0.004, w * 1.06, H * 0.035)
       x += w
     } else if (kind === 2) {
@@ -1230,19 +1614,35 @@ function akademie(c: Ctx) {
       const w = H * 0.14
       a.body += rect(x, y0 - H * 0.03, w * 1.2, H * 0.03) + rect(x + w * 0.1, y0 - H * 0.17, w, H * 0.14)
       a.cols += rect(x + w * 0.5, y0 - H * 0.08, w * 0.2, H * 0.05)
-      a.win += rect(x + w * 0.3, y0 - H * 0.15, w * 0.6, H * 0.03)
+      for (let q = 0; q < 3; q++) {
+        a.win += rect(x + w * (0.26 + q * 0.22), y0 - H * 0.155, w * 0.16, H * 0.04)
+        a.caps += rect(x + w * (0.34 + q * 0.22) - 0.4, y0 - H * 0.155, 0.8, H * 0.04) + rect(x + w * (0.26 + q * 0.22), y0 - H * 0.135 - 0.4, w * 0.16, 0.8)
+      }
+      for (let q = x + w * 0.1; q < x + w * 1.1; q += H * 0.007) a.caps += rect(q, y0 - H * 0.108, 0.7, H * 0.012)
+      a.caps += rect(x + w * 0.06, y0 - H * 0.108, w * 1.08, H * 0.003)
+      a.gold += rect(x + w * 0.45, y0 - H * 0.168, w * 0.3, H * 0.008)
       a.roofs += roof(x + w * 0.6, y0 - H * 0.17 + H * 0.004, w * 1.4, H * 0.06) + roof(x + w * 0.6, y0 - H * 0.095 + H * 0.004, w * 1.5, H * 0.035)
       x += w * 1.2
-    } else {
+    } else if (kind === 3) {
       // Lehrhaus: graue Wand, Walmdach, Gitterfenster
       const w = H * (0.22 + r() * 0.06)
       const h = H * 0.09
       a.body += rect(x, y0 - h, w, h)
       a.roofs += roof(x + w / 2, y0 - h + H * 0.006, w * 1.15, H * 0.05)
-      for (let q = 0; q < 3; q++) a.win += rect(x + w * (0.12 + q * 0.3), y0 - h * 0.72, w * 0.16, h * 0.34)
+      // Säulengang vorn, Gitterfenster, Tür mit Tafel darüber, Steinsockel
+      a.caps += rect(x, y0 - H * 0.01, w, H * 0.003)
+      for (let q = 0; q <= 5; q++) a.cols += rect(x + w * 0.02 + (q * w * 0.94) / 5, y0 - h, H * 0.006, h)
+      for (const q of [0, 1, 3, 4]) {
+        const lx = x + w * (0.06 + q * 0.188)
+        a.win += rect(lx, y0 - h * 0.74, w * 0.13, h * 0.4)
+        for (let k = 1; k < 3; k++) a.caps += rect(lx + (k * w * 0.13) / 3 - 0.4, y0 - h * 0.74, 0.8, h * 0.4)
+        a.caps += rect(lx, y0 - h * 0.54 - 0.4, w * 0.13, 0.8)
+      }
+      a.caps += rect(x + w * 0.44, y0 - h * 0.7, w * 0.12, h * 0.7)
+      a.gold += rect(x + w * 0.42, y0 - h * 0.88, w * 0.16, H * 0.01)
       x += w
     }
-    kind = (kind + 1 + Math.floor(r() * 2)) % 4
+    kind = (kind + 1 + Math.floor(r() * 3)) % 7
     const tkind = tk[k++ % tk.length]
     plant(trees, tkind, x + H * 0.07, y0 + H * 0.004, H * (tkind === 'kampfer' ? 0.14 : tkind === 'bambus' ? 0.17 : 0.15) * (0.85 + r() * 0.3), r)
     x += H * 0.14
@@ -1357,38 +1757,38 @@ function drachenboot(c: Ctx) {
   const sx = between(c, W * 0.5)
   const zones: [number, number][] = [[sx, H * 0.36]]
   let ai = ''
-  let kind = Math.floor(r() * 4)
+  // Ufergasse: Holzläden, Wohnhäuser, Teehaus, kleiner Tempel des Drachenkönigs, Speicher, Torhaus, nie zweimal dasselbe nebeneinander
+  const kinds: Alt[] = ['holzladen', 'wohn', 'teehaus', 'speicher', 'torhaus', 'hof']
+  let temple = W * (0.1 + r() * 0.3)
+  const door: Partial<Record<Alt, [number, number]>> = { holzladen: [0.35, 0.65], wohn: [0.44, 0.58], tempel: [0.4, 0.6], speicher: [0.42, 0.58] }
+  let ki = Math.floor(r() * kinds.length)
+  let last: Alt | '' = ''
+  const tks: TreeKind[] = ['weide', 'kampfer', 'bambus', 'weide', 'jung']
+  let ti = Math.floor(r() * tks.length)
   for (let x = -H * 0.04 + r() * 30; x < W + 20; ) {
     if (inZone(x, zones) || inZone(x + H * 0.1, zones)) {
       x += H * 0.04
       continue
     }
     const n = 2 + Math.floor(r() * 3)
-    for (let k = 0; k < n && !inZone(x + H * 0.2, zones); k++) {
-      kind = (kind + 1 + Math.floor(r() * 2)) % 4
-      const w = H * (0.12 + r() * 0.08)
-      const h = H * (0.065 + r() * 0.03)
-      if (kind === 0) {
-        t.body += rect(x, yb - h, w, h)
-        t.roof += `M${f(x - H * 0.006)} ${f(yb - h)} L${f(x + w * 0.1)} ${f(yb - h - H * 0.022)} H${f(x + w * 0.9)} L${f(x + w + H * 0.006)} ${f(yb - h)} Z`
-        t.win += rect(x + w * 0.15, yb - h * 0.75, w * 0.2, h * 0.3)
-      } else if (kind === 1) {
-        const fw = fireWall(x, yb, w, h, H)
-        t.body += fw.wall
-        t.roof += fw.caps
-        t.win += rect(x + w * 0.6, yb - h * 0.7, w * 0.18, h * 0.25)
-      } else if (kind === 2) {
-        t.body += rect(x, yb - h * 1.4, w, h * 1.4)
-        t.roof += roof(x + w / 2, yb - h * 1.4 + H * 0.004, w * 1.15, H * 0.026) + rect(x - H * 0.004, yb - h * 0.75, w + H * 0.008, H * 0.005)
-        for (let q = x + w * 0.1; q < x + w * 0.85; q += w * 0.2) t.win += rect(q, yb - h * 1.3, w * 0.1, h * 0.3)
-      } else house(t, x, yb, w, h * 1.9, H, r, 'balkon', 'flach', false, 0.04)
-      // Tür mit zwei Bündeln Beifuß
-      const dx = x + w * 0.42
-      t.trim += rect(dx, yb - h * 0.45, w * 0.14, h * 0.45)
-      ai += `M${f(dx - H * 0.004)} ${f(yb - h * 0.45)} l${f(-H * 0.003)} ${f(H * 0.02)} l${f(H * 0.006)} 0 Z M${f(dx + w * 0.14 + H * 0.004)} ${f(yb - h * 0.45)} l${f(-H * 0.003)} ${f(H * 0.02)} l${f(H * 0.006)} 0 Z`
-      x += w + H * 0.004
+    for (let k = 0; k < n && !inZone(x + H * 0.22, zones); k++) {
+      let kind = kinds[ki % kinds.length]
+      ki += 1 + Math.floor(r() * 2)
+      if (kind === last) kind = kinds[ki++ % kinds.length]
+      if (x > temple) {
+        kind = 'tempel'
+        temple += W * 0.6
+      }
+      last = kind
+      const w = H * (kind === 'hof' ? 0.26 : kind === 'tempel' ? 0.15 : kind === 'teehaus' ? 0.2 : kind === 'speicher' ? 0.13 : 0.15 + r() * 0.07)
+      altBau(t, kind, x, yb, w, H, r)
+      // Beifuß in Bündeln neben der Tür
+      const d = door[kind]
+      if (d) for (const dx of [x + w * d[0] - H * 0.004, x + w * d[1] + H * 0.004]) ai += `M${f(dx)} ${f(yb - H * 0.034)} l${f(-H * 0.004)} ${f(H * 0.022)} l${f(H * 0.008)} 0 Z`
+      x += w + H * (0.004 + r() * 0.01)
     }
-    plant(trees, 'weide', x + H * 0.05, yb + H * 0.002, H * (0.15 + r() * 0.04), r)
+    const tk = tks[ti++ % tks.length]
+    plant(trees, tk, x + H * 0.05, yb + H * 0.002, H * (tk === 'weide' ? 0.16 : tk === 'bambus' ? 0.15 : 0.13) * (0.85 + r() * 0.3), r)
     x += H * 0.11
   }
   // Tribüne: lange offene Halle mit roten Bändern, Wimpel
@@ -1508,31 +1908,41 @@ function flohmarkt(c: Ctx) {
   house(t, cx - dw / 2, yb, dw, dh, H, r, 'balkon', 'haus', false, 0.08)
   for (const [fx, fy, fwid] of [[0.06, 0.84, 0.3], [0.58, 0.68, 0.34]] as const) t.red += rect(cx - dw / 2 + dw * fx, yb - dh * fy, dw * fwid, H * 0.018)
   // links und rechts: Kantine, Bibliothek, Lehrhaus, Bäume und Gardenienhecken im Wechsel
-  const kinds = ['kantine', 'bibliothek', 'lehrhaus'] as const
-  let ki = Math.floor(r() * 3)
-  let tk = Math.floor(r() * 2)
+  const kinds = ['bibliothek', 'labor', 'laden', 'wohnheim', 'altbau', 'hoch', 'kantine'] as const
+  let ki = Math.floor(r() * kinds.length)
+  let tk = Math.floor(r() * 4)
+  const lib = new Set<number>()
   const place = (x: number, dir: 1 | -1): number => {
-    const k = kinds[ki++ % 3]
-    const w = H * (k === 'bibliothek' ? 0.42 : 0.24 + r() * 0.08)
+    let k = kinds[ki % kinds.length]
+    ki += 1 + (r() < 0.3 ? 1 : 0)
+    // die Bibliothek nur einmal je Seite
+    if (k === 'bibliothek' && lib.has(dir)) k = kinds[ki++ % kinds.length]
+    if (k === 'bibliothek') lib.add(dir)
+    const w = H * (k === 'bibliothek' ? 0.42 : k === 'hoch' ? 0.16 : k === 'laden' ? 0.3 : k === 'wohnheim' ? 0.24 : 0.26 + r() * 0.08)
     const x0 = dir > 0 ? x : x - w
-    if (k === 'kantine') {
-      t.body += rect(x0, yb - H * 0.09, w, H * 0.09)
-      t.roof += `M${f(x0 - H * 0.01)} ${f(yb - H * 0.09)} L${f(x0 + w * 0.1)} ${f(yb - H * 0.13)} H${f(x0 + w * 0.9)} L${f(x0 + w + H * 0.01)} ${f(yb - H * 0.09)} Z`
-      for (let q = x0 + w * 0.06; q < x0 + w * 0.9; q += w * 0.11) t.win += rect(q, yb - H * 0.07, w * 0.07, H * 0.04)
-      t.red += rect(x0 + w * 0.3, yb - H * 0.088, w * 0.4, H * 0.014)
-    } else if (k === 'bibliothek') {
-      // breite Treppe, Säulenreihe, Attika, flache Kuppel auf dem Mittelteil
+    if (k === 'bibliothek') {
+      // breite Treppe, Säulenreihe, Attika mit Inschrift, flache Kuppel auf dem Mittelteil, Fahrräder davor
       t.body += rect(x0 + w * 0.06, yb - H * 0.15, w * 0.88, H * 0.13) + rect(x0, yb - H * 0.02, w, H * 0.02)
+      for (let q = 0; q < 3; q++) t.trim += rect(x0 + w * 0.02 * q, yb - H * 0.02 + q * H * 0.007, w - w * 0.04 * q, H * 0.002)
       t.trim += rect(x0 + w * 0.04, yb - H * 0.16, w * 0.92, H * 0.012)
-      for (let q = 1; q < 10; q++) t.trim += rect(x0 + w * 0.06 + (q * w * 0.88) / 10 - 1, yb - H * 0.14, 2, H * 0.12)
+      t.lit += rect(x0 + w * 0.36, yb - H * 0.157, w * 0.28, H * 0.006)
+      for (let q = 1; q < 10; q++) {
+        t.win += rect(x0 + w * 0.06 + ((q - 0.5) * w * 0.88) / 10 - w * 0.02, yb - H * 0.13, w * 0.04, H * 0.05)
+        t.trim += rect(x0 + w * 0.06 + (q * w * 0.88) / 10 - 1, yb - H * 0.14, 2, H * 0.12)
+      }
       t.body += `M${f(x0 + w * 0.36)} ${f(yb - H * 0.16)} Q${f(x0 + w / 2)} ${f(yb - H * 0.22)} ${f(x0 + w * 0.64)} ${f(yb - H * 0.16)} Z`
+      t.trim += rect(x0 + w / 2 - 0.6, yb - H * 0.23, 1.2, H * 0.02)
       t.lit += rect(x0 + w * 0.44, yb - H * 0.08, w * 0.12, H * 0.06)
-    } else house(t, x0, yb, w, H * 0.16, H, r, pick(r, ['paar', 'hoch'] as const), 'ziegel', false, 0.06)
+      t.trim += rect(x0 + w / 2 - 0.5, yb - H * 0.08, 1, H * 0.06)
+    } else bau(t, k, x0, yb, w, H, r)
     const gap = H * (0.12 + r() * 0.06)
     const tx = dir > 0 ? x0 + w + gap / 2 : x0 - gap / 2
-    plant(trees, tk++ % 2 ? 'schnur' : 'weide', tx, yb + H * 0.002, H * (0.15 + r() * 0.05), r)
-    gardenia(hedge, tx - H * 0.05, yb + H * 0.004, H * 0.08, r)
-    gardenia(hedge, tx + H * 0.05, yb + H * 0.004, H * 0.07, r)
+    const tkind = (['schnur', 'weide', 'ginkgo', 'jung'] as const)[tk++ % 4]
+    plant(trees, tkind, tx, yb + H * 0.002, H * (tkind === 'ginkgo' ? 0.18 : 0.15 + r() * 0.05), r)
+    if (tk % 2) {
+      gardenia(hedge, tx - H * 0.05, yb + H * 0.004, H * 0.08, r)
+      gardenia(hedge, tx + H * 0.05, yb + H * 0.004, H * 0.07, r)
+    }
     return dir > 0 ? x0 + w + gap : x0 - gap
   }
   for (let x = cx + dw / 2 + H * 0.1; x < W + 20; ) x = place(x, 1)
@@ -1642,6 +2052,10 @@ export function miniHsk5_2(kind: string, k: MiniKit): boolean {
     case 'morgengymnastik': {
       hills2(0.66, 'sanft', 0.4, [50, 70], [-8, 6])
       add(out, 'arch', rect(4, H * 0.7 - 14, 30, 14) + rect(36, H * 0.7 - 10, 26, 10))
+      let wins = ''
+      for (let x = 7; x < 31; x += 4) wins += rect(x, H * 0.7 - 11, 2, 2) + rect(x, H * 0.7 - 6, 2, 2)
+      for (let x = 39; x < 59; x += 4) wins += rect(x, H * 0.7 - 7, 2, 2)
+      add(out, 'snow', wins)
       add(out, 'ground', `M-2 ${f(H * 0.7)} H${f(k.W + 2)} V${f(H + 2)} H-2 Z`)
       add(out, 'accent', rect(-2, H * 0.84, k.W + 4, 2.5) + `M66 ${f(H * 0.4)} q4 -1 8 0 v4 q-4 -1 -8 0 Z`)
       add(out, 'ink', `M66 ${f(H * 0.86)} V${f(H * 0.38)}`)
@@ -1660,6 +2074,10 @@ export function miniHsk5_2(kind: string, k: MiniKit): boolean {
       add(out, 'snow', t.white)
       const tn = tunnel(50, H * 0.84, 24, 6)
       add(out, 'wall', tn.skin)
+      add(out, 'arch', rect(82, H * 0.84 - 7, 18, 7))
+      add(out, 'roof', `M80 ${f(H * 0.84 - 7)} L83 ${f(H * 0.84 - 11)} H99 L102 ${f(H * 0.84 - 7)} Z`)
+      add(out, 'accent', rect(89.5, H * 0.84 - 5, 3, 5))
+      add(out, 'snow', rect(84, H * 0.84 - 5, 3, 2.5) + rect(95, H * 0.84 - 5, 3, 2.5))
       return true
     }
     case 'heilkunde': {
@@ -1691,6 +2109,8 @@ export function miniHsk5_2(kind: string, k: MiniKit): boolean {
       const cg = congress(30, H * 0.84, 40, 8)
       add(out, 'arch', cg.body)
       add(out, 'roof', cg.wave)
+      add(out, 'arch', `M76 ${f(H * 0.84)} Q76 ${f(H * 0.84 - 12)} 91 ${f(H * 0.84 - 12)} Q106 ${f(H * 0.84 - 12)} 106 ${f(H * 0.84)} Z`)
+      add(out, 'ink', `M80 ${f(H * 0.84 - 2)} L88 ${f(H * 0.84 - 11)} M86 ${f(H * 0.84)} L96 ${f(H * 0.84 - 11)} M94 ${f(H * 0.84)} L103 ${f(H * 0.84 - 8)} M80 ${f(H * 0.84 - 8)} L88 ${f(H * 0.84)} M88 ${f(H * 0.84 - 11)} L98 ${f(H * 0.84)}`)
       ground(0.84)
       return true
     }
@@ -1719,6 +2139,10 @@ export function miniHsk5_2(kind: string, k: MiniKit): boolean {
       hills2(0.66, 'sanft', 0.4, [50, 70], [-8, 6])
       add(out, 'arch', rect(4, H * 0.7 - 16, 26, 16) + rect(32, H * 0.7 - 12, 24, 12))
       add(out, 'accent', rect(7, H * 0.7 - 10, 20, 2.4) + rect(35, H * 0.7 - 8, 18, 2.4))
+      let wins = ''
+      for (let x = 7; x < 27; x += 4) wins += rect(x, H * 0.7 - 14, 2, 2) + rect(x, H * 0.7 - 6, 2, 2)
+      for (let x = 35; x < 53; x += 4) wins += rect(x, H * 0.7 - 4.5, 2, 2)
+      add(out, 'snow', wins)
       ground(0.7)
       add(out, 'glow', `M8 ${f(H * 0.9)} l3 -3 h16 l-3 3 Z`)
       add(out, 'roof', `M34 ${f(H * 0.9)} l3 -3 h16 l-3 3 Z`)
