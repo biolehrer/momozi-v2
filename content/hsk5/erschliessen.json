@@ -410,6 +410,41 @@
         "点心|dian3 xin5",
         "优点|you1 dian3"
       ]
+    },
+    "总数|zong3 shu4": {
+      "wrong": [
+        "总是|zong3 shi4",
+        "数学|shu4 xue2",
+        "岁数|sui4 shu5"
+      ]
+    },
+    "重量|zhong4 liang4": {
+      "wrong": [
+        "重要|zhong4 yao4",
+        "数量|shu4 liang4",
+        "力量|li4 liang4"
+      ]
+    },
+    "商人|shang1 ren2": {
+      "wrong": [
+        "商店|shang1 dian4",
+        "客人|ke4 ren2",
+        "商量|shang1 liang5"
+      ]
+    },
+    "高效|gao1 xiao4": {
+      "wrong": [
+        "效果|xiao4 guo3",
+        "高兴|gao1 xing4",
+        "提高|ti2 gao1"
+      ]
+    },
+    "加工|jia1 gong1": {
+      "wrong": [
+        "加班|jia1 ban1",
+        "工厂|gong1 chang3",
+        "参加|can1 jia1"
+      ]
     }
   }
 }

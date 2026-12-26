@@ -6878,6 +6878,976 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc08",
+      "title": "Die Aushilfe",
+      "scene": "Xinyi und Haoran erzählen im Podcast von Xiao Zhou, der neuen Studentin im Laden.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc08-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, ich bin Xinyi.",
+          "lit": "Hallo alle, ich bin Xinyi."
+        },
+        {
+          "id": "h5-pc08-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们来聊聊店里新来的人。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "来|lai2",
+            "聊|liao2",
+            "聊|liao2",
+            "店|dian4",
+            "里|li3",
+            "新|xin1",
+            "来|lai2",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/lai2/liao2/liao2/dian4/li5/xin1/lai2/de5/ren2 .",
+          "de": "Ich bin Haoran. Heute erzählen wir von der Neuen im Laden.",
+          "lit": "Ich bin Haoran. Heute plaudern wir über die Person, die neu in den Laden gekommen ist."
+        },
+        {
+          "id": "h5-pc08-03",
+          "who": "xinyi",
+          "zh": "浩然聘请了一个大学生，叫小周，每天早上来四个小时。",
+          "words": [
+            "浩然|hao4 ran2",
+            "聘请|pin4 qing3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "大学生|da4 xue2 sheng1",
+            "叫|jiao4",
+            "小|xiao3",
+            "周|zhou1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "来|lai2",
+            "四|si4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "hao4 ran2/pin4 qing3/le5/yi2/ge5/da4 xue2 sheng1 , jiao4/xiao3/zhou1 , mei3/tian1/zao3 shang5/lai2/si4/ge5/xiao3 shi2 .",
+          "de": "Haoran hat eine Studentin eingestellt, Xiao Zhou, sie kommt jeden Morgen für vier Stunden.",
+          "lit": "Haoran hat eine Studentin angestellt, sie heißt Xiao Zhou, jeden Morgen kommt sie vier Stunden."
+        },
+        {
+          "id": "h5-pc08-04",
+          "who": "haoran",
+          "zh": "对。现在每天要卖几百个包子，我一个人真的太忙了。",
+          "words": [
+            "对|dui4",
+            "现在|xian4 zai4",
+            "每|mei3",
+            "天|tian1",
+            "要|yao4",
+            "卖|mai4",
+            "几|ji3",
+            "百|bai3",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "真|zhen1",
+            "的|de5",
+            "太|tai4",
+            "忙|mang2",
+            "了|le5"
+          ],
+          "spoken": "dui4 . xian4 zai4/mei3/tian1/yao4/mai4/ji2/bai3/ge5/bao1 zi5 , wo3/yi2/ge5/ren2/zhen1/de5/tai4/mang2/le5 .",
+          "de": "Genau. Inzwischen verkaufen wir jeden Tag ein paar Hundert Baozi, allein schaffe ich das wirklich nicht.",
+          "lit": "Richtig. Jetzt muss man jeden Tag einige hundert Baozi verkaufen, ich allein bin wirklich zu beschäftigt."
+        },
+        {
+          "id": "h5-pc08-05",
+          "who": "xinyi",
+          "zh": "来面试的有好几个人，你为什么选了小周？",
+          "words": [
+            "来|lai2",
+            "面试|mian4 shi4",
+            "的|de5",
+            "有|you3",
+            "好|hao3",
+            "几|ji3",
+            "个|ge4",
+            "人|ren2",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "选|xuan3",
+            "了|le5",
+            "小|xiao3",
+            "周|zhou1"
+          ],
+          "spoken": "lai2/mian4 shi4/de5/you2/hao2/ji3/ge5/ren2 , ni3/wei4 shen2 me5/xuan3/le5/xiao3/zhou1 ?",
+          "de": "Zum Vorstellungsgespräch kamen einige, warum hast du Xiao Zhou genommen?",
+          "lit": "Zum Vorstellungsgespräch sind ziemlich viele Menschen gekommen, warum hast du Xiao Zhou gewählt?"
+        },
+        {
+          "id": "h5-pc08-06",
+          "who": "haoran",
+          "zh": "因为她说，她最喜欢吃包子。",
+          "words": [
+            "因为|yin1 wei4",
+            "她|ta1",
+            "说|shuo1",
+            "她|ta1",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "yin1 wei4/ta1/shuo1 , ta1/zui4/xi3 huan5/chi1/bao1 zi5 .",
+          "de": "Weil sie gesagt hat, dass sie Baozi am liebsten isst.",
+          "lit": "Weil sie gesagt hat, sie isst am liebsten Baozi."
+        },
+        {
+          "id": "h5-pc08-07",
+          "who": "xinyi",
+          "zh": "这个原因……真的可以吗？",
+          "words": [
+            "这个|zhe4 ge5",
+            "原因|yuan2 yin1",
+            "真|zhen1",
+            "的|de5",
+            "可以|ke3 yi3",
+            "吗|ma5"
+          ],
+          "spoken": "zhe4 ge5/yuan2 yin1/zhen1/de5/ke2 yi3/ma5 ?",
+          "de": "Und das ist ein Grund …?",
+          "lit": "Dieser Grund … geht der wirklich?"
+        },
+        {
+          "id": "h5-pc08-08",
+          "who": "haoran",
+          "zh": "我以前也是这样啊。喜欢吃，才会做得好。",
+          "words": [
+            "我|wo3",
+            "以前|yi3 qian2",
+            "也|ye3",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "啊|a5",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "才|cai2",
+            "会|hui4",
+            "做|zuo4",
+            "得|de5",
+            "好|hao3"
+          ],
+          "spoken": "wo2/yi3 qian2/ye3/shi4/zhe4 yang4/a5 . xi3 huan5/chi1 , cai2/hui4/zuo4/de5/hao3 .",
+          "de": "Ich war früher genauso. Wer gern isst, macht es auch gut.",
+          "lit": "Ich war früher auch so. Erst wer gern isst, kann es gut machen."
+        },
+        {
+          "id": "h5-pc08-09",
+          "who": "xinyi",
+          "zh": "第一天，马师傅给她培训。她把书包一放，就开始包包子了。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "给|gei3",
+            "她|ta1",
+            "培训|pei2 xun4",
+            "她|ta1",
+            "把|ba3",
+            "书包|shu1 bao1",
+            "一|yi1",
+            "放|fang4",
+            "就|jiu4",
+            "开始|kai1 shi3",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "了|le5"
+          ],
+          "spoken": "di4/yi1/tian1 , ma3/shi1 fu5/gei3/ta1/pei2 xun4 . ta1/ba3/shu1 bao1/yi2/fang4 , jiu4/kai1 shi3/bao1/bao1 zi5/le5 .",
+          "de": "Am ersten Tag hat Meister Ma sie angelernt. Sie hat die Tasche abgestellt und sofort angefangen, Baozi zu falten.",
+          "lit": "Am ersten Tag hat Meister Ma ihr eine Schulung gegeben. Sie hat die Schultasche hingestellt und gleich angefangen, Baozi zu wickeln."
+        },
+        {
+          "id": "h5-pc08-10",
+          "who": "haoran",
+          "zh": "她包的包子不太好看，有的大，有的小。",
+          "words": [
+            "她|ta1",
+            "包|bao1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "不|bu4",
+            "太|tai4",
+            "好看|hao3 kan4",
+            "有的|you3 de5",
+            "大|da4",
+            "有的|you3 de5",
+            "小|xiao3"
+          ],
+          "spoken": "ta1/bao1/de5/bao1 zi5/bu2/tai4/hao3 kan4 , you3 de5/da4 , you3 de5/xiao3 .",
+          "de": "Ihre Baozi sahen nicht besonders schön aus, manche groß, manche klein.",
+          "lit": "Die Baozi, die sie gewickelt hat, waren nicht sehr schön, manche groß, manche klein."
+        },
+        {
+          "id": "h5-pc08-11",
+          "who": "xinyi",
+          "zh": "马师傅说，不好看的不能卖。",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "说|shuo1",
+            "不|bu4",
+            "好看|hao3 kan4",
+            "的|de5",
+            "不|bu4",
+            "能|neng2",
+            "卖|mai4"
+          ],
+          "spoken": "ma3/shi1 fu5/shuo1 , bu4/hao3 kan4/de5/bu4/neng2/mai4 .",
+          "de": "Meister Ma hat gesagt, die krummen darf man nicht verkaufen.",
+          "lit": "Meister Ma hat gesagt, nicht schöne kann man nicht verkaufen."
+        },
+        {
+          "id": "h5-pc08-12",
+          "who": "haoran",
+          "zh": "所以不好看的，她就自己吃掉了。",
+          "words": [
+            "所以|suo3 yi3",
+            "不|bu4",
+            "好看|hao3 kan4",
+            "的|de5",
+            "她|ta1",
+            "就|jiu4",
+            "自己|zi4 ji3",
+            "吃|chi1",
+            "掉|diao4",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi3/bu4/hao3 kan4/de5 , ta1/jiu4/zi4 ji3/chi1/diao4/le5 .",
+          "de": "Also hat sie die krummen selbst aufgegessen.",
+          "lit": "Deshalb hat sie die nicht schönen selbst aufgegessen."
+        },
+        {
+          "id": "h5-pc08-13",
+          "who": "xinyi",
+          "zh": "第一天她吃了几个？",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "她|ta1",
+            "吃|chi1",
+            "了|le5",
+            "几|ji3",
+            "个|ge4"
+          ],
+          "spoken": "di4/yi1/tian1/ta1/chi1/le5/ji3/ge5 ?",
+          "de": "Wie viele hat sie am ersten Tag gegessen?",
+          "lit": "Am ersten Tag hat sie wie viele gegessen?"
+        },
+        {
+          "id": "h5-pc08-14",
+          "who": "haoran",
+          "zh": "我在本子上记录了：早上八个，中午六个。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "记录|ji4 lu4",
+            "了|le5",
+            "早上|zao3 shang5",
+            "八|ba1",
+            "个|ge4",
+            "中午|zhong1 wu3",
+            "六|liu4",
+            "个|ge4"
+          ],
+          "spoken": "wo3/zai4/ben3 zi5/shang5/ji4 lu4/le5 : zao3 shang5/ba1/ge5 , zhong1 wu3/liu4/ge5 .",
+          "de": "Ich habe es im Heft notiert: morgens acht, mittags sechs.",
+          "lit": "Ich habe im Heft aufgezeichnet: morgens acht, mittags sechs."
+        },
+        {
+          "id": "h5-pc08-15",
+          "who": "xinyi",
+          "zh": "十四个！她一个人吃了十四个包子？",
+          "words": [
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "她|ta1",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "吃|chi1",
+            "了|le5",
+            "十|shi2",
+            "四|si4",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "shi2/si4/ge5 ! ta1/yi2/ge5/ren2/chi1/le5/shi2/si4/ge5/bao1 zi5 ?",
+          "de": "Vierzehn! Sie allein hat vierzehn Baozi gegessen?",
+          "lit": "Vierzehn! Sie allein hat vierzehn Baozi gegessen?"
+        },
+        {
+          "id": "h5-pc08-16",
+          "who": "haoran",
+          "zh": "她说，不吃白不吃，反正是她自己包的。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "不|bu4",
+            "吃|chi1",
+            "白|bai2",
+            "不|bu4",
+            "吃|chi1",
+            "反正|fan3 zheng4",
+            "是|shi4",
+            "她|ta1",
+            "自己|zi4 ji3",
+            "包|bao1",
+            "的|de5"
+          ],
+          "spoken": "ta1/shuo1 , bu4/chi1/bai2/bu4/chi1 , fan3 zheng4/shi4/ta1/zi4 ji3/bao1/de5 .",
+          "de": "Sie meint, da muss man zugreifen, schließlich hat sie sie selbst gefaltet.",
+          "lit": "Sie sagt, wer nicht isst, isst nicht umsonst, sowieso hat sie sie selbst gewickelt."
+        },
+        {
+          "id": "h5-pc08-17",
+          "who": "xinyi",
+          "zh": "那第二天呢？",
+          "words": [
+            "那|na4",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "呢|ne5"
+          ],
+          "spoken": "na4/di4/er4/tian1/ne5 ?",
+          "de": "Und am zweiten Tag?",
+          "lit": "Und der zweite Tag?"
+        },
+        {
+          "id": "h5-pc08-18",
+          "who": "haoran",
+          "zh": "第二天她包得好看多了，可是她还是吃了十个。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "她|ta1",
+            "包|bao1",
+            "得|de5",
+            "好看|hao3 kan4",
+            "多|duo1",
+            "了|le5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "还是|hai2 shi5",
+            "吃|chi1",
+            "了|le5",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "di4/er4/tian1/ta1/bao1/de5/hao3 kan4/duo1/le5 , ke3 shi4/ta1/hai2 shi5/chi1/le5/shi2/ge5 .",
+          "de": "Am zweiten Tag waren ihre Baozi viel schöner, aber sie hat trotzdem zehn gegessen.",
+          "lit": "Am zweiten Tag hat sie viel schöner gewickelt, aber sie hat trotzdem zehn gegessen."
+        },
+        {
+          "id": "h5-pc08-19",
+          "who": "xinyi",
+          "zh": "我听说，你开店以前，一天也要吃二十个。",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "开|kai1",
+            "店|dian4",
+            "以前|yi3 qian2",
+            "一|yi1",
+            "天|tian1",
+            "也|ye3",
+            "要|yao4",
+            "吃|chi1",
+            "二|er4",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "wo3/ting1 shuo1 , ni3/kai1/dian4/yi3 qian2 , yi4/tian1/ye3/yao4/chi1/er4/shi2/ge5 .",
+          "de": "Ich habe gehört, dass du vor der Eröffnung auch zwanzig am Tag gegessen hast.",
+          "lit": "Ich habe gehört, bevor du den Laden eröffnet hast, musstest du an einem Tag auch zwanzig essen."
+        },
+        {
+          "id": "h5-pc08-20",
+          "who": "haoran",
+          "zh": "那是以前！现在我一天只吃十个。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "以前|yi3 qian2",
+            "现在|xian4 zai4",
+            "我|wo3",
+            "一|yi1",
+            "天|tian1",
+            "只|zhi3",
+            "吃|chi1",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "na4/shi4/yi3 qian2 ! xian4 zai4/wo3/yi4/tian1/zhi3/chi1/shi2/ge5 .",
+          "de": "Das war früher! Jetzt esse ich nur zehn am Tag.",
+          "lit": "Das ist früher! Jetzt esse ich an einem Tag nur zehn."
+        },
+        {
+          "id": "h5-pc08-21",
+          "who": "xinyi",
+          "zh": "十个也不少啊。你跟小周两个人，一天就是二十个。",
+          "words": [
+            "十|shi2",
+            "个|ge4",
+            "也|ye3",
+            "不|bu4",
+            "少|shao3",
+            "啊|a5",
+            "你|ni3",
+            "跟|gen1",
+            "小|xiao3",
+            "周|zhou1",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "一|yi1",
+            "天|tian1",
+            "就是|jiu4 shi4",
+            "二|er4",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "shi2/ge5/ye3/bu4/shao3/a5 . ni3/gen1/xiao3/zhou1/liang3/ge5/ren2 , yi4/tian1/jiu4 shi4/er4/shi2/ge5 .",
+          "de": "Zehn sind auch nicht wenig. Du und Xiao Zhou zusammen, das sind zwanzig am Tag.",
+          "lit": "Zehn sind auch nicht wenig. Du und Xiao Zhou, zwei Menschen, an einem Tag sind es dann zwanzig."
+        },
+        {
+          "id": "h5-pc08-22",
+          "who": "haoran",
+          "zh": "好吧好吧。不过小周工作很认真，效率也很高。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "好|hao3",
+            "吧|ba5",
+            "不过|bu2 guo4",
+            "小|xiao3",
+            "周|zhou1",
+            "工作|gong1 zuo4",
+            "很|hen3",
+            "认真|ren4 zhen1",
+            "效率|xiao4 lv4",
+            "也|ye3",
+            "很|hen3",
+            "高|gao1"
+          ],
+          "spoken": "hao3/ba5/hao3/ba5 . bu2 guo4/xiao3/zhou1/gong1 zuo4/hen3/ren4 zhen1 , xiao4 lv4/ye2/hen3/gao1 .",
+          "de": "Schon gut, schon gut. Aber Xiao Zhou arbeitet sehr gewissenhaft und schnell.",
+          "lit": "Gut, gut. Aber Xiao Zhou arbeitet sehr ernsthaft, die Effizienz ist auch sehr hoch."
+        },
+        {
+          "id": "h5-pc08-23",
+          "who": "xinyi",
+          "zh": "怎么说？",
+          "words": [
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "zen3 me5/shuo1 ?",
+          "de": "Wie meinst du das?",
+          "lit": "Wie sagt man?"
+        },
+        {
+          "id": "h5-pc08-24",
+          "who": "haoran",
+          "zh": "她把每个客户点的包子都记录在本子上。看了她的记录，我才知道菜包子比肉包子卖得快。",
+          "words": [
+            "她|ta1",
+            "把|ba3",
+            "每|mei3",
+            "个|ge4",
+            "客户|ke4 hu4",
+            "点|dian3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "都|dou1",
+            "记录|ji4 lu4",
+            "在|zai4",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "看|kan4",
+            "了|le5",
+            "她|ta1",
+            "的|de5",
+            "记录|ji4 lu4",
+            "我|wo3",
+            "才|cai2",
+            "知道|zhi1 dao4",
+            "菜|cai4",
+            "包子|bao1 zi5",
+            "比|bi3",
+            "肉|rou4",
+            "包子|bao1 zi5",
+            "卖|mai4",
+            "得|de5",
+            "快|kuai4"
+          ],
+          "spoken": "ta1/ba2/mei3/ge5/ke4 hu4/dian3/de5/bao1 zi5/dou1/ji4 lu4/zai4/ben3 zi5/shang5 . kan4/le5/ta1/de5/ji4 lu4 , wo3/cai2/zhi1 dao4/cai4/bao1 zi5/bi3/rou4/bao1 zi5/mai4/de5/kuai4 .",
+          "de": "Sie schreibt für jeden Kunden auf, was er bestellt. Erst durch ihre Notizen habe ich gesehen, dass die Gemüse-Baozi schneller weggehen als die mit Fleisch.",
+          "lit": "Sie zeichnet die Baozi, die jeder Kunde bestellt, im Heft auf. Erst als ich ihre Aufzeichnungen gesehen habe, wusste ich, dass Gemüse-Baozi schneller verkauft werden als Fleisch-Baozi."
+        },
+        {
+          "id": "h5-pc08-25",
+          "who": "xinyi",
+          "zh": "这个对我们很有用，以后可以多做一些菜包子。",
+          "words": [
+            "这个|zhe4 ge5",
+            "对|dui4",
+            "我们|wo3 men5",
+            "很|hen3",
+            "有用|you3 yong4",
+            "以后|yi3 hou4",
+            "可以|ke3 yi3",
+            "多|duo1",
+            "做|zuo4",
+            "一些|yi4 xie1",
+            "菜|cai4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "zhe4 ge5/dui4/wo3 men5/hen2/you3 yong4 , yi3 hou4/ke2 yi3/duo1/zuo4/yi4 xie1/cai4/bao1 zi5 .",
+          "de": "Das hilft uns sehr, dann können wir mehr Gemüse-Baozi machen.",
+          "lit": "Das ist für uns sehr nützlich, später kann man mehr Gemüse-Baozi machen."
+        },
+        {
+          "id": "h5-pc08-26",
+          "who": "haoran",
+          "zh": "对。而且马师傅包，她卖，两个人配合得很好。",
+          "words": [
+            "对|dui4",
+            "而且|er2 qie3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "包|bao1",
+            "她|ta1",
+            "卖|mai4",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "配合|pei4 he2",
+            "得|de5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "dui4 . er2 qie2/ma3/shi1 fu5/bao1 , ta1/mai4 , liang3/ge5/ren2/pei4 he2/de5/hen2/hao3 .",
+          "de": "Genau. Und Meister Ma faltet, sie verkauft, die beiden arbeiten gut zusammen.",
+          "lit": "Richtig. Außerdem wickelt Meister Ma, sie verkauft, die zwei arbeiten sehr gut zusammen."
+        },
+        {
+          "id": "h5-pc08-27",
+          "who": "xinyi",
+          "zh": "那今天的问题是：小周卖的包子多，还是吃的包子多？",
+          "words": [
+            "那|na4",
+            "今天|jin1 tian1",
+            "的|de5",
+            "问题|wen4 ti2",
+            "是|shi4",
+            "小|xiao3",
+            "周|zhou1",
+            "卖|mai4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "多|duo1",
+            "还是|hai2 shi5",
+            "吃|chi1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "多|duo1"
+          ],
+          "spoken": "na4/jin1 tian1/de5/wen4 ti2/shi4 : xiao3/zhou1/mai4/de5/bao1 zi5/duo1 , hai2 shi5/chi1/de5/bao1 zi5/duo1 ?",
+          "de": "Dann lautet die Frage heute: Verkauft Xiao Zhou mehr Baozi, oder isst sie mehr?",
+          "lit": "Dann ist die Frage heute: Sind die Baozi, die Xiao Zhou verkauft, mehr, oder die, die sie isst?"
+        },
+        {
+          "id": "h5-pc08-28",
+          "who": "haoran",
+          "zh": "当然是卖的多！一天卖几百个，她只吃十个。",
+          "words": [
+            "当然|dang1 ran2",
+            "是|shi4",
+            "卖|mai4",
+            "的|de5",
+            "多|duo1",
+            "一|yi1",
+            "天|tian1",
+            "卖|mai4",
+            "几|ji3",
+            "百|bai3",
+            "个|ge4",
+            "她|ta1",
+            "只|zhi3",
+            "吃|chi1",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "dang1 ran2/shi4/mai4/de5/duo1 ! yi4/tian1/mai4/ji2/bai3/ge5 , ta1/zhi3/chi1/shi2/ge5 .",
+          "de": "Natürlich verkauft sie mehr! Ein paar Hundert am Tag, und sie isst nur zehn.",
+          "lit": "Natürlich sind die verkauften mehr! An einem Tag verkauft sie einige hundert, sie isst nur zehn."
+        },
+        {
+          "id": "h5-pc08-29",
+          "who": "xinyi",
+          "zh": "好，那我们就不算她吃的了。",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "不|bu4",
+            "算|suan4",
+            "她|ta1",
+            "吃|chi1",
+            "的|de5",
+            "了|le5"
+          ],
+          "spoken": "hao3 , na4/wo3 men5/jiu4/bu2/suan4/ta1/chi1/de5/le5 .",
+          "de": "Gut, dann rechnen wir ihre nicht mit.",
+          "lit": "Gut, dann rechnen wir die, die sie isst, nicht mehr."
+        },
+        {
+          "id": "h5-pc08-30",
+          "who": "haoran",
+          "zh": "对，不然她听了我们的播客，会生气的。",
+          "words": [
+            "对|dui4",
+            "不然|bu4 ran2",
+            "她|ta1",
+            "听|ting1",
+            "了|le5",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "会|hui4",
+            "生气|sheng1 qi4",
+            "的|de5"
+          ],
+          "spoken": "dui4 , bu4 ran2/ta1/ting1/le5/wo3 men5/de5/bo1 ke4 , hui4/sheng1 qi4/de5 .",
+          "de": "Genau, sonst ist sie sauer, wenn sie unseren Podcast hört.",
+          "lit": "Richtig, sonst wird sie wütend, wenn sie unseren Podcast gehört hat."
+        },
+        {
+          "id": "h5-pc08-31",
+          "who": "xinyi",
+          "zh": "下次我们请小周来，听听她怎么说。大家下次见！",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "我们|wo3 men5",
+            "请|qing3",
+            "小|xiao3",
+            "周|zhou1",
+            "来|lai2",
+            "听听|ting1 ting5",
+            "她|ta1",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "xia4/ci4/wo3 men5/qing2/xiao3/zhou1/lai2 , ting1 ting5/ta1/zen3 me5/shuo1 . da4 jia1/xia4/ci4/jian4 !",
+          "de": "Nächstes Mal laden wir Xiao Zhou ein und hören, was sie sagt. Bis zum nächsten Mal!",
+          "lit": "Nächstes Mal laden wir Xiao Zhou ein und hören, wie sie es sagt. Alle, bis nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange arbeitet Xiao Zhou im Laden?",
+          "options": [
+            "jeden Morgen vier Stunden",
+            "den ganzen Tag",
+            "nur am Wochenende"
+          ],
+          "answer": 0,
+          "at": "h5-pc08-03"
+        },
+        {
+          "q": "Warum hat Haoran Xiao Zhou genommen?",
+          "options": [
+            "Sie isst am liebsten Baozi.",
+            "Sie kennt Meister Ma.",
+            "Sie wohnt neben dem Laden."
+          ],
+          "answer": 0,
+          "at": "h5-pc08-06",
+          "from": "h5-pc08-05"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc08-09",
+          "q": {
+            "id": "h5-pc08-q1",
+            "zh": "第一天谁给小周培训？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "天|tian1",
+              "谁|shei2",
+              "给|gei3",
+              "小|xiao3",
+              "周|zhou1",
+              "培训|pei2 xun4"
+            ],
+            "spoken": "di4/yi1/tian1/shei2/gei2/xiao3/zhou1/pei2 xun4 ?",
+            "de": "Wer hat Xiao Zhou am ersten Tag angelernt?"
+          },
+          "options": [
+            {
+              "id": "h5-pc08-q1a",
+              "zh": "马师傅。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5"
+              ],
+              "spoken": "ma3/shi1 fu5 .",
+              "de": "Meister Ma."
+            },
+            {
+              "id": "h5-pc08-q1b",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            },
+            {
+              "id": "h5-pc08-q1c",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was geschah mit den krummen Baozi?",
+          "options": [
+            "Xiao Zhou hat sie selbst gegessen.",
+            "Sie wurden billiger verkauft.",
+            "Meister Ma hat sie weggeworfen."
+          ],
+          "answer": 0,
+          "at": "h5-pc08-12",
+          "from": "h5-pc08-10"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc08-13",
+          "at": "h5-pc08-15",
+          "q": {
+            "id": "h5-pc08-q2",
+            "zh": "第一天小周吃了几个包子？",
+            "words": [
+              "第|di4",
+              "一|yi1",
+              "天|tian1",
+              "小|xiao3",
+              "周|zhou1",
+              "吃|chi1",
+              "了|le5",
+              "几|ji3",
+              "个|ge4",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "di4/yi1/tian1/xiao3/zhou1/chi1/le5/ji3/ge5/bao1 zi5 ?",
+            "de": "Wie viele Baozi hat Xiao Zhou am ersten Tag gegessen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc08-q2a",
+              "zh": "十四个。",
+              "words": [
+                "十|shi2",
+                "四|si4",
+                "个|ge4"
+              ],
+              "spoken": "shi2/si4/ge5 .",
+              "de": "Vierzehn."
+            },
+            {
+              "id": "h5-pc08-q2b",
+              "zh": "八个。",
+              "words": [
+                "八|ba1",
+                "个|ge4"
+              ],
+              "spoken": "ba1/ge5 .",
+              "de": "Acht."
+            },
+            {
+              "id": "h5-pc08-q2c",
+              "zh": "二十个。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "er4/shi2/ge5 .",
+              "de": "Zwanzig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc08-14",
+          "gap": 4,
+          "wrong": [
+            "培训|pei2 xun4",
+            "配合|pei4 he2"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-pc08-19"
+        },
+        {
+          "q": "Was hat Haoran aus Xiao Zhous Notizen gelernt?",
+          "options": [
+            "Gemüse-Baozi gehen schneller weg als Fleisch-Baozi.",
+            "Die Kunden wollen größere Baozi.",
+            "Morgens kommen weniger Kunden."
+          ],
+          "answer": 0,
+          "at": "h5-pc08-24"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc08-28",
+          "q": {
+            "id": "h5-pc08-q3",
+            "zh": "小周一天卖的包子多，还是吃的多？",
+            "words": [
+              "小|xiao3",
+              "周|zhou1",
+              "一|yi1",
+              "天|tian1",
+              "卖|mai4",
+              "的|de5",
+              "包子|bao1 zi5",
+              "多|duo1",
+              "还是|hai2 shi5",
+              "吃|chi1",
+              "的|de5",
+              "多|duo1"
+            ],
+            "spoken": "xiao3/zhou1/yi4/tian1/mai4/de5/bao1 zi5/duo1 , hai2 shi5/chi1/de5/duo1 ?",
+            "de": "Verkauft Xiao Zhou am Tag mehr Baozi, oder isst sie mehr?"
+          },
+          "options": [
+            {
+              "id": "h5-pc08-q3a",
+              "zh": "卖的多。",
+              "words": [
+                "卖|mai4",
+                "的|de5",
+                "多|duo1"
+              ],
+              "spoken": "mai4/de5/duo1 .",
+              "de": "Sie verkauft mehr."
+            },
+            {
+              "id": "h5-pc08-q3b",
+              "zh": "吃的多。",
+              "words": [
+                "吃|chi1",
+                "的|de5",
+                "多|duo1"
+              ],
+              "spoken": "chi1/de5/duo1 .",
+              "de": "Sie isst mehr."
+            },
+            {
+              "id": "h5-pc08-q3c",
+              "zh": "一样多。",
+              "words": [
+                "一样|yi2 yang4",
+                "多|duo1"
+              ],
+              "spoken": "yi2 yang4/duo1 .",
+              "de": "Gleich viele."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was haben die beiden für das nächste Mal vor?",
+          "options": [
+            "Sie laden Xiao Zhou in den Podcast ein.",
+            "Sie zählen Xiao Zhous Baozi.",
+            "Sie besuchen Meister Ma."
+          ],
+          "answer": 0,
+          "at": "h5-pc08-31"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc08-04",
+            "h5-pc08-16",
+            "h5-pc08-22",
+            "h5-pc08-30"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
