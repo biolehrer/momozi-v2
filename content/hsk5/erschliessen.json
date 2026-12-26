@@ -676,6 +676,34 @@
         "日子|ri4 zi5",
         "生日|sheng1 ri4"
       ]
+    },
+    "短期|duan3 qi1": {
+      "wrong": [
+        "学期|xue2 qi1",
+        "星期|xing1 qi1",
+        "日期|ri4 qi1"
+      ]
+    },
+    "学历|xue2 li4": {
+      "wrong": [
+        "学习|xue2 xi2",
+        "学生|xue2 sheng1",
+        "历史|li4 shi3"
+      ]
+    },
+    "告别|gao4 bie2": {
+      "wrong": [
+        "告诉|gao4 su5",
+        "特别|te4 bie2",
+        "别人|bie2 ren2"
+      ]
+    },
+    "进一步|jin4 yi2 bu4": {
+      "wrong": [
+        "进来|jin4 lai2",
+        "一起|yi4 qi3",
+        "跑步|pao3 bu4"
+      ]
     }
   }
 }

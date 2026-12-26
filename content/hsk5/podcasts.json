@@ -14642,6 +14642,1014 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc16",
+      "title": "Ein halbes Jahr",
+      "scene": "Am Ende des Semesters erzählen Xinyi und Haoran, was im ersten halben Jahr alles passiert ist.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc16-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天是七月三号，这个学期即将结束。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "七|qi1",
+            "月|yue4",
+            "三|san1",
+            "号|hao4",
+            "这个|zhe4 ge5",
+            "学期|xue2 qi1",
+            "即将|ji2 jiang1",
+            "结束|jie2 shu4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/shi4/qi1/yue4/san1/hao4 , zhe4 ge5/xue2 qi1/ji2 jiang1/jie2 shu4 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute ist der dritte Juli, das Semester ist bald zu Ende.",
+          "lit": "Hallo alle, ich bin Xinyi. Heute ist der dritte Juli, dieses Semester wird bald enden."
+        },
+        {
+          "id": "h5-pc16-02",
+          "who": "haoran",
+          "zh": "我是浩然。一年已经过去一半了，今天我们来说一说这半年。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "年|nian2",
+            "已经|yi3 jing1",
+            "过去|guo4 qu4",
+            "一半|yi2 ban4",
+            "了|le5",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "来|lai2",
+            "说|shuo1",
+            "一|yi1",
+            "说|shuo1",
+            "这|zhe4",
+            "半|ban4",
+            "年|nian2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . yi4/nian2/yi3 jing1/guo4 qu5/yi2 ban4/le5 , jin1 tian1/wo3 men5/lai2/shuo1/yi4/shuo1/zhe4/ban4/nian2 .",
+          "de": "Ich bin Haoran. Das halbe Jahr ist schon vorbei, heute erzählen wir, was in diesem halben Jahr los war.",
+          "lit": "Ich bin Haoran. Ein Jahr ist schon zur Hälfte vergangen, heute sprechen wir einmal über dieses halbe Jahr."
+        },
+        {
+          "id": "h5-pc16-03",
+          "who": "xinyi",
+          "zh": "一月，我刚从汉堡回来。飞机晚了半个小时，你和丽娜在机场等了快两个小时。",
+          "words": [
+            "一|yi1",
+            "月|yue4",
+            "我|wo3",
+            "刚|gang1",
+            "从|cong2",
+            "汉堡|han4 bao3",
+            "回来|hui2 lai2",
+            "飞机|fei1 ji1",
+            "晚|wan3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "你|ni3",
+            "和|he2",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "机场|ji1 chang3",
+            "等|deng3",
+            "了|le5",
+            "快|kuai4",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "yi1/yue4 , wo3/gang1/cong2/han4 bao3/hui2 lai5 . fei1 ji1/wan3/le5/ban4/ge5/xiao3 shi2 , ni3/he2/li4 na4/zai4/ji1 chang2/deng3/le5/kuai4/liang3/ge5/xiao3 shi2 .",
+          "de": "Im Januar war ich gerade aus Hamburg zurück. Das Flugzeug hatte eine halbe Stunde Verspätung, und du und Lena habt fast zwei Stunden am Flughafen gewartet.",
+          "lit": "Im Januar bin ich gerade aus Hamburg zurückgekommen. Das Flugzeug war eine halbe Stunde zu spät, du und Lena habt am Flughafen fast zwei Stunden gewartet."
+        },
+        {
+          "id": "h5-pc16-04",
+          "who": "haoran",
+          "zh": "那天晚上真冷。可是看到你出来，我们马上就不冷了。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "真|zhen1",
+            "冷|leng3",
+            "可是|ke3 shi4",
+            "看|kan4",
+            "到|dao4",
+            "你|ni3",
+            "出来|chu1 lai2",
+            "我们|wo3 men5",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "不|bu4",
+            "冷|leng3",
+            "了|le5"
+          ],
+          "spoken": "na4/tian1/wan3 shang5/zhen1/leng3 . ke3 shi4/kan4/dao4/ni3/chu1 lai5 , wo3 men5/ma3 shang4/jiu4/bu4/leng3/le5 .",
+          "de": "Es war ein eiskalter Abend. Aber als wir dich herauskommen sahen, war uns sofort nicht mehr kalt.",
+          "lit": "Jener Abend war wirklich kalt. Aber als wir dich herauskommen sahen, war uns sofort nicht mehr kalt."
+        },
+        {
+          "id": "h5-pc16-05",
+          "who": "xinyi",
+          "zh": "二月，你作出了一个很大的决定。",
+          "words": [
+            "二|er4",
+            "月|yue4",
+            "你|ni3",
+            "作出|zuo4 chu1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "决定|jue2 ding4"
+          ],
+          "spoken": "er4/yue4 , ni3/zuo4 chu1/le5/yi2/ge5/hen3/da4/de5/jue2 ding4 .",
+          "de": "Im Februar hast du eine große Entscheidung getroffen.",
+          "lit": "Im Februar hast du eine sehr große Entscheidung getroffen."
+        },
+        {
+          "id": "h5-pc16-06",
+          "who": "haoran",
+          "zh": "对，我辞职了。老板说每个月给我多三千块钱，我也没留下。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "辞职|ci2 zhi2",
+            "了|le5",
+            "老板|lao3 ban3",
+            "说|shuo1",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "给|gei3",
+            "我|wo3",
+            "多|duo1",
+            "三|san1",
+            "千|qian1",
+            "块|kuai4",
+            "钱|qian2",
+            "我|wo3",
+            "也|ye3",
+            "没|mei2",
+            "留下|liu2 xia5"
+          ],
+          "spoken": "dui4 , wo3/ci2 zhi2/le5 . lao2 ban3/shuo1/mei3/ge5/yue4/gei2/wo3/duo1/san1/qian1/kuai4/qian2 , wo2/ye3/mei2/liu2 xia5 .",
+          "de": "Ja, ich habe gekündigt. Mein Chef wollte mir dreitausend Yuan mehr im Monat zahlen, aber ich bin trotzdem gegangen.",
+          "lit": "Richtig, ich habe gekündigt. Der Chef sagte, er gibt mir jeden Monat dreitausend Kuai mehr, ich bin trotzdem nicht geblieben."
+        },
+        {
+          "id": "h5-pc16-07",
+          "who": "xinyi",
+          "zh": "三月，窗台包子开业了。开业初期，你每天四点就起床。",
+          "words": [
+            "三|san1",
+            "月|yue4",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "开业|kai1 ye4",
+            "了|le5",
+            "开业|kai1 ye4",
+            "初期|chu1 qi1",
+            "你|ni3",
+            "每|mei3",
+            "天|tian1",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "san1/yue4 , chuang1 tai2/bao1 zi5/kai1 ye4/le5 . kai1 ye4/chu1 qi1 , ni2/mei3/tian1/si4/dian3/jiu4/qi3 chuang2 .",
+          "de": "Im März hat 窗台包子 eröffnet. Am Anfang bist du jeden Tag schon um vier aufgestanden.",
+          "lit": "Im März hat Fensterbank-Baozi eröffnet. In der Anfangszeit nach der Eröffnung bist du jeden Tag schon um vier aufgestanden."
+        },
+        {
+          "id": "h5-pc16-08",
+          "who": "haoran",
+          "zh": "现在客人渐渐多了，网上有两百多条好评。",
+          "words": [
+            "现在|xian4 zai4",
+            "客人|ke4 ren2",
+            "渐渐|jian4 jian4",
+            "多|duo1",
+            "了|le5",
+            "网上|wang3 shang5",
+            "有|you3",
+            "两|liang3",
+            "百|bai3",
+            "多|duo1",
+            "条|tiao2",
+            "好评|hao3 ping2"
+          ],
+          "spoken": "xian4 zai4/ke4 ren2/jian4 jian4/duo1/le5 , wang3 shang5/you2/liang2/bai3/duo1/tiao2/hao3 ping2 .",
+          "de": "Jetzt kommen allmählich mehr Kunden, und im Netz gibt es über zweihundert gute Bewertungen.",
+          "lit": "Jetzt sind die Gäste allmählich mehr geworden, im Netz gibt es über zweihundert gute Bewertungen."
+        },
+        {
+          "id": "h5-pc16-09",
+          "who": "xinyi",
+          "zh": "只有一条说太咸了。",
+          "words": [
+            "只有|zhi3 you3",
+            "一|yi1",
+            "条|tiao2",
+            "说|shuo1",
+            "太|tai4",
+            "咸|xian2",
+            "了|le5"
+          ],
+          "spoken": "zhi2 you3/yi4/tiao2/shuo1/tai4/xian2/le5 .",
+          "de": "Nur eine sagt, sie seien zu salzig.",
+          "lit": "Nur eine sagt, zu salzig."
+        },
+        {
+          "id": "h5-pc16-10",
+          "who": "haoran",
+          "zh": "那条就是你写的！",
+          "words": [
+            "那|na4",
+            "条|tiao2",
+            "就是|jiu4 shi4",
+            "你|ni3",
+            "写|xie3",
+            "的|de5"
+          ],
+          "spoken": "na4/tiao2/jiu4 shi4/ni2/xie3/de5 !",
+          "de": "Und die hast du geschrieben!",
+          "lit": "Genau die hast du geschrieben!"
+        },
+        {
+          "id": "h5-pc16-11",
+          "who": "xinyi",
+          "zh": "四月，我们跟我爷爷回了一趟老家，在村里住了三天。",
+          "words": [
+            "四|si4",
+            "月|yue4",
+            "我们|wo3 men5",
+            "跟|gen1",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "回|hui2",
+            "了|le5",
+            "一|yi1",
+            "趟|tang4",
+            "老家|lao3 jia1",
+            "在|zai4",
+            "村|cun1",
+            "里|li3",
+            "住|zhu4",
+            "了|le5",
+            "三|san1",
+            "天|tian1"
+          ],
+          "spoken": "si4/yue4 , wo3 men5/gen1/wo3/ye2 ye5/hui2/le5/yi2/tang4/lao3 jia1 , zai4/cun1/li5/zhu4/le5/san1/tian1 .",
+          "de": "Im April sind wir mit meinem Opa in sein Heimatdorf gefahren und waren drei Tage dort.",
+          "lit": "Im April sind wir mit meinem Großvater einmal in die alte Heimat zurückgefahren und haben drei Tage im Dorf gewohnt."
+        },
+        {
+          "id": "h5-pc16-12",
+          "who": "haoran",
+          "zh": "我最忘不了那匹老马，还有那场暴雨。",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "忘|wang4",
+            "不|bu4",
+            "了|liao3",
+            "那|na4",
+            "匹|pi3",
+            "老|lao3",
+            "马|ma3",
+            "还|hai2",
+            "有|you3",
+            "那|na4",
+            "场|chang3",
+            "暴雨|bao4 yu3"
+          ],
+          "spoken": "wo3/zui4/wang4/bu4/liao3/na4/pi2/lao2/ma3 , hai2/you3/na4/chang3/bao4 yu3 .",
+          "de": "Was ich nie vergesse: das alte Pferd und den heftigen Regen.",
+          "lit": "Am meisten kann ich jenes alte Pferd nicht vergessen, und jenen Sturzregen."
+        },
+        {
+          "id": "h5-pc16-13",
+          "who": "xinyi",
+          "zh": "五月是最难的一个月。你爸爸出了车祸，在医院住了一个多星期。",
+          "words": [
+            "五|wu3",
+            "月|yue4",
+            "是|shi4",
+            "最|zui4",
+            "难|nan2",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "出|chu1",
+            "了|le5",
+            "车祸|che1 huo4",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "住|zhu4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "多|duo1",
+            "星期|xing1 qi1"
+          ],
+          "spoken": "wu3/yue4/shi4/zui4/nan2/de5/yi2/ge5/yue4 . ni3/ba4 ba5/chu1/le5/che1 huo4 , zai4/yi1 yuan4/zhu4/le5/yi2/ge5/duo1/xing1 qi1 .",
+          "de": "Der Mai war der schwerste Monat. Dein Vater hatte einen Unfall und lag über eine Woche im Krankenhaus.",
+          "lit": "Der Mai war der schwerste Monat. Dein Vater hatte einen Autounfall und wohnte über eine Woche im Krankenhaus."
+        },
+        {
+          "id": "h5-pc16-14",
+          "who": "haoran",
+          "zh": "那几天我每天都在医院，店里的事都是马师傅和小周做的。",
+          "words": [
+            "那|na4",
+            "几|ji3",
+            "天|tian1",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "事|shi4",
+            "都|dou1",
+            "是|shi4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "和|he2",
+            "小|xiao3",
+            "周|zhou1",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "na4/ji3/tian1/wo2/mei3/tian1/dou1/zai4/yi1 yuan4 , dian4/li5/de5/shi4/dou1/shi4/ma3/shi1 fu5/he2/xiao3/zhou1/zuo4/de5 .",
+          "de": "In diesen Tagen war ich jeden Tag im Krankenhaus, den Laden haben Meister Ma und Xiao Zhou geschmissen.",
+          "lit": "In jenen Tagen war ich jeden Tag im Krankenhaus, die Sachen im Laden haben alle Meister Ma und Xiao Zhou gemacht."
+        },
+        {
+          "id": "h5-pc16-15",
+          "who": "xinyi",
+          "zh": "六月，丽娜在大会上讲了十五分钟，两百多个专家在下面听。",
+          "words": [
+            "六|liu4",
+            "月|yue4",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "大会|da4 hui4",
+            "上|shang4",
+            "讲|jiang3",
+            "了|le5",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "两|liang3",
+            "百|bai3",
+            "多|duo1",
+            "个|ge4",
+            "专家|zhuan1 jia1",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "听|ting1"
+          ],
+          "spoken": "liu4/yue4 , li4 na4/zai4/da4 hui4/shang4/jiang3/le5/shi2/wu3/fen1 zhong1 , liang2/bai3/duo1/ge5/zhuan1 jia1/zai4/xia4 mian5/ting1 .",
+          "de": "Im Juni hat Lena auf der Tagung fünfzehn Minuten gesprochen, und über zweihundert Fachleute haben zugehört.",
+          "lit": "Im Juni hat Lena auf der Tagung fünfzehn Minuten gesprochen, über zweihundert Experten haben unten zugehört."
+        },
+        {
+          "id": "h5-pc16-16",
+          "who": "haoran",
+          "zh": "昨天学校公布了成绩，她拿了九十二分。这是她这半年的成果。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "学校|xue2 xiao4",
+            "公布|gong1 bu4",
+            "了|le5",
+            "成绩|cheng2 ji4",
+            "她|ta1",
+            "拿|na2",
+            "了|le5",
+            "九|jiu3",
+            "十|shi2",
+            "二|er4",
+            "分|fen1",
+            "这|zhe4",
+            "是|shi4",
+            "她|ta1",
+            "这|zhe4",
+            "半|ban4",
+            "年|nian2",
+            "的|de5",
+            "成果|cheng2 guo3"
+          ],
+          "spoken": "zuo2 tian1/xue2 xiao4/gong1 bu4/le5/cheng2 ji4 , ta1/na2/le5/jiu3/shi2/er4/fen1 . zhe4/shi4/ta1/zhe4/ban4/nian2/de5/cheng2 guo3 .",
+          "de": "Gestern hat die Uni die Noten veröffentlicht, sie hat zweiundneunzig Punkte. Das ist das Ergebnis ihres halben Jahres.",
+          "lit": "Gestern hat die Schule die Noten bekannt gegeben, sie hat zweiundneunzig Punkte bekommen. Das ist ihr Ergebnis dieses halben Jahres."
+        },
+        {
+          "id": "h5-pc16-17",
+          "who": "xinyi",
+          "zh": "可是丽娜说，她最大的成就不是分数，而是现在敢开口了。",
+          "words": [
+            "可是|ke3 shi4",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "她|ta1",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "成就|cheng2 jiu4",
+            "不|bu4",
+            "是|shi4",
+            "分数|fen1 shu4",
+            "而|er2",
+            "是|shi4",
+            "现在|xian4 zai4",
+            "敢|gan3",
+            "开|kai1",
+            "口|kou3",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/li4 na4/shuo1 , ta1/zui4/da4/de5/cheng2 jiu4/bu2/shi4/fen1 shu4 , er2/shi4/xian4 zai4/gan3/kai1/kou3/le5 .",
+          "de": "Aber Lena sagt, ihr größter Erfolg sind nicht die Punkte, sondern dass sie sich jetzt zu sprechen traut.",
+          "lit": "Aber Lena sagt, ihre größte Errungenschaft ist nicht die Punktzahl, sondern dass sie jetzt wagt, den Mund aufzumachen."
+        },
+        {
+          "id": "h5-pc16-18",
+          "who": "haoran",
+          "zh": "还有我们的直播。上个星期六，五千多人收看了。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "我们|wo3 men5",
+            "的|de5",
+            "直播|zhi2 bo1",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "五|wu3",
+            "千|qian1",
+            "多|duo1",
+            "人|ren2",
+            "收看|shou1 kan4",
+            "了|le5"
+          ],
+          "spoken": "hai2/you2/wo3 men5/de5/zhi2 bo1 . shang4/ge5/xing1 qi1/liu4 , wu3/qian1/duo1/ren2/shou1 kan4/le5 .",
+          "de": "Und dann unser Livestream. Letzten Samstag haben über fünftausend Leute zugeschaut.",
+          "lit": "Außerdem unsere Livesendung. Letzten Samstag haben über fünftausend Menschen zugeschaut."
+        },
+        {
+          "id": "h5-pc16-19",
+          "who": "xinyi",
+          "zh": "最有意思的是，你的手机没有话费的那两分钟，看的人最多。",
+          "words": [
+            "最|zui4",
+            "有意思|you3 yi4 si5",
+            "的|de5",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "没有|mei2 you3",
+            "话费|hua4 fei4",
+            "的|de5",
+            "那|na4",
+            "两|liang3",
+            "分钟|fen1 zhong1",
+            "看|kan4",
+            "的|de5",
+            "人|ren2",
+            "最|zui4",
+            "多|duo1"
+          ],
+          "spoken": "zui4/you3 yi4 si5/de5/shi4 , ni3/de5/shou3 ji1/mei2 you3/hua4 fei4/de5/na4/liang3/fen1 zhong1 , kan4/de5/ren2/zui4/duo1 .",
+          "de": "Am lustigsten ist, dass in den zwei Minuten, in denen dein Handy kein Guthaben hatte, die meisten zugeschaut haben.",
+          "lit": "Am interessantesten ist, in jenen zwei Minuten, in denen dein Handy kein Guthaben hatte, waren die Zuschauer am meisten."
+        },
+        {
+          "id": "h5-pc16-20",
+          "who": "haoran",
+          "zh": "所以我们宣布：以后每个月直播一次。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "宣布|xuan1 bu4",
+            "以后|yi3 hou4",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "直播|zhi2 bo1",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/xuan1 bu4 : yi3 hou4/mei3/ge5/yue4/zhi2 bo1/yi2/ci4 .",
+          "de": "Deshalb verkünden wir: Ab jetzt gibt es jeden Monat einen Livestream.",
+          "lit": "Deshalb verkünden wir: Künftig senden wir jeden Monat einmal live."
+        },
+        {
+          "id": "h5-pc16-21",
+          "who": "xinyi",
+          "zh": "那下半年呢？短期的计划是暑假，丽娜的妹妹要来北京，我们要带她去西部。",
+          "words": [
+            "那|na4",
+            "下|xia4",
+            "半|ban4",
+            "年|nian2",
+            "呢|ne5",
+            "短期|duan3 qi1",
+            "的|de5",
+            "计划|ji4 hua4",
+            "是|shi4",
+            "暑假|shu3 jia4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "妹妹|mei4 mei5",
+            "要|yao4",
+            "来|lai2",
+            "北京|bei3 jing1",
+            "我们|wo3 men5",
+            "要|yao4",
+            "带|dai4",
+            "她|ta1",
+            "去|qu4",
+            "西部|xi1 bu4"
+          ],
+          "spoken": "na4/xia4/ban4/nian2/ne5 ? duan3 qi1/de5/ji4 hua4/shi4/shu3 jia4 , li4 na4/de5/mei4 mei5/yao4/lai2/bei3 jing1 , wo3 men5/yao4/dai4/ta1/qu4/xi1 bu4 .",
+          "de": "Und das zweite Halbjahr? Kurzfristig sind die Sommerferien dran: Lenas Schwester kommt nach Peking, und wir fahren mit ihr in den Westen.",
+          "lit": "Und das zweite Halbjahr? Der kurzfristige Plan sind die Sommerferien, Lenas jüngere Schwester kommt nach Peking, wir wollen sie in den Westen mitnehmen."
+        },
+        {
+          "id": "h5-pc16-22",
+          "who": "haoran",
+          "zh": "长期的呢？欣怡，你有什么长期的计划？",
+          "words": [
+            "长期|chang2 qi1",
+            "的|de5",
+            "呢|ne5",
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "有|you3",
+            "什么|shen2 me5",
+            "长期|chang2 qi1",
+            "的|de5",
+            "计划|ji4 hua4"
+          ],
+          "spoken": "chang2 qi1/de5/ne5 ? xin1 yi2 , ni2/you3/shen2 me5/chang2 qi1/de5/ji4 hua4 ?",
+          "de": "Und langfristig? Xinyi, was hast du langfristig vor?",
+          "lit": "Und der langfristige? Xinyi, was hast du für einen langfristigen Plan?"
+        },
+        {
+          "id": "h5-pc16-23",
+          "who": "xinyi",
+          "zh": "还没确定。等确定了，我一定在播客里告诉大家。",
+          "words": [
+            "还|hai2",
+            "没|mei2",
+            "确定|que4 ding4",
+            "等|deng3",
+            "确定|que4 ding4",
+            "了|le5",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "在|zai4",
+            "播客|bo1 ke4",
+            "里|li3",
+            "告诉|gao4 su5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "hai2/mei2/que4 ding4 . deng3/que4 ding4/le5 , wo3/yi2 ding4/zai4/bo1 ke4/li3/gao4 su5/da4 jia1 .",
+          "de": "Das steht noch nicht fest. Sobald es feststeht, erzähle ich es euch bestimmt im Podcast.",
+          "lit": "Noch nicht festgelegt. Wenn es festgelegt ist, sage ich es allen bestimmt im Podcast."
+        },
+        {
+          "id": "h5-pc16-24",
+          "who": "haoran",
+          "zh": "我的计划很简单：每天卖一千个包子。哪怕每天三点起床，我也愿意。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "计划|ji4 hua4",
+            "很|hen3",
+            "简单|jian3 dan1",
+            "每|mei3",
+            "天|tian1",
+            "卖|mai4",
+            "一|yi1",
+            "千|qian1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "哪怕|na3 pa4",
+            "每|mei3",
+            "天|tian1",
+            "三|san1",
+            "点|dian3",
+            "起床|qi3 chuang2",
+            "我|wo3",
+            "也|ye3",
+            "愿意|yuan4 yi4"
+          ],
+          "spoken": "wo3/de5/ji4 hua4/hen2/jian3 dan1 : mei3/tian1/mai4/yi4/qian1/ge5/bao1 zi5 . na3 pa4/mei3/tian1/san1/dian2/qi3 chuang2 , wo2/ye3/yuan4 yi4 .",
+          "de": "Mein Plan ist ganz einfach: tausend Baozi am Tag. Und wenn ich dafür jeden Tag um drei aufstehen muss, mache ich das.",
+          "lit": "Mein Plan ist sehr einfach: jeden Tag tausend Baozi verkaufen. Selbst wenn ich jeden Tag um drei aufstehe, bin ich bereit."
+        },
+        {
+          "id": "h5-pc16-25",
+          "who": "xinyi",
+          "zh": "你先确保自己每天睡够七个小时吧！",
+          "words": [
+            "你|ni3",
+            "先|xian1",
+            "确保|que4 bao3",
+            "自己|zi4 ji3",
+            "每|mei3",
+            "天|tian1",
+            "睡|shui4",
+            "够|gou4",
+            "七|qi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "吧|ba5"
+          ],
+          "spoken": "ni3/xian1/que4 bao3/zi4 ji2/mei3/tian1/shui4/gou4/qi1/ge5/xiao3 shi2/ba5 !",
+          "de": "Sorg du erst einmal dafür, dass du jeden Tag sieben Stunden schläfst!",
+          "lit": "Stell du erst sicher, dass du selbst jeden Tag genug sieben Stunden schläfst!"
+        },
+        {
+          "id": "h5-pc16-26",
+          "who": "haoran",
+          "zh": "好好好。总之，谢谢大家这半年一直听我们的播客。",
+          "words": [
+            "好好|hao3 hao3",
+            "好|hao3",
+            "总之|zong3 zhi1",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "这|zhe4",
+            "半|ban4",
+            "年|nian2",
+            "一直|yi4 zhi2",
+            "听|ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "hao2 hao2/hao3 . zong3 zhi1 , xie4 xie5/da4 jia1/zhe4/ban4/nian2/yi4 zhi2/ting1/wo3 men5/de5/bo1 ke4 .",
+          "de": "Schon gut, schon gut. Kurz gesagt: Danke, dass ihr uns dieses halbe Jahr immer zugehört habt.",
+          "lit": "Gut, gut, gut. Kurz gesagt, danke allen, dass ihr dieses halbe Jahr immer unseren Podcast gehört habt."
+        },
+        {
+          "id": "h5-pc16-27",
+          "who": "xinyi",
+          "zh": "下个星期五是这个学期最后一天。那天晚上，窗台包子的包子不卖，只请朋友吃。",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "是|shi4",
+            "这个|zhe4 ge5",
+            "学期|xue2 qi1",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "天|tian1",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "的|de5",
+            "包子|bao1 zi5",
+            "不|bu4",
+            "卖|mai4",
+            "只|zhi3",
+            "请|qing3",
+            "朋友|peng2 you5",
+            "吃|chi1"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/wu3/shi4/zhe4 ge5/xue2 qi1/zui4 hou4/yi4/tian1 . na4/tian1/wan3 shang5 , chuang1 tai2/bao1 zi5/de5/bao1 zi5/bu2/mai4 , zhi2/qing3/peng2 you5/chi1 .",
+          "de": "Nächsten Freitag ist der letzte Tag des Semesters. An dem Abend verkauft 窗台包子 keine Baozi, es gibt sie nur für Freunde.",
+          "lit": "Nächsten Freitag ist der letzte Tag dieses Semesters. An jenem Abend werden die Baozi von Fensterbank-Baozi nicht verkauft, man lädt nur Freunde zum Essen ein."
+        },
+        {
+          "id": "h5-pc16-28",
+          "who": "haoran",
+          "zh": "我们下个星期见！",
+          "words": [
+            "我们|wo3 men5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "见|jian4"
+          ],
+          "spoken": "wo3 men5/xia4/ge5/xing1 qi1/jian4 !",
+          "de": "Bis nächste Woche!",
+          "lit": "Wir sehen uns nächste Woche!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Worüber sprechen Xinyi und Haoran heute?",
+          "options": [
+            "über das vergangene halbe Jahr",
+            "über ihre Noten",
+            "über eine Reise nach Hamburg"
+          ],
+          "answer": 0,
+          "at": "h5-pc16-02"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc16-03",
+          "at": "h5-pc16-04",
+          "q": {
+            "id": "h5-pc16-q1",
+            "zh": "一月的时候发生了什么事？",
+            "words": [
+              "一|yi1",
+              "月|yue4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "发生|fa1 sheng1",
+              "了|le5",
+              "什么|shen2 me5",
+              "事|shi4"
+            ],
+            "spoken": "yi1/yue4/de5/shi2 hou5/fa1 sheng1/le5/shen2 me5/shi4 ?",
+            "de": "Was geschah im Januar?"
+          },
+          "options": [
+            {
+              "id": "h5-pc16-q1a",
+              "zh": "欣怡从汉堡回来，浩然和丽娜去机场等她。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "从|cong2",
+                "汉堡|han4 bao3",
+                "回来|hui2 lai2",
+                "浩然|hao4 ran2",
+                "和|he2",
+                "丽娜|li4 na4",
+                "去|qu4",
+                "机场|ji1 chang3",
+                "等|deng3",
+                "她|ta1"
+              ],
+              "spoken": "xin1 yi2/cong2/han4 bao3/hui2 lai5 , hao4 ran2/he2/li4 na4/qu4/ji1 chang2/deng3/ta1 .",
+              "de": "Xinyi kam aus Hamburg zurück, Haoran und Lena warteten am Flughafen."
+            },
+            {
+              "id": "h5-pc16-q1b",
+              "zh": "浩然辞职了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "辞职|ci2 zhi2",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/ci2 zhi2/le5 .",
+              "de": "Haoran kündigte."
+            },
+            {
+              "id": "h5-pc16-q1c",
+              "zh": "窗台包子开业了。",
+              "words": [
+                "窗台|chuang1 tai2",
+                "包子|bao1 zi5",
+                "开业|kai1 ye4",
+                "了|le5"
+              ],
+              "spoken": "chuang1 tai2/bao1 zi5/kai1 ye4/le5 .",
+              "de": "窗台包子 eröffnete."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bot Haorans Chef ihm an?",
+          "options": [
+            "dreitausend Yuan mehr im Monat",
+            "einen Laden",
+            "eine Reise nach Deutschland"
+          ],
+          "answer": 0,
+          "at": "h5-pc16-06"
+        },
+        {
+          "q": "Wer hat geschrieben, die Baozi seien zu salzig?",
+          "options": [
+            "Xinyi",
+            "Lena",
+            "Meister Ma"
+          ],
+          "answer": 0,
+          "at": "h5-pc16-10"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc16-12",
+          "gap": 6,
+          "wrong": [
+            "群|qun2",
+            "束|shu4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc16-13",
+          "at": "h5-pc16-14",
+          "q": {
+            "id": "h5-pc16-q2",
+            "zh": "五月为什么是最难的一个月？",
+            "words": [
+              "五|wu3",
+              "月|yue4",
+              "为什么|wei4 shen2 me5",
+              "是|shi4",
+              "最|zui4",
+              "难|nan2",
+              "的|de5",
+              "一|yi1",
+              "个|ge4",
+              "月|yue4"
+            ],
+            "spoken": "wu3/yue4/wei4 shen2 me5/shi4/zui4/nan2/de5/yi2/ge5/yue4 ?",
+            "de": "Warum war der Mai der schwerste Monat?"
+          },
+          "options": [
+            {
+              "id": "h5-pc16-q2a",
+              "zh": "浩然的爸爸出了车祸。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5",
+                "出|chu1",
+                "了|le5",
+                "车祸|che1 huo4"
+              ],
+              "spoken": "hao4 ran2/de5/ba4 ba5/chu1/le5/che1 huo4 .",
+              "de": "Haorans Vater hatte einen Unfall."
+            },
+            {
+              "id": "h5-pc16-q2b",
+              "zh": "店里没有客人。",
+              "words": [
+                "店|dian4",
+                "里|li3",
+                "没有|mei2 you3",
+                "客人|ke4 ren2"
+              ],
+              "spoken": "dian4/li5/mei2 you3/ke4 ren2 .",
+              "de": "Im Laden waren keine Kunden."
+            },
+            {
+              "id": "h5-pc16-q2c",
+              "zh": "马师傅辞职了。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "辞职|ci2 zhi2",
+                "了|le5"
+              ],
+              "spoken": "ma3/shi1 fu5/ci2 zhi2/le5 .",
+              "de": "Meister Ma hat gekündigt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist laut Lena ihr größter Erfolg?",
+          "options": [
+            "dass sie sich jetzt zu sprechen traut",
+            "ihre zweiundneunzig Punkte",
+            "der Livestream"
+          ],
+          "answer": 0,
+          "at": "h5-pc16-17"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc16-20"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc16-21",
+          "at": "h5-pc16-23",
+          "q": {
+            "id": "h5-pc16-q3",
+            "zh": "欣怡有什么长期的计划？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "有|you3",
+              "什么|shen2 me5",
+              "长期|chang2 qi1",
+              "的|de5",
+              "计划|ji4 hua4"
+            ],
+            "spoken": "xin1 yi2/you3/shen2 me5/chang2 qi1/de5/ji4 hua4 ?",
+            "de": "Was hat Xinyi langfristig vor?"
+          },
+          "options": [
+            {
+              "id": "h5-pc16-q3a",
+              "zh": "还没确定。",
+              "words": [
+                "还|hai2",
+                "没|mei2",
+                "确定|que4 ding4"
+              ],
+              "spoken": "hai2/mei2/que4 ding4 .",
+              "de": "Es steht noch nicht fest."
+            },
+            {
+              "id": "h5-pc16-q3b",
+              "zh": "每天卖一千个包子。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "卖|mai4",
+                "一|yi1",
+                "千|qian1",
+                "个|ge4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "mei3/tian1/mai4/yi4/qian1/ge5/bao1 zi5 .",
+              "de": "Jeden Tag tausend Baozi verkaufen."
+            },
+            {
+              "id": "h5-pc16-q3c",
+              "zh": "带丽娜的妹妹去西部。",
+              "words": [
+                "带|dai4",
+                "丽娜|li4 na4",
+                "的|de5",
+                "妹妹|mei4 mei5",
+                "去|qu4",
+                "西部|xi1 bu4"
+              ],
+              "spoken": "dai4/li4 na4/de5/mei4 mei5/qu4/xi1 bu4 .",
+              "de": "Mit Lenas Schwester in den Westen fahren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was gibt es nächsten Freitag in Haorans Laden?",
+          "options": [
+            "Baozi nur für Freunde",
+            "einen Livestream",
+            "Baozi zum halben Preis"
+          ],
+          "answer": 0,
+          "at": "h5-pc16-27"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc16-07",
+            "h5-pc16-16",
+            "h5-pc16-19",
+            "h5-pc16-25"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
