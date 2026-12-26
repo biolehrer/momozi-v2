@@ -893,6 +893,15 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     used.add(id)
     slots.push(formSlot(s, VARIANT_FORMS[i % VARIANT_FORMS.length], 2, ctx))
   })
+  // bunte Sätze des Teils: je einmal wie die Abwandlungen; sie zählen für keine Karte der Lernkartei (free) und kommen
+  // später beim Wiederholen an Stelle anderer Sätze wieder (kinIndex in content.ts)
+  ;(part.fresh ?? []).forEach((id, i) => {
+    const s = ctx.sentence(id)
+    if (!s || used.has(id)) return
+    used.add(id)
+    const free: Placed = { ...s, free: true }
+    slots.push(formSlot(free, VARIANT_FORMS[(i + (part.variants?.length ?? 0)) % VARIANT_FORMS.length], 2, ctx))
+  })
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion im Wechsel mit Sätzen zu
   // Regeln früherer Lektionen, aus der Lernkartei; in der Form, in der ein Satz zuletzt schwerfiel (weakOr), sonst im Wechsel
   const once = (ids: readonly string[], rank: number, max: number, offset: number, into = slots) => {
@@ -910,15 +919,6 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   }
   once(part.review, 2, Infinity, 1)
   once(takeTurns(earlier.sentences, grammar), 3, EARLIER_SENTENCES + grammar.length, 0)
-  // bunte Sätze des Teils: je einmal, wenn danach noch Zeit ist; sie zählen für keine Karte der Lernkartei (free) und
-  // kommen später beim Wiederholen an Stelle anderer Sätze wieder (kinIndex in content.ts)
-  ;(part.fresh ?? []).forEach((id, i) => {
-    const s = ctx.sentence(id)
-    if (!s || used.has(id)) return
-    used.add(id)
-    const free: Placed = { ...s, free: true }
-    slots.push(formSlot(free, VARIANT_FORMS[i % VARIANT_FORMS.length], 3, ctx))
-  })
   const dueSentences: Slot[] = []
   once(review.sentences, 4, Infinity, 2, dueSentences)
   const quizzed = new Set(quizWords)

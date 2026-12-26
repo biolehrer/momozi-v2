@@ -1484,7 +1484,7 @@ export function variantsReached(refs: readonly VariantRef[] | undefined, lesson:
   return (refs ?? []).filter((r) => r.lesson < lesson || (r.lesson === lesson && r.part <= part)).map((r) => r.id)
 }
 
-/** So viele Stellvertreter merkt sich kinIndex je Satz höchstens (bunte Sätze zuerst, dann nach Stelle im Pfad) */
+/** So viele Stellvertreter merkt sich kinIndex je Satz höchstens (bunte Sätze zuerst, dann andere Lektionen, die nächsten zuerst) */
 export const KIN_MAX = 24
 
 /**
@@ -1538,7 +1538,10 @@ export function kinIndex(
       }
       const refs = [...ids].filter((x) => x !== id && at.has(x) && !sentence(x)?.of).map((x) => at.get(x)!)
       const order = (r: VariantRef) => r.lesson * 1000 + r.part
-      refs.sort((a, b) => Number(fresh.has(b.id)) - Number(fresh.has(a.id)) || order(a) - order(b))
+      // bunte Sätze zuerst, dann Sätze anderer Lektionen (die nächsten danach zuerst), zuletzt die eigene Lektion
+      const rank = (r: VariantRef) => (fresh.has(r.id) ? 0 : r.lesson > lesson.index ? 1 : r.lesson < lesson.index ? 2 : 3)
+      const dist = (r: VariantRef) => Math.abs(r.lesson - lesson.index)
+      refs.sort((a, b) => rank(a) - rank(b) || dist(a) - dist(b) || order(a) - order(b))
       const kept = refs.slice(0, KIN_MAX).sort((a, b) => order(a) - order(b))
       if (kept.length) out.set(id, kept)
     }

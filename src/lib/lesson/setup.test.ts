@@ -562,7 +562,7 @@ describe('Bunte Sätze', () => {
   ]
   const freshCourse: CourseIndex = { ...course, path: buildPath(freshFiles), sentences: new Map([...sentences, ...freshOnes.map((s): [string, Sentence] => [s.id, s])]) }
 
-  it('kommen in ihrem Teil, wenn Zeit ist, und zählen für keine Karte', () => {
+  it('kommen in ihrem Teil je einmal und zählen für keine Karte', () => {
     const plan = planForLesson(freshCourse, 1, [], NOW, audio, 1, 0)
     const f = plan.filter((e) => 'id' in e && e.id === 'f1')
     expect(f).toHaveLength(1)
