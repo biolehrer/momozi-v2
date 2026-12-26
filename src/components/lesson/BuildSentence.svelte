@@ -71,7 +71,7 @@
    */
   let drag = $state<{ id: number; tx: number; ty: number; order: number[]; out: boolean; bank: boolean } | null>(null)
   /** wo der Finger den Baustein gepackt hat (Abstand zu seiner linken oberen Ecke) */
-  let press: { id: number; x: number; y: number; pointer: number; gx: number; gy: number } | null = null
+  let press: { id: number; x: number; y: number; pointer: number; gx: number; gy: number; w: number; h: number } | null = null
   /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */
   const layout = $derived(answerLayout(s.zh, (drag?.order ?? chosen).map((id) => tiles[id].w.s)))
   /** Reihe im Antwortfeld, wie sie gerade zu sehen ist (beim Ziehen mit dem gezogenen an seiner neuen Stelle) */
@@ -131,7 +131,7 @@
   function down(e: PointerEvent, id: number) {
     if (checked !== null || (e.pointerType === 'mouse' && e.button !== 0)) return
     const r = (e.currentTarget as HTMLElement).getBoundingClientRect()
-    press = { id, x: e.clientX, y: e.clientY, pointer: e.pointerId, gx: e.clientX - r.left, gy: e.clientY - r.top }
+    press = { id, x: e.clientX, y: e.clientY, pointer: e.pointerId, gx: e.clientX - r.left, gy: e.clientY - r.top, w: r.width, h: r.height }
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerup', up)
     window.addEventListener('pointercancel', cancel)
@@ -161,14 +161,18 @@
     lastMove = e
     const p = press
     const box = line.getBoundingClientRect()
+    // es zählt die Mitte des Bausteins, nicht der Finger: egal, wo man ihn gepackt hat
+    const cx = e.clientX - p.gx + p.w / 2
+    const cy = e.clientY - p.gy + p.h / 2
     // etwas Spielraum über und unter dem Feld, damit man es mit dem Finger nicht knapp verfehlt
-    const inside = e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top - 24 && e.clientY <= box.bottom + 24
+    const near = (x: number, y: number, m: number) => x >= box.left && x <= box.right && y >= box.top - m && y <= box.bottom + m
+    const inside = near(e.clientX, e.clientY, 24) || near(cx, cy, p.h / 2)
     const fromBank = drag?.bank ?? !chosen.includes(p.id)
     const order = drag?.order ?? chosen
     const rest = order.filter((x) => x !== p.id)
     // außerhalb des Felds: aus dem Feld gepackt behält er dort seinen Platz, aus der Auswahl gepackt gehört er nicht hinein
     const next = inside
-      ? moved([...rest, p.id], rest.length, dropIndex(rest.flatMap((x) => slot(x, box) ?? []), e.clientX, e.clientY))
+      ? moved([...rest, p.id], rest.length, dropIndex(rest.flatMap((x) => slot(x, box) ?? []), cx, cy))
       : fromBank
         ? rest
         : order
