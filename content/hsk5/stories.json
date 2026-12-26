@@ -3781,7 +3781,7 @@
             "有|you3",
             "水|shui3"
           ],
-          "spoken": "hao4 ran2/zheng4 zai4/dian4/li5/an1 zhuang1/tai2 deng1 , hu1 ran2/fa1 xian4/gui4 zi5/shang4/you2/shui3 .",
+          "spoken": "hao4 ran2/zheng4 zai4/dian4/li5/an1 zhuang1/tai2 deng1 , hu1 ran2/fa1 xian4/gui4 zi5/shang5/you2/shui3 .",
           "de": "Haoran schraubte gerade im Laden die Schreibtischlampe an, als er plötzlich Wasser auf dem Schrank bemerkte.",
           "lit": "Haoran installierte gerade im Laden die Schreibtischlampe und entdeckte plötzlich, auf dem Schrank war Wasser."
         },
@@ -3807,7 +3807,7 @@
             "漏|lou4",
             "下来|xia4 lai2"
           ],
-          "spoken": "ta1/tai2 tou2/yi2/kan4 , shang4 mian5/you3/yi2/ge5/xiao3/dong4 , yu3/zheng4/cong2/dong4/li3/lou4/xia4 lai5 .",
+          "spoken": "ta1/tai2 tou2/yi2/kan4 , shang4 mian5/you3/yi2/ge5/xiao3/dong4 , yu3/zheng4/cong2/dong4/li5/lou4/xia4 lai5 .",
           "de": "Er schaute hoch: Oben war ein kleines Loch, durch das der Regen hereintropfte.",
           "lit": "Er hob den Kopf und schaute, oben gab es ein kleines Loch, der Regen sickerte gerade aus dem Loch herunter."
         },
@@ -3827,7 +3827,7 @@
             "开|kai1",
             "了|le5"
           ],
-          "spoken": "ta1/gan3 kuai4/ba3/gui4 zi5/shang4/de5/dong1 xi5/dou1/na2/kai1/le5 .",
+          "spoken": "ta1/gan3 kuai4/ba3/gui4 zi5/shang5/de5/dong1 xi5/dou1/na2/kai1/le5 .",
           "de": "Schnell räumte er alles vom Schrank.",
           "lit": "Er nahm schnell die Sachen auf dem Schrank alle weg."
         },
@@ -3880,7 +3880,7 @@
             "是|shi4",
             "水|shui3"
           ],
-          "spoken": "ke3 shi4/mei2/guo4/duo1/jiu3 , chuang1 hu5/ye3/kai1 shi3/lou4/yu3 , chuang1 tai2/shang4/dou1/shi4/shui3 .",
+          "spoken": "ke3 shi4/mei2/guo4/duo1/jiu3 , chuang1 hu5/ye3/kai1 shi3/lou4/yu3 , chuang1 tai2/shang5/dou1/shi4/shui3 .",
           "de": "Doch bald war auch das Fenster undicht, und auf der Fensterbank stand überall Wasser.",
           "lit": "Aber nach nicht langer Zeit begann auch das Fenster Regen durchzulassen, auf der Fensterbank war alles Wasser."
         },
@@ -4287,7 +4287,7 @@
                 "柜子|gui4 zi5",
                 "里|li3"
               ],
-              "spoken": "cong2/gui4 zi5/li3 .",
+              "spoken": "cong2/gui4 zi5/li5 .",
               "de": "Aus dem Schrank."
             }
           ],
@@ -6206,7 +6206,7 @@
             "的|de5",
             "鼻子|bi2 zi5"
           ],
-          "spoken": "li4 na4/zou3/jin4/jiao4 shi4 , kan4 jian4/hei1 ban3/shang4/hua4/zhe5/yi2/ge5/hen3/da4/hen3/da4/de5/bi2 zi5 .",
+          "spoken": "li4 na4/zou3/jin4/jiao4 shi4 , kan4 jian4/hei1 ban3/shang5/hua4/zhe5/yi2/ge5/hen3/da4/hen3/da4/de5/bi2 zi5 .",
           "de": "Als Lena ins Klassenzimmer kommt, ist an der Tafel eine riesengroße Nase gemalt.",
           "lit": "Lena geht ins Klassenzimmer und sieht, dass an der Tafel eine sehr, sehr große Nase gemalt ist."
         },
@@ -6577,7 +6577,7 @@
               "是|shi4",
               "谁|shei2"
             ],
-            "spoken": "hei1 ban3/shang4/hua4/de5/shi4/shei2 ?",
+            "spoken": "hei1 ban3/shang5/hua4/de5/shi4/shei2 ?",
             "de": "Wen zeigt das Bild an der Tafel?"
           },
           "options": [
@@ -7853,7 +7853,7 @@
             "声|sheng1",
             "说话|shuo1 hua4"
           ],
-          "spoken": "zhe4/shi2 hou5 , hu4 shi5/zou3/jin4 lai5/shuo1 , bing4 ren2/yao4/hao2 hao3/xiu1 xi5 , bing4 fang2/li3/bu4/neng2/da4/sheng1/shuo1 hua4 .",
+          "spoken": "zhe4/shi2 hou5 , hu4 shi5/zou3/jin4 lai5/shuo1 , bing4 ren2/yao4/hao2 hao3/xiu1 xi5 , bing4 fang2/li5/bu4/neng2/da4/sheng1/shuo1 hua4 .",
           "de": "Da kommt die Pflegerin herein und sagt, der Patient brauche Ruhe, im Krankenzimmer dürfe man nicht laut sein.",
           "lit": "In diesem Moment kommt die Krankenschwester herein und sagt, der Patient muss sich gut ausruhen, im Krankenzimmer darf man nicht laut sprechen."
         },
@@ -12346,7 +12346,7 @@
         },
         {
           "id": "h5-st17-02",
-          "zh": "她在手机上找好了路线：先坐地铁，再步行过去。",
+          "zh": "她在手机上找好了路线：先坐地铁，再步行过去，手机上说一共只要半个多小时。",
           "words": [
             "她|ta1",
             "在|zai4",
@@ -12361,11 +12361,20 @@
             "地铁|di4 tie3",
             "再|zai4",
             "步行|bu4 xing2",
-            "过去|guo4 qu4"
+            "过去|guo4 qu4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "说|shuo1",
+            "一共|yi2 gong4",
+            "只要|zhi3 yao4",
+            "半|ban4",
+            "个|ge4",
+            "多|duo1",
+            "小时|xiao3 shi2"
           ],
-          "spoken": "ta1/zai4/shou3 ji1/shang5/zhao2/hao3/le5/lu4 xian4 : xian1/zuo4/di4 tie3 , zai4/bu4 xing2/guo4 qu5 .",
-          "de": "Im Handy suchte sie sich eine Route heraus: erst mit der U-Bahn, dann zu Fuß weiter.",
-          "lit": "Sie hatte auf dem Handy die Route gut gefunden: zuerst U-Bahn fahren, dann zu Fuß hingehen."
+          "spoken": "ta1/zai4/shou3 ji1/shang5/zhao2/hao3/le5/lu4 xian4 : xian1/zuo4/di4 tie3 , zai4/bu4 xing2/guo4 qu5 , shou3 ji1/shang5/shuo1/yi2 gong4/zhi3 yao4/ban4/ge5/duo1/xiao3 shi2 .",
+          "de": "Im Handy suchte sie sich eine Route heraus: erst mit der U-Bahn, dann zu Fuß weiter; laut Handy dauerte das alles nur gut eine halbe Stunde.",
+          "lit": "Auf dem Handy hatte sie die Route gefunden: zuerst U-Bahn fahren, dann zu Fuß hingehen, auf dem Handy hieß es, insgesamt brauche man nur etwas mehr als eine halbe Stunde."
         },
         {
           "id": "h5-st17-03",
@@ -12401,7 +12410,7 @@
             "着|zhao2",
             "问|wen4"
           ],
-          "spoken": "li4 na4/shuo1/guo5 , hu2 tong4/li3/de5/lu4/hen3/fu4 za2 , bu2/ren4 shi5/lu4/de5/shi2 hou5/zui4 hao3/wen4 wen5/bie2 ren2 . ke3 shi4/mei4 mei5/jue2 de5/you2/shou3 ji1/jiu4/gou4/le5 , yong4/bu4/zhao2/wen4 .",
+          "spoken": "li4 na4/shuo1/guo5 , hu2 tong4/li5/de5/lu4/hen3/fu4 za2 , bu2/ren4 shi5/lu4/de5/shi2 hou5/zui4 hao3/wen4 wen5/bie2 ren2 . ke3 shi4/mei4 mei5/jue2 de5/you2/shou3 ji1/jiu4/gou4/le5 , yong4/bu4/zhao2/wen4 .",
           "de": "Lena hatte gesagt, die Wege in den Hutongs seien verwickelt, und wenn man sich nicht auskenne, solle man lieber fragen. Aber die Schwester fand, das Handy reiche, Fragen sei unnötig.",
           "lit": "Lena hatte gesagt, die Wege in den Gassen seien kompliziert, wenn man den Weg nicht kenne, frage man am besten andere. Aber die jüngere Schwester fand, ein Handy genüge, Fragen sei nicht nötig."
         },
@@ -12435,7 +12444,7 @@
         },
         {
           "id": "h5-st17-05",
-          "zh": "她跟着手机走了半个小时，四周的房子看起来都一样。",
+          "zh": "她跟着手机走了半个小时，胡同越走越安静，四周的房子看起来都一样，连门口的树都差不多。",
           "words": [
             "她|ta1",
             "跟|gen1",
@@ -12446,17 +12455,28 @@
             "半|ban4",
             "个|ge4",
             "小时|xiao3 shi2",
+            "胡同|hu2 tong4",
+            "越|yue4",
+            "走|zou3",
+            "越|yue4",
+            "安静|an1 jing4",
             "四周|si4 zhou1",
             "的|de5",
             "房子|fang2 zi5",
             "看|kan4",
             "起来|qi3 lai2",
             "都|dou1",
-            "一样|yi2 yang4"
+            "一样|yi2 yang4",
+            "连|lian2",
+            "门口|men2 kou3",
+            "的|de5",
+            "树|shu4",
+            "都|dou1",
+            "差不多|cha4 bu5 duo1"
           ],
-          "spoken": "ta1/gen1/zhe5/shou3 ji1/zou3/le5/ban4/ge5/xiao3 shi2 , si4 zhou1/de5/fang2 zi5/kan4/qi3 lai5/dou1/yi2 yang4 .",
-          "de": "Eine halbe Stunde folgte sie dem Handy, und ringsum sahen alle Häuser gleich aus.",
-          "lit": "Sie folgte dem Handy eine halbe Stunde, die Häuser ringsum sahen alle gleich aus."
+          "spoken": "ta1/gen1/zhe5/shou3 ji1/zou3/le5/ban4/ge5/xiao3 shi2 , hu2 tong4/yue4/zou3/yue4/an1 jing4 , si4 zhou1/de5/fang2 zi5/kan4/qi3 lai5/dou1/yi2 yang4 , lian2/men2 kou3/de5/shu4/dou1/cha4 bu5 duo1 .",
+          "de": "Eine halbe Stunde folgte sie dem Handy. Die Gassen wurden immer stiller, ringsum sahen alle Häuser gleich aus, sogar die Bäume vor den Türen.",
+          "lit": "Sie ist eine halbe Stunde dem Handy gefolgt, die Gassen wurden je weiter, desto stiller, die Häuser ringsum sahen alle gleich aus, sogar die Bäume an den Eingängen waren fast gleich."
         },
         {
           "id": "h5-st17-06",
@@ -12484,7 +12504,7 @@
         },
         {
           "id": "h5-st17-07",
-          "zh": "她这才发现，自己已经迷路了。",
+          "zh": "她这才发现，自己已经迷路了，连现在在哪个方向都不知道。",
           "words": [
             "她|ta1",
             "这|zhe4",
@@ -12493,11 +12513,19 @@
             "自己|zi4 ji3",
             "已经|yi3 jing1",
             "迷路|mi2 lu4",
-            "了|le5"
+            "了|le5",
+            "连|lian2",
+            "现在|xian4 zai4",
+            "在|zai4",
+            "哪个|na3 ge5",
+            "方向|fang1 xiang4",
+            "都|dou1",
+            "不|bu4",
+            "知道|zhi1 dao4"
           ],
-          "spoken": "ta1/zhe4/cai2/fa1 xian4 , zi4 ji2/yi3 jing1/mi2 lu4/le5 .",
-          "de": "Erst jetzt merkte sie, dass sie sich verlaufen hatte.",
-          "lit": "Erst da entdeckte sie, dass sie sich schon verlaufen hatte."
+          "spoken": "ta1/zhe4/cai2/fa1 xian4 , zi4 ji2/yi3 jing1/mi2 lu4/le5 , lian2/xian4 zai4/zai4/na3 ge5/fang1 xiang4/dou1/bu4/zhi1 dao4 .",
+          "de": "Erst jetzt merkte sie, dass sie sich verlaufen hatte; sie wusste nicht einmal mehr, in welche Richtung sie ging.",
+          "lit": "Erst da merkte sie, dass sie sich schon verlaufen hatte, sie wusste sogar nicht, in welcher Richtung sie jetzt war."
         },
         {
           "id": "h5-st17-08",
@@ -12517,12 +12545,40 @@
             "也|ye3",
             "没有|mei2 you3"
           ],
-          "spoken": "ta1/si4 chu4/kan4/le5/kan4 , hu2 tong4/li3/yi2/ge5/ren2/ye3/mei2 you3 .",
+          "spoken": "ta1/si4 chu4/kan4/le5/kan4 , hu2 tong4/li5/yi2/ge5/ren2/ye3/mei2 you3 .",
           "de": "Sie schaute sich nach allen Seiten um, in der Gasse war kein Mensch.",
           "lit": "Sie sah sich überall um, in der Gasse war kein einziger Mensch."
         },
         {
           "id": "h5-st17-09",
+          "zh": "她想给丽娜打电话，可是手机没电了，她连丽娜的号码也记不起来。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "打电话|da3 dian4 hua4",
+            "可是|ke3 shi4",
+            "手机|shou3 ji1",
+            "没|mei2",
+            "电|dian4",
+            "了|le5",
+            "她|ta1",
+            "连|lian2",
+            "丽娜|li4 na4",
+            "的|de5",
+            "号码|hao4 ma3",
+            "也|ye3",
+            "记|ji4",
+            "不|bu4",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "ta1/xiang2/gei3/li4 na4/da3 dian4 hua4 , ke3 shi4/shou3 ji1/mei2/dian4/le5 , ta1/lian2/li4 na4/de5/hao4 ma2/ye3/ji4/bu4/qi3 lai5 .",
+          "de": "Sie wollte Lena anrufen, aber der Akku war leer, und Lenas Nummer wusste sie nicht auswendig.",
+          "lit": "Sie wollte Lena anrufen, aber das Handy hatte keinen Strom, sie konnte sich nicht einmal an Lenas Nummer erinnern."
+        },
+        {
+          "id": "h5-st17-10",
           "zh": "她想顺着来的路走回去，可是胡同不是直的，绕来绕去，她又回到了刚才的地方。",
           "words": [
             "她|ta1",
@@ -12558,7 +12614,7 @@
           "lit": "Sie wollte den Weg, den sie gekommen war, entlang zurückgehen, aber die Gassen waren nicht gerade, sie ging herum und herum und kam wieder an den Ort von eben zurück."
         },
         {
-          "id": "h5-st17-10",
+          "id": "h5-st17-11",
           "zh": "这时候，一位拿着扇子的老人慢慢地朝她走了过来。",
           "words": [
             "这|zhe4",
@@ -12584,9 +12640,9 @@
           "lit": "In diesem Moment kam ein alter Mann, der einen Fächer hielt, langsam auf sie zugegangen."
         },
         {
-          "id": "h5-st17-11",
+          "id": "h5-st17-12",
           "para": true,
-          "zh": "老人的腿受过伤，行走还有点儿慢，可是他一定要送她出去。",
+          "zh": "老人的腿受过伤，行走还有点儿慢，可是听说她迷路了，他一定要送她出去。",
           "words": [
             "老人|lao3 ren2",
             "的|de5",
@@ -12599,6 +12655,10 @@
             "有点儿|you3 dian3 r5",
             "慢|man4",
             "可是|ke3 shi4",
+            "听说|ting1 shuo1",
+            "她|ta1",
+            "迷路|mi2 lu4",
+            "了|le5",
             "他|ta1",
             "一定|yi2 ding4",
             "要|yao4",
@@ -12606,12 +12666,12 @@
             "她|ta1",
             "出去|chu1 qu4"
           ],
-          "spoken": "lao3 ren2/de5/tui3/shou4/guo5/shang1 , xing2 zou3/hai2/you2 dian3 r5/man4 , ke3 shi4/ta1/yi2 ding4/yao4/song4/ta1/chu1 qu5 .",
-          "de": "Der alte Mann hatte sich am Bein verletzt und ging noch etwas langsam, aber er bestand darauf, sie hinauszubringen.",
-          "lit": "Das Bein des alten Mannes war verletzt worden, das Gehen war noch etwas langsam, aber er wollte sie unbedingt hinausbringen."
+          "spoken": "lao3 ren2/de5/tui3/shou4/guo5/shang1 , xing2 zou3/hai2/you2 dian3 r5/man4 , ke3 shi4/ting1 shuo1/ta1/mi2 lu4/le5 , ta1/yi2 ding4/yao4/song4/ta1/chu1 qu5 .",
+          "de": "Der alte Mann hatte sich am Bein verletzt und ging noch etwas langsam, aber als er hörte, dass sie sich verlaufen hatte, bestand er darauf, sie hinauszubringen.",
+          "lit": "Das Bein des alten Mannes war verletzt gewesen, er ging noch etwas langsam, aber als er hörte, dass sie sich verlaufen hatte, wollte er sie unbedingt hinausbringen."
         },
         {
-          "id": "h5-st17-12",
+          "id": "h5-st17-13",
           "zh": "他们沿着胡同走了很久，老人一边扇扇子，一边给她介绍哪个院子有多少年了。",
           "words": [
             "他们|ta1 men5",
@@ -12642,7 +12702,7 @@
           "lit": "Sie gingen lange entlang der Gassen, der alte Mann fächelte mit dem Fächer und stellte ihr dabei vor, wie viele Jahre welcher Hof hatte."
         },
         {
-          "id": "h5-st17-13",
+          "id": "h5-st17-14",
           "zh": "最后，他们走到了一条大街上，老人在一家包子店门口停了下来。这家店的名字，妹妹在播客里听过很多次。",
           "words": [
             "最后|zui4 hou4",
@@ -12685,7 +12745,7 @@
           "lit": "Zuletzt gingen sie bis auf eine große Straße, der alte Mann hielt vor der Tür eines Baozi-Ladens an. Den Namen dieses Ladens hatte die jüngere Schwester im Podcast viele Male gehört."
         },
         {
-          "id": "h5-st17-14",
+          "id": "h5-st17-15",
           "para": true,
           "zh": "店里的人一看见他们，就跑了出来。妹妹认出来了，是浩然！",
           "words": [
@@ -12712,7 +12772,7 @@
           "lit": "Sobald die Person im Laden sie sah, lief sie heraus. Die jüngere Schwester erkannte es: Es war Haoran!"
         },
         {
-          "id": "h5-st17-15",
+          "id": "h5-st17-16",
           "zh": "原来，老人是浩然的爸爸。过年的时候，丽娜给他看过妹妹的照片，所以他一眼就认出了她。",
           "words": [
             "原来|yuan2 lai2",
@@ -12747,8 +12807,8 @@
           "lit": "Es stellte sich heraus, der alte Mann war Haorans Vater. Zum Neujahr hatte Lena ihm Fotos der jüngeren Schwester gezeigt, deshalb hatte er sie mit einem Blick erkannt."
         },
         {
-          "id": "h5-st17-16",
-          "zh": "那天晚上，妹妹告诉丽娜，以后在胡同里，她不再只跟着手机走了。",
+          "id": "h5-st17-17",
+          "zh": "那天晚上，妹妹告诉丽娜，以后在胡同里，她不再只跟着手机走了，不认识路的时候，她就开口问别人。",
           "words": [
             "那|na4",
             "天|tian1",
@@ -12768,11 +12828,22 @@
             "着|zhe5",
             "手机|shou3 ji1",
             "走|zou3",
-            "了|le5"
+            "了|le5",
+            "不|bu4",
+            "认识|ren4 shi5",
+            "路|lu4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "就|jiu4",
+            "开|kai1",
+            "口|kou3",
+            "问|wen4",
+            "别人|bie2 ren2"
           ],
-          "spoken": "na4/tian1/wan3 shang5 , mei4 mei5/gao4 su5/li4 na4 , yi3 hou4/zai4/hu2 tong4/li3 , ta1/bu2/zai4/zhi3/gen1/zhe5/shou3 ji1/zou3/le5 .",
-          "de": "An dem Abend sagte die Schwester zu Lena, in den Hutongs werde sie künftig nicht mehr nur dem Handy folgen.",
-          "lit": "An jenem Abend sagte die jüngere Schwester Lena, künftig in den Gassen gehe sie nicht mehr nur dem Handy nach."
+          "spoken": "na4/tian1/wan3 shang5 , mei4 mei5/gao4 su5/li4 na4 , yi3 hou4/zai4/hu2 tong4/li5 , ta1/bu2/zai4/zhi3/gen1/zhe5/shou3 ji1/zou3/le5 , bu2/ren4 shi5/lu4/de5/shi2 hou5 , ta1/jiu4/kai1/kou3/wen4/bie2 ren2 .",
+          "de": "An dem Abend sagte die Schwester zu Lena, in den Hutongs werde sie künftig nicht mehr nur dem Handy folgen; wenn sie den Weg nicht kenne, frage sie einfach.",
+          "lit": "An jenem Abend sagte die Schwester zu Lena, künftig in den Gassen gehe sie nicht mehr nur dem Handy nach, wenn sie den Weg nicht kenne, mache sie den Mund auf und frage andere."
         }
       ],
       "questions": [
@@ -12867,11 +12938,11 @@
             "Es regnete stark."
           ],
           "answer": 0,
-          "at": "h5-st17-09"
+          "at": "h5-st17-10"
         },
         {
           "type": "gap",
-          "line": "h5-st17-10",
+          "line": "h5-st17-11",
           "gap": 12,
           "wrong": [
             "沿|yan2",
@@ -12886,12 +12957,12 @@
             "Er suchte selbst den Weg."
           ],
           "answer": 0,
-          "at": "h5-st17-11"
+          "at": "h5-st17-12"
         },
         {
           "type": "zh",
-          "from": "h5-st17-11",
-          "at": "h5-st17-13",
+          "from": "h5-st17-12",
+          "at": "h5-st17-14",
           "q": {
             "id": "h5-st17-q2",
             "zh": "老人怎么帮妹妹？",
@@ -12968,12 +13039,12 @@
             "Xinyi"
           ],
           "answer": 0,
-          "at": "h5-st17-14"
+          "at": "h5-st17-15"
         },
         {
           "type": "zh",
-          "from": "h5-st17-14",
-          "at": "h5-st17-16",
+          "from": "h5-st17-15",
+          "at": "h5-st17-17",
           "q": {
             "id": "h5-st17-q3",
             "zh": "浩然的爸爸怎么认出了妹妹？",
@@ -13047,7 +13118,7 @@
             "Sie kauft sich ein neues Handy."
           ],
           "answer": 0,
-          "at": "h5-st17-16"
+          "at": "h5-st17-17"
         }
       ],
       "reviewed": {
@@ -13096,7 +13167,7 @@
         },
         {
           "id": "h5-st18-02",
-          "zh": "城墙上的路很宽，旁边的牌子上写有城墙的长度：十三点七公里。",
+          "zh": "城墙上的路很宽，可以同时骑好几辆自行车，旁边的牌子上写有城墙的长度：十三点七公里。",
           "words": [
             "城|cheng2",
             "墙|qiang2",
@@ -13105,6 +13176,13 @@
             "路|lu4",
             "很|hen3",
             "宽|kuan1",
+            "可以|ke3 yi3",
+            "同时|tong2 shi2",
+            "骑|qi2",
+            "好|hao3",
+            "几|ji3",
+            "辆|liang4",
+            "自行车|zi4 xing2 che1",
             "旁边|pang2 bian1",
             "的|de5",
             "牌子|pai2 zi5",
@@ -13121,9 +13199,9 @@
             "七|qi1",
             "公里|gong1 li3"
           ],
-          "spoken": "cheng2/qiang2/shang5/de5/lu4/hen3/kuan1 , pang2 bian1/de5/pai2 zi5/shang5/xie2/you3/cheng2/qiang2/de5/chang2 du4 : shi2/san1/dian3/qi1/gong1 li3 .",
-          "de": "Der Weg oben war breit, und auf einem Schild daneben stand die Länge der Mauer: 13,7 Kilometer.",
-          "lit": "Der Weg auf der Stadtmauer war sehr breit, auf dem Schild daneben stand die Länge der Stadtmauer: dreizehn Komma sieben Kilometer."
+          "spoken": "cheng2/qiang2/shang5/de5/lu4/hen3/kuan1 , ke2 yi3/tong2 shi2/qi2/hao2/ji3/liang4/zi4 xing2 che1 , pang2 bian1/de5/pai2 zi5/shang5/xie2/you3/cheng2/qiang2/de5/chang2 du4 : shi2/san1/dian3/qi1/gong1 li3 .",
+          "de": "Der Weg oben war so breit, dass mehrere Fahrräder nebeneinander fahren konnten, und auf einem Schild daneben stand die Länge der Mauer: 13,7 Kilometer.",
+          "lit": "Der Weg auf der Mauer war sehr breit, man konnte gleichzeitig mehrere Fahrräder fahren, auf dem Schild daneben stand die Länge der Mauer: dreizehn Komma sieben Kilometer."
         },
         {
           "id": "h5-st18-03",
@@ -13206,6 +13284,34 @@
         },
         {
           "id": "h5-st18-06",
+          "zh": "傍晚的风很凉快，城墙下面的街上，有人在散步，有人在跳舞。",
+          "words": [
+            "傍晚|bang4 wan3",
+            "的|de5",
+            "风|feng1",
+            "很|hen3",
+            "凉快|liang2 kuai5",
+            "城|cheng2",
+            "墙|qiang2",
+            "下面|xia4 mian4",
+            "的|de5",
+            "街|jie1",
+            "上|shang4",
+            "有|you3",
+            "人|ren2",
+            "在|zai4",
+            "散步|san4 bu4",
+            "有|you3",
+            "人|ren2",
+            "在|zai4",
+            "跳舞|tiao4 wu3"
+          ],
+          "spoken": "bang4 wan3/de5/feng1/hen3/liang2 kuai5 , cheng2/qiang2/xia4 mian5/de5/jie1/shang5 , you3/ren2/zai4/san4 bu4 , you3/ren2/zai4/tiao4 wu3 .",
+          "de": "Der Abendwind war angenehm kühl, und auf den Straßen unter der Mauer gingen die einen spazieren, andere tanzten.",
+          "lit": "Der Wind am Abend war sehr kühl, auf den Straßen unter der Stadtmauer gingen manche spazieren, manche tanzten."
+        },
+        {
+          "id": "h5-st18-07",
           "zh": "欣怡告诉妹妹，这道城墙有六百多年了，下面还有一道更古老的墙。",
           "words": [
             "欣怡|xin1 yi2",
@@ -13236,9 +13342,9 @@
           "lit": "Xinyi sagte der jüngeren Schwester, diese Stadtmauer habe über sechshundert Jahre, unten gebe es noch eine noch ältere Mauer."
         },
         {
-          "id": "h5-st18-07",
+          "id": "h5-st18-08",
           "para": true,
-          "zh": "骑到一半的时候，已经快九点了，城墙上的灯都亮了起来。",
+          "zh": "骑到一半的时候，已经快九点了，城墙上的灯都亮了起来，看起来比白天更美。",
           "words": [
             "骑|qi2",
             "到|dao4",
@@ -13258,14 +13364,20 @@
             "都|dou1",
             "亮|liang4",
             "了|le5",
-            "起来|qi3 lai2"
+            "起来|qi3 lai2",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "比|bi3",
+            "白天|bai2 tian1",
+            "更|geng4",
+            "美|mei3"
           ],
-          "spoken": "qi2/dao4/yi2 ban4/de5/shi2 hou5 , yi3 jing1/kuai4/jiu2/dian3/le5 , cheng2/qiang2/shang5/de5/deng1/dou1/liang4/le5/qi3 lai5 .",
-          "de": "Als sie die Hälfte geschafft hatten, war es schon fast neun, und auf der Mauer gingen überall die Lichter an.",
-          "lit": "Als sie bis zur Hälfte gefahren waren, war es schon fast neun Uhr, die Lampen auf der Stadtmauer wurden alle hell."
+          "spoken": "qi2/dao4/yi2 ban4/de5/shi2 hou5 , yi3 jing1/kuai4/jiu2/dian3/le5 , cheng2/qiang2/shang5/de5/deng1/dou1/liang4/le5/qi3 lai5 , kan4/qi3 lai5/bi3/bai2 tian1/geng4/mei3 .",
+          "de": "Als sie die Hälfte geschafft hatten, war es schon fast neun, und auf der Mauer gingen überall die Lichter an; sie sah noch schöner aus als am Tag.",
+          "lit": "Als sie bis zur Hälfte gefahren waren, war es schon fast neun, die Lichter auf der Mauer gingen alle an, es sah noch schöner aus als am Tag."
         },
         {
-          "id": "h5-st18-08",
+          "id": "h5-st18-09",
           "zh": "丽娜和欣怡累得骑不动了，只好停下来休息。",
           "words": [
             "丽娜|li4 na4",
@@ -13287,8 +13399,8 @@
           "lit": "Lena und Xinyi waren so müde, dass sie nicht mehr fahren konnten, sie konnten nur anhalten und sich ausruhen."
         },
         {
-          "id": "h5-st18-09",
-          "zh": "妹妹比丽娜高半个头，腿也长，一点儿也不累。",
+          "id": "h5-st18-10",
+          "zh": "妹妹比丽娜高半个头，腿也长，骑了七公里，一点儿也不累，还在前面等她们。",
           "words": [
             "妹妹|mei4 mei5",
             "比|bi3",
@@ -13300,19 +13412,28 @@
             "腿|tui3",
             "也|ye3",
             "长|chang2",
+            "骑|qi2",
+            "了|le5",
+            "七|qi1",
+            "公里|gong1 li3",
             "一点儿|yi4 dian3 r5",
             "也|ye3",
             "不|bu4",
-            "累|lei4"
+            "累|lei4",
+            "还|hai2",
+            "在|zai4",
+            "前面|qian2 mian4",
+            "等|deng3",
+            "她们|ta1 men5"
           ],
-          "spoken": "mei4 mei5/bi3/li4 na4/gao1/ban4/ge5/tou2 , tui2/ye3/chang2 , yi4 dian2 r5/ye3/bu2/lei4 .",
-          "de": "Die Schwester ist einen halben Kopf größer als Lena, hat lange Beine und war kein bisschen müde.",
-          "lit": "Die jüngere Schwester ist einen halben Kopf größer als Lena, auch die Beine sind lang, sie war kein bisschen müde."
+          "spoken": "mei4 mei5/bi3/li4 na4/gao1/ban4/ge5/tou2 , tui2/ye3/chang2 , qi2/le5/qi1/gong1 li3 , yi4 dian2 r5/ye3/bu2/lei4 , hai2/zai4/qian2 mian5/deng3/ta1 men5 .",
+          "de": "Die Schwester ist einen halben Kopf größer als Lena und hat lange Beine; nach sieben Kilometern war sie kein bisschen müde und wartete vorne auf die beiden.",
+          "lit": "Die Schwester ist einen halben Kopf größer als Lena, ihre Beine sind auch lang, sie war sieben Kilometer gefahren, überhaupt nicht müde und wartete noch vorne auf sie."
         },
         {
-          "id": "h5-st18-10",
+          "id": "h5-st18-11",
           "para": true,
-          "zh": "她想了想，在旁边用两辆车换了一辆两个人一起骑的自行车。",
+          "zh": "她想了想，在旁边租车的地方用两辆车换了一辆两个人一起骑的自行车。",
           "words": [
             "她|ta1",
             "想|xiang3",
@@ -13320,6 +13441,10 @@
             "想|xiang3",
             "在|zai4",
             "旁边|pang2 bian1",
+            "租|zu1",
+            "车|che1",
+            "的|de5",
+            "地方|di4 fang5",
             "用|yong4",
             "两|liang3",
             "辆|liang4",
@@ -13336,12 +13461,12 @@
             "的|de5",
             "自行车|zi4 xing2 che1"
           ],
-          "spoken": "ta1/xiang3/le5/xiang3 , zai4/pang2 bian1/yong4/liang3/liang4/che1/huan4/le5/yi2/liang4/liang3/ge5/ren2/yi4 qi3/qi2/de5/zi4 xing2 che1 .",
-          "de": "Sie überlegte kurz und tauschte daneben zwei Räder gegen ein Fahrrad für zwei.",
-          "lit": "Sie dachte kurz nach und tauschte daneben zwei Fahrzeuge gegen ein Fahrrad, auf dem zwei Leute zusammen fahren."
+          "spoken": "ta1/xiang3/le5/xiang3 , zai4/pang2 bian1/zu1/che1/de5/di4 fang5/yong4/liang3/liang4/che1/huan4/le5/yi2/liang4/liang3/ge5/ren2/yi4 qi3/qi2/de5/zi4 xing2 che1 .",
+          "de": "Sie überlegte kurz und tauschte beim Verleih daneben zwei Räder gegen ein Fahrrad für zwei.",
+          "lit": "Sie überlegte und tauschte an der Stelle daneben, wo man Räder mietet, zwei Räder gegen ein Fahrrad, auf dem zwei Leute zusammen fahren."
         },
         {
-          "id": "h5-st18-11",
+          "id": "h5-st18-12",
           "zh": "她在前面骑，一会儿带丽娜，一会儿带欣怡，没坐在后面的人就骑着车慢慢跟着。",
           "words": [
             "她|ta1",
@@ -13374,8 +13499,8 @@
           "lit": "Sie fuhr vorne, bald nahm sie Lena mit, bald Xinyi; die Person, die nicht hinten saß, fuhr Rad und folgte langsam."
         },
         {
-          "id": "h5-st18-12",
-          "zh": "就这样，三个人一起骑完了后面的七公里。",
+          "id": "h5-st18-13",
+          "zh": "就这样，三个人一起骑完了后面的七公里，大家都忘了累。",
           "words": [
             "就|jiu4",
             "这样|zhe4 yang4",
@@ -13389,16 +13514,21 @@
             "后面|hou4 mian4",
             "的|de5",
             "七|qi1",
-            "公里|gong1 li3"
+            "公里|gong1 li3",
+            "大家|da4 jia1",
+            "都|dou1",
+            "忘|wang4",
+            "了|le5",
+            "累|lei4"
           ],
-          "spoken": "jiu4/zhe4 yang4 , san1/ge5/ren2/yi4 qi3/qi2/wan2/le5/hou4 mian5/de5/qi1/gong1 li3 .",
-          "de": "So fuhren die drei zusammen die übrigen sieben Kilometer.",
-          "lit": "Auf diese Weise fuhren die drei Personen zusammen die hinteren sieben Kilometer zu Ende."
+          "spoken": "jiu4/zhe4 yang4 , san1/ge5/ren2/yi4 qi3/qi2/wan2/le5/hou4 mian5/de5/qi1/gong1 li3 , da4 jia1/dou1/wang4/le5/lei4 .",
+          "de": "So fuhren die drei zusammen die übrigen sieben Kilometer, und alle vergaßen, wie müde sie waren.",
+          "lit": "So sind die drei zusammen die hinteren sieben Kilometer zu Ende gefahren, alle haben die Müdigkeit vergessen."
         },
         {
-          "id": "h5-st18-13",
+          "id": "h5-st18-14",
           "para": true,
-          "zh": "回到南门的时候，已经十点多了。",
+          "zh": "回到南门的时候，已经十点多了，租车的地方马上就要关门了。",
           "words": [
             "回|hui2",
             "到|dao4",
@@ -13410,14 +13540,24 @@
             "十|shi2",
             "点|dian3",
             "多|duo1",
+            "了|le5",
+            "租|zu1",
+            "车|che1",
+            "的|de5",
+            "地方|di4 fang5",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "要|yao4",
+            "关|guan1",
+            "门|men2",
             "了|le5"
           ],
-          "spoken": "hui2/dao4/nan2/men2/de5/shi2 hou5 , yi3 jing1/shi2/dian3/duo1/le5 .",
-          "de": "Als sie wieder am Südtor waren, war es schon nach zehn.",
-          "lit": "Als sie zum Südtor zurückkamen, war es schon nach zehn Uhr."
+          "spoken": "hui2/dao4/nan2/men2/de5/shi2 hou5 , yi3 jing1/shi2/dian3/duo1/le5 , zu1/che1/de5/di4 fang5/ma3 shang4/jiu4/yao4/guan1/men2/le5 .",
+          "de": "Als sie wieder am Südtor waren, war es schon nach zehn, und der Fahrradverleih machte gleich zu.",
+          "lit": "Als sie zum Südtor zurückkamen, war es schon nach zehn, der Ort, wo man Räder mietet, machte gleich zu."
         },
         {
-          "id": "h5-st18-14",
+          "id": "h5-st18-15",
           "zh": "丽娜算了算，今天妹妹一个人骑了将近二十公里。",
           "words": [
             "丽娜|li4 na4",
@@ -13441,7 +13581,30 @@
           "lit": "Lena rechnete kurz, heute war die jüngere Schwester allein fast zwanzig Kilometer gefahren."
         },
         {
-          "id": "h5-st18-15",
+          "id": "h5-st18-16",
+          "zh": "欣怡的腿已经酸得不行了，丽娜的手也有点儿疼。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "腿|tui3",
+            "已经|yi3 jing1",
+            "酸|suan1",
+            "得|de5",
+            "不行|bu4 xing2",
+            "了|le5",
+            "丽娜|li4 na4",
+            "的|de5",
+            "手|shou3",
+            "也|ye3",
+            "有点儿|you3 dian3 r5",
+            "疼|teng2"
+          ],
+          "spoken": "xin1 yi2/de5/tui2/yi3 jing1/suan1/de5/bu4 xing2/le5 , li4 na4/de5/shou2/ye2/you2 dian3 r5/teng2 .",
+          "de": "Xinyi taten die Beine furchtbar weh, und Lena auch ein wenig die Hände.",
+          "lit": "Xinyis Beine waren schon unerträglich steif, Lenas Hände taten auch etwas weh."
+        },
+        {
+          "id": "h5-st18-17",
           "zh": "妹妹却说这不算远：骑在古老的城墙上，看着城里的灯，她一点儿都不想停下来。明天她还想再骑一次。",
           "words": [
             "妹妹|mei4 mei5",
@@ -13485,7 +13648,7 @@
           "lit": "Die jüngere Schwester aber sagte, es sei kein bisschen weit: Auf der alten Stadtmauer fahrend und die Lampen in der Stadt anschauend, wolle sie kein bisschen anhalten. Morgen wolle sie noch einmal fahren."
         },
         {
-          "id": "h5-st18-16",
+          "id": "h5-st18-18",
           "zh": "丽娜和欣怡互相看了一眼，连忙说：今天她说什么就是什么，可是明天大家坐车。",
           "words": [
             "丽娜|li4 na4",
@@ -13616,12 +13779,12 @@
             "Sie ist die längste der Welt."
           ],
           "answer": 0,
-          "at": "h5-st18-06"
+          "at": "h5-st18-07"
         },
         {
           "type": "zh",
-          "from": "h5-st18-07",
-          "at": "h5-st18-09",
+          "from": "h5-st18-08",
+          "at": "h5-st18-10",
           "q": {
             "id": "h5-st18-q2",
             "zh": "骑到一半的时候，发生了什么？",
@@ -13697,7 +13860,7 @@
             "Sie mietete noch drei Fahrräder."
           ],
           "answer": 0,
-          "at": "h5-st18-10"
+          "at": "h5-st18-11"
         },
         {
           "q": "Wen nahm sie mit?",
@@ -13707,7 +13870,7 @@
             "niemanden"
           ],
           "answer": 0,
-          "at": "h5-st18-11"
+          "at": "h5-st18-12"
         },
         {
           "q": "Wie weit war die Schwester an diesem Tag gefahren?",
@@ -13717,12 +13880,12 @@
             "vierzehn Kilometer"
           ],
           "answer": 0,
-          "at": "h5-st18-14"
+          "at": "h5-st18-15"
         },
         {
           "type": "zh",
-          "from": "h5-st18-13",
-          "at": "h5-st18-16",
+          "from": "h5-st18-14",
+          "at": "h5-st18-18",
           "q": {
             "id": "h5-st18-q3",
             "zh": "回到南门以后，丽娜和欣怡说了什么？",
@@ -13814,7 +13977,7 @@
         },
         {
           "id": "h5-st19-02",
-          "zh": "欣怡用自己的手机给她打了好几次，可是一直没有人接。",
+          "zh": "欣怡用自己的手机给她打了好几次，电话是通的，可是一直没有人接。",
           "words": [
             "欣怡|xin1 yi2",
             "用|yong4",
@@ -13828,15 +13991,19 @@
             "好|hao3",
             "几|ji3",
             "次|ci4",
+            "电话|dian4 hua4",
+            "是|shi4",
+            "通|tong1",
+            "的|de5",
             "可是|ke3 shi4",
             "一直|yi4 zhi2",
             "没有|mei2 you3",
             "人|ren2",
             "接|jie1"
           ],
-          "spoken": "xin1 yi2/yong4/zi4 ji3/de5/shou3 ji1/gei3/ta1/da3/le5/hao2/ji3/ci4 , ke3 shi4/yi4 zhi2/mei2 you3/ren2/jie1 .",
-          "de": "Xinyi rief sie mit ihrem eigenen Handy mehrmals an, aber niemand nahm ab.",
-          "lit": "Xinyi rief sie mit ihrem eigenen Handy mehrmals an, aber es nahm die ganze Zeit niemand ab."
+          "spoken": "xin1 yi2/yong4/zi4 ji3/de5/shou3 ji1/gei3/ta1/da3/le5/hao2/ji3/ci4 , dian4 hua4/shi4/tong1/de5 , ke3 shi4/yi4 zhi2/mei2 you3/ren2/jie1 .",
+          "de": "Xinyi rief sie mit ihrem eigenen Handy mehrmals an; es klingelte, aber niemand nahm ab.",
+          "lit": "Xinyi rief sie mit ihrem eigenen Handy mehrmals an, die Verbindung kam zustande, aber die ganze Zeit nahm niemand ab."
         },
         {
           "id": "h5-st19-03",
@@ -13869,11 +14036,44 @@
         },
         {
           "id": "h5-st19-04",
-          "zh": "司机师傅说，晚上再上山太危险了，明天早上再来找吧。",
+          "zh": "她记得，下山以前，她坐在沙子上拍过照片，手机可能就是那时候掉的。",
+          "words": [
+            "她|ta1",
+            "记得|ji4 de5",
+            "下|xia4",
+            "山|shan1",
+            "以前|yi3 qian2",
+            "她|ta1",
+            "坐|zuo4",
+            "在|zai4",
+            "沙子|sha1 zi5",
+            "上|shang4",
+            "拍|pai1",
+            "过|guo5",
+            "照片|zhao4 pian4",
+            "手机|shou3 ji1",
+            "可能|ke3 neng2",
+            "就是|jiu4 shi4",
+            "那|na4",
+            "时候|shi2 hou5",
+            "掉|diao4",
+            "的|de5"
+          ],
+          "spoken": "ta1/ji4 de5 , xia4/shan1/yi3 qian2 , ta1/zuo4/zai4/sha1 zi5/shang4/pai1/guo5/zhao4 pian4 , shou3 ji1/ke3 neng2/jiu4 shi4/na4/shi2 hou5/diao4/de5 .",
+          "de": "Sie wusste noch, dass sie vor dem Abstieg im Sand gesessen und Fotos gemacht hatte; vielleicht war das Handy da herausgefallen.",
+          "lit": "Sie erinnerte sich, bevor sie den Berg hinuntergingen, hatte sie im Sand gesessen und Fotos gemacht, das Handy war vielleicht gerade dann heruntergefallen."
+        },
+        {
+          "id": "h5-st19-05",
+          "zh": "司机师傅说，天已经晚了，晚上再上山太危险了，沙子里什么也看不见，明天早上再来找吧。",
           "words": [
             "司机|si1 ji1",
             "师傅|shi1 fu5",
             "说|shuo1",
+            "天|tian1",
+            "已经|yi3 jing1",
+            "晚|wan3",
+            "了|le5",
             "晚上|wan3 shang5",
             "再|zai4",
             "上|shang4",
@@ -13881,6 +14081,12 @@
             "太|tai4",
             "危险|wei1 xian3",
             "了|le5",
+            "沙子|sha1 zi5",
+            "里|li3",
+            "什么|shen2 me5",
+            "也|ye3",
+            "看|kan4",
+            "不见|bu2 jian4",
             "明天|ming2 tian1",
             "早上|zao3 shang5",
             "再|zai4",
@@ -13888,12 +14094,12 @@
             "找|zhao3",
             "吧|ba5"
           ],
-          "spoken": "si1 ji1/shi1 fu5/shuo1 , wan3 shang5/zai4/shang4/shan1/tai4/wei1 xian3/le5 , ming2 tian1/zao3 shang5/zai4/lai2/zhao3/ba5 .",
-          "de": "Der Fahrer sagte, nachts noch einmal auf den Berg sei zu gefährlich, sie sollten morgen früh wiederkommen.",
-          "lit": "Der Meister Fahrer sagte, am Abend wieder auf den Berg zu gehen sei zu gefährlich, morgen früh solle man wiederkommen und suchen."
+          "spoken": "si1 ji1/shi1 fu5/shuo1 , tian1/yi3 jing1/wan3/le5 , wan3 shang5/zai4/shang4/shan1/tai4/wei1 xian3/le5 , sha1 zi5/li3/shen2 me5/ye3/kan4/bu2 jian4 , ming2 tian1/zao3 shang5/zai4/lai2/zhao3/ba5 .",
+          "de": "Der Fahrer sagte, es sei schon spät; nachts noch einmal auf den Berg sei zu gefährlich, im Sand sehe man ja nichts, sie sollten morgen früh wiederkommen.",
+          "lit": "Der Fahrer sagte, es ist schon spät, abends noch einmal auf den Berg zu gehen ist zu gefährlich, im Sand sieht man nichts, kommt morgen früh wieder und sucht."
         },
         {
-          "id": "h5-st19-05",
+          "id": "h5-st19-06",
           "zh": "那天晚上，丽娜一直在想那些照片，很久都没睡着。",
           "words": [
             "那|na4",
@@ -13917,7 +14123,7 @@
           "lit": "An jenem Abend dachte Lena die ganze Zeit an jene Fotos, sie schlief lange nicht ein."
         },
         {
-          "id": "h5-st19-06",
+          "id": "h5-st19-07",
           "para": true,
           "zh": "星期二早上六点，她们又登上了鸣沙山。",
           "words": [
@@ -13938,8 +14144,8 @@
           "lit": "Dienstagmorgen um sechs Uhr stiegen sie wieder auf den Mingsha-Berg."
         },
         {
-          "id": "h5-st19-07",
-          "zh": "沙子还很凉，昨天她们在沙子上划的名字，已经被风吹没了。",
+          "id": "h5-st19-08",
+          "zh": "沙子还很凉，昨天她们在沙子上划的名字，已经被风吹没了，就像从来没有写过一样。",
           "words": [
             "沙子|sha1 zi5",
             "还|hai2",
@@ -13958,21 +14164,34 @@
             "风|feng1",
             "吹|chui1",
             "没|mei2",
-            "了|le5"
+            "了|le5",
+            "就|jiu4",
+            "像|xiang4",
+            "从来|cong2 lai2",
+            "没有|mei2 you3",
+            "写|xie3",
+            "过|guo5",
+            "一样|yi2 yang4"
           ],
-          "spoken": "sha1 zi5/hai2/hen3/liang2 , zuo2 tian1/ta1 men5/zai4/sha1 zi5/shang4/hua2/de5/ming2 zi5 , yi3 jing1/bei4/feng1/chui1/mei2/le5 .",
-          "de": "Der Sand war noch kühl, und der Wind hatte die Namen, die sie gestern in den Sand geschrieben hatten, schon verweht.",
-          "lit": "Der Sand war noch sehr kühl, die Namen, die sie gestern in den Sand gezogen hatten, waren schon vom Wind weggeblasen."
+          "spoken": "sha1 zi5/hai2/hen3/liang2 , zuo2 tian1/ta1 men5/zai4/sha1 zi5/shang4/hua2/de5/ming2 zi5 , yi3 jing1/bei4/feng1/chui1/mei2/le5 , jiu4/xiang4/cong2 lai2/mei2 you2/xie3/guo5/yi2 yang4 .",
+          "de": "Der Sand war noch kühl, und der Wind hatte die Namen, die sie gestern in den Sand geschrieben hatten, schon verweht, als hätte es sie nie gegeben.",
+          "lit": "Der Sand war noch sehr kühl, die Namen, die sie gestern in den Sand gezogen hatten, waren schon vom Wind weggeblasen, so als wären sie nie geschrieben worden."
         },
         {
-          "id": "h5-st19-08",
-          "zh": "四周到处都是沙子，丽娜不知道应该从哪儿开始找。",
+          "id": "h5-st19-09",
+          "zh": "四周到处都是沙子，前后左右看起来都一样，丽娜不知道应该从哪儿开始找。",
           "words": [
             "四周|si4 zhou1",
             "到处|dao4 chu4",
             "都|dou1",
             "是|shi4",
             "沙子|sha1 zi5",
+            "前后|qian2 hou4",
+            "左右|zuo3 you4",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "都|dou1",
+            "一样|yi2 yang4",
             "丽娜|li4 na4",
             "不|bu4",
             "知道|zhi1 dao4",
@@ -13982,12 +14201,12 @@
             "开始|kai1 shi3",
             "找|zhao3"
           ],
-          "spoken": "si4 zhou1/dao4 chu4/dou1/shi4/sha1 zi5 , li4 na4/bu4/zhi1 dao4/ying1 gai1/cong2/na3 r5/kai1 shi2/zhao3 .",
-          "de": "Ringsum war nur Sand, und Lena wusste nicht, wo sie mit dem Suchen anfangen sollte.",
-          "lit": "Ringsum war überall Sand, Lena wusste nicht, von wo sie anfangen sollte zu suchen."
+          "spoken": "si4 zhou1/dao4 chu4/dou1/shi4/sha1 zi5 , qian2 hou4/zuo3 you4/kan4/qi3 lai5/dou1/yi2 yang4 , li4 na4/bu4/zhi1 dao4/ying1 gai1/cong2/na3 r5/kai1 shi2/zhao3 .",
+          "de": "Ringsum war nur Sand, in jeder Richtung sah alles gleich aus, und Lena wusste nicht, wo sie mit dem Suchen anfangen sollte.",
+          "lit": "Ringsum war überall Sand, vorn, hinten, links und rechts sah es gleich aus, Lena wusste nicht, wo sie anfangen sollte zu suchen."
         },
         {
-          "id": "h5-st19-09",
+          "id": "h5-st19-10",
           "para": true,
           "zh": "欣怡说：我们按照昨天走的路，慢慢往上找吧。",
           "words": [
@@ -14011,7 +14230,7 @@
           "lit": "Xinyi sagte: Lass uns dem Weg folgen, den wir gestern gegangen sind, und langsam nach oben suchen."
         },
         {
-          "id": "h5-st19-10",
+          "id": "h5-st19-11",
           "zh": "她们找了一个多小时，什么也没找到。太阳出来了，沙子也慢慢热了起来。",
           "words": [
             "她们|ta1 men5",
@@ -14042,8 +14261,8 @@
           "lit": "Sie suchten über eine Stunde, sie fanden nichts. Die Sonne ist herausgekommen, auch der Sand wurde langsam heiß."
         },
         {
-          "id": "h5-st19-11",
-          "zh": "丽娜累得上气不接下气，坐在沙子上，差点儿哭了。",
+          "id": "h5-st19-12",
+          "zh": "丽娜累得上气不接下气，坐在沙子上，差点儿哭了：那些照片，以后再也看不到了。",
           "words": [
             "丽娜|li4 na4",
             "累|lei4",
@@ -14060,14 +14279,23 @@
             "上|shang4",
             "差点儿|cha4 dian3 r5",
             "哭|ku1",
+            "了|le5",
+            "那些|na4 xie1",
+            "照片|zhao4 pian4",
+            "以后|yi3 hou4",
+            "再|zai4",
+            "也|ye3",
+            "看|kan4",
+            "不|bu4",
+            "到|dao4",
             "了|le5"
           ],
-          "spoken": "li4 na4/lei4/de5/shang4/qi4/bu4/jie1/xia4/qi4 , zuo4/zai4/sha1 zi5/shang4 , cha4 dian3 r5/ku1/le5 .",
-          "de": "Lena war völlig außer Atem, setzte sich in den Sand und hätte fast geweint.",
-          "lit": "Lena war so müde, dass der obere Atem nicht an den unteren anschloss, sie saß auf dem Sand und weinte fast."
+          "spoken": "li4 na4/lei4/de5/shang4/qi4/bu4/jie1/xia4/qi4 , zuo4/zai4/sha1 zi5/shang4 , cha4 dian3 r5/ku1/le5 : na4 xie1/zhao4 pian4 , yi3 hou4/zai4/ye3/kan4/bu2/dao4/le5 .",
+          "de": "Lena war völlig außer Atem, setzte sich in den Sand und hätte fast geweint: Die Fotos würde sie nie wiedersehen.",
+          "lit": "Lena war so müde, dass sie keine Luft bekam, sie saß im Sand und hätte fast geweint: Diese Fotos würde sie später nie mehr sehen können."
         },
         {
-          "id": "h5-st19-12",
+          "id": "h5-st19-13",
           "para": true,
           "zh": "就在这个时候，旁边的沙子里忽然有手机响了！",
           "words": [
@@ -14090,7 +14318,7 @@
           "lit": "Gerade in diesem Moment klingelte im Sand daneben plötzlich ein Handy!"
         },
         {
-          "id": "h5-st19-13",
+          "id": "h5-st19-14",
           "zh": "丽娜连忙用手把沙子推开，手机就在下面，上面写着：妈妈。",
           "words": [
             "丽娜|li4 na4",
@@ -14115,7 +14343,7 @@
           "lit": "Lena schob eilig mit der Hand den Sand weg, das Handy war gleich darunter, darauf stand geschrieben: Mama."
         },
         {
-          "id": "h5-st19-14",
+          "id": "h5-st19-15",
           "zh": "妈妈说，妹妹昨天早上就平安到家了，给她发了很多消息，她怎么一直不回复？",
           "words": [
             "妈妈|ma1 ma5",
@@ -14146,7 +14374,7 @@
           "lit": "Die Mutter sagte, die jüngere Schwester sei gestern Morgen schon wohlbehalten zu Hause angekommen, habe ihr viele Nachrichten geschickt, wieso sie die ganze Zeit nicht antworte?"
         },
         {
-          "id": "h5-st19-15",
+          "id": "h5-st19-16",
           "zh": "丽娜笑着说：妈妈，您这个电话打得太及时了！",
           "words": [
             "丽娜|li4 na4",
@@ -14168,7 +14396,7 @@
           "lit": "Lena sagte lachend: Mama, diesen Anruf haben Sie zu rechtzeitig gemacht!"
         },
         {
-          "id": "h5-st19-16",
+          "id": "h5-st19-17",
           "para": true,
           "zh": "回去的路上，欣怡说，鸣沙山这么广，要是妈妈没打电话，她们可能永远也找不到。",
           "words": [
@@ -14197,7 +14425,34 @@
           "lit": "Auf dem Rückweg sagte Xinyi, der Mingsha-Berg sei so weit, wenn die Mutter nicht angerufen hätte, hätten sie es vielleicht für immer nicht gefunden."
         },
         {
-          "id": "h5-st19-17",
+          "id": "h5-st19-18",
+          "zh": "司机师傅听了也笑了，说这个电话比她们找一个小时还有用。",
+          "words": [
+            "司机|si1 ji1",
+            "师傅|shi1 fu5",
+            "听|ting1",
+            "了|le5",
+            "也|ye3",
+            "笑|xiao4",
+            "了|le5",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "电话|dian4 hua4",
+            "比|bi3",
+            "她们|ta1 men5",
+            "找|zhao3",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "还|hai2",
+            "有用|you3 yong4"
+          ],
+          "spoken": "si1 ji1/shi1 fu5/ting1/le5/ye3/xiao4/le5 , shuo1/zhe4 ge5/dian4 hua4/bi3/ta1 men5/zhao3/yi2/ge5/xiao3 shi2/hai2/you3 yong4 .",
+          "de": "Auch der Fahrer lachte, als er es hörte, und meinte, der Anruf habe mehr gebracht als eine Stunde Suchen.",
+          "lit": "Der Fahrer hörte es und lachte auch, er sagte, dieser Anruf sei noch nützlicher gewesen, als dass sie eine Stunde suchten."
+        },
+        {
+          "id": "h5-st19-19",
           "zh": "丽娜把手机放进口袋，又看了一眼：这次她一定不会再把它丢了。",
           "words": [
             "丽娜|li4 na4",
@@ -14247,12 +14502,12 @@
             "Es regnete stark."
           ],
           "answer": 0,
-          "at": "h5-st19-04"
+          "at": "h5-st19-05"
         },
         {
           "type": "zh",
           "from": "h5-st19-01",
-          "at": "h5-st19-05",
+          "at": "h5-st19-06",
           "q": {
             "id": "h5-st19-q1",
             "zh": "那天晚上发生了什么？",
@@ -14327,11 +14582,11 @@
             "Sie waren noch gut zu lesen."
           ],
           "answer": 0,
-          "at": "h5-st19-07"
+          "at": "h5-st19-08"
         },
         {
           "type": "gap",
-          "line": "h5-st19-09",
+          "line": "h5-st19-10",
           "gap": 3,
           "wrong": [
             "关于|guan1 yu2",
@@ -14340,8 +14595,8 @@
         },
         {
           "type": "zh",
-          "from": "h5-st19-09",
-          "at": "h5-st19-11",
+          "from": "h5-st19-10",
+          "at": "h5-st19-12",
           "q": {
             "id": "h5-st19-q2",
             "zh": "找了一个多小时以后，丽娜怎么样了？",
@@ -14424,7 +14679,7 @@
             "Der Fahrer hatte es gefunden."
           ],
           "answer": 0,
-          "at": "h5-st19-12"
+          "at": "h5-st19-13"
         },
         {
           "q": "Wer rief an?",
@@ -14434,12 +14689,12 @@
             "Haoran"
           ],
           "answer": 0,
-          "at": "h5-st19-13"
+          "at": "h5-st19-14"
         },
         {
           "type": "zh",
-          "from": "h5-st19-12",
-          "at": "h5-st19-15",
+          "from": "h5-st19-13",
+          "at": "h5-st19-16",
           "q": {
             "id": "h5-st19-q3",
             "zh": "妈妈为什么给丽娜打电话？",
@@ -14503,7 +14758,7 @@
             "Lena solle ein neues Handy kaufen."
           ],
           "answer": 0,
-          "at": "h5-st19-16"
+          "at": "h5-st19-17"
         }
       ],
       "reviewed": {
@@ -14519,7 +14774,7 @@
       "lines": [
         {
           "id": "h5-st20-01",
-          "zh": "浩然店里的墙上贴有一张纸，上面写着五个措施。",
+          "zh": "浩然店里的墙上贴有一张纸，上面写着五个措施，是上次检查以后他自己写的。",
           "words": [
             "浩然|hao4 ran2",
             "店|dian4",
@@ -14537,11 +14792,20 @@
             "着|zhe5",
             "五|wu3",
             "个|ge4",
-            "措施|cuo4 shi1"
+            "措施|cuo4 shi1",
+            "是|shi4",
+            "上|shang4",
+            "次|ci4",
+            "检查|jian3 cha2",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "写|xie3",
+            "的|de5"
           ],
-          "spoken": "hao4 ran2/dian4/li5/de5/qiang2/shang5/tie1/you3/yi4/zhang1/zhi3 , shang4 mian5/xie3/zhe5/wu3/ge5/cuo4 shi1 .",
-          "de": "In Haorans Laden hängt an der Wand ein Zettel, auf dem fünf Maßnahmen stehen.",
-          "lit": "An der Wand in Haorans Laden ist ein Blatt Papier angeklebt, darauf stehen fünf Maßnahmen geschrieben."
+          "spoken": "hao4 ran2/dian4/li5/de5/qiang2/shang5/tie1/you3/yi4/zhang1/zhi3 , shang4 mian5/xie3/zhe5/wu3/ge5/cuo4 shi1 , shi4/shang4/ci4/jian3 cha2/yi3 hou4/ta1/zi4 ji2/xie3/de5 .",
+          "de": "In Haorans Laden hängt an der Wand ein Zettel mit fünf Maßnahmen, die er nach der letzten Kontrolle selbst aufgeschrieben hat.",
+          "lit": "An der Wand in Haorans Laden klebt ein Blatt Papier, darauf stehen fünf Maßnahmen, die er nach der letzten Kontrolle selbst geschrieben hat."
         },
         {
           "id": "h5-st20-02",
@@ -14577,11 +14841,19 @@
         },
         {
           "id": "h5-st20-03",
-          "zh": "晓雨说过：万一你自己忘了，我就来检查你。",
+          "zh": "晓雨看了以后说过：措施写得不错，可是万一你自己忘了，我就来检查你。",
           "words": [
             "晓雨|xiao3 yu3",
+            "看|kan4",
+            "了|le5",
+            "以后|yi3 hou4",
             "说|shuo1",
             "过|guo5",
+            "措施|cuo4 shi1",
+            "写|xie3",
+            "得|de5",
+            "不错|bu2 cuo4",
+            "可是|ke3 shi4",
             "万一|wan4 yi1",
             "你|ni3",
             "自己|zi4 ji3",
@@ -14593,9 +14865,9 @@
             "检查|jian3 cha2",
             "你|ni3"
           ],
-          "spoken": "xiao2 yu3/shuo1/guo5 : wan4 yi1/ni3/zi4 ji3/wang4/le5 , wo3/jiu4/lai2/jian3 cha2/ni3 .",
-          "de": "Xiaoyu hatte gesagt: Falls du es selbst vergisst, komme ich und kontrolliere dich.",
-          "lit": "Xiaoyu hat gesagt: Falls du selbst es vergisst, komme ich dich kontrollieren."
+          "spoken": "xiao2 yu3/kan4/le5/yi3 hou4/shuo1/guo5 : cuo4 shi1/xie3/de5/bu2 cuo4 , ke3 shi4/wan4 yi1/ni3/zi4 ji3/wang4/le5 , wo3/jiu4/lai2/jian3 cha2/ni3 .",
+          "de": "Xiaoyu hatte sie gelesen und gesagt: Die Maßnahmen sind gut, aber falls du sie selbst vergisst, komme ich und kontrolliere dich.",
+          "lit": "Nachdem Xiaoyu sie gelesen hatte, hatte sie gesagt: Die Maßnahmen sind nicht schlecht geschrieben, aber falls du selbst vergisst, komme ich und kontrolliere dich."
         },
         {
           "id": "h5-st20-04",
@@ -14626,7 +14898,7 @@
         },
         {
           "id": "h5-st20-05",
-          "zh": "浩然笑着说：放心吧，这些措施是我自己写的，我不会忘。",
+          "zh": "浩然笑着说：放心吧，这些措施是我自己写的，每一个字我都记得，我不会忘。",
           "words": [
             "浩然|hao4 ran2",
             "笑|xiao4",
@@ -14641,23 +14913,34 @@
             "自己|zi4 ji3",
             "写|xie3",
             "的|de5",
+            "每|mei3",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "我|wo3",
+            "都|dou1",
+            "记得|ji4 de5",
             "我|wo3",
             "不|bu4",
             "会|hui4",
             "忘|wang4"
           ],
-          "spoken": "hao4 ran2/xiao4/zhe5/shuo1 : fang4 xin1/ba5 , zhe4 xie1/cuo4 shi1/shi4/wo3/zi4 ji2/xie3/de5 , wo3/bu2/hui4/wang4 .",
-          "de": "Haoran lachte: Keine Sorge, die Maßnahmen habe ich doch selbst geschrieben, die vergesse ich nicht.",
-          "lit": "Haoran sagte lachend: Sei beruhigt, diese Maßnahmen habe ich selbst geschrieben, ich werde sie nicht vergessen."
+          "spoken": "hao4 ran2/xiao4/zhe5/shuo1 : fang4 xin1/ba5 , zhe4 xie1/cuo4 shi1/shi4/wo3/zi4 ji2/xie3/de5 , mei3/yi2/ge5/zi4/wo3/dou1/ji4 de5 , wo3/bu2/hui4/wang4 .",
+          "de": "Haoran lachte: Keine Sorge, die Maßnahmen habe ich doch selbst geschrieben, ich kenne jedes Wort, die vergesse ich nicht.",
+          "lit": "Haoran sagte lachend: Sei beruhigt, diese Maßnahmen habe ich selbst geschrieben, an jedes Zeichen erinnere ich mich, ich vergesse sie nicht."
         },
         {
           "id": "h5-st20-06",
-          "zh": "晓雨没有说什么，直接走进厨房，打开了那个大冰箱。",
+          "zh": "晓雨没有说什么，也没有坐下，直接走进厨房，打开了那个大冰箱。",
           "words": [
             "晓雨|xiao3 yu3",
             "没有|mei2 you3",
             "说|shuo1",
             "什么|shen2 me5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "坐|zuo4",
+            "下|xia4",
             "直接|zhi2 jie1",
             "走|zou3",
             "进|jin4",
@@ -14668,13 +14951,13 @@
             "大|da4",
             "冰箱|bing1 xiang1"
           ],
-          "spoken": "xiao2 yu3/mei2 you3/shuo1/shen2 me5 , zhi2 jie1/zou3/jin4/chu2 fang2 , da3 kai1/le5/na4 ge5/da4/bing1 xiang1 .",
-          "de": "Xiaoyu sagte nichts, ging direkt in die Küche und öffnete den großen Kühlschrank.",
-          "lit": "Xiaoyu sagte nichts, ging direkt in die Küche hinein und öffnete jenen großen Kühlschrank."
+          "spoken": "xiao2 yu3/mei2 you3/shuo1/shen2 me5 , ye3/mei2 you3/zuo4/xia4 , zhi2 jie1/zou3/jin4/chu2 fang2 , da3 kai1/le5/na4 ge5/da4/bing1 xiang1 .",
+          "de": "Xiaoyu sagte nichts, setzte sich nicht einmal, ging direkt in die Küche und öffnete den großen Kühlschrank.",
+          "lit": "Xiaoyu sagte nichts und setzte sich auch nicht, ging direkt in die Küche und öffnete jenen großen Kühlschrank."
         },
         {
           "id": "h5-st20-07",
-          "zh": "冰箱里有肉，有菜，还有半个西瓜。",
+          "zh": "冰箱里有肉，有菜，有面，还有半个西瓜，就放在最上面。",
           "words": [
             "冰箱|bing1 xiang1",
             "里|li3",
@@ -14682,15 +14965,22 @@
             "肉|rou4",
             "有|you3",
             "菜|cai4",
+            "有|you3",
+            "面|mian4",
             "还|hai2",
             "有|you3",
             "半|ban4",
             "个|ge4",
-            "西瓜|xi1 gua1"
+            "西瓜|xi1 gua1",
+            "就|jiu4",
+            "放|fang4",
+            "在|zai4",
+            "最|zui4",
+            "上面|shang4 mian4"
           ],
-          "spoken": "bing1 xiang1/li2/you3/rou4 , you3/cai4 , hai2/you3/ban4/ge5/xi1 gua1 .",
-          "de": "Darin waren Fleisch, Gemüse und eine halbe Wassermelone.",
-          "lit": "Im Kühlschrank gab es Fleisch, Gemüse und auch eine halbe Wassermelone."
+          "spoken": "bing1 xiang1/li2/you3/rou4 , you3/cai4 , you3/mian4 , hai2/you3/ban4/ge5/xi1 gua1 , jiu4/fang4/zai4/zui4/shang4 mian5 .",
+          "de": "Darin waren Fleisch, Gemüse und Mehl und eine halbe Wassermelone, ganz oben.",
+          "lit": "Im Kühlschrank gab es Fleisch, Gemüse, Mehl, und noch eine halbe Wassermelone, gerade ganz oben hingestellt."
         },
         {
           "id": "h5-st20-08",
@@ -14772,7 +15062,7 @@
         },
         {
           "id": "h5-st20-11",
-          "zh": "浩然只好把西瓜拿到了后面的小冰箱里。",
+          "zh": "浩然只好把西瓜拿到了后面的小冰箱里，一边拿一边说下次一定注意。",
           "words": [
             "浩然|hao4 ran2",
             "只好|zhi3 hao3",
@@ -14785,11 +15075,19 @@
             "的|de5",
             "小|xiao3",
             "冰箱|bing1 xiang1",
-            "里|li3"
+            "里|li3",
+            "一边|yi4 bian1",
+            "拿|na2",
+            "一边|yi4 bian1",
+            "说|shuo1",
+            "下|xia4",
+            "次|ci4",
+            "一定|yi2 ding4",
+            "注意|zhu4 yi4"
           ],
-          "spoken": "hao4 ran2/zhi2 hao2/ba3/xi1 gua1/na2/dao4/le5/hou4 mian5/de5/xiao3/bing1 xiang1/li3 .",
-          "de": "Haoran blieb nichts anderes übrig, als die Melone in den kleinen Kühlschrank hinten zu bringen.",
-          "lit": "Haoran konnte nur die Wassermelone in den kleinen Kühlschrank hinten bringen."
+          "spoken": "hao4 ran2/zhi2 hao2/ba3/xi1 gua1/na2/dao4/le5/hou4 mian5/de5/xiao3/bing1 xiang1/li3 , yi4 bian1/na2/yi4 bian1/shuo1/xia4/ci4/yi2 ding4/zhu4 yi4 .",
+          "de": "Haoran blieb nichts anderes übrig, als die Melone in den kleinen Kühlschrank hinten zu bringen, und versprach dabei, beim nächsten Mal aufzupassen.",
+          "lit": "Haoran konnte nur die Wassermelone in den kleinen Kühlschrank hinten bringen, während er sie trug, sagte er, nächstes Mal passe er bestimmt auf."
         },
         {
           "id": "h5-st20-12",
@@ -14821,7 +15119,7 @@
         },
         {
           "id": "h5-st20-13",
-          "zh": "她又看了看每件东西的保质期，都没有过期。",
+          "zh": "她又看了看每件东西的保质期，连最小的一包也看了，都没有过期。",
           "words": [
             "她|ta1",
             "又|you4",
@@ -14833,13 +15131,22 @@
             "东西|dong1 xi5",
             "的|de5",
             "保质期|bao3 zhi4 qi1",
+            "连|lian2",
+            "最|zui4",
+            "小|xiao3",
+            "的|de5",
+            "一|yi1",
+            "包|bao1",
+            "也|ye3",
+            "看|kan4",
+            "了|le5",
             "都|dou1",
             "没有|mei2 you3",
             "过期|guo4 qi1"
           ],
-          "spoken": "ta1/you4/kan4/le5/kan4/mei3/jian4/dong1 xi5/de5/bao3 zhi4 qi1 , dou1/mei2 you3/guo4 qi1 .",
-          "de": "Sie sah sich auch bei jeder Sache das Haltbarkeitsdatum an: Nichts war abgelaufen.",
-          "lit": "Sie schaute sich wieder die Haltbarkeit jeder Sache an, alle waren nicht abgelaufen."
+          "spoken": "ta1/you4/kan4/le5/kan4/mei3/jian4/dong1 xi5/de5/bao3 zhi4 qi1 , lian2/zui4/xiao3/de5/yi4/bao1/ye3/kan4/le5 , dou1/mei2 you3/guo4 qi1 .",
+          "de": "Sie sah sich auch bei jeder Sache das Haltbarkeitsdatum an, sogar beim kleinsten Päckchen: Nichts war abgelaufen.",
+          "lit": "Sie sah sich auch das Haltbarkeitsdatum jeder Sache an, sogar das kleinste Päckchen sah sie an, nichts war abgelaufen."
         },
         {
           "id": "h5-st20-14",
@@ -14870,12 +15177,15 @@
         {
           "id": "h5-st20-15",
           "para": true,
-          "zh": "浩然说：好吧。下次你来的时候，我请你吃西瓜。",
+          "zh": "浩然说：好吧，检查就检查。下次你来的时候，我请你吃西瓜，最甜的那种。",
           "words": [
             "浩然|hao4 ran2",
             "说|shuo1",
             "好|hao3",
             "吧|ba5",
+            "检查|jian3 cha2",
+            "就|jiu4",
+            "检查|jian3 cha2",
             "下|xia4",
             "次|ci4",
             "你|ni3",
@@ -14886,11 +15196,16 @@
             "请|qing3",
             "你|ni3",
             "吃|chi1",
-            "西瓜|xi1 gua1"
+            "西瓜|xi1 gua1",
+            "最|zui4",
+            "甜|tian2",
+            "的|de5",
+            "那|na4",
+            "种|zhong3"
           ],
-          "spoken": "hao4 ran2/shuo1 : hao3/ba5 . xia4/ci4/ni3/lai2/de5/shi2 hou5 , wo2/qing2/ni3/chi1/xi1 gua1 .",
-          "de": "Haoran sagte: Na gut. Wenn du das nächste Mal kommst, lade ich dich auf Wassermelone ein.",
-          "lit": "Haoran sagte: Na gut. Wenn du das nächste Mal kommst, lade ich dich zu Wassermelone ein."
+          "spoken": "hao4 ran2/shuo1 : hao3/ba5 , jian3 cha2/jiu4/jian3 cha2 . xia4/ci4/ni3/lai2/de5/shi2 hou5 , wo2/qing2/ni3/chi1/xi1 gua1 , zui4/tian2/de5/na4/zhong3 .",
+          "de": "Haoran sagte: Na gut, dann eben Kontrolle. Wenn du das nächste Mal kommst, lade ich dich auf Wassermelone ein, auf die süßeste.",
+          "lit": "Haoran sagte: Gut, kontrollieren ist eben kontrollieren. Wenn du nächstes Mal kommst, lade ich dich zu Wassermelone ein, zu der süßesten Sorte."
         },
         {
           "id": "h5-st20-16",
@@ -14916,7 +15231,7 @@
         },
         {
           "id": "h5-st20-17",
-          "zh": "第二天早上，小周打开小冰箱，看到了那半个西瓜。",
+          "zh": "第二天早上，小周来上班，想放自己的牛奶，打开小冰箱，看到了那半个西瓜。",
           "words": [
             "第|di4",
             "二|er4",
@@ -14924,6 +15239,13 @@
             "早上|zao3 shang5",
             "小|xiao3",
             "周|zhou1",
+            "来|lai2",
+            "上班|shang4 ban1",
+            "想|xiang3",
+            "放|fang4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "牛奶|niu2 nai3",
             "打开|da3 kai1",
             "小|xiao3",
             "冰箱|bing1 xiang1",
@@ -14935,9 +15257,9 @@
             "个|ge4",
             "西瓜|xi1 gua1"
           ],
-          "spoken": "di4/er4/tian1/zao3 shang5 , xiao3/zhou1/da3 kai1/xiao3/bing1 xiang1 , kan4/dao4/le5/na4/ban4/ge5/xi1 gua1 .",
-          "de": "Am nächsten Morgen öffnete Xiao Zhou den kleinen Kühlschrank und sah die halbe Wassermelone.",
-          "lit": "Am zweiten Morgen öffnete Xiao Zhou den kleinen Kühlschrank und sah jene halbe Wassermelone."
+          "spoken": "di4/er4/tian1/zao3 shang5 , xiao3/zhou1/lai2/shang4 ban1 , xiang3/fang4/zi4 ji3/de5/niu2 nai3 , da3 kai1/xiao3/bing1 xiang1 , kan4/dao4/le5/na4/ban4/ge5/xi1 gua1 .",
+          "de": "Am nächsten Morgen kam Xiao Zhou zur Arbeit, wollte ihre Milch hineinstellen, öffnete den kleinen Kühlschrank und sah die halbe Wassermelone.",
+          "lit": "Am nächsten Morgen kam Xiao Zhou zur Arbeit, wollte ihre eigene Milch hineinstellen, öffnete den kleinen Kühlschrank und sah jene halbe Wassermelone."
         },
         {
           "id": "h5-st20-18",
@@ -14966,7 +15288,7 @@
         },
         {
           "id": "h5-st20-19",
-          "zh": "从那天开始，浩然每天晚上走以前，都会自己打开冰箱看一眼。",
+          "zh": "从那天开始，浩然每天晚上走以前，都会自己打开冰箱看一眼，然后才关灯回家。",
           "words": [
             "从|cong2",
             "那|na4",
@@ -14985,11 +15307,17 @@
             "冰箱|bing1 xiang1",
             "看|kan4",
             "一|yi1",
-            "眼|yan3"
+            "眼|yan3",
+            "然后|ran2 hou4",
+            "才|cai2",
+            "关|guan1",
+            "灯|deng1",
+            "回|hui2",
+            "家|jia1"
           ],
-          "spoken": "cong2/na4/tian1/kai1 shi3 , hao4 ran2/mei3/tian1/wan3 shang5/zou2/yi3 qian2 , dou1/hui4/zi4 ji2/da3 kai1/bing1 xiang1/kan4/yi4/yan3 .",
-          "de": "Von da an öffnet Haoran jeden Abend, bevor er geht, selbst noch einmal den Kühlschrank und wirft einen Blick hinein.",
-          "lit": "Von jenem Tag an öffnet Haoran jeden Abend, bevor er geht, selbst den Kühlschrank und schaut einmal hinein."
+          "spoken": "cong2/na4/tian1/kai1 shi3 , hao4 ran2/mei3/tian1/wan3 shang5/zou2/yi3 qian2 , dou1/hui4/zi4 ji2/da3 kai1/bing1 xiang1/kan4/yi4/yan3 , ran2 hou4/cai2/guan1/deng1/hui2/jia1 .",
+          "de": "Von da an öffnet Haoran jeden Abend, bevor er geht, selbst noch einmal den Kühlschrank und wirft einen Blick hinein; erst dann macht er das Licht aus und geht nach Hause.",
+          "lit": "Von jenem Tag an öffnet Haoran jeden Abend, bevor er geht, selbst den Kühlschrank und schaut einmal hinein, erst dann schaltet er das Licht aus und geht nach Hause."
         }
       ],
       "questions": [
@@ -15249,7 +15577,7 @@
       "lines": [
         {
           "id": "h5-st21-01",
-          "zh": "星期四早上，丽娜和江主任一起最后检查那本学中文的书。",
+          "zh": "星期四早上，丽娜和江主任一起最后检查那本给外国人学中文的书。",
           "words": [
             "星期|xing1 qi1",
             "四|si4",
@@ -15263,18 +15591,21 @@
             "检查|jian3 cha2",
             "那|na4",
             "本|ben3",
+            "给|gei3",
+            "外国|wai4 guo2",
+            "人|ren2",
             "学|xue2",
             "中文|zhong1 wen2",
             "的|de5",
             "书|shu1"
           ],
-          "spoken": "xing1 qi1/si4/zao3 shang5 , li4 na4/he2/jiang1/zhu3 ren4/yi4 qi3/zui4 hou4/jian3 cha2/na4/ben3/xue2/zhong1 wen2/de5/shu1 .",
-          "de": "Am Donnerstagmorgen sahen Lena und Frau Jiang das Buch zum Chinesischlernen ein letztes Mal durch.",
-          "lit": "Donnerstagmorgen kontrollierten Lena und Leiterin Jiang zusammen zum letzten Mal jenes Buch zum Chinesischlernen."
+          "spoken": "xing1 qi1/si4/zao3 shang5 , li4 na4/he2/jiang1/zhu3 ren4/yi4 qi3/zui4 hou4/jian3 cha2/na4/ben2/gei3/wai4 guo2/ren2/xue2/zhong1 wen2/de5/shu1 .",
+          "de": "Am Donnerstagmorgen sahen Lena und Frau Jiang das Chinesischbuch für Ausländer ein letztes Mal durch.",
+          "lit": "Am Donnerstagmorgen prüften Lena und Leiterin Jiang zusammen ein letztes Mal jenes Buch, mit dem Ausländer Chinesisch lernen."
         },
         {
           "id": "h5-st21-02",
-          "zh": "中午，这本书就要送走，准备出版了。",
+          "zh": "中午，这本书就要送走，准备出版了，这是最后一次改错的机会。",
           "words": [
             "中午|zhong1 wu3",
             "这|zhe4",
@@ -15286,11 +15617,20 @@
             "走|zou3",
             "准备|zhun3 bei4",
             "出版|chu1 ban3",
-            "了|le5"
+            "了|le5",
+            "这|zhe4",
+            "是|shi4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "次|ci4",
+            "改|gai3",
+            "错|cuo4",
+            "的|de5",
+            "机会|ji1 hui4"
           ],
-          "spoken": "zhong1 wu3 , zhe4/ben3/shu1/jiu4/yao4/song4/zou3 , zhun3 bei4/chu1 ban3/le5 .",
-          "de": "Am Mittag sollte das Buch weggeschickt werden, damit es erscheinen konnte.",
-          "lit": "Am Mittag sollte dieses Buch weggeschickt und für die Veröffentlichung vorbereitet werden."
+          "spoken": "zhong1 wu3 , zhe4/ben3/shu1/jiu4/yao4/song4/zou3 , zhun3 bei4/chu1 ban3/le5 , zhe4/shi4/zui4 hou4/yi2/ci4/gai3/cuo4/de5/ji1 hui4 .",
+          "de": "Am Mittag sollte das Buch weggeschickt werden, damit es erscheinen konnte; es war die letzte Gelegenheit, Fehler zu verbessern.",
+          "lit": "Am Mittag sollte dieses Buch weggeschickt werden, um zu erscheinen, das war die letzte Gelegenheit, Fehler zu korrigieren."
         },
         {
           "id": "h5-st21-03",
@@ -15359,7 +15699,7 @@
         },
         {
           "id": "h5-st21-05",
-          "zh": "这些问题早已改好了，现在书里的内容很完整，也很统一。",
+          "zh": "这些问题早已改好了，小常又专门查了一遍，现在书里的内容很完整，也很统一。",
           "words": [
             "这些|zhe4 xie1",
             "问题|wen4 ti2",
@@ -15367,6 +15707,14 @@
             "改|gai3",
             "好|hao3",
             "了|le5",
+            "小|xiao3",
+            "常|chang2",
+            "又|you4",
+            "专门|zhuan1 men2",
+            "查|cha2",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4",
             "现在|xian4 zai4",
             "书|shu1",
             "里|li3",
@@ -15378,9 +15726,9 @@
             "很|hen3",
             "统一|tong3 yi1"
           ],
-          "spoken": "zhe4 xie1/wen4 ti2/zao2 yi2/gai2/hao3/le5 , xian4 zai4/shu1/li5/de5/nei4 rong2/hen3/wan2 zheng3 , ye2/hen2/tong3 yi1 .",
-          "de": "Diese Fehler waren längst behoben, jetzt war der Inhalt vollständig und einheitlich.",
-          "lit": "Diese Probleme waren längst korrigiert, jetzt war der Inhalt im Buch sehr vollständig und auch sehr einheitlich."
+          "spoken": "zhe4 xie1/wen4 ti2/zao2 yi2/gai2/hao3/le5 , xiao3/chang2/you4/zhuan1 men2/cha2/le5/yi2/bian4 , xian4 zai4/shu1/li5/de5/nei4 rong2/hen3/wan2 zheng3 , ye2/hen2/tong3 yi1 .",
+          "de": "Diese Fehler waren längst behoben, Xiao Chang hatte eigens noch einmal alles geprüft, und jetzt war der Inhalt vollständig und einheitlich.",
+          "lit": "Diese Probleme waren längst korrigiert, Xiao Chang hatte noch eigens einmal nachgeprüft, jetzt war der Inhalt im Buch vollständig und auch einheitlich."
         },
         {
           "id": "h5-st21-06",
@@ -15430,7 +15778,7 @@
         },
         {
           "id": "h5-st21-08",
-          "zh": "封面上有几个很大的字，排列得很整齐。",
+          "zh": "封面上有几个很大的字，是书的名字“一步一步学中文”，排列得很整齐。",
           "words": [
             "封面|feng1 mian4",
             "上|shang4",
@@ -15441,32 +15789,52 @@
             "大|da4",
             "的|de5",
             "字|zi4",
+            "是|shi4",
+            "书|shu1",
+            "的|de5",
+            "名字|ming2 zi5",
+            "一|yi1",
+            "步|bu4",
+            "一|yi1",
+            "步|bu4",
+            "学|xue2",
+            "中文|zhong1 wen2",
             "排列|pai2 lie4",
             "得|de5",
             "很|hen3",
             "整齐|zheng3 qi2"
           ],
-          "spoken": "feng1 mian4/shang4/you2/ji3/ge5/hen3/da4/de5/zi4 , pai2 lie4/de5/hen2/zheng3 qi2 .",
-          "de": "Auf dem Umschlag standen ein paar große Zeichen, sauber nebeneinander.",
-          "lit": "Auf dem Umschlag gab es einige sehr große Zeichen, sie waren sehr ordentlich angeordnet."
+          "spoken": "feng1 mian4/shang4/you2/ji3/ge5/hen3/da4/de5/zi4 , shi4/shu1/de5/ming2 zi5/yi2/bu4/yi2/bu4/xue2/zhong1 wen2 , pai2 lie4/de5/hen2/zheng3 qi2 .",
+          "de": "Auf dem Umschlag stand in großen Zeichen, sauber nebeneinander, der Titel: „Schritt für Schritt Chinesisch lernen“.",
+          "lit": "Auf dem Umschlag waren ein paar sehr große Zeichen, der Name des Buches „Schritt für Schritt Chinesisch lernen“, ordentlich angeordnet."
         },
         {
           "id": "h5-st21-09",
-          "zh": "可是丽娜觉得，其中的步字有点儿奇怪。",
+          "zh": "可是丽娜觉得，其中的两个步字有点儿奇怪，可又说不出哪儿不对。",
           "words": [
             "可是|ke3 shi4",
             "丽娜|li4 na4",
             "觉得|jue2 de5",
             "其中|qi2 zhong1",
             "的|de5",
+            "两|liang3",
+            "个|ge4",
             "步|bu4",
             "字|zi4",
             "有点儿|you3 dian3 r5",
-            "奇怪|qi2 guai4"
+            "奇怪|qi2 guai4",
+            "可|ke3",
+            "又|you4",
+            "说|shuo1",
+            "不|bu4",
+            "出|chu1",
+            "哪儿|na3 r5",
+            "不|bu4",
+            "对|dui4"
           ],
-          "spoken": "ke3 shi4/li4 na4/jue2 de5 , qi2 zhong1/de5/bu4/zi4/you2 dian3 r5/qi2 guai4 .",
-          "de": "Aber Lena kam das Zeichen 步 darunter etwas seltsam vor.",
-          "lit": "Aber Lena fand, das Zeichen 步 darunter war etwas seltsam."
+          "spoken": "ke3 shi4/li4 na4/jue2 de5 , qi2 zhong1/de5/liang3/ge5/bu4/zi4/you2 dian3 r5/qi2 guai4 , ke3/you4/shuo1/bu4/chu1/na3 r5/bu2/dui4 .",
+          "de": "Aber Lena kamen die beiden Zeichen 步 darin etwas seltsam vor, nur konnte sie nicht sagen, was nicht stimmte.",
+          "lit": "Aber Lena fand, die zwei Zeichen 步 darunter seien etwas seltsam, aber sie konnte nicht sagen, wo es nicht stimmte."
         },
         {
           "id": "h5-st21-10",
@@ -15498,7 +15866,7 @@
         },
         {
           "id": "h5-st21-11",
-          "zh": "正确的步字下面是没有这一点的。",
+          "zh": "正确的步字下面是没有这一点的，很多学中文的人都会写错。",
           "words": [
             "正确|zheng4 que4",
             "的|de5",
@@ -15510,11 +15878,21 @@
             "这|zhe4",
             "一|yi1",
             "点|dian3",
-            "的|de5"
+            "的|de5",
+            "很|hen3",
+            "多|duo1",
+            "学|xue2",
+            "中文|zhong1 wen2",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "会|hui4",
+            "写|xie3",
+            "错|cuo4"
           ],
-          "spoken": "zheng4 que4/de5/bu4/zi4/xia4 mian5/shi4/mei2 you3/zhe4/yi1/dian3/de5 .",
-          "de": "Im richtigen Zeichen 步 gibt es diesen Punkt unten nicht.",
-          "lit": "Unter dem korrekten Zeichen 步 gibt es diesen Punkt nicht."
+          "spoken": "zheng4 que4/de5/bu4/zi4/xia4 mian5/shi4/mei2 you3/zhe4/yi1/dian3/de5 , hen3/duo1/xue2/zhong1 wen2/de5/ren2/dou1/hui4/xie3/cuo4 .",
+          "de": "Im richtigen Zeichen 步 gibt es diesen Punkt unten nicht; viele, die Chinesisch lernen, schreiben es falsch.",
+          "lit": "Unten am richtigen Zeichen 步 gibt es diesen Punkt nicht, viele Leute, die Chinesisch lernen, schreiben es falsch."
         },
         {
           "id": "h5-st21-12",
@@ -15543,10 +15921,38 @@
         },
         {
           "id": "h5-st21-13",
-          "zh": "江主任问丽娜，她是怎么发现这个失误的。",
+          "zh": "这个封面已经改过三次了，大家都只看了图，没有注意字。",
+          "words": [
+            "这个|zhe4 ge5",
+            "封面|feng1 mian4",
+            "已经|yi3 jing1",
+            "改|gai3",
+            "过|guo5",
+            "三|san1",
+            "次|ci4",
+            "了|le5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "只|zhi3",
+            "看|kan4",
+            "了|le5",
+            "图|tu2",
+            "没有|mei2 you3",
+            "注意|zhu4 yi4",
+            "字|zi4"
+          ],
+          "spoken": "zhe4 ge5/feng1 mian4/yi3 jing1/gai3/guo5/san1/ci4/le5 , da4 jia1/dou1/zhi3/kan4/le5/tu2 , mei2 you3/zhu4 yi4/zi4 .",
+          "de": "Der Umschlag war schon dreimal geändert worden, und alle hatten nur aufs Bild geschaut, nicht auf die Zeichen.",
+          "lit": "Dieser Umschlag war schon dreimal geändert worden, alle hatten nur das Bild angeschaut und nicht auf die Zeichen geachtet."
+        },
+        {
+          "id": "h5-st21-14",
+          "zh": "江主任很吃惊，问丽娜，她是怎么发现这个失误的。",
           "words": [
             "江|jiang1",
             "主任|zhu3 ren4",
+            "很|hen3",
+            "吃惊|chi1 jing1",
             "问|wen4",
             "丽娜|li4 na4",
             "她|ta1",
@@ -15557,12 +15963,12 @@
             "失误|shi1 wu4",
             "的|de5"
           ],
-          "spoken": "jiang1/zhu3 ren4/wen4/li4 na4 , ta1/shi4/zen3 me5/fa1 xian4/zhe4 ge5/shi1 wu4/de5 .",
-          "de": "Frau Jiang fragte Lena, wie sie den Fehler entdeckt habe.",
-          "lit": "Leiterin Jiang fragte Lena, wie sie diesen Fehler entdeckt hatte."
+          "spoken": "jiang1/zhu3 ren4/hen3/chi1 jing1 , wen4/li4 na4 , ta1/shi4/zen3 me5/fa1 xian4/zhe4 ge5/shi1 wu4/de5 .",
+          "de": "Frau Jiang staunte und fragte Lena, wie sie den Fehler entdeckt habe.",
+          "lit": "Leiterin Jiang war sehr überrascht und fragte Lena, wie sie diesen Fehler entdeckt habe."
         },
         {
-          "id": "h5-st21-14",
+          "id": "h5-st21-15",
           "zh": "丽娜笑了，说自己刚学中文的时候，也一直这样写，写了好几年。",
           "words": [
             "丽娜|li4 na4",
@@ -15590,8 +15996,8 @@
           "lit": "Lena lachte und sagte, als sie gerade anfing, Chinesisch zu lernen, schrieb sie auch immer so, mehrere Jahre lang."
         },
         {
-          "id": "h5-st21-15",
-          "zh": "后来一位老师告诉她，从那以后她再也没写错过这个字。",
+          "id": "h5-st21-16",
+          "zh": "后来一位老师告诉她，步的下面不是少字，从那以后她再也没有把这个字写错。",
           "words": [
             "后来|hou4 lai2",
             "一|yi1",
@@ -15599,24 +16005,32 @@
             "老师|lao3 shi1",
             "告诉|gao4 su5",
             "她|ta1",
+            "步|bu4",
+            "的|de5",
+            "下面|xia4 mian4",
+            "不|bu4",
+            "是|shi4",
+            "少|shao3",
+            "字|zi4",
             "从|cong2",
             "那|na4",
             "以后|yi3 hou4",
             "她|ta1",
             "再|zai4",
             "也|ye3",
-            "没|mei2",
-            "写|xie3",
-            "错过|cuo4 guo4",
+            "没有|mei2 you3",
+            "把|ba3",
             "这个|zhe4 ge5",
-            "字|zi4"
+            "字|zi4",
+            "写|xie3",
+            "错|cuo4"
           ],
-          "spoken": "hou4 lai2/yi2/wei4/lao3 shi1/gao4 su5/ta1 , cong2/na4/yi3 hou4/ta1/zai4/ye3/mei2/xie3/cuo4 guo4/zhe4 ge5/zi4 .",
-          "de": "Dann hatte es ihr eine Lehrerin gesagt, und seitdem hatte sie das Zeichen nie wieder falsch geschrieben.",
-          "lit": "Später sagte es ihr eine Lehrerin, seit damals hatte sie dieses Zeichen nie wieder falsch geschrieben."
+          "spoken": "hou4 lai2/yi2/wei4/lao3 shi1/gao4 su5/ta1 , bu4/de5/xia4 mian5/bu2/shi4/shao3/zi4 , cong2/na4/yi3 hou4/ta1/zai4/ye3/mei2 you2/ba3/zhe4 ge5/zi4/xie3/cuo4 .",
+          "de": "Dann hatte ihr eine Lehrerin gesagt, unter 步 stehe nicht das Zeichen 少, und seitdem hatte sie es nie wieder falsch geschrieben.",
+          "lit": "Später sagte ihr eine Lehrerin, unten an 步 ist nicht das Zeichen 少, von da an hat sie dieses Zeichen nie mehr falsch geschrieben."
         },
         {
-          "id": "h5-st21-16",
+          "id": "h5-st21-17",
           "para": true,
           "zh": "小常连忙把这个失误告诉了设计封面的同事，中午以前就改好了。",
           "words": [
@@ -15644,8 +16058,8 @@
           "lit": "Xiao Chang teilte diesen Fehler eilig dem Kollegen mit, der den Umschlag entworfen hatte, vor Mittag war er schon korrigiert."
         },
         {
-          "id": "h5-st21-17",
-          "zh": "江主任说，丽娜看得这么细，以后最后一遍就请她来看。",
+          "id": "h5-st21-18",
+          "zh": "江主任说，丽娜看得这么细，以后每本书的最后一遍就请她来看。",
           "words": [
             "江|jiang1",
             "主任|zhu3 ren4",
@@ -15656,6 +16070,10 @@
             "这么|zhe4 me5",
             "细|xi4",
             "以后|yi3 hou4",
+            "每|mei3",
+            "本|ben3",
+            "书|shu1",
+            "的|de5",
             "最后|zui4 hou4",
             "一|yi1",
             "遍|bian4",
@@ -15665,12 +16083,12 @@
             "来|lai2",
             "看|kan4"
           ],
-          "spoken": "jiang1/zhu3 ren4/shuo1 , li4 na4/kan4/de5/zhe4 me5/xi4 , yi3 hou4/zui4 hou4/yi2/bian4/jiu4/qing3/ta1/lai2/kan4 .",
-          "de": "Frau Jiang sagte, Lena schaue so genau hin, dass sie künftig die letzte Durchsicht machen solle.",
-          "lit": "Leiterin Jiang sagte, Lena sieht so genau hin, künftig wird man sie bitten, das letzte Mal durchzusehen."
+          "spoken": "jiang1/zhu3 ren4/shuo1 , li4 na4/kan4/de5/zhe4 me5/xi4 , yi3 hou4/mei2/ben3/shu1/de5/zui4 hou4/yi2/bian4/jiu4/qing3/ta1/lai2/kan4 .",
+          "de": "Frau Jiang sagte, Lena schaue so genau hin, dass sie künftig bei jedem Buch die letzte Durchsicht machen solle.",
+          "lit": "Leiterin Jiang sagte, Lena schaue so genau, künftig bitte man sie, bei jedem Buch das letzte Mal durchzusehen."
         },
         {
-          "id": "h5-st21-18",
+          "id": "h5-st21-19",
           "zh": "那天晚上，丽娜在自己的本子上写了十遍步字，每一遍都没有那一点。",
           "words": [
             "那|na4",
@@ -15806,7 +16224,7 @@
         {
           "type": "zh",
           "from": "h5-st21-12",
-          "at": "h5-st21-13",
+          "at": "h5-st21-14",
           "q": {
             "id": "h5-st21-q2",
             "zh": "江主任和小常为什么没发现这个失误？",
@@ -15884,7 +16302,7 @@
             "Xiao Chang hatte es ihr gesagt."
           ],
           "answer": 0,
-          "at": "h5-st21-14"
+          "at": "h5-st21-15"
         },
         {
           "q": "Was tat Xiao Chang?",
@@ -15894,12 +16312,12 @@
             "Er schrieb das Zeichen selbst neu."
           ],
           "answer": 0,
-          "at": "h5-st21-16"
+          "at": "h5-st21-17"
         },
         {
           "type": "zh",
-          "from": "h5-st21-16",
-          "at": "h5-st21-18",
+          "from": "h5-st21-17",
+          "at": "h5-st21-19",
           "q": {
             "id": "h5-st21-q3",
             "zh": "以后最后一遍请谁来看？",
@@ -15959,7 +16377,7 @@
             "Sie rief Frau Jiang an."
           ],
           "answer": 0,
-          "at": "h5-st21-18"
+          "at": "h5-st21-19"
         }
       ],
       "reviewed": {
@@ -20739,7 +21157,7 @@
       "lines": [
         {
           "id": "h5-st28-01",
-          "zh": "星期四晚上九点，浩然关了店，回到家。",
+          "zh": "星期四晚上九点，浩然关了店，累了一天，很想早一点回到家休息。",
           "words": [
             "星期|xing1 qi1",
             "四|si4",
@@ -20750,13 +21168,23 @@
             "关|guan1",
             "了|le5",
             "店|dian4",
+            "累|lei4",
+            "了|le5",
+            "一|yi1",
+            "天|tian1",
+            "很|hen3",
+            "想|xiang3",
+            "早|zao3",
+            "一|yi1",
+            "点|dian3",
             "回|hui2",
             "到|dao4",
-            "家|jia1"
+            "家|jia1",
+            "休息|xiu1 xi5"
           ],
-          "spoken": "xing1 qi1/si4/wan3 shang5/jiu2/dian3 , hao4 ran2/guan1/le5/dian4 , hui2/dao4/jia1 .",
-          "de": "Am Donnerstagabend um neun schloss Haoran den Laden und kam nach Hause.",
-          "lit": "Donnerstagabend um neun Uhr schloss Haoran den Laden und kehrte nach Hause zurück."
+          "spoken": "xing1 qi1/si4/wan3 shang5/jiu2/dian3 , hao4 ran2/guan1/le5/dian4 , lei4/le5/yi4/tian1 , hen2/xiang2/zao3/yi1/dian3/hui2/dao4/jia1/xiu1 xi5 .",
+          "de": "Am Donnerstagabend um neun schloss Haoran den Laden; nach dem langen Tag wollte er nur schnell nach Hause und sich ausruhen.",
+          "lit": "Am Donnerstagabend um neun schloss Haoran den Laden, er war den ganzen Tag müde und wollte nur etwas früher nach Hause und sich ausruhen."
         },
         {
           "id": "h5-st28-02",
@@ -20894,20 +21322,27 @@
         },
         {
           "id": "h5-st28-06",
-          "zh": "他坐下来，一个一个打开。",
+          "zh": "他坐下来，连饭也没吃，就一个一个打开了。",
           "words": [
             "他|ta1",
             "坐|zuo4",
             "下来|xia4 lai2",
+            "连|lian2",
+            "饭|fan4",
+            "也|ye3",
+            "没|mei2",
+            "吃|chi1",
+            "就|jiu4",
             "一|yi1",
             "个|ge4",
             "一|yi1",
             "个|ge4",
-            "打开|da3 kai1"
+            "打开|da3 kai1",
+            "了|le5"
           ],
-          "spoken": "ta1/zuo4/xia4 lai5 , yi2/ge5/yi2/ge5/da3 kai1 .",
-          "de": "Er setzte sich und machte eins nach dem anderen auf.",
-          "lit": "Er setzte sich hin und öffnete eines nach dem anderen."
+          "spoken": "ta1/zuo4/xia4 lai5 , lian2/fan4/ye3/mei2/chi1 , jiu4/yi2/ge5/yi2/ge5/da3 kai1/le5 .",
+          "de": "Er setzte sich, ohne etwas zu essen, und machte eins nach dem anderen auf.",
+          "lit": "Er setzte sich hin, aß nicht einmal, und öffnete sie eins nach dem anderen."
         },
         {
           "id": "h5-st28-07",
@@ -20960,7 +21395,7 @@
         },
         {
           "id": "h5-st28-09",
-          "zh": "浩然根本不记得自己买过这么多东西。",
+          "zh": "浩然根本不记得自己买过这么多东西，更不知道这些东西有什么用。",
           "words": [
             "浩然|hao4 ran2",
             "根本|gen1 ben3",
@@ -20971,11 +21406,19 @@
             "过|guo5",
             "这么|zhe4 me5",
             "多|duo1",
-            "东西|dong1 xi5"
+            "东西|dong1 xi5",
+            "更|geng4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "这些|zhe4 xie1",
+            "东西|dong1 xi5",
+            "有|you3",
+            "什么|shen2 me5",
+            "用|yong4"
           ],
-          "spoken": "hao4 ran2/gen1 ben3/bu2/ji4 de5/zi4 ji2/mai3/guo5/zhe4 me5/duo1/dong1 xi5 .",
-          "de": "Haoran konnte sich überhaupt nicht erinnern, so viel gekauft zu haben.",
-          "lit": "Haoran erinnerte sich überhaupt nicht, dass er selbst so viele Sachen gekauft hatte."
+          "spoken": "hao4 ran2/gen1 ben3/bu2/ji4 de5/zi4 ji2/mai3/guo5/zhe4 me5/duo1/dong1 xi5 , geng4/bu4/zhi1 dao4/zhe4 xie1/dong1 xi5/you3/shen2 me5/yong4 .",
+          "de": "Haoran konnte sich überhaupt nicht erinnern, so viel gekauft zu haben, und noch weniger wusste er, wozu das alles gut sein sollte.",
+          "lit": "Haoran erinnerte sich überhaupt nicht, so viele Sachen gekauft zu haben, noch weniger wusste er, welchen Nutzen diese Sachen hatten."
         },
         {
           "id": "h5-st28-10",
@@ -21091,7 +21534,7 @@
         },
         {
           "id": "h5-st28-14",
-          "zh": "晓雨笑了：便宜的东西加在一起，也会变成很多钱。",
+          "zh": "晓雨笑了：便宜的东西加在一起，也会变成很多钱，而且很多东西你都用不上。",
           "words": [
             "晓雨|xiao3 yu3",
             "笑|xiao4",
@@ -21107,11 +21550,20 @@
             "变成|bian4 cheng2",
             "很|hen3",
             "多|duo1",
-            "钱|qian2"
+            "钱|qian2",
+            "而且|er2 qie3",
+            "很|hen3",
+            "多|duo1",
+            "东西|dong1 xi5",
+            "你|ni3",
+            "都|dou1",
+            "用|yong4",
+            "不|bu4",
+            "上|shang4"
           ],
-          "spoken": "xiao2 yu3/xiao4/le5 : pian2 yi5/de5/dong1 xi5/jia1/zai4/yi4 qi3 , ye3/hui4/bian4 cheng2/hen3/duo1/qian2 .",
-          "de": "Xiaoyu lachte: Auch billige Sachen werden zusammen zu viel Geld.",
-          "lit": "Xiaoyu lachte: Billige Sachen zusammengezählt werden auch zu viel Geld."
+          "spoken": "xiao2 yu3/xiao4/le5 : pian2 yi5/de5/dong1 xi5/jia1/zai4/yi4 qi3 , ye3/hui4/bian4 cheng2/hen3/duo1/qian2 , er2 qie2/hen3/duo1/dong1 xi5/ni3/dou1/yong4/bu2/shang4 .",
+          "de": "Xiaoyu lachte: Auch billige Sachen werden zusammen zu viel Geld, und vieles davon brauchst du gar nicht.",
+          "lit": "Xiaoyu lachte: Billige Sachen zusammengezählt werden auch zu viel Geld, und viele Sachen kannst du gar nicht gebrauchen."
         },
         {
           "id": "h5-st28-15",
@@ -21687,7 +22139,34 @@
         },
         {
           "id": "h5-st29-07",
-          "zh": "写到第五条，她想到了云南山里的那些孩子。",
+          "zh": "第三条、第四条也不难：会开车，做事认真，不怕吃苦。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "条|tiao2",
+            "第|di4",
+            "四|si4",
+            "条|tiao2",
+            "也|ye3",
+            "不|bu4",
+            "难|nan2",
+            "会|hui4",
+            "开车|kai1 che1",
+            "做|zuo4",
+            "事|shi4",
+            "认真|ren4 zhen1",
+            "不|bu4",
+            "怕|pa4",
+            "吃|chi1",
+            "苦|ku3"
+          ],
+          "spoken": "di4/san1/tiao2 , di4/si4/tiao2/ye3/bu4/nan2 : hui4/kai1 che1 , zuo4/shi4/ren4 zhen1 , bu2/pa4/chi1/ku3 .",
+          "de": "Der dritte und vierte Punkt waren auch nicht schwer: kann Auto fahren, arbeitet sorgfältig, scheut keine Mühe.",
+          "lit": "Der dritte und vierte Punkt waren auch nicht schwer: kann Auto fahren, erledigt Dinge gewissenhaft, hat keine Angst, Bitteres zu essen."
+        },
+        {
+          "id": "h5-st29-08",
+          "zh": "写到第五条，她停了下来，想到了云南山里的那些孩子。",
           "words": [
             "写|xie3",
             "到|dao4",
@@ -21695,6 +22174,9 @@
             "五|wu3",
             "条|tiao2",
             "她|ta1",
+            "停|ting2",
+            "了|le5",
+            "下来|xia4 lai2",
             "想|xiang3",
             "到|dao4",
             "了|le5",
@@ -21705,12 +22187,12 @@
             "那些|na4 xie1",
             "孩子|hai2 zi5"
           ],
-          "spoken": "xie3/dao4/di4/wu3/tiao2 , ta1/xiang3/dao4/le5/yun2 nan2/shan1/li5/de5/na4 xie1/hai2 zi5 .",
-          "de": "Beim fünften Punkt dachte sie an die Kinder in den Bergen von Yunnan.",
-          "lit": "Als sie bis zum fünften Punkt schrieb, dachte sie an jene Kinder in den Bergen von Yunnan."
+          "spoken": "xie3/dao4/di4/wu3/tiao2 , ta1/ting2/le5/xia4 lai5 , xiang3/dao4/le5/yun2 nan2/shan1/li5/de5/na4 xie1/hai2 zi5 .",
+          "de": "Beim fünften Punkt hielt sie inne und dachte an die Kinder in den Bergen von Yunnan.",
+          "lit": "Als sie bis zum fünften Punkt geschrieben hatte, hielt sie an und dachte an jene Kinder in den Bergen von Yunnan."
         },
         {
-          "id": "h5-st29-08",
+          "id": "h5-st29-09",
           "zh": "上课的时候，他们的眼睛那么亮。那个用旧词典学德语的男孩子，每天下课都来问她问题。",
           "words": [
             "上课|shang4 ke4",
@@ -21744,8 +22226,8 @@
           "lit": "Beim Unterricht waren ihre Augen so hell. Jener Junge, der mit einem alten Wörterbuch Deutsch lernte, kam jeden Tag nach dem Unterricht, um ihr Fragen zu stellen."
         },
         {
-          "id": "h5-st29-09",
-          "zh": "她意识到，那一个星期是她今年最开心的时候，比拿到好成绩还开心。",
+          "id": "h5-st29-10",
+          "zh": "她意识到，那一个星期虽然每天都很累，却是她今年最开心的时候，比拿到好成绩还开心。",
           "words": [
             "她|ta1",
             "意识|yi4 shi2",
@@ -21754,6 +22236,13 @@
             "一|yi1",
             "个|ge4",
             "星期|xing1 qi1",
+            "虽然|sui1 ran2",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "很|hen3",
+            "累|lei4",
+            "却|que4",
             "是|shi4",
             "她|ta1",
             "今年|jin1 nian2",
@@ -21769,12 +22258,12 @@
             "还|hai2",
             "开心|kai1 xin1"
           ],
-          "spoken": "ta1/yi4 shi2/dao4 , na4/yi2/ge5/xing1 qi1/shi4/ta1/jin1 nian2/zui4/kai1 xin1/de5/shi2 hou5 , bi3/na2/dao4/hao3/cheng2 ji4/hai2/kai1 xin1 .",
-          "de": "Ihr wurde klar, dass jene Woche die schönste Zeit ihres Jahres gewesen war, schöner noch als jede gute Note.",
-          "lit": "Sie wurde sich bewusst, jene eine Woche war ihre glücklichste Zeit dieses Jahr, noch glücklicher, als gute Noten zu bekommen."
+          "spoken": "ta1/yi4 shi2/dao4 , na4/yi2/ge5/xing1 qi1/sui1 ran2/mei3/tian1/dou1/hen3/lei4 , que4/shi4/ta1/jin1 nian2/zui4/kai1 xin1/de5/shi2 hou5 , bi3/na2/dao4/hao3/cheng2 ji4/hai2/kai1 xin1 .",
+          "de": "Ihr wurde klar, dass jene Woche trotz aller Müdigkeit die schönste Zeit ihres Jahres gewesen war, schöner noch als jede gute Note.",
+          "lit": "Ihr wurde bewusst, jene eine Woche war zwar jeden Tag sehr anstrengend, aber es war ihre glücklichste Zeit in diesem Jahr, noch glücklicher, als gute Noten zu bekommen."
         },
         {
-          "id": "h5-st29-10",
+          "id": "h5-st29-11",
           "zh": "于是她写下：喜欢给孩子上课，也喜欢看他们慢慢地进步。",
           "words": [
             "于是|yu2 shi4",
@@ -21799,16 +22288,21 @@
           "lit": "Daraufhin schrieb sie hin: mag es, Kindern Unterricht zu geben, mag es auch zu sehen, wie sie nach und nach Fortschritte machen."
         },
         {
-          "id": "h5-st29-11",
+          "id": "h5-st29-12",
           "para": true,
-          "zh": "七点，欣怡起床了。她拿起这张纸看了看，突然笑了起来。",
+          "zh": "七点，欣怡起床了，看见丽娜还在写，就拿起这张纸看了看，突然笑了起来。",
           "words": [
             "七|qi1",
             "点|dian3",
             "欣怡|xin1 yi2",
             "起床|qi3 chuang2",
             "了|le5",
-            "她|ta1",
+            "看见|kan4 jian4",
+            "丽娜|li4 na4",
+            "还|hai2",
+            "在|zai4",
+            "写|xie3",
+            "就|jiu4",
             "拿|na2",
             "起|qi3",
             "这|zhe4",
@@ -21822,13 +22316,13 @@
             "了|le5",
             "起来|qi3 lai2"
           ],
-          "spoken": "qi1/dian3 , xin1 yi2/qi3 chuang2/le5 . ta1/na2/qi3/zhe4/zhang1/zhi3/kan4/le5/kan4 , tu1 ran2/xiao4/le5/qi3 lai5 .",
-          "de": "Um sieben stand Xinyi auf. Sie nahm das Blatt, sah es sich an und musste plötzlich lachen.",
-          "lit": "Um sieben Uhr stand Xinyi auf. Sie nahm dieses Papier hoch, schaute es an und fing plötzlich an zu lachen."
+          "spoken": "qi1/dian3 , xin1 yi2/qi3 chuang2/le5 , kan4 jian4/li4 na4/hai2/zai4/xie3 , jiu4/na2/qi3/zhe4/zhang1/zhi3/kan4/le5/kan4 , tu1 ran2/xiao4/le5/qi3 lai5 .",
+          "de": "Um sieben stand Xinyi auf, sah, dass Lena immer noch schrieb, nahm das Blatt, sah es sich an und musste plötzlich lachen.",
+          "lit": "Um sieben stand Xinyi auf, sah, dass Lena noch schrieb, nahm dieses Blatt und sah es an, plötzlich fing sie an zu lachen."
         },
         {
-          "id": "h5-st29-12",
-          "zh": "你把“进步”的“步”写错了，下面多了一点。",
+          "id": "h5-st29-13",
+          "zh": "你把“进步”的“步”写错了，下面多了一点，跟你上次在出版社发现的一样。",
           "words": [
             "你|ni3",
             "把|ba3",
@@ -21842,14 +22336,23 @@
             "多|duo1",
             "了|le5",
             "一|yi1",
-            "点|dian3"
+            "点|dian3",
+            "跟|gen1",
+            "你|ni3",
+            "上|shang4",
+            "次|ci4",
+            "在|zai4",
+            "出版社|chu1 ban3 she4",
+            "发现|fa1 xian4",
+            "的|de5",
+            "一样|yi2 yang4"
           ],
-          "spoken": "ni2/ba3/jin4 bu4/de5/bu4/xie3/cuo4/le5 , xia4 mian5/duo1/le5/yi1/dian3 .",
-          "de": "Du hast das 步 in 进步 falsch geschrieben, unten ist ein Punkt zu viel.",
-          "lit": "Du hast das „bù“ von „jìnbù“ falsch geschrieben, unten ist ein Punkt mehr."
+          "spoken": "ni2/ba3/jin4 bu4/de5/bu4/xie3/cuo4/le5 , xia4 mian5/duo1/le5/yi1/dian3 , gen1/ni3/shang4/ci4/zai4/chu1 ban3 she4/fa1 xian4/de5/yi2 yang4 .",
+          "de": "Du hast das 步 in 进步 falsch geschrieben, unten ist ein Punkt zu viel, genau wie bei dem Fehler, den du neulich im Verlag gefunden hast.",
+          "lit": "Du hast das „步“ von „进步“ falsch geschrieben, unten ist ein Punkt zu viel, genauso wie das, was du letztes Mal im Verlag entdeckt hast."
         },
         {
-          "id": "h5-st29-13",
+          "id": "h5-st29-14",
           "zh": "丽娜一看，真的是。她笑着说：那第十一条就写：会写错字。",
           "words": [
             "丽娜|li4 na4",
@@ -21879,7 +22382,7 @@
           "lit": "Lena schaute, es war wirklich so. Sie sagte lachend: Dann schreibt man als elften Punkt: kann falsche Zeichen schreiben."
         },
         {
-          "id": "h5-st29-14",
+          "id": "h5-st29-15",
           "zh": "欣怡说：写错没关系。这张纸简直是一张地图，能告诉你往哪儿走。",
           "words": [
             "欣怡|xin1 yi2",
@@ -21907,7 +22410,7 @@
           "lit": "Xinyi sagte: Falsch schreiben macht nichts. Dieses Papier ist geradezu eine Landkarte, es kann dir sagen, wohin du gehst."
         },
         {
-          "id": "h5-st29-15",
+          "id": "h5-st29-16",
           "para": true,
           "zh": "八点多，丽娜的手机响了，是出版社的小常。",
           "words": [
@@ -21930,7 +22433,7 @@
           "lit": "Nach acht Uhr klingelte Lenas Handy, es war Xiao Chang vom Verlag."
         },
         {
-          "id": "h5-st29-16",
+          "id": "h5-st29-17",
           "zh": "小常说：江主任请你下午三点去她的办公室，她有重要的事要同你谈。",
           "words": [
             "小|xiao3",
@@ -21962,8 +22465,8 @@
           "lit": "Xiao Chang sagte: Leiterin Jiang bittet dich, nachmittags um drei Uhr in ihr Büro zu gehen, sie hat eine wichtige Sache, die sie mit dir besprechen will."
         },
         {
-          "id": "h5-st29-17",
-          "zh": "丽娜问是什么事，小常只说：是好事，你来了就知道了。",
+          "id": "h5-st29-18",
+          "zh": "丽娜问是什么事，小常在电话里笑了笑，只说：是好事，你来了就知道了。",
           "words": [
             "丽娜|li4 na4",
             "问|wen4",
@@ -21972,6 +22475,12 @@
             "事|shi4",
             "小|xiao3",
             "常|chang2",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "笑|xiao4",
+            "了|le5",
+            "笑|xiao4",
             "只|zhi3",
             "说|shuo1",
             "是|shi4",
@@ -21984,13 +22493,13 @@
             "知道|zhi1 dao4",
             "了|le5"
           ],
-          "spoken": "li4 na4/wen4/shi4/shen2 me5/shi4 , xiao3/chang2/zhi3/shuo1 : shi4/hao3/shi4 , ni3/lai2/le5/jiu4/zhi1 dao4/le5 .",
-          "de": "Lena fragte, worum es gehe, aber Xiao Chang sagte nur: Etwas Gutes, du wirst schon sehen.",
-          "lit": "Lena fragte, was für eine Sache, Xiao Chang sagte nur: Es ist eine gute Sache, wenn du kommst, weißt du es."
+          "spoken": "li4 na4/wen4/shi4/shen2 me5/shi4 , xiao3/chang2/zai4/dian4 hua4/li3/xiao4/le5/xiao4 , zhi3/shuo1 : shi4/hao3/shi4 , ni3/lai2/le5/jiu4/zhi1 dao4/le5 .",
+          "de": "Lena fragte, worum es gehe; Xiao Chang lachte am Telefon und sagte nur: Etwas Gutes, du wirst schon sehen.",
+          "lit": "Lena fragte, was für eine Sache es sei, Xiao Chang lächelte am Telefon und sagte nur: Es ist eine gute Sache, wenn du kommst, weißt du es."
         },
         {
-          "id": "h5-st29-18",
-          "zh": "挂了电话，丽娜又把那张纸认真地看了一遍，然后放进了包里。",
+          "id": "h5-st29-19",
+          "zh": "挂了电话，丽娜又把那张纸认真地看了一遍，把那个“步”字改了过来，然后放进了包里。",
           "words": [
             "挂|gua4",
             "了|le5",
@@ -22007,6 +22516,13 @@
             "了|le5",
             "一|yi1",
             "遍|bian4",
+            "把|ba3",
+            "那个|na4 ge5",
+            "步|bu4",
+            "字|zi4",
+            "改|gai3",
+            "了|le5",
+            "过来|guo4 lai2",
             "然后|ran2 hou4",
             "放|fang4",
             "进|jin4",
@@ -22014,12 +22530,12 @@
             "包|bao1",
             "里|li3"
           ],
-          "spoken": "gua4/le5/dian4 hua4 , li4 na4/you4/ba3/na4/zhang1/zhi3/ren4 zhen1/de5/kan4/le5/yi2/bian4 , ran2 hou4/fang4/jin4/le5/bao1/li5 .",
-          "de": "Nach dem Anruf las Lena das Blatt noch einmal genau durch und steckte es dann in ihre Tasche.",
-          "lit": "Nachdem sie aufgelegt hatte, schaute Lena jenes Papier noch einmal aufmerksam an, dann legte sie es in die Tasche."
+          "spoken": "gua4/le5/dian4 hua4 , li4 na4/you4/ba3/na4/zhang1/zhi3/ren4 zhen1/de5/kan4/le5/yi2/bian4 , ba3/na4 ge5/bu4/zi4/gai3/le5/guo4 lai5 , ran2 hou4/fang4/jin4/le5/bao1/li5 .",
+          "de": "Nach dem Anruf las Lena das Blatt noch einmal genau durch, verbesserte das 步 und steckte es dann in ihre Tasche.",
+          "lit": "Nachdem sie aufgelegt hatte, sah Lena das Blatt noch einmal gewissenhaft durch, korrigierte das Zeichen „步“ und steckte es dann in die Tasche."
         },
         {
-          "id": "h5-st29-19",
+          "id": "h5-st29-20",
           "zh": "她想：不管江主任说什么，这十条都是我自己的答案。",
           "words": [
             "她|ta1",
@@ -22145,12 +22661,12 @@
             "an Haorans Laden"
           ],
           "answer": 0,
-          "at": "h5-st29-07"
+          "at": "h5-st29-08"
         },
         {
           "type": "zh",
-          "from": "h5-st29-11",
-          "at": "h5-st29-14",
+          "from": "h5-st29-12",
+          "at": "h5-st29-15",
           "q": {
             "id": "h5-st29-q2",
             "zh": "欣怡为什么笑了？",
@@ -22215,11 +22731,11 @@
             "mit einem Brief"
           ],
           "answer": 0,
-          "at": "h5-st29-14"
+          "at": "h5-st29-15"
         },
         {
           "type": "zh",
-          "at": "h5-st29-15",
+          "at": "h5-st29-16",
           "q": {
             "id": "h5-st29-q3",
             "zh": "谁给丽娜打了电话？",
@@ -22279,8 +22795,8 @@
             "Es dauert nur fünf Minuten."
           ],
           "answer": 0,
-          "at": "h5-st29-17",
-          "from": "h5-st29-16"
+          "at": "h5-st29-18",
+          "from": "h5-st29-17"
         },
         {
           "type": "pairs",
@@ -23114,7 +23630,7 @@
       "lines": [
         {
           "id": "h5-st31-01",
-          "zh": "视频电话快结束的时候，外婆从小盒子里拿出了一封信。",
+          "zh": "视频电话快结束的时候，外婆说要给她们看一样东西，从一个小盒子里拿出了一封信。",
           "words": [
             "视频|shi4 pin2",
             "电话|dian4 hua4",
@@ -23123,7 +23639,17 @@
             "的|de5",
             "时候|shi2 hou5",
             "外婆|wai4 po2",
-            "从小|cong2 xiao3",
+            "说|shuo1",
+            "要|yao4",
+            "给|gei3",
+            "她们|ta1 men5",
+            "看|kan4",
+            "一样|yi2 yang4",
+            "东西|dong1 xi5",
+            "从|cong2",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
             "盒子|he2 zi5",
             "里|li3",
             "拿|na2",
@@ -23133,9 +23659,9 @@
             "封|feng1",
             "信|xin4"
           ],
-          "spoken": "shi4 pin2/dian4 hua4/kuai4/jie2 shu4/de5/shi2 hou5 , wai4 po2/cong2 xiao3/he2 zi5/li3/na2/chu1/le5/yi4/feng1/xin4 .",
-          "de": "Als der Videoanruf fast vorbei war, nahm Oma einen Brief aus der kleinen Schachtel.",
-          "lit": "Als das Videotelefonat bald zu Ende war, nahm Oma aus der kleinen Schachtel einen Brief heraus."
+          "spoken": "shi4 pin2/dian4 hua4/kuai4/jie2 shu4/de5/shi2 hou5 , wai4 po2/shuo1/yao4/gei3/ta1 men5/kan4/yi2 yang4/dong1 xi5 , cong2/yi2/ge5/xiao3/he2 zi5/li3/na2/chu1/le5/yi4/feng1/xin4 .",
+          "de": "Als der Videoanruf fast vorbei war, sagte Oma, sie wolle ihnen etwas zeigen, und nahm einen Brief aus der kleinen Schachtel.",
+          "lit": "Als der Videoanruf bald zu Ende war, sagte Oma, sie wolle ihnen eine Sache zeigen, und nahm aus der kleinen Schachtel einen Brief."
         },
         {
           "id": "h5-st31-02",
@@ -23248,7 +23774,7 @@
         },
         {
           "id": "h5-st31-06",
-          "zh": "白天我在下面修机器，晚上就上来看星星。",
+          "zh": "白天我在下面修机器，又热又吵，晚上就上来看星星，一边看一边想你。",
           "words": [
             "白天|bai2 tian1",
             "我|wo3",
@@ -23256,15 +23782,24 @@
             "下面|xia4 mian4",
             "修|xiu1",
             "机器|ji1 qi4",
+            "又|you4",
+            "热|re4",
+            "又|you4",
+            "吵|chao3",
             "晚上|wan3 shang5",
             "就|jiu4",
             "上来|shang4 lai2",
             "看|kan4",
-            "星星|xing1 xing5"
+            "星星|xing1 xing5",
+            "一边|yi4 bian1",
+            "看|kan4",
+            "一边|yi4 bian1",
+            "想|xiang3",
+            "你|ni3"
           ],
-          "spoken": "bai2 tian1/wo3/zai4/xia4 mian5/xiu1/ji1 qi4 , wan3 shang5/jiu4/shang4 lai5/kan4/xing1 xing5 .",
-          "de": "Tagsüber repariere ich unten die Maschinen, abends komme ich hoch und schaue mir die Sterne an.",
-          "lit": "Tagsüber repariere ich unten Maschinen, abends komme ich herauf und schaue Sterne an."
+          "spoken": "bai2 tian1/wo3/zai4/xia4 mian5/xiu1/ji1 qi4 , you4/re4/you4/chao3 , wan3 shang5/jiu4/shang4 lai5/kan4/xing1 xing5 , yi4 bian1/kan4/yi4 bian1/xiang2/ni3 .",
+          "de": "Tagsüber repariere ich unten die Maschinen, da ist es heiß und laut; abends komme ich hoch, schaue mir die Sterne an und denke dabei an dich.",
+          "lit": "Tagsüber repariere ich unten Maschinen, es ist heiß und laut, abends komme ich herauf und schaue die Sterne an, während ich schaue, denke ich an dich."
         },
         {
           "id": "h5-st31-07",
@@ -23383,6 +23918,38 @@
         },
         {
           "id": "h5-st31-11",
+          "zh": "她说，外公上船以前，每天早上都来她的店里，可是每次只买一个面包。",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "外公|wai4 gong1",
+            "上|shang4",
+            "船|chuan2",
+            "以前|yi3 qian2",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "来|lai2",
+            "她|ta1",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "次|ci4",
+            "只|zhi3",
+            "买|mai3",
+            "一|yi1",
+            "个|ge4",
+            "面包|mian4 bao1"
+          ],
+          "spoken": "ta1/shuo1 , wai4 gong1/shang4/chuan2/yi3 qian2 , mei3/tian1/zao3 shang5/dou1/lai2/ta1/de5/dian4/li5 , ke3 shi4/mei3/ci4/zhi2/mai3/yi2/ge5/mian4 bao1 .",
+          "de": "Sie erzählte, Opa sei vor der Abfahrt jeden Morgen in ihren Laden gekommen, habe aber jedes Mal nur ein einziges Brot gekauft.",
+          "lit": "Sie sagte, bevor Opa aufs Schiff ging, kam er jeden Morgen in ihren Laden, aber jedes Mal kaufte er nur ein Brot."
+        },
+        {
+          "id": "h5-st31-12",
           "zh": "妈妈在一边说：原来是这样，所以爸爸从来不吃外面买的面包。",
           "words": [
             "妈妈|ma1 ma5",
@@ -23407,7 +23974,7 @@
           "lit": "Mama sagte an der Seite: Ursprünglich ist es so, darum hat Papa nie draußen gekauftes Brot gegessen."
         },
         {
-          "id": "h5-st31-12",
+          "id": "h5-st31-13",
           "zh": "丽娜的眼泪流了下来，欣怡在旁边也擦了擦眼睛。",
           "words": [
             "丽娜|li4 na4",
@@ -23430,7 +23997,7 @@
           "lit": "Lenas Tränen flossen herunter, Xinyi wischte sich daneben auch die Augen."
         },
         {
-          "id": "h5-st31-13",
+          "id": "h5-st31-14",
           "para": true,
           "zh": "外婆说，这封信她读过很多遍，可是你外公去世以后，她一次也没有打开过。",
           "words": [
@@ -23463,8 +24030,8 @@
           "lit": "Oma sagte, diesen Brief hat sie viele Male gelesen, aber nachdem dein Opa gestorben ist, hat sie ihn nicht ein einziges Mal geöffnet."
         },
         {
-          "id": "h5-st31-14",
-          "zh": "“今天能读给你们听，我心里反而轻松了。”",
+          "id": "h5-st31-15",
+          "zh": "“今天能读给你们听，我心里反而轻松了，好像他也在这儿听着。”",
           "words": [
             "今天|jin1 tian1",
             "能|neng2",
@@ -23476,14 +24043,21 @@
             "心里|xin1 li3",
             "反而|fan3 er2",
             "轻松|qing1 song1",
-            "了|le5"
+            "了|le5",
+            "好像|hao3 xiang4",
+            "他|ta1",
+            "也|ye3",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "听|ting1",
+            "着|zhe5"
           ],
-          "spoken": "jin1 tian1/neng2/du2/gei2/ni3 men5/ting1 , wo3/xin1 li2/fan3 er2/qing1 song1/le5 .",
-          "de": "„Dass ich ihn euch heute vorlesen kann, macht mir das Herz eher leichter.“",
-          "lit": "„Heute kann ich ihn euch zum Hören vorlesen, im Herzen bin ich im Gegenteil leichter geworden.“"
+          "spoken": "jin1 tian1/neng2/du2/gei2/ni3 men5/ting1 , wo3/xin1 li2/fan3 er2/qing1 song1/le5 , hao3 xiang4/ta1/ye3/zai4/zhe4 r5/ting1/zhe5 .",
+          "de": "„Dass ich ihn euch heute vorlesen kann, macht mir das Herz eher leichter, als würde er hier mithören.“",
+          "lit": "„Dass ich ihn euch heute vorlesen kann, ist mir im Herzen eher leichter geworden, als ob er auch hier zuhört.“"
         },
         {
-          "id": "h5-st31-15",
+          "id": "h5-st31-16",
           "zh": "丽娜问外婆，能不能把这封信也拍下来，她想以后再慢慢读。",
           "words": [
             "丽娜|li4 na4",
@@ -23512,7 +24086,7 @@
           "lit": "Lena fragte Oma, ob sie diesen Brief auch abfotografieren kann, sie möchte ihn später noch langsam lesen."
         },
         {
-          "id": "h5-st31-16",
+          "id": "h5-st31-17",
           "zh": "外婆想了想，说：不管怎么说，这是你外公写给我的信，不是写给大家的。",
           "words": [
             "外婆|wai4 po2",
@@ -23544,7 +24118,7 @@
           "lit": "Oma dachte nach und sagte: Wie auch immer man es sagt, das ist der Brief, den dein Opa an mich geschrieben hat, nicht an alle geschrieben."
         },
         {
-          "id": "h5-st31-17",
+          "id": "h5-st31-18",
           "zh": "然后她又笑了：好吧，你可以拍，可是不能给别人看。",
           "words": [
             "然后|ran2 hou4",
@@ -23569,9 +24143,9 @@
           "lit": "Danach lachte sie wieder: Gut, du kannst fotografieren, aber du darfst ihn anderen nicht zeigen."
         },
         {
-          "id": "h5-st31-18",
+          "id": "h5-st31-19",
           "para": true,
-          "zh": "挂了电话，丽娜在本子上写：我的根，也在汉堡。",
+          "zh": "挂了电话，丽娜在本子上写：我的根，也在汉堡。在北京，我也在慢慢长出新的根。",
           "words": [
             "挂|gua4",
             "了|le5",
@@ -23586,14 +24160,26 @@
             "根|gen1",
             "也|ye3",
             "在|zai4",
-            "汉堡|han4 bao3"
+            "汉堡|han4 bao3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "我|wo3",
+            "也|ye3",
+            "在|zai4",
+            "慢|man4",
+            "慢|man4",
+            "长|chang2",
+            "出|chu1",
+            "新|xin1",
+            "的|de5",
+            "根|gen1"
           ],
-          "spoken": "gua4/le5/dian4 hua4 , li4 na4/zai4/ben3 zi5/shang5/xie3 : wo3/de5/gen1 , ye3/zai4/han4 bao3 .",
-          "de": "Nach dem Anruf schrieb Lena in ihr Heft: Meine Wurzeln sind auch in Hamburg.",
-          "lit": "Nachdem sie aufgelegt hatte, schrieb Lena auf das Heft: Meine Wurzeln sind auch in Hamburg."
+          "spoken": "gua4/le5/dian4 hua4 , li4 na4/zai4/ben3 zi5/shang5/xie3 : wo3/de5/gen1 , ye3/zai4/han4 bao3 . zai4/bei3 jing1 , wo2/ye3/zai4/man4/man4/chang2/chu1/xin1/de5/gen1 .",
+          "de": "Nach dem Anruf schrieb Lena in ihr Heft: Meine Wurzeln sind auch in Hamburg. Und in Peking wachsen mir langsam neue.",
+          "lit": "Nach dem Auflegen schrieb Lena in ihr Heft: Meine Wurzeln sind auch in Hamburg. In Peking wachsen mir auch langsam neue Wurzeln."
         },
         {
-          "id": "h5-st31-19",
+          "id": "h5-st31-20",
           "zh": "她想，明年夏天回汉堡，她要请外婆再做一次面包，就像外公吃了五十年的那种。",
           "words": [
             "她|ta1",
@@ -23786,7 +24372,7 @@
             "Er mochte kein Brot."
           ],
           "answer": 0,
-          "at": "h5-st31-11"
+          "at": "h5-st31-12"
         },
         {
           "q": "Was sagt Oma über den Brief?",
@@ -23796,12 +24382,12 @@
             "Sie hatte ihn lange verloren."
           ],
           "answer": 0,
-          "at": "h5-st31-13"
+          "at": "h5-st31-14"
         },
         {
           "type": "zh",
-          "from": "h5-st31-13",
-          "at": "h5-st31-17",
+          "from": "h5-st31-14",
+          "at": "h5-st31-18",
           "q": {
             "id": "h5-st31-q3",
             "zh": "外婆让丽娜拍这封信吗？",
@@ -23948,7 +24534,7 @@
         },
         {
           "id": "h5-st32-03",
-          "zh": "他一进门，女儿就拿着一本日历跑了过来。",
+          "zh": "他一进门，女儿就拿着一本日历跑了过来，说今年的日历只剩最后一张了。",
           "words": [
             "他|ta1",
             "一|yi1",
@@ -23963,11 +24549,21 @@
             "日历|ri4 li4",
             "跑|pao3",
             "了|le5",
-            "过来|guo4 lai2"
+            "过来|guo4 lai2",
+            "说|shuo1",
+            "今年|jin1 nian2",
+            "的|de5",
+            "日历|ri4 li4",
+            "只|zhi3",
+            "剩|sheng4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "张|zhang1",
+            "了|le5"
           ],
-          "spoken": "ta1/yi2/jin4/men2 , nv3 er2/jiu4/na2/zhe5/yi4/ben3/ri4 li4/pao3/le5/guo4 lai5 .",
-          "de": "Kaum war er zur Tür herein, kam seine Tochter mit einem Kalender angelaufen.",
-          "lit": "Sobald er zur Tür hereinkam, lief die Tochter mit einem Kalender in der Hand herbei."
+          "spoken": "ta1/yi2/jin4/men2 , nv3 er2/jiu4/na2/zhe5/yi4/ben3/ri4 li4/pao3/le5/guo4 lai5 , shuo1/jin1 nian2/de5/ri4 li4/zhi3/sheng4/zui4 hou4/yi4/zhang1/le5 .",
+          "de": "Kaum war er zur Tür herein, kam seine Tochter mit einem Kalender angelaufen und sagte, vom diesjährigen Kalender sei nur noch das letzte Blatt übrig.",
+          "lit": "Sobald er zur Tür hereinkam, lief die Tochter mit einem Kalender herbei und sagte, vom Kalender dieses Jahres sei nur noch das letzte Blatt übrig."
         },
         {
           "id": "h5-st32-04",
@@ -24031,13 +24627,25 @@
         {
           "id": "h5-st32-06",
           "para": true,
-          "zh": "十一点半，女儿在沙发上睡着了，那本日历还在她手里。",
+          "zh": "十一点半，女儿说自己一点儿也不困，可是没过多久，就在沙发上睡着了，那本日历还在她手里。",
           "words": [
             "十|shi2",
             "一|yi1",
             "点|dian3",
             "半|ban4",
             "女儿|nv3 er2",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "困|kun4",
+            "可是|ke3 shi4",
+            "没|mei2",
+            "过|guo4",
+            "多|duo1",
+            "久|jiu3",
+            "就|jiu4",
             "在|zai4",
             "沙发|sha1 fa1",
             "上|shang4",
@@ -24053,9 +24661,9 @@
             "手|shou3",
             "里|li3"
           ],
-          "spoken": "shi2/yi1/dian3/ban4 , nv3 er2/zai4/sha1 fa1/shang4/shui4/zhao2/le5 , na4/ben3/ri4 li4/hai2/zai4/ta1/shou3/li5 .",
-          "de": "Um halb zwölf schlief die Tochter auf dem Sofa ein, den Kalender noch in der Hand.",
-          "lit": "Um halb zwölf schlief die Tochter auf dem Sofa ein, jener Kalender war noch in ihrer Hand."
+          "spoken": "shi2/yi1/dian3/ban4 , nv3 er2/shuo1/zi4 ji3/yi4 dian2 r5/ye3/bu2/kun4 , ke3 shi4/mei2/guo4/duo1/jiu3 , jiu4/zai4/sha1 fa1/shang4/shui4/zhao2/le5 , na4/ben3/ri4 li4/hai2/zai4/ta1/shou3/li5 .",
+          "de": "Um halb zwölf sagte die Tochter, sie sei überhaupt nicht müde, doch kurz darauf schlief sie auf dem Sofa ein, den Kalender noch in der Hand.",
+          "lit": "Um halb zwölf sagte die Tochter, sie sei kein bisschen schläfrig, aber nicht lange danach war sie auf dem Sofa eingeschlafen, jener Kalender war noch in ihrer Hand."
         },
         {
           "id": "h5-st32-07",
@@ -24142,7 +24750,7 @@
         },
         {
           "id": "h5-st32-10",
-          "zh": "而且，钢琴他始终没有放下，每个星期都要弹几次。",
+          "zh": "而且，钢琴他始终没有放下，每个星期都要弹几次，偶尔还在医院的活动上弹给病人听。",
           "words": [
             "而且|er2 qie3",
             "钢琴|gang1 qin2",
@@ -24158,11 +24766,22 @@
             "要|yao4",
             "弹|tan2",
             "几|ji3",
-            "次|ci4"
+            "次|ci4",
+            "偶尔|ou3 er3",
+            "还|hai2",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "的|de5",
+            "活动|huo2 dong4",
+            "上|shang4",
+            "弹|tan2",
+            "给|gei3",
+            "病人|bing4 ren2",
+            "听|ting1"
           ],
-          "spoken": "er2 qie3 , gang1 qin2/ta1/shi3 zhong1/mei2 you3/fang4/xia4 , mei3/ge5/xing1 qi1/dou1/yao4/tan2/ji3/ci4 .",
-          "de": "Und das Klavier hat er nie aufgegeben; jede Woche spielt er ein paarmal.",
-          "lit": "Außerdem hat er das Klavier immer nicht niedergelegt, jede Woche spielt er einige Male."
+          "spoken": "er2 qie3 , gang1 qin2/ta1/shi3 zhong1/mei2 you3/fang4/xia4 , mei3/ge5/xing1 qi1/dou1/yao4/tan2/ji3/ci4 , ou2 er3/hai2/zai4/yi1 yuan4/de5/huo2 dong4/shang4/tan2/gei3/bing4 ren2/ting1 .",
+          "de": "Und das Klavier hat er nie aufgegeben; jede Woche spielt er ein paarmal, und manchmal spielt er bei Veranstaltungen im Krankenhaus für die Patienten.",
+          "lit": "Außerdem hat er das Klavier nie losgelassen, jede Woche spielt er ein paarmal, gelegentlich spielt er noch bei Veranstaltungen im Krankenhaus den Patienten vor."
         },
         {
           "id": "h5-st32-11",
@@ -24320,7 +24939,7 @@
         },
         {
           "id": "h5-st32-17",
-          "zh": "保罗说：“是啊。新的一年，是从一个好消息开始的。”",
+          "zh": "保罗说：“是啊。新的一年，是从一个好消息开始的。明天我再告诉你是什么消息。”",
           "words": [
             "保罗|bao3 luo2",
             "说|shuo1",
@@ -24337,11 +24956,19 @@
             "好|hao3",
             "消息|xiao1 xi5",
             "开始|kai1 shi3",
-            "的|de5"
+            "的|de5",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "再|zai4",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "是|shi4",
+            "什么|shen2 me5",
+            "消息|xiao1 xi5"
           ],
-          "spoken": "bao3 luo2/shuo1 : shi4/a5 . xin1/de5/yi4/nian2 , shi4/cong2/yi2/ge5/hao3/xiao1 xi5/kai1 shi3/de5 .",
-          "de": "Paul sagte: „Ja. Das neue Jahr hat mit einer guten Nachricht angefangen.“",
-          "lit": "Paul sagte: „Ja. Das neue Jahr hat mit einer guten Nachricht begonnen.“"
+          "spoken": "bao3 luo2/shuo1 : shi4/a5 . xin1/de5/yi4/nian2 , shi4/cong2/yi2/ge5/hao3/xiao1 xi5/kai1 shi3/de5 . ming2 tian1/wo3/zai4/gao4 su5/ni3/shi4/shen2 me5/xiao1 xi5 .",
+          "de": "Paul sagte: „Ja. Das neue Jahr hat mit einer guten Nachricht angefangen. Morgen erzähle ich dir, was für eine.“",
+          "lit": "Paul sagte: „Ja. Das neue Jahr hat mit einer guten Nachricht angefangen. Morgen sage ich dir noch, was für eine Nachricht.“"
         },
         {
           "id": "h5-st32-18",
@@ -26262,7 +26889,7 @@
             "大|da4",
             "商家|shang1 jia1"
           ],
-          "spoken": "lao3/jie1/shang4/de5/xiao3/dian4/yu3/da4/shang1 jia1",
+          "spoken": "lao3/jie1/shang5/de5/xiao3/dian4/yu3/da4/shang1 jia1",
           "de": "Kleine Läden und große Ketten in der alten Straße",
           "lit": "Die kleinen Läden und großen Händler in der alten Straße"
         },
@@ -27497,8 +28124,9 @@
         },
         {
           "id": "h5-st38-05",
-          "zh": "当时这辆车每小时行驶八十公里，超过了这条路六十公里的限制。",
+          "zh": "此外，当时这辆车每小时行驶八十公里，超过了这条路六十公里的限制。",
           "words": [
+            "此外|ci3 wai4",
             "当时|dang1 shi2",
             "这|zhe4",
             "辆|liang4",
@@ -27520,9 +28148,9 @@
             "的|de5",
             "限制|xian4 zhi4"
           ],
-          "spoken": "dang1 shi2/zhe4/liang4/che1/mei2/xiao3 shi2/xing2 shi3/ba1/shi2/gong1 li3 , chao1 guo4/le5/zhe4/tiao2/lu4/liu4/shi2/gong1 li3/de5/xian4 zhi4 .",
-          "de": "Der Wagen fuhr damals achtzig Kilometer pro Stunde und überschritt damit die Höchstgeschwindigkeit von sechzig auf dieser Straße.",
-          "lit": "Damals fuhr dieses Auto pro Stunde achtzig Kilometer und überschritt die Beschränkung dieser Straße von sechzig Kilometern."
+          "spoken": "ci3 wai4 , dang1 shi2/zhe4/liang4/che1/mei2/xiao3 shi2/xing2 shi3/ba1/shi2/gong1 li3 , chao1 guo4/le5/zhe4/tiao2/lu4/liu4/shi2/gong1 li3/de5/xian4 zhi4 .",
+          "de": "Außerdem fuhr der Wagen damals achtzig Kilometer pro Stunde und überschritt damit die Höchstgeschwindigkeit von sechzig auf dieser Straße.",
+          "lit": "Außerdem fuhr dieses Auto damals pro Stunde achtzig Kilometer und überschritt die Beschränkung dieser Straße von sechzig Kilometern."
         },
         {
           "id": "h5-st38-06",
@@ -27592,7 +28220,7 @@
         {
           "id": "h5-st38-09",
           "para": true,
-          "zh": "交警提醒开车的人，一定要遵守交通规则，不能超速，红灯时必须停车。",
+          "zh": "交警提醒开车的人，一定要遵守交通规则，不能超速，红灯时必须停车，否则很容易发生事故。",
           "words": [
             "交警|jiao1 jing3",
             "提醒|ti2 xing3",
@@ -27611,11 +28239,16 @@
             "灯|deng1",
             "时|shi2",
             "必须|bi4 xu1",
-            "停车|ting2 che1"
+            "停车|ting2 che1",
+            "否则|fou3 ze2",
+            "很|hen3",
+            "容易|rong2 yi4",
+            "发生|fa1 sheng1",
+            "事故|shi4 gu4"
           ],
-          "spoken": "jiao1 jing3/ti2 xing3/kai1 che1/de5/ren2 , yi2 ding4/yao4/zun1 shou3/jiao1 tong1/gui1 ze2 , bu4/neng2/chao1 su4 , hong2/deng1/shi2/bi4 xu1/ting2 che1 .",
-          "de": "Die Verkehrspolizei erinnert Autofahrer daran, sich unbedingt an die Verkehrsregeln zu halten, nicht zu schnell zu fahren und bei Rot anzuhalten.",
-          "lit": "Die Verkehrspolizei erinnert die Menschen, die Auto fahren: Man muss unbedingt die Verkehrsregeln befolgen, darf die Geschwindigkeit nicht überschreiten, beim roten Licht muss man anhalten."
+          "spoken": "jiao1 jing3/ti2 xing3/kai1 che1/de5/ren2 , yi2 ding4/yao4/zun1 shou3/jiao1 tong1/gui1 ze2 , bu4/neng2/chao1 su4 , hong2/deng1/shi2/bi4 xu1/ting2 che1 , fou3 ze2/hen3/rong2 yi4/fa1 sheng1/shi4 gu4 .",
+          "de": "Die Verkehrspolizei erinnert Autofahrer daran, sich unbedingt an die Verkehrsregeln zu halten, nicht zu schnell zu fahren und bei Rot anzuhalten, sonst kommt es leicht zu einem Unfall.",
+          "lit": "Die Verkehrspolizei erinnert die Menschen, die Auto fahren: Man muss unbedingt die Verkehrsregeln befolgen, darf die Geschwindigkeit nicht überschreiten, beim roten Licht muss man anhalten, sonst passiert sehr leicht ein Unfall."
         },
         {
           "id": "h5-st38-10",
@@ -27747,7 +28380,7 @@
         {
           "type": "gap",
           "line": "h5-st38-05",
-          "gap": 19,
+          "gap": 20,
           "wrong": [
             "义务|yi4 wu4",
             "权利|quan2 li4"
@@ -27958,7 +28591,7 @@
         },
         {
           "id": "h5-st39-03",
-          "zh": "这种车只有二十公斤，比一般的电动自行车轻很多。",
+          "zh": "这种车只有二十公斤，比一般的电动自行车轻很多，因此骑起来很轻松。",
           "words": [
             "这|zhe4",
             "种|zhong3",
@@ -27974,11 +28607,16 @@
             "自行车|zi4 xing2 che1",
             "轻|qing1",
             "很|hen3",
-            "多|duo1"
+            "多|duo1",
+            "因此|yin1 ci3",
+            "骑|qi2",
+            "起来|qi3 lai2",
+            "很|hen3",
+            "轻松|qing1 song1"
           ],
-          "spoken": "zhe4/zhong3/che1/zhi2 you3/er4/shi2/gong1 jin1 , bi3/yi4 ban1/de5/dian4 dong4/zi4 xing2 che1/qing1/hen3/duo1 .",
-          "de": "Es wiegt nur zwanzig Kilo, viel weniger als ein gewöhnliches E-Bike.",
-          "lit": "Diese Art Fahrzeug hat nur zwanzig Kilogramm, es ist viel leichter als gewöhnliche elektrische Fahrräder."
+          "spoken": "zhe4/zhong3/che1/zhi2 you3/er4/shi2/gong1 jin1 , bi3/yi4 ban1/de5/dian4 dong4/zi4 xing2 che1/qing1/hen3/duo1 , yin1 ci3/qi2/qi3 lai5/hen3/qing1 song1 .",
+          "de": "Es wiegt nur zwanzig Kilo, viel weniger als ein gewöhnliches E-Bike, und fährt sich deshalb ganz leicht.",
+          "lit": "Diese Art Fahrzeug hat nur zwanzig Kilogramm, es ist viel leichter als gewöhnliche elektrische Fahrräder, deshalb ist das Fahren sehr mühelos."
         },
         {
           "id": "h5-st39-04",
@@ -28109,12 +28747,11 @@
         },
         {
           "id": "h5-st39-09",
-          "zh": "没有网络的时候，车也能正常使用。车上的小屏幕会显示速度和还能骑多少公里。",
+          "zh": "即使没有网络，车也能正常使用。车上的小屏幕会显示速度和还能骑多少公里。",
           "words": [
+            "即使|ji2 shi3",
             "没有|mei2 you3",
             "网络|wang3 luo4",
-            "的|de5",
-            "时候|shi2 hou5",
             "车|che1",
             "也|ye3",
             "能|neng2",
@@ -28135,9 +28772,9 @@
             "多少|duo1 shao5",
             "公里|gong1 li3"
           ],
-          "spoken": "mei2 you2/wang3 luo4/de5/shi2 hou5 , che1/ye3/neng2/zheng4 chang2/shi3 yong4 . che1/shang5/de5/xiao3/ping2 mu4/hui4/xian3 shi4/su4 du4/he2/hai2/neng2/qi2/duo1 shao5/gong1 li3 .",
-          "de": "Auch ohne Netz funktioniert das Rad normal. Der kleine Bildschirm zeigt das Tempo und wie weit man noch fahren kann.",
-          "lit": "Wenn es kein Netz gibt, kann man das Fahrzeug auch normal benutzen. Der kleine Bildschirm auf dem Fahrzeug zeigt die Geschwindigkeit und wie viele Kilometer man noch fahren kann."
+          "spoken": "ji2 shi3/mei2 you2/wang3 luo4 , che1/ye3/neng2/zheng4 chang2/shi3 yong4 . che1/shang5/de5/xiao3/ping2 mu4/hui4/xian3 shi4/su4 du4/he2/hai2/neng2/qi2/duo1 shao5/gong1 li3 .",
+          "de": "Selbst ohne Netz funktioniert das Rad normal. Der kleine Bildschirm zeigt das Tempo und wie weit man noch fahren kann.",
+          "lit": "Selbst wenn es kein Netz gibt, kann man das Fahrzeug normal benutzen. Der kleine Bildschirm auf dem Fahrzeug zeigt die Geschwindigkeit und wie viele Kilometer man noch fahren kann."
         },
         {
           "id": "h5-st39-10",
@@ -29912,7 +30549,7 @@
         {
           "id": "h5-st42-08",
           "para": true,
-          "zh": "这把壶有着很高的价值：它让我们看到了唐朝人的生活，也让我们知道，那个时代的人多么会做东西。",
+          "zh": "这把壶有着很高的价值：它不仅让我们看到了唐朝人的生活，还让我们知道，那个时代的人多么会做东西。",
           "words": [
             "这|zhe4",
             "把|ba3",
@@ -29923,6 +30560,7 @@
             "的|de5",
             "价值|jia4 zhi2",
             "它|ta1",
+            "不仅|bu4 jin3",
             "让|rang4",
             "我们|wo3 men5",
             "看|kan4",
@@ -29932,7 +30570,7 @@
             "人|ren2",
             "的|de5",
             "生活|sheng1 huo2",
-            "也|ye3",
+            "还|hai2",
             "让|rang4",
             "我们|wo3 men5",
             "知道|zhi1 dao4",
@@ -29945,9 +30583,9 @@
             "做|zuo4",
             "东西|dong1 xi5"
           ],
-          "spoken": "zhe4/ba3/hu2/you3 zhe5/hen3/gao1/de5/jia4 zhi2 : ta1/rang4/wo3 men5/kan4/dao4/le5/tang2 chao2/ren2/de5/sheng1 huo2 , ye3/rang4/wo3 men5/zhi1 dao4 , na4 ge5/shi2 dai4/de5/ren2/duo1 me5/hui4/zuo4/dong1 xi5 .",
-          "de": "Die Kanne hat einen sehr hohen Wert: Sie zeigt uns, wie die Menschen zur Tang-Zeit lebten, und wie geschickt die Leute damals Dinge machten.",
-          "lit": "Diese Kanne hat einen sehr hohen Wert: Sie lässt uns das Leben der Menschen der Tang-Dynastie sehen und lässt uns wissen, wie gut die Menschen jener Zeit Dinge herstellen konnten."
+          "spoken": "zhe4/ba3/hu2/you3 zhe5/hen3/gao1/de5/jia4 zhi2 : ta1/bu4 jin3/rang4/wo3 men5/kan4/dao4/le5/tang2 chao2/ren2/de5/sheng1 huo2 , hai2/rang4/wo3 men5/zhi1 dao4 , na4 ge5/shi2 dai4/de5/ren2/duo1 me5/hui4/zuo4/dong1 xi5 .",
+          "de": "Die Kanne hat einen sehr hohen Wert: Sie zeigt uns nicht nur, wie die Menschen zur Tang-Zeit lebten, sondern auch, wie geschickt die Leute damals Dinge machten.",
+          "lit": "Diese Kanne hat einen sehr hohen Wert: Sie lässt uns nicht nur das Leben der Menschen der Tang-Dynastie sehen, sondern lässt uns auch wissen, wie gut die Menschen jener Zeit Dinge herstellen konnten."
         },
         {
           "id": "h5-st42-09",
@@ -29981,8 +30619,9 @@
         {
           "id": "h5-st42-10",
           "para": true,
-          "zh": "来看它的人很多，请大家排队，慢慢看。",
+          "zh": "由于来看它的人很多，请大家排队，慢慢看。",
           "words": [
+            "由于|you2 yu2",
             "来|lai2",
             "看|kan4",
             "它|ta1",
@@ -29997,9 +30636,9 @@
             "慢|man4",
             "看|kan4"
           ],
-          "spoken": "lai2/kan4/ta1/de5/ren2/hen3/duo1 , qing3/da4 jia1/pai2 dui4 , man4/man4/kan4 .",
-          "de": "Viele Besucher wollen sie sehen: Bitte stellen Sie sich an und lassen Sie sich Zeit.",
-          "lit": "Die Menschen, die kommen, um sie anzusehen, sind viele; bitte stellen Sie sich alle an und schauen Sie langsam."
+          "spoken": "you2 yu2/lai2/kan4/ta1/de5/ren2/hen3/duo1 , qing3/da4 jia1/pai2 dui4 , man4/man4/kan4 .",
+          "de": "Weil viele Besucher sie sehen wollen, stellen Sie sich bitte an und lassen Sie sich Zeit.",
+          "lit": "Da die Menschen, die kommen, um sie anzusehen, viele sind, stellen Sie sich bitte alle an und schauen Sie langsam."
         },
         {
           "id": "h5-st42-11",
@@ -31571,7 +32210,7 @@
         },
         {
           "id": "h5-st45-05",
-          "zh": "老板报名以后拿到了号码，可是比赛前几天，他的腿受伤，不能跑。",
+          "zh": "老板报名以后拿到了号码，然而比赛前几天，他的腿受伤，不能跑。",
           "words": [
             "老板|lao3 ban3",
             "报名|bao4 ming2",
@@ -31580,7 +32219,7 @@
             "到|dao4",
             "了|le5",
             "号码|hao4 ma3",
-            "可是|ke3 shi4",
+            "然而|ran2 er2",
             "比赛|bi3 sai4",
             "前|qian2",
             "几|ji3",
@@ -31593,7 +32232,7 @@
             "能|neng2",
             "跑|pao3"
           ],
-          "spoken": "lao2 ban3/bao4 ming2/yi3 hou4/na2/dao4/le5/hao4 ma3 , ke3 shi4/bi3 sai4/qian2/ji3/tian1 , ta1/de5/tui3/shou4 shang1 , bu4/neng2/pao3 .",
+          "spoken": "lao2 ban3/bao4 ming2/yi3 hou4/na2/dao4/le5/hao4 ma3 , ran2 er2/bi3 sai4/qian2/ji3/tian1 , ta1/de5/tui3/shou4 shang1 , bu4/neng2/pao3 .",
           "de": "Der Chef hatte sich angemeldet und eine Startnummer bekommen, doch ein paar Tage vor dem Rennen verletzte er sich am Bein und konnte nicht laufen.",
           "lit": "Nachdem der Chef sich angemeldet hatte, bekam er eine Nummer, aber einige Tage vor dem Wettkampf verletzte sich sein Bein, er konnte nicht laufen."
         },
@@ -31794,7 +32433,7 @@
         },
         {
           "id": "h5-st45-13",
-          "zh": "这几年，跑马拉松的人越来越多，报名的人比号码多得多，有的人连续几年都拿不到号码。",
+          "zh": "这几年，跑马拉松的人越来越多，因此报名的人比号码多得多，有的人连续几年都拿不到号码。",
           "words": [
             "这|zhe4",
             "几|ji3",
@@ -31807,6 +32446,7 @@
             "来|lai2",
             "越|yue4",
             "多|duo1",
+            "因此|yin1 ci3",
             "报名|bao4 ming2",
             "的|de5",
             "人|ren2",
@@ -31826,9 +32466,9 @@
             "到|dao4",
             "号码|hao4 ma3"
           ],
-          "spoken": "zhe4/ji3/nian2 , pao2/ma3 la1 song1/de5/ren2/yue4/lai2/yue4/duo1 , bao4 ming2/de5/ren2/bi3/hao4 ma3/duo1/de5/duo1 , you3 de5/ren2/lian2 xu4/ji3/nian2/dou1/na2/bu2/dao4/hao4 ma3 .",
-          "de": "In den letzten Jahren laufen immer mehr Menschen Marathon; es melden sich viel mehr an, als es Startnummern gibt, und manche bekommen jahrelang keine.",
-          "lit": "In diesen Jahren werden die Menschen, die Marathon laufen, immer mehr; die sich Anmeldenden sind viel mehr als die Nummern, manche bekommen mehrere Jahre hintereinander keine Nummer."
+          "spoken": "zhe4/ji3/nian2 , pao2/ma3 la1 song1/de5/ren2/yue4/lai2/yue4/duo1 , yin1 ci3/bao4 ming2/de5/ren2/bi3/hao4 ma3/duo1/de5/duo1 , you3 de5/ren2/lian2 xu4/ji3/nian2/dou1/na2/bu2/dao4/hao4 ma3 .",
+          "de": "In den letzten Jahren laufen immer mehr Menschen Marathon; deshalb melden sich viel mehr an, als es Startnummern gibt, und manche bekommen jahrelang keine.",
+          "lit": "In diesen Jahren werden die Menschen, die Marathon laufen, immer mehr; deshalb sind die sich Anmeldenden viel mehr als die Nummern, manche bekommen mehrere Jahre hintereinander keine Nummer."
         },
         {
           "id": "h5-st45-14",
@@ -33501,10 +34141,11 @@
         {
           "id": "h5-st48-09",
           "para": true,
-          "zh": "调研也发现，大城市和小城市的情况不太一样。",
+          "zh": "此外，调研还发现，大城市和小城市的情况不太一样。",
           "words": [
+            "此外|ci3 wai4",
             "调研|diao4 yan2",
-            "也|ye3",
+            "还|hai2",
             "发现|fa1 xian4",
             "大|da4",
             "城市|cheng2 shi4",
@@ -33517,9 +34158,9 @@
             "太|tai4",
             "一样|yi2 yang4"
           ],
-          "spoken": "diao4 yan2/ye3/fa1 xian4 , da4/cheng2 shi4/he2/xiao3/cheng2 shi4/de5/qing2 kuang4/bu2/tai4/yi2 yang4 .",
-          "de": "Die Untersuchung zeigt auch, dass es in großen und kleinen Städten unterschiedlich aussieht.",
-          "lit": "Die Untersuchung hat auch entdeckt, dass die Lage in großen Städten und kleinen Städten nicht ganz gleich ist."
+          "spoken": "ci3 wai4 , diao4 yan2/hai2/fa1 xian4 , da4/cheng2 shi4/he2/xiao3/cheng2 shi4/de5/qing2 kuang4/bu2/tai4/yi2 yang4 .",
+          "de": "Außerdem zeigt die Untersuchung, dass es in großen und kleinen Städten unterschiedlich aussieht.",
+          "lit": "Außerdem hat die Untersuchung noch entdeckt, dass die Lage in großen Städten und kleinen Städten nicht ganz gleich ist."
         },
         {
           "id": "h5-st48-10",
@@ -33551,11 +34192,12 @@
         },
         {
           "id": "h5-st48-11",
-          "zh": "在小城市，生活压力小一些，很多人更愿意为家人花钱。",
+          "zh": "在小城市，由于生活压力小一些，很多人更愿意为家人花钱。",
           "words": [
             "在|zai4",
             "小|xiao3",
             "城市|cheng2 shi4",
+            "由于|you2 yu2",
             "生活|sheng1 huo2",
             "压力|ya1 li4",
             "小|xiao3",
@@ -33570,9 +34212,9 @@
             "花|hua1",
             "钱|qian2"
           ],
-          "spoken": "zai4/xiao3/cheng2 shi4 , sheng1 huo2/ya1 li4/xiao3/yi4 xie1 , hen3/duo1/ren2/geng4/yuan4 yi4/wei4/jia1 ren2/hua1/qian2 .",
-          "de": "In kleinen Städten ist der Druck im Alltag etwas geringer, und viele geben ihr Geld lieber für die Familie aus.",
-          "lit": "In kleinen Städten ist der Lebensdruck etwas kleiner, viele Menschen sind eher bereit, für die Familie Geld auszugeben."
+          "spoken": "zai4/xiao3/cheng2 shi4 , you2 yu2/sheng1 huo2/ya1 li4/xiao3/yi4 xie1 , hen3/duo1/ren2/geng4/yuan4 yi4/wei4/jia1 ren2/hua1/qian2 .",
+          "de": "In kleinen Städten ist der Druck im Alltag etwas geringer, deshalb geben viele ihr Geld lieber für die Familie aus.",
+          "lit": "In kleinen Städten, weil der Lebensdruck etwas kleiner ist, sind viele Menschen eher bereit, für die Familie Geld auszugeben."
         },
         {
           "id": "h5-st48-12",
