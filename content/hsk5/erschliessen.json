@@ -1012,6 +1012,48 @@
         "人口|ren2 kou3",
         "体育|ti3 yu4"
       ]
+    },
+    "国庆|guo2 qing4": {
+      "wrong": [
+        "国家|guo2 jia1",
+        "庆祝|qing4 zhu4",
+        "中国|zhong1 guo2"
+      ]
+    },
+    "手工|shou3 gong1": {
+      "wrong": [
+        "手机|shou3 ji1",
+        "工作|gong1 zuo4",
+        "工人|gong1 ren2"
+      ]
+    },
+    "歌词|ge1 ci2": {
+      "wrong": [
+        "歌手|ge1 shou3",
+        "词典|ci2 dian3",
+        "词语|ci2 yu3"
+      ]
+    },
+    "剧场|ju4 chang3": {
+      "wrong": [
+        "京剧|jing1 ju4",
+        "机场|ji1 chang3",
+        "市场|shi4 chang3"
+      ]
+    },
+    "诗人|shi1 ren2": {
+      "wrong": [
+        "诗|shi1",
+        "工人|gong1 ren2",
+        "客人|ke4 ren2"
+      ]
+    },
+    "知名|zhi1 ming2": {
+      "wrong": [
+        "知识|zhi1 shi5",
+        "名字|ming2 zi5",
+        "报名|bao4 ming2"
+      ]
     }
   }
 }

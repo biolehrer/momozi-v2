@@ -3022,6 +3022,105 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g720",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 350",
+      "title": "Unerwartet oder wie erwartet: 居然 (jūrán), 果然 (guǒrán)",
+      "summary": "居然 (jūrán) heißt „doch tatsächlich, ausgerechnet“: Es kommt anders, als man dachte, und man wundert sich. 果然 (guǒrán) heißt „wie erwartet, tatsächlich“: Es kommt genau so, wie man es gesagt oder gedacht hat. 欣怡说展览很好看，果然很好看。 Xinyi hat gesagt, die Ausstellung sei sehenswert, und sie ist es wirklich.",
+      "explain": [
+        "居然 steht vor dem Verb oder Adjektiv: 他居然来了 (tā jūrán lái le) „er ist doch tatsächlich gekommen“. Es klingt wie 竟然 (jìngrán) aus HSK 4, nur etwas mündlicher.",
+        "果然 steht vor dem Verb oder ganz vorn im Satz, oft nach einer Vorhersage: 天气预报说下雪，果然下雪了 (guǒrán xià xuě le) „der Wetterbericht sagte Schnee, und es schneit tatsächlich“.",
+        "Bei 居然 war man sich vorher sicher, dass es nicht so kommt. Bei 果然 hat man es geahnt oder gehört, und jetzt sieht man es bestätigt."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 居然 + Verb / Adjektiv",
+          "de": "doch tatsächlich, ausgerechnet (unerwartet)"
+        },
+        {
+          "form": "…，(Subjekt +) 果然 + Verb / Adjektiv",
+          "de": "wie erwartet, tatsächlich"
+        }
+      ],
+      "examples": [
+        "h5-l116-s33",
+        "h5-l116-s35",
+        "h5-l116-s38"
+      ],
+      "pitfalls": [
+        "Nicht vertauschen: Nach einer Vorhersage, die eintrifft, steht 果然, nicht 居然. 他说会下雨，果然下雨了 (guǒrán xiàyǔ le), aber: 十二月居然下雨了 (jūrán xiàyǔ le) „im Dezember regnet es doch tatsächlich“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g721",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 342",
+      "title": "Zählwörter: 第十届, 一支歌, 第二集",
+      "summary": "Drei Zählwörter für Kultur und Unterhaltung: 届 (jiè) zählt Veranstaltungen, die regelmäßig wiederkehren, und Abschlussjahrgänge, 支 (zhī) zählt Lieder und Musikstücke, aber auch Stifte und Gruppen, 集 (jí) zählt die Folgen einer Serie. 这是第十届文化周。 Das ist die zehnte Kulturwoche.",
+      "explain": [
+        "届 (jiè) steht fast immer mit 第 (dì): 第一届 (dì yī jiè) „die erste“, auch bei Sportfesten und Festivals. 他是我们学校第五十届的学生 (dì wǔshí jiè de xuésheng) heißt „er ist aus dem fünfzigsten Jahrgang unserer Schule“.",
+        "一支歌 (yì zhī gē) ist „ein Lied“. Daneben geht 一首歌 (yì shǒu gē), das man im Alltag öfter hört. Für Gedichte nimmt man nur 首 (shǒu): 一首诗 (yì shǒu shī). Mit 支 zählt man auch Stifte, 一支笔 (yì zhī bǐ).",
+        "集 (jí) zählt die Folgen einer Fernsehserie oder eines Films in Teilen: 这个电视剧一共有四十集 (yígòng yǒu sìshí jí) „diese Serie hat insgesamt vierzig Folgen“. 第二集 (dì èr jí) ist „die zweite Folge“."
+      ],
+      "patterns": [
+        {
+          "form": "第 + Zahl + 届 + Veranstaltung",
+          "de": "die …-te (wiederkehrende Veranstaltung)"
+        },
+        {
+          "form": "Zahl + 支 + 歌 / 笔",
+          "de": "… Lied(er) / Stift(e)"
+        },
+        {
+          "form": "第 + Zahl + 集",
+          "de": "die …-te Folge"
+        }
+      ],
+      "examples": [
+        "h5-l117-s33",
+        "h5-l117-s35",
+        "h5-l117-s37"
+      ],
+      "pitfalls": [
+        "Ein Gedicht zählt man nicht mit 支: 一首诗 (yì shǒu shī), nicht 一支诗 (yì zhī shī)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g722",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: 武术 und 太极",
+      "summary": "武术 (wǔshù) ist der chinesische Name für die Kampfkünste. Im Ausland heißen sie oft „Kung-Fu“, nach 功夫 (gōngfu), das eigentlich „Können, das viel Zeit und Übung kostet“ bedeutet. Es gibt Hunderte Stile, mit bloßen Händen oder mit Waffen wie Schwert, Stock und Speer.",
+      "explain": [
+        "Am bekanntesten ist 太极拳 (tàijíquán), Taiji: langsame, weiche Bewegungen, bei denen man ruhig atmet. Morgens üben in vielen Parks Gruppen von älteren Menschen zusammen. Am 17. Dezember 2020 hat die UNESCO 太极拳 in die Liste des immateriellen Kulturerbes der Menschheit aufgenommen.",
+        "Wushu ist auch ein Sport mit Wettkämpfen: Man zeigt eine feste Folge von Bewegungen, 套路 (tàolù), oder kämpft gegeneinander, 散打 (sǎndǎ). Seit den Asienspielen 1990 in Peking gehört es zu den Asienspielen, bei den Olympischen Jugendspielen 2026 in Dakar gab es zum ersten Mal olympische Medaillen.",
+        "Viele Kinder lernen Wushu in der Schule oder in Wushu-Schulen; durch Filme mit Kung-Fu-Stars wurde es auf der ganzen Welt bekannt."
+      ],
+      "patterns": [
+        {
+          "form": "武术 (wǔshù)",
+          "de": "Kampfkunst, Wushu"
+        },
+        {
+          "form": "太极拳 (tàijíquán)",
+          "de": "Taiji, „Schattenboxen“"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

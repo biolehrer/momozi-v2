@@ -24862,6 +24862,1121 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv25",
+      "title": "Die Probe",
+      "scene": "Abends übt Xinyi zu Hause ihre Szene, Lena liest die Zeilen des Bruders, Haoran isst Baozi.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv25-01",
+          "who": "xinyi",
+          "zh": "丽娜，你能帮我再练一次第三场吗？导演今天还是不太满意。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "能|neng2",
+            "帮|bang1",
+            "我|wo3",
+            "再|zai4",
+            "练|lian4",
+            "一|yi1",
+            "次|ci4",
+            "第|di4",
+            "三|san1",
+            "场|chang3",
+            "吗|ma5",
+            "导演|dao3 yan3",
+            "今天|jin1 tian1",
+            "还是|hai2 shi5",
+            "不|bu4",
+            "太|tai4",
+            "满意|man3 yi4"
+          ],
+          "spoken": "li4 na4 , ni3/neng2/bang1/wo3/zai4/lian4/yi2/ci4/di4/san1/chang3/ma5 ? dao2 yan3/jin1 tian1/hai2 shi5/bu2/tai4/man3 yi4 .",
+          "de": "Lena, kannst du noch einmal die dritte Szene mit mir üben? Die Regisseurin war heute immer noch nicht ganz zufrieden.",
+          "lit": "Lena, kannst du mir helfen, die dritte Szene noch einmal zu üben? Die Regisseurin ist heute trotzdem nicht so zufrieden."
+        },
+        {
+          "id": "h5-cv25-02",
+          "who": "lena",
+          "zh": "当然可以。我来演谁？",
+          "words": [
+            "当然|dang1 ran2",
+            "可以|ke3 yi3",
+            "我|wo3",
+            "来|lai2",
+            "演|yan3",
+            "谁|shei2"
+          ],
+          "spoken": "dang1 ran2/ke2 yi3 . wo3/lai2/yan3/shei2 ?",
+          "de": "Klar. Wen soll ich spielen?",
+          "lit": "Natürlich kann ich. Wen spiele ich?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我今天太累了，你找别人吧。",
+                "words": [
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "太|tai4",
+                  "累|lei4",
+                  "了|le5",
+                  "你|ni3",
+                  "找|zhao3",
+                  "别人|bie2 ren2",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/jin1 tian1/tai4/lei4/le5 , ni2/zhao3/bie2 ren2/ba5 .",
+                "de": "Ich bin heute zu müde, such dir jemand anderen.",
+                "why": "Lena hilft Xinyi gern."
+              },
+              {
+                "zh": "我明天要上台，没有时间。",
+                "words": [
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "要|yao4",
+                  "上|shang4",
+                  "台|tai2",
+                  "没有|mei2 you3",
+                  "时间|shi2 jian1"
+                ],
+                "spoken": "wo3/ming2 tian1/yao4/shang4/tai2 , mei2 you3/shi2 jian1 .",
+                "de": "Ich stehe morgen selbst auf der Bühne, ich habe keine Zeit.",
+                "why": "Nicht Lena spielt im Stück mit, sondern Xinyi."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv25-03",
+          "who": "xinyi",
+          "zh": "你读哥哥的部分。这张纸上，哥哥说的都用红笔画了。",
+          "words": [
+            "你|ni3",
+            "读|du2",
+            "哥哥|ge1 ge5",
+            "的|de5",
+            "部分|bu4 fen5",
+            "这|zhe4",
+            "张|zhang1",
+            "纸|zhi3",
+            "上|shang4",
+            "哥哥|ge1 ge5",
+            "说|shuo1",
+            "的|de5",
+            "都|dou1",
+            "用|yong4",
+            "红|hong2",
+            "笔|bi3",
+            "画|hua4",
+            "了|le5"
+          ],
+          "spoken": "ni3/du2/ge1 ge5/de5/bu4 fen5 . zhe4/zhang1/zhi3/shang4 , ge1 ge5/shuo1/de5/dou1/yong4/hong2/bi3/hua4/le5 .",
+          "de": "Du liest die Rolle des Bruders. Auf diesem Blatt ist alles, was er sagt, rot angestrichen.",
+          "lit": "Du liest den Teil des älteren Bruders. Auf diesem Blatt ist das, was der ältere Bruder sagt, alles mit rotem Stift angestrichen."
+        },
+        {
+          "id": "h5-cv25-04",
+          "who": "lena",
+          "zh": "好，我开始了：“你是谁？我们的饭馆还没开门呢。”",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "开始|kai1 shi3",
+            "了|le5",
+            "你|ni3",
+            "是|shi4",
+            "谁|shei2",
+            "我们|wo3 men5",
+            "的|de5",
+            "饭馆|fan4 guan3",
+            "还|hai2",
+            "没|mei2",
+            "开|kai1",
+            "门|men2",
+            "呢|ne5"
+          ],
+          "spoken": "hao3 , wo3/kai1 shi3/le5 : ni3/shi4/shei2 ? wo3 men5/de5/fan4 guan3/hai2/mei2/kai1/men2/ne5 .",
+          "de": "Gut, ich fange an: „Wer sind Sie? Unser Restaurant hat noch nicht geöffnet.“",
+          "lit": "Gut, ich habe angefangen: „Wer bist du? Unser Restaurant hat noch nicht die Tür geöffnet.“",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我开始了：“妹妹，你终于回来了！”",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "开始|kai1 shi3",
+                  "了|le5",
+                  "妹妹|mei4 mei5",
+                  "你|ni3",
+                  "终于|zhong1 yu2",
+                  "回来|hui2 lai2",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , wo3/kai1 shi3/le5 : mei4 mei5 , ni3/zhong1 yu2/hui2 lai5/le5 !",
+                "de": "Gut, ich fange an: „Schwester, endlich bist du zurück!“",
+                "why": "In der Szene erkennt der Bruder sie zuerst nicht."
+              },
+              {
+                "zh": "好，我先唱一支歌吧。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "先|xian1",
+                  "唱|chang4",
+                  "一|yi1",
+                  "支|zhi1",
+                  "歌|ge1",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , wo3/xian1/chang4/yi4/zhi1/ge1/ba5 .",
+                "de": "Gut, ich singe zuerst ein Lied.",
+                "why": "Sie üben eine Szene, kein Lied."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv25-05",
+          "who": "xinyi",
+          "zh": "“哥哥，是我啊。我回来了。”",
+          "words": [
+            "哥哥|ge1 ge5",
+            "是|shi4",
+            "我|wo3",
+            "啊|a5",
+            "我|wo3",
+            "回来|hui2 lai2",
+            "了|le5"
+          ],
+          "spoken": "ge1 ge5 , shi4/wo3/a5 . wo3/hui2 lai5/le5 .",
+          "de": "„Bruder, ich bin’s. Ich bin wieder da.“",
+          "lit": "„Älterer Bruder, ich bin es doch. Ich bin zurückgekommen.“"
+        },
+        {
+          "id": "h5-cv25-06",
+          "who": "lena",
+          "zh": "“你是……妈妈，有人找你！”",
+          "words": [
+            "你|ni3",
+            "是|shi4",
+            "妈妈|ma1 ma5",
+            "有|you3",
+            "人|ren2",
+            "找|zhao3",
+            "你|ni3"
+          ],
+          "spoken": "ni3/shi4/ma1 ma5 , you3/ren2/zhao2/ni3 !",
+          "de": "„Du bist … Mama, da will jemand zu dir!“",
+          "lit": "„Du bist … Mama, es gibt jemanden, der dich sucht!“"
+        },
+        {
+          "id": "h5-cv25-07",
+          "who": "haoran",
+          "zh": "不对不对，这句是爸爸说的。哥哥这时候应该说：“你……你是妹妹？”",
+          "words": [
+            "不|bu4",
+            "对|dui4",
+            "不|bu4",
+            "对|dui4",
+            "这|zhe4",
+            "句|ju4",
+            "是|shi4",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "的|de5",
+            "哥哥|ge1 ge5",
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "应该|ying1 gai1",
+            "说|shuo1",
+            "你|ni3",
+            "你|ni3",
+            "是|shi4",
+            "妹妹|mei4 mei5"
+          ],
+          "spoken": "bu2/dui4/bu5/dui4 , zhe4/ju4/shi4/ba4 ba5/shuo1/de5 . ge1 ge5/zhe4/shi2 hou5/ying1 gai1/shuo1 : ni2/ni3/shi4/mei4 mei5 ?",
+          "de": "Nein, nein, das sagt der Vater. Der Bruder müsste jetzt sagen: „Du … du bist meine Schwester?“",
+          "lit": "Nicht richtig, nicht richtig, dieser Satz wird vom Papa gesagt. Der ältere Bruder sollte zu dieser Zeit sagen: „Du … bist du die jüngere Schwester?“"
+        },
+        {
+          "id": "h5-cv25-08",
+          "who": "lena",
+          "zh": "浩然，你怎么知道？你又没有这张纸。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "又|you4",
+            "没有|mei2 you3",
+            "这|zhe4",
+            "张|zhang1",
+            "纸|zhi3"
+          ],
+          "spoken": "hao4 ran2 , ni2/zen3 me5/zhi1 dao4 ? ni3/you4/mei2 you3/zhe4/zhang1/zhi3 .",
+          "de": "Haoran, woher weißt du das? Du hast das Blatt doch gar nicht.",
+          "lit": "Haoran, wie weißt du das? Du hast doch dieses Blatt nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你说得不对，这句就是哥哥的。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "说|shuo1",
+                  "得|de5",
+                  "不|bu4",
+                  "对|dui4",
+                  "这|zhe4",
+                  "句|ju4",
+                  "就是|jiu4 shi4",
+                  "哥哥|ge1 ge5",
+                  "的|de5"
+                ],
+                "spoken": "hao4 ran2 , ni3/shuo1/de5/bu2/dui4 , zhe4/ju4/jiu4 shi4/ge1 ge5/de5 .",
+                "de": "Haoran, du irrst dich, das ist genau der Satz des Bruders.",
+                "why": "Haoran hat recht, Lena hat die Zeile verwechselt."
+              },
+              {
+                "zh": "浩然，你也想演爸爸吗？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "也|ye3",
+                  "想|xiang3",
+                  "演|yan3",
+                  "爸爸|ba4 ba5",
+                  "吗|ma5"
+                ],
+                "spoken": "hao4 ran2 , ni2/ye2/xiang2/yan3/ba4 ba5/ma5 ?",
+                "de": "Haoran, willst du auch den Vater spielen?",
+                "why": "Haoran hat nur die Zeile verbessert."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv25-09",
+          "who": "haoran",
+          "zh": "我在剧场看了十几次了，每个人物的每一句我都记得。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "剧场|ju4 chang3",
+            "看|kan4",
+            "了|le5",
+            "十|shi2",
+            "几|ji3",
+            "次|ci4",
+            "了|le5",
+            "每|mei3",
+            "个|ge4",
+            "人物|ren2 wu4",
+            "的|de5",
+            "每|mei3",
+            "一|yi1",
+            "句|ju4",
+            "我|wo3",
+            "都|dou1",
+            "记得|ji4 de5"
+          ],
+          "spoken": "wo3/zai4/ju4 chang3/kan4/le5/shi2/ji3/ci4/le5 , mei3/ge5/ren2 wu4/de5/mei3/yi2/ju4/wo3/dou1/ji4 de5 .",
+          "de": "Ich habe im Saal über zehn Proben gesehen, ich kenne jeden Satz jeder Figur.",
+          "lit": "Ich habe im Theater über zehnmal zugeschaut, jeden Satz jeder Figur erinnere ich."
+        },
+        {
+          "id": "h5-cv25-10",
+          "who": "xinyi",
+          "zh": "好了，我们从这儿再来一次。",
+          "words": [
+            "好|hao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "从|cong2",
+            "这儿|zhe4 r5",
+            "再|zai4",
+            "来|lai2",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "hao3/le5 , wo3 men5/cong2/zhe4 r5/zai4/lai2/yi2/ci4 .",
+          "de": "Also gut, wir fangen hier noch einmal an.",
+          "lit": "Gut, wir kommen von hier noch einmal."
+        },
+        {
+          "id": "h5-cv25-11",
+          "who": "lena",
+          "zh": "“你……你是妹妹？你怎么这么瘦了？”",
+          "words": [
+            "你|ni3",
+            "你|ni3",
+            "是|shi4",
+            "妹妹|mei4 mei5",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "这么|zhe4 me5",
+            "瘦|shou4",
+            "了|le5"
+          ],
+          "spoken": "ni2/ni3/shi4/mei4 mei5 ? ni2/zen3 me5/zhe4 me5/shou4/le5 ?",
+          "de": "„Du … du bist meine Schwester? Warum bist du so dünn geworden?“",
+          "lit": "„Du … bist du die jüngere Schwester? Wie bist du so dünn geworden?“",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "“你是谁？我不认识你。”",
+                "words": [
+                  "你|ni3",
+                  "是|shi4",
+                  "谁|shei2",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "你|ni3"
+                ],
+                "spoken": "ni3/shi4/shei2 ? wo3/bu2/ren4 shi5/ni3 .",
+                "de": "„Wer sind Sie? Ich kenne Sie nicht.“",
+                "why": "Gerade hat Haoran die richtige Zeile genannt."
+              },
+              {
+                "zh": "“妈妈，有人找你！”",
+                "words": [
+                  "妈妈|ma1 ma5",
+                  "有|you3",
+                  "人|ren2",
+                  "找|zhao3",
+                  "你|ni3"
+                ],
+                "spoken": "ma1 ma5 , you3/ren2/zhao2/ni3 !",
+                "de": "„Mama, da will jemand zu dir!“",
+                "why": "Das ist die Zeile des Vaters, die Haoran verbessert hat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv25-12",
+          "who": "xinyi",
+          "zh": "“哥哥，你还记得我走的那天吗？你给我做了二十个包子。”",
+          "words": [
+            "哥哥|ge1 ge5",
+            "你|ni3",
+            "还|hai2",
+            "记得|ji4 de5",
+            "我|wo3",
+            "走|zou3",
+            "的|de5",
+            "那|na4",
+            "天|tian1",
+            "吗|ma5",
+            "你|ni3",
+            "给|gei3",
+            "我|wo3",
+            "做|zuo4",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ge1 ge5 , ni3/hai2/ji4 de5/wo2/zou3/de5/na4/tian1/ma5 ? ni2/gei2/wo3/zuo4/le5/er4/shi2/ge5/bao1 zi5 .",
+          "de": "„Bruder, weißt du noch, wie ich weggegangen bin? Du hast mir zwanzig Baozi gemacht.“",
+          "lit": "„Älterer Bruder, erinnerst du dich noch an den Tag, an dem ich gegangen bin? Du hast mir zwanzig Baozi gemacht.“"
+        },
+        {
+          "id": "h5-cv25-13",
+          "who": "lena",
+          "zh": "“记得，记得。来，先吃一个包子吧！”",
+          "words": [
+            "记得|ji4 de5",
+            "记得|ji4 de5",
+            "来|lai2",
+            "先|xian1",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "吧|ba5"
+          ],
+          "spoken": "ji4 de5 , ji4 de5 . lai2 , xian1/chi1/yi2/ge5/bao1 zi5/ba5 !",
+          "de": "„Natürlich weiß ich das noch. Komm, iss erst mal ein Baozi!“",
+          "lit": "„Erinnere mich, erinnere mich. Komm, iss zuerst ein Baozi!“",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "“不记得了，那是很多年以前的事。”",
+                "words": [
+                  "不|bu4",
+                  "记得|ji4 de5",
+                  "了|le5",
+                  "那|na4",
+                  "是|shi4",
+                  "很|hen3",
+                  "多|duo1",
+                  "年|nian2",
+                  "以前|yi3 qian2",
+                  "的|de5",
+                  "事|shi4"
+                ],
+                "spoken": "bu2/ji4 de5/le5 , na4/shi4/hen3/duo1/nian2/yi3 qian2/de5/shi4 .",
+                "de": "„Das weiß ich nicht mehr, das ist viele Jahre her.“",
+                "why": "Der Bruder erinnert sich gut an den Tag."
+              },
+              {
+                "zh": "“二十个？你一个人吃不了。”",
+                "words": [
+                  "二|er4",
+                  "十|shi2",
+                  "个|ge4",
+                  "你|ni3",
+                  "一|yi1",
+                  "个|ge4",
+                  "人|ren2",
+                  "吃|chi1",
+                  "不|bu4",
+                  "了|liao3"
+                ],
+                "spoken": "er4/shi2/ge5 ? ni3/yi2/ge5/ren2/chi1/bu4/liao3 .",
+                "de": "„Zwanzig? Die schaffst du allein doch nicht.“",
+                "why": "Das Gespräch spielt Jahre nach dem Abschied."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv25-14",
+          "who": "haoran",
+          "zh": "又错了！前面还有一句：“你走了以后，我每天早上都多做一个。”",
+          "words": [
+            "又|you4",
+            "错|cuo4",
+            "了|le5",
+            "前面|qian2 mian4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "句|ju4",
+            "你|ni3",
+            "走|zou3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "多|duo1",
+            "做|zuo4",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "you4/cuo4/le5 ! qian2 mian5/hai2/you3/yi2/ju4 : ni2/zou3/le5/yi3 hou4 , wo2/mei3/tian1/zao3 shang5/dou1/duo1/zuo4/yi2/ge5 .",
+          "de": "Schon wieder falsch! Davor kommt noch ein Satz: „Seit du weg bist, mache ich jeden Morgen einen mehr.“",
+          "lit": "Schon wieder falsch! Vorne gibt es noch einen Satz: „Nachdem du gegangen bist, mache ich jeden Morgen einen mehr.“"
+        },
+        {
+          "id": "h5-cv25-15",
+          "who": "xinyi",
+          "zh": "浩然说得对。这一句最重要，这个情景的情感都在这一句里。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "这|zhe4",
+            "一|yi1",
+            "句|ju4",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "这个|zhe4 ge5",
+            "情景|qing2 jing3",
+            "的|de5",
+            "情感|qing2 gan3",
+            "都|dou1",
+            "在|zai4",
+            "这|zhe4",
+            "一|yi1",
+            "句|ju4",
+            "里|li3"
+          ],
+          "spoken": "hao4 ran2/shuo1/de5/dui4 . zhe4/yi2/ju4/zui4/zhong4 yao4 , zhe4 ge5/qing2 jing3/de5/qing2 gan3/dou1/zai4/zhe4/yi2/ju4/li3 .",
+          "de": "Haoran hat recht. Dieser Satz ist der wichtigste, das ganze Gefühl der Szene steckt darin.",
+          "lit": "Haoran sagt richtig. Dieser Satz ist am wichtigsten, die Gefühle dieser Szene sind alle in diesem Satz."
+        },
+        {
+          "id": "h5-cv25-16",
+          "who": "lena",
+          "zh": "对不起，纸上的字太小了，我老是看错行。",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "纸|zhi3",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "太|tai4",
+            "小|xiao3",
+            "了|le5",
+            "我|wo3",
+            "老是|lao3 shi4",
+            "看|kan4",
+            "错|cuo4",
+            "行|hang2"
+          ],
+          "spoken": "dui4 bu5 qi3 , zhi3/shang4/de5/zi4/tai4/xiao3/le5 , wo2/lao3 shi4/kan4/cuo4/hang2 .",
+          "de": "Entschuldige, die Schrift auf dem Blatt ist so klein, ich verrutsche ständig in der Zeile.",
+          "lit": "Entschuldigung, die Zeichen auf dem Papier sind zu klein, ich sehe immer die falsche Zeile.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这句不重要，导演也没说什么。",
+                "words": [
+                  "这|zhe4",
+                  "句|ju4",
+                  "不|bu4",
+                  "重要|zhong4 yao4",
+                  "导演|dao3 yan3",
+                  "也|ye3",
+                  "没|mei2",
+                  "说|shuo1",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "zhe4/ju4/bu2/zhong4 yao4 , dao2 yan2/ye3/mei2/shuo1/shen2 me5 .",
+                "de": "Der Satz ist nicht wichtig, die Regisseurin hat auch nichts gesagt.",
+                "why": "Xinyi hat gerade gesagt, dass er der wichtigste ist."
+              },
+              {
+                "zh": "浩然，你别说话，你又不是导演。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "别|bie2",
+                  "说话|shuo1 hua4",
+                  "你|ni3",
+                  "又|you4",
+                  "不|bu4",
+                  "是|shi4",
+                  "导演|dao3 yan3"
+                ],
+                "spoken": "hao4 ran2 , ni3/bie2/shuo1 hua4 , ni3/you4/bu2/shi4/dao2 yan3 .",
+                "de": "Haoran, sei still, du bist doch nicht der Regisseur.",
+                "why": "Haoran hat Lena geholfen, sie bedankt sich lieber."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv25-17",
+          "who": "xinyi",
+          "zh": "没关系。浩然，要不你来读哥哥吧？",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "浩然|hao4 ran2",
+            "要不|yao4 bu4",
+            "你|ni3",
+            "来|lai2",
+            "读|du2",
+            "哥哥|ge1 ge5",
+            "吧|ba5"
+          ],
+          "spoken": "mei2 guan1 xi5 . hao4 ran2 , yao4 bu4/ni3/lai2/du2/ge1 ge5/ba5 ?",
+          "de": "Macht nichts. Haoran, liest du vielleicht den Bruder?",
+          "lit": "Macht nichts. Haoran, wie wäre es, wenn du den älteren Bruder liest?"
+        },
+        {
+          "id": "h5-cv25-18",
+          "who": "haoran",
+          "zh": "我？好。“你走了以后，我每天早上都多做一个包子，等你回来吃。”",
+          "words": [
+            "我|wo3",
+            "好|hao3",
+            "你|ni3",
+            "走|zou3",
+            "了|le5",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "多|duo1",
+            "做|zuo4",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "等|deng3",
+            "你|ni3",
+            "回来|hui2 lai2",
+            "吃|chi1"
+          ],
+          "spoken": "wo3 ? hao3 . ni2/zou3/le5/yi3 hou4 , wo2/mei3/tian1/zao3 shang5/dou1/duo1/zuo4/yi2/ge5/bao1 zi5 , deng2/ni3/hui2 lai5/chi1 .",
+          "de": "Ich? Gut. „Seit du weg bist, mache ich jeden Morgen ein Baozi mehr und warte, dass du zurückkommst und es isst.“",
+          "lit": "Ich? Gut. „Nachdem du gegangen bist, mache ich jeden Morgen ein Baozi mehr und warte, bis du zurückkommst und isst.“"
+        },
+        {
+          "id": "h5-cv25-19",
+          "who": "lena",
+          "zh": "浩然，你一眼也没看纸！你读得比演哥哥的男生还好。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "一|yi1",
+            "眼|yan3",
+            "也|ye3",
+            "没|mei2",
+            "看|kan4",
+            "纸|zhi3",
+            "你|ni3",
+            "读|du2",
+            "得|de5",
+            "比|bi3",
+            "演|yan3",
+            "哥哥|ge1 ge5",
+            "的|de5",
+            "男生|nan2 sheng1",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "hao4 ran2 , ni3/yi4/yan2/ye3/mei2/kan4/zhi3 ! ni3/du2/de5/bi2/yan3/ge1 ge5/de5/nan2 sheng1/hai2/hao3 .",
+          "de": "Haoran, du hast nicht ein einziges Mal aufs Blatt geschaut! Du liest das besser als der Student, der den Bruder spielt.",
+          "lit": "Haoran, du hast nicht einen Blick aufs Papier geworfen! Du liest noch besser als der Junge, der den älteren Bruder spielt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你读得太快了，我一句也没听懂。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "读|du2",
+                  "得|de5",
+                  "太|tai4",
+                  "快|kuai4",
+                  "了|le5",
+                  "我|wo3",
+                  "一|yi1",
+                  "句|ju4",
+                  "也|ye3",
+                  "没|mei2",
+                  "听|ting1",
+                  "懂|dong3"
+                ],
+                "spoken": "hao4 ran2 , ni3/du2/de5/tai4/kuai4/le5 , wo3/yi2/ju4/ye3/mei2/ting1/dong3 .",
+                "de": "Haoran, du liest viel zu schnell, ich habe kein Wort verstanden.",
+                "why": "Haoran hat ruhig und mit viel Gefühl gelesen."
+              },
+              {
+                "zh": "浩然，你又看错行了。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "又|you4",
+                  "看|kan4",
+                  "错|cuo4",
+                  "行|hang2",
+                  "了|le5"
+                ],
+                "spoken": "hao4 ran2 , ni3/you4/kan4/cuo4/hang2/le5 .",
+                "de": "Haoran, du bist schon wieder in der Zeile verrutscht.",
+                "why": "Lena ist verrutscht, Haoran kennt den Text auswendig."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv25-20",
+          "who": "xinyi",
+          "zh": "真有你的！刚才连我都差点儿哭了。",
+          "words": [
+            "真|zhen1",
+            "有|you3",
+            "你|ni3",
+            "的|de5",
+            "刚才|gang1 cai2",
+            "连|lian2",
+            "我|wo3",
+            "都|dou1",
+            "差点儿|cha4 dian3 r5",
+            "哭|ku1",
+            "了|le5"
+          ],
+          "spoken": "zhen1/you2/ni3/de5 ! gang1 cai2/lian2/wo3/dou1/cha4 dian3 r5/ku1/le5 .",
+          "de": "Alle Achtung! Eben hätte sogar ich fast geweint.",
+          "lit": "Du hast es wirklich drauf! Gerade eben habe sogar ich fast geweint."
+        },
+        {
+          "id": "h5-cv25-21",
+          "who": "haoran",
+          "zh": "那当然，这个人物说的就是我。不过包子是我店里的师傅做的，我只负责吃。",
+          "words": [
+            "那|na4",
+            "当然|dang1 ran2",
+            "这个|zhe4 ge5",
+            "人物|ren2 wu4",
+            "说|shuo1",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "我|wo3",
+            "不过|bu2 guo4",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "我|wo3",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "师傅|shi1 fu5",
+            "做|zuo4",
+            "的|de5",
+            "我|wo3",
+            "只|zhi3",
+            "负责|fu4 ze2",
+            "吃|chi1"
+          ],
+          "spoken": "na4/dang1 ran2 , zhe4 ge5/ren2 wu4/shuo1/de5/jiu4 shi4/wo3 . bu2 guo4/bao1 zi5/shi4/wo3/dian4/li5/de5/shi1 fu5/zuo4/de5 , wo2/zhi3/fu4 ze2/chi1 .",
+          "de": "Na klar, die Figur bin ja ich. Nur macht die Baozi in meinem Laden der Meister, ich bin bloß fürs Essen zuständig.",
+          "lit": "Das ist natürlich, diese Figur spricht von mir. Aber die Baozi werden vom Meister in meinem Laden gemacht, ich bin nur fürs Essen verantwortlich."
+        },
+        {
+          "id": "h5-cv25-22",
+          "who": "lena",
+          "zh": "那星期六你坐在第一排吧，要是有人忘了哪一句，你就在下面小声说。",
+          "words": [
+            "那|na4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "你|ni3",
+            "坐|zuo4",
+            "在|zai4",
+            "第|di4",
+            "一|yi1",
+            "排|pai2",
+            "吧|ba5",
+            "要是|yao4 shi5",
+            "有|you3",
+            "人|ren2",
+            "忘|wang4",
+            "了|le5",
+            "哪|na3",
+            "一|yi1",
+            "句|ju4",
+            "你|ni3",
+            "就|jiu4",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "小|xiao3",
+            "声|sheng1",
+            "说|shuo1"
+          ],
+          "spoken": "na4/xing1 qi1/liu4/ni3/zuo4/zai4/di4/yi1/pai2/ba5 , yao4 shi5/you3/ren2/wang4/le5/na3/yi2/ju4 , ni3/jiu4/zai4/xia4 mian5/xiao3/sheng1/shuo1 .",
+          "de": "Dann setz dich am Samstag in die erste Reihe, und wenn jemand einen Satz vergisst, sagst du ihn von unten leise vor.",
+          "lit": "Dann sitz am Samstag in der ersten Reihe, wenn jemand irgendeinen Satz vergessen hat, sagst du ihn unten mit leiser Stimme.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那星期六你别来了，你会让大家紧张。",
+                "words": [
+                  "那|na4",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "你|ni3",
+                  "别|bie2",
+                  "来|lai2",
+                  "了|le5",
+                  "你|ni3",
+                  "会|hui4",
+                  "让|rang4",
+                  "大家|da4 jia1",
+                  "紧张|jin3 zhang1"
+                ],
+                "spoken": "na4/xing1 qi1/liu4/ni3/bie2/lai2/le5 , ni3/hui4/rang4/da4 jia1/jin3 zhang1 .",
+                "de": "Dann komm am Samstag lieber nicht, du machst alle nervös.",
+                "why": "Haoran kennt den Text und kann helfen."
+              },
+              {
+                "zh": "那星期六你来演妈妈吧。",
+                "words": [
+                  "那|na4",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "你|ni3",
+                  "来|lai2",
+                  "演|yan3",
+                  "妈妈|ma1 ma5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/xing1 qi1/liu4/ni3/lai2/yan3/ma1 ma5/ba5 .",
+                "de": "Dann spielst du am Samstag die Mutter.",
+                "why": "Haoran kennt den Text des Bruders, nicht der Mutter."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "from": "h5-cv25-01",
+          "at": "h5-cv25-03",
+          "q": {
+            "id": "h5-cv25-q1",
+            "zh": "丽娜读谁的部分？",
+            "words": [
+              "丽娜|li4 na4",
+              "读|du2",
+              "谁|shei2",
+              "的|de5",
+              "部分|bu4 fen5"
+            ],
+            "spoken": "li4 na4/du2/shei2/de5/bu4 fen5 ?",
+            "de": "Wessen Rolle liest Lena?"
+          },
+          "options": [
+            {
+              "id": "h5-cv25-q1a",
+              "zh": "哥哥的。",
+              "words": [
+                "哥哥|ge1 ge5",
+                "的|de5"
+              ],
+              "spoken": "ge1 ge5/de5 .",
+              "de": "Die des Bruders."
+            },
+            {
+              "id": "h5-cv25-q1b",
+              "zh": "爸爸的。",
+              "words": [
+                "爸爸|ba4 ba5",
+                "的|de5"
+              ],
+              "spoken": "ba4 ba5/de5 .",
+              "de": "Die des Vaters."
+            },
+            {
+              "id": "h5-cv25-q1c",
+              "zh": "导演的。",
+              "words": [
+                "导演|dao3 yan3",
+                "的|de5"
+              ],
+              "spoken": "dao2 yan3/de5 .",
+              "de": "Die der Regisseurin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv25-01",
+          "gap": 18,
+          "wrong": [
+            "动人|dong4 ren2",
+            "经典|jing1 dian3"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv25-07"
+        },
+        {
+          "q": "Woher kennt Haoran den Text?",
+          "options": [
+            "Er hat über zehn Proben zugesehen.",
+            "Er hat das Stück selbst geschrieben.",
+            "Er hat das Blatt heimlich gelesen."
+          ],
+          "answer": 0,
+          "at": "h5-cv25-09"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv25-10",
+          "at": "h5-cv25-12",
+          "q": {
+            "id": "h5-cv25-q2",
+            "zh": "哥哥给妹妹做了多少个包子？",
+            "words": [
+              "哥哥|ge1 ge5",
+              "给|gei3",
+              "妹妹|mei4 mei5",
+              "做|zuo4",
+              "了|le5",
+              "多少|duo1 shao5",
+              "个|ge4",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "ge1 ge5/gei3/mei4 mei5/zuo4/le5/duo1 shao5/ge5/bao1 zi5 ?",
+            "de": "Wie viele Baozi hat der Bruder seiner Schwester gemacht?"
+          },
+          "options": [
+            {
+              "id": "h5-cv25-q2a",
+              "zh": "二十个。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "er4/shi2/ge5 .",
+              "de": "Zwanzig."
+            },
+            {
+              "id": "h5-cv25-q2b",
+              "zh": "一个。",
+              "words": [
+                "一|yi1",
+                "个|ge4"
+              ],
+              "spoken": "yi2/ge5 .",
+              "de": "Eins."
+            },
+            {
+              "id": "h5-cv25-q2c",
+              "zh": "十几个。",
+              "words": [
+                "十|shi2",
+                "几|ji3",
+                "个|ge4"
+              ],
+              "spoken": "shi2/ji3/ge5 .",
+              "de": "Über zehn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum verwechselt Lena die Zeilen?",
+          "options": [
+            "Die Schrift auf dem Blatt ist sehr klein.",
+            "Sie hat ihre Brille vergessen.",
+            "Haoran stört sie die ganze Zeit."
+          ],
+          "answer": 0,
+          "at": "h5-cv25-16"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv25-17",
+          "at": "h5-cv25-19",
+          "q": {
+            "id": "h5-cv25-q3",
+            "zh": "浩然读哥哥的时候怎么样？",
+            "words": [
+              "浩然|hao4 ran2",
+              "读|du2",
+              "哥哥|ge1 ge5",
+              "的|de5",
+              "时候|shi2 hou5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "hao4 ran2/du2/ge1 ge5/de5/shi2 hou5/zen3 me5 yang4 ?",
+            "de": "Wie liest Haoran den Bruder?"
+          },
+          "options": [
+            {
+              "id": "h5-cv25-q3a",
+              "zh": "他一眼也没看纸，读得特别好。",
+              "words": [
+                "他|ta1",
+                "一|yi1",
+                "眼|yan3",
+                "也|ye3",
+                "没|mei2",
+                "看|kan4",
+                "纸|zhi3",
+                "读|du2",
+                "得|de5",
+                "特别|te4 bie2",
+                "好|hao3"
+              ],
+              "spoken": "ta1/yi4/yan2/ye3/mei2/kan4/zhi3 , du2/de5/te4 bie2/hao3 .",
+              "de": "Ohne einen Blick aufs Blatt und besonders gut."
+            },
+            {
+              "id": "h5-cv25-q3b",
+              "zh": "他读得太快，丽娜听不懂。",
+              "words": [
+                "他|ta1",
+                "读|du2",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "丽娜|li4 na4",
+                "听|ting1",
+                "不|bu4",
+                "懂|dong3"
+              ],
+              "spoken": "ta1/du2/de5/tai4/kuai4 , li4 na4/ting1/bu4/dong3 .",
+              "de": "Zu schnell, Lena versteht nichts."
+            },
+            {
+              "id": "h5-cv25-q3c",
+              "zh": "他老是看错行。",
+              "words": [
+                "他|ta1",
+                "老是|lao3 shi4",
+                "看|kan4",
+                "错|cuo4",
+                "行|hang2"
+              ],
+              "spoken": "ta1/lao3 shi4/kan4/cuo4/hang2 .",
+              "de": "Er verrutscht ständig in der Zeile."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer macht die Baozi in Haorans Laden?",
+          "options": [
+            "ein Meister",
+            "Haoran selbst",
+            "Haorans Mutter"
+          ],
+          "answer": 0,
+          "at": "h5-cv25-21"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv25-05",
+            "h5-cv25-13",
+            "h5-cv25-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "部分|bu4 fen5",
+            "满意|man3 yi4",
+            "情感|qing2 gan3",
+            "人物|ren2 wu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
