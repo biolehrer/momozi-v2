@@ -4,8 +4,10 @@
   // Druckschrift über, die man überall sonst sieht. Das geschriebene Zeichen liegt dabei genau auf dem gedruckten
   // (Tintenrahmen beider Fassungen gemessen, lib/ink-fit.ts), damit nichts springt. Ein Tipp auf ein Zeichen schreibt
   // es ruhig noch einmal (REPLAY), replayAll() (Pinsel-Taste in WordIntro) das ganze Wort. Mit „Töne farbig“ schreibt
-  // jedes Zeichen in der Farbe seines Tons. Ist in den Optionen „Strichfolge bei neuen Wörtern“ aus oder „Bewegung
-  // reduzieren“ an, steht gleich die Druckschrift da; die Strichfolge kommt dann nur auf Tipp oder über die Pinsel-Taste.
+  // jedes Zeichen in der Farbe seines Tons. Bis es sich schreibt, bleibt sein Feld leer: Die Druckschrift erscheint erst
+  // am Ende, sonst sähe man das Zeichen schon, bevor es geschrieben wird. Ist in den Optionen „Strichfolge bei neuen
+  // Wörtern“ aus oder „Bewegung reduzieren“ an, steht gleich die Druckschrift da; die Strichfolge kommt dann nur auf Tipp
+  // oder über die Pinsel-Taste.
   // Hanzi Writer lädt erst hier (eigener Teil des Codes), die Strichdaten wie unter „Zeichen üben“ (lib/zeichen/strokes.ts,
   // offline aus dem Zwischenspeicher, Lesson.svelte lädt sie für die nächsten Karten vor). Dauert das zu lange oder
   // fehlen sie, steht gleich die Druckschrift da.
@@ -69,8 +71,6 @@
   let inked = $state<boolean[]>(untrack(() => chars.map(() => autoWrite())))
   /** je Zeichen: Strichdaten da? */
   let usable = $state<boolean[]>(untrack(() => chars.map(() => false)))
-  /** je Zeichen: steht Hanzi Writer schon bereit? Bis dahin ist die Druckschrift blass zu sehen, nie ein leeres Feld */
-  let drawn = $state<boolean[]>(untrack(() => chars.map(() => false)))
   /** je Zeichen: Lage des geschriebenen Zeichens über dem gedruckten (CSS transform) */
   let fits = $state<string[]>(untrack(() => chars.map(() => '')))
 
@@ -150,7 +150,6 @@
       charDataLoader: (_c, onLoad) => onLoad(data as Parameters<typeof onLoad>[0]),
     })
     writers[i] = w
-    drawn[i] = true
     return w
   }
 
@@ -248,7 +247,6 @@
           <button
             class="ch"
             class:inked={inked[i]}
-            class:drawn={drawn[i]}
             bind:this={boxes[i]}
             aria-label="Strichfolge von {ch} abspielen"
             title="Strichfolge abspielen"
@@ -333,10 +331,6 @@
   .ch.inked .print {
     opacity: 0;
     transition-duration: 0.12s;
-  }
-  /* Strichdaten laden noch: das Zeichen blass wie sein Umriss, damit die Karte nicht leer dasteht */
-  .ch.inked:not(.drawn) .print {
-    opacity: 0.18;
   }
   .ch.inked .host {
     opacity: 1;
