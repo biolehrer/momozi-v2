@@ -11,10 +11,8 @@
   import type { IconName } from '../lib/icons'
   import { holdPage } from '../lib/hold-page'
   import type { TransitionConfig } from 'svelte/transition'
-  import { EXIT_MS, enter, leave, still } from '../lib/motion'
-  import { OUT_EASE, slideDistance } from '../lib/lesson/task-slide'
-  /** so schnell (ms) blendet „Weiter“ beim Gehen aus */
-  const DOCK_OUT_MS = 120
+  import { enter, leave, still } from '../lib/motion'
+  import { SHEET_OUT_MS, noteSheetOut, sheetIn } from '../lib/lesson/dock-handoff'
 
   let {
     tone,
@@ -42,29 +40,21 @@
   const own = $derived(shown !== 'check' && shown !== 'close')
 
   /**
-   * Kommen und Gehen (lib/motion.ts): Das Band unten (Hochformat) fährt mit ruhiger Feder ganz von unten herein, die
-   * Karte im Querformat steigt ein Stück auf. Beim „Weiter“ gleitet beides mit der alten Aufgabe nach links hinaus
-   * (gleicher Weg, gleiche Kurve wie lib/lesson/task-slide.ts), damit alles den Bildschirm in dieselbe Richtung verlässt.
+   * Kommen und Gehen (lib/lesson/dock-handoff.ts): Hat eine Taste unten das Fenster geöffnet („Prüfen“), wächst es aus
+   * ihr heraus; sonst fährt das Band unten (Hochformat) mit ruhiger Feder von unten herein, die Karte im Querformat
+   * steigt ein Stück auf. Beim „Weiter“ zieht es sich in seine Taste zurück, und die wird zur Taste der nächsten Aufgabe
+   * (oder geht mit ihr, wenn dort keine ist).
    */
   const band = (node: Element) => (node as HTMLElement).offsetWidth >= window.innerWidth - 2
-  const come = (node: Element) => (band(node) ? enter(node, { y: '100%', opacity: 1 }) : enter(node, { y: 16 }))
+  function come(node: Element): TransitionConfig {
+    const own = sheetIn(node as HTMLElement)
+    if (own !== null) return { duration: own }
+    return band(node) ? enter(node, { y: '100%', opacity: 1 }) : enter(node, { y: 16 })
+  }
   function go(node: Element): TransitionConfig {
     if (still()) return leave(node)
-    const el = node as HTMLElement
-    // `translate` statt `transform`: so bleibt eine Lage aus dem Stil (etwa die Mitte) unberührt
-    const d = slideDistance(el.offsetWidth)
-    el.animate([{ translate: '0 0', opacity: 1 }, { translate: `${-d}px 0`, opacity: 0 }], {
-      duration: EXIT_MS,
-      easing: OUT_EASE,
-      fill: 'forwards',
-    })
-    // die Taste „Weiter“ bleibt am Platz (Gegenbewegung mit derselben Kurve) und blendet rasch aus; an ihrer Stelle
-    // blendet die Taste der neuen Aufgabe ein (lib/lesson/task-slide.ts)
-    for (const b of el.querySelectorAll<HTMLElement>('.fb-inner > .btn')) {
-      b.animate([{ translate: '0 0' }, { translate: `${d}px 0` }], { duration: EXIT_MS, easing: OUT_EASE, fill: 'forwards' })
-      b.animate([{ opacity: 1 }, { opacity: 0 }], { duration: DOCK_OUT_MS, easing: 'ease-in', fill: 'forwards' })
-    }
-    return { duration: EXIT_MS }
+    noteSheetOut(node as HTMLElement)
+    return { duration: SHEET_OUT_MS }
   }
 </script>
 
