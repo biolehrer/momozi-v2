@@ -21906,6 +21906,996 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv22",
+      "title": "Nach der Versammlung",
+      "scene": "Nach der lauten Versammlung bleiben Lena und Haoran noch und sprechen die Ingenieurin an.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "gcs": {
+          "name": "工程师",
+          "de": "die Ingenieurin",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv22-01",
+          "who": "haoran",
+          "zh": "丽娜，你等一下，我想跟那位工程师说几句。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "等|deng3",
+            "一下|yi2 xia4",
+            "我|wo3",
+            "想|xiang3",
+            "跟|gen1",
+            "那|na4",
+            "位|wei4",
+            "工程师|gong1 cheng2 shi1",
+            "说|shuo1",
+            "几|ji3",
+            "句|ju4"
+          ],
+          "spoken": "li4 na4 , ni2/deng3/yi2 xia4 , wo2/xiang3/gen1/na4/wei4/gong1 cheng2 shi1/shuo1/ji3/ju4 .",
+          "de": "Lena, warte kurz, ich möchte ein paar Worte mit der Ingenieurin reden.",
+          "lit": "Lena, warte einen Moment, ich möchte mit jener Ingenieurin ein paar Sätze sprechen."
+        },
+        {
+          "id": "h5-cv22-02",
+          "who": "lena",
+          "zh": "好，我跟你一起去。你爸爸呢？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "跟|gen1",
+            "你|ni3",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "呢|ne5"
+          ],
+          "spoken": "hao3 , wo3/gen1/ni3/yi4 qi3/qu4 . ni3/ba4 ba5/ne5 ?",
+          "de": "Gut, ich komme mit. Wo ist dein Vater?",
+          "lit": "Gut, ich gehe mit dir zusammen hin. Und dein Vater?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我先回家睡觉了。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "先|xian1",
+                  "回|hui2",
+                  "家|jia1",
+                  "睡觉|shui4 jiao4",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , wo3/xian1/hui2/jia1/shui4 jiao4/le5 .",
+                "de": "Gut, ich gehe schon mal nach Hause schlafen.",
+                "why": "Lena will Haoran begleiten."
+              },
+              {
+                "zh": "好，我们一起去找王大妈吧。",
+                "words": [
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "一起|yi4 qi3",
+                  "去|qu4",
+                  "找|zhao3",
+                  "王|wang2",
+                  "大妈|da4 ma1",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , wo3 men5/yi4 qi3/qu4/zhao3/wang2/da4 ma1/ba5 .",
+                "de": "Gut, gehen wir zusammen zu Tante Wang.",
+                "why": "Haoran will mit der Ingenieurin sprechen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv22-03",
+          "who": "haoran",
+          "zh": "他早就走了，什么也没说。",
+          "words": [
+            "他|ta1",
+            "早|zao3",
+            "就|jiu4",
+            "走|zou3",
+            "了|le5",
+            "什么|shen2 me5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1"
+          ],
+          "spoken": "ta1/zao3/jiu4/zou3/le5 , shen2 me5/ye3/mei2/shuo1 .",
+          "de": "Der ist längst gegangen, ohne etwas zu sagen.",
+          "lit": "Er ist schon lange gegangen, er hat nichts gesagt."
+        },
+        {
+          "id": "h5-cv22-04",
+          "who": "gcs",
+          "zh": "你们好！今天的会真热闹，我的图都被一个孩子给拿走了。",
+          "words": [
+            "你们|ni3 men5",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "的|de5",
+            "会|hui4",
+            "真|zhen1",
+            "热闹|re4 nao5",
+            "我|wo3",
+            "的|de5",
+            "图|tu2",
+            "都|dou1",
+            "被|bei4",
+            "一|yi1",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "给|gei3",
+            "拿|na2",
+            "走|zou3",
+            "了|le5"
+          ],
+          "spoken": "ni3 men5/hao3 ! jin1 tian1/de5/hui4/zhen1/re4 nao5 , wo3/de5/tu2/dou1/bei4/yi2/ge5/hai2 zi5/gei3/na2/zou3/le5 .",
+          "de": "Hallo! Das war heute eine lebhafte Versammlung, sogar meine Zeichnung hat mir ein Kind weggenommen.",
+          "lit": "Hallo! Die Versammlung heute war wirklich lebhaft, sogar meine Zeichnung ist von einem Kind weggenommen worden."
+        },
+        {
+          "id": "h5-cv22-05",
+          "who": "haoran",
+          "zh": "对不起，那是我们院子里的孩子。我叫浩然，我家就在这条胡同的中间。",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "那|na4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "我|wo3",
+            "叫|jiao4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "家|jia1",
+            "就|jiu4",
+            "在|zai4",
+            "这|zhe4",
+            "条|tiao2",
+            "胡同|hu2 tong4",
+            "的|de5",
+            "中间|zhong1 jian1"
+          ],
+          "spoken": "dui4 bu5 qi3 , na4/shi4/wo3 men5/yuan4 zi5/li5/de5/hai2 zi5 . wo3/jiao4/hao4 ran2 , wo3/jia1/jiu4/zai4/zhe4/tiao2/hu2 tong4/de5/zhong1 jian1 .",
+          "de": "Entschuldigung, das war ein Kind aus unserem Hof. Ich heiße Haoran, wir wohnen mitten in dieser Gasse.",
+          "lit": "Entschuldigung, das ist ein Kind aus unserem Hof. Ich heiße Haoran, mein Zuhause ist gleich in der Mitte dieses Hutongs."
+        },
+        {
+          "id": "h5-cv22-06",
+          "who": "lena",
+          "zh": "我叫丽娜，是浩然的朋友。我不是这里的居民，可是我很喜欢这里的胡同。",
+          "words": [
+            "我|wo3",
+            "叫|jiao4",
+            "丽娜|li4 na4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "朋友|peng2 you5",
+            "我|wo3",
+            "不|bu4",
+            "是|shi4",
+            "这里|zhe4 li3",
+            "的|de5",
+            "居民|ju1 min2",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "这里|zhe4 li3",
+            "的|de5",
+            "胡同|hu2 tong4"
+          ],
+          "spoken": "wo3/jiao4/li4 na4 , shi4/hao4 ran2/de5/peng2 you5 . wo3/bu2/shi4/zhe4 li5/de5/ju1 min2 , ke3 shi4/wo2/hen2/xi3 huan5/zhe4 li5/de5/hu2 tong4 .",
+          "de": "Ich heiße Lena und bin eine Freundin von Haoran. Ich wohne nicht hier, aber ich mag die Gassen hier sehr.",
+          "lit": "Ich heiße Lena, bin Haorans Freundin. Ich bin keine Bewohnerin von hier, aber ich mag die Hutongs hier sehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我叫丽娜，我是区政府的人，今天来讲工程。",
+                "words": [
+                  "我|wo3",
+                  "叫|jiao4",
+                  "丽娜|li4 na4",
+                  "我|wo3",
+                  "是|shi4",
+                  "区|qu1",
+                  "政府|zheng4 fu3",
+                  "的|de5",
+                  "人|ren2",
+                  "今天|jin1 tian1",
+                  "来|lai2",
+                  "讲|jiang3",
+                  "工程|gong1 cheng2"
+                ],
+                "spoken": "wo3/jiao4/li4 na4 , wo3/shi4/qu1/zheng4 fu3/de5/ren2 , jin1 tian1/lai2/jiang3/gong1 cheng2 .",
+                "de": "Ich heiße Lena, ich bin von der Bezirksregierung und erkläre heute das Projekt.",
+                "why": "Lena ist Haorans Freundin und keine Beamtin."
+              },
+              {
+                "zh": "我叫丽娜，我也是这个工程的工程师。",
+                "words": [
+                  "我|wo3",
+                  "叫|jiao4",
+                  "丽娜|li4 na4",
+                  "我|wo3",
+                  "也|ye3",
+                  "是|shi4",
+                  "这个|zhe4 ge5",
+                  "工程|gong1 cheng2",
+                  "的|de5",
+                  "工程师|gong1 cheng2 shi1"
+                ],
+                "spoken": "wo3/jiao4/li4 na4 , wo2/ye3/shi4/zhe4 ge5/gong1 cheng2/de5/gong1 cheng2 shi1 .",
+                "de": "Ich heiße Lena, ich bin auch Ingenieurin bei diesem Projekt.",
+                "why": "Lena studiert und arbeitet im Verlag."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv22-07",
+          "who": "gcs",
+          "zh": "欢迎！大家一起说话，双方谁也听不清楚谁。你们家有什么想法吗？",
+          "words": [
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "一起|yi4 qi3",
+            "说话|shuo1 hua4",
+            "双方|shuang1 fang1",
+            "谁|shei2",
+            "也|ye3",
+            "听|ting1",
+            "不|bu4",
+            "清楚|qing1 chu5",
+            "谁|shei2",
+            "你们|ni3 men5",
+            "家|jia1",
+            "有|you3",
+            "什么|shen2 me5",
+            "想法|xiang3 fa3",
+            "吗|ma5"
+          ],
+          "spoken": "huan1 ying2 ! da4 jia1/yi4 qi3/shuo1 hua4 , shuang1 fang1/shei2/ye3/ting1/bu4/qing1 chu5/shei2 . ni3 men5/jia1/you3/shen2 me5/xiang2 fa3/ma5 ?",
+          "de": "Willkommen! Alle haben durcheinandergeredet, keine Seite hat die andere verstanden. Was denkt denn Ihre Familie?",
+          "lit": "Willkommen! Alle sprachen zusammen, von beiden Seiten hörte keiner den anderen deutlich. Hat Ihre Familie irgendwelche Gedanken?"
+        },
+        {
+          "id": "h5-cv22-08",
+          "who": "haoran",
+          "zh": "我爸爸很反对。最后站起来说“不行”的，就是他。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "很|hen3",
+            "反对|fan3 dui4",
+            "最后|zui4 hou4",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "说|shuo1",
+            "不行|bu4 xing2",
+            "的|de5",
+            "就是|jiu4 shi4",
+            "他|ta1"
+          ],
+          "spoken": "wo3/ba4 ba5/hen2/fan3 dui4 . zui4 hou4/zhan4/qi3 lai5/shuo1/bu4 xing2/de5 , jiu4 shi4/ta1 .",
+          "de": "Mein Vater ist sehr dagegen. Der am Ende aufgestanden ist und „Nein“ gesagt hat, das war er.",
+          "lit": "Mein Vater ist sehr dagegen. Der am Ende aufstand und „geht nicht“ sagte, das ist er."
+        },
+        {
+          "id": "h5-cv22-09",
+          "who": "lena",
+          "zh": "可是你爸爸平时跟谁都处得来，这次为什么这么反对？",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "平时|ping2 shi2",
+            "跟|gen1",
+            "谁|shei2",
+            "都|dou1",
+            "处|chu3",
+            "得|de5",
+            "来|lai2",
+            "这|zhe4",
+            "次|ci4",
+            "为什么|wei4 shen2 me5",
+            "这么|zhe4 me5",
+            "反对|fan3 dui4"
+          ],
+          "spoken": "ke3 shi4/ni3/ba4 ba5/ping2 shi2/gen1/shei2/dou1/chu3/de5/lai2 , zhe4/ci4/wei4 shen2 me5/zhe4 me5/fan3 dui4 ?",
+          "de": "Aber dein Vater kommt doch sonst mit allen gut aus. Warum ist er diesmal so dagegen?",
+          "lit": "Aber dein Vater kommt gewöhnlich mit jedem zurecht, warum ist er diesmal so dagegen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "可是你爸爸最喜欢开会，他今天为什么走了？",
+                "words": [
+                  "可是|ke3 shi4",
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "最|zui4",
+                  "喜欢|xi3 huan5",
+                  "开会|kai1 hui4",
+                  "他|ta1",
+                  "今天|jin1 tian1",
+                  "为什么|wei4 shen2 me5",
+                  "走|zou3",
+                  "了|le5"
+                ],
+                "spoken": "ke3 shi4/ni3/ba4 ba5/zui4/xi3 huan5/kai1 hui4 , ta1/jin1 tian1/wei4 shen2 me5/zou3/le5 ?",
+                "de": "Aber dein Vater liebt doch Versammlungen, warum ist er heute gegangen?",
+                "why": "Der Vater redet ungern."
+              },
+              {
+                "zh": "可是你爸爸是工程师，他应该同意啊。",
+                "words": [
+                  "可是|ke3 shi4",
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "是|shi4",
+                  "工程师|gong1 cheng2 shi1",
+                  "他|ta1",
+                  "应该|ying1 gai1",
+                  "同意|tong2 yi4",
+                  "啊|a5"
+                ],
+                "spoken": "ke3 shi4/ni3/ba4 ba5/shi4/gong1 cheng2 shi1 , ta1/ying1 gai1/tong2 yi4/a5 .",
+                "de": "Aber dein Vater ist doch Ingenieur, er müsste zustimmen.",
+                "why": "Haorans Vater fährt Taxi."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv22-10",
+          "who": "haoran",
+          "zh": "我也不知道。我问他，他什么也不说。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "我|wo3",
+            "问|wen4",
+            "他|ta1",
+            "他|ta1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "不|bu4",
+            "说|shuo1"
+          ],
+          "spoken": "wo2/ye3/bu4/zhi1 dao4 . wo3/wen4/ta1 , ta1/shen2 me5/ye3/bu4/shuo1 .",
+          "de": "Ich weiß es auch nicht. Wenn ich ihn frage, sagt er nichts.",
+          "lit": "Ich weiß es auch nicht. Ich frage ihn, er sagt nichts."
+        },
+        {
+          "id": "h5-cv22-11",
+          "who": "gcs",
+          "zh": "没关系。我做工程师十几年了，老百姓有不同的想法，这很正常。",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "我|wo3",
+            "做|zuo4",
+            "工程师|gong1 cheng2 shi1",
+            "十|shi2",
+            "几|ji3",
+            "年|nian2",
+            "了|le5",
+            "老百姓|lao3 bai3 xing4",
+            "有|you3",
+            "不同|bu4 tong2",
+            "的|de5",
+            "想法|xiang3 fa3",
+            "这|zhe4",
+            "很|hen3",
+            "正常|zheng4 chang2"
+          ],
+          "spoken": "mei2 guan1 xi5 . wo3/zuo4/gong1 cheng2 shi1/shi2/ji3/nian2/le5 , lao2 bai3 xing4/you3/bu4 tong2/de5/xiang2 fa3 , zhe4/hen3/zheng4 chang2 .",
+          "de": "Das macht nichts. Ich bin seit über zehn Jahren Ingenieurin; dass die Leute verschiedene Meinungen haben, ist ganz normal.",
+          "lit": "Macht nichts. Ich mache seit über zehn Jahren Ingenieurin, dass die einfachen Leute verschiedene Gedanken haben, ist sehr normal."
+        },
+        {
+          "id": "h5-cv22-12",
+          "who": "gcs",
+          "zh": "双方要多沟通。下个星期我去每家看看，先去你们家，好吗？",
+          "words": [
+            "双方|shuang1 fang1",
+            "要|yao4",
+            "多|duo1",
+            "沟通|gou1 tong1",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "去|qu4",
+            "每|mei3",
+            "家|jia1",
+            "看看|kan4 kan5",
+            "先|xian1",
+            "去|qu4",
+            "你们|ni3 men5",
+            "家|jia1",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "shuang1 fang1/yao4/duo1/gou1 tong1 . xia4/ge5/xing1 qi1/wo3/qu4/mei3/jia1/kan4 kan5 , xian1/qu4/ni3 men5/jia1 , hao3/ma5 ?",
+          "de": "Beide Seiten müssen mehr miteinander reden. Nächste Woche komme ich zu jeder Familie, zuerst zu Ihnen, ja?",
+          "lit": "Beide Seiten müssen mehr kommunizieren. Nächste Woche gehe ich zu jeder Familie schauen, zuerst zu Ihrer Familie, gut?"
+        },
+        {
+          "id": "h5-cv22-13",
+          "who": "lena",
+          "zh": "浩然，你爸爸星期六下午在家吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "下午|xia4 wu3",
+            "在|zai4",
+            "家|jia1",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 , ni3/ba4 ba5/xing1 qi1/liu4/xia4 wu3/zai4/jia1/ma5 ?",
+          "de": "Haoran, ist dein Vater am Samstagnachmittag zu Hause?",
+          "lit": "Haoran, ist dein Vater Samstagnachmittag zu Hause?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用了，我们不想跟您沟通。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "想|xiang3",
+                  "跟|gen1",
+                  "您|nin2",
+                  "沟通|gou1 tong1"
+                ],
+                "spoken": "bu2 yong4/le5 , wo3 men5/bu4/xiang3/gen1/nin2/gou1 tong1 .",
+                "de": "Nicht nötig, wir wollen nicht mit Ihnen reden.",
+                "why": "Lena will, dass beide Seiten miteinander reden."
+              },
+              {
+                "zh": "太好了！您明年夏天再来吧。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "您|nin2",
+                  "明年|ming2 nian2",
+                  "夏天|xia4 tian1",
+                  "再|zai4",
+                  "来|lai2",
+                  "吧|ba5"
+                ],
+                "spoken": "tai4/hao3/le5 ! nin2/ming2 nian2/xia4 tian1/zai4/lai2/ba5 .",
+                "de": "Super! Kommen Sie nächsten Sommer wieder.",
+                "why": "Dann ist das Projekt schon fertig."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv22-14",
+          "who": "haoran",
+          "zh": "在。他星期六不开车，一般在院子里喝茶。",
+          "words": [
+            "在|zai4",
+            "他|ta1",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "不|bu4",
+            "开车|kai1 che1",
+            "一般|yi4 ban1",
+            "在|zai4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "喝|he1",
+            "茶|cha2"
+          ],
+          "spoken": "zai4 . ta1/xing1 qi1/liu4/bu4/kai1 che1 , yi4 ban1/zai4/yuan4 zi5/li5/he1/cha2 .",
+          "de": "Ja. Samstags fährt er nicht, meistens trinkt er dann im Hof Tee.",
+          "lit": "Ja. Samstags fährt er nicht, gewöhnlich trinkt er im Hof Tee."
+        },
+        {
+          "id": "h5-cv22-15",
+          "who": "gcs",
+          "zh": "那就星期六下午。我带着图去，给你爸爸慢慢讲。",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "下午|xia4 wu3",
+            "我|wo3",
+            "带|dai4",
+            "着|zhe5",
+            "图|tu2",
+            "去|qu4",
+            "给|gei3",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "慢|man4",
+            "慢|man4",
+            "讲|jiang3"
+          ],
+          "spoken": "na4/jiu4/xing1 qi1/liu4/xia4 wu3 . wo3/dai4/zhe5/tu2/qu4 , gei2/ni3/ba4 ba5/man4/man4/jiang3 .",
+          "de": "Dann Samstagnachmittag. Ich bringe die Zeichnung mit und erkläre es Ihrem Vater in Ruhe.",
+          "lit": "Dann eben Samstagnachmittag. Ich gehe mit der Zeichnung hin und erkläre es deinem Vater langsam."
+        },
+        {
+          "id": "h5-cv22-16",
+          "who": "lena",
+          "zh": "谢谢您！浩然的爸爸不爱说话，您得有一点儿耐心。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "您|nin2",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "不|bu4",
+            "爱|ai4",
+            "说话|shuo1 hua4",
+            "您|nin2",
+            "得|dei3",
+            "有|you3",
+            "一点儿|yi4 dian3 r5",
+            "耐心|nai4 xin1"
+          ],
+          "spoken": "xie4 xie5/nin2 ! hao4 ran2/de5/ba4 ba5/bu2/ai4/shuo1 hua4 , nin2/dei2/you3/yi4 dian3 r5/nai4 xin1 .",
+          "de": "Vielen Dank! Haorans Vater redet nicht gern, da brauchen Sie ein bisschen Geduld.",
+          "lit": "Danke Ihnen! Haorans Vater spricht nicht gern, Sie müssen ein bisschen Geduld haben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢您！浩然的爸爸最爱说话，您不用问他。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "您|nin2",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "爸爸|ba4 ba5",
+                  "最|zui4",
+                  "爱|ai4",
+                  "说话|shuo1 hua4",
+                  "您|nin2",
+                  "不用|bu2 yong4",
+                  "问|wen4",
+                  "他|ta1"
+                ],
+                "spoken": "xie4 xie5/nin2 ! hao4 ran2/de5/ba4 ba5/zui4/ai4/shuo1 hua4 , nin2/bu2 yong4/wen4/ta1 .",
+                "de": "Vielen Dank! Haorans Vater redet am liebsten, Sie brauchen ihn nicht zu fragen.",
+                "why": "Er hat auf der Versammlung fast nichts gesagt."
+              },
+              {
+                "zh": "谢谢您！可是星期六我们都不在家。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "您|nin2",
+                  "可是|ke3 shi4",
+                  "星期|xing1 qi1",
+                  "六|liu4",
+                  "我们|wo3 men5",
+                  "都|dou1",
+                  "不|bu4",
+                  "在|zai4",
+                  "家|jia1"
+                ],
+                "spoken": "xie4 xie5/nin2 ! ke3 shi4/xing1 qi1/liu4/wo3 men5/dou1/bu2/zai4/jia1 .",
+                "de": "Vielen Dank! Aber am Samstag ist keiner von uns zu Hause.",
+                "why": "Haoran hat gerade gesagt, dass sein Vater da ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv22-17",
+          "who": "gcs",
+          "zh": "我明白。在老北京人的家里，老人的地位最高，他们的意见最重要。",
+          "words": [
+            "我|wo3",
+            "明白|ming2 bai5",
+            "在|zai4",
+            "老|lao3",
+            "北京|bei3 jing1",
+            "人|ren2",
+            "的|de5",
+            "家|jia1",
+            "里|li3",
+            "老人|lao3 ren2",
+            "的|de5",
+            "地位|di4 wei4",
+            "最|zui4",
+            "高|gao1",
+            "他们|ta1 men5",
+            "的|de5",
+            "意见|yi4 jian4",
+            "最|zui4",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "wo3/ming2 bai5 . zai4/lao2/bei3 jing1/ren2/de5/jia1/li5 , lao3 ren2/de5/di4 wei4/zui4/gao1 , ta1 men5/de5/yi4 jian4/zui4/zhong4 yao4 .",
+          "de": "Verstehe. In alten Pekinger Familien stehen die Älteren ganz oben, ihre Meinung zählt am meisten.",
+          "lit": "Ich verstehe. In den Familien alter Pekinger ist die Stellung der Alten am höchsten, ihre Meinungen sind am wichtigsten."
+        },
+        {
+          "id": "h5-cv22-18",
+          "who": "lena",
+          "zh": "浩然，我们快回去吧，你妈妈一定在等我们吃饭。",
+          "words": [
+            "浩然|hao4 ran2",
+            "我们|wo3 men5",
+            "快|kuai4",
+            "回去|hui2 qu4",
+            "吧|ba5",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "一定|yi2 ding4",
+            "在|zai4",
+            "等|deng3",
+            "我们|wo3 men5",
+            "吃|chi1",
+            "饭|fan4"
+          ],
+          "spoken": "hao4 ran2 , wo3 men5/kuai4/hui2 qu5/ba5 , ni3/ma1 ma5/yi2 ding4/zai4/deng2/wo3 men5/chi1/fan4 .",
+          "de": "Haoran, lass uns schnell zurückgehen, deine Mutter wartet bestimmt mit dem Essen auf uns.",
+          "lit": "Haoran, lass uns schnell zurückgehen, deine Mutter wartet bestimmt auf uns zum Essen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，我们再开一次会吧。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "我们|wo3 men5",
+                  "再|zai4",
+                  "开|kai1",
+                  "一|yi1",
+                  "次|ci4",
+                  "会|hui4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 , wo3 men5/zai4/kai1/yi2/ci4/hui4/ba5 .",
+                "de": "Haoran, lass uns noch eine Versammlung abhalten.",
+                "why": "Die Versammlung ist gerade erst vorbei."
+              },
+              {
+                "zh": "浩然，别告诉你爸爸工程师要来。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "别|bie2",
+                  "告诉|gao4 su5",
+                  "你|ni3",
+                  "爸爸|ba4 ba5",
+                  "工程师|gong1 cheng2 shi1",
+                  "要|yao4",
+                  "来|lai2"
+                ],
+                "spoken": "hao4 ran2 , bie2/gao4 su5/ni3/ba4 ba5/gong1 cheng2 shi1/yao4/lai2 .",
+                "de": "Haoran, sag deinem Vater nicht, dass die Ingenieurin kommt.",
+                "why": "Sie wollen ja, dass beide Seiten reden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv22-19",
+          "who": "haoran",
+          "zh": "好。可是我得想想，回家以后怎么跟爸爸说。",
+          "words": [
+            "好|hao3",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "得|dei3",
+            "想想|xiang3 xiang5",
+            "回|hui2",
+            "家|jia1",
+            "以后|yi3 hou4",
+            "怎么|zen3 me5",
+            "跟|gen1",
+            "爸爸|ba4 ba5",
+            "说|shuo1"
+          ],
+          "spoken": "hao3 . ke3 shi4/wo2/dei2/xiang3 xiang5 , hui2/jia1/yi3 hou4/zen3 me5/gen1/ba4 ba5/shuo1 .",
+          "de": "Gut. Aber ich muss mir überlegen, wie ich es zu Hause meinem Vater sage.",
+          "lit": "Gut. Aber ich muss nachdenken, wie ich nach dem Heimkommen mit Papa spreche."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo ist Haorans Vater?",
+          "options": [
+            "Er ist schon gegangen.",
+            "Er spricht mit Tante Wang.",
+            "Er sitzt noch in der ersten Reihe."
+          ],
+          "answer": 0,
+          "at": "h5-cv22-03"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv22-04",
+          "q": {
+            "id": "h5-cv22-q1",
+            "zh": "工程师的图怎么了？",
+            "words": [
+              "工程师|gong1 cheng2 shi1",
+              "的|de5",
+              "图|tu2",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "gong1 cheng2 shi1/de5/tu2/zen3 me5/le5 ?",
+            "de": "Was ist mit der Zeichnung der Ingenieurin passiert?"
+          },
+          "options": [
+            {
+              "id": "h5-cv22-q1a",
+              "zh": "被一个孩子给拿走了。",
+              "words": [
+                "被|bei4",
+                "一|yi1",
+                "个|ge4",
+                "孩子|hai2 zi5",
+                "给|gei3",
+                "拿|na2",
+                "走|zou3",
+                "了|le5"
+              ],
+              "spoken": "bei4/yi2/ge5/hai2 zi5/gei3/na2/zou3/le5 .",
+              "de": "Ein Kind hat sie weggenommen."
+            },
+            {
+              "id": "h5-cv22-q1b",
+              "zh": "被风给吹跑了。",
+              "words": [
+                "被|bei4",
+                "风|feng1",
+                "给|gei3",
+                "吹|chui1",
+                "跑|pao3",
+                "了|le5"
+              ],
+              "spoken": "bei4/feng1/gei3/chui1/pao3/le5 .",
+              "de": "Der Wind hat sie weggeweht."
+            },
+            {
+              "id": "h5-cv22-q1c",
+              "zh": "被浩然的爸爸给拿走了。",
+              "words": [
+                "被|bei4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5",
+                "给|gei3",
+                "拿|na2",
+                "走|zou3",
+                "了|le5"
+              ],
+              "spoken": "bei4/hao4 ran2/de5/ba4 ba5/gei3/na2/zou3/le5 .",
+              "de": "Haorans Vater hat sie mitgenommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-cv22-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv22-07",
+          "gap": 4,
+          "wrong": [
+            "群体|qun2 ti3",
+            "市民|shi4 min2"
+          ]
+        },
+        {
+          "q": "Was ist an der Haltung des Vaters ungewöhnlich?",
+          "options": [
+            "Sonst kommt er mit allen gut aus.",
+            "Sonst redet er auf jeder Versammlung.",
+            "Sonst ist er nie zu Hause."
+          ],
+          "answer": 0,
+          "at": "h5-cv22-09"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv22-09",
+          "at": "h5-cv22-11",
+          "q": {
+            "id": "h5-cv22-q2",
+            "zh": "工程师怎么看大家不同的想法？",
+            "words": [
+              "工程师|gong1 cheng2 shi1",
+              "怎么|zen3 me5",
+              "看|kan4",
+              "大家|da4 jia1",
+              "不同|bu4 tong2",
+              "的|de5",
+              "想法|xiang3 fa3"
+            ],
+            "spoken": "gong1 cheng2 shi1/zen3 me5/kan4/da4 jia1/bu4 tong2/de5/xiang2 fa3 ?",
+            "de": "Wie sieht die Ingenieurin die verschiedenen Meinungen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv22-q2a",
+              "zh": "她觉得这很正常。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "这|zhe4",
+                "很|hen3",
+                "正常|zheng4 chang2"
+              ],
+              "spoken": "ta1/jue2 de5/zhe4/hen3/zheng4 chang2 .",
+              "de": "Sie findet das ganz normal."
+            },
+            {
+              "id": "h5-cv22-q2b",
+              "zh": "她觉得大家都不对。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "大家|da4 jia1",
+                "都|dou1",
+                "不|bu4",
+                "对|dui4"
+              ],
+              "spoken": "ta1/jue2 de5/da4 jia1/dou1/bu2/dui4 .",
+              "de": "Sie findet, alle liegen falsch."
+            },
+            {
+              "id": "h5-cv22-q2c",
+              "zh": "她不想听老百姓的想法。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "听|ting1",
+                "老百姓|lao3 bai3 xing4",
+                "的|de5",
+                "想法|xiang3 fa3"
+              ],
+              "spoken": "ta1/bu4/xiang3/ting1/lao2 bai3 xing4/de5/xiang2 fa3 .",
+              "de": "Sie will die Meinung der Leute nicht hören."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was schlägt die Ingenieurin vor?",
+          "options": [
+            "Sie besucht jede Familie, zuerst Haorans.",
+            "Sie hält nächste Woche noch eine Versammlung ab.",
+            "Sie schickt allen einen Brief."
+          ],
+          "answer": 0,
+          "at": "h5-cv22-12"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv22-12",
+          "at": "h5-cv22-14",
+          "q": {
+            "id": "h5-cv22-q3",
+            "zh": "为什么星期六下午去浩然家？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "星期|xing1 qi1",
+              "六|liu4",
+              "下午|xia4 wu3",
+              "去|qu4",
+              "浩然|hao4 ran2",
+              "家|jia1"
+            ],
+            "spoken": "wei4 shen2 me5/xing1 qi1/liu4/xia4 wu3/qu4/hao4 ran2/jia1 ?",
+            "de": "Warum treffen sie sich am Samstagnachmittag bei Haoran?"
+          },
+          "options": [
+            {
+              "id": "h5-cv22-q3a",
+              "zh": "那天浩然的爸爸不开车，在家。",
+              "words": [
+                "那|na4",
+                "天|tian1",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5",
+                "不|bu4",
+                "开车|kai1 che1",
+                "在|zai4",
+                "家|jia1"
+              ],
+              "spoken": "na4/tian1/hao4 ran2/de5/ba4 ba5/bu4/kai1 che1 , zai4/jia1 .",
+              "de": "Dann fährt Haorans Vater nicht und ist zu Hause."
+            },
+            {
+              "id": "h5-cv22-q3b",
+              "zh": "那天社区又要开大会。",
+              "words": [
+                "那|na4",
+                "天|tian1",
+                "社区|she4 qu1",
+                "又|you4",
+                "要|yao4",
+                "开|kai1",
+                "大会|da4 hui4"
+              ],
+              "spoken": "na4/tian1/she4 qu1/you4/yao4/kai1/da4 hui4 .",
+              "de": "Dann ist wieder eine Versammlung im Viertel."
+            },
+            {
+              "id": "h5-cv22-q3c",
+              "zh": "那天浩然的店不开门。",
+              "words": [
+                "那|na4",
+                "天|tian1",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "店|dian4",
+                "不|bu4",
+                "开|kai1",
+                "门|men2"
+              ],
+              "spoken": "na4/tian1/hao4 ran2/de5/dian4/bu4/kai1/men2 .",
+              "de": "Dann hat Haorans Laden geschlossen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv22-04",
+            "h5-cv22-11",
+            "h5-cv22-17"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "工程师|gong1 cheng2 shi1",
+            "居民|ju1 min2",
+            "意见|yi4 jian4",
+            "耐心|nai4 xin1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

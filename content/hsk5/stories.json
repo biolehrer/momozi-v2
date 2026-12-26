@@ -15667,6 +15667,777 @@
       }
     },
     {
+      "id": "h5-st22",
+      "title": "Der alte Baum",
+      "scene": "Am Abend nach dem Streit sitzt Haorans Vater allein unter dem Baum im Hof.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st22-01",
+          "zh": "那天晚上，院子里很安静，只有那棵老树在风里轻轻地动。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "很|hen3",
+            "安静|an1 jing4",
+            "只有|zhi3 you3",
+            "那|na4",
+            "棵|ke1",
+            "老|lao3",
+            "树|shu4",
+            "在|zai4",
+            "风|feng1",
+            "里|li3",
+            "轻|qing1",
+            "轻|qing1",
+            "地|de5",
+            "动|dong4"
+          ],
+          "spoken": "na4/tian1/wan3 shang5 , yuan4 zi5/li5/hen3/an1 jing4 , zhi2 you3/na4/ke1/lao3/shu4/zai4/feng1/li3/qing1/qing1/de5/dong4 .",
+          "de": "An diesem Abend war es im Hof ganz still, nur der alte Baum bewegte sich leise im Wind.",
+          "lit": "An jenem Abend war es im Hof sehr still, nur jener alte Baum bewegte sich leicht im Wind."
+        },
+        {
+          "id": "h5-st22-02",
+          "zh": "浩然的爸爸一个人坐在树下，手里拿着一杯茶。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "坐|zuo4",
+            "在|zai4",
+            "树|shu4",
+            "下|xia4",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "一|yi1",
+            "杯|bei1",
+            "茶|cha2"
+          ],
+          "spoken": "hao4 ran2/de5/ba4 ba5/yi2/ge5/ren2/zuo4/zai4/shu4/xia4 , shou3/li5/na2/zhe5/yi4/bei1/cha2 .",
+          "de": "Haorans Vater saß allein unter dem Baum, eine Tasse Tee in der Hand.",
+          "lit": "Haorans Vater saß allein unter dem Baum, in der Hand hielt er eine Tasse Tee."
+        },
+        {
+          "id": "h5-st22-03",
+          "zh": "浩然搬了一把椅子，坐到爸爸旁边。他知道，爸爸心里有很多想法，可是不会先开始说。",
+          "words": [
+            "浩然|hao4 ran2",
+            "搬|ban1",
+            "了|le5",
+            "一|yi1",
+            "把|ba3",
+            "椅子|yi3 zi5",
+            "坐|zuo4",
+            "到|dao4",
+            "爸爸|ba4 ba5",
+            "旁边|pang2 bian1",
+            "他|ta1",
+            "知道|zhi1 dao4",
+            "爸爸|ba4 ba5",
+            "心里|xin1 li3",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "想法|xiang3 fa3",
+            "可是|ke3 shi4",
+            "不|bu4",
+            "会|hui4",
+            "先|xian1",
+            "开始|kai1 shi3",
+            "说|shuo1"
+          ],
+          "spoken": "hao4 ran2/ban1/le5/yi4/ba2/yi3 zi5 , zuo4/dao4/ba4 ba5/pang2 bian1 . ta1/zhi1 dao4 , ba4 ba5/xin1 li2/you2/hen3/duo1/xiang2 fa3 , ke3 shi4/bu2/hui4/xian1/kai1 shi3/shuo1 .",
+          "de": "Haoran holte einen Stuhl und setzte sich neben ihn. Er wusste, dass sein Vater viel im Kopf hatte, aber nicht als Erster anfangen würde.",
+          "lit": "Haoran trug einen Stuhl her und setzte sich neben den Vater. Er wusste, der Vater hatte im Herzen viele Gedanken, aber er würde nicht zuerst anfangen zu reden."
+        },
+        {
+          "id": "h5-st22-04",
+          "para": true,
+          "zh": "过了很久，爸爸才说：你爷爷种这棵树的那年，我刚出生。",
+          "words": [
+            "过|guo4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "爸爸|ba4 ba5",
+            "才|cai2",
+            "说|shuo1",
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "种|zhong4",
+            "这|zhe4",
+            "棵|ke1",
+            "树|shu4",
+            "的|de5",
+            "那|na4",
+            "年|nian2",
+            "我|wo3",
+            "刚|gang1",
+            "出生|chu1 sheng1"
+          ],
+          "spoken": "guo4/le5/hen2/jiu3 , ba4 ba5/cai2/shuo1 : ni3/ye2 ye5/zhong4/zhe4/ke1/shu4/de5/na4/nian2 , wo3/gang1/chu1 sheng1 .",
+          "de": "Nach einer langen Weile sagte der Vater: Im Jahr, als dein Großvater diesen Baum pflanzte, wurde ich gerade geboren.",
+          "lit": "Nachdem lange Zeit vergangen war, sagte der Vater erst: In dem Jahr, in dem dein Großvater diesen Baum pflanzte, war ich gerade geboren."
+        },
+        {
+          "id": "h5-st22-05",
+          "zh": "那时候，它只有一米高。",
+          "words": [
+            "那|na4",
+            "时候|shi2 hou5",
+            "它|ta1",
+            "只有|zhi3 you3",
+            "一|yi1",
+            "米|mi3",
+            "高|gao1"
+          ],
+          "spoken": "na4/shi2 hou5 , ta1/zhi2 you3/yi4/mi3/gao1 .",
+          "de": "Damals war er nur einen Meter hoch.",
+          "lit": "Damals hatte er nur einen Meter Höhe."
+        },
+        {
+          "id": "h5-st22-06",
+          "zh": "我小时候，每年夏天都在树下看书，你爷爷就坐在旁边看报纸。",
+          "words": [
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "每|mei3",
+            "年|nian2",
+            "夏天|xia4 tian1",
+            "都|dou1",
+            "在|zai4",
+            "树|shu4",
+            "下|xia4",
+            "看|kan4",
+            "书|shu1",
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "看|kan4",
+            "报纸|bao4 zhi3"
+          ],
+          "spoken": "wo2/xiao3 shi2 hou5 , mei3/nian2/xia4 tian1/dou1/zai4/shu4/xia4/kan4/shu1 , ni3/ye2 ye5/jiu4/zuo4/zai4/pang2 bian1/kan4/bao4 zhi3 .",
+          "de": "Als ich klein war, habe ich jeden Sommer unter dem Baum gelesen, und dein Großvater saß daneben und las Zeitung.",
+          "lit": "Als ich klein war, las ich jeden Sommer unter dem Baum Bücher, dein Großvater saß daneben und las Zeitung."
+        },
+        {
+          "id": "h5-st22-07",
+          "zh": "后来你爷爷不在了，可是每次看到这棵树，我就觉得他还在这个院子里。",
+          "words": [
+            "后来|hou4 lai2",
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "不|bu4",
+            "在|zai4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "次|ci4",
+            "看|kan4",
+            "到|dao4",
+            "这|zhe4",
+            "棵|ke1",
+            "树|shu4",
+            "我|wo3",
+            "就|jiu4",
+            "觉得|jue2 de5",
+            "他|ta1",
+            "还|hai2",
+            "在|zai4",
+            "这个|zhe4 ge5",
+            "院子|yuan4 zi5",
+            "里|li3"
+          ],
+          "spoken": "hou4 lai2/ni3/ye2 ye5/bu2/zai4/le5 , ke3 shi4/mei3/ci4/kan4/dao4/zhe4/ke1/shu4 , wo3/jiu4/jue2 de5/ta1/hai2/zai4/zhe4 ge5/yuan4 zi5/li5 .",
+          "de": "Später war dein Großvater nicht mehr da, aber jedes Mal, wenn ich diesen Baum sehe, habe ich das Gefühl, er ist noch hier im Hof.",
+          "lit": "Später war dein Großvater nicht mehr da, aber jedes Mal, wenn ich diesen Baum sehe, fühle ich, dass er noch in diesem Hof ist."
+        },
+        {
+          "id": "h5-st22-08",
+          "para": true,
+          "zh": "浩然记得，自己五岁的时候爬上了这棵树，可是下不来了，是爸爸把他抱下来的。",
+          "words": [
+            "浩然|hao4 ran2",
+            "记得|ji4 de5",
+            "自己|zi4 ji3",
+            "五|wu3",
+            "岁|sui4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "爬|pa2",
+            "上|shang4",
+            "了|le5",
+            "这|zhe4",
+            "棵|ke1",
+            "树|shu4",
+            "可是|ke3 shi4",
+            "下|xia4",
+            "不|bu4",
+            "来|lai2",
+            "了|le5",
+            "是|shi4",
+            "爸爸|ba4 ba5",
+            "把|ba3",
+            "他|ta1",
+            "抱|bao4",
+            "下来|xia4 lai2",
+            "的|de5"
+          ],
+          "spoken": "hao4 ran2/ji4 de5 , zi4 ji2/wu3/sui4/de5/shi2 hou5/pa2/shang4/le5/zhe4/ke1/shu4 , ke3 shi4/xia4/bu4/lai2/le5 , shi4/ba4 ba5/ba3/ta1/bao4/xia4 lai5/de5 .",
+          "de": "Haoran erinnerte sich: Mit fünf war er auf diesen Baum geklettert und kam nicht mehr herunter; sein Vater hatte ihn heruntergehoben.",
+          "lit": "Haoran erinnerte sich, dass er mit fünf Jahren auf diesen Baum geklettert war, aber nicht mehr herunterkam; es war der Vater, der ihn heruntergetragen hatte."
+        },
+        {
+          "id": "h5-st22-09",
+          "zh": "爸爸笑了一下：你那天哭得上气不接下气，你妈妈还以为你摔坏了。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "笑|xiao4",
+            "了|le5",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "那|na4",
+            "天|tian1",
+            "哭|ku1",
+            "得|de5",
+            "上|shang4",
+            "气|qi4",
+            "不|bu4",
+            "接|jie1",
+            "下|xia4",
+            "气|qi4",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "还|hai2",
+            "以为|yi3 wei2",
+            "你|ni3",
+            "摔|shuai1",
+            "坏|huai4",
+            "了|le5"
+          ],
+          "spoken": "ba4 ba5/xiao4/le5/yi2 xia4 : ni3/na4/tian1/ku1/de5/shang4/qi4/bu4/jie1/xia4/qi4 , ni3/ma1 ma5/hai2/yi3 wei2/ni3/shuai1/huai4/le5 .",
+          "de": "Der Vater lächelte kurz: An dem Tag hast du geweint, bis du keine Luft mehr bekamst, und deine Mutter dachte schon, du hättest dich verletzt.",
+          "lit": "Der Vater lachte kurz: An jenem Tag hast du so geweint, dass der obere Atem nicht an den unteren anschloss, deine Mutter dachte sogar, du hättest dich kaputtgestürzt."
+        },
+        {
+          "id": "h5-st22-10",
+          "zh": "浩然问：所以您不想把树移走？",
+          "words": [
+            "浩然|hao4 ran2",
+            "问|wen4",
+            "所以|suo3 yi3",
+            "您|nin2",
+            "不|bu4",
+            "想|xiang3",
+            "把|ba3",
+            "树|shu4",
+            "移|yi2",
+            "走|zou3"
+          ],
+          "spoken": "hao4 ran2/wen4 : suo2 yi3/nin2/bu4/xiang2/ba3/shu4/yi2/zou3 ?",
+          "de": "Haoran fragte: Deshalb wollen Sie den Baum nicht versetzen lassen?",
+          "lit": "Haoran fragte: Deshalb wollen Sie den Baum nicht wegversetzen?"
+        },
+        {
+          "id": "h5-st22-11",
+          "zh": "爸爸说：这么老的树，移走的话可能会死。树没有了，这个院子就不是我们的家了。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "这么|zhe4 me5",
+            "老|lao3",
+            "的|de5",
+            "树|shu4",
+            "移|yi2",
+            "走|zou3",
+            "的话|de5 hua4",
+            "可能|ke3 neng2",
+            "会|hui4",
+            "死|si3",
+            "树|shu4",
+            "没有|mei2 you3",
+            "了|le5",
+            "这个|zhe4 ge5",
+            "院子|yuan4 zi5",
+            "就|jiu4",
+            "不|bu4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "家|jia1",
+            "了|le5"
+          ],
+          "spoken": "ba4 ba5/shuo1 : zhe4 me5/lao3/de5/shu4 , yi2/zou3/de5 hua4/ke3 neng2/hui4/si3 . shu4/mei2 you3/le5 , zhe4 ge5/yuan4 zi5/jiu4/bu2/shi4/wo3 men5/de5/jia1/le5 .",
+          "de": "Der Vater sagte: Ein so alter Baum stirbt vielleicht, wenn man ihn versetzt. Und ohne den Baum ist dieser Hof nicht mehr unser Zuhause.",
+          "lit": "Der Vater sagte: So ein alter Baum, wenn man ihn wegversetzt, stirbt er vielleicht. Wenn der Baum nicht mehr da ist, ist dieser Hof nicht mehr unser Zuhause."
+        },
+        {
+          "id": "h5-st22-12",
+          "para": true,
+          "zh": "那天夜里，浩然在本子上画了一张院子的图。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "夜|ye4",
+            "里|li3",
+            "浩然|hao4 ran2",
+            "在|zai4",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "画|hua4",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "院子|yuan4 zi5",
+            "的|de5",
+            "图|tu2"
+          ],
+          "spoken": "na4/tian1/ye4/li3 , hao4 ran2/zai4/ben3 zi5/shang5/hua4/le5/yi4/zhang1/yuan4 zi5/de5/tu2 .",
+          "de": "In dieser Nacht zeichnete Haoran den Hof in ein Heft.",
+          "lit": "In jener Nacht malte Haoran im Heft ein Bild vom Hof."
+        },
+        {
+          "id": "h5-st22-13",
+          "zh": "按照计划，水管要从院子中间过去。可是，如果让水管沿着墙走，绕过大树呢？",
+          "words": [
+            "按照|an4 zhao4",
+            "计划|ji4 hua4",
+            "水|shui3",
+            "管|guan3",
+            "要|yao4",
+            "从|cong2",
+            "院子|yuan4 zi5",
+            "中间|zhong1 jian1",
+            "过去|guo4 qu4",
+            "可是|ke3 shi4",
+            "如果|ru2 guo3",
+            "让|rang4",
+            "水|shui3",
+            "管|guan3",
+            "沿|yan2",
+            "着|zhe5",
+            "墙|qiang2",
+            "走|zou3",
+            "绕|rao4",
+            "过|guo4",
+            "大|da4",
+            "树|shu4",
+            "呢|ne5"
+          ],
+          "spoken": "an4 zhao4/ji4 hua4 , shui2/guan3/yao4/cong2/yuan4 zi5/zhong1 jian1/guo4 qu5 . ke3 shi4 , ru2 guo3/rang4/shui2/guan3/yan2/zhe5/qiang2/zou3 , rao4/guo4/da4/shu4/ne5 ?",
+          "de": "Nach dem Plan sollte die Leitung mitten durch den Hof gehen. Aber was, wenn sie an der Mauer entlang und um den Baum herum liefe?",
+          "lit": "Nach dem Plan muss das Wasserrohr durch die Mitte des Hofes gehen. Aber wenn man das Wasserrohr an der Mauer entlang gehen und den großen Baum umgehen lässt?"
+        },
+        {
+          "id": "h5-st22-14",
+          "zh": "这样水管要延长两米，可是院子不用缩小，树也不用移。",
+          "words": [
+            "这样|zhe4 yang4",
+            "水|shui3",
+            "管|guan3",
+            "要|yao4",
+            "延长|yan2 chang2",
+            "两|liang3",
+            "米|mi3",
+            "可是|ke3 shi4",
+            "院子|yuan4 zi5",
+            "不用|bu2 yong4",
+            "缩小|suo1 xiao3",
+            "树|shu4",
+            "也|ye3",
+            "不用|bu2 yong4",
+            "移|yi2"
+          ],
+          "spoken": "zhe4 yang4/shui2/guan3/yao4/yan2 chang2/liang2/mi3 , ke3 shi4/yuan4 zi5/bu2 yong4/suo1 xiao3 , shu4/ye3/bu2 yong4/yi2 .",
+          "de": "Dann würde die Leitung zwei Meter länger, aber der Hof müsste nicht kleiner werden und der Baum nicht versetzt.",
+          "lit": "So muss das Wasserrohr um zwei Meter verlängert werden, aber der Hof muss nicht verkleinert und der Baum nicht versetzt werden."
+        },
+        {
+          "id": "h5-st22-15",
+          "zh": "他把图拍了下来，发给了工程师。",
+          "words": [
+            "他|ta1",
+            "把|ba3",
+            "图|tu2",
+            "拍|pai1",
+            "了|le5",
+            "下来|xia4 lai2",
+            "发|fa1",
+            "给|gei3",
+            "了|le5",
+            "工程师|gong1 cheng2 shi1"
+          ],
+          "spoken": "ta1/ba3/tu2/pai1/le5/xia4 lai5 , fa1/gei3/le5/gong1 cheng2 shi1 .",
+          "de": "Er fotografierte die Zeichnung und schickte sie der Ingenieurin.",
+          "lit": "Er fotografierte das Bild ab und schickte es an die Ingenieurin."
+        },
+        {
+          "id": "h5-st22-16",
+          "para": true,
+          "zh": "星期一早上，工程师回复了：这个办法很好，我回去调一调计划。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "早上|zao3 shang5",
+            "工程师|gong1 cheng2 shi1",
+            "回复|hui2 fu4",
+            "了|le5",
+            "这个|zhe4 ge5",
+            "办法|ban4 fa3",
+            "很|hen3",
+            "好|hao3",
+            "我|wo3",
+            "回去|hui2 qu4",
+            "调|tiao2",
+            "一|yi1",
+            "调|tiao2",
+            "计划|ji4 hua4"
+          ],
+          "spoken": "xing1 qi1/yi1/zao3 shang5 , gong1 cheng2 shi1/hui2 fu4/le5 : zhe4 ge5/ban4 fa2/hen2/hao3 , wo3/hui2 qu5/tiao2/yi4/tiao2/ji4 hua4 .",
+          "de": "Am Montagmorgen antwortete die Ingenieurin: Das ist eine gute Idee, ich passe den Plan an.",
+          "lit": "Montagmorgen antwortete die Ingenieurin: Diese Methode ist sehr gut, ich gehe zurück und stelle den Plan ein wenig um."
+        },
+        {
+          "id": "h5-st22-17",
+          "zh": "浩然拿着手机跑到院子里，爸爸正在给树浇水。",
+          "words": [
+            "浩然|hao4 ran2",
+            "拿|na2",
+            "着|zhe5",
+            "手机|shou3 ji1",
+            "跑|pao3",
+            "到|dao4",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "爸爸|ba4 ba5",
+            "正在|zheng4 zai4",
+            "给|gei3",
+            "树|shu4",
+            "浇|jiao1",
+            "水|shui3"
+          ],
+          "spoken": "hao4 ran2/na2/zhe5/shou3 ji1/pao3/dao4/yuan4 zi5/li5 , ba4 ba5/zheng4 zai4/gei3/shu4/jiao1/shui3 .",
+          "de": "Haoran lief mit dem Handy in den Hof; sein Vater goss gerade den Baum.",
+          "lit": "Haoran lief, das Handy in der Hand, in den Hof, der Vater gab gerade dem Baum Wasser."
+        },
+        {
+          "id": "h5-st22-18",
+          "zh": "浩然把消息给爸爸看。爸爸看了一眼，什么也没说，可是浩然看见他笑了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "把|ba3",
+            "消息|xiao1 xi5",
+            "给|gei3",
+            "爸爸|ba4 ba5",
+            "看|kan4",
+            "爸爸|ba4 ba5",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "什么|shen2 me5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1",
+            "可是|ke3 shi4",
+            "浩然|hao4 ran2",
+            "看见|kan4 jian4",
+            "他|ta1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/ba3/xiao1 xi5/gei3/ba4 ba5/kan4 . ba4 ba5/kan4/le5/yi4/yan3 , shen2 me5/ye3/mei2/shuo1 , ke3 shi4/hao4 ran2/kan4 jian4/ta1/xiao4/le5 .",
+          "de": "Haoran zeigte seinem Vater die Nachricht. Der Vater warf einen Blick darauf und sagte nichts, aber Haoran sah, dass er lächelte.",
+          "lit": "Haoran ließ den Vater die Nachricht ansehen. Der Vater sah einmal hin, sagte nichts, aber Haoran sah, dass er lachte."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was machte der Vater an diesem Abend?",
+          "options": [
+            "Er saß allein mit einem Tee unter dem Baum.",
+            "Er sah im Zimmer fern.",
+            "Er fuhr mit dem Taxi weg."
+          ],
+          "answer": 0,
+          "at": "h5-st22-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st22-04",
+          "q": {
+            "id": "h5-st22-q1",
+            "zh": "这棵树是谁种的？",
+            "words": [
+              "这|zhe4",
+              "棵|ke1",
+              "树|shu4",
+              "是|shi4",
+              "谁|shei2",
+              "种|zhong4",
+              "的|de5"
+            ],
+            "spoken": "zhe4/ke1/shu4/shi4/shei2/zhong4/de5 ?",
+            "de": "Wer hat diesen Baum gepflanzt?"
+          },
+          "options": [
+            {
+              "id": "h5-st22-q1a",
+              "zh": "浩然的爷爷。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爷爷|ye2 ye5"
+              ],
+              "spoken": "hao4 ran2/de5/ye2 ye5 .",
+              "de": "Haorans Großvater."
+            },
+            {
+              "id": "h5-st22-q1b",
+              "zh": "浩然的爸爸。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "hao4 ran2/de5/ba4 ba5 .",
+              "de": "Haorans Vater."
+            },
+            {
+              "id": "h5-st22-q1c",
+              "zh": "王大妈。",
+              "words": [
+                "王|wang2",
+                "大妈|da4 ma1"
+              ],
+              "spoken": "wang2/da4 ma1 .",
+              "de": "Tante Wang."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was machte der Vater als Kind im Sommer unter dem Baum?",
+          "options": [
+            "Er las Bücher.",
+            "Er spielte mit dem Hund.",
+            "Er schlief."
+          ],
+          "answer": 0,
+          "at": "h5-st22-06"
+        },
+        {
+          "q": "Was passierte, als Haoran fünf war?",
+          "options": [
+            "Er kletterte auf den Baum und kam nicht mehr herunter.",
+            "Er fiel vom Baum und kam ins Krankenhaus.",
+            "Er pflanzte einen kleinen Baum."
+          ],
+          "answer": 0,
+          "at": "h5-st22-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st22-09",
+          "gap": 20,
+          "wrong": [
+            "移|yi2",
+            "扩大|kuo4 da4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st22-08",
+          "at": "h5-st22-11",
+          "q": {
+            "id": "h5-st22-q2",
+            "zh": "爸爸为什么不想把树移走？",
+            "words": [
+              "爸爸|ba4 ba5",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "想|xiang3",
+              "把|ba3",
+              "树|shu4",
+              "移|yi2",
+              "走|zou3"
+            ],
+            "spoken": "ba4 ba5/wei4 shen2 me5/bu4/xiang2/ba3/shu4/yi2/zou3 ?",
+            "de": "Warum will der Vater den Baum nicht versetzen?"
+          },
+          "options": [
+            {
+              "id": "h5-st22-q2a",
+              "zh": "老树移走了可能会死，没有树就不是家了。",
+              "words": [
+                "老|lao3",
+                "树|shu4",
+                "移|yi2",
+                "走|zou3",
+                "了|le5",
+                "可能|ke3 neng2",
+                "会|hui4",
+                "死|si3",
+                "没有|mei2 you3",
+                "树|shu4",
+                "就|jiu4",
+                "不|bu4",
+                "是|shi4",
+                "家|jia1",
+                "了|le5"
+              ],
+              "spoken": "lao3/shu4/yi2/zou3/le5/ke3 neng2/hui4/si3 , mei2 you3/shu4/jiu4/bu2/shi4/jia1/le5 .",
+              "de": "Ein alter Baum stirbt beim Versetzen vielleicht, und ohne ihn ist es kein Zuhause mehr."
+            },
+            {
+              "id": "h5-st22-q2b",
+              "zh": "树太高了，移不了。",
+              "words": [
+                "树|shu4",
+                "太|tai4",
+                "高|gao1",
+                "了|liao3",
+                "移|yi2",
+                "不|bu4",
+                "了|liao3"
+              ],
+              "spoken": "shu4/tai4/gao1/liao3 , yi2/bu4/liao3 .",
+              "de": "Der Baum ist zu hoch, man kann ihn nicht versetzen."
+            },
+            {
+              "id": "h5-st22-q2c",
+              "zh": "他想在小广场上种一棵新树。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "在|zai4",
+                "小|xiao3",
+                "广场|guang3 chang3",
+                "上|shang4",
+                "种|zhong4",
+                "一|yi1",
+                "棵|ke1",
+                "新|xin1",
+                "树|shu4"
+              ],
+              "spoken": "ta1/xiang3/zai4/xiao2/guang2 chang3/shang5/zhong4/yi4/ke1/xin1/shu4 .",
+              "de": "Er will auf dem kleinen Platz einen neuen Baum pflanzen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was war Haorans Idee?",
+          "options": [
+            "Die Leitung an der Mauer entlang um den Baum herumführen.",
+            "Den Baum auf den kleinen Platz versetzen.",
+            "Den Hof um einen Meter verkleinern."
+          ],
+          "answer": 0,
+          "at": "h5-st22-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st22-12",
+          "at": "h5-st22-15",
+          "q": {
+            "id": "h5-st22-q3",
+            "zh": "这样做有什么不好？",
+            "words": [
+              "这样|zhe4 yang4",
+              "做|zuo4",
+              "有|you3",
+              "什么|shen2 me5",
+              "不|bu4",
+              "好|hao3"
+            ],
+            "spoken": "zhe4 yang4/zuo4/you3/shen2 me5/bu4/hao3 ?",
+            "de": "Welchen Nachteil hat diese Lösung?"
+          },
+          "options": [
+            {
+              "id": "h5-st22-q3a",
+              "zh": "水管要延长两米。",
+              "words": [
+                "水|shui3",
+                "管|guan3",
+                "要|yao4",
+                "延长|yan2 chang2",
+                "两|liang3",
+                "米|mi3"
+              ],
+              "spoken": "shui2/guan3/yao4/yan2 chang2/liang2/mi3 .",
+              "de": "Die Leitung wird zwei Meter länger."
+            },
+            {
+              "id": "h5-st22-q3b",
+              "zh": "院子要缩小一米。",
+              "words": [
+                "院子|yuan4 zi5",
+                "要|yao4",
+                "缩小|suo1 xiao3",
+                "一|yi1",
+                "米|mi3"
+              ],
+              "spoken": "yuan4 zi5/yao4/suo1 xiao3/yi4/mi3 .",
+              "de": "Der Hof wird einen Meter kleiner."
+            },
+            {
+              "id": "h5-st22-q3c",
+              "zh": "树要移到别的地方。",
+              "words": [
+                "树|shu4",
+                "要|yao4",
+                "移|yi2",
+                "到|dao4",
+                "别的|bie2 de5",
+                "地方|di4 fang5"
+              ],
+              "spoken": "shu4/yao4/yi2/dao4/bie2 de5/di4 fang5 .",
+              "de": "Der Baum muss woanders hin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was antwortete die Ingenieurin?",
+          "options": [
+            "Die Idee sei gut, sie passe den Plan an.",
+            "Das gehe auf keinen Fall.",
+            "Sie komme erst nächstes Jahr wieder."
+          ],
+          "answer": 0,
+          "at": "h5-st22-16"
+        },
+        {
+          "q": "Wie reagierte der Vater auf die Nachricht?",
+          "options": [
+            "Er sagte nichts, aber er lächelte.",
+            "Er wurde wütend.",
+            "Er rief sofort die Ingenieurin an."
+          ],
+          "answer": 0,
+          "at": "h5-st22-18"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -21832,6 +22603,580 @@
             "臭|chou4",
             "退还|tui4 huan2",
             "通常|tong1 chang2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st44",
+      "title": "Aushang im Viertel",
+      "scene": "Am Eingang des Hutongs hängt ein Aushang des Wohnviertels, und Tante Wang liest ihn vor.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h5-st44-01",
+          "look": "title",
+          "zh": "社区通知",
+          "words": [
+            "社区|she4 qu1",
+            "通知|tong1 zhi1"
+          ],
+          "spoken": "she4 qu1/tong1 zhi1",
+          "de": "Mitteilung des Wohnviertels"
+        },
+        {
+          "id": "h5-st44-02",
+          "zh": "各位居民：大家好！",
+          "words": [
+            "各位|ge4 wei4",
+            "居民|ju1 min2",
+            "大家|da4 jia1",
+            "好|hao3"
+          ],
+          "spoken": "ge4 wei4/ju1 min2 : da4 jia1/hao3 !",
+          "de": "Liebe Bewohnerinnen und Bewohner, guten Tag!",
+          "lit": "Alle Bewohner: Hallo alle!"
+        },
+        {
+          "id": "h5-st44-03",
+          "zh": "我们社区位于老城区，由二十三条胡同组成，人口有四千多。",
+          "words": [
+            "我们|wo3 men5",
+            "社区|she4 qu1",
+            "位于|wei4 yu2",
+            "老|lao3",
+            "城区|cheng2 qu1",
+            "由|you2",
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "条|tiao2",
+            "胡同|hu2 tong4",
+            "组成|zu3 cheng2",
+            "人口|ren2 kou3",
+            "有|you3",
+            "四|si4",
+            "千|qian1",
+            "多|duo1"
+          ],
+          "spoken": "wo3 men5/she4 qu1/wei4 yu2/lao3/cheng2 qu1 , you2/er4/shi2/san1/tiao2/hu2 tong4/zu3 cheng2 , ren2 kou2/you3/si4/qian1/duo1 .",
+          "de": "Unser Viertel liegt in der Altstadt, besteht aus dreiundzwanzig Gassen und hat gut viertausend Einwohner.",
+          "lit": "Unser Wohnviertel liegt im alten Stadtbezirk, es besteht aus dreiundzwanzig Hutongs, die Bevölkerung ist über viertausend."
+        },
+        {
+          "id": "h5-st44-04",
+          "zh": "社区里的很多房屋已经有几十年的历史了，有的还有一百多年。",
+          "words": [
+            "社区|she4 qu1",
+            "里|li3",
+            "的|de5",
+            "很|hen3",
+            "多|duo1",
+            "房屋|fang2 wu1",
+            "已经|yi3 jing1",
+            "有|you3",
+            "几|ji3",
+            "十|shi2",
+            "年|nian2",
+            "的|de5",
+            "历史|li4 shi3",
+            "了|le5",
+            "有的|you3 de5",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "年|nian2"
+          ],
+          "spoken": "she4 qu1/li5/de5/hen3/duo1/fang2 wu1/yi3 jing1/you2/ji3/shi2/nian2/de5/li4 shi3/le5 , you3 de5/hai2/you3/yi4/bai3/duo1/nian2 .",
+          "de": "Viele Häuser im Viertel sind schon Jahrzehnte alt, manche sogar über hundert Jahre.",
+          "lit": "Viele Häuser im Wohnviertel haben schon eine Geschichte von einigen Jahrzehnten, manche haben sogar über hundert Jahre."
+        },
+        {
+          "id": "h5-st44-05",
+          "para": true,
+          "zh": "这几年，不少居民告诉我们，冬天家里很冷，下雨的时候屋子还会漏水。",
+          "words": [
+            "这|zhe4",
+            "几|ji3",
+            "年|nian2",
+            "不|bu4",
+            "少|shao3",
+            "居民|ju1 min2",
+            "告诉|gao4 su5",
+            "我们|wo3 men5",
+            "冬天|dong1 tian1",
+            "家|jia1",
+            "里|li3",
+            "很|hen3",
+            "冷|leng3",
+            "下雨|xia4 yu3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "屋子|wu1 zi5",
+            "还|hai2",
+            "会|hui4",
+            "漏|lou4",
+            "水|shui3"
+          ],
+          "spoken": "zhe4/ji3/nian2 , bu4/shao3/ju1 min2/gao4 su5/wo3 men5 , dong1 tian1/jia1/li5/hen2/leng3 , xia4 yu3/de5/shi2 hou5/wu1 zi5/hai2/hui4/lou4/shui3 .",
+          "de": "In den letzten Jahren haben uns viele Bewohner erzählt, dass es im Winter zu Hause sehr kalt ist und es bei Regen hereintropft.",
+          "lit": "In diesen Jahren haben uns nicht wenige Bewohner gesagt, im Winter sei es zu Hause sehr kalt, beim Regnen lasse das Zimmer auch Wasser durch."
+        },
+        {
+          "id": "h5-st44-06",
+          "zh": "胡同里的水管也都很旧了，有的已经用了五十年。",
+          "words": [
+            "胡同|hu2 tong4",
+            "里|li3",
+            "的|de5",
+            "水|shui3",
+            "管|guan3",
+            "也|ye3",
+            "都|dou1",
+            "很|hen3",
+            "旧|jiu4",
+            "了|le5",
+            "有的|you3 de5",
+            "已经|yi3 jing1",
+            "用|yong4",
+            "了|le5",
+            "五|wu3",
+            "十|shi2",
+            "年|nian2"
+          ],
+          "spoken": "hu2 tong4/li5/de5/shui2/guan2/ye3/dou1/hen3/jiu4/le5 , you3 de5/yi3 jing1/yong4/le5/wu3/shi2/nian2 .",
+          "de": "Auch die Wasserleitungen in den Gassen sind alt, manche sind schon fünfzig Jahre in Gebrauch.",
+          "lit": "Die Wasserrohre in den Hutongs sind auch alle sehr alt, manche sind schon fünfzig Jahre benutzt worden."
+        },
+        {
+          "id": "h5-st44-07",
+          "zh": "为了改善大家的住房，区政府决定从十月开始修这些老房屋。",
+          "words": [
+            "为了|wei4 le5",
+            "改善|gai3 shan4",
+            "大家|da4 jia1",
+            "的|de5",
+            "住房|zhu4 fang2",
+            "区|qu1",
+            "政府|zheng4 fu3",
+            "决定|jue2 ding4",
+            "从|cong2",
+            "十|shi2",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "修|xiu1",
+            "这些|zhe4 xie1",
+            "老|lao3",
+            "房屋|fang2 wu1"
+          ],
+          "spoken": "wei4 le5/gai3 shan4/da4 jia1/de5/zhu4 fang2 , qu1/zheng4 fu3/jue2 ding4/cong2/shi2/yue4/kai1 shi3/xiu1/zhe4 xie1/lao3/fang2 wu1 .",
+          "de": "Um die Wohnungen zu verbessern, hat die Bezirksregierung beschlossen, diese alten Häuser ab Oktober herzurichten.",
+          "lit": "Um die Wohnungen aller zu verbessern, hat die Bezirksregierung beschlossen, von Oktober an diese alten Häuser zu reparieren."
+        },
+        {
+          "id": "h5-st44-08",
+          "zh": "这次大概要修八个月，明年夏天以前完成。",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "大概|da4 gai4",
+            "要|yao4",
+            "修|xiu1",
+            "八|ba1",
+            "个|ge4",
+            "月|yue4",
+            "明年|ming2 nian2",
+            "夏天|xia4 tian1",
+            "以前|yi3 qian2",
+            "完成|wan2 cheng2"
+          ],
+          "spoken": "zhe4/ci4/da4 gai4/yao4/xiu1/ba1/ge5/yue4 , ming2 nian2/xia4 tian1/yi3 qian2/wan2 cheng2 .",
+          "de": "Die Arbeiten dauern etwa acht Monate und sind vor dem nächsten Sommer abgeschlossen.",
+          "lit": "Diesmal muss man ungefähr acht Monate reparieren, vor dem Sommer des nächsten Jahres wird es fertig."
+        },
+        {
+          "id": "h5-st44-09",
+          "zh": "修房子的时候，大家不用搬走，还可以住在自己家里。",
+          "words": [
+            "修|xiu1",
+            "房子|fang2 zi5",
+            "的|de5",
+            "时候|shi2 hou5",
+            "大家|da4 jia1",
+            "不用|bu2 yong4",
+            "搬|ban1",
+            "走|zou3",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "住|zhu4",
+            "在|zai4",
+            "自己|zi4 ji3",
+            "家|jia1",
+            "里|li3"
+          ],
+          "spoken": "xiu1/fang2 zi5/de5/shi2 hou5 , da4 jia1/bu2 yong4/ban1/zou3 , hai2/ke2 yi3/zhu4/zai4/zi4 ji3/jia1/li5 .",
+          "de": "Während der Arbeiten muss niemand ausziehen, alle können in ihrer Wohnung bleiben.",
+          "lit": "Während man die Häuser repariert, muss niemand wegziehen, man kann weiter im eigenen Zuhause wohnen."
+        },
+        {
+          "id": "h5-st44-10",
+          "para": true,
+          "zh": "九月十九日星期天上午九点，社区在办公室开居民大会。",
+          "words": [
+            "九|jiu3",
+            "月|yue4",
+            "十|shi2",
+            "九|jiu3",
+            "日|ri4",
+            "星期天|xing1 qi1 tian1",
+            "上午|shang4 wu3",
+            "九|jiu3",
+            "点|dian3",
+            "社区|she4 qu1",
+            "在|zai4",
+            "办公室|ban4 gong1 shi4",
+            "开|kai1",
+            "居民|ju1 min2",
+            "大会|da4 hui4"
+          ],
+          "spoken": "jiu3/yue4/shi2/jiu3/ri4/xing1 qi1 tian1/shang4 wu2/jiu2/dian3 , she4 qu1/zai4/ban4 gong1 shi4/kai1/ju1 min2/da4 hui4 .",
+          "de": "Am Sonntag, dem 19. September, um neun Uhr hält das Viertel im Büro eine Bewohnerversammlung ab.",
+          "lit": "Am 19. September, Sonntag, um neun Uhr vormittags hält das Wohnviertel im Büro eine Bewohnerversammlung ab."
+        },
+        {
+          "id": "h5-st44-11",
+          "zh": "区里的人会给大家介绍这次的计划，也想听听居民的意见。",
+          "words": [
+            "区|qu1",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "会|hui4",
+            "给|gei3",
+            "大家|da4 jia1",
+            "介绍|jie4 shao4",
+            "这|zhe4",
+            "次|ci4",
+            "的|de5",
+            "计划|ji4 hua4",
+            "也|ye3",
+            "想|xiang3",
+            "听听|ting1 ting5",
+            "居民|ju1 min2",
+            "的|de5",
+            "意见|yi4 jian4"
+          ],
+          "spoken": "qu1/li3/de5/ren2/hui4/gei3/da4 jia1/jie4 shao4/zhe4/ci4/de5/ji4 hua4 , ye2/xiang3/ting1 ting5/ju1 min2/de5/yi4 jian4 .",
+          "de": "Leute vom Bezirk stellen den Plan vor und möchten auch die Meinung der Bewohner hören.",
+          "lit": "Leute vom Bezirk werden allen den Plan dieses Mals vorstellen und möchten auch die Meinungen der Bewohner hören."
+        },
+        {
+          "id": "h5-st44-12",
+          "zh": "请每家至少来一个人。有问题可以来社区办公室，也可以给社区打电话。",
+          "words": [
+            "请|qing3",
+            "每|mei3",
+            "家|jia1",
+            "至少|zhi4 shao3",
+            "来|lai2",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "有|you3",
+            "问题|wen4 ti2",
+            "可以|ke3 yi3",
+            "来|lai2",
+            "社区|she4 qu1",
+            "办公室|ban4 gong1 shi4",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "给|gei3",
+            "社区|she4 qu1",
+            "打电话|da3 dian4 hua4"
+          ],
+          "spoken": "qing2/mei3/jia1/zhi4 shao3/lai2/yi2/ge5/ren2 . you3/wen4 ti2/ke2 yi3/lai2/she4 qu1/ban4 gong1 shi4 , ye2/ke2 yi2/gei3/she4 qu1/da3 dian4 hua4 .",
+          "de": "Bitte kommen Sie mit mindestens einer Person je Familie. Bei Fragen kommen Sie ins Büro des Viertels oder rufen Sie an.",
+          "lit": "Bitte kommt aus jeder Familie mindestens eine Person. Wenn es Fragen gibt, kann man ins Büro des Wohnviertels kommen oder das Wohnviertel anrufen."
+        },
+        {
+          "id": "h5-st44-13",
+          "look": "sign",
+          "zh": "社区办公室，九月十日",
+          "words": [
+            "社区|she4 qu1",
+            "办公室|ban4 gong1 shi4",
+            "九|jiu3",
+            "月|yue4",
+            "十|shi2",
+            "日|ri4"
+          ],
+          "spoken": "she4 qu1/ban4 gong1 shi4 , jiu3/yue4/shi2/ri4",
+          "de": "Büro des Wohnviertels, 10. September"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo liegt das Viertel?",
+          "options": [
+            "in der Altstadt",
+            "am Stadtrand",
+            "neben dem Flughafen"
+          ],
+          "answer": 0,
+          "at": "h5-st44-03"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st44-03",
+          "q": {
+            "id": "h5-st44-q1",
+            "zh": "这个社区由多少条胡同组成？",
+            "words": [
+              "这个|zhe4 ge5",
+              "社区|she4 qu1",
+              "由|you2",
+              "多少|duo1 shao5",
+              "条|tiao2",
+              "胡同|hu2 tong4",
+              "组成|zu3 cheng2"
+            ],
+            "spoken": "zhe4 ge5/she4 qu1/you2/duo1 shao5/tiao2/hu2 tong4/zu3 cheng2 ?",
+            "de": "Aus wie vielen Gassen besteht das Viertel?"
+          },
+          "options": [
+            {
+              "id": "h5-st44-q1a",
+              "zh": "二十三条。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "三|san1",
+                "条|tiao2"
+              ],
+              "spoken": "er4/shi2/san1/tiao2 .",
+              "de": "Aus dreiundzwanzig."
+            },
+            {
+              "id": "h5-st44-q1b",
+              "zh": "十三条。",
+              "words": [
+                "十|shi2",
+                "三|san1",
+                "条|tiao2"
+              ],
+              "spoken": "shi2/san1/tiao2 .",
+              "de": "Aus dreizehn."
+            },
+            {
+              "id": "h5-st44-q1c",
+              "zh": "四千多条。",
+              "words": [
+                "四|si4",
+                "千|qian1",
+                "多|duo1",
+                "条|tiao2"
+              ],
+              "spoken": "si4/qian1/duo1/tiao2 .",
+              "de": "Aus über viertausend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-st44-03",
+          "gap": 11,
+          "wrong": [
+            "居住|ju1 zhu4",
+            "位于|wei4 yu2"
+          ]
+        },
+        {
+          "q": "Worüber haben sich viele Bewohner beklagt?",
+          "options": [
+            "Im Winter ist es kalt, und bei Regen tropft es herein.",
+            "Die Mieten sind zu hoch.",
+            "In den Gassen parken zu viele Autos."
+          ],
+          "answer": 0,
+          "at": "h5-st44-05"
+        },
+        {
+          "q": "Wie lange sollen die Arbeiten dauern?",
+          "options": [
+            "etwa acht Monate",
+            "drei Wochen",
+            "zwei Jahre"
+          ],
+          "answer": 0,
+          "at": "h5-st44-08"
+        },
+        {
+          "q": "Müssen die Bewohner während der Arbeiten ausziehen?",
+          "options": [
+            "Nein, sie können zu Hause wohnen bleiben.",
+            "Ja, für acht Monate.",
+            "Ja, aber nur im Winter."
+          ],
+          "answer": 0,
+          "at": "h5-st44-09"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st44-05",
+          "at": "h5-st44-09",
+          "q": {
+            "id": "h5-st44-q2",
+            "zh": "区政府决定做什么？",
+            "words": [
+              "区|qu1",
+              "政府|zheng4 fu3",
+              "决定|jue2 ding4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "qu1/zheng4 fu3/jue2 ding4/zuo4/shen2 me5 ?",
+            "de": "Was hat die Bezirksregierung beschlossen?"
+          },
+          "options": [
+            {
+              "id": "h5-st44-q2a",
+              "zh": "从十月开始修老房屋。",
+              "words": [
+                "从|cong2",
+                "十|shi2",
+                "月|yue4",
+                "开始|kai1 shi3",
+                "修|xiu1",
+                "老|lao3",
+                "房屋|fang2 wu1"
+              ],
+              "spoken": "cong2/shi2/yue4/kai1 shi3/xiu1/lao3/fang2 wu1 .",
+              "de": "Ab Oktober die alten Häuser herzurichten."
+            },
+            {
+              "id": "h5-st44-q2b",
+              "zh": "让居民都搬到别的地区。",
+              "words": [
+                "让|rang4",
+                "居民|ju1 min2",
+                "都|dou1",
+                "搬|ban1",
+                "到|dao4",
+                "别的|bie2 de5",
+                "地区|di4 qu1"
+              ],
+              "spoken": "rang4/ju1 min2/dou1/ban1/dao4/bie2 de5/di4 qu1 .",
+              "de": "Alle Bewohner in einen anderen Stadtteil umziehen zu lassen."
+            },
+            {
+              "id": "h5-st44-q2c",
+              "zh": "明年夏天开一个新社区。",
+              "words": [
+                "明年|ming2 nian2",
+                "夏天|xia4 tian1",
+                "开|kai1",
+                "一|yi1",
+                "个|ge4",
+                "新|xin1",
+                "社区|she4 qu1"
+              ],
+              "spoken": "ming2 nian2/xia4 tian1/kai1/yi2/ge5/xin1/she4 qu1 .",
+              "de": "Nächsten Sommer ein neues Wohnviertel zu eröffnen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h5-st44-10",
+          "q": {
+            "id": "h5-st44-q3",
+            "zh": "居民大会什么时候开？",
+            "words": [
+              "居民|ju1 min2",
+              "大会|da4 hui4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "开|kai1"
+            ],
+            "spoken": "ju1 min2/da4 hui4/shen2 me5/shi2 hou5/kai1 ?",
+            "de": "Wann findet die Bewohnerversammlung statt?"
+          },
+          "options": [
+            {
+              "id": "h5-st44-q3a",
+              "zh": "九月十九日上午九点。",
+              "words": [
+                "九|jiu3",
+                "月|yue4",
+                "十|shi2",
+                "九|jiu3",
+                "日|ri4",
+                "上午|shang4 wu3",
+                "九|jiu3",
+                "点|dian3"
+              ],
+              "spoken": "jiu3/yue4/shi2/jiu3/ri4/shang4 wu2/jiu2/dian3 .",
+              "de": "Am 19. September um neun Uhr."
+            },
+            {
+              "id": "h5-st44-q3b",
+              "zh": "九月十日上午九点。",
+              "words": [
+                "九|jiu3",
+                "月|yue4",
+                "十|shi2",
+                "日|ri4",
+                "上午|shang4 wu3",
+                "九|jiu3",
+                "点|dian3"
+              ],
+              "spoken": "jiu3/yue4/shi2/ri4/shang4 wu2/jiu2/dian3 .",
+              "de": "Am 10. September um neun Uhr."
+            },
+            {
+              "id": "h5-st44-q3c",
+              "zh": "十月一日下午三点。",
+              "words": [
+                "十|shi2",
+                "月|yue4",
+                "一|yi1",
+                "日|ri4",
+                "下午|xia4 wu3",
+                "三|san1",
+                "点|dian3"
+              ],
+              "spoken": "shi2/yue4/yi1/ri4/xia4 wu3/san1/dian3 .",
+              "de": "Am 1. Oktober um drei Uhr nachmittags."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer soll zur Versammlung kommen?",
+          "options": [
+            "aus jeder Familie mindestens eine Person",
+            "nur die Alten im Viertel",
+            "nur Leute von der Bezirksregierung"
+          ],
+          "answer": 0,
+          "at": "h5-st44-12"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "居民|ju1 min2",
+            "政府|zheng4 fu3",
+            "人口|ren2 kou3",
+            "房屋|fang2 wu1"
           ]
         }
       ],
