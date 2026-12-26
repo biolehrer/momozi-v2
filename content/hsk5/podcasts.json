@@ -26880,6 +26880,1135 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc28",
+      "title": "Sparen oder ausgeben?",
+      "scene": "Lena ist zu Gast und erzählt, was ihre Gruppe über junge Leute und ihr Geld herausgefunden hat.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc28-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。今天我们请来了一位老朋友：丽娜。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "老|lao3",
+            "朋友|peng2 you5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 . jin1 tian1/wo3 men5/qing3/lai2/le5/yi2/wei4/lao3/peng2 you5 : li4 na4 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi. Heute haben wir eine alte Freundin eingeladen: Lena.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi. Heute haben wir eine alte Freundin eingeladen: Lena."
+        },
+        {
+          "id": "h5-pc28-02",
+          "who": "lena",
+          "zh": "大家好！这个星期，我们小组做了一个小调研：年轻人的钱都花在哪儿了？",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "小组|xiao3 zu3",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "调研|diao4 yan2",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "的|de5",
+            "钱|qian2",
+            "都|dou1",
+            "花|hua1",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 ! zhe4 ge5/xing1 qi1 , wo3 men5/xiao2 zu3/zuo4/le5/yi2/ge5/xiao3/diao4 yan2 : nian2 qing1/ren2/de5/qian2/dou1/hua1/zai4/na3 r5/le5 ?",
+          "de": "Hallo zusammen! Diese Woche hat meine Gruppe eine kleine Untersuchung gemacht: Wofür geben junge Leute ihr Geld aus?",
+          "lit": "Hallo alle! Diese Woche hat unsere Gruppe eine kleine Untersuchung gemacht: Wo ist das Geld der jungen Leute ausgegeben worden?"
+        },
+        {
+          "id": "h5-pc28-03",
+          "who": "haoran",
+          "zh": "我也填了问卷，还帮他们在店门口写了：填问卷，送包子。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "填|tian2",
+            "了|le5",
+            "问卷|wen4 juan4",
+            "还|hai2",
+            "帮|bang1",
+            "他们|ta1 men5",
+            "在|zai4",
+            "店|dian4",
+            "门口|men2 kou3",
+            "写|xie3",
+            "了|le5",
+            "填|tian2",
+            "问卷|wen4 juan4",
+            "送|song4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo2/ye3/tian2/le5/wen4 juan4 , hai2/bang1/ta1 men5/zai4/dian4/men2 kou2/xie3/le5 : tian2/wen4 juan4 , song4/bao1 zi5 .",
+          "de": "Ich habe den Fragebogen auch ausgefüllt und ihnen an der Ladentür einen Zettel geschrieben: Fragebogen ausfüllen, Baozi geschenkt.",
+          "lit": "Ich habe den Fragebogen auch ausgefüllt und für sie noch an die Ladentür geschrieben: Fragebogen ausfüllen, Baozi schenken."
+        },
+        {
+          "id": "h5-pc28-04",
+          "who": "xinyi",
+          "zh": "这个办法有用吗？",
+          "words": [
+            "这个|zhe4 ge5",
+            "办法|ban4 fa3",
+            "有用|you3 yong4",
+            "吗|ma5"
+          ],
+          "spoken": "zhe4 ge5/ban4 fa2/you3 yong4/ma5 ?",
+          "de": "Hat das etwas gebracht?",
+          "lit": "Ist diese Methode nützlich?"
+        },
+        {
+          "id": "h5-pc28-05",
+          "who": "lena",
+          "zh": "的确很有用。我们本来只想收回来三百份，最后一共收回来四百一十二份。",
+          "words": [
+            "的确|di2 que4",
+            "很|hen3",
+            "有用|you3 yong4",
+            "我们|wo3 men5",
+            "本来|ben3 lai2",
+            "只|zhi3",
+            "想|xiang3",
+            "收|shou1",
+            "回来|hui2 lai2",
+            "三|san1",
+            "百|bai3",
+            "份|fen4",
+            "最后|zui4 hou4",
+            "一共|yi2 gong4",
+            "收|shou1",
+            "回来|hui2 lai2",
+            "四|si4",
+            "百|bai3",
+            "一|yi1",
+            "十|shi2",
+            "二|er4",
+            "份|fen4"
+          ],
+          "spoken": "di2 que4/hen2/you3 yong4 . wo3 men5/ben3 lai2/zhi2/xiang3/shou1/hui2 lai5/san1/bai3/fen4 , zui4 hou4/yi2 gong4/shou1/hui2 lai5/si4/bai3/yi1/shi2/er4/fen4 .",
+          "de": "Sehr sogar. Eigentlich wollten wir nur dreihundert Bögen zurückbekommen, am Ende waren es vierhundertzwölf.",
+          "lit": "Tatsächlich sehr nützlich. Wir wollten eigentlich nur dreihundert Exemplare zurückbekommen, am Ende kamen insgesamt vierhundertzwölf zurück."
+        },
+        {
+          "id": "h5-pc28-06",
+          "who": "haoran",
+          "zh": "那两天，我送出去的包子比卖出去的还多。",
+          "words": [
+            "那|na4",
+            "两|liang3",
+            "天|tian1",
+            "我|wo3",
+            "送|song4",
+            "出去|chu1 qu4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "比|bi3",
+            "卖|mai4",
+            "出去|chu1 qu4",
+            "的|de5",
+            "还|hai2",
+            "多|duo1"
+          ],
+          "spoken": "na4/liang3/tian1 , wo3/song4/chu1 qu5/de5/bao1 zi5/bi3/mai4/chu1 qu5/de5/hai2/duo1 .",
+          "de": "An den zwei Tagen habe ich mehr Baozi verschenkt als verkauft.",
+          "lit": "An jenen zwei Tagen waren die Baozi, die ich verschenkt habe, noch mehr als die verkauften."
+        },
+        {
+          "id": "h5-pc28-07",
+          "who": "xinyi",
+          "zh": "丽娜，那结果怎么样？大家的钱大多花在哪儿？",
+          "words": [
+            "丽娜|li4 na4",
+            "那|na4",
+            "结果|jie2 guo3",
+            "怎么样|zen3 me5 yang4",
+            "大家|da4 jia1",
+            "的|de5",
+            "钱|qian2",
+            "大多|da4 duo1",
+            "花|hua1",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "li4 na4 , na4/jie2 guo2/zen3 me5 yang4 ? da4 jia1/de5/qian2/da4 duo1/hua1/zai4/na3 r5 ?",
+          "de": "Lena, und was kam heraus? Wofür geben die Leute ihr Geld größtenteils aus?",
+          "lit": "Lena, wie ist das Ergebnis? Wo wird das Geld aller meist ausgegeben?"
+        },
+        {
+          "id": "h5-pc28-08",
+          "who": "lena",
+          "zh": "吃饭和房租花得最多。很多人说，物价上涨得太快了。我刚来北京的时候，一杯奶茶十二块，现在已经涨到了十八块。",
+          "words": [
+            "吃|chi1",
+            "饭|fan4",
+            "和|he2",
+            "房租|fang2 zu1",
+            "花|hua1",
+            "得|de5",
+            "最|zui4",
+            "多|duo1",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "说|shuo1",
+            "物价|wu4 jia4",
+            "上涨|shang4 zhang3",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5",
+            "我|wo3",
+            "刚|gang1",
+            "来|lai2",
+            "北京|bei3 jing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "一|yi1",
+            "杯|bei1",
+            "奶茶|nai3 cha2",
+            "十|shi2",
+            "二|er4",
+            "块|kuai4",
+            "现在|xian4 zai4",
+            "已经|yi3 jing1",
+            "涨|zhang3",
+            "到|dao4",
+            "了|le5",
+            "十|shi2",
+            "八|ba1",
+            "块|kuai4"
+          ],
+          "spoken": "chi1/fan4/he2/fang2 zu1/hua1/de5/zui4/duo1 . hen3/duo1/ren2/shuo1 , wu4 jia4/shang4 zhang3/de5/tai4/kuai4/le5 . wo3/gang1/lai2/bei3 jing1/de5/shi2 hou5 , yi4/bei1/nai3 cha2/shi2/er4/kuai4 , xian4 zai4/yi3 jing1/zhang3/dao4/le5/shi2/ba1/kuai4 .",
+          "de": "Am meisten für Essen und Miete. Viele sagen, die Preise steigen zu schnell. Als ich nach Peking kam, kostete ein Milchtee zwölf Yuan, jetzt sind es schon achtzehn.",
+          "lit": "Essen und Miete werden am meisten ausgegeben. Viele sagen, die Preise steigen zu schnell. Als ich gerade nach Peking kam, kostete ein Becher Milchtee zwölf Yuan, jetzt ist er schon auf achtzehn gestiegen."
+        },
+        {
+          "id": "h5-pc28-09",
+          "who": "haoran",
+          "zh": "可是我的包子从开店到现在，一直是三块钱一个！",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "从|cong2",
+            "开|kai1",
+            "店|dian4",
+            "到|dao4",
+            "现在|xian4 zai4",
+            "一直|yi4 zhi2",
+            "是|shi4",
+            "三|san1",
+            "块|kuai4",
+            "钱|qian2",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "ke3 shi4/wo3/de5/bao1 zi5/cong2/kai1/dian4/dao4/xian4 zai4 , yi4 zhi2/shi4/san1/kuai4/qian2/yi2/ge5 !",
+          "de": "Aber meine Baozi kosten seit der Eröffnung immer noch drei Yuan das Stück!",
+          "lit": "Aber meine Baozi sind vom Eröffnen des Ladens bis jetzt immer drei Yuan pro Stück!"
+        },
+        {
+          "id": "h5-pc28-10",
+          "who": "xinyi",
+          "zh": "浩然，你是不是想做广告啊？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "想|xiang3",
+            "做|zuo4",
+            "广告|guang3 gao4",
+            "啊|a5"
+          ],
+          "spoken": "hao4 ran2 , ni3/shi4/bu5/shi4/xiang3/zuo4/guang3 gao4/a5 ?",
+          "de": "Haoran, willst du hier etwa Werbung machen?",
+          "lit": "Haoran, willst du etwa Werbung machen?"
+        },
+        {
+          "id": "h5-pc28-11",
+          "who": "lena",
+          "zh": "还有一个有意思的地方：一半以上的人说，他们很想存钱，可是每个月都存不下来。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "有意思|you3 yi4 si5",
+            "的|de5",
+            "地方|di4 fang5",
+            "一半|yi2 ban4",
+            "以上|yi3 shang4",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "他们|ta1 men5",
+            "很|hen3",
+            "想|xiang3",
+            "存|cun2",
+            "钱|qian2",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "个|ge4",
+            "月|yue4",
+            "都|dou1",
+            "存|cun2",
+            "不|bu4",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/you3 yi4 si5/de5/di4 fang5 : yi2 ban4/yi3 shang4/de5/ren2/shuo1 , ta1 men5/hen2/xiang3/cun2/qian2 , ke3 shi4/mei3/ge5/yue4/dou1/cun2/bu2/xia4 lai5 .",
+          "de": "Interessant ist noch etwas: Mehr als die Hälfte sagt, sie würde gern sparen, schafft es aber jeden Monat nicht.",
+          "lit": "Es gibt noch eine interessante Stelle: Über die Hälfte der Leute sagt, sie wollen sehr gern Geld sparen, aber jeden Monat können sie nichts zurücklegen."
+        },
+        {
+          "id": "h5-pc28-12",
+          "who": "xinyi",
+          "zh": "为什么存不下来呢？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "存|cun2",
+            "不|bu4",
+            "下来|xia4 lai2",
+            "呢|ne5"
+          ],
+          "spoken": "wei4 shen2 me5/cun2/bu2/xia4 lai5/ne5 ?",
+          "de": "Und warum klappt das nicht?",
+          "lit": "Warum kann man nichts zurücklegen?"
+        },
+        {
+          "id": "h5-pc28-13",
+          "who": "lena",
+          "zh": "一个原因是网上买东西太方便了。我们统计了一下，很多人一个星期要在电商平台上买四五次。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "原因|yuan2 yin1",
+            "是|shi4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "太|tai4",
+            "方便|fang1 bian4",
+            "了|le5",
+            "我们|wo3 men5",
+            "统计|tong3 ji4",
+            "了|le5",
+            "一下|yi2 xia4",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "要|yao4",
+            "在|zai4",
+            "电商|dian4 shang1",
+            "平台|ping2 tai2",
+            "上|shang4",
+            "买|mai3",
+            "四|si4",
+            "五|wu3",
+            "次|ci4"
+          ],
+          "spoken": "yi2/ge5/yuan2 yin1/shi4/wang3 shang5/mai3/dong1 xi5/tai4/fang1 bian4/le5 . wo3 men5/tong3 ji4/le5/yi2 xia4 , hen3/duo1/ren2/yi2/ge5/xing1 qi1/yao4/zai4/dian4 shang1/ping2 tai2/shang5/mai3/si4/wu3/ci4 .",
+          "de": "Ein Grund ist, dass Einkaufen im Netz so bequem ist. Wir haben gezählt: Viele kaufen vier-, fünfmal pro Woche auf Onlineplattformen ein.",
+          "lit": "Ein Grund ist, dass im Netz Sachen kaufen zu bequem ist. Wir haben es einmal ausgezählt, viele Leute kaufen in einer Woche vier-, fünfmal auf Onlinehandelsplattformen."
+        },
+        {
+          "id": "h5-pc28-14",
+          "who": "haoran",
+          "zh": "这个我承认。星期四晚上，我家门口有十九个包裹，像一座小山。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "承认|cheng2 ren4",
+            "星期|xing1 qi1",
+            "四|si4",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "家|jia1",
+            "门口|men2 kou3",
+            "有|you3",
+            "十|shi2",
+            "九|jiu3",
+            "个|ge4",
+            "包裹|bao1 guo3",
+            "像|xiang4",
+            "一|yi1",
+            "座|zuo4",
+            "小|xiao3",
+            "山|shan1"
+          ],
+          "spoken": "zhe4 ge5/wo3/cheng2 ren4 . xing1 qi1/si4/wan3 shang5 , wo3/jia1/men2 kou2/you3/shi2/jiu3/ge5/bao1 guo3 , xiang4/yi2/zuo4/xiao3/shan1 .",
+          "de": "Das gebe ich zu. Am Donnerstagabend lagen vor meiner Tür neunzehn Pakete, wie ein kleiner Berg.",
+          "lit": "Das gebe ich zu. Donnerstagabend gab es vor meiner Haustür neunzehn Pakete, wie ein kleiner Berg."
+        },
+        {
+          "id": "h5-pc28-15",
+          "who": "xinyi",
+          "zh": "十九个？里面都是什么？",
+          "words": [
+            "十|shi2",
+            "九|jiu3",
+            "个|ge4",
+            "里面|li3 mian4",
+            "都|dou1",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "shi2/jiu3/ge5 ? li3 mian5/dou1/shi4/shen2 me5 ?",
+          "de": "Neunzehn? Was war denn da alles drin?",
+          "lit": "Neunzehn? Was war alles darin?"
+        },
+        {
+          "id": "h5-pc28-16",
+          "who": "haoran",
+          "zh": "围巾、袜子、毛巾……我根本不记得买过。最后我把一半送给了邻居。现在小雨给我定了一个规定：一个星期最多在网上买三次。",
+          "words": [
+            "围巾|wei2 jin1",
+            "袜子|wa4 zi5",
+            "毛巾|mao2 jin1",
+            "我|wo3",
+            "根本|gen1 ben3",
+            "不|bu4",
+            "记得|ji4 de5",
+            "买|mai3",
+            "过|guo5",
+            "最后|zui4 hou4",
+            "我|wo3",
+            "把|ba3",
+            "一半|yi2 ban4",
+            "送|song4",
+            "给|gei3",
+            "了|le5",
+            "邻居|lin2 ju1",
+            "现在|xian4 zai4",
+            "小|xiao3",
+            "雨|yu3",
+            "给|gei3",
+            "我|wo3",
+            "定|ding4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "规定|gui1 ding4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "最|zui4",
+            "多|duo1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "三|san1",
+            "次|ci4"
+          ],
+          "spoken": "wei2 jin1 , wa4 zi5 , mao2 jin1/wo3/gen1 ben3/bu2/ji4 de5/mai3/guo5 . zui4 hou4/wo2/ba3/yi2 ban4/song4/gei3/le5/lin2 ju1 . xian4 zai4/xiao2/yu2/gei2/wo3/ding4/le5/yi2/ge5/gui1 ding4 : yi2/ge5/xing1 qi1/zui4/duo1/zai4/wang3 shang5/mai3/san1/ci4 .",
+          "de": "Schals, Socken, Handtücher … ich konnte mich überhaupt nicht erinnern, das gekauft zu haben. Am Ende habe ich die Hälfte den Nachbarn geschenkt. Jetzt hat Xiaoyu mir eine Regel gemacht: höchstens dreimal die Woche im Netz einkaufen.",
+          "lit": "Schals, Socken, Handtücher … ich erinnere mich überhaupt nicht, sie gekauft zu haben. Am Ende habe ich die Hälfte den Nachbarn geschenkt. Jetzt hat Xiaoyu mir eine Regel festgelegt: In einer Woche höchstens dreimal im Netz kaufen."
+        },
+        {
+          "id": "h5-pc28-17",
+          "who": "xinyi",
+          "zh": "这个规定好！我们也请听众发来了消息：你们为什么存钱？",
+          "words": [
+            "这个|zhe4 ge5",
+            "规定|gui1 ding4",
+            "好|hao3",
+            "我们|wo3 men5",
+            "也|ye3",
+            "请|qing3",
+            "听众|ting1 zhong4",
+            "发|fa1",
+            "来|lai2",
+            "了|le5",
+            "消息|xiao1 xi5",
+            "你们|ni3 men5",
+            "为什么|wei4 shen2 me5",
+            "存|cun2",
+            "钱|qian2"
+          ],
+          "spoken": "zhe4 ge5/gui1 ding4/hao3 ! wo3 men5/ye2/qing3/ting1 zhong4/fa1/lai2/le5/xiao1 xi5 : ni3 men5/wei4 shen2 me5/cun2/qian2 ?",
+          "de": "Gute Regel! Wir haben auch unsere Hörerinnen und Hörer gefragt: Wofür spart ihr?",
+          "lit": "Diese Regel ist gut! Wir haben auch die Hörer gebeten, Nachrichten zu schicken: Warum spart ihr Geld?"
+        },
+        {
+          "id": "h5-pc28-18",
+          "who": "haoran",
+          "zh": "第一条：我在存钱，明年想去非洲旅游，看看那里的咖啡是怎么种的。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "条|tiao2",
+            "我|wo3",
+            "在|zai4",
+            "存|cun2",
+            "钱|qian2",
+            "明年|ming2 nian2",
+            "想|xiang3",
+            "去|qu4",
+            "非洲|fei1 zhou1",
+            "旅游|lv3 you2",
+            "看看|kan4 kan5",
+            "那里|na4 li3",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "种|zhong4",
+            "的|de5"
+          ],
+          "spoken": "di4/yi1/tiao2 : wo3/zai4/cun2/qian2 , ming2 nian2/xiang3/qu4/fei1 zhou1/lv3 you2 , kan4 kan5/na4 li5/de5/ka1 fei1/shi4/zen3 me5/zhong4/de5 .",
+          "de": "Die erste: Ich spare, weil ich nächstes Jahr nach Afrika reisen und sehen will, wie dort Kaffee angebaut wird.",
+          "lit": "Die erste: Ich spare Geld, nächstes Jahr will ich nach Afrika reisen und mir ansehen, wie der Kaffee dort angebaut wird."
+        },
+        {
+          "id": "h5-pc28-19",
+          "who": "lena",
+          "zh": "这个我喜欢！我们星期四去了一家企业，他们的咖啡就是从非洲进口的。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "我们|wo3 men5",
+            "星期|xing1 qi1",
+            "四|si4",
+            "去|qu4",
+            "了|le5",
+            "一|yi1",
+            "家|jia1",
+            "企业|qi3 ye4",
+            "他们|ta1 men5",
+            "的|de5",
+            "咖啡|ka1 fei1",
+            "就是|jiu4 shi4",
+            "从|cong2",
+            "非洲|fei1 zhou1",
+            "进口|jin4 kou3",
+            "的|de5"
+          ],
+          "spoken": "zhe4 ge5/wo2/xi3 huan5 ! wo3 men5/xing1 qi1/si4/qu4/le5/yi4/jia1/qi3 ye4 , ta1 men5/de5/ka1 fei1/jiu4 shi4/cong2/fei1 zhou1/jin4 kou3/de5 .",
+          "de": "Das gefällt mir! Wir waren am Donnerstag bei einem Unternehmen, das seinen Kaffee aus Afrika einführt.",
+          "lit": "Das mag ich! Wir sind am Donnerstag zu einem Unternehmen gegangen, ihr Kaffee wird eben aus Afrika importiert."
+        },
+        {
+          "id": "h5-pc28-20",
+          "who": "xinyi",
+          "zh": "第二条：我存钱，是想以后开一家自己的小店。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "条|tiao2",
+            "我|wo3",
+            "存|cun2",
+            "钱|qian2",
+            "是|shi4",
+            "想|xiang3",
+            "以后|yi3 hou4",
+            "开|kai1",
+            "一|yi1",
+            "家|jia1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "小|xiao3",
+            "店|dian4"
+          ],
+          "spoken": "di4/er4/tiao2 : wo3/cun2/qian2 , shi4/xiang2/yi3 hou4/kai1/yi4/jia1/zi4 ji3/de5/xiao3/dian4 .",
+          "de": "Die zweite: Ich spare, weil ich später einen eigenen kleinen Laden aufmachen will.",
+          "lit": "Die zweite: Ich spare Geld, weil ich später einen eigenen kleinen Laden eröffnen will."
+        },
+        {
+          "id": "h5-pc28-21",
+          "who": "haoran",
+          "zh": "这个我支持！开店很累，可是很有意思。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "支持|zhi1 chi2",
+            "开|kai1",
+            "店|dian4",
+            "很|hen3",
+            "累|lei4",
+            "可是|ke3 shi4",
+            "很|hen3",
+            "有意思|you3 yi4 si5"
+          ],
+          "spoken": "zhe4 ge5/wo3/zhi1 chi2 ! kai1/dian4/hen3/lei4 , ke3 shi4/hen2/you3 yi4 si5 .",
+          "de": "Da bin ich dafür! Ein Laden ist anstrengend, aber sehr spannend.",
+          "lit": "Das unterstütze ich! Einen Laden eröffnen ist sehr anstrengend, aber sehr interessant."
+        },
+        {
+          "id": "h5-pc28-22",
+          "who": "xinyi",
+          "zh": "第三条：我不存钱。现在不花，过几天东西又涨价了。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "条|tiao2",
+            "我|wo3",
+            "不|bu4",
+            "存|cun2",
+            "钱|qian2",
+            "现在|xian4 zai4",
+            "不|bu4",
+            "花|hua1",
+            "过|guo4",
+            "几|ji3",
+            "天|tian1",
+            "东西|dong1 xi5",
+            "又|you4",
+            "涨价|zhang3 jia4",
+            "了|le5"
+          ],
+          "spoken": "di4/san1/tiao2 : wo3/bu4/cun2/qian2 . xian4 zai4/bu4/hua1 , guo4/ji3/tian1/dong1 xi5/you4/zhang3 jia4/le5 .",
+          "de": "Die dritte: Ich spare gar nicht. Wenn ich jetzt nichts ausgebe, wird es in ein paar Tagen wieder teurer.",
+          "lit": "Die dritte: Ich spare kein Geld. Gibt man jetzt nicht aus, steigt in ein paar Tagen der Preis der Sachen wieder."
+        },
+        {
+          "id": "h5-pc28-23",
+          "who": "lena",
+          "zh": "其实，这也是我们发现的问题。大家不是不想花钱，而是不敢多花，因为谁也不知道以后的形势会怎么样。",
+          "words": [
+            "其实|qi2 shi2",
+            "这|zhe4",
+            "也|ye3",
+            "是|shi4",
+            "我们|wo3 men5",
+            "发现|fa1 xian4",
+            "的|de5",
+            "问题|wen4 ti2",
+            "大家|da4 jia1",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "想|xiang3",
+            "花|hua1",
+            "钱|qian2",
+            "而|er2",
+            "是|shi4",
+            "不|bu4",
+            "敢|gan3",
+            "多|duo1",
+            "花|hua1",
+            "因为|yin1 wei4",
+            "谁|shei2",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "以后|yi3 hou4",
+            "的|de5",
+            "形势|xing2 shi4",
+            "会|hui4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "qi2 shi2 , zhe4/ye3/shi4/wo3 men5/fa1 xian4/de5/wen4 ti2 . da4 jia1/bu2/shi4/bu4/xiang3/hua1/qian2 , er2/shi4/bu4/gan3/duo1/hua1 , yin1 wei4/shei2/ye3/bu4/zhi1 dao4/yi3 hou4/de5/xing2 shi4/hui4/zen3 me5 yang4 .",
+          "de": "Genau das haben wir auch herausgefunden. Die Leute wollen nicht etwa kein Geld ausgeben, sie trauen sich nur nicht, mehr auszugeben, weil niemand weiß, wie die Lage später wird.",
+          "lit": "Eigentlich ist das auch das Problem, das wir entdeckt haben. Alle wollen nicht kein Geld ausgeben, sondern wagen nicht, mehr auszugeben, weil niemand weiß, wie die künftige Lage sein wird."
+        },
+        {
+          "id": "h5-pc28-24",
+          "who": "xinyi",
+          "zh": "你们老师怎么说？",
+          "words": [
+            "你们|ni3 men5",
+            "老师|lao3 shi1",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "ni3 men5/lao3 shi1/zen3 me5/shuo1 ?",
+          "de": "Und was sagt eure Lehrerin?",
+          "lit": "Wie sagt eure Lehrerin?"
+        },
+        {
+          "id": "h5-pc28-25",
+          "who": "lena",
+          "zh": "高老师说，我们做得很认真，可是还不够全面。下个学期，我们想用同样的方法，调研一下大学生怎么学外语。",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "做|zuo4",
+            "得|de5",
+            "很|hen3",
+            "认真|ren4 zhen1",
+            "可是|ke3 shi4",
+            "还|hai2",
+            "不够|bu2 gou4",
+            "全面|quan2 mian4",
+            "下|xia4",
+            "个|ge4",
+            "学期|xue2 qi1",
+            "我们|wo3 men5",
+            "想|xiang3",
+            "用|yong4",
+            "同样|tong2 yang4",
+            "的|de5",
+            "方法|fang1 fa3",
+            "调研|diao4 yan2",
+            "一下|yi2 xia4",
+            "大学生|da4 xue2 sheng1",
+            "怎么|zen3 me5",
+            "学|xue2",
+            "外语|wai4 yu3"
+          ],
+          "spoken": "gao1/lao3 shi1/shuo1 , wo3 men5/zuo4/de5/hen3/ren4 zhen1 , ke3 shi4/hai2/bu2 gou4/quan2 mian4 . xia4/ge5/xue2 qi1 , wo3 men5/xiang3/yong4/tong2 yang4/de5/fang1 fa3 , diao4 yan2/yi2 xia4/da4 xue2 sheng1/zen3 me5/xue2/wai4 yu3 .",
+          "de": "Frau Gao sagt, wir hätten sehr gründlich gearbeitet, aber noch nicht umfassend genug. Nächstes Semester wollen wir mit derselben Methode untersuchen, wie Studierende Fremdsprachen lernen.",
+          "lit": "Lehrerin Gao sagt, wir haben es sehr ernsthaft gemacht, aber noch nicht umfassend genug. Nächstes Semester wollen wir mit derselben Methode einmal untersuchen, wie Studenten Fremdsprachen lernen."
+        },
+        {
+          "id": "h5-pc28-26",
+          "who": "xinyi",
+          "zh": "丽娜，今天在德国是一个很大的节日吧？",
+          "words": [
+            "丽娜|li4 na4",
+            "今天|jin1 tian1",
+            "在|zai4",
+            "德国|de2 guo2",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "节日|jie2 ri4",
+            "吧|ba5"
+          ],
+          "spoken": "li4 na4 , jin1 tian1/zai4/de2 guo2/shi4/yi2/ge5/hen3/da4/de5/jie2 ri4/ba5 ?",
+          "de": "Lena, heute ist in Deutschland doch ein großes Fest, oder?",
+          "lit": "Lena, heute ist in Deutschland ein sehr großes Fest, oder?"
+        },
+        {
+          "id": "h5-pc28-27",
+          "who": "lena",
+          "zh": "是的。我妈妈给我寄了一个包裹，里面都是巧克力。因为汇率变了，从德国寄过来越来越贵了。",
+          "words": [
+            "是|shi4",
+            "的|de5",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "给|gei3",
+            "我|wo3",
+            "寄|ji4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "包裹|bao1 guo3",
+            "里面|li3 mian4",
+            "都|dou1",
+            "是|shi4",
+            "巧克力|qiao3 ke4 li4",
+            "因为|yin1 wei4",
+            "汇率|hui4 lv4",
+            "变|bian4",
+            "了|le5",
+            "从|cong2",
+            "德国|de2 guo2",
+            "寄|ji4",
+            "过来|guo4 lai2",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "贵|gui4",
+            "了|le5"
+          ],
+          "spoken": "shi4/de5 . wo3/ma1 ma5/gei2/wo3/ji4/le5/yi2/ge5/bao1 guo3 , li3 mian5/dou1/shi4/qiao3 ke4 li4 . yin1 wei4/hui4 lv4/bian4/le5 , cong2/de2 guo2/ji4/guo4 lai5/yue4/lai2/yue4/gui4/le5 .",
+          "de": "Ja. Meine Mutter hat mir ein Paket geschickt, lauter Schokolade. Weil sich der Kurs geändert hat, wird das Schicken aus Deutschland immer teurer.",
+          "lit": "Ja. Meine Mutter hat mir ein Paket geschickt, darin ist alles Schokolade. Weil sich der Wechselkurs geändert hat, wird es immer teurer, aus Deutschland herzuschicken."
+        },
+        {
+          "id": "h5-pc28-28",
+          "who": "haoran",
+          "zh": "那我也有一个问题：巧克力可以分我一半吗？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "也|ye3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "巧克力|qiao3 ke4 li4",
+            "可以|ke3 yi3",
+            "分|fen1",
+            "我|wo3",
+            "一半|yi2 ban4",
+            "吗|ma5"
+          ],
+          "spoken": "na4/wo2/ye2/you3/yi2/ge5/wen4 ti2 : qiao3 ke4 li4/ke2 yi3/fen1/wo3/yi2 ban4/ma5 ?",
+          "de": "Dann habe ich auch eine Frage: Bekomme ich die Hälfte von der Schokolade?",
+          "lit": "Dann habe ich auch eine Frage: Kann ich die Hälfte der Schokolade abbekommen?"
+        },
+        {
+          "id": "h5-pc28-29",
+          "who": "lena",
+          "zh": "可以，用你的包子换！",
+          "words": [
+            "可以|ke3 yi3",
+            "用|yong4",
+            "你|ni3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "换|huan4"
+          ],
+          "spoken": "ke2 yi3 , yong4/ni3/de5/bao1 zi5/huan4 !",
+          "de": "Klar, im Tausch gegen deine Baozi!",
+          "lit": "Kann man, mit deinen Baozi tauschen!"
+        },
+        {
+          "id": "h5-pc28-30",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。谢谢丽娜，我们下个星期见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "谢谢|xie4 xie5",
+            "丽娜|li4 na4",
+            "我们|wo3 men5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . xie4 xie5/li4 na4 , wo3 men5/xia4/ge5/xing1 qi1/jian4 !",
+          "de": "Gut, das war’s für heute. Danke, Lena, bis nächste Woche!",
+          "lit": "Gut, heute bis hierher. Danke, Lena, wir sehen uns nächste Woche!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hatte Haoran an die Ladentür geschrieben?",
+          "options": [
+            "Wer den Fragebogen ausfüllt, bekommt einen Baozi.",
+            "Heute geschlossen.",
+            "Baozi heute billiger."
+          ],
+          "answer": 0,
+          "at": "h5-pc28-03"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc28-05",
+          "q": {
+            "id": "h5-pc28-q1",
+            "zh": "丽娜的小组一共收回来多少份问卷？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "小组|xiao3 zu3",
+              "一共|yi2 gong4",
+              "收|shou1",
+              "回来|hui2 lai2",
+              "多少|duo1 shao5",
+              "份|fen4",
+              "问卷|wen4 juan4"
+            ],
+            "spoken": "li4 na4/de5/xiao2 zu3/yi2 gong4/shou1/hui2 lai5/duo1 shao5/fen4/wen4 juan4 ?",
+            "de": "Wie viele Fragebögen hat Lenas Gruppe insgesamt zurückbekommen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc28-q1a",
+              "zh": "四百一十二份。",
+              "words": [
+                "四|si4",
+                "百|bai3",
+                "一|yi1",
+                "十|shi2",
+                "二|er4",
+                "份|fen4"
+              ],
+              "spoken": "si4/bai3/yi1/shi2/er4/fen4 .",
+              "de": "Vierhundertzwölf."
+            },
+            {
+              "id": "h5-pc28-q1b",
+              "zh": "三百份。",
+              "words": [
+                "三|san1",
+                "百|bai3",
+                "份|fen4"
+              ],
+              "spoken": "san1/bai3/fen4 .",
+              "de": "Dreihundert."
+            },
+            {
+              "id": "h5-pc28-q1c",
+              "zh": "十九份。",
+              "words": [
+                "十|shi2",
+                "九|jiu3",
+                "份|fen4"
+              ],
+              "spoken": "shi2/jiu3/fen4 .",
+              "de": "Neunzehn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel kostete ein Milchtee, als Lena nach Peking kam?",
+          "options": [
+            "zwölf Yuan",
+            "achtzehn Yuan",
+            "drei Yuan"
+          ],
+          "answer": 0,
+          "at": "h5-pc28-08"
+        },
+        {
+          "q": "Was sagt mehr als die Hälfte der Befragten?",
+          "options": [
+            "Sie möchte sparen, schafft es aber nicht.",
+            "Sie spart jeden Monat viel.",
+            "Sie kauft nie im Netz."
+          ],
+          "answer": 0,
+          "at": "h5-pc28-11"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc28-13",
+          "gap": 11,
+          "wrong": [
+            "预测|yu4 ce4",
+            "引进|yin3 jin4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc28-14",
+          "at": "h5-pc28-16",
+          "q": {
+            "id": "h5-pc28-q2",
+            "zh": "浩然家门口的包裹，最后怎么样了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "家|jia1",
+              "门口|men2 kou3",
+              "的|de5",
+              "包裹|bao1 guo3",
+              "最后|zui4 hou4",
+              "怎么样|zen3 me5 yang4",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/jia1/men2 kou3/de5/bao1 guo3 , zui4 hou4/zen3 me5 yang4/le5 ?",
+            "de": "Was ist am Ende aus den Paketen vor Haorans Tür geworden?"
+          },
+          "options": [
+            {
+              "id": "h5-pc28-q2a",
+              "zh": "他把一半送给了邻居。",
+              "words": [
+                "他|ta1",
+                "把|ba3",
+                "一半|yi2 ban4",
+                "送|song4",
+                "给|gei3",
+                "了|le5",
+                "邻居|lin2 ju1"
+              ],
+              "spoken": "ta1/ba3/yi2 ban4/song4/gei3/le5/lin2 ju1 .",
+              "de": "Die Hälfte hat er den Nachbarn geschenkt."
+            },
+            {
+              "id": "h5-pc28-q2b",
+              "zh": "他都退回去了。",
+              "words": [
+                "他|ta1",
+                "都|dou1",
+                "退|tui4",
+                "回去|hui2 qu4",
+                "了|le5"
+              ],
+              "spoken": "ta1/dou1/tui4/hui2 qu5/le5 .",
+              "de": "Er hat alle zurückgeschickt."
+            },
+            {
+              "id": "h5-pc28-q2c",
+              "zh": "小雨都拿走了。",
+              "words": [
+                "小|xiao3",
+                "雨|yu3",
+                "都|dou1",
+                "拿|na2",
+                "走|zou3",
+                "了|le5"
+              ],
+              "spoken": "xiao2/yu3/dou1/na2/zou3/le5 .",
+              "de": "Xiaoyu hat alle mitgenommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür spart der erste Hörer?",
+          "options": [
+            "für eine Reise nach Afrika",
+            "für einen eigenen Laden",
+            "für ein neues Handy"
+          ],
+          "answer": 0,
+          "at": "h5-pc28-18"
+        },
+        {
+          "q": "Warum spart der dritte Hörer nicht?",
+          "options": [
+            "Er meint, die Preise steigen bald wieder.",
+            "Er verdient zu wenig.",
+            "Er kauft lieber Baozi."
+          ],
+          "answer": 0,
+          "at": "h5-pc28-22"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc28-22",
+          "at": "h5-pc28-23",
+          "q": {
+            "id": "h5-pc28-q3",
+            "zh": "丽娜觉得，大家为什么不敢多花钱？",
+            "words": [
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "大家|da4 jia1",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "敢|gan3",
+              "多|duo1",
+              "花|hua1",
+              "钱|qian2"
+            ],
+            "spoken": "li4 na4/jue2 de5 , da4 jia1/wei4 shen2 me5/bu4/gan3/duo1/hua1/qian2 ?",
+            "de": "Warum trauen sich die Leute nach Lena nicht, mehr auszugeben?"
+          },
+          "options": [
+            {
+              "id": "h5-pc28-q3a",
+              "zh": "因为谁也不知道以后的形势会怎么样。",
+              "words": [
+                "因为|yin1 wei4",
+                "谁|shei2",
+                "也|ye3",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "以后|yi3 hou4",
+                "的|de5",
+                "形势|xing2 shi4",
+                "会|hui4",
+                "怎么样|zen3 me5 yang4"
+              ],
+              "spoken": "yin1 wei4/shei2/ye3/bu4/zhi1 dao4/yi3 hou4/de5/xing2 shi4/hui4/zen3 me5 yang4 .",
+              "de": "Weil niemand weiß, wie die Lage später wird."
+            },
+            {
+              "id": "h5-pc28-q3b",
+              "zh": "因为东西太便宜了。",
+              "words": [
+                "因为|yin1 wei4",
+                "东西|dong1 xi5",
+                "太|tai4",
+                "便宜|pian2 yi5",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/dong1 xi5/tai4/pian2 yi5/le5 .",
+              "de": "Weil die Sachen zu billig sind."
+            },
+            {
+              "id": "h5-pc28-q3c",
+              "zh": "因为他们不喜欢网上买东西。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "网上|wang3 shang5",
+                "买|mai3",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/bu4/xi3 huan5/wang3 shang5/mai3/dong1 xi5 .",
+              "de": "Weil sie nicht gern im Netz einkaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will die Gruppe im nächsten Semester untersuchen?",
+          "options": [
+            "wie Studierende Fremdsprachen lernen",
+            "wofür Rentner ihr Geld ausgeben",
+            "wie Kaffee nach China kommt"
+          ],
+          "answer": 0,
+          "at": "h5-pc28-25"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "形势|xing2 shi4",
+            "全面|quan2 mian4",
+            "企业|qi3 ye4",
+            "进口|jin4 kou3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
