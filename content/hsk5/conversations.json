@@ -6080,6 +6080,936 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv07",
+      "title": "Wer schneidet?",
+      "scene": "Kurz vor der Eröffnung wartet Haoran vor dem Laden auf seine Mutter.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "mama": {
+          "name": "阿姨",
+          "de": "Haorans Mutter",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv07-01",
+          "who": "haoran",
+          "zh": "七点五十了，我妈妈还没来。",
+          "words": [
+            "七|qi1",
+            "点|dian3",
+            "五|wu3",
+            "十|shi2",
+            "了|le5",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "还|hai2",
+            "没|mei2",
+            "来|lai2"
+          ],
+          "spoken": "qi1/dian2/wu3/shi2/le5 , wo3/ma1 ma5/hai2/mei2/lai2 .",
+          "de": "Zehn vor acht, und meine Mutter ist immer noch nicht da.",
+          "lit": "Es ist sieben Uhr fünfzig, meine Mama ist noch nicht gekommen."
+        },
+        {
+          "id": "h5-cv07-02",
+          "who": "lena",
+          "zh": "别着急。阿姨昨天怎么说的？",
+          "words": [
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "阿姨|a1 yi2",
+            "昨天|zuo2 tian1",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "的|de5"
+          ],
+          "spoken": "bie2/zhao2 ji2 . a1 yi2/zuo2 tian1/zen3 me5/shuo1/de5 ?",
+          "de": "Keine Sorge. Was hat deine Mutter gestern gesagt?",
+          "lit": "Sei nicht ungeduldig. Wie hat die Tante gestern gesagt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们先吃包子吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "先|xian1",
+                  "吃|chi1",
+                  "包子|bao1 zi5",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/xian1/chi1/bao1 zi5/ba5 .",
+                "de": "Dann essen wir erst mal Baozi.",
+                "why": "Haoran macht sich Sorgen um seine Mutter, nicht ums Frühstück."
+              },
+              {
+                "zh": "阿姨一定不会来了。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "一定|yi2 ding4",
+                  "不|bu4",
+                  "会|hui4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "a1 yi2/yi2 ding4/bu2/hui4/lai2/le5 .",
+                "de": "Deine Mutter kommt bestimmt nicht mehr.",
+                "why": "Damit machst du ihm keinen Mut."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv07-03",
+          "who": "haoran",
+          "zh": "她什么也没说。我爸爸早上六点就来了，她说要在家里再想一想。",
+          "words": [
+            "她|ta1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "就|jiu4",
+            "来|lai2",
+            "了|le5",
+            "她|ta1",
+            "说|shuo1",
+            "要|yao4",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "再|zai4",
+            "想|xiang3",
+            "一|yi1",
+            "想|xiang3"
+          ],
+          "spoken": "ta1/shen2 me5/ye3/mei2/shuo1 . wo3/ba4 ba5/zao3 shang5/liu4/dian3/jiu4/lai2/le5 , ta1/shuo1/yao4/zai4/jia1/li5/zai4/xiang3/yi4/xiang3 .",
+          "de": "Sie hat nichts gesagt. Mein Vater ist seit sechs Uhr hier, sie wollte es sich zu Hause noch überlegen.",
+          "lit": "Sie hat nichts gesagt. Mein Papa ist schon morgens um sechs gekommen, sie hat gesagt, sie will es zu Hause noch einmal überlegen."
+        },
+        {
+          "id": "h5-cv07-04",
+          "who": "xinyi",
+          "zh": "剪刀我找到了。嘉宾也都到了，保罗和晓雨在门口等着呢。",
+          "words": [
+            "剪刀|jian3 dao1",
+            "我|wo3",
+            "找|zhao3",
+            "到|dao4",
+            "了|le5",
+            "嘉宾|jia1 bin1",
+            "也|ye3",
+            "都|dou1",
+            "到|dao4",
+            "了|le5",
+            "保罗|bao3 luo2",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "在|zai4",
+            "门口|men2 kou3",
+            "等|deng3",
+            "着|zhe5",
+            "呢|ne5"
+          ],
+          "spoken": "jian3 dao1/wo2/zhao3/dao4/le5 . jia1 bin1/ye3/dou1/dao4/le5 , bao3 luo2/he2/xiao2 yu3/zai4/men2 kou2/deng3/zhe5/ne5 .",
+          "de": "Die Schere habe ich gefunden. Die Ehrengäste sind auch alle da, Paul und Xiaoyu warten vor der Tür.",
+          "lit": "Die Schere habe ich gefunden. Die Ehrengäste sind auch alle angekommen, Paul und Xiaoyu warten am Eingang."
+        },
+        {
+          "id": "h5-cv07-05",
+          "who": "haoran",
+          "zh": "我想让爸爸妈妈一起剪红纸。没有他们，就没有今天。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "让|rang4",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "一起|yi4 qi3",
+            "剪|jian3",
+            "红|hong2",
+            "纸|zhi3",
+            "没有|mei2 you3",
+            "他们|ta1 men5",
+            "就|jiu4",
+            "没有|mei2 you3",
+            "今天|jin1 tian1"
+          ],
+          "spoken": "wo2/xiang3/rang4/ba4 ba5/ma1 ma5/yi4 qi2/jian3/hong2/zhi3 . mei2 you3/ta1 men5 , jiu4/mei2 you3/jin1 tian1 .",
+          "de": "Ich möchte, dass meine Eltern das rote Papier zusammen aufschneiden. Ohne sie gäbe es den heutigen Tag nicht.",
+          "lit": "Ich will, dass Papa und Mama zusammen das rote Papier schneiden. Ohne sie gibt es kein Heute."
+        },
+        {
+          "id": "h5-cv07-06",
+          "who": "lena",
+          "zh": "那就再等五分钟。你给她打个电话吧？",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "再|zai4",
+            "等|deng3",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "你|ni3",
+            "给|gei3",
+            "她|ta1",
+            "打|da3",
+            "个|ge4",
+            "电话|dian4 hua4",
+            "吧|ba5"
+          ],
+          "spoken": "na4/jiu4/zai4/deng2/wu3/fen1 zhong1 . ni2/gei3/ta1/da3/ge4/dian4 hua4/ba5 ?",
+          "de": "Dann warten wir noch fünf Minuten. Ruf sie doch an?",
+          "lit": "Dann warten wir noch fünf Minuten. Ruf sie doch einmal an?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那让马师傅剪吧。",
+                "words": [
+                  "那|na4",
+                  "让|rang4",
+                  "马|ma3",
+                  "师傅|shi1 fu5",
+                  "剪|jian3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/rang4/ma3/shi1 fu5/jian3/ba5 .",
+                "de": "Dann soll Meister Ma schneiden.",
+                "why": "Haoran möchte, dass seine Eltern schneiden."
+              },
+              {
+                "zh": "不用剪了，开门吧。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "剪|jian3",
+                  "了|le5",
+                  "开|kai1",
+                  "门|men2",
+                  "吧|ba5"
+                ],
+                "spoken": "bu2 yong4/jian3/le5 , kai1/men2/ba5 .",
+                "de": "Das Schneiden lassen wir, mach einfach auf.",
+                "why": "Das Aufschneiden gehört zur Eröffnung."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv07-07",
+          "who": "haoran",
+          "zh": "我打了三次，她都没接。",
+          "words": [
+            "我|wo3",
+            "打|da3",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "她|ta1",
+            "都|dou1",
+            "没|mei2",
+            "接|jie1"
+          ],
+          "spoken": "wo2/da3/le5/san1/ci4 , ta1/dou1/mei2/jie1 .",
+          "de": "Ich habe dreimal angerufen, sie geht nicht ran.",
+          "lit": "Ich habe dreimal angerufen, sie hat kein einziges Mal abgenommen."
+        },
+        {
+          "id": "h5-cv07-08",
+          "who": "xinyi",
+          "zh": "门口的人越来越多了，包子快凉了。",
+          "words": [
+            "门口|men2 kou3",
+            "的|de5",
+            "人|ren2",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1",
+            "了|le5",
+            "包子|bao1 zi5",
+            "快|kuai4",
+            "凉|liang2",
+            "了|le5"
+          ],
+          "spoken": "men2 kou3/de5/ren2/yue4/lai2/yue4/duo1/le5 , bao1 zi5/kuai4/liang2/le5 .",
+          "de": "Vor der Tür werden es immer mehr Leute, und die Baozi werden bald kalt.",
+          "lit": "Die Menschen am Eingang werden immer mehr, die Baozi werden bald kalt."
+        },
+        {
+          "id": "h5-cv07-09",
+          "who": "lena",
+          "zh": "让大家先吃一个免费的包子，我们再等一等。",
+          "words": [
+            "让|rang4",
+            "大家|da4 jia1",
+            "先|xian1",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "免费|mian3 fei4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "我们|wo3 men5",
+            "再|zai4",
+            "等|deng3",
+            "一|yi1",
+            "等|deng3"
+          ],
+          "spoken": "rang4/da4 jia1/xian1/chi1/yi2/ge5/mian3 fei4/de5/bao1 zi5 , wo3 men5/zai4/deng3/yi4/deng3 .",
+          "de": "Geben wir den Leuten schon mal ihren Gratis-Baozi und warten noch ein bisschen.",
+          "lit": "Lassen wir alle zuerst einen kostenlosen Baozi essen, wir warten noch ein wenig.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们走吧，今天不开业了。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "走|zou3",
+                  "吧|ba5",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "开业|kai1 ye4",
+                  "了|le5"
+                ],
+                "spoken": "na4/wo3 men5/zou3/ba5 , jin1 tian1/bu4/kai1 ye4/le5 .",
+                "de": "Dann gehen wir, heute wird nicht eröffnet.",
+                "why": "Die Gäste und die Kunden warten schon."
+              },
+              {
+                "zh": "让门口的人都回家吧。",
+                "words": [
+                  "让|rang4",
+                  "门口|men2 kou3",
+                  "的|de5",
+                  "人|ren2",
+                  "都|dou1",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "rang4/men2 kou3/de5/ren2/dou1/hui2/jia1/ba5 .",
+                "de": "Schick die Leute vor der Tür nach Hause.",
+                "why": "Das sind die ersten Kunden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv07-10",
+          "who": "haoran",
+          "zh": "好主意。……你们看，路口那个人是谁？",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "你们|ni3 men5",
+            "看|kan4",
+            "路口|lu4 kou3",
+            "那个|na4 ge5",
+            "人|ren2",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "hao2/zhu3 yi5 . ni3 men5/kan4 , lu4 kou3/na4 ge5/ren2/shi4/shei2 ?",
+          "de": "Gute Idee. … Schaut mal, wer ist die Person da an der Kreuzung?",
+          "lit": "Gute Idee. … Schaut, wer ist der Mensch an der Kreuzung?"
+        },
+        {
+          "id": "h5-cv07-11",
+          "who": "xinyi",
+          "zh": "是阿姨！她手里拿着一束玫瑰。",
+          "words": [
+            "是|shi4",
+            "阿姨|a1 yi2",
+            "她|ta1",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "一|yi1",
+            "束|shu4",
+            "玫瑰|mei2 gui5"
+          ],
+          "spoken": "shi4/a1 yi2 ! ta1/shou3/li5/na2/zhe5/yi2/shu4/mei2 gui5 .",
+          "de": "Das ist deine Mutter! Sie hat einen Strauß Rosen in der Hand.",
+          "lit": "Es ist die Tante! In ihrer Hand hält sie einen Strauß Rosen."
+        },
+        {
+          "id": "h5-cv07-12",
+          "who": "mama",
+          "zh": "什么来不来的，我早就到了，在路口站了半天。",
+          "words": [
+            "什么|shen2 me5",
+            "来|lai2",
+            "不|bu4",
+            "来|lai2",
+            "的|de5",
+            "我|wo3",
+            "早|zao3",
+            "就|jiu4",
+            "到|dao4",
+            "了|le5",
+            "在|zai4",
+            "路口|lu4 kou3",
+            "站|zhan4",
+            "了|le5",
+            "半天|ban4 tian1"
+          ],
+          "spoken": "shen2 me5/lai2/bu5/lai2/de5 , wo2/zao3/jiu4/dao4/le5 , zai4/lu4 kou3/zhan4/le5/ban4 tian1 .",
+          "de": "Was heißt hier kommen? Ich bin längst da und stehe schon eine Ewigkeit an der Kreuzung.",
+          "lit": "Was kommen, nicht kommen, ich bin längst angekommen und habe lange an der Kreuzung gestanden."
+        },
+        {
+          "id": "h5-cv07-13",
+          "who": "lena",
+          "zh": "阿姨，您来得正好！我们就等您剪呢。",
+          "words": [
+            "阿姨|a1 yi2",
+            "您|nin2",
+            "来|lai2",
+            "得|de5",
+            "正好|zheng4 hao3",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "等|deng3",
+            "您|nin2",
+            "剪|jian3",
+            "呢|ne5"
+          ],
+          "spoken": "a1 yi2 , nin2/lai2/de5/zheng4 hao3 ! wo3 men5/jiu4/deng3/nin2/jian3/ne5 .",
+          "de": "Sie kommen genau richtig! Wir warten nur noch darauf, dass Sie schneiden.",
+          "lit": "Tante, Sie sind genau richtig gekommen! Wir warten nur darauf, dass Sie schneiden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "阿姨，您迟到了。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "您|nin2",
+                  "迟到|chi2 dao4",
+                  "了|le5"
+                ],
+                "spoken": "a1 yi2 , nin2/chi2 dao4/le5 .",
+                "de": "Sie sind zu spät.",
+                "why": "Sie kommt genau im richtigen Moment, und so begrüßt man sie nicht."
+              },
+              {
+                "zh": "阿姨，花放在那儿吧。",
+                "words": [
+                  "阿姨|a1 yi2",
+                  "花|hua1",
+                  "放|fang4",
+                  "在|zai4",
+                  "那儿|na4 r5",
+                  "吧|ba5"
+                ],
+                "spoken": "a1 yi2 , hua1/fang4/zai4/na4 r5/ba5 .",
+                "de": "Stellen Sie die Blumen da hin.",
+                "why": "Erst einmal soll sie mit aufschneiden."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv07-14",
+          "who": "mama",
+          "zh": "我？我不会说话，让他爸爸剪吧。",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "说话|shuo1 hua4",
+            "让|rang4",
+            "他|ta1",
+            "爸爸|ba4 ba5",
+            "剪|jian3",
+            "吧|ba5"
+          ],
+          "spoken": "wo3 ? wo3/bu2/hui4/shuo1 hua4 , rang4/ta1/ba4 ba5/jian3/ba5 .",
+          "de": "Ich? Ich kann so was nicht, soll sein Vater schneiden.",
+          "lit": "Ich? Ich kann nicht reden, lass seinen Papa schneiden."
+        },
+        {
+          "id": "h5-cv07-15",
+          "who": "haoran",
+          "zh": "妈妈，您跟我爸爸一起剪吧。不然，这个开业就不算开业。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "您|nin2",
+            "跟|gen1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "一起|yi4 qi3",
+            "剪|jian3",
+            "吧|ba5",
+            "不然|bu4 ran2",
+            "这个|zhe4 ge5",
+            "开业|kai1 ye4",
+            "就|jiu4",
+            "不|bu4",
+            "算|suan4",
+            "开业|kai1 ye4"
+          ],
+          "spoken": "ma1 ma5 , nin2/gen1/wo3/ba4 ba5/yi4 qi2/jian3/ba5 . bu4 ran2 , zhe4 ge5/kai1 ye4/jiu4/bu2/suan4/kai1 ye4 .",
+          "de": "Mama, schneid zusammen mit Papa. Sonst ist es keine richtige Eröffnung.",
+          "lit": "Mama, schneide zusammen mit meinem Papa. Sonst zählt diese Eröffnung nicht als Eröffnung."
+        },
+        {
+          "id": "h5-cv07-16",
+          "who": "mama",
+          "zh": "好吧。不过包子要是不好吃，你就别回家吃饭了。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "不过|bu2 guo4",
+            "包子|bao1 zi5",
+            "要是|yao4 shi5",
+            "不|bu4",
+            "好吃|hao3 chi1",
+            "你|ni3",
+            "就|jiu4",
+            "别|bie2",
+            "回|hui2",
+            "家|jia1",
+            "吃|chi1",
+            "饭|fan4",
+            "了|le5"
+          ],
+          "spoken": "hao3/ba5 . bu2 guo4/bao1 zi5/yao4 shi5/bu4/hao3 chi1 , ni3/jiu4/bie2/hui2/jia1/chi1/fan4/le5 .",
+          "de": "Na gut. Aber wenn die Baozi nicht schmecken, brauchst du zum Essen nicht mehr heimzukommen.",
+          "lit": "Na gut. Aber wenn die Baozi nicht lecker sind, komm nicht mehr nach Hause essen."
+        },
+        {
+          "id": "h5-cv07-17",
+          "who": "lena",
+          "zh": "放心吧，阿姨。马师傅四点就开始做了，您先尝一个。",
+          "words": [
+            "放心|fang4 xin1",
+            "吧|ba5",
+            "阿姨|a1 yi2",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "开始|kai1 shi3",
+            "做|zuo4",
+            "了|le5",
+            "您|nin2",
+            "先|xian1",
+            "尝|chang2",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "fang4 xin1/ba5 , a1 yi2 . ma3/shi1 fu5/si4/dian3/jiu4/kai1 shi3/zuo4/le5 , nin2/xian1/chang2/yi2/ge5 .",
+          "de": "Keine Sorge. Meister Ma ist seit vier Uhr dabei. Probieren Sie erst einmal einen.",
+          "lit": "Seien Sie beruhigt, Tante. Meister Ma hat schon um vier Uhr angefangen zu machen, kosten Sie zuerst einen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "放心吧，包子都是浩然自己做的。",
+                "words": [
+                  "放心|fang4 xin1",
+                  "吧|ba5",
+                  "包子|bao1 zi5",
+                  "都|dou1",
+                  "是|shi4",
+                  "浩然|hao4 ran2",
+                  "自己|zi4 ji3",
+                  "做|zuo4",
+                  "的|de5"
+                ],
+                "spoken": "fang4 xin1/ba5 , bao1 zi5/dou1/shi4/hao4 ran2/zi4 ji3/zuo4/de5 .",
+                "de": "Keine Sorge, die Baozi macht Haoran alle selbst.",
+                "why": "Haoran kann gar keine Baozi machen, das tut Meister Ma."
+              },
+              {
+                "zh": "那浩然以后就在店里吃饭吧。",
+                "words": [
+                  "那|na4",
+                  "浩然|hao4 ran2",
+                  "以后|yi3 hou4",
+                  "就|jiu4",
+                  "在|zai4",
+                  "店|dian4",
+                  "里|li3",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/hao4 ran2/yi3 hou4/jiu4/zai4/dian4/li5/chi1/fan4/ba5 .",
+                "de": "Dann isst Haoran künftig eben im Laden.",
+                "why": "Das beruhigt die Mutter nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv07-18",
+          "who": "xinyi",
+          "zh": "嘉宾们，剪刀在这儿！大家准备好了吗？",
+          "words": [
+            "嘉宾|jia1 bin1",
+            "们|men5",
+            "剪刀|jian3 dao1",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "大家|da4 jia1",
+            "准备|zhun3 bei4",
+            "好|hao3",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "jia1 bin1/men5 , jian3 dao1/zai4/zhe4 r5 ! da4 jia1/zhun3 bei4/hao3/le5/ma5 ?",
+          "de": "Liebe Ehrengäste, hier ist die Schere! Seid ihr alle bereit?",
+          "lit": "Ehrengäste, die Schere ist hier! Seid ihr alle bereit?"
+        },
+        {
+          "id": "h5-cv07-19",
+          "who": "haoran",
+          "zh": "一、二、三！",
+          "words": [
+            "一|yi1",
+            "二|er4",
+            "三|san1"
+          ],
+          "spoken": "yi1 , er4 , san1 !",
+          "de": "Eins, zwei, drei!"
+        },
+        {
+          "id": "h5-cv07-20",
+          "who": "lena",
+          "zh": "大家热烈欢迎！窗台包子开业了！",
+          "words": [
+            "大家|da4 jia1",
+            "热烈|re4 lie4",
+            "欢迎|huan1 ying2",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "开业|kai1 ye4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/re4 lie4/huan1 ying2 ! chuang1 tai2/bao1 zi5/kai1 ye4/le5 !",
+          "de": "Herzlich willkommen, alle zusammen! „Fensterbank-Baozi“ hat eröffnet!",
+          "lit": "Alle heißen begeistert willkommen! Fensterbank-Baozi hat eröffnet!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "大家快回家吧！",
+                "words": [
+                  "大家|da4 jia1",
+                  "快|kuai4",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "da4 jia1/kuai4/hui2/jia1/ba5 !",
+                "de": "Geht schnell nach Hause!",
+                "why": "Jetzt beginnt doch die Feier."
+              },
+              {
+                "zh": "大家别说话！",
+                "words": [
+                  "大家|da4 jia1",
+                  "别|bie2",
+                  "说话|shuo1 hua4"
+                ],
+                "spoken": "da4 jia1/bie2/shuo1 hua4 !",
+                "de": "Alle still!",
+                "why": "Jetzt soll man sich freuen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv07-21",
+          "who": "mama",
+          "zh": "这红纸剪得还挺好看的。",
+          "words": [
+            "这|zhe4",
+            "红|hong2",
+            "纸|zhi3",
+            "剪|jian3",
+            "得|de5",
+            "还|hai2",
+            "挺|ting3",
+            "好看|hao3 kan4",
+            "的|de5"
+          ],
+          "spoken": "zhe4/hong2/zhi2/jian3/de5/hai2/ting2/hao3 kan4/de5 .",
+          "de": "Das rote Papier ist ja ganz hübsch aufgeschnitten.",
+          "lit": "Dieses rote Papier ist noch recht schön geschnitten."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h5-cv07-03",
+          "q": {
+            "id": "h5-cv07-q1",
+            "zh": "浩然的爸爸几点到的？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "爸爸|ba4 ba5",
+              "几|ji3",
+              "点|dian3",
+              "到|dao4",
+              "的|de5"
+            ],
+            "spoken": "hao4 ran2/de5/ba4 ba5/ji2/dian3/dao4/de5 ?",
+            "de": "Um wie viel Uhr ist Haorans Vater gekommen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv07-q1a",
+              "zh": "早上六点。",
+              "words": [
+                "早上|zao3 shang5",
+                "六|liu4",
+                "点|dian3"
+              ],
+              "spoken": "zao3 shang5/liu4/dian3 .",
+              "de": "Um sechs Uhr morgens."
+            },
+            {
+              "id": "h5-cv07-q1b",
+              "zh": "七点五十。",
+              "words": [
+                "七|qi1",
+                "点|dian3",
+                "五|wu3",
+                "十|shi2"
+              ],
+              "spoken": "qi1/dian2/wu3/shi2 .",
+              "de": "Um zehn vor acht."
+            },
+            {
+              "id": "h5-cv07-q1c",
+              "zh": "他没有来。",
+              "words": [
+                "他|ta1",
+                "没有|mei2 you3",
+                "来|lai2"
+              ],
+              "spoken": "ta1/mei2 you3/lai2 .",
+              "de": "Er ist nicht gekommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was wünscht sich Haoran?",
+          "options": [
+            "dass seine Eltern zusammen das rote Papier aufschneiden",
+            "dass Paul eine Rede hält",
+            "dass alle ein Foto machen"
+          ],
+          "answer": 0,
+          "at": "h5-cv07-05"
+        },
+        {
+          "q": "Was schlägt Lena vor, als die Mutter nicht ans Telefon geht?",
+          "options": [
+            "den Leuten schon den Gratis-Baozi zu geben",
+            "heute nicht zu eröffnen",
+            "die Leute nach Hause zu schicken"
+          ],
+          "answer": 0,
+          "at": "h5-cv07-09",
+          "from": "h5-cv07-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv07-11",
+          "gap": 8,
+          "wrong": [
+            "件|jian4",
+            "位|wei4"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv07-12"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv07-10",
+          "at": "h5-cv07-12",
+          "q": {
+            "id": "h5-cv07-q2",
+            "zh": "浩然的妈妈其实什么时候到的？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "其实|qi2 shi2",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "到|dao4",
+              "的|de5"
+            ],
+            "spoken": "hao4 ran2/de5/ma1 ma5/qi2 shi2/shen2 me5/shi2 hou5/dao4/de5 ?",
+            "de": "Wann war Haorans Mutter eigentlich da?"
+          },
+          "options": [
+            {
+              "id": "h5-cv07-q2a",
+              "zh": "她早就到了，在路口站了半天。",
+              "words": [
+                "她|ta1",
+                "早|zao3",
+                "就|jiu4",
+                "到|dao4",
+                "了|le5",
+                "在|zai4",
+                "路口|lu4 kou3",
+                "站|zhan4",
+                "了|le5",
+                "半天|ban4 tian1"
+              ],
+              "spoken": "ta1/zao3/jiu4/dao4/le5 , zai4/lu4 kou3/zhan4/le5/ban4 tian1 .",
+              "de": "Sie war längst da und hat lange an der Kreuzung gestanden."
+            },
+            {
+              "id": "h5-cv07-q2b",
+              "zh": "八点半才到。",
+              "words": [
+                "八|ba1",
+                "点|dian3",
+                "半|ban4",
+                "才|cai2",
+                "到|dao4"
+              ],
+              "spoken": "ba1/dian3/ban4/cai2/dao4 .",
+              "de": "Erst um halb neun."
+            },
+            {
+              "id": "h5-cv07-q2c",
+              "zh": "她没有来，是爸爸来的。",
+              "words": [
+                "她|ta1",
+                "没有|mei2 you3",
+                "来|lai2",
+                "是|shi4",
+                "爸爸|ba4 ba5",
+                "来|lai2",
+                "的|de5"
+              ],
+              "spoken": "ta1/mei2 you3/lai2 , shi4/ba4 ba5/lai2/de5 .",
+              "de": "Sie ist nicht gekommen, der Vater ist gekommen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt die Mutter über die Baozi?",
+          "options": [
+            "Wenn sie nicht schmecken, braucht Haoran nicht mehr zum Essen heimzukommen.",
+            "Sie mag keine Baozi.",
+            "Sie will künftig selbst Baozi machen."
+          ],
+          "answer": 0,
+          "at": "h5-cv07-16"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv07-17",
+          "q": {
+            "id": "h5-cv07-q3",
+            "zh": "包子是谁做的？",
+            "words": [
+              "包子|bao1 zi5",
+              "是|shi4",
+              "谁|shei2",
+              "做|zuo4",
+              "的|de5"
+            ],
+            "spoken": "bao1 zi5/shi4/shei2/zuo4/de5 ?",
+            "de": "Wer macht die Baozi?"
+          },
+          "options": [
+            {
+              "id": "h5-cv07-q3a",
+              "zh": "马师傅。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5"
+              ],
+              "spoken": "ma3/shi1 fu5 .",
+              "de": "Meister Ma."
+            },
+            {
+              "id": "h5-cv07-q3b",
+              "zh": "浩然。",
+              "words": [
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "hao4 ran2 .",
+              "de": "Haoran."
+            },
+            {
+              "id": "h5-cv07-q3c",
+              "zh": "浩然的妈妈。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "hao4 ran2/de5/ma1 ma5 .",
+              "de": "Haorans Mutter."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv07-01",
+            "h5-cv07-07",
+            "h5-cv07-15",
+            "h5-cv07-21"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "嘉宾|jia1 bin1",
+            "剪刀|jian3 dao1",
+            "玫瑰|mei2 gui5",
+            "开业|kai1 ye4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

@@ -840,6 +840,131 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g180",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Bräuche zur Geschäftseröffnung",
+      "summary": "Wer in China einen Laden oder eine Firma eröffnet, feiert das. Das heißt 开业 (kāiyè), und Freunde wünschen 开业大吉 (kāiyè dàjí), „viel Glück zur Eröffnung“.",
+      "explain": [
+        "Viele suchen dafür einen guten Tag aus, gern mit einer 6 oder einer 8 im Datum: 六 (liù) erinnert an 六六大顺 (liùliù dà shùn) „alles läuft glatt“, und 八 (bā) klingt ähnlich wie 发 (fā) in 发财 (fācái) „reich werden“.",
+        "Vor der Tür stehen Blumenkörbe, 花篮 (huālán), von Freunden und Geschäftspartnern, oft mit roten Bändern und guten Wünschen. Beim 剪彩 (jiǎncǎi) schneiden Ehrengäste mit Scheren ein rotes Band mit großen Blüten aus Stoff durch, und alle klatschen.",
+        "Oft tanzen dazu Löwen, 舞狮 (wǔshī), zu lauten Trommeln: Sie sollen Glück bringen. Früher gehörten auch Böller, 鞭炮 (biānpào), dazu. Innerhalb des fünften Rings sind sie in Peking verboten; das beschloss der Ständige Ausschuss des Volkskongresses der Stadt am 1. Dezember 2017 (Bericht der Agentur CNA, 01.12.2017)."
+      ],
+      "patterns": [
+        {
+          "form": "开业大吉 (kāiyè dàjí)",
+          "de": "viel Glück zur Eröffnung"
+        },
+        {
+          "form": "剪彩 (jiǎncǎi)",
+          "de": "bei einer Eröffnung das rote Band durchschneiden"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g181",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 342",
+      "title": "Zählwörter: 一朵花, 一束花",
+      "summary": "朵 (duǒ) zählt einzelne Blüten und Blumen, auch Wolken: 一朵花 eine Blume, 一朵云 eine Wolke. 束 (shù) zählt, was zusammengebunden ist, vor allem einen Strauß: 一束花 ein Blumenstrauß. 晓雨送了浩然一束花。 Xiaoyu schenkt Haoran einen Blumenstrauß.",
+      "explain": [
+        "Ein Strauß besteht aus vielen 朵: 这束玫瑰有十一朵 „in diesem Rosenstrauß sind elf Rosen“.",
+        "Wie bei allen Zählwörtern steht davor eine Zahl oder 这, 那, 哪, 几: 两朵玫瑰, 这束花. Ist klar, was gemeint ist, fällt das Nomen weg: 我买了三朵。",
+        "束 zählt auch gebündeltes Licht: 一束光 (yí shù guāng) „ein Lichtstrahl“. Das liest man eher, als dass man es sagt."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 朵 + Blume / Wolke",
+          "de": "einzelne Blumen, Wolken"
+        },
+        {
+          "form": "Zahl + 束 + Blumen",
+          "de": "ein Strauß, ein Bündel"
+        }
+      ],
+      "examples": [
+        "h5-l32-s17",
+        "h5-l32-s19",
+        "h5-l32-s21"
+      ],
+      "pitfalls": [
+        "Den Strauß nicht mit 朵 zählen: 一束花 ist ein Strauß, 一朵花 eine einzelne Blume."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g182",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 378",
+      "title": "Wer nicht zugreift: 不吃白不吃",
+      "summary": "白 (bái) heißt vor einem Verb „umsonst“: ohne zu bezahlen oder ohne Erfolg. 不吃白不吃 sagt man, wenn etwas gratis ist: Wer nicht isst, hat die Gelegenheit umsonst verstreichen lassen. 包子是免费的，不吃白不吃！ Die Baozi sind gratis, da greift man zu!",
+      "explain": [
+        "Die Form ist 不 + Verb + 白 + 不 + Verb, beide Male mit demselben Verb: 不要白不要, 不听白不听. Man erklärt damit, warum man ein Angebot annimmt, oft mit einem Lächeln.",
+        "白 + Verb heißt auch „vergeblich“: 白等了半个小时 „eine halbe Stunde umsonst gewartet“, 白跑一趟 „den Weg umsonst gemacht“.",
+        "Mit Dingen, die man bekommt, heißt es „gratis“: 白送 „verschenken“, 白吃 „essen, ohne zu bezahlen“."
+      ],
+      "patterns": [
+        {
+          "form": "不 + Verb + 白 + 不 + Verb",
+          "de": "gratis, da greift man zu"
+        },
+        {
+          "form": "白 + Verb",
+          "de": "umsonst, vergeblich …"
+        }
+      ],
+      "examples": [
+        "h5-l33-s18",
+        "h5-l33-s22",
+        "h5-l33-s23"
+      ],
+      "pitfalls": [
+        "Vor einem Nomen heißt 白 (bái) „weiß“: 白云, 白头发. Vor einem Verb heißt es „umsonst“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g183",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 385",
+      "title": "So sehr, dass: 忙得忘了吃饭 (máng de wàng le chīfàn)",
+      "summary": "Hinter 得 (de) steht oft keine Bewertung, sondern eine Folge: Adjektiv oder Verb + 得 (de) + was deshalb geschieht. 浩然忙得忘了吃饭 (Hàorán máng de wàng le chīfàn)。 Haoran hat so viel zu tun, dass er das Essen vergisst.",
+      "explain": [
+        "Die Folge ist ein kleiner Satz und zeigt, wie stark etwas ist: 累得不想说话 (lèi de bù xiǎng shuōhuà) „so müde, dass man nicht mehr reden will“, 高兴得跳了起来 (gāoxìng de tiào le qǐlái) „vor Freude aufspringen“.",
+        "Die Folge kann auch etwas anderes betreffen: 门口挤得进不去 (ménkǒu jǐ de jìn bu qù) „vor der Tür ist es so voll, dass man nicht hineinkommt“.",
+        "Mit 连 … 都 wird es noch stärker: 忙得连水都没喝 (máng de lián shuǐ dōu méi hē) „so beschäftigt, dass man nicht einmal Wasser trinkt“."
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv / Verb + 得 (de) + Folge",
+          "de": "so …, dass …"
+        }
+      ],
+      "examples": [
+        "h5-l33-s26",
+        "h5-l33-s28",
+        "h5-l33-s30"
+      ],
+      "pitfalls": [
+        "得 (de) steht direkt hinter dem Adjektiv oder Verb, die Folge kommt dahinter: 忙得忘了 (máng de wàng le), nicht 得忙忘了 (de máng wàng le)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

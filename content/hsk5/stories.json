@@ -4490,6 +4490,735 @@
       }
     },
     {
+      "id": "h5-st07",
+      "title": "Dreimal umsonst",
+      "scene": "Am Eröffnungstag stellt sich ein Herr immer wieder in die Schlange.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st07-01",
+          "zh": "开业那天，门口的队伍从店门口一直排到了路口。",
+          "words": [
+            "开业|kai1 ye4",
+            "那|na4",
+            "天|tian1",
+            "门口|men2 kou3",
+            "的|de5",
+            "队伍|dui4 wu5",
+            "从|cong2",
+            "店|dian4",
+            "门口|men2 kou3",
+            "一直|yi4 zhi2",
+            "排|pai2",
+            "到|dao4",
+            "了|le5",
+            "路口|lu4 kou3"
+          ],
+          "spoken": "kai1 ye4/na4/tian1 , men2 kou3/de5/dui4 wu5/cong2/dian4/men2 kou3/yi4 zhi2/pai2/dao4/le5/lu4 kou3 .",
+          "de": "Am Eröffnungstag reicht die Schlange vom Laden bis zur Kreuzung.",
+          "lit": "An dem Tag der Eröffnung reiht sich die Reihe am Eingang vom Ladeneingang bis zur Kreuzung."
+        },
+        {
+          "id": "h5-st07-02",
+          "zh": "第一天的包子是白送的，每个人可以拿一个。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "白|bai2",
+            "送|song4",
+            "的|de5",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "可以|ke3 yi3",
+            "拿|na2",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "di4/yi1/tian1/de5/bao1 zi5/shi4/bai2/song4/de5 , mei3/ge5/ren2/ke2 yi3/na2/yi2/ge5 .",
+          "de": "Am ersten Tag werden die Baozi verschenkt, jeder darf einen nehmen.",
+          "lit": "Die Baozi des ersten Tages sind umsonst geschenkt, jeder Mensch kann einen nehmen."
+        },
+        {
+          "id": "h5-st07-03",
+          "zh": "浩然站在窗台后面，一个一个地把包子拿给客人，忙得连水都没喝。",
+          "words": [
+            "浩然|hao4 ran2",
+            "站|zhan4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "后面|hou4 mian4",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "地|de5",
+            "把|ba3",
+            "包子|bao1 zi5",
+            "拿|na2",
+            "给|gei3",
+            "客人|ke4 ren2",
+            "忙|mang2",
+            "得|de5",
+            "连|lian2",
+            "水|shui3",
+            "都|dou1",
+            "没|mei2",
+            "喝|he1"
+          ],
+          "spoken": "hao4 ran2/zhan4/zai4/chuang1 tai2/hou4 mian5 , yi2/ge5/yi2/ge5/de5/ba3/bao1 zi5/na2/gei3/ke4 ren2 , mang2/de5/lian2/shui3/dou1/mei2/he1 .",
+          "de": "Haoran steht hinter der Fensterbank, reicht den Kunden einen Baozi nach dem anderen und hat so viel zu tun, dass er nicht einmal Wasser trinkt.",
+          "lit": "Haoran steht hinter dem Fensterbrett, gibt den Gästen die Baozi einen nach dem anderen und ist so beschäftigt, dass er sogar kein Wasser getrunken hat."
+        },
+        {
+          "id": "h5-st07-04",
+          "para": true,
+          "zh": "九点多，队伍里来了一位先生，他戴着帽子和眼镜，手里拿着一份报纸。",
+          "words": [
+            "九|jiu3",
+            "点|dian3",
+            "多|duo1",
+            "队伍|dui4 wu5",
+            "里|li3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "先生|xian1 sheng5",
+            "他|ta1",
+            "戴|dai4",
+            "着|zhe5",
+            "帽子|mao4 zi5",
+            "和|he2",
+            "眼镜|yan3 jing4",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "着|zhe5",
+            "一|yi1",
+            "份|fen4",
+            "报纸|bao4 zhi3"
+          ],
+          "spoken": "jiu2/dian3/duo1 , dui4 wu5/li3/lai2/le5/yi2/wei4/xian1 sheng5 , ta1/dai4/zhe5/mao4 zi5/he2/yan3 jing4 , shou3/li5/na2/zhe5/yi2/fen4/bao4 zhi3 .",
+          "de": "Kurz nach neun stellt sich ein Herr an, mit Hut und Brille und einer Zeitung in der Hand.",
+          "lit": "Nach neun Uhr ist in die Reihe ein Herr gekommen, er trägt einen Hut und eine Brille, in der Hand hält er eine Zeitung."
+        },
+        {
+          "id": "h5-st07-05",
+          "zh": "他拿了一个包子，走到路口吃完，又站到了队伍后面。",
+          "words": [
+            "他|ta1",
+            "拿|na2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "走|zou3",
+            "到|dao4",
+            "路口|lu4 kou3",
+            "吃|chi1",
+            "完|wan2",
+            "又|you4",
+            "站|zhan4",
+            "到|dao4",
+            "了|le5",
+            "队伍|dui4 wu5",
+            "后面|hou4 mian4"
+          ],
+          "spoken": "ta1/na2/le5/yi2/ge5/bao1 zi5 , zou3/dao4/lu4 kou3/chi1/wan2 , you4/zhan4/dao4/le5/dui4 wu5/hou4 mian5 .",
+          "de": "Er nimmt einen Baozi, isst ihn an der Kreuzung auf und stellt sich wieder hinten an.",
+          "lit": "Er hat einen Baozi genommen, ist zur Kreuzung gegangen und hat ihn aufgegessen, dann hat er sich wieder hinten in die Reihe gestellt."
+        },
+        {
+          "id": "h5-st07-06",
+          "zh": "过了一会儿，他又来到了窗台前面。",
+          "words": [
+            "过|guo4",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "他|ta1",
+            "又|you4",
+            "来|lai2",
+            "到|dao4",
+            "了|le5",
+            "窗台|chuang1 tai2",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "guo4/le5/yi2 hui4 r5 , ta1/you4/lai2/dao4/le5/chuang1 tai2/qian2 mian5 .",
+          "de": "Kurz darauf steht er wieder vor der Fensterbank.",
+          "lit": "Nach einer Weile ist er wieder vor das Fensterbrett gekommen."
+        },
+        {
+          "id": "h5-st07-07",
+          "zh": "浩然觉得好像在哪儿见过他，可是门口太挤了，他没有时间多想。",
+          "words": [
+            "浩然|hao4 ran2",
+            "觉得|jue2 de5",
+            "好像|hao3 xiang4",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "见|jian4",
+            "过|guo5",
+            "他|ta1",
+            "可是|ke3 shi4",
+            "门口|men2 kou3",
+            "太|tai4",
+            "挤|ji3",
+            "了|le5",
+            "他|ta1",
+            "没有|mei2 you3",
+            "时间|shi2 jian1",
+            "多|duo1",
+            "想|xiang3"
+          ],
+          "spoken": "hao4 ran2/jue2 de5/hao3 xiang4/zai4/na3 r5/jian4/guo5/ta1 , ke3 shi4/men2 kou3/tai4/ji3/le5 , ta1/mei2 you3/shi2 jian1/duo1/xiang3 .",
+          "de": "Haoran kommt er irgendwie bekannt vor, aber vor der Tür ist es so voll, dass er keine Zeit hat, länger nachzudenken.",
+          "lit": "Haoran findet, er hat ihn anscheinend irgendwo gesehen, aber am Eingang ist es zu gedrängt, er hat keine Zeit, viel nachzudenken."
+        },
+        {
+          "id": "h5-st07-08",
+          "para": true,
+          "zh": "又过了半个小时，这位先生第三次站到了窗台前面。",
+          "words": [
+            "又|you4",
+            "过|guo4",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "这|zhe4",
+            "位|wei4",
+            "先生|xian1 sheng5",
+            "第|di4",
+            "三|san1",
+            "次|ci4",
+            "站|zhan4",
+            "到|dao4",
+            "了|le5",
+            "窗台|chuang1 tai2",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "you4/guo4/le5/ban4/ge5/xiao3 shi2 , zhe4/wei4/xian1 sheng5/di4/san1/ci4/zhan4/dao4/le5/chuang1 tai2/qian2 mian5 .",
+          "de": "Eine halbe Stunde später steht der Herr zum dritten Mal vor der Fensterbank.",
+          "lit": "Nach noch einer halben Stunde hat sich dieser Herr zum dritten Mal vor das Fensterbrett gestellt."
+        },
+        {
+          "id": "h5-st07-09",
+          "zh": "这次他把帽子拿了下来。浩然一看，原来是他以前的经理！",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "他|ta1",
+            "把|ba3",
+            "帽子|mao4 zi5",
+            "拿|na2",
+            "了|le5",
+            "下来|xia4 lai2",
+            "浩然|hao4 ran2",
+            "一|yi1",
+            "看|kan4",
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "他|ta1",
+            "以前|yi3 qian2",
+            "的|de5",
+            "经理|jing1 li3"
+          ],
+          "spoken": "zhe4/ci4/ta1/ba3/mao4 zi5/na2/le5/xia4 lai5 . hao4 ran2/yi2/kan4 , yuan2 lai2/shi4/ta1/yi3 qian2/de5/jing1 li3 !",
+          "de": "Diesmal nimmt er den Hut ab. Haoran sieht genau hin: Es ist sein früherer Chef!",
+          "lit": "Diesmal hat er den Hut heruntergenommen. Sobald Haoran hinschaut: Es ist ja sein früherer Manager!"
+        },
+        {
+          "id": "h5-st07-10",
+          "zh": "经理笑着说，免费的包子不吃白不吃，他已经吃了两个，味道真不错。",
+          "words": [
+            "经理|jing1 li3",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "免费|mian3 fei4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "不|bu4",
+            "吃|chi1",
+            "白|bai2",
+            "不|bu4",
+            "吃|chi1",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "吃|chi1",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "味道|wei4 dao4",
+            "真|zhen1",
+            "不错|bu2 cuo4"
+          ],
+          "spoken": "jing1 li3/xiao4/zhe5/shuo1 , mian3 fei4/de5/bao1 zi5/bu4/chi1/bai2/bu4/chi1 , ta1/yi3 jing1/chi1/le5/liang3/ge5 , wei4 dao4/zhen1/bu2 cuo4 .",
+          "de": "Der Chef sagt lachend, Gratis-Baozi lasse man sich nicht entgehen; zwei habe er schon gegessen, und sie schmeckten wirklich gut.",
+          "lit": "Der Manager sagt lachend, kostenlose Baozi, wer sie nicht isst, isst sie nicht umsonst, er hat schon zwei gegessen, der Geschmack ist wirklich nicht schlecht."
+        },
+        {
+          "id": "h5-st07-11",
+          "zh": "第三个他不吃了，要打包带回家，给太太尝一尝。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "个|ge4",
+            "他|ta1",
+            "不|bu4",
+            "吃|chi1",
+            "了|le5",
+            "要|yao4",
+            "打包|da3 bao1",
+            "带|dai4",
+            "回|hui2",
+            "家|jia1",
+            "给|gei3",
+            "太|tai4",
+            "太|tai4",
+            "尝|chang2",
+            "一|yi1",
+            "尝|chang2"
+          ],
+          "spoken": "di4/san1/ge5/ta1/bu4/chi1/le5 , yao4/da3 bao1/dai4/hui2/jia1 , gei3/tai4/tai4/chang2/yi4/chang2 .",
+          "de": "Den dritten will er nicht mehr essen, sondern einpacken und seiner Frau zum Probieren mitbringen.",
+          "lit": "Den dritten isst er nicht mehr, er will ihn einpacken und nach Hause mitbringen, damit seine Frau ihn kostet."
+        },
+        {
+          "id": "h5-st07-12",
+          "para": true,
+          "zh": "原来，经理说过要做浩然的第一个客人。",
+          "words": [
+            "原来|yuan2 lai2",
+            "经理|jing1 li3",
+            "说|shuo1",
+            "过|guo5",
+            "要|yao4",
+            "做|zuo4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "yuan2 lai2 , jing1 li3/shuo1/guo5/yao4/zuo4/hao4 ran2/de5/di4/yi1/ge5/ke4 ren2 .",
+          "de": "Der Chef hatte nämlich gesagt, er wolle Haorans erster Kunde sein.",
+          "lit": "Es war so: Der Manager hatte gesagt, er will Haorans erster Gast sein."
+        },
+        {
+          "id": "h5-st07-13",
+          "zh": "可是那天早上地铁里特别挤，他到的时候，门口的队伍已经很长了。",
+          "words": [
+            "可是|ke3 shi4",
+            "那|na4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "地铁|di4 tie3",
+            "里|li3",
+            "特别|te4 bie2",
+            "挤|ji3",
+            "他|ta1",
+            "到|dao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "门口|men2 kou3",
+            "的|de5",
+            "队伍|dui4 wu5",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "长|chang2",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/na4/tian1/zao3 shang5/di4 tie3/li5/te4 bie2/ji3 , ta1/dao4/de5/shi2 hou5 , men2 kou3/de5/dui4 wu5/yi3 jing1/hen3/chang2/le5 .",
+          "de": "Aber an dem Morgen war die U-Bahn besonders voll, und als er ankam, war die Schlange schon sehr lang.",
+          "lit": "Aber an dem Morgen war es in der U-Bahn besonders gedrängt, als er ankam, war die Reihe am Eingang schon sehr lang."
+        },
+        {
+          "id": "h5-st07-14",
+          "zh": "他不想让浩然看到，就戴上帽子排队，想先尝一尝，看看包子好不好吃。",
+          "words": [
+            "他|ta1",
+            "不|bu4",
+            "想|xiang3",
+            "让|rang4",
+            "浩然|hao4 ran2",
+            "看|kan4",
+            "到|dao4",
+            "就|jiu4",
+            "戴|dai4",
+            "上|shang4",
+            "帽子|mao4 zi5",
+            "排队|pai2 dui4",
+            "想|xiang3",
+            "先|xian1",
+            "尝|chang2",
+            "一|yi1",
+            "尝|chang2",
+            "看看|kan4 kan5",
+            "包子|bao1 zi5",
+            "好|hao3",
+            "不|bu4",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "ta1/bu4/xiang3/rang4/hao4 ran2/kan4/dao4 , jiu4/dai4/shang4/mao4 zi5/pai2 dui4 , xiang3/xian1/chang2/yi4/chang2 , kan4 kan5/bao1 zi5/hao3/bu5/hao3 chi1 .",
+          "de": "Haoran sollte ihn nicht sehen, also setzte er den Hut auf und stellte sich an, um erst zu probieren, ob die Baozi gut sind.",
+          "lit": "Er wollte nicht, dass Haoran ihn sieht, also hat er den Hut aufgesetzt und Schlange gestanden, er wollte zuerst kosten und sehen, ob die Baozi lecker sind."
+        },
+        {
+          "id": "h5-st07-15",
+          "para": true,
+          "zh": "最后，经理订了一百个包子，下个星期一送到公司。",
+          "words": [
+            "最后|zui4 hou4",
+            "经理|jing1 li3",
+            "订|ding4",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "送|song4",
+            "到|dao4",
+            "公司|gong1 si1"
+          ],
+          "spoken": "zui4 hou4 , jing1 li3/ding4/le5/yi4/bai3/ge5/bao1 zi5 , xia4/ge5/xing1 qi1/yi1/song4/dao4/gong1 si1 .",
+          "de": "Zum Schluss bestellt der Chef hundert Baozi, die am nächsten Montag in die Firma geliefert werden.",
+          "lit": "Am Ende hat der Manager hundert Baozi bestellt, nächsten Montag in die Firma geliefert."
+        },
+        {
+          "id": "h5-st07-16",
+          "zh": "浩然说，这些包子他想白送给大家。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "这些|zhe4 xie1",
+            "包子|bao1 zi5",
+            "他|ta1",
+            "想|xiang3",
+            "白|bai2",
+            "送|song4",
+            "给|gei3",
+            "大家|da4 jia1"
+          ],
+          "spoken": "hao4 ran2/shuo1 , zhe4 xie1/bao1 zi5/ta1/xiang3/bai2/song4/gei3/da4 jia1 .",
+          "de": "Haoran sagt, diese Baozi wolle er allen schenken.",
+          "lit": "Haoran sagt, diese Baozi will er allen umsonst schenken."
+        },
+        {
+          "id": "h5-st07-17",
+          "zh": "经理说不行，他一定要自己付钱。",
+          "words": [
+            "经理|jing1 li3",
+            "说|shuo1",
+            "不行|bu4 xing2",
+            "他|ta1",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "自己|zi4 ji3",
+            "付|fu4",
+            "钱|qian2"
+          ],
+          "spoken": "jing1 li3/shuo1/bu4 xing2 , ta1/yi2 ding4/yao4/zi4 ji3/fu4/qian2 .",
+          "de": "Der Chef will davon nichts hören und besteht darauf, selbst zu bezahlen.",
+          "lit": "Der Manager sagt, das geht nicht, er will unbedingt selbst bezahlen."
+        },
+        {
+          "id": "h5-st07-18",
+          "zh": "浩然听了，高兴得不知道说什么好。",
+          "words": [
+            "浩然|hao4 ran2",
+            "听|ting1",
+            "了|le5",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "好|hao3"
+          ],
+          "spoken": "hao4 ran2/ting1/le5 , gao1 xing4/de5/bu4/zhi1 dao4/shuo1/shen2 me5/hao3 .",
+          "de": "Haoran ist so froh, dass er nicht weiß, was er sagen soll.",
+          "lit": "Als Haoran das hört, ist er so froh, dass er nicht weiß, was gut zu sagen ist."
+        },
+        {
+          "id": "h5-st07-19",
+          "zh": "他还说，好包子不能白吃，不然下次就不敢来排队了。",
+          "words": [
+            "他|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "好|hao3",
+            "包子|bao1 zi5",
+            "不|bu4",
+            "能|neng2",
+            "白|bai2",
+            "吃|chi1",
+            "不然|bu4 ran2",
+            "下|xia4",
+            "次|ci4",
+            "就|jiu4",
+            "不|bu4",
+            "敢|gan3",
+            "来|lai2",
+            "排队|pai2 dui4",
+            "了|le5"
+          ],
+          "spoken": "ta1/hai2/shuo1 , hao3/bao1 zi5/bu4/neng2/bai2/chi1 , bu4 ran2/xia4/ci4/jiu4/bu4/gan3/lai2/pai2 dui4/le5 .",
+          "de": "Gute Baozi dürfe man nicht umsonst essen, sagt er noch, sonst traue er sich das nächste Mal nicht mehr, sich anzustellen.",
+          "lit": "Er sagt noch, gute Baozi darf man nicht umsonst essen, sonst wagt er das nächste Mal nicht, zum Schlangestehen zu kommen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was bekommt am ersten Tag jeder Kunde?",
+          "options": [
+            "einen Baozi umsonst",
+            "einen Luftballon",
+            "eine Rose"
+          ],
+          "answer": 0,
+          "at": "h5-st07-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st07-04",
+          "q": {
+            "id": "h5-st07-q1",
+            "zh": "那位先生戴着什么？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "先生|xian1 sheng5",
+              "戴|dai4",
+              "着|zhe5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "na4/wei4/xian1 sheng5/dai4/zhe5/shen2 me5 ?",
+            "de": "Was trägt der Herr?"
+          },
+          "options": [
+            {
+              "id": "h5-st07-q1a",
+              "zh": "帽子和眼镜。",
+              "words": [
+                "帽子|mao4 zi5",
+                "和|he2",
+                "眼镜|yan3 jing4"
+              ],
+              "spoken": "mao4 zi5/he2/yan3 jing4 .",
+              "de": "Einen Hut und eine Brille."
+            },
+            {
+              "id": "h5-st07-q1b",
+              "zh": "一束玫瑰。",
+              "words": [
+                "一|yi1",
+                "束|shu4",
+                "玫瑰|mei2 gui5"
+              ],
+              "spoken": "yi2/shu4/mei2 gui5 .",
+              "de": "Einen Strauß Rosen."
+            },
+            {
+              "id": "h5-st07-q1c",
+              "zh": "一个气球。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "气球|qi4 qiu2"
+              ],
+              "spoken": "yi2/ge5/qi4 qiu2 .",
+              "de": "Einen Luftballon."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum denkt Haoran beim zweiten Mal nicht länger nach?",
+          "options": [
+            "Vor der Tür ist es zu voll.",
+            "Er ist zu müde.",
+            "Der Herr geht gleich wieder."
+          ],
+          "answer": 0,
+          "at": "h5-st07-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st07-07",
+          "gap": 11,
+          "wrong": [
+            "宽|kuan1",
+            "安静|an1 jing4"
+          ]
+        },
+        {
+          "q": "Wie viele Baozi hat der Herr schon gegessen, als Haoran ihn erkennt?",
+          "options": [
+            "zwei",
+            "einen",
+            "drei"
+          ],
+          "answer": 0,
+          "at": "h5-st07-10"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st07-08",
+          "at": "h5-st07-11",
+          "q": {
+            "id": "h5-st07-q2",
+            "zh": "那位先生是谁？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "先生|xian1 sheng5",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "na4/wei4/xian1 sheng5/shi4/shei2 ?",
+            "de": "Wer ist der Herr?"
+          },
+          "options": [
+            {
+              "id": "h5-st07-q2a",
+              "zh": "浩然以前的经理。",
+              "words": [
+                "浩然|hao4 ran2",
+                "以前|yi3 qian2",
+                "的|de5",
+                "经理|jing1 li3"
+              ],
+              "spoken": "hao4 ran2/yi3 qian2/de5/jing1 li3 .",
+              "de": "Haorans früherer Chef."
+            },
+            {
+              "id": "h5-st07-q2b",
+              "zh": "马师傅的朋友。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "的|de5",
+                "朋友|peng2 you5"
+              ],
+              "spoken": "ma3/shi1 fu5/de5/peng2 you5 .",
+              "de": "Ein Freund von Meister Ma."
+            },
+            {
+              "id": "h5-st07-q2c",
+              "zh": "中学的老师。",
+              "words": [
+                "中学|zhong1 xue2",
+                "的|de5",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "zhong1 xue2/de5/lao3 shi1 .",
+              "de": "Ein Lehrer der Mittelschule."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hat er sich mit Hut angestellt?",
+          "options": [
+            "Er wollte erst heimlich probieren, ob die Baozi gut sind.",
+            "Es war sehr kalt.",
+            "Er wollte nicht in der Zeitung stehen."
+          ],
+          "answer": 0,
+          "at": "h5-st07-14",
+          "from": "h5-st07-12"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st07-15",
+          "q": {
+            "id": "h5-st07-q3",
+            "zh": "经理订了多少个包子？",
+            "words": [
+              "经理|jing1 li3",
+              "订|ding4",
+              "了|le5",
+              "多少|duo1 shao5",
+              "个|ge4",
+              "包子|bao1 zi5"
+            ],
+            "spoken": "jing1 li3/ding4/le5/duo1 shao5/ge5/bao1 zi5 ?",
+            "de": "Wie viele Baozi bestellt der Chef?"
+          },
+          "options": [
+            {
+              "id": "h5-st07-q3a",
+              "zh": "一百个。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "个|ge4"
+              ],
+              "spoken": "yi4/bai3/ge5 .",
+              "de": "Hundert."
+            },
+            {
+              "id": "h5-st07-q3b",
+              "zh": "两个。",
+              "words": [
+                "两|liang3",
+                "个|ge4"
+              ],
+              "spoken": "liang3/ge5 .",
+              "de": "Zwei."
+            },
+            {
+              "id": "h5-st07-q3c",
+              "zh": "二十个。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "er4/shi2/ge5 .",
+              "de": "Zwanzig."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will der Chef nicht?",
+          "options": [
+            "die Baozi umsonst bekommen",
+            "Haoran wiedersehen",
+            "noch einmal anstehen"
+          ],
+          "answer": 0,
+          "at": "h5-st07-17"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "队伍|dui4 wu5",
+            "挤|ji3",
+            "白|bai2",
+            "打包|da3 bao1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -5492,6 +6221,548 @@
             "押金|ya1 jin1",
             "面积|mian4 ji1",
             "位置|wei4 zhi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st35",
+      "title": "Fensterbank-Baozi eröffnet",
+      "scene": "Eine Woche vor der Eröffnung hängt ein Plakat im Fenster des Ladens.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h5-st35-01",
+          "look": "title",
+          "zh": "窗台包子开业了",
+          "words": [
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "开业|kai1 ye4",
+            "了|le5"
+          ],
+          "spoken": "chuang1 tai2/bao1 zi5/kai1 ye4/le5",
+          "de": "„Fensterbank-Baozi“ eröffnet",
+          "lit": "Fensterbank-Baozi hat eröffnet"
+        },
+        {
+          "id": "h5-st35-02",
+          "zh": "我们的小店在老街十八号，就在路口，离地铁站只有两百米。",
+          "words": [
+            "我们|wo3 men5",
+            "的|de5",
+            "小|xiao3",
+            "店|dian4",
+            "在|zai4",
+            "老|lao3",
+            "街|jie1",
+            "十|shi2",
+            "八|ba1",
+            "号|hao4",
+            "就|jiu4",
+            "在|zai4",
+            "路口|lu4 kou3",
+            "离|li2",
+            "地铁|di4 tie3",
+            "站|zhan4",
+            "只有|zhi3 you3",
+            "两|liang3",
+            "百|bai3",
+            "米|mi3"
+          ],
+          "spoken": "wo3 men5/de5/xiao3/dian4/zai4/lao3/jie1/shi2/ba1/hao4 , jiu4/zai4/lu4 kou3 , li2/di4 tie3/zhan4/zhi2 you2/liang2/bai2/mi3 .",
+          "de": "Unser kleiner Laden liegt in der alten Straße Nr. 18, direkt an der Kreuzung, nur zweihundert Meter von der U-Bahn.",
+          "lit": "Unser kleiner Laden ist in der alten Straße Nummer achtzehn, direkt an der Kreuzung, von der U-Bahn-Station nur zweihundert Meter."
+        },
+        {
+          "id": "h5-st35-03",
+          "zh": "下个星期六早上八点，小店正式开业，欢迎大家来尝一尝。",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "早上|zao3 shang5",
+            "八|ba1",
+            "点|dian3",
+            "小|xiao3",
+            "店|dian4",
+            "正式|zheng4 shi4",
+            "开业|kai1 ye4",
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "来|lai2",
+            "尝|chang2",
+            "一|yi1",
+            "尝|chang2"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/liu4/zao3 shang5/ba1/dian3 , xiao3/dian4/zheng4 shi4/kai1 ye4 , huan1 ying2/da4 jia1/lai2/chang2/yi4/chang2 .",
+          "de": "Nächsten Samstag um acht Uhr morgens eröffnen wir offiziell. Kommen Sie vorbei und probieren Sie!",
+          "lit": "Nächsten Samstag morgens um acht Uhr eröffnet der kleine Laden offiziell, alle sind willkommen, zu kommen und zu kosten."
+        },
+        {
+          "id": "h5-st35-04",
+          "para": true,
+          "zh": "我们的包子是马师傅做的，他做包子已经三十年了。",
+          "words": [
+            "我们|wo3 men5",
+            "的|de5",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "做|zuo4",
+            "的|de5",
+            "他|ta1",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "已经|yi3 jing1",
+            "三|san1",
+            "十|shi2",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "wo3 men5/de5/bao1 zi5/shi4/ma3/shi1 fu5/zuo4/de5 , ta1/zuo4/bao1 zi5/yi3 jing1/san1/shi2/nian2/le5 .",
+          "de": "Unsere Baozi macht Meister Ma, er macht seit dreißig Jahren Baozi.",
+          "lit": "Unsere Baozi sind von Meister Ma gemacht, er macht schon dreißig Jahre Baozi."
+        },
+        {
+          "id": "h5-st35-05",
+          "zh": "他每天早上四点就开始做，所以包子都是新鲜的。",
+          "words": [
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "四|si4",
+            "点|dian3",
+            "就|jiu4",
+            "开始|kai1 shi3",
+            "做|zuo4",
+            "所以|suo3 yi3",
+            "包子|bao1 zi5",
+            "都|dou1",
+            "是|shi4",
+            "新鲜|xin1 xian1",
+            "的|de5"
+          ],
+          "spoken": "ta1/mei3/tian1/zao3 shang5/si4/dian3/jiu4/kai1 shi3/zuo4 , suo2 yi3/bao1 zi5/dou1/shi4/xin1 xian1/de5 .",
+          "de": "Er fängt jeden Morgen schon um vier an, darum sind alle Baozi frisch.",
+          "lit": "Er fängt jeden Morgen schon um vier Uhr an zu machen, darum sind die Baozi alle frisch."
+        },
+        {
+          "id": "h5-st35-06",
+          "para": true,
+          "zh": "开业那天，每位客人都可以免费吃一个包子。",
+          "words": [
+            "开业|kai1 ye4",
+            "那|na4",
+            "天|tian1",
+            "每|mei3",
+            "位|wei4",
+            "客人|ke4 ren2",
+            "都|dou1",
+            "可以|ke3 yi3",
+            "免费|mian3 fei4",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "kai1 ye4/na4/tian1 , mei3/wei4/ke4 ren2/dou1/ke2 yi2/mian3 fei4/chi1/yi2/ge5/bao1 zi5 .",
+          "de": "Am Eröffnungstag bekommt jeder Gast einen Baozi umsonst.",
+          "lit": "An dem Tag der Eröffnung kann jeder Gast kostenlos einen Baozi essen."
+        },
+        {
+          "id": "h5-st35-07",
+          "zh": "第一个星期，所有的包子都有折扣：平时三块，现在两块五。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "所有|suo3 you3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "都|dou1",
+            "有|you3",
+            "折扣|zhe2 kou4",
+            "平时|ping2 shi2",
+            "三|san1",
+            "块|kuai4",
+            "现在|xian4 zai4",
+            "两|liang3",
+            "块|kuai4",
+            "五|wu3"
+          ],
+          "spoken": "di4/yi1/ge5/xing1 qi1 , suo2 you3/de5/bao1 zi5/dou1/you3/zhe2 kou4 : ping2 shi2/san1/kuai4 , xian4 zai4/liang3/kuai4/wu3 .",
+          "de": "In der ersten Woche gibt es auf alle Baozi Rabatt: Statt drei Yuan kosten sie zwei fünfzig.",
+          "lit": "In der ersten Woche haben alle Baozi Rabatt: gewöhnlich drei Kuai, jetzt zwei Kuai fünf."
+        },
+        {
+          "id": "h5-st35-08",
+          "zh": "学生还有优惠：买三个，送一个。",
+          "words": [
+            "学生|xue2 sheng1",
+            "还|hai2",
+            "有|you3",
+            "优惠|you1 hui4",
+            "买|mai3",
+            "三|san1",
+            "个|ge4",
+            "送|song4",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "xue2 sheng1/hai2/you3/you1 hui4 : mai3/san1/ge5 , song4/yi2/ge5 .",
+          "de": "Schüler bekommen noch mehr: Wer drei kauft, bekommt einen geschenkt.",
+          "lit": "Schüler haben noch eine Vergünstigung: drei kaufen, einen geschenkt."
+        },
+        {
+          "id": "h5-st35-09",
+          "zh": "开业的时候，嘉宾会用剪刀剪开新牌子上的红纸，欢迎大家一起来热闹热闹。",
+          "words": [
+            "开业|kai1 ye4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "嘉宾|jia1 bin1",
+            "会|hui4",
+            "用|yong4",
+            "剪刀|jian3 dao1",
+            "剪|jian3",
+            "开|kai1",
+            "新|xin1",
+            "牌子|pai2 zi5",
+            "上|shang4",
+            "的|de5",
+            "红|hong2",
+            "纸|zhi3",
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "一起|yi4 qi3",
+            "来|lai2",
+            "热闹|re4 nao5",
+            "热闹|re4 nao5"
+          ],
+          "spoken": "kai1 ye4/de5/shi2 hou5 , jia1 bin1/hui4/yong4/jian3 dao1/jian3/kai1/xin1/pai2 zi5/shang5/de5/hong2/zhi3 , huan1 ying2/da4 jia1/yi4 qi3/lai2/re4 nao5/re4 nao5 .",
+          "de": "Bei der Eröffnung schneiden Ehrengäste das rote Papier am neuen Schild auf. Feiern Sie mit!",
+          "lit": "Zur Zeit der Eröffnung schneiden Ehrengäste mit der Schere das rote Papier auf dem neuen Schild auf, alle sind willkommen, zusammen zu kommen und zu feiern."
+        },
+        {
+          "id": "h5-st35-10",
+          "para": true,
+          "zh": "店里地方不大，我们从窗台上卖包子，请大家排队。",
+          "words": [
+            "店|dian4",
+            "里|li3",
+            "地方|di4 fang5",
+            "不|bu4",
+            "大|da4",
+            "我们|wo3 men5",
+            "从|cong2",
+            "窗台|chuang1 tai2",
+            "上|shang4",
+            "卖|mai4",
+            "包子|bao1 zi5",
+            "请|qing3",
+            "大家|da4 jia1",
+            "排队|pai2 dui4"
+          ],
+          "spoken": "dian4/li5/di4 fang5/bu2/da4 , wo3 men5/cong2/chuang1 tai2/shang5/mai4/bao1 zi5 , qing3/da4 jia1/pai2 dui4 .",
+          "de": "Der Laden ist klein, wir verkaufen aus der Fensterbank. Bitte stellen Sie sich an.",
+          "lit": "Im Laden ist der Platz nicht groß, wir verkaufen Baozi vom Fensterbrett aus, bitte alle Schlange stehen."
+        },
+        {
+          "id": "h5-st35-11",
+          "zh": "每天早上六点半开门，包子卖完就关门。",
+          "words": [
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "开|kai1",
+            "门|men2",
+            "包子|bao1 zi5",
+            "卖|mai4",
+            "完|wan2",
+            "就|jiu4",
+            "关|guan1",
+            "门|men2"
+          ],
+          "spoken": "mei3/tian1/zao3 shang5/liu4/dian3/ban4/kai1/men2 , bao1 zi5/mai4/wan2/jiu4/guan1/men2 .",
+          "de": "Geöffnet ist jeden Morgen ab halb sieben, geschlossen wird, wenn die Baozi ausverkauft sind.",
+          "lit": "Jeden Morgen um halb sieben öffnet die Tür, wenn die Baozi fertig verkauft sind, schließt die Tür."
+        },
+        {
+          "id": "h5-st35-12",
+          "look": "sign",
+          "zh": "窗台包子",
+          "words": [
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "chuang1 tai2/bao1 zi5",
+          "de": "„Fensterbank-Baozi“"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo liegt der Laden?",
+          "options": [
+            "an einer Kreuzung in der alten Straße",
+            "in einem großen Einkaufszentrum",
+            "direkt in der U-Bahn-Station"
+          ],
+          "answer": 0,
+          "at": "h5-st35-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st35-03",
+          "q": {
+            "id": "h5-st35-q1",
+            "zh": "小店什么时候开业？",
+            "words": [
+              "小|xiao3",
+              "店|dian4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "开业|kai1 ye4"
+            ],
+            "spoken": "xiao3/dian4/shen2 me5/shi2 hou5/kai1 ye4 ?",
+            "de": "Wann eröffnet der kleine Laden?"
+          },
+          "options": [
+            {
+              "id": "h5-st35-q1a",
+              "zh": "下个星期六早上八点。",
+              "words": [
+                "下|xia4",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "六|liu4",
+                "早上|zao3 shang5",
+                "八|ba1",
+                "点|dian3"
+              ],
+              "spoken": "xia4/ge5/xing1 qi1/liu4/zao3 shang5/ba1/dian3 .",
+              "de": "Nächsten Samstag um acht Uhr morgens."
+            },
+            {
+              "id": "h5-st35-q1b",
+              "zh": "下个星期一早上八点。",
+              "words": [
+                "下|xia4",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "一|yi1",
+                "早上|zao3 shang5",
+                "八|ba1",
+                "点|dian3"
+              ],
+              "spoken": "xia4/ge5/xing1 qi1/yi1/zao3 shang5/ba1/dian3 .",
+              "de": "Nächsten Montag um acht Uhr morgens."
+            },
+            {
+              "id": "h5-st35-q1c",
+              "zh": "这个星期六晚上八点。",
+              "words": [
+                "这个|zhe4 ge5",
+                "星期|xing1 qi1",
+                "六|liu4",
+                "晚上|wan3 shang5",
+                "八|ba1",
+                "点|dian3"
+              ],
+              "spoken": "zhe4 ge5/xing1 qi1/liu4/wan3 shang5/ba1/dian3 .",
+              "de": "Diesen Samstag um acht Uhr abends."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer macht die Baozi?",
+          "options": [
+            "Meister Ma, seit dreißig Jahren",
+            "der Ladenbesitzer selbst",
+            "eine große Fabrik"
+          ],
+          "answer": 0,
+          "at": "h5-st35-04"
+        },
+        {
+          "q": "Was bekommt jeder Gast am Eröffnungstag?",
+          "options": [
+            "einen Baozi umsonst",
+            "einen Luftballon",
+            "eine Blume"
+          ],
+          "answer": 0,
+          "at": "h5-st35-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st35-07",
+          "gap": 9,
+          "wrong": [
+            "标志|biao1 zhi4",
+            "形象|xing2 xiang4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st35-06",
+          "at": "h5-st35-09",
+          "q": {
+            "id": "h5-st35-q2",
+            "zh": "学生有什么优惠？",
+            "words": [
+              "学生|xue2 sheng1",
+              "有|you3",
+              "什么|shen2 me5",
+              "优惠|you1 hui4"
+            ],
+            "spoken": "xue2 sheng1/you3/shen2 me5/you1 hui4 ?",
+            "de": "Was bekommen Schüler zusätzlich?"
+          },
+          "options": [
+            {
+              "id": "h5-st35-q2a",
+              "zh": "买三个，送一个。",
+              "words": [
+                "买|mai3",
+                "三|san1",
+                "个|ge4",
+                "送|song4",
+                "一|yi1",
+                "个|ge4"
+              ],
+              "spoken": "mai3/san1/ge5 , song4/yi2/ge5 .",
+              "de": "Wer drei kauft, bekommt einen geschenkt."
+            },
+            {
+              "id": "h5-st35-q2b",
+              "zh": "每个包子一块钱。",
+              "words": [
+                "每|mei3",
+                "个|ge4",
+                "包子|bao1 zi5",
+                "一|yi1",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "mei3/ge5/bao1 zi5/yi2/kuai4/qian2 .",
+              "de": "Jeder Baozi kostet einen Yuan."
+            },
+            {
+              "id": "h5-st35-q2c",
+              "zh": "学生不用排队。",
+              "words": [
+                "学生|xue2 sheng1",
+                "不用|bu2 yong4",
+                "排队|pai2 dui4"
+              ],
+              "spoken": "xue2 sheng1/bu2 yong4/pai2 dui4 .",
+              "de": "Schüler müssen nicht anstehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was machen die Ehrengäste bei der Eröffnung?",
+          "options": [
+            "Sie schneiden das rote Papier am neuen Schild auf.",
+            "Sie singen ein Lied.",
+            "Sie verkaufen die ersten Baozi."
+          ],
+          "answer": 0,
+          "at": "h5-st35-09"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st35-10",
+          "q": {
+            "id": "h5-st35-q3",
+            "zh": "为什么要排队？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "要|yao4",
+              "排队|pai2 dui4"
+            ],
+            "spoken": "wei4 shen2 me5/yao4/pai2 dui4 ?",
+            "de": "Warum soll man sich anstellen?"
+          },
+          "options": [
+            {
+              "id": "h5-st35-q3a",
+              "zh": "店里地方不大，包子从窗台上卖。",
+              "words": [
+                "店|dian4",
+                "里|li3",
+                "地方|di4 fang5",
+                "不|bu4",
+                "大|da4",
+                "包子|bao1 zi5",
+                "从|cong2",
+                "窗台|chuang1 tai2",
+                "上|shang4",
+                "卖|mai4"
+              ],
+              "spoken": "dian4/li5/di4 fang5/bu2/da4 , bao1 zi5/cong2/chuang1 tai2/shang5/mai4 .",
+              "de": "Der Laden ist klein, die Baozi werden aus der Fensterbank verkauft."
+            },
+            {
+              "id": "h5-st35-q3b",
+              "zh": "因为包子很贵。",
+              "words": [
+                "因为|yin1 wei4",
+                "包子|bao1 zi5",
+                "很|hen3",
+                "贵|gui4"
+              ],
+              "spoken": "yin1 wei4/bao1 zi5/hen3/gui4 .",
+              "de": "Weil die Baozi teuer sind."
+            },
+            {
+              "id": "h5-st35-q3c",
+              "zh": "因为马师傅没有来。",
+              "words": [
+                "因为|yin1 wei4",
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "没有|mei2 you3",
+                "来|lai2"
+              ],
+              "spoken": "yin1 wei4/ma3/shi1 fu5/mei2 you3/lai2 .",
+              "de": "Weil Meister Ma nicht gekommen ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann schließt der Laden?",
+          "options": [
+            "wenn die Baozi ausverkauft sind",
+            "um acht Uhr abends",
+            "um halb sieben"
+          ],
+          "answer": 0,
+          "at": "h5-st35-11"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "折扣|zhe2 kou4",
+            "剪刀|jian3 dao1",
+            "嘉宾|jia1 bin1",
+            "开业|kai1 ye4"
           ]
         }
       ],
