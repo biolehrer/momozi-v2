@@ -3,7 +3,11 @@
   // Hanzi Writer selbst, Zeichen nach Zeichen, zusammen etwa 1,5 s (lib/stroke-pace.ts), und geht danach weich in die
   // Druckschrift über, die man überall sonst sieht. Das geschriebene Zeichen liegt dabei genau auf dem gedruckten
   // (Tintenrahmen beider Fassungen gemessen, lib/ink-fit.ts), damit nichts springt. Ein Tipp auf ein Zeichen schreibt
-  // es ruhig noch einmal (REPLAY), replayAll() (Pinsel-Taste in WordIntro) das ganze Wort. Mit „Töne farbig“ schreibt
+  // es ruhig noch einmal (REPLAY), replayAll() (Pinsel-Taste in WordIntro) das ganze Wort.
+  // Der Übergang ist ein Morph: Jeder geschriebene Strich verformt sich in sein Stück der Druckschrift (lib/ink-morph).
+  // Gerechnet wird er im Hintergrund, während sich das Zeichen schreibt; angezeigt mit WebGL über dem Kästchen. Geht er
+  // für ein Zeichen nicht sauber (die Rechnung prüft jedes Bild) oder ist er nicht rechtzeitig fertig, blendet das
+  // Zeichen wie früher über. Mit „Töne farbig“ schreibt
   // jedes Zeichen in der Farbe seines Tons. Bis es sich schreibt, steht nur sein grauer Umriss da, den die Striche dann
   // füllen; die Druckschrift erscheint erst am Ende. Ist in den Optionen „Strichfolge bei neuen Wörtern“ aus oder
   // „Bewegung reduzieren“ an, steht gleich die Druckschrift da; die Strichfolge kommt dann nur auf Tipp oder über die
@@ -24,6 +28,12 @@
   import { spokenNumeric } from '../../lib/pinyin/tone-shift'
   import { loadStrokes } from '../../lib/zeichen/strokes'
   import { settled } from '../../lib/page-motion'
+  import { FADE_MS } from '../../lib/motion'
+  import { requestMorph, type MorphFrames } from '../../lib/ink-morph/client'
+  import { MorphPlayer } from '../../lib/ink-morph/player'
+  import { MORPH_MS } from '../../lib/ink-morph/morph'
+  import { GRID, placeGrid, strokeMatrix, type Place } from '../../lib/ink-morph/place'
+  import type { Fit } from '../../lib/ink-fit'
 
   let {
     s,
@@ -45,6 +55,13 @@
   const WAIT_MS = 700
   /** so lange steht das fertig geschriebene Wort, bevor es in die Druckschrift übergeht (ms) */
   const HOLD_MS = 350
+  /** so lange darf der Morph nach dem Halten noch rechnen, sonst wird übergeblendet (ms) */
+  const MORPH_WAIT_MS = 800
+  /**
+   * Übergaben zwischen Hanzi Writer, Morph und Schrift: Je nach Gerät liegen die Fassungen um Bruchteile eines Pixels
+   * auseinander. Statt eines harten Wechsels blendet die neue erst darüber ein und die alte darunter aus.
+   */
+  const HANDOFF_MS = 60
 
   const isHan = (ch: string) => /\p{Script=Han}/u.test(ch)
   /** Schriftzeichen des Wortes; für ein anderes Wort legt WordIntro die Anzeige neu an ({#key}) */
@@ -73,6 +90,16 @@
   let usable = $state<boolean[]>(untrack(() => chars.map(() => false)))
   /** je Zeichen: Lage des geschriebenen Zeichens über dem gedruckten (CSS transform) */
   let fits = $state<string[]>(untrack(() => chars.map(() => '')))
+  /** je Zeichen: läuft gerade der Morph (geschriebene und gedruckte Fassung verdeckt)? */
+  let morphing = $state<boolean[]>(untrack(() => chars.map(() => false)))
+  /** je Zeichen: Druckschrift blendet kurz über dem letzten Morph-Bild ein (Ende des Morphs) */
+  let landing = $state<boolean[]>(untrack(() => chars.map(() => false)))
+
+  type Morph = { frames: MorphFrames; place: Place }
+  /** je Zeichen: vorbereiteter Morph und wofür er gilt (Größe, Schrift, Lage) */
+  let morphs: { key: string; job: Promise<Morph | null> }[] = []
+  /** laufende Anzeigen (zum Aufräumen) */
+  let shows: { i: number; cv: HTMLCanvasElement; player: MorphPlayer }[] = []
 
   const boxes: HTMLButtonElement[] = $state([])
   const prints: HTMLSpanElement[] = $state([])
@@ -96,6 +123,11 @@
 
   /** Tintenrahmen des gedruckten Zeichens `i` relativ zu seinem Kästchen (px), über die Schrift gemessen */
   function printInk(i: number): Box | null {
+    return printMetrics(i)?.ink ?? null
+  }
+
+  /** Tintenrahmen, Ursprung und Grundlinie des gedruckten Zeichens `i` im Kästchen, dazu die Schrift */
+  function printMetrics(i: number): { ink: Box; x: number; y: number; font: [string, string]; size: number } | null {
     const box = boxes[i]
     const print = prints[i]
     const base = bases[i]
@@ -112,12 +144,43 @@
     const m = ctx.measureText(chars[i])
     if (!(m.actualBoundingBoxLeft + m.actualBoundingBoxRight > 0 && m.actualBoundingBoxAscent + m.actualBoundingBoxDescent > 0)) return null
     const b = box.getBoundingClientRect()
+    const x = origin - b.left
+    const y = baseline - b.top
     return {
-      x0: origin - m.actualBoundingBoxLeft - b.left,
-      x1: origin + m.actualBoundingBoxRight - b.left,
-      y0: baseline - m.actualBoundingBoxAscent - b.top,
-      y1: baseline + m.actualBoundingBoxDescent - b.top,
+      ink: { x0: x - m.actualBoundingBoxLeft, x1: x + m.actualBoundingBoxRight, y0: y - m.actualBoundingBoxAscent, y1: y + m.actualBoundingBoxDescent },
+      x,
+      y,
+      font: [`${cs.fontStyle} ${cs.fontWeight}`, cs.fontFamily],
+      size: parseFloat(cs.fontSize),
     }
+  }
+
+  /**
+   * Morph für Zeichen `i` im Hintergrund vorbereiten: gedruckte Fassung ins Rechenraster zeichnen, geschriebene über die
+   * Lage, die die Karte ihr gibt (fit). Bleibt alles gleich (Antippen), gilt der alte weiter.
+   */
+  function prepareMorph(i: number, fit: Fit, size: number) {
+    const data = datas[i] as { strokes?: string[]; medians?: [number, number][][] } | null
+    const pm = printMetrics(i)
+    if (!data?.strokes || !data.medians || !pm || still()) return
+    const key = [size, pm.font, pm.size, pm.x, pm.y, fit.k, fit.tx, fit.ty].join('|')
+    if (morphs[i]?.key === key) return
+    const place = placeGrid(pm.ink, pm.size)
+    const cv = document.createElement('canvas')
+    cv.width = cv.height = GRID
+    const ctx = cv.getContext('2d', { willReadFrequently: true })
+    if (!ctx) return
+    const q = GRID / place.L
+    ctx.font = `${pm.font[0]} ${pm.size * q}px ${pm.font[1]}`
+    ctx.fillText(chars[i], (pm.x - place.x0) * q, (pm.y - place.y0) * q)
+    const px = ctx.getImageData(0, 0, GRID, GRID).data
+    const print = new Float32Array(GRID * GRID)
+    for (let k = 0; k < print.length; k++) print[k] = px[k * 4 + 3] / 255
+    const job = requestMorph({ S: GRID, strokes: data.strokes, medians: data.medians, m: strokeMatrix(fit, size, place), print }).then(
+      (frames) => (frames ? { frames, place } : null),
+      () => null,
+    )
+    morphs[i] = { key, job }
   }
 
   /** Zeichen `i` neu anlegen (leer mit Umriss, zum Schreiben im Tempo `pace`) und über das gedruckte legen */
@@ -134,6 +197,7 @@
     if (ink && target) {
       const f = fitInk(scaleBox(ink, size), target)
       fits[i] = `translate(${f.tx}px, ${f.ty}px) scale(${f.k})`
+      prepareMorph(i, f, size)
     } else fits[i] = `translate(0, ${(box.clientHeight - size) / 2}px)`
     const w = Writer.create(host, chars[i], {
       width: size,
@@ -175,6 +239,7 @@
    */
   async function write(order: number[], paceOf: (i: number) => StrokePace, ready?: (HanziWriter | null)[]) {
     const mine = ++run
+    stopShows()
     writing = true
     inked = chars.map((_, i) => order.includes(i) && usable[i])
     const ws = ready ?? order.map((i) => (usable[i] ? create(i, paceOf(i)) : null))
@@ -184,8 +249,113 @@
     }
     await sleep(HOLD_MS)
     if (destroyed || mine !== run) return
-    inked = chars.map(() => false)
+    await land(order, mine)
     writing = false
+  }
+
+  const rgbOf = (css: string): [number, number, number] => {
+    const m = css.match(/[\d.]+/g)?.map(Number) ?? []
+    return [m[0] ?? 0, m[1] ?? 0, m[2] ?? 0]
+  }
+
+  /** Morphs dieser Durchgänge aufräumen */
+  function stopShows() {
+    for (const s of shows) {
+      s.player.destroy()
+      s.cv.remove()
+      hosts[s.i]?.style.removeProperty('opacity')
+      prints[s.i]?.style.removeProperty('opacity')
+    }
+    shows = []
+    morphing = chars.map(() => false)
+    landing = chars.map(() => false)
+  }
+
+  /**
+   * Zeichen `order` von der geschriebenen in die gedruckte Fassung: alle gemeinsam als Morph, wo er fertig ist; sonst
+   * (oder bei „Bewegung reduzieren“) überblenden
+   */
+  async function land(order: number[], mine: number) {
+    const ready: { i: number; m: Morph }[] = []
+    if (!still()) {
+      const timeout = sleep(MORPH_WAIT_MS).then(() => null)
+      const got = await Promise.all(order.map((i) => (usable[i] && morphs[i] ? Promise.race([morphs[i].job, timeout]) : null)))
+      if (destroyed || mine !== run) return
+      got.forEach((m, k) => m && ready.push({ i: order[k], m }))
+    }
+    stopShows()
+    const dpr = Math.min(3, window.devicePixelRatio || 1)
+    const now = ready.flatMap(({ i, m }) => {
+      const box = boxes[i]
+      const print = prints[i]
+      const host = hosts[i]
+      if (!box || !print || !host) return []
+      const cv = document.createElement('canvas')
+      const { x0, y0, L } = m.place
+      // auf ganze Gerätepixel des Bildschirms legen, den Rest verschiebt der Player
+      const b = box.getBoundingClientRect()
+      const snapTo = (v: number, at: number) => Math.round((at + v) * dpr) / dpr - at
+      const left = snapTo(x0, b.left)
+      const top = snapTo(y0, b.top)
+      const side = Math.round(L * dpr) / dpr
+      cv.width = cv.height = Math.round(L * dpr)
+      cv.setAttribute('aria-hidden', 'true')
+      Object.assign(cv.style, {
+        position: 'absolute',
+        left: `${left}px`,
+        top: `${top}px`,
+        width: `${side}px`,
+        height: `${side}px`,
+        pointerEvents: 'none',
+        opacity: '0',
+      })
+      const player = MorphPlayer.create(cv, m.frames)
+      if (!player) return []
+      player.shift((left - x0) / L, (top - y0) / L)
+      box.append(cv)
+      shows.push({ i, cv, player })
+      const rgb = rgbOf(getComputedStyle(print).color)
+      player.draw(0, rgb)
+      return [{ i, cv, player, rgb, host, print }]
+    })
+    if (!now.length) return void (inked = chars.map(() => false))
+    // Ablauf in Bildern, damit jede Übergabe gleitet: Je nach Gerät liegen geschriebenes Zeichen, Morph und Schrift um
+    // Bruchteile eines Pixels auseinander. Darum blendet die neue Fassung jeweils erst darüber ein und die alte darunter
+    // aus; dazwischen läuft der Morph. Die übrigen Zeichen blenden wie bisher über.
+    const H = HANDOFF_MS
+    const T = [H, 2 * H, 2 * H + MORPH_MS, 2 * H + MORPH_MS + FADE_MS, 2 * H + MORPH_MS + 2 * FADE_MS]
+    const set = (el: HTMLElement, a: number) => (el.style.opacity = String(a))
+    let gone = false
+    let landed = false
+    const t0 = performance.now()
+    await new Promise<void>((done) => {
+      const step = (t: number) => {
+        if (destroyed || mine !== run) return done()
+        const e = t - t0
+        const k = (from: number, len: number) => Math.min(1, Math.max(0, (e - from) / len))
+        if (!gone && e >= T[0]) {
+          gone = true
+          morphing = chars.map((_, i) => now.some((r) => r.i === i))
+          inked = chars.map(() => false)
+        }
+        if (!landed && e >= T[2]) {
+          landed = true
+          landing = chars.map((_, i) => now.some((r) => r.i === i))
+          morphing = chars.map(() => false)
+        }
+        for (const r of now) {
+          set(r.cv, k(0, H) * (1 - k(T[3], FADE_MS)))
+          set(r.host, 1 - k(T[0], H))
+          set(r.print, k(T[2], FADE_MS))
+          r.player.draw(k(T[1], MORPH_MS), r.rgb)
+        }
+        if (e < T[4]) requestAnimationFrame(step)
+        else done()
+      }
+      requestAnimationFrame(step)
+    })
+    if (mine !== run) return
+    stopShows()
   }
 
   onMount(() => {
@@ -220,6 +390,7 @@
   onDestroy(() => {
     destroyed = true
     run++
+    stopShows()
     for (const w of writers) w?.cancelQuiz()
   })
 
@@ -255,6 +426,8 @@
           <button
             class="ch"
             class:inked={inked[i]}
+            class:morphing={morphing[i]}
+            class:landing={landing[i]}
             bind:this={boxes[i]}
             aria-label="Strichfolge von {ch} abspielen"
             title="Strichfolge abspielen"
@@ -343,6 +516,19 @@
   .ch.inked .host {
     opacity: 1;
     transition-duration: 0.12s;
+  }
+  /* Morph (lib/ink-morph): Die Deckkraft der Fassungen setzt der Ablauf Bild für Bild, die Schrift liegt am Ende oben */
+  .ch.morphing .print,
+  .ch.morphing .host,
+  .ch.landing .print {
+    transition: none;
+  }
+  .ch.morphing .print {
+    opacity: 0;
+  }
+  .ch.landing .print {
+    position: relative;
+    z-index: 1;
   }
   /* Bedeutung des Teils: höchstens so breit wie seine Zeichen, sonst umbrechen */
   .part-de {
