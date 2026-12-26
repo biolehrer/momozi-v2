@@ -20372,6 +20372,1058 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc22",
+      "title": "Alt und neu",
+      "scene": "Haoran und Xinyi haben Haorans Vater als Gast eingeladen, der nicht gern redet.",
+      "speakers": {
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "baba": {
+          "name": "叔叔",
+          "de": "Haorans Vater",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc22-01",
+          "who": "haoran",
+          "zh": "大家好，欢迎收听我们的播客！我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Haoran.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Haoran."
+        },
+        {
+          "id": "h5-pc22-02",
+          "who": "xinyi",
+          "zh": "我是欣怡。今天的节目有点儿特别，我们请来了一位客人：浩然的爸爸！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "有点儿|you3 dian3 r5",
+            "特别|te4 bie2",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "客人|ke4 ren2",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 . jin1 tian1/de5/jie2 mu4/you2 dian3 r5/te4 bie2 , wo3 men5/qing3/lai2/le5/yi2/wei4/ke4 ren2 : hao4 ran2/de5/ba4 ba5 !",
+          "de": "Ich bin Xinyi. Die Sendung heute ist etwas Besonderes, wir haben einen Gast eingeladen: Haorans Vater!",
+          "lit": "Ich bin Xinyi. Das heutige Programm ist ein bisschen besonders, wir haben einen Gast eingeladen: Haorans Vater!"
+        },
+        {
+          "id": "h5-pc22-03",
+          "who": "baba",
+          "zh": "嗯，大家好。",
+          "words": [
+            "嗯|ng4",
+            "大家|da4 jia1",
+            "好|hao3"
+          ],
+          "spoken": "ng4 , da4 jia1/hao3 .",
+          "de": "Hm, hallo zusammen.",
+          "lit": "Hm, hallo alle."
+        },
+        {
+          "id": "h5-pc22-04",
+          "who": "xinyi",
+          "zh": "叔叔，您好！听说您开了二十多年出租车，北京的路您一定都很熟吧？",
+          "words": [
+            "叔叔|shu1 shu5",
+            "您|nin2",
+            "好|hao3",
+            "听说|ting1 shuo1",
+            "您|nin2",
+            "开|kai1",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "年|nian2",
+            "出租车|chu1 zu1 che1",
+            "北京|bei3 jing1",
+            "的|de5",
+            "路|lu4",
+            "您|nin2",
+            "一定|yi2 ding4",
+            "都|dou1",
+            "很|hen3",
+            "熟|shu2",
+            "吧|ba5"
+          ],
+          "spoken": "shu1 shu5 , nin2/hao3 ! ting1 shuo1/nin2/kai1/le5/er4/shi2/duo1/nian2/chu1 zu1 che1 , bei3 jing1/de5/lu4/nin2/yi2 ding4/dou1/hen3/shu2/ba5 ?",
+          "de": "Guten Tag! Sie fahren ja seit über zwanzig Jahren Taxi, da kennen Sie sicher alle Straßen in Peking?",
+          "lit": "Onkel, guten Tag! Ich habe gehört, Sie fahren seit über zwanzig Jahren Taxi, die Straßen Pekings kennen Sie bestimmt alle gut, oder?"
+        },
+        {
+          "id": "h5-pc22-05",
+          "who": "baba",
+          "zh": "还行。",
+          "words": [
+            "还|hai2",
+            "行|xing2"
+          ],
+          "spoken": "hai2/xing2 .",
+          "de": "Geht so.",
+          "lit": "Geht noch."
+        },
+        {
+          "id": "h5-pc22-06",
+          "who": "haoran",
+          "zh": "我爸爸就是这样，不爱说话。今天他能来，已经很不容易了。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "就是|jiu4 shi4",
+            "这样|zhe4 yang4",
+            "不|bu4",
+            "爱|ai4",
+            "说话|shuo1 hua4",
+            "今天|jin1 tian1",
+            "他|ta1",
+            "能|neng2",
+            "来|lai2",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "不|bu4",
+            "容易|rong2 yi4",
+            "了|le5"
+          ],
+          "spoken": "wo3/ba4 ba5/jiu4 shi4/zhe4 yang4 , bu2/ai4/shuo1 hua4 . jin1 tian1/ta1/neng2/lai2 , yi3 jing1/hen3/bu4/rong2 yi4/le5 .",
+          "de": "So ist mein Vater, er redet nicht gern. Dass er heute gekommen ist, ist schon viel.",
+          "lit": "Mein Papa ist eben so, er spricht nicht gern. Dass er heute kommen konnte, ist schon gar nicht leicht gewesen."
+        },
+        {
+          "id": "h5-pc22-07",
+          "who": "xinyi",
+          "zh": "那我们先聊聊你们的胡同吧。最近社区里有一个大工程，是吗？",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "先|xian1",
+            "聊|liao2",
+            "聊|liao2",
+            "你们|ni3 men5",
+            "的|de5",
+            "胡同|hu2 tong4",
+            "吧|ba5",
+            "最近|zui4 jin4",
+            "社区|she4 qu1",
+            "里|li3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "工程|gong1 cheng2",
+            "是|shi4",
+            "吗|ma5"
+          ],
+          "spoken": "na4/wo3 men5/xian1/liao2/liao2/ni3 men5/de5/hu2 tong4/ba5 . zui4 jin4/she4 qu1/li5/you3/yi2/ge5/da4/gong1 cheng2 , shi4/ma5 ?",
+          "de": "Dann reden wir zuerst über eure Gasse. Im Viertel gibt es gerade ein großes Bauprojekt, oder?",
+          "lit": "Dann plaudern wir zuerst über euren Hutong. In letzter Zeit gibt es im Wohnviertel ein großes Projekt, stimmt’s?"
+        },
+        {
+          "id": "h5-pc22-08",
+          "who": "haoran",
+          "zh": "对。水管、电和电话的线路都要放到地下，胡同口的小广场下面还要建一个地下停车场。",
+          "words": [
+            "对|dui4",
+            "水|shui3",
+            "管|guan3",
+            "电|dian4",
+            "和|he2",
+            "电话|dian4 hua4",
+            "的|de5",
+            "线路|xian4 lu4",
+            "都|dou1",
+            "要|yao4",
+            "放|fang4",
+            "到|dao4",
+            "地下|di4 xia4",
+            "胡同|hu2 tong4",
+            "口|kou3",
+            "的|de5",
+            "小|xiao3",
+            "广场|guang3 chang3",
+            "下面|xia4 mian4",
+            "还|hai2",
+            "要|yao4",
+            "建|jian4",
+            "一|yi1",
+            "个|ge4",
+            "地下|di4 xia4",
+            "停车场|ting2 che1 chang3"
+          ],
+          "spoken": "dui4 . shui2/guan3 , dian4/he2/dian4 hua4/de5/xian4 lu4/dou1/yao4/fang4/dao4/di4 xia4 , hu2 tong4/kou3/de5/xiao2/guang2 chang3/xia4 mian5/hai2/yao4/jian4/yi2/ge5/di4 xia4/ting2 che1 chang3 .",
+          "de": "Ja. Wasser-, Strom- und Telefonleitungen kommen unter die Erde, und unter dem kleinen Platz am Eingang der Gasse wird eine Tiefgarage gebaut.",
+          "lit": "Ja. Wasserrohre, Strom- und Telefonleitungen sollen alle unter die Erde, unter dem kleinen Platz am Hutong-Eingang soll noch eine Tiefgarage gebaut werden."
+        },
+        {
+          "id": "h5-pc22-09",
+          "who": "xinyi",
+          "zh": "那胡同会不会变成大厦？",
+          "words": [
+            "那|na4",
+            "胡同|hu2 tong4",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "变成|bian4 cheng2",
+            "大厦|da4 sha4"
+          ],
+          "spoken": "na4/hu2 tong4/hui4/bu5/hui4/bian4 cheng2/da4 sha4 ?",
+          "de": "Werden aus den Gassen dann Hochhäuser?",
+          "lit": "Wird der Hutong dann zu Hochhäusern?"
+        },
+        {
+          "id": "h5-pc22-10",
+          "who": "haoran",
+          "zh": "不会。房子外部的风格不变，还是灰色的墙、红色的门，变的是房子内部。",
+          "words": [
+            "不|bu4",
+            "会|hui4",
+            "房子|fang2 zi5",
+            "外部|wai4 bu4",
+            "的|de5",
+            "风格|feng1 ge2",
+            "不|bu4",
+            "变|bian4",
+            "还是|hai2 shi5",
+            "灰色|hui1 se4",
+            "的|de5",
+            "墙|qiang2",
+            "红色|hong2 se4",
+            "的|de5",
+            "门|men2",
+            "变|bian4",
+            "的|de5",
+            "是|shi4",
+            "房子|fang2 zi5",
+            "内部|nei4 bu4"
+          ],
+          "spoken": "bu2/hui4 . fang2 zi5/wai4 bu4/de5/feng1 ge2/bu2/bian4 , hai2 shi5/hui1 se4/de5/qiang2 , hong2 se4/de5/men2 , bian4/de5/shi4/fang2 zi5/nei4 bu4 .",
+          "de": "Nein. Außen bleibt der Stil der Häuser gleich, graue Mauern, rote Tore; was sich ändert, ist das Innere.",
+          "lit": "Nein. Der Stil des Äußeren der Häuser ändert sich nicht, es sind weiter graue Mauern und rote Tore, was sich ändert, ist das Innere der Häuser."
+        },
+        {
+          "id": "h5-pc22-11",
+          "who": "xinyi",
+          "zh": "叔叔，您觉得这个计划怎么样？",
+          "words": [
+            "叔叔|shu1 shu5",
+            "您|nin2",
+            "觉得|jue2 de5",
+            "这个|zhe4 ge5",
+            "计划|ji4 hua4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "shu1 shu5 , nin2/jue2 de5/zhe4 ge5/ji4 hua4/zen3 me5 yang4 ?",
+          "de": "Was halten Sie von diesem Plan?",
+          "lit": "Onkel, wie finden Sie diesen Plan?"
+        },
+        {
+          "id": "h5-pc22-12",
+          "who": "baba",
+          "zh": "挺好。",
+          "words": [
+            "挺|ting3",
+            "好|hao3"
+          ],
+          "spoken": "ting2/hao3 .",
+          "de": "Ganz gut.",
+          "lit": "Ziemlich gut."
+        },
+        {
+          "id": "h5-pc22-13",
+          "who": "haoran",
+          "zh": "可是一开始他特别反对！按照最早的计划，水管要从我们院子中间过去，院子要缩小一米，那棵老树也要移走。",
+          "words": [
+            "可是|ke3 shi4",
+            "一|yi1",
+            "开始|kai1 shi3",
+            "他|ta1",
+            "特别|te4 bie2",
+            "反对|fan3 dui4",
+            "按照|an4 zhao4",
+            "最|zui4",
+            "早|zao3",
+            "的|de5",
+            "计划|ji4 hua4",
+            "水|shui3",
+            "管|guan3",
+            "要|yao4",
+            "从|cong2",
+            "我们|wo3 men5",
+            "院子|yuan4 zi5",
+            "中间|zhong1 jian1",
+            "过去|guo4 qu4",
+            "院子|yuan4 zi5",
+            "要|yao4",
+            "缩小|suo1 xiao3",
+            "一|yi1",
+            "米|mi3",
+            "那|na4",
+            "棵|ke1",
+            "老|lao3",
+            "树|shu4",
+            "也|ye3",
+            "要|yao4",
+            "移|yi2",
+            "走|zou3"
+          ],
+          "spoken": "ke3 shi4/yi4/kai1 shi3/ta1/te4 bie2/fan3 dui4 ! an4 zhao4/zui4/zao3/de5/ji4 hua4 , shui2/guan3/yao4/cong2/wo3 men5/yuan4 zi5/zhong1 jian1/guo4 qu5 , yuan4 zi5/yao4/suo1 xiao3/yi4/mi3 , na4/ke1/lao3/shu4/ye3/yao4/yi2/zou3 .",
+          "de": "Aber am Anfang war er total dagegen! Nach dem ersten Plan sollte die Leitung mitten durch unseren Hof gehen, der Hof einen Meter kleiner werden und der alte Baum weg.",
+          "lit": "Aber am Anfang war er besonders dagegen! Nach dem frühesten Plan sollte das Wasserrohr durch die Mitte unseres Hofes gehen, der Hof um einen Meter verkleinert und jener alte Baum wegversetzt werden."
+        },
+        {
+          "id": "h5-pc22-14",
+          "who": "xinyi",
+          "zh": "我听说，那棵树跟叔叔一样大？",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "那|na4",
+            "棵|ke1",
+            "树|shu4",
+            "跟|gen1",
+            "叔叔|shu1 shu5",
+            "一样|yi2 yang4",
+            "大|da4"
+          ],
+          "spoken": "wo3/ting1 shuo1 , na4/ke1/shu4/gen1/shu1 shu5/yi2 yang4/da4 ?",
+          "de": "Ich habe gehört, der Baum ist so alt wie Sie?",
+          "lit": "Ich habe gehört, jener Baum ist gleich alt wie Onkel?"
+        },
+        {
+          "id": "h5-pc22-15",
+          "who": "baba",
+          "zh": "对。",
+          "words": [
+            "对|dui4"
+          ],
+          "spoken": "dui4 .",
+          "de": "Ja.",
+          "lit": "Richtig."
+        },
+        {
+          "id": "h5-pc22-16",
+          "who": "haoran",
+          "zh": "是我爷爷种的，就在我爸爸出生的那年。所以开会的时候，我爸爸一直不说话，最后只说了一个字：不。",
+          "words": [
+            "是|shi4",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "种|zhong4",
+            "的|de5",
+            "就|jiu4",
+            "在|zai4",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "出生|chu1 sheng1",
+            "的|de5",
+            "那|na4",
+            "年|nian2",
+            "所以|suo3 yi3",
+            "开会|kai1 hui4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "一直|yi4 zhi2",
+            "不|bu4",
+            "说话|shuo1 hua4",
+            "最后|zui4 hou4",
+            "只|zhi3",
+            "说|shuo1",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "不|bu4"
+          ],
+          "spoken": "shi4/wo3/ye2 ye5/zhong4/de5 , jiu4/zai4/wo3/ba4 ba5/chu1 sheng1/de5/na4/nian2 . suo2 yi3/kai1 hui4/de5/shi2 hou5 , wo3/ba4 ba5/yi4 zhi2/bu4/shuo1 hua4 , zui4 hou4/zhi3/shuo1/le5/yi2/ge5/zi4 : bu4 .",
+          "de": "Mein Großvater hat ihn gepflanzt, in dem Jahr, als mein Vater geboren wurde. Deshalb hat mein Vater auf der Versammlung die ganze Zeit geschwiegen und am Ende nur ein Wort gesagt: Nein.",
+          "lit": "Mein Großvater hat ihn gepflanzt, gerade in dem Jahr, als mein Papa geboren wurde. Deshalb sprach mein Papa bei der Versammlung die ganze Zeit nicht, am Ende sagte er nur ein Zeichen: Nein."
+        },
+        {
+          "id": "h5-pc22-17",
+          "who": "xinyi",
+          "zh": "那后来是怎么解决的？",
+          "words": [
+            "那|na4",
+            "后来|hou4 lai2",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "解决|jie3 jue2",
+            "的|de5"
+          ],
+          "spoken": "na4/hou4 lai2/shi4/zen3 me5/jie3 jue2/de5 ?",
+          "de": "Und wie wurde das dann gelöst?",
+          "lit": "Wie wurde es danach gelöst?"
+        },
+        {
+          "id": "h5-pc22-18",
+          "who": "haoran",
+          "zh": "我想了一个办法：让水管沿着墙走，绕过大树。线路要延长两米，可是院子一点儿也不用缩小。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "办法|ban4 fa3",
+            "让|rang4",
+            "水|shui3",
+            "管|guan3",
+            "沿|yan2",
+            "着|zhe5",
+            "墙|qiang2",
+            "走|zou3",
+            "绕|rao4",
+            "过|guo4",
+            "大|da4",
+            "树|shu4",
+            "线路|xian4 lu4",
+            "要|yao4",
+            "延长|yan2 chang2",
+            "两|liang3",
+            "米|mi3",
+            "可是|ke3 shi4",
+            "院子|yuan4 zi5",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不用|bu2 yong4",
+            "缩小|suo1 xiao3"
+          ],
+          "spoken": "wo2/xiang3/le5/yi2/ge5/ban4 fa3 : rang4/shui2/guan3/yan2/zhe5/qiang2/zou3 , rao4/guo4/da4/shu4 . xian4 lu4/yao4/yan2 chang2/liang2/mi3 , ke3 shi4/yuan4 zi5/yi4 dian2 r5/ye3/bu2 yong4/suo1 xiao3 .",
+          "de": "Ich hatte eine Idee: Die Leitung läuft an der Mauer entlang um den Baum herum. Sie wird zwei Meter länger, aber der Hof muss kein bisschen kleiner werden.",
+          "lit": "Ich habe mir eine Methode ausgedacht: das Wasserrohr an der Mauer entlang gehen lassen und den großen Baum umgehen. Die Leitung muss um zwei Meter verlängert werden, aber der Hof muss kein bisschen verkleinert werden."
+        },
+        {
+          "id": "h5-pc22-19",
+          "who": "xinyi",
+          "zh": "好办法！工程师同意了吗？",
+          "words": [
+            "好|hao3",
+            "办法|ban4 fa3",
+            "工程师|gong1 cheng2 shi1",
+            "同意|tong2 yi4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "hao3/ban4 fa3 ! gong1 cheng2 shi1/tong2 yi4/le5/ma5 ?",
+          "de": "Gute Idee! Hat die Ingenieurin zugestimmt?",
+          "lit": "Gute Methode! Hat die Ingenieurin zugestimmt?"
+        },
+        {
+          "id": "h5-pc22-20",
+          "who": "haoran",
+          "zh": "同意了。二十八号晚上，居民和区里签了协议，十月十五号开始实施。我们家在第三个区域，明年春天才开始。",
+          "words": [
+            "同意|tong2 yi4",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "八|ba1",
+            "号|hao4",
+            "晚上|wan3 shang5",
+            "居民|ju1 min2",
+            "和|he2",
+            "区|qu1",
+            "里|li3",
+            "签|qian1",
+            "了|le5",
+            "协议|xie2 yi4",
+            "十|shi2",
+            "月|yue4",
+            "十|shi2",
+            "五|wu3",
+            "号|hao4",
+            "开始|kai1 shi3",
+            "实施|shi2 shi1",
+            "我们|wo3 men5",
+            "家|jia1",
+            "在|zai4",
+            "第|di4",
+            "三|san1",
+            "个|ge4",
+            "区域|qu1 yu4",
+            "明年|ming2 nian2",
+            "春天|chun1 tian1",
+            "才|cai2",
+            "开始|kai1 shi3"
+          ],
+          "spoken": "tong2 yi4/le5 . er4/shi2/ba1/hao4/wan3 shang5 , ju1 min2/he2/qu1/li3/qian1/le5/xie2 yi4 , shi2/yue4/shi2/wu3/hao4/kai1 shi3/shi2 shi1 . wo3 men5/jia1/zai4/di4/san1/ge5/qu1 yu4 , ming2 nian2/chun1 tian1/cai2/kai1 shi3 .",
+          "de": "Ja. Am Abend des 28. haben die Bewohner und der Bezirk eine Vereinbarung unterschrieben, ab dem 15. Oktober wird sie umgesetzt. Wir sind im dritten Abschnitt, bei uns geht es erst im Frühling los.",
+          "lit": "Hat zugestimmt. Am Abend des 28. haben Bewohner und Bezirk eine Vereinbarung unterschrieben, ab dem 15. Oktober wird sie umgesetzt. Unsere Familie ist im dritten Bereich, erst im Frühling nächsten Jahres fängt es an."
+        },
+        {
+          "id": "h5-pc22-21",
+          "who": "xinyi",
+          "zh": "叔叔，签完协议，您说了什么？",
+          "words": [
+            "叔叔|shu1 shu5",
+            "签|qian1",
+            "完|wan2",
+            "协议|xie2 yi4",
+            "您|nin2",
+            "说|shuo1",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "shu1 shu5 , qian1/wan2/xie2 yi4 , nin2/shuo1/le5/shen2 me5 ?",
+          "de": "Was haben Sie nach der Unterschrift gesagt?",
+          "lit": "Onkel, nachdem die Vereinbarung unterschrieben war, was haben Sie gesagt?"
+        },
+        {
+          "id": "h5-pc22-22",
+          "who": "baba",
+          "zh": "谢谢。",
+          "words": [
+            "谢谢|xie4 xie5"
+          ],
+          "spoken": "xie4 xie5 .",
+          "de": "Danke."
+        },
+        {
+          "id": "h5-pc22-23",
+          "who": "haoran",
+          "zh": "就这两个字！工程师笑着说：您应该谢谢您儿子。",
+          "words": [
+            "就|jiu4",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "字|zi4",
+            "工程师|gong1 cheng2 shi1",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "您|nin2",
+            "应该|ying1 gai1",
+            "谢谢|xie4 xie5",
+            "您|nin2",
+            "儿子|er2 zi5"
+          ],
+          "spoken": "jiu4/zhe4/liang3/ge5/zi4 ! gong1 cheng2 shi1/xiao4/zhe5/shuo1 : nin2/ying1 gai1/xie4 xie5/nin2/er2 zi5 .",
+          "de": "Nur dieses eine Wort! Die Ingenieurin hat gelacht: „Bedanken Sie sich bei Ihrem Sohn.“",
+          "lit": "Nur diese zwei Zeichen! Die Ingenieurin sagte lachend, Sie sollten Ihrem Sohn danken."
+        },
+        {
+          "id": "h5-pc22-24",
+          "who": "xinyi",
+          "zh": "我觉得这次能成功，是因为双方都愿意沟通，也愿意合作。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "次|ci4",
+            "能|neng2",
+            "成功|cheng2 gong1",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "双方|shuang1 fang1",
+            "都|dou1",
+            "愿意|yuan4 yi4",
+            "沟通|gou1 tong1",
+            "也|ye3",
+            "愿意|yuan4 yi4",
+            "合作|he2 zuo4"
+          ],
+          "spoken": "wo3/jue2 de5/zhe4/ci4/neng2/cheng2 gong1 , shi4/yin1 wei4/shuang1 fang1/dou1/yuan4 yi4/gou1 tong1 , ye3/yuan4 yi4/he2 zuo4 .",
+          "de": "Ich glaube, es hat diesmal geklappt, weil beide Seiten reden und zusammenarbeiten wollten.",
+          "lit": "Ich finde, dass es diesmal gelingen konnte, liegt daran, dass beide Seiten kommunizieren wollten und auch zusammenarbeiten wollten."
+        },
+        {
+          "id": "h5-pc22-25",
+          "who": "haoran",
+          "zh": "是啊。我爸爸平时不爱说话，可是跟邻居们处得特别好。王大妈说，我们社区最大的特色就是大家都认识。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "平时|ping2 shi2",
+            "不|bu4",
+            "爱|ai4",
+            "说话|shuo1 hua4",
+            "可是|ke3 shi4",
+            "跟|gen1",
+            "邻居|lin2 ju1",
+            "们|men5",
+            "处|chu3",
+            "得|de5",
+            "特别|te4 bie2",
+            "好|hao3",
+            "王|wang2",
+            "大妈|da4 ma1",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "社区|she4 qu1",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "特色|te4 se4",
+            "就是|jiu4 shi4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "认识|ren4 shi5"
+          ],
+          "spoken": "shi4/a5 . wo3/ba4 ba5/ping2 shi2/bu2/ai4/shuo1 hua4 , ke3 shi4/gen1/lin2 ju1/men5/chu3/de5/te4 bie2/hao3 . wang2/da4 ma1/shuo1 , wo3 men5/she4 qu1/zui4/da4/de5/te4 se4/jiu4 shi4/da4 jia1/dou1/ren4 shi5 .",
+          "de": "Genau. Mein Vater redet sonst nicht gern, aber mit den Nachbarn kommt er besonders gut aus. Tante Wang sagt, das Besondere an unserem Viertel ist, dass sich alle kennen.",
+          "lit": "Ja. Mein Papa spricht gewöhnlich nicht gern, aber mit den Nachbarn kommt er besonders gut aus. Tante Wang sagt, die größte Besonderheit unseres Wohnviertels ist, dass sich alle kennen."
+        },
+        {
+          "id": "h5-pc22-26",
+          "who": "xinyi",
+          "zh": "最后，叔叔，您还有什么想跟大家说的吗？",
+          "words": [
+            "最后|zui4 hou4",
+            "叔叔|shu1 shu5",
+            "您|nin2",
+            "还|hai2",
+            "有|you3",
+            "什么|shen2 me5",
+            "想|xiang3",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "说|shuo1",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "zui4 hou4 , shu1 shu5 , nin2/hai2/you3/shen2 me5/xiang3/gen1/da4 jia1/shuo1/de5/ma5 ?",
+          "de": "Zum Schluss: Möchten Sie unseren Hörern noch etwas sagen?",
+          "lit": "Zuletzt, Onkel, haben Sie noch etwas, das Sie allen sagen möchten?"
+        },
+        {
+          "id": "h5-pc22-27",
+          "who": "baba",
+          "zh": "我从出生就住在这个院子里。北京一年比一年现代化，大厦一座比一座高，这是好事；可是老的东西一旦没有了，就再也回不来了。所以新的要建，老的也要留着，就像我们院子里的那棵树：树在，院子就在；院子在，家就在。",
+          "words": [
+            "我|wo3",
+            "从|cong2",
+            "出生|chu1 sheng1",
+            "就|jiu4",
+            "住|zhu4",
+            "在|zai4",
+            "这个|zhe4 ge5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "北京|bei3 jing1",
+            "一|yi1",
+            "年|nian2",
+            "比|bi3",
+            "一|yi1",
+            "年|nian2",
+            "现代化|xian4 dai4 hua4",
+            "大厦|da4 sha4",
+            "一|yi1",
+            "座|zuo4",
+            "比|bi3",
+            "一|yi1",
+            "座|zuo4",
+            "高|gao1",
+            "这|zhe4",
+            "是|shi4",
+            "好|hao3",
+            "事|shi4",
+            "可是|ke3 shi4",
+            "老|lao3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "一旦|yi2 dan4",
+            "没有|mei2 you3",
+            "了|le5",
+            "就|jiu4",
+            "再|zai4",
+            "也|ye3",
+            "回|hui2",
+            "不|bu4",
+            "来|lai2",
+            "了|le5",
+            "所以|suo3 yi3",
+            "新|xin1",
+            "的|de5",
+            "要|yao4",
+            "建|jian4",
+            "老|lao3",
+            "的|de5",
+            "也|ye3",
+            "要|yao4",
+            "留|liu2",
+            "着|zhe5",
+            "就|jiu4",
+            "像|xiang4",
+            "我们|wo3 men5",
+            "院子|yuan4 zi5",
+            "里|li3",
+            "的|de5",
+            "那|na4",
+            "棵|ke1",
+            "树|shu4",
+            "树|shu4",
+            "在|zai4",
+            "院子|yuan4 zi5",
+            "就|jiu4",
+            "在|zai4",
+            "院子|yuan4 zi5",
+            "在|zai4",
+            "家|jia1",
+            "就|jiu4",
+            "在|zai4"
+          ],
+          "spoken": "wo3/cong2/chu1 sheng1/jiu4/zhu4/zai4/zhe4 ge5/yuan4 zi5/li5 . bei3 jing1/yi4/nian2/bi3/yi4/nian2/xian4 dai4 hua4 , da4 sha4/yi2/zuo4/bi3/yi2/zuo4/gao1 , zhe4/shi4/hao3/shi4 ; ke3 shi4/lao3/de5/dong1 xi5/yi2 dan4/mei2 you3/le5 , jiu4/zai4/ye3/hui2/bu4/lai2/le5 . suo2 yi3/xin1/de5/yao4/jian4 , lao3/de5/ye3/yao4/liu2/zhe5 , jiu4/xiang4/wo3 men5/yuan4 zi5/li5/de5/na4/ke1/shu4 : shu4/zai4 , yuan4 zi5/jiu4/zai4 ; yuan4 zi5/zai4 , jia1/jiu4/zai4 .",
+          "de": "Ich wohne seit meiner Geburt in diesem Hof. Peking wird jedes Jahr moderner, die Hochhäuser werden immer höher, das ist gut; aber wenn etwas Altes einmal weg ist, kommt es nie wieder zurück. Deshalb soll man Neues bauen und Altes behalten, so wie den Baum in unserem Hof: Solange der Baum steht, gibt es den Hof; solange es den Hof gibt, gibt es unser Zuhause.",
+          "lit": "Ich wohne seit der Geburt in diesem Hof. Peking wird ein Jahr moderner als das andere, die Hochhäuser eins höher als das andere, das ist eine gute Sache; aber sobald alte Dinge nicht mehr da sind, kommen sie nie mehr zurück. Darum muss Neues gebaut werden, und Altes muss auch behalten werden, genau wie jener Baum in unserem Hof: Ist der Baum da, ist der Hof da; ist der Hof da, ist das Zuhause da."
+        },
+        {
+          "id": "h5-pc22-28",
+          "who": "xinyi",
+          "zh": "叔叔，您说得真好！",
+          "words": [
+            "叔叔|shu1 shu5",
+            "您|nin2",
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "shu1 shu5 , nin2/shuo1/de5/zhen1/hao3 !",
+          "de": "Das haben Sie wunderbar gesagt!",
+          "lit": "Onkel, Sie haben wirklich gut gesprochen!"
+        },
+        {
+          "id": "h5-pc22-29",
+          "who": "haoran",
+          "zh": "爸爸，这是您今天说得最多的一次！好了，今天的节目就到这里，谢谢大家收听，我们下次见！",
+          "words": [
+            "爸爸|ba4 ba5",
+            "这|zhe4",
+            "是|shi4",
+            "您|nin2",
+            "今天|jin1 tian1",
+            "说|shuo1",
+            "得|de5",
+            "最|zui4",
+            "多|duo1",
+            "的|de5",
+            "一|yi1",
+            "次|ci4",
+            "好|hao3",
+            "了|le5",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "就|jiu4",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "ba4 ba5 , zhe4/shi4/nin2/jin1 tian1/shuo1/de5/zui4/duo1/de5/yi2/ci4 ! hao3/le5 , jin1 tian1/de5/jie2 mu4/jiu4/dao4/zhe4 li5 , xie4 xie5/da4 jia1/shou1 ting1 , wo3 men5/xia4/ci4/jian4 !",
+          "de": "Papa, so viel hast du heute noch nicht auf einmal gesagt! So, das war unsere Sendung für heute. Danke fürs Zuhören, bis zum nächsten Mal!",
+          "lit": "Papa, das ist das Mal, an dem du heute am meisten gesprochen hast! Gut, das heutige Programm endet hier, danke allen fürs Zuhören, bis zum nächsten Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer ist heute Gast im Podcast?",
+          "options": [
+            "Haorans Vater",
+            "die Ingenieurin",
+            "Tante Wang"
+          ],
+          "answer": 0,
+          "at": "h5-pc22-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc22-04",
+          "q": {
+            "id": "h5-pc22-q1",
+            "zh": "浩然的爸爸做什么工作？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "爸爸|ba4 ba5",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "工作|gong1 zuo4"
+            ],
+            "spoken": "hao4 ran2/de5/ba4 ba5/zuo4/shen2 me5/gong1 zuo4 ?",
+            "de": "Was ist Haorans Vater von Beruf?"
+          },
+          "options": [
+            {
+              "id": "h5-pc22-q1a",
+              "zh": "他开出租车。",
+              "words": [
+                "他|ta1",
+                "开|kai1",
+                "出租车|chu1 zu1 che1"
+              ],
+              "spoken": "ta1/kai1/chu1 zu1 che1 .",
+              "de": "Er fährt Taxi."
+            },
+            {
+              "id": "h5-pc22-q1b",
+              "zh": "他是工程师。",
+              "words": [
+                "他|ta1",
+                "是|shi4",
+                "工程师|gong1 cheng2 shi1"
+              ],
+              "spoken": "ta1/shi4/gong1 cheng2 shi1 .",
+              "de": "Er ist Ingenieur."
+            },
+            {
+              "id": "h5-pc22-q1c",
+              "zh": "他在社区工作。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "社区|she4 qu1",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "ta1/zai4/she4 qu1/gong1 zuo4 .",
+              "de": "Er arbeitet im Wohnviertel."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kommt unter den kleinen Platz am Eingang der Gasse?",
+          "options": [
+            "eine Tiefgarage",
+            "ein Supermarkt",
+            "eine U-Bahn-Station"
+          ],
+          "answer": 0,
+          "at": "h5-pc22-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc22-10",
+          "gap": 5,
+          "wrong": [
+            "区域|qu1 yu4",
+            "协议|xie2 yi4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc22-11",
+          "at": "h5-pc22-13",
+          "q": {
+            "id": "h5-pc22-q2",
+            "zh": "按照最早的计划，院子会怎么样？",
+            "words": [
+              "按照|an4 zhao4",
+              "最|zui4",
+              "早|zao3",
+              "的|de5",
+              "计划|ji4 hua4",
+              "院子|yuan4 zi5",
+              "会|hui4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "an4 zhao4/zui4/zao3/de5/ji4 hua4 , yuan4 zi5/hui4/zen3 me5 yang4 ?",
+            "de": "Was wäre nach dem ersten Plan mit dem Hof passiert?"
+          },
+          "options": [
+            {
+              "id": "h5-pc22-q2a",
+              "zh": "院子要缩小一米，树也要移走。",
+              "words": [
+                "院子|yuan4 zi5",
+                "要|yao4",
+                "缩小|suo1 xiao3",
+                "一|yi1",
+                "米|mi3",
+                "树|shu4",
+                "也|ye3",
+                "要|yao4",
+                "移|yi2",
+                "走|zou3"
+              ],
+              "spoken": "yuan4 zi5/yao4/suo1 xiao3/yi4/mi3 , shu4/ye3/yao4/yi2/zou3 .",
+              "de": "Der Hof wäre einen Meter kleiner geworden, und der Baum wäre weggekommen."
+            },
+            {
+              "id": "h5-pc22-q2b",
+              "zh": "院子要扩大一米。",
+              "words": [
+                "院子|yuan4 zi5",
+                "要|yao4",
+                "扩大|kuo4 da4",
+                "一|yi1",
+                "米|mi3"
+              ],
+              "spoken": "yuan4 zi5/yao4/kuo4 da4/yi4/mi3 .",
+              "de": "Der Hof wäre einen Meter größer geworden."
+            },
+            {
+              "id": "h5-pc22-q2c",
+              "zh": "院子里要建一座大厦。",
+              "words": [
+                "院子|yuan4 zi5",
+                "里|li3",
+                "要|yao4",
+                "建|jian4",
+                "一|yi1",
+                "座|zuo4",
+                "大厦|da4 sha4"
+              ],
+              "spoken": "yuan4 zi5/li5/yao4/jian4/yi2/zuo4/da4 sha4 .",
+              "de": "Im Hof wäre ein Hochhaus gebaut worden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-pc22-16"
+        },
+        {
+          "q": "Was war Haorans Lösung?",
+          "options": [
+            "Die Leitung läuft an der Mauer entlang um den Baum herum.",
+            "Der Baum kommt auf den kleinen Platz.",
+            "Die Familie zieht in ein Hochhaus."
+          ],
+          "answer": 0,
+          "at": "h5-pc22-18"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc22-19",
+          "at": "h5-pc22-20",
+          "q": {
+            "id": "h5-pc22-q3",
+            "zh": "浩然家的工程什么时候开始？",
+            "words": [
+              "浩然|hao4 ran2",
+              "家|jia1",
+              "的|de5",
+              "工程|gong1 cheng2",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "开始|kai1 shi3"
+            ],
+            "spoken": "hao4 ran2/jia1/de5/gong1 cheng2/shen2 me5/shi2 hou5/kai1 shi3 ?",
+            "de": "Wann beginnen die Arbeiten bei Haorans Familie?"
+          },
+          "options": [
+            {
+              "id": "h5-pc22-q3a",
+              "zh": "明年春天。",
+              "words": [
+                "明年|ming2 nian2",
+                "春天|chun1 tian1"
+              ],
+              "spoken": "ming2 nian2/chun1 tian1 .",
+              "de": "Im nächsten Frühling."
+            },
+            {
+              "id": "h5-pc22-q3b",
+              "zh": "十月十五号。",
+              "words": [
+                "十|shi2",
+                "月|yue4",
+                "十|shi2",
+                "五|wu3",
+                "号|hao4"
+              ],
+              "spoken": "shi2/yue4/shi2/wu3/hao4 .",
+              "de": "Am 15. Oktober."
+            },
+            {
+              "id": "h5-pc22-q3c",
+              "zh": "二十八号晚上。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "八|ba1",
+                "号|hao4",
+                "晚上|wan3 shang5"
+              ],
+              "spoken": "er4/shi2/ba1/hao4/wan3 shang5 .",
+              "de": "Am Abend des 28."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagte der Vater nach der Unterschrift?",
+          "options": [
+            "nur „Danke“",
+            "eine lange Rede",
+            "gar nichts"
+          ],
+          "answer": 0,
+          "at": "h5-pc22-22"
+        },
+        {
+          "q": "Warum hat es laut Xinyi geklappt?",
+          "options": [
+            "Beide Seiten wollten reden und zusammenarbeiten.",
+            "Der Bezirk hatte viel Geld.",
+            "Tante Wang hat alles entschieden."
+          ],
+          "answer": 0,
+          "at": "h5-pc22-24"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc22-06",
+            "h5-pc22-13",
+            "h5-pc22-24",
+            "h5-pc22-27"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

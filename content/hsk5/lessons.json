@@ -28433,6 +28433,1382 @@
           "after": "h5-pc21"
         }
       ]
+    },
+    {
+      "id": "h5-u22",
+      "title": "Das alte Viertel",
+      "goal": "Du lernst, einen Aushang zu verstehen, in einer Versammlung mitzureden, Baupläne zu beschreiben und über Streit und Einigung zu sprechen.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h5-l102",
+          "title": "Ein Aushang",
+          "goal": "Du kannst sagen, wo ein Viertel liegt, wer dort wohnt und woraus etwas besteht, und einen Aushang der Behörden verstehen.",
+          "scene": "Im Hutong von Haorans Eltern hängt ein Aushang: Das Viertel soll erneuert werden.",
+          "kind": "neu",
+          "words": [
+            "社区|she4 qu1",
+            "居民|ju1 min2",
+            "居住|ju1 zhu4",
+            "政府|zheng4 fu3",
+            "城区|cheng2 qu1",
+            "位于|wei4 yu2",
+            "房屋|fang2 wu1",
+            "住房|zhu4 fang2",
+            "方|fang1",
+            "地区|di4 qu1",
+            "人口|ren2 kou3",
+            "组成|zu3 cheng2"
+          ],
+          "grammar": [
+            "h5-g630"
+          ],
+          "sentences": [
+            "h5-l102-s01",
+            "h5-l102-s02",
+            "h5-l102-s03",
+            "h5-l102-s04",
+            "h5-l102-s05",
+            "h5-l102-s06",
+            "h5-l102-s09",
+            "h5-l102-s10",
+            "h5-l102-s11",
+            "h5-l102-s12",
+            "h5-l102-s13",
+            "h5-l102-s14",
+            "h5-l102-s17",
+            "h5-l102-s18",
+            "h5-l102-s19",
+            "h5-l102-s20",
+            "h5-l102-s21",
+            "h5-l102-s22",
+            "h5-l102-s25",
+            "h5-l102-s26",
+            "h5-l102-s27",
+            "h5-l102-s28",
+            "h5-l102-s29",
+            "h5-l102-s30",
+            "h5-l102-s31",
+            "h5-l102-s35",
+            "h5-l102-s36",
+            "h5-l102-s37",
+            "h5-l102-s38",
+            "h5-l102-s40",
+            "h5-l102-s41",
+            "h5-l102-s42",
+            "h5-l102-s43"
+          ],
+          "practice": [
+            "h5-l102-s07",
+            "h5-l102-s08",
+            "h5-l102-s15",
+            "h5-l102-s16",
+            "h5-l102-s23",
+            "h5-l102-s24",
+            "h5-l102-s32",
+            "h5-l102-s33",
+            "h5-l102-s39",
+            "h5-l102-s44",
+            "h5-l102-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l102-v01",
+            "h5-l102-v02",
+            "h5-l102-v03",
+            "h5-l102-v04",
+            "h5-l102-v05",
+            "h5-l102-v06",
+            "h5-l102-v07",
+            "h5-l102-v08",
+            "h5-l102-v09",
+            "h5-l102-v10",
+            "h5-l102-v11",
+            "h5-l102-v12",
+            "h5-l102-v13"
+          ],
+          "write": [
+            "政府|zheng4 fu3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l102-s11",
+              "gap": 2,
+              "wrong": [
+                "居住|ju1 zhu4",
+                "居民|ju1 min2"
+              ]
+            },
+            {
+              "s": "h5-l102-s27",
+              "gap": 2,
+              "wrong": [
+                "房屋|fang2 wu1",
+                "住房|zhu4 fang2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "社区|she4 qu1",
+                "居民|ju1 min2",
+                "居住|ju1 zhu4"
+              ],
+              "sentences": [
+                "h5-l102-s01",
+                "h5-l102-s02",
+                "h5-l102-s03",
+                "h5-l102-s04",
+                "h5-l102-s05",
+                "h5-l102-s06"
+              ],
+              "practice": [
+                "h5-l102-s07",
+                "h5-l102-s08"
+              ]
+            },
+            {
+              "words": [
+                "政府|zheng4 fu3",
+                "城区|cheng2 qu1",
+                "位于|wei4 yu2"
+              ],
+              "sentences": [
+                "h5-l102-s09",
+                "h5-l102-s10",
+                "h5-l102-s11",
+                "h5-l102-s12",
+                "h5-l102-s13",
+                "h5-l102-s14"
+              ],
+              "practice": [
+                "h5-l102-s15",
+                "h5-l102-s16"
+              ]
+            },
+            {
+              "words": [
+                "房屋|fang2 wu1",
+                "住房|zhu4 fang2",
+                "方|fang1"
+              ],
+              "sentences": [
+                "h5-l102-s17",
+                "h5-l102-s18",
+                "h5-l102-s19",
+                "h5-l102-s20",
+                "h5-l102-s21",
+                "h5-l102-s22"
+              ],
+              "practice": [
+                "h5-l102-s23",
+                "h5-l102-s24"
+              ]
+            },
+            {
+              "words": [
+                "地区|di4 qu1",
+                "人口|ren2 kou3",
+                "组成|zu3 cheng2"
+              ],
+              "grammar": [
+                "h5-g630"
+              ],
+              "sentences": [
+                "h5-l102-s25",
+                "h5-l102-s26",
+                "h5-l102-s27",
+                "h5-l102-s28",
+                "h5-l102-s29",
+                "h5-l102-s30",
+                "h5-l102-s31"
+              ],
+              "practice": [
+                "h5-l102-s32",
+                "h5-l102-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l102-s35",
+                "h5-l102-s36",
+                "h5-l102-s37",
+                "h5-l102-s38"
+              ],
+              "practice": [
+                "h5-l102-s39"
+              ],
+              "variants": [
+                "h5-l102-v01",
+                "h5-l102-v02",
+                "h5-l102-v03",
+                "h5-l102-v04",
+                "h5-l102-v05",
+                "h5-l102-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l102-s40",
+                "h5-l102-s41",
+                "h5-l102-s42",
+                "h5-l102-s43"
+              ],
+              "practice": [
+                "h5-l102-s44",
+                "h5-l102-s34"
+              ],
+              "variants": [
+                "h5-l102-v07",
+                "h5-l102-v08",
+                "h5-l102-v09",
+                "h5-l102-v10",
+                "h5-l102-v11",
+                "h5-l102-v12",
+                "h5-l102-v13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st44",
+          "title": "Aushang im Viertel",
+          "goal": "Du liest einen Aushang des Wohnviertels und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l103",
+          "title": "Die Versammlung",
+          "goal": "Du kannst in einer Versammlung mitreden, sagen, wer sich mit wem versteht, und ausdrücken, dass einem etwas zugestoßen ist.",
+          "scene": "Die Bewohner kommen zu einer Versammlung. Alle reden durcheinander.",
+          "kind": "neu",
+          "words": [
+            "工程|gong1 cheng2",
+            "工程师|gong1 cheng2 shi1",
+            "老百姓|lao3 bai3 xing4",
+            "市民|shi4 min2",
+            "群体|qun2 ti3",
+            "双方|shuang1 fang1",
+            "沟通|gou1 tong1",
+            "处|chu3",
+            "内部|nei4 bu4",
+            "外部|wai4 bu4",
+            "地位|di4 wei4"
+          ],
+          "grammar": [
+            "h5-g631"
+          ],
+          "sentences": [
+            "h5-l103-s01",
+            "h5-l103-s02",
+            "h5-l103-s03",
+            "h5-l103-s04",
+            "h5-l103-s06",
+            "h5-l103-s09",
+            "h5-l103-s10",
+            "h5-l103-s11",
+            "h5-l103-s12",
+            "h5-l103-s13",
+            "h5-l103-s14",
+            "h5-l103-s17",
+            "h5-l103-s18",
+            "h5-l103-s19",
+            "h5-l103-s20",
+            "h5-l103-s21",
+            "h5-l103-s22",
+            "h5-l103-s25",
+            "h5-l103-s26",
+            "h5-l103-s27",
+            "h5-l103-s28",
+            "h5-l103-s29",
+            "h5-l103-s30",
+            "h5-l103-s33",
+            "h5-l103-s34",
+            "h5-l103-s35",
+            "h5-l103-s36",
+            "h5-l103-s37",
+            "h5-l103-s40",
+            "h5-l103-s41",
+            "h5-l103-s42",
+            "h5-l103-s43",
+            "h5-l103-s44",
+            "h5-l103-s45",
+            "h5-l103-s53",
+            "h5-l103-s52",
+            "h5-l103-s47",
+            "h5-l103-s48",
+            "h5-l103-s49",
+            "h5-l103-s50"
+          ],
+          "practice": [
+            "h5-l103-s23",
+            "h5-l103-s31",
+            "h5-l103-s32",
+            "h5-l103-s38",
+            "h5-l103-s39",
+            "h5-l103-s46",
+            "h5-l103-s51"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l103-v01",
+            "h5-l103-v02",
+            "h5-l103-v03",
+            "h5-l103-v04",
+            "h5-l103-v05",
+            "h5-l103-v06",
+            "h5-l103-v07",
+            "h5-l103-v08",
+            "h5-l103-v09",
+            "h5-l103-v10",
+            "h5-l103-v11",
+            "h5-l103-v12",
+            "h5-l103-v13"
+          ],
+          "write": [
+            "劝|quan4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l103-s20",
+              "gap": 9,
+              "wrong": [
+                "老百姓|lao3 bai3 xing4",
+                "市民|shi4 min2"
+              ]
+            },
+            {
+              "s": "h5-l103-s28",
+              "gap": 1,
+              "wrong": [
+                "双方|shuang1 fang1",
+                "市民|shi4 min2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "工程|gong1 cheng2",
+                "工程师|gong1 cheng2 shi1",
+                "老百姓|lao3 bai3 xing4",
+                "市民|shi4 min2"
+              ],
+              "sentences": [
+                "h5-l103-s01",
+                "h5-l103-s02",
+                "h5-l103-s03",
+                "h5-l103-s04",
+                "h5-l103-s06",
+                "h5-l103-s09",
+                "h5-l103-s10",
+                "h5-l103-s11",
+                "h5-l103-s12"
+              ]
+            },
+            {
+              "words": [
+                "群体|qun2 ti3",
+                "双方|shuang1 fang1",
+                "沟通|gou1 tong1",
+                "处|chu3"
+              ],
+              "sentences": [
+                "h5-l103-s13",
+                "h5-l103-s14",
+                "h5-l103-s17",
+                "h5-l103-s18",
+                "h5-l103-s19",
+                "h5-l103-s20",
+                "h5-l103-s21",
+                "h5-l103-s22"
+              ],
+              "practice": [
+                "h5-l103-s23"
+              ]
+            },
+            {
+              "words": [
+                "内部|nei4 bu4",
+                "外部|wai4 bu4",
+                "地位|di4 wei4"
+              ],
+              "sentences": [
+                "h5-l103-s25",
+                "h5-l103-s26",
+                "h5-l103-s27",
+                "h5-l103-s28",
+                "h5-l103-s29",
+                "h5-l103-s30"
+              ],
+              "practice": [
+                "h5-l103-s31",
+                "h5-l103-s32"
+              ]
+            },
+            {
+              "grammar": [
+                "h5-g631"
+              ],
+              "sentences": [
+                "h5-l103-s33",
+                "h5-l103-s34",
+                "h5-l103-s35",
+                "h5-l103-s36",
+                "h5-l103-s37"
+              ],
+              "practice": [
+                "h5-l103-s38",
+                "h5-l103-s39"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l103-s40",
+                "h5-l103-s41",
+                "h5-l103-s42",
+                "h5-l103-s43",
+                "h5-l103-s44",
+                "h5-l103-s45"
+              ],
+              "practice": [
+                "h5-l103-s46"
+              ],
+              "variants": [
+                "h5-l103-v01",
+                "h5-l103-v02",
+                "h5-l103-v03",
+                "h5-l103-v04",
+                "h5-l103-v05",
+                "h5-l103-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l103-s53",
+                "h5-l103-s52",
+                "h5-l103-s47",
+                "h5-l103-s48",
+                "h5-l103-s49",
+                "h5-l103-s50"
+              ],
+              "practice": [
+                "h5-l103-s51"
+              ],
+              "variants": [
+                "h5-l103-v07",
+                "h5-l103-v08",
+                "h5-l103-v09",
+                "h5-l103-v10",
+                "h5-l103-v11",
+                "h5-l103-v12",
+                "h5-l103-v13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv22",
+          "title": "Nach der Versammlung",
+          "goal": "Du spielst Lena, sprichst mit der Ingenieurin und hilfst Haoran, ein Treffen zu verabreden.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l104",
+          "title": "Die Pläne",
+          "goal": "Du kannst Baupläne beschreiben, über Stil und Besonderheiten eines Ortes sprechen und sagen, wie etwas verteilt ist.",
+          "scene": "Eine Ingenieurin zeigt die Pläne: neue Leitungen, ein Parkhaus unter der Erde.",
+          "kind": "neu",
+          "words": [
+            "建设|jian4 she4",
+            "现代化|xian4 dai4 hua4",
+            "大厦|da4 sha4",
+            "地下|di4 xia4",
+            "风格|feng1 ge2",
+            "特色|te4 se4",
+            "区域|qu1 yu4",
+            "分布|fen1 bu4"
+          ],
+          "extra": [
+            "四合院|si4 he2 yuan4"
+          ],
+          "grammar": [
+            "h5-g632"
+          ],
+          "sentences": [
+            "h5-l104-s01",
+            "h5-l104-s02",
+            "h5-l104-s03",
+            "h5-l104-s04",
+            "h5-l104-s05",
+            "h5-l104-s06",
+            "h5-l104-s09",
+            "h5-l104-s10",
+            "h5-l104-s11",
+            "h5-l104-s12",
+            "h5-l104-s13",
+            "h5-l104-s14",
+            "h5-l104-s17",
+            "h5-l104-s18",
+            "h5-l104-s19",
+            "h5-l104-s20",
+            "h5-l104-s21",
+            "h5-l104-s22",
+            "h5-l104-s25",
+            "h5-l104-s26",
+            "h5-l104-s27",
+            "h5-l104-s28",
+            "h5-l104-s29",
+            "h5-l104-s30",
+            "h5-l104-s44",
+            "h5-l104-s33",
+            "h5-l104-s34",
+            "h5-l104-s35",
+            "h5-l104-s36",
+            "h5-l104-s37",
+            "h5-l104-s46",
+            "h5-l104-s45",
+            "h5-l104-s39",
+            "h5-l104-s40",
+            "h5-l104-s41",
+            "h5-l104-s42"
+          ],
+          "practice": [
+            "h5-l104-s07",
+            "h5-l104-s08",
+            "h5-l104-s15",
+            "h5-l104-s16",
+            "h5-l104-s23",
+            "h5-l104-s24",
+            "h5-l104-s31",
+            "h5-l104-s32",
+            "h5-l104-s38",
+            "h5-l104-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l104-v01",
+            "h5-l104-v02",
+            "h5-l104-v03",
+            "h5-l104-v04",
+            "h5-l104-v05",
+            "h5-l104-v06",
+            "h5-l104-v07",
+            "h5-l104-v08",
+            "h5-l104-v09",
+            "h5-l104-v10",
+            "h5-l104-v11",
+            "h5-l104-v12",
+            "h5-l104-v13",
+            "h5-l104-v14"
+          ],
+          "drills": [
+            {
+              "s": "h5-l104-s14",
+              "gap": 5,
+              "wrong": [
+                "建设|jian4 she4",
+                "现代化|xian4 dai4 hua4"
+              ]
+            },
+            {
+              "s": "h5-l104-s21",
+              "gap": 7,
+              "wrong": [
+                "大厦|da4 sha4",
+                "地下|di4 xia4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "建设|jian4 she4",
+                "现代化|xian4 dai4 hua4"
+              ],
+              "sentences": [
+                "h5-l104-s01",
+                "h5-l104-s02",
+                "h5-l104-s03",
+                "h5-l104-s04",
+                "h5-l104-s05",
+                "h5-l104-s06"
+              ],
+              "practice": [
+                "h5-l104-s07",
+                "h5-l104-s08"
+              ]
+            },
+            {
+              "words": [
+                "大厦|da4 sha4",
+                "地下|di4 xia4"
+              ],
+              "sentences": [
+                "h5-l104-s09",
+                "h5-l104-s10",
+                "h5-l104-s11",
+                "h5-l104-s12",
+                "h5-l104-s13",
+                "h5-l104-s14"
+              ],
+              "practice": [
+                "h5-l104-s15",
+                "h5-l104-s16"
+              ]
+            },
+            {
+              "words": [
+                "风格|feng1 ge2",
+                "特色|te4 se4"
+              ],
+              "sentences": [
+                "h5-l104-s17",
+                "h5-l104-s18",
+                "h5-l104-s19",
+                "h5-l104-s20",
+                "h5-l104-s21",
+                "h5-l104-s22"
+              ],
+              "practice": [
+                "h5-l104-s23",
+                "h5-l104-s24"
+              ]
+            },
+            {
+              "words": [
+                "区域|qu1 yu4",
+                "分布|fen1 bu4"
+              ],
+              "extra": [
+                "四合院|si4 he2 yuan4"
+              ],
+              "grammar": [
+                "h5-g632"
+              ],
+              "sentences": [
+                "h5-l104-s25",
+                "h5-l104-s26",
+                "h5-l104-s27",
+                "h5-l104-s28",
+                "h5-l104-s29",
+                "h5-l104-s30"
+              ],
+              "practice": [
+                "h5-l104-s31",
+                "h5-l104-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l104-s44",
+                "h5-l104-s33",
+                "h5-l104-s34",
+                "h5-l104-s35",
+                "h5-l104-s36",
+                "h5-l104-s37"
+              ],
+              "practice": [
+                "h5-l104-s38"
+              ],
+              "variants": [
+                "h5-l104-v01",
+                "h5-l104-v02",
+                "h5-l104-v03",
+                "h5-l104-v04",
+                "h5-l104-v05",
+                "h5-l104-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l104-s46",
+                "h5-l104-s45",
+                "h5-l104-s39",
+                "h5-l104-s40",
+                "h5-l104-s41",
+                "h5-l104-s42"
+              ],
+              "practice": [
+                "h5-l104-s43"
+              ],
+              "variants": [
+                "h5-l104-v07",
+                "h5-l104-v08",
+                "h5-l104-v09",
+                "h5-l104-v10",
+                "h5-l104-v11",
+                "h5-l104-v12",
+                "h5-l104-v13",
+                "h5-l104-v14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr22",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein Aushang“, „Die Versammlung“ und „Die Pläne“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l105",
+          "title": "Streit um den Hof",
+          "goal": "Du kannst über Veränderungen streiten und sagen, was größer, kleiner, kürzer oder länger werden soll.",
+          "scene": "Haorans Vater will seinen Hof nicht verkleinern lassen.",
+          "kind": "neu",
+          "words": [
+            "破坏|po4 huai4",
+            "变动|bian4 dong4",
+            "转变|zhuan3 bian4",
+            "现实|xian4 shi2",
+            "移|yi2",
+            "调|tiao2",
+            "扩大|kuo4 da4",
+            "缩小|suo1 xiao3",
+            "缩短|suo1 duan3",
+            "延长|yan2 chang2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l105-s01",
+            "h5-l105-s02",
+            "h5-l105-s03",
+            "h5-l105-s04",
+            "h5-l105-s05",
+            "h5-l105-s06",
+            "h5-l105-s07",
+            "h5-l105-s08",
+            "h5-l105-s12",
+            "h5-l105-s13",
+            "h5-l105-s14",
+            "h5-l105-s15",
+            "h5-l105-s16",
+            "h5-l105-s17",
+            "h5-l105-s18",
+            "h5-l105-s19",
+            "h5-l105-s22",
+            "h5-l105-s23",
+            "h5-l105-s24",
+            "h5-l105-s25",
+            "h5-l105-s26",
+            "h5-l105-s27",
+            "h5-l105-s30",
+            "h5-l105-s31",
+            "h5-l105-s32",
+            "h5-l105-s33",
+            "h5-l105-s34",
+            "h5-l105-s35",
+            "h5-l105-s47",
+            "h5-l105-s37",
+            "h5-l105-s38",
+            "h5-l105-s39",
+            "h5-l105-s40",
+            "h5-l105-s41",
+            "h5-l105-s49",
+            "h5-l105-s48",
+            "h5-l105-s42",
+            "h5-l105-s43",
+            "h5-l105-s44",
+            "h5-l105-s45"
+          ],
+          "practice": [
+            "h5-l105-s11",
+            "h5-l105-s20",
+            "h5-l105-s28",
+            "h5-l105-s29",
+            "h5-l105-s36",
+            "h5-l105-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l105-v01",
+            "h5-l105-v02",
+            "h5-l105-v03",
+            "h5-l105-v04",
+            "h5-l105-v05",
+            "h5-l105-v06",
+            "h5-l105-v07",
+            "h5-l105-v08",
+            "h5-l105-v09",
+            "h5-l105-v10",
+            "h5-l105-v11",
+            "h5-l105-v12",
+            "h5-l105-v13",
+            "h5-l105-v14"
+          ],
+          "write": [
+            "猪|zhu1"
+          ],
+          "drills": [
+            {
+              "s": "h5-l105-s15",
+              "gap": 5,
+              "wrong": [
+                "破坏|po4 huai4",
+                "转变|zhuan3 bian4"
+              ]
+            },
+            {
+              "s": "h5-l105-s30",
+              "gap": 7,
+              "wrong": [
+                "扩大|kuo4 da4",
+                "现实|xian4 shi2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "破坏|po4 huai4",
+                "变动|bian4 dong4",
+                "转变|zhuan3 bian4"
+              ],
+              "sentences": [
+                "h5-l105-s01",
+                "h5-l105-s02",
+                "h5-l105-s03",
+                "h5-l105-s04",
+                "h5-l105-s05",
+                "h5-l105-s06",
+                "h5-l105-s07",
+                "h5-l105-s08"
+              ],
+              "practice": [
+                "h5-l105-s11"
+              ]
+            },
+            {
+              "words": [
+                "现实|xian4 shi2",
+                "移|yi2",
+                "调|tiao2"
+              ],
+              "sentences": [
+                "h5-l105-s12",
+                "h5-l105-s13",
+                "h5-l105-s14",
+                "h5-l105-s15",
+                "h5-l105-s16",
+                "h5-l105-s17",
+                "h5-l105-s18",
+                "h5-l105-s19"
+              ],
+              "practice": [
+                "h5-l105-s20"
+              ]
+            },
+            {
+              "words": [
+                "扩大|kuo4 da4",
+                "缩小|suo1 xiao3"
+              ],
+              "sentences": [
+                "h5-l105-s22",
+                "h5-l105-s23",
+                "h5-l105-s24",
+                "h5-l105-s25",
+                "h5-l105-s26",
+                "h5-l105-s27"
+              ],
+              "practice": [
+                "h5-l105-s28",
+                "h5-l105-s29"
+              ]
+            },
+            {
+              "words": [
+                "缩短|suo1 duan3",
+                "延长|yan2 chang2"
+              ],
+              "sentences": [
+                "h5-l105-s30",
+                "h5-l105-s31",
+                "h5-l105-s32",
+                "h5-l105-s33",
+                "h5-l105-s34",
+                "h5-l105-s35"
+              ],
+              "practice": [
+                "h5-l105-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l105-s47",
+                "h5-l105-s37",
+                "h5-l105-s38",
+                "h5-l105-s39",
+                "h5-l105-s40",
+                "h5-l105-s41"
+              ],
+              "variants": [
+                "h5-l105-v01",
+                "h5-l105-v02",
+                "h5-l105-v03",
+                "h5-l105-v04",
+                "h5-l105-v05",
+                "h5-l105-v06",
+                "h5-l105-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l105-s49",
+                "h5-l105-s48",
+                "h5-l105-s42",
+                "h5-l105-s43",
+                "h5-l105-s44",
+                "h5-l105-s45"
+              ],
+              "practice": [
+                "h5-l105-s46"
+              ],
+              "variants": [
+                "h5-l105-v08",
+                "h5-l105-v09",
+                "h5-l105-v10",
+                "h5-l105-v11",
+                "h5-l105-v12",
+                "h5-l105-v13",
+                "h5-l105-v14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st22",
+          "title": "Der alte Baum",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l106",
+          "title": "Die Einigung",
+          "goal": "Du kannst über Vereinbarungen und Zusammenarbeit sprechen und sagen, wie ein Plan umgesetzt wird und was womit verbunden ist.",
+          "scene": "Am Ende unterschreiben beide Seiten eine Vereinbarung.",
+          "kind": "neu",
+          "words": [
+            "协议|xie2 yi4",
+            "合作|he2 zuo4",
+            "实施|shi2 shi1",
+            "实行|shi2 xing2",
+            "推动|tui1 dong4",
+            "推进|tui1 jin4",
+            "面向|mian4 xiang4",
+            "紧密|jin3 mi4",
+            "连接|lian2 jie1",
+            "线路|xian4 lu4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l106-s01",
+            "h5-l106-s02",
+            "h5-l106-s03",
+            "h5-l106-s04",
+            "h5-l106-s05",
+            "h5-l106-s06",
+            "h5-l106-s09",
+            "h5-l106-s10",
+            "h5-l106-s11",
+            "h5-l106-s12",
+            "h5-l106-s13",
+            "h5-l106-s14",
+            "h5-l106-s17",
+            "h5-l106-s18",
+            "h5-l106-s19",
+            "h5-l106-s20",
+            "h5-l106-s21",
+            "h5-l106-s22",
+            "h5-l106-s23",
+            "h5-l106-s26",
+            "h5-l106-s27",
+            "h5-l106-s28",
+            "h5-l106-s29",
+            "h5-l106-s30",
+            "h5-l106-s31",
+            "h5-l106-s46",
+            "h5-l106-s34",
+            "h5-l106-s35",
+            "h5-l106-s36",
+            "h5-l106-s37",
+            "h5-l106-s38",
+            "h5-l106-s47",
+            "h5-l106-s40",
+            "h5-l106-s41",
+            "h5-l106-s42",
+            "h5-l106-s43",
+            "h5-l106-s44"
+          ],
+          "practice": [
+            "h5-l106-s07",
+            "h5-l106-s08",
+            "h5-l106-s15",
+            "h5-l106-s16",
+            "h5-l106-s24",
+            "h5-l106-s25",
+            "h5-l106-s32",
+            "h5-l106-s33",
+            "h5-l106-s39",
+            "h5-l106-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l106-v01",
+            "h5-l106-v02",
+            "h5-l106-v03",
+            "h5-l106-v04",
+            "h5-l106-v05",
+            "h5-l106-v06",
+            "h5-l106-v07",
+            "h5-l106-v08",
+            "h5-l106-v09",
+            "h5-l106-v10",
+            "h5-l106-v11",
+            "h5-l106-v12",
+            "h5-l106-v13",
+            "h5-l106-v14"
+          ],
+          "write": [
+            "除夕|chu2 xi1"
+          ],
+          "drills": [
+            {
+              "s": "h5-l106-s19",
+              "gap": 9,
+              "wrong": [
+                "协议|xie2 yi4",
+                "实施|shi2 shi1"
+              ]
+            },
+            {
+              "s": "h5-l106-s28",
+              "gap": 2,
+              "wrong": [
+                "合作|he2 zuo4",
+                "面向|mian4 xiang4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "协议|xie2 yi4",
+                "合作|he2 zuo4"
+              ],
+              "sentences": [
+                "h5-l106-s01",
+                "h5-l106-s02",
+                "h5-l106-s03",
+                "h5-l106-s04",
+                "h5-l106-s05",
+                "h5-l106-s06"
+              ],
+              "practice": [
+                "h5-l106-s07",
+                "h5-l106-s08"
+              ]
+            },
+            {
+              "words": [
+                "实施|shi2 shi1",
+                "实行|shi2 xing2"
+              ],
+              "sentences": [
+                "h5-l106-s09",
+                "h5-l106-s10",
+                "h5-l106-s11",
+                "h5-l106-s12",
+                "h5-l106-s13",
+                "h5-l106-s14"
+              ],
+              "practice": [
+                "h5-l106-s15",
+                "h5-l106-s16"
+              ]
+            },
+            {
+              "words": [
+                "推动|tui1 dong4",
+                "推进|tui1 jin4",
+                "面向|mian4 xiang4"
+              ],
+              "sentences": [
+                "h5-l106-s17",
+                "h5-l106-s18",
+                "h5-l106-s19",
+                "h5-l106-s20",
+                "h5-l106-s21",
+                "h5-l106-s22",
+                "h5-l106-s23"
+              ],
+              "practice": [
+                "h5-l106-s24",
+                "h5-l106-s25"
+              ]
+            },
+            {
+              "words": [
+                "紧密|jin3 mi4",
+                "连接|lian2 jie1",
+                "线路|xian4 lu4"
+              ],
+              "sentences": [
+                "h5-l106-s26",
+                "h5-l106-s27",
+                "h5-l106-s28",
+                "h5-l106-s29",
+                "h5-l106-s30",
+                "h5-l106-s31"
+              ],
+              "practice": [
+                "h5-l106-s32",
+                "h5-l106-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l106-s46",
+                "h5-l106-s34",
+                "h5-l106-s35",
+                "h5-l106-s36",
+                "h5-l106-s37",
+                "h5-l106-s38"
+              ],
+              "practice": [
+                "h5-l106-s39"
+              ],
+              "variants": [
+                "h5-l106-v01",
+                "h5-l106-v02",
+                "h5-l106-v03",
+                "h5-l106-v04",
+                "h5-l106-v05",
+                "h5-l106-v06",
+                "h5-l106-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l106-s47",
+                "h5-l106-s40",
+                "h5-l106-s41",
+                "h5-l106-s42",
+                "h5-l106-s43",
+                "h5-l106-s44"
+              ],
+              "practice": [
+                "h5-l106-s45"
+              ],
+              "variants": [
+                "h5-l106-v08",
+                "h5-l106-v09",
+                "h5-l106-v10",
+                "h5-l106-v11",
+                "h5-l106-v12",
+                "h5-l106-v13",
+                "h5-l106-v14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc22",
+          "title": "Alt und neu",
+          "goal": "Du hörst eine Folge über das alte Viertel und den Baum im Hof und löst zehn Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t22",
+          "title": "Test: Das alte Viertel",
+          "goal": "Du zeigst, dass du über Aushang, Versammlung, Baupläne, Streit und Einigung sprechen und 由…组成 und 被…给 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l102-s03",
+            "h5-l102-s09",
+            "h5-l102-s11",
+            "h5-l102-s17",
+            "h5-l102-s19",
+            "h5-l102-s21",
+            "h5-l102-s25",
+            "h5-l102-s28",
+            "h5-l102-s42",
+            "h5-l103-s04",
+            "h5-l103-s09",
+            "h5-l103-s13",
+            "h5-l103-s17",
+            "h5-l103-s20",
+            "h5-l103-s22",
+            "h5-l103-s25",
+            "h5-l103-s33",
+            "h5-l103-s41",
+            "h5-l104-s02",
+            "h5-l104-s04",
+            "h5-l104-s10",
+            "h5-l104-s13",
+            "h5-l104-s17",
+            "h5-l104-s20",
+            "h5-l104-s25",
+            "h5-l104-s28",
+            "h5-l104-s40",
+            "h5-l105-s03",
+            "h5-l105-s05",
+            "h5-l105-s07",
+            "h5-l105-s13",
+            "h5-l105-s15",
+            "h5-l105-s18",
+            "h5-l105-s23",
+            "h5-l105-s30",
+            "h5-l105-s32",
+            "h5-l106-s02",
+            "h5-l106-s04",
+            "h5-l106-s09",
+            "h5-l106-s12",
+            "h5-l106-s19",
+            "h5-l106-s21",
+            "h5-l106-s27",
+            "h5-l106-s30",
+            "h5-l106-s36"
+          ],
+          "write": [
+            "政府|zheng4 fu3",
+            "劝|quan4",
+            "猪|zhu1",
+            "除夕|chu2 xi1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l102-s03",
+                "h5-l102-s09",
+                "h5-l102-s11",
+                "h5-l102-s17",
+                "h5-l102-s19",
+                "h5-l102-s21",
+                "h5-l102-s25",
+                "h5-l102-s28"
+              ]
+            },
+            {
+              "review": [
+                "h5-l102-s42",
+                "h5-l103-s04",
+                "h5-l103-s09",
+                "h5-l103-s13",
+                "h5-l103-s17",
+                "h5-l103-s20",
+                "h5-l103-s22",
+                "h5-l103-s25"
+              ]
+            },
+            {
+              "review": [
+                "h5-l103-s33",
+                "h5-l103-s41",
+                "h5-l104-s02",
+                "h5-l104-s04",
+                "h5-l104-s10",
+                "h5-l104-s13",
+                "h5-l104-s17",
+                "h5-l104-s20"
+              ]
+            },
+            {
+              "review": [
+                "h5-l104-s25",
+                "h5-l104-s28",
+                "h5-l104-s40",
+                "h5-l105-s03",
+                "h5-l105-s05",
+                "h5-l105-s07",
+                "h5-l105-s13",
+                "h5-l105-s15"
+              ]
+            },
+            {
+              "review": [
+                "h5-l105-s18",
+                "h5-l105-s23",
+                "h5-l105-s30",
+                "h5-l105-s32",
+                "h5-l106-s02",
+                "h5-l106-s04",
+                "h5-l106-s09",
+                "h5-l106-s12"
+              ]
+            },
+            {
+              "review": [
+                "h5-l106-s19",
+                "h5-l106-s21",
+                "h5-l106-s27",
+                "h5-l106-s30",
+                "h5-l106-s36"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv22-zeichen",
+          "after": "h5-cv22"
+        },
+        {
+          "id": "h5-u22-zeichen",
+          "after": "h5-pc22"
+        }
+      ]
     }
   ]
 }

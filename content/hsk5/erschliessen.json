@@ -872,6 +872,55 @@
         "书店|shu1 dian4",
         "架|jia4"
       ]
+    },
+    "工程师|gong1 cheng2 shi1": {
+      "wrong": [
+        "律师|lv4 shi1",
+        "厨师|chu2 shi1",
+        "工人|gong1 ren2"
+      ]
+    },
+    "地下|di4 xia4": {
+      "wrong": [
+        "地铁|di4 tie3",
+        "下午|xia4 wu3",
+        "地图|di4 tu2"
+      ]
+    },
+    "市民|shi4 min2": {
+      "wrong": [
+        "城市|cheng2 shi4",
+        "人民|ren2 min2",
+        "市场|shi4 chang3"
+      ]
+    },
+    "人口|ren2 kou3": {
+      "wrong": [
+        "门口|men2 kou3",
+        "口语|kou3 yu3",
+        "工人|gong1 ren2"
+      ]
+    },
+    "住房|zhu4 fang2": {
+      "wrong": [
+        "住院|zhu4 yuan4",
+        "厨房|chu2 fang2",
+        "书房|shu1 fang2"
+      ]
+    },
+    "推进|tui1 jin4": {
+      "wrong": [
+        "推迟|tui1 chi2",
+        "进行|jin4 xing2",
+        "推出|tui1 chu1"
+      ]
+    },
+    "双方|shuang1 fang1": {
+      "wrong": [
+        "方便|fang1 bian4",
+        "方法|fang1 fa3",
+        "方向|fang1 xiang4"
+      ]
     }
   }
 }
