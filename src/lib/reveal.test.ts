@@ -41,8 +41,19 @@ describe('Inhalt in Lesereihenfolge', () => {
     expect(maskAt(rows, t)).toMatch(
       /^linear-gradient\(rgb\(0 0 0 \/ 0\.\d+\), rgb\(0 0 0 \/ 0\.\d+\)\) 0px 0px \/ 300px 20px/,
     )
-    const end = maskAt(rows, revealMs(rows))
-    expect(end.split('linear-gradient(#000, #000)').length - 1).toBe(2)
+    expect(maskAt(rows, revealMs(rows))).toBe('linear-gradient(#000, #000)')
+  })
+
+  it('Maske bleibt klein: fertige Zeilen oben sind eine Ebene, jede laufende Zeile eine', () => {
+    const rows = rowsOf(Array.from({ length: 30 }, (_, i) => [line(i * 22, 0, 90), line(i * 22, 100, 90)]).flat())
+    const t = rows[3].at + FADE_IN_MS + 1
+    const mask = maskAt(rows, t)
+    const running = rows.filter((row) => rowAlpha(row, t) > 0 && rowAlpha(row, t) < 1).length
+    expect(mask.split('linear-gradient(').length - 1).toBe(1 + running)
+    // die fertige Ebene reicht bis zur ersten laufenden Zeile, die laufende Zeile umfasst beide Stücke
+    const first = rows.findIndex((row) => rowAlpha(row, t) < 1)
+    expect(mask).toContain(`0 0 / 100% ${first * 22}px`)
+    expect(mask).toContain(`0px ${first * 22}px / 190px 20px`)
   })
 })
 

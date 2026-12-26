@@ -1,7 +1,7 @@
 // Inhalt in Lesereihenfolge zeigen, wie die Menüs auf Apples Seiten: Zeile für Zeile von oben nach unten blendet jede
 // als Ganzes weich ein, die nächste beginnt kurz nach der vorigen; dabei sinkt der Inhalt ein paar Pixel an seinen Platz.
 // Gebraucht beim Aufklappen (lib/disclose.ts).
-// Umgesetzt als CSS-Maske über dem Element: je Textzeile eine Ebene mit wachsender Deckkraft; Flächen mit eigener Farbe
+// Umgesetzt als CSS-Maske über dem Element: je Zeile eine Ebene mit wachsender Deckkraft; Flächen mit eigener Farbe
 // (Kreise, Symbole) kommen mit ihrer Zeile, Trennlinien wie Text. Was in keinem Stück liegt, bleibt bis zum Ende
 // verborgen, danach fällt die Maske ganz weg.
 
@@ -74,15 +74,37 @@ export function rowAlpha(row: Row, t: number): number {
   return ease(Math.min(1, Math.max(0, (t - row.at) / FADE_IN_MS)))
 }
 
-/** Maske zum Zeitpunkt `t` (ms): je Stück eine Ebene in der Deckkraft seiner Zeile */
+/**
+ * Maske zum Zeitpunkt `t` (ms). Damit sie auch mit vielen Zeilen billig zu zeichnen bleibt, hat sie wenige Ebenen:
+ * Was oben schon ganz steht, ist eine Ebene über die volle Breite; jede laufende Zeile eine für ihren Text und je eine
+ * für ihre Flächen. Am Ende ist alles eine Ebene.
+ */
 export function maskAt(rows: readonly Row[], t: number): string {
   const layers: string[] = []
-  for (const row of rows) {
+  const layer = (color: string, x: number, y: number, w: number, h: number) =>
+    layers.push(`linear-gradient(${color}, ${color}) ${r(x)}px ${r(y)}px / ${r(w)}px ${r(h)}px no-repeat`)
+  let done = rows.findIndex((row) => rowAlpha(row, t) < 1)
+  if (done < 0) done = rows.length
+  const rest = rows.slice(done)
+  if (done > 0) {
+    if (!rest.length) return 'linear-gradient(#000, #000)'
+    // bis dahin, wo das erste noch nicht fertige Stück beginnt
+    const cut = Math.min(...rest.flatMap((row) => row.pieces.map((p) => p.y)))
+    if (cut > 0) layers.push(`linear-gradient(#000, #000) 0 0 / 100% ${r(cut)}px no-repeat`)
+    for (const row of rows.slice(0, done))
+      for (const p of row.pieces) if (p.y + p.h > cut) layer('#000', p.x, p.y, p.w, p.h)
+  }
+  for (const row of rest) {
     const a = rowAlpha(row, t)
     if (a <= 0) continue
-    const color = a >= 1 ? '#000' : `rgb(0 0 0 / ${a.toFixed(3)})`
-    for (const p of row.pieces)
-      layers.push(`linear-gradient(${color}, ${color}) ${r(p.x)}px ${r(p.y)}px / ${r(p.w)}px ${r(p.h)}px no-repeat`)
+    const color = `rgb(0 0 0 / ${a.toFixed(3)})`
+    const text = row.pieces.filter((p) => !p.block)
+    if (text.length) {
+      const x = Math.min(...text.map((p) => p.x))
+      const y = Math.min(...text.map((p) => p.y))
+      layer(color, x, y, Math.max(...text.map((p) => p.x + p.w)) - x, Math.max(...text.map((p) => p.y + p.h)) - y)
+    }
+    for (const p of row.pieces) if (p.block) layer(color, p.x, p.y, p.w, p.h)
   }
   // ohne Ebene wäre die Maske „none“ und alles sichtbar: eine leere Ebene hält alles verborgen
   return layers.length ? layers.join(', ') : 'linear-gradient(transparent, transparent)'
