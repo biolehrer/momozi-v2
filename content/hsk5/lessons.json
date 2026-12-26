@@ -14957,6 +14957,1353 @@
           "after": "h5-l54"
         }
       ]
+    },
+    {
+      "id": "h5-u13",
+      "title": "Die Messe",
+      "goal": "Du lernst, über Technik und ein neues Produkt zu sprechen, Funktionen zu erklären, von Tests zu berichten und Kunden ein Rad vorzustellen.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h5-l60",
+          "title": "Ein neues E-Bike",
+          "goal": "Du kannst über ein neues Produkt und seine Entwicklung sprechen und sagen, was daran neu und fortschrittlich ist.",
+          "scene": "Die Fahrradfirma, in der Lena übersetzt, hat ein neues E-Bike entwickelt.",
+          "kind": "neu",
+          "words": [
+            "产品|chan3 pin3",
+            "电动|dian4 dong4",
+            "研发|yan2 fa1",
+            "开发|kai1 fa1",
+            "研制|yan2 zhi4",
+            "新型|xin1 xing2",
+            "全新|quan2 xin1",
+            "先进|xian1 jin4",
+            "创新|chuang4 xin1",
+            "创造|chuang4 zao4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l60-s01",
+            "h5-l60-s02",
+            "h5-l60-s03",
+            "h5-l60-s04",
+            "h5-l60-s05",
+            "h5-l60-s06",
+            "h5-l60-s09",
+            "h5-l60-s10",
+            "h5-l60-s11",
+            "h5-l60-s12",
+            "h5-l60-s13",
+            "h5-l60-s14",
+            "h5-l60-s15",
+            "h5-l60-s18",
+            "h5-l60-s19",
+            "h5-l60-s20",
+            "h5-l60-s21",
+            "h5-l60-s22",
+            "h5-l60-s23",
+            "h5-l60-s26",
+            "h5-l60-s27",
+            "h5-l60-s28",
+            "h5-l60-s29",
+            "h5-l60-s30",
+            "h5-l60-s31",
+            "h5-l60-s32",
+            "h5-l60-s35",
+            "h5-l60-s36",
+            "h5-l60-s37",
+            "h5-l60-s38",
+            "h5-l60-s39"
+          ],
+          "practice": [
+            "h5-l60-s07",
+            "h5-l60-s08",
+            "h5-l60-s16",
+            "h5-l60-s17",
+            "h5-l60-s24",
+            "h5-l60-s25",
+            "h5-l60-s33",
+            "h5-l60-s34",
+            "h5-l60-s40",
+            "h5-l60-s41",
+            "h5-l60-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l60-v01",
+            "h5-l60-v02",
+            "h5-l60-v03",
+            "h5-l60-v07",
+            "h5-l60-v08",
+            "h5-l60-v13",
+            "h5-l60-v14",
+            "h5-l60-v15",
+            "h5-l60-v04",
+            "h5-l60-v06",
+            "h5-l60-v09",
+            "h5-l60-v10",
+            "h5-l60-v11",
+            "h5-l60-v12",
+            "h5-l60-v05"
+          ],
+          "write": [
+            "创造|chuang4 zao4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l60-s12",
+              "gap": 8,
+              "wrong": [
+                "发生|fa1 sheng1",
+                "打开|da3 kai1"
+              ]
+            },
+            {
+              "s": "h5-l60-s26",
+              "gap": 7,
+              "wrong": [
+                "新鲜|xin1 xian1",
+                "干净|gan1 jing4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "产品|chan3 pin3",
+                "电动|dian4 dong4"
+              ],
+              "sentences": [
+                "h5-l60-s01",
+                "h5-l60-s02",
+                "h5-l60-s03",
+                "h5-l60-s04",
+                "h5-l60-s05",
+                "h5-l60-s06"
+              ],
+              "practice": [
+                "h5-l60-s07",
+                "h5-l60-s08"
+              ],
+              "variants": [
+                "h5-l60-v01",
+                "h5-l60-v02",
+                "h5-l60-v03"
+              ]
+            },
+            {
+              "words": [
+                "研发|yan2 fa1",
+                "开发|kai1 fa1"
+              ],
+              "sentences": [
+                "h5-l60-s09",
+                "h5-l60-s10",
+                "h5-l60-s11",
+                "h5-l60-s12",
+                "h5-l60-s13",
+                "h5-l60-s14",
+                "h5-l60-s15"
+              ],
+              "practice": [
+                "h5-l60-s16",
+                "h5-l60-s17"
+              ]
+            },
+            {
+              "words": [
+                "研制|yan2 zhi4",
+                "新型|xin1 xing2",
+                "全新|quan2 xin1"
+              ],
+              "sentences": [
+                "h5-l60-s18",
+                "h5-l60-s19",
+                "h5-l60-s20",
+                "h5-l60-s21",
+                "h5-l60-s22",
+                "h5-l60-s23"
+              ],
+              "practice": [
+                "h5-l60-s24",
+                "h5-l60-s25"
+              ],
+              "variants": [
+                "h5-l60-v07",
+                "h5-l60-v08"
+              ]
+            },
+            {
+              "words": [
+                "先进|xian1 jin4",
+                "创新|chuang4 xin1",
+                "创造|chuang4 zao4"
+              ],
+              "sentences": [
+                "h5-l60-s26",
+                "h5-l60-s27",
+                "h5-l60-s28",
+                "h5-l60-s29",
+                "h5-l60-s30",
+                "h5-l60-s31",
+                "h5-l60-s32"
+              ],
+              "practice": [
+                "h5-l60-s33",
+                "h5-l60-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l60-s35",
+                "h5-l60-s36",
+                "h5-l60-s37",
+                "h5-l60-s38"
+              ],
+              "variants": [
+                "h5-l60-v13",
+                "h5-l60-v14",
+                "h5-l60-v15",
+                "h5-l60-v04",
+                "h5-l60-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l60-s39"
+              ],
+              "practice": [
+                "h5-l60-s40",
+                "h5-l60-s41",
+                "h5-l60-s42"
+              ],
+              "variants": [
+                "h5-l60-v09",
+                "h5-l60-v10",
+                "h5-l60-v11",
+                "h5-l60-v12",
+                "h5-l60-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l61",
+          "title": "Wie funktioniert es?",
+          "goal": "Du kannst erklären, wie ein technisches Gerät funktioniert: Akku, App, Software, was es von selbst tut und was es anzeigt.",
+          "scene": "Xiao Chen aus der Technik erklärt Lena Akku, App und Software des neuen Rads.",
+          "kind": "neu",
+          "words": [
+            "电池|dian4 chi2",
+            "充电|chong1 dian4",
+            "自动|zi4 dong4",
+            "智能|zhi4 neng2",
+            "系统|xi4 tong3",
+            "软件|ruan3 jian4",
+            "硬件|ying4 jian4",
+            "程序|cheng2 xu4",
+            "应用|ying4 yong4",
+            "显示|xian3 shi4",
+            "网络|wang3 luo4"
+          ],
+          "grammar": [
+            "h5-g360"
+          ],
+          "sentences": [
+            "h5-l61-s01",
+            "h5-l61-s02",
+            "h5-l61-s03",
+            "h5-l61-s04",
+            "h5-l61-s05",
+            "h5-l61-s06",
+            "h5-l61-s07",
+            "h5-l61-s10",
+            "h5-l61-s11",
+            "h5-l61-s12",
+            "h5-l61-s13",
+            "h5-l61-s14",
+            "h5-l61-s15",
+            "h5-l61-s16",
+            "h5-l61-s19",
+            "h5-l61-s20",
+            "h5-l61-s21",
+            "h5-l61-s22",
+            "h5-l61-s23",
+            "h5-l61-s24",
+            "h5-l61-s25",
+            "h5-l61-s28",
+            "h5-l61-s29",
+            "h5-l61-s30",
+            "h5-l61-s31",
+            "h5-l61-s32",
+            "h5-l61-s33",
+            "h5-l61-s34",
+            "h5-l61-s37",
+            "h5-l61-s38",
+            "h5-l61-s39",
+            "h5-l61-s40",
+            "h5-l61-s41",
+            "h5-l61-s42",
+            "h5-l61-s43",
+            "h5-l61-s44",
+            "h5-l61-s46",
+            "h5-l61-s47",
+            "h5-l61-s48",
+            "h5-l61-s49",
+            "h5-l61-s50"
+          ],
+          "practice": [
+            "h5-l61-s08",
+            "h5-l61-s09",
+            "h5-l61-s17",
+            "h5-l61-s18",
+            "h5-l61-s26",
+            "h5-l61-s27",
+            "h5-l61-s35",
+            "h5-l61-s36",
+            "h5-l61-s45",
+            "h5-l61-s51",
+            "h5-l61-s52"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l61-v15",
+            "h5-l61-v16",
+            "h5-l61-v17",
+            "h5-l61-v06",
+            "h5-l61-v08",
+            "h5-l61-v12",
+            "h5-l61-v13",
+            "h5-l61-v14"
+          ],
+          "drills": [
+            {
+              "s": "h5-l61-s03",
+              "gap": 8,
+              "wrong": [
+                "开会|kai1 hui4",
+                "加班|jia1 ban1"
+              ]
+            },
+            {
+              "s": "h5-l61-s37",
+              "gap": 6,
+              "wrong": [
+                "表示|biao3 shi4",
+                "打开|da3 kai1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "电池|dian4 chi2",
+                "充电|chong1 dian4"
+              ],
+              "sentences": [
+                "h5-l61-s01",
+                "h5-l61-s02",
+                "h5-l61-s03",
+                "h5-l61-s04",
+                "h5-l61-s05",
+                "h5-l61-s06",
+                "h5-l61-s07"
+              ],
+              "practice": [
+                "h5-l61-s08",
+                "h5-l61-s09"
+              ]
+            },
+            {
+              "words": [
+                "自动|zi4 dong4",
+                "智能|zhi4 neng2"
+              ],
+              "sentences": [
+                "h5-l61-s10",
+                "h5-l61-s11",
+                "h5-l61-s12",
+                "h5-l61-s13",
+                "h5-l61-s14",
+                "h5-l61-s15",
+                "h5-l61-s16"
+              ],
+              "practice": [
+                "h5-l61-s17",
+                "h5-l61-s18"
+              ]
+            },
+            {
+              "words": [
+                "系统|xi4 tong3",
+                "软件|ruan3 jian4",
+                "硬件|ying4 jian4"
+              ],
+              "sentences": [
+                "h5-l61-s19",
+                "h5-l61-s20",
+                "h5-l61-s21",
+                "h5-l61-s22",
+                "h5-l61-s23",
+                "h5-l61-s24",
+                "h5-l61-s25"
+              ],
+              "practice": [
+                "h5-l61-s26",
+                "h5-l61-s27"
+              ]
+            },
+            {
+              "words": [
+                "程序|cheng2 xu4",
+                "应用|ying4 yong4"
+              ],
+              "sentences": [
+                "h5-l61-s28",
+                "h5-l61-s29",
+                "h5-l61-s30",
+                "h5-l61-s31",
+                "h5-l61-s32",
+                "h5-l61-s33",
+                "h5-l61-s34"
+              ],
+              "practice": [
+                "h5-l61-s35",
+                "h5-l61-s36"
+              ]
+            },
+            {
+              "words": [
+                "显示|xian3 shi4",
+                "网络|wang3 luo4"
+              ],
+              "grammar": [
+                "h5-g360"
+              ],
+              "sentences": [
+                "h5-l61-s37",
+                "h5-l61-s38",
+                "h5-l61-s39",
+                "h5-l61-s40",
+                "h5-l61-s41",
+                "h5-l61-s42",
+                "h5-l61-s43",
+                "h5-l61-s44"
+              ],
+              "practice": [
+                "h5-l61-s45"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l61-s46",
+                "h5-l61-s47",
+                "h5-l61-s48",
+                "h5-l61-s49",
+                "h5-l61-s50"
+              ],
+              "practice": [
+                "h5-l61-s51",
+                "h5-l61-s52"
+              ],
+              "variants": [
+                "h5-l61-v15",
+                "h5-l61-v16",
+                "h5-l61-v17",
+                "h5-l61-v06",
+                "h5-l61-v08",
+                "h5-l61-v12",
+                "h5-l61-v13",
+                "h5-l61-v14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st39",
+          "title": "Ein neues E-Bike",
+          "goal": "Du liest die Mitteilung einer Fahrradfirma über ihr neues E-Bike und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l62",
+          "title": "Im Test",
+          "goal": "Du kannst von Tests berichten, über Stärke, Zuverlässigkeit und Qualität sprechen und sagen, was getauscht oder aktualisiert wird.",
+          "scene": "Lena darf beim Test zusehen. Ein Teil hält nicht und muss getauscht werden.",
+          "kind": "neu",
+          "words": [
+            "测试|ce4 shi4",
+            "测|ce4",
+            "试验|shi4 yan4",
+            "实验|shi2 yan4",
+            "强度|qiang2 du4",
+            "可靠|ke3 kao4",
+            "品质|pin3 zhi4",
+            "优质|you1 zhi4",
+            "更换|geng1 huan4",
+            "升级|sheng1 ji2",
+            "更新|geng1 xin1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l62-s01",
+            "h5-l62-s02",
+            "h5-l62-s03",
+            "h5-l62-s04",
+            "h5-l62-s05",
+            "h5-l62-s06",
+            "h5-l62-s07",
+            "h5-l62-s10",
+            "h5-l62-s11",
+            "h5-l62-s12",
+            "h5-l62-s13",
+            "h5-l62-s14",
+            "h5-l62-s15",
+            "h5-l62-s16",
+            "h5-l62-s19",
+            "h5-l62-s20",
+            "h5-l62-s21",
+            "h5-l62-s22",
+            "h5-l62-s23",
+            "h5-l62-s24",
+            "h5-l62-s25",
+            "h5-l62-s28",
+            "h5-l62-s29",
+            "h5-l62-s30",
+            "h5-l62-s31",
+            "h5-l62-s32",
+            "h5-l62-s33",
+            "h5-l62-s36",
+            "h5-l62-s37",
+            "h5-l62-s38",
+            "h5-l62-s39",
+            "h5-l62-s40",
+            "h5-l62-s41",
+            "h5-l62-s42",
+            "h5-l62-s43",
+            "h5-l62-s45",
+            "h5-l62-s46",
+            "h5-l62-s47",
+            "h5-l62-s48",
+            "h5-l62-s49",
+            "h5-l62-s50"
+          ],
+          "practice": [
+            "h5-l62-s08",
+            "h5-l62-s09",
+            "h5-l62-s17",
+            "h5-l62-s18",
+            "h5-l62-s26",
+            "h5-l62-s27",
+            "h5-l62-s34",
+            "h5-l62-s35",
+            "h5-l62-s44",
+            "h5-l62-s51",
+            "h5-l62-s52"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l62-v08",
+            "h5-l62-v09",
+            "h5-l62-v13",
+            "h5-l62-v14",
+            "h5-l62-v15",
+            "h5-l62-v06",
+            "h5-l62-v10",
+            "h5-l62-v11"
+          ],
+          "write": [
+            "测|ce4",
+            "升级|sheng1 ji2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l62-s23",
+              "gap": 6,
+              "wrong": [
+                "可爱|ke3 ai4",
+                "可惜|ke3 xi1"
+              ]
+            },
+            {
+              "s": "h5-l62-s39",
+              "gap": 6,
+              "wrong": [
+                "年级|nian2 ji2",
+                "打折|da3 zhe2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "测试|ce4 shi4",
+                "测|ce4"
+              ],
+              "sentences": [
+                "h5-l62-s01",
+                "h5-l62-s02",
+                "h5-l62-s03",
+                "h5-l62-s04",
+                "h5-l62-s05",
+                "h5-l62-s06",
+                "h5-l62-s07"
+              ],
+              "practice": [
+                "h5-l62-s08",
+                "h5-l62-s09"
+              ]
+            },
+            {
+              "words": [
+                "试验|shi4 yan4",
+                "实验|shi2 yan4"
+              ],
+              "sentences": [
+                "h5-l62-s10",
+                "h5-l62-s11",
+                "h5-l62-s12",
+                "h5-l62-s13",
+                "h5-l62-s14",
+                "h5-l62-s15",
+                "h5-l62-s16"
+              ],
+              "practice": [
+                "h5-l62-s17",
+                "h5-l62-s18"
+              ]
+            },
+            {
+              "words": [
+                "强度|qiang2 du4",
+                "可靠|ke3 kao4"
+              ],
+              "sentences": [
+                "h5-l62-s19",
+                "h5-l62-s20",
+                "h5-l62-s21",
+                "h5-l62-s22",
+                "h5-l62-s23",
+                "h5-l62-s24",
+                "h5-l62-s25"
+              ],
+              "practice": [
+                "h5-l62-s26",
+                "h5-l62-s27"
+              ]
+            },
+            {
+              "words": [
+                "品质|pin3 zhi4",
+                "优质|you1 zhi4"
+              ],
+              "sentences": [
+                "h5-l62-s28",
+                "h5-l62-s29",
+                "h5-l62-s30",
+                "h5-l62-s31",
+                "h5-l62-s32",
+                "h5-l62-s33"
+              ],
+              "practice": [
+                "h5-l62-s34",
+                "h5-l62-s35"
+              ],
+              "variants": [
+                "h5-l62-v08",
+                "h5-l62-v09"
+              ]
+            },
+            {
+              "words": [
+                "更换|geng1 huan4",
+                "升级|sheng1 ji2",
+                "更新|geng1 xin1"
+              ],
+              "sentences": [
+                "h5-l62-s36",
+                "h5-l62-s37",
+                "h5-l62-s38",
+                "h5-l62-s39",
+                "h5-l62-s40",
+                "h5-l62-s41",
+                "h5-l62-s42",
+                "h5-l62-s43"
+              ],
+              "practice": [
+                "h5-l62-s44"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l62-s45",
+                "h5-l62-s46",
+                "h5-l62-s47",
+                "h5-l62-s48",
+                "h5-l62-s49",
+                "h5-l62-s50"
+              ],
+              "practice": [
+                "h5-l62-s51",
+                "h5-l62-s52"
+              ],
+              "variants": [
+                "h5-l62-v13",
+                "h5-l62-v14",
+                "h5-l62-v15",
+                "h5-l62-v06",
+                "h5-l62-v10",
+                "h5-l62-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc13",
+          "title": "Kann ein Rad denken?",
+          "goal": "Du hörst, was an einem Fahrrad smart sein kann und was Haoran sich wünscht, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l63",
+          "title": "Auf der Messe",
+          "goal": "Du kannst ein Produkt vorstellen: wie es aussieht, welche Formen es gibt, was es kann und wie man es bedient.",
+          "scene": "Auf einer Messe stellt die Firma das Rad vor. Lena übersetzt für deutsche Kunden.",
+          "kind": "neu",
+          "words": [
+            "发布|fa1 bu4",
+            "高科技|gao1 ke1 ji4",
+            "机器人|ji1 qi4 ren2",
+            "人工|ren2 gong1",
+            "外观|wai4 guan1",
+            "外形|wai4 xing2",
+            "样式|yang4 shi4",
+            "功能|gong1 neng2",
+            "操作|cao1 zuo4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l63-s01",
+            "h5-l63-s02",
+            "h5-l63-s03",
+            "h5-l63-s04",
+            "h5-l63-s05",
+            "h5-l63-s06",
+            "h5-l63-s07",
+            "h5-l63-s10",
+            "h5-l63-s11",
+            "h5-l63-s12",
+            "h5-l63-s13",
+            "h5-l63-s14",
+            "h5-l63-s15",
+            "h5-l63-s16",
+            "h5-l63-s19",
+            "h5-l63-s20",
+            "h5-l63-s21",
+            "h5-l63-s22",
+            "h5-l63-s23",
+            "h5-l63-s24",
+            "h5-l63-s25",
+            "h5-l63-s28",
+            "h5-l63-s29",
+            "h5-l63-s30",
+            "h5-l63-s31",
+            "h5-l63-s32",
+            "h5-l63-s33",
+            "h5-l63-s34",
+            "h5-l63-s37",
+            "h5-l63-s38",
+            "h5-l63-s39",
+            "h5-l63-s40",
+            "h5-l63-s41",
+            "h5-l63-s42"
+          ],
+          "practice": [
+            "h5-l63-s08",
+            "h5-l63-s09",
+            "h5-l63-s17",
+            "h5-l63-s18",
+            "h5-l63-s26",
+            "h5-l63-s27",
+            "h5-l63-s35",
+            "h5-l63-s36",
+            "h5-l63-s43",
+            "h5-l63-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l63-v12",
+            "h5-l63-v14",
+            "h5-l63-v01",
+            "h5-l63-v03",
+            "h5-l63-v05",
+            "h5-l63-v06",
+            "h5-l63-v02",
+            "h5-l63-v13",
+            "h5-l63-v07",
+            "h5-l63-v08",
+            "h5-l63-v09",
+            "h5-l63-v11",
+            "h5-l63-v04",
+            "h5-l63-v10"
+          ],
+          "write": [
+            "发布|fa1 bu4",
+            "外形|wai4 xing2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l63-s14",
+              "gap": 8,
+              "wrong": [
+                "动作|dong4 zuo4",
+                "工人|gong1 ren2"
+              ]
+            },
+            {
+              "s": "h5-l63-s32",
+              "gap": 8,
+              "wrong": [
+                "动作|dong4 zuo4",
+                "工作|gong1 zuo4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "发布|fa1 bu4",
+                "高科技|gao1 ke1 ji4"
+              ],
+              "sentences": [
+                "h5-l63-s01",
+                "h5-l63-s02",
+                "h5-l63-s03",
+                "h5-l63-s04",
+                "h5-l63-s05",
+                "h5-l63-s06",
+                "h5-l63-s07"
+              ],
+              "practice": [
+                "h5-l63-s08",
+                "h5-l63-s09"
+              ]
+            },
+            {
+              "words": [
+                "机器人|ji1 qi4 ren2",
+                "人工|ren2 gong1"
+              ],
+              "sentences": [
+                "h5-l63-s10",
+                "h5-l63-s11",
+                "h5-l63-s12",
+                "h5-l63-s13",
+                "h5-l63-s14",
+                "h5-l63-s15",
+                "h5-l63-s16"
+              ],
+              "practice": [
+                "h5-l63-s17",
+                "h5-l63-s18"
+              ]
+            },
+            {
+              "words": [
+                "外观|wai4 guan1",
+                "外形|wai4 xing2",
+                "样式|yang4 shi4"
+              ],
+              "sentences": [
+                "h5-l63-s19",
+                "h5-l63-s20",
+                "h5-l63-s21",
+                "h5-l63-s22",
+                "h5-l63-s23",
+                "h5-l63-s24",
+                "h5-l63-s25"
+              ],
+              "practice": [
+                "h5-l63-s26",
+                "h5-l63-s27"
+              ]
+            },
+            {
+              "words": [
+                "功能|gong1 neng2",
+                "操作|cao1 zuo4"
+              ],
+              "sentences": [
+                "h5-l63-s28",
+                "h5-l63-s29",
+                "h5-l63-s30",
+                "h5-l63-s31",
+                "h5-l63-s32",
+                "h5-l63-s33",
+                "h5-l63-s34"
+              ],
+              "practice": [
+                "h5-l63-s35",
+                "h5-l63-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l63-s37",
+                "h5-l63-s38",
+                "h5-l63-s39",
+                "h5-l63-s40"
+              ],
+              "variants": [
+                "h5-l63-v12",
+                "h5-l63-v14",
+                "h5-l63-v01",
+                "h5-l63-v03",
+                "h5-l63-v05",
+                "h5-l63-v06",
+                "h5-l63-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l63-s41",
+                "h5-l63-s42"
+              ],
+              "practice": [
+                "h5-l63-s43",
+                "h5-l63-s44"
+              ],
+              "variants": [
+                "h5-l63-v13",
+                "h5-l63-v07",
+                "h5-l63-v08",
+                "h5-l63-v09",
+                "h5-l63-v11",
+                "h5-l63-v04",
+                "h5-l63-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv13",
+          "title": "Am Stand",
+          "goal": "Du spielst Lena und übersetzt die Fragen eines deutschen Kunden, auch eine, bei der dir ein Wort fehlt.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr13",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ein neues E-Bike“, „Wie funktioniert es?“, „Im Test“ und „Auf der Messe“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l64",
+          "title": "Die Probefahrt",
+          "goal": "Du kannst sagen, wozu etwas dient und wofür es geeignet ist, wie praktisch und wendig es ist, und von einer Probefahrt erzählen.",
+          "scene": "Deutsche Kunden fahren Probe, und einer will gleich Räder für seine Firma.",
+          "kind": "neu",
+          "words": [
+            "试用|shi4 yong4",
+            "实用|shi2 yong4",
+            "用途|yong4 tu2",
+            "适用|shi4 yong4",
+            "便利|bian4 li4",
+            "灵活|ling2 huo2",
+            "强大|qiang2 da4",
+            "移动|yi2 dong4"
+          ],
+          "grammar": [
+            "h5-g361"
+          ],
+          "sentences": [
+            "h5-l64-s01",
+            "h5-l64-s02",
+            "h5-l64-s03",
+            "h5-l64-s04",
+            "h5-l64-s05",
+            "h5-l64-s06",
+            "h5-l64-s07",
+            "h5-l64-s10",
+            "h5-l64-s11",
+            "h5-l64-s12",
+            "h5-l64-s13",
+            "h5-l64-s14",
+            "h5-l64-s15",
+            "h5-l64-s16",
+            "h5-l64-s19",
+            "h5-l64-s20",
+            "h5-l64-s21",
+            "h5-l64-s22",
+            "h5-l64-s23",
+            "h5-l64-s24",
+            "h5-l64-s25",
+            "h5-l64-s28",
+            "h5-l64-s29",
+            "h5-l64-s30",
+            "h5-l64-s31",
+            "h5-l64-s32",
+            "h5-l64-s33",
+            "h5-l64-s34",
+            "h5-l64-s37",
+            "h5-l64-s38",
+            "h5-l64-s39",
+            "h5-l64-s40",
+            "h5-l64-s41",
+            "h5-l64-s42"
+          ],
+          "practice": [
+            "h5-l64-s08",
+            "h5-l64-s09",
+            "h5-l64-s17",
+            "h5-l64-s18",
+            "h5-l64-s26",
+            "h5-l64-s27",
+            "h5-l64-s35",
+            "h5-l64-s36",
+            "h5-l64-s43",
+            "h5-l64-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l64-v10",
+            "h5-l64-v11",
+            "h5-l64-v01",
+            "h5-l64-v03",
+            "h5-l64-v04",
+            "h5-l64-v02",
+            "h5-l64-v06",
+            "h5-l64-v07",
+            "h5-l64-v08",
+            "h5-l64-v05",
+            "h5-l64-v09"
+          ],
+          "drills": [
+            {
+              "s": "h5-l64-s03",
+              "gap": 10,
+              "wrong": [
+                "实际|shi2 ji4",
+                "使用|shi3 yong4"
+              ]
+            },
+            {
+              "s": "h5-l64-s22",
+              "gap": 4,
+              "wrong": [
+                "生活|sheng1 huo2",
+                "活动|huo2 dong4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "试用|shi4 yong4",
+                "实用|shi2 yong4"
+              ],
+              "sentences": [
+                "h5-l64-s01",
+                "h5-l64-s02",
+                "h5-l64-s03",
+                "h5-l64-s04",
+                "h5-l64-s05",
+                "h5-l64-s06",
+                "h5-l64-s07"
+              ],
+              "practice": [
+                "h5-l64-s08",
+                "h5-l64-s09"
+              ]
+            },
+            {
+              "words": [
+                "用途|yong4 tu2",
+                "适用|shi4 yong4"
+              ],
+              "sentences": [
+                "h5-l64-s10",
+                "h5-l64-s11",
+                "h5-l64-s12",
+                "h5-l64-s13",
+                "h5-l64-s14",
+                "h5-l64-s15",
+                "h5-l64-s16"
+              ],
+              "practice": [
+                "h5-l64-s17",
+                "h5-l64-s18"
+              ]
+            },
+            {
+              "words": [
+                "便利|bian4 li4",
+                "灵活|ling2 huo2"
+              ],
+              "grammar": [
+                "h5-g361"
+              ],
+              "sentences": [
+                "h5-l64-s19",
+                "h5-l64-s20",
+                "h5-l64-s21",
+                "h5-l64-s22",
+                "h5-l64-s23",
+                "h5-l64-s24",
+                "h5-l64-s25"
+              ],
+              "practice": [
+                "h5-l64-s26",
+                "h5-l64-s27"
+              ]
+            },
+            {
+              "words": [
+                "强大|qiang2 da4",
+                "移动|yi2 dong4"
+              ],
+              "sentences": [
+                "h5-l64-s28",
+                "h5-l64-s29",
+                "h5-l64-s30",
+                "h5-l64-s31",
+                "h5-l64-s32",
+                "h5-l64-s33",
+                "h5-l64-s34"
+              ],
+              "practice": [
+                "h5-l64-s35",
+                "h5-l64-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l64-s37",
+                "h5-l64-s38",
+                "h5-l64-s39",
+                "h5-l64-s40"
+              ],
+              "variants": [
+                "h5-l64-v10",
+                "h5-l64-v11",
+                "h5-l64-v01",
+                "h5-l64-v03",
+                "h5-l64-v04",
+                "h5-l64-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l64-s41",
+                "h5-l64-s42"
+              ],
+              "practice": [
+                "h5-l64-s43",
+                "h5-l64-s44"
+              ],
+              "variants": [
+                "h5-l64-v06",
+                "h5-l64-v07",
+                "h5-l64-v08",
+                "h5-l64-v05",
+                "h5-l64-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st13",
+          "title": "Eine Stunde",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t13",
+          "title": "Test: Die Messe",
+          "goal": "Du zeigst, dass du über ein neues Produkt, seine Technik, Tests und Funktionen sprechen und zwei Verben sinnvoll verbinden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l60-s03",
+            "h5-l60-s09",
+            "h5-l60-s12",
+            "h5-l60-s20",
+            "h5-l60-s22",
+            "h5-l60-s26",
+            "h5-l60-s31",
+            "h5-l60-s35",
+            "h5-l61-s03",
+            "h5-l61-s05",
+            "h5-l61-s10",
+            "h5-l61-s13",
+            "h5-l61-s24",
+            "h5-l61-s30",
+            "h5-l61-s32",
+            "h5-l61-s38",
+            "h5-l61-s42",
+            "h5-l61-s43",
+            "h5-l62-s01",
+            "h5-l62-s05",
+            "h5-l62-s12",
+            "h5-l62-s22",
+            "h5-l62-s23",
+            "h5-l62-s30",
+            "h5-l62-s36",
+            "h5-l62-s41",
+            "h5-l62-s46",
+            "h5-l63-s01",
+            "h5-l63-s05",
+            "h5-l63-s10",
+            "h5-l63-s14",
+            "h5-l63-s19",
+            "h5-l63-s22",
+            "h5-l63-s31",
+            "h5-l63-s40",
+            "h5-l64-s03",
+            "h5-l64-s10",
+            "h5-l64-s13",
+            "h5-l64-s19",
+            "h5-l64-s22",
+            "h5-l64-s28",
+            "h5-l64-s33",
+            "h5-l64-s40"
+          ],
+          "write": [
+            "创造|chuang4 zao4",
+            "测|ce4",
+            "升级|sheng1 ji2",
+            "发布|fa1 bu4",
+            "外形|wai4 xing2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l60-s03",
+                "h5-l60-s09",
+                "h5-l60-s12",
+                "h5-l60-s20",
+                "h5-l60-s22",
+                "h5-l60-s26",
+                "h5-l60-s31",
+                "h5-l60-s35"
+              ]
+            },
+            {
+              "review": [
+                "h5-l61-s03",
+                "h5-l61-s05",
+                "h5-l61-s10",
+                "h5-l61-s13",
+                "h5-l61-s24",
+                "h5-l61-s30",
+                "h5-l61-s32",
+                "h5-l61-s38"
+              ]
+            },
+            {
+              "review": [
+                "h5-l61-s42",
+                "h5-l61-s43",
+                "h5-l62-s01",
+                "h5-l62-s05",
+                "h5-l62-s12",
+                "h5-l62-s22",
+                "h5-l62-s23",
+                "h5-l62-s30"
+              ]
+            },
+            {
+              "review": [
+                "h5-l62-s36",
+                "h5-l62-s41",
+                "h5-l62-s46",
+                "h5-l63-s01",
+                "h5-l63-s05",
+                "h5-l63-s10",
+                "h5-l63-s14",
+                "h5-l63-s19"
+              ]
+            },
+            {
+              "review": [
+                "h5-l63-s22",
+                "h5-l63-s31",
+                "h5-l63-s40",
+                "h5-l64-s03",
+                "h5-l64-s10",
+                "h5-l64-s13",
+                "h5-l64-s19",
+                "h5-l64-s22"
+              ]
+            },
+            {
+              "review": [
+                "h5-l64-s28",
+                "h5-l64-s33",
+                "h5-l64-s40"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-pc13-zeichen",
+          "after": "h5-pc13"
+        },
+        {
+          "id": "h5-u13-zeichen",
+          "after": "h5-st13"
+        }
+      ]
     }
   ]
 }

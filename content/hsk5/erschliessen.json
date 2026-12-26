@@ -543,6 +543,34 @@
         "情况|qing2 kuang4",
         "感情|gan3 qing2"
       ]
+    },
+    "电动|dian4 dong4": {
+      "wrong": [
+        "电视|dian4 shi4",
+        "动物|dong4 wu4",
+        "电脑|dian4 nao3"
+      ]
+    },
+    "全新|quan2 xin1": {
+      "wrong": [
+        "全部|quan2 bu4",
+        "新鲜|xin1 xian1",
+        "完全|wan2 quan2"
+      ]
+    },
+    "自动|zi4 dong4": {
+      "wrong": [
+        "自己|zi4 ji3",
+        "运动|yun4 dong4",
+        "自然|zi4 ran2"
+      ]
+    },
+    "试用|shi4 yong4": {
+      "wrong": [
+        "使用|shi3 yong4",
+        "考试|kao3 shi4",
+        "有用|you3 yong4"
+      ]
     }
   }
 }

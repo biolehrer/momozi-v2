@@ -11202,6 +11202,1139 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv13",
+      "title": "Am Stand",
+      "scene": "Am Nachmittag kommt ein deutscher Kunde mit weiteren Fragen an den Stand der Firma.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiaochen": {
+          "name": "小陈",
+          "de": "Xiao Chen",
+          "voice": "m"
+        },
+        "laoli": {
+          "name": "老李",
+          "de": "Lao Li",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv13-01",
+          "who": "laoli",
+          "zh": "丽娜，那位德国客户又来了，他说还有几个问题。",
+          "words": [
+            "丽娜|li4 na4",
+            "那|na4",
+            "位|wei4",
+            "德国|de2 guo2",
+            "客户|ke4 hu4",
+            "又|you4",
+            "来|lai2",
+            "了|le5",
+            "他|ta1",
+            "说|shuo1",
+            "还|hai2",
+            "有|you3",
+            "几|ji3",
+            "个|ge4",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "li4 na4 , na4/wei4/de2 guo2/ke4 hu4/you4/lai2/le5 , ta1/shuo1/hai2/you2/ji3/ge5/wen4 ti2 .",
+          "de": "Lena, der deutsche Kunde ist wieder da, er sagt, er hat noch ein paar Fragen.",
+          "lit": "Lena, jener deutsche Kunde ist wieder gekommen, er sagt, es gibt noch einige Fragen."
+        },
+        {
+          "id": "h5-cv13-02",
+          "who": "lena",
+          "zh": "没问题，我去问问他想知道什么。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "去|qu4",
+            "问问|wen4 wen5",
+            "他|ta1",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "mei2/wen4 ti2 , wo3/qu4/wen4 wen5/ta1/xiang3/zhi1 dao4/shen2 me5 .",
+          "de": "Kein Problem, ich frage ihn, was er wissen möchte.",
+          "lit": "Kein Problem, ich gehe ihn fragen, was er wissen will.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我现在要去吃饭。",
+                "words": [
+                  "我|wo3",
+                  "现在|xian4 zai4",
+                  "要|yao4",
+                  "去|qu4",
+                  "吃|chi1",
+                  "饭|fan4"
+                ],
+                "spoken": "wo3/xian4 zai4/yao4/qu4/chi1/fan4 .",
+                "de": "Ich gehe jetzt essen.",
+                "why": "Der Kunde wartet, und Lena ist zum Übersetzen da."
+              },
+              {
+                "zh": "你自己跟他说德语吧。",
+                "words": [
+                  "你|ni3",
+                  "自己|zi4 ji3",
+                  "跟|gen1",
+                  "他|ta1",
+                  "说|shuo1",
+                  "德语|de2 yu3",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/zi4 ji3/gen1/ta1/shuo1/de2 yu3/ba5 .",
+                "de": "Sprich du doch Deutsch mit ihm.",
+                "why": "Lao Li kann kein Deutsch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-03",
+          "who": "xiaochen",
+          "zh": "他问什么，你翻译给我，我来回答。",
+          "words": [
+            "他|ta1",
+            "问|wen4",
+            "什么|shen2 me5",
+            "你|ni3",
+            "翻译|fan1 yi4",
+            "给|gei3",
+            "我|wo3",
+            "我|wo3",
+            "来|lai2",
+            "回答|hui2 da2"
+          ],
+          "spoken": "ta1/wen4/shen2 me5 , ni3/fan1 yi4/gei2/wo3 , wo3/lai2/hui2 da2 .",
+          "de": "Was er fragt, übersetzt du mir, und ich antworte.",
+          "lit": "Was er fragt, übersetzt du für mich, ich antworte."
+        },
+        {
+          "id": "h5-cv13-04",
+          "who": "lena",
+          "zh": "他想知道，在德国的冬天，车的电池也可靠吗？",
+          "words": [
+            "他|ta1",
+            "想|xiang3",
+            "知道|zhi1 dao4",
+            "在|zai4",
+            "德国|de2 guo2",
+            "的|de5",
+            "冬天|dong1 tian1",
+            "车|che1",
+            "的|de5",
+            "电池|dian4 chi2",
+            "也|ye3",
+            "可靠|ke3 kao4",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/xiang3/zhi1 dao4 , zai4/de2 guo2/de5/dong1 tian1 , che1/de5/dian4 chi2/ye2/ke3 kao4/ma5 ?",
+          "de": "Er möchte wissen, ob der Akku auch im deutschen Winter zuverlässig ist.",
+          "lit": "Er will wissen, im Winter in Deutschland, ist der Akku des Fahrzeugs auch zuverlässig?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他想知道，你今天晚上有没有时间。",
+                "words": [
+                  "他|ta1",
+                  "想|xiang3",
+                  "知道|zhi1 dao4",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "晚上|wan3 shang5",
+                  "有|you3",
+                  "没有|mei2 you3",
+                  "时间|shi2 jian1"
+                ],
+                "spoken": "ta1/xiang3/zhi1 dao4 , ni3/jin1 tian1/wan3 shang5/you3/mei2 you3/shi2 jian1 .",
+                "de": "Er möchte wissen, ob du heute Abend Zeit hast.",
+                "why": "Der Kunde fragt nach dem Rad, nicht nach Xiao Chen."
+              },
+              {
+                "zh": "他想知道，德国的冬天冷不冷。",
+                "words": [
+                  "他|ta1",
+                  "想|xiang3",
+                  "知道|zhi1 dao4",
+                  "德国|de2 guo2",
+                  "的|de5",
+                  "冬天|dong1 tian1",
+                  "冷|leng3",
+                  "不|bu4",
+                  "冷|leng3"
+                ],
+                "spoken": "ta1/xiang3/zhi1 dao4 , de2 guo2/de5/dong1 tian1/leng3/bu5/leng3 .",
+                "de": "Er möchte wissen, ob es im deutschen Winter kalt ist.",
+                "why": "Das weiß der Kunde aus Deutschland selbst am besten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-05",
+          "who": "xiaochen",
+          "zh": "可靠。我们做过实验，车放在很冷的房间里也能用，只是电池用得快一点儿。",
+          "words": [
+            "可靠|ke3 kao4",
+            "我们|wo3 men5",
+            "做|zuo4",
+            "过|guo5",
+            "实验|shi2 yan4",
+            "车|che1",
+            "放|fang4",
+            "在|zai4",
+            "很|hen3",
+            "冷|leng3",
+            "的|de5",
+            "房间|fang2 jian1",
+            "里|li3",
+            "也|ye3",
+            "能|neng2",
+            "用|yong4",
+            "只是|zhi3 shi4",
+            "电池|dian4 chi2",
+            "用|yong4",
+            "得|de5",
+            "快|kuai4",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "ke3 kao4 . wo3 men5/zuo4/guo5/shi2 yan4 , che1/fang4/zai4/hen2/leng3/de5/fang2 jian1/li5/ye3/neng2/yong4 , zhi3 shi4/dian4 chi2/yong4/de5/kuai4/yi4 dian3 r5 .",
+          "de": "Ja. Wir haben es im Experiment geprüft: Auch in einem sehr kalten Raum funktioniert das Rad, der Akku wird nur etwas schneller leer.",
+          "lit": "Zuverlässig. Wir haben Experimente gemacht, auch wenn das Fahrzeug in ein sehr kaltes Zimmer gestellt wird, kann man es benutzen, nur wird der Akku etwas schneller verbraucht."
+        },
+        {
+          "id": "h5-cv13-06",
+          "who": "lena",
+          "zh": "好，我跟他说。他又问，手机应用有德语的吗？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "跟|gen1",
+            "他|ta1",
+            "说|shuo1",
+            "他|ta1",
+            "又|you4",
+            "问|wen4",
+            "手机|shou3 ji1",
+            "应用|ying4 yong4",
+            "有|you3",
+            "德语|de2 yu3",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 , wo3/gen1/ta1/shuo1 . ta1/you4/wen4 , shou3 ji1/ying4 yong4/you3/de2 yu3/de5/ma5 ?",
+          "de": "Gut, ich sage es ihm. Er fragt außerdem, ob es die App auch auf Deutsch gibt.",
+          "lit": "Gut, ich sage es ihm. Er fragt noch, gibt es die Handy-Anwendung auf Deutsch?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我跟他说。他又问，你多大了？",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "跟|gen1",
+                  "他|ta1",
+                  "说|shuo1",
+                  "他|ta1",
+                  "又|you4",
+                  "问|wen4",
+                  "你|ni3",
+                  "多|duo1",
+                  "大|da4",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , wo3/gen1/ta1/shuo1 . ta1/you4/wen4 , ni3/duo1/da4/le5 ?",
+                "de": "Gut, ich sage es ihm. Er fragt außerdem, wie alt du bist.",
+                "why": "Der Kunde fragt nach dem Rad, nicht nach Xiao Chen."
+              },
+              {
+                "zh": "他说他不喜欢用手机。",
+                "words": [
+                  "他|ta1",
+                  "说|shuo1",
+                  "他|ta1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "用|yong4",
+                  "手机|shou3 ji1"
+                ],
+                "spoken": "ta1/shuo1/ta1/bu4/xi3 huan5/yong4/shou3 ji1 .",
+                "de": "Er sagt, er benutzt nicht gern ein Handy.",
+                "why": "Die nächste Frage betrifft die App, Xiao Chen antwortet gleich darauf."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-07",
+          "who": "xiaochen",
+          "zh": "有啊。应用里的德语都是你翻译的，你忘了？",
+          "words": [
+            "有|you3",
+            "啊|a5",
+            "应用|ying4 yong4",
+            "里|li3",
+            "的|de5",
+            "德语|de2 yu3",
+            "都|dou1",
+            "是|shi4",
+            "你|ni3",
+            "翻译|fan1 yi4",
+            "的|de5",
+            "你|ni3",
+            "忘|wang4",
+            "了|le5"
+          ],
+          "spoken": "you3/a5 . ying4 yong4/li3/de5/de2 yu3/dou1/shi4/ni3/fan1 yi4/de5 , ni3/wang4/le5 ?",
+          "de": "Natürlich. Das Deutsch in der App hast doch du übersetzt, hast du das vergessen?",
+          "lit": "Gibt es. Das Deutsch in der Anwendung hast alles du übersetzt, hast du es vergessen?"
+        },
+        {
+          "id": "h5-cv13-08",
+          "who": "lena",
+          "zh": "对，我差点儿忘了！他还问，车的颜色能不能改？他的公司想要绿色的。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "差点儿|cha4 dian3 r5",
+            "忘|wang4",
+            "了|le5",
+            "他|ta1",
+            "还|hai2",
+            "问|wen4",
+            "车|che1",
+            "的|de5",
+            "颜色|yan2 se4",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "改|gai3",
+            "他|ta1",
+            "的|de5",
+            "公司|gong1 si1",
+            "想|xiang3",
+            "要|yao4",
+            "绿色|lv4 se4",
+            "的|de5"
+          ],
+          "spoken": "dui4 , wo3/cha4 dian3 r5/wang4/le5 ! ta1/hai2/wen4 , che1/de5/yan2 se4/neng2/bu5/neng2/gai3 ? ta1/de5/gong1 si1/xiang3/yao4/lv4 se4/de5 .",
+          "de": "Stimmt, fast hätte ich es vergessen! Er fragt auch, ob man die Farbe ändern kann. Seine Firma möchte grüne Räder.",
+          "lit": "Richtig, ich hätte es fast vergessen! Er fragt noch, kann man die Farbe des Fahrzeugs ändern? Seine Firma will grüne.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，是老李翻译的。",
+                "words": [
+                  "对|dui4",
+                  "是|shi4",
+                  "老|lao3",
+                  "李|li3",
+                  "翻译|fan1 yi4",
+                  "的|de5"
+                ],
+                "spoken": "dui4 , shi4/lao2/li3/fan1 yi4/de5 .",
+                "de": "Stimmt, das hat Lao Li übersetzt.",
+                "why": "Lao Li kann kein Deutsch, Lena hat übersetzt."
+              },
+              {
+                "zh": "他还问，你喜欢什么颜色？",
+                "words": [
+                  "他|ta1",
+                  "还|hai2",
+                  "问|wen4",
+                  "你|ni3",
+                  "喜欢|xi3 huan5",
+                  "什么|shen2 me5",
+                  "颜色|yan2 se4"
+                ],
+                "spoken": "ta1/hai2/wen4 , ni2/xi3 huan5/shen2 me5/yan2 se4 ?",
+                "de": "Er fragt auch, welche Farbe du magst.",
+                "why": "Es geht um die Farbe für seine Firma, nicht um Xiao Chens Geschmack."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-09",
+          "who": "laoli",
+          "zh": "能改。只要买得多，什么颜色都行。",
+          "words": [
+            "能|neng2",
+            "改|gai3",
+            "只要|zhi3 yao4",
+            "买|mai3",
+            "得|de5",
+            "多|duo1",
+            "什么|shen2 me5",
+            "颜色|yan2 se4",
+            "都|dou1",
+            "行|xing2"
+          ],
+          "spoken": "neng2/gai3 . zhi3 yao4/mai3/de5/duo1 , shen2 me5/yan2 se4/dou1/xing2 .",
+          "de": "Das geht. Wenn er genug kauft, ist jede Farbe möglich.",
+          "lit": "Kann man ändern. Wenn man nur viel kauft, geht jede Farbe."
+        },
+        {
+          "id": "h5-cv13-10",
+          "who": "lena",
+          "zh": "最后一个问题有点儿难。他问的是技术方面的一个词，我用德语也不知道是什么意思。",
+          "words": [
+            "最后|zui4 hou4",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "有点儿|you3 dian3 r5",
+            "难|nan2",
+            "他|ta1",
+            "问|wen4",
+            "的|de5",
+            "是|shi4",
+            "技术|ji4 shu4",
+            "方面|fang1 mian4",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "词|ci2",
+            "我|wo3",
+            "用|yong4",
+            "德语|de2 yu3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "意思|yi4 si5"
+          ],
+          "spoken": "zui4 hou4/yi2/ge5/wen4 ti2/you2 dian3 r5/nan2 . ta1/wen4/de5/shi4/ji4 shu4/fang1 mian4/de5/yi2/ge5/ci2 , wo3/yong4/de2 yu2/ye3/bu4/zhi1 dao4/shi4/shen2 me5/yi4 si5 .",
+          "de": "Die letzte Frage ist etwas schwierig. Er fragt nach einem technischen Wort, das ich nicht einmal auf Deutsch verstehe.",
+          "lit": "Die letzte Frage ist etwas schwer. Was er fragt, ist ein Wort aus dem technischen Bereich, auch auf Deutsch weiß ich nicht, was es bedeutet.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "最后一个问题很简单，他问几点了。",
+                "words": [
+                  "最后|zui4 hou4",
+                  "一|yi1",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "很|hen3",
+                  "简单|jian3 dan1",
+                  "他|ta1",
+                  "问|wen4",
+                  "几|ji3",
+                  "点|dian3",
+                  "了|le5"
+                ],
+                "spoken": "zui4 hou4/yi2/ge5/wen4 ti2/hen2/jian3 dan1 , ta1/wen4/ji2/dian3/le5 .",
+                "de": "Die letzte Frage ist einfach, er fragt, wie spät es ist.",
+                "why": "Lena sagt gleich, dass sie ein Wort nicht versteht, also ist die Frage nicht einfach."
+              },
+              {
+                "zh": "最后一个问题我不想翻译。",
+                "words": [
+                  "最后|zui4 hou4",
+                  "一|yi1",
+                  "个|ge4",
+                  "问题|wen4 ti2",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "翻译|fan1 yi4"
+                ],
+                "spoken": "zui4 hou4/yi2/ge5/wen4 ti2/wo3/bu4/xiang3/fan1 yi4 .",
+                "de": "Die letzte Frage will ich nicht übersetzen.",
+                "why": "Lena will helfen, ihr fehlt nur ein Wort."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-11",
+          "who": "xiaochen",
+          "zh": "什么词？你说说看。",
+          "words": [
+            "什么|shen2 me5",
+            "词|ci2",
+            "你|ni3",
+            "说说|shuo1 shuo5",
+            "看|kan4"
+          ],
+          "spoken": "shen2 me5/ci2 ? ni3/shuo1 shuo5/kan4 .",
+          "de": "Was für ein Wort? Sag mal.",
+          "lit": "Was für ein Wort? Sag es mal und schauen wir."
+        },
+        {
+          "id": "h5-cv13-12",
+          "who": "lena",
+          "zh": "我只听懂了，它跟电池和速度有关。",
+          "words": [
+            "我|wo3",
+            "只|zhi3",
+            "听|ting1",
+            "懂|dong3",
+            "了|le5",
+            "它|ta1",
+            "跟|gen1",
+            "电池|dian4 chi2",
+            "和|he2",
+            "速度|su4 du4",
+            "有关|you3 guan1"
+          ],
+          "spoken": "wo2/zhi3/ting1/dong3/le5 , ta1/gen1/dian4 chi2/he2/su4 du4/you3 guan1 .",
+          "de": "Ich habe nur verstanden, dass es etwas mit dem Akku und dem Tempo zu tun hat.",
+          "lit": "Ich habe nur verstanden, es hängt mit Akku und Geschwindigkeit zusammen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我只听懂了，它是一种水果。",
+                "words": [
+                  "我|wo3",
+                  "只|zhi3",
+                  "听|ting1",
+                  "懂|dong3",
+                  "了|le5",
+                  "它|ta1",
+                  "是|shi4",
+                  "一|yi1",
+                  "种|zhong3",
+                  "水果|shui3 guo3"
+                ],
+                "spoken": "wo2/zhi3/ting1/dong3/le5 , ta1/shi4/yi4/zhong2/shui2 guo3 .",
+                "de": "Ich habe nur verstanden, dass es ein Obst ist.",
+                "why": "Es geht um ein technisches Wort zum Rad."
+              },
+              {
+                "zh": "我听懂了，可是我不想说。",
+                "words": [
+                  "我|wo3",
+                  "听|ting1",
+                  "懂|dong3",
+                  "了|le5",
+                  "可是|ke3 shi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "说|shuo1"
+                ],
+                "spoken": "wo3/ting1/dong3/le5 , ke3 shi4/wo3/bu4/xiang3/shuo1 .",
+                "de": "Ich habe es verstanden, will es aber nicht sagen.",
+                "why": "Lena will ja Hilfe, um das Wort zu übersetzen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-13",
+          "who": "xiaochen",
+          "zh": "我给你画一下，你看是不是这个。",
+          "words": [
+            "我|wo3",
+            "给|gei3",
+            "你|ni3",
+            "画|hua4",
+            "一下|yi2 xia4",
+            "你|ni3",
+            "看|kan4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "这个|zhe4 ge5"
+          ],
+          "spoken": "wo2/gei2/ni3/hua4/yi2 xia4 , ni3/kan4/shi4/bu5/shi4/zhe4 ge5 .",
+          "de": "Ich zeichne es dir auf, schau, ob es das ist.",
+          "lit": "Ich zeichne es dir einmal, schau, ob es dies ist."
+        },
+        {
+          "id": "h5-cv13-14",
+          "who": "lena",
+          "zh": "对，就是这个！原来是这个意思。",
+          "words": [
+            "对|dui4",
+            "就是|jiu4 shi4",
+            "这个|zhe4 ge5",
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "这个|zhe4 ge5",
+            "意思|yi4 si5"
+          ],
+          "spoken": "dui4 , jiu4 shi4/zhe4 ge5 ! yuan2 lai2/shi4/zhe4 ge5/yi4 si5 .",
+          "de": "Ja, genau das! Das bedeutet es also.",
+          "lit": "Richtig, eben dies! Ursprünglich ist das die Bedeutung.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不对，这是一个包子。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "这|zhe4",
+                  "是|shi4",
+                  "一|yi1",
+                  "个|ge4",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "bu2/dui4 , zhe4/shi4/yi2/ge5/bao1 zi5 .",
+                "de": "Nein, das ist ein Baozi.",
+                "why": "Xiao Chen hat etwas Technisches gezeichnet, und es passt."
+              },
+              {
+                "zh": "你画得太快，我没看见。",
+                "words": [
+                  "你|ni3",
+                  "画|hua4",
+                  "得|de5",
+                  "太|tai4",
+                  "快|kuai4",
+                  "我|wo3",
+                  "没|mei2",
+                  "看见|kan4 jian4"
+                ],
+                "spoken": "ni3/hua4/de5/tai4/kuai4 , wo3/mei2/kan4 jian4 .",
+                "de": "Du zeichnest zu schnell, ich habe nichts gesehen.",
+                "why": "Lena hat das Bild gerade erkannt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-15",
+          "who": "xiaochen",
+          "zh": "这个词，中文我也很少说，我们平时都用英语。",
+          "words": [
+            "这个|zhe4 ge5",
+            "词|ci2",
+            "中文|zhong1 wen2",
+            "我|wo3",
+            "也|ye3",
+            "很|hen3",
+            "少|shao3",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "平时|ping2 shi2",
+            "都|dou1",
+            "用|yong4",
+            "英语|ying1 yu3"
+          ],
+          "spoken": "zhe4 ge5/ci2 , zhong1 wen2/wo2/ye2/hen2/shao3/shuo1 , wo3 men5/ping2 shi2/dou1/yong4/ying1 yu3 .",
+          "de": "Das Wort sage ich selbst auf Chinesisch kaum, wir benutzen im Alltag immer das englische.",
+          "lit": "Dieses Wort sage ich auf Chinesisch auch sehr selten, normalerweise benutzen wir alle Englisch."
+        },
+        {
+          "id": "h5-cv13-16",
+          "who": "lena",
+          "zh": "所以我不知道。回去以后，我要把它写进我的本子里。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "回去|hui2 qu4",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "要|yao4",
+            "把|ba3",
+            "它|ta1",
+            "写|xie3",
+            "进|jin4",
+            "我|wo3",
+            "的|de5",
+            "本子|ben3 zi5",
+            "里|li3"
+          ],
+          "spoken": "suo2 yi2/wo3/bu4/zhi1 dao4 . hui2 qu5/yi3 hou4 , wo3/yao4/ba3/ta1/xie3/jin4/wo3/de5/ben3 zi5/li5 .",
+          "de": "Deshalb kannte ich es nicht. Wenn ich zurück bin, schreibe ich es in mein Heft.",
+          "lit": "Deshalb weiß ich es nicht. Nachdem ich zurückgegangen bin, will ich es in mein Heft hineinschreiben.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "所以我不知道。这个词不重要，我们别说了。",
+                "words": [
+                  "所以|suo3 yi3",
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "这个|zhe4 ge5",
+                  "词|ci2",
+                  "不|bu4",
+                  "重要|zhong4 yao4",
+                  "我们|wo3 men5",
+                  "别|bie2",
+                  "说|shuo1",
+                  "了|le5"
+                ],
+                "spoken": "suo2 yi2/wo3/bu4/zhi1 dao4 . zhe4 ge5/ci2/bu2/zhong4 yao4 , wo3 men5/bie2/shuo1/le5 .",
+                "de": "Deshalb kannte ich es nicht. Das Wort ist unwichtig, lassen wir es.",
+                "why": "Der Kunde hat genau danach gefragt."
+              },
+              {
+                "zh": "那我以后也只说英语。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "以后|yi3 hou4",
+                  "也|ye3",
+                  "只|zhi3",
+                  "说|shuo1",
+                  "英语|ying1 yu3"
+                ],
+                "spoken": "na4/wo2/yi3 hou4/ye2/zhi3/shuo1/ying1 yu3 .",
+                "de": "Dann spreche ich ab jetzt auch nur Englisch.",
+                "why": "Lena übersetzt Deutsch und Chinesisch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-17",
+          "who": "laoli",
+          "zh": "丽娜，他听了以后很满意，还拿了一张我们的广告。",
+          "words": [
+            "丽娜|li4 na4",
+            "他|ta1",
+            "听|ting1",
+            "了|le5",
+            "以后|yi3 hou4",
+            "很|hen3",
+            "满意|man3 yi4",
+            "还|hai2",
+            "拿|na2",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "我们|wo3 men5",
+            "的|de5",
+            "广告|guang3 gao4"
+          ],
+          "spoken": "li4 na4 , ta1/ting1/le5/yi3 hou4/hen2/man3 yi4 , hai2/na2/le5/yi4/zhang1/wo3 men5/de5/guang3 gao4 .",
+          "de": "Lena, er ist sehr zufrieden mit der Antwort und hat einen unserer Prospekte mitgenommen.",
+          "lit": "Lena, nachdem er es gehört hat, ist er sehr zufrieden, er hat noch eine unserer Werbungen genommen."
+        },
+        {
+          "id": "h5-cv13-18",
+          "who": "lena",
+          "zh": "他说明天还想来骑一骑新车。",
+          "words": [
+            "他|ta1",
+            "说明|shuo1 ming2",
+            "天|tian1",
+            "还|hai2",
+            "想|xiang3",
+            "来|lai2",
+            "骑|qi2",
+            "一|yi1",
+            "骑|qi2",
+            "新|xin1",
+            "车|che1"
+          ],
+          "spoken": "ta1/shuo1 ming2/tian1/hai2/xiang3/lai2/qi2/yi4/qi2/xin1/che1 .",
+          "de": "Er sagt, morgen will er noch einmal kommen und das neue Rad fahren.",
+          "lit": "Er sagt, morgen will er noch kommen und das neue Fahrzeug ein wenig fahren.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他说他再也不来了。",
+                "words": [
+                  "他|ta1",
+                  "说|shuo1",
+                  "他|ta1",
+                  "再|zai4",
+                  "也|ye3",
+                  "不|bu4",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "ta1/shuo1/ta1/zai4/ye3/bu4/lai2/le5 .",
+                "de": "Er sagt, er kommt nie wieder.",
+                "why": "Er ist doch zufrieden und hat einen Prospekt mitgenommen."
+              },
+              {
+                "zh": "他说他想买那个机器人。",
+                "words": [
+                  "他|ta1",
+                  "说|shuo1",
+                  "他|ta1",
+                  "想|xiang3",
+                  "买|mai3",
+                  "那个|na4 ge5",
+                  "机器人|ji1 qi4 ren2"
+                ],
+                "spoken": "ta1/shuo1/ta1/xiang2/mai3/na4 ge5/ji1 qi4 ren2 .",
+                "de": "Er sagt, er will den Roboter kaufen.",
+                "why": "Er interessiert sich für das Rad, nicht für den Roboter."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-19",
+          "who": "xiaochen",
+          "zh": "太好了。不试不知道，他骑了就会喜欢。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "不|bu4",
+            "试|shi4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "他|ta1",
+            "骑|qi2",
+            "了|le5",
+            "就|jiu4",
+            "会|hui4",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "tai4/hao3/le5 . bu2/shi4/bu4/zhi1 dao4 , ta1/qi2/le5/jiu4/hui4/xi3 huan5 .",
+          "de": "Super. Wer es probiert, merkt es: Wenn er fährt, wird es ihm gefallen.",
+          "lit": "Sehr gut. Wenn man es nicht versucht, weiß man es nicht, wenn er gefahren ist, wird er es mögen."
+        },
+        {
+          "id": "h5-cv13-20",
+          "who": "lena",
+          "zh": "小陈，今天谢谢你，没有你，我就翻译不了了。",
+          "words": [
+            "小|xiao3",
+            "陈|chen2",
+            "今天|jin1 tian1",
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "没有|mei2 you3",
+            "你|ni3",
+            "我|wo3",
+            "就|jiu4",
+            "翻译|fan1 yi4",
+            "不|bu4",
+            "了|liao3",
+            "了|liao3"
+          ],
+          "spoken": "xiao3/chen2 , jin1 tian1/xie4 xie5/ni3 , mei2 you2/ni3 , wo3/jiu4/fan1 yi4/bu4/liao2/liao3 .",
+          "de": "Xiao Chen, danke dir für heute, ohne dich hätte ich das nicht übersetzen können.",
+          "lit": "Xiao Chen, heute danke ich dir, ohne dich könnte ich nicht übersetzen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "小陈，你的画太难看了。",
+                "words": [
+                  "小|xiao3",
+                  "陈|chen2",
+                  "你|ni3",
+                  "的|de5",
+                  "画|hua4",
+                  "太|tai4",
+                  "难看|nan2 kan4",
+                  "了|le5"
+                ],
+                "spoken": "xiao3/chen2 , ni3/de5/hua4/tai4/nan2 kan4/le5 .",
+                "de": "Xiao Chen, deine Zeichnung ist hässlich.",
+                "why": "Die Zeichnung hat Lena gerade geholfen."
+              },
+              {
+                "zh": "小陈，明天你来翻译吧。",
+                "words": [
+                  "小|xiao3",
+                  "陈|chen2",
+                  "明天|ming2 tian1",
+                  "你|ni3",
+                  "来|lai2",
+                  "翻译|fan1 yi4",
+                  "吧|ba5"
+                ],
+                "spoken": "xiao3/chen2 , ming2 tian1/ni3/lai2/fan1 yi4/ba5 .",
+                "de": "Xiao Chen, übersetz du morgen.",
+                "why": "Xiao Chen kann kein Deutsch, er hat nur gezeichnet."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv13-21",
+          "who": "xiaochen",
+          "zh": "不客气。下次你教我几个德语词吧。",
+          "words": [
+            "不客气|bu2 ke4 qi5",
+            "下|xia4",
+            "次|ci4",
+            "你|ni3",
+            "教|jiao1",
+            "我|wo3",
+            "几|ji3",
+            "个|ge4",
+            "德语|de2 yu3",
+            "词|ci2",
+            "吧|ba5"
+          ],
+          "spoken": "bu2 ke4 qi5 . xia4/ci4/ni3/jiao1/wo2/ji3/ge5/de2 yu3/ci2/ba5 .",
+          "de": "Gern geschehen. Bring mir nächstes Mal ein paar deutsche Wörter bei.",
+          "lit": "Keine Ursache. Nächstes Mal bringst du mir einige deutsche Wörter bei."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h5-cv13-04",
+          "q": {
+            "id": "h5-cv13-q1",
+            "zh": "德国客户想知道电池什么？",
+            "words": [
+              "德国|de2 guo2",
+              "客户|ke4 hu4",
+              "想|xiang3",
+              "知道|zhi1 dao4",
+              "电池|dian4 chi2",
+              "什么|shen2 me5"
+            ],
+            "spoken": "de2 guo2/ke4 hu4/xiang3/zhi1 dao4/dian4 chi2/shen2 me5 ?",
+            "de": "Was möchte der deutsche Kunde über den Akku wissen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv13-q1a",
+              "zh": "在德国的冬天也可靠吗？",
+              "words": [
+                "在|zai4",
+                "德国|de2 guo2",
+                "的|de5",
+                "冬天|dong1 tian1",
+                "也|ye3",
+                "可靠|ke3 kao4",
+                "吗|ma5"
+              ],
+              "spoken": "zai4/de2 guo2/de5/dong1 tian1/ye2/ke3 kao4/ma5 ?",
+              "de": "Ob er auch im deutschen Winter zuverlässig ist."
+            },
+            {
+              "id": "h5-cv13-q1b",
+              "zh": "充电要多长时间？",
+              "words": [
+                "充电|chong1 dian4",
+                "要|yao4",
+                "多|duo1",
+                "长|chang2",
+                "时间|shi2 jian1"
+              ],
+              "spoken": "chong1 dian4/yao4/duo1/chang2/shi2 jian1 ?",
+              "de": "Wie lange das Laden dauert."
+            },
+            {
+              "id": "h5-cv13-q1c",
+              "zh": "电池多少钱？",
+              "words": [
+                "电池|dian4 chi2",
+                "多少|duo1 shao5",
+                "钱|qian2"
+              ],
+              "spoken": "dian4 chi2/duo1 shao5/qian2 ?",
+              "de": "Was der Akku kostet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat das Experiment im kalten Raum gezeigt?",
+          "options": [
+            "Das Rad funktioniert, der Akku wird nur etwas schneller leer.",
+            "Der Akku geht kaputt.",
+            "Das Rad fährt schneller."
+          ],
+          "answer": 0,
+          "at": "h5-cv13-05"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv13-04",
+          "gap": 11,
+          "wrong": [
+            "可爱|ke3 ai4",
+            "可惜|ke3 xi1"
+          ]
+        },
+        {
+          "q": "Wer hat das Deutsch in der App übersetzt?",
+          "options": [
+            "Lena",
+            "Xiao Chen",
+            "Lao Li"
+          ],
+          "answer": 0,
+          "at": "h5-cv13-07"
+        },
+        {
+          "type": "who",
+          "line": "h5-cv13-09"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv13-08",
+          "at": "h5-cv13-09",
+          "q": {
+            "id": "h5-cv13-q2",
+            "zh": "客户的公司想要什么颜色的车？",
+            "words": [
+              "客户|ke4 hu4",
+              "的|de5",
+              "公司|gong1 si1",
+              "想|xiang3",
+              "要|yao4",
+              "什么|shen2 me5",
+              "颜色|yan2 se4",
+              "的|de5",
+              "车|che1"
+            ],
+            "spoken": "ke4 hu4/de5/gong1 si1/xiang3/yao4/shen2 me5/yan2 se4/de5/che1 ?",
+            "de": "Welche Farbe möchte die Firma des Kunden?"
+          },
+          "options": [
+            {
+              "id": "h5-cv13-q2a",
+              "zh": "绿色的。",
+              "words": [
+                "绿色|lv4 se4",
+                "的|de5"
+              ],
+              "spoken": "lv4 se4/de5 .",
+              "de": "Grün."
+            },
+            {
+              "id": "h5-cv13-q2b",
+              "zh": "白色的。",
+              "words": [
+                "白色|bai2 se4",
+                "的|de5"
+              ],
+              "spoken": "bai2 se4/de5 .",
+              "de": "Weiß."
+            },
+            {
+              "id": "h5-cv13-q2c",
+              "zh": "红色的。",
+              "words": [
+                "红色|hong2 se4",
+                "的|de5"
+              ],
+              "spoken": "hong2 se4/de5 .",
+              "de": "Rot."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie hilft Xiao Chen Lena bei dem Wort?",
+          "options": [
+            "Er zeichnet es ihr auf.",
+            "Er sucht es im Wörterbuch.",
+            "Er fragt Lao Li."
+          ],
+          "answer": 0,
+          "at": "h5-cv13-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv13-10",
+          "at": "h5-cv13-16",
+          "q": {
+            "id": "h5-cv13-q3",
+            "zh": "丽娜为什么不知道那个词？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "知道|zhi1 dao4",
+              "那个|na4 ge5",
+              "词|ci2"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/bu4/zhi1 dao4/na4 ge5/ci2 ?",
+            "de": "Warum kennt Lena das Wort nicht?"
+          },
+          "options": [
+            {
+              "id": "h5-cv13-q3a",
+              "zh": "那是技术方面的词，她用德语也不知道。",
+              "words": [
+                "那|na4",
+                "是|shi4",
+                "技术|ji4 shu4",
+                "方面|fang1 mian4",
+                "的|de5",
+                "词|ci2",
+                "她|ta1",
+                "用|yong4",
+                "德语|de2 yu3",
+                "也|ye3",
+                "不|bu4",
+                "知道|zhi1 dao4"
+              ],
+              "spoken": "na4/shi4/ji4 shu4/fang1 mian4/de5/ci2 , ta1/yong4/de2 yu2/ye3/bu4/zhi1 dao4 .",
+              "de": "Es ist ein technisches Wort, sie kennt es nicht einmal auf Deutsch."
+            },
+            {
+              "id": "h5-cv13-q3b",
+              "zh": "客户说得太快了。",
+              "words": [
+                "客户|ke4 hu4",
+                "说|shuo1",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "ke4 hu4/shuo1/de5/tai4/kuai4/le5 .",
+              "de": "Der Kunde spricht zu schnell."
+            },
+            {
+              "id": "h5-cv13-q3c",
+              "zh": "她没听见客户的问题。",
+              "words": [
+                "她|ta1",
+                "没|mei2",
+                "听见|ting1 jian4",
+                "客户|ke4 hu4",
+                "的|de5",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "ta1/mei2/ting1 jian4/ke4 hu4/de5/wen4 ti2 .",
+              "de": "Sie hat die Frage des Kunden nicht gehört."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will der Kunde morgen machen?",
+          "options": [
+            "wiederkommen und das Rad fahren",
+            "zurück nach München fliegen",
+            "den Roboter kaufen"
+          ],
+          "answer": 0,
+          "at": "h5-cv13-18"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv13-03",
+            "h5-cv13-05",
+            "h5-cv13-11",
+            "h5-cv13-19"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
