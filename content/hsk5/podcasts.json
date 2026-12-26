@@ -11684,6 +11684,992 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc13",
+      "title": "Kann ein Rad denken?",
+      "scene": "Lena erzählt im Podcast vom neuen E-Bike ihrer Firma und von den Tests.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc13-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。今天的播客，我们请来了丽娜。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 . jin1 tian1/de5/bo1 ke4 , wo3 men5/qing3/lai2/le5/li4 na4 .",
+          "de": "Hallo zusammen, ich bin Xinyi. Heute haben wir Lena zu Gast.",
+          "lit": "Hallo alle, ich bin Xinyi. Für den heutigen Podcast haben wir Lena eingeladen."
+        },
+        {
+          "id": "h5-pc13-02",
+          "who": "haoran",
+          "zh": "我是浩然。丽娜最近天天在公司看测试，忙得连包子都没时间吃。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "丽娜|li4 na4",
+            "最近|zui4 jin4",
+            "天|tian1",
+            "天|tian1",
+            "在|zai4",
+            "公司|gong1 si1",
+            "看|kan4",
+            "测试|ce4 shi4",
+            "忙|mang2",
+            "得|de5",
+            "连|lian2",
+            "包子|bao1 zi5",
+            "都|dou1",
+            "没|mei2",
+            "时间|shi2 jian1",
+            "吃|chi1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . li4 na4/zui4 jin4/tian1/tian1/zai4/gong1 si1/kan4/ce4 shi4 , mang2/de5/lian2/bao1 zi5/dou1/mei2/shi2 jian1/chi1 .",
+          "de": "Ich bin Haoran. Lena schaut sich zurzeit jeden Tag in der Firma Tests an und hat so viel zu tun, dass sie nicht mal Zeit für Baozi hat.",
+          "lit": "Ich bin Haoran. Lena schaut sich in letzter Zeit jeden Tag in der Firma Tests an, sie ist so beschäftigt, dass sie sogar für Baozi keine Zeit zum Essen hat."
+        },
+        {
+          "id": "h5-pc13-03",
+          "who": "lena",
+          "zh": "大家好。我们公司研发了一种新的电动自行车，月底就要给客户看了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我们|wo3 men5",
+            "公司|gong1 si1",
+            "研发|yan2 fa1",
+            "了|le5",
+            "一|yi1",
+            "种|zhong3",
+            "新|xin1",
+            "的|de5",
+            "电动|dian4 dong4",
+            "自行车|zi4 xing2 che1",
+            "月|yue4",
+            "底|di3",
+            "就|jiu4",
+            "要|yao4",
+            "给|gei3",
+            "客户|ke4 hu4",
+            "看|kan4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 . wo3 men5/gong1 si1/yan2 fa1/le5/yi4/zhong3/xin1/de5/dian4 dong4/zi4 xing2 che1 , yue4/di3/jiu4/yao4/gei3/ke4 hu4/kan4/le5 .",
+          "de": "Hallo zusammen. Unsere Firma hat ein neues E-Bike entwickelt, Ende des Monats zeigen wir es den Kunden.",
+          "lit": "Hallo alle. Unsere Firma hat eine Art neues elektrisches Fahrrad entwickelt, Ende des Monats wird es den Kunden gezeigt."
+        },
+        {
+          "id": "h5-pc13-04",
+          "who": "xinyi",
+          "zh": "听说这辆车是智能的。一辆自行车怎么会是智能的？它会思考吗？",
+          "words": [
+            "听说|ting1 shuo1",
+            "这|zhe4",
+            "辆|liang4",
+            "车|che1",
+            "是|shi4",
+            "智能|zhi4 neng2",
+            "的|de5",
+            "一|yi1",
+            "辆|liang4",
+            "自行车|zi4 xing2 che1",
+            "怎么|zen3 me5",
+            "会|hui4",
+            "是|shi4",
+            "智能|zhi4 neng2",
+            "的|de5",
+            "它|ta1",
+            "会|hui4",
+            "思考|si1 kao3",
+            "吗|ma5"
+          ],
+          "spoken": "ting1 shuo1/zhe4/liang4/che1/shi4/zhi4 neng2/de5 . yi2/liang4/zi4 xing2 che1/zen3 me5/hui4/shi4/zhi4 neng2/de5 ? ta1/hui4/si1 kao3/ma5 ?",
+          "de": "Das Rad soll smart sein, habe ich gehört. Wie kann ein Fahrrad smart sein? Kann es denken?",
+          "lit": "Ich habe gehört, dieses Fahrzeug ist intelligent. Wie kann ein Fahrrad intelligent sein? Kann es denken?"
+        },
+        {
+          "id": "h5-pc13-05",
+          "who": "lena",
+          "zh": "当然不会。我们技术部的小陈说，智能的车会自己做一些简单的事。",
+          "words": [
+            "当然|dang1 ran2",
+            "不|bu4",
+            "会|hui4",
+            "我们|wo3 men5",
+            "技术|ji4 shu4",
+            "部|bu4",
+            "的|de5",
+            "小|xiao3",
+            "陈|chen2",
+            "说|shuo1",
+            "智能|zhi4 neng2",
+            "的|de5",
+            "车|che1",
+            "会|hui4",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "一些|yi4 xie1",
+            "简单|jian3 dan1",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "dang1 ran2/bu2/hui4 . wo3 men5/ji4 shu4/bu4/de5/xiao3/chen2/shuo1 , zhi4 neng2/de5/che1/hui4/zi4 ji3/zuo4/yi4 xie1/jian3 dan1/de5/shi4 .",
+          "de": "Natürlich nicht. Xiao Chen aus unserer Technikabteilung sagt, ein smartes Rad erledigt einfache Dinge selbst.",
+          "lit": "Natürlich nicht. Xiao Chen aus unserer Technikabteilung sagt, ein intelligentes Fahrzeug kann selbst einige einfache Dinge tun."
+        },
+        {
+          "id": "h5-pc13-06",
+          "who": "haoran",
+          "zh": "比如说呢？",
+          "words": [
+            "比如|bi3 ru2",
+            "说|shuo1",
+            "呢|ne5"
+          ],
+          "spoken": "bi3 ru2/shuo1/ne5 ?",
+          "de": "Zum Beispiel?",
+          "lit": "Zum Beispiel was?"
+        },
+        {
+          "id": "h5-pc13-07",
+          "who": "lena",
+          "zh": "比如光线不好的时候，车灯会自动打开；车停下五分钟，就会自动锁上。",
+          "words": [
+            "比如|bi3 ru2",
+            "光线|guang1 xian4",
+            "不|bu4",
+            "好|hao3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "车|che1",
+            "灯|deng1",
+            "会|hui4",
+            "自动|zi4 dong4",
+            "打开|da3 kai1",
+            "车|che1",
+            "停|ting2",
+            "下|xia4",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "就|jiu4",
+            "会|hui4",
+            "自动|zi4 dong4",
+            "锁|suo3",
+            "上|shang4"
+          ],
+          "spoken": "bi3 ru2/guang1 xian4/bu4/hao3/de5/shi2 hou5 , che1/deng1/hui4/zi4 dong4/da3 kai1 ; che1/ting2/xia4/wu3/fen1 zhong1 , jiu4/hui4/zi4 dong4/suo3/shang4 .",
+          "de": "Zum Beispiel geht bei schlechtem Licht die Lampe von selbst an, und steht das Rad fünf Minuten, schließt es sich von selbst ab.",
+          "lit": "Zum Beispiel öffnet sich, wenn das Licht nicht gut ist, die Lampe automatisch; wenn das Fahrzeug fünf Minuten anhält, schließt es sich automatisch ab."
+        },
+        {
+          "id": "h5-pc13-08",
+          "who": "xinyi",
+          "zh": "那你用不着担心忘了锁车了。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "用|yong4",
+            "不|bu4",
+            "着|zhao2",
+            "担心|dan1 xin1",
+            "忘|wang4",
+            "了|le5",
+            "锁|suo3",
+            "车|che1",
+            "了|le5"
+          ],
+          "spoken": "na4/ni3/yong4/bu4/zhao2/dan1 xin1/wang4/le5/suo3/che1/le5 .",
+          "de": "Dann musst du dir keine Sorgen mehr machen, dass du das Abschließen vergisst.",
+          "lit": "Dann brauchst du dir keine Sorgen zu machen, das Abschließen des Fahrzeugs zu vergessen."
+        },
+        {
+          "id": "h5-pc13-09",
+          "who": "lena",
+          "zh": "对。还有一个手机应用，打开就能看到电池还有多少电。",
+          "words": [
+            "对|dui4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "手机|shou3 ji1",
+            "应用|ying4 yong4",
+            "打开|da3 kai1",
+            "就|jiu4",
+            "能|neng2",
+            "看|kan4",
+            "到|dao4",
+            "电池|dian4 chi2",
+            "还|hai2",
+            "有|you3",
+            "多少|duo1 shao5",
+            "电|dian4"
+          ],
+          "spoken": "dui4 . hai2/you3/yi2/ge5/shou3 ji1/ying4 yong4 , da3 kai1/jiu4/neng2/kan4/dao4/dian4 chi2/hai2/you3/duo1 shao5/dian4 .",
+          "de": "Genau. Es gibt auch eine App, da sieht man, wie viel Strom der Akku noch hat.",
+          "lit": "Richtig. Es gibt noch eine Handy-Anwendung, öffnet man sie, kann man sehen, wie viel Strom der Akku noch hat."
+        },
+        {
+          "id": "h5-pc13-10",
+          "who": "haoran",
+          "zh": "我最怕没电。我的手机总是忘了充电。",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "怕|pa4",
+            "没|mei2",
+            "电|dian4",
+            "我|wo3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "总是|zong3 shi4",
+            "忘|wang4",
+            "了|le5",
+            "充电|chong1 dian4"
+          ],
+          "spoken": "wo3/zui4/pa4/mei2/dian4 . wo3/de5/shou3 ji1/zong3 shi4/wang4/le5/chong1 dian4 .",
+          "de": "Leerer Akku ist mein Albtraum. Ich vergesse immer, mein Handy zu laden.",
+          "lit": "Am meisten fürchte ich, keinen Strom zu haben. Bei meinem Handy vergesse ich immer das Aufladen."
+        },
+        {
+          "id": "h5-pc13-11",
+          "who": "xinyi",
+          "zh": "这个大家都知道。上次你的手机没电了，我在地铁站等了你一个小时。",
+          "words": [
+            "这个|zhe4 ge5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "上|shang4",
+            "次|ci4",
+            "你|ni3",
+            "的|de5",
+            "手机|shou3 ji1",
+            "没|mei2",
+            "电|dian4",
+            "了|le5",
+            "我|wo3",
+            "在|zai4",
+            "地铁|di4 tie3",
+            "站|zhan4",
+            "等|deng3",
+            "了|le5",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "zhe4 ge5/da4 jia1/dou1/zhi1 dao4 . shang4/ci4/ni3/de5/shou3 ji1/mei2/dian4/le5 , wo3/zai4/di4 tie3/zhan4/deng3/le5/ni3/yi2/ge5/xiao3 shi2 .",
+          "de": "Das weiß jeder. Letztes Mal war dein Handy leer, und ich habe eine Stunde an der U-Bahn-Station auf dich gewartet.",
+          "lit": "Das wissen alle. Letztes Mal hatte dein Handy keinen Strom, ich habe an der U-Bahn-Station eine Stunde auf dich gewartet."
+        },
+        {
+          "id": "h5-pc13-12",
+          "who": "lena",
+          "zh": "不过新车的电池可以拿下来，带回家充电，四个小时就好了。",
+          "words": [
+            "不过|bu2 guo4",
+            "新|xin1",
+            "车|che1",
+            "的|de5",
+            "电池|dian4 chi2",
+            "可以|ke3 yi3",
+            "拿|na2",
+            "下来|xia4 lai2",
+            "带|dai4",
+            "回|hui2",
+            "家|jia1",
+            "充电|chong1 dian4",
+            "四|si4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "就|jiu4",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "bu2 guo4/xin1/che1/de5/dian4 chi2/ke2 yi3/na2/xia4 lai5 , dai4/hui2/jia1/chong1 dian4 , si4/ge5/xiao3 shi2/jiu4/hao3/le5 .",
+          "de": "Den Akku des neuen Rads kann man aber herausnehmen und zu Hause laden, nach vier Stunden ist er voll.",
+          "lit": "Aber den Akku des neuen Fahrzeugs kann man herunternehmen, nach Hause mitnehmen und aufladen, in vier Stunden ist er fertig."
+        },
+        {
+          "id": "h5-pc13-13",
+          "who": "xinyi",
+          "zh": "丽娜，你说你看了测试。测试都做些什么？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "说|shuo1",
+            "你|ni3",
+            "看|kan4",
+            "了|le5",
+            "测试|ce4 shi4",
+            "测试|ce4 shi4",
+            "都|dou1",
+            "做|zuo4",
+            "些|xie1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "li4 na4 , ni3/shuo1/ni3/kan4/le5/ce4 shi4 . ce4 shi4/dou1/zuo4/xie1/shen2 me5 ?",
+          "de": "Lena, du hast gesagt, du hast bei Tests zugeschaut. Was wird da alles gemacht?",
+          "lit": "Lena, du sagst, du hast Tests angeschaut. Was macht man bei den Tests alles?"
+        },
+        {
+          "id": "h5-pc13-14",
+          "who": "lena",
+          "zh": "测速度、测电池，还要做实验。有一次他们把车放在很冷的房间里，发现电池用得特别快。",
+          "words": [
+            "测|ce4",
+            "速度|su4 du4",
+            "测|ce4",
+            "电池|dian4 chi2",
+            "还|hai2",
+            "要|yao4",
+            "做|zuo4",
+            "实验|shi2 yan4",
+            "有|you3",
+            "一|yi1",
+            "次|ci4",
+            "他们|ta1 men5",
+            "把|ba3",
+            "车|che1",
+            "放|fang4",
+            "在|zai4",
+            "很|hen3",
+            "冷|leng3",
+            "的|de5",
+            "房间|fang2 jian1",
+            "里|li3",
+            "发现|fa1 xian4",
+            "电池|dian4 chi2",
+            "用|yong4",
+            "得|de5",
+            "特别|te4 bie2",
+            "快|kuai4"
+          ],
+          "spoken": "ce4/su4 du4 , ce4/dian4 chi2 , hai2/yao4/zuo4/shi2 yan4 . you3/yi2/ci4/ta1 men5/ba3/che1/fang4/zai4/hen2/leng3/de5/fang2 jian1/li5 , fa1 xian4/dian4 chi2/yong4/de5/te4 bie2/kuai4 .",
+          "de": "Man misst das Tempo und den Akku und macht Experimente. Einmal haben sie das Rad in einen sehr kalten Raum gestellt und festgestellt, dass der Akku besonders schnell leer wird.",
+          "lit": "Geschwindigkeit messen, Akku messen, man muss auch Experimente machen. Einmal haben sie das Fahrzeug in ein sehr kaltes Zimmer gestellt und entdeckt, dass der Akku besonders schnell verbraucht wird."
+        },
+        {
+          "id": "h5-pc13-15",
+          "who": "haoran",
+          "zh": "跟我一样，冬天的早上我也起不来。",
+          "words": [
+            "跟|gen1",
+            "我|wo3",
+            "一样|yi2 yang4",
+            "冬天|dong1 tian1",
+            "的|de5",
+            "早上|zao3 shang5",
+            "我|wo3",
+            "也|ye3",
+            "起|qi3",
+            "不|bu4",
+            "来|lai2"
+          ],
+          "spoken": "gen1/wo3/yi2 yang4 , dong1 tian1/de5/zao3 shang5/wo2/ye2/qi3/bu4/lai2 .",
+          "de": "Wie bei mir, an Wintermorgen komme ich auch nicht aus dem Bett.",
+          "lit": "Genau wie ich, an Wintermorgen kann ich auch nicht aufstehen."
+        },
+        {
+          "id": "h5-pc13-16",
+          "who": "lena",
+          "zh": "还有一个测试很有意思：一个工人把电池拿下来，再放上去，要做一万次。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "测试|ce4 shi4",
+            "很|hen3",
+            "有意思|you3 yi4 si5",
+            "一|yi1",
+            "个|ge4",
+            "工人|gong1 ren2",
+            "把|ba3",
+            "电池|dian4 chi2",
+            "拿|na2",
+            "下来|xia4 lai2",
+            "再|zai4",
+            "放|fang4",
+            "上去|shang4 qu4",
+            "要|yao4",
+            "做|zuo4",
+            "一|yi1",
+            "万|wan4",
+            "次|ci4"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/ce4 shi4/hen2/you3 yi4 si5 : yi2/ge5/gong1 ren2/ba3/dian4 chi2/na2/xia4 lai5 , zai4/fang4/shang4 qu5 , yao4/zuo4/yi2/wan4/ci4 .",
+          "de": "Ein Test war besonders interessant: Ein Arbeiter nimmt den Akku heraus und setzt ihn wieder ein, zehntausend Mal.",
+          "lit": "Es gibt noch einen Test, der sehr interessant ist: Ein Arbeiter nimmt den Akku herunter, legt ihn wieder hinauf, er muss es zehntausend Mal machen."
+        },
+        {
+          "id": "h5-pc13-17",
+          "who": "xinyi",
+          "zh": "一万次？那他一定累坏了。",
+          "words": [
+            "一|yi1",
+            "万|wan4",
+            "次|ci4",
+            "那|na4",
+            "他|ta1",
+            "一定|yi2 ding4",
+            "累|lei4",
+            "坏|huai4",
+            "了|le5"
+          ],
+          "spoken": "yi2/wan4/ci4 ? na4/ta1/yi2 ding4/lei4/huai4/le5 .",
+          "de": "Zehntausend Mal? Dann war er bestimmt völlig fertig.",
+          "lit": "Zehntausend Mal? Dann ist er bestimmt völlig erschöpft."
+        },
+        {
+          "id": "h5-pc13-18",
+          "who": "lena",
+          "zh": "做到八千次的时候，锁坏了。小陈看了一眼就说，强度不够，得更换。",
+          "words": [
+            "做|zuo4",
+            "到|dao4",
+            "八|ba1",
+            "千|qian1",
+            "次|ci4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "锁|suo3",
+            "坏|huai4",
+            "了|le5",
+            "小|xiao3",
+            "陈|chen2",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "就|jiu4",
+            "说|shuo1",
+            "强度|qiang2 du4",
+            "不够|bu2 gou4",
+            "得|dei3",
+            "更换|geng1 huan4"
+          ],
+          "spoken": "zuo4/dao4/ba1/qian1/ci4/de5/shi2 hou5 , suo3/huai4/le5 . xiao3/chen2/kan4/le5/yi4/yan3/jiu4/shuo1 , qiang2 du4/bu2 gou4 , dei3/geng1 huan4 .",
+          "de": "Beim achttausendsten Mal ging das Schloss kaputt. Xiao Chen hat nur einen Blick darauf geworfen und gesagt: nicht stabil genug, muss ausgetauscht werden.",
+          "lit": "Als es achttausend Mal gemacht war, ist das Schloss kaputtgegangen. Xiao Chen hat einen Blick geworfen und gleich gesagt, die Stärke reicht nicht, es muss ausgetauscht werden."
+        },
+        {
+          "id": "h5-pc13-19",
+          "who": "haoran",
+          "zh": "不试不知道啊。",
+          "words": [
+            "不|bu4",
+            "试|shi4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "啊|a5"
+          ],
+          "spoken": "bu2/shi4/bu4/zhi1 dao4/a5 .",
+          "de": "Tja, das merkt man eben erst, wenn man es probiert.",
+          "lit": "Wenn man es nicht versucht, weiß man es nicht."
+        },
+        {
+          "id": "h5-pc13-20",
+          "who": "lena",
+          "zh": "是啊。换了新锁以后，他们又做了一万次，一点儿问题也没有。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "换|huan4",
+            "了|le5",
+            "新|xin1",
+            "锁|suo3",
+            "以后|yi3 hou4",
+            "他们|ta1 men5",
+            "又|you4",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "万|wan4",
+            "次|ci4",
+            "一点儿|yi4 dian3 r5",
+            "问题|wen4 ti2",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "shi4/a5 . huan4/le5/xin1/suo2/yi3 hou4 , ta1 men5/you4/zuo4/le5/yi2/wan4/ci4 , yi4 dian3 r5/wen4 ti2/ye3/mei2 you3 .",
+          "de": "Genau. Mit dem neuen Schloss haben sie es noch einmal zehntausend Mal gemacht, ohne das kleinste Problem.",
+          "lit": "Ja. Nachdem sie ein neues Schloss eingesetzt hatten, haben sie es noch zehntausend Mal gemacht, es gab kein bisschen Problem."
+        },
+        {
+          "id": "h5-pc13-21",
+          "who": "xinyi",
+          "zh": "浩然，如果你有一辆智能自行车，你希望它能做什么？",
+          "words": [
+            "浩然|hao4 ran2",
+            "如果|ru2 guo3",
+            "你|ni3",
+            "有|you3",
+            "一|yi1",
+            "辆|liang4",
+            "智能|zhi4 neng2",
+            "自行车|zi4 xing2 che1",
+            "你|ni3",
+            "希望|xi1 wang4",
+            "它|ta1",
+            "能|neng2",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao4 ran2 , ru2 guo2/ni2/you3/yi2/liang4/zhi4 neng2/zi4 xing2 che1 , ni3/xi1 wang4/ta1/neng2/zuo4/shen2 me5 ?",
+          "de": "Haoran, wenn du ein smartes Fahrrad hättest, was sollte es können?",
+          "lit": "Haoran, wenn du ein intelligentes Fahrrad hättest, was hoffst du, dass es tun kann?"
+        },
+        {
+          "id": "h5-pc13-22",
+          "who": "haoran",
+          "zh": "我希望它每天早上自动骑到包子店，我坐在上面接着睡觉。",
+          "words": [
+            "我|wo3",
+            "希望|xi1 wang4",
+            "它|ta1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "自动|zi4 dong4",
+            "骑|qi2",
+            "到|dao4",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "我|wo3",
+            "坐|zuo4",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "接着|jie1 zhe5",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "wo3/xi1 wang4/ta1/mei3/tian1/zao3 shang5/zi4 dong4/qi2/dao4/bao1 zi5/dian4 , wo3/zuo4/zai4/shang4 mian5/jie1 zhe5/shui4 jiao4 .",
+          "de": "Ich wünsche mir, dass es jeden Morgen von selbst zum Baozi-Laden fährt und ich darauf weiterschlafe.",
+          "lit": "Ich hoffe, dass es jeden Morgen automatisch bis zum Baozi-Laden fährt und ich obendrauf sitze und weiterschlafe."
+        },
+        {
+          "id": "h5-pc13-23",
+          "who": "xinyi",
+          "zh": "那不是自行车，那是床。",
+          "words": [
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "自行车|zi4 xing2 che1",
+            "那|na4",
+            "是|shi4",
+            "床|chuang2"
+          ],
+          "spoken": "na4/bu2/shi4/zi4 xing2 che1 , na4/shi4/chuang2 .",
+          "de": "Das ist kein Fahrrad, das ist ein Bett."
+        },
+        {
+          "id": "h5-pc13-24",
+          "who": "lena",
+          "zh": "我们的车再智能，也得有人骑。",
+          "words": [
+            "我们|wo3 men5",
+            "的|de5",
+            "车|che1",
+            "再|zai4",
+            "智能|zhi4 neng2",
+            "也|ye3",
+            "得|dei3",
+            "有|you3",
+            "人|ren2",
+            "骑|qi2"
+          ],
+          "spoken": "wo3 men5/de5/che1/zai4/zhi4 neng2 , ye2/dei2/you3/ren2/qi2 .",
+          "de": "So smart unser Rad auch ist, fahren muss immer noch jemand.",
+          "lit": "Wie intelligent unser Fahrzeug auch ist, es muss trotzdem jemand fahren."
+        },
+        {
+          "id": "h5-pc13-25",
+          "who": "haoran",
+          "zh": "那我等你们的软件升级吧。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "等|deng3",
+            "你们|ni3 men5",
+            "的|de5",
+            "软件|ruan3 jian4",
+            "升级|sheng1 ji2",
+            "吧|ba5"
+          ],
+          "spoken": "na4/wo2/deng2/ni3 men5/de5/ruan3 jian4/sheng1 ji2/ba5 .",
+          "de": "Dann warte ich eben auf euer Software-Upgrade.",
+          "lit": "Dann warte ich auf das Upgrade eurer Software."
+        },
+        {
+          "id": "h5-pc13-26",
+          "who": "xinyi",
+          "zh": "我觉得软件再升级，你也还是起不来。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "软件|ruan3 jian4",
+            "再|zai4",
+            "升级|sheng1 ji2",
+            "你|ni3",
+            "也|ye3",
+            "还是|hai2 shi5",
+            "起|qi3",
+            "不|bu4",
+            "来|lai2"
+          ],
+          "spoken": "wo3/jue2 de5/ruan3 jian4/zai4/sheng1 ji2 , ni2/ye3/hai2 shi5/qi3/bu4/lai2 .",
+          "de": "Ich glaube, egal wie oft die Software aktualisiert wird, du kommst trotzdem nicht aus dem Bett.",
+          "lit": "Ich finde, wie sehr die Software auch aufgerüstet wird, du kannst trotzdem nicht aufstehen."
+        },
+        {
+          "id": "h5-pc13-27",
+          "who": "lena",
+          "zh": "下次我请小陈来，你自己问他吧。",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "我|wo3",
+            "请|qing3",
+            "小|xiao3",
+            "陈|chen2",
+            "来|lai2",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "问|wen4",
+            "他|ta1",
+            "吧|ba5"
+          ],
+          "spoken": "xia4/ci4/wo2/qing2/xiao3/chen2/lai2 , ni3/zi4 ji3/wen4/ta1/ba5 .",
+          "de": "Nächstes Mal bringe ich Xiao Chen mit, dann kannst du ihn selbst fragen.",
+          "lit": "Nächstes Mal lade ich Xiao Chen ein, du fragst ihn selbst."
+        },
+        {
+          "id": "h5-pc13-28",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。谢谢丽娜，大家下次见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "谢谢|xie4 xie5",
+            "丽娜|li4 na4",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . xie4 xie5/li4 na4 , da4 jia1/xia4/ci4/jian4 !",
+          "de": "Gut, das war es für heute. Danke, Lena, bis zum nächsten Mal!",
+          "lit": "Gut, heute bis hierher. Danke, Lena, alle, bis zum nächsten Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer ist heute im Podcast zu Gast?",
+          "options": [
+            "Lena",
+            "Xiao Chen",
+            "Lenas Chef"
+          ],
+          "answer": 0,
+          "at": "h5-pc13-01"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc13-04",
+          "at": "h5-pc13-07",
+          "q": {
+            "id": "h5-pc13-q1",
+            "zh": "小陈说，智能的车会做什么？",
+            "words": [
+              "小|xiao3",
+              "陈|chen2",
+              "说|shuo1",
+              "智能|zhi4 neng2",
+              "的|de5",
+              "车|che1",
+              "会|hui4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xiao3/chen2/shuo1 , zhi4 neng2/de5/che1/hui4/zuo4/shen2 me5 ?",
+            "de": "Was kann ein smartes Rad laut Xiao Chen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc13-q1a",
+              "zh": "会自己做一些简单的事。",
+              "words": [
+                "会|hui4",
+                "自己|zi4 ji3",
+                "做|zuo4",
+                "一些|yi4 xie1",
+                "简单|jian3 dan1",
+                "的|de5",
+                "事|shi4"
+              ],
+              "spoken": "hui4/zi4 ji3/zuo4/yi4 xie1/jian3 dan1/de5/shi4 .",
+              "de": "Es erledigt einfache Dinge selbst."
+            },
+            {
+              "id": "h5-pc13-q1b",
+              "zh": "会自己思考。",
+              "words": [
+                "会|hui4",
+                "自己|zi4 ji3",
+                "思考|si1 kao3"
+              ],
+              "spoken": "hui4/zi4 ji3/si1 kao3 .",
+              "de": "Es kann selbst denken."
+            },
+            {
+              "id": "h5-pc13-q1c",
+              "zh": "会自己卖包子。",
+              "words": [
+                "会|hui4",
+                "自己|zi4 ji3",
+                "卖|mai4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "hui4/zi4 ji3/mai4/bao1 zi5 .",
+              "de": "Es verkauft selbst Baozi."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passiert, wenn das Rad fünf Minuten steht?",
+          "options": [
+            "Es schließt sich von selbst ab.",
+            "Die Lampe geht an.",
+            "Der Akku wird geladen."
+          ],
+          "answer": 0,
+          "at": "h5-pc13-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc13-10",
+          "gap": 11,
+          "wrong": [
+            "开会|kai1 hui4",
+            "加班|jia1 ban1"
+          ]
+        },
+        {
+          "q": "Wie lange dauert es, den Akku zu laden?",
+          "options": [
+            "vier Stunden",
+            "eine Stunde",
+            "acht Stunden"
+          ],
+          "answer": 0,
+          "at": "h5-pc13-12"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc13-15"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc13-13",
+          "at": "h5-pc13-14",
+          "q": {
+            "id": "h5-pc13-q2",
+            "zh": "他们把车放在很冷的房间里，发现了什么？",
+            "words": [
+              "他们|ta1 men5",
+              "把|ba3",
+              "车|che1",
+              "放|fang4",
+              "在|zai4",
+              "很|hen3",
+              "冷|leng3",
+              "的|de5",
+              "房间|fang2 jian1",
+              "里|li3",
+              "发现|fa1 xian4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ta1 men5/ba3/che1/fang4/zai4/hen2/leng3/de5/fang2 jian1/li5 , fa1 xian4/le5/shen2 me5 ?",
+            "de": "Was stellten sie fest, als sie das Rad in einen kalten Raum stellten?"
+          },
+          "options": [
+            {
+              "id": "h5-pc13-q2a",
+              "zh": "电池用得特别快。",
+              "words": [
+                "电池|dian4 chi2",
+                "用|yong4",
+                "得|de5",
+                "特别|te4 bie2",
+                "快|kuai4"
+              ],
+              "spoken": "dian4 chi2/yong4/de5/te4 bie2/kuai4 .",
+              "de": "Der Akku wird besonders schnell leer."
+            },
+            {
+              "id": "h5-pc13-q2b",
+              "zh": "车灯不亮了。",
+              "words": [
+                "车|che1",
+                "灯|deng1",
+                "不|bu4",
+                "亮|liang4",
+                "了|le5"
+              ],
+              "spoken": "che1/deng1/bu2/liang4/le5 .",
+              "de": "Die Lampe leuchtet nicht mehr."
+            },
+            {
+              "id": "h5-pc13-q2c",
+              "zh": "锁坏了。",
+              "words": [
+                "锁|suo3",
+                "坏|huai4",
+                "了|le5"
+              ],
+              "spoken": "suo3/huai4/le5 .",
+              "de": "Das Schloss ging kaputt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann ging das Schloss kaputt?",
+          "options": [
+            "beim achttausendsten Mal",
+            "gleich beim ersten Mal",
+            "nach zwanzigtausend Mal"
+          ],
+          "answer": 0,
+          "at": "h5-pc13-18"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc13-21",
+          "at": "h5-pc13-22",
+          "q": {
+            "id": "h5-pc13-q3",
+            "zh": "浩然希望他的智能自行车做什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "希望|xi1 wang4",
+              "他|ta1",
+              "的|de5",
+              "智能|zhi4 neng2",
+              "自行车|zi4 xing2 che1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/xi1 wang4/ta1/de5/zhi4 neng2/zi4 xing2 che1/zuo4/shen2 me5 ?",
+            "de": "Was soll Haorans smartes Fahrrad können?"
+          },
+          "options": [
+            {
+              "id": "h5-pc13-q3a",
+              "zh": "自己骑到包子店，让他在上面睡觉。",
+              "words": [
+                "自己|zi4 ji3",
+                "骑|qi2",
+                "到|dao4",
+                "包子|bao1 zi5",
+                "店|dian4",
+                "让|rang4",
+                "他|ta1",
+                "在|zai4",
+                "上面|shang4 mian4",
+                "睡觉|shui4 jiao4"
+              ],
+              "spoken": "zi4 ji3/qi2/dao4/bao1 zi5/dian4 , rang4/ta1/zai4/shang4 mian5/shui4 jiao4 .",
+              "de": "Allein zum Baozi-Laden fahren, während er darauf schläft."
+            },
+            {
+              "id": "h5-pc13-q3b",
+              "zh": "自己卖包子。",
+              "words": [
+                "自己|zi4 ji3",
+                "卖|mai4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "zi4 ji3/mai4/bao1 zi5 .",
+              "de": "Selbst Baozi verkaufen."
+            },
+            {
+              "id": "h5-pc13-q3c",
+              "zh": "自己去买菜。",
+              "words": [
+                "自己|zi4 ji3",
+                "去|qu4",
+                "买|mai3",
+                "菜|cai4"
+              ],
+              "spoken": "zi4 ji3/qu4/mai3/cai4 .",
+              "de": "Selbst einkaufen gehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was meint Xinyi zu Haorans Wunsch?",
+          "options": [
+            "Das wäre kein Fahrrad, sondern ein Bett.",
+            "So ein Rad gibt es schon.",
+            "Xiao Chen kann so etwas bauen."
+          ],
+          "answer": 0,
+          "at": "h5-pc13-23"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc13-03",
+            "h5-pc13-09",
+            "h5-pc13-16",
+            "h5-pc13-24"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
