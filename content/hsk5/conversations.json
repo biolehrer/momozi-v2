@@ -13359,6 +13359,1174 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv14",
+      "title": "Einfacher, bitte",
+      "scene": "Am nächsten Tag probiert Lena in Haorans Laden die neue, einfache Fassung ihres Vortrags aus.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv14-01",
+          "who": "lena",
+          "zh": "浩然，你现在忙吗？我想再给你讲一遍我的演讲。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "忙|mang2",
+            "吗|ma5",
+            "我|wo3",
+            "想|xiang3",
+            "再|zai4",
+            "给|gei3",
+            "你|ni3",
+            "讲|jiang3",
+            "一|yi1",
+            "遍|bian4",
+            "我|wo3",
+            "的|de5",
+            "演讲|yan3 jiang3"
+          ],
+          "spoken": "hao4 ran2 , ni3/xian4 zai4/mang2/ma5 ? wo2/xiang3/zai4/gei2/ni2/jiang3/yi2/bian4/wo3/de5/yan2 jiang3 .",
+          "de": "Haoran, hast du gerade zu tun? Ich möchte dir meinen Vortrag noch einmal halten.",
+          "lit": "Haoran, bist du jetzt beschäftigt? Ich möchte dir meinen Vortrag noch einmal erzählen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你昨天为什么睡觉？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "昨天|zuo2 tian1",
+                  "为什么|wei4 shen2 me5",
+                  "睡觉|shui4 jiao4"
+                ],
+                "spoken": "hao4 ran2 , ni3/zuo2 tian1/wei4 shen2 me5/shui4 jiao4 ?",
+                "de": "Haoran, warum hast du gestern geschlafen?",
+                "why": "Lena will ihm helfen lassen, nicht mit ihm schimpfen."
+              },
+              {
+                "zh": "浩然，我想买二十个包子。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "我|wo3",
+                  "想|xiang3",
+                  "买|mai3",
+                  "二|er4",
+                  "十|shi2",
+                  "个|ge4",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "hao4 ran2 , wo2/xiang2/mai3/er4/shi2/ge5/bao1 zi5 .",
+                "de": "Haoran, ich möchte zwanzig Baozi kaufen.",
+                "why": "Lena ist wegen ihres Vortrags gekommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-02",
+          "who": "haoran",
+          "zh": "又要讲？昨天我一句都没听懂。",
+          "words": [
+            "又|you4",
+            "要|yao4",
+            "讲|jiang3",
+            "昨天|zuo2 tian1",
+            "我|wo3",
+            "一|yi1",
+            "句|ju4",
+            "都|dou1",
+            "没|mei2",
+            "听|ting1",
+            "懂|dong3"
+          ],
+          "spoken": "you4/yao4/jiang3 ? zuo2 tian1/wo3/yi2/ju4/dou1/mei2/ting1/dong3 .",
+          "de": "Schon wieder? Gestern habe ich kein Wort verstanden.",
+          "lit": "Wieder sprechen? Gestern habe ich keinen einzigen Satz verstanden."
+        },
+        {
+          "id": "h5-cv14-03",
+          "who": "lena",
+          "zh": "这次我改了，用的都是简单的词。你听听，听不懂就告诉我。",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "改|gai3",
+            "了|le5",
+            "用|yong4",
+            "的|de5",
+            "都|dou1",
+            "是|shi4",
+            "简单|jian3 dan1",
+            "的|de5",
+            "词|ci2",
+            "你|ni3",
+            "听听|ting1 ting5",
+            "听|ting1",
+            "不|bu4",
+            "懂|dong3",
+            "就|jiu4",
+            "告诉|gao4 su5",
+            "我|wo3"
+          ],
+          "spoken": "zhe4/ci4/wo2/gai3/le5 , yong4/de5/dou1/shi4/jian3 dan1/de5/ci2 . ni3/ting1 ting5 , ting1/bu4/dong3/jiu4/gao4 su5/wo3 .",
+          "de": "Ich habe ihn diesmal geändert und nur einfache Wörter genommen. Hör zu, und wenn du etwas nicht verstehst, sag es mir.",
+          "lit": "Diesmal habe ich ihn geändert, die benutzten sind alle einfache Wörter. Hör mal zu, wenn du nicht verstehst, sag es mir.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这次我加了很多专家用的词。",
+                "words": [
+                  "这|zhe4",
+                  "次|ci4",
+                  "我|wo3",
+                  "加|jia1",
+                  "了|le5",
+                  "很|hen3",
+                  "多|duo1",
+                  "专家|zhuan1 jia1",
+                  "用|yong4",
+                  "的|de5",
+                  "词|ci2"
+                ],
+                "spoken": "zhe4/ci4/wo3/jia1/le5/hen3/duo1/zhuan1 jia1/yong4/de5/ci2 .",
+                "de": "Diesmal habe ich viele Fachwörter eingebaut.",
+                "why": "Gerade die Fachwörter haben Haoran gestern verwirrt."
+              },
+              {
+                "zh": "这次你不用听，看就行了。",
+                "words": [
+                  "这|zhe4",
+                  "次|ci4",
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "听|ting1",
+                  "看|kan4",
+                  "就|jiu4",
+                  "行|xing2",
+                  "了|le5"
+                ],
+                "spoken": "zhe4/ci4/ni3/bu2 yong4/ting1 , kan4/jiu4/xing2/le5 .",
+                "de": "Diesmal musst du nicht zuhören, nur zuschauen.",
+                "why": "Haoran soll ja zuhören."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-04",
+          "who": "haoran",
+          "zh": "好，你说吧。我一边包包子一边听。",
+          "words": [
+            "好|hao3",
+            "你|ni3",
+            "说|shuo1",
+            "吧|ba5",
+            "我|wo3",
+            "一边|yi4 bian1",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "一边|yi4 bian1",
+            "听|ting1"
+          ],
+          "spoken": "hao3 , ni3/shuo1/ba5 . wo3/yi4 bian1/bao1/bao1 zi5/yi4 bian1/ting1 .",
+          "de": "Gut, erzähl. Ich falte nebenbei Baozi und höre zu.",
+          "lit": "Gut, sprich doch. Ich falte Baozi und höre gleichzeitig zu."
+        },
+        {
+          "id": "h5-cv14-05",
+          "who": "lena",
+          "zh": "很多留学生来中国以后，不敢开口说中文。我把这种现象称为开口难。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "留学生|liu2 xue2 sheng1",
+            "来|lai2",
+            "中国|zhong1 guo2",
+            "以后|yi3 hou4",
+            "不|bu4",
+            "敢|gan3",
+            "开|kai1",
+            "口|kou3",
+            "说|shuo1",
+            "中文|zhong1 wen2",
+            "我|wo3",
+            "把|ba3",
+            "这|zhe4",
+            "种|zhong3",
+            "现象|xian4 xiang4",
+            "称为|cheng1 wei2",
+            "开|kai1",
+            "口|kou3",
+            "难|nan2"
+          ],
+          "spoken": "hen3/duo1/liu2 xue2 sheng1/lai2/zhong1 guo2/yi3 hou4 , bu4/gan3/kai1/kou3/shuo1/zhong1 wen2 . wo2/ba3/zhe4/zhong3/xian4 xiang4/cheng1 wei2/kai1/kou3/nan2 .",
+          "de": "Viele ausländische Studierende trauen sich in China nicht, Chinesisch zu sprechen. Dieses Phänomen nenne ich „Angst vorm Sprechen“.",
+          "lit": "Viele Auslandsstudierende wagen es, nachdem sie nach China gekommen sind, nicht, den Mund aufzumachen und Chinesisch zu sprechen. Ich nenne dieses Phänomen „Mundaufmachen ist schwer“.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "很多留学生来中国以后，不想吃包子。",
+                "words": [
+                  "很|hen3",
+                  "多|duo1",
+                  "留学生|liu2 xue2 sheng1",
+                  "来|lai2",
+                  "中国|zhong1 guo2",
+                  "以后|yi3 hou4",
+                  "不|bu4",
+                  "想|xiang3",
+                  "吃|chi1",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "hen3/duo1/liu2 xue2 sheng1/lai2/zhong1 guo2/yi3 hou4 , bu4/xiang3/chi1/bao1 zi5 .",
+                "de": "Viele ausländische Studierende wollen in China keine Baozi essen.",
+                "why": "Um Baozi geht es in Lenas Umfrage nicht."
+              },
+              {
+                "zh": "很多留学生来中国以后，马上就会说中文了。",
+                "words": [
+                  "很|hen3",
+                  "多|duo1",
+                  "留学生|liu2 xue2 sheng1",
+                  "来|lai2",
+                  "中国|zhong1 guo2",
+                  "以后|yi3 hou4",
+                  "马上|ma3 shang4",
+                  "就|jiu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "中文|zhong1 wen2",
+                  "了|le5"
+                ],
+                "spoken": "hen3/duo1/liu2 xue2 sheng1/lai2/zhong1 guo2/yi3 hou4 , ma3 shang4/jiu4/hui4/shuo1/zhong1 wen2/le5 .",
+                "de": "Viele ausländische Studierende können in China sofort Chinesisch sprechen.",
+                "why": "Lena spricht über die Angst vorm Sprechen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-06",
+          "who": "haoran",
+          "zh": "开口难？这个名称我听懂了。可是为什么难呢？",
+          "words": [
+            "开|kai1",
+            "口|kou3",
+            "难|nan2",
+            "这个|zhe4 ge5",
+            "名称|ming2 cheng1",
+            "我|wo3",
+            "听|ting1",
+            "懂|dong3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "为什么|wei4 shen2 me5",
+            "难|nan2",
+            "呢|ne5"
+          ],
+          "spoken": "kai1/kou3/nan2 ? zhe4 ge5/ming2 cheng1/wo3/ting1/dong3/le5 . ke3 shi4/wei4 shen2 me5/nan2/ne5 ?",
+          "de": "„Angst vorm Sprechen“? Den Namen verstehe ich. Aber warum ist es so schwer?",
+          "lit": "Mundaufmachen ist schwer? Diesen Namen habe ich verstanden. Aber warum ist es schwer?"
+        },
+        {
+          "id": "h5-cv14-07",
+          "who": "lena",
+          "zh": "因为他们怕说错。他们把说错看作一件很不好的事。",
+          "words": [
+            "因为|yin1 wei4",
+            "他们|ta1 men5",
+            "怕|pa4",
+            "说|shuo1",
+            "错|cuo4",
+            "他们|ta1 men5",
+            "把|ba3",
+            "说|shuo1",
+            "错|cuo4",
+            "看作|kan4 zuo4",
+            "一|yi1",
+            "件|jian4",
+            "很|hen3",
+            "不|bu4",
+            "好|hao3",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "yin1 wei4/ta1 men5/pa4/shuo1/cuo4 . ta1 men5/ba3/shuo1/cuo4/kan4 zuo4/yi2/jian4/hen3/bu4/hao3/de5/shi4 .",
+          "de": "Weil sie Angst haben, etwas falsch zu sagen. Sie halten einen Fehler für etwas sehr Schlimmes.",
+          "lit": "Weil sie Angst haben, falsch zu sprechen. Sie betrachten Falschsprechen als eine sehr schlechte Sache.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为他们不喜欢中国。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "他们|ta1 men5",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "中国|zhong1 guo2"
+                ],
+                "spoken": "yin1 wei4/ta1 men5/bu4/xi3 huan5/zhong1 guo2 .",
+                "de": "Weil sie China nicht mögen.",
+                "why": "Das sagt Lenas Umfrage nicht."
+              },
+              {
+                "zh": "因为中文没有语法。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "中文|zhong1 wen2",
+                  "没有|mei2 you3",
+                  "语法|yu3 fa3"
+                ],
+                "spoken": "yin1 wei4/zhong1 wen2/mei2 you2/yu2 fa3 .",
+                "de": "Weil Chinesisch keine Grammatik hat.",
+                "why": "Das stimmt nicht und erklärt nichts."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-08",
+          "who": "haoran",
+          "zh": "我明白了，就像小周刚来店里的时候。",
+          "words": [
+            "我|wo3",
+            "明白|ming2 bai5",
+            "了|le5",
+            "就|jiu4",
+            "像|xiang4",
+            "小|xiao3",
+            "周|zhou1",
+            "刚|gang1",
+            "来|lai2",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "时候|shi2 hou5"
+          ],
+          "spoken": "wo3/ming2 bai5/le5 , jiu4/xiang4/xiao3/zhou1/gang1/lai2/dian4/li5/de5/shi2 hou5 .",
+          "de": "Verstehe, das ist wie bei Xiao Zhou, als sie neu im Laden war.",
+          "lit": "Ich habe verstanden, genau wie damals, als Xiao Zhou gerade in den Laden gekommen war."
+        },
+        {
+          "id": "h5-cv14-09",
+          "who": "lena",
+          "zh": "对！你描述一下，她刚来的时候是什么样子？",
+          "words": [
+            "对|dui4",
+            "你|ni3",
+            "描述|miao2 shu4",
+            "一下|yi2 xia4",
+            "她|ta1",
+            "刚|gang1",
+            "来|lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "是|shi4",
+            "什么|shen2 me5",
+            "样子|yang4 zi5"
+          ],
+          "spoken": "dui4 ! ni3/miao2 shu4/yi2 xia4 , ta1/gang1/lai2/de5/shi2 hou5/shi4/shen2 me5/yang4 zi5 ?",
+          "de": "Genau! Beschreib mal, wie war sie, als sie neu war?",
+          "lit": "Richtig! Beschreib einmal, wie war sie, als sie gerade gekommen war?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对！小周现在住在哪儿？",
+                "words": [
+                  "对|dui4",
+                  "小|xiao3",
+                  "周|zhou1",
+                  "现在|xian4 zai4",
+                  "住|zhu4",
+                  "在|zai4",
+                  "哪儿|na3 r5"
+                ],
+                "spoken": "dui4 ! xiao3/zhou1/xian4 zai4/zhu4/zai4/na3 r5 ?",
+                "de": "Genau! Wo wohnt Xiao Zhou jetzt?",
+                "why": "Lena möchte hören, wie es Xiao Zhou am Anfang ging."
+              },
+              {
+                "zh": "不对，小周跟这个没有关系。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "小|xiao3",
+                  "周|zhou1",
+                  "跟|gen1",
+                  "这个|zhe4 ge5",
+                  "没有|mei2 you3",
+                  "关系|guan1 xi4"
+                ],
+                "spoken": "bu2/dui4 , xiao3/zhou1/gen1/zhe4 ge5/mei2 you3/guan1 xi4 .",
+                "de": "Nein, Xiao Zhou hat damit nichts zu tun.",
+                "why": "Haorans Vergleich passt genau zu Lenas Vortrag."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-10",
+          "who": "haoran",
+          "zh": "她包的包子都很难看，所以她不敢让客人看见，一直在厨房里不出来。",
+          "words": [
+            "她|ta1",
+            "包|bao1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "都|dou1",
+            "很|hen3",
+            "难看|nan2 kan4",
+            "所以|suo3 yi3",
+            "她|ta1",
+            "不|bu4",
+            "敢|gan3",
+            "让|rang4",
+            "客人|ke4 ren2",
+            "看见|kan4 jian4",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "厨房|chu2 fang2",
+            "里|li3",
+            "不|bu4",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "ta1/bao1/de5/bao1 zi5/dou1/hen3/nan2 kan4 , suo2 yi3/ta1/bu4/gan3/rang4/ke4 ren2/kan4 jian4 , yi4 zhi2/zai4/chu2 fang2/li5/bu4/chu1 lai5 .",
+          "de": "Ihre Baozi sahen alle schlimm aus, darum wollte sie nicht, dass die Gäste sie sehen, und blieb die ganze Zeit in der Küche.",
+          "lit": "Die Baozi, die sie faltete, waren alle sehr hässlich, deshalb wagte sie nicht, die Gäste sie sehen zu lassen, und kam die ganze Zeit nicht aus der Küche heraus."
+        },
+        {
+          "id": "h5-cv14-11",
+          "who": "lena",
+          "zh": "后来呢？说下去！",
+          "words": [
+            "后来|hou4 lai2",
+            "呢|ne5",
+            "说|shuo1",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "hou4 lai2/ne5 ? shuo1/xia4 qu5 !",
+          "de": "Und dann? Erzähl weiter!",
+          "lit": "Und danach? Sprich weiter!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "后来呢？别说了！",
+                "words": [
+                  "后来|hou4 lai2",
+                  "呢|ne5",
+                  "别|bie2",
+                  "说|shuo1",
+                  "了|le5"
+                ],
+                "spoken": "hou4 lai2/ne5 ? bie2/shuo1/le5 !",
+                "de": "Und dann? Hör auf!",
+                "why": "Lena will ja die Fortsetzung hören."
+              },
+              {
+                "zh": "后来她回家了吗？",
+                "words": [
+                  "后来|hou4 lai2",
+                  "她|ta1",
+                  "回|hui2",
+                  "家|jia1",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "hou4 lai2/ta1/hui2/jia1/le5/ma5 ?",
+                "de": "Ist sie danach nach Hause gegangen?",
+                "why": "Lena will wissen, wie Xiao Zhou die Angst verloren hat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-12",
+          "who": "haoran",
+          "zh": "我跟她说，包得难看没关系，我们自己吃。她就不怕了，现在包得比我还好。",
+          "words": [
+            "我|wo3",
+            "跟|gen1",
+            "她|ta1",
+            "说|shuo1",
+            "包|bao1",
+            "得|de5",
+            "难看|nan2 kan4",
+            "没关系|mei2 guan1 xi5",
+            "我们|wo3 men5",
+            "自己|zi4 ji3",
+            "吃|chi1",
+            "她|ta1",
+            "就|jiu4",
+            "不|bu4",
+            "怕|pa4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "包|bao1",
+            "得|de5",
+            "比|bi3",
+            "我|wo3",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "wo3/gen1/ta1/shuo1 , bao1/de5/nan2 kan4/mei2 guan1 xi5 , wo3 men5/zi4 ji3/chi1 . ta1/jiu4/bu2/pa4/le5 , xian4 zai4/bao1/de5/bi2/wo3/hai2/hao3 .",
+          "de": "Ich habe ihr gesagt, hässliche Baozi sind egal, die essen wir eben selbst. Da hatte sie keine Angst mehr, und heute faltet sie sie besser als ich.",
+          "lit": "Ich sagte zu ihr, hässlich falten macht nichts, wir essen sie selbst. Da hatte sie keine Angst mehr, jetzt faltet sie sogar besser als ich."
+        },
+        {
+          "id": "h5-cv14-13",
+          "who": "lena",
+          "zh": "这就是我想表达的：在朋友面前，说错不会被当成问题，所以大家都敢说。",
+          "words": [
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "我|wo3",
+            "想|xiang3",
+            "表达|biao3 da2",
+            "的|de5",
+            "在|zai4",
+            "朋友|peng2 you5",
+            "面前|mian4 qian2",
+            "说|shuo1",
+            "错|cuo4",
+            "不|bu4",
+            "会|hui4",
+            "被|bei4",
+            "当成|dang4 cheng2",
+            "问题|wen4 ti2",
+            "所以|suo3 yi3",
+            "大家|da4 jia1",
+            "都|dou1",
+            "敢|gan3",
+            "说|shuo1"
+          ],
+          "spoken": "zhe4/jiu4 shi4/wo2/xiang2/biao3 da2/de5 : zai4/peng2 you5/mian4 qian2 , shuo1/cuo4/bu2/hui4/bei4/dang4 cheng2/wen4 ti2 , suo2 yi3/da4 jia1/dou1/gan3/shuo1 .",
+          "de": "Genau das will ich sagen: Unter Freunden gilt ein Fehler nicht als Problem, darum trauen sich alle zu sprechen.",
+          "lit": "Das ist genau das, was ich ausdrücken will: Vor Freunden wird Falschsprechen nicht als Problem genommen, deshalb wagen alle zu sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这就是我想表达的：包子越难看越好吃。",
+                "words": [
+                  "这|zhe4",
+                  "就是|jiu4 shi4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "表达|biao3 da2",
+                  "的|de5",
+                  "包子|bao1 zi5",
+                  "越|yue4",
+                  "难看|nan2 kan4",
+                  "越|yue4",
+                  "好吃|hao3 chi1"
+                ],
+                "spoken": "zhe4/jiu4 shi4/wo2/xiang2/biao3 da2/de5 : bao1 zi5/yue4/nan2 kan4/yue4/hao3 chi1 .",
+                "de": "Genau das will ich sagen: Je hässlicher die Baozi, desto besser schmecken sie.",
+                "why": "Lena spricht über das Sprechenlernen, nicht über den Geschmack."
+              },
+              {
+                "zh": "这就是我想表达的：留学生应该去厨房工作。",
+                "words": [
+                  "这|zhe4",
+                  "就是|jiu4 shi4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "表达|biao3 da2",
+                  "的|de5",
+                  "留学生|liu2 xue2 sheng1",
+                  "应该|ying1 gai1",
+                  "去|qu4",
+                  "厨房|chu2 fang2",
+                  "工作|gong1 zuo4"
+                ],
+                "spoken": "zhe4/jiu4 shi4/wo2/xiang2/biao3 da2/de5 : liu2 xue2 sheng1/ying1 gai1/qu4/chu2 fang2/gong1 zuo4 .",
+                "de": "Genau das will ich sagen: Ausländische Studierende sollten in der Küche arbeiten.",
+                "why": "Die Küche ist nur Haorans Beispiel."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-14",
+          "who": "haoran",
+          "zh": "这么说我就懂了！你为什么不早这样讲？",
+          "words": [
+            "这么|zhe4 me5",
+            "说|shuo1",
+            "我|wo3",
+            "就|jiu4",
+            "懂|dong3",
+            "了|le5",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "早|zao3",
+            "这样|zhe4 yang4",
+            "讲|jiang3"
+          ],
+          "spoken": "zhe4 me5/shuo1/wo3/jiu4/dong3/le5 ! ni3/wei4 shen2 me5/bu4/zao3/zhe4 yang4/jiang3 ?",
+          "de": "So verstehe ich es! Warum hast du es nicht gleich so erklärt?",
+          "lit": "So gesagt verstehe ich es! Warum hast du nicht früher so gesprochen?"
+        },
+        {
+          "id": "h5-cv14-15",
+          "who": "lena",
+          "zh": "因为我以为专家们都喜欢听难的词。高老师说，听的人不都是专家。",
+          "words": [
+            "因为|yin1 wei4",
+            "我|wo3",
+            "以为|yi3 wei2",
+            "专家|zhuan1 jia1",
+            "们|men5",
+            "都|dou1",
+            "喜欢|xi3 huan5",
+            "听|ting1",
+            "难|nan2",
+            "的|de5",
+            "词|ci2",
+            "高|gao1",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "听|ting1",
+            "的|de5",
+            "人|ren2",
+            "不|bu4",
+            "都|dou1",
+            "是|shi4",
+            "专家|zhuan1 jia1"
+          ],
+          "spoken": "yin1 wei4/wo2/yi3 wei2/zhuan1 jia1/men5/dou1/xi3 huan5/ting1/nan2/de5/ci2 . gao1/lao3 shi1/shuo1 , ting1/de5/ren2/bu4/dou1/shi4/zhuan1 jia1 .",
+          "de": "Weil ich dachte, Experten hören gern schwierige Wörter. Frau Gao sagt, nicht alle Zuhörer sind Experten.",
+          "lit": "Weil ich dachte, die Experten hören alle gern schwierige Wörter. Frau Gao sagt, die Zuhörenden sind nicht alle Experten.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为我不会说简单的中文。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "简单|jian3 dan1",
+                  "的|de5",
+                  "中文|zhong1 wen2"
+                ],
+                "spoken": "yin1 wei4/wo3/bu2/hui4/shuo1/jian3 dan1/de5/zhong1 wen2 .",
+                "de": "Weil ich kein einfaches Chinesisch kann.",
+                "why": "Lena kann es, wie man gerade hört."
+              },
+              {
+                "zh": "因为我想让你睡觉。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "让|rang4",
+                  "你|ni3",
+                  "睡觉|shui4 jiao4"
+                ],
+                "spoken": "yin1 wei4/wo2/xiang3/rang4/ni3/shui4 jiao4 .",
+                "de": "Weil ich wollte, dass du einschläfst.",
+                "why": "Das wollte Lena sicher nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-16",
+          "who": "haoran",
+          "zh": "高老师说得对。那最后你要说什么？",
+          "words": [
+            "高|gao1",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "那|na4",
+            "最后|zui4 hou4",
+            "你|ni3",
+            "要|yao4",
+            "说|shuo1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "gao1/lao3 shi1/shuo1/de5/dui4 . na4/zui4 hou4/ni3/yao4/shuo1/shen2 me5 ?",
+          "de": "Frau Gao hat recht. Und was sagst du zum Schluss?",
+          "lit": "Frau Gao spricht richtig. Was willst du dann zum Schluss sagen?"
+        },
+        {
+          "id": "h5-cv14-17",
+          "who": "lena",
+          "zh": "最后我想说：学说话就像学包包子，别怕包得难看，多包几个就好了。",
+          "words": [
+            "最后|zui4 hou4",
+            "我|wo3",
+            "想|xiang3",
+            "说|shuo1",
+            "学|xue2",
+            "说话|shuo1 hua4",
+            "就|jiu4",
+            "像|xiang4",
+            "学|xue2",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "别|bie2",
+            "怕|pa4",
+            "包|bao1",
+            "得|de5",
+            "难看|nan2 kan4",
+            "多|duo1",
+            "包|bao1",
+            "几|ji3",
+            "个|ge4",
+            "就|jiu4",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "zui4 hou4/wo2/xiang3/shuo1 : xue2/shuo1 hua4/jiu4/xiang4/xue2/bao1/bao1 zi5 , bie2/pa4/bao1/de5/nan2 kan4 , duo1/bao1/ji3/ge5/jiu4/hao3/le5 .",
+          "de": "Zum Schluss will ich sagen: Sprechen lernen ist wie Baozi falten lernen. Keine Angst vor hässlichen Baozi, falte einfach ein paar mehr.",
+          "lit": "Zum Schluss möchte ich sagen: Sprechen lernen ist genau wie Baozi falten lernen, hab keine Angst, hässlich zu falten, falte ein paar mehr, dann wird es gut.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "最后我想说：请大家来浩然的店吃包子。",
+                "words": [
+                  "最后|zui4 hou4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "说|shuo1",
+                  "请|qing3",
+                  "大家|da4 jia1",
+                  "来|lai2",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "店|dian4",
+                  "吃|chi1",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "zui4 hou4/wo2/xiang3/shuo1 : qing3/da4 jia1/lai2/hao4 ran2/de5/dian4/chi1/bao1 zi5 .",
+                "de": "Zum Schluss will ich sagen: Kommt alle in Haorans Laden Baozi essen.",
+                "why": "Werbung für den Laden gehört nicht in den Vortrag."
+              },
+              {
+                "zh": "最后我想说：说错的人永远学不会。",
+                "words": [
+                  "最后|zui4 hou4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "说|shuo1",
+                  "说|shuo1",
+                  "错|cuo4",
+                  "的|de5",
+                  "人|ren2",
+                  "永远|yong3 yuan3",
+                  "学|xue2",
+                  "不|bu4",
+                  "会|hui4"
+                ],
+                "spoken": "zui4 hou4/wo2/xiang3/shuo1 : shuo1/cuo4/de5/ren2/yong2 yuan3/xue2/bu2/hui4 .",
+                "de": "Zum Schluss will ich sagen: Wer Fehler macht, lernt es nie.",
+                "why": "Lena sagt genau das Gegenteil."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-18",
+          "who": "haoran",
+          "zh": "好！大会那天，我给每个听众送一个包子！",
+          "words": [
+            "好|hao3",
+            "大会|da4 hui4",
+            "那|na4",
+            "天|tian1",
+            "我|wo3",
+            "给|gei3",
+            "每|mei3",
+            "个|ge4",
+            "听众|ting1 zhong4",
+            "送|song4",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "hao3 ! da4 hui4/na4/tian1 , wo2/gei2/mei3/ge5/ting1 zhong4/song4/yi2/ge5/bao1 zi5 !",
+          "de": "Super! Am Tag der Tagung schenke ich jedem Zuhörer ein Baozi!",
+          "lit": "Gut! An dem Tag der Konferenz schenke ich jedem Zuhörer ein Baozi!"
+        },
+        {
+          "id": "h5-cv14-19",
+          "who": "lena",
+          "zh": "那不行，大会上不让吃东西。不过你可以来听。",
+          "words": [
+            "那|na4",
+            "不行|bu4 xing2",
+            "大会|da4 hui4",
+            "上|shang4",
+            "不|bu4",
+            "让|rang4",
+            "吃|chi1",
+            "东西|dong1 xi5",
+            "不过|bu2 guo4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "来|lai2",
+            "听|ting1"
+          ],
+          "spoken": "na4/bu4 xing2 , da4 hui4/shang4/bu2/rang4/chi1/dong1 xi5 . bu2 guo4/ni2/ke2 yi3/lai2/ting1 .",
+          "de": "Das geht nicht, auf der Tagung darf man nicht essen. Aber du kannst zum Zuhören kommen.",
+          "lit": "Das geht nicht, auf der Konferenz lässt man einen nicht essen. Aber du kannst zum Zuhören kommen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那你送两个吧。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "你|ni3",
+                  "送|song4",
+                  "两|liang3",
+                  "个|ge4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/ni3/song4/liang3/ge5/ba5 .",
+                "de": "Gern, schenk ruhig jedem zwei.",
+                "why": "Auf der Tagung darf man nicht essen."
+              },
+              {
+                "zh": "那你就别来了。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "就|jiu4",
+                  "别|bie2",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni3/jiu4/bie2/lai2/le5 .",
+                "de": "Dann komm lieber gar nicht.",
+                "why": "Lena freut sich, wenn Haoran kommt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv14-20",
+          "who": "haoran",
+          "zh": "我一定去！我坐在最后一排。你一紧张，就看看我手里的包子，马上就能安静下来。",
+          "words": [
+            "我|wo3",
+            "一定|yi2 ding4",
+            "去|qu4",
+            "我|wo3",
+            "坐|zuo4",
+            "在|zai4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "排|pai2",
+            "你|ni3",
+            "一|yi1",
+            "紧张|jin3 zhang1",
+            "就|jiu4",
+            "看看|kan4 kan5",
+            "我|wo3",
+            "手|shou3",
+            "里|li3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "能|neng2",
+            "安静|an1 jing4",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "wo3/yi2 ding4/qu4 ! wo3/zuo4/zai4/zui4 hou4/yi4/pai2 . ni3/yi4/jin3 zhang1 , jiu4/kan4 kan5/wo2/shou3/li5/de5/bao1 zi5 , ma3 shang4/jiu4/neng2/an1 jing4/xia4 lai5 .",
+          "de": "Ich komme auf jeden Fall! Ich setze mich in die letzte Reihe. Wenn du nervös wirst, schau einfach auf das Baozi in meiner Hand, dann wirst du sofort ruhig.",
+          "lit": "Ich gehe bestimmt hin! Ich sitze in der letzten Reihe. Sobald du nervös bist, schau einfach das Baozi in meiner Hand an, dann kannst du sofort ruhig werden."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie war Lenas Probevortrag gestern für Haoran?",
+          "options": [
+            "Er hat kein Wort verstanden.",
+            "Er fand ihn zu kurz.",
+            "Er hat alles verstanden."
+          ],
+          "answer": 0,
+          "at": "h5-cv14-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv14-05",
+          "q": {
+            "id": "h5-cv14-q1",
+            "zh": "丽娜把什么现象称为开口难？",
+            "words": [
+              "丽娜|li4 na4",
+              "把|ba3",
+              "什么|shen2 me5",
+              "现象|xian4 xiang4",
+              "称为|cheng1 wei2",
+              "开|kai1",
+              "口|kou3",
+              "难|nan2"
+            ],
+            "spoken": "li4 na4/ba3/shen2 me5/xian4 xiang4/cheng1 wei2/kai1/kou3/nan2 ?",
+            "de": "Welches Phänomen nennt Lena „Angst vorm Sprechen“?"
+          },
+          "options": [
+            {
+              "id": "h5-cv14-q1a",
+              "zh": "留学生不敢开口说中文。",
+              "words": [
+                "留学生|liu2 xue2 sheng1",
+                "不|bu4",
+                "敢|gan3",
+                "开|kai1",
+                "口|kou3",
+                "说|shuo1",
+                "中文|zhong1 wen2"
+              ],
+              "spoken": "liu2 xue2 sheng1/bu4/gan3/kai1/kou3/shuo1/zhong1 wen2 .",
+              "de": "Ausländische Studierende trauen sich nicht, Chinesisch zu sprechen."
+            },
+            {
+              "id": "h5-cv14-q1b",
+              "zh": "留学生不喜欢吃中国菜。",
+              "words": [
+                "留学生|liu2 xue2 sheng1",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "中国|zhong1 guo2",
+                "菜|cai4"
+              ],
+              "spoken": "liu2 xue2 sheng1/bu4/xi3 huan5/chi1/zhong1 guo2/cai4 .",
+              "de": "Ausländische Studierende mögen das chinesische Essen nicht."
+            },
+            {
+              "id": "h5-cv14-q1c",
+              "zh": "留学生找不到工作。",
+              "words": [
+                "留学生|liu2 xue2 sheng1",
+                "找|zhao3",
+                "不|bu4",
+                "到|dao4",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "liu2 xue2 sheng1/zhao3/bu2/dao4/gong1 zuo4 .",
+              "de": "Ausländische Studierende finden keine Arbeit."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat Xiao Zhou, als sie neu im Laden war?",
+          "options": [
+            "Sie blieb in der Küche und kam nicht heraus.",
+            "Sie verkaufte Baozi auf der Straße.",
+            "Sie ging jeden Tag früh nach Hause."
+          ],
+          "answer": 0,
+          "at": "h5-cv14-10"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv14-10",
+          "at": "h5-cv14-12",
+          "q": {
+            "id": "h5-cv14-q2",
+            "zh": "小周后来为什么不怕了？",
+            "words": [
+              "小|xiao3",
+              "周|zhou1",
+              "后来|hou4 lai2",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "怕|pa4",
+              "了|le5"
+            ],
+            "spoken": "xiao3/zhou1/hou4 lai2/wei4 shen2 me5/bu2/pa4/le5 ?",
+            "de": "Warum hatte Xiao Zhou später keine Angst mehr?"
+          },
+          "options": [
+            {
+              "id": "h5-cv14-q2a",
+              "zh": "浩然说，包得难看没关系。",
+              "words": [
+                "浩然|hao4 ran2",
+                "说|shuo1",
+                "包|bao1",
+                "得|de5",
+                "难看|nan2 kan4",
+                "没关系|mei2 guan1 xi5"
+              ],
+              "spoken": "hao4 ran2/shuo1 , bao1/de5/nan2 kan4/mei2 guan1 xi5 .",
+              "de": "Haoran sagte, hässliche Baozi seien kein Problem."
+            },
+            {
+              "id": "h5-cv14-q2b",
+              "zh": "客人都说他的包子很好看。",
+              "words": [
+                "客人|ke4 ren2",
+                "都|dou1",
+                "说|shuo1",
+                "他|ta1",
+                "的|de5",
+                "包子|bao1 zi5",
+                "很|hen3",
+                "好看|hao3 kan4"
+              ],
+              "spoken": "ke4 ren2/dou1/shuo1/ta1/de5/bao1 zi5/hen2/hao3 kan4 .",
+              "de": "Die Gäste sagten alle, seine Baozi sähen schön aus."
+            },
+            {
+              "id": "h5-cv14-q2c",
+              "zh": "马师傅教了他一个月。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5",
+                "教|jiao1",
+                "了|le5",
+                "他|ta1",
+                "一|yi1",
+                "个|ge4",
+                "月|yue4"
+              ],
+              "spoken": "ma3/shi1 fu5/jiao1/le5/ta1/yi2/ge5/yue4 .",
+              "de": "Meister Ma hat ihn einen Monat lang angelernt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv14-13",
+          "gap": 4,
+          "wrong": [
+            "比喻|bi3 yu4",
+            "称为|cheng1 wei2"
+          ]
+        },
+        {
+          "q": "Warum hat Lena zuerst so schwierig gesprochen?",
+          "options": [
+            "Sie dachte, Experten hören gern schwierige Wörter.",
+            "Frau Gao wollte es so.",
+            "Sie kann es nicht einfacher."
+          ],
+          "answer": 0,
+          "at": "h5-cv14-15"
+        },
+        {
+          "type": "who",
+          "line": "h5-cv14-16"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv14-18",
+          "q": {
+            "id": "h5-cv14-q3",
+            "zh": "浩然想在大会那天做什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "想|xiang3",
+              "在|zai4",
+              "大会|da4 hui4",
+              "那|na4",
+              "天|tian1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/xiang3/zai4/da4 hui4/na4/tian1/zuo4/shen2 me5 ?",
+            "de": "Was möchte Haoran am Tag der Tagung tun?"
+          },
+          "options": [
+            {
+              "id": "h5-cv14-q3a",
+              "zh": "给每个听众送一个包子。",
+              "words": [
+                "给|gei3",
+                "每|mei3",
+                "个|ge4",
+                "听众|ting1 zhong4",
+                "送|song4",
+                "一|yi1",
+                "个|ge4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "gei2/mei3/ge5/ting1 zhong4/song4/yi2/ge5/bao1 zi5 .",
+              "de": "Jedem Zuhörer ein Baozi schenken."
+            },
+            {
+              "id": "h5-cv14-q3b",
+              "zh": "自己在大会上讲包子。",
+              "words": [
+                "自己|zi4 ji3",
+                "在|zai4",
+                "大会|da4 hui4",
+                "上|shang4",
+                "讲|jiang3",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "zi4 ji3/zai4/da4 hui4/shang4/jiang3/bao1 zi5 .",
+              "de": "Selbst auf der Tagung über Baozi sprechen."
+            },
+            {
+              "id": "h5-cv14-q3c",
+              "zh": "在大厅门口卖包子。",
+              "words": [
+                "在|zai4",
+                "大厅|da4 ting1",
+                "门口|men2 kou3",
+                "卖|mai4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "zai4/da4 ting1/men2 kou3/mai4/bao1 zi5 .",
+              "de": "Vor der Halle Baozi verkaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv14-03",
+            "h5-cv14-07",
+            "h5-cv14-13",
+            "h5-cv14-17"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "看作|kan4 zuo4",
+            "称为|cheng1 wei2",
+            "描述|miao2 shu4",
+            "表达|biao3 da2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
