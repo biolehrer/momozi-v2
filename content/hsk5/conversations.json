@@ -22896,6 +22896,991 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv23",
+      "title": "Noch zehn Kilometer",
+      "scene": "Am Sonntag laufen Paul und Haoran dreißig Kilometer, Lena fährt mit dem E-Bike und Wasser hinterher.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv23-01",
+          "who": "lena",
+          "zh": "早上好！你们跑吧，我骑电动车跟在后面，水和香蕉都在我这儿。",
+          "words": [
+            "早上|zao3 shang5",
+            "好|hao3",
+            "你们|ni3 men5",
+            "跑|pao3",
+            "吧|ba5",
+            "我|wo3",
+            "骑|qi2",
+            "电动车|dian4 dong4 che1",
+            "跟|gen1",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "水|shui3",
+            "和|he2",
+            "香蕉|xiang1 jiao1",
+            "都|dou1",
+            "在|zai4",
+            "我|wo3",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "zao3 shang5/hao3 ! ni3 men5/pao3/ba5 , wo3/qi2/dian4 dong4 che1/gen1/zai4/hou4 mian5 , shui3/he2/xiang1 jiao1/dou1/zai4/wo3/zhe4 r5 .",
+          "de": "Guten Morgen! Lauft ihr nur, ich fahre mit dem E-Bike hinterher, Wasser und Bananen habe ich dabei.",
+          "lit": "Guten Morgen! Lauft ihr, ich fahre mit dem E-Bike hinten nach, Wasser und Bananen sind alle bei mir.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "早上好！我今天不来了，你们自己带水吧。",
+                "words": [
+                  "早上|zao3 shang5",
+                  "好|hao3",
+                  "我|wo3",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "来|lai2",
+                  "了|le5",
+                  "你们|ni3 men5",
+                  "自己|zi4 ji3",
+                  "带|dai4",
+                  "水|shui3",
+                  "吧|ba5"
+                ],
+                "spoken": "zao3 shang5/hao3 ! wo3/jin1 tian1/bu4/lai2/le5 , ni3 men5/zi4 ji3/dai4/shui3/ba5 .",
+                "de": "Guten Morgen! Ich komme heute nicht, nehmt euer Wasser selbst mit.",
+                "why": "Lena hat versprochen, Wasser zu bringen."
+              },
+              {
+                "zh": "早上好！我们今天跑四十二公里吧。",
+                "words": [
+                  "早上|zao3 shang5",
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "今天|jin1 tian1",
+                  "跑|pao3",
+                  "四|si4",
+                  "十|shi2",
+                  "二|er4",
+                  "公里|gong1 li3",
+                  "吧|ba5"
+                ],
+                "spoken": "zao3 shang5/hao3 ! wo3 men5/jin1 tian1/pao3/si4/shi2/er4/gong1 li3/ba5 .",
+                "de": "Guten Morgen! Lasst uns heute zweiundvierzig Kilometer laufen.",
+                "why": "Paul hat dreißig Kilometer geplant."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv23-02",
+          "who": "paul",
+          "zh": "谢谢你，丽娜。浩然，今天三十公里，速度一定要保持，别加速。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "丽娜|li4 na4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "三|san1",
+            "十|shi2",
+            "公里|gong1 li3",
+            "速度|su4 du4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "保持|bao3 chi2",
+            "别|bie2",
+            "加速|jia1 su4"
+          ],
+          "spoken": "xie4 xie5/ni3 , li4 na4 . hao4 ran2 , jin1 tian1/san1/shi2/gong1 li3 , su4 du4/yi2 ding4/yao4/bao3 chi2 , bie2/jia1 su4 .",
+          "de": "Danke, Lena. Haoran, heute dreißig Kilometer, halt unbedingt das Tempo und zieh nicht an.",
+          "lit": "Danke dir, Lena. Haoran, heute dreißig Kilometer, die Geschwindigkeit musst du unbedingt halten, beschleunige nicht."
+        },
+        {
+          "id": "h5-cv23-03",
+          "who": "haoran",
+          "zh": "知道了。丽娜，我们跑了多少了？",
+          "words": [
+            "知道|zhi1 dao4",
+            "了|le5",
+            "丽娜|li4 na4",
+            "我们|wo3 men5",
+            "跑|pao3",
+            "了|le5",
+            "多少|duo1 shao5",
+            "了|le5"
+          ],
+          "spoken": "zhi1 dao4/le5 . li4 na4 , wo3 men5/pao3/le5/duo1 shao5/le5 ?",
+          "de": "Schon klar. Lena, wie viel sind wir schon gelaufen?",
+          "lit": "Verstanden. Lena, wie viel sind wir gelaufen?"
+        },
+        {
+          "id": "h5-cv23-04",
+          "who": "lena",
+          "zh": "才两公里。你别老是问，好好跑吧。",
+          "words": [
+            "才|cai2",
+            "两|liang3",
+            "公里|gong1 li3",
+            "你|ni3",
+            "别|bie2",
+            "老是|lao3 shi4",
+            "问|wen4",
+            "好好|hao3 hao3",
+            "跑|pao3",
+            "吧|ba5"
+          ],
+          "spoken": "cai2/liang3/gong1 li3 . ni3/bie2/lao3 shi4/wen4 , hao2 hao2/pao3/ba5 .",
+          "de": "Erst zwei Kilometer. Frag nicht ständig, lauf einfach ordentlich.",
+          "lit": "Erst zwei Kilometer. Frag nicht immer, lauf gut.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "已经二十公里了，马上就到了。",
+                "words": [
+                  "已经|yi3 jing1",
+                  "二|er4",
+                  "十|shi2",
+                  "公里|gong1 li3",
+                  "了|le5",
+                  "马上|ma3 shang4",
+                  "就|jiu4",
+                  "到|dao4",
+                  "了|le5"
+                ],
+                "spoken": "yi3 jing1/er4/shi2/gong1 li3/le5 , ma3 shang4/jiu4/dao4/le5 .",
+                "de": "Schon zwanzig Kilometer, gleich seid ihr da.",
+                "why": "Sie sind gerade erst losgelaufen."
+              },
+              {
+                "zh": "我不知道，我没带手机。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "没|mei2",
+                  "带|dai4",
+                  "手机|shou3 ji1"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 , wo3/mei2/dai4/shou3 ji1 .",
+                "de": "Keine Ahnung, ich habe kein Handy dabei.",
+                "why": "Lena fährt mit und kennt die Strecke."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv23-05",
+          "who": "haoran",
+          "zh": "两公里？我觉得已经跑了十公里了。",
+          "words": [
+            "两|liang3",
+            "公里|gong1 li3",
+            "我|wo3",
+            "觉得|jue2 de5",
+            "已经|yi3 jing1",
+            "跑|pao3",
+            "了|le5",
+            "十|shi2",
+            "公里|gong1 li3",
+            "了|le5"
+          ],
+          "spoken": "liang3/gong1 li3 ? wo3/jue2 de5/yi3 jing1/pao3/le5/shi2/gong1 li3/le5 .",
+          "de": "Zwei Kilometer? Mir kommt es vor wie zehn.",
+          "lit": "Zwei Kilometer? Ich finde, ich bin schon zehn Kilometer gelaufen."
+        },
+        {
+          "id": "h5-cv23-06",
+          "who": "paul",
+          "zh": "慢慢来。你的体力比两个星期以前好多了。",
+          "words": [
+            "慢|man4",
+            "慢|man4",
+            "来|lai2",
+            "你|ni3",
+            "的|de5",
+            "体力|ti3 li4",
+            "比|bi3",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以前|yi3 qian2",
+            "好多|hao3 duo1",
+            "了|le5"
+          ],
+          "spoken": "man4/man4/lai2 . ni3/de5/ti3 li4/bi2/liang3/ge5/xing1 qi1/yi3 qian2/hao3 duo1/le5 .",
+          "de": "Immer mit der Ruhe. Deine Kondition ist viel besser als vor zwei Wochen.",
+          "lit": "Langsam kommen. Deine Körperkraft ist viel besser als vor zwei Wochen."
+        },
+        {
+          "id": "h5-cv23-07",
+          "who": "haoran",
+          "zh": "丽娜，现在呢？我们跑了多远了？",
+          "words": [
+            "丽娜|li4 na4",
+            "现在|xian4 zai4",
+            "呢|ne5",
+            "我们|wo3 men5",
+            "跑|pao3",
+            "了|le5",
+            "多|duo1",
+            "远|yuan3",
+            "了|le5"
+          ],
+          "spoken": "li4 na4 , xian4 zai4/ne5 ? wo3 men5/pao3/le5/duo1/yuan3/le5 ?",
+          "de": "Lena, und jetzt? Wie weit sind wir?",
+          "lit": "Lena, und jetzt? Wie weit sind wir gelaufen?"
+        },
+        {
+          "id": "h5-cv23-08",
+          "who": "lena",
+          "zh": "十二公里了，还有十八公里。要不要喝一点儿水？",
+          "words": [
+            "十|shi2",
+            "二|er4",
+            "公里|gong1 li3",
+            "了|le5",
+            "还|hai2",
+            "有|you3",
+            "十|shi2",
+            "八|ba1",
+            "公里|gong1 li3",
+            "要不|yao4 bu4",
+            "要|yao4",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "水|shui3"
+          ],
+          "spoken": "shi2/er4/gong1 li3/le5 , hai2/you3/shi2/ba1/gong1 li3 . yao4 bu4/yao4/he1/yi4 dian2 r5/shui3 ?",
+          "de": "Zwölf Kilometer, noch achtzehn. Möchtest du etwas Wasser?",
+          "lit": "Zwölf Kilometer, es gibt noch achtzehn Kilometer. Willst du ein bisschen Wasser trinken?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "还有三十公里，我们刚出发。",
+                "words": [
+                  "还|hai2",
+                  "有|you3",
+                  "三|san1",
+                  "十|shi2",
+                  "公里|gong1 li3",
+                  "我们|wo3 men5",
+                  "刚|gang1",
+                  "出发|chu1 fa1"
+                ],
+                "spoken": "hai2/you3/san1/shi2/gong1 li3 , wo3 men5/gang1/chu1 fa1 .",
+                "de": "Noch dreißig Kilometer, wir sind gerade erst los.",
+                "why": "Sie sind schon eine ganze Weile unterwegs."
+              },
+              {
+                "zh": "别喝水了，跑完再喝。",
+                "words": [
+                  "别|bie2",
+                  "喝|he1",
+                  "水|shui3",
+                  "了|le5",
+                  "跑|pao3",
+                  "完|wan2",
+                  "再|zai4",
+                  "喝|he1"
+                ],
+                "spoken": "bie2/he1/shui3/le5 , pao3/wan2/zai4/he1 .",
+                "de": "Trink jetzt nichts, erst nach dem Lauf.",
+                "why": "Bei einem so langen Lauf muss man trinken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv23-09",
+          "who": "haoran",
+          "zh": "要。再给我一个香蕉。保罗，你一点儿也不累吗？",
+          "words": [
+            "要|yao4",
+            "再|zai4",
+            "给|gei3",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "香蕉|xiang1 jiao1",
+            "保罗|bao3 luo2",
+            "你|ni3",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "累|lei4",
+            "吗|ma5"
+          ],
+          "spoken": "yao4 . zai4/gei2/wo3/yi2/ge5/xiang1 jiao1 . bao3 luo2 , ni3/yi4 dian2 r5/ye3/bu2/lei4/ma5 ?",
+          "de": "Ja. Und gib mir noch eine Banane. Paul, bist du überhaupt nicht müde?",
+          "lit": "Will ich. Gib mir noch eine Banane. Paul, bist du kein bisschen müde?"
+        },
+        {
+          "id": "h5-cv23-10",
+          "who": "paul",
+          "zh": "我每天早上都跑，早已习惯了。你也会习惯的。",
+          "words": [
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "跑|pao3",
+            "早已|zao3 yi3",
+            "习惯|xi2 guan4",
+            "了|le5",
+            "你|ni3",
+            "也|ye3",
+            "会|hui4",
+            "习惯|xi2 guan4",
+            "的|de5"
+          ],
+          "spoken": "wo2/mei3/tian1/zao3 shang5/dou1/pao3 , zao2 yi3/xi2 guan4/le5 . ni2/ye3/hui4/xi2 guan4/de5 .",
+          "de": "Ich laufe jeden Morgen, ich bin längst daran gewöhnt. Du gewöhnst dich auch daran.",
+          "lit": "Ich laufe jeden Morgen, ich habe mich längst daran gewöhnt. Du wirst dich auch daran gewöhnen."
+        },
+        {
+          "id": "h5-cv23-11",
+          "who": "haoran",
+          "zh": "保罗，还有多远？",
+          "words": [
+            "保罗|bao3 luo2",
+            "还|hai2",
+            "有|you3",
+            "多|duo1",
+            "远|yuan3"
+          ],
+          "spoken": "bao3 luo2 , hai2/you3/duo1/yuan3 ?",
+          "de": "Paul, wie weit ist es noch?",
+          "lit": "Paul, wie weit gibt es noch?"
+        },
+        {
+          "id": "h5-cv23-12",
+          "who": "paul",
+          "zh": "还有十公里。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "十|shi2",
+            "公里|gong1 li3"
+          ],
+          "spoken": "hai2/you3/shi2/gong1 li3 .",
+          "de": "Noch zehn Kilometer.",
+          "lit": "Es gibt noch zehn Kilometer."
+        },
+        {
+          "id": "h5-cv23-13",
+          "who": "lena",
+          "zh": "浩然，你已经跑了二十公里，比你以前最远的多了一倍！",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "已经|yi3 jing1",
+            "跑|pao3",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "公里|gong1 li3",
+            "比|bi3",
+            "你|ni3",
+            "以前|yi3 qian2",
+            "最|zui4",
+            "远|yuan3",
+            "的|de5",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "倍|bei4"
+          ],
+          "spoken": "hao4 ran2 , ni2/yi3 jing1/pao3/le5/er4/shi2/gong1 li3 , bi2/ni2/yi3 qian2/zui4/yuan3/de5/duo1/le5/yi2/bei4 !",
+          "de": "Haoran, du bist schon zwanzig Kilometer gelaufen, doppelt so weit wie früher am weitesten!",
+          "lit": "Haoran, du bist schon zwanzig Kilometer gelaufen, um das Doppelte mehr als dein früheres Weitestes!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，还有两公里，我们快到了。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "还|hai2",
+                  "有|you3",
+                  "两|liang3",
+                  "公里|gong1 li3",
+                  "我们|wo3 men5",
+                  "快|kuai4",
+                  "到|dao4",
+                  "了|le5"
+                ],
+                "spoken": "hao4 ran2 , hai2/you2/liang3/gong1 li3 , wo3 men5/kuai4/dao4/le5 .",
+                "de": "Haoran, noch zwei Kilometer, wir sind fast da.",
+                "why": "Paul hat gerade gesagt: noch zehn Kilometer."
+              },
+              {
+                "zh": "浩然，你跑得太慢了，回家吧。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "跑|pao3",
+                  "得|de5",
+                  "太|tai4",
+                  "慢|man4",
+                  "了|le5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 , ni2/pao3/de5/tai4/man4/le5 , hui2/jia1/ba5 .",
+                "de": "Haoran, du läufst zu langsam, geh nach Hause.",
+                "why": "Lena will ihn anfeuern, nicht heimschicken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv23-14",
+          "who": "haoran",
+          "zh": "一倍？可是我的腿好像已经不是我的了。",
+          "words": [
+            "一|yi1",
+            "倍|bei4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "的|de5",
+            "腿|tui3",
+            "好像|hao3 xiang4",
+            "已经|yi3 jing1",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "了|le5"
+          ],
+          "spoken": "yi2/bei4 ? ke3 shi4/wo3/de5/tui2/hao3 xiang4/yi3 jing1/bu2/shi4/wo3/de5/le5 .",
+          "de": "Doppelt? Aber meine Beine fühlen sich an, als gehörten sie nicht mehr mir.",
+          "lit": "Das Doppelte? Aber meine Beine sind anscheinend schon nicht mehr meine."
+        },
+        {
+          "id": "h5-cv23-15",
+          "who": "paul",
+          "zh": "这很正常。坚持下去，最后十公里最难。",
+          "words": [
+            "这|zhe4",
+            "很|hen3",
+            "正常|zheng4 chang2",
+            "坚持|jian1 chi2",
+            "下去|xia4 qu4",
+            "最后|zui4 hou4",
+            "十|shi2",
+            "公里|gong1 li3",
+            "最|zui4",
+            "难|nan2"
+          ],
+          "spoken": "zhe4/hen3/zheng4 chang2 . jian1 chi2/xia4 qu5 , zui4 hou4/shi2/gong1 li3/zui4/nan2 .",
+          "de": "Das ist ganz normal. Halt durch, die letzten zehn Kilometer sind die schwersten.",
+          "lit": "Das ist sehr normal. Halte weiter durch, die letzten zehn Kilometer sind am schwersten."
+        },
+        {
+          "id": "h5-cv23-16",
+          "who": "haoran",
+          "zh": "保罗，还有多远？",
+          "words": [
+            "保罗|bao3 luo2",
+            "还|hai2",
+            "有|you3",
+            "多|duo1",
+            "远|yuan3"
+          ],
+          "spoken": "bao3 luo2 , hai2/you3/duo1/yuan3 ?",
+          "de": "Paul, wie weit ist es noch?",
+          "lit": "Paul, wie weit gibt es noch?"
+        },
+        {
+          "id": "h5-cv23-17",
+          "who": "paul",
+          "zh": "还有十公里。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "十|shi2",
+            "公里|gong1 li3"
+          ],
+          "spoken": "hai2/you3/shi2/gong1 li3 .",
+          "de": "Noch zehn Kilometer.",
+          "lit": "Es gibt noch zehn Kilometer."
+        },
+        {
+          "id": "h5-cv23-18",
+          "who": "haoran",
+          "zh": "什么？刚才你不是也说十公里吗？",
+          "words": [
+            "什么|shen2 me5",
+            "刚才|gang1 cai2",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "也|ye3",
+            "说|shuo1",
+            "十|shi2",
+            "公里|gong1 li3",
+            "吗|ma5"
+          ],
+          "spoken": "shen2 me5 ? gang1 cai2/ni3/bu2/shi4/ye3/shuo1/shi2/gong1 li3/ma5 ?",
+          "de": "Wie bitte? Hast du nicht eben auch zehn Kilometer gesagt?",
+          "lit": "Was? Hast du nicht vorhin auch zehn Kilometer gesagt?"
+        },
+        {
+          "id": "h5-cv23-19",
+          "who": "paul",
+          "zh": "对。我说还有六公里，你就会一直看表；我说还有十公里，你就什么也不想，一直跑。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "说|shuo1",
+            "还|hai2",
+            "有|you3",
+            "六|liu4",
+            "公里|gong1 li3",
+            "你|ni3",
+            "就|jiu4",
+            "会|hui4",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "表|biao3",
+            "我|wo3",
+            "说|shuo1",
+            "还|hai2",
+            "有|you3",
+            "十|shi2",
+            "公里|gong1 li3",
+            "你|ni3",
+            "就|jiu4",
+            "什么|shen2 me5",
+            "也|ye3",
+            "不|bu4",
+            "想|xiang3",
+            "一直|yi4 zhi2",
+            "跑|pao3"
+          ],
+          "spoken": "dui4 . wo3/shuo1/hai2/you3/liu4/gong1 li3 , ni3/jiu4/hui4/yi4 zhi2/kan4/biao3 ; wo3/shuo1/hai2/you3/shi2/gong1 li3 , ni3/jiu4/shen2 me5/ye3/bu4/xiang3 , yi4 zhi2/pao3 .",
+          "de": "Ja. Sage ich „noch sechs“, schaust du ständig auf die Uhr; sage ich „noch zehn“, denkst du an nichts und läufst einfach weiter.",
+          "lit": "Richtig. Sage ich, es gibt noch sechs Kilometer, schaust du die ganze Zeit auf die Uhr; sage ich, es gibt noch zehn Kilometer, denkst du an nichts und läufst die ganze Zeit."
+        },
+        {
+          "id": "h5-cv23-20",
+          "who": "lena",
+          "zh": "原来是这样！浩然，别问了，跟着保罗跑吧。",
+          "words": [
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "浩然|hao4 ran2",
+            "别|bie2",
+            "问|wen4",
+            "了|le5",
+            "跟|gen1",
+            "着|zhe5",
+            "保罗|bao3 luo2",
+            "跑|pao3",
+            "吧|ba5"
+          ],
+          "spoken": "yuan2 lai2/shi4/zhe4 yang4 ! hao4 ran2 , bie2/wen4/le5 , gen1/zhe5/bao3 luo2/pao3/ba5 .",
+          "de": "Ach, so ist das! Haoran, hör auf zu fragen und lauf einfach Paul hinterher.",
+          "lit": "Ursprünglich ist es so! Haoran, frag nicht mehr, lauf Paul folgend.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "原来是这样！浩然，我们回家吧。",
+                "words": [
+                  "原来|yuan2 lai2",
+                  "是|shi4",
+                  "这样|zhe4 yang4",
+                  "浩然|hao4 ran2",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "yuan2 lai2/shi4/zhe4 yang4 ! hao4 ran2 , wo3 men5/hui2/jia1/ba5 .",
+                "de": "Ach, so ist das! Haoran, lass uns nach Hause gehen.",
+                "why": "Es fehlen nur noch wenige Kilometer."
+              },
+              {
+                "zh": "原来是这样！保罗，你也别跑了。",
+                "words": [
+                  "原来|yuan2 lai2",
+                  "是|shi4",
+                  "这样|zhe4 yang4",
+                  "保罗|bao3 luo2",
+                  "你|ni3",
+                  "也|ye3",
+                  "别|bie2",
+                  "跑|pao3",
+                  "了|le5"
+                ],
+                "spoken": "yuan2 lai2/shi4/zhe4 yang4 ! bao3 luo2 , ni2/ye3/bie2/pao3/le5 .",
+                "de": "Ach, so ist das! Paul, hör du auch auf zu laufen.",
+                "why": "Paul läuft mit Haoran bis zum Schluss."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv23-21",
+          "who": "lena",
+          "zh": "到了！三十公里！浩然，你做到了！",
+          "words": [
+            "到|dao4",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "公里|gong1 li3",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "做|zuo4",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "dao4/le5 ! san1/shi2/gong1 li3 ! hao4 ran2 , ni3/zuo4/dao4/le5 !",
+          "de": "Geschafft! Dreißig Kilometer! Haoran, du hast es geschafft!",
+          "lit": "Angekommen! Dreißig Kilometer! Haoran, du hast es getan!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "还有十公里，再坚持一下！",
+                "words": [
+                  "还|hai2",
+                  "有|you3",
+                  "十|shi2",
+                  "公里|gong1 li3",
+                  "再|zai4",
+                  "坚持|jian1 chi2",
+                  "一下|yi2 xia4"
+                ],
+                "spoken": "hai2/you3/shi2/gong1 li3 , zai4/jian1 chi2/yi2 xia4 !",
+                "de": "Noch zehn Kilometer, halt noch ein bisschen durch!",
+                "why": "Die dreißig Kilometer sind jetzt geschafft."
+              },
+              {
+                "zh": "浩然，你今天才跑了五公里。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "今天|jin1 tian1",
+                  "才|cai2",
+                  "跑|pao3",
+                  "了|le5",
+                  "五|wu3",
+                  "公里|gong1 li3"
+                ],
+                "spoken": "hao4 ran2 , ni3/jin1 tian1/cai2/pao3/le5/wu3/gong1 li3 .",
+                "de": "Haoran, du bist heute nur fünf Kilometer gelaufen.",
+                "why": "Er ist dreißig Kilometer gelaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv23-22",
+          "who": "haoran",
+          "zh": "我要在草地上躺一会儿。以后我再也不问还有多远了。",
+          "words": [
+            "我|wo3",
+            "要|yao4",
+            "在|zai4",
+            "草地|cao3 di4",
+            "上|shang4",
+            "躺|tang3",
+            "一会儿|yi2 hui4 r5",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "再|zai4",
+            "也|ye3",
+            "不|bu4",
+            "问|wen4",
+            "还|hai2",
+            "有|you3",
+            "多|duo1",
+            "远|yuan3",
+            "了|le5"
+          ],
+          "spoken": "wo3/yao4/zai4/cao3 di4/shang4/tang3/yi2 hui4 r5 . yi3 hou4/wo3/zai4/ye3/bu2/wen4/hai2/you3/duo1/yuan3/le5 .",
+          "de": "Ich muss mich kurz ins Gras legen. Ich frage nie wieder, wie weit es noch ist.",
+          "lit": "Ich will mich auf der Wiese eine Weile hinlegen. Danach frage ich nie mehr, wie weit es noch gibt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Lena dabei?",
+          "options": [
+            "Wasser und Bananen",
+            "Kaffee und Baozi",
+            "eine Uhr für Haoran"
+          ],
+          "answer": 0,
+          "at": "h5-cv23-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv23-02",
+          "q": {
+            "id": "h5-cv23-q1",
+            "zh": "今天他们要跑多远？",
+            "words": [
+              "今天|jin1 tian1",
+              "他们|ta1 men5",
+              "要|yao4",
+              "跑|pao3",
+              "多|duo1",
+              "远|yuan3"
+            ],
+            "spoken": "jin1 tian1/ta1 men5/yao4/pao3/duo1/yuan3 ?",
+            "de": "Wie weit wollen sie heute laufen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv23-q1a",
+              "zh": "三十公里。",
+              "words": [
+                "三|san1",
+                "十|shi2",
+                "公里|gong1 li3"
+              ],
+              "spoken": "san1/shi2/gong1 li3 .",
+              "de": "Dreißig Kilometer."
+            },
+            {
+              "id": "h5-cv23-q1b",
+              "zh": "二十公里。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "公里|gong1 li3"
+              ],
+              "spoken": "er4/shi2/gong1 li3 .",
+              "de": "Zwanzig Kilometer."
+            },
+            {
+              "id": "h5-cv23-q1c",
+              "zh": "四十二公里。",
+              "words": [
+                "四|si4",
+                "十|shi2",
+                "二|er4",
+                "公里|gong1 li3"
+              ],
+              "spoken": "si4/shi2/er4/gong1 li3 .",
+              "de": "Zweiundvierzig Kilometer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv23-02",
+          "gap": 11,
+          "wrong": [
+            "承受|cheng2 shou4",
+            "克服|ke4 fu2"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv23-06"
+        },
+        {
+          "q": "Wie weit war Haoran früher höchstens gelaufen?",
+          "options": [
+            "zehn Kilometer",
+            "zwanzig Kilometer",
+            "dreißig Kilometer"
+          ],
+          "answer": 0,
+          "at": "h5-cv23-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv23-13",
+          "at": "h5-cv23-14",
+          "q": {
+            "id": "h5-cv23-q2",
+            "zh": "浩然的腿怎么样？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "腿|tui3",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "hao4 ran2/de5/tui2/zen3 me5 yang4 ?",
+            "de": "Wie geht es Haorans Beinen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv23-q2a",
+              "zh": "很累，好像不是他的了。",
+              "words": [
+                "很|hen3",
+                "累|lei4",
+                "好像|hao3 xiang4",
+                "不|bu4",
+                "是|shi4",
+                "他|ta1",
+                "的|de5",
+                "了|le5"
+              ],
+              "spoken": "hen3/lei4 , hao3 xiang4/bu2/shi4/ta1/de5/le5 .",
+              "de": "Sie sind sehr müde, als gehörten sie nicht mehr ihm."
+            },
+            {
+              "id": "h5-cv23-q2b",
+              "zh": "一点儿也不累。",
+              "words": [
+                "一点儿|yi4 dian3 r5",
+                "也|ye3",
+                "不|bu4",
+                "累|lei4"
+              ],
+              "spoken": "yi4 dian2 r5/ye3/bu2/lei4 .",
+              "de": "Sie sind überhaupt nicht müde."
+            },
+            {
+              "id": "h5-cv23-q2c",
+              "zh": "他摔倒了，腿很疼。",
+              "words": [
+                "他|ta1",
+                "摔|shuai1",
+                "倒|dao3",
+                "了|le5",
+                "腿|tui3",
+                "很|hen3",
+                "疼|teng2"
+              ],
+              "spoken": "ta1/shuai1/dao3/le5 , tui2/hen3/teng2 .",
+              "de": "Er ist gestürzt, das Bein tut weh."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv23-16",
+          "at": "h5-cv23-19",
+          "q": {
+            "id": "h5-cv23-q3",
+            "zh": "保罗为什么一直说“还有十公里”？",
+            "words": [
+              "保罗|bao3 luo2",
+              "为什么|wei4 shen2 me5",
+              "一直|yi4 zhi2",
+              "说|shuo1",
+              "还|hai2",
+              "有|you3",
+              "十|shi2",
+              "公里|gong1 li3"
+            ],
+            "spoken": "bao3 luo2/wei4 shen2 me5/yi4 zhi2/shuo1/hai2/you3/shi2/gong1 li3 ?",
+            "de": "Warum sagt Paul immer wieder „noch zehn Kilometer“?"
+          },
+          "options": [
+            {
+              "id": "h5-cv23-q3a",
+              "zh": "这样浩然什么也不想，一直跑。",
+              "words": [
+                "这样|zhe4 yang4",
+                "浩然|hao4 ran2",
+                "什么|shen2 me5",
+                "也|ye3",
+                "不|bu4",
+                "想|xiang3",
+                "一直|yi4 zhi2",
+                "跑|pao3"
+              ],
+              "spoken": "zhe4 yang4/hao4 ran2/shen2 me5/ye3/bu4/xiang3 , yi4 zhi2/pao3 .",
+              "de": "Damit Haoran an nichts denkt und einfach weiterläuft."
+            },
+            {
+              "id": "h5-cv23-q3b",
+              "zh": "他不知道他们跑了多远。",
+              "words": [
+                "他|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "他们|ta1 men5",
+                "跑|pao3",
+                "了|le5",
+                "多|duo1",
+                "远|yuan3"
+              ],
+              "spoken": "ta1/bu4/zhi1 dao4/ta1 men5/pao3/le5/duo1/yuan3 .",
+              "de": "Er weiß nicht, wie weit sie gelaufen sind."
+            },
+            {
+              "id": "h5-cv23-q3c",
+              "zh": "他想让浩然停下来休息。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "让|rang4",
+                "浩然|hao4 ran2",
+                "停|ting2",
+                "下来|xia4 lai2",
+                "休息|xiu1 xi5"
+              ],
+              "spoken": "ta1/xiang3/rang4/hao4 ran2/ting2/xia4 lai5/xiu1 xi5 .",
+              "de": "Er will, dass Haoran anhält und sich ausruht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Haoran am Ende?",
+          "options": [
+            "Er fragt nie wieder, wie weit es noch ist.",
+            "Er will gleich noch zehn Kilometer laufen.",
+            "Er will nicht beim Marathon mitlaufen."
+          ],
+          "answer": 0,
+          "at": "h5-cv23-22"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv23-02",
+            "h5-cv23-10",
+            "h5-cv23-19"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "保持|bao3 chi2",
+            "体力|ti3 li4",
+            "习惯|xi2 guan4",
+            "香蕉|xiang1 jiao1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

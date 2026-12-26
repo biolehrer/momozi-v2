@@ -29809,6 +29809,1387 @@
           "after": "h5-pc22"
         }
       ]
+    },
+    {
+      "id": "h5-u23",
+      "title": "Der Marathon",
+      "goal": "Du lernst, über Training, Ernährung und Kondition zu sprechen, ein Rennen zu beschreiben, Sportergebnisse zu verstehen und jemanden anzufeuern.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h5-l107",
+          "title": "Endlich ernst machen",
+          "goal": "Du kannst über ein großes Ziel, Training, Kondition und Ernährung sprechen und sagen, wie stark etwas wirkt.",
+          "scene": "Seit Jahren will Haoran einen Marathon laufen. Dieses Jahr meldet er sich an.",
+          "kind": "neu",
+          "words": [
+            "挑战|tiao3 zhan4",
+            "首次|shou3 ci4",
+            "训练|xun4 lian4",
+            "体力|ti3 li4",
+            "保持|bao3 chi2",
+            "减肥|jian3 fei2",
+            "热量|re4 liang4",
+            "营养|ying2 yang3",
+            "坚强|jian1 qiang2",
+            "持续|chi2 xu4"
+          ],
+          "extra": [
+            "马拉松|ma3 la1 song1"
+          ],
+          "grammar": [
+            "h5-g660"
+          ],
+          "sentences": [
+            "h5-l107-s01",
+            "h5-l107-s02",
+            "h5-l107-s03",
+            "h5-l107-s04",
+            "h5-l107-s05",
+            "h5-l107-s06",
+            "h5-l107-s09",
+            "h5-l107-s10",
+            "h5-l107-s11",
+            "h5-l107-s12",
+            "h5-l107-s13",
+            "h5-l107-s14",
+            "h5-l107-s17",
+            "h5-l107-s18",
+            "h5-l107-s19",
+            "h5-l107-s20",
+            "h5-l107-s21",
+            "h5-l107-s22",
+            "h5-l107-s25",
+            "h5-l107-s26",
+            "h5-l107-s27",
+            "h5-l107-s28",
+            "h5-l107-s29",
+            "h5-l107-s30",
+            "h5-l107-s31",
+            "h5-l107-s34",
+            "h5-l107-s35",
+            "h5-l107-s36",
+            "h5-l107-s37",
+            "h5-l107-s38",
+            "h5-l107-s41",
+            "h5-l107-s42",
+            "h5-l107-s43",
+            "h5-l107-s44"
+          ],
+          "practice": [
+            "h5-l107-s07",
+            "h5-l107-s08",
+            "h5-l107-s15",
+            "h5-l107-s16",
+            "h5-l107-s23",
+            "h5-l107-s24",
+            "h5-l107-s32",
+            "h5-l107-s33",
+            "h5-l107-s39",
+            "h5-l107-s40",
+            "h5-l107-s45",
+            "h5-l107-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l107-v01",
+            "h5-l107-v02",
+            "h5-l107-v03",
+            "h5-l107-v04",
+            "h5-l107-v05",
+            "h5-l107-v06",
+            "h5-l107-v07",
+            "h5-l107-v08",
+            "h5-l107-v09",
+            "h5-l107-v10",
+            "h5-l107-v11",
+            "h5-l107-v12"
+          ],
+          "write": [
+            "训练|xun4 lian4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l107-s11",
+              "gap": 10,
+              "wrong": [
+                "挑战|tiao3 zhan4",
+                "首次|shou3 ci4"
+              ]
+            },
+            {
+              "s": "h5-l107-s27",
+              "gap": 4,
+              "wrong": [
+                "保持|bao3 chi2",
+                "坚强|jian1 qiang2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "挑战|tiao3 zhan4",
+                "首次|shou3 ci4"
+              ],
+              "extra": [
+                "马拉松|ma3 la1 song1"
+              ],
+              "sentences": [
+                "h5-l107-s01",
+                "h5-l107-s02",
+                "h5-l107-s03",
+                "h5-l107-s04",
+                "h5-l107-s05",
+                "h5-l107-s06"
+              ],
+              "practice": [
+                "h5-l107-s07",
+                "h5-l107-s08"
+              ]
+            },
+            {
+              "words": [
+                "训练|xun4 lian4",
+                "体力|ti3 li4",
+                "保持|bao3 chi2"
+              ],
+              "sentences": [
+                "h5-l107-s09",
+                "h5-l107-s10",
+                "h5-l107-s11",
+                "h5-l107-s12",
+                "h5-l107-s13",
+                "h5-l107-s14"
+              ],
+              "practice": [
+                "h5-l107-s15",
+                "h5-l107-s16"
+              ]
+            },
+            {
+              "words": [
+                "减肥|jian3 fei2",
+                "热量|re4 liang4",
+                "营养|ying2 yang3"
+              ],
+              "sentences": [
+                "h5-l107-s17",
+                "h5-l107-s18",
+                "h5-l107-s19",
+                "h5-l107-s20",
+                "h5-l107-s21",
+                "h5-l107-s22"
+              ],
+              "practice": [
+                "h5-l107-s23",
+                "h5-l107-s24"
+              ]
+            },
+            {
+              "words": [
+                "坚强|jian1 qiang2",
+                "持续|chi2 xu4"
+              ],
+              "grammar": [
+                "h5-g660"
+              ],
+              "sentences": [
+                "h5-l107-s25",
+                "h5-l107-s26",
+                "h5-l107-s27",
+                "h5-l107-s28",
+                "h5-l107-s29",
+                "h5-l107-s30",
+                "h5-l107-s31"
+              ],
+              "practice": [
+                "h5-l107-s32",
+                "h5-l107-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l107-s34",
+                "h5-l107-s35",
+                "h5-l107-s36",
+                "h5-l107-s37",
+                "h5-l107-s38"
+              ],
+              "practice": [
+                "h5-l107-s39",
+                "h5-l107-s40"
+              ],
+              "variants": [
+                "h5-l107-v01",
+                "h5-l107-v02",
+                "h5-l107-v03",
+                "h5-l107-v04",
+                "h5-l107-v05",
+                "h5-l107-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l107-s41",
+                "h5-l107-s42",
+                "h5-l107-s43",
+                "h5-l107-s44"
+              ],
+              "practice": [
+                "h5-l107-s45",
+                "h5-l107-s46"
+              ],
+              "variants": [
+                "h5-l107-v07",
+                "h5-l107-v08",
+                "h5-l107-v09",
+                "h5-l107-v10",
+                "h5-l107-v11",
+                "h5-l107-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l108",
+          "title": "Training mit Paul",
+          "goal": "Du kannst über hartes Training, Wetter und Stürze sprechen und sagen, dass etwas anders kam als erwartet.",
+          "scene": "Paul trainiert mit Haoran. Im Regen rutscht Haoran aus.",
+          "kind": "neu",
+          "words": [
+            "连续|lian2 xu4",
+            "克服|ke4 fu2",
+            "汗水|han4 shui3",
+            "有力|you3 li4",
+            "极其|ji2 qi2",
+            "加速|jia1 su4",
+            "滑|hua2",
+            "倒|dao3",
+            "滚|gun3",
+            "承受|cheng2 shou4",
+            "反而|fan3 er2"
+          ],
+          "grammar": [
+            "h5-g661"
+          ],
+          "sentences": [
+            "h5-l108-s01",
+            "h5-l108-s02",
+            "h5-l108-s03",
+            "h5-l108-s04",
+            "h5-l108-s05",
+            "h5-l108-s06",
+            "h5-l108-s09",
+            "h5-l108-s10",
+            "h5-l108-s11",
+            "h5-l108-s12",
+            "h5-l108-s13",
+            "h5-l108-s14",
+            "h5-l108-s17",
+            "h5-l108-s18",
+            "h5-l108-s19",
+            "h5-l108-s20",
+            "h5-l108-s21",
+            "h5-l108-s22",
+            "h5-l108-s25",
+            "h5-l108-s26",
+            "h5-l108-s27",
+            "h5-l108-s28",
+            "h5-l108-s29",
+            "h5-l108-s30",
+            "h5-l108-s31",
+            "h5-l108-s34",
+            "h5-l108-s35",
+            "h5-l108-s36",
+            "h5-l108-s37",
+            "h5-l108-s38",
+            "h5-l108-s41",
+            "h5-l108-s42",
+            "h5-l108-s43",
+            "h5-l108-s44"
+          ],
+          "practice": [
+            "h5-l108-s07",
+            "h5-l108-s08",
+            "h5-l108-s15",
+            "h5-l108-s16",
+            "h5-l108-s23",
+            "h5-l108-s24",
+            "h5-l108-s32",
+            "h5-l108-s33",
+            "h5-l108-s39",
+            "h5-l108-s40",
+            "h5-l108-s45",
+            "h5-l108-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l108-v01",
+            "h5-l108-v02",
+            "h5-l108-v03",
+            "h5-l108-v04",
+            "h5-l108-v05",
+            "h5-l108-v06",
+            "h5-l108-v07",
+            "h5-l108-v08",
+            "h5-l108-v09",
+            "h5-l108-v10",
+            "h5-l108-v11",
+            "h5-l108-v12"
+          ],
+          "write": [
+            "挑战|tiao3 zhan4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l108-s05",
+              "gap": 3,
+              "wrong": [
+                "保持|bao3 chi2",
+                "训练|xun4 lian4"
+              ]
+            },
+            {
+              "s": "h5-l108-s17",
+              "gap": 12,
+              "wrong": [
+                "有力|you3 li4",
+                "极其|ji2 qi2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "连续|lian2 xu4",
+                "克服|ke4 fu2"
+              ],
+              "sentences": [
+                "h5-l108-s01",
+                "h5-l108-s02",
+                "h5-l108-s03",
+                "h5-l108-s04",
+                "h5-l108-s05",
+                "h5-l108-s06"
+              ],
+              "practice": [
+                "h5-l108-s07",
+                "h5-l108-s08"
+              ]
+            },
+            {
+              "words": [
+                "汗水|han4 shui3",
+                "有力|you3 li4",
+                "极其|ji2 qi2"
+              ],
+              "sentences": [
+                "h5-l108-s09",
+                "h5-l108-s10",
+                "h5-l108-s11",
+                "h5-l108-s12",
+                "h5-l108-s13",
+                "h5-l108-s14"
+              ],
+              "practice": [
+                "h5-l108-s15",
+                "h5-l108-s16"
+              ]
+            },
+            {
+              "words": [
+                "加速|jia1 su4",
+                "滑|hua2",
+                "倒|dao3"
+              ],
+              "sentences": [
+                "h5-l108-s17",
+                "h5-l108-s18",
+                "h5-l108-s19",
+                "h5-l108-s20",
+                "h5-l108-s21",
+                "h5-l108-s22"
+              ],
+              "practice": [
+                "h5-l108-s23",
+                "h5-l108-s24"
+              ]
+            },
+            {
+              "words": [
+                "滚|gun3",
+                "承受|cheng2 shou4",
+                "反而|fan3 er2"
+              ],
+              "grammar": [
+                "h5-g661"
+              ],
+              "sentences": [
+                "h5-l108-s25",
+                "h5-l108-s26",
+                "h5-l108-s27",
+                "h5-l108-s28",
+                "h5-l108-s29",
+                "h5-l108-s30",
+                "h5-l108-s31"
+              ],
+              "practice": [
+                "h5-l108-s32",
+                "h5-l108-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l108-s34",
+                "h5-l108-s35",
+                "h5-l108-s36",
+                "h5-l108-s37",
+                "h5-l108-s38"
+              ],
+              "practice": [
+                "h5-l108-s39",
+                "h5-l108-s40"
+              ],
+              "variants": [
+                "h5-l108-v01",
+                "h5-l108-v02",
+                "h5-l108-v03",
+                "h5-l108-v04",
+                "h5-l108-v05",
+                "h5-l108-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l108-s41",
+                "h5-l108-s42",
+                "h5-l108-s43",
+                "h5-l108-s44"
+              ],
+              "practice": [
+                "h5-l108-s45",
+                "h5-l108-s46"
+              ],
+              "variants": [
+                "h5-l108-v07",
+                "h5-l108-v08",
+                "h5-l108-v09",
+                "h5-l108-v10",
+                "h5-l108-v11",
+                "h5-l108-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv23",
+          "title": "Noch zehn Kilometer",
+          "goal": "Du spielst Lena, begleitest den langen Lauf und sagst Haoran, wie weit er schon ist.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l109",
+          "title": "Vor dem Start",
+          "goal": "Du kannst einen Treffpunkt ausmachen, Teilnehmer und Disziplinen eines Wettkampfs beschreiben und Regeln eines Rennens verstehen.",
+          "scene": "Am Morgen des Rennens sammeln sich zehntausende Läufer.",
+          "kind": "neu",
+          "words": [
+            "集合|ji2 he2",
+            "集体|ji2 ti3",
+            "全体|quan2 ti3",
+            "选手|xuan3 shou3",
+            "开幕式|kai1 mu4 shi4",
+            "项目|xiang4 mu4",
+            "男子|nan2 zi3",
+            "女子|nv3 zi3",
+            "级|ji2",
+            "替|ti4",
+            "争|zheng1"
+          ],
+          "extra": [
+            "天安门|tian1 an1 men2",
+            "终点|zhong1 dian3"
+          ],
+          "grammar": [
+            "h5-g662"
+          ],
+          "sentences": [
+            "h5-l109-s01",
+            "h5-l109-s02",
+            "h5-l109-s03",
+            "h5-l109-s04",
+            "h5-l109-s05",
+            "h5-l109-s06",
+            "h5-l109-s09",
+            "h5-l109-s10",
+            "h5-l109-s11",
+            "h5-l109-s12",
+            "h5-l109-s13",
+            "h5-l109-s14",
+            "h5-l109-s17",
+            "h5-l109-s18",
+            "h5-l109-s19",
+            "h5-l109-s20",
+            "h5-l109-s21",
+            "h5-l109-s22",
+            "h5-l109-s25",
+            "h5-l109-s26",
+            "h5-l109-s27",
+            "h5-l109-s28",
+            "h5-l109-s29",
+            "h5-l109-s30",
+            "h5-l109-s31",
+            "h5-l109-s34",
+            "h5-l109-s35",
+            "h5-l109-s36",
+            "h5-l109-s37",
+            "h5-l109-s40",
+            "h5-l109-s41",
+            "h5-l109-s42",
+            "h5-l109-s43"
+          ],
+          "practice": [
+            "h5-l109-s07",
+            "h5-l109-s08",
+            "h5-l109-s15",
+            "h5-l109-s16",
+            "h5-l109-s23",
+            "h5-l109-s24",
+            "h5-l109-s32",
+            "h5-l109-s33",
+            "h5-l109-s38",
+            "h5-l109-s39",
+            "h5-l109-s44",
+            "h5-l109-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l109-v01",
+            "h5-l109-v02",
+            "h5-l109-v03",
+            "h5-l109-v04",
+            "h5-l109-v05",
+            "h5-l109-v06",
+            "h5-l109-v07",
+            "h5-l109-v08",
+            "h5-l109-v09",
+            "h5-l109-v10",
+            "h5-l109-v11",
+            "h5-l109-v12"
+          ],
+          "write": [
+            "舍不得|she3 bu5 de5"
+          ],
+          "drills": [
+            {
+              "s": "h5-l109-s02",
+              "gap": 10,
+              "wrong": [
+                "训练|xun4 lian4",
+                "营养|ying2 yang3"
+              ]
+            },
+            {
+              "s": "h5-l109-s28",
+              "gap": 6,
+              "wrong": [
+                "替|ti4",
+                "集合|ji2 he2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "集合|ji2 he2",
+                "集体|ji2 ti3"
+              ],
+              "extra": [
+                "天安门|tian1 an1 men2"
+              ],
+              "sentences": [
+                "h5-l109-s01",
+                "h5-l109-s02",
+                "h5-l109-s03",
+                "h5-l109-s04",
+                "h5-l109-s05",
+                "h5-l109-s06"
+              ],
+              "practice": [
+                "h5-l109-s07",
+                "h5-l109-s08"
+              ]
+            },
+            {
+              "words": [
+                "全体|quan2 ti3",
+                "选手|xuan3 shou3",
+                "开幕式|kai1 mu4 shi4"
+              ],
+              "sentences": [
+                "h5-l109-s09",
+                "h5-l109-s10",
+                "h5-l109-s11",
+                "h5-l109-s12",
+                "h5-l109-s13",
+                "h5-l109-s14"
+              ],
+              "practice": [
+                "h5-l109-s15",
+                "h5-l109-s16"
+              ]
+            },
+            {
+              "words": [
+                "项目|xiang4 mu4",
+                "男子|nan2 zi3",
+                "女子|nv3 zi3"
+              ],
+              "sentences": [
+                "h5-l109-s17",
+                "h5-l109-s18",
+                "h5-l109-s19",
+                "h5-l109-s20",
+                "h5-l109-s21",
+                "h5-l109-s22"
+              ],
+              "practice": [
+                "h5-l109-s23",
+                "h5-l109-s24"
+              ]
+            },
+            {
+              "words": [
+                "级|ji2",
+                "替|ti4",
+                "争|zheng1"
+              ],
+              "grammar": [
+                "h5-g662"
+              ],
+              "sentences": [
+                "h5-l109-s25",
+                "h5-l109-s26",
+                "h5-l109-s27",
+                "h5-l109-s28",
+                "h5-l109-s29",
+                "h5-l109-s30",
+                "h5-l109-s31"
+              ],
+              "practice": [
+                "h5-l109-s32",
+                "h5-l109-s33"
+              ]
+            },
+            {
+              "extra": [
+                "终点|zhong1 dian3"
+              ],
+              "sentences": [
+                "h5-l109-s34",
+                "h5-l109-s35",
+                "h5-l109-s36",
+                "h5-l109-s37"
+              ],
+              "practice": [
+                "h5-l109-s38",
+                "h5-l109-s39"
+              ],
+              "variants": [
+                "h5-l109-v01",
+                "h5-l109-v02",
+                "h5-l109-v03",
+                "h5-l109-v04",
+                "h5-l109-v05",
+                "h5-l109-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l109-s40",
+                "h5-l109-s41",
+                "h5-l109-s42",
+                "h5-l109-s43"
+              ],
+              "practice": [
+                "h5-l109-s44",
+                "h5-l109-s45"
+              ],
+              "variants": [
+                "h5-l109-v07",
+                "h5-l109-v08",
+                "h5-l109-v09",
+                "h5-l109-v10",
+                "h5-l109-v11",
+                "h5-l109-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st45",
+          "title": "Er lief für einen anderen",
+          "goal": "Du liest eine Zeitungsmeldung über einen Läufer mit fremder Startnummer und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr23",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Endlich ernst machen“, „Training mit Paul“ und „Vor dem Start“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l110",
+          "title": "Das Rennen",
+          "goal": "Du kannst ein Rennen verfolgen und beschreiben, wer führt und wer überholt, und jemanden für eine Leistung loben.",
+          "scene": "Bei Kilometer dreißig will Haoran aufgeben. Lena und Xiaoyu feuern ihn an.",
+          "kind": "neu",
+          "words": [
+            "领先|ling3 xian1",
+            "激烈|ji1 lie4",
+            "赛场|sai4 chang3",
+            "超|chao1",
+            "超出|chao1 chu1",
+            "强烈|qiang2 lie4",
+            "退|tui4",
+            "胜|sheng4",
+            "胜利|sheng4 li4"
+          ],
+          "extra": [
+            "奖牌|jiang3 pai2"
+          ],
+          "grammar": [
+            "h5-g663"
+          ],
+          "sentences": [
+            "h5-l110-s01",
+            "h5-l110-s02",
+            "h5-l110-s03",
+            "h5-l110-s04",
+            "h5-l110-s05",
+            "h5-l110-s06",
+            "h5-l110-s09",
+            "h5-l110-s10",
+            "h5-l110-s11",
+            "h5-l110-s12",
+            "h5-l110-s13",
+            "h5-l110-s14",
+            "h5-l110-s17",
+            "h5-l110-s18",
+            "h5-l110-s19",
+            "h5-l110-s20",
+            "h5-l110-s21",
+            "h5-l110-s22",
+            "h5-l110-s25",
+            "h5-l110-s26",
+            "h5-l110-s27",
+            "h5-l110-s28",
+            "h5-l110-s29",
+            "h5-l110-s30",
+            "h5-l110-s33",
+            "h5-l110-s34",
+            "h5-l110-s35",
+            "h5-l110-s36",
+            "h5-l110-s39",
+            "h5-l110-s40",
+            "h5-l110-s41",
+            "h5-l110-s42"
+          ],
+          "practice": [
+            "h5-l110-s07",
+            "h5-l110-s08",
+            "h5-l110-s15",
+            "h5-l110-s16",
+            "h5-l110-s23",
+            "h5-l110-s24",
+            "h5-l110-s31",
+            "h5-l110-s32",
+            "h5-l110-s37",
+            "h5-l110-s38",
+            "h5-l110-s43",
+            "h5-l110-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l110-v01",
+            "h5-l110-v02",
+            "h5-l110-v03",
+            "h5-l110-v04",
+            "h5-l110-v05",
+            "h5-l110-v06",
+            "h5-l110-v07",
+            "h5-l110-v08",
+            "h5-l110-v09",
+            "h5-l110-v10",
+            "h5-l110-v11",
+            "h5-l110-v12"
+          ],
+          "write": [
+            "胜|sheng4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l110-s04",
+              "gap": 4,
+              "wrong": [
+                "领先|ling3 xian1",
+                "坚强|jian1 qiang2"
+              ]
+            },
+            {
+              "s": "h5-l110-s13",
+              "gap": 7,
+              "wrong": [
+                "领先|ling3 xian1",
+                "承受|cheng2 shou4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "领先|ling3 xian1",
+                "激烈|ji1 lie4",
+                "赛场|sai4 chang3"
+              ],
+              "sentences": [
+                "h5-l110-s01",
+                "h5-l110-s02",
+                "h5-l110-s03",
+                "h5-l110-s04",
+                "h5-l110-s05",
+                "h5-l110-s06"
+              ],
+              "practice": [
+                "h5-l110-s07",
+                "h5-l110-s08"
+              ]
+            },
+            {
+              "words": [
+                "超|chao1",
+                "超出|chao1 chu1",
+                "强烈|qiang2 lie4"
+              ],
+              "sentences": [
+                "h5-l110-s09",
+                "h5-l110-s10",
+                "h5-l110-s11",
+                "h5-l110-s12",
+                "h5-l110-s13",
+                "h5-l110-s14"
+              ],
+              "practice": [
+                "h5-l110-s15",
+                "h5-l110-s16"
+              ]
+            },
+            {
+              "words": [
+                "退|tui4",
+                "胜|sheng4",
+                "胜利|sheng4 li4"
+              ],
+              "sentences": [
+                "h5-l110-s17",
+                "h5-l110-s18",
+                "h5-l110-s19",
+                "h5-l110-s20",
+                "h5-l110-s21",
+                "h5-l110-s22"
+              ],
+              "practice": [
+                "h5-l110-s23",
+                "h5-l110-s24"
+              ]
+            },
+            {
+              "extra": [
+                "奖牌|jiang3 pai2"
+              ],
+              "grammar": [
+                "h5-g663"
+              ],
+              "sentences": [
+                "h5-l110-s25",
+                "h5-l110-s26",
+                "h5-l110-s27",
+                "h5-l110-s28",
+                "h5-l110-s29",
+                "h5-l110-s30"
+              ],
+              "practice": [
+                "h5-l110-s31",
+                "h5-l110-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l110-s33",
+                "h5-l110-s34",
+                "h5-l110-s35",
+                "h5-l110-s36"
+              ],
+              "practice": [
+                "h5-l110-s37",
+                "h5-l110-s38"
+              ],
+              "variants": [
+                "h5-l110-v01",
+                "h5-l110-v02",
+                "h5-l110-v03",
+                "h5-l110-v04",
+                "h5-l110-v05",
+                "h5-l110-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l110-s39",
+                "h5-l110-s40",
+                "h5-l110-s41",
+                "h5-l110-s42"
+              ],
+              "practice": [
+                "h5-l110-s43",
+                "h5-l110-s44"
+              ],
+              "variants": [
+                "h5-l110-v07",
+                "h5-l110-v08",
+                "h5-l110-v09",
+                "h5-l110-v10",
+                "h5-l110-v11",
+                "h5-l110-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st23",
+          "title": "Kilometer dreißig",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l111",
+          "title": "Rekorde",
+          "goal": "Du kannst Sportergebnisse im Fernsehen verstehen, über Rekorde, Sieger und Finals sprechen und einen Spielstand nennen.",
+          "scene": "Abends schauen alle im Fernsehen Leichtathletik. Haoran ist trotzdem der Held.",
+          "kind": "neu",
+          "words": [
+            "纪录|ji4 lu4",
+            "打破|da3 po4",
+            "冠军|guan4 jun1",
+            "届|jie4",
+            "闭幕式|bi4 mu4 shi4",
+            "决赛|jue2 sai4",
+            "跳高|tiao4 gao1",
+            "跳远|tiao4 yuan3",
+            "裁判|cai2 pan4",
+            "比分|bi3 fen1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l111-s01",
+            "h5-l111-s02",
+            "h5-l111-s03",
+            "h5-l111-s04",
+            "h5-l111-s05",
+            "h5-l111-s06",
+            "h5-l111-s09",
+            "h5-l111-s10",
+            "h5-l111-s11",
+            "h5-l111-s12",
+            "h5-l111-s13",
+            "h5-l111-s14",
+            "h5-l111-s17",
+            "h5-l111-s18",
+            "h5-l111-s19",
+            "h5-l111-s20",
+            "h5-l111-s21",
+            "h5-l111-s22",
+            "h5-l111-s25",
+            "h5-l111-s26",
+            "h5-l111-s27",
+            "h5-l111-s28",
+            "h5-l111-s29",
+            "h5-l111-s30",
+            "h5-l111-s33",
+            "h5-l111-s34",
+            "h5-l111-s35",
+            "h5-l111-s36",
+            "h5-l111-s37",
+            "h5-l111-s40",
+            "h5-l111-s41",
+            "h5-l111-s42",
+            "h5-l111-s43"
+          ],
+          "practice": [
+            "h5-l111-s07",
+            "h5-l111-s08",
+            "h5-l111-s15",
+            "h5-l111-s16",
+            "h5-l111-s23",
+            "h5-l111-s24",
+            "h5-l111-s31",
+            "h5-l111-s32",
+            "h5-l111-s38",
+            "h5-l111-s39",
+            "h5-l111-s44",
+            "h5-l111-s45"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l111-v01",
+            "h5-l111-v02",
+            "h5-l111-v03",
+            "h5-l111-v04",
+            "h5-l111-v05",
+            "h5-l111-v06",
+            "h5-l111-v07",
+            "h5-l111-v08",
+            "h5-l111-v09",
+            "h5-l111-v10",
+            "h5-l111-v11",
+            "h5-l111-v12"
+          ],
+          "write": [
+            "冠军|guan4 jun1"
+          ],
+          "drills": [
+            {
+              "s": "h5-l111-s03",
+              "gap": 1,
+              "wrong": [
+                "克服|ke4 fu2",
+                "训练|xun4 lian4"
+              ]
+            },
+            {
+              "s": "h5-l111-s28",
+              "gap": 2,
+              "wrong": [
+                "纪录|ji4 lu4",
+                "闭幕式|bi4 mu4 shi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "纪录|ji4 lu4",
+                "打破|da3 po4",
+                "冠军|guan4 jun1"
+              ],
+              "sentences": [
+                "h5-l111-s01",
+                "h5-l111-s02",
+                "h5-l111-s03",
+                "h5-l111-s04",
+                "h5-l111-s05",
+                "h5-l111-s06"
+              ],
+              "practice": [
+                "h5-l111-s07",
+                "h5-l111-s08"
+              ]
+            },
+            {
+              "words": [
+                "届|jie4",
+                "闭幕式|bi4 mu4 shi4",
+                "决赛|jue2 sai4"
+              ],
+              "sentences": [
+                "h5-l111-s09",
+                "h5-l111-s10",
+                "h5-l111-s11",
+                "h5-l111-s12",
+                "h5-l111-s13",
+                "h5-l111-s14"
+              ],
+              "practice": [
+                "h5-l111-s15",
+                "h5-l111-s16"
+              ]
+            },
+            {
+              "words": [
+                "跳高|tiao4 gao1",
+                "跳远|tiao4 yuan3"
+              ],
+              "sentences": [
+                "h5-l111-s17",
+                "h5-l111-s18",
+                "h5-l111-s19",
+                "h5-l111-s20",
+                "h5-l111-s21",
+                "h5-l111-s22"
+              ],
+              "practice": [
+                "h5-l111-s23",
+                "h5-l111-s24"
+              ]
+            },
+            {
+              "words": [
+                "裁判|cai2 pan4",
+                "比分|bi3 fen1"
+              ],
+              "sentences": [
+                "h5-l111-s25",
+                "h5-l111-s26",
+                "h5-l111-s27",
+                "h5-l111-s28",
+                "h5-l111-s29",
+                "h5-l111-s30"
+              ],
+              "practice": [
+                "h5-l111-s31",
+                "h5-l111-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l111-s33",
+                "h5-l111-s34",
+                "h5-l111-s35",
+                "h5-l111-s36",
+                "h5-l111-s37"
+              ],
+              "practice": [
+                "h5-l111-s38",
+                "h5-l111-s39"
+              ],
+              "variants": [
+                "h5-l111-v01",
+                "h5-l111-v02",
+                "h5-l111-v03",
+                "h5-l111-v04",
+                "h5-l111-v05",
+                "h5-l111-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l111-s40",
+                "h5-l111-s41",
+                "h5-l111-s42",
+                "h5-l111-s43"
+              ],
+              "practice": [
+                "h5-l111-s44",
+                "h5-l111-s45"
+              ],
+              "variants": [
+                "h5-l111-v07",
+                "h5-l111-v08",
+                "h5-l111-v09",
+                "h5-l111-v10",
+                "h5-l111-v11",
+                "h5-l111-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc23",
+          "title": "Warum laufen alle?",
+          "goal": "Du hörst eine Folge über den Laufboom in China und Haorans ersten Marathon und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t23",
+          "title": "Test: Der Marathon",
+          "goal": "Du zeigst, dass du über Training, ein Rennen und Ergebnisse sprechen und V得 + Satz, 不但没有…反而 und 真有你的 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l107-s02",
+            "h5-l107-s05",
+            "h5-l107-s11",
+            "h5-l107-s13",
+            "h5-l107-s19",
+            "h5-l107-s22",
+            "h5-l107-s25",
+            "h5-l107-s29",
+            "h5-l107-s38",
+            "h5-l108-s03",
+            "h5-l108-s05",
+            "h5-l108-s11",
+            "h5-l108-s18",
+            "h5-l108-s20",
+            "h5-l108-s25",
+            "h5-l108-s26",
+            "h5-l108-s29",
+            "h5-l108-s35",
+            "h5-l109-s02",
+            "h5-l109-s05",
+            "h5-l109-s13",
+            "h5-l109-s18",
+            "h5-l109-s21",
+            "h5-l109-s25",
+            "h5-l109-s27",
+            "h5-l109-s29",
+            "h5-l109-s35",
+            "h5-l110-s03",
+            "h5-l110-s04",
+            "h5-l110-s11",
+            "h5-l110-s13",
+            "h5-l110-s14",
+            "h5-l110-s18",
+            "h5-l110-s21",
+            "h5-l110-s26",
+            "h5-l110-s36",
+            "h5-l111-s03",
+            "h5-l111-s06",
+            "h5-l111-s09",
+            "h5-l111-s12",
+            "h5-l111-s19",
+            "h5-l111-s25",
+            "h5-l111-s27",
+            "h5-l111-s33",
+            "h5-l111-s41"
+          ],
+          "write": [
+            "训练|xun4 lian4",
+            "挑战|tiao3 zhan4",
+            "舍不得|she3 bu5 de5",
+            "胜|sheng4",
+            "冠军|guan4 jun1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l107-s02",
+                "h5-l107-s05",
+                "h5-l107-s11",
+                "h5-l107-s13",
+                "h5-l107-s19",
+                "h5-l107-s22",
+                "h5-l107-s25",
+                "h5-l107-s29"
+              ]
+            },
+            {
+              "review": [
+                "h5-l107-s38",
+                "h5-l108-s03",
+                "h5-l108-s05",
+                "h5-l108-s11",
+                "h5-l108-s18",
+                "h5-l108-s20",
+                "h5-l108-s25",
+                "h5-l108-s26"
+              ]
+            },
+            {
+              "review": [
+                "h5-l108-s29",
+                "h5-l108-s35",
+                "h5-l109-s02",
+                "h5-l109-s05",
+                "h5-l109-s13",
+                "h5-l109-s18",
+                "h5-l109-s21",
+                "h5-l109-s25"
+              ]
+            },
+            {
+              "review": [
+                "h5-l109-s27",
+                "h5-l109-s29",
+                "h5-l109-s35",
+                "h5-l110-s03",
+                "h5-l110-s04",
+                "h5-l110-s11",
+                "h5-l110-s13",
+                "h5-l110-s14"
+              ]
+            },
+            {
+              "review": [
+                "h5-l110-s18",
+                "h5-l110-s21",
+                "h5-l110-s26",
+                "h5-l110-s36",
+                "h5-l111-s03",
+                "h5-l111-s06",
+                "h5-l111-s09",
+                "h5-l111-s12"
+              ]
+            },
+            {
+              "review": [
+                "h5-l111-s19",
+                "h5-l111-s25",
+                "h5-l111-s27",
+                "h5-l111-s33",
+                "h5-l111-s41"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv23-zeichen",
+          "after": "h5-cv23"
+        },
+        {
+          "id": "h5-u23-zeichen",
+          "after": "h5-pc23"
+        }
+      ]
     }
   ]
 }

@@ -21424,6 +21424,1097 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc23",
+      "title": "Warum laufen alle?",
+      "scene": "Eine Woche nach dem Marathon ist Haoran mit Medaille zu Gast im Podcast, Paul ist dabei.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc23-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡。今天浩然不跟我一起做节目，他是我们的客人。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "浩然|hao4 ran2",
+            "不|bu4",
+            "跟|gen1",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "做|zuo4",
+            "节目|jie2 mu4",
+            "他|ta1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 . jin1 tian1/hao4 ran2/bu4/gen1/wo3/yi4 qi3/zuo4/jie2 mu4 , ta1/shi4/wo3 men5/de5/ke4 ren2 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi. Heute moderiert Haoran nicht mit mir, er ist unser Gast.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi. Heute macht Haoran nicht mit mir zusammen die Sendung, er ist unser Gast."
+        },
+        {
+          "id": "h5-pc23-02",
+          "who": "haoran",
+          "zh": "大家好。对不起，我今天坐得不太舒服，腿还很疼。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "对不起|dui4 bu5 qi3",
+            "我|wo3",
+            "今天|jin1 tian1",
+            "坐|zuo4",
+            "得|de5",
+            "不|bu4",
+            "太|tai4",
+            "舒服|shu1 fu5",
+            "腿|tui3",
+            "还|hai2",
+            "很|hen3",
+            "疼|teng2"
+          ],
+          "spoken": "da4 jia1/hao3 . dui4 bu5 qi3 , wo3/jin1 tian1/zuo4/de5/bu2/tai4/shu1 fu5 , tui3/hai2/hen3/teng2 .",
+          "de": "Hallo zusammen. Entschuldigung, ich sitze heute nicht besonders bequem, die Beine tun noch sehr weh.",
+          "lit": "Hallo alle. Entschuldigung, ich sitze heute nicht sehr bequem, die Beine tun noch sehr weh."
+        },
+        {
+          "id": "h5-pc23-03",
+          "who": "xinyi",
+          "zh": "上个星期天，浩然跑完了北京马拉松。我们还请来了保罗，他是医生，也跑过很多次马拉松。",
+          "words": [
+            "上|shang4",
+            "个|ge4",
+            "星期天|xing1 qi1 tian1",
+            "浩然|hao4 ran2",
+            "跑|pao3",
+            "完|wan2",
+            "了|le5",
+            "北京|bei3 jing1",
+            "马拉松|ma3 la1 song1",
+            "我们|wo3 men5",
+            "还|hai2",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "保罗|bao3 luo2",
+            "他|ta1",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "也|ye3",
+            "跑|pao3",
+            "过|guo4",
+            "很|hen3",
+            "多|duo1",
+            "次|ci4",
+            "马拉松|ma3 la1 song1"
+          ],
+          "spoken": "shang4/ge5/xing1 qi1 tian1 , hao4 ran2/pao3/wan2/le5/bei3 jing1/ma3 la1 song1 . wo3 men5/hai2/qing3/lai2/le5/bao3 luo2 , ta1/shi4/yi1 sheng1 , ye2/pao3/guo4/hen3/duo1/ci4/ma3 la1 song1 .",
+          "de": "Letzten Sonntag ist Haoran den Peking-Marathon zu Ende gelaufen. Außerdem haben wir Paul eingeladen; er ist Arzt und ist schon viele Marathons gelaufen.",
+          "lit": "Letzten Sonntag hat Haoran den Peking-Marathon zu Ende gelaufen. Wir haben noch Paul eingeladen, er ist Arzt und ist auch schon viele Male Marathon gelaufen."
+        },
+        {
+          "id": "h5-pc23-04",
+          "who": "paul",
+          "zh": "大家好！我在德国跑过很多次，在北京是第一次。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "在|zai4",
+            "德国|de2 guo2",
+            "跑|pao3",
+            "过|guo4",
+            "很|hen3",
+            "多|duo1",
+            "次|ci4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "是|shi4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/zai4/de2 guo2/pao3/guo4/hen3/duo1/ci4 , zai4/bei3 jing1/shi4/di4/yi1/ci4 .",
+          "de": "Hallo zusammen! In Deutschland bin ich schon oft gelaufen, in Peking war es das erste Mal.",
+          "lit": "Hallo alle! In Deutschland bin ich schon viele Male gelaufen, in Peking ist es das erste Mal."
+        },
+        {
+          "id": "h5-pc23-05",
+          "who": "xinyi",
+          "zh": "浩然，你手里拿的是什么？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao4 ran2 , ni2/shou3/li5/na2/de5/shi4/shen2 me5 ?",
+          "de": "Haoran, was hast du da in der Hand?",
+          "lit": "Haoran, was ist das, was du in der Hand hältst?"
+        },
+        {
+          "id": "h5-pc23-06",
+          "who": "haoran",
+          "zh": "是我的奖牌！这个星期我天天带着它，睡觉的时候也舍不得放下。",
+          "words": [
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "奖牌|jiang3 pai2",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "天|tian1",
+            "天|tian1",
+            "带|dai4",
+            "着|zhe5",
+            "它|ta1",
+            "睡觉|shui4 jiao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "舍不得|she3 bu5 de5",
+            "放|fang4",
+            "下|xia4"
+          ],
+          "spoken": "shi4/wo3/de5/jiang3 pai2 ! zhe4 ge5/xing1 qi1/wo3/tian1/tian1/dai4/zhe5/ta1 , shui4 jiao4/de5/shi2 hou5/ye2/she3 bu5 de5/fang4/xia4 .",
+          "de": "Meine Medaille! Diese Woche habe ich sie jeden Tag dabei, nicht mal zum Schlafen lege ich sie weg.",
+          "lit": "Es ist meine Medaille! Diese Woche trage ich sie jeden Tag bei mir, auch beim Schlafen bringe ich es nicht übers Herz, sie hinzulegen."
+        },
+        {
+          "id": "h5-pc23-07",
+          "who": "xinyi",
+          "zh": "我们今天想聊一个问题：为什么现在这么多人跑马拉松？保罗，你先说说吧。",
+          "words": [
+            "我们|wo3 men5",
+            "今天|jin1 tian1",
+            "想|xiang3",
+            "聊|liao2",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "为什么|wei4 shen2 me5",
+            "现在|xian4 zai4",
+            "这么|zhe4 me5",
+            "多|duo1",
+            "人|ren2",
+            "跑|pao3",
+            "马拉松|ma3 la1 song1",
+            "保罗|bao3 luo2",
+            "你|ni3",
+            "先|xian1",
+            "说说|shuo1 shuo5",
+            "吧|ba5"
+          ],
+          "spoken": "wo3 men5/jin1 tian1/xiang3/liao2/yi2/ge5/wen4 ti2 : wei4 shen2 me5/xian4 zai4/zhe4 me5/duo1/ren2/pao2/ma3 la1 song1 ? bao3 luo2 , ni3/xian1/shuo1 shuo5/ba5 .",
+          "de": "Heute wollen wir über eine Frage sprechen: Warum laufen jetzt so viele Menschen Marathon? Paul, fang du an.",
+          "lit": "Wir wollen heute über eine Frage plaudern: Warum laufen jetzt so viele Menschen Marathon? Paul, sprich du zuerst."
+        },
+        {
+          "id": "h5-pc23-08",
+          "who": "paul",
+          "zh": "北京马拉松一九八一年第一次举办的时候，只有八十多个人报名，而且都是运动员。",
+          "words": [
+            "北京|bei3 jing1",
+            "马拉松|ma3 la1 song1",
+            "一|yi1",
+            "九|jiu3",
+            "八|ba1",
+            "一|yi1",
+            "年|nian2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "举办|ju3 ban4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "只有|zhi3 you3",
+            "八|ba1",
+            "十|shi2",
+            "多|duo1",
+            "个|ge4",
+            "人|ren2",
+            "报名|bao4 ming2",
+            "而且|er2 qie3",
+            "都|dou1",
+            "是|shi4",
+            "运动员|yun4 dong4 yuan2"
+          ],
+          "spoken": "bei3 jing1/ma3 la1 song1/yi4/jiu3/ba1/yi1/nian2/di4/yi1/ci4/ju3 ban4/de5/shi2 hou5 , zhi2 you3/ba1/shi2/duo1/ge5/ren2/bao4 ming2 , er2 qie3/dou1/shi4/yun4 dong4 yuan2 .",
+          "de": "Als der Peking-Marathon 1981 zum ersten Mal stattfand, hatten sich nur gut achtzig Leute angemeldet, und alle waren Sportler.",
+          "lit": "Als der Peking-Marathon 1981 zum ersten Mal veranstaltet wurde, meldeten sich nur über achtzig Menschen an, und alle waren Sportler."
+        },
+        {
+          "id": "h5-pc23-09",
+          "who": "paul",
+          "zh": "从一九九八年开始，每个人都可以报名。二零一九年报名的有十六万多人，可是号码只有三万个左右。",
+          "words": [
+            "从|cong2",
+            "一|yi1",
+            "九|jiu3",
+            "九|jiu3",
+            "八|ba1",
+            "年|nian2",
+            "开始|kai1 shi3",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "都|dou1",
+            "可以|ke3 yi3",
+            "报名|bao4 ming2",
+            "二|er4",
+            "零|ling2",
+            "一|yi1",
+            "九|jiu3",
+            "年|nian2",
+            "报名|bao4 ming2",
+            "的|de5",
+            "有|you3",
+            "十|shi2",
+            "六|liu4",
+            "万|wan4",
+            "多|duo1",
+            "人|ren2",
+            "可是|ke3 shi4",
+            "号码|hao4 ma3",
+            "只有|zhi3 you3",
+            "三|san1",
+            "万|wan4",
+            "个|ge4",
+            "左右|zuo3 you4"
+          ],
+          "spoken": "cong2/yi4/jiu2/jiu3/ba1/nian2/kai1 shi3 , mei3/ge5/ren2/dou1/ke2 yi3/bao4 ming2 . er4/ling2/yi1/jiu3/nian2/bao4 ming2/de5/you3/shi2/liu4/wan4/duo1/ren2 , ke3 shi4/hao4 ma2/zhi2 you3/san1/wan4/ge5/zuo3 you4 .",
+          "de": "Seit 1998 kann sich jeder anmelden. 2019 meldeten sich über 160.000 Menschen an, aber es gab nur etwa 30.000 Startnummern.",
+          "lit": "Von 1998 an kann jeder sich anmelden. 2019 waren die sich Anmeldenden über hundertsechzigtausend, aber Nummern gab es nur etwa dreißigtausend."
+        },
+        {
+          "id": "h5-pc23-10",
+          "who": "xinyi",
+          "zh": "不仅是北京。我看到一个数字：二零二三年，在中国一共举办了两百四十五场马拉松。",
+          "words": [
+            "不仅|bu4 jin3",
+            "是|shi4",
+            "北京|bei3 jing1",
+            "我|wo3",
+            "看|kan4",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "数字|shu4 zi4",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "三|san1",
+            "年|nian2",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "一共|yi2 gong4",
+            "举办|ju3 ban4",
+            "了|le5",
+            "两|liang3",
+            "百|bai3",
+            "四|si4",
+            "十|shi2",
+            "五|wu3",
+            "场|chang3",
+            "马拉松|ma3 la1 song1"
+          ],
+          "spoken": "bu4 jin3/shi4/bei3 jing1 . wo3/kan4/dao4/yi2/ge5/shu4 zi4 : er4/ling2/er4/san1/nian2 , zai4/zhong1 guo2/yi2 gong4/ju3 ban4/le5/liang2/bai3/si4/shi2/wu2/chang2/ma3 la1 song1 .",
+          "de": "Und nicht nur in Peking. Ich habe eine Zahl gelesen: 2023 fanden in China insgesamt 245 Marathons statt.",
+          "lit": "Nicht nur Peking. Ich habe eine Zahl gesehen: 2023 wurden in China insgesamt zweihundertfünfundvierzig Marathons veranstaltet."
+        },
+        {
+          "id": "h5-pc23-11",
+          "who": "haoran",
+          "zh": "这么多！那就是说，差不多每个周末都有四五场。",
+          "words": [
+            "这么|zhe4 me5",
+            "多|duo1",
+            "那|na4",
+            "就是|jiu4 shi4",
+            "说|shuo1",
+            "差不多|cha4 bu5 duo1",
+            "每|mei3",
+            "个|ge4",
+            "周末|zhou1 mo4",
+            "都|dou1",
+            "有|you3",
+            "四|si4",
+            "五|wu3",
+            "场|chang3"
+          ],
+          "spoken": "zhe4 me5/duo1 ! na4/jiu4 shi4/shuo1 , cha4 bu5 duo1/mei3/ge5/zhou1 mo4/dou1/you3/si4/wu2/chang3 .",
+          "de": "So viele! Das heißt ja, fast jedes Wochenende gibt es vier oder fünf.",
+          "lit": "So viele! Das heißt, fast jedes Wochenende gibt es vier, fünf."
+        },
+        {
+          "id": "h5-pc23-12",
+          "who": "xinyi",
+          "zh": "对。所有跑步比赛的选手加在一起，超过了六百万。",
+          "words": [
+            "对|dui4",
+            "所有|suo3 you3",
+            "跑步|pao3 bu4",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "选手|xuan3 shou3",
+            "加|jia1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "超过|chao1 guo4",
+            "了|le5",
+            "六|liu4",
+            "百|bai3",
+            "万|wan4"
+          ],
+          "spoken": "dui4 . suo2 you2/pao3 bu4/bi3 sai4/de5/xuan2 shou3/jia1/zai4/yi4 qi3 , chao1 guo4/le5/liu4/bai3/wan4 .",
+          "de": "Genau. Rechnet man die Teilnehmer aller Laufwettbewerbe zusammen, sind es über sechs Millionen.",
+          "lit": "Richtig. Die Teilnehmer aller Laufwettkämpfe zusammengezählt, haben sechs Millionen überschritten."
+        },
+        {
+          "id": "h5-pc23-13",
+          "who": "paul",
+          "zh": "跑得快的人也越来越多。那一年，差不多一万两千人跑马拉松用的时间不到三个小时。",
+          "words": [
+            "跑|pao3",
+            "得|de5",
+            "快|kuai4",
+            "的|de5",
+            "人|ren2",
+            "也|ye3",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "多|duo1",
+            "那|na4",
+            "一|yi1",
+            "年|nian2",
+            "差不多|cha4 bu5 duo1",
+            "一|yi1",
+            "万|wan4",
+            "两|liang3",
+            "千|qian1",
+            "人|ren2",
+            "跑|pao3",
+            "马拉松|ma3 la1 song1",
+            "用|yong4",
+            "的|de5",
+            "时间|shi2 jian1",
+            "不|bu4",
+            "到|dao4",
+            "三|san1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "pao3/de5/kuai4/de5/ren2/ye3/yue4/lai2/yue4/duo1 . na4/yi4/nian2 , cha4 bu5 duo1/yi2/wan4/liang3/qian1/ren2/pao2/ma3 la1 song1/yong4/de5/shi2 jian1/bu2/dao4/san1/ge5/xiao3 shi2 .",
+          "de": "Auch die schnellen Läufer werden immer mehr. In dem Jahr brauchten fast zwölftausend Menschen für den Marathon weniger als drei Stunden.",
+          "lit": "Die Menschen, die schnell laufen, werden auch immer mehr. In jenem Jahr brauchten fast zwölftausend Menschen beim Marathonlaufen eine Zeit von unter drei Stunden."
+        },
+        {
+          "id": "h5-pc23-14",
+          "who": "haoran",
+          "zh": "三个小时？我用了差不多六个小时……",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我|wo3",
+            "用|yong4",
+            "了|le5",
+            "差不多|cha4 bu5 duo1",
+            "六|liu4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "san1/ge5/xiao3 shi2 ? wo3/yong4/le5/cha4 bu5 duo1/liu4/ge5/xiao3 shi2",
+          "de": "Drei Stunden? Ich habe fast sechs Stunden gebraucht …",
+          "lit": "Drei Stunden? Ich habe fast sechs Stunden gebraucht …"
+        },
+        {
+          "id": "h5-pc23-15",
+          "who": "xinyi",
+          "zh": "那你为什么要跑？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "要|yao4",
+            "跑|pao3"
+          ],
+          "spoken": "na4/ni3/wei4 shen2 me5/yao4/pao3 ?",
+          "de": "Und warum wolltest du laufen?",
+          "lit": "Warum willst du dann laufen?"
+        },
+        {
+          "id": "h5-pc23-16",
+          "who": "haoran",
+          "zh": "一开始是因为体重。我比以前胖了五公斤，想减肥。可是后来我发现，跑步不仅是为了减肥。",
+          "words": [
+            "一|yi1",
+            "开始|kai1 shi3",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "体重|ti3 zhong4",
+            "我|wo3",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "胖|pang4",
+            "了|le5",
+            "五|wu3",
+            "公斤|gong1 jin1",
+            "想|xiang3",
+            "减肥|jian3 fei2",
+            "可是|ke3 shi4",
+            "后来|hou4 lai2",
+            "我|wo3",
+            "发现|fa1 xian4",
+            "跑步|pao3 bu4",
+            "不仅|bu4 jin3",
+            "是|shi4",
+            "为了|wei4 le5",
+            "减肥|jian3 fei2"
+          ],
+          "spoken": "yi4/kai1 shi3/shi4/yin1 wei4/ti3 zhong4 . wo2/bi2/yi3 qian2/pang4/le5/wu3/gong1 jin1 , xiang2/jian3 fei2 . ke3 shi4/hou4 lai2/wo3/fa1 xian4 , pao3 bu4/bu4 jin3/shi4/wei4 le5/jian3 fei2 .",
+          "de": "Am Anfang wegen meines Gewichts. Ich hatte fünf Kilo zugenommen und wollte abnehmen. Aber dann habe ich gemerkt, dass Laufen mehr ist als Abnehmen.",
+          "lit": "Am Anfang war es wegen des Körpergewichts. Ich bin fünf Kilo dicker geworden als früher und wollte abnehmen. Aber später habe ich gemerkt, Laufen ist nicht nur zum Abnehmen."
+        },
+        {
+          "id": "h5-pc23-17",
+          "who": "haoran",
+          "zh": "跑步的时候，什么烦恼都没有了，只有路和自己的呼吸。",
+          "words": [
+            "跑步|pao3 bu4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "什么|shen2 me5",
+            "烦恼|fan2 nao3",
+            "都|dou1",
+            "没有|mei2 you3",
+            "了|le5",
+            "只有|zhi3 you3",
+            "路|lu4",
+            "和|he2",
+            "自己|zi4 ji3",
+            "的|de5",
+            "呼吸|hu1 xi1"
+          ],
+          "spoken": "pao3 bu4/de5/shi2 hou5 , shen2 me5/fan2 nao3/dou1/mei2 you3/le5 , zhi2 you3/lu4/he2/zi4 ji3/de5/hu1 xi1 .",
+          "de": "Beim Laufen sind alle Sorgen weg, da gibt es nur die Straße und den eigenen Atem.",
+          "lit": "Beim Laufen gibt es keinerlei Sorgen mehr, es gibt nur den Weg und den eigenen Atem."
+        },
+        {
+          "id": "h5-pc23-18",
+          "who": "paul",
+          "zh": "作为医生，我也要说：跑步对身体很好。可是一定要慢慢来，不能一开始就跑四十二公里。",
+          "words": [
+            "作为|zuo4 wei2",
+            "医生|yi1 sheng1",
+            "我|wo3",
+            "也|ye3",
+            "要|yao4",
+            "说|shuo1",
+            "跑步|pao3 bu4",
+            "对|dui4",
+            "身体|shen1 ti3",
+            "很|hen3",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "慢|man4",
+            "慢|man4",
+            "来|lai2",
+            "不|bu4",
+            "能|neng2",
+            "一|yi1",
+            "开始|kai1 shi3",
+            "就|jiu4",
+            "跑|pao3",
+            "四|si4",
+            "十|shi2",
+            "二|er4",
+            "公里|gong1 li3"
+          ],
+          "spoken": "zuo4 wei2/yi1 sheng1 , wo2/ye3/yao4/shuo1 : pao3 bu4/dui4/shen1 ti2/hen2/hao3 . ke3 shi4/yi2 ding4/yao4/man4/man4/lai2 , bu4/neng2/yi4/kai1 shi3/jiu4/pao3/si4/shi2/er4/gong1 li3 .",
+          "de": "Als Arzt muss ich auch sagen: Laufen ist sehr gut für den Körper. Aber man muss es langsam angehen und darf nicht gleich mit zweiundvierzig Kilometern anfangen.",
+          "lit": "Als Arzt will ich auch sagen: Laufen ist sehr gut für den Körper. Aber man muss unbedingt langsam vorgehen, man darf nicht gleich am Anfang zweiundvierzig Kilometer laufen."
+        },
+        {
+          "id": "h5-pc23-19",
+          "who": "paul",
+          "zh": "浩然只训练了四个星期，这其实太短了。我们一般建议至少训练三个月。",
+          "words": [
+            "浩然|hao4 ran2",
+            "只|zhi3",
+            "训练|xun4 lian4",
+            "了|le5",
+            "四|si4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "这|zhe4",
+            "其实|qi2 shi2",
+            "太|tai4",
+            "短|duan3",
+            "了|le5",
+            "我们|wo3 men5",
+            "一般|yi4 ban1",
+            "建议|jian4 yi4",
+            "至少|zhi4 shao3",
+            "训练|xun4 lian4",
+            "三|san1",
+            "个|ge4",
+            "月|yue4"
+          ],
+          "spoken": "hao4 ran2/zhi3/xun4 lian4/le5/si4/ge5/xing1 qi1 , zhe4/qi2 shi2/tai4/duan3/le5 . wo3 men5/yi4 ban1/jian4 yi4/zhi4 shao3/xun4 lian4/san1/ge5/yue4 .",
+          "de": "Haoran hat nur vier Wochen trainiert, und das ist eigentlich zu kurz. Wir empfehlen in der Regel mindestens drei Monate Training.",
+          "lit": "Haoran hat nur vier Wochen trainiert, das ist eigentlich zu kurz. Wir empfehlen gewöhnlich, mindestens drei Monate zu trainieren."
+        },
+        {
+          "id": "h5-pc23-20",
+          "who": "haoran",
+          "zh": "所以到了三十公里，我差一点儿就放弃了。",
+          "words": [
+            "所以|suo3 yi3",
+            "到|dao4",
+            "了|le5",
+            "三|san1",
+            "十|shi2",
+            "公里|gong1 li3",
+            "我|wo3",
+            "差|cha4",
+            "一点儿|yi4 dian3 r5",
+            "就|jiu4",
+            "放弃|fang4 qi4",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi3/dao4/le5/san1/shi2/gong1 li3 , wo3/cha4/yi4 dian3 r5/jiu4/fang4 qi4/le5 .",
+          "de": "Deshalb hätte ich bei Kilometer dreißig fast aufgegeben.",
+          "lit": "Deshalb, bei dreißig Kilometern angekommen, hätte ich beinahe aufgegeben."
+        },
+        {
+          "id": "h5-pc23-21",
+          "who": "xinyi",
+          "zh": "我听晓雨说了！她在路边跟着你跑，跑得比你还快。",
+          "words": [
+            "我|wo3",
+            "听|ting1",
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "了|le5",
+            "她|ta1",
+            "在|zai4",
+            "路边|lu4 bian1",
+            "跟|gen1",
+            "着|zhe5",
+            "你|ni3",
+            "跑|pao3",
+            "跑|pao3",
+            "得|de5",
+            "比|bi3",
+            "你|ni3",
+            "还|hai2",
+            "快|kuai4"
+          ],
+          "spoken": "wo3/ting1/xiao2 yu3/shuo1/le5 ! ta1/zai4/lu4 bian1/gen1/zhe5/ni2/pao3 , pao3/de5/bi2/ni3/hai2/kuai4 .",
+          "de": "Hat Xiaoyu mir erzählt! Sie ist am Straßenrand neben dir hergelaufen und war sogar schneller als du.",
+          "lit": "Ich habe es Xiaoyu sagen hören! Sie ist am Straßenrand dir folgend gelaufen und lief sogar schneller als du."
+        },
+        {
+          "id": "h5-pc23-22",
+          "who": "haoran",
+          "zh": "别说了……最后我还是追上她了！",
+          "words": [
+            "别|bie2",
+            "说|shuo1",
+            "了|le5",
+            "最后|zui4 hou4",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "追|zhui1",
+            "上|shang4",
+            "她|ta1",
+            "了|le5"
+          ],
+          "spoken": "bie2/shuo1/le5/zui4 hou4/wo3/hai2 shi5/zhui1/shang4/ta1/le5 !",
+          "de": "Hör auf … Am Ende habe ich sie doch eingeholt!",
+          "lit": "Sprich nicht mehr … Am Ende habe ich sie doch eingeholt!"
+        },
+        {
+          "id": "h5-pc23-23",
+          "who": "xinyi",
+          "zh": "那天我去看爷爷了，没去看比赛。你那天最大的感受是什么？",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "我|wo3",
+            "去|qu4",
+            "看|kan4",
+            "爷爷|ye2 ye5",
+            "了|le5",
+            "没|mei2",
+            "去|qu4",
+            "看|kan4",
+            "比赛|bi3 sai4",
+            "你|ni3",
+            "那|na4",
+            "天|tian1",
+            "最|zui4",
+            "大|da4",
+            "的|de5",
+            "感受|gan3 shou4",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/tian1/wo3/qu4/kan4/ye2 ye5/le5 , mei2/qu4/kan4/bi3 sai4 . ni3/na4/tian1/zui4/da4/de5/gan3 shou4/shi4/shen2 me5 ?",
+          "de": "An dem Tag war ich bei meinem Opa und nicht beim Rennen. Was hat dich an dem Tag am meisten bewegt?",
+          "lit": "An jenem Tag bin ich den Großvater besuchen gegangen, ich bin nicht hingegangen, um den Wettkampf zu sehen. Was war an jenem Tag dein größtes Empfinden?"
+        },
+        {
+          "id": "h5-pc23-24",
+          "who": "haoran",
+          "zh": "路边的观众！很多不认识的人一直喊“加油”，有的还给我们水和香蕉。我很感动。",
+          "words": [
+            "路边|lu4 bian1",
+            "的|de5",
+            "观众|guan1 zhong4",
+            "很|hen3",
+            "多|duo1",
+            "不|bu4",
+            "认识|ren4 shi5",
+            "的|de5",
+            "人|ren2",
+            "一直|yi4 zhi2",
+            "喊|han3",
+            "加油|jia1 you2",
+            "有的|you3 de5",
+            "还|hai2",
+            "给|gei3",
+            "我们|wo3 men5",
+            "水|shui3",
+            "和|he2",
+            "香蕉|xiang1 jiao1",
+            "我|wo3",
+            "很|hen3",
+            "感动|gan3 dong4"
+          ],
+          "spoken": "lu4 bian1/de5/guan1 zhong4 ! hen3/duo1/bu2/ren4 shi5/de5/ren2/yi4 zhi2/han3/jia1 you2 , you3 de5/hai2/gei2/wo3 men5/shui3/he2/xiang1 jiao1 . wo2/hen2/gan3 dong4 .",
+          "de": "Die Zuschauer am Straßenrand! Viele Fremde haben die ganze Zeit „Jiayou“ gerufen, manche haben uns sogar Wasser und Bananen gegeben. Das hat mich sehr berührt.",
+          "lit": "Die Zuschauer am Straßenrand! Viele Menschen, die ich nicht kannte, riefen die ganze Zeit „gib Gas“, manche gaben uns sogar Wasser und Bananen. Ich war sehr gerührt."
+        },
+        {
+          "id": "h5-pc23-25",
+          "who": "paul",
+          "zh": "这就是马拉松最精彩的地方：跑在最前面的冠军和跑在最后的人，听到的是同样的“加油”。",
+          "words": [
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "马拉松|ma3 la1 song1",
+            "最|zui4",
+            "精彩|jing1 cai3",
+            "的|de5",
+            "地方|di4 fang5",
+            "跑|pao3",
+            "在|zai4",
+            "最|zui4",
+            "前面|qian2 mian4",
+            "的|de5",
+            "冠军|guan4 jun1",
+            "和|he2",
+            "跑|pao3",
+            "在|zai4",
+            "最后|zui4 hou4",
+            "的|de5",
+            "人|ren2",
+            "听|ting1",
+            "到|dao4",
+            "的|de5",
+            "是|shi4",
+            "同样|tong2 yang4",
+            "的|de5",
+            "加油|jia1 you2"
+          ],
+          "spoken": "zhe4/jiu4 shi4/ma3 la1 song1/zui4/jing1 cai3/de5/di4 fang5 : pao3/zai4/zui4/qian2 mian5/de5/guan4 jun1/he2/pao3/zai4/zui4 hou4/de5/ren2 , ting1/dao4/de5/shi4/tong2 yang4/de5/jia1 you2 .",
+          "de": "Das ist das Schönste am Marathon: Der Sieger ganz vorn und der Letzte ganz hinten hören dasselbe „Jiayou“.",
+          "lit": "Das ist eben der großartigste Ort des Marathons: Der Champion, der ganz vorn läuft, und der Mensch, der ganz hinten läuft, hören das gleiche „gib Gas“."
+        },
+        {
+          "id": "h5-pc23-26",
+          "who": "xinyi",
+          "zh": "说得真好。浩然，明年还跑吗？",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "明年|ming2 nian2",
+            "还|hai2",
+            "跑|pao3",
+            "吗|ma5"
+          ],
+          "spoken": "shuo1/de5/zhen1/hao3 . hao4 ran2 , ming2 nian2/hai2/pao3/ma5 ?",
+          "de": "Schön gesagt. Haoran, läufst du nächstes Jahr wieder?",
+          "lit": "Wirklich gut gesagt. Haoran, läufst du nächstes Jahr noch einmal?"
+        },
+        {
+          "id": "h5-pc23-27",
+          "who": "haoran",
+          "zh": "跑！不过这次我要早一点儿开始训练，至少三个月。",
+          "words": [
+            "跑|pao3",
+            "不过|bu2 guo4",
+            "这|zhe4",
+            "次|ci4",
+            "我|wo3",
+            "要|yao4",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "开始|kai1 shi3",
+            "训练|xun4 lian4",
+            "至少|zhi4 shao3",
+            "三|san1",
+            "个|ge4",
+            "月|yue4"
+          ],
+          "spoken": "pao3 ! bu2 guo4/zhe4/ci4/wo3/yao4/zao3/yi4 dian3 r5/kai1 shi3/xun4 lian4 , zhi4 shao3/san1/ge5/yue4 .",
+          "de": "Ja! Aber diesmal fange ich früher mit dem Training an, mindestens drei Monate vorher.",
+          "lit": "Laufen! Aber diesmal will ich ein bisschen früher mit dem Training anfangen, mindestens drei Monate."
+        },
+        {
+          "id": "h5-pc23-28",
+          "who": "xinyi",
+          "zh": "那明年我们再请你们来。谢谢保罗，谢谢浩然！大家下次见！",
+          "words": [
+            "那|na4",
+            "明年|ming2 nian2",
+            "我们|wo3 men5",
+            "再|zai4",
+            "请|qing3",
+            "你们|ni3 men5",
+            "来|lai2",
+            "谢谢|xie4 xie5",
+            "保罗|bao3 luo2",
+            "谢谢|xie4 xie5",
+            "浩然|hao4 ran2",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "na4/ming2 nian2/wo3 men5/zai4/qing2/ni3 men5/lai2 . xie4 xie5/bao3 luo2 , xie4 xie5/hao4 ran2 ! da4 jia1/xia4/ci4/jian4 !",
+          "de": "Dann laden wir euch nächstes Jahr wieder ein. Danke, Paul, danke, Haoran! Bis zum nächsten Mal!",
+          "lit": "Dann laden wir euch nächstes Jahr wieder ein. Danke Paul, danke Haoran! Alle, bis zum nächsten Mal!"
+        },
+        {
+          "id": "h5-pc23-29",
+          "who": "haoran",
+          "zh": "再见！我现在得慢慢地站起来了……",
+          "words": [
+            "再见|zai4 jian4",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "得|dei3",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "了|le5"
+          ],
+          "spoken": "zai4 jian4 ! wo3/xian4 zai4/dei3/man4/man4/de5/zhan4/qi3 lai5/le5",
+          "de": "Tschüss! Jetzt muss ich ganz langsam aufstehen …",
+          "lit": "Auf Wiedersehen! Jetzt muss ich langsam aufstehen …"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum sitzt Haoran heute nicht bequem?",
+          "options": [
+            "Seine Beine tun noch weh.",
+            "Der Stuhl ist kaputt.",
+            "Er hat die Medaille auf dem Stuhl liegen."
+          ],
+          "answer": 0,
+          "at": "h5-pc23-02"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc23-05",
+          "at": "h5-pc23-06",
+          "q": {
+            "id": "h5-pc23-q1",
+            "zh": "浩然手里拿着什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "手|shou3",
+              "里|li3",
+              "拿|na2",
+              "着|zhe5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/shou3/li5/na2/zhe5/shen2 me5 ?",
+            "de": "Was hält Haoran in der Hand?"
+          },
+          "options": [
+            {
+              "id": "h5-pc23-q1a",
+              "zh": "他的奖牌。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "奖牌|jiang3 pai2"
+              ],
+              "spoken": "ta1/de5/jiang3 pai2 .",
+              "de": "Seine Medaille."
+            },
+            {
+              "id": "h5-pc23-q1b",
+              "zh": "他的号码。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "号码|hao4 ma3"
+              ],
+              "spoken": "ta1/de5/hao4 ma3 .",
+              "de": "Seine Startnummer."
+            },
+            {
+              "id": "h5-pc23-q1c",
+              "zh": "一个香蕉。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "香蕉|xiang1 jiao1"
+              ],
+              "spoken": "yi2/ge5/xiang1 jiao1 .",
+              "de": "Eine Banane."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer lief 1981 beim ersten Peking-Marathon mit?",
+          "options": [
+            "gut achtzig Sportler",
+            "über 160.000 Menschen",
+            "nur Ärzte"
+          ],
+          "answer": 0,
+          "at": "h5-pc23-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc23-09",
+          "gap": 27,
+          "wrong": [
+            "项目|xiang4 mu4",
+            "纪录|ji4 lu4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc23-10",
+          "at": "h5-pc23-11",
+          "q": {
+            "id": "h5-pc23-q2",
+            "zh": "二零二三年中国一共有多少场马拉松？",
+            "words": [
+              "二|er4",
+              "零|ling2",
+              "二|er4",
+              "三|san1",
+              "年|nian2",
+              "中国|zhong1 guo2",
+              "一共|yi2 gong4",
+              "有|you3",
+              "多少|duo1 shao5",
+              "场|chang3",
+              "马拉松|ma3 la1 song1"
+            ],
+            "spoken": "er4/ling2/er4/san1/nian2/zhong1 guo2/yi2 gong4/you3/duo1 shao5/chang2/ma3 la1 song1 ?",
+            "de": "Wie viele Marathons gab es 2023 in China?"
+          },
+          "options": [
+            {
+              "id": "h5-pc23-q2a",
+              "zh": "两百四十五场。",
+              "words": [
+                "两|liang3",
+                "百|bai3",
+                "四|si4",
+                "十|shi2",
+                "五|wu3",
+                "场|chang3"
+              ],
+              "spoken": "liang2/bai3/si4/shi2/wu2/chang3 .",
+              "de": "Zweihundertfünfundvierzig."
+            },
+            {
+              "id": "h5-pc23-q2b",
+              "zh": "八十多场。",
+              "words": [
+                "八|ba1",
+                "十|shi2",
+                "多|duo1",
+                "场|chang3"
+              ],
+              "spoken": "ba1/shi2/duo1/chang3 .",
+              "de": "Gut achtzig."
+            },
+            {
+              "id": "h5-pc23-q2c",
+              "zh": "三万场。",
+              "words": [
+                "三|san1",
+                "万|wan4",
+                "场|chang3"
+              ],
+              "spoken": "san1/wan4/chang3 .",
+              "de": "Dreißigtausend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele liefen 2023 einen Marathon in unter drei Stunden?",
+          "options": [
+            "fast zwölftausend",
+            "fast zwölfhundert",
+            "über sechs Millionen"
+          ],
+          "answer": 0,
+          "at": "h5-pc23-13"
+        },
+        {
+          "q": "Warum hat Haoran mit dem Laufen angefangen?",
+          "options": [
+            "Er wollte abnehmen.",
+            "Paul hat es ihm befohlen.",
+            "Er wollte eine Medaille für seine Mutter."
+          ],
+          "answer": 0,
+          "at": "h5-pc23-16"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc23-18"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc23-17",
+          "at": "h5-pc23-19",
+          "q": {
+            "id": "h5-pc23-q3",
+            "zh": "保罗觉得跑马拉松以前应该训练多长时间？",
+            "words": [
+              "保罗|bao3 luo2",
+              "觉得|jue2 de5",
+              "跑|pao3",
+              "马拉松|ma3 la1 song1",
+              "以前|yi3 qian2",
+              "应该|ying1 gai1",
+              "训练|xun4 lian4",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1"
+            ],
+            "spoken": "bao3 luo2/jue2 de5/pao2/ma3 la1 song1/yi3 qian2/ying1 gai1/xun4 lian4/duo1/chang2/shi2 jian1 ?",
+            "de": "Wie lange sollte man laut Paul vor einem Marathon trainieren?"
+          },
+          "options": [
+            {
+              "id": "h5-pc23-q3a",
+              "zh": "至少三个月。",
+              "words": [
+                "至少|zhi4 shao3",
+                "三|san1",
+                "个|ge4",
+                "月|yue4"
+              ],
+              "spoken": "zhi4 shao3/san1/ge5/yue4 .",
+              "de": "Mindestens drei Monate."
+            },
+            {
+              "id": "h5-pc23-q3b",
+              "zh": "四个星期就够了。",
+              "words": [
+                "四|si4",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "就|jiu4",
+                "够|gou4",
+                "了|le5"
+              ],
+              "spoken": "si4/ge5/xing1 qi1/jiu4/gou4/le5 .",
+              "de": "Vier Wochen reichen."
+            },
+            {
+              "id": "h5-pc23-q3c",
+              "zh": "不用训练。",
+              "words": [
+                "不用|bu2 yong4",
+                "训练|xun4 lian4"
+              ],
+              "spoken": "bu2 yong4/xun4 lian4 .",
+              "de": "Man muss nicht trainieren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Haoran am Renntag am meisten berührt?",
+          "options": [
+            "die Zuschauer am Straßenrand",
+            "die Medaille",
+            "das Wetter"
+          ],
+          "answer": 0,
+          "at": "h5-pc23-24"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc23-09",
+            "h5-pc23-17",
+            "h5-pc23-25"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
