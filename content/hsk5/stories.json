@@ -14211,6 +14211,736 @@
       }
     },
     {
+      "id": "h5-st20",
+      "title": "Der Zettel an der Wand",
+      "scene": "Haoran hat seine Maßnahmen an die Wand gehängt, und Xiaoyu will sehen, ob er sich selbst daran hält.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st20-01",
+          "zh": "浩然店里的墙上贴有一张纸，上面写着五个措施。",
+          "words": [
+            "浩然|hao4 ran2",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "墙|qiang2",
+            "上|shang4",
+            "贴|tie1",
+            "有|you3",
+            "一|yi1",
+            "张|zhang1",
+            "纸|zhi3",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "着|zhe5",
+            "五|wu3",
+            "个|ge4",
+            "措施|cuo4 shi1"
+          ],
+          "spoken": "hao4 ran2/dian4/li5/de5/qiang2/shang5/tie1/you3/yi4/zhang1/zhi3 , shang4 mian5/xie3/zhe5/wu3/ge5/cuo4 shi1 .",
+          "de": "In Haorans Laden hängt an der Wand ein Zettel, auf dem fünf Maßnahmen stehen.",
+          "lit": "An der Wand in Haorans Laden ist ein Blatt Papier angeklebt, darauf stehen fünf Maßnahmen geschrieben."
+        },
+        {
+          "id": "h5-st20-02",
+          "zh": "第一个措施是：冰箱里只放做包子的东西，自己的东西放在后面的小冰箱里。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "措施|cuo4 shi1",
+            "是|shi4",
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "只|zhi3",
+            "放|fang4",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "东西|dong1 xi5",
+            "自己|zi4 ji3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "放|fang4",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "的|de5",
+            "小|xiao3",
+            "冰箱|bing1 xiang1",
+            "里|li3"
+          ],
+          "spoken": "di4/yi1/ge5/cuo4 shi1/shi4 : bing1 xiang1/li2/zhi3/fang4/zuo4/bao1 zi5/de5/dong1 xi5 , zi4 ji3/de5/dong1 xi5/fang4/zai4/hou4 mian5/de5/xiao3/bing1 xiang1/li3 .",
+          "de": "Die erste Maßnahme: In den Kühlschrank kommt nur, was man für die Baozi braucht; Eigenes kommt in den kleinen Kühlschrank hinten.",
+          "lit": "Die erste Maßnahme ist: Im Kühlschrank nur Sachen für die Baozi hinstellen, eigene Sachen in den kleinen Kühlschrank hinten stellen."
+        },
+        {
+          "id": "h5-st20-03",
+          "zh": "晓雨说过：万一你自己忘了，我就来检查你。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "过|guo5",
+            "万一|wan4 yi1",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "忘|wang4",
+            "了|le5",
+            "我|wo3",
+            "就|jiu4",
+            "来|lai2",
+            "检查|jian3 cha2",
+            "你|ni3"
+          ],
+          "spoken": "xiao2 yu3/shuo1/guo5 : wan4 yi1/ni3/zi4 ji3/wang4/le5 , wo3/jiu4/lai2/jian3 cha2/ni3 .",
+          "de": "Xiaoyu hatte gesagt: Falls du es selbst vergisst, komme ich und kontrolliere dich.",
+          "lit": "Xiaoyu hat gesagt: Falls du selbst es vergisst, komme ich dich kontrollieren."
+        },
+        {
+          "id": "h5-st20-04",
+          "para": true,
+          "zh": "星期一晚上九点，店里的人都走了，晓雨真的来了。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "晚上|wan3 shang5",
+            "九|jiu3",
+            "点|dian3",
+            "店|dian4",
+            "里|li3",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "走|zou3",
+            "了|le5",
+            "晓雨|xiao3 yu3",
+            "真|zhen1",
+            "的|de5",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "xing1 qi1/yi1/wan3 shang5/jiu2/dian3 , dian4/li5/de5/ren2/dou1/zou3/le5 , xiao2 yu3/zhen1/de5/lai2/le5 .",
+          "de": "Am Montagabend um neun, als alle aus dem Laden gegangen waren, kam Xiaoyu tatsächlich.",
+          "lit": "Montagabend um neun Uhr waren die Leute im Laden alle gegangen, Xiaoyu kam wirklich."
+        },
+        {
+          "id": "h5-st20-05",
+          "zh": "浩然笑着说：放心吧，这些措施是我自己写的，我不会忘。",
+          "words": [
+            "浩然|hao4 ran2",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "放心|fang4 xin1",
+            "吧|ba5",
+            "这些|zhe4 xie1",
+            "措施|cuo4 shi1",
+            "是|shi4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "写|xie3",
+            "的|de5",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "忘|wang4"
+          ],
+          "spoken": "hao4 ran2/xiao4/zhe5/shuo1 : fang4 xin1/ba5 , zhe4 xie1/cuo4 shi1/shi4/wo3/zi4 ji2/xie3/de5 , wo3/bu2/hui4/wang4 .",
+          "de": "Haoran lachte: Keine Sorge, die Maßnahmen habe ich doch selbst geschrieben, die vergesse ich nicht.",
+          "lit": "Haoran sagte lachend: Sei beruhigt, diese Maßnahmen habe ich selbst geschrieben, ich werde sie nicht vergessen."
+        },
+        {
+          "id": "h5-st20-06",
+          "zh": "晓雨没有说什么，直接走进厨房，打开了那个大冰箱。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "没有|mei2 you3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "直接|zhi2 jie1",
+            "走|zou3",
+            "进|jin4",
+            "厨房|chu2 fang2",
+            "打开|da3 kai1",
+            "了|le5",
+            "那个|na4 ge5",
+            "大|da4",
+            "冰箱|bing1 xiang1"
+          ],
+          "spoken": "xiao2 yu3/mei2 you3/shuo1/shen2 me5 , zhi2 jie1/zou3/jin4/chu2 fang2 , da3 kai1/le5/na4 ge5/da4/bing1 xiang1 .",
+          "de": "Xiaoyu sagte nichts, ging direkt in die Küche und öffnete den großen Kühlschrank.",
+          "lit": "Xiaoyu sagte nichts, ging direkt in die Küche hinein und öffnete jenen großen Kühlschrank."
+        },
+        {
+          "id": "h5-st20-07",
+          "zh": "冰箱里有肉，有菜，还有半个西瓜。",
+          "words": [
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "有|you3",
+            "肉|rou4",
+            "有|you3",
+            "菜|cai4",
+            "还|hai2",
+            "有|you3",
+            "半|ban4",
+            "个|ge4",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "bing1 xiang1/li2/you3/rou4 , you3/cai4 , hai2/you3/ban4/ge5/xi1 gua1 .",
+          "de": "Darin waren Fleisch, Gemüse und eine halbe Wassermelone.",
+          "lit": "Im Kühlschrank gab es Fleisch, Gemüse und auch eine halbe Wassermelone."
+        },
+        {
+          "id": "h5-st20-08",
+          "zh": "晓雨看了一眼浩然：这个西瓜也是做包子用的吗？",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "浩然|hao4 ran2",
+            "这个|zhe4 ge5",
+            "西瓜|xi1 gua1",
+            "也|ye3",
+            "是|shi4",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "用|yong4",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "xiao2 yu3/kan4/le5/yi4/yan3/hao4 ran2 : zhe4 ge5/xi1 gua1/ye3/shi4/zuo4/bao1 zi5/yong4/de5/ma5 ?",
+          "de": "Xiaoyu warf Haoran einen Blick zu: Ist die Wassermelone auch für die Baozi?",
+          "lit": "Xiaoyu sah Haoran einmal an: Wird diese Wassermelone auch zum Baozi-Machen benutzt?"
+        },
+        {
+          "id": "h5-st20-09",
+          "para": true,
+          "zh": "浩然连忙说：这是中午吃剩下的，天太热，我就随手放进去了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "连忙|lian2 mang2",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "中午|zhong1 wu3",
+            "吃|chi1",
+            "剩|sheng4",
+            "下|xia4",
+            "的|de5",
+            "天|tian1",
+            "太|tai4",
+            "热|re4",
+            "我|wo3",
+            "就|jiu4",
+            "随手|sui2 shou3",
+            "放|fang4",
+            "进去|jin4 qu4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/lian2 mang2/shuo1 : zhe4/shi4/zhong1 wu3/chi1/sheng4/xia4/de5 , tian1/tai4/re4 , wo3/jiu4/sui2 shou3/fang4/jin4 qu5/le5 .",
+          "de": "Haoran sagte schnell: Die ist vom Mittagessen übrig; es war so heiß, da habe ich sie einfach so hineingestellt.",
+          "lit": "Haoran sagte eilig: Das ist vom Mittagessen übrig geblieben, das Wetter war zu heiß, da habe ich sie nebenbei hineingestellt."
+        },
+        {
+          "id": "h5-st20-10",
+          "zh": "晓雨说：措施是你写的，第一个忘了的也是你。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "说|shuo1",
+            "措施|cuo4 shi1",
+            "是|shi4",
+            "你|ni3",
+            "写|xie3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "忘|wang4",
+            "了|le5",
+            "的|de5",
+            "也|ye3",
+            "是|shi4",
+            "你|ni3"
+          ],
+          "spoken": "xiao2 yu3/shuo1 : cuo4 shi1/shi4/ni2/xie3/de5 , di4/yi1/ge5/wang4/le5/de5/ye3/shi4/ni3 .",
+          "de": "Xiaoyu sagte: Die Maßnahmen hast du geschrieben, und der Erste, der sie vergisst, bist auch du.",
+          "lit": "Xiaoyu sagte: Die Maßnahmen hast du geschrieben, der Erste, der es vergessen hat, bist auch du."
+        },
+        {
+          "id": "h5-st20-11",
+          "zh": "浩然只好把西瓜拿到了后面的小冰箱里。",
+          "words": [
+            "浩然|hao4 ran2",
+            "只好|zhi3 hao3",
+            "把|ba3",
+            "西瓜|xi1 gua1",
+            "拿|na2",
+            "到|dao4",
+            "了|le5",
+            "后面|hou4 mian4",
+            "的|de5",
+            "小|xiao3",
+            "冰箱|bing1 xiang1",
+            "里|li3"
+          ],
+          "spoken": "hao4 ran2/zhi2 hao2/ba3/xi1 gua1/na2/dao4/le5/hou4 mian5/de5/xiao3/bing1 xiang1/li3 .",
+          "de": "Haoran blieb nichts anderes übrig, als die Melone in den kleinen Kühlschrank hinten zu bringen.",
+          "lit": "Haoran konnte nur die Wassermelone in den kleinen Kühlschrank hinten bringen."
+        },
+        {
+          "id": "h5-st20-12",
+          "para": true,
+          "zh": "第二天晚上，晓雨又来了。这次大冰箱里只有做包子的东西。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "晓雨|xiao3 yu3",
+            "又|you4",
+            "来|lai2",
+            "了|le5",
+            "这|zhe4",
+            "次|ci4",
+            "大|da4",
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "只有|zhi3 you3",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "di4/er4/tian1/wan3 shang5 , xiao2 yu3/you4/lai2/le5 . zhe4/ci4/da4/bing1 xiang1/li2/zhi2 you3/zuo4/bao1 zi5/de5/dong1 xi5 .",
+          "de": "Am nächsten Abend kam Xiaoyu wieder. Diesmal war im großen Kühlschrank nur, was man für die Baozi braucht.",
+          "lit": "Am zweiten Abend kam Xiaoyu wieder. Diesmal gab es im großen Kühlschrank nur Sachen zum Baozi-Machen."
+        },
+        {
+          "id": "h5-st20-13",
+          "zh": "她又看了看每件东西的保质期，都没有过期。",
+          "words": [
+            "她|ta1",
+            "又|you4",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "每|mei3",
+            "件|jian4",
+            "东西|dong1 xi5",
+            "的|de5",
+            "保质期|bao3 zhi4 qi1",
+            "都|dou1",
+            "没有|mei2 you3",
+            "过期|guo4 qi1"
+          ],
+          "spoken": "ta1/you4/kan4/le5/kan4/mei3/jian4/dong1 xi5/de5/bao3 zhi4 qi1 , dou1/mei2 you3/guo4 qi1 .",
+          "de": "Sie sah sich auch bei jeder Sache das Haltbarkeitsdatum an: Nichts war abgelaufen.",
+          "lit": "Sie schaute sich wieder die Haltbarkeit jeder Sache an, alle waren nicht abgelaufen."
+        },
+        {
+          "id": "h5-st20-14",
+          "zh": "晓雨很满意，可是她说：为了防止你再忘，我下个星期还来。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "很|hen3",
+            "满意|man3 yi4",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "说|shuo1",
+            "为了|wei4 le5",
+            "防止|fang2 zhi3",
+            "你|ni3",
+            "再|zai4",
+            "忘|wang4",
+            "我|wo3",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "还|hai2",
+            "来|lai2"
+          ],
+          "spoken": "xiao2 yu2/hen2/man3 yi4 , ke3 shi4/ta1/shuo1 : wei4 le5/fang2 zhi2/ni3/zai4/wang4 , wo3/xia4/ge5/xing1 qi1/hai2/lai2 .",
+          "de": "Xiaoyu war zufrieden, sagte aber: Damit du es nicht wieder vergisst, komme ich nächste Woche noch einmal.",
+          "lit": "Xiaoyu war sehr zufrieden, aber sie sagte: Um zu verhindern, dass du wieder vergisst, komme ich nächste Woche noch."
+        },
+        {
+          "id": "h5-st20-15",
+          "para": true,
+          "zh": "浩然说：好吧。下次你来的时候，我请你吃西瓜。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "好|hao3",
+            "吧|ba5",
+            "下|xia4",
+            "次|ci4",
+            "你|ni3",
+            "来|lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "请|qing3",
+            "你|ni3",
+            "吃|chi1",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "hao4 ran2/shuo1 : hao3/ba5 . xia4/ci4/ni3/lai2/de5/shi2 hou5 , wo2/qing2/ni3/chi1/xi1 gua1 .",
+          "de": "Haoran sagte: Na gut. Wenn du das nächste Mal kommst, lade ich dich auf Wassermelone ein.",
+          "lit": "Haoran sagte: Na gut. Wenn du das nächste Mal kommst, lade ich dich zu Wassermelone ein."
+        },
+        {
+          "id": "h5-st20-16",
+          "zh": "晓雨笑了：西瓜可以吃，可是要放在小冰箱里。",
+          "words": [
+            "晓雨|xiao3 yu3",
+            "笑|xiao4",
+            "了|le5",
+            "西瓜|xi1 gua1",
+            "可以|ke3 yi3",
+            "吃|chi1",
+            "可是|ke3 shi4",
+            "要|yao4",
+            "放|fang4",
+            "在|zai4",
+            "小|xiao3",
+            "冰箱|bing1 xiang1",
+            "里|li3"
+          ],
+          "spoken": "xiao2 yu3/xiao4/le5 : xi1 gua1/ke2 yi3/chi1 , ke3 shi4/yao4/fang4/zai4/xiao3/bing1 xiang1/li3 .",
+          "de": "Xiaoyu lachte: Wassermelone gern, aber aus dem kleinen Kühlschrank.",
+          "lit": "Xiaoyu lachte: Wassermelone kann man essen, aber sie muss in den kleinen Kühlschrank."
+        },
+        {
+          "id": "h5-st20-17",
+          "zh": "第二天早上，小周打开小冰箱，看到了那半个西瓜。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "小|xiao3",
+            "周|zhou1",
+            "打开|da3 kai1",
+            "小|xiao3",
+            "冰箱|bing1 xiang1",
+            "看|kan4",
+            "到|dao4",
+            "了|le5",
+            "那|na4",
+            "半|ban4",
+            "个|ge4",
+            "西瓜|xi1 gua1"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , xiao3/zhou1/da3 kai1/xiao3/bing1 xiang1 , kan4/dao4/le5/na4/ban4/ge5/xi1 gua1 .",
+          "de": "Am nächsten Morgen öffnete Xiao Zhou den kleinen Kühlschrank und sah die halbe Wassermelone.",
+          "lit": "Am zweiten Morgen öffnete Xiao Zhou den kleinen Kühlschrank und sah jene halbe Wassermelone."
+        },
+        {
+          "id": "h5-st20-18",
+          "zh": "她笑着说：老板，原来第一个措施是给你自己写的！",
+          "words": [
+            "她|ta1",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "老板|lao3 ban3",
+            "原来|yuan2 lai2",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "措施|cuo4 shi1",
+            "是|shi4",
+            "给|gei3",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "写|xie3",
+            "的|de5"
+          ],
+          "spoken": "ta1/xiao4/zhe5/shuo1 : lao2 ban3 , yuan2 lai2/di4/yi1/ge5/cuo4 shi1/shi4/gei2/ni3/zi4 ji2/xie3/de5 !",
+          "de": "Sie lachte: Chef, die erste Maßnahme hast du ja für dich selbst geschrieben!",
+          "lit": "Sie sagte lachend: Chef, eigentlich ist die erste Maßnahme für dich selbst geschrieben!"
+        },
+        {
+          "id": "h5-st20-19",
+          "zh": "从那天开始，浩然每天晚上走以前，都会自己打开冰箱看一眼。",
+          "words": [
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "开始|kai1 shi3",
+            "浩然|hao4 ran2",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "走|zou3",
+            "以前|yi3 qian2",
+            "都|dou1",
+            "会|hui4",
+            "自己|zi4 ji3",
+            "打开|da3 kai1",
+            "冰箱|bing1 xiang1",
+            "看|kan4",
+            "一|yi1",
+            "眼|yan3"
+          ],
+          "spoken": "cong2/na4/tian1/kai1 shi3 , hao4 ran2/mei3/tian1/wan3 shang5/zou2/yi3 qian2 , dou1/hui4/zi4 ji2/da3 kai1/bing1 xiang1/kan4/yi4/yan3 .",
+          "de": "Von da an öffnet Haoran jeden Abend, bevor er geht, selbst noch einmal den Kühlschrank und wirft einen Blick hinein.",
+          "lit": "Von jenem Tag an öffnet Haoran jeden Abend, bevor er geht, selbst den Kühlschrank und schaut einmal hinein."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hängt an der Wand in Haorans Laden?",
+          "options": [
+            "ein Zettel mit fünf Maßnahmen",
+            "das lachende Gesicht der Behörde",
+            "ein Foto von Meister Ma"
+          ],
+          "answer": 0,
+          "at": "h5-st20-01"
+        },
+        {
+          "q": "Wohin sollen eigene Sachen?",
+          "options": [
+            "in den kleinen Kühlschrank hinten",
+            "in den großen Kühlschrank",
+            "nach Hause"
+          ],
+          "answer": 0,
+          "at": "h5-st20-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st20-04",
+          "q": {
+            "id": "h5-st20-q1",
+            "zh": "晓雨什么时候来检查？",
+            "words": [
+              "晓雨|xiao3 yu3",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "来|lai2",
+              "检查|jian3 cha2"
+            ],
+            "spoken": "xiao2 yu3/shen2 me5/shi2 hou5/lai2/jian3 cha2 ?",
+            "de": "Wann kommt Xiaoyu zum Kontrollieren?"
+          },
+          "options": [
+            {
+              "id": "h5-st20-q1a",
+              "zh": "星期一晚上九点。",
+              "words": [
+                "星期|xing1 qi1",
+                "一|yi1",
+                "晚上|wan3 shang5",
+                "九|jiu3",
+                "点|dian3"
+              ],
+              "spoken": "xing1 qi1/yi1/wan3 shang5/jiu2/dian3 .",
+              "de": "Am Montagabend um neun."
+            },
+            {
+              "id": "h5-st20-q1b",
+              "zh": "星期一早上。",
+              "words": [
+                "星期|xing1 qi1",
+                "一|yi1",
+                "早上|zao3 shang5"
+              ],
+              "spoken": "xing1 qi1/yi1/zao3 shang5 .",
+              "de": "Am Montagmorgen."
+            },
+            {
+              "id": "h5-st20-q1c",
+              "zh": "星期天中午。",
+              "words": [
+                "星期天|xing1 qi1 tian1",
+                "中午|zhong1 wu3"
+              ],
+              "spoken": "xing1 qi1 tian1/zhong1 wu3 .",
+              "de": "Am Sonntagmittag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was findet Xiaoyu im großen Kühlschrank außer Fleisch und Gemüse?",
+          "options": [
+            "eine halbe Wassermelone",
+            "einen abgelaufenen Joghurt",
+            "gar nichts"
+          ],
+          "answer": 0,
+          "at": "h5-st20-07"
+        },
+        {
+          "q": "Warum war die Melone dort?",
+          "options": [
+            "Sie war vom Mittagessen übrig, und Haoran hat sie einfach hineingestellt.",
+            "Meister Ma braucht sie für die Baozi.",
+            "Ein Kunde hat sie dort vergessen."
+          ],
+          "answer": 0,
+          "at": "h5-st20-09"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st20-09",
+          "at": "h5-st20-11",
+          "q": {
+            "id": "h5-st20-q2",
+            "zh": "浩然把西瓜放在了哪儿？",
+            "words": [
+              "浩然|hao4 ran2",
+              "把|ba3",
+              "西瓜|xi1 gua1",
+              "放|fang4",
+              "在|zai4",
+              "了|le5",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "hao4 ran2/ba3/xi1 gua1/fang4/zai4/le5/na3 r5 ?",
+            "de": "Wohin bringt Haoran die Wassermelone?"
+          },
+          "options": [
+            {
+              "id": "h5-st20-q2a",
+              "zh": "后面的小冰箱里。",
+              "words": [
+                "后面|hou4 mian4",
+                "的|de5",
+                "小|xiao3",
+                "冰箱|bing1 xiang1",
+                "里|li3"
+              ],
+              "spoken": "hou4 mian5/de5/xiao3/bing1 xiang1/li3 .",
+              "de": "In den kleinen Kühlschrank hinten."
+            },
+            {
+              "id": "h5-st20-q2b",
+              "zh": "门口。",
+              "words": [
+                "门口|men2 kou3"
+              ],
+              "spoken": "men2 kou3 .",
+              "de": "Vor die Tür."
+            },
+            {
+              "id": "h5-st20-q2c",
+              "zh": "晓雨的家里。",
+              "words": [
+                "晓雨|xiao3 yu3",
+                "的|de5",
+                "家|jia1",
+                "里|li3"
+              ],
+              "spoken": "xiao2 yu3/de5/jia1/li5 .",
+              "de": "Zu Xiaoyu nach Hause."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was stellt Xiaoyu am zweiten Abend fest?",
+          "options": [
+            "Nichts ist abgelaufen.",
+            "Der Joghurt ist wieder da.",
+            "Der Kühlschrank ist kaputt."
+          ],
+          "answer": 0,
+          "at": "h5-st20-13"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st20-14",
+          "gap": 7,
+          "wrong": [
+            "提倡|ti2 chang4",
+            "鼓励|gu3 li4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-st20-19",
+          "q": {
+            "id": "h5-st20-q3",
+            "zh": "从那天开始，浩然每天晚上做什么？",
+            "words": [
+              "从|cong2",
+              "那|na4",
+              "天|tian1",
+              "开始|kai1 shi3",
+              "浩然|hao4 ran2",
+              "每|mei3",
+              "天|tian1",
+              "晚上|wan3 shang5",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "cong2/na4/tian1/kai1 shi3 , hao4 ran2/mei3/tian1/wan3 shang5/zuo4/shen2 me5 ?",
+            "de": "Was tut Haoran von da an jeden Abend?"
+          },
+          "options": [
+            {
+              "id": "h5-st20-q3a",
+              "zh": "走以前自己看一眼冰箱。",
+              "words": [
+                "走|zou3",
+                "以前|yi3 qian2",
+                "自己|zi4 ji3",
+                "看|kan4",
+                "一|yi1",
+                "眼|yan3",
+                "冰箱|bing1 xiang1"
+              ],
+              "spoken": "zou2/yi3 qian2/zi4 ji3/kan4/yi4/yan3/bing1 xiang1 .",
+              "de": "Bevor er geht, selbst in den Kühlschrank schauen."
+            },
+            {
+              "id": "h5-st20-q3b",
+              "zh": "给晓雨打电话。",
+              "words": [
+                "给|gei3",
+                "晓雨|xiao3 yu3",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "gei2/xiao2 yu2/da3 dian4 hua4 .",
+              "de": "Xiaoyu anrufen."
+            },
+            {
+              "id": "h5-st20-q3c",
+              "zh": "吃半个西瓜。",
+              "words": [
+                "吃|chi1",
+                "半|ban4",
+                "个|ge4",
+                "西瓜|xi1 gua1"
+              ],
+              "spoken": "chi1/ban4/ge5/xi1 gua1 .",
+              "de": "Eine halbe Wassermelone essen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "措施|cuo4 shi1",
+            "随手|sui2 shou3",
+            "防止|fang2 zhi3",
+            "保质期|bao3 zhi4 qi1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -19807,6 +20537,575 @@
             "存放|cun2 fang4",
             "时期|shi2 qi1",
             "皇帝|huang2 di4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st43",
+      "title": "Eine schlechte Bewertung",
+      "scene": "Haoran antwortet im Netz auf die Bewertung des Kunden, der nur einen Punkt gegeben hat.",
+      "speakers": {},
+      "form": "nachricht",
+      "sender": {
+        "name": "浩然",
+        "de": "Haoran"
+      },
+      "lines": [
+        {
+          "id": "h5-st43-01",
+          "zh": "您好！我是包子店的浩然。看到您的评价，我们心里都很不舒服。",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "的|de5",
+            "浩然|hao4 ran2",
+            "看|kan4",
+            "到|dao4",
+            "您|nin2",
+            "的|de5",
+            "评价|ping2 jia4",
+            "我们|wo3 men5",
+            "心里|xin1 li3",
+            "都|dou1",
+            "很|hen3",
+            "不|bu4",
+            "舒服|shu1 fu5"
+          ],
+          "spoken": "nin2/hao3 ! wo3/shi4/bao1 zi5/dian4/de5/hao4 ran2 . kan4/dao4/nin2/de5/ping2 jia4 , wo3 men5/xin1 li3/dou1/hen3/bu4/shu1 fu5 .",
+          "de": "Guten Tag! Hier ist Haoran vom Baozi-Laden. Ihre Bewertung hat uns allen sehr leidgetan.",
+          "lit": "Guten Tag! Ich bin Haoran vom Baozi-Laden. Als wir Ihre Bewertung sahen, fühlten wir uns alle im Herzen sehr unwohl."
+        },
+        {
+          "id": "h5-st43-02",
+          "zh": "您星期天早上买了六个肉包子，可是吃的时候，包子已经坏了。真对不起！",
+          "words": [
+            "您|nin2",
+            "星期天|xing1 qi1 tian1",
+            "早上|zao3 shang5",
+            "买|mai3",
+            "了|le5",
+            "六|liu4",
+            "个|ge4",
+            "肉|rou4",
+            "包子|bao1 zi5",
+            "可是|ke3 shi4",
+            "吃|chi1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "包子|bao1 zi5",
+            "已经|yi3 jing1",
+            "坏|huai4",
+            "了|le5",
+            "真|zhen1",
+            "对不起|dui4 bu5 qi3"
+          ],
+          "spoken": "nin2/xing1 qi1 tian1/zao3 shang5/mai3/le5/liu4/ge5/rou4/bao1 zi5 , ke3 shi4/chi1/de5/shi2 hou5 , bao1 zi5/yi3 jing1/huai4/le5 . zhen1/dui4 bu5 qi3 !",
+          "de": "Sie haben am Sonntagmorgen sechs Fleisch-Baozi gekauft, aber als Sie sie gegessen haben, waren sie schon verdorben. Das tut mir wirklich leid!",
+          "lit": "Sie haben Sonntagmorgen sechs Fleisch-Baozi gekauft, aber als Sie aßen, waren die Baozi schon schlecht. Wirklich Entschuldigung!"
+        },
+        {
+          "id": "h5-st43-03",
+          "para": true,
+          "zh": "我们查了一下：送包子的学生到您家的时候，您不在家。",
+          "words": [
+            "我们|wo3 men5",
+            "查|cha2",
+            "了|le5",
+            "一下|yi2 xia4",
+            "送|song4",
+            "包子|bao1 zi5",
+            "的|de5",
+            "学生|xue2 sheng1",
+            "到|dao4",
+            "您|nin2",
+            "家|jia1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "您|nin2",
+            "不|bu4",
+            "在|zai4",
+            "家|jia1"
+          ],
+          "spoken": "wo3 men5/cha2/le5/yi2 xia4 : song4/bao1 zi5/de5/xue2 sheng1/dao4/nin2/jia1/de5/shi2 hou5 , nin2/bu2/zai4/jia1 .",
+          "de": "Wir haben nachgesehen: Als der Student mit den Baozi bei Ihnen ankam, waren Sie nicht zu Hause.",
+          "lit": "Wir haben kurz nachgeprüft: Als der Student, der die Baozi brachte, bei Ihnen ankam, waren Sie nicht zu Hause."
+        },
+        {
+          "id": "h5-st43-04",
+          "zh": "他在门口等了半个小时，就把袋子放在了门口。",
+          "words": [
+            "他|ta1",
+            "在|zai4",
+            "门口|men2 kou3",
+            "等|deng3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "就|jiu4",
+            "把|ba3",
+            "袋子|dai4 zi5",
+            "放|fang4",
+            "在|zai4",
+            "了|le5",
+            "门口|men2 kou3"
+          ],
+          "spoken": "ta1/zai4/men2 kou2/deng3/le5/ban4/ge5/xiao3 shi2 , jiu4/ba3/dai4 zi5/fang4/zai4/le5/men2 kou3 .",
+          "de": "Er hat eine halbe Stunde vor der Tür gewartet und die Tüte dann vor die Tür gestellt.",
+          "lit": "Er wartete an der Tür eine halbe Stunde, dann legte er die Tüte an die Tür."
+        },
+        {
+          "id": "h5-st43-05",
+          "zh": "那天热得不得了，包子在太阳下面放了四个小时，所以才会臭。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "热|re4",
+            "得|de5",
+            "不得了|bu4 de2 liao3",
+            "包子|bao1 zi5",
+            "在|zai4",
+            "太阳|tai4 yang2",
+            "下面|xia4 mian4",
+            "放|fang4",
+            "了|le5",
+            "四|si4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "所以|suo3 yi3",
+            "才|cai2",
+            "会|hui4",
+            "臭|chou4"
+          ],
+          "spoken": "na4/tian1/re4/de5/bu4 de2 liao3 , bao1 zi5/zai4/tai4 yang2/xia4 mian5/fang4/le5/si4/ge5/xiao3 shi2 , suo2 yi3/cai2/hui4/chou4 .",
+          "de": "An dem Tag war es furchtbar heiß, und die Baozi lagen vier Stunden in der Sonne; deshalb haben sie gestunken.",
+          "lit": "Jener Tag war so heiß, dass es kaum auszuhalten war, die Baozi lagen unter der Sonne vier Stunden, deshalb erst stanken sie."
+        },
+        {
+          "id": "h5-st43-06",
+          "zh": "这是我们的问题，不是您的问题。我们应该先给您打一个电话。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "问题|wen4 ti2",
+            "不|bu4",
+            "是|shi4",
+            "您|nin2",
+            "的|de5",
+            "问题|wen4 ti2",
+            "我们|wo3 men5",
+            "应该|ying1 gai1",
+            "先|xian1",
+            "给|gei3",
+            "您|nin2",
+            "打|da3",
+            "一|yi1",
+            "个|ge4",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "zhe4/shi4/wo3 men5/de5/wen4 ti2 , bu2/shi4/nin2/de5/wen4 ti2 . wo3 men5/ying1 gai1/xian1/gei3/nin2/da3/yi2/ge5/dian4 hua4 .",
+          "de": "Das ist unser Fehler, nicht Ihrer. Wir hätten Sie zuerst anrufen sollen.",
+          "lit": "Das ist unser Problem, nicht Ihr Problem. Wir hätten Ihnen zuerst einen Anruf machen sollen."
+        },
+        {
+          "id": "h5-st43-07",
+          "para": true,
+          "zh": "我们已经把钱退还给您了，明天早上还会再给您送六个新包子。",
+          "words": [
+            "我们|wo3 men5",
+            "已经|yi3 jing1",
+            "把|ba3",
+            "钱|qian2",
+            "退还|tui4 huan2",
+            "给|gei3",
+            "您|nin2",
+            "了|le5",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "还|hai2",
+            "会|hui4",
+            "再|zai4",
+            "给|gei3",
+            "您|nin2",
+            "送|song4",
+            "六|liu4",
+            "个|ge4",
+            "新|xin1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo3 men5/yi3 jing1/ba3/qian2/tui4 huan2/gei3/nin2/le5 , ming2 tian1/zao3 shang5/hai2/hui4/zai4/gei3/nin2/song4/liu4/ge5/xin1/bao1 zi5 .",
+          "de": "Wir haben Ihnen das Geld schon zurückerstattet und bringen Ihnen morgen früh noch sechs frische Baozi.",
+          "lit": "Wir haben das Geld Ihnen schon zurückgegeben, morgen früh werden wir Ihnen noch einmal sechs neue Baozi bringen."
+        },
+        {
+          "id": "h5-st43-08",
+          "zh": "以后顾客不在家，我们会先打电话，不会再把袋子放在门口。",
+          "words": [
+            "以后|yi3 hou4",
+            "顾客|gu4 ke4",
+            "不|bu4",
+            "在|zai4",
+            "家|jia1",
+            "我们|wo3 men5",
+            "会|hui4",
+            "先|xian1",
+            "打电话|da3 dian4 hua4",
+            "不|bu4",
+            "会|hui4",
+            "再|zai4",
+            "把|ba3",
+            "袋子|dai4 zi5",
+            "放|fang4",
+            "在|zai4",
+            "门口|men2 kou3"
+          ],
+          "spoken": "yi3 hou4/gu4 ke4/bu2/zai4/jia1 , wo3 men5/hui4/xian1/da3 dian4 hua4 , bu2/hui4/zai4/ba3/dai4 zi5/fang4/zai4/men2 kou3 .",
+          "de": "Wenn künftig ein Kunde nicht zu Hause ist, rufen wir zuerst an und stellen die Tüte nicht mehr vor die Tür.",
+          "lit": "Wenn in Zukunft Kunden nicht zu Hause sind, werden wir zuerst anrufen und die Tüte nicht mehr an die Tür legen."
+        },
+        {
+          "id": "h5-st43-09",
+          "zh": "平时顾客通常给我们五分，所以每一单我们都更要做好。",
+          "words": [
+            "平时|ping2 shi2",
+            "顾客|gu4 ke4",
+            "通常|tong1 chang2",
+            "给|gei3",
+            "我们|wo3 men5",
+            "五|wu3",
+            "分|fen1",
+            "所以|suo3 yi3",
+            "每|mei3",
+            "一|yi1",
+            "单|dan1",
+            "我们|wo3 men5",
+            "都|dou1",
+            "更|geng4",
+            "要|yao4",
+            "做|zuo4",
+            "好|hao3"
+          ],
+          "spoken": "ping2 shi2/gu4 ke4/tong1 chang2/gei2/wo3 men5/wu3/fen1 , suo2 yi2/mei3/yi4/dan1/wo3 men5/dou1/geng4/yao4/zuo4/hao3 .",
+          "de": "Sonst geben uns die Kunden meistens fünf Punkte, deshalb wollen wir jede Bestellung erst recht gut machen.",
+          "lit": "Gewöhnlich geben uns Kunden meist fünf Punkte, deshalb müssen wir jede Bestellung umso mehr gut machen."
+        },
+        {
+          "id": "h5-st43-10",
+          "para": true,
+          "zh": "欢迎您以后时常来店里，吃刚做好的包子。",
+          "words": [
+            "欢迎|huan1 ying2",
+            "您|nin2",
+            "以后|yi3 hou4",
+            "时常|shi2 chang2",
+            "来|lai2",
+            "店|dian4",
+            "里|li3",
+            "吃|chi1",
+            "刚|gang1",
+            "做|zuo4",
+            "好|hao3",
+            "的|de5",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "huan1 ying2/nin2/yi3 hou4/shi2 chang2/lai2/dian4/li5 , chi1/gang1/zuo4/hao3/de5/bao1 zi5 .",
+          "de": "Kommen Sie gern öfter selbst in den Laden und essen Sie Baozi, die gerade fertig geworden sind.",
+          "lit": "Willkommen, dass Sie künftig oft in den Laden kommen und gerade fertig gemachte Baozi essen."
+        },
+        {
+          "id": "h5-st43-11",
+          "zh": "真的很对不起，祝您生活愉快！",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "很|hen3",
+            "对不起|dui4 bu5 qi3",
+            "祝|zhu4",
+            "您|nin2",
+            "生活|sheng1 huo2",
+            "愉快|yu2 kuai4"
+          ],
+          "spoken": "zhen1/de5/hen3/dui4 bu5 qi3 , zhu4/nin2/sheng1 huo2/yu2 kuai4 !",
+          "de": "Es tut uns wirklich sehr leid. Alles Gute für Sie!",
+          "lit": "Wirklich sehr Entschuldigung, ich wünsche Ihnen ein fröhliches Leben!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer schreibt die Nachricht?",
+          "options": [
+            "Haoran vom Baozi-Laden",
+            "der Kundendienst der Plattform",
+            "der Student, der liefert"
+          ],
+          "answer": 0,
+          "at": "h5-st43-01"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st43-01",
+          "at": "h5-st43-02",
+          "q": {
+            "id": "h5-st43-q1",
+            "zh": "顾客星期天买了什么？",
+            "words": [
+              "顾客|gu4 ke4",
+              "星期天|xing1 qi1 tian1",
+              "买|mai3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "gu4 ke4/xing1 qi1 tian1/mai3/le5/shen2 me5 ?",
+            "de": "Was hat der Kunde am Sonntag gekauft?"
+          },
+          "options": [
+            {
+              "id": "h5-st43-q1a",
+              "zh": "六个肉包子。",
+              "words": [
+                "六|liu4",
+                "个|ge4",
+                "肉|rou4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "liu4/ge5/rou4/bao1 zi5 .",
+              "de": "Sechs Fleisch-Baozi."
+            },
+            {
+              "id": "h5-st43-q1b",
+              "zh": "六个菜包子。",
+              "words": [
+                "六|liu4",
+                "个|ge4",
+                "菜|cai4",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "liu4/ge5/cai4/bao1 zi5 .",
+              "de": "Sechs Gemüse-Baozi."
+            },
+            {
+              "id": "h5-st43-q1c",
+              "zh": "一瓶牛奶。",
+              "words": [
+                "一|yi1",
+                "瓶|ping2",
+                "牛奶|niu2 nai3"
+              ],
+              "spoken": "yi4/ping2/niu2 nai3 .",
+              "de": "Eine Flasche Milch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hat der Student die Tüte vor die Tür gestellt?",
+          "options": [
+            "Der Kunde war nicht zu Hause.",
+            "Der Kunde wollte es so.",
+            "Er hatte keine Zeit."
+          ],
+          "answer": 0,
+          "at": "h5-st43-04",
+          "from": "h5-st43-03"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st43-05",
+          "gap": 17,
+          "wrong": [
+            "甜|tian2",
+            "便宜|pian2 yi5"
+          ]
+        },
+        {
+          "q": "Wessen Fehler war es nach Haoran?",
+          "options": [
+            "der Fehler des Ladens",
+            "der Fehler des Kunden",
+            "der Fehler der Plattform"
+          ],
+          "answer": 0,
+          "at": "h5-st43-06"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st43-07",
+          "q": {
+            "id": "h5-st43-q2",
+            "zh": "浩然怎么处理这件事？",
+            "words": [
+              "浩然|hao4 ran2",
+              "怎么|zen3 me5",
+              "处理|chu3 li3",
+              "这|zhe4",
+              "件|jian4",
+              "事|shi4"
+            ],
+            "spoken": "hao4 ran2/zen3 me5/chu2 li3/zhe4/jian4/shi4 ?",
+            "de": "Wie regelt Haoran die Sache?"
+          },
+          "options": [
+            {
+              "id": "h5-st43-q2a",
+              "zh": "他把钱退还给顾客，还要再送六个新包子。",
+              "words": [
+                "他|ta1",
+                "把|ba3",
+                "钱|qian2",
+                "退还|tui4 huan2",
+                "给|gei3",
+                "顾客|gu4 ke4",
+                "还|hai2",
+                "要|yao4",
+                "再|zai4",
+                "送|song4",
+                "六|liu4",
+                "个|ge4",
+                "新|xin1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/ba3/qian2/tui4 huan2/gei3/gu4 ke4 , hai2/yao4/zai4/song4/liu4/ge5/xin1/bao1 zi5 .",
+              "de": "Er erstattet dem Kunden das Geld und schickt noch sechs neue Baozi."
+            },
+            {
+              "id": "h5-st43-q2b",
+              "zh": "他请顾客再给五分。",
+              "words": [
+                "他|ta1",
+                "请|qing3",
+                "顾客|gu4 ke4",
+                "再|zai4",
+                "给|gei3",
+                "五|wu3",
+                "分|fen1"
+              ],
+              "spoken": "ta1/qing3/gu4 ke4/zai4/gei2/wu3/fen1 .",
+              "de": "Er bittet den Kunden, doch fünf Punkte zu geben."
+            },
+            {
+              "id": "h5-st43-q2c",
+              "zh": "他给平台的客服打电话。",
+              "words": [
+                "他|ta1",
+                "给|gei3",
+                "平台|ping2 tai2",
+                "的|de5",
+                "客服|ke4 fu2",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "ta1/gei3/ping2 tai2/de5/ke4 fu2/da3 dian4 hua4 .",
+              "de": "Er ruft den Kundendienst der Plattform an."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht der Laden künftig, wenn ein Kunde nicht zu Hause ist?",
+          "options": [
+            "Er ruft zuerst an.",
+            "Er stellt die Tüte vor die Tür.",
+            "Er liefert gar nicht mehr."
+          ],
+          "answer": 0,
+          "at": "h5-st43-08"
+        },
+        {
+          "q": "Wie viele Punkte geben die Kunden sonst meistens?",
+          "options": [
+            "fünf",
+            "einen",
+            "drei"
+          ],
+          "answer": 0,
+          "at": "h5-st43-09"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st43-10",
+          "q": {
+            "id": "h5-st43-q3",
+            "zh": "浩然欢迎顾客做什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "欢迎|huan1 ying2",
+              "顾客|gu4 ke4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/huan1 ying2/gu4 ke4/zuo4/shen2 me5 ?",
+            "de": "Wozu lädt Haoran den Kunden ein?"
+          },
+          "options": [
+            {
+              "id": "h5-st43-q3a",
+              "zh": "时常来店里吃刚做好的包子。",
+              "words": [
+                "时常|shi2 chang2",
+                "来|lai2",
+                "店|dian4",
+                "里|li3",
+                "吃|chi1",
+                "刚|gang1",
+                "做|zuo4",
+                "好|hao3",
+                "的|de5",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "shi2 chang2/lai2/dian4/li5/chi1/gang1/zuo4/hao3/de5/bao1 zi5 .",
+              "de": "Öfter in den Laden zu kommen und frische Baozi zu essen."
+            },
+            {
+              "id": "h5-st43-q3b",
+              "zh": "给包子店写一个新的评价。",
+              "words": [
+                "给|gei3",
+                "包子|bao1 zi5",
+                "店|dian4",
+                "写|xie3",
+                "一|yi1",
+                "个|ge4",
+                "新|xin1",
+                "的|de5",
+                "评价|ping2 jia4"
+              ],
+              "spoken": "gei3/bao1 zi5/dian4/xie3/yi2/ge5/xin1/de5/ping2 jia4 .",
+              "de": "Eine neue Bewertung zu schreiben."
+            },
+            {
+              "id": "h5-st43-q3c",
+              "zh": "跟送包子的学生见面。",
+              "words": [
+                "跟|gen1",
+                "送|song4",
+                "包子|bao1 zi5",
+                "的|de5",
+                "学生|xue2 sheng1",
+                "见面|jian4 mian4"
+              ],
+              "spoken": "gen1/song4/bao1 zi5/de5/xue2 sheng1/jian4 mian4 .",
+              "de": "Den Studenten zu treffen, der liefert."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "评价|ping2 jia4",
+            "臭|chou4",
+            "退还|tui4 huan2",
+            "通常|tong1 chang2"
           ]
         }
       ],

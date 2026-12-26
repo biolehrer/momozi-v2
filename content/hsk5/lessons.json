@@ -25599,6 +25599,1395 @@
           "after": "h5-pc19"
         }
       ]
+    },
+    {
+      "id": "h5-u20",
+      "title": "Die Kontrolle",
+      "goal": "Du lernst, über Beschwerden, Kontrollen und Vorschriften zu sprechen, Zutaten zu prüfen, Maßnahmen zu planen und Verbesserungen zu beschreiben.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h5-l92",
+          "title": "Ärger im Netz",
+          "goal": "Du kannst über Beschwerden und Bewertungen sprechen und sagen, was normalerweise, oft oder ständig geschieht.",
+          "scene": "Ein Kunde schreibt im Netz, die Baozi hätten komisch gerochen. Haoran ärgert sich.",
+          "kind": "neu",
+          "words": [
+            "抱怨|bao4 yuan4",
+            "客服|ke4 fu2",
+            "臭|chou4",
+            "糟|zao1",
+            "糟糕|zao1 gao1",
+            "通常|tong1 chang2",
+            "时常|shi2 chang2",
+            "处理|chu3 li3",
+            "餐饮|can1 yin3",
+            "单|dan1"
+          ],
+          "grammar": [
+            "h5-g570"
+          ],
+          "sentences": [
+            "h5-l92-s01",
+            "h5-l92-s02",
+            "h5-l92-s03",
+            "h5-l92-s04",
+            "h5-l92-s05",
+            "h5-l92-s06",
+            "h5-l92-s07",
+            "h5-l92-s10",
+            "h5-l92-s11",
+            "h5-l92-s12",
+            "h5-l92-s13",
+            "h5-l92-s14",
+            "h5-l92-s15",
+            "h5-l92-s16",
+            "h5-l92-s19",
+            "h5-l92-s20",
+            "h5-l92-s21",
+            "h5-l92-s22",
+            "h5-l92-s23",
+            "h5-l92-s24",
+            "h5-l92-s25",
+            "h5-l92-s28",
+            "h5-l92-s29",
+            "h5-l92-s30",
+            "h5-l92-s31",
+            "h5-l92-s32",
+            "h5-l92-s33",
+            "h5-l92-s34",
+            "h5-l92-s37",
+            "h5-l92-s38",
+            "h5-l92-s39",
+            "h5-l92-s40",
+            "h5-l92-s42",
+            "h5-l92-s43",
+            "h5-l92-s44",
+            "h5-l92-s45"
+          ],
+          "practice": [
+            "h5-l92-s08",
+            "h5-l92-s09",
+            "h5-l92-s17",
+            "h5-l92-s18",
+            "h5-l92-s26",
+            "h5-l92-s27",
+            "h5-l92-s35",
+            "h5-l92-s36",
+            "h5-l92-s41",
+            "h5-l92-s46"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l92-v01",
+            "h5-l92-v02",
+            "h5-l92-v03",
+            "h5-l92-v04",
+            "h5-l92-v05",
+            "h5-l92-v06",
+            "h5-l92-v07",
+            "h5-l92-v08",
+            "h5-l92-v09",
+            "h5-l92-v10",
+            "h5-l92-v11",
+            "h5-l92-v12",
+            "h5-l92-v13",
+            "h5-l92-v14",
+            "h5-l92-v15",
+            "h5-l92-v16"
+          ],
+          "write": [
+            "臭|chou4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l92-s16",
+              "gap": 3,
+              "wrong": [
+                "抱怨|bao4 yuan4",
+                "客服|ke4 fu2"
+              ]
+            },
+            {
+              "s": "h5-l92-s29",
+              "gap": 3,
+              "wrong": [
+                "客服|ke4 fu2",
+                "抱怨|bao4 yuan4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "抱怨|bao4 yuan4",
+                "客服|ke4 fu2"
+              ],
+              "sentences": [
+                "h5-l92-s01",
+                "h5-l92-s02",
+                "h5-l92-s03",
+                "h5-l92-s04",
+                "h5-l92-s05",
+                "h5-l92-s06",
+                "h5-l92-s07"
+              ],
+              "practice": [
+                "h5-l92-s08",
+                "h5-l92-s09"
+              ]
+            },
+            {
+              "words": [
+                "臭|chou4",
+                "糟|zao1",
+                "糟糕|zao1 gao1"
+              ],
+              "sentences": [
+                "h5-l92-s10",
+                "h5-l92-s11",
+                "h5-l92-s12",
+                "h5-l92-s13",
+                "h5-l92-s14",
+                "h5-l92-s15",
+                "h5-l92-s16"
+              ],
+              "practice": [
+                "h5-l92-s17",
+                "h5-l92-s18"
+              ]
+            },
+            {
+              "words": [
+                "通常|tong1 chang2",
+                "时常|shi2 chang2"
+              ],
+              "grammar": [
+                "h5-g570"
+              ],
+              "sentences": [
+                "h5-l92-s19",
+                "h5-l92-s20",
+                "h5-l92-s21",
+                "h5-l92-s22",
+                "h5-l92-s23",
+                "h5-l92-s24",
+                "h5-l92-s25"
+              ],
+              "practice": [
+                "h5-l92-s26",
+                "h5-l92-s27"
+              ]
+            },
+            {
+              "words": [
+                "处理|chu3 li3",
+                "餐饮|can1 yin3",
+                "单|dan1"
+              ],
+              "sentences": [
+                "h5-l92-s28",
+                "h5-l92-s29",
+                "h5-l92-s30",
+                "h5-l92-s31",
+                "h5-l92-s32",
+                "h5-l92-s33",
+                "h5-l92-s34"
+              ],
+              "practice": [
+                "h5-l92-s35",
+                "h5-l92-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l92-s37",
+                "h5-l92-s38",
+                "h5-l92-s39",
+                "h5-l92-s40"
+              ],
+              "practice": [
+                "h5-l92-s41"
+              ],
+              "variants": [
+                "h5-l92-v01",
+                "h5-l92-v02",
+                "h5-l92-v03",
+                "h5-l92-v04",
+                "h5-l92-v05",
+                "h5-l92-v06",
+                "h5-l92-v07",
+                "h5-l92-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l92-s42",
+                "h5-l92-s43",
+                "h5-l92-s44",
+                "h5-l92-s45"
+              ],
+              "practice": [
+                "h5-l92-s46"
+              ],
+              "variants": [
+                "h5-l92-v09",
+                "h5-l92-v10",
+                "h5-l92-v11",
+                "h5-l92-v12",
+                "h5-l92-v13",
+                "h5-l92-v14",
+                "h5-l92-v15",
+                "h5-l92-v16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st43",
+          "title": "Eine schlechte Bewertung",
+          "goal": "Du liest Haorans Antwort auf eine schlechte Bewertung und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l93",
+          "title": "Die Kontrolle kommt",
+          "goal": "Du kannst über eine Kontrolle sprechen, sagen, was man tun sollte und was schadet, und nach dem Haltbarkeitsdatum fragen.",
+          "scene": "Zwei Kontrolleure kommen in den Laden und finden abgelaufene Ware.",
+          "kind": "neu",
+          "words": [
+            "场所|chang3 suo3",
+            "定期|ding4 qi1",
+            "严肃|yan2 su4",
+            "谨慎|jin3 shen4",
+            "行为|xing2 wei2",
+            "应当|ying1 dang1",
+            "有害|you3 hai4",
+            "危害|wei1 hai4",
+            "过期|guo4 qi1",
+            "保质期|bao3 zhi4 qi1"
+          ],
+          "grammar": [
+            "h5-g571"
+          ],
+          "sentences": [
+            "h5-l93-s01",
+            "h5-l93-s02",
+            "h5-l93-s03",
+            "h5-l93-s04",
+            "h5-l93-s05",
+            "h5-l93-s06",
+            "h5-l93-s07",
+            "h5-l93-s10",
+            "h5-l93-s11",
+            "h5-l93-s12",
+            "h5-l93-s13",
+            "h5-l93-s14",
+            "h5-l93-s15",
+            "h5-l93-s16",
+            "h5-l93-s19",
+            "h5-l93-s20",
+            "h5-l93-s21",
+            "h5-l93-s22",
+            "h5-l93-s23",
+            "h5-l93-s24",
+            "h5-l93-s25",
+            "h5-l93-s28",
+            "h5-l93-s29",
+            "h5-l93-s30",
+            "h5-l93-s31",
+            "h5-l93-s32",
+            "h5-l93-s33",
+            "h5-l93-s36",
+            "h5-l93-s37",
+            "h5-l93-s38",
+            "h5-l93-s39",
+            "h5-l93-s40",
+            "h5-l93-s41",
+            "h5-l93-s42",
+            "h5-l93-s45",
+            "h5-l93-s46",
+            "h5-l93-s47",
+            "h5-l93-s48"
+          ],
+          "practice": [
+            "h5-l93-s08",
+            "h5-l93-s09",
+            "h5-l93-s17",
+            "h5-l93-s18",
+            "h5-l93-s26",
+            "h5-l93-s27",
+            "h5-l93-s34",
+            "h5-l93-s35",
+            "h5-l93-s43",
+            "h5-l93-s44",
+            "h5-l93-s49"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l93-v01",
+            "h5-l93-v02",
+            "h5-l93-v03",
+            "h5-l93-v04",
+            "h5-l93-v05",
+            "h5-l93-v06",
+            "h5-l93-v07",
+            "h5-l93-v08",
+            "h5-l93-v09",
+            "h5-l93-v10",
+            "h5-l93-v11",
+            "h5-l93-v12",
+            "h5-l93-v13"
+          ],
+          "write": [
+            "反映|fan3 ying4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l93-s13",
+              "gap": 4,
+              "wrong": [
+                "场所|chang3 suo3",
+                "定期|ding4 qi1"
+              ]
+            },
+            {
+              "s": "h5-l93-s38",
+              "gap": 7,
+              "wrong": [
+                "有害|you3 hai4",
+                "危害|wei1 hai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "场所|chang3 suo3",
+                "定期|ding4 qi1"
+              ],
+              "sentences": [
+                "h5-l93-s01",
+                "h5-l93-s02",
+                "h5-l93-s03",
+                "h5-l93-s04",
+                "h5-l93-s05",
+                "h5-l93-s06",
+                "h5-l93-s07"
+              ],
+              "practice": [
+                "h5-l93-s08",
+                "h5-l93-s09"
+              ]
+            },
+            {
+              "words": [
+                "严肃|yan2 su4",
+                "谨慎|jin3 shen4"
+              ],
+              "sentences": [
+                "h5-l93-s10",
+                "h5-l93-s11",
+                "h5-l93-s12",
+                "h5-l93-s13",
+                "h5-l93-s14",
+                "h5-l93-s15",
+                "h5-l93-s16"
+              ],
+              "practice": [
+                "h5-l93-s17",
+                "h5-l93-s18"
+              ]
+            },
+            {
+              "words": [
+                "行为|xing2 wei2",
+                "应当|ying1 dang1"
+              ],
+              "grammar": [
+                "h5-g571"
+              ],
+              "sentences": [
+                "h5-l93-s19",
+                "h5-l93-s20",
+                "h5-l93-s21",
+                "h5-l93-s22",
+                "h5-l93-s23",
+                "h5-l93-s24",
+                "h5-l93-s25"
+              ],
+              "practice": [
+                "h5-l93-s26",
+                "h5-l93-s27"
+              ]
+            },
+            {
+              "words": [
+                "有害|you3 hai4",
+                "危害|wei1 hai4"
+              ],
+              "sentences": [
+                "h5-l93-s28",
+                "h5-l93-s29",
+                "h5-l93-s30",
+                "h5-l93-s31",
+                "h5-l93-s32",
+                "h5-l93-s33"
+              ],
+              "practice": [
+                "h5-l93-s34",
+                "h5-l93-s35"
+              ]
+            },
+            {
+              "words": [
+                "过期|guo4 qi1",
+                "保质期|bao3 zhi4 qi1"
+              ],
+              "sentences": [
+                "h5-l93-s36",
+                "h5-l93-s37",
+                "h5-l93-s38",
+                "h5-l93-s39",
+                "h5-l93-s40",
+                "h5-l93-s41",
+                "h5-l93-s42"
+              ],
+              "practice": [
+                "h5-l93-s43",
+                "h5-l93-s44"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l93-s45",
+                "h5-l93-s46",
+                "h5-l93-s47",
+                "h5-l93-s48"
+              ],
+              "practice": [
+                "h5-l93-s49"
+              ],
+              "variants": [
+                "h5-l93-v01",
+                "h5-l93-v02",
+                "h5-l93-v03",
+                "h5-l93-v04",
+                "h5-l93-v05",
+                "h5-l93-v06",
+                "h5-l93-v07",
+                "h5-l93-v08",
+                "h5-l93-v09",
+                "h5-l93-v10",
+                "h5-l93-v11",
+                "h5-l93-v12",
+                "h5-l93-v13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv20",
+          "title": "Die Kontrolleurin",
+          "goal": "Du spielst Lena, sprichst mit der strengen Kontrolleurin und erfährst, was Haoran jetzt tun muss.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l94",
+          "title": "Was steckt drin?",
+          "goal": "Du kannst sagen, was in einem Lebensmittel steckt, über Einweg-Dinge und Müll sprechen und sagen, was man fördern sollte.",
+          "scene": "Haoran prüft alle Zutaten und schafft die Einweg-Strohhalme ab.",
+          "kind": "neu",
+          "words": [
+            "成分|cheng2 fen4",
+            "含有|han2 you3",
+            "含|han2",
+            "含量|han2 liang4",
+            "品|pin3",
+            "一次性|yi2 ci4 xing4",
+            "吸管|xi1 guan3",
+            "回收|hui2 shou1",
+            "随手|sui2 shou3",
+            "提倡|ti2 chang4",
+            "过度|guo4 du4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l94-s01",
+            "h5-l94-s02",
+            "h5-l94-s03",
+            "h5-l94-s04",
+            "h5-l94-s05",
+            "h5-l94-s06",
+            "h5-l94-s07",
+            "h5-l94-s10",
+            "h5-l94-s11",
+            "h5-l94-s12",
+            "h5-l94-s13",
+            "h5-l94-s14",
+            "h5-l94-s15",
+            "h5-l94-s16",
+            "h5-l94-s19",
+            "h5-l94-s20",
+            "h5-l94-s21",
+            "h5-l94-s22",
+            "h5-l94-s23",
+            "h5-l94-s24",
+            "h5-l94-s25",
+            "h5-l94-s28",
+            "h5-l94-s29",
+            "h5-l94-s30",
+            "h5-l94-s31",
+            "h5-l94-s32",
+            "h5-l94-s33",
+            "h5-l94-s34",
+            "h5-l94-s37",
+            "h5-l94-s38",
+            "h5-l94-s39",
+            "h5-l94-s40",
+            "h5-l94-s41",
+            "h5-l94-s42",
+            "h5-l94-s43",
+            "h5-l94-s46",
+            "h5-l94-s47",
+            "h5-l94-s49"
+          ],
+          "practice": [
+            "h5-l94-s08",
+            "h5-l94-s09",
+            "h5-l94-s17",
+            "h5-l94-s18",
+            "h5-l94-s26",
+            "h5-l94-s27",
+            "h5-l94-s35",
+            "h5-l94-s36",
+            "h5-l94-s44",
+            "h5-l94-s45",
+            "h5-l94-s48"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l94-v01",
+            "h5-l94-v02",
+            "h5-l94-v03",
+            "h5-l94-v04",
+            "h5-l94-v05",
+            "h5-l94-v06",
+            "h5-l94-v07",
+            "h5-l94-v08",
+            "h5-l94-v09",
+            "h5-l94-v10"
+          ],
+          "write": [
+            "含有|han2 you3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l94-s12",
+              "gap": 9,
+              "wrong": [
+                "成分|cheng2 fen4",
+                "含有|han2 you3"
+              ]
+            },
+            {
+              "s": "h5-l94-s30",
+              "gap": 5,
+              "wrong": [
+                "吸管|xi1 guan3",
+                "一次性|yi2 ci4 xing4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "成分|cheng2 fen4",
+                "含有|han2 you3",
+                "含|han2"
+              ],
+              "sentences": [
+                "h5-l94-s01",
+                "h5-l94-s02",
+                "h5-l94-s03",
+                "h5-l94-s04",
+                "h5-l94-s05",
+                "h5-l94-s06",
+                "h5-l94-s07"
+              ],
+              "practice": [
+                "h5-l94-s08",
+                "h5-l94-s09"
+              ]
+            },
+            {
+              "words": [
+                "含量|han2 liang4",
+                "品|pin3"
+              ],
+              "sentences": [
+                "h5-l94-s10",
+                "h5-l94-s11",
+                "h5-l94-s12",
+                "h5-l94-s13",
+                "h5-l94-s14",
+                "h5-l94-s15",
+                "h5-l94-s16"
+              ],
+              "practice": [
+                "h5-l94-s17",
+                "h5-l94-s18"
+              ]
+            },
+            {
+              "words": [
+                "一次性|yi2 ci4 xing4",
+                "吸管|xi1 guan3"
+              ],
+              "sentences": [
+                "h5-l94-s19",
+                "h5-l94-s20",
+                "h5-l94-s21",
+                "h5-l94-s22",
+                "h5-l94-s23",
+                "h5-l94-s24",
+                "h5-l94-s25"
+              ],
+              "practice": [
+                "h5-l94-s26",
+                "h5-l94-s27"
+              ]
+            },
+            {
+              "words": [
+                "回收|hui2 shou1",
+                "随手|sui2 shou3"
+              ],
+              "sentences": [
+                "h5-l94-s28",
+                "h5-l94-s29",
+                "h5-l94-s30",
+                "h5-l94-s31",
+                "h5-l94-s32",
+                "h5-l94-s33",
+                "h5-l94-s34"
+              ],
+              "practice": [
+                "h5-l94-s35",
+                "h5-l94-s36"
+              ]
+            },
+            {
+              "words": [
+                "提倡|ti2 chang4",
+                "过度|guo4 du4"
+              ],
+              "sentences": [
+                "h5-l94-s37",
+                "h5-l94-s38",
+                "h5-l94-s39",
+                "h5-l94-s40",
+                "h5-l94-s41",
+                "h5-l94-s42",
+                "h5-l94-s43"
+              ],
+              "practice": [
+                "h5-l94-s44",
+                "h5-l94-s45"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l94-s46",
+                "h5-l94-s47",
+                "h5-l94-s49"
+              ],
+              "practice": [
+                "h5-l94-s48"
+              ],
+              "variants": [
+                "h5-l94-v01",
+                "h5-l94-v02",
+                "h5-l94-v03",
+                "h5-l94-v04",
+                "h5-l94-v05",
+                "h5-l94-v06",
+                "h5-l94-v07",
+                "h5-l94-v08",
+                "h5-l94-v09",
+                "h5-l94-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr20",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Ärger im Netz“, „Die Kontrolle kommt“ und „Was steckt drin?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l95",
+          "title": "Die Strafe",
+          "goal": "Du kannst über eine Strafe und Maßnahmen sprechen, sagen, wie man Fehlern vorbeugt, und mit 万一 für den Fall planen.",
+          "scene": "Haoran muss eine Strafe zahlen und schreibt auf, was er jetzt anders macht.",
+          "kind": "neu",
+          "words": [
+            "处|chu4",
+            "重大|zhong4 da4",
+            "措施|cuo4 shi1",
+            "采取|cai3 qu3",
+            "防止|fang2 zhi3",
+            "预防|yu4 fang2",
+            "避免|bi4 mian3",
+            "应对|ying4 dui4",
+            "必需|bi4 xu1",
+            "需|xu1",
+            "急需|ji2 xu1",
+            "止|zhi3"
+          ],
+          "grammar": [
+            "h5-g572"
+          ],
+          "sentences": [
+            "h5-l95-s01",
+            "h5-l95-s02",
+            "h5-l95-s03",
+            "h5-l95-s04",
+            "h5-l95-s05",
+            "h5-l95-s06",
+            "h5-l95-s07",
+            "h5-l95-s10",
+            "h5-l95-s11",
+            "h5-l95-s12",
+            "h5-l95-s13",
+            "h5-l95-s14",
+            "h5-l95-s15",
+            "h5-l95-s16",
+            "h5-l95-s19",
+            "h5-l95-s20",
+            "h5-l95-s21",
+            "h5-l95-s22",
+            "h5-l95-s23",
+            "h5-l95-s24",
+            "h5-l95-s25",
+            "h5-l95-s28",
+            "h5-l95-s29",
+            "h5-l95-s30",
+            "h5-l95-s31",
+            "h5-l95-s32",
+            "h5-l95-s33",
+            "h5-l95-s34",
+            "h5-l95-s37",
+            "h5-l95-s38",
+            "h5-l95-s39",
+            "h5-l95-s40",
+            "h5-l95-s41",
+            "h5-l95-s42",
+            "h5-l95-s43",
+            "h5-l95-s46",
+            "h5-l95-s47",
+            "h5-l95-s48",
+            "h5-l95-s49"
+          ],
+          "practice": [
+            "h5-l95-s08",
+            "h5-l95-s09",
+            "h5-l95-s17",
+            "h5-l95-s18",
+            "h5-l95-s26",
+            "h5-l95-s27",
+            "h5-l95-s35",
+            "h5-l95-s36",
+            "h5-l95-s44",
+            "h5-l95-s45",
+            "h5-l95-s50"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l95-v01",
+            "h5-l95-v02",
+            "h5-l95-v03",
+            "h5-l95-v04",
+            "h5-l95-v05",
+            "h5-l95-v06",
+            "h5-l95-v07",
+            "h5-l95-v08",
+            "h5-l95-v09",
+            "h5-l95-v10",
+            "h5-l95-v11"
+          ],
+          "write": [
+            "防止|fang2 zhi3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l95-s14",
+              "gap": 4,
+              "wrong": [
+                "重大|zhong4 da4",
+                "质量|zhi4 liang4"
+              ]
+            },
+            {
+              "s": "h5-l95-s28",
+              "gap": 12,
+              "wrong": [
+                "采取|cai3 qu3",
+                "预防|yu4 fang2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "处|chu4",
+                "重大|zhong4 da4"
+              ],
+              "sentences": [
+                "h5-l95-s01",
+                "h5-l95-s02",
+                "h5-l95-s03",
+                "h5-l95-s04",
+                "h5-l95-s05",
+                "h5-l95-s06",
+                "h5-l95-s07"
+              ],
+              "practice": [
+                "h5-l95-s08",
+                "h5-l95-s09"
+              ]
+            },
+            {
+              "words": [
+                "措施|cuo4 shi1",
+                "采取|cai3 qu3"
+              ],
+              "sentences": [
+                "h5-l95-s10",
+                "h5-l95-s11",
+                "h5-l95-s12",
+                "h5-l95-s13",
+                "h5-l95-s14",
+                "h5-l95-s15",
+                "h5-l95-s16"
+              ],
+              "practice": [
+                "h5-l95-s17",
+                "h5-l95-s18"
+              ]
+            },
+            {
+              "words": [
+                "防止|fang2 zhi3",
+                "预防|yu4 fang2"
+              ],
+              "sentences": [
+                "h5-l95-s19",
+                "h5-l95-s20",
+                "h5-l95-s21",
+                "h5-l95-s22",
+                "h5-l95-s23",
+                "h5-l95-s24",
+                "h5-l95-s25"
+              ],
+              "practice": [
+                "h5-l95-s26",
+                "h5-l95-s27"
+              ]
+            },
+            {
+              "words": [
+                "避免|bi4 mian3",
+                "应对|ying4 dui4"
+              ],
+              "grammar": [
+                "h5-g572"
+              ],
+              "sentences": [
+                "h5-l95-s28",
+                "h5-l95-s29",
+                "h5-l95-s30",
+                "h5-l95-s31",
+                "h5-l95-s32",
+                "h5-l95-s33",
+                "h5-l95-s34"
+              ],
+              "practice": [
+                "h5-l95-s35",
+                "h5-l95-s36"
+              ]
+            },
+            {
+              "words": [
+                "必需|bi4 xu1",
+                "需|xu1",
+                "急需|ji2 xu1",
+                "止|zhi3"
+              ],
+              "sentences": [
+                "h5-l95-s37",
+                "h5-l95-s38",
+                "h5-l95-s39",
+                "h5-l95-s40",
+                "h5-l95-s41",
+                "h5-l95-s42",
+                "h5-l95-s43"
+              ],
+              "practice": [
+                "h5-l95-s44",
+                "h5-l95-s45"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l95-s46",
+                "h5-l95-s47",
+                "h5-l95-s48",
+                "h5-l95-s49"
+              ],
+              "practice": [
+                "h5-l95-s50"
+              ],
+              "variants": [
+                "h5-l95-v01",
+                "h5-l95-v02",
+                "h5-l95-v03",
+                "h5-l95-v04",
+                "h5-l95-v05",
+                "h5-l95-v06",
+                "h5-l95-v07",
+                "h5-l95-v08",
+                "h5-l95-v09",
+                "h5-l95-v10",
+                "h5-l95-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st20",
+          "title": "Der Zettel an der Wand",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l96",
+          "title": "Besser als vorher",
+          "goal": "Du kannst sagen, was gründlich verbessert wurde, was nötig und angemessen ist, und 如果 und 万一 unterscheiden.",
+          "scene": "Drei Wochen später ist der Laden sauberer als je zuvor.",
+          "kind": "neu",
+          "words": [
+            "彻底|che4 di3",
+            "搞|gao3",
+            "改进|gai3 jin4",
+            "改善|gai3 shan4",
+            "完善|wan2 shan4",
+            "必要|bi4 yao4",
+            "适当|shi4 dang4",
+            "配|pei4",
+            "缓解|huan3 jie3",
+            "近期|jin4 qi1"
+          ],
+          "grammar": [
+            "h5-g573"
+          ],
+          "sentences": [
+            "h5-l96-s01",
+            "h5-l96-s02",
+            "h5-l96-s03",
+            "h5-l96-s04",
+            "h5-l96-s05",
+            "h5-l96-s06",
+            "h5-l96-s07",
+            "h5-l96-s10",
+            "h5-l96-s11",
+            "h5-l96-s12",
+            "h5-l96-s13",
+            "h5-l96-s14",
+            "h5-l96-s15",
+            "h5-l96-s16",
+            "h5-l96-s19",
+            "h5-l96-s20",
+            "h5-l96-s21",
+            "h5-l96-s22",
+            "h5-l96-s23",
+            "h5-l96-s24",
+            "h5-l96-s25",
+            "h5-l96-s28",
+            "h5-l96-s29",
+            "h5-l96-s30",
+            "h5-l96-s31",
+            "h5-l96-s32",
+            "h5-l96-s33",
+            "h5-l96-s34",
+            "h5-l96-s37",
+            "h5-l96-s38",
+            "h5-l96-s39",
+            "h5-l96-s40",
+            "h5-l96-s41",
+            "h5-l96-s42",
+            "h5-l96-s43",
+            "h5-l96-s45",
+            "h5-l96-s46",
+            "h5-l96-s50",
+            "h5-l96-s47",
+            "h5-l96-s48"
+          ],
+          "practice": [
+            "h5-l96-s08",
+            "h5-l96-s09",
+            "h5-l96-s17",
+            "h5-l96-s18",
+            "h5-l96-s26",
+            "h5-l96-s27",
+            "h5-l96-s35",
+            "h5-l96-s36",
+            "h5-l96-s44",
+            "h5-l96-s49"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l96-v01",
+            "h5-l96-v02",
+            "h5-l96-v03",
+            "h5-l96-v04",
+            "h5-l96-v05",
+            "h5-l96-v06",
+            "h5-l96-v07",
+            "h5-l96-v08",
+            "h5-l96-v09",
+            "h5-l96-v10",
+            "h5-l96-v11"
+          ],
+          "write": [
+            "搞|gao3"
+          ],
+          "drills": [
+            {
+              "s": "h5-l96-s13",
+              "gap": 7,
+              "wrong": [
+                "彻底|che4 di3",
+                "搞|gao3"
+              ]
+            },
+            {
+              "s": "h5-l96-s28",
+              "gap": 5,
+              "wrong": [
+                "完善|wan2 shan4",
+                "必要|bi4 yao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "彻底|che4 di3",
+                "搞|gao3"
+              ],
+              "sentences": [
+                "h5-l96-s01",
+                "h5-l96-s02",
+                "h5-l96-s03",
+                "h5-l96-s04",
+                "h5-l96-s05",
+                "h5-l96-s06",
+                "h5-l96-s07"
+              ],
+              "practice": [
+                "h5-l96-s08",
+                "h5-l96-s09"
+              ]
+            },
+            {
+              "words": [
+                "改进|gai3 jin4",
+                "改善|gai3 shan4"
+              ],
+              "sentences": [
+                "h5-l96-s10",
+                "h5-l96-s11",
+                "h5-l96-s12",
+                "h5-l96-s13",
+                "h5-l96-s14",
+                "h5-l96-s15",
+                "h5-l96-s16"
+              ],
+              "practice": [
+                "h5-l96-s17",
+                "h5-l96-s18"
+              ]
+            },
+            {
+              "words": [
+                "完善|wan2 shan4",
+                "必要|bi4 yao4"
+              ],
+              "sentences": [
+                "h5-l96-s19",
+                "h5-l96-s20",
+                "h5-l96-s21",
+                "h5-l96-s22",
+                "h5-l96-s23",
+                "h5-l96-s24",
+                "h5-l96-s25"
+              ],
+              "practice": [
+                "h5-l96-s26",
+                "h5-l96-s27"
+              ]
+            },
+            {
+              "words": [
+                "适当|shi4 dang4",
+                "配|pei4",
+                "缓解|huan3 jie3"
+              ],
+              "sentences": [
+                "h5-l96-s28",
+                "h5-l96-s29",
+                "h5-l96-s30",
+                "h5-l96-s31",
+                "h5-l96-s32",
+                "h5-l96-s33",
+                "h5-l96-s34"
+              ],
+              "practice": [
+                "h5-l96-s35",
+                "h5-l96-s36"
+              ]
+            },
+            {
+              "words": [
+                "近期|jin4 qi1"
+              ],
+              "grammar": [
+                "h5-g573"
+              ],
+              "sentences": [
+                "h5-l96-s37",
+                "h5-l96-s38",
+                "h5-l96-s39",
+                "h5-l96-s40",
+                "h5-l96-s41",
+                "h5-l96-s42",
+                "h5-l96-s43"
+              ],
+              "practice": [
+                "h5-l96-s44"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l96-s45",
+                "h5-l96-s46",
+                "h5-l96-s50",
+                "h5-l96-s47",
+                "h5-l96-s48"
+              ],
+              "practice": [
+                "h5-l96-s49"
+              ],
+              "variants": [
+                "h5-l96-v01",
+                "h5-l96-v02",
+                "h5-l96-v03",
+                "h5-l96-v04",
+                "h5-l96-v05",
+                "h5-l96-v06",
+                "h5-l96-v07",
+                "h5-l96-v08",
+                "h5-l96-v09",
+                "h5-l96-v10",
+                "h5-l96-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc20",
+          "title": "Strohhalme aus Papier",
+          "goal": "Du hörst, warum Haorans Laden keine Strohhalme mehr ausgibt, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t20",
+          "title": "Test: Die Kontrolle",
+          "goal": "Du zeigst, dass du über Beschwerden, Kontrollen, Zutaten, Maßnahmen und Verbesserungen sprechen und 通常, 时常 und 万一 nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l92-s02",
+            "h5-l92-s05",
+            "h5-l92-s12",
+            "h5-l92-s19",
+            "h5-l92-s20",
+            "h5-l92-s28",
+            "h5-l92-s33",
+            "h5-l92-s42",
+            "h5-l93-s03",
+            "h5-l93-s07",
+            "h5-l93-s13",
+            "h5-l93-s22",
+            "h5-l93-s24",
+            "h5-l93-s30",
+            "h5-l93-s38",
+            "h5-l93-s40",
+            "h5-l94-s04",
+            "h5-l94-s11",
+            "h5-l94-s13",
+            "h5-l94-s20",
+            "h5-l94-s25",
+            "h5-l94-s32",
+            "h5-l94-s37",
+            "h5-l94-s40",
+            "h5-l95-s04",
+            "h5-l95-s12",
+            "h5-l95-s19",
+            "h5-l95-s22",
+            "h5-l95-s29",
+            "h5-l95-s34",
+            "h5-l95-s38",
+            "h5-l95-s41",
+            "h5-l96-s02",
+            "h5-l96-s11",
+            "h5-l96-s14",
+            "h5-l96-s20",
+            "h5-l96-s23",
+            "h5-l96-s30",
+            "h5-l96-s33",
+            "h5-l96-s41"
+          ],
+          "write": [
+            "臭|chou4",
+            "反映|fan3 ying4",
+            "含有|han2 you3",
+            "防止|fang2 zhi3",
+            "搞|gao3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l92-s02",
+                "h5-l92-s05",
+                "h5-l92-s12",
+                "h5-l92-s19",
+                "h5-l92-s20",
+                "h5-l92-s28",
+                "h5-l92-s33",
+                "h5-l92-s42"
+              ]
+            },
+            {
+              "review": [
+                "h5-l93-s03",
+                "h5-l93-s07",
+                "h5-l93-s13",
+                "h5-l93-s22",
+                "h5-l93-s24",
+                "h5-l93-s30",
+                "h5-l93-s38",
+                "h5-l93-s40"
+              ]
+            },
+            {
+              "review": [
+                "h5-l94-s04",
+                "h5-l94-s11",
+                "h5-l94-s13",
+                "h5-l94-s20",
+                "h5-l94-s25",
+                "h5-l94-s32",
+                "h5-l94-s37",
+                "h5-l94-s40"
+              ]
+            },
+            {
+              "review": [
+                "h5-l95-s04",
+                "h5-l95-s12",
+                "h5-l95-s19",
+                "h5-l95-s22",
+                "h5-l95-s29",
+                "h5-l95-s34",
+                "h5-l95-s38",
+                "h5-l95-s41"
+              ]
+            },
+            {
+              "review": [
+                "h5-l96-s02",
+                "h5-l96-s11",
+                "h5-l96-s14",
+                "h5-l96-s20",
+                "h5-l96-s23",
+                "h5-l96-s30",
+                "h5-l96-s33",
+                "h5-l96-s41"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv20-zeichen",
+          "after": "h5-cv20"
+        },
+        {
+          "id": "h5-u20-zeichen",
+          "after": "h5-pc20"
+        }
+      ]
     }
   ]
 }

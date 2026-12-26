@@ -19862,6 +19862,1070 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv20",
+      "title": "Die Kontrolleurin",
+      "scene": "Die strenge Kontrolleurin hat in Haorans Kühlschrank einen abgelaufenen Joghurt gefunden.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "nvshi": {
+          "name": "女士",
+          "de": "die Kontrolleurin",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "mashifu": {
+          "name": "马师傅",
+          "de": "Meister Ma",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv20-01",
+          "who": "nvshi",
+          "zh": "冰箱检查完了。这瓶酸奶已经过期三天了，是谁的？",
+          "words": [
+            "冰箱|bing1 xiang1",
+            "检查|jian3 cha2",
+            "完|wan2",
+            "了|le5",
+            "这|zhe4",
+            "瓶|ping2",
+            "酸奶|suan1 nai3",
+            "已经|yi3 jing1",
+            "过期|guo4 qi1",
+            "三|san1",
+            "天|tian1",
+            "了|le5",
+            "是|shi4",
+            "谁|shei2",
+            "的|de5"
+          ],
+          "spoken": "bing1 xiang1/jian3 cha2/wan2/le5 . zhe4/ping2/suan1 nai2/yi3 jing1/guo4 qi1/san1/tian1/le5 , shi4/shei2/de5 ?",
+          "de": "Der Kühlschrank ist fertig kontrolliert. Dieser Joghurt ist seit drei Tagen abgelaufen. Wem gehört er?",
+          "lit": "Der Kühlschrank ist fertig geprüft. Diese Flasche Joghurt ist schon drei Tage abgelaufen, wessen ist sie?"
+        },
+        {
+          "id": "h5-cv20-02",
+          "who": "haoran",
+          "zh": "是我的……是我自己喝的，不是卖给顾客的。",
+          "words": [
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "是|shi4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "喝|he1",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "卖|mai4",
+            "给|gei3",
+            "顾客|gu4 ke4",
+            "的|de5"
+          ],
+          "spoken": "shi4/wo3/de5/shi4/wo3/zi4 ji3/he1/de5 , bu2/shi4/mai4/gei3/gu4 ke4/de5 .",
+          "de": "Meiner … Den trinke ich selbst, er ist nicht für die Kunden.",
+          "lit": "Er ist meiner … Ich trinke ihn selbst, er wird nicht an Kunden verkauft."
+        },
+        {
+          "id": "h5-cv20-03",
+          "who": "lena",
+          "zh": "您好，我是浩然的朋友。这瓶酸奶真的是他自己的，店里不卖酸奶。",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "朋友|peng2 you5",
+            "这|zhe4",
+            "瓶|ping2",
+            "酸奶|suan1 nai3",
+            "真|zhen1",
+            "的|de5",
+            "是|shi4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "不|bu4",
+            "卖|mai4",
+            "酸奶|suan1 nai3"
+          ],
+          "spoken": "nin2/hao3 , wo3/shi4/hao4 ran2/de5/peng2 you5 . zhe4/ping2/suan1 nai3/zhen1/de5/shi4/ta1/zi4 ji3/de5 , dian4/li5/bu2/mai4/suan1 nai3 .",
+          "de": "Guten Tag, ich bin eine Freundin von Haoran. Der Joghurt gehört wirklich ihm, der Laden verkauft keinen Joghurt.",
+          "lit": "Guten Tag, ich bin Haorans Freundin. Diese Flasche Joghurt ist wirklich seine eigene, im Laden wird kein Joghurt verkauft.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您好，这瓶酸奶还没有过期，您看错了。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "这|zhe4",
+                  "瓶|ping2",
+                  "酸奶|suan1 nai3",
+                  "还|hai2",
+                  "没有|mei2 you3",
+                  "过期|guo4 qi1",
+                  "您|nin2",
+                  "看|kan4",
+                  "错|cuo4",
+                  "了|le5"
+                ],
+                "spoken": "nin2/hao3 , zhe4/ping2/suan1 nai3/hai2/mei2 you3/guo4 qi1 , nin2/kan4/cuo4/le5 .",
+                "de": "Guten Tag, der Joghurt ist noch gar nicht abgelaufen, Sie haben sich verlesen.",
+                "why": "Er ist ja wirklich drei Tage abgelaufen."
+              },
+              {
+                "zh": "您好，店里的酸奶卖得特别好。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "店|dian4",
+                  "里|li3",
+                  "的|de5",
+                  "酸奶|suan1 nai3",
+                  "卖|mai4",
+                  "得|de5",
+                  "特别|te4 bie2",
+                  "好|hao3"
+                ],
+                "spoken": "nin2/hao3 , dian4/li5/de5/suan1 nai3/mai4/de5/te4 bie2/hao3 .",
+                "de": "Guten Tag, der Joghurt im Laden verkauft sich besonders gut.",
+                "why": "Der Laden verkauft gar keinen Joghurt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv20-04",
+          "who": "nvshi",
+          "zh": "是谁的都一样。卖吃的场所，冰箱里不能放过期的东西。",
+          "words": [
+            "是|shi4",
+            "谁|shei2",
+            "的|de5",
+            "都|dou1",
+            "一样|yi2 yang4",
+            "卖|mai4",
+            "吃|chi1",
+            "的|de5",
+            "场所|chang3 suo3",
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "不|bu4",
+            "能|neng2",
+            "放|fang4",
+            "过期|guo4 qi1",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "shi4/shei2/de5/dou1/yi2 yang4 . mai4/chi1/de5/chang2 suo3 , bing1 xiang1/li3/bu4/neng2/fang4/guo4 qi1/de5/dong1 xi5 .",
+          "de": "Ganz gleich, wem er gehört. In einem Laden, der Essen verkauft, darf nichts Abgelaufenes im Kühlschrank stehen.",
+          "lit": "Wessen es ist, ist alles gleich. An Orten, wo man Essen verkauft, darf man im Kühlschrank keine abgelaufenen Sachen hinstellen."
+        },
+        {
+          "id": "h5-cv20-05",
+          "who": "lena",
+          "zh": "我明白了。那以后他自己的东西应当放在哪儿？",
+          "words": [
+            "我|wo3",
+            "明白|ming2 bai5",
+            "了|le5",
+            "那|na4",
+            "以后|yi3 hou4",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "应当|ying1 dang1",
+            "放|fang4",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "wo3/ming2 bai5/le5 . na4/yi3 hou4/ta1/zi4 ji3/de5/dong1 xi5/ying1 dang1/fang4/zai4/na3 r5 ?",
+          "de": "Verstehe. Wo sollen seine eigenen Sachen dann künftig hin?",
+          "lit": "Ich habe verstanden. Wo sollen dann künftig seine eigenen Sachen hingestellt werden?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我明白了。那以后他每天喝两瓶酸奶，可以吗？",
+                "words": [
+                  "我|wo3",
+                  "明白|ming2 bai5",
+                  "了|le5",
+                  "那|na4",
+                  "以后|yi3 hou4",
+                  "他|ta1",
+                  "每|mei3",
+                  "天|tian1",
+                  "喝|he1",
+                  "两|liang3",
+                  "瓶|ping2",
+                  "酸奶|suan1 nai3",
+                  "可以|ke3 yi3",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/ming2 bai5/le5 . na4/yi3 hou4/ta1/mei3/tian1/he1/liang3/ping2/suan1 nai3 , ke2 yi3/ma5 ?",
+                "de": "Verstehe. Darf er dann künftig jeden Tag zwei Joghurts trinken?",
+                "why": "Um seinen Joghurtkonsum geht es nicht."
+              },
+              {
+                "zh": "我明白了。那冰箱以后就不用洗了吧？",
+                "words": [
+                  "我|wo3",
+                  "明白|ming2 bai5",
+                  "了|le5",
+                  "那|na4",
+                  "冰箱|bing1 xiang1",
+                  "以后|yi3 hou4",
+                  "就|jiu4",
+                  "不用|bu2 yong4",
+                  "洗|xi3",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/ming2 bai5/le5 . na4/bing1 xiang1/yi3 hou4/jiu4/bu2 yong4/xi3/le5/ba5 ?",
+                "de": "Verstehe. Dann muss man den Kühlschrank künftig ja nicht mehr putzen?",
+                "why": "Das ist das Gegenteil von dem, was sie will."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv20-06",
+          "who": "nvshi",
+          "zh": "最好放在别的地方。厨房的冰箱只能放做包子用的东西。",
+          "words": [
+            "最好|zui4 hao3",
+            "放|fang4",
+            "在|zai4",
+            "别的|bie2 de5",
+            "地方|di4 fang5",
+            "厨房|chu2 fang2",
+            "的|de5",
+            "冰箱|bing1 xiang1",
+            "只能|zhi3 neng2",
+            "放|fang4",
+            "做|zuo4",
+            "包子|bao1 zi5",
+            "用|yong4",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "zui4 hao3/fang4/zai4/bie2 de5/di4 fang5 . chu2 fang2/de5/bing1 xiang1/zhi3 neng2/fang4/zuo4/bao1 zi5/yong4/de5/dong1 xi5 .",
+          "de": "Am besten woanders. In den Kühlschrank der Küche gehört nur, was man für die Baozi braucht.",
+          "lit": "Am besten an einen anderen Ort. Der Küchenkühlschrank darf nur Sachen enthalten, die man zum Baozi-Machen benutzt."
+        },
+        {
+          "id": "h5-cv20-07",
+          "who": "mashifu",
+          "zh": "我们的肉和菜都是每天早上新买的，从来不放很久。",
+          "words": [
+            "我们|wo3 men5",
+            "的|de5",
+            "肉|rou4",
+            "和|he2",
+            "菜|cai4",
+            "都|dou1",
+            "是|shi4",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "新|xin1",
+            "买|mai3",
+            "的|de5",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "放|fang4",
+            "很|hen3",
+            "久|jiu3"
+          ],
+          "spoken": "wo3 men5/de5/rou4/he2/cai4/dou1/shi4/mei3/tian1/zao3 shang5/xin1/mai3/de5 , cong2 lai2/bu2/fang4/hen2/jiu3 .",
+          "de": "Fleisch und Gemüse kaufen wir jeden Morgen frisch, wir lagern nie lange.",
+          "lit": "Unser Fleisch und Gemüse sind alle jeden Morgen neu gekauft, wir lassen sie nie lange liegen."
+        },
+        {
+          "id": "h5-cv20-08",
+          "who": "nvshi",
+          "zh": "这个我看到了，厨房很干净。可是酸奶的问题，我们也得写下来。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "看|kan4",
+            "到|dao4",
+            "了|le5",
+            "厨房|chu2 fang2",
+            "很|hen3",
+            "干净|gan1 jing4",
+            "可是|ke3 shi4",
+            "酸奶|suan1 nai3",
+            "的|de5",
+            "问题|wen4 ti2",
+            "我们|wo3 men5",
+            "也|ye3",
+            "得|dei3",
+            "写|xie3",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "zhe4 ge5/wo3/kan4/dao4/le5 , chu2 fang2/hen3/gan1 jing4 . ke3 shi4/suan1 nai3/de5/wen4 ti2 , wo3 men5/ye2/dei2/xie3/xia4 lai5 .",
+          "de": "Das habe ich gesehen, die Küche ist sehr sauber. Aber den Joghurt müssen wir trotzdem aufschreiben.",
+          "lit": "Das habe ich gesehen, die Küche ist sehr sauber. Aber das Problem mit dem Joghurt müssen wir auch aufschreiben."
+        },
+        {
+          "id": "h5-cv20-09",
+          "who": "lena",
+          "zh": "您写下来以后，会怎么样？他的店会关门吗？",
+          "words": [
+            "您|nin2",
+            "写|xie3",
+            "下来|xia4 lai2",
+            "以后|yi3 hou4",
+            "会|hui4",
+            "怎么样|zen3 me5 yang4",
+            "他|ta1",
+            "的|de5",
+            "店|dian4",
+            "会|hui4",
+            "关|guan1",
+            "门|men2",
+            "吗|ma5"
+          ],
+          "spoken": "nin2/xie3/xia4 lai5/yi3 hou4 , hui4/zen3 me5 yang4 ? ta1/de5/dian4/hui4/guan1/men2/ma5 ?",
+          "de": "Und was passiert, wenn Sie es aufgeschrieben haben? Muss sein Laden schließen?",
+          "lit": "Nachdem Sie es aufgeschrieben haben, wie wird es dann? Wird sein Laden zumachen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您写下来以后，能给我看看您的本子吗？我想学写汉字。",
+                "words": [
+                  "您|nin2",
+                  "写|xie3",
+                  "下来|xia4 lai2",
+                  "以后|yi3 hou4",
+                  "能|neng2",
+                  "给|gei3",
+                  "我|wo3",
+                  "看看|kan4 kan5",
+                  "您|nin2",
+                  "的|de5",
+                  "本子|ben3 zi5",
+                  "吗|ma5",
+                  "我|wo3",
+                  "想|xiang3",
+                  "学|xue2",
+                  "写|xie3",
+                  "汉字|han4 zi4"
+                ],
+                "spoken": "nin2/xie3/xia4 lai5/yi3 hou4 , neng2/gei2/wo3/kan4 kan5/nin2/de5/ben3 zi5/ma5 ? wo2/xiang3/xue2/xie3/han4 zi4 .",
+                "de": "Wenn Sie es aufgeschrieben haben, darf ich Ihr Heft sehen? Ich will Zeichen schreiben lernen.",
+                "why": "Jetzt geht es um die Folgen für den Laden."
+              },
+              {
+                "zh": "您写下来以后，就请回家吧。",
+                "words": [
+                  "您|nin2",
+                  "写|xie3",
+                  "下来|xia4 lai2",
+                  "以后|yi3 hou4",
+                  "就|jiu4",
+                  "请|qing3",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "nin2/xie3/xia4 lai5/yi3 hou4 , jiu4/qing3/hui2/jia1/ba5 .",
+                "de": "Wenn Sie es aufgeschrieben haben, gehen Sie bitte nach Hause.",
+                "why": "So unhöflich spricht Lena nicht mit der Kontrolleurin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv20-10",
+          "who": "nvshi",
+          "zh": "不会关门。这个问题不算很大，可是我们要严肃处理。",
+          "words": [
+            "不|bu4",
+            "会|hui4",
+            "关|guan1",
+            "门|men2",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "不|bu4",
+            "算|suan4",
+            "很|hen3",
+            "大|da4",
+            "可是|ke3 shi4",
+            "我们|wo3 men5",
+            "要|yao4",
+            "严肃|yan2 su4",
+            "处理|chu3 li3"
+          ],
+          "spoken": "bu2/hui4/guan1/men2 . zhe4 ge5/wen4 ti2/bu2/suan4/hen3/da4 , ke3 shi4/wo3 men5/yao4/yan2 su4/chu2 li3 .",
+          "de": "Er muss nicht schließen. Das ist kein großes Problem, aber wir nehmen es ernst.",
+          "lit": "Er wird nicht zumachen. Dieses Problem zählt nicht als sehr groß, aber wir wollen es ernsthaft behandeln."
+        },
+        {
+          "id": "h5-cv20-11",
+          "who": "haoran",
+          "zh": "那位顾客反映的包子的问题呢？",
+          "words": [
+            "那|na4",
+            "位|wei4",
+            "顾客|gu4 ke4",
+            "反映|fan3 ying4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "的|de5",
+            "问题|wen4 ti2",
+            "呢|ne5"
+          ],
+          "spoken": "na4/wei4/gu4 ke4/fan3 ying4/de5/bao1 zi5/de5/wen4 ti2/ne5 ?",
+          "de": "Und die Sache mit den Baozi, die der Kunde gemeldet hat?",
+          "lit": "Und das Problem mit den Baozi, das jener Kunde gemeldet hat?"
+        },
+        {
+          "id": "h5-cv20-12",
+          "who": "nvshi",
+          "zh": "那一单我们也看了。夏天这么热，包子在门口放四个小时，对顾客的健康有害。",
+          "words": [
+            "那|na4",
+            "一|yi1",
+            "单|dan1",
+            "我们|wo3 men5",
+            "也|ye3",
+            "看|kan4",
+            "了|le5",
+            "夏天|xia4 tian1",
+            "这么|zhe4 me5",
+            "热|re4",
+            "包子|bao1 zi5",
+            "在|zai4",
+            "门口|men2 kou3",
+            "放|fang4",
+            "四|si4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "对|dui4",
+            "顾客|gu4 ke4",
+            "的|de5",
+            "健康|jian4 kang1",
+            "有害|you3 hai4"
+          ],
+          "spoken": "na4/yi4/dan1/wo3 men5/ye3/kan4/le5 . xia4 tian1/zhe4 me5/re4 , bao1 zi5/zai4/men2 kou3/fang4/si4/ge5/xiao3 shi2 , dui4/gu4 ke4/de5/jian4 kang1/you3 hai4 .",
+          "de": "Die Bestellung haben wir uns auch angesehen. Bei dieser Sommerhitze vier Stunden vor der Tür, das schadet der Gesundheit des Kunden.",
+          "lit": "Jene Bestellung haben wir auch angeschaut. Im Sommer so heiß, Baozi an der Tür vier Stunden liegen lassen, ist für die Gesundheit der Kunden schädlich."
+        },
+        {
+          "id": "h5-cv20-13",
+          "who": "lena",
+          "zh": "所以以后顾客不在家，应当先给他们打电话，对吗？",
+          "words": [
+            "所以|suo3 yi3",
+            "以后|yi3 hou4",
+            "顾客|gu4 ke4",
+            "不|bu4",
+            "在|zai4",
+            "家|jia1",
+            "应当|ying1 dang1",
+            "先|xian1",
+            "给|gei3",
+            "他们|ta1 men5",
+            "打电话|da3 dian4 hua4",
+            "对|dui4",
+            "吗|ma5"
+          ],
+          "spoken": "suo2 yi2/yi3 hou4/gu4 ke4/bu2/zai4/jia1 , ying1 dang1/xian1/gei3/ta1 men5/da3 dian4 hua4 , dui4/ma5 ?",
+          "de": "Wenn ein Kunde künftig nicht zu Hause ist, sollte man ihn also zuerst anrufen, oder?",
+          "lit": "Also wenn künftig Kunden nicht zu Hause sind, soll man ihnen zuerst einen Anruf machen, richtig?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "所以以后顾客不在家，就把包子放在门口，对吗？",
+                "words": [
+                  "所以|suo3 yi3",
+                  "以后|yi3 hou4",
+                  "顾客|gu4 ke4",
+                  "不|bu4",
+                  "在|zai4",
+                  "家|jia1",
+                  "就|jiu4",
+                  "把|ba3",
+                  "包子|bao1 zi5",
+                  "放|fang4",
+                  "在|zai4",
+                  "门口|men2 kou3",
+                  "对|dui4",
+                  "吗|ma5"
+                ],
+                "spoken": "suo2 yi2/yi3 hou4/gu4 ke4/bu2/zai4/jia1 , jiu4/ba3/bao1 zi5/fang4/zai4/men2 kou3 , dui4/ma5 ?",
+                "de": "Wenn ein Kunde künftig nicht zu Hause ist, stellt man die Baozi also vor die Tür, oder?",
+                "why": "Genau das war der Fehler."
+              },
+              {
+                "zh": "所以以后夏天就不卖包子了，对吗？",
+                "words": [
+                  "所以|suo3 yi3",
+                  "以后|yi3 hou4",
+                  "夏天|xia4 tian1",
+                  "就|jiu4",
+                  "不|bu4",
+                  "卖|mai4",
+                  "包子|bao1 zi5",
+                  "了|le5",
+                  "对|dui4",
+                  "吗|ma5"
+                ],
+                "spoken": "suo2 yi2/yi3 hou4/xia4 tian1/jiu4/bu2/mai4/bao1 zi5/le5 , dui4/ma5 ?",
+                "de": "Im Sommer verkauft man künftig also keine Baozi mehr, oder?",
+                "why": "Das hat niemand verlangt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv20-14",
+          "who": "nvshi",
+          "zh": "对。做餐饮，什么时候都要谨慎。",
+          "words": [
+            "对|dui4",
+            "做|zuo4",
+            "餐饮|can1 yin3",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "都|dou1",
+            "要|yao4",
+            "谨慎|jin3 shen4"
+          ],
+          "spoken": "dui4 . zuo4/can1 yin3 , shen2 me5/shi2 hou5/dou1/yao4/jin3 shen4 .",
+          "de": "Richtig. In der Gastronomie muss man immer vorsichtig sein.",
+          "lit": "Richtig. Wer Gastronomie macht, muss zu jeder Zeit umsichtig sein."
+        },
+        {
+          "id": "h5-cv20-15",
+          "who": "lena",
+          "zh": "门口那张笑脸呢？还能留着吗？",
+          "words": [
+            "门口|men2 kou3",
+            "那|na4",
+            "张|zhang1",
+            "笑|xiao4",
+            "脸|lian3",
+            "呢|ne5",
+            "还|hai2",
+            "能|neng2",
+            "留|liu2",
+            "着|zhe5",
+            "吗|ma5"
+          ],
+          "spoken": "men2 kou3/na4/zhang1/xiao4/lian3/ne5 ? hai2/neng2/liu2/zhe5/ma5 ?",
+          "de": "Und das lachende Gesicht an der Tür? Darf es bleiben?",
+          "lit": "Und jenes lachende Gesicht an der Tür? Kann es noch bleiben?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "门口那张笑脸是谁画的？画得真好看。",
+                "words": [
+                  "门口|men2 kou3",
+                  "那|na4",
+                  "张|zhang1",
+                  "笑|xiao4",
+                  "脸|lian3",
+                  "是|shi4",
+                  "谁|shei2",
+                  "画|hua4",
+                  "的|de5",
+                  "画|hua4",
+                  "得|de5",
+                  "真|zhen1",
+                  "好看|hao3 kan4"
+                ],
+                "spoken": "men2 kou3/na4/zhang1/xiao4/lian3/shi4/shei2/hua4/de5 ? hua4/de5/zhen1/hao3 kan4 .",
+                "de": "Wer hat das lachende Gesicht an der Tür gemalt? Es ist wirklich schön.",
+                "why": "Es ist das Schild der Behörde, kein Bild."
+              },
+              {
+                "zh": "门口那张笑脸，我们自己换一张吧。",
+                "words": [
+                  "门口|men2 kou3",
+                  "那|na4",
+                  "张|zhang1",
+                  "笑|xiao4",
+                  "脸|lian3",
+                  "我们|wo3 men5",
+                  "自己|zi4 ji3",
+                  "换|huan4",
+                  "一|yi1",
+                  "张|zhang1",
+                  "吧|ba5"
+                ],
+                "spoken": "men2 kou3/na4/zhang1/xiao4/lian3 , wo3 men5/zi4 ji3/huan4/yi4/zhang1/ba5 .",
+                "de": "Das lachende Gesicht an der Tür tauschen wir einfach selbst aus.",
+                "why": "Das Schild darf der Laden nicht selbst ändern."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv20-16",
+          "who": "nvshi",
+          "zh": "结果过几天会通知你们。到时候问题都改好了，我们还会再来看看。",
+          "words": [
+            "结果|jie2 guo3",
+            "过|guo4",
+            "几|ji3",
+            "天|tian1",
+            "会|hui4",
+            "通知|tong1 zhi1",
+            "你们|ni3 men5",
+            "到|dao4",
+            "时候|shi2 hou5",
+            "问题|wen4 ti2",
+            "都|dou1",
+            "改|gai3",
+            "好|hao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "还|hai2",
+            "会|hui4",
+            "再|zai4",
+            "来|lai2",
+            "看看|kan4 kan5"
+          ],
+          "spoken": "jie2 guo3/guo4/ji3/tian1/hui4/tong1 zhi1/ni3 men5 . dao4/shi2 hou5/wen4 ti2/dou1/gai2/hao3/le5 , wo3 men5/hai2/hui4/zai4/lai2/kan4 kan5 .",
+          "de": "Das Ergebnis bekommen Sie in ein paar Tagen. Wenn dann alles behoben ist, kommen wir noch einmal nachsehen.",
+          "lit": "Das Ergebnis wird man euch in ein paar Tagen mitteilen. Wenn bis dahin die Probleme alle behoben sind, kommen wir noch einmal schauen."
+        },
+        {
+          "id": "h5-cv20-17",
+          "who": "lena",
+          "zh": "谢谢您！以后我们一定定期检查冰箱里东西的保质期。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "您|nin2",
+            "以后|yi3 hou4",
+            "我们|wo3 men5",
+            "一定|yi2 ding4",
+            "定期|ding4 qi1",
+            "检查|jian3 cha2",
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "东西|dong1 xi5",
+            "的|de5",
+            "保质期|bao3 zhi4 qi1"
+          ],
+          "spoken": "xie4 xie5/nin2 ! yi3 hou4/wo3 men5/yi2 ding4/ding4 qi1/jian3 cha2/bing1 xiang1/li3/dong1 xi5/de5/bao3 zhi4 qi1 .",
+          "de": "Danke! Wir prüfen künftig ganz bestimmt regelmäßig das Haltbarkeitsdatum der Sachen im Kühlschrank.",
+          "lit": "Danke Ihnen! Künftig prüfen wir bestimmt regelmäßig die Haltbarkeitsdauer der Sachen im Kühlschrank.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢您！以后我们一定每天多买几瓶酸奶。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "您|nin2",
+                  "以后|yi3 hou4",
+                  "我们|wo3 men5",
+                  "一定|yi2 ding4",
+                  "每|mei3",
+                  "天|tian1",
+                  "多|duo1",
+                  "买|mai3",
+                  "几|ji3",
+                  "瓶|ping2",
+                  "酸奶|suan1 nai3"
+                ],
+                "spoken": "xie4 xie5/nin2 ! yi3 hou4/wo3 men5/yi2 ding4/mei3/tian1/duo1/mai2/ji3/ping2/suan1 nai3 .",
+                "de": "Danke! Wir kaufen künftig bestimmt jeden Tag ein paar Joghurts mehr.",
+                "why": "Mehr Joghurt löst das Problem nicht."
+              },
+              {
+                "zh": "谢谢您！以后冰箱我们就不用了。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "您|nin2",
+                  "以后|yi3 hou4",
+                  "冰箱|bing1 xiang1",
+                  "我们|wo3 men5",
+                  "就|jiu4",
+                  "不用|bu2 yong4",
+                  "了|le5"
+                ],
+                "spoken": "xie4 xie5/nin2 ! yi3 hou4/bing1 xiang1/wo3 men5/jiu4/bu2 yong4/le5 .",
+                "de": "Danke! Den Kühlschrank benutzen wir künftig einfach nicht mehr.",
+                "why": "Ohne Kühlschrank geht es in der Küche nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv20-18",
+          "who": "nvshi",
+          "zh": "好。说得好，也要做得好。",
+          "words": [
+            "好|hao3",
+            "说|shuo1",
+            "得|de5",
+            "好|hao3",
+            "也|ye3",
+            "要|yao4",
+            "做|zuo4",
+            "得|de5",
+            "好|hao3"
+          ],
+          "spoken": "hao3 . shuo1/de5/hao3 , ye3/yao4/zuo4/de5/hao3 .",
+          "de": "Gut. Gut gesagt ist eins, gut gemacht das andere.",
+          "lit": "Gut. Gut gesprochen, man muss es auch gut machen."
+        },
+        {
+          "id": "h5-cv20-19",
+          "who": "haoran",
+          "zh": "她走了……她真严肃啊。",
+          "words": [
+            "她|ta1",
+            "走|zou3",
+            "了|le5",
+            "她|ta1",
+            "真|zhen1",
+            "严肃|yan2 su4",
+            "啊|a5"
+          ],
+          "spoken": "ta1/zou3/le5/ta1/zhen1/yan2 su4/a5 .",
+          "de": "Sie ist weg … Ist die streng!",
+          "lit": "Sie ist gegangen … Sie ist wirklich ernst."
+        },
+        {
+          "id": "h5-cv20-20",
+          "who": "lena",
+          "zh": "严肃是好事。你先把你的酸奶扔了吧！",
+          "words": [
+            "严肃|yan2 su4",
+            "是|shi4",
+            "好|hao3",
+            "事|shi4",
+            "你|ni3",
+            "先|xian1",
+            "把|ba3",
+            "你|ni3",
+            "的|de5",
+            "酸奶|suan1 nai3",
+            "扔|reng1",
+            "了|le5",
+            "吧|ba5"
+          ],
+          "spoken": "yan2 su4/shi4/hao3/shi4 . ni3/xian1/ba2/ni3/de5/suan1 nai3/reng1/le5/ba5 !",
+          "de": "Streng ist gut. Wirf erst mal deinen Joghurt weg!",
+          "lit": "Ernst ist eine gute Sache. Wirf zuerst deinen Joghurt weg!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "严肃是好事。你再喝一瓶酸奶吧！",
+                "words": [
+                  "严肃|yan2 su4",
+                  "是|shi4",
+                  "好|hao3",
+                  "事|shi4",
+                  "你|ni3",
+                  "再|zai4",
+                  "喝|he1",
+                  "一|yi1",
+                  "瓶|ping2",
+                  "酸奶|suan1 nai3",
+                  "吧|ba5"
+                ],
+                "spoken": "yan2 su4/shi4/hao3/shi4 . ni3/zai4/he1/yi4/ping2/suan1 nai3/ba5 !",
+                "de": "Streng ist gut. Trink noch einen Joghurt!",
+                "why": "Der Joghurt ist abgelaufen."
+              },
+              {
+                "zh": "严肃是坏事。我们明天就关门吧！",
+                "words": [
+                  "严肃|yan2 su4",
+                  "是|shi4",
+                  "坏|huai4",
+                  "事|shi4",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "关|guan1",
+                  "门|men2",
+                  "吧|ba5"
+                ],
+                "spoken": "yan2 su4/shi4/huai4/shi4 . wo3 men5/ming2 tian1/jiu4/guan1/men2/ba5 !",
+                "de": "Streng ist schlecht. Machen wir morgen einfach zu!",
+                "why": "Der Laden muss gar nicht schließen."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wem gehört der abgelaufene Joghurt?",
+          "options": [
+            "Haoran selbst",
+            "einem Kunden",
+            "Meister Ma"
+          ],
+          "answer": 0,
+          "at": "h5-cv20-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv20-04",
+          "q": {
+            "id": "h5-cv20-q1",
+            "zh": "女士说，冰箱里不能放什么？",
+            "words": [
+              "女士|nv3 shi4",
+              "说|shuo1",
+              "冰箱|bing1 xiang1",
+              "里|li3",
+              "不|bu4",
+              "能|neng2",
+              "放|fang4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "nv3 shi4/shuo1 , bing1 xiang1/li3/bu4/neng2/fang4/shen2 me5 ?",
+            "de": "Was darf laut der Kontrolleurin nicht im Kühlschrank stehen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv20-q1a",
+              "zh": "过期的东西。",
+              "words": [
+                "过期|guo4 qi1",
+                "的|de5",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "guo4 qi1/de5/dong1 xi5 .",
+              "de": "Abgelaufene Sachen."
+            },
+            {
+              "id": "h5-cv20-q1b",
+              "zh": "做包子用的肉。",
+              "words": [
+                "做|zuo4",
+                "包子|bao1 zi5",
+                "用|yong4",
+                "的|de5",
+                "肉|rou4"
+              ],
+              "spoken": "zuo4/bao1 zi5/yong4/de5/rou4 .",
+              "de": "Fleisch für die Baozi."
+            },
+            {
+              "id": "h5-cv20-q1c",
+              "zh": "新买的菜。",
+              "words": [
+                "新|xin1",
+                "买|mai3",
+                "的|de5",
+                "菜|cai4"
+              ],
+              "spoken": "xin1/mai3/de5/cai4 .",
+              "de": "Frisch gekauftes Gemüse."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Meister Ma über Fleisch und Gemüse?",
+          "options": [
+            "Sie werden jeden Morgen frisch gekauft.",
+            "Sie liegen eine Woche im Kühlschrank.",
+            "Haoran kauft sie im Supermarkt."
+          ],
+          "answer": 0,
+          "at": "h5-cv20-07"
+        },
+        {
+          "q": "Muss der Laden schließen?",
+          "options": [
+            "Nein, aber das Problem wird ernst genommen.",
+            "Ja, für eine Woche.",
+            "Ja, für immer."
+          ],
+          "answer": 0,
+          "at": "h5-cv20-10"
+        },
+        {
+          "type": "who",
+          "line": "h5-cv20-12"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv20-11",
+          "at": "h5-cv20-13",
+          "q": {
+            "id": "h5-cv20-q2",
+            "zh": "以后顾客不在家，店里应当怎么做？",
+            "words": [
+              "以后|yi3 hou4",
+              "顾客|gu4 ke4",
+              "不|bu4",
+              "在|zai4",
+              "家|jia1",
+              "店|dian4",
+              "里|li3",
+              "应当|ying1 dang1",
+              "怎么|zen3 me5",
+              "做|zuo4"
+            ],
+            "spoken": "yi3 hou4/gu4 ke4/bu2/zai4/jia1 , dian4/li5/ying1 dang1/zen3 me5/zuo4 ?",
+            "de": "Was soll der Laden künftig tun, wenn ein Kunde nicht zu Hause ist?"
+          },
+          "options": [
+            {
+              "id": "h5-cv20-q2a",
+              "zh": "先给顾客打电话。",
+              "words": [
+                "先|xian1",
+                "给|gei3",
+                "顾客|gu4 ke4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "xian1/gei3/gu4 ke4/da3 dian4 hua4 .",
+              "de": "Den Kunden zuerst anrufen."
+            },
+            {
+              "id": "h5-cv20-q2b",
+              "zh": "把包子放在门口。",
+              "words": [
+                "把|ba3",
+                "包子|bao1 zi5",
+                "放|fang4",
+                "在|zai4",
+                "门口|men2 kou3"
+              ],
+              "spoken": "ba3/bao1 zi5/fang4/zai4/men2 kou3 .",
+              "de": "Die Baozi vor die Tür stellen."
+            },
+            {
+              "id": "h5-cv20-q2c",
+              "zh": "以后不给他送了。",
+              "words": [
+                "以后|yi3 hou4",
+                "不|bu4",
+                "给|gei3",
+                "他|ta1",
+                "送|song4",
+                "了|le5"
+              ],
+              "spoken": "yi3 hou4/bu4/gei3/ta1/song4/le5 .",
+              "de": "Ihm künftig nichts mehr liefern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv20-14",
+          "gap": 7,
+          "wrong": [
+            "讨厌|tao3 yan4",
+            "随便|sui2 bian4"
+          ]
+        },
+        {
+          "q": "Wann erfährt der Laden das Ergebnis?",
+          "options": [
+            "in ein paar Tagen",
+            "sofort",
+            "nächstes Jahr"
+          ],
+          "answer": 0,
+          "at": "h5-cv20-16"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv20-20",
+          "q": {
+            "id": "h5-cv20-q3",
+            "zh": "丽娜让浩然做什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/rang4/hao4 ran2/zuo4/shen2 me5 ?",
+            "de": "Was soll Haoran laut Lena tun?"
+          },
+          "options": [
+            {
+              "id": "h5-cv20-q3a",
+              "zh": "把酸奶扔了。",
+              "words": [
+                "把|ba3",
+                "酸奶|suan1 nai3",
+                "扔|reng1",
+                "了|le5"
+              ],
+              "spoken": "ba3/suan1 nai3/reng1/le5 .",
+              "de": "Den Joghurt wegwerfen."
+            },
+            {
+              "id": "h5-cv20-q3b",
+              "zh": "给那位顾客打电话。",
+              "words": [
+                "给|gei3",
+                "那|na4",
+                "位|wei4",
+                "顾客|gu4 ke4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "gei3/na4/wei4/gu4 ke4/da3 dian4 hua4 .",
+              "de": "Den Kunden anrufen."
+            },
+            {
+              "id": "h5-cv20-q3c",
+              "zh": "再去买一瓶酸奶。",
+              "words": [
+                "再|zai4",
+                "去|qu4",
+                "买|mai3",
+                "一|yi1",
+                "瓶|ping2",
+                "酸奶|suan1 nai3"
+              ],
+              "spoken": "zai4/qu4/mai3/yi4/ping2/suan1 nai3 .",
+              "de": "Noch einen Joghurt kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv20-04",
+            "h5-cv20-14",
+            "h5-cv20-17"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

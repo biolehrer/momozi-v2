@@ -18497,6 +18497,884 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc20",
+      "title": "Strohhalme aus Papier",
+      "scene": "Ein Hörer beschwert sich über Papierhalme, und Haoran erzählt, was sein Laden stattdessen macht.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc20-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎来到我们的播客！今天我们聊一聊一次性的东西。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "来|lai2",
+            "到|dao4",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "聊|liao2",
+            "一|yi1",
+            "聊|liao2",
+            "一次性|yi2 ci4 xing4",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/lai2/dao4/wo3 men5/de5/bo1 ke4 ! jin1 tian1/wo3 men5/liao2/yi4/liao2/yi2 ci4 xing4/de5/dong1 xi5 .",
+          "de": "Hallo zusammen, willkommen in unserem Podcast! Heute reden wir über Wegwerfsachen.",
+          "lit": "Hallo alle, willkommen bei unserem Podcast! Heute plaudern wir ein wenig über Einweg-Dinge."
+        },
+        {
+          "id": "h5-pc20-02",
+          "who": "haoran",
+          "zh": "今天我心情特别好：我店门口又贴上了笑脸，这次是大笑的脸！",
+          "words": [
+            "今天|jin1 tian1",
+            "我|wo3",
+            "心情|xin1 qing2",
+            "特别|te4 bie2",
+            "好|hao3",
+            "我|wo3",
+            "店|dian4",
+            "门口|men2 kou3",
+            "又|you4",
+            "贴|tie1",
+            "上|shang4",
+            "了|le5",
+            "笑|xiao4",
+            "脸|lian3",
+            "这|zhe4",
+            "次|ci4",
+            "是|shi4",
+            "大|da4",
+            "笑|xiao4",
+            "的|de5",
+            "脸|lian3"
+          ],
+          "spoken": "jin1 tian1/wo3/xin1 qing2/te4 bie2/hao3 : wo3/dian4/men2 kou3/you4/tie1/shang4/le5/xiao4/lian3 , zhe4/ci4/shi4/da4/xiao4/de5/lian3 !",
+          "de": "Ich bin heute bestens gelaunt: An meiner Ladentür klebt wieder ein lachendes Gesicht, diesmal ein breit lachendes!",
+          "lit": "Heute ist meine Stimmung besonders gut: An meiner Ladentür ist wieder ein lachendes Gesicht angeklebt, diesmal ein groß lachendes Gesicht!"
+        },
+        {
+          "id": "h5-pc20-03",
+          "who": "xinyi",
+          "zh": "恭喜你！这三个星期，你把店里搞得比以前干净多了。",
+          "words": [
+            "恭喜|gong1 xi3",
+            "你|ni3",
+            "这|zhe4",
+            "三|san1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "你|ni3",
+            "把|ba3",
+            "店|dian4",
+            "里|li3",
+            "搞|gao3",
+            "得|de5",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "干净|gan1 jing4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "gong1 xi2/ni3 ! zhe4/san1/ge5/xing1 qi1 , ni2/ba3/dian4/li5/gao3/de5/bi2/yi3 qian2/gan1 jing4/duo1/le5 .",
+          "de": "Glückwunsch! In diesen drei Wochen hast du den Laden viel sauberer gekriegt als früher.",
+          "lit": "Glückwunsch! In diesen drei Wochen hast du den Laden viel sauberer gemacht als früher."
+        },
+        {
+          "id": "h5-pc20-04",
+          "who": "haoran",
+          "zh": "谢谢。不过今天不说卫生，说吸管。上个星期，有一位听众给我们写了一封信。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "不过|bu2 guo4",
+            "今天|jin1 tian1",
+            "不|bu4",
+            "说|shuo1",
+            "卫生|wei4 sheng1",
+            "说|shuo1",
+            "吸管|xi1 guan3",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "封|feng1",
+            "信|xin4"
+          ],
+          "spoken": "xie4 xie5 . bu2 guo4/jin1 tian1/bu4/shuo1/wei4 sheng1 , shuo1/xi1 guan3 . shang4/ge5/xing1 qi1 , you3/yi2/wei4/ting1 zhong4/gei2/wo3 men5/xie3/le5/yi4/feng1/xin4 .",
+          "de": "Danke. Aber heute geht es nicht um Hygiene, sondern um Strohhalme. Letzte Woche hat uns ein Hörer einen Brief geschrieben.",
+          "lit": "Danke. Aber heute reden wir nicht über Hygiene, sondern über Strohhalme. Letzte Woche hat uns ein Zuhörer einen Brief geschrieben."
+        },
+        {
+          "id": "h5-pc20-05",
+          "who": "xinyi",
+          "zh": "他说，现在的吸管都是纸做的，豆浆喝到一半，吸管就坏了。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "现在|xian4 zai4",
+            "的|de5",
+            "吸管|xi1 guan3",
+            "都|dou1",
+            "是|shi4",
+            "纸|zhi3",
+            "做|zuo4",
+            "的|de5",
+            "豆浆|dou4 jiang1",
+            "喝|he1",
+            "到|dao4",
+            "一半|yi2 ban4",
+            "吸管|xi1 guan3",
+            "就|jiu4",
+            "坏|huai4",
+            "了|le5"
+          ],
+          "spoken": "ta1/shuo1 , xian4 zai4/de5/xi1 guan3/dou1/shi4/zhi3/zuo4/de5 , dou4 jiang1/he1/dao4/yi2 ban4 , xi1 guan3/jiu4/huai4/le5 .",
+          "de": "Er schreibt, Strohhalme seien jetzt alle aus Papier; nach dem halben Becher Sojamilch sei der Halm kaputt.",
+          "lit": "Er sagt, die heutigen Strohhalme sind alle aus Papier gemacht, wenn man die Sojamilch halb getrunken hat, ist der Strohhalm kaputt."
+        },
+        {
+          "id": "h5-pc20-06",
+          "who": "haoran",
+          "zh": "他问：为什么不能用以前的塑料吸管？",
+          "words": [
+            "他|ta1",
+            "问|wen4",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "能|neng2",
+            "用|yong4",
+            "以前|yi3 qian2",
+            "的|de5",
+            "塑料|su4 liao4",
+            "吸管|xi1 guan3"
+          ],
+          "spoken": "ta1/wen4 : wei4 shen2 me5/bu4/neng2/yong4/yi3 qian2/de5/su4 liao4/xi1 guan3 ?",
+          "de": "Er fragt: Warum kann man nicht die Plastikhalme von früher nehmen?",
+          "lit": "Er fragt: Warum kann man nicht die früheren Plastikstrohhalme benutzen?"
+        },
+        {
+          "id": "h5-pc20-07",
+          "who": "xinyi",
+          "zh": "因为从二零二零年底开始，餐厅就不能用一次性的塑料吸管了。",
+          "words": [
+            "因为|yin1 wei4",
+            "从|cong2",
+            "二|er4",
+            "零|ling2",
+            "二|er4",
+            "零|ling2",
+            "年底|nian2 di3",
+            "开始|kai1 shi3",
+            "餐厅|can1 ting1",
+            "就|jiu4",
+            "不|bu4",
+            "能|neng2",
+            "用|yong4",
+            "一次性|yi2 ci4 xing4",
+            "的|de5",
+            "塑料|su4 liao4",
+            "吸管|xi1 guan3",
+            "了|le5"
+          ],
+          "spoken": "yin1 wei4/cong2/er4/ling2/er4/ling2/nian2 di3/kai1 shi3 , can1 ting1/jiu4/bu4/neng2/yong4/yi2 ci4 xing4/de5/su4 liao4/xi1 guan3/le5 .",
+          "de": "Weil Restaurants seit Ende 2020 keine Einweg-Plastikhalme mehr verwenden dürfen.",
+          "lit": "Weil ab Ende des Jahres 2020 Restaurants keine Einweg-Plastikstrohhalme mehr benutzen dürfen."
+        },
+        {
+          "id": "h5-pc20-08",
+          "who": "haoran",
+          "zh": "我店里以前也给纸吸管。我算了算，一个月就用掉一万多。",
+          "words": [
+            "我|wo3",
+            "店|dian4",
+            "里|li3",
+            "以前|yi3 qian2",
+            "也|ye3",
+            "给|gei3",
+            "纸|zhi3",
+            "吸管|xi1 guan3",
+            "我|wo3",
+            "算|suan4",
+            "了|le5",
+            "算|suan4",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "就|jiu4",
+            "用|yong4",
+            "掉|diao4",
+            "一|yi1",
+            "万|wan4",
+            "多|duo1"
+          ],
+          "spoken": "wo3/dian4/li5/yi3 qian2/ye2/gei2/zhi3/xi1 guan3 . wo3/suan4/le5/suan4 , yi2/ge5/yue4/jiu4/yong4/diao4/yi2/wan4/duo1 .",
+          "de": "Mein Laden hat früher auch Papierhalme ausgegeben. Ich habe nachgerechnet: über zehntausend im Monat.",
+          "lit": "In meinem Laden gab man früher auch Papierstrohhalme. Ich habe gerechnet, in einem Monat verbraucht man über zehntausend."
+        },
+        {
+          "id": "h5-pc20-09",
+          "who": "xinyi",
+          "zh": "这么多！每一个都是用一次就扔了，真可惜。",
+          "words": [
+            "这么|zhe4 me5",
+            "多|duo1",
+            "每|mei3",
+            "一|yi1",
+            "个|ge4",
+            "都|dou1",
+            "是|shi4",
+            "用|yong4",
+            "一|yi1",
+            "次|ci4",
+            "就|jiu4",
+            "扔|reng1",
+            "了|le5",
+            "真|zhen1",
+            "可惜|ke3 xi1"
+          ],
+          "spoken": "zhe4 me5/duo1 ! mei3/yi2/ge5/dou1/shi4/yong4/yi2/ci4/jiu4/reng1/le5 , zhen1/ke3 xi1 .",
+          "de": "So viele! Jeder einmal benutzt und weggeworfen, wirklich schade.",
+          "lit": "So viele! Jeder einzelne wird einmal benutzt und dann weggeworfen, wirklich schade."
+        },
+        {
+          "id": "h5-pc20-10",
+          "who": "haoran",
+          "zh": "所以我想彻底改一改：现在我们店里不给吸管了。",
+          "words": [
+            "所以|suo3 yi3",
+            "我|wo3",
+            "想|xiang3",
+            "彻底|che4 di3",
+            "改|gai3",
+            "一|yi1",
+            "改|gai3",
+            "现在|xian4 zai4",
+            "我们|wo3 men5",
+            "店|dian4",
+            "里|li3",
+            "不|bu4",
+            "给|gei3",
+            "吸管|xi1 guan3",
+            "了|le5"
+          ],
+          "spoken": "suo2 yi2/wo2/xiang3/che4 di2/gai3/yi4/gai3 : xian4 zai4/wo3 men5/dian4/li5/bu4/gei3/xi1 guan3/le5 .",
+          "de": "Deshalb wollte ich es ganz anders machen: Jetzt gibt es in unserem Laden gar keine Strohhalme mehr.",
+          "lit": "Deshalb wollte ich es gründlich ändern: Jetzt gibt man in unserem Laden keine Strohhalme mehr."
+        },
+        {
+          "id": "h5-pc20-11",
+          "who": "xinyi",
+          "zh": "那顾客怎么喝豆浆呢？",
+          "words": [
+            "那|na4",
+            "顾客|gu4 ke4",
+            "怎么|zen3 me5",
+            "喝|he1",
+            "豆浆|dou4 jiang1",
+            "呢|ne5"
+          ],
+          "spoken": "na4/gu4 ke4/zen3 me5/he1/dou4 jiang1/ne5 ?",
+          "de": "Und wie trinken die Kunden ihre Sojamilch?",
+          "lit": "Wie trinken dann die Kunden die Sojamilch?"
+        },
+        {
+          "id": "h5-pc20-12",
+          "who": "haoran",
+          "zh": "我们改用了新的杯子，不用吸管也能直接喝。",
+          "words": [
+            "我们|wo3 men5",
+            "改|gai3",
+            "用|yong4",
+            "了|le5",
+            "新|xin1",
+            "的|de5",
+            "杯子|bei1 zi5",
+            "不用|bu2 yong4",
+            "吸管|xi1 guan3",
+            "也|ye3",
+            "能|neng2",
+            "直接|zhi2 jie1",
+            "喝|he1"
+          ],
+          "spoken": "wo3 men5/gai3/yong4/le5/xin1/de5/bei1 zi5 , bu2 yong4/xi1 guan2/ye3/neng2/zhi2 jie1/he1 .",
+          "de": "Wir haben neue Becher genommen, aus denen man ohne Halm direkt trinken kann.",
+          "lit": "Wir haben auf neue Becher umgestellt, man kann auch ohne Strohhalm direkt trinken."
+        },
+        {
+          "id": "h5-pc20-13",
+          "who": "xinyi",
+          "zh": "顾客们习惯吗？",
+          "words": [
+            "顾客|gu4 ke4",
+            "们|men5",
+            "习惯|xi2 guan4",
+            "吗|ma5"
+          ],
+          "spoken": "gu4 ke4/men5/xi2 guan4/ma5 ?",
+          "de": "Sind die Kunden daran gewöhnt?",
+          "lit": "Sind die Kunden es gewöhnt?"
+        },
+        {
+          "id": "h5-pc20-14",
+          "who": "haoran",
+          "zh": "刚开始有人不习惯，现在大家都说，没有吸管更方便。",
+          "words": [
+            "刚|gang1",
+            "开始|kai1 shi3",
+            "有|you3",
+            "人|ren2",
+            "不|bu4",
+            "习惯|xi2 guan4",
+            "现在|xian4 zai4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "说|shuo1",
+            "没有|mei2 you3",
+            "吸管|xi1 guan3",
+            "更|geng4",
+            "方便|fang1 bian4"
+          ],
+          "spoken": "gang1/kai1 shi2/you3/ren2/bu4/xi2 guan4 , xian4 zai4/da4 jia1/dou1/shuo1 , mei2 you3/xi1 guan3/geng4/fang1 bian4 .",
+          "de": "Anfangs waren manche es nicht gewohnt, jetzt sagen alle, ohne Strohhalm ist es praktischer.",
+          "lit": "Gerade am Anfang waren manche nicht gewöhnt, jetzt sagen alle, ohne Strohhalm ist es bequemer."
+        },
+        {
+          "id": "h5-pc20-15",
+          "who": "xinyi",
+          "zh": "我觉得这是一个很好的改进。不过杯子也是一次性的吧？",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "好|hao3",
+            "的|de5",
+            "改进|gai3 jin4",
+            "不过|bu2 guo4",
+            "杯子|bei1 zi5",
+            "也|ye3",
+            "是|shi4",
+            "一次性|yi2 ci4 xing4",
+            "的|de5",
+            "吧|ba5"
+          ],
+          "spoken": "wo3/jue2 de5/zhe4/shi4/yi2/ge5/hen2/hao3/de5/gai3 jin4 . bu2 guo4/bei1 zi5/ye3/shi4/yi2 ci4 xing4/de5/ba5 ?",
+          "de": "Ich finde, das ist eine gute Verbesserung. Aber die Becher sind doch auch Einwegbecher, oder?",
+          "lit": "Ich finde, das ist eine sehr gute Verbesserung. Aber die Becher sind doch auch einmalig zu benutzen?"
+        },
+        {
+          "id": "h5-pc20-16",
+          "who": "haoran",
+          "zh": "对，所以门口放了一个回收杯子的箱子。自己带杯子来的顾客，豆浆便宜五毛钱。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "门口|men2 kou3",
+            "放|fang4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "回收|hui2 shou1",
+            "杯子|bei1 zi5",
+            "的|de5",
+            "箱子|xiang1 zi5",
+            "自己|zi4 ji3",
+            "带|dai4",
+            "杯子|bei1 zi5",
+            "来|lai2",
+            "的|de5",
+            "顾客|gu4 ke4",
+            "豆浆|dou4 jiang1",
+            "便宜|pian2 yi5",
+            "五|wu3",
+            "毛|mao2",
+            "钱|qian2"
+          ],
+          "spoken": "dui4 , suo2 yi3/men2 kou3/fang4/le5/yi2/ge5/hui2 shou1/bei1 zi5/de5/xiang1 zi5 . zi4 ji3/dai4/bei1 zi5/lai2/de5/gu4 ke4 , dou4 jiang1/pian2 yi5/wu3/mao2/qian2 .",
+          "de": "Ja, deshalb steht an der Tür eine Kiste, in der wir die Becher sammeln. Wer seinen eigenen Becher mitbringt, zahlt fünf Mao weniger.",
+          "lit": "Ja, deshalb steht an der Tür eine Kiste zum Zurücknehmen der Becher. Kunden, die selbst einen Becher mitbringen, bekommen die Sojamilch fünf Mao billiger."
+        },
+        {
+          "id": "h5-pc20-17",
+          "who": "xinyi",
+          "zh": "我提倡大家都带自己的杯子。我每天都带一个，在学校喝水也方便。",
+          "words": [
+            "我|wo3",
+            "提倡|ti2 chang4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "带|dai4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "杯子|bei1 zi5",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "带|dai4",
+            "一|yi1",
+            "个|ge4",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "喝|he1",
+            "水|shui3",
+            "也|ye3",
+            "方便|fang1 bian4"
+          ],
+          "spoken": "wo3/ti2 chang4/da4 jia1/dou1/dai4/zi4 ji3/de5/bei1 zi5 . wo2/mei3/tian1/dou1/dai4/yi2/ge5 , zai4/xue2 xiao4/he1/shui2/ye3/fang1 bian4 .",
+          "de": "Ich bin dafür, dass alle ihren eigenen Becher mitbringen. Ich habe jeden Tag einen dabei, auch an der Uni ist das praktisch zum Wassertrinken.",
+          "lit": "Ich rege an, dass alle den eigenen Becher mitbringen. Ich bringe jeden Tag einen mit, in der Schule Wasser zu trinken ist auch bequem."
+        },
+        {
+          "id": "h5-pc20-18",
+          "who": "haoran",
+          "zh": "可是也不要过度。万一你忘了带杯子，就用我们的，没关系。",
+          "words": [
+            "可是|ke3 shi4",
+            "也|ye3",
+            "不要|bu2 yao4",
+            "过度|guo4 du4",
+            "万一|wan4 yi1",
+            "你|ni3",
+            "忘|wang4",
+            "了|le5",
+            "带|dai4",
+            "杯子|bei1 zi5",
+            "就|jiu4",
+            "用|yong4",
+            "我们|wo3 men5",
+            "的|de5",
+            "没关系|mei2 guan1 xi5"
+          ],
+          "spoken": "ke3 shi4/ye3/bu2 yao4/guo4 du4 . wan4 yi1/ni3/wang4/le5/dai4/bei1 zi5 , jiu4/yong4/wo3 men5/de5 , mei2 guan1 xi5 .",
+          "de": "Aber man muss es auch nicht übertreiben. Falls du deinen Becher doch vergessen hast, nimm einfach unseren, das macht nichts.",
+          "lit": "Aber auch nicht übertreiben. Falls du vergessen hast, den Becher mitzubringen, dann benutz unseren, macht nichts."
+        },
+        {
+          "id": "h5-pc20-19",
+          "who": "xinyi",
+          "zh": "说到一次性的东西，外卖的盒子也特别多。",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "一次性|yi2 ci4 xing4",
+            "的|de5",
+            "东西|dong1 xi5",
+            "外卖|wai4 mai4",
+            "的|de5",
+            "盒子|he2 zi5",
+            "也|ye3",
+            "特别|te4 bie2",
+            "多|duo1"
+          ],
+          "spoken": "shuo1/dao4/yi2 ci4 xing4/de5/dong1 xi5 , wai4 mai4/de5/he2 zi5/ye3/te4 bie2/duo1 .",
+          "de": "Apropos Wegwerfsachen: Bei Essen zum Mitnehmen gibt es auch furchtbar viele Schachteln.",
+          "lit": "Wenn wir von Einweg-Dingen sprechen, die Schachteln vom Lieferessen sind auch besonders viele."
+        },
+        {
+          "id": "h5-pc20-20",
+          "who": "haoran",
+          "zh": "是啊。我们的包子只用一个纸袋子，不用别的包装。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "我们|wo3 men5",
+            "的|de5",
+            "包子|bao1 zi5",
+            "只|zhi3",
+            "用|yong4",
+            "一|yi1",
+            "个|ge4",
+            "纸|zhi3",
+            "袋子|dai4 zi5",
+            "不用|bu2 yong4",
+            "别的|bie2 de5",
+            "包装|bao1 zhuang1"
+          ],
+          "spoken": "shi4/a5 . wo3 men5/de5/bao1 zi5/zhi3/yong4/yi2/ge5/zhi3/dai4 zi5 , bu2 yong4/bie2 de5/bao1 zhuang1 .",
+          "de": "Ja. Unsere Baozi kommen nur in eine Papiertüte, ohne weitere Verpackung.",
+          "lit": "Ja. Unsere Baozi benutzen nur eine Papiertüte, keine andere Verpackung."
+        },
+        {
+          "id": "h5-pc20-21",
+          "who": "xinyi",
+          "zh": "听众的意见，对我们很有帮助。",
+          "words": [
+            "听众|ting1 zhong4",
+            "的|de5",
+            "意见|yi4 jian4",
+            "对|dui4",
+            "我们|wo3 men5",
+            "很|hen3",
+            "有|you3",
+            "帮助|bang1 zhu4"
+          ],
+          "spoken": "ting1 zhong4/de5/yi4 jian4 , dui4/wo3 men5/hen2/you3/bang1 zhu4 .",
+          "de": "Die Meinungen unserer Hörer helfen uns sehr.",
+          "lit": "Die Meinungen der Zuhörer sind für uns sehr hilfreich."
+        },
+        {
+          "id": "h5-pc20-22",
+          "who": "haoran",
+          "zh": "对。如果你也有好的办法，就给我们写信吧。",
+          "words": [
+            "对|dui4",
+            "如果|ru2 guo3",
+            "你|ni3",
+            "也|ye3",
+            "有|you3",
+            "好|hao3",
+            "的|de5",
+            "办法|ban4 fa3",
+            "就|jiu4",
+            "给|gei3",
+            "我们|wo3 men5",
+            "写|xie3",
+            "信|xin4",
+            "吧|ba5"
+          ],
+          "spoken": "dui4 . ru2 guo2/ni2/ye2/you2/hao3/de5/ban4 fa3 , jiu4/gei2/wo3 men5/xie3/xin4/ba5 .",
+          "de": "Genau. Wenn du auch eine gute Idee hast, schreib uns einen Brief.",
+          "lit": "Richtig. Wenn du auch eine gute Methode hast, dann schreib uns einen Brief."
+        },
+        {
+          "id": "h5-pc20-23",
+          "who": "xinyi",
+          "zh": "好，今天就到这儿。下次我们再聊怎么少用塑料。大家再见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "下|xia4",
+            "次|ci4",
+            "我们|wo3 men5",
+            "再|zai4",
+            "聊|liao2",
+            "怎么|zen3 me5",
+            "少|shao3",
+            "用|yong4",
+            "塑料|su4 liao4",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/dao4/zhe4 r5 . xia4/ci4/wo3 men5/zai4/liao2/zen3 me5/shao3/yong4/su4 liao4 . da4 jia1/zai4 jian4 !",
+          "de": "Gut, das war es für heute. Nächstes Mal reden wir darüber, wie man weniger Plastik benutzt. Tschüss!",
+          "lit": "Gut, heute bis hierher. Nächstes Mal plaudern wir weiter darüber, wie man weniger Plastik benutzt. Auf Wiedersehen, alle!"
+        },
+        {
+          "id": "h5-pc20-24",
+          "who": "haoran",
+          "zh": "再见！记住：喝豆浆，不用吸管！",
+          "words": [
+            "再见|zai4 jian4",
+            "记|ji4",
+            "住|zhu4",
+            "喝|he1",
+            "豆浆|dou4 jiang1",
+            "不用|bu2 yong4",
+            "吸管|xi1 guan3"
+          ],
+          "spoken": "zai4 jian4 ! ji4/zhu4 : he1/dou4 jiang1 , bu2 yong4/xi1 guan3 !",
+          "de": "Tschüss! Merkt euch: Sojamilch trinkt man ohne Strohhalm!",
+          "lit": "Auf Wiedersehen! Merkt euch: Sojamilch trinken, keinen Strohhalm benutzen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Haoran so gut gelaunt?",
+          "options": [
+            "An seiner Tür klebt ein neues, breit lachendes Gesicht.",
+            "Er hat einen neuen Laden.",
+            "Ein Hörer hat ihm einen Becher geschenkt."
+          ],
+          "answer": 0,
+          "at": "h5-pc20-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc20-05",
+          "q": {
+            "id": "h5-pc20-q1",
+            "zh": "那位听众觉得纸吸管怎么样？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "听众|ting1 zhong4",
+              "觉得|jue2 de5",
+              "纸|zhi3",
+              "吸管|xi1 guan3",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "na4/wei4/ting1 zhong4/jue2 de5/zhi3/xi1 guan2/zen3 me5 yang4 ?",
+            "de": "Was hält der Hörer von Papierstrohhalmen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc20-q1a",
+              "zh": "豆浆喝到一半，吸管就坏了。",
+              "words": [
+                "豆浆|dou4 jiang1",
+                "喝|he1",
+                "到|dao4",
+                "一半|yi2 ban4",
+                "吸管|xi1 guan3",
+                "就|jiu4",
+                "坏|huai4",
+                "了|le5"
+              ],
+              "spoken": "dou4 jiang1/he1/dao4/yi2 ban4 , xi1 guan3/jiu4/huai4/le5 .",
+              "de": "Nach der Hälfte der Sojamilch ist der Halm kaputt."
+            },
+            {
+              "id": "h5-pc20-q1b",
+              "zh": "纸吸管比塑料吸管好。",
+              "words": [
+                "纸|zhi3",
+                "吸管|xi1 guan3",
+                "比|bi3",
+                "塑料|su4 liao4",
+                "吸管|xi1 guan3",
+                "好|hao3"
+              ],
+              "spoken": "zhi3/xi1 guan2/bi3/su4 liao4/xi1 guan2/hao3 .",
+              "de": "Papierhalme sind besser als Plastikhalme."
+            },
+            {
+              "id": "h5-pc20-q1c",
+              "zh": "纸吸管太贵了。",
+              "words": [
+                "纸|zhi3",
+                "吸管|xi1 guan3",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "zhi3/xi1 guan3/tai4/gui4/le5 .",
+              "de": "Papierhalme sind zu teuer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Seit wann dürfen Restaurants keine Einweg-Plastikhalme mehr verwenden?",
+          "options": [
+            "seit Ende 2020",
+            "seit diesem Sommer",
+            "seit zehn Jahren"
+          ],
+          "answer": 0,
+          "at": "h5-pc20-07"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc20-10",
+          "at": "h5-pc20-12",
+          "q": {
+            "id": "h5-pc20-q2",
+            "zh": "现在顾客怎么喝豆浆？",
+            "words": [
+              "现在|xian4 zai4",
+              "顾客|gu4 ke4",
+              "怎么|zen3 me5",
+              "喝|he1",
+              "豆浆|dou4 jiang1"
+            ],
+            "spoken": "xian4 zai4/gu4 ke4/zen3 me5/he1/dou4 jiang1 ?",
+            "de": "Wie trinken die Kunden jetzt ihre Sojamilch?"
+          },
+          "options": [
+            {
+              "id": "h5-pc20-q2a",
+              "zh": "不用吸管，直接用杯子喝。",
+              "words": [
+                "不用|bu2 yong4",
+                "吸管|xi1 guan3",
+                "直接|zhi2 jie1",
+                "用|yong4",
+                "杯子|bei1 zi5",
+                "喝|he1"
+              ],
+              "spoken": "bu2 yong4/xi1 guan3 , zhi2 jie1/yong4/bei1 zi5/he1 .",
+              "de": "Ohne Strohhalm, direkt aus dem Becher."
+            },
+            {
+              "id": "h5-pc20-q2b",
+              "zh": "用纸吸管喝。",
+              "words": [
+                "用|yong4",
+                "纸|zhi3",
+                "吸管|xi1 guan3",
+                "喝|he1"
+              ],
+              "spoken": "yong4/zhi3/xi1 guan3/he1 .",
+              "de": "Mit einem Papierhalm."
+            },
+            {
+              "id": "h5-pc20-q2c",
+              "zh": "用塑料吸管喝。",
+              "words": [
+                "用|yong4",
+                "塑料|su4 liao4",
+                "吸管|xi1 guan3",
+                "喝|he1"
+              ],
+              "spoken": "yong4/su4 liao4/xi1 guan3/he1 .",
+              "de": "Mit einem Plastikhalm."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc20-16",
+          "gap": 7,
+          "wrong": [
+            "浪费|lang4 fei4",
+            "复印|fu4 yin4"
+          ]
+        },
+        {
+          "q": "Was bekommt, wer seinen eigenen Becher mitbringt?",
+          "options": [
+            "die Sojamilch fünf Mao billiger",
+            "einen Baozi geschenkt",
+            "einen neuen Becher"
+          ],
+          "answer": 0,
+          "at": "h5-pc20-16"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc20-17"
+        },
+        {
+          "q": "Was soll man tun, wenn man den Becher vergessen hat?",
+          "options": [
+            "einfach einen Becher des Ladens nehmen",
+            "nach Hause gehen und ihn holen",
+            "ohne Sojamilch gehen"
+          ],
+          "answer": 0,
+          "at": "h5-pc20-18"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc20-22",
+          "q": {
+            "id": "h5-pc20-q3",
+            "zh": "浩然请听众做什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "请|qing3",
+              "听众|ting1 zhong4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/qing3/ting1 zhong4/zuo4/shen2 me5 ?",
+            "de": "Worum bittet Haoran die Hörer?"
+          },
+          "options": [
+            {
+              "id": "h5-pc20-q3a",
+              "zh": "有好的办法，就给他们写信。",
+              "words": [
+                "有|you3",
+                "好|hao3",
+                "的|de5",
+                "办法|ban4 fa3",
+                "就|jiu4",
+                "给|gei3",
+                "他们|ta1 men5",
+                "写|xie3",
+                "信|xin4"
+              ],
+              "spoken": "you2/hao3/de5/ban4 fa3 , jiu4/gei3/ta1 men5/xie3/xin4 .",
+              "de": "Wer eine gute Idee hat, soll ihnen schreiben."
+            },
+            {
+              "id": "h5-pc20-q3b",
+              "zh": "每天来店里买包子。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "来|lai2",
+                "店|dian4",
+                "里|li3",
+                "买|mai3",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "mei3/tian1/lai2/dian4/li5/mai3/bao1 zi5 .",
+              "de": "Jeden Tag Baozi im Laden kaufen."
+            },
+            {
+              "id": "h5-pc20-q3c",
+              "zh": "自己带吸管来。",
+              "words": [
+                "自己|zi4 ji3",
+                "带|dai4",
+                "吸管|xi1 guan3",
+                "来|lai2"
+              ],
+              "spoken": "zi4 ji3/dai4/xi1 guan3/lai2 .",
+              "de": "Eigene Strohhalme mitbringen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc20-07",
+            "h5-pc20-14",
+            "h5-pc20-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "吸管|xi1 guan3",
+            "一次性|yi2 ci4 xing4",
+            "回收|hui2 shou1",
+            "提倡|ti2 chang4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
