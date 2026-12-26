@@ -23,6 +23,15 @@
 // 6. Register (ab CROSS_FROM_LEVEL): Jeder Zeitungsartikel und jeder Podcast enthält mindestens REGISTER_MIN verschiedene
 //    schriftsprachliche Bindewörter (CONNECTIVES ohne die alltäglichen 但是, 虽然, 而且 und ohne 使). Die HSK-Prüfung
 //    schreibt ab Stufe 5 mit ihnen; der Testbericht HSK 5 fand sie im Lernstoff kaum, der fast nur 可是 nutzte.
+//
+// Über die Grenzen hinweg (ab CROSS_FROM_LEVEL, davor Hinweise): Was eine Stufe oder Teil 1 aufgebaut hat, soll danach
+// nicht verschwinden. Regel 3 zählt nur, ob ein Wort überhaupt vorkommt; der Testbericht HSK 5 fand, dass die Regeln
+// von HSK 4 und von Teil 1 danach kaum wiederkamen, obwohl die Prüfung sie braucht.
+// 7. Jede Regelkarte der Stufe davor kommt in mindestens MIN_LATER_LESSONS Lektionen dieser Stufe wieder, gemessen wie
+//    Regel 2 über die ganze Stufe, sobald alle Teile fertig sind. Jede Regelkarte von Teil 1 kommt in so vielen
+//    Lektionen von Teil 2 wieder.
+// 8. Jedes Bindewort aus CONNECTIVES steht in mindestens MIN_CONNECTIVE Lernsätzen der Stufe und in jedem Teil in
+//    mindestens MIN_CONNECTIVE_PART, damit es nicht nur am Anfang der Stufe vorkommt.
 import type { Problems } from './rules.ts'
 
 export const REUSE_FROM_LEVEL = 4
@@ -32,6 +41,8 @@ export const MIN_PREV_SHARE = 0.8
 export const MIN_TEXT_GROWTH = 0.15
 export const CROSS_FROM_LEVEL = 5
 export const REGISTER_MIN = 2
+export const MIN_CONNECTIVE = 10
+export const MIN_CONNECTIVE_PART = 5
 /** Bindewörter, die geschriebene Texte tragen und die HSK-Prüfung ab Stufe 5 voraussetzt (Testbericht HSK 5) */
 export const CONNECTIVES = [
   '因此', '然而', '由于', '甚至', '于是', '对于', '此外', '尤其', '并且', '不仅',
@@ -167,6 +178,16 @@ const textKinds = (lv: ReuseLevel) =>
     ['Podcasts', lv.podcasts ?? []],
   ] as const
 
+/** die Erkennungszeichen aller Regelkarten, die eine Stufe oder ein Teil einführt */
+const cardsOf = (lv: ReuseLevel) => {
+  const cards = new Map(lv.grammar.map((g) => [g.id, g]))
+  return lv.units.flatMap((u) => u.lessons).filter((l) => l.kind === 'neu').flatMap((l) => markersOf(l, cards).markers)
+}
+
+/** in wie vielen Lernsätzen jedes Bindewort steht */
+const connectiveCounts = (sentences: ReuseLevel['sentences']): [string, number][] =>
+  CONNECTIVES.map((c) => [c, sentences.filter((s) => s.words.some((k) => surface(k) === c)).length])
+
 /** die verschiedenen schriftsprachlichen Bindewörter eines Textes (nach seinen Wörtern, sonst nach den Zeichen) */
 function registerWords(t: Text): string[] {
   const found = new Set<string>()
@@ -277,6 +298,25 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
         .map(({ h, i }) => `${i === 0 ? 'erste' : 'zweite'} Hälfte (${h[0].id} bis ${h[h.length - 1].id})`),
     )
 
+    const cross = (rule: string, bad: string[]) => (lv.level >= CROSS_FROM_LEVEL ? report(rule, bad) : bad.length && notes.push(`${lv.name}, ${rule}: ${list(bad)}`))
+
+    // 7. Regelkarten von Teil 1 kommen in Teil 2 wieder
+    if (lv.teil === 2 && prev) {
+      const fewer = cardsOf(prev)
+        .map((m) => ({ m, n: count(m, order) }))
+        .filter(({ n }) => n < MIN_LATER_LESSONS)
+        .map(({ m, n }) => `${describe(m)}: ${n})`)
+      cross(`Regelkarte von Teil 1 in weniger als ${MIN_LATER_LESSONS} Lektionen von Teil 2`, fewer)
+    }
+
+    // 8. Bindewörter in jedem Teil (für die ganze Stufe unten)
+    if (lv.teil && lv.level >= CROSS_FROM_LEVEL) {
+      const few = connectiveCounts(lv.sentences)
+        .filter(([, n]) => n < MIN_CONNECTIVE_PART)
+        .map(([c, n]) => `${c} (${n})`)
+      report(`Bindewort in weniger als ${MIN_CONNECTIVE_PART} Lernsätzen des Teils`, few)
+    }
+
     // 5. Texte werden spürbar länger; ein Teil einer Stufe in zwei Teilen wird nur nicht kürzer (die 15 % gelten unten
     // über die ganze Stufe)
     const position = new Map(path.map((l, i) => [l.id, i]))
@@ -300,29 +340,55 @@ export function checkReuse(levels: readonly ReuseLevel[]): { summary: string; pr
     }
   }
 
-  // Über die ganze Stufe in zwei Teilen, sobald alle Teile fertig sind
+  // Über die ganze Stufe, sobald alle ihre Teile fertig sind
   for (const lv of sorted) {
     const parts = stagesOf(lv)
-    if (parts.length < 2 || !parts.every((x) => x.units.some((u) => u.lessons.some((l) => l.kind === 'test')))) continue
-    const strict = lv.level >= REUSE_FROM_LEVEL
+    if (!parts.every((x) => x.units.some((u) => u.lessons.some((l) => l.kind === 'test')))) continue
     const name = `HSK ${lv.level}`
     const report = (rule: string, bad: string[]) => {
       if (!bad.length) return
-      if (strict) problems.push(...bad.map((b) => `${name}, ${rule}: ${b}`))
+      if (lv.level >= CROSS_FROM_LEVEL) problems.push(...bad.map((b) => `${name}, ${rule}: ${b}`))
       else notes.push(`${name} (vor diesen Regeln gebaut), ${rule}: ${list(bad)}`)
     }
-    // 5. Wachstum über die ganze Stufe, und Teil 2 beginnt nicht kürzer, als Teil 1 endet
+
+    // 7. Regelkarten der Stufe davor kommen in dieser Stufe wieder
+    const before = sorted.find((x) => x.level === lv.level - 1)
+    if (before) {
+      const order = lv.units.flatMap((u) => u.lessons).filter((l) => l.kind === 'neu').map((l) => l.id)
+      const { count } = byLesson(lv.sentences)
+      report(
+        `Regelkarte von HSK ${before.level} in weniger als ${MIN_LATER_LESSONS} Lektionen`,
+        cardsOf(before)
+          .map((m) => ({ m, n: count(m, order) }))
+          .filter(({ n }) => n < MIN_LATER_LESSONS)
+          .map(({ m, n }) => `${describe(m)}: ${n})`),
+      )
+    }
+
+    // 8. Bindewörter in der ganzen Stufe
+    if (lv.level >= CROSS_FROM_LEVEL)
+      report(
+        `Bindewort in weniger als ${MIN_CONNECTIVE} Lernsätzen`,
+        connectiveCounts(lv.sentences)
+          .filter(([, n]) => n < MIN_CONNECTIVE)
+          .map(([c, n]) => `${c} (${n})`),
+      )
+
+    if (parts.length < 2) continue
+    // 5. Wachstum über die ganze Stufe, und Teil 2 beginnt nicht kürzer, als Teil 1 endet (Pflicht wie die Regeln 1–5)
+    const reportText = (rule: string, bad: string[]) =>
+      lv.level >= REUSE_FROM_LEVEL ? problems.push(...bad.map((b) => `${name}, ${rule}: ${b}`)) : bad.length && notes.push(`${name}, ${rule}: ${list(bad)}`)
     const [one, two] = parts.map((x) => new Map(x.units.flatMap((u) => u.lessons).map((l, i) => [l.id, i])))
     for (const [kind, texts] of textKinds(lv)) {
       const a = thirds(texts, one)
       const b = thirds(texts, two)
       if (!a || !b) continue
       if (b.last < a.first * (1 + MIN_TEXT_GROWTH))
-        report(`Texte werden über die Stufe nicht um ${Math.round(MIN_TEXT_GROWTH * 100)} % länger`, [
+        reportText(`Texte werden über die Stufe nicht um ${Math.round(MIN_TEXT_GROWTH * 100)} % länger`, [
           `${kind}: im letzten Drittel von Teil 2 ${Math.round(b.last)} Schriftzeichen, im ersten von Teil 1 ${Math.round(a.first)}`,
         ])
       if (b.first < a.last)
-        report('Teil 2 beginnt mit kürzeren Texten, als Teil 1 endet', [
+        reportText('Teil 2 beginnt mit kürzeren Texten, als Teil 1 endet', [
           `${kind}: im ersten Drittel von Teil 2 ${Math.round(b.first)} Schriftzeichen, im letzten von Teil 1 ${Math.round(a.last)}`,
         ])
     }
