@@ -5914,6 +5914,970 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc07",
+      "title": "Nur ein Punkt",
+      "scene": "Xinyi und Haoran lesen im Podcast die Bewertungen des neuen Ladens vor.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc07-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, ich bin Xinyi.",
+          "lit": "Hallo alle, ich bin Xinyi."
+        },
+        {
+          "id": "h5-pc07-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们的播客是在窗台包子的店里头做的。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "是|shi4",
+            "在|zai4",
+            "窗台|chuang1 tai2",
+            "包子|bao1 zi5",
+            "的|de5",
+            "店|dian4",
+            "里头|li3 tou5",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/de5/bo1 ke4/shi4/zai4/chuang1 tai2/bao1 zi5/de5/dian4/li3 tou5/zuo4/de5 .",
+          "de": "Ich bin Haoran. Heute machen wir den Podcast drinnen in „Fensterbank-Baozi“.",
+          "lit": "Ich bin Haoran. Unser Podcast heute wird im Laden von Fensterbank-Baozi drinnen gemacht."
+        },
+        {
+          "id": "h5-pc07-03",
+          "who": "xinyi",
+          "zh": "开业已经两个星期了，浩然每天晚上都在看网上的评价。",
+          "words": [
+            "开业|kai1 ye4",
+            "已经|yi3 jing1",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "在|zai4",
+            "看|kan4",
+            "网上|wang3 shang5",
+            "的|de5",
+            "评价|ping2 jia4"
+          ],
+          "spoken": "kai1 ye4/yi3 jing1/liang3/ge5/xing1 qi1/le5 , hao4 ran2/mei3/tian1/wan3 shang5/dou1/zai4/kan4/wang3 shang5/de5/ping2 jia4 .",
+          "de": "Der Laden ist seit zwei Wochen offen, und Haoran liest jeden Abend die Bewertungen im Netz.",
+          "lit": "Die Eröffnung ist schon zwei Wochen her, Haoran schaut jeden Abend die Bewertungen im Netz an."
+        },
+        {
+          "id": "h5-pc07-04",
+          "who": "haoran",
+          "zh": "对，现在一共有两百多条，大部分都是好评。",
+          "words": [
+            "对|dui4",
+            "现在|xian4 zai4",
+            "一共|yi2 gong4",
+            "有|you3",
+            "两|liang3",
+            "百|bai3",
+            "多|duo1",
+            "条|tiao2",
+            "大|da4",
+            "部分|bu4 fen5",
+            "都|dou1",
+            "是|shi4",
+            "好评|hao3 ping2"
+          ],
+          "spoken": "dui4 , xian4 zai4/yi2 gong4/you2/liang2/bai3/duo1/tiao2 , da4/bu4 fen5/dou1/shi4/hao3 ping2 .",
+          "de": "Genau, inzwischen sind es über zweihundert, die meisten sind gut.",
+          "lit": "Richtig, jetzt gibt es insgesamt über zweihundert, der größte Teil sind gute Bewertungen."
+        },
+        {
+          "id": "h5-pc07-05",
+          "who": "xinyi",
+          "zh": "今天我们就来读几条。第一条是谁写的？",
+          "words": [
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "来|lai2",
+            "读|du2",
+            "几|ji3",
+            "条|tiao2",
+            "第|di4",
+            "一|yi1",
+            "条|tiao2",
+            "是|shi4",
+            "谁|shei2",
+            "写|xie3",
+            "的|de5"
+          ],
+          "spoken": "jin1 tian1/wo3 men5/jiu4/lai2/du2/ji3/tiao2 . di4/yi1/tiao2/shi4/shei2/xie3/de5 ?",
+          "de": "Heute lesen wir ein paar vor. Von wem ist die erste?",
+          "lit": "Heute kommen wir, ein paar zu lesen. Wer hat die erste geschrieben?"
+        },
+        {
+          "id": "h5-pc07-06",
+          "who": "haoran",
+          "zh": "一个中学生：“买三个送一个，不买白不买！”",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "中学生|zhong1 xue2 sheng1",
+            "买|mai3",
+            "三|san1",
+            "个|ge4",
+            "送|song4",
+            "一|yi1",
+            "个|ge4",
+            "不|bu4",
+            "买|mai3",
+            "白|bai2",
+            "不|bu4",
+            "买|mai3"
+          ],
+          "spoken": "yi2/ge5/zhong1 xue2 sheng1 : mai3/san1/ge5/song4/yi2/ge5 , bu4/mai3/bai2/bu4/mai3 !",
+          "de": "Von einem Mittelschüler: „Drei kaufen, einen geschenkt: Da muss man zugreifen!“",
+          "lit": "Ein Mittelschüler: „Drei kaufen, einen geschenkt, wer nicht kauft, kauft nicht umsonst!“"
+        },
+        {
+          "id": "h5-pc07-07",
+          "who": "xinyi",
+          "zh": "他说的是优惠，不是包子吧？",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "优惠|you1 hui4",
+            "不|bu4",
+            "是|shi4",
+            "包子|bao1 zi5",
+            "吧|ba5"
+          ],
+          "spoken": "ta1/shuo1/de5/shi4/you1 hui4 , bu2/shi4/bao1 zi5/ba5 ?",
+          "de": "Er redet von dem Rabatt, nicht von den Baozi, oder?",
+          "lit": "Was er sagt, ist die Vergünstigung, nicht die Baozi, oder?"
+        },
+        {
+          "id": "h5-pc07-08",
+          "who": "haoran",
+          "zh": "第二条：“包子比我的脸还大。五分。”",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "条|tiao2",
+            "包子|bao1 zi5",
+            "比|bi3",
+            "我|wo3",
+            "的|de5",
+            "脸|lian3",
+            "还|hai2",
+            "大|da4",
+            "五|wu3",
+            "分|fen1"
+          ],
+          "spoken": "di4/er4/tiao2 : bao1 zi5/bi2/wo3/de5/lian3/hai2/da4 . wu3/fen1 .",
+          "de": "Die zweite: „Der Baozi ist größer als mein Gesicht. Fünf Punkte.“",
+          "lit": "Die zweite: „Der Baozi ist noch größer als mein Gesicht. Fünf Punkte.“"
+        },
+        {
+          "id": "h5-pc07-09",
+          "who": "xinyi",
+          "zh": "这条有八十多个人点赞。",
+          "words": [
+            "这|zhe4",
+            "条|tiao2",
+            "有|you3",
+            "八|ba1",
+            "十|shi2",
+            "多|duo1",
+            "个|ge4",
+            "人|ren2",
+            "点赞|dian3 zan4"
+          ],
+          "spoken": "zhe4/tiao2/you3/ba1/shi2/duo1/ge5/ren2/dian3 zan4 .",
+          "de": "Die hat über achtzig Likes.",
+          "lit": "Dieser geben über achtzig Menschen Daumen hoch."
+        },
+        {
+          "id": "h5-pc07-10",
+          "who": "haoran",
+          "zh": "还有一位阿姨写：在线点了包子，配送很快，送到的时候还是热的。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "阿姨|a1 yi2",
+            "写|xie3",
+            "在线|zai4 xian4",
+            "点|dian3",
+            "了|le5",
+            "包子|bao1 zi5",
+            "配送|pei4 song4",
+            "很|hen3",
+            "快|kuai4",
+            "送|song4",
+            "到|dao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "还是|hai2 shi5",
+            "热|re4",
+            "的|de5"
+          ],
+          "spoken": "hai2/you3/yi2/wei4/a1 yi2/xie3 : zai4 xian4/dian3/le5/bao1 zi5 , pei4 song4/hen3/kuai4 , song4/dao4/de5/shi2 hou5/hai2 shi5/re4/de5 .",
+          "de": "Eine Tante schreibt: Online bestellt, schnell geliefert, und als sie ankamen, waren sie noch warm.",
+          "lit": "Es gibt noch eine Tante, die schreibt: Online Baozi bestellt, die Lieferung ist sehr schnell, als sie ankamen, waren sie noch heiß."
+        },
+        {
+          "id": "h5-pc07-11",
+          "who": "xinyi",
+          "zh": "也有人评我们的包装和标志，说那个笑着的包子很可爱。",
+          "words": [
+            "也|ye3",
+            "有|you3",
+            "人|ren2",
+            "评|ping2",
+            "我们|wo3 men5",
+            "的|de5",
+            "包装|bao1 zhuang1",
+            "和|he2",
+            "标志|biao1 zhi4",
+            "说|shuo1",
+            "那个|na4 ge5",
+            "笑|xiao4",
+            "着|zhe5",
+            "的|de5",
+            "包子|bao1 zi5",
+            "很|hen3",
+            "可爱|ke3 ai4"
+          ],
+          "spoken": "ye2/you3/ren2/ping2/wo3 men5/de5/bao1 zhuang1/he2/biao1 zhi4 , shuo1/na4 ge5/xiao4/zhe5/de5/bao1 zi5/hen2/ke3 ai4 .",
+          "de": "Manche bewerten auch die Verpackung und das Logo und finden den lachenden Baozi süß.",
+          "lit": "Es gibt auch Menschen, die unsere Verpackung und das Zeichen bewerten, sie sagen, der lachende Baozi ist sehr niedlich."
+        },
+        {
+          "id": "h5-pc07-12",
+          "who": "haoran",
+          "zh": "还有人说，店里头那个木头柜子很好看，每次来都要拍一张照片。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "人|ren2",
+            "说|shuo1",
+            "店|dian4",
+            "里头|li3 tou5",
+            "那个|na4 ge5",
+            "木头|mu4 tou5",
+            "柜子|gui4 zi5",
+            "很|hen3",
+            "好看|hao3 kan4",
+            "每|mei3",
+            "次|ci4",
+            "来|lai2",
+            "都|dou1",
+            "要|yao4",
+            "拍|pai1",
+            "一|yi1",
+            "张|zhang1",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "hai2/you3/ren2/shuo1 , dian4/li3 tou5/na4 ge5/mu4 tou5/gui4 zi5/hen2/hao3 kan4 , mei3/ci4/lai2/dou1/yao4/pai1/yi4/zhang1/zhao4 pian4 .",
+          "de": "Manche sagen auch, der Holzschrank drinnen im Laden sei schön, sie machten jedes Mal ein Foto davon.",
+          "lit": "Es gibt noch Menschen, die sagen, der Holzschrank im Laden drinnen ist sehr schön, jedes Mal, wenn sie kommen, machen sie ein Foto."
+        },
+        {
+          "id": "h5-pc07-13",
+          "who": "haoran",
+          "zh": "标志是你画的，你当然高兴。",
+          "words": [
+            "标志|biao1 zhi4",
+            "是|shi4",
+            "你|ni3",
+            "画|hua4",
+            "的|de5",
+            "你|ni3",
+            "当然|dang1 ran2",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "biao1 zhi4/shi4/ni3/hua4/de5 , ni3/dang1 ran2/gao1 xing4 .",
+          "de": "Das Logo hast du gezeichnet, klar, dass du dich freust.",
+          "lit": "Das Zeichen hast du gemalt, du bist natürlich froh."
+        },
+        {
+          "id": "h5-pc07-14",
+          "who": "xinyi",
+          "zh": "那么，有没有不好的评价？",
+          "words": [
+            "那么|na4 me5",
+            "有|you3",
+            "没有|mei2 you3",
+            "不|bu4",
+            "好|hao3",
+            "的|de5",
+            "评价|ping2 jia4"
+          ],
+          "spoken": "na4 me5 , you3/mei2 you3/bu4/hao3/de5/ping2 jia4 ?",
+          "de": "Und gibt es auch schlechte Bewertungen?",
+          "lit": "Also, gibt es nicht gute Bewertungen oder nicht?"
+        },
+        {
+          "id": "h5-pc07-15",
+          "who": "haoran",
+          "zh": "有一条，只有三个字：太咸了。一分。",
+          "words": [
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "只有|zhi3 you3",
+            "三|san1",
+            "个|ge4",
+            "字|zi4",
+            "太|tai4",
+            "咸|xian2",
+            "了|le5",
+            "一|yi1",
+            "分|fen1"
+          ],
+          "spoken": "you3/yi4/tiao2 , zhi2 you3/san1/ge5/zi4 : tai4/xian2/le5 . yi4/fen1 .",
+          "de": "Eine, nur drei Zeichen: Zu salzig. Ein Punkt.",
+          "lit": "Es gibt eine, sie hat nur drei Zeichen: zu salzig. Ein Punkt."
+        },
+        {
+          "id": "h5-pc07-16",
+          "who": "xinyi",
+          "zh": "一分？最高是五分吧？",
+          "words": [
+            "一|yi1",
+            "分|fen1",
+            "最|zui4",
+            "高|gao1",
+            "是|shi4",
+            "五|wu3",
+            "分|fen1",
+            "吧|ba5"
+          ],
+          "spoken": "yi4/fen1 ? zui4/gao1/shi4/wu3/fen1/ba5 ?",
+          "de": "Ein Punkt? Das Höchste sind doch fünf?",
+          "lit": "Ein Punkt? Am höchsten sind fünf Punkte, oder?"
+        },
+        {
+          "id": "h5-pc07-17",
+          "who": "haoran",
+          "zh": "对。那天晚上，我一夜都没睡着。",
+          "words": [
+            "对|dui4",
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "一|yi1",
+            "夜|ye4",
+            "都|dou1",
+            "没|mei2",
+            "睡|shui4",
+            "着|zhao2"
+          ],
+          "spoken": "dui4 . na4/tian1/wan3 shang5 , wo3/yi2/ye4/dou1/mei2/shui4/zhao2 .",
+          "de": "Ja. In der Nacht habe ich kein Auge zugetan.",
+          "lit": "Ja. An dem Abend habe ich die ganze Nacht nicht einschlafen können."
+        },
+        {
+          "id": "h5-pc07-18",
+          "who": "xinyi",
+          "zh": "后来呢？",
+          "words": [
+            "后来|hou4 lai2",
+            "呢|ne5"
+          ],
+          "spoken": "hou4 lai2/ne5 ?",
+          "de": "Und dann?"
+        },
+        {
+          "id": "h5-pc07-19",
+          "who": "haoran",
+          "zh": "第二天我就去找马师傅，让他少放一点儿盐。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "我|wo3",
+            "就|jiu4",
+            "去|qu4",
+            "找|zhao3",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "让|rang4",
+            "他|ta1",
+            "少|shao3",
+            "放|fang4",
+            "一点儿|yi4 dian3 r5",
+            "盐|yan2"
+          ],
+          "spoken": "di4/er4/tian1/wo3/jiu4/qu4/zhao2/ma3/shi1 fu5 , rang4/ta1/shao3/fang4/yi4 dian3 r5/yan2 .",
+          "de": "Am nächsten Tag bin ich gleich zu Meister Ma gegangen und habe ihn gebeten, weniger Salz zu nehmen.",
+          "lit": "Am zweiten Tag bin ich gleich zu Meister Ma gegangen und habe ihn ein bisschen weniger Salz hineingeben lassen."
+        },
+        {
+          "id": "h5-pc07-20",
+          "who": "xinyi",
+          "zh": "马师傅怎么说？",
+          "words": [
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "ma3/shi1 fu5/zen3 me5/shuo1 ?",
+          "de": "Und was hat Meister Ma gesagt?",
+          "lit": "Wie hat Meister Ma gesagt?"
+        },
+        {
+          "id": "h5-pc07-21",
+          "who": "haoran",
+          "zh": "他说，开业以前是我让他多放盐的。我说过，大家都爱吃咸的。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "开业|kai1 ye4",
+            "以前|yi3 qian2",
+            "是|shi4",
+            "我|wo3",
+            "让|rang4",
+            "他|ta1",
+            "多|duo1",
+            "放|fang4",
+            "盐|yan2",
+            "的|de5",
+            "我|wo3",
+            "说|shuo1",
+            "过|guo5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "爱|ai4",
+            "吃|chi1",
+            "咸|xian2",
+            "的|de5"
+          ],
+          "spoken": "ta1/shuo1 , kai1 ye4/yi3 qian2/shi4/wo3/rang4/ta1/duo1/fang4/yan2/de5 . wo3/shuo1/guo5 , da4 jia1/dou1/ai4/chi1/xian2/de5 .",
+          "de": "Er sagte, vor der Eröffnung hätte ich ihm doch gesagt, mehr Salz zu nehmen. Ich hätte gemeint, alle äßen gern salzig.",
+          "lit": "Er sagt, vor der Eröffnung war ich es, der ihn mehr Salz hineingeben ließ. Ich habe gesagt, alle essen gern Salziges."
+        },
+        {
+          "id": "h5-pc07-22",
+          "who": "xinyi",
+          "zh": "我早就知道。去年过年，你做的菜也太咸了。",
+          "words": [
+            "我|wo3",
+            "早|zao3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "去年|qu4 nian2",
+            "过年|guo4 nian2",
+            "你|ni3",
+            "做|zuo4",
+            "的|de5",
+            "菜|cai4",
+            "也|ye3",
+            "太|tai4",
+            "咸|xian2",
+            "了|le5"
+          ],
+          "spoken": "wo2/zao3/jiu4/zhi1 dao4 . qu4 nian2/guo4 nian2 , ni3/zuo4/de5/cai4/ye3/tai4/xian2/le5 .",
+          "de": "Wusste ich es doch. Letztes Jahr zum Frühlingsfest war dein Essen auch viel zu salzig.",
+          "lit": "Ich wusste es längst. Letztes Jahr zu Neujahr war das Gericht, das du gemacht hast, auch zu salzig."
+        },
+        {
+          "id": "h5-pc07-23",
+          "who": "haoran",
+          "zh": "现在马师傅少放了盐，网上的评价说，包子比以前更好吃了。",
+          "words": [
+            "现在|xian4 zai4",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "少|shao3",
+            "放|fang4",
+            "了|le5",
+            "盐|yan2",
+            "网上|wang3 shang5",
+            "的|de5",
+            "评价|ping2 jia4",
+            "说|shuo1",
+            "包子|bao1 zi5",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "更|geng4",
+            "好吃|hao3 chi1",
+            "了|le5"
+          ],
+          "spoken": "xian4 zai4/ma3/shi1 fu5/shao3/fang4/le5/yan2 , wang3 shang5/de5/ping2 jia4/shuo1 , bao1 zi5/bi2/yi3 qian2/geng4/hao3 chi1/le5 .",
+          "de": "Jetzt nimmt Meister Ma weniger Salz, und im Netz heißt es, die Baozi schmeckten besser als vorher.",
+          "lit": "Jetzt gibt Meister Ma weniger Salz hinein, die Bewertungen im Netz sagen, die Baozi sind leckerer als früher."
+        },
+        {
+          "id": "h5-pc07-24",
+          "who": "xinyi",
+          "zh": "我也尝了，现在的包子真的超级好吃。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "尝|chang2",
+            "了|le5",
+            "现在|xian4 zai4",
+            "的|de5",
+            "包子|bao1 zi5",
+            "真|zhen1",
+            "的|de5",
+            "超级|chao1 ji2",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "wo2/ye3/chang2/le5 , xian4 zai4/de5/bao1 zi5/zhen1/de5/chao1 ji2/hao3 chi1 .",
+          "de": "Ich habe auch probiert: Die Baozi sind jetzt wirklich super lecker.",
+          "lit": "Ich habe auch gekostet, die Baozi von jetzt sind wirklich superlecker."
+        },
+        {
+          "id": "h5-pc07-25",
+          "who": "xinyi",
+          "zh": "那我得告诉你一件事。",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "得|dei3",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4"
+          ],
+          "spoken": "na4/wo2/dei3/gao4 su5/ni3/yi2/jian4/shi4 .",
+          "de": "Dann muss ich dir etwas sagen.",
+          "lit": "Dann muss ich dir eine Sache sagen."
+        },
+        {
+          "id": "h5-pc07-26",
+          "who": "haoran",
+          "zh": "什么事？",
+          "words": [
+            "什么|shen2 me5",
+            "事|shi4"
+          ],
+          "spoken": "shen2 me5/shi4 ?",
+          "de": "Was denn?",
+          "lit": "Was für eine Sache?"
+        },
+        {
+          "id": "h5-pc07-27",
+          "who": "xinyi",
+          "zh": "那条“太咸了”是我写的。我跟你说，你不听，只好在网上写。",
+          "words": [
+            "那|na4",
+            "条|tiao2",
+            "太|tai4",
+            "咸|xian2",
+            "了|le5",
+            "是|shi4",
+            "我|wo3",
+            "写|xie3",
+            "的|de5",
+            "我|wo3",
+            "跟|gen1",
+            "你|ni3",
+            "说|shuo1",
+            "你|ni3",
+            "不|bu4",
+            "听|ting1",
+            "只好|zhi3 hao3",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "写|xie3"
+          ],
+          "spoken": "na4/tiao2/tai4/xian2/le5/shi4/wo2/xie3/de5 . wo3/gen1/ni3/shuo1 , ni3/bu4/ting1 , zhi2 hao3/zai4/wang3 shang5/xie3 .",
+          "de": "Das „Zu salzig“ war von mir. Wenn ich es dir sage, hörst du ja nicht, da blieb mir nur das Netz.",
+          "lit": "Dieses „zu salzig“ habe ich geschrieben. Ich sage es dir, du hörst nicht zu, ich konnte nur im Netz schreiben."
+        },
+        {
+          "id": "h5-pc07-28",
+          "who": "haoran",
+          "zh": "你！……好吧，这一分不是白给的。",
+          "words": [
+            "你|ni3",
+            "好|hao3",
+            "吧|ba5",
+            "这|zhe4",
+            "一|yi1",
+            "分|fen1",
+            "不|bu4",
+            "是|shi4",
+            "白|bai2",
+            "给|gei3",
+            "的|de5"
+          ],
+          "spoken": "ni3 ! hao3/ba5 , zhe4/yi4/fen1/bu2/shi4/bai2/gei3/de5 .",
+          "de": "Du! … Na gut, der eine Punkt war nicht umsonst.",
+          "lit": "Du! … Na gut, dieser eine Punkt ist nicht umsonst gegeben."
+        },
+        {
+          "id": "h5-pc07-29",
+          "who": "xinyi",
+          "zh": "上个星期，我们还发起了一个活动：给新包子起名字。",
+          "words": [
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我们|wo3 men5",
+            "还|hai2",
+            "发起|fa1 qi3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "活动|huo2 dong4",
+            "给|gei3",
+            "新|xin1",
+            "包子|bao1 zi5",
+            "起|qi3",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "shang4/ge5/xing1 qi1 , wo3 men5/hai2/fa1 qi3/le5/yi2/ge5/huo2 dong4 : gei3/xin1/bao1 zi5/qi3/ming2 zi5 .",
+          "de": "Letzte Woche haben wir außerdem eine Aktion gestartet: einen Namen für den neuen Baozi finden.",
+          "lit": "Letzte Woche haben wir noch eine Aktion ins Leben gerufen: dem neuen Baozi einen Namen geben."
+        },
+        {
+          "id": "h5-pc07-30",
+          "who": "haoran",
+          "zh": "最好的名字是一个中学生起的：小窗台。他可以免费吃一个星期包子。",
+          "words": [
+            "最好|zui4 hao3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "中学生|zhong1 xue2 sheng1",
+            "起|qi3",
+            "的|de5",
+            "小|xiao3",
+            "窗台|chuang1 tai2",
+            "他|ta1",
+            "可以|ke3 yi3",
+            "免费|mian3 fei4",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "zui4 hao3/de5/ming2 zi5/shi4/yi2/ge5/zhong1 xue2 sheng1/qi3/de5 : xiao3/chuang1 tai2 . ta1/ke2 yi2/mian3 fei4/chi1/yi2/ge5/xing1 qi1/bao1 zi5 .",
+          "de": "Den besten Namen hat ein Mittelschüler gefunden: „Kleine Fensterbank“. Er bekommt eine Woche lang Baozi umsonst.",
+          "lit": "Den besten Namen hat ein Mittelschüler gegeben: Kleines Fensterbrett. Er kann eine Woche lang kostenlos Baozi essen."
+        },
+        {
+          "id": "h5-pc07-31",
+          "who": "xinyi",
+          "zh": "欢迎大家跟我们互动，扫一下窗台上的二维码就行。下次见！",
+          "words": [
+            "欢迎|huan1 ying2",
+            "大家|da4 jia1",
+            "跟|gen1",
+            "我们|wo3 men5",
+            "互动|hu4 dong4",
+            "扫|sao3",
+            "一下|yi2 xia4",
+            "窗台|chuang1 tai2",
+            "上|shang4",
+            "的|de5",
+            "二维码|er4 wei2 ma3",
+            "就|jiu4",
+            "行|xing2",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "huan1 ying2/da4 jia1/gen1/wo3 men5/hu4 dong4 , sao3/yi2 xia4/chuang1 tai2/shang5/de5/er4 wei2 ma3/jiu4/xing2 . xia4/ci4/jian4 !",
+          "de": "Macht gern mit uns mit: Einfach den QR-Code an der Fensterbank scannen. Bis zum nächsten Mal!",
+          "lit": "Alle sind willkommen, mit uns zu interagieren, es reicht, einmal den QR-Code auf dem Fensterbrett zu scannen. Bis nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo machen die beiden heute den Podcast?",
+          "options": [
+            "drinnen im Laden",
+            "in Xinyis Wohnung",
+            "in Haorans alter Firma"
+          ],
+          "answer": 0,
+          "at": "h5-pc07-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc07-04",
+          "q": {
+            "id": "h5-pc07-q1",
+            "zh": "网上一共有多少条评价？",
+            "words": [
+              "网上|wang3 shang5",
+              "一共|yi2 gong4",
+              "有|you3",
+              "多少|duo1 shao5",
+              "条|tiao2",
+              "评价|ping2 jia4"
+            ],
+            "spoken": "wang3 shang5/yi2 gong4/you3/duo1 shao5/tiao2/ping2 jia4 ?",
+            "de": "Wie viele Bewertungen gibt es im Netz insgesamt?"
+          },
+          "options": [
+            {
+              "id": "h5-pc07-q1a",
+              "zh": "两百多条。",
+              "words": [
+                "两|liang3",
+                "百|bai3",
+                "多|duo1",
+                "条|tiao2"
+              ],
+              "spoken": "liang2/bai3/duo1/tiao2 .",
+              "de": "Über zweihundert."
+            },
+            {
+              "id": "h5-pc07-q1b",
+              "zh": "二十多条。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "多|duo1",
+                "条|tiao2"
+              ],
+              "spoken": "er4/shi2/duo1/tiao2 .",
+              "de": "Über zwanzig."
+            },
+            {
+              "id": "h5-pc07-q1c",
+              "zh": "两千多条。",
+              "words": [
+                "两|liang3",
+                "千|qian1",
+                "多|duo1",
+                "条|tiao2"
+              ],
+              "spoken": "liang3/qian1/duo1/tiao2 .",
+              "de": "Über zweitausend."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Worum geht es in der ersten Bewertung eigentlich?",
+          "options": [
+            "um den Rabatt, nicht um die Baozi",
+            "um die Verpackung",
+            "um die Lieferung"
+          ],
+          "answer": 0,
+          "at": "h5-pc07-07",
+          "from": "h5-pc07-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc07-09",
+          "gap": 8,
+          "wrong": [
+            "包装|bao1 zhuang1",
+            "开通|kai1 tong1"
+          ]
+        },
+        {
+          "q": "Was schreibt die Tante?",
+          "options": [
+            "Die Lieferung war schnell, die Baozi waren noch warm.",
+            "Die Baozi waren kalt.",
+            "Sie musste lange anstehen."
+          ],
+          "answer": 0,
+          "at": "h5-pc07-10"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc07-15",
+          "q": {
+            "id": "h5-pc07-q2",
+            "zh": "那条不好的评价写了什么？",
+            "words": [
+              "那|na4",
+              "条|tiao2",
+              "不|bu4",
+              "好|hao3",
+              "的|de5",
+              "评价|ping2 jia4",
+              "写|xie3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "na4/tiao2/bu4/hao3/de5/ping2 jia4/xie3/le5/shen2 me5 ?",
+            "de": "Was steht in der schlechten Bewertung?"
+          },
+          "options": [
+            {
+              "id": "h5-pc07-q2a",
+              "zh": "太咸了。",
+              "words": [
+                "太|tai4",
+                "咸|xian2",
+                "了|le5"
+              ],
+              "spoken": "tai4/xian2/le5 .",
+              "de": "Zu salzig."
+            },
+            {
+              "id": "h5-pc07-q2b",
+              "zh": "太贵了。",
+              "words": [
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "tai4/gui4/le5 .",
+              "de": "Zu teuer."
+            },
+            {
+              "id": "h5-pc07-q2c",
+              "zh": "太小了。",
+              "words": [
+                "太|tai4",
+                "小|xiao3",
+                "了|le5"
+              ],
+              "spoken": "tai4/xiao3/le5 .",
+              "de": "Zu klein."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum waren die Baozi so salzig?",
+          "options": [
+            "Haoran hatte Meister Ma gesagt, mehr Salz zu nehmen.",
+            "Meister Ma isst selbst gern salzig.",
+            "Der Lieferant hatte falsches Salz gebracht."
+          ],
+          "answer": 0,
+          "at": "h5-pc07-21",
+          "from": "h5-pc07-19"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc07-22"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc07-25",
+          "at": "h5-pc07-27",
+          "q": {
+            "id": "h5-pc07-q3",
+            "zh": "那条一分的评价是谁写的？",
+            "words": [
+              "那|na4",
+              "条|tiao2",
+              "一|yi1",
+              "分|fen1",
+              "的|de5",
+              "评价|ping2 jia4",
+              "是|shi4",
+              "谁|shei2",
+              "写|xie3",
+              "的|de5"
+            ],
+            "spoken": "na4/tiao2/yi4/fen1/de5/ping2 jia4/shi4/shei2/xie3/de5 ?",
+            "de": "Wer hat die Bewertung mit einem Punkt geschrieben?"
+          },
+          "options": [
+            {
+              "id": "h5-pc07-q3a",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h5-pc07-q3b",
+              "zh": "马师傅。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5"
+              ],
+              "spoken": "ma3/shi1 fu5 .",
+              "de": "Meister Ma."
+            },
+            {
+              "id": "h5-pc07-q3c",
+              "zh": "一个中学生。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "中学生|zhong1 xue2 sheng1"
+              ],
+              "spoken": "yi2/ge5/zhong1 xue2 sheng1 .",
+              "de": "Ein Mittelschüler."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bekommt der Mittelschüler für den besten Namen?",
+          "options": [
+            "eine Woche lang Baozi umsonst",
+            "einen Blumenstrauß",
+            "einen Platz im Podcast"
+          ],
+          "answer": 0,
+          "at": "h5-pc07-30"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc07-03",
+            "h5-pc07-17",
+            "h5-pc07-23",
+            "h5-pc07-31"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

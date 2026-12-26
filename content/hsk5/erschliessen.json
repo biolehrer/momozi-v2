@@ -361,6 +361,55 @@
         "家具|jia1 ju4",
         "工人|gong1 ren2"
       ]
+    },
+    "气球|qi4 qiu2": {
+      "wrong": [
+        "空气|kong1 qi4",
+        "足球|zu2 qiu2",
+        "生气|sheng1 qi4"
+      ]
+    },
+    "路人|lu4 ren2": {
+      "wrong": [
+        "路口|lu4 kou3",
+        "客人|ke4 ren2",
+        "一路|yi2 lu4"
+      ]
+    },
+    "盒饭|he2 fan4": {
+      "wrong": [
+        "盒子|he2 zi5",
+        "米饭|mi3 fan4",
+        "饭店|fan4 dian4"
+      ]
+    },
+    "剪刀|jian3 dao1": {
+      "wrong": [
+        "刀|dao1",
+        "剪|jian3",
+        "理发|li3 fa4"
+      ]
+    },
+    "售价|shou4 jia4": {
+      "wrong": [
+        "价格|jia4 ge2",
+        "物价|wu4 jia4",
+        "降价|jiang4 jia4"
+      ]
+    },
+    "包装|bao1 zhuang1": {
+      "wrong": [
+        "包子|bao1 zi5",
+        "服装|fu2 zhuang1",
+        "装|zhuang1"
+      ]
+    },
+    "点赞|dian3 zan4": {
+      "wrong": [
+        "赞成|zan4 cheng2",
+        "点心|dian3 xin5",
+        "优点|you1 dian3"
+      ]
     }
   }
 }
