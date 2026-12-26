@@ -78624,8 +78624,9 @@
     },
     {
       "id": "h5-l63-s18",
-      "zh": "这个湖竟然是人工的！",
+      "zh": "啊，这个湖竟然是人工的！",
       "words": [
+        "啊|a1",
         "这个|zhe4 ge5",
         "湖|hu2",
         "竟然|jing4 ran2",
@@ -78633,8 +78634,8 @@
         "人工|ren2 gong1",
         "的|de5"
       ],
-      "spoken": "zhe4 ge5/hu2/jing4 ran2/shi4/ren2 gong1/de5 !",
-      "de": "Dieser See ist tatsächlich künstlich angelegt!"
+      "spoken": "a1 , zhe4 ge5/hu2/jing4 ran2/shi4/ren2 gong1/de5 !",
+      "de": "Ah, dieser See ist tatsächlich künstlich angelegt!"
     },
     {
       "id": "h5-l63-s19",
@@ -81262,26 +81263,29 @@
     },
     {
       "id": "h5-l65-s16",
-      "zh": "高老师说：你代表我们的研究小组去讲，好不好？",
+      "zh": "高老师说：我们选你为研究小组的代表，你去讲，好不好？",
       "words": [
         "高|gao1",
         "老师|lao3 shi1",
         "说|shuo1",
-        "你|ni3",
-        "代表|dai4 biao3",
         "我们|wo3 men5",
-        "的|de5",
+        "选|xuan3",
+        "你|ni3",
+        "为|wei2",
         "研究|yan2 jiu1",
         "小组|xiao3 zu3",
+        "的|de5",
+        "代表|dai4 biao3",
+        "你|ni3",
         "去|qu4",
         "讲|jiang3",
         "好|hao3",
         "不|bu4",
         "好|hao3"
       ],
-      "spoken": "gao1/lao3 shi1/shuo1 : ni3/dai4 biao2/wo3 men5/de5/yan2 jiu1/xiao2 zu3/qu4/jiang3 , hao3/bu5/hao3 ?",
-      "de": "Frau Gao sagt: Wie wäre es, wenn du für unsere Forschungsgruppe sprichst?",
-      "lit": "Frau Gao sagt: Du vertrittst unsere Forschungsgruppe und gehst sprechen, gut oder nicht gut?"
+      "spoken": "gao1/lao3 shi1/shuo1 : wo3 men5/xuan2/ni3/wei2/yan2 jiu1/xiao2 zu3/de5/dai4 biao3 , ni3/qu4/jiang3 , hao3/bu5/hao3 ?",
+      "de": "Frau Gao sagt: Wir wählen dich zur Vertreterin der Forschungsgruppe, übernimmst du den Vortrag?",
+      "lit": "Frau Gao sagt: Wir wählen dich als Vertreterin der Forschungsgruppe, du gehst sprechen, gut oder nicht gut?"
     },
     {
       "id": "h5-l65-s17",
@@ -110014,20 +110018,21 @@
     },
     {
       "id": "h5-l85-s10",
-      "zh": "妹妹一边看一边说：太了不起了！",
+      "zh": "妹妹一边看一边说：啊，太了不起了！",
       "words": [
         "妹妹|mei4 mei5",
         "一边|yi4 bian1",
         "看|kan4",
         "一边|yi4 bian1",
         "说|shuo1",
+        "啊|a1",
         "太|tai4",
         "了不起|liao3 bu5 qi3",
         "了|le5"
       ],
-      "spoken": "mei4 mei5/yi4 bian1/kan4/yi4 bian1/shuo1 : tai4/liao3 bu5 qi3/le5 !",
-      "de": "Die Schwester schaut und sagt immer wieder: Einfach großartig!",
-      "lit": "Die jüngere Schwester schaut und sagt gleichzeitig: Zu großartig!"
+      "spoken": "mei4 mei5/yi4 bian1/kan4/yi4 bian1/shuo1 : a1 , tai4/liao3 bu5 qi3/le5 !",
+      "de": "Die Schwester schaut und sagt immer wieder: Ah, einfach großartig!",
+      "lit": "Die jüngere Schwester schaut und sagt gleichzeitig: Ah, zu großartig!"
     },
     {
       "id": "h5-l85-s11",
