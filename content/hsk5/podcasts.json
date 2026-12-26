@@ -25783,6 +25783,1103 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc27",
+      "title": "So schützt man sich",
+      "scene": "Xinyi ist aus Yunnan zurück. Mit Haoran spricht sie darüber, wie man Betrug erkennt.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc27-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡，我刚从云南回来。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "刚|gang1",
+            "从|cong2",
+            "云南|yun2 nan2",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 , wo3/gang1/cong2/yun2 nan2/hui2 lai5 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi und gerade aus Yunnan zurück.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi, ich bin gerade aus Yunnan zurückgekommen."
+        },
+        {
+          "id": "h5-pc27-02",
+          "who": "haoran",
+          "zh": "我是浩然。欣怡不在的这个星期，她爷爷差点儿被人骗了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "欣怡|xin1 yi2",
+            "不|bu4",
+            "在|zai4",
+            "的|de5",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "她|ta1",
+            "爷爷|ye2 ye5",
+            "差点儿|cha4 dian3 r5",
+            "被|bei4",
+            "人|ren2",
+            "骗|pian4",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . xin1 yi2/bu2/zai4/de5/zhe4 ge5/xing1 qi1 , ta1/ye2 ye5/cha4 dian3 r5/bei4/ren2/pian4/le5 .",
+          "de": "Ich bin Haoran. In der Woche, in der Xinyi weg war, wäre ihr Opa beinahe betrogen worden.",
+          "lit": "Ich bin Haoran. In dieser Woche, in der Xinyi nicht da war, wäre ihr Opa beinahe von jemandem betrogen worden."
+        },
+        {
+          "id": "h5-pc27-03",
+          "who": "xinyi",
+          "zh": "是啊，我在山里接到妈妈的电话，急得不得了。今天我们就来聊聊，怎么防骗。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "我|wo3",
+            "在|zai4",
+            "山|shan1",
+            "里|li3",
+            "接|jie1",
+            "到|dao4",
+            "妈妈|ma1 ma5",
+            "的|de5",
+            "电话|dian4 hua4",
+            "急|ji2",
+            "得|de5",
+            "不得了|bu4 de2 liao3",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "来|lai2",
+            "聊|liao2",
+            "聊|liao2",
+            "怎么|zen3 me5",
+            "防|fang2",
+            "骗|pian4"
+          ],
+          "spoken": "shi4/a5 , wo3/zai4/shan1/li5/jie1/dao4/ma1 ma5/de5/dian4 hua4 , ji2/de5/bu4 de2 liao3 . jin1 tian1/wo3 men5/jiu4/lai2/liao2/liao2 , zen3 me5/fang2/pian4 .",
+          "de": "Ja, ich habe in den Bergen den Anruf meiner Mutter bekommen und war furchtbar aufgeregt. Heute sprechen wir darüber, wie man sich vor Betrug schützt.",
+          "lit": "Ja, ich habe in den Bergen den Anruf von Mama bekommen, ich war so in Sorge, dass es kaum auszuhalten war. Heute plaudern wir eben darüber, wie man sich vor Betrug schützt."
+        },
+        {
+          "id": "h5-pc27-04",
+          "who": "haoran",
+          "zh": "先说那伙人的手段。他们先发短信，再打电话，一会儿说是银行的，一会儿又说是警察。",
+          "words": [
+            "先|xian1",
+            "说|shuo1",
+            "那|na4",
+            "伙|huo3",
+            "人|ren2",
+            "的|de5",
+            "手段|shou3 duan4",
+            "他们|ta1 men5",
+            "先|xian1",
+            "发|fa1",
+            "短信|duan3 xin4",
+            "再|zai4",
+            "打电话|da3 dian4 hua4",
+            "一会儿|yi2 hui4 r5",
+            "说|shuo1",
+            "是|shi4",
+            "银行|yin2 hang2",
+            "的|de5",
+            "一会儿|yi2 hui4 r5",
+            "又|you4",
+            "说|shuo1",
+            "是|shi4",
+            "警察|jing3 cha2"
+          ],
+          "spoken": "xian1/shuo1/na4/huo3/ren2/de5/shou3 duan4 . ta1 men5/xian1/fa1/duan3 xin4 , zai4/da3 dian4 hua4 , yi2 hui4 r5/shuo1/shi4/yin2 hang2/de5 , yi2 hui4 r5/you4/shuo1/shi4/jing3 cha2 .",
+          "de": "Zuerst zu den Tricks der Bande. Erst schicken sie eine SMS, dann rufen sie an, mal sagen sie, sie seien von der Bank, dann wieder, sie seien die Polizei.",
+          "lit": "Zuerst sprechen wir über die Mittel jener Bande. Sie schicken zuerst eine SMS, dann rufen sie an, mal sagen sie, sie sind von der Bank, mal sagen sie wieder, sie sind Polizei."
+        },
+        {
+          "id": "h5-pc27-05",
+          "who": "xinyi",
+          "zh": "他们说话相当客气，电话号码看起来也很像银行的。所以开始的时候，我爷爷很信任他们。",
+          "words": [
+            "他们|ta1 men5",
+            "说话|shuo1 hua4",
+            "相当|xiang1 dang1",
+            "客气|ke4 qi5",
+            "电话|dian4 hua4",
+            "号码|hao4 ma3",
+            "看|kan4",
+            "起来|qi3 lai2",
+            "也|ye3",
+            "很|hen3",
+            "像|xiang4",
+            "银行|yin2 hang2",
+            "的|de5",
+            "所以|suo3 yi3",
+            "开始|kai1 shi3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "很|hen3",
+            "信任|xin4 ren4",
+            "他们|ta1 men5"
+          ],
+          "spoken": "ta1 men5/shuo1 hua4/xiang1 dang1/ke4 qi5 , dian4 hua4/hao4 ma3/kan4/qi3 lai5/ye2/hen3/xiang4/yin2 hang2/de5 . suo2 yi3/kai1 shi3/de5/shi2 hou5 , wo3/ye2 ye5/hen3/xin4 ren4/ta1 men5 .",
+          "de": "Sie reden ziemlich höflich, und die Nummer sieht auch aus wie die einer Bank. Deshalb hat mein Opa ihnen am Anfang sehr vertraut.",
+          "lit": "Sie sprechen ziemlich höflich, die Telefonnummer sieht auch der einer Bank sehr ähnlich. Deshalb hat mein Opa ihnen am Anfang sehr vertraut."
+        },
+        {
+          "id": "h5-pc27-06",
+          "who": "haoran",
+          "zh": "警察说，有一点最重要：只要电话里让你转钱，就一定是骗人的。",
+          "words": [
+            "警察|jing3 cha2",
+            "说|shuo1",
+            "有|you3",
+            "一|yi1",
+            "点|dian3",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "只要|zhi3 yao4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "让|rang4",
+            "你|ni3",
+            "转|zhuan3",
+            "钱|qian2",
+            "就|jiu4",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "骗|pian4",
+            "人|ren2",
+            "的|de5"
+          ],
+          "spoken": "jing3 cha2/shuo1 , you3/yi1/dian3/zui4/zhong4 yao4 : zhi3 yao4/dian4 hua4/li3/rang4/ni2/zhuan3/qian2 , jiu4/yi2 ding4/shi4/pian4/ren2/de5 .",
+          "de": "Die Polizei sagt, eins ist am wichtigsten: Sobald dich jemand am Telefon Geld überweisen lässt, ist es garantiert Betrug.",
+          "lit": "Die Polizei sagt, ein Punkt ist am wichtigsten: Sobald man dich im Telefon Geld überweisen lässt, ist es bestimmt Betrug."
+        },
+        {
+          "id": "h5-pc27-07",
+          "who": "xinyi",
+          "zh": "还有，真正的警察不会让你别告诉家里人，也没有什么安全账户。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "真正|zhen1 zheng4",
+            "的|de5",
+            "警察|jing3 cha2",
+            "不|bu4",
+            "会|hui4",
+            "让|rang4",
+            "你|ni3",
+            "别|bie2",
+            "告诉|gao4 su5",
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "什么|shen2 me5",
+            "安全|an1 quan2",
+            "账户|zhang4 hu4"
+          ],
+          "spoken": "hai2/you3 , zhen1 zheng4/de5/jing3 cha2/bu2/hui4/rang4/ni3/bie2/gao4 su5/jia1/li5/ren2 , ye3/mei2 you3/shen2 me5/an1 quan2/zhang4 hu4 .",
+          "de": "Außerdem: Echte Polizisten sagen dir nicht, dass du es deiner Familie verschweigen sollst, und ein sicheres Konto gibt es auch nicht.",
+          "lit": "Außerdem lassen echte Polizisten dich nicht den Leuten zu Hause nichts sagen, und so etwas wie ein sicheres Konto gibt es auch nicht."
+        },
+        {
+          "id": "h5-pc27-08",
+          "who": "haoran",
+          "zh": "他们还会威胁你，让你害怕，没时间想。这时候最重要的是：先挂电话，再问家里人。",
+          "words": [
+            "他们|ta1 men5",
+            "还|hai2",
+            "会|hui4",
+            "威胁|wei1 xie2",
+            "你|ni3",
+            "让|rang4",
+            "你|ni3",
+            "害怕|hai4 pa4",
+            "没|mei2",
+            "时间|shi2 jian1",
+            "想|xiang3",
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "最|zui4",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "是|shi4",
+            "先|xian1",
+            "挂|gua4",
+            "电话|dian4 hua4",
+            "再|zai4",
+            "问|wen4",
+            "家|jia1",
+            "里|li3",
+            "人|ren2"
+          ],
+          "spoken": "ta1 men5/hai2/hui4/wei1 xie2/ni3 , rang4/ni3/hai4 pa4 , mei2/shi2 jian1/xiang3 . zhe4/shi2 hou5/zui4/zhong4 yao4/de5/shi4 : xian1/gua4/dian4 hua4 , zai4/wen4/jia1/li5/ren2 .",
+          "de": "Sie drohen dir auch, damit du Angst hast und keine Zeit zum Nachdenken. Dann ist das Wichtigste: erst auflegen, dann die Familie fragen.",
+          "lit": "Sie werden dich noch bedrohen, dich ängstlich machen, damit du keine Zeit zum Nachdenken hast. In diesem Moment ist das Wichtigste: zuerst auflegen, dann die Leute zu Hause fragen."
+        },
+        {
+          "id": "h5-pc27-09",
+          "who": "xinyi",
+          "zh": "很多人觉得，只有老人才会上当。其实不是这样。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "觉得|jue2 de5",
+            "只有|zhi3 you3",
+            "老人|lao3 ren2",
+            "才|cai2",
+            "会|hui4",
+            "上|shang4",
+            "当|dang4",
+            "其实|qi2 shi2",
+            "不|bu4",
+            "是|shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "hen3/duo1/ren2/jue2 de5 , zhi2 you2/lao3 ren2/cai2/hui4/shang4/dang4 . qi2 shi2/bu2/shi4/zhe4 yang4 .",
+          "de": "Viele glauben, nur alte Leute fallen auf so etwas herein. Das stimmt aber nicht.",
+          "lit": "Viele Menschen finden, nur alte Menschen fallen herein. In Wirklichkeit ist es nicht so."
+        },
+        {
+          "id": "h5-pc27-10",
+          "who": "haoran",
+          "zh": "说到这个，我得承认：上个星期，我也差点儿上当。",
+          "words": [
+            "说|shuo1",
+            "到|dao4",
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "得|dei3",
+            "承认|cheng2 ren4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "也|ye3",
+            "差点儿|cha4 dian3 r5",
+            "上|shang4",
+            "当|dang4"
+          ],
+          "spoken": "shuo1/dao4/zhe4 ge5 , wo2/dei3/cheng2 ren4 : shang4/ge5/xing1 qi1 , wo2/ye3/cha4 dian3 r5/shang4/dang4 .",
+          "de": "Wo wir gerade dabei sind, muss ich zugeben: Letzte Woche wäre ich auch fast hereingefallen.",
+          "lit": "Wenn wir davon sprechen, muss ich zugeben: Letzte Woche bin ich auch beinahe hereingefallen."
+        },
+        {
+          "id": "h5-pc27-11",
+          "who": "xinyi",
+          "zh": "什么？你也？快跟大家说说！",
+          "words": [
+            "什么|shen2 me5",
+            "你|ni3",
+            "也|ye3",
+            "快|kuai4",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "说说|shuo1 shuo5"
+          ],
+          "spoken": "shen2 me5 ? ni2/ye3 ? kuai4/gen1/da4 jia1/shuo1 shuo5 !",
+          "de": "Was? Du auch? Erzähl schnell!",
+          "lit": "Was? Du auch? Erzähl es schnell allen!"
+        },
+        {
+          "id": "h5-pc27-12",
+          "who": "haoran",
+          "zh": "有人打电话说，我买的东西在路上丢失了，要退给我两倍的钱。",
+          "words": [
+            "有|you3",
+            "人|ren2",
+            "打电话|da3 dian4 hua4",
+            "说|shuo1",
+            "我|wo3",
+            "买|mai3",
+            "的|de5",
+            "东西|dong1 xi5",
+            "在|zai4",
+            "路上|lu4 shang5",
+            "丢失|diu1 shi1",
+            "了|le5",
+            "要|yao4",
+            "退|tui4",
+            "给|gei3",
+            "我|wo3",
+            "两|liang3",
+            "倍|bei4",
+            "的|de5",
+            "钱|qian2"
+          ],
+          "spoken": "you3/ren2/da3 dian4 hua4/shuo1 , wo2/mai3/de5/dong1 xi5/zai4/lu4 shang5/diu1 shi1/le5 , yao4/tui4/gei2/wo2/liang3/bei4/de5/qian2 .",
+          "de": "Jemand rief an und sagte, etwas, das ich gekauft hätte, sei unterwegs verloren gegangen, und ich bekäme das Doppelte zurück.",
+          "lit": "Jemand rief an und sagte, die Sache, die ich gekauft habe, sei unterwegs verloren gegangen, man werde mir doppelt so viel Geld zurückgeben."
+        },
+        {
+          "id": "h5-pc27-13",
+          "who": "haoran",
+          "zh": "他让我把手机上收到的六个数字告诉他。我差点儿就说了。",
+          "words": [
+            "他|ta1",
+            "让|rang4",
+            "我|wo3",
+            "把|ba3",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "收到|shou1 dao4",
+            "的|de5",
+            "六|liu4",
+            "个|ge4",
+            "数字|shu4 zi4",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "我|wo3",
+            "差点儿|cha4 dian3 r5",
+            "就|jiu4",
+            "说|shuo1",
+            "了|le5"
+          ],
+          "spoken": "ta1/rang4/wo2/ba2/shou3 ji1/shang5/shou1 dao4/de5/liu4/ge5/shu4 zi4/gao4 su5/ta1 . wo3/cha4 dian3 r5/jiu4/shuo1/le5 .",
+          "de": "Er wollte, dass ich ihm die sechs Ziffern nenne, die auf meinem Handy angekommen waren. Fast hätte ich es getan.",
+          "lit": "Er ließ mich ihm die sechs Ziffern sagen, die ich auf dem Handy bekommen hatte. Ich hätte es beinahe gesagt."
+        },
+        {
+          "id": "h5-pc27-14",
+          "who": "xinyi",
+          "zh": "后来呢？",
+          "words": [
+            "后来|hou4 lai2",
+            "呢|ne5"
+          ],
+          "spoken": "hou4 lai2/ne5 ?",
+          "de": "Und dann?",
+          "lit": "Und später?"
+        },
+        {
+          "id": "h5-pc27-15",
+          "who": "haoran",
+          "zh": "后来我突然想到，那几天我根本没在网上买东西！",
+          "words": [
+            "后来|hou4 lai2",
+            "我|wo3",
+            "突然|tu1 ran2",
+            "想|xiang3",
+            "到|dao4",
+            "那|na4",
+            "几|ji3",
+            "天|tian1",
+            "我|wo3",
+            "根本|gen1 ben3",
+            "没|mei2",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "hou4 lai2/wo3/tu1 ran2/xiang3/dao4 , na4/ji3/tian1/wo3/gen1 ben3/mei2/zai4/wang3 shang5/mai3/dong1 xi5 !",
+          "de": "Dann fiel mir plötzlich ein, dass ich in den Tagen überhaupt nichts im Netz gekauft hatte!",
+          "lit": "Später dachte ich plötzlich daran, in jenen Tagen hatte ich überhaupt nicht im Netz Sachen gekauft!"
+        },
+        {
+          "id": "h5-pc27-16",
+          "who": "xinyi",
+          "zh": "哈哈，你是反应太慢，还是过于相信别人？",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "你|ni3",
+            "是|shi4",
+            "反应|fan3 ying4",
+            "太|tai4",
+            "慢|man4",
+            "还是|hai2 shi5",
+            "过于|guo4 yu2",
+            "相信|xiang1 xin4",
+            "别人|bie2 ren2"
+          ],
+          "spoken": "ha1/ha1 , ni3/shi4/fan3 ying4/tai4/man4 , hai2 shi5/guo4 yu2/xiang1 xin4/bie2 ren2 ?",
+          "de": "Haha, warst du zu langsam, oder vertraust du anderen zu sehr?",
+          "lit": "Haha, hast du zu langsam reagiert, oder glaubst du anderen übermäßig?"
+        },
+        {
+          "id": "h5-pc27-17",
+          "who": "haoran",
+          "zh": "都有吧。所以年轻人也别觉得自己聪明。他们的手段很多，变得也较快。",
+          "words": [
+            "都|dou1",
+            "有|you3",
+            "吧|ba5",
+            "所以|suo3 yi3",
+            "年轻|nian2 qing1",
+            "人|ren2",
+            "也|ye3",
+            "别|bie2",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "聪明|cong1 ming2",
+            "他们|ta1 men5",
+            "的|de5",
+            "手段|shou3 duan4",
+            "很|hen3",
+            "多|duo1",
+            "变|bian4",
+            "得|de5",
+            "也|ye3",
+            "较|jiao4",
+            "快|kuai4"
+          ],
+          "spoken": "dou1/you3/ba5 . suo2 yi3/nian2 qing1/ren2/ye3/bie2/jue2 de5/zi4 ji3/cong1 ming2 . ta1 men5/de5/shou3 duan4/hen3/duo1 , bian4/de5/ye3/jiao4/kuai4 .",
+          "de": "Beides, schätze ich. Deshalb sollten sich auch junge Leute nicht für schlau halten. Die haben viele Tricks, und die ändern sich ziemlich schnell.",
+          "lit": "Beides vermutlich. Deshalb sollen junge Menschen auch nicht finden, dass sie selbst klug sind. Ihre Mittel sind viele, sie ändern sich auch relativ schnell."
+        },
+        {
+          "id": "h5-pc27-18",
+          "who": "xinyi",
+          "zh": "还有，星期五我爷爷又收到了一封信，说是从政府部门寄来的。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "又|you4",
+            "收到|shou1 dao4",
+            "了|le5",
+            "一|yi1",
+            "封|feng1",
+            "信|xin4",
+            "说|shuo1",
+            "是|shi4",
+            "从|cong2",
+            "政府|zheng4 fu3",
+            "部门|bu4 men2",
+            "寄|ji4",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "hai2/you3 , xing1 qi1/wu2/wo3/ye2 ye5/you4/shou1 dao4/le5/yi4/feng1/xin4 , shuo1/shi4/cong2/zheng4 fu3/bu4 men2/ji4/lai2/de5 .",
+          "de": "Und noch etwas: Am Freitag hat mein Opa auch noch einen Brief bekommen, angeblich von einer Behörde.",
+          "lit": "Außerdem hat mein Opa am Freitag wieder einen Brief bekommen, es hieß, er sei von einer Regierungsbehörde geschickt worden."
+        },
+        {
+          "id": "h5-pc27-19",
+          "who": "haoran",
+          "zh": "这次他相当小心。信封上的日期很模糊，邮票也贴反了。",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "他|ta1",
+            "相当|xiang1 dang1",
+            "小心|xiao3 xin1",
+            "信封|xin4 feng1",
+            "上|shang4",
+            "的|de5",
+            "日期|ri4 qi1",
+            "很|hen3",
+            "模糊|mo2 hu5",
+            "邮票|you2 piao4",
+            "也|ye3",
+            "贴|tie1",
+            "反|fan3",
+            "了|le5"
+          ],
+          "spoken": "zhe4/ci4/ta1/xiang1 dang1/xiao3 xin1 . xin4 feng1/shang4/de5/ri4 qi1/hen3/mo2 hu5 , you2 piao4/ye3/tie1/fan3/le5 .",
+          "de": "Diesmal war er ziemlich vorsichtig. Das Datum auf dem Umschlag war verschwommen, und die Briefmarke klebte verkehrt herum.",
+          "lit": "Dieses Mal war er ziemlich vorsichtig. Das Datum auf dem Umschlag war unscharf, die Briefmarke war auch verkehrt herum aufgeklebt."
+        },
+        {
+          "id": "h5-pc27-20",
+          "who": "xinyi",
+          "zh": "他自己去了一趟邮局。邮局的人说，这样的信最近来了好几封，都不是政府寄的。",
+          "words": [
+            "他|ta1",
+            "自己|zi4 ji3",
+            "去|qu4",
+            "了|le5",
+            "一|yi1",
+            "趟|tang4",
+            "邮局|you2 ju2",
+            "邮局|you2 ju2",
+            "的|de5",
+            "人|ren2",
+            "说|shuo1",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "信|xin4",
+            "最近|zui4 jin4",
+            "来|lai2",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "封|feng1",
+            "都|dou1",
+            "不|bu4",
+            "是|shi4",
+            "政府|zheng4 fu3",
+            "寄|ji4",
+            "的|de5"
+          ],
+          "spoken": "ta1/zi4 ji3/qu4/le5/yi2/tang4/you2 ju2 . you2 ju2/de5/ren2/shuo1 , zhe4 yang4/de5/xin4/zui4 jin4/lai2/le5/hao2/ji3/feng1 , dou1/bu2/shi4/zheng4 fu3/ji4/de5 .",
+          "de": "Er ist selbst zur Post gegangen. Dort hieß es, solche Briefe seien in letzter Zeit mehrmals gekommen, keiner davon von einer Behörde.",
+          "lit": "Er ist selbst einmal zur Post gegangen. Die Leute der Post sagten, solche Briefe sind in letzter Zeit etliche gekommen, alle nicht von der Regierung geschickt."
+        },
+        {
+          "id": "h5-pc27-21",
+          "who": "haoran",
+          "zh": "你爷爷现在可厉害了！他说，事情的轻重，他分得清楚。",
+          "words": [
+            "你|ni3",
+            "爷爷|ye2 ye5",
+            "现在|xian4 zai4",
+            "可|ke3",
+            "厉害|li4 hai5",
+            "了|le5",
+            "他|ta1",
+            "说|shuo1",
+            "事情|shi4 qing5",
+            "的|de5",
+            "轻重|qing1 zhong4",
+            "他|ta1",
+            "分|fen1",
+            "得|de5",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "ni3/ye2 ye5/xian4 zai4/ke3/li4 hai5/le5 ! ta1/shuo1 , shi4 qing5/de5/qing1 zhong4 , ta1/fen1/de5/qing1 chu5 .",
+          "de": "Dein Opa ist jetzt echt klasse! Er sagt, was wichtig ist und was nicht, kann er auseinanderhalten.",
+          "lit": "Dein Opa ist jetzt wirklich toll! Er sagt, die Schwere der Dinge kann er klar unterscheiden."
+        },
+        {
+          "id": "h5-pc27-22",
+          "who": "xinyi",
+          "zh": "最后给大家几个小建议。第一，陌生电话让你转钱，马上挂。",
+          "words": [
+            "最后|zui4 hou4",
+            "给|gei3",
+            "大家|da4 jia1",
+            "几|ji3",
+            "个|ge4",
+            "小|xiao3",
+            "建议|jian4 yi4",
+            "第|di4",
+            "一|yi1",
+            "陌生|mo4 sheng1",
+            "电话|dian4 hua4",
+            "让|rang4",
+            "你|ni3",
+            "转|zhuan3",
+            "钱|qian2",
+            "马上|ma3 shang4",
+            "挂|gua4"
+          ],
+          "spoken": "zui4 hou4/gei3/da4 jia1/ji3/ge5/xiao3/jian4 yi4 . di4/yi1 , mo4 sheng1/dian4 hua4/rang4/ni2/zhuan3/qian2 , ma3 shang4/gua4 .",
+          "de": "Zum Schluss ein paar kleine Tipps. Erstens: Wenn ein fremder Anruf dich Geld überweisen lässt, sofort auflegen.",
+          "lit": "Zuletzt geben wir allen ein paar kleine Vorschläge. Erstens, ein fremder Anruf lässt dich Geld überweisen: sofort auflegen."
+        },
+        {
+          "id": "h5-pc27-23",
+          "who": "haoran",
+          "zh": "第二，别把身份证号码、银行卡和手机上收到的数字告诉他人。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "别|bie2",
+            "把|ba3",
+            "身份证|shen1 fen4 zheng4",
+            "号码|hao4 ma3",
+            "银行卡|yin2 hang2 ka3",
+            "和|he2",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "收到|shou1 dao4",
+            "的|de5",
+            "数字|shu4 zi4",
+            "告诉|gao4 su5",
+            "他人|ta1 ren2"
+          ],
+          "spoken": "di4/er4 , bie2/ba3/shen1 fen4 zheng4/hao4 ma3 , yin2 hang2 ka3/he2/shou3 ji1/shang5/shou1 dao4/de5/shu4 zi4/gao4 su5/ta1 ren2 .",
+          "de": "Zweitens: Ausweisnummer, Bankkarte und die Ziffern, die du aufs Handy bekommst, gibst du niemandem weiter.",
+          "lit": "Zweitens, sag die Ausweisnummer, die Bankkarte und die auf dem Handy erhaltenen Ziffern nicht anderen."
+        },
+        {
+          "id": "h5-pc27-24",
+          "who": "xinyi",
+          "zh": "第三，家里有老人的，多给他们打电话。骗人的人最怕家里人常常联系。",
+          "words": [
+            "第|di4",
+            "三|san1",
+            "家|jia1",
+            "里|li3",
+            "有|you3",
+            "老人|lao3 ren2",
+            "的|de5",
+            "多|duo1",
+            "给|gei3",
+            "他们|ta1 men5",
+            "打电话|da3 dian4 hua4",
+            "骗|pian4",
+            "人|ren2",
+            "的|de5",
+            "人|ren2",
+            "最|zui4",
+            "怕|pa4",
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "常常|chang2 chang2",
+            "联系|lian2 xi4"
+          ],
+          "spoken": "di4/san1 , jia1/li5/you2/lao3 ren2/de5 , duo1/gei3/ta1 men5/da3 dian4 hua4 . pian4/ren2/de5/ren2/zui4/pa4/jia1/li5/ren2/chang2 chang2/lian2 xi4 .",
+          "de": "Drittens: Wer ältere Leute in der Familie hat, ruft sie öfter an. Betrüger fürchten nichts mehr, als wenn eine Familie oft in Kontakt ist.",
+          "lit": "Drittens, wer zu Hause alte Menschen hat, ruft sie mehr an. Die Leute, die betrügen, fürchten am meisten, dass die Familie oft in Verbindung ist."
+        },
+        {
+          "id": "h5-pc27-25",
+          "who": "haoran",
+          "zh": "第四，在手机上装一个防骗的软件。我也给我父母装了。",
+          "words": [
+            "第|di4",
+            "四|si4",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "装|zhuang1",
+            "一|yi1",
+            "个|ge4",
+            "防|fang2",
+            "骗|pian4",
+            "的|de5",
+            "软件|ruan3 jian4",
+            "我|wo3",
+            "也|ye3",
+            "给|gei3",
+            "我|wo3",
+            "父母|fu4 mu3",
+            "装|zhuang1",
+            "了|le5"
+          ],
+          "spoken": "di4/si4 , zai4/shou3 ji1/shang5/zhuang1/yi2/ge5/fang2/pian4/de5/ruan3 jian4 . wo2/ye2/gei2/wo3/fu4 mu3/zhuang1/le5 .",
+          "de": "Viertens: Installiert eine App gegen Betrug auf dem Handy. Ich habe sie meinen Eltern auch installiert.",
+          "lit": "Viertens, installiere auf dem Handy eine Software zum Schutz vor Betrug. Ich habe sie meinen Eltern auch installiert."
+        },
+        {
+          "id": "h5-pc27-26",
+          "who": "xinyi",
+          "zh": "我爷爷说，这次他一分钱也没有损失，还学到了很多。",
+          "words": [
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "这|zhe4",
+            "次|ci4",
+            "他|ta1",
+            "一|yi1",
+            "分|fen1",
+            "钱|qian2",
+            "也|ye3",
+            "没有|mei2 you3",
+            "损失|sun3 shi1",
+            "还|hai2",
+            "学|xue2",
+            "到|dao4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "wo3/ye2 ye5/shuo1 , zhe4/ci4/ta1/yi4/fen1/qian2/ye3/mei2 you2/sun3 shi1 , hai2/xue2/dao4/le5/hen3/duo1 .",
+          "de": "Mein Opa sagt, er habe diesmal keinen Cent verloren und noch viel gelernt.",
+          "lit": "Mein Opa sagt, dieses Mal hat er nicht einen Fen verloren, und er hat noch viel gelernt."
+        },
+        {
+          "id": "h5-pc27-27",
+          "who": "haoran",
+          "zh": "那他以后会不会去当警察？",
+          "words": [
+            "那|na4",
+            "他|ta1",
+            "以后|yi3 hou4",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "去|qu4",
+            "当|dang1",
+            "警察|jing3 cha2"
+          ],
+          "spoken": "na4/ta1/yi3 hou4/hui4/bu5/hui4/qu4/dang1/jing3 cha2 ?",
+          "de": "Wird er dann bald Polizist?",
+          "lit": "Wird er dann künftig Polizist werden oder nicht?"
+        },
+        {
+          "id": "h5-pc27-28",
+          "who": "xinyi",
+          "zh": "哈哈，他说他太老了，还是看报纸吧。好，今天就聊到这儿，大家下次见！",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "他|ta1",
+            "说|shuo1",
+            "他|ta1",
+            "太|tai4",
+            "老|lao3",
+            "了|le5",
+            "还是|hai2 shi5",
+            "看|kan4",
+            "报纸|bao4 zhi3",
+            "吧|ba5",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "聊|liao2",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "ha1/ha1 , ta1/shuo1/ta1/tai4/lao3/le5 , hai2 shi5/kan4/bao4 zhi3/ba5 . hao3 , jin1 tian1/jiu4/liao2/dao4/zhe4 r5 , da4 jia1/xia4/ci4/jian4 !",
+          "de": "Haha, er sagt, dafür sei er zu alt, er lese lieber Zeitung. Gut, das war es für heute. Bis zum nächsten Mal!",
+          "lit": "Haha, er sagt, er sei zu alt, lieber liest er Zeitung. Gut, heute plaudern wir bis hierher, bis zum nächsten Mal!"
+        },
+        {
+          "id": "h5-pc27-29",
+          "who": "haoran",
+          "zh": "再见！接到奇怪的电话，记得先挂了再说！",
+          "words": [
+            "再见|zai4 jian4",
+            "接|jie1",
+            "到|dao4",
+            "奇怪|qi2 guai4",
+            "的|de5",
+            "电话|dian4 hua4",
+            "记得|ji4 de5",
+            "先|xian1",
+            "挂|gua4",
+            "了|le5",
+            "再说|zai4 shuo1"
+          ],
+          "spoken": "zai4 jian4 ! jie1/dao4/qi2 guai4/de5/dian4 hua4 , ji4 de5/xian1/gua4/le5/zai4 shuo1 !",
+          "de": "Tschüss! Und wenn ein seltsamer Anruf kommt: erst auflegen, dann weitersehen!",
+          "lit": "Auf Wiedersehen! Wenn ihr einen seltsamen Anruf bekommt, denkt daran, zuerst aufzulegen und dann weiterzureden!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist mit Xinyis Opa in dieser Woche passiert?",
+          "options": [
+            "Er wäre beinahe betrogen worden.",
+            "Er ist krank geworden.",
+            "Er ist nach Yunnan gefahren."
+          ],
+          "answer": 0,
+          "at": "h5-pc27-02"
+        },
+        {
+          "q": "Woran erkennt man laut Polizei am sichersten einen Betrug?",
+          "options": [
+            "Man soll am Telefon Geld überweisen.",
+            "Der Anrufer spricht unfreundlich.",
+            "Die Nummer ist sehr lang."
+          ],
+          "answer": 0,
+          "at": "h5-pc27-06"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc27-07",
+          "q": {
+            "id": "h5-pc27-q1",
+            "zh": "真正的警察不会做什么？",
+            "words": [
+              "真正|zhen1 zheng4",
+              "的|de5",
+              "警察|jing3 cha2",
+              "不|bu4",
+              "会|hui4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zhen1 zheng4/de5/jing3 cha2/bu2/hui4/zuo4/shen2 me5 ?",
+            "de": "Was tun echte Polizisten nicht?"
+          },
+          "options": [
+            {
+              "id": "h5-pc27-q1a",
+              "zh": "不会让人别告诉家里人。",
+              "words": [
+                "不|bu4",
+                "会|hui4",
+                "让|rang4",
+                "人|ren2",
+                "别|bie2",
+                "告诉|gao4 su5",
+                "家|jia1",
+                "里|li3",
+                "人|ren2"
+              ],
+              "spoken": "bu2/hui4/rang4/ren2/bie2/gao4 su5/jia1/li5/ren2 .",
+              "de": "Sie verlangen nicht, dass man der Familie nichts sagt."
+            },
+            {
+              "id": "h5-pc27-q1b",
+              "zh": "不会给人打电话。",
+              "words": [
+                "不|bu4",
+                "会|hui4",
+                "给|gei3",
+                "人|ren2",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "bu2/hui4/gei3/ren2/da3 dian4 hua4 .",
+              "de": "Sie rufen nie jemanden an."
+            },
+            {
+              "id": "h5-pc27-q1c",
+              "zh": "不会帮老人。",
+              "words": [
+                "不|bu4",
+                "会|hui4",
+                "帮|bang1",
+                "老人|lao3 ren2"
+              ],
+              "spoken": "bu2/hui4/bang1/lao3 ren2 .",
+              "de": "Sie helfen alten Leuten nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc27-08",
+          "gap": 3,
+          "wrong": [
+            "寻找|xun2 zhao3",
+            "信任|xin4 ren4"
+          ]
+        },
+        {
+          "q": "Was gibt Haoran zu?",
+          "options": [
+            "Er wäre letzte Woche auch fast hereingefallen.",
+            "Er hat seine Bankkarte verloren.",
+            "Er hat Xinyis Opa nicht geglaubt."
+          ],
+          "answer": 0,
+          "at": "h5-pc27-10"
+        },
+        {
+          "q": "Was wollte der Anrufer von Haoran?",
+          "options": [
+            "die sechs Ziffern auf seinem Handy",
+            "seine Adresse",
+            "das Geld aus dem Laden"
+          ],
+          "answer": 0,
+          "at": "h5-pc27-13",
+          "from": "h5-pc27-12"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc27-12",
+          "at": "h5-pc27-15",
+          "q": {
+            "id": "h5-pc27-q2",
+            "zh": "浩然后来为什么没上当？",
+            "words": [
+              "浩然|hao4 ran2",
+              "后来|hou4 lai2",
+              "为什么|wei4 shen2 me5",
+              "没|mei2",
+              "上|shang4",
+              "当|dang4"
+            ],
+            "spoken": "hao4 ran2/hou4 lai2/wei4 shen2 me5/mei2/shang4/dang4 ?",
+            "de": "Warum ist Haoran am Ende nicht hereingefallen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc27-q2a",
+              "zh": "他想到那几天自己根本没在网上买东西。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "到|dao4",
+                "那|na4",
+                "几|ji3",
+                "天|tian1",
+                "自己|zi4 ji3",
+                "根本|gen1 ben3",
+                "没|mei2",
+                "在|zai4",
+                "网上|wang3 shang5",
+                "买|mai3",
+                "东西|dong1 xi5"
+              ],
+              "spoken": "ta1/xiang3/dao4/na4/ji3/tian1/zi4 ji3/gen1 ben3/mei2/zai4/wang3 shang5/mai3/dong1 xi5 .",
+              "de": "Ihm fiel ein, dass er in den Tagen gar nichts im Netz gekauft hatte."
+            },
+            {
+              "id": "h5-pc27-q2b",
+              "zh": "他的手机没电了。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "手机|shou3 ji1",
+                "没|mei2",
+                "电|dian4",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/shou3 ji1/mei2/dian4/le5 .",
+              "de": "Sein Handy war leer."
+            },
+            {
+              "id": "h5-pc27-q2c",
+              "zh": "欣怡在电话里告诉了他。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "在|zai4",
+                "电话|dian4 hua4",
+                "里|li3",
+                "告诉|gao4 su5",
+                "了|le5",
+                "他|ta1"
+              ],
+              "spoken": "xin1 yi2/zai4/dian4 hua4/li3/gao4 su5/le5/ta1 .",
+              "de": "Xinyi hat es ihm am Telefon gesagt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was war an dem Brief seltsam?",
+          "options": [
+            "Das Datum war verschwommen und die Briefmarke klebte verkehrt herum.",
+            "Er hatte keinen Absender.",
+            "Er war auf Englisch geschrieben."
+          ],
+          "answer": 0,
+          "at": "h5-pc27-19"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc27-18",
+          "at": "h5-pc27-20",
+          "q": {
+            "id": "h5-pc27-q3",
+            "zh": "邮局的人说了什么？",
+            "words": [
+              "邮局|you2 ju2",
+              "的|de5",
+              "人|ren2",
+              "说|shuo1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "you2 ju2/de5/ren2/shuo1/le5/shen2 me5 ?",
+            "de": "Was sagten die Leute auf der Post?"
+          },
+          "options": [
+            {
+              "id": "h5-pc27-q3a",
+              "zh": "这样的信最近来了好几封，都不是政府寄的。",
+              "words": [
+                "这样|zhe4 yang4",
+                "的|de5",
+                "信|xin4",
+                "最近|zui4 jin4",
+                "来|lai2",
+                "了|le5",
+                "好|hao3",
+                "几|ji3",
+                "封|feng1",
+                "都|dou1",
+                "不|bu4",
+                "是|shi4",
+                "政府|zheng4 fu3",
+                "寄|ji4",
+                "的|de5"
+              ],
+              "spoken": "zhe4 yang4/de5/xin4/zui4 jin4/lai2/le5/hao2/ji3/feng1 , dou1/bu2/shi4/zheng4 fu3/ji4/de5 .",
+              "de": "Solche Briefe seien in letzter Zeit oft gekommen und keiner von einer Behörde."
+            },
+            {
+              "id": "h5-pc27-q3b",
+              "zh": "这封信是银行寄的。",
+              "words": [
+                "这|zhe4",
+                "封|feng1",
+                "信|xin4",
+                "是|shi4",
+                "银行|yin2 hang2",
+                "寄|ji4",
+                "的|de5"
+              ],
+              "spoken": "zhe4/feng1/xin4/shi4/yin2 hang2/ji4/de5 .",
+              "de": "Der Brief sei von der Bank."
+            },
+            {
+              "id": "h5-pc27-q3c",
+              "zh": "爷爷得马上交钱。",
+              "words": [
+                "爷爷|ye2 ye5",
+                "得|dei3",
+                "马上|ma3 shang4",
+                "交|jiao1",
+                "钱|qian2"
+              ],
+              "spoken": "ye2 ye5/dei2/ma3 shang4/jiao1/qian2 .",
+              "de": "Opa müsse sofort zahlen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was fürchten Betrüger laut Xinyi am meisten?",
+          "options": [
+            "dass Familien oft in Kontakt sind",
+            "die Polizei am Telefon",
+            "junge Leute"
+          ],
+          "answer": 0,
+          "at": "h5-pc27-24"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc27-06",
+            "h5-pc27-17",
+            "h5-pc27-23"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
