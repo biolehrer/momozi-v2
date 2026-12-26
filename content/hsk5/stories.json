@@ -22772,6 +22772,729 @@
       }
     },
     {
+      "id": "h5-st31",
+      "title": "Opas Brief",
+      "scene": "Am Ende des Videoanrufs liest Oma einen Brief vor, den Opa ihr vor sechzig Jahren geschrieben hat.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st31-01",
+          "zh": "视频电话快结束的时候，外婆从小盒子里拿出了一封信。",
+          "words": [
+            "视频|shi4 pin2",
+            "电话|dian4 hua4",
+            "快|kuai4",
+            "结束|jie2 shu4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "外婆|wai4 po2",
+            "从小|cong2 xiao3",
+            "盒子|he2 zi5",
+            "里|li3",
+            "拿|na2",
+            "出|chu1",
+            "了|le5",
+            "一|yi1",
+            "封|feng1",
+            "信|xin4"
+          ],
+          "spoken": "shi4 pin2/dian4 hua4/kuai4/jie2 shu4/de5/shi2 hou5 , wai4 po2/cong2 xiao3/he2 zi5/li3/na2/chu1/le5/yi4/feng1/xin4 .",
+          "de": "Als der Videoanruf fast vorbei war, nahm Oma einen Brief aus der kleinen Schachtel.",
+          "lit": "Als das Videotelefonat bald zu Ende war, nahm Oma aus der kleinen Schachtel einen Brief heraus."
+        },
+        {
+          "id": "h5-st31-02",
+          "zh": "信纸已经很旧了，可是保存得很好。",
+          "words": [
+            "信|xin4",
+            "纸|zhi3",
+            "已经|yi3 jing1",
+            "很|hen3",
+            "旧|jiu4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "保存|bao3 cun2",
+            "得|de5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "xin4/zhi2/yi3 jing1/hen3/jiu4/le5 , ke3 shi4/bao3 cun2/de5/hen2/hao3 .",
+          "de": "Das Briefpapier war schon sehr alt, aber gut erhalten.",
+          "lit": "Das Briefpapier war schon sehr alt, aber es war sehr gut aufbewahrt."
+        },
+        {
+          "id": "h5-st31-03",
+          "zh": "外婆说：这是你外公六十年前在船上写给我的，那年他二十九岁。",
+          "words": [
+            "外婆|wai4 po2",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "你|ni3",
+            "外公|wai4 gong1",
+            "六|liu4",
+            "十|shi2",
+            "年|nian2",
+            "前|qian2",
+            "在|zai4",
+            "船|chuan2",
+            "上|shang4",
+            "写|xie3",
+            "给|gei3",
+            "我|wo3",
+            "的|de5",
+            "那|na4",
+            "年|nian2",
+            "他|ta1",
+            "二|er4",
+            "十|shi2",
+            "九|jiu3",
+            "岁|sui4"
+          ],
+          "spoken": "wai4 po2/shuo1 : zhe4/shi4/ni3/wai4 gong1/liu4/shi2/nian2/qian2/zai4/chuan2/shang4/xie2/gei2/wo3/de5 , na4/nian2/ta1/er4/shi2/jiu3/sui4 .",
+          "de": "Oma sagte: Den hat mir dein Opa vor sechzig Jahren auf dem Schiff geschrieben, da war er neunundzwanzig.",
+          "lit": "Oma sagte: Das ist, was dein Opa vor sechzig Jahren auf dem Schiff mir geschrieben hat, in jenem Jahr war er neunundzwanzig Jahre alt."
+        },
+        {
+          "id": "h5-st31-04",
+          "para": true,
+          "zh": "她戴上眼镜，慢慢地读了起来。",
+          "words": [
+            "她|ta1",
+            "戴|dai4",
+            "上|shang4",
+            "眼镜|yan3 jing4",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "读|du2",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "ta1/dai4/shang4/yan3 jing4 , man4/man4/de5/du2/le5/qi3 lai5 .",
+          "de": "Sie setzte ihre Brille auf und begann langsam zu lesen.",
+          "lit": "Sie setzte die Brille auf und fing langsam an zu lesen."
+        },
+        {
+          "id": "h5-st31-05",
+          "zh": "“亲爱的：我们的船现在在很远的南方。这里没有冬天，每天都很热。",
+          "words": [
+            "亲爱|qin1 ai4",
+            "的|de5",
+            "我们|wo3 men5",
+            "的|de5",
+            "船|chuan2",
+            "现在|xian4 zai4",
+            "在|zai4",
+            "很|hen3",
+            "远|yuan3",
+            "的|de5",
+            "南方|nan2 fang1",
+            "这里|zhe4 li3",
+            "没有|mei2 you3",
+            "冬天|dong1 tian1",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "很|hen3",
+            "热|re4"
+          ],
+          "spoken": "qin1 ai4/de5 : wo3 men5/de5/chuan2/xian4 zai4/zai4/hen2/yuan3/de5/nan2 fang1 . zhe4 li5/mei2 you3/dong1 tian1 , mei3/tian1/dou1/hen3/re4 .",
+          "de": "Meine Liebe, unser Schiff ist jetzt weit im Süden. Hier gibt es keinen Winter, jeden Tag ist es heiß.",
+          "lit": "Meine Liebe: Unser Schiff ist jetzt im sehr fernen Süden. Hier gibt es keinen Winter, jeden Tag ist es sehr heiß."
+        },
+        {
+          "id": "h5-st31-06",
+          "zh": "白天我在下面修机器，晚上就上来看星星。",
+          "words": [
+            "白天|bai2 tian1",
+            "我|wo3",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "修|xiu1",
+            "机器|ji1 qi4",
+            "晚上|wan3 shang5",
+            "就|jiu4",
+            "上来|shang4 lai2",
+            "看|kan4",
+            "星星|xing1 xing5"
+          ],
+          "spoken": "bai2 tian1/wo3/zai4/xia4 mian5/xiu1/ji1 qi4 , wan3 shang5/jiu4/shang4 lai5/kan4/xing1 xing5 .",
+          "de": "Tagsüber repariere ich unten die Maschinen, abends komme ich hoch und schaue mir die Sterne an.",
+          "lit": "Tagsüber repariere ich unten Maschinen, abends komme ich herauf und schaue Sterne an."
+        },
+        {
+          "id": "h5-st31-07",
+          "zh": "我七岁就离开了故乡，后来一直觉得，自己是一棵没有根的树。",
+          "words": [
+            "我|wo3",
+            "七|qi1",
+            "岁|sui4",
+            "就|jiu4",
+            "离开|li2 kai1",
+            "了|le5",
+            "故乡|gu4 xiang1",
+            "后来|hou4 lai2",
+            "一直|yi4 zhi2",
+            "觉得|jue2 de5",
+            "自己|zi4 ji3",
+            "是|shi4",
+            "一|yi1",
+            "棵|ke1",
+            "没有|mei2 you3",
+            "根|gen1",
+            "的|de5",
+            "树|shu4"
+          ],
+          "spoken": "wo3/qi1/sui4/jiu4/li2 kai1/le5/gu4 xiang1 , hou4 lai2/yi4 zhi2/jue2 de5 , zi4 ji3/shi4/yi4/ke1/mei2 you3/gen1/de5/shu4 .",
+          "de": "Mit sieben musste ich meine Heimat verlassen, und seitdem fühle ich mich wie ein Baum ohne Wurzeln.",
+          "lit": "Ich habe mit sieben schon die Heimat verlassen, später habe ich immer gefunden, ich bin ein Baum ohne Wurzeln."
+        },
+        {
+          "id": "h5-st31-08",
+          "zh": "可是认识你以后，我知道我的根在哪里了。",
+          "words": [
+            "可是|ke3 shi4",
+            "认识|ren4 shi5",
+            "你|ni3",
+            "以后|yi3 hou4",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "我|wo3",
+            "的|de5",
+            "根|gen1",
+            "在|zai4",
+            "哪里|na3 li3",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/ren4 shi5/ni2/yi3 hou4 , wo3/zhi1 dao4/wo3/de5/gen1/zai4/na2 li5/le5 .",
+          "de": "Aber seit ich dich kenne, weiß ich, wo meine Wurzeln sind.",
+          "lit": "Aber nachdem ich dich kennengelernt habe, weiß ich, wo meine Wurzeln sind."
+        },
+        {
+          "id": "h5-st31-09",
+          "zh": "等我回到汉堡，我想每天早上都去你的店里买面包，一直买到我们都老了。”",
+          "words": [
+            "等|deng3",
+            "我|wo3",
+            "回|hui2",
+            "到|dao4",
+            "汉堡|han4 bao3",
+            "我|wo3",
+            "想|xiang3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "去|qu4",
+            "你|ni3",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "买|mai3",
+            "面包|mian4 bao1",
+            "一直|yi4 zhi2",
+            "买|mai3",
+            "到|dao4",
+            "我们|wo3 men5",
+            "都|dou1",
+            "老|lao3",
+            "了|le5"
+          ],
+          "spoken": "deng2/wo3/hui2/dao4/han4 bao3 , wo2/xiang2/mei3/tian1/zao3 shang5/dou1/qu4/ni3/de5/dian4/li5/mai3/mian4 bao1 , yi4 zhi2/mai3/dao4/wo3 men5/dou1/lao3/le5 .",
+          "de": "Wenn ich zurück in Hamburg bin, will ich jeden Morgen in deinem Laden Brot kaufen, bis wir beide alt sind.",
+          "lit": "Wenn ich nach Hamburg zurückkomme, will ich jeden Morgen in deinen Laden gehen und Brot kaufen, kaufen bis wir beide alt geworden sind."
+        },
+        {
+          "id": "h5-st31-10",
+          "para": true,
+          "zh": "读到这里，外婆停了下来，笑着说：后来他真的吃了五十年我做的面包。",
+          "words": [
+            "读|du2",
+            "到|dao4",
+            "这里|zhe4 li3",
+            "外婆|wai4 po2",
+            "停|ting2",
+            "了|le5",
+            "下来|xia4 lai2",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "后来|hou4 lai2",
+            "他|ta1",
+            "真|zhen1",
+            "的|de5",
+            "吃|chi1",
+            "了|le5",
+            "五|wu3",
+            "十|shi2",
+            "年|nian2",
+            "我|wo3",
+            "做|zuo4",
+            "的|de5",
+            "面包|mian4 bao1"
+          ],
+          "spoken": "du2/dao4/zhe4 li5 , wai4 po2/ting2/le5/xia4 lai5 , xiao4/zhe5/shuo1 : hou4 lai2/ta1/zhen1/de5/chi1/le5/wu3/shi2/nian2/wo3/zuo4/de5/mian4 bao1 .",
+          "de": "Hier hielt Oma inne und lächelte: Später hat er tatsächlich fünfzig Jahre lang mein Brot gegessen.",
+          "lit": "Als sie bis hierher gelesen hatte, hielt Oma an und sagte lächelnd: Später hat er wirklich fünfzig Jahre das Brot gegessen, das ich gemacht habe."
+        },
+        {
+          "id": "h5-st31-11",
+          "zh": "妈妈在一边说：原来是这样，所以爸爸从来不吃外面买的面包。",
+          "words": [
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "一边|yi4 bian1",
+            "说|shuo1",
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "所以|suo3 yi3",
+            "爸爸|ba4 ba5",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "吃|chi1",
+            "外面|wai4 mian4",
+            "买|mai3",
+            "的|de5",
+            "面包|mian4 bao1"
+          ],
+          "spoken": "ma1 ma5/zai4/yi4 bian1/shuo1 : yuan2 lai2/shi4/zhe4 yang4 , suo2 yi3/ba4 ba5/cong2 lai2/bu4/chi1/wai4 mian5/mai3/de5/mian4 bao1 .",
+          "de": "Mama sagte daneben: Ach so, darum hat Papa nie gekauftes Brot gegessen.",
+          "lit": "Mama sagte an der Seite: Ursprünglich ist es so, darum hat Papa nie draußen gekauftes Brot gegessen."
+        },
+        {
+          "id": "h5-st31-12",
+          "zh": "丽娜的眼泪流了下来，欣怡在旁边也擦了擦眼睛。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "眼泪|yan3 lei4",
+            "流|liu2",
+            "了|le5",
+            "下来|xia4 lai2",
+            "欣怡|xin1 yi2",
+            "在|zai4",
+            "旁边|pang2 bian1",
+            "也|ye3",
+            "擦|ca1",
+            "了|le5",
+            "擦|ca1",
+            "眼睛|yan3 jing5"
+          ],
+          "spoken": "li4 na4/de5/yan3 lei4/liu2/le5/xia4 lai5 , xin1 yi2/zai4/pang2 bian1/ye3/ca1/le5/ca1/yan3 jing5 .",
+          "de": "Lena kamen die Tränen, und auch Xinyi neben ihr wischte sich die Augen.",
+          "lit": "Lenas Tränen flossen herunter, Xinyi wischte sich daneben auch die Augen."
+        },
+        {
+          "id": "h5-st31-13",
+          "para": true,
+          "zh": "外婆说，这封信她读过很多遍，可是你外公去世以后，她一次也没有打开过。",
+          "words": [
+            "外婆|wai4 po2",
+            "说|shuo1",
+            "这|zhe4",
+            "封|feng1",
+            "信|xin4",
+            "她|ta1",
+            "读|du2",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "遍|bian4",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "外公|wai4 gong1",
+            "去世|qu4 shi4",
+            "以后|yi3 hou4",
+            "她|ta1",
+            "一|yi1",
+            "次|ci4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "打开|da3 kai1",
+            "过|guo5"
+          ],
+          "spoken": "wai4 po2/shuo1 , zhe4/feng1/xin4/ta1/du2/guo5/hen3/duo1/bian4 , ke3 shi4/ni3/wai4 gong1/qu4 shi4/yi3 hou4 , ta1/yi2/ci4/ye3/mei2 you2/da3 kai1/guo5 .",
+          "de": "Oma sagte, sie habe den Brief viele Male gelesen, aber seit Opas Tod kein einziges Mal geöffnet.",
+          "lit": "Oma sagte, diesen Brief hat sie viele Male gelesen, aber nachdem dein Opa gestorben ist, hat sie ihn nicht ein einziges Mal geöffnet."
+        },
+        {
+          "id": "h5-st31-14",
+          "zh": "“今天能读给你们听，我心里反而轻松了。”",
+          "words": [
+            "今天|jin1 tian1",
+            "能|neng2",
+            "读|du2",
+            "给|gei3",
+            "你们|ni3 men5",
+            "听|ting1",
+            "我|wo3",
+            "心里|xin1 li3",
+            "反而|fan3 er2",
+            "轻松|qing1 song1",
+            "了|le5"
+          ],
+          "spoken": "jin1 tian1/neng2/du2/gei2/ni3 men5/ting1 , wo3/xin1 li2/fan3 er2/qing1 song1/le5 .",
+          "de": "„Dass ich ihn euch heute vorlesen kann, macht mir das Herz eher leichter.“",
+          "lit": "„Heute kann ich ihn euch zum Hören vorlesen, im Herzen bin ich im Gegenteil leichter geworden.“"
+        },
+        {
+          "id": "h5-st31-15",
+          "zh": "丽娜问外婆，能不能把这封信也拍下来。",
+          "words": [
+            "丽娜|li4 na4",
+            "问|wen4",
+            "外婆|wai4 po2",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "把|ba3",
+            "这|zhe4",
+            "封|feng1",
+            "信|xin4",
+            "也|ye3",
+            "拍|pai1",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "li4 na4/wen4/wai4 po2 , neng2/bu5/neng2/ba3/zhe4/feng1/xin4/ye3/pai1/xia4 lai5 .",
+          "de": "Lena fragte Oma, ob sie den Brief auch abfotografieren dürfe.",
+          "lit": "Lena fragte Oma, ob sie diesen Brief auch abfotografieren kann."
+        },
+        {
+          "id": "h5-st31-16",
+          "zh": "外婆想了想，说：不管怎么说，这是你外公写给我的信，不是写给大家的。",
+          "words": [
+            "外婆|wai4 po2",
+            "想|xiang3",
+            "了|le5",
+            "想|xiang3",
+            "说|shuo1",
+            "不管|bu4 guan3",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "你|ni3",
+            "外公|wai4 gong1",
+            "写|xie3",
+            "给|gei3",
+            "我|wo3",
+            "的|de5",
+            "信|xin4",
+            "不|bu4",
+            "是|shi4",
+            "写|xie3",
+            "给|gei3",
+            "大家|da4 jia1",
+            "的|de5"
+          ],
+          "spoken": "wai4 po2/xiang3/le5/xiang3 , shuo1 : bu4 guan2/zen3 me5/shuo1 , zhe4/shi4/ni3/wai4 gong1/xie2/gei2/wo3/de5/xin4 , bu2/shi4/xie2/gei3/da4 jia1/de5 .",
+          "de": "Oma überlegte und sagte: Wie auch immer, den Brief hat dein Opa mir geschrieben, nicht allen.",
+          "lit": "Oma dachte nach und sagte: Wie auch immer man es sagt, das ist der Brief, den dein Opa an mich geschrieben hat, nicht an alle geschrieben."
+        },
+        {
+          "id": "h5-st31-17",
+          "zh": "然后她又笑了：好吧，你可以拍，可是不能给别人看。",
+          "words": [
+            "然后|ran2 hou4",
+            "她|ta1",
+            "又|you4",
+            "笑|xiao4",
+            "了|le5",
+            "好|hao3",
+            "吧|ba5",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "拍|pai1",
+            "可是|ke3 shi4",
+            "不|bu4",
+            "能|neng2",
+            "给|gei3",
+            "别人|bie2 ren2",
+            "看|kan4"
+          ],
+          "spoken": "ran2 hou4/ta1/you4/xiao4/le5 : hao3/ba5 , ni2/ke2 yi3/pai1 , ke3 shi4/bu4/neng2/gei3/bie2 ren2/kan4 .",
+          "de": "Dann lachte sie wieder: Na gut, du darfst ihn fotografieren, aber niemandem zeigen.",
+          "lit": "Danach lachte sie wieder: Gut, du kannst fotografieren, aber du darfst ihn anderen nicht zeigen."
+        },
+        {
+          "id": "h5-st31-18",
+          "para": true,
+          "zh": "挂了电话，丽娜在本子上写：我的根，也在汉堡。",
+          "words": [
+            "挂|gua4",
+            "了|le5",
+            "电话|dian4 hua4",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "写|xie3",
+            "我|wo3",
+            "的|de5",
+            "根|gen1",
+            "也|ye3",
+            "在|zai4",
+            "汉堡|han4 bao3"
+          ],
+          "spoken": "gua4/le5/dian4 hua4 , li4 na4/zai4/ben3 zi5/shang5/xie3 : wo3/de5/gen1 , ye3/zai4/han4 bao3 .",
+          "de": "Nach dem Anruf schrieb Lena in ihr Heft: Meine Wurzeln sind auch in Hamburg.",
+          "lit": "Nachdem sie aufgelegt hatte, schrieb Lena auf das Heft: Meine Wurzeln sind auch in Hamburg."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h5-st31-01",
+          "q": {
+            "id": "h5-st31-q1",
+            "zh": "外婆从盒子里拿出了什么？",
+            "words": [
+              "外婆|wai4 po2",
+              "从|cong2",
+              "盒子|he2 zi5",
+              "里|li3",
+              "拿|na2",
+              "出|chu1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wai4 po2/cong2/he2 zi5/li3/na2/chu1/le5/shen2 me5 ?",
+            "de": "Was nahm Oma aus der Schachtel?"
+          },
+          "options": [
+            {
+              "id": "h5-st31-q1a",
+              "zh": "一封信。",
+              "words": [
+                "一|yi1",
+                "封|feng1",
+                "信|xin4"
+              ],
+              "spoken": "yi4/feng1/xin4 .",
+              "de": "Einen Brief."
+            },
+            {
+              "id": "h5-st31-q1b",
+              "zh": "一本相册。",
+              "words": [
+                "一|yi1",
+                "本|ben3",
+                "相册|xiang4 ce4"
+              ],
+              "spoken": "yi4/ben3/xiang4 ce4 .",
+              "de": "Ein Fotoalbum."
+            },
+            {
+              "id": "h5-st31-q1c",
+              "zh": "一张邮票。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "邮票|you2 piao4"
+              ],
+              "spoken": "yi4/zhang1/you2 piao4 .",
+              "de": "Eine Briefmarke."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie alt war Opa, als er den Brief schrieb?",
+          "options": [
+            "neunundzwanzig",
+            "sieben",
+            "neunzehn"
+          ],
+          "answer": 0,
+          "at": "h5-st31-03"
+        },
+        {
+          "q": "Wo war Opas Schiff, als er schrieb?",
+          "options": [
+            "weit im Süden",
+            "in Hamburg",
+            "im Osten, in seiner Heimat"
+          ],
+          "answer": 0,
+          "at": "h5-st31-05"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st31-06",
+          "q": {
+            "id": "h5-st31-q2",
+            "zh": "外公白天做什么？",
+            "words": [
+              "外公|wai4 gong1",
+              "白天|bai2 tian1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wai4 gong1/bai2 tian1/zuo4/shen2 me5 ?",
+            "de": "Was machte Opa tagsüber?"
+          },
+          "options": [
+            {
+              "id": "h5-st31-q2a",
+              "zh": "在下面修机器。",
+              "words": [
+                "在|zai4",
+                "下面|xia4 mian4",
+                "修|xiu1",
+                "机器|ji1 qi4"
+              ],
+              "spoken": "zai4/xia4 mian5/xiu1/ji1 qi4 .",
+              "de": "Er reparierte unten die Maschinen."
+            },
+            {
+              "id": "h5-st31-q2b",
+              "zh": "看星星。",
+              "words": [
+                "看|kan4",
+                "星星|xing1 xing5"
+              ],
+              "spoken": "kan4/xing1 xing5 .",
+              "de": "Er schaute die Sterne an."
+            },
+            {
+              "id": "h5-st31-q2c",
+              "zh": "在店里买面包。",
+              "words": [
+                "在|zai4",
+                "店|dian4",
+                "里|li3",
+                "买|mai3",
+                "面包|mian4 bao1"
+              ],
+              "spoken": "zai4/dian4/li5/mai3/mian4 bao1 .",
+              "de": "Er kaufte im Laden Brot."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-st31-07",
+          "gap": 15,
+          "wrong": [
+            "命|ming4",
+            "隔|ge2"
+          ]
+        },
+        {
+          "q": "Was wollte Opa nach seiner Rückkehr jeden Morgen tun?",
+          "options": [
+            "in Omas Laden Brot kaufen",
+            "auf das Schiff gehen",
+            "Briefe schreiben"
+          ],
+          "answer": 0,
+          "at": "h5-st31-09"
+        },
+        {
+          "q": "Was erzählt Mama über Opa und das Brot?",
+          "options": [
+            "Er hat nie gekauftes Brot gegessen.",
+            "Er hat jeden Tag selbst Brot gebacken.",
+            "Er mochte kein Brot."
+          ],
+          "answer": 0,
+          "at": "h5-st31-11"
+        },
+        {
+          "q": "Was sagt Oma über den Brief?",
+          "options": [
+            "Seit Opas Tod hat sie ihn nicht mehr geöffnet.",
+            "Sie hat ihn noch nie gelesen.",
+            "Sie hatte ihn lange verloren."
+          ],
+          "answer": 0,
+          "at": "h5-st31-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st31-13",
+          "at": "h5-st31-17",
+          "q": {
+            "id": "h5-st31-q3",
+            "zh": "外婆让丽娜拍这封信吗？",
+            "words": [
+              "外婆|wai4 po2",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "拍|pai1",
+              "这|zhe4",
+              "封|feng1",
+              "信|xin4",
+              "吗|ma5"
+            ],
+            "spoken": "wai4 po2/rang4/li4 na4/pai1/zhe4/feng1/xin4/ma5 ?",
+            "de": "Erlaubt Oma Lena, den Brief zu fotografieren?"
+          },
+          "options": [
+            {
+              "id": "h5-st31-q3a",
+              "zh": "可以拍，可是不能给别人看。",
+              "words": [
+                "可以|ke3 yi3",
+                "拍|pai1",
+                "可是|ke3 shi4",
+                "不|bu4",
+                "能|neng2",
+                "给|gei3",
+                "别人|bie2 ren2",
+                "看|kan4"
+              ],
+              "spoken": "ke2 yi3/pai1 , ke3 shi4/bu4/neng2/gei3/bie2 ren2/kan4 .",
+              "de": "Ja, aber sie darf ihn niemandem zeigen."
+            },
+            {
+              "id": "h5-st31-q3b",
+              "zh": "不可以拍。",
+              "words": [
+                "不|bu4",
+                "可以|ke3 yi3",
+                "拍|pai1"
+              ],
+              "spoken": "bu4/ke2 yi3/pai1 .",
+              "de": "Nein, gar nicht."
+            },
+            {
+              "id": "h5-st31-q3c",
+              "zh": "可以拍，也可以给大家看。",
+              "words": [
+                "可以|ke3 yi3",
+                "拍|pai1",
+                "也|ye3",
+                "可以|ke3 yi3",
+                "给|gei3",
+                "大家|da4 jia1",
+                "看|kan4"
+              ],
+              "spoken": "ke2 yi3/pai1 , ye2/ke2 yi2/gei3/da4 jia1/kan4 .",
+              "de": "Ja, und sie darf ihn allen zeigen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "眼泪|yan3 lei4",
+            "去世|qu4 shi4",
+            "轻松|qing1 song1",
+            "故乡|gu4 xiang1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
