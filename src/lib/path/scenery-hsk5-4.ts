@@ -1905,17 +1905,17 @@ function taishan(c: Ctx) {
 
 /**
  * Liebesbaum (连理树): zwei alte Stämme, die sich umeinander winden und zu einer gemeinsamen, weit ausladenden Krone
- * zusammenwachsen, wie die verwachsenen Zypressen in alten Tempelgärten. Die Krone aus Schichten dichter Nadelpolster mit
- * Schnee auf den Oberkanten, darin Lichterketten, rote Laternen, rote Bänder und Glücksknoten (同心结).
+ * zusammenwachsen. Es ist ein alter Pflaumenbaum (梅), der mitten im Winter blüht: eine dichte, gewölbte Krone aus
+ * Blütenballen mit hellen und roten Tupfen, ein paar Lichtern, darunter rote Laternen, Bänder und Glücksknoten (同心结).
  * Boden bei y, Höhe h
  */
 function loveTree(x: number, y: number, h: number, r: () => number) {
   const J = (dx: number, dy: number, w: number) => ({ x: x + dx * h, y: y - dy * h, w: w * h })
   // ein mächtiger Doppelstamm: unten verwachsen, darüber in zwei Hauptäste und einen Mittelast geteilt
-  const base = [J(0, 0.06, 0.22), J(0.01, 0.14, 0.17), J(-0.01, 0.24, 0.15), J(0, 0.34, 0.13)]
+  const base = [J(0, 0.1, 0.22), J(0.01, 0.16, 0.17), J(-0.01, 0.24, 0.15), J(0, 0.34, 0.13)]
   const limbs = [
-    [J(-0.02, 0.32, 0.085), J(-0.15, 0.45, 0.064), J(-0.4, 0.55, 0.042), J(-0.72, 0.6, 0.022)],
-    [J(0.02, 0.32, 0.085), J(0.17, 0.46, 0.062), J(0.42, 0.55, 0.04), J(0.74, 0.6, 0.022)],
+    [J(-0.02, 0.32, 0.085), J(-0.17, 0.45, 0.064), J(-0.48, 0.54, 0.042), J(-0.86, 0.58, 0.022)],
+    [J(0.02, 0.32, 0.085), J(0.19, 0.46, 0.062), J(0.5, 0.54, 0.04), J(0.88, 0.58, 0.022)],
     [J(0, 0.34, 0.07), J(-0.03, 0.52, 0.05), J(0.01, 0.72, 0.03)],
     [J(-0.2, 0.5, 0.034), J(-0.34, 0.68, 0.02)],
     [J(0.22, 0.5, 0.032), J(0.36, 0.67, 0.02)],
@@ -1931,101 +1931,94 @@ function loveTree(x: number, y: number, h: number, r: () => number) {
   }
   bark += `M${f(x)} ${f(y - h * 0.28)} Q${f(x - h * 0.01)} ${f(y - h * 0.33)} ${f(x - h * 0.03)} ${f(y - h * 0.38)} M${f(x + h * 0.01)} ${f(y - h * 0.3)} Q${f(x + h * 0.03)} ${f(y - h * 0.35)} ${f(x + h * 0.07)} ${f(y - h * 0.4)}`
   const roots = `M${f(x - h * 0.36)} ${f(y + 1)} Q${f(x - h * 0.2)} ${f(y - h * 0.03)} ${f(x - h * 0.11)} ${f(y - h * 0.13)} L${f(x + h * 0.11)} ${f(y - h * 0.13)} Q${f(x + h * 0.2)} ${f(y - h * 0.03)} ${f(x + h * 0.37)} ${f(y + 1)} Z`
-  // geschlossene Kronenmasse: breiter Schirm mit gewellter Oberkante und leicht gebuchteter Unterseite
-  const cy = y - h * 0.62
-  const ring: Q[] = []
-  const nr = 22
-  for (let k = 0; k < nr; k++) {
-    const t = (k / nr) * Math.PI * 2
-    const up = Math.sin(t) < 0
-    const rx = h * 1.0
-    const ry = up ? h * 0.27 : h * 0.1
-    const wob = up ? (k % 2 ? 1 : 0.9) : k % 2 ? 1 : 0.85
-    ring.push([x + Math.cos(t) * rx * wob, cy + Math.sin(t) * ry * wob])
+  // die Krone: ein dichter, gewölbter Schirm aus Blütenballen, unten ein dunklerer Rand als Schatten
+  const cy = y - h * 0.63
+  const rx = h * 1.15
+  const ry = h * 0.22
+  const balls: { x: number; y: number; r: number }[] = []
+  // Rand: Ballen der Oberkante entlang, unten flacher gebuchtet
+  const nb = 26
+  for (let k = 0; k < nb; k++) {
+    const t = Math.PI + (k / (nb - 1)) * Math.PI
+    balls.push({ x: x + Math.cos(t) * rx * 0.92, y: cy + Math.sin(t) * ry, r: h * (0.085 + r() * 0.04) })
   }
-  const mass = smooth(ring)
-  // die Krone: Polster in vier Lagen, unten weit, oben schmal; jedes Polster mit welliger Oberkante und flacher Unterseite
-  let pads = ''
-  let snow = ''
+  for (let k = 0; k < 16; k++) {
+    const u = (k / 15) * 2 - 1
+    balls.push({ x: x + u * rx * 0.86, y: cy + h * 0.1 - Math.abs(u) * h * 0.03 + (r() - 0.5) * h * 0.02, r: h * (0.07 + r() * 0.03) })
+  }
+  // Füllung innen
+  for (let k = 0; k < 34; k++) {
+    const a2 = r() * Math.PI * 2
+    const d = Math.sqrt(r()) * 0.8
+    balls.push({ x: x + Math.cos(a2) * rx * d * 0.92, y: cy + Math.sin(a2) * ry * d * 0.9, r: h * (0.08 + r() * 0.05) })
+  }
+  const ball = (b: { x: number; y: number; r: number }, dy = 0, k = 1) => {
+    const ps: Q[] = []
+    for (let q = 0; q < 7; q++) {
+      const t = (q / 7) * Math.PI * 2
+      const rr = b.r * k * (q % 2 ? 1 : 0.9)
+      ps.push([b.x + Math.cos(t) * rr, b.y + dy + Math.sin(t) * rr * 0.82])
+    }
+    return smooth(ps)
+  }
+  let shade = ''
+  let crown = ''
+  for (const b of balls) {
+    shade += ball(b, h * 0.02)
+    crown += ball(b)
+  }
+  // Blüten als helle und rote Tupfen, oben dichter; ein paar Ballen als Lichtseite heller
+  let petals = ''
+  let red = ''
   let lights = ''
   let halos = ''
+  for (const b of balls) {
+    for (let q = 0; q < 3; q++) {
+      const a2 = r() * Math.PI * 2
+      const d = r() * b.r * 0.8
+      const px = b.x + Math.cos(a2) * d
+      const py = b.y + Math.sin(a2) * d * 0.8
+      if (py > b.y + b.r * 0.3) continue
+      petals += circle(px, py, h * (0.004 + r() * 0.005))
+    }
+    if (r() < 0.6) red += circle(b.x + (r() - 0.5) * b.r, b.y + (r() - 0.2) * b.r * 0.6, h * 0.007)
+    if (r() < 0.5) {
+      const lx = b.x + (r() - 0.5) * b.r
+      const ly = b.y + (r() - 0.3) * b.r * 0.6
+      lights += circle(lx, ly, h * 0.005)
+      if (r() < 0.4) halos += circle(lx, ly, h * 0.016)
+    }
+  }
+  // fallende Blütenblätter unter der Krone
+  let fall = ''
+  for (let k = 0; k < 18; k++) {
+    const fx = x + (r() - 0.5) * rx * 2
+    const fy = cy + h * (0.16 + r() * 0.34)
+    fall += `M${f(fx)} ${f(fy)} q${f(h * 0.008)} ${f(-h * 0.006)} ${f(h * 0.014)} 0 q${f(-h * 0.006)} ${f(h * 0.006)} ${f(-h * 0.014)} 0 Z`
+  }
+  // unter dem Rand: rote Bänder, Glücksknoten und Laternen
   let ribbons = ''
   let knots = ''
   const lanternAt: Pt[] = []
-  const tiers = [
-    { dy: 0.56, spread: 0.84, n: 7, w: 0.3 },
-    { dy: 0.66, spread: 0.64, n: 6, w: 0.3 },
-    { dy: 0.76, spread: 0.4, n: 4, w: 0.27 },
-    { dy: 0.86, spread: 0.12, n: 2, w: 0.24 },
-  ]
-  tiers.forEach((tr, ti) => {
-    for (let k = 0; k < tr.n; k++) {
-      const u = tr.n === 1 ? 0 : (k / (tr.n - 1)) * 2 - 1
-      const px = x + u * tr.spread * h + (r() - 0.5) * h * 0.03
-      const py = y - h * (tr.dy - Math.abs(u) * u * 0 - Math.abs(u) * 0.04) + (r() - 0.5) * h * 0.015
-      const pw = h * tr.w * (0.9 + r() * 0.2)
-      const ph = pw * 0.36
-      const lobes = 4
-      const ps: Q[] = [[px - pw / 2, py, 1]]
-      for (let q = 0; q <= lobes; q++) {
-        const t = q / lobes
-        const bx = px - pw / 2 + pw * t
-        const bump = Math.sin(t * Math.PI) * ph * (0.75 + (q % 2) * 0.25)
-        ps.push([bx, py - ph * 0.3 - bump])
-      }
-      ps.push([px + pw / 2, py, 1])
-      ps.push([px + pw * 0.2, py + ph * 0.18])
-      ps.push([px - pw * 0.2, py + ph * 0.18])
-      pads += smooth(ps)
-      // Schnee als schmale Kappe auf der Oberkante
-      const top: Q[] = []
-      for (let q = 0; q <= lobes; q++) {
-        const t = 0.08 + (q / lobes) * 0.84
-        const bx = px - pw / 2 + pw * t
-        const bump = Math.sin(t * Math.PI) * ph * (0.75 + (q % 2) * 0.25)
-        top.push([bx, py - ph * 0.3 - bump])
-      }
-      const under = top.map(([a, b]) => [a, b + ph * 0.22] as Q).reverse()
-      snow += smooth([...top, ...under])
-      // Lichter im Polster
-      for (let q = 0; q < 9; q++) {
-        const lx = px - pw * 0.42 + r() * pw * 0.84
-        const ly = py - r() * ph * 0.9
-        lights += circle(lx, ly, h * 0.0055)
-        if (q % 3 === 0) halos += circle(lx, ly, h * 0.018)
-      }
-      // unter den unteren Lagen: Bänder, Knoten, Laternen
-      if (ti < 2) {
-        for (let q = 0; q < 5; q++) {
-          const bx = px - pw * 0.4 + (q / 4) * pw * 0.8 + (r() - 0.5) * h * 0.01
-          const len = h * (0.05 + r() * 0.07)
-          ribbons += `M${f(bx - h * 0.003)} ${f(py + ph * 0.1)} h${f(h * 0.006)} l${f(h * 0.005)} ${f(len)} h${f(-h * 0.006)} Z`
-          if (q === 2) {
-            const ky = py + ph * 0.1 + len * 0.45
-            knots += `M${f(bx)} ${f(ky - h * 0.012)} l${f(h * 0.011)} ${f(h * 0.012)} l${f(-h * 0.011)} ${f(h * 0.012)} l${f(-h * 0.011)} ${f(-h * 0.012)} Z`
-          }
-        }
-        if (k % 2 === ti % 2) lanternAt.push({ x: px + (r() - 0.5) * pw * 0.3, y: py + ph * 0.12 })
-      }
+  for (let k = 0; k < 13; k++) {
+    const u = (k / 12) * 2 - 1
+    const bx = x + u * rx * 0.8 + (r() - 0.5) * h * 0.02
+    const by = cy + h * 0.15 - Math.abs(u) * h * 0.04
+    if (k % 3 === 1) {
+      lanternAt.push({ x: bx, y: by })
+      continue
     }
-  })
-  // Lichterketten in Bögen quer durch die Krone
-  for (const [dy, spread] of [
-    [0.55, 0.86],
-    [0.66, 0.66],
-    [0.77, 0.42],
-  ]) {
-    const x0 = x - spread * h
-    const x1 = x + spread * h
-    const n = Math.round((x1 - x0) / (h * 0.03))
-    for (let q = 0; q <= n; q++) {
-      const t = q / n
-      const lx = x0 + (x1 - x0) * t
-      const ly = y - dy * h + Math.sin(t * Math.PI * 3) * h * 0.025 + Math.abs(t - 0.5) * h * 0.06
-      lights += circle(lx, ly, h * 0.0045)
+    for (let q = 0; q < 2; q++) {
+      const rx2 = bx + q * h * 0.016
+      const len = h * (0.05 + r() * 0.06)
+      ribbons += `M${f(rx2 - h * 0.003)} ${f(by)} h${f(h * 0.006)} l${f(h * 0.004)} ${f(len)} h${f(-h * 0.006)} Z`
+      if (q === 0 && k % 2 === 0) {
+        const ky = by + len * 0.5
+        knots += `M${f(rx2)} ${f(ky - h * 0.011)} l${f(h * 0.01)} ${f(h * 0.011)} l${f(-h * 0.01)} ${f(h * 0.011)} l${f(-h * 0.01)} ${f(-h * 0.011)} Z`
+      }
     }
   }
-  return { wood, bark, roots, mass, pads, snow, lights, halos, ribbons, knots, lanternAt }
+  return { wood, bark, roots, shade, crown, petals, red, fall, lights, halos, ribbons, knots, lanternAt }
 }
 
 /** Kniende Figur (Heiratsantrag), Blick nach `dir`, Knie auf y; gibt die vorgestreckte Hand zurück */
@@ -2148,15 +2141,18 @@ function wunschbaum(c: Ctx) {
   const th = H * 0.41
   const ty = y0 - H * 0.065
   const gcy = ty - th * 0.64
-  add(out, 'halo', `M${f(tx - th * 1.22)} ${f(gcy)} a${f(th * 1.22)} ${f(th * 0.42)} 0 1 0 ${f(th * 2.44)} 0 a${f(th * 1.22)} ${f(th * 0.42)} 0 1 0 ${f(-th * 2.44)} 0 Z`)
+  add(out, 'halo', `M${f(tx - th * 1.42)} ${f(gcy)} a${f(th * 1.42)} ${f(th * 0.42)} 0 1 0 ${f(th * 2.84)} 0 a${f(th * 1.42)} ${f(th * 0.42)} 0 1 0 ${f(-th * 2.84)} 0 Z`)
   const lt = loveTree(tx, ty, th, r)
-  add(out, 'roof', lt.wood + lt.roots)
+  add(out, 'roof', lt.roots)
+  add(out, 'roof', lt.wood)
   add(out, 'twig', lt.bark)
-  add(out, 'inkfill', lt.mass)
-  add(out, 'inkfill', lt.pads)
-  add(out, 'snow', lt.snow)
+  add(out, 'arch', lt.shade)
+  add(out, 'blossom', lt.crown)
+  add(out, 'snow', lt.petals)
+  add(out, 'accent', lt.red)
   add(out, 'halo', lt.halos)
   add(out, 'glow', lt.lights)
+  add(out, 'blossom', lt.fall)
   add(out, 'accent', lt.ribbons + lt.knots)
   for (const p of lt.lanternAt) {
     const l = hangLantern(p.x, p.y, H * 0.03)
@@ -2946,11 +2942,30 @@ export function miniHsk5_4(kind: string, k: MiniKit): boolean {
       add(out, 'halo', circle(46, H * 0.36, 20))
       const lt = loveTree(46, H * 0.86, 36, half)
       add(out, 'roof', lt.wood)
-      add(out, 'inkfill', lt.mass)
-      add(out, 'inkfill', lt.pads)
-      add(out, 'snow', lt.snow)
-      add(out, 'glow', lt.lights)
-      add(out, 'accent', lt.ribbons)
+      // im kleinen Bild einzelne Ballen als eigene Flächen: überlappend werden sie dunkler statt sich auszustanzen
+      const cy = 13
+      let petals = ''
+      for (const [bx, by, br] of [
+        [36, -7, 5],
+        [52, -7, 5],
+        [18, -2, 6],
+        [30, -3, 6.5],
+        [44, -3, 6.5],
+        [58, -3, 6.5],
+        [72, -2, 6],
+        [9, 3, 5],
+        [22, 3, 5.5],
+        [35, 3, 5.5],
+        [48, 3, 5.5],
+        [61, 3, 5.5],
+        [74, 3, 5.5],
+        [84, 4, 4.5],
+      ]) {
+        add(out, 'blossom', circle(bx, cy + by, br + 1.2))
+        for (let q = 0; q < 3; q++) petals += circle(bx + Math.cos(q * 2.1 + bx) * br * 0.5, cy + by + Math.sin(q * 2.1 + bx) * br * 0.45, 0.6)
+      }
+      add(out, 'snow', petals)
+      add(out, 'accent', lt.red + lt.ribbons)
       for (const p of lt.lanternAt.slice(0, 4)) add(out, 'accent', circle(p.x, p.y + 1.6, 1.4))
       ground(0.86)
       return true
