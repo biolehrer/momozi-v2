@@ -4,7 +4,7 @@ import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { dueOf, isListening, itemsOf, type Exercise } from './exercises'
 import { learnedContent } from '../grammar'
-import { planForLesson, planForMastery, planForPlacement, planForReview, planForTraining, splitItems, variantRotation, type CourseIndex } from './setup'
+import { planForLesson, planForMastery, planForPlacement, planForReview, planForTraining, REVIEW_ITEMS, splitItems, variantRotation, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -179,6 +179,27 @@ describe('Übungsrunde zusammenstellen', () => {
     expect(ids.has('w:你|ni3')).toBe(true)
     expect(ids.has('w:好|hao3')).toBe(true)
     expect([...ids].every((id) => !id.includes('老师'))).toBe(true)
+  })
+
+  it('freie Wiederholung: nur Fälliges, kein Auffüllen; ohne Fälliges die schwächsten', () => {
+    // zwei fällig, der Rest nicht: die Runde bleibt bei den zweien
+    const later = [...words.keys()].filter((k) => k !== '你|ni3' && k !== '好|hao3').map((k) => item(`w:${k}`, NOW + 1e9, 1))
+    const items = [item('w:你|ni3', NOW - 1, 0), item('w:好|hao3', NOW - 5, 2), ...later, item('s:s1', NOW + 1e9, 1)]
+    for (const seed of [1, 2, 3]) {
+      const ids = new Set(planForReview(course, 5, items, NOW, audio, seed).flatMap(itemsOf))
+      expect([...ids].sort()).toEqual(['w:你|ni3', 'w:好|hao3'])
+    }
+    // nichts fällig: freiwillige Runde mit den schwächsten
+    const none = items.map((i) => ({ ...i, due: NOW + 1e9 }))
+    expect(planForReview(course, 5, none, NOW, audio, 1).length).toBeGreaterThan(2)
+  })
+
+  it('freie Wiederholung: bis zu REVIEW_ITEMS Fällige, alle kommen dran', () => {
+    const many = Array.from({ length: 25 }, (_, i) => S(`r${i}`, '我是老师。', ['我|wo3', '是|shi4', '老师|lao3 shi1'], 'wo3/shi4/lao3 shi1 .', `Satz ${i}`))
+    const big: CourseIndex = { ...course, sentences: new Map([...sentences, ...many]) }
+    const items = many.map(([id], i) => item(`s:${id}`, NOW - 1 - i, 0))
+    const ids = new Set(planForReview(big, 5, items, NOW, audio, 2).flatMap(itemsOf))
+    expect(ids.size).toBe(REVIEW_ITEMS)
   })
 
   it('Wiederholung fragt in der Form ab, in der etwas zuletzt schwerfiel', () => {
