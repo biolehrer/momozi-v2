@@ -15640,9 +15640,9 @@
       }
     },
     {
-      "id": "h5-cv17",
-      "title": "Wo schläfst du heute?",
-      "scene": "An der Rezeption des kleinen Hotels findet niemand die Buchung von Lenas Schwester.",
+      "id": "h5-cv16",
+      "title": "Der Lebenslauf",
+      "scene": "Am Abend zeigt Xinyi Lena ihren Lebenslauf für die Bewerbung in Hamburg.",
       "role": "lena",
       "speakers": {
         "lena": {
@@ -15650,1055 +15650,1164 @@
           "de": "Lena",
           "voice": "f"
         },
-        "meimei": {
-          "name": "妹妹",
-          "de": "Lenas Schwester",
-          "voice": "f"
-        },
-        "fuwuyuan": {
-          "name": "服务员",
-          "de": "die Angestellte",
-          "voice": "f"
-        },
-        "lxs": {
-          "name": "旅行社",
-          "de": "das Reisebüro",
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
           "voice": "f"
         }
       },
       "lines": [
         {
-          "id": "h5-cv17-01",
-          "who": "fuwuyuan",
-          "zh": "晚上好！请问你们有预订吗？",
+          "id": "h5-cv16-01",
+          "who": "xinyi",
+          "zh": "丽娜，我的简历写完了。你帮我看看，好吗？",
           "words": [
-            "晚上|wan3 shang5",
+            "丽娜|li4 na4",
+            "我|wo3",
+            "的|de5",
+            "简历|jian3 li4",
+            "写|xie3",
+            "完|wan2",
+            "了|le5",
+            "你|ni3",
+            "帮|bang1",
+            "我|wo3",
+            "看看|kan4 kan5",
             "好|hao3",
-            "请问|qing3 wen4",
-            "你们|ni3 men5",
-            "有|you3",
-            "预订|yu4 ding4",
             "吗|ma5"
           ],
-          "spoken": "wan3 shang5/hao3 ! qing3 wen4/ni3 men5/you3/yu4 ding4/ma5 ?",
-          "de": "Guten Abend! Haben Sie reserviert?",
-          "lit": "Guten Abend! Darf ich fragen, ob Sie eine Buchung haben?"
+          "spoken": "li4 na4 , wo3/de5/jian3 li4/xie3/wan2/le5 . ni3/bang1/wo3/kan4 kan5 , hao3/ma5 ?",
+          "de": "Lena, mein Lebenslauf ist fertig. Schaust du ihn dir mal an?",
+          "lit": "Lena, mein Lebenslauf ist fertig geschrieben. Hilfst du mir und schaust ihn an, ja?"
         },
         {
-          "id": "h5-cv17-02",
-          "who": "meimei",
-          "zh": "有，我在网上预订了两个星期。这是我的护照。",
-          "words": [
-            "有|you3",
-            "我|wo3",
-            "在|zai4",
-            "网上|wang3 shang5",
-            "预订|yu4 ding4",
-            "了|le5",
-            "两|liang3",
-            "个|ge4",
-            "星期|xing1 qi1",
-            "这|zhe4",
-            "是|shi4",
-            "我|wo3",
-            "的|de5",
-            "护照|hu4 zhao4"
-          ],
-          "spoken": "you3 , wo3/zai4/wang3 shang5/yu4 ding4/le5/liang3/ge5/xing1 qi1 . zhe4/shi4/wo3/de5/hu4 zhao4 .",
-          "de": "Ja, ich habe im Netz für zwei Wochen gebucht. Hier ist mein Pass.",
-          "lit": "Ja, ich habe im Internet zwei Wochen gebucht. Das ist mein Pass."
-        },
-        {
-          "id": "h5-cv17-03",
-          "who": "fuwuyuan",
-          "zh": "对不起，电脑里没有您的名字。您是在哪儿订的？",
-          "words": [
-            "对不起|dui4 bu5 qi3",
-            "电脑|dian4 nao3",
-            "里|li3",
-            "没有|mei2 you3",
-            "您|nin2",
-            "的|de5",
-            "名字|ming2 zi5",
-            "您|nin2",
-            "是|shi4",
-            "在|zai4",
-            "哪儿|na3 r5",
-            "订|ding4",
-            "的|de5"
-          ],
-          "spoken": "dui4 bu5 qi3 , dian4 nao3/li5/mei2 you3/nin2/de5/ming2 zi5 . nin2/shi4/zai4/na3 r5/ding4/de5 ?",
-          "de": "Tut mir leid, Ihr Name ist nicht im Computer. Wo haben Sie gebucht?",
-          "lit": "Entschuldigung, im Computer gibt es Ihren Namen nicht. Wo haben Sie gebucht?"
-        },
-        {
-          "id": "h5-cv17-04",
+          "id": "h5-cv16-02",
           "who": "lena",
-          "zh": "她是在一家旅行社的网站上订的，住宿费也已经付了。",
+          "zh": "好啊，给我吧。第一部分是学历，写得很清楚。",
           "words": [
-            "她|ta1",
-            "是|shi4",
-            "在|zai4",
-            "一|yi1",
-            "家|jia1",
-            "旅行社|lv3 xing2 she4",
-            "的|de5",
-            "网站|wang3 zhan4",
-            "上|shang4",
-            "订|ding4",
-            "的|de5",
-            "住宿|zhu4 su4",
-            "费|fei4",
-            "也|ye3",
-            "已经|yi3 jing1",
-            "付|fu4",
-            "了|le5"
-          ],
-          "spoken": "ta1/shi4/zai4/yi4/jia1/lv3 xing2 she4/de5/wang3 zhan4/shang4/ding4/de5 , zhu4 su4/fei4/ye2/yi3 jing1/fu4/le5 .",
-          "de": "Sie hat auf der Website eines Reisebüros gebucht und die Übernachtungen schon bezahlt.",
-          "lit": "Sie hat auf der Website eines Reisebüros gebucht, die Unterkunftskosten hat sie auch schon bezahlt.",
-          "choice": {
-            "wrong": [
-              {
-                "zh": "她是在便利店订的，那儿什么都能买。",
-                "words": [
-                  "她|ta1",
-                  "是|shi4",
-                  "在|zai4",
-                  "便利店|bian4 li4 dian4",
-                  "订|ding4",
-                  "的|de5",
-                  "那儿|na4 r5",
-                  "什么|shen2 me5",
-                  "都|dou1",
-                  "能|neng2",
-                  "买|mai3"
-                ],
-                "spoken": "ta1/shi4/zai4/bian4 li4 dian4/ding4/de5 , na4 r5/shen2 me5/dou1/neng2/mai3 .",
-                "de": "Sie hat im Minimarkt gebucht, da gibt es alles.",
-                "why": "Ein Zimmer bucht man nicht im Minimarkt."
-              },
-              {
-                "zh": "她没有订，我们就是来看看。",
-                "words": [
-                  "她|ta1",
-                  "没有|mei2 you3",
-                  "订|ding4",
-                  "我们|wo3 men5",
-                  "就是|jiu4 shi4",
-                  "来|lai2",
-                  "看看|kan4 kan5"
-                ],
-                "spoken": "ta1/mei2 you3/ding4 , wo3 men5/jiu4 shi4/lai2/kan4 kan5 .",
-                "de": "Sie hat nicht gebucht, wir schauen nur mal.",
-                "why": "Die Schwester hat ja gebucht."
-              }
-            ]
-          }
-        },
-        {
-          "id": "h5-cv17-05",
-          "who": "fuwuyuan",
-          "zh": "我再找找……还是没有。今天的房间都住满了。",
-          "words": [
-            "我|wo3",
-            "再|zai4",
-            "找|zhao3",
-            "找|zhao3",
-            "还是|hai2 shi5",
-            "没有|mei2 you3",
-            "今天|jin1 tian1",
-            "的|de5",
-            "房间|fang2 jian1",
-            "都|dou1",
-            "住|zhu4",
-            "满|man3",
-            "了|le5"
-          ],
-          "spoken": "wo3/zai4/zhao2/zhao3/hai2 shi5/mei2 you3 . jin1 tian1/de5/fang2 jian1/dou1/zhu4/man3/le5 .",
-          "de": "Ich suche noch einmal … Wieder nichts. Heute sind alle Zimmer belegt.",
-          "lit": "Ich suche noch einmal … Immer noch nicht. Die Zimmer von heute sind alle voll belegt."
-        },
-        {
-          "id": "h5-cv17-06",
-          "who": "meimei",
-          "zh": "姐姐，她说什么？她说得太快了，我听不懂。",
-          "words": [
-            "姐姐|jie3 jie5",
-            "她|ta1",
-            "说|shuo1",
-            "什么|shen2 me5",
-            "她|ta1",
-            "说|shuo1",
-            "得|de5",
-            "太|tai4",
-            "快|kuai4",
-            "了|le5",
-            "我|wo3",
-            "听|ting1",
-            "不|bu4",
-            "懂|dong3"
-          ],
-          "spoken": "jie3 jie5 , ta1/shuo1/shen2 me5 ? ta1/shuo1/de5/tai4/kuai4/le5 , wo3/ting1/bu4/dong3 .",
-          "de": "Lena, was sagt sie? Sie spricht zu schnell, ich verstehe sie nicht.",
-          "lit": "Große Schwester, was sagt sie? Sie spricht zu schnell, ich verstehe es nicht."
-        },
-        {
-          "id": "h5-cv17-07",
-          "who": "lena",
-          "zh": "她说没有你的预订，今天的房间也都住满了。",
-          "words": [
-            "她|ta1",
-            "说|shuo1",
-            "没有|mei2 you3",
-            "你|ni3",
-            "的|de5",
-            "预订|yu4 ding4",
-            "今天|jin1 tian1",
-            "的|de5",
-            "房间|fang2 jian1",
-            "也|ye3",
-            "都|dou1",
-            "住|zhu4",
-            "满|man3",
-            "了|le5"
-          ],
-          "spoken": "ta1/shuo1/mei2 you2/ni3/de5/yu4 ding4 , jin1 tian1/de5/fang2 jian1/ye3/dou1/zhu4/man3/le5 .",
-          "de": "Sie sagt, es gibt keine Buchung von dir, und heute ist auch alles belegt.",
-          "lit": "Sie sagt, es gibt deine Buchung nicht, und die Zimmer von heute sind auch alle voll.",
-          "choice": {
-            "wrong": [
-              {
-                "zh": "她说你的房间特别大，还能看见长城。",
-                "words": [
-                  "她|ta1",
-                  "说|shuo1",
-                  "你|ni3",
-                  "的|de5",
-                  "房间|fang2 jian1",
-                  "特别|te4 bie2",
-                  "大|da4",
-                  "还|hai2",
-                  "能|neng2",
-                  "看见|kan4 jian4",
-                  "长城|chang2 cheng2"
-                ],
-                "spoken": "ta1/shuo1/ni3/de5/fang2 jian1/te4 bie2/da4 , hai2/neng2/kan4 jian4/chang2 cheng2 .",
-                "de": "Sie sagt, dein Zimmer ist riesig, man sieht sogar die Große Mauer.",
-                "why": "Von einem Zimmer ist gar keine Rede."
-              },
-              {
-                "zh": "她说你明天早上才能来住。",
-                "words": [
-                  "她|ta1",
-                  "说|shuo1",
-                  "你|ni3",
-                  "明天|ming2 tian1",
-                  "早上|zao3 shang5",
-                  "才|cai2",
-                  "能|neng2",
-                  "来|lai2",
-                  "住|zhu4"
-                ],
-                "spoken": "ta1/shuo1/ni3/ming2 tian1/zao3 shang5/cai2/neng2/lai2/zhu4 .",
-                "de": "Sie sagt, du kannst erst morgen früh einziehen.",
-                "why": "Es gibt gar kein Zimmer für sie."
-              }
-            ]
-          }
-        },
-        {
-          "id": "h5-cv17-08",
-          "who": "meimei",
-          "zh": "怎么会这样？我五月就付了钱！",
-          "words": [
-            "怎么|zen3 me5",
-            "会|hui4",
-            "这样|zhe4 yang4",
-            "我|wo3",
-            "五|wu3",
-            "月|yue4",
-            "就|jiu4",
-            "付|fu4",
-            "了|le5",
-            "钱|qian2"
-          ],
-          "spoken": "zen3 me5/hui4/zhe4 yang4 ? wo2/wu3/yue4/jiu4/fu4/le5/qian2 !",
-          "de": "Wie kann das sein? Ich habe schon im Mai bezahlt!",
-          "lit": "Wie kann es so sein? Ich habe schon im Mai das Geld bezahlt!"
-        },
-        {
-          "id": "h5-cv17-09",
-          "who": "lena",
-          "zh": "别着急，我马上给旅行社打个电话。",
-          "words": [
-            "别|bie2",
-            "着急|zhao2 ji2",
-            "我|wo3",
-            "马上|ma3 shang4",
+            "好|hao3",
+            "啊|a5",
             "给|gei3",
-            "旅行社|lv3 xing2 she4",
-            "打|da3",
-            "个|ge4",
-            "电话|dian4 hua4"
-          ],
-          "spoken": "bie2/zhao2 ji2 , wo2/ma3 shang4/gei2/lv3 xing2 she4/da3/ge4/dian4 hua4 .",
-          "de": "Keine Sorge, ich rufe sofort das Reisebüro an.",
-          "lit": "Werde nicht unruhig, ich rufe sofort beim Reisebüro an.",
-          "choice": {
-            "wrong": [
-              {
-                "zh": "别着急，你今天就在车站睡吧。",
-                "words": [
-                  "别|bie2",
-                  "着急|zhao2 ji2",
-                  "你|ni3",
-                  "今天|jin1 tian1",
-                  "就|jiu4",
-                  "在|zai4",
-                  "车站|che1 zhan4",
-                  "睡|shui4",
-                  "吧|ba5"
-                ],
-                "spoken": "bie2/zhao2 ji2 , ni3/jin1 tian1/jiu4/zai4/che1 zhan4/shui4/ba5 .",
-                "de": "Keine Sorge, schlaf heute einfach am Bahnhof.",
-                "why": "So lässt Lena ihre Schwester nicht allein."
-              },
-              {
-                "zh": "算了，那些钱我们不要了。",
-                "words": [
-                  "算|suan4",
-                  "了|le5",
-                  "那些|na4 xie1",
-                  "钱|qian2",
-                  "我们|wo3 men5",
-                  "不要|bu2 yao4",
-                  "了|le5"
-                ],
-                "spoken": "suan4/le5 , na4 xie1/qian2/wo3 men5/bu2 yao4/le5 .",
-                "de": "Vergiss es, auf das Geld verzichten wir.",
-                "why": "Lena will das Geld zurück."
-              }
-            ]
-          }
-        },
-        {
-          "id": "h5-cv17-10",
-          "who": "lxs",
-          "zh": "您好，这里是旅行社，请问有什么事？",
-          "words": [
-            "您|nin2",
-            "好|hao3",
-            "这里|zhe4 li3",
+            "我|wo3",
+            "吧|ba5",
+            "第|di4",
+            "一|yi1",
+            "部分|bu4 fen5",
             "是|shi4",
-            "旅行社|lv3 xing2 she4",
-            "请问|qing3 wen4",
-            "有|you3",
-            "什么|shen2 me5",
-            "事|shi4"
+            "学历|xue2 li4",
+            "写|xie3",
+            "得|de5",
+            "很|hen3",
+            "清楚|qing1 chu5"
           ],
-          "spoken": "nin2/hao3 , zhe4 li5/shi4/lv3 xing2 she4 , qing3 wen4/you3/shen2 me5/shi4 ?",
-          "de": "Guten Tag, hier ist das Reisebüro. Worum geht es?",
-          "lit": "Guten Tag, hier ist das Reisebüro, darf ich fragen, was es gibt?"
-        },
-        {
-          "id": "h5-cv17-11",
-          "who": "lena",
-          "zh": "我妹妹在你们的网站上订了一家小型宾馆，可是宾馆说没有她的预订。",
-          "words": [
-            "我|wo3",
-            "妹妹|mei4 mei5",
-            "在|zai4",
-            "你们|ni3 men5",
-            "的|de5",
-            "网站|wang3 zhan4",
-            "上|shang4",
-            "订|ding4",
-            "了|le5",
-            "一|yi1",
-            "家|jia1",
-            "小型|xiao3 xing2",
-            "宾馆|bin1 guan3",
-            "可是|ke3 shi4",
-            "宾馆|bin1 guan3",
-            "说|shuo1",
-            "没有|mei2 you3",
-            "她|ta1",
-            "的|de5",
-            "预订|yu4 ding4"
-          ],
-          "spoken": "wo3/mei4 mei5/zai4/ni3 men5/de5/wang3 zhan4/shang4/ding4/le5/yi4/jia1/xiao3 xing2/bin1 guan3 , ke3 shi4/bin1 guan3/shuo1/mei2 you3/ta1/de5/yu4 ding4 .",
-          "de": "Meine Schwester hat auf Ihrer Website ein kleines Hotel gebucht, aber das Hotel sagt, es gibt keine Buchung von ihr.",
-          "lit": "Meine jüngere Schwester hat auf Ihrer Website ein kleines Hotel gebucht, aber das Hotel sagt, es gibt ihre Buchung nicht.",
+          "spoken": "hao3/a5 , gei2/wo3/ba5 . di4/yi1/bu4 fen5/shi4/xue2 li4 , xie3/de5/hen3/qing1 chu5 .",
+          "de": "Gern, gib her. Der erste Teil ist der Bildungsweg, der ist klar geschrieben.",
+          "lit": "Gut, gib ihn mir. Der erste Teil ist der Bildungsweg, er ist sehr klar geschrieben.",
           "choice": {
             "wrong": [
               {
-                "zh": "我想预约下个星期二去长城的票。",
-                "words": [
-                  "我|wo3",
-                  "想|xiang3",
-                  "预约|yu4 yue1",
-                  "下|xia4",
-                  "个|ge4",
-                  "星期|xing1 qi1",
-                  "二|er4",
-                  "去|qu4",
-                  "长城|chang2 cheng2",
-                  "的|de5",
-                  "票|piao4"
-                ],
-                "spoken": "wo2/xiang3/yu4 yue1/xia4/ge5/xing1 qi1/er4/qu4/chang2 cheng2/de5/piao4 .",
-                "de": "Ich möchte Karten für die Große Mauer am nächsten Dienstag reservieren.",
-                "why": "Darum geht es gerade nicht."
-              },
-              {
-                "zh": "我妹妹想在你们这儿买一些日用品。",
-                "words": [
-                  "我|wo3",
-                  "妹妹|mei4 mei5",
-                  "想|xiang3",
-                  "在|zai4",
-                  "你们|ni3 men5",
-                  "这儿|zhe4 r5",
-                  "买|mai3",
-                  "一些|yi4 xie1",
-                  "日用品|ri4 yong4 pin3"
-                ],
-                "spoken": "wo3/mei4 mei5/xiang3/zai4/ni3 men5/zhe4 r5/mai3/yi4 xie1/ri4 yong4 pin3 .",
-                "de": "Meine Schwester möchte bei Ihnen ein paar Alltagssachen kaufen.",
-                "why": "Ein Reisebüro verkauft keine Alltagssachen."
-              }
-            ]
-          }
-        },
-        {
-          "id": "h5-cv17-12",
-          "who": "lxs",
-          "zh": "我看一下……真对不起，那家宾馆上个星期就满了，我们忘了通知她。",
-          "words": [
-            "我|wo3",
-            "看|kan4",
-            "一下|yi2 xia4",
-            "真|zhen1",
-            "对不起|dui4 bu5 qi3",
-            "那|na4",
-            "家|jia1",
-            "宾馆|bin1 guan3",
-            "上|shang4",
-            "个|ge4",
-            "星期|xing1 qi1",
-            "就|jiu4",
-            "满|man3",
-            "了|le5",
-            "我们|wo3 men5",
-            "忘|wang4",
-            "了|le5",
-            "通知|tong1 zhi1",
-            "她|ta1"
-          ],
-          "spoken": "wo3/kan4/yi2 xia4/zhen1/dui4 bu5 qi3 , na4/jia1/bin1 guan3/shang4/ge5/xing1 qi1/jiu4/man3/le5 , wo3 men5/wang4/le5/tong1 zhi1/ta1 .",
-          "de": "Ich schaue nach … Das tut mir wirklich leid, das Hotel war schon letzte Woche voll, und wir haben vergessen, ihr Bescheid zu geben.",
-          "lit": "Ich schaue einmal … Wirklich Entschuldigung, das Hotel war schon letzte Woche voll, wir haben vergessen, sie zu benachrichtigen."
-        },
-        {
-          "id": "h5-cv17-13",
-          "who": "lena",
-          "zh": "那她付的住宿费怎么办？她已经付了两个星期的钱。",
-          "words": [
-            "那|na4",
-            "她|ta1",
-            "付|fu4",
-            "的|de5",
-            "住宿|zhu4 su4",
-            "费|fei4",
-            "怎么办|zen3 me5 ban4",
-            "她|ta1",
-            "已经|yi3 jing1",
-            "付|fu4",
-            "了|le5",
-            "两|liang3",
-            "个|ge4",
-            "星期|xing1 qi1",
-            "的|de5",
-            "钱|qian2"
-          ],
-          "spoken": "na4/ta1/fu4/de5/zhu4 su4/fei4/zen3 me5 ban4 ? ta1/yi3 jing1/fu4/le5/liang3/ge5/xing1 qi1/de5/qian2 .",
-          "de": "Und was ist mit dem Geld für die Übernachtungen? Sie hat schon für zwei Wochen bezahlt.",
-          "lit": "Was macht man dann mit den Unterkunftskosten, die sie bezahlt hat? Sie hat schon das Geld für zwei Wochen bezahlt.",
-          "choice": {
-            "wrong": [
-              {
-                "zh": "没关系，那我们再付一次钱吧。",
-                "words": [
-                  "没关系|mei2 guan1 xi5",
-                  "那|na4",
-                  "我们|wo3 men5",
-                  "再|zai4",
-                  "付|fu4",
-                  "一|yi1",
-                  "次|ci4",
-                  "钱|qian2",
-                  "吧|ba5"
-                ],
-                "spoken": "mei2 guan1 xi5 , na4/wo3 men5/zai4/fu4/yi2/ci4/qian2/ba5 .",
-                "de": "Macht nichts, dann zahlen wir eben noch einmal.",
-                "why": "Warum sollten sie zweimal zahlen?"
-              },
-              {
-                "zh": "那你们送她一把扇子吧。",
-                "words": [
-                  "那|na4",
-                  "你们|ni3 men5",
-                  "送|song4",
-                  "她|ta1",
-                  "一|yi1",
-                  "把|ba3",
-                  "扇子|shan4 zi5",
-                  "吧|ba5"
-                ],
-                "spoken": "na4/ni3 men5/song4/ta1/yi4/ba3/shan4 zi5/ba5 .",
-                "de": "Dann schenken Sie ihr doch einen Fächer.",
-                "why": "Ein Fächer ersetzt kein Geld."
-              }
-            ]
-          }
-        },
-        {
-          "id": "h5-cv17-14",
-          "who": "lxs",
-          "zh": "钱我们会全部退还，三天就到。我们也可以帮她换一家宾馆。",
-          "words": [
-            "钱|qian2",
-            "我们|wo3 men5",
-            "会|hui4",
-            "全部|quan2 bu4",
-            "退还|tui4 huan2",
-            "三|san1",
-            "天|tian1",
-            "就|jiu4",
-            "到|dao4",
-            "我们|wo3 men5",
-            "也|ye3",
-            "可以|ke3 yi3",
-            "帮|bang1",
-            "她|ta1",
-            "换|huan4",
-            "一|yi1",
-            "家|jia1",
-            "宾馆|bin1 guan3"
-          ],
-          "spoken": "qian2/wo3 men5/hui4/quan2 bu4/tui4 huan2 , san1/tian1/jiu4/dao4 . wo3 men5/ye2/ke2 yi3/bang1/ta1/huan4/yi4/jia1/bin1 guan3 .",
-          "de": "Wir erstatten das Geld ganz zurück, in drei Tagen ist es da. Wir können ihr auch ein anderes Hotel suchen.",
-          "lit": "Das Geld werden wir vollständig zurückerstatten, in drei Tagen kommt es an. Wir können ihr auch helfen, ein anderes Hotel zu nehmen."
-        },
-        {
-          "id": "h5-cv17-15",
-          "who": "lena",
-          "zh": "好，谢谢！住的地方我们自己想办法。",
-          "words": [
-            "好|hao3",
-            "谢谢|xie4 xie5",
-            "住|zhu4",
-            "的|de5",
-            "地方|di4 fang5",
-            "我们|wo3 men5",
-            "自己|zi4 ji3",
-            "想|xiang3",
-            "办法|ban4 fa3"
-          ],
-          "spoken": "hao3 , xie4 xie5 ! zhu4/de5/di4 fang5/wo3 men5/zi4 ji2/xiang3/ban4 fa3 .",
-          "de": "Gut, danke! Um eine Unterkunft kümmern wir uns selbst.",
-          "lit": "Gut, danke! Für den Ort zum Wohnen finden wir selbst einen Weg.",
-          "choice": {
-            "wrong": [
-              {
-                "zh": "不用退还了，那些钱就送给你们吧。",
-                "words": [
-                  "不用|bu2 yong4",
-                  "退还|tui4 huan2",
-                  "了|le5",
-                  "那些|na4 xie1",
-                  "钱|qian2",
-                  "就|jiu4",
-                  "送|song4",
-                  "给|gei3",
-                  "你们|ni3 men5",
-                  "吧|ba5"
-                ],
-                "spoken": "bu2 yong4/tui4 huan2/le5 , na4 xie1/qian2/jiu4/song4/gei2/ni3 men5/ba5 .",
-                "de": "Sie müssen nichts zurückzahlen, das Geld schenken wir Ihnen.",
-                "why": "Das Geld will die Schwester natürlich zurück."
-              },
-              {
-                "zh": "好，那我妹妹今天就睡在你们旅行社吧。",
+                "zh": "好啊。可是我今天没有时间看。",
                 "words": [
                   "好|hao3",
-                  "那|na4",
+                  "啊|a5",
+                  "可是|ke3 shi4",
                   "我|wo3",
-                  "妹妹|mei4 mei5",
                   "今天|jin1 tian1",
-                  "就|jiu4",
-                  "睡|shui4",
-                  "在|zai4",
-                  "你们|ni3 men5",
-                  "旅行社|lv3 xing2 she4",
-                  "吧|ba5"
+                  "没有|mei2 you3",
+                  "时间|shi2 jian1",
+                  "看|kan4"
                 ],
-                "spoken": "hao3 , na4/wo3/mei4 mei5/jin1 tian1/jiu4/shui4/zai4/ni3 men5/lv3 xing2 she4/ba5 .",
-                "de": "Gut, dann schläft meine Schwester heute eben in Ihrem Reisebüro.",
-                "why": "In einem Reisebüro schläft man nicht."
+                "spoken": "hao3/a5 . ke3 shi4/wo3/jin1 tian1/mei2 you3/shi2 jian1/kan4 .",
+                "de": "Gern. Aber ich habe heute keine Zeit dafür.",
+                "why": "Lena nimmt sich gern Zeit für Xinyi."
+              },
+              {
+                "zh": "不用看了，你的简历一定不行。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "看|kan4",
+                  "了|le5",
+                  "你|ni3",
+                  "的|de5",
+                  "简历|jian3 li4",
+                  "一定|yi2 ding4",
+                  "不行|bu4 xing2"
+                ],
+                "spoken": "bu2 yong4/kan4/le5 , ni3/de5/jian3 li4/yi2 ding4/bu4 xing2 .",
+                "de": "Ich muss gar nicht schauen, dein Lebenslauf taugt bestimmt nichts.",
+                "why": "Lena hat ihn noch gar nicht gelesen."
               }
             ]
           }
         },
         {
-          "id": "h5-cv17-16",
-          "who": "meimei",
-          "zh": "钱能退还就好。可是今天晚上我住哪儿呢？",
+          "id": "h5-cv16-03",
+          "who": "xinyi",
+          "zh": "第二部分是证书。我把在汉堡考的德语证书也写上了。",
           "words": [
-            "钱|qian2",
-            "能|neng2",
-            "退还|tui4 huan2",
-            "就|jiu4",
-            "好|hao3",
-            "可是|ke3 shi4",
-            "今天|jin1 tian1",
-            "晚上|wan3 shang5",
+            "第|di4",
+            "二|er4",
+            "部分|bu4 fen5",
+            "是|shi4",
+            "证书|zheng4 shu1",
             "我|wo3",
-            "住|zhu4",
-            "哪儿|na3 r5",
-            "呢|ne5"
+            "把|ba3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "考|kao3",
+            "的|de5",
+            "德语|de2 yu3",
+            "证书|zheng4 shu1",
+            "也|ye3",
+            "写|xie3",
+            "上|shang4",
+            "了|le5"
           ],
-          "spoken": "qian2/neng2/tui4 huan2/jiu4/hao3 . ke3 shi4/jin1 tian1/wan3 shang5/wo3/zhu4/na3 r5/ne5 ?",
-          "de": "Gut, dass ich das Geld zurückbekomme. Aber wo schlafe ich heute Nacht?",
-          "lit": "Wenn das Geld zurückerstattet werden kann, ist es gut. Aber wo wohne ich heute Abend?"
+          "spoken": "di4/er4/bu4 fen5/shi4/zheng4 shu1 . wo2/ba3/zai4/han4 bao2/kao3/de5/de2 yu3/zheng4 shu1/ye2/xie3/shang4/le5 .",
+          "de": "Der zweite Teil sind die Zeugnisse. Das Deutschzeugnis aus Hamburg habe ich auch eingetragen.",
+          "lit": "Der zweite Teil sind die Zertifikate. Das in Hamburg abgelegte Deutschzertifikat habe ich auch hingeschrieben."
         },
         {
-          "id": "h5-cv17-17",
+          "id": "h5-cv16-04",
           "who": "lena",
-          "zh": "还用问吗？今天你就去我们家住！",
+          "zh": "很好。可是工作经验这一部分，你怎么只写了一句？",
           "words": [
-            "还|hai2",
-            "用|yong4",
-            "问|wen4",
-            "吗|ma5",
-            "今天|jin1 tian1",
+            "很|hen3",
+            "好|hao3",
+            "可是|ke3 shi4",
+            "工作|gong1 zuo4",
+            "经验|jing1 yan4",
+            "这|zhe4",
+            "一|yi1",
+            "部分|bu4 fen5",
             "你|ni3",
-            "就|jiu4",
-            "去|qu4",
-            "我们|wo3 men5",
-            "家|jia1",
-            "住|zhu4"
+            "怎么|zen3 me5",
+            "只|zhi3",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "句|ju4"
           ],
-          "spoken": "hai2/yong4/wen4/ma5 ? jin1 tian1/ni3/jiu4/qu4/wo3 men5/jia1/zhu4 !",
-          "de": "Da fragst du noch? Heute schläfst du bei uns!",
-          "lit": "Muss man das noch fragen? Heute gehst du zu uns nach Hause wohnen!",
+          "spoken": "hen2/hao3 . ke3 shi4/gong1 zuo4/jing1 yan4/zhe4/yi2/bu4 fen5 , ni2/zen3 me5/zhi2/xie3/le5/yi2/ju4 ?",
+          "de": "Sehr gut. Aber warum hast du bei der Berufserfahrung nur einen Satz?",
+          "lit": "Sehr gut. Aber bei diesem Teil Arbeitserfahrung, wieso hast du nur einen Satz geschrieben?",
           "choice": {
             "wrong": [
               {
-                "zh": "你自己再找一家宾馆吧，我累了。",
+                "zh": "很好。可是德语证书不用写，没有人看。",
                 "words": [
+                  "很|hen3",
+                  "好|hao3",
+                  "可是|ke3 shi4",
+                  "德语|de2 yu3",
+                  "证书|zheng4 shu1",
+                  "不用|bu2 yong4",
+                  "写|xie3",
+                  "没有|mei2 you3",
+                  "人|ren2",
+                  "看|kan4"
+                ],
+                "spoken": "hen2/hao3 . ke3 shi4/de2 yu3/zheng4 shu1/bu2 yong4/xie3 , mei2 you3/ren2/kan4 .",
+                "de": "Sehr gut. Aber das Deutschzeugnis brauchst du nicht, das liest keiner.",
+                "why": "Für Hamburg ist das Deutschzeugnis gerade wichtig."
+              },
+              {
+                "zh": "很好。可是你的学历写得太长了。",
+                "words": [
+                  "很|hen3",
+                  "好|hao3",
+                  "可是|ke3 shi4",
                   "你|ni3",
-                  "自己|zi4 ji3",
-                  "再|zai4",
-                  "找|zhao3",
-                  "一|yi1",
-                  "家|jia1",
-                  "宾馆|bin1 guan3",
-                  "吧|ba5",
-                  "我|wo3",
-                  "累|lei4",
+                  "的|de5",
+                  "学历|xue2 li4",
+                  "写|xie3",
+                  "得|de5",
+                  "太|tai4",
+                  "长|chang2",
                   "了|le5"
                 ],
-                "spoken": "ni3/zi4 ji3/zai4/zhao3/yi4/jia1/bin1 guan3/ba5 , wo3/lei4/le5 .",
-                "de": "Such dir selbst noch ein Hotel, ich bin müde.",
-                "why": "Lena hilft ihrer Schwester."
-              },
-              {
-                "zh": "你今天晚上就回汉堡吧。",
-                "words": [
-                  "你|ni3",
-                  "今天|jin1 tian1",
-                  "晚上|wan3 shang5",
-                  "就|jiu4",
-                  "回|hui2",
-                  "汉堡|han4 bao3",
-                  "吧|ba5"
-                ],
-                "spoken": "ni3/jin1 tian1/wan3 shang5/jiu4/hui2/han4 bao3/ba5 .",
-                "de": "Flieg heute Abend einfach nach Hamburg zurück.",
-                "why": "Die Schwester ist gerade erst angekommen."
+                "spoken": "hen2/hao3 . ke3 shi4/ni3/de5/xue2 li4/xie3/de5/tai4/chang2/le5 .",
+                "de": "Sehr gut. Aber dein Bildungsweg ist viel zu lang.",
+                "why": "Den Bildungsweg hat Lena eben gelobt."
               }
             ]
           }
         },
         {
-          "id": "h5-cv17-18",
-          "who": "meimei",
-          "zh": "可是我不想麻烦你和欣怡。",
+          "id": "h5-cv16-05",
+          "who": "xinyi",
+          "zh": "我没有正式工作过，只做过播客。播客也算经验吗？",
           "words": [
-            "可是|ke3 shi4",
             "我|wo3",
-            "不|bu4",
-            "想|xiang3",
-            "麻烦|ma2 fan5",
-            "你|ni3",
-            "和|he2",
-            "欣怡|xin1 yi2"
+            "没有|mei2 you3",
+            "正式|zheng4 shi4",
+            "工作|gong1 zuo4",
+            "过|guo5",
+            "只|zhi3",
+            "做|zuo4",
+            "过|guo5",
+            "播客|bo1 ke4",
+            "播客|bo1 ke4",
+            "也|ye3",
+            "算|suan4",
+            "经验|jing1 yan4",
+            "吗|ma5"
           ],
-          "spoken": "ke3 shi4/wo3/bu4/xiang3/ma2 fan5/ni3/he2/xin1 yi2 .",
-          "de": "Aber ich will dir und Xinyi keine Mühe machen.",
-          "lit": "Aber ich will dich und Xinyi nicht belästigen."
+          "spoken": "wo3/mei2 you3/zheng4 shi4/gong1 zuo4/guo5 , zhi3/zuo4/guo5/bo1 ke4 . bo1 ke4/ye3/suan4/jing1 yan4/ma5 ?",
+          "de": "Ich habe nie richtig gearbeitet, nur den Podcast gemacht. Zählt der Podcast auch als Erfahrung?",
+          "lit": "Ich habe nie offiziell gearbeitet, nur Podcast gemacht. Zählt Podcast auch als Erfahrung?"
         },
         {
-          "id": "h5-cv17-19",
+          "id": "h5-cv16-06",
           "who": "lena",
-          "zh": "麻烦什么？欣怡早就说了，你随时都可以来我们家。",
+          "zh": "当然算！三年来，你们每个星期都要准备内容、邀请客人、录音。",
           "words": [
-            "麻烦|ma2 fan5",
-            "什么|shen2 me5",
-            "欣怡|xin1 yi2",
-            "早|zao3",
-            "就|jiu4",
-            "说|shuo1",
-            "了|le5",
-            "你|ni3",
-            "随时|sui2 shi2",
-            "都|dou1",
-            "可以|ke3 yi3",
+            "当然|dang1 ran2",
+            "算|suan4",
+            "三|san1",
+            "年|nian2",
             "来|lai2",
-            "我们|wo3 men5",
-            "家|jia1"
+            "你们|ni3 men5",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "要|yao4",
+            "准备|zhun3 bei4",
+            "内容|nei4 rong2",
+            "邀请|yao1 qing3",
+            "客人|ke4 ren2",
+            "录音|lu4 yin1"
           ],
-          "spoken": "ma2 fan5/shen2 me5 ? xin1 yi2/zao3/jiu4/shuo1/le5 , ni3/sui2 shi2/dou1/ke2 yi3/lai2/wo3 men5/jia1 .",
-          "de": "Was für Mühe? Xinyi hat doch längst gesagt, dass du jederzeit zu uns kommen kannst.",
-          "lit": "Was für eine Mühe? Xinyi hat es schon längst gesagt, du kannst jederzeit zu uns nach Hause kommen.",
+          "spoken": "dang1 ran2/suan4 ! san1/nian2/lai2 , ni3 men5/mei3/ge5/xing1 qi1/dou1/yao4/zhun3 bei4/nei4 rong2 , yao1 qing3/ke4 ren2 , lu4 yin1 .",
+          "de": "Natürlich! Seit drei Jahren bereitet ihr jede Woche Inhalte vor, ladet Gäste ein und nehmt auf.",
+          "lit": "Natürlich zählt er! In den drei Jahren musstet ihr jede Woche Inhalte vorbereiten, Gäste einladen und aufnehmen.",
           "choice": {
             "wrong": [
               {
-                "zh": "是有点儿麻烦，你还是在车站睡吧。",
+                "zh": "不算。播客只是娱乐，不是工作。",
                 "words": [
+                  "不|bu4",
+                  "算|suan4",
+                  "播客|bo1 ke4",
+                  "只是|zhi3 shi4",
+                  "娱乐|yu2 le4",
+                  "不|bu4",
                   "是|shi4",
-                  "有点儿|you3 dian3 r5",
-                  "麻烦|ma2 fan5",
-                  "你|ni3",
-                  "还是|hai2 shi5",
-                  "在|zai4",
-                  "车站|che1 zhan4",
-                  "睡|shui4",
-                  "吧|ba5"
+                  "工作|gong1 zuo4"
                 ],
-                "spoken": "shi4/you2 dian3 r5/ma2 fan5 , ni3/hai2 shi5/zai4/che1 zhan4/shui4/ba5 .",
-                "de": "Es ist schon etwas mühsam, schlaf lieber am Bahnhof.",
-                "why": "Lena freut sich, wenn die Schwester kommt."
+                "spoken": "bu2/suan4 . bo1 ke4/zhi3 shi4/yu2 le4 , bu2/shi4/gong1 zuo4 .",
+                "de": "Nein. Ein Podcast ist nur Unterhaltung, keine Arbeit.",
+                "why": "Lena weiß, wie viel Arbeit hinter dem Podcast steckt."
               },
               {
-                "zh": "欣怡不喜欢别人来我们家。",
+                "zh": "当然算！可是你们只做了一次播客。",
                 "words": [
-                  "欣怡|xin1 yi2",
-                  "不|bu4",
-                  "喜欢|xi3 huan5",
-                  "别人|bie2 ren2",
-                  "来|lai2",
-                  "我们|wo3 men5",
-                  "家|jia1"
+                  "当然|dang1 ran2",
+                  "算|suan4",
+                  "可是|ke3 shi4",
+                  "你们|ni3 men5",
+                  "只|zhi3",
+                  "做|zuo4",
+                  "了|le5",
+                  "一|yi1",
+                  "次|ci4",
+                  "播客|bo1 ke4"
                 ],
-                "spoken": "xin1 yi2/bu4/xi3 huan5/bie2 ren2/lai2/wo3 men5/jia1 .",
-                "de": "Xinyi mag es nicht, wenn andere zu uns kommen.",
-                "why": "Xinyi hat sie ja schon eingeladen."
+                "spoken": "dang1 ran2/suan4 ! ke3 shi4/ni3 men5/zhi3/zuo4/le5/yi2/ci4/bo1 ke4 .",
+                "de": "Natürlich! Aber ihr habt doch nur einmal einen Podcast gemacht.",
+                "why": "Den Podcast gibt es schon seit drei Jahren."
               }
             ]
           }
         },
         {
-          "id": "h5-cv17-20",
-          "who": "meimei",
-          "zh": "好吧！说走就走，我们现在就回家！",
+          "id": "h5-cv16-07",
+          "who": "xinyi",
+          "zh": "对，上个星期六我们还做了第一次直播。",
           "words": [
-            "好|hao3",
-            "吧|ba5",
-            "说|shuo1",
-            "走|zou3",
-            "就|jiu4",
-            "走|zou3",
+            "对|dui4",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
             "我们|wo3 men5",
-            "现在|xian4 zai4",
-            "就|jiu4",
-            "回|hui2",
-            "家|jia1"
+            "还|hai2",
+            "做|zuo4",
+            "了|le5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "直播|zhi2 bo1"
           ],
-          "spoken": "hao3/ba5 ! shuo1/zou3/jiu4/zou3 , wo3 men5/xian4 zai4/jiu4/hui2/jia1 !",
-          "de": "Also gut! Gesagt, getan, wir fahren sofort nach Hause!",
-          "lit": "Gut! Sagen gehen und gleich gehen, wir gehen jetzt sofort nach Hause!"
+          "spoken": "dui4 , shang4/ge5/xing1 qi1/liu4/wo3 men5/hai2/zuo4/le5/di4/yi1/ci4/zhi2 bo1 .",
+          "de": "Stimmt, und letzten Samstag haben wir zum ersten Mal live gesendet.",
+          "lit": "Richtig, letzten Samstag haben wir außerdem die erste Livesendung gemacht."
         },
         {
-          "id": "h5-cv17-21",
-          "who": "fuwuyuan",
-          "zh": "等一下，您的扇子还在这儿呢！",
+          "id": "h5-cv16-08",
+          "who": "lena",
+          "zh": "这个一定要写：五千多人收看，三分之一在国外。",
           "words": [
-            "等|deng3",
-            "一下|yi2 xia4",
-            "您|nin2",
-            "的|de5",
-            "扇子|shan4 zi5",
-            "还|hai2",
+            "这个|zhe4 ge5",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "写|xie3",
+            "五|wu3",
+            "千|qian1",
+            "多|duo1",
+            "人|ren2",
+            "收看|shou1 kan4",
+            "三|san1",
+            "分|fen1",
+            "之|zhi1",
+            "一|yi1",
             "在|zai4",
-            "这儿|zhe4 r5",
+            "国|guo2",
+            "外|wai4"
+          ],
+          "spoken": "zhe4 ge5/yi2 ding4/yao4/xie3 : wu3/qian1/duo1/ren2/shou1 kan4 , san1/fen1/zhi1/yi1/zai4/guo2/wai4 .",
+          "de": "Das musst du unbedingt reinschreiben: über fünftausend Zuschauer, ein Drittel im Ausland.",
+          "lit": "Das musst du unbedingt schreiben: über fünftausend Menschen haben zugeschaut, ein Drittel im Ausland.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这个不要写：直播的时候没有声音。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "不要|bu2 yao4",
+                  "写|xie3",
+                  "直播|zhi2 bo1",
+                  "的|de5",
+                  "时候|shi2 hou5",
+                  "没有|mei2 you3",
+                  "声音|sheng1 yin1"
+                ],
+                "spoken": "zhe4 ge5/bu2 yao4/xie3 : zhi2 bo1/de5/shi2 hou5/mei2 you3/sheng1 yin1 .",
+                "de": "Das lieber nicht: Beim Livestream gab es keinen Ton.",
+                "why": "Der Ton war nur zwei Minuten weg, und genau dann schauten die meisten zu."
+              },
+              {
+                "zh": "这个一定要写：浩然的手机没有话费了。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "一定|yi2 ding4",
+                  "要|yao4",
+                  "写|xie3",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "手机|shou3 ji1",
+                  "没有|mei2 you3",
+                  "话费|hua4 fei4",
+                  "了|le5"
+                ],
+                "spoken": "zhe4 ge5/yi2 ding4/yao4/xie3 : hao4 ran2/de5/shou3 ji1/mei2 you3/hua4 fei4/le5 .",
+                "de": "Das musst du unbedingt reinschreiben: Haorans Handy hatte kein Guthaben mehr.",
+                "why": "Das Guthaben gehört nicht in einen Lebenslauf."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv16-09",
+          "who": "xinyi",
+          "zh": "好，我加上。还有推荐信：我的教授说，她要事先看看我的简历。",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "加上|jia1 shang4",
+            "还|hai2",
+            "有|you3",
+            "推荐|tui1 jian4",
+            "信|xin4",
+            "我|wo3",
+            "的|de5",
+            "教授|jiao4 shou4",
+            "说|shuo1",
+            "她|ta1",
+            "要|yao4",
+            "事先|shi4 xian1",
+            "看看|kan4 kan5",
+            "我|wo3",
+            "的|de5",
+            "简历|jian3 li4"
+          ],
+          "spoken": "hao3 , wo3/jia1 shang4 . hai2/you3/tui1 jian4/xin4 : wo3/de5/jiao4 shou4/shuo1 , ta1/yao4/shi4 xian1/kan4 kan5/wo3/de5/jian3 li4 .",
+          "de": "Gut, kommt rein. Und die Empfehlungen: Meine Professorin will meinen Lebenslauf vorher sehen.",
+          "lit": "Gut, ich füge es hinzu. Außerdem die Empfehlungsbriefe: Meine Professorin sagt, sie will vorher meinen Lebenslauf anschauen."
+        },
+        {
+          "id": "h5-cv16-10",
+          "who": "lena",
+          "zh": "那你今天晚上就发给她吧。总之，材料越早准备好越好。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "就|jiu4",
+            "发|fa1",
+            "给|gei3",
+            "她|ta1",
+            "吧|ba5",
+            "总之|zong3 zhi1",
+            "材料|cai2 liao4",
+            "越|yue4",
+            "早|zao3",
+            "准备|zhun3 bei4",
+            "好|hao3",
+            "越|yue4",
+            "好|hao3"
+          ],
+          "spoken": "na4/ni3/jin1 tian1/wan3 shang5/jiu4/fa1/gei3/ta1/ba5 . zong3 zhi1 , cai2 liao4/yue4/zao2/zhun3 bei4/hao3/yue4/hao3 .",
+          "de": "Dann schick ihn ihr heute Abend. Kurz gesagt: Je früher die Unterlagen fertig sind, desto besser.",
+          "lit": "Dann schick ihn ihr gleich heute Abend. Kurz gesagt, je früher die Unterlagen fertig vorbereitet sind, desto besser.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你等录取以后再发给她吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "等|deng3",
+                  "录取|lu4 qu3",
+                  "以后|yi3 hou4",
+                  "再|zai4",
+                  "发|fa1",
+                  "给|gei3",
+                  "她|ta1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni2/deng3/lu4 qu2/yi3 hou4/zai4/fa1/gei3/ta1/ba5 .",
+                "de": "Dann schick ihn ihr, wenn du angenommen bist.",
+                "why": "Die Empfehlung braucht Xinyi schon für die Bewerbung."
+              },
+              {
+                "zh": "那你不用发了，推荐信你自己写吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "不用|bu2 yong4",
+                  "发|fa1",
+                  "了|le5",
+                  "推荐|tui1 jian4",
+                  "信|xin4",
+                  "你|ni3",
+                  "自己|zi4 ji3",
+                  "写|xie3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/bu2 yong4/fa1/le5 , tui1 jian4/xin4/ni3/zi4 ji2/xie3/ba5 .",
+                "de": "Dann musst du nichts schicken, schreib die Empfehlung selbst.",
+                "why": "Eine Empfehlung schreibt jemand anderes über einen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv16-11",
+          "who": "xinyi",
+          "zh": "还有，申请表上有一个问题：你为什么申请？我只写了三句。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "申请|shen1 qing3",
+            "表|biao3",
+            "上|shang4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "你|ni3",
+            "为什么|wei4 shen2 me5",
+            "申请|shen1 qing3",
+            "我|wo3",
+            "只|zhi3",
+            "写|xie3",
+            "了|le5",
+            "三|san1",
+            "句|ju4"
+          ],
+          "spoken": "hai2/you3 , shen1 qing2/biao3/shang4/you3/yi2/ge5/wen4 ti2 : ni3/wei4 shen2 me5/shen1 qing3 ? wo2/zhi2/xie3/le5/san1/ju4 .",
+          "de": "Noch etwas: Im Formular steht die Frage, warum man sich bewirbt. Ich habe nur drei Sätze geschrieben.",
+          "lit": "Außerdem gibt es auf dem Antragsformular eine Frage: Warum bewirbst du dich? Ich habe nur drei Sätze geschrieben."
+        },
+        {
+          "id": "h5-cv16-12",
+          "who": "lena",
+          "zh": "三句太少了吧？你写了什么？念给我听听。",
+          "words": [
+            "三|san1",
+            "句|ju4",
+            "太|tai4",
+            "少|shao3",
+            "了|le5",
+            "吧|ba5",
+            "你|ni3",
+            "写|xie3",
+            "了|le5",
+            "什么|shen2 me5",
+            "念|nian4",
+            "给|gei3",
+            "我|wo3",
+            "听听|ting1 ting5"
+          ],
+          "spoken": "san1/ju4/tai4/shao3/le5/ba5 ? ni2/xie3/le5/shen2 me5 ? nian4/gei2/wo3/ting1 ting5 .",
+          "de": "Drei Sätze sind wohl zu wenig. Was hast du geschrieben? Lies es mir vor.",
+          "lit": "Drei Sätze sind wohl zu wenig? Was hast du geschrieben? Lies es mir zum Hören vor.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "三句就够了，教授们都很忙。",
+                "words": [
+                  "三|san1",
+                  "句|ju4",
+                  "就|jiu4",
+                  "够|gou4",
+                  "了|le5",
+                  "教授|jiao4 shou4",
+                  "们|men5",
+                  "都|dou1",
+                  "很|hen3",
+                  "忙|mang2"
+                ],
+                "spoken": "san1/ju4/jiu4/gou4/le5 , jiao4 shou4/men5/dou1/hen3/mang2 .",
+                "de": "Drei Sätze reichen, die Professoren haben viel zu tun.",
+                "why": "Lena findet drei Sätze für diese Frage zu wenig."
+              },
+              {
+                "zh": "三句太多了，写一句就行了。",
+                "words": [
+                  "三|san1",
+                  "句|ju4",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5",
+                  "写|xie3",
+                  "一|yi1",
+                  "句|ju4",
+                  "就|jiu4",
+                  "行|xing2",
+                  "了|le5"
+                ],
+                "spoken": "san1/ju4/tai4/duo1/le5 , xie3/yi2/ju4/jiu4/xing2/le5 .",
+                "de": "Drei Sätze sind zu viel, einer reicht.",
+                "why": "Für so eine Frage sind drei Sätze eher zu wenig."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv16-13",
+          "who": "xinyi",
+          "zh": "我喜欢德国。我会说德语。我想读硕士。",
+          "words": [
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "德国|de2 guo2",
+            "我|wo3",
+            "会|hui4",
+            "说|shuo1",
+            "德语|de2 yu3",
+            "我|wo3",
+            "想|xiang3",
+            "读|du2",
+            "硕士|shuo4 shi4"
+          ],
+          "spoken": "wo2/xi3 huan5/de2 guo2 . wo3/hui4/shuo1/de2 yu3 . wo2/xiang3/du2/shuo4 shi4 .",
+          "de": "Ich mag Deutschland. Ich spreche Deutsch. Ich möchte einen Master machen.",
+          "lit": "Ich mag Deutschland. Ich kann Deutsch sprechen. Ich möchte den Master studieren."
+        },
+        {
+          "id": "h5-cv16-14",
+          "who": "lena",
+          "zh": "这三句谁都能写。你要写只有你能写的东西。",
+          "words": [
+            "这|zhe4",
+            "三|san1",
+            "句|ju4",
+            "谁|shei2",
+            "都|dou1",
+            "能|neng2",
+            "写|xie3",
+            "你|ni3",
+            "要|yao4",
+            "写|xie3",
+            "只有|zhi3 you3",
+            "你|ni3",
+            "能|neng2",
+            "写|xie3",
+            "的|de5",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "zhe4/san1/ju4/shei2/dou1/neng2/xie3 . ni3/yao4/xie2/zhi2 you2/ni3/neng2/xie3/de5/dong1 xi5 .",
+          "de": "Diese drei Sätze kann jeder schreiben. Du musst etwas schreiben, das nur du schreiben kannst.",
+          "lit": "Diese drei Sätze kann jeder schreiben. Du musst Dinge schreiben, die nur du schreiben kannst.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "写得很好，一个字都不用改。",
+                "words": [
+                  "写|xie3",
+                  "得|de5",
+                  "很|hen3",
+                  "好|hao3",
+                  "一|yi1",
+                  "个|ge4",
+                  "字|zi4",
+                  "都|dou1",
+                  "不用|bu2 yong4",
+                  "改|gai3"
+                ],
+                "spoken": "xie3/de5/hen2/hao3 , yi2/ge5/zi4/dou1/bu2 yong4/gai3 .",
+                "de": "Das ist gut geschrieben, da musst du kein Wort ändern.",
+                "why": "Lena findet die Sätze zu allgemein."
+              },
+              {
+                "zh": "这三句太难了，别人看不懂。",
+                "words": [
+                  "这|zhe4",
+                  "三|san1",
+                  "句|ju4",
+                  "太|tai4",
+                  "难|nan2",
+                  "了|le5",
+                  "别人|bie2 ren2",
+                  "看|kan4",
+                  "不|bu4",
+                  "懂|dong3"
+                ],
+                "spoken": "zhe4/san1/ju4/tai4/nan2/le5 , bie2 ren2/kan4/bu4/dong3 .",
+                "de": "Diese drei Sätze sind zu schwer, die versteht keiner.",
+                "why": "Die Sätze sind ganz einfach."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv16-15",
+          "who": "xinyi",
+          "zh": "只有我能写的？比如说呢？",
+          "words": [
+            "只有|zhi3 you3",
+            "我|wo3",
+            "能|neng2",
+            "写|xie3",
+            "的|de5",
+            "比如|bi3 ru2",
+            "说|shuo1",
             "呢|ne5"
           ],
-          "spoken": "deng3/yi2 xia4 , nin2/de5/shan4 zi5/hai2/zai4/zhe4 r5/ne5 !",
-          "de": "Moment, Ihr Fächer liegt noch hier!",
-          "lit": "Warten Sie einen Moment, Ihr Fächer ist noch hier!"
+          "spoken": "zhi2 you2/wo3/neng2/xie3/de5 ? bi3 ru2/shuo1/ne5 ?",
+          "de": "Etwas, das nur ich schreiben kann? Zum Beispiel?",
+          "lit": "Was nur ich schreiben kann? Zum Beispiel?"
+        },
+        {
+          "id": "h5-cv16-16",
+          "who": "lena",
+          "zh": "比如你在我家住过五个月，每天跟我妈妈说德语，还在汉堡做了新年的播客。",
+          "words": [
+            "比如|bi3 ru2",
+            "你|ni3",
+            "在|zai4",
+            "我|wo3",
+            "家|jia1",
+            "住|zhu4",
+            "过|guo4",
+            "五|wu3",
+            "个|ge4",
+            "月|yue4",
+            "每|mei3",
+            "天|tian1",
+            "跟|gen1",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "德语|de2 yu3",
+            "还|hai2",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "做|zuo4",
+            "了|le5",
+            "新年|xin1 nian2",
+            "的|de5",
+            "播客|bo1 ke4"
+          ],
+          "spoken": "bi3 ru2/ni3/zai4/wo3/jia1/zhu4/guo4/wu3/ge5/yue4 , mei3/tian1/gen1/wo3/ma1 ma5/shuo1/de2 yu3 , hai2/zai4/han4 bao3/zuo4/le5/xin1 nian2/de5/bo1 ke4 .",
+          "de": "Zum Beispiel, dass du fünf Monate bei meiner Familie gewohnt, jeden Tag mit meiner Mutter Deutsch gesprochen und in Hamburg den Neujahrs-Podcast gemacht hast.",
+          "lit": "Zum Beispiel hast du fünf Monate bei mir zu Hause gewohnt, jeden Tag mit meiner Mutter Deutsch gesprochen und außerdem in Hamburg den Neujahrs-Podcast gemacht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "比如你很喜欢吃包子。",
+                "words": [
+                  "比如|bi3 ru2",
+                  "你|ni3",
+                  "很|hen3",
+                  "喜欢|xi3 huan5",
+                  "吃|chi1",
+                  "包子|bao1 zi5"
+                ],
+                "spoken": "bi3 ru2/ni2/hen2/xi3 huan5/chi1/bao1 zi5 .",
+                "de": "Zum Beispiel, dass du gern Baozi isst.",
+                "why": "Das hat mit dem Master nichts zu tun."
+              },
+              {
+                "zh": "比如你每天早上五点起床跑步。",
+                "words": [
+                  "比如|bi3 ru2",
+                  "你|ni3",
+                  "每|mei3",
+                  "天|tian1",
+                  "早上|zao3 shang5",
+                  "五|wu3",
+                  "点|dian3",
+                  "起床|qi3 chuang2",
+                  "跑步|pao3 bu4"
+                ],
+                "spoken": "bi3 ru2/ni2/mei3/tian1/zao3 shang5/wu2/dian2/qi3 chuang2/pao3 bu4 .",
+                "de": "Zum Beispiel, dass du jeden Morgen um fünf aufstehst und läufst.",
+                "why": "Das stimmt, zeigt aber nicht, warum sie nach Hamburg will."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv16-17",
+          "who": "xinyi",
+          "zh": "对啊！那次新年播客，是汉堡时间早上五点做的。",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "那|na4",
+            "次|ci4",
+            "新年|xin1 nian2",
+            "播客|bo1 ke4",
+            "是|shi4",
+            "汉堡|han4 bao3",
+            "时间|shi2 jian1",
+            "早上|zao3 shang5",
+            "五|wu3",
+            "点|dian3",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "dui4/a5 ! na4/ci4/xin1 nian2/bo1 ke4 , shi4/han4 bao3/shi2 jian1/zao3 shang5/wu2/dian3/zuo4/de5 .",
+          "de": "Stimmt! Den Neujahrs-Podcast haben wir um fünf Uhr früh Hamburger Zeit gemacht.",
+          "lit": "Richtig! Jener Neujahrs-Podcast wurde um fünf Uhr morgens Hamburger Zeit gemacht."
+        },
+        {
+          "id": "h5-cv16-18",
+          "who": "lena",
+          "zh": "你看，这就是只有你能写的。写下去，明天我再帮你看。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "只有|zhi3 you3",
+            "你|ni3",
+            "能|neng2",
+            "写|xie3",
+            "的|de5",
+            "写|xie3",
+            "下去|xia4 qu4",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "再|zai4",
+            "帮|bang1",
+            "你|ni3",
+            "看|kan4"
+          ],
+          "spoken": "ni3/kan4 , zhe4/jiu4 shi4/zhi2 you2/ni3/neng2/xie3/de5 . xie3/xia4 qu5 , ming2 tian1/wo3/zai4/bang1/ni3/kan4 .",
+          "de": "Siehst du, genau das kannst nur du schreiben. Schreib weiter, morgen schaue ich es mir noch einmal an.",
+          "lit": "Sieh mal, das ist genau das, was nur du schreiben kannst. Schreib weiter, morgen helfe ich dir wieder beim Anschauen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你看，这些都不重要，别写了。",
+                "words": [
+                  "你|ni3",
+                  "看|kan4",
+                  "这些|zhe4 xie1",
+                  "都|dou1",
+                  "不|bu4",
+                  "重要|zhong4 yao4",
+                  "别|bie2",
+                  "写|xie3",
+                  "了|le5"
+                ],
+                "spoken": "ni3/kan4 , zhe4 xie1/dou1/bu2/zhong4 yao4 , bie2/xie3/le5 .",
+                "de": "Siehst du, das ist alles unwichtig, lass es weg.",
+                "why": "Lena will, dass Xinyi genau das aufschreibt."
+              },
+              {
+                "zh": "你看，今天太晚了，明年再写吧。",
+                "words": [
+                  "你|ni3",
+                  "看|kan4",
+                  "今天|jin1 tian1",
+                  "太|tai4",
+                  "晚|wan3",
+                  "了|le5",
+                  "明年|ming2 nian2",
+                  "再|zai4",
+                  "写|xie3",
+                  "吧|ba5"
+                ],
+                "spoken": "ni3/kan4 , jin1 tian1/tai4/wan3/le5 , ming2 nian2/zai4/xie3/ba5 .",
+                "de": "Siehst du, heute ist es zu spät, schreib es nächstes Jahr.",
+                "why": "Die Bewerbung muss bis zum 9. Juli fertig sein."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv16-19",
+          "who": "xinyi",
+          "zh": "好。哪怕写到半夜，我也要今天写完。",
+          "words": [
+            "好|hao3",
+            "哪怕|na3 pa4",
+            "写|xie3",
+            "到|dao4",
+            "半夜|ban4 ye4",
+            "我|wo3",
+            "也|ye3",
+            "要|yao4",
+            "今天|jin1 tian1",
+            "写|xie3",
+            "完|wan2"
+          ],
+          "spoken": "hao3 . na3 pa4/xie3/dao4/ban4 ye4 , wo2/ye3/yao4/jin1 tian1/xie3/wan2 .",
+          "de": "Gut. Und wenn ich bis Mitternacht schreibe, ich mache das heute fertig.",
+          "lit": "Gut. Selbst wenn ich bis Mitternacht schreibe, will ich es heute fertig schreiben."
+        },
+        {
+          "id": "h5-cv16-20",
+          "who": "lena",
+          "zh": "别写到半夜！你每天十点就睡觉，我知道。",
+          "words": [
+            "别|bie2",
+            "写|xie3",
+            "到|dao4",
+            "半夜|ban4 ye4",
+            "你|ni3",
+            "每|mei3",
+            "天|tian1",
+            "十|shi2",
+            "点|dian3",
+            "就|jiu4",
+            "睡觉|shui4 jiao4",
+            "我|wo3",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "bie2/xie3/dao4/ban4 ye4 ! ni2/mei3/tian1/shi2/dian3/jiu4/shui4 jiao4 , wo3/zhi1 dao4 .",
+          "de": "Schreib nicht bis Mitternacht! Du gehst doch jeden Tag um zehn schlafen, das weiß ich.",
+          "lit": "Schreib nicht bis Mitternacht! Du schläfst jeden Tag schon um zehn, ich weiß es.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我陪你写到早上五点。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "陪|pei2",
+                  "你|ni3",
+                  "写|xie3",
+                  "到|dao4",
+                  "早上|zao3 shang5",
+                  "五|wu3",
+                  "点|dian3"
+                ],
+                "spoken": "hao3 , wo3/pei2/ni2/xie3/dao4/zao3 shang5/wu2/dian3 .",
+                "de": "Gut, ich schreibe mit dir bis fünf Uhr früh.",
+                "why": "Lena weiß, dass Xinyi früh schlafen geht."
+              },
+              {
+                "zh": "别写了，我帮你写吧。",
+                "words": [
+                  "别|bie2",
+                  "写|xie3",
+                  "了|le5",
+                  "我|wo3",
+                  "帮|bang1",
+                  "你|ni3",
+                  "写|xie3",
+                  "吧|ba5"
+                ],
+                "spoken": "bie2/xie3/le5 , wo3/bang1/ni2/xie3/ba5 .",
+                "de": "Hör auf, ich schreibe es für dich.",
+                "why": "Den Text soll Xinyi selbst schreiben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv16-21",
+          "who": "xinyi",
+          "zh": "你说得对。十点以前写完，剩下的明天再说。",
+          "words": [
+            "你|ni3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "十|shi2",
+            "点|dian3",
+            "以前|yi3 qian2",
+            "写|xie3",
+            "完|wan2",
+            "剩|sheng4",
+            "下|xia4",
+            "的|de5",
+            "明天|ming2 tian1",
+            "再说|zai4 shuo1"
+          ],
+          "spoken": "ni3/shuo1/de5/dui4 . shi2/dian2/yi3 qian2/xie3/wan2 , sheng4/xia4/de5/ming2 tian1/zai4 shuo1 .",
+          "de": "Du hast recht. Ich höre vor zehn auf, den Rest machen wir morgen.",
+          "lit": "Du sagst richtig. Vor zehn fertig schreiben, das Übrige besprechen wir morgen."
         }
       ],
       "questions": [
         {
-          "q": "Was findet die Angestellte nicht?",
+          "q": "Was zeigt Xinyi Lena?",
           "options": [
-            "die Buchung der Schwester",
-            "den Pass der Schwester",
-            "den Fächer der Schwester"
+            "ihren Lebenslauf",
+            "ihre Hausarbeit",
+            "ein Foto aus Hamburg"
           ],
           "answer": 0,
-          "at": "h5-cv17-03"
-        },
-        {
-          "q": "Warum versteht die Schwester die Angestellte nicht?",
-          "options": [
-            "Die Angestellte spricht zu schnell.",
-            "Die Angestellte spricht nur Englisch.",
-            "Im Hotel ist es zu laut."
-          ],
-          "answer": 0,
-          "at": "h5-cv17-06"
+          "at": "h5-cv16-01"
         },
         {
           "type": "zh",
-          "from": "h5-cv17-05",
-          "at": "h5-cv17-07",
+          "at": "h5-cv16-04",
           "q": {
-            "id": "h5-cv17-q1",
-            "zh": "服务员说了什么？",
+            "id": "h5-cv16-q1",
+            "zh": "欣怡的简历哪一部分太短？",
             "words": [
-              "服务|fu2 wu4",
-              "员|yuan2",
-              "说|shuo1",
-              "了|le5",
-              "什么|shen2 me5"
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "简历|jian3 li4",
+              "哪|na3",
+              "一|yi1",
+              "部分|bu4 fen5",
+              "太|tai4",
+              "短|duan3"
             ],
-            "spoken": "fu2 wu4/yuan2/shuo1/le5/shen2 me5 ?",
-            "de": "Was sagt die Angestellte?"
+            "spoken": "xin1 yi2/de5/jian3 li4/na3/yi2/bu4 fen5/tai4/duan3 ?",
+            "de": "Welcher Teil von Xinyis Lebenslauf ist zu kurz?"
           },
           "options": [
             {
-              "id": "h5-cv17-q1a",
-              "zh": "没有妹妹的预订，房间也都住满了。",
+              "id": "h5-cv16-q1a",
+              "zh": "工作经验。",
               "words": [
-                "没有|mei2 you3",
-                "妹妹|mei4 mei5",
-                "的|de5",
-                "预订|yu4 ding4",
-                "房间|fang2 jian1",
-                "也|ye3",
-                "都|dou1",
-                "住|zhu4",
-                "满|man3",
-                "了|le5"
+                "工作|gong1 zuo4",
+                "经验|jing1 yan4"
               ],
-              "spoken": "mei2 you3/mei4 mei5/de5/yu4 ding4 , fang2 jian1/ye3/dou1/zhu4/man3/le5 .",
-              "de": "Es gibt keine Buchung der Schwester, und alle Zimmer sind belegt."
+              "spoken": "gong1 zuo4/jing1 yan4 .",
+              "de": "Die Berufserfahrung."
             },
             {
-              "id": "h5-cv17-q1b",
-              "zh": "妹妹的房间在五层。",
+              "id": "h5-cv16-q1b",
+              "zh": "学历。",
               "words": [
-                "妹妹|mei4 mei5",
-                "的|de5",
-                "房间|fang2 jian1",
-                "在|zai4",
-                "五|wu3",
-                "层|ceng2"
+                "学历|xue2 li4"
               ],
-              "spoken": "mei4 mei5/de5/fang2 jian1/zai4/wu3/ceng2 .",
-              "de": "Das Zimmer der Schwester ist im fünften Stock."
+              "spoken": "xue2 li4 .",
+              "de": "Der Bildungsweg."
             },
             {
-              "id": "h5-cv17-q1c",
-              "zh": "宾馆今天不开门。",
+              "id": "h5-cv16-q1c",
+              "zh": "证书。",
               "words": [
-                "宾馆|bin1 guan3",
-                "今天|jin1 tian1",
-                "不|bu4",
-                "开|kai1",
-                "门|men2"
+                "证书|zheng4 shu1"
               ],
-              "spoken": "bin1 guan3/jin1 tian1/bu4/kai1/men2 .",
-              "de": "Das Hotel hat heute zu."
+              "spoken": "zheng4 shu1 .",
+              "de": "Die Zeugnisse."
             }
           ],
           "answer": 0
         },
         {
-          "q": "Was tut Lena?",
-          "options": [
-            "Sie ruft das Reisebüro an.",
-            "Sie sucht im Netz ein anderes Hotel.",
-            "Sie ruft Xinyi an."
-          ],
-          "answer": 0,
-          "at": "h5-cv17-09"
-        },
-        {
           "type": "zh",
-          "from": "h5-cv17-12",
-          "at": "h5-cv17-14",
+          "from": "h5-cv16-05",
+          "at": "h5-cv16-08",
           "q": {
-            "id": "h5-cv17-q2",
-            "zh": "旅行社说了什么？",
+            "id": "h5-cv16-q2",
+            "zh": "丽娜觉得简历上应该加上什么？",
             "words": [
-              "旅行社|lv3 xing2 she4",
-              "说|shuo1",
-              "了|le5",
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "简历|jian3 li4",
+              "上|shang4",
+              "应该|ying1 gai1",
+              "加上|jia1 shang4",
               "什么|shen2 me5"
             ],
-            "spoken": "lv3 xing2 she4/shuo1/le5/shen2 me5 ?",
-            "de": "Was sagt das Reisebüro?"
+            "spoken": "li4 na4/jue2 de5/jian3 li4/shang4/ying1 gai1/jia1 shang4/shen2 me5 ?",
+            "de": "Was soll laut Lena in den Lebenslauf?"
           },
           "options": [
             {
-              "id": "h5-cv17-q2a",
-              "zh": "宾馆早就满了，钱会全部退还。",
+              "id": "h5-cv16-q2a",
+              "zh": "三年的播客和第一次直播。",
               "words": [
-                "宾馆|bin1 guan3",
-                "早|zao3",
-                "就|jiu4",
-                "满|man3",
-                "了|le5",
-                "钱|qian2",
-                "会|hui4",
-                "全部|quan2 bu4",
-                "退还|tui4 huan2"
+                "三|san1",
+                "年|nian2",
+                "的|de5",
+                "播客|bo1 ke4",
+                "和|he2",
+                "第|di4",
+                "一|yi1",
+                "次|ci4",
+                "直播|zhi2 bo1"
               ],
-              "spoken": "bin1 guan2/zao3/jiu4/man3/le5 , qian2/hui4/quan2 bu4/tui4 huan2 .",
-              "de": "Das Hotel war längst voll, das Geld kommt ganz zurück."
+              "spoken": "san1/nian2/de5/bo1 ke4/he2/di4/yi1/ci4/zhi2 bo1 .",
+              "de": "Drei Jahre Podcast und der erste Livestream."
             },
             {
-              "id": "h5-cv17-q2b",
-              "zh": "妹妹没有付钱。",
+              "id": "h5-cv16-q2b",
+              "zh": "浩然的手机没有话费。",
               "words": [
-                "妹妹|mei4 mei5",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "手机|shou3 ji1",
                 "没有|mei2 you3",
-                "付|fu4",
-                "钱|qian2"
+                "话费|hua4 fei4"
               ],
-              "spoken": "mei4 mei5/mei2 you3/fu4/qian2 .",
-              "de": "Die Schwester hat nicht bezahlt."
+              "spoken": "hao4 ran2/de5/shou3 ji1/mei2 you3/hua4 fei4 .",
+              "de": "Dass Haorans Handy kein Guthaben hatte."
             },
             {
-              "id": "h5-cv17-q2c",
-              "zh": "宾馆明天就有房间了。",
+              "id": "h5-cv16-q2c",
+              "zh": "欣怡每天几点睡觉。",
               "words": [
-                "宾馆|bin1 guan3",
-                "明天|ming2 tian1",
-                "就|jiu4",
-                "有|you3",
-                "房间|fang2 jian1",
-                "了|le5"
+                "欣怡|xin1 yi2",
+                "每|mei3",
+                "天|tian1",
+                "几|ji3",
+                "点|dian3",
+                "睡觉|shui4 jiao4"
               ],
-              "spoken": "bin1 guan3/ming2 tian1/jiu4/you3/fang2 jian1/le5 .",
-              "de": "Morgen hat das Hotel wieder ein Zimmer."
+              "spoken": "xin1 yi2/mei3/tian1/ji2/dian3/shui4 jiao4 .",
+              "de": "Wann Xinyi jeden Tag schlafen geht."
             }
           ],
           "answer": 0
+        },
+        {
+          "q": "Was will Xinyis Professorin vorher sehen?",
+          "options": [
+            "den Lebenslauf",
+            "das Deutschzeugnis",
+            "die Aufnahme der Sendung"
+          ],
+          "answer": 0,
+          "at": "h5-cv16-09"
         },
         {
           "type": "gap",
-          "line": "h5-cv17-14",
-          "gap": 4,
+          "line": "h5-cv16-10",
+          "gap": 9,
           "wrong": [
-            "预订|yu4 ding4",
-            "预约|yu4 yue1"
+            "事先|shi4 xian1",
+            "哪怕|na3 pa4"
           ]
         },
         {
-          "type": "who",
-          "line": "h5-cv17-18"
+          "q": "Was steht im Formular auf die Frage, warum Xinyi sich bewirbt?",
+          "options": [
+            "nur drei kurze Sätze",
+            "eine ganze Seite",
+            "noch gar nichts"
+          ],
+          "answer": 0,
+          "at": "h5-cv16-11"
         },
         {
           "type": "zh",
-          "from": "h5-cv17-17",
-          "at": "h5-cv17-20",
+          "from": "h5-cv16-14",
+          "at": "h5-cv16-16",
           "q": {
-            "id": "h5-cv17-q3",
-            "zh": "妹妹今天晚上住在哪儿？",
+            "id": "h5-cv16-q3",
+            "zh": "丽娜觉得欣怡应该写什么？",
             "words": [
-              "妹妹|mei4 mei5",
-              "今天|jin1 tian1",
-              "晚上|wan3 shang5",
-              "住|zhu4",
-              "在|zai4",
-              "哪儿|na3 r5"
+              "丽娜|li4 na4",
+              "觉得|jue2 de5",
+              "欣怡|xin1 yi2",
+              "应该|ying1 gai1",
+              "写|xie3",
+              "什么|shen2 me5"
             ],
-            "spoken": "mei4 mei5/jin1 tian1/wan3 shang5/zhu4/zai4/na3 r5 ?",
-            "de": "Wo schläft die Schwester heute Nacht?"
+            "spoken": "li4 na4/jue2 de5/xin1 yi2/ying1 gai1/xie3/shen2 me5 ?",
+            "de": "Was soll Xinyi laut Lena schreiben?"
           },
           "options": [
             {
-              "id": "h5-cv17-q3a",
-              "zh": "住在丽娜和欣怡家。",
+              "id": "h5-cv16-q3a",
+              "zh": "只有她能写的东西。",
               "words": [
-                "住|zhu4",
-                "在|zai4",
-                "丽娜|li4 na4",
-                "和|he2",
-                "欣怡|xin1 yi2",
-                "家|jia1"
+                "只有|zhi3 you3",
+                "她|ta1",
+                "能|neng2",
+                "写|xie3",
+                "的|de5",
+                "东西|dong1 xi5"
               ],
-              "spoken": "zhu4/zai4/li4 na4/he2/xin1 yi2/jia1 .",
-              "de": "Bei Lena und Xinyi."
+              "spoken": "zhi2 you3/ta1/neng2/xie3/de5/dong1 xi5 .",
+              "de": "Etwas, das nur sie schreiben kann."
             },
             {
-              "id": "h5-cv17-q3b",
-              "zh": "住在旅行社。",
+              "id": "h5-cv16-q3b",
+              "zh": "别人也能写的东西。",
               "words": [
-                "住|zhu4",
-                "在|zai4",
-                "旅行社|lv3 xing2 she4"
+                "别人|bie2 ren2",
+                "也|ye3",
+                "能|neng2",
+                "写|xie3",
+                "的|de5",
+                "东西|dong1 xi5"
               ],
-              "spoken": "zhu4/zai4/lv3 xing2 she4 .",
-              "de": "Im Reisebüro."
+              "spoken": "bie2 ren2/ye3/neng2/xie3/de5/dong1 xi5 .",
+              "de": "Etwas, das andere auch schreiben können."
             },
             {
-              "id": "h5-cv17-q3c",
-              "zh": "住在别的宾馆。",
+              "id": "h5-cv16-q3c",
+              "zh": "德国有多好。",
               "words": [
-                "住|zhu4",
-                "在|zai4",
-                "别的|bie2 de5",
-                "宾馆|bin1 guan3"
+                "德国|de2 guo2",
+                "有|you3",
+                "多|duo1",
+                "好|hao3"
               ],
-              "spoken": "zhu4/zai4/bie2 de5/bin1 guan3 .",
-              "de": "In einem anderen Hotel."
+              "spoken": "de2 guo2/you3/duo1/hao3 .",
+              "de": "Wie schön Deutschland ist."
             }
           ],
           "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-cv16-19"
         },
         {
           "type": "hear",
           "lines": [
-            "h5-cv17-04",
-            "h5-cv17-11",
-            "h5-cv17-14",
-            "h5-cv17-19"
+            "h5-cv16-06",
+            "h5-cv16-12",
+            "h5-cv16-16",
+            "h5-cv16-20"
           ]
         },
         {
           "type": "pairs",
           "words": [
-            "预订|yu4 ding4",
-            "住宿|zhu4 su4",
-            "退还|tui4 huan2",
-            "旅行社|lv3 xing2 she4"
+            "简历|jian3 li4",
+            "学历|xue2 li4",
+            "证书|zheng4 shu1",
+            "推荐|tui1 jian4"
           ]
         }
       ],

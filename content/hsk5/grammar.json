@@ -1907,128 +1907,132 @@
       }
     },
     {
-      "id": "h5-g480",
-      "level": 5,
-      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 393",
-      "title": "Um so viel größer: 她高我一头 (tā gāo wǒ yì tóu)",
-      "summary": "Nach einem kurzen Adjektiv wie 高 (gāo), 大 (dà) oder 小 (xiǎo) kann direkt die verglichene Person stehen und danach der Unterschied, ganz ohne 比 (bǐ): 妹妹高丽娜半个头 (mèimei gāo Lìnà bàn ge tóu) „die Schwester ist einen halben Kopf größer als Lena“.",
-      "explain": [
-        "Mit 比 sagt man dasselbe: 妹妹比丽娜高半个头 (mèimei bǐ Lìnà gāo bàn ge tóu). Die kurze Form ohne 比 ist mündlich und knapp; hinter der Person muss aber immer der Unterschied stehen, eine Zahl oder Menge.",
-        "So gehen vor allem kurze Adjektive für Größe und Alter: 高 „größer“, 大 „älter“, 小 „jünger“. 她大我两岁 (tā dà wǒ liǎng suì) „sie ist zwei Jahre älter als ich“, 我小他三岁 (wǒ xiǎo tā sān suì) „ich bin drei Jahre jünger als er“."
-      ],
-      "patterns": [
-        {
-          "form": "A + 高 / 大 / 小 + B + Menge",
-          "de": "A ist um … größer / älter / jünger als B"
-        },
-        {
-          "form": "A + 比 + B + 高 / 大 / 小 + Menge",
-          "de": "dasselbe mit 比"
-        }
-      ],
-      "examples": [
-        "h5-l78-s25",
-        "h5-l78-s26",
-        "h5-l78-s27"
-      ],
-      "pitfalls": [
-        "Nicht ohne Menge: 妹妹高丽娜 (mèimei gāo Lìnà) geht nicht. Ohne Unterschied sagt man 妹妹比丽娜高。",
-        "Nicht mit langen Adjektiven: 她漂亮我 (tā piàoliang wǒ) geht nicht, nur 她比我漂亮。"
-      ],
-      "reviewed": {
-        "by": "Claude",
-        "date": "2026-12-26"
-      }
-    },
-    {
-      "id": "h5-g481",
-      "level": 5,
-      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 363",
-      "title": "Gesagt, getan: 说走就走",
-      "summary": "说 (shuō) + Verb + 就 (jiù) + dasselbe Verb heißt: Kaum hat man es gesagt, tut man es schon. Das Muster beschreibt Menschen, die nicht lange überlegen, oft mit einem kleinen Staunen: 妹妹说来就来。 Die Schwester hat es gesagt und ist einfach gekommen.",
-      "explain": [
-        "Beliebt sind 说走就走 (shuō zǒu jiù zǒu) „einfach losfahren“ und 说做就做 (shuō zuò jiù zuò) „gesagt, getan“. Bei Dingen heißt das Muster „im Nu“: 北京的天气说变就变 (Běijīng de tiānqì shuō biàn jiù biàn) „in Peking schlägt das Wetter im Nu um“.",
-        "Mit 想 (xiǎng) statt 说 heißt es: tun, wann immer man Lust hat. 想吃就吃 (xiǎng chī jiù chī) „essen, wann man will“, 你想来就来 (nǐ xiǎng lái jiù lái) „komm, wann du willst“."
-      ],
-      "patterns": [
-        {
-          "form": "说 + Verb + 就 + Verb",
-          "de": "kaum gesagt, schon getan; im Nu"
-        },
-        {
-          "form": "想 + Verb + 就 + Verb",
-          "de": "tun, wann immer man will"
-        }
-      ],
-      "examples": [
-        "h5-l79-s30",
-        "h5-l79-s31",
-        "h5-l79-s32"
-      ],
-      "reviewed": {
-        "by": "Claude",
-        "date": "2026-12-26"
-      }
-    },
-    {
-      "id": "h5-g482",
-      "level": 5,
-      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 352",
-      "title": "Richtung und Weg: 朝东走, 沿着这条路 (yánzhe zhè tiáo lù)",
-      "summary": "朝 (cháo) nennt die Richtung, in die jemand geht oder schaut: 朝东走 „nach Osten gehen“. 沿 (yán) oder 沿着 (yánzhe) nennt den Weg, an dem man entlanggeht: 沿着这条胡同一直走 (yánzhe zhè tiáo hútòng yìzhí zǒu) „immer diese Gasse entlanggehen“.",
-      "explain": [
-        "朝 ist ähnlich wie 向 (xiàng) und 往 (wǎng). Mit 朝 und 向 wendet man sich auch einem Menschen zu: 她朝我笑了笑 (tā cháo wǒ xiào le xiào) „sie lächelte mir zu“. 往 steht dagegen nur bei einer Bewegung: 往前走 „nach vorn gehen“. Ohne zweites Verb heißt 朝 „liegen nach“: 窗户朝南 (chuānghu cháo nán) „das Fenster geht nach Süden“.",
-        "Ähnlich wie 沿着 (yánzhe) ist 顺着 (shùnzhe) „einer Sache folgen“: 顺着这条河走 (shùnzhe zhè tiáo hé zǒu) „dem Fluss folgen“. Was danach kommt, ist immer der Weg selbst: eine Straße, eine Gasse, ein Fluss."
-      ],
-      "patterns": [
-        {
-          "form": "朝 + Richtung / Person + Verb",
-          "de": "in Richtung …, jemandem zu"
-        },
-        {
-          "form": "沿 / 沿着 (yánzhe) + Weg + Verb",
-          "de": "… entlang"
-        },
-        {
-          "form": "顺着 (shùnzhe) + Weg + Verb",
-          "de": "einer Sache folgen"
-        }
-      ],
-      "examples": [
-        "h5-l80-s08",
-        "h5-l80-s09",
-        "h5-l80-s10"
-      ],
-      "pitfalls": [
-        "Nur 朝 und 向 gehen zu einem Menschen hin: 他朝我笑了 (tā cháo wǒ xiào le), nicht 他往我笑了 (tā wǎng wǒ xiào le)."
-      ],
-      "reviewed": {
-        "by": "Claude",
-        "date": "2026-12-26"
-      }
-    },
-    {
-      "id": "h5-g483",
+      "id": "h5-g450",
       "level": 5,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
-      "title": "Kultur: Nachtmärkte (夜市)",
-      "summary": "Ein 夜市 (yèshì) ist ein Markt am Abend: Stände mit Gegrilltem, Fladen, Obst und Eis, dazu Kleinigkeiten zum Kaufen. Viele gehen nach dem Abendessen hin, im Sommer oft bis spät in die Nacht. Man isst im Gehen und teilt, damit man von vielem ein bisschen probieren kann.",
+      "title": "Kultur: Abschlusszeit an der Uni",
+      "summary": "Im Juni ist an chinesischen Unis 毕业季 (bìyèjì), die Zeit der Abschlüsse. Wer fertig ist, macht im Talar mit Hut, 学位服 (xuéwèifú), Fotos auf dem ganzen Campus, oft mit der ganzen Gruppe vor dem Tor der Uni.",
       "explain": [
-        "In der Tang-Zeit, 唐朝 (Tángcháo), war das anders: In der Hauptstadt Chang’an schlossen die Märkte am Abend, und nachts durfte man nicht auf die Straße. Erst in der Song-Zeit, 宋朝 (Sòngcháo), fiel diese Regel weg.",
-        "Ein Buch über die Song-Hauptstadt Kaifeng, das 东京梦华录 (Dōngjīng Mènghuá Lù), beschreibt den Nachtmarkt an der Zhou-Brücke: Gebratenes, Süßes und Kaltes für den Sommer gab es dort bis zur dritten Nachtwache, also bis gegen Mitternacht.",
-        "Auch Peking will heute mehr Leben am Abend. 2019 gab die Stadt dreizehn Maßnahmen für die Wirtschaft in der Nacht bekannt, darunter Straßen mit Spätküchen wie die 簋街 (Guǐ Jiē), wo viele Restaurants bis tief in die Nacht offen haben."
+        "Die Form der Talare, die heute die meisten Unis in China tragen, empfahl 1994 das Büro des Ausschusses für akademische Grade beim Staatsrat (so die Tsinghua-Universität). Bei der Feier, auf der die Abschlüsse verliehen werden, schiebt die Leitung der Uni jedem die Quaste am Hut von rechts nach links: 拨穗 (bōsuì). So berichtete es etwa die Zeitung Fenghuang im Juni 2018 von einer Feier an der Uni Dezhou.",
+        "Vor dem Auszug aus dem Wohnheim verkaufen viele ihre Sachen billig auf einem Flohmarkt auf dem Campus: Bücher, Fahrräder, Ventilatoren. Zum Schluss isst jede Gruppe noch einmal zusammen, das 散伙饭 (sànhuǒfàn), das Essen vor dem Auseinandergehen."
       ],
       "patterns": [
         {
-          "form": "逛夜市 (guàng yèshì)",
-          "de": "über den Nachtmarkt bummeln"
+          "form": "毕业季 (bìyèjì)",
+          "de": "Zeit der Abschlüsse"
         },
         {
-          "form": "夜市上什么都有 (yèshì shang shénme dōu yǒu)",
-          "de": "auf dem Nachtmarkt gibt es alles"
+          "form": "学位服 (xuéwèifú)",
+          "de": "Talar mit Hut"
+        },
+        {
+          "form": "散伙饭 (sànhuǒfàn)",
+          "de": "letztes gemeinsames Essen einer Gruppe"
         }
       ],
       "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g451",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 403",
+      "title": "Selbst wenn: 哪怕 …, 也 …",
+      "summary": "哪怕 (nǎpà) heißt „selbst wenn, auch wenn“. Es nennt einen Fall, der eintreten könnte, meist einen ungünstigen; 也 im zweiten Teil sagt, dass das Ergebnis trotzdem gilt: 哪怕希望不大，我也要试一试。 Selbst wenn die Chance klein ist, will ich es versuchen.",
+      "explain": [
+        "Oft steht 再 „noch so“ dabei: 哪怕再忙 (nǎpà zài máng) „und wenn ich noch so viel zu tun habe“. Statt 也 kann im zweiten Teil auch 都 stehen.",
+        "哪怕 ist mündlicher als 即使 (jíshǐ), das dasselbe heißt. 虽然 (suīrán) „obwohl“ nennt dagegen etwas, das wirklich so ist: 虽然很忙 „obwohl ich viel zu tun habe“, aber 哪怕很忙 „selbst wenn ich viel zu tun habe“."
+      ],
+      "patterns": [
+        {
+          "form": "哪怕 A，也 B",
+          "de": "selbst wenn A, trotzdem B"
+        },
+        {
+          "form": "哪怕再 + Adjektiv，也 …",
+          "de": "und wenn es noch so … ist, …"
+        }
+      ],
+      "examples": [
+        "h5-l74-s04",
+        "h5-l74-s05",
+        "h5-l74-s06"
+      ],
+      "pitfalls": [
+        "Nicht: 哪怕下雨，我们去 (nǎpà xiàyǔ wǒmen qù). Der zweite Teil braucht 也 oder 都: 哪怕下雨，我们也去。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g452",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 358",
+      "title": "Kurz gesagt: 总之",
+      "summary": "总之 (zǒngzhī) heißt „kurz gesagt, alles in allem“. Es steht vor dem letzten Satz und fasst zusammen, was davor aufgezählt oder erklärt wurde: 简历、证书、推荐信，总之都很重要。 Lebenslauf, Zeugnisse, Empfehlungen: Kurz, alles ist wichtig.",
+      "explain": [
+        "总之 heißt auch „jedenfalls, wie auch immer“, wenn man eine lange Erklärung abbricht: 我也说不清楚，总之你去了就知道了 (wǒ yě shuō bu qīngchu zǒngzhī nǐ qù le jiù zhīdào le) „Ich kann es nicht genau erklären, jedenfalls wirst du es sehen, wenn du hingehst“.",
+        "Geschrieben und förmlich sagt man auch 总而言之 (zǒng ér yán zhī) „um es zusammenzufassen“."
+      ],
+      "patterns": [
+        {
+          "form": "…，总之 …",
+          "de": "kurz gesagt, alles in allem"
+        },
+        {
+          "form": "总而言之 (zǒng ér yán zhī)",
+          "de": "um es zusammenzufassen (geschrieben)"
+        }
+      ],
+      "examples": [
+        "h5-l74-s20",
+        "h5-l74-s21"
+      ],
+      "pitfalls": [
+        "Nicht am Anfang eines Gesprächs: 总之 fasst etwas zusammen, das schon gesagt wurde."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g453",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 345",
+      "title": "Bald und allmählich: 即将, 渐渐, 尽快",
+      "summary": "Drei Zeitwörter, die vor dem Verb stehen: 即将 (jíjiāng) „bald, demnächst“ sagt, dass etwas kurz bevorsteht. 渐渐 (jiànjiàn) „allmählich“ sagt, dass sich etwas langsam verändert. 尽快 (jǐnkuài) „so schnell wie möglich“ sagt, dass man etwas bald tun will oder soll.",
+      "explain": [
+        "即将 ist eher schriftlich und förmlich: 暑假即将开始 (shǔjià jíjiāng kāishǐ) „Die Sommerferien beginnen bald“. Mündlich sagt man meist 快要 … 了.",
+        "渐渐 beschreibt eine Veränderung, die man erst nach einer Weile bemerkt; am Ende steht oft 了 oder 起来: 天渐渐热起来了 (tiān jiànjiàn rè qǐlái le) „Es wird allmählich heiß“. 尽快 steht oft in Bitten und Plänen: 请尽快回复 (qǐng jǐnkuài huífù) „Bitte antworten Sie bald“."
+      ],
+      "patterns": [
+        {
+          "form": "即将 + Verb",
+          "de": "bald, demnächst (eher geschrieben)"
+        },
+        {
+          "form": "渐渐 + Verb / Adjektiv + 了",
+          "de": "allmählich"
+        },
+        {
+          "form": "尽快 + Verb",
+          "de": "so schnell wie möglich"
+        }
+      ],
+      "examples": [
+        "h5-l75-s16",
+        "h5-l75-s17",
+        "h5-l75-s19"
+      ],
+      "pitfalls": [
+        "Nicht: 我渐渐回复你 (wǒ jiànjiàn huífù nǐ) für „Ich antworte dir bald“. 渐渐 heißt „allmählich“; für „bald“ steht 尽快: 我尽快回复你。"
+      ],
       "reviewed": {
         "by": "Claude",
         "date": "2026-12-26"
