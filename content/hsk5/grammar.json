@@ -3246,6 +3246,102 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g780",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 391",
+      "title": "Mit zwei Objekten: 把钱都借朋友了",
+      "summary": "Nach 把 (bǎ) steht das Ding, mit dem etwas geschieht. Direkt hinter dem Verb kann ein zweites Objekt folgen: wer das Ding bekommt oder wofür es verwendet wird. 他把存款都买车了。 Er hat seine ganzen Ersparnisse für ein Auto ausgegeben. 我把钱借朋友了。 Ich habe das Geld einem Freund geliehen.",
+      "explain": [
+        "Das zweite Objekt ist oft ein Mensch, der etwas bekommt: 把钱借朋友 (bǎ qián jiè péngyou) „das Geld einem Freund leihen“, 把钱还您 (bǎ qián huán nín) „Ihnen das Geld zurückgeben“. Man kann auch 给 (gěi) dazwischensetzen: 把钱借给朋友. Ohne 给 klingt es kürzer und alltäglicher.",
+        "Das zweite Objekt kann auch sagen, wofür das Ding draufgeht: 把工资都买书了 (bǎ gōngzī dōu mǎi shū le) „den ganzen Lohn für Bücher ausgeben“. Oft steht 都 (dōu) vor dem Verb und 了 (le) am Ende, wenn es schon geschehen ist."
+      ],
+      "patterns": [
+        {
+          "form": "A 把 Ding + Verb + Person",
+          "de": "A gibt, leiht oder überweist das Ding an die Person"
+        },
+        {
+          "form": "A 把 Ding + Verb + Sache",
+          "de": "A verwendet das Ding ganz für die Sache"
+        }
+      ],
+      "examples": [
+        "h5-l127-s10",
+        "h5-l127-s11",
+        "h5-l127-s12"
+      ],
+      "pitfalls": [
+        "Das zweite Objekt steht direkt hinter dem Verb, nicht hinter 把: 把钱借朋友, nicht 把朋友借钱."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g781",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Vorsicht, Telefonbetrug!",
+      "summary": "Betrug am Telefon und im Netz heißt in China 电信网络诈骗 (diànxìn wǎngluò zhàpiàn). Die Täter geben sich als Bank, Kundendienst oder sogar als Polizei aus. Am Ende soll man Geld auf ein angeblich sicheres Konto überweisen, ein 安全账户 (ānquán zhànghù).",
+      "explain": [
+        "Seit dem 1. Dezember 2022 gilt in China ein eigenes Gesetz gegen diesen Betrug. Schon 2019 richtete die Polizei eine Warnnummer ein: Ruft 96110 an, will die Polizei vor einem Betrug warnen, und man soll unbedingt rangehen. Seit dem 15. März 2021 gibt es außerdem die App 国家反诈中心 (Guójiā fǎnzhà zhōngxīn), die vor verdächtigen Anrufen und Nachrichten warnt.",
+        "Die Polizei wiederholt immer dieselben Regeln: fremde Links nicht anklicken, fremden Anrufern nicht vorschnell glauben, keine persönlichen Daten verraten, jede Überweisung genau prüfen. Polizei und Gerichte ermitteln nicht am Telefon und haben kein sicheres Konto. Wer so etwas hört, legt auf, fragt die Familie oder ruft selbst den Notruf 110 an."
+      ],
+      "patterns": [
+        {
+          "form": "安全账户 (ānquán zhànghù)",
+          "de": "sicheres Konto, ein Trick der Betrüger"
+        },
+        {
+          "form": "上当 (shàngdàng)",
+          "de": "auf jemanden hereinfallen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g782",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 344",
+      "title": "Zu und ziemlich: 过于, 相当, 较",
+      "summary": "过于 (guòyú) heißt „allzu, übermäßig“: mehr, als gut ist. 他过于紧张，手都凉了。 Er ist allzu nervös, seine Hände sind ganz kalt. 相当 (xiāngdāng) heißt „ziemlich, recht“: 这次的考试相当难。 Die Prüfung war diesmal ziemlich schwer. 较 (jiào) heißt „vergleichsweise, eher“ und steht meist vor einem einsilbigen Adjektiv: 较多, 较快.",
+      "explain": [
+        "过于 klingt schriftlich und kritisch: Es ist zu viel. Im Gespräch sagt man meist 太 (tài). Oft steht es vor zweisilbigen Wörtern: 过于小心 (guòyú xiǎoxīn) „allzu vorsichtig“, 过于相信 (guòyú xiāngxìn) „allzu leicht glauben“.",
+        "相当 ist stärker als 比较 (bǐjiào) und schwächer als 非常 (fēicháng). 较 ist die kurze, schriftliche Form von 比较: 较大 (jiào dà) „eher groß, größer“, 较少 (jiào shǎo) „eher wenig“. Es klingt nach Bericht oder Zeitung."
+      ],
+      "patterns": [
+        {
+          "form": "过于 + Adjektiv/Verb",
+          "de": "allzu …, zu sehr …"
+        },
+        {
+          "form": "相当 + Adjektiv",
+          "de": "ziemlich …, recht …"
+        },
+        {
+          "form": "较 + einsilbiges Adjektiv",
+          "de": "vergleichsweise …, eher …"
+        }
+      ],
+      "examples": [
+        "h5-l130-s26",
+        "h5-l130-s27",
+        "h5-l130-s28"
+      ],
+      "pitfalls": [
+        "过于 lobt nie. Wer etwas gut findet, sagt 相当好 (xiāngdāng hǎo), nicht 过于好 (guòyú hǎo)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

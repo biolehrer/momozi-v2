@@ -1096,6 +1096,48 @@
         "等待|deng3 dai4",
         "接着|jie1 zhe5"
       ]
+    },
+    "他人|ta1 ren2": {
+      "wrong": [
+        "他们|ta1 men5",
+        "人口|ren2 kou3",
+        "客人|ke4 ren2"
+      ]
+    },
+    "无关|wu2 guan1": {
+      "wrong": [
+        "关心|guan1 xin1",
+        "无论|wu2 lun4",
+        "关系|guan1 xi4"
+      ]
+    },
+    "轻重|qing1 zhong4": {
+      "wrong": [
+        "轻松|qing1 song1",
+        "重要|zhong4 yao4",
+        "年轻|nian2 qing1"
+      ]
+    },
+    "可怕|ke3 pa4": {
+      "wrong": [
+        "可爱|ke3 ai4",
+        "害怕|hai4 pa4",
+        "可能|ke3 neng2"
+      ]
+    },
+    "转告|zhuan3 gao4": {
+      "wrong": [
+        "告诉|gao4 su5",
+        "广告|guang3 gao4",
+        "转变|zhuan3 bian4"
+      ]
+    },
+    "邮票|you2 piao4": {
+      "wrong": [
+        "门票|men2 piao4",
+        "邮件|you2 jian4",
+        "机票|ji1 piao4"
+      ]
     }
   }
 }

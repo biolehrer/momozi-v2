@@ -27027,6 +27027,1221 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv27",
+      "title": "Opa, warte!",
+      "scene": "Opa steht in der Bank in der Schlange. Lena ruft ihn aus Yunnan an.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "yeye": {
+          "name": "爷爷",
+          "de": "Xinyis Opa",
+          "voice": "m"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv27-01",
+          "who": "yeye",
+          "zh": "喂，丽娜？你不是在山里上课吗？",
+          "words": [
+            "喂|wei4",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "在|zai4",
+            "山|shan1",
+            "里|li3",
+            "上课|shang4 ke4",
+            "吗|ma5"
+          ],
+          "spoken": "wei4 , li4 na4 ? ni3/bu2/shi4/zai4/shan1/li5/shang4 ke4/ma5 ?",
+          "de": "Hallo, Lena? Bist du nicht in den Bergen und unterrichtest?",
+          "lit": "Hallo, Lena? Unterrichtest du nicht in den Bergen?"
+        },
+        {
+          "id": "h5-cv27-02",
+          "who": "lena",
+          "zh": "我们现在休息。爷爷，您在哪儿呢？听起来人很多。",
+          "words": [
+            "我们|wo3 men5",
+            "现在|xian4 zai4",
+            "休息|xiu1 xi5",
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "呢|ne5",
+            "听|ting1",
+            "起来|qi3 lai2",
+            "人|ren2",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "wo3 men5/xian4 zai4/xiu1 xi5 . ye2 ye5 , nin2/zai4/na3 r5/ne5 ? ting1/qi3 lai5/ren2/hen3/duo1 .",
+          "de": "Wir haben gerade Pause. Opa, wo sind Sie denn? Es klingt nach vielen Leuten.",
+          "lit": "Wir ruhen uns jetzt aus. Opa, wo sind Sie? Es hört sich an, als wären viele Leute da.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷，您为什么不接家里人的电话？您太让人着急了！",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "您|nin2",
+                  "为什么|wei4 shen2 me5",
+                  "不|bu4",
+                  "接|jie1",
+                  "家|jia1",
+                  "里|li3",
+                  "人|ren2",
+                  "的|de5",
+                  "电话|dian4 hua4",
+                  "您|nin2",
+                  "太|tai4",
+                  "让|rang4",
+                  "人|ren2",
+                  "着急|zhao2 ji2",
+                  "了|le5"
+                ],
+                "spoken": "ye2 ye5 , nin2/wei4 shen2 me5/bu4/jie1/jia1/li5/ren2/de5/dian4 hua4 ? nin2/tai4/rang4/ren2/zhao2 ji2/le5 !",
+                "de": "Opa, warum gehen Sie nicht ran, wenn die Familie anruft? Alle machen sich verrückt!",
+                "why": "Mit Vorwürfen legt Opa womöglich gleich auf."
+              },
+              {
+                "zh": "爷爷，我就是想问问您今天吃了什么。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "我|wo3",
+                  "就是|jiu4 shi4",
+                  "想|xiang3",
+                  "问问|wen4 wen5",
+                  "您|nin2",
+                  "今天|jin1 tian1",
+                  "吃|chi1",
+                  "了|le5",
+                  "什么|shen2 me5"
+                ],
+                "spoken": "ye2 ye5 , wo3/jiu4 shi4/xiang3/wen4 wen5/nin2/jin1 tian1/chi1/le5/shen2 me5 .",
+                "de": "Opa, ich wollte nur fragen, was Sie heute gegessen haben.",
+                "why": "Lena muss zuerst wissen, wo Opa ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-03",
+          "who": "yeye",
+          "zh": "我在银行排队呢。我在等一个电话，刚才那边突然没声音了。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "排队|pai2 dui4",
+            "呢|ne5",
+            "我|wo3",
+            "在|zai4",
+            "等|deng3",
+            "一|yi1",
+            "个|ge4",
+            "电话|dian4 hua4",
+            "刚才|gang1 cai2",
+            "那边|na4 bian1",
+            "突然|tu1 ran2",
+            "没|mei2",
+            "声音|sheng1 yin1",
+            "了|le5"
+          ],
+          "spoken": "wo3/zai4/yin2 hang2/pai2 dui4/ne5 . wo3/zai4/deng3/yi2/ge5/dian4 hua4 , gang1 cai2/na4 bian1/tu1 ran2/mei2/sheng1 yin1/le5 .",
+          "de": "Ich stehe in der Bank in der Schlange. Ich warte auf einen Anruf, eben war die Leitung plötzlich still.",
+          "lit": "Ich stehe in der Bank Schlange. Ich warte auf einen Anruf, gerade eben gab es auf der anderen Seite plötzlich keinen Ton mehr."
+        },
+        {
+          "id": "h5-cv27-04",
+          "who": "lena",
+          "zh": "爷爷，您先别排了，到门口等浩然，好吗？",
+          "words": [
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "先|xian1",
+            "别|bie2",
+            "排|pai2",
+            "了|le5",
+            "到|dao4",
+            "门口|men2 kou3",
+            "等|deng3",
+            "浩然|hao4 ran2",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "ye2 ye5 , nin2/xian1/bie2/pai2/le5 , dao4/men2 kou2/deng3/hao4 ran2 , hao3/ma5 ?",
+          "de": "Opa, stellen Sie sich doch erst einmal nicht weiter an und warten Sie am Eingang auf Haoran, ja?",
+          "lit": "Opa, stehen Sie zuerst nicht mehr an, warten Sie am Eingang auf Haoran, gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷，您快回家吧，奶奶在家里哭呢。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "您|nin2",
+                  "快|kuai4",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5",
+                  "奶奶|nai3 nai5",
+                  "在|zai4",
+                  "家|jia1",
+                  "里|li3",
+                  "哭|ku1",
+                  "呢|ne5"
+                ],
+                "spoken": "ye2 ye5 , nin2/kuai4/hui2/jia1/ba5 , nai3 nai5/zai4/jia1/li5/ku1/ne5 .",
+                "de": "Opa, gehen Sie schnell nach Hause, Oma weint.",
+                "why": "Das stimmt nicht und macht Opa nur Angst."
+              },
+              {
+                "zh": "爷爷，排到您了就快一点儿办吧。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "排|pai2",
+                  "到|dao4",
+                  "您|nin2",
+                  "了|le5",
+                  "就|jiu4",
+                  "快|kuai4",
+                  "一点儿|yi4 dian3 r5",
+                  "办|ban4",
+                  "吧|ba5"
+                ],
+                "spoken": "ye2 ye5 , pai2/dao4/nin2/le5/jiu4/kuai4/yi4 dian3 r5/ban4/ba5 .",
+                "de": "Opa, wenn Sie dran sind, erledigen Sie es schnell.",
+                "why": "Lena will das Überweisen gerade verhindern."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-05",
+          "who": "yeye",
+          "zh": "浩然？他来做什么？不行，我一出去，就得重新排。",
+          "words": [
+            "浩然|hao4 ran2",
+            "他|ta1",
+            "来|lai2",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "不行|bu4 xing2",
+            "我|wo3",
+            "一|yi1",
+            "出去|chu1 qu4",
+            "就|jiu4",
+            "得|dei3",
+            "重新|chong2 xin1",
+            "排|pai2"
+          ],
+          "spoken": "hao4 ran2 ? ta1/lai2/zuo4/shen2 me5 ? bu4 xing2 , wo3/yi4/chu1 qu5 , jiu4/dei3/chong2 xin1/pai2 .",
+          "de": "Haoran? Was will er denn hier? Nein, wenn ich rausgehe, muss ich mich neu anstellen.",
+          "lit": "Haoran? Was kommt er machen? Geht nicht, sobald ich hinausgehe, muss ich neu anstehen."
+        },
+        {
+          "id": "h5-cv27-06",
+          "who": "lena",
+          "zh": "那好，您排您的，我陪您聊一会儿。",
+          "words": [
+            "那|na4",
+            "好|hao3",
+            "您|nin2",
+            "排|pai2",
+            "您|nin2",
+            "的|de5",
+            "我|wo3",
+            "陪|pei2",
+            "您|nin2",
+            "聊|liao2",
+            "一会儿|yi2 hui4 r5"
+          ],
+          "spoken": "na4/hao3 , nin2/pai2/nin2/de5 , wo3/pei2/nin2/liao2/yi2 hui4 r5 .",
+          "de": "Na gut, stellen Sie sich ruhig an, ich leiste Ihnen ein bisschen Gesellschaft.",
+          "lit": "Dann gut, Sie stehen Ihr Anstehen, ich begleite Sie und plaudere eine Weile.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您快挂了吧，别让他等。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "快|kuai4",
+                  "挂|gua4",
+                  "了|le5",
+                  "吧|ba5",
+                  "别|bie2",
+                  "让|rang4",
+                  "他|ta1",
+                  "等|deng3"
+                ],
+                "spoken": "na4/nin2/kuai4/gua4/le5/ba5 , bie2/rang4/ta1/deng3 .",
+                "de": "Dann legen Sie schnell auf, damit er nicht warten muss.",
+                "why": "Dann käme der Anruf des „Polizisten“ durch."
+              },
+              {
+                "zh": "那我晚上再给您打电话。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "晚上|wan3 shang5",
+                  "再|zai4",
+                  "给|gei3",
+                  "您|nin2",
+                  "打电话|da3 dian4 hua4"
+                ],
+                "spoken": "na4/wo2/wan3 shang5/zai4/gei3/nin2/da3 dian4 hua4 .",
+                "de": "Dann rufe ich Sie heute Abend wieder an.",
+                "why": "Lena will Opa jetzt am Telefon halten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-07",
+          "who": "yeye",
+          "zh": "好啊。山里冷不冷？孩子们听得懂你说的话吗？",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "山|shan1",
+            "里|li3",
+            "冷|leng3",
+            "不|bu4",
+            "冷|leng3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "听|ting1",
+            "得|de5",
+            "懂|dong3",
+            "你|ni3",
+            "说|shuo1",
+            "的话|de5 hua4",
+            "吗|ma5"
+          ],
+          "spoken": "hao3/a5 . shan1/li5/leng3/bu5/leng3 ? hai2 zi5/men5/ting1/de5/dong2/ni3/shuo1/de5 hua4/ma5 ?",
+          "de": "Gern. Ist es kalt in den Bergen? Verstehen die Kinder, was du sagst?",
+          "lit": "Gut. Ist es in den Bergen kalt? Verstehen die Kinder die Worte, die du sagst?"
+        },
+        {
+          "id": "h5-cv27-08",
+          "who": "lena",
+          "zh": "他们都很聪明，就是有点儿胆小。爷爷，您排队要办什么呀？",
+          "words": [
+            "他们|ta1 men5",
+            "都|dou1",
+            "很|hen3",
+            "聪明|cong1 ming2",
+            "就是|jiu4 shi4",
+            "有点儿|you3 dian3 r5",
+            "胆小|dan3 xiao3",
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "排队|pai2 dui4",
+            "要|yao4",
+            "办|ban4",
+            "什么|shen2 me5",
+            "呀|ya1"
+          ],
+          "spoken": "ta1 men5/dou1/hen3/cong1 ming2 , jiu4 shi4/you2 dian2 r5/dan2 xiao3 . ye2 ye5 , nin2/pai2 dui4/yao4/ban4/shen2 me5/ya1 ?",
+          "de": "Sie sind alle sehr klug, nur ein bisschen schüchtern. Opa, was wollen Sie denn erledigen?",
+          "lit": "Sie sind alle sehr klug, nur ein bisschen ängstlich. Opa, was wollen Sie mit dem Anstehen erledigen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他们一点儿也不聪明。",
+                "words": [
+                  "他们|ta1 men5",
+                  "一点儿|yi4 dian3 r5",
+                  "也|ye3",
+                  "不|bu4",
+                  "聪明|cong1 ming2"
+                ],
+                "spoken": "ta1 men5/yi4 dian2 r5/ye3/bu4/cong1 ming2 .",
+                "de": "Sie sind überhaupt nicht klug.",
+                "why": "So redet Lena nicht über ihre Schüler."
+              },
+              {
+                "zh": "我不能告诉您，这是私人的事。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "能|neng2",
+                  "告诉|gao4 su5",
+                  "您|nin2",
+                  "这|zhe4",
+                  "是|shi4",
+                  "私人|si1 ren2",
+                  "的|de5",
+                  "事|shi4"
+                ],
+                "spoken": "wo3/bu4/neng2/gao4 su5/nin2 , zhe4/shi4/si1 ren2/de5/shi4 .",
+                "de": "Das darf ich Ihnen nicht sagen, das ist privat.",
+                "why": "Lena hat nichts zu verbergen. Sie will wissen, was Opa vorhat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-09",
+          "who": "yeye",
+          "zh": "这个……一个警察让我把存款转到一个安全的账户。他说，这件事不能告诉家里人。",
+          "words": [
+            "这个|zhe4 ge5",
+            "一|yi1",
+            "个|ge4",
+            "警察|jing3 cha2",
+            "让|rang4",
+            "我|wo3",
+            "把|ba3",
+            "存款|cun2 kuan3",
+            "转|zhuan3",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "安全|an1 quan2",
+            "的|de5",
+            "账户|zhang4 hu4",
+            "他|ta1",
+            "说|shuo1",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "不|bu4",
+            "能|neng2",
+            "告诉|gao4 su5",
+            "家|jia1",
+            "里|li3",
+            "人|ren2"
+          ],
+          "spoken": "zhe4 ge5/yi2/ge5/jing3 cha2/rang4/wo2/ba3/cun2 kuan2/zhuan3/dao4/yi2/ge5/an1 quan2/de5/zhang4 hu4 . ta1/shuo1 , zhe4/jian4/shi4/bu4/neng2/gao4 su5/jia1/li5/ren2 .",
+          "de": "Na ja … ein Polizist hat gesagt, ich soll meine Ersparnisse auf ein sicheres Konto überweisen. Er sagt, das darf ich der Familie nicht erzählen.",
+          "lit": "Das … ein Polizist hat mich die Ersparnisse auf ein sicheres Konto überweisen lassen. Er sagte, diese Sache darf man nicht den Leuten zu Hause sagen."
+        },
+        {
+          "id": "h5-cv27-10",
+          "who": "yeye",
+          "zh": "可是你不是家里人，跟你说一下没关系吧？",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "跟|gen1",
+            "你|ni3",
+            "说|shuo1",
+            "一下|yi2 xia4",
+            "没关系|mei2 guan1 xi5",
+            "吧|ba5"
+          ],
+          "spoken": "ke3 shi4/ni3/bu2/shi4/jia1/li5/ren2 , gen1/ni3/shuo1/yi2 xia4/mei2 guan1 xi5/ba5 ?",
+          "de": "Aber du gehörst ja nicht zur Familie, dir kann ich es doch sagen, oder?",
+          "lit": "Aber du bist keine von zu Hause, es macht nichts, wenn ich es dir kurz sage, oder?"
+        },
+        {
+          "id": "h5-cv27-11",
+          "who": "lena",
+          "zh": "爷爷，您信任我，我很高兴。可是我得告诉您：小雨在银行工作，她说银行从来不会打电话让人转钱。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "信任|xin4 ren4",
+            "我|wo3",
+            "我|wo3",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "得|dei3",
+            "告诉|gao4 su5",
+            "您|nin2",
+            "小|xiao3",
+            "雨|yu3",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "工作|gong1 zuo4",
+            "她|ta1",
+            "说|shuo1",
+            "银行|yin2 hang2",
+            "从来|cong2 lai2",
+            "不|bu4",
+            "会|hui4",
+            "打电话|da3 dian4 hua4",
+            "让|rang4",
+            "人|ren2",
+            "转|zhuan3",
+            "钱|qian2"
+          ],
+          "spoken": "ye2 ye5 , nin2/xin4 ren4/wo3 , wo2/hen3/gao1 xing4 . ke3 shi4/wo2/dei3/gao4 su5/nin2 : xiao2/yu3/zai4/yin2 hang2/gong1 zuo4 , ta1/shuo1/yin2 hang2/cong2 lai2/bu2/hui4/da3 dian4 hua4/rang4/ren2/zhuan3/qian2 .",
+          "de": "Opa, es freut mich, dass Sie mir vertrauen. Aber ich muss Ihnen sagen: Xiaoyu arbeitet bei einer Bank, und sie sagt, eine Bank ruft nie an, damit man Geld überweist.",
+          "lit": "Opa, Sie vertrauen mir, ich bin sehr froh. Aber ich muss Ihnen sagen: Xiaoyu arbeitet bei der Bank, sie sagt, die Bank ruft nie an und lässt Leute Geld überweisen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷，那您快转吧，警察说的一定是对的。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "那|na4",
+                  "您|nin2",
+                  "快|kuai4",
+                  "转|zhuan3",
+                  "吧|ba5",
+                  "警察|jing3 cha2",
+                  "说|shuo1",
+                  "的|de5",
+                  "一定|yi2 ding4",
+                  "是|shi4",
+                  "对|dui4",
+                  "的|de5"
+                ],
+                "spoken": "ye2 ye5 , na4/nin2/kuai4/zhuan3/ba5 , jing3 cha2/shuo1/de5/yi2 ding4/shi4/dui4/de5 .",
+                "de": "Opa, dann überweisen Sie schnell, was der Polizist sagt, stimmt bestimmt.",
+                "why": "Lena weiß von Xiaoyu, dass das nicht stimmt."
+              },
+              {
+                "zh": "爷爷，您怎么这么笨啊！",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "您|nin2",
+                  "怎么|zen3 me5",
+                  "这么|zhe4 me5",
+                  "笨|ben4",
+                  "啊|a5"
+                ],
+                "spoken": "ye2 ye5 , nin2/zen3 me5/zhe4 me5/ben4/a5 !",
+                "de": "Opa, wie kann man nur so dumm sein!",
+                "why": "Gekränkt hört Opa nicht mehr zu."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-12",
+          "who": "yeye",
+          "zh": "可是他知道我的名字、我的住址，连我的生日都知道。",
+          "words": [
+            "可是|ke3 shi4",
+            "他|ta1",
+            "知道|zhi1 dao4",
+            "我|wo3",
+            "的|de5",
+            "名字|ming2 zi5",
+            "我|wo3",
+            "的|de5",
+            "住址|zhu4 zhi3",
+            "连|lian2",
+            "我|wo3",
+            "的|de5",
+            "生日|sheng1 ri4",
+            "都|dou1",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "ke3 shi4/ta1/zhi1 dao4/wo3/de5/ming2 zi5 , wo3/de5/zhu4 zhi3 , lian2/wo3/de5/sheng1 ri4/dou1/zhi1 dao4 .",
+          "de": "Aber er kennt meinen Namen und meine Adresse, sogar meinen Geburtstag.",
+          "lit": "Aber er weiß meinen Namen, meine Adresse, sogar meinen Geburtstag weiß er."
+        },
+        {
+          "id": "h5-cv27-13",
+          "who": "lena",
+          "zh": "这种人背后有很多人帮忙，他们到处打听别人的住址和生日。知道您的住址，不说明他就是警察。",
+          "words": [
+            "这|zhe4",
+            "种|zhong3",
+            "人|ren2",
+            "背后|bei4 hou4",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "帮忙|bang1 mang2",
+            "他们|ta1 men5",
+            "到处|dao4 chu4",
+            "打听|da3 ting5",
+            "别人|bie2 ren2",
+            "的|de5",
+            "住址|zhu4 zhi3",
+            "和|he2",
+            "生日|sheng1 ri4",
+            "知道|zhi1 dao4",
+            "您|nin2",
+            "的|de5",
+            "住址|zhu4 zhi3",
+            "不|bu4",
+            "说明|shuo1 ming2",
+            "他|ta1",
+            "就是|jiu4 shi4",
+            "警察|jing3 cha2"
+          ],
+          "spoken": "zhe4/zhong3/ren2/bei4 hou4/you2/hen3/duo1/ren2/bang1 mang2 , ta1 men5/dao4 chu4/da3 ting5/bie2 ren2/de5/zhu4 zhi3/he2/sheng1 ri4 . zhi1 dao4/nin2/de5/zhu4 zhi3 , bu4/shuo1 ming2/ta1/jiu4 shi4/jing3 cha2 .",
+          "de": "Hinter solchen Leuten stecken viele Helfer, die überall Adressen und Geburtstage auskundschaften. Dass er Ihre Adresse kennt, heißt noch lange nicht, dass er Polizist ist.",
+          "lit": "Hinter solchen Menschen gibt es viele, die helfen, sie erkundigen sich überall nach Adressen und Geburtstagen anderer. Ihre Adresse zu wissen, zeigt nicht, dass er Polizist ist.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那他可能真的是警察。",
+                "words": [
+                  "那|na4",
+                  "他|ta1",
+                  "可能|ke3 neng2",
+                  "真|zhen1",
+                  "的|de5",
+                  "是|shi4",
+                  "警察|jing3 cha2"
+                ],
+                "spoken": "na4/ta1/ke3 neng2/zhen1/de5/shi4/jing3 cha2 .",
+                "de": "Dann ist er vielleicht wirklich Polizist.",
+                "why": "Das glaubt Lena gerade nicht."
+              },
+              {
+                "zh": "您的住址是我告诉他的。",
+                "words": [
+                  "您|nin2",
+                  "的|de5",
+                  "住址|zhu4 zhi3",
+                  "是|shi4",
+                  "我|wo3",
+                  "告诉|gao4 su5",
+                  "他|ta1",
+                  "的|de5"
+                ],
+                "spoken": "nin2/de5/zhu4 zhi3/shi4/wo3/gao4 su5/ta1/de5 .",
+                "de": "Ihre Adresse habe ich ihm gesagt.",
+                "why": "Das stimmt nicht und würde Opa nur verwirren."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-14",
+          "who": "yeye",
+          "zh": "他还说，要是我不配合，就会有很大的损失。他说话的时候，我真有点儿害怕。",
+          "words": [
+            "他|ta1",
+            "还|hai2",
+            "说|shuo1",
+            "要是|yao4 shi5",
+            "我|wo3",
+            "不|bu4",
+            "配合|pei4 he2",
+            "就|jiu4",
+            "会|hui4",
+            "有|you3",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "损失|sun3 shi1",
+            "他|ta1",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "真|zhen1",
+            "有点儿|you3 dian3 r5",
+            "害怕|hai4 pa4"
+          ],
+          "spoken": "ta1/hai2/shuo1 , yao4 shi5/wo3/bu2/pei4 he2 , jiu4/hui4/you2/hen3/da4/de5/sun3 shi1 . ta1/shuo1 hua4/de5/shi2 hou5 , wo3/zhen1/you2 dian3 r5/hai4 pa4 .",
+          "de": "Er hat auch gesagt, wenn ich nicht mitmache, verliere ich viel. Als er geredet hat, hatte ich wirklich ein bisschen Angst.",
+          "lit": "Er sagte noch, wenn ich nicht mitarbeite, wird es einen sehr großen Verlust geben. Als er sprach, hatte ich wirklich ein bisschen Angst."
+        },
+        {
+          "id": "h5-cv27-15",
+          "who": "lena",
+          "zh": "爷爷，他就是想威胁您，让您没时间想。真正的警察不会这样。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "他|ta1",
+            "就是|jiu4 shi4",
+            "想|xiang3",
+            "威胁|wei1 xie2",
+            "您|nin2",
+            "让|rang4",
+            "您|nin2",
+            "没|mei2",
+            "时间|shi2 jian1",
+            "想|xiang3",
+            "真正|zhen1 zheng4",
+            "的|de5",
+            "警察|jing3 cha2",
+            "不|bu4",
+            "会|hui4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "ye2 ye5 , ta1/jiu4 shi4/xiang3/wei1 xie2/nin2 , rang4/nin2/mei2/shi2 jian1/xiang3 . zhen1 zheng4/de5/jing3 cha2/bu2/hui4/zhe4 yang4 .",
+          "de": "Opa, er will Ihnen nur drohen, damit Sie keine Zeit zum Nachdenken haben. Echte Polizisten machen das nicht.",
+          "lit": "Opa, er will Sie eben bedrohen, damit Sie keine Zeit zum Nachdenken haben. Echte Polizisten sind nicht so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您别怕，损失一点儿钱也没关系。",
+                "words": [
+                  "您|nin2",
+                  "别|bie2",
+                  "怕|pa4",
+                  "损失|sun3 shi1",
+                  "一点儿|yi4 dian3 r5",
+                  "钱|qian2",
+                  "也|ye3",
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "nin2/bie2/pa4 , sun3 shi1/yi4 dian3 r5/qian2/ye3/mei2 guan1 xi5 .",
+                "de": "Keine Angst, ein bisschen Geld zu verlieren ist nicht schlimm.",
+                "why": "Lena will, dass Opa gar nichts überweist."
+              },
+              {
+                "zh": "那您还是快一点儿转吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "还是|hai2 shi5",
+                  "快|kuai4",
+                  "一点儿|yi4 dian3 r5",
+                  "转|zhuan3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/hai2 shi5/kuai4/yi4 dian2 r5/zhuan3/ba5 .",
+                "de": "Dann überweisen Sie lieber schnell.",
+                "why": "Genau das will der Mann am Telefon."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-16",
+          "who": "yeye",
+          "zh": "呀，前面只有两个人了，马上就到我了。",
+          "words": [
+            "呀|ya1",
+            "前面|qian2 mian4",
+            "只有|zhi3 you3",
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "了|le5",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "到|dao4",
+            "我|wo3",
+            "了|le5"
+          ],
+          "spoken": "ya1 , qian2 mian5/zhi2 you2/liang3/ge5/ren2/le5 , ma3 shang4/jiu4/dao4/wo3/le5 .",
+          "de": "Oh, vor mir sind nur noch zwei Leute, gleich bin ich dran.",
+          "lit": "Ah, vorne gibt es nur noch zwei Menschen, gleich komme ich dran."
+        },
+        {
+          "id": "h5-cv27-17",
+          "who": "lena",
+          "zh": "爷爷，再等一会儿就好。浩然马上就到，您听他说完，再决定，好吗？",
+          "words": [
+            "爷爷|ye2 ye5",
+            "再|zai4",
+            "等|deng3",
+            "一会儿|yi2 hui4 r5",
+            "就|jiu4",
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "到|dao4",
+            "您|nin2",
+            "听|ting1",
+            "他|ta1",
+            "说|shuo1",
+            "完|wan2",
+            "再|zai4",
+            "决定|jue2 ding4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "ye2 ye5 , zai4/deng3/yi2 hui4 r5/jiu4/hao3 . hao4 ran2/ma3 shang4/jiu4/dao4 , nin2/ting1/ta1/shuo1/wan2 , zai4/jue2 ding4 , hao3/ma5 ?",
+          "de": "Opa, nur noch einen Moment. Haoran ist gleich da. Hören Sie ihn an und entscheiden Sie dann, ja?",
+          "lit": "Opa, warten Sie noch eine Weile, dann ist es gut. Haoran kommt sofort an, Sie hören ihn zu Ende an und entscheiden dann, gut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您先转一半吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "先|xian1",
+                  "转|zhuan3",
+                  "一半|yi2 ban4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/xian1/zhuan3/yi2 ban4/ba5 .",
+                "de": "Dann überweisen Sie erst einmal die Hälfte.",
+                "why": "Auch die Hälfte wäre verloren."
+              },
+              {
+                "zh": "那我挂了，您自己决定吧。",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "挂|gua4",
+                  "了|le5",
+                  "您|nin2",
+                  "自己|zi4 ji3",
+                  "决定|jue2 ding4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3/gua4/le5 , nin2/zi4 ji3/jue2 ding4/ba5 .",
+                "de": "Dann lege ich auf, entscheiden Sie selbst.",
+                "why": "Dann könnte der Mann wieder anrufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-18",
+          "who": "haoran",
+          "zh": "爷爷！爷爷！我在这儿！",
+          "words": [
+            "爷爷|ye2 ye5",
+            "爷爷|ye2 ye5",
+            "我|wo3",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "ye2 ye5 ! ye2 ye5 ! wo3/zai4/zhe4 r5 !",
+          "de": "Opa! Opa! Hier bin ich!",
+          "lit": "Opa! Opa! Ich bin hier!"
+        },
+        {
+          "id": "h5-cv27-19",
+          "who": "yeye",
+          "zh": "浩然？你怎么满头大汗的？外套也没穿！",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "满|man3",
+            "头|tou2",
+            "大|da4",
+            "汗|han4",
+            "的|de5",
+            "外套|wai4 tao4",
+            "也|ye3",
+            "没|mei2",
+            "穿|chuan1"
+          ],
+          "spoken": "hao4 ran2 ? ni2/zen3 me5/man3/tou2/da4/han4/de5 ? wai4 tao4/ye3/mei2/chuan1 !",
+          "de": "Haoran? Warum bist du so verschwitzt? Und ohne Jacke!",
+          "lit": "Haoran? Wie kommt es, dass du den ganzen Kopf voller Schweiß hast? Die Jacke hast du auch nicht an!"
+        },
+        {
+          "id": "h5-cv27-20",
+          "who": "haoran",
+          "zh": "我是从店里冲过来的，路上差点儿碰到一辆自行车。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "从|cong2",
+            "店|dian4",
+            "里|li3",
+            "冲|chong1",
+            "过来|guo4 lai2",
+            "的|de5",
+            "路上|lu4 shang5",
+            "差点儿|cha4 dian3 r5",
+            "碰|peng4",
+            "到|dao4",
+            "一|yi1",
+            "辆|liang4",
+            "自行车|zi4 xing2 che1"
+          ],
+          "spoken": "wo3/shi4/cong2/dian4/li5/chong1/guo4 lai5/de5 , lu4 shang5/cha4 dian3 r5/peng4/dao4/yi2/liang4/zi4 xing2 che1 .",
+          "de": "Ich bin aus dem Laden hergestürmt und unterwegs fast mit einem Fahrrad zusammengestoßen.",
+          "lit": "Ich bin aus dem Laden hergestürmt, unterwegs bin ich beinahe an ein Fahrrad gestoßen."
+        },
+        {
+          "id": "h5-cv27-21",
+          "who": "lena",
+          "zh": "浩然，你到了就好！爷爷，您看，大家都在为您着急。",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "到|dao4",
+            "了|le5",
+            "就|jiu4",
+            "好|hao3",
+            "爷爷|ye2 ye5",
+            "您|nin2",
+            "看|kan4",
+            "大家|da4 jia1",
+            "都|dou1",
+            "在|zai4",
+            "为|wei4",
+            "您|nin2",
+            "着急|zhao2 ji2"
+          ],
+          "spoken": "hao4 ran2 , ni3/dao4/le5/jiu4/hao3 ! ye2 ye5 , nin2/kan4 , da4 jia1/dou1/zai4/wei4/nin2/zhao2 ji2 .",
+          "de": "Haoran, gut, dass du da bist! Opa, sehen Sie, alle machen sich Sorgen um Sie.",
+          "lit": "Haoran, dass du angekommen bist, ist gut! Opa, schauen Sie, alle sind Ihretwegen in Sorge.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，你怎么这么慢？",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "怎么|zen3 me5",
+                  "这么|zhe4 me5",
+                  "慢|man4"
+                ],
+                "spoken": "hao4 ran2 , ni2/zen3 me5/zhe4 me5/man4 ?",
+                "de": "Haoran, warum bist du so langsam?",
+                "why": "Haoran ist so schnell gerannt, wie er konnte."
+              },
+              {
+                "zh": "浩然，你帮爷爷把钱转了吧。",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "你|ni3",
+                  "帮|bang1",
+                  "爷爷|ye2 ye5",
+                  "把|ba3",
+                  "钱|qian2",
+                  "转|zhuan3",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "hao4 ran2 , ni3/bang1/ye2 ye5/ba3/qian2/zhuan3/le5/ba5 .",
+                "de": "Haoran, hilf Opa, das Geld zu überweisen.",
+                "why": "Haoran soll das Überweisen gerade verhindern."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv27-22",
+          "who": "yeye",
+          "zh": "好，好。丽娜，谢谢你一直陪我说话。我现在才觉得，这件事真的有点儿奇怪。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "丽娜|li4 na4",
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "一直|yi4 zhi2",
+            "陪|pei2",
+            "我|wo3",
+            "说话|shuo1 hua4",
+            "我|wo3",
+            "现在|xian4 zai4",
+            "才|cai2",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "真|zhen1",
+            "的|de5",
+            "有点儿|you3 dian3 r5",
+            "奇怪|qi2 guai4"
+          ],
+          "spoken": "hao3 , hao3 . li4 na4 , xie4 xie5/ni3/yi4 zhi2/pei2/wo3/shuo1 hua4 . wo3/xian4 zai4/cai2/jue2 de5 , zhe4/jian4/shi4/zhen1/de5/you2 dian3 r5/qi2 guai4 .",
+          "de": "Gut, gut. Lena, danke, dass du die ganze Zeit mit mir geredet hast. Erst jetzt merke ich, dass die Sache wirklich etwas seltsam ist.",
+          "lit": "Gut, gut. Lena, danke, dass du mich die ganze Zeit begleitet und geredet hast. Erst jetzt finde ich, dass diese Sache wirklich ein bisschen seltsam ist."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo ist Opa, als Lena anruft?",
+          "options": [
+            "in der Bank in der Schlange",
+            "zu Hause",
+            "im Park"
+          ],
+          "answer": 0,
+          "at": "h5-cv27-03"
+        },
+        {
+          "q": "Warum will Opa nicht zum Eingang gehen?",
+          "options": [
+            "Er müsste sich sonst neu anstellen.",
+            "Draußen ist es zu kalt.",
+            "Er wartet dort nicht gern."
+          ],
+          "answer": 0,
+          "at": "h5-cv27-05"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv27-09",
+          "at": "h5-cv27-10",
+          "q": {
+            "id": "h5-cv27-q1",
+            "zh": "爷爷为什么愿意跟丽娜说这件事？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "为什么|wei4 shen2 me5",
+              "愿意|yuan4 yi4",
+              "跟|gen1",
+              "丽娜|li4 na4",
+              "说|shuo1",
+              "这|zhe4",
+              "件|jian4",
+              "事|shi4"
+            ],
+            "spoken": "ye2 ye5/wei4 shen2 me5/yuan4 yi4/gen1/li4 na4/shuo1/zhe4/jian4/shi4 ?",
+            "de": "Warum erzählt Opa ausgerechnet Lena davon?"
+          },
+          "options": [
+            {
+              "id": "h5-cv27-q1a",
+              "zh": "因为丽娜不是家里人。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "不|bu4",
+                "是|shi4",
+                "家|jia1",
+                "里|li3",
+                "人|ren2"
+              ],
+              "spoken": "yin1 wei4/li4 na4/bu2/shi4/jia1/li5/ren2 .",
+              "de": "Weil Lena nicht zur Familie gehört."
+            },
+            {
+              "id": "h5-cv27-q1b",
+              "zh": "因为丽娜在银行工作。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "在|zai4",
+                "银行|yin2 hang2",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "yin1 wei4/li4 na4/zai4/yin2 hang2/gong1 zuo4 .",
+              "de": "Weil Lena bei einer Bank arbeitet."
+            },
+            {
+              "id": "h5-cv27-q1c",
+              "zh": "因为警察让他告诉丽娜。",
+              "words": [
+                "因为|yin1 wei4",
+                "警察|jing3 cha2",
+                "让|rang4",
+                "他|ta1",
+                "告诉|gao4 su5",
+                "丽娜|li4 na4"
+              ],
+              "spoken": "yin1 wei4/jing3 cha2/rang4/ta1/gao4 su5/li4 na4 .",
+              "de": "Weil der Polizist es ihm aufgetragen hat."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv27-13",
+          "gap": 11,
+          "wrong": [
+            "忽视|hu1 shi4",
+            "转告|zhuan3 gao4"
+          ]
+        },
+        {
+          "q": "Wovor hat Opa Angst?",
+          "options": [
+            "vor einem großen Verlust, wenn er nicht mitmacht",
+            "vor Haoran",
+            "vor der langen Schlange"
+          ],
+          "answer": 0,
+          "at": "h5-cv27-14"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv27-11",
+          "at": "h5-cv27-15",
+          "q": {
+            "id": "h5-cv27-q2",
+            "zh": "丽娜为什么觉得那个人不是警察？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "那个|na4 ge5",
+              "人|ren2",
+              "不|bu4",
+              "是|shi4",
+              "警察|jing3 cha2"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/jue2 de5/na4 ge5/ren2/bu2/shi4/jing3 cha2 ?",
+            "de": "Warum glaubt Lena, dass der Mann kein Polizist ist?"
+          },
+          "options": [
+            {
+              "id": "h5-cv27-q2a",
+              "zh": "银行和警察不会打电话让人转钱，也不会这样威胁人。",
+              "words": [
+                "银行|yin2 hang2",
+                "和|he2",
+                "警察|jing3 cha2",
+                "不|bu4",
+                "会|hui4",
+                "打电话|da3 dian4 hua4",
+                "让|rang4",
+                "人|ren2",
+                "转|zhuan3",
+                "钱|qian2",
+                "也|ye3",
+                "不|bu4",
+                "会|hui4",
+                "这样|zhe4 yang4",
+                "威胁|wei1 xie2",
+                "人|ren2"
+              ],
+              "spoken": "yin2 hang2/he2/jing3 cha2/bu2/hui4/da3 dian4 hua4/rang4/ren2/zhuan3/qian2 , ye3/bu2/hui4/zhe4 yang4/wei1 xie2/ren2 .",
+              "de": "Bank und Polizei lassen am Telefon niemanden Geld überweisen und drohen auch nicht so."
+            },
+            {
+              "id": "h5-cv27-q2b",
+              "zh": "因为他说话太客气了。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "说话|shuo1 hua4",
+                "太|tai4",
+                "客气|ke4 qi5",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/shuo1 hua4/tai4/ke4 qi5/le5 .",
+              "de": "Weil er zu höflich spricht."
+            },
+            {
+              "id": "h5-cv27-q2c",
+              "zh": "因为他不知道爷爷的住址。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "爷爷|ye2 ye5",
+                "的|de5",
+                "住址|zhu4 zhi3"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/zhi1 dao4/ye2 ye5/de5/zhu4 zhi3 .",
+              "de": "Weil er Opas Adresse nicht kennt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Leute stehen noch vor Opa?",
+          "options": [
+            "zwei",
+            "zehn",
+            "keiner"
+          ],
+          "answer": 0,
+          "at": "h5-cv27-16"
+        },
+        {
+          "q": "Was schlägt Lena vor, bevor Opa entscheidet?",
+          "options": [
+            "auf Haoran zu warten und ihn anzuhören",
+            "erst die Hälfte zu überweisen",
+            "Oma anzurufen"
+          ],
+          "answer": 0,
+          "at": "h5-cv27-17"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv27-19",
+          "at": "h5-cv27-20",
+          "q": {
+            "id": "h5-cv27-q3",
+            "zh": "浩然为什么满头大汗？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "满|man3",
+              "头|tou2",
+              "大|da4",
+              "汗|han4"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/man3/tou2/da4/han4 ?",
+            "de": "Warum ist Haoran schweißgebadet?"
+          },
+          "options": [
+            {
+              "id": "h5-cv27-q3a",
+              "zh": "他是从店里跑过来的。",
+              "words": [
+                "他|ta1",
+                "是|shi4",
+                "从|cong2",
+                "店|dian4",
+                "里|li3",
+                "跑|pao3",
+                "过来|guo4 lai2",
+                "的|de5"
+              ],
+              "spoken": "ta1/shi4/cong2/dian4/li5/pao3/guo4 lai5/de5 .",
+              "de": "Er ist aus dem Laden hergerannt."
+            },
+            {
+              "id": "h5-cv27-q3b",
+              "zh": "银行里太热了。",
+              "words": [
+                "银行|yin2 hang2",
+                "里|li3",
+                "太|tai4",
+                "热|re4",
+                "了|le5"
+              ],
+              "spoken": "yin2 hang2/li3/tai4/re4/le5 .",
+              "de": "In der Bank ist es zu heiß."
+            },
+            {
+              "id": "h5-cv27-q3c",
+              "zh": "他刚跑完马拉松。",
+              "words": [
+                "他|ta1",
+                "刚|gang1",
+                "跑|pao3",
+                "完|wan2",
+                "马拉松|ma3 la1 song1"
+              ],
+              "spoken": "ta1/gang1/pao3/wan2/ma3 la1 song1 .",
+              "de": "Er ist gerade einen Marathon gelaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "打听|da3 ting5",
+            "信任|xin4 ren4",
+            "威胁|wei1 xie2",
+            "胆小|dan3 xiao3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

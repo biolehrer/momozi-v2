@@ -19661,6 +19661,776 @@
       }
     },
     {
+      "id": "h5-st27",
+      "title": "Ein guter Schauspieler",
+      "scene": "Der falsche Polizist ruft noch einmal an. Diesmal spielt Opa mit.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st27-01",
+          "zh": "星期三上午十点，爷爷家的电话又响了，还是那个“警察”。",
+          "words": [
+            "星期|xing1 qi1",
+            "三|san1",
+            "上午|shang4 wu3",
+            "十|shi2",
+            "点|dian3",
+            "爷爷|ye2 ye5",
+            "家|jia1",
+            "的|de5",
+            "电话|dian4 hua4",
+            "又|you4",
+            "响|xiang3",
+            "了|le5",
+            "还是|hai2 shi5",
+            "那个|na4 ge5",
+            "警察|jing3 cha2"
+          ],
+          "spoken": "xing1 qi1/san1/shang4 wu3/shi2/dian3 , ye2 ye5/jia1/de5/dian4 hua4/you4/xiang3/le5 , hai2 shi5/na4 ge5/jing3 cha2 .",
+          "de": "Am Mittwoch um zehn Uhr klingelte bei Opa wieder das Telefon. Es war wieder der „Polizist“.",
+          "lit": "Am Mittwochvormittag um zehn klingelte das Telefon in Opas Wohnung wieder, es war immer noch dieser „Polizist“."
+        },
+        {
+          "id": "h5-st27-02",
+          "zh": "他很不高兴地问：星期一您为什么没有转钱？",
+          "words": [
+            "他|ta1",
+            "很|hen3",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "地|de5",
+            "问|wen4",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "您|nin2",
+            "为什么|wei4 shen2 me5",
+            "没有|mei2 you3",
+            "转|zhuan3",
+            "钱|qian2"
+          ],
+          "spoken": "ta1/hen3/bu4/gao1 xing4/de5/wen4 : xing1 qi1/yi1/nin2/wei4 shen2 me5/mei2 you2/zhuan3/qian2 ?",
+          "de": "Er fragte verärgert: Warum haben Sie am Montag kein Geld überwiesen?",
+          "lit": "Er fragte sehr unzufrieden: Warum haben Sie am Montag kein Geld überwiesen?"
+        },
+        {
+          "id": "h5-st27-03",
+          "zh": "爷爷记得派出所那位警察的话，就慢慢地说：那天银行里人太多，我太紧张，就回家了。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "记得|ji4 de5",
+            "派出所|pai4 chu1 suo3",
+            "那|na4",
+            "位|wei4",
+            "警察|jing3 cha2",
+            "的话|de5 hua4",
+            "就|jiu4",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "说|shuo1",
+            "那|na4",
+            "天|tian1",
+            "银行|yin2 hang2",
+            "里|li3",
+            "人|ren2",
+            "太|tai4",
+            "多|duo1",
+            "我|wo3",
+            "太|tai4",
+            "紧张|jin3 zhang1",
+            "就|jiu4",
+            "回|hui2",
+            "家|jia1",
+            "了|le5"
+          ],
+          "spoken": "ye2 ye5/ji4 de5/pai4 chu1 suo3/na4/wei4/jing3 cha2/de5 hua4 , jiu4/man4/man4/de5/shuo1 : na4/tian1/yin2 hang2/li3/ren2/tai4/duo1 , wo3/tai4/jin3 zhang1 , jiu4/hui2/jia1/le5 .",
+          "de": "Opa dachte an die Worte der Polizistin auf der Wache und sagte langsam: An dem Tag waren zu viele Leute in der Bank, ich war zu aufgeregt und bin nach Hause gegangen.",
+          "lit": "Opa erinnerte sich an die Worte jener Polizistin der Polizeiwache und sagte langsam: An jenem Tag waren in der Bank zu viele Leute, ich war zu nervös, da bin ich nach Hause gegangen."
+        },
+        {
+          "id": "h5-st27-04",
+          "para": true,
+          "zh": "接着，他开始演戏了。",
+          "words": [
+            "接着|jie1 zhe5",
+            "他|ta1",
+            "开始|kai1 shi3",
+            "演|yan3",
+            "戏|xi4",
+            "了|le5"
+          ],
+          "spoken": "jie1 zhe5 , ta1/kai1 shi2/yan3/xi4/le5 .",
+          "de": "Dann begann er, Theater zu spielen.",
+          "lit": "Danach begann er, ein Stück zu spielen."
+        },
+        {
+          "id": "h5-st27-05",
+          "zh": "他说自己年纪大了，不信任银行卡，存款早就都取出来了，放在家里。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "自己|zi4 ji3",
+            "年纪|nian2 ji4",
+            "大|da4",
+            "了|le5",
+            "不|bu4",
+            "信任|xin4 ren4",
+            "银行卡|yin2 hang2 ka3",
+            "存款|cun2 kuan3",
+            "早|zao3",
+            "就|jiu4",
+            "都|dou1",
+            "取|qu3",
+            "出来|chu1 lai2",
+            "了|le5",
+            "放|fang4",
+            "在|zai4",
+            "家|jia1",
+            "里|li3"
+          ],
+          "spoken": "ta1/shuo1/zi4 ji3/nian2 ji4/da4/le5 , bu2/xin4 ren4/yin2 hang2 ka3 , cun2 kuan2/zao3/jiu4/dou1/qu3/chu1 lai5/le5 , fang4/zai4/jia1/li5 .",
+          "de": "Er sagte, er sei alt und traue Bankkarten nicht; seine Ersparnisse habe er längst abgehoben und zu Hause.",
+          "lit": "Er sagte, er selbst sei alt geworden, vertraue Bankkarten nicht, die Ersparnisse habe er schon längst alle herausgeholt und zu Hause hingelegt."
+        },
+        {
+          "id": "h5-st27-06",
+          "zh": "电话那边的人马上问：一共有多少？",
+          "words": [
+            "电话|dian4 hua4",
+            "那边|na4 bian1",
+            "的|de5",
+            "人|ren2",
+            "马上|ma3 shang4",
+            "问|wen4",
+            "一共|yi2 gong4",
+            "有|you3",
+            "多少|duo1 shao5"
+          ],
+          "spoken": "dian4 hua4/na4 bian1/de5/ren2/ma3 shang4/wen4 : yi2 gong4/you3/duo1 shao5 ?",
+          "de": "Der Mann am anderen Ende fragte sofort: Wie viel ist es insgesamt?",
+          "lit": "Der Mensch auf der anderen Seite des Telefons fragte sofort: Insgesamt wie viel?"
+        },
+        {
+          "id": "h5-st27-07",
+          "zh": "爷爷故意想了很久，才说：差不多二十万吧，都藏在床下面。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "故意|gu4 yi4",
+            "想|xiang3",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "才|cai2",
+            "说|shuo1",
+            "差不多|cha4 bu5 duo1",
+            "二|er4",
+            "十|shi2",
+            "万|wan4",
+            "吧|ba5",
+            "都|dou1",
+            "藏|cang2",
+            "在|zai4",
+            "床|chuang2",
+            "下面|xia4 mian4"
+          ],
+          "spoken": "ye2 ye5/gu4 yi4/xiang3/le5/hen2/jiu3 , cai2/shuo1 : cha4 bu5 duo1/er4/shi2/wan4/ba5 , dou1/cang2/zai4/chuang2/xia4 mian5 .",
+          "de": "Opa tat so, als müsse er lange überlegen, dann sagte er: Ungefähr 200.000, alles unter dem Bett versteckt.",
+          "lit": "Opa dachte absichtlich lange nach, erst dann sagte er: Ungefähr zweihunderttausend, alles unter dem Bett versteckt."
+        },
+        {
+          "id": "h5-st27-08",
+          "zh": "那个人听了很高兴，说明天会派一个同事到家里来拿钱。",
+          "words": [
+            "那个|na4 ge5",
+            "人|ren2",
+            "听|ting1",
+            "了|le5",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "说明|shuo1 ming2",
+            "天|tian1",
+            "会|hui4",
+            "派|pai4",
+            "一|yi1",
+            "个|ge4",
+            "同事|tong2 shi4",
+            "到|dao4",
+            "家|jia1",
+            "里|li3",
+            "来|lai2",
+            "拿|na2",
+            "钱|qian2"
+          ],
+          "spoken": "na4 ge5/ren2/ting1/le5/hen3/gao1 xing4 , shuo1 ming2/tian1/hui4/pai4/yi2/ge5/tong2 shi4/dao4/jia1/li5/lai2/na2/qian2 .",
+          "de": "Der Mann freute sich und sagte, morgen werde er einen Kollegen schicken, der das Geld zu Hause abholt.",
+          "lit": "Jener Mensch hörte es und war sehr froh, er sagte, morgen werde er einen Kollegen schicken, der nach Hause kommt und das Geld holt."
+        },
+        {
+          "id": "h5-st27-09",
+          "zh": "爷爷说：我爱人在家，不方便，我们在公园门口见吧。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "我|wo3",
+            "爱人|ai4 ren5",
+            "在|zai4",
+            "家|jia1",
+            "不|bu4",
+            "方便|fang1 bian4",
+            "我们|wo3 men5",
+            "在|zai4",
+            "公园|gong1 yuan2",
+            "门口|men2 kou3",
+            "见|jian4",
+            "吧|ba5"
+          ],
+          "spoken": "ye2 ye5/shuo1 : wo3/ai4 ren5/zai4/jia1 , bu4/fang1 bian4 , wo3 men5/zai4/gong1 yuan2/men2 kou3/jian4/ba5 .",
+          "de": "Opa sagte: Meine Frau ist zu Hause, das passt nicht. Treffen wir uns am Eingang des Parks.",
+          "lit": "Opa sagte: Meine Frau ist zu Hause, es ist nicht bequem, treffen wir uns am Parkeingang."
+        },
+        {
+          "id": "h5-st27-10",
+          "para": true,
+          "zh": "挂了电话，奶奶马上给派出所打了电话。",
+          "words": [
+            "挂|gua4",
+            "了|le5",
+            "电话|dian4 hua4",
+            "奶奶|nai3 nai5",
+            "马上|ma3 shang4",
+            "给|gei3",
+            "派出所|pai4 chu1 suo3",
+            "打|da3",
+            "了|le5",
+            "电话|dian4 hua4"
+          ],
+          "spoken": "gua4/le5/dian4 hua4 , nai3 nai5/ma3 shang4/gei3/pai4 chu1 suo2/da3/le5/dian4 hua4 .",
+          "de": "Kaum hatte er aufgelegt, rief Oma sofort bei der Polizeiwache an.",
+          "lit": "Nachdem das Telefon aufgelegt war, rief Oma sofort die Polizeiwache an."
+        },
+        {
+          "id": "h5-st27-11",
+          "zh": "星期四下午三点，爷爷提着一个旧包，一个人坐在公园门口。",
+          "words": [
+            "星期|xing1 qi1",
+            "四|si4",
+            "下午|xia4 wu3",
+            "三|san1",
+            "点|dian3",
+            "爷爷|ye2 ye5",
+            "提|ti2",
+            "着|zhe5",
+            "一|yi1",
+            "个|ge4",
+            "旧|jiu4",
+            "包|bao1",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "坐|zuo4",
+            "在|zai4",
+            "公园|gong1 yuan2",
+            "门口|men2 kou3"
+          ],
+          "spoken": "xing1 qi1/si4/xia4 wu3/san1/dian3 , ye2 ye5/ti2/zhe5/yi2/ge5/jiu4/bao1 , yi2/ge5/ren2/zuo4/zai4/gong1 yuan2/men2 kou3 .",
+          "de": "Am Donnerstag um drei Uhr nachmittags saß Opa mit einer alten Tasche allein am Eingang des Parks.",
+          "lit": "Donnerstagnachmittag um drei saß Opa, eine alte Tasche tragend, allein am Parkeingang."
+        },
+        {
+          "id": "h5-st27-12",
+          "zh": "包里没有钱，只有几张旧报纸。",
+          "words": [
+            "包|bao1",
+            "里|li3",
+            "没有|mei2 you3",
+            "钱|qian2",
+            "只有|zhi3 you3",
+            "几|ji3",
+            "张|zhang1",
+            "旧|jiu4",
+            "报纸|bao4 zhi3"
+          ],
+          "spoken": "bao1/li5/mei2 you3/qian2 , zhi2 you2/ji3/zhang1/jiu4/bao4 zhi3 .",
+          "de": "In der Tasche war kein Geld, nur ein paar alte Zeitungen.",
+          "lit": "In der Tasche gab es kein Geld, nur ein paar alte Zeitungen."
+        },
+        {
+          "id": "h5-st27-13",
+          "zh": "附近有几个跑步的人和一个看报纸的人，其实他们都是警察。",
+          "words": [
+            "附近|fu4 jin4",
+            "有|you3",
+            "几|ji3",
+            "个|ge4",
+            "跑步|pao3 bu4",
+            "的|de5",
+            "人|ren2",
+            "和|he2",
+            "一|yi1",
+            "个|ge4",
+            "看|kan4",
+            "报纸|bao4 zhi3",
+            "的|de5",
+            "人|ren2",
+            "其实|qi2 shi2",
+            "他们|ta1 men5",
+            "都|dou1",
+            "是|shi4",
+            "警察|jing3 cha2"
+          ],
+          "spoken": "fu4 jin4/you2/ji3/ge5/pao3 bu4/de5/ren2/he2/yi2/ge5/kan4/bao4 zhi3/de5/ren2 , qi2 shi2/ta1 men5/dou1/shi4/jing3 cha2 .",
+          "de": "In der Nähe waren ein paar Jogger und jemand, der Zeitung las. In Wahrheit waren sie alle Polizisten.",
+          "lit": "In der Nähe gab es ein paar Menschen, die liefen, und einen Menschen, der Zeitung las, in Wirklichkeit waren sie alle Polizisten."
+        },
+        {
+          "id": "h5-st27-14",
+          "para": true,
+          "zh": "过了一会儿，一个二十多岁的男人走了过来，表面上很客气，还叫了一声爷爷。",
+          "words": [
+            "过|guo4",
+            "了|le5",
+            "一会儿|yi2 hui4 r5",
+            "一|yi1",
+            "个|ge4",
+            "二|er4",
+            "十|shi2",
+            "多|duo1",
+            "岁|sui4",
+            "的|de5",
+            "男人|nan2 ren2",
+            "走|zou3",
+            "了|le5",
+            "过来|guo4 lai2",
+            "表面|biao3 mian4",
+            "上|shang4",
+            "很|hen3",
+            "客气|ke4 qi5",
+            "还|hai2",
+            "叫|jiao4",
+            "了|le5",
+            "一|yi1",
+            "声|sheng1",
+            "爷爷|ye2 ye5"
+          ],
+          "spoken": "guo4/le5/yi2 hui4 r5 , yi2/ge5/er4/shi2/duo1/sui4/de5/nan2 ren2/zou3/le5/guo4 lai5 , biao3 mian4/shang4/hen3/ke4 qi5 , hai2/jiao4/le5/yi4/sheng1/ye2 ye5 .",
+          "de": "Nach einer Weile kam ein Mann Anfang zwanzig herüber, nach außen hin sehr höflich, und sagte sogar „Opa“ zu ihm.",
+          "lit": "Nach einer Weile kam ein Mann von über zwanzig Jahren herüber, an der Oberfläche sehr höflich, er rief sogar einmal „Opa“."
+        },
+        {
+          "id": "h5-st27-15",
+          "zh": "他刚拿起包，旁边的警察就迅速冲了上去。",
+          "words": [
+            "他|ta1",
+            "刚|gang1",
+            "拿|na2",
+            "起|qi3",
+            "包|bao1",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "警察|jing3 cha2",
+            "就|jiu4",
+            "迅速|xun4 su4",
+            "冲|chong1",
+            "了|le5",
+            "上去|shang4 qu4"
+          ],
+          "spoken": "ta1/gang1/na2/qi3/bao1 , pang2 bian1/de5/jing3 cha2/jiu4/xun4 su4/chong1/le5/shang4 qu5 .",
+          "de": "Kaum hatte er die Tasche genommen, stürzten die Polizisten blitzschnell auf ihn zu.",
+          "lit": "Er hatte die Tasche gerade aufgenommen, da stürmten die Polizisten daneben schnell hinauf."
+        },
+        {
+          "id": "h5-st27-16",
+          "zh": "那个男人想跑，可是已经来不及了。",
+          "words": [
+            "那个|na4 ge5",
+            "男人|nan2 ren2",
+            "想|xiang3",
+            "跑|pao3",
+            "可是|ke3 shi4",
+            "已经|yi3 jing1",
+            "来不及|lai2 bu5 ji2",
+            "了|le5"
+          ],
+          "spoken": "na4 ge5/nan2 ren2/xiang2/pao3 , ke3 shi4/yi3 jing1/lai2 bu5 ji2/le5 .",
+          "de": "Der Mann wollte weglaufen, aber es war schon zu spät.",
+          "lit": "Jener Mann wollte laufen, aber es war schon zu spät."
+        },
+        {
+          "id": "h5-st27-17",
+          "para": true,
+          "zh": "后来警察说，他只是那伙人里来拿钱的，他们已经用这种手段骗了好几个老人。",
+          "words": [
+            "后来|hou4 lai2",
+            "警察|jing3 cha2",
+            "说|shuo1",
+            "他|ta1",
+            "只是|zhi3 shi4",
+            "那|na4",
+            "伙|huo3",
+            "人|ren2",
+            "里|li3",
+            "来|lai2",
+            "拿|na2",
+            "钱|qian2",
+            "的|de5",
+            "他们|ta1 men5",
+            "已经|yi3 jing1",
+            "用|yong4",
+            "这|zhe4",
+            "种|zhong3",
+            "手段|shou3 duan4",
+            "骗|pian4",
+            "了|le5",
+            "好|hao3",
+            "几|ji3",
+            "个|ge4",
+            "老人|lao3 ren2"
+          ],
+          "spoken": "hou4 lai2/jing3 cha2/shuo1 , ta1/zhi3 shi4/na4/huo3/ren2/li3/lai2/na2/qian2/de5 , ta1 men5/yi3 jing1/yong4/zhe4/zhong2/shou3 duan4/pian4/le5/hao2/ji3/ge5/lao3 ren2 .",
+          "de": "Später sagte die Polizei, er hole für die Bande nur das Geld ab; sie hätten mit diesem Trick schon mehrere alte Leute betrogen.",
+          "lit": "Später sagte die Polizei, er sei nur der aus jener Bande, der das Geld holen kommt, sie hätten schon mit dieser Art Mittel ziemlich viele alte Menschen betrogen."
+        },
+        {
+          "id": "h5-st27-18",
+          "zh": "一位警察笑着说：您演得真好，比我们的人演得还好！",
+          "words": [
+            "一|yi1",
+            "位|wei4",
+            "警察|jing3 cha2",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "您|nin2",
+            "演|yan3",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3",
+            "比|bi3",
+            "我们|wo3 men5",
+            "的|de5",
+            "人|ren2",
+            "演|yan3",
+            "得|de5",
+            "还|hai2",
+            "好|hao3"
+          ],
+          "spoken": "yi2/wei4/jing3 cha2/xiao4/zhe5/shuo1 : nin2/yan3/de5/zhen1/hao3 , bi2/wo3 men5/de5/ren2/yan3/de5/hai2/hao3 !",
+          "de": "Ein Polizist sagte lachend: Sie haben wirklich gut gespielt, sogar besser als unsere Leute!",
+          "lit": "Ein Polizist sagte lachend: Sie spielen wirklich gut, Sie spielen noch besser als unsere Leute!"
+        },
+        {
+          "id": "h5-st27-19",
+          "zh": "爷爷说：我早就说过，我会演戏。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "我|wo3",
+            "早|zao3",
+            "就|jiu4",
+            "说|shuo1",
+            "过|guo5",
+            "我|wo3",
+            "会|hui4",
+            "演|yan3",
+            "戏|xi4"
+          ],
+          "spoken": "ye2 ye5/shuo1 : wo2/zao3/jiu4/shuo1/guo5 , wo3/hui4/yan3/xi4 .",
+          "de": "Opa sagte: Ich habe doch schon immer gesagt, dass ich Theater spielen kann.",
+          "lit": "Opa sagte: Ich habe längst gesagt, ich kann Theater spielen."
+        },
+        {
+          "id": "h5-st27-20",
+          "zh": "晚上，他给在云南的欣怡打电话，第一句就说：爷爷今天当了一回警察！",
+          "words": [
+            "晚上|wan3 shang5",
+            "他|ta1",
+            "给|gei3",
+            "在|zai4",
+            "云南|yun2 nan2",
+            "的|de5",
+            "欣怡|xin1 yi2",
+            "打电话|da3 dian4 hua4",
+            "第|di4",
+            "一|yi1",
+            "句|ju4",
+            "就|jiu4",
+            "说|shuo1",
+            "爷爷|ye2 ye5",
+            "今天|jin1 tian1",
+            "当|dang1",
+            "了|le5",
+            "一|yi1",
+            "回|hui2",
+            "警察|jing3 cha2"
+          ],
+          "spoken": "wan3 shang5 , ta1/gei3/zai4/yun2 nan2/de5/xin1 yi2/da3 dian4 hua4 , di4/yi1/ju4/jiu4/shuo1 : ye2 ye5/jin1 tian1/dang1/le5/yi4/hui2/jing3 cha2 !",
+          "de": "Abends rief er Xinyi in Yunnan an, und gleich als Erstes sagte er: Opa war heute einmal Polizist!",
+          "lit": "Abends rief er Xinyi an, die in Yunnan ist, und als Erstes sagte er: Opa war heute einmal Polizist!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was wollte der Anrufer am Mittwoch wissen?",
+          "options": [
+            "warum Opa am Montag kein Geld überwiesen hatte",
+            "wo Haoran wohnt",
+            "wann Oma nach Hause kommt"
+          ],
+          "answer": 0,
+          "at": "h5-st27-02"
+        },
+        {
+          "q": "Was erzählte Opa über seine Ersparnisse?",
+          "options": [
+            "Er habe sie abgehoben und unter dem Bett versteckt.",
+            "Er habe sie Xinyi gegeben.",
+            "Er habe sie schon überwiesen."
+          ],
+          "answer": 0,
+          "at": "h5-st27-07",
+          "from": "h5-st27-05"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st27-04",
+          "at": "h5-st27-09",
+          "q": {
+            "id": "h5-st27-q1",
+            "zh": "星期三的电话里，爷爷做了什么？",
+            "words": [
+              "星期|xing1 qi1",
+              "三|san1",
+              "的|de5",
+              "电话|dian4 hua4",
+              "里|li3",
+              "爷爷|ye2 ye5",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xing1 qi1/san1/de5/dian4 hua4/li3 , ye2 ye5/zuo4/le5/shen2 me5 ?",
+            "de": "Was tat Opa in dem Anruf am Mittwoch?"
+          },
+          "options": [
+            {
+              "id": "h5-st27-q1a",
+              "zh": "他故意说钱在家里，请那个人来拿。",
+              "words": [
+                "他|ta1",
+                "故意|gu4 yi4",
+                "说|shuo1",
+                "钱|qian2",
+                "在|zai4",
+                "家|jia1",
+                "里|li3",
+                "请|qing3",
+                "那个|na4 ge5",
+                "人|ren2",
+                "来|lai2",
+                "拿|na2"
+              ],
+              "spoken": "ta1/gu4 yi4/shuo1/qian2/zai4/jia1/li5 , qing3/na4 ge5/ren2/lai2/na2 .",
+              "de": "Er behauptete absichtlich, das Geld sei zu Hause, und ließ den Mann es holen."
+            },
+            {
+              "id": "h5-st27-q1b",
+              "zh": "他马上把钱都转了。",
+              "words": [
+                "他|ta1",
+                "马上|ma3 shang4",
+                "把|ba3",
+                "钱|qian2",
+                "都|dou1",
+                "转|zhuan3",
+                "了|le5"
+              ],
+              "spoken": "ta1/ma3 shang4/ba3/qian2/dou1/zhuan3/le5 .",
+              "de": "Er überwies sofort das ganze Geld."
+            },
+            {
+              "id": "h5-st27-q1c",
+              "zh": "他什么也没说，就挂了电话。",
+              "words": [
+                "他|ta1",
+                "什么|shen2 me5",
+                "也|ye3",
+                "没|mei2",
+                "说|shuo1",
+                "就|jiu4",
+                "挂|gua4",
+                "了|le5",
+                "电话|dian4 hua4"
+              ],
+              "spoken": "ta1/shen2 me5/ye3/mei2/shuo1 , jiu4/gua4/le5/dian4 hua4 .",
+              "de": "Er sagte gar nichts und legte auf."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer rief die Polizeiwache an?",
+          "options": [
+            "Oma",
+            "Opa",
+            "Haoran"
+          ],
+          "answer": 0,
+          "at": "h5-st27-10"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st27-12",
+          "q": {
+            "id": "h5-st27-q2",
+            "zh": "爷爷的包里有什么？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "的|de5",
+              "包|bao1",
+              "里|li3",
+              "有|you3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ye2 ye5/de5/bao1/li5/you3/shen2 me5 ?",
+            "de": "Was war in Opas Tasche?"
+          },
+          "options": [
+            {
+              "id": "h5-st27-q2a",
+              "zh": "几张旧报纸。",
+              "words": [
+                "几|ji3",
+                "张|zhang1",
+                "旧|jiu4",
+                "报纸|bao4 zhi3"
+              ],
+              "spoken": "ji3/zhang1/jiu4/bao4 zhi3 .",
+              "de": "Ein paar alte Zeitungen."
+            },
+            {
+              "id": "h5-st27-q2b",
+              "zh": "二十万块钱。",
+              "words": [
+                "二|er4",
+                "十|shi2",
+                "万|wan4",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "er4/shi2/wan4/kuai4/qian2 .",
+              "de": "Zweihunderttausend Yuan."
+            },
+            {
+              "id": "h5-st27-q2c",
+              "zh": "银行卡和身份证。",
+              "words": [
+                "银行卡|yin2 hang2 ka3",
+                "和|he2",
+                "身份证|shen1 fen4 zheng4"
+              ],
+              "spoken": "yin2 hang2 ka3/he2/shen1 fen4 zheng4 .",
+              "de": "Bankkarte und Ausweis."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer waren die Leute in der Nähe des Parkeingangs?",
+          "options": [
+            "Polizisten",
+            "Opas Nachbarn",
+            "Haorans Freunde"
+          ],
+          "answer": 0,
+          "at": "h5-st27-13"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st27-15",
+          "gap": 9,
+          "wrong": [
+            "表面|biao3 mian4",
+            "私人|si1 ren2"
+          ]
+        },
+        {
+          "q": "Was erfuhr man später über den jungen Mann?",
+          "options": [
+            "Er holte für die Bande nur das Geld ab.",
+            "Er war ein echter Polizist.",
+            "Er war Xiaoyus Kollege."
+          ],
+          "answer": 0,
+          "at": "h5-st27-17"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st27-20",
+          "q": {
+            "id": "h5-st27-q3",
+            "zh": "晚上爷爷给谁打了电话？",
+            "words": [
+              "晚上|wan3 shang5",
+              "爷爷|ye2 ye5",
+              "给|gei3",
+              "谁|shei2",
+              "打|da3",
+              "了|le5",
+              "电话|dian4 hua4"
+            ],
+            "spoken": "wan3 shang5/ye2 ye5/gei3/shei2/da3/le5/dian4 hua4 ?",
+            "de": "Wen rief Opa am Abend an?"
+          },
+          "options": [
+            {
+              "id": "h5-st27-q3a",
+              "zh": "欣怡。",
+              "words": [
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "xin1 yi2 .",
+              "de": "Xinyi."
+            },
+            {
+              "id": "h5-st27-q3b",
+              "zh": "那个男人。",
+              "words": [
+                "那个|na4 ge5",
+                "男人|nan2 ren2"
+              ],
+              "spoken": "na4 ge5/nan2 ren2 .",
+              "de": "Den Mann."
+            },
+            {
+              "id": "h5-st27-q3c",
+              "zh": "银行的小姐。",
+              "words": [
+                "银行|yin2 hang2",
+                "的|de5",
+                "小姐|xiao3 jie3"
+              ],
+              "spoken": "yin2 hang2/de5/xiao2 jie3 .",
+              "de": "Die junge Frau von der Bank."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "骗|pian4",
+            "手段|shou3 duan4",
+            "藏|cang2",
+            "表面|biao3 mian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -27724,6 +28494,538 @@
             "机构|ji1 gou4",
             "报名|bao4 ming2",
             "费用|fei4 yong5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st47",
+      "title": "Eine seltsame Nachricht",
+      "scene": "Kurz vor dem Anruf bekommt Opa eine SMS, die angeblich von seiner Bank kommt.",
+      "speakers": {},
+      "form": "nachricht",
+      "sender": {
+        "name": "银行",
+        "de": "die „Bank“"
+      },
+      "lines": [
+        {
+          "id": "h5-st47-01",
+          "zh": "尊敬的客户：您好！这里是您的银行。",
+          "words": [
+            "尊敬|zun1 jing4",
+            "的|de5",
+            "客户|ke4 hu4",
+            "您|nin2",
+            "好|hao3",
+            "这里|zhe4 li3",
+            "是|shi4",
+            "您|nin2",
+            "的|de5",
+            "银行|yin2 hang2"
+          ],
+          "spoken": "zun1 jing4/de5/ke4 hu4 : nin2/hao3 ! zhe4 li5/shi4/nin2/de5/yin2 hang2 .",
+          "de": "Sehr geehrter Kunde, guten Tag! Hier ist Ihre Bank.",
+          "lit": "Geehrter Kunde: Guten Tag! Hier ist Ihre Bank."
+        },
+        {
+          "id": "h5-st47-02",
+          "zh": "我们发现，最近有人用您的身份证办了一张信用卡。",
+          "words": [
+            "我们|wo3 men5",
+            "发现|fa1 xian4",
+            "最近|zui4 jin4",
+            "有|you3",
+            "人|ren2",
+            "用|yong4",
+            "您|nin2",
+            "的|de5",
+            "身份证|shen1 fen4 zheng4",
+            "办|ban4",
+            "了|le5",
+            "一|yi1",
+            "张|zhang1",
+            "信用卡|xin4 yong4 ka3"
+          ],
+          "spoken": "wo3 men5/fa1 xian4 , zui4 jin4/you3/ren2/yong4/nin2/de5/shen1 fen4 zheng4/ban4/le5/yi4/zhang1/xin4 yong4 ka3 .",
+          "de": "Wir haben festgestellt, dass vor Kurzem jemand mit Ihrem Ausweis eine Kreditkarte beantragt hat.",
+          "lit": "Wir haben entdeckt, dass in letzter Zeit jemand mit Ihrem Personalausweis eine Kreditkarte gemacht hat."
+        },
+        {
+          "id": "h5-st47-03",
+          "zh": "这张卡一共花了三万八千元，到今天一直没有还。",
+          "words": [
+            "这|zhe4",
+            "张|zhang1",
+            "卡|ka3",
+            "一共|yi2 gong4",
+            "花|hua1",
+            "了|le5",
+            "三|san1",
+            "万|wan4",
+            "八|ba1",
+            "千|qian1",
+            "元|yuan2",
+            "到|dao4",
+            "今天|jin1 tian1",
+            "一直|yi4 zhi2",
+            "没有|mei2 you3",
+            "还|huan2"
+          ],
+          "spoken": "zhe4/zhang1/ka3/yi2 gong4/hua1/le5/san1/wan4/ba1/qian1/yuan2 , dao4/jin1 tian1/yi4 zhi2/mei2 you3/huan2 .",
+          "de": "Mit dieser Karte wurden insgesamt 38.000 Yuan ausgegeben, und bis heute wurde nichts zurückgezahlt.",
+          "lit": "Diese Karte hat insgesamt dreißigachttausend Yuan ausgegeben, bis heute ist sie die ganze Zeit nicht zurückgezahlt."
+        },
+        {
+          "id": "h5-st47-04",
+          "para": true,
+          "zh": "这件事和您的账户相关。如果今天不处理，您的信用就会出问题。",
+          "words": [
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "和|he2",
+            "您|nin2",
+            "的|de5",
+            "账户|zhang4 hu4",
+            "相关|xiang1 guan1",
+            "如果|ru2 guo3",
+            "今天|jin1 tian1",
+            "不|bu4",
+            "处理|chu3 li3",
+            "您|nin2",
+            "的|de5",
+            "信用|xin4 yong4",
+            "就|jiu4",
+            "会|hui4",
+            "出|chu1",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "zhe4/jian4/shi4/he2/nin2/de5/zhang4 hu4/xiang1 guan1 . ru2 guo3/jin1 tian1/bu4/chu2 li3 , nin2/de5/xin4 yong4/jiu4/hui4/chu1/wen4 ti2 .",
+          "de": "Die Sache betrifft Ihr Konto. Wenn sie heute nicht geklärt wird, bekommt Ihre Kreditwürdigkeit Probleme.",
+          "lit": "Diese Sache hängt mit Ihrem Konto zusammen. Wenn man sie heute nicht erledigt, bekommt Ihre Kreditwürdigkeit Probleme."
+        },
+        {
+          "id": "h5-st47-05",
+          "zh": "以后您在银行存钱、取钱都会很麻烦，您的存款也可能不安全了。",
+          "words": [
+            "以后|yi3 hou4",
+            "您|nin2",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "存|cun2",
+            "钱|qian2",
+            "取|qu3",
+            "钱|qian2",
+            "都|dou1",
+            "会|hui4",
+            "很|hen3",
+            "麻烦|ma2 fan5",
+            "您|nin2",
+            "的|de5",
+            "存款|cun2 kuan3",
+            "也|ye3",
+            "可能|ke3 neng2",
+            "不|bu4",
+            "安全|an1 quan2",
+            "了|le5"
+          ],
+          "spoken": "yi3 hou4/nin2/zai4/yin2 hang2/cun2/qian2 , qu3/qian2/dou1/hui4/hen3/ma2 fan5 , nin2/de5/cun2 kuan2/ye2/ke3 neng2/bu4/an1 quan2/le5 .",
+          "de": "Künftig wird es sehr umständlich, bei der Bank Geld einzuzahlen oder abzuheben, und Ihre Ersparnisse sind womöglich nicht mehr sicher.",
+          "lit": "Künftig wird es sehr mühsam, wenn Sie bei der Bank Geld einzahlen und abheben, Ihre Ersparnisse sind vielleicht auch nicht mehr sicher."
+        },
+        {
+          "id": "h5-st47-06",
+          "zh": "请您不要着急，我们一定会帮您解决。",
+          "words": [
+            "请|qing3",
+            "您|nin2",
+            "不要|bu2 yao4",
+            "着急|zhao2 ji2",
+            "我们|wo3 men5",
+            "一定|yi2 ding4",
+            "会|hui4",
+            "帮|bang1",
+            "您|nin2",
+            "解决|jie3 jue2"
+          ],
+          "spoken": "qing3/nin2/bu2 yao4/zhao2 ji2 , wo3 men5/yi2 ding4/hui4/bang1/nin2/jie3 jue2 .",
+          "de": "Bitte bleiben Sie ruhig, wir helfen Ihnen ganz sicher, das zu klären.",
+          "lit": "Bitte werden Sie nicht unruhig, wir werden Ihnen bestimmt helfen, es zu lösen."
+        },
+        {
+          "id": "h5-st47-07",
+          "para": true,
+          "zh": "今天上午我们会给您打电话，请您一定要接。",
+          "words": [
+            "今天|jin1 tian1",
+            "上午|shang4 wu3",
+            "我们|wo3 men5",
+            "会|hui4",
+            "给|gei3",
+            "您|nin2",
+            "打电话|da3 dian4 hua4",
+            "请|qing3",
+            "您|nin2",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "接|jie1"
+          ],
+          "spoken": "jin1 tian1/shang4 wu2/wo3 men5/hui4/gei3/nin2/da3 dian4 hua4 , qing3/nin2/yi2 ding4/yao4/jie1 .",
+          "de": "Heute Vormittag rufen wir Sie an. Bitte gehen Sie unbedingt ran.",
+          "lit": "Heute Vormittag werden wir Sie anrufen, bitte nehmen Sie unbedingt ab."
+        },
+        {
+          "id": "h5-st47-08",
+          "zh": "为了确认您的身份，电话里会请您说出身份证号码。",
+          "words": [
+            "为了|wei4 le5",
+            "确认|que4 ren4",
+            "您|nin2",
+            "的|de5",
+            "身份|shen1 fen4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "会|hui4",
+            "请|qing3",
+            "您|nin2",
+            "说|shuo1",
+            "出|chu1",
+            "身份证|shen1 fen4 zheng4",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "wei4 le5/que4 ren4/nin2/de5/shen1 fen4 , dian4 hua4/li3/hui4/qing3/nin2/shuo1/chu1/shen1 fen4 zheng4/hao4 ma3 .",
+          "de": "Um Ihre Identität zu bestätigen, werden Sie am Telefon gebeten, Ihre Ausweisnummer zu nennen.",
+          "lit": "Um Ihre Identität zu bestätigen, wird man Sie im Telefon bitten, die Ausweisnummer auszusprechen."
+        },
+        {
+          "id": "h5-st47-09",
+          "zh": "这件事请不要告诉家里人，也不要去银行问，不然处理起来会更慢。",
+          "words": [
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "请|qing3",
+            "不要|bu2 yao4",
+            "告诉|gao4 su5",
+            "家|jia1",
+            "里|li3",
+            "人|ren2",
+            "也|ye3",
+            "不要|bu2 yao4",
+            "去|qu4",
+            "银行|yin2 hang2",
+            "问|wen4",
+            "不然|bu4 ran2",
+            "处理|chu3 li3",
+            "起来|qi3 lai2",
+            "会|hui4",
+            "更|geng4",
+            "慢|man4"
+          ],
+          "spoken": "zhe4/jian4/shi4/qing3/bu2 yao4/gao4 su5/jia1/li5/ren2 , ye3/bu2 yao4/qu4/yin2 hang2/wen4 , bu4 ran2/chu2 li2/qi3 lai5/hui4/geng4/man4 .",
+          "de": "Bitte erzählen Sie Ihrer Familie nichts davon und fragen Sie auch nicht in der Bank nach, sonst dauert die Bearbeitung länger.",
+          "lit": "Diese Sache sagen Sie bitte nicht den Leuten zu Hause, gehen Sie auch nicht zur Bank fragen, sonst wird die Bearbeitung langsamer."
+        },
+        {
+          "id": "h5-st47-10",
+          "para": true,
+          "zh": "请您尽快配合，谢谢！",
+          "words": [
+            "请|qing3",
+            "您|nin2",
+            "尽快|jin3 kuai4",
+            "配合|pei4 he2",
+            "谢谢|xie4 xie5"
+          ],
+          "spoken": "qing3/nin2/jin3 kuai4/pei4 he2 , xie4 xie5 !",
+          "de": "Bitte wirken Sie so bald wie möglich mit. Vielen Dank!",
+          "lit": "Bitte arbeiten Sie möglichst schnell mit, danke!"
+        },
+        {
+          "id": "h5-st47-11",
+          "zh": "这条短信不用回复。",
+          "words": [
+            "这|zhe4",
+            "条|tiao2",
+            "短信|duan3 xin4",
+            "不用|bu2 yong4",
+            "回复|hui2 fu4"
+          ],
+          "spoken": "zhe4/tiao2/duan3 xin4/bu2 yong4/hui2 fu4 .",
+          "de": "Auf diese SMS müssen Sie nicht antworten.",
+          "lit": "Diese SMS braucht man nicht zu beantworten."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Von wem kommt die SMS angeblich?",
+          "options": [
+            "von Opas Bank",
+            "von der Polizei",
+            "von Xinyis Mutter"
+          ],
+          "answer": 0,
+          "at": "h5-st47-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st47-02",
+          "q": {
+            "id": "h5-st47-q1",
+            "zh": "有人用爷爷的身份证做了什么？",
+            "words": [
+              "有|you3",
+              "人|ren2",
+              "用|yong4",
+              "爷爷|ye2 ye5",
+              "的|de5",
+              "身份证|shen1 fen4 zheng4",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "you3/ren2/yong4/ye2 ye5/de5/shen1 fen4 zheng4/zuo4/le5/shen2 me5 ?",
+            "de": "Was hat jemand angeblich mit Opas Ausweis gemacht?"
+          },
+          "options": [
+            {
+              "id": "h5-st47-q1a",
+              "zh": "办了一张信用卡。",
+              "words": [
+                "办|ban4",
+                "了|le5",
+                "一|yi1",
+                "张|zhang1",
+                "信用卡|xin4 yong4 ka3"
+              ],
+              "spoken": "ban4/le5/yi4/zhang1/xin4 yong4 ka3 .",
+              "de": "Er hat eine Kreditkarte beantragt."
+            },
+            {
+              "id": "h5-st47-q1b",
+              "zh": "买了一辆车。",
+              "words": [
+                "买|mai3",
+                "了|le5",
+                "一|yi1",
+                "辆|liang4",
+                "车|che1"
+              ],
+              "spoken": "mai3/le5/yi2/liang4/che1 .",
+              "de": "Er hat ein Auto gekauft."
+            },
+            {
+              "id": "h5-st47-q1c",
+              "zh": "去银行取了钱。",
+              "words": [
+                "去|qu4",
+                "银行|yin2 hang2",
+                "取|qu3",
+                "了|le5",
+                "钱|qian2"
+              ],
+              "spoken": "qu4/yin2 hang2/qu3/le5/qian2 .",
+              "de": "Er hat bei der Bank Geld abgehoben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel Geld soll mit der Karte ausgegeben worden sein?",
+          "options": [
+            "38.000 Yuan",
+            "3.800 Yuan",
+            "380.000 Yuan"
+          ],
+          "answer": 0,
+          "at": "h5-st47-03"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st47-04",
+          "gap": 7,
+          "wrong": [
+            "意外|yi4 wai4",
+            "请求|qing3 qiu2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st47-04",
+          "at": "h5-st47-06",
+          "q": {
+            "id": "h5-st47-q2",
+            "zh": "短信说，今天不处理会怎么样？",
+            "words": [
+              "短信|duan3 xin4",
+              "说|shuo1",
+              "今天|jin1 tian1",
+              "不|bu4",
+              "处理|chu3 li3",
+              "会|hui4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "duan3 xin4/shuo1 , jin1 tian1/bu4/chu2 li3/hui4/zen3 me5 yang4 ?",
+            "de": "Was passiert laut SMS, wenn die Sache heute nicht geklärt wird?"
+          },
+          "options": [
+            {
+              "id": "h5-st47-q2a",
+              "zh": "爷爷的信用会出问题，存款也可能不安全。",
+              "words": [
+                "爷爷|ye2 ye5",
+                "的|de5",
+                "信用|xin4 yong4",
+                "会|hui4",
+                "出|chu1",
+                "问题|wen4 ti2",
+                "存款|cun2 kuan3",
+                "也|ye3",
+                "可能|ke3 neng2",
+                "不|bu4",
+                "安全|an1 quan2"
+              ],
+              "spoken": "ye2 ye5/de5/xin4 yong4/hui4/chu1/wen4 ti2 , cun2 kuan2/ye2/ke3 neng2/bu4/an1 quan2 .",
+              "de": "Opas Kreditwürdigkeit bekommt Probleme, und die Ersparnisse sind womöglich nicht sicher."
+            },
+            {
+              "id": "h5-st47-q2b",
+              "zh": "银行会给爷爷送一张新卡。",
+              "words": [
+                "银行|yin2 hang2",
+                "会|hui4",
+                "给|gei3",
+                "爷爷|ye2 ye5",
+                "送|song4",
+                "一|yi1",
+                "张|zhang1",
+                "新|xin1",
+                "卡|ka3"
+              ],
+              "spoken": "yin2 hang2/hui4/gei3/ye2 ye5/song4/yi4/zhang1/xin1/ka3 .",
+              "de": "Die Bank schickt Opa eine neue Karte."
+            },
+            {
+              "id": "h5-st47-q2c",
+              "zh": "爷爷的身份证会丢。",
+              "words": [
+                "爷爷|ye2 ye5",
+                "的|de5",
+                "身份证|shen1 fen4 zheng4",
+                "会|hui4",
+                "丢|diu1"
+              ],
+              "spoken": "ye2 ye5/de5/shen1 fen4 zheng4/hui4/diu1 .",
+              "de": "Opas Ausweis geht verloren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kündigt die SMS für heute Vormittag an?",
+          "options": [
+            "einen Anruf",
+            "einen Besuch zu Hause",
+            "einen Brief"
+          ],
+          "answer": 0,
+          "at": "h5-st47-07"
+        },
+        {
+          "q": "Was soll Opa am Telefon nennen?",
+          "options": [
+            "seine Ausweisnummer",
+            "seinen Geburtstag",
+            "den Namen seiner Frau"
+          ],
+          "answer": 0,
+          "at": "h5-st47-08"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st47-09",
+          "q": {
+            "id": "h5-st47-q3",
+            "zh": "短信请爷爷别做什么？",
+            "words": [
+              "短信|duan3 xin4",
+              "请|qing3",
+              "爷爷|ye2 ye5",
+              "别|bie2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "duan3 xin4/qing3/ye2 ye5/bie2/zuo4/shen2 me5 ?",
+            "de": "Was soll Opa laut SMS nicht tun?"
+          },
+          "options": [
+            {
+              "id": "h5-st47-q3a",
+              "zh": "别告诉家里人，也别去银行问。",
+              "words": [
+                "别|bie2",
+                "告诉|gao4 su5",
+                "家|jia1",
+                "里|li3",
+                "人|ren2",
+                "也|ye3",
+                "别|bie2",
+                "去|qu4",
+                "银行|yin2 hang2",
+                "问|wen4"
+              ],
+              "spoken": "bie2/gao4 su5/jia1/li5/ren2 , ye3/bie2/qu4/yin2 hang2/wen4 .",
+              "de": "Nichts der Familie erzählen und nicht in der Bank nachfragen."
+            },
+            {
+              "id": "h5-st47-q3b",
+              "zh": "别接银行的电话。",
+              "words": [
+                "别|bie2",
+                "接|jie1",
+                "银行|yin2 hang2",
+                "的|de5",
+                "电话|dian4 hua4"
+              ],
+              "spoken": "bie2/jie1/yin2 hang2/de5/dian4 hua4 .",
+              "de": "Nicht an das Telefon gehen, wenn die Bank anruft."
+            },
+            {
+              "id": "h5-st47-q3c",
+              "zh": "别用信用卡。",
+              "words": [
+                "别|bie2",
+                "用|yong4",
+                "信用卡|xin4 yong4 ka3"
+              ],
+              "spoken": "bie2/yong4/xin4 yong4 ka3 .",
+              "de": "Die Kreditkarte nicht benutzen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie soll Opa auf die SMS antworten?",
+          "options": [
+            "gar nicht",
+            "mit seiner Ausweisnummer",
+            "mit „Danke“"
+          ],
+          "answer": 0,
+          "at": "h5-st47-11"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "账户|zhang4 hu4",
+            "存款|cun2 kuan3",
+            "信用|xin4 yong4",
+            "相关|xiang1 guan1"
           ]
         }
       ],
