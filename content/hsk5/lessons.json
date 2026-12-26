@@ -41754,6 +41754,1131 @@
           "after": "h5-pc31"
         }
       ]
+    },
+    {
+      "id": "h5-u32",
+      "title": "Das vierte Jahr",
+      "icon": "bell",
+      "goal": "Du lernst, auf ein Jahr zurückzublicken, über Erfahrungen und Glück zu sprechen und Wünsche für das neue Jahr zu formulieren.",
+      "teil": 2,
+      "lessons": [
+        {
+          "id": "h5-l150",
+          "title": "Das letzte Kalenderblatt",
+          "goal": "Du kannst über Aufräumen und Ausmisten sprechen, Dinge nach Menge und Gewicht beschreiben und Erinnerungen an früher erzählen.",
+          "scene": "Am 31. Dezember räumen Lena und Xinyi auf. Lena findet Fotos aus ihrer Zeit im Wohnheim.",
+          "kind": "neu",
+          "words": [
+            "日历|ri4 li4",
+            "宿舍|su4 she4",
+            "堆|dui1",
+            "其余|qi2 yu2",
+            "称|cheng1",
+            "安|an1",
+            "中心|zhong1 xin1"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l150-s01",
+            "h5-l150-s02",
+            "h5-l150-s03",
+            "h5-l150-s04",
+            "h5-l150-s05",
+            "h5-l150-s06",
+            "h5-l150-s07",
+            "h5-l150-s08",
+            "h5-l150-s11",
+            "h5-l150-s12",
+            "h5-l150-s13",
+            "h5-l150-s14",
+            "h5-l150-s15",
+            "h5-l150-s16",
+            "h5-l150-s19",
+            "h5-l150-s20",
+            "h5-l150-s21",
+            "h5-l150-s23",
+            "h5-l150-s24",
+            "h5-l150-s25",
+            "h5-l150-s38",
+            "h5-l150-s22",
+            "h5-l150-s28",
+            "h5-l150-s29",
+            "h5-l150-s30",
+            "h5-l150-s31",
+            "h5-l150-s34",
+            "h5-l150-s35",
+            "h5-l150-s36",
+            "h5-l150-s37"
+          ],
+          "practice": [
+            "h5-l150-s09",
+            "h5-l150-s17",
+            "h5-l150-s18",
+            "h5-l150-s26",
+            "h5-l150-s27",
+            "h5-l150-s32",
+            "h5-l150-s33",
+            "h5-l150-s10"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l150-v04",
+            "h5-l150-v05",
+            "h5-l150-v06",
+            "h5-l150-v10",
+            "h5-l150-v11",
+            "h5-l150-v12",
+            "h5-l150-v13",
+            "h5-l150-v01",
+            "h5-l150-v03",
+            "h5-l150-v07",
+            "h5-l150-v09",
+            "h5-l150-v02",
+            "h5-l150-v08"
+          ],
+          "write": [
+            "巨大|ju4 da4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l150-s11",
+              "gap": 4,
+              "wrong": [
+                "日历|ri4 li4",
+                "宿舍|su4 she4"
+              ]
+            },
+            {
+              "s": "h5-l150-s22",
+              "gap": 10,
+              "wrong": [
+                "宿舍|su4 she4",
+                "其余|qi2 yu2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "日历|ri4 li4",
+                "宿舍|su4 she4"
+              ],
+              "sentences": [
+                "h5-l150-s01",
+                "h5-l150-s02",
+                "h5-l150-s03",
+                "h5-l150-s04",
+                "h5-l150-s05",
+                "h5-l150-s06",
+                "h5-l150-s07",
+                "h5-l150-s08"
+              ],
+              "practice": [
+                "h5-l150-s09"
+              ]
+            },
+            {
+              "words": [
+                "堆|dui1",
+                "其余|qi2 yu2"
+              ],
+              "sentences": [
+                "h5-l150-s11",
+                "h5-l150-s12",
+                "h5-l150-s13",
+                "h5-l150-s14",
+                "h5-l150-s15",
+                "h5-l150-s16"
+              ],
+              "practice": [
+                "h5-l150-s17",
+                "h5-l150-s18"
+              ],
+              "variants": [
+                "h5-l150-v04",
+                "h5-l150-v05",
+                "h5-l150-v06"
+              ]
+            },
+            {
+              "words": [
+                "称|cheng1",
+                "安|an1"
+              ],
+              "sentences": [
+                "h5-l150-s19",
+                "h5-l150-s20",
+                "h5-l150-s21",
+                "h5-l150-s23",
+                "h5-l150-s24",
+                "h5-l150-s25",
+                "h5-l150-s38"
+              ],
+              "practice": [
+                "h5-l150-s26",
+                "h5-l150-s27"
+              ]
+            },
+            {
+              "words": [
+                "中心|zhong1 xin1"
+              ],
+              "sentences": [
+                "h5-l150-s22",
+                "h5-l150-s28",
+                "h5-l150-s29",
+                "h5-l150-s30",
+                "h5-l150-s31"
+              ],
+              "practice": [
+                "h5-l150-s32",
+                "h5-l150-s33"
+              ],
+              "variants": [
+                "h5-l150-v10",
+                "h5-l150-v11"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l150-s34",
+                "h5-l150-s35",
+                "h5-l150-s36",
+                "h5-l150-s37"
+              ],
+              "practice": [
+                "h5-l150-s10"
+              ],
+              "variants": [
+                "h5-l150-v12",
+                "h5-l150-v13",
+                "h5-l150-v01",
+                "h5-l150-v03",
+                "h5-l150-v07",
+                "h5-l150-v09",
+                "h5-l150-v02",
+                "h5-l150-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l151",
+          "title": "Was das Jahr gebracht hat",
+          "goal": "Du kannst auf ein Jahr zurückblicken, Erfahrungen und Fortschritte beschreiben und mit 没有 … 就没有 … sagen, wem du etwas verdankst.",
+          "scene": "Lena schaut zurück: was sie erlebt und gelernt hat.",
+          "kind": "neu",
+          "words": [
+            "收获|shou1 huo4",
+            "体会|ti3 hui4",
+            "体验|ti3 yan4",
+            "无数|wu2 shu4",
+            "明显|ming2 xian3",
+            "自身|zi4 shen1",
+            "近年来|jin4 nian2 lai2"
+          ],
+          "grammar": [
+            "h5-g930"
+          ],
+          "sentences": [
+            "h5-l151-s01",
+            "h5-l151-s02",
+            "h5-l151-s03",
+            "h5-l151-s04",
+            "h5-l151-s05",
+            "h5-l151-s06",
+            "h5-l151-s09",
+            "h5-l151-s38",
+            "h5-l151-s10",
+            "h5-l151-s11",
+            "h5-l151-s12",
+            "h5-l151-s13",
+            "h5-l151-s14",
+            "h5-l151-s16",
+            "h5-l151-s17",
+            "h5-l151-s18",
+            "h5-l151-s19",
+            "h5-l151-s20",
+            "h5-l151-s21",
+            "h5-l151-s24",
+            "h5-l151-s25",
+            "h5-l151-s26",
+            "h5-l151-s27",
+            "h5-l151-s28",
+            "h5-l151-s29",
+            "h5-l151-s31",
+            "h5-l151-s34",
+            "h5-l151-s35",
+            "h5-l151-s36",
+            "h5-l151-s37"
+          ],
+          "practice": [
+            "h5-l151-s07",
+            "h5-l151-s08",
+            "h5-l151-s15",
+            "h5-l151-s30",
+            "h5-l151-s22",
+            "h5-l151-s23",
+            "h5-l151-s32",
+            "h5-l151-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l151-v01",
+            "h5-l151-v02",
+            "h5-l151-v05",
+            "h5-l151-v06",
+            "h5-l151-v09",
+            "h5-l151-v03",
+            "h5-l151-v07",
+            "h5-l151-v04",
+            "h5-l151-v08"
+          ],
+          "write": [
+            "伟大|wei3 da4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l151-s02",
+              "gap": 6,
+              "wrong": [
+                "日历|ri4 li4",
+                "宿舍|su4 she4"
+              ]
+            },
+            {
+              "s": "h5-l151-s16",
+              "gap": 3,
+              "wrong": [
+                "无数|wu2 shu4",
+                "其余|qi2 yu2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "收获|shou1 huo4",
+                "体会|ti3 hui4"
+              ],
+              "sentences": [
+                "h5-l151-s01",
+                "h5-l151-s02",
+                "h5-l151-s03",
+                "h5-l151-s04",
+                "h5-l151-s05",
+                "h5-l151-s06"
+              ],
+              "practice": [
+                "h5-l151-s07",
+                "h5-l151-s08"
+              ],
+              "variants": [
+                "h5-l151-v01",
+                "h5-l151-v02"
+              ]
+            },
+            {
+              "words": [
+                "体验|ti3 yan4",
+                "无数|wu2 shu4"
+              ],
+              "sentences": [
+                "h5-l151-s09",
+                "h5-l151-s38",
+                "h5-l151-s10",
+                "h5-l151-s11",
+                "h5-l151-s12",
+                "h5-l151-s13",
+                "h5-l151-s14"
+              ],
+              "practice": [
+                "h5-l151-s15",
+                "h5-l151-s30"
+              ]
+            },
+            {
+              "words": [
+                "明显|ming2 xian3",
+                "自身|zi4 shen1"
+              ],
+              "sentences": [
+                "h5-l151-s16",
+                "h5-l151-s17",
+                "h5-l151-s18",
+                "h5-l151-s19",
+                "h5-l151-s20",
+                "h5-l151-s21"
+              ],
+              "practice": [
+                "h5-l151-s22",
+                "h5-l151-s23"
+              ],
+              "variants": [
+                "h5-l151-v05",
+                "h5-l151-v06"
+              ]
+            },
+            {
+              "words": [
+                "近年来|jin4 nian2 lai2"
+              ],
+              "grammar": [
+                "h5-g930"
+              ],
+              "sentences": [
+                "h5-l151-s24",
+                "h5-l151-s25",
+                "h5-l151-s26",
+                "h5-l151-s27",
+                "h5-l151-s28",
+                "h5-l151-s29",
+                "h5-l151-s31"
+              ],
+              "practice": [
+                "h5-l151-s32",
+                "h5-l151-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l151-s34",
+                "h5-l151-s35",
+                "h5-l151-s36",
+                "h5-l151-s37"
+              ],
+              "variants": [
+                "h5-l151-v09",
+                "h5-l151-v03",
+                "h5-l151-v07",
+                "h5-l151-v04",
+                "h5-l151-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv32",
+          "title": "Ein Jahr in Zahlen",
+          "goal": "Du spielst Lena und erzählst mit deinen Freunden, was das Jahr in Zahlen gebracht hat.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l152",
+          "title": "Die Zusage",
+          "goal": "Du kannst über Warten, Glück und Erfolg sprechen, gute Wünsche ausdrücken und 曾经 und 已经 unterscheiden.",
+          "scene": "Kurz vor Mitternacht kommt Xinyis Zusage aus Hamburg.",
+          "kind": "neu",
+          "words": [
+            "期待|qi1 dai4",
+            "运气|yun4 qi5",
+            "好运|hao3 yun4",
+            "运|yun4",
+            "奇迹|qi2 ji4",
+            "光明|guang1 ming2",
+            "成员|cheng2 yuan2"
+          ],
+          "grammar": [
+            "h5-g931"
+          ],
+          "sentences": [
+            "h5-l152-s01",
+            "h5-l152-s02",
+            "h5-l152-s03",
+            "h5-l152-s04",
+            "h5-l152-s05",
+            "h5-l152-s06",
+            "h5-l152-s07",
+            "h5-l152-s10",
+            "h5-l152-s11",
+            "h5-l152-s12",
+            "h5-l152-s37",
+            "h5-l152-s13",
+            "h5-l152-s14",
+            "h5-l152-s21",
+            "h5-l152-s22",
+            "h5-l152-s17",
+            "h5-l152-s18",
+            "h5-l152-s19",
+            "h5-l152-s20",
+            "h5-l152-s23",
+            "h5-l152-s24",
+            "h5-l152-s25",
+            "h5-l152-s26",
+            "h5-l152-s27",
+            "h5-l152-s28",
+            "h5-l152-s31",
+            "h5-l152-s32",
+            "h5-l152-s33",
+            "h5-l152-s34",
+            "h5-l152-s35"
+          ],
+          "practice": [
+            "h5-l152-s08",
+            "h5-l152-s09",
+            "h5-l152-s15",
+            "h5-l152-s16",
+            "h5-l152-s29",
+            "h5-l152-s30",
+            "h5-l152-s36"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l152-v03",
+            "h5-l152-v04",
+            "h5-l152-v05",
+            "h5-l152-v06",
+            "h5-l152-v07",
+            "h5-l152-v08",
+            "h5-l152-v09",
+            "h5-l152-v01",
+            "h5-l152-v02"
+          ],
+          "write": [
+            "未来|wei4 lai2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l152-s06",
+              "gap": 5,
+              "wrong": [
+                "中心|zhong1 xin1",
+                "体会|ti3 hui4"
+              ]
+            },
+            {
+              "s": "h5-l152-s28",
+              "gap": 8,
+              "wrong": [
+                "光明|guang1 ming2",
+                "期待|qi1 dai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "期待|qi1 dai4",
+                "运气|yun4 qi5"
+              ],
+              "sentences": [
+                "h5-l152-s01",
+                "h5-l152-s02",
+                "h5-l152-s03",
+                "h5-l152-s04",
+                "h5-l152-s05",
+                "h5-l152-s06",
+                "h5-l152-s07"
+              ],
+              "practice": [
+                "h5-l152-s08",
+                "h5-l152-s09"
+              ]
+            },
+            {
+              "words": [
+                "好运|hao3 yun4",
+                "运|yun4"
+              ],
+              "sentences": [
+                "h5-l152-s10",
+                "h5-l152-s11",
+                "h5-l152-s12",
+                "h5-l152-s37",
+                "h5-l152-s13",
+                "h5-l152-s14"
+              ],
+              "practice": [
+                "h5-l152-s15",
+                "h5-l152-s16"
+              ],
+              "variants": [
+                "h5-l152-v03",
+                "h5-l152-v04"
+              ]
+            },
+            {
+              "grammar": [
+                "h5-g931"
+              ],
+              "sentences": [
+                "h5-l152-s21",
+                "h5-l152-s22",
+                "h5-l152-s17",
+                "h5-l152-s18",
+                "h5-l152-s19",
+                "h5-l152-s20"
+              ],
+              "variants": [
+                "h5-l152-v05"
+              ]
+            },
+            {
+              "words": [
+                "奇迹|qi2 ji4",
+                "光明|guang1 ming2"
+              ],
+              "sentences": [
+                "h5-l152-s23",
+                "h5-l152-s24",
+                "h5-l152-s25",
+                "h5-l152-s26",
+                "h5-l152-s27"
+              ],
+              "practice": [
+                "h5-l152-s29",
+                "h5-l152-s30"
+              ],
+              "variants": [
+                "h5-l152-v06",
+                "h5-l152-v07"
+              ]
+            },
+            {
+              "words": [
+                "成员|cheng2 yuan2"
+              ],
+              "sentences": [
+                "h5-l152-s28",
+                "h5-l152-s31",
+                "h5-l152-s32",
+                "h5-l152-s33",
+                "h5-l152-s34",
+                "h5-l152-s35"
+              ],
+              "practice": [
+                "h5-l152-s36"
+              ],
+              "variants": [
+                "h5-l152-v08",
+                "h5-l152-v09",
+                "h5-l152-v01",
+                "h5-l152-v02"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st32",
+          "title": "Kurz vor Mitternacht",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr32",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Das letzte Kalenderblatt“, „Was das Jahr gebracht hat“ und „Die Zusage“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l153",
+          "title": "Wünsche",
+          "goal": "Du kannst Wünsche für das neue Jahr formulieren, Vergleiche mit 如同 ziehen und über Silvester in China sprechen.",
+          "scene": "Um Mitternacht wünschen sich alle etwas fürs neue Jahr.",
+          "kind": "neu",
+          "words": [
+            "愿|yuan4",
+            "愿望|yuan4 wang4",
+            "抽|chou1",
+            "如何|ru2 he2",
+            "如同|ru2 tong2",
+            "如|ru2",
+            "无限|wu2 xian4"
+          ],
+          "grammar": [
+            "h5-g932"
+          ],
+          "sentences": [
+            "h5-l153-s01",
+            "h5-l153-s02",
+            "h5-l153-s03",
+            "h5-l153-s04",
+            "h5-l153-s05",
+            "h5-l153-s06",
+            "h5-l153-s07",
+            "h5-l153-s10",
+            "h5-l153-s11",
+            "h5-l153-s12",
+            "h5-l153-s13",
+            "h5-l153-s14",
+            "h5-l153-s15",
+            "h5-l153-s16",
+            "h5-l153-s19",
+            "h5-l153-s20",
+            "h5-l153-s21",
+            "h5-l153-s22",
+            "h5-l153-s23",
+            "h5-l153-s24",
+            "h5-l153-s29",
+            "h5-l153-s30",
+            "h5-l153-s31",
+            "h5-l153-s25",
+            "h5-l153-s32"
+          ],
+          "practice": [
+            "h5-l153-s08",
+            "h5-l153-s09",
+            "h5-l153-s17",
+            "h5-l153-s18",
+            "h5-l153-s26",
+            "h5-l153-s27",
+            "h5-l153-s28"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l153-v07",
+            "h5-l153-v01",
+            "h5-l153-v02",
+            "h5-l153-v03",
+            "h5-l153-v05",
+            "h5-l153-v06",
+            "h5-l153-v04"
+          ],
+          "write": [
+            "抽|chou1"
+          ],
+          "drills": [
+            {
+              "s": "h5-l153-s05",
+              "gap": 4,
+              "wrong": [
+                "运气|yun4 qi5",
+                "日历|ri4 li4"
+              ]
+            },
+            {
+              "s": "h5-l153-s21",
+              "gap": 4,
+              "wrong": [
+                "愿望|yuan4 wang4",
+                "如同|ru2 tong2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "愿|yuan4",
+                "愿望|yuan4 wang4"
+              ],
+              "grammar": [
+                "h5-g932"
+              ],
+              "sentences": [
+                "h5-l153-s01",
+                "h5-l153-s02",
+                "h5-l153-s03",
+                "h5-l153-s04",
+                "h5-l153-s05",
+                "h5-l153-s06",
+                "h5-l153-s07"
+              ],
+              "practice": [
+                "h5-l153-s08",
+                "h5-l153-s09"
+              ]
+            },
+            {
+              "words": [
+                "抽|chou1",
+                "如何|ru2 he2"
+              ],
+              "sentences": [
+                "h5-l153-s10",
+                "h5-l153-s11",
+                "h5-l153-s12",
+                "h5-l153-s13",
+                "h5-l153-s14",
+                "h5-l153-s15",
+                "h5-l153-s16"
+              ],
+              "practice": [
+                "h5-l153-s17",
+                "h5-l153-s18"
+              ]
+            },
+            {
+              "words": [
+                "如同|ru2 tong2",
+                "如|ru2",
+                "无限|wu2 xian4"
+              ],
+              "sentences": [
+                "h5-l153-s19",
+                "h5-l153-s20",
+                "h5-l153-s21",
+                "h5-l153-s22",
+                "h5-l153-s23",
+                "h5-l153-s24"
+              ],
+              "practice": [
+                "h5-l153-s26",
+                "h5-l153-s27",
+                "h5-l153-s28"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l153-s29",
+                "h5-l153-s30",
+                "h5-l153-s31",
+                "h5-l153-s25",
+                "h5-l153-s32"
+              ],
+              "variants": [
+                "h5-l153-v07",
+                "h5-l153-v01",
+                "h5-l153-v02",
+                "h5-l153-v03",
+                "h5-l153-v05",
+                "h5-l153-v06",
+                "h5-l153-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc32",
+          "title": "Unser Jahr",
+          "goal": "Du hörst eine Live-Folge zum Jahreswechsel und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l153a",
+          "title": "Ein Jahr in Bildern",
+          "goal": "Du erzählst, was in diesem Jahr passiert ist, und wiederholst die Wörter und Satzmuster der Rollen 25 bis 32.",
+          "scene": "Nachts um zwei schauen Lena und Xinyi die Fotos des ganzen Jahres an.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h5-l153a-s01",
+            "h5-l153a-s02",
+            "h5-l153a-s03",
+            "h5-l153a-s04",
+            "h5-l153a-s05",
+            "h5-l153a-s06",
+            "h5-l153a-s07",
+            "h5-l153a-s08",
+            "h5-l153a-s09",
+            "h5-l153a-s10",
+            "h5-l153a-s11",
+            "h5-l153a-s12",
+            "h5-l153a-s13",
+            "h5-l153a-s14",
+            "h5-l153a-s15",
+            "h5-l153a-s16",
+            "h5-l153a-s17",
+            "h5-l153a-s18",
+            "h5-l153a-s19",
+            "h5-l153a-s20",
+            "h5-l153a-s37",
+            "h5-l153a-s21",
+            "h5-l153a-s22",
+            "h5-l153a-s23",
+            "h5-l153a-s24",
+            "h5-l153a-s25",
+            "h5-l153a-s26",
+            "h5-l153a-s27",
+            "h5-l153a-s28",
+            "h5-l153a-s29",
+            "h5-l153a-s30",
+            "h5-l153a-s31",
+            "h5-l153a-s32",
+            "h5-l153a-s33",
+            "h5-l153a-s34",
+            "h5-l153a-s35",
+            "h5-l153a-s36"
+          ],
+          "practice": [],
+          "review": [],
+          "variants": [
+            "h5-l153a-v01",
+            "h5-l153a-v02",
+            "h5-l153a-v03",
+            "h5-l153a-v04",
+            "h5-l153a-v05",
+            "h5-l153a-v06",
+            "h5-l153a-v07",
+            "h5-l153a-v08",
+            "h5-l153a-v09",
+            "h5-l153a-v10"
+          ],
+          "write": [
+            "组织|zu3 zhi1"
+          ],
+          "drills": [
+            {
+              "s": "h5-l153a-s36",
+              "gap": 1,
+              "wrong": [
+                "始终|shi3 zhong1",
+                "早晚|zao3 wan3"
+              ]
+            },
+            {
+              "s": "h5-l153a-s19",
+              "gap": 10,
+              "wrong": [
+                "运气|yun4 qi5",
+                "中心|zhong1 xin1"
+              ]
+            },
+            {
+              "s": "h5-l153a-s33",
+              "gap": 6,
+              "wrong": [
+                "愿望|yuan4 wang4",
+                "成员|cheng2 yuan2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h5-l153a-s01",
+                "h5-l153a-s02",
+                "h5-l153a-s03",
+                "h5-l153a-s04",
+                "h5-l153a-s05",
+                "h5-l153a-s06",
+                "h5-l153a-s07"
+              ],
+              "variants": [
+                "h5-l153a-v01",
+                "h5-l153a-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l153a-s08",
+                "h5-l153a-s09",
+                "h5-l153a-s10",
+                "h5-l153a-s11",
+                "h5-l153a-s12",
+                "h5-l153a-s13"
+              ],
+              "variants": [
+                "h5-l153a-v03",
+                "h5-l153a-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l153a-s14",
+                "h5-l153a-s15",
+                "h5-l153a-s16",
+                "h5-l153a-s17",
+                "h5-l153a-s18",
+                "h5-l153a-s19",
+                "h5-l153a-s20",
+                "h5-l153a-s37"
+              ],
+              "variants": [
+                "h5-l153a-v05",
+                "h5-l153a-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l153a-s21",
+                "h5-l153a-s22",
+                "h5-l153a-s23",
+                "h5-l153a-s24",
+                "h5-l153a-s25",
+                "h5-l153a-s26",
+                "h5-l153a-s27"
+              ],
+              "variants": [
+                "h5-l153a-v07",
+                "h5-l153a-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l153a-s28",
+                "h5-l153a-s29",
+                "h5-l153a-s30",
+                "h5-l153a-s31",
+                "h5-l153a-s32",
+                "h5-l153a-s33",
+                "h5-l153a-s34",
+                "h5-l153a-s35",
+                "h5-l153a-s36"
+              ],
+              "variants": [
+                "h5-l153a-v09",
+                "h5-l153a-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t32",
+          "title": "Test: Das vierte Jahr",
+          "goal": "Du zeigst, dass du auf ein Jahr zurückblicken, über Glück sprechen, Wünsche formulieren und 没有…就没有… nutzen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l150-s04",
+            "h5-l150-s11",
+            "h5-l150-s13",
+            "h5-l150-s19",
+            "h5-l150-s21",
+            "h5-l150-s23",
+            "h5-l150-s28",
+            "h5-l150-s30",
+            "h5-l150-s36",
+            "h5-l151-s02",
+            "h5-l151-s04",
+            "h5-l151-s09",
+            "h5-l151-s12",
+            "h5-l151-s16",
+            "h5-l151-s18",
+            "h5-l151-s24",
+            "h5-l151-s27",
+            "h5-l151-s29",
+            "h5-l152-s03",
+            "h5-l152-s05",
+            "h5-l152-s11",
+            "h5-l152-s13",
+            "h5-l152-s17",
+            "h5-l152-s20",
+            "h5-l152-s25",
+            "h5-l152-s27",
+            "h5-l152-s28",
+            "h5-l152-s35",
+            "h5-l153-s03",
+            "h5-l153-s06",
+            "h5-l153-s10",
+            "h5-l153-s13",
+            "h5-l153-s15",
+            "h5-l153-s19",
+            "h5-l153-s21",
+            "h5-l153-s23",
+            "h5-l153-s25"
+          ],
+          "write": [
+            "巨大|ju4 da4",
+            "伟大|wei3 da4",
+            "未来|wei4 lai2",
+            "抽|chou1",
+            "组织|zu3 zhi1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l150-s04",
+                "h5-l150-s11",
+                "h5-l150-s13",
+                "h5-l150-s19",
+                "h5-l150-s21",
+                "h5-l150-s23",
+                "h5-l150-s28",
+                "h5-l150-s30"
+              ]
+            },
+            {
+              "review": [
+                "h5-l150-s36",
+                "h5-l151-s02",
+                "h5-l151-s04",
+                "h5-l151-s09",
+                "h5-l151-s12",
+                "h5-l151-s16",
+                "h5-l151-s18",
+                "h5-l151-s24"
+              ]
+            },
+            {
+              "review": [
+                "h5-l151-s27",
+                "h5-l151-s29",
+                "h5-l152-s03",
+                "h5-l152-s05",
+                "h5-l152-s11",
+                "h5-l152-s13",
+                "h5-l152-s17",
+                "h5-l152-s20"
+              ]
+            },
+            {
+              "review": [
+                "h5-l152-s25",
+                "h5-l152-s27",
+                "h5-l152-s28",
+                "h5-l152-s35",
+                "h5-l153-s03",
+                "h5-l153-s06",
+                "h5-l153-s10",
+                "h5-l153-s13"
+              ]
+            },
+            {
+              "review": [
+                "h5-l153-s15",
+                "h5-l153-s19",
+                "h5-l153-s21",
+                "h5-l153-s23",
+                "h5-l153-s25"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv32-zeichen",
+          "after": "h5-cv32"
+        },
+        {
+          "id": "h5-u32-zeichen",
+          "after": "h5-l153a"
+        }
+      ]
     }
   ]
 }

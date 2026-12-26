@@ -30846,6 +30846,1036 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc32",
+      "title": "Unser Jahr",
+      "scene": "Kurz nach Mitternacht senden die vier live aus dem Wohnzimmer: Was hat das Jahr gebracht?",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "xiaoyu": {
+          "name": "晓雨",
+          "de": "Xiaoyu",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc32-01",
+          "who": "xinyi",
+          "zh": "大家好！现在是新年的第一个小时，欢迎来到我们的直播！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "新年|xin1 nian2",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "欢迎|huan1 ying2",
+            "来|lai2",
+            "到|dao4",
+            "我们|wo3 men5",
+            "的|de5",
+            "直播|zhi2 bo1",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! xian4 zai4/shi4/xin1 nian2/de5/di4/yi1/ge5/xiao3 shi2 , huan1 ying2/lai2/dao4/wo3 men5/de5/zhi2 bo1 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Es ist die erste Stunde des neuen Jahres, willkommen zu unserer Live-Sendung! Ich bin Xinyi.",
+          "lit": "Hallo alle! Jetzt ist die erste Stunde des neuen Jahres, willkommen bei unserer Live-Sendung! Ich bin Xinyi."
+        },
+        {
+          "id": "h5-pc32-02",
+          "who": "lena",
+          "zh": "我是丽娜。今天的直播很特别，我们是在家里做的。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "今天|jin1 tian1",
+            "的|de5",
+            "直播|zhi2 bo1",
+            "很|hen3",
+            "特别|te4 bie2",
+            "我们|wo3 men5",
+            "是|shi4",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "做|zuo4",
+            "的|de5"
+          ],
+          "spoken": "wo3/shi4/li4 na4 . jin1 tian1/de5/zhi2 bo1/hen3/te4 bie2 , wo3 men5/shi4/zai4/jia1/li5/zuo4/de5 .",
+          "de": "Ich bin Lena. Heute ist die Sendung etwas Besonderes: Wir senden von zu Hause.",
+          "lit": "Ich bin Lena. Die heutige Live-Sendung ist besonders, wir machen sie zu Hause."
+        },
+        {
+          "id": "h5-pc32-03",
+          "who": "haoran",
+          "zh": "我是浩然。我旁边还有一位特别的客人。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "旁边|pang2 bian1",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "特别|te4 bie2",
+            "的|de5",
+            "客人|ke4 ren2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . wo3/pang2 bian1/hai2/you3/yi2/wei4/te4 bie2/de5/ke4 ren2 .",
+          "de": "Ich bin Haoran. Neben mir sitzt noch ein besonderer Gast.",
+          "lit": "Ich bin Haoran. Neben mir gibt es noch einen besonderen Gast."
+        },
+        {
+          "id": "h5-pc32-04",
+          "who": "xiaoyu",
+          "zh": "大家好，我是晓雨。星期三晚上，我说了“我愿意”。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "晓雨|xiao3 yu3",
+            "星期|xing1 qi1",
+            "三|san1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "说|shuo1",
+            "了|le5",
+            "我|wo3",
+            "愿意|yuan4 yi4"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xiao2 yu3 . xing1 qi1/san1/wan3 shang5 , wo3/shuo1/le5/wo3/yuan4 yi4 .",
+          "de": "Hallo zusammen, ich bin Xiaoyu. Am Mittwochabend habe ich „Ich will“ gesagt.",
+          "lit": "Hallo alle, ich bin Xiaoyu. Mittwochabend habe ich „ich will“ gesagt."
+        },
+        {
+          "id": "h5-pc32-05",
+          "who": "xinyi",
+          "zh": "去年元旦，我一个人在汉堡，早上五点录播客。今年我们四个人在一起，真好。",
+          "words": [
+            "去年|qu4 nian2",
+            "元旦|yuan2 dan4",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "早上|zao3 shang5",
+            "五|wu3",
+            "点|dian3",
+            "录|lu4",
+            "播客|bo1 ke4",
+            "今年|jin1 nian2",
+            "我们|wo3 men5",
+            "四|si4",
+            "个|ge4",
+            "人|ren2",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "qu4 nian2/yuan2 dan4 , wo3/yi2/ge5/ren2/zai4/han4 bao3 , zao3 shang5/wu2/dian3/lu4/bo1 ke4 . jin1 nian2/wo3 men5/si4/ge5/ren2/zai4/yi4 qi3 , zhen1/hao3 .",
+          "de": "Letztes Neujahr war ich allein in Hamburg und habe um fünf Uhr früh den Podcast aufgenommen. Dieses Jahr sind wir zu viert zusammen, wie schön.",
+          "lit": "Letztes Jahr zu Neujahr war ich allein in Hamburg und habe um fünf Uhr morgens den Podcast aufgenommen. Dieses Jahr sind wir vier Leute zusammen, wirklich schön."
+        },
+        {
+          "id": "h5-pc32-06",
+          "who": "lena",
+          "zh": "今天我们只说一件事：这一年，你最难忘的是什么？",
+          "words": [
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "只|zhi3",
+            "说|shuo1",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "这|zhe4",
+            "一|yi1",
+            "年|nian2",
+            "你|ni3",
+            "最|zui4",
+            "难忘|nan2 wang4",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "jin1 tian1/wo3 men5/zhi3/shuo1/yi2/jian4/shi4 : zhe4/yi4/nian2 , ni3/zui4/nan2 wang4/de5/shi4/shen2 me5 ?",
+          "de": "Heute geht es nur um eine Frage: Was wirst du von diesem Jahr nie vergessen?",
+          "lit": "Heute sprechen wir nur über eine Sache: Was ist in diesem Jahr für dich am unvergesslichsten?"
+        },
+        {
+          "id": "h5-pc32-07",
+          "who": "haoran",
+          "zh": "我先说！当然是星期三晚上。我在一个包子里放了一个小礼物。",
+          "words": [
+            "我|wo3",
+            "先|xian1",
+            "说|shuo1",
+            "当然|dang1 ran2",
+            "是|shi4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "里|li3",
+            "放|fang4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "小|xiao3",
+            "礼物|li3 wu4"
+          ],
+          "spoken": "wo3/xian1/shuo1 ! dang1 ran2/shi4/xing1 qi1/san1/wan3 shang5 . wo3/zai4/yi2/ge5/bao1 zi5/li5/fang4/le5/yi2/ge5/xiao2/li3 wu4 .",
+          "de": "Ich zuerst! Natürlich der Mittwochabend. Ich habe ein kleines Geschenk in einen Baozi gesteckt.",
+          "lit": "Ich spreche zuerst! Natürlich Mittwochabend. Ich habe in einen Baozi ein kleines Geschenk gelegt."
+        },
+        {
+          "id": "h5-pc32-08",
+          "who": "xiaoyu",
+          "zh": "我差点儿把它吃下去！",
+          "words": [
+            "我|wo3",
+            "差点儿|cha4 dian3 r5",
+            "把|ba3",
+            "它|ta1",
+            "吃|chi1",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "wo3/cha4 dian2 r5/ba3/ta1/chi1/xia4 qu5 !",
+          "de": "Und ich hätte es fast mitgegessen!",
+          "lit": "Ich hätte es beinahe hinuntergegessen!"
+        },
+        {
+          "id": "h5-pc32-09",
+          "who": "haoran",
+          "zh": "不管怎么说，最后她说了三次“我愿意”。",
+          "words": [
+            "不管|bu4 guan3",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "最后|zui4 hou4",
+            "她|ta1",
+            "说|shuo1",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "我|wo3",
+            "愿意|yuan4 yi4"
+          ],
+          "spoken": "bu4 guan2/zen3 me5/shuo1 , zui4 hou4/ta1/shuo1/le5/san1/ci4/wo3/yuan4 yi4 .",
+          "de": "Wie auch immer, am Ende hat sie dreimal „Ich will“ gesagt.",
+          "lit": "Wie man es auch sagt, am Ende hat sie dreimal „ich will“ gesagt."
+        },
+        {
+          "id": "h5-pc32-10",
+          "who": "lena",
+          "zh": "我最难忘的是五月。浩然的爸爸出车祸那天，我们都在医院里，坐也不是，站也不是。",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "难忘|nan2 wang4",
+            "的|de5",
+            "是|shi4",
+            "五|wu3",
+            "月|yue4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "出|chu1",
+            "车祸|che1 huo4",
+            "那|na4",
+            "天|tian1",
+            "我们|wo3 men5",
+            "都|dou1",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "里|li3",
+            "坐|zuo4",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4",
+            "站|zhan4",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4"
+          ],
+          "spoken": "wo3/zui4/nan2 wang4/de5/shi4/wu3/yue4 . hao4 ran2/de5/ba4 ba5/chu1/che1 huo4/na4/tian1 , wo3 men5/dou1/zai4/yi1 yuan4/li5 , zuo4/ye3/bu2/shi4 , zhan4/ye3/bu2/shi4 .",
+          "de": "Für mich ist es der Mai. Am Tag, als Haorans Vater den Unfall hatte, waren wir alle im Krankenhaus und konnten weder sitzen noch stehen.",
+          "lit": "Mein Unvergesslichstes ist der Mai. An dem Tag, an dem Haorans Papa den Autounfall hatte, waren wir alle im Krankenhaus, Sitzen ging nicht, Stehen ging nicht."
+        },
+        {
+          "id": "h5-pc32-11",
+          "who": "haoran",
+          "zh": "那天我才明白什么是朋友：你们始终在我旁边。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "我|wo3",
+            "才|cai2",
+            "明白|ming2 bai5",
+            "什么|shen2 me5",
+            "是|shi4",
+            "朋友|peng2 you5",
+            "你们|ni3 men5",
+            "始终|shi3 zhong1",
+            "在|zai4",
+            "我|wo3",
+            "旁边|pang2 bian1"
+          ],
+          "spoken": "na4/tian1/wo3/cai2/ming2 bai5/shen2 me5/shi4/peng2 you5 : ni3 men5/shi3 zhong1/zai4/wo3/pang2 bian1 .",
+          "de": "An dem Tag habe ich erst verstanden, was Freunde sind: Ihr wart die ganze Zeit bei mir.",
+          "lit": "An jenem Tag habe ich erst verstanden, was Freunde sind: Ihr wart immer neben mir."
+        },
+        {
+          "id": "h5-pc32-12",
+          "who": "xinyi",
+          "zh": "我最难忘的，是今天晚上十二点。",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "难忘|nan2 wang4",
+            "的|de5",
+            "是|shi4",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "二|er4",
+            "点|dian3"
+          ],
+          "spoken": "wo3/zui4/nan2 wang4/de5 , shi4/jin1 tian1/wan3 shang5/shi2/er4/dian3 .",
+          "de": "Für mich ist es heute Nacht um zwölf.",
+          "lit": "Mein Unvergesslichstes ist heute Abend um zwölf."
+        },
+        {
+          "id": "h5-pc32-13",
+          "who": "lena",
+          "zh": "欣怡，可以告诉大家吗？",
+          "words": [
+            "欣怡|xin1 yi2",
+            "可以|ke3 yi3",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "吗|ma5"
+          ],
+          "spoken": "xin1 yi2 , ke2 yi3/gao4 su5/da4 jia1/ma5 ?",
+          "de": "Xinyi, darfst du es den Leuten schon erzählen?",
+          "lit": "Xinyi, kann man es allen sagen?"
+        },
+        {
+          "id": "h5-pc32-14",
+          "who": "xinyi",
+          "zh": "可以！我申请了一个项目，明年秋天去汉堡读书。十二点我收到了邮件：二十个人里有我！",
+          "words": [
+            "可以|ke3 yi3",
+            "我|wo3",
+            "申请|shen1 qing3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "项目|xiang4 mu4",
+            "明年|ming2 nian2",
+            "秋天|qiu1 tian1",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "读书|du2 shu1",
+            "十|shi2",
+            "二|er4",
+            "点|dian3",
+            "我|wo3",
+            "收到|shou1 dao4",
+            "了|le5",
+            "邮件|you2 jian4",
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "人|ren2",
+            "里|li3",
+            "有|you3",
+            "我|wo3"
+          ],
+          "spoken": "ke2 yi3 ! wo3/shen1 qing3/le5/yi2/ge5/xiang4 mu4 , ming2 nian2/qiu1 tian1/qu4/han4 bao3/du2 shu1 . shi2/er4/dian2/wo3/shou1 dao4/le5/you2 jian4 : er4/shi2/ge5/ren2/li2/you2/wo3 !",
+          "de": "Ja! Ich habe mich für ein Programm beworben und gehe nächsten Herbst zum Studium nach Hamburg. Um zwölf kam die Mail: Ich bin unter den zwanzig!",
+          "lit": "Ja! Ich habe mich für ein Projekt beworben, nächsten Herbst gehe ich nach Hamburg studieren. Um zwölf habe ich die Mail bekommen: Unter den zwanzig Leuten bin ich!"
+        },
+        {
+          "id": "h5-pc32-15",
+          "who": "haoran",
+          "zh": "恭喜！我们刚才都跳了起来，楼下的邻居一定不高兴了。",
+          "words": [
+            "恭喜|gong1 xi3",
+            "我们|wo3 men5",
+            "刚才|gang1 cai2",
+            "都|dou1",
+            "跳|tiao4",
+            "了|le5",
+            "起来|qi3 lai2",
+            "楼|lou2",
+            "下|xia4",
+            "的|de5",
+            "邻居|lin2 ju1",
+            "一定|yi2 ding4",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "了|le5"
+          ],
+          "spoken": "gong1 xi3 ! wo3 men5/gang1 cai2/dou1/tiao4/le5/qi3 lai5 , lou2/xia4/de5/lin2 ju1/yi2 ding4/bu4/gao1 xing4/le5 .",
+          "de": "Glückwunsch! Wir sind vorhin alle aufgesprungen, die Nachbarn unten waren bestimmt nicht begeistert.",
+          "lit": "Glückwunsch! Wir sind eben alle aufgesprungen, die Nachbarn unten sind bestimmt unglücklich geworden."
+        },
+        {
+          "id": "h5-pc32-16",
+          "who": "lena",
+          "zh": "欣怡曾经在汉堡住过五个月，这次要住得更久了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "曾经|ceng2 jing1",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "住|zhu4",
+            "过|guo5",
+            "五|wu3",
+            "个|ge4",
+            "月|yue4",
+            "这|zhe4",
+            "次|ci4",
+            "要|yao4",
+            "住|zhu4",
+            "得|de5",
+            "更|geng4",
+            "久|jiu3",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/ceng2 jing1/zai4/han4 bao3/zhu4/guo5/wu3/ge5/yue4 , zhe4/ci4/yao4/zhu4/de5/geng4/jiu3/le5 .",
+          "de": "Xinyi hat schon einmal fünf Monate in Hamburg gewohnt, diesmal bleibt sie länger.",
+          "lit": "Xinyi hat früher einmal fünf Monate in Hamburg gewohnt, diesmal wird sie länger wohnen."
+        },
+        {
+          "id": "h5-pc32-17",
+          "who": "xinyi",
+          "zh": "对。我会想你们的。可是不管一个在东，一个在西，我们早晚还会在一起。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "会|hui4",
+            "想|xiang3",
+            "你们|ni3 men5",
+            "的|de5",
+            "可是|ke3 shi4",
+            "不管|bu4 guan3",
+            "一|yi1",
+            "个|ge4",
+            "在|zai4",
+            "东|dong1",
+            "一|yi1",
+            "个|ge4",
+            "在|zai4",
+            "西|xi1",
+            "我们|wo3 men5",
+            "早晚|zao3 wan3",
+            "还|hai2",
+            "会|hui4",
+            "在|zai4",
+            "一起|yi4 qi3"
+          ],
+          "spoken": "dui4 . wo3/hui4/xiang2/ni3 men5/de5 . ke3 shi4/bu4 guan3/yi2/ge5/zai4/dong1 , yi2/ge5/zai4/xi1 , wo3 men5/zao2 wan3/hai2/hui4/zai4/yi4 qi3 .",
+          "de": "Ja. Ich werde euch vermissen. Aber auch wenn eine im Osten ist und eine im Westen: Früher oder später sind wir wieder zusammen.",
+          "lit": "Ja. Ich werde an euch denken. Aber egal, ob eine im Osten und eine im Westen ist, früher oder später werden wir wieder zusammen sein."
+        },
+        {
+          "id": "h5-pc32-18",
+          "who": "xiaoyu",
+          "zh": "刚才我们每个人写了一个新年愿望，放进一个大碗里，然后一个一个抽出来。",
+          "words": [
+            "刚才|gang1 cai2",
+            "我们|wo3 men5",
+            "每|mei3",
+            "个|ge4",
+            "人|ren2",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "新年|xin1 nian2",
+            "愿望|yuan4 wang4",
+            "放|fang4",
+            "进|jin4",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "碗|wan3",
+            "里|li3",
+            "然后|ran2 hou4",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "抽|chou1",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "gang1 cai2/wo3 men5/mei3/ge5/ren2/xie3/le5/yi2/ge5/xin1 nian2/yuan4 wang4 , fang4/jin4/yi2/ge5/da4/wan2/li3 , ran2 hou4/yi2/ge5/yi2/ge5/chou1/chu1 lai5 .",
+          "de": "Vorhin hat jeder von uns einen Wunsch fürs neue Jahr geschrieben und in eine große Schüssel gelegt, dann haben wir sie einen nach dem anderen gezogen.",
+          "lit": "Eben hat jeder von uns einen Neujahrswunsch geschrieben, in eine große Schüssel gelegt und dann einen nach dem anderen herausgezogen."
+        },
+        {
+          "id": "h5-pc32-19",
+          "who": "haoran",
+          "zh": "我抽到的是：愿浩然少吃一点儿包子。这个愿望太难了！",
+          "words": [
+            "我|wo3",
+            "抽|chou1",
+            "到|dao4",
+            "的|de5",
+            "是|shi4",
+            "愿|yuan4",
+            "浩然|hao4 ran2",
+            "少|shao3",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "包子|bao1 zi5",
+            "这个|zhe4 ge5",
+            "愿望|yuan4 wang4",
+            "太|tai4",
+            "难|nan2",
+            "了|le5"
+          ],
+          "spoken": "wo3/chou1/dao4/de5/shi4 : yuan4/hao4 ran2/shao3/chi1/yi4 dian3 r5/bao1 zi5 . zhe4 ge5/yuan4 wang4/tai4/nan2/le5 !",
+          "de": "Ich habe gezogen: Möge Haoran ein bisschen weniger Baozi essen. Dieser Wunsch ist zu schwer!",
+          "lit": "Was ich gezogen habe, ist: Möge Haoran ein bisschen weniger Baozi essen. Dieser Wunsch ist zu schwierig!"
+        },
+        {
+          "id": "h5-pc32-20",
+          "who": "lena",
+          "zh": "那不是我写的！",
+          "words": [
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "写|xie3",
+            "的|de5"
+          ],
+          "spoken": "na4/bu2/shi4/wo2/xie3/de5 !",
+          "de": "Den habe ich nicht geschrieben!",
+          "lit": "Das habe nicht ich geschrieben!"
+        },
+        {
+          "id": "h5-pc32-21",
+          "who": "xiaoyu",
+          "zh": "是我写的。为了你的身体！",
+          "words": [
+            "是|shi4",
+            "我|wo3",
+            "写|xie3",
+            "的|de5",
+            "为了|wei4 le5",
+            "你|ni3",
+            "的|de5",
+            "身体|shen1 ti3"
+          ],
+          "spoken": "shi4/wo2/xie3/de5 . wei4 le5/ni3/de5/shen1 ti3 !",
+          "de": "Den habe ich geschrieben. Für deine Gesundheit!",
+          "lit": "Ich habe ihn geschrieben. Für deinen Körper!"
+        },
+        {
+          "id": "h5-pc32-22",
+          "who": "xinyi",
+          "zh": "现在我们也想听听大家的愿望。有一位听众发来了消息。",
+          "words": [
+            "现在|xian4 zai4",
+            "我们|wo3 men5",
+            "也|ye3",
+            "想|xiang3",
+            "听听|ting1 ting5",
+            "大家|da4 jia1",
+            "的|de5",
+            "愿望|yuan4 wang4",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "听众|ting1 zhong4",
+            "发|fa1",
+            "来|lai2",
+            "了|le5",
+            "消息|xiao1 xi5"
+          ],
+          "spoken": "xian4 zai4/wo3 men5/ye2/xiang3/ting1 ting5/da4 jia1/de5/yuan4 wang4 . you3/yi2/wei4/ting1 zhong4/fa1/lai2/le5/xiao1 xi5 .",
+          "de": "Jetzt wollen wir auch eure Wünsche hören. Ein Hörer hat uns geschrieben.",
+          "lit": "Jetzt wollen wir auch die Wünsche von allen hören. Ein Zuhörer hat eine Nachricht geschickt."
+        },
+        {
+          "id": "h5-pc32-23",
+          "who": "xinyi",
+          "zh": "他说：今年我的考试没考好，不知道明年应该如何准备。",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "今年|jin1 nian2",
+            "我|wo3",
+            "的|de5",
+            "考试|kao3 shi4",
+            "没|mei2",
+            "考|kao3",
+            "好|hao3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "明年|ming2 nian2",
+            "应该|ying1 gai1",
+            "如何|ru2 he2",
+            "准备|zhun3 bei4"
+          ],
+          "spoken": "ta1/shuo1 : jin1 nian2/wo3/de5/kao3 shi4/mei2/kao2/hao3 , bu4/zhi1 dao4/ming2 nian2/ying1 gai1/ru2 he2/zhun3 bei4 .",
+          "de": "Er schreibt: Meine Prüfung ist dieses Jahr nicht gut gelaufen, und ich weiß nicht, wie ich mich nächstes Jahr vorbereiten soll.",
+          "lit": "Er sagt: Dieses Jahr habe ich meine Prüfung nicht gut gemacht, ich weiß nicht, wie ich mich nächstes Jahr vorbereiten soll."
+        },
+        {
+          "id": "h5-pc32-24",
+          "who": "lena",
+          "zh": "我想对他说：我的汉字曾经写得很差，“步”字我写错了一百多次。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "对|dui4",
+            "他|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "的|de5",
+            "汉字|han4 zi4",
+            "曾经|ceng2 jing1",
+            "写|xie3",
+            "得|de5",
+            "很|hen3",
+            "差|cha4",
+            "步|bu4",
+            "字|zi4",
+            "我|wo3",
+            "写|xie3",
+            "错|cuo4",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "次|ci4"
+          ],
+          "spoken": "wo2/xiang3/dui4/ta1/shuo1 : wo3/de5/han4 zi4/ceng2 jing1/xie3/de5/hen3/cha4 , bu4/zi4/wo2/xie3/cuo4/le5/yi4/bai3/duo1/ci4 .",
+          "de": "Ich möchte ihm sagen: Meine Zeichen waren früher sehr schlecht, 步 habe ich über hundertmal falsch geschrieben.",
+          "lit": "Ich will zu ihm sagen: Meine Zeichen habe ich früher einmal sehr schlecht geschrieben, das Zeichen 步 habe ich über hundertmal falsch geschrieben."
+        },
+        {
+          "id": "h5-pc32-25",
+          "who": "lena",
+          "zh": "不要怕错。每天进步一点儿，一年以后，你自己就会看到明显的变化。",
+          "words": [
+            "不要|bu2 yao4",
+            "怕|pa4",
+            "错|cuo4",
+            "每|mei3",
+            "天|tian1",
+            "进步|jin4 bu4",
+            "一点儿|yi4 dian3 r5",
+            "一|yi1",
+            "年|nian2",
+            "以后|yi3 hou4",
+            "你|ni3",
+            "自己|zi4 ji3",
+            "就|jiu4",
+            "会|hui4",
+            "看|kan4",
+            "到|dao4",
+            "明显|ming2 xian3",
+            "的|de5",
+            "变化|bian4 hua4"
+          ],
+          "spoken": "bu2 yao4/pa4/cuo4 . mei3/tian1/jin4 bu4/yi4 dian3 r5 , yi4/nian2/yi3 hou4 , ni3/zi4 ji3/jiu4/hui4/kan4/dao4/ming2 xian3/de5/bian4 hua4 .",
+          "de": "Hab keine Angst vor Fehlern. Werde jeden Tag ein bisschen besser, und nach einem Jahr siehst du selbst einen deutlichen Unterschied.",
+          "lit": "Hab keine Angst vor Fehlern. Jeden Tag ein bisschen Fortschritt, nach einem Jahr wirst du selbst eine deutliche Veränderung sehen."
+        },
+        {
+          "id": "h5-pc32-26",
+          "who": "haoran",
+          "zh": "我也说一句：如有问题，可以来我的店里，包子免费！",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "说|shuo1",
+            "一|yi1",
+            "句|ju4",
+            "如|ru2",
+            "有|you3",
+            "问题|wen4 ti2",
+            "可以|ke3 yi3",
+            "来|lai2",
+            "我|wo3",
+            "的|de5",
+            "店|dian4",
+            "里|li3",
+            "包子|bao1 zi5",
+            "免费|mian3 fei4"
+          ],
+          "spoken": "wo2/ye3/shuo1/yi2/ju4 : ru2/you3/wen4 ti2 , ke2 yi3/lai2/wo3/de5/dian4/li5 , bao1 zi5/mian3 fei4 !",
+          "de": "Von mir auch noch was: Wenn du Probleme hast, komm in meinen Laden, die Baozi gehen aufs Haus!",
+          "lit": "Ich sage auch einen Satz: Wenn es Probleme gibt, kannst du in meinen Laden kommen, Baozi kostenlos!"
+        },
+        {
+          "id": "h5-pc32-27",
+          "who": "xinyi",
+          "zh": "好，时间差不多了。新的一年有无限的可能，愿大家身体健康，一切都好！",
+          "words": [
+            "好|hao3",
+            "时间|shi2 jian1",
+            "差不多|cha4 bu5 duo1",
+            "了|le5",
+            "新|xin1",
+            "的|de5",
+            "一|yi1",
+            "年|nian2",
+            "有|you3",
+            "无限|wu2 xian4",
+            "的|de5",
+            "可能|ke3 neng2",
+            "愿|yuan4",
+            "大家|da4 jia1",
+            "身体|shen1 ti3",
+            "健康|jian4 kang1",
+            "一切|yi2 qie4",
+            "都|dou1",
+            "好|hao3"
+          ],
+          "spoken": "hao3 , shi2 jian1/cha4 bu5 duo1/le5 . xin1/de5/yi4/nian2/you3/wu2 xian4/de5/ke3 neng2 , yuan4/da4 jia1/shen1 ti3/jian4 kang1 , yi2 qie4/dou1/hao3 !",
+          "de": "Gut, die Zeit ist fast um. Das neue Jahr steckt voller Möglichkeiten. Wir wünschen allen Gesundheit, und dass alles gut wird!",
+          "lit": "Gut, die Zeit ist ungefähr um. Das neue Jahr hat unbegrenzte Möglichkeiten, mögen alle gesund sein und alles gut!"
+        },
+        {
+          "id": "h5-pc32-28",
+          "who": "lena",
+          "zh": "愿大家的未来如同今天晚上的灯一样亮！",
+          "words": [
+            "愿|yuan4",
+            "大家|da4 jia1",
+            "的|de5",
+            "未来|wei4 lai2",
+            "如同|ru2 tong2",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "的|de5",
+            "灯|deng1",
+            "一样|yi2 yang4",
+            "亮|liang4"
+          ],
+          "spoken": "yuan4/da4 jia1/de5/wei4 lai2/ru2 tong2/jin1 tian1/wan3 shang5/de5/deng1/yi2 yang4/liang4 !",
+          "de": "Möge eure Zukunft so hell sein wie die Lampe heute Abend!",
+          "lit": "Möge die Zukunft von allen so hell sein wie die Lampe heute Abend!"
+        },
+        {
+          "id": "h5-pc32-29",
+          "who": "xiaoyu",
+          "zh": "新年快乐！我们下次见！",
+          "words": [
+            "新年|xin1 nian2",
+            "快乐|kuai4 le4",
+            "我们|wo3 men5",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "xin1 nian2/kuai4 le4 ! wo3 men5/xia4/ci4/jian4 !",
+          "de": "Frohes neues Jahr! Bis zum nächsten Mal!",
+          "lit": "Neues Jahr fröhlich! Wir sehen uns nächstes Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Von wo senden die vier heute?",
+          "options": [
+            "von zu Hause",
+            "aus dem Krankenhaus",
+            "aus Haorans Laden"
+          ],
+          "answer": 0,
+          "at": "h5-pc32-02"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc32-05"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc32-06",
+          "at": "h5-pc32-08",
+          "q": {
+            "id": "h5-pc32-q1",
+            "zh": "浩然把小礼物放在了哪里？",
+            "words": [
+              "浩然|hao4 ran2",
+              "把|ba3",
+              "小|xiao3",
+              "礼物|li3 wu4",
+              "放|fang4",
+              "在|zai4",
+              "了|le5",
+              "哪里|na3 li3"
+            ],
+            "spoken": "hao4 ran2/ba2/xiao2/li3 wu4/fang4/zai4/le5/na2 li5 ?",
+            "de": "Wohin hat Haoran das kleine Geschenk gesteckt?"
+          },
+          "options": [
+            {
+              "id": "h5-pc32-q1a",
+              "zh": "一个包子里。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "包子|bao1 zi5",
+                "里|li3"
+              ],
+              "spoken": "yi2/ge5/bao1 zi5/li5 .",
+              "de": "In einen Baozi."
+            },
+            {
+              "id": "h5-pc32-q1b",
+              "zh": "一个大碗里。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "大|da4",
+                "碗|wan3",
+                "里|li3"
+              ],
+              "spoken": "yi2/ge5/da4/wan2/li3 .",
+              "de": "In eine große Schüssel."
+            },
+            {
+              "id": "h5-pc32-q1c",
+              "zh": "一张红纸里。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "红|hong2",
+                "纸|zhi3",
+                "里|li3"
+              ],
+              "spoken": "yi4/zhang1/hong2/zhi2/li3 .",
+              "de": "In ein rotes Blatt Papier."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Lena von diesem Jahr am stärksten in Erinnerung?",
+          "options": [
+            "den Tag im Mai, als Haorans Vater den Unfall hatte",
+            "die Jobmesse",
+            "den Marathon"
+          ],
+          "answer": 0,
+          "at": "h5-pc32-10"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc32-12",
+          "at": "h5-pc32-14",
+          "q": {
+            "id": "h5-pc32-q2",
+            "zh": "欣怡十二点收到了什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "十|shi2",
+              "二|er4",
+              "点|dian3",
+              "收到|shou1 dao4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/shi2/er4/dian3/shou1 dao4/le5/shen2 me5 ?",
+            "de": "Was hat Xinyi um zwölf bekommen?"
+          },
+          "options": [
+            {
+              "id": "h5-pc32-q2a",
+              "zh": "一封邮件。",
+              "words": [
+                "一|yi1",
+                "封|feng1",
+                "邮件|you2 jian4"
+              ],
+              "spoken": "yi4/feng1/you2 jian4 .",
+              "de": "Eine Mail."
+            },
+            {
+              "id": "h5-pc32-q2b",
+              "zh": "一个小礼物。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小|xiao3",
+                "礼物|li3 wu4"
+              ],
+              "spoken": "yi2/ge5/xiao2/li3 wu4 .",
+              "de": "Ein kleines Geschenk."
+            },
+            {
+              "id": "h5-pc32-q2c",
+              "zh": "一张红纸。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "红|hong2",
+                "纸|zhi3"
+              ],
+              "spoken": "yi4/zhang1/hong2/zhi3 .",
+              "de": "Ein rotes Blatt Papier."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Xinyi über die Freunde, wenn sie in Hamburg ist?",
+          "options": [
+            "Früher oder später sind sie wieder zusammen.",
+            "Sie werden sich lange nicht sehen.",
+            "Lena kommt mit nach Hamburg."
+          ],
+          "answer": 0,
+          "at": "h5-pc32-17"
+        },
+        {
+          "q": "Wer hat den Wunsch für Haoran geschrieben?",
+          "options": [
+            "Xiaoyu",
+            "Lena",
+            "Xinyi"
+          ],
+          "answer": 0,
+          "at": "h5-pc32-21"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc32-23",
+          "gap": 13,
+          "wrong": [
+            "如同|ru2 tong2",
+            "无限|wu2 xian4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc32-22",
+          "at": "h5-pc32-25",
+          "q": {
+            "id": "h5-pc32-q3",
+            "zh": "丽娜给那位听众什么建议？",
+            "words": [
+              "丽娜|li4 na4",
+              "给|gei3",
+              "那|na4",
+              "位|wei4",
+              "听众|ting1 zhong4",
+              "什么|shen2 me5",
+              "建议|jian4 yi4"
+            ],
+            "spoken": "li4 na4/gei3/na4/wei4/ting1 zhong4/shen2 me5/jian4 yi4 ?",
+            "de": "Was rät Lena dem Hörer?"
+          },
+          "options": [
+            {
+              "id": "h5-pc32-q3a",
+              "zh": "不要怕错，每天进步一点儿。",
+              "words": [
+                "不要|bu2 yao4",
+                "怕|pa4",
+                "错|cuo4",
+                "每|mei3",
+                "天|tian1",
+                "进步|jin4 bu4",
+                "一点儿|yi4 dian3 r5"
+              ],
+              "spoken": "bu2 yao4/pa4/cuo4 , mei3/tian1/jin4 bu4/yi4 dian3 r5 .",
+              "de": "Keine Angst vor Fehlern haben und jeden Tag ein bisschen besser werden."
+            },
+            {
+              "id": "h5-pc32-q3b",
+              "zh": "明年不要再考了。",
+              "words": [
+                "明年|ming2 nian2",
+                "不要|bu2 yao4",
+                "再|zai4",
+                "考|kao3",
+                "了|le5"
+              ],
+              "spoken": "ming2 nian2/bu2 yao4/zai4/kao3/le5 .",
+              "de": "Nächstes Jahr keine Prüfung mehr machen."
+            },
+            {
+              "id": "h5-pc32-q3c",
+              "zh": "每天写一百个汉字。",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "写|xie3",
+                "一|yi1",
+                "百|bai3",
+                "个|ge4",
+                "汉字|han4 zi4"
+              ],
+              "spoken": "mei3/tian1/xie3/yi4/bai3/ge5/han4 zi4 .",
+              "de": "Jeden Tag hundert Zeichen schreiben."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc32-03",
+            "h5-pc32-15",
+            "h5-pc32-26"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "愿望|yuan4 wang4",
+            "如何|ru2 he2",
+            "无限|wu2 xian4",
+            "直播|zhi2 bo1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

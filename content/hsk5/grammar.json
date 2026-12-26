@@ -3917,6 +3917,127 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g930",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 407",
+      "title": "Ohne … kein …: 没有 … 就没有 …",
+      "summary": "Mit 没有 A，就没有 B sagt man, dass B nur dank A da ist: Ohne A gäbe es B nicht. 没有你们的帮助，就没有我的今天。 (méiyǒu nǐmen de bāngzhù, jiù méiyǒu wǒ de jīntiān) Ohne eure Hilfe wäre ich heute nicht, wo ich bin.",
+      "explain": [
+        "Beide Teile beginnen mit 没有 (méiyǒu). Im ersten steht die Bedingung, etwa eine Person, ihre Hilfe oder eine Erfahrung; im zweiten das, was daraus entstanden ist, oft etwas Großes wie 今天 (jīntiān) „das Heute“, 快乐 (kuàilè) „Glück“ oder 成功 (chénggōng) „Erfolg“. 就 (jiù) steht vor dem zweiten 没有.",
+        "Der Satz klingt fest und ein wenig feierlich. Man hört ihn beim Danken, in Reden und am Jahresende, wenn man zurückblickt. Mit 如果 (rúguǒ) gesagt, klingt es alltäglicher: 如果没有你，我就不会来北京 (rúguǒ méiyǒu nǐ, wǒ jiù bú huì lái Běijīng) „wärst du nicht gewesen, wäre ich nicht nach Peking gekommen“."
+      ],
+      "patterns": [
+        {
+          "form": "没有 A，就没有 B",
+          "de": "ohne A kein B; B gibt es nur dank A"
+        }
+      ],
+      "examples": [
+        "h5-l151-s27",
+        "h5-l151-s28",
+        "h5-l151-s29"
+      ],
+      "pitfalls": [
+        "没有 … 也没有 … (méiyǒu … yě méiyǒu …) ist etwas anderes: Es zählt nur auf, was fehlt, „weder … noch …“: 没有钱，也没有时间 „kein Geld und auch keine Zeit“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g931",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 345",
+      "title": "Gegenüberstellung: 曾经 oder 已经?",
+      "summary": "Beide stehen vor dem Verb und sagen, dass etwas vorbei oder geschehen ist. 曾经 (céngjīng) blickt auf etwas zurück, das einmal war und jetzt nicht mehr ist. 已经 (yǐjīng) sagt, dass etwas bis jetzt geschehen ist und nun gilt.",
+      "explain": [
+        "曾经 heißt „früher einmal“. Meist folgt 过 (guo) nach dem Verb: 她曾经在汉堡住过五个月 (tā céngjīng zài Hànbǎo zhùguo wǔ ge yuè) „sie hat einmal fünf Monate in Hamburg gewohnt“, jetzt wohnt sie wieder in Peking. Oft kommt danach ein Gegensatz mit 现在 (xiànzài) „jetzt“.",
+        "已经 (yǐjīng) heißt „schon“. Meist folgt 了 (le): 她已经收到了邮件 (tā yǐjīng shōudào le yóujiàn) „sie hat die Mail schon bekommen“, und das zählt jetzt. 已经 passt auch zu Zeiten und Mengen bis jetzt: 已经等了半年 (yǐjīng děng le bàn nián) „wartet schon ein halbes Jahr“."
+      ],
+      "patterns": [
+        {
+          "form": "曾经 + Verb + 过 (guo)",
+          "de": "früher einmal …, jetzt nicht mehr"
+        },
+        {
+          "form": "已经 + Verb + 了",
+          "de": "schon …, das gilt jetzt"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "曾经",
+            "text": "Etwas war früher einmal so und ist jetzt vorbei.",
+            "sentence": "h5-l152-s17"
+          },
+          {
+            "label": "已经",
+            "text": "Etwas ist bis jetzt geschehen und gilt nun.",
+            "sentence": "h5-l152-s20"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Lena erzählt, dass Xinyi früher einmal fünf Monate in Hamburg gelebt hat. Jetzt wohnt sie wieder in Peking.",
+            "answer": "h5-l152-s17",
+            "wrong": [
+              "h5-l152-s18"
+            ],
+            "why": "Das Wohnen in Hamburg ist vorbei: Das sagt 曾经 mit 过. 已经 würde sagen, dass etwas bis jetzt geschehen ist und nun gilt."
+          },
+          {
+            "situation": "Um Mitternacht ist die Mail aus Hamburg da. Xinyi hält das Handy in der Hand.",
+            "answer": "h5-l152-s20",
+            "wrong": [
+              "h5-l152-s19"
+            ],
+            "why": "Die Mail ist angekommen, und das gilt jetzt: Das sagt 已经 mit 了. 曾经 blickt auf etwas zurück, das nicht mehr so ist."
+          },
+          {
+            "situation": "Haoran wollte früher nie heiraten. Jetzt sucht er mit Xiaoyu eine Wohnung.",
+            "answer": "h5-l152-s19",
+            "wrong": [
+              "h5-l152-s20"
+            ],
+            "why": "Was er früher sagte, gilt nicht mehr: Das ist 曾经. Was er jetzt tut, steht im zweiten Teil mit 已经."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g932",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Silvester in China, 跨年 (kuànián)",
+      "summary": "China feiert zweimal Neujahr: am 1. Januar das 元旦 (Yuándàn) und einige Wochen später nach dem Mondkalender das Frühlingsfest, 春节 (Chūnjié). Die Nacht zum 1. Januar heißt 跨年夜 (kuànián yè), „die Nacht, in der man ins neue Jahr hinübergeht“.",
+      "explain": [
+        "Am 27. September 1949 beschloss die Politische Konsultativkonferenz, die Jahre nach dem gregorianischen Kalender zu zählen, und der 1. Januar wurde 元旦. Früher hieß so das Neujahr nach dem Mondkalender; seit 1914 heißt dieses 春节. 元 (yuán) bedeutet „Anfang, erstes“, und 旦 (dàn) zeigt die Sonne 日 über dem Horizont 一: der erste Morgen des Jahres.",
+        "Das große Familienfest bleibt das Frühlingsfest. Am 1. Januar hat man frei, und in der Nacht davor zählen viele mit Freunden die letzten Sekunden herunter, 倒计时 (dàojìshí), bei Konzerten, auf Plätzen oder vor dem Bildschirm. In Peking wird um Mitternacht im Großen Glockentempel, 大钟寺 (Dàzhōng Sì), eine große Glocke aus der Zeit des Kaisers Yongle hundertachtmal geschlagen: zwölf Monate, vierundzwanzig Jahresabschnitte, 节气 (jiéqì), und zweiundsiebzig Fünftagesabschnitte ergeben zusammen 108. Dazu wünscht man sich Glück für das neue Jahr."
+      ],
+      "patterns": [
+        {
+          "form": "元旦快乐 (Yuándàn kuàilè)",
+          "de": "frohes neues Jahr (am 1. Januar)"
+        },
+        {
+          "form": "新年快乐 (xīnnián kuàilè)",
+          "de": "frohes neues Jahr"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
