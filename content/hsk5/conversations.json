@@ -31352,6 +31352,940 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv31",
+      "title": "Wer ist das?",
+      "scene": "Beim Videoanruf zeigt Mama ein altes Foto aus Omas Album. Wer ist das Mädchen auf dem Fahrrad?",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "mama": {
+          "name": "妈妈",
+          "de": "Lenas Mutter",
+          "voice": "f"
+        },
+        "waipo": {
+          "name": "外婆",
+          "de": "Oma",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv31-01",
+          "who": "mama",
+          "zh": "丽娜，你刚才说浩然和晓雨要结婚了？太好了！替我祝贺他们。",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "刚才|gang1 cai2",
+            "说|shuo1",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "晓雨|xiao3 yu3",
+            "要|yao4",
+            "结婚|jie2 hun1",
+            "了|le5",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "替|ti4",
+            "我|wo3",
+            "祝贺|zhu4 he4",
+            "他们|ta1 men5"
+          ],
+          "spoken": "li4 na4 , ni3/gang1 cai2/shuo1/hao4 ran2/he2/xiao2 yu3/yao4/jie2 hun1/le5 ? tai4/hao3/le5 ! ti4/wo3/zhu4 he4/ta1 men5 .",
+          "de": "Lena, du hast gerade gesagt, Haoran und Xiaoyu heiraten? Wie schön! Gratulier ihnen von mir.",
+          "lit": "Lena, du hast eben gesagt, Haoran und Xiaoyu werden heiraten? Sehr gut! Gratuliere ihnen an meiner Stelle."
+        },
+        {
+          "id": "h5-cv31-02",
+          "who": "mama",
+          "zh": "你看这张照片，你知道这个小女孩儿是谁吗？",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "这|zhe4",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "你|ni3",
+            "知道|zhi1 dao4",
+            "这个|zhe4 ge5",
+            "小|xiao3",
+            "女孩儿|nv3 hai2 r5",
+            "是|shi4",
+            "谁|shei2",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/kan4/zhe4/zhang1/zhao4 pian4 , ni3/zhi1 dao4/zhe4 ge5/xiao2/nv3 hai2 r5/shi4/shei2/ma5 ?",
+          "de": "Schau dir dieses Foto an. Weißt du, wer das kleine Mädchen ist?",
+          "lit": "Schau dieses Foto an, weißt du, wer dieses kleine Mädchen ist?"
+        },
+        {
+          "id": "h5-cv31-03",
+          "who": "lena",
+          "zh": "让我看看……她骑着自行车，少了一颗牙，笑得真开心！",
+          "words": [
+            "让|rang4",
+            "我|wo3",
+            "看看|kan4 kan5",
+            "她|ta1",
+            "骑|qi2",
+            "着|zhe5",
+            "自行车|zi4 xing2 che1",
+            "少|shao3",
+            "了|le5",
+            "一|yi1",
+            "颗|ke1",
+            "牙|ya2",
+            "笑|xiao4",
+            "得|de5",
+            "真|zhen1",
+            "开心|kai1 xin1"
+          ],
+          "spoken": "rang4/wo3/kan4 kan5/ta1/qi2/zhe5/zi4 xing2 che1 , shao3/le5/yi4/ke1/ya2 , xiao4/de5/zhen1/kai1 xin1 !",
+          "de": "Lass mal sehen … Sie fährt Fahrrad, ihr fehlt ein Zahn, und sie lacht so fröhlich!",
+          "lit": "Lass mich sehen … Sie fährt Fahrrad, ihr fehlt ein Zahn, sie lacht wirklich fröhlich!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "让我看看……这是外公吧？",
+                "words": [
+                  "让|rang4",
+                  "我|wo3",
+                  "看看|kan4 kan5",
+                  "这|zhe4",
+                  "是|shi4",
+                  "外公|wai4 gong1",
+                  "吧|ba5"
+                ],
+                "spoken": "rang4/wo3/kan4 kan5/zhe4/shi4/wai4 gong1/ba5 ?",
+                "de": "Lass mal sehen … Ist das Opa?",
+                "why": "Mama hat nach einem kleinen Mädchen gefragt."
+              },
+              {
+                "zh": "让我看看……我不想看照片。",
+                "words": [
+                  "让|rang4",
+                  "我|wo3",
+                  "看看|kan4 kan5",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "看|kan4",
+                  "照片|zhao4 pian4"
+                ],
+                "spoken": "rang4/wo3/kan4 kan5/wo3/bu4/xiang3/kan4/zhao4 pian4 .",
+                "de": "Lass mal sehen … Ich will keine Fotos ansehen.",
+                "why": "Lena freut sich über die alten Fotos."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv31-04",
+          "who": "waipo",
+          "zh": "你猜猜，她是谁？",
+          "words": [
+            "你|ni3",
+            "猜|cai1",
+            "猜|cai1",
+            "她|ta1",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "ni3/cai1/cai1 , ta1/shi4/shei2 ?",
+          "de": "Rate mal, wer sie ist.",
+          "lit": "Rate einmal, wer ist sie?"
+        },
+        {
+          "id": "h5-cv31-05",
+          "who": "lena",
+          "zh": "是不是我妹妹？她们有点儿像。",
+          "words": [
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "妹妹|mei4 mei5",
+            "她们|ta1 men5",
+            "有点儿|you3 dian3 r5",
+            "像|xiang4"
+          ],
+          "spoken": "shi4/bu5/shi4/wo3/mei4 mei5 ? ta1 men5/you2 dian3 r5/xiang4 .",
+          "de": "Ist das meine Schwester? Die beiden sehen sich ein bisschen ähnlich.",
+          "lit": "Ist es meine jüngere Schwester? Sie ähneln sich ein bisschen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是不是欣怡？她们有点儿像。",
+                "words": [
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "欣怡|xin1 yi2",
+                  "她们|ta1 men5",
+                  "有点儿|you3 dian3 r5",
+                  "像|xiang4"
+                ],
+                "spoken": "shi4/bu5/shi4/xin1 yi2 ? ta1 men5/you2 dian3 r5/xiang4 .",
+                "de": "Ist das Xinyi? Die beiden sehen sich ein bisschen ähnlich.",
+                "why": "Xinyi ist in Peking aufgewachsen, nicht in Omas Album."
+              },
+              {
+                "zh": "是不是外公？他小时候也很瘦。",
+                "words": [
+                  "是|shi4",
+                  "不|bu4",
+                  "是|shi4",
+                  "外公|wai4 gong1",
+                  "他|ta1",
+                  "小时候|xiao3 shi2 hou5",
+                  "也|ye3",
+                  "很|hen3",
+                  "瘦|shou4"
+                ],
+                "spoken": "shi4/bu5/shi4/wai4 gong1 ? ta1/xiao3 shi2 hou5/ye2/hen3/shou4 .",
+                "de": "Ist das Opa? Er war als Kind auch sehr dünn.",
+                "why": "Auf dem Foto ist ein Mädchen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv31-06",
+          "who": "mama",
+          "zh": "不是你妹妹。这是七十年代的照片，那时候你妹妹还没有出生呢。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "你|ni3",
+            "妹妹|mei4 mei5",
+            "这|zhe4",
+            "是|shi4",
+            "七|qi1",
+            "十|shi2",
+            "年代|nian2 dai4",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "那|na4",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "妹妹|mei4 mei5",
+            "还|hai2",
+            "没有|mei2 you3",
+            "出生|chu1 sheng1",
+            "呢|ne5"
+          ],
+          "spoken": "bu2/shi4/ni3/mei4 mei5 . zhe4/shi4/qi1/shi2/nian2 dai4/de5/zhao4 pian4 , na4/shi2 hou5/ni3/mei4 mei5/hai2/mei2 you3/chu1 sheng1/ne5 .",
+          "de": "Nicht deine Schwester. Das Foto ist aus den Siebzigern, da war deine Schwester noch gar nicht geboren.",
+          "lit": "Nicht deine jüngere Schwester. Das ist ein Foto der siebziger Jahre, damals war deine jüngere Schwester noch nicht geboren."
+        },
+        {
+          "id": "h5-cv31-07",
+          "who": "lena",
+          "zh": "七十年代？那……是不是妈妈你？",
+          "words": [
+            "七|qi1",
+            "十|shi2",
+            "年代|nian2 dai4",
+            "那|na4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "妈妈|ma1 ma5",
+            "你|ni3"
+          ],
+          "spoken": "qi1/shi2/nian2 dai4 ? na4/shi4/bu5/shi4/ma1 ma5/ni3 ?",
+          "de": "Aus den Siebzigern? Dann … bist du das, Mama?",
+          "lit": "Siebziger Jahre? Dann … bist es du, Mama?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "七十年代？那是我吧！",
+                "words": [
+                  "七|qi1",
+                  "十|shi2",
+                  "年代|nian2 dai4",
+                  "那|na4",
+                  "是|shi4",
+                  "我|wo3",
+                  "吧|ba5"
+                ],
+                "spoken": "qi1/shi2/nian2 dai4 ? na4/shi4/wo3/ba5 !",
+                "de": "Aus den Siebzigern? Dann bin ich das!",
+                "why": "In den Siebzigern war Lena noch nicht geboren."
+              },
+              {
+                "zh": "七十年代？那是外婆当年的照片。",
+                "words": [
+                  "七|qi1",
+                  "十|shi2",
+                  "年代|nian2 dai4",
+                  "那|na4",
+                  "是|shi4",
+                  "外婆|wai4 po2",
+                  "当年|dang1 nian2",
+                  "的|de5",
+                  "照片|zhao4 pian4"
+                ],
+                "spoken": "qi1/shi2/nian2 dai4 ? na4/shi4/wai4 po2/dang1 nian2/de5/zhao4 pian4 .",
+                "de": "Aus den Siebzigern? Dann ist es ein Foto von Oma damals.",
+                "why": "In den Siebzigern war Oma schon erwachsen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv31-08",
+          "who": "waipo",
+          "zh": "对！这是你妈妈七岁的时候，那年她刚会骑自行车。",
+          "words": [
+            "对|dui4",
+            "这|zhe4",
+            "是|shi4",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "七|qi1",
+            "岁|sui4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "那|na4",
+            "年|nian2",
+            "她|ta1",
+            "刚|gang1",
+            "会|hui4",
+            "骑|qi2",
+            "自行车|zi4 xing2 che1"
+          ],
+          "spoken": "dui4 ! zhe4/shi4/ni3/ma1 ma5/qi1/sui4/de5/shi2 hou5 , na4/nian2/ta1/gang1/hui4/qi2/zi4 xing2 che1 .",
+          "de": "Genau! Da war deine Mutter sieben, sie konnte gerade Fahrrad fahren.",
+          "lit": "Richtig! Das ist, als deine Mama sieben Jahre alt war, in dem Jahr konnte sie gerade Fahrrad fahren."
+        },
+        {
+          "id": "h5-cv31-09",
+          "who": "mama",
+          "zh": "那天我从车上掉下来，牙也掉了一颗。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "我|wo3",
+            "从|cong2",
+            "车|che1",
+            "上|shang4",
+            "掉|diao4",
+            "下来|xia4 lai2",
+            "牙|ya2",
+            "也|ye3",
+            "掉|diao4",
+            "了|le5",
+            "一|yi1",
+            "颗|ke1"
+          ],
+          "spoken": "na4/tian1/wo3/cong2/che1/shang5/diao4/xia4 lai5 , ya2/ye3/diao4/le5/yi4/ke1 .",
+          "de": "An dem Tag bin ich vom Rad gefallen und habe dabei einen Zahn verloren.",
+          "lit": "An jenem Tag bin ich vom Rad heruntergefallen, ein Zahn ist auch herausgefallen."
+        },
+        {
+          "id": "h5-cv31-10",
+          "who": "lena",
+          "zh": "真的吗？我从来没见过妈妈小时候的照片。",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "我|wo3",
+            "从来|cong2 lai2",
+            "没|mei2",
+            "见|jian4",
+            "过|guo5",
+            "妈妈|ma1 ma5",
+            "小时候|xiao3 shi2 hou5",
+            "的|de5",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "zhen1/de5/ma5 ? wo3/cong2 lai2/mei2/jian4/guo5/ma1 ma5/xiao3 shi2 hou5/de5/zhao4 pian4 .",
+          "de": "Wirklich? Ich habe noch nie Fotos von dir als Kind gesehen.",
+          "lit": "Wirklich? Ich habe nie Fotos von Mama als Kind gesehen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "真的吗？这张照片是我拍的。",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "吗|ma5",
+                  "这|zhe4",
+                  "张|zhang1",
+                  "照片|zhao4 pian4",
+                  "是|shi4",
+                  "我|wo3",
+                  "拍|pai1",
+                  "的|de5"
+                ],
+                "spoken": "zhen1/de5/ma5 ? zhe4/zhang1/zhao4 pian4/shi4/wo3/pai1/de5 .",
+                "de": "Wirklich? Das Foto habe ich gemacht.",
+                "why": "Damals war Lena noch nicht geboren."
+              },
+              {
+                "zh": "我知道，这张照片我每天都看。",
+                "words": [
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "这|zhe4",
+                  "张|zhang1",
+                  "照片|zhao4 pian4",
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "看|kan4"
+                ],
+                "spoken": "wo3/zhi1 dao4 , zhe4/zhang1/zhao4 pian4/wo2/mei3/tian1/dou1/kan4 .",
+                "de": "Ich weiß, das Foto sehe ich mir jeden Tag an.",
+                "why": "Das Album lag lange oben, Lena kennt es nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv31-11",
+          "who": "waipo",
+          "zh": "从前照片很贵，一年拍不了几张，所以每一张都很珍贵。",
+          "words": [
+            "从前|cong2 qian2",
+            "照片|zhao4 pian4",
+            "很|hen3",
+            "贵|gui4",
+            "一|yi1",
+            "年|nian2",
+            "拍|pai1",
+            "不|bu4",
+            "了|liao3",
+            "几|ji3",
+            "张|zhang1",
+            "所以|suo3 yi3",
+            "每|mei3",
+            "一|yi1",
+            "张|zhang1",
+            "都|dou1",
+            "很|hen3",
+            "珍贵|zhen1 gui4"
+          ],
+          "spoken": "cong2 qian2/zhao4 pian4/hen3/gui4 , yi4/nian2/pai1/bu4/liao2/ji3/zhang1 , suo2 yi2/mei3/yi4/zhang1/dou1/hen3/zhen1 gui4 .",
+          "de": "Früher waren Fotos teuer, man machte im Jahr nur ein paar, darum ist jedes kostbar.",
+          "lit": "Früher waren Fotos sehr teuer, im Jahr konnte man nicht viele machen, darum ist jedes sehr kostbar."
+        },
+        {
+          "id": "h5-cv31-12",
+          "who": "mama",
+          "zh": "你看，后面站着的这个高个子，就是你外公。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "后面|hou4 mian4",
+            "站|zhan4",
+            "着|zhe5",
+            "的|de5",
+            "这个|zhe4 ge5",
+            "高|gao1",
+            "个子|ge4 zi5",
+            "就是|jiu4 shi4",
+            "你|ni3",
+            "外公|wai4 gong1"
+          ],
+          "spoken": "ni3/kan4 , hou4 mian5/zhan4/zhe5/de5/zhe4 ge5/gao1/ge4 zi5 , jiu4 shi4/ni3/wai4 gong1 .",
+          "de": "Schau, der große Mann, der dahinter steht, ist dein Opa.",
+          "lit": "Schau, dieser Große, der hinten steht, ist eben dein Opa."
+        },
+        {
+          "id": "h5-cv31-13",
+          "who": "lena",
+          "zh": "外公那时候真年轻！他手里拿的是什么？",
+          "words": [
+            "外公|wai4 gong1",
+            "那|na4",
+            "时候|shi2 hou5",
+            "真|zhen1",
+            "年轻|nian2 qing1",
+            "他|ta1",
+            "手|shou3",
+            "里|li3",
+            "拿|na2",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "wai4 gong1/na4/shi2 hou5/zhen1/nian2 qing1 ! ta1/shou3/li5/na2/de5/shi4/shen2 me5 ?",
+          "de": "Opa war damals so jung! Was hält er in der Hand?",
+          "lit": "Opa war damals wirklich jung! Was ist es, das er in der Hand nimmt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "外公那时候已经很老了。",
+                "words": [
+                  "外公|wai4 gong1",
+                  "那|na4",
+                  "时候|shi2 hou5",
+                  "已经|yi3 jing1",
+                  "很|hen3",
+                  "老|lao3",
+                  "了|le5"
+                ],
+                "spoken": "wai4 gong1/na4/shi2 hou5/yi3 jing1/hen2/lao3/le5 .",
+                "de": "Opa war damals schon sehr alt.",
+                "why": "Auf dem Foto ist Opa noch jung."
+              },
+              {
+                "zh": "这是谁？我不认识他。",
+                "words": [
+                  "这|zhe4",
+                  "是|shi4",
+                  "谁|shei2",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "他|ta1"
+                ],
+                "spoken": "zhe4/shi4/shei2 ? wo3/bu2/ren4 shi5/ta1 .",
+                "de": "Wer ist das? Den kenne ich nicht.",
+                "why": "Mama hat gerade gesagt, dass es Opa ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv31-14",
+          "who": "waipo",
+          "zh": "是一个相机。你外公最喜欢拍照，什么都要拍下来。",
+          "words": [
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "相机|xiang4 ji1",
+            "你|ni3",
+            "外公|wai4 gong1",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "拍照|pai1 zhao4",
+            "什么|shen2 me5",
+            "都|dou1",
+            "要|yao4",
+            "拍|pai1",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "shi4/yi2/ge5/xiang4 ji1 . ni3/wai4 gong1/zui4/xi3 huan5/pai1 zhao4 , shen2 me5/dou1/yao4/pai1/xia4 lai5 .",
+          "de": "Eine Kamera. Dein Opa hat am liebsten fotografiert, alles wollte er festhalten.",
+          "lit": "Es ist eine Kamera. Dein Opa fotografierte am liebsten, alles wollte er abfotografieren."
+        },
+        {
+          "id": "h5-cv31-15",
+          "who": "mama",
+          "zh": "所以相册里很少有他自己，都是他给我们拍的。",
+          "words": [
+            "所以|suo3 yi3",
+            "相册|xiang4 ce4",
+            "里|li3",
+            "很|hen3",
+            "少|shao3",
+            "有|you3",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "都|dou1",
+            "是|shi4",
+            "他|ta1",
+            "给|gei3",
+            "我们|wo3 men5",
+            "拍|pai1",
+            "的|de5"
+          ],
+          "spoken": "suo2 yi3/xiang4 ce4/li2/hen2/shao2/you3/ta1/zi4 ji3 , dou1/shi4/ta1/gei2/wo3 men5/pai1/de5 .",
+          "de": "Darum ist er selbst kaum im Album, fast alle Fotos hat er von uns gemacht.",
+          "lit": "Darum gibt es im Album sehr wenig von ihm selbst, alle sind von ihm für uns gemacht."
+        },
+        {
+          "id": "h5-cv31-16",
+          "who": "lena",
+          "zh": "原来是这样。那以后我们多给外婆拍几张吧！",
+          "words": [
+            "原来|yuan2 lai2",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "那|na4",
+            "以后|yi3 hou4",
+            "我们|wo3 men5",
+            "多|duo1",
+            "给|gei3",
+            "外婆|wai4 po2",
+            "拍|pai1",
+            "几|ji3",
+            "张|zhang1",
+            "吧|ba5"
+          ],
+          "spoken": "yuan2 lai2/shi4/zhe4 yang4 . na4/yi3 hou4/wo3 men5/duo1/gei3/wai4 po2/pai1/ji3/zhang1/ba5 !",
+          "de": "Ach so ist das. Dann machen wir ab jetzt mehr Fotos von Oma!",
+          "lit": "Ursprünglich ist es so. Dann machen wir später für Oma ein paar Fotos mehr!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "原来是这样。那我们把相册扔了吧！",
+                "words": [
+                  "原来|yuan2 lai2",
+                  "是|shi4",
+                  "这样|zhe4 yang4",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "把|ba3",
+                  "相册|xiang4 ce4",
+                  "扔|reng1",
+                  "了|le5",
+                  "吧|ba5"
+                ],
+                "spoken": "yuan2 lai2/shi4/zhe4 yang4 . na4/wo3 men5/ba3/xiang4 ce4/reng1/le5/ba5 !",
+                "de": "Ach so ist das. Dann werfen wir das Album weg!",
+                "why": "Das Album ist für alle sehr kostbar."
+              },
+              {
+                "zh": "原来是这样。外公不喜欢照相。",
+                "words": [
+                  "原来|yuan2 lai2",
+                  "是|shi4",
+                  "这样|zhe4 yang4",
+                  "外公|wai4 gong1",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "照相|zhao4 xiang4"
+                ],
+                "spoken": "yuan2 lai2/shi4/zhe4 yang4 . wai4 gong1/bu4/xi3 huan5/zhao4 xiang4 .",
+                "de": "Ach so ist das. Opa hat nicht gern fotografiert.",
+                "why": "Oma hat gerade das Gegenteil gesagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv31-17",
+          "who": "waipo",
+          "zh": "好啊，可是你得先回汉堡。",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "可是|ke3 shi4",
+            "你|ni3",
+            "得|dei3",
+            "先|xian1",
+            "回|hui2",
+            "汉堡|han4 bao3"
+          ],
+          "spoken": "hao3/a5 , ke3 shi4/ni2/dei3/xian1/hui2/han4 bao3 .",
+          "de": "Gern, aber dafür musst du erst nach Hamburg kommen.",
+          "lit": "Gut, aber du musst zuerst nach Hamburg zurückkommen."
+        },
+        {
+          "id": "h5-cv31-18",
+          "who": "lena",
+          "zh": "明年夏天我一定回去！",
+          "words": [
+            "明年|ming2 nian2",
+            "夏天|xia4 tian1",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "回去|hui2 qu4"
+          ],
+          "spoken": "ming2 nian2/xia4 tian1/wo3/yi2 ding4/hui2 qu5 !",
+          "de": "Nächsten Sommer komme ich bestimmt!",
+          "lit": "Nächsten Sommer gehe ich bestimmt zurück!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我不回汉堡，太远了。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "回|hui2",
+                  "汉堡|han4 bao3",
+                  "太|tai4",
+                  "远|yuan3",
+                  "了|le5"
+                ],
+                "spoken": "wo3/bu4/hui2/han4 bao3 , tai4/yuan3/le5 .",
+                "de": "Ich komme nicht nach Hamburg, das ist zu weit.",
+                "why": "Lena will Oma gern wiedersehen."
+              },
+              {
+                "zh": "外婆，你自己拍吧。",
+                "words": [
+                  "外婆|wai4 po2",
+                  "你|ni3",
+                  "自己|zi4 ji3",
+                  "拍|pai1",
+                  "吧|ba5"
+                ],
+                "spoken": "wai4 po2 , ni3/zi4 ji3/pai1/ba5 .",
+                "de": "Oma, mach die Fotos doch selbst.",
+                "why": "Lena wollte die Fotos gemeinsam machen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv31-19",
+          "who": "mama",
+          "zh": "这张照片我替你拍下来，晚上发给你。",
+          "words": [
+            "这|zhe4",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "我|wo3",
+            "替|ti4",
+            "你|ni3",
+            "拍|pai1",
+            "下来|xia4 lai2",
+            "晚上|wan3 shang5",
+            "发|fa1",
+            "给|gei3",
+            "你|ni3"
+          ],
+          "spoken": "zhe4/zhang1/zhao4 pian4/wo3/ti4/ni3/pai1/xia4 lai5 , wan3 shang5/fa1/gei2/ni3 .",
+          "de": "Dieses Foto fotografiere ich für dich ab und schicke es dir heute Abend.",
+          "lit": "Dieses Foto fotografiere ich an deiner Stelle ab und schicke es dir abends."
+        }
+      ],
+      "questions": [
+        {
+          "type": "zh",
+          "at": "h5-cv31-03",
+          "q": {
+            "id": "h5-cv31-q1",
+            "zh": "照片上的小女孩儿在做什么？",
+            "words": [
+              "照片|zhao4 pian4",
+              "上|shang4",
+              "的|de5",
+              "小|xiao3",
+              "女孩儿|nv3 hai2 r5",
+              "在|zai4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "zhao4 pian4/shang4/de5/xiao2/nv3 hai2 r5/zai4/zuo4/shen2 me5 ?",
+            "de": "Was macht das kleine Mädchen auf dem Foto?"
+          },
+          "options": [
+            {
+              "id": "h5-cv31-q1a",
+              "zh": "骑自行车。",
+              "words": [
+                "骑|qi2",
+                "自行车|zi4 xing2 che1"
+              ],
+              "spoken": "qi2/zi4 xing2 che1 .",
+              "de": "Sie fährt Fahrrad."
+            },
+            {
+              "id": "h5-cv31-q1b",
+              "zh": "吃饼干。",
+              "words": [
+                "吃|chi1",
+                "饼干|bing3 gan1"
+              ],
+              "spoken": "chi1/bing3 gan1 .",
+              "de": "Sie isst Kekse."
+            },
+            {
+              "id": "h5-cv31-q1c",
+              "zh": "写信。",
+              "words": [
+                "写|xie3",
+                "信|xin4"
+              ],
+              "spoken": "xie3/xin4 .",
+              "de": "Sie schreibt einen Brief."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Für wen hält Lena das Mädchen zuerst?",
+          "options": [
+            "für ihre Schwester",
+            "für Xinyi",
+            "für Oma"
+          ],
+          "answer": 0,
+          "at": "h5-cv31-05"
+        },
+        {
+          "type": "who",
+          "line": "h5-cv31-06"
+        },
+        {
+          "q": "Aus welchem Jahrzehnt ist das Foto?",
+          "options": [
+            "aus den Siebzigern",
+            "aus den Sechzigern",
+            "aus den Neunzigern"
+          ],
+          "answer": 0,
+          "at": "h5-cv31-06"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv31-06",
+          "at": "h5-cv31-08",
+          "q": {
+            "id": "h5-cv31-q2",
+            "zh": "照片上的小女孩儿是谁？",
+            "words": [
+              "照片|zhao4 pian4",
+              "上|shang4",
+              "的|de5",
+              "小|xiao3",
+              "女孩儿|nv3 hai2 r5",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "zhao4 pian4/shang4/de5/xiao2/nv3 hai2 r5/shi4/shei2 ?",
+            "de": "Wer ist das kleine Mädchen auf dem Foto?"
+          },
+          "options": [
+            {
+              "id": "h5-cv31-q2a",
+              "zh": "丽娜的妈妈。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "li4 na4/de5/ma1 ma5 .",
+              "de": "Lenas Mutter."
+            },
+            {
+              "id": "h5-cv31-q2b",
+              "zh": "丽娜的妹妹。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "妹妹|mei4 mei5"
+              ],
+              "spoken": "li4 na4/de5/mei4 mei5 .",
+              "de": "Lenas Schwester."
+            },
+            {
+              "id": "h5-cv31-q2c",
+              "zh": "丽娜的外婆。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "外婆|wai4 po2"
+              ],
+              "spoken": "li4 na4/de5/wai4 po2 .",
+              "de": "Lenas Oma."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv31-11",
+          "gap": 17,
+          "wrong": [
+            "收集|shou1 ji2",
+            "碰见|peng4 jian4"
+          ]
+        },
+        {
+          "q": "Warum ist Opa selbst nur selten im Album?",
+          "options": [
+            "Er hat meistens selbst fotografiert.",
+            "Er mochte keine Fotos.",
+            "Seine Fotos sind verloren gegangen."
+          ],
+          "answer": 0,
+          "at": "h5-cv31-15",
+          "from": "h5-cv31-14"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv31-17",
+          "q": {
+            "id": "h5-cv31-q3",
+            "zh": "外婆说，丽娜得先做什么？",
+            "words": [
+              "外婆|wai4 po2",
+              "说|shuo1",
+              "丽娜|li4 na4",
+              "得|dei3",
+              "先|xian1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wai4 po2/shuo1 , li4 na4/dei3/xian1/zuo4/shen2 me5 ?",
+            "de": "Was muss Lena laut Oma zuerst tun?"
+          },
+          "options": [
+            {
+              "id": "h5-cv31-q3a",
+              "zh": "回汉堡。",
+              "words": [
+                "回|hui2",
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "hui2/han4 bao3 .",
+              "de": "Nach Hamburg kommen."
+            },
+            {
+              "id": "h5-cv31-q3b",
+              "zh": "买一个相机。",
+              "words": [
+                "买|mai3",
+                "一|yi1",
+                "个|ge4",
+                "相机|xiang4 ji1"
+              ],
+              "spoken": "mai3/yi2/ge5/xiang4 ji1 .",
+              "de": "Eine Kamera kaufen."
+            },
+            {
+              "id": "h5-cv31-q3c",
+              "zh": "去上海。",
+              "words": [
+                "去|qu4",
+                "上海|shang4 hai3"
+              ],
+              "spoken": "qu4/shang4 hai3 .",
+              "de": "Nach Shanghai fahren."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv31-08",
+            "h5-cv31-11",
+            "h5-cv31-15"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "相册|xiang4 ce4",
+            "珍贵|zhen1 gui4",
+            "年代|nian2 dai4",
+            "外公|wai4 gong1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
