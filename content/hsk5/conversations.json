@@ -18831,6 +18831,1037 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv19",
+      "title": "Wind über Dunhuang",
+      "scene": "Im Flugzeug nach Dunhuang fragt Lena die Flugbegleiterin aus, dann meldet sich der Pilot.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "chengwu": {
+          "name": "乘务员",
+          "de": "die Flugbegleiterin",
+          "voice": "f"
+        },
+        "feixing": {
+          "name": "飞行员",
+          "de": "der Pilot",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv19-01",
+          "who": "chengwu",
+          "zh": "您好，请问您想喝什么？我们有咖啡、茶和果汁。",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "请问|qing3 wen4",
+            "您|nin2",
+            "想|xiang3",
+            "喝|he1",
+            "什么|shen2 me5",
+            "我们|wo3 men5",
+            "有|you3",
+            "咖啡|ka1 fei1",
+            "茶|cha2",
+            "和|he2",
+            "果汁|guo3 zhi1"
+          ],
+          "spoken": "nin2/hao3 , qing3 wen4/nin2/xiang3/he1/shen2 me5 ? wo3 men5/you3/ka1 fei1 , cha2/he2/guo3 zhi1 .",
+          "de": "Hallo, was möchten Sie trinken? Wir haben Kaffee, Tee und Saft.",
+          "lit": "Hallo, darf ich fragen, was Sie trinken möchten? Wir haben Kaffee, Tee und Saft."
+        },
+        {
+          "id": "h5-cv19-02",
+          "who": "lena",
+          "zh": "请给我一杯果汁，谢谢。请问，敦煌现在热吗？",
+          "words": [
+            "请|qing3",
+            "给|gei3",
+            "我|wo3",
+            "一|yi1",
+            "杯|bei1",
+            "果汁|guo3 zhi1",
+            "谢谢|xie4 xie5",
+            "请问|qing3 wen4",
+            "敦煌|dun1 huang2",
+            "现在|xian4 zai4",
+            "热|re4",
+            "吗|ma5"
+          ],
+          "spoken": "qing2/gei2/wo3/yi4/bei1/guo3 zhi1 , xie4 xie5 . qing3 wen4 , dun1 huang2/xian4 zai4/re4/ma5 ?",
+          "de": "Einen Saft bitte, danke. Sagen Sie, ist es in Dunhuang gerade heiß?",
+          "lit": "Bitte geben Sie mir ein Glas Saft, danke. Darf ich fragen, ist Dunhuang jetzt heiß?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "请给我一杯咖啡，再帮我打开窗户。",
+                "words": [
+                  "请|qing3",
+                  "给|gei3",
+                  "我|wo3",
+                  "一|yi1",
+                  "杯|bei1",
+                  "咖啡|ka1 fei1",
+                  "再|zai4",
+                  "帮|bang1",
+                  "我|wo3",
+                  "打开|da3 kai1",
+                  "窗户|chuang1 hu5"
+                ],
+                "spoken": "qing2/gei2/wo3/yi4/bei1/ka1 fei1 , zai4/bang1/wo2/da3 kai1/chuang1 hu5 .",
+                "de": "Einen Kaffee bitte, und machen Sie mir das Fenster auf.",
+                "why": "Im Flugzeug kann man kein Fenster öffnen."
+              },
+              {
+                "zh": "我不渴，请给我一张去上海的机票。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "渴|ke3",
+                  "请|qing3",
+                  "给|gei3",
+                  "我|wo3",
+                  "一|yi1",
+                  "张|zhang1",
+                  "去|qu4",
+                  "上海|shang4 hai3",
+                  "的|de5",
+                  "机票|ji1 piao4"
+                ],
+                "spoken": "wo3/bu4/ke3 , qing2/gei2/wo3/yi4/zhang1/qu4/shang4 hai3/de5/ji1 piao4 .",
+                "de": "Ich habe keinen Durst. Geben Sie mir bitte ein Ticket nach Shanghai.",
+                "why": "Lena sitzt schon im Flugzeug nach Dunhuang."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv19-03",
+          "who": "chengwu",
+          "zh": "白天很热，今天地面的温度特别高。不过晚上会凉快很多。",
+          "words": [
+            "白天|bai2 tian1",
+            "很|hen3",
+            "热|re4",
+            "今天|jin1 tian1",
+            "地面|di4 mian4",
+            "的|de5",
+            "温度|wen1 du4",
+            "特别|te4 bie2",
+            "高|gao1",
+            "不过|bu2 guo4",
+            "晚上|wan3 shang5",
+            "会|hui4",
+            "凉快|liang2 kuai5",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "bai2 tian1/hen3/re4 , jin1 tian1/di4 mian4/de5/wen1 du4/te4 bie2/gao1 . bu2 guo4/wan3 shang5/hui4/liang2 kuai5/hen3/duo1 .",
+          "de": "Tagsüber ist es sehr heiß, heute ist es am Boden besonders warm. Abends wird es aber viel kühler.",
+          "lit": "Am Tag ist es sehr heiß, heute ist die Temperatur am Boden besonders hoch. Aber am Abend wird es viel kühler sein."
+        },
+        {
+          "id": "h5-cv19-04",
+          "who": "xinyi",
+          "zh": "您是敦煌人吗？",
+          "words": [
+            "您|nin2",
+            "是|shi4",
+            "敦煌|dun1 huang2",
+            "人|ren2",
+            "吗|ma5"
+          ],
+          "spoken": "nin2/shi4/dun1 huang2/ren2/ma5 ?",
+          "de": "Sind Sie aus Dunhuang?",
+          "lit": "Sind Sie ein Mensch aus Dunhuang?"
+        },
+        {
+          "id": "h5-cv19-05",
+          "who": "chengwu",
+          "zh": "不是，可是我每个星期都飞敦煌，已经飞了五年了。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "可是|ke3 shi4",
+            "我|wo3",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "都|dou1",
+            "飞|fei1",
+            "敦煌|dun1 huang2",
+            "已经|yi3 jing1",
+            "飞|fei1",
+            "了|le5",
+            "五|wu3",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "bu2/shi4 , ke3 shi4/wo2/mei3/ge5/xing1 qi1/dou1/fei1/dun1 huang2 , yi3 jing1/fei1/le5/wu3/nian2/le5 .",
+          "de": "Nein, aber ich fliege jede Woche nach Dunhuang, schon seit fünf Jahren.",
+          "lit": "Nein, aber ich fliege jede Woche Dunhuang an, ich fliege schon fünf Jahre."
+        },
+        {
+          "id": "h5-cv19-06",
+          "who": "lena",
+          "zh": "那您一定很了解那里。从飞机上能看到什么？",
+          "words": [
+            "那|na4",
+            "您|nin2",
+            "一定|yi2 ding4",
+            "很|hen3",
+            "了解|liao3 jie3",
+            "那里|na4 li3",
+            "从|cong2",
+            "飞机|fei1 ji1",
+            "上|shang4",
+            "能|neng2",
+            "看|kan4",
+            "到|dao4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "na4/nin2/yi2 ding4/hen2/liao2 jie3/na4 li5 . cong2/fei1 ji1/shang5/neng2/kan4/dao4/shen2 me5 ?",
+          "de": "Dann kennen Sie sich dort sicher gut aus. Was sieht man vom Flugzeug aus?",
+          "lit": "Dann verstehen Sie dort sicher viel. Was kann man vom Flugzeug aus sehen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那您一定很累。我们下飞机吧。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "一定|yi2 ding4",
+                  "很|hen3",
+                  "累|lei4",
+                  "我们|wo3 men5",
+                  "下|xia4",
+                  "飞机|fei1 ji1",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/nin2/yi2 ding4/hen3/lei4 . wo3 men5/xia4/fei1 ji1/ba5 .",
+                "de": "Dann sind Sie sicher sehr müde. Steigen wir aus.",
+                "why": "Sie sind mitten im Flug."
+              },
+              {
+                "zh": "那您一定没去过敦煌。",
+                "words": [
+                  "那|na4",
+                  "您|nin2",
+                  "一定|yi2 ding4",
+                  "没|mei2",
+                  "去|qu4",
+                  "过|guo5",
+                  "敦煌|dun1 huang2"
+                ],
+                "spoken": "na4/nin2/yi2 ding4/mei2/qu4/guo5/dun1 huang2 .",
+                "de": "Dann waren Sie sicher noch nie in Dunhuang.",
+                "why": "Sie fliegt jede Woche dorthin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv19-07",
+          "who": "chengwu",
+          "zh": "飞机接近敦煌的时候，您往下看，地面上全是黄色的沙子，一棵树也没有。",
+          "words": [
+            "飞机|fei1 ji1",
+            "接近|jie1 jin4",
+            "敦煌|dun1 huang2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "您|nin2",
+            "往|wang3",
+            "下|xia4",
+            "看|kan4",
+            "地面|di4 mian4",
+            "上|shang4",
+            "全|quan2",
+            "是|shi4",
+            "黄色|huang2 se4",
+            "的|de5",
+            "沙子|sha1 zi5",
+            "一|yi1",
+            "棵|ke1",
+            "树|shu4",
+            "也|ye3",
+            "没有|mei2 you3"
+          ],
+          "spoken": "fei1 ji1/jie1 jin4/dun1 huang2/de5/shi2 hou5 , nin2/wang3/xia4/kan4 , di4 mian4/shang5/quan2/shi4/huang2 se4/de5/sha1 zi5 , yi4/ke1/shu4/ye3/mei2 you3 .",
+          "de": "Wenn wir uns Dunhuang nähern, schauen Sie hinunter: Unten ist alles gelber Sand, kein einziger Baum.",
+          "lit": "Wenn das Flugzeug sich Dunhuang nähert, schauen Sie nach unten: Auf dem Boden ist alles gelber Sand, es gibt nicht einen Baum."
+        },
+        {
+          "id": "h5-cv19-08",
+          "who": "xinyi",
+          "zh": "一棵树也没有？那里的人住在哪儿？",
+          "words": [
+            "一|yi1",
+            "棵|ke1",
+            "树|shu4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "那里|na4 li3",
+            "的|de5",
+            "人|ren2",
+            "住|zhu4",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "yi4/ke1/shu4/ye3/mei2 you3 ? na4 li5/de5/ren2/zhu4/zai4/na3 r5 ?",
+          "de": "Kein einziger Baum? Wo wohnen dann die Menschen dort?",
+          "lit": "Nicht ein Baum? Wo wohnen die Menschen dort?"
+        },
+        {
+          "id": "h5-cv19-09",
+          "who": "chengwu",
+          "zh": "城里有水，也有树。敦煌是丝绸之路上的城市，有着两千多年的历史。",
+          "words": [
+            "城|cheng2",
+            "里|li3",
+            "有|you3",
+            "水|shui3",
+            "也|ye3",
+            "有|you3",
+            "树|shu4",
+            "敦煌|dun1 huang2",
+            "是|shi4",
+            "丝绸之路|si1 chou2 zhi1 lu4",
+            "上|shang4",
+            "的|de5",
+            "城市|cheng2 shi4",
+            "有着|you3 zhe5",
+            "两|liang3",
+            "千|qian1",
+            "多|duo1",
+            "年|nian2",
+            "的|de5",
+            "历史|li4 shi3"
+          ],
+          "spoken": "cheng2/li2/you2/shui3 , ye2/you3/shu4 . dun1 huang2/shi4/si1 chou2 zhi1 lu4/shang4/de5/cheng2 shi4 , you3 zhe5/liang3/qian1/duo1/nian2/de5/li4 shi3 .",
+          "de": "In der Stadt gibt es Wasser und auch Bäume. Dunhuang ist eine Stadt an der Seidenstraße mit über zweitausend Jahren Geschichte.",
+          "lit": "In der Stadt gibt es Wasser, es gibt auch Bäume. Dunhuang ist eine Stadt auf der Seidenstraße, sie hat über zweitausend Jahre Geschichte."
+        },
+        {
+          "id": "h5-cv19-10",
+          "who": "feixing",
+          "zh": "各位乘客，我是飞行员。敦煌现在风很大，降落的时候飞机可能会摇得比较厉害，请大家回到座位上。",
+          "words": [
+            "各位|ge4 wei4",
+            "乘客|cheng2 ke4",
+            "我|wo3",
+            "是|shi4",
+            "飞行员|fei1 xing2 yuan2",
+            "敦煌|dun1 huang2",
+            "现在|xian4 zai4",
+            "风|feng1",
+            "很|hen3",
+            "大|da4",
+            "降落|jiang4 luo4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "飞机|fei1 ji1",
+            "可能|ke3 neng2",
+            "会|hui4",
+            "摇|yao2",
+            "得|de5",
+            "比较|bi3 jiao4",
+            "厉害|li4 hai5",
+            "请|qing3",
+            "大家|da4 jia1",
+            "回|hui2",
+            "到|dao4",
+            "座位|zuo4 wei4",
+            "上|shang4"
+          ],
+          "spoken": "ge4 wei4/cheng2 ke4 , wo3/shi4/fei1 xing2 yuan2 . dun1 huang2/xian4 zai4/feng1/hen3/da4 , jiang4 luo4/de5/shi2 hou5/fei1 ji1/ke3 neng2/hui4/yao2/de5/bi3 jiao4/li4 hai5 , qing3/da4 jia1/hui2/dao4/zuo4 wei4/shang4 .",
+          "de": "Liebe Fluggäste, hier spricht der Pilot. In Dunhuang weht gerade starker Wind. Bei der Landung kann das Flugzeug ziemlich wackeln. Bitte kehren Sie alle zu Ihren Plätzen zurück.",
+          "lit": "Alle Fluggäste, ich bin der Pilot. In Dunhuang ist der Wind jetzt sehr stark, beim Landen kann das Flugzeug vielleicht ziemlich heftig schwanken, bitte kehren alle zu den Sitzplätzen zurück."
+        },
+        {
+          "id": "h5-cv19-11",
+          "who": "lena",
+          "zh": "风很大？飞机还能降落吗？我有点儿紧张。",
+          "words": [
+            "风|feng1",
+            "很|hen3",
+            "大|da4",
+            "飞机|fei1 ji1",
+            "还|hai2",
+            "能|neng2",
+            "降落|jiang4 luo4",
+            "吗|ma5",
+            "我|wo3",
+            "有点儿|you3 dian3 r5",
+            "紧张|jin3 zhang1"
+          ],
+          "spoken": "feng1/hen3/da4 ? fei1 ji1/hai2/neng2/jiang4 luo4/ma5 ? wo2/you2 dian2 r5/jin3 zhang1 .",
+          "de": "Starker Wind? Kann das Flugzeug überhaupt noch landen? Ich bin etwas nervös.",
+          "lit": "Der Wind ist sehr stark? Kann das Flugzeug noch landen? Ich bin ein bisschen nervös.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "风很大？太好了，我最喜欢飞机摇来摇去了！",
+                "words": [
+                  "风|feng1",
+                  "很|hen3",
+                  "大|da4",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我|wo3",
+                  "最|zui4",
+                  "喜欢|xi3 huan5",
+                  "飞机|fei1 ji1",
+                  "摇|yao2",
+                  "来|lai2",
+                  "摇|yao2",
+                  "去|qu4",
+                  "了|le5"
+                ],
+                "spoken": "feng1/hen3/da4 ? tai4/hao3/le5 , wo3/zui4/xi3 huan5/fei1 ji1/yao2/lai2/yao2/qu4/le5 !",
+                "de": "Starker Wind? Super, ich liebe es, wenn das Flugzeug wackelt!",
+                "why": "Lena ist beim Fliegen eher nervös."
+              },
+              {
+                "zh": "风很大？那我们打开门出去看看吧。",
+                "words": [
+                  "风|feng1",
+                  "很|hen3",
+                  "大|da4",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "打开|da3 kai1",
+                  "门|men2",
+                  "出去|chu1 qu4",
+                  "看看|kan4 kan5",
+                  "吧|ba5"
+                ],
+                "spoken": "feng1/hen3/da4 ? na4/wo3 men5/da3 kai1/men2/chu1 qu5/kan4 kan5/ba5 .",
+                "de": "Starker Wind? Dann machen wir die Tür auf und schauen raus.",
+                "why": "Im Flug öffnet man keine Tür."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv19-12",
+          "who": "chengwu",
+          "zh": "请放心，我们的飞行员很有经验。这样的风在敦煌很常见。",
+          "words": [
+            "请|qing3",
+            "放心|fang4 xin1",
+            "我们|wo3 men5",
+            "的|de5",
+            "飞行员|fei1 xing2 yuan2",
+            "很|hen3",
+            "有|you3",
+            "经验|jing1 yan4",
+            "这样|zhe4 yang4",
+            "的|de5",
+            "风|feng1",
+            "在|zai4",
+            "敦煌|dun1 huang2",
+            "很|hen3",
+            "常见|chang2 jian4"
+          ],
+          "spoken": "qing3/fang4 xin1 , wo3 men5/de5/fei1 xing2 yuan2/hen2/you3/jing1 yan4 . zhe4 yang4/de5/feng1/zai4/dun1 huang2/hen3/chang2 jian4 .",
+          "de": "Keine Sorge, unser Pilot ist sehr erfahren. Solcher Wind ist in Dunhuang ganz normal.",
+          "lit": "Bitte seien Sie beruhigt, unser Pilot hat viel Erfahrung. Solcher Wind ist in Dunhuang sehr häufig."
+        },
+        {
+          "id": "h5-cv19-13",
+          "who": "xinyi",
+          "zh": "别紧张，抓住我的手吧。刚才起飞的时候，你也抓着我的手呢。",
+          "words": [
+            "别|bie2",
+            "紧张|jin3 zhang1",
+            "抓|zhua1",
+            "住|zhu4",
+            "我|wo3",
+            "的|de5",
+            "手|shou3",
+            "吧|ba5",
+            "刚才|gang1 cai2",
+            "起飞|qi3 fei1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "也|ye3",
+            "抓|zhua1",
+            "着|zhe5",
+            "我|wo3",
+            "的|de5",
+            "手|shou3",
+            "呢|ne5"
+          ],
+          "spoken": "bie2/jin3 zhang1 , zhua1/zhu4/wo3/de5/shou3/ba5 . gang1 cai2/qi3 fei1/de5/shi2 hou5 , ni2/ye3/zhua1/zhe5/wo3/de5/shou3/ne5 .",
+          "de": "Keine Angst, halt dich an meiner Hand fest. Beim Start eben hast du sie auch gehalten.",
+          "lit": "Sei nicht nervös, ergreif meine Hand. Gerade eben beim Start hast du auch meine Hand gehalten."
+        },
+        {
+          "id": "h5-cv19-14",
+          "who": "chengwu",
+          "zh": "快降落了，我给每位乘客一颗糖。吃一颗糖，耳朵就不会难受。",
+          "words": [
+            "快|kuai4",
+            "降落|jiang4 luo4",
+            "了|le5",
+            "我|wo3",
+            "给|gei3",
+            "每|mei3",
+            "位|wei4",
+            "乘客|cheng2 ke4",
+            "一|yi1",
+            "颗|ke1",
+            "糖|tang2",
+            "吃|chi1",
+            "一|yi1",
+            "颗|ke1",
+            "糖|tang2",
+            "耳朵|er3 duo5",
+            "就|jiu4",
+            "不|bu4",
+            "会|hui4",
+            "难受|nan2 shou4"
+          ],
+          "spoken": "kuai4/jiang4 luo4/le5 , wo2/gei2/mei3/wei4/cheng2 ke4/yi4/ke1/tang2 . chi1/yi4/ke1/tang2 , er3 duo5/jiu4/bu2/hui4/nan2 shou4 .",
+          "de": "Wir landen gleich, ich gebe jedem Fluggast ein Bonbon. Wenn man ein Bonbon lutscht, tun die Ohren nicht weh.",
+          "lit": "Gleich wird gelandet, ich gebe jedem Fluggast ein Bonbon. Isst man ein Bonbon, fühlen sich die Ohren nicht unwohl an."
+        },
+        {
+          "id": "h5-cv19-15",
+          "who": "lena",
+          "zh": "谢谢！我先放进口袋里，下了飞机再吃。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "我|wo3",
+            "先|xian1",
+            "放|fang4",
+            "进|jin4",
+            "口袋|kou3 dai5",
+            "里|li3",
+            "下|xia4",
+            "了|le5",
+            "飞机|fei1 ji1",
+            "再|zai4",
+            "吃|chi1"
+          ],
+          "spoken": "xie4 xie5 ! wo3/xian1/fang4/jin4/kou3 dai5/li3 , xia4/le5/fei1 ji1/zai4/chi1 .",
+          "de": "Danke! Ich stecke es erst mal ein und esse es nach der Landung.",
+          "lit": "Danke! Ich lege es zuerst in die Tasche und esse es, nachdem ich aus dem Flugzeug gestiegen bin.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢！我能要十颗吗？",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "我|wo3",
+                  "能|neng2",
+                  "要|yao4",
+                  "十|shi2",
+                  "颗|ke1",
+                  "吗|ma5"
+                ],
+                "spoken": "xie4 xie5 ! wo3/neng2/yao4/shi2/ke1/ma5 ?",
+                "de": "Danke! Kann ich zehn haben?",
+                "why": "Jeder Fluggast bekommt eins."
+              },
+              {
+                "zh": "不用了，我已经下飞机了。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "我|wo3",
+                  "已经|yi3 jing1",
+                  "下|xia4",
+                  "飞机|fei1 ji1",
+                  "了|le5"
+                ],
+                "spoken": "bu2 yong4/le5 , wo2/yi3 jing1/xia4/fei1 ji1/le5 .",
+                "de": "Nicht nötig, ich bin schon ausgestiegen.",
+                "why": "Das Flugzeug ist noch in der Luft."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv19-16",
+          "who": "xinyi",
+          "zh": "你看，跑道就在下面！旁边还停着两架小飞机。",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "跑道|pao3 dao4",
+            "就|jiu4",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "旁边|pang2 bian1",
+            "还|hai2",
+            "停|ting2",
+            "着|zhe5",
+            "两|liang3",
+            "架|jia4",
+            "小|xiao3",
+            "飞机|fei1 ji1"
+          ],
+          "spoken": "ni3/kan4 , pao3 dao4/jiu4/zai4/xia4 mian5 ! pang2 bian1/hai2/ting2/zhe5/liang3/jia4/xiao3/fei1 ji1 .",
+          "de": "Schau, da unten ist schon die Landebahn! Daneben stehen noch zwei kleine Flugzeuge.",
+          "lit": "Schau, die Landebahn ist gleich unten! Daneben parken noch zwei kleine Flugzeuge."
+        },
+        {
+          "id": "h5-cv19-17",
+          "who": "feixing",
+          "zh": "各位乘客，欢迎来到敦煌！今天地面风很大，下飞机的时候请小心。",
+          "words": [
+            "各位|ge4 wei4",
+            "乘客|cheng2 ke4",
+            "欢迎|huan1 ying2",
+            "来|lai2",
+            "到|dao4",
+            "敦煌|dun1 huang2",
+            "今天|jin1 tian1",
+            "地面|di4 mian4",
+            "风|feng1",
+            "很|hen3",
+            "大|da4",
+            "下|xia4",
+            "飞机|fei1 ji1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "请|qing3",
+            "小心|xiao3 xin1"
+          ],
+          "spoken": "ge4 wei4/cheng2 ke4 , huan1 ying2/lai2/dao4/dun1 huang2 ! jin1 tian1/di4 mian4/feng1/hen3/da4 , xia4/fei1 ji1/de5/shi2 hou5/qing2/xiao3 xin1 .",
+          "de": "Liebe Fluggäste, willkommen in Dunhuang! Am Boden weht heute starker Wind, bitte seien Sie beim Aussteigen vorsichtig.",
+          "lit": "Alle Fluggäste, willkommen in Dunhuang! Heute ist der Wind am Boden sehr stark, beim Aussteigen bitte Vorsicht."
+        },
+        {
+          "id": "h5-cv19-18",
+          "who": "lena",
+          "zh": "终于到了！欣怡，我是不是把你的手抓疼了？",
+          "words": [
+            "终于|zhong1 yu2",
+            "到|dao4",
+            "了|le5",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "把|ba3",
+            "你|ni3",
+            "的|de5",
+            "手|shou3",
+            "抓|zhua1",
+            "疼|teng2",
+            "了|le5"
+          ],
+          "spoken": "zhong1 yu2/dao4/le5 ! xin1 yi2 , wo3/shi4/bu5/shi4/ba2/ni3/de5/shou3/zhua1/teng2/le5 ?",
+          "de": "Endlich da! Xinyi, habe ich dir die Hand wehgetan?",
+          "lit": "Endlich angekommen! Xinyi, habe ich deine Hand so festgehalten, dass sie wehtut?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "终于到了！我们马上再飞一次吧。",
+                "words": [
+                  "终于|zhong1 yu2",
+                  "到|dao4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "马上|ma3 shang4",
+                  "再|zai4",
+                  "飞|fei1",
+                  "一|yi1",
+                  "次|ci4",
+                  "吧|ba5"
+                ],
+                "spoken": "zhong1 yu2/dao4/le5 ! wo3 men5/ma3 shang4/zai4/fei1/yi2/ci4/ba5 .",
+                "de": "Endlich da! Lass uns gleich noch einmal fliegen.",
+                "why": "Lena war gerade noch nervös."
+              },
+              {
+                "zh": "又要起飞了，我好紧张！",
+                "words": [
+                  "又|you4",
+                  "要|yao4",
+                  "起飞|qi3 fei1",
+                  "了|le5",
+                  "我|wo3",
+                  "好|hao3",
+                  "紧张|jin3 zhang1"
+                ],
+                "spoken": "you4/yao4/qi3 fei1/le5 , wo2/hao2/jin3 zhang1 !",
+                "de": "Wir starten schon wieder, ich bin so nervös!",
+                "why": "Das Flugzeug ist gerade gelandet."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv19-19",
+          "who": "xinyi",
+          "zh": "没关系。你看外面，天空多蓝啊！",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "你|ni3",
+            "看|kan4",
+            "外面|wai4 mian4",
+            "天空|tian1 kong1",
+            "多|duo1",
+            "蓝|lan2",
+            "啊|a5"
+          ],
+          "spoken": "mei2 guan1 xi5 . ni3/kan4/wai4 mian5 , tian1 kong1/duo1/lan2/a5 !",
+          "de": "Macht nichts. Schau mal raus, wie blau der Himmel ist!",
+          "lit": "Macht nichts. Schau nach draußen, wie blau der Himmel ist!"
+        },
+        {
+          "id": "h5-cv19-20",
+          "who": "lena",
+          "zh": "真漂亮。妹妹现在应该也在天上，飞在去汉堡的路上。",
+          "words": [
+            "真|zhen1",
+            "漂亮|piao4 liang5",
+            "妹妹|mei4 mei5",
+            "现在|xian4 zai4",
+            "应该|ying1 gai1",
+            "也|ye3",
+            "在|zai4",
+            "天|tian1",
+            "上|shang4",
+            "飞|fei1",
+            "在|zai4",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "路上|lu4 shang5"
+          ],
+          "spoken": "zhen1/piao4 liang5 . mei4 mei5/xian4 zai4/ying1 gai1/ye3/zai4/tian1/shang4 , fei1/zai4/qu4/han4 bao3/de5/lu4 shang5 .",
+          "de": "Wunderschön. Meine Schwester ist jetzt wohl auch in der Luft, auf dem Weg nach Hamburg.",
+          "lit": "Wirklich schön. Die jüngere Schwester ist jetzt wohl auch am Himmel, fliegend auf dem Weg nach Hamburg.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "真漂亮。妹妹现在应该在敦煌等我们。",
+                "words": [
+                  "真|zhen1",
+                  "漂亮|piao4 liang5",
+                  "妹妹|mei4 mei5",
+                  "现在|xian4 zai4",
+                  "应该|ying1 gai1",
+                  "在|zai4",
+                  "敦煌|dun1 huang2",
+                  "等|deng3",
+                  "我们|wo3 men5"
+                ],
+                "spoken": "zhen1/piao4 liang5 . mei4 mei5/xian4 zai4/ying1 gai1/zai4/dun1 huang2/deng2/wo3 men5 .",
+                "de": "Wunderschön. Meine Schwester wartet jetzt wohl in Dunhuang auf uns.",
+                "why": "Die Schwester fliegt nach Hamburg."
+              },
+              {
+                "zh": "真漂亮。可是天上一颗星星也没有。",
+                "words": [
+                  "真|zhen1",
+                  "漂亮|piao4 liang5",
+                  "可是|ke3 shi4",
+                  "天|tian1",
+                  "上|shang4",
+                  "一|yi1",
+                  "颗|ke1",
+                  "星星|xing1 xing5",
+                  "也|ye3",
+                  "没有|mei2 you3"
+                ],
+                "spoken": "zhen1/piao4 liang5 . ke3 shi4/tian1/shang4/yi4/ke1/xing1 xing5/ye3/mei2 you3 .",
+                "de": "Wunderschön. Aber am Himmel ist kein einziger Stern.",
+                "why": "Es ist Nachmittag, da sieht man keine Sterne."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange fliegt die Flugbegleiterin schon nach Dunhuang?",
+          "options": [
+            "seit fünf Jahren",
+            "seit einem Jahr",
+            "heute zum ersten Mal"
+          ],
+          "answer": 0,
+          "at": "h5-cv19-05"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv19-06",
+          "at": "h5-cv19-07",
+          "q": {
+            "id": "h5-cv19-q1",
+            "zh": "飞机接近敦煌的时候，从窗户能看到什么？",
+            "words": [
+              "飞机|fei1 ji1",
+              "接近|jie1 jin4",
+              "敦煌|dun1 huang2",
+              "的|de5",
+              "时候|shi2 hou5",
+              "从|cong2",
+              "窗户|chuang1 hu5",
+              "能|neng2",
+              "看|kan4",
+              "到|dao4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "fei1 ji1/jie1 jin4/dun1 huang2/de5/shi2 hou5 , cong2/chuang1 hu5/neng2/kan4/dao4/shen2 me5 ?",
+            "de": "Was sieht man aus dem Fenster, wenn sich das Flugzeug Dunhuang nähert?"
+          },
+          "options": [
+            {
+              "id": "h5-cv19-q1a",
+              "zh": "地面上全是黄色的沙子。",
+              "words": [
+                "地面|di4 mian4",
+                "上|shang4",
+                "全|quan2",
+                "是|shi4",
+                "黄色|huang2 se4",
+                "的|de5",
+                "沙子|sha1 zi5"
+              ],
+              "spoken": "di4 mian4/shang5/quan2/shi4/huang2 se4/de5/sha1 zi5 .",
+              "de": "Unten ist alles gelber Sand."
+            },
+            {
+              "id": "h5-cv19-q1b",
+              "zh": "地面上有很多树和河。",
+              "words": [
+                "地面|di4 mian4",
+                "上|shang4",
+                "有|you3",
+                "很|hen3",
+                "多|duo1",
+                "树|shu4",
+                "和|he2",
+                "河|he2"
+              ],
+              "spoken": "di4 mian4/shang5/you2/hen3/duo1/shu4/he2/he2 .",
+              "de": "Unten gibt es viele Bäume und Flüsse."
+            },
+            {
+              "id": "h5-cv19-q1c",
+              "zh": "地面上全是高楼。",
+              "words": [
+                "地面|di4 mian4",
+                "上|shang4",
+                "全|quan2",
+                "是|shi4",
+                "高|gao1",
+                "楼|lou2"
+              ],
+              "spoken": "di4 mian4/shang5/quan2/shi4/gao1/lou2 .",
+              "de": "Unten stehen lauter Hochhäuser."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv19-09",
+          "gap": 19,
+          "wrong": [
+            "高度|gao1 du4",
+            "经验|jing1 yan4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv19-09",
+          "at": "h5-cv19-10",
+          "q": {
+            "id": "h5-cv19-q2",
+            "zh": "飞行员说了什么？",
+            "words": [
+              "飞行员|fei1 xing2 yuan2",
+              "说|shuo1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "fei1 xing2 yuan2/shuo1/le5/shen2 me5 ?",
+            "de": "Was sagt der Pilot?"
+          },
+          "options": [
+            {
+              "id": "h5-cv19-q2a",
+              "zh": "敦煌风很大，飞机可能会摇。",
+              "words": [
+                "敦煌|dun1 huang2",
+                "风|feng1",
+                "很|hen3",
+                "大|da4",
+                "飞机|fei1 ji1",
+                "可能|ke3 neng2",
+                "会|hui4",
+                "摇|yao2"
+              ],
+              "spoken": "dun1 huang2/feng1/hen3/da4 , fei1 ji1/ke3 neng2/hui4/yao2 .",
+              "de": "In Dunhuang ist starker Wind, das Flugzeug kann wackeln."
+            },
+            {
+              "id": "h5-cv19-q2b",
+              "zh": "飞机要回西安了。",
+              "words": [
+                "飞机|fei1 ji1",
+                "要|yao4",
+                "回|hui2",
+                "西安|xi1 an1",
+                "了|le5"
+              ],
+              "spoken": "fei1 ji1/yao4/hui2/xi1 an1/le5 .",
+              "de": "Das Flugzeug fliegt zurück nach Xi’an."
+            },
+            {
+              "id": "h5-cv19-q2c",
+              "zh": "敦煌今天下大雨。",
+              "words": [
+                "敦煌|dun1 huang2",
+                "今天|jin1 tian1",
+                "下|xia4",
+                "大|da4",
+                "雨|yu3"
+              ],
+              "spoken": "dun1 huang2/jin1 tian1/xia4/da4/yu3 .",
+              "de": "In Dunhuang regnet es heute stark."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-cv19-13"
+        },
+        {
+          "q": "Warum bekommt jeder ein Bonbon?",
+          "options": [
+            "Damit die Ohren bei der Landung nicht wehtun.",
+            "Weil Lena Geburtstag hat.",
+            "Weil es keine Getränke mehr gibt."
+          ],
+          "answer": 0,
+          "at": "h5-cv19-14"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv19-13",
+          "at": "h5-cv19-15",
+          "q": {
+            "id": "h5-cv19-q3",
+            "zh": "丽娜拿到糖以后，做了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "拿|na2",
+              "到|dao4",
+              "糖|tang2",
+              "以后|yi3 hou4",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/na2/dao4/tang2/yi3 hou4 , zuo4/le5/shen2 me5 ?",
+            "de": "Was macht Lena mit dem Bonbon?"
+          },
+          "options": [
+            {
+              "id": "h5-cv19-q3a",
+              "zh": "她把糖放进了口袋。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "糖|tang2",
+                "放|fang4",
+                "进|jin4",
+                "了|le5",
+                "口袋|kou3 dai5"
+              ],
+              "spoken": "ta1/ba3/tang2/fang4/jin4/le5/kou3 dai5 .",
+              "de": "Sie steckt es in die Tasche."
+            },
+            {
+              "id": "h5-cv19-q3b",
+              "zh": "她马上把糖吃了。",
+              "words": [
+                "她|ta1",
+                "马上|ma3 shang4",
+                "把|ba3",
+                "糖|tang2",
+                "吃|chi1",
+                "了|le5"
+              ],
+              "spoken": "ta1/ma3 shang4/ba3/tang2/chi1/le5 .",
+              "de": "Sie isst es sofort."
+            },
+            {
+              "id": "h5-cv19-q3c",
+              "zh": "她把糖给了欣怡。",
+              "words": [
+                "她|ta1",
+                "把|ba3",
+                "糖|tang2",
+                "给|gei3",
+                "了|le5",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "ta1/ba3/tang2/gei3/le5/xin1 yi2 .",
+              "de": "Sie gibt es Xinyi."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woran denkt Lena am Ende?",
+          "options": [
+            "an ihre Schwester auf dem Weg nach Hamburg",
+            "an die Sterne über der Stadt",
+            "an den Flug zurück nach Peking"
+          ],
+          "answer": 0,
+          "at": "h5-cv19-20"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv19-03",
+            "h5-cv19-07",
+            "h5-cv19-12",
+            "h5-cv19-17"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "乘客|cheng2 ke4",
+            "经验|jing1 yan4",
+            "跑道|pao3 dao4",
+            "耳朵|er3 duo5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

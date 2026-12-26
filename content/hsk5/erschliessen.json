@@ -774,6 +774,34 @@
         "立刻|li4 ke4",
         "建议|jian4 yi4"
       ]
+    },
+    "飞行员|fei1 xing2 yuan2": {
+      "wrong": [
+        "飞机|fei1 ji1",
+        "运动员|yun4 dong4 yuan2",
+        "银行|yin2 hang2"
+      ]
+    },
+    "地面|di4 mian4": {
+      "wrong": [
+        "地图|di4 tu2",
+        "见面|jian4 mian4",
+        "地铁|di4 tie3"
+      ]
+    },
+    "乘务员|cheng2 wu4 yuan2": {
+      "wrong": [
+        "乘客|cheng2 ke4",
+        "任务|ren4 wu5",
+        "运动员|yun4 dong4 yuan2"
+      ]
+    },
+    "跑道|pao3 dao4": {
+      "wrong": [
+        "跑步|pao3 bu4",
+        "知道|zhi1 dao4",
+        "道理|dao4 li3"
+      ]
     }
   }
 }
