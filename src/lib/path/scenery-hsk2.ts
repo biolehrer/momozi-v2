@@ -15,6 +15,7 @@ import {
   cornerTower,
   crestAt,
   type Ctx,
+  type InkClass,
   f,
   firecrackers,
   firework,
@@ -63,6 +64,7 @@ import {
   bambooGrove,
   bellTower,
   bikeRider as bikeRiderAt,
+  dotTree,
   blossomTree,
   emit,
   greatWallFine,
@@ -85,7 +87,7 @@ type Scene = (typeof SCENES_HSK2)[number]
 /* --------------------------------------------------------------- Werkzeug --------------------------------------------------------------- */
 
 /** Schnee auf einem Dach aus `roof(cx, y, w, h)`: der obere Teil bis zum First, unten leicht gewellt */
-function snowRoof(cx: number, y: number, w: number, h: number): string {
+export function snowRoof(cx: number, y: number, w: number, h: number): string {
   const a = w / 2
   return (
     `M${f(cx - a * 0.8)} ${f(y - h * 0.46)} Q${f(cx - a * 0.64)} ${f(y - h * 0.62)} ${f(cx - a * 0.5)} ${f(y - h - 1)} H${f(cx + a * 0.5)}` +
@@ -98,7 +100,7 @@ function snowRoof(cx: number, y: number, w: number, h: number): string {
  * Winterbaum ohne Laub: Stamm als Schlauch, Äste in Absätzen, die sich zu feinen Krebsscheren-Zweigen gabeln. Mit
  * `snow` liegen kleine Schneepolster oben auf den Astgabeln. `far` zeichnet ihn blass für die Ferne
  */
-function winterTree(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1, snow = false, far = false) {
+export function winterTree(b: Bag, x: number, y: number, h: number, r: () => number, lean = 1, snow = false, far = false) {
   const t = trunk(x, y, h * 0.42, Math.max(far ? 1.2 : 1.8, h * 0.055), lean * 0.4, r, 0.3)
   put(b, far ? 'arch' : 'inkfill', t.d)
   let main = ''
@@ -134,27 +136,42 @@ function winterTree(b: Bag, x: number, y: number, h: number, r: () => number, le
   if (snow) put(b, 'snow', caps)
 }
 
+/** Blühender oder fruchtender Laubbaum: Tupfenbaum (点叶) wie in HSK 1, dazu Blüten in der Krone in der Klasse `flower` */
+export function flowerTree(b: Bag, x: number, y: number, h: number, r: () => number, flower: InkClass, far = false, tint: InkClass = 'leaf') {
+  dotTree(b, x, y, h, r, far, tint)
+  const cx = x
+  const cy = y - h * 0.68
+  const R = h * 0.34
+  let d = ''
+  for (let k = 0; k < 14 + h * 0.2; k++) {
+    const a = r() * Math.PI * 2
+    const rr = Math.sqrt(r()) * R
+    d += circle(cx + Math.cos(a) * rr * 1.05, cy - R * 0.1 + Math.sin(a) * rr * 0.7, Math.max(0.9, h * (0.012 + r() * 0.01)))
+  }
+  put(b, flower, d)
+}
+
 /** Unten steht niemand genau unter einer Station: zu nahe Figuren rücken ein Stück zur Seite */
-function nudge(c: Ctx, x: number, m = 22): number {
+export function nudge(c: Ctx, x: number, m = 22): number {
   for (const p of c.pts) if (Math.abs(p.x - x) < m) return p.x + (x < p.x ? -m : m)
   return x
 }
 
 /** keine Station über der Strecke x0..x1 (für breite Dinge unten wie Stände oder ein Picknicktuch) */
-function clear(c: Ctx, x0: number, x1: number): boolean {
+export function clear(c: Ctx, x0: number, x1: number): boolean {
   return c.pts.every((p) => p.x < x0 - 18 || p.x > x1 + 18)
 }
 
-function person(c: Ctx, x: number, s: number, dir: number, pose: Parameters<typeof personAt>[4], y = c.H * 0.975) {
+export function person(c: Ctx, x: number, s: number, dir: number, pose: Parameters<typeof personAt>[4], y = c.H * 0.975) {
   return personAt(c, y > c.H * 0.85 ? nudge(c, x, 27) : x, s, dir, pose, y)
 }
 
-function bikeRider(c: Ctx, x: number, s: number, dir: number) {
+export function bikeRider(c: Ctx, x: number, s: number, dir: number) {
   bikeRiderAt(c, nudge(c, x, 44), s, dir)
 }
 
 /** Kiefer in der Ferne: Stamm und drei, vier flache Nadelpolster übereinander, oben kleiner; mit Schnee auf jedem Polster */
-function farPine(b: Bag, x: number, y: number, h: number, r: () => number, snow: boolean) {
+export function farPine(b: Bag, x: number, y: number, h: number, r: () => number, snow: boolean) {
   const n = 3 + Math.floor(r() * 2)
   let pads = ''
   let caps = ''
@@ -176,7 +193,7 @@ function farPine(b: Bag, x: number, y: number, h: number, r: () => number, snow:
 }
 
 /** Figur mit etwas in der Hand: Tüte, Koffer, Rucksack, Schirm, Kandierte-Früchte-Spieß (糖葫芦) */
-function walker(c: Ctx, x: number, s: number, dir: number, item: 'tuete' | 'koffer' | 'rucksack' | 'schirm' | 'spiess' | '' = '', y = c.H * 0.975) {
+export function walker(c: Ctx, x: number, s: number, dir: number, item: 'tuete' | 'koffer' | 'rucksack' | 'schirm' | 'spiess' | '' = '', y = c.H * 0.975) {
   const { out } = c
   const pose = item === 'schirm' || item === 'spiess' ? 'steh' : 'geh'
   const hand = person(c, x, s, dir, pose, y)
@@ -316,7 +333,7 @@ function laneWall(c: Ctx, wy: number, gates: number[], festive: boolean, snow: b
  * Stellen für die Leute unten, im Abstand `gap` (Teile von H), nicht an Toren, Bäumen oder Ständen (`avoid`). Die Leute
  * sind so klein, dass sie unter den Beschriftungen stehen dürfen; nur das Siegel bleibt frei
  */
-function crowdSpots(c: Ctx, from: number, gap: [number, number], avoid: number[], m: number): number[] {
+export function crowdSpots(c: Ctx, from: number, gap: [number, number], avoid: number[], m: number): number[] {
   const { W, H, r } = c
   const xs: number[] = []
   for (let x = from + r() * 60; x < W - 60; x += H * (gap[0] + r() * gap[1])) {

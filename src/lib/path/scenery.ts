@@ -6,10 +6,10 @@
 // jede Rolle immer gleich aussieht und sich testen lässt.
 
 import { rollRng, type RollLayout } from './roll'
-import { add, archBridge, foreBank, auditorium, badmintonNet, bankHall, banquetHall, barePoplar, bareTree, bareWillow, beachUmbrella, bench, between, bigDrum, birdcage, busStop, cedar, chessGroup, circle, cityGate, cloudStroke, coastRock, coatPerson, columnCypress, commuter, cornerTower, couple, crapeMyrtle, crescent, crestAt, type Ctx, cumulus, cyclist, donkeyCart, dryingRack, estateGate, f, fan, farmyard, firework, flagpole, floodlight, fountainJets, fruitStand, fullMoon, gableHouse, gardenPavilion, ginkgo, glassTower, gourd, grandstand, greatWall, gull, hangLantern, hiker, hills, hospital, iceCart, type InkShape, inscriptionStone, jianbingCart, junk, kite, longPier, loopTower, lowOrder, lowSpots, magpie, mainBuilding, mandarinDuck, marketHall, massifs, melonCart, mist, moonTable, mountains, movingTruck, multiArchBridge, nest, osmanthus, paifang, parasolTree, pavilion, peachTree, type Peak, type PeakStyle, pennants, persimmonTree, person, plane, planeTree, planter, podium, pomegranate, poplar, potatoStove, rect, redArch, roof, roseFence, scholarTree, shoreTemple, shoulderPole, signGantry, skater, sky, skyline, slabBlock, slabBridge, snowCaps, sofaCarry, sportsHall, steam, streetBuilding, summerWillow, swallow, taihuRock, tanghulu, tileHouse, tourBoat, tower, towerCrane, trafficLight, train, viaduct, weddingCar, welcomeTent, wheelchair, youngTree, zebra } from './ink'
+import { add, archBridge, foreBank, free, auditorium, badmintonNet, bankHall, banquetHall, barePoplar, bareTree, bareWillow, beachUmbrella, bench, between, bigDrum, birdcage, busStop, chessGroup, circle, cityGate, cloudStroke, coastRock, coatPerson, columnCypress, commuter, cornerTower, couple, crescent, crestAt, type Ctx, cumulus, cyclist, donkeyCart, dryingRack, estateGate, f, fan, farmyard, firework, flagpole, floodlight, fountainJets, fruitStand, type ForeKind, fullMoon, gableHouse, gardenPavilion, ginkgo, glassTower, gourd, grandstand, greatWall, gull, hangLantern, hiker, hills, hospital, iceCart, lanternString, type InkShape, inscriptionStone, jianbingCart, junk, kite, longPier, loopTower, lowOrder, lowSpots, magpie, mainBuilding, mandarinDuck, marketHall, massifs, melonCart, mist, moonTable, mountains, movingTruck, multiArchBridge, nest, paifang, parasolTree, pavilion, peachTree, type Peak, type PeakStyle, pennants, persimmonTree, person, plane, planeTree, planter, podium, pomegranate, poplar, potatoStove, rect, redArch, roof, roseFence, scholarTree, shoreTemple, shoulderPole, signGantry, skater, sky, skyline, slabBlock, slabBridge, smooth, snowCaps, sofaCarry, sportsHall, steam, streetBuilding, summerWillow, swallow, taihuRock, tanghulu, tileHouse, tourBoat, tower, towerCrane, trafficLight, train, viaduct, weddingCar, welcomeTent, wheelchair, youngTree, zebra } from './ink'
 
-import { DRAW_HSK1 } from './scenery-hsk1'
-import { DRAW_HSK2 } from './scenery-hsk2'
+import { type Bag, dotTree, DRAW_HSK1, emit, midHills, pavilionFine, pine, taihu, willowTree } from './scenery-hsk1'
+import { crowdSpots, DRAW_HSK2, flowerTree, walker, winterTree } from './scenery-hsk2'
 import { DRAW_HSK4, miniHsk4, SCENES_HSK4, type Hsk4Scene } from './scenery-hsk4'
 import { DRAW_HSK5, isHsk5Scene, miniHsk5, SCENES_HSK5 } from './scenery-hsk5'
 
@@ -53,6 +53,28 @@ function scenesOf(level: number): readonly SceneKind[] {
 export function sceneOf(unit: number, level = 1): SceneKind {
   const list = scenesOf(level)
   return list[(((unit - 1) % list.length) + list.length) % list.length]
+}
+
+/** Mittlere Hügel in langen Wellen und darunter ein gegliederter Vordergrund (statt zweier flacher Bänder) */
+function fore(c: Ctx, kind: ForeKind, base = 0.74) {
+  add(c.out, 'mid', smooth(midHills(c, base, 0.025), false) + ` L${f(c.W + 40)} ${f(c.H)} L-40 ${f(c.H)} Z`)
+  foreBank(c, kind)
+}
+
+type Item = Parameters<typeof walker>[4]
+
+/** Leute zwischen den Dingen im unteren Streifen: Einzelne mit etwas in der Hand, Paare, Eltern mit Kind; ab und zu ein Baum dazwischen */
+function folk(c: Ctx, spots: number[], items: Item[], tree?: (b: Bag, x: number) => void) {
+  const { H, r } = c
+  const tb: Bag = {}
+  crowdSpots(c, 110, [0.42, 0.4], spots, H * 0.19).forEach((x, i) => {
+    const dir = r() < 0.5 ? -1 : 1
+    if (tree && i % 4 === 3 && free(c, x, H * 0.16)) return tree(tb, x)
+    walker(c, x, H * (0.1 + r() * 0.015), dir, items[i % items.length])
+    if (i % 3 === 0) walker(c, x + dir * H * 0.055, H * 0.096, dir, '')
+    else if (i % 3 === 1) walker(c, x + dir * H * 0.05, H * 0.062, dir, '')
+  })
+  emit(c, tb)
 }
 
 /** Startwert des Zufalls: HSK 1 wie bisher, jede weitere Stufe mit eigenen Werten */
@@ -111,8 +133,7 @@ function wohnanlage(c: Ctx) {
   add(out, 'farline', trunks)
   add(out, 'arch', crowns)
   mist(c, 0.44, 0.18)
-  add(out, 'mid', hills(r, W, H * 0.75, H * 0.02, 220, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.008, 220, H))
+  fore(c, 'wiese', 0.75)
   // unten: Tor mit Schranke am Anfang, dann Umzugswagen, Sofaträger und Rosenzäune
   const gx = between(c, 50, true) - H * 0.12
   const g = estateGate(gx, H * 0.975, H * 0.17)
@@ -126,7 +147,8 @@ function wohnanlage(c: Ctx) {
     add(out, 'accent', l.red)
     add(out, 'glow', l.gold)
   }
-  lowSpots(c, 300 + r() * 60, 190, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 300 + r() * 60, 190, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 3, 5, 2], [2, 4, 5])
     if (k === 5) {
       // Pavillon im Hof, zwei Nachbarn spielen darunter Karten
@@ -169,6 +191,7 @@ function wohnanlage(c: Ctx) {
     add(out, 'ink', p.trunk)
     add(out, 'inkfill', p.crown)
   }
+  folk(c, spots, ['tuete', '', 'rucksack', 'koffer'], (b, x) => dotTree(b, x, H * 0.975, H * (0.2 + r() * 0.05), r))
 }
 
 /** HSK 3, In Haorans Firma: Geschäftsviertel am Juniabend, Glastürme mit Abendsonne, Turm mit Schleife, Baukräne */
@@ -229,7 +252,8 @@ function geschaeftsviertel(c: Ctx) {
   add(out, 'mid', hills(r, W, H * 0.75, H * 0.02, 220, H))
   add(out, 'ground', `M-20 ${f(H * 0.955)} H${f(W + 20)} V${f(H + 2)} H-20 Z`)
   // unten auf dem Platz: Leute mit Aktentasche, Pflanzkästen, eine Bushaltestelle
-  lowSpots(c, 160 + r() * 60, 180, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 160 + r() * 60, 180, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3], [0, 1, 2])
     if (k === 0 || k === 2) {
       commuter(c, x - H * 0.03, H * 0.11, i % 3 ? 1 : -1)
@@ -250,6 +274,7 @@ function geschaeftsviertel(c: Ctx) {
   add(out, 'arch', edge.body)
   add(out, 'farline', edge.lines)
   add(out, 'halo', edge.shine)
+  folk(c, spots, ['', 'tuete', 'rucksack'], (b, x) => dotTree(b, x, H * 0.975, H * (0.2 + r() * 0.05), r))
 }
 
 /** HSK 3, Opa im Krankenhaus: Krankenhaus am Junimorgen, Garten mit Schnurbäumen und blühenden Granatäpfeln, Taiji, Bänke */
@@ -285,10 +310,10 @@ function krankenhausgarten(c: Ctx) {
   add(out, 'arch', crowns)
   add(out, 'wall', fl)
   mist(c, 0.45, 0.17)
-  add(out, 'mid', hills(r, W, H * 0.75, H * 0.02, 220, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.008, 220, H))
+  fore(c, 'wiese', 0.75)
   // unten im Garten: Bank mit Opa und Besuch, Rollstuhl, Taiji, Obststand, blühende Granatäpfel
-  lowSpots(c, 180 + r() * 60, 180, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 180 + r() * 60, 180, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 4, 1, 6, 5, 3, 2], [4, 2, 0, 6])
     if (k === 6) {
       // ein alter Herr spielt Erhu auf dem Hocker
@@ -338,6 +363,7 @@ function krankenhausgarten(c: Ctx) {
   add(out, 'ink', p.stems)
   add(out, 'inkfill', p.leaves)
   add(out, 'accent', p.flowers)
+  folk(c, spots, ['tuete', '', ''], (b, x) => dotTree(b, x, H * 0.975, H * (0.2 + r() * 0.05), r))
 }
 
 /**
@@ -469,7 +495,8 @@ function kueste(c: Ctx) {
   add(out, 'ripple', waves)
   // Strand: Sand, Schirme, Leute, Trockengestelle mit Fisch und Tintenfisch
   add(out, 'ground', `M-20 ${f(H * 0.905)} Q${f(W * 0.25)} ${f(H * 0.89)} ${f(W * 0.5)} ${f(H * 0.905)} T${f(W + 20)} ${f(H * 0.9)} V${f(H + 2)} H-20 Z`)
-  lowSpots(c, 180 + r() * 60, 180, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 180 + r() * 60, 180, 34)
+  spots.forEach((x, i) => {
     const k = i % 5
     if (k === 0 || k === 3) {
       const u = beachUmbrella(x - H * 0.02, H * 0.98, H * 0.16, i % 2 ? 1 : -1)
@@ -494,6 +521,7 @@ function kueste(c: Ctx) {
   const rk = coastRock(-6, H * 0.93, H * 0.2, H * 0.14)
   add(out, 'arch', rk.rock)
   add(out, 'ripple', rk.foam)
+  folk(c, spots, ['', 'schirm', 'tuete'])
 }
 
 /** HSK 3, Eine Hochzeit: Festsaal im August mit Laternen und Spruchbändern, roter Hochzeitsbogen, Hochzeitsauto, Brautpaar, Kreppmyrten, Elstern, Mandarinenten */
@@ -518,34 +546,38 @@ function hochzeit(c: Ctx) {
   const mp2 = magpie(bx + bw * 0.57, ey, H * 0.065, -1)
   add(out, 'inkfill', mp1.body + mp2.body)
   add(out, 'wall', mp1.belly + mp2.belly)
-  let stems = ''
-  let leaves = ''
-  let pan = ''
+  // Garten um den Saal: Kreppmyrten in Gruppen, ein Teich mit Zickzackbrücke und Pavillon, Laternenschnüre
+  const gb: Bag = {}
   for (let x = 40 + r() * 60; x < W - 20; x += H * (0.3 + r() * 0.35)) {
     if (x > bx - H * 0.12 && x < bx + bw + H * 0.12) continue
-    const t = crapeMyrtle(x, y0 + H * 0.01, H * (0.17 + r() * 0.08), r)
-    stems += t.stems
-    leaves += t.leaves
-    pan += t.panicles
+    const n = 1 + Math.floor(r() * 2)
+    for (let k = 0; k < n; k++) flowerTree(gb, x + k * H * 0.12, y0 + H * 0.01, H * (0.16 + r() * 0.1), r, 'blossom')
   }
-  add(out, 'farline', stems)
-  add(out, 'arch', leaves)
-  add(out, 'blossom', pan)
+  emit(c, gb)
+  let cords = ''
+  let reds = ''
+  for (const k of [-0.75, 0.75]) {
+    const lx = bx + bw / 2 + k * bw * 0.5
+    const s2 = lanternString(lx - H * 0.12, lx + H * 0.12, y0 - H * 0.13, H * 0.015, 5, 2.4)
+    cords += s2.line
+    reds += s2.bodies
+  }
+  add(out, 'twig', cords)
+  add(out, 'accent', reds)
   mist(c, 0.45, 0.17)
-  add(out, 'mid', hills(r, W, H * 0.75, H * 0.02, 220, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.008, 220, H))
+  fore(c, 'wiese', 0.75)
   // unten: roter Hochzeitsbogen mit rotem Teppich, Hochzeitsauto, Brautpaar, Teich mit Mandarinenten, Gäste
-  lowSpots(c, 160 + r() * 60, 185, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 160 + r() * 60, 185, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4, 5], [4, 5])
     if (k === 4) {
       // Gäste stoßen an
       person(c, x - H * 0.04, H * 0.11, 1, 'schau')
       person(c, x + H * 0.04, H * 0.105, -1, 'schau')
     } else if (k === 5) {
-      const t = crapeMyrtle(x, H * 0.975, H * 0.2, r)
-      add(out, 'ink', t.stems)
-      add(out, 'inkfill', t.leaves)
-      add(out, 'blossom', t.panicles)
+      const tb: Bag = {}
+      flowerTree(tb, x, H * 0.975, H * 0.24, r, 'blossom')
+      emit(c, tb)
     } else if (k === 0) {
       const a = redArch(x, H * 0.975, H * 0.24, H * 0.2)
       add(out, 'accent', a.red + rect(x - H * 0.04, H * 0.97, H * 0.08, H * 0.008))
@@ -573,12 +605,25 @@ function hochzeit(c: Ctx) {
       add(out, 'ripple', `M${f(x - H * 0.1)} ${f(H * 0.978)} h${f(H * 0.05)} M${f(x + H * 0.05)} ${f(H * 0.98)} h${f(H * 0.05)}`)
     }
   })
+  // Gäste zwischen den Dingen: mit Geschenken, Kinder, ein Fotograf
+  crowdSpots(c, 120, [0.45, 0.4], spots, H * 0.2).forEach((x, i) => {
+    const dir = i % 2 ? -1 : 1
+    if (i % 3 === 0) {
+      walker(c, x, H * 0.1, dir, 'tuete')
+      walker(c, x + dir * H * 0.06, H * 0.096, dir, '')
+    } else if (i % 3 === 1) {
+      walker(c, x, H * 0.06, dir, '')
+      walker(c, x + H * 0.05, H * 0.055, -dir, '')
+    } else {
+      const hand = walker(c, x, H * 0.1, dir, '')
+      add(out, 'inkfill', rect(hand.x - H * 0.006, hand.y - H * 0.02, H * 0.024, H * 0.016))
+    }
+  })
   // große Kreppmyrte links, auf ihrem Ast zwei Elstern
-  const big = crapeMyrtle(-4, H * 0.975, H * 0.42, r)
-  add(out, 'ink', big.stems)
-  add(out, 'inkfill', big.leaves)
-  add(out, 'blossom', big.panicles)
-  const m1 = magpie(big.perch.x - H * 0.05, big.perch.y + H * 0.004, H * 0.06, -1)
+  const eb: Bag = {}
+  flowerTree(eb, H * 0.1, H * 0.975, H * 0.5, r, 'blossom')
+  emit(c, eb)
+  const m1 = magpie(H * 0.2, H * 0.975 - H * 0.4, H * 0.06, -1)
   add(out, 'inkfill', m1.body)
   add(out, 'wall', m1.belly)
 }
@@ -607,42 +652,43 @@ function mondfest(c: Ctx) {
   add(out, 'glow', path)
   // Uferstreifen mit Duftblütenbäumen und Zierfelsen, im Wasser gespiegelt angedeutet
   add(out, 'far', `M-20 ${f(H * 0.47)} Q${f(W * 0.3)} ${f(H * 0.455)} ${f(W * 0.6)} ${f(H * 0.47)} T${f(W + 20)} ${f(H * 0.465)} V${f(H * 0.49)} H-20 Z`)
-  let crowns = ''
-  let trunks = ''
-  let flowers = ''
-  let rocks = ''
-  let holes = ''
-  for (let x = 30 + r() * 60; x < W - 20; x += H * (0.14 + r() * 0.34)) {
-    if (Math.abs(x - mx) < H * 0.12) continue
-    if (r() < 0.22) {
-      const t = taihuRock(x, H * 0.47, H * (0.08 + r() * 0.05), r)
-      rocks += t.rock
-      holes += t.holes
-    } else {
-      const t = osmanthus(x, H * 0.47, H * (0.14 + r() * 0.06), r)
-      trunks += t.trunk
-      crowns += t.crown
-      flowers += t.flowers
-    }
+  // Ufer: Duftblütenbäume in Gruppen, Weiden, Zierfelsen, ein Pavillon über dem Wasser mit Zickzackbrücke
+  const pv = between(c, W * 0.72)
+  const sb: Bag = {}
+  for (let x = 30 + r() * 60; x < W - 20; x += H * (0.2 + r() * 0.34)) {
+    if (Math.abs(x - mx) < H * 0.12 || Math.abs(x - pv) < H * 0.3) continue
+    const k = r()
+    if (k < 0.2) taihu(sb, x, H * 0.47, H * (0.08 + r() * 0.05), r)
+    else if (k < 0.4) willowTree(sb, x, H * 0.47, H * (0.16 + r() * 0.06), r, r() < 0.5 ? 1 : -1)
+    else flowerTree(sb, x, H * 0.47, H * (0.13 + r() * 0.06), r, 'glow', true)
   }
-  add(out, 'farline', trunks)
-  add(out, 'arch', crowns + rocks)
-  add(out, 'glow', flowers)
-  add(out, 'wall', holes)
+  emit(c, sb, ['arch', 'farline', 'inkfill', 'ink', 'twig', 'leaf', 'ground', 'glow'])
+  add(out, 'arch-far', pavilionFine(pv, H * 0.49, H * 0.13) + rect(pv - H * 0.3, H * 0.488, H * 0.24, 2) + `M${f(pv - H * 0.3)} ${f(H * 0.49)} v4 M${f(pv - H * 0.2)} ${f(H * 0.49)} v4 M${f(pv - H * 0.1)} ${f(H * 0.49)} v4`)
+  add(out, 'ripple', `M${f(pv - H * 0.06)} ${f(H * 0.5)} h${f(H * 0.12)} M${f(pv - H * 0.04)} ${f(H * 0.51)} h${f(H * 0.08)}`)
+  // Flusslaternen treiben auf dem See
+  let lamps = ''
+  let lglow = ''
+  for (let x = r() * 200; x < W; x += 140 + r() * 220) {
+    const y = H * (0.5 + r() * 0.05)
+    lamps += rect(x - 2.5, y - 2.5, 5, 3)
+    lglow += circle(x, y - 1.5, 5)
+  }
+  add(out, 'halo', lglow)
+  add(out, 'glow', lamps)
   mist(c, 0.48, 0.15)
   foreBank(c, 'wiese')
   // unten: die Familie am runden Tisch mit Mondkuchen, Kinder schauen zum Mond, Zierfelsen
-  lowSpots(c, 180 + r() * 60, 190, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 180 + r() * 60, 190, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [2, 4])
     if (k === 3) {
       // ein Paar schaut zum Mond, sie zeigt hinauf
       person(c, x - H * 0.03, H * 0.11, -1, 'schau')
       person(c, x + H * 0.03, H * 0.115, -1, 'steh')
     } else if (k === 4) {
-      const t = osmanthus(x, H * 0.975, H * 0.2, r)
-      add(out, 'ink', t.trunk)
-      add(out, 'inkfill', t.crown)
-      add(out, 'glow', t.flowers)
+      const tb: Bag = {}
+      flowerTree(tb, x, H * 0.975, H * 0.2, r, 'glow')
+      emit(c, tb)
     } else if (k === 0) {
       const t = moonTable(x, H * 0.975, H * 0.16)
       add(out, 'ink', t.table)
@@ -661,14 +707,24 @@ function mondfest(c: Ctx) {
       add(out, 'wall', t.holes)
     }
   })
-  const big = osmanthus(-2, H * 0.975, H * 0.42, r)
-  add(out, 'ink', big.trunk)
-  add(out, 'inkfill', big.crown)
-  add(out, 'glow', big.flowers)
-  const t2 = osmanthus(W - 26, H * 0.975, H * 0.42, r)
-  add(out, 'ink', t2.trunk)
-  add(out, 'inkfill', t2.crown)
-  add(out, 'glow', t2.flowers)
+  // Kinder mit Hasenlaternen, Spaziergänger
+  crowdSpots(c, 120, [0.45, 0.4], spots, H * 0.22).forEach((x, i) => {
+    const dir = i % 2 ? -1 : 1
+    if (i % 2 === 0) {
+      const hand = walker(c, x, H * 0.065, dir, '')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} l${f(dir * H * 0.02)} ${f(-H * 0.02)} v${f(H * 0.015)}`)
+      add(out, 'glow', `M${f(hand.x + dir * H * 0.005)} ${f(hand.y)} a${f(H * 0.016)} ${f(H * 0.011)} 0 1 0 ${f(H * 0.032)} 0 a${f(H * 0.016)} ${f(H * 0.011)} 0 1 0 ${f(-H * 0.032)} 0 Z`)
+      add(out, 'accent', circle(hand.x + dir * H * 0.03, hand.y - H * 0.004, 1.2))
+      walker(c, x + dir * H * 0.07, H * 0.105, dir, '')
+    } else {
+      walker(c, x, H * 0.1, dir, '')
+      walker(c, x + dir * H * 0.05, H * 0.095, dir, '')
+    }
+  })
+  const eb: Bag = {}
+  flowerTree(eb, H * 0.08, H * 0.975, H * 0.48, r, 'glow')
+  flowerTree(eb, W - 26, H * 0.975, H * 0.46, r, 'glow')
+  emit(c, eb)
 }
 
 /** HSK 3, Mit dem Rad durch die Stadt: Hauptstraße im Mai, Bank mit roter Tafel und Steinlöwen, senkrechte Ladenschilder, Jianbing-Dreirad, Wegweiser über der Straße, junge Bäume, Kreuzung mit Ampel, Radfahrer */
@@ -730,7 +786,8 @@ function neueWege(c: Ctx) {
   mist(c, 0.45, 0.16)
   add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 260, H))
   add(out, 'ground', hills(r, W, H * 0.94, H * 0.004, 260, H))
-  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 170 + r() * 60, 160, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 3, 2])
     if (k === 0) {
       // Kreuzung: Zebrastreifen, Ampel auf Rot, eine Verkehrshelferin mit Fähnchen
@@ -773,6 +830,7 @@ function neueWege(c: Ctx) {
     add(out, 'inkfill', t.crown)
     add(out, 'farline', t.spots)
   }
+  folk(c, spots, ['rucksack', '', 'tuete'], (b, x) => dotTree(b, x, H * 0.975, H * (0.2 + r() * 0.05), r))
 }
 
 /** HSK 3, Einkaufen bei 35 Grad: Hitze im Juli, Haufenwolken, Sonnenschirmbäume, Markthalle, Melonenwagen, Xiangqi im Schatten, Wasserspiel */
@@ -872,9 +930,9 @@ function sommer(c: Ctx) {
   add(out, 'arch', crowns)
   add(out, 'leaf', dark)
   mist(c, 0.45, 0.16)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.014, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
-  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+  fore(c, 'wiese', 0.76)
+  const spots = lowSpots(c, 170 + r() * 60, 160, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 4, 3])
     if (k === 0) melonCart(c, x - H * 0.13, H * 0.19)
     else if (k === 1) chessGroup(c, x - H * 0.03, H * 0.115)
@@ -903,6 +961,7 @@ function sommer(c: Ctx) {
   const t = parasolTree(-4, H * 0.975, H * 0.5, r)
   add(out, 'ink', t.trunk)
   add(out, 'inkfill', t.crown)
+  folk(c, spots, ['schirm', '', 'tuete', 'spiess'], (b, x) => willowTree(b, x, H * 0.975, H * 0.26, r, r() < 0.5 ? 1 : -1))
 }
 
 /** HSK 3, Das neue Semester: Semesterbeginn im September, Hauptgebäude mit Turm, Zedern, Begrüßungszelte, Inschriftstein, Militärtraining */
@@ -936,23 +995,20 @@ function schuljahr(c: Ctx) {
   add(out, 'ink', mb.spire)
   add(out, 'accent', mb.star)
   // Zedern in Gruppen, nicht vor dem Hauptgebäude
-  let trunks = ''
-  let tiers = ''
+  const pb: Bag = {}
   for (let x = 30 + r() * 60; x < W - 30; x += H * (0.3 + r() * 0.5)) {
     if (Math.abs(x - mainX) < mainW * 0.55) continue
     const n = 1 + Math.floor(r() * 3)
     for (let k = 0; k < n; k++) {
-      const t = cedar(x + k * H * 0.07, y0 + H * 0.02, H * (0.18 + r() * 0.1), r)
-      trunks += t.trunk
-      tiers += t.tiers
+      if (k === 1) dotTree(pb, x + k * H * 0.08, y0 + H * 0.02, H * (0.15 + r() * 0.08), r, true)
+      else pine(pb, x + k * H * 0.08, y0 + H * 0.02, H * (0.18 + r() * 0.1), r, r() < 0.5 ? 1 : -1, true)
     }
   }
-  add(out, 'farline', trunks)
-  add(out, 'arch', tiers)
+  emit(c, pb)
   mist(c, 0.45, 0.16)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.014, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
-  lowSpots(c, 170 + r() * 60, 165, 34).forEach((x, i) => {
+  fore(c, 'wiese', 0.76)
+  const spots = lowSpots(c, 170 + r() * 60, 165, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [3, 2, 4])
     if (k === 0) {
       const t = welcomeTent(x - H * 0.13, H * 0.975, H * 0.26, H * 0.16)
@@ -978,19 +1034,20 @@ function schuljahr(c: Ctx) {
       const h2 = person(c, x + H * 0.06, H * 0.11, -1, 'schau')
       add(out, 'wall', rect(h2.x - H * 0.025, h2.y - H * 0.01, H * 0.03, H * 0.022))
     } else {
-      const t = cedar(x, H * 0.975, H * 0.24, r)
-      add(out, 'ink', t.trunk)
-      add(out, 'inkfill', t.tiers)
+      const tb: Bag = {}
+      pine(tb, x, H * 0.975, H * 0.26, r, 1)
+      emit(c, tb)
     }
   })
   for (const [x, h] of [
     [6, 0.5],
     [W - 18, 0.44],
   ]) {
-    const t = cedar(x, H * 0.975, H * h, r)
-    add(out, 'ink', t.trunk)
-    add(out, 'inkfill', t.tiers)
+    const tb: Bag = {}
+    pine(tb, x + (x < W / 2 ? H * 0.06 : -H * 0.04), H * 0.975, H * h, r, x < W / 2 ? 1 : -1)
+    emit(c, tb)
   }
+  folk(c, spots, ['rucksack', 'koffer', '', 'rucksack'])
 }
 
 /** HSK 3, Sportfest: Oktober, Tribüne mit Zuschauern, Flutlicht, Fahnen und Wimpel, Sporthalle; unten die Laufbahn */
@@ -1062,7 +1119,8 @@ function sportfest(c: Ctx) {
   add(out, 'ground', `M-20 ${f(H * 0.9)} H${f(W + 20)} V${f(H + 2)} H-20 Z`)
   add(out, 'roof', `M-20 ${f(H * 0.915)} H${f(W + 20)} V${f(H * 0.99)} H-20 Z`)
   add(out, 'snow', rect(-20, H * 0.94, W + 40, 1.2) + rect(-20, H * 0.965, W + 40, 1.2))
-  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 170 + r() * 60, 160, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 5, 1, 2, 3, 4], [0, 4, 3, 5])
     if (k === 5) {
       // Trommler feuern an
@@ -1113,6 +1171,7 @@ function sportfest(c: Ctx) {
     add(out, 'accent', p.flags[0])
     add(out, 'glow', p.flags[1])
   }
+  folk(c, spots, ['', 'rucksack', ''])
 }
 
 /** HSK 3, Herbstfotos für Hamburg: November auf dem Land, rote und gelbe Blätter an den Bergen, Fluss mit Steinbrücke, Dörfer mit Kakibäumen, Mais und Chili an der Traufe, Eselkarren, Tragestange */
@@ -1169,7 +1228,8 @@ function herbstberge(c: Ctx) {
   add(out, 'arch', br.piers)
   add(out, 'roof', br.deck)
   foreBank(c, 'feld')
-  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+  const spots = lowSpots(c, 170 + r() * 60, 160, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4, 5], [1, 4, 0, 2])
     if (k === 0) {
       const fy = farmyard(x - H * 0.12, H * 0.975, H * 0.15, H * 0.13)
@@ -1205,6 +1265,7 @@ function herbstberge(c: Ctx) {
   const g2 = ginkgo(W - 30, H * 0.975, H * 0.45, r)
   add(out, 'ink', g2.trunk)
   add(out, 'glow', g2.crown)
+  folk(c, spots, ['', 'tuete', 'rucksack'])
 }
 
 /** HSK 3, Der Neujahrsabend: Dezemberabend, Aula mit roten Laternen und Neujahrsabend auf der Bühne, kahle Bäume mit Elsternnestern, Süßkartoffelofen, Tanghulu */
@@ -1352,9 +1413,9 @@ function jahresende(c: Ctx) {
   add(out, 'twig', trees + ntwigs)
   add(out, 'inkfill', nests)
   mist(c, 0.45, 0.16)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
-  lowSpots(c, 170 + r() * 60, 165, 34).forEach((x, i) => {
+  fore(c, 'schnee', 0.76)
+  const spots = lowSpots(c, 170 + r() * 60, 165, 34)
+  spots.forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3], [2, 3, 1])
     if (k === 0) {
       const p = potatoStove(x - H * 0.1, H * 0.975, H * 0.2)
@@ -1382,6 +1443,7 @@ function jahresende(c: Ctx) {
     add(out, 'inkfill', n.ball)
     add(out, 'ink', n.twigs)
   }
+  folk(c, spots, ['tuete', 'spiess', '', 'tuete'], (b, x) => winterTree(b, x, H * 0.975, H * 0.26, r, r() < 0.5 ? 1 : -1, true))
 }
 
 
