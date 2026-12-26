@@ -7,6 +7,7 @@
   // eine Zeile (`sub`), rechts ein Pfeil. Alle Etappen sind offen; nur die nächste ist hervorgehoben und trägt den
   // einzigen Knopf, „Start“ bzw. „Weiter“. Keine Dauerbewegung.
   // Bewusst: wenig Text auf den ersten Blick; kein Siegel, kein Verweis auf den Nachbarbereich, keine Bilder als Pfad.
+  import { unfold } from '../lib/disclose'
   import { onMount, tick, type Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { allStages, doneCount, nextStage, type PinyinProgress } from '../lib/pinyin/pinyin-course'
@@ -57,7 +58,7 @@
   <section class="intro">
     {@render intro()}
     {#if more}
-      {#if moreOpen}<div class="more">{@render more()}</div>{/if}
+      {#if moreOpen}<div class="more" transition:unfold>{@render more()}</div>{/if}
       <button class="more-btn" aria-expanded={moreOpen} onclick={() => (moreOpen = !moreOpen)}>{moreOpen ? 'Weniger' : 'Mehr dazu'}</button>
     {/if}
   </section>

@@ -13,6 +13,7 @@
   // ein Einschub „Unterschied“ (UsageCompare.svelte).
   // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
   // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
+  import { unfold } from '../../lib/disclose'
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import Popup from '../Popup.svelte'
@@ -84,7 +85,7 @@
           Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
         </button>
       </div>
-      {#if alsoOpen}<p class="also-line">{also}</p>{/if}
+      {#if alsoOpen}<p class="also-line" transition:unfold>{also}</p>{/if}
     {/if}
     {#if view.own.length}
       <section class="usage-box">

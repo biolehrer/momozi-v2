@@ -17,6 +17,7 @@
   // Jede Antwort ist sofort gespeichert (progress.svelte.ts saveExam). Unterbricht man (Schließen, App im Hintergrund),
   // beginnt eine Höraufgabe beim Weitermachen von vorn; die Uhr im Lesen hält an. Ohne Aussprache lässt sich der Test
   // nicht starten.
+  import { disclose } from '../lib/disclose'
   import { onDestroy, onMount, tick } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
@@ -1189,7 +1190,7 @@
           </li>
           <li>Bestanden hast du ab <strong>{examNeeded(tasks.length)} von {tasks.length} Punkten</strong>. Ob deine Antworten richtig sind, siehst du am Ende.</li>
         </ul>
-        <details class="more">
+        <details class="more" {@attach disclose}>
           <summary>Wie läuft der Test ab?</summary>
           <ul class="facts">
             <li>
@@ -1292,7 +1293,7 @@
           </section>
         {/if}
         {#if r.correct > 0}
-          <details class="all">
+          <details class="all" {@attach disclose}>
             <summary>{r.wrong.length ? 'Die richtig gelösten Aufgaben' : 'Alle Aufgaben'} mit Übersetzung</summary>
             <ol>
               {#each tasks as _, i (i)}
