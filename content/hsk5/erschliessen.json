@@ -753,6 +753,27 @@
         "外边|wai4 bian5",
         "外国|wai4 guo2"
       ]
+    },
+    "省会|sheng3 hui4": {
+      "wrong": [
+        "开会|kai1 hui4",
+        "机会|ji1 hui4",
+        "省|sheng3"
+      ]
+    },
+    "近代|jin4 dai4": {
+      "wrong": [
+        "最近|zui4 jin4",
+        "附近|fu4 jin4",
+        "代表|dai4 biao3"
+      ]
+    },
+    "建立|jian4 li4": {
+      "wrong": [
+        "建筑|jian4 zhu4",
+        "立刻|li4 ke4",
+        "建议|jian4 yi4"
+      ]
     }
   }
 }

@@ -16586,6 +16586,950 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc18",
+      "title": "Legenden",
+      "scene": "Abends im Hotel in Xi’an nehmen Xinyi und Lena eine Folge über den ersten Kaiser auf.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc18-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！今天我们不在北京，在西安的一个酒店里录节目。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "不|bu4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "在|zai4",
+            "西安|xi1 an1",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "酒店|jiu3 dian4",
+            "里|li3",
+            "录|lu4",
+            "节目|jie2 mu4"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! jin1 tian1/wo3 men5/bu2/zai4/bei3 jing1 , zai4/xi1 an1/de5/yi2/ge5/jiu3 dian4/li5/lu4/jie2 mu4 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Heute nehmen wir nicht in Peking auf, sondern in einem Hotel in Xi’an.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Heute sind wir nicht in Peking, wir nehmen die Sendung in einem Hotel in Xi’an auf."
+        },
+        {
+          "id": "h5-pc18-02",
+          "who": "lena",
+          "zh": "我是丽娜。这几天我们去了城墙、博物馆和兵马俑，今天想跟大家聊聊古代的传说。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "我们|wo3 men5",
+            "去|qu4",
+            "了|le5",
+            "城|cheng2",
+            "墙|qiang2",
+            "博物馆|bo2 wu4 guan3",
+            "和|he2",
+            "兵马俑|bing1 ma3 yong3",
+            "今天|jin1 tian1",
+            "想|xiang3",
+            "跟|gen1",
+            "大家|da4 jia1",
+            "聊|liao2",
+            "聊|liao2",
+            "古代|gu3 dai4",
+            "的|de5",
+            "传说|chuan2 shuo1"
+          ],
+          "spoken": "wo3/shi4/li4 na4 . zhe4/ji3/tian1/wo3 men5/qu4/le5/cheng2/qiang2 , bo2 wu4 guan3/he2/bing1 ma2 yong3 , jin1 tian1/xiang3/gen1/da4 jia1/liao2/liao2/gu3 dai4/de5/chuan2 shuo1 .",
+          "de": "Ich bin Lena. In den letzten Tagen waren wir auf der Stadtmauer, im Museum und bei der Terrakotta-Armee. Heute wollen wir über Legenden aus alter Zeit plaudern.",
+          "lit": "Ich bin Lena. In diesen Tagen sind wir zur Stadtmauer, ins Museum und zu den Terrakotta-Figuren gegangen, heute möchten wir mit allen über Legenden des Altertums plaudern."
+        },
+        {
+          "id": "h5-pc18-03",
+          "who": "xinyi",
+          "zh": "中华民族有着悠久的历史，流传下来的神话和传说特别多。",
+          "words": [
+            "中华民族|zhong1 hua2 min2 zu2",
+            "有着|you3 zhe5",
+            "悠久|you1 jiu3",
+            "的|de5",
+            "历史|li4 shi3",
+            "流传|liu2 chuan2",
+            "下来|xia4 lai2",
+            "的|de5",
+            "神话|shen2 hua4",
+            "和|he2",
+            "传说|chuan2 shuo1",
+            "特别|te4 bie2",
+            "多|duo1"
+          ],
+          "spoken": "zhong1 hua2 min2 zu2/you3 zhe5/you1 jiu3/de5/li4 shi3 , liu2 chuan2/xia4 lai5/de5/shen2 hua4/he2/chuan2 shuo1/te4 bie2/duo1 .",
+          "de": "Das chinesische Volk hat eine lange Geschichte, und es sind besonders viele Mythen und Legenden überliefert.",
+          "lit": "Die chinesische Nation hat eine lange Geschichte, die überlieferten Mythen und Legenden sind besonders zahlreich."
+        },
+        {
+          "id": "h5-pc18-04",
+          "who": "lena",
+          "zh": "所以我们今天只讲一个人：秦始皇。",
+          "words": [
+            "所以|suo3 yi3",
+            "我们|wo3 men5",
+            "今天|jin1 tian1",
+            "只|zhi3",
+            "讲|jiang3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "秦始皇|qin2 shi3 huang2"
+          ],
+          "spoken": "suo2 yi2/wo3 men5/jin1 tian1/zhi2/jiang3/yi2/ge5/ren2 : qin2 shi3 huang2 .",
+          "de": "Deshalb geht es heute nur um einen Menschen: Qin Shihuang.",
+          "lit": "Deshalb sprechen wir heute nur über einen Menschen: Qin Shihuang."
+        },
+        {
+          "id": "h5-pc18-05",
+          "who": "xinyi",
+          "zh": "秦始皇是中国第一个皇帝。他建立了一个很大的国家，也做了很多改革。",
+          "words": [
+            "秦始皇|qin2 shi3 huang2",
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "皇帝|huang2 di4",
+            "他|ta1",
+            "建立|jian4 li4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "国家|guo2 jia1",
+            "也|ye3",
+            "做|zuo4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "改革|gai3 ge2"
+          ],
+          "spoken": "qin2 shi3 huang2/shi4/zhong1 guo2/di4/yi1/ge5/huang2 di4 . ta1/jian4 li4/le5/yi2/ge5/hen3/da4/de5/guo2 jia1 , ye3/zuo4/le5/hen3/duo1/gai3 ge2 .",
+          "de": "Qin Shihuang war Chinas erster Kaiser. Er gründete ein sehr großes Reich und führte viele Reformen durch.",
+          "lit": "Qin Shihuang war Chinas erster Kaiser. Er gründete einen sehr großen Staat und machte auch viele Reformen."
+        },
+        {
+          "id": "h5-pc18-06",
+          "who": "lena",
+          "zh": "比如说，他让大家用一样的文字、一样的钱。古代的书上写有这些事，这些都是真的。",
+          "words": [
+            "比如|bi3 ru2",
+            "说|shuo1",
+            "他|ta1",
+            "让|rang4",
+            "大家|da4 jia1",
+            "用|yong4",
+            "一样|yi2 yang4",
+            "的|de5",
+            "文字|wen2 zi4",
+            "一样|yi2 yang4",
+            "的|de5",
+            "钱|qian2",
+            "古代|gu3 dai4",
+            "的|de5",
+            "书|shu1",
+            "上|shang4",
+            "写|xie3",
+            "有|you3",
+            "这些|zhe4 xie1",
+            "事|shi4",
+            "这些|zhe4 xie1",
+            "都|dou1",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5"
+          ],
+          "spoken": "bi3 ru2/shuo1 , ta1/rang4/da4 jia1/yong4/yi2 yang4/de5/wen2 zi4 , yi2 yang4/de5/qian2 . gu3 dai4/de5/shu1/shang5/xie2/you3/zhe4 xie1/shi4 , zhe4 xie1/dou1/shi4/zhen1/de5 .",
+          "de": "Zum Beispiel ließ er alle dieselbe Schrift und dasselbe Geld benutzen. Das steht in alten Büchern, das ist wirklich passiert.",
+          "lit": "Zum Beispiel ließ er alle die gleiche Schrift und das gleiche Geld benutzen. In Büchern aus alter Zeit steht das geschrieben, das ist alles wahr."
+        },
+        {
+          "id": "h5-pc18-07",
+          "who": "xinyi",
+          "zh": "可是关于他，也有很多传说。据说他特别怕死。",
+          "words": [
+            "可是|ke3 shi4",
+            "关于|guan1 yu2",
+            "他|ta1",
+            "也|ye3",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "传说|chuan2 shuo1",
+            "据说|ju4 shuo1",
+            "他|ta1",
+            "特别|te4 bie2",
+            "怕|pa4",
+            "死|si3"
+          ],
+          "spoken": "ke3 shi4/guan1 yu2/ta1 , ye2/you2/hen3/duo1/chuan2 shuo1 . ju4 shuo1/ta1/te4 bie2/pa4/si3 .",
+          "de": "Aber es gibt auch viele Legenden über ihn. Angeblich hatte er große Angst vor dem Tod.",
+          "lit": "Aber über ihn gibt es auch viele Legenden. Es heißt, er habe besonders große Angst vor dem Tod gehabt."
+        },
+        {
+          "id": "h5-pc18-08",
+          "who": "lena",
+          "zh": "对，他想找一种吃了就不会死的药，还让很多人坐船去海上找。",
+          "words": [
+            "对|dui4",
+            "他|ta1",
+            "想|xiang3",
+            "找|zhao3",
+            "一|yi1",
+            "种|zhong3",
+            "吃|chi1",
+            "了|le5",
+            "就|jiu4",
+            "不|bu4",
+            "会|hui4",
+            "死|si3",
+            "的|de5",
+            "药|yao4",
+            "还|hai2",
+            "让|rang4",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "坐|zuo4",
+            "船|chuan2",
+            "去|qu4",
+            "海|hai3",
+            "上|shang4",
+            "找|zhao3"
+          ],
+          "spoken": "dui4 , ta1/xiang2/zhao3/yi4/zhong3/chi1/le5/jiu4/bu2/hui4/si3/de5/yao4 , hai2/rang4/hen3/duo1/ren2/zuo4/chuan2/qu4/hai3/shang4/zhao3 .",
+          "de": "Ja, er wollte ein Mittel finden, nach dem man nie stirbt, und schickte viele Leute mit Schiffen aufs Meer, um es zu suchen.",
+          "lit": "Ja, er wollte eine Art Medizin finden, nach deren Einnahme man nicht stirbt, und ließ viele Menschen mit dem Schiff aufs Meer fahren, um zu suchen."
+        },
+        {
+          "id": "h5-pc18-09",
+          "who": "xinyi",
+          "zh": "那些人后来没有回来。有的人说，他们去了日本。",
+          "words": [
+            "那些|na4 xie1",
+            "人|ren2",
+            "后来|hou4 lai2",
+            "没有|mei2 you3",
+            "回来|hui2 lai2",
+            "有的|you3 de5",
+            "人|ren2",
+            "说|shuo1",
+            "他们|ta1 men5",
+            "去|qu4",
+            "了|le5",
+            "日本|ri4 ben3"
+          ],
+          "spoken": "na4 xie1/ren2/hou4 lai2/mei2 you3/hui2 lai5 . you3 de5/ren2/shuo1 , ta1 men5/qu4/le5/ri4 ben3 .",
+          "de": "Die Leute kamen nie zurück. Manche sagen, sie seien nach Japan gegangen.",
+          "lit": "Diese Menschen kamen später nicht zurück. Manche Leute sagen, sie seien nach Japan gegangen."
+        },
+        {
+          "id": "h5-pc18-10",
+          "who": "lena",
+          "zh": "这到底是不是真的，现在谁也说不清楚。",
+          "words": [
+            "这|zhe4",
+            "到底|dao4 di3",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "现在|xian4 zai4",
+            "谁|shei2",
+            "也|ye3",
+            "说|shuo1",
+            "不|bu4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "zhe4/dao4 di3/shi4/bu5/shi4/zhen1/de5 , xian4 zai4/shei2/ye3/shuo1/bu4/qing1 chu5 .",
+          "de": "Ob das stimmt, kann heute niemand genau sagen.",
+          "lit": "Ob das letztlich wahr ist oder nicht, kann jetzt niemand klar sagen."
+        },
+        {
+          "id": "h5-pc18-11",
+          "who": "xinyi",
+          "zh": "还有一个传说，大家可能都听过：一个女人的丈夫去修长城，再也没有回来。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "传说|chuan2 shuo1",
+            "大家|da4 jia1",
+            "可能|ke3 neng2",
+            "都|dou1",
+            "听|ting1",
+            "过|guo5",
+            "一|yi1",
+            "个|ge4",
+            "女人|nv3 ren2",
+            "的|de5",
+            "丈夫|zhang4 fu5",
+            "去|qu4",
+            "修|xiu1",
+            "长城|chang2 cheng2",
+            "再|zai4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "hai2/you3/yi2/ge5/chuan2 shuo1 , da4 jia1/ke3 neng2/dou1/ting1/guo5 : yi2/ge5/nv3 ren2/de5/zhang4 fu5/qu4/xiu1/chang2 cheng2 , zai4/ye3/mei2 you3/hui2 lai5 .",
+          "de": "Noch eine Legende kennt ihr vielleicht alle: Der Mann einer Frau musste an der Großen Mauer bauen und kam nie wieder.",
+          "lit": "Es gibt noch eine Legende, die alle vielleicht gehört haben: Der Ehemann einer Frau ging, um die Große Mauer zu bauen, und kam nie mehr zurück."
+        },
+        {
+          "id": "h5-pc18-12",
+          "who": "lena",
+          "zh": "她走了很远的路去找他，知道他已经死了，就一直哭，哭得长城都断了一段。",
+          "words": [
+            "她|ta1",
+            "走|zou3",
+            "了|le5",
+            "很|hen3",
+            "远|yuan3",
+            "的|de5",
+            "路|lu4",
+            "去|qu4",
+            "找|zhao3",
+            "他|ta1",
+            "知道|zhi1 dao4",
+            "他|ta1",
+            "已经|yi3 jing1",
+            "死|si3",
+            "了|le5",
+            "就|jiu4",
+            "一直|yi4 zhi2",
+            "哭|ku1",
+            "哭|ku1",
+            "得|de5",
+            "长城|chang2 cheng2",
+            "都|dou1",
+            "断|duan4",
+            "了|le5",
+            "一|yi1",
+            "段|duan4"
+          ],
+          "spoken": "ta1/zou3/le5/hen2/yuan3/de5/lu4/qu4/zhao3/ta1 , zhi1 dao4/ta1/yi3 jing1/si3/le5 , jiu4/yi4 zhi2/ku1 , ku1/de5/chang2 cheng2/dou1/duan4/le5/yi2/duan4 .",
+          "de": "Sie lief einen weiten Weg, um ihn zu suchen. Als sie erfuhr, dass er tot war, weinte sie so lange, bis sogar ein Stück der Mauer wegbrach.",
+          "lit": "Sie ging einen sehr weiten Weg, um ihn zu suchen; als sie wusste, dass er schon tot war, weinte sie ununterbrochen, sie weinte so, dass sogar ein Stück der Großen Mauer brach."
+        },
+        {
+          "id": "h5-pc18-13",
+          "who": "xinyi",
+          "zh": "这当然是神话。可是它流传了一千多年，说明当时人民的生活很苦。",
+          "words": [
+            "这|zhe4",
+            "当然|dang1 ran2",
+            "是|shi4",
+            "神话|shen2 hua4",
+            "可是|ke3 shi4",
+            "它|ta1",
+            "流传|liu2 chuan2",
+            "了|le5",
+            "一|yi1",
+            "千|qian1",
+            "多|duo1",
+            "年|nian2",
+            "说明|shuo1 ming2",
+            "当时|dang1 shi2",
+            "人民|ren2 min2",
+            "的|de5",
+            "生活|sheng1 huo2",
+            "很|hen3",
+            "苦|ku3"
+          ],
+          "spoken": "zhe4/dang1 ran2/shi4/shen2 hua4 . ke3 shi4/ta1/liu2 chuan2/le5/yi4/qian1/duo1/nian2 , shuo1 ming2/dang1 shi2/ren2 min2/de5/sheng1 huo2/hen2/ku3 .",
+          "de": "Das ist natürlich ein Mythos. Aber er wird seit über tausend Jahren erzählt, und das zeigt, wie hart das Leben der Menschen damals war.",
+          "lit": "Das ist natürlich ein Mythos. Aber er ist über tausend Jahre überliefert worden, das zeigt, dass das Leben des Volkes damals sehr bitter war."
+        },
+        {
+          "id": "h5-pc18-14",
+          "who": "haoran",
+          "zh": "喂，喂？你们在录节目吗？我也想说两句！",
+          "words": [
+            "喂|wei4",
+            "喂|wei4",
+            "你们|ni3 men5",
+            "在|zai4",
+            "录|lu4",
+            "节目|jie2 mu4",
+            "吗|ma5",
+            "我|wo3",
+            "也|ye3",
+            "想|xiang3",
+            "说|shuo1",
+            "两|liang3",
+            "句|ju4"
+          ],
+          "spoken": "wei4 , wei4 ? ni3 men5/zai4/lu4/jie2 mu4/ma5 ? wo2/ye2/xiang3/shuo1/liang3/ju4 !",
+          "de": "Hallo, hallo? Nehmt ihr gerade auf? Ich will auch was sagen!",
+          "lit": "Hallo, hallo? Nehmt ihr gerade die Sendung auf? Ich möchte auch zwei Sätze sagen!"
+        },
+        {
+          "id": "h5-pc18-15",
+          "who": "xinyi",
+          "zh": "浩然从北京给我们打电话了！你说吧，大家都听着呢。",
+          "words": [
+            "浩然|hao4 ran2",
+            "从|cong2",
+            "北京|bei3 jing1",
+            "给|gei3",
+            "我们|wo3 men5",
+            "打电话|da3 dian4 hua4",
+            "了|le5",
+            "你|ni3",
+            "说|shuo1",
+            "吧|ba5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "听|ting1",
+            "着|zhe5",
+            "呢|ne5"
+          ],
+          "spoken": "hao4 ran2/cong2/bei3 jing1/gei2/wo3 men5/da3 dian4 hua4/le5 ! ni3/shuo1/ba5 , da4 jia1/dou1/ting1/zhe5/ne5 .",
+          "de": "Haoran ruft uns aus Peking an! Schieß los, alle hören zu.",
+          "lit": "Haoran hat uns aus Peking angerufen! Sprich, alle hören gerade zu."
+        },
+        {
+          "id": "h5-pc18-16",
+          "who": "haoran",
+          "zh": "我有一个问题：秦始皇吃过包子吗？",
+          "words": [
+            "我|wo3",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "秦始皇|qin2 shi3 huang2",
+            "吃|chi1",
+            "过|guo5",
+            "包子|bao1 zi5",
+            "吗|ma5"
+          ],
+          "spoken": "wo2/you3/yi2/ge5/wen4 ti2 : qin2 shi3 huang2/chi1/guo5/bao1 zi5/ma5 ?",
+          "de": "Ich habe eine Frage: Hat Qin Shihuang Baozi gegessen?",
+          "lit": "Ich habe eine Frage: Hat Qin Shihuang schon einmal Baozi gegessen?"
+        },
+        {
+          "id": "h5-pc18-17",
+          "who": "lena",
+          "zh": "这个书上可没写。你可以去问问那个像你的兵马俑。",
+          "words": [
+            "这个|zhe4 ge5",
+            "书|shu1",
+            "上|shang4",
+            "可|ke3",
+            "没|mei2",
+            "写|xie3",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "去|qu4",
+            "问问|wen4 wen5",
+            "那个|na4 ge5",
+            "像|xiang4",
+            "你|ni3",
+            "的|de5",
+            "兵马俑|bing1 ma3 yong3"
+          ],
+          "spoken": "zhe4 ge5/shu1/shang5/ke3/mei2/xie3 . ni2/ke2 yi3/qu4/wen4 wen5/na4 ge5/xiang4/ni3/de5/bing1 ma2 yong3 .",
+          "de": "Das steht in keinem Buch. Frag doch die Figur, die aussieht wie du.",
+          "lit": "Das hat das Buch aber nicht geschrieben. Du kannst die Terrakotta-Figur fragen, die dir ähnelt."
+        },
+        {
+          "id": "h5-pc18-18",
+          "who": "haoran",
+          "zh": "我看了照片，它真的比我瘦。说不定就是因为那时候没有包子吃！",
+          "words": [
+            "我|wo3",
+            "看|kan4",
+            "了|le5",
+            "照片|zhao4 pian4",
+            "它|ta1",
+            "真|zhen1",
+            "的|de5",
+            "比|bi3",
+            "我|wo3",
+            "瘦|shou4",
+            "说不定|shuo1 bu5 ding4",
+            "就是|jiu4 shi4",
+            "因为|yin1 wei4",
+            "那|na4",
+            "时候|shi2 hou5",
+            "没有|mei2 you3",
+            "包子|bao1 zi5",
+            "吃|chi1"
+          ],
+          "spoken": "wo3/kan4/le5/zhao4 pian4 , ta1/zhen1/de5/bi2/wo3/shou4 . shuo1 bu5 ding4/jiu4 shi4/yin1 wei4/na4/shi2 hou5/mei2 you3/bao1 zi5/chi1 !",
+          "de": "Ich habe das Foto gesehen, sie ist wirklich dünner als ich. Vielleicht gab es damals einfach keine Baozi!",
+          "lit": "Ich habe das Foto angesehen, sie ist wirklich dünner als ich. Vielleicht ist es gerade, weil es damals keine Baozi zu essen gab!"
+        },
+        {
+          "id": "h5-pc18-19",
+          "who": "xinyi",
+          "zh": "你又想到包子了。好了，我们说回秦始皇吧。",
+          "words": [
+            "你|ni3",
+            "又|you4",
+            "想|xiang3",
+            "到|dao4",
+            "包子|bao1 zi5",
+            "了|le5",
+            "好|hao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "回|hui2",
+            "秦始皇|qin2 shi3 huang2",
+            "吧|ba5"
+          ],
+          "spoken": "ni3/you4/xiang3/dao4/bao1 zi5/le5 . hao3/le5 , wo3 men5/shuo1/hui2/qin2 shi3 huang2/ba5 .",
+          "de": "Du denkst schon wieder an Baozi. Gut, zurück zu Qin Shihuang.",
+          "lit": "Du denkst wieder an Baozi. Gut, sprechen wir wieder über Qin Shihuang."
+        },
+        {
+          "id": "h5-pc18-20",
+          "who": "lena",
+          "zh": "我觉得传说也很有意义。它让我们知道，古代的人是怎么看他们的皇帝的。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "传说|chuan2 shuo1",
+            "也|ye3",
+            "很|hen3",
+            "有|you3",
+            "意义|yi4 yi4",
+            "它|ta1",
+            "让|rang4",
+            "我们|wo3 men5",
+            "知道|zhi1 dao4",
+            "古代|gu3 dai4",
+            "的|de5",
+            "人|ren2",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "看|kan4",
+            "他们|ta1 men5",
+            "的|de5",
+            "皇帝|huang2 di4",
+            "的|de5"
+          ],
+          "spoken": "wo3/jue2 de5/chuan2 shuo1/ye2/hen2/you3/yi4 yi4 . ta1/rang4/wo3 men5/zhi1 dao4 , gu3 dai4/de5/ren2/shi4/zen3 me5/kan4/ta1 men5/de5/huang2 di4/de5 .",
+          "de": "Ich finde, auch Legenden sind wichtig. Sie zeigen uns, wie die Menschen damals ihren Kaiser sahen.",
+          "lit": "Ich finde, Legenden haben auch viel Bedeutung. Sie lassen uns wissen, wie die Menschen im Altertum ihren Kaiser betrachteten."
+        },
+        {
+          "id": "h5-pc18-21",
+          "who": "xinyi",
+          "zh": "对。有的人说他很了不起，有的人说他对人民不好。",
+          "words": [
+            "对|dui4",
+            "有的|you3 de5",
+            "人|ren2",
+            "说|shuo1",
+            "他|ta1",
+            "很|hen3",
+            "了不起|liao3 bu5 qi3",
+            "有的|you3 de5",
+            "人|ren2",
+            "说|shuo1",
+            "他|ta1",
+            "对|dui4",
+            "人民|ren2 min2",
+            "不|bu4",
+            "好|hao3"
+          ],
+          "spoken": "dui4 . you3 de5/ren2/shuo1/ta1/hen2/liao3 bu5 qi3 , you3 de5/ren2/shuo1/ta1/dui4/ren2 min2/bu4/hao3 .",
+          "de": "Genau. Die einen sagen, er war großartig, die anderen, er war schlecht zum Volk.",
+          "lit": "Richtig. Manche sagen, er sei großartig gewesen, manche sagen, er sei zum Volk nicht gut gewesen."
+        },
+        {
+          "id": "h5-pc18-22",
+          "who": "haoran",
+          "zh": "总之，他是一个让大家说了两千年的人。",
+          "words": [
+            "总之|zong3 zhi1",
+            "他|ta1",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "让|rang4",
+            "大家|da4 jia1",
+            "说|shuo1",
+            "了|le5",
+            "两|liang3",
+            "千|qian1",
+            "年|nian2",
+            "的|de5",
+            "人|ren2"
+          ],
+          "spoken": "zong3 zhi1 , ta1/shi4/yi2/ge5/rang4/da4 jia1/shuo1/le5/liang3/qian1/nian2/de5/ren2 .",
+          "de": "Kurz gesagt: Über ihn redet man seit zweitausend Jahren.",
+          "lit": "Zusammengefasst ist er ein Mensch, über den alle zweitausend Jahre lang gesprochen haben."
+        },
+        {
+          "id": "h5-pc18-23",
+          "who": "lena",
+          "zh": "说得好！这就是今天的节目，谢谢大家收听。",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "好|hao3",
+            "这|zhe4",
+            "就是|jiu4 shi4",
+            "今天|jin1 tian1",
+            "的|de5",
+            "节目|jie2 mu4",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "收听|shou1 ting1"
+          ],
+          "spoken": "shuo1/de5/hao3 ! zhe4/jiu4 shi4/jin1 tian1/de5/jie2 mu4 , xie4 xie5/da4 jia1/shou1 ting1 .",
+          "de": "Gut gesagt! Das war unsere Folge für heute, danke fürs Zuhören.",
+          "lit": "Gut gesagt! Das ist die heutige Sendung, danke allen fürs Hören."
+        },
+        {
+          "id": "h5-pc18-24",
+          "who": "xinyi",
+          "zh": "下次见！浩然，你快去看看你的包子吧。",
+          "words": [
+            "下|xia4",
+            "次|ci4",
+            "见|jian4",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "快|kuai4",
+            "去|qu4",
+            "看看|kan4 kan5",
+            "你|ni3",
+            "的|de5",
+            "包子|bao1 zi5",
+            "吧|ba5"
+          ],
+          "spoken": "xia4/ci4/jian4 ! hao4 ran2 , ni3/kuai4/qu4/kan4 kan5/ni3/de5/bao1 zi5/ba5 .",
+          "de": "Bis zum nächsten Mal! Haoran, schau schnell nach deinen Baozi.",
+          "lit": "Bis nächstes Mal! Haoran, geh schnell und sieh nach deinen Baozi."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo nehmen Xinyi und Lena die Folge auf?",
+          "options": [
+            "in einem Hotel in Xi’an",
+            "in Haorans Laden in Peking",
+            "im Zug"
+          ],
+          "answer": 0,
+          "at": "h5-pc18-01"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc18-05",
+          "gap": 21,
+          "wrong": [
+            "神话|shen2 hua4",
+            "民族|min2 zu2"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc18-05",
+          "at": "h5-pc18-06",
+          "q": {
+            "id": "h5-pc18-q1",
+            "zh": "秦始皇做了哪些真的事？",
+            "words": [
+              "秦始皇|qin2 shi3 huang2",
+              "做|zuo4",
+              "了|le5",
+              "哪些|na3 xie1",
+              "真|zhen1",
+              "的|de5",
+              "事|shi4"
+            ],
+            "spoken": "qin2 shi3 huang2/zuo4/le5/na3 xie1/zhen1/de5/shi4 ?",
+            "de": "Was hat Qin Shihuang wirklich getan?"
+          },
+          "options": [
+            {
+              "id": "h5-pc18-q1a",
+              "zh": "他让大家用一样的文字、一样的钱。",
+              "words": [
+                "他|ta1",
+                "让|rang4",
+                "大家|da4 jia1",
+                "用|yong4",
+                "一样|yi2 yang4",
+                "的|de5",
+                "文字|wen2 zi4",
+                "一样|yi2 yang4",
+                "的|de5",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/rang4/da4 jia1/yong4/yi2 yang4/de5/wen2 zi4 , yi2 yang4/de5/qian2 .",
+              "de": "Er ließ alle dieselbe Schrift und dasselbe Geld benutzen."
+            },
+            {
+              "id": "h5-pc18-q1b",
+              "zh": "他坐船去了日本。",
+              "words": [
+                "他|ta1",
+                "坐|zuo4",
+                "船|chuan2",
+                "去|qu4",
+                "了|le5",
+                "日本|ri4 ben3"
+              ],
+              "spoken": "ta1/zuo4/chuan2/qu4/le5/ri4 ben3 .",
+              "de": "Er fuhr mit dem Schiff nach Japan."
+            },
+            {
+              "id": "h5-pc18-q1c",
+              "zh": "他找到了不会死的药。",
+              "words": [
+                "他|ta1",
+                "找|zhao3",
+                "到|dao4",
+                "了|le5",
+                "不|bu4",
+                "会|hui4",
+                "死|si3",
+                "的|de5",
+                "药|yao4"
+              ],
+              "spoken": "ta1/zhao3/dao4/le5/bu2/hui4/si3/de5/yao4 .",
+              "de": "Er fand ein Mittel gegen den Tod."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was suchten die Leute auf dem Meer?",
+          "options": [
+            "ein Mittel, nach dem man nie stirbt",
+            "neue Länder für den Kaiser",
+            "Fische für ein Fest"
+          ],
+          "answer": 0,
+          "at": "h5-pc18-08"
+        },
+        {
+          "q": "Was weiß man über die Leute, die aufs Meer fuhren?",
+          "options": [
+            "Niemand weiß genau, wohin sie gingen.",
+            "Sie kamen alle nach einem Jahr zurück.",
+            "Sie bauten die Große Mauer."
+          ],
+          "answer": 0,
+          "at": "h5-pc18-10"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc18-11",
+          "at": "h5-pc18-12",
+          "q": {
+            "id": "h5-pc18-q2",
+            "zh": "那个女人哭了以后，发生了什么？",
+            "words": [
+              "那个|na4 ge5",
+              "女人|nv3 ren2",
+              "哭|ku1",
+              "了|le5",
+              "以后|yi3 hou4",
+              "发生|fa1 sheng1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "na4 ge5/nv3 ren2/ku1/le5/yi3 hou4 , fa1 sheng1/le5/shen2 me5 ?",
+            "de": "Was geschah, nachdem die Frau geweint hatte?"
+          },
+          "options": [
+            {
+              "id": "h5-pc18-q2a",
+              "zh": "长城断了一段。",
+              "words": [
+                "长城|chang2 cheng2",
+                "断|duan4",
+                "了|le5",
+                "一|yi1",
+                "段|duan4"
+              ],
+              "spoken": "chang2 cheng2/duan4/le5/yi2/duan4 .",
+              "de": "Ein Stück der Großen Mauer brach weg."
+            },
+            {
+              "id": "h5-pc18-q2b",
+              "zh": "她的丈夫回来了。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "丈夫|zhang4 fu5",
+                "回来|hui2 lai2",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/zhang4 fu5/hui2 lai5/le5 .",
+              "de": "Ihr Mann kam zurück."
+            },
+            {
+              "id": "h5-pc18-q2c",
+              "zh": "皇帝给了她很多钱。",
+              "words": [
+                "皇帝|huang2 di4",
+                "给|gei3",
+                "了|le5",
+                "她|ta1",
+                "很|hen3",
+                "多|duo1",
+                "钱|qian2"
+              ],
+              "spoken": "huang2 di4/gei3/le5/ta1/hen3/duo1/qian2 .",
+              "de": "Der Kaiser gab ihr viel Geld."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was zeigt diese Legende laut Xinyi?",
+          "options": [
+            "dass das Leben der Menschen damals hart war",
+            "dass die Mauer schlecht gebaut war",
+            "dass der Kaiser Frauen half"
+          ],
+          "answer": 0,
+          "at": "h5-pc18-13"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc18-16"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc18-16",
+          "at": "h5-pc18-18",
+          "q": {
+            "id": "h5-pc18-q3",
+            "zh": "浩然觉得兵马俑为什么比他瘦？",
+            "words": [
+              "浩然|hao4 ran2",
+              "觉得|jue2 de5",
+              "兵马俑|bing1 ma3 yong3",
+              "为什么|wei4 shen2 me5",
+              "比|bi3",
+              "他|ta1",
+              "瘦|shou4"
+            ],
+            "spoken": "hao4 ran2/jue2 de5/bing1 ma2 yong3/wei4 shen2 me5/bi3/ta1/shou4 ?",
+            "de": "Warum ist die Figur laut Haoran dünner als er?"
+          },
+          "options": [
+            {
+              "id": "h5-pc18-q3a",
+              "zh": "因为那时候没有包子吃。",
+              "words": [
+                "因为|yin1 wei4",
+                "那|na4",
+                "时候|shi2 hou5",
+                "没有|mei2 you3",
+                "包子|bao1 zi5",
+                "吃|chi1"
+              ],
+              "spoken": "yin1 wei4/na4/shi2 hou5/mei2 you3/bao1 zi5/chi1 .",
+              "de": "Weil es damals keine Baozi gab."
+            },
+            {
+              "id": "h5-pc18-q3b",
+              "zh": "因为兵马俑每天都跑步。",
+              "words": [
+                "因为|yin1 wei4",
+                "兵马俑|bing1 ma3 yong3",
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "跑步|pao3 bu4"
+              ],
+              "spoken": "yin1 wei4/bing1 ma2 yong2/mei3/tian1/dou1/pao3 bu4 .",
+              "de": "Weil die Figuren jeden Tag laufen."
+            },
+            {
+              "id": "h5-pc18-q3c",
+              "zh": "因为照片拍得不好。",
+              "words": [
+                "因为|yin1 wei4",
+                "照片|zhao4 pian4",
+                "拍|pai1",
+                "得|de5",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "yin1 wei4/zhao4 pian4/pai1/de5/bu4/hao3 .",
+              "de": "Weil das Foto schlecht war."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sind Legenden laut Lena wichtig?",
+          "options": [
+            "Sie zeigen, wie die Menschen damals ihren Kaiser sahen.",
+            "Sie sind alle wahr.",
+            "Man kann damit Geld verdienen."
+          ],
+          "answer": 0,
+          "at": "h5-pc18-20"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc18-03",
+            "h5-pc18-09",
+            "h5-pc18-13",
+            "h5-pc18-22"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
