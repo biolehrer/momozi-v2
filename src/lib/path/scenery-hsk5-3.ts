@@ -5,6 +5,8 @@
 
 import {
   add,
+  foreBank,
+  type ForeKind,
   between,
   bicycle,
   circle,
@@ -67,10 +69,11 @@ function nightSky(c: Ctx, moonX: number, stars: number) {
   add(out, 'moon', circle(moonX, H * 0.11, H * 0.035))
 }
 
-/** Nebel, Hügel für die Stationen und Boden */
-function lowLand(c: Ctx, mistY = 0.45) {
+/** Nebel, Hügel für die Stationen und Boden; mit `fore` ein eigener Vordergrund */
+function lowLand(c: Ctx, mistY = 0.45, fore?: ForeKind) {
   const { W, H, r, out } = c
   mist(c, mistY, 0.17)
+  if (fore) return foreBank(c, fore)
   add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
   add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
 }
@@ -768,7 +771,7 @@ function tonkrieger(c: Ctx) {
   }
   add(out, 'ink', gal)
   add(out, 'inkfill', galH)
-  lowLand(c)
+  lowLand(c, 0.45, 'feld')
   const Y = H * 0.975
   lowSpots(c, 150 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [0, 4, 3])
@@ -1142,7 +1145,7 @@ function dunhuang(c: Ctx) {
   }
   flush(c, camp, ['halo', 'wall', 'roof', 'arch', 'twig', 'glow', 'accent', 'ink', 'inkfill'])
   flush(c, b, ['ink', 'leaf'])
-  lowLand(c)
+  lowLand(c, 0.45, 'sand')
   const Y = H * 0.975
   lowSpots(c, 140 + r() * 60, 175, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [0, 3, 2])
@@ -3034,7 +3037,7 @@ function sternwarte(c: Ctx) {
   }
   flush(c, fr, ['ink', 'inkfill', 'leaf'])
   flush(c, b, ['arch-far', 'arch', 'farline', 'roof', 'inkfill', 'ink', 'glow'])
-  lowLand(c)
+  lowLand(c, 0.45, 'wiese')
   const Y = H * 0.975
   lowSpots(c, 150 + r() * 60, 175, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 2, 3, 4], [3, 4, 2])

@@ -4,6 +4,7 @@
 import type { Pt } from './roll'
 import {
   add,
+  foreBank,
   archBridge,
   archMirror,
   archRail,
@@ -775,8 +776,7 @@ function leitern(c: Ctx) {
   add(out, 'snow', clouds)
   add(out, 'farline', cloudLines)
   mist(c, 0.47, 0.15)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'hang')
   const Y = H * 0.975
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [0, 1, 2])
@@ -1410,8 +1410,7 @@ function westsee(c: Ctx) {
     add(out, 'ink', cb.man)
   }
   mist(c, 0.52, 0.12)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'ufer')
   const Y = H * 0.975
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 2, 4])
@@ -1859,8 +1858,7 @@ function taishan(c: Ctx) {
   add(out, 'inkfill', pads)
   add(out, 'snow', snow)
   mist(c, 0.46, 0.15)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'hang')
   const Y = H * 0.975
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [0, 1, 4])
@@ -2308,8 +2306,7 @@ function wunschbaum(c: Ctx) {
     }
   }
   mist(c, 0.5, 0.12)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'wiese')
   const Y = H * 0.975
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [1, 0, 2, 3, 4], [2, 3, 4])

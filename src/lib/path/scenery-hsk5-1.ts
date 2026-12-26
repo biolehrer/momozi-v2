@@ -3,6 +3,9 @@
 
 import {
   add,
+  foreBank,
+  type Q,
+  smooth,
   archBridge,
   archMirror,
   archRail,
@@ -48,6 +51,8 @@ import {
   youngTree,
 } from './ink'
 import { drawTown, edgeTrees, house, type MiniKit, newTown, pick, type Town } from './scenery-hsk4'
+
+export { type Q, smooth }
 
 export const SCENES_HSK5_1 = ['bahnhof', 'wohnheim', 'hofhaus', 'tierlaternen', 'aprikosen', 'baugeruest', 'loewentanz', 'flieder'] as const
 type Scene = (typeof SCENES_HSK5_1)[number]
@@ -946,25 +951,6 @@ function geeseLike(W: number, H: number, r: () => number): string {
     d += `M${f(x)} ${f(y)} q${f(H * 0.015)} ${f(-H * 0.015)} ${f(H * 0.03)} 0 q${f(H * 0.015)} ${f(-H * 0.015)} ${f(H * 0.03)} 0`
   }
   return d
-}
-
-export type Q = [number, number, number?]
-
-/** Glatter Umriss durch Bildpunkte (Catmull-Rom); ein Punkt mit drittem Wert 1 bleibt eine Ecke */
-export function smooth(ps: Q[], closed = true): string {
-  const n = ps.length
-  const at = (i: number) => ps[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))]
-  let d = `M${f(ps[0][0])} ${f(ps[0][1])}`
-  for (let i = 0; i < (closed ? n : n - 1); i++) {
-    const p0 = at(i - 1)
-    const p1 = at(i)
-    const p2 = at(i + 1)
-    const p3 = at(i + 2)
-    const k1 = p1[2] ? 0 : 1 / 6
-    const k2 = p2[2] ? 0 : 1 / 6
-    d += ` C${f(p1[0] + (p2[0] - p0[0]) * k1)} ${f(p1[1] + (p2[1] - p0[1]) * k1)} ${f(p2[0] - (p3[0] - p1[0]) * k2)} ${f(p2[1] - (p3[1] - p1[1]) * k2)} ${f(p2[0])} ${f(p2[1])}`
-  }
-  return closed ? d + ' Z' : d
 }
 
 /** Schlauch um eine Mittellinie aus Bildpunkten mit Breite w, an beiden Enden rund */
@@ -1953,8 +1939,7 @@ function aprikosen(c: Ctx) {
   add(out, 'wall', white)
   add(out, 'blossom', pink)
   mist(c, 0.47, 0.16)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.014, 220, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'wiese')
   lowSpots(c, 150 + r() * 60, 160, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3], [0, 2, 3])
     if (k === 0) {

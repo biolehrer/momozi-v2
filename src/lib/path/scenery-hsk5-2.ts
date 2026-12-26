@@ -5,6 +5,8 @@
 
 import {
   add,
+  foreBank,
+  type ForeKind,
   bamboo,
   between,
   bicycle,
@@ -136,9 +138,10 @@ function edges(c: Ctx, kind: TreeKind) {
   drawTrees(c, t)
 }
 
-/** gemeinsamer Unterbau: Nebel über der Grundlinie, Hügel für die Stationen, Boden */
-function base(c: Ctx, mistY = 0.47) {
+/** gemeinsamer Unterbau: Nebel über der Grundlinie, Hügel für die Stationen, Boden; mit `fore` ein eigener Vordergrund */
+function base(c: Ctx, mistY = 0.47, fore?: ForeKind) {
   mist(c, mistY, 0.15)
+  if (fore) return foreBank(c, fore)
   add(c.out, 'mid', hills(c.r, c.W, c.H * 0.76, c.H * 0.012, 240, c.H))
   add(c.out, 'ground', hills(c.r, c.W, c.H * 0.94, c.H * 0.006, 240, c.H))
 }
@@ -836,7 +839,7 @@ function birnbluete(c: Ctx) {
   drawTown(c, t)
   drawTrees(c, trees)
   // Feld unter der Hauptreihe: frisch gepflügt in Streifen
-  base(c)
+  base(c, 0.47, 'ufer')
   lowSpots(c, 130 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 3, 2])
     const y = H * 0.975
@@ -1676,7 +1679,7 @@ function akademie(c: Ctx) {
   }
   add(out, 'ink', stems)
   add(out, 'leaf', isle)
-  base(c, 0.52)
+  base(c, 0.52, 'ufer')
   lowSpots(c, 130 + r() * 60, 170, 34).forEach((x, i) => {
     const k2 = lowOrder(i, [0, 1, 2, 3], [3, 2, 1])
     const y = H * 0.975

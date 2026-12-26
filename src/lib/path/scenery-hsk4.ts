@@ -5,6 +5,7 @@
 
 import {
   add,
+  foreBank,
   bareTree,
   bench,
   between,
@@ -737,8 +738,7 @@ function kaiserstadt(c: Ctx) {
   add(out, 'ink', twigs + pineT)
   add(out, 'inkfill', nests + pineP)
   mist(c, 0.45, 0.17)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'ufer')
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 5, 3, 4, 6], [4, 0])
     if (k === 0) {
@@ -1988,8 +1988,7 @@ function aufforstung(c: Ctx) {
   add(out, 'ink', poles)
   add(out, 'accent', flags)
   mist(c, 0.45, 0.17)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'hang')
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [2, 4])
     if (k === 4) {
@@ -2807,8 +2806,7 @@ function abschluss(c: Ctx) {
   add(out, 'accent', sb.sign)
   add(out, 'leaf', crowns)
   mist(c, 0.45, 0.17)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'wiese')
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 4])
     if (k === 4) {
@@ -3213,8 +3211,7 @@ function fackelfest(c: Ctx) {
   add(out, 'ink', path)
   add(out, 'glow', torches)
   mist(c, 0.47, 0.15)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'wiese')
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 3, 2, 4], [1, 3])
     if (k === 3) {
@@ -3364,8 +3361,7 @@ function abschied(c: Ctx) {
   add(out, 'twig', twigs)
   add(out, 'leaf', crowns)
   mist(c, 0.45, 0.17)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'ufer')
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 4])
     if (k === 4) {
@@ -3822,8 +3818,7 @@ function weiming(c: Ctx) {
   add(out, 'ink', sc.pole)
   add(out, 'accent', sc.flag + sc.track)
   mist(c, 0.47, 0.15)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'ufer')
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [3, 2, 4])
     if (k === 4) {
@@ -4399,8 +4394,7 @@ function heimatdorf(c: Ctx) {
     add(out, 'accent', l.red)
   }
   mist(c, 0.45, 0.17)
-  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
-  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  foreBank(c, 'feld')
   add(out, 'snow', `M-20 ${f(H * 0.945)} Q${f(W * 0.25)} ${f(H * 0.935)} ${f(W * 0.5)} ${f(H * 0.945)} T${f(W + 20)} ${f(H * 0.945)} V${f(H * 0.955)} H-20 Z`)
   lowSpots(c, 160 + r() * 60, 170, 34).forEach((x, i) => {
     const k = lowOrder(i, [0, 1, 2, 3, 4], [2, 4])
