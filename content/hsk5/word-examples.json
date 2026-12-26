@@ -4467,7 +4467,7 @@
       {"zh": "结婚是人生的大事。", "de": "Heiraten ist ein großes Ereignis im Leben.", "words": ["结婚|jie2 hun1", "是|shi4", "人生|ren2 sheng1", "的|de5", "大事|da4 shi4"]}
     ],
     "秘密|mi4 mi4": [
-      {"zh": "这是我们两个人的秘密。", "de": "Das bleibt unter uns beiden.", "words": ["这|zhe4", "是|shi4", "我们|wo3 men5", "两|liang3", "个人|ge4 ren2", "的|de5", "秘密|mi4 mi4"]}
+      {"zh": "这是我们两个人的秘密。", "de": "Das bleibt unter uns beiden.", "words": ["这|zhe4", "是|shi4", "我们|wo3 men5", "两|liang3", "个|ge4", "人|ren2", "的|de5", "秘密|mi4 mi4"]}
     ],
     "求婚|qiu2 hun1": [
       {"zh": "他在餐厅里向她求婚了。", "de": "Er hat ihr im Restaurant einen Heiratsantrag gemacht.", "words": ["他|ta1", "在|zai4", "餐厅|can1 ting1", "里|li3", "向|xiang4", "她|ta1", "求婚|qiu2 hun1", "了|le5"]}
@@ -4476,7 +4476,7 @@
       {"zh": "她悄悄告诉我一个秘密。", "de": "Sie hat mir heimlich ein Geheimnis verraten.", "words": ["她|ta1", "悄悄|qiao1 qiao1", "告诉|gao4 su5", "我|wo3", "一|yi1", "个|ge4", "秘密|mi4 mi4"]}
     ],
     "追求|zhui1 qiu2": [
-      {"zh": "每个人都在追求幸福。", "de": "Jeder strebt nach Glück.", "words": ["每|mei3", "个人|ge4 ren2", "都|dou1", "在|zai4", "追求|zhui1 qiu2", "幸福|xing4 fu2"]}
+      {"zh": "每个人都在追求幸福。", "de": "Jeder strebt nach Glück.", "words": ["每|mei3", "个|ge4", "人|ren2", "都|dou1", "在|zai4", "追求|zhui1 qiu2", "幸福|xing4 fu2"]}
     ],
     "恋爱|lian4 ai4": [
       {"zh": "他们恋爱了三年才结婚。", "de": "Sie waren drei Jahre zusammen, bevor sie heirateten.", "words": ["他们|ta1 men5", "恋爱|lian4 ai4", "了|le5", "三|san1", "年|nian2", "才|cai2", "结婚|jie2 hun1"]}
@@ -4762,6 +4762,90 @@
     ],
     "早晚|zao3 wan3": [
       {"zh": "这几天早晚比较冷。", "de": "Dieser Tage ist es morgens und abends ziemlich kalt.", "words": ["这|zhe4", "几|ji3", "天|tian1", "早晚|zao3 wan3", "比较|bi3 jiao4", "冷|leng3"]}
+    ],
+    "日历|ri4 li4": [
+      {"zh": "我在日历上写下了她的生日。", "de": "Ich habe ihren Geburtstag in den Kalender geschrieben.", "words": ["我|wo3", "在|zai4", "日历|ri4 li4", "上|shang4", "写|xie3", "下|xia4", "了|le5", "她|ta1", "的|de5", "生日|sheng1 ri4"]}
+    ],
+    "宿舍|su4 she4": [
+      {"zh": "他的宿舍离教室很近。", "de": "Sein Wohnheim liegt nah an den Unterrichtsräumen.", "words": ["他|ta1", "的|de5", "宿舍|su4 she4", "离|li2", "教室|jiao4 shi4", "很|hen3", "近|jin4"]}
+    ],
+    "堆|dui1": [
+      {"zh": "桌子上有一大堆作业。", "de": "Auf dem Tisch liegt ein riesiger Haufen Hausaufgaben.", "words": ["桌子|zhuo1 zi5", "上|shang4", "有|you3", "一|yi1", "大|da4", "堆|dui1", "作业|zuo4 ye4"]}
+    ],
+    "其余|qi2 yu2": [
+      {"zh": "我只认识他，其余的人都不认识。", "de": "Ich kenne nur ihn, die anderen kenne ich nicht.", "words": ["我|wo3", "只|zhi3", "认识|ren4 shi5", "他|ta1", "其余|qi2 yu2", "的|de5", "人|ren2", "都|dou1", "不|bu4", "认识|ren4 shi5"]}
+    ],
+    "称|cheng1": [
+      {"zh": "卖水果的阿姨帮我称了称苹果。", "de": "Die Obstverkäuferin hat mir die Äpfel abgewogen.", "words": ["卖|mai4", "水果|shui3 guo3", "的|de5", "阿姨|a1 yi2", "帮|bang1", "我|wo3", "称|cheng1", "了|le5", "称|cheng1", "苹果|ping2 guo3"]}
+    ],
+    "安|an1": [
+      {"zh": "我们在门上安了一把新锁。", "de": "Wir haben an der Tür ein neues Schloss angebracht.", "words": ["我们|wo3 men5", "在|zai4", "门|men2", "上|shang4", "安|an1", "了|le5", "一|yi1", "把|ba3", "新|xin1", "锁|suo3"]}
+    ],
+    "中心|zhong1 xin1": [
+      {"zh": "这家医院在城市的中心。", "de": "Dieses Krankenhaus liegt im Zentrum der Stadt.", "words": ["这|zhe4", "家|jia1", "医院|yi1 yuan4", "在|zai4", "城市|cheng2 shi4", "的|de5", "中心|zhong1 xin1"]}
+    ],
+    "收获|shou1 huo4": [
+      {"zh": "秋天是收获的季节。", "de": "Der Herbst ist die Zeit der Ernte.", "words": ["秋天|qiu1 tian1", "是|shi4", "收获|shou1 huo4", "的|de5", "季节|ji4 jie2"]}
+    ],
+    "体会|ti3 hui4": [
+      {"zh": "当了妈妈以后，她才体会到父母的辛苦。", "de": "Erst als sie selbst Mutter war, verstand sie, wie schwer es die Eltern hatten.", "words": ["当|dang1", "了|le5", "妈妈|ma1 ma5", "以后|yi3 hou4", "她|ta1", "才|cai2", "体会|ti3 hui4", "到|dao4", "父母|fu4 mu3", "的|de5", "辛苦|xin1 ku3"]}
+    ],
+    "体验|ti3 yan4": [
+      {"zh": "这次旅行是一次很特别的体验。", "de": "Diese Reise war ein ganz besonderes Erlebnis.", "words": ["这|zhe4", "次|ci4", "旅行|lv3 xing2", "是|shi4", "一|yi1", "次|ci4", "很|hen3", "特别|te4 bie2", "的|de5", "体验|ti3 yan4"]}
+    ],
+    "无数|wu2 shu4": [
+      {"zh": "他试了无数次，终于成功了。", "de": "Er hat es unzählige Male versucht und endlich geschafft.", "words": ["他|ta1", "试|shi4", "了|le5", "无数|wu2 shu4", "次|ci4", "终于|zhong1 yu2", "成功|cheng2 gong1", "了|le5"]}
+    ],
+    "明显|ming2 xian3": [
+      {"zh": "她明显不太高兴。", "de": "Sie ist offensichtlich nicht besonders froh.", "words": ["她|ta1", "明显|ming2 xian3", "不|bu4", "太|tai4", "高兴|gao1 xing4"]}
+    ],
+    "自身|zi4 shen1": [
+      {"zh": "每个人都要注意自身的安全。", "de": "Jeder muss auf seine eigene Sicherheit achten.", "words": ["每|mei3", "个|ge4", "人|ren2", "都|dou1", "要|yao4", "注意|zhu4 yi4", "自身|zi4 shen1", "的|de5", "安全|an1 quan2"]}
+    ],
+    "近年来|jin4 nian2 lai2": [
+      {"zh": "近年来，这里的房子越来越贵。", "de": "In den letzten Jahren werden die Wohnungen hier immer teurer.", "words": ["近年来|jin4 nian2 lai2", "这里|zhe4 li3", "的|de5", "房子|fang2 zi5", "越|yue4", "来|lai2", "越|yue4", "贵|gui4"]}
+    ],
+    "期待|qi1 dai4": [
+      {"zh": "大家都很期待他的新书。", "de": "Alle freuen sich sehr auf sein neues Buch.", "words": ["大家|da4 jia1", "都|dou1", "很|hen3", "期待|qi1 dai4", "他|ta1", "的|de5", "新|xin1", "书|shu1"]}
+    ],
+    "运气|yun4 qi5": [
+      {"zh": "他运气不错，买到了最后一张票。", "de": "Er hatte Glück und hat die letzte Karte bekommen.", "words": ["他|ta1", "运气|yun4 qi5", "不错|bu2 cuo4", "买|mai3", "到|dao4", "了|le5", "最后|zui4 hou4", "一|yi1", "张|zhang1", "票|piao4"]}
+    ],
+    "好运|hao3 yun4": [
+      {"zh": "希望新的一年给你带来好运。", "de": "Ich hoffe, das neue Jahr bringt dir Glück.", "words": ["希望|xi1 wang4", "新|xin1", "的|de5", "一|yi1", "年|nian2", "给|gei3", "你|ni3", "带|dai4", "来|lai2", "好运|hao3 yun4"]}
+    ],
+    "运|yun4": [
+      {"zh": "他们用船把货物运到了上海。", "de": "Sie haben die Waren per Schiff nach Shanghai transportiert.", "words": ["他们|ta1 men5", "用|yong4", "船|chuan2", "把|ba3", "货物|huo4 wu4", "运|yun4", "到|dao4", "了|le5", "上海|shang4 hai3"]}
+    ],
+    "奇迹|qi2 ji4": [
+      {"zh": "他能活下来，真是一个奇迹。", "de": "Dass er überlebt hat, ist wirklich ein Wunder.", "words": ["他|ta1", "能|neng2", "活|huo2", "下来|xia4 lai2", "真|zhen1", "是|shi4", "一|yi1", "个|ge4", "奇迹|qi2 ji4"]}
+    ],
+    "光明|guang1 ming2": [
+      {"zh": "他们的未来一片光明。", "de": "Ihnen steht eine strahlende Zukunft bevor.", "words": ["他们|ta1 men5", "的|de5", "未来|wei4 lai2", "一|yi1", "片|pian4", "光明|guang1 ming2"]}
+    ],
+    "成员|cheng2 yuan2": [
+      {"zh": "每个成员都要参加会议。", "de": "Jedes Mitglied muss an der Sitzung teilnehmen.", "words": ["每|mei3", "个|ge4", "成员|cheng2 yuan2", "都|dou1", "要|yao4", "参加|can1 jia1", "会议|hui4 yi4"]}
+    ],
+    "愿|yuan4": [
+      {"zh": "愿你新年快乐！", "de": "Ich wünsche dir ein frohes neues Jahr!", "words": ["愿|yuan4", "你|ni3", "新年|xin1 nian2", "快乐|kuai4 le4"]}
+    ],
+    "愿望|yuan4 wang4": [
+      {"zh": "她的愿望是以后当医生。", "de": "Ihr Wunsch ist es, später Ärztin zu werden.", "words": ["她|ta1", "的|de5", "愿望|yuan4 wang4", "是|shi4", "以后|yi3 hou4", "当|dang1", "医生|yi1 sheng1"]}
+    ],
+    "抽|chou1": [
+      {"zh": "他从包里抽出一张纸。", "de": "Er zog ein Blatt Papier aus der Tasche.", "words": ["他|ta1", "从|cong2", "包|bao1", "里|li3", "抽|chou1", "出|chu1", "一|yi1", "张|zhang1", "纸|zhi3"]}
+    ],
+    "如何|ru2 he2": [
+      {"zh": "这个问题应该如何解决？", "de": "Wie sollte man dieses Problem lösen?", "words": ["这个|zhe4 ge5", "问题|wen4 ti2", "应该|ying1 gai1", "如何|ru2 he2", "解决|jie3 jue2"]}
+    ],
+    "如同|ru2 tong2": [
+      {"zh": "这里的春天如同夏天一样热。", "de": "Der Frühling ist hier so heiß wie der Sommer.", "words": ["这里|zhe4 li3", "的|de5", "春天|chun1 tian1", "如同|ru2 tong2", "夏天|xia4 tian1", "一样|yi2 yang4", "热|re4"]}
+    ],
+    "如|ru2": [
+      {"zh": "如不能来，请提前告诉我。", "de": "Falls du nicht kommen kannst, sag mir bitte vorher Bescheid.", "words": ["如|ru2", "不|bu4", "能|neng2", "来|lai2", "请|qing3", "提前|ti2 qian2", "告诉|gao4 su5", "我|wo3"]}
+    ],
+    "无限|wu2 xian4": [
+      {"zh": "他对未来充满了无限的希望。", "de": "Er blickt voller grenzenloser Hoffnung in die Zukunft.", "words": ["他|ta1", "对|dui4", "未来|wei4 lai2", "充满|chong1 man3", "了|le5", "无限|wu2 xian4", "的|de5", "希望|xi1 wang4"]}
     ]
   }
 }
