@@ -10754,6 +10754,1402 @@
           "after": "h5-l39a"
         }
       ]
+    },
+    {
+      "id": "h5-u09",
+      "title": "In der Deutschgruppe",
+      "icon": "pencil",
+      "goal": "Du lernst, über Unterricht und Lehrbücher zu sprechen, Laute zu vergleichen, über Stärken von Kindern zu reden und Eltern zu beraten.",
+      "teil": 1,
+      "lessons": [
+        {
+          "id": "h5-l40",
+          "title": "Lehrbuch und Plan",
+          "goal": "Du kannst über Lehrbücher, Stufen und den Aufbau eines Kurses sprechen und sagen, was beim Lernen hilft.",
+          "scene": "Lena sucht ein Lehrbuch für ihre Deutschgruppe und plant mit Frau Gao.",
+          "kind": "neu",
+          "words": [
+            "教材|jiao4 cai2",
+            "初级|chu1 ji2",
+            "中级|zhong1 ji2",
+            "单元|dan1 yuan2",
+            "方案|fang1 an4",
+            "模式|mo2 shi4",
+            "生动|sheng1 dong4",
+            "乐趣|le4 qu4",
+            "有益|you3 yi4",
+            "有助于|you3 zhu4 yu2"
+          ],
+          "grammar": [],
+          "sentences": [
+            "h5-l40-s01",
+            "h5-l40-s02",
+            "h5-l40-s03",
+            "h5-l40-s04",
+            "h5-l40-s05",
+            "h5-l40-s08",
+            "h5-l40-s09",
+            "h5-l40-s10",
+            "h5-l40-s11",
+            "h5-l40-s12",
+            "h5-l40-s16",
+            "h5-l40-s17",
+            "h5-l40-s18",
+            "h5-l40-s19",
+            "h5-l40-s20",
+            "h5-l40-s23",
+            "h5-l40-s24",
+            "h5-l40-s25",
+            "h5-l40-s26",
+            "h5-l40-s27",
+            "h5-l40-s30",
+            "h5-l40-s31",
+            "h5-l40-s32",
+            "h5-l40-s33",
+            "h5-l40-s34",
+            "h5-l40-s35"
+          ],
+          "practice": [
+            "h5-l40-s06",
+            "h5-l40-s07",
+            "h5-l40-s13",
+            "h5-l40-s14",
+            "h5-l40-s15",
+            "h5-l40-s21",
+            "h5-l40-s22",
+            "h5-l40-s28",
+            "h5-l40-s29",
+            "h5-l40-s36",
+            "h5-l40-s37",
+            "h5-l40-s38",
+            "h5-l40-s39",
+            "h5-l40-s40",
+            "h5-l40-s42",
+            "h5-l40-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l40-v01",
+            "h5-l40-v02",
+            "h5-l40-v03",
+            "h5-l40-v04",
+            "h5-l40-v05",
+            "h5-l40-v06",
+            "h5-l40-v07",
+            "h5-l40-v08",
+            "h5-l40-v09",
+            "h5-l40-v10",
+            "h5-l40-v11",
+            "h5-l40-v12",
+            "h5-l40-v13",
+            "h5-l40-v14",
+            "h5-l40-v15",
+            "h5-l40-v16",
+            "h5-l40-v17"
+          ],
+          "drills": [
+            {
+              "s": "h5-l40-s24",
+              "gap": 4,
+              "wrong": [
+                "有益|you3 yi4",
+                "生动|sheng1 dong4"
+              ]
+            },
+            {
+              "s": "h5-l40-s09",
+              "gap": 6,
+              "wrong": [
+                "方案|fang1 an4",
+                "模式|mo2 shi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "教材|jiao4 cai2",
+                "初级|chu1 ji2",
+                "中级|zhong1 ji2"
+              ],
+              "sentences": [
+                "h5-l40-s01",
+                "h5-l40-s02",
+                "h5-l40-s03",
+                "h5-l40-s04",
+                "h5-l40-s05"
+              ],
+              "practice": [
+                "h5-l40-s06",
+                "h5-l40-s07"
+              ],
+              "variants": [
+                "h5-l40-v01",
+                "h5-l40-v02"
+              ]
+            },
+            {
+              "words": [
+                "单元|dan1 yuan2",
+                "方案|fang1 an4",
+                "模式|mo2 shi4"
+              ],
+              "sentences": [
+                "h5-l40-s08",
+                "h5-l40-s09",
+                "h5-l40-s10",
+                "h5-l40-s11",
+                "h5-l40-s12"
+              ],
+              "practice": [
+                "h5-l40-s13",
+                "h5-l40-s14",
+                "h5-l40-s15"
+              ],
+              "variants": [
+                "h5-l40-v03",
+                "h5-l40-v04"
+              ]
+            },
+            {
+              "words": [
+                "生动|sheng1 dong4",
+                "乐趣|le4 qu4"
+              ],
+              "sentences": [
+                "h5-l40-s16",
+                "h5-l40-s17",
+                "h5-l40-s18",
+                "h5-l40-s19",
+                "h5-l40-s20"
+              ],
+              "practice": [
+                "h5-l40-s21",
+                "h5-l40-s22"
+              ],
+              "variants": [
+                "h5-l40-v05",
+                "h5-l40-v06"
+              ]
+            },
+            {
+              "words": [
+                "有益|you3 yi4",
+                "有助于|you3 zhu4 yu2"
+              ],
+              "sentences": [
+                "h5-l40-s23",
+                "h5-l40-s24",
+                "h5-l40-s25",
+                "h5-l40-s26",
+                "h5-l40-s27"
+              ],
+              "practice": [
+                "h5-l40-s28",
+                "h5-l40-s29"
+              ],
+              "variants": [
+                "h5-l40-v07",
+                "h5-l40-v08",
+                "h5-l40-v09"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l40-s30",
+                "h5-l40-s31",
+                "h5-l40-s32",
+                "h5-l40-s33",
+                "h5-l40-s34",
+                "h5-l40-s35"
+              ],
+              "practice": [
+                "h5-l40-s36",
+                "h5-l40-s37"
+              ],
+              "variants": [
+                "h5-l40-v10",
+                "h5-l40-v11",
+                "h5-l40-v12",
+                "h5-l40-v13"
+              ]
+            },
+            {
+              "practice": [
+                "h5-l40-s38",
+                "h5-l40-s39",
+                "h5-l40-s40",
+                "h5-l40-s42",
+                "h5-l40-s41"
+              ],
+              "variants": [
+                "h5-l40-v14",
+                "h5-l40-v15",
+                "h5-l40-v16",
+                "h5-l40-v17"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l41",
+          "title": "Laute und Buchstaben",
+          "goal": "Du kannst über Buchstaben, Pinyin und Aussprache sprechen und sagen, wie man Wörter vorliest, nachspricht und auswendig lernt.",
+          "scene": "Die Kinder vergleichen deutsche Buchstaben mit Pinyin. Das ü macht allen Spaß.",
+          "kind": "neu",
+          "words": [
+            "字母|zi4 mu3",
+            "数|shu3",
+            "认|ren4",
+            "拼音|pin1 yin1",
+            "语文|yu3 wen2",
+            "发音|fa1 yin1",
+            "读音|du2 yin1",
+            "念|nian4",
+            "背|bei4",
+            "重复|chong2 fu4",
+            "反复|fan3 fu4"
+          ],
+          "extra": [
+            "小雪|xiao3 xue3",
+            "小东|xiao3 dong1"
+          ],
+          "grammar": [
+            "h5-g240"
+          ],
+          "sentences": [
+            "h5-l41-s01",
+            "h5-l41-s02",
+            "h5-l41-s03",
+            "h5-l41-s04",
+            "h5-l41-s05",
+            "h5-l41-s08",
+            "h5-l41-s09",
+            "h5-l41-s10",
+            "h5-l41-s11",
+            "h5-l41-s12",
+            "h5-l41-s15",
+            "h5-l41-s16",
+            "h5-l41-s17",
+            "h5-l41-s18",
+            "h5-l41-s19",
+            "h5-l41-s22",
+            "h5-l41-s23",
+            "h5-l41-s24",
+            "h5-l41-s25",
+            "h5-l41-s26",
+            "h5-l41-s29",
+            "h5-l41-s30",
+            "h5-l41-s31",
+            "h5-l41-s32",
+            "h5-l41-s33",
+            "h5-l41-s34",
+            "h5-l41-s35"
+          ],
+          "practice": [
+            "h5-l41-s06",
+            "h5-l41-s07",
+            "h5-l41-s13",
+            "h5-l41-s14",
+            "h5-l41-s20",
+            "h5-l41-s21",
+            "h5-l41-s27",
+            "h5-l41-s28",
+            "h5-l41-s36",
+            "h5-l41-s37",
+            "h5-l41-s38",
+            "h5-l41-s39",
+            "h5-l41-s40",
+            "h5-l41-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l41-v01",
+            "h5-l41-v02",
+            "h5-l41-v03",
+            "h5-l41-v05",
+            "h5-l41-v06",
+            "h5-l41-v07",
+            "h5-l41-v08",
+            "h5-l41-v09",
+            "h5-l41-v10",
+            "h5-l41-v11",
+            "h5-l41-v12",
+            "h5-l41-v13",
+            "h5-l41-v14",
+            "h5-l41-v15",
+            "h5-l41-v16",
+            "h5-l41-v17",
+            "h5-l41-v04"
+          ],
+          "write": [
+            "念|nian4",
+            "拼音|pin1 yin1"
+          ],
+          "drills": [
+            {
+              "s": "h5-l41-s23",
+              "gap": 3,
+              "wrong": [
+                "重复|chong2 fu4",
+                "认|ren4"
+              ]
+            },
+            {
+              "s": "h5-l41-s17",
+              "gap": 8,
+              "wrong": [
+                "发音|fa1 yin1",
+                "字母|zi4 mu3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "字母|zi4 mu3",
+                "数|shu3",
+                "认|ren4"
+              ],
+              "extra": [
+                "小雪|xiao3 xue3"
+              ],
+              "sentences": [
+                "h5-l41-s01",
+                "h5-l41-s02",
+                "h5-l41-s03",
+                "h5-l41-s04",
+                "h5-l41-s05"
+              ],
+              "practice": [
+                "h5-l41-s06",
+                "h5-l41-s07"
+              ],
+              "variants": [
+                "h5-l41-v01",
+                "h5-l41-v02"
+              ]
+            },
+            {
+              "words": [
+                "拼音|pin1 yin1",
+                "语文|yu3 wen2"
+              ],
+              "extra": [
+                "小东|xiao3 dong1"
+              ],
+              "grammar": [
+                "h5-g240"
+              ],
+              "sentences": [
+                "h5-l41-s08",
+                "h5-l41-s09",
+                "h5-l41-s10",
+                "h5-l41-s11",
+                "h5-l41-s12"
+              ],
+              "practice": [
+                "h5-l41-s13",
+                "h5-l41-s14"
+              ],
+              "variants": [
+                "h5-l41-v03"
+              ]
+            },
+            {
+              "words": [
+                "发音|fa1 yin1",
+                "读音|du2 yin1",
+                "念|nian4"
+              ],
+              "sentences": [
+                "h5-l41-s15",
+                "h5-l41-s16",
+                "h5-l41-s17",
+                "h5-l41-s18",
+                "h5-l41-s19"
+              ],
+              "practice": [
+                "h5-l41-s20",
+                "h5-l41-s21"
+              ],
+              "variants": [
+                "h5-l41-v05",
+                "h5-l41-v06"
+              ]
+            },
+            {
+              "words": [
+                "背|bei4",
+                "重复|chong2 fu4",
+                "反复|fan3 fu4"
+              ],
+              "sentences": [
+                "h5-l41-s22",
+                "h5-l41-s23",
+                "h5-l41-s24",
+                "h5-l41-s25",
+                "h5-l41-s26"
+              ],
+              "practice": [
+                "h5-l41-s27",
+                "h5-l41-s28"
+              ],
+              "variants": [
+                "h5-l41-v07",
+                "h5-l41-v08",
+                "h5-l41-v09"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l41-s29",
+                "h5-l41-s30",
+                "h5-l41-s31",
+                "h5-l41-s32",
+                "h5-l41-s33",
+                "h5-l41-s34",
+                "h5-l41-s35"
+              ],
+              "practice": [
+                "h5-l41-s36",
+                "h5-l41-s37"
+              ],
+              "variants": [
+                "h5-l41-v10",
+                "h5-l41-v11",
+                "h5-l41-v12",
+                "h5-l41-v13"
+              ]
+            },
+            {
+              "practice": [
+                "h5-l41-s38",
+                "h5-l41-s39",
+                "h5-l41-s40",
+                "h5-l41-s41"
+              ],
+              "variants": [
+                "h5-l41-v14",
+                "h5-l41-v15",
+                "h5-l41-v16",
+                "h5-l41-v17",
+                "h5-l41-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-cv09",
+          "title": "Ü wie 鱼",
+          "goal": "Du spielst Lena und übst mit Xiaoxue und Xiaodong den Buchstaben mit den zwei Punkten.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l42",
+          "title": "Der freche Junge",
+          "goal": "Du kannst über Störungen im Unterricht, Strafen und Fehler sprechen und mit 跑的跑，跳的跳 sagen, was die einen und die anderen tun.",
+          "scene": "Ein Junge wirft mit Radiergummis und stört. Lena will nicht schimpfen.",
+          "kind": "neu",
+          "words": [
+            "玩具|wan2 ju4",
+            "橡皮|xiang4 pi2",
+            "专心|zhuan1 xin1",
+            "主动|zhu3 dong4",
+            "个性|ge4 xing4",
+            "毛病|mao2 bing4",
+            "改正|gai3 zheng4",
+            "批|pi1",
+            "骂|ma4",
+            "罚|fa2"
+          ],
+          "grammar": [
+            "h5-g241"
+          ],
+          "sentences": [
+            "h5-l42-s01",
+            "h5-l42-s02",
+            "h5-l42-s03",
+            "h5-l42-s04",
+            "h5-l42-s05",
+            "h5-l42-s08",
+            "h5-l42-s09",
+            "h5-l42-s10",
+            "h5-l42-s11",
+            "h5-l42-s12",
+            "h5-l42-s16",
+            "h5-l42-s17",
+            "h5-l42-s18",
+            "h5-l42-s19",
+            "h5-l42-s20",
+            "h5-l42-s24",
+            "h5-l42-s25",
+            "h5-l42-s26",
+            "h5-l42-s27",
+            "h5-l42-s28",
+            "h5-l42-s29",
+            "h5-l42-s30",
+            "h5-l42-s33",
+            "h5-l42-s34",
+            "h5-l42-s35",
+            "h5-l42-s36",
+            "h5-l42-s37",
+            "h5-l42-s38"
+          ],
+          "practice": [
+            "h5-l42-s06",
+            "h5-l42-s07",
+            "h5-l42-s13",
+            "h5-l42-s14",
+            "h5-l42-s15",
+            "h5-l42-s21",
+            "h5-l42-s22",
+            "h5-l42-s23",
+            "h5-l42-s31",
+            "h5-l42-s32",
+            "h5-l42-s39",
+            "h5-l42-s40",
+            "h5-l42-s41",
+            "h5-l42-s42",
+            "h5-l42-s43",
+            "h5-l42-s44"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l42-v01",
+            "h5-l42-v02",
+            "h5-l42-v03",
+            "h5-l42-v04",
+            "h5-l42-v06",
+            "h5-l42-v07",
+            "h5-l42-v13",
+            "h5-l42-v14",
+            "h5-l42-v15",
+            "h5-l42-v16",
+            "h5-l42-v17",
+            "h5-l42-v18",
+            "h5-l42-v19",
+            "h5-l42-v05",
+            "h5-l42-v08",
+            "h5-l42-v11",
+            "h5-l42-v12"
+          ],
+          "write": [
+            "骂|ma4"
+          ],
+          "drills": [
+            {
+              "s": "h5-l42-s26",
+              "gap": 4,
+              "wrong": [
+                "罚|fa2",
+                "批|pi1"
+              ]
+            },
+            {
+              "s": "h5-l42-s09",
+              "gap": 6,
+              "wrong": [
+                "专心|zhuan1 xin1",
+                "个性|ge4 xing4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "玩具|wan2 ju4",
+                "橡皮|xiang4 pi2"
+              ],
+              "sentences": [
+                "h5-l42-s01",
+                "h5-l42-s02",
+                "h5-l42-s03",
+                "h5-l42-s04",
+                "h5-l42-s05"
+              ],
+              "practice": [
+                "h5-l42-s06",
+                "h5-l42-s07"
+              ],
+              "variants": [
+                "h5-l42-v01",
+                "h5-l42-v02"
+              ]
+            },
+            {
+              "words": [
+                "专心|zhuan1 xin1",
+                "主动|zhu3 dong4",
+                "个性|ge4 xing4"
+              ],
+              "sentences": [
+                "h5-l42-s08",
+                "h5-l42-s09",
+                "h5-l42-s10",
+                "h5-l42-s11",
+                "h5-l42-s12"
+              ],
+              "practice": [
+                "h5-l42-s13",
+                "h5-l42-s14",
+                "h5-l42-s15"
+              ],
+              "variants": [
+                "h5-l42-v03",
+                "h5-l42-v04"
+              ]
+            },
+            {
+              "words": [
+                "毛病|mao2 bing4",
+                "改正|gai3 zheng4",
+                "批|pi1"
+              ],
+              "sentences": [
+                "h5-l42-s16",
+                "h5-l42-s17",
+                "h5-l42-s18",
+                "h5-l42-s19",
+                "h5-l42-s20"
+              ],
+              "practice": [
+                "h5-l42-s21",
+                "h5-l42-s22",
+                "h5-l42-s23"
+              ],
+              "variants": [
+                "h5-l42-v06",
+                "h5-l42-v07"
+              ]
+            },
+            {
+              "words": [
+                "骂|ma4",
+                "罚|fa2"
+              ],
+              "grammar": [
+                "h5-g241"
+              ],
+              "sentences": [
+                "h5-l42-s24",
+                "h5-l42-s25",
+                "h5-l42-s26",
+                "h5-l42-s27",
+                "h5-l42-s28",
+                "h5-l42-s29",
+                "h5-l42-s30"
+              ],
+              "practice": [
+                "h5-l42-s31",
+                "h5-l42-s32"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l42-s33",
+                "h5-l42-s34",
+                "h5-l42-s35",
+                "h5-l42-s36",
+                "h5-l42-s37",
+                "h5-l42-s38"
+              ],
+              "practice": [
+                "h5-l42-s39",
+                "h5-l42-s40"
+              ],
+              "variants": [
+                "h5-l42-v13",
+                "h5-l42-v14",
+                "h5-l42-v15"
+              ]
+            },
+            {
+              "practice": [
+                "h5-l42-s41",
+                "h5-l42-s42",
+                "h5-l42-s43",
+                "h5-l42-s44"
+              ],
+              "variants": [
+                "h5-l42-v16",
+                "h5-l42-v17",
+                "h5-l42-v18",
+                "h5-l42-v19",
+                "h5-l42-v05",
+                "h5-l42-v08",
+                "h5-l42-v11",
+                "h5-l42-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l43",
+          "title": "Stärken finden",
+          "goal": "Du kannst über Stärken, Schwächen und gute Eigenschaften sprechen, jemanden trösten und mit 为的是 sagen, wozu man etwas tut.",
+          "scene": "Lena spricht mit dem Jungen und merkt, dass er sehr gut zeichnen kann.",
+          "kind": "neu",
+          "words": [
+            "长处|chang2 chu4",
+            "短处|duan3 chu4",
+            "擅长|shan4 chang2",
+            "善于|shan4 yu2",
+            "善良|shan4 liang2",
+            "安慰|an1 wei4",
+            "自觉|zi4 jue2",
+            "勤奋|qin2 fen4",
+            "虚心|xu1 xin1",
+            "提问|ti2 wen4",
+            "指导|zhi3 dao3"
+          ],
+          "grammar": [
+            "h5-g242"
+          ],
+          "sentences": [
+            "h5-l43-s01",
+            "h5-l43-s02",
+            "h5-l43-s03",
+            "h5-l43-s04",
+            "h5-l43-s05",
+            "h5-l43-s08",
+            "h5-l43-s09",
+            "h5-l43-s10",
+            "h5-l43-s11",
+            "h5-l43-s12",
+            "h5-l43-s16",
+            "h5-l43-s17",
+            "h5-l43-s18",
+            "h5-l43-s19",
+            "h5-l43-s20",
+            "h5-l43-s24",
+            "h5-l43-s25",
+            "h5-l43-s26",
+            "h5-l43-s27",
+            "h5-l43-s28",
+            "h5-l43-s31",
+            "h5-l43-s32",
+            "h5-l43-s33",
+            "h5-l43-s34",
+            "h5-l43-s35",
+            "h5-l43-s36"
+          ],
+          "practice": [
+            "h5-l43-s06",
+            "h5-l43-s07",
+            "h5-l43-s13",
+            "h5-l43-s14",
+            "h5-l43-s15",
+            "h5-l43-s21",
+            "h5-l43-s22",
+            "h5-l43-s23",
+            "h5-l43-s29",
+            "h5-l43-s30",
+            "h5-l43-s37",
+            "h5-l43-s38",
+            "h5-l43-s39",
+            "h5-l43-s40",
+            "h5-l43-s41",
+            "h5-l43-s42",
+            "h5-l43-s43"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l43-v01",
+            "h5-l43-v02",
+            "h5-l43-v03",
+            "h5-l43-v04",
+            "h5-l43-v06",
+            "h5-l43-v07",
+            "h5-l43-v09",
+            "h5-l43-v10",
+            "h5-l43-v13",
+            "h5-l43-v14",
+            "h5-l43-v15",
+            "h5-l43-v16",
+            "h5-l43-v17",
+            "h5-l43-v18",
+            "h5-l43-v19",
+            "h5-l43-v05",
+            "h5-l43-v08",
+            "h5-l43-v11",
+            "h5-l43-v12"
+          ],
+          "write": [
+            "善良|shan4 liang2"
+          ],
+          "drills": [
+            {
+              "s": "h5-l43-s11",
+              "gap": 10,
+              "wrong": [
+                "安慰|an1 wei4",
+                "擅长|shan4 chang2"
+              ]
+            },
+            {
+              "s": "h5-l43-s24",
+              "gap": 11,
+              "wrong": [
+                "提问|ti2 wen4",
+                "安慰|an1 wei4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "长处|chang2 chu4",
+                "短处|duan3 chu4",
+                "擅长|shan4 chang2"
+              ],
+              "sentences": [
+                "h5-l43-s01",
+                "h5-l43-s02",
+                "h5-l43-s03",
+                "h5-l43-s04",
+                "h5-l43-s05"
+              ],
+              "practice": [
+                "h5-l43-s06",
+                "h5-l43-s07"
+              ],
+              "variants": [
+                "h5-l43-v01",
+                "h5-l43-v02"
+              ]
+            },
+            {
+              "words": [
+                "善于|shan4 yu2",
+                "善良|shan4 liang2",
+                "安慰|an1 wei4"
+              ],
+              "sentences": [
+                "h5-l43-s08",
+                "h5-l43-s09",
+                "h5-l43-s10",
+                "h5-l43-s11",
+                "h5-l43-s12"
+              ],
+              "practice": [
+                "h5-l43-s13",
+                "h5-l43-s14",
+                "h5-l43-s15"
+              ],
+              "variants": [
+                "h5-l43-v03",
+                "h5-l43-v04"
+              ]
+            },
+            {
+              "words": [
+                "自觉|zi4 jue2",
+                "勤奋|qin2 fen4",
+                "虚心|xu1 xin1"
+              ],
+              "sentences": [
+                "h5-l43-s16",
+                "h5-l43-s17",
+                "h5-l43-s18",
+                "h5-l43-s19",
+                "h5-l43-s20"
+              ],
+              "practice": [
+                "h5-l43-s21",
+                "h5-l43-s22",
+                "h5-l43-s23"
+              ],
+              "variants": [
+                "h5-l43-v06",
+                "h5-l43-v07"
+              ]
+            },
+            {
+              "words": [
+                "提问|ti2 wen4",
+                "指导|zhi3 dao3"
+              ],
+              "grammar": [
+                "h5-g242"
+              ],
+              "sentences": [
+                "h5-l43-s24",
+                "h5-l43-s25",
+                "h5-l43-s26",
+                "h5-l43-s27",
+                "h5-l43-s28"
+              ],
+              "practice": [
+                "h5-l43-s29",
+                "h5-l43-s30"
+              ],
+              "variants": [
+                "h5-l43-v09",
+                "h5-l43-v10"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l43-s31",
+                "h5-l43-s32",
+                "h5-l43-s33",
+                "h5-l43-s34",
+                "h5-l43-s35",
+                "h5-l43-s36"
+              ],
+              "practice": [
+                "h5-l43-s37",
+                "h5-l43-s38"
+              ],
+              "variants": [
+                "h5-l43-v13",
+                "h5-l43-v14",
+                "h5-l43-v15",
+                "h5-l43-v16"
+              ]
+            },
+            {
+              "practice": [
+                "h5-l43-s39",
+                "h5-l43-s40",
+                "h5-l43-s41",
+                "h5-l43-s42",
+                "h5-l43-s43"
+              ],
+              "variants": [
+                "h5-l43-v17",
+                "h5-l43-v18",
+                "h5-l43-v19",
+                "h5-l43-v05",
+                "h5-l43-v08",
+                "h5-l43-v11",
+                "h5-l43-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st09",
+          "title": "Der Zeichner",
+          "goal": "Du liest eine Geschichte und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-tr09",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Lehrbuch und Plan“, „Laute und Buchstaben“, „Der freche Junge“ und „Stärken finden“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-l44",
+          "title": "Elternabend",
+          "goal": "Du kannst mit Eltern über Lernen und Interesse sprechen, sagen, worauf du Wert legst, und mit 用不着 sagen, was nicht nötig ist.",
+          "scene": "Eltern fragen Lena, wie ihr Kind am besten Deutsch lernt.",
+          "kind": "neu",
+          "words": [
+            "幼儿园|you4 er2 yuan2",
+            "培养|pei2 yang3",
+            "成长|cheng2 zhang3",
+            "用法|yong4 fa3",
+            "语气|yu3 qi4",
+            "掌握|zhang3 wo4",
+            "熟练|shu2 lian4",
+            "注重|zhu4 zhong4",
+            "强调|qiang2 diao4",
+            "奖励|jiang3 li4"
+          ],
+          "grammar": [
+            "h5-g243"
+          ],
+          "sentences": [
+            "h5-l44-s01",
+            "h5-l44-s02",
+            "h5-l44-s03",
+            "h5-l44-s04",
+            "h5-l44-s05",
+            "h5-l44-s09",
+            "h5-l44-s10",
+            "h5-l44-s11",
+            "h5-l44-s12",
+            "h5-l44-s13",
+            "h5-l44-s16",
+            "h5-l44-s17",
+            "h5-l44-s18",
+            "h5-l44-s19",
+            "h5-l44-s22",
+            "h5-l44-s23",
+            "h5-l44-s24",
+            "h5-l44-s25",
+            "h5-l44-s26",
+            "h5-l44-s28",
+            "h5-l44-s40",
+            "h5-l44-s32",
+            "h5-l44-s33",
+            "h5-l44-s34",
+            "h5-l44-s35",
+            "h5-l44-s36",
+            "h5-l44-s37",
+            "h5-l44-s27"
+          ],
+          "practice": [
+            "h5-l44-s06",
+            "h5-l44-s07",
+            "h5-l44-s08",
+            "h5-l44-s14",
+            "h5-l44-s15",
+            "h5-l44-s20",
+            "h5-l44-s21",
+            "h5-l44-s47",
+            "h5-l44-s48",
+            "h5-l44-s29",
+            "h5-l44-s38",
+            "h5-l44-s39",
+            "h5-l44-s41",
+            "h5-l44-s42",
+            "h5-l44-s43",
+            "h5-l44-s44",
+            "h5-l44-s45",
+            "h5-l44-s46",
+            "h5-l44-s30",
+            "h5-l44-s31"
+          ],
+          "review": [],
+          "variants": [
+            "h5-l44-v01",
+            "h5-l44-v02",
+            "h5-l44-v04",
+            "h5-l44-v05",
+            "h5-l44-v06",
+            "h5-l44-v07",
+            "h5-l44-v08",
+            "h5-l44-v13",
+            "h5-l44-v14",
+            "h5-l44-v15",
+            "h5-l44-v16",
+            "h5-l44-v17",
+            "h5-l44-v18",
+            "h5-l44-v19",
+            "h5-l44-v20",
+            "h5-l44-v11"
+          ],
+          "drills": [
+            {
+              "s": "h5-l44-s23",
+              "gap": 4,
+              "wrong": [
+                "强调|qiang2 diao4",
+                "掌握|zhang3 wo4"
+              ]
+            },
+            {
+              "s": "h5-l44-s16",
+              "gap": 6,
+              "wrong": [
+                "熟练|shu2 lian4",
+                "培养|pei2 yang3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "幼儿园|you4 er2 yuan2",
+                "培养|pei2 yang3",
+                "成长|cheng2 zhang3"
+              ],
+              "sentences": [
+                "h5-l44-s01",
+                "h5-l44-s02",
+                "h5-l44-s03",
+                "h5-l44-s04",
+                "h5-l44-s05"
+              ],
+              "practice": [
+                "h5-l44-s06",
+                "h5-l44-s07",
+                "h5-l44-s08"
+              ],
+              "variants": [
+                "h5-l44-v01",
+                "h5-l44-v02"
+              ]
+            },
+            {
+              "words": [
+                "用法|yong4 fa3",
+                "语气|yu3 qi4"
+              ],
+              "sentences": [
+                "h5-l44-s09",
+                "h5-l44-s10",
+                "h5-l44-s11",
+                "h5-l44-s12",
+                "h5-l44-s13"
+              ],
+              "practice": [
+                "h5-l44-s14",
+                "h5-l44-s15"
+              ],
+              "variants": [
+                "h5-l44-v04",
+                "h5-l44-v05"
+              ]
+            },
+            {
+              "words": [
+                "掌握|zhang3 wo4",
+                "熟练|shu2 lian4"
+              ],
+              "sentences": [
+                "h5-l44-s16",
+                "h5-l44-s17",
+                "h5-l44-s18",
+                "h5-l44-s19"
+              ],
+              "practice": [
+                "h5-l44-s20",
+                "h5-l44-s21",
+                "h5-l44-s47",
+                "h5-l44-s48"
+              ],
+              "variants": [
+                "h5-l44-v06",
+                "h5-l44-v07",
+                "h5-l44-v08"
+              ]
+            },
+            {
+              "words": [
+                "注重|zhu4 zhong4",
+                "强调|qiang2 diao4",
+                "奖励|jiang3 li4"
+              ],
+              "grammar": [
+                "h5-g243"
+              ],
+              "sentences": [
+                "h5-l44-s22",
+                "h5-l44-s23",
+                "h5-l44-s24",
+                "h5-l44-s25",
+                "h5-l44-s26",
+                "h5-l44-s28",
+                "h5-l44-s40"
+              ],
+              "practice": [
+                "h5-l44-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h5-l44-s32",
+                "h5-l44-s33",
+                "h5-l44-s34",
+                "h5-l44-s35",
+                "h5-l44-s36",
+                "h5-l44-s37",
+                "h5-l44-s27"
+              ],
+              "practice": [
+                "h5-l44-s38",
+                "h5-l44-s39"
+              ],
+              "variants": [
+                "h5-l44-v13",
+                "h5-l44-v14",
+                "h5-l44-v15"
+              ]
+            },
+            {
+              "practice": [
+                "h5-l44-s41",
+                "h5-l44-s42",
+                "h5-l44-s43",
+                "h5-l44-s44",
+                "h5-l44-s45",
+                "h5-l44-s46",
+                "h5-l44-s30",
+                "h5-l44-s31"
+              ],
+              "variants": [
+                "h5-l44-v16",
+                "h5-l44-v17",
+                "h5-l44-v18",
+                "h5-l44-v19",
+                "h5-l44-v20",
+                "h5-l44-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-st37",
+          "title": "In der Elterngruppe",
+          "goal": "Du liest Lenas Nachricht an die Eltern der Deutschgruppe und löst zehn Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-pc09",
+          "title": "Lehrerin Lena",
+          "goal": "Du hörst, wie Lena von ihrem Elternabend erzählt, und löst elf Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "h5-t09",
+          "title": "Test: In der Deutschgruppe",
+          "goal": "Du zeigst, dass du über Lehrbücher, Aussprache, Stärken und Schwächen sprechen und 跑的跑，跳的跳, 为的是 und 用不着 verwenden kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h5-l40-s01",
+            "h5-l40-s05",
+            "h5-l40-s09",
+            "h5-l40-s11",
+            "h5-l40-s17",
+            "h5-l40-s24",
+            "h5-l40-s26",
+            "h5-l41-s02",
+            "h5-l41-s08",
+            "h5-l41-s15",
+            "h5-l41-s17",
+            "h5-l41-s22",
+            "h5-l41-s23",
+            "h5-l42-s03",
+            "h5-l42-s09",
+            "h5-l42-s12",
+            "h5-l42-s18",
+            "h5-l42-s26",
+            "h5-l42-s28",
+            "h5-l43-s02",
+            "h5-l43-s04",
+            "h5-l43-s10",
+            "h5-l43-s17",
+            "h5-l43-s20",
+            "h5-l43-s24",
+            "h5-l43-s27",
+            "h5-l44-s03",
+            "h5-l44-s09",
+            "h5-l44-s16",
+            "h5-l44-s23",
+            "h5-l44-s24",
+            "h5-l44-s25"
+          ],
+          "write": [
+            "念|nian4",
+            "拼音|pin1 yin1",
+            "骂|ma4",
+            "善良|shan4 liang2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h5-l40-s01",
+                "h5-l40-s05",
+                "h5-l40-s09",
+                "h5-l40-s11",
+                "h5-l40-s17",
+                "h5-l40-s24",
+                "h5-l40-s26",
+                "h5-l41-s02"
+              ]
+            },
+            {
+              "review": [
+                "h5-l41-s08",
+                "h5-l41-s15",
+                "h5-l41-s17",
+                "h5-l41-s22",
+                "h5-l41-s23",
+                "h5-l42-s03",
+                "h5-l42-s09",
+                "h5-l42-s12"
+              ]
+            },
+            {
+              "review": [
+                "h5-l42-s18",
+                "h5-l42-s26",
+                "h5-l42-s28",
+                "h5-l43-s02",
+                "h5-l43-s04",
+                "h5-l43-s10",
+                "h5-l43-s17",
+                "h5-l43-s20"
+              ]
+            },
+            {
+              "review": [
+                "h5-l43-s24",
+                "h5-l43-s27",
+                "h5-l44-s03",
+                "h5-l44-s09",
+                "h5-l44-s16",
+                "h5-l44-s23",
+                "h5-l44-s24",
+                "h5-l44-s25"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h5-cv09-zeichen",
+          "after": "h5-cv09"
+        },
+        {
+          "id": "h5-u09-zeichen",
+          "after": "h5-pc09"
+        }
+      ]
     }
   ]
 }

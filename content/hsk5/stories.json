@@ -5966,6 +5966,749 @@
       }
     },
     {
+      "id": "h5-st09",
+      "title": "Der Zeichner",
+      "scene": "Xiaodong bekommt in der Deutschgruppe eine neue Aufgabe.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st09-01",
+          "zh": "从那个星期三以后，小东有了一个新任务：给新词画图片。",
+          "words": [
+            "从|cong2",
+            "那个|na4 ge5",
+            "星期|xing1 qi1",
+            "三|san1",
+            "以后|yi3 hou4",
+            "小东|xiao3 dong1",
+            "有|you3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "新|xin1",
+            "任务|ren4 wu5",
+            "给|gei3",
+            "新|xin1",
+            "词|ci2",
+            "画|hua4",
+            "图片|tu2 pian4"
+          ],
+          "spoken": "cong2/na4 ge5/xing1 qi1/san1/yi3 hou4 , xiao3 dong1/you3/le5/yi2/ge5/xin1/ren4 wu5 : gei3/xin1/ci2/hua4/tu2 pian4 .",
+          "de": "Seit jenem Mittwoch hat Xiaodong eine neue Aufgabe: Er zeichnet Bilder zu den neuen Wörtern.",
+          "lit": "Nach jenem Mittwoch hat Xiaodong eine neue Aufgabe bekommen: zu neuen Wörtern Bilder malen."
+        },
+        {
+          "id": "h5-st09-02",
+          "zh": "每节课以前，丽娜都把要学的词写在一张纸上，交给小东。",
+          "words": [
+            "每|mei3",
+            "节|jie2",
+            "课|ke4",
+            "以前|yi3 qian2",
+            "丽娜|li4 na4",
+            "都|dou1",
+            "把|ba3",
+            "要|yao4",
+            "学|xue2",
+            "的|de5",
+            "词|ci2",
+            "写|xie3",
+            "在|zai4",
+            "一|yi1",
+            "张|zhang1",
+            "纸|zhi3",
+            "上|shang4",
+            "交|jiao1",
+            "给|gei3",
+            "小东|xiao3 dong1"
+          ],
+          "spoken": "mei3/jie2/ke4/yi3 qian2 , li4 na4/dou1/ba3/yao4/xue2/de5/ci2/xie3/zai4/yi4/zhang1/zhi3/shang4 , jiao1/gei2/xiao3 dong1 .",
+          "de": "Vor jeder Stunde schreibt Lena die Wörter, die drankommen, auf einen Zettel und gibt ihn Xiaodong.",
+          "lit": "Vor jeder Unterrichtsstunde schreibt Lena die Wörter, die gelernt werden sollen, auf ein Blatt Papier und gibt es Xiaodong."
+        },
+        {
+          "id": "h5-st09-03",
+          "zh": "小东画得很认真，常常一个词要画好几遍。",
+          "words": [
+            "小东|xiao3 dong1",
+            "画|hua4",
+            "得|de5",
+            "很|hen3",
+            "认真|ren4 zhen1",
+            "常常|chang2 chang2",
+            "一|yi1",
+            "个|ge4",
+            "词|ci2",
+            "要|yao4",
+            "画|hua4",
+            "好|hao3",
+            "几|ji3",
+            "遍|bian4"
+          ],
+          "spoken": "xiao3 dong1/hua4/de5/hen3/ren4 zhen1 , chang2 chang2/yi2/ge5/ci2/yao4/hua4/hao2/ji3/bian4 .",
+          "de": "Xiaodong zeichnet sehr sorgfältig, oft zeichnet er ein Wort mehrmals.",
+          "lit": "Xiaodong malt sehr ernsthaft, oft muss er ein Wort etliche Male malen."
+        },
+        {
+          "id": "h5-st09-04",
+          "zh": "画完了，这些词他也都会念了。",
+          "words": [
+            "画|hua4",
+            "完|wan2",
+            "了|le5",
+            "这些|zhe4 xie1",
+            "词|ci2",
+            "他|ta1",
+            "也|ye3",
+            "都|dou1",
+            "会|hui4",
+            "念|nian4",
+            "了|le5"
+          ],
+          "spoken": "hua4/wan2/le5 , zhe4 xie1/ci2/ta1/ye3/dou1/hui4/nian4/le5 .",
+          "de": "Wenn er fertig ist, kann er die Wörter auch alle lesen.",
+          "lit": "Fertig gemalt, kann er diese Wörter auch alle lesen."
+        },
+        {
+          "id": "h5-st09-05",
+          "para": true,
+          "zh": "学“狗”的时候，他画了一只跑来跑去的小狗。",
+          "words": [
+            "学|xue2",
+            "狗|gou3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "他|ta1",
+            "画|hua4",
+            "了|le5",
+            "一|yi1",
+            "只|zhi1",
+            "跑|pao3",
+            "来|lai2",
+            "跑|pao3",
+            "去|qu4",
+            "的|de5",
+            "小|xiao3",
+            "狗|gou3"
+          ],
+          "spoken": "xue2/gou3/de5/shi2 hou5 , ta1/hua4/le5/yi4/zhi1/pao3/lai2/pao3/qu4/de5/xiao2/gou3 .",
+          "de": "Beim Wort „Hund“ zeichnet er einen kleinen Hund, der hin und her rennt.",
+          "lit": "Als „Hund“ gelernt wurde, hat er einen kleinen Hund gemalt, der hin und her läuft."
+        },
+        {
+          "id": "h5-st09-06",
+          "zh": "学“苹果”的时候，他画的苹果比小雪的脸还大。",
+          "words": [
+            "学|xue2",
+            "苹果|ping2 guo3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "他|ta1",
+            "画|hua4",
+            "的|de5",
+            "苹果|ping2 guo3",
+            "比|bi3",
+            "小雪|xiao3 xue3",
+            "的|de5",
+            "脸|lian3",
+            "还|hai2",
+            "大|da4"
+          ],
+          "spoken": "xue2/ping2 guo3/de5/shi2 hou5 , ta1/hua4/de5/ping2 guo2/bi2/xiao2 xue3/de5/lian3/hai2/da4 .",
+          "de": "Beim Wort „Apfel“ ist sein Apfel größer als Xiaoxues Gesicht.",
+          "lit": "Als „Apfel“ gelernt wurde, war der Apfel, den er gemalt hat, noch größer als Xiaoxues Gesicht."
+        },
+        {
+          "id": "h5-st09-07",
+          "zh": "孩子们看着图片念新词，很快就会了。",
+          "words": [
+            "孩子|hai2 zi5",
+            "们|men5",
+            "看|kan4",
+            "着|zhe5",
+            "图片|tu2 pian4",
+            "念|nian4",
+            "新|xin1",
+            "词|ci2",
+            "很|hen3",
+            "快|kuai4",
+            "就|jiu4",
+            "会|hui4",
+            "了|le5"
+          ],
+          "spoken": "hai2 zi5/men5/kan4/zhe5/tu2 pian4/nian4/xin1/ci2 , hen3/kuai4/jiu4/hui4/le5 .",
+          "de": "Die Kinder schauen beim Lesen der neuen Wörter auf die Bilder und können sie schnell.",
+          "lit": "Die Kinder lesen die neuen Wörter, während sie die Bilder ansehen, und können sie sehr schnell."
+        },
+        {
+          "id": "h5-st09-08",
+          "zh": "小雪也不再哭了，她觉得有图片的词好记多了。",
+          "words": [
+            "小雪|xiao3 xue3",
+            "也|ye3",
+            "不|bu4",
+            "再|zai4",
+            "哭|ku1",
+            "了|le5",
+            "她|ta1",
+            "觉得|jue2 de5",
+            "有|you3",
+            "图片|tu2 pian4",
+            "的|de5",
+            "词|ci2",
+            "好|hao3",
+            "记|ji4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "xiao2 xue2/ye3/bu2/zai4/ku1/le5 , ta1/jue2 de5/you3/tu2 pian4/de5/ci2/hao3/ji4/duo1/le5 .",
+          "de": "Auch Xiaoxue weint nicht mehr, Wörter mit Bildern findet sie viel leichter zu merken.",
+          "lit": "Auch Xiaoxue weint nicht mehr, sie findet, Wörter mit Bildern sind viel leichter zu merken."
+        },
+        {
+          "id": "h5-st09-09",
+          "para": true,
+          "zh": "有一次，他们要学“鼻子”这个词。",
+          "words": [
+            "有|you3",
+            "一|yi1",
+            "次|ci4",
+            "他们|ta1 men5",
+            "要|yao4",
+            "学|xue2",
+            "鼻子|bi2 zi5",
+            "这个|zhe4 ge5",
+            "词|ci2"
+          ],
+          "spoken": "you3/yi2/ci4 , ta1 men5/yao4/xue2/bi2 zi5/zhe4 ge5/ci2 .",
+          "de": "Einmal steht das Wort „Nase“ auf dem Plan.",
+          "lit": "Einmal sollten sie das Wort „Nase“ lernen."
+        },
+        {
+          "id": "h5-st09-10",
+          "zh": "丽娜走进教室，看见黑板上画着一个很大很大的鼻子。",
+          "words": [
+            "丽娜|li4 na4",
+            "走|zou3",
+            "进|jin4",
+            "教室|jiao4 shi4",
+            "看见|kan4 jian4",
+            "黑板|hei1 ban3",
+            "上|shang4",
+            "画|hua4",
+            "着|zhe5",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "大|da4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "鼻子|bi2 zi5"
+          ],
+          "spoken": "li4 na4/zou3/jin4/jiao4 shi4 , kan4 jian4/hei1 ban3/shang4/hua4/zhe5/yi2/ge5/hen3/da4/hen3/da4/de5/bi2 zi5 .",
+          "de": "Als Lena ins Klassenzimmer kommt, ist an der Tafel eine riesengroße Nase gemalt.",
+          "lit": "Lena geht ins Klassenzimmer und sieht, dass an der Tafel eine sehr, sehr große Nase gemalt ist."
+        },
+        {
+          "id": "h5-st09-11",
+          "zh": "她仔细一看，鼻子下面还有一张小小的脸，原来画的是她自己！",
+          "words": [
+            "她|ta1",
+            "仔细|zi3 xi4",
+            "一|yi1",
+            "看|kan4",
+            "鼻子|bi2 zi5",
+            "下面|xia4 mian4",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "张|zhang1",
+            "小|xiao3",
+            "小|xiao3",
+            "的|de5",
+            "脸|lian3",
+            "原来|yuan2 lai2",
+            "画|hua4",
+            "的|de5",
+            "是|shi4",
+            "她|ta1",
+            "自己|zi4 ji3"
+          ],
+          "spoken": "ta1/zi3 xi4/yi2/kan4 , bi2 zi5/xia4 mian5/hai2/you3/yi4/zhang1/xiao2/xiao3/de5/lian3 , yuan2 lai2/hua4/de5/shi4/ta1/zi4 ji3 !",
+          "de": "Als sie genauer hinsieht, ist unter der Nase noch ein winziges Gesicht: Das ist ja sie selbst!",
+          "lit": "Sobald sie genau hinschaut: Unter der Nase gibt es noch ein ganz kleines Gesicht, gemalt ist ja sie selbst!"
+        },
+        {
+          "id": "h5-st09-12",
+          "zh": "孩子们都不说话了，不知道老师会不会生气。",
+          "words": [
+            "孩子|hai2 zi5",
+            "们|men5",
+            "都|dou1",
+            "不|bu4",
+            "说话|shuo1 hua4",
+            "了|le5",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "老师|lao3 shi1",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "生气|sheng1 qi4"
+          ],
+          "spoken": "hai2 zi5/men5/dou1/bu4/shuo1 hua4/le5 , bu4/zhi1 dao4/lao3 shi1/hui4/bu5/hui4/sheng1 qi4 .",
+          "de": "Die Kinder sind still und wissen nicht, ob die Lehrerin böse wird.",
+          "lit": "Die Kinder reden alle nicht mehr, sie wissen nicht, ob die Lehrerin sich ärgern wird."
+        },
+        {
+          "id": "h5-st09-13",
+          "zh": "丽娜看了一眼黑板，自己先笑了起来，在鼻子旁边写上了德语的“鼻子”。",
+          "words": [
+            "丽娜|li4 na4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "黑板|hei1 ban3",
+            "自己|zi4 ji3",
+            "先|xian1",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2",
+            "在|zai4",
+            "鼻子|bi2 zi5",
+            "旁边|pang2 bian1",
+            "写|xie3",
+            "上|shang4",
+            "了|le5",
+            "德语|de2 yu3",
+            "的|de5",
+            "鼻子|bi2 zi5"
+          ],
+          "spoken": "li4 na4/kan4/le5/yi4/yan3/hei1 ban3 , zi4 ji3/xian1/xiao4/le5/qi3 lai5 , zai4/bi2 zi5/pang2 bian1/xie3/shang4/le5/de2 yu3/de5/bi2 zi5 .",
+          "de": "Lena wirft einen Blick auf die Tafel, lacht als Erste los und schreibt neben die Nase das deutsche Wort.",
+          "lit": "Lena hat einen Blick auf die Tafel geworfen, hat selbst zuerst angefangen zu lachen und neben die Nase das deutsche „Nase“ geschrieben."
+        },
+        {
+          "id": "h5-st09-14",
+          "zh": "从那天起，小组里再也没有人忘过这个词。",
+          "words": [
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "起|qi3",
+            "小组|xiao3 zu3",
+            "里|li3",
+            "再|zai4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "人|ren2",
+            "忘|wang4",
+            "过|guo5",
+            "这个|zhe4 ge5",
+            "词|ci2"
+          ],
+          "spoken": "cong2/na4/tian1/qi3 , xiao2 zu2/li3/zai4/ye3/mei2 you3/ren2/wang4/guo5/zhe4 ge5/ci2 .",
+          "de": "Seit diesem Tag hat in der Gruppe niemand mehr dieses Wort vergessen.",
+          "lit": "Von diesem Tag an hat in der Gruppe nie wieder jemand dieses Wort vergessen."
+        },
+        {
+          "id": "h5-st09-15",
+          "para": true,
+          "zh": "现在小东上课不扔橡皮了，也不把玩具带来了。",
+          "words": [
+            "现在|xian4 zai4",
+            "小东|xiao3 dong1",
+            "上课|shang4 ke4",
+            "不|bu4",
+            "扔|reng1",
+            "橡皮|xiang4 pi2",
+            "了|le5",
+            "也|ye3",
+            "不|bu4",
+            "把|ba3",
+            "玩具|wan2 ju4",
+            "带|dai4",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "xian4 zai4/xiao3 dong1/shang4 ke4/bu4/reng1/xiang4 pi2/le5 , ye3/bu4/ba3/wan2 ju4/dai4/lai2/le5 .",
+          "de": "Jetzt wirft Xiaodong im Unterricht keine Radiergummis mehr und bringt auch kein Spielzeug mehr mit.",
+          "lit": "Jetzt wirft Xiaodong im Unterricht keine Radiergummis mehr und bringt auch das Spielzeug nicht mehr mit."
+        },
+        {
+          "id": "h5-st09-16",
+          "zh": "他听得比谁都专心，为的是知道下次要画什么。",
+          "words": [
+            "他|ta1",
+            "听|ting1",
+            "得|de5",
+            "比|bi3",
+            "谁|shei2",
+            "都|dou1",
+            "专心|zhuan1 xin1",
+            "为|wei4",
+            "的|de5",
+            "是|shi4",
+            "知道|zhi1 dao4",
+            "下|xia4",
+            "次|ci4",
+            "要|yao4",
+            "画|hua4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/ting1/de5/bi3/shei2/dou1/zhuan1 xin1 , wei4/de5/shi4/zhi1 dao4/xia4/ci4/yao4/hua4/shen2 me5 .",
+          "de": "Er hört aufmerksamer zu als alle anderen, damit er weiß, was er als Nächstes zeichnen soll.",
+          "lit": "Er hört konzentrierter zu als irgendwer, und zwar um zu wissen, was er nächstes Mal malen soll."
+        },
+        {
+          "id": "h5-st09-17",
+          "zh": "他们班的老师听说了，也来看他的图片，没想到这个调皮的孩子画得这么好。",
+          "words": [
+            "他们|ta1 men5",
+            "班|ban1",
+            "的|de5",
+            "老师|lao3 shi1",
+            "听说|ting1 shuo1",
+            "了|le5",
+            "也|ye3",
+            "来|lai2",
+            "看|kan4",
+            "他|ta1",
+            "的|de5",
+            "图片|tu2 pian4",
+            "没|mei2",
+            "想|xiang3",
+            "到|dao4",
+            "这个|zhe4 ge5",
+            "调皮|tiao2 pi2",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "画|hua4",
+            "得|de5",
+            "这么|zhe4 me5",
+            "好|hao3"
+          ],
+          "spoken": "ta1 men5/ban1/de5/lao3 shi1/ting1 shuo1/le5 , ye3/lai2/kan4/ta1/de5/tu2 pian4 , mei2/xiang3/dao4/zhe4 ge5/tiao2 pi2/de5/hai2 zi5/hua4/de5/zhe4 me5/hao3 .",
+          "de": "Seine Klassenlehrerin hört davon, kommt sich die Bilder ansehen und hätte nie gedacht, dass dieser freche Junge so gut zeichnet.",
+          "lit": "Die Lehrerin ihrer Klasse hat davon gehört, ist auch gekommen, um seine Bilder anzusehen, und hätte nicht gedacht, dass dieses freche Kind so gut malt."
+        },
+        {
+          "id": "h5-st09-18",
+          "zh": "三个星期以后，小东已经画了一百多张图片。",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "以后|yi3 hou4",
+            "小东|xiao3 dong1",
+            "已经|yi3 jing1",
+            "画|hua4",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "张|zhang1",
+            "图片|tu2 pian4"
+          ],
+          "spoken": "san1/ge5/xing1 qi1/yi3 hou4 , xiao3 dong1/yi3 jing1/hua4/le5/yi4/bai3/duo1/zhang1/tu2 pian4 .",
+          "de": "Drei Wochen später hat Xiaodong schon über hundert Bilder gezeichnet.",
+          "lit": "Nach drei Wochen hatte Xiaodong schon über hundert Bilder gemalt."
+        },
+        {
+          "id": "h5-st09-19",
+          "zh": "丽娜把这些图片复印下来，给每个孩子做了一本小词典。",
+          "words": [
+            "丽娜|li4 na4",
+            "把|ba3",
+            "这些|zhe4 xie1",
+            "图片|tu2 pian4",
+            "复印|fu4 yin4",
+            "下来|xia4 lai2",
+            "给|gei3",
+            "每|mei3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "本|ben3",
+            "小|xiao3",
+            "词典|ci2 dian3"
+          ],
+          "spoken": "li4 na4/ba3/zhe4 xie1/tu2 pian4/fu4 yin4/xia4 lai5 , gei2/mei3/ge5/hai2 zi5/zuo4/le5/yi4/ben2/xiao3/ci2 dian3 .",
+          "de": "Lena kopiert die Bilder und macht daraus für jedes Kind ein kleines Wörterbuch.",
+          "lit": "Lena hat diese Bilder kopiert und für jedes Kind ein kleines Wörterbuch gemacht."
+        },
+        {
+          "id": "h5-st09-20",
+          "zh": "词典的第一页，就是那个大鼻子。",
+          "words": [
+            "词典|ci2 dian3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "页|ye4",
+            "就是|jiu4 shi4",
+            "那个|na4 ge5",
+            "大|da4",
+            "鼻子|bi2 zi5"
+          ],
+          "spoken": "ci2 dian3/de5/di4/yi1/ye4 , jiu4 shi4/na4 ge5/da4/bi2 zi5 .",
+          "de": "Auf der ersten Seite ist die große Nase.",
+          "lit": "Die erste Seite des Wörterbuchs ist genau diese große Nase."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welche neue Aufgabe hat Xiaodong?",
+          "options": [
+            "Er zeichnet Bilder zu den neuen Wörtern.",
+            "Er verteilt die Radiergummis.",
+            "Er schreibt die neuen Wörter an die Tafel."
+          ],
+          "answer": 0,
+          "at": "h5-st09-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st09-06",
+          "q": {
+            "id": "h5-st09-q1",
+            "zh": "小东画的苹果有多大？",
+            "words": [
+              "小东|xiao3 dong1",
+              "画|hua4",
+              "的|de5",
+              "苹果|ping2 guo3",
+              "有|you3",
+              "多|duo1",
+              "大|da4"
+            ],
+            "spoken": "xiao3 dong1/hua4/de5/ping2 guo2/you3/duo1/da4 ?",
+            "de": "Wie groß ist der Apfel, den Xiaodong zeichnet?"
+          },
+          "options": [
+            {
+              "id": "h5-st09-q1a",
+              "zh": "比小雪的脸还大。",
+              "words": [
+                "比|bi3",
+                "小雪|xiao3 xue3",
+                "的|de5",
+                "脸|lian3",
+                "还|hai2",
+                "大|da4"
+              ],
+              "spoken": "bi2/xiao2 xue3/de5/lian3/hai2/da4 .",
+              "de": "Größer als Xiaoxues Gesicht."
+            },
+            {
+              "id": "h5-st09-q1b",
+              "zh": "跟一块橡皮一样大。",
+              "words": [
+                "跟|gen1",
+                "一|yi1",
+                "块|kuai4",
+                "橡皮|xiang4 pi2",
+                "一样|yi2 yang4",
+                "大|da4"
+              ],
+              "spoken": "gen1/yi2/kuai4/xiang4 pi2/yi2 yang4/da4 .",
+              "de": "So groß wie ein Radiergummi."
+            },
+            {
+              "id": "h5-st09-q1c",
+              "zh": "很小很小。",
+              "words": [
+                "很|hen3",
+                "小|xiao3",
+                "很|hen3",
+                "小|xiao3"
+              ],
+              "spoken": "hen2/xiao2/hen2/xiao3 .",
+              "de": "Ganz klein."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum weint Xiaoxue nicht mehr?",
+          "options": [
+            "Wörter mit Bildern kann sie sich leichter merken.",
+            "Die Gruppe lernt keine neuen Wörter mehr.",
+            "Lena hat es ihr verboten."
+          ],
+          "answer": 0,
+          "at": "h5-st09-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st09-11",
+          "gap": 1,
+          "wrong": [
+            "主动|zhu3 dong4",
+            "勤奋|qin2 fen4"
+          ]
+        },
+        {
+          "q": "Was tut Lena, als sie das Bild sieht?",
+          "options": [
+            "Sie lacht und schreibt das deutsche Wort dazu.",
+            "Sie schimpft mit Xiaodong.",
+            "Sie wischt das Bild weg."
+          ],
+          "answer": 0,
+          "at": "h5-st09-13"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st09-09",
+          "at": "h5-st09-14",
+          "q": {
+            "id": "h5-st09-q2",
+            "zh": "黑板上画的是谁？",
+            "words": [
+              "黑板|hei1 ban3",
+              "上|shang4",
+              "画|hua4",
+              "的|de5",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "hei1 ban3/shang4/hua4/de5/shi4/shei2 ?",
+            "de": "Wen zeigt das Bild an der Tafel?"
+          },
+          "options": [
+            {
+              "id": "h5-st09-q2a",
+              "zh": "是丽娜。",
+              "words": [
+                "是|shi4",
+                "丽娜|li4 na4"
+              ],
+              "spoken": "shi4/li4 na4 .",
+              "de": "Lena."
+            },
+            {
+              "id": "h5-st09-q2b",
+              "zh": "是小雪。",
+              "words": [
+                "是|shi4",
+                "小雪|xiao3 xue3"
+              ],
+              "spoken": "shi4/xiao2 xue3 .",
+              "de": "Xiaoxue."
+            },
+            {
+              "id": "h5-st09-q2c",
+              "zh": "是高老师。",
+              "words": [
+                "是|shi4",
+                "高|gao1",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "shi4/gao1/lao3 shi1 .",
+              "de": "Frau Gao."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hört Xiaodong jetzt so gut zu?",
+          "options": [
+            "Er will wissen, was er als Nächstes zeichnen soll.",
+            "Er hat Angst vor einer Strafe.",
+            "Er will die Prüfung bestehen."
+          ],
+          "answer": 0,
+          "at": "h5-st09-16"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st09-18",
+          "q": {
+            "id": "h5-st09-q3",
+            "zh": "三个星期以后，小东画了多少张图片？",
+            "words": [
+              "三|san1",
+              "个|ge4",
+              "星期|xing1 qi1",
+              "以后|yi3 hou4",
+              "小东|xiao3 dong1",
+              "画|hua4",
+              "了|le5",
+              "多少|duo1 shao5",
+              "张|zhang1",
+              "图片|tu2 pian4"
+            ],
+            "spoken": "san1/ge5/xing1 qi1/yi3 hou4 , xiao3 dong1/hua4/le5/duo1 shao5/zhang1/tu2 pian4 ?",
+            "de": "Wie viele Bilder hat Xiaodong nach drei Wochen gezeichnet?"
+          },
+          "options": [
+            {
+              "id": "h5-st09-q3a",
+              "zh": "一百多张。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "多|duo1",
+                "张|zhang1"
+              ],
+              "spoken": "yi4/bai3/duo1/zhang1 .",
+              "de": "Über hundert."
+            },
+            {
+              "id": "h5-st09-q3b",
+              "zh": "十几张。",
+              "words": [
+                "十|shi2",
+                "几|ji3",
+                "张|zhang1"
+              ],
+              "spoken": "shi2/ji3/zhang1 .",
+              "de": "Gut zehn."
+            },
+            {
+              "id": "h5-st09-q3c",
+              "zh": "两张。",
+              "words": [
+                "两|liang3",
+                "张|zhang1"
+              ],
+              "spoken": "liang3/zhang1 .",
+              "de": "Zwei."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bekommt am Ende jedes Kind?",
+          "options": [
+            "ein kleines Wörterbuch mit Xiaodongs Bildern",
+            "einen neuen Radiergummi",
+            "ein Foto von Lena"
+          ],
+          "answer": 0,
+          "at": "h5-st09-19"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "橡皮|xiang4 pi2",
+            "玩具|wan2 ju4",
+            "专心|zhuan1 xin1",
+            "仔细|zi3 xi4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -8114,6 +8857,550 @@
             "营业|ying2 ye4",
             "消费者|xiao1 fei4 zhe3",
             "对手|dui4 shou3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st37",
+      "title": "In der Elterngruppe",
+      "scene": "Nach dem Elternabend schreibt Lena den Eltern der Deutschgruppe.",
+      "speakers": {},
+      "form": "nachricht",
+      "sender": {
+        "name": "丽娜",
+        "de": "Lena"
+      },
+      "lines": [
+        {
+          "id": "h5-st37-01",
+          "zh": "各位家长好！我是德语小组的丽娜。谢谢大家今天来参加家长会。",
+          "words": [
+            "各位|ge4 wei4",
+            "家长|jia1 zhang3",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "德语|de2 yu3",
+            "小组|xiao3 zu3",
+            "的|de5",
+            "丽娜|li4 na4",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "今天|jin1 tian1",
+            "来|lai2",
+            "参加|can1 jia1",
+            "家长|jia1 zhang3",
+            "会|hui4"
+          ],
+          "spoken": "ge4 wei4/jia1 zhang2/hao3 ! wo3/shi4/de2 yu2/xiao2 zu3/de5/li4 na4 . xie4 xie5/da4 jia1/jin1 tian1/lai2/can1 jia1/jia1 zhang3/hui4 .",
+          "de": "Liebe Eltern, hier ist Lena von der Deutschgruppe. Danke, dass Sie heute zum Elternabend gekommen sind.",
+          "lit": "Alle Eltern, guten Tag! Ich bin Lena von der Deutschgruppe. Danke, dass alle heute zur Elternversammlung gekommen sind."
+        },
+        {
+          "id": "h5-st37-02",
+          "zh": "这个学期，孩子们已经认识了德语的三十个字母，也掌握了一百多个词。",
+          "words": [
+            "这个|zhe4 ge5",
+            "学期|xue2 qi1",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "已经|yi3 jing1",
+            "认识|ren4 shi5",
+            "了|le5",
+            "德语|de2 yu3",
+            "的|de5",
+            "三|san1",
+            "十|shi2",
+            "个|ge4",
+            "字母|zi4 mu3",
+            "也|ye3",
+            "掌握|zhang3 wo4",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "个|ge4",
+            "词|ci2"
+          ],
+          "spoken": "zhe4 ge5/xue2 qi1 , hai2 zi5/men5/yi3 jing1/ren4 shi5/le5/de2 yu3/de5/san1/shi2/ge5/zi4 mu3 , ye2/zhang3 wo4/le5/yi4/bai3/duo1/ge5/ci2 .",
+          "de": "In diesem Halbjahr haben die Kinder schon die dreißig Buchstaben des Deutschen kennengelernt und über hundert Wörter gelernt.",
+          "lit": "In diesem Semester kennen die Kinder schon die dreißig Buchstaben des Deutschen und beherrschen auch über hundert Wörter."
+        },
+        {
+          "id": "h5-st37-03",
+          "zh": "很多孩子的发音很好，念得也比以前熟练多了。",
+          "words": [
+            "很|hen3",
+            "多|duo1",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "发音|fa1 yin1",
+            "很|hen3",
+            "好|hao3",
+            "念|nian4",
+            "得|de5",
+            "也|ye3",
+            "比|bi3",
+            "以前|yi3 qian2",
+            "熟练|shu2 lian4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "hen3/duo1/hai2 zi5/de5/fa1 yin1/hen2/hao3 , nian4/de5/ye2/bi2/yi3 qian2/shu2 lian4/duo1/le5 .",
+          "de": "Viele Kinder haben eine sehr gute Aussprache und lesen viel flüssiger als früher.",
+          "lit": "Die Aussprache vieler Kinder ist sehr gut, sie lesen auch viel geübter als früher."
+        },
+        {
+          "id": "h5-st37-04",
+          "para": true,
+          "zh": "在家里，孩子们用不着每天背语法，也用不着做很多练习。",
+          "words": [
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "用|yong4",
+            "不|bu4",
+            "着|zhao2",
+            "每|mei3",
+            "天|tian1",
+            "背|bei4",
+            "语法|yu3 fa3",
+            "也|ye3",
+            "用|yong4",
+            "不|bu4",
+            "着|zhao2",
+            "做|zuo4",
+            "很|hen3",
+            "多|duo1",
+            "练习|lian4 xi2"
+          ],
+          "spoken": "zai4/jia1/li5 , hai2 zi5/men5/yong4/bu4/zhao2/mei3/tian1/bei4/yu2 fa3 , ye3/yong4/bu4/zhao2/zuo4/hen3/duo1/lian4 xi2 .",
+          "de": "Zu Hause brauchen die Kinder nicht jeden Tag Grammatik auswendig zu lernen und auch nicht viele Übungen zu machen.",
+          "lit": "Zu Hause brauchen die Kinder nicht jeden Tag Grammatik auswendig zu lernen und brauchen auch nicht viele Übungen zu machen."
+        },
+        {
+          "id": "h5-st37-05",
+          "zh": "最好每天让孩子念一会儿课文，读音不对也没关系。",
+          "words": [
+            "最好|zui4 hao3",
+            "每|mei3",
+            "天|tian1",
+            "让|rang4",
+            "孩子|hai2 zi5",
+            "念|nian4",
+            "一会儿|yi2 hui4 r5",
+            "课文|ke4 wen2",
+            "读音|du2 yin1",
+            "不|bu4",
+            "对|dui4",
+            "也|ye3",
+            "没关系|mei2 guan1 xi5"
+          ],
+          "spoken": "zui4 hao2/mei3/tian1/rang4/hai2 zi5/nian4/yi2 hui4 r5/ke4 wen2 , du2 yin1/bu2/dui4/ye3/mei2 guan1 xi5 .",
+          "de": "Am besten lassen Sie Ihr Kind jeden Tag ein wenig im Lehrbuch laut lesen; wenn es nicht ganz richtig klingt, macht das nichts.",
+          "lit": "Am besten lässt man das Kind jeden Tag eine Weile den Lektionstext lesen; wenn die Lesung nicht stimmt, macht es auch nichts."
+        },
+        {
+          "id": "h5-st37-06",
+          "zh": "孩子念的时候，请您多鼓励，少批评。",
+          "words": [
+            "孩子|hai2 zi5",
+            "念|nian4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "请|qing3",
+            "您|nin2",
+            "多|duo1",
+            "鼓励|gu3 li4",
+            "少|shao3",
+            "批评|pi1 ping2"
+          ],
+          "spoken": "hai2 zi5/nian4/de5/shi2 hou5 , qing3/nin2/duo1/gu3 li4 , shao3/pi1 ping2 .",
+          "de": "Loben Sie Ihr Kind beim Lesen bitte viel und kritisieren Sie wenig.",
+          "lit": "Wenn das Kind liest, ermutigen Sie bitte viel und kritisieren Sie wenig."
+        },
+        {
+          "id": "h5-st37-07",
+          "zh": "有问题的话，请给我发消息。",
+          "words": [
+            "有|you3",
+            "问题|wen4 ti2",
+            "的话|de5 hua4",
+            "请|qing3",
+            "给|gei3",
+            "我|wo3",
+            "发|fa1",
+            "消息|xiao1 xi5"
+          ],
+          "spoken": "you3/wen4 ti2/de5 hua4 , qing2/gei2/wo3/fa1/xiao1 xi5 .",
+          "de": "Wenn Sie Fragen haben, schreiben Sie mir einfach eine Nachricht.",
+          "lit": "Wenn es Fragen gibt, schicken Sie mir bitte eine Nachricht."
+        },
+        {
+          "id": "h5-st37-08",
+          "para": true,
+          "zh": "下个星期三，我们要学怎么介绍家人。",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "我们|wo3 men5",
+            "要|yao4",
+            "学|xue2",
+            "怎么|zen3 me5",
+            "介绍|jie4 shao4",
+            "家人|jia1 ren2"
+          ],
+          "spoken": "xia4/ge5/xing1 qi1/san1 , wo3 men5/yao4/xue2/zen3 me5/jie4 shao4/jia1 ren2 .",
+          "de": "Nächsten Mittwoch lernen wir, wie man seine Familie vorstellt.",
+          "lit": "Nächsten Mittwoch wollen wir lernen, wie man Familienangehörige vorstellt."
+        },
+        {
+          "id": "h5-st37-09",
+          "zh": "请给孩子准备一张全家的照片，放在书包里带来。",
+          "words": [
+            "请|qing3",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "准备|zhun3 bei4",
+            "一|yi1",
+            "张|zhang1",
+            "全|quan2",
+            "家|jia1",
+            "的|de5",
+            "照片|zhao4 pian4",
+            "放|fang4",
+            "在|zai4",
+            "书包|shu1 bao1",
+            "里|li3",
+            "带|dai4",
+            "来|lai2"
+          ],
+          "spoken": "qing2/gei3/hai2 zi5/zhun3 bei4/yi4/zhang1/quan2/jia1/de5/zhao4 pian4 , fang4/zai4/shu1 bao1/li5/dai4/lai2 .",
+          "de": "Bitte geben Sie Ihrem Kind ein Foto der ganzen Familie mit, im Schulranzen.",
+          "lit": "Bitte bereiten Sie für das Kind ein Foto der ganzen Familie vor, legen Sie es in die Schultasche und bringen es mit."
+        },
+        {
+          "id": "h5-st37-10",
+          "zh": "照片下课以后就还给孩子，请大家放心。",
+          "words": [
+            "照片|zhao4 pian4",
+            "下课|xia4 ke4",
+            "以后|yi3 hou4",
+            "就|jiu4",
+            "还|huan2",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "请|qing3",
+            "大家|da4 jia1",
+            "放心|fang4 xin1"
+          ],
+          "spoken": "zhao4 pian4/xia4 ke4/yi3 hou4/jiu4/huan2/gei3/hai2 zi5 , qing3/da4 jia1/fang4 xin1 .",
+          "de": "Das Foto bekommt Ihr Kind nach der Stunde zurück, keine Sorge.",
+          "lit": "Das Foto wird nach dem Unterricht dem Kind zurückgegeben, seien Sie alle beruhigt."
+        },
+        {
+          "id": "h5-st37-11",
+          "para": true,
+          "zh": "另外，孩子们带回家的图片词典，里面的图片都是小东画的。",
+          "words": [
+            "另外|ling4 wai4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "带|dai4",
+            "回|hui2",
+            "家|jia1",
+            "的|de5",
+            "图片|tu2 pian4",
+            "词典|ci2 dian3",
+            "里面|li3 mian4",
+            "的|de5",
+            "图片|tu2 pian4",
+            "都|dou1",
+            "是|shi4",
+            "小东|xiao3 dong1",
+            "画|hua4",
+            "的|de5"
+          ],
+          "spoken": "ling4 wai4 , hai2 zi5/men5/dai4/hui2/jia1/de5/tu2 pian4/ci2 dian3 , li3 mian5/de5/tu2 pian4/dou1/shi4/xiao3 dong1/hua4/de5 .",
+          "de": "Übrigens: Die Bilder im Bildwörterbuch, das die Kinder mit nach Hause gebracht haben, hat alle Xiaodong gezeichnet.",
+          "lit": "Außerdem, das Bilderwörterbuch, das die Kinder nach Hause mitgenommen haben, die Bilder darin hat alle Xiaodong gemalt."
+        },
+        {
+          "id": "h5-st37-12",
+          "zh": "欢迎家长跟孩子一起看，一起念。谢谢大家的支持！",
+          "words": [
+            "欢迎|huan1 ying2",
+            "家长|jia1 zhang3",
+            "跟|gen1",
+            "孩子|hai2 zi5",
+            "一起|yi4 qi3",
+            "看|kan4",
+            "一起|yi4 qi3",
+            "念|nian4",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "的|de5",
+            "支持|zhi1 chi2"
+          ],
+          "spoken": "huan1 ying2/jia1 zhang3/gen1/hai2 zi5/yi4 qi3/kan4 , yi4 qi3/nian4 . xie4 xie5/da4 jia1/de5/zhi1 chi2 !",
+          "de": "Schauen Sie es gern zusammen mit Ihrem Kind an und lesen Sie gemeinsam. Vielen Dank für Ihre Unterstützung!",
+          "lit": "Die Eltern sind willkommen, es mit dem Kind zusammen anzusehen und zusammen zu lesen. Danke für die Unterstützung von allen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "An wen schreibt Lena?",
+          "options": [
+            "an die Eltern der Kinder in der Deutschgruppe",
+            "an Frau Gao",
+            "an die Kinder selbst"
+          ],
+          "answer": 0,
+          "at": "h5-st37-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st37-02",
+          "q": {
+            "id": "h5-st37-q1",
+            "zh": "孩子们这个学期掌握了多少个词？",
+            "words": [
+              "孩子|hai2 zi5",
+              "们|men5",
+              "这个|zhe4 ge5",
+              "学期|xue2 qi1",
+              "掌握|zhang3 wo4",
+              "了|le5",
+              "多少|duo1 shao5",
+              "个|ge4",
+              "词|ci2"
+            ],
+            "spoken": "hai2 zi5/men5/zhe4 ge5/xue2 qi1/zhang3 wo4/le5/duo1 shao5/ge5/ci2 ?",
+            "de": "Wie viele Wörter haben die Kinder in diesem Halbjahr gelernt?"
+          },
+          "options": [
+            {
+              "id": "h5-st37-q1a",
+              "zh": "一百多个。",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "多|duo1",
+                "个|ge4"
+              ],
+              "spoken": "yi4/bai3/duo1/ge5 .",
+              "de": "Über hundert."
+            },
+            {
+              "id": "h5-st37-q1b",
+              "zh": "三十个。",
+              "words": [
+                "三|san1",
+                "十|shi2",
+                "个|ge4"
+              ],
+              "spoken": "san1/shi2/ge5 .",
+              "de": "Dreißig."
+            },
+            {
+              "id": "h5-st37-q1c",
+              "zh": "十几个。",
+              "words": [
+                "十|shi2",
+                "几|ji3",
+                "个|ge4"
+              ],
+              "spoken": "shi2/ji3/ge5 .",
+              "de": "Gut zehn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was brauchen die Kinder zu Hause nicht?",
+          "options": [
+            "jeden Tag Grammatik auswendig zu lernen",
+            "im Lehrbuch zu lesen",
+            "Bilder anzuschauen"
+          ],
+          "answer": 0,
+          "at": "h5-st37-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st37-06",
+          "gap": 7,
+          "wrong": [
+            "罚|fa2",
+            "骂|ma4"
+          ]
+        },
+        {
+          "q": "Was sollen die Eltern tun, wenn das Kind falsch liest?",
+          "options": [
+            "Das macht nichts, sie sollen es ermutigen.",
+            "Sie sollen jeden Fehler verbessern.",
+            "Sie sollen Lena anrufen."
+          ],
+          "answer": 0,
+          "at": "h5-st37-06",
+          "from": "h5-st37-05"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st37-07",
+          "q": {
+            "id": "h5-st37-q2",
+            "zh": "家长有问题，可以怎么办？",
+            "words": [
+              "家长|jia1 zhang3",
+              "有|you3",
+              "问题|wen4 ti2",
+              "可以|ke3 yi3",
+              "怎么办|zen3 me5 ban4"
+            ],
+            "spoken": "jia1 zhang2/you3/wen4 ti2 , ke2 yi2/zen3 me5 ban4 ?",
+            "de": "Was können die Eltern tun, wenn sie Fragen haben?"
+          },
+          "options": [
+            {
+              "id": "h5-st37-q2a",
+              "zh": "给丽娜发消息。",
+              "words": [
+                "给|gei3",
+                "丽娜|li4 na4",
+                "发|fa1",
+                "消息|xiao1 xi5"
+              ],
+              "spoken": "gei3/li4 na4/fa1/xiao1 xi5 .",
+              "de": "Lena eine Nachricht schicken."
+            },
+            {
+              "id": "h5-st37-q2b",
+              "zh": "去学校找高老师。",
+              "words": [
+                "去|qu4",
+                "学校|xue2 xiao4",
+                "找|zhao3",
+                "高|gao1",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "qu4/xue2 xiao4/zhao3/gao1/lao3 shi1 .",
+              "de": "In der Schule zu Frau Gao gehen."
+            },
+            {
+              "id": "h5-st37-q2c",
+              "zh": "等下次家长会。",
+              "words": [
+                "等|deng3",
+                "下|xia4",
+                "次|ci4",
+                "家长|jia1 zhang3",
+                "会|hui4"
+              ],
+              "spoken": "deng3/xia4/ci4/jia1 zhang3/hui4 .",
+              "de": "Auf den nächsten Elternabend warten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "from": "h5-st37-08",
+          "at": "h5-st37-10",
+          "q": {
+            "id": "h5-st37-q3",
+            "zh": "下个星期三孩子要带什么？",
+            "words": [
+              "下|xia4",
+              "个|ge4",
+              "星期|xing1 qi1",
+              "三|san1",
+              "孩子|hai2 zi5",
+              "要|yao4",
+              "带|dai4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xia4/ge5/xing1 qi1/san1/hai2 zi5/yao4/dai4/shen2 me5 ?",
+            "de": "Was soll das Kind nächsten Mittwoch mitbringen?"
+          },
+          "options": [
+            {
+              "id": "h5-st37-q3a",
+              "zh": "一张全家的照片。",
+              "words": [
+                "一|yi1",
+                "张|zhang1",
+                "全|quan2",
+                "家|jia1",
+                "的|de5",
+                "照片|zhao4 pian4"
+              ],
+              "spoken": "yi4/zhang1/quan2/jia1/de5/zhao4 pian4 .",
+              "de": "Ein Foto der ganzen Familie."
+            },
+            {
+              "id": "h5-st37-q3b",
+              "zh": "一本图片词典。",
+              "words": [
+                "一|yi1",
+                "本|ben3",
+                "图片|tu2 pian4",
+                "词典|ci2 dian3"
+              ],
+              "spoken": "yi4/ben3/tu2 pian4/ci2 dian3 .",
+              "de": "Ein Bildwörterbuch."
+            },
+            {
+              "id": "h5-st37-q3c",
+              "zh": "一块橡皮。",
+              "words": [
+                "一|yi1",
+                "块|kuai4",
+                "橡皮|xiang4 pi2"
+              ],
+              "spoken": "yi2/kuai4/xiang4 pi2 .",
+              "de": "Einen Radiergummi."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passiert mit den Fotos?",
+          "options": [
+            "Die Kinder bekommen sie nach der Stunde zurück.",
+            "Sie bleiben in der Schule.",
+            "Lena hängt sie an die Tafel."
+          ],
+          "answer": 0,
+          "at": "h5-st37-10"
+        },
+        {
+          "q": "Wer hat die Bilder im Wörterbuch gezeichnet?",
+          "options": [
+            "Xiaodong",
+            "Lena",
+            "Xiaoxue"
+          ],
+          "answer": 0,
+          "at": "h5-st37-11"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "家长|jia1 zhang3",
+            "鼓励|gu3 li4",
+            "批评|pi1 ping2",
+            "照片|zhao4 pian4"
           ]
         }
       ],
