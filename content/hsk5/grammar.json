@@ -1056,6 +1056,142 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g240",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Schule in China: 语文 und Klassenlehrer",
+      "summary": "Das Schulfach Chinesisch heißt in China nicht 中文 oder 汉语, sondern 语文 (yǔwén), „Sprache und Text“. Darin lernen die Kinder lesen und schreiben, Gedichte und Aufsätze. In der ersten Klasse lernen sie dort auch das Pinyin.",
+      "explain": [
+        "Den größten Anteil am Stundenplan hat 语文: Nach dem Lehrplan des Bildungsministeriums von 2022 gehören ihm in den Klassen 1 bis 9 zwanzig bis zweiundzwanzig Prozent der Unterrichtszeit, der Mathematik dreizehn bis fünfzehn, den Fremdsprachen sechs bis acht Prozent (Antwort des Ministeriums, China Daily, 25.09.2022).",
+        "Jede Klasse hat einen Klassenlehrer oder eine Klassenlehrerin, den 班主任 (bānzhǔrèn). So steht es in den Regeln des Bildungsministeriums für Klassenlehrer vom 12.08.2009. Der 班主任 kümmert sich um die ganze Klasse und hält von sich aus Kontakt zu den Eltern; oft unterrichtet er selbst ein Hauptfach wie 语文 oder Mathematik.",
+        "Zum 家长会 (jiāzhǎnghuì), dem Elternabend, lädt die Schule die Eltern in die Klasse ein. Außerdem schreiben viele Klassenlehrer den Eltern in einer Chatgruppe, was die Kinder lernen und üben sollen."
+      ],
+      "patterns": [
+        {
+          "form": "语文 (yǔwén)",
+          "de": "Chinesisch als Schulfach"
+        },
+        {
+          "form": "班主任 (bānzhǔrèn)",
+          "de": "Klassenlehrer, Klassenlehrerin"
+        },
+        {
+          "form": "家长会 (jiāzhǎnghuì)",
+          "de": "Elternabend"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g241",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 367",
+      "title": "Die einen so, die anderen so: 跑的跑，跳的跳",
+      "summary": "Zweimal „Wort + 的 + dasselbe Wort“ hintereinander heißt: Die einen tun dies, die anderen das. 下课了，孩子们跑的跑，跳的跳。 Nach der Stunde rennen die einen, die anderen springen.",
+      "explain": [
+        "Vorne steht, um wen es geht, eine Gruppe von Menschen oder Dingen. Dann kommen zwei oder mehr Teile, durch ein Komma getrennt: 说的说，笑的笑 „die einen reden, die anderen lachen“.",
+        "Es geht auch mit Eigenschaften: 这些橡皮大的大，小的小。 Die Radiergummis sind teils groß, teils klein, also ganz ungleich.",
+        "Oft folgt danach, was aus dem Durcheinander wird: 孩子们玩的玩，睡的睡，没有一个人在学习。 Die einen spielen, die anderen schlafen, keiner lernt."
+      ],
+      "patterns": [
+        {
+          "form": "Gruppe + A 的 A，B 的 B",
+          "de": "die einen …, die anderen …"
+        },
+        {
+          "form": "Gruppe + A 的 A，B 的 B，C 的 C",
+          "de": "die einen …, die anderen …, wieder andere …"
+        }
+      ],
+      "examples": [
+        "h5-l42-s28",
+        "h5-l42-s29",
+        "h5-l42-s30"
+      ],
+      "pitfalls": [
+        "Vor und nach 的 steht beide Male dasselbe Wort: 跑的跑, nicht 跑的跳.",
+        "Ein Teil allein reicht nicht: Erst zwei Teile wie 跑的跑，跳的跳 ergeben das Muster."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g242",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 406",
+      "title": "Damit: …，为的是 (wèi de shì) …",
+      "summary": "…，为的是 (wèi de shì) … nennt hinter dem Komma den Zweck: Man tut das Vordere, um das Hintere zu erreichen. 丽娜每节课都先唱一首歌，为的是让孩子们放松。 Lena beginnt jede Stunde mit einem Lied, damit die Kinder locker werden.",
+      "explain": [
+        "为 (wèi) heißt hier „für“, 为的是 (wèi de shì) wörtlich „wofür es ist“. Oft erklärt man damit, warum man etwas Mühsames auf sich nimmt.",
+        "Hinter 为的是 (wèi de shì) steht ein Nomen oder ein ganzer Satz, oft mit 让 oder 能: 为的是 (wèi de shì) 让孩子们放松 „damit die Kinder locker werden“.",
+        "为了 steht vorne im Satz, 为的是 (wèi de shì) hinten nach dem Komma. Hinten bekommt der Zweck mehr Gewicht."
+      ],
+      "patterns": [
+        {
+          "form": "Handlung，为的是 (wèi de shì) + Zweck",
+          "de": "…, damit …; …, um zu …"
+        },
+        {
+          "form": "Handlung，为的是 (wèi de shì) 让 + Person + …",
+          "de": "…, damit jemand …"
+        }
+      ],
+      "examples": [
+        "h5-l43-s26",
+        "h5-l43-s27",
+        "h5-l43-s28"
+      ],
+      "pitfalls": [
+        "为的是 (wèi de shì) steht nicht am Satzanfang; vorne sagt man 为了.",
+        "为 (wèi) spricht man hier im vierten Ton, nicht wéi."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g243",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 365",
+      "title": "Nicht nötig: 用不着 (yòng bu zháo)",
+      "summary": "用不着 (yòng bu zháo) + Verb heißt „man braucht nicht …, es ist nicht nötig“. 孩子们学德语，用不着每天背语法。 Die Kinder müssen beim Deutschlernen nicht jeden Tag Grammatik pauken.",
+      "explain": [
+        "用不着 (yòng bu zháo) klingt nach Gespräch. Schriftlicher sagt man 不必 oder 不用.",
+        "Auch ein Nomen kann folgen: 用不着 (yòng bu zháo) 词典 „ein Wörterbuch braucht man nicht“.",
+        "Oft sagt man vorher, warum es nicht nötig ist: Etwas ist zu klein, zu nah oder schon erledigt. 这么小的病，用不着去医院。 Mit so einer kleinen Krankheit muss man nicht ins Krankenhaus."
+      ],
+      "patterns": [
+        {
+          "form": "用不着 (yòng bu zháo) + Verb",
+          "de": "man braucht nicht zu …, es ist nicht nötig"
+        },
+        {
+          "form": "用不着 (yòng bu zháo) + Nomen",
+          "de": "… braucht man nicht"
+        }
+      ],
+      "examples": [
+        "h5-l44-s24",
+        "h5-l44-s28",
+        "h5-l44-s40"
+      ],
+      "pitfalls": [
+        "着 (zháo) spricht man hier nicht zhe.",
+        "Das 不 steckt schon in 用不着 (yòng bu zháo); davor steht kein weiteres 不 oder 没."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

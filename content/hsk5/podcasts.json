@@ -7848,6 +7848,981 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc09",
+      "title": "Lehrerin Lena",
+      "scene": "Lena erzählt im Podcast von ihrem ersten Elternabend.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc09-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, ich bin Xinyi.",
+          "lit": "Hallo alle, ich bin Xinyi."
+        },
+        {
+          "id": "h5-pc09-02",
+          "who": "haoran",
+          "zh": "我是浩然。今天我们请来了一位客人，她是一位老师。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "请|qing3",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "客人|ke4 ren2",
+            "她|ta1",
+            "是|shi4",
+            "一|yi1",
+            "位|wei4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . jin1 tian1/wo3 men5/qing3/lai2/le5/yi2/wei4/ke4 ren2 , ta1/shi4/yi2/wei4/lao3 shi1 .",
+          "de": "Ich bin Haoran. Heute haben wir einen Gast eingeladen, eine Lehrerin.",
+          "lit": "Ich bin Haoran. Heute haben wir einen Gast eingeladen, sie ist eine Lehrerin."
+        },
+        {
+          "id": "h5-pc09-03",
+          "who": "lena",
+          "zh": "大家好，我是丽娜。其实我不是真的老师，我在一个中学带德语小组。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "其实|qi2 shi2",
+            "我|wo3",
+            "不|bu4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "老师|lao3 shi1",
+            "我|wo3",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "中学|zhong1 xue2",
+            "带|dai4",
+            "德语|de2 yu3",
+            "小组|xiao3 zu3"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/li4 na4 . qi2 shi2/wo3/bu2/shi4/zhen1/de5/lao3 shi1 , wo3/zai4/yi2/ge5/zhong1 xue2/dai4/de2 yu2/xiao2 zu3 .",
+          "de": "Hallo zusammen, ich bin Lena. Eigentlich bin ich keine richtige Lehrerin, ich leite an einer Mittelschule eine Deutschgruppe.",
+          "lit": "Hallo alle, ich bin Lena. Eigentlich bin ich keine echte Lehrerin, ich leite an einer Mittelschule eine Deutschgruppe."
+        },
+        {
+          "id": "h5-pc09-04",
+          "who": "xinyi",
+          "zh": "丽娜每个星期三下午都去上课，已经半年了。",
+          "words": [
+            "丽娜|li4 na4",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "下午|xia4 wu3",
+            "都|dou1",
+            "去|qu4",
+            "上课|shang4 ke4",
+            "已经|yi3 jing1",
+            "半|ban4",
+            "年|nian2",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/mei3/ge5/xing1 qi1/san1/xia4 wu3/dou1/qu4/shang4 ke4 , yi3 jing1/ban4/nian2/le5 .",
+          "de": "Lena unterrichtet dort jeden Mittwochnachmittag, schon seit einem halben Jahr.",
+          "lit": "Lena geht jeden Mittwochnachmittag zum Unterricht, schon ein halbes Jahr lang."
+        },
+        {
+          "id": "h5-pc09-05",
+          "who": "haoran",
+          "zh": "听说你们学校昨天开了家长会？",
+          "words": [
+            "听说|ting1 shuo1",
+            "你们|ni3 men5",
+            "学校|xue2 xiao4",
+            "昨天|zuo2 tian1",
+            "开|kai1",
+            "了|le5",
+            "家长|jia1 zhang3",
+            "会|hui4"
+          ],
+          "spoken": "ting1 shuo1/ni3 men5/xue2 xiao4/zuo2 tian1/kai1/le5/jia1 zhang3/hui4 ?",
+          "de": "Ich habe gehört, an deiner Schule war gestern Elternabend?",
+          "lit": "Ich habe gehört, eure Schule hat gestern eine Elternversammlung abgehalten?"
+        },
+        {
+          "id": "h5-pc09-06",
+          "who": "lena",
+          "zh": "对，学校请我讲一讲德语小组。我紧张得一晚上没睡好。",
+          "words": [
+            "对|dui4",
+            "学校|xue2 xiao4",
+            "请|qing3",
+            "我|wo3",
+            "讲|jiang3",
+            "一|yi1",
+            "讲|jiang3",
+            "德语|de2 yu3",
+            "小组|xiao3 zu3",
+            "我|wo3",
+            "紧张|jin3 zhang1",
+            "得|de5",
+            "一|yi1",
+            "晚上|wan3 shang5",
+            "没|mei2",
+            "睡|shui4",
+            "好|hao3"
+          ],
+          "spoken": "dui4 , xue2 xiao4/qing2/wo2/jiang3/yi4/jiang3/de2 yu2/xiao2 zu3 . wo2/jin3 zhang1/de5/yi4/wan3 shang5/mei2/shui4/hao3 .",
+          "de": "Ja, die Schule hat mich gebeten, etwas über die Deutschgruppe zu erzählen. Ich war so nervös, dass ich die ganze Nacht schlecht geschlafen habe.",
+          "lit": "Ja, die Schule hat mich gebeten, über die Deutschgruppe zu sprechen. Ich war so nervös, dass ich einen ganzen Abend nicht gut geschlafen habe."
+        },
+        {
+          "id": "h5-pc09-07",
+          "who": "xinyi",
+          "zh": "家长们都问了什么？",
+          "words": [
+            "家长|jia1 zhang3",
+            "们|men5",
+            "都|dou1",
+            "问|wen4",
+            "了|le5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "jia1 zhang3/men5/dou1/wen4/le5/shen2 me5 ?",
+          "de": "Was haben die Eltern denn gefragt?",
+          "lit": "Was haben die Eltern alles gefragt?"
+        },
+        {
+          "id": "h5-pc09-08",
+          "who": "lena",
+          "zh": "问题可多了。有的家长问，孩子在幼儿园就学英语了，现在再学德语，会不会太难？",
+          "words": [
+            "问题|wen4 ti2",
+            "可|ke3",
+            "多|duo1",
+            "了|le5",
+            "有的|you3 de5",
+            "家长|jia1 zhang3",
+            "问|wen4",
+            "孩子|hai2 zi5",
+            "在|zai4",
+            "幼儿园|you4 er2 yuan2",
+            "就|jiu4",
+            "学|xue2",
+            "英语|ying1 yu3",
+            "了|le5",
+            "现在|xian4 zai4",
+            "再|zai4",
+            "学|xue2",
+            "德语|de2 yu3",
+            "会|hui4",
+            "不|bu4",
+            "会|hui4",
+            "太|tai4",
+            "难|nan2"
+          ],
+          "spoken": "wen4 ti2/ke3/duo1/le5 . you3 de5/jia1 zhang3/wen4 , hai2 zi5/zai4/you4 er2 yuan2/jiu4/xue2/ying1 yu3/le5 , xian4 zai4/zai4/xue2/de2 yu3 , hui4/bu5/hui4/tai4/nan2 ?",
+          "de": "Jede Menge. Manche Eltern haben gefragt, ob Deutsch nicht zu schwer ist, wenn das Kind schon seit dem Kindergarten Englisch lernt.",
+          "lit": "Fragen gab es viele. Manche Eltern haben gefragt: Das Kind hat schon im Kindergarten Englisch gelernt, wenn es jetzt noch Deutsch lernt, ist das nicht zu schwer?"
+        },
+        {
+          "id": "h5-pc09-09",
+          "who": "haoran",
+          "zh": "那你怎么回答的？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "回答|hui2 da2",
+            "的|de5"
+          ],
+          "spoken": "na4/ni2/zen3 me5/hui2 da2/de5 ?",
+          "de": "Und was hast du geantwortet?",
+          "lit": "Wie hast du dann geantwortet?"
+        },
+        {
+          "id": "h5-pc09-10",
+          "who": "lena",
+          "zh": "我说不会。孩子学外语跟大人不一样，他们一听就会念。",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "不|bu4",
+            "会|hui4",
+            "孩子|hai2 zi5",
+            "学|xue2",
+            "外语|wai4 yu3",
+            "跟|gen1",
+            "大人|da4 ren5",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "他们|ta1 men5",
+            "一|yi1",
+            "听|ting1",
+            "就|jiu4",
+            "会|hui4",
+            "念|nian4"
+          ],
+          "spoken": "wo3/shuo1/bu2/hui4 . hai2 zi5/xue2/wai4 yu3/gen1/da4 ren5/bu4/yi2 yang4 , ta1 men5/yi4/ting1/jiu4/hui4/nian4 .",
+          "de": "Ich habe gesagt, nein. Kinder lernen Fremdsprachen anders als Erwachsene: Einmal gehört, schon können sie es nachsprechen.",
+          "lit": "Ich habe gesagt, nein. Kinder lernen Fremdsprachen anders als Erwachsene, sobald sie es hören, können sie es lesen."
+        },
+        {
+          "id": "h5-pc09-11",
+          "who": "xinyi",
+          "zh": "我觉得也是。我小时候学英语，一首歌唱几遍就会了。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "也|ye3",
+            "是|shi4",
+            "我|wo3",
+            "小时候|xiao3 shi2 hou5",
+            "学|xue2",
+            "英语|ying1 yu3",
+            "一|yi1",
+            "首|shou3",
+            "歌|ge1",
+            "唱|chang4",
+            "几|ji3",
+            "遍|bian4",
+            "就|jiu4",
+            "会|hui4",
+            "了|le5"
+          ],
+          "spoken": "wo3/jue2 de5/ye3/shi4 . wo2/xiao3 shi2 hou5/xue2/ying1 yu3 , yi4/shou3/ge1/chang4/ji3/bian4/jiu4/hui4/le5 .",
+          "de": "Finde ich auch. Als Kind habe ich Englisch gelernt, ein Lied ein paar Mal gesungen, und schon konnte ich es.",
+          "lit": "Finde ich auch. Als ich klein war und Englisch gelernt habe, konnte ich ein Lied, wenn ich es ein paar Mal gesungen hatte."
+        },
+        {
+          "id": "h5-pc09-12",
+          "who": "lena",
+          "zh": "还有一位爸爸，他觉得不学语法就是白学。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "位|wei4",
+            "爸爸|ba4 ba5",
+            "他|ta1",
+            "觉得|jue2 de5",
+            "不|bu4",
+            "学|xue2",
+            "语法|yu3 fa3",
+            "就是|jiu4 shi4",
+            "白|bai2",
+            "学|xue2"
+          ],
+          "spoken": "hai2/you3/yi2/wei4/ba4 ba5 , ta1/jue2 de5/bu4/xue2/yu2 fa3/jiu4 shi4/bai2/xue2 .",
+          "de": "Und dann war da noch ein Vater, der findet, ohne Grammatik lernt man umsonst.",
+          "lit": "Es gab noch einen Vater, er findet, ohne Grammatik zu lernen, ist es umsonst gelernt."
+        },
+        {
+          "id": "h5-pc09-13",
+          "who": "haoran",
+          "zh": "他要你每节课都讲语法吗？",
+          "words": [
+            "他|ta1",
+            "要|yao4",
+            "你|ni3",
+            "每|mei3",
+            "节|jie2",
+            "课|ke4",
+            "都|dou1",
+            "讲|jiang3",
+            "语法|yu3 fa3",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/yao4/ni2/mei3/jie2/ke4/dou1/jiang2/yu2 fa3/ma5 ?",
+          "de": "Will er, dass du in jeder Stunde Grammatik erklärst?",
+          "lit": "Will er, dass du jede Unterrichtsstunde Grammatik erklärst?"
+        },
+        {
+          "id": "h5-pc09-14",
+          "who": "lena",
+          "zh": "对。可是孩子们只想唱歌、画画，一讲语法，他们就不说话了。",
+          "words": [
+            "对|dui4",
+            "可是|ke3 shi4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "只|zhi3",
+            "想|xiang3",
+            "唱|chang4",
+            "歌|ge1",
+            "画|hua4",
+            "画|hua4",
+            "一|yi1",
+            "讲|jiang3",
+            "语法|yu3 fa3",
+            "他们|ta1 men5",
+            "就|jiu4",
+            "不|bu4",
+            "说话|shuo1 hua4",
+            "了|le5"
+          ],
+          "spoken": "dui4 . ke3 shi4/hai2 zi5/men5/zhi2/xiang3/chang4/ge1 , hua4/hua4 , yi4/jiang2/yu2 fa3 , ta1 men5/jiu4/bu4/shuo1 hua4/le5 .",
+          "de": "Ja. Aber die Kinder wollen nur singen und malen; sobald ich mit Grammatik anfange, sagen sie nichts mehr.",
+          "lit": "Ja. Aber die Kinder wollen nur singen und malen, sobald man Grammatik erklärt, reden sie nicht mehr."
+        },
+        {
+          "id": "h5-pc09-15",
+          "who": "xinyi",
+          "zh": "那你可以找一些里面有语法的歌啊。",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "找|zhao3",
+            "一些|yi4 xie1",
+            "里面|li3 mian4",
+            "有|you3",
+            "语法|yu3 fa3",
+            "的|de5",
+            "歌|ge1",
+            "啊|a5"
+          ],
+          "spoken": "na4/ni2/ke2 yi2/zhao3/yi4 xie1/li3 mian5/you2/yu2 fa3/de5/ge1/a5 .",
+          "de": "Dann such dir doch Lieder, in denen die Grammatik steckt.",
+          "lit": "Dann kannst du doch einige Lieder suchen, in denen Grammatik drin ist."
+        },
+        {
+          "id": "h5-pc09-16",
+          "who": "lena",
+          "zh": "里面有语法的歌？",
+          "words": [
+            "里面|li3 mian4",
+            "有|you3",
+            "语法|yu3 fa3",
+            "的|de5",
+            "歌|ge1"
+          ],
+          "spoken": "li3 mian5/you2/yu2 fa3/de5/ge1 ?",
+          "de": "Lieder mit Grammatik drin?",
+          "lit": "Lieder, in denen Grammatik ist?"
+        },
+        {
+          "id": "h5-pc09-17",
+          "who": "xinyi",
+          "zh": "比如一首歌，每句都是“我是……”“你是……”，孩子们唱着唱着就会了。",
+          "words": [
+            "比如|bi3 ru2",
+            "一|yi1",
+            "首|shou3",
+            "歌|ge1",
+            "每|mei3",
+            "句|ju4",
+            "都|dou1",
+            "是|shi4",
+            "我|wo3",
+            "是|shi4",
+            "你|ni3",
+            "是|shi4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "唱|chang4",
+            "着|zhe5",
+            "唱|chang4",
+            "着|zhe5",
+            "就|jiu4",
+            "会|hui4",
+            "了|le5"
+          ],
+          "spoken": "bi3 ru2/yi4/shou3/ge1 , mei3/ju4/dou1/shi4/wo3/shi4/ni3/shi4 , hai2 zi5/men5/chang4/zhe5/chang4/zhe5/jiu4/hui4/le5 .",
+          "de": "Zum Beispiel ein Lied, in dem jede Zeile „Ich bin …“ oder „Du bist …“ ist; beim Singen lernen die Kinder es ganz von selbst.",
+          "lit": "Zum Beispiel ein Lied, jeder Satz ist „Ich bin …“, „Du bist …“, die Kinder singen und singen, und dann können sie es."
+        },
+        {
+          "id": "h5-pc09-18",
+          "who": "haoran",
+          "zh": "对，我们小时候也是这样学的。毕竟孩子们最喜欢的还是唱歌。",
+          "words": [
+            "对|dui4",
+            "我们|wo3 men5",
+            "小时候|xiao3 shi2 hou5",
+            "也|ye3",
+            "是|shi4",
+            "这样|zhe4 yang4",
+            "学|xue2",
+            "的|de5",
+            "毕竟|bi4 jing4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "的|de5",
+            "还是|hai2 shi5",
+            "唱|chang4",
+            "歌|ge1"
+          ],
+          "spoken": "dui4 , wo3 men5/xiao3 shi2 hou5/ye3/shi4/zhe4 yang4/xue2/de5 . bi4 jing4/hai2 zi5/men5/zui4/xi3 huan5/de5/hai2 shi5/chang4/ge1 .",
+          "de": "Genau, so haben wir als Kinder auch gelernt. Am liebsten singen Kinder schließlich immer noch.",
+          "lit": "Richtig, als wir klein waren, haben wir auch so gelernt. Was Kinder am liebsten mögen, ist schließlich immer noch Singen."
+        },
+        {
+          "id": "h5-pc09-19",
+          "who": "lena",
+          "zh": "这个主意好！一旦孩子们喜欢上了，语法也就不难了。",
+          "words": [
+            "这个|zhe4 ge5",
+            "主意|zhu3 yi5",
+            "好|hao3",
+            "一旦|yi2 dan4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "喜欢|xi3 huan5",
+            "上|shang4",
+            "了|le5",
+            "语法|yu3 fa3",
+            "也|ye3",
+            "就|jiu4",
+            "不|bu4",
+            "难|nan2",
+            "了|le5"
+          ],
+          "spoken": "zhe4 ge5/zhu3 yi5/hao3 ! yi2 dan4/hai2 zi5/men5/xi3 huan5/shang4/le5 , yu2 fa2/ye3/jiu4/bu4/nan2/le5 .",
+          "de": "Gute Idee! Wenn die Kinder erst einmal Gefallen daran finden, ist auch die Grammatik nicht mehr schwer.",
+          "lit": "Diese Idee ist gut! Sobald die Kinder es lieb gewonnen haben, ist die Grammatik auch nicht schwer."
+        },
+        {
+          "id": "h5-pc09-20",
+          "who": "xinyi",
+          "zh": "那位爸爸后来怎么说？",
+          "words": [
+            "那|na4",
+            "位|wei4",
+            "爸爸|ba4 ba5",
+            "后来|hou4 lai2",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "na4/wei4/ba4 ba5/hou4 lai2/zen3 me5/shuo1 ?",
+          "de": "Und was hat der Vater dann gesagt?",
+          "lit": "Wie hat dieser Vater später gesprochen?"
+        },
+        {
+          "id": "h5-pc09-21",
+          "who": "lena",
+          "zh": "他什么也没说，只是看了一眼女儿。",
+          "words": [
+            "他|ta1",
+            "什么|shen2 me5",
+            "也|ye3",
+            "没|mei2",
+            "说|shuo1",
+            "只是|zhi3 shi4",
+            "看|kan4",
+            "了|le5",
+            "一|yi1",
+            "眼|yan3",
+            "女儿|nv3 er2"
+          ],
+          "spoken": "ta1/shen2 me5/ye3/mei2/shuo1 , zhi3 shi4/kan4/le5/yi4/yan2/nv3 er2 .",
+          "de": "Er hat nichts mehr gesagt, nur kurz seine Tochter angesehen.",
+          "lit": "Er hat nichts gesagt, er hat nur einen Blick auf die Tochter geworfen."
+        },
+        {
+          "id": "h5-pc09-22",
+          "who": "haoran",
+          "zh": "女儿一定是德语小组最勤奋的孩子吧？",
+          "words": [
+            "女儿|nv3 er2",
+            "一定|yi2 ding4",
+            "是|shi4",
+            "德语|de2 yu3",
+            "小组|xiao3 zu3",
+            "最|zui4",
+            "勤奋|qin2 fen4",
+            "的|de5",
+            "孩子|hai2 zi5",
+            "吧|ba5"
+          ],
+          "spoken": "nv3 er2/yi2 ding4/shi4/de2 yu2/xiao2 zu3/zui4/qin2 fen4/de5/hai2 zi5/ba5 ?",
+          "de": "Die Tochter ist bestimmt das fleißigste Kind der Deutschgruppe, oder?",
+          "lit": "Die Tochter ist bestimmt das fleißigste Kind der Deutschgruppe, oder?"
+        },
+        {
+          "id": "h5-pc09-23",
+          "who": "lena",
+          "zh": "是啊。今天早上她给我发消息，说想在小组里唱德语歌。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "她|ta1",
+            "给|gei3",
+            "我|wo3",
+            "发|fa1",
+            "消息|xiao1 xi5",
+            "说|shuo1",
+            "想|xiang3",
+            "在|zai4",
+            "小组|xiao3 zu3",
+            "里|li3",
+            "唱|chang4",
+            "德语|de2 yu3",
+            "歌|ge1"
+          ],
+          "spoken": "shi4/a5 . jin1 tian1/zao3 shang5/ta1/gei2/wo3/fa1/xiao1 xi5 , shuo1/xiang3/zai4/xiao2 zu2/li3/chang4/de2 yu3/ge1 .",
+          "de": "Ja. Heute früh hat sie mir geschrieben, sie möchte in der Gruppe deutsche Lieder singen.",
+          "lit": "Ja. Heute Morgen hat sie mir eine Nachricht geschickt und gesagt, sie will in der Gruppe deutsche Lieder singen."
+        },
+        {
+          "id": "h5-pc09-24",
+          "who": "xinyi",
+          "zh": "你看，不然怎么说兴趣是最好的老师呢？",
+          "words": [
+            "你|ni3",
+            "看|kan4",
+            "不然|bu4 ran2",
+            "怎么|zen3 me5",
+            "说|shuo1",
+            "兴趣|xing4 qu4",
+            "是|shi4",
+            "最好|zui4 hao3",
+            "的|de5",
+            "老师|lao3 shi1",
+            "呢|ne5"
+          ],
+          "spoken": "ni3/kan4 , bu4 ran2/zen3 me5/shuo1/xing4 qu4/shi4/zui4 hao3/de5/lao3 shi1/ne5 ?",
+          "de": "Siehst du, nicht umsonst heißt es: Interesse ist der beste Lehrer.",
+          "lit": "Siehst du, wie sonst sagt man, Interesse ist der beste Lehrer?"
+        },
+        {
+          "id": "h5-pc09-25",
+          "who": "haoran",
+          "zh": "丽娜，那下个星期三你们唱什么歌？",
+          "words": [
+            "丽娜|li4 na4",
+            "那|na4",
+            "下|xia4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "三|san1",
+            "你们|ni3 men5",
+            "唱|chang4",
+            "什么|shen2 me5",
+            "歌|ge1"
+          ],
+          "spoken": "li4 na4 , na4/xia4/ge5/xing1 qi1/san1/ni3 men5/chang4/shen2 me5/ge1 ?",
+          "de": "Lena, und was singt ihr nächsten Mittwoch?",
+          "lit": "Lena, welches Lied singt ihr dann nächsten Mittwoch?"
+        },
+        {
+          "id": "h5-pc09-26",
+          "who": "lena",
+          "zh": "我想来想去，就唱“两只老虎”吧。这首歌在德国也有，只是名字不一样。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "来|lai2",
+            "想|xiang3",
+            "去|qu4",
+            "就|jiu4",
+            "唱|chang4",
+            "两|liang3",
+            "只|zhi1",
+            "老虎|lao3 hu3",
+            "吧|ba5",
+            "这|zhe4",
+            "首|shou3",
+            "歌|ge1",
+            "在|zai4",
+            "德国|de2 guo2",
+            "也|ye3",
+            "有|you3",
+            "只是|zhi3 shi4",
+            "名字|ming2 zi5",
+            "不|bu4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "wo2/xiang3/lai2/xiang3/qu4 , jiu4/chang4/liang3/zhi1/lao2 hu3/ba5 . zhe4/shou3/ge1/zai4/de2 guo2/ye2/you3 , zhi3 shi4/ming2 zi5/bu4/yi2 yang4 .",
+          "de": "Nach langem Überlegen nehme ich „Zwei Tiger“. Das Lied gibt es auch in Deutschland, nur unter einem anderen Namen.",
+          "lit": "Ich habe hin und her überlegt, singen wir eben „Zwei Tiger“. Dieses Lied gibt es in Deutschland auch, nur der Name ist anders."
+        },
+        {
+          "id": "h5-pc09-27",
+          "who": "xinyi",
+          "zh": "对，德国孩子也都会唱，孩子们一定喜欢。",
+          "words": [
+            "对|dui4",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "也|ye3",
+            "都|dou1",
+            "会|hui4",
+            "唱|chang4",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "一定|yi2 ding4",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "dui4 , de2 guo2/hai2 zi5/ye3/dou1/hui4/chang4 , hai2 zi5/men5/yi2 ding4/xi3 huan5 .",
+          "de": "Stimmt, die deutschen Kinder können es auch alle singen; die Kinder werden es bestimmt mögen.",
+          "lit": "Richtig, deutsche Kinder können es auch alle singen, die Kinder mögen es bestimmt."
+        },
+        {
+          "id": "h5-pc09-28",
+          "who": "haoran",
+          "zh": "那下次请丽娜在我们的播客里也唱一下！",
+          "words": [
+            "那|na4",
+            "下|xia4",
+            "次|ci4",
+            "请|qing3",
+            "丽娜|li4 na4",
+            "在|zai4",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "里|li3",
+            "也|ye3",
+            "唱|chang4",
+            "一下|yi2 xia4"
+          ],
+          "spoken": "na4/xia4/ci4/qing3/li4 na4/zai4/wo3 men5/de5/bo1 ke4/li2/ye3/chang4/yi2 xia4 !",
+          "de": "Dann muss Lena es nächstes Mal auch in unserem Podcast singen!",
+          "lit": "Dann bitten wir Lena nächstes Mal, es auch in unserem Podcast einmal zu singen!"
+        },
+        {
+          "id": "h5-pc09-29",
+          "who": "lena",
+          "zh": "没问题，不过你们俩得跟我一起唱。",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "不过|bu2 guo4",
+            "你们|ni3 men5",
+            "俩|lia3",
+            "得|dei3",
+            "跟|gen1",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "唱|chang4"
+          ],
+          "spoken": "mei2/wen4 ti2 , bu2 guo4/ni3 men5/lia2/dei3/gen1/wo3/yi4 qi3/chang4 .",
+          "de": "Kein Problem, aber ihr zwei müsst mitsingen.",
+          "lit": "Kein Problem, aber ihr beide müsst mit mir zusammen singen."
+        },
+        {
+          "id": "h5-pc09-30",
+          "who": "xinyi",
+          "zh": "好，就这样！大家下次见！",
+          "words": [
+            "好|hao3",
+            "就|jiu4",
+            "这样|zhe4 yang4",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jiu4/zhe4 yang4 ! da4 jia1/xia4/ci4/jian4 !",
+          "de": "Abgemacht! Bis zum nächsten Mal!",
+          "lit": "Gut, so machen wir es! Alle, bis zum nächsten Mal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht Lena an der Mittelschule?",
+          "options": [
+            "Sie leitet eine Deutschgruppe.",
+            "Sie ist dort Klassenlehrerin.",
+            "Sie lernt dort Chinesisch."
+          ],
+          "answer": 0,
+          "at": "h5-pc09-03"
+        },
+        {
+          "q": "Wie hat Lena vor dem Elternabend geschlafen?",
+          "options": [
+            "schlecht, weil sie nervös war",
+            "sehr gut",
+            "gar nicht, weil sie Bilder gezeichnet hat"
+          ],
+          "answer": 0,
+          "at": "h5-pc09-06"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc09-06",
+          "gap": 10,
+          "wrong": [
+            "熟练|shu2 lian4",
+            "勤奋|qin2 fen4"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc09-08",
+          "q": {
+            "id": "h5-pc09-q1",
+            "zh": "有的家长担心什么？",
+            "words": [
+              "有的|you3 de5",
+              "家长|jia1 zhang3",
+              "担心|dan1 xin1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "you3 de5/jia1 zhang3/dan1 xin1/shen2 me5 ?",
+            "de": "Worum sorgen sich manche Eltern?"
+          },
+          "options": [
+            {
+              "id": "h5-pc09-q1a",
+              "zh": "孩子学了英语，再学德语会太难。",
+              "words": [
+                "孩子|hai2 zi5",
+                "学|xue2",
+                "了|le5",
+                "英语|ying1 yu3",
+                "再|zai4",
+                "学|xue2",
+                "德语|de2 yu3",
+                "会|hui4",
+                "太|tai4",
+                "难|nan2"
+              ],
+              "spoken": "hai2 zi5/xue2/le5/ying1 yu3 , zai4/xue2/de2 yu3/hui4/tai4/nan2 .",
+              "de": "Dass Deutsch zu schwer ist, wenn das Kind schon Englisch gelernt hat."
+            },
+            {
+              "id": "h5-pc09-q1b",
+              "zh": "孩子不喜欢唱歌。",
+              "words": [
+                "孩子|hai2 zi5",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "唱|chang4",
+                "歌|ge1"
+              ],
+              "spoken": "hai2 zi5/bu4/xi3 huan5/chang4/ge1 .",
+              "de": "Dass das Kind nicht gern singt."
+            },
+            {
+              "id": "h5-pc09-q1c",
+              "zh": "德语小组的课太晚。",
+              "words": [
+                "德语|de2 yu3",
+                "小组|xiao3 zu3",
+                "的|de5",
+                "课|ke4",
+                "太|tai4",
+                "晚|wan3"
+              ],
+              "spoken": "de2 yu2/xiao2 zu3/de5/ke4/tai4/wan3 .",
+              "de": "Dass die Deutschgruppe zu spät stattfindet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was möchte der eine Vater?",
+          "options": [
+            "mehr Grammatik im Unterricht",
+            "mehr Lieder",
+            "weniger Hausaufgaben"
+          ],
+          "answer": 0,
+          "at": "h5-pc09-13",
+          "from": "h5-pc09-12"
+        },
+        {
+          "q": "Was tun die Kinder, wenn Lena Grammatik erklärt?",
+          "options": [
+            "Sie sagen nichts mehr.",
+            "Sie lachen.",
+            "Sie stellen viele Fragen."
+          ],
+          "answer": 0,
+          "at": "h5-pc09-14"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc09-15",
+          "at": "h5-pc09-17",
+          "q": {
+            "id": "h5-pc09-q2",
+            "zh": "欣怡给丽娜出了什么主意？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "出|chu1",
+              "了|le5",
+              "什么|shen2 me5",
+              "主意|zhu3 yi5"
+            ],
+            "spoken": "xin1 yi2/gei3/li4 na4/chu1/le5/shen2 me5/zhu3 yi5 ?",
+            "de": "Welchen Rat gibt Xinyi Lena?"
+          },
+          "options": [
+            {
+              "id": "h5-pc09-q2a",
+              "zh": "找一些里面有语法的歌。",
+              "words": [
+                "找|zhao3",
+                "一些|yi4 xie1",
+                "里面|li3 mian4",
+                "有|you3",
+                "语法|yu3 fa3",
+                "的|de5",
+                "歌|ge1"
+              ],
+              "spoken": "zhao3/yi4 xie1/li3 mian5/you2/yu2 fa3/de5/ge1 .",
+              "de": "Lieder zu suchen, in denen Grammatik steckt."
+            },
+            {
+              "id": "h5-pc09-q2b",
+              "zh": "每节课都讲语法。",
+              "words": [
+                "每|mei3",
+                "节|jie2",
+                "课|ke4",
+                "都|dou1",
+                "讲|jiang3",
+                "语法|yu3 fa3"
+              ],
+              "spoken": "mei3/jie2/ke4/dou1/jiang2/yu2 fa3 .",
+              "de": "In jeder Stunde Grammatik zu erklären."
+            },
+            {
+              "id": "h5-pc09-q2c",
+              "zh": "以后不唱歌了。",
+              "words": [
+                "以后|yi3 hou4",
+                "不|bu4",
+                "唱|chang4",
+                "歌|ge1",
+                "了|le5"
+              ],
+              "spoken": "yi3 hou4/bu2/chang4/ge1/le5 .",
+              "de": "Nicht mehr zu singen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc09-10",
+            "h5-pc09-18",
+            "h5-pc09-21",
+            "h5-pc09-24"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-pc09-19"
+        },
+        {
+          "type": "zh",
+          "at": "h5-pc09-26",
+          "q": {
+            "id": "h5-pc09-q3",
+            "zh": "下个星期三孩子们要唱什么歌？",
+            "words": [
+              "下|xia4",
+              "个|ge4",
+              "星期|xing1 qi1",
+              "三|san1",
+              "孩子|hai2 zi5",
+              "们|men5",
+              "要|yao4",
+              "唱|chang4",
+              "什么|shen2 me5",
+              "歌|ge1"
+            ],
+            "spoken": "xia4/ge5/xing1 qi1/san1/hai2 zi5/men5/yao4/chang4/shen2 me5/ge1 ?",
+            "de": "Welches Lied singen die Kinder nächsten Mittwoch?"
+          },
+          "options": [
+            {
+              "id": "h5-pc09-q3a",
+              "zh": "“两只老虎”。",
+              "words": [
+                "两|liang3",
+                "只|zhi1",
+                "老虎|lao3 hu3"
+              ],
+              "spoken": "liang3/zhi1/lao2 hu3 .",
+              "de": "„Zwei Tiger“."
+            },
+            {
+              "id": "h5-pc09-q3b",
+              "zh": "一首英语歌。",
+              "words": [
+                "一|yi1",
+                "首|shou3",
+                "英语|ying1 yu3",
+                "歌|ge1"
+              ],
+              "spoken": "yi4/shou3/ying1 yu3/ge1 .",
+              "de": "Ein englisches Lied."
+            },
+            {
+              "id": "h5-pc09-q3c",
+              "zh": "丽娜没有说。",
+              "words": [
+                "丽娜|li4 na4",
+                "没有|mei2 you3",
+                "说|shuo1"
+              ],
+              "spoken": "li4 na4/mei2 you3/shuo1 .",
+              "de": "Das sagt Lena nicht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "幼儿园|you4 er2 yuan2",
+            "语法|yu3 fa3",
+            "紧张|jin3 zhang1",
+            "兴趣|xing4 qu4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

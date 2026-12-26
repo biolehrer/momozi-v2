@@ -8169,6 +8169,1008 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv09",
+      "title": "Ü wie 鱼",
+      "scene": "In der Deutschgruppe übt Lena mit den Kindern den Buchstaben Ü.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xue": {
+          "name": "小雪",
+          "de": "Xiaoxue",
+          "voice": "f"
+        },
+        "dong": {
+          "name": "小东",
+          "de": "Xiaodong",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv09-01",
+          "who": "lena",
+          "zh": "今天我们学上面有两个点的这个字母。德语里很多词都有它。",
+          "words": [
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "学|xue2",
+            "上面|shang4 mian4",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
+            "点|dian3",
+            "的|de5",
+            "这个|zhe4 ge5",
+            "字母|zi4 mu3",
+            "德语|de2 yu3",
+            "里|li3",
+            "很|hen3",
+            "多|duo1",
+            "词|ci2",
+            "都|dou1",
+            "有|you3",
+            "它|ta1"
+          ],
+          "spoken": "jin1 tian1/wo3 men5/xue2/shang4 mian5/you2/liang3/ge5/dian3/de5/zhe4 ge5/zi4 mu3 . de2 yu2/li2/hen3/duo1/ci2/dou1/you3/ta1 .",
+          "de": "Heute lernen wir diesen Buchstaben mit den zwei Punkten oben. Viele deutsche Wörter haben ihn.",
+          "lit": "Heute lernen wir diesen Buchstaben, der oben zwei Punkte hat. Im Deutschen haben ihn viele Wörter.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "今天我们不学字母了，我们唱歌吧。",
+                "words": [
+                  "今天|jin1 tian1",
+                  "我们|wo3 men5",
+                  "不|bu4",
+                  "学|xue2",
+                  "字母|zi4 mu3",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "唱|chang4",
+                  "歌|ge1",
+                  "吧|ba5"
+                ],
+                "spoken": "jin1 tian1/wo3 men5/bu4/xue2/zi4 mu3/le5 , wo3 men5/chang4/ge1/ba5 .",
+                "de": "Heute lernen wir keine Buchstaben, wir singen.",
+                "why": "Lena will gerade einen Buchstaben üben."
+              },
+              {
+                "zh": "这个字母德语里没有。",
+                "words": [
+                  "这个|zhe4 ge5",
+                  "字母|zi4 mu3",
+                  "德语|de2 yu3",
+                  "里|li3",
+                  "没有|mei2 you3"
+                ],
+                "spoken": "zhe4 ge5/zi4 mu3/de2 yu2/li3/mei2 you3 .",
+                "de": "Diesen Buchstaben gibt es im Deutschen nicht.",
+                "why": "Das Ü gibt es im Deutschen sehr wohl."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-02",
+          "who": "xue",
+          "zh": "老师，这个字母我们认识！拼音里也有，比如“女儿”的“女”。",
+          "words": [
+            "老师|lao3 shi1",
+            "这个|zhe4 ge5",
+            "字母|zi4 mu3",
+            "我们|wo3 men5",
+            "认识|ren4 shi5",
+            "拼音|pin1 yin1",
+            "里|li3",
+            "也|ye3",
+            "有|you3",
+            "比如|bi3 ru2",
+            "女儿|nv3 er2",
+            "的|de5",
+            "女|nv3"
+          ],
+          "spoken": "lao3 shi1 , zhe4 ge5/zi4 mu2/wo3 men5/ren4 shi5 ! pin1 yin1/li2/ye2/you3 , bi3 ru2/nv3 er2/de5/nv3 .",
+          "de": "Den Buchstaben kennen wir! Den gibt es auch im Pinyin, zum Beispiel bei 女 aus 女儿.",
+          "lit": "Lehrerin, diesen Buchstaben kennen wir! Im Pinyin gibt es ihn auch, zum Beispiel das 女 von 女儿."
+        },
+        {
+          "id": "h5-cv09-03",
+          "who": "lena",
+          "zh": "对，它在德语里的发音，跟在拼音里差不多。",
+          "words": [
+            "对|dui4",
+            "它|ta1",
+            "在|zai4",
+            "德语|de2 yu3",
+            "里|li3",
+            "的|de5",
+            "发音|fa1 yin1",
+            "跟|gen1",
+            "在|zai4",
+            "拼音|pin1 yin1",
+            "里|li3",
+            "差不多|cha4 bu5 duo1"
+          ],
+          "spoken": "dui4 , ta1/zai4/de2 yu2/li3/de5/fa1 yin1 , gen1/zai4/pin1 yin1/li3/cha4 bu5 duo1 .",
+          "de": "Genau, im Deutschen klingt er fast so wie im Pinyin.",
+          "lit": "Richtig, seine Aussprache im Deutschen ist ungefähr so wie im Pinyin.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，可是德语里的发音完全不一样。",
+                "words": [
+                  "对|dui4",
+                  "可是|ke3 shi4",
+                  "德语|de2 yu3",
+                  "里|li3",
+                  "的|de5",
+                  "发音|fa1 yin1",
+                  "完全|wan2 quan2",
+                  "不|bu4",
+                  "一样|yi2 yang4"
+                ],
+                "spoken": "dui4 , ke3 shi4/de2 yu2/li3/de5/fa1 yin1/wan2 quan2/bu4/yi2 yang4 .",
+                "de": "Ja, aber im Deutschen klingt er ganz anders.",
+                "why": "Das Ü klingt in beiden Sprachen fast gleich."
+              },
+              {
+                "zh": "不对，拼音里没有这个字母。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "拼音|pin1 yin1",
+                  "里|li3",
+                  "没有|mei2 you3",
+                  "这个|zhe4 ge5",
+                  "字母|zi4 mu3"
+                ],
+                "spoken": "bu2/dui4 , pin1 yin1/li3/mei2 you3/zhe4 ge5/zi4 mu3 .",
+                "de": "Falsch, im Pinyin gibt es ihn nicht.",
+                "why": "Xiaoxue hat recht: 女 schreibt man mit Ü."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-04",
+          "who": "dong",
+          "zh": "这太容易了！我们早就会念了。",
+          "words": [
+            "这|zhe4",
+            "太|tai4",
+            "容易|rong2 yi4",
+            "了|le5",
+            "我们|wo3 men5",
+            "早|zao3",
+            "就|jiu4",
+            "会|hui4",
+            "念|nian4",
+            "了|le5"
+          ],
+          "spoken": "zhe4/tai4/rong2 yi4/le5 ! wo3 men5/zao3/jiu4/hui4/nian4/le5 .",
+          "de": "Das ist ja viel zu leicht! Den können wir längst aussprechen.",
+          "lit": "Das ist zu leicht! Wir können ihn schon lange lesen."
+        },
+        {
+          "id": "h5-cv09-05",
+          "who": "lena",
+          "zh": "那我们来看一个中文的例子。我在黑板上写一个“鱼”字，再写上它的拼音。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "来|lai2",
+            "看|kan4",
+            "一|yi1",
+            "个|ge4",
+            "中文|zhong1 wen2",
+            "的|de5",
+            "例子|li4 zi5",
+            "我|wo3",
+            "在|zai4",
+            "黑板|hei1 ban3",
+            "上|shang4",
+            "写|xie3",
+            "一|yi1",
+            "个|ge4",
+            "鱼|yu2",
+            "字|zi4",
+            "再|zai4",
+            "写|xie3",
+            "上|shang4",
+            "它|ta1",
+            "的|de5",
+            "拼音|pin1 yin1"
+          ],
+          "spoken": "na4/wo3 men5/lai2/kan4/yi2/ge5/zhong1 wen2/de5/li4 zi5 . wo3/zai4/hei1 ban3/shang4/xie3/yi2/ge5/yu2/zi4 , zai4/xie3/shang4/ta1/de5/pin1 yin1 .",
+          "de": "Dann schauen wir uns ein chinesisches Beispiel an. Ich schreibe 鱼 an die Tafel und das Pinyin dazu.",
+          "lit": "Dann sehen wir uns ein chinesisches Beispiel an. Ich schreibe an die Tafel ein Zeichen 鱼 und schreibe noch sein Pinyin dazu.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我们来看一个德语的例子。我写一个“鱼”字。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "来|lai2",
+                  "看|kan4",
+                  "一|yi1",
+                  "个|ge4",
+                  "德语|de2 yu3",
+                  "的|de5",
+                  "例子|li4 zi5",
+                  "我|wo3",
+                  "写|xie3",
+                  "一|yi1",
+                  "个|ge4",
+                  "鱼|yu2",
+                  "字|zi4"
+                ],
+                "spoken": "na4/wo3 men5/lai2/kan4/yi2/ge5/de2 yu3/de5/li4 zi5 . wo2/xie3/yi2/ge5/yu2/zi4 .",
+                "de": "Dann ein deutsches Beispiel: Ich schreibe 鱼.",
+                "why": "鱼 ist kein deutsches Beispiel."
+              },
+              {
+                "zh": "那今天就下课吧。",
+                "words": [
+                  "那|na4",
+                  "今天|jin1 tian1",
+                  "就|jiu4",
+                  "下课|xia4 ke4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/jin1 tian1/jiu4/xia4 ke4/ba5 .",
+                "de": "Dann ist der Unterricht heute zu Ende.",
+                "why": "Die Stunde hat gerade erst angefangen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-06",
+          "who": "dong",
+          "zh": "老师，您先念一下吧。",
+          "words": [
+            "老师|lao3 shi1",
+            "您|nin2",
+            "先|xian1",
+            "念|nian4",
+            "一下|yi2 xia4",
+            "吧|ba5"
+          ],
+          "spoken": "lao3 shi1 , nin2/xian1/nian4/yi2 xia4/ba5 .",
+          "de": "Lesen Sie es doch erst einmal vor.",
+          "lit": "Lehrerin, lesen Sie es zuerst einmal vor."
+        },
+        {
+          "id": "h5-cv09-07",
+          "who": "lena",
+          "zh": "好。拼音上面没有两个点，所以应该这样念……",
+          "words": [
+            "好|hao3",
+            "拼音|pin1 yin1",
+            "上面|shang4 mian4",
+            "没有|mei2 you3",
+            "两|liang3",
+            "个|ge4",
+            "点|dian3",
+            "所以|suo3 yi3",
+            "应该|ying1 gai1",
+            "这样|zhe4 yang4",
+            "念|nian4"
+          ],
+          "spoken": "hao3 . pin1 yin1/shang4 mian5/mei2 you2/liang3/ge5/dian3 , suo2 yi3/ying1 gai1/zhe4 yang4/nian4",
+          "de": "Gut. Über dem Pinyin stehen keine zwei Punkte, also spricht man es so …",
+          "lit": "Gut. Auf dem Pinyin sind keine zwei Punkte, also sollte man es so lesen …",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好。这个字我不认识。",
+                "words": [
+                  "好|hao3",
+                  "这个|zhe4 ge5",
+                  "字|zi4",
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5"
+                ],
+                "spoken": "hao3 . zhe4 ge5/zi4/wo3/bu2/ren4 shi5 .",
+                "de": "Gut. Dieses Zeichen kenne ich nicht.",
+                "why": "Lena hat 鱼 selbst an die Tafel geschrieben."
+              },
+              {
+                "zh": "不，你们自己念吧。",
+                "words": [
+                  "不|bu4",
+                  "你们|ni3 men5",
+                  "自己|zi4 ji3",
+                  "念|nian4",
+                  "吧|ba5"
+                ],
+                "spoken": "bu4 , ni3 men5/zi4 ji3/nian4/ba5 .",
+                "de": "Nein, lest es selbst.",
+                "why": "Xiaodong hat sie gebeten, es vorzulesen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-08",
+          "who": "xue",
+          "zh": "不对，不对！鱼的发音里就有那个字母。",
+          "words": [
+            "不|bu4",
+            "对|dui4",
+            "不|bu4",
+            "对|dui4",
+            "鱼|yu2",
+            "的|de5",
+            "发音|fa1 yin1",
+            "里|li3",
+            "就|jiu4",
+            "有|you3",
+            "那个|na4 ge5",
+            "字母|zi4 mu3"
+          ],
+          "spoken": "bu2/dui4 , bu2/dui4 ! yu2/de5/fa1 yin1/li3/jiu4/you3/na4 ge5/zi4 mu3 .",
+          "de": "Falsch, falsch! In 鱼 steckt genau dieser Buchstabe.",
+          "lit": "Nicht richtig, nicht richtig! In der Aussprache von 鱼 gibt es genau diesen Buchstaben."
+        },
+        {
+          "id": "h5-cv09-09",
+          "who": "dong",
+          "zh": "老师也会念错！",
+          "words": [
+            "老师|lao3 shi1",
+            "也|ye3",
+            "会|hui4",
+            "念|nian4",
+            "错|cuo4"
+          ],
+          "spoken": "lao3 shi1/ye3/hui4/nian4/cuo4 !",
+          "de": "Sogar die Lehrerin liest falsch!",
+          "lit": "Auch die Lehrerin kann falsch lesen!"
+        },
+        {
+          "id": "h5-cv09-10",
+          "who": "lena",
+          "zh": "可是拼音上面真的没有两个点啊。",
+          "words": [
+            "可是|ke3 shi4",
+            "拼音|pin1 yin1",
+            "上面|shang4 mian4",
+            "真|zhen1",
+            "的|de5",
+            "没有|mei2 you3",
+            "两|liang3",
+            "个|ge4",
+            "点|dian3",
+            "啊|a5"
+          ],
+          "spoken": "ke3 shi4/pin1 yin1/shang4 mian5/zhen1/de5/mei2 you2/liang3/ge5/dian3/a5 .",
+          "de": "Aber über dem Pinyin stehen wirklich keine zwei Punkte.",
+          "lit": "Aber auf dem Pinyin gibt es wirklich keine zwei Punkte.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，我念得很好。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "念|nian4",
+                  "得|de5",
+                  "很|hen3",
+                  "好|hao3"
+                ],
+                "spoken": "dui4 , wo3/nian4/de5/hen2/hao3 .",
+                "de": "Stimmt, ich lese sehr gut.",
+                "why": "Die Kinder sagen gerade, dass sie falsch gelesen hat."
+              },
+              {
+                "zh": "别说话，听我念。",
+                "words": [
+                  "别|bie2",
+                  "说话|shuo1 hua4",
+                  "听|ting1",
+                  "我|wo3",
+                  "念|nian4"
+                ],
+                "spoken": "bie2/shuo1 hua4 , ting1/wo3/nian4 .",
+                "de": "Ruhe, hört mir zu.",
+                "why": "Lena will verstehen, warum sie falsch liegt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-11",
+          "who": "xue",
+          "zh": "我们很小的时候就学过：在有的字母后面，这两个点不写，可是念的时候还要念出来。",
+          "words": [
+            "我们|wo3 men5",
+            "很|hen3",
+            "小|xiao3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "就|jiu4",
+            "学|xue2",
+            "过|guo5",
+            "在|zai4",
+            "有的|you3 de5",
+            "字母|zi4 mu3",
+            "后面|hou4 mian4",
+            "这|zhe4",
+            "两|liang3",
+            "个|ge4",
+            "点|dian3",
+            "不|bu4",
+            "写|xie3",
+            "可是|ke3 shi4",
+            "念|nian4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "还|hai2",
+            "要|yao4",
+            "念|nian4",
+            "出来|chu1 lai2"
+          ],
+          "spoken": "wo3 men5/hen2/xiao3/de5/shi2 hou5/jiu4/xue2/guo5 : zai4/you3 de5/zi4 mu3/hou4 mian5 , zhe4/liang3/ge5/dian3/bu4/xie3 , ke3 shi4/nian4/de5/shi2 hou5/hai2/yao4/nian4/chu1 lai5 .",
+          "de": "Das haben wir schon als ganz Kleine gelernt: Hinter manchen Buchstaben schreibt man die zwei Punkte nicht, aber beim Lesen spricht man sie trotzdem.",
+          "lit": "Wir haben es gelernt, als wir sehr klein waren: Hinter manchen Buchstaben schreibt man diese zwei Punkte nicht, aber beim Lesen muss man sie trotzdem aussprechen."
+        },
+        {
+          "id": "h5-cv09-12",
+          "who": "dong",
+          "zh": "比如“去”“学”，还有“句子”的“句”，都是这样。",
+          "words": [
+            "比如|bi3 ru2",
+            "去|qu4",
+            "学|xue2",
+            "还|hai2",
+            "有|you3",
+            "句子|ju4 zi5",
+            "的|de5",
+            "句|ju4",
+            "都|dou1",
+            "是|shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "bi3 ru2/qu4/xue2 , hai2/you3/ju4 zi5/de5/ju4 , dou1/shi4/zhe4 yang4 .",
+          "de": "Zum Beispiel 去, 学 und 句 aus 句子, die gehen alle so.",
+          "lit": "Zum Beispiel 去, 学 und noch das 句 von 句子, alle sind so."
+        },
+        {
+          "id": "h5-cv09-13",
+          "who": "lena",
+          "zh": "啊，对！我刚才是用德语的习惯念拼音的。",
+          "words": [
+            "啊|a1",
+            "对|dui4",
+            "我|wo3",
+            "刚才|gang1 cai2",
+            "是|shi4",
+            "用|yong4",
+            "德语|de2 yu3",
+            "的|de5",
+            "习惯|xi2 guan4",
+            "念|nian4",
+            "拼音|pin1 yin1",
+            "的|de5"
+          ],
+          "spoken": "a1 , dui4 ! wo3/gang1 cai2/shi4/yong4/de2 yu3/de5/xi2 guan4/nian4/pin1 yin1/de5 .",
+          "de": "Ach ja, stimmt! Ich habe das Pinyin eben gelesen, wie man im Deutschen liest.",
+          "lit": "Ah, richtig! Ich habe eben das Pinyin mit der Gewohnheit des Deutschen gelesen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "啊，对！我刚才没有看黑板。",
+                "words": [
+                  "啊|a1",
+                  "对|dui4",
+                  "我|wo3",
+                  "刚才|gang1 cai2",
+                  "没有|mei2 you3",
+                  "看|kan4",
+                  "黑板|hei1 ban3"
+                ],
+                "spoken": "a1 , dui4 ! wo3/gang1 cai2/mei2 you3/kan4/hei1 ban3 .",
+                "de": "Ach ja! Ich habe eben nicht auf die Tafel geschaut.",
+                "why": "Sie hat auf die Tafel geschaut, aber falsch gelesen."
+              },
+              {
+                "zh": "不对，我念得没有错。",
+                "words": [
+                  "不|bu4",
+                  "对|dui4",
+                  "我|wo3",
+                  "念|nian4",
+                  "得|de5",
+                  "没有|mei2 you3",
+                  "错|cuo4"
+                ],
+                "spoken": "bu2/dui4 , wo3/nian4/de5/mei2 you3/cuo4 .",
+                "de": "Nein, ich habe nicht falsch gelesen.",
+                "why": "Die Kinder haben recht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-14",
+          "who": "dong",
+          "zh": "老师，那我们教您拼音，您教我们德语。",
+          "words": [
+            "老师|lao3 shi1",
+            "那|na4",
+            "我们|wo3 men5",
+            "教|jiao1",
+            "您|nin2",
+            "拼音|pin1 yin1",
+            "您|nin2",
+            "教|jiao1",
+            "我们|wo3 men5",
+            "德语|de2 yu3"
+          ],
+          "spoken": "lao3 shi1 , na4/wo3 men5/jiao1/nin2/pin1 yin1 , nin2/jiao1/wo3 men5/de2 yu3 .",
+          "de": "Dann bringen wir Ihnen Pinyin bei, und Sie uns Deutsch.",
+          "lit": "Lehrerin, dann lehren wir Sie Pinyin, Sie lehren uns Deutsch."
+        },
+        {
+          "id": "h5-cv09-15",
+          "who": "lena",
+          "zh": "好主意！你们都是我的小老师。",
+          "words": [
+            "好|hao3",
+            "主意|zhu3 yi5",
+            "你们|ni3 men5",
+            "都|dou1",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "小|xiao3",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "hao2/zhu3 yi5 ! ni3 men5/dou1/shi4/wo3/de5/xiao2/lao3 shi1 .",
+          "de": "Gute Idee! Ihr seid alle meine kleinen Lehrer.",
+          "lit": "Gute Idee! Ihr seid alle meine kleinen Lehrer.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，老师不用学拼音。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "老师|lao3 shi1",
+                  "不用|bu2 yong4",
+                  "学|xue2",
+                  "拼音|pin1 yin1"
+                ],
+                "spoken": "bu4 xing2 , lao3 shi1/bu2 yong4/xue2/pin1 yin1 .",
+                "de": "Nein, eine Lehrerin muss kein Pinyin lernen.",
+                "why": "Sie hat gerade selbst gemerkt, dass sie etwas lernen kann."
+              },
+              {
+                "zh": "好主意！那你们以后不用学德语了。",
+                "words": [
+                  "好|hao3",
+                  "主意|zhu3 yi5",
+                  "那|na4",
+                  "你们|ni3 men5",
+                  "以后|yi3 hou4",
+                  "不用|bu2 yong4",
+                  "学|xue2",
+                  "德语|de2 yu3",
+                  "了|le5"
+                ],
+                "spoken": "hao2/zhu3 yi5 ! na4/ni3 men5/yi3 hou4/bu2 yong4/xue2/de2 yu3/le5 .",
+                "de": "Gute Idee! Dann braucht ihr kein Deutsch mehr zu lernen.",
+                "why": "Sie wollen ja tauschen: Pinyin gegen Deutsch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-16",
+          "who": "xue",
+          "zh": "那这个字母，我们就叫它“鱼”吧！",
+          "words": [
+            "那|na4",
+            "这个|zhe4 ge5",
+            "字母|zi4 mu3",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "叫|jiao4",
+            "它|ta1",
+            "鱼|yu2",
+            "吧|ba5"
+          ],
+          "spoken": "na4/zhe4 ge5/zi4 mu3 , wo3 men5/jiu4/jiao4/ta1/yu2/ba5 !",
+          "de": "Dann nennen wir den Buchstaben einfach 鱼!",
+          "lit": "Dann nennen wir diesen Buchstaben 鱼!"
+        },
+        {
+          "id": "h5-cv09-17",
+          "who": "lena",
+          "zh": "好！以后谁忘了它的发音，我就说：“鱼！”",
+          "words": [
+            "好|hao3",
+            "以后|yi3 hou4",
+            "谁|shei2",
+            "忘|wang4",
+            "了|le5",
+            "它|ta1",
+            "的|de5",
+            "发音|fa1 yin1",
+            "我|wo3",
+            "就|jiu4",
+            "说|shuo1",
+            "鱼|yu2"
+          ],
+          "spoken": "hao3 ! yi3 hou4/shei2/wang4/le5/ta1/de5/fa1 yin1 , wo3/jiu4/shuo1 : yu2 !",
+          "de": "Gut! Wenn ab jetzt jemand vergisst, wie er klingt, sage ich: „鱼!“",
+          "lit": "Gut! Wenn später jemand seine Aussprache vergessen hat, sage ich: „鱼!“",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好！以后谁忘了它的发音，谁就回家。",
+                "words": [
+                  "好|hao3",
+                  "以后|yi3 hou4",
+                  "谁|shei2",
+                  "忘|wang4",
+                  "了|le5",
+                  "它|ta1",
+                  "的|de5",
+                  "发音|fa1 yin1",
+                  "谁|shei2",
+                  "就|jiu4",
+                  "回|hui2",
+                  "家|jia1"
+                ],
+                "spoken": "hao3 ! yi3 hou4/shei2/wang4/le5/ta1/de5/fa1 yin1 , shei2/jiu4/hui2/jia1 .",
+                "de": "Gut! Wer ab jetzt vergisst, wie er klingt, geht nach Hause.",
+                "why": "So streng ist Lena nicht."
+              },
+              {
+                "zh": "不行，这个字母叫别的名字。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "这个|zhe4 ge5",
+                  "字母|zi4 mu3",
+                  "叫|jiao4",
+                  "别的|bie2 de5",
+                  "名字|ming2 zi5"
+                ],
+                "spoken": "bu4 xing2 , zhe4 ge5/zi4 mu3/jiao4/bie2 de5/ming2 zi5 .",
+                "de": "Nein, der Buchstabe heißt anders.",
+                "why": "Der Name hilft den Kindern beim Merken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv09-18",
+          "who": "dong",
+          "zh": "鱼！鱼！大家一起念：“鱼！”",
+          "words": [
+            "鱼|yu2",
+            "鱼|yu2",
+            "大家|da4 jia1",
+            "一起|yi4 qi3",
+            "念|nian4",
+            "鱼|yu2"
+          ],
+          "spoken": "yu2 ! yu2 ! da4 jia1/yi4 qi3/nian4 : yu2 !",
+          "de": "Ü! Ü! Alle zusammen: „鱼!“",
+          "lit": "Fisch! Fisch! Alle lesen zusammen: „鱼!“"
+        },
+        {
+          "id": "h5-cv09-19",
+          "who": "lena",
+          "zh": "念得真好！下课以前，我们再反复练几遍。",
+          "words": [
+            "念|nian4",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3",
+            "下课|xia4 ke4",
+            "以前|yi3 qian2",
+            "我们|wo3 men5",
+            "再|zai4",
+            "反复|fan3 fu4",
+            "练|lian4",
+            "几|ji3",
+            "遍|bian4"
+          ],
+          "spoken": "nian4/de5/zhen1/hao3 ! xia4 ke4/yi3 qian2 , wo3 men5/zai4/fan3 fu4/lian4/ji3/bian4 .",
+          "de": "Das klingt sehr gut! Vor dem Ende der Stunde üben wir es noch ein paar Mal.",
+          "lit": "Sehr gut gelesen! Bevor der Unterricht endet, üben wir noch mehrmals ein paar Durchgänge.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "念得真好！那我们下次不学了。",
+                "words": [
+                  "念|nian4",
+                  "得|de5",
+                  "真|zhen1",
+                  "好|hao3",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "下|xia4",
+                  "次|ci4",
+                  "不|bu4",
+                  "学|xue2",
+                  "了|le5"
+                ],
+                "spoken": "nian4/de5/zhen1/hao3 ! na4/wo3 men5/xia4/ci4/bu4/xue2/le5 .",
+                "de": "Sehr gut! Dann lernen wir es nächstes Mal nicht.",
+                "why": "Üben hilft, es sich zu merken."
+              },
+              {
+                "zh": "念得不好，大家都错了。",
+                "words": [
+                  "念|nian4",
+                  "得|de5",
+                  "不|bu4",
+                  "好|hao3",
+                  "大家|da4 jia1",
+                  "都|dou1",
+                  "错|cuo4",
+                  "了|le5"
+                ],
+                "spoken": "nian4/de5/bu4/hao3 , da4 jia1/dou1/cuo4/le5 .",
+                "de": "Schlecht, alle lagen falsch.",
+                "why": "Die Kinder haben es richtig gesagt."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welchen Buchstaben übt Lena?",
+          "options": [
+            "den mit den zwei Punkten oben",
+            "den ersten Buchstaben des Alphabets",
+            "einen Buchstaben, den es nur im Deutschen gibt"
+          ],
+          "answer": 0,
+          "at": "h5-cv09-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv09-02",
+          "q": {
+            "id": "h5-cv09-q1",
+            "zh": "孩子们在哪儿见过这个字母？",
+            "words": [
+              "孩子|hai2 zi5",
+              "们|men5",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "见|jian4",
+              "过|guo5",
+              "这个|zhe4 ge5",
+              "字母|zi4 mu3"
+            ],
+            "spoken": "hai2 zi5/men5/zai4/na3 r5/jian4/guo5/zhe4 ge5/zi4 mu3 ?",
+            "de": "Wo haben die Kinder diesen Buchstaben schon gesehen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv09-q1a",
+              "zh": "在拼音里。",
+              "words": [
+                "在|zai4",
+                "拼音|pin1 yin1",
+                "里|li3"
+              ],
+              "spoken": "zai4/pin1 yin1/li3 .",
+              "de": "Im Pinyin."
+            },
+            {
+              "id": "h5-cv09-q1b",
+              "zh": "在德语教材里。",
+              "words": [
+                "在|zai4",
+                "德语|de2 yu3",
+                "教材|jiao4 cai2",
+                "里|li3"
+              ],
+              "spoken": "zai4/de2 yu3/jiao4 cai2/li3 .",
+              "de": "In einem Deutschbuch."
+            },
+            {
+              "id": "h5-cv09-q1c",
+              "zh": "在黑板上。",
+              "words": [
+                "在|zai4",
+                "黑板|hei1 ban3",
+                "上|shang4"
+              ],
+              "spoken": "zai4/hei1 ban3/shang4 .",
+              "de": "An der Tafel."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv09-03",
+          "gap": 6,
+          "wrong": [
+            "字母|zi4 mu3",
+            "语文|yu3 wen2"
+          ]
+        },
+        {
+          "q": "Was schreibt Lena an die Tafel?",
+          "options": [
+            "das Zeichen 鱼 mit seinem Pinyin",
+            "ein deutsches Wort",
+            "die Namen der Kinder"
+          ],
+          "answer": 0,
+          "at": "h5-cv09-05"
+        },
+        {
+          "q": "Welche Beispiele nennt Xiaodong?",
+          "options": [
+            "去, 学 und 句",
+            "女 und 女儿",
+            "鱼 und 字母"
+          ],
+          "answer": 0,
+          "at": "h5-cv09-12"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv09-07",
+          "at": "h5-cv09-13",
+          "q": {
+            "id": "h5-cv09-q2",
+            "zh": "丽娜为什么念错了？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "念|nian4",
+              "错|cuo4",
+              "了|le5"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/nian4/cuo4/le5 ?",
+            "de": "Warum hat Lena falsch gelesen?"
+          },
+          "options": [
+            {
+              "id": "h5-cv09-q2a",
+              "zh": "她用德语的习惯念拼音。",
+              "words": [
+                "她|ta1",
+                "用|yong4",
+                "德语|de2 yu3",
+                "的|de5",
+                "习惯|xi2 guan4",
+                "念|nian4",
+                "拼音|pin1 yin1"
+              ],
+              "spoken": "ta1/yong4/de2 yu3/de5/xi2 guan4/nian4/pin1 yin1 .",
+              "de": "Sie hat das Pinyin gelesen, wie man im Deutschen liest."
+            },
+            {
+              "id": "h5-cv09-q2b",
+              "zh": "她不认识这个字。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "认识|ren4 shi5",
+                "这个|zhe4 ge5",
+                "字|zi4"
+              ],
+              "spoken": "ta1/bu2/ren4 shi5/zhe4 ge5/zi4 .",
+              "de": "Sie kennt das Zeichen nicht."
+            },
+            {
+              "id": "h5-cv09-q2c",
+              "zh": "她没有看黑板。",
+              "words": [
+                "她|ta1",
+                "没有|mei2 you3",
+                "看|kan4",
+                "黑板|hei1 ban3"
+              ],
+              "spoken": "ta1/mei2 you3/kan4/hei1 ban3 .",
+              "de": "Sie hat nicht auf die Tafel geschaut."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv09-02",
+            "h5-cv09-08",
+            "h5-cv09-12",
+            "h5-cv09-16"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h5-cv09-14"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv09-16",
+          "q": {
+            "id": "h5-cv09-q3",
+            "zh": "孩子们叫这个字母什么？",
+            "words": [
+              "孩子|hai2 zi5",
+              "们|men5",
+              "叫|jiao4",
+              "这个|zhe4 ge5",
+              "字母|zi4 mu3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hai2 zi5/men5/jiao4/zhe4 ge5/zi4 mu3/shen2 me5 ?",
+            "de": "Wie nennen die Kinder diesen Buchstaben?"
+          },
+          "options": [
+            {
+              "id": "h5-cv09-q3a",
+              "zh": "叫它“鱼”。",
+              "words": [
+                "叫|jiao4",
+                "它|ta1",
+                "鱼|yu2"
+              ],
+              "spoken": "jiao4/ta1/yu2 .",
+              "de": "Sie nennen ihn 鱼."
+            },
+            {
+              "id": "h5-cv09-q3b",
+              "zh": "叫它“女”。",
+              "words": [
+                "叫|jiao4",
+                "它|ta1",
+                "女|nv3"
+              ],
+              "spoken": "jiao4/ta1/nv3 .",
+              "de": "Sie nennen ihn 女."
+            },
+            {
+              "id": "h5-cv09-q3c",
+              "zh": "叫它“小老师”。",
+              "words": [
+                "叫|jiao4",
+                "它|ta1",
+                "小|xiao3",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "jiao4/ta1/xiao2/lao3 shi1 .",
+              "de": "Sie nennen ihn „kleiner Lehrer“."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "字母|zi4 mu3",
+            "拼音|pin1 yin1",
+            "发音|fa1 yin1",
+            "念|nian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
