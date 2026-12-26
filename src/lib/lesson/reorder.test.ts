@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { dropIndex, moved, type Box, glideResponse } from './reorder'
+import { dropIndex, flungToward, glideResponse, isTap, moved, releaseVelocity, type Box } from './reorder'
 
 // zwei Zeilen: drei Bausteine oben (y 0–50), einer darunter (y 60–110)
 const box = (left: number, top: number): Box => ({ left, top, width: 50, height: 50 })
@@ -57,5 +57,42 @@ describe('Gleitdauer der Bausteine', () => {
     expect(glideResponse(10)).toBe(0.3)
     expect(glideResponse(200)).toBe(0.34)
     expect(glideResponse(2000)).toBe(0.42)
+  })
+})
+
+describe('Antippen und Schnipsen', () => {
+  it('zählt Wackeln und kurzes Rutschen als Tipp', () => {
+    expect(isTap(0, 120)).toBe(true)
+    expect(isTap(18, 300)).toBe(true)
+    expect(isTap(30, 200)).toBe(false)
+    expect(isTap(10, 800)).toBe(false)
+  })
+
+  it('misst die Geschwindigkeit über die letzten Punkte', () => {
+    const samples = [
+      { t: 0, x: 0, y: 0 },
+      { t: 100, x: 0, y: 0 },
+      { t: 140, x: 0, y: -20 },
+      { t: 180, x: 10, y: -60 },
+    ]
+    const v = releaseVelocity(samples)
+    expect(v.vx).toBeCloseTo(10 / 80)
+    expect(v.vy).toBeCloseTo(-60 / 80)
+    expect(releaseVelocity([])).toEqual({ vx: 0, vy: 0 })
+    expect(releaseVelocity([{ t: 5, x: 1, y: 1 }])).toEqual({ vx: 0, vy: 0 })
+  })
+
+  it('erkennt ein Schnipsen auf das Feld zu, auch vom Rand aus', () => {
+    // Feld oben, Baustein rechts darunter
+    const field: Box = { left: 0, top: 0, width: 300, height: 60 }
+    const tile = { x: 280, y: 200 }
+    expect(flungToward({ vx: 0, vy: -0.8 }, tile, field)).toBe(true)
+    expect(flungToward({ vx: -0.3, vy: -0.6 }, tile, field)).toBe(true)
+    // zu langsam, zur Seite oder weg vom Feld
+    expect(flungToward({ vx: 0, vy: -0.2 }, tile, field)).toBe(false)
+    expect(flungToward({ vx: -0.8, vy: 0 }, tile, field)).toBe(false)
+    expect(flungToward({ vx: 0, vy: 0.8 }, tile, field)).toBe(false)
+    // schon im Feld
+    expect(flungToward({ vx: 0, vy: -0.8 }, { x: 100, y: 30 }, field)).toBe(false)
   })
 })

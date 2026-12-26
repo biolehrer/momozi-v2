@@ -16,6 +16,7 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/hsk<N>/exam.json` | Aufgaben für den Abschlusstest im Format der HSK-Prüfung |
 | `content/hsk<N>/word-parts.json` | Zerlegung mehrsilbiger Wörter für die Karte „Neues Wort“ (你好 → 你 du + 好 gut) |
 | `content/hsk<N>/word-usage.json` | Gebrauch von Wörtern und Gruppen mit gleicher deutscher Bedeutung (对不起/不好意思) |
+| `content/hsk<N>/word-examples.json` | ein kurzer Beispielsatz je Wort für die Karte „Neues Wort“, dazu Sätze zu weiteren Bedeutungen |
 | `content/hsk<N>/word-meanings.json` | Geschärfte Bedeutungen für Wörter einer Gruppe, die sonst gleich übersetzt wären |
 | `content/hsk<N>/recap.json` | Abschluss jeder Einheit: Zeichen der Einheit und „Das kannst du jetzt“ |
 | `content/hsk<N>/bausteine.json` | Bausteine der Zeichen, die eine Einheit schreiben lässt (ab HSK 2) |
@@ -535,6 +536,27 @@ Den Kurzhinweis (`src/components/UsageCue.svelte`) zeigen alle Karten, die die B
 
 Ob Gebrauch und Lagen stimmen, prüft der Mensch; echte Zweifelsfälle gehen an die Kursleitung.
 
+## word-examples.json
+
+Je Wort ein kurzer Beispielsatz für die Karte „Neues Wort“ im Lernpfad (Typen: `src/lib/word-examples.ts`, Anzeige: `src/components/lesson/WordIntro.svelte`, Prüfung: `scripts/content/example-rules.ts`). Der Satz zur obersten Bedeutung steht im Kasten unter der Bedeutung („Beispiel“, oder unter der Gebrauchszeile im Kasten „Gebrauch“, wenn diese keinen eigenen Satz hat), mit Pinyin wie die Sätze der Gebrauchszeilen und der Übersetzung leise darunter. Hat ein Wort deutlich verschiedene Bedeutungen, die man auf der Stufe braucht (爱 „lieben“ und „gern tun“, 会 „können“ und „werden“), zeigen bis zu zwei weitere Sätze sie mit ihrer Bedeutung beim Aufklappen von „Weitere Bedeutungen“, vor den übrigen Bedeutungen aus der Liste. Die Sätze sind nicht vertont.
+
+```json
+{ "level": 1, "reviewed": { "by": "Claude", "date": "2026-12-26" },
+  "examples": {
+    "爱|ai4": [
+      { "zh": "我爱我的家。", "de": "Ich liebe meine Familie.", "words": ["我|wo3", "爱|ai4", "我|wo3", "的|de5", "家|jia1"] },
+      { "sense": "gern (etwas tun)", "zh": "他爱喝茶。", "de": "Er trinkt gern Tee.", "words": ["他|ta1", "爱|ai4", "喝|he1", "茶|cha2"] } ] } }
+```
+
+- Ein Wort steht in der Datei der Stufe, deren Lernpfad es einführt (vorgezogene Wörter also bei der Lektion, die sie bringt). Namen bekommen keine Sätze.
+- Der erste Satz (ohne `sense`) zeigt die oberste Bedeutung, höchstens zwei weitere mit `sense` (kurze Bedeutung auf Deutsch, höchstens 40 Zeichen, ohne chinesische Zeichen). Hat die erste Gebrauchszeile des Wortes schon einen übersetzten Satz, gibt es hier nur Sätze mit `sense`.
+- Beim Aufklappen nennt die Karte auch die ersten zwei weiteren Bedeutungen der Wortliste (`x`), oft mit Kurzbeispiel: „frei haben (我今天休息 = ich habe heute frei)“. Zeigt ein Satz eine davon, heißt sein `sense` wie dort ohne Kurzbeispiel („frei haben“): Dann ersetzt der Satz den Eintrag, statt ihn zu wiederholen. Die Prüfung merkt es am Kurzbeispiel im Satz und an Bedeutungen, die Wort für Wort mit der anderen anfangen („da sein“ zu „da sein, am Leben sein“).
+- `zh`: höchstens 24 Zeichen, nur Schriftzeichen und chinesische Satzzeichen, am Ende 。？！. `de`: ganzer Satz, höchstens 90 Zeichen. `words`: die Zerlegung wie bei den Lernsätzen; sie legt die Lesung fest (还 hái oder huán), die Töne von 一, 不, 个 und den 3.-Ton-Sandhi rechnet die App wie in den Grammatiktexten (`src/lib/zh-text.ts`).
+- Der Satz nutzt nur Wörter, die man am Ende der Lektion kennt, die das Wort einführt: frühere und die neuen Wörter dieser Lektion (ihre Karten folgen gleich, der Satz steht übersetzt da), keine späteren. Er gleicht keinem Satz dieser Lektion: Die Karte soll die Übungen danach nicht vorwegnehmen. Kein Satz steht zweimal in der Datei.
+- Vollständigkeit: Jedes Wort, das der Pfad der Stufe einführt, hat einen Satz zur obersten Bedeutung, hier oder in seiner ersten Gebrauchszeile. Ausgenommen sind Namen und die allerersten Wörter des Pfads, solange man mit der eigenen Karte weniger als zehn Wörter kennt (dort ist jeder mögliche Satz ein Gruß aus Lektion 1).
+
+`npm run check:content` prüft all das (`scripts/content/example-rules.ts`). Ob ein Satz natürlich ist und die Bedeutung zeigt, prüft der Mensch.
+
 ## recap.json
 
 Wer die letzte Lektion einer Einheit schafft (der Abschlusstest zählt dabei nicht mit), sieht Momo das Zeichen der Einheit mit dem Pinsel schreiben und ihr Siegel stempeln (`src/lib/momo/brush.ts`, `src/components/momo/UnitBrush.svelte`). Danach folgt „Das kannst du jetzt“: 3–4 Dinge, die man nach der Einheit kann, jedes mit einem Satz zum Anhören, und wie viele Wörter und Zeichen die Einheit neu gebracht hat (`src/lib/recap.ts`). Die Siegel aller Einheiten stehen im Fenster der HSK-Stufe (`unitsDone` in `src/lib/progress.ts`), bewusst still, ohne Belohnung oder Vergleich mit anderen.
@@ -730,6 +752,7 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Zerlegung | `parts-rules.ts` | `word-parts.json` |
 | Gebrauch und Wortgruppen | `usage-rules.ts` | `word-usage.json` |
 | Bedeutungen mit Beispielen | `sense-rules.ts` | `senses` in `word-usage.json` |
+| Beispielsätze je Wort | `example-rules.ts` | `word-examples.json` |
 | Geschärfte Bedeutungen | `meaning-rules.ts` | `word-meanings.json` |
 | Abschluss der Einheiten | `recap-rules.ts` | `recap.json` |
 | Lernpfad (Bausteine) | `baustein-rules.ts`, `zerlegung.ts` | `bausteine.json` |

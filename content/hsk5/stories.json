@@ -21226,6 +21226,1561 @@
       }
     },
     {
+      "id": "h5-st29",
+      "title": "Die Liste",
+      "scene": "Früh am Montag schreibt Lena auf, was sie kann. Dann klingelt das Telefon.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st29-01",
+          "zh": "星期一早上六点，天还没亮，丽娜已经坐在桌子前面了。",
+          "words": [
+            "星期|xing1 qi1",
+            "一|yi1",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "天|tian1",
+            "还|hai2",
+            "没|mei2",
+            "亮|liang4",
+            "丽娜|li4 na4",
+            "已经|yi3 jing1",
+            "坐|zuo4",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "前面|qian2 mian4",
+            "了|le5"
+          ],
+          "spoken": "xing1 qi1/yi1/zao3 shang5/liu4/dian3 , tian1/hai2/mei2/liang4 , li4 na4/yi3 jing1/zuo4/zai4/zhuo1 zi5/qian2 mian5/le5 .",
+          "de": "Am Montag um sechs Uhr früh war es noch dunkel, doch Lena saß schon am Tisch.",
+          "lit": "Montagmorgen um sechs Uhr war der Himmel noch nicht hell, Lena saß schon vor dem Tisch."
+        },
+        {
+          "id": "h5-st29-02",
+          "zh": "她拿出一张白纸，在最上面写了一个问题：我会做什么？",
+          "words": [
+            "她|ta1",
+            "拿|na2",
+            "出|chu1",
+            "一|yi1",
+            "张|zhang1",
+            "白|bai2",
+            "纸|zhi3",
+            "在|zai4",
+            "最|zui4",
+            "上面|shang4 mian4",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "会|hui4",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ta1/na2/chu1/yi4/zhang1/bai2/zhi3 , zai4/zui4/shang4 mian5/xie3/le5/yi2/ge5/wen4 ti2 : wo3/hui4/zuo4/shen2 me5 ?",
+          "de": "Sie nahm ein weißes Blatt und schrieb ganz oben eine Frage hin: Was kann ich?",
+          "lit": "Sie nahm ein weißes Papier heraus und schrieb ganz oben eine Frage: Was kann ich tun?"
+        },
+        {
+          "id": "h5-st29-03",
+          "zh": "她先用德语写了几条，想了想，又用汉语重新写了一遍。",
+          "words": [
+            "她|ta1",
+            "先|xian1",
+            "用|yong4",
+            "德语|de2 yu3",
+            "写|xie3",
+            "了|le5",
+            "几|ji3",
+            "条|tiao2",
+            "想|xiang3",
+            "了|le5",
+            "想|xiang3",
+            "又|you4",
+            "用|yong4",
+            "汉语|han4 yu3",
+            "重新|chong2 xin1",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "遍|bian4"
+          ],
+          "spoken": "ta1/xian1/yong4/de2 yu2/xie3/le5/ji3/tiao2 , xiang3/le5/xiang3 , you4/yong4/han4 yu3/chong2 xin1/xie3/le5/yi2/bian4 .",
+          "de": "Zuerst schrieb sie ein paar Punkte auf Deutsch, dann überlegte sie und schrieb alles noch einmal auf Chinesisch.",
+          "lit": "Sie schrieb zuerst mit Deutsch ein paar Punkte, dachte nach und schrieb sie wieder mit Chinesisch neu einmal."
+        },
+        {
+          "id": "h5-st29-04",
+          "zh": "她想：这也是运用汉语的一个好机会。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "这|zhe4",
+            "也|ye3",
+            "是|shi4",
+            "运用|yun4 yong4",
+            "汉语|han4 yu3",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "机会|ji1 hui4"
+          ],
+          "spoken": "ta1/xiang3 : zhe4/ye3/shi4/yun4 yong4/han4 yu3/de5/yi2/ge5/hao3/ji1 hui4 .",
+          "de": "Sie dachte: Das ist auch eine gute Gelegenheit, Chinesisch anzuwenden.",
+          "lit": "Sie dachte: Das ist auch eine gute Gelegenheit, Chinesisch anzuwenden."
+        },
+        {
+          "id": "h5-st29-05",
+          "para": true,
+          "zh": "第一条写得很快：会说德语、汉语和英语。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "条|tiao2",
+            "写|xie3",
+            "得|de5",
+            "很|hen3",
+            "快|kuai4",
+            "会|hui4",
+            "说|shuo1",
+            "德语|de2 yu3",
+            "汉语|han4 yu3",
+            "和|he2",
+            "英语|ying1 yu3"
+          ],
+          "spoken": "di4/yi1/tiao2/xie3/de5/hen3/kuai4 : hui4/shuo1/de2 yu3 , han4 yu3/he2/ying1 yu3 .",
+          "de": "Der erste Punkt ging schnell: kann Deutsch, Chinesisch und Englisch.",
+          "lit": "Der erste Punkt wurde sehr schnell geschrieben: kann Deutsch, Chinesisch und Englisch sprechen."
+        },
+        {
+          "id": "h5-st29-06",
+          "zh": "第二条是：能把难的东西讲得简单。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "条|tiao2",
+            "是|shi4",
+            "能|neng2",
+            "把|ba3",
+            "难|nan2",
+            "的|de5",
+            "东西|dong1 xi5",
+            "讲|jiang3",
+            "得|de5",
+            "简单|jian3 dan1"
+          ],
+          "spoken": "di4/er4/tiao2/shi4 : neng2/ba3/nan2/de5/dong1 xi5/jiang3/de5/jian3 dan1 .",
+          "de": "Der zweite: kann Schwieriges einfach erklären.",
+          "lit": "Der zweite Punkt ist: kann schwierige Sachen einfach erklären."
+        },
+        {
+          "id": "h5-st29-07",
+          "zh": "写到第五条，她想到了云南山里的那些孩子。",
+          "words": [
+            "写|xie3",
+            "到|dao4",
+            "第|di4",
+            "五|wu3",
+            "条|tiao2",
+            "她|ta1",
+            "想|xiang3",
+            "到|dao4",
+            "了|le5",
+            "云南|yun2 nan2",
+            "山|shan1",
+            "里|li3",
+            "的|de5",
+            "那些|na4 xie1",
+            "孩子|hai2 zi5"
+          ],
+          "spoken": "xie3/dao4/di4/wu3/tiao2 , ta1/xiang3/dao4/le5/yun2 nan2/shan1/li5/de5/na4 xie1/hai2 zi5 .",
+          "de": "Beim fünften Punkt dachte sie an die Kinder in den Bergen von Yunnan.",
+          "lit": "Als sie bis zum fünften Punkt schrieb, dachte sie an jene Kinder in den Bergen von Yunnan."
+        },
+        {
+          "id": "h5-st29-08",
+          "zh": "上课的时候，他们的眼睛那么亮。那个用旧词典学德语的男孩子，每天下课都来问她问题。",
+          "words": [
+            "上课|shang4 ke4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "他们|ta1 men5",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "那么|na4 me5",
+            "亮|liang4",
+            "那个|na4 ge5",
+            "用|yong4",
+            "旧|jiu4",
+            "词典|ci2 dian3",
+            "学|xue2",
+            "德语|de2 yu3",
+            "的|de5",
+            "男|nan2",
+            "孩子|hai2 zi5",
+            "每|mei3",
+            "天|tian1",
+            "下课|xia4 ke4",
+            "都|dou1",
+            "来|lai2",
+            "问|wen4",
+            "她|ta1",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "shang4 ke4/de5/shi2 hou5 , ta1 men5/de5/yan3 jing5/na4 me5/liang4 . na4 ge5/yong4/jiu4/ci2 dian3/xue2/de2 yu3/de5/nan2/hai2 zi5 , mei3/tian1/xia4 ke4/dou1/lai2/wen4/ta1/wen4 ti2 .",
+          "de": "Im Unterricht hatten ihre Augen so geleuchtet. Der Junge, der mit einem alten Wörterbuch Deutsch lernte, war jeden Tag nach der Stunde mit Fragen zu ihr gekommen.",
+          "lit": "Beim Unterricht waren ihre Augen so hell. Jener Junge, der mit einem alten Wörterbuch Deutsch lernte, kam jeden Tag nach dem Unterricht, um ihr Fragen zu stellen."
+        },
+        {
+          "id": "h5-st29-09",
+          "zh": "她意识到，那一个星期是她今年最开心的时候。",
+          "words": [
+            "她|ta1",
+            "意识|yi4 shi2",
+            "到|dao4",
+            "那|na4",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "是|shi4",
+            "她|ta1",
+            "今年|jin1 nian2",
+            "最|zui4",
+            "开心|kai1 xin1",
+            "的|de5",
+            "时候|shi2 hou5"
+          ],
+          "spoken": "ta1/yi4 shi2/dao4 , na4/yi2/ge5/xing1 qi1/shi4/ta1/jin1 nian2/zui4/kai1 xin1/de5/shi2 hou5 .",
+          "de": "Ihr wurde klar, dass jene Woche die schönste Zeit ihres Jahres gewesen war.",
+          "lit": "Sie wurde sich bewusst, jene eine Woche war ihre glücklichste Zeit dieses Jahr."
+        },
+        {
+          "id": "h5-st29-10",
+          "zh": "于是她写下：喜欢给孩子上课。",
+          "words": [
+            "于是|yu2 shi4",
+            "她|ta1",
+            "写|xie3",
+            "下|xia4",
+            "喜欢|xi3 huan5",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "上课|shang4 ke4"
+          ],
+          "spoken": "yu2 shi4/ta1/xie3/xia4 : xi3 huan5/gei3/hai2 zi5/shang4 ke4 .",
+          "de": "Also schrieb sie: unterrichtet gern Kinder.",
+          "lit": "Daraufhin schrieb sie hin: mag es, Kindern Unterricht zu geben."
+        },
+        {
+          "id": "h5-st29-11",
+          "para": true,
+          "zh": "七点，欣怡起床了。她拿起这张纸看了看，突然笑了起来。",
+          "words": [
+            "七|qi1",
+            "点|dian3",
+            "欣怡|xin1 yi2",
+            "起床|qi3 chuang2",
+            "了|le5",
+            "她|ta1",
+            "拿|na2",
+            "起|qi3",
+            "这|zhe4",
+            "张|zhang1",
+            "纸|zhi3",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "突然|tu1 ran2",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "qi1/dian3 , xin1 yi2/qi3 chuang2/le5 . ta1/na2/qi3/zhe4/zhang1/zhi3/kan4/le5/kan4 , tu1 ran2/xiao4/le5/qi3 lai5 .",
+          "de": "Um sieben stand Xinyi auf. Sie nahm das Blatt, sah es sich an und musste plötzlich lachen.",
+          "lit": "Um sieben Uhr stand Xinyi auf. Sie nahm dieses Papier hoch, schaute es an und fing plötzlich an zu lachen."
+        },
+        {
+          "id": "h5-st29-12",
+          "zh": "你把“进步”的“步”写错了，下面多了一点。",
+          "words": [
+            "你|ni3",
+            "把|ba3",
+            "进步|jin4 bu4",
+            "的|de5",
+            "步|bu4",
+            "写|xie3",
+            "错|cuo4",
+            "了|le5",
+            "下面|xia4 mian4",
+            "多|duo1",
+            "了|le5",
+            "一|yi1",
+            "点|dian3"
+          ],
+          "spoken": "ni2/ba3/jin4 bu4/de5/bu4/xie3/cuo4/le5 , xia4 mian5/duo1/le5/yi1/dian3 .",
+          "de": "Du hast das 步 in 进步 falsch geschrieben, unten ist ein Punkt zu viel.",
+          "lit": "Du hast das „bù“ von „jìnbù“ falsch geschrieben, unten ist ein Punkt mehr."
+        },
+        {
+          "id": "h5-st29-13",
+          "zh": "丽娜一看，真的是。她笑着说：那第十一条就写：会写错字。",
+          "words": [
+            "丽娜|li4 na4",
+            "一|yi1",
+            "看|kan4",
+            "真|zhen1",
+            "的|de5",
+            "是|shi4",
+            "她|ta1",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "那|na4",
+            "第|di4",
+            "十|shi2",
+            "一|yi1",
+            "条|tiao2",
+            "就|jiu4",
+            "写|xie3",
+            "会|hui4",
+            "写|xie3",
+            "错|cuo4",
+            "字|zi4"
+          ],
+          "spoken": "li4 na4/yi2/kan4 , zhen1/de5/shi4 . ta1/xiao4/zhe5/shuo1 : na4/di4/shi2/yi1/tiao2/jiu4/xie3 : hui4/xie3/cuo4/zi4 .",
+          "de": "Lena sah hin, es stimmte. Lachend sagte sie: Dann schreibe ich als elften Punkt: kann Zeichen falsch schreiben.",
+          "lit": "Lena schaute, es war wirklich so. Sie sagte lachend: Dann schreibt man als elften Punkt: kann falsche Zeichen schreiben."
+        },
+        {
+          "id": "h5-st29-14",
+          "zh": "欣怡说：写错没关系。这张纸简直是一张地图，能告诉你往哪儿走。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "写|xie3",
+            "错|cuo4",
+            "没关系|mei2 guan1 xi5",
+            "这|zhe4",
+            "张|zhang1",
+            "纸|zhi3",
+            "简直|jian3 zhi2",
+            "是|shi4",
+            "一|yi1",
+            "张|zhang1",
+            "地图|di4 tu2",
+            "能|neng2",
+            "告诉|gao4 su5",
+            "你|ni3",
+            "往|wang3",
+            "哪儿|na3 r5",
+            "走|zou3"
+          ],
+          "spoken": "xin1 yi2/shuo1 : xie3/cuo4/mei2 guan1 xi5 . zhe4/zhang1/zhi2/jian3 zhi2/shi4/yi4/zhang1/di4 tu2 , neng2/gao4 su5/ni2/wang2/na2 r5/zou3 .",
+          "de": "Xinyi sagte: Falsch geschrieben macht nichts. Das Blatt ist ja geradezu eine Landkarte, es zeigt dir, wohin du gehen kannst.",
+          "lit": "Xinyi sagte: Falsch schreiben macht nichts. Dieses Papier ist geradezu eine Landkarte, es kann dir sagen, wohin du gehst."
+        },
+        {
+          "id": "h5-st29-15",
+          "para": true,
+          "zh": "八点多，丽娜的手机响了，是出版社的小常。",
+          "words": [
+            "八|ba1",
+            "点|dian3",
+            "多|duo1",
+            "丽娜|li4 na4",
+            "的|de5",
+            "手机|shou3 ji1",
+            "响|xiang3",
+            "了|le5",
+            "是|shi4",
+            "出版社|chu1 ban3 she4",
+            "的|de5",
+            "小|xiao3",
+            "常|chang2"
+          ],
+          "spoken": "ba1/dian3/duo1 , li4 na4/de5/shou3 ji1/xiang3/le5 , shi4/chu1 ban3 she4/de5/xiao3/chang2 .",
+          "de": "Kurz nach acht klingelte Lenas Handy, es war Xiao Chang aus dem Verlag.",
+          "lit": "Nach acht Uhr klingelte Lenas Handy, es war Xiao Chang vom Verlag."
+        },
+        {
+          "id": "h5-st29-16",
+          "zh": "小常说：江主任请你下午三点去她的办公室，她有重要的事要同你谈。",
+          "words": [
+            "小|xiao3",
+            "常|chang2",
+            "说|shuo1",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "请|qing3",
+            "你|ni3",
+            "下午|xia4 wu3",
+            "三|san1",
+            "点|dian3",
+            "去|qu4",
+            "她|ta1",
+            "的|de5",
+            "办公室|ban4 gong1 shi4",
+            "她|ta1",
+            "有|you3",
+            "重要|zhong4 yao4",
+            "的|de5",
+            "事|shi4",
+            "要|yao4",
+            "同|tong2",
+            "你|ni3",
+            "谈|tan2"
+          ],
+          "spoken": "xiao3/chang2/shuo1 : jiang1/zhu3 ren4/qing2/ni3/xia4 wu3/san1/dian3/qu4/ta1/de5/ban4 gong1 shi4 , ta1/you3/zhong4 yao4/de5/shi4/yao4/tong2/ni3/tan2 .",
+          "de": "Xiao Chang sagte: Frau Jiang bittet dich, heute Nachmittag um drei in ihr Büro zu kommen, sie hat etwas Wichtiges mit dir zu besprechen.",
+          "lit": "Xiao Chang sagte: Leiterin Jiang bittet dich, nachmittags um drei Uhr in ihr Büro zu gehen, sie hat eine wichtige Sache, die sie mit dir besprechen will."
+        },
+        {
+          "id": "h5-st29-17",
+          "zh": "丽娜问是什么事，小常只说：是好事，你来了就知道了。",
+          "words": [
+            "丽娜|li4 na4",
+            "问|wen4",
+            "是|shi4",
+            "什么|shen2 me5",
+            "事|shi4",
+            "小|xiao3",
+            "常|chang2",
+            "只|zhi3",
+            "说|shuo1",
+            "是|shi4",
+            "好|hao3",
+            "事|shi4",
+            "你|ni3",
+            "来|lai2",
+            "了|le5",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/wen4/shi4/shen2 me5/shi4 , xiao3/chang2/zhi3/shuo1 : shi4/hao3/shi4 , ni3/lai2/le5/jiu4/zhi1 dao4/le5 .",
+          "de": "Lena fragte, worum es gehe, aber Xiao Chang sagte nur: Etwas Gutes, du wirst schon sehen.",
+          "lit": "Lena fragte, was für eine Sache, Xiao Chang sagte nur: Es ist eine gute Sache, wenn du kommst, weißt du es."
+        },
+        {
+          "id": "h5-st29-18",
+          "zh": "挂了电话，丽娜把那张纸放进了包里。",
+          "words": [
+            "挂|gua4",
+            "了|le5",
+            "电话|dian4 hua4",
+            "丽娜|li4 na4",
+            "把|ba3",
+            "那|na4",
+            "张|zhang1",
+            "纸|zhi3",
+            "放|fang4",
+            "进|jin4",
+            "了|le5",
+            "包|bao1",
+            "里|li3"
+          ],
+          "spoken": "gua4/le5/dian4 hua4 , li4 na4/ba3/na4/zhang1/zhi3/fang4/jin4/le5/bao1/li5 .",
+          "de": "Nach dem Anruf steckte Lena das Blatt in ihre Tasche.",
+          "lit": "Nachdem sie aufgelegt hatte, legte Lena jenes Papier in die Tasche."
+        },
+        {
+          "id": "h5-st29-19",
+          "zh": "她想：不管江主任说什么，这十条都是我自己的答案。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "不管|bu4 guan3",
+            "江|jiang1",
+            "主任|zhu3 ren4",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "这|zhe4",
+            "十|shi2",
+            "条|tiao2",
+            "都|dou1",
+            "是|shi4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "的|de5",
+            "答案|da2 an4"
+          ],
+          "spoken": "ta1/xiang3 : bu4 guan3/jiang1/zhu3 ren4/shuo1/shen2 me5 , zhe4/shi2/tiao2/dou1/shi4/wo3/zi4 ji3/de5/da2 an4 .",
+          "de": "Sie dachte: Egal, was Frau Jiang sagt, diese zehn Punkte sind meine eigene Antwort.",
+          "lit": "Sie dachte: Egal, was Leiterin Jiang sagt, diese zehn Punkte sind alle meine eigene Antwort."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann setzte sich Lena an den Tisch?",
+          "options": [
+            "am Montag um sechs Uhr früh, als es noch dunkel war",
+            "am Sonntagabend nach dem Essen",
+            "um drei Uhr nachmittags"
+          ],
+          "answer": 0,
+          "at": "h5-st29-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st29-02",
+          "q": {
+            "id": "h5-st29-q1",
+            "zh": "丽娜在纸的最上面写了什么问题？",
+            "words": [
+              "丽娜|li4 na4",
+              "在|zai4",
+              "纸|zhi3",
+              "的|de5",
+              "最|zui4",
+              "上面|shang4 mian4",
+              "写|xie3",
+              "了|le5",
+              "什么|shen2 me5",
+              "问题|wen4 ti2"
+            ],
+            "spoken": "li4 na4/zai4/zhi3/de5/zui4/shang4 mian5/xie3/le5/shen2 me5/wen4 ti2 ?",
+            "de": "Welche Frage schrieb Lena ganz oben auf das Blatt?"
+          },
+          "options": [
+            {
+              "id": "h5-st29-q1a",
+              "zh": "我会做什么？",
+              "words": [
+                "我|wo3",
+                "会|hui4",
+                "做|zuo4",
+                "什么|shen2 me5"
+              ],
+              "spoken": "wo3/hui4/zuo4/shen2 me5 ?",
+              "de": "Was kann ich?"
+            },
+            {
+              "id": "h5-st29-q1b",
+              "zh": "我想去哪儿？",
+              "words": [
+                "我|wo3",
+                "想|xiang3",
+                "去|qu4",
+                "哪儿|na3 r5"
+              ],
+              "spoken": "wo2/xiang3/qu4/na3 r5 ?",
+              "de": "Wohin will ich?"
+            },
+            {
+              "id": "h5-st29-q1c",
+              "zh": "我能挣多少钱？",
+              "words": [
+                "我|wo3",
+                "能|neng2",
+                "挣|zheng4",
+                "多少|duo1 shao5",
+                "钱|qian2"
+              ],
+              "spoken": "wo3/neng2/zheng4/duo1 shao5/qian2 ?",
+              "de": "Wie viel kann ich verdienen?"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum schrieb Lena die Liste auf Chinesisch?",
+          "options": [
+            "um Chinesisch anzuwenden",
+            "weil Xinyi es so wollte",
+            "weil Frau Jiang sie lesen sollte"
+          ],
+          "answer": 0,
+          "at": "h5-st29-04",
+          "from": "h5-st29-03"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st29-04",
+          "gap": 5,
+          "wrong": [
+            "整体|zheng3 ti3",
+            "充分|chong1 fen4"
+          ]
+        },
+        {
+          "q": "Woran dachte Lena beim fünften Punkt?",
+          "options": [
+            "an die Kinder in den Bergen von Yunnan",
+            "an ihre Eltern in Hamburg",
+            "an Haorans Laden"
+          ],
+          "answer": 0,
+          "at": "h5-st29-07"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st29-11",
+          "at": "h5-st29-14",
+          "q": {
+            "id": "h5-st29-q2",
+            "zh": "欣怡为什么笑了？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "笑|xiao4",
+              "了|le5"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/xiao4/le5 ?",
+            "de": "Warum lachte Xinyi?"
+          },
+          "options": [
+            {
+              "id": "h5-st29-q2a",
+              "zh": "丽娜把“步”写错了。",
+              "words": [
+                "丽娜|li4 na4",
+                "把|ba3",
+                "步|bu4",
+                "写|xie3",
+                "错|cuo4",
+                "了|le5"
+              ],
+              "spoken": "li4 na4/ba3/bu4/xie3/cuo4/le5 .",
+              "de": "Lena hatte 步 falsch geschrieben."
+            },
+            {
+              "id": "h5-st29-q2b",
+              "zh": "丽娜写了十一条。",
+              "words": [
+                "丽娜|li4 na4",
+                "写|xie3",
+                "了|le5",
+                "十|shi2",
+                "一|yi1",
+                "条|tiao2"
+              ],
+              "spoken": "li4 na4/xie3/le5/shi2/yi1/tiao2 .",
+              "de": "Lena hatte elf Punkte geschrieben."
+            },
+            {
+              "id": "h5-st29-q2c",
+              "zh": "丽娜还没起床。",
+              "words": [
+                "丽娜|li4 na4",
+                "还|hai2",
+                "没|mei2",
+                "起床|qi3 chuang2"
+              ],
+              "spoken": "li4 na4/hai2/mei2/qi3 chuang2 .",
+              "de": "Lena war noch nicht aufgestanden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Womit vergleicht Xinyi das Blatt?",
+          "options": [
+            "mit einer Landkarte",
+            "mit einem Wörterbuch",
+            "mit einem Brief"
+          ],
+          "answer": 0,
+          "at": "h5-st29-14"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st29-15",
+          "q": {
+            "id": "h5-st29-q3",
+            "zh": "谁给丽娜打了电话？",
+            "words": [
+              "谁|shei2",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "打|da3",
+              "了|le5",
+              "电话|dian4 hua4"
+            ],
+            "spoken": "shei2/gei3/li4 na4/da3/le5/dian4 hua4 ?",
+            "de": "Wer rief Lena an?"
+          },
+          "options": [
+            {
+              "id": "h5-st29-q3a",
+              "zh": "出版社的小常。",
+              "words": [
+                "出版社|chu1 ban3 she4",
+                "的|de5",
+                "小|xiao3",
+                "常|chang2"
+              ],
+              "spoken": "chu1 ban3 she4/de5/xiao3/chang2 .",
+              "de": "Xiao Chang aus dem Verlag."
+            },
+            {
+              "id": "h5-st29-q3b",
+              "zh": "浩然的姐姐。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "姐姐|jie3 jie5"
+              ],
+              "spoken": "hao4 ran2/de5/jie3 jie5 .",
+              "de": "Haorans Schwester."
+            },
+            {
+              "id": "h5-st29-q3c",
+              "zh": "高老师。",
+              "words": [
+                "高|gao1",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "gao1/lao3 shi1 .",
+              "de": "Frau Gao."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Xiao Chang über das Gespräch mit Frau Jiang?",
+          "options": [
+            "Es geht um etwas Gutes.",
+            "Lena hat einen Fehler gemacht.",
+            "Es dauert nur fünf Minuten."
+          ],
+          "answer": 0,
+          "at": "h5-st29-17",
+          "from": "h5-st29-16"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "简直|jian3 zhi2",
+            "运用|yun4 yong4",
+            "意识|yi4 shi2",
+            "答案|da2 an4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st30",
+      "title": "Der Ring im Baozi",
+      "scene": "Der Mittwochabend aus Xiaoyus Sicht: Lena führt sie in ein bekanntes Restaurant.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st30-01",
+          "zh": "星期三是小雨最忙的一天。中午浩然又没来送包子，她心里很不舒服。",
+          "words": [
+            "星期|xing1 qi1",
+            "三|san1",
+            "是|shi4",
+            "小|xiao3",
+            "雨|yu3",
+            "最|zui4",
+            "忙|mang2",
+            "的|de5",
+            "一|yi1",
+            "天|tian1",
+            "中午|zhong1 wu3",
+            "浩然|hao4 ran2",
+            "又|you4",
+            "没|mei2",
+            "来|lai2",
+            "送|song4",
+            "包子|bao1 zi5",
+            "她|ta1",
+            "心里|xin1 li3",
+            "很|hen3",
+            "不|bu4",
+            "舒服|shu1 fu5"
+          ],
+          "spoken": "xing1 qi1/san1/shi4/xiao2/yu3/zui4/mang2/de5/yi4/tian1 . zhong1 wu3/hao4 ran2/you4/mei2/lai2/song4/bao1 zi5 , ta1/xin1 li2/hen3/bu4/shu1 fu5 .",
+          "de": "Mittwoch war Xiaoyus anstrengendster Tag. Mittags brachte Haoran wieder keine Baozi vorbei, und ihr war gar nicht wohl dabei.",
+          "lit": "Mittwoch ist Xiaoyus geschäftigster Tag. Mittags kam Haoran wieder nicht, um Baozi zu bringen, in ihrem Herzen war es sehr unbequem."
+        },
+        {
+          "id": "h5-st30-02",
+          "zh": "昨天他们在电话里吵了一次。虽然晚上他们都说了对不起，可是她还是觉得有点儿奇怪。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "他们|ta1 men5",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "吵|chao3",
+            "了|le5",
+            "一|yi1",
+            "次|ci4",
+            "虽然|sui1 ran2",
+            "晚上|wan3 shang5",
+            "他们|ta1 men5",
+            "都|dou1",
+            "说|shuo1",
+            "了|le5",
+            "对不起|dui4 bu5 qi3",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "还是|hai2 shi5",
+            "觉得|jue2 de5",
+            "有点儿|you3 dian3 r5",
+            "奇怪|qi2 guai4"
+          ],
+          "spoken": "zuo2 tian1/ta1 men5/zai4/dian4 hua4/li2/chao3/le5/yi2/ci4 . sui1 ran2/wan3 shang5/ta1 men5/dou1/shuo1/le5/dui4 bu5 qi3 , ke3 shi4/ta1/hai2 shi5/jue2 de5/you2 dian3 r5/qi2 guai4 .",
+          "de": "Gestern hatten sie am Telefon gestritten. Abends hatten sich zwar beide entschuldigt, aber ihr kam alles noch etwas seltsam vor.",
+          "lit": "Gestern haben sie am Telefon einmal gestritten. Obwohl abends beide Entschuldigung gesagt haben, fand sie es doch ein bisschen seltsam."
+        },
+        {
+          "id": "h5-st30-03",
+          "zh": "浩然从不骗她，可是这几天他总是说也不是，不说也不是。",
+          "words": [
+            "浩然|hao4 ran2",
+            "从不|cong2 bu4",
+            "骗|pian4",
+            "她|ta1",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "几|ji3",
+            "天|tian1",
+            "他|ta1",
+            "总是|zong3 shi4",
+            "说|shuo1",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "说|shuo1",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4"
+          ],
+          "spoken": "hao4 ran2/cong2 bu4/pian4/ta1 , ke3 shi4/zhe4/ji3/tian1/ta1/zong3 shi4/shuo1/ye3/bu2/shi4 , bu4/shuo1/ye3/bu2/shi4 .",
+          "de": "Haoran belog sie nie, aber in diesen Tagen schien er nie zu wissen, ob er reden oder schweigen sollte.",
+          "lit": "Haoran belügt sie nie, aber diese Tage war es bei ihm immer: Sagen ist es nicht, nicht sagen ist es auch nicht."
+        },
+        {
+          "id": "h5-st30-04",
+          "para": true,
+          "zh": "六点下班，丽娜已经在银行门口等她了。",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "下班|xia4 ban1",
+            "丽娜|li4 na4",
+            "已经|yi3 jing1",
+            "在|zai4",
+            "银行|yin2 hang2",
+            "门口|men2 kou3",
+            "等|deng3",
+            "她|ta1",
+            "了|le5"
+          ],
+          "spoken": "liu4/dian3/xia4 ban1 , li4 na4/yi3 jing1/zai4/yin2 hang2/men2 kou2/deng3/ta1/le5 .",
+          "de": "Als sie um sechs Feierabend hatte, wartete Lena schon vor der Bank.",
+          "lit": "Um sechs Uhr Feierabend, Lena wartete schon am Eingang der Bank auf sie."
+        },
+        {
+          "id": "h5-st30-05",
+          "zh": "丽娜说要带她去一家好饭馆，路上却走得特别慢，还一直看手机。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "要|yao4",
+            "带|dai4",
+            "她|ta1",
+            "去|qu4",
+            "一|yi1",
+            "家|jia1",
+            "好|hao3",
+            "饭馆|fan4 guan3",
+            "路上|lu4 shang5",
+            "却|que4",
+            "走|zou3",
+            "得|de5",
+            "特别|te4 bie2",
+            "慢|man4",
+            "还|hai2",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "手机|shou3 ji1"
+          ],
+          "spoken": "li4 na4/shuo1/yao4/dai4/ta1/qu4/yi4/jia1/hao3/fan4 guan3 , lu4 shang5/que4/zou3/de5/te4 bie2/man4 , hai2/yi4 zhi2/kan4/shou3 ji1 .",
+          "de": "Lena sagte, sie gehe mit ihr in ein gutes Restaurant, lief unterwegs aber auffällig langsam und sah ständig aufs Handy.",
+          "lit": "Lena sagte, sie wolle sie in ein gutes Restaurant mitnehmen, unterwegs aber ging sie besonders langsam und sah immerzu aufs Handy."
+        },
+        {
+          "id": "h5-st30-06",
+          "zh": "小雨问她是不是有约会，丽娜笑着说：今天晚上我只陪你。",
+          "words": [
+            "小|xiao3",
+            "雨|yu3",
+            "问|wen4",
+            "她|ta1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "有|you3",
+            "约会|yue1 hui4",
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "晚上|wan3 shang5",
+            "我|wo3",
+            "只|zhi3",
+            "陪|pei2",
+            "你|ni3"
+          ],
+          "spoken": "xiao2/yu3/wen4/ta1/shi4/bu5/shi4/you3/yue1 hui4 , li4 na4/xiao4/zhe5/shuo1 : jin1 tian1/wan3 shang5/wo2/zhi3/pei2/ni3 .",
+          "de": "Xiaoyu fragte, ob sie noch verabredet sei. Lena lachte: Heute Abend bin ich nur für dich da.",
+          "lit": "Xiaoyu fragte sie, ob sie eine Verabredung habe, Lena sagte lachend: Heute Abend begleite ich nur dich."
+        },
+        {
+          "id": "h5-st30-07",
+          "zh": "六点半，她们到了。小雨抬头一看：这不是她和浩然第一次吃饭的那家饭馆吗？",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "她们|ta1 men5",
+            "到|dao4",
+            "了|le5",
+            "小|xiao3",
+            "雨|yu3",
+            "抬头|tai2 tou2",
+            "一|yi1",
+            "看|kan4",
+            "这|zhe4",
+            "不|bu4",
+            "是|shi4",
+            "她|ta1",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "吃|chi1",
+            "饭|fan4",
+            "的|de5",
+            "那|na4",
+            "家|jia1",
+            "饭馆|fan4 guan3",
+            "吗|ma5"
+          ],
+          "spoken": "liu4/dian3/ban4 , ta1 men5/dao4/le5 . xiao2/yu3/tai2 tou2/yi2/kan4 : zhe4/bu2/shi4/ta1/he2/hao4 ran2/di4/yi1/ci4/chi1/fan4/de5/na4/jia1/fan4 guan3/ma5 ?",
+          "de": "Um halb sieben waren sie da. Xiaoyu sah auf: War das nicht das Restaurant, in dem sie und Haoran zum ersten Mal gegessen hatten?",
+          "lit": "Halb sieben kamen sie an. Xiaoyu hob den Kopf und sah: Ist das nicht jenes Restaurant, wo sie und Haoran das erste Mal gegessen haben?"
+        },
+        {
+          "id": "h5-st30-08",
+          "para": true,
+          "zh": "她一进门就看见了浩然。他自己坐在窗户旁边，系着他唯一的那条领带。",
+          "words": [
+            "她|ta1",
+            "一|yi1",
+            "进|jin4",
+            "门|men2",
+            "就|jiu4",
+            "看见|kan4 jian4",
+            "了|le5",
+            "浩然|hao4 ran2",
+            "他|ta1",
+            "自己|zi4 ji3",
+            "坐|zuo4",
+            "在|zai4",
+            "窗户|chuang1 hu5",
+            "旁边|pang2 bian1",
+            "系|ji4",
+            "着|zhe5",
+            "他|ta1",
+            "唯一|wei2 yi1",
+            "的|de5",
+            "那|na4",
+            "条|tiao2",
+            "领带|ling3 dai4"
+          ],
+          "spoken": "ta1/yi2/jin4/men2/jiu4/kan4 jian4/le5/hao4 ran2 . ta1/zi4 ji3/zuo4/zai4/chuang1 hu5/pang2 bian1 , ji4/zhe5/ta1/wei2 yi1/de5/na4/tiao2/ling3 dai4 .",
+          "de": "Kaum war sie drin, sah sie Haoran. Er saß allein am Fenster und trug seine einzige Krawatte.",
+          "lit": "Sobald sie eintrat, sah sie Haoran. Er saß allein neben dem Fenster und hatte seine einzige Krawatte umgebunden."
+        },
+        {
+          "id": "h5-st30-09",
+          "zh": "小雨站在门口，走也不是，留也不是。",
+          "words": [
+            "小|xiao3",
+            "雨|yu3",
+            "站|zhan4",
+            "在|zai4",
+            "门口|men2 kou3",
+            "走|zou3",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4",
+            "留|liu2",
+            "也|ye3",
+            "不|bu4",
+            "是|shi4"
+          ],
+          "spoken": "xiao2/yu3/zhan4/zai4/men2 kou3 , zou2/ye3/bu2/shi4 , liu2/ye3/bu2/shi4 .",
+          "de": "Xiaoyu stand in der Tür und wusste nicht, ob sie gehen oder bleiben sollte.",
+          "lit": "Xiaoyu stand an der Tür, gehen ging nicht, bleiben ging auch nicht."
+        },
+        {
+          "id": "h5-st30-10",
+          "zh": "浩然站起来，对她微笑。他说得不多，可是每一句都很真诚。",
+          "words": [
+            "浩然|hao4 ran2",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "对|dui4",
+            "她|ta1",
+            "微笑|wei1 xiao4",
+            "他|ta1",
+            "说|shuo1",
+            "得|de5",
+            "不|bu4",
+            "多|duo1",
+            "可是|ke3 shi4",
+            "每|mei3",
+            "一|yi1",
+            "句|ju4",
+            "都|dou1",
+            "很|hen3",
+            "真诚|zhen1 cheng2"
+          ],
+          "spoken": "hao4 ran2/zhan4/qi3 lai5 , dui4/ta1/wei1 xiao4 . ta1/shuo1/de5/bu4/duo1 , ke3 shi4/mei3/yi2/ju4/dou1/hen3/zhen1 cheng2 .",
+          "de": "Haoran stand auf und lächelte sie an. Er sagte nicht viel, aber jeder Satz kam von Herzen.",
+          "lit": "Haoran stand auf und lächelte sie an. Er sprach nicht viel, aber jeder Satz war sehr aufrichtig."
+        },
+        {
+          "id": "h5-st30-11",
+          "zh": "然后服务员拿来一个玉米包子，那是她最喜欢的。",
+          "words": [
+            "然后|ran2 hou4",
+            "服务|fu2 wu4",
+            "员|yuan2",
+            "拿|na2",
+            "来|lai2",
+            "一|yi1",
+            "个|ge4",
+            "玉米|yu4 mi3",
+            "包子|bao1 zi5",
+            "那|na4",
+            "是|shi4",
+            "她|ta1",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "的|de5"
+          ],
+          "spoken": "ran2 hou4/fu2 wu4/yuan2/na2/lai2/yi2/ge5/yu4 mi3/bao1 zi5 , na4/shi4/ta1/zui4/xi3 huan5/de5 .",
+          "de": "Dann brachte ein Kellner einen Maisbaozi, ihre Lieblingssorte.",
+          "lit": "Dann brachte ein Kellner einen Mais-Baozi, das ist der, den sie am liebsten mag."
+        },
+        {
+          "id": "h5-st30-12",
+          "zh": "她用筷子把包子分开，里面是一个很细的戒指。",
+          "words": [
+            "她|ta1",
+            "用|yong4",
+            "筷子|kuai4 zi5",
+            "把|ba3",
+            "包子|bao1 zi5",
+            "分开|fen1 kai1",
+            "里面|li3 mian4",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "细|xi4",
+            "的|de5",
+            "戒指|jie4 zhi5"
+          ],
+          "spoken": "ta1/yong4/kuai4 zi5/ba3/bao1 zi5/fen1 kai1 , li3 mian5/shi4/yi2/ge5/hen3/xi4/de5/jie4 zhi5 .",
+          "de": "Sie teilte den Baozi mit den Stäbchen, und darin lag ein ganz schmaler Ring.",
+          "lit": "Sie trennte den Baozi mit Stäbchen, drinnen war ein sehr dünner Ring."
+        },
+        {
+          "id": "h5-st30-13",
+          "zh": "她的眼睛里充满了泪水，连“我愿意”都说了三次才说清楚。",
+          "words": [
+            "她|ta1",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "里|li3",
+            "充满|chong1 man3",
+            "了|le5",
+            "泪水|lei4 shui3",
+            "连|lian2",
+            "我|wo3",
+            "愿意|yuan4 yi4",
+            "都|dou1",
+            "说|shuo1",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "才|cai2",
+            "说|shuo1",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "ta1/de5/yan3 jing5/li3/chong1 man3/le5/lei4 shui3 , lian2/wo3/yuan4 yi4/dou1/shuo1/le5/san1/ci4/cai2/shuo1/qing1 chu5 .",
+          "de": "Ihre Augen füllten sich mit Tränen, und selbst das „Ja, ich will“ kam erst beim dritten Mal deutlich heraus.",
+          "lit": "Ihre Augen waren voller Tränen, sogar „Ich will“ sagte sie dreimal, bis sie es deutlich gesagt hatte."
+        },
+        {
+          "id": "h5-st30-14",
+          "para": true,
+          "zh": "这时候，旁边的桌子后面突然站起来一群人：欣怡、保罗、马师傅，还有浩然的家人。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "旁边|pang2 bian1",
+            "的|de5",
+            "桌子|zhuo1 zi5",
+            "后面|hou4 mian4",
+            "突然|tu1 ran2",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "一|yi1",
+            "群|qun2",
+            "人|ren2",
+            "欣怡|xin1 yi2",
+            "保罗|bao3 luo2",
+            "马|ma3",
+            "师傅|shi1 fu5",
+            "还|hai2",
+            "有|you3",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "家人|jia1 ren2"
+          ],
+          "spoken": "zhe4/shi2 hou5 , pang2 bian1/de5/zhuo1 zi5/hou4 mian5/tu1 ran2/zhan4/qi3 lai5/yi4/qun2/ren2 : xin1 yi2 , bao3 luo2 , ma3/shi1 fu5 , hai2/you3/hao4 ran2/de5/jia1 ren2 .",
+          "de": "In diesem Moment standen hinter den Nachbartischen plötzlich eine Menge Leute auf: Xinyi, Paul, Meister Ma und Haorans Familie.",
+          "lit": "Zu dieser Zeit standen hinter dem Tisch daneben plötzlich eine Gruppe Leute auf: Xinyi, Paul, Meister Ma und außerdem Haorans Familie."
+        },
+        {
+          "id": "h5-st30-15",
+          "zh": "原来在场的人都知道这个秘密，只有她不知道。",
+          "words": [
+            "原来|yuan2 lai2",
+            "在场|zai4 chang3",
+            "的|de5",
+            "人|ren2",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "这个|zhe4 ge5",
+            "秘密|mi4 mi4",
+            "只有|zhi3 you3",
+            "她|ta1",
+            "不|bu4",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "yuan2 lai2/zai4 chang3/de5/ren2/dou1/zhi1 dao4/zhe4 ge5/mi4 mi4 , zhi2 you3/ta1/bu4/zhi1 dao4 .",
+          "de": "Alle Anwesenden hatten das Geheimnis gekannt, nur sie nicht.",
+          "lit": "Eigentlich wussten alle Anwesenden von diesem Geheimnis, nur sie wusste es nicht."
+        },
+        {
+          "id": "h5-st30-16",
+          "zh": "她看着丽娜说：你也骗我！丽娜说：这是我今年骗得最开心的一次。",
+          "words": [
+            "她|ta1",
+            "看|kan4",
+            "着|zhe5",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "你|ni3",
+            "也|ye3",
+            "骗|pian4",
+            "我|wo3",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "今年|jin1 nian2",
+            "骗|pian4",
+            "得|de5",
+            "最|zui4",
+            "开心|kai1 xin1",
+            "的|de5",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "ta1/kan4/zhe5/li4 na4/shuo1 : ni2/ye3/pian4/wo3 ! li4 na4/shuo1 : zhe4/shi4/wo3/jin1 nian2/pian4/de5/zui4/kai1 xin1/de5/yi2/ci4 .",
+          "de": "Sie sah Lena an: Du hast mich also auch reingelegt! Lena sagte: So gern habe ich dieses Jahr noch niemanden reingelegt.",
+          "lit": "Sie sah Lena an und sagte: Du belügst mich auch! Lena sagte: Das ist das Mal dieses Jahr, bei dem ich am fröhlichsten gelogen habe."
+        },
+        {
+          "id": "h5-st30-17",
+          "zh": "拍合影的时候，浩然的爸爸站在最旁边，笑得比谁都开心。",
+          "words": [
+            "拍|pai1",
+            "合影|he2 ying3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "站|zhan4",
+            "在|zai4",
+            "最|zui4",
+            "旁边|pang2 bian1",
+            "笑|xiao4",
+            "得|de5",
+            "比|bi3",
+            "谁|shei2",
+            "都|dou1",
+            "开心|kai1 xin1"
+          ],
+          "spoken": "pai1/he2 ying3/de5/shi2 hou5 , hao4 ran2/de5/ba4 ba5/zhan4/zai4/zui4/pang2 bian1 , xiao4/de5/bi3/shei2/dou1/kai1 xin1 .",
+          "de": "Beim Gruppenfoto stand Haorans Vater ganz am Rand und strahlte mehr als alle anderen.",
+          "lit": "Beim Gruppenfoto stand Haorans Vater ganz außen und lachte fröhlicher als jeder andere."
+        },
+        {
+          "id": "h5-st30-18",
+          "para": true,
+          "zh": "那天晚上，小雨很晚才睡。她一次一次地摸着手上的戒指。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "小|xiao3",
+            "雨|yu3",
+            "很|hen3",
+            "晚|wan3",
+            "才|cai2",
+            "睡|shui4",
+            "她|ta1",
+            "一|yi1",
+            "次|ci4",
+            "一|yi1",
+            "次|ci4",
+            "地|de5",
+            "摸|mo1",
+            "着|zhe5",
+            "手|shou3",
+            "上|shang4",
+            "的|de5",
+            "戒指|jie4 zhi5"
+          ],
+          "spoken": "na4/tian1/wan3 shang5 , xiao2/yu2/hen2/wan3/cai2/shui4 . ta1/yi2/ci4/yi2/ci4/de5/mo1/zhe5/shou3/shang5/de5/jie4 zhi5 .",
+          "de": "In jener Nacht schlief Xiaoyu erst spät ein. Immer wieder strich sie über den Ring an ihrem Finger.",
+          "lit": "An jenem Abend schlief Xiaoyu erst sehr spät. Sie berührte Mal um Mal den Ring an ihrer Hand."
+        },
+        {
+          "id": "h5-st30-19",
+          "zh": "她想：认识浩然是偶然的，可是爱上他一点儿也不偶然。",
+          "words": [
+            "她|ta1",
+            "想|xiang3",
+            "认识|ren4 shi5",
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "偶然|ou3 ran2",
+            "的|de5",
+            "可是|ke3 shi4",
+            "爱|ai4",
+            "上|shang4",
+            "他|ta1",
+            "一点儿|yi4 dian3 r5",
+            "也|ye3",
+            "不|bu4",
+            "偶然|ou3 ran2"
+          ],
+          "spoken": "ta1/xiang3 : ren4 shi5/hao4 ran2/shi4/ou3 ran2/de5 , ke3 shi4/ai4/shang4/ta1/yi4 dian2 r5/ye3/bu4/ou3 ran2 .",
+          "de": "Sie dachte: Dass sie Haoran kennengelernt hatte, war Zufall, aber dass sie sich in ihn verliebt hatte, ganz und gar nicht.",
+          "lit": "Sie dachte: Haoran kennenzulernen war zufällig, aber sich in ihn zu verlieben war kein bisschen zufällig."
+        },
+        {
+          "id": "h5-st30-20",
+          "zh": "她甚至觉得，昨天在电话里吵的那几句也没有白吵：没有它们，今天的惊喜就不会这么大。",
+          "words": [
+            "她|ta1",
+            "甚至|shen4 zhi4",
+            "觉得|jue2 de5",
+            "昨天|zuo2 tian1",
+            "在|zai4",
+            "电话|dian4 hua4",
+            "里|li3",
+            "吵|chao3",
+            "的|de5",
+            "那|na4",
+            "几|ji3",
+            "句|ju4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "白|bai2",
+            "吵|chao3",
+            "没有|mei2 you3",
+            "它们|ta1 men5",
+            "今天|jin1 tian1",
+            "的|de5",
+            "惊喜|jing1 xi3",
+            "就|jiu4",
+            "不|bu4",
+            "会|hui4",
+            "这么|zhe4 me5",
+            "大|da4"
+          ],
+          "spoken": "ta1/shen4 zhi4/jue2 de5 , zuo2 tian1/zai4/dian4 hua4/li2/chao3/de5/na4/ji3/ju4/ye3/mei2 you3/bai2/chao3 : mei2 you3/ta1 men5 , jin1 tian1/de5/jing1 xi3/jiu4/bu2/hui4/zhe4 me5/da4 .",
+          "de": "Sie fand sogar, dass der Streit am Telefon gestern nicht umsonst gewesen war: Ohne ihn wäre die Überraschung heute nicht so groß gewesen.",
+          "lit": "Sie fand sogar, die paar Sätze, die gestern am Telefon gestritten wurden, waren nicht umsonst gestritten: Ohne sie wäre die heutige Überraschung nicht so groß."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum war Xiaoyu am Mittwochmittag nicht wohl?",
+          "options": [
+            "Haoran brachte wieder keine Baozi.",
+            "Sie hatte keine Zeit zum Essen.",
+            "Lena hatte abgesagt."
+          ],
+          "answer": 0,
+          "at": "h5-st30-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st30-05",
+          "q": {
+            "id": "h5-st30-q1",
+            "zh": "丽娜在路上怎么了？",
+            "words": [
+              "丽娜|li4 na4",
+              "在|zai4",
+              "路上|lu4 shang5",
+              "怎么|zen3 me5",
+              "了|le5"
+            ],
+            "spoken": "li4 na4/zai4/lu4 shang5/zen3 me5/le5 ?",
+            "de": "Wie verhielt sich Lena unterwegs?"
+          },
+          "options": [
+            {
+              "id": "h5-st30-q1a",
+              "zh": "走得特别慢，一直看手机。",
+              "words": [
+                "走|zou3",
+                "得|de5",
+                "特别|te4 bie2",
+                "慢|man4",
+                "一直|yi4 zhi2",
+                "看|kan4",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "zou3/de5/te4 bie2/man4 , yi4 zhi2/kan4/shou3 ji1 .",
+              "de": "Sie lief auffällig langsam und sah ständig aufs Handy."
+            },
+            {
+              "id": "h5-st30-q1b",
+              "zh": "走得特别快，一句也不说。",
+              "words": [
+                "走|zou3",
+                "得|de5",
+                "特别|te4 bie2",
+                "快|kuai4",
+                "一|yi1",
+                "句|ju4",
+                "也|ye3",
+                "不|bu4",
+                "说|shuo1"
+              ],
+              "spoken": "zou3/de5/te4 bie2/kuai4 , yi2/ju4/ye3/bu4/shuo1 .",
+              "de": "Sie lief auffällig schnell und sagte kein Wort."
+            },
+            {
+              "id": "h5-st30-q1c",
+              "zh": "一直在打电话。",
+              "words": [
+                "一直|yi4 zhi2",
+                "在|zai4",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "yi4 zhi2/zai4/da3 dian4 hua4 .",
+              "de": "Sie telefonierte die ganze Zeit."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was antwortete Lena auf die Frage, ob sie verabredet sei?",
+          "options": [
+            "Heute Abend sei sie nur für Xiaoyu da.",
+            "Sie treffe später Paul.",
+            "Sie müsse noch arbeiten."
+          ],
+          "answer": 0,
+          "at": "h5-st30-06"
+        },
+        {
+          "q": "Woher kannte Xiaoyu das Restaurant?",
+          "options": [
+            "Dort hatte sie mit Haoran zum ersten Mal gegessen.",
+            "Dort arbeitet Lena.",
+            "Dort hatte sie Geburtstag gefeiert."
+          ],
+          "answer": 0,
+          "at": "h5-st30-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st30-10",
+          "gap": 17,
+          "wrong": [
+            "合影|he2 ying3",
+            "在场|zai4 chang3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st30-11",
+          "at": "h5-st30-12",
+          "q": {
+            "id": "h5-st30-q2",
+            "zh": "戒指在哪儿？",
+            "words": [
+              "戒指|jie4 zhi5",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "jie4 zhi5/zai4/na3 r5 ?",
+            "de": "Wo war der Ring?"
+          },
+          "options": [
+            {
+              "id": "h5-st30-q2a",
+              "zh": "在玉米包子里。",
+              "words": [
+                "在|zai4",
+                "玉米|yu4 mi3",
+                "包子|bao1 zi5",
+                "里|li3"
+              ],
+              "spoken": "zai4/yu4 mi3/bao1 zi5/li5 .",
+              "de": "Im Maisbaozi."
+            },
+            {
+              "id": "h5-st30-q2b",
+              "zh": "在浩然的口袋里。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "口袋|kou3 dai5",
+                "里|li3"
+              ],
+              "spoken": "zai4/hao4 ran2/de5/kou3 dai5/li3 .",
+              "de": "In Haorans Tasche."
+            },
+            {
+              "id": "h5-st30-q2c",
+              "zh": "在丽娜手里。",
+              "words": [
+                "在|zai4",
+                "丽娜|li4 na4",
+                "手|shou3",
+                "里|li3"
+              ],
+              "spoken": "zai4/li4 na4/shou3/li5 .",
+              "de": "In Lenas Hand."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer stand plötzlich hinter den Nachbartischen auf?",
+          "options": [
+            "Xinyi, Paul, Meister Ma und Haorans Familie",
+            "Xiaoyus Eltern",
+            "Kollegen aus der Bank"
+          ],
+          "answer": 0,
+          "at": "h5-st30-14"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st30-14",
+          "at": "h5-st30-17",
+          "q": {
+            "id": "h5-st30-q3",
+            "zh": "拍合影的时候，谁笑得最开心？",
+            "words": [
+              "拍|pai1",
+              "合影|he2 ying3",
+              "的|de5",
+              "时候|shi2 hou5",
+              "谁|shei2",
+              "笑|xiao4",
+              "得|de5",
+              "最|zui4",
+              "开心|kai1 xin1"
+            ],
+            "spoken": "pai1/he2 ying3/de5/shi2 hou5 , shei2/xiao4/de5/zui4/kai1 xin1 ?",
+            "de": "Wer strahlte beim Gruppenfoto am meisten?"
+          },
+          "options": [
+            {
+              "id": "h5-st30-q3a",
+              "zh": "浩然的爸爸。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "hao4 ran2/de5/ba4 ba5 .",
+              "de": "Haorans Vater."
+            },
+            {
+              "id": "h5-st30-q3b",
+              "zh": "马师傅。",
+              "words": [
+                "马|ma3",
+                "师傅|shi1 fu5"
+              ],
+              "spoken": "ma3/shi1 fu5 .",
+              "de": "Meister Ma."
+            },
+            {
+              "id": "h5-st30-q3c",
+              "zh": "丽娜。",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4 .",
+              "de": "Lena."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was dachte Xiaoyu nachts über Haoran?",
+          "options": [
+            "Das Kennenlernen war Zufall, das Verlieben nicht.",
+            "Sie hätte lieber einen Goldring gehabt.",
+            "Der Streit war ein schlechtes Zeichen."
+          ],
+          "answer": 0,
+          "at": "h5-st30-19"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "偶然|ou3 ran2",
+            "真诚|zhen1 cheng2",
+            "泪水|lei4 shui3",
+            "充满|chong1 man3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",
@@ -30469,6 +32024,607 @@
             "预计|yu4 ji4",
             "形势|xing2 shi4",
             "统计|tong3 ji4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-st49",
+      "title": "Stellenanzeige",
+      "scene": "Am Tisch von Lenas Verlag auf der Jobmesse liegt eine Stellenanzeige der Kinderbuchabteilung.",
+      "speakers": {},
+      "form": "aushang",
+      "lines": [
+        {
+          "id": "h5-st49-01",
+          "look": "title",
+          "zh": "儿童图书部门招聘",
+          "words": [
+            "儿童|er2 tong2",
+            "图书|tu2 shu1",
+            "部门|bu4 men2",
+            "招聘|zhao1 pin4"
+          ],
+          "spoken": "er2 tong2/tu2 shu1/bu4 men2/zhao1 pin4",
+          "de": "Kinderbuchabteilung sucht Verstärkung",
+          "lit": "Abteilung für Kinderbücher stellt ein"
+        },
+        {
+          "id": "h5-st49-02",
+          "zh": "我们出版社每年出版两百多本学汉语的书，儿童图书是我们的一个重点。",
+          "words": [
+            "我们|wo3 men5",
+            "出版社|chu1 ban3 she4",
+            "每|mei3",
+            "年|nian2",
+            "出版|chu1 ban3",
+            "两|liang3",
+            "百|bai3",
+            "多|duo1",
+            "本|ben3",
+            "学|xue2",
+            "汉语|han4 yu3",
+            "的|de5",
+            "书|shu1",
+            "儿童|er2 tong2",
+            "图书|tu2 shu1",
+            "是|shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "重点|zhong4 dian3"
+          ],
+          "spoken": "wo3 men5/chu1 ban3 she4/mei3/nian2/chu1 ban2/liang2/bai3/duo1/ben3/xue2/han4 yu3/de5/shu1 , er2 tong2/tu2 shu1/shi4/wo3 men5/de5/yi2/ge5/zhong4 dian3 .",
+          "de": "Unser Verlag bringt jedes Jahr über zweihundert Bücher zum Chinesischlernen heraus; Kinderbücher sind ein Schwerpunkt.",
+          "lit": "Unser Verlag gibt jedes Jahr über zweihundert Bücher zum Chinesischlernen heraus, Kinderbücher sind ein Schwerpunkt von uns."
+        },
+        {
+          "id": "h5-st49-03",
+          "zh": "现在我们在做一套给德国孩子的汉语书，一共四本，第一本明年春天出版。",
+          "words": [
+            "现在|xian4 zai4",
+            "我们|wo3 men5",
+            "在|zai4",
+            "做|zuo4",
+            "一|yi1",
+            "套|tao4",
+            "给|gei3",
+            "德国|de2 guo2",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "汉语|han4 yu3",
+            "书|shu1",
+            "一共|yi2 gong4",
+            "四|si4",
+            "本|ben3",
+            "第|di4",
+            "一|yi1",
+            "本|ben3",
+            "明年|ming2 nian2",
+            "春天|chun1 tian1",
+            "出版|chu1 ban3"
+          ],
+          "spoken": "xian4 zai4/wo3 men5/zai4/zuo4/yi2/tao4/gei3/de2 guo2/hai2 zi5/de5/han4 yu3/shu1 , yi2 gong4/si4/ben3 , di4/yi1/ben3/ming2 nian2/chun1 tian1/chu1 ban3 .",
+          "de": "Gerade machen wir eine Chinesischreihe für Kinder in Deutschland, vier Bände, der erste erscheint nächstes Frühjahr.",
+          "lit": "Jetzt machen wir eine Reihe Chinesischbücher für deutsche Kinder, insgesamt vier Bände, der erste wird nächsten Frühling herausgegeben."
+        },
+        {
+          "id": "h5-st49-04",
+          "para": true,
+          "zh": "为了这套书，我们想找一位新同事，明年七月开始工作。",
+          "words": [
+            "为了|wei4 le5",
+            "这|zhe4",
+            "套|tao4",
+            "书|shu1",
+            "我们|wo3 men5",
+            "想|xiang3",
+            "找|zhao3",
+            "一|yi1",
+            "位|wei4",
+            "新|xin1",
+            "同事|tong2 shi4",
+            "明年|ming2 nian2",
+            "七|qi1",
+            "月|yue4",
+            "开始|kai1 shi3",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "wei4 le5/zhe4/tao4/shu1 , wo3 men5/xiang2/zhao3/yi2/wei4/xin1/tong2 shi4 , ming2 nian2/qi1/yue4/kai1 shi3/gong1 zuo4 .",
+          "de": "Für diese Reihe suchen wir eine neue Kollegin oder einen neuen Kollegen ab Juli nächsten Jahres.",
+          "lit": "Für diese Reihe wollen wir eine neue Kollegin suchen, nächsten Juli fängt die Arbeit an."
+        },
+        {
+          "id": "h5-st49-05",
+          "zh": "工作内容：跟作者和画家一起把书做好，修改文字，检查每一个字。",
+          "words": [
+            "工作|gong1 zuo4",
+            "内容|nei4 rong2",
+            "跟|gen1",
+            "作者|zuo4 zhe3",
+            "和|he2",
+            "画家|hua4 jia1",
+            "一起|yi4 qi3",
+            "把|ba3",
+            "书|shu1",
+            "做|zuo4",
+            "好|hao3",
+            "修改|xiu1 gai3",
+            "文字|wen2 zi4",
+            "检查|jian3 cha2",
+            "每|mei3",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "gong1 zuo4/nei4 rong2 : gen1/zuo4 zhe3/he2/hua4 jia1/yi4 qi2/ba3/shu1/zuo4/hao3 , xiu1 gai3/wen2 zi4 , jian3 cha2/mei3/yi2/ge5/zi4 .",
+          "de": "Aufgaben: zusammen mit Autoren und Malern die Bücher machen, Texte überarbeiten, jedes Zeichen prüfen.",
+          "lit": "Arbeitsinhalt: mit Autoren und Malern zusammen die Bücher gut machen, Texte überarbeiten, jedes Zeichen kontrollieren."
+        },
+        {
+          "id": "h5-st49-06",
+          "zh": "另外，还要跟德国的学校和老师联系，听他们的意见。",
+          "words": [
+            "另外|ling4 wai4",
+            "还|hai2",
+            "要|yao4",
+            "跟|gen1",
+            "德国|de2 guo2",
+            "的|de5",
+            "学校|xue2 xiao4",
+            "和|he2",
+            "老师|lao3 shi1",
+            "联系|lian2 xi4",
+            "听|ting1",
+            "他们|ta1 men5",
+            "的|de5",
+            "意见|yi4 jian4"
+          ],
+          "spoken": "ling4 wai4 , hai2/yao4/gen1/de2 guo2/de5/xue2 xiao4/he2/lao3 shi1/lian2 xi4 , ting1/ta1 men5/de5/yi4 jian4 .",
+          "de": "Außerdem halten Sie Kontakt zu Schulen und Lehrkräften in Deutschland und hören sich ihre Meinung an.",
+          "lit": "Außerdem muss man noch mit den deutschen Schulen und Lehrern Kontakt halten und ihre Meinungen hören."
+        },
+        {
+          "id": "h5-st49-07",
+          "para": true,
+          "zh": "要求：硕士毕业，学过语言教学；汉语和德语都要很好，也会用英语。",
+          "words": [
+            "要求|yao1 qiu2",
+            "硕士|shuo4 shi4",
+            "毕业|bi4 ye4",
+            "学|xue2",
+            "过|guo5",
+            "语言|yu3 yan2",
+            "教学|jiao4 xue2",
+            "汉语|han4 yu3",
+            "和|he2",
+            "德语|de2 yu3",
+            "都|dou1",
+            "要|yao4",
+            "很|hen3",
+            "好|hao3",
+            "也|ye3",
+            "会|hui4",
+            "用|yong4",
+            "英语|ying1 yu3"
+          ],
+          "spoken": "yao1 qiu2 : shuo4 shi4/bi4 ye4 , xue2/guo5/yu3 yan2/jiao4 xue2 ; han4 yu3/he2/de2 yu3/dou1/yao4/hen2/hao3 , ye3/hui4/yong4/ying1 yu3 .",
+          "de": "Anforderungen: Masterabschluss, Studium der Sprachdidaktik; sehr gutes Chinesisch und Deutsch, dazu Englisch.",
+          "lit": "Anforderungen: Masterabschluss, Sprachlehre studiert; Chinesisch und Deutsch müssen beide sehr gut sein, Englisch kann man auch benutzen."
+        },
+        {
+          "id": "h5-st49-08",
+          "zh": "有在出版社实习的经验，或是在国外生活过的人，我们更欢迎。",
+          "words": [
+            "有|you3",
+            "在|zai4",
+            "出版社|chu1 ban3 she4",
+            "实习|shi2 xi2",
+            "的|de5",
+            "经验|jing1 yan4",
+            "或是|huo4 shi4",
+            "在|zai4",
+            "国|guo2",
+            "外|wai4",
+            "生活|sheng1 huo2",
+            "过|guo5",
+            "的|de5",
+            "人|ren2",
+            "我们|wo3 men5",
+            "更|geng4",
+            "欢迎|huan1 ying2"
+          ],
+          "spoken": "you3/zai4/chu1 ban3 she4/shi2 xi2/de5/jing1 yan4 , huo4 shi4/zai4/guo2/wai4/sheng1 huo2/guo5/de5/ren2 , wo3 men5/geng4/huan1 ying2 .",
+          "de": "Wer schon ein Praktikum in einem Verlag gemacht oder im Ausland gelebt hat, ist besonders willkommen.",
+          "lit": "Menschen, die Erfahrung mit einem Praktikum im Verlag haben oder im Ausland gelebt haben, begrüßen wir noch mehr."
+        },
+        {
+          "id": "h5-st49-09",
+          "zh": "我们需要的人才：喜欢孩子，做事仔细，能跟不同的人合作。",
+          "words": [
+            "我们|wo3 men5",
+            "需要|xu1 yao4",
+            "的|de5",
+            "人才|ren2 cai2",
+            "喜欢|xi3 huan5",
+            "孩子|hai2 zi5",
+            "做|zuo4",
+            "事|shi4",
+            "仔细|zi3 xi4",
+            "能|neng2",
+            "跟|gen1",
+            "不同|bu4 tong2",
+            "的|de5",
+            "人|ren2",
+            "合作|he2 zuo4"
+          ],
+          "spoken": "wo3 men5/xu1 yao4/de5/ren2 cai2 : xi3 huan5/hai2 zi5 , zuo4/shi4/zi3 xi4 , neng2/gen1/bu4 tong2/de5/ren2/he2 zuo4 .",
+          "de": "Wen wir suchen: Sie mögen Kinder, arbeiten sorgfältig und können mit ganz unterschiedlichen Menschen zusammenarbeiten.",
+          "lit": "Das Talent, das wir brauchen: mag Kinder, arbeitet sorgfältig, kann mit verschiedenen Menschen zusammenarbeiten."
+        },
+        {
+          "id": "h5-st49-10",
+          "para": true,
+          "zh": "我们提供：稳定的工作，每年两次培训，每年去德国出差一次。",
+          "words": [
+            "我们|wo3 men5",
+            "提供|ti2 gong1",
+            "稳定|wen3 ding4",
+            "的|de5",
+            "工作|gong1 zuo4",
+            "每|mei3",
+            "年|nian2",
+            "两|liang3",
+            "次|ci4",
+            "培训|pei2 xun4",
+            "每|mei3",
+            "年|nian2",
+            "去|qu4",
+            "德国|de2 guo2",
+            "出差|chu1 chai1",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "wo3 men5/ti2 gong1 : wen3 ding4/de5/gong1 zuo4 , mei3/nian2/liang3/ci4/pei2 xun4 , mei3/nian2/qu4/de2 guo2/chu1 chai1/yi2/ci4 .",
+          "de": "Wir bieten: eine feste Stelle, zwei Fortbildungen im Jahr und einmal im Jahr eine Dienstreise nach Deutschland.",
+          "lit": "Wir bieten: eine stabile Arbeit, jedes Jahr zwei Fortbildungen, jedes Jahr einmal eine Dienstreise nach Deutschland."
+        },
+        {
+          "id": "h5-st49-11",
+          "zh": "有兴趣的同学，请在一月十五日以前把简历发到我们的邮箱。",
+          "words": [
+            "有|you3",
+            "兴趣|xing4 qu4",
+            "的|de5",
+            "同学|tong2 xue2",
+            "请|qing3",
+            "在|zai4",
+            "一|yi1",
+            "月|yue4",
+            "十|shi2",
+            "五|wu3",
+            "日|ri4",
+            "以前|yi3 qian2",
+            "把|ba3",
+            "简历|jian3 li4",
+            "发|fa1",
+            "到|dao4",
+            "我们|wo3 men5",
+            "的|de5",
+            "邮箱|you2 xiang1"
+          ],
+          "spoken": "you3/xing4 qu4/de5/tong2 xue2 , qing3/zai4/yi1/yue4/shi2/wu3/ri4/yi3 qian2/ba2/jian3 li4/fa1/dao4/wo3 men5/de5/you2 xiang1 .",
+          "de": "Wer Interesse hat, schickt seinen Lebenslauf bitte bis zum 15. Januar an unsere E-Mail-Adresse.",
+          "lit": "Mitstudenten, die Interesse haben, bitte schickt vor dem 15. Januar den Lebenslauf an unser Postfach."
+        },
+        {
+          "id": "h5-st49-12",
+          "zh": "今天在招聘会上，也可以直接来我们的桌子前面谈一谈。",
+          "words": [
+            "今天|jin1 tian1",
+            "在|zai4",
+            "招聘|zhao1 pin4",
+            "会|hui4",
+            "上|shang4",
+            "也|ye3",
+            "可以|ke3 yi3",
+            "直接|zhi2 jie1",
+            "来|lai2",
+            "我们|wo3 men5",
+            "的|de5",
+            "桌子|zhuo1 zi5",
+            "前面|qian2 mian4",
+            "谈|tan2",
+            "一|yi1",
+            "谈|tan2"
+          ],
+          "spoken": "jin1 tian1/zai4/zhao1 pin4/hui4/shang4 , ye2/ke2 yi3/zhi2 jie1/lai2/wo3 men5/de5/zhuo1 zi5/qian2 mian5/tan2/yi4/tan2 .",
+          "de": "Heute auf der Jobmesse können Sie auch einfach an unseren Tisch kommen und mit uns sprechen.",
+          "lit": "Heute auf dem Einstellungstreffen kann man auch direkt vor unseren Tisch kommen und ein wenig sprechen."
+        },
+        {
+          "id": "h5-st49-13",
+          "look": "sign",
+          "zh": "儿童图书部门，十二月二十六日",
+          "words": [
+            "儿童|er2 tong2",
+            "图书|tu2 shu1",
+            "部门|bu4 men2",
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "六|liu4",
+            "日|ri4"
+          ],
+          "spoken": "er2 tong2/tu2 shu1/bu4 men2 , shi2/er4/yue4/er4/shi2/liu4/ri4",
+          "de": "Kinderbuchabteilung, 26. Dezember",
+          "lit": "Abteilung für Kinderbücher, 26. Dezember"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer sucht hier eine neue Kollegin oder einen neuen Kollegen?",
+          "options": [
+            "die Kinderbuchabteilung eines Verlags",
+            "eine Grundschule in Deutschland",
+            "ein Reisebüro"
+          ],
+          "answer": 0,
+          "at": "h5-st49-01"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st49-03",
+          "q": {
+            "id": "h5-st49-q1",
+            "zh": "出版社现在在做什么书？",
+            "words": [
+              "出版社|chu1 ban3 she4",
+              "现在|xian4 zai4",
+              "在|zai4",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "书|shu1"
+            ],
+            "spoken": "chu1 ban3 she4/xian4 zai4/zai4/zuo4/shen2 me5/shu1 ?",
+            "de": "An welchen Büchern arbeitet der Verlag gerade?"
+          },
+          "options": [
+            {
+              "id": "h5-st49-q1a",
+              "zh": "一套给德国孩子的汉语书。",
+              "words": [
+                "一|yi1",
+                "套|tao4",
+                "给|gei3",
+                "德国|de2 guo2",
+                "孩子|hai2 zi5",
+                "的|de5",
+                "汉语|han4 yu3",
+                "书|shu1"
+              ],
+              "spoken": "yi2/tao4/gei3/de2 guo2/hai2 zi5/de5/han4 yu3/shu1 .",
+              "de": "An einer Chinesischreihe für Kinder in Deutschland."
+            },
+            {
+              "id": "h5-st49-q1b",
+              "zh": "一本给大学生的德语书。",
+              "words": [
+                "一|yi1",
+                "本|ben3",
+                "给|gei3",
+                "大学生|da4 xue2 sheng1",
+                "的|de5",
+                "德语|de2 yu3",
+                "书|shu1"
+              ],
+              "spoken": "yi4/ben2/gei3/da4 xue2 sheng1/de5/de2 yu3/shu1 .",
+              "de": "An einem Deutschbuch für Studierende."
+            },
+            {
+              "id": "h5-st49-q1c",
+              "zh": "一套给老人的报纸。",
+              "words": [
+                "一|yi1",
+                "套|tao4",
+                "给|gei3",
+                "老人|lao3 ren2",
+                "的|de5",
+                "报纸|bao4 zhi3"
+              ],
+              "spoken": "yi2/tao4/gei2/lao3 ren2/de5/bao4 zhi3 .",
+              "de": "An einer Zeitung für alte Leute."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Bände hat die Reihe?",
+          "options": [
+            "vier",
+            "zwei",
+            "zweihundert"
+          ],
+          "answer": 0,
+          "at": "h5-st49-03"
+        },
+        {
+          "q": "Wann beginnt die Arbeit?",
+          "options": [
+            "im Juli nächsten Jahres",
+            "sofort",
+            "im Frühling nächsten Jahres"
+          ],
+          "answer": 0,
+          "at": "h5-st49-04"
+        },
+        {
+          "type": "gap",
+          "line": "h5-st49-05",
+          "gap": 11,
+          "wrong": [
+            "培训|pei2 xun4",
+            "招聘|zhao1 pin4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-st49-04",
+          "at": "h5-st49-06",
+          "q": {
+            "id": "h5-st49-q2",
+            "zh": "这个工作要跟谁联系？",
+            "words": [
+              "这个|zhe4 ge5",
+              "工作|gong1 zuo4",
+              "要|yao4",
+              "跟|gen1",
+              "谁|shei2",
+              "联系|lian2 xi4"
+            ],
+            "spoken": "zhe4 ge5/gong1 zuo4/yao4/gen1/shei2/lian2 xi4 ?",
+            "de": "Mit wem muss man bei dieser Arbeit Kontakt halten?"
+          },
+          "options": [
+            {
+              "id": "h5-st49-q2a",
+              "zh": "德国的学校和老师。",
+              "words": [
+                "德国|de2 guo2",
+                "的|de5",
+                "学校|xue2 xiao4",
+                "和|he2",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "de2 guo2/de5/xue2 xiao4/he2/lao3 shi1 .",
+              "de": "Mit Schulen und Lehrkräften in Deutschland."
+            },
+            {
+              "id": "h5-st49-q2b",
+              "zh": "医院的医生。",
+              "words": [
+                "医院|yi1 yuan4",
+                "的|de5",
+                "医生|yi1 sheng1"
+              ],
+              "spoken": "yi1 yuan4/de5/yi1 sheng1 .",
+              "de": "Mit Ärzten im Krankenhaus."
+            },
+            {
+              "id": "h5-st49-q2c",
+              "zh": "银行的客户。",
+              "words": [
+                "银行|yin2 hang2",
+                "的|de5",
+                "客户|ke4 hu4"
+              ],
+              "spoken": "yin2 hang2/de5/ke4 hu4 .",
+              "de": "Mit Bankkunden."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Sprachen soll man können?",
+          "options": [
+            "Chinesisch, Deutsch und Englisch",
+            "nur Chinesisch",
+            "Deutsch und Französisch"
+          ],
+          "answer": 0,
+          "at": "h5-st49-07"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st49-10",
+          "q": {
+            "id": "h5-st49-q3",
+            "zh": "出版社给新同事提供什么？",
+            "words": [
+              "出版社|chu1 ban3 she4",
+              "给|gei3",
+              "新|xin1",
+              "同事|tong2 shi4",
+              "提供|ti2 gong1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "chu1 ban3 she4/gei3/xin1/tong2 shi4/ti2 gong1/shen2 me5 ?",
+            "de": "Was bietet der Verlag der neuen Kollegin oder dem neuen Kollegen?"
+          },
+          "options": [
+            {
+              "id": "h5-st49-q3a",
+              "zh": "稳定的工作、培训，还有去德国出差的机会。",
+              "words": [
+                "稳定|wen3 ding4",
+                "的|de5",
+                "工作|gong1 zuo4",
+                "培训|pei2 xun4",
+                "还|hai2",
+                "有|you3",
+                "去|qu4",
+                "德国|de2 guo2",
+                "出差|chu1 chai1",
+                "的|de5",
+                "机会|ji1 hui4"
+              ],
+              "spoken": "wen3 ding4/de5/gong1 zuo4 , pei2 xun4 , hai2/you3/qu4/de2 guo2/chu1 chai1/de5/ji1 hui4 .",
+              "de": "Eine feste Stelle, Fortbildungen und die Möglichkeit, nach Deutschland zu reisen."
+            },
+            {
+              "id": "h5-st49-q3b",
+              "zh": "很高的工资和一辆汽车。",
+              "words": [
+                "很|hen3",
+                "高|gao1",
+                "的|de5",
+                "工资|gong1 zi1",
+                "和|he2",
+                "一|yi1",
+                "辆|liang4",
+                "汽车|qi4 che1"
+              ],
+              "spoken": "hen3/gao1/de5/gong1 zi1/he2/yi2/liang4/qi4 che1 .",
+              "de": "Ein sehr hohes Gehalt und ein Auto."
+            },
+            {
+              "id": "h5-st49-q3c",
+              "zh": "免费的房子。",
+              "words": [
+                "免费|mian3 fei4",
+                "的|de5",
+                "房子|fang2 zi5"
+              ],
+              "spoken": "mian3 fei4/de5/fang2 zi5 .",
+              "de": "Eine kostenlose Wohnung."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Bis wann soll man sich bewerben?",
+          "options": [
+            "bis zum 15. Januar",
+            "bis zum 26. Dezember",
+            "bis Juli"
+          ],
+          "answer": 0,
+          "at": "h5-st49-11"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "招聘|zhao1 pin4",
+            "实习|shi2 xi2",
+            "人才|ren2 cai2",
+            "简历|jian3 li4"
           ]
         }
       ],

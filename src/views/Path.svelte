@@ -1319,7 +1319,9 @@
                 >
                 <linearGradient id="roll-dusk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
               </defs>
-              {#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}
+              <!-- je Landschaft neue Pfade statt weiterverwendeter mit neuer Klasse und Form: Safari am iPad zeichnete nach dem
+                   Rollenwechsel die Hügel mit Verlauf nicht, bis die Seite aus anderem Grund neu gezeichnet wurde -->
+              {#key S}{#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}{/key}
               {#if painting && view.id === paintUnit}
                 <!-- gerade gemeistert: dieselbe Landschaft in Farbe, eine Maske gibt sie von links nach rechts frei -->
                 {@const RW = L.width + 2 * PAINT_EDGE}
@@ -1358,7 +1360,7 @@
                     <linearGradient id="roll-dusk-m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
                   </defs>
                   <rect class="paint-paper" x="0" y="0" width={L.width} height={L.height} />
-                  {#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}
+                  {#key S}{#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}{/key}
                 </g>
               {/if}
               {#if pathDone}<path class="way done" d={pathDone} />{/if}

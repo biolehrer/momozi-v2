@@ -10,7 +10,8 @@
 // Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
 // lib/recap.ts), nur mit Prüfvermerk. Für die Karte „Neues Wort“ der Gebrauch von Wörtern und Wortgruppen mit gleicher
 // deutscher Bedeutung (content/hskN/word-usage.json, lib/word-usage.ts), nur mit Prüfvermerk; dort auch die Bedeutungen
-// von Wörtern mit mehreren Funktionen für ihre Beispielsätze (lib/word-examples.ts). Beim Kennenlernen eines
+// von Wörtern mit mehreren Funktionen für ihre Beispielsätze (lib/word-examples.ts), und je Wort Beispielsätze von Hand
+// (content/hskN/word-examples.json), nur mit Prüfvermerk. Beim Kennenlernen eines
 // Zeichens seine Bausteine (content/hskN/bausteine.json, lib/zeichen/bausteine.ts), nur mit Prüfvermerk.
 import {
   allLinesVoiced,
@@ -65,7 +66,7 @@ import { wordKey, type Word, type WordListInfo } from './types'
 import { zhReader, type ZhReader } from './zh-text'
 import { WordsWithForms } from './word-forms'
 import { introOrder, usageIndex, type UsageIndex, type WordUsageFile } from './word-usage'
-import { sentenceOrder } from './word-examples'
+import { exampleIndex, sentenceOrder, type WordExample, type WordExampleFile } from './word-examples'
 
 const modules = import.meta.glob('/content/**/*.json', { import: 'default' })
 // Nur im Entwicklungsserver mit `--mode teststufe`: dazu die kleine Teststufe HSK 3 (scripts/teststufe/), als läge sie
@@ -102,6 +103,8 @@ export interface Course extends CourseIndex {
   usage: UsageIndex
   /** Reihenfolge, in der der Pfad die Wörter vorstellt (introOrder): mit welchen Wörtern man ein neues verwechseln kann */
   wordOrder: ReadonlyMap<string, number>
+  /** Beispielsätze von Hand für die Karte „Neues Wort“ (content/hskN/word-examples.json, nur mit Prüfvermerk) */
+  examples: ReadonlyMap<string, readonly WordExample[]>
   /** Reihenfolge, in der der Pfad die Sätze einführt: welche Beispielsätze zu einem Wort zuerst kommen (lib/word-examples.ts) */
   sentenceOrder: ReadonlyMap<string, number>
   /** Abschluss je Einheit (Unit.id): Zeichen und „Das kannst du jetzt“, nur geprüfte */
@@ -136,8 +139,10 @@ export function zhReaderFor(level: number): ZhReader | undefined {
   let reader = byLevel.get(level)
   if (!reader) {
     // zum Kurs gehören die HSK-Listen bis zu dieser Stufe und die Zusatzwörter (ohne Stufe); bei gleichen Zeichen gilt
-    // die Lesung aus den Listen (了 le, nicht das Zusatzwort 了 liǎo)
-    reader = zhReader(d.words, (k) => (d.wordLevel.get(k) ?? 0) <= level, d.sentences.values(), (k) => !d.wordLevel.has(k))
+    // die Lesung aus den Listen (了 le, nicht das Zusatzwort 了 liǎo). Die Beispielsätze der Karte „Neues Wort“
+    // bringen ihre Zerlegung mit, damit ihr Pinyin genau stimmt (还 hái oder huán)
+    const examples = [...d.examples.values()].flat()
+    reader = zhReader(d.words, (k) => (d.wordLevel.get(k) ?? 0) <= level, [...d.sentences.values(), ...examples], (k) => !d.wordLevel.has(k))
     byLevel.set(level, reader)
   }
   return reader
@@ -200,12 +205,13 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const practice = new Map<string, readonly string[]>()
   const recapFiles: (RecapFile | undefined)[] = []
   const usageFiles: WordUsageFile[] = []
+  const exampleFiles: WordExampleFile[] = []
   const bausteinFiles: (BausteinFile | undefined)[] = []
   const completeFiles: (CompleteFile | undefined)[] = []
   const inferFiles: (InferFile | undefined)[] = []
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp, gp, rc, wu, bs, ce, ie] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp, rc, wu, bs, ce, ie, we] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -220,12 +226,14 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<BausteinFile>(`/content/hsk${level}/bausteine.json`),
         content<CompleteFile>(`/content/hsk${level}/ergaenzen.json`),
         content<InferFile>(`/content/hsk${level}/erschliessen.json`),
+        content<WordExampleFile>(`/content/hsk${level}/word-examples.json`),
       ])
       bausteinFiles.push(bs)
       inferFiles.push(ie)
       completeFiles.push(ce)
       recapFiles.push(rc)
       if (wu && isReviewed(wu.reviewed)) usageFiles.push(wu)
+      if (we && isReviewed(we.reviewed)) exampleFiles.push(we)
       for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
       if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
       if (l) lessonFiles.push(l)
@@ -299,6 +307,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     parts,
     usage: usageIndex(usageFiles),
     wordOrder: introOrder(path),
+    examples: exampleIndex(exampleFiles),
     sentenceOrder: sentenceOrder(path),
     recaps: recapsOf(recapFiles),
     unitCounts: unitCounts(lessonFiles),

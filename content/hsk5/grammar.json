@@ -3522,6 +3522,268 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g840",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 396",
+      "title": "Entweder, oder: 或是 …，或是 …",
+      "summary": "或是 (huòshì) heißt „oder“. Doppelt gesetzt, vor zwei Möglichkeiten, heißt es „entweder … oder …“: Eine von beiden trifft zu. 毕业以后，我或是留在北京，或是回德国。 Nach dem Abschluss bleibe ich entweder in Peking oder gehe zurück nach Deutschland.",
+      "explain": [
+        "或是 steht jeweils vor dem Verb oder vor der ganzen Möglichkeit, das Subjekt steht davor: 他或是去，或是不去 (tā huòshì qù, huòshì bú qù) „er geht entweder hin oder nicht“. Es klingt etwas schriftlicher als 或者 (huòzhě), bedeutet aber dasselbe.",
+        "Auch einmal gesetzt verbindet 或是 zwei Wörter: 周末或是晚上 (zhōumò huòshì wǎnshang) „am Wochenende oder abends“. In Fragen nach „A oder B?“ steht dagegen 还是 (háishi): 你去还是我去？"
+      ],
+      "patterns": [
+        {
+          "form": "A 或是 V1，或是 V2",
+          "de": "A tut entweder V1 oder V2"
+        },
+        {
+          "form": "X 或是 Y",
+          "de": "X oder Y (eins von beiden)"
+        }
+      ],
+      "examples": [
+        "h5-l137-s33",
+        "h5-l137-s35",
+        "h5-l137-s36"
+      ],
+      "pitfalls": [
+        "In einer Frage „A oder B?“ steht 还是, nicht 或是: 你喝茶还是喝咖啡？"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g841",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die Beamtenprüfung (考公)",
+      "summary": "Eine Stelle im Staatsdienst gilt in China als besonders sicher. Wer Beamter oder Beamtin werden will, ein 公务员 (gōngwùyuán), muss eine schriftliche Prüfung bestehen. Das Lernen und Antreten dafür heißt kurz 考公 (kǎo gōng).",
+      "explain": [
+        "Die Prüfung für die Behörden des Staates heißt 国考 (guókǎo) und findet jedes Jahr Ende November statt. Für die Stellen des Jahres 2026 wurden 3,718 Millionen Bewerbungen zugelassen, auf 38.100 Stellen, im Schnitt etwa 98 auf eine Stelle. Seit dieser Runde darf man bis 38 Jahre alt sein, vorher galt 35. Dazu kommen die Prüfungen der Provinzen, 省考 (shěngkǎo).",
+        "Geprüft wird an einem Tag: vormittags allgemeine Fähigkeiten wie Rechnen, Lesen und Logik, kurz 行测 (xíngcè), nachmittags ein Aufsatz zu Fragen aus Politik und Gesellschaft, kurz 申论 (shēnlùn). Eine sichere Stelle nennt man im Alltag 铁饭碗 (tiě fànwǎn), „eiserne Reisschüssel“, weil sie nicht zerbricht."
+      ],
+      "patterns": [
+        {
+          "form": "考公务员 (kǎo gōngwùyuán)",
+          "de": "die Beamtenprüfung machen"
+        },
+        {
+          "form": "铁饭碗 (tiě fànwǎn)",
+          "de": "eine sichere Stelle, „eiserne Reisschüssel“"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g842",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 372",
+      "title": "So oder so: X是它，Y也是它",
+      "summary": "Mit X是它，Y也是它 sagt man, dass Gutes und Schweres von derselben Sache kommen: Man bekommt beides zusammen. 好是它 (hǎo shì tā)，坏也是它，你没有别的选择。 Das Gute kommt davon und das Schlechte auch, du hast keine andere Wahl.",
+      "explain": [
+        "X und Y sind meist Gegensätze aus einem Wort: 好 (hǎo) und 坏 (huài), 苦 (kǔ) und 甜 (tián), 累 (lèi) und 开心 (kāixīn). 它 (tā) steht für die Sache, über die man gerade spricht, etwa eine Stelle, einen Laden oder eine Entscheidung; sie wird meist vorher genannt.",
+        "Der Satz klingt fest, fast wie ein Spruch. Oft folgt ein Schluss: 你没有别的选择 (nǐ méiyǒu biéde xuǎnzé) „du hast keine andere Wahl“ oder 我不后悔 (wǒ bú hòuhuǐ) „ich bereue es nicht“."
+      ],
+      "patterns": [
+        {
+          "form": "X 是它，Y 也是它",
+          "de": "X und Y kommen beide von dieser Sache"
+        }
+      ],
+      "examples": [
+        "h5-l138-s20",
+        "h5-l138-s21",
+        "h5-l138-s22"
+      ],
+      "pitfalls": [
+        "Beide Hälften brauchen 是它: nicht 好是它 (hǎo shì tā)，坏也, sondern 好是它 (hǎo shì tā)，坏也是它."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g843",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 353",
+      "title": "Für, mit, als: 替, 同, 较",
+      "summary": "Drei Wörter, die vor einer Person oder Sache stehen wie eine Präposition. 替 (tì) heißt „für, an Stelle von“: 同事替我照顾狗。 Eine Kollegin kümmert sich für mich um den Hund. 同 (tóng) heißt „mit“ und „wie“: 我得同父母谈谈。 (wǒ děi tóng fùmǔ tántan) Ich muss mit meinen Eltern reden. 较 (jiào) heißt „im Vergleich zu“: 今年的学生较去年多。 Dieses Jahr gibt es mehr Studierende als letztes Jahr.",
+      "explain": [
+        "替 sagt, dass man etwas an Stelle eines anderen oder ihm zuliebe tut: 替我问好 (tì wǒ wènhǎo) „grüß von mir“, 我替你高兴 (wǒ tì nǐ gāoxìng) „ich freue mich für dich“. 同 bedeutet dasselbe wie 跟 (gēn) und 和 (hé), klingt aber schriftlicher: 同朋友商量 (tóng péngyou shāngliang) „mit Freunden besprechen“, 同德语一样 (tóng Déyǔ yíyàng) „genauso wie Deutsch“.",
+        "较 vor einem Vergleichspunkt bedeutet dasselbe wie 比 (bǐ), steht aber vor allem in Berichten und Zeitungen: 较去年增加了 (jiào qùnián zēngjiā le) „ist gegenüber dem Vorjahr gestiegen“. Danach folgt ein Adjektiv oder ein Verb wie 增加 (zēngjiā) oder 减少 (jiǎnshǎo)."
+      ],
+      "patterns": [
+        {
+          "form": "替 + Person + Verb",
+          "de": "für jemanden, an seiner Stelle etwas tun"
+        },
+        {
+          "form": "同 + Person + Verb",
+          "de": "mit jemandem etwas tun"
+        },
+        {
+          "form": "A 较 B + Adjektiv",
+          "de": "A ist im Vergleich zu B …"
+        }
+      ],
+      "examples": [
+        "h5-l139-s34",
+        "h5-l139-s32",
+        "h5-l139-s35"
+      ],
+      "pitfalls": [
+        "替 heißt „für“ nur im Sinn von „an Stelle von, jemandem zuliebe“. Für einen Zweck steht 为 (wèi): 为考试学习 (wèi kǎoshì xuéxí) „für die Prüfung lernen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g870",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 350",
+      "title": "Im Gegenteil, umsonst, genau richtig: 反而, 白, 刚好",
+      "summary": "Drei Wörter, die vor dem Verb stehen und sagen, wie etwas ausgeht. 反而 (fǎn’ér) heißt „im Gegenteil, stattdessen“: Es kommt anders, als man denkt. 白 (bái) heißt „umsonst, vergeblich“. 刚好 (gānghǎo) heißt „genau richtig, gerade passend“. 我白来了 (wǒ bái lái le)。 Ich bin umsonst gekommen.",
+      "explain": [
+        "反而 steht im zweiten Teil des Satzes, oft nach 不但没有 (búdàn méiyǒu) oder 不但不: 他不但没生气，反而笑了 (tā búdàn méi shēngqì, fǎn’ér xiào le) „er hat sich nicht geärgert, im Gegenteil, er hat gelacht“. Es geht auch allein: 吃了药反而更累了 (chī le yào fǎn’ér gèng lèi le) „nach der Tablette war ich sogar noch müder“.",
+        "白 vor einem Verb heißt nicht „weiß“, sondern „umsonst“: 白等 (bái děng) „umsonst warten“, 白跑一趟 (bái pǎo yí tàng) „den Weg umsonst machen“. 刚好 bedeutet dasselbe wie 正好 (zhènghǎo): 你来得刚好 (nǐ lái de gānghǎo) „du kommst genau richtig“, 刚好一样大 (gānghǎo yíyàng dà) „genau gleich groß“."
+      ],
+      "patterns": [
+        {
+          "form": "…，反而 + Verb/Adjektiv",
+          "de": "im Gegenteil, stattdessen"
+        },
+        {
+          "form": "白 + Verb",
+          "de": "etwas umsonst tun"
+        },
+        {
+          "form": "刚好 + Verb/Adjektiv",
+          "de": "genau richtig, gerade passend"
+        }
+      ],
+      "examples": [
+        "h5-l142-s20",
+        "h5-l142-s24",
+        "h5-l142-s25"
+      ],
+      "pitfalls": [
+        "反而 braucht einen Gegensatz zu dem, was man erwartet hat. Ohne ihn steht 却 (què) oder 但是: nicht 我很累，反而去跑步 (wǒ hěn lèi, fǎn’ér qù pǎobù), sondern 我很累，却还是去跑步了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g871",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 341",
+      "title": "Einander und so sehr: 彼此, 如此",
+      "summary": "Zwei Wörter aus der Schriftsprache, die auch im Gespräch oft vorkommen. 彼此 (bǐcǐ) heißt „einander, gegenseitig“: Beide tun dasselbe füreinander. 如此 (rúcǐ) heißt „so, derart“. 我们彼此很了解 (wǒmen bǐcǐ hěn liǎojiě)。 Wir kennen einander gut.",
+      "explain": [
+        "彼此 kann vor dem Verb stehen wie 互相 (hùxiāng): 彼此帮助 (bǐcǐ bāngzhù) „einander helfen“. Anders als 互相 steht es auch als Objekt oder nach 对: 信任彼此 (xìnrèn bǐcǐ) „einander vertrauen“, 对彼此的了解 (duì bǐcǐ de liǎojiě) „was man voneinander weiß“.",
+        "如此 steht vor einem Adjektiv wie 这么 (zhème): 如此重要 (rúcǐ zhòngyào) „so wichtig“. Es kann auch allein am Satzende stehen: 年年如此 (niánnián rúcǐ) „jedes Jahr ist es so“, 事情就是如此 (shìqing jiùshì rúcǐ) „so ist es nun einmal“."
+      ],
+      "patterns": [
+        {
+          "form": "彼此 + Verb",
+          "de": "einander, gegenseitig etwas tun"
+        },
+        {
+          "form": "对彼此 …",
+          "de": "füreinander, voneinander"
+        },
+        {
+          "form": "如此 + Adjektiv",
+          "de": "so, derart"
+        },
+        {
+          "form": "…，年年如此",
+          "de": "jedes Jahr ist es so"
+        }
+      ],
+      "examples": [
+        "h5-l143-s20",
+        "h5-l143-s21",
+        "h5-l143-s22"
+      ],
+      "pitfalls": [
+        "彼此 meint immer zwei oder mehr, die füreinander handeln. Für „sich selbst“ steht 自己 (zìjǐ): nicht 他彼此照顾 (tā bǐcǐ zhàogù), sondern 他照顾自己."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g872",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 370",
+      "title": "Weder sitzen noch stehen: X也不是，Y也不是",
+      "summary": "Mit X也不是，Y也不是 sagt man, dass weder das eine noch das andere geht: Man weiß nicht, was man tun soll, meist vor Aufregung oder Verlegenheit. 他紧张得 (tā jǐnzhāng de) 坐也不是，站也不是。 Er ist so nervös, dass er weder sitzen noch stehen kann.",
+      "explain": [
+        "X und Y sind zwei Verben, die Gegensätze bilden: 坐 (zuò) und 站 (zhàn), 走 (zǒu) und 留 (liú), 哭 (kū) und 笑 (xiào), 说 (shuō) und 不说. Davor steht oft ein Gefühl mit 得 (de): 急得 (jí de), 紧张得 (jǐnzhāng de).",
+        "Der Satz beschreibt, wie es jemandem geht, nicht, was er tut. Man nutzt ihn für andere und für sich selbst: 我哭也不是，笑也不是 (wǒ kū yě bú shì, xiào yě bú shì) „ich wusste nicht, ob ich weinen oder lachen sollte“."
+      ],
+      "patterns": [
+        {
+          "form": "X 也不是，Y 也不是",
+          "de": "weder X noch Y geht, man weiß nicht, was man tun soll"
+        },
+        {
+          "form": "… 得 (de) X 也不是，Y 也不是",
+          "de": "so …, dass weder X noch Y geht"
+        }
+      ],
+      "examples": [
+        "h5-l144-s19",
+        "h5-l144-s20",
+        "h5-l144-s21"
+      ],
+      "pitfalls": [
+        "Beide Hälften brauchen 也不是: nicht 坐也不是，站 (zuò yě bú shì, zhàn), sondern 坐也不是，站也不是."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g873",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: 领证 und Hochzeitsfeier",
+      "summary": "In China heiratet man in zwei Schritten. Rechtlich verheiratet ist ein Paar, sobald es sich beim Standesamt eintragen lässt und die Heiratsurkunde bekommt, das 结婚证 (jiéhūnzhèng). Das nennt man kurz 领证 (lǐng zhèng) „die Urkunde abholen“. Die große Feier mit Familie und Gästen, das 婚礼 (hūnlǐ), ist ein eigener Tag, oft Wochen oder Monate später.",
+      "explain": [
+        "Zum Standesamt, dem 婚姻登记处 (hūnyīn dēngjìchù), gehen beide zusammen; Männer dürfen ab 22, Frauen ab 20 Jahren heiraten. Seit dem 10. Mai 2025 geht das an jedem Standesamt in ganz China, und man braucht nur noch den Personalausweis (身份证, shēnfènzhèng) und eine unterschriebene Erklärung, nicht mehr das Familienregister (户口本, hùkǒuběn). Jeder der beiden bekommt ein rotes Heft. Viele wählen ein Datum mit schönem Klang, etwa den 20. Mai: 五二零 (wǔ èr líng) klingt ähnlich wie 我爱你 (wǒ ài nǐ).",
+        "Zum 婚礼 laden Braut und Bräutigam, 新娘 (xīnniáng) und 新郎 (xīnláng), zu einem großen Essen ein. Hingehen heißt 喝喜酒 (hē xǐjiǔ) „den Freudenwein trinken“. Die Gäste bringen einen roten Umschlag mit Geld, das Paar verteilt Hochzeitsbonbons, 喜糖 (xǐtáng), und überall hängt das doppelte Glückszeichen 囍 (xǐ)."
+      ],
+      "patterns": [
+        {
+          "form": "领证 (lǐng zhèng)",
+          "de": "standesamtlich heiraten, die Heiratsurkunde abholen"
+        },
+        {
+          "form": "办婚礼 (bàn hūnlǐ)",
+          "de": "eine Hochzeitsfeier ausrichten"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
