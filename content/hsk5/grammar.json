@@ -1844,6 +1844,67 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-g420",
+      "level": 5,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Livestreams und Verkaufen im Netz",
+      "summary": "In China schauen sehr viele Menschen Livestreams, 直播 (zhíbō), meist auf dem Handy: Sendungen aus dem Alltag, Spiele, Unterricht, Konzerte. Die Zuschauer schreiben dabei Fragen und Kommentare, die im Bild erscheinen, und wer sendet, antwortet sofort.",
+      "explain": [
+        "Laut dem chinesischen Netzwerk-Informationszentrum CNNIC (Bericht vom März 2026) schauten Ende 2025 rund 813 Millionen Menschen in China Livestreams, gut sieben von zehn Netznutzern.",
+        "Sehr beliebt ist das Verkaufen im Livestream, 直播带货 (zhíbō dài huò): Jemand stellt vor der Kamera Waren vor, probiert sie aus und beantwortet Fragen, und die Zuschauer kaufen mit einem Tipp auf dem Handy. Auch Bauern verkaufen so Obst oder Tee direkt aus ihrem Dorf.",
+        "Für das Verkaufen im Livestream gelten seit dem 25. Mai 2021 eigene Vorschriften von sieben Behörden, etwa dass man nichts Falsches über eine Ware sagen darf."
+      ],
+      "patterns": [
+        {
+          "form": "直播 (zhíbō)",
+          "de": "live übertragen, Livestream"
+        },
+        {
+          "form": "直播带货 (zhíbō dài huò)",
+          "de": "Waren im Livestream verkaufen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "h5-g421",
+      "level": 5,
+      "ref": "HSK-Lehrplan 2025, Stufe 5: Nr. 380",
+      "title": "Was einer sagt, gilt: 说什么就是什么",
+      "summary": "Verb + 什么 (就) 是什么 heißt: Was jemand sagt oder will, das gilt, und niemand widerspricht. 在店里，马师傅说什么就是什么。 Im Laden gilt, was Meister Ma sagt.",
+      "explain": [
+        "Vorne steht, wer bestimmt, dahinter das Verb mit 什么, meist 说 oder 想. 就 kann wegfallen: 你说什么是什么 „wie du meinst“.",
+        "Oft klingt mit, dass einer allein bestimmt und die anderen sich fügen. Verneint heißt es, so geht es nicht: 做节目不能你想什么就是什么。 Eine Sendung kann man nicht einfach so machen, wie man gerade Lust hat.",
+        "Ähnlich gebaut ist „… 什么 就 … 什么“ aus Lektion {lektion:h3-g45}, etwa 想吃什么就吃什么 „iss, was du willst“: Dort steht zweimal dasselbe Verb. Hier steht hinten immer 是什么: Was gesagt wird, das gilt."
+      ],
+      "patterns": [
+        {
+          "form": "Person + 说 / 想 + 什么 + (就) + 是什么",
+          "de": "was … sagt oder will, gilt"
+        },
+        {
+          "form": "不能 + Person + 想什么就是什么",
+          "de": "es geht nicht, dass einfach gilt, was … will"
+        }
+      ],
+      "examples": [
+        "h5-l73-s06",
+        "h5-l73-s08",
+        "h5-l73-s09"
+      ],
+      "pitfalls": [
+        "什么 steht zweimal, das zweite direkt nach 是: 说什么就是什么, nicht 说什么就是."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
