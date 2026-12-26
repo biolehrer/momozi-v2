@@ -23881,6 +23881,987 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-cv24",
+      "title": "Warum?",
+      "scene": "Beim Experiment in Pauls Küche fragt die Tochter bei jedem Schritt: Warum?",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "nver": {
+          "name": "女儿",
+          "de": "Pauls Tochter",
+          "voice": "f"
+        },
+        "sohn": {
+          "name": "儿子",
+          "de": "Pauls Sohn",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-cv24-01",
+          "who": "nver",
+          "zh": "丽娜姐姐，你看！沙子里的水流得这么快！为什么？",
+          "words": [
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "你|ni3",
+            "看|kan4",
+            "沙子|sha1 zi5",
+            "里|li3",
+            "的|de5",
+            "水|shui3",
+            "流|liu2",
+            "得|de5",
+            "这么|zhe4 me5",
+            "快|kuai4",
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "li4 na4/jie3 jie5 , ni3/kan4 ! sha1 zi5/li3/de5/shui3/liu2/de5/zhe4 me5/kuai4 ! wei4 shen2 me5 ?",
+          "de": "Lena, schau mal! Das Wasser läuft so schnell durch den Sand! Warum?",
+          "lit": "Große Schwester Lena, schau! Das Wasser im Sand fließt so schnell! Warum?"
+        },
+        {
+          "id": "h5-cv24-02",
+          "who": "lena",
+          "zh": "因为沙子吸收不了多少水，水很快就跟沙子分离了。",
+          "words": [
+            "因为|yin1 wei4",
+            "沙子|sha1 zi5",
+            "吸收|xi1 shou1",
+            "不|bu4",
+            "了|liao3",
+            "多少|duo1 shao5",
+            "水|shui3",
+            "水|shui3",
+            "很|hen3",
+            "快|kuai4",
+            "就|jiu4",
+            "跟|gen1",
+            "沙子|sha1 zi5",
+            "分离|fen1 li2",
+            "了|liao3"
+          ],
+          "spoken": "yin1 wei4/sha1 zi5/xi1 shou1/bu4/liao3/duo1 shao5/shui3 , shui2/hen3/kuai4/jiu4/gen1/sha1 zi5/fen1 li2/liao3 .",
+          "de": "Weil Sand nicht viel Wasser aufnehmen kann, deshalb trennt sich das Wasser schnell vom Sand.",
+          "lit": "Weil Sand nicht viel Wasser aufnehmen kann, trennt sich das Wasser sehr schnell vom Sand.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为沙子太软了，水都被它吃了。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "沙子|sha1 zi5",
+                  "太|tai4",
+                  "软|ruan3",
+                  "了|le5",
+                  "水|shui3",
+                  "都|dou1",
+                  "被|bei4",
+                  "它|ta1",
+                  "吃|chi1",
+                  "了|le5"
+                ],
+                "spoken": "yin1 wei4/sha1 zi5/tai4/ruan3/le5 , shui3/dou1/bei4/ta1/chi1/le5 .",
+                "de": "Weil Sand zu weich ist und das ganze Wasser frisst.",
+                "why": "Das Wasser läuft ja unten heraus."
+              },
+              {
+                "zh": "因为这个盆是圆的。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "这个|zhe4 ge5",
+                  "盆|pen2",
+                  "是|shi4",
+                  "圆|yuan2",
+                  "的|de5"
+                ],
+                "spoken": "yin1 wei4/zhe4 ge5/pen2/shi4/yuan2/de5 .",
+                "de": "Weil der Topf rund ist.",
+                "why": "Alle drei Töpfe sind rund."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv24-03",
+          "who": "nver",
+          "zh": "为什么沙子吸收不了多少水？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "沙子|sha1 zi5",
+            "吸收|xi1 shou1",
+            "不|bu4",
+            "了|liao3",
+            "多少|duo1 shao5",
+            "水|shui3"
+          ],
+          "spoken": "wei4 shen2 me5/sha1 zi5/xi1 shou1/bu4/liao3/duo1 shao5/shui3 ?",
+          "de": "Warum kann Sand nicht viel Wasser aufnehmen?",
+          "lit": "Warum kann Sand nicht viel Wasser aufnehmen?"
+        },
+        {
+          "id": "h5-cv24-04",
+          "who": "lena",
+          "zh": "因为沙子里只有沙子。花园里的土就不一样，很软，里面还有很多小叶子。",
+          "words": [
+            "因为|yin1 wei4",
+            "沙子|sha1 zi5",
+            "里|li3",
+            "只有|zhi3 you3",
+            "沙子|sha1 zi5",
+            "花园|hua1 yuan2",
+            "里|li3",
+            "的|de5",
+            "土|tu3",
+            "就|jiu4",
+            "不|bu4",
+            "一样|yi2 yang4",
+            "很|hen3",
+            "软|ruan3",
+            "里面|li3 mian4",
+            "还|hai2",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "小|xiao3",
+            "叶子|ye4 zi5"
+          ],
+          "spoken": "yin1 wei4/sha1 zi5/li2/zhi2 you3/sha1 zi5 . hua1 yuan2/li3/de5/tu3/jiu4/bu4/yi2 yang4 , hen2/ruan3 , li3 mian5/hai2/you2/hen3/duo1/xiao3/ye4 zi5 .",
+          "de": "Weil im Sand nur Sand ist. Gartenerde ist anders: Sie ist weich, und es sind viele kleine Blätter darin.",
+          "lit": "Weil im Sand nur Sand ist. Die Erde im Garten ist eben anders, sie ist weich, darin gibt es noch viele kleine Blätter.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为沙子是从海边来的，海水太多了。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "沙子|sha1 zi5",
+                  "是|shi4",
+                  "从|cong2",
+                  "海|hai3",
+                  "边|bian1",
+                  "来|lai2",
+                  "的|de5",
+                  "海|hai3",
+                  "水|shui3",
+                  "太|tai4",
+                  "多|duo1",
+                  "了|le5"
+                ],
+                "spoken": "yin1 wei4/sha1 zi5/shi4/cong2/hai3/bian1/lai2/de5 , hai2/shui3/tai4/duo1/le5 .",
+                "de": "Weil Sand vom Meer kommt und dort zu viel Wasser ist.",
+                "why": "Das erklärt nicht, warum Wasser durchläuft."
+              },
+              {
+                "zh": "因为我们倒的水太少了。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "我们|wo3 men5",
+                  "倒|dao3",
+                  "的|de5",
+                  "水|shui3",
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5"
+                ],
+                "spoken": "yin1 wei4/wo3 men5/dao3/de5/shui3/tai4/shao3/le5 .",
+                "de": "Weil wir zu wenig Wasser hineingegossen haben.",
+                "why": "In jeden Topf kam gleich viel Wasser."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv24-05",
+          "who": "nver",
+          "zh": "为什么花园里的土里有叶子？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "花园|hua1 yuan2",
+            "里|li3",
+            "的|de5",
+            "土|tu3",
+            "里|li3",
+            "有|you3",
+            "叶子|ye4 zi5"
+          ],
+          "spoken": "wei4 shen2 me5/hua1 yuan2/li3/de5/tu2/li2/you3/ye4 zi5 ?",
+          "de": "Warum sind in der Gartenerde Blätter?",
+          "lit": "Warum gibt es in der Erde im Garten Blätter?"
+        },
+        {
+          "id": "h5-cv24-06",
+          "who": "lena",
+          "zh": "秋天叶子从树上掉下来，过了很久，就慢慢变成了土。",
+          "words": [
+            "秋天|qiu1 tian1",
+            "叶子|ye4 zi5",
+            "从|cong2",
+            "树|shu4",
+            "上|shang4",
+            "掉|diao4",
+            "下来|xia4 lai2",
+            "过|guo4",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "就|jiu4",
+            "慢|man4",
+            "慢|man4",
+            "变成|bian4 cheng2",
+            "了|le5",
+            "土|tu3"
+          ],
+          "spoken": "qiu1 tian1/ye4 zi5/cong2/shu4/shang5/diao4/xia4 lai5 , guo4/le5/hen2/jiu3 , jiu4/man4/man4/bian4 cheng2/le5/tu3 .",
+          "de": "Im Herbst fallen die Blätter von den Bäumen, und nach langer Zeit werden sie langsam zu Erde.",
+          "lit": "Im Herbst fallen die Blätter vom Baum herunter, nachdem lange Zeit vergangen ist, werden sie langsam zu Erde."
+        },
+        {
+          "id": "h5-cv24-07",
+          "who": "sohn",
+          "zh": "妹妹，你的问题太多了！我们快看看第三个盆吧。",
+          "words": [
+            "妹妹|mei4 mei5",
+            "你|ni3",
+            "的|de5",
+            "问题|wen4 ti2",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "我们|wo3 men5",
+            "快|kuai4",
+            "看看|kan4 kan5",
+            "第|di4",
+            "三|san1",
+            "个|ge4",
+            "盆|pen2",
+            "吧|ba5"
+          ],
+          "spoken": "mei4 mei5 , ni3/de5/wen4 ti2/tai4/duo1/le5 ! wo3 men5/kuai4/kan4 kan5/di4/san1/ge5/pen2/ba5 .",
+          "de": "Schwesterchen, du hast zu viele Fragen! Lass uns lieber schnell den dritten Topf anschauen.",
+          "lit": "Jüngere Schwester, deine Fragen sind zu viele! Lass uns schnell den dritten Topf anschauen."
+        },
+        {
+          "id": "h5-cv24-08",
+          "who": "nver",
+          "zh": "好吧。那硬土上的水为什么不往下走？",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "那|na4",
+            "硬|ying4",
+            "土|tu3",
+            "上|shang4",
+            "的|de5",
+            "水|shui3",
+            "为什么|wei4 shen2 me5",
+            "不|bu4",
+            "往|wang3",
+            "下|xia4",
+            "走|zou3"
+          ],
+          "spoken": "hao3/ba5 . na4/ying4/tu3/shang4/de5/shui3/wei4 shen2 me5/bu4/wang3/xia4/zou3 ?",
+          "de": "Na gut. Und warum sickert das Wasser auf der harten Erde nicht ein?",
+          "lit": "Gut. Und warum geht das Wasser auf der harten Erde nicht nach unten?"
+        },
+        {
+          "id": "h5-cv24-09",
+          "who": "lena",
+          "zh": "因为这种土太硬了，水进不去，就在上面形成了一层。",
+          "words": [
+            "因为|yin1 wei4",
+            "这|zhe4",
+            "种|zhong3",
+            "土|tu3",
+            "太|tai4",
+            "硬|ying4",
+            "了|le5",
+            "水|shui3",
+            "进|jin4",
+            "不|bu4",
+            "去|qu4",
+            "就|jiu4",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "形成|xing2 cheng2",
+            "了|le5",
+            "一|yi1",
+            "层|ceng2"
+          ],
+          "spoken": "yin1 wei4/zhe4/zhong2/tu3/tai4/ying4/le5 , shui3/jin4/bu2/qu4 , jiu4/zai4/shang4 mian5/xing2 cheng2/le5/yi4/ceng2 .",
+          "de": "Weil diese Erde zu hart ist. Das Wasser kommt nicht hinein und bildet oben eine Schicht.",
+          "lit": "Weil diese Art Erde zu hart ist, das Wasser kann nicht hineingehen, darum hat es oben eine Schicht gebildet.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为硬土上的水化了。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "硬|ying4",
+                  "土|tu3",
+                  "上|shang4",
+                  "的|de5",
+                  "水|shui3",
+                  "化|hua4",
+                  "了|le5"
+                ],
+                "spoken": "yin1 wei4/ying4/tu3/shang4/de5/shui3/hua4/le5 .",
+                "de": "Weil das Wasser auf der harten Erde geschmolzen ist.",
+                "why": "Schmelzen kann Eis, nicht Wasser."
+              },
+              {
+                "zh": "因为这个盆放斜了。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "这个|zhe4 ge5",
+                  "盆|pen2",
+                  "放|fang4",
+                  "斜|xie2",
+                  "了|le5"
+                ],
+                "spoken": "yin1 wei4/zhe4 ge5/pen2/fang4/xie2/le5 .",
+                "de": "Weil der Topf schief steht.",
+                "why": "Schief stand der zweite Topf."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv24-10",
+          "who": "nver",
+          "zh": "那路边的土为什么这么硬？",
+          "words": [
+            "那|na4",
+            "路边|lu4 bian1",
+            "的|de5",
+            "土|tu3",
+            "为什么|wei4 shen2 me5",
+            "这么|zhe4 me5",
+            "硬|ying4"
+          ],
+          "spoken": "na4/lu4 bian1/de5/tu3/wei4 shen2 me5/zhe4 me5/ying4 ?",
+          "de": "Und warum ist die Erde am Wegrand so hart?",
+          "lit": "Dann, warum ist die Erde am Straßenrand so hart?"
+        },
+        {
+          "id": "h5-cv24-11",
+          "who": "lena",
+          "zh": "这个……我也不知道了。",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "了|le5"
+          ],
+          "spoken": "zhe4 ge5/wo2/ye3/bu4/zhi1 dao4/le5 .",
+          "de": "Tja … das weiß ich auch nicht mehr.",
+          "lit": "Das … weiß ich auch nicht mehr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为硬土喜欢硬。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "硬|ying4",
+                  "土|tu3",
+                  "喜欢|xi3 huan5",
+                  "硬|ying4"
+                ],
+                "spoken": "yin1 wei4/ying4/tu2/xi3 huan5/ying4 .",
+                "de": "Weil harte Erde gern hart ist.",
+                "why": "Das ist keine Antwort."
+              },
+              {
+                "zh": "别问了，这个问题不重要。",
+                "words": [
+                  "别|bie2",
+                  "问|wen4",
+                  "了|le5",
+                  "这个|zhe4 ge5",
+                  "问题|wen4 ti2",
+                  "不|bu4",
+                  "重要|zhong4 yao4"
+                ],
+                "spoken": "bie2/wen4/le5 , zhe4 ge5/wen4 ti2/bu2/zhong4 yao4 .",
+                "de": "Hör auf zu fragen, die Frage ist nicht wichtig.",
+                "why": "Lena sagt ehrlich, dass sie es nicht weiß."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv24-12",
+          "who": "sohn",
+          "zh": "哈哈，原来丽娜姐姐也有不知道的事！",
+          "words": [
+            "哈|ha1",
+            "哈|ha1",
+            "原来|yuan2 lai2",
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "也|ye3",
+            "有|you3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "ha1/ha1 , yuan2 lai2/li4 na4/jie3 jie5/ye2/you3/bu4/zhi1 dao4/de5/shi4 !",
+          "de": "Haha, auch Lena weiß also nicht alles!",
+          "lit": "Haha, es stellt sich heraus, dass große Schwester Lena auch Dinge hat, die sie nicht weiß!"
+        },
+        {
+          "id": "h5-cv24-13",
+          "who": "lena",
+          "zh": "当然有。不知道就去查，做科研就是这样。",
+          "words": [
+            "当然|dang1 ran2",
+            "有|you3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "就|jiu4",
+            "去|qu4",
+            "查|cha2",
+            "做|zuo4",
+            "科研|ke1 yan2",
+            "就是|jiu4 shi4",
+            "这样|zhe4 yang4"
+          ],
+          "spoken": "dang1 ran2/you3 . bu4/zhi1 dao4/jiu4/qu4/cha2 , zuo4/ke1 yan2/jiu4 shi4/zhe4 yang4 .",
+          "de": "Natürlich. Wenn man etwas nicht weiß, schaut man nach, so geht Forschung.",
+          "lit": "Natürlich gibt es die. Wenn man nicht weiß, geht man nachschlagen, Forschung machen ist eben so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "当然没有，我什么都知道。",
+                "words": [
+                  "当然|dang1 ran2",
+                  "没有|mei2 you3",
+                  "我|wo3",
+                  "什么|shen2 me5",
+                  "都|dou1",
+                  "知道|zhi1 dao4"
+                ],
+                "spoken": "dang1 ran2/mei2 you3 , wo3/shen2 me5/dou1/zhi1 dao4 .",
+                "de": "Natürlich nicht, ich weiß alles.",
+                "why": "Sie hat es gerade nicht gewusst."
+              },
+              {
+                "zh": "不知道就别做实验了。",
+                "words": [
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "就|jiu4",
+                  "别|bie2",
+                  "做|zuo4",
+                  "实验|shi2 yan4",
+                  "了|le5"
+                ],
+                "spoken": "bu4/zhi1 dao4/jiu4/bie2/zuo4/shi2 yan4/le5 .",
+                "de": "Wenn man es nicht weiß, lässt man das Experiment lieber.",
+                "why": "Lena will weiterforschen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv24-14",
+          "who": "sohn",
+          "zh": "我知道！每天很多人在上面走，车也在上面开，土就越来越硬了。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "每|mei3",
+            "天|tian1",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "走|zou3",
+            "车|che1",
+            "也|ye3",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "开|kai1",
+            "土|tu3",
+            "就|jiu4",
+            "越|yue4",
+            "来|lai2",
+            "越|yue4",
+            "硬|ying4",
+            "了|le5"
+          ],
+          "spoken": "wo3/zhi1 dao4 ! mei3/tian1/hen3/duo1/ren2/zai4/shang4 mian5/zou3 , che1/ye3/zai4/shang4 mian5/kai1 , tu3/jiu4/yue4/lai2/yue4/ying4/le5 .",
+          "de": "Ich weiß es! Jeden Tag laufen viele Leute darüber und Autos fahren darauf, und die Erde wird immer härter.",
+          "lit": "Ich weiß es! Jeden Tag gehen viele Menschen oben darauf, Autos fahren auch darauf, die Erde wird eben immer härter."
+        },
+        {
+          "id": "h5-cv24-15",
+          "who": "nver",
+          "zh": "哥哥，真有你的！你是怎么知道的？",
+          "words": [
+            "哥哥|ge1 ge5",
+            "真|zhen1",
+            "有|you3",
+            "你|ni3",
+            "的|de5",
+            "你|ni3",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "的|de5"
+          ],
+          "spoken": "ge1 ge5 , zhen1/you2/ni3/de5 ! ni3/shi4/zen3 me5/zhi1 dao4/de5 ?",
+          "de": "Wow, Bruder! Woher weißt du das?",
+          "lit": "Älterer Bruder, du hast es wirklich drauf! Wie hast du es gewusst?"
+        },
+        {
+          "id": "h5-cv24-16",
+          "who": "sohn",
+          "zh": "我……我刚才在手机上查的。",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "刚才|gang1 cai2",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "查|cha2",
+            "的|de5"
+          ],
+          "spoken": "wo2/wo3/gang1 cai2/zai4/shou3 ji1/shang5/cha2/de5 .",
+          "de": "Ich … ich habe es gerade auf dem Handy nachgeschaut.",
+          "lit": "Ich … ich habe es gerade auf dem Handy nachgeschlagen."
+        },
+        {
+          "id": "h5-cv24-17",
+          "who": "nver",
+          "zh": "那不算！丽娜姐姐，这个问题我能写进报告里吗？",
+          "words": [
+            "那|na4",
+            "不|bu4",
+            "算|suan4",
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "这个|zhe4 ge5",
+            "问题|wen4 ti2",
+            "我|wo3",
+            "能|neng2",
+            "写|xie3",
+            "进|jin4",
+            "报告|bao4 gao4",
+            "里|li3",
+            "吗|ma5"
+          ],
+          "spoken": "na4/bu2/suan4 ! li4 na4/jie3 jie5 , zhe4 ge5/wen4 ti2/wo3/neng2/xie3/jin4/bao4 gao4/li3/ma5 ?",
+          "de": "Das zählt nicht! Lena, darf ich die Frage in den Bericht schreiben?",
+          "lit": "Das zählt nicht! Große Schwester Lena, diese Frage, kann ich sie in den Bericht hineinschreiben?"
+        },
+        {
+          "id": "h5-cv24-18",
+          "who": "lena",
+          "zh": "当然可以。一个好问题，有时比答案还重要。",
+          "words": [
+            "当然|dang1 ran2",
+            "可以|ke3 yi3",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "问题|wen4 ti2",
+            "有时|you3 shi2",
+            "比|bi3",
+            "答案|da2 an4",
+            "还|hai2",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "dang1 ran2/ke2 yi3 . yi2/ge5/hao3/wen4 ti2 , you3 shi2/bi3/da2 an4/hai2/zhong4 yao4 .",
+          "de": "Natürlich. Eine gute Frage ist manchmal sogar wichtiger als die Antwort.",
+          "lit": "Natürlich kannst du. Eine gute Frage ist manchmal noch wichtiger als die Antwort.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不行，报告里只能写答案。",
+                "words": [
+                  "不行|bu4 xing2",
+                  "报告|bao4 gao4",
+                  "里|li3",
+                  "只能|zhi3 neng2",
+                  "写|xie3",
+                  "答案|da2 an4"
+                ],
+                "spoken": "bu4 xing2 , bao4 gao4/li2/zhi3 neng2/xie3/da2 an4 .",
+                "de": "Nein, in den Bericht kommen nur Antworten.",
+                "why": "Lena findet gute Fragen wichtig."
+              },
+              {
+                "zh": "可以，可是要写你哥哥的名字。",
+                "words": [
+                  "可以|ke3 yi3",
+                  "可是|ke3 shi4",
+                  "要|yao4",
+                  "写|xie3",
+                  "你|ni3",
+                  "哥哥|ge1 ge5",
+                  "的|de5",
+                  "名字|ming2 zi5"
+                ],
+                "spoken": "ke2 yi3 , ke3 shi4/yao4/xie2/ni3/ge1 ge5/de5/ming2 zi5 .",
+                "de": "Ja, aber du musst den Namen deines Bruders dazuschreiben.",
+                "why": "Die Frage hat die Tochter gestellt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h5-cv24-19",
+          "who": "nver",
+          "zh": "那我再问一个：大狗为什么老是想进厨房？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "再|zai4",
+            "问|wen4",
+            "一|yi1",
+            "个|ge4",
+            "大|da4",
+            "狗|gou3",
+            "为什么|wei4 shen2 me5",
+            "老是|lao3 shi4",
+            "想|xiang3",
+            "进|jin4",
+            "厨房|chu2 fang2"
+          ],
+          "spoken": "na4/wo3/zai4/wen4/yi2/ge5 : da4/gou3/wei4 shen2 me5/lao3 shi4/xiang3/jin4/chu2 fang2 ?",
+          "de": "Dann frage ich noch etwas: Warum will der große Hund ständig in die Küche?",
+          "lit": "Dann frage ich noch eine: Warum will der große Hund immer wieder in die Küche?"
+        },
+        {
+          "id": "h5-cv24-20",
+          "who": "lena",
+          "zh": "这个我知道：因为厨房里有吃的！",
+          "words": [
+            "这个|zhe4 ge5",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "因为|yin1 wei4",
+            "厨房|chu2 fang2",
+            "里|li3",
+            "有|you3",
+            "吃|chi1",
+            "的|de5"
+          ],
+          "spoken": "zhe4 ge5/wo3/zhi1 dao4 : yin1 wei4/chu2 fang2/li5/you3/chi1/de5 !",
+          "de": "Das weiß ich: Weil es in der Küche etwas zu essen gibt!",
+          "lit": "Das weiß ich: Weil es in der Küche etwas zu essen gibt!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "因为大狗也想做实验。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "大|da4",
+                  "狗|gou3",
+                  "也|ye3",
+                  "想|xiang3",
+                  "做|zuo4",
+                  "实验|shi2 yan4"
+                ],
+                "spoken": "yin1 wei4/da4/gou2/ye2/xiang3/zuo4/shi2 yan4 .",
+                "de": "Weil der Hund auch ein Experiment machen will.",
+                "why": "Lena weiß, was Hunde wirklich wollen."
+              },
+              {
+                "zh": "因为厨房里很冷。",
+                "words": [
+                  "因为|yin1 wei4",
+                  "厨房|chu2 fang2",
+                  "里|li3",
+                  "很|hen3",
+                  "冷|leng3"
+                ],
+                "spoken": "yin1 wei4/chu2 fang2/li5/hen2/leng3 .",
+                "de": "Weil es in der Küche kalt ist.",
+                "why": "Hunde suchen in der Küche etwas anderes."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was fällt der Tochter beim Sand auf?",
+          "options": [
+            "Das Wasser läuft sehr schnell durch.",
+            "Der Sand wird ganz hart.",
+            "Der Sand nimmt das ganze Wasser auf."
+          ],
+          "answer": 0,
+          "at": "h5-cv24-01"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv24-02",
+          "at": "h5-cv24-04",
+          "q": {
+            "id": "h5-cv24-q1",
+            "zh": "花园里的土跟沙子有什么不一样？",
+            "words": [
+              "花园|hua1 yuan2",
+              "里|li3",
+              "的|de5",
+              "土|tu3",
+              "跟|gen1",
+              "沙子|sha1 zi5",
+              "有|you3",
+              "什么|shen2 me5",
+              "不|bu4",
+              "一样|yi2 yang4"
+            ],
+            "spoken": "hua1 yuan2/li3/de5/tu3/gen1/sha1 zi5/you3/shen2 me5/bu4/yi2 yang4 ?",
+            "de": "Wie unterscheidet sich die Gartenerde vom Sand?"
+          },
+          "options": [
+            {
+              "id": "h5-cv24-q1a",
+              "zh": "它很软，里面还有很多小叶子。",
+              "words": [
+                "它|ta1",
+                "很|hen3",
+                "软|ruan3",
+                "里面|li3 mian4",
+                "还|hai2",
+                "有|you3",
+                "很|hen3",
+                "多|duo1",
+                "小|xiao3",
+                "叶子|ye4 zi5"
+              ],
+              "spoken": "ta1/hen2/ruan3 , li3 mian5/hai2/you2/hen3/duo1/xiao3/ye4 zi5 .",
+              "de": "Sie ist weich, und es sind viele kleine Blätter darin."
+            },
+            {
+              "id": "h5-cv24-q1b",
+              "zh": "它很硬，水进不去。",
+              "words": [
+                "它|ta1",
+                "很|hen3",
+                "硬|ying4",
+                "水|shui3",
+                "进|jin4",
+                "不|bu4",
+                "去|qu4"
+              ],
+              "spoken": "ta1/hen3/ying4 , shui3/jin4/bu2/qu4 .",
+              "de": "Sie ist hart, das Wasser kommt nicht hinein."
+            },
+            {
+              "id": "h5-cv24-q1c",
+              "zh": "它是从海边来的。",
+              "words": [
+                "它|ta1",
+                "是|shi4",
+                "从|cong2",
+                "海|hai3",
+                "边|bian1",
+                "来|lai2",
+                "的|de5"
+              ],
+              "spoken": "ta1/shi4/cong2/hai3/bian1/lai2/de5 .",
+              "de": "Sie kommt vom Meer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h5-cv24-07"
+        },
+        {
+          "type": "gap",
+          "line": "h5-cv24-09",
+          "gap": 14,
+          "wrong": [
+            "分离|fen1 li2",
+            "吸收|xi1 shou1"
+          ]
+        },
+        {
+          "q": "Wie reagiert Lena auf die fünfte Frage?",
+          "options": [
+            "Sie gibt zu, dass sie es nicht weiß.",
+            "Sie sagt, die Frage sei unwichtig.",
+            "Sie erfindet eine Antwort."
+          ],
+          "answer": 0,
+          "at": "h5-cv24-11"
+        },
+        {
+          "type": "zh",
+          "from": "h5-cv24-14",
+          "at": "h5-cv24-16",
+          "q": {
+            "id": "h5-cv24-q2",
+            "zh": "哥哥是怎么知道答案的？",
+            "words": [
+              "哥哥|ge1 ge5",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "知道|zhi1 dao4",
+              "答案|da2 an4",
+              "的|de5"
+            ],
+            "spoken": "ge1 ge5/shi4/zen3 me5/zhi1 dao4/da2 an4/de5 ?",
+            "de": "Woher kennt der Bruder die Antwort?"
+          },
+          "options": [
+            {
+              "id": "h5-cv24-q2a",
+              "zh": "他在手机上查的。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "手机|shou3 ji1",
+                "上|shang4",
+                "查|cha2",
+                "的|de5"
+              ],
+              "spoken": "ta1/zai4/shou3 ji1/shang5/cha2/de5 .",
+              "de": "Er hat auf dem Handy nachgeschaut."
+            },
+            {
+              "id": "h5-cv24-q2b",
+              "zh": "他在物理课上学过。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "物理|wu4 li3",
+                "课|ke4",
+                "上学|shang4 xue2",
+                "过|guo4"
+              ],
+              "spoken": "ta1/zai4/wu4 li3/ke4/shang4 xue2/guo4 .",
+              "de": "Er hat es im Physikunterricht gelernt."
+            },
+            {
+              "id": "h5-cv24-q2c",
+              "zh": "丽娜告诉他的。",
+              "words": [
+                "丽娜|li4 na4",
+                "告诉|gao4 su5",
+                "他|ta1",
+                "的|de5"
+              ],
+              "spoken": "li4 na4/gao4 su5/ta1/de5 .",
+              "de": "Lena hat es ihm gesagt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was findet Lena an der Frage der Tochter?",
+          "options": [
+            "Gute Fragen sind manchmal wichtiger als Antworten.",
+            "Fragen gehören nicht in einen Bericht.",
+            "Der Bruder soll die Frage aufschreiben."
+          ],
+          "answer": 0,
+          "at": "h5-cv24-18"
+        },
+        {
+          "type": "zh",
+          "at": "h5-cv24-20",
+          "q": {
+            "id": "h5-cv24-q3",
+            "zh": "大狗为什么老是想进厨房？",
+            "words": [
+              "大|da4",
+              "狗|gou3",
+              "为什么|wei4 shen2 me5",
+              "老是|lao3 shi4",
+              "想|xiang3",
+              "进|jin4",
+              "厨房|chu2 fang2"
+            ],
+            "spoken": "da4/gou3/wei4 shen2 me5/lao3 shi4/xiang3/jin4/chu2 fang2 ?",
+            "de": "Warum will der Hund immer in die Küche?"
+          },
+          "options": [
+            {
+              "id": "h5-cv24-q3a",
+              "zh": "因为厨房里有吃的。",
+              "words": [
+                "因为|yin1 wei4",
+                "厨房|chu2 fang2",
+                "里|li3",
+                "有|you3",
+                "吃|chi1",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/chu2 fang2/li5/you3/chi1/de5 .",
+              "de": "Weil es dort etwas zu essen gibt."
+            },
+            {
+              "id": "h5-cv24-q3b",
+              "zh": "因为它想做实验。",
+              "words": [
+                "因为|yin1 wei4",
+                "它|ta1",
+                "想|xiang3",
+                "做|zuo4",
+                "实验|shi2 yan4"
+              ],
+              "spoken": "yin1 wei4/ta1/xiang3/zuo4/shi2 yan4 .",
+              "de": "Weil er ein Experiment machen will."
+            },
+            {
+              "id": "h5-cv24-q3c",
+              "zh": "因为厨房里很冷。",
+              "words": [
+                "因为|yin1 wei4",
+                "厨房|chu2 fang2",
+                "里|li3",
+                "很|hen3",
+                "冷|leng3"
+              ],
+              "spoken": "yin1 wei4/chu2 fang2/li5/hen2/leng3 .",
+              "de": "Weil es in der Küche kalt ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-cv24-02",
+            "h5-cv24-09",
+            "h5-cv24-18"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "吸收|xi1 shou1",
+            "硬|ying4",
+            "软|ruan3",
+            "科研|ke1 yan2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }

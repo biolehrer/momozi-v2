@@ -17215,6 +17215,801 @@
       }
     },
     {
+      "id": "h5-st24",
+      "title": "Das Erdbeben in der Küche",
+      "scene": "Pauls großer Hund wirft das Experiment um. Die Kinder schreiben genau auf, was passiert.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h5-st24-01",
+          "zh": "十一月二十号是星期六，保罗要去医院上班，丽娜上午也得去出版社开会。",
+          "words": [
+            "十|shi2",
+            "一|yi1",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "号|hao4",
+            "是|shi4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "保罗|bao3 luo2",
+            "要|yao4",
+            "去|qu4",
+            "医院|yi1 yuan4",
+            "上班|shang4 ban1",
+            "丽娜|li4 na4",
+            "上午|shang4 wu3",
+            "也|ye3",
+            "得|dei3",
+            "去|qu4",
+            "出版社|chu1 ban3 she4",
+            "开会|kai1 hui4"
+          ],
+          "spoken": "shi2/yi1/yue4/er4/shi2/hao4/shi4/xing1 qi1/liu4 , bao3 luo2/yao4/qu4/yi1 yuan4/shang4 ban1 , li4 na4/shang4 wu2/ye2/dei3/qu4/chu1 ban3 she4/kai1 hui4 .",
+          "de": "Der 20. November war ein Samstag. Paul musste ins Krankenhaus zur Arbeit, und Lena musste am Vormittag zu einer Sitzung im Verlag.",
+          "lit": "Der zwanzigste November war ein Samstag, Paul musste ins Krankenhaus zur Arbeit gehen, Lena musste am Vormittag auch in den Verlag zu einer Sitzung."
+        },
+        {
+          "id": "h5-st24-02",
+          "zh": "看孩子的事，就交给了刚跑完马拉松的浩然。",
+          "words": [
+            "看|kan1",
+            "孩子|hai2 zi5",
+            "的|de5",
+            "事|shi4",
+            "就|jiu4",
+            "交|jiao1",
+            "给|gei3",
+            "了|le5",
+            "刚|gang1",
+            "跑|pao3",
+            "完|wan2",
+            "马拉松|ma3 la1 song1",
+            "的|de5",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "kan1/hai2 zi5/de5/shi4 , jiu4/jiao1/gei3/le5/gang1/pao3/wan2/ma3 la1 song1/de5/hao4 ran2 .",
+          "de": "Das Aufpassen auf die Kinder übernahm deshalb Haoran, der gerade den Marathon hinter sich hatte.",
+          "lit": "Die Sache mit dem Kinderhüten wurde eben Haoran übergeben, der gerade den Marathon zu Ende gelaufen war."
+        },
+        {
+          "id": "h5-st24-03",
+          "zh": "孩子们想把上个星期的实验再做一遍，看看结果是不是一样。",
+          "words": [
+            "孩子|hai2 zi5",
+            "们|men5",
+            "想|xiang3",
+            "把|ba3",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "的|de5",
+            "实验|shi2 yan4",
+            "再|zai4",
+            "做|zuo4",
+            "一|yi1",
+            "遍|bian4",
+            "看看|kan4 kan5",
+            "结果|jie2 guo3",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "hai2 zi5/men5/xiang2/ba3/shang4/ge5/xing1 qi1/de5/shi2 yan4/zai4/zuo4/yi2/bian4 , kan4 kan5/jie2 guo3/shi4/bu5/shi4/yi2 yang4 .",
+          "de": "Die Kinder wollten das Experiment von letzter Woche noch einmal machen, um zu sehen, ob dasselbe herauskommt.",
+          "lit": "Die Kinder wollten das Experiment der letzten Woche noch einmal machen und sehen, ob das Ergebnis gleich ist."
+        },
+        {
+          "id": "h5-st24-04",
+          "para": true,
+          "zh": "中午，浩然坐在沙发上看手机，没过多久就睡过去了。",
+          "words": [
+            "中午|zhong1 wu3",
+            "浩然|hao4 ran2",
+            "坐|zuo4",
+            "在|zai4",
+            "沙发|sha1 fa1",
+            "上|shang4",
+            "看|kan4",
+            "手机|shou3 ji1",
+            "没|mei2",
+            "过|guo5",
+            "多|duo1",
+            "久|jiu3",
+            "就|jiu4",
+            "睡|shui4",
+            "过去|guo4 qu4",
+            "了|le5"
+          ],
+          "spoken": "zhong1 wu3 , hao4 ran2/zuo4/zai4/sha1 fa1/shang4/kan4/shou3 ji1 , mei2/guo5/duo1/jiu3/jiu4/shui4/guo4 qu5/le5 .",
+          "de": "Mittags setzte sich Haoran mit dem Handy aufs Sofa und war bald eingeschlafen.",
+          "lit": "Mittags saß Haoran auf dem Sofa und schaute aufs Handy, nach nicht langer Zeit war er eingeschlafen."
+        },
+        {
+          "id": "h5-st24-05",
+          "zh": "大狗在门口等了很久，发现没有人管它，就慢慢地走进了厨房。",
+          "words": [
+            "大|da4",
+            "狗|gou3",
+            "在|zai4",
+            "门口|men2 kou3",
+            "等|deng3",
+            "了|le5",
+            "很|hen3",
+            "久|jiu3",
+            "发现|fa1 xian4",
+            "没有|mei2 you3",
+            "人|ren2",
+            "管|guan3",
+            "它|ta1",
+            "就|jiu4",
+            "慢|man4",
+            "慢|man4",
+            "地|de5",
+            "走|zou3",
+            "进|jin4",
+            "了|le5",
+            "厨房|chu2 fang2"
+          ],
+          "spoken": "da4/gou3/zai4/men2 kou2/deng3/le5/hen2/jiu3 , fa1 xian4/mei2 you3/ren2/guan3/ta1 , jiu4/man4/man4/de5/zou3/jin4/le5/chu2 fang2 .",
+          "de": "Der große Hund hatte lange an der Tür gewartet. Als er merkte, dass niemand auf ihn achtete, ging er langsam in die Küche.",
+          "lit": "Der große Hund wartete lange an der Tür, er entdeckte, dass niemand sich um ihn kümmerte, und ging langsam in die Küche."
+        },
+        {
+          "id": "h5-st24-06",
+          "zh": "桌子上放着女儿的饼干，它一下跳了上去。",
+          "words": [
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "放|fang4",
+            "着|zhe5",
+            "女儿|nv3 er2",
+            "的|de5",
+            "饼干|bing3 gan1",
+            "它|ta1",
+            "一下|yi2 xia4",
+            "跳|tiao4",
+            "了|le5",
+            "上去|shang4 qu4"
+          ],
+          "spoken": "zhuo1 zi5/shang5/fang4/zhe5/nv3 er2/de5/bing3 gan1 , ta1/yi2 xia4/tiao4/le5/shang4 qu5 .",
+          "de": "Auf dem Tisch lagen die Kekse der Tochter, und mit einem Satz war er oben.",
+          "lit": "Auf dem Tisch lagen die Kekse der Tochter, er sprang auf einmal hinauf."
+        },
+        {
+          "id": "h5-st24-07",
+          "zh": "三个盆一个接一个地倒了下来，水和土流得到处都是，厨房里像地震了一样。",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "盆|pen2",
+            "一|yi1",
+            "个|ge4",
+            "接|jie1",
+            "一|yi1",
+            "个|ge4",
+            "地|de5",
+            "倒|dao3",
+            "了|le5",
+            "下来|xia4 lai2",
+            "水|shui3",
+            "和|he2",
+            "土|tu3",
+            "流|liu2",
+            "得到|de2 dao4",
+            "处|chu3",
+            "都|dou1",
+            "是|shi4",
+            "厨房|chu2 fang2",
+            "里|li3",
+            "像|xiang4",
+            "地震|di4 zhen4",
+            "了|le5",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "san1/ge5/pen2/yi2/ge5/jie1/yi2/ge5/de5/dao3/le5/xia4 lai5 , shui3/he2/tu3/liu2/de2 dao4/chu3/dou1/shi4 , chu2 fang2/li5/xiang4/di4 zhen4/le5/yi2 yang4 .",
+          "de": "Die drei Töpfe kippten einer nach dem anderen um, Wasser und Erde liefen überallhin, die Küche sah aus wie nach einem Erdbeben.",
+          "lit": "Die drei Schüsseln fielen eine nach der anderen um, Wasser und Erde flossen, dass es überall war, in der Küche war es, als hätte es ein Erdbeben gegeben."
+        },
+        {
+          "id": "h5-st24-08",
+          "para": true,
+          "zh": "女儿没有哭，也没有叫醒浩然，她马上拿出了本子和笔。",
+          "words": [
+            "女儿|nv3 er2",
+            "没有|mei2 you3",
+            "哭|ku1",
+            "也|ye3",
+            "没有|mei2 you3",
+            "叫|jiao4",
+            "醒|xing3",
+            "浩然|hao4 ran2",
+            "她|ta1",
+            "马上|ma3 shang4",
+            "拿|na2",
+            "出|chu1",
+            "了|le5",
+            "本子|ben3 zi5",
+            "和|he2",
+            "笔|bi3"
+          ],
+          "spoken": "nv3 er2/mei2 you3/ku1 , ye3/mei2 you3/jiao4/xing3/hao4 ran2 , ta1/ma3 shang4/na2/chu1/le5/ben3 zi5/he2/bi3 .",
+          "de": "Die Tochter weinte nicht und weckte auch Haoran nicht, sondern holte sofort Heft und Stift.",
+          "lit": "Die Tochter weinte nicht, sie weckte Haoran auch nicht, sie nahm sofort Heft und Stift heraus."
+        },
+        {
+          "id": "h5-st24-09",
+          "zh": "哥哥看着手机上的时间，妹妹把每一分钟发生的事都写了下来。",
+          "words": [
+            "哥哥|ge1 ge5",
+            "看|kan4",
+            "着|zhe5",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "的|de5",
+            "时间|shi2 jian1",
+            "妹妹|mei4 mei5",
+            "把|ba3",
+            "每|mei3",
+            "一|yi1",
+            "分钟|fen1 zhong1",
+            "发生|fa1 sheng1",
+            "的|de5",
+            "事|shi4",
+            "都|dou1",
+            "写|xie3",
+            "了|le5",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "ge1 ge5/kan4/zhe5/shou3 ji1/shang5/de5/shi2 jian1 , mei4 mei5/ba2/mei3/yi4/fen1 zhong1/fa1 sheng1/de5/shi4/dou1/xie3/le5/xia4 lai5 .",
+          "de": "Der Bruder las die Uhrzeit vom Handy ab, und die Schwester schrieb auf, was in jeder Minute geschah.",
+          "lit": "Der ältere Bruder schaute auf die Zeit auf dem Handy, die jüngere Schwester schrieb die Dinge auf, die in jeder Minute geschahen."
+        },
+        {
+          "id": "h5-st24-10",
+          "zh": "哪个盆先倒，水往哪儿流，哪种土吸收的水最多，他们都观察得极其仔细。",
+          "words": [
+            "哪个|na3 ge5",
+            "盆|pen2",
+            "先|xian1",
+            "倒|dao3",
+            "水|shui3",
+            "往|wang3",
+            "哪儿|na3 r5",
+            "流|liu2",
+            "哪|na3",
+            "种|zhong3",
+            "土|tu3",
+            "吸收|xi1 shou1",
+            "的|de5",
+            "水|shui3",
+            "最|zui4",
+            "多|duo1",
+            "他们|ta1 men5",
+            "都|dou1",
+            "观察|guan1 cha2",
+            "得|de5",
+            "极其|ji2 qi2",
+            "仔细|zi3 xi4"
+          ],
+          "spoken": "na3 ge5/pen2/xian1/dao3 , shui2/wang2/na3 r5/liu2 , na2/zhong2/tu3/xi1 shou1/de5/shui3/zui4/duo1 , ta1 men5/dou1/guan1 cha2/de5/ji2 qi2/zi3 xi4 .",
+          "de": "Welcher Topf zuerst umfiel, wohin das Wasser lief, welche Erde am meisten aufnahm: Alles beobachteten sie äußerst genau.",
+          "lit": "Welche Schüssel zuerst umfiel, wohin das Wasser floss, welche Art Erde das meiste Wasser aufnahm, sie beobachteten alles äußerst sorgfältig."
+        },
+        {
+          "id": "h5-st24-11",
+          "zh": "从沙子里流出来的水流得最远，花园的土几乎把水都吸收了，跟上个星期的结果完全一样。",
+          "words": [
+            "从|cong2",
+            "沙子|sha1 zi5",
+            "里|li3",
+            "流|liu2",
+            "出来|chu1 lai2",
+            "的|de5",
+            "水|shui3",
+            "流|liu2",
+            "得|de5",
+            "最|zui4",
+            "远|yuan3",
+            "花园|hua1 yuan2",
+            "的|de5",
+            "土|tu3",
+            "几乎|ji1 hu1",
+            "把|ba3",
+            "水|shui3",
+            "都|dou1",
+            "吸收|xi1 shou1",
+            "了|le5",
+            "跟|gen1",
+            "上|shang4",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "的|de5",
+            "结果|jie2 guo3",
+            "完全|wan2 quan2",
+            "一样|yi2 yang4"
+          ],
+          "spoken": "cong2/sha1 zi5/li3/liu2/chu1 lai5/de5/shui3/liu2/de5/zui4/yuan3 , hua1 yuan2/de5/tu3/ji1 hu1/ba2/shui3/dou1/xi1 shou1/le5 , gen1/shang4/ge5/xing1 qi1/de5/jie2 guo3/wan2 quan2/yi2 yang4 .",
+          "de": "Das Wasser aus dem Sand lief am weitesten, die Gartenerde nahm fast alles auf, genau wie letzte Woche.",
+          "lit": "Das Wasser, das aus dem Sand herausfloss, floss am weitesten, die Erde des Gartens nahm fast das ganze Wasser auf, völlig gleich wie das Ergebnis der letzten Woche."
+        },
+        {
+          "id": "h5-st24-12",
+          "zh": "浩然醒过来的时候，本子上已经写了两页。",
+          "words": [
+            "浩然|hao4 ran2",
+            "醒|xing3",
+            "过来|guo4 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "本子|ben3 zi5",
+            "上|shang4",
+            "已经|yi3 jing1",
+            "写|xie3",
+            "了|le5",
+            "两|liang3",
+            "页|ye4"
+          ],
+          "spoken": "hao4 ran2/xing3/guo4 lai5/de5/shi2 hou5 , ben3 zi5/shang5/yi3 jing1/xie3/le5/liang3/ye4 .",
+          "de": "Als Haoran aufwachte, standen schon zwei Seiten im Heft.",
+          "lit": "Als Haoran aufwachte, waren im Heft schon zwei Seiten geschrieben."
+        },
+        {
+          "id": "h5-st24-13",
+          "para": true,
+          "zh": "他们把这次地震也写进了报告，题目是：一只大狗做的实验。",
+          "words": [
+            "他们|ta1 men5",
+            "把|ba3",
+            "这|zhe4",
+            "次|ci4",
+            "地震|di4 zhen4",
+            "也|ye3",
+            "写|xie3",
+            "进|jin4",
+            "了|le5",
+            "报告|bao4 gao4",
+            "题目|ti2 mu4",
+            "是|shi4",
+            "一|yi1",
+            "只|zhi1",
+            "大|da4",
+            "狗|gou3",
+            "做|zuo4",
+            "的|de5",
+            "实验|shi2 yan4"
+          ],
+          "spoken": "ta1 men5/ba3/zhe4/ci4/di4 zhen4/ye2/xie3/jin4/le5/bao4 gao4 , ti2 mu4/shi4 : yi4/zhi1/da4/gou3/zuo4/de5/shi2 yan4 .",
+          "de": "Sie schrieben auch dieses Erdbeben in ihren Bericht, mit dem Titel: Ein Experiment, das ein großer Hund gemacht hat.",
+          "lit": "Sie schrieben dieses Erdbeben auch in den Bericht hinein, das Thema ist: Ein Experiment, das ein großer Hund gemacht hat."
+        },
+        {
+          "id": "h5-st24-14",
+          "zh": "十二月三号，学校在科学节上公布了比赛的结果。",
+          "words": [
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "三|san1",
+            "号|hao4",
+            "学校|xue2 xiao4",
+            "在|zai4",
+            "科学|ke1 xue2",
+            "节|jie2",
+            "上|shang4",
+            "公布|gong1 bu4",
+            "了|le5",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "结果|jie2 guo3"
+          ],
+          "spoken": "shi2/er4/yue4/san1/hao4 , xue2 xiao4/zai4/ke1 xue2/jie2/shang4/gong1 bu4/le5/bi3 sai4/de5/jie2 guo3 .",
+          "de": "Am 3. Dezember gab die Schule beim Wissenschaftsfest die Ergebnisse des Wettbewerbs bekannt.",
+          "lit": "Am dritten Dezember gab die Schule auf dem Wissenschaftsfest das Ergebnis des Wettbewerbs bekannt."
+        },
+        {
+          "id": "h5-st24-15",
+          "zh": "老师说，在这么特殊的情况下，两个孩子还能认真记录，这比实验的结果还重要。",
+          "words": [
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "在|zai4",
+            "这么|zhe4 me5",
+            "特殊|te4 shu1",
+            "的|de5",
+            "情况|qing2 kuang4",
+            "下|xia4",
+            "两|liang3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "还|hai2",
+            "能|neng2",
+            "认真|ren4 zhen1",
+            "记录|ji4 lu4",
+            "这|zhe4",
+            "比|bi3",
+            "实验|shi2 yan4",
+            "的|de5",
+            "结果|jie2 guo3",
+            "还|hai2",
+            "重要|zhong4 yao4"
+          ],
+          "spoken": "lao3 shi1/shuo1 , zai4/zhe4 me5/te4 shu1/de5/qing2 kuang4/xia4 , liang3/ge5/hai2 zi5/hai2/neng2/ren4 zhen1/ji4 lu4 , zhe4/bi3/shi2 yan4/de5/jie2 guo3/hai2/zhong4 yao4 .",
+          "de": "Die Lehrerin sagte, dass die beiden Kinder in so einer besonderen Lage noch gewissenhaft mitgeschrieben hätten, sei noch wichtiger als das Ergebnis des Experiments.",
+          "lit": "Die Lehrerin sagte, unter so besonderen Umständen konnten die zwei Kinder noch gewissenhaft aufzeichnen, das ist noch wichtiger als das Ergebnis des Experiments."
+        },
+        {
+          "id": "h5-st24-16",
+          "zh": "他们得了一个特别奖，奖是一本关于四大发明的书。",
+          "words": [
+            "他们|ta1 men5",
+            "得|de2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "特别|te4 bie2",
+            "奖|jiang3",
+            "奖|jiang3",
+            "是|shi4",
+            "一|yi1",
+            "本|ben3",
+            "关于|guan1 yu2",
+            "四|si4",
+            "大|da4",
+            "发明|fa1 ming2",
+            "的|de5",
+            "书|shu1"
+          ],
+          "spoken": "ta1 men5/de2/le5/yi2/ge5/te4 bie2/jiang3 , jiang3/shi4/yi4/ben3/guan1 yu2/si4/da4/fa1 ming2/de5/shu1 .",
+          "de": "Sie bekamen einen Sonderpreis, und der Preis war ein Buch über die vier großen Erfindungen.",
+          "lit": "Sie bekamen einen besonderen Preis, der Preis war ein Buch über die vier großen Erfindungen."
+        },
+        {
+          "id": "h5-st24-17",
+          "para": true,
+          "zh": "回到家，女儿用纸给大狗也做了一块奖牌。",
+          "words": [
+            "回|hui2",
+            "到|dao4",
+            "家|jia1",
+            "女儿|nv3 er2",
+            "用|yong4",
+            "纸|zhi3",
+            "给|gei3",
+            "大|da4",
+            "狗|gou3",
+            "也|ye3",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "块|kuai4",
+            "奖牌|jiang3 pai2"
+          ],
+          "spoken": "hui2/dao4/jia1 , nv3 er2/yong4/zhi2/gei3/da4/gou2/ye3/zuo4/le5/yi2/kuai4/jiang3 pai2 .",
+          "de": "Zu Hause bastelte die Tochter dem großen Hund aus Papier auch eine Medaille.",
+          "lit": "Nach Hause zurückgekehrt, machte die Tochter mit Papier auch dem großen Hund eine Medaille."
+        },
+        {
+          "id": "h5-st24-18",
+          "zh": "保罗看了，哭也哭不得，笑也笑不得：以后做实验的时候，大狗还是要关在门外。",
+          "words": [
+            "保罗|bao3 luo2",
+            "看|kan4",
+            "了|le5",
+            "哭|ku1",
+            "也|ye3",
+            "哭|ku1",
+            "不|bu4",
+            "得|de5",
+            "笑|xiao4",
+            "也|ye3",
+            "笑|xiao4",
+            "不|bu4",
+            "得|de5",
+            "以后|yi3 hou4",
+            "做|zuo4",
+            "实验|shi2 yan4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "大|da4",
+            "狗|gou3",
+            "还是|hai2 shi5",
+            "要|yao4",
+            "关|guan1",
+            "在|zai4",
+            "门|men2",
+            "外|wai4"
+          ],
+          "spoken": "bao3 luo2/kan4/le5 , ku1/ye3/ku1/bu4/de5 , xiao4/ye3/xiao4/bu4/de5 : yi3 hou4/zuo4/shi2 yan4/de5/shi2 hou5 , da4/gou3/hai2 shi5/yao4/guan1/zai4/men2/wai4 .",
+          "de": "Paul sah es und wusste nicht, ob er lachen oder weinen sollte. Bei den nächsten Experimenten bleibt der Hund trotzdem vor der Tür.",
+          "lit": "Paul sah es, weinen konnte er nicht, lachen konnte er auch nicht: Künftig, wenn man Experimente macht, muss der große Hund trotzdem vor der Tür eingesperrt sein."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum passte Haoran an diesem Samstag auf die Kinder auf?",
+          "options": [
+            "Paul arbeitete und Lena war im Verlag.",
+            "Paul war mit dem Hund draußen.",
+            "Die Kinder wollten nicht zu Lena."
+          ],
+          "answer": 0,
+          "at": "h5-st24-02"
+        },
+        {
+          "type": "zh",
+          "at": "h5-st24-03",
+          "q": {
+            "id": "h5-st24-q1",
+            "zh": "孩子们这个星期六想做什么？",
+            "words": [
+              "孩子|hai2 zi5",
+              "们|men5",
+              "这个|zhe4 ge5",
+              "星期|xing1 qi1",
+              "六|liu4",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hai2 zi5/men5/zhe4 ge5/xing1 qi1/liu4/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was wollten die Kinder an diesem Samstag machen?"
+          },
+          "options": [
+            {
+              "id": "h5-st24-q1a",
+              "zh": "把上个星期的实验再做一遍。",
+              "words": [
+                "把|ba3",
+                "上|shang4",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "的|de5",
+                "实验|shi2 yan4",
+                "再|zai4",
+                "做|zuo4",
+                "一|yi1",
+                "遍|bian4"
+              ],
+              "spoken": "ba3/shang4/ge5/xing1 qi1/de5/shi2 yan4/zai4/zuo4/yi2/bian4 .",
+              "de": "Das Experiment von letzter Woche noch einmal machen."
+            },
+            {
+              "id": "h5-st24-q1b",
+              "zh": "给大狗洗澡。",
+              "words": [
+                "给|gei3",
+                "大|da4",
+                "狗|gou3",
+                "洗澡|xi3 zao3"
+              ],
+              "spoken": "gei3/da4/gou2/xi2 zao3 .",
+              "de": "Den großen Hund baden."
+            },
+            {
+              "id": "h5-st24-q1c",
+              "zh": "去医院看保罗。",
+              "words": [
+                "去|qu4",
+                "医院|yi1 yuan4",
+                "看|kan4",
+                "保罗|bao3 luo2"
+              ],
+              "spoken": "qu4/yi1 yuan4/kan4/bao3 luo2 .",
+              "de": "Paul im Krankenhaus besuchen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat Haoran zu Mittag?",
+          "options": [
+            "Er schlief auf dem Sofa ein.",
+            "Er ging mit dem Hund spazieren.",
+            "Er kochte für die Kinder."
+          ],
+          "answer": 0,
+          "at": "h5-st24-04"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st24-04",
+          "at": "h5-st24-07",
+          "q": {
+            "id": "h5-st24-q2",
+            "zh": "大狗为什么跳上了桌子？",
+            "words": [
+              "大|da4",
+              "狗|gou3",
+              "为什么|wei4 shen2 me5",
+              "跳|tiao4",
+              "上|shang4",
+              "了|le5",
+              "桌子|zhuo1 zi5"
+            ],
+            "spoken": "da4/gou3/wei4 shen2 me5/tiao4/shang4/le5/zhuo1 zi5 ?",
+            "de": "Warum sprang der Hund auf den Tisch?"
+          },
+          "options": [
+            {
+              "id": "h5-st24-q2a",
+              "zh": "因为桌子上有女儿的饼干。",
+              "words": [
+                "因为|yin1 wei4",
+                "桌子|zhuo1 zi5",
+                "上|shang4",
+                "有|you3",
+                "女儿|nv3 er2",
+                "的|de5",
+                "饼干|bing3 gan1"
+              ],
+              "spoken": "yin1 wei4/zhuo1 zi5/shang5/you2/nv3 er2/de5/bing3 gan1 .",
+              "de": "Weil auf dem Tisch die Kekse der Tochter lagen."
+            },
+            {
+              "id": "h5-st24-q2b",
+              "zh": "因为浩然叫它上去。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "叫|jiao4",
+                "它|ta1",
+                "上去|shang4 qu4"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/jiao4/ta1/shang4 qu5 .",
+              "de": "Weil Haoran es ihm gesagt hatte."
+            },
+            {
+              "id": "h5-st24-q2c",
+              "zh": "因为它想喝盆里的水。",
+              "words": [
+                "因为|yin1 wei4",
+                "它|ta1",
+                "想|xiang3",
+                "喝|he1",
+                "盆|pen2",
+                "里|li3",
+                "的|de5",
+                "水|shui3"
+              ],
+              "spoken": "yin1 wei4/ta1/xiang3/he1/pen2/li3/de5/shui3 .",
+              "de": "Weil er das Wasser aus den Töpfen trinken wollte."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h5-st24-10",
+          "gap": 18,
+          "wrong": [
+            "发明|fa1 ming2",
+            "吸收|xi1 shou1"
+          ]
+        },
+        {
+          "q": "Was war das Ergebnis mit der Gartenerde?",
+          "options": [
+            "Sie nahm fast das ganze Wasser auf.",
+            "Das Wasser lief am weitesten.",
+            "Das Wasser blieb oben stehen."
+          ],
+          "answer": 0,
+          "at": "h5-st24-11"
+        },
+        {
+          "type": "zh",
+          "from": "h5-st24-08",
+          "at": "h5-st24-12",
+          "q": {
+            "id": "h5-st24-q3",
+            "zh": "浩然睡觉的时候，孩子们做了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "睡觉|shui4 jiao4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "孩子|hai2 zi5",
+              "们|men5",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/shui4 jiao4/de5/shi2 hou5 , hai2 zi5/men5/zuo4/le5/shen2 me5 ?",
+            "de": "Was taten die Kinder, während Haoran schlief?"
+          },
+          "options": [
+            {
+              "id": "h5-st24-q3a",
+              "zh": "他们把发生的事都仔细地记了下来。",
+              "words": [
+                "他们|ta1 men5",
+                "把|ba3",
+                "发生|fa1 sheng1",
+                "的|de5",
+                "事|shi4",
+                "都|dou1",
+                "仔细|zi3 xi4",
+                "地|de5",
+                "记|ji4",
+                "了|le5",
+                "下来|xia4 lai2"
+              ],
+              "spoken": "ta1 men5/ba3/fa1 sheng1/de5/shi4/dou1/zi3 xi4/de5/ji4/le5/xia4 lai5 .",
+              "de": "Sie schrieben alles, was geschah, genau auf."
+            },
+            {
+              "id": "h5-st24-q3b",
+              "zh": "他们马上去叫醒了浩然。",
+              "words": [
+                "他们|ta1 men5",
+                "马上|ma3 shang4",
+                "去|qu4",
+                "叫|jiao4",
+                "醒|xing3",
+                "了|le5",
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "ta1 men5/ma3 shang4/qu4/jiao4/xing3/le5/hao4 ran2 .",
+              "de": "Sie weckten sofort Haoran."
+            },
+            {
+              "id": "h5-st24-q3c",
+              "zh": "他们先把厨房打扫干净了。",
+              "words": [
+                "他们|ta1 men5",
+                "先|xian1",
+                "把|ba3",
+                "厨房|chu2 fang2",
+                "打扫|da3 sao3",
+                "干净|gan1 jing4",
+                "了|le5"
+              ],
+              "spoken": "ta1 men5/xian1/ba3/chu2 fang2/da2 sao3/gan1 jing4/le5 .",
+              "de": "Sie putzten zuerst die Küche."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür lobte die Lehrerin die Kinder?",
+          "options": [
+            "Sie hatten auch im Durcheinander genau mitgeschrieben.",
+            "Ihr Experiment war am größten.",
+            "Sie hatten die Küche schnell sauber gemacht."
+          ],
+          "answer": 0,
+          "at": "h5-st24-15"
+        },
+        {
+          "q": "Was war der Preis?",
+          "options": [
+            "Ein Buch über die vier großen Erfindungen.",
+            "Eine Medaille aus Papier.",
+            "Ein neuer Topf."
+          ],
+          "answer": 0,
+          "at": "h5-st24-16"
+        },
+        {
+          "q": "Was beschloss Paul am Ende?",
+          "options": [
+            "Beim Experimentieren bleibt der Hund draußen.",
+            "Der Hund bekommt einen eigenen Preis.",
+            "Haoran darf nicht mehr aufpassen."
+          ],
+          "answer": 0,
+          "at": "h5-st24-18"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
+    },
+    {
       "id": "h5-st33",
       "title": "Hinweise zur Abgabe",
       "scene": "Frau Gao schreibt ihrer Kursgruppe, was bei der Hausarbeit gilt.",

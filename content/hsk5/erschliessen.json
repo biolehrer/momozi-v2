@@ -970,6 +970,48 @@
         "比赛|bi3 sai4",
         "解决|jie3 jue2"
       ]
+    },
+    "实验室|shi2 yan4 shi4": {
+      "wrong": [
+        "教室|jiao4 shi4",
+        "办公室|ban4 gong1 shi4",
+        "实际|shi2 ji4"
+      ]
+    },
+    "动手|dong4 shou3": {
+      "wrong": [
+        "手机|shou3 ji1",
+        "动物|dong4 wu4",
+        "活动|huo2 dong4"
+      ]
+    },
+    "水分|shui3 fen4": {
+      "wrong": [
+        "分钟|fen1 zhong1",
+        "水果|shui3 guo3",
+        "部分|bu4 fen5"
+      ]
+    },
+    "成年|cheng2 nian2": {
+      "wrong": [
+        "成功|cheng2 gong1",
+        "年轻|nian2 qing1",
+        "今年|jin1 nian2"
+      ]
+    },
+    "家务|jia1 wu4": {
+      "wrong": [
+        "服务|fu2 wu4",
+        "家具|jia1 ju4",
+        "国家|guo2 jia1"
+      ]
+    },
+    "人体|ren2 ti3": {
+      "wrong": [
+        "身体|shen1 ti3",
+        "人口|ren2 kou3",
+        "体育|ti3 yu4"
+      ]
     }
   }
 }

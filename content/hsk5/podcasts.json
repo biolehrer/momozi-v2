@@ -22515,6 +22515,1080 @@
         "by": "Claude",
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "h5-pc24",
+      "title": "Vier Erfindungen",
+      "scene": "Xinyi und Lena sprechen über das Buch, das Pauls Kinder gewonnen haben.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h5-pc24-01",
+          "who": "xinyi",
+          "zh": "大家好，欢迎收听我们的播客！我是欣怡，今天跟我一起做节目的是丽娜。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "欢迎|huan1 ying2",
+            "收听|shou1 ting1",
+            "我们|wo3 men5",
+            "的|de5",
+            "播客|bo1 ke4",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "今天|jin1 tian1",
+            "跟|gen1",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "做|zuo4",
+            "节目|jie2 mu4",
+            "的|de5",
+            "是|shi4",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "da4 jia1/hao3 , huan1 ying2/shou1 ting1/wo3 men5/de5/bo1 ke4 ! wo3/shi4/xin1 yi2 , jin1 tian1/gen1/wo3/yi4 qi3/zuo4/jie2 mu4/de5/shi4/li4 na4 .",
+          "de": "Hallo zusammen und willkommen bei unserem Podcast! Ich bin Xinyi, und heute macht Lena die Sendung mit mir.",
+          "lit": "Hallo alle, willkommen beim Hören unseres Podcasts! Ich bin Xinyi, heute ist es Lena, die mit mir zusammen die Sendung macht."
+        },
+        {
+          "id": "h5-pc24-02",
+          "who": "lena",
+          "zh": "大家好！我今天格外高兴，因为保罗的两个孩子昨天得了奖。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "今天|jin1 tian1",
+            "格外|ge2 wai4",
+            "高兴|gao1 xing4",
+            "因为|yin1 wei4",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "两|liang3",
+            "个|ge4",
+            "孩子|hai2 zi5",
+            "昨天|zuo2 tian1",
+            "得|de2",
+            "了|le5",
+            "奖|jiang3"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/jin1 tian1/ge2 wai4/gao1 xing4 , yin1 wei4/bao3 luo2/de5/liang3/ge5/hai2 zi5/zuo2 tian1/de2/le5/jiang3 .",
+          "de": "Hallo zusammen! Ich freue mich heute ganz besonders, denn Pauls beide Kinder haben gestern einen Preis bekommen.",
+          "lit": "Hallo alle! Ich bin heute besonders froh, weil Pauls zwei Kinder gestern einen Preis bekommen haben."
+        },
+        {
+          "id": "h5-pc24-03",
+          "who": "xinyi",
+          "zh": "我听说了！是学校的科研比赛吧？他们得的是什么奖？",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "了|le5",
+            "是|shi4",
+            "学校|xue2 xiao4",
+            "的|de5",
+            "科研|ke1 yan2",
+            "比赛|bi3 sai4",
+            "吧|ba5",
+            "他们|ta1 men5",
+            "得|de2",
+            "的|de5",
+            "是|shi4",
+            "什么|shen2 me5",
+            "奖|jiang3"
+          ],
+          "spoken": "wo3/ting1 shuo1/le5 ! shi4/xue2 xiao4/de5/ke1 yan2/bi3 sai4/ba5 ? ta1 men5/de2/de5/shi4/shen2 me5/jiang3 ?",
+          "de": "Hab ich gehört! Das war der Forschungswettbewerb der Schule, oder? Was für einen Preis haben sie bekommen?",
+          "lit": "Ich habe es gehört! Es ist der Forschungswettbewerb der Schule, nicht? Was ist der Preis, den sie bekommen haben?"
+        },
+        {
+          "id": "h5-pc24-04",
+          "who": "lena",
+          "zh": "一个特别奖。奖是一本书，讲的是中国古代的四大发明。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "特别|te4 bie2",
+            "奖|jiang3",
+            "奖|jiang3",
+            "是|shi4",
+            "一|yi1",
+            "本|ben3",
+            "书|shu1",
+            "讲|jiang3",
+            "的|de5",
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "古代|gu3 dai4",
+            "的|de5",
+            "四|si4",
+            "大|da4",
+            "发明|fa1 ming2"
+          ],
+          "spoken": "yi2/ge5/te4 bie2/jiang3 . jiang3/shi4/yi4/ben3/shu1 , jiang3/de5/shi4/zhong1 guo2/gu3 dai4/de5/si4/da4/fa1 ming2 .",
+          "de": "Einen Sonderpreis. Der Preis ist ein Buch über die vier großen Erfindungen des alten China.",
+          "lit": "Einen besonderen Preis. Der Preis ist ein Buch, es erzählt von den vier großen Erfindungen des chinesischen Altertums."
+        },
+        {
+          "id": "h5-pc24-05",
+          "who": "xinyi",
+          "zh": "四大发明，每个中国孩子都知道：纸、印刷、火药和指南针。",
+          "words": [
+            "四|si4",
+            "大|da4",
+            "发明|fa1 ming2",
+            "每|mei3",
+            "个|ge4",
+            "中国|zhong1 guo2",
+            "孩子|hai2 zi5",
+            "都|dou1",
+            "知道|zhi1 dao4",
+            "纸|zhi3",
+            "印刷|yin4 shua1",
+            "火药|huo3 yao4",
+            "和|he2",
+            "指南针|zhi3 nan2 zhen1"
+          ],
+          "spoken": "si4/da4/fa1 ming2 , mei3/ge5/zhong1 guo2/hai2 zi5/dou1/zhi1 dao4 : zhi3 , yin4 shua1 , huo3 yao4/he2/zhi3 nan2 zhen1 .",
+          "de": "Die vier großen Erfindungen kennt jedes chinesische Kind: Papier, Buchdruck, Schießpulver und Kompass.",
+          "lit": "Die vier großen Erfindungen, jedes chinesische Kind weiß sie: Papier, Druck, Schießpulver und Kompass."
+        },
+        {
+          "id": "h5-pc24-06",
+          "who": "lena",
+          "zh": "可是在德国，很多人不知道这些都是中国人发明的。我也是看了这本书才知道。",
+          "words": [
+            "可是|ke3 shi4",
+            "在|zai4",
+            "德国|de2 guo2",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "这些|zhe4 xie1",
+            "都|dou1",
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "发明|fa1 ming2",
+            "的|de5",
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "看|kan4",
+            "了|le5",
+            "这|zhe4",
+            "本|ben3",
+            "书|shu1",
+            "才|cai2",
+            "知道|zhi1 dao4"
+          ],
+          "spoken": "ke3 shi4/zai4/de2 guo2 , hen3/duo1/ren2/bu4/zhi1 dao4/zhe4 xie1/dou1/shi4/zhong1 guo2/ren2/fa1 ming2/de5 . wo2/ye3/shi4/kan4/le5/zhe4/ben3/shu1/cai2/zhi1 dao4 .",
+          "de": "In Deutschland wissen aber viele nicht, dass das alles Erfindungen aus China sind. Ich habe es auch erst aus diesem Buch erfahren.",
+          "lit": "Aber in Deutschland wissen viele Menschen nicht, dass diese alle von Chinesen erfunden wurden. Ich habe es auch erst gewusst, nachdem ich dieses Buch gelesen hatte."
+        },
+        {
+          "id": "h5-pc24-07",
+          "who": "xinyi",
+          "zh": "那我们一个一个地聊吧。先说纸。",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "一|yi1",
+            "个|ge4",
+            "一|yi1",
+            "个|ge4",
+            "地|de5",
+            "聊|liao2",
+            "吧|ba5",
+            "先|xian1",
+            "说|shuo1",
+            "纸|zhi3"
+          ],
+          "spoken": "na4/wo3 men5/yi2/ge5/yi2/ge5/de5/liao2/ba5 . xian1/shuo1/zhi3 .",
+          "de": "Dann gehen wir sie einzeln durch. Zuerst das Papier.",
+          "lit": "Dann plaudern wir eins nach dem anderen. Zuerst sprechen wir über Papier."
+        },
+        {
+          "id": "h5-pc24-08",
+          "who": "lena",
+          "zh": "书上说，一千九百多年前，有人改进了做纸的方法。其实在那以前，中国已经有纸了。",
+          "words": [
+            "书|shu1",
+            "上|shang4",
+            "说|shuo1",
+            "一|yi1",
+            "千|qian1",
+            "九|jiu3",
+            "百|bai3",
+            "多|duo1",
+            "年|nian2",
+            "前|qian2",
+            "有|you3",
+            "人|ren2",
+            "改进|gai3 jin4",
+            "了|le5",
+            "做|zuo4",
+            "纸|zhi3",
+            "的|de5",
+            "方法|fang1 fa3",
+            "其实|qi2 shi2",
+            "在|zai4",
+            "那|na4",
+            "以前|yi3 qian2",
+            "中国|zhong1 guo2",
+            "已经|yi3 jing1",
+            "有|you3",
+            "纸|zhi3",
+            "了|le5"
+          ],
+          "spoken": "shu1/shang5/shuo1 , yi4/qian1/jiu2/bai3/duo1/nian2/qian2 , you3/ren2/gai3 jin4/le5/zuo4/zhi3/de5/fang1 fa3 . qi2 shi2/zai4/na4/yi3 qian2 , zhong1 guo2/yi3 jing1/you2/zhi3/le5 .",
+          "de": "Im Buch steht, dass vor gut 1.900 Jahren jemand die Herstellung von Papier verbessert hat. Eigentlich gab es in China schon vorher Papier.",
+          "lit": "Im Buch steht, vor über eintausendneunhundert Jahren hat jemand die Methode, Papier zu machen, verbessert. Eigentlich hatte China vor jener Zeit schon Papier."
+        },
+        {
+          "id": "h5-pc24-09",
+          "who": "xinyi",
+          "zh": "有了纸，书就便宜多了。后来又有了印刷。",
+          "words": [
+            "有|you3",
+            "了|le5",
+            "纸|zhi3",
+            "书|shu1",
+            "就|jiu4",
+            "便宜|pian2 yi5",
+            "多|duo1",
+            "了|le5",
+            "后来|hou4 lai2",
+            "又|you4",
+            "有|you3",
+            "了|le5",
+            "印刷|yin4 shua1"
+          ],
+          "spoken": "you3/le5/zhi3 , shu1/jiu4/pian2 yi5/duo1/le5 . hou4 lai2/you4/you3/le5/yin4 shua1 .",
+          "de": "Mit dem Papier wurden Bücher viel billiger. Später kam dann der Druck dazu.",
+          "lit": "Als es Papier gab, wurden Bücher viel billiger. Später gab es dann noch den Druck."
+        },
+        {
+          "id": "h5-pc24-10",
+          "who": "lena",
+          "zh": "最早是在木头上刻字，每块木头只能印刷一页。现在最早的有日期的书，是八六八年印刷的。",
+          "words": [
+            "最|zui4",
+            "早|zao3",
+            "是|shi4",
+            "在|zai4",
+            "木头|mu4 tou5",
+            "上|shang4",
+            "刻|ke4",
+            "字|zi4",
+            "每|mei3",
+            "块|kuai4",
+            "木头|mu4 tou5",
+            "只能|zhi3 neng2",
+            "印刷|yin4 shua1",
+            "一|yi1",
+            "页|ye4",
+            "现在|xian4 zai4",
+            "最|zui4",
+            "早|zao3",
+            "的|de5",
+            "有|you3",
+            "日期|ri4 qi1",
+            "的|de5",
+            "书|shu1",
+            "是|shi4",
+            "八|ba1",
+            "六|liu4",
+            "八|ba1",
+            "年|nian2",
+            "印刷|yin4 shua1",
+            "的|de5"
+          ],
+          "spoken": "zui4/zao3/shi4/zai4/mu4 tou5/shang4/ke4/zi4 , mei3/kuai4/mu4 tou5/zhi3 neng2/yin4 shua1/yi2/ye4 . xian4 zai4/zui4/zao3/de5/you3/ri4 qi1/de5/shu1 , shi4/ba1/liu4/ba1/nian2/yin4 shua1/de5 .",
+          "de": "Zuerst schnitzte man die Zeichen in Holz, und jedes Stück Holz druckte nur eine Seite. Das älteste Buch mit Datum, das man heute kennt, wurde 868 gedruckt.",
+          "lit": "Am frühesten schnitzte man Zeichen auf Holz, jedes Stück Holz konnte nur eine Seite drucken. Das jetzt früheste Buch mit Datum wurde 868 gedruckt."
+        },
+        {
+          "id": "h5-pc24-11",
+          "who": "xinyi",
+          "zh": "大约一千年前，又有人发明了能活动的字：每个字都是小小的一块，可以反复使用。",
+          "words": [
+            "大约|da4 yue1",
+            "一|yi1",
+            "千|qian1",
+            "年|nian2",
+            "前|qian2",
+            "又|you4",
+            "有|you3",
+            "人|ren2",
+            "发明|fa1 ming2",
+            "了|le5",
+            "能|neng2",
+            "活动|huo2 dong4",
+            "的|de5",
+            "字|zi4",
+            "每|mei3",
+            "个|ge4",
+            "字|zi4",
+            "都|dou1",
+            "是|shi4",
+            "小|xiao3",
+            "小|xiao3",
+            "的|de5",
+            "一|yi1",
+            "块|kuai4",
+            "可以|ke3 yi3",
+            "反复|fan3 fu4",
+            "使用|shi3 yong4"
+          ],
+          "spoken": "da4 yue1/yi4/qian1/nian2/qian2 , you4/you3/ren2/fa1 ming2/le5/neng2/huo2 dong4/de5/zi4 : mei3/ge5/zi4/dou1/shi4/xiao2/xiao3/de5/yi2/kuai4 , ke2 yi2/fan3 fu4/shi3 yong4 .",
+          "de": "Vor etwa tausend Jahren erfand dann jemand bewegliche Zeichen: Jedes Zeichen war ein kleines Stück für sich und ließ sich immer wieder verwenden.",
+          "lit": "Vor ungefähr tausend Jahren hat noch jemand Zeichen erfunden, die sich bewegen lassen: Jedes Zeichen ist ein kleines Stück, man kann es wiederholt benutzen."
+        },
+        {
+          "id": "h5-pc24-12",
+          "who": "lena",
+          "zh": "这跟在电脑上写字有点儿像，字的位置可以随便换。",
+          "words": [
+            "这|zhe4",
+            "跟|gen1",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "写|xie3",
+            "字|zi4",
+            "有点儿|you3 dian3 r5",
+            "像|xiang4",
+            "字|zi4",
+            "的|de5",
+            "位置|wei4 zhi4",
+            "可以|ke3 yi3",
+            "随便|sui2 bian4",
+            "换|huan4"
+          ],
+          "spoken": "zhe4/gen1/zai4/dian4 nao3/shang5/xie3/zi4/you2 dian3 r5/xiang4 , zi4/de5/wei4 zhi4/ke2 yi3/sui2 bian4/huan4 .",
+          "de": "Das ist ein bisschen wie Schreiben am Computer: Man kann die Zeichen beliebig umstellen.",
+          "lit": "Das ist ein bisschen ähnlich wie Zeichen am Computer schreiben, die Position der Zeichen kann man beliebig wechseln."
+        },
+        {
+          "id": "h5-pc24-13",
+          "who": "xinyi",
+          "zh": "火药的故事最有意思。九世纪的时候，有人想做一种让人永远不死的药。",
+          "words": [
+            "火药|huo3 yao4",
+            "的|de5",
+            "故事|gu4 shi5",
+            "最|zui4",
+            "有意思|you3 yi4 si5",
+            "九|jiu3",
+            "世纪|shi4 ji4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "有|you3",
+            "人|ren2",
+            "想|xiang3",
+            "做|zuo4",
+            "一|yi1",
+            "种|zhong3",
+            "让|rang4",
+            "人|ren2",
+            "永远|yong3 yuan3",
+            "不|bu4",
+            "死|si3",
+            "的|de5",
+            "药|yao4"
+          ],
+          "spoken": "huo3 yao4/de5/gu4 shi5/zui4/you3 yi4 si5 . jiu3/shi4 ji4/de5/shi2 hou5 , you3/ren2/xiang3/zuo4/yi4/zhong3/rang4/ren2/yong2 yuan3/bu4/si3/de5/yao4 .",
+          "de": "Die Geschichte vom Schießpulver ist am spannendsten. Im 9. Jahrhundert wollten Leute ein Mittel herstellen, mit dem man nie stirbt.",
+          "lit": "Die Geschichte des Schießpulvers ist am interessantesten. Im neunten Jahrhundert wollte jemand eine Arznei machen, die Menschen für immer nicht sterben lässt."
+        },
+        {
+          "id": "h5-pc24-14",
+          "who": "lena",
+          "zh": "结果药没做出来，却发明了火药！",
+          "words": [
+            "结果|jie2 guo3",
+            "药|yao4",
+            "没|mei2",
+            "做|zuo4",
+            "出来|chu1 lai2",
+            "却|que4",
+            "发明|fa1 ming2",
+            "了|le5",
+            "火药|huo3 yao4"
+          ],
+          "spoken": "jie2 guo3/yao4/mei2/zuo4/chu1 lai5 , que4/fa1 ming2/le5/huo3 yao4 !",
+          "de": "Das Mittel kam nicht heraus, dafür aber das Schießpulver!",
+          "lit": "Das Ergebnis: Die Arznei wurde nicht gemacht, aber das Schießpulver wurde erfunden!"
+        },
+        {
+          "id": "h5-pc24-15",
+          "who": "xinyi",
+          "zh": "对，所以它叫“火药”，名字里还有一个“药”字。",
+          "words": [
+            "对|dui4",
+            "所以|suo3 yi3",
+            "它|ta1",
+            "叫|jiao4",
+            "火药|huo3 yao4",
+            "名字|ming2 zi5",
+            "里|li3",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "药|yao4",
+            "字|zi4"
+          ],
+          "spoken": "dui4 , suo2 yi3/ta1/jiao4/huo3 yao4 , ming2 zi5/li3/hai2/you3/yi2/ge5/yao4/zi4 .",
+          "de": "Genau, darum heißt es „Feuer-Arznei“, im Namen steckt noch das Zeichen für Arznei.",
+          "lit": "Richtig, deshalb heißt es „Feuerarznei“, im Namen gibt es noch ein Zeichen „Arznei“."
+        },
+        {
+          "id": "h5-pc24-16",
+          "who": "lena",
+          "zh": "最后是指南针。最早的指南针像一把勺子，放在一个平平的盘子上，不管怎么放，最后都指着南方。",
+          "words": [
+            "最后|zui4 hou4",
+            "是|shi4",
+            "指南针|zhi3 nan2 zhen1",
+            "最|zui4",
+            "早|zao3",
+            "的|de5",
+            "指南针|zhi3 nan2 zhen1",
+            "像|xiang4",
+            "一|yi1",
+            "把|ba3",
+            "勺子|shao2 zi5",
+            "放|fang4",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "平|ping2",
+            "平|ping2",
+            "的|de5",
+            "盘子|pan2 zi5",
+            "上|shang4",
+            "不管|bu4 guan3",
+            "怎么|zen3 me5",
+            "放|fang4",
+            "最后|zui4 hou4",
+            "都|dou1",
+            "指|zhi3",
+            "着|zhe5",
+            "南方|nan2 fang1"
+          ],
+          "spoken": "zui4 hou4/shi4/zhi3 nan2 zhen1 . zui4/zao3/de5/zhi3 nan2 zhen1/xiang4/yi4/ba3/shao2 zi5 , fang4/zai4/yi2/ge5/ping2/ping2/de5/pan2 zi5/shang4 , bu4 guan2/zen3 me5/fang4 , zui4 hou4/dou1/zhi3/zhe5/nan2 fang1 .",
+          "de": "Zuletzt der Kompass. Der erste Kompass sah aus wie ein Löffel auf einem glatten Teller: Egal wie man ihn hinlegte, am Ende zeigte er nach Süden.",
+          "lit": "Zuletzt ist es der Kompass. Der früheste Kompass war wie ein Löffel, auf einen ganz flachen Teller gelegt, egal wie man ihn legte, am Ende zeigte er nach Süden."
+        },
+        {
+          "id": "h5-pc24-17",
+          "who": "xinyi",
+          "zh": "有了指南针，在海上遇到很大的雾，船也不会迷路了。",
+          "words": [
+            "有|you3",
+            "了|le5",
+            "指南针|zhi3 nan2 zhen1",
+            "在|zai4",
+            "海|hai3",
+            "上|shang4",
+            "遇到|yu4 dao4",
+            "很|hen3",
+            "大|da4",
+            "的|de5",
+            "雾|wu4",
+            "船|chuan2",
+            "也|ye3",
+            "不|bu4",
+            "会|hui4",
+            "迷路|mi2 lu4",
+            "了|le5"
+          ],
+          "spoken": "you3/le5/zhi3 nan2 zhen1 , zai4/hai3/shang4/yu4 dao4/hen3/da4/de5/wu4 , chuan2/ye3/bu2/hui4/mi2 lu4/le5 .",
+          "de": "Mit dem Kompass verirrten sich die Schiffe auch bei dichtem Nebel auf dem Meer nicht mehr.",
+          "lit": "Als es den Kompass gab, verirrten sich Schiffe auch nicht mehr, wenn sie auf dem Meer in sehr großen Nebel gerieten."
+        },
+        {
+          "id": "h5-pc24-18",
+          "who": "lena",
+          "zh": "有意思的是，“四大发明”这个说法，最早不是中国人提出的。",
+          "words": [
+            "有意思|you3 yi4 si5",
+            "的|de5",
+            "是|shi4",
+            "四|si4",
+            "大|da4",
+            "发明|fa1 ming2",
+            "这个|zhe4 ge5",
+            "说法|shuo1 fa3",
+            "最|zui4",
+            "早|zao3",
+            "不|bu4",
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "提出|ti2 chu1",
+            "的|de5"
+          ],
+          "spoken": "you3 yi4 si5/de5/shi4 , si4/da4/fa1 ming2/zhe4 ge5/shuo1 fa3 , zui4/zao3/bu2/shi4/zhong1 guo2/ren2/ti2 chu1/de5 .",
+          "de": "Interessant ist, dass der Ausdruck „vier große Erfindungen“ ursprünglich gar nicht von Chinesen stammt.",
+          "lit": "Interessant ist, diese Redeweise „vier große Erfindungen“ haben am frühesten nicht Chinesen vorgebracht."
+        },
+        {
+          "id": "h5-pc24-19",
+          "who": "lena",
+          "zh": "大约四百年前，一位英国学者说，印刷、火药和指南针改变了世界。后来又有人加上了纸。",
+          "words": [
+            "大约|da4 yue1",
+            "四|si4",
+            "百|bai3",
+            "年|nian2",
+            "前|qian2",
+            "一|yi1",
+            "位|wei4",
+            "英国|ying1 guo2",
+            "学者|xue2 zhe3",
+            "说|shuo1",
+            "印刷|yin4 shua1",
+            "火药|huo3 yao4",
+            "和|he2",
+            "指南针|zhi3 nan2 zhen1",
+            "改变|gai3 bian4",
+            "了|le5",
+            "世界|shi4 jie4",
+            "后来|hou4 lai2",
+            "又|you4",
+            "有|you3",
+            "人|ren2",
+            "加上|jia1 shang4",
+            "了|le5",
+            "纸|zhi3"
+          ],
+          "spoken": "da4 yue1/si4/bai3/nian2/qian2 , yi2/wei4/ying1 guo2/xue2 zhe3/shuo1 , yin4 shua1 , huo3 yao4/he2/zhi3 nan2 zhen1/gai3 bian4/le5/shi4 jie4 . hou4 lai2/you4/you3/ren2/jia1 shang4/le5/zhi3 .",
+          "de": "Vor etwa vierhundert Jahren sagte ein englischer Gelehrter, Druck, Schießpulver und Kompass hätten die Welt verändert. Später fügte jemand das Papier hinzu.",
+          "lit": "Vor ungefähr vierhundert Jahren sagte ein englischer Gelehrter, Druck, Schießpulver und Kompass haben die Welt verändert. Später hat noch jemand das Papier hinzugefügt."
+        },
+        {
+          "id": "h5-pc24-20",
+          "who": "xinyi",
+          "zh": "我们给浩然打个电话吧，他在店里。浩然，你好！",
+          "words": [
+            "我们|wo3 men5",
+            "给|gei3",
+            "浩然|hao4 ran2",
+            "打|da3",
+            "个|ge4",
+            "电话|dian4 hua4",
+            "吧|ba5",
+            "他|ta1",
+            "在|zai4",
+            "店|dian4",
+            "里|li3",
+            "浩然|hao4 ran2",
+            "你好|ni3 hao3"
+          ],
+          "spoken": "wo3 men5/gei3/hao4 ran2/da3/ge4/dian4 hua4/ba5 , ta1/zai4/dian4/li5 . hao4 ran2 , ni2 hao3 !",
+          "de": "Rufen wir mal Haoran an, er ist im Laden. Haoran, hallo!",
+          "lit": "Lass uns Haoran anrufen, er ist im Laden. Haoran, hallo!"
+        },
+        {
+          "id": "h5-pc24-21",
+          "who": "haoran",
+          "zh": "你们好！我一边包包子一边听你们的节目呢。",
+          "words": [
+            "你们|ni3 men5",
+            "好|hao3",
+            "我|wo3",
+            "一边|yi4 bian1",
+            "包|bao1",
+            "包子|bao1 zi5",
+            "一边|yi4 bian1",
+            "听|ting1",
+            "你们|ni3 men5",
+            "的|de5",
+            "节目|jie2 mu4",
+            "呢|ne5"
+          ],
+          "spoken": "ni3 men5/hao3 ! wo3/yi4 bian1/bao1/bao1 zi5/yi4 bian1/ting1/ni3 men5/de5/jie2 mu4/ne5 .",
+          "de": "Hallo ihr beiden! Ich mache gerade Baozi und höre nebenbei eure Sendung.",
+          "lit": "Hallo ihr! Ich forme Baozi und höre dabei eure Sendung."
+        },
+        {
+          "id": "h5-pc24-22",
+          "who": "lena",
+          "zh": "浩然，老师说，孩子们在“地震”里还能认真记录，所以才给了他们特别奖。",
+          "words": [
+            "浩然|hao4 ran2",
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "在|zai4",
+            "地震|di4 zhen4",
+            "里|li3",
+            "还|hai2",
+            "能|neng2",
+            "认真|ren4 zhen1",
+            "记录|ji4 lu4",
+            "所以|suo3 yi3",
+            "才|cai2",
+            "给|gei3",
+            "了|le5",
+            "他们|ta1 men5",
+            "特别|te4 bie2",
+            "奖|jiang3"
+          ],
+          "spoken": "hao4 ran2 , lao3 shi1/shuo1 , hai2 zi5/men5/zai4/di4 zhen4/li3/hai2/neng2/ren4 zhen1/ji4 lu4 , suo2 yi3/cai2/gei3/le5/ta1 men5/te4 bie2/jiang3 .",
+          "de": "Haoran, die Lehrerin hat gesagt, die Kinder hätten im „Erdbeben“ noch gewissenhaft mitgeschrieben, darum haben sie den Sonderpreis bekommen.",
+          "lit": "Haoran, die Lehrerin sagte, die Kinder konnten im „Erdbeben“ noch gewissenhaft aufzeichnen, deshalb erst hat sie ihnen den besonderen Preis gegeben."
+        },
+        {
+          "id": "h5-pc24-23",
+          "who": "haoran",
+          "zh": "那是因为我睡过去了！要是我没睡，就没有地震，也就没有特别奖了。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "我|wo3",
+            "睡|shui4",
+            "过去|guo4 qu4",
+            "了|le5",
+            "要是|yao4 shi5",
+            "我|wo3",
+            "没|mei2",
+            "睡|shui4",
+            "就|jiu4",
+            "没有|mei2 you3",
+            "地震|di4 zhen4",
+            "也|ye3",
+            "就|jiu4",
+            "没有|mei2 you3",
+            "特别|te4 bie2",
+            "奖|jiang3",
+            "了|le5"
+          ],
+          "spoken": "na4/shi4/yin1 wei4/wo3/shui4/guo4 qu5/le5 ! yao4 shi5/wo3/mei2/shui4 , jiu4/mei2 you3/di4 zhen4 , ye3/jiu4/mei2 you3/te4 bie2/jiang3/le5 .",
+          "de": "Das liegt daran, dass ich eingeschlafen bin! Hätte ich nicht geschlafen, hätte es kein Erdbeben und auch keinen Sonderpreis gegeben.",
+          "lit": "Das ist, weil ich weggeschlafen bin! Wenn ich nicht geschlafen hätte, gäbe es kein Erdbeben, und dann auch keinen besonderen Preis."
+        },
+        {
+          "id": "h5-pc24-24",
+          "who": "xinyi",
+          "zh": "真有你的！你睡觉也能帮孩子得奖。",
+          "words": [
+            "真|zhen1",
+            "有|you3",
+            "你|ni3",
+            "的|de5",
+            "你|ni3",
+            "睡觉|shui4 jiao4",
+            "也|ye3",
+            "能|neng2",
+            "帮|bang1",
+            "孩子|hai2 zi5",
+            "得|de2",
+            "奖|jiang3"
+          ],
+          "spoken": "zhen1/you2/ni3/de5 ! ni3/shui4 jiao4/ye3/neng2/bang1/hai2 zi5/de2/jiang3 .",
+          "de": "Typisch du! Sogar im Schlaf hilfst du Kindern zu einem Preis.",
+          "lit": "Du hast es wirklich drauf! Selbst wenn du schläfst, kannst du Kindern helfen, einen Preis zu bekommen."
+        },
+        {
+          "id": "h5-pc24-25",
+          "who": "haoran",
+          "zh": "保罗的女儿说，她要做第五大发明：一个会看狗的机器人。",
+          "words": [
+            "保罗|bao3 luo2",
+            "的|de5",
+            "女儿|nv3 er2",
+            "说|shuo1",
+            "她|ta1",
+            "要|yao4",
+            "做|zuo4",
+            "第|di4",
+            "五|wu3",
+            "大|da4",
+            "发明|fa1 ming2",
+            "一|yi1",
+            "个|ge4",
+            "会|hui4",
+            "看|kan1",
+            "狗|gou3",
+            "的|de5",
+            "机器人|ji1 qi4 ren2"
+          ],
+          "spoken": "bao3 luo2/de5/nv3 er2/shuo1 , ta1/yao4/zuo4/di4/wu3/da4/fa1 ming2 : yi2/ge5/hui4/kan1/gou3/de5/ji1 qi4 ren2 .",
+          "de": "Pauls Tochter sagt, sie will die fünfte große Erfindung machen: einen Roboter, der auf den Hund aufpasst.",
+          "lit": "Pauls Tochter sagt, sie will die fünfte große Erfindung machen: einen Roboter, der den Hund hüten kann."
+        },
+        {
+          "id": "h5-pc24-26",
+          "who": "lena",
+          "zh": "那下次浩然来看孩子，就可以放心地睡觉了。",
+          "words": [
+            "那|na4",
+            "下|xia4",
+            "次|ci4",
+            "浩然|hao4 ran2",
+            "来|lai2",
+            "看|kan1",
+            "孩子|hai2 zi5",
+            "就|jiu4",
+            "可以|ke3 yi3",
+            "放心|fang4 xin1",
+            "地|de5",
+            "睡觉|shui4 jiao4",
+            "了|le5"
+          ],
+          "spoken": "na4/xia4/ci4/hao4 ran2/lai2/kan1/hai2 zi5 , jiu4/ke2 yi3/fang4 xin1/de5/shui4 jiao4/le5 .",
+          "de": "Dann kann Haoran beim nächsten Mal, wenn er auf die Kinder aufpasst, beruhigt schlafen.",
+          "lit": "Dann kann Haoran das nächste Mal, wenn er kommt, um die Kinder zu hüten, beruhigt schlafen."
+        },
+        {
+          "id": "h5-pc24-27",
+          "who": "xinyi",
+          "zh": "好，今天就聊到这儿。谢谢丽娜，谢谢浩然！大家下次见！",
+          "words": [
+            "好|hao3",
+            "今天|jin1 tian1",
+            "就|jiu4",
+            "聊|liao2",
+            "到|dao4",
+            "这儿|zhe4 r5",
+            "谢谢|xie4 xie5",
+            "丽娜|li4 na4",
+            "谢谢|xie4 xie5",
+            "浩然|hao4 ran2",
+            "大家|da4 jia1",
+            "下|xia4",
+            "次|ci4",
+            "见|jian4"
+          ],
+          "spoken": "hao3 , jin1 tian1/jiu4/liao2/dao4/zhe4 r5 . xie4 xie5/li4 na4 , xie4 xie5/hao4 ran2 ! da4 jia1/xia4/ci4/jian4 !",
+          "de": "Gut, das war es für heute. Danke, Lena, danke, Haoran! Bis zum nächsten Mal!",
+          "lit": "Gut, heute plaudern wir bis hierhin. Danke Lena, danke Haoran! Alle, bis zum nächsten Mal!"
+        },
+        {
+          "id": "h5-pc24-28",
+          "who": "haoran",
+          "zh": "再见！店里来客人了，我得去忙了！",
+          "words": [
+            "再见|zai4 jian4",
+            "店|dian4",
+            "里|li3",
+            "来|lai2",
+            "客人|ke4 ren2",
+            "了|le5",
+            "我|wo3",
+            "得|dei3",
+            "去|qu4",
+            "忙|mang2",
+            "了|le5"
+          ],
+          "spoken": "zai4 jian4 ! dian4/li5/lai2/ke4 ren2/le5 , wo2/dei3/qu4/mang2/le5 !",
+          "de": "Tschüss! Im Laden sind Gäste gekommen, ich muss los!",
+          "lit": "Auf Wiedersehen! Im Laden sind Kunden gekommen, ich muss mich um sie kümmern!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Lena heute besonders froh?",
+          "options": [
+            "Pauls Kinder haben einen Preis bekommen.",
+            "Sie hat ein Buch geschrieben.",
+            "Haoran ist wieder gesund."
+          ],
+          "answer": 0,
+          "at": "h5-pc24-02"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc24-03",
+          "at": "h5-pc24-04",
+          "q": {
+            "id": "h5-pc24-q1",
+            "zh": "孩子们得的奖是什么？",
+            "words": [
+              "孩子|hai2 zi5",
+              "们|men5",
+              "得|de2",
+              "的|de5",
+              "奖|jiang3",
+              "是|shi4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hai2 zi5/men5/de2/de5/jiang3/shi4/shen2 me5 ?",
+            "de": "Was war der Preis der Kinder?"
+          },
+          "options": [
+            {
+              "id": "h5-pc24-q1a",
+              "zh": "一本关于四大发明的书。",
+              "words": [
+                "一|yi1",
+                "本|ben3",
+                "关于|guan1 yu2",
+                "四|si4",
+                "大|da4",
+                "发明|fa1 ming2",
+                "的|de5",
+                "书|shu1"
+              ],
+              "spoken": "yi4/ben3/guan1 yu2/si4/da4/fa1 ming2/de5/shu1 .",
+              "de": "Ein Buch über die vier großen Erfindungen."
+            },
+            {
+              "id": "h5-pc24-q1b",
+              "zh": "一个机器人。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "机器人|ji1 qi4 ren2"
+              ],
+              "spoken": "yi2/ge5/ji1 qi4 ren2 .",
+              "de": "Ein Roboter."
+            },
+            {
+              "id": "h5-pc24-q1c",
+              "zh": "一块奖牌。",
+              "words": [
+                "一|yi1",
+                "块|kuai4",
+                "奖牌|jiang3 pai2"
+              ],
+              "spoken": "yi2/kuai4/jiang3 pai2 .",
+              "de": "Eine Medaille."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was wissen viele Menschen in Deutschland laut Lena nicht?",
+          "options": [
+            "dass die vier Erfindungen aus China kommen",
+            "wie man Papier macht",
+            "was ein Kompass ist"
+          ],
+          "answer": 0,
+          "at": "h5-pc24-06"
+        },
+        {
+          "q": "Was steht im Buch über das Papier?",
+          "options": [
+            "Vor gut 1.900 Jahren wurde die Herstellung verbessert, es gab aber schon vorher Papier.",
+            "Es wurde vor tausend Jahren in Europa erfunden.",
+            "Es kam erst im 9. Jahrhundert."
+          ],
+          "answer": 0,
+          "at": "h5-pc24-08"
+        },
+        {
+          "type": "gap",
+          "line": "h5-pc24-11",
+          "gap": 25,
+          "wrong": [
+            "彻底|che4 di3",
+            "格外|ge2 wai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc24-13",
+          "at": "h5-pc24-15",
+          "q": {
+            "id": "h5-pc24-q2",
+            "zh": "火药是怎么发明的？",
+            "words": [
+              "火药|huo3 yao4",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "发明|fa1 ming2",
+              "的|de5"
+            ],
+            "spoken": "huo3 yao4/shi4/zen3 me5/fa1 ming2/de5 ?",
+            "de": "Wie wurde das Schießpulver erfunden?"
+          },
+          "options": [
+            {
+              "id": "h5-pc24-q2a",
+              "zh": "有人想做让人不死的药，结果做出了火药。",
+              "words": [
+                "有|you3",
+                "人|ren2",
+                "想|xiang3",
+                "做|zuo4",
+                "让|rang4",
+                "人|ren2",
+                "不|bu4",
+                "死|si3",
+                "的|de5",
+                "药|yao4",
+                "结果|jie2 guo3",
+                "做|zuo4",
+                "出|chu1",
+                "了|le5",
+                "火药|huo3 yao4"
+              ],
+              "spoken": "you3/ren2/xiang3/zuo4/rang4/ren2/bu4/si3/de5/yao4 , jie2 guo3/zuo4/chu1/le5/huo3 yao4 .",
+              "de": "Leute wollten ein Mittel gegen das Sterben herstellen und bekamen dabei Schießpulver."
+            },
+            {
+              "id": "h5-pc24-q2b",
+              "zh": "有人想做纸，结果做出了火药。",
+              "words": [
+                "有|you3",
+                "人|ren2",
+                "想|xiang3",
+                "做|zuo4",
+                "纸|zhi3",
+                "结果|jie2 guo3",
+                "做|zuo4",
+                "出|chu1",
+                "了|le5",
+                "火药|huo3 yao4"
+              ],
+              "spoken": "you3/ren2/xiang3/zuo4/zhi3 , jie2 guo3/zuo4/chu1/le5/huo3 yao4 .",
+              "de": "Jemand wollte Papier machen und bekam Schießpulver."
+            },
+            {
+              "id": "h5-pc24-q2c",
+              "zh": "一位英国学者发明了火药。",
+              "words": [
+                "一|yi1",
+                "位|wei4",
+                "英国|ying1 guo2",
+                "学者|xue2 zhe3",
+                "发明|fa1 ming2",
+                "了|le5",
+                "火药|huo3 yao4"
+              ],
+              "spoken": "yi2/wei4/ying1 guo2/xue2 zhe3/fa1 ming2/le5/huo3 yao4 .",
+              "de": "Ein englischer Gelehrter erfand das Schießpulver."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie sah der erste Kompass aus?",
+          "options": [
+            "wie ein Löffel auf einem glatten Teller",
+            "wie eine lange Nadel",
+            "wie ein kleines Schiff"
+          ],
+          "answer": 0,
+          "at": "h5-pc24-16"
+        },
+        {
+          "type": "who",
+          "line": "h5-pc24-18"
+        },
+        {
+          "type": "zh",
+          "from": "h5-pc24-18",
+          "at": "h5-pc24-19",
+          "q": {
+            "id": "h5-pc24-q3",
+            "zh": "最早说印刷、火药和指南针改变了世界的是谁？",
+            "words": [
+              "最|zui4",
+              "早|zao3",
+              "说|shuo1",
+              "印刷|yin4 shua1",
+              "火药|huo3 yao4",
+              "和|he2",
+              "指南针|zhi3 nan2 zhen1",
+              "改变|gai3 bian4",
+              "了|le5",
+              "世界|shi4 jie4",
+              "的|de5",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "zui4/zao3/shuo1/yin4 shua1 , huo3 yao4/he2/zhi3 nan2 zhen1/gai3 bian4/le5/shi4 jie4/de5/shi4/shei2 ?",
+            "de": "Wer sagte als Erster, dass Druck, Schießpulver und Kompass die Welt verändert haben?"
+          },
+          "options": [
+            {
+              "id": "h5-pc24-q3a",
+              "zh": "一位英国学者。",
+              "words": [
+                "一|yi1",
+                "位|wei4",
+                "英国|ying1 guo2",
+                "学者|xue2 zhe3"
+              ],
+              "spoken": "yi2/wei4/ying1 guo2/xue2 zhe3 .",
+              "de": "Ein englischer Gelehrter."
+            },
+            {
+              "id": "h5-pc24-q3b",
+              "zh": "保罗的女儿。",
+              "words": [
+                "保罗|bao3 luo2",
+                "的|de5",
+                "女儿|nv3 er2"
+              ],
+              "spoken": "bao3 luo2/de5/nv3 er2 .",
+              "de": "Pauls Tochter."
+            },
+            {
+              "id": "h5-pc24-q3c",
+              "zh": "学校的老师。",
+              "words": [
+                "学校|xue2 xiao4",
+                "的|de5",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "xue2 xiao4/de5/lao3 shi1 .",
+              "de": "Die Lehrerin der Schule."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum meint Haoran, die Kinder hätten den Preis ihm zu verdanken?",
+          "options": [
+            "Weil er eingeschlafen ist und es dadurch das „Erdbeben“ gab.",
+            "Weil er ihnen das Buch gekauft hat.",
+            "Weil er das Experiment erfunden hat."
+          ],
+          "answer": 0,
+          "at": "h5-pc24-23"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h5-pc24-10",
+            "h5-pc24-17",
+            "h5-pc24-25"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
