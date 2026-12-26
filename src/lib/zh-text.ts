@@ -22,7 +22,7 @@ import { wordKey, type Word } from './types.ts'
 
 /** Chinesische Stelle: Schriftzeichen und chinesische Satzzeichen dazwischen */
 const ZH_RUN = /([\p{Script=Han}，。？！、：；…]+)/u
-const isHanChar = (ch: string) => /\p{Script=Han}/u.test(ch)
+export const isHanChar = (ch: string) => /\p{Script=Han}/u.test(ch)
 
 /** Ein Zeichen einer chinesischen Stelle mit seiner Silbe in Zahlenschreibweise (leer bei Satzzeichen) */
 export interface ZhChar {

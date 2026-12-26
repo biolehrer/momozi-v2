@@ -11,9 +11,13 @@
 //   P                Aussprache abspielen
 //   Esc              Üben beenden
 
-/** Gedrückte Taste als Kürzel – null beim Tippen in Feldern, mit Cmd/Strg/Alt oder bei gehaltener Taste */
+/**
+ * Gedrückte Taste als Kürzel – null beim Tippen in Feldern, mit Cmd/Strg/Alt, bei gehaltener Taste und solange ein
+ * Fenster (Popup.svelte) offen ist: Dort bewertet 1–4 keine Karte und Esc schließt nur das Fenster.
+ */
 export function shortcut(e: KeyboardEvent): string | null {
   if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return null
+  if (typeof document !== 'undefined' && document.querySelector('.popup[role="dialog"]')) return null
   const t = e.target
   if (t instanceof HTMLElement && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName))) return null
   if (e.key === ' ') return 'Space'

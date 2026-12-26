@@ -207,6 +207,7 @@
         <WriteQuiz
           {word}
           free
+          info
           {outline}
           showPinyin={writePromptPinyin(currentPinyin(), wordKey(word), hasOwnAudio(wordKey(word)))}
           onnext={next}

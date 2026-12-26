@@ -1,12 +1,15 @@
 <script lang="ts">
   // Neues Wort kennenlernen: Wort, Pinyin, Bedeutung; je Zeichen Strichfolge ansehen und nachzeichnen. Die Aussprache
-  // spielt beim Erscheinen und noch einmal, wenn das letzte Zeichen nachgezeichnet ist (replayWord). Hat das Wort einen
-  // Gebrauchshinweis, Beispielsätze aus den Lektionen (lib/word-examples.ts) oder Wörter mit gleicher deutscher Bedeutung
-  // (lib/word-usage.ts), öffnet ein Knopf unter der Bedeutung ein kleines Fenster damit; er heißt nach dem, was drinsteht
-  // („Beispiele“, „Beispiele · Nicht verwechseln“, „Gebrauch“). Auf der Karte selbst ist dafür kein Platz neben dem
-  // Zeichenfeld. Unten im Fenster führt „Mehr auf der Wortseite“ zur Wortseite; die Runde ist gespeichert, „Zurück“ macht
-  // bei derselben Karte weiter. In einem Zeichen-Knoten des Lernpfads (`wordLink` aus) fehlt der Verweis: Diese Runde
-  // wird nicht gespeichert.
+  // spielt beim Erscheinen und noch einmal, wenn das letzte Zeichen nachgezeichnet ist (replayWord).
+  // Wie auf der Lernpfad-Karte (lesson/WordIntro.svelte) steht der Beispielsatz zur obersten Bedeutung
+  // (content/hskN/word-examples.json, das Wort darin unterstrichen) in einem Kasten, mit der ersten Gebrauchszeile,
+  // wenn es eine gibt; „Weitere Bedeutungen“ klappt im Kasten die Sätze zu weiteren Bedeutungen und die übrigen
+  // Bedeutungen auf. Im Querformat steht der Kasten fest in der linken Spalte. Am Handy hochkant fehlt neben der
+  // Zeichenfläche der Platz: Dort erscheint er erst nach dem Nachzeichnen des letzten Zeichens über den Tasten, wo er
+  // nichts mehr verdeckt, was man braucht. „Mehr ›“ öffnet ein kleines Fenster mit Gebrauch, Sätzen aus den Lektionen
+  // und Wörtern gleicher deutscher Bedeutung (WordInfo.svelte), bei solchen Wörtern „Mehr · Nicht verwechseln ›“.
+  // Ohne Satz und Gebrauchszeile (Stufen ohne word-examples.json) bleibt es bei der Zeile „auch: …“ und dem Knopf, der
+  // nach dem Inhalt des Fensters heißt („Beispiele“, „Nicht verwechseln“ …).
   // Führt eine Einheit mit dem gerade gezeigten Zeichen einen Baustein ein (lib/zeichen/bausteine.ts), steht er mit
   // Bedeutung und den schon bekannten Zeichen, die ihn teilen, über dem Zeichenfeld; `onchar` meldet das Zeichen, damit
   // Momo beim ersten Baustein erklären kann, was das ist. Trägt der Baustein nichts zur Bedeutung des Zeichens bei
@@ -21,17 +24,21 @@
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import { replayWord } from '../../lib/zeichen/speech'
   import { wordKey, type Word } from '../../lib/types'
-  import { course } from '../../lib/course.svelte'
-  import { referenceView } from '../../lib/word-usage'
+  import { course, zhReaderFor } from '../../lib/course.svelte'
+  import { referenceView, usageParts, usageView } from '../../lib/word-usage'
   import { bausteinLines, noMeaning } from '../../lib/zeichen/bausteine'
   import BausteinGlyph from './BausteinGlyph.svelte'
-  import Popup from '../Popup.svelte'
-  import UsageNotes from '../UsageNotes.svelte'
+  import RichText from '../RichText.svelte'
   import UsageCue from '../UsageCue.svelte'
-  import WordExamples from '../WordExamples.svelte'
+  import WordInfo from './WordInfo.svelte'
   import { courseExamples } from '../../lib/examples.svelte'
-  import { go } from '../../lib/router.svelte'
-  import { WINDOW, wordExamples } from '../../lib/word-examples'
+  import { cardExamples, listedMeanings, WINDOW, wordExamples, type WordExample } from '../../lib/word-examples'
+  import { app } from '../../lib/state.svelte'
+  import { unfold } from '../../lib/disclose'
+  import { enter, leave } from '../../lib/motion'
+  import { holdPage } from '../../lib/hold-page'
+  import { WIDE_PRACTICE } from '../../lib/zeichen/layout'
+  import { MediaQuery } from 'svelte/reactivity'
 
   let {
     word,
@@ -53,12 +60,16 @@
   )
   let usageOpen = $state(false)
 
-  function toWordPage() {
-    // erst die Adresse, dann schließen: Die Runde ist gespeichert und macht nach „Zurück“ bei dieser Karte weiter
-    const to = `/zeichen/wort?k=${encodeURIComponent(wordKey(word))}`
-    usageOpen = false
-    go(to)
-  }
+  // Kasten mit Beispielsatz und erster Gebrauchszeile
+  const ex = $derived(course.data ? cardExamples(wordKey(word), course.data.examples) : { more: [] as WordExample[] })
+  const own = $derived(course.data ? usageView(wordKey(word), course.data.usage, course.data.wordOrder).own : [])
+  const hasBox = $derived(own.length > 0 || !!ex.top)
+  /** weitere Bedeutungen der Liste, ohne die, zu denen ein Satz dasteht */
+  const alsoList = $derived(listedMeanings(word.x, ex.more).join(' · '))
+  const reader = $derived(zhReaderFor(course.data?.wordLevel.get(wordKey(word)) ?? 1))
+  const pinyin = $derived(app.settings.pinyin !== 'aus')
+  let alsoOpen = $state(false)
+  const wide = new MediaQuery(WIDE_PRACTICE)
   let idx = $state(0)
   let traced = $state(false)
   let run = $state(0)
@@ -116,9 +127,13 @@
       </div>
     </div>
     <UsageCue wordKey={wordKey(word)} />
-    {#if also}<p class="also-line">{also}</p>{/if}
-    {#if examples || usage.own.length || usage.confusable.length}
-      <button class="usage-btn" onclick={() => (usageOpen = true)}>{usageLabel} ›</button>
+    {#if !hasBox}
+      {#if also}<p class="also-line">{also}</p>{/if}
+      {#if examples || usage.own.length || usage.confusable.length}
+        <button class="usage-btn" onclick={() => (usageOpen = true)}>{usageLabel} ›</button>
+      {/if}
+    {:else if wide.current}
+      <section class="usage-box side">{@render box()}</section>
     {/if}
 
     {#if chars.length > 1}
@@ -142,6 +157,39 @@
   </div>
 </div>
 
+{#if hasBox && !wide.current && traced && last}
+  <section class="usage-box sheet" in:enter={{ y: 24 }} out:leave={{ y: 24 }} {@attach holdPage}>{@render box()}</section>
+{/if}
+
+{#snippet box()}
+  <p class="usage-head">{own.length ? 'Gebrauch' : 'Beispiel'}</p>
+  {#each own.slice(0, 1) as text, i (i)}<p class="usage">
+      {#each usageParts(text, course.data!.usage) as part, j (j)}{#if j}{' '}{/if}{#if part.de}<span class="usage-ex"
+            ><RichText text={part.text} {reader} {pinyin} /><span class="usage-de">{part.de}</span></span
+          >{:else}<RichText text={part.text} {reader} {pinyin} />{/if}{/each}
+    </p>{/each}
+  {#if ex.top}{@render example(ex.top)}{/if}
+  {#if alsoOpen}
+    <div class="more-open" transition:unfold>
+      {#each ex.more as e, i (i)}<div class="sense"><p class="sense-head">{e.sense}</p>{@render example(e)}</div>{/each}
+      {#if alsoList}<p class="also-line">{alsoList}</p>{/if}
+    </div>
+  {/if}
+  <div class="chips">
+    {#if alsoList || ex.more.length}<button class="usage-btn" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}
+        >Weitere Bedeutungen <span class="caret" class:open={alsoOpen} aria-hidden="true">›</span></button
+      >{/if}
+    {#if examples || usage.own.length > 1 || usage.confusable.length}<button class="usage-btn" onclick={() => (usageOpen = true)}
+        >Mehr{usage.confusable.length ? ' · Nicht verwechseln' : ''} ›</button
+      >{/if}
+  </div>
+{/snippet}
+
+<!-- Beispielsatz: Satz mit Pinyin, das Wort unterstrichen, die Übersetzung leise darunter -->
+{#snippet example(e: WordExample)}<p class="usage">
+    <span class="usage-ex"><RichText text={e.zh} {reader} {pinyin} mark={word.s} /><span class="usage-de">{e.de}</span></span>
+  </p>{/snippet}
+
 <div class="dock bottom">
   <div class="dock-inner">
     <button
@@ -157,16 +205,7 @@
   </div>
 </div>
 
-{#if usageOpen}
-  <Popup title={word.s} sheet onclose={() => (usageOpen = false)}>
-    <div class="usage-pop">
-      <UsageNotes wordKey={wordKey(word)} view={{ own: usage.own, confusable: [] }} />
-      <WordExamples wordKey={wordKey(word)} />
-      <UsageNotes wordKey={wordKey(word)} view={{ own: [], confusable: usage.confusable }} />
-      {#if wordLink}<button class="to-page" onclick={toWordPage}>Mehr auf der Wortseite ›</button>{/if}
-    </div>
-  </Popup>
-{/if}
+{#if usageOpen}<WordInfo {word} {wordLink} onclose={() => (usageOpen = false)} />{/if}
 
 <style>
   .usage-btn {
@@ -200,21 +239,95 @@
     color: var(--ink);
     font-size: 1.05rem;
   }
-  .to-page {
-    align-self: flex-start;
-    border: none;
-    background: none;
-    padding: 0;
-    font: inherit;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--link);
-    cursor: pointer;
+  .caret {
+    display: inline-block;
+    transition: transform 0.15s;
   }
-  .usage-pop {
+  .caret.open {
+    transform: rotate(90deg);
+  }
+  /* Kasten wie auf der Lernpfad-Karte (WordIntro.svelte) */
+  .usage-box {
+    align-self: stretch;
+    padding: 10px 14px;
+    border-radius: 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  /* Querformat: in der linken Spalte, langer Inhalt (aufgeklappt) scrollt im Kasten */
+  .usage-box.side {
+    max-height: 30vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  /* Handy: nach dem Nachzeichnen über den Tasten */
+  .usage-box.sheet {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: calc(92px + var(--safe-bottom));
+    z-index: 7;
+    max-width: 528px;
+    max-height: calc(100dvh - 200px);
+    margin: 0 auto;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--surface);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.12);
+  }
+  .usage-head {
+    margin: 0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .usage {
+    margin: 0;
+    font-size: 0.95rem;
+    text-wrap: pretty;
+  }
+  .usage-ex {
+    display: block;
+    margin: 2px 0;
+  }
+  .usage-de {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .more-open {
     display: flex;
     flex-direction: column;
     gap: 10px;
+  }
+  .sense {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .sense-head {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .usage-box .also-line {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
   }
   .learn {
     display: flex;

@@ -1,12 +1,14 @@
 <script lang="ts">
   // Abfragen „Pinyin“ und „Bedeutung“: Zeichen sehen, Antwort erinnern, aufdecken, selbst bewerten (Nochmal, Schwer,
   // Gut, Leicht; GradeButtons, ohne Vorauswahl). In der Wiederholung nach „Nochmal“ nur Nochmal und Gewusst: Die Karte
-  // bleibt dort ohnehin, wie die erste Antwort sie geplant hat.
+  // bleibt dort ohnehin, wie die erste Antwort sie geplant hat. Nach dem Aufdecken öffnet „Beispiel ›“ den Beispielsatz
+  // und den Gebrauch (WordInfoButton.svelte).
   import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import UsageCue from '../UsageCue.svelte'
+  import WordInfoButton from './WordInfoButton.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin } from '../../lib/pinyin/pinyin'
   import { otherReadings } from '../../lib/pinyin/tone-shift'
@@ -20,10 +22,13 @@
     type,
     repeat = false,
     comebacks,
+    wordLink = true,
     onrate,
   }: {
     word: Word
     type: 'pinyin' | 'meaning'
+    /** Verweis auf die Wortseite im Fenster (aus im Zeichen-Knoten des Lernpfads) */
+    wordLink?: boolean
     /** Wiederholung nach „Nochmal“ (plant nicht neu): nur Nochmal und Gewusst */
     repeat?: boolean
     /** wann die Karte nach jeder Bewertung wiederkommt (Practice.svelte) */
@@ -80,6 +85,7 @@
           {#if also}<p class="also-line">{also}</p>{/if}
           {#if word.n}<div class="sub"><Pinyin tip s={word.s} n={word.n} /></div>{/if}
         {/if}
+        <div class="info"><WordInfoButton {word} {wordLink} /></div>
       {:else}
         <div class="placeholder">Antwort im Kopf überlegen …</div>
       {/if}
@@ -98,6 +104,9 @@
 </div>
 
 <style>
+  .info {
+    margin-top: 10px;
+  }
   .quiz {
     display: flex;
     flex-direction: column;

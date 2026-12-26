@@ -3,8 +3,9 @@
   // Übung, bewertet nichts), Aussprache, Bedeutungen, zu einem eigenen Deck hinzufügen, markieren oder ausblenden und der
   // Lernstand je Abfrageart. Geöffnet aus der Wortsuche (dann mit ?ziel=Deck), aus „Wörter hinzufügen“ eines Decks
   // (?deck=…&from=auswahl), aus einem Deck (?deck=…) oder von der Seite eines Bausteins (?baustein=…). Wörter aus dem Wörterbuch bringen sich selbst mit (?w=…).
-  // Unter „Gebrauch“ steht, wie man das Wort sagt, Beispielsätze aus den Lektionen (bei Wörtern mit mehreren Funktionen
-  // je Bedeutung, mit „Regel ›“; lib/word-examples.ts) und „Nicht verwechseln“ mit Wörtern gleicher deutscher Bedeutung.
+  // Unter „Gebrauch“ steht zuerst der Beispielsatz von Hand zur obersten Bedeutung (WordExampleCard.svelte), dann, wie
+  // man das Wort sagt, Beispielsätze aus den Lektionen (bei Wörtern mit mehreren Funktionen je Bedeutung, mit „Regel ›“;
+  // lib/word-examples.ts) und „Nicht verwechseln“ mit Wörtern gleicher deutscher Bedeutung.
   // Ab HSK 2 nennt „Bausteine“ die schon erreichten Bausteine in seinen Zeichen; ein Tipp öffnet die Seite des Bausteins.
   import { onMount } from 'svelte'
   import Hanzi from '../../components/Hanzi.svelte'
@@ -14,6 +15,7 @@
   import Popup from '../../components/Popup.svelte'
   import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
   import DrawSheet from '../../components/zeichen/DrawSheet.svelte'
+  import WordExampleCard from '../../components/zeichen/WordExampleCard.svelte'
   import WordSpeak from '../../components/zeichen/WordSpeak.svelte'
   import WritingPad from '../../components/zeichen/WritingPad.svelte'
   import UsageNotes from '../../components/UsageNotes.svelte'
@@ -79,6 +81,8 @@
     const src = courseExamples()
     return !!word && !!src && wordExamples(wordKey(word), src, PAGE).length > 0
   })()
+  /** Beispielsätze von Hand (content/hskN/word-examples.json) */
+  const handmade = !!word && !!course.data?.examples.get(wordKey(word))?.length
   /** erreichte Bausteine in den Zeichen des Worts (ab HSK 2), je einer führt auf seine Seite */
   const parts = $derived(word ? bausteineInWord(word.s, reachedBausteine()) : [])
   const reviewed = !!word && isReviewedWord(word)
@@ -253,9 +257,10 @@
       </ul>
     {/if}
 
-    {#if usage.own.length || usage.confusable.length || examples}
+    {#if usage.own.length || usage.confusable.length || examples || handmade}
       <p class="section-title">Gebrauch</p>
       <div class="card stack usage">
+        <WordExampleCard {word} senses />
         <UsageNotes wordKey={wordKey(word)} view={{ own: usage.own, confusable: [] }} />
         <WordExamples wordKey={wordKey(word)} size="page" />
         <UsageNotes wordKey={wordKey(word)} view={{ own: [], confusable: usage.confusable }} />
