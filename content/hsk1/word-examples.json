@@ -24,7 +24,7 @@
       {"zh": "不好意思，欣怡！", "de": "Entschuldige, Xinyi!", "words": ["不好意思|bu4 hao3 yi4 si5", "欣怡|xin1 yi2"]}
     ],
     "学生|xue2 sheng1": [
-      {"zh": "你们是学生吗？", "de": "Seid ihr Studenten?", "words": ["你们|ni3 men5", "是|shi4", "学生|xue2 sheng1", "吗|ma5"]}
+      {"zh": "你们是学生，我是老师。", "de": "Ihr seid Studenten, ich bin Lehrer.", "words": ["你们|ni3 men5", "是|shi4", "学生|xue2 sheng1", "我|wo3", "是|shi4", "老师|lao3 shi1"]}
     ],
     "人|ren2": [
       {"zh": "老师是好人。", "de": "Der Lehrer ist ein guter Mensch.", "words": ["老师|lao3 shi1", "是|shi4", "好|hao3", "人|ren2"]}
@@ -42,13 +42,13 @@
       {"zh": "她是欣怡吗？", "de": "Ist sie Xinyi?", "words": ["她|ta1", "是|shi4", "欣怡|xin1 yi2", "吗|ma5"]}
     ],
     "我们|wo3 men5": [
-      {"zh": "我们不是老师。", "de": "Wir sind keine Lehrer.", "words": ["我们|wo3 men5", "不|bu4", "是|shi4", "老师|lao3 shi1"]}
+      {"zh": "她是德国人，我们是中国人。", "de": "Sie ist Deutsche, wir sind Chinesen.", "words": ["她|ta1", "是|shi4", "德国|de2 guo2", "人|ren2", "我们|wo3 men5", "是|shi4", "中国|zhong1 guo2", "人|ren2"]}
     ],
     "他们|ta1 men5": [
       {"zh": "他们是中国人吗？", "de": "Sind sie Chinesen?", "words": ["他们|ta1 men5", "是|shi4", "中国|zhong1 guo2", "人|ren2", "吗|ma5"]}
     ],
     "们|men5": [
-      {"zh": "学生们都是中国人吗？", "de": "Sind die Studenten alle Chinesen?", "words": ["学生|xue2 sheng1", "们|men5", "都|dou1", "是|shi4", "中国|zhong1 guo2", "人|ren2", "吗|ma5"]}
+      {"zh": "老师们是中国人吗？", "de": "Sind die Lehrer Chinesen?", "words": ["老师|lao3 shi1", "们|men5", "是|shi4", "中国|zhong1 guo2", "人|ren2", "吗|ma5"]}
     ],
     "她们|ta1 men5": [
       {"zh": "她们是老师吗？", "de": "Sind sie Lehrerinnen?", "words": ["她们|ta1 men5", "是|shi4", "老师|lao3 shi1", "吗|ma5"]}
@@ -69,23 +69,23 @@
       {"zh": "谁是刘浩然？", "de": "Wer ist Liu Haoran?", "words": ["谁|shei2", "是|shi4", "刘|liu2", "浩然|hao4 ran2"]}
     ],
     "哪|na3": [
-      {"zh": "你们是哪国人？", "de": "Aus welchem Land kommt ihr?", "words": ["你们|ni3 men5", "是|shi4", "哪|na3", "国|guo2", "人|ren2"]}
+      {"zh": "你们是哪国人？", "de": "Aus welchem Land kommt ihr?", "words": ["你们|ni3 men5", "是|shi4", "哪|na3", "国|guo2", "人|ren2"], "ahead": ["国|guo2"]}
     ],
     "国|guo2": [
-      {"zh": "她是哪国的学生？", "de": "Aus welchem Land kommt die Studentin?", "words": ["她|ta1", "是|shi4", "哪|na3", "国|guo2", "的|de5", "学生|xue2 sheng1"]}
+      {"zh": "他们是哪国人？", "de": "Aus welchem Land kommen sie?", "words": ["他们|ta1 men5", "是|shi4", "哪|na3", "国|guo2", "人|ren2"]}
     ],
     "的|de5": [
       {"zh": "丽娜是我的学生。", "de": "Lena ist meine Studentin.", "words": ["丽娜|li4 na4", "是|shi4", "我|wo3", "的|de5", "学生|xue2 sheng1"]}
     ],
     "姓|xing4": [
-      {"zh": "老师姓王。", "de": "Der Lehrer heißt mit Nachnamen Wang.", "words": ["老师|lao3 shi1", "姓|xing4", "王|wang2"]}
+      {"zh": "浩然姓刘。", "de": "Haoran heißt mit Nachnamen Liu.", "words": ["浩然|hao4 ran2", "姓|xing4", "刘|liu2"]}
     ],
     "贵|gui4": [
-      {"zh": "德国很贵。", "de": "Deutschland ist teuer.", "words": ["德国|de2 guo2", "很|hen3", "贵|gui4"]},
-      {"sense": "Ihr (höflich)", "zh": "先生，您贵姓？", "de": "Wie ist bitte Ihr Name?", "words": ["先生|xian1 sheng5", "您|nin2", "贵|gui4", "姓|xing4"]}
+      {"zh": "德国贵吗？", "de": "Ist Deutschland teuer?", "words": ["德国|de2 guo2", "贵|gui4", "吗|ma5"]},
+      {"sense": "Ihr (höflich)", "zh": "您贵姓？我姓陈。", "de": "Wie ist bitte Ihr Name? Ich heiße Chen.", "words": ["您|nin2", "贵|gui4", "姓|xing4", "我|wo3", "姓|xing4", "陈|chen2"]}
     ],
     "先生|xian1 sheng5": [
-      {"zh": "韦先生是我的朋友。", "de": "Herr Weber ist ein Freund von mir.", "words": ["韦|wei2", "先生|xian1 sheng5", "是|shi4", "我|wo3", "的|de5", "朋友|peng2 you5"]},
+      {"zh": "王先生是我的老师。", "de": "Herr Wang ist mein Lehrer.", "words": ["王|wang2", "先生|xian1 sheng5", "是|shi4", "我|wo3", "的|de5", "老师|lao3 shi1"]},
       {"sense": "Ehemann", "zh": "她先生是中国人。", "de": "Ihr Mann ist Chinese.", "words": ["她|ta1", "先生|xian1 sheng5", "是|shi4", "中国|zhong1 guo2", "人|ren2"]}
     ],
     "同学|tong2 xue2": [
@@ -96,7 +96,7 @@
       {"zh": "丽娜很高兴。", "de": "Lena freut sich.", "words": ["丽娜|li4 na4", "很|hen3", "高兴|gao1 xing4"]}
     ],
     "女士|nv3 shi4": [
-      {"zh": "李女士是谁？", "de": "Wer ist Frau Li?", "words": ["李|li3", "女士|nv3 shi4", "是|shi4", "谁|shei2"]}
+      {"zh": "王女士是谁？", "de": "Wer ist Frau Wang?", "words": ["王|wang2", "女士|nv3 shi4", "是|shi4", "谁|shei2"]}
     ],
     "美国|mei3 guo2": [
       {"zh": "你是美国人吗？", "de": "Bist du Amerikaner?", "words": ["你|ni3", "是|shi4", "美国|mei3 guo2", "人|ren2", "吗|ma5"]}
@@ -135,13 +135,13 @@
       {"zh": "他是俄罗斯人吗？", "de": "Ist er Russe?", "words": ["他|ta1", "是|shi4", "俄罗斯|e2 luo2 si1", "人|ren2", "吗|ma5"]}
     ],
     "几|ji3": [
-      {"zh": "她们几岁？", "de": "Wie alt sind sie?", "words": ["她们|ta1 men5", "几|ji3", "岁|sui4"]}
+      {"zh": "她们几岁？", "de": "Wie alt sind sie?", "words": ["她们|ta1 men5", "几|ji3", "岁|sui4"], "ahead": ["岁|sui4"]}
     ],
     "岁|sui4": [
-      {"zh": "他十岁，她八岁。", "de": "Er ist zehn, sie ist acht.", "words": ["他|ta1", "十|shi2", "岁|sui4", "她|ta1", "八|ba1", "岁|sui4"]}
+      {"zh": "我八岁，你几岁？", "de": "Ich bin acht. Wie alt bist du?", "words": ["我|wo3", "八|ba1", "岁|sui4", "你|ni3", "几|ji3", "岁|sui4"], "ahead": ["八|ba1"]}
     ],
     "八|ba1": [
-      {"zh": "我不是七岁，是八岁！", "de": "Ich bin nicht sieben, ich bin acht!", "words": ["我|wo3", "不|bu4", "是|shi4", "七|qi1", "岁|sui4", "是|shi4", "八|ba1", "岁|sui4"]}
+      {"zh": "你们八岁吗？", "de": "Seid ihr acht?", "words": ["你们|ni3 men5", "八|ba1", "岁|sui4", "吗|ma5"]}
     ],
     "十|shi2": [
       {"zh": "他十岁吗？", "de": "Ist er zehn?", "words": ["他|ta1", "十|shi2", "岁|sui4", "吗|ma5"]}
@@ -177,7 +177,7 @@
       {"zh": "丽娜的妹妹十六岁。", "de": "Lenas kleine Schwester ist 16.", "words": ["丽娜|li4 na4", "的|de5", "妹妹|mei4 mei5", "十|shi2", "六|liu4", "岁|sui4"]}
     ],
     "弟弟|di4 di5": [
-      {"zh": "欣怡的弟弟今年八岁。", "de": "Xinyis kleiner Bruder ist dieses Jahr acht.", "words": ["欣怡|xin1 yi2", "的|de5", "弟弟|di4 di5", "今年|jin1 nian2", "八|ba1", "岁|sui4"]}
+      {"zh": "欣怡的弟弟叫什么名字？", "de": "Wie heißt Xinyis kleiner Bruder?", "words": ["欣怡|xin1 yi2", "的|de5", "弟弟|di4 di5", "叫|jiao4", "什么|shen2 me5", "名字|ming2 zi5"]}
     ],
     "姐姐|jie3 jie5": [
       {"zh": "浩然的姐姐三十岁。", "de": "Haorans ältere Schwester ist 30.", "words": ["浩然|hao4 ran2", "的|de5", "姐姐|jie3 jie5", "三|san1", "十|shi2", "岁|sui4"]}
@@ -186,11 +186,10 @@
       {"zh": "保罗今年三十五岁。", "de": "Paul ist dieses Jahr 35.", "words": ["保罗|bao3 luo2", "今年|jin1 nian2", "三|san1", "十|shi2", "五|wu3", "岁|sui4"]}
     ],
     "多|duo1": [
-      {"zh": "欣怡今年多大？", "de": "Wie alt ist Xinyi dieses Jahr?", "words": ["欣怡|xin1 yi2", "今年|jin1 nian2", "多|duo1", "大|da4"]},
-      {"sense": "viel, viele", "zh": "中国人很多。", "de": "Es gibt sehr viele Chinesen.", "words": ["中国|zhong1 guo2", "人|ren2", "很|hen3", "多|duo1"]}
+      {"zh": "中国人很多。", "de": "Es gibt sehr viele Chinesen.", "words": ["中国|zhong1 guo2", "人|ren2", "很|hen3", "多|duo1"]}
     ],
     "有|you3": [
-      {"zh": "丽娜有一个哥哥和一个妹妹。", "de": "Lena hat einen älteren Bruder und eine jüngere Schwester.", "words": ["丽娜|li4 na4", "有|you3", "一|yi1", "个|ge4", "哥哥|ge1 ge5", "和|he2", "一|yi1", "个|ge4", "妹妹|mei4 mei5"]}
+      {"zh": "丽娜有哥哥，也有妹妹。", "de": "Lena hat einen älteren Bruder und auch eine jüngere Schwester.", "words": ["丽娜|li4 na4", "有|you3", "哥哥|ge1 ge5", "也|ye3", "有|you3", "妹妹|mei4 mei5"]}
     ],
     "爸爸|ba4 ba5": [
       {"zh": "欣怡的爸爸姓陈。", "de": "Xinyis Vater heißt Chen.", "words": ["欣怡|xin1 yi2", "的|de5", "爸爸|ba4 ba5", "姓|xing4", "陈|chen2"]}
@@ -199,7 +198,7 @@
       {"zh": "妈妈，再见！", "de": "Tschüss, Mama!", "words": ["妈妈|ma1 ma5", "再见|zai4 jian4"]}
     ],
     "家|jia1": [
-      {"zh": "丽娜家有五口人。", "de": "Lenas Familie hat fünf Personen.", "words": ["丽娜|li4 na4", "家|jia1", "有|you3", "五|wu3", "口|kou3", "人|ren2"]}
+      {"zh": "丽娜家很大。", "de": "Lenas Zuhause ist groß.", "words": ["丽娜|li4 na4", "家|jia1", "很|hen3", "大|da4"]}
     ],
     "口|kou3": [
       {"zh": "保罗家有几口人？", "de": "Wie viele Personen hat Pauls Familie?", "words": ["保罗|bao3 luo2", "家|jia1", "有|you3", "几|ji3", "口|kou3", "人|ren2"]}
@@ -220,7 +219,7 @@
       {"zh": "这个人是谁？", "de": "Wer ist diese Person?", "words": ["这个|zhe4 ge5", "人|ren2", "是|shi4", "谁|shei2"]}
     ],
     "那个|na4 ge5": [
-      {"zh": "那个孩子是我女儿。", "de": "Das Kind dort ist meine Tochter.", "words": ["那个|na4 ge5", "孩子|hai2 zi5", "是|shi4", "我|wo3", "女儿|nv3 er2"]}
+      {"zh": "那个学生是我儿子。", "de": "Der Schüler dort ist mein Sohn.", "words": ["那个|na4 ge5", "学生|xue2 sheng1", "是|shi4", "我|wo3", "儿子|er2 zi5"]}
     ],
     "女儿|nv3 er2": [
       {"zh": "保罗的女儿七岁。", "de": "Pauls Tochter ist sieben.", "words": ["保罗|bao3 luo2", "的|de5", "女儿|nv3 er2", "七|qi1", "岁|sui4"]}
@@ -235,13 +234,13 @@
       {"zh": "这是我女儿的小学。", "de": "Das ist die Grundschule meiner Tochter.", "words": ["这|zhe4", "是|shi4", "我|wo3", "女儿|nv3 er2", "的|de5", "小学|xiao3 xue2"]}
     ],
     "多少|duo1 shao5": [
-      {"zh": "你们大学有多少学生？", "de": "Wie viele Studierende hat eure Uni?", "words": ["你们|ni3 men5", "大学|da4 xue2", "有|you3", "多少|duo1 shao5", "学生|xue2 sheng1"]}
+      {"zh": "中国有多少人？", "de": "Wie viele Menschen leben in China?", "words": ["中国|zhong1 guo2", "有|you3", "多少|duo1 shao5", "人|ren2"]}
     ],
     "百|bai3": [
-      {"zh": "我们学校有八百个学生。", "de": "Unsere Schule hat 800 Schüler.", "words": ["我们|wo3 men5", "学校|xue2 xiao4", "有|you3", "八|ba1", "百|bai3", "个|ge4", "学生|xue2 sheng1"]}
+      {"zh": "我们小学有三百个学生。", "de": "Unsere Grundschule hat 300 Schüler.", "words": ["我们|wo3 men5", "小学|xiao3 xue2", "有|you3", "三|san1", "百|bai3", "个|ge4", "学生|xue2 sheng1"]}
     ],
     "千|qian1": [
-      {"zh": "这个大学有两千个老师。", "de": "Diese Uni hat 2000 Lehrkräfte.", "words": ["这个|zhe4 ge5", "大学|da4 xue2", "有|you3", "两|liang3", "千|qian1", "个|ge4", "老师|lao3 shi1"]}
+      {"zh": "那个小学有两千个学生。", "de": "Die Grundschule dort hat 2000 Schüler.", "words": ["那个|na4 ge5", "小学|xiao3 xue2", "有|you3", "两|liang3", "千|qian1", "个|ge4", "学生|xue2 sheng1"]}
     ],
     "零|ling2": [
       {"zh": "他一百零一岁。", "de": "Er ist 101 Jahre alt.", "words": ["他|ta1", "一|yi1", "百|bai3", "零|ling2", "一|yi1", "岁|sui4"]}
@@ -262,7 +261,6 @@
       {"zh": "丽娜和欣怡都是大学生。", "de": "Lena und Xinyi sind beide Studentinnen.", "words": ["丽娜|li4 na4", "和|he2", "欣怡|xin1 yi2", "都|dou1", "是|shi4", "大学生|da4 xue2 sheng1"]}
     ],
     "在|zai4": [
-      {"sense": "gerade (vor einem Verb)", "zh": "我在等你。", "de": "Ich warte gerade auf dich.", "words": ["我|wo3", "在|zai4", "等|deng3", "你|ni3"]},
       {"sense": "da sein, am Leben sein", "zh": "老师不在。", "de": "Der Lehrer ist nicht da.", "words": ["老师|lao3 shi1", "不|bu4", "在|zai4"]}
     ],
     "哪儿|na3 r5": [
@@ -272,7 +270,7 @@
       {"zh": "浩然不在这儿。", "de": "Haoran ist nicht hier.", "words": ["浩然|hao4 ran2", "不|bu4", "在|zai4", "这儿|zhe4 r5"]}
     ],
     "那儿|na4 r5": [
-      {"zh": "我们去那儿。", "de": "Wir gehen dorthin.", "words": ["我们|wo3 men5", "去|qu4", "那儿|na4 r5"]}
+      {"zh": "我们的大学在那儿。", "de": "Unsere Uni ist dort.", "words": ["我们|wo3 men5", "的|de5", "大学|da4 xue2", "在|zai4", "那儿|na4 r5"]}
     ],
     "哪里|na3 li3": [
       {"zh": "你家在哪里？", "de": "Wo wohnst du?", "words": ["你|ni3", "家|jia1", "在|zai4", "哪里|na3 li3"]},
@@ -292,10 +290,10 @@
       {"zh": "他的工作很好。", "de": "Er hat einen guten Job.", "words": ["他|ta1", "的|de5", "工作|gong1 zuo4", "很|hen3", "好|hao3"]}
     ],
     "住|zhu4": [
-      {"zh": "丽娜的妹妹住在汉堡。", "de": "Lenas kleine Schwester wohnt in Hamburg.", "words": ["丽娜|li4 na4", "的|de5", "妹妹|mei4 mei5", "住|zhu4", "在|zai4", "汉堡|han4 bao3"]}
+      {"zh": "丽娜的妹妹住在德国。", "de": "Lenas kleine Schwester wohnt in Deutschland.", "words": ["丽娜|li4 na4", "的|de5", "妹妹|mei4 mei5", "住|zhu4", "在|zai4", "德国|de2 guo2"]}
     ],
     "中文|zhong1 wen2": [
-      {"zh": "我在北京学中文。", "de": "Ich lerne in Peking Chinesisch.", "words": ["我|wo3", "在|zai4", "北京|bei3 jing1", "学|xue2", "中文|zhong1 wen2"]}
+      {"zh": "王老师是我们的中文老师。", "de": "Herr Wang ist unser Chinesischlehrer.", "words": ["王|wang2", "老师|lao3 shi1", "是|shi4", "我们|wo3 men5", "的|de5", "中文|zhong1 wen2", "老师|lao3 shi1"]}
     ],
     "学|xue2": [
       {"zh": "你们学什么？", "de": "Was lernt ihr?", "words": ["你们|ni3 men5", "学|xue2", "什么|shen2 me5"]}
@@ -304,7 +302,7 @@
       {"zh": "这家医院很大。", "de": "Dieses Krankenhaus ist groß.", "words": ["这|zhe4", "家|jia1", "医院|yi1 yuan4", "很|hen3", "大|da4"]}
     ],
     "公司|gong1 si1": [
-      {"zh": "浩然的公司在北京。", "de": "Haorans Firma ist in Peking.", "words": ["浩然|hao4 ran2", "的|de5", "公司|gong1 si1", "在|zai4", "北京|bei3 jing1"]}
+      {"zh": "浩然的公司很大。", "de": "Haorans Firma ist groß.", "words": ["浩然|hao4 ran2", "的|de5", "公司|gong1 si1", "很|hen3", "大|da4"]}
     ],
     "医生|yi1 sheng1": [
       {"zh": "你爸爸是医生吗？", "de": "Ist dein Vater Arzt?", "words": ["你|ni3", "爸爸|ba4 ba5", "是|shi4", "医生|yi1 sheng1", "吗|ma5"]}
@@ -331,7 +329,7 @@
       {"zh": "这儿有超市吗？", "de": "Gibt es hier einen Supermarkt?", "words": ["这儿|zhe4 r5", "有|you3", "超市|chao1 shi4", "吗|ma5"]}
     ],
     "那边|na4 bian1": [
-      {"zh": "电影院在那边。", "de": "Das Kino ist dort drüben.", "words": ["电影院|dian4 ying3 yuan4", "在|zai4", "那边|na4 bian1"]}
+      {"zh": "王老师在那边。", "de": "Herr Wang ist dort drüben.", "words": ["王|wang2", "老师|lao3 shi1", "在|zai4", "那边|na4 bian1"]}
     ],
     "这边|zhe4 bian1": [
       {"zh": "超市在这边吗？", "de": "Ist der Supermarkt hier drüben?", "words": ["超市|chao1 shi4", "在|zai4", "这边|zhe4 bian1", "吗|ma5"]}
@@ -352,10 +350,10 @@
       {"zh": "北京有很多电影院。", "de": "In Peking gibt es viele Kinos.", "words": ["北京|bei3 jing1", "有|you3", "很|hen3", "多|duo1", "电影院|dian4 ying3 yuan4"]}
     ],
     "后|hou4": [
-      {"zh": "超市在大学后边。", "de": "Der Supermarkt ist hinter der Uni.", "words": ["超市|chao1 shi4", "在|zai4", "大学|da4 xue2", "后|hou4", "边|bian1"]}
+      {"zh": "我家后边有一个超市。", "de": "Hinter unserem Haus gibt es einen Supermarkt.", "words": ["我|wo3", "家|jia1", "后|hou4", "边|bian1", "有|you3", "一|yi1", "个|ge4", "超市|chao1 shi4"], "ahead": ["边|bian1"]}
     ],
     "边|bian1": [
-      {"zh": "超市里边人很多。", "de": "Im Supermarkt sind viele Leute.", "words": ["超市|chao1 shi4", "里|li3", "边|bian1", "人|ren2", "很|hen3", "多|duo1"]}
+      {"zh": "书店在超市后边。", "de": "Die Buchhandlung ist hinter dem Supermarkt.", "words": ["书店|shu1 dian4", "在|zai4", "超市|chao1 shi4", "后|hou4", "边|bian1"]}
     ],
     "前|qian2": [
       {"zh": "医院前边有一个书店。", "de": "Vor dem Krankenhaus gibt es eine Buchhandlung.", "words": ["医院|yi1 yuan4", "前|qian2", "边|bian1", "有|you3", "一|yi1", "个|ge4", "书店|shu1 dian4"]}
@@ -376,10 +374,10 @@
       {"zh": "丽娜的房间在哪儿？", "de": "Wo ist Lenas Zimmer?", "words": ["丽娜|li4 na4", "的|de5", "房间|fang2 jian1", "在|zai4", "哪儿|na3 r5"]}
     ],
     "书|shu1": [
-      {"zh": "桌子上有很多书。", "de": "Auf dem Tisch liegen viele Bücher.", "words": ["桌子|zhuo1 zi5", "上|shang4", "有|you3", "很|hen3", "多|duo1", "书|shu1"]}
+      {"zh": "房间里有很多书。", "de": "Im Zimmer sind viele Bücher.", "words": ["房间|fang2 jian1", "里|li3", "有|you3", "很|hen3", "多|duo1", "书|shu1"]}
     ],
     "桌子|zhuo1 zi5": [
-      {"zh": "桌子上有两个杯子。", "de": "Auf dem Tisch stehen zwei Tassen.", "words": ["桌子|zhuo1 zi5", "上|shang4", "有|you3", "两|liang3", "个|ge4", "杯子|bei1 zi5"]}
+      {"zh": "桌子上有很多书。", "de": "Auf dem Tisch liegen viele Bücher.", "words": ["桌子|zhuo1 zi5", "上|shang4", "有|you3", "很|hen3", "多|duo1", "书|shu1"]}
     ],
     "本|ben3": [
       {"zh": "这本书是我的。", "de": "Dieses Buch gehört mir.", "words": ["这|zhe4", "本|ben3", "书|shu1", "是|shi4", "我|wo3", "的|de5"]}
@@ -394,10 +392,10 @@
       {"zh": "你们吃什么？", "de": "Was esst ihr?", "words": ["你们|ni3 men5", "吃|chi1", "什么|shen2 me5"]}
     ],
     "喝|he1": [
-      {"zh": "他们喝茶。", "de": "Sie trinken Tee.", "words": ["他们|ta1 men5", "喝|he1", "茶|cha2"]}
+      {"zh": "你们喝什么？", "de": "Was trinkt ihr?", "words": ["你们|ni3 men5", "喝|he1", "什么|shen2 me5"]}
     ],
     "茶|cha2": [
-      {"zh": "我喜欢中国茶。", "de": "Ich mag chinesischen Tee.", "words": ["我|wo3", "喜欢|xi3 huan5", "中国|zhong1 guo2", "茶|cha2"]}
+      {"zh": "我们喝中国茶。", "de": "Wir trinken chinesischen Tee.", "words": ["我们|wo3 men5", "喝|he1", "中国|zhong1 guo2", "茶|cha2"]}
     ],
     "米饭|mi3 fan4": [
       {"zh": "我不吃米饭。", "de": "Ich esse keinen Reis.", "words": ["我|wo3", "不|bu4", "吃|chi1", "米饭|mi3 fan4"]}
@@ -468,7 +466,7 @@
       {"sense": "wahr, echt", "zh": "这是真的吗？", "de": "Ist das wahr?", "words": ["这|zhe4", "是|shi4", "真|zhen1", "的|de5", "吗|ma5"]}
     ],
     "太|tai4": [
-      {"zh": "这个太贵了。", "de": "Das ist zu teuer.", "words": ["这个|zhe4 ge5", "太|tai4", "贵|gui4", "了|le5"]},
+      {"zh": "这个太贵了。", "de": "Das ist zu teuer.", "words": ["这个|zhe4 ge5", "太|tai4", "贵|gui4", "了|le5"], "ahead": ["了|le5"]},
       {"sense": "nicht so", "zh": "我不太喜欢喝牛奶。", "de": "Ich trinke nicht so gern Milch.", "words": ["我|wo3", "不|bu4", "太|tai4", "喜欢|xi3 huan5", "喝|he1", "牛奶|niu2 nai3"]}
     ],
     "了|le5": [
@@ -516,7 +514,7 @@
       {"zh": "下个星期你在北京吗？", "de": "Bist du nächste Woche in Peking?", "words": ["下|xia4", "个|ge4", "星期|xing1 qi1", "你|ni3", "在|zai4", "北京|bei3 jing1", "吗|ma5"]}
     ],
     "号|hao4": [
-      {"zh": "明天是十号。", "de": "Morgen ist der Zehnte.", "words": ["明天|ming2 tian1", "是|shi4", "十|shi2", "号|hao4"]}
+      {"zh": "你的房间是多少号？", "de": "Welche Nummer hat dein Zimmer?", "words": ["你|ni3", "的|de5", "房间|fang2 jian1", "是|shi4", "多少|duo1 shao5", "号|hao4"]}
     ],
     "月|yue4": [
       {"zh": "现在是十二月。", "de": "Jetzt ist Dezember.", "words": ["现在|xian4 zai4", "是|shi4", "十|shi2", "二|er4", "月|yue4"]}
@@ -619,7 +617,7 @@
       {"zh": "我想买些东西。", "de": "Ich möchte ein paar Sachen kaufen.", "words": ["我|wo3", "想|xiang3", "买|mai3", "些|xie1", "东西|dong1 xi5"]}
     ],
     "件|jian4": [
-      {"zh": "这件衣服太大了。", "de": "Dieses Kleidungsstück ist zu groß.", "words": ["这|zhe4", "件|jian4", "衣服|yi1 fu5", "太|tai4", "大|da4", "了|le5"]}
+      {"zh": "这件多少钱？", "de": "Was kostet dieses Teil?", "words": ["这|zhe4", "件|jian4", "多少|duo1 shao5", "钱|qian2"]}
     ],
     "哪些|na3 xie1": [
       {"zh": "你想买哪些东西？", "de": "Welche Sachen möchtest du kaufen?", "words": ["你|ni3", "想|xiang3", "买|mai3", "哪些|na3 xie1", "东西|dong1 xi5"]}
@@ -647,13 +645,13 @@
       {"zh": "你妹妹很漂亮。", "de": "Deine Schwester ist hübsch.", "words": ["你|ni3", "妹妹|mei4 mei5", "很|hen3", "漂亮|piao4 liang5"]}
     ],
     "它|ta1": [
-      {"zh": "我有一只猫，它三岁了。", "de": "Ich habe eine Katze, sie ist drei.", "words": ["我|wo3", "有|you3", "一|yi1", "只|zhi1", "猫|mao1", "它|ta1", "三|san1", "岁|sui4", "了|le5"]}
+      {"zh": "这个杯子很好，我很喜欢它。", "de": "Diese Tasse ist toll, ich mag sie sehr.", "words": ["这个|zhe4 ge5", "杯子|bei1 zi5", "很|hen3", "好|hao3", "我|wo3", "很|hen3", "喜欢|xi3 huan5", "它|ta1"]}
     ],
     "它们|ta1 men5": [
-      {"zh": "那些猫是谁的？它们真漂亮！", "de": "Wem gehören die Katzen dort? Sie sind wirklich hübsch!", "words": ["那些|na4 xie1", "猫|mao1", "是|shi4", "谁|shei2", "的|de5", "它们|ta1 men5", "真|zhen1", "漂亮|piao4 liang5"]}
+      {"zh": "那些杯子是谁的？它们真漂亮！", "de": "Wem gehören die Tassen dort? Sie sind wirklich hübsch!", "words": ["那些|na4 xie1", "杯子|bei1 zi5", "是|shi4", "谁|shei2", "的|de5", "它们|ta1 men5", "真|zhen1", "漂亮|piao4 liang5"]}
     ],
     "只|zhi1": [
-      {"zh": "保罗有一只大狗。", "de": "Paul hat einen großen Hund.", "words": ["保罗|bao3 luo2", "有|you3", "一|yi1", "只|zhi1", "大|da4", "狗|gou3"]}
+      {"zh": "保罗有一只大狗。", "de": "Paul hat einen großen Hund.", "words": ["保罗|bao3 luo2", "有|you3", "一|yi1", "只|zhi1", "大|da4", "狗|gou3"], "ahead": ["狗|gou3"]}
     ],
     "狗|gou3": [
       {"zh": "丽娜家有一只小狗。", "de": "Lenas Familie hat einen kleinen Hund.", "words": ["丽娜|li4 na4", "家|jia1", "有|you3", "一|yi1", "只|zhi1", "小|xiao3", "狗|gou3"]}
@@ -683,7 +681,7 @@
       {"zh": "你听，这是什么？", "de": "Hör mal, was ist das?", "words": ["你|ni3", "听|ting1", "这|zhe4", "是|shi4", "什么|shen2 me5"]}
     ],
     "歌|ge1": [
-      {"zh": "欣怡很喜欢唱歌。", "de": "Xinyi singt sehr gern.", "words": ["欣怡|xin1 yi2", "很|hen3", "喜欢|xi3 huan5", "唱|chang4", "歌|ge1"]}
+      {"zh": "这是什么歌？", "de": "Was ist das für ein Lied?", "words": ["这|zhe4", "是|shi4", "什么|shen2 me5", "歌|ge1"]}
     ],
     "读|du2": [
       {"zh": "老师读，我们听。", "de": "Der Lehrer liest vor, wir hören zu.", "words": ["老师|lao3 shi1", "读|du2", "我们|wo3 men5", "听|ting1"]}
@@ -738,19 +736,15 @@
     "页|ye4": [
       {"zh": "这本书有三百页。", "de": "Dieses Buch hat 300 Seiten.", "words": ["这|zhe4", "本|ben3", "书|shu1", "有|you3", "三|san1", "百|bai3", "页|ye4"]}
     ],
-    "开车|kai1 che1": [
-      {"sense": "abfahren (Zug, Bus)", "zh": "火车几点开车？", "de": "Wann fährt der Zug ab?", "words": ["火车|huo3 che1", "几|ji3", "点|dian3", "开车|kai1 che1"]}
-    ],
     "坐|zuo4": [
-      {"zh": "他每天坐出租车上班。", "de": "Er fährt jeden Tag mit dem Taxi zur Arbeit.", "words": ["他|ta1", "每|mei3", "天|tian1", "坐|zuo4", "出租车|chu1 zu1 che1", "上班|shang4 ban1"]},
+      {"zh": "我坐这儿，你坐那儿。", "de": "Ich sitze hier, du sitzt dort.", "words": ["我|wo3", "坐|zuo4", "这儿|zhe4 r5", "你|ni3", "坐|zuo4", "那儿|na4 r5"]},
       {"sense": "Platz nehmen", "zh": "请坐！", "de": "Bitte, setz dich!", "words": ["请|qing3", "坐|zuo4"]}
     ],
     "飞机|fei1 ji1": [
       {"zh": "飞机几点到？", "de": "Wann kommt das Flugzeug an?", "words": ["飞机|fei1 ji1", "几|ji3", "点|dian3", "到|dao4"]}
     ],
     "开|kai1": [
-      {"zh": "可以开电视吗？", "de": "Darf ich den Fernseher anmachen?", "words": ["可以|ke3 yi3", "开|kai1", "电视|dian4 shi4", "吗|ma5"]},
-      {"sense": "fahren (am Steuer)", "zh": "他爸爸开出租车。", "de": "Sein Vater fährt Taxi.", "words": ["他|ta1", "爸爸|ba4 ba5", "开|kai1", "出租车|chu1 zu1 che1"]}
+      {"zh": "可以开电视吗？", "de": "Darf ich den Fernseher anmachen?", "words": ["可以|ke3 yi3", "开|kai1", "电视|dian4 shi4", "吗|ma5"]}
     ],
     "车|che1": [
       {"zh": "保罗有车。", "de": "Paul hat ein Auto.", "words": ["保罗|bao3 luo2", "有|you3", "车|che1"]}
@@ -840,7 +834,7 @@
       {"zh": "她的男朋友是德国人。", "de": "Ihr Freund ist Deutscher.", "words": ["她|ta1", "的|de5", "男朋友|nan2 peng2 you5", "是|shi4", "德国|de2 guo2", "人|ren2"]}
     ],
     "男|nan2": [
-      {"zh": "这儿男医生多，女医生少。", "de": "Hier gibt es viele Ärzte, aber wenige Ärztinnen.", "words": ["这儿|zhe4 r5", "男|nan2", "医生|yi1 sheng1", "多|duo1", "女|nv3", "医生|yi1 sheng1", "少|shao3"]}
+      {"zh": "那个男的是医生。", "de": "Der Mann dort ist Arzt.", "words": ["那个|na4 ge5", "男|nan2", "的|de5", "是|shi4", "医生|yi1 sheng1"]}
     ],
     "女|nv3": [
       {"zh": "这个学校有很多女学生。", "de": "An dieser Schule gibt es viele Schülerinnen.", "words": ["这个|zhe4 ge5", "学校|xue2 xiao4", "有|you3", "很|hen3", "多|duo1", "女|nv3", "学生|xue2 sheng1"]}

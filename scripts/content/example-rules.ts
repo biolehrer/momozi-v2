@@ -6,8 +6,10 @@
 //   Satzzeichen, deutsche Übersetzung als ganzer Satz.
 // - Ein Wort steht in der Datei der Stufe, deren Lernpfad es einführt; Namen bekommen keine Beispielsätze.
 // - Wortzerlegung wie bei den Lernsätzen: Die Wörter ergeben genau die Zeichen des Satzes, das Wort selbst ist darunter
-//   (auch als Verdopplung oder getrennt gebraucht), und alle Wörter kennt man spätestens am Ende der Lektion, die das
-//   Wort einführt: Neue Wörter derselben Lektion dürfen vorkommen (ihre Karten folgen gleich), spätere nicht.
+//   (auch als Verdopplung oder getrennt gebraucht), und alle übrigen Wörter kennt man an der Karte schon: Der Lernpfad
+//   führt sie vorher ein, auch in derselben Lektion. Wörter, deren Karten erst danach kommen, auch in derselben Lektion,
+//   nicht: Den Satz soll man verstehen, sobald das Wort neu ist. Nur wo sich ein Wort ohne das der nächsten Karte gar
+//   nicht zeigen lässt (哪 ohne 国, 几 ohne 岁), darf der Satz dieses eine Wort enthalten und nennt es in `ahead`.
 //   Das Pinyin folgt aus den Wörtern und muss sich eindeutig zeigen lassen (src/lib/zh-text.ts, auch 一 vor 点).
 // - Die Karte nimmt nichts vorweg: kein Satz gleicht einem Satz der Lektion, die das Wort einführt; und jeder Satz
 //   steht nur einmal in der Datei.
@@ -30,7 +32,7 @@ import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkReviewed, isHan, type Problems } from './rules.ts'
 
 const FIELDS = new Set(['level', 'reviewed', 'examples'])
-const ENTRY_FIELDS = new Set(['sense', 'zh', 'de', 'words'])
+const ENTRY_FIELDS = new Set(['sense', 'zh', 'de', 'words', 'ahead'])
 /** Zeichen eines Beispielsatzes (ohne Satzzeichen): ein Satz, der in eine Zeile unter der Bedeutung passt */
 export const MAX_ZH = 24
 /** deutsche Übersetzung: eine Zeile unter dem Satz, wie bei den Gebrauchszeilen (usage-rules.ts) */
@@ -96,14 +98,8 @@ export function checkWordExamples(file: string, data: unknown, ctx: ExampleConte
         .map(plainHanzi),
     )
   const byPosition = [...order.entries()].sort((a, b) => a[1] - b[1]).map(([k]) => k)
-  /** letzte Stelle im Pfad, an der eine Lektion ein neues Wort einführt */
-  const lessonEnd = new Map<string, number>()
-  for (const [k, at] of order) {
-    const id = lessonOf.get(k)?.id
-    if (id !== undefined) lessonEnd.set(id, Math.max(lessonEnd.get(id) ?? at, at))
-  }
-  /** Wörter, die man am Ende der Lektion kennt, die das Wort an Stelle `at` einführt */
-  const knownBy = (lesson: PathLesson, at: number) => new Set(byPosition.slice(0, (lessonEnd.get(lesson.id) ?? at) + 1))
+  /** Wörter, die man an der Karte an Stelle `at` kennt: alle Karten davor und das Wort selbst */
+  const knownAt = (at: number) => new Set(byPosition.slice(0, at + 1))
   /** die allerersten Wörter des Pfads: bis zur eigenen Karte noch keine EARLY Wörter */
   const isEarly = (at: number) => at + 1 < EARLY
   const label = (k: string) => ctx.words.get(k)?.s ?? k
@@ -145,7 +141,7 @@ export function checkWordExamples(file: string, data: unknown, ctx: ExampleConte
       p(`${where}: Liste mit 1 bis ${EXAMPLES_PER_WORD} Beispielsätzen erwartet`)
       continue
     }
-    const known = knownBy(lesson, at)
+    const known = knownAt(at)
     const early = isEarly(at)
     const own = early ? new Set<string>() : lessonSentences(lesson)
     const senses = new Set<string>()
@@ -213,7 +209,18 @@ export function checkWordExamples(file: string, data: unknown, ctx: ExampleConte
       const breakdown = checkBreakdown(zh, words, ctx.words)
       breakdown.forEach((m) => p(`${at2}: ${m}`))
       if (!words.some((k) => ctx.words.baseOf(k) === key)) p(`${at2}: das Wort ${label(key)} steht nicht in der Zerlegung von „${zh}“`)
-      for (const m of checkOnlyKnownWords(words.filter((k) => ctx.words.has(k)), known, (k) => ctx.words.baseOf(k)))
+      // Vorgriff: nur das Wort der Karte direkt danach, in derselben Lektion, und nur, wenn es im Satz steht
+      let allowed = known
+      if (e.ahead !== undefined) {
+        const next = byPosition[at + 1]
+        const nextHere = next !== undefined && lessonOf.get(next) === lesson ? next : undefined
+        const a = Array.isArray(e.ahead) && e.ahead.length === 1 && typeof e.ahead[0] === 'string' ? (e.ahead[0] as string) : undefined
+        if (a === undefined) p(`${at2}: ahead: Liste mit genau einem Wortschlüssel erwartet`)
+        else if (a !== nextHere) p(`${at2}: ahead „${a}“: nur das Wort der Karte direkt nach ${label(key)} in derselben Lektion (${nextHere ? label(nextHere) : 'keine'})`)
+        else if (!words.some((k) => ctx.words.baseOf(k) === a)) p(`${at2}: ahead „${a}“ steht nicht in der Zerlegung von „${zh}“`)
+        else allowed = new Set([...known, a])
+      }
+      for (const m of checkOnlyKnownWords(words.filter((k) => ctx.words.has(k)), allowed, (k) => ctx.words.baseOf(k)))
         p(`${at2}: „${zh}“: ${m} (Karte ${label(key)} in ${lesson.id})`)
       if (!breakdown.length) checked.push({ key, zh, words })
     }

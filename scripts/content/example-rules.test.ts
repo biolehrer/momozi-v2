@@ -45,7 +45,7 @@ const ctx = {
   today: TODAY,
 }
 
-type Entry = { sense?: string; zh: string; de: string; words: string[] }
+type Entry = { sense?: string; zh: string; de: string; words: string[]; ahead?: string[] }
 function valid(): { level: number; reviewed: { by: string; date: string }; examples: Record<string, Entry[]> } {
   return {
     level: 1,
@@ -72,14 +72,19 @@ describe('checkWordExamples', () => {
     expect(r.summary).toBe('5 Wörter mit Beispielsatz, 1 mit Satz in der Gebrauchszeile, 0 Sätze zu weiteren Bedeutungen')
   })
 
-  it('nur Wörter aus den Listen, die man am Ende der Lektion des Wortes kennt, und das Wort selbst', () => {
+  it('nur Wörter aus den Listen, die man an der Karte schon kennt, und das Wort selbst', () => {
     const d = valid()
     // 谁 steht in keiner Liste
     expect(checkWordExamples(FILE, d, ctx).problems).toEqual([`${FILE}: 他 (他|ta1) 2: Wort „谁|shei2“ steht in keiner Wortliste`])
     d.examples['他|ta1'].pop()
-    // 他 und 吗 kommen nach 学生, aber in derselben Lektion: Ihre Karten folgen gleich
-    d.examples['学生|xue2 sheng1'][0] = { zh: '他是学生吗？', de: 'Ist er Student?', words: ['他|ta1', '是|shi4', '学生|xue2 sheng1', '吗|ma5'] }
+    // 是 kommt in derselben Lektion vor 学生, 你们 in einer früheren: bekannt
     expect(checkWordExamples(FILE, d, ctx).problems).toEqual([])
+    // 他 und 吗 kommen in derselben Lektion erst nach 学生: An der Karte kennt man sie noch nicht
+    d.examples['学生|xue2 sheng1'][0] = { zh: '他是学生吗？', de: 'Ist er Student?', words: ['他|ta1', '是|shi4', '学生|xue2 sheng1', '吗|ma5'] }
+    expect(checkWordExamples(FILE, d, ctx).problems).toEqual([
+      `${FILE}: 学生 (学生|xue2 sheng1) 1: „他是学生吗？“: Wort „他|ta1“ wurde bis hierhin noch nicht gelernt (Karte 学生 in h1-l02)`,
+      `${FILE}: 学生 (学生|xue2 sheng1) 1: „他是学生吗？“: Wort „吗|ma5“ wurde bis hierhin noch nicht gelernt (Karte 学生 in h1-l02)`,
+    ])
     // 看 und 书 bringt erst eine spätere Lektion
     d.examples['学生|xue2 sheng1'][0] = { zh: '学生看书。', de: 'Die Studenten lesen.', words: ['学生|xue2 sheng1', '看|kan4', '书|shu1'] }
     expect(checkWordExamples(FILE, d, ctx).problems).toEqual([
@@ -88,6 +93,32 @@ describe('checkWordExamples', () => {
     ])
     d.examples['学生|xue2 sheng1'][0] = { zh: '你是老师。', de: 'Du bist Lehrer.', words: ['你|ni3', '是|shi4', '老师|lao3 shi1'] }
     expect(checkWordExamples(FILE, d, ctx).problems).toEqual([`${FILE}: 学生 (学生|xue2 sheng1) 1: das Wort 学生 steht nicht in der Zerlegung von „你是老师。“`])
+  })
+
+  it('nur wo es nicht anders geht: das Wort der Karte direkt danach, ausdrücklich in ahead', () => {
+    const d = valid()
+    d.examples['他|ta1'].pop()
+    const neg = { zh: '你们不是学生。', de: 'Ihr seid keine Studenten.', words: ['你们|ni3 men5', '不|bu4', '是|shi4', '学生|xue2 sheng1'] }
+    // 不 ist die Karte direkt nach 学生, in derselben Lektion
+    d.examples['学生|xue2 sheng1'][0] = { ...neg, ahead: ['不|bu4'] }
+    expect(checkWordExamples(FILE, d, ctx).problems).toEqual([])
+    d.examples['学生|xue2 sheng1'][0] = neg
+    expect(checkWordExamples(FILE, d, ctx).problems).toEqual([
+      `${FILE}: 学生 (学生|xue2 sheng1) 1: „你们不是学生。“: Wort „不|bu4“ wurde bis hierhin noch nicht gelernt (Karte 学生 in h1-l02)`,
+    ])
+    // nicht weiter voraus, nicht über die Lektion hinaus, nur ein Wort, und nur eines aus dem Satz
+    d.examples['学生|xue2 sheng1'][0] = { zh: '他是学生吗？', de: 'Ist er Student?', words: ['他|ta1', '是|shi4', '学生|xue2 sheng1', '吗|ma5'], ahead: ['吗|ma5'] }
+    d.examples['很|hen3'][0] = { zh: '你很好。', de: 'Du bist sehr nett.', words: ['你|ni3', '很|hen3', '好|hao3'], ahead: ['看|kan4'] }
+    d.examples['不|bu4'][0] = { zh: '我不是学生。', de: 'Ich bin kein Student.', words: ['我|wo3', '不|bu4', '是|shi4', '学生|xue2 sheng1'], ahead: ['吗|ma5'] }
+    d.examples['是|shi4'][0] = { zh: '我是老师。', de: 'Ich bin Lehrer.', words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], ahead: ['学生|xue2 sheng1', '不|bu4'] }
+    expect(checkWordExamples(FILE, d, ctx).problems).toEqual([
+      `${FILE}: 是 (是|shi4) 1: ahead: Liste mit genau einem Wortschlüssel erwartet`,
+      `${FILE}: 学生 (学生|xue2 sheng1) 1: ahead „吗|ma5“: nur das Wort der Karte direkt nach 学生 in derselben Lektion (不)`,
+      `${FILE}: 学生 (学生|xue2 sheng1) 1: „他是学生吗？“: Wort „他|ta1“ wurde bis hierhin noch nicht gelernt (Karte 学生 in h1-l02)`,
+      `${FILE}: 学生 (学生|xue2 sheng1) 1: „他是学生吗？“: Wort „吗|ma5“ wurde bis hierhin noch nicht gelernt (Karte 学生 in h1-l02)`,
+      `${FILE}: 不 (不|bu4) 1: ahead „吗|ma5“ steht nicht in der Zerlegung von „我不是学生。“`,
+      `${FILE}: 很 (很|hen3) 1: ahead „看|kan4“: nur das Wort der Karte direkt nach 很 in derselben Lektion (keine)`,
+    ])
   })
 
   it('der erste Satz zeigt die oberste Bedeutung, weitere haben eine Bedeutung; nicht neben einem Satz im Gebrauch', () => {
@@ -126,7 +157,7 @@ describe('checkWordExamples', () => {
       ])
       // so genannt ersetzt der Satz den Eintrag; „nicht“ ist der zweite Eintrag ohne seine Klammer
       d.examples['不|bu4'][1].sense = 'nein'
-      d.examples['不|bu4'].push({ sense: 'nicht', zh: '他不好。', de: 'Ihm geht es nicht gut.', words: ['他|ta1', '不|bu4', '好|hao3'] })
+      d.examples['不|bu4'].push({ sense: 'nicht', zh: '你不好。', de: 'Du bist nicht nett.', words: ['你|ni3', '不|bu4', '好|hao3'] })
       expect(checkWordExamples(FILE, d, ctx).problems).toEqual([])
       // Wort für Wort derselbe Anfang: auch ohne Kurzbeispiel im Satz
       d.examples['不|bu4'][2].sense = 'nicht (vor Verben und Adjektiven)'
